@@ -74967,7 +74967,7 @@
     "name": "QGD: Semi-Tarrasch, 6.g3",
     "scid": "D41c",
     "analysis_json": {
-      "description": "White opts for a fianchetto setup with 6.g3, aiming to control the long diagonal and exert pressure on Black's central d5-pawn. This often leads to positions with an Isolated Queen's Pawn (IQP) for Black, creating a classic strategic battle where White tries to blockade and attack the weak pawn, while Black uses it as a springboard for an attack. This opening is perfect for strategic players who enjoy nuanced positional struggles and understanding pawn structures.",
+      "description": "White opts for a fianchetto with 6.g3, aiming the light-squared bishop along the long diagonal at the d5-knight and Black's queenside. The tension between the d4- and c5-pawns is usually resolved soon: an exchange on d4 leaves a symmetrical structure in which White's g2-bishop is strong, while Nxd5 exd5 followed by dxc5 can leave Black with an isolated d-pawn. It is a nuanced positional struggle, perfect for strategic players who enjoy understanding pawn structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75009,10 +75009,10 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White: Fianchetto the bishop to g2, blockade the d4 square, pressure the d5 pawn, and trade pieces to exploit the IQP in the endgame.",
-        "Black: Use the d5 pawn to support piece activity, develop an attack on the kingside, and use the open files for counterplay.",
+        "White: Fianchetto the bishop to g2, castle, and use the long diagonal against the d5-knight and b7; exchanges on d5 and c5 can leave Black an isolated d-pawn to blockade on d4.",
+        "Black: Develop with ...Nc6, ...Be7 and ...O-O, keep the d5-knight centralised, and choose the right moment to exchange on d4 and free the game.",
         "White: Control the c-file and target Black's queenside structure.",
-        "Black: Create threats against the white king, often by placing a knight on e4 and using a bishop on g4."
+        "Black: Neutralise the long-diagonal pressure with ...Nc6, ...b6 and ...Bb7, and look for active piece play in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:10:30.036Z"
@@ -75027,7 +75027,7 @@
     "name": "QGD: Semi-Tarrasch, 6.g3 Nc6",
     "scid": "D41c",
     "analysis_json": {
-      "description": "The Semi-Tarrasch with 6.g3 is a modern and highly theoretical response, leading to a strategically complex middlegame. The game typically revolves around an Isolated Queen's Pawn (IQP) for Black, creating a classic dynamic imbalance. White aims to blockade and pressure the weak pawn, while Black uses the resulting space and piece activity to generate an attack. This opening is perfect for strategic players who enjoy navigating double-edged positions with clear, long-term plans.",
+      "description": "The Semi-Tarrasch with 6.g3 Nc6 is a flexible, theoretical line. After 7.Bg2 Black chooses between 7...cxd4, leading to symmetrical structures where White's g2-bishop exerts pressure, and 7...Be7 8.O-O O-O, after which 9.Nxd5 exd5 10.dxc5 Bxc5 gives Black an isolated d-pawn. White aims to use the fianchetto bishop on the long diagonal, while Black relies on active, harmonious development. It suits strategic players who enjoy long-term plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75070,8 +75070,8 @@
         "Piece Activity as Compensation"
       ],
       "common_plans": [
-        "White: Complete development with Bg2 and O-O, blockade the d5 pawn (often with a knight on d4), exchange pieces to reach a favorable endgame, and target the d5-pawn.",
-        "Black: Use active pieces and central space to build a kingside attack, prepare the ...d5-d4 pawn break to dissolve the weakness, and avoid simplifying exchanges that favor White."
+        "White: Complete development with Bg2 and O-O, pressure the d5-knight and Black's queenside along the long diagonal, and, if Black ends up with an isolated d-pawn, blockade it and exchange pieces.",
+        "Black: Complete development with ...Be7 and ...O-O, keep the knights active, and neutralise the g2-bishop, for example with ...b6 and ...Bb7, or exchange on d4 for active piece play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:10:47.117Z"
@@ -75086,7 +75086,7 @@
     "name": "QGD: Semi-Tarrasch, 6.g3 Nc6 7.Bg2 Be7",
     "scid": "D41c",
     "analysis_json": {
-      "description": "The Semi-Tarrasch Defense is a strategically rich and highly respected response to the Queen's Gambit. By playing an early ...c5, Black challenges the center but avoids the isolated queen's pawn typical of the main Tarrasch, leading to a more solid pawn structure. White's fianchetto setup with g3 and Bg2 creates long-term pressure on the long diagonal, setting the stage for a subtle, maneuvering game where positional understanding and long-term planning are paramount. This opening is ideal for patient, strategic players who excel at accumulating small advantages and neutralizing their opponent's plans.",
+      "description": "The Semi-Tarrasch Defence is a strategically rich and highly respected response to the Queen's Gambit. By playing an early ...c5, Black challenges the centre but avoids the isolated queen's pawn typical of the main Tarrasch, leading to a more solid pawn structure. White's fianchetto setup with g3 and Bg2 creates long-term pressure on the long diagonal, setting the stage for a subtle, manoeuvring game where positional understanding and long-term planning are paramount. This opening is ideal for patient, strategic players who excel at accumulating small advantages and neutralising their opponent's plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75127,8 +75127,8 @@
         "Timely central pawn breaks (e4 for White)"
       ],
       "common_plans": [
-        "White: Castle, exert pressure on d5 with the Bg2, prepare the e2-e4 pawn break to open the center, and sometimes expand on the queenside with Rb1 and b4.",
-        "Black: Solidify the center, complete development with ...O-O and ...b6, challenge White's control with ...dxc4 followed by ...b5, and neutralize the pressure on the long diagonal."
+        "White: Castle, exert pressure on d5 with the Bg2, prepare the e2-e4 pawn break to open the centre, and sometimes expand on the queenside with Rb1 and b4.",
+        "Black: Complete development with ...O-O, ...b6 and ...Bb7, keep the d5-knight centralised, and neutralise the pressure on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:11:06.708Z"
@@ -75143,7 +75143,7 @@
     "name": "QGD: Semi-Tarrasch, 6.g3, Main Line",
     "scid": "D41d",
     "analysis_json": {
-      "description": "This main line of the Semi-Tarrasch leads to a strategically rich and complex middlegame, often revolving around an Isolated Queen's Pawn (IQP) for Black. White's fianchetto setup with g3 aims to exert long-term pressure on the center, while Black seeks dynamic counterplay and piece activity. This opening is perfect for players who enjoy a deep theoretical battle and excel at handling the nuances of both attacking with and playing against an IQP.",
+      "description": "This main line of the Semi-Tarrasch leads to a strategically rich and complex middlegame, often revolving around an Isolated Queen's Pawn (IQP) for Black after 9.Nxd5 exd5 10.dxc5 Bxc5. White's fianchetto setup with g3 aims to exert long-term pressure on the centre, while Black seeks dynamic counterplay and piece activity. This opening is perfect for players who enjoy a deep theoretical battle and excel at handling the nuances of both attacking with and playing against an IQP.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75185,10 +75185,10 @@
         "Dynamic Counterplay vs. Static Advantage"
       ],
       "common_plans": [
-        "White: Pressure the d5 pawn, control the d4 square, use the g2 bishop, and trade pieces to reach a favorable endgame.",
-        "Black: Use the d5 pawn to support piece activity, create kingside attacks, avoid simplifying exchanges, and use the open c and e-files.",
-        "White: Exchange Black's active pieces, particularly the knight on c6, to increase pressure on the d5-pawn.",
-        "Black: Prepare the d5-d4 pawn break at the opportune moment to dissolve the weakness and open lines for attack."
+        "White: After Nxd5 exd5 and dxc5, pressure Black's isolated d-pawn, control d4, use the g2-bishop and trade pieces for a favourable endgame; 9.e4 is the main alternative.",
+        "Black: If Black ends up with an isolated d-pawn, use it to support piece activity and kingside play, avoid simplifying exchanges, and use the open c-file and half-open e-file.",
+        "White: Exchange Black's active pieces to reduce Black's attacking chances and increase the pressure on an isolated d-pawn.",
+        "Black: With an isolated d-pawn, prepare its advance at the opportune moment to dissolve the weakness and open lines for attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:11:25.703Z"
@@ -75203,7 +75203,7 @@
     "name": "QGD: Semi-Tarrasch, 6.g3, Main Line, 9.e4",
     "scid": "D41e",
     "analysis_json": {
-      "description": "This mainline of the Semi-Tarrasch initiates a direct central confrontation, forcing Black to decide how to handle the knight on d5. The resulting positions frequently feature an Isolated Queen's Pawn (IQP) for Black, creating a strategically complex and double-edged game. This opening is perfect for players who enjoy deep strategic planning and understand the dynamic potential and inherent weaknesses of specific pawn structures.",
+      "description": "This main line of the Semi-Tarrasch strikes in the centre with 9.e4, forcing Black to decide how to handle the d5-knight: 9...Nxc3 10.bxc3 gives White a broad centre supported by the c3-pawn, while 9...Ndb4 keeps more tension. Both sides must understand the dynamic potential and the weaknesses of the resulting pawn structures, making it ideal for players who enjoy deep strategic planning.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75246,8 +75246,8 @@
         "Control of the d-file"
       ],
       "common_plans": [
-        "For White (against the IQP): Blockade the d5-pawn (often with Nd4), trade pieces to reach a favorable endgame, and exert pressure on the d-file.",
-        "For Black (with the IQP): Use the central space to build a kingside attack, avoid unnecessary piece exchanges, and prepare the ...d5-d4 pawn break to open lines and dissolve the weakness."
+        "For White: Use the broad centre after ...Nxc3 bxc3, support d4 and e4 with pieces, and look for a central pawn advance at the right moment.",
+        "For Black: Exchange on c3 or retreat the knight, then attack White's centre with ...cxd4, ...Bf6, and ...b6 and ...Bb7, avoiding passive positions."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:11:46.102Z"
@@ -75477,8 +75477,8 @@
         "Piece Activity as Compensation"
       ],
       "common_plans": [
-        "White aims to blockade the d5-pawn, often by placing a knight on the d4 outpost. White will then seek to exchange pieces to simplify the position and enter a favorable endgame where the IQP is a decisive weakness.",
-        "Black must play actively to justify the IQP. Plans include using the d-pawn to support a kingside attack, developing pieces to their most active squares (e.g., Bg4, Ne4), and, if possible, executing the ...d5-d4 pawn break to dissolve the weakness and open lines."
+        "White aims to blockade the d5-pawn, often by placing a knight on the d4 outpost. White will then seek to exchange pieces to simplify the position and enter a favourable endgame where the IQP is a decisive weakness.",
+        "Black must play actively to justify the IQP. Plans include using the d-pawn to support a kingside attack, developing pieces to their most active squares (e.g., ...Bg4, ...Re8 and ...Qb6), and, if possible, executing the ...d5-d4 pawn break to dissolve the weakness and open lines."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:13:32.872Z"
@@ -75493,7 +75493,7 @@
     "name": "QGD: Semi-Tarrasch, 6.g3, Main Line, 9.Nxd5 exd5 10.dxc5 Bxc5 11.Bg5",
     "scid": "D41j",
     "analysis_json": {
-      "description": "This line of the Semi-Tarrasch leads to a classic and strategically rich battle centered around an Isolated Queen's Pawn (IQP) for Black. White's fianchetto setup aims to restrain and blockade the d5-pawn, hoping to exploit it as a weakness in the long run. This opening is perfect for strategic players who enjoy a dynamic struggle with clear, opposing plans: White's positional pressure versus Black's active piece play and attacking potential.",
+      "description": "This line of the Semi-Tarrasch leads to a classic and strategically rich battle centred around an Isolated Queen's Pawn (IQP) for Black. White's fianchetto setup aims to restrain and blockade the d5-pawn, hoping to exploit it as a weakness in the long run. This opening is perfect for strategic players who enjoy a dynamic struggle with clear, opposing plans: White's positional pressure versus Black's active piece play and attacking potential.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75534,9 +75534,9 @@
         "Fianchetto Power"
       ],
       "common_plans": [
-        "White: Blockade the d5 pawn (often with a knight on d4), control the d-file, exchange minor pieces to reduce Black's attacking potential, and steer towards a favorable endgame.",
+        "White: Blockade the d5 pawn (often with a knight on d4), control the d-file, exchange minor pieces to reduce Black's attacking potential, and steer towards a favourable endgame.",
         "Black: Use the central space and active pieces to generate a middlegame attack, often on the kingside. Avoid premature exchanges and seek to create threats before the IQP becomes a static weakness.",
-        "White: Complete development with moves like b3, Bb2, and Rac1 to increase pressure on the center and challenge Black's active pieces.",
+        "White: Complete development with Rc1 and e3 or Qa4, increase the pressure on the d5-pawn and challenge Black's active pieces.",
         "Black: Prepare the d5-d4 pawn break at an opportune moment to open lines, challenge White's central control, and liquidate the potential weakness."
       ],
       "version": "1.0",
@@ -75917,7 +75917,7 @@
       "ct": "Queen's Gambit Declined, Semi-Tarrasch Defense"
     },
     "analysis_json": {
-      "description": "The Exchange Variation of the Semi-Tarrasch is a highly dynamic and theoretically significant line where White immediately challenges Black's central control. The resulting positions frequently feature an Isolated Queen's Pawn (IQP) for White, leading to a sharp, double-edged struggle. This opening is perfect for players who thrive on initiative, piece activity, and tactical complications, and are comfortable handling the strategic nuances of the IQP.",
+      "description": "In the Exchange Variation of the Semi-Tarrasch White answers ...Nxd5 with 6.e4, gaining time on the knight and, after 6...Nxc3 7.bxc3, building a broad pawn centre. Black attacks it with ...cxd4 and ...Bb4+, usually trading the dark-squared bishops, and relies on the queenside pawn majority in the long run. The play is sharp and double-edged, suiting players who enjoy initiative and piece activity.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -75958,10 +75958,10 @@
         "Transition to a favorable endgame"
       ],
       "common_plans": [
-        "White: Use the IQP to support a kingside attack, often with a piece on the e5-outpost, and execute the d4-d5 pawn break to open lines.",
-        "Black: Blockade the d4-pawn (often with a piece on d5), exchange minor pieces to reduce White's attacking potential, and target the IQP as a long-term weakness.",
-        "White: Develop rapidly, control the center, and use active pieces to create threats before the IQP can be targeted.",
-        "Black: Counterattack on the queenside and in the center, putting pressure on White's d4-pawn and c-file."
+        "White: Use the d4-e4 centre and space for a kingside attack, and advance a central pawn at the right moment to open lines.",
+        "Black: Exchange knights on c3, then attack White's centre with ...cxd4, ...Bb4+ and ...Nc6, trading pieces to reduce White's attacking potential and aiming for an endgame where the queenside majority counts.",
+        "White: Develop rapidly, keep the centre protected, and use active pieces to create threats before Black can pressure the centre.",
+        "Black: Counterattack on the queenside and in the centre, putting pressure on White's d4-pawn and using the c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:15:53.855Z"
@@ -75981,7 +75981,7 @@
       "chronos": "QGD: Semi-Tarrasch, Kmoch variation"
     },
     "analysis_json": {
-      "description": "The Kmoch Variation of the Semi-Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position, a hallmark of deep strategic chess. White gains a space advantage and open lines for their pieces, often fueling a middlegame attack, while Black aims to blockade the d4-pawn, exchange pieces, and exploit its inherent weakness in the endgame. This opening is perfect for strategic players who enjoy maneuvering and executing long-term plans based on a fundamental pawn structure.",
+      "description": "The Kmoch Variation of the Semi-Tarrasch main line, 11.Bb5, puts the bishop on b5 instead of c4. White keeps the broad d4-e4 centre and a space advantage with attacking chances, while Black aims to pressure the centre with pieces and use the queenside pawn majority in the long run. It suits strategic players who enjoy long-term plans based on a fundamental pawn structure.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -76023,9 +76023,9 @@
       ],
       "common_plans": [
         "White: Use the central space to build a kingside attack, often involving pieces on the e and c-files and a timely d4-d5 pawn push to open lines.",
-        "Black: Establish a firm blockade on the d5-square, exchange pieces to reduce White's attacking potential, and apply pressure to the weak d4-pawn.",
+        "Black: Pressure White's d4- and e4-pawns with pieces, question the b5-bishop with ...a6, and exchange pieces to reduce White's attacking potential.",
         "White: The specific move 11. Bb5 prepares to control the queenside, restrain Black's ...b6, and maintain flexibility for the bishop.",
-        "Black: Develop queenside counterplay with moves like ...a6 and ...b5, or challenge White's control with ...Bd7 and placing rooks on the c and d-files."
+        "Black: Develop queenside counterplay with ...a6 to question the b5-bishop, or ...Bd7 to offer its exchange, and put the rooks on the c- and d-files."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:16:47.669Z"
@@ -132559,7 +132559,7 @@
     "name": "Queen's Gambit Declined: Semi-Tarrasch Defense",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The Semi-Tarrasch Defense is a dynamic and strategically rich response to the Queen's Gambit, often arising from English or Reti move orders. Black accepts a potentially isolated queen's pawn in exchange for free and active piece development, leading to a complex middlegame. This opening is perfect for players who enjoy a blend of strategic planning and dynamic counter-attack, and who are comfortable handling positions with a static weakness in return for the initiative.",
+      "description": "The Semi-Tarrasch Defence often arises from English or Réti move orders, as here. The tension between the c4/d4 and c5/d5 pawns is usually released by cxd5, when Black recaptures with the knight to avoid an isolated d-pawn and keeps a solid, flexible structure in return for a little less space. White's planned fianchetto with Bg2 will add long-term pressure on the long diagonal. It suits players who enjoy a blend of strategic planning and active piece play.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -132600,10 +132600,10 @@
         "Control of Key Squares (d4, e5)"
       ],
       "common_plans": [
-        "For Black: Use open files for active rooks, establish a knight on the e4 outpost, and generate a kingside attack to compensate for the IQP.",
-        "For White: Blockade the d5 pawn (often with Nd4), exchange pieces to transition into a favorable endgame, and exert pressure on the d5-pawn weakness.",
-        "For Black: The d5-d4 pawn push to liquidate the weakness and open lines for the pieces.",
-        "For White: Control the d4 square, develop the fianchettoed bishop on g2 to pressure the center, and prepare to exploit the weak d5 pawn in the long run."
+        "For Black: When White releases the tension with cxd5, recapture on d5 with the knight, develop with ...Be7 and ...O-O, use the d5-knight and the c-file actively, and meet the g2-bishop's pressure with ...b6 or ...Bf6.",
+        "For White: Release the tension with cxd5, complete the fianchetto with Bg2 and castle, and use the long diagonal against Black's queenside; e4 can follow later to gain central space.",
+        "For Black: Keep the option of ...cxd4 to half-open the c-file and free the position.",
+        "For White: Develop the bishop to g2 to pressure the centre, castle, and, if exchanges leave Black with an isolated d-pawn, blockade and attack it in the long run."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:11:24.581Z"

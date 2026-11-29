@@ -1,10 +1,10 @@
 # Plan reference check
 
-1050 references on 825 of 12377 pages fail the check and show as plain text.
+1000 references on 786 of 12377 pages fail the check and show as plain text.
 
 - Plans: 41062, of which 5438 name no move, route, square or piece
-- References by kind: {"square":16835,"piece":16169,"move":55854,"route":8408}
-- References by result: {"now":71382,"on-board":15217,"later":9617,"invalid":1050}
+- References by kind: {"square":16858,"piece":16190,"move":55899,"route":8384}
+- References by result: {"now":71459,"on-board":15241,"later":9631,"invalid":1000}
 
 ## Most viewed flagged pages (views from 2026-11-01.json)
 
@@ -64,12 +64,14 @@
   - `dxc4`: No piece can play dxc4 here, now or after the plan's earlier moves
 - **D35 QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Ne4** (0 views)
   - `e4`: No piece can play e4 here, now or after the plan's earlier moves
-- **D36 QGD: Exchange, 6.Qc2 Be7 7.Nf3 O-O** (0 views)
-  - `...f5-f4`: One step of ...f5-f4 can't be played here
-- **D36 QGD: Exchange, Main Line, 9.Nge2 Re8 10.O-O** (0 views)
-  - `f1-g3`: One step of f1-g3 can't be played here
-- **D36 QGD: Exchange, Main Line, 9.Nge2 Re8 10.O-O Nf8** (0 views)
-  - `...e5`: No piece can play e5 here, now or after the plan's earlier moves
-- **D36 Queen's Gambit Declined: Exchange Variation, Reshevsky Variation** (0 views)
-  - `b4`: No piece can play b4 here, now or after the plan's earlier moves
-  - `...e5`: No piece can play e5 here, now or after the plan's earlier moves
+- **D41 QGD: Semi-Tarrasch, 6.e4, Main Line** (0 views)
+  - `c5`: No piece can play c5 here, now or after the plan's earlier moves
+- **D41 QGD: Semi-Tarrasch, 6.g3** (0 views)
+  - `d5 pawn`: There is no pawn on d5, or on its way
+  - `d5 pawn`: There is no pawn on d5, or on its way
+- **D41 QGD: Semi-Tarrasch, 6.g3 Nc6** (0 views)
+  - `d5 pawn`: There is no pawn on d5, or on its way
+  - `d5-pawn`: There is no pawn on d5, or on its way
+  - `...d5-d4`: One step of ...d5-d4 can't be played here
+- **D41 QGD: Semi-Tarrasch, 6.g3 Nc6 7.Bg2 Be7** (0 views)
+  - `...dxc4`: No piece can play dxc4 here, now or after the plan's earlier moves

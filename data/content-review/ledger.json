@@ -15820,5 +15820,65 @@
     "verdict": "fixed",
     "contentHash": "ef3667c070775e7d",
     "notes": "White plan 1 had Qf2 onto White's own f2-pawn; Black plan 2 an ...Na5-c4 route, now ...Na5 hitting the c4-bishop. British spelling."
+  },
+  "rnbqkb1r/pp3ppp/4p3/2pn4/3P4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "e92d4023de455e1f",
+    "notes": "Overview and plans gave Black a d5-pawn and an IQP straight away, but Black's d-pawn was exchanged on move 5 and the d5-square holds a knight; rewritten around the long diagonal and the c5/d4 tension."
+  },
+  "r1bqkb1r/pp3ppp/2n1p3/2pn4/3P4/2N2NP1/PP2PP1P/R1BQKB1R w KQkq - 1 7": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "9735071d74239cf2",
+    "notes": "Same error: a Black d5-pawn and ...d5-d4 that do not exist; rewritten around 7...cxd4 or 7...Be7 and the IQP that 9.Nxd5 exd5 10.dxc5 can create."
+  },
+  "r1bqk2r/pp2bppp/2n1p3/2pn4/3P4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 3 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "c65a565a23507ec9",
+    "notes": "Black plan 2 had ...dxc4 with no Black d-pawn; rewritten. British spelling."
+  },
+  "r1bq1rk1/pp2bppp/2n1p3/2pn4/3P4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 5 9": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "d8ce88a755866581",
+    "notes": "Plans pressed and advanced a d5-pawn that only appears after 9.Nxd5 exd5; made conditional on that exchange. British spelling."
+  },
+  "r1bq1rk1/pp2bppp/2n1p3/2pn4/3PP3/2N2NP1/PP3PBP/R1BQ1RK1 b - - 0 9": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "1ca85d9f6a70c906",
+    "notes": "Overview and plans treated 9.e4 as giving Black an IQP (it gives White a broad centre after ...Nxc3 bxc3) and had ...d5-d4 with no Black d-pawn. Rewritten."
+  },
+  "r1bq1rk1/pp3ppp/2n5/2bp4/8/5NP1/PP2PPBP/R1BQ1RK1 w - - 0 11": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "e7c1e5ab70390e13",
+    "notes": "Black plan 2 had ...Ne4 (no knight can reach e4). British spelling."
+  },
+  "r1bq1rk1/pp3ppp/2n5/2bp2B1/8/5NP1/PP2PPBP/R2Q1RK1 b - - 1 11": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "194c0d6857adf0ed",
+    "notes": "White plan 3 had Bb2 with the dark-squared bishop already on g5. British spelling."
+  },
+  "r1bqkb1r/pp3ppp/2n1pn2/2pp4/2PP4/2N2NP1/PP2PP1P/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "bc6d24108bc87010",
+    "notes": "Overview said Black accepts an IQP and plans had ...d5-d4 into White's d4-pawn; reviewer rejected a first fix placing the bishop on g2 too early and calling the c-file open. Rewritten."
+  },
+  "rnbqkb1r/pp3ppp/4p3/2pn4/3PP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "5862ec537b4f08cc",
+    "notes": "Overview and plans called the d4-e4 centre an IQP and pushed d4-d5 into the d5-knight. Rewritten."
+  },
+  "rnbq1rk1/pp3ppp/4p3/1B6/3PP3/5N2/P2Q1PPP/R3K2R b KQ - 2 11": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "4462ea52c6162043",
+    "notes": "Overview called the Kmoch an IQP position (White has the d4-e4 centre); Black plan 2 blockaded a d4-pawn that is not isolated, plan 4 had ...b5 onto the bishop's square; reviewer rejected a first overview with a false ...b6/Bc6 tactic (the b8-knight covers c6)."
   }
 }

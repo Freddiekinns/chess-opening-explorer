@@ -283,4 +283,4 @@ independent reviewer before commit; notes per page are in
 | 2026-11-29 20:32 | 1     | 10    | 10 / 0 / 0                  | 34 / 0 | none (batch 2026-11-29-17) |
 | 2026-11-29 20:36 | 1     | 10    | 10 / 0 / 0                  | 31 / 1 (fixed, re-accepted) | none (batch 2026-11-29-18) |
 | 2026-11-29 20:37 | 1     | 10    | 10 / 0 / 0                  | 33 / 0 | none (batch 2026-11-29-19) |
-| 2026-11-29 20:39 | 1     | 10    | 9 / 0 / 1                   | 27 / 6 (4 fixed and re-accepted; 1 plan rejected twice, reverted to old text) | none; 1 skip added (batch 2026-11-29-20); `npm run test:all` passed via the verifier agent after batch 2026-11-29-15 (1,203 Jest, 819 Vitest) |
+| 2026-11-29 20:39 | 1     | 10    | 9 / 0 / 1                   | 40 / 6 (4 fixed and re-accepted; 1 plan rejected twice, reverted to old text; the batch commit misstates this as 27 / 6) | none; 1 skip added (batch 2026-11-29-20); `npm run test:all` passed via the verifier agent after batch 2026-11-29-15 (1,203 Jest, 819 Vitest) |

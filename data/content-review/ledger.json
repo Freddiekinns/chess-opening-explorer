@@ -348,10 +348,10 @@
     "notes": "Style brief audit (queens-gambit-declined-chigorin-defense, researched 2026-10-04): 10 claims, 1 wrong and fixed in #171, 0 unverifiable."
   },
   "rnbqkb1r/ppp2ppp/4pn2/3P4/3P4/2N5/PP2PPPP/R1BQKBNR b KQkq - 0 4": {
-    "reviewedAt": "2026-10-11",
-    "verdict": "ok",
-    "contentHash": "897807ad31931542",
-    "notes": "Style brief audit (queens-gambit-declined-exchange-variation, researched 2026-10-03): 7 claims, 0 wrong, 0 unverifiable."
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "c0a052da4b4fcf5e",
+    "notes": "Overview called the structure often symmetrical and ignored that Black has still to choose 4...exd5 or 4...Nxd5; rewritten. Plan 3 \"especially c4\" read as a move, reworded. British spelling."
   },
   "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 1 3": {
     "reviewedAt": "2026-10-11",
@@ -15466,5 +15466,59 @@
     "verdict": "fixed",
     "contentHash": "050a26271671aee7",
     "notes": "Overview called the structure symmetrical and missed the Elephant Trap (6.Nxd5? Nxd5! 7.Bxd8 Bb4+); both fixed. Black plan 2 (...a6 and ...b5) replaced by standard development; plan 3 \"particularly c4\" read as a move, reworded. British spelling."
+  },
+  "r1bqkb1r/pppn1ppp/5n2/3p2B1/3P4/2N1P3/PP3PPP/R2QKBNR b KQkq - 0 6": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "fc74e2d2124d1b5c",
+    "notes": "White plan 3 gave an impossible route Nge2-f1-g3; Black plan 4 put the bishop on b7 behind the c6-pawn; Black plan 2 (...a6, ...b5) replaced by standard development with ...Re8 before ...Nf8 (reviewer caught ...Nf8 after castling). British spelling."
+  },
+  "rnbqk2r/pp2bppp/2p2n2/3p4/3P1B2/2N2N2/PPQ1PPPP/R3KB1R b KQkq - 1 7": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "0313211829ca8233",
+    "notes": "Black plan 4 proposed ...g6 and ...Ng6 together (no knight can reach g6); rewritten around ...g6 preparing ...Bf5 against the c2-queen. Overview now explains that 7.Qc2 stops ...Bf5. British spelling."
+  },
+  "r1bqk2r/pp1nbppp/2p2n2/3p4/3P1B2/2N2N2/PPQ1PPPP/R3KB1R w KQkq - 2 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "b048340bb963ce6c",
+    "notes": "Overview called the Carlsbad structure symmetrical (and a first fix named an e3-pawn not yet played); Black plan 2 used ...h5 and ...Ng6-f4 (no knight on g6); plan 4 put the bishop on b7 behind c6. British spelling."
+  },
+  "r1bqkb1r/pp1n1ppp/2p2n2/3p4/3P4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "34a65aac1d02e270",
+    "notes": "Overview gave White a queenside majority (White has the minority) and Black an impossible ...e5 break; White plan 1 had Bg5 with the c1-bishop shut in by e3. Rewritten. British spelling."
+  },
+  "rnbqk2r/pp2bppp/2p2n2/3p2B1/3P4/2N1P3/PPQ2PPP/R3KBNR b KQkq - 0 7": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "c35fe5a5f8e74292",
+    "notes": "Overview and Black plan 2 relied on an impossible ...e5 break; White plan 4 aimed to prevent ...e5. Rewritten around ...Ne4, the e-file and the light-squared bishop. British spelling."
+  },
+  "rnbqr1k1/pp2bpp1/2p2n1p/3p4/3P3B/2NBP3/PPQ2PPP/R3K1NR w KQ - 4 10": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "24106cb567dd7955",
+    "notes": "Black plan 2 used an impossible ...e5 and ...Re8 already played; plan 4 had ...Nf8-e6 with no knight on f8 and \"control d6\"; White plan 3 used h5 and \"Bd3\". Rewritten. British spelling."
+  },
+  "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2NBP3/PPQ2PPP/R3K1NR b KQkq - 2 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "171018f076367158",
+    "notes": "Black plan 2 used an impossible ...e5; White plan 3 Ne2-f4 was ambiguous (Nge2). Black plan 2 then put ...Nf8 straight after castling; reviewer rejected, ...Re8 added first. British spelling."
+  },
+  "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2N1PN2/PPQ2PPP/R3KB1R b KQkq - 2 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "c2082734bf761530",
+    "notes": "Black plan 4 rerouted to ...Bg7 (the dark-squared bishop sits on e7, and the problem piece is the c8-bishop); rewritten. British spelling."
+  },
+  "rnbqk2r/pp2bp1p/2p2np1/3p2B1/3P4/2N1PN2/PPQ2PPP/R3KB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "959fb346e49a1db3",
+    "notes": "Overview had ...Bf8-g7 (the bishop is on e7); White plan 3 Nf3-e1 with the king still on e1, now after castling; Black plan 4 ...g5 with White's bishop on g5. British spelling."
   }
 }

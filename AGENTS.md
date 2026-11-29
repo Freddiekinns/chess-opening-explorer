@@ -58,6 +58,10 @@ session:
 ## Conventions
 
 - Conventional commits (`feat`/`fix`/`chore`/`docs`/`refactor`/`test`)
+- A PR that finishes an issue says `Closes #N` in its body; a partial one says
+  `Part of #N` and ticks what it finished in the issue's Done when. The keyword
+  only fires when the PR merges into `main`, so retarget a stacked PR first.
+  Merged work that never named its issue left #243 open after #245 shipped it.
 - British English in all user-facing copy (analyse, colour, practise as a verb)
 - Run `npm run format` before committing; Prettier owns formatting
 - Write code that reads like the surrounding code: match its comment density,

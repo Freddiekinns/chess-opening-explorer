@@ -79842,7 +79842,7 @@
       "chronos": "QGD semi-Slav: anti-Meran, Szabo variation"
     },
     "analysis_json": {
-      "description": "The Botvinnik Variation is one of the most complex and theoretically demanding openings in chess, leading to incredibly sharp, double-edged positions. White sacrifices a piece to shatter Black's kingside and launch a ferocious attack, while Black accepts the material and aims to weather the storm to convert the advantage. This opening is a true test of calculation and nerve, suited for deeply prepared, tactical players who thrive in chaotic, high-stakes battles.",
+      "description": "The Botvinnik Variation is one of the most complex and theoretically demanding openings in chess, leading to incredibly sharp, double-edged positions. White sacrifices a piece to shatter Black's kingside and launch a ferocious attack, while Black accepts the material and aims to weather the storm to convert the advantage. With 11.Qf3 White piles up on the pinned f6-knight instead of taking it at once with 11.exf6. This opening is a true test of calculation and nerve, suited for deeply prepared, tactical players who thrive in chaotic, high-stakes battles.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -79886,9 +79886,9 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Develop a kingside attack using the open lines and the power of the bishop pair, often castling queenside to use the h-pawn.",
+        "White: Complete development with Be2 and O-O-O, bring the rooks to the centre and attack the black king, which has little shelter on either wing.",
         "Black: Survive the initial attack by carefully defending the king, then untangle the queenside pieces to consolidate the material advantage.",
-        "White: Use the e5 pawn to cramp Black's position and create attacking vectors, targeting weak squares like b7 and d5.",
+        "White: Use the e5-pawn, the g5-bishop and the queen on f3 against the pinned f6-knight to win the piece back, while keeping Black's king stuck in the centre.",
         "Black: Challenge White's central control and use the open h-file for counterplay with the rook, aiming to trade pieces to simplify into a winning endgame."
       ],
       "version": "1.0",
@@ -80134,7 +80134,7 @@
       ],
       "common_plans": [
         "White: Sacrifice material for a central attack, exploit the pin on the f6-knight, and prevent Black from consolidating.",
-        "Black: Survive the initial onslaught with precise defense (e.g., ...h6, ...g5), use the extra pawn to create queenside counterplay, and aim to simplify into a favorable endgame."
+        "Black: Answer with 7...h6 8.Bh4 g5, accepting the piece sacrifice after 9.Nxg5 hxg5 10.Bxg5, then use the extra queenside pawns, with ...Bb7, ...Qb6 and ...c5, to build counterplay and aim for a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:34:25.087Z"
@@ -80315,10 +80315,10 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: Complete development with Be2 and 0-0-0, then launch a decisive attack on the h-file against the exposed black king, often using rooks and the queen.",
-        "Black: Develop the queenside rapidly with ...Qb6, ...a6, and ...c5-c4 to create a pawn avalanche. The fianchettoed bishop on b7 is a key piece, pressuring White's center and kingside.",
-        "White: Control the center, restrain Black's queenside expansion, and consolidate the extra pawn on g5.",
-        "Black: Create immediate threats against White's king to distract from the kingside weaknesses and prove that White's attack is unsound."
+        "White: Fianchetto with Bg2, win the piece back with exf6 and castle kingside, then open the centre with d4-d5 against the black king.",
+        "Black: Develop the queenside rapidly with ...Qb6, ...a6, and ...c5 to create a pawn avalanche. The fianchettoed bishop on b7 is a key piece, pressuring White's centre and kingside.",
+        "White: Keep the f6-knight pinned, regain the piece with exf6 at the right moment and keep the f6-pawn as a wedge in Black's position.",
+        "Black: Put the king on the queenside with ...Qb6 and ...O-O-O, and use the half-open h-file and the long diagonal once ...c5 opens it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:35:15.324Z"
@@ -80509,7 +80509,7 @@
     "name": "Semi-Slav: Botvinnik, Main Line, 12.g3 c5",
     "scid": "D44q",
     "analysis_json": {
-      "description": "The Botvinnik Variation is a hyper-sharp and incredibly complex line where both sides walk a tightrope. White sacrifices a piece to shatter Black's kingside, gaining a powerful passed pawn and attacking chances, while Black obtains the bishop pair and immense counterplay against White's center. This opening is a theoretical battleground suited for deeply prepared, tactical players who thrive in chaotic, double-edged positions.",
+      "description": "The Botvinnik Variation is a hyper-sharp and incredibly complex line where both sides walk a tightrope. White's piece sacrifice is returned with 11.exf6, leaving a wedge pawn on f6 and Black's king without shelter, while Black has a strong queenside pawn mass, the long diagonal for the b7-bishop and immense counterplay against White's centre after 12...c5. This opening is a theoretical battleground suited for deeply prepared, tactical players who thrive in chaotic, double-edged positions.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -80555,9 +80555,9 @@
       ],
       "common_plans": [
         "White: Fianchetto the bishop to g2, support the d4-pawn, and build an attack against the exposed Black king using the f6-pawn as a wedge.",
-        "Black: Use the bishop pair to create threats, undermine White's center with ...c5 and ...Qb6, and generate queenside counterplay.",
-        "White: Consolidate the kingside, often with Kh1, and prepare to meet Black's central pressure.",
-        "Black: Seek to trade pieces to alleviate the attack and transition into a favorable endgame where the bishop pair can shine."
+        "Black: Use the b7-bishop on the long diagonal, undermine White's centre with ...Qb6 and ...cxd4, and generate queenside counterplay.",
+        "White: Strike at once with 13.d5, opening lines against the black king before Black's queenside pawns roll, and complete development with Bg2 and O-O.",
+        "Black: Seek to trade pieces to alleviate the attack and transition into a favourable endgame where the queenside pawns can tell."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:36:31.812Z"
@@ -81266,7 +81266,7 @@
     "name": "Semi-Slav: 5.e3 Bd6",
     "scid": "D45b",
     "analysis_json": {
-      "description": "The 5...Bd6 variation of the Semi-Slav is a classical and ambitious system where Black immediately develops the light-squared bishop to an active post. This setup challenges White's central control and prepares for a dynamic middlegame, often revolving around the critical ...e5 pawn break. It's an opening for strategic players who enjoy complex positions that blend positional maneuvering with sharp, tactical possibilities.",
+      "description": "The 5...Bd6 variation of the Semi-Slav is a classical and ambitious system where Black immediately develops the dark-squared bishop to an active post. This setup challenges White's central control and prepares for a dynamic middlegame, often revolving around the critical ...e5 pawn break. It's an opening for strategic players who enjoy complex positions that blend positional manoeuvring with sharp, tactical possibilities.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -81307,10 +81307,10 @@
         "Battle of the light-squared bishops"
       ],
       "common_plans": [
-        "White's main plan involves developing with Bd3, Qc2, and O-O, controlling the e4-square to restrain Black's central ambitions. A key idea is to meet ...dxc4 with Bxc4, gaining space and activity.",
+        "White's main plan involves developing with Bd3, Qc2, and O-O, controlling the e4-square to restrain Black's central ambitions. A key idea is to recapture on c4 with the bishop if Black takes there, keeping a lead in development.",
         "Black aims to complete development with ...Nbd7 and ...O-O, preparing the central pawn break ...e5 to liberate their position and challenge White's control.",
-        "A frequent strategic battle occurs after the exchange ...Bxd3 Qxd3. Black will try to organize the ...e5 break, while White may prepare a queenside minority attack with b4-b5 to create a weakness on c6.",
-        "If Black captures on c4 (...dxc4), the game often transitions into structures resembling the Queen's Gambit Accepted, where White enjoys a space advantage and Black seeks counterplay against White's center."
+        "White may also exchange with cxd5 and, after ...exd5, start a queenside minority attack with b4-b5 against the c6-pawn, while Black looks for kingside play and the ...Ne4 outpost.",
+        "If Black captures on c4 (...dxc4), the game often transitions into structures resembling the Queen's Gambit Accepted, where White enjoys a space advantage and Black seeks counterplay against White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:40:18.944Z"
@@ -81391,7 +81391,7 @@
       "icsbot": "Normal Variation, Semi-Slav "
     },
     "analysis_json": {
-      "description": "The Semi-Slav Defense is a premier, highly respected response to the Queen's Gambit, blending the solidity of the Queen's Gambit Declined with the dynamic potential of the Slav. By playing ...Nbd7, Black prepares to resolve the classic 'problem' of the light-squared bishop by supporting a ...b5 pawn break, leading to incredibly rich and complex middlegames. This opening is perfect for the ambitious and well-prepared player who enjoys navigating both deep strategic waters and sharp tactical skirmishes.",
+      "description": "The Semi-Slav Defence is a premier, highly respected response to the Queen's Gambit, blending the solidity of the Queen's Gambit Declined with the dynamic potential of the Slav. By playing ...Nbd7, Black prepares to resolve the classic 'problem' of the light-squared bishop by supporting a ...b5 pawn break, leading to incredibly rich and complex middlegames. This opening is perfect for the ambitious and well-prepared player who enjoys navigating both deep strategic waters and sharp tactical skirmishes.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -81433,10 +81433,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...b5 pawn break to free the c8-bishop and gain queenside space, often followed by ...a6 and ...Bb7.",
-        "White: Choose between the Meran (6.Qc2) to meet ...b5 with dxc5, or the Anti-Meran (e.g., 6.Bd3) to develop rapidly and challenge Black in the center.",
-        "Black: Consolidate the center and use the solid pawn structure to launch counter-attacks or transition into a favorable endgame.",
-        "White: Control the e4-square, prevent Black's freeing maneuvers, and potentially launch a kingside attack if Black overcommits on the queenside."
+        "Black: After ...dxc4, prepare and execute the ...b5 pawn break to free the c8-bishop and gain queenside space, often followed by ...a6 and ...Bb7.",
+        "White: Choose between 6.Bd3, inviting the Meran (6...dxc4 7.Bxc4 b5), and the quieter Anti-Meran with 6.Qc2, which keeps the tension and prepares e3-e4.",
+        "Black: Consolidate the centre and use the solid pawn structure to launch counter-attacks or transition into a favourable endgame.",
+        "White: Control the e4-square, prevent Black's freeing manoeuvres, and potentially launch a kingside attack if Black overcommits on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:40:55.221Z"
@@ -81632,7 +81632,7 @@
     "name": "Semi-Slav: 6.Qc2 b6",
     "scid": "D45i",
     "analysis_json": {
-      "description": "This is a modern and highly flexible system within the Semi-Slav Defense, often leading to what is known as the 'Cambridge Springs' or 'Classical' setup for Black. By playing ...b6, Black prepares to fianchetto the light-squared bishop to b7, creating long-term pressure on White's center, particularly the e4 square. The resulting positions are strategically complex and nuanced, suiting players who enjoy deep strategic planning and maneuvering over immediate tactical clashes.",
+      "description": "With 6...b6 Black answers White's 6.Qc2 by preparing to fianchetto the light-squared bishop on b7, keeping the solid c6-d5-e6 centre and aiming to open the bishop's diagonal later with ...c5. The resulting positions are strategically complex and nuanced, suiting players who enjoy deep strategic planning and manoeuvring over immediate tactical clashes.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -81673,10 +81673,10 @@
         "Flexibility vs. Commitment"
       ],
       "common_plans": [
-        "White: Control the center, often by preparing a d4-d5 push or establishing a knight on e5, and develop the light-squared bishop to d3 or e2.",
+        "White: Develop the light-squared bishop to d3 or e2 and castle, then prepare the e3-e4 break or establish a knight on e5.",
         "Black: Complete the fianchetto with ...Bb7 to pressure e4, and prepare the ...c5 or ...e5 pawn breaks to challenge White's central setup.",
-        "White: Castle kingside and seek to neutralize the pressure on the long diagonal, sometimes initiating a kingside attack.",
-        "Black: Reroute the b8-knight (e.g., via f8) to support the center and prepare for piece exchanges that ease the position."
+        "White: Castle kingside and seek to neutralise the pressure on the long diagonal, sometimes initiating a kingside attack.",
+        "Black: Develop with ...Be7 or ...Bd6 and castle, then look for exchanges, for example with ...Ne4, that ease the position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:42:11.946Z"
@@ -82626,8 +82626,8 @@
       "common_plans": [
         "White: Continue the kingside expansion with Rg1 and h4, preparing to break with g5. Restrain Black's central counterplay (...e5) and use the space to launch an attack.",
         "Black: Solidify the kingside, complete development, and prepare a central counter-attack with ...e5. Alternatively, seek queenside counterplay with ...b5.",
-        "White: Maneuver the queen to the kingside (e.g., Qf2) to support the attack and control key squares.",
-        "Black: Trade pieces to relieve pressure, especially if White's attack becomes too dangerous, and aim for a more favorable endgame."
+        "White: Develop with Bd2 and castle queenside, so the kingside pawns can advance without exposing White's king.",
+        "Black: Trade pieces to relieve pressure, especially if White's attack becomes too dangerous, and aim for a more favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:47:49.297Z"
@@ -132678,7 +132678,7 @@
     "name": "Semi-Slav Defense: Chigorin Defense",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The Chigorin variation of the Semi-Slav, characterized by Black's ...Bd6, is a strategically complex and ambitious system. Unlike more passive setups, Black develops the light-squared bishop to an active post, preparing to challenge White's central control and often eyeing the kingside. The resulting middlegames are rich in maneuvering and long-term planning, revolving around White's attempt to achieve the e3-e4 pawn break and Black's efforts to counter it, making it ideal for strategic players who enjoy a deep, nuanced fight.",
+      "description": "The Chigorin variation of the Semi-Slav, characterised by Black's ...Bd6, is a strategically complex and ambitious system. Unlike more passive setups, Black develops the dark-squared bishop to an active post, preparing to challenge White's central control and often eyeing the kingside. The resulting middlegames are rich in manoeuvring and long-term planning, revolving around White's attempt to achieve the e3-e4 pawn break and Black's efforts to counter it, making it ideal for strategic players who enjoy a deep, nuanced fight.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -132718,10 +132718,10 @@
         "Kingside attack vs. Central control"
       ],
       "common_plans": [
-        "White: Achieve the central pawn break with e3-e4, often after castling and repositioning pieces (e.g., Ne1-f3) to support the advance.",
-        "Black: Prevent or control White's e4-break, often by preparing the counter-break ...e5 or by launching a kingside attack with moves like ...g5.",
+        "White: Achieve the central pawn break with e3-e4, either at once or after castling, often leading to exchanges on e4 that leave White with active bishops.",
+        "Black: Answer White's central break by capturing on e4 and exchanging pieces there, then free the position with the ...e5 counter-break.",
         "Black: Solve the problem of the light-squared bishop, typically by preparing ...b5 and developing it to b7 or a6 after an exchange on c4.",
-        "White: If Black commits to a kingside attack, White may counter in the center or on the queenside with moves like a3 and b4."
+        "White: Use the queen-and-bishop battery on the b1-h7 diagonal against h7, and gain queenside space with a3 and b4 if Black's play stalls."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:12:06.783Z"
@@ -132837,10 +132837,10 @@
         "Queenside space vs. Central influence"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...e5 pawn break, often preceded by ...a6. After ...e5, Black seeks to open lines for their active pieces and attack in the center.",
+        "Black: Prepare and execute the ...e5 pawn break, often preceded by ...a6. After ...e5, Black seeks to open lines for their active pieces and attack in the centre.",
         "White: Restrain Black's ...e5 break by controlling the center, often by playing e3-e4. White will exert pressure on the c-file and may seek to expand on the queenside with b2-b4.",
         "Black: Use the b-pawn to create queenside distractions and support the center, potentially advancing with ...b4.",
-        "White: Reposition the d3-bishop to a more useful square like c2 or e2 after central exchanges, improving its scope and solidifying the position."
+        "White: Use the queen-and-bishop battery on the b1-h7 diagonal: after e3-e4 and e4-e5 the f6-knight is driven away and h7 becomes a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:12:48.136Z"

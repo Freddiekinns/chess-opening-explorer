@@ -16000,5 +16000,65 @@
     "verdict": "fixed",
     "contentHash": "930078232ec8eda0",
     "notes": "Plan 1 had e2-e4 after e3; Black plan named White's e4 push as a Black move. Narrow fixes."
+  },
+  "r1bqkb1r/p2n1p2/2p1pn2/1p2P1B1/2pP4/2N2Q2/PP3PPP/R3KB1R b KQkq - 2 11": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "024b46d2099a84a4",
+    "notes": "Plan 3 called b7 a weak White target (Black's bishop goes there); plan 1 credited White with the bishop pair. Overview now names 11.Qf3; plans rewritten around the pin on f6."
+  },
+  "rnbqkb1r/p4ppp/2p1pn2/1p2P1B1/2pP4/2N2N2/PP3PPP/R2QKB1R b KQkq - 0 7": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "12c2d9d2e21dce03",
+    "notes": "Black plan had ...g5 while the g5-bishop stands there; now the 7...h6 8.Bh4 g5 main line. British spelling."
+  },
+  "r2qkb1r/pb1n1p2/2p1pn2/1p2P1B1/2pP4/2N3P1/PP3P1P/R2QKB1R w KQkq - 1 12": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "d4a261fe478dd165",
+    "notes": "Plan 2 had ...c5-c4 with Black's pawn already on c4; plan 1 had Be2 and O-O-O where White fianchettoes and castles short; plan 3 had an extra White pawn on g5 that is a bishop. Rewritten."
+  },
+  "r2qkb1r/pb1n1p2/4pP2/1pp3B1/2pP4/2N3P1/PP3P1P/R2QKB1R w KQkq - 0 13": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "5eab0af569c2cb8c",
+    "notes": "Plan 3 had Kh1 with the king uncastled on e1; plan 2 repeated ...c5 already played; overview gave Black the bishop pair and White a passed f6-pawn. Rewritten around 13.d5."
+  },
+  "rnbqk2r/pp3ppp/2pbpn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 1 6": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "e75c4e34c170d182",
+    "notes": "Overview called the d6-bishop light-squared; plan 3 built on ...Bxd3 Qxd3, which Black's locked c8-bishop cannot play. British spelling."
+  },
+  "r1bqkb1r/pp1n1ppp/2p1pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 1 6": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "9451028d041143da",
+    "notes": "Plan 2 swapped the Meran (6.Bd3) and the Anti-Meran (6.Qc2) and had dxc5 with no pawn on c5. British spelling."
+  },
+  "r1bqkb1r/p2n1ppp/1pp1pn2/3p4/2PP4/2N1PN2/PPQ2PPP/R1B1KB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "needs-research",
+    "contentHash": "3c8ca15498374194",
+    "notes": "Fixed: overview called the line a Cambridge Springs set-up; plan 1 pushed d4-d5 into the d5-pawn; plan 4 rerouted a b8-knight already on d7. Unresolved: plan 2 kept its old text after the reviewer rejected both rewrites; which break (...c5, ...e5 or ...dxc4 first) really opens the b7-bishop's diagonal here needs checking."
+  },
+  "r1bqk2r/pp1n1pp1/2pbpn1p/3p4/2PP2P1/2N1PN2/PPQ2P1P/R1B1KB1R w KQkq - 0 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "f40a4516a29c35bb",
+    "notes": "Plan 3 had Qf2, which the queen cannot reach; now Bd2 and O-O-O. British spelling."
+  },
+  "r1bqk2r/pp1n1ppp/2pbpn2/3p4/2PP4/2NBPN2/PPQ2PPP/R1B1K2R b KQkq - 5 7": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "2e9c0840b8337e05",
+    "notes": "Overview called the d6-bishop light-squared; plan 1 had a route Ne1-f3 for a knight already on f3; Black plan named White's e4 push as a Black move. British spelling."
+  },
+  "r2q1rk1/pb1n1ppp/2pbpn2/1p6/3P4/P1NBPN2/1PQ2PPP/R1B2RK1 b - - 2 11": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "58aefc83ffb69221",
+    "notes": "Plan 4 sent the d3-bishop to c2, where the queen stands (reviewer rejected a second version, which was rewritten and re-accepted). British spelling."
   }
 }

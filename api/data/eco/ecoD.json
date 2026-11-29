@@ -61234,7 +61234,7 @@
       ],
       "common_plans": [
         "White's Plan: Blockade the d5-pawn (often with Nd4), exchange pieces to reduce Black's attacking potential, and exploit the weak pawn in the endgame. Pressure on the d-file is a common theme.",
-        "Black's Plan: Use the active pieces and central space to launch a kingside attack. Avoid simplification and use the d-pawn to support outposts such as e4 for a knight. The initiative is paramount.",
+        "Black's Plan: Use the active pieces and central space to launch a kingside attack. Avoid simplification and use the d-pawn to support a knight outpost on e4. The initiative is paramount.",
         "White's Plan: After Be3, White often develops the queen to c2 or d3, connects rooks, and methodically increases pressure on the d5-pawn.",
         "Black's Plan: Develop the c8-bishop to e6 or g4, bring a rook to e8 and keep piece play going against the white king; once the d4-knight has gone, look to advance the d-pawn and open lines."
       ],
@@ -61469,7 +61469,7 @@
       ],
       "common_plans": [
         "White's Plan: Control the d4-square to blockade the IQP, exchange minor pieces to reduce Black's attacking potential, and exploit the d5-pawn as a weakness in the endgame.",
-        "Black's Plan: Use the active pieces and central space to generate kingside play, with the f8-bishop defending the king and the e-file rook active. Avoid premature exchanges, and once the d4-knight has gone, look to advance the d-pawn; after Nxc6 bxc6 Black gets a c6-d5 pawn pair and the half-open b-file."
+        "Black's Plan: Use the active pieces and central space to generate kingside play, with the f8-bishop defending the king and the e-file rook active. Avoid premature exchanges, and once the d4-knight has gone, look to advance the d-pawn; if White exchanges on c6, recapturing with the b-pawn gives Black a c6-d5 pawn pair and the half-open b-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:59:33.648Z"
@@ -61821,7 +61821,7 @@
       ],
       "common_plans": [
         "White's Plan: After ...Qxf6, win the isolated d5-pawn with Nxd5 and keep the pieces coordinated against Black's counterattack on the queenside and along the open c- and d-files.",
-        "Black's Plan: Recapture with ...Qxf6, and if White takes on d5, hit back with ...Qxb2 and bring the rooks to the open c- and d-files, using the bishop pair and active pieces as compensation."
+        "Black's Plan: Recapture with ...Qxf6, and if White takes on d5, hit back by taking the b2-pawn with the queen, then bring the rooks to the open c- and d-files, using the bishop pair and active pieces as compensation."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:01:28.440Z"
@@ -63080,7 +63080,7 @@
     "name": "QGD: Exchange, 5.Bg5 Be7",
     "scid": "D35i",
     "analysis_json": {
-      "description": "The Exchange Variation of the Queen's Gambit Declined sets the stage for a deep, strategic battle. By creating a symmetrical central pawn structure, White often initiates the famous 'Minority Attack' on the queenside, aiming to create long-term weaknesses. This opening is perfect for positional players who enjoy executing long-term plans and understanding subtle pawn structure nuances.",
+      "description": "The Exchange Variation of the Queen's Gambit Declined sets the stage for a deep, strategic battle. By exchanging on d5, White creates the Carlsbad pawn structure (White pawns on d4 and e3 against Black pawns on c6 or c7 and d5) and often initiates the famous 'Minority Attack' on the queenside, aiming to create long-term weaknesses. This opening is perfect for positional players who enjoy executing long-term plans and understanding subtle pawn structure nuances.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63124,7 +63124,7 @@
       "common_plans": [
         "For White, execute the Minority Attack with Rb1 and b2-b4-b5 to create a weakness on c6.",
         "For White, control the centre, particularly the e4 square, and develop pieces to support the queenside plan (e.g., Qc2, Bd3, Nge2).",
-        "For Black, neutralise White's queenside pressure and prepare to meet the b4-b5 advance.",
+        "For Black, neutralise White's queenside pressure, typically with ...c6, ...Nbd7 and ...O-O, and sometimes ...a5 so that White's b-pawn advance can be met by an exchange on b4.",
         "For Black, generate counterplay in the centre or on the kingside, often with piece play against the white king."
       ],
       "version": "1.0",
@@ -63554,7 +63554,7 @@
     "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3",
     "scid": "D35r",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined Exchange Variation leads to the famous Carlsbad pawn structure. The game takes on a highly strategic character, where long-term plans are more important than immediate tactics. White's primary idea is the 'minority attack' on the queenside (b4-b5), while Black seeks counterplay in the center or on the kingside. This opening is perfect for patient, strategic players who enjoy maneuvering and understanding deep positional concepts.",
+      "description": "This line of the Queen's Gambit Declined Exchange Variation leads to the famous Carlsbad pawn structure. The game takes on a highly strategic character, where long-term plans are more important than immediate tactics. White's primary idea is the 'minority attack' on the queenside (b4-b5), while Black seeks counterplay in the centre or on the kingside. This opening is perfect for patient, strategic players who enjoy manoeuvring and understanding deep positional concepts.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63596,9 +63596,9 @@
       ],
       "common_plans": [
         "White's Minority Attack: White plays Rb1, b4, and b5 to create a pawn weakness on c6.",
-        "Black's Central Counterplay: Black prepares and executes the ...e5 pawn break to challenge White's central control.",
-        "Black's Kingside Attack: Black can maneuver pieces towards the kingside (e.g., ...Ne4, ...f5) to launch an attack against the white king.",
-        "Prophylaxis and Maneuvering: Both sides carefully improve their piece placement, anticipating the opponent's plans and preparing for the transition to the endgame."
+        "Black's Central Counterplay: Black castles, brings a rook to the half-open e-file and reroutes the queen's knight with ...Nbd7-f8, keeping the ...c5 break in reserve.",
+        "Black's Kingside Attack: Black can manoeuvre pieces towards the kingside (e.g., ...Ne4, ...f5) to launch an attack against the white king.",
+        "Prophylaxis and Manoeuvring: Both sides carefully improve their piece placement, anticipating the opponent's plans and preparing for the transition to the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:09:58.604Z"
@@ -63613,7 +63613,7 @@
     "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Nbd7",
     "scid": "D35t",
     "analysis_json": {
-      "description": "The Exchange Variation of the Queen's Gambit Declined creates a symmetrical pawn structure, setting the stage for a deep strategic battle. White's primary plan is the 'Minority Attack' on the queenside (advancing the b-pawn to undermine Black's structure), while Black defends and seeks counterplay in the center or via a kingside attack. This opening is perfect for patient, strategic players who enjoy executing long-term plans and understanding subtle positional nuances.",
+      "description": "The Exchange Variation of the Queen's Gambit Declined creates the Carlsbad pawn structure, with White pawns on d4 and e3 against Black pawns on c6 and d5, setting the stage for a deep strategic battle. White's primary plan is the 'Minority Attack' on the queenside (advancing the b-pawn to undermine Black's structure), while Black defends and seeks counterplay in the centre or via a kingside attack. This opening is perfect for patient, strategic players who enjoy executing long-term plans and understanding subtle positional nuances.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -63655,9 +63655,9 @@
       ],
       "common_plans": [
         "White: Execute the Minority Attack with moves like Rb1 and b4-b5 to create a weakness on c6.",
-        "Black: Neutralize White's queenside pressure and prepare a central break or a kingside attack, often involving ...Ne4.",
-        "White: Control the center, often with Ne2-g3, and slowly improve the position before launching an attack.",
-        "Black: Use the semi-open e-file and the central pawn majority to generate counterplay."
+        "Black: Neutralise White's queenside pressure and prepare a central break or a kingside attack, often involving ...Ne4.",
+        "White: Control the centre, often with Nge2-g3, and slowly improve the position before launching an attack.",
+        "Black: Use the half-open e-file and the e4-square for a knight to generate counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:10:13.909Z"
@@ -63672,7 +63672,7 @@
     "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Nbd7 8.Nf3",
     "scid": "D35u",
     "analysis_json": {
-      "description": "The QGD Exchange Variation leads to the classic Carlsbad pawn structure, defining the strategic battle for the entire game. White aims to execute the 'Minority Attack' on the queenside (b4-b5) to create weaknesses, while Black seeks counterplay through a kingside attack or central breaks. This opening is perfect for strategic players who enjoy long-term planning, understanding pawn dynamics, and patiently outmaneuvering their opponent.",
+      "description": "The QGD Exchange Variation leads to the classic Carlsbad pawn structure, defining the strategic battle for the entire game. White aims to execute the 'Minority Attack' on the queenside (b4-b5) to create weaknesses, while Black seeks counterplay through a kingside attack or central breaks. This opening is perfect for strategic players who enjoy long-term planning, understanding pawn dynamics, and patiently outmanoeuvring their opponent.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63714,9 +63714,9 @@
       ],
       "common_plans": [
         "White: Execute the minority attack with Rb1 and b4-b5 to create a weakness on the c6-pawn.",
-        "White: Control the center, often preparing a well-timed Ne5 jump to challenge Black's key defenders.",
-        "Black: Prepare a kingside attack, often involving ...f5-f4 or transferring pieces to attack the white king.",
-        "Black: Neutralize White's queenside pressure and seek central counterplay, typically with the ...Ne4 break."
+        "White: Control the centre, often preparing a well-timed Ne5 jump to challenge Black's key defenders.",
+        "Black: Prepare kingside play with ...O-O, ...Re8, ...Nf8 and ...Ng6, or plant a knight on e4 supported by ...f5.",
+        "Black: Neutralise White's queenside pressure and seek central counterplay, typically by planting a knight on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:10:31.080Z"
@@ -63731,7 +63731,7 @@
     "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Nbd7 8.Nge2",
     "scid": "D35t",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined Exchange Variation leads to the famous Carlsbad pawn structure, setting the stage for a deep strategic battle. White's setup with Nge2 is flexible, often preparing a central push with f3-e4 or supporting a kingside attack, while also keeping the classic minority attack plan (b4-b5) in reserve. This opening is perfect for patient, strategic players who enjoy maneuvering their pieces to create and exploit long-term structural advantages.",
+      "description": "This line of the Queen's Gambit Declined Exchange Variation leads to the famous Carlsbad pawn structure, setting the stage for a deep strategic battle. White's setup with Nge2 is flexible, often preparing a central push with f3-e4 or supporting a kingside attack, while also keeping the classic minority attack plan (b4-b5) in reserve. This opening is perfect for patient, strategic players who enjoy manoeuvring their pieces to create and exploit long-term structural advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63772,10 +63772,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare the central break with f3 and e4, often after castling queenside.",
+        "White: Prepare the central break with f3 and e4, usually after castling kingside.",
         "White: Execute the minority attack on the queenside with Rb1, b4, and b5 to create a weakness on c6.",
-        "Black: Maintain a solid defensive structure, neutralize White's queenside pressure, and prepare for a central counter-break with ...e5.",
-        "Black: Develop counterplay on the kingside, sometimes by challenging White's bishop with ...h6 and ...g5."
+        "Black: Maintain a solid defensive structure, neutralise White's queenside pressure, and prepare counterplay with ...O-O, ...Re8 and ...Nf8, or a well-timed ...c5.",
+        "Black: Develop counterplay on the kingside, sometimes by questioning the g5-bishop with ...h6 and bringing the queen's knight round with ...Nd7-f8-g6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:10:45.736Z"
@@ -63790,7 +63790,7 @@
     "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Ne4",
     "scid": "D35s",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined Exchange Variation is a classical and deeply strategic battle. Black's key move, 7...Ne4, immediately challenges White's central setup, forcing a series of exchanges that aim to simplify the position and relieve the pressure of the Bg5 pin. The resulting positions are often balanced and require a profound understanding of positional nuances, making it ideal for strategic players who excel at maneuvering and long-term planning.",
+      "description": "In this line of the Queen's Gambit Declined Exchange Variation, Black answers 7.Bd3 with 7...Ne4, offering to trade the dark-squared bishops after Bxe7 Qxe7 and challenging the c3-knight. If the knights are exchanged on e4, Black recaptures with the d-pawn: the Carlsbad structure is gone, and Black gets an advanced e4-pawn that gains space but can become a target. With fewer pieces Black's position is easier to hold, so White has to play precisely to keep an edge. It suits patient, strategic players who are happy in simplified, manoeuvring positions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63833,8 +63833,8 @@
       "common_plans": [
         "White's Plan: Initiate a queenside minority attack with the advance of the b-pawn (b4-b5) to create a weakness on c6.",
         "White's Plan: Prepare a central break with f3 and e4 to challenge Black's solid structure.",
-        "Black's Plan: Neutralize White's initiative through timely piece exchanges, often aiming for a favorable endgame.",
-        "Black's Plan: Create counterplay against White's center or on the kingside after the central tension has been resolved."
+        "Black's Plan: Neutralise White's initiative through timely piece exchanges, often aiming for a favourable endgame.",
+        "Black's Plan: Create counterplay against White's centre or on the kingside after the central tension has been resolved."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:11:01.957Z"
@@ -64318,7 +64318,7 @@
     "name": "QGD: Exchange, 5.Bg5 Nbd7",
     "scid": "D35i",
     "analysis_json": {
-      "description": "This variation of the QGD Exchange leads to a deeply strategic and positional battle. By creating a symmetrical pawn structure, White often aims for the classic 'Minority Attack' on the queenside (b4-b5) to create weaknesses, while Black seeks counterplay in the center or on the kingside. This opening is perfect for patient, strategic players who enjoy executing long-term plans and understanding the nuances of pawn structure.",
+      "description": "This variation of the QGD Exchange leads to a deeply strategic and positional battle. After the exchange on d5 the Carlsbad pawn structure arises, and White often aims for the classic 'Minority Attack' on the queenside (b4-b5) to create weaknesses, while Black seeks counterplay in the centre or on the kingside. This opening is perfect for patient, strategic players who enjoy executing long-term plans and understanding the nuances of pawn structure. Note that the d5-pawn is not really hanging: 6.Nxd5? Nxd5! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 Kxd8 wins a piece for a pawn for Black, the well-known Elephant Trap.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -64360,8 +64360,8 @@
       ],
       "common_plans": [
         "White: Initiate the minority attack with Rb1 and b4-b5 to create a weak c6-pawn. Control the c-file and prepare a potential e4 pawn break.",
-        "Black: Neutralize the minority attack with moves like ...a6 and ...b5. Seek counterplay in the center with ...Ne4 or launch a kingside attack.",
-        "Both: Maneuver pieces to control key squares, particularly c4, c5, and e4, and carefully time pawn breaks.",
+        "Black: Complete development with ...c6, ...Be7 and ...O-O, then seek counterplay with ...Ne4 or a kingside build-up with ...Re8 and ...Nf8.",
+        "Both: Manoeuvre pieces to control key squares, particularly the c4-, c5- and e4-squares, and carefully time pawn breaks.",
         "Black: Solve the problem of the 'bad' light-squared bishop, often by trading it or activating it via the kingside."
       ],
       "version": "1.0",

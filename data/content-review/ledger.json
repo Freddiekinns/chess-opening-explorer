@@ -15318,10 +15318,10 @@
     "notes": "Plan 2 pushed ...d4 into the d4-knight; plan 4 called ...h6 a challenge to a pin that is not one. Fixed; British spelling."
   },
   "r1bq1rk1/pp2bpp1/2n2n1p/3p2B1/3N4/2N3P1/PP2PPBP/R2Q1RK1 w - - 0 11": {
-    "reviewedAt": "2026-11-23",
+    "reviewedAt": "2026-11-29",
     "verdict": "fixed",
-    "contentHash": "3d28a4394bf5284b",
-    "notes": "Plan 4 put the c8-bishop on b6/d6 and suggested ...Qh4 against the g3 fianchetto; rewrote around ...Be6/...Bg4 and ...Re8; plan 2 wrote Ne4 as a White move. British spelling."
+    "contentHash": "ca0c9b365928dceb",
+    "notes": "Black plan 2 named \"outposts such as e4\" (read as a pawn move); reworded as a knight outpost on e4."
   },
   "r1bq1rk1/pp2bpp1/2n2n1p/3p4/3N4/2N1B1P1/PP2PPBP/R2Q1RK1 b - - 1 11": {
     "reviewedAt": "2026-11-23",
@@ -15342,16 +15342,16 @@
     "notes": "Plan 2 pushed d5-d4 into the d4-knight; made conditional; British spelling."
   },
   "r1bqrbk1/pp3pp1/2n2n1p/3p4/3N4/2N1B1P1/PP2PPBP/2RQ1RK1 w - - 4 13": {
-    "reviewedAt": "2026-11-23",
+    "reviewedAt": "2026-11-29",
     "verdict": "fixed",
-    "contentHash": "d3504a1f9ee405f6",
-    "notes": "Plan 2 proposed ...Bf8-g7 with a pawn on g7 and ...d5-d4 into the knight; rewrote around the defending f8-bishop and Nxc6 bxc6. British spelling."
+    "contentHash": "306986af6d5aa4e9",
+    "notes": "Black plan 2 wrote Nxc6 bxc6 (a White move inside a Black plan); reworded as recapturing with the b-pawn after an exchange on c6."
   },
   "r2q1rk1/pp3ppp/2n1bB2/2bp4/8/2N2NP1/PP2PPBP/R2Q1RK1 b - - 0 11": {
-    "reviewedAt": "2026-11-23",
+    "reviewedAt": "2026-11-29",
     "verdict": "fixed",
-    "contentHash": "f0533f38fd4f1404",
-    "notes": "Overview and plans assumed ...gxf6 and a pawn on h6 (none); the main recapture is ...Qxf6, then Nxd5 Qxb2. Rewrote the overview and both plans."
+    "contentHash": "cff82d5f7077d3be",
+    "notes": "Black plan 2 wrote ...Qxb2 after White's Nxd5; reworded as taking the b2-pawn with the queen."
   },
   "r1b2rk1/pp3ppp/2n2q2/2bN4/3p4/5NP1/PP2PPBP/R2Q1RK1 b - - 1 12": {
     "reviewedAt": "2026-11-23",
@@ -15408,10 +15408,10 @@
     "notes": "Plan 3 had Bd3 and O-O with the e2-pawn blocking; plan 4 said controlling e5 restrains e4. Rewrote plans 1, 3 and 4 around e2-e4 hitting the d5-knight; British spelling."
   },
   "rnbqk2r/ppp1bppp/5n2/3p2B1/3P4/2N5/PP2PPPP/R2QKBNR w KQkq - 2 6": {
-    "reviewedAt": "2026-11-23",
+    "reviewedAt": "2026-11-29",
     "verdict": "fixed",
-    "contentHash": "241eb96c8e2587e3",
-    "notes": "Plan 1 wrote b4-b5 with the pawn still on b2; now b2-b4-b5; British spelling."
+    "contentHash": "954a3f0e28d398be",
+    "notes": "Overview called the Carlsbad structure symmetrical; corrected. Black plan 3 wrote White's b4-b5 inside a Black plan; rewritten around ...c6, ...Nbd7, ...O-O and ...a5."
   },
   "r1bqk2r/pppnbppp/5n2/3p2B1/3P4/2N1P3/PP3PPP/R2QKBNR w KQkq - 1 7": {
     "reviewedAt": "2026-11-23",
@@ -15430,5 +15430,41 @@
     "verdict": "fixed",
     "contentHash": "7d53bf2f61bb0149",
     "notes": "Plan 4 routed the bishop d7-e8-g6 through the king on e8; replaced with the standard ...Bf5 trade. Plan 1 b2-b4-b5; British spelling."
+  },
+  "rnbqk2r/pp2bppp/2p2n2/3p2B1/3P4/2NBP3/PP3PPP/R2QK1NR b KQkq - 2 7": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "18d9fc2673891aa2",
+    "notes": "Black plan 2 proposed an ...e5 break, impossible since Black's e-pawn was exchanged on d5; rewritten around the half-open e-file, ...Nbd7-f8 and ...c5. British spelling in the overview and plans 3-4."
+  },
+  "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2NBP3/PP3PPP/R2QK1NR w KQkq - 3 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "1240e854f92db7fe",
+    "notes": "Overview called the Carlsbad structure symmetrical; corrected. White plan 3 Ne2-g3 was ambiguous (Nge2-g3); Black plan 4 claimed a central pawn majority Black does not have (White has the central majority), now the e-file and e4-square. British spelling."
+  },
+  "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2NBPN2/PP3PPP/R2QK2R b KQkq - 4 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "2041146dbb636067",
+    "notes": "Black plan 3 used ...f5-f4 (no pawn on f5); rewritten as ...O-O, ...Re8, ...Nf8, ...Ng6 or a knight on e4 backed by ...f5. Plan 4 called ...Ne4 a break. British spelling."
+  },
+  "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2NBP3/PP2NPPP/R2QK2R b KQkq - 4 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "6a3f697d1d6b574b",
+    "notes": "Black plan 3 proposed an impossible ...e5; plan 4 used ...g5 with White's bishop on g5, now ...h6 and ...Nd7-f8-g6. White plan 1 said f3/e4 usually after castling queenside; the Botvinnik plan follows kingside castling. British spelling."
+  },
+  "rnbqk2r/pp2bppp/2p5/3p2B1/3Pn3/2NBP3/PP3PPP/R2QK1NR w KQkq - 3 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "needs-research",
+    "contentHash": "f13f8caa448ed831",
+    "notes": "Overview said 7...Ne4 relieves a Bg5 pin that did not exist and that the Carlsbad structure stays after exchanges on e4 (the recapture is ...dxe4); rewritten. Plan 2 (f3 and e4) flagged e4: two rewrites rejected by the reviewer (after f3 an exchange on e4 drops the e4-pawn to fxe4), old text kept and the reference added to the skips. needs-research: plan 2. British spelling in plans 3-4."
+  },
+  "r1bqkb1r/pppn1ppp/5n2/3p2B1/3P4/2N5/PP2PPPP/R2QKBNR w KQkq - 2 6": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "050a26271671aee7",
+    "notes": "Overview called the structure symmetrical and missed the Elephant Trap (6.Nxd5? Nxd5! 7.Bxd8 Bb4+); both fixed. Black plan 2 (...a6 and ...b5) replaced by standard development; plan 3 \"particularly c4\" read as a move, reworded. British spelling."
   }
 }

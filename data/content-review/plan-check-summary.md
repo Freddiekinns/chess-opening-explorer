@@ -1,10 +1,10 @@
 # Plan reference check
 
-1103 references on 864 of 12377 pages fail the check and show as plain text.
+1050 references on 825 of 12377 pages fail the check and show as plain text.
 
-- Plans: 41062, of which 5439 name no move, route, square or piece
-- References by kind: {"square":16783,"piece":16144,"move":55819,"route":8426}
-- References by result: {"now":71281,"on-board":15192,"later":9596,"invalid":1103}
+- Plans: 41062, of which 5438 name no move, route, square or piece
+- References by kind: {"square":16835,"piece":16169,"move":55854,"route":8408}
+- References by result: {"now":71382,"on-board":15217,"later":9617,"invalid":1050}
 
 ## Most viewed flagged pages (views from 2026-11-01.json)
 
@@ -62,14 +62,14 @@
 - **D05 Colle: 5.c3 Nc6 6.Nbd2 Bd6 7.O-O O-O** (0 views)
   - `e4`: No piece can play e4 here, now or after the plan's earlier moves
   - `dxc4`: No piece can play dxc4 here, now or after the plan's earlier moves
-- **D33 QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4** (0 views)
-  - `d4`: No piece can play d4 here, now or after the plan's earlier moves
-- **D33 QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4 Be7** (0 views)
-  - `d4`: No piece can play d4 here, now or after the plan's earlier moves
-  - `c6-pawn`: There is no pawn on c6, or on its way
-- **D33 QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4 Be7** (0 views)
-  - `d4`: No piece can play d4 here, now or after the plan's earlier moves
-- **D33 QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4 Be7** (0 views)
-  - `d4`: No piece can play d4 here, now or after the plan's earlier moves
-- **D33 QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4 Be7 9.O-O O-O 10.Be3** (0 views)
-  - `d4`: No piece can play d4 here, now or after the plan's earlier moves
+- **D35 QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Ne4** (0 views)
+  - `e4`: No piece can play e4 here, now or after the plan's earlier moves
+- **D36 QGD: Exchange, 6.Qc2 Be7 7.Nf3 O-O** (0 views)
+  - `...f5-f4`: One step of ...f5-f4 can't be played here
+- **D36 QGD: Exchange, Main Line, 9.Nge2 Re8 10.O-O** (0 views)
+  - `f1-g3`: One step of f1-g3 can't be played here
+- **D36 QGD: Exchange, Main Line, 9.Nge2 Re8 10.O-O Nf8** (0 views)
+  - `...e5`: No piece can play e5 here, now or after the plan's earlier moves
+- **D36 Queen's Gambit Declined: Exchange Variation, Reshevsky Variation** (0 views)
+  - `b4`: No piece can play b4 here, now or after the plan's earlier moves
+  - `...e5`: No piece can play e5 here, now or after the plan's earlier moves

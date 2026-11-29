@@ -5,6 +5,7 @@ const {
   getFamilyFromEco,
   getFamilyFromTitle,
   getFamiliesFromTitle,
+  isFamilyName,
   compareFamilies,
 } = require('./opening-families');
 const { loadChannelTiers, resolveTier } = require('./channel-tiers');
@@ -41,6 +42,13 @@ const DEFAULT_MATCHING_CONFIG = {
     variation_specific: 25,
     sub_variation_miss: -40,
     family_mismatch_moderate: -30,
+    // A video about one variation, shown on the page of the whole opening
+    root_page_variation_video: -40,
+    root_page_introduction: 30,
+    creator_repeat: -20,
+    // Ceiling of the view-count bonus; kept under the specificity swing so an
+    // audience can reorder like-for-like videos but never outrank relevance
+    popularity_max: 20,
   },
   entertainment_channels: ['chess24', 'world chess', 'fide chess'],
   // Distinctive sub-variation names. A title containing any of these is a
@@ -92,6 +100,7 @@ const DEFAULT_MATCHING_CONFIG = {
     'pseudo',
     'reversed',
     'delayed',
+    'jobava',
   ],
 };
 
@@ -100,6 +109,83 @@ const DEFAULT_MATCHING_CONFIG = {
  * "Caro-Kann: 2.Nf3", "Scandinavian: 2...Qxd5 3.Nc3".
  */
 const MOVE_NOTATION_PATTERN = /\d+\.(?:\.\.)?\s*[a-zA-Z]/;
+
+/**
+ * Names the scid-style page names spell without their umlaut. Titles write
+ * "Sämisch" and "Grünfeld", so until these were folded the 182 "Saemisch"
+ * pages could not be named by any title.
+ */
+const SPELT_OUT_UMLAUTS = /gruenfeld|saemisch|jaenisch|loewenthal|huebner|moeller/g;
+
+/**
+ * Names players use that no ECO alias source carries. The ECO calls 1.d4 d5
+ * 2.Nc3 Nf6 3.Bf4 the "Rapport-Jobava System"; titles call it the Jobava
+ * London, so its videos went to the London System pages and none to its own.
+ * ("jobava" is also a variation modifier, which keeps them off the London.)
+ * They count in titles only: Naroditsky's descriptions all cross-link
+ * "Bortnyk and Naroditsky's Jobava London", puzzle videos included.
+ */
+const COMMON_NAMES = [[/\brapport-jobava\b/i, ['Jobava London']]];
+const TITLE_ONLY_NAMES = new Set(
+  COMMON_NAMES.flatMap(([, names]) => names.map((n) => n.toLowerCase()))
+);
+
+/**
+ * Words that cannot tell one opening from another at the front of a page
+ * name: "Indian Defense: …" sits inside "Old Indian Defense" and "King's
+ * Indian Defense", "Queen's Pawn Game: …" inside half the d4 titles.
+ */
+const SHARED_NAME_WORDS = new Set([
+  'the',
+  'defense',
+  'defence',
+  'opening',
+  'game',
+  'attack',
+  'gambit',
+  'system',
+  'variation',
+  'kings',
+  'queens',
+  'pawn',
+  'knight',
+  'knights',
+  'indian',
+  'english',
+  'modern',
+  'old',
+  'neo',
+  'semi',
+  'open',
+]);
+
+/** Page-name words that connect or place a line rather than name it. */
+const CONNECTING_NAME_WORDS = new Set([
+  'with',
+  'main',
+  'line',
+  'base',
+  'position',
+  'setup',
+  'early',
+  'black',
+  'white',
+  'accepted',
+  'declined',
+]);
+
+/** Videos one creator can have on a page before `creator_repeat` applies. */
+const CREATOR_SLOTS = 2;
+
+/** "10-Minute Chess Openings", "…Explained in 20 Minutes": a timed primer. */
+const TIMED_PRIMER = /\b\d+[- ]minutes?\b/;
+
+/** How a title says it introduces an opening rather than explores a line. */
+const INTRODUCTION_TITLE =
+  /\b(?:introduction|intro|learn|beginners?|basics|crash course|how to play)\b|\b\d+[- ]minutes?\b/;
+
+/** Series in which the creator plays a game, whatever the episode's title promises. */
+const PLAYED_GAME_SERIES = /\bspeedrun\b|\btraining games?\b|\brating ladder\b|\barena\b/;
 
 /**
  * New FEN-based Video Matching System
@@ -179,6 +265,7 @@ class VideoMatcher {
       .toLowerCase()
       .normalize('NFD')
       .replace(/[̀-ͯ]/g, '')
+      .replace(SPELT_OUT_UMLAUTS, (word) => word.replace(/[aou]e/, (pair) => pair[0]))
       .replace(/\bacc\.?(?=\s|$)/g, 'accelerated');
   }
 
@@ -336,6 +423,168 @@ class VideoMatcher {
   }
 
   /**
+   * The families a title names, cached: the family path asks this once per
+   * video and page, which is millions of times in a rematch.
+   */
+  titleFamilies(title) {
+    if (!this.titleFamilyCache) this.titleFamilyCache = new Map();
+    let families = this.titleFamilyCache.get(title);
+    if (!families) {
+      families = getFamiliesFromTitle(title);
+      this.titleFamilyCache.set(title, families);
+    }
+    return families;
+  }
+
+  /**
+   * The variations of this page that the title names in full, as
+   * space-joined words: ['najdorf'], ['accelerated dragon']. Words the page
+   * shares with its own family are left out, or "Sicilian Defense: Old
+   * Sicilian" would make every Sicilian title a variation video.
+   */
+  namedVariationSegments(title, opening) {
+    const name = opening.name || '';
+    const colonIndex = name.indexOf(':');
+    if (colonIndex === -1) return [];
+
+    const familyWords = name
+      .slice(0, colonIndex)
+      .split(/[\s.\-']+/)
+      .map((word) => this.normalizeForMatch(word));
+    // "King's Indian Attack: Sicilian Variation" is a line of that opening, but
+    // a title saying "Sicilian" has named its own family, not that line
+    const titleFamilyWords = this.titleFamilies(title).flatMap((family) => family.split('_'));
+    return this.getVariationSegments(name)
+      .map((words) => words.filter((word) => word.length > 5 && !familyWords.includes(word)))
+      .filter(
+        (words) =>
+          words.length > 0 &&
+          !words.every((word) => titleFamilyWords.includes(word.replace(/'/g, ''))) &&
+          words.every((word) => this.findPhrase(title, word, name) === 'match')
+      )
+      .map((words) => words.join(' '));
+  }
+
+  /**
+   * Distinctive variation names in a title that no page had to confirm:
+   * short ones the segment rule skips (Kan, Evans, Morra). A keyword that is
+   * only the title's own family (Grünfeld, Benoni) is not a variation of it,
+   * nor is the first half of a double-barrelled name (Nimzowitsch-Larsen).
+   */
+  keywordVariations(title) {
+    const familyWords = this.titleFamilies(title).flatMap((family) => family.split('_'));
+    return (this.config.specific_variation_keywords || [])
+      .filter((keyword) => this.matchesTerm(title, keyword) && !title.includes(`${keyword}-`))
+      .map((keyword) => this.normalizeForMatch(keyword))
+      .filter((keyword) => !keyword.split(/[\s-]+/).every((word) => familyWords.includes(word)));
+  }
+
+  /**
+   * Decide each video's level, and demote variation videos on root pages.
+   *
+   * A video is a 'variation' video when its title names a line: a full
+   * variation segment of some page it matched, or a variation keyword. Every
+   * other matched video is an 'overview'. The level belongs to the video, not
+   * the pair, because the family shelf and every root page need the same
+   * answer; before it existed the Sicilian Defense root page showed ten
+   * sub-variation lectures and no overview, since any title containing
+   * "Sicilian Defense" scored the same 80 there.
+   *
+   * On a page with no variation of its own, a video about a line the page's
+   * name does not cover takes `root_page_variation_video`. "The Evans Gambit"
+   * is not demoted on the Evans Gambit page, only on the Italian Game's. The
+   * videos left are the ones about the opening as a whole, and among those an
+   * introduction takes `root_page_introduction`: a root page is where someone
+   * meets the opening, and a speedrun game outranked every primer there.
+   *
+   * On a variation page, a video that names lines, none of them the page's,
+   * is dropped: "Caro-Kann: Advance Variation" has no place on the Exchange
+   * Variation's page, however well the family matches.
+   *
+   * @param {Array} matches            pairs from the scoring loop; each carries
+   *                                   `named_variations` and a shared `video`
+   * @param {Map<string,Object>} openings  opening id → opening, aliases parsed
+   * @returns {Array} the matches still at or above the threshold
+   */
+  applyVideoLevels(matches, openings) {
+    const namedByVideo = new Map();
+    for (const match of matches) {
+      let named = namedByVideo.get(match.video_id);
+      if (!named) {
+        named = new Set(this.keywordVariations((match.video.title || '').toLowerCase()));
+        namedByVideo.set(match.video_id, named);
+      }
+      for (const segment of match.named_variations || []) named.add(segment);
+    }
+
+    const weights = this.config.weights;
+    const covers = (page) => (line) => line.split(/[\s-]+/).every((word) => page.includes(word));
+    return matches.filter((match) => {
+      const named = [...namedByVideo.get(match.video_id)];
+      match.video.level = named.length > 0 ? 'variation' : 'overview';
+
+      // A line is the page's own under its name or an alias
+      const opening = openings.get(match.opening_id) || {};
+      const name = opening.name || '';
+      const page = this.normalizeForMatch([name, ...(opening.aliases || [])].join(' '));
+      if (name.includes(':')) {
+        // A lecture on other lines of the family: the title names lines and
+        // none of them is this page's
+        return named.length === 0 || named.some(covers(page));
+      }
+
+      if (named.every(covers(page))) {
+        // An introduction to this page's opening: the title names the family
+        // and the page is that family's own, or the title carries the page's
+        // name. "Panno System" has no colon either, and a King's Indian primer
+        // is not an introduction to it; nor is "Popular Beginner Openings",
+        // matched on its description, an introduction to the Italian Game.
+        const title = this.normalizeForMatch(match.video.title);
+        const namesFamily = this.titleFamilies(title).includes(opening.family);
+        if (
+          this.isIntroduction(title) &&
+          ((namesFamily && isFamilyName(name, opening.family)) ||
+            this.matchesTerm(title, this.normalizeForMatch(name)))
+        ) {
+          match.match_score += weights.root_page_introduction;
+        }
+        return true;
+      }
+
+      // Views were added to a video that had already qualified; they must not
+      // be what keeps a demoted one
+      match.match_score += weights.root_page_variation_video;
+      return (
+        match.match_score - this.popularityBonus(match.video.view_count) >=
+        this.config.min_match_score
+      );
+    });
+  }
+
+  /**
+   * A title that introduces an opening: "Learn the Caro-Kann Defense |
+   * 10-Minute Chess Openings", "Introduction to the Slav Defense". Speedrun
+   * and training-game episodes use the same words ("Beginner To Master", "If
+   * you wanna learn the Queen's Gambit, analyze this game") for a played game.
+   */
+  isIntroduction(title) {
+    return INTRODUCTION_TITLE.test(title) && !PLAYED_GAME_SERIES.test(title);
+  }
+
+  /**
+   * Bonus for a proven audience: 0 below 10k views, rising with each order of
+   * magnitude to `popularity_max` at about 3M. Only ever added to a video that
+   * already cleared the threshold, so views reorder matches and never make one.
+   */
+  popularityBonus(viewCount) {
+    if (!viewCount || viewCount <= 10000) return 0;
+    return Math.min(
+      this.config.weights.popularity_max,
+      Math.round((Math.log10(viewCount) - 4) * 8)
+    );
+  }
+
+  /**
    * Rank order within one opening: score, then how much of the variation the
    * title names, then proven popularity, then recency.
    *
@@ -363,6 +612,43 @@ class VideoMatcher {
   }
 
   /**
+   * One page's matches in rank order, with a creator's third and later videos
+   * marked down by `creator_repeat` and the list ranked again.
+   *
+   * A page shows four videos. Three or more of them came from one channel on
+   * 36% of pages, mostly a run of speedrun episodes, while another creator's
+   * video a few points behind sat under the fold. The mark-down is the gap
+   * between a premium and a standard channel, so it only reorders near-equals,
+   * and it stops above the best video that names less of the page's variation:
+   * variety must not put a generic family video over a lecture on the line.
+   * It never takes a match under the threshold either.
+   *
+   * The score is changed, not the order alone, because the displayed order is
+   * re-derived from `match_score` in SQL.
+   */
+  spreadCreators(openingMatches) {
+    const ranked = [...openingMatches].sort((a, b) => this.compareMatches(a, b));
+    const penalty = this.config.weights.creator_repeat;
+    const seen = new Map();
+    for (const match of ranked) {
+      const creator = match.video.channel_id || match.video.channel_title;
+      if (!creator) continue;
+      const above = seen.get(creator) || 0;
+      seen.set(creator, above + 1);
+      if (above < CREATOR_SLOTS) continue;
+
+      const rank = match.variation_rank || 0;
+      const lesser = ranked.filter((other) => (other.variation_rank || 0) < rank);
+      const floor = Math.max(
+        this.config.min_match_score,
+        ...lesser.map((other) => other.match_score + 1)
+      );
+      match.match_score = Math.min(match.match_score, Math.max(match.match_score + penalty, floor));
+    }
+    return ranked.sort((a, b) => this.compareMatches(a, b));
+  }
+
+  /**
    * For opening names whose variation part is move notation (which can never
    * appear in a video title), return the family part for name matching.
    * "Scandinavian: 2.exd5" → "scandinavian"; "Sicilian: Najdorf" → null.
@@ -379,14 +665,55 @@ class VideoMatcher {
   }
 
   /**
+   * Whether the part of a page name before its colon can stand for a family
+   * in a title: at least two words, one of them its own.
+   */
+  isDistinctivePrefix(prefix) {
+    if (!prefix) return false;
+    const words = prefix.split(/[\s-]+/).map((word) => word.replace(/'/g, ''));
+    return words.length >= 2 && words.some((word) => word && !SHARED_NAME_WORDS.has(word));
+  }
+
+  /**
+   * Whether a title carries a word of its own from the page name: "Bird" for
+   * "Bird Opening", where the full name is never written out. Words that only
+   * connect or place a line ("London System Main Line with Black ...e6") name
+   * nothing, and "Winning with Positional Chess!" carries one of them.
+   */
+  titleNamesWordOf(title, openingName) {
+    return this.normalizeForMatch(openingName)
+      .split(/[^a-z]+/)
+      .some(
+        (word) =>
+          word.length >= 4 &&
+          !SHARED_NAME_WORDS.has(word) &&
+          !CONNECTING_NAME_WORDS.has(word) &&
+          this.phraseMatches(title, word, openingName)
+      );
+  }
+
+  /**
    * True when a title names a distinctive sub-variation (Najdorf, Dragon,
    * Alapin, …). Such videos are not generic family overviews, so they must not
    * blanket sibling move-notation pages via the family-part fallback — we can't
    * confirm a move-notation page IS that variation, so we don't guess.
    */
-  namesSpecificVariation(title) {
+  namesSpecificVariation(title, pageFamily, pagePrefix) {
+    // "Grünfeld", "Benoni" and "Nimzowitsch" are keywords and openings both:
+    // on a page of that family, or one filed under that name ("Nimzowitsch
+    // Defense: Kennedy Variation"), the word names the opening, not a line
+    const familyWords = [
+      ...(pageFamily ? pageFamily.split('_') : []),
+      ...(pagePrefix ? pagePrefix.split(/[\s-]+/) : []),
+    ];
     const keywords = this.config.specific_variation_keywords || [];
-    return keywords.some((keyword) => this.matchesTerm(title, keyword));
+    return keywords.some(
+      (keyword) =>
+        this.matchesTerm(title, keyword) &&
+        !this.normalizeForMatch(keyword)
+          .split(/[\s-]+/)
+          .every((word) => familyWords.includes(word))
+    );
   }
 
   /**
@@ -735,6 +1062,10 @@ class VideoMatcher {
     const colonIndex = openingName.indexOf(':');
     const familyPrefix =
       colonIndex === -1 ? null : this.normalizeForMatch(openingName.slice(0, colonIndex)).trim();
+    // The page's family from its ECO code, and the families the title names:
+    // the one vocabulary that does not depend on how the page is spelt
+    const pageFamily = getFamilyFromEco(opening.eco);
+    const videoFamilies = this.titleFamilies(title);
 
     for (const name of allNames) {
       const cleanName = name.toLowerCase().trim();
@@ -785,6 +1116,14 @@ class VideoMatcher {
         continue;
       }
 
+      // The same alias under another spelling: "King's Indian Defense" on a
+      // "King's Indian: Sämisch" page is not equal to the prefix, so it slipped
+      // the check above and seated every King's Indian video as a name match.
+      // 95% of those pages had videos; 22% had one naming their variation.
+      if (familyPrefix && cleanName !== openingName && isFamilyName(cleanName, pageFamily)) {
+        continue;
+      }
+
       // Exact match in title (highest priority). Boundary + modifier aware:
       // "accelerated dragon" never matches inside "hyperaccelerated dragon",
       // and "dragon variation" behind a foreign "accelerated" doesn't count.
@@ -796,7 +1135,11 @@ class VideoMatcher {
 
       // Exact match in content — recorded, not accepted yet, so a later
       // alias's title match still wins and the corroboration rule can run
-      if (!contentOnlyName && this.phraseMatches(videoContent, cleanName, opening.name)) {
+      if (
+        !contentOnlyName &&
+        !TITLE_ONLY_NAMES.has(cleanName) &&
+        this.phraseMatches(videoContent, cleanName, opening.name)
+      ) {
         contentOnlyName = cleanName;
       }
 
@@ -855,8 +1198,19 @@ class VideoMatcher {
     // 3-char floor) yields no segments at all, and treating that as a
     // family-level page let the very cross-links this rule exists to stop
     // straight back onto those pages.
+    //
+    // A played-game video's chapters and tags list the openings its games
+    // happened to reach ("1:49:41 Rapport-Jobava System - vs …"), one game in
+    // a 2.5-hour arena stream: it counts only when the title names the line,
+    // as "Be prepared for the Morris Countergambit!" does on a page whose
+    // name is too long to match outright, or names the opening even loosely,
+    // as Naroditsky's speedrun titles list their openings ("…, Bird").
     const isVariationPage = openingName.includes(':');
-    if (!hasNameMatch && contentOnlyName && (!isVariationPage || variationMatch.anyCleanWord)) {
+    const titleCorroborates = PLAYED_GAME_SERIES.test(title)
+      ? variationMatch.anyCleanWord ||
+        (!isVariationPage && this.titleNamesWordOf(title, openingName))
+      : !isVariationPage || variationMatch.anyCleanWord;
+    if (!hasNameMatch && contentOnlyName && titleCorroborates) {
       hasNameMatch = true;
       matchType = 'exact';
     }
@@ -896,6 +1250,16 @@ class VideoMatcher {
       }
     }
 
+    // The title names the page's family. The list above only fires when the
+    // page name contains its key verbatim, which "King's Indian", "Caro-Kann"
+    // and "Nimzo-Indian" never do (apostrophe, hyphen) and "QGD", "QGA" and
+    // "Gruenfeld" cannot: "QGD: …" pages were 5% covered beside "Sicilian: …"
+    // at 99%. On the family's own root page the family IS the name.
+    if (!hasNameMatch && pageFamily && videoFamilies.includes(pageFamily)) {
+      hasNameMatch = true;
+      matchType = isFamilyName(openingName, pageFamily) ? 'title_exact' : 'family';
+    }
+
     // Check common abbreviations (only for well-known openings, only in title)
     if (!hasNameMatch) {
       const abbreviations = this.getOpeningAbbreviations(openingName);
@@ -916,6 +1280,19 @@ class VideoMatcher {
         hasNameMatch = true;
         matchType = 'family';
       }
+    }
+
+    // A family with no detector ("Bishop's Opening", "Nimzowitsch Defense"):
+    // the title carries the name the page files its variation under, and
+    // names no family the detectors know, which would be its real subject
+    if (
+      !hasNameMatch &&
+      videoFamilies.length === 0 &&
+      this.isDistinctivePrefix(familyPrefix) &&
+      this.phraseMatches(title, familyPrefix, opening.name)
+    ) {
+      hasNameMatch = true;
+      matchType = 'family';
     }
 
     // ECO code matching - only if it's in title AND accompanied by other opening terms
@@ -956,7 +1333,7 @@ class VideoMatcher {
     if (
       matchType === 'family' &&
       openingName.includes(':') &&
-      this.namesSpecificVariation(title) &&
+      this.namesSpecificVariation(title, pageFamily, familyPrefix) &&
       !variationMatch.anyCleanWord
     ) {
       return 0;
@@ -966,8 +1343,6 @@ class VideoMatcher {
     // A title may name several openings (speedruns, comparison videos), so a
     // video is only rejected when EVERY family it names conflicts with the
     // page; otherwise the most compatible one decides the penalty.
-    const videoFamilies = getFamiliesFromTitle(title);
-
     if (videoFamilies.length > 0) {
       const familyMismatchPenalty = Math.min(
         ...videoFamilies.map((family) => this.getFamilyMismatchPenalty(family, opening.eco))
@@ -1104,6 +1479,13 @@ class VideoMatcher {
       'understanding',
       'principles',
       'concepts',
+      // How introductions are titled: "Learn the Caro-Kann Defense" (6.7M
+      // views) took the non-educational penalty and never reached a page
+      'learn',
+      'introduction',
+      'beginner',
+      'basics',
+      'crash course',
     ];
 
     const speedrunEducationalTerms = [
@@ -1116,7 +1498,8 @@ class VideoMatcher {
       'road to',
     ];
 
-    const hasStrongEducational = strongEducationalTerms.some((term) => title.includes(term));
+    const hasStrongEducational =
+      strongEducationalTerms.some((term) => title.includes(term)) || TIMED_PRIMER.test(title);
     const hasSpeedrunEducational = speedrunEducationalTerms.some((term) => title.includes(term));
     const isPremiumEducator = channelTier === 'premium';
 
@@ -1132,6 +1515,11 @@ class VideoMatcher {
       } else {
         score += weights.no_educational;
       }
+    }
+
+    // 8. Proven audience, for videos that qualified without it
+    if (score >= this.config.min_match_score) {
+      score += this.popularityBonus(video.view_count);
     }
 
     return Math.max(0, Math.round(score)); // Ensure non-negative scores
@@ -1156,10 +1544,24 @@ class VideoMatcher {
         if (err) reject(err);
         else {
           // Parse JSON aliases for each opening
-          const parsedOpenings = rows.map((opening) => ({
-            ...opening,
-            aliases: this.parseAliases(opening.aliases),
-          }));
+          const parsedOpenings = rows.map((opening) => {
+            const colonIndex = opening.name.indexOf(':');
+            const prefix =
+              colonIndex === -1
+                ? null
+                : this.normalizeForMatch(opening.name.slice(0, colonIndex)).trim();
+            return {
+              ...opening,
+              aliases: [
+                ...this.parseAliases(opening.aliases),
+                ...COMMON_NAMES.filter(([pattern]) => pattern.test(opening.name)).flatMap(
+                  ([, names]) => names
+                ),
+              ],
+              family: getFamilyFromEco(opening.eco),
+              prefix: this.isDistinctivePrefix(prefix) ? prefix : null,
+            };
+          });
           resolve(parsedOpenings);
         }
       });
@@ -1202,8 +1604,23 @@ class VideoMatcher {
       );
 
       // Smart pre-filtering: only check openings that might match (more restrictive)
+      const lowerTitle = video.title.toLowerCase();
+      const normalTitle = this.normalizeForMatch(lowerTitle);
+      const titleFamilies = this.titleFamilies(lowerTitle);
+
       const candidateOpenings = openings.filter((opening) => {
         const allNames = [opening.name, ...opening.aliases];
+
+        // The title names the page's family (mirrors the scorer's family path)
+        if (opening.family && titleFamilies.includes(opening.family)) {
+          return true;
+        }
+
+        // The title carries the name the page is filed under and names no
+        // family of its own (mirrors the scorer's prefix path)
+        if (opening.prefix && titleFamilies.length === 0 && normalTitle.includes(opening.prefix)) {
+          return true;
+        }
 
         // Move-notation names match on their family part (mirrors the scorer):
         // only generic family videos, never specific-variation ones
@@ -1211,7 +1628,7 @@ class VideoMatcher {
         if (
           familyPart &&
           videoContent.includes(this.normalizeForMatch(familyPart)) &&
-          !this.namesSpecificVariation(video.title.toLowerCase())
+          !this.namesSpecificVariation(video.title.toLowerCase(), opening.family)
         ) {
           return true;
         }
@@ -1279,6 +1696,7 @@ class VideoMatcher {
             video_id: video.id,
             match_score: score,
             variation_rank: this.variationEvidenceRank(video.title, opening),
+            named_variations: this.namedVariationSegments(lowerTitle, opening),
             video: videoForMatching,
           });
           actualMatches++;
@@ -1291,10 +1709,16 @@ class VideoMatcher {
       `   📊 Efficiency: ${totalChecks} opening checks (avg ${(totalChecks / candidateVideos.length).toFixed(1)} per video vs ${openings.length} without pre-filter)`
     );
 
+    // Overview or variation video, and what that costs on a root page
+    const levelledMatches = this.applyVideoLevels(
+      matches,
+      new Map(openings.map((opening) => [opening.id, opening]))
+    );
+
     // Select top videos per opening
     console.log('🔝 Selecting top videos per opening...');
     const openingGroups = {};
-    matches.forEach((match) => {
+    levelledMatches.forEach((match) => {
       if (!openingGroups[match.opening_id]) {
         openingGroups[match.opening_id] = [];
       }
@@ -1307,7 +1731,7 @@ class VideoMatcher {
     const uniqueVideos = new Set();
 
     Object.entries(openingGroups).forEach(([openingId, openingMatches]) => {
-      const topMatches = openingMatches.sort((a, b) => this.compareMatches(a, b)).slice(0, 10);
+      const topMatches = this.spreadCreators(openingMatches).slice(0, 10);
 
       console.log(
         `   📝 Opening ${openingId}: ${openingMatches.length} matches → selected top ${topMatches.length}`
@@ -1339,8 +1763,8 @@ class VideoMatcher {
           `
           INSERT OR REPLACE INTO videos (
             id, title, channel_id, channel_title, duration,
-            view_count, published_at, thumbnail_url, description, tags, created_at
-          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
+            view_count, published_at, thumbnail_url, description, tags, level, created_at
+          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
         `,
           [
             video.id,
@@ -1353,6 +1777,7 @@ class VideoMatcher {
             video.thumbnail_url,
             video.description || '',
             JSON.stringify(video.tags || []),
+            video.level,
           ],
           function (err) {
             if (err) reject(err);

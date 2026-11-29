@@ -1,10 +1,10 @@
 # Plan reference check
 
-1000 references on 786 of 12377 pages fail the check and show as plain text.
+968 references on 766 of 12377 pages fail the check and show as plain text.
 
-- Plans: 41062, of which 5438 name no move, route, square or piece
-- References by kind: {"square":16858,"piece":16190,"move":55899,"route":8384}
-- References by result: {"now":71459,"on-board":15241,"later":9631,"invalid":1000}
+- Plans: 41062, of which 5442 name no move, route, square or piece
+- References by kind: {"square":16871,"piece":16193,"move":55942,"route":8370}
+- References by result: {"now":71509,"on-board":15252,"later":9647,"invalid":968}
 
 ## Most viewed flagged pages (views from 2026-11-01.json)
 
@@ -66,12 +66,9 @@
   - `e4`: No piece can play e4 here, now or after the plan's earlier moves
 - **D41 QGD: Semi-Tarrasch, 6.e4, Main Line** (0 views)
   - `c5`: No piece can play c5 here, now or after the plan's earlier moves
-- **D41 QGD: Semi-Tarrasch, 6.g3** (0 views)
-  - `d5 pawn`: There is no pawn on d5, or on its way
-  - `d5 pawn`: There is no pawn on d5, or on its way
-- **D41 QGD: Semi-Tarrasch, 6.g3 Nc6** (0 views)
-  - `d5 pawn`: There is no pawn on d5, or on its way
-  - `d5-pawn`: There is no pawn on d5, or on its way
-  - `...d5-d4`: One step of ...d5-d4 can't be played here
-- **D41 QGD: Semi-Tarrasch, 6.g3 Nc6 7.Bg2 Be7** (0 views)
-  - `...dxc4`: No piece can play dxc4 here, now or after the plan's earlier moves
+- **D42 QGD: Semi-Tarrasch, 7.Bd3 Main Line, 10.Re1 Ncb4** (0 views)
+  - `d4-d5`: One step of d4-d5 can't be played here
+- **D42 QGD: Semi-Tarrasch, 7.Bd3 Main Line, 10.Re1 Nf6** (0 views)
+  - `Re1-e3-g3`: One step of Re1-e3-g3 can't be played here
+- **D42 QGD: Semi-Tarrasch, 7.Bd3 Main Line, 9.O-O O-O** (0 views)
+  - `d4-d5`: One step of d4-d5 can't be played here

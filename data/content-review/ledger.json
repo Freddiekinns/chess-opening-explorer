@@ -16480,5 +16480,65 @@
     "verdict": "fixed",
     "contentHash": "978fa143cc24dcf8",
     "notes": "Black plan targeted a c2-pawn that has gone; White plan claimed a central pawn majority White does not have. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/6p1/8/3p4/2P2NP1/P3PPBP/R1BQ1RK1 w - - 0 10": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "fa73250ceb73796f",
+    "notes": "Plan 1 pushed d4-d5 before White's recapture; plan 2 had ...Rc8 with the bishop on c8; plan 4 a Black minority attack. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/6p1/2Pn4/8/5NP1/PP2PPBP/RNBQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "88eb11948f219e38",
+    "notes": "Plan 4 targeted a d4-pawn that has gone (reviewer rejected the first rewrite, fixed and re-accepted). British spelling."
+  },
+  "r1bq1rk1/ppp1ppbp/1nn3p1/8/3P4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 4 9": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "96f1edc093901815",
+    "notes": "Plan 4 had ...Qa5 through the b6-knight; plan 3 rerouted the b1-knight already on c3; plan 2 kept ...c5 with the c6-knight in the way (reviewer rejection, fixed and re-accepted). British spelling."
+  },
+  "r1bq1rk1/pp2ppbp/1np3p1/n2P4/4P3/2N2NP1/PP3PBP/R1BQ1RK1 w - - 0 11": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "77b0d8cae2e674a0",
+    "notes": "Plan 4 had ...Nb7 onto Black's own b7-pawn; plan 3 drove the a5-knight with a3, which does not attack it; plan 1 had f4 behind the f3-knight (reviewer rejection, fixed and re-accepted). British spelling."
+  },
+  "r1bq1rk1/pp2ppbp/1np3p1/n2P2B1/4P3/2N2NP1/PP3PBP/R2Q1RK1 b - - 1 11": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "fa398d61dba40e7c",
+    "notes": "Plan 1 had Bxf6 with no piece on f6; plan 2 had the a5-knight go to b7, where Black's pawn stands; plan 3 controlled b5 with Rb1. British spelling."
+  },
+  "r1bq1rk1/ppp1ppbp/1nn3p1/8/3P4/2N1PNP1/PP3PBP/R1BQ1RK1 b - - 0 9": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "e12e5012d77ed4a2",
+    "notes": "Plan 1 had Be3 behind the e3-pawn; plan 3 had ...b5-b4 from b7; British spelling."
+  },
+  "r1bq1rk1/ppp2pbp/1nn3p1/4p3/3P4/2N1PNP1/PP3PBP/R1BQ1RK1 w - - 0 10": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "needs-research",
+    "contentHash": "66b0ba5f7c432add",
+    "notes": "Black plan corrected (...a5-b5 replaced). White plan 1 kept its old text: it has a c4-c5 break with no White c-pawn, and the reviewer rejected both rewrites (the d-file and the long diagonal are not open for White). Added to plan-fix-skips."
+  },
+  "rnbq1rk1/pp2ppbp/5np1/2p5/3P4/N1P2NP1/P3PPBP/R1BQ1RK1 w - - 0 9": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "8a4f36a82b7fc6f7",
+    "notes": "Overview said 7...c3 gives White doubled c-pawns (bxc3 leaves one c-pawn and an isolated a-pawn); plan 1 had the a3-knight go to e3. British spelling."
+  },
+  "r1bq1rk1/ppp1ppbp/2n2np1/8/2NP4/5NP1/PP2PPBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "cdad80c751162071",
+    "notes": "Plan 3 sent the c4-knight to d2; Black plan prepared ...c5 with the c6-knight in the way, and claimed the g7-bishop presses d4 through the f6-knight (reviewer rejection, fixed and re-accepted). British spelling."
+  },
+  "r2q1rk1/ppp1ppbp/2n2np1/3b4/2NP4/1P3NP1/P3PPBP/R1BQ1RK1 w - - 1 10": {
+    "reviewedAt": "2026-11-29",
+    "verdict": "fixed",
+    "contentHash": "bc72e141b01c1fc7",
+    "notes": "Plan 4 had ...Qc7 onto Black's own c7-pawn; plan 2 prepared ...c5 with the c6-knight in the way; overview credited Black with the bishop pair. British spelling."
   }
 }

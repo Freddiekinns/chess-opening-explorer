@@ -19564,5 +19564,65 @@
     "verdict": "fixed",
     "contentHash": "c590d6b51150d05d",
     "notes": "Plan 3 read f5 as a move; plan 2 gave ...e5 as the main plan instead of the Panno ...a6, ...Rb8, ...b5. British spelling."
+  },
+  "r1bq1rk1/1pp1ppbp/p1np1np1/8/2PPP3/2N1BP2/PP4PP/R1NQKB1R b KQ - 1 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "661c181ece7e3dfc",
+    "notes": "Overview did not say what 8.Nc1 is for (the knight heads for b3 or d3); plan 1 had a g4-h5 route. British spelling."
+  },
+  "1rbq1rk1/1pp1ppb1/p1np1np1/7p/2PPP2P/2N1BP2/PP1QN1P1/2KR1B1R b - - 1 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "51e3b5f0ff1b7875",
+    "notes": "Plan 4 had Nc1-d3 with the king on c1 and the knight on e2. British spelling."
+  },
+  "1rbq1rk1/2p1ppb1/p1np1npB/1p5p/2PPP2P/2N2P2/PP1QN1P1/2KR1B1R b - - 1 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "needs-research",
+    "contentHash": "9e0f6ae86912c1a2",
+    "notes": "needs-research: plan 3 (f3-f4 to bolster the centre) is vague, but two rewrites were rejected (the second because ...e5 covers f4 and Nf4 could not be confirmed as standard), so the old text stays with British spelling only. Plan 4 fixed: it had ...Kh7 against a g4 that the parser read as a black move. British spelling."
+  },
+  "1rbq1rk1/1pp1ppbp/p1np1np1/8/2PPP3/2N1BP2/PP1Q2PP/R1N1KB1R b KQ - 3 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "d6ecb854297af23b",
+    "notes": "Plan 1 had a g4-h4-g5 storm \"after Kh1\" and did not say what the c1-knight is for. British spelling."
+  },
+  "1rbq1rk1/1pp2pbp/p2p1np1/3Pp3/2PnP3/1NN1BP2/PP1Q2PP/R3KB1R b KQ - 2 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "0722d426ffd2ee70",
+    "notes": "Plan 1 had White play Nb3 that is already on the board; plan 2 kept a d4-outpost that is attacked twice; plan 3 rerouted a knight from f3, where White has a pawn; plan 4 called c4 backward. British spelling."
+  },
+  "1rbq1rk1/1pp1ppbp/p1np1np1/8/2PPP3/2N1BP2/PP1QN1PP/1R2KB1R b K - 3 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "1e8e316ffd57ed2f",
+    "notes": "Overview called 9.Rb1 a waiting move (it prepares b4); plan 1 castled long after Rb1 and used cxb5 the parser could not read. British spelling."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2N1BP2/PP4PP/R2QKBNR w KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "3bcf7dee519d5ac2",
+    "notes": "Plan 2 had ...f5-f4 with the f-pawn on f7. British spelling."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PPP3/2N1BP2/PP2N1PP/R2QKB1R w KQ - 2 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "18ad2c8fede8e8f6",
+    "notes": "Plan 4 had a d7-b6-c4 route into a white pawn; plan 1 had a g4-h4-h5 route. British spelling."
+  },
+  "r1bq1rk1/ppp2pbp/2np1np1/3Pp3/2P1P3/2N1BP2/PP2N1PP/R2QKB1R b KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "fb3ee6f4887702cc",
+    "notes": "Plan 2 had ...f4 before ...f5 and ignored the attacked c6-knight; plan 1 had an a4-b4-c5 route. British spelling."
+  },
+  "r1bq1rk1/ppp1npbp/3p1np1/3Pp3/2P1P3/2N1BP2/PP1QN1PP/R3KB1R b KQ - 2 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "9cfec5579b6575d2",
+    "notes": "Plan 4 had Qh2, which the queen cannot reach past the e2-knight. British spelling."
   }
 }

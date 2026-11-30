@@ -19096,5 +19096,65 @@
     "verdict": "fixed",
     "contentHash": "9b27f0c0c84e5821",
     "notes": "Plan 1 had ...exd5 with the e-pawn on e5 (it cannot capture on d5); plan 3 promised a passed a-pawn; plan 4 rerouted the d2-knight via f1 (rook there). British spelling."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "d12fedac23f1a622",
+    "notes": "Plan 2 had ...f5 and ...f4 with the f6-knight blocking the f-pawn; plan 1 made dxe5 create a target on d6. British spelling."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PP4/2N2NPP/PP2PPB1/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "77a326d5e4e597a0",
+    "notes": "Overview called ...Ng4 a pin; plan 4 read White's b4 and ...axb4 as Black's moves. British spelling."
+  },
+  "r1bqr1k1/pppn1pbp/3p1np1/4p3/2PP4/2N2NPP/PP2PPB1/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6d4218c6011cae5b",
+    "notes": "Plan 4 had a knight route through h7, where Black's pawn stands; plan 1 wrote b4 and c5 as one route. British spelling."
+  },
+  "r1bqr1k1/pppn1pbp/3p1np1/8/2PNP3/2N3P1/PP3PBP/R1BQ1RK1 w - - 1 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "c3871f0e4be170e0",
+    "notes": "Plan 3 had a malformed ...Nf8-e6 route; plan 1 had an a4-b4 route. British spelling."
+  },
+  "r1bqr1k1/ppp2pbp/3p1np1/2n5/2PNP3/2N3PP/PP3PB1/R1BQ1RK1 w - - 1 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "45be52a0a55a930a",
+    "notes": "Plan 1 had d4-d5 with a White knight on d4; plan 2 had ...a5-a4 challenging the c3-knight, which an a4-pawn does not attack. Reviewer rejected a first redraft of plan 2 (the b6-queen's line to d4 is blocked by the c5-knight); fixed. British spelling."
+  },
+  "r1bqr1k1/pp1n1pbp/2pp1np1/8/2PNP3/2N3PP/PP3PB1/R1BQ1RK1 w - - 1 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "341439282364064b",
+    "notes": "Plan 2 rerouted the f6-knight via f8 (that is the d7-knight's route). British spelling."
+  },
+  "r1b2rk1/pp1n1pbp/1qpp1np1/4p3/2PPP3/2N2NPP/PP3PB1/R1BQR1K1 b - - 2 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "e8942ec99cb81c54",
+    "notes": "Plan 1 had a knight route via f1 written as one step; plan 2 had ...exd4 attacking a d4-pawn that the capture removes; plan 3 had ...f5 behind the f6-knight. British spelling."
+  },
+  "r1b2rk1/pp1n1pbp/1qpp1np1/8/2PpP3/2N2NPP/PP3PB1/R1BQR1K1 w - - 0 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "ead87b891c31dacc",
+    "notes": "Plan 2 had impossible knight routes (...Ne8-c7-e6-c5, ...Nf8-e6-c5) and ...a5-a4 as one step. British spelling."
+  },
+  "r1b1r1k1/pp1n1pbp/1qpp1np1/8/2PNP3/2N3PP/PP3PB1/R1BQR1K1 w - - 1 12": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a68e2514535b47bc",
+    "notes": "Plan 2 had ...a5-a4 dislodging the c3-knight (an a4-pawn does not attack c3) and a malformed f8-e6 route. British spelling."
+  },
+  "r1b1r1k1/pp1n1pbp/1qpp1np1/4p3/2PPP3/2N2NPP/PP3PB1/R1BQR1K1 w - - 3 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "c2a283c7d8ba2e56",
+    "notes": "Plan 2 had ...exd5 with Black's e-pawn on e5; plan 3 had a knight on f1 that does not exist; plan 4 had ...a5-a4 as one step. British spelling."
   }
 }

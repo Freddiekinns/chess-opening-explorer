@@ -16840,5 +16840,65 @@
     "verdict": "fixed",
     "contentHash": "092bc5f456fba88c",
     "notes": "Plan 3 prepared b4 with no White b-pawn; plan 4 had ...Nb6 'attacking d4' and a knight route via f8, where the rook stands. British spelling."
+  },
+  "rnb2rk1/pp2ppbp/6p1/q1p5/3PP3/2P1BN2/P2Q1PPP/2R1KB1R b K - 5 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "cd5106510692eeb3",
+    "notes": "Plan 1's f2-f4-f5 attack runs into the f3-knight and it promised a passed d-pawn that Black's e7-pawn rules out; plan 4 recaptured on d4 'with the bishop'; plan 3 aimed at a c3-pawn. British spelling."
+  },
+  "rnb2rk1/pp2ppbp/6p1/8/3PP3/4BN2/P2K1PPP/2R2B1R b - - 0 12": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "64332ecd75d88c51",
+    "notes": "Plan 1 walked the king Ke2-f2 onto White's own f2-pawn; plan 2 wrote ...a6-b5 as a route; overview called the d2-king exposed in an endgame. British spelling."
+  },
+  "rnb2rk1/pp2ppbp/6p1/8/3PP3/4B3/P2N1PPP/2R1KB1R b K - 0 12": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "78d93b2d83e0a71e",
+    "notes": "Plan 1 developed two knights (only the d2-knight is left) and an f1-e3 route for a bishop. British spelling."
+  },
+  "rnb1k2r/pp2ppbp/6p1/q1p5/3PP3/2P1BN2/P2Q1PPP/R3KB1R b KQkq - 3 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "ad03f558dd1532cf",
+    "notes": "Plan 1's f4-f5 runs into the f3-knight; plan 3 met ...cxd4 with Nxd4 instead of cxd4; plan 2 played ...Rfd8 before Black has castled. British spelling."
+  },
+  "r1b1k2r/pp2ppbp/2n3p1/q1p5/3PP3/2P1BN2/P2Q1PPP/2R1KB1R b Kkq - 5 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "f0cc7fc7434b3ccc",
+    "notes": "Plan 1 prepared b4 with Rb1 (no White b-pawn, and the rook is on c1). British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/6p1/2p5/3PP3/2P2N2/P4PPP/1RBQKB1R w K - 2 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "0c980c4b131335f9",
+    "notes": "Plan 1's f4-f5 runs into the f3-knight and it expanded with a b-pawn that is gone; plan 3 'controlled the c-file' while both c-pawns block it. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/6p1/2p5/3PP3/2P2N2/P3BPPP/1RBQK2R b K - 3 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a08cf1a5098da4ee",
+    "notes": "Plan 1 used Rfd1 before castling, f4-f5 through the f3-knight, and a3-b4 with no b-pawn; now gives the Qa5+ Bd2 pawn sacrifice. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/6p1/8/3PP3/5N2/P3BPPP/1RBQK2R b K - 0 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "24fd8432ab939e63",
+    "notes": "Plan 2 pinned a c3-knight that was exchanged on move 5; plan 3 claimed a 4-v-3 majority (it is 2-v-1); plan 1 was generic. British spelling."
+  },
+  "r1bq1rk1/pp2ppbp/2n3p1/2p5/3PP3/2P2N2/P3BPPP/1RBQK2R w K - 4 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6843454bfe766725",
+    "notes": "Plan 1 'solidified with d5' and then pushed f4-f5 through the f3-knight and promised a passed d-pawn. British spelling."
+  },
+  "rnb2rk1/pp2ppbp/6p1/q1p5/3PP3/2P2N2/P3BPPP/1RBQK2R w K - 4 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "needs-research",
+    "contentHash": "592181d3a91048d3",
+    "notes": "Plan 1's f2-f4-f5 runs into the f3-knight, but two rewrites were rejected: the reviewer notes 10.O-O offering both the a2- and c3-pawns is the main move (10...Qxa2 the main reply, then 11.d5 or 11.Bd2 after ...Qxc3), and wants that stated precisely. Old text kept (British spelling only); reference added to the skips."
   }
 }

@@ -41973,7 +41973,7 @@
       ],
       "common_plans": [
         "White: Retreat with Bh4 and aim for e2-e4, developing with e3 or e4, Bd3 and Ne2 (the f3-pawn takes the knight's usual square), to cramp Black and launch an attack.",
-        "Black: Prevent or challenge White's e4-break with moves like ...d5 or ...c5, while creating counterplay on the queenside.",
+        "Black: Prevent or challenge White's central e-pawn advance with moves like ...d5 or ...c5, while creating counterplay on the queenside.",
         "White: After Bh4, prepare a kingside expansion with g4 to challenge Black's king position.",
         "Black: Once the bishop retreats to h4, play ...d5 and ...Nbd7, and recapture on d5 with a piece if White exchanges, easing the pressure of the bishop pair."
       ],
@@ -43482,7 +43482,7 @@
     "name": "Nimzo-Indian: Classical, Noa, 5.e3",
     "scid": "E34",
     "analysis_json": {
-      "description": "The Classical Noa Variation (5.e3) is a solid and strategic response to the Nimzo-Indian, steering the game into quieter, more positional waters. White solidifies the center and prepares for a slow development, while Black maintains pressure with the pin and challenges for central control. This opening is ideal for strategic players who enjoy maneuvering, understanding pawn structures, and accumulating small advantages in a complex middlegame.",
+      "description": "The Classical Noa Variation (5.e3) is a solid and strategic response to the Nimzo-Indian, steering the game into quieter, more positional waters. White solidifies the centre and prepares for a slow development, while Black maintains pressure with the pin and challenges for central control. This opening is ideal for strategic players who enjoy manoeuvring, understanding pawn structures, and accumulating small advantages in a complex middlegame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -43523,8 +43523,8 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Develop with Nf3, Bd3, 0-0, and prepare a central break with e4 or queenside expansion with a3 and b4.",
-        "Black: Challenge the center with ...c5, complete development, and use the pin on c3 to create weaknesses or gain time.",
+        "White: Develop with Nf3, Bd3 and O-O, and prepare a central break with e3-e4, or ask the b4-bishop to decide with a3.",
+        "Black: Challenge the centre with ...c5, complete development, and use the pin on c3 to create weaknesses or gain time.",
         "White: Resolve the central tension with cxd5, aiming to play against a potential Isolated Queen's Pawn (IQP).",
         "Black: If an IQP arises, use the open files and diagonals for active piece play and to generate an attack."
       ],
@@ -43640,9 +43640,9 @@
         "Queenless Middlegame"
       ],
       "common_plans": [
-        "White: Pressure the d5-pawn and the doubled f-pawns, often preparing a queenside expansion with a3 and b4.",
-        "Black: Utilize the f5-pawn to control the e4-square, develop pieces actively, and use the open e-file for the rook.",
-        "Both: Maneuver for control of the center and seek favorable piece trades to improve their position for the pure endgame."
+        "White: After 7...exf5, play against the doubled f-pawns, ask the b4-bishop to decide with a3, and develop with e3 and Bd3, where the bishop targets the front f-pawn.",
+        "Black: Recapture with 7...exf5; the front f-pawn then helps control the e4-square. Develop actively and use the half-open e-file for the rook.",
+        "Both: Manoeuvre for control of the centre and seek favourable piece trades to improve their position for the pure endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:14:21.026Z"
@@ -43664,7 +43664,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Noa Variation of the Classical Nimzo-Indian is a highly respected and solid system, leading to a strategically rich game. By exchanging pawns in the center, the game often takes on the character of a Queen's Gambit Declined, but with the unique Nimzo-Indian feature of Black's active bishop on b4. This opening is perfect for positional players who enjoy maneuvering, fighting for key squares like e4, and understanding subtle pawn structure nuances.",
+      "description": "The Noa Variation of the Classical Nimzo-Indian is a highly respected and solid system, leading to a strategically rich game. By exchanging pawns in the centre, the game often takes on the character of a Queen's Gambit Declined, but with the unique Nimzo-Indian feature of Black's active bishop on b4. This opening is perfect for positional players who enjoy manoeuvring, fighting for key squares like e4, and understanding subtle pawn structure nuances.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -43705,9 +43705,9 @@
         "Pressure on the c-file"
       ],
       "common_plans": [
-        "White: Play a3 to force a decision from the b4-bishop, develop with Bg5, e3, Nf3, and Bd3, aiming to control the center and build pressure on the c-file.",
-        "Black: Maintain control over the e4-square, often with a ...c5 pawn break. Complete development with ...Be7 and ...0-0, and consider a queenside minority attack with ...b5-b4.",
-        "White: If Black plays ...Bxc3+, recapture with Qxc3 to avoid doubled pawns and use the queen for central influence.",
+        "White: Play a3 to force a decision from the b4-bishop, develop with Bg5, e3, Nf3, and Bd3, aiming to control the centre and build pressure on the c-file.",
+        "Black: Keep control of the e4-square, often with ...Ne4 or a later ...c5 break, and complete development with ...O-O, ...Re8 and ...c6 or ...Nbd7.",
+        "White: If Black takes on c3, recapture with the queen to avoid doubled pawns and use the queen for central influence.",
         "Black: Decide whether to exchange on c3 to disrupt White's coordination or retreat the bishop (e.g., to e7 or a5) to preserve the piece."
       ],
       "version": "1.0",
@@ -43723,7 +43723,7 @@
     "name": "Nimzo-Indian: Classical, Noa, Exchange, 6.a3",
     "scid": "E35",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a strategically complex middlegame where White accepts doubled c-pawns in exchange for the long-term advantage of the bishop pair. The character of the game is a classic battle of static structure versus dynamic potential; Black aims to blockade the position and exploit the pawn weaknesses, while White seeks to use the two bishops to generate a kingside attack or central pressure. This opening is ideal for patient, strategic players who enjoy maneuvering and executing long-term plans.",
+      "description": "With 6.a3, White asks the b4-bishop to decide at once. After 6...Bxc3+ and a queen recapture, White has the bishop pair with an undamaged pawn structure, while Black relies on a solid Exchange Queen's Gambit pawn chain, quick development and the e4-square; 6...Be7 keeps the bishop instead. The game is a battle of the bishop pair against Black's development and central control. This opening is ideal for patient, strategic players who enjoy manoeuvring and executing long-term plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -43764,10 +43764,10 @@
         "Light-Square Control"
       ],
       "common_plans": [
-        "White: Use the bishop pair to launch a kingside attack, often with f2-f3 and g2-g4, or play for the e3-e4 pawn break to open the position.",
-        "Black: Restrain White's pieces, blockade the light squares (often with ...Ne4), and exert pressure against the weak c4-pawn.",
+        "White: Use the bishop pair, prepare f2-f3 and e2-e4 to open the position, or develop quietly with Bg5, e3 and Nf3.",
+        "Black: Restrain White's pieces, use the e4-square (often with ...Ne4), and develop quickly with ...O-O, ...Re8 and ...c6.",
         "White: Slowly improve the position, aiming to prove the bishop pair's superiority in an open endgame.",
-        "Black: Exchange pieces to diminish the power of the bishop pair and steer towards an endgame where White's pawn structure is a clear liability."
+        "Black: Exchange pieces to diminish the power of the bishop pair; White's pawns are sound, so Black's comfort lies in quick development and active pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:15:00.129Z"
@@ -43782,7 +43782,7 @@
     "name": "Nimzo-Indian: Classical, Noa, Exchange, 6.Bg5",
     "scid": "E35",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a strategically rich and complex middlegame, reminiscent of the Queen's Gambit Declined, Exchange Variation. White's key move, 6.Bg5, creates an immediate pin and challenges Black's central setup, aiming to generate a lasting initiative. The game revolves around subtle maneuvering, control of the e4-square, and the long-term consequences of the central pawn structure, making it ideal for strategic players who enjoy a deep theoretical battle.",
+      "description": "This variation of the Nimzo-Indian leads to a strategically rich and complex middlegame, reminiscent of the Queen's Gambit Declined, Exchange Variation. White's key move, 6.Bg5, creates an immediate pin and challenges Black's central setup, aiming to generate a lasting initiative. The game revolves around subtle manoeuvring, control of the e4-square, and the long-term consequences of the central pawn structure, making it ideal for strategic players who enjoy a deep theoretical battle.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -43823,10 +43823,10 @@
         "Queenside minority attack"
       ],
       "common_plans": [
-        "White aims to complete kingside development (Nf3, Bd3, O-O) and prepare the e3-e4 pawn break to seize central space and activate the light-squared bishop.",
+        "White aims to complete kingside development with e3, Bd3 and Nf3 or Nge2, castle, and later choose between a central break and a queenside minority attack.",
         "White often tries to maintain pressure on the f6-knight, forcing concessions or creating attacking chances on the kingside.",
-        "Black's primary plan is to neutralize the pin, typically with ...h6, and complete development while maintaining a solid structure.",
-        "A key counter-plan for Black is the queenside minority attack (...a6, ...b5-b4) to create weaknesses in White's pawn structure and generate counterplay."
+        "Black's primary plan is to neutralise the pin, typically with ...h6, and complete development while maintaining a solid structure.",
+        "Black: Meet White's pressure with quick development and the e4-square, often with ...h6, ...c5 or ...Nbd7 and ...Re8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:15:19.372Z"
@@ -43897,7 +43897,7 @@
     "name": "Nimzo-Indian: Classical, Noa, Exchange, 6.Bg5 h6",
     "scid": "E35",
     "analysis_json": {
-      "description": "The Nimzo-Indian Classical with 6.Bg5 h6 leads to a strategically profound and complex struggle. By exchanging on d5, White creates a symmetrical pawn structure similar to the Queen's Gambit Declined, often aiming for a queenside minority attack. Black's challenge to the bishop with ...h6 forces White to make a critical decision, setting the stage for a game where deep positional understanding, long-term planning, and precise execution are paramount. This opening is perfect for strategic players who enjoy maneuvering and fighting for subtle advantages in a rich, classical setting.",
+      "description": "The Nimzo-Indian Classical with 6.Bg5 h6 leads to a strategically profound and complex struggle. The exchange on d5 creates a Queen's Gambit Declined Exchange structure, where White often aims for a queenside minority attack. Black's challenge to the bishop with ...h6 forces White to decide between keeping the pin with Bh4 and taking on f6, setting the stage for a game where deep positional understanding, long-term planning, and precise execution are paramount. This opening is perfect for strategic players who enjoy manoeuvring and fighting for subtle advantages in a rich, classical setting.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -43938,9 +43938,9 @@
         "The Pin on f6"
       ],
       "common_plans": [
-        "White: Execute a queenside minority attack with the b-pawn (b2-b4-b5) to create a weakness on c6.",
-        "White: Prepare and execute the central pawn break with e3-e4 to seize space and initiative.",
-        "Black: Counter White's queenside plan with kingside activity, sometimes involving ...g5 after White plays Bh4.",
+        "White: Prepare a queenside minority attack with a3 and a later b-pawn advance to b5, aiming to create a weakness on c6.",
+        "White: Prepare the central break with f2-f3 and e2-e4 to seize space and initiative.",
+        "Black: Counter White's queenside plan with kingside activity, sometimes advancing the g-pawn after the bishop retreats to h4.",
         "Black: Firmly control the e4-square to stifle White's central ambitions and use the semi-open e-file for pressure."
       ],
       "version": "1.0",
@@ -43998,10 +43998,10 @@
         "Symmetrical Pawn Structure"
       ],
       "common_plans": [
-        "White aims for a queenside minority attack with a3 and b4-b5 to create a weakness on c6.",
-        "White prepares the central e3-e4 pawn break to open the position and activate their pieces.",
-        "Black's primary counter-plan involves the ...c7-c5 pawn break to challenge White's center.",
-        "Black works to neutralize the pin, often with ...g5 or by developing pieces to challenge White's control."
+        "White aims for a queenside minority attack with a3 and a later b-pawn advance to b5, to create a weakness on c6.",
+        "White prepares the central e2-e4 break, usually with f2-f3, to open the position and activate the pieces.",
+        "Black's primary counter-plan involves the ...c7-c5 pawn break to challenge White's centre.",
+        "Black works to neutralise the pin, often with ...g5 or by developing pieces to challenge White's control."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:16:11.331Z"
@@ -44569,7 +44569,7 @@
     "name": "Nimzo-Indian: Classical, Noa, 5.a3 Bxc3+ 6.Qxc3 O-O",
     "scid": "E36",
     "analysis_json": {
-      "description": "The Classical Nimzo-Indian with 5.a3 is a battleground of strategic ideas, defined by a fundamental imbalance. White accepts doubled c-pawns in exchange for the powerful bishop pair and central influence, while Black obtains a solid pawn structure and a long-term target. The game revolves around White's attempt to use the bishops and space to generate an attack, versus Black's efforts to restrain White and exploit the structural weaknesses. This opening is perfect for strategic players who enjoy maneuvering and long-term planning based on structural considerations.",
+      "description": "The Classical Nimzo-Indian with 5.a3 is a battleground of strategic ideas. After 5...Bxc3+ 6.Qxc3, White has the bishop pair with an undamaged pawn structure, at the cost of the time spent on Qc2 and a3, while Black has a solid centre and quick development. The game revolves around White's attempt to use the bishops and space, against Black's efforts to strike first with ...c5, ...dxc4 or ...Ne4. This opening is perfect for strategic players who enjoy manoeuvring and long-term planning based on structural considerations.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -44610,8 +44610,8 @@
       ],
       "common_plans": [
         "White: Achieve the e2-e4 pawn break to open the position for the bishop pair and seize central dominance.",
-        "Black: Restrain White's center, challenge with the ...c5 pawn break, and exert pressure on the doubled c-pawns.",
-        "White: Develop with Nf3, Bg5, and O-O, using the space advantage to build kingside pressure.",
+        "Black: Restrain White's centre and challenge it with ...c5, or with ...dxc4 followed by ...b6, using the lead in development.",
+        "White: Develop with Nf3, Bg5 and e3, castle, and use the bishop pair and space to build pressure.",
         "Black: Develop the queenside with ...b6 and ...Bb7 to control key diagonals and prepare to challenge White's structure."
       ],
       "version": "1.0",
@@ -44634,7 +44634,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Noa Variation of the Nimzo-Indian creates a classic strategic imbalance where White gains the long-term advantage of the bishop pair in exchange for allowing Black a firm grip on the center with the powerful Ne4. The resulting middlegames are complex and dynamic, revolving around White's attempts to open the position for the bishops versus Black's efforts to use their active pieces and central control. This opening is perfect for strategic players who appreciate deep, nuanced positions and understand how to handle dynamic trade-offs.",
+      "description": "The Noa Variation of the Nimzo-Indian creates a classic strategic imbalance where White gains the long-term advantage of the bishop pair in exchange for allowing Black a firm grip on the centre with the powerful Ne4. The resulting middlegames are complex and dynamic, revolving around White's attempts to open the position for the bishops versus Black's efforts to use their active pieces and central control. This opening is perfect for strategic players who appreciate deep, nuanced positions and understand how to handle dynamic trade-offs.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -44675,8 +44675,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Prepare the e2-e4 pawn break, often supported by f3, to open lines for the bishop pair.",
-        "Black: Challenge White's center with ...c5, develop pieces to active squares, and exploit the strong e4-knight.",
+        "White: Drive the e4-knight away with f2-f3, then advance the e-pawn two squares to open lines for the bishop pair.",
+        "Black: Challenge White's centre with ...c5, develop pieces to active squares, and exploit the strong e4-knight.",
         "White: Develop the kingside and use the long-range power of the bishops to create threats.",
         "Black: Solidify the e4-knight with moves like ...f5 and create pressure on White's structure."
       ],

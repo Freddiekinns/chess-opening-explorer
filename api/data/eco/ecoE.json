@@ -102133,7 +102133,7 @@
     "name": "King's Indian: Mar del Plata, 9.Ne1 Nd7 10.Nd3",
     "scid": "E98l",
     "analysis_json": {
-      "description": "The Mar del Plata variation of the King's Indian Defense is a battleground for ambitious players, representing one of the sharpest and most complex openings in chess. White leverages a central space advantage to launch a methodical queenside attack, while Black accepts a cramped position to stage a ferocious counterattack against the white king. This opening is defined by a race on opposite wings, suiting dynamic and aggressive players who thrive on tactical complications and are willing to take calculated risks for the initiative.",
+      "description": "10.Nd3 completes the classical knight route of the 9.Ne1 line: from d3 the knight supports the c5 break and watches the b4- and f4-squares, and the f-pawn is free to come to f3. Black's main reply is 10...f5, after which White usually develops with Bd2 and plays f3, while Black chooses between ...Nf6 with ...f4 and Fischer's ...c5, which closes the queenside. It is the typical Mar del Plata race on opposite wings, suiting dynamic players who thrive on tactical complications.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102177,10 +102177,10 @@
         "Knight Maneuvering"
       ],
       "common_plans": [
-        "White's Plan: Prepare and execute the c4-c5 pawn break to open the c-file and create queenside pressure. Maneuver the d3-knight to support the attack (e.g., Nc1-b3) or defend the kingside (Nf2).",
+        "White's Plan: Prepare c4-c5 with Bd2 and Rc1, or with b4, the d3-knight supporting the push; c5 opens the c-file against c7 and d6.",
         "Black's Plan: Prepare and execute the ...f7-f5 pawn break, often followed by ...f4, to open lines for a kingside attack. Transfer pieces (knights, queen, rooks) towards the white king.",
-        "White's Prophylaxis: Play moves like f3 to control g4 and prepare Be3, and maneuver the knight from d3 to f2 to bolster the kingside defense.",
-        "Black's Central Play: Sometimes challenge White's center with ...c6 to disrupt the c5-break or create queenside counterplay of their own."
+        "White's Prophylaxis: Play f3 to shore up e4 and cover g4; the d3-knight can then drop back to f2 to help defend the kingside.",
+        "Black's Central Play: Sometimes close the queenside with ...c5, as in Fischer's treatment, ruling out White's c4-c5 break before turning to the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:01:16.312Z"
@@ -102490,7 +102490,7 @@
     "name": "King's Indian: Mar del Plata, 9.Ne1 Ne8 10.Be3",
     "scid": "E98e",
     "analysis_json": {
-      "description": "The Mar del Plata variation is the main battleground of the King's Indian Defense, leading to incredibly sharp and complex middlegames. White aims to use their space advantage to expand on the queenside with c4-c5, while Black prepares a massive kingside assault, often starting with ...f5. This opening is perfect for ambitious, dynamic players who thrive on calculating long variations and are not afraid to engage in a high-stakes, double-edged fight.",
+      "description": "The Mar del Plata variation is the main battleground of the King's Indian Defence, leading to incredibly sharp and complex middlegames. White aims to use their space advantage to expand on the queenside with c4-c5, while Black prepares a massive kingside assault, often starting with ...f5. This opening is perfect for ambitious, dynamic players who thrive on calculating long variations and are not afraid to engage in a high-stakes, double-edged fight.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102533,8 +102533,8 @@
         "Pawn breaks (c5 vs. f4)"
       ],
       "common_plans": [
-        "White: Execute the c4-c5 pawn break to open the queenside, often supported by Nd3 and Rb1, aiming to create a passed pawn and pressure the d6-pawn.",
-        "Black: Launch a kingside attack with ...f5, followed by transferring pieces to the kingside (...Nd7-f8-g6, ...Qh5) and preparing the ...f4 push or sacrifices to expose the white king."
+        "White: Prepare the c4-c5 break with f3, Nd3 and Rc1 or b4, then open the c-file against c7 and d6.",
+        "Black: Play ...f5 and, once White plays f3, gain time on the bishop with ...f4, then follow with ...g5, ...Ng6 and ...g4; the e8-knight can come back to f6 to support the storm."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:03:30.491Z"
@@ -102549,7 +102549,7 @@
     "name": "King's Indian: Mar del Plata, 9.Ne1 Ne8 10.Be3 f5 11.f3",
     "scid": "E98f",
     "analysis_json": {
-      "description": "This is the main battleground of the classical King's Indian Defense, leading to incredibly sharp and complex positions. White's 11.f3 solidifies the center and prepares to meet Black's kingside storm with a decisive queenside counter-attack, creating a tense race. This opening is perfect for aggressive, well-prepared players who thrive on double-edged positions and are willing to engage in a brutal, all-or-nothing fight for the initiative.",
+      "description": "This is the main battleground of the classical King's Indian Defence, leading to incredibly sharp and complex positions. White's 11.f3 solidifies the centre and prepares to meet Black's kingside storm with a decisive queenside counter-attack, creating a tense race. This opening is perfect for aggressive, well-prepared players who thrive on double-edged positions and are willing to engage in a brutal, all-or-nothing fight for the initiative.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102592,10 +102592,10 @@
         "Opposite-wing attacks"
       ],
       "common_plans": [
-        "White: Execute a queenside pawn storm with c5, b4, and a5, aiming to open lines and create weaknesses. The Ne1 often reroutes to d3 to support the queenside and control the center.",
+        "White: Prepare the c5 break with Nd3 and b4 or Rc1 to open lines on the queenside; the knight on d3 supports c5 and covers the f4-square.",
         "Black: Launch a massive kingside attack with ...f4, followed by ...g5-g4 and ...h5. Transfer pieces to the kingside to attack the white king, often using sacrifices to break through.",
         "White: Use the f3-pawn to control g4 and prepare a timely g2-g4 push to challenge Black's kingside expansion.",
-        "Black: Maneuver the knights to optimal attacking squares like f6, g6, or h5 to support the pawn storm."
+        "Black: Bring the e8-knight back to f6 and the e7-knight to g6 once the g-pawn has advanced, supporting the pawn storm."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:03:49.255Z"
@@ -102610,7 +102610,7 @@
     "name": "King's Indian: Mar del Plata, 9.Ne1 Ne8 10.Be3 f5 11.f3 f4",
     "scid": "E98g",
     "analysis_json": {
-      "description": "The Mar del Plata variation is the main battleground of the King's Indian Defense, leading to incredibly sharp and complex positions. Black commits to a full-scale kingside assault, often involving a pawn storm, aiming for checkmate at all costs. This opening is perfect for aggressive, tactical players who thrive in double-edged situations and are not afraid to engage in a high-stakes race where both sides attack on opposite flanks.",
+      "description": "The Mar del Plata variation is the main battleground of the King's Indian Defence, leading to incredibly sharp and complex positions. Black commits to a full-scale kingside assault, often involving a pawn storm, aiming for checkmate at all costs. This opening is perfect for aggressive, tactical players who thrive in double-edged situations and are not afraid to engage in a high-stakes race where both sides attack on opposite flanks.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102652,7 +102652,7 @@
         "Pawn Breakthrough"
       ],
       "common_plans": [
-        "Black's Plan: Launch a kingside pawn storm with ...g5, ...h5, and the ...g4 break. Reposition knights to support the attack (e.g., ...Ng7-h5). Often, an exchange sacrifice on c5 is played to slow White's counterplay.",
+        "Black's Plan: Launch a kingside pawn storm with ...g5, ...h5 and the ...g4 break. Bring the e8-knight back to f6 and the e7-knight to g6 to support the attack, and be ready to give up material to slow White's queenside play.",
         "White's Plan: Execute the c4-c5 pawn break to open the c-file and attack on the queenside. Transfer pieces like the queen and rooks to the queenside to create pressure. Defend the kingside and exploit any weaknesses Black creates during the attack."
       ],
       "version": "1.0",
@@ -102729,7 +102729,7 @@
     "name": "King's Indian: Mar del Plata, 9.Ne1 Ne8 10.Nd3 f5",
     "scid": "E98d",
     "analysis_json": {
-      "description": "The Mar del Plata variation of the King's Indian Defense is one of the sharpest and most theoretically demanding openings in chess. Black directly challenges White's central space with the ...f5 pawn thrust, initiating a fierce race where Black attacks on the kingside while White seeks a breakthrough on the queenside. This opening is perfect for aggressive, dynamic players who thrive in complex, unbalanced positions and are not afraid to launch an all-out assault on the enemy king.",
+      "description": "The Mar del Plata variation of the King's Indian Defence is one of the sharpest and most theoretically demanding openings in chess. Black directly challenges White's central space with the ...f5 pawn thrust, initiating a fierce race where Black attacks on the kingside while White seeks a breakthrough on the queenside. This opening is perfect for aggressive, dynamic players who thrive in complex, unbalanced positions and are not afraid to launch an all-out assault on the enemy king.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102772,8 +102772,8 @@
       "common_plans": [
         "Black: Launch a kingside pawn storm with ...f4, followed by ...g5-g4, transferring pieces to attack the white king, often involving sacrifices.",
         "White: Execute the c4-c5 pawn break to open the c-file, undermine Black's queenside, and create pressure on the d6-pawn.",
-        "Black: Maneuver pieces to support the attack, such as Ng6-h4, Rf6-g6, or Qh4, aiming to create decisive threats against the white king.",
-        "White: Control key squares like e4 and f4, blockade Black's kingside expansion, and methodically build up a queenside initiative."
+        "Black: Bring the pieces over to support the attack: the e8-knight to f6, the e7-knight to g6 after ...g5, and the f8-rook to f7 or f6, aiming at the white king.",
+        "White: Shore up e4 with f3 and develop with Bd2, keeping the d3-knight on guard against ...f4 while the queenside initiative builds."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:04:54.191Z"
@@ -102788,7 +102788,7 @@
     "name": "King's Indian: Mar del Plata, Fischer Variation",
     "scid": "E98o",
     "analysis_json": {
-      "description": "The Fischer Variation of the Mar del Plata is one of the sharpest and most complex battlegrounds in chess, epitomizing the King's Indian spirit of a fight to the death. Black immediately challenges White's center with ...f5 and ...c5, committing to a massive kingside assault while White seeks a decisive breakthrough on the queenside. This opening is perfect for aggressive, tactical players who thrive on chaos, are willing to take calculated risks, and have a deep understanding of initiative and attack.",
+      "description": "In the Fischer Variation Black answers 11.Bd2 with 11...c5, closing the queenside: White's usual c4-c5 break is ruled out, so White has to open lines with b4 instead, while Black is free to concentrate on the kingside with ...Nf6, ...f4 and ...g5. It is one of the sharpest Mar del Plata lines, epitomising the King's Indian spirit of a race on opposite wings, and suits aggressive players who thrive on chaos and have a deep understanding of the initiative.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102830,9 +102830,9 @@
         "Pawn breaks"
       ],
       "common_plans": [
-        "White: Execute a queenside attack with a4, Rb1, and the c4-c5 pawn break to open lines against Black's king.",
+        "White: With c5 blocked by Black's pawn, open the queenside with Rb1 and b4, or with a3 and b4, attacking the c5-pawn.",
         "Black: Launch a kingside pawn storm with ...g5-g4 and ...f4, transferring pieces to the kingside to create a decisive attack.",
-        "White: Reposition the Nd3 knight, often to c1-b3, to support the queenside advance and control key squares.",
+        "White: Play f3 to shore up e4 while the d3-knight guards f4, then open the queenside with b4 to challenge the c5-pawn.",
         "Black: Use the ...c5 pawn to restrain White's queenside and create a stable base for the kingside operation."
       ],
       "version": "1.0",
@@ -102982,7 +102982,7 @@
     "name": "King's Indian: Mar del Plata, 10.f3 f5 11.Be3",
     "scid": "E99",
     "analysis_json": {
-      "description": "The Mar del Plata is the main battleground of the King's Indian Defense, leading to incredibly sharp and complex positions. The game becomes a thrilling race: White methodically builds a queenside attack aiming for the c5 pawn break, while Black launches a ferocious, all-out assault against the white king on the kingside. This opening is perfect for aggressive, tactical players who enjoy high-stakes, double-edged positions and are prepared to delve into deep theoretical lines.",
+      "description": "The Mar del Plata is the main battleground of the King's Indian Defence, leading to incredibly sharp and complex positions. The game becomes a thrilling race: White methodically builds a queenside attack aiming for the c5 pawn break, while Black launches a ferocious, all-out assault against the white king on the kingside. This opening is perfect for aggressive, tactical players who enjoy high-stakes, double-edged positions and are prepared to delve into deep theoretical lines.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -103024,8 +103024,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's primary plan is to achieve the c4-c5 pawn break to open the queenside. This is typically prepared with moves like b4, Rc1, and maneuvering the knight from e1 to d3 (via c2) or f2 to support the center and queenside.",
-        "Black's main plan is a direct kingside attack. This involves playing ...f4 to gain space and restrict White's pieces, followed by a pawn storm with ...g5-g4 and ...h5-h4. Pieces are rerouted to the kingside (e.g., ...Kh7, ...Rg8, ...Nf6-h5) to overwhelm White's defenses."
+        "White's primary plan is to achieve the c4-c5 pawn break to open the queenside. This is typically prepared with Rc1, b4 and Nd3; from d3 the knight supports c5 and covers the f4-square.",
+        "Black's main plan is a direct kingside attack: ...f4 gains space with tempo on the e3-bishop, followed by a pawn storm with ...g5-g4 and ...h5. Pieces follow, with ...Nf6, ...Ng6 and the rook via f7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:05:58.314Z"
@@ -103040,7 +103040,7 @@
     "name": "King's Indian: Mar del Plata, 10.f3 f5 11.Be3 f4",
     "scid": "E99",
     "analysis_json": {
-      "description": "The Mar del Plata variation of the King's Indian Defense is one of the sharpest and most complex battlegrounds in chess, epitomizing a 'race to mate'. Black's committal pawn thrust ...f4 secures kingside space for a decisive attack, while White counters with a powerful queenside offensive, typically initiated by the c5 pawn break. This opening is perfect for aggressive, tactical players who thrive in double-edged positions and are willing to take calculated risks to fight for the initiative.",
+      "description": "The Mar del Plata variation of the King's Indian Defence is one of the sharpest and most complex battlegrounds in chess, epitomising a 'race to mate'. Black's committal pawn thrust ...f4 secures kingside space for a decisive attack, while White counters with a powerful queenside offensive, typically initiated by the c5 pawn break. This opening is perfect for aggressive, tactical players who thrive in double-edged positions and are willing to take calculated risks to fight for the initiative.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -103083,8 +103083,8 @@
         "Race to Mate"
       ],
       "common_plans": [
-        "White's Plan: Prepare and execute the c5 pawn break to open the c-file for the rooks. Maneuver the knight from e1 to d3 to bolster the queenside and control the center. Create pressure on Black's queenside pawns.",
-        "Black's Plan: Launch a kingside pawn storm with ...g5 followed by ...g4 to open lines against the white king. Reposition pieces, like the knight from e7 to g8-h6, to support the attack. Often involves sacrifices on the kingside to achieve a breakthrough."
+        "White's Plan: Prepare and execute the c5 pawn break to open the c-file for the rooks. Manoeuvre the knight from e1 to d3 to bolster the queenside and control the centre. Create pressure on Black's queenside pawns.",
+        "Black's Plan: Launch a kingside pawn storm with ...g5 followed by ...g4 to open lines against the white king, bringing the d7-knight to f6 and the e7-knight to g6 to support it. Often involves sacrifices on the kingside to achieve a breakthrough."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:06:18.248Z"
@@ -103099,7 +103099,7 @@
     "name": "King's Indian: Mar del Plata, 10.f3 f5 11.Be3 f4 12.Bf2 g5",
     "scid": "E99",
     "analysis_json": {
-      "description": "The Mar del Plata is the main battleground of the King's Indian Defense, representing a clash of epic proportions. Black launches a direct, often sacrificial, pawn storm against the white king, while White counters with a powerful queenside offensive. This opening leads to exceptionally sharp, complex, and dynamic positions, ideal for aggressive, tactical players who thrive on risk and relish a decisive, all-or-nothing fight.",
+      "description": "The Mar del Plata is the main battleground of the King's Indian Defence, representing a clash of epic proportions. Black launches a direct, often sacrificial, pawn storm against the white king, while White counters with a powerful queenside offensive. This opening leads to exceptionally sharp, complex, and dynamic positions, ideal for aggressive, tactical players who thrive on risk and relish a decisive, all-or-nothing fight.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -103141,8 +103141,8 @@
         "Pawn breaks"
       ],
       "common_plans": [
-        "Black's Plan: Initiate a kingside pawn storm with ...h5-g4, maneuver knights to attacking squares like g6 and h5, and sacrifice material to open lines to the white king.",
-        "White's Plan: Prepare and execute the c4-c5 pawn break to open the c-file and undermine Black's center. Expand on the queenside with a4 and b4, creating a decisive counterattack."
+        "Black's Plan: Push ...h5 and ...g4 to open lines against the white king, bring the knights to g6 and f6 to support the storm, and sacrifice material if needed.",
+        "White's Plan: Prepare and execute the c4-c5 pawn break to open the c-file and undermine Black's centre. Expand on the queenside with a4 and b4, creating a decisive counterattack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:06:37.258Z"
@@ -103157,7 +103157,7 @@
     "name": "King's Indian: Mar del Plata, 10.f3 f5 11.Be3 f4 12.Bf2 g5 13.a4",
     "scid": "E99",
     "analysis_json": {
-      "description": "The Mar del Plata is the quintessential battleground of the King's Indian Defense, leading to a ferocious, double-edged struggle. Black launches an all-out assault on the kingside, while White counters with a powerful queenside expansion, creating a thrilling race to see whose attack lands first. This opening is perfect for aggressive, tactical players who thrive on complexity and are willing to fight for the initiative from the very beginning.",
+      "description": "The Mar del Plata is the quintessential battleground of the King's Indian Defence, leading to a ferocious, double-edged struggle. Black launches an all-out assault on the kingside, while White counters with a powerful queenside expansion, creating a thrilling race to see whose attack lands first. This opening is perfect for aggressive, tactical players who thrive on complexity and are willing to fight for the initiative from the very beginning.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -103199,10 +103199,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Expand on the queenside with a4-a5 and b4, aiming for the decisive c4-c5 pawn break to open lines and undermine Black's center.",
+        "White: Expand on the queenside with a4-a5 and b4, aiming for the decisive c4-c5 pawn break to open lines and undermine Black's centre.",
         "White: Reposition the Ne1 to d3 to control key squares, support the queenside, and prepare to defend against Black's kingside threats.",
         "Black: Launch a kingside pawn storm with ...g4, often supported by ...h5, to open lines against the white king.",
-        "Black: Maneuver knights to the kingside (e.g., ...Nf8-g6-h4) to create an overwhelming attack, often ignoring White's queenside play or sacrificing material to slow it down."
+        "Black: Bring the knights to the kingside with ...Ng6 and ...Nf6, with ...Nh4 as a later idea, aiming for an overwhelming attack while ignoring White's queenside play or giving up material to slow it down."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:06:58.014Z"

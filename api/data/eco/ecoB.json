@@ -53256,7 +53256,7 @@
       "icsbot": "Brick Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Brick Variation is a quirky and unusual Anti-Sicilian system designed to sidestep mainstream theory and steer the game into less familiar territory. White's 2.Nh3 is a slow, strategic move, often preparing to redeploy the knight to f2 to support the center and prepare a kingside fianchetto. This opening is perfect for players who enjoy creating unique, strategic battles and outmaneuvering opponents in positions where general understanding trumps rote memorization.",
+      "description": "The Brick Variation is a quirky and unusual Anti-Sicilian system designed to sidestep mainstream theory and steer the game into less familiar territory. White's 2.Nh3 is a slow move: the knight covers f4 and leaves the f-pawn free to advance, so White can aim for a King's Indian Attack-style set-up with an early f2-f4, although the knight is awkward on the rim. This opening is perfect for players who enjoy creating unique, strategic battles and outmanoeuvring opponents in positions where general understanding trumps rote memorisation.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -53297,8 +53297,8 @@
         "Control of d4 and f4 squares"
       ],
       "common_plans": [
-        "White: Complete a King's Indian Attack-style setup with Nh3-f2, g3, Bg2, d3, and O-O, seeking a slow kingside expansion.",
-        "Black: Challenge the center immediately with ...d5, aiming to exploit White's slow development and seize the initiative.",
+        "White: Build a King's Indian Attack-style set-up with g3, Bg2, d3 and O-O, then push f2-f4 for kingside space, with the h3-knight already covering f4 and able to drop back to f2 afterwards.",
+        "Black: Challenge the centre immediately with ...d5, aiming to exploit White's slow development and seize the initiative.",
         "Black: Develop flexibly with moves like ...Nc6, ...e6, or ...g6, waiting to see White's setup before committing to a central pawn structure.",
         "White: Prepare a central or kingside pawn break (e.g., f4) after consolidating the position."
       ],
@@ -89023,7 +89023,7 @@
       "ct": "Sicilian Defense, French Variation"
     },
     "analysis_json": {
-      "description": "The Westerinen Attack is a flexible and strategic system against the Sicilian Defense, sidestepping the dense theory of the main lines. White's plan revolves around fianchettoing the queen's bishop to b2, from where it exerts long-range pressure on Black's center and kingside. This opening leads to a positional battle where understanding long-term plans and piece placement is more important than memorizing sharp, tactical variations, making it ideal for creative and strategic players who prefer to guide the game into less-trodden territory.",
+      "description": "The Westerinen Attack is a flexible and strategic system against the Sicilian Defence, sidestepping the dense theory of the main lines. White's plan revolves around fianchettoing the queen's bishop to b2, from where it exerts long-range pressure on the centre and towards Black's kingside. This opening leads to a positional battle where understanding long-term plans and piece placement is more important than memorising sharp, tactical variations, making it ideal for creative and strategic players who prefer to guide the game into less-trodden territory.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -89063,8 +89063,8 @@
         "Prophylaxis against Black's central plans"
       ],
       "common_plans": [
-        "White: Complete the fianchetto with Bb2, play d3 to solidify the center, and prepare a kingside attack, often supported by f2-f4.",
-        "Black: Challenge White's control of the long diagonal with ...b6 and ...Bb7, strike in the center with ...d5, or develop flexibly and prepare to counter on the queenside."
+        "White: Complete the fianchetto with Bb2, develop with Nc3, d3 and Be2, castle, and aim the bishop's long-diagonal pressure at Black's kingside.",
+        "Black: Strike in the centre with ...d5, or develop with ...Nc6 and ...Nf6 and blunt the b2-bishop; a ...b6 and ...Bb7 fianchetto of Black's own is also playable."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:14:26.643Z"
@@ -130453,8 +130453,8 @@
         "Race to Mate"
       ],
       "common_plans": [
-        "White: Prepare the g2-g4-g5 pawn push to open the kingside, reroute the d4-knight to support the attack (e.g., via Nde2-g3), and prevent Black's queenside expansion.",
-        "Black: Execute the ...b7-b5 pawn break to open lines on the queenside, utilize the thematic ...Rxc3 exchange sacrifice to destroy White's pawn cover, and use the powerful g7-bishop for both attack and defense."
+        "White: Tuck the king away with Kb1 and play Bg5 to challenge the f6-knight, a key defender of h5, then prise open the kingside with g2-g4 despite the pawn on h5, while staying alert to the ...Rxc3 exchange sacrifice.",
+        "Black: Execute the ...b7-b5 pawn break to open lines on the queenside, utilise the thematic ...Rxc3 exchange sacrifice to destroy White's pawn cover, and use the powerful g7-bishop for both attack and defence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:13:01.882Z"
@@ -161675,7 +161675,7 @@
     "name": "Sicilian Defense: Delayed Alapin Variation",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The Delayed Alapin is a strategic and reliable response to the Sicilian, aiming for classical central control with the d4 pawn push. This opening typically leads to positions revolving around an Isolated Queen's Pawn (IQP) for Black, creating a rich, strategic battle where White's space advantage and pressure on the weak pawn are pitted against Black's active pieces and counter-attacking potential. It is ideal for positional players who enjoy maneuvering and understanding pawn structures over wild tactical complications.",
+      "description": "In the Delayed Alapin with 3...d5 4.exd5 Qxd5, Black recaptures with the queen rather than the pawn, and after 5.d4 Nf6 the game transposes to a main line of the Alapin with 2...d5. If the c-pawns are exchanged (...cxd4, cxd4), White is usually left with an isolated d4-pawn, so the play revolves around White's central space and active pieces against Black's blockade on d5 and pressure on the lone pawn. It is ideal for positional players who enjoy manoeuvring and understanding pawn structures over wild tactical complications.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -161717,8 +161717,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Control the d5-square, put pressure on the isolated d-pawn, use the central space to launch a kingside attack, and trade minor pieces to accentuate Black's pawn weakness.",
-        "Black: Use active pieces to create counterplay, challenge White's center, utilize the open c and d-files for rooks, and aim to trade pieces to simplify into a favorable endgame."
+        "White: Complete development with Bd3 or Be2, O-O and Be3; if the c-pawns are exchanged and White is left with an isolated d-pawn, use the extra space and the e5-square for active pieces and a kingside attack.",
+        "Black: Develop with ...Nc6, ...Be7 and ...O-O, consider ...cxd4 to leave White with an isolated d-pawn, then blockade it on d5, put the rooks on the c- and d-files and aim to trade pieces towards a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:54:12.985Z"

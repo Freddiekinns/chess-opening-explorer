@@ -19156,5 +19156,65 @@
     "verdict": "fixed",
     "contentHash": "c2a283c7d8ba2e56",
     "notes": "Plan 2 had ...exd5 with Black's e-pawn on e5; plan 3 had a knight on f1 that does not exist; plan 4 had ...a5-a4 as one step. British spelling."
+  },
+  "r1bqr1k1/pp1n1pbp/2pp1np1/4p3/2PPP3/1PN2NPP/P4PB1/R1BQ1RK1 b - - 0 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "2c571adf40023c91",
+    "notes": "Plan 3 had ...Qb8 with the c8-bishop in the way. British spelling."
+  },
+  "r1bqr1k1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N2NPP/PP3PB1/R1BQR1K1 b - - 2 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "768a103158575531",
+    "notes": "Plan 4 sent the queen to a8 via c8, where Black's bishop stands; plan 2 had ...exd4 targeting a d4-pawn the capture removes. British spelling."
+  },
+  "r1bqr1k1/pp3pbp/2pp1np1/2n5/2PNP3/2N3PP/PP3PB1/R1BQR1K1 w - - 1 12": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "needs-research",
+    "contentHash": "9ce19c3e8bf64006",
+    "notes": "Plan 2 had ...Qa5 after ...a5 put a pawn on a5; fixed. Plan 4 (...Nh7-g5 with Black's pawn on h7) rewrites rejected twice (an unsupported ...h5 knight route; then ...h5 against a g4 advance that is not White's plan here); old text kept with British spelling and its reference added to the skips. British spelling."
+  },
+  "r1bqr1k1/pp3pbp/2pp1np1/2n5/2PNP3/2N3PP/PP3PB1/1RBQR1K1 b - - 2 12": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6a80b5fe2e701630",
+    "notes": "Plan 2 read White's b4 as a Black move; plan 3 had Nd2, which no White knight can reach; plan 4 rerouted a d7-knight that has gone to c5. Reviewer rejected a first redraft of plan 3 (Bf1 takes a defender off e4); fixed. British spelling."
+  },
+  "rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR b KQkq - 1 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a17fde26080880fe",
+    "notes": "Overview and plans called 5.Bg5 a pin (only the e7-pawn stands behind the f6-knight); plan 2 had an impossible ...Na6-c7-e8-d6 route and ...g5 onto White's bishop. British spelling."
+  },
+  "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6654fbe8e97a1934",
+    "notes": "Plan 1 had ...f5-f4 behind the f6-knight; plan 2 promised a passed pawn; plan 3 sent the knight to e8 with the king still there. British spelling."
+  },
+  "rnbqk2r/ppp2pbp/3p1np1/4p3/2PPP3/2NB4/PP3PPP/R1BQK1NR w KQkq - 0 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "cabaa09741af4592",
+    "notes": "Plan 1 had ...f4 behind the f6-knight and a ...Nh5-g7 route onto Black's own bishop; plan 2 promised a passed pawn; plan 4 activated the g7-bishop after dxe5 dxe5, when the e5-pawn blocks it. British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2NB4/PP3PPP/R1BQK1NR w KQ - 2 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "50eaa669af84082e",
+    "notes": "Plan 2 had ...f5-f4 behind the f6-knight. British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2NB4/PP2NPPP/R1BQK2R b KQ - 3 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "eca3bd9704d8931b",
+    "notes": "Plan 1 had White fianchettoing with g3 and Bg2 when the bishop is already on d3. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/3p1np1/2p5/2PPP3/2NB4/PP2NPPP/R1BQK2R w KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "33f2ef356e4d8dd5",
+    "notes": "Plan 2 had a malformed ...Na6-c7 route; plan 1 had f3 followed by f4. British spelling."
   }
 }

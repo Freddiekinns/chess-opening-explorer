@@ -46,8 +46,8 @@
         "Unbalanced Position"
       ],
       "common_plans": [
-        "White's plan is to recapture on f4 (usually with the g-pawn), use the newly opened g-file for a rook, and generate a swift attack against the Black king before their own weaknesses can be exploited.",
-        "Black's plan involves consolidating the extra pawn, completing development quickly, and launching a decisive counterattack against White's exposed king, often by targeting the weak light squares and the f4-pawn."
+        "White: Castle quickly, put the rook on f1 against the f4-pawn and use the h3-bishop on the light squares, regaining the pawn with gxf4 when it is convenient and opening lines for an attack.",
+        "Black: Consolidate the extra pawn, complete development with ...Nf6, ...Bd6 (which supports the f4-pawn) and ...O-O, and exploit White's loosened kingside and lack of central control."
       ],
       "books": [],
       "version": "1.0",
@@ -112,9 +112,9 @@
         "Surprise value"
       ],
       "common_plans": [
-        "White: Follow up with g3, Bg2, and d3 to create a King's Indian Attack setup and control the e5-square.",
-        "Black: Seize the center with ...d5 and ...e5, develop pieces rapidly, and challenge White's misplaced knight.",
-        "White: Hope Black overextends in the center, creating targets for a counterattack.",
+        "White: Follow up with g3, Bg2 and d3 for a King's Indian Attack set-up, with the h3-knight heading for f4 to eye d5 and e6.",
+        "Black: Seize the centre with ...d5 and ...e5, develop pieces rapidly, and challenge White's misplaced knight.",
+        "White: Hope Black overextends in the centre, creating targets for a counterattack.",
         "Black: Exploit White's slow development and lack of central influence to build a lasting advantage."
       ],
       "version": "1.0",
@@ -247,7 +247,7 @@
         "Undermining the Center"
       ],
       "common_plans": [
-        "White aims to develop an attack on the f-file, often involving Rg1 and a rook lift, to compensate for structural weaknesses.",
+        "White: After 3...exf4, regain the pawn with Nxf4 or continue with Bg2 and castling, aiming the rook down the f-file at f7 to make up for the loosened kingside.",
         "Black typically accepts the gambit with 3...exf4, then focuses on rapid development to exploit White's exposed king and weak squares.",
         "White seeks to create tactical complications to distract from their positional defects and offside knight on h3.",
         "Black works to consolidate their central space advantage and convert it into a decisive attack or a superior endgame."
@@ -10717,7 +10717,7 @@
       "common_plans": [
         "White's primary plan is to execute the b2-b4 pawn push to undermine Black's c5-pawn, open the b-file, and generate queenside pressure.",
         "White often follows up with a fianchetto setup (g3, Bg2) to control the long diagonal and maintain flexibility.",
-        "Black's typical response is to seize the center with ...d5 and/or ...e6, develop pieces quickly, and exploit White's passive-looking setup.",
+        "Black's typical response is to seize the centre with ...d5 and/or ...e6, develop pieces quickly, and exploit White's passive-looking setup.",
         "Black aims to demonstrate that White's flank play is too slow by creating central threats or a kingside attack."
       ],
       "books": [],
@@ -12041,10 +12041,10 @@
         "Exploiting Passive Play"
       ],
       "common_plans": [
-        "White: Seize the center with an early e2-e4 push to challenge Black's setup and exploit the passive Nd7.",
+        "White: Seize the centre with an early e2-e4 push to challenge Black's setup and exploit the passive Nd7.",
         "White: Develop pieces rapidly to their most active squares to punish Black's slow and slightly awkward development.",
-        "Black: Solidify the d5-pawn with ...e6, complete development with ...e7, ...Be7, and ...0-0, and seek counterplay later.",
-        "Black: Aim to keep the position closed and maneuver pieces, hoping to outplay the opponent in a non-standard strategic struggle."
+        "Black: Solidify the d5-pawn with ...e6, develop with ...Bb7, ...Ngf6 and ...Be7, then castle and seek counterplay later.",
+        "Black: Aim to keep the position closed and manoeuvre pieces, hoping to outplay the opponent in a non-standard strategic struggle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:24:38.778Z"
@@ -20510,7 +20510,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Zukertort Opening is a highly flexible and sophisticated choice, characterized by developing a knight before committing any central pawns. It often leads to a strategic, maneuvering game where White aims to control the board's direction, frequently transposing into other openings like the Queen's Gambit, Reti, or King's Indian Attack. This opening is perfect for patient, strategic players who excel at understanding transpositional nuances and prefer to outwit their opponents in a complex positional battle rather than engaging in immediate, sharp confrontations.",
+      "description": "The Zukertort Opening is a highly flexible and sophisticated choice, characterised by developing a knight before committing any central pawns. It often leads to a strategic, manoeuvring game where White aims to control the board's direction, frequently transposing into other openings like the Queen's Gambit, Reti, or King's Indian Attack. This opening is perfect for patient, strategic players who excel at understanding transpositional nuances and prefer to outwit their opponents in a complex positional battle rather than engaging in immediate, sharp confrontations.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -20557,7 +20557,7 @@
         "White: Fianchetto the king's bishop (g3, Bg2) to create a King's Indian Attack setup, controlling the long diagonal.",
         "White: Transpose into a Queen's Gambit or Catalan by playing d4 and c4, using the move order to avoid certain Black responses.",
         "Black: Seize central space with ...d5 and ...c5, challenging White to define the pawn structure.",
-        "Black: Adopt a symmetrical or King's Indian Defense setup (...Nf6, ...g6, ...Bg7) to counter White's plans and fight for the initiative."
+        "Black: Adopt a symmetrical or King's Indian Defence setup (...Nf6, ...g6, ...Bg7) to counter White's plans and fight for the initiative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:11:13.480Z"
@@ -23440,7 +23440,7 @@
     "moves": "1. Nf3 Nf6 2. g3 g6 3. b3 Bg7 4. Bb2 O-O 5. Bg2 d6 6. O-O",
     "name": "Zukertort Opening: Double Fianchetto Attack",
     "analysis_json": {
-      "description": "The Zukertort Opening with a Double Fianchetto is a hypermodern and highly flexible system where both sides control the center from the flanks. This leads to a strategic and patient game where understanding long-term plans and the timing of pawn breaks is paramount. This opening is perfect for players who enjoy maneuvering, accumulating small advantages, and waiting for the right moment to strike, rather than engaging in early, sharp tactical clashes.",
+      "description": "The Zukertort Opening with a Double Fianchetto is a hypermodern and highly flexible system where both sides control the centre from the flanks. This leads to a strategic and patient game where understanding long-term plans and the timing of pawn breaks is paramount. This opening is perfect for players who enjoy manoeuvring, accumulating small advantages, and waiting for the right moment to strike, rather than engaging in early, sharp tactical clashes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -23482,7 +23482,7 @@
       "common_plans": [
         "White prepares the central pawn push d4 and/or e4 to challenge Black's control and open lines for the bishops.",
         "Black challenges White's setup with a central pawn break, often ...e5 or ...c5, to create space and fight for the initiative.",
-        "Both sides maneuver their pieces to improve the scope of their fianchettoed bishops and prepare for the middlegame.",
+        "Both sides manoeuvre their pieces to improve the scope of their fianchettoed bishops and prepare for the middlegame.",
         "Black often seeks to trade one of White's powerful fianchettoed bishops to relieve pressure."
       ],
       "version": "1.0",
@@ -155269,7 +155269,7 @@
     "eco": "A00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Amar Opening with 1...e5 is an eccentric and passive choice by White, immediately ceding the initiative and central control. Black's principled response stakes a claim in the center and highlights the awkwardness of the knight on h3, often leading to a comfortable advantage. This opening is for players who enjoy surprising opponents with unorthodox ideas, while Black's goal is to play logically and convert a superior position.",
+      "description": "The Amar Opening with 1...e5 is an eccentric and passive choice by White, immediately ceding the initiative and central control. Black's principled response stakes a claim in the centre and highlights the awkwardness of the knight on h3, often leading to a comfortable advantage. This opening is for players who enjoy surprising opponents with unorthodox ideas, while Black's goal is to play logically and convert a superior position.",
       "style_tags": [
         "Unorthodox",
         "Passive",
@@ -155308,7 +155308,7 @@
       ],
       "common_plans": [
         "White: Fianchetto with g3 and Bg2, play d3 to solidify, and try to reroute the h3-knight.",
-        "Black: Seize the center with ...d5, develop pieces rapidly to active squares, and exploit White's passive setup and misplaced knight."
+        "Black: Seize the centre with ...d5, develop pieces rapidly to active squares, and exploit White's passive setup and misplaced knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:32:42.979Z"
@@ -155543,7 +155543,7 @@
         "Transpositions"
       ],
       "common_plans": [
-        "White aims to fianchetto the king's bishop with g3 and Bg2, control the f4-square, and challenge Black's center from the flank.",
+        "White aims to fianchetto the king's bishop with g3 and Bg2, control the f4-square, and challenge Black's centre from the flank.",
         "Black seeks to solidify central control, develop pieces rapidly, and exploit the awkward h3-knight, often with an early ...Bxh3 to damage White's kingside pawn structure."
       ],
       "version": "1.0",
@@ -163651,7 +163651,7 @@
         "Disrupting opponent's coordination"
       ],
       "common_plans": [
-        "White: Retreat the knight (to Nc3 or Ng3), play d4 to solidify the center, and develop pieces (Nf3, Bd3/Be2) to gain tempi by attacking the exposed black queen.",
+        "White: Retreat the knight (to Nc3 or Ng3), play d4 to solidify the centre, and develop pieces (Nf3, Bd3/Be2) to gain tempi by attacking the exposed black queen.",
         "Black: Support the advanced queen with piece development (...Nf6, ...e6), challenge White's central control with a timely ...c5 pawn break, and use the active queen to create threats before it becomes a liability."
       ],
       "version": "1.0",

@@ -1,0 +1,106 @@
+{
+  "views": "data/content-review/views/2026-11-01.json",
+  "created": "2026-11-29",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp3ppp/4p3/2pn4/3P4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 0 6",
+      "name": "QGD: Semi-Tarrasch, 6.g3",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview and plans gave Black a d5-pawn and an IQP straight away, but Black's d-pawn was exchanged on move 5 and the d5-square holds a knight; rewritten around the long diagonal and the c5/d4 tension."
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1p3/2pn4/3P4/2N2NP1/PP2PP1P/R1BQKB1R w KQkq - 1 7",
+      "name": "QGD: Semi-Tarrasch, 6.g3 Nc6",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Same error: a Black d5-pawn and ...d5-d4 that do not exist; rewritten around 7...cxd4 or 7...Be7 and the IQP that 9.Nxd5 exd5 10.dxc5 can create."
+    },
+    {
+      "fen": "r1bqk2r/pp2bppp/2n1p3/2pn4/3P4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 3 8",
+      "name": "QGD: Semi-Tarrasch, 6.g3 Nc6 7.Bg2 Be7",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 2 had ...dxc4 with no Black d-pawn; rewritten. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2n1p3/2pn4/3P4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 5 9",
+      "name": "QGD: Semi-Tarrasch, 6.g3, Main Line",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plans pressed and advanced a d5-pawn that only appears after 9.Nxd5 exd5; made conditional on that exchange. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2n1p3/2pn4/3PP3/2N2NP1/PP3PBP/R1BQ1RK1 b - - 0 9",
+      "name": "QGD: Semi-Tarrasch, 6.g3, Main Line, 9.e4",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview and plans treated 9.e4 as giving Black an IQP (it gives White a broad centre after ...Nxc3 bxc3) and had ...d5-d4 with no Black d-pawn. Rewritten."
+    },
+    {
+      "fen": "r1bq1rk1/pp3ppp/2n5/2bp4/8/5NP1/PP2PPBP/R1BQ1RK1 w - - 0 11",
+      "name": "QGD: Semi-Tarrasch, 6.g3, Main Line, 9.Nxd5 exd5 10.dxc5 Bxc5",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 2 had ...Ne4 (no knight can reach e4). British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp3ppp/2n5/2bp2B1/8/5NP1/PP2PPBP/R2Q1RK1 b - - 1 11",
+      "name": "QGD: Semi-Tarrasch, 6.g3, Main Line, 9.Nxd5 exd5 10.dxc5 Bxc5 11.Bg5",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "White plan 3 had Bb2 with the dark-squared bishop already on g5. British spelling."
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/2PP4/2N2NP1/PP2PP1P/R1BQKB1R w KQkq - 0 6",
+      "name": "Queen's Gambit Declined: Semi-Tarrasch Defense",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview said Black accepts an IQP and plans had ...d5-d4 into White's d4-pawn; reviewer rejected a first fix placing the bishop on g2 too early and calling the c-file open. Rewritten."
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/4p3/2pn4/3PP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 6",
+      "name": "Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview and plans called the d4-e4 centre an IQP and pushed d4-d5 into the d5-knight. Rewritten."
+    },
+    {
+      "fen": "rnbq1rk1/pp3ppp/4p3/1B6/3PP3/5N2/P2Q1PPP/R3K2R b KQ - 2 11",
+      "name": "Queen's Gambit Declined: Semi-Tarrasch Defense, Kmoch Variation",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview called the Kmoch an IQP position (White has the d4-e4 centre); Black plan 2 blockaded a d4-pawn that is not isolated, plan 4 had ...b5 onto the bishop's square; reviewer rejected a first overview with a false ...b6/Bc6 tactic (the b8-knight covers c6)."
+    }
+  ]
+}

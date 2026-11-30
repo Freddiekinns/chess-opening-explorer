@@ -1,0 +1,106 @@
+{
+  "views": "data/content-review/views/2026-11-01.json",
+  "created": "2026-11-30",
+  "pages": [
+    {
+      "fen": "rnbqk2r/pp3ppp/4pn2/3p4/1bPP4/2N2N2/PP3PPP/R1BQKB1R w KQkq - 0 7",
+      "name": "Nimzo-Indian Defense, Panov Attack",
+      "eco": "E54",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had d4-d5 into Black's d5-pawn before any exchange. British spelling."
+    },
+    {
+      "fen": "rnb2rk1/pp2qppp/4pn2/2p5/1bBP4/2N1PN2/PP3PPP/R1BQ1RK1 w - - 1 9",
+      "name": "Nimzo-Indian Defense: Normal Variation, Gligoric System, Smyslov Variation",
+      "eco": "E54",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black has no d-pawn after 7...dxc4, yet the overview and plan 4 had Black recapturing ...exd5 and plan 2 creating hanging pawns. Reviewer rejected a first redraft of plan 4 (a pin on c3 with White castled); fixed. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/pp3ppp/4pn2/8/1bBp4/2N1PN2/PP3PPP/R1BQ1RK1 w - - 0 9",
+      "name": "Nimzo-Indian: Main Line, 7...dxc4 8.Bxc4 cxd4",
+      "eco": "E54",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had d4-d5 with Black's pawn on d4 before exd4. British spelling."
+    },
+    {
+      "fen": "rn1q1rk1/pb3ppp/1p2pn2/6B1/1bBP4/2N2N2/PP3PPP/2RQ1RK1 b - - 3 11",
+      "name": "Nimzo-Indian: Main Line, Karpov, 10.Bg5 Bb7 11.Rc1",
+      "eco": "E54",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 had impossible knight routes (...Nbd7-b8-d7, ...Nbd7-f8-e6 with a rook on f8); plan 4 pressed a White e4-pawn that does not exist. British spelling."
+    },
+    {
+      "fen": "rn1q1rk1/pb3ppp/1p2pn2/6B1/1bBP4/2N2N2/PP3PPP/R2QR1K1 b - - 3 11",
+      "name": "Nimzo-Indian: Main Line, Karpov, 10.Bg5 Bb7 11.Re1",
+      "eco": "E54",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "needs-research",
+      "notes": "Overview and plan 3 fixed (the e-file is half-open, not open). Plan 1 (Ng5 with White's bishop on g5) and plan 4 (...Nbd7-b6-d5) rewrites were each rejected twice (queen and bishop both on d3; then the bishop is on c4; the b8-knight route through b6 is blocked, then given two jobs); old text kept and the plan 4 reference added to the skips. Plan 1 still names Ng5 with the bishop on g5. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1ppp/4pn2/2p5/1bBP4/P1N1PN2/1P3PPP/R1BQ1RK1 b - - 0 9",
+      "name": "Nimzo-Indian: Main Line, Bronstein, 9.a3",
+      "eco": "E55",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview and plan 2 gave White a doubled c-pawn and a c4-pawn after 9...Bxc3 10.bxc3 (the c4-pawn is gone); plan 1 had f2-f4 behind the f3-knight and b2-b4 into the bishop. Reviewer rejected a first redraft of plan 1 (b-pawn expansion after bxc3); fixed. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1ppp/4pn2/2p5/1bBP4/4PN2/PP2NPPP/R1BQ1RK1 b - - 2 9",
+      "name": "Nimzo-Indian: Main Line, Bronstein, 9.Ne2",
+      "eco": "E55",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview claimed 9.Ne2 sidesteps an IQP that 9.Qe2 allows; plan 1 had an ambiguous Nxd4 and plan 2 pressed a non-existent e4-pawn. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/p2n1ppp/1p2pn2/2p5/1bBP4/2N1PN2/PP2QPPP/R1B2RK1 w - - 0 10",
+      "name": "Nimzo-Indian: Main Line, Bronstein, 9.Qe2 b6",
+      "eco": "E55",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 3 had ...c4 with White's bishop on c4; plan 4 had the c3-knight going to e2 where the queen stands. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp3ppp/2n1pn2/2pp4/1bPP4/P1NBPN2/1P3PPP/R1BQ1RK1 b - - 0 8",
+      "name": "Nimzo-Indian: Main Line, 7...Nc6 8.a3",
+      "eco": "E56",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview missed the main line 8...Bxc3 9.bxc3 with ...Qc7 and ...e5; plan 1 had d4-d5 into Black's d5-pawn; plans 2-4 vague. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp3ppp/2n1pn2/b1pp4/2PP4/P1NBPN2/1P3PPP/R1BQ1RK1 w - - 1 9",
+      "name": "Nimzo-Indian: Main Line, 7...Nc6 8.a3 Ba5",
+      "eco": "E56",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White gaining the bishop pair with Bxc3 when Black's bishop is on a5; plan 2 claimed a pin on c3 with White castled. Reviewer rejected a first redraft of plan 1 (kingside attack against an IQP structure); fixed. British spelling."
+    }
+  ]
+}

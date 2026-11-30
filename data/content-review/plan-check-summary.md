@@ -1,10 +1,10 @@
 # Plan reference check
 
-907 references on 716 of 12377 pages fail the check and show as plain text.
+852 references on 667 of 12377 pages fail the check and show as plain text.
 
-- Plans: 41062, of which 5437 name no move, route, square or piece
-- References by kind: {"square":16898,"piece":16225,"move":56012,"route":8357}
-- References by result: {"now":71637,"on-board":15290,"later":9658,"invalid":907}
+- Plans: 41062, of which 5439 name no move, route, square or piece
+- References by kind: {"square":16920,"piece":16264,"move":56081,"route":8331}
+- References by result: {"now":71741,"on-board":15338,"later":9665,"invalid":852}
 
 ## Most viewed flagged pages (views from 2026-11-01.json)
 
@@ -66,9 +66,9 @@
   - `e4`: No piece can play e4 here, now or after the plan's earlier moves
 - **D41 QGD: Semi-Tarrasch, 6.e4, Main Line** (0 views)
   - `c5`: No piece can play c5 here, now or after the plan's earlier moves
-- **D57 Queen's Gambit Declined: Lasker Defense, Bernstein Variation** (0 views)
-  - `d4-d5`: One step of d4-d5 can't be played here
-- **D58 QGD: Tartakower, 8.Bd3 Bb7 9.O-O Nbd7** (0 views)
-  - `e4`: No piece can play e4 here, now or after the plan's earlier moves
-- **D58 QGD: Tartakower, 8.Be2** (0 views)
-  - `e4`: No piece can play e4 here, now or after the plan's earlier moves
+- **D76 Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.e3 e5** (0 views)
+  - `c4-c5`: One step of c4-c5 can't be played here
+- **D77 Neo-Grünfeld Defense: Classical Variation** (0 views)
+  - `...Na6-c7-b5`: One step of ...Na6-c7-b5 can't be played here
+- **D77 Neo-Grünfeld Defense: Classical Variation, Polgar Variation** (0 views)
+  - `Bb5`: No piece can play Bb5 here, now or after the plan's earlier moves

@@ -16540,5 +16540,65 @@
     "verdict": "fixed",
     "contentHash": "bc72e141b01c1fc7",
     "notes": "Plan 4 had ...Qc7 onto Black's own c7-pawn; plan 2 prepared ...c5 with the c6-knight in the way; overview credited Black with the bishop pair. British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/5np1/3p4/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b - - 0 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "eb9e3d7080dc9ffe",
+    "notes": "Plan 2 routed a knight via ...Na6-c7 with the c7-pawn still home; plan 1 had b4-b5 queenside expansion and no plan for regaining c4; overview rewritten around the 6...dxc4 / 6...c6 / 6...Nc6 choice. British spelling."
+  },
+  "r1bq1rk1/ppp1ppbp/2n2np1/3p4/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - - 1 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "ac306c7660dfd672",
+    "notes": "Plan 2 suggested Bb5 pinning the c6-knight (the light-squared bishop is on g2, f1 is a rook); plan 1 offered ...Nxd4 (drops a piece) and ...cxd4 with the knight blocking the c-pawn. Overview rewritten. British spelling."
+  },
+  "rn1q1rk1/pp2ppbp/2p2np1/3p1b2/2PP4/5NP1/PP1NPPBP/R1BQ1RK1 w - - 2 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "52381484e6a790c4",
+    "notes": "Plan 1 supported e4 with Rc1 while the c1-bishop blocks the rook (reviewer rejected a first rewrite with Qc2, which hangs the queen to ...Bxc2; fixed and re-accepted). British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/2p2np1/3p4/2PP4/1Q3NP1/PP2PPBP/RNB2RK1 b - - 1 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "9e24ad1292b6f39f",
+    "notes": "Plan 1 expanded with a3 and b4 while the queen on b3 blocks the b-pawn; overview said the queen eyes the long diagonal. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/2p2np1/3P4/3P4/5NP1/PP2PPBP/RNBQ1RK1 b - - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "8de4c40fa1a18abe",
+    "notes": "Plan 1 played Rc1 with the c1-bishop in the way; overview and plans spoke of White pressing on 'the d5-pawn' that is White's own after 7.cxd5, and plan 2 had a stray ...Na6-c7. British spelling."
+  },
+  "r1bq1rk1/pp3pbp/2n1pnp1/3pN3/3P4/2N3P1/PP2PPBP/R1BQ1RK1 w - - 0 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "40865fb303705bb1",
+    "notes": "Plan 1 offered Bxc6 (the g2-bishop is blocked by d5) and a 'queenside majority' that Nxc6 bxc6 does not create; plan 2 had ...Nxe5 then ...f6 with the f6-knight hit; plan 3 an open d-file that is closed. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/6p1/3pN3/3Pn3/2N3P1/PP2PPBP/R1BQ1RK1 b - - 3 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "9254ede032141329",
+    "notes": "Plan 1 exchanged knights on e4 and then pressed a d5-pawn that would be gone; plan 2 spoke of counterplay on the closed d-file; plan 3's square list was misread as moves. British spelling."
+  },
+  "rnbq1rk1/pp3pbp/4pnp1/3pN3/3P4/2N3P1/PP2PPBP/R1BQ1RK1 b - - 1 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "ad7ac6a569252239",
+    "notes": "Plan 1's Rb1-b4 runs through White's own b2-pawn; rewritten around f4, Be3/Bg5 and e4. British spelling."
+  },
+  "r1bq1rk1/pp1n1pbp/2n1p1p1/3pN3/3P1P2/2N1B1P1/PP2P1BP/R2Q1RK1 b - - 2 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "f1849100b713d9d2",
+    "notes": "Plan 1 brought the queen via Qe1-g3/h4 through White's own g3-pawn; plan 3 rerouted the d7-knight to b6 'via f8'. British spelling."
+  },
+  "r1bq1rk1/pp3pbp/1nn1p1p1/3pN3/3P1P2/2N3P1/PP2PBBP/R2Q1RK1 b - - 4 12": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "46dc52c2d5da7b56",
+    "notes": "Plan 1 named an e3-e4 break with the pawn still on e2; plan 2 listed squares the parser read as moves; plan 3's Bf2-g1-h2 route runs through the castled king. British spelling."
   }
 }

@@ -111057,7 +111057,7 @@
       "eco_js": "Neo-Gruenfeld Defense: Classical Variation"
     },
     "analysis_json": {
-      "description": "The Neo-Grünfeld Defense is a modern and flexible system where Black combines the solid fianchetto structure with a direct challenge to the center via ...d5. Unlike the main line Grünfeld, White's delayed c4-pawn push leads to a more strategic and less overtly tactical battle. The game revolves around a sophisticated fight for central control, where understanding pawn breaks and the long-range power of the fianchettoed bishops is paramount. This opening suits players who appreciate dynamic, strategically complex positions and are comfortable navigating nuanced middlegames.",
+      "description": "The Neo-Grünfeld Defence arises when Black meets White's kingside fianchetto with ...d5 and White adds c2-c4 only now, with both sides already castled. Black chooses between 6...dxc4, taking the pawn and hitting d4 with ...c5 or ...Nc6 while White regains it, the solid Slav-like 6...c6, and 6...Nc6. White's g2-bishop gives the play a Catalan flavour, so it is more strategic and less forcing than the main-line Grünfeld. It suits players who like flexible positions where pawn breaks and the long diagonals decide the middlegame.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -111100,9 +111100,9 @@
         "Queenside expansion vs. central counterplay"
       ],
       "common_plans": [
-        "White: Solidify the center, often with Nc3, and use the space advantage to launch a queenside expansion with b4-b5 or prepare a central push.",
-        "Black: Undermine White's center, typically by capturing on c4 (dxc4) followed by moves like ...Na6-c7-b5 or by preparing the ...c5 pawn break.",
-        "White: Utilize the g2-bishop to exert long-term pressure on Black's queenside and d5-pawn.",
+        "White: Develop with Nc3 and, after ...dxc4, regain the pawn with Na3 or Qa4, keeping the g2-bishop's pressure on the long diagonal.",
+        "Black: Take on c4 with ...dxc4 and strike at d4 with ...c5 or ...Nc6, or keep a solid Slav-style centre with ...c6.",
+        "White: Use the g2-bishop to exert long-term pressure on Black's queenside and the d5-pawn.",
         "Black: Activate the g7-bishop by challenging White's central pawns and create counterplay against the d4-pawn."
       ],
       "version": "1.0",
@@ -111188,7 +111188,7 @@
       "eco_js": "Neo-Gruenfeld Defense: Classical Variation, Polgar Variation"
     },
     "analysis_json": {
-      "description": "The Polgar Variation is a sharp and provocative response to the Classical Neo-Grünfeld, immediately challenging White's central control with the knight on c6. This approach steers the game away from typical Grünfeld structures and into dynamic, often unbalanced territory where active piece play and initiative are paramount. It is an excellent choice for aggressive, tactical players who enjoy creating immediate problems for their opponent and are comfortable navigating complex middlegames.",
+      "description": "The Polgar Variation, 6...Nc6, develops the knight in front of the c-pawn, giving up the usual ...c5 and ...c6 breaks in exchange for quick piece pressure on d4. Black's play comes from ...dxc4, the g7-bishop on the long diagonal and the ...e5 break, while White tries to gain space in the centre, with e2-e4 after an exchange on d5, or d4-d5 against the knight once Black has taken on c4. The play is concrete and piece-driven, suiting active players who prefer quick development to a fixed pawn structure.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -111226,8 +111226,8 @@
         "Provocation"
       ],
       "common_plans": [
-        "For Black: Challenge White's d4-pawn, often via ...Nxd4 or ...cxd4, to open lines for active pieces. Develop the queenside with ...a6 and ...b5 to create counterplay. Utilize the fianchettoed bishop on the long diagonal.",
-        "For White: Solidify the center, often by capturing on d5 to clarify the structure. Exploit Black's provocative setup with moves like Bb5, pinning the c6 knight. Use the space advantage to restrict Black's pieces and build a queenside initiative."
+        "Black: Take on c4 with ...dxc4 and hit d4 with the c6-knight, the g7-bishop and the ...e5 break; with the knight blocking the c-pawn, ...c5 is not available.",
+        "White: Gain space in the centre, either with cxd5 Nxd5 and e2-e4 to chase the knight, or, after ...dxc4, with d4-d5 against the c6-knight, then develop with Nc3 and regain the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:20:05.008Z"
@@ -111530,7 +111530,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c6 7.Nbd2 Bf5",
     "scid": "D78n",
     "analysis_json": {
-      "description": "This variation of the Neo-Gruenfeld is a highly solid and strategic system for Black, often compared to a Slav Defense structure. By developing the light-squared bishop to f5 before playing ...e6, Black immediately solves the problem of a 'bad bishop' and aims for a comfortable, maneuvering game. This opening is perfect for patient, positional players who enjoy accumulating small advantages and outplaying their opponents in a long strategic battle, rather than seeking immediate tactical complications.",
+      "description": "This variation of the Neo-Gruenfeld is a highly solid and strategic system for Black, often compared to a Slav Defence structure. By developing the light-squared bishop to f5 before playing ...e6, Black immediately solves the problem of a 'bad bishop' and aims for a comfortable, manoeuvring game. This opening is perfect for patient, positional players who enjoy accumulating small advantages and outplaying their opponents in a long strategic battle, rather than seeking immediate tactical complications.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -111571,7 +111571,7 @@
         "Prophylaxis and Maneuvering"
       ],
       "common_plans": [
-        "White: Prepare the central e2-e4 push, often supported by Qe2 and Rc1.",
+        "White: Prepare the central e2-e4 push, often supported by Re1 and Qb3, or first chase the f5-bishop with Nh4.",
         "White: Challenge the active Bf5 with Nh4, aiming to trade it or force it to a less active square.",
         "Black: Solidify the position with ...e6 and ...Nbd7, followed by queenside counterplay with ...a5 and ...b5.",
         "Black: Maintain control over the e4-square and use the active Bf5 to restrict White's pieces."
@@ -111931,7 +111931,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c6 7.Qb3",
     "scid": "D78g",
     "analysis_json": {
-      "description": "This variation of the Neo-Gruenfeld is a highly strategic and nuanced system where both sides prioritize solid development and long-term plans. White's 7.Qb3 places immediate pressure on Black's queenside and eyes the long diagonal, aiming for a slight but persistent edge. The resulting positions are less about sharp tactical clashes and more about subtle maneuvering, making it ideal for patient, positional players who excel at understanding pawn structures and accumulating small advantages.",
+      "description": "This variation of the Neo-Gruenfeld is a strategic system where both sides prioritise solid development and long-term plans. White's 7.Qb3 puts immediate pressure on b7 and, with the c4-pawn, on d5, and Black usually answers by taking on c4 or by offering a queen trade with ...Qb6. The resulting positions are less about sharp tactical clashes and more about subtle manoeuvring, making it ideal for patient, positional players who understand pawn structures and like accumulating small advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -111973,7 +111973,7 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Use the queen on b3 to pressure b7 and d5, often followed by queenside expansion with a3 and b4. White aims to control the h1-a8 diagonal and slowly build an advantage.",
+        "White: Use the queen on b3 to press on b7 and, together with the c4-pawn, on d5, then develop with Nc3 and Rd1 while the g2-bishop controls the h1-a8 diagonal.",
         "Black: Solidify the position with moves like ...a5 (to stop b4) or ...Qb6 (to challenge White's queen). Black will complete development, often with ...Nbd7, and seek counterplay by challenging White's central control or queenside ambitions."
       ],
       "version": "1.0",
@@ -112230,7 +112230,7 @@
       "chessGraph": "D79"
     },
     "analysis_json": {
-      "description": "This variation of the Gruenfeld leads to a structure resembling the Slav Defense, creating a rich strategic battle. White leverages a central space advantage and pressure on the d5-pawn, while Black relies on the power of the fianchettoed bishop and solid structure to generate counterplay. It's an opening for sophisticated players who excel at positional maneuvering, long-term planning, and understanding subtle structural nuances.",
+      "description": "With 7.cxd5 White releases the central tension into an Exchange Slav structure: after 7...cxd5 the pawns are symmetrical and the c-file is open. White hopes to make something of the extra tempo with Nc3, Ne5 and Bf4 and pressure on d5, while Black relies on the g7-bishop and quick development to equalise. It suits players who are happy in quiet, positional games where small advantages and piece placement matter.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112271,8 +112271,8 @@
         "Queenside Play"
       ],
       "common_plans": [
-        "White: Exert pressure on the d5-pawn and queenside with Nc3, Qb3, and Rc1, aiming to restrict Black's pieces and control the center.",
-        "Black: Solidify the center with ...e6, develop pieces like ...Na6-c7, and use the active Bg7 to create counterplay on the long diagonal and queenside."
+        "White: After 7...cxd5, develop with Nc3, Bf4 and Rc1 to use the open c-file, and press on the d5-pawn with Qb3 and Ne5.",
+        "Black: Recapture with 7...cxd5 for a symmetrical structure and develop with ...Nc6 and ...Bf5 or ...Ne4, using the g7-bishop on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:25:45.611Z"
@@ -112521,7 +112521,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c6 7.cxd5 cxd5 8.Nc3 Nc6 9.Ne5 e6",
     "scid": "D79h",
     "analysis_json": {
-      "description": "This variation of the Neo-Gruenfeld leads to a highly strategic and positional game characterized by a symmetrical pawn structure. The early exchange in the center releases tension, shifting the focus from sharp tactical skirmishes to subtle maneuvering and the accumulation of small advantages. This opening is perfect for patient, strategic players who excel at understanding piece placement, planning long-term, and capitalizing on minor inaccuracies in quiet positions.",
+      "description": "This variation of the Neo-Gruenfeld leads to a highly strategic and positional game characterised by a symmetrical pawn structure. The early exchange in the centre releases tension, shifting the focus from sharp tactical skirmishes to subtle manoeuvring and the accumulation of small advantages. This opening is perfect for patient, strategic players who excel at understanding piece placement, planning long-term, and capitalising on minor inaccuracies in quiet positions.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -112562,9 +112562,9 @@
         "Favorable Piece Exchanges"
       ],
       "common_plans": [
-        "White often plays f4 to solidify the e5-knight and challenge Black's central setup. A key plan is to exchange on c6 (Nxc6 or Bxc6) to create a queenside pawn majority.",
-        "Black's main goal is to neutralize or challenge the Ne5, often via ...Nxe5 followed by ...f6, or by developing with ...b6 and ...Bb7 to control the long diagonal.",
-        "Both sides maneuver to control the open c-file and d-file, often probing for weaknesses in the opponent's camp.",
+        "White: Support the e5-knight with f2-f4 or Bf4, or exchange with Nxc6 bxc6 and then use the half-open c-file and the c5-square against Black's weakened queenside pawns.",
+        "Black: Challenge the e5-knight with ...Nd7 or ...Nxe5, and develop the c8-bishop with ...Bd7, or with ...b6 and ...Bb7.",
+        "Both sides contest the open c-file, while the fight centres on the e5-square and the d4- and d5-pawns.",
         "The game frequently simplifies into an endgame where small structural advantages or superior piece activity become decisive."
       ],
       "version": "1.0",
@@ -112677,9 +112677,9 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White: Exchange the central knights to create a small but lasting pressure against the d5-pawn, often using the open c-file with Rc1 and Bf4.",
-        "Black: Maintain the strong knight on e4 to cramp White, or exchange it to ease the position and seek counterplay on the d-file and with active piece play (...Bf5, ...Nc6).",
-        "Both sides: Maneuver minor pieces to control key squares (e4, d5, c5) and be ready for a tactical sequence that can clarify the position or lead to a favorable endgame."
+        "White: Use the e5-knight and the g2-bishop against d5 and e4, with Qb3, Bf4 and Rc1 on the open c-file; if the knights are exchanged on e4, the black pawn that recaptures there becomes a target.",
+        "Black: Keep the e4-knight as long as it is safe, or exchange it with ...Nxc3, and develop with ...Nc6 and ...Bf5 to challenge the e5-knight.",
+        "Both sides: Manoeuvre the minor pieces to control the e4-square and the c5-square, and watch for tactics on the long diagonals that can clarify the position or lead to a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:28:01.039Z"
@@ -112863,7 +112863,7 @@
     "name": "Neo-Gruenfeld, Main Line",
     "scid": "D79j",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld Main Line leads to a highly strategic and positional battle, diverging from the sharp, tactical nature of the traditional Gruenfeld. By establishing a solid, symmetrical pawn structure, both sides engage in a sophisticated game of maneuver, focusing on control of the central e5-square and the long-term activity of their pieces. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outmaneuvering their opponents in complex, yet often quiet, positions.",
+      "description": "The Neo-Gruenfeld Main Line leads to a highly strategic and positional battle, diverging from the sharp, tactical nature of the traditional Gruenfeld. By establishing a solid, symmetrical pawn structure, both sides engage in a sophisticated game of manoeuvre, focusing on control of the central e5-square and the long-term activity of their pieces. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outmaneuvering their opponents in complex, yet often quiet, positions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112904,9 +112904,9 @@
         "Symmetrical pawn structures"
       ],
       "common_plans": [
-        "White: Support the key Ne5 knight, often with f2-f4, and seek a space advantage. Prepare a queenside expansion with a4 and Rb1-b4.",
+        "White: Support the e5-knight with f2-f4 and develop with Be3 or Bg5, keeping the option of e2-e4 to open the centre.",
         "Black: Challenge White's central control by trading the Ne5 knight, typically via ...Nfd7. Exert pressure on the d4-pawn with ...Qb6 and seek counterplay by rerouting pieces.",
-        "Both sides aim to provoke weaknesses and seek favorable piece exchanges, often leading to a technical endgame."
+        "Both sides aim to provoke weaknesses and seek favourable piece exchanges, often leading to a technical endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:29:14.928Z"
@@ -113036,7 +113036,7 @@
     "name": "Neo-Gruenfeld, Main Line, 10.f4 Nc6 11.Be3",
     "scid": "D79m",
     "analysis_json": {
-      "description": "This line of the Neo-Gruenfeld leads to a strategically complex and double-edged battle. White's aggressive 10.f4 stakes a claim for a space advantage and kingside initiative, but it also creates potential long-term weaknesses. Black maintains a solid, flexible structure, aiming to neutralize White's pressure and launch a counterattack against the center. This opening is perfect for versatile players who enjoy navigating intricate middlegames where both deep strategic planning and tactical alertness are required to prevail.",
+      "description": "This line of the Neo-Gruenfeld leads to a strategically complex and double-edged battle. White's aggressive 10.f4 stakes a claim for a space advantage and kingside initiative, but it also creates potential long-term weaknesses. Black maintains a solid, flexible structure, aiming to neutralise White's pressure and launch a counterattack against the centre. This opening is perfect for versatile players who enjoy navigating intricate middlegames where both deep strategic planning and tactical alertness are required to prevail.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -113079,9 +113079,9 @@
         "Exploiting Structural Imbalances"
       ],
       "common_plans": [
-        "White: Support the center (d4, e5) and prepare for kingside expansion with f5, sometimes followed by g4, to launch an attack. The queen often repositions via Qe1-g3/h4.",
-        "Black: Challenge White's central grip with the ...f6 pawn break. Reroute the f-knight (e.g., ...Nf8-e6) to fight for key squares. Target the d4-pawn to undermine White's central structure.",
-        "Black: Another key plan involves rerouting the knight from d7 to b6, often via f8, to control the c4 square and prepare queenside counterplay.",
+        "White: Keep the knight on e5, supported by the d4- and f4-pawns, and play either for a kingside attack with g3-g4 and f4-f5 or for quieter pressure with Bf2 and Qd2.",
+        "Black: Challenge the e5-knight with the ...f6 break or exchange it with ...Ncxe5, and keep pressing on the d4-pawn.",
+        "Black: Bring the d7-knight to b6 and c4, where it hits the e3-bishop and the b2-pawn, often adding ...Qb6 against d4 and b2.",
         "Both: Carefully time piece exchanges on e5. The resulting pawn structure and piece activity after trades often dictate the course of the middlegame."
       ],
       "version": "1.0",
@@ -113212,7 +113212,7 @@
     "name": "Neo-Gruenfeld, Main Line, 10.f4 Nc6 11.Be3 Nb6 12.Bf2",
     "scid": "D79n",
     "analysis_json": {
-      "description": "This line of the Neo-Gruenfeld leads to a sophisticated and strategically dense middlegame. White establishes a strong central presence with the Ne5 knight and f4-pawn, aiming for a space advantage and potential kingside pressure, while Black maintains a solid, flexible structure, looking to undermine White's center and create counterplay. This opening is perfect for patient, strategic players who enjoy maneuvering, long-term planning, and navigating complex positional battles.",
+      "description": "This line of the Neo-Gruenfeld leads to a sophisticated and strategically dense middlegame. White establishes a strong central presence with the Ne5 knight and f4-pawn, aiming for a space advantage and potential kingside pressure, while Black maintains a solid, flexible structure, looking to undermine White's centre and create counterplay. This opening is perfect for patient, strategic players who enjoy manoeuvring, long-term planning, and navigating complex positional battles.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -113253,9 +113253,9 @@
         "Potential for a kingside attack for White"
       ],
       "common_plans": [
-        "White: Support the center with Qd2 and Rac1, preparing the e3-e4 pawn break or a kingside attack with g4.",
-        "Black: Challenge the center with the ...f6 pawn break, create queenside counterplay with ...a6 and ...b5, and reroute the b6-knight to a more active square like c4 or d7.",
-        "White: The Bf2-g1-h2 maneuver to bolster the kingside and prepare to challenge Black's fianchettoed bishop.",
+        "White: Develop with Qd2 and Rac1, then prepare the central break e2-e4, or a kingside push with g3-g4 and f4-f5.",
+        "Black: Challenge the e5-knight with ...f6 or ...Nxe5, and bring the b6-knight to c4, where it hits the b2-pawn; ...Bd7 and ...Rc8 add pressure on the c-file.",
+        "White: With the bishop on f2 guarding d4, White can keep the knight on e5 for a long time; if Black plays ...f6, Nxc6 bxc6 leaves Black with a weak e6-pawn and a target on c6 along the half-open c-file.",
         "Black: Exchanging on e5 to relieve central tension and transition into a slightly different pawn structure."
       ],
       "version": "1.0",

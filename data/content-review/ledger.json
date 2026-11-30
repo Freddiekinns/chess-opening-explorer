@@ -20098,5 +20098,65 @@
     "verdict": "needs-research",
     "contentHash": "df7f8ee813ad5664",
     "notes": "needs-research: plan 1 (b3, Nd2-f1 or e4, a knight on d5) kept with British spelling only, after two rewrites were rejected (the second because 11.Na4 could not be confirmed as the main move). Its Nd2-f1 and e4 knight routes are still wrong. Plan 2 fixed: it routed the d7-knight via f8, where the rook stands. British spelling."
+  },
+  "r1bq1rk1/1p1n1pbp/2pp1np1/p3p3/2PPP3/2N2N1P/PP3PP1/R1BQRBK1 b - - 0 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6b6cf2efeedc5e92",
+    "notes": "Plan 3 wrote exd4 Nxd4 without dots (parser read it as White's); plan 1 had a g4 idea that does not fit; overview and plans now give the real ...exd4/...Re8/...Nc5 plan against e4. British spelling."
+  },
+  "r1bqr1k1/1p1n1pbp/2pp1np1/p3p3/2PPP3/2N2N2/PP3PPP/1RBQRBK1 w - - 2 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "456af341e682dd55",
+    "notes": "Plan 2's ...Nf8-g6-h4 route is blocked by the g6-pawn; plan 1 said Bd3 challenges the g7-bishop; overview and plans rewritten around 11.d5 and the ...exd4 pressure on e4. British spelling."
+  },
+  "r1bqr1k1/1p3pbp/2pp1np1/p1nPp3/2P1P3/1PN2N2/P4PPP/1RBQRBK1 b - - 0 12": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "5ae102f4c8c99340",
+    "notes": "Plan 1 pushed c5 onto Black's knight and talked of a passed pawn; overview, plans and the ...f5 preparation rewritten (the f6-knight blocks the f-pawn). British spelling."
+  },
+  "r1bq1rk1/ppp2pbp/2np1np1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQ1RK1 w - - 2 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "8ea8e3d9bd04c808",
+    "notes": "Plan 1's ...Rf6-h6 needs ...f5 first and plan 3's ...Nxe3 does not follow ...Ng4 Bg5; rewritten around 8.d5, 8.Be3 Ng4 and 8.dxe5. British spelling."
+  },
+  "r1bq1rk1/ppp1npbp/3p1np1/3Pp3/1PP1P3/2N2N2/P3BPPP/R1BQ1RK1 b - - 0 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "f3e3627bce63a6e2",
+    "notes": "Plan 2 played ...f5 and ...f4 with the f6-knight still blocking; overview now gives 9...Nh5 as the main reply. British spelling."
+  },
+  "r1bq1rk1/ppp1npbp/3p1np1/3Pp3/2P1P3/2N2N2/PP1BBPPP/R2Q1RK1 b - - 2 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6a291c8c709e9069",
+    "notes": "Plan 4 had a Ne7-d7 knight move that cannot happen; plan 1 had the bishop rerouting to c1; overview claimed Bd2 counters the kingside attack. Rewritten. British spelling."
+  },
+  "r1bq1rk1/ppp1npbp/3p1np1/3Pp3/2P1P3/2N5/PP1NBPPP/R1BQ1RK1 b - - 2 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "b62cb1e4de4b1ee6",
+    "notes": "Plan 1 had Nb1-c3 (the knight is already on c3); plan 3 had Nd2-f1 onto the rook; plans rewritten around a3/Rb1/b4, Nb3 and f3. Overview British spelling only."
+  },
+  "r1bq1rk1/ppp2pbp/2np1np1/4p3/2PPP3/2N1BN2/PP2BPPP/R2Q1RK1 b - - 3 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a659c10ee671b4ab",
+    "notes": "Overview called 8.Be3 a Mar del Plata with an all-out storm, and plan 2 had ...f5-f4 with no pawn on f5; rewritten around 8...Ng4 9.Bg5 f6 10.Bh4 g5 11.Bg3 and 8...Re8. British spelling."
+  },
+  "r1bq1rk1/ppp1npbp/3p1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "b9fbe369da085392",
+    "notes": "Plan 1 had Nb1-a3-c2 (knight is on c3) and Nf1; plan 2 played ...f5 with the f6-knight in the way. Overview British spelling only (Defence)."
+  },
+  "r1bq1rk1/1pp1npbp/3p1np1/p2Pp3/2P1P3/2N5/PP1NBPPP/R1BQ1RK1 w - - 0 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "bb8a2813172bfcce",
+    "notes": "Plan 1 had Nd2-c4 onto White's own pawn; plan 2 had ...f5-f4-f3 with no pawn on f5; plan 3 said ...a5 prevents b4. Fixed. British spelling."
   }
 }

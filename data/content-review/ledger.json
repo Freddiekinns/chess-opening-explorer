@@ -18404,8 +18404,8 @@
   "rnbqk2r/pp1p1ppp/4pn2/2b5/2P5/2N5/PPQ1PPPP/R1B1KBNR w KQkq - 0 6": {
     "reviewedAt": "2026-11-30",
     "verdict": "fixed",
-    "contentHash": "4a6a9522b5fa06c0",
-    "notes": "Overview gave Black an isolated queen's pawn when White has no d-pawn and Black has a central majority; plan 1 had a ...d5-d4 break and a space advantage; plan 2 blockaded an IQP on d4 that does not exist; plan 4 had Be2 without e3 and a d5-pawn target. British spelling."
+    "contentHash": "f7613e24e82d9459",
+    "notes": "Follow-up to batch 2026-11-30-32: plan 3 reworded so d5 and e4 read as squares."
   },
   "r1bqk2r/pp1p1ppp/n3pn2/2P5/1bP5/2N5/PPQ1PPPP/R1B1KBNR w KQkq - 1 6": {
     "reviewedAt": "2026-11-30",
@@ -18448,5 +18448,59 @@
     "verdict": "fixed",
     "contentHash": "3757f4b7f0908258",
     "notes": "Overview and plan 1 gave White the bishop pair when both sides keep both bishops; plan 2 had a ...b5 minority attack; plan 3 called the bishop going to b2 light-squared; plan 4 rerouted the f6-knight via d7 to b6. British spelling."
+  },
+  "r1bq1rk1/pp1p1ppp/n3pn2/2P5/1bP5/2N2N2/PPQ1PPPP/R1B1KB1R w KQ - 3 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a67a451699f5f63a",
+    "notes": "Overview had Black keeping the bishop pair and an open c-file; plan 1 used a bishop pair Black does not hold; plan 3 had e3-e4 with the pawn on e2; plan 4 reworded so White's e-pawn advance reads as White's. British spelling."
+  },
+  "r1bq1rk1/pp1p1ppp/n3pn2/2P5/1bP5/2N2N2/PPQBPPPP/R3KB1R b KQ - 4 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "96a2e819629768a5",
+    "notes": "Overview had 7.Bd2 challenging the knight (it breaks the pin); plan 2 had Bxc5 from d2 and b4 with Black's bishop on b4. British spelling."
+  },
+  "r1bqk2r/pp1p1ppp/2n1pn2/2p5/2PP4/2bBPN2/PP3PPP/R1BQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "c4ee9a6afc339c61",
+    "notes": "Plan 1 had f2-f4 as White's Hübner plan (it is e3-e4); plan 2 had a knight controlling c5 where Black's pawn stands; plan 4 called c5 a light square. Reviewer rejected a first redraft of plan 4 (trading the d3-bishop is not Black's aim); fixed. British spelling."
+  },
+  "r1bqk2r/pp2nppp/3p1n2/2pPp3/2P1P3/2PB1N2/P4PPP/R1BQK2R w KQkq - 1 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "46870901ea481833",
+    "notes": "Plan 1 had h4-h5 and g4 (the plan is Nh4, g3 and f2-f4); plan 4 reworded so f4 and h4 read as squares. British spelling."
+  },
+  "r1bqk2r/pp3ppp/2nppn2/2p5/2PP4/2PBPN2/P4PPP/R1BQ1RK1 b kq - 1 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "66135252b108d394",
+    "notes": "Plan 2 had Nd2-f1-g3 with the rook on f1; plan 4 called e4 a dark square. British spelling."
+  },
+  "rnbq1rk1/pp1p1ppp/4pn2/2P5/1b1P4/2N5/PP2NPPP/R1BQKB1R b KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "d5849ee820454d19",
+    "notes": "Plan 1 had b4 with Black's bishop on b4. British spelling."
+  },
+  "rnbqk2r/pp3ppp/4pn2/3p4/1bPP4/2N5/PP2NPPP/R1BQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "37770b3200356830",
+    "notes": "Plan 1 had d4-d5 with Black's pawn on d5; plan 3 had Black accepting an IQP that would be White's; plan 4 reworded so f5 and h5 read as squares. British spelling."
+  },
+  "rnbq1rk1/pp1p1ppp/4pn2/8/1bPP4/2N5/PP2NPPP/R1BQKB1R w KQ - 1 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "3a57bf2792448385",
+    "notes": "Plan 1 had Bd3 with the knight on e2 blocking the bishop; plan 2 had ...Bb7 pressing d4. British spelling."
+  },
+  "rn1q1rk1/pb1pbppp/1p2pn2/8/N1Pp4/P2BPN2/1P3PPP/R1BQ1RK1 w - - 1 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "c5449073732ec60d",
+    "notes": "Plan 1 had e3-e4 after exd4 has moved the e-pawn. British spelling."
   }
 }

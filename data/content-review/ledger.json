@@ -228,10 +228,10 @@
     "notes": "Style brief audit (kings-indian-defense-normal-variation, researched 2026-10-03): 5 claims, 0 wrong, 1 unverifiable."
   },
   "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQ - 3 6": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-11-30",
     "verdict": "fixed",
-    "contentHash": "55cdc360a46b1fb4",
-    "notes": "Style brief audit (kings-indian-defense-orthodox-variation, researched 2026-10-03): 8 claims, 1 wrong and fixed in #171, 0 unverifiable."
+    "contentHash": "5b095244fe8e1404",
+    "notes": "Plan 1 had ...f7-f5 with the f6-knight in the way and no closed centre; plan 2 had d4-d5 in a Black plan; plan 3 promised a passed pawn. British spelling."
   },
   "rnbqkb1r/pppppp1p/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 3": {
     "reviewedAt": "2026-11-30",
@@ -19804,5 +19804,59 @@
     "verdict": "fixed",
     "contentHash": "59997121aad470b1",
     "notes": "Plan 1 had routes ...Ne8-d7 and ...Nf6-h5-f4 the parser could not read; plan 2 promised a passed pawn from c4-c5. British spelling."
+  },
+  "rnbq1rk1/ppp1ppb1/3p1npp/6B1/2PPP3/2N2N2/PP3PPP/R2QKB1R w KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "91940cd4bc83ff68",
+    "notes": "Plans 2-3 called Bg5 a pin (the e7-pawn shields the queen) and had ...g5 onto the bishop, with Bh4 named in a Black plan. British spelling."
+  },
+  "rn1q1rk1/ppp1ppbp/3p1np1/8/2PPP1b1/2N2N2/PP2BPPP/R1BQK2R w KQ - 4 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "3835f8d9998ca66e",
+    "notes": "Overview and plan 1 said ...Bxf3 doubles White's pawns (the e2-bishop recaptures); plan 4 had White playing Bxf3 on its own knight; plan 2 assumed the bishop pair before any exchange. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/3p1np1/2p5/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "075ee83ee6314641",
+    "notes": "Plan 4 had cxd4 Nxd4 written so the parser read cxd4 as White's; plan 3 sent a knight to c6 and a5 after d5 hits c6; plan 1 had ...f5 with the f6-knight in the way. British spelling."
+  },
+  "rnbq1rk1/pp3pbp/3ppnp1/2pP4/2P1P3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4bf7e3d10e72316e",
+    "notes": "Overview and plans described a locked centre and kingside attack in a Benoni structure; plan 1 had ...f4; plan 2 had c5 with a black pawn on c5. British spelling."
+  },
+  "rnbqr1k1/pp3pbp/3ppnp1/2pP4/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 w - - 2 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "d82956a228969364",
+    "notes": "Plan 2 had an Nd2-f1-g3 route through the f1-rook and a kingside attack in a Benoni structure. British spelling."
+  },
+  "rnbqr1k1/pp3pbp/3ppnp1/2pP4/2P1P3/2N5/PP1NBPPP/R1BQ1RK1 b - - 3 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "c65056c222ecaedc",
+    "notes": "Overview and plan 1 had the knight going to f1, where the rook stands; plan 1 had c5 with a black pawn on c5 and Nxd5 the parser could not read; plan 2 had ...f5 and ...f4 in a Benoni structure. British spelling."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/2p5/2PPP3/2N2N2/PP2BPPP/R1BQ1RK1 w - - 2 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "0849b4504e0166a2",
+    "notes": "Plan 1 had b4-c5 with a black pawn on c5; plan 2 had a kingside ...f5 attack while the c6-knight is attacked; overview promised a kingside counterattack. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/2pp1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 1 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "68cee1a3078f7f8e",
+    "notes": "Plan 2 had exd5 with no black pawn on d5 yet. British spelling."
+  },
+  "r1bq1rk1/pppnppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 5 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "ca08d601a031378b",
+    "notes": "Plan 3 sent the d7-knight to f8, where the rook stands. British spelling."
   }
 }

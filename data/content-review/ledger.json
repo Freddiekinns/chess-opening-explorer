@@ -17374,5 +17374,65 @@
     "verdict": "fixed",
     "contentHash": "12b5a4c3faab12de",
     "notes": "Plan 1 routed the d2-knight to f1, where the rook stands; plan 2 used an open c-file that Black's c6-pawn closes. British spelling."
+  },
+  "r1bq1rk1/p2nbppp/1pp1pn2/8/2PPp3/5NP1/PPQN1PBP/R1B2RK1 w - - 0 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "0cb60ac2ab26edec",
+    "notes": "Plan 2 used a c-file closed by Black's own c6-pawn; plan 3's bare e5 read as an impossible pawn move. British spelling."
+  },
+  "r1bq1rk1/p2nbppp/1pp1p3/8/2PPQ3/5NP1/PP3PBP/R1B2RK1 b - - 0 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "75a8392aac740bab",
+    "notes": "Plan 2's ...a5-a4 started from a5 with the pawn on a7; the c8-bishop's usual b7 square was missing. British spelling."
+  },
+  "rnbqkb1r/p2p1ppp/4pn2/1ppP4/2P5/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "23f063c14784d117",
+    "notes": "Plan 1 had ...d6-d5 onto White's d5-pawn instead of the real ...exd5 or ...fxe6 and ...d5 centre; plan 3 claimed an open a-file. British spelling."
+  },
+  "rnbqkb1r/p2p1ppp/4pn2/1ppP2B1/2P5/5N2/PP2PPPP/RN1QKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "501295bb90e92a04",
+    "notes": "Plan 2 played ...g5 with White's bishop still on g5; now conditional on Bh4. British spelling."
+  },
+  "rnbqkb1r/p2p1pp1/5n1p/1ppP2B1/8/5N2/PP2PPPP/RN1QKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "358d96454e9bc655",
+    "notes": "Plans named White's Bxf6 and Bh4 as Black moves and ...g5 onto the g5-bishop; reworded as conditions. British spelling."
+  },
+  "rnbqkb1r/p2p1pp1/4pn1p/1ppP2B1/2P5/5N2/PP2PPPP/RN1QKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "fdd23704a378ac65",
+    "notes": "Plans 3 and 4 played ...g5 onto the g5-bishop; reworded to follow 6.Bh4. British spelling."
+  },
+  "rnbqkb1r/1ppp1ppp/p3pn2/8/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "eed562bc88711154",
+    "notes": "Plan 2 described White's set-up as a route d4-c4-Nf3-e3. British spelling."
+  },
+  "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 2 4": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "2e1df71949f066d6",
+    "notes": "Plan 1 traded the b4-bishop for a c3-knight White does not have; plan 2 had Black trading on c3. British spelling."
+  },
+  "rnbqk2r/pppp1ppp/4pn2/8/2PP4/5N2/PP1bPPPP/RN1QKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "fa5107d6ebac2a4d",
+    "notes": "Overview called the traded bishop light-squared; plan 1 claimed a bishop pair White does not have after the dark-squared bishops are exchanged; plan 2 neutralised two white bishops. British spelling."
+  },
+  "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/5N2/PP1NPPPP/R1BQKB1R b KQkq - 3 4": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "f4e453f3b9d77d89",
+    "notes": "Plan 4 expanded with b4 onto the b4-bishop. British spelling."
   }
 }

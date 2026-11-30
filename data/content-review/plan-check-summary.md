@@ -1,10 +1,10 @@
 # Plan reference check
 
-725 references on 569 of 12377 pages fail the check and show as plain text.
+679 references on 531 of 12377 pages fail the check and show as plain text.
 
-- Plans: 41062, of which 5431 name no move, route, square or piece
-- References by kind: {"square":17004,"piece":16367,"move":56193,"route":8350}
-- References by result: {"now":72060,"on-board":15443,"later":9686,"invalid":725}
+- Plans: 41062, of which 5430 name no move, route, square or piece
+- References by kind: {"square":17030,"piece":16396,"move":56248,"route":8347}
+- References by result: {"now":72164,"on-board":15475,"later":9703,"invalid":679}
 
 ## Most viewed flagged pages (views from 2026-11-01.json)
 
@@ -68,7 +68,7 @@
   - `c5`: No piece can play c5 here, now or after the plan's earlier moves
 - **D76 Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.e3 e5** (0 views)
   - `c4-c5`: One step of c4-c5 can't be played here
-- **D78 Neo-Gruenfeld, 6.O-O c6 7.Qb3** (0 views)
-  - `b4`: No piece can play b4 here, now or after the plan's earlier moves
 - **D85 Gruenfeld: Modern Exchange, 8.Rb1 O-O 9.Be2 Qa5** (0 views)
   - `f2-f4-f5`: One step of f2-f4-f5 can't be played here
+- **E05 Catalan: Open, Classical, 8.Qxc4, 10.Bd2 Be4** (0 views)
+  - `e2-e4`: One step of e2-e4 can't be played here

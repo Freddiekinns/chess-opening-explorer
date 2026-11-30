@@ -79629,7 +79629,7 @@
     "name": "King's Indian: Four Pawns Attack, 6.Be2 c5 7.d5 e6 8.Nf3 exd5 9.exd5",
     "scid": "E77",
     "analysis_json": {
-      "description": "This variation of the Four Pawns Attack leads to a tense, strategically rich middlegame where White's massive space advantage clashes with Black's long-term counterplay. The resulting fixed pawn structure creates clear plans for both sides: White aims to consolidate and launch a kingside attack, while Black methodically undermines the white pawn chain, particularly the d5-pawn. This opening is perfect for deep strategic thinkers who enjoy complex maneuvering and are comfortable playing with or against a significant space disparity.",
+      "description": "Recapturing with the e-pawn (9.exd5) rather than the c-pawn gives a quieter Benoni structure: White keeps the space-gaining d5-pawn and the f4-pawn, but the e-file is open and the e4-square is no longer covered by a pawn. Black gets easy piece play with ...Re8, ...Bf5 or ...Bg4 and ideas of ...Ne4, while White aims to finish development and make use of the extra space. It is less sharp than the main 9.cxd5 lines and suits players who like a solid, manoeuvring game.",
       "style_tags": [
         "Strategic",
         "Complex",
@@ -79670,10 +79670,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Consolidate the central space, complete development, prevent Black's ...b5 break (often with a3), and prepare a kingside attack, sometimes involving a g2-g4 push.",
-        "Black: Systematically increase pressure on the d5 pawn with moves like ...Re8, ...Bg4, and ...Nbd7. Prepare the queenside pawn break ...b5 with ...a6 and ...Rb8 to undermine White's center.",
-        "White: Reroute pieces to support the center and prepare for attack, such as Nc3-e2-d4 or Nf3-h2-g4.",
-        "Black: Utilize the powerful g7 bishop along the long diagonal and seek to trade off White's key defensive pieces."
+        "White: Complete development with O-O, keep the e-file under control, and use the space advantage; a4 can stop Black's ...b5 break.",
+        "Black: Use the open e-file with ...Re8, develop with ...Bg4 or ...Bf5 and ...Nbd7, and prepare the queenside break ...b5 with ...a6 and ...Rb8.",
+        "White: After castling, bring the bishop to d3 and a rook to e1 to contest the open e-file and cover the e4-square against Black's ...Ne4 and ...Bf5 ideas.",
+        "Black: Utilise the powerful g7 bishop along the long diagonal and seek to trade off White's key defensive pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:36:38.789Z"
@@ -79755,7 +79755,7 @@
     "name": "King's Indian: Four Pawns Attack, 7.Nf3 Bg4",
     "scid": "E78",
     "analysis_json": {
-      "description": "The Four Pawns Attack with 7...Bg4 is a fiercely sharp and tactical battleground within the King's Indian Defense. White stakes a claim to a massive central space advantage, aiming to suffocate Black and launch a decisive kingside attack. Black immediately challenges this ambition with the pin on the f3-knight, seeking to undermine the overextended white center and generate powerful counterplay. This opening is perfect for aggressive, tactical players who thrive in complex, double-edged positions where the initiative is paramount.",
+      "description": "The Four Pawns Attack with 7...Bg4 is a sharp, tactical line of the King's Indian Defence. White has a big pawn centre and hopes to use it for a kingside attack, while Black puts pressure on the f3-knight, a key defender of the centre, and is ready to give up the bishop for it to weaken White's grip on d4 and e5. White's main answer is to close the centre with d5. It suits players who like complex, double-edged positions where the initiative matters.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -79800,8 +79800,8 @@
         "Battle for the Initiative"
       ],
       "common_plans": [
-        "White: Push d5 to cramp Black, launch a kingside pawn storm with g4-g5, and use the space advantage to develop an attack against the black king.",
-        "Black: Exchange on f3 with the bishop to disrupt White's pawn structure, attack the d4 pawn with moves like ...cxd4 followed by ...Nc6, and create queenside counterplay to distract from White's kingside intentions."
+        "White: Push d5 to cramp Black, then use the space advantage to prepare the e4-e5 break or a kingside pawn advance once the g4-bishop has been dealt with.",
+        "Black: Exchange on f3 to remove a defender of the d4- and e5-squares, then attack the centre with ...cxd4 and ...Nc6, or after d5 play ...e6 and seek queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:37:15.919Z"
@@ -79939,7 +79939,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Four Pawns Attack, Exchange Variation is a sharp and ambitious system against the King's Indian Defense, where White seizes a massive space advantage. Black's strategy revolves around undermining this central dominance, leading to a tense, double-edged struggle. This opening is perfect for players who thrive in complex, dynamic positions and enjoy executing clear, opposing strategic plans.",
+      "description": "The Four Pawns Attack, Exchange Variation is a sharp and ambitious system against the King's Indian Defence, where White seizes a massive space advantage. Black's strategy revolves around undermining this central dominance, leading to a tense, double-edged struggle. This opening is perfect for players who thrive in complex, dynamic positions and enjoy executing clear, opposing strategic plans.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -79981,7 +79981,7 @@
       ],
       "common_plans": [
         "White: Consolidate the central space advantage, often preparing a kingside pawn storm (g4-g5) to attack the Black king. Another plan is to simply restrict Black's pieces and convert the space advantage into a positional bind.",
-        "Black: Systematically attack the d4-pawn with pieces (...Ng4, ...Bd7, ...Qa5) to force weaknesses. Prepare counter-thrusts like ...e5 or ...a6 followed by ...b5 to challenge White's control and create queenside play."
+        "Black: Put pressure on the d4-knight and the e3-bishop with ...Ng4 or ...Bg4, or exchange with ...Nxd4 and follow with ...Qa5 or ...Bd7; queenside play with ...a6 and ...b5 often follows."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:56:22.525Z"
@@ -80053,7 +80053,7 @@
     "name": "King's Indian: Four Pawns Attack, Main Line, 9...Bd7 10.O-O",
     "scid": "E79f",
     "analysis_json": {
-      "description": "The Four Pawns Attack represents White's most ambitious attempt to refute the King's Indian, creating a massive pawn center to cramp Black. This line leads to a fiercely sharp and double-edged struggle where White's space advantage clashes with Black's dynamic counter-attacking potential against the center. It is a perfect choice for aggressive, well-prepared players who thrive in complex, tactical positions and are not afraid to fight for the initiative from the outset.",
+      "description": "The Four Pawns Attack represents White's most ambitious attempt to refute the King's Indian, creating a massive pawn centre to cramp Black. This line leads to a fiercely sharp and double-edged struggle where White's space advantage clashes with Black's dynamic counter-attacking potential against the centre. It is a perfect choice for aggressive, well-prepared players who thrive in complex, tactical positions and are not afraid to fight for the initiative from the outset.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -80097,8 +80097,8 @@
         "Race to Attack"
       ],
       "common_plans": [
-        "White: Consolidate the massive pawn center, launch a kingside attack often initiated by g2-g4, and restrain Black's queenside counterplay.",
-        "Black: Undermine White's center with the ...a6 and ...b5 pawn break, pressure the d4-pawn, and activate the g7-bishop on the long diagonal."
+        "White: Consolidate the massive pawn centre, launch a kingside attack often initiated by g2-g4, and restrain Black's queenside counterplay.",
+        "Black: Undermine White's centre with the ...a6 and ...b5 break, put pressure on the d4-knight (for example with ...Nxd4 followed by ...Bc6), and activate the g7-bishop on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:56:57.544Z"
@@ -80170,7 +80170,7 @@
     "name": "King's Indian: Four Pawns Attack, Main Line, 9...Bg4",
     "scid": "E79d",
     "analysis_json": {
-      "description": "The Four Pawns Attack with 9...Bg4 is one of the sharpest and most theoretically demanding lines in the King's Indian Defense. White's ambitious central pawn wall aims for a massive space advantage and a direct kingside assault, while Black's provocative 9...Bg4 immediately challenges White's key f3-knight, leading to wildly complex and double-edged positions. This opening is a bare-knuckle brawl, ideal for fearless, tactical players who excel in calculating concrete variations and fighting for the initiative.",
+      "description": "In this main line of the Four Pawns Attack, 9...Bg4 attacks the e2-bishop and pins it to the queen on d1, aiming to trade off White's defenders of the d4-knight. The main line runs 10.Bxg4 Nxg4 11.Qxg4 Nxd4 12.Qd1, when Black's knight is centralised and the g7-bishop presses on the long diagonal, while White keeps the big e4-f4 pawn front. It is one of the sharpest and most theoretical lines of the King's Indian and suits players who like to calculate.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -80214,8 +80214,8 @@
         "Exploiting Overextension"
       ],
       "common_plans": [
-        "White: Exchange on g4 (Bxg4), play h3, and use the open g-file for a kingside attack (e.g., Rg1). Push the central pawns (e5, d5) to cramp Black and launch an assault.",
-        "Black: Exchange the bishop for the knight on f3 (Bxf3), damaging White's pawn structure. Attack the center, particularly the d4 pawn, and prepare the ...f5 pawn break to dismantle White's control.",
+        "White: The main reply is 10.Bxg4 Nxg4 11.Qxg4 Nxd4 12.Qd1, after which White castles and uses the e4- and f4-pawns to cramp Black, looking for e5 or f5 at the right moment.",
+        "Black: Exchange the bishop for the knight on f3 (Bxf3), damaging White's pawn structure. Attack the centre, particularly the d4 pawn, and prepare the ...f5 pawn break to dismantle White's control.",
         "White: Maintain the knight on d4 as a powerful central anchor, rerouting it if necessary, and coordinate pieces for an attack on the Black king.",
         "Black: Develop queenside counterplay with moves like ...a6 and ...b5 to distract White and create a second front."
       ],
@@ -80232,7 +80232,7 @@
     "name": "King's Indian: Four Pawns Attack, Main Line, 9...Ng4",
     "scid": "E79c",
     "analysis_json": {
-      "description": "The 9...Ng4 variation of the Four Pawns Attack is one of the sharpest and most theoretically demanding lines in the King's Indian Defense. Black immediately challenges White's central control and piece coordination, aiming to provoke weaknesses and create tactical opportunities. This opening leads to a complex, double-edged battle where precise calculation and a feel for the initiative are paramount, making it ideal for aggressive, tactical players who thrive in chaotic positions.",
+      "description": "The 9...Ng4 variation of the Four Pawns Attack is one of the sharpest and most theoretically demanding lines in the King's Indian Defence. Black immediately challenges White's central control and piece coordination, aiming to provoke weaknesses and create tactical opportunities. This opening leads to a complex, double-edged battle where precise calculation and a feel for the initiative are paramount, making it ideal for aggressive, tactical players who thrive in chaotic positions.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -80274,8 +80274,8 @@
         "Provoking Weaknesses"
       ],
       "common_plans": [
-        "White: After the forced sequence 10.Bxg4 Bxg4 11.Qxg4 Nxe3 12.fxe3, White will try to use the massive space advantage to launch a kingside attack, often with h4-h5. The goal is to overwhelm Black before the weaknesses in the center (doubled e-pawns) can be exploited.",
-        "Black: Black aims to exploit the static weaknesses created in White's camp, particularly the doubled e-pawns and the d4-pawn. Typical plans involve challenging the center with ...e6, expanding on the queenside with ...a6 and ...b5, and rerouting pieces to pressure White's weak points."
+        "White: The critical reply is 10.Bxg4 Bxg4 11.Qxg4 Nxd4 12.Qd1, reaching the same position as the main 9...Bg4 line, after which White castles and uses the big e4-f4 pawn front to cramp Black.",
+        "Black: Black aims to exploit the static weaknesses created in White's camp, particularly the doubled e-pawns and the d4-pawn. Typical plans involve challenging the centre with ...e6, expanding on the queenside with ...a6 and ...b5, and rerouting pieces to pressure White's weak points."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:57:54.831Z"
@@ -80290,7 +80290,7 @@
     "name": "King's Indian: Four Pawns Attack, Main Line, 9...Nxd4",
     "scid": "E79b",
     "analysis_json": {
-      "description": "The Four Pawns Attack against the King's Indian is a fiercely aggressive system where White builds a massive pawn center to cramp the opponent and launch a kingside assault. This specific line, with 9...Nxd4, is a direct and modern way for Black to challenge White's central control, aiming to disrupt coordination and initiate immediate counterplay. The resulting positions are exceptionally sharp and tactical, suiting dynamic players who are comfortable navigating complex, double-edged middlegames where a single tempo can be decisive.",
+      "description": "The Four Pawns Attack against the King's Indian is a fiercely aggressive system where White builds a massive pawn centre to cramp the opponent and launch a kingside assault. This specific line, with 9...Nxd4, is a direct and modern way for Black to challenge White's central control, aiming to disrupt coordination and initiate immediate counterplay. The resulting positions are exceptionally sharp and tactical, suiting dynamic players who are comfortable navigating complex, double-edged middlegames where a single tempo can be decisive.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -80332,8 +80332,8 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: After 10.Bxd4, consolidate the center with Qd2, complete development with O-O, and prepare a kingside attack, often initiated by the f4-f5 pawn push.",
-        "Black: Exert pressure on the d4-pawn with ...Qa5 and ...Bd7, prepare the ...e5 pawn break to shatter White's center, and create queenside counterplay with ...a6 and ...b5."
+        "White: After 10.Bxd4, consolidate the centre with Qd2, complete development with O-O, and prepare a kingside attack, often initiated by the f4-f5 pawn push.",
+        "Black: After 10.Bxd4, challenge the bishop with ...e5 or develop with ...Be6 and ...Qa5, and create queenside counterplay with ...a6 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:58:13.086Z"
@@ -80595,7 +80595,7 @@
     "name": "King's Indian: Saemisch, 5...c5 Queenswap",
     "scid": "E80i",
     "analysis_json": {
-      "description": "This variation of the Saemisch King's Indian leads to a highly strategic, queenless middlegame right out of the opening. By trading queens, Black sidesteps the traditional sharp, attacking lines and steers the game into more technical and positional waters, albeit with a slightly exposed king. This opening is perfect for strategic players who are comfortable in endgames and excel at maneuvering, understanding pawn structures, and fighting for subtle, long-term advantages.",
+      "description": "This variation of the Saemisch King's Indian leads to a highly strategic, queenless middlegame right out of the opening. By trading queens, Black sidesteps the traditional sharp, attacking lines and steers the game into more technical and positional waters, albeit with a slightly exposed king. This opening is perfect for strategic players who are comfortable in endgames and excel at manoeuvring, understanding pawn structures, and fighting for subtle, long-term advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -80636,8 +80636,8 @@
         "Activating the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Develop with Be3, Nf3, and O-O, aiming to control the d5-square with a knight. Use the central space to restrict Black and build pressure.",
-        "Black: Consolidate the king position, typically via ...Kc7. Develop pieces harmoniously (...e6, ...Be7, ...Nd7) and challenge White's center, often preparing the ...e5 pawn break."
+        "White: Develop with Be3 and Nge2 and castle queenside with check along the d-file, then use the extra space and target the c5-pawn, with a knight aiming for the d5-square.",
+        "Black: Tuck the king away on c7 or e8, develop with ...Nc6, ...Be6 and ...Nd7, and use the g7-bishop on the long diagonal; the d4-square is a good outpost for a knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:59:38.122Z"
@@ -81372,7 +81372,7 @@
       "icsbot": "Byrne Defense, KID "
     },
     "analysis_json": {
-      "description": "The Byrne Defense is a modern and highly respected system against the aggressive Sämisch Variation. Black strategically prepares queenside counterplay with ...c6 and ...a6, aiming to launch a pawn storm with ...b5. This creates a tense, double-edged battle where White's massive center and kingside attacking ambitions clash with Black's efforts to undermine the white position from the flank. This opening is perfect for dynamic, strategic players who enjoy complex positions and are not afraid of a tactical fight where both kings can come under fire.",
+      "description": "The Byrne Defence is a modern and highly respected system against the aggressive Sämisch Variation. Black strategically prepares queenside counterplay with ...c6 and ...a6, aiming to launch a pawn storm with ...b5. This creates a tense, double-edged battle where White's massive centre and kingside attacking ambitions clash with Black's efforts to undermine the white position from the flank. This opening is perfect for dynamic, strategic players who enjoy complex positions and are not afraid of a tactical fight where both kings can come under fire.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -81413,10 +81413,10 @@
         "Opposite-Side Castling"
       ],
       "common_plans": [
-        "White: Prepare a kingside pawn storm with g4-h4-g5, often after castling queenside, to attack the black king.",
-        "Black: Execute the ...b5 pawn break to open lines on the queenside, attack White's center, and create counterplay against the white king.",
+        "White: Castle queenside and launch a kingside pawn storm with g4 and h4, often aiming for h5 to open lines against the black king.",
+        "Black: Execute the ...b5 pawn break to open lines on the queenside, attack White's centre, and create counterplay against the white king.",
         "White: Maintain central stability and use the space advantage to develop an attack.",
-        "Black: Use piece maneuvers (e.g., Na6-c7-b5) to support the queenside expansion and challenge White's control."
+        "Black: Support the queenside expansion with pieces, for example ...Nbd7 and ...Rb8, and keep ...e5 in reserve as a central break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:03:47.267Z"
@@ -81863,7 +81863,7 @@
     "name": "King's Indian: Saemisch, 5...O-O 6.Be3 c5 7.dxc5",
     "scid": "E81n",
     "analysis_json": {
-      "description": "This variation of the Saemisch King's Indian leads to a sharp and dynamic struggle for central control. By playing 7.dxc5, White accepts Black's challenge, opening the position and often leading to a gambit line where Black sacrifices a pawn for rapid development and initiative. This opening is perfect for tactical players who thrive in complex, unbalanced positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "Taking on c5 accepts the Sämisch Gambit: after 7...dxc5 8.Qxd8 Rxd8 9.Bxc5 Nc6 the queens are off and White is a pawn up, but Black has a lead in development, the open d-file and a strong g7-bishop, while White's dark squares, d4 in particular, are weakened. Theory regards Black's compensation as sufficient, and the queenless middlegame suits players who are comfortable playing for activity rather than material.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -81905,10 +81905,10 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "White: Consolidate the extra pawn, complete development (often Nge2, O-O), neutralize Black's pressure, and use the material advantage in the long run.",
-        "Black: After the typical 7...dxc5 8.bxc5 Qa5, Black puts immediate pressure on White's center (c3, d4) to gain a development lead and prove that piece activity is sufficient compensation for the pawn.",
-        "White: Create a passed d-pawn and use the solid Saemisch structure to launch a kingside attack if Black's pressure is neutralized.",
-        "Black: Target the d4-pawn as a long-term weakness and use open files (c and d) for rooks and the queen."
+        "White: Hold on to the extra pawn, complete development with Nge2 and the f1-bishop, and neutralise Black's pressure on the d-file and the dark squares.",
+        "Black: After 7...dxc5 8.Qxd8 Rxd8 9.Bxc5 Nc6, use the lead in development and the open d-file, with ideas like ...Nd7 or ...b6 to gain time on the c5-bishop, to show full compensation for the pawn.",
+        "White: Keep the pieces coordinated and, once Black's pressure has been neutralised, use the extra queenside pawn in the endgame.",
+        "Black: Use the d4-square for a knight, the open d-file and the half-open c-file for the rooks, keeping White tied down."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:06:21.963Z"

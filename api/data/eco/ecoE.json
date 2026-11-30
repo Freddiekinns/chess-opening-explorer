@@ -1694,7 +1694,7 @@
       "chessGraph": "E20"
     },
     "analysis_json": {
-      "description": "This position represents a critical crossroads in modern chess, serving as the primary gateway to the highly respected Nimzo-Indian Defense (3...Bb4). By delaying the commitment of the d-pawn, Black maintains maximum flexibility, aiming to control the center indirectly and create strategic imbalances. The resulting games are deeply complex and dynamic, appealing to sophisticated players who thrive on understanding subtle positional nuances and are prepared for a rich theoretical battle.",
+      "description": "This position represents a critical crossroads in modern chess, serving as the primary gateway to the highly respected Nimzo-Indian Defence (3...Bb4). By delaying the commitment of the d-pawn, Black maintains maximum flexibility, aiming to control the centre indirectly and create strategic imbalances. The resulting games are deeply complex and dynamic, appealing to sophisticated players who thrive on understanding subtle positional nuances and are prepared for a rich theoretical battle.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -1739,9 +1739,9 @@
         "Blockade of Key Squares"
       ],
       "common_plans": [
-        "White: Achieve the e2-e4 pawn break to dominate the center and utilize a space advantage.",
-        "Black: Prevent White's e4 push, often by pinning the c3 knight with ...Bb4, creating a structural imbalance (doubled pawns).",
-        "White: Develop harmoniously, often using the bishop pair as long-term compensation for a damaged pawn structure after ...Bxc3.",
+        "White: Achieve the e2-e4 pawn break to dominate the centre and utilise a space advantage.",
+        "Black: Fight for the e4-square by pinning the c3-knight with ...Bb4, ready to give up the bishop with ...Bxc3 and leave White with doubled c-pawns.",
+        "White: If Black plays ...Bb4 and ...Bxc3, accept the doubled c-pawns and develop harmoniously, using the bishop pair as long-term compensation for the damaged pawn structure.",
         "Black: Prepare a central counter-strike with ...d5 or ...c5 to challenge White's control and open lines for their pieces."
       ],
       "version": "1.0",
@@ -2060,7 +2060,7 @@
     "name": "Catalan: 4...Bb4+ 5.Bd2",
     "scid": "E01",
     "analysis_json": {
-      "description": "This line of the Catalan is a strategically rich and solid system where Black's early check on b4 forces White's hand. The game typically revolves around the long-term positional struggle between White's powerful fianchettoed bishop and Black's robust pawn structure. It's an ideal choice for patient, strategic players who excel at maneuvering and understanding the nuances of piece placement and long-term pressure.",
+      "description": "This line of the Catalan is a strategically rich and solid system where Black's early check on b4 forces White's hand. The game typically revolves around the long-term positional struggle between White's powerful fianchettoed bishop and Black's robust pawn structure. It's an ideal choice for patient, strategic players who excel at manoeuvring and understanding the nuances of piece placement and long-term pressure.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -2102,8 +2102,8 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White: Exert pressure with Bg2, prepare the e4 break, and potentially expand on the queenside with a3/b4.",
-        "Black: Neutralize the Catalan bishop (often via ...Bxd2), solidify the center with ...c6, and seek counterplay with a timely ...c5 break."
+        "White: Complete development with Nf3 and O-O, keep the g2-bishop trained on the long diagonal, and prepare Qc2 and the e2-e4 break.",
+        "Black: Either trade dark-squared bishops with ...Bxd2+ or drop back with ...Be7, leaving the d2-bishop a little misplaced; then build a solid centre with ...c6 and ...Nbd7 and free the game with a timely ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:40:47.862Z"
@@ -2175,7 +2175,7 @@
     "name": "Catalan: 4...Bb4+ 5.Nd2 O-O",
     "scid": "E01",
     "analysis_json": {
-      "description": "This variation of the Catalan Opening leads to a deeply strategic and positional struggle. White opts for the solid 5.Nd2, aiming to maintain the power of the g2 bishop and exert long-term pressure on Black's center without allowing immediate exchanges. The game revolves around subtle maneuvering and long-term planning, making it ideal for patient players who excel at understanding pawn structures and accumulating small, lasting advantages.",
+      "description": "This variation of the Catalan Opening leads to a deeply strategic and positional struggle. White opts for the solid 5.Nd2, aiming to maintain the power of the g2 bishop and exert long-term pressure on Black's centre without allowing immediate exchanges. The game revolves around subtle manoeuvring and long-term planning, making it ideal for patient players who excel at understanding pawn structures and accumulating small, lasting advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -2217,10 +2217,10 @@
         "Maneuvering vs direct confrontation"
       ],
       "common_plans": [
-        "White: Complete development with Nf3, O-O, and prepare the e2-e4 pawn break to open the center for the g2 bishop. Maneuver the b1 knight (via d2) to a better square, often f1-e3, to support the center.",
-        "Black: Solidify the center with moves like ...c6 or ...c5. Develop the light-squared bishop, often via ...b6 and ...Ba6 or ...Bb7, to challenge White's control of the long diagonal.",
-        "White: Use the c-pawn to challenge Black's d5-pawn, often after preparing with moves like Rb1.",
-        "Black: Seek counterplay on the queenside or aim for timely piece exchanges to relieve White's positional pressure."
+        "White: Complete development with Ngf3 and O-O, kick the b4-bishop with a2-a3 when convenient, and prepare the e2-e4 break, which the d2-knight supports.",
+        "Black: Solidify the centre with moves like ...c6 or ...c5. Develop the light-squared bishop, often via ...b6 and ...Ba6 or ...Bb7, to challenge White's control of the long diagonal.",
+        "White: Put the queen on c2 and keep the tension on d5 with the c4-pawn, so that ...dxc4 hands White the centre and the d2-knight can regain the pawn.",
+        "Black: Hold d5 with ...c6 and ...Nbd7 or free the game with ...c5, and be ready to drop the bishop back to e7 when White plays a2-a3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:41:29.235Z"
@@ -2295,7 +2295,7 @@
     "name": "Catalan: 4...c5 5.Nf3",
     "scid": "E01",
     "analysis_json": {
-      "description": "This is the main line of the Open Catalan, where Black immediately challenges White's central setup with ...c5. The resulting positions are strategically complex and rich, often leading to a liquidation in the center where White hopes to use the long-term pressure of the fianchettoed bishop. This opening is perfect for strategic players who enjoy maneuvering, understanding subtle positional nuances, and fighting for a small but lasting advantage.",
+      "description": "Black answers the Catalan with an early ...c5, striking at d4 straight away instead of taking on c4 or building up with ...Be7. After 5.Nf3 the main choices are 5...Nc6, often followed by ...dxc4 and a fight over whether White can regain the pawn with Qa4 or Ne5, and 5...cxd4, which opens the centre at once. White aims to combine the g2-bishop's pressure along the long diagonal with play against Black's centre pawns, such as an isolated d5-pawn if Black recaptures there with the e-pawn, while Black hopes the quick central strike leaves White's position a little loose. It suits players who like open, concrete positions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -2337,8 +2337,8 @@
       ],
       "common_plans": [
         "White: After central exchanges (e.g., dxc5), White exerts pressure against d5, controls the d-file, and uses the Bg2 to create threats across the board.",
-        "Black: Neutralize the Bg2 bishop, complete development, and create counterplay, often by challenging White's d4-pawn or expanding on the queenside.",
-        "White: Maneuver the queen's knight (usually via d2 to b3 or f1-e3) to support the center and prepare to challenge Black's structure.",
+        "Black: Neutralise the Bg2 bishop, complete development, and create counterplay, often by challenging White's d4-pawn or expanding on the queenside.",
+        "White: Castle and bring the queen's knight out, to c3 or, if Black has taken on c4, to a3 so that it can regain the pawn from there.",
         "Black: Aim for timely pawn breaks like ...b5 to gain space and activate the queenside pieces."
       ],
       "version": "1.0",
@@ -2656,7 +2656,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The 5.Qa4+ variation of the Open Catalan is a direct and highly respected method for White to regain the c4 pawn. By checking the king, White forces Black's hand, aiming to recapture the pawn under favorable terms while maintaining the long-term positional pressure characteristic of the Catalan. This opening leads to a strategically rich and complex game, ideal for players who enjoy accumulating small advantages and excel in technical, positional battles.",
+      "description": "The 5.Qa4+ variation of the Open Catalan is a direct and highly respected method for White to regain the c4 pawn. By checking the king, White forces Black's hand, aiming to recapture the pawn under favourable terms while maintaining the long-term positional pressure characteristic of the Catalan. This opening leads to a strategically rich and complex game, ideal for players who enjoy accumulating small advantages and excel in technical, positional battles.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -2697,10 +2697,10 @@
         "Neutralizing White's Initiative"
       ],
       "common_plans": [
-        "White: Recapture the c4 pawn, complete development (Nf3, O-O), and use the g2 bishop to exert lasting pressure on Black's position, particularly the queenside.",
-        "Black: Respond to the check with ...Nbd7 or ...c6, complete development harmoniously (...Be7, ...O-O), and aim to neutralize White's pressure before seeking counterplay, often with a ...c5 pawn break.",
-        "White: Control the center and prepare to expand on the queenside, often targeting the b7 and c6 squares.",
-        "Black: Trade pieces to relieve the pressure and aim for a solid, equal endgame where the influence of White's g2 bishop is minimized."
+        "White: Regain the pawn with Qxc4, develop with Nf3 and O-O, and use the g2-bishop to keep lasting pressure on Black's position, particularly the queenside.",
+        "Black: Respond to the check with ...Bd7, ...Nbd7 or ...c6, complete development harmoniously (...Be7, ...O-O), and aim to neutralise White's pressure before seeking counterplay, often with a ...c5 pawn break.",
+        "White: Control the centre and prepare to expand on the queenside, often targeting the b7 and c6 squares.",
+        "Black: Trade pieces to relieve the pressure and aim for a solid, equal endgame where the influence of White's g2 bishop is minimised."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:51:57.729Z"
@@ -2773,7 +2773,7 @@
     "name": "Catalan: Open, 5.Qa4+ Bd7 6.Qxc4",
     "scid": "E02",
     "analysis_json": {
-      "description": "The Open Catalan with 5.Qa4+ is a sophisticated and highly strategic system. White immediately resolves the tension around the c4-pawn, aiming to leverage the long-diagonal pressure of the g2-bishop for a slight, enduring advantage. The game is less about immediate tactical fireworks and more about subtle maneuvering and long-term planning, making it ideal for patient players who enjoy accumulating small positional pluses.",
+      "description": "Black meets the check with 5...Bd7 and, after 6.Qxc4, the d7-bishop is ready for its natural job: ...Bc6, contesting the long diagonal and blunting the g2-bishop, often followed by ...Bd5 to gain time against the white queen. White has regained the pawn and keeps the more comfortable development with Nf3, O-O and Nc3, while Black aims for a solid set-up with ...Nbd7 and an eventual ...c5. It is a quiet, positional line that suits patient players on both sides.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -2815,8 +2815,8 @@
         "Transition to a favorable endgame"
       ],
       "common_plans": [
-        "White: Complete development (Nf3, 0-0) and prepare the e2-e4 pawn break to open the center for the g2-bishop.",
-        "Black: Neutralize the g2-bishop with the ...b5 and ...Bb7 maneuver, solidifying the queenside.",
+        "White: Complete development (Nf3, O-O) and prepare the e2-e4 pawn break to open the centre for the g2-bishop.",
+        "Black: Play ...Bc6 to contest the long diagonal, then ...Bd5 to gain time against the queen and offer a trade of light-squared bishops, before completing development with ...Nbd7.",
         "White: Control the c-file and pressure Black's queenside, often repositioning the queen from c4 to a more useful square.",
         "Black: Challenge White's central grip with the ...c5 pawn break, aiming to equalize and create counterplay."
       ],
@@ -2951,7 +2951,7 @@
     "name": "Catalan: Open, 5.Qa4+ Nbd7 6.Nf3 a6",
     "scid": "E02",
     "analysis_json": {
-      "description": "The Open Catalan with 6...a6 is a modern and highly strategic system where both sides engage in a subtle battle for control. White aims to leverage the long-term pressure of the fianchettoed g2-bishop, while Black establishes a solid setup, preparing queenside expansion with ...b5 to challenge White's queen and create counterplay. This opening leads to a complex, nuanced game ideal for patient, strategic players who excel at maneuvering and understanding long-term plans.",
+      "description": "The Open Catalan with 6...a6 is a modern and highly strategic system where both sides engage in a subtle battle for control. White aims to leverage the long-term pressure of the fianchettoed g2-bishop, while Black establishes a solid setup, preparing queenside expansion with ...b5 to challenge White's queen and create counterplay. This opening leads to a complex, nuanced game ideal for patient, strategic players who excel at manoeuvring and understanding long-term plans.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -2993,10 +2993,10 @@
         "Pawn structure transformation"
       ],
       "common_plans": [
-        "White: Recapture the c4 pawn with Qxc4, control the center, and build pressure using the g2-bishop, often preparing a central push with e4.",
+        "White: Recapture the c4 pawn with Qxc4, control the centre, and build pressure using the g2-bishop, often preparing a central push with e4.",
         "Black: Execute the ...b5 push to gain queenside space and harass the white queen, followed by developing the light-squared bishop to b7 to challenge the long diagonal.",
-        "White: Complete development with O-O and Nc3, rerouting the queen to a more stable square (like c2) after being challenged by ...b5.",
-        "Black: Solidify the center and prepare the ...c5 pawn break to dismantle White's central grip and activate pieces."
+        "White: Regain the pawn with Qxc4 and castle; when ...b5 drives the queen away, it usually drops back to c2 or d3, or goes forward to c6 to tie Black up, before the queen's knight comes out.",
+        "Black: Solidify the centre and prepare the ...c5 pawn break to dismantle White's central grip and activate pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:53:22.202Z"
@@ -3467,10 +3467,10 @@
         "The power of the Catalan Bishop"
       ],
       "common_plans": [
-        "White: Support the Qc6 with Rb1, complete development, and exploit the pressure on Black's queenside (b7, a8).",
-        "Black: Play ...Ra7 to untangle the rook, followed by ...Rb8 to harass the White queen. Aim for central breaks with ...c5 or ...e5 to undermine White's position.",
+        "White: Use the queen on c6 to hit the a8-rook and the c7-pawn, develop with Bf4 and O-O, and be ready to drop the queen back once Black gains time against it.",
+        "Black: Save the rook with ...Rb8 (or ...Ra7), then hit the queen with ...Bb7 and complete development with ...Nd5 or ...Be7 and ...O-O; once the queen has gone, Black can free the position with central breaks such as ...e5.",
         "White: Control the long diagonal with the Bg2 and prepare to meet Black's central expansion.",
-        "Black: Use the queenside pawn majority as a long-term strategic asset and try to trap or neutralize the active white queen."
+        "Black: Use the queenside pawn majority as a long-term strategic asset and try to trap or neutralise the active white queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:56:17.004Z"
@@ -3718,7 +3718,7 @@
     "name": "Catalan: Open, 5.Qa4+ Nbd7 6.Qxc4 c5 7.Nf3 a6 8.Qc2",
     "scid": "E03",
     "analysis_json": {
-      "description": "This line of the Open Catalan leads to a highly strategic and nuanced middlegame. White aims to leverage the long-term pressure of the fianchettoed bishop on g2, while Black seeks to neutralize this pressure and create counterplay by challenging the center and expanding on the queenside. The game is ideal for patient, positional players who excel at maneuvering and understanding subtle shifts in the pawn structure.",
+      "description": "This line of the Open Catalan leads to a highly strategic and nuanced middlegame. White aims to leverage the long-term pressure of the fianchettoed bishop on g2, while Black seeks to neutralise this pressure and create counterplay by challenging the centre and expanding on the queenside. The game is ideal for patient, positional players who excel at manoeuvring and understanding subtle shifts in the pawn structure.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -3760,9 +3760,9 @@
         "Minor piece quality"
       ],
       "common_plans": [
-        "White: Solidify the center with O-O and b3, use the Bg2's pressure, and control key squares. Black: Execute the ...b5 push to gain queenside space, challenge the d4-pawn, and neutralize White's key bishop.",
-        "White: Reposition the queen to a safer square (like c2 or b1) and complete development. Black: Develop the light-squared bishop, often to b7, to fight for the long diagonal.",
-        "Both sides maneuver to control the c-file and d-file, which often become open and contested.",
+        "White: Solidify the centre with O-O and b3, use the Bg2's pressure, and control key squares. Black: Execute the ...b5 push to gain queenside space, keep up the c5-pawn's pressure on d4, and neutralise White's key bishop.",
+        "White: With the queen on c2 eyeing the c-file, castle and bring the queen's knight out with Nc3, then answer ...b5 with a2-a4 to undermine Black's queenside. Black: Play ...b5 and ...Bb7 to fight for the long diagonal.",
+        "Both sides manoeuvre to control the c-file and d-file, which often become open and contested.",
         "Black aims to resolve the central tension via ...cxd4, potentially leading to an IQP for White, which Black will then try to blockade and attack."
       ],
       "version": "1.0",

@@ -19483,15 +19483,15 @@
   },
   "r2q1rk1/pp2ppbp/2np1np1/8/2PNPPb1/2N1B3/PP2B1PP/R2QK2R w KQ - 3 10": {
     "reviewedAt": "2026-11-30",
-    "verdict": "needs-research",
-    "contentHash": "af0ef1bd4dd82fa6",
-    "notes": "needs-research: plan 2 (Bxf3 with nothing on f3, and a d4-pawn that is gone) was rewritten twice and rejected both times (the reviewer disputed whether Black takes over the dark squares after 10.Bxg4 Nxg4 11.Qxg4 Nxd4 12.Qd1); old text kept and its references added to the skips. Fixed: the overview (the bishop pins the e2-bishop, not an f3-knight) and plan 1 (Bxg4 with h3 and the g-file). British spelling."
+    "verdict": "fixed",
+    "contentHash": "6ba7ad2c2c701683",
+    "notes": "Overview said 9...Bg4 trades off defenders of the d4-knight; plan 2 had Bxf3 and a d4-pawn that do not exist; plan 3 kept a knight on d4 that the main line trades. British spelling."
   },
   "r1bq1rk1/pp2ppbp/2np2p1/8/2PNPPn1/2N1B3/PP2B1PP/R2QK2R w KQ - 3 10": {
     "reviewedAt": "2026-11-30",
-    "verdict": "needs-research",
-    "contentHash": "047eabdded08090e",
-    "notes": "needs-research: plan 2 (a d4-pawn that is gone) was rewritten twice and rejected both times (the reviewer named 10.Bxg4 Bxd4 11.Bxd4 Bxg4 as the main line and could not confirm the knight reroute); old text kept and its reference added to the skips. Fixed: plan 1, which gave an impossible sequence ending ...Nxe3 fxe3. British spelling."
+    "verdict": "fixed",
+    "contentHash": "fdc1d91e4ff8f84d",
+    "notes": "Overview was generic and did not give the transposition to the 9...Bg4 main line; plan 2 spoke of doubled e-pawns and a d4-pawn that do not exist. British spelling."
   },
   "r1bq1rk1/pp2ppbp/3p1np1/8/2PnPP2/2N1B3/PP2B1PP/R2QK2R w KQ - 0 10": {
     "reviewedAt": "2026-11-30",
@@ -19516,5 +19516,53 @@
     "verdict": "fixed",
     "contentHash": "bad47837163c7134",
     "notes": "Overview and plan 2 misdescribed the Sämisch Gambit (an impossible 8.bxc5 and a d4-pawn); plan 3 had a White d-pawn that is gone; plan 1 had O-O with the king's pieces at home. British spelling."
+  },
+  "rnbQ1rk1/pp2ppbp/5np1/2p5/2P1P3/2N1BP2/PP4PP/R3KBNR b KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "8fb4073eab00d7c2",
+    "notes": "Overview did not say White trades queens to win the c5-pawn; plan 1 gave White Rxd8 (Black recaptures); plan 2 had ...e5 and ...b5 ideas instead of the real development plan. British spelling."
+  },
+  "r1bq1rk1/pp1nppbp/3p1np1/2pP4/2P1P3/2N1BP2/PP1Q2PP/R3KBNR b KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "bf4580db3e10e852",
+    "notes": "Plan 1 had c4-c5 with a black pawn on c5. British spelling."
+  },
+  "r1bq1rk1/1p1nppbp/p2p1np1/2p5/2PPP3/2N1BP2/PP1QN1PP/R3KB1R w KQ - 0 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "0dc7e5619374d6f5",
+    "notes": "Plan 4 had ...Na5 (no knight can reach it); plan 3 had a3 and b4 against a pawn on c5. British spelling."
+  },
+  "rnbq1rk1/1p2ppbp/p2p1np1/2pP2B1/2P1P3/2N2P2/PP4PP/R2QKBNR w KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "172ae6f6cfc8fa21",
+    "notes": "Plan 1 had a g4-h5 route that cannot be played. British spelling."
+  },
+  "rnbq1rk1/pp2ppb1/3p1npp/2pP2B1/2P1P3/2N2P2/PP4PP/R2QKBNR w KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "dd5c7f0724b169d2",
+    "notes": "Overview was generic about ...h6; plan 1 said \"After Be3\" with an h4-g4 route; plan 2 had the route ...Na6-c7 that the parser could not read; plan 3 was vague. British spelling."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2N2P2/PP2N1PP/R1BQKB1R w KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "e326989b284785fa",
+    "notes": "Plan 2 had ...f5-f4 with the f-pawn still on f7; plan 1 had a b4-c5 route. British spelling."
+  },
+  "rnbq1rk1/2p1ppbp/pp1p1np1/8/2PPP3/2NBBP2/PP2N1PP/R2QK2R b KQ - 1 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "d6fa299d92c8db13",
+    "notes": "Plan 4 rerouted the f6-knight via e8-d7, which is not a knight route; plan 1 castled short and stormed the same wing. British spelling."
+  },
+  "r1bq1rk1/ppp1ppbp/2np1np1/8/2PPP3/2N1BP2/PP2N1PP/R2QKB1R b KQ - 4 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "c590d6b51150d05d",
+    "notes": "Plan 3 read f5 as a move; plan 2 gave ...e5 as the main plan instead of the Panno ...a6, ...Rb8, ...b5. British spelling."
   }
 }

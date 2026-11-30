@@ -208,5 +208,23 @@
     "plan": "White: Play e2-e4 to open the centre for the powerful g2-bishop and challenge Black's central grip.",
     "reference": "e2-e4",
     "reason": "needs-research: rewrite rejected twice (Nc3 or Nbd2 before Qc1; Nbd2 blocked by the d2-bishop)"
+  },
+  {
+    "fen": "r1bq1rk1/pp1nbppp/4pn2/2pp4/2PP4/5NP1/PPQ1PPBP/RNB2RK1 w - - 0 8",
+    "plan": "Black: After cxd5 exd5, Black uses the active pieces and open lines afforded by the IQP to create threats, play for a d5-d4 pawn break, and avoid a passive endgame.",
+    "reference": "d5-d4",
+    "reason": "correct plan, parser can't read a move that needs the opponent's capture first yet"
+  },
+  {
+    "fen": "r1bq1rk1/pp1nbppp/4pn2/2pp4/2PP4/5NP1/PPQ1PPBP/RNB2RK1 w - - 0 8",
+    "plan": "Black: After 8.dxc5, Black recaptures with ...Bxc5 or ...Nxc5, aiming for rapid development and active piece play to compensate for any minor structural issues.",
+    "reference": "...Bxc5",
+    "reason": "correct plan, parser can't read a move that needs the opponent's capture first yet"
+  },
+  {
+    "fen": "r1bq1rk1/pp1nbppp/4pn2/2pp4/2PP4/5NP1/PPQ1PPBP/RNB2RK1 w - - 0 8",
+    "plan": "Black: After 8.dxc5, Black recaptures with ...Bxc5 or ...Nxc5, aiming for rapid development and active piece play to compensate for any minor structural issues.",
+    "reference": "...Nxc5",
+    "reason": "correct plan, parser can't read a move that needs the opponent's capture first yet"
   }
 ]

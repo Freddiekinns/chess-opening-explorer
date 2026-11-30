@@ -53734,7 +53734,7 @@
       "icsbot": "Smyslov Variation, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The Smyslov Variation is a classical and highly respected line within the Nimzo-Indian, leading to a strategically complex middlegame. By delaying the capture on d4, Black maintains flexibility and aims for a solid pawn structure, often challenging White's central control with moves like ...exd5. This opening is perfect for patient, strategic players who excel at maneuvering, understanding pawn structures, and accumulating small advantages in a balanced position.",
+      "description": "In the Smyslov Variation Black answers 8.Bxc4 with 8...Qe7, keeping the c5-d4 tension and preparing ...Rd8 to put pressure on d4 before deciding on ...cxd4. White can allow an isolated d-pawn after ...cxd4 exd4 or keep the centre fluid, often playing a3 to question the b4-bishop. A classical, positional line in which the timing of the central exchanges matters more than memorised moves.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -53775,10 +53775,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Aim for a central space advantage, often accepting an Isolated Queen's Pawn after ...cxd4 exd4 to fuel a middlegame attack. Alternatively, White can play against Black's potential hanging pawns.",
-        "Black: Complete development smoothly, challenge White's central control with ...e5 or by creating hanging pawns. A key plan is to blockade and attack White's potential IQP, aiming to exploit it in the endgame.",
+        "White: Aim for a central space advantage, often accepting an isolated queen's pawn after ...cxd4 exd4 to fuel a middlegame attack, and play a3 to question the b4-bishop.",
+        "Black: Complete development with ...Rd8 and ...Nc6 or ...Nbd7, and take on d4 at the right moment; against the resulting isolated d4-pawn, blockade on d5 and aim to exploit it in the endgame.",
         "White: Develop the queen to e2, connect rooks, and prepare to challenge Black's control of the e4-square.",
-        "Black: Prepare to recapture on d5 with the e-pawn (...exd5) to create a symmetrical and solid pawn structure, neutralizing White's central ambitions."
+        "Black: Keep the pressure on d4 with ...Rd8 and ...Nc6, and if White questions the b4-bishop, retreat it to a5 to keep up the pressure on the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:09:36.429Z"
@@ -53895,8 +53895,8 @@
         "Dynamic vs. Static Advantages"
       ],
       "common_plans": [
-        "White: Use active pieces (Ne5, Bd3, Qe2) to build a kingside attack. Prepare the d4-d5 pawn break to open lines for the attack. Control the center and use the space advantage.",
-        "Black: Blockade the d4-pawn, often with a knight on d5. Exchange pieces to relieve pressure and simplify into a favorable endgame. Create counterplay against the d4-pawn and on the queenside."
+        "White: Recapture exd4, then use active pieces (Ne5, Bd3, Qe2) to build a kingside attack, with the advance of the d-pawn kept in reserve to open lines.",
+        "Black: Blockade the d4-pawn, often with a knight on d5. Exchange pieces to relieve pressure and simplify into a favourable endgame. Create counterplay against the d4-pawn and on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:10:13.401Z"
@@ -54441,7 +54441,7 @@
     "name": "Nimzo-Indian: Main Line, Karpov, 10.Bg5 Bb7 11.Rc1",
     "scid": "E54",
     "analysis_json": {
-      "description": "This line of the Nimzo-Indian leads to a classic and strategically profound battle centered around an Isolated Queen's Pawn (IQP) for White. White leverages the IQP for a space advantage and active piece play, aiming to generate a decisive attack, often through the d4-d5 pawn break. Black, in turn, seeks to blockade the d4-pawn, control the critical d5 square, and exchange pieces to transition into a favorable endgame where the isolated pawn becomes a chronic weakness. This opening is perfect for strategic players who enjoy long-term planning and understanding the dynamic tension between attack and defense.",
+      "description": "This line of the Nimzo-Indian leads to a classic and strategically profound battle centred around an Isolated Queen's Pawn (IQP) for White. White leverages the IQP for a space advantage and active piece play, aiming to generate a decisive attack, often through the d4-d5 pawn break. Black, in turn, seeks to blockade the d4-pawn, control the critical d5 square, and exchange pieces to transition into a favourable endgame where the isolated pawn becomes a chronic weakness. This opening is perfect for strategic players who enjoy long-term planning and understanding the dynamic tension between attack and defence.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -54482,10 +54482,10 @@
         "Piece Activity vs. Structural Weakness"
       ],
       "common_plans": [
-        "White: Utilize the central space and active pieces to build a kingside attack, often preparing the d4-d5 pawn break to open lines.",
-        "Black: Blockade the d4-pawn (often with ...Nbd7-b8-d7 or ...Nbd7-f8-e6), control the d5 square, and exchange pieces to simplify into a favorable endgame.",
-        "White: Control the open c-file with the rook and prevent Black from consolidating and neutralizing the pressure.",
-        "Black: Fianchetto the queen's bishop to b7 to pressure White's center (e4) and control the long diagonal."
+        "White: Utilise the central space and active pieces to build a kingside attack, often preparing the d4-d5 pawn break to open lines.",
+        "Black: Blockade the d4-pawn by bringing the f6-knight to d5, develop with ...Nbd7 or ...Nc6 and ...Rc8, and exchange pieces to reach a favourable endgame against the isolated pawn.",
+        "White: Control the open c-file with the rook and prevent Black from consolidating and neutralising the pressure.",
+        "Black: The b7-bishop on the long diagonal covers the central light squares and eyes the f3-knight, supporting the blockade and adding to Black's defensive resources on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:13:27.623Z"
@@ -54500,7 +54500,7 @@
     "name": "Nimzo-Indian: Main Line, Karpov, 10.Bg5 Bb7 11.Re1",
     "scid": "E54",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a classic Isolated Queen's Pawn (IQP) position, one of the most strategically rich and instructive structures in chess. White gains a space advantage and active pieces, aiming for a dynamic attack, while Black seeks to blockade the d4-pawn, exchange pieces, and exploit it as a long-term weakness. This opening is perfect for strategic players who enjoy a dynamic balance and understand the long-term plans associated with a central pawn majority versus a structural weakness.",
+      "description": "This variation of the Nimzo-Indian leads to a classic Isolated Queen's Pawn (IQP) position, one of the most strategically rich and instructive structures in chess. White gains a space advantage and active pieces, aiming for a dynamic attack, while Black seeks to blockade the d4-pawn, exchange pieces, and exploit it as a long-term weakness. This opening is perfect for strategic players who enjoy a dynamic balance between attacking chances and a long-term structural weakness.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -54544,7 +54544,7 @@
       "common_plans": [
         "White: Build a kingside attack, often involving Ng5, Qh5, and a rook lift (Re3-g3). Prepare the d4-d5 pawn break to open lines for the pieces.",
         "Black: Establish a firm blockade on the d5-square, typically with a knight. Systematically exchange pieces to simplify the position and increase the relevance of the weak d4-pawn.",
-        "White: Use the open e and c-files to activate rooks and pressure Black's position.",
+        "White: Use the half-open e-file, where the e1-rook presses e6, and the open c-file to activate the rooks and pressure Black's position.",
         "Black: Exert pressure on the d4-pawn with pieces like ...Nbd7-b6-d5, ...Rc8, and the Bb7. Create counterplay on the queenside."
       ],
       "version": "1.0",
@@ -54627,7 +54627,7 @@
     "name": "Nimzo-Indian: Main Line, Bronstein, 9.a3",
     "scid": "E55",
     "analysis_json": {
-      "description": "The Bronstein Variation of the Nimzo-Indian Main Line is a classical and highly theoretical battleground where White immediately challenges the pin with 9.a3. This forces a critical decision, typically leading to 9...Bxc3, where White gains the long-term advantage of the bishop pair in exchange for a doubled c-pawn. The resulting middlegames are strategically complex, revolving around the classic imbalance of the two bishops versus a superior pawn structure, making it ideal for sophisticated players who enjoy deep, long-term planning.",
+      "description": "In the Bronstein Variation Black develops with 8...Nbd7, and 9.a3 asks the b4-bishop to declare itself. Black can retreat with 9...Ba5, give up the bishop with 9...Bxc3 10.bxc3, which hands White the bishop pair in return for a weak c3-pawn, or play 9...cxd4 10.axb4 dxc3 for a sharper, unbalanced fight. The middlegames turn on White's bishops and central pawns against Black's sounder structure and control of e4 and d5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -54669,8 +54669,8 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair by opening the center, often with a timely f2-f4 push. Expand on the queenside with b2-b4 to create space and targets. Prevent Black's blockading ideas.",
-        "Black: Control the e4-square to blunt White's bishops. Pressure White's pawn weaknesses on c3 and c4. Seek favorable piece trades to simplify into an endgame where the doubled pawns are a clear liability for White."
+        "White: After ...Bxc3 bxc3, use the bishop pair by opening the centre, often with Qc2 and e3-e4, and keep Black's pieces off d5 and e4.",
+        "Black: Control e4 and d5 to blunt White's bishops with ...b6, ...Bb7 and ...Qc7; after ...Bxc3, press the weak queenside pawns White is left with and seek trades into an endgame where they are a liability."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:14:26.675Z"
@@ -54750,7 +54750,7 @@
       "icsbot": "Bronstein Variation, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The Bronstein Variation with 9.Ne2 is a subtle and flexible approach for White in the Nimzo-Indian Main Line, sidestepping the classic Isolated Queen's Pawn positions that arise after 9.Qe2. White aims for a solid central structure, preparing to recapture on d4 with the knight and maneuvering for long-term positional advantages. This line leads to a strategically dense and complex middlegame, ideal for patient players who excel at piece coordination and understanding subtle shifts in the pawn structure.",
+      "description": "The Bronstein Variation with 9.Ne2 takes the queen's knight out of the pin, sidestepping ...Bxc3 and keeping the bishop pair. White aims for a solid central structure, ready to recapture on d4 with a knight if Black plays ...cxd4, and can later bring the e2-knight to g3 or f4. A quiet, flexible line leading to a strategically dense middlegame, ideal for patient players who value piece coordination and subtle shifts in the pawn structure.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -54791,8 +54791,8 @@
         "Knight Maneuvering"
       ],
       "common_plans": [
-        "White's Plan: After an eventual ...cxd4, recapture with Nxd4 to maintain a solid pawn structure, then maneuver the Ne2 to g3 to fight for the e4-square.",
-        "Black's Plan: Complete queenside development with ...b6 and ...Bb7, putting pressure on the e4-pawn and White's center.",
+        "White's Plan: After an eventual ...cxd4, recapture with the e2-knight (Nexd4) to keep a solid pawn structure with no isolated pawn, or reroute that knight to g3 beforehand to fight for the e4-square.",
+        "Black's Plan: Complete queenside development with ...b6 and ...Bb7, putting pressure on the e4-square and White's centre.",
         "Both Sides: Engage in a strategic battle for control of the key e4-square, which often dictates the flow of the game.",
         "Black's Counterplay: Seek opportunities on the queenside or by challenging White's central pawn on d4."
       ],
@@ -54928,7 +54928,7 @@
     "name": "Nimzo-Indian: Main Line, Bronstein, 9.Qe2 b6",
     "scid": "E55",
     "analysis_json": {
-      "description": "This mainline of the Nimzo-Indian leads to a rich and strategically complex middlegame. Black concedes the center temporarily with ...dxc4 to complete development, planning to challenge White's control with the fianchettoed bishop on b7. The resulting positions are balanced and require a deep understanding of pawn structures and long-term planning, making it ideal for sophisticated, strategic players.",
+      "description": "This mainline of the Nimzo-Indian leads to a rich and strategically complex middlegame. Black concedes the centre temporarily with ...dxc4 to complete development, planning to challenge White's control with the fianchettoed bishop on b7. The resulting positions are balanced and require a deep understanding of pawn structures and long-term planning, making it ideal for sophisticated, strategic players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -54969,9 +54969,9 @@
       ],
       "common_plans": [
         "White: Prepare and execute the e3-e4 pawn break, often supported by Rd1, to seize central control and launch a potential kingside attack.",
-        "Black: Complete the fianchetto with ...Bb7 to pressure White's center, particularly the e4-square, and prevent White from easily dominating.",
-        "Black: Create counterplay on the queenside using the c-pawn (...c4) and the b7-bishop, or challenge the center with a timely ...e5 break.",
-        "White: Reposition the c3-knight (e.g., to e2) to bolster the center and prepare for various middlegame structures, such as the Isolated Queen's Pawn."
+        "Black: Complete the fianchetto with ...Bb7 to pressure White's centre, particularly the e4-square, and prevent White from easily dominating.",
+        "Black: Use the b7-bishop on the long diagonal and the c-file (...Rc8) for counterplay, choosing the right moment for ...cxd4, or challenge the centre with ...Qc7 and a timely ...e5 break.",
+        "White: Keep the tension with Rd1 and a3 to question the b4-bishop, or change the structure at the right moment with d4-d5 or dxc5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:16:11.591Z"
@@ -55112,7 +55112,7 @@
     "name": "Nimzo-Indian: Main Line, 7...Nc6 8.a3",
     "scid": "E56",
     "analysis_json": {
-      "description": "This is a classical and highly theoretical mainline of the Nimzo-Indian, often leading to positions with an Isolated Queen's Pawn (IQP) for White after ...cxd4 and ...dxc4. The game's character revolves around the dynamic potential of the IQP, which grants White space and attacking chances, versus its static weakness, which Black aims to blockade and exploit. This opening is perfect for strategic players who enjoy complex middlegames rich in plans and appreciate the subtle balance between initiative and long-term structural advantages.",
+      "description": "After 7...Nc6 8.a3 the b4-bishop must declare itself. The main line is 8...Bxc3 9.bxc3, giving White the bishop pair and a c3-pawn that supports d4; after ...dxc4 Bxc4 Black typically plays ...Qc7 and ...e5 to fight for the centre. Black can also keep the bishop with 8...Ba5, and lines with ...cxd4 exd4 give White an isolated d-pawn. A classical, heavily analysed position for strategic players who like rich middlegame plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -55156,10 +55156,10 @@
         "Space Advantage vs. Structural Weakness"
       ],
       "common_plans": [
-        "White: Utilize the central space and active pieces to build a kingside attack, often using the Ne5 outpost and a rook lift. Prepare and execute the d4-d5 pawn break to open lines.",
-        "Black: Blockade the d4-pawn, typically with a piece on d5. Exchange pieces to reduce White's attacking potential and steer towards an endgame where the IQP is a chronic weakness.",
-        "Black: Exert pressure on the d4-pawn and control the c-file after the exchange on c5, often creating counterplay on the queenside.",
-        "White: Control the e5-square to prevent Black's pieces from challenging the center and to support a potential attack."
+        "White: After 8...Bxc3 9.bxc3, use the bishop pair: play Qc2 and prepare e3-e4 to open the centre, after which the d-pawn can advance to cramp Black.",
+        "Black: If White ends up with an isolated d4-pawn, blockade it with a piece on d5 and exchange pieces to reduce White's attacking potential, steering towards an endgame where the pawn is a chronic weakness.",
+        "Black: After ...Bxc3 bxc3, play ...dxc4, ...Qc7 and ...e5 to challenge White's centre, with ...Na5 or ...b6 and ...Ba6 later aimed at the c4-square.",
+        "White: Control the e5-square to restrain Black's ...e5 break and to support a potential attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:17:05.068Z"
@@ -55174,7 +55174,7 @@
     "name": "Nimzo-Indian: Main Line, 7...Nc6 8.a3 Ba5",
     "scid": "E56",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian is a highly classical and strategic battleground, where both sides engage in a sophisticated maneuvering game. By retreating the bishop to a5, Black maintains the pressure on White's center and avoids immediate simplification, leading to a complex middlegame rich in positional ideas. This line is perfect for patient, strategic players who enjoy accumulating small advantages and have a deep understanding of pawn structures and long-term planning.",
+      "description": "This variation of the Nimzo-Indian is a highly classical and strategic battleground, where both sides engage in a sophisticated manoeuvring game. By retreating the bishop to a5, Black maintains the pressure on White's centre and avoids immediate simplification, leading to a complex middlegame rich in positional ideas. This line is perfect for patient, strategic players who enjoy accumulating small advantages and have a deep understanding of pawn structures and long-term planning.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -55214,9 +55214,9 @@
         "Bishop Pair vs. Structural Advantage"
       ],
       "common_plans": [
-        "White: Resolve central tension to create a favorable pawn structure (e.g., an IQP for Black), gain the bishop pair with Bxc3, and use a space advantage to build an attack.",
-        "Black: Maintain the pin on c3, challenge White's center with pawn breaks, and blockade/attack any weaknesses (like an isolated d4-pawn) that White incurs.",
-        "Both: Maneuver pieces to control key squares and prepare for a structural transformation in the center, which dictates the entire middlegame plan."
+        "White: Resolve the central tension with cxd5 and dxc5 to leave Black with an isolated d-pawn and play against it, or keep the tension with Qc2 and use the space for a kingside attack.",
+        "Black: Keep up the pressure on c3 with the a5-bishop, challenge White's centre with ...dxc4 or ...cxd4, and blockade and attack any isolated d4-pawn White is left with.",
+        "Both: Manoeuvre pieces to control key squares and prepare for a structural transformation in the centre, which dictates the entire middlegame plan."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:17:27.688Z"
@@ -105786,7 +105786,7 @@
       "icsbot": "Panov Attack, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The Panov Attack against the Nimzo-Indian leads to a classic Isolated Queen's Pawn (IQP) position. White gains central space and active piece play at the cost of a long-term structural weakness, while Black aims to blockade the d4-pawn and exploit the static weaknesses. This opening is perfect for players who enjoy strategically complex middlegames centered around a single, defining pawn structure and understand the dynamic potential of an IQP.",
+      "description": "The Panov Attack against the Nimzo-Indian leads to a classic Isolated Queen's Pawn (IQP) position. White gains central space and active piece play at the cost of a long-term structural weakness, while Black aims to blockade the d4-pawn and exploit the static weaknesses. This opening is perfect for players who enjoy strategically complex middlegames centred around a single, defining pawn structure and understand the dynamic potential of an IQP.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -105829,8 +105829,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Use the space advantage to build a kingside attack, often involving pieces on the e and c-files. Prepare and execute the d4-d5 pawn break to open lines.",
-        "Black: Blockade the d4-pawn, typically with a knight on d5. Exchange pieces to simplify the position and emphasize White's static pawn weakness. Target the d4-pawn and prepare for a favorable endgame."
+        "White: Develop with Bd3 and O-O. After ...dxc4 Bxc4, or an exchange on d5, White has an isolated d4-pawn and uses its space for a kingside attack, with a knight on e5 and the advance of the d-pawn kept in reserve to open lines.",
+        "Black: Blockade the d4-pawn, typically with a knight on d5. Exchange pieces to simplify the position and emphasise White's static pawn weakness. Target the d4-pawn and prepare for a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:21:28.174Z"

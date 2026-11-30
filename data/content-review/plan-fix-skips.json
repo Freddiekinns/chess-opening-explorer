@@ -226,5 +226,11 @@
     "plan": "Black: After 8.dxc5, Black recaptures with ...Bxc5 or ...Nxc5, aiming for rapid development and active piece play to compensate for any minor structural issues.",
     "reference": "...Nxc5",
     "reason": "correct plan, parser can't read a move that needs the opponent's capture first yet"
+  },
+  {
+    "fen": "rn1q1rk1/pb3ppp/1p2pn2/6B1/1bBP4/2N2N2/PP3PPP/R2QR1K1 b - - 3 11",
+    "plan": "Black: Exert pressure on the d4-pawn with pieces like ...Nbd7-b6-d5, ...Rc8, and the Bb7. Create counterplay on the queenside.",
+    "reference": "...Nbd7-b6-d5",
+    "reason": "Rewrites rejected twice by the reviewer (b8-knight route to d5 blocked by the b6-pawn; then the knight given two jobs); old text kept, needs research"
   }
 ]

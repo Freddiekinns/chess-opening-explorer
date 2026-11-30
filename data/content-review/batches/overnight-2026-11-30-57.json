@@ -1,0 +1,106 @@
+{
+  "views": "data/content-review/views/2026-11-01.json",
+  "created": "2026-11-30",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/ppp1ppbp/2np1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 4 7",
+      "name": "King's Indian: 6.Be2 Nc6",
+      "eco": "E91",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 3 had ...exd5 with no black e-pawn on e6 and no white pawn on d5 yet. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 7",
+      "name": "King's Indian Defense: Orthodox Variation",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 4 had a ...Na6-c7-b5 route the parser could not read and that ignored the open-centre case; plan 1 promised a passed pawn. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2N1BN2/PP2BPPP/R2QK2R b KQ - 1 7",
+      "name": "King's Indian Defense: Orthodox Variation, Gligoric-Taimanov System",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...f5 and ...f4 with the f6-knight still blocking the f-pawn and missed 7...Ng4 against the e3-bishop. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/3p1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQK2R b KQ - 0 7",
+      "name": "King's Indian Defense: Petrosian Variation",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...f5-f4 with the f-pawn on f7; plan 3 rerouted the b1-knight, which is already on c3; plan 1 promised a passed pawn. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/1pp2pbp/3p1np1/p2Pp3/2P1P3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 8",
+      "name": "King's Indian Defense: Petrosian Variation, Stein Defense",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...f5 and ...f4 with the f6-knight still blocking the f-pawn. British spelling."
+    },
+    {
+      "fen": "rnbr2k1/pp3pbp/2p2np1/4p1B1/2P1P3/2N2N2/PP2BPPP/R3K2R w KQ - 0 10",
+      "name": "King's Indian: 6.Be2 e5 Queenswap, 9.Bg5 c6",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had an Nd2-e4 route onto White's own pawn and pressure on d5; plan 2 sent a knight to d5, which White's c4- and e4-pawns cover; plan 3 targeted b7 and c6 loosely. British spelling."
+    },
+    {
+      "fen": "rnb1r1k1/ppp2pbp/5np1/4p1B1/2P1P3/2N2N2/PP2BPPP/R3K2R w KQ - 2 10",
+      "name": "King's Indian: 6.Be2 e5 Queenswap, 9.Bg5 Re8",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 targeted a d6-pawn that the exchanges removed; plan 2 had Black fighting for the d-file with no rook on it. British spelling."
+    },
+    {
+      "fen": "rnb1r1k1/ppp2pbp/5np1/3Np1B1/2P1P3/5N2/PP2BPPP/R3K2R b KQ - 3 10",
+      "name": "King's Indian: 6.Be2 e5 Queenswap, 9.Bg5 Re8 10.Nd5",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 targeted a d6-pawn that the exchanges removed; plan 2 had Black using a rook on the d-file it no longer holds; plan 3 had f4 with the king uncastled. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/ppp3bp/3p1pp1/4p3/2PPP1nB/2N2N2/PP2BPPP/R2QK2R b KQ - 1 9",
+      "name": "King's Indian: Gligoric-Taimanov, 7...Ng4 8.Bg5 f6 9.Bh4",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had ...h5-h4 with the white bishop on h4; plan 3 had a ...Nc6-a5 route for the b8-knight. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/pp3pbp/3p1np1/2pPp3/2P1P3/2N2N2/PP2BPPP/R1BQK2R w KQ c6 0 8",
+      "name": "King's Indian: Petrosian, 7...c5",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had an Nd2-c4 route onto White's own c4-pawn; plan 2 called the b6-square paramount. British spelling."
+    }
+  ]
+}

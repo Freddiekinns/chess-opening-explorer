@@ -19858,5 +19858,65 @@
     "verdict": "fixed",
     "contentHash": "ca08d601a031378b",
     "notes": "Plan 3 sent the d7-knight to f8, where the rook stands. British spelling."
+  },
+  "r1bq1rk1/ppp1ppbp/2np1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 4 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "91c34fba53c51bda",
+    "notes": "Plan 3 had ...exd5 with no black e-pawn on e6 and no white pawn on d5 yet. British spelling."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4e216427a62f7d84",
+    "notes": "Plan 4 had a ...Na6-c7-b5 route the parser could not read and that ignored the open-centre case; plan 1 promised a passed pawn. British spelling."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2N1BN2/PP2BPPP/R2QK2R b KQ - 1 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a0b2cd26126318f2",
+    "notes": "Plan 2 had ...f5 and ...f4 with the f6-knight still blocking the f-pawn and missed 7...Ng4 against the e3-bishop. British spelling."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQK2R b KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "40be6341322d0804",
+    "notes": "Plan 2 had ...f5-f4 with the f-pawn on f7; plan 3 rerouted the b1-knight, which is already on c3; plan 1 promised a passed pawn. British spelling."
+  },
+  "rnbq1rk1/1pp2pbp/3p1np1/p2Pp3/2P1P3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "bcc725c7c9aab047",
+    "notes": "Plan 2 had ...f5 and ...f4 with the f6-knight still blocking the f-pawn. British spelling."
+  },
+  "rnbr2k1/pp3pbp/2p2np1/4p1B1/2P1P3/2N2N2/PP2BPPP/R3K2R w KQ - 0 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "c3f33f2825c04bc7",
+    "notes": "Plan 1 had an Nd2-e4 route onto White's own pawn and pressure on d5; plan 2 sent a knight to d5, which White's c4- and e4-pawns cover; plan 3 targeted b7 and c6 loosely. British spelling."
+  },
+  "rnb1r1k1/ppp2pbp/5np1/4p1B1/2P1P3/2N2N2/PP2BPPP/R3K2R w KQ - 2 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "dad21f7e03f1a768",
+    "notes": "Plan 1 targeted a d6-pawn that the exchanges removed; plan 2 had Black fighting for the d-file with no rook on it. British spelling."
+  },
+  "rnb1r1k1/ppp2pbp/5np1/3Np1B1/2P1P3/5N2/PP2BPPP/R3K2R b KQ - 3 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "8cabbfe1174937d8",
+    "notes": "Plan 1 targeted a d6-pawn that the exchanges removed; plan 2 had Black using a rook on the d-file it no longer holds; plan 3 had f4 with the king uncastled. British spelling."
+  },
+  "rnbq1rk1/ppp3bp/3p1pp1/4p3/2PPP1nB/2N2N2/PP2BPPP/R2QK2R b KQ - 1 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "078c62fecfe50d35",
+    "notes": "Plan 1 had ...h5-h4 with the white bishop on h4; plan 3 had a ...Nc6-a5 route for the b8-knight. British spelling."
+  },
+  "rnbq1rk1/pp3pbp/3p1np1/2pPp3/2P1P3/2N2N2/PP2BPPP/R1BQK2R w KQ c6 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "598ce4d95ea5301a",
+    "notes": "Plan 1 had an Nd2-c4 route onto White's own c4-pawn; plan 2 called the b6-square paramount. British spelling."
   }
 }

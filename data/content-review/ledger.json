@@ -17734,5 +17734,65 @@
     "verdict": "fixed",
     "contentHash": "73ce88fce53a665d",
     "notes": "Overview called the position an isolated-pawn position before the exchange on d5; plan 1 pushed d4-d5 onto Black's pawn; plan 3's Re1-e3-g3 lift ran through the f3-knight. British spelling."
+  },
+  "rn1qkb1r/pb1p1ppp/1p2pn2/8/2Pp4/3BPN2/PP3PPP/RNBQ1RK1 w kq - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "9d515237285a2d23",
+    "notes": "Plan 1 had White playing f2-f4-f5 after exd4, not a plan in this structure; plan 2 called ...a6 and ...b5 a minority attack. Rewritten around the d4-pawn and the half-open e-file. British spelling."
+  },
+  "rn1qk2r/pbp2ppp/1p1bpn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 b kq - 3 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "7bbcb1d6cb396031",
+    "notes": "Overview had the b7-bishop controlling key squares through its own d5-pawn; plan 2 targeted e4 as a Black move; plan 3 routed the knight e1-d3 onto its own bishop. British spelling."
+  },
+  "rn1qkb1r/pbpp1ppp/1p2pn2/8/2PP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 2 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4858d68810609036",
+    "notes": "Plan 1 routed a knight f3-e4 and pushed d5 with no support; plan 4 had Rc1 with the c1-bishop in the way. British spelling."
+  },
+  "rnbqk2r/p1pp1ppp/1p2pn2/8/1bPP4/5NP1/PP1BPP1P/RN1QKB1R b KQkq - 2 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6dc5c4847b66120a",
+    "notes": "Plan 2 had b4 with Black's bishop on that square; plans 1, 3 and 4 were vague or wrong (...Bxd2+ to fight for dark squares, ...Nd7 reroute). Overview overstated the line as a cornerstone. British spelling."
+  },
+  "rn1qkb1r/p1pp1ppp/b3pn2/1p6/2PP4/1P3NP1/P3PP1P/RNBQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4091777939d9cd2f",
+    "notes": "Plan 1 wrote ...Bxb5 before White's cxb5; plan 2 had O-O before Bg2."
+  },
+  "rn1qk2r/p1ppbppp/bp2pn2/8/2PP4/1P3NP1/P2BPPBP/RN1QK2R b KQkq - 4 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "0c1f1cad13177c9d",
+    "notes": "Overview said the light-squared bishop was provoked (it is the c1-bishop, taking d2 from the knight); plans 1-4 rewritten to the main line (Bc3, ...c6/...d5, Ne5). Reviewer rejected two plans that named ...Nd7 with the d7-pawn in place; fixed and re-accepted. British spelling."
+  },
+  "rn1qk2r/p1ppbppp/bp2pn2/8/2PP4/1PN2NP1/P2BPP1P/R2QKB1R b KQkq - 4 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "3dc50837c8d397f5",
+    "notes": "Plan 3 retreated the bishop to c1 or e3 for no reason; plan 4 sought c-file play after ...dxc4 with Black's c-pawn still on c7; plan 2 had e4 as a Black move. British spelling."
+  },
+  "rn1qk2r/1bpp1ppp/1p2pn2/p7/1bPP4/1P3NP1/P2BPPBP/RN1QK2R w KQkq - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "f018581d6aeee7ad",
+    "notes": "Plan 2 named an e3-pawn White does not have and a bishop reroute while the bishop is pinned; plan 3 had e4 as a Black move. British spelling."
+  },
+  "rn1qkb1r/p1p2ppp/bp2pn2/3p4/2PP4/1P3NP1/P3PPBP/RNBQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "bc8c5b881cb03e43",
+    "notes": "Plan 2 named ...Bxc3 with no piece on c3 and the bishop on a6; plan 1 was vague about both bishops. British spelling."
+  },
+  "rn1qkb1r/p1pp1ppp/bp2pn2/8/2PP4/5NP1/PP1NPP1P/R1BQKB1R b KQkq - 2 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "7b8b11a72a9a3ea2",
+    "notes": "Plan 1 developed the bishop to e2 with the e2-pawn in place; plan 2 traded the bishop for a c3-knight that is on d2; plan 3 was vague. British spelling."
   }
 }

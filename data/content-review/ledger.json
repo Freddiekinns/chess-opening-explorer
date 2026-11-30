@@ -17494,5 +17494,65 @@
     "verdict": "fixed",
     "contentHash": "513eb9687906b6ed",
     "notes": "Plan 2's e4-break read as a Black move; spelling only otherwise (utilize). British spelling."
+  },
+  "rnbqk2r/ppp2ppp/4pn2/3p4/1bPP4/5N2/PP1NPPPP/R1BQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6a304202edb0dd1d",
+    "notes": "Plan 1 had a minority attack with b2-b4 onto the b4-bishop. British spelling."
+  },
+  "rnbq1rk1/pppp1ppp/4pn2/8/1bPP4/5N2/PP1NPPPP/R1BQKB1R w KQ - 4 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "b599343c8f17b2ad",
+    "notes": "Plan 4 expanded with b2-b4 onto the b4-bishop. British spelling."
+  },
+  "rnbq1rk1/pppp1ppp/4pn2/8/2PP4/P4N2/1P1bPPPP/R1BQKB1R w KQ - 0 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "339df2313ac28a93",
+    "notes": "Plan 1's ...b6 and ...Bb7 and plan 2's Bg2 skipped White's forced recapture on d2. British spelling."
+  },
+  "r1b1k2r/ppppqppp/2n1pn2/8/2PP4/5NP1/PP1bPPBP/RN1QK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "3843b0bcfb0602ec",
+    "notes": "Overview called the traded bishops light-squared and the line one without the bishop pair; plan 1 had ...c5 behind the c6-knight and ...Ba6 on the long diagonal; plan 2 gave White a bishop pair it does not have; plan 4 rerouted a d2-knight not yet there. British spelling."
+  },
+  "r1b1k2r/ppppqppp/2n1p3/8/2PPn3/2B2NP1/PP2PP1P/R2QKB1R w KQkq - 1 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "42a762bacc4e751d",
+    "notes": "Plan 3 played e2-e4 onto Black's e4-knight; plan 4 had Black controlling the dark squares after giving up the dark-squared bishop. British spelling."
+  },
+  "r1b1k2r/1pp1qppp/2nppn2/p7/2PPP3/5NP1/PP1N1PBP/R2Q1RK1 b kq - 0 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "9a7bf0f913561f6c",
+    "notes": "Plan 1 promised a kingside attack after d5 that the position does not support; plan 4's bare b4 read as a move. British spelling."
+  },
+  "r1b2rk1/ppp1qppp/2nppn2/8/2PP4/5NP1/PP1NPPBP/R2Q1RK1 w - - 2 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "ec0baea58994c172",
+    "notes": "Overview and plan 2 gave White a bishop pair after the dark-squared bishops were traded; plan 3's bare b4 read as a move. British spelling."
+  },
+  "rnb2rk1/ppppqppp/4pn2/8/1bPP4/5NP1/PP1BPP1P/RN1QKB1R w KQ - 1 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "9b9825062fd23e40",
+    "notes": "Plan 3 traded the b4-bishop for a c3-knight White does not have. British spelling."
+  },
+  "rnb2rk1/ppppqppp/4pn2/8/1bPP4/5NP1/PP1BPPBP/RN1QK2R b KQ - 2 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "9b05cd061eabea30",
+    "notes": "Plan 2 called White's d2-bishop a knight. British spelling."
+  },
+  "rn1qkb1r/pbpp1ppp/1p2p3/8/2PPn3/P1N2N2/1P2PPPP/R1BQKB1R w KQkq - 1 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "61d9284c31743a16",
+    "notes": "Plan 2 gave White the bishop pair after a knight trade on c3; plans 1 and 4 rewritten around the real 6.Nxe4 and 6.Qc2 lines. British spelling."
   }
 }

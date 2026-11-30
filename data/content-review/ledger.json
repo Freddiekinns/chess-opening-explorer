@@ -17080,5 +17080,65 @@
     "verdict": "fixed",
     "contentHash": "7f54623a90034a2c",
     "notes": "Plan 1 attacked 'the c4-pawn', which is White's queen. British spelling."
+  },
+  "rn1q1rk1/ppp1ppbp/5np1/8/2QPP1b1/2N1BN2/PP3PPP/R3KB1R b KQ - 2 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "179a68d0165fea4c",
+    "notes": "Plan 1 played f2-f3 with the knight on f3; plan 3 prepared f4-f5 through the same knight; plan 4 called Black's queenside majority a minority attack. British spelling."
+  },
+  "rn1q1rk1/pppnppbp/6p1/8/2QPP1b1/2N1BN2/PP2BPPP/R3K2R b KQ - 4 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4641d146b31362e4",
+    "notes": "Plan 1's f2-f4-f5 runs into the f3-knight; plan 2's ...Nb6-c5 is not a knight move. British spelling."
+  },
+  "rn1q1rk1/pppnppbp/6p1/8/2QPP1b1/2N1BN2/PP3PPP/2KR1B1R b - - 4 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "78b805e2b6268f1e",
+    "notes": "Plan 1 played g2-g4 onto Black's g4-bishop. British spelling."
+  },
+  "r2q1rk1/pppnppbp/2n3p1/8/2QPP1b1/2N1BN2/PP3PPP/3RKB1R w K - 5 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a0dabb68ea109a55",
+    "notes": "Plan 2 wrote d3 for Qd3; plan 4 played ...Qa5 through the c7-pawn; plan 1 and the overview relied on ...c5 with the c6-knight blocking the c-pawn. British spelling."
+  },
+  "r2q1rk1/ppp1ppbp/1nn3p1/8/3PP1b1/2NQBN2/PP2BPPP/2KR3R b - - 8 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "1730818b329fcabe",
+    "notes": "Plan 1 stormed with g4 onto Black's g4-bishop; plan 3 prepared for ...c5 with the c-pawn blocked by the c6-knight. British spelling."
+  },
+  "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/6P1/PP2PP1P/RNBQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "af7c7abb567f63e1",
+    "notes": "Plan 1 occupied e5 with a knight that is not developed and expanded with Rb1/b4 vaguely; plan 2 neutralised the g2-bishop with ...Be4, which the c8-bishop cannot reach. British spelling."
+  },
+  "rnbqk2r/ppp2ppp/4pn2/3p4/1bPP4/5NP1/PP2PP1P/RNBQKB1R w KQkq - 2 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "86bd55db48155cd6",
+    "notes": "Plan 2 called ...Bxd2+ a trade of the Catalan bishop (it trades the dark-squared bishops) and played it before White's Bd2. British spelling."
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/8/Q1pP4/5NP1/PP2PP1P/RNB1KB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a93c97d778f60676",
+    "notes": "Plan 1's O-O read before the f1-bishop moves; reworded. British spelling."
+  },
+  "rnbqkb1r/pppp1ppp/4pn2/8/2PP2P1/8/PP2PP1P/RNBQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "fecd2a82119f683f",
+    "notes": "Plan 2's 'f5' read as a move; reworded as the f5-square. British spelling."
+  },
+  "rnbqkb1r/pppp1ppp/4pn2/6B1/2PP4/8/PP2PPPP/RN1QKBNR b KQkq - 1 3": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4bd2c36d8c4f5027",
+    "notes": "Overview and plans called 3.Bg5 a pin (the e7-pawn stands between the knight and queen); plan 4 played ...g5 onto the bishop's square; plan 1's 'light squares' after giving up the dark-squared bishop. British spelling."
   }
 }

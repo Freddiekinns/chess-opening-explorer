@@ -19624,5 +19624,65 @@
     "verdict": "fixed",
     "contentHash": "9cfec5579b6575d2",
     "notes": "Plan 4 had Qh2, which the queen cannot reach past the e2-knight. British spelling."
+  },
+  "rnbq1rk1/pp3pbp/2pp1np1/3Pp3/2P1P3/2N1BP2/PP2N1PP/R2QKB1R b KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4096771d768fe11d",
+    "notes": "Plan 2 had ...f4 straight after ...f7-f5 without preparation the parser could follow; plan 3 had Black recapturing on e4 after ...cxd5. British spelling."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/3Pp3/2P1P3/2N1BP2/PP4PP/R2QKBNR b KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "fbe636e5258dadbb",
+    "notes": "Plan 4 had an ...Ne8-f6 route for a knight already on f6. British spelling."
+  },
+  "rnbq1rk1/ppp2pbp/3p2p1/3Pp2n/2P1P3/2N1BP2/PP4PP/R2QKBNR w KQ - 1 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "379488d1fcea0dc2",
+    "notes": "Plan 1 castled long and then stormed the queenside; plan 4 named Black's Nf4 as a White move. British spelling."
+  },
+  "rnbq1rk1/ppp2pbp/3p2p1/3Pp2n/2P1P3/2N1BP2/PP1Q2PP/R3KBNR b KQ - 2 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "65ed8450c987f244",
+    "notes": "Plan 1 had a b2-b4-c5 route; plan 2 named Black moves without the ellipsis and an unexplained exchange sacrifice on c5, and missed the 8...Qh4+ option. British spelling."
+  },
+  "rnbq1rk1/ppp3bp/3p2p1/3Ppp1n/2P1P3/2N1BP2/PP1Q2PP/2KR1BNR b - - 1 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "28c5cf56fda69c0e",
+    "notes": "Overview said Black counter-attacks on the kingside when White has castled long; plan 1 had h4-h5 onto Black's h5-knight; plan 3 called the c1-h6 diagonal the long diagonal. British spelling."
+  },
+  "r1bq1rk1/pppn2bp/3p2p1/3Ppp1n/2P1P3/2NBBP2/PP1Q2PP/2KR2NR b - - 3 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "7dff70ef02d49024",
+    "notes": "Plan 1 had h4-h5 onto Black's knight; plan 2 asked for the f5 break already made; plan 3 had the d3-bishop pressing the kingside through its own e4-pawn; plan 4 sent the d7-knight to f8, where the rook stands. British spelling."
+  },
+  "rnb2rk1/ppp2pbp/3p2p1/3Pp2n/2P1P2q/2N2P2/PP1Q1BPP/R3KBNR b KQ - 4 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "b5073a776544590f",
+    "notes": "Overview did not say that 9.Bf2 attacks the queen; plan 1 had White push h4 onto Black's queen; plan 4 left the attacked queen on h4. British spelling."
+  },
+  "rnbq1rk1/pp3pbp/2pp1np1/3Pp3/2P1P3/2N1BP2/PP1Q2PP/R3KBNR b KQ - 1 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a8684fd9098a3b14",
+    "notes": "Plan 4 rerouted the f6-knight via e8-d7, which is not a knight route; plan 1 had a g4-h4-g5 route. British spelling."
+  },
+  "rnbq1rk1/1p3pbp/p2p1np1/3Pp3/4P3/2NBBP2/PP1Q2PP/R3K1NR b KQ - 1 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a68c2853f20a0c00",
+    "notes": "Overview spoke of a formidable white centre and kingside assault after the exchange opened the c-file; plan 1 castled short and stormed the same wing; plan 3 had Qh2, which the queen cannot reach; plan 4 had an impossible knight tour to f4. British spelling."
+  },
+  "rnbq1rk1/pp3pbp/3p1np1/3pp3/2P1P3/2N1BP2/PP2N1PP/R2QKB1R w KQ - 0 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "22893a753be383cc",
+    "notes": "Plan 1 had Kh1 and Rhg1 together (castling on both wings); plan 4 had the g7-bishop pressing the queenside through the f6-knight and e5-pawn. British spelling."
   }
 }

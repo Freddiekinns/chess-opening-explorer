@@ -20038,5 +20038,65 @@
     "verdict": "fixed",
     "contentHash": "a9aad14aecf366df",
     "notes": "Overview missed that 8.d5 attacks the c6-pawn; plan 4 rerouted a knight via e8 to g7, where Black's bishop stands; plan 1 promised a passed pawn. British spelling."
+  },
+  "r1bq1rk1/ppp2pbp/n2p2p1/4p3/2PPP1n1/2N1BN2/PP2BPPP/R2Q1RK1 w - - 4 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "66bf120c958b4bd9",
+    "notes": "Plan 1 named h3 and d3 as Black moves and targeted f2; plan 2 had a vague kingside-weakness idea and missed that 9.Bg5 hits the queen. British spelling."
+  },
+  "r1b1qrk1/ppp2pbp/n5p1/4p1B1/2P1P1n1/2N2N2/PP2BPPP/R2Q1RK1 w - - 0 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "needs-research",
+    "contentHash": "8900ba394c0e42dd",
+    "notes": "needs-research: plan 4 (h3 then ...Nf6 or ...Nge3) kept with British spelling only, after two rewrites were rejected on which replies to 11.h3 are played. Plan 3 fixed: it sent the a6-knight to d5, which White's pawns cover; plan 1 had an a4-b4 route. British spelling."
+  },
+  "r1b1qrk1/ppp2pbp/n5p1/4p1B1/2P1P1n1/2N2N1P/PP2BPP1/R2Q1RK1 b - - 0 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "needs-research",
+    "contentHash": "3ffb43238e81003b",
+    "notes": "needs-research: overview (11...f5 as the usual reply) and plan 2 (...g5-g4 storm) kept with British spelling only, after two rewrites were rejected (11...f5 is not played; ...f6 does not shut out the g5-bishop). The plan 2 reference is added to the skips. British spelling."
+  },
+  "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N2N2/PP3PPP/R1BQRBK1 b - - 1 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "08068e350a662e10",
+    "notes": "Plan 1 had an e4-e5 push into Black's e5-pawn. British spelling."
+  },
+  "r1bq1rk1/pp1n1pbp/2pp1np1/8/2PpP3/2N2N2/PP3PPP/R1BQRBK1 w - - 0 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "02083d743107e6ca",
+    "notes": "Overview called the line the Petrosian System and had Black target a d4-pawn that is Black's own; plan 1 did the same; plan 3 sent the d7-knight via f8, where the rook stands. British spelling."
+  },
+  "r1bq1rk1/pp1n1pbp/2pp2p1/8/2PNP1n1/2N5/PP3PPP/R1BQRBK1 w - - 1 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "needs-research",
+    "contentHash": "b83d4c15bc888cfe",
+    "notes": "needs-research: plan 2 kept with British spelling only, after two rewrites were rejected on whether 11.Qxg4 or 11.h3 is the critical reply to 10...Ng4. Plan 1 fixed: it named h3 as a Black move. British spelling."
+  },
+  "r1bqr1k1/pp1n1pbp/2pp1np1/8/2PNP3/2N5/PP3PPP/R1BQRBK1 w - - 1 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "5ebec6b83472ab78",
+    "notes": "Overview called this the main line of the Classical King's Indian (it is the 7...Nbd7 Old Main Line) and named a d4-pawn (the d4-piece is a knight); plan 3 sent the knight to f5, which the g6-pawn covers. British spelling."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/8/2PpP3/2N2N2/PP2BPPP/R1BQR1K1 w - - 0 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "612d23baf783aa0a",
+    "notes": "Overview called 8...exd4 the Petrosian System; plan 2 had Black challenge its own d4-pawn and sent the d7-knight via f8, where the rook stands. British spelling."
+  },
+  "r1bqr1k1/pppn1pbp/3p1np1/4p3/2PPP3/2N2N2/PP3PPP/R1BQRBK1 b - - 5 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4cbc860e4bfffedf",
+    "notes": "Plan 2 had ...f5-f4 with the f-pawn on f7 and ...c5 as the main challenge. British spelling."
+  },
+  "r1bq1rk1/1p1n1pbp/2p2np1/p3p3/2P1P3/2N2N2/PP3PPP/R1BQRBK1 w - - 0 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "needs-research",
+    "contentHash": "df7f8ee813ad5664",
+    "notes": "needs-research: plan 1 (b3, Nd2-f1 or e4, a knight on d5) kept with British spelling only, after two rewrites were rejected (the second because 11.Na4 could not be confirmed as the main move). Its Nd2-f1 and e4 knight routes are still wrong. Plan 2 fixed: it routed the d7-knight via f8, where the rook stands. British spelling."
   }
 }

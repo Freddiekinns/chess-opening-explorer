@@ -1,0 +1,106 @@
+{
+  "views": "data/content-review/views/2026-11-01.json",
+  "created": "2026-11-30",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/ppp2pbp/n2p2p1/4p3/2PPP1n1/2N1BN2/PP2BPPP/R2Q1RK1 w - - 4 9",
+      "name": "King's Indian: Glek, 8.Be3 Ng4",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 named h3 and d3 as Black moves and targeted f2; plan 2 had a vague kingside-weakness idea and missed that 9.Bg5 hits the queen. British spelling."
+    },
+    {
+      "fen": "r1b1qrk1/ppp2pbp/n5p1/4p1B1/2P1P1n1/2N2N2/PP2BPPP/R2Q1RK1 w - - 0 11",
+      "name": "King's Indian: Glek, Main Line",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "needs-research",
+      "notes": "needs-research: plan 4 (h3 then ...Nf6 or ...Nge3) kept with British spelling only, after two rewrites were rejected on which replies to 11.h3 are played. Plan 3 fixed: it sent the a6-knight to d5, which White's pawns cover; plan 1 had an a4-b4 route. British spelling."
+    },
+    {
+      "fen": "r1b1qrk1/ppp2pbp/n5p1/4p1B1/2P1P1n1/2N2N1P/PP2BPP1/R2Q1RK1 b - - 0 11",
+      "name": "King's Indian: Glek, Main Line, 11.h3",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "needs-research",
+      "notes": "needs-research: overview (11...f5 as the usual reply) and plan 2 (...g5-g4 storm) kept with British spelling only, after two rewrites were rejected (11...f5 is not played; ...f6 does not shut out the g5-bishop). The plan 2 reference is added to the skips. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N2N2/PP3PPP/R1BQRBK1 b - - 1 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.Re1 c6 9.Bf1",
+      "eco": "E95",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had an e4-e5 push into Black's e5-pawn. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1pbp/2pp1np1/8/2PpP3/2N2N2/PP3PPP/R1BQRBK1 w - - 0 10",
+      "name": "King's Indian: 7.O-O Nbd7 8.Re1 c6 9.Bf1 exd4",
+      "eco": "E95",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview called the line the Petrosian System and had Black target a d4-pawn that is Black's own; plan 1 did the same; plan 3 sent the d7-knight via f8, where the rook stands. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1pbp/2pp2p1/8/2PNP1n1/2N5/PP3PPP/R1BQRBK1 w - - 1 11",
+      "name": "King's Indian: 7.O-O Nbd7 8.Re1 c6 9.Bf1 exd4 10.Nxd4 Ng4",
+      "eco": "E95",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "needs-research",
+      "notes": "needs-research: plan 2 kept with British spelling only, after two rewrites were rejected on whether 11.Qxg4 or 11.h3 is the critical reply to 10...Ng4. Plan 1 fixed: it named h3 as a Black move. British spelling."
+    },
+    {
+      "fen": "r1bqr1k1/pp1n1pbp/2pp1np1/8/2PNP3/2N5/PP3PPP/R1BQRBK1 w - - 1 11",
+      "name": "King's Indian: 7.O-O Nbd7 8.Re1 c6 9.Bf1 exd4 10.Nxd4 Re8",
+      "eco": "E95",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview called this the main line of the Classical King's Indian (it is the 7...Nbd7 Old Main Line) and named a d4-pawn (the d4-piece is a knight); plan 3 sent the knight to f5, which the g6-pawn covers. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pppn1pbp/3p1np1/8/2PpP3/2N2N2/PP2BPPP/R1BQR1K1 w - - 0 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.Re1 exd4",
+      "eco": "E95",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview called 8...exd4 the Petrosian System; plan 2 had Black challenge its own d4-pawn and sent the d7-knight via f8, where the rook stands. British spelling."
+    },
+    {
+      "fen": "r1bqr1k1/pppn1pbp/3p1np1/4p3/2PPP3/2N2N2/PP3PPP/R1BQRBK1 b - - 5 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.Re1 Re8 9.Bf1",
+      "eco": "E95",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...f5-f4 with the f-pawn on f7 and ...c5 as the main challenge. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/1p1n1pbp/2p2np1/p3p3/2P1P3/2N2N2/PP3PPP/R1BQRBK1 w - - 0 11",
+      "name": "King's Indian: 7.O-O Nbd7, Old Main Line, 10.dxe5",
+      "eco": "E96",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "needs-research",
+      "notes": "needs-research: plan 1 (b3, Nd2-f1 or e4, a knight on d5) kept with British spelling only, after two rewrites were rejected (the second because 11.Na4 could not be confirmed as the main move). Its Nd2-f1 and e4 knight routes are still wrong. Plan 2 fixed: it routed the d7-knight via f8, where the rook stands. British spelling."
+    }
+  ]
+}

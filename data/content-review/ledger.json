@@ -17434,5 +17434,65 @@
     "verdict": "fixed",
     "contentHash": "f4e453f3b9d77d89",
     "notes": "Plan 4 expanded with b4 onto the b4-bishop. British spelling."
+  },
+  "rnbq1rk1/pp2bppp/2p1pn2/3p4/2PP4/5NP1/PPQBPPBP/RN3RK1 b - - 1 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "617ac48b10aae8da",
+    "notes": "Plan 2 had Rb1 with the b1-knight in the way, Nbd2 with the bishop on d2, and e3-e4 with the pawn on e2; plan 4 called b2-b4-b5 a minority attack in a symmetrical queenside. British spelling."
+  },
+  "r1bq1rk1/p2nbppp/1pp1pn2/3p4/2PP1B2/5NP1/PPQNPPBP/R4RK1 b - - 1 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "13be2d431f24ad5f",
+    "notes": "Plan 1 played e3-e4 with the pawn on e2; plan 3 routed the d2-knight to f1 onto the rook; plan 4 rerouted a knight to f8 where the rook stands. British spelling."
+  },
+  "r2q1rk1/p2nbppp/bpp1pn2/3p4/2PP1B2/5NP1/PPQNPPBP/R4RK1 w - - 2 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "f61a170e99ef2596",
+    "notes": "Plan 1 played e3-e4 with the pawn on e2; plan 2 had ...Rfc8 through the d8-queen; plan 4 had ...a5-a4 with the a-pawn blocked by the a6-bishop. British spelling."
+  },
+  "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/5N2/PP1BPPPP/RN1QKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "87b4d5eadca1f8d0",
+    "notes": "Plan 1 advanced a queenside majority White does not have; plan 2 named the b4-pawn before the exchange that creates it, plus an unconfirmed kingside fianchetto; plan 4 is reworded as an exchange on d5. British spelling."
+  },
+  "rnbqk2r/1ppp1ppp/4pn2/p7/1bPP4/5NP1/PP1BPP1P/RN1QKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "3cf7d413d3d441cd",
+    "notes": "Plan 1 played e3-e4 with the pawn on e2; plan 3 pushed b4 onto the b4-bishop; plan 4 called the bishop trade resolving a pin. British spelling."
+  },
+  "rnbqk2r/pppp1ppp/4pn2/8/2PP4/5N2/PP1NPPPP/R2QKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "036e41891d59bc5c",
+    "notes": "Overview called the traded bishop light-squared and gave White the bishop pair; plans 1 and 4 relied on that bishop pair; plan 3 routed a knight to f1 where the bishop stands. Rewritten. British spelling."
+  },
+  "rnbq1rk1/ppp2ppp/4pn2/3p4/2PP4/2N1PN2/PP1Q1PPP/R3KB1R b KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "464a52955a458962",
+    "notes": "Overview called the traded bishop light-squared and the structure a Carlsbad before any exchange on d5; plan 2 gave Black a minority attack; plan 3 had Rc1 supporting c4 through the c3-knight; plan 4 routed a knight to f8 onto the rook. British spelling."
+  },
+  "rnbqk2r/p1pp1ppp/1p2pn2/8/1bPP4/5N2/PP1NPPPP/R1BQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "0487b78c111a7c4f",
+    "notes": "Plan 4 prevented ...Bxc3 with no knight on c3. British spelling."
+  },
+  "rnbqk2r/p1pp1ppp/1p2pn2/8/1bPP4/P4N2/1P1NPPPP/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "f80af84aa7828ffd",
+    "notes": "Plan 1 named White's Qxd2 before Black's capture and b2-b4 onto the bishop; plan 4's e4 read as a move. British spelling."
+  },
+  "rnbqk2r/p1pp1ppp/1p2pn2/8/2PP4/P4N2/1P1BPPPP/R2QKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "513eb9687906b6ed",
+    "notes": "Plan 2's e4-break read as a Black move; spelling only otherwise (utilize). British spelling."
   }
 }

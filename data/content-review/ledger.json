@@ -18094,5 +18094,65 @@
     "verdict": "fixed",
     "contentHash": "79a56e59bdd75e63",
     "notes": "Plan 1 had a3 and b4 with Black's bishop on b4 (now e3, Bd3, O-O or a3 to question the bishop). British spelling in the overview and plan 2."
+  },
+  "rnbqk2r/ppp2ppp/4pn2/3p4/1bPP4/2N2P2/PP2P1PP/R1BQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "cdba3d28bc48754a",
+    "notes": "Overview said 'at all costs'; plan 1 named 'the e4 push' without its preparation; plan 2 challenged an e4-pawn that does not exist; plan 3 wrote Bxc3+ as a White move; plan 4 recaptured bxc3 before Black's ...Bxc3+. British spelling."
+  },
+  "rnbq1rk1/pp1p1ppp/4pn2/8/1bPN4/2N3P1/PP2PPBP/R1BQK2R b KQ - 2 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a6c90a9f97fa6d78",
+    "notes": "Plan 2 had ...d5 challenging the d4-knight (it hits c4; ...Nc6 challenges the knight) and an open c-file that is half-open; plan 3 had b4 with Black's bishop on b4. Reviewer rejected a first redraft (Qd3 does not bear on b4); fixed and re-accepted. British spelling."
+  },
+  "rnbqk2r/p1pp1ppp/1p2pn2/6B1/1bPP4/2N2N2/PP2PPPP/R2QKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "0d567e7731fac9ac",
+    "notes": "Plan 1 had h3 'to question the bishop' and Ne5; plan 2 had ...g5 with White's bishop on g5. Reviewer rejected a first redraft of plan 1 (aimed the dark-squared bishop at light squares); fixed and re-accepted. British spelling."
+  },
+  "rn1qk2r/pbpp1ppp/1p2pn2/6B1/1bPP4/2N2N2/PP2PPPP/R2QKB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "36660ca5fd557c5e",
+    "notes": "Plan 1 had Ne2-g3 with the knight on f3 and a pawn push f3-e4 with no f-pawn on f3. British spelling."
+  },
+  "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/1QN5/PP2PPPP/R1B1KBNR b KQkq - 3 4": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "29f9e83a5dfad73b",
+    "notes": "Overview had the queen eyeing b7 through its own b4-blocked file (it attacks the b4-bishop and defends c3); plan 4 reworded as 5.dxc5 so the parser reads it. British spelling."
+  },
+  "r1bqk2r/pp1p1ppp/n3pn2/2P5/1bP5/1QN5/PP2PPPP/R1B1KBNR w KQkq - 1 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "7a0683d94277e1c7",
+    "notes": "Plan 2 had White holding the c5-pawn (it is normally returned after a3 Bxc3+ Qxc3); plan 3 reworded so d4 and d5 read as squares; plan 1 used 0-0 notation. British spelling."
+  },
+  "r1bqk2r/pp1p1ppp/2n1pn2/2P3B1/1bP5/1QN5/PP2PPPP/R3KBNR b KQkq - 2 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "eddf99b2bda99ea8",
+    "notes": "Plan 1 had h4-h5 and an attack on Black's king; plan 2 had ...g5 with the bishop on g5. Reviewer rejected a first redraft of plan 1 (keeping the c5-pawn is unrealistic); fixed and re-accepted. British spelling."
+  },
+  "r1bq1rk1/pp1p1ppp/2n1p3/2P5/1bP5/1QN5/PP1NPPPP/2KR1B1R b - - 2 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6f6d7828b3b9da79",
+    "notes": "Overview had both sides storming with pawns (Black's play is ...Bxc5, ...Qa5 and queenside pieces); plan 1 had Nf1-g3 with the knight on d2 and the bishop on f1. British spelling."
+  },
+  "rnbqk2r/pp1p1ppp/4pn2/2p5/2PP4/P1P2P2/4P1PP/R1BQKBNR b KQkq - 0 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "dac0860a9e4bc7a6",
+    "notes": "Plan 3 had Nge2-g3 with the e-pawn on e2; plan 4 said ...b6 opens the b-file. British spelling."
+  },
+  "rnbqk2r/ppp2ppp/4pn2/3p4/2PP4/P1P5/4PPPP/R1BQKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "dd76ee68c9eab623",
+    "notes": "Plan 1 had e3-e4 with the pawn on e2; plan 2 had ...Na5 with the knight on b8 and ...Qb6. British spelling."
   }
 }

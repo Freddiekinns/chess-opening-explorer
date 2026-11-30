@@ -19684,5 +19684,65 @@
     "verdict": "fixed",
     "contentHash": "22893a753be383cc",
     "notes": "Plan 1 had Kh1 and Rhg1 together (castling on both wings); plan 4 had the g7-bishop pressing the queenside through the f6-knight and e5-pawn. British spelling."
+  },
+  "rn1q1rk1/pp1b1pbp/3p1np1/3Pp3/4P3/2N1BP2/PP2N1PP/R2QKB1R w KQ - 1 10": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "12669cf26738194c",
+    "notes": "Plan 2 had the route ...Na6-c7-b5 the parser could not read and that undermines nothing on d5. British spelling."
+  },
+  "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "ef1582c56596619f",
+    "notes": "Plan 1 had ...f4 with the f-pawn on f7 and no closed centre; plan 3 spoke of a passed f-pawn that cannot arise. British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/6B1/2PPP3/2N2N2/PP3PPP/R2QKB1R b KQ - 3 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "24d77cd08a7ba0d1",
+    "notes": "Overview called 6.Bg5 a pin (the f6-knight only shields the e7-pawn); plan 1 had White play g5 after ...h6; plan 2 had ...Bxf6 as a Black capture and ...g5 onto White's bishop. British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/6B1/2PPP3/2N2N2/PP3PPP/R2QKB1R b KQ - 2 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "27276e4426e25870",
+    "notes": "Overview called 6.Bg5 a pin; plan 1 said Bxf6 damages Black's pawns (the g7-bishop recaptures); plan 3 had ...g5 onto White's bishop; plan 4 maintained a pin that does not exist. British spelling."
+  },
+  "rn1qk2r/ppp1ppbp/3p1np1/8/2PPP1b1/2N2N2/PP3PPP/R1BQKB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "2cd79b5a2b6a2619",
+    "notes": "Overview said 5...Bg4 leads to tactical skirmishes; plan 2 had a g2-g4 push and spoke of Black lacking the dark-squared bishop it still has. British spelling."
+  },
+  "rnbq1rk1/pp2ppbp/3p1np1/2pP4/2P1P3/2N2N2/PP3PPP/R1BQKB1R w KQ - 1 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "aa5802cce73183ef",
+    "notes": "Overview and plans set up a closed KID race when 5...c5 6.d5 is a Benoni-style structure; plan 2 and plan 3 had c4-c5 with a black pawn on c5. British spelling."
+  },
+  "r1bqk2r/pppnppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "65e593522bf178de",
+    "notes": "Plan 1 had ...f5-f4 with the f-pawn on f7; plan 3 sent the b8-knight (already on d7) to f8 and e8-c7. British spelling."
+  },
+  "r1bqk2r/pppnppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQkq - 3 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "628583d68b7b7033",
+    "notes": "Plan 3 had ...f5-f4 with the f-pawn on f7; plan 1 had a b4-c5 route and a passed pawn. British spelling."
+  },
+  "r1bqk2r/pppn1pbp/3p1np1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "c14a9a7859c149e6",
+    "notes": "Plan 2 had ...f5-f4 with the f-pawn on f7; plan 3 had White exploit a d6-pawn that dxe5 dxe5 removes; overview called the line the classical main line. British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N1P/PP3PP1/R1BQKB1R b KQ - 0 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "519d407db4a994dc",
+    "notes": "Plan 2 had ...f5-f4 with the f-pawn on f7; plan 4 sent the f6-knight via h7, where Black has a pawn. British spelling."
   }
 }

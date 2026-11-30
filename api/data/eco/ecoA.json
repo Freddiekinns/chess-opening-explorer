@@ -1228,7 +1228,7 @@
       "eco_wikip": "Irregular Openings: Spike Lee Gambit"
     },
     "analysis_json": {
-      "description": "The Spike Lee Gambit is a hyper-aggressive and highly speculative line that throws classical opening principles out the window from move one. By sacrificing the h1-rook for a pawn, White aims to create immediate chaos on the kingside, launching a swift attack down the open h-file before Black can consolidate a massive material advantage. This opening is suited for audacious, creative players who thrive on risk and enjoy navigating tactical minefields from the very beginning.",
+      "description": "The Spike Lee Gambit is a joke line rather than a serious opening. If White meets 2...hxg4 with 3.hxg4, the h-file opens and Black plays ...Rxh1, winning the undefended rook; White gets only some development in return. This opening is played for shock value by audacious players, but objectively it simply loses material.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -1272,10 +1272,10 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "For White, the plan is to develop rapidly with moves like Bg2, d4, and Nf3, aiming to control the h-file and launch a decisive attack against the Black king.",
+        "For White, think twice before recapturing with hxg4 after 2...hxg4, since it drops the h1-rook to ...Rxh1; otherwise develop rapidly with Bg2, d4 and Nf3 and look for play against Black's loosened kingside.",
         "For Black, the primary goal is to accept the sacrifice, secure the king (often via ...d6, ...e6, ...Be7, and castling queenside), and methodically trade pieces to simplify into a winning endgame.",
         "White must use the initiative to create constant threats and prevent Black from untangling and consolidating their extra material.",
-        "Black can use the extra rook to counterattack on the queenside or in the center while carefully defending against White's kingside threats."
+        "Black can use the extra rook to counterattack on the queenside or in the centre while carefully defending against White's kingside threats."
       ],
       "books": [],
       "version": "1.0",
@@ -1360,7 +1360,7 @@
       "icsbot": "Creepy Crawly Formation "
     },
     "analysis_json": {
-      "description": "The Creepy Crawly Formation is a highly unconventional, provocative system where White deliberately cedes the center with flank pawn moves. The goal is to sidestep all known theory, creating a unique strategic battle where White plays reactively, hoping to entice Black into overextending their central dominance. This opening is best suited for creative, patient players who are comfortable defending and enjoy navigating strange, uncharted territory from the very first moves.",
+      "description": "The Creepy Crawly Formation is a highly unconventional, provocative system where White deliberately cedes the centre with flank pawn moves. The goal is to sidestep all known theory, creating a unique strategic battle where White plays reactively, hoping to entice Black into overextending their central dominance. This opening is best suited for creative, patient players who are comfortable defending and enjoy navigating strange, uncharted territory from the very first moves.",
       "style_tags": [
         "Unconventional",
         "System-based",
@@ -1400,7 +1400,7 @@
         "Exploiting Overextension"
       ],
       "common_plans": [
-        "White aims to stay solid, complete development with systems like the King's Indian Attack (g3, Bg2, Nf3), and challenge Black's center later with moves like c4 or d3.",
+        "White aims to stay solid, complete development with systems like the King's Indian Attack (g3, Bg2, Nf3), and challenge Black's centre later with moves like c4 or d3.",
         "Black must use their central space advantage to develop pieces quickly and harmoniously, aiming to seize the initiative and open lines before White can consolidate.",
         "White often waits for Black to commit to a plan and then tries to undermine their pawn structure or create weaknesses to target in the middlegame.",
         "Black's primary goal is to convert their ideal opening setup into a tangible advantage, often through a direct attack or by restricting White's pieces completely."
@@ -1538,7 +1538,7 @@
       "common_plans": [
         "For White: Maintain a solid structure, wait for Black to commit, and then launch a timely central pawn break with d3-d4 or e3-e4.",
         "For White: Prepare flank expansion with moves like g4 or b4 to challenge Black's space advantage.",
-        "For Black: Seize a space advantage in the center and on the queenside, trying to provoke weaknesses in White's camp.",
+        "For Black: Seize a space advantage in the centre and on the queenside, trying to provoke weaknesses in White's camp.",
         "For Black: Develop pieces actively to good squares and try to prevent White from achieving their desired pawn breaks."
       ],
       "books": [
@@ -1562,7 +1562,7 @@
     "moves": "1. a3 e5 2. g3 d5 3. Bg2 Nf6 4. d3 Nc6 5. Nd2 Bd6 6. e3 O-O 7. h3",
     "name": "Formation: Shy Attack",
     "analysis_json": {
-      "description": "The 'Shy Attack' is a flexible, hypermodern system where White builds a solid, resilient fortress before committing to a central plan. By ceding initial central control, White aims to control the game from the flanks, provoking the opponent into overextending before striking back with a well-timed pawn break. This opening is ideal for patient, strategic players who enjoy maneuvering, avoiding mainstream theory, and creating subtle, long-term plans.",
+      "description": "The 'Shy Attack' is a flexible, hypermodern system where White builds a solid, resilient fortress before committing to a central plan. By ceding initial central control, White aims to control the game from the flanks, provoking the opponent into overextending before striking back with a well-timed pawn break. This opening is ideal for patient, strategic players who enjoy manoeuvring, avoiding mainstream theory, and creating subtle, long-term plans.",
       "style_tags": [
         "System-based",
         "Positional",
@@ -1606,8 +1606,8 @@
       ],
       "common_plans": [
         "For White, prepare and execute a central pawn break, typically with e3-e4, to challenge Black's space advantage.",
-        "White often repositions the knight from d2 to f1 to support the e4-push and bolster the kingside.",
-        "Black should use their space advantage to develop freely and put pressure on White's setup, often by building up in the center and preparing a kingside attack.",
+        "White can bring the g1-knight to e2 and castle, keeping the d2-knight ready to support the e3-e4 push.",
+        "Black should use their space advantage to develop freely and put pressure on White's setup, often by building up in the centre and preparing a kingside attack.",
         "White can expand on the queenside with b2-b4, using the a3 pawn as a launchpad to create counterplay."
       ],
       "books": [
@@ -1631,7 +1631,7 @@
     "moves": "1. h3 e5 2. a3",
     "name": "Global Opening",
     "analysis_json": {
-      "description": "The Global Opening is a highly unorthodox and passive choice, characterized by making non-committal wing pawn moves. White deliberately cedes the center and the initiative, aiming to sidestep all known theory and create a unique, non-standard game. This opening is suited for creative or anti-theoretical players who enjoy navigating unusual positions and are comfortable playing reactively from the very beginning.",
+      "description": "The Global Opening is a highly unorthodox and passive choice, characterised by making non-committal wing pawn moves. White deliberately cedes the centre and the initiative, aiming to sidestep all known theory and create a unique, non-standard game. This opening is suited for creative or anti-theoretical players who enjoy navigating unusual positions and are comfortable playing reactively from the very beginning.",
       "style_tags": [
         "Unorthodox",
         "Passive",
@@ -1672,7 +1672,7 @@
       ],
       "common_plans": [
         "White's plan is to complete development slowly, often with a double fianchetto (b3, Bb2, g3, Bg2), and hope Black overextends in an attempt to punish White's passive play.",
-        "Black's primary plan is to seize full control of the center with ...d5, develop pieces quickly and actively, and use the significant time advantage to build a lasting initiative."
+        "Black's primary plan is to seize full control of the centre with ...d5, develop pieces quickly and actively, and use the significant time advantage to build a lasting initiative."
       ],
       "books": [],
       "version": "1.0",
@@ -1728,8 +1728,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Attack the center with c4, use the open g-file for a rook, and leverage the Bg2 on the long diagonal.",
-        "Black: Solidify the center, develop rapidly, and counterattack against White's weakened kingside structure."
+        "White: Attack the centre with c4, use the open g-file for a rook, and leverage the Bg2 on the long diagonal.",
+        "Black: Solidify the centre, develop rapidly, and counterattack against White's weakened kingside structure."
       ],
       "books": [
         {
@@ -1796,9 +1796,9 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White aims to sacrifice the g-pawn (after ...Bxg4), followed by c4 to undermine Black's center, and then develop an attack using the open g-file and the long diagonal.",
-        "Black's main plan is to accept the gambit with ...Bxg4, solidify the center with moves like ...Nc6 and ...c6, and use the extra pawn and White's exposed king to launch a decisive counterattack.",
-        "Alternatively, Black can decline the gambit, maintain a strong pawn center with d5 and e5, and aim to systematically refute White's dubious setup through solid development."
+        "White aims to sacrifice the g-pawn (after ...Bxg4), followed by c4 to undermine Black's centre, and then develop an attack using the open g-file and the long diagonal.",
+        "Black's main plan is to take the g4-pawn with ...Bxg4, hold d5 with ...c6, and use the extra pawn and White's loosened kingside to seize the initiative.",
+        "Alternatively, Black can leave the g4-pawn alone, keep the strong ...d5 and ...e5 pawn centre, and aim to refute White's dubious set-up through solid development."
       ],
       "books": [
         {
@@ -1871,8 +1871,8 @@
         "Fighting for Initiative"
       ],
       "common_plans": [
-        "White aims to fianchetto the king's bishop to g2, support the g4-pawn with h3, and launch a swift attack against Black's kingside, often targeting the f7-pawn.",
-        "Black typically responds by seizing the center with ...d5 and ...e5, challenging the g4-pawn, and developing pieces to exploit the weaknesses White has created on the kingside, especially the f4 and h4 squares."
+        "White aims to fianchetto the king's bishop to g2, support the g4-pawn with h3, and use the bishop's pressure on the long diagonal against d5 and b7, often adding c4 to increase it.",
+        "Black typically responds by seizing the centre with ...d5 and ...e5, challenging the g4-pawn, and developing pieces to exploit the weaknesses White has created on the kingside, especially the f4 and h4 squares."
       ],
       "books": [
         {
@@ -1902,7 +1902,7 @@
       "icsbot": "Alessi Gambit, Grob "
     },
     "analysis_json": {
-      "description": "The Grob Opening: Alessi Gambit is a hyper-aggressive and double-edged response to White's unorthodox flank attack. By immediately challenging the g4-pawn with ...f5, Black steers the game into a chaotic, tactical melee where both kings are often exposed from the very first moves. This opening is perfect for audacious, creative players who enjoy taking calculated risks and thrive in sharp, unpredictable positions, aiming to out-maneuver their opponent in a tactical slugfest.",
+      "description": "The Grob Opening: Alessi Gambit is a hyper-aggressive and double-edged response to White's unorthodox flank attack. By immediately challenging the g4-pawn with ...f5, Black steers the game into a chaotic, tactical melee where both kings are often exposed from the very first moves. This opening is perfect for audacious, creative players who enjoy taking calculated risks and thrive in sharp, unpredictable positions, aiming to out-manoeuvre their opponent in a tactical slugfest.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -156016,9 +156016,9 @@
       ],
       "common_plans": [
         "Both sides will typically capture on the flank (e.g., fxg5 or gxf5) to open lines towards the enemy king.",
-        "Develop pieces with maximum speed to support the attack, often ignoring material in favor of tempo and initiative.",
+        "Develop pieces with maximum speed to support the attack, often ignoring material in favour of tempo and initiative.",
         "A primary goal is to create immediate, decisive threats against the exposed enemy king before one's own king comes under fatal attack.",
-        "Maneuver the queen and rooks to the newly opened f-file and g-file to intensify the pressure on the kingside."
+        "Manoeuvr the queen and rooks to the newly opened f-file and g-file to intensify the pressure on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:37:16.059Z"

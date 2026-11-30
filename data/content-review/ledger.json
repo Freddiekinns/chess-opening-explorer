@@ -16900,5 +16900,65 @@
     "verdict": "needs-research",
     "contentHash": "592181d3a91048d3",
     "notes": "Plan 1's f2-f4-f5 runs into the f3-knight, but two rewrites were rejected: the reviewer notes 10.O-O offering both the a2- and c3-pawns is the main move (10...Qxa2 the main reply, then 11.d5 or 11.Bd2 after ...Qxc3), and wants that stated precisely. Old text kept (British spelling only); reference added to the skips."
+  },
+  "r1bq1rk1/pp2ppbp/2n3p1/8/2BpP3/2P1B3/P3NPPP/R2Q1RK1 w - - 0 11": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "c6a44147eea992ed",
+    "notes": "Plan 1 pushed d4-d5 'to create a passed pawn' when d4 holds Black's pawn (White must first recapture 11.cxd4) and Black's e7-pawn rules out a passer; plan 2 had ...Qb6/...Rd8 instead of the main ...Bg4 and ...Na5 (reviewer rejected a first rewrite claiming ...Rc8 bears on d4; fixed and re-accepted); plan 3's f2-f4-f5 replaced by f3 and the Seville Bxf7+. British spelling."
+  },
+  "r2q1rk1/pp2ppbp/6p1/n7/2BPP1b1/4BP2/P3N1PP/R2Q1RK1 w - - 1 13": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "e1a6ae57c0a41508",
+    "notes": "Plan 1 prepared f4-f5 and ignored the attack on the c4-bishop; plan 4's ...Nc6 square read as a pawn move and ...Nb7 is not a real route. British spelling."
+  },
+  "r2q1rk1/pp2pBbp/6p1/n7/3PP1b1/4BP2/P3N1PP/R2Q1RK1 b - - 0 13": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "cee05b1c51c610ac",
+    "notes": "Overview and plan 3 said Black keeps an extra piece after 13.Bxf7+ (after 13...Rxf7 14.fxg4 White is a pawn up); plan 1's Qh5 is blocked by the e2-knight and Rf1-f3-h3 runs through White's f3-pawn. British spelling."
+  },
+  "r2q1rk1/pp1bppbp/6p1/n2P4/1Q2P3/3BBP2/4N1PP/2R2RK1 b - - 2 17": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "3752539903d3ce33",
+    "notes": "Overview said Black sacrificed a pawn (Black won the a2-pawn); plan 3 attacked White's a2- and c3-pawns, both gone, instead of the connected passed a- and b-pawns. British spelling."
+  },
+  "r2q1rk1/p2bppbp/1p4p1/n2P4/1Q2P3/3BBP2/4N1PP/2R2RK1 w - - 0 18": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "0b09605193cc3544",
+    "notes": "Plan 2 targeted a d4-pawn that is on d5; overview said Black's counterplay is against White's queenside pawns, which no longer exist. British spelling."
+  },
+  "r2q1rk1/pp2ppbp/4b1p1/n7/3PP3/3BBP2/P3N1PP/R2Q1RK1 w - - 3 14": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4fb8329b8b43d688",
+    "notes": "Plan 1's h4-h5 and passed d-pawn replaced by the real 14.d5 Bxa1 15.Qxa1 exchange sacrifice and 14.Rc1 Bxa2; plan 4's ...Nc6 read as a pawn move. British spelling."
+  },
+  "rnbqk2r/ppp1ppbp/5np1/3P4/3P4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "8e93eaadb86f8856",
+    "notes": "Plan 1 'solidified the d4-e4 centre' before e4 is played; plan 4 had ...b5 and ...a5 against a c3-knight. British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP1BPPPP/R2QKB1R w KQ - 2 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a971796a6ec5c7ec",
+    "notes": "Plan 3 played Bxc3 before Black's ...Nxc3. British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP1BPPPP/2RQKB1R b K - 3 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "4fa1420e336ed423",
+    "notes": "Plan 1 pressed c7 with the c1-rook through White's own c3-knight; plan 4 routed the f3-knight via e1, where the king stands; plan 2 wrote White's Bxc3 as Black's move. British spelling."
+  },
+  "rnbqk2r/ppp1ppbp/6p1/3n4/3P4/1QN2N2/PP2PPPP/R1B1KB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "fcbb923c6d354b9a",
+    "notes": "Plan 3 pushed d4-d5 into Black's d5-knight. British spelling."
   }
 }

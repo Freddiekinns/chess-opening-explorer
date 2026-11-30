@@ -121988,7 +121988,7 @@
       "chessGraph": "D88"
     },
     "analysis_json": {
-      "description": "The Classical Exchange Gruenfeld is a battleground where White's massive pawn center clashes with Black's dynamic piece play and flank pressure. Black's core idea is to use the powerful g7-bishop and active pieces to undermine White's central control, often leading to sharp, concrete, and unbalanced middlegames. This opening is perfect for ambitious, well-prepared players who thrive on tactical complexity and fighting for the initiative from the very beginning.",
+      "description": "The Classical Exchange Gruenfeld is a battleground where White's massive pawn centre clashes with Black's dynamic piece play and flank pressure. Black's core idea is to use the powerful g7-bishop and active pieces to undermine White's central control, often leading to sharp, concrete, and unbalanced middlegames. This opening is perfect for ambitious, well-prepared players who thrive on tactical complexity and fighting for the initiative from the very beginning.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -122029,10 +122029,10 @@
         "Creating a Passed d-pawn"
       ],
       "common_plans": [
-        "White: Advance the d-pawn (d4-d5) to create a passed pawn and cramp Black.",
-        "Black: Systematically attack the d4-pawn with pieces (...Qb6, ...Rd8) to undermine White's center.",
-        "White: Use the space advantage to prepare a kingside attack, often involving f2-f4-f5.",
-        "Black: Create queenside counterplay with the pawn majority (...b5, ...a5) to distract White from the center."
+        "White: Recapture with 11.cxd4, restoring White's broad pawn centre, and later advance the d-pawn to d5 to gain space and hit the c6-knight.",
+        "Black: After 11.cxd4, hit the centre with ...Bg4, pinning the e2-knight, and ...Na5 against the c4-bishop, then take the open c-file with ...Rc8 and keep the g7-bishop trained on d4.",
+        "White: Meet ...Bg4 with f2-f3, and use the space for a kingside attack, including the sharp Bxf7+ sacrifice of the Seville lines.",
+        "Black: Create queenside counterplay with the pawn majority (...b5, ...a5) to distract White from the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:15:50.724Z"
@@ -122162,7 +122162,7 @@
     "name": "Gruenfeld: Classical Exchange, Main Line, 11.cxd4 Bg4 12.f3 Na5",
     "scid": "D88",
     "analysis_json": {
-      "description": "This is a highly theoretical and sharp main line of the Gruenfeld Exchange. White establishes a massive pawn center, which Black immediately seeks to undermine with active piece play. The resulting positions are dynamic and double-edged, demanding precise calculation and deep theoretical knowledge from both sides. It's a battle of White's static space advantage against Black's dynamic counter-pressure, ideal for ambitious players who thrive in complex, tactical struggles.",
+      "description": "This is a highly theoretical and sharp main line of the Gruenfeld Exchange. White establishes a massive pawn centre, which Black immediately seeks to undermine with active piece play. The resulting positions are dynamic and double-edged, demanding precise calculation and deep theoretical knowledge from both sides. It's a battle of White's static space advantage against Black's dynamic counter-pressure, ideal for ambitious players who thrive in complex, tactical struggles.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -122206,10 +122206,10 @@
         "Dynamic vs. Static Advantages"
       ],
       "common_plans": [
-        "White: Solidify the center (e.g., with Bd3), prepare a kingside attack with f4-f5, and use the space advantage to restrict Black's pieces.",
+        "White: Answer the attack on the c4-bishop with 13.Bd3, keeping the centre and preparing d4-d5, or choose 13.Bd5 or the sharp 13.Bxf7+.",
         "Black: Continue pressure on the d4-pawn with moves like ...Be6 and ...Rc8, create queenside counterplay with ...b5, and challenge White's central control.",
         "White: Consider the sharp Bxf7+ sacrifice to disrupt Black's kingside and seize the initiative.",
-        "Black: Reroute the Na5 to a more active square (like c6 or b7) to participate in the central fight or support queenside expansion."
+        "Black: Bring the a5-knight back into play with ...Nc4 or ...Nc6, where it hits the e3-bishop or the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:16:50.122Z"
@@ -122401,7 +122401,7 @@
     "name": "Gruenfeld: Classical Exchange, Main Line, Neo-Seville",
     "scid": "D88",
     "analysis_json": {
-      "description": "The Neo-Seville variation is one of the sharpest and most forcing lines in the entire Gruenfeld Defense, initiated by White's stunning bishop sacrifice on f7. This gambit aims to shatter Black's kingside and launch a direct, often decisive, attack against the exposed king. The resulting play is a razor-sharp, tactical melee where concrete calculation and nerves of steel are paramount, appealing to aggressive players who relish sacrificing for the initiative.",
+      "description": "This line begins with White's famous bishop capture on f7: after 13...Rxf7 14.fxg4 White wins the piece back and is a pawn up, and play usually continues 14...Rxf1+ 15.Kxf1. Black's compensation lies in White's doubled g-pawns, the light squares and the active queen and a5-knight, while White hopes to make the extra pawn and the d4-e4 centre count. The resulting play is sharp and heavily theoretical, appealing to players who relish concrete calculation and long forcing lines.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -122442,10 +122442,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's Plan: Use the open f-file and active pieces (Qh5, Ng3, Rf1-f3-h3) to create overwhelming threats against the exposed Black king.",
+        "White's Plan: After 13...Rxf7 14.fxg4, keep the extra pawn, support the d4-e4 centre and push e4-e5 or d4-d5 to gain space, while keeping the king safe once the rooks have been traded on f1.",
         "White's Plan: Prevent Black from consolidating, trading pieces, or creating meaningful counterplay.",
-        "Black's Plan: Survive the initial attack by defending precisely and using the extra piece to cover critical squares.",
-        "Black's Plan: Seek opportunities to trade queens or other major pieces to diffuse White's initiative and steer the game towards a winning endgame."
+        "Black's Plan: Accept that White regains the piece with a pawn more, and seek compensation on the light squares with the queen and the a5-knight heading for the c4-square, plus pressure on d4 and White's doubled g-pawns.",
+        "Black's Plan: Use the more active pieces and White's split kingside pawns to hold the balance; a well-timed queen trade can also leave White's extra pawn hard to use."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:18:02.785Z"
@@ -122527,7 +122527,7 @@
     "name": "Gruenfeld: Classical Exchange, 14.Rc1 Bxa2 15.Qa4 Be6 16.d5 Be7 17.Qb4",
     "scid": "D89d",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Exchange leads to one of the sharpest and most theoretically demanding battles in modern chess. White establishes a massive pawn center and uses the d5-pawn as a powerful wedge, while Black sacrifices a pawn to seize the initiative on the queenside, creating immense counterplay. The resulting positions are incredibly dynamic and concrete, suiting players who excel at calculation, tactical vision, and handling double-edged situations where a single tempo can be decisive.",
+      "description": "In this main line White has given up the a2-pawn to ...Bxa2 for time and a big centre. The d5-pawn is a wedge, and White's pieces aim at Black's king and the e7-pawn, while Black's assets are the connected passed pawns on the a- and b-files. 17.Qb4 hits the a5-knight and the e7-pawn at once. The resulting positions are incredibly dynamic and concrete, suiting players who excel at calculation, tactical vision, and handling double-edged situations where a single tempo can be decisive.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -122571,10 +122571,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White aims to consolidate the center, use the d5 pawn to cramp Black, and launch a kingside attack, often involving the advance of the e-pawn.",
+        "White aims to consolidate the centre, use the d5 pawn to cramp Black, and launch a kingside attack, often involving the advance of the e-pawn.",
         "White repositions the queen (e.g., to a3 or c4) to maintain pressure and support the central pawns.",
-        "Black seeks to generate queenside counterplay by attacking White's weak pawns (a2, c3) and activating the knight on a5.",
-        "Black tries to undermine White's center with moves like ...e6, aiming to open lines for the powerful fianchettoed bishop on g7."
+        "Black seeks counterplay with the connected passed a- and b-pawns, supported by the a5-knight and the g7-bishop, while keeping the e7-pawn defended.",
+        "Black tries to undermine White's centre with moves like ...e6, aiming to open lines for the powerful fianchettoed bishop on g7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:18:37.011Z"
@@ -122589,7 +122589,7 @@
     "name": "Gruenfeld: Classical Exchange, 14.Rc1 Bxa2 15.Qa4 with 17.Qb4 b6",
     "scid": "D89e",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Exchange is a battleground of dynamic imbalances, epitomizing the opening's character. White leverages a massive pawn center to generate a powerful initiative and attacking chances, while Black accepts a cramped position in exchange for active counterplay against White's queenside. The game becomes exceptionally sharp and concrete, demanding precise calculation and a deep theoretical understanding from both sides. It suits players who enjoy complex, double-edged positions and are willing to embrace risk for the chance to seize the initiative.",
+      "description": "This variation of the Gruenfeld Exchange is a battleground of dynamic imbalances. White, a pawn down after the earlier ...Bxa2, uses the d5-pawn and the central space to generate an initiative and attacking chances, while Black accepts a cramped position in return for the connected passed pawns on the queenside, which 17...b6 now supports. The game is exceptionally sharp and concrete, demanding precise calculation and deep theoretical understanding from both sides. It suits players who enjoy complex, double-edged positions and are willing to embrace risk.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -122636,7 +122636,7 @@
       ],
       "common_plans": [
         "White: Use the d5-pawn to cramp Black and launch a kingside attack, often involving moves like Ng3-f5. Control the c-file and pressure Black's queenside.",
-        "Black: Solidify the queenside with the b-pawn and create counterplay. Undermine White's center with moves like ...e6. Target the d4-pawn and seek favorable exchanges to relieve pressure."
+        "Black: Shore up the a5-knight and the queenside with ...b6, push the passed a- and b-pawns when possible, and undermine White's centre with ...e6; exchanges ease Black's defence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:18:51.434Z"
@@ -122775,7 +122775,7 @@
       "chronos": "Gruenfeld: Spassky variation, main line, 13.Bd3"
     },
     "analysis_json": {
-      "description": "This is a critical main line of the Gruenfeld Defense, representing a pinnacle of modern opening theory. White establishes a powerful pawn center, while Black's strategy is to systematically undermine it with active piece play, typified by the fianchettoed bishop on g7. The resulting positions are exceptionally sharp and double-edged, demanding precise calculation and a deep strategic understanding from both sides. This opening is perfect for ambitious, well-prepared players who thrive in complex, dynamic struggles where the initiative is paramount.",
+      "description": "This is a critical main line of the Gruenfeld Defence, representing a pinnacle of modern opening theory. White establishes a powerful pawn centre, while Black's strategy is to systematically undermine it with active piece play, typified by the fianchettoed bishop on g7. The resulting positions are exceptionally sharp and double-edged, demanding precise calculation and a deep strategic understanding from both sides. This opening is perfect for ambitious, well-prepared players who thrive in complex, dynamic struggles where the initiative is paramount.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -122817,10 +122817,10 @@
         "The Power of the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn, use the space advantage to launch a kingside attack (e.g., with h4-h5), and aim to create a passed d-pawn in the endgame.",
+        "White: Choose between 14.d5, gaining space with tempo on the e6-bishop and offering the exchange after 14...Bxa1 15.Qxa1 for an attack on the dark squares round Black's king, and 14.Rc1, which allows ...Bxa2 in return for quick development.",
         "Black: Increase pressure on the d4-pawn with ...Rc8 and ...Qb6, trade pieces to relieve pressure (especially the light-squared bishops), and create counterplay using the queenside pawn majority.",
-        "White: Maneuver the knight from e2 to g3 to support the attack and control key squares, while the queen often develops to d2 or c2.",
-        "Black: Reroute the a5-knight to a better square (like c6 or b7 after an exchange on c4) and use the g7-bishop to exert long-range pressure on White's position."
+        "White: Manoeuvre the knight from e2 to g3 to support the attack and control key squares, while the queen often develops to d2 or c2.",
+        "Black: Bring the a5-knight back with ...Nc4 or ...Nc6, and use the g7-bishop to exert long-range pressure on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:20:10.229Z"
@@ -123317,7 +123317,7 @@
     "name": "Gruenfeld: Three Knights Exchange",
     "scid": "D90",
     "analysis_json": {
-      "description": "The Gruenfeld Exchange Variation creates an immediate and sharp strategic imbalance, pitting White's formidable pawn center against Black's dynamic piece play. Black aims to undermine and attack the center, particularly with the powerful fianchettoed bishop, leading to concrete, tactical struggles. This opening is perfect for ambitious, dynamic players who are well-prepared theoretically and thrive on fighting for the initiative in complex, double-edged positions.",
+      "description": "The Gruenfeld Exchange Variation creates an immediate and sharp strategic imbalance, pitting White's formidable pawn centre against Black's dynamic piece play. Black aims to undermine and attack the centre, particularly with the powerful fianchettoed bishop, leading to concrete, tactical struggles. This opening is perfect for ambitious, dynamic players who are well-prepared theoretically and thrive on fighting for the initiative in complex, double-edged positions.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -123361,10 +123361,10 @@
         "The Initiative"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 pawn center, develop pieces to support it (Be3, Qc2), and use the space advantage to launch a kingside attack or squeeze Black.",
-        "Black: Challenge White's center immediately with ...c5, use the g7-bishop to exert pressure on the long diagonal, and generate counterplay against the d4-pawn and White's king.",
-        "White: Trade pieces to reduce Black's dynamic potential and transition into a favorable endgame where the central space advantage can be converted.",
-        "Black: Create queenside counterplay with moves like ...b5 and ...a5, often targeting the c3-knight and creating weaknesses in White's camp."
+        "White: After 5...Nxd5, build the centre with 6.e4 Nxc3 7.bxc3, transposing to the Modern Exchange, or keep a more flexible structure with 6.Bd2 or 6.Qb3.",
+        "Black: Challenge White's centre immediately with ...c5, use the g7-bishop to exert pressure on the long diagonal, and generate counterplay against the d4-pawn and White's king.",
+        "White: Trade pieces to reduce Black's dynamic potential and transition into a favourable endgame where the central space advantage can be converted.",
+        "Black: Recapture with 5...Nxd5 and, if White builds a big pawn centre, use ...c5, ...Nc6 and ...Bg4 against the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:22:55.770Z"
@@ -123495,7 +123495,7 @@
     "name": "Gruenfeld: Three Knights Exchange, 6.Bd2 O-O",
     "scid": "D90",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Exchange is a modern and flexible system where White sidesteps the sharpest theoretical lines. By playing 6.Bd2, White prepares to recapture on c3 with the bishop, maintaining a solid pawn structure and aiming for a more positional and strategic battle. The game revolves around White's attempt to consolidate a central space advantage versus Black's dynamic counterplay, which is fueled by the powerful fianchettoed bishop and the thematic ...c5 pawn break. This line is perfect for strategic players who enjoy maneuvering and accumulating small advantages in a complex, dynamic setting.",
+      "description": "This variation of the Gruenfeld Exchange is a modern and flexible system where White sidesteps the sharpest theoretical lines. By playing 6.Bd2, White prepares to recapture on c3 with the bishop, maintaining a solid pawn structure and aiming for a more positional and strategic battle. The game revolves around White's attempt to consolidate a central space advantage versus Black's dynamic counterplay, which is fueled by the powerful fianchettoed bishop and the thematic ...c5 pawn break. This line is perfect for strategic players who enjoy manoeuvring and accumulating small advantages in a complex, dynamic setting.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -123536,10 +123536,10 @@
         "The Battle for the d4-square"
       ],
       "common_plans": [
-        "White: Solidify the center with e3, develop with Rc1 and Be2, and control key squares to neutralize Black's counterplay.",
-        "Black: Execute the thematic ...c5 pawn break to challenge White's center and activate the fianchettoed bishop.",
-        "White: Recapture on c3 with the bishop (Bxc3) to maintain a healthy pawn structure and fight for the initiative.",
-        "Black: Develop the queenside pieces (...Nc6, ...b6) to support the central fight and create counter-chances on the queenside and in the center."
+        "White: Solidify the centre with e3, develop with Rc1 and Be2, and control key squares to neutralise Black's counterplay.",
+        "Black: Execute the thematic ...c5 pawn break to challenge White's centre and activate the fianchettoed bishop.",
+        "White: If Black exchanges on c3, recapture with the bishop to keep a healthy pawn structure and fight for the initiative.",
+        "Black: Develop the queenside pieces (...Nc6, ...b6) to support the central fight and create counter-chances on the queenside and in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:23:52.856Z"
@@ -123554,7 +123554,7 @@
     "name": "Gruenfeld: Three Knights Exchange, 6.Bd2 O-O 7.Rc1",
     "scid": "D90",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Exchange is a subtle and strategic system where White avoids immediate central confrontation. By playing 6.Bd2 and 7.Rc1, White develops flexibly, prepares to meet ...Nxc3 with Bxc3, and exerts long-term pressure on the c-file. The game takes on a highly positional character, revolving around control of the d4-square and Black's counterplay, making it ideal for patient players who excel at maneuvering and accumulating small advantages.",
+      "description": "This variation of the Gruenfeld Exchange is a subtle and strategic system where White avoids immediate central confrontation. By playing 6.Bd2 and 7.Rc1, White develops flexibly, prepares to meet ...Nxc3 with Bxc3, and exerts long-term pressure on the c-file. The game takes on a highly positional character, revolving around control of the d4-square and Black's counterplay, making it ideal for patient players who excel at manoeuvring and accumulating small advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -123597,10 +123597,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to play e2-e4 to solidify the center, use the c1-rook to pressure the c7-pawn, and neutralize Black's active pieces.",
-        "Black often plays ...Nxc3 followed by Bxc3, then attacks the d4-pawn with moves like ...c5 and ...Nc6.",
+        "White aims to play e2-e4 to build the centre, keeps the rook on the c-file for the moment Black's ...c5 opens it, and tries to neutralise Black's active pieces.",
+        "Black often exchanges with ...Nxc3, which White answers by recapturing with the bishop, then attacks the d4-pawn with moves like ...c5 and ...Nc6.",
         "Black seeks to activate the g7-bishop along the long diagonal and may create queenside counterplay with ...a5-a4.",
-        "White may reroute the f3-knight (e.g., to e1-d3) to bolster the d4-pawn and prepare for kingside action."
+        "White: Complete development with e2-e3 or e2-e4, the f1-bishop and castling, keeping the knight on f3 to support d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:24:11.069Z"
@@ -123615,7 +123615,7 @@
     "name": "Gruenfeld: Three Knights Exchange, Romanishin Variation",
     "scid": "D90",
     "analysis_json": {
-      "description": "The Romanishin Variation is a sharp and modern approach against the Gruenfeld, where White's 6. Qb3 immediately challenges Black's knight on d5. This line sidesteps the classical pawn center of the main lines, instead opting for immediate dynamic tension and a fight for the initiative. The resulting positions are often unbalanced and concrete, making this an excellent choice for tactical players who enjoy creating problems for their opponent from the very beginning.",
+      "description": "The Romanishin Variation is a sharp and modern approach against the Gruenfeld, where White's 6. Qb3 immediately challenges Black's knight on d5. This line sidesteps the classical pawn centre of the main lines, instead opting for immediate dynamic tension and a fight for the initiative. The resulting positions are often unbalanced and concrete, making this an excellent choice for tactical players who enjoy creating problems for their opponent from the very beginning.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -123657,9 +123657,9 @@
         "Early Queen Activity"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn (often with e3), develop pieces to control the center, and use the active queen to create threats on the queenside.",
-        "Black: Exchange on c3 (Nxc3), challenge the center with ...c5, and utilize the powerful g7-bishop to pressure White's central pawns and kingside.",
-        "White: Prepare the d4-d5 pawn push to break open the center and restrict Black's pieces.",
+        "White: Solidify the d4-pawn (often with e3), develop pieces to control the centre, and use the active queen to create threats on the queenside.",
+        "Black: Exchange on c3 (Nxc3), challenge the centre with ...c5, and utilise the powerful g7-bishop to pressure White's central pawns and kingside.",
+        "White: Prepare e2-e4 to build a full centre once the d5-knight has been dealt with, and gain space with a later d-pawn advance.",
         "Black: Develop queenside counterplay with moves like ...b6, ...a6, and ...Rb8, targeting White's pawns and creating weaknesses."
       ],
       "version": "1.0",

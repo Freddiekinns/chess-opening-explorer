@@ -114791,7 +114791,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Accelerated Russian Variation with 4. Qb3 is a sharp and direct attempt by White to immediately challenge Black's central control in the Grünfeld. By putting instant pressure on the d5-pawn, White forces the issue, often leading to an open game where White's space advantage and central pawns are pitted against Black's active piece play and counter-attacking potential. This opening suits players who enjoy dynamic, concrete battles and are not afraid to engage in early tactical complications.",
+      "description": "The Accelerated Russian Variation with 4.Qb3 is a direct attempt by White to challenge Black's central control in the Grünfeld. The queen hits the d5-pawn at once, and Black usually gives up the centre with 4...dxc4 5.Qxc4, aiming to gain time later against the exposed white queen. The result is an open game where White's space and central pawns are pitted against Black's active piece play and counter-attacking potential. This opening suits players who enjoy dynamic, concrete battles and are not afraid of early tactical complications.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -114832,8 +114832,8 @@
         "Tempo and initiative"
       ],
       "common_plans": [
-        "White: After Qxc4, establish a large pawn center with e4, develop pieces to support it, and use the space advantage to launch an attack.",
-        "Black: Immediately challenge White's center with ...c5, develop the fianchettoed bishop to pressure d4, and use active pieces to undermine White's structure.",
+        "White: After 4...dxc4 5.Qxc4, establish a large pawn centre with e2-e4, develop the pieces to support it, and use the space advantage to launch an attack.",
+        "Black: Immediately challenge White's centre with ...c5, develop the fianchettoed bishop to pressure d4, and use active pieces to undermine White's structure.",
         "White: Control the queenside, often targeting the b7 pawn, and prevent Black's counterplay.",
         "Black: Create a queenside pawn majority and use it as a long-term strategic asset, especially in the endgame."
       ],
@@ -115025,7 +115025,7 @@
     "name": "Gruenfeld: 4.Bf4 Bg7 5.e3 c5 6.dxc5 Qa5",
     "scid": "D82",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Defense leads to a sharp, tactical battle where Black immediately challenges White's central control. By playing 6...Qa5, Black creates immediate pressure with a pin on the c3-knight, prioritizing piece activity and initiative over a static pawn structure. This opening is perfect for dynamic players who thrive in complex, open positions and enjoy calculating concrete variations to seize the advantage.",
+      "description": "This variation of the Gruenfeld Defence leads to a sharp, tactical battle where Black immediately challenges White's central control. By playing 6...Qa5, Black creates immediate pressure with a pin on the c3-knight, prioritising piece activity and initiative over a static pawn structure. This opening is perfect for dynamic players who thrive in complex, open positions and enjoy calculating concrete variations to seize the advantage.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -115066,9 +115066,9 @@
         "Queenside counterplay"
       ],
       "common_plans": [
-        "Black aims to regain the c5 pawn, often with ...Nxc5 or ...Qxc5, while maintaining pressure on d4 and developing pieces rapidly.",
-        "White seeks to consolidate the center, untangle from the pin with moves like Rc1, and use the space advantage to launch an attack or transition into a favorable endgame.",
-        "Black often fianchettoes the queen's bishop to b7 after ...b6 to increase pressure on the long diagonal and White's center.",
+        "Black aims to regain the c5-pawn, usually with ...Qxc5 once the centre has been cleared with ...dxc4, or with a knight via ...Na6, while keeping the pin on the c3-knight and developing rapidly.",
+        "White seeks to consolidate the centre, untangle from the pin with moves like Rc1, and use the space advantage to launch an attack or transition into a favourable endgame.",
+        "Black adds pressure on the pinned c3-knight with ...Ne4, and often clears the centre with ...dxc4 before regaining the c5-pawn.",
         "White may try to exchange queens to relieve the pressure, hoping to exploit a superior pawn structure in the endgame."
       ],
       "version": "1.0",
@@ -115084,7 +115084,7 @@
     "name": "Gruenfeld: 4.Bf4 Bg7 5.e3 c5 6.dxc5 Qa5 7.Qa4+",
     "scid": "D82",
     "analysis_json": {
-      "description": "This line is a key attempt by White to sidestep the sharp, tactical main lines of the Gruenfeld. By forcing an early queen trade with 7.Qa4+, White aims to neutralize Black's dynamic counterplay and steer the game into a more technical, positional phase. The resulting queenless middlegame is a strategic battle where White tries to consolidate a small structural edge, while Black relies on piece activity and central pressure to prove equality. This opening is perfect for players who prefer strategic clarity and technical endgames over chaotic tactical melees.",
+      "description": "This line is a key attempt by White to sidestep the sharp, tactical main lines of the Gruenfeld. By forcing an early queen trade with 7.Qa4+, White aims to neutralise Black's dynamic counterplay and steer the game into a more technical, positional phase. The resulting queenless middlegame is a strategic battle where White tries to consolidate a small structural edge, while Black relies on piece activity and central pressure to prove equality. This opening is perfect for players who prefer strategic clarity and technical endgames over chaotic tactical melees.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -115125,8 +115125,8 @@
         "Transition to Endgame"
       ],
       "common_plans": [
-        "White: After the queen trade (Qxa4 Nxa4), White aims to consolidate the center, complete development (Nf3, Be2, 0-0), control the c-file, and slowly build pressure based on the slightly better pawn structure.",
-        "Black: Recapture on c5 (e.g., with ...Nxc5), challenge for the center with ...Ne4, activate the fianchettoed bishop, and create counterplay against White's central pawns and potential weaknesses on the queenside."
+        "White: After the queen trade (7...Qxa4 8.Nxa4), White aims to consolidate the centre, complete development with Nf3, Be2 and castling, control the c-file, and hold on to the c5-pawn as long as possible.",
+        "Black: After 7...Qxa4 8.Nxa4, win back the c5-pawn with ...Bd7 against the a4-knight, ...Na6 or ...Ne4, then activate the fianchettoed bishop and create counterplay against White's queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:40:22.029Z"
@@ -115523,7 +115523,7 @@
       "icsbot": "Capablanca Variation, Grunfeld "
     },
     "analysis_json": {
-      "description": "The Capablanca Variation of the Grünfeld Gambit is a sharp and theoretically rich line where Black immediately challenges White's central setup. Black often sacrifices a pawn with ...c5 to gain rapid development, immense piece activity, and a dangerous initiative against White's slightly exposed king. This opening leads to a complex tactical battle, ideal for dynamic players who thrive on calculating concrete variations and fighting for the attack.",
+      "description": "In the Capablanca Variation White meets the Grünfeld Gambit set-up with 6.Rc1, bringing the rook to the c-file before deciding on cxd5. Black's most active reply is 6...c5, and after 7.dxc5 Black continues with 7...Qa5 or 7...Be6, giving up the pawn for the moment in return for quick development and pressure on the c3-knight and the c4-pawn. This opening leads to a sharp, theoretical battle, ideal for dynamic players who thrive on calculating concrete variations.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -115565,9 +115565,9 @@
         "Exploiting a Weak King"
       ],
       "common_plans": [
-        "Black's Plan: Sacrifice a pawn via ...c5, ...Qa5, and ...Nxd5 to shatter White's center, open lines for the rooks, and create a lasting attack based on superior development and piece activity.",
+        "Black's Plan: Strike at once with 6...c5; after 7.dxc5, develop quickly with ...Qa5 or ...Be6 and aim to win the c5-pawn back with interest through pressure on the c3-knight and the c4-pawn.",
         "White's Plan: Accept the gambit, carefully navigate the tactical complications, consolidate the material advantage, and aim to trade pieces to simplify into a winning endgame.",
-        "Black's Plan: Utilize the powerful g7-bishop to pressure White's queenside and center, often in combination with rooks on the c and d-files.",
+        "Black's Plan: Utilise the powerful g7-bishop to pressure White's queenside and centre, often in combination with rooks on the c and d-files.",
         "White's Plan: Defend against Black's threats, untangle the pieces, and use the extra pawn as a long-term advantage, often by creating a passed pawn."
       ],
       "version": "1.0",
@@ -115746,9 +115746,9 @@
       ],
       "common_plans": [
         "Black: Fianchetto the bishop with ...Bb7, control the c-file with ...Rc8, and use superior development to create threats against White's uncoordinated position.",
-        "White: Consolidate the extra pawn, complete development (Nf3, Be2, O-O), neutralize Black's active pieces (especially the b7-bishop), and aim to trade pieces to reach a favorable endgame.",
-        "Black: Prevent White from playing e4 and challenge for control of the d5 square, often using the queen and future bishop on b7.",
-        "White: Find a safe square for the c7-bishop (e.g., Ba5 or Be5) and carefully manage the defense to weather Black's initiative."
+        "White: Consolidate the extra pawn, complete development (Nf3, Be2, O-O), neutralise Black's active pieces (especially the b7-bishop), and aim to trade pieces to reach a favourable endgame.",
+        "Black: Stop White from advancing the e-pawn and fight for the d5-square, using the queen and the future bishop on b7.",
+        "White: Bring the c7-bishop back into play along the c7-h2 diagonal, for example to f4 or g3, and manage the defence carefully to weather Black's initiative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:43:10.596Z"
@@ -115763,7 +115763,7 @@
     "name": "Gruenfeld: Gruenfeld Gambit Accepted, 8...Bf5",
     "scid": "D84",
     "analysis_json": {
-      "description": "This is a sharp and dynamic gambit line within the Gruenfeld Defense where Black sacrifices the c-pawn for rapid development and a powerful initiative. By playing 8...Bf5, Black immediately challenges White's central setup and activates a key piece, leading to a highly tactical and unbalanced struggle. This opening is perfect for aggressive players who thrive on active piece play and are comfortable handling positions with dynamic compensation for material.",
+      "description": "This is a sharp and dynamic gambit line within the Gruenfeld Defence where Black sacrifices the c-pawn for rapid development and a powerful initiative. By playing 8...Bf5, Black immediately challenges White's central setup and activates a key piece, leading to a highly tactical and unbalanced struggle. This opening is perfect for aggressive players who thrive on active piece play and are comfortable handling positions with dynamic compensation for material.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -115806,8 +115806,8 @@
         "Pressure on the Center"
       ],
       "common_plans": [
-        "Black's Plan: Develop rapidly with ...Na6 (eyeing b4) or ...Nc6, attack the d4-pawn, and use the active bishops to create threats and prevent White from consolidating the extra pawn.",
-        "White's Plan: Carefully consolidate the position, defend against immediate threats (especially on b2), complete development with moves like Ne2 and Be2, and aim to neutralize Black's initiative to convert the material advantage in the endgame."
+        "Black's Plan: Develop rapidly with ...Na6-b4 or ...Nc6, attack the d4-pawn, and use the active bishops and queen to create threats and stop White consolidating the extra pawn.",
+        "White's Plan: Carefully consolidate the position, usually starting with Ne2 to bring the knight to c3 or g3, then develop the f1-bishop and castle, and aim to neutralise Black's initiative to convert the extra pawn in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:43:26.572Z"
@@ -115986,9 +115986,9 @@
         "Pressure on the Center"
       ],
       "common_plans": [
-        "Black: Generate pressure with ...e5, ...Na5, and ...Rc8, targeting White's d-pawn and b2-pawn. Use the active queen and bishop pair to create threats and prevent White from consolidating.",
-        "White: Try to consolidate the extra pawn by completing development (e.g., Ne2, Be2, O-O). Neutralize Black's initiative, sometimes by returning the pawn at an opportune moment to reach a favorable endgame.",
-        "Black: Develop the queenside with ...b6 and ...Bb7 to increase pressure on the long diagonal and challenge White's control of the center.",
+        "Black: Generate pressure with ...e5, or with ...Bf5 and ...Rac8, targeting White's d4-pawn, the c7-bishop and the queenside, and use the active queen and the g7-bishop to stop White consolidating.",
+        "White: Try to consolidate the extra pawn with Ne2-c3, Be2 and castling, sometimes returning the pawn at the right moment to reach a favourable endgame.",
+        "Black: Strike at d4 with ...e5 and develop the c8-bishop to f5 or g4, keeping White's king in the centre.",
         "White: Defend against Black's threats, exchange pieces to relieve pressure, and aim to convert the material advantage in the long run."
       ],
       "version": "1.0",
@@ -116004,7 +116004,7 @@
     "name": "Gruenfeld: Gruenfeld Gambit Accepted, 8...Nc6 9.Ne2",
     "scid": "D84",
     "analysis_json": {
-      "description": "This is a sharp and dynamic variation where Black gambits a pawn for a significant lead in development and central pressure. The resulting positions are highly tactical and double-edged, characterized by Black's active pieces fighting against White's extra material. This line is perfect for aggressive, calculating players who enjoy playing for the initiative and are comfortable handling complex, unbalanced positions.",
+      "description": "This is a sharp and dynamic variation where Black gambits a pawn for a significant lead in development and central pressure. The resulting positions are highly tactical and double-edged, characterised by Black's active pieces fighting against White's extra material. This line is perfect for aggressive, calculating players who enjoy playing for the initiative and are comfortable handling complex, unbalanced positions.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -116045,8 +116045,8 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Consolidate the extra pawn, neutralize Black's initiative with moves like Ng3 and Be2, and aim to convert the material advantage in the endgame.",
-        "Black: Use superior development and piece activity to create threats against White's king and center. Common ideas include ...e5 to open the position, ...Bg4 to pin the f3-knight (if it goes there), and ...b6-Ba6 to pressure the c4-pawn.",
+        "White: Consolidate the extra pawn, neutralise Black's initiative with moves like Ng3 and Be2, and aim to convert the material advantage in the endgame.",
+        "Black: Use superior development against White's king and centre: ...Bg4 pins the e2-knight to the queen, ...e5 opens the position, and ...Bf5 with ...Rac8 brings more pieces into play.",
         "White: Challenge Black's queen on d5 and control key central squares to blunt the attack.",
         "Black: Maintain pressure and prevent White from untangling and completing development smoothly."
       ],
@@ -116172,10 +116172,10 @@
         "Central Dominance"
       ],
       "common_plans": [
-        "Black: Develop rapidly with ...Na6, ...Nc6, and ...e5 to challenge White's center and exploit their lack of coordination. The queen on d5 is a key attacking piece.",
-        "White: Consolidate the position, often with Be2 and Ne2 or Na3. Aim to trade pieces to relieve the pressure and realize the long-term advantage of the extra pawn.",
+        "Black: Develop rapidly with ...Na6, hitting the c7-bishop, or ...Nc6, and use ...e5 to challenge White's centre and exploit the lack of coordination. The queen on d5 is a key attacking piece.",
+        "White: Consolidate the position with Ne2-c3 or Nf3, Be2 and castling, aim to trade pieces to relieve the pressure, and realise the long-term advantage of the extra pawn.",
         "Black: Exert pressure on the d4 pawn and White's queenside, often using the open c-file and moves like ...Rc8 and ...b5.",
-        "White: Complete development, connect the rooks, and carefully neutralize Black's threats before launching their own counter-play based on the material advantage."
+        "White: Complete development, connect the rooks, and carefully neutralise Black's threats before launching their own counter-play based on the material advantage."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:45:15.000Z"
@@ -135576,7 +135576,7 @@
     "src": "chessGraph",
     "eco": "D84",
     "analysis_json": {
-      "description": "The Gruenfeld Gambit Accepted is a sharp and dynamic response to White's 4.Bf4 system. By exchanging on d5, White sacrifices a central pawn to accelerate development and seize the initiative, leading to open, tactical positions. This opening is perfect for aggressive players who thrive on piece activity and are comfortable navigating complex, double-edged middlegames where a single tempo can be decisive.",
+      "description": "In the Gruenfeld Gambit Accepted White takes up the challenge of 5...O-O: after 7.Nxd5 Qxd5 8.Bxc7 White wins the c7-pawn, and Black gets a lead in development, a centralised queen and the g7-bishop on the long diagonal. Both sides must play precisely: White to finish development and keep the extra pawn, Black to turn the activity into concrete threats before White castles. This opening is perfect for players who thrive on piece activity and are comfortable in sharp, double-edged positions where a single tempo can be decisive.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -135618,8 +135618,8 @@
         "Pressure on the d-file"
       ],
       "common_plans": [
-        "White's Plan: Recapture on d5 (7.Nxd5 Qxd5), followed by rapid development (e.g., Ne2, Be2, O-O). White aims to gain a queenside space advantage with a3 and b4 while using the open c-file for pressure, often targeting Black's active queen.",
-        "Black's Plan: Use the active queen on d5 and the powerful g7-bishop to create immediate counterplay. Black will often challenge White's central setup with ...c5, develop pieces to active squares (...Nc6), and fight to neutralize White's initiative."
+        "White's Plan: Exchange with 7.Nxd5 Qxd5 and take the c7-pawn with 8.Bxc7, then complete development with Ne2-c3 or Nf3, Be2 and castling, keeping the extra pawn.",
+        "Black's Plan: After 7.Nxd5 Qxd5 8.Bxc7, use the centralised queen and the g7-bishop against d4 and the queenside, develop quickly with ...Nc6 or ...Na6 and ...Bf5 or ...Bg4, and keep White's king from castling in comfort."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:26:34.427Z"

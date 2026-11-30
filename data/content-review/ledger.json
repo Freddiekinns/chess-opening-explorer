@@ -16660,5 +16660,65 @@
     "verdict": "fixed",
     "contentHash": "05b5e3e9980529e0",
     "notes": "Plan 3 spoke of a White c4-pawn that was exchanged on move 4. British spelling."
+  },
+  "rnbqkb1r/ppp1pp1p/5np1/3p4/2PP4/1QN5/PP2PPPP/R1B1KBNR b KQkq - 1 4": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "bfafcf1f3452362b",
+    "notes": "Plan 1 opened with Qxc4 before Black's ...dxc4 (now spelt out as 4...dxc4 5.Qxc4); overview now says Black usually takes on c4. British spelling."
+  },
+  "rnb1k2r/pp2ppbp/5np1/q1Pp4/2P2B2/2N1P3/PP3PPP/R2QKBNR w KQkq - 1 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "2227292a5f8598c0",
+    "notes": "Plan 1 regained the pawn with ...Nxc5, which no knight can play; plan 3's ...b6/...Bb7 replaced by the real ...Ne4 pressure on the pinned knight. British spelling."
+  },
+  "rnb1k2r/pp2ppbp/5np1/q1Pp4/Q1P2B2/2N1P3/PP3PPP/R3KBNR b KQkq - 2 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "186ba87dec48e5db",
+    "notes": "Plan 1 castled before the f1-bishop and g1-knight moved and wrote the trade as 'Qxa4 Nxa4'; plan 2's ...Nxc5 is impossible (replaced by ...Bd7, ...Na6, ...Ne4). British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/5np1/3p4/2PP1B2/2N1P3/PP3PPP/2RQKBNR b K - 2 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "66b4c57c969c181f",
+    "notes": "Overview and plan 1 described a pawn sacrifice via ...Nxd5 that cannot happen after 6.Rc1; rewritten around 6...c5 7.dxc5 Qa5 / Be6. British spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/6p1/3n4/3P1B2/2N1P3/PP3PPP/R2QKBNR w KQ - 0 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "a34ac906d31a962d",
+    "notes": "Overview said White sacrifices a pawn by exchanging on d5 (the gambit is Black's c7-pawn); plan 1 developed Ne2 and Be2 to the same square and then castled; plan 2 played ...c5 although the c-pawn is the one lost. British spelling."
+  },
+  "rnb2rk1/p1B1ppbp/1p4p1/3q4/3P4/4P3/PP3PPP/R2QKBNR w KQ - 0 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "1ea34af504f2ed9c",
+    "notes": "Plan 4 retreated the c7-bishop to a5 through Black's b6-pawn (reviewer rejected a first rewrite claiming g2 and a2 needed defending; fixed and re-accepted); plan 3's e4 read as a Black move. British spelling."
+  },
+  "rn3rk1/ppB1ppbp/6p1/3q1b2/3P4/4P3/PP3PPP/R2QKBNR w KQ - 1 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "f2228cfc90a94172",
+    "notes": "Plan 1's b4 read as a move; plan 2 defended threats 'especially on b2' that do not exist and developed Ne2 and Be2 together (reviewer rejected a first rewrite naming threats to g2 and a2; fixed and re-accepted). British spelling."
+  },
+  "r1b2rk1/ppB1ppbp/2n3p1/3q4/3P4/4P3/PP3PPP/R2QKBNR w KQ - 1 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "3bfd9349f38a2c3a",
+    "notes": "Plan 1 credited Black with the bishop pair (both sides have both bishops) and had ...Rc8 with the c8-bishop home; plan 3's ...b6/...Bb7 runs into Black's own c6-knight; plan 2 developed Ne2 and Be2 together. British spelling."
+  },
+  "r1b2rk1/ppB1ppbp/2n3p1/3q4/3P4/4P3/PP2NPPP/R2QKB1R b KQ - 2 9": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "274e3fecb30826e0",
+    "notes": "Plan 2 pinned an 'f3-knight' that is on e2 and pressed a c4-pawn that is gone; ...Bg4 really pins the e2-knight to the queen. British spelling."
+  },
+  "rnb2rk1/ppB1ppbp/6p1/3q4/3P4/4P3/PP3PPP/R2QKBNR b KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "acf20a162b60c855",
+    "notes": "Plan 2 offered Na3 with no knight left on b1; plan 1 listed two black knight moves when one knight remains. British spelling."
   }
 }

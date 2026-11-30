@@ -17854,5 +17854,65 @@
     "verdict": "fixed",
     "contentHash": "8ed2f76d8635be97",
     "notes": "Plan 1 played b4 onto Black's bishop; plan 4 had dxc5 with no c5-pawn. British spelling."
+  },
+  "rn1qk2r/pbppbppp/1p2pn2/8/2PP4/2N2NP1/PP1BPPBP/R2QK2R b KQkq - 6 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "77cccba85128e34e",
+    "notes": "Plan 2 had e4 as a Black move. British spelling."
+  },
+  "rn1qk2r/pbppbppp/1p2pn2/8/2PP4/2N2NP1/PP2PPBP/R1BQK2R b KQkq - 4 6": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "bd969de002da498c",
+    "notes": "Plan 1 prepared e2-e4 with Qe2 with the e2-pawn in place; plan 2 had e4 as a Black move. British spelling."
+  },
+  "rn1q1rk1/pbppbppp/1p3n2/3p4/2P4N/6P1/PP2PPBP/RNBQ1RK1 b - - 1 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6d5bb58d98251ef6",
+    "notes": "Plan 1 recaptured on d5 with a knight and had Nh4 pressing f6; plan 2 played ...c5 instead of supporting d5; plan 3 routed the queen e1-h4 through the f2-pawn. Reviewer rejected a g2-bishop kingside claim; fixed and re-accepted. British spelling."
+  },
+  "rn1q1rk1/pbppbppp/1p3n2/3p4/2PN4/6P1/PP2PPBP/RNBQ1RK1 b - - 1 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "10070c8b7fd088c1",
+    "notes": "Plan 1 had Nxd5 from d4 (a knight cannot reach an adjacent square); plans 3 and 4 described a White d5-pawn that only exists after cxd5. British spelling."
+  },
+  "rn1q1rk1/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQR1K1 b - - 6 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "08c707e95d0710e4",
+    "notes": "Overview said 7.Re1 improves king safety; plan 2 had e4 as a Black move; plan 3 routed Nf3-e1 onto the rook. British spelling."
+  },
+  "rn1qk2r/pbppbppp/1p2p3/8/2PPn3/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 5 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "10fbdea85db9a449",
+    "notes": "Plan 2 pushed e3-e4 with the pawn on e2 and the e4-knight in the way. British spelling."
+  },
+  "rn1qk2r/pbppbppp/1p2p3/8/2PPn3/2N2NP1/PPQ1PPBP/R1B1K2R b KQkq - 6 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "745018bfb08a0127",
+    "notes": "Overview and plan 1 gave White the bishop pair after a knight exchange on c3; plan 1 had a c-file plan with White's c-pawn on c4. Reviewer rejected an e-pawn push said to open the g2-bishop; fixed and re-accepted. British spelling."
+  },
+  "rn1q1rk1/pbp1bppp/1p2pn2/3p4/2PP4/2N2NP1/PPQ1PPBP/R1B1K2R w KQ - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "d9bafdfea09fff05",
+    "notes": "Plan 1 pushed e3-e4 with the pawn on e2; plan 2 had ...Nxd5 before White's cxd5. British spelling."
+  },
+  "rn1q1rk1/pbppbppp/1p2pn2/8/2PP4/5NP1/PPQ1PPBP/RNB2RK1 b - - 6 7": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "fixed",
+    "contentHash": "6897e5b272a83c5c",
+    "notes": "Overview said the c2-queen prepares for ...c5; plan 4 had e4 as a Black move. Reviewer rejected ...d5 as targeting d4; fixed and re-accepted. British spelling."
+  },
+  "rn1q1rk1/pbp1bppp/1p2pn2/3p4/2PP4/5NP1/PP2PPBP/RNBQR1K1 w - - 0 8": {
+    "reviewedAt": "2026-11-30",
+    "verdict": "needs-research",
+    "contentHash": "8aacd7ea8e2c4d53",
+    "notes": "Plan 1 described an isolated queen's pawn that cannot arise; plan 2 had e4 as a Black move; plan 3 routed Nf3-e1 onto the rook (all fixed and accepted). Plan 4 calls the b7-bishop active behind its own d5-pawn: two rewrites rejected (...c5 does not open the diagonal; after cxd5 exd5 it stays closed), old text kept with British spelling."
   }
 }

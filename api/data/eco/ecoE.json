@@ -37012,7 +37012,7 @@
       "icsbot": "Keres Variation, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The Keres Variation of the Sämisch Nimzo-Indian is a sharp and highly tactical gambit line where both sides fight for the initiative from the very beginning. White accepts a compromised pawn structure in exchange for a powerful pawn center and attacking chances, while Black aims to exploit these structural weaknesses and develop rapidly. This opening is perfect for aggressive, dynamic players who thrive in complex, imbalanced positions and are not afraid to engage in concrete calculation.",
+      "description": "The Keres Variation of the Sämisch Nimzo-Indian is a sharp line where White takes on c5 and accepts a shattered queenside, with isolated, doubled c-pawns, in return for the bishop pair and the hope of a later e2-e4. Black is ahead in development and can regain the pawn with ...Qa5, or play the ambitious ...f5 to stop e2-e4. This opening is perfect for aggressive, dynamic players who thrive in complex, imbalanced positions and are not afraid to engage in concrete calculation.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -37053,8 +37053,8 @@
         "Center vs. Piece Activity"
       ],
       "common_plans": [
-        "White: Use the powerful pawn center to launch a kingside attack, often via the e4-e5 pawn break, while trying to consolidate the weak c-pawns.",
-        "Black: Immediately challenge White's center, often by winning the c5 pawn with ...Qa5, and build pressure against the weak c3 and c4 pawns.",
+        "White: Play e2-e4 to drive away the d5-knight and open lines for the bishop pair, while trying to hold on to the weak c-pawns.",
+        "Black: Regain the c5-pawn, often with ...Qa5, and keep up the pressure on the weak c3-pawn, or play ...f5 first to stop White's e-pawn advance.",
         "Black: Prioritize rapid piece development to create counter-attacking chances before White can consolidate their central space advantage."
       ],
       "version": "1.0",
@@ -37135,7 +37135,7 @@
     "name": "Nimzo-Indian: Saemisch, 5...c5 6.f3 d5 7.cxd5 Nxd5",
     "scid": "E25",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian Saemisch is a sharp, theoretically rich battleground where both sides fight for central control. By playing 6.f3, White signals an ambitious plan to build a massive pawn center with e4, but at the cost of delaying development and weakening the king's position. Black's immediate counter-strike with 6...d5 and 7...Nxd5 leads to a dynamic, unbalanced struggle where White's space and bishop pair are pitted against Black's superior pawn structure and counter-attacking potential. This opening is perfect for aggressive, well-prepared players who thrive in complex, concrete positions.",
+      "description": "This variation of the Nimzo-Indian Saemisch is a sharp, theoretically rich battleground where both sides fight for central control. By playing 6.f3, White signals an ambitious plan to build a massive pawn centre with e4, but at the cost of delaying development and weakening the king's position. Black's immediate counter-strike with 6...d5 and 7...Nxd5 leads to a dynamic, unbalanced struggle where White's space and bishop pair are pitted against Black's superior pawn structure and counter-attacking potential. This opening is perfect for aggressive, well-prepared players who thrive in complex, concrete positions.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -37176,9 +37176,9 @@
         "Exploiting Structural Weaknesses"
       ],
       "common_plans": [
-        "White: Achieve the e2-e4 pawn push to dominate the center, utilize the bishop pair for a kingside attack, and try to consolidate the king's position.",
-        "Black: Exert pressure on the d4 and c4 pawns, prevent or undermine White's e4 advance, and create counterplay against the exposed white king.",
-        "Black: Trade pieces to simplify into a favorable endgame where White's doubled c-pawns become a decisive weakness.",
+        "White: Achieve the e2-e4 pawn push to dominate the centre, utilise the bishop pair for a kingside attack, and try to consolidate the king's position.",
+        "Black: Pressure the d4-pawn with ...Nc6, ...Qa5 or ...cxd4, make White's central advance to the e4-square hard to achieve, and create counterplay against the exposed white king.",
+        "Black: Trade pieces to simplify into a favourable endgame where White's doubled c-pawns become a decisive weakness.",
         "White: Use the space advantage to restrict Black's pieces and methodically improve the position of the bishop pair."
       ],
       "version": "1.0",
@@ -37194,7 +37194,7 @@
     "name": "Nimzo-Indian: Saemisch, 5...c5 6.f3 d5 7.cxd5 Nxd5 8.Qd3",
     "scid": "E25",
     "analysis_json": {
-      "description": "This variation of the Saemisch Nimzo-Indian leads to a tense and strategically complex middlegame. White accepts a compromised pawn structure in exchange for the bishop pair and the ambition to build a powerful pawn center with f3 and e4. Black's plan is to immediately challenge this center and exploit the weaknesses in White's camp, particularly the doubled c-pawns. The resulting positions are double-edged, requiring precise calculation and a deep understanding of structural nuances, making it ideal for ambitious players who thrive in complex, non-standard situations.",
+      "description": "This variation of the Saemisch Nimzo-Indian leads to a tense and strategically complex middlegame. White accepts a compromised pawn structure in exchange for the bishop pair and the ambition to build a powerful pawn centre with f3 and e4. Black's plan is to immediately challenge this centre and exploit the weaknesses in White's camp, particularly the doubled c-pawns. The resulting positions are double-edged, requiring precise calculation and a deep understanding of structural nuances, making it ideal for ambitious players who thrive in complex, non-standard situations.",
       "style_tags": [
         "Strategic",
         "Sharp",
@@ -37236,9 +37236,9 @@
       ],
       "common_plans": [
         "White aims to complete development, achieve the e2-e4 pawn push, and use the bishop pair to create a central or kingside attack.",
-        "White often plays Nge2-g3 to support the center and control key squares like f5 and h5.",
-        "Black's primary plan is to restrain White's center by controlling the e4-square, often with moves like ...Nc6 and ...b6 followed by ...Ba6.",
-        "Black will exert pressure on the weak c4-pawn and the open c-file, using moves like ...Qa5 and ...Rc8 to create queenside counterplay."
+        "White often follows with e2-e4 and Ne2, supporting the centre before castling.",
+        "Black's primary plan is to restrain White's centre by controlling the e4-square, often with moves like ...Nc6 and ...b6 followed by ...Ba6.",
+        "Black will target the weak c3-pawn with ...Qa5 and ...Nc6, gain time against the queen on d3 with ...b6 and ...Ba6, and can press d4 with ...cxd4 at the right moment."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:38:37.287Z"
@@ -37295,10 +37295,10 @@
         "Piece Activity vs. Pawn Mass"
       ],
       "common_plans": [
-        "White: Solidify the e4-d4 pawn center, develop rapidly, and use the space advantage to launch an attack on the kingside or exploit the passed c-pawn.",
-        "Black: Undermine White's center, often by capturing on e4 to open the f-file for the rook, and generate a swift counterattack against the exposed white king.",
-        "White: Complete development with moves like Ne2, Bd3, and Qc2, aiming to control key squares and neutralize Black's threats before pressing the advantage.",
-        "Black: Target White's weak pawns on c4 and c3 and use the queen for active operations, for example with ...Qa5, to create multiple threats."
+        "White: Develop quickly, using the bishop pair and the space gained by e4 against Black's king, while trying to keep the extra c5-pawn.",
+        "Black: Undermine White's centre, often by capturing on e4 to open the f-file for the rook, and generate a swift counterattack against the exposed white king.",
+        "White: Complete development with moves like Ne2, Bd3, and Qc2, aiming to control key squares and neutralise Black's threats before pressing the advantage.",
+        "Black: Target White's weak pawns on c5 and c3 and use the queen for active operations, for example with ...Qa5, to create multiple threats."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:38:56.066Z"
@@ -37356,7 +37356,7 @@
       ],
       "common_plans": [
         "White: Develop the knight via Nh3-f2, prepare a kingside attack (often with g2-g4), and use the bishop pair to exploit Black's weakened light squares and the vulnerable e6-pawn.",
-        "Black: Castle quickly and play ...Qa5 to pressure the c4-pawn. Develop pieces to control the dark squares, especially e4, and generate counterplay against White's static weaknesses.",
+        "Black: Castle quickly and play ...Qa5 to win back the c5-pawn or hit c3. Use the f5-pawn to keep a grip on the e4-square, and play against White's static weaknesses.",
         "White: Complete development with moves like Qc2 and e3, aiming to consolidate and slowly leverage the long-term advantage of the two bishops.",
         "Black: Seek to trade pieces to alleviate pressure and transition into an endgame where White's doubled c-pawns can become a more significant liability."
       ],
@@ -37381,7 +37381,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Sämisch Variation of the Nimzo-Indian is a strategically complex and rich battleground where White accepts a compromised pawn structure in exchange for the long-term potential of the bishop pair. Black aims to exploit the static weaknesses, particularly the c4-pawn, and establish a blockade, while White seeks to build a massive pawn center and launch a powerful kingside attack. This opening is perfect for patient, strategic players who enjoy maneuvering and fighting over deep positional concepts like structural weaknesses versus dynamic potential.",
+      "description": "The Sämisch Variation of the Nimzo-Indian is a strategically complex and rich battleground where White accepts a compromised pawn structure in exchange for the long-term potential of the bishop pair. Black aims to exploit the static weaknesses, particularly the c4-pawn, and establish a blockade, while White seeks to build a massive pawn centre and launch a powerful kingside attack. This opening is perfect for patient, strategic players who enjoy manoeuvring and fighting over deep positional concepts like structural weaknesses versus dynamic potential.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -37425,7 +37425,7 @@
       "common_plans": [
         "White: Prepare the e3-e4 pawn break, often supported by f2-f3, to unleash the bishop pair and gain central space for a kingside attack.",
         "Black: Exert pressure on the weak c4-pawn with pieces like ...Nc6, ...Qa5, and ...Ba6, while controlling the key e4-square.",
-        "White: Repurpose the doubled c-pawn by playing c4-c5 to challenge Black's queenside and open lines for the rooks.",
+        "White: Develop with Bd3 and Ne2, castle, and keep the option of dxc5 or d4-d5 to open lines for the bishops.",
         "Black: Develop queenside counterplay by targeting White's pawns and creating an entry point for the major pieces."
       ],
       "version": "1.0",
@@ -38164,7 +38164,7 @@
     "name": "Nimzo-Indian: Saemisch, 5...O-O 6.e3 c5",
     "scid": "E28",
     "analysis_json": {
-      "description": "The Saemisch Variation against the Nimzo-Indian leads to a strategically dense and complex middlegame. By playing ...c5, Black immediately challenges White's central ambitions and aims to exploit the structural weaknesses created by the doubled c-pawns. This opening is perfect for patient, strategic players who excel at understanding pawn breaks, piece maneuvering, and fighting for control over key squares, particularly the light squares.",
+      "description": "The Saemisch Variation against the Nimzo-Indian leads to a strategically dense and complex middlegame. By playing ...c5, Black immediately challenges White's central ambitions and aims to exploit the structural weaknesses created by the doubled c-pawns. This opening is perfect for patient, strategic players who excel at understanding pawn breaks, piece manoeuvring, and fighting for control over key squares, particularly the light squares.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -38206,10 +38206,10 @@
         "Exploiting Weak Pawns"
       ],
       "common_plans": [
-        "White: Build a large pawn center with f2-f4 and e3-e4, preparing the d4-d5 break to unleash the bishop pair.",
-        "Black: Exert long-term pressure on White's doubled c-pawns, often with moves like ...b6, ...a5, and knight maneuvers to a5 or b6.",
-        "Black: Control the key d5 square to blockade White's center and prevent the d4-d5 advance.",
-        "White: Develop pieces harmoniously (e.g., Bd3, Nge2) and seek a kingside attack if the center becomes blocked."
+        "White: Develop with Bd3 and Ne2, then build a large pawn centre with f2-f3 and e3-e4 to support a kingside attack with the bishop pair.",
+        "Black: Exert long-term pressure on White's doubled c-pawns, especially c4, with ...b6, ...Ba6, ...Nc6 and ...Na5.",
+        "Black: Control the d5-square to blockade White's centre and stop White from advancing the d-pawn.",
+        "White: Develop pieces harmoniously (e.g., Bd3, Nge2) and seek a kingside attack if the centre becomes blocked."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:43:39.111Z"
@@ -38343,7 +38343,7 @@
     "name": "Nimzo-Indian: Saemisch, 5...O-O 6.e3 c5 7.Ne2",
     "scid": "E28",
     "analysis_json": {
-      "description": "The Saemisch Variation of the Nimzo-Indian creates a complex strategic battle centered around White's doubled c-pawns and bishop pair versus Black's superior pawn structure. By playing 7.Ne2, White aims for flexibility, preparing to support the center and develop harmoniously, often rerouting the knight to g3. This opening leads to a rich, positional game where understanding pawn breaks, exploiting structural weaknesses, and long-term planning are paramount, making it ideal for strategic players who enjoy a deep and nuanced fight.",
+      "description": "The Saemisch Variation of the Nimzo-Indian creates a complex strategic battle centred around White's doubled c-pawns and bishop pair versus Black's superior pawn structure. By playing 7.Ne2, White aims for flexibility, preparing to support the centre and develop harmoniously, often rerouting the knight to g3. This opening leads to a rich, positional game where understanding pawn breaks, exploiting structural weaknesses, and long-term planning are paramount, making it ideal for strategic players who enjoy a deep and nuanced fight.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -38384,9 +38384,9 @@
         "Knight Maneuvers"
       ],
       "common_plans": [
-        "White: Consolidate the center with Bd3, reroute the knight to g3, and prepare the f2-f4 pawn break to activate the bishop pair.",
-        "Black: Attack White's weak c4-pawn with moves like ...b6, ...Ba6, and ...Na5, while controlling the e4-square to restrict White's pieces.",
-        "Black: Undermine White's center with ...cxd4, often leading to an isolated d-pawn for White which becomes a new target.",
+        "White: Consolidate the centre with Bd3, reroute the knight to g3, castle and prepare e3-e4, backed by f2-f3, to activate the bishop pair.",
+        "Black: Attack White's weak c4-pawn with moves like ...b6, ...Ba6, ...Nc6 and ...Na5, while controlling the e4-square to restrict White's pieces.",
+        "Black: Choose the right moment for ...cxd4, or for ...d6 and ...e5 to fix White's pawns, keeping the c4-pawn as a long-term target.",
         "White: Use the long-term potential of the bishop pair, often aiming for an endgame where these pieces dominate a more open board."
       ],
       "version": "1.0",
@@ -39018,7 +39018,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Leningrad Variation is one of White's most aggressive and direct attempts to challenge the Nimzo-Indian Defense. By pinning the f6-knight with 4. Bg5, White immediately creates tactical tension and aims to disrupt Black's typical plans, often leading to sharp, double-edged positions. This opening is perfect for players who thrive on initiative and tactical complexity, seeking to steer the game into a decisive battle from the very beginning.",
+      "description": "The Leningrad Variation is one of White's most aggressive and direct attempts to challenge the Nimzo-Indian Defence. By pinning the f6-knight with 4. Bg5, White immediately creates tactical tension and aims to disrupt Black's typical plans, often leading to sharp, double-edged positions. This opening is perfect for players who thrive on initiative and tactical complexity, seeking to steer the game into a decisive battle from the very beginning.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -39059,7 +39059,7 @@
       ],
       "common_plans": [
         "White: Maintain the pin on f6, push for e2-e4 to seize central space, and develop pieces to attack Black's potentially weakened kingside.",
-        "Black: Break the pin with ...h6 (and sometimes ...g5), counter-attack in the center with ...c5 and ...d5, and challenge White's control of the e4-square.",
+        "Black: Break the pin with ...h6 (and, once the bishop retreats, sometimes a g-pawn advance), counter-attack in the centre with ...c5 and ...d5, and challenge White's control of the e4-square.",
         "White: Exploit the bishop pair and long-term structural advantages if Black plays ...Bxc3+.",
         "Black: Create queenside counterplay, targeting White's c4-pawn and potential weaknesses from the doubled pawns."
       ],
@@ -39303,10 +39303,10 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair and central space to generate a kingside attack, often after consolidating the center.",
-        "Black: Solidify the center with ...d6, then attack White's weak c4-pawn, typically with moves like ...b6 and ...Ba6.",
+        "White: Utilise the bishop pair and central space to generate a kingside attack, often after consolidating the centre.",
+        "Black: After the recapture on c3, solidify the centre with ...d6, then attack White's weak c4-pawn, typically with ...b6 and the bishop coming to a6.",
         "White: Advance the f-pawn (f4) to challenge Black's central grip and open lines for an attack.",
-        "Black: Create a queenside pawn majority and use it to create a passed pawn in the endgame."
+        "Black: Lock the centre with ...e5, use the knights against White's bishops in the closed position, and play on the doubled c-pawns in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:50:01.194Z"

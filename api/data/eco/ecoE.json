@@ -100680,7 +100680,7 @@
     "name": "King's Indian: Mar del Plata, Bayonet Attack, 9...a5 10.bxa5",
     "scid": "E97i",
     "analysis_json": {
-      "description": "The Bayonet Attack is one of the sharpest and most theoretically demanding lines against the King's Indian Defense. By playing 9.b4 and 10.bxa5, White immediately challenges Black on the queenside, opening the a-file for an attack. This creates a thrilling, double-edged race where White seeks a breakthrough on the queenside while Black pursues the classic KID kingside assault. This opening is perfect for aggressive, tactical players who enjoy complex, high-stakes battles and are prepared to navigate a labyrinth of theory.",
+      "description": "10.bxa5 opens lines on the queenside: White gets the half-open b-file, while Black, after recapturing with 10...Rxa5, has an active rook on the a-file and a target in the isolated a2-pawn. Black often closes the queenside with ...c5 before turning to the usual ...f5 plan on the kingside, while White uses the b-file and plays for Nb3 or Nb5 and a4, since the c4-c5 break is then ruled out. It remains a double-edged race, suiting aggressive, tactical players who enjoy complex battles and are prepared to learn a lot of theory.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -100722,10 +100722,10 @@
         "Control of Open Files"
       ],
       "common_plans": [
-        "White: Execute the c4-c5 pawn break to open the queenside, often supported by Na4, Rb1, and a rook on the a-file.",
-        "Black: Launch a kingside attack with the ...f5-f4 pawn push, followed by transferring pieces like the knight from e7 to g6 and the rook via f7.",
-        "White: Use the open a-file to create pressure on Black's a-pawn and infiltrate with the rooks.",
-        "Black: Counter White's queenside play by controlling the a-file with ...Rxa5 and ...Ra8, while simultaneously developing the kingside attack."
+        "White: Put a rook on b1 to use the half-open b-file and prepare c5 against d6, while Nd2 frees the f-pawn to meet ...f5 with f3.",
+        "Black: Move the f6-knight (...Nd7, ...Ne8 or ...Nh5) and play ...f5 and ...f4, then bring the e7-knight to g6 after ...g5 and a rook to the kingside via f7 to attack the white king.",
+        "White: Keep the isolated a2-pawn safe from the black rook, for example with Nd2 and Nb3, while the b-file gives White's rooks their own way into Black's queenside.",
+        "Black: Recapture with ...Rxa5, use the rook on the a-file against the a2-pawn, and consider ...c5 to close the queenside before turning to the kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:53:59.148Z"
@@ -100740,7 +100740,7 @@
     "name": "King's Indian: Mar del Plata, Bayonet Attack, 9...Kh8",
     "scid": "E97g",
     "analysis_json": {
-      "description": "The Bayonet Attack against the Mar del Plata is one of the sharpest and most theoretically demanding lines in chess, leading to a ferocious race. White launches a powerful queenside assault with the b4-c5 plan, while Black prepares a massive kingside attack, often initiated by the critical ...f5 pawn break. This opening is perfect for aggressive, tactical players who are well-prepared and enjoy navigating complex, unbalanced positions where the initiative is everything.",
+      "description": "In the Bayonet Attack White plays b4 to prepare c5, and 9...Kh8 is a flexible reply: it makes room on g8, so that the f6-knight can retreat there and free the f-pawn for ...f5. The result is the usual race, with White breaking through with c5 against c7 and d6 while Black attacks on the kingside. This opening is perfect for aggressive, tactical players who are well prepared and enjoy complex, unbalanced positions where the initiative is everything.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -100783,8 +100783,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's Plan: Expand on the queenside with b4-c5 to create a passed pawn and restrict Black's pieces. Control the center with the d5 pawn and neutralize Black's kingside attack.",
-        "Black's Plan: Prepare and execute the ...f7-f5 pawn break to open lines against the white king. Launch a pawn storm (...g5, ...h5) and transfer pieces to the kingside for a decisive attack, often involving sacrifices."
+        "White's Plan: Push c5 with the b4-pawn behind it, opening the c-file against c7 and d6, and keep the kingside solid with Re1 or Nd2 against Black's ...f5.",
+        "Black's Plan: Retreat the f6-knight with ...Nfg8 (or play ...Nh5) to free the f-pawn, then play ...f5 and follow with ...g5 and piece transfers to the kingside, often involving sacrifices."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:54:16.645Z"
@@ -100799,7 +100799,7 @@
     "name": "King's Indian: Mar del Plata, Bayonet Attack, 9...Ne8",
     "scid": "E97h",
     "analysis_json": {
-      "description": "The Bayonet Attack against the King's Indian Defense is one of the sharpest and most theoretically demanding variations. White's 9.b4 initiates a direct queenside assault, aiming to break through with c5, while Black's 9...Ne8 prepares the classic King's Indian counter-attack on the kingside, typically starting with ...f5. This opening leads to a ferocious, double-edged battle where both sides race to execute their plans on opposite wings, making it ideal for aggressive, tactical players who are well-prepared and thrive in complex, unbalanced positions.",
+      "description": "The Bayonet Attack against the King's Indian Defence is one of the sharpest and most theoretically demanding variations. White's 9.b4 initiates a direct queenside assault, aiming to break through with c5, while Black's 9...Ne8 prepares the classic King's Indian counter-attack on the kingside, typically starting with ...f5. This opening leads to a ferocious, double-edged battle where both sides race to execute their plans on opposite wings, making it ideal for aggressive, tactical players who are well-prepared and thrive in complex, unbalanced positions.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -100842,9 +100842,9 @@
       ],
       "common_plans": [
         "White: Expand on the queenside with a4 and c5, open the c-file for the rook, and create pressure on the d6 pawn. Pieces are often rerouted to defend the kingside against Black's onslaught.",
-        "Black: Launch a kingside attack with the ...f5 pawn break, followed by a pawn storm (...f4, ...g5, ...h5). Knights are transferred to the kingside (e.g., ...Ng7-h5), and sacrifices are common to expose the white king.",
-        "White: Control the center and use the d5 pawn to restrict Black's pieces, particularly the Bg7.",
-        "Black: Use the knight on e8 to support the ...f5 break and potentially redeploy to d7 to bolster the queenside defense against White's c5 push."
+        "Black: Launch a kingside attack with the ...f5 pawn break, followed by a pawn storm (...f4, ...g5, ...h5). The e8-knight returns to f6 once the f-pawn has advanced, and sacrifices are common to expose the white king.",
+        "White: Keep the centre closed: the d5-pawn takes the c6- and e6-squares from Black's pieces, and Black's own e5-pawn blocks the g7-bishop.",
+        "Black: The e8-knight frees the f-pawn for ...f5, and if White plays c5 and exchanges on d6, it can recapture there, guarding the b5- and c4-squares against White's queenside play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:54:34.204Z"
@@ -101216,7 +101216,7 @@
     "name": "King's Indian: Mar del Plata, Bayonet, 9...Nh5 10.Re1 f5 11.Ng5 Nf6",
     "scid": "E97s",
     "analysis_json": {
-      "description": "This line of the King's Indian Defense, the Bayonet Attack, represents one of the sharpest and most theoretically demanding battlegrounds in modern chess. White initiates a direct queenside expansion with 9.b4, aiming to create a passed pawn and constrict Black's position, while Black responds with a ferocious, all-out kingside assault. The resulting positions are incredibly complex and double-edged, suiting fearless, dynamic players who excel in tactical calculation and managing the initiative in a high-stakes race.",
+      "description": "Black has gone for the quick ...Nh5 and ...f5, and White's 11.Ng5 eyes the e6-square, which Black's pawns can no longer cover. 11...Nf6 brings the knight back to the centre, adding pressure on e4. The main move now is 12.Bf3, holding e4, after which White plays for c5 while Black looks for ...c6, ...h6 to question the knight, or ...f4. The positions are complex and double-edged, suiting dynamic players who calculate well and enjoy a high-stakes race.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -101257,8 +101257,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White's Plan: Execute the c4-c5 pawn break to open the queenside, create a passed pawn, and use the d5-pawn to cramp Black, all while neutralizing the kingside threats.",
-        "Black's Plan: Launch a full-scale attack on the kingside by opening the f-file, using a pawn storm (...g5-g4), and sacrificing material if necessary to expose the white king before the queenside pressure becomes decisive."
+        "White's Plan: Hold the e4-pawn with Bf3 and push c5 to open the queenside against c7 and d6, keeping the g5-knight active on the kingside.",
+        "Black's Plan: Challenge the g5-knight with ...h6, then gain space with ...f4 and advance the g-pawn once the knight has gone, sacrificing material if necessary to expose the white king before the queenside pressure tells."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:56:39.647Z"
@@ -101273,7 +101273,7 @@
     "name": "King's Indian: Mar del Plata, Bayonet, 9...Nh5 10.Re1 f5 11.Ng5 Nf6 12.Bf3",
     "scid": "E97s",
     "analysis_json": {
-      "description": "This line of the King's Indian Defense represents one of the sharpest and most theoretically demanding battles in modern chess. White's Bayonet Attack with 9.b4 initiates a direct queenside assault, while Black counters with a ferocious kingside attack, creating a tense race. This opening is perfect for fearless, dynamic players who excel in double-edged, tactical positions where precise calculation and seizing the initiative are paramount.",
+      "description": "With 12.Bf3 White shores up the e4-pawn, the target of Black's f5-pawn and f6-knight, and keeps the g5-knight eyeing e6. Black's main reply is 12...c6, challenging the d5-pawn, after which White usually develops with 13.Bb2 and the race resumes: White aims for c5 on the queenside while Black looks for ...h6 and kingside space. It suits fearless, dynamic players who excel in double-edged, tactical positions.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -101317,9 +101317,9 @@
         "Control of key squares (e4, f4, c5)"
       ],
       "common_plans": [
-        "White: Execute the queenside attack with c4-c5, open the b-file, and create a passed pawn, while using the Bf3 to restrain Black's counterplay.",
-        "Black: Launch a kingside pawn storm with ...f4, ...g5-g4, and ...h5, often sacrificing material to open lines against the white king.",
-        "White: Use the knight on g5 to probe Black's defenses, potentially rerouting it to e3 or d2 to support the center and queenside.",
+        "White: Push c5 to open the queenside against d6, with Bb2 adding support, while the f3-bishop holds e4 and the g5-knight eyes the e6-square.",
+        "Black: Drive the g5-knight away with ...h6, then gain space with ...f4 and advance the g-pawn, often sacrificing material to open lines against the white king.",
+        "White: If Black plays ...h6, the g5-knight can jump to e6, where it is strong, and Black usually has to give up the light-squared bishop for it.",
         "Black: Undermine White's central d5-pawn with a timely ...c6 pawn break."
       ],
       "version": "1.0",
@@ -101335,7 +101335,7 @@
     "name": "King's Indian: Mar del Plata, Bayonet, 9...Nh5 10.Re1 f5 11.Ng5 Nf6 12.Bf3 c6",
     "scid": "E97s",
     "analysis_json": {
-      "description": "This variation of the King's Indian Defense represents one of the sharpest and most theoretically dense battlegrounds in modern chess. White's Bayonet Attack (9.b4) seeks a queenside space advantage, while Black's response with ...Nh5 and ...f5 initiates a direct kingside assault. The position is a powder keg, suiting aggressive, tactical players who are well-prepared and thrive on navigating complex, double-edged middlegames where the initiative is paramount.",
+      "description": "This variation of the King's Indian Defence represents one of the sharpest and most theoretically dense battlegrounds in modern chess. White's Bayonet Attack (9.b4) seeks a queenside space advantage, while Black's response with ...Nh5 and ...f5 initiates a direct kingside assault. The position is a powder keg, suiting aggressive, tactical players who are well-prepared and thrive on navigating complex, double-edged middlegames where the initiative is paramount.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -101379,8 +101379,8 @@
         "Prophylaxis vs. Attack"
       ],
       "common_plans": [
-        "White: Expand on the queenside with the c4-c5 push, aiming to open the c-file and pressure the d6 pawn. Use the Bf3 to control the long diagonal and restrain Black's kingside ambitions.",
-        "Black: Launch a kingside attack using the f-pawn as a battering ram (...f4, ...g5-g4), transferring pieces towards the white king. Use the ...c6 break to undermine White's d5-pawn, open lines, and create central counterplay."
+        "White: Develop with Bb2 and push c5 to pressure the d6-pawn; the f3-bishop holds e4, and the g5-knight can jump to e6 if Black plays ...h6.",
+        "Black: Drive the g5-knight away with ...h6, then use the f-pawn as a battering ram with ...f4, with the g-pawn to follow. The ...c6 break also undermines White's d5-pawn and can open the c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:57:17.469Z"
@@ -101577,7 +101577,7 @@
     "name": "King's Indian: Mar del Plata, Odessa Variation",
     "scid": "E97d",
     "analysis_json": {
-      "description": "The Odessa Variation is a sharp and provocative sideline against the main line Mar del Plata. White's 9.Bg5 immediately challenges Black's key f6-knight, aiming to disrupt Black's standard kingside attacking plans and create a unique strategic imbalance. This opening leads to a complex, double-edged struggle where White pursues a queenside initiative while Black must find creative ways to generate a counterattack, often after being forced to recapture on f6 with the g-pawn. It suits players who enjoy navigating less-trodden paths and thrive in complicated, unbalanced positions.",
+      "description": "The Odessa Variation, 9.Bg5, develops the bishop with pressure on the f6-knight, the piece Black usually moves to prepare ...f5. Black often asks the question with 9...h6: 10.Bxf6 Bxf6 gives Black the bishop pair in a closed position, while a retreat to d2 keeps White's bishop. White still plans to open the queenside with b4 and c5, and Black still prepares ...f5 for kingside play. It suits players who enjoy less-trodden paths and thrive in complicated, unbalanced positions.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -101620,10 +101620,10 @@
         "Prophylaxis against the ...f5 break"
       ],
       "common_plans": [
-        "White: Play c5 to clamp down on the queenside, prepare Rb1-b4, and exchange on f6 (Bxf6) to weaken Black's kingside pawn structure.",
-        "Black: Respond to Bg5 with ...h6, prepare the ...f7-f5 pawn break, and generate a kingside attack, often using the open g-file after ...gxf6.",
-        "White: Maneuver the f3-knight (e.g., to d2) to support the queenside and control central squares, rerouting away from the pin.",
-        "Black: Use the g7-bishop and the ne7-g8-h6 maneuver to support the kingside attack and control key light squares."
+        "White: Open the queenside with b4 and c5, aiming at c7 and d6, and decide after ...h6 whether to give up the bishop with Bxf6 or keep it with Bd2.",
+        "Black: Ask the bishop with ...h6, then free the f-pawn with ...Nd7 or ...Nh5 (unless White has already taken on f6) and play ...f5 to attack on the kingside.",
+        "White: Bring the f3-knight to d2 or e1 so that f3 can shore up e4 against ...f5.",
+        "Black: If White plays b4, answer with ...a5 to slow down the queenside play and gain time for ...f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:58:25.788Z"
@@ -101645,7 +101645,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Classical Main Line of the King's Indian Defense is one of the most theoretically dense and combative openings in chess, leading to a sharp, double-edged struggle. White aims to use their central space advantage to launch a decisive queenside attack, while Black counters with a direct assault against the white king on the kingside. This opening is perfect for ambitious, dynamic players who thrive in complex, strategically demanding positions and enjoy a clear, all-or-nothing battle plan.",
+      "description": "9.Ne1 is the classical main line of the Mar del Plata: the knight heads for d3, where it supports c5, and frees the f-pawn so that f3 can shore up e4. Black answers with 9...Nd7 and ...f5, followed by ...f4 and ...g5, and the game becomes the classic race: White breaks through on the queenside with c5 while Black storms the white king. It is perfect for ambitious, dynamic players who thrive in complex positions and enjoy a clear, all-or-nothing battle plan.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -101685,8 +101685,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's Plan: Execute a queenside expansion with moves like b4 and c5, aiming to open files and pressure Black's pawn structure. The Ne1 often reroutes to d3 to support the queenside and control the center.",
-        "Black's Plan: Initiate a powerful kingside attack with the thematic ...f5 pawn break, followed by a pawn storm (...f4, ...g5) and piece transfer to assault the white king.",
+        "White's Plan: Execute a queenside expansion with moves like b4 and c5, aiming to open files and pressure Black's pawn structure. The Ne1 often reroutes to d3 to support the queenside and control the centre.",
+        "Black's Plan: Free the f-pawn with ...Nd7 or ...Ne8, play ...f5, then ...f4 and ...g5 to assault the white king, bringing the rooks and knights across.",
         "A central theme is the race between White's queenside initiative and Black's kingside attack, with both sides needing precise timing to succeed."
       ],
       "version": "1.0",
@@ -101768,7 +101768,7 @@
       "ct": "King's Indian Defense, Orthodox Variation"
     },
     "analysis_json": {
-      "description": "The Neo-Classical Line is a highly strategic and complex battleground within the King's Indian Defense. White establishes a firm space advantage and aims for a queenside breakthrough with c4-c5, while Black accepts a cramped position in exchange for launching a fierce, all-out kingside attack, typically initiated by the ...f5 pawn break. This opening leads to a tense, double-edged struggle where long-term strategic planning and precise execution are paramount, suiting players who thrive in complex positions with clear, opposing plans.",
+      "description": "The Neo-Classical Line is a highly strategic and complex battleground within the King's Indian Defence. White establishes a firm space advantage and aims for a queenside breakthrough with c4-c5, while Black accepts a cramped position in exchange for launching a fierce, all-out kingside attack, typically initiated by the ...f5 pawn break. This opening leads to a tense, double-edged struggle where long-term strategic planning and precise execution are paramount, suiting players who thrive in complex positions with clear, opposing plans.",
       "style_tags": [
         "Strategic",
         "Aggressive",
@@ -101810,10 +101810,10 @@
         "Race to Attack"
       ],
       "common_plans": [
-        "White: Advance on the queenside with b4 and the c5 pawn break to create a passed pawn or infiltrate. Use the f3 pawn move to blunt Black's ...f5 and secure the kingside.",
-        "Black: Prepare and execute the ...f5 pawn break to open lines against the white king. Transfer pieces (knights via f8, queen via e8-g6/h5) to the kingside for a decisive attack.",
-        "White: Maneuver the knight from e1 to d3 (via c2) to support the queenside and control key central squares.",
-        "Black: Challenge White's central control and create counterplay on the queenside if the kingside attack stalls, for example with ...a5-a4."
+        "White: Shore up e4 with f3 against ...f5, and after ...f4 retreat the bishop to f2, then push c5, backed by b4 or by the knight on d3, to open the c-file.",
+        "Black: Play ...f5 and, once White plays f3, gain time on the bishop with ...f4, then follow with ...g5, ...Ng6 and ...g4 for a direct attack on the white king.",
+        "White: Bring the e1-knight to d3, where it supports c5 and covers the f4-square.",
+        "Black: Slow down White's queenside play with ...a5, buying time for the kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:59:16.570Z"
@@ -102014,7 +102014,7 @@
       "icsbot": "Benko Attack, KID; E99 "
     },
     "analysis_json": {
-      "description": "The Mar del Plata variation of the King's Indian Defense is one of the sharpest and most complex battlegrounds in chess, epitomizing a high-stakes race. White builds a formidable central space advantage and launches a methodical queenside attack, while Black counters with a ferocious, all-out assault on the white king. This opening is perfect for aggressive, tactical players who are not afraid of double-edged positions and are willing to engage in deep theoretical preparation to fight for the win with either color.",
+      "description": "The Mar del Plata variation of the King's Indian Defence is one of the sharpest and most complex battlegrounds in chess, epitomising a high-stakes race. White builds a formidable central space advantage and launches a methodical queenside attack, while Black counters with a ferocious, all-out assault on the white king. This opening is perfect for aggressive, tactical players who are not afraid of double-edged positions and are willing to engage in deep theoretical preparation to fight for the win with either colour.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102057,10 +102057,10 @@
         "Role of the Dark-Squared Bishop"
       ],
       "common_plans": [
-        "White: Prepare and execute the c4-c5 pawn break to open the queenside, often supported by the knight maneuver Ne1-d3. The goal is to create weaknesses and infiltrate on the c-file.",
-        "Black: Launch a kingside pawn storm with the ...f5-f4 push, followed by ...g5-g4, to open lines against the white king. Knights are often rerouted to the kingside (e.g., Nd7-f8-g6) to support the attack.",
-        "White: Defend the kingside by keeping pieces close to the king and challenge Black's central control, particularly the e5 square.",
-        "Black: Consider an exchange sacrifice on c5 (...Rxc5) to disrupt White's queenside plan and gain time for the kingside attack."
+        "White: Prepare and execute the c4-c5 pawn break to open the queenside, often supported by the knight manoeuvre Ne1-d3. The goal is to create weaknesses and infiltrate on the c-file.",
+        "Black: Play ...f5 and ...f4, then ...g5 and ...g4 to open lines against the white king; the d7-knight can come back to f6, and the e7-knight to g6 once the g-pawn has advanced.",
+        "White: Hold the kingside with Be3, Kh1 or Nd3, keeping lines closed while the queenside play gets going.",
+        "Black: Slow down White's queenside break with ...b6 or ...a5 where needed, so that the kingside attack arrives first."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:00:32.029Z"

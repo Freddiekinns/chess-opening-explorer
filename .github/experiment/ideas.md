@@ -66,6 +66,19 @@ page reaches almost nobody.
   moves each, and most branches stop because the shards end (Caro 9 of 13,
   London 7 of 7). So chapters must come from the named lines, not the stats; it
   is a wrapper over idea 1 (its "next line", 776 of 1,592), not a new engine.
+  **Then killed as chapters:** built from the named lines, each chapter teaches
+  a median of ~1 new learner move (Sicilian: Bowdler, Morra, Closed, Alapin,
+  McDonnell are each +0 for Black). It becomes idea 35.
+- **35. Your opening as a tree you can drill** — `promising`, untested as an
+  interaction. What a learner of the Caro-Kann must know is one move at each
+  position against the opponent's real choices: 8 positions at 1400 (French 12,
+  QGD 15, KID 21, Italian 7, as deep as the shards go). A session where the
+  opponent plays their moves in proportion to how often your level does, and
+  you answer, until every position is clean. The claim "the Caro-Kann at your
+  level is 8 positions" is itself the hook (was idea 13). Risk: the shards stop
+  at 2–4 learner moves; deeper needs the explorer proxy (25 req/min, cached),
+  which is a data run and needs the owner's yes. Free elsewhere with an account
+  (Chessbook, `research/05`); ours: no account, your level's real moves.
 - **31. A line a day** — `untested`. Two minutes, one line from your saved
   openings or your last session, a local streak. Risk: with no notification,
   nothing brings anyone back to see it; `/repertoire` has 5 people.

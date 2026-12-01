@@ -310,6 +310,14 @@ describe('parsePlan: a move that follows earlier ones shows them too', () => {
     expect(pawn.description).toBe('Black pawn from d7 to d6, after ...Nc6');
   });
 
+  test('a list straight after "followed by" carries on the same sequence', () => {
+    const ACCELERATED_DRAGON = 'r1bqkbnr/pp1ppp1p/2n3p1/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 0 5';
+    const found = refs(ACCELERATED_DRAGON, 'White: Be3 followed by Qd2 and Bh6.');
+    const bishop = found.find((r) => r.text === 'Bh6')!;
+    expect(bishop.arrows).toEqual([{ from: 'e3', to: 'h6', later: true }]);
+    expect(bishop.description).toMatch(/^White bishop from e3 to h6, after Be3/);
+  });
+
   test('moves only listed side by side stay independent', () => {
     const [, pawn] = refs(SICILIAN, 'Black: develop with ...Nc6 and ...d6.');
     expect(pawn.before).toEqual([]);
@@ -349,6 +357,13 @@ describe('parsePlan: fianchetto', () => {
     expect(refs(RETI, 'White: fianchetto the light-squared bishop')[0].arrows[1].to).toBe('g2');
     expect(refs(RETI, 'White: fianchetto the dark-squared bishop')[0].arrows[1].to).toBe('b2');
     expect(refs(RETI, 'White: fianchetto a bishop')).toEqual([]);
+  });
+
+  test('with no wing said, a fianchetto already begun is the one meant', () => {
+    const ACCELERATED_DRAGON = 'r1bqkbnr/pp1ppp1p/2n3p1/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 0 5';
+    const ref = only(ACCELERATED_DRAGON, 'Black: complete the fianchetto.');
+    expect(ref.arrows).toEqual([{ from: 'f8', to: 'g7', later: false }]);
+    expect(ref.description).toBe('Black bishop from f8 to g7');
   });
 
   test('a fianchetto that cannot happen is plain text, never a failed reference', () => {

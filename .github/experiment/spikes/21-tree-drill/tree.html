@@ -1,0 +1,60 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Tree drill spike</title>
+<style>
+body{background:#1b1917;color:#eee;font:15px/1.4 system-ui;margin:0;padding:16px;max-width:420px}
+h1{font-size:18px;margin:0 0 4px}.muted{color:#aaa}.note{color:#f0b35a}
+table{border-collapse:collapse;margin:10px 0}td{width:44px;height:44px;text-align:center;font-size:32px;padding:0;cursor:pointer}
+.l{background:#f0d9b5;color:#000}.d{background:#b58863;color:#000}.sel{outline:3px solid #e8741c;outline-offset:-3px}.last{box-shadow:inset 0 0 0 44px rgba(255,220,0,.35)}
+.dots span{display:inline-block;width:12px;height:12px;border-radius:50%;background:#444;margin-right:4px}.dots .ok{background:#5fb36b}.dots .miss{background:#d9534f}
+button{background:#e8741c;color:#000;border:0;border-radius:8px;padding:10px 14px;font:inherit;font-weight:600}
+</style>
+<h1>Your Caro-Kann at Intermediate</h1>
+<p class="muted" id="sub"></p>
+<div class="dots" id="dots"></div>
+<table id="b"></table>
+<p id="msg"></p><p class="note" id="note"></p>
+<div id="act"></div>
+<script type="module">
+import { Chess } from './chessjs/chess.js';
+const T = await (await fetch('tree.json')).json();
+const P={K:'♔',Q:'♕',R:'♖',B:'♗',N:'♘',P:'♙',k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'};
+// Every position the learner must know, keyed by FEN.
+const know = []; (function w(n){ if(n.you){know.push(n.fen); w(n.next);} else if(n.them) n.them.forEach(m=>w(m.next)); })(T.tree);
+const st = Object.fromEntries(know.map(f=>[f,'new'])); // new | ok | miss
+const g = new Chess(); for (const m of T.root.split(' ')) g.move(m);
+let node = T.tree, sel = null, last = null, misses = 0, round = 1;
+const S = window.S = { get node(){return node}, st, know };
+const need = (n) => n.you ? (st[n.fen]!=='ok'?1:0) + need(n.next) : n.them ? n.them.reduce((a,m)=>a+need(m.next),0) : 0;
+function pickThem(n){ // opponents play as often as your level does, but lean to what you still need
+  const ws = n.them.map(m => m.w * (need(m.next) ? 3 : 1)); let r = Math.random()*ws.reduce((a,b)=>a+b,0);
+  for (let i=0;i<ws.length;i++){ if((r-=ws[i])<=0) return n.them[i]; } return n.them[0]; }
+function draw(){
+  const b = document.getElementById('b'); b.innerHTML=''; const rows = g.board().slice().reverse(); // Black at the bottom
+  rows.forEach((row,ri)=>{ const tr=document.createElement('tr'); row.slice().reverse().forEach((sq,fi)=>{ const file='hgfedcba'[fi], rank=ri+1, name=file+rank;
+    const td=document.createElement('td'); td.className=((ri+fi)%2?'d':'l')+(sel===name?' sel':'')+(last&&(last.from===name||last.to===name)?' last':'');
+    td.dataset.square=name; td.textContent=sq?P[sq.color==='w'?sq.type.toUpperCase():sq.type]:''; td.onclick=()=>click(name); tr.appendChild(td); }); b.appendChild(tr); });
+  const ok = know.filter(f=>st[f]==='ok').length;
+  document.getElementById('sub').textContent = `${know.length} positions to know · ${ok} clean · round ${round}`;
+  document.getElementById('dots').innerHTML = know.map(f=>`<span class="${st[f]==='ok'?'ok':st[f]==='miss'?'miss':''}"></span>`).join('');
+}
+const say=(m,n='')=>{document.getElementById('msg').textContent=m;document.getElementById('note').textContent=n;};
+function step(){
+  if (node.you) { say(`Your move as Black.`); draw(); return; }
+  if (node.them) { const m = pickThem(node); setTimeout(()=>{ last = g.move(m.san); node = m.next; say(`White plays ${last.san} — ${Math.round(m.share*100)}% of games at your level.`); draw(); setTimeout(step, 400); }, 500); return; }
+  // End of the tree: a hole if it is your move, else the line simply ends here.
+  const hole = g.turn()===T.me[0];
+  say(hole ? 'Your book ends here: we have no answer for this yet.' : 'That\'s as far as this line goes.', '');
+  const left = need(T.tree); draw();
+  document.getElementById('act').innerHTML = left ? `<button id="again">Next round (${left} to go)</button>` : '<strong>Every position clean.</strong>';
+  const a=document.getElementById('again'); if(a) a.onclick=()=>{ document.getElementById('act').innerHTML=''; round++; g.reset(); for (const m of T.root.split(' ')) g.move(m); node=T.tree; last=null; draw(); step(); };
+}
+function click(sq){
+  if (!node.you) return;
+  if (!sel){ const p=g.get(sq); if(p&&p.color===g.turn()){sel=sq;draw();} return; }
+  let mv; try{ mv = new Chess(g.fen()).move({from:sel,to:sq,promotion:'q'}); }catch{ sel=null; draw(); return; }
+  sel=null;
+  if (mv.san===node.you){ if(misses===0) st[node.fen]='ok'; /* a missed position stays red and comes back */ last=g.move(mv.san); say(misses? `${mv.san}. Got it.` : `${mv.san}. Right.`); misses=0; node=node.next; draw(); setTimeout(step,400); }
+  else { misses++; st[node.fen]='miss'; say(`Not ${mv.san}.`, misses>=2? `Here you play ${node.you} (${Math.round(node.share*100)}% of games at your level). This one comes back.` : 'Have another go.'); draw(); }
+}
+draw(); step();
+</script>

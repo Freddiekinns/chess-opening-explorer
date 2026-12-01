@@ -215,6 +215,8 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
   const [repeats, setRepeats] = useState(0);
   const [wholeMisses, setWholeMisses] = useState(0);
   const [rewindTo, setRewindTo] = useState<number | null>(null);
+  // A miss in the once-through sends you back to that part; clean, you go once through again.
+  const [backToWhole, setBackToWhole] = useState(false);
 
   useEffect(() => {
     if (stage !== 'memory') return;
@@ -244,6 +246,7 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
     setRepeats(0);
     setWholeMisses(0);
     setRewindTo(null);
+    setBackToWhole(false);
   };
 
   // After a correct move: finish the part (repeat it if it had a miss) or the parts pass.
@@ -257,13 +260,18 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
       setRepeats((r) => r + 1);
       setMemNote(
         parts.length > 1
-          ? `Part ${k + 1} again, until it is clean.`
-          : 'Again from the start, until it is clean.'
+          ? `Part ${k + 1} again, until it's clean.`
+          : "Once more from the start, until it's clean."
       );
       setRewindTo(part[0] - (part[0] > 0 && moverAt(part[0] - 1) !== side ? 1 : 0));
+    } else if (backToWhole) {
+      setBackToWhole(false);
+      setPass('whole');
+      setMemNote('Got it. Now the whole line again, from the top.');
+      setRewindTo(0);
     } else if (k === parts.length - 1 && repeats > 0 && parts.length > 1) {
       setPass('whole');
-      setMemNote('Every part is clean. Now the whole line, once through.');
+      setMemNote('Every part is clean. Now the whole line in one go.');
       setRewindTo(0);
     }
   };
@@ -415,8 +423,13 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
         }
         const n = misses + 1;
         setMisses(n);
-        if (pass === 'parts') setPartMissed(true);
-        else if (n === 1) setWholeMisses((w) => w + 1);
+        setPartMissed(true);
+        if (pass === 'whole') {
+          // Owner, Gate B (2026-11-29): a slip in the final run should not just pass.
+          setWholeMisses((w) => w + 1);
+          setPass('parts');
+          setBackToWhole(true);
+        }
         // A miss that many players at this level make is a real move, just another line.
         const r = bands?.[memPly]?.bands?.[level];
         const g2 =
@@ -424,10 +437,10 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
         const share = g2 && r ? g2.games / r.totalGames : 0;
         setMemNote(
           n >= 2
-            ? `The line plays ${moveLabel(memPly, moves[memPly])}.`
+            ? `The move here is ${moveLabel(memPly, moves[memPly])}. Play it to carry on.`
             : share >= 0.05
-              ? `${played.san} is played in ${pct(share)} of games here at your level, but it is another line. Try again.`
-              : `${played.san} is not this line. Try again.`
+              ? `Lots of players go ${played.san} here (${pct(share)} at your level), but that's a different line. Have another go.`
+              : `${played.san} isn't this line. Have another go.`
         );
         return false;
       }
@@ -450,8 +463,8 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
           setBGood((n) => n + 1);
           setBNote(
             played.san === branch.reply
-              ? `Yes. ${mv} is played in ${sh} of games here at your level, and the engine rates it sound.`
-              : `Good: the engine rates it sound. Most games here at your level go ${mv} (${sh}).`
+              ? `Yes! ${mv}: ${sh} of players at your level choose it, and the engine agrees.`
+              : `Good move: the engine is happy with it. Most players at your level go ${mv} (${sh}).`
           );
           return true;
         }
@@ -459,12 +472,12 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
         setBMisses(n);
         if (n >= 2) {
           setBMove(branch.reply);
-          setBNote(`The move here is ${mv}, played in ${sh} of games here at your level.`);
+          setBNote(`The usual answer is ${mv}: ${sh} of players at your level choose it.`);
         } else
           setBNote(
             branch.ok.includes(played.san)
-              ? `${played.san} is playable, the engine says, but it is rare here at your level. Try again.`
-              : `The engine rates ${played.san} clearly lower here. Try again.`
+              ? `${played.san} is fine by the engine, but rare at your level. Look for the usual answer.`
+              : `The engine doesn't like ${played.san} here. Have another go.`
           );
         return false;
       }
@@ -490,7 +503,7 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
           to: want.slice(2, 4),
           promotion: want[4],
         }).san;
-        setPNote(n >= 2 ? `The best move is ${hint}.` : 'Not quite. Try again.');
+        setPNote(n >= 2 ? `The best move is ${hint}.` : 'Not quite. Have another go.');
         return false;
       }
       return false;
@@ -634,8 +647,8 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
             {bands && ply === 0 && !playing && paused === null && (
               <>
                 <p>
-                  Watch the line as <strong>{sideName(side)}</strong>. It stops where your opponents
-                  at <strong>{levelText}</strong> split.
+                  We&apos;ll play the line through as <strong>{sideName(side)}</strong>, pausing
+                  wherever players at <strong>{levelText}</strong> tend to go different ways.
                 </p>
                 <div className={styles.row}>
                   <button type="button" className={styles.primary} onClick={restartWatch}>
@@ -659,11 +672,11 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
             {!playing && paused !== null && paused < moves.length && (
               <>
                 <p>
-                  <strong>{opp} has a choice here.</strong> What your opponents at {levelText} play:
+                  <strong>{opp} has a real choice here.</strong> What players at {levelText} go for:
                 </p>
                 <Bars data={rowsAt(paused)} line={moves[paused]} mover={moverAt(paused)} />
                 <p className={styles.muted}>
-                  This line follows {moveLabel(paused, moves[paused])}.
+                  This line carries on with {moveLabel(paused, moves[paused])}.
                 </p>
                 <button type="button" className={styles.primary} onClick={resume}>
                   Continue
@@ -673,15 +686,15 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
             {!playing && paused === moves.length && (
               <>
                 <p>
-                  <strong>The line ends here.</strong>
+                  <strong>That&apos;s the line.</strong>
                   {endRows.length > 0
-                    ? ` What ${sideName(moverAt(moves.length))} plays next at ${levelText}:`
+                    ? ` From here, ${sideName(moverAt(moves.length))} at ${levelText} usually goes:`
                     : ''}
                 </p>
                 {endRows.length > 0 && <Bars data={endRows} mover={moverAt(moves.length)} />}
                 <div className={styles.row}>
                   <button type="button" className={styles.primary} onClick={startMemory}>
-                    Your turn: play it from memory →
+                    Now you play it →
                   </button>
                   <button type="button" className={styles.ghost} onClick={restartWatch}>
                     Watch again
@@ -697,10 +710,10 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
             {memPly < moves.length || rewindTo !== null ? (
               <p>
                 {pass === 'whole' ? (
-                  <>The whole line, once through. {opp} answers by the line.</>
+                  <>The whole line in one go. We&apos;ll play {opp}&apos;s moves.</>
                 ) : (
                   <>
-                    Play {sideName(side)}&apos;s moves. {opp} answers by the line.
+                    Play {sideName(side)}&apos;s moves from memory. We&apos;ll play {opp}&apos;s.
                   </>
                 )}
                 <span className={styles.muted}>
@@ -716,15 +729,15 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
               <p>
                 <strong>
                   {repeats === 0
-                    ? 'You played the line from memory, first time.'
+                    ? 'Spot on: the whole line from memory, first go.'
                     : wholeMisses === 0
-                      ? `You played the line from memory${parts.length > 1 ? ', once through' : ''}.`
-                      : `You played the line through, with ${wholeMisses} ${wholeMisses === 1 ? 'move' : 'moves'} to look at again.`}
+                      ? `Done: the whole line from memory${parts.length > 1 ? ', in one go' : ''}.`
+                      : `Done: the whole line clean, after going back over ${wholeMisses} ${wholeMisses === 1 ? 'slip' : 'slips'}.`}
                 </strong>
                 {repeats > 0 && (
                   <span className={styles.muted}>
                     {' '}
-                    {repeats} {repeats === 1 ? 'part' : 'parts'} repeated on the way.
+                    {repeats} {repeats === 1 ? 'part' : 'parts'} needed another go.
                   </span>
                 )}
               </p>
@@ -761,8 +774,9 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
                   {puzzleSet === null || branchSet === null
                     ? 'Getting the test ready…'
                     : branches.length + puzzles.length > 0
-                      ? `Test it: ${[
-                          branches.length > 0 && `${branches.length} off the line`,
+                      ? `Test yourself: ${[
+                          branches.length > 0 &&
+                            `${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
                           puzzles.length > 0 &&
                             `${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'}`,
                         ]
@@ -771,7 +785,7 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
                       : 'Finish'}
                 </button>
                 <button type="button" className={styles.ghost} onClick={startMemory}>
-                  Again
+                  Play it again
                 </button>
               </div>
             )}
@@ -781,18 +795,18 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
         {stage === 'branches' && branch && (
           <>
             <p className={styles.muted}>
-              Off the line {bIndex + 1} of {branches.length}
+              Surprise {bIndex + 1} of {branches.length}
             </p>
             {!bShown ? (
               <p>Back to move {Math.floor(branch.ply / 2) + 1}…</p>
             ) : (
               <p>
                 <strong>
-                  {opp} leaves the line: {moveLabel(branch.ply, branch.dev)} instead of{' '}
-                  {moveLabel(branch.ply, moves[branch.ply])}.
+                  What if {opp} plays {moveLabel(branch.ply, branch.dev)} instead of{' '}
+                  {moveLabel(branch.ply, moves[branch.ply])}?
                 </strong>{' '}
-                It is played in {pct(branch.devShare)} of games here at your level.
-                {!bDone && ' What do you play?'}
+                {pct(branch.devShare)} of players at your level do.
+                {!bDone && " What's your move?"}
               </p>
             )}
             {bNote && <p className={bDone ? undefined : styles.note}>{bNote}</p>}
@@ -816,21 +830,21 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
             </p>
             {!puzzleDone && pStep === 0 && (
               <p>
-                {puzzleSide && sideName(puzzleSide === 'white' ? 'black' : 'white')} is about to
-                make a mistake…
+                {puzzleSide && sideName(puzzleSide === 'white' ? 'black' : 'white')} is about to go
+                wrong…
               </p>
             )}
             {!puzzleDone && pStep > 0 && puzzleSide && (
               <p>
-                <strong>{sideName(puzzleSide)} to move.</strong> The last move was a mistake: find
-                the best reply.
+                <strong>Your move as {sideName(puzzleSide)}.</strong> That was a mistake. How do you
+                punish it?
               </p>
             )}
             {pNote && <p className={styles.note}>{pNote}</p>}
             {puzzleDone && (
               <>
                 <p>
-                  <strong>Solved.</strong>
+                  <strong>Solved!</strong>
                 </p>
                 <button type="button" className={styles.primary} onClick={nextPuzzle}>
                   {pIndex + 1 < puzzles.length ? 'Next puzzle →' : 'Finish'}
@@ -854,12 +868,13 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
         {stage === 'done' && (
           <>
             <p>
-              <strong>Session done.</strong> You watched the line and played it from memory
-              {branches.length > 0 && `, found ${bGood} of ${branches.length} replies off the line`}
+              <strong>That&apos;s the session.</strong> You learned the line
+              {branches.length > 0 &&
+                `, found ${bGood} of ${branches.length} answers when they left it`}
               {puzzles.length > 0 && `, solved ${solved} of ${puzzles.length} puzzles`}.
             </p>
             {branches.length + puzzles.length === 0 && (
-              <p className={styles.muted}>No test fits this line closely enough yet.</p>
+              <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
             )}
             <div className={styles.row}>
               <button

@@ -128,16 +128,16 @@ describe('PlayThrough (experiment prototype)', () => {
 
   it('pauses where the opponents split, then shows what comes next at the end', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
+    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
     fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
     await tick(5000);
-    expect(screen.getByText(/White has a choice here/)).toBeTruthy();
-    expect(screen.getByText('This line follows 2.d4.')).toBeTruthy();
+    expect(screen.getByText(/White has a real choice here/)).toBeTruthy();
+    expect(screen.getByText('This line carries on with 2.d4.')).toBeTruthy();
     expect(screen.getByText('40%')).toBeTruthy(); // of all 10,000 games, not of the top moves
     expect(screen.getAllByText('White wins 48%')).toHaveLength(3);
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
     await tick(5000);
-    expect(screen.getByText(/The line ends here/)).toBeTruthy();
+    expect(screen.getByText(/That's the line/)).toBeTruthy();
     expect(screen.getByText('Bf5')).toBeTruthy();
     expect(position).toBe(CARO_FEN);
   });
@@ -145,24 +145,24 @@ describe('PlayThrough (experiment prototype)', () => {
   it('plays the line from memory, naming the move after a second miss', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     await watchToTheEnd();
-    fireEvent.click(screen.getByRole('button', { name: /Your turn/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     await tick(600); // White's 1.e4 plays itself
     expect(drop('e7', 'e5')).toBe(false);
-    expect(screen.getByText('e5 is not this line. Try again.')).toBeTruthy();
+    expect(screen.getByText("e5 isn't this line. Have another go.")).toBeTruthy();
     expect(drop('e7', 'e6')).toBe(false);
-    expect(screen.getByText('The line plays 1...c6.')).toBeTruthy();
+    expect(screen.getByText('The move here is 1...c6. Play it to carry on.')).toBeTruthy();
     expect(drop('c7', 'c6')).toBe(true);
     await tick(600);
     expect(drop('d7', 'd5')).toBe(true);
     // A miss means the part again, from the start, until it is clean.
-    expect(screen.getByText('Again from the start, until it is clean.')).toBeTruthy();
+    expect(screen.getByText("Once more from the start, until it's clean.")).toBeTruthy();
     await tick(1800);
     expect(drop('c7', 'c6')).toBe(true);
     await tick(600);
     expect(drop('d7', 'd5')).toBe(true);
     await tick(600);
-    expect(screen.getByText('You played the line from memory.')).toBeTruthy();
-    expect(screen.getByText(/1 part repeated on the way/)).toBeTruthy();
+    expect(screen.getByText('Done: the whole line from memory.')).toBeTruthy();
+    expect(screen.getByText(/1 part needed another go/)).toBeTruthy();
   });
 
   it('repeats only the part with a miss, then plays the whole line once through', async () => {
@@ -177,7 +177,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount('Italian Game: Center Attack', fensOf(moves)[10], moves);
     await watchToTheEnd();
     await tick(6000); // ten plies take longer than the Caro's five
-    fireEvent.click(screen.getByRole('button', { name: /Your turn/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     expect(screen.getByText(/Part 1 of 2 · Move 1 of 5/)).toBeTruthy();
     for (const [f, t] of white.slice(0, 3)) {
       expect(drop(f, t)).toBe(true);
@@ -188,21 +188,75 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('c2', 'c3')).toBe(true);
     await tick(600);
     expect(drop('d2', 'd4')).toBe(true);
-    expect(screen.getByText('Part 2 again, until it is clean.')).toBeTruthy();
+    expect(screen.getByText("Part 2 again, until it's clean.")).toBeTruthy();
     await tick(1800); // back to the position before 2...Nc6, which replays
     expect(position).toBe(fensOf(moves)[4]);
     for (const [f, t] of white.slice(2)) {
       expect(drop(f, t)).toBe(true);
       await tick(600);
     }
-    expect(screen.getByText('Every part is clean. Now the whole line, once through.')).toBeTruthy();
+    expect(screen.getByText('Every part is clean. Now the whole line in one go.')).toBeTruthy();
     await tick(1800);
     expect(position).toBe(fensOf(moves)[0]);
     for (const [f, t] of white) {
       expect(drop(f, t)).toBe(true);
       await tick(600);
     }
-    expect(screen.getByText('You played the line from memory, once through.')).toBeTruthy();
+    expect(screen.getByText('Done: the whole line from memory, in one go.')).toBeTruthy();
+  });
+
+  it('sends a slip in the once-through back to its part, then once through again', async () => {
+    const moves = ['e4', 'e5', 'Nf3', 'Nc6', 'Bc4', 'Bc5', 'c3', 'Nf6', 'd4', 'exd4'];
+    const white = [
+      ['e2', 'e4'],
+      ['g1', 'f3'],
+      ['f1', 'c4'],
+      ['c2', 'c3'],
+      ['d2', 'd4'],
+    ];
+    await mount('Italian Game: Center Attack', fensOf(moves)[10], moves);
+    await watchToTheEnd();
+    await tick(6000);
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    // A miss in part 1 makes the parts pass end in a once-through.
+    expect(drop('d2', 'd3')).toBe(false);
+    for (const [f, t] of white.slice(0, 2)) {
+      expect(drop(f, t)).toBe(true);
+      await tick(600);
+    }
+    await tick(1800); // part 1 again
+    for (const [f, t] of white) {
+      expect(drop(f, t)).toBe(true);
+      await tick(600);
+    }
+    expect(screen.getByText('Every part is clean. Now the whole line in one go.')).toBeTruthy();
+    await tick(1800);
+    // The once-through: a slip on 4.c3 sends you back to part 2.
+    for (const [f, t] of white.slice(0, 3)) {
+      expect(drop(f, t)).toBe(true);
+      await tick(600);
+    }
+    expect(drop('d2', 'd3')).toBe(false);
+    expect(drop('c2', 'c3')).toBe(true);
+    await tick(600);
+    expect(drop('d2', 'd4')).toBe(true);
+    expect(screen.getByText("Part 2 again, until it's clean.")).toBeTruthy();
+    await tick(1800);
+    expect(position).toBe(fensOf(moves)[4]);
+    for (const [f, t] of white.slice(2)) {
+      expect(drop(f, t)).toBe(true);
+      await tick(600);
+    }
+    expect(screen.getByText('Got it. Now the whole line again, from the top.')).toBeTruthy();
+    await tick(1800);
+    expect(position).toBe(fensOf(moves)[0]);
+    for (const [f, t] of white) {
+      expect(drop(f, t)).toBe(true);
+      await tick(600);
+    }
+    expect(
+      screen.getByText('Done: the whole line clean, after going back over 1 slip.')
+    ).toBeTruthy();
   });
 
   it('says when a miss is a move many players at this level play', async () => {
@@ -210,69 +264,69 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount('Italian Game', fensOf(moves)[6], moves);
     await watchToTheEnd();
     await tick(3000);
-    fireEvent.click(screen.getByRole('button', { name: /Your turn/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     expect(drop('a2', 'a3')).toBe(false); // 2,000 of 10,000 games in the mock
     expect(
       screen.getByText(
-        'a3 is played in 20% of games here at your level, but it is another line. Try again.'
+        "Lots of players go a3 here (20% at your level), but that's a different line. Have another go."
       )
     ).toBeTruthy();
     expect(drop('h2', 'h3')).toBe(false);
-    expect(screen.getByText('The line plays 1.e4.')).toBeTruthy();
+    expect(screen.getByText('The move here is 1.e4. Play it to carry on.')).toBeTruthy();
   });
 
   it('ends at once through when the first pass is clean', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     await watchToTheEnd();
-    fireEvent.click(screen.getByRole('button', { name: /Your turn/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     await tick(600);
     drop('c7', 'c6');
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    expect(screen.getByText('You played the line from memory, first time.')).toBeTruthy();
+    expect(screen.getByText('Spot on: the whole line from memory, first go.')).toBeTruthy();
   });
 
   it('runs the variation puzzles after memory and counts the solved ones', async () => {
     const puzzles = PUZZLES[CARO_FEN].black; // the Caro-Kann learner is Black
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     await watchToTheEnd();
-    fireEvent.click(screen.getByRole('button', { name: /Your turn/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     await tick(600);
     drop('c7', 'c6');
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    fireEvent.click(screen.getByRole('button', { name: 'Test it: 1 off the line, 3 puzzles →' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself: 1 surprise, 3 puzzles →' }));
     await tick(1200);
-    expect(screen.getByText(/White leaves the line: 2.Nf3 instead of 2.d4./)).toBeTruthy();
+    expect(screen.getByText(/What if White plays 2.Nf3 instead of 2.d4\?/)).toBeTruthy();
     expect(position).toBe(fensOf(['e4', 'c6', 'Nf3'])[3]);
     expect(drop('g7', 'g6')).toBe(false);
     expect(
       screen.getByText(
-        'g6 is playable, the engine says, but it is rare here at your level. Try again.'
+        'g6 is fine by the engine, but rare at your level. Look for the usual answer.'
       )
     ).toBeTruthy();
     expect(drop('d7', 'd5')).toBe(true);
     expect(
       screen.getByText(
-        'Yes. 2...d5 is played in 60% of games here at your level, and the engine rates it sound.'
+        'Yes! 2...d5: 60% of players at your level choose it, and the engine agrees.'
       )
     ).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
     for (const p of puzzles) {
       await tick(900);
-      expect(screen.getByText(/The last move was a mistake/)).toBeTruthy();
+      expect(screen.getByText(/That was a mistake/)).toBeTruthy();
       expect(screen.getByText(/Lichess game in the Advance Variation/)).toBeTruthy();
       for (let j = 1; j < p.moves.length; j += 2) {
         expect(drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4))).toBe(true);
         await tick(600);
       }
-      expect(screen.getByText('Solved.')).toBeTruthy();
+      expect(screen.getByText('Solved!')).toBeTruthy();
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
     expect(
-      screen.getByText(/found 1 of 1 replies off the line, solved 3 of 3 puzzles/)
+      screen.getByText(/found 1 of 1 answers when they left it, solved 3 of 3 puzzles/)
     ).toBeTruthy();
   });
 
@@ -282,15 +336,15 @@ describe('PlayThrough (experiment prototype)', () => {
     moves.forEach((m) => g.move(m));
     await mount('Caro-Kann Defense: Main Line', g.fen(), moves);
     await watchToTheEnd();
-    fireEvent.click(screen.getByRole('button', { name: /Your turn/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     await tick(600);
     drop('c7', 'c6');
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
     fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
-    expect(screen.getByText(/You watched the line and played it from memory\./)).toBeTruthy();
-    expect(screen.getByText(/No test fits this line/)).toBeTruthy();
+    expect(screen.getByText(/You learned the line\./)).toBeTruthy();
+    expect(screen.getByText(/We don't have a good test for this line/)).toBeTruthy();
   });
 
   it.each([
@@ -301,7 +355,7 @@ describe('PlayThrough (experiment prototype)', () => {
   ])('picks the side from the name: %s → %s', async (name, side) => {
     const moves = ['e4', 'e5', 'Nf3'];
     await mount(name, fensOf(moves)[3], moves);
-    expect(screen.getByText(/Watch the line as/).textContent).toContain(side);
+    expect(screen.getByText(/play the line through as/).textContent).toContain(side);
   });
 
   it('shows the line move at a pause even when it is not in the top three', async () => {
@@ -341,7 +395,7 @@ describe('PlayThrough (experiment prototype)', () => {
     });
     fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
     await tick(3000);
-    expect(screen.getByText('This line follows 2.h4.')).toBeTruthy();
+    expect(screen.getByText('This line carries on with 2.h4.')).toBeTruthy();
     expect(screen.getByText('h4')).toBeTruthy();
     expect(screen.getByText('3%')).toBeTruthy();
   });
@@ -349,8 +403,8 @@ describe('PlayThrough (experiment prototype)', () => {
   it('plays White by default for a White opening, and can switch sides', async () => {
     const moves = ['e4', 'e5', 'Nf3'];
     await mount("King's Knight Opening", fensOf(moves)[3], moves);
-    expect(screen.getByText(/Watch the line as/).textContent).toContain('White');
+    expect(screen.getByText(/play the line through as/).textContent).toContain('White');
     fireEvent.click(screen.getByRole('button', { name: /Play as Black instead/ }));
-    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
+    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
   });
 });

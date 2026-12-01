@@ -26,3 +26,14 @@ teach one move. What a learner of an opening actually has to know is a small
 choices. `tree.js` counted it at 1400: Caro-Kann 8 positions, French 12, QGD
 15, KID 21, Italian 7 (as deep as the shards go). That points to idea 35, not
 to chapters.
+
+## The Caro-Kann tree at 1400, read (`print-tree.js`, `caro-tree-1400.txt`)
+
+It is real theory: 2...d5; 3...Bf5 and 4...e6 against the Advance; 3...cxd5 and
+4...Nc6 in the Exchange; 3...dxe4 and 4...Bf5 against 3.Nc3. The learner's move
+is the most played one, and here it is also the book move. **Where it breaks:**
+opponent moves with no answer, because the shards end there: the Panov (4.c4,
+16% after the Exchange), 4.Bd3 against the Advance (22%) and in the Exchange,
+and the whole 2.Nf3 branch after 2...d5 (30% of games). A drill would leave the
+learner facing a move it never taught. Filling those holes needs the named
+lines' moves where the stats stop (the ECO tree has the Panov), or the explorer.

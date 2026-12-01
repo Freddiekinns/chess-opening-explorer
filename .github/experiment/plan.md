@@ -12,18 +12,21 @@ and more often, Practice opens it, warmer copy) and compared six directions in
 `gates/directions.md` (pick: A now, the tree B next).
 
 1. **Owner replies first:** questions 12 and 13 (and 11).
-2. **Gate C plan as a file** (`gates/gate-c-plan.md`): three PRs — the route
-   and flag; the component; the data files with their generators under
-   `tools/` (puzzles per level, surprises per level, engine filter), documented
-   as a data step. Split the puzzle files per family (they are 0.4–0.8 MB).
-   Keep the old practice as a "just play the moves" link.
-3. **Puzzles between parts** (critic): one puzzle after part 1 instead of all
-   at the end, if the owner's next phone test still finds them rare.
-4. ~~Idea 35 without the data run~~: settled on night 12. A hole is a position
+2. **Add the per-level surprises to #252** with the next push
+   (`spikes/16-off-the-line/band/`, three files to `packages/web/public/lab/`),
+   with any owner-requested change. Check the counts on the preview.
+3. **Gate C plan as a file** (`gates/gate-c-plan.md`): three PRs — the route and
+   flag; the component; the data files with their generators under `tools/`
+   (puzzles per level, surprises per level, engine filter), documented as a data
+   step. Split the puzzle files per family (they are 0.4–0.8 MB). Keep the old
+   practice as a "just play the moves" link.
+4. **Puzzles between parts** (critic): one puzzle after part 1 instead of all at
+   the end, if the owner's next phone test still finds them rare.
+5. ~~Idea 35 without the data run~~: settled on night 12. A hole is a position
    with no stats by definition, so there is no "players at your level go X" to
    show there; the tree either ends with "your book ends here" or waits on the
    data run (question 13).
-5. `[local]` Search Console: do people search "how to beat the London"? Decides
+6. `[local]` Search Console: do people search "how to beat the London"? Decides
    D (idea 33).
 
 ## Later

@@ -13,14 +13,14 @@ behind Practice rather than on a page of its own.
 
 ## The directions
 
-| Direction | Who, when | Tested tonight | Verdict |
-| --- | --- | --- | --- |
-| **A. Play-through behind Practice** (Gate B) | Anyone on an opening page who wants to learn the line | Your two phone tests; Revision 2 (`gate-b.md`) | **Pick.** Ready to plan Gate C |
-| **B. Your opening as a tree** (idea 35) | Someone who has picked an opening: "the Caro-Kann at your level is 8 positions" | Built from the stats for 10 families (`spikes/19`); a clickable spike (`spikes/21`) | **Promising, next.** Needs a data run to fill holes |
-| C. Your lines (idea 29) | A player who links their Lichess or Chess.com name | 300 real club players' games (`spikes/18`) | Small: a link from Analyse, later |
-| D. "How do I beat the London?" (idea 33) | After a loss | Site search on the local API (`ideas.md`, 33) | Real gap, but it is search and Google, not a new feature |
-| E. Course in chapters (idea 30) | The "free chess book" | Named lines as chapters | **Killed**, became B |
-| F. The line you keep leaving (deviation trainer) | Same as C | Same 300 players | **Not supported**: a habit or a misconception, not forgetting; needs the engine to say which |
+| Direction                                        | Who, when                                                                       | Tested tonight                                                                      | Verdict                                                                                      |
+| ------------------------------------------------ | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| **A. Play-through behind Practice** (Gate B)     | Anyone on an opening page who wants to learn the line                           | Your two phone tests; Revision 2 (`gate-b.md`)                                      | **Pick.** Ready to plan Gate C                                                               |
+| **B. Your opening as a tree** (idea 35)          | Someone who has picked an opening: "the Caro-Kann at your level is 8 positions" | Built from the stats for 10 families (`spikes/19`); a clickable spike (`spikes/21`) | **Promising, next.** Needs a data run to fill holes                                          |
+| C. Your lines (idea 29)                          | A player who links their Lichess or Chess.com name                              | 300 real club players' games (`spikes/18`)                                          | Small: a link from Analyse, later                                                            |
+| D. "How do I beat the London?" (idea 33)         | After a loss                                                                    | Site search on the local API (`ideas.md`, 33)                                       | Real gap, but it is search and Google, not a new feature                                     |
+| E. Course in chapters (idea 30)                  | The "free chess book"                                                           | Named lines as chapters                                                             | **Killed**, became B                                                                         |
+| F. The line you keep leaving (deviation trainer) | Same as C                                                                       | Same 300 players                                                                    | **Not supported**: a habit or a misconception, not forgetting; needs the engine to say which |
 
 ## What the tests showed
 
@@ -38,29 +38,30 @@ level does, until every position is clean. It reuses the play-through's board,
 drill and level.
 
 _Where it breaks:_ the edge. Our stats stop one move past the named lines, so
-the tree has about as many unanswered opponent moves as answers (Caro-Kann 8
-and 8: 4.Bd3 against the Advance, the whole 2.Nf3 branch). The named lines fill
-only 0–2 a family. Filling them needs the Lichess explorer through our proxy:
-about 1,200 calls for 30 families at four levels, ~50 minutes of its 25 a
-minute. That is a data run, so it is your call.
+the tree has about as many unanswered opponent moves as answers (Caro-Kann 8 and
+8: 4.Bd3 against the Advance, the whole 2.Nf3 branch). The named lines fill only
+0–2 a family. Filling them needs the Lichess explorer through our proxy: about
+1,200 calls for 30 families at four levels, ~50 minutes of its 25 a minute. That
+is a data run, so it is your call.
 
 **C and F. Your own games.** The deviation trainer we planned in July assumes a
 player keeps _forgetting_ a line at the same place. In ~3 hours of real Lichess
 games, 300 club players (1000–1800, about 23 games each): 211 do leave the book
 at the same place twice or more, at a median of move 2. But in 302 of 361 cases
 they play **the same move every time**: 1.d4 Nf6 2.Nc3 e6, seven games out of
-seven. Whatever that is, it isn't forgetting a line. It may be a fair choice
-or a misconception, and only an engine check on their move could say which, so
-"you keep going wrong here" can't be said from the games alone. What does hold: 84% of their games reach the end of one of our
-popular lines, and for 168 of 300 a 6+ move line comes up at least twice. So
-"your lines, each one a play-through" works, from the Analyse page that already
-fetches 500 games. It's a link, and 15 people a month use that page.
+seven. Whatever that is, it isn't forgetting a line. It may be a fair choice or
+a misconception, and only an engine check on their move could say which, so "you
+keep going wrong here" can't be said from the games alone. What does hold: 84%
+of their games reach the end of one of our popular lines, and for 168 of 300 a
+6+ move line comes up at least twice. So "your lines, each one a play-through"
+works, from the Analyse page that already fetches 500 games. It's a link, and 15
+people a month use that page.
 
 **D. "How do I beat the London?"** Our search returns nothing for "how to beat
-the london" or "how to play against caro kann", and "against london system"
-puts the Modern Defense second. The page and "Play as Black instead" already
-answer the question once you're there. Whether people search like this on
-Google is a Search Console question (`[local]`).
+the london" or "how to play against caro kann", and "against london system" puts
+the Modern Defense second. The page and "Play as Black instead" already answer
+the question once you're there. Whether people search like this on Google is a
+Search Console question (`[local]`).
 
 ## My recommendation
 
@@ -73,11 +74,11 @@ Google is a Search Console question (`[local]`).
 
 ## What I'm still unsure of
 
-- Whether B is better learning than A or just a bigger drill. A throwaway
-  spike (`spikes/21`, screenshots there) says the interaction works and feels
-  like a game, since the opponent decides where you go and dots show what's
-  left. But it took 12 short rounds to clear the Caro-Kann's 8 positions, and
-  most rounds ended on "your book ends here". So it's worth building only after
-  the holes are filled.
+- Whether B is better learning than A or just a bigger drill. A throwaway spike
+  (`spikes/21`, screenshots there) says the interaction works and feels like a
+  game, since the opponent decides where you go and dots show what's left. But
+  it took 12 short rounds to clear the Caro-Kann's 8 positions, and most rounds
+  ended on "your book ends here". So it's worth building only after the holes
+  are filled.
 - Whether learners want the tree at all, or arrive to look up one line. Search
   Console would say (`[local]`).

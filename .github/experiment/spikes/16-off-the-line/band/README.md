@@ -19,6 +19,7 @@ same reply, ply, deviation and share; `ok` and `top` differ on borderline moves
 (Stockfish with 4 threads is not deterministic: two runs on the same 15
 positions disagreed on 9). The committed 1400 file stays as it is.
 
-These three go into PR #252 as `packages/web/public/lab/
-play-through-branches-<band>.json` with the next push (not tonight's: a third
-Vercel build). The generators move to `tools/` at Gate C.
+These three go into PR #252 as
+`packages/web/public/lab/ play-through-branches-<band>.json` with the next push
+(not tonight's: a third Vercel build). The generators move to `tools/` at Gate
+C.

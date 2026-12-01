@@ -6,20 +6,20 @@ not answered by the next night. Answered ones move to **Decided** with the date.
 ## Open
 
 8. **Does "they leave the line" feel like the connected test you meant?**
-   (`gates/gate-b.md`, Revision 1.) The 2026-11-29 reply did not say; it is
-   now named "surprises" in the prototype and per level. _Meanwhile: kept, and
-   asked again inside question 12._
+   (`gates/gate-b.md`, Revision 1.) The 2026-11-29 reply did not say; it is now
+   named "surprises" in the prototype and per level. _Meanwhile: kept, and asked
+   again inside question 12._
 
-12. **Gate B, Revision 2: good enough to plan Gate C?** The play-through
-    behind Practice, as three small PRs behind the flag (`gates/gate-b.md`,
-    Revision 2; PR #252's preview). Also answers 8 (are "surprises" the
-    connected test) and 10. _Meanwhile: nights write the Gate C plan as a file
-    and build nothing for production._
+9. **Gate B, Revision 2: good enough to plan Gate C?** The play-through behind
+   Practice, as three small PRs behind the flag (`gates/gate-b.md`, Revision 2;
+   PR #252's preview). Also answers 8 (are "surprises" the connected test)
+   and 10. _Meanwhile: nights write the Gate C plan as a file and build nothing
+   for production._
 
-13. **After the play-through, which next: the opening as a tree (B) or "how do
-    I beat X" (D)?** (`gates/directions.md`.) And may a run fill the tree's
-    holes from the explorer through our proxy (~1,200 cached calls, ~50 minutes
-    at 25 a minute)? _Default: B, and no data run until you say yes._
+10. **After the play-through, which next: the opening as a tree (B) or "how do I
+    beat X" (D)?** (`gates/directions.md`.) And may a run fill the tree's holes
+    from the explorer through our proxy (~1,200 cached calls, ~50 minutes at 25
+    a minute)? _Default: B, and no data run until you say yes._
 
 11. **Is a re-test in a few days (local, no account) inside the 2026-11-10 "no
     trainer" decision?** It is the only one of the three return reasons that
@@ -27,16 +27,16 @@ not answered by the next night. Answered ones move to **Decided** with the date.
 
 ## Decided
 
-- 2026-11-29 19:27 UTC — **Gate B, second answer.** "I like the practice
-  mode." A miss in the final run "didn't reset or make me do it again": it
-  should make you do the same move more than once (answers question 9: back to
-  the part, not "1 move to look at again"). Puzzles too rare and, for the
-  owner, too easy: align them to the level the learner picked, kept in the
-  browser, and be "slightly more lenient on how often they appear". How would
-  it work in the real flow: "As part of the practice mode? Maybe as default."
-  Make the copy more human. "Come up with other ideas. Then we can compare
-  contrast and progress things." Night 12 built Revision 2 and widened ideas
-  28–34. (Owner, #249.)
+- 2026-11-29 19:27 UTC — **Gate B, second answer.** "I like the practice mode."
+  A miss in the final run "didn't reset or make me do it again": it should make
+  you do the same move more than once (answers question 9: back to the part, not
+  "1 move to look at again"). Puzzles too rare and, for the owner, too easy:
+  align them to the level the learner picked, kept in the browser, and be
+  "slightly more lenient on how often they appear". How would it work in the
+  real flow: "As part of the practice mode? Maybe as default." Make the copy
+  more human. "Come up with other ideas. Then we can compare contrast and
+  progress things." Night 12 built Revision 2 and widened ideas 28–34. (Owner,
+  #249.)
 
 - 2026-11-27 23:15 UTC — **Gate B, first answer.** "It's a fun feature, the
   memorisation is good." Better if a part you get wrong repeats until right,

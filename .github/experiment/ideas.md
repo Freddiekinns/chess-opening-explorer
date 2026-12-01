@@ -56,11 +56,11 @@ page reaches almost nobody.
   tonight:** 211 of 300 club players leave the book at the same place in 2+
   games, median ply 4, but in 302 of 361 cases with the same move every time.
   Not forgetting: a choice or a misconception, which only an engine check on
-  their move could tell apart (critic, same night). What holds: 84% of their games reach a
-  popular line's end, and a 6+ ply line recurs in 2+ of ~23 games for 168 of
-  300. Risk: Analyse's traffic (15 people a month).
-- **30. A course per family** — `testing` (`spikes/19`). "Learn the Caro-Kann
-  in N chapters": the opponent's main choices at your level, each chapter a
+  their move could tell apart (critic, same night). What holds: 84% of their
+  games reach a popular line's end, and a 6+ ply line recurs in 2+ of ~23 games
+  for 168 of 300. Risk: Analyse's traffic (15 people a month).
+- **30. A course per family** — `testing` (`spikes/19`). "Learn the Caro-Kann in
+  N chapters": the opponent's main choices at your level, each chapter a
   play-through, progress kept in the browser. The return reason is the next
   chapter. Tested: a tree from the stats (learner plays the top move, the
   opponent branches at 10%+) gives 5–22 chapters per family but only 2–4 learner
@@ -74,14 +74,14 @@ page reaches almost nobody.
   interaction. What a learner of the Caro-Kann must know is one move at each
   position against the opponent's real choices: 8 positions at 1400 (French 12,
   QGD 15, KID 21, Italian 7, as deep as the shards go). A session where the
-  opponent plays their moves in proportion to how often your level does, and
-  you answer, until every position is clean. The claim "the Caro-Kann at your
-  level is 8 positions" is itself the hook (was idea 13). Risk: the shards stop
-  at 2–4 learner moves; deeper needs the explorer proxy (25 req/min, cached),
-  which is a data run and needs the owner's yes. Measured (`spikes/19`, holes):
-  the tree has about as many holes as answers (Caro 8 and 8, KID 21 and 10),
-  and the named lines fill 0–2 a family. Free elsewhere with an account
-  (Chessbook, `research/05`); ours: no account, your level's real moves.
+  opponent plays their moves in proportion to how often your level does, and you
+  answer, until every position is clean. The claim "the Caro-Kann at your level
+  is 8 positions" is itself the hook (was idea 13). Risk: the shards stop at 2–4
+  learner moves; deeper needs the explorer proxy (25 req/min, cached), which is
+  a data run and needs the owner's yes. Measured (`spikes/19`, holes): the tree
+  has about as many holes as answers (Caro 8 and 8, KID 21 and 10), and the
+  named lines fill 0–2 a family. Free elsewhere with an account (Chessbook,
+  `research/05`); ours: no account, your level's real moves.
 - **31. A line a day** — `untested`. Two minutes, one line from your saved
   openings or your last session, a local streak. Risk: with no notification,
   nothing brings anyone back to see it; `/repertoire` has 5 people.
@@ -91,8 +91,8 @@ page reaches almost nobody.
 - **33. "What do I play against X?"** — `untested`. After a loss to the London:
   the play-through from the defender's side, the reply that scores at your level
   and the engine accepts. The page and "Play as Black instead" already do most
-  of it; the gap is finding the page. Tested (local API, night 12): "how to
-  beat the london" and "how to play against caro kann" return **no results**;
+  of it; the gap is finding the page. Tested (local API, night 12): "how to beat
+  the london" and "how to play against caro kann" return **no results**;
   "against london system" returns the Accelerated London, then the Modern
   Defense and Van't Kruijs. Site search is little used (10 starts a month), so
   what matters is Google's queries (`[local]`, Search Console).
@@ -107,8 +107,8 @@ page reaches almost nobody.
   reset or make me do it again"). Unit-tested; question 9 answered.
 - **22. Near puzzles** — per level and more often (`spikes/17`): rated for the
   saved level, a looser fit, lines of 3+ ply. Intermediate 656 of 2,340 lines
-  (was 364 of 1,592). About one looser puzzle in four looks far from the line
-  on long lines; short lines fit better (opening traps at moves 4–9).
+  (was 364 of 1,592). About one looser puzzle in four looks far from the line on
+  long lines; short lines fit better (opening traps at moves 4–9).
 
 ### Night 11 widening: drills (owner, Gate B reply, 2026-11-27)
 

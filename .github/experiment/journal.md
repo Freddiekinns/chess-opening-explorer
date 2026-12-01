@@ -38,13 +38,11 @@ Tested:
 - **Search** (idea 33): "how to beat the london" returns nothing.
 - **Critic (Opus):** ten findings. Fixed: rating windows backwards and
   overlapping, stale level after Start again, Masters, analytics, five untrue
-  copy lines, the parts label. Softened: spike 18's "killed" to "not
-  supported". Not fixed: puzzles only at the end; ~1 in 4 long-line puzzles a
-  stretch.
+  copy lines, the parts label. Softened: spike 18's "killed" to "not supported".
+  Not fixed: puzzles only at the end; ~1 in 4 long-line puzzles a stretch.
 
-Killed / promoted: 30 (chapters) killed into 35 (tree), promising; the
-deviation trainer's premise not supported; 29 (your lines) a later link; 33 a
-search gap.
+Killed / promoted: 30 (chapters) killed into 35 (tree), promising; the deviation
+trainer's premise not supported; 29 (your lines) a later link; 33 a search gap.
 
 New ideas: 28–35 (`ideas.md`).
 
@@ -56,6 +54,29 @@ Installed in the container only: chess.js 1.0.0, hyparquet 1.8.0 (scratchpad
 npm), Stockfish (apt, by the engine subagent), the Lichess puzzle parquet files
 (885 MB) and one Lichess game shard (1 GB), both CC0 from Hugging Face.
 `package.json` and the lockfile are unchanged.
+
+Builds: two. PR #252 once (commits 1dac6c4c, 28bfd473, d9219aa6), pushed before
+the per-level surprises files were ready so as not to need a third; and this
+state push. The surprises files are on this branch
+(`spikes/16-off-the-line/band/`) for #252's next push. `test:all` (1,279),
+`build`, Prettier and ESLint pass (Haiku verifier). No checkpoint push: two
+builds a night was the binding limit, and every piece was committed as it
+finished.
+
+Next: `plan.md`. Undone tonight: the surprises files in #252 (a third build);
+the Gate C plan (waits on question 12, and the night was near the safety net);
+puzzles between parts (only if the owner's next test still finds them rare).
+
+Checkpoint: past ~80 main calls I carried on, because the critic's findings and
+the direction comparison were what the owner asked for and doable tonight.
+
+Stopped because: near the safety net (~170 main calls), and what is left needs
+the owner (questions 12, 13) or a third build.
+
+Cost: 01:01–01:47 UTC (46 minutes; ~38 of the engine subagent's minutes ran in
+the background). Main tool calls ~170. Subagents 4, ~186k tokens: Sonnet engine
+run (~67k), Opus critic (~89k), Haiku verifier (~15k), plus ~15k unattributed.
+Web: Hugging Face (3 puzzle parquet files, 1 game shard), the GitHub API.
 
 ## Night 11 — 2026-11-28 — the owner's Gate B reply answered: parts drill, "they leave the line", puzzles that look like the opening
 

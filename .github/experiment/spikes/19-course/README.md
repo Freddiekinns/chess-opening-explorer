@@ -11,3 +11,18 @@ and the leaves' "reach" is then unknown (printed 0%). The shards stop where the
 named tree stops (night 8), so a course has to be built from the named lines,
 ordered by reach, not grown from the stats. It is a wrapper over the
 play-through's "next line", not a new engine.
+
+## From the named lines (`chapters.js`, `chapters-1400.txt`)
+
+A family's top named lines by games at 1400, deeper lines absorbing their
+prefixes, as chapters in order. Per chapter, the learner's **new** moves beyond
+what earlier chapters taught: mostly **0–2**, median about 1. Sicilian:
+Bowdler, Smith-Morra, Closed, Alapin and McDonnell are each +0 for Black (only
+White's move differs). French: Paulsen, Queen's Knight, La Bourdonnais +0.
+
+So a course of separate chapters would replay the same trunk again and again to
+teach one move. What a learner of an opening actually has to know is a small
+**tree**: one move of their own at each position, against the opponent's real
+choices. `tree.js` counted it at 1400: Caro-Kann 8 positions, French 12, QGD
+15, KID 21, Italian 7 (as deep as the shards go). That points to idea 35, not
+to chapters.

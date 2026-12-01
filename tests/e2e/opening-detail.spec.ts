@@ -78,12 +78,13 @@ test.describe('opening detail', () => {
     await expect(page.getByRole('button', { name: 'Clear' })).toHaveCount(0);
   });
 
-  test('mobile opens nothing on load when the plans have references to tap', async ({ page }) => {
+  test('mobile shows one board above the plans, inviting a tap', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(`/opening/${encodeURIComponent(testOpenings[0].fen)}`);
 
     await expect(page.getByText('control the center and develop quickly')).toBeVisible();
-    await expect(page.getByRole('figure')).toHaveCount(0);
+    await expect(page.getByRole('figure')).toHaveCount(1);
+    await expect(page.getByRole('figure')).toContainText('Pick a move or square in the plans');
   });
 });
 

@@ -2,6 +2,61 @@
 
 Newest first. Template in `operating.md`.
 
+## Night 12 — 2026-12-01 — Revision 2 built from the owner's reply; six directions compared, the opening-as-a-tree is next
+
+Run date: Tuesday 01:00 UTC (Monday night). Owner (#249, 2026-11-29 19:27):
+likes the practice mode; a miss in the final run didn't reset; puzzles rare and
+easy, should follow the saved level; how does it fit the real flow ("as part of
+the practice mode? Maybe as default"); more human copy; other ideas to compare.
+Copied to `questions.md` (answers question 9).
+
+Plan: build every point of the reply on #252, test the puzzle changes where they
+would break (do looser puzzles still look like the opening?), widen beyond the
+drill and test the riskiest assumption of each new direction, compare them for
+the owner. Result that would change my mind: looser puzzles that stop looking
+like the opening; a direction that beats the play-through on the data.
+
+Tested:
+
+- **Drill** (#252): a slip in the once-through sends you back to its part until
+  clean, then the whole line again. New unit test; 16 component tests pass.
+- **Puzzles per level, more often** (`spikes/17`): night 11 capped every level
+  at ≤1600 and skipped lines under 6 ply. Now rated per level, a looser fit,
+  lines of 3+ ply, a fallback to the level below: 696–766 of 2,340 lines per
+  level (was 364 of 1,592). Contact sheets: ~9 of 12 looser puzzles still read
+  as the line; short lines fit better (opening traps at moves 4–9).
+- **Flow:** on previews, Practice opens the play-through (13 of 117 monthly
+  opening-page viewers press Practice; default-open would cover the other 104).
+  Level picker in Watch, saved as the site's level. Copy rewritten.
+- **Your games** (`spikes/18`, 300 club players, Lichess CC0 games on Hugging
+  Face): repeated off-book moves are the same move 302 of 361 times, so not
+  forgetting. 84% of their games reach a popular line's end.
+- **Course and tree** (`spikes/19`, `21`): chapters teach ~1 new move each
+  (killed); the opening as a tree is 7–21 positions per family at 1400, with
+  about as many holes where the stats end. A clickable spike works and feels
+  like a game, but most rounds end at a hole.
+- **Search** (idea 33): "how to beat the london" returns nothing.
+- **Critic (Opus):** ten findings. Fixed: rating windows backwards and
+  overlapping, stale level after Start again, Masters, analytics, five untrue
+  copy lines, the parts label. Softened: spike 18's "killed" to "not
+  supported". Not fixed: puzzles only at the end; ~1 in 4 long-line puzzles a
+  stretch.
+
+Killed / promoted: 30 (chapters) killed into 35 (tree), promising; the
+deviation trainer's premise not supported; 29 (your lines) a later link; 33 a
+search gap.
+
+New ideas: 28–35 (`ideas.md`).
+
+Assumed: puzzle rating windows (Beginner 800–1500, Intermediate 1500–1900,
+Advanced 1900–2300, Expert 2300+); Practice opens it rather than default-open;
+"All" levels get Intermediate puzzles and no surprises.
+
+Installed in the container only: chess.js 1.0.0, hyparquet 1.8.0 (scratchpad
+npm), Stockfish (apt, by the engine subagent), the Lichess puzzle parquet files
+(885 MB) and one Lichess game shard (1 GB), both CC0 from Hugging Face.
+`package.json` and the lockfile are unchanged.
+
 ## Night 11 — 2026-11-28 — the owner's Gate B reply answered: parts drill, "they leave the line", puzzles that look like the opening
 
 Run date: Saturday 01:00 UTC. That is Friday night: runs are Monday-to-Friday

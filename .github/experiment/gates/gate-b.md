@@ -12,8 +12,12 @@ press **Practice**: it now opens the play-through. Nothing opens by itself.
   first step (it's the site's own level, kept in your browser). Puzzles are
   rated for it: Intermediate gets 1500–1900, Advanced 1900–2300, Expert 2300+.
   If a line has fewer than three, it borrows from the level below. The fit is
-  looser and short lines are in, so **COVERAGE** (`spikes/17`).
-- **Surprises per level** (they leave the line): BRANCHES.
+  looser and short lines are in, so about **740 of 2,340 lines** get one at
+  each level, up from 364 of 1,592 (`spikes/17`). Intermediate puzzles now
+  average ~1580, up from ~1200.
+- **Surprises** (they leave the line) are still Intermediate only on the
+  preview. The other levels' files are being computed (Stockfish) and go in
+  with the next push, to keep to two builds a night.
 - **Copy:** rewritten to sound like a person ("Have another go", "What if
   White plays 3.e5 instead of 3.exd5?").
 

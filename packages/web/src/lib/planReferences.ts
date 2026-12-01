@@ -52,6 +52,12 @@ export interface PlanReference {
   kind: 'move' | 'route' | 'square' | 'piece';
   status: ReferenceStatus;
   arrows: PlanArrow[];
+  /**
+   * The plan's earlier moves this one follows: ones it needs ("g3" before
+   * "Bg2"), the capture it answers, or ones the text puts first ("...Nc6
+   * followed by ...d6"). Drawn fainter, before the reference's own arrows.
+   */
+  before: PlanArrow[];
   highlight: string[];
   rings: string[];
   /** Plain English, for the caption under the diagram. */
@@ -74,6 +80,7 @@ const ROUTE_STEP = `(?:[KQRBN][a-h]?[1-8]?x?)?${SQ}`;
 const TOKEN = new RegExp(
   '(?<![A-Za-z0-9])(?:' +
     [
+      `(?<fianchetto>[Ff]ianchetto(?:e[sd]|ing|s)?)`,
       `(?<breakSq>${SQ})[- ]pawn[- ](?:break|push|advance|lever|thrust|storm)s?(?![A-Za-z])`,
       `(?<pieceSq>${SQ})[- ](?<pieceName>bishop|knight|rook|queen|king|pawn)(?![A-Za-z])`,
       `(?<square>${SQ})[- ](?:squares?|outposts?)(?![A-Za-z])`,
@@ -96,6 +103,9 @@ const NAMED_SIDE =
 /** What separates items of a list: ", ", " and ", " or ", ", and ". */
 const LIST_GAP = /^\s*(?:,|\/|and|or|,\s*(?:and|or))\s*$/;
 
+/** What puts one move after another in the text: "...Nc6 followed by ...d6". */
+const FOLLOWS = /^\s*,?\s*(?:(?:and\s+)?then|followed\s+by|before)\s+$/i;
+
 /** A move number just before a token: "6.", "12...". */
 const MOVE_NUMBER = /\b\d+\.(?:\.\.)?\s*$/;
 
@@ -116,6 +126,56 @@ const PIECE_BY_NAME: Record<string, PieceSymbol> = {
   king: 'k',
 };
 const COLOUR_NAME: Record<Color, string> = { w: 'White', b: 'Black' };
+
+type Step = string | { from: string; to: string };
+
+/** An accepted move of the plan, as a later one may need to show it. */
+interface LeadIn {
+  text: string;
+  arrows: PlanArrow[];
+}
+
+/** "g3", "g3 and Bg2", "c4, g3 and Bg2". */
+function listOf(items: string[]): string {
+  return items.length < 2
+    ? (items[0] ?? '')
+    : `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`;
+}
+
+/** Gives a reference the moves it follows, and says so in its caption. */
+function withLeadIn<T extends PlanReference>(ref: T, leads: LeadIn[]): T {
+  if (!leads.length) return ref;
+  const description = ref.description.replace(/, once the earlier moves are made$/, '');
+  return {
+    ...ref,
+    before: leads.flatMap((l) => l.arrows),
+    description: `${description}, after ${listOf(leads.map((l) => l.text))}`,
+  };
+}
+
+/** Which wing a fianchetto is on, from the words around it, or null if unsaid. */
+function fianchettoWing(colour: Color, before: string, after: string): 'g' | 'b' | null {
+  const near = after.split(/[,.;:]|\s(?:and|then|while|but)\s/)[0].slice(0, 40);
+  const lead =
+    before
+      .split(/[,.;:]/)
+      .pop()
+      ?.slice(-24) ?? '';
+  for (const text of [near, lead]) {
+    const wings = new Set<'g' | 'b'>();
+    if (/\bking(?:'s|side|-side)/i.test(text)) wings.add('g');
+    if (/\bqueen(?:'s|side|-side)/i.test(text)) wings.add('b');
+    const shade = /\b(light|dark)-squared/i.exec(text)?.[1]?.toLowerCase();
+    // White's king's bishop is light-squared, Black's is dark-squared.
+    if (shade) wings.add((shade === 'light') === (colour === 'w') ? 'g' : 'b');
+    for (const m of text.matchAll(/(?:\bB|\bto\s+)([bg])([27])\b/g)) {
+      if (m[2] === (colour === 'w' ? '2' : '7')) wings.add(m[1] as 'g' | 'b');
+    }
+    if (wings.size > 1) return null;
+    if (wings.size === 1) return [...wings][0];
+  }
+  return null;
+}
 
 /** A board with `colour` to move, or null if the position won't allow it. */
 function boardFor(fen: string, colour: Color): Chess | null {
@@ -162,6 +222,7 @@ function invalid(text: string, kind: PlanReference['kind'], reason: string): Pla
     kind,
     status: 'invalid',
     arrows: [],
+    before: [],
     highlight: [],
     rings: [],
     description: '',
@@ -198,6 +259,155 @@ class PlanReader {
 
   /** The board just after the last accepted move, before the turn was handed back. */
   private lastMove: { board: Chess; colour: Color } | null = null;
+
+  /** Each side's accepted moves so far, in the plan's order. */
+  private played = new Map<Color, (LeadIn & { steps: Step[] })[]>();
+
+  /** Who makes each accepted reference, and what it already follows. */
+  private made = new Map<PlanReference, { colour: Color; leads: LeadIn[] }>();
+
+  colourOf(ref: PlanReference): Color | null {
+    return this.made.get(ref)?.colour ?? null;
+  }
+
+  leadsOf(ref: PlanReference): LeadIn[] {
+    return this.made.get(ref)?.leads ?? [];
+  }
+
+  /** Records an accepted reference, so later ones can show it as a lead-in. */
+  private remember(ref: PlanReference, colour: Color, leads: LeadIn[] = []): PlanReference {
+    const result = withLeadIn(ref, leads);
+    this.made.set(result, { colour, leads });
+    const list = this.played.get(colour) ?? [];
+    list.push({
+      text: ref.text,
+      arrows: ref.arrows,
+      steps: ref.arrows.map(({ from, to }) => ({ from, to })),
+    });
+    this.played.set(colour, list);
+    return result;
+  }
+
+  /** The same reference, following other moves: "...d6" after "...Nc6 followed by". */
+  follow(ref: PlanReference, leads: LeadIn[]): PlanReference {
+    const colour = this.colourOf(ref);
+    if (!colour || !leads.length) return ref;
+    const result = withLeadIn(ref, leads);
+    this.made.set(result, { colour, leads });
+    return result;
+  }
+
+  /** Whether `move` can be played once the given earlier moves are. */
+  private playableAfter(colour: Color, earlier: { steps: Step[] }[], move: Step): boolean {
+    const board = boardFor(this.fen, colour);
+    if (!board) return false;
+    for (const entry of earlier) {
+      for (const step of entry.steps) {
+        if (!tryMove(board, step)) break;
+        keepTurn(board, colour);
+        if (board.turn() !== colour) board.undo();
+      }
+    }
+    return tryMove(board, move) !== null;
+  }
+
+  /**
+   * The earlier moves a move only possible later depends on: each one that,
+   * left out, leaves it unplayable. When none is needed on its own (either of
+   * two would do), all of them.
+   */
+  private leadIn(colour: Color, move: Step): LeadIn[] {
+    const earlier = this.played.get(colour) ?? [];
+    if (!earlier.length || !this.playableAfter(colour, earlier, move)) return [];
+    const needed = earlier.filter(
+      (_, i) =>
+        !this.playableAfter(
+          colour,
+          earlier.filter((__, j) => j !== i),
+          move
+        )
+    );
+    return (needed.length ? needed : earlier).map(({ text, arrows }) => ({ text, arrows }));
+  }
+
+  /**
+   * "Fianchetto the king's bishop": the knight's-pawn up one and the bishop
+   * onto the long diagonal, or the bishop already there. Null when the wing
+   * isn't said or the fianchetto can't happen, so the word stays plain text
+   * rather than counting as a failed reference.
+   */
+  fianchetto(text: string, before: string, after: string): PlanReference | null {
+    const colour: Color | null = this.side === 'white' ? 'w' : this.side === 'black' ? 'b' : null;
+    if (!colour) return null;
+    const home = colour === 'w' ? '1' : '8';
+    const [pawnRank, upRank] = colour === 'w' ? ['2', '3'] : ['7', '6'];
+    const board = this.sim(colour);
+    if (!board) return null;
+    const ownBishop = (sq: string) => {
+      const p = board.get(sq as Square);
+      return p?.type === 'b' && p.color === colour;
+    };
+
+    let wing = fianchettoWing(colour, before, after);
+    if (!wing && /ed$/i.test(text)) {
+      // "the fianchettoed bishop": the one already there, if only one is.
+      const there = (['g', 'b'] as const).filter((f) => ownBishop(`${f}${pawnRank}`));
+      if (there.length === 1) wing = there[0];
+    }
+    if (!wing) return null;
+
+    const target = `${wing}${pawnRank}`;
+    if (ownBishop(target)) {
+      return {
+        text,
+        kind: 'piece',
+        status: 'on-board',
+        arrows: [],
+        before: [],
+        highlight: [],
+        rings: [target],
+        description: `The ${COLOUR_NAME[colour]} bishop fianchettoed on ${target}`,
+      };
+    }
+    const bishopFrom = `${wing === 'g' ? 'f' : 'c'}${home}`;
+    if (!ownBishop(bishopFrom)) return null;
+
+    const trial = new Chess(board.fen());
+    const steps: { from: string; to: string }[] = [];
+    const pawn = trial.get(target as Square);
+    if (pawn?.type === 'p' && pawn.color === colour)
+      steps.push({ from: target, to: `${wing}${upRank}` });
+    steps.push({ from: bishopFrom, to: target });
+    for (const step of steps) {
+      if (!tryMove(trial, step)) return null;
+      keepTurn(trial, colour);
+      if (trial.turn() !== colour) return null;
+    }
+
+    const arrows = steps.map((step, i) => ({
+      ...step,
+      later: i > 0 || tryMove(boardFor(this.fen, colour), step) === null,
+    }));
+    for (const step of steps) this.advance(colour, step);
+    const legs = arrows.map((a, i) =>
+      i === arrows.length - 1
+        ? `bishop from ${a.from} to ${a.to}`
+        : `pawn from ${a.from} to ${a.to}`
+    );
+    return this.remember(
+      {
+        text,
+        kind: 'route',
+        status: arrows[0].later ? 'later' : 'now',
+        arrows,
+        before: [],
+        highlight: [],
+        rings: [],
+        description: `${COLOUR_NAME[colour]} ${legs.join(', then ')}`,
+      },
+      colour
+    );
+  }
 
   /**
    * Who could be making this move: the dots say Black, then a side named just
@@ -301,15 +511,21 @@ class PlanReader {
       const description = move.san.startsWith('O-O')
         ? `${COLOUR_NAME[colour]} castles ${move.san === 'O-O-O' ? 'queenside' : 'kingside'}`
         : `${COLOUR_NAME[colour]} ${PIECE_NAMES[move.piece]} from ${move.from} to ${move.to}`;
-      return {
-        text,
-        kind: 'move',
-        status: later ? 'later' : 'now',
-        arrows: [{ from: move.from, to: move.to, later }],
-        highlight: [],
-        rings: [],
-        description: later ? `${description}, once the earlier moves are made` : description,
-      };
+      const leads = later && !answer ? this.leadIn(colour, san) : [];
+      return this.remember(
+        {
+          text,
+          kind: 'move',
+          status: later ? 'later' : 'now',
+          arrows: [{ from: move.from, to: move.to, later }],
+          before: [],
+          highlight: [],
+          rings: [],
+          description: later ? `${description}, once the earlier moves are made` : description,
+        },
+        colour,
+        leads
+      );
     }
     const target = sanTarget(san);
     const there = target && this.base.get(target.square);
@@ -319,6 +535,7 @@ class PlanReader {
         kind: 'piece',
         status: 'on-board',
         arrows: [],
+        before: [],
         highlight: [],
         rings: [target.square],
         description: `The ${COLOUR_NAME[there.color]} ${PIECE_NAMES[there.type]} on ${target.square}`,
@@ -357,20 +574,28 @@ class PlanReader {
     for (const colour of this.colours(dots, named)) {
       const arrows = this.routeFor(colour, first, rest);
       if (!arrows) continue;
+      const leads = arrows[0].later
+        ? this.leadIn(colour, { from: arrows[0].from, to: arrows[0].to })
+        : [];
       const chained = arrows.every((a, i) => i === 0 || a.from === arrows[i - 1].to);
       const piece = this.pieceName(arrows[0].from, colour, first);
       const description = chained
         ? `${capitaliseFirst(piece)} from ${arrows[0].from} to ${arrows.map((a) => a.to).join(', then ')}`
         : capitaliseFirst(arrows.map((a) => `${piece} from ${a.from} to ${a.to}`).join(', then '));
-      return {
-        text,
-        kind: 'route',
-        status: arrows[0].later ? 'later' : 'now',
-        arrows,
-        highlight: [],
-        rings: [],
-        description,
-      };
+      return this.remember(
+        {
+          text,
+          kind: 'route',
+          status: arrows[0].later ? 'later' : 'now',
+          arrows,
+          before: [],
+          highlight: [],
+          rings: [],
+          description,
+        },
+        colour,
+        leads
+      );
     }
     // "the e4-d4 centre": not a route, but pieces already standing together.
     const squares = [first, ...rest].map((leg) => leg.slice(-2)) as Square[];
@@ -382,6 +607,7 @@ class PlanReader {
         kind: 'piece',
         status: 'on-board',
         arrows: [],
+        before: [],
         highlight: [],
         rings: squares,
         description: `The ${COLOUR_NAME[owner]} pieces on ${squares.join(' and ')}`,
@@ -452,6 +678,7 @@ class PlanReader {
       kind: 'square',
       status: 'now',
       arrows: [],
+      before: [],
       highlight: [square],
       rings,
       description: rings.length
@@ -477,6 +704,7 @@ class PlanReader {
           kind: 'piece',
           status: 'later',
           arrows: [{ from: step.move.from, to: step.move.to, later: true }],
+          before: [],
           highlight: [square],
           rings: [],
           description: `The ${COLOUR_NAME[colour]} ${PIECE_NAMES[type]}, once it reaches ${square}`,
@@ -493,6 +721,7 @@ class PlanReader {
       kind: 'piece',
       status: 'on-board',
       arrows: [],
+      before: [],
       highlight: [],
       rings: [square],
       description: `The ${COLOUR_NAME[there.color]} ${PIECE_NAMES[there.type]} on ${square}`,
@@ -532,7 +761,11 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
       /^\s+$/.test(gap);
     let ref: PlanReference;
 
-    if (groups.breakSq) {
+    if (groups.fianchetto) {
+      const found = reader.fianchetto(match[0], before, after);
+      if (!found) continue;
+      ref = found;
+    } else if (groups.breakSq) {
       ref = { ...reader.move(groups.breakSq, { named: namedColour }), text: match[0] };
     } else if (groups.pieceSq) {
       ref = reader.piece(match[0], groups.pieceSq as Square, groups.pieceName);
@@ -552,9 +785,31 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
         ref = reader.move(token, { named: namedColour });
         if (ref.status === 'invalid' && answersPrevious) {
           const answer = reader.move(token, { reply: true });
-          if (answer.status !== 'invalid') ref = answer;
+          if (answer.status !== 'invalid')
+            ref = reader.follow(answer, [
+              ...reader.leadsOf(previous as PlanReference),
+              {
+                text: (previous as PlanReference).text,
+                arrows: (previous as PlanReference).arrows,
+              },
+            ]);
         }
       }
+    }
+    // "...Nc6 followed by ...d6": the text puts one move after the other.
+    if (
+      previous &&
+      ref.before.length === 0 &&
+      (ref.kind === 'move' || ref.kind === 'route') &&
+      ref.status !== 'invalid' &&
+      FOLLOWS.test(gap) &&
+      reader.colourOf(previous) !== null &&
+      reader.colourOf(previous) === reader.colourOf(ref)
+    ) {
+      ref = reader.follow(ref, [
+        ...reader.leadsOf(previous),
+        { text: previous.text, arrows: previous.arrows },
+      ]);
     }
     // "6.Rf1 Qxe4+": a move straight after a numbered one carries on its line.
     const inLine: boolean = MOVE_NUMBER.test(before) || (previousInLine && /^\s+$/.test(gap));

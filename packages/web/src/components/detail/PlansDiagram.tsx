@@ -31,8 +31,8 @@ function annotationColour(): string {
   return value || ANNOTATION_FALLBACK;
 }
 
-/** The same colour, lighter, for steps later in the plan. Half opacity
- *  disappeared on the light squares, so this keeps about 70%. */
+/** The same colour, lighter, for the moves a reference follows. Half
+ *  opacity disappeared on the light squares, so this keeps about 70%. */
 function fainter(hex: string): string {
   return /^#[0-9a-f]{6}$/i.test(hex) ? `${hex}b3` : hex;
 }
@@ -71,12 +71,17 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
         borderRadius: '50%',
       };
     }
+    // The moves it follows first and fainter, then the reference itself, so
+    // "Bg2" after "g3" reads as the second step of one plan.
     return {
-      arrows: reference.arrows.map((a) => ({
-        startSquare: a.from,
-        endSquare: a.to,
-        color: a.later ? fainter(colour) : colour,
-      })),
+      arrows: [
+        ...(reference.before ?? []).map((a) => ({
+          startSquare: a.from,
+          endSquare: a.to,
+          color: fainter(colour),
+        })),
+        ...reference.arrows.map((a) => ({ startSquare: a.from, endSquare: a.to, color: colour })),
+      ],
       squareStyles,
     };
   }, [reference]);

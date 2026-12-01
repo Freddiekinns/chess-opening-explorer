@@ -195,7 +195,7 @@ describe('parsePlan: what real plans say', () => {
     // In the Pirc, Bg2 needs g3 first, which the plan leaves unsaid.
     const ref = only(GIUOCO, 'Black: develop with Bg7');
     expect(ref).toMatchObject({ status: 'invalid' });
-    const fianchetto = only(PIRC_BD3, 'White: fianchetto with Bg2');
+    const fianchetto = refs(PIRC_BD3, 'White: fianchetto with Bg2').find((r) => r.text === 'Bg2');
     expect(fianchetto).toMatchObject({
       status: 'later',
       arrows: [{ from: 'f1', to: 'g2', later: true }],
@@ -328,13 +328,13 @@ describe('parsePlan: fianchetto', () => {
 
   test("the king's bishop: pawn up one, bishop onto the long diagonal", () => {
     const ref = only(RETI, "White: fianchetto the king's bishop.");
-    expect(ref).toMatchObject({ text: 'fianchetto', kind: 'route', status: 'later' });
+    expect(ref).toMatchObject({ text: 'Fianchetto', kind: 'route', status: 'now' });
     expect(ref.arrows.map((a) => `${a.from}-${a.to}`)).toEqual(['g2-g3', 'f1-g2']);
     expect(ref.description).toBe('White pawn from g2 to g3, then bishop from f1 to g2');
   });
 
   test('a queenside fianchetto for Black', () => {
-    const ref = only(OPEN, 'Black: a queenside fianchetto puts pressure on e4.');
+    const ref = only(OPEN, 'Black: a queenside fianchetto puts pressure on the centre.');
     expect(ref.arrows.map((a) => `${a.from}-${a.to}`)).toEqual(['b7-b6', 'c8-b7']);
   });
 
@@ -358,7 +358,7 @@ describe('parsePlan: fianchetto', () => {
 
   test('moves after a fianchetto are read on the board it leaves', () => {
     const found = refs(RETI, "White: fianchetto the king's bishop, then O-O.");
-    expect(found.map((r) => r.status)).toEqual(['later', 'later']);
+    expect(found.map((r) => r.status)).toEqual(['now', 'later']);
     expect(found[1].before.map((a) => a.to)).toEqual(['g3', 'g2']);
   });
 });

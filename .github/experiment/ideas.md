@@ -40,6 +40,56 @@ Two facts from the position-stats shards that any idea has to live with:
 
 ## Live
 
+### Night 12 widening: beyond the drill (owner, 2026-11-29: "come up with other ideas… compare, contrast")
+
+Where the traffic is decides where an idea can live: in a month, opening pages
+201 views by 117 people, `/analyse` 15 people, `/repertoire` 5, and 13 people
+pressed Practice (`baseline.md`). An idea that starts anywhere but the opening
+page reaches almost nobody.
+
+- **28. A repertoire in ten minutes** — `untested`. For a beginner: one first
+  move, one answer to each main reply at your level, each line a play-through.
+  Overlaps 30; free elsewhere (`research/05`).
+- **29. Your lines** — `testing` (`spikes/18`). From a player's own games (the
+  Analyse page already fetches 500 by username), the lines they actually reach
+  most, each opening the play-through. **The deviation-trainer premise died
+  tonight:** 211 of 300 club players leave the book at the same place in 2+
+  games, median ply 4, but in 302 of 361 cases with the same move every time.
+  It is a habit, not a forgotten line. What holds: 84% of their games reach a
+  popular line's end, and a 6+ ply line recurs in 2+ of ~23 games for 168 of
+  300. Risk: Analyse's traffic (15 people a month).
+- **30. A course per family** — `testing` (`spikes/19`). "Learn the Caro-Kann
+  in N chapters": the opponent's main choices at your level, each chapter a
+  play-through, progress kept in the browser. The return reason is the next
+  chapter. Tested: a tree from the stats (learner plays the top move, the
+  opponent branches at 10%+) gives 5–22 chapters per family but only 2–4 learner
+  moves each, and most branches stop because the shards end (Caro 9 of 13,
+  London 7 of 7). So chapters must come from the named lines, not the stats; it
+  is a wrapper over idea 1 (its "next line", 776 of 1,592), not a new engine.
+- **31. A line a day** — `untested`. Two minutes, one line from your saved
+  openings or your last session, a local streak. Risk: with no notification,
+  nothing brings anyone back to see it; `/repertoire` has 5 people.
+- **32. Challenge a friend** — `untested`. A link: "Can you play the Najdorf
+  from memory?" with your score. Growth, not learning; the only idea here that
+  could bring new people.
+- **33. "What do I play against X?"** — `untested`. After a loss to the London:
+  the play-through from the defender's side, the reply that scores at your level
+  and the engine accepts. The page and "Play as Black instead" already do most
+  of it; the gap is finding the page (search shape, `search-ranking`).
+- **34. Guess what your level plays** — `untested` (was 12). In Watch, guess
+  before the bars show. Risk: Watch pauses only at real splits (top move under
+  60%), so the guess is close to a coin flip there.
+
+### Night 12: the owner's second Gate B reply, built (Revision 2)
+
+- **20. Memory in parts** — a slip in the once-through now sends you back to
+  that part until it is clean, then the whole line again (the owner: "it didn't
+  reset or make me do it again"). Unit-tested; question 9 answered.
+- **22. Near puzzles** — per level and more often (`spikes/17`): rated for the
+  saved level, a looser fit, lines of 3+ ply. Intermediate 656 of 2,340 lines
+  (was 364 of 1,592). About one looser puzzle in four looks far from the line
+  on long lines; short lines fit better (opening traps at moves 4–9).
+
 ### Night 11 widening: drills (owner, Gate B reply, 2026-11-27)
 
 The owner tried the prototype: "the memorisation is good"; asked for parts that

@@ -284,7 +284,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('a2', 'a3')).toBe(false); // 2,000 of 10,000 games in the mock
     expect(
       screen.getByText(
-        "Lots of players go a3 here (20% at your level), but that's a different line. Have another go."
+        "a3 is a real move here (20% of games at your level), but it's a different line. Have another go."
       )
     ).toBeTruthy();
     expect(drop('h2', 'h3')).toBe(false);
@@ -353,7 +353,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('d7', 'd5')).toBe(true);
     expect(
       screen.getByText(
-        'Yes! 2...d5: 60% of players at your level choose it, and the engine agrees.'
+        'Yes! 2...d5 is the usual answer at your level (60% of games), and the engine rates it sound.'
       )
     ).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -368,9 +368,7 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(screen.getByText('Solved!')).toBeTruthy();
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(
-      screen.getByText(/found 1 of 1 answers when they left it, solved 3 of 3 puzzles/)
-    ).toBeTruthy();
+    expect(screen.getByText(/found 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
   });
 
   it('ends at memory when no puzzles fit the line', async () => {

@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { Chess, type Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
 import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
+import { trackEvent } from '../../lib/analytics';
 import styles from './PlayThrough.module.css';
 
 /**
@@ -119,7 +120,8 @@ function Bars({ data, line, mover }: { data: MoveRow[]; line?: string; mover: Si
 }
 
 export default function PlayThrough({ name, fen, moves, band, onBandChange, onClose }: Props) {
-  const level = band && band !== 'masters' ? band : '1400';
+  // Masters has no level files of its own: it gets Expert's (night 12 critic).
+  const level = band === 'masters' ? '2200' : (band ?? '1400');
   // 'all' has no file of its own: its puzzles are Intermediate's, and it gets no branches,
   // whose shares belong to one level.
   const fileLevel = FILE_LEVELS.includes(level) ? level : '1400';
@@ -166,6 +168,14 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
   }, [bands, side, level, moves]);
 
   const [stage, setStage] = useState<Stage>('watch');
+  // Practice's own events, so a play-through session is not read as abandoned (night 12 critic).
+  useEffect(() => {
+    if (stage === 'done') trackEvent('practice_complete', { moves: moves.length });
+  }, [stage, moves.length]);
+  const close = () => {
+    if (stage !== 'done') trackEvent('practice_abandon', { stage, of: moves.length });
+    onClose();
+  };
 
   // ── Watch ──
   const [ply, setPly] = useState(0);
@@ -220,6 +230,7 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
   const [pass, setPass] = useState<'parts' | 'whole'>('parts');
   const [partMissed, setPartMissed] = useState(false);
   const [repeats, setRepeats] = useState(0);
+  const [partsRepeated, setPartsRepeated] = useState<number[]>([]);
   const [wholeMisses, setWholeMisses] = useState(0);
   const [rewindTo, setRewindTo] = useState<number | null>(null);
   // A miss in the once-through sends you back to that part; clean, you go once through again.
@@ -251,6 +262,7 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
     setPass('parts');
     setPartMissed(false);
     setRepeats(0);
+    setPartsRepeated([]);
     setWholeMisses(0);
     setRewindTo(null);
     setBackToWhole(false);
@@ -265,6 +277,7 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
     if (partMissed) {
       setPartMissed(false);
       setRepeats((r) => r + 1);
+      setPartsRepeated((ks) => (ks.includes(k) ? ks : [...ks, k]));
       setMemNote(
         parts.length > 1
           ? `Part ${k + 1} again, until it's clean.`
@@ -341,6 +354,11 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
 
   // ── Puzzles ──
   const [puzzleSet, setPuzzleSet] = useState<Record<Side, Puzzle[]> | null>(null);
+  // A new level after "Start again" fetches that level's files (night 12 critic).
+  useEffect(() => {
+    setPuzzleSet(null);
+    setBranchSet(null);
+  }, [fileLevel]);
   useEffect(() => {
     if (stage !== 'memory' || puzzleSet) return;
     let alive = true;
@@ -446,7 +464,7 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
           n >= 2
             ? `The move here is ${moveLabel(memPly, moves[memPly])}. Play it to carry on.`
             : share >= 0.05
-              ? `Lots of players go ${played.san} here (${pct(share)} at your level), but that's a different line. Have another go.`
+              ? `${played.san} is a real move here (${pct(share)} of games at your level), but it's a different line. Have another go.`
               : `${played.san} isn't this line. Have another go.`
         );
         return false;
@@ -470,8 +488,8 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
           setBGood((n) => n + 1);
           setBNote(
             played.san === branch.reply
-              ? `Yes! ${mv}: ${sh} of players at your level choose it, and the engine agrees.`
-              : `Good move: the engine is happy with it. Most players at your level go ${mv} (${sh}).`
+              ? `Yes! ${mv} is the usual answer at your level (${sh} of games), and the engine rates it sound.`
+              : `Good move: the engine rates it sound. The usual answer at your level is ${mv} (${sh} of games).`
           );
           return true;
         }
@@ -479,7 +497,7 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
         setBMisses(n);
         if (n >= 2) {
           setBMove(branch.reply);
-          setBNote(`The usual answer is ${mv}: ${sh} of players at your level choose it.`);
+          setBNote(`The usual answer here is ${mv} (${sh} of games at your level).`);
         } else
           setBNote(
             branch.ok.includes(played.san)
@@ -612,7 +630,7 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
           <p className={styles.kicker}>Play through · prototype</p>
           <h2 className={styles.title}>{name}</h2>
         </div>
-        <button type="button" className={styles.close} onClick={onClose} aria-label="Close">
+        <button type="button" className={styles.close} onClick={close} aria-label="Close">
           ×
         </button>
       </header>
@@ -761,7 +779,8 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
                 {repeats > 0 && (
                   <span className={styles.muted}>
                     {' '}
-                    {repeats} {repeats === 1 ? 'part' : 'parts'} needed another go.
+                    {partsRepeated.length} {partsRepeated.length === 1 ? 'part' : 'parts'} needed
+                    another go.
                   </span>
                 )}
               </p>
@@ -773,14 +792,14 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
                   {parts.map((part, k) => {
                     const cur = partOf(mine.find((i) => i >= memPly) ?? mine[mine.length - 1]);
                     const label = part
-                      .map((i) => (i === part[0] ? moveLabel(i, '…') : ''))
+                      .map((i) => (i === part[0] ? String(Math.floor(i / 2) + 1) : ''))
                       .filter(Boolean)
                       .join('');
                     return (
                       <span key={k}>
                         {k > 0 && ' · '}
                         {k < cur ? '✓ ' : k === cur ? '▸ ' : ''}
-                        Part {k + 1} (from {label.replace('…', '')})
+                        Part {k + 1} (from move {label})
                       </span>
                     );
                   })}
@@ -829,7 +848,7 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
                   What if {opp} plays {moveLabel(branch.ply, branch.dev)} instead of{' '}
                   {moveLabel(branch.ply, moves[branch.ply])}?
                 </strong>{' '}
-                {pct(branch.devShare)} of players at your level do.
+                That happens in {pct(branch.devShare)} of games at your level.
                 {!bDone && " What's your move?"}
               </p>
             )}
@@ -850,7 +869,7 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
           <>
             <p className={styles.muted}>
               Puzzle {pIndex + 1} of {puzzles.length} · move {puzzle.fen.split(' ')[5]} of a Lichess
-              game in the {variationOf(name)} · rated {puzzle.rating}
+              game in the {variationOf(name)}
             </p>
             {!puzzleDone && pStep === 0 && (
               <p>
@@ -868,7 +887,9 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
             {puzzleDone && (
               <>
                 <p>
-                  <strong>Solved!</strong>
+                  <strong>
+                    {pMisses >= 2 ? 'That one is worth another look later.' : 'Solved!'}
+                  </strong>
                 </p>
                 <button type="button" className={styles.primary} onClick={nextPuzzle}>
                   {pIndex + 1 < puzzles.length ? 'Next puzzle →' : 'Finish'}
@@ -892,9 +913,9 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
         {stage === 'done' && (
           <>
             <p>
-              <strong>That&apos;s the session.</strong> You learned the line
+              <strong>Nice work.</strong> You learned the line
               {branches.length > 0 &&
-                `, found ${bGood} of ${branches.length} answers when they left it`}
+                `, found ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`}
               {puzzles.length > 0 && `, solved ${solved} of ${puzzles.length} puzzles`}.
             </p>
             {branches.length + puzzles.length === 0 && (

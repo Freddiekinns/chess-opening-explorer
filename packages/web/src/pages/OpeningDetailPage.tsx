@@ -507,7 +507,6 @@ const OpeningDetailPage: React.FC = () => {
     trackEvent('practice_start');
     if (labPlayThrough) {
       setPlayThroughOpen(true);
-      window.scrollTo(0, 0);
       return;
     }
     startPractice();

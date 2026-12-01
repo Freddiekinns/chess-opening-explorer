@@ -77,7 +77,9 @@ page reaches almost nobody.
   you answer, until every position is clean. The claim "the Caro-Kann at your
   level is 8 positions" is itself the hook (was idea 13). Risk: the shards stop
   at 2–4 learner moves; deeper needs the explorer proxy (25 req/min, cached),
-  which is a data run and needs the owner's yes. Free elsewhere with an account
+  which is a data run and needs the owner's yes. Measured (`spikes/19`, holes):
+  the tree has about as many holes as answers (Caro 8 and 8, KID 21 and 10),
+  and the named lines fill 0–2 a family. Free elsewhere with an account
   (Chessbook, `research/05`); ours: no account, your level's real moves.
 - **31. A line a day** — `untested`. Two minutes, one line from your saved
   openings or your last session, a local streak. Risk: with no notification,

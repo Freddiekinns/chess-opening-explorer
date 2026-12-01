@@ -37,3 +37,15 @@ opponent moves with no answer, because the shards end there: the Panov (4.c4,
 and the whole 2.Nf3 branch after 2...d5 (30% of games). A drill would leave the
 learner facing a move it never taught. Filling those holes needs the named
 lines' moves where the stats stop (the ECO tree has the Panov), or the explorer.
+
+## Holes across ten families (`holes.js`, `holes-1400.txt`)
+
+A hole: an opponent move of 10%+ in the tree where the shards give the learner
+no answer. At 1400: Caro-Kann 8 positions known, 8 holes; French 12/7; QGD 15/4;
+KID 21/10; Italian 7/3; London 2/6; Najdorf 6/5. The named lines fill only 0–2
+per family (the Panov is one): the holes are mostly unnamed positions one move
+past the named tree. So the tree's edge is ragged everywhere, at 3–4 learner
+moves deep. A drill on it must either stop honestly at the edge ("your book
+ends here") or fill the holes from the explorer: about 10 calls a family per
+level, ~1,200 for 30 families × 4 levels, 48 minutes of the proxy's 25/min —
+a data run, which needs the owner's yes.

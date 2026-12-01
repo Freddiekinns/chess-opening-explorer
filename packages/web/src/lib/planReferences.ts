@@ -314,7 +314,8 @@ class PlanReader {
   /**
    * The earlier moves a move only possible later depends on: each one that,
    * left out, leaves it unplayable. When none is needed on its own (either of
-   * two would do), all of them.
+   * two would do), none: naming them all would claim a sequence the plan
+   * never set out.
    */
   private leadIn(colour: Color, move: Step): LeadIn[] {
     const earlier = this.played.get(colour) ?? [];
@@ -327,7 +328,7 @@ class PlanReader {
           move
         )
     );
-    return (needed.length ? needed : earlier).map(({ text, arrows }) => ({ text, arrows }));
+    return needed.map(({ text, arrows }) => ({ text, arrows }));
   }
 
   /**
@@ -495,14 +496,17 @@ class PlanReader {
    * Plans often leave a preparatory move unsaid ("Bg2" before g3). Accepts a
    * move that becomes possible after any one move by the same side, as long
    * as that move wasn't by the piece itself, so the arrow starts where the
-   * piece really stands.
+   * piece really stands. Castling is tried first: "Re1" with the king still on
+   * e1 means O-O then the f1-rook, not a king step and the h1-rook.
    */
   private afterOneQuietMove(
     from: Chess,
     colour: Color,
     move: string | { from: string; to: string }
   ): Move | null {
-    for (const prep of from.moves({ verbose: true })) {
+    const preps = from.moves({ verbose: true });
+    preps.sort((a, b) => Number(b.san.startsWith('O-O')) - Number(a.san.startsWith('O-O')));
+    for (const prep of preps) {
       const board = new Chess(from.fen());
       board.move(prep);
       keepTurn(board, colour);

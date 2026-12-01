@@ -31,24 +31,27 @@
   margin: 0 auto var(--space-3);
 }
 
-/* With references to tap, the board stays in view under the 60px top bar
-   while the plans scroll beneath it, so a tap never moves the page. The
-   page's background is painted edge to edge behind it (a spread shadow,
-   clipped to its own height) so the text scrolls under it, not beside it. */
-.mobileDiagram.stuck {
-  position: sticky;
-  top: 60px;
-  z-index: 2;
-  padding: var(--space-2) 0 var(--space-3);
-  background: var(--surface-base);
-  box-shadow: 0 0 0 100vmax var(--surface-base);
-  clip-path: inset(0 -100vmax);
-}
-
 /* Three lines kept for the caption, the most a description usually needs at
    this width, so a longer one doesn't grow the box and nudge the plans. */
 .mobileDiagram.stuck figcaption {
   min-height: calc(3 * 1.5em);
+}
+
+/* With references to tap, the board stays in view under the 60px top bar
+   while the plans scroll beneath it. The page's background is painted edge
+   to edge behind it (a spread shadow, clipped to its own height) so the text
+   scrolls under it, not beside it. Only on a screen tall enough to leave two
+   plans in view below it: a phone on its side would be all board. */
+@media (min-height: 600px) {
+  .mobileDiagram.stuck {
+    position: sticky;
+    top: 60px;
+    z-index: 2;
+    padding: var(--space-2) 0 var(--space-3);
+    background: var(--surface-base);
+    box-shadow: 0 0 0 100vmax var(--surface-base);
+    clip-path: inset(0 -100vmax);
+  }
 }
 
 /* A move, route or piece in the plan text: monospace with a faint underline

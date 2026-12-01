@@ -6,12 +6,9 @@ not answered by the next night. Answered ones move to **Decided** with the date.
 ## Open
 
 8. **Does "they leave the line" feel like the connected test you meant?**
-   (`gates/gate-b.md`, Revision 1; PR #252's preview.) _Meanwhile: nights build
-   it per band in the container and keep the Test step as is; nothing goes to
-   production._
-
-9. **A miss in the final once-through: back to that part again, or end with "1
-   move to look at again"?** _Default: end (as built)._
+   (`gates/gate-b.md`, Revision 1.) The 2026-11-29 reply did not say; it is
+   now named "surprises" in the prototype and per level. _Meanwhile: kept, and
+   asked again inside question 12._
 
 10. **Gate B: does the play-through feel like a study session on your phone?**
     Partly answered 2026-11-27 (below, Decided); Revision 1 asks again.
@@ -24,6 +21,17 @@ not answered by the next night. Answered ones move to **Decided** with the date.
     brings someone back. _Default: not built; (a) and (b) only._
 
 ## Decided
+
+- 2026-11-29 19:27 UTC — **Gate B, second answer.** "I like the practice
+  mode." A miss in the final run "didn't reset or make me do it again": it
+  should make you do the same move more than once (answers question 9: back to
+  the part, not "1 move to look at again"). Puzzles too rare and, for the
+  owner, too easy: align them to the level the learner picked, kept in the
+  browser, and be "slightly more lenient on how often they appear". How would
+  it work in the real flow: "As part of the practice mode? Maybe as default."
+  Make the copy more human. "Come up with other ideas. Then we can compare
+  contrast and progress things." Night 12 built Revision 2 and widened ideas
+  28–34. (Owner, #249.)
 
 - 2026-11-27 23:15 UTC — **Gate B, first answer.** "It's a fun feature, the
   memorisation is good." Better if a part you get wrong repeats until right,

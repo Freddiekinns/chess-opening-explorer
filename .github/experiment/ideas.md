@@ -75,7 +75,11 @@ page reaches almost nobody.
 - **33. "What do I play against X?"** — `untested`. After a loss to the London:
   the play-through from the defender's side, the reply that scores at your level
   and the engine accepts. The page and "Play as Black instead" already do most
-  of it; the gap is finding the page (search shape, `search-ranking`).
+  of it; the gap is finding the page. Tested (local API, night 12): "how to
+  beat the london" and "how to play against caro kann" return **no results**;
+  "against london system" returns the Accelerated London, then the Modern
+  Defense and Van't Kruijs. Site search is little used (10 starts a month), so
+  what matters is Google's queries (`[local]`, Search Console).
 - **34. Guess what your level plays** — `untested` (was 12). In Watch, guess
   before the bars show. Risk: Watch pauses only at real splits (top move under
   60%), so the guess is close to a coin flip there.

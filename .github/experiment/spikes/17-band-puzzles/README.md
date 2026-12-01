@@ -59,3 +59,25 @@ level (`useMyLevel`, the site's own preference, kept in the browser). "All"
 uses Intermediate's puzzles and shows no "surprises", whose shares belong to
 one level. The Watch step has a level picker that saves the site's level.
 `flow-2-watch-level.png`.
+
+## After the critic (same night)
+
+The first windows (u1400 600–1400, 1400 1300–1800, …) started each level
+_below_ its band, while the reason given was that puzzle ratings run _above_
+game ratings; they also overlapped (977 puzzles at two levels). Now: Beginner
+800–1500, Intermediate 1500–1900, Advanced 1900–2300, Expert 2300+, no
+overlap, and a line with fewer than three borrows from the level below.
+
+| Level        | Lines with one (of 2,340) | With three | Own window | Median rating |
+| ------------ | ------------------------- | ---------- | ---------- | ------------- |
+| Beginner     | 696                       | 500        | 100%       | 1199          |
+| Intermediate | 743                       | 572        | 69%        | 1578          |
+| Advanced     | 763                       | 591        | 46%        | 1810          |
+| Expert       | 766                       | 596        | 21%        | 1906          |
+
+Expert puzzles close to an opening are rare: four in five are borrowed. The
+owner's level (Intermediate) moves from a median ~1200 to 1578.
+
+Not fixed: puzzles still come only at the end of a session (the critic
+suggested one between parts), and about one in four on long lines looks a few
+moves past the line.

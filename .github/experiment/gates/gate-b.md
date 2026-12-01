@@ -1,5 +1,42 @@
 # Gate B — the play-through prototype
 
+## Revision 2 — night 12 (2026-12-01), after your second reply
+
+Same preview (PR #252). On the `vercel.app` address, open any opening page and
+press **Practice**: it now opens the play-through. Nothing opens by itself.
+
+- **A slip in the final run sends you back.** Miss a move in the once-through
+  and you replay that part until it's clean, then the whole line again from the
+  top. So a move you got wrong gets played at least twice more.
+- **Puzzles follow your level and come more often.** Pick your level in the
+  first step (it's the site's own level, kept in your browser). Puzzles are
+  rated for it: Intermediate gets 1500–1900, Advanced 1900–2300, Expert 2300+.
+  If a line has fewer than three, it borrows from the level below. The fit is
+  looser and short lines are in, so **COVERAGE** (`spikes/17`).
+- **Surprises per level** (they leave the line): BRANCHES.
+- **Copy:** rewritten to sound like a person ("Have another go", "What if
+  White plays 3.e5 instead of 3.exd5?").
+
+**How it fits the real flow.** Practice opens it, rather than it opening by
+default. 13 of the 117 people who viewed an opening page last month pressed
+Practice, so the people who want to learn already find the button. Opening by
+default would put a full-screen drill over the other 104, who mostly came to
+read or look something up. The cost: the old practice mode is unreachable while
+the flag is on. For Gate C I'd keep it as a "just play the moves" link.
+
+**The critic** (Opus) found ten problems tonight; fixed: the rating windows
+(they leaned easy), a level change after "Start again" kept the old puzzles,
+Masters, analytics (sessions would all have looked abandoned), and five copy
+lines that claimed more than the data says. Not fixed: about one puzzle in four
+on long lines still looks a few moves past the line (`spikes/17`).
+
+**Other directions** you asked for are compared in
+[`directions.md`](directions.md).
+
+**Question 12:** Is this good enough to plan Gate C, the play-through behind
+Practice as three small PRs behind the flag? Try two lines at your level, one
+you play, and get one move wrong in the final run.
+
 ## Revision 1 — night 11 (2026-11-28), after your phone test
 
 You said the memory step is good but should repeat the parts you get wrong, then

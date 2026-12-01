@@ -16,9 +16,9 @@ behind Practice rather than on a page of its own.
 | Direction | Who, when | Tested tonight | Verdict |
 | --- | --- | --- | --- |
 | **A. Play-through behind Practice** (Gate B) | Anyone on an opening page who wants to learn the line | Your two phone tests; Revision 2 (`gate-b.md`) | **Pick.** Ready to plan Gate C |
-| **B. Your opening as a tree** (idea 35) | Someone who has picked an opening: "the Caro-Kann at your level is 8 positions" | Built from the stats for 10 families (`spikes/19`) | **Promising, next.** Needs a data run to fill holes |
+| **B. Your opening as a tree** (idea 35) | Someone who has picked an opening: "the Caro-Kann at your level is 8 positions" | Built from the stats for 10 families (`spikes/19`); a clickable spike (`spikes/21`) | **Promising, next.** Needs a data run to fill holes |
 | C. Your lines (idea 29) | A player who links their Lichess or Chess.com name | 300 real club players' games (`spikes/18`) | Small: a link from Analyse, later |
-| D. "How do I beat the London?" (idea 33) | After a loss | Site search (`spikes/` in `ideas.md`) | Real gap, but it is search and Google, not a new feature |
+| D. "How do I beat the London?" (idea 33) | After a loss | Site search on the local API (`ideas.md`, 33) | Real gap, but it is search and Google, not a new feature |
 | E. Course in chapters (idea 30) | The "free chess book" | Named lines as chapters | **Killed**, became B |
 | F. The line you keep leaving (deviation trainer) | Same as C | Same 300 players | **Not supported**: a habit or a misconception, not forgetting; needs the engine to say which |
 
@@ -73,7 +73,11 @@ Google is a Search Console question (`[local]`).
 
 ## What I'm still unsure of
 
-- Whether B is better learning than A or just a bigger drill. A spike in the
-  container would show it; I have not built one yet.
+- Whether B is better learning than A or just a bigger drill. A throwaway
+  spike (`spikes/21`, screenshots there) says the interaction works and feels
+  like a game, since the opponent decides where you go and dots show what's
+  left. But it took 12 short rounds to clear the Caro-Kann's 8 positions, and
+  most rounds ended on "your book ends here". So it's worth building only after
+  the holes are filled.
 - Whether learners want the tree at all, or arrive to look up one line. Search
   Console would say (`[local]`).

@@ -122,11 +122,12 @@ const OpeningDetailPage: React.FC = () => {
   const prerender = prerenderFor(useLocation().pathname);
   // Experiment prototype (Gate B): unlinked. On by default on Vercel previews,
   // whose protection breaks query-string URLs to opening pages; elsewhere only
-  // via ?lab=playthrough.
+  // via ?lab=playthrough. With it on, Practice opens the play-through (night 12:
+  // the owner asked how it fits the real flow).
   const labPlayThrough =
     new URLSearchParams(useLocation().search).get('lab') === 'playthrough' ||
     window.location.hostname.endsWith('.vercel.app');
-  const [playThroughOpen, setPlayThroughOpen] = useState(true);
+  const [playThroughOpen, setPlayThroughOpen] = useState(false);
   const [opening, setOpening] = useState<Opening | null>(null);
   const [videos, setVideos] = useState<Video[]>([]);
   const [game, setGame] = useState(new Chess());
@@ -504,8 +505,13 @@ const OpeningDetailPage: React.FC = () => {
   // Only the Practice button counts as a start; restarts also call startPractice.
   const handlePracticeClick = useCallback(() => {
     trackEvent('practice_start');
+    if (labPlayThrough) {
+      setPlayThroughOpen(true);
+      window.scrollTo(0, 0);
+      return;
+    }
     startPractice();
-  }, [startPractice]);
+  }, [startPractice, labPlayThrough]);
 
   const exitPractice = useCallback(() => {
     if (autoPlayTimeoutRef.current) {
@@ -1035,6 +1041,7 @@ const OpeningDetailPage: React.FC = () => {
           fen={opening.fen}
           moves={getMovesList()}
           band={myLevel}
+          onBandChange={(next) => saveMyLevel(next, 'detail')}
           onClose={() => setPlayThroughOpen(false)}
         />
       )}

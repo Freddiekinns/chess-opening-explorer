@@ -30,8 +30,11 @@ type Branch = {
 };
 
 // Lichess CC0 puzzles by page FEN, fetched only when the memory step starts.
-const PUZZLE_URL = '/lab/play-through-puzzles.json';
-const BRANCH_URL = '/lab/play-through-branches.json';
+// One file per level (night 12): puzzles rated for the level, branches with that level's shares.
+const FILE_LEVELS = ['u1400', '1400', '1800', '2200'];
+const puzzleUrl = (level: string) => `/lab/play-through-puzzles-${level}.json`;
+const branchUrl = (level: string) => `/lab/play-through-branches-${level}.json`;
+const PICKABLE = BANDS.filter((b) => FILE_LEVELS.includes(b.id));
 const STEP_MS = 900;
 const MIN_GAMES = 500;
 const TOP_SPLIT = 0.6;
@@ -42,6 +45,7 @@ interface Props {
   fen: string;
   moves: string[];
   band: BandId | null;
+  onBandChange?: (band: BandId) => void;
   onClose: () => void;
 }
 
@@ -114,8 +118,11 @@ function Bars({ data, line, mover }: { data: MoveRow[]; line?: string; mover: Si
   );
 }
 
-export default function PlayThrough({ name, fen, moves, band, onClose }: Props) {
+export default function PlayThrough({ name, fen, moves, band, onBandChange, onClose }: Props) {
   const level = band && band !== 'masters' ? band : '1400';
+  // 'all' has no file of its own: its puzzles are Intermediate's, and it gets no branches,
+  // whose shares belong to one level.
+  const fileLevel = FILE_LEVELS.includes(level) ? level : '1400';
   const levelInfo = BANDS.find((b) => b.id === level);
   const levelText = levelInfo
     ? `${levelInfo.label}${levelInfo.range && level !== 'all' ? ` (${levelInfo.range})` : ''}`
@@ -281,7 +288,7 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
   useEffect(() => {
     if (stage !== 'memory' || branchSet) return;
     let alive = true;
-    fetch(BRANCH_URL)
+    fetch(branchUrl(fileLevel))
       .then((r) => (r.ok ? r.json() : {}))
       .then(
         (all: Record<string, { side: Side; items: Branch[] }>) =>
@@ -293,8 +300,8 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stage, branchSet, fen]);
-  // Built from the 1400 band only, so shown only at that level (night 11 critic).
-  const branches = branchSet && branchSet.side === side && level === '1400' ? branchSet.items : [];
+  const branches =
+    branchSet && branchSet.side === side && fileLevel === level ? branchSet.items : [];
   const [bIndex, setBIndex] = useState(0);
   const [bShown, setBShown] = useState(false);
   const [bMove, setBMove] = useState<string | null>(null);
@@ -337,7 +344,7 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
   useEffect(() => {
     if (stage !== 'memory' || puzzleSet) return;
     let alive = true;
-    fetch(PUZZLE_URL)
+    fetch(puzzleUrl(fileLevel))
       .then((r) => (r.ok ? r.json() : {}))
       .then(
         (all: Record<string, Record<Side, Puzzle[]>>) =>
@@ -618,7 +625,7 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
               stage === s || (s === 'puzzles' && stage === 'branches') ? styles.stageOn : undefined
             }
           >
-            {i + 1}. {s === 'watch' ? 'Watch' : s === 'memory' ? 'Your turn' : 'Test'}
+            {i + 1}. {s === 'watch' ? 'Watch' : s === 'memory' ? 'From memory' : 'Test yourself'}
           </li>
         ))}
       </ol>
@@ -650,6 +657,23 @@ export default function PlayThrough({ name, fen, moves, band, onClose }: Props) 
                   We&apos;ll play the line through as <strong>{sideName(side)}</strong>, pausing
                   wherever players at <strong>{levelText}</strong> tend to go different ways.
                 </p>
+                {onBandChange && (
+                  <label className={styles.level}>
+                    Your level
+                    <select
+                      value={level}
+                      onChange={(e) => onBandChange(e.target.value as BandId)}
+                      aria-label="Your level"
+                    >
+                      {!FILE_LEVELS.includes(level) && <option value={level}>{levelText}</option>}
+                      {PICKABLE.map((b) => (
+                        <option key={b.id} value={b.id}>
+                          {b.label} ({b.range})
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                )}
                 <div className={styles.row}>
                   <button type="button" className={styles.primary} onClick={restartWatch}>
                     ▶ Play the line

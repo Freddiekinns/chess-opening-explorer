@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { render, screen, fireEvent, act } from '@testing-library/react';
 import { Chess } from 'chess.js';
+import type { BandId } from '../../../lib/lichessExplorer';
 import PlayThrough from '../PlayThrough';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
@@ -17,7 +18,7 @@ vi.mock('react-chessboard', () => ({
 }));
 
 const PUZZLES: Record<string, Record<'white' | 'black', { moves: string[] }[]>> = JSON.parse(
-  readFileSync(resolve(__dirname, '../../../../public/lab/play-through-puzzles.json'), 'utf8')
+  readFileSync(resolve(__dirname, '../../../../public/lab/play-through-puzzles-1400.json'), 'utf8')
 );
 
 // The Caro-Kann Advance: a Black opening, and one with puzzles in the file.
@@ -106,10 +107,25 @@ const tick = async (ms: number) => {
   for (let t = 0; t < ms; t += 300) await act(async () => void vi.advanceTimersByTime(300));
 };
 
-async function mount(name: string, fen: string, moves: string[]) {
+async function mount(
+  name: string,
+  fen: string,
+  moves: string[],
+  band: BandId | null = '1400',
+  onBandChange?: (b: BandId) => void
+) {
   mockFetch(moves);
   await act(async () => {
-    render(<PlayThrough name={name} fen={fen} moves={moves} band="1400" onClose={vi.fn()} />);
+    render(
+      <PlayThrough
+        name={name}
+        fen={fen}
+        moves={moves}
+        band={band}
+        onBandChange={onBandChange}
+        onClose={vi.fn()}
+      />
+    );
   });
 }
 
@@ -273,6 +289,33 @@ describe('PlayThrough (experiment prototype)', () => {
     ).toBeTruthy();
     expect(drop('h2', 'h3')).toBe(false);
     expect(screen.getByText('The move here is 1.e4. Play it to carry on.')).toBeTruthy();
+  });
+
+  it("fetches the learner's level's files, and offers the level to change", async () => {
+    const onBandChange = vi.fn();
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1800', onBandChange);
+    fireEvent.change(screen.getByLabelText('Your level'), { target: { value: 'u1400' } });
+    expect(onBandChange).toHaveBeenCalledWith('u1400');
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    const urls = (global.fetch as unknown as { mock: { calls: string[][] } }).mock.calls.map(
+      (c) => c[0]
+    );
+    expect(urls).toContain('/lab/play-through-puzzles-1800.json');
+    expect(urls).toContain('/lab/play-through-branches-1800.json');
+  });
+
+  it('uses Intermediate puzzles and no surprises for All levels', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, 'all');
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    expect(screen.getByRole('button', { name: 'Test yourself: 3 puzzles →' })).toBeTruthy();
   });
 
   it('ends at once through when the first pass is clean', async () => {

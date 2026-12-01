@@ -10,11 +10,16 @@ not answered by the next night. Answered ones move to **Decided** with the date.
    now named "surprises" in the prototype and per level. _Meanwhile: kept, and
    asked again inside question 12._
 
-10. **Gate B: does the play-through feel like a study session on your phone?**
-    Partly answered 2026-11-27 (below, Decided); Revision 1 asks again.
-    (`gates/gate-b.md`, draft PR #252's preview, `?lab=playthrough`). Try two
-    lines, one you play. _Meanwhile: nights test the return reasons (a) next
-    line and (b) fresh puzzles as spikes; nothing goes to production._
+12. **Gate B, Revision 2: good enough to plan Gate C?** The play-through
+    behind Practice, as three small PRs behind the flag (`gates/gate-b.md`,
+    Revision 2; PR #252's preview). Also answers 8 (are "surprises" the
+    connected test) and 10. _Meanwhile: nights write the Gate C plan as a file
+    and build nothing for production._
+
+13. **After the play-through, which next: the opening as a tree (B) or "how do
+    I beat X" (D)?** (`gates/directions.md`.) And may a run fill the tree's
+    holes from the explorer through our proxy (~1,200 cached calls, ~50 minutes
+    at 25 a minute)? _Default: B, and no data run until you say yes._
 
 11. **Is a re-test in a few days (local, no account) inside the 2026-11-10 "no
     trainer" decision?** It is the only one of the three return reasons that

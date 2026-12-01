@@ -1,32 +1,30 @@
 # Plan
 
-Phase: **Gate B, Revision 1 waiting on the owner** (Gate A passed 2026-11-26;
+Phase: **Gate B, Revision 2 waiting on the owner** (Gate A passed 2026-11-26;
 prototype on draft PR #252, `gates/gate-b.md`; first phone test 2026-11-27).
 Previously: Discover, by testing (revised 2026-11-25).
 
 ## Next
 
-**Night 12 (Tuesday 01:00 UTC).** Runs fall on Monday-to-Friday nights, at 01:00
-the morning after; Saturday 01:00 is Friday night, and the content routines own
-Sunday 19:00 to Monday 14:00. Night 11 answered the owner's Gate B reply with
-Revision 1 on PR #252: the parts drill, "they leave the line" and near puzzles
-(`gates/gate-b.md`).
+**Night 13 (Wednesday 01:00 UTC).** Night 12 answered the owner's second Gate B
+reply with Revision 2 on PR #252 (drill goes back on a slip, puzzles per level
+and more often, Practice opens it, warmer copy) and compared six directions in
+`gates/directions.md` (pick: A now, the tree B next).
 
-1. **Owner replies first:** questions 8 and 9 (and 6, 7).
-2. **"Off the line" per band.** Night 11 measured the other bands (`spikes/16`,
-   Per band). Build the file per band and let the component pick the learner's
-   level. Push to #252 only together with an owner-requested change (each push
-   is a build).
-3. **Gate C plan** once Gate B says yes. It is three small PRs: the route; the
-   component behind its flag; the data files with their generators under
-   `tools/` (positions, engine and puzzle filter, documented as a data step,
-   since the owner allowed the CC0 file and Stockfish output). The generators
-   must not live only in `spikes/`.
-4. **Lines with no Test step** (1,039 of 1,592, including the Center Attack and
-   the Najdorf): is there a third connected test? Candidates are idea 23 (punish
-   the common mistake) and idea 25 (the line and its next line, mixed).
-5. `[local]` option for exact fit: export the 1914 puzzle games' moves from
-   lichess.org on the owner's machine (the cloud is refused).
+1. **Owner replies first:** questions 12 and 13 (and 11).
+2. **Gate C plan as a file** (`gates/gate-c-plan.md`): three PRs — the route
+   and flag; the component; the data files with their generators under
+   `tools/` (puzzles per level, surprises per level, engine filter), documented
+   as a data step. Split the puzzle files per family (they are 0.4–0.8 MB).
+   Keep the old practice as a "just play the moves" link.
+3. **Puzzles between parts** (critic): one puzzle after part 1 instead of all
+   at the end, if the owner's next phone test still finds them rare.
+4. ~~Idea 35 without the data run~~: settled on night 12. A hole is a position
+   with no stats by definition, so there is no "players at your level go X" to
+   show there; the tree either ends with "your book ends here" or waits on the
+   data run (question 13).
+5. `[local]` Search Console: do people search "how to beat the London"? Decides
+   D (idea 33).
 
 ## Later
 

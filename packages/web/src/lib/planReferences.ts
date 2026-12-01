@@ -353,6 +353,19 @@ class PlanReader {
       // "the fianchettoed bishop": the one already there, if only one is.
       const there = (['g', 'b'] as const).filter((f) => ownBishop(`${f}${pawnRank}`));
       if (there.length === 1) wing = there[0];
+    } else if (!wing) {
+      // "complete the fianchetto": the one whose pawn has gone up and whose
+      // bishop is still at home, if only one has.
+      const begun = (['g', 'b'] as const).filter((f) => {
+        const pawn = board.get(`${f}${upRank}` as Square);
+        return (
+          pawn?.type === 'p' &&
+          pawn.color === colour &&
+          !board.get(`${f}${pawnRank}` as Square) &&
+          ownBishop(`${f === 'g' ? 'f' : 'c'}${home}`)
+        );
+      });
+      if (begun.length === 1) wing = begun[0];
     }
     if (!wing) return null;
 
@@ -438,11 +451,24 @@ class PlanReader {
     if (sim.turn() !== colour) sim.undo();
   }
 
-  /** Now, later, or null: one step for one side. */
+  /**
+   * Now, later, or null: one step for one side. `running` reads it on the
+   * plan's board first, for a move the text puts after earlier ones ("Be3
+   * followed by Qd2 and Bh6": the bishop goes to h6 from e3, not c1).
+   */
   private step(
     colour: Color,
-    move: string | { from: string; to: string }
+    move: string | { from: string; to: string },
+    running = false
   ): { move: Move; later: boolean } | null {
+    const sim = running ? this.sim(colour) : null;
+    const onRunning = sim ? tryMove(new Chess(sim.fen()), move) : null;
+    if (onRunning) {
+      const atStart = tryMove(boardFor(this.fen, colour), move);
+      this.advance(colour, move);
+      const same = atStart?.from === onRunning.from && atStart?.to === onRunning.to;
+      return { move: onRunning, later: !same };
+    }
     const now = tryMove(boardFor(this.fen, colour), move);
     if (now) {
       this.advance(colour, move);
@@ -500,12 +526,17 @@ class PlanReader {
     return { move, colour: move.color };
   }
 
-  move(text: string, opts: { named?: Color | null; reply?: boolean } = {}): PlanReference {
+  move(
+    text: string,
+    opts: { named?: Color | null; reply?: boolean; sequence?: Color | null } = {}
+  ): PlanReference {
     const san = normaliseSan(text);
     const answer = opts.reply ? this.reply(san) : null;
     const colours = answer ? [answer.colour] : this.colours(text.startsWith('...'), opts.named);
     for (const colour of colours) {
-      const result = answer ? { move: answer.move, later: true } : this.step(colour, san);
+      const result = answer
+        ? { move: answer.move, later: true }
+        : this.step(colour, san, colour === opts.sequence);
       if (!result) continue;
       const { move, later } = result;
       const description = move.san.startsWith('O-O')
@@ -744,6 +775,7 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
   let previous: PlanReference | null = null;
   let previousEnd = 0;
   let previousInLine = false;
+  let previousSequenced = false;
   for (const match of text.matchAll(TOKEN)) {
     const groups = match.groups ?? {};
     const at = match.index ?? 0;
@@ -759,6 +791,13 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
       (previous.status === 'now' || previous.status === 'later') &&
       previous.kind === 'move' &&
       /^\s+$/.test(gap);
+    // "...Nc6 followed by ...d6", and a list straight after it ("Be3 followed
+    // by Qd2 and Bh6"): the text puts these moves one after the other.
+    const sequenced: boolean =
+      previous !== null &&
+      reader.colourOf(previous) !== null &&
+      (FOLLOWS.test(gap) || (previousSequenced && LIST_GAP.test(gap)));
+    const sequence = sequenced && previous ? reader.colourOf(previous) : null;
     let ref: PlanReference;
 
     if (groups.fianchetto) {
@@ -776,13 +815,13 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
       if (/^[- ]diagonal/i.test(after)) continue;
       ref = reader.route(match[0], namedColour);
     } else if (groups.castle) {
-      ref = reader.move(match[0], { named: namedColour });
+      ref = reader.move(match[0], { named: namedColour, sequence });
     } else {
       const token = match[0];
       if (/^[a-h][1-8]$/.test(token) && (SQUARE_CONTEXT.test(before) || inSquareList)) {
         ref = reader.square(token, token as Square);
       } else {
-        ref = reader.move(token, { named: namedColour });
+        ref = reader.move(token, { named: namedColour, sequence });
         if (ref.status === 'invalid' && answersPrevious) {
           const answer = reader.move(token, { reply: true });
           if (answer.status !== 'invalid')
@@ -796,15 +835,13 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
         }
       }
     }
-    // "...Nc6 followed by ...d6": the text puts one move after the other.
     if (
       previous &&
+      sequence &&
       ref.before.length === 0 &&
       (ref.kind === 'move' || ref.kind === 'route') &&
       ref.status !== 'invalid' &&
-      FOLLOWS.test(gap) &&
-      reader.colourOf(previous) !== null &&
-      reader.colourOf(previous) === reader.colourOf(ref)
+      reader.colourOf(ref) === sequence
     ) {
       ref = reader.follow(ref, [
         ...reader.leadsOf(previous),
@@ -816,6 +853,7 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
     previous = ref;
     previousEnd = at + match[0].length;
     previousInLine = inLine;
+    previousSequenced = sequenced;
 
     // A numbered move that can't be played is the line's history ("after
     // 4.dxc3"), and so is the rest of its line; ledger.js already checks those

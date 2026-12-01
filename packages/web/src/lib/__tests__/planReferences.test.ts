@@ -202,6 +202,13 @@ describe('parsePlan: what real plans say', () => {
     });
   });
 
+  test('a rook move that needs castling first starts from the castled rook', () => {
+    const PIANISSIMO = 'r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQK2R w KQkq - 0 6';
+    expect(only(PIANISSIMO, 'White: often plays Re1.').arrows).toEqual([
+      { from: 'f1', to: 'e1', later: true },
+    ]);
+  });
+
   test('"the g2-bishop" before it gets there points at where it is going', () => {
     const ref = only(PIRC_BD3, "Black: neutralise White's g2-bishop");
     expect(ref).toMatchObject({
@@ -316,6 +323,18 @@ describe('parsePlan: a move that follows earlier ones shows them too', () => {
     const bishop = found.find((r) => r.text === 'Bh6')!;
     expect(bishop.arrows).toEqual([{ from: 'e3', to: 'h6', later: true }]);
     expect(bishop.description).toMatch(/^White bishop from e3 to h6, after Be3/);
+  });
+
+  test('when either of two earlier moves would do, it names neither', () => {
+    const STEINITZ = 'r1bqkbnr/1pp2ppp/p1np4/4p3/B2PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 5';
+    const found = refs(
+      STEINITZ,
+      'Black: play ...Bd7, ...Nf6, ...Be7 and ...O-O; ...Nxd4 is then possible.'
+    );
+    const take = found.find((r) => r.text === '...Nxd4')!;
+    expect(take.status).toBe('later');
+    expect(take.before).toEqual([]);
+    expect(take.description).toBe('Black knight from c6 to d4, once the earlier moves are made');
   });
 
   test('moves only listed side by side stay independent', () => {

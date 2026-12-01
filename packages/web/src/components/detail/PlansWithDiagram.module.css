@@ -52,6 +52,12 @@
     box-shadow: 0 0 0 100vmax var(--surface-base);
     clip-path: inset(0 -100vmax);
   }
+
+  /* Focus scrolls a reference to the top edge, which is under the board:
+     stop below it instead (the top bar, the board and its caption). */
+  .mobilePlans .reference {
+    scroll-margin-top: 400px;
+  }
 }
 
 /* A move, route or piece in the plan text: monospace with a faint underline

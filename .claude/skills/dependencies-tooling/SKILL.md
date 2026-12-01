@@ -155,6 +155,14 @@ install — run `npm ci` before committing, or rely on CI, which runs lint and
   `main`, not the total. Full triage:
   `docs/reviews/2026-08-29-dependabot-triage.md`.
 
+- **Merge the batch one PR at a time, and redo a conflicted bump yourself.**
+  Each merge moves the lockfile, so update the next PR from `main` and let CI
+  rerun before merging it. A remote session cannot steer Dependabot: the GitHub
+  tool garbles `@`-mentions, so `@dependabot rebase` and `recreate` never
+  arrive. Once a PR's lockfile conflicts, make the same bump on your own branch
+  with npm 11, check the diff matches Dependabot's, open it as a new PR, and
+  close the old one as superseded (#254 replaced #240).
+
 - **Closing a Dependabot PR suppresses only the version you closed**, so a
   package blocked on tracked work returns on its next release — #76 came back as
   #89 twenty-two minutes later. Worse, a `0.x` minor is grouped rather than

@@ -284,3 +284,81 @@ describe('parsePlan: never guess', () => {
     expect(rebuilt).toBe(parsed.text);
   });
 });
+
+describe('parsePlan: a move that follows earlier ones shows them too', () => {
+  const RETI = 'rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1';
+  const SICILIAN = 'rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2';
+
+  test('a move only possible after an earlier one carries that one as its lead-in', () => {
+    const [, bishop] = refs(RETI, 'White: play g3 followed by Bg2.');
+    expect(bishop).toMatchObject({ text: 'Bg2', status: 'later' });
+    expect(bishop.before).toEqual([{ from: 'g2', to: 'g3', later: false }]);
+    expect(bishop.description).toBe('White bishop from f1 to g2, after g3');
+  });
+
+  test('the lead-in keeps only the earlier moves this one needs', () => {
+    const found = refs(RETI, 'White: play c4, then g3 and Bg2, then O-O.');
+    const castle = found.find((r) => r.text === 'O-O')!;
+    expect(castle.before.map((a) => a.to)).toEqual(['g3', 'g2']);
+    expect(castle.description).toBe('White castles kingside, after g3 and Bg2');
+  });
+
+  test('"followed by" links two moves that could each be played now', () => {
+    const [, pawn] = refs(SICILIAN, 'Black: develop with ...Nc6 followed by ...d6.');
+    expect(pawn.status).toBe('now');
+    expect(pawn.before).toEqual([{ from: 'b8', to: 'c6', later: false }]);
+    expect(pawn.description).toBe('Black pawn from d7 to d6, after ...Nc6');
+  });
+
+  test('moves only listed side by side stay independent', () => {
+    const [, pawn] = refs(SICILIAN, 'Black: develop with ...Nc6 and ...d6.');
+    expect(pawn.before).toEqual([]);
+  });
+
+  test('a recapture shows the capture it answers', () => {
+    const [, retake] = refs(GIUOCO, 'Black: after ...Bxf2+ Kxf2 the king is exposed.');
+    expect(retake.before.map((a) => `${a.from}-${a.to}`)).toEqual(['c5-f2']);
+    expect(retake.description).toBe('White king from e1 to f2, after ...Bxf2+');
+  });
+});
+
+describe('parsePlan: fianchetto', () => {
+  const RETI = 'rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1';
+  const OPEN = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1';
+
+  test("the king's bishop: pawn up one, bishop onto the long diagonal", () => {
+    const ref = only(RETI, "White: fianchetto the king's bishop.");
+    expect(ref).toMatchObject({ text: 'fianchetto', kind: 'route', status: 'later' });
+    expect(ref.arrows.map((a) => `${a.from}-${a.to}`)).toEqual(['g2-g3', 'f1-g2']);
+    expect(ref.description).toBe('White pawn from g2 to g3, then bishop from f1 to g2');
+  });
+
+  test('a queenside fianchetto for Black', () => {
+    const ref = only(OPEN, 'Black: a queenside fianchetto puts pressure on e4.');
+    expect(ref.arrows.map((a) => `${a.from}-${a.to}`)).toEqual(['b7-b6', 'c8-b7']);
+  });
+
+  test('a bishop already fianchettoed is ringed, not moved', () => {
+    const KIA = 'rnbqkbnr/ppp2ppp/8/3pp3/8/5NP1/PPPPPPBP/RNBQK2R w KQkq - 0 4';
+    const ref = only(KIA, 'White: the fianchettoed bishop presses down the long diagonal.');
+    expect(ref).toMatchObject({ kind: 'piece', status: 'on-board', rings: ['g2'] });
+  });
+
+  test('the wing is read from "kingside" or the bishop named, or it stays text', () => {
+    expect(refs(RETI, 'White: a kingside fianchetto')[0].arrows[1].to).toBe('g2');
+    expect(refs(RETI, 'White: fianchetto the light-squared bishop')[0].arrows[1].to).toBe('g2');
+    expect(refs(RETI, 'White: fianchetto the dark-squared bishop')[0].arrows[1].to).toBe('b2');
+    expect(refs(RETI, 'White: fianchetto a bishop')).toEqual([]);
+  });
+
+  test('a fianchetto that cannot happen is plain text, never a failed reference', () => {
+    const blocked = 'rnbqkbnr/pppppppp/8/8/8/6P1/PPPPPPNP/RNBQKB1R w KQkq - 0 1';
+    expect(refs(blocked, "White: fianchetto the king's bishop")).toEqual([]);
+  });
+
+  test('moves after a fianchetto are read on the board it leaves', () => {
+    const found = refs(RETI, "White: fianchetto the king's bishop, then O-O.");
+    expect(found.map((r) => r.status)).toEqual(['later', 'later']);
+    expect(found[1].before.map((a) => a.to)).toEqual(['g3', 'g2']);
+  });
+});

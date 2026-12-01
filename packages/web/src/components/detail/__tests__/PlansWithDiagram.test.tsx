@@ -113,49 +113,54 @@ describe('PlansWithDiagram', () => {
   describe('mobile', () => {
     const NO_REFS = ['White: develop the pieces', 'Black: play Qh7 at once'];
 
-    test('nothing is open on load, and no static diagram sits above the plans', () => {
+    // One board above the plans that stays in view while they scroll: a tap
+    // redraws it and moves nothing else, so the page never jumps.
+    test('one board sits above the plans from the start, inviting a tap', () => {
       renderIt({ variant: 'mobile' });
-      expect(screen.queryByRole('figure')).toBeNull();
+      const figure = screen.getByRole('figure');
+      expect(figure.className).toMatch(/mobileDiagram/);
+      expect(caption()).toMatch(/Pick a move or square/);
+      expect(lastOptions?.arrows).toEqual([]);
     });
 
-    test('there is no Clear button: a second tap closes the board', () => {
+    test('a tap draws on that same board, captioned with the description', () => {
       renderIt({ variant: 'mobile' });
-      fireEvent.click(screen.getByRole('button', { name: 'Nbd2-f1-g3' }));
-      expect(screen.queryByRole('button', { name: 'Clear' })).toBeNull();
-    });
-
-    test('a tap opens a board under that plan, captioned with the description', () => {
-      renderIt({ variant: 'mobile' });
+      const figure = screen.getByRole('figure');
       const ref = screen.getByRole('button', { name: 'Nbd2-f1-g3' });
       fireEvent.click(ref);
       expect(ref).toHaveAttribute('aria-pressed', 'true');
-      const figure = screen.getByRole('figure');
-      expect(ref.closest('p')?.parentElement).toContainElement(figure);
-      expect(figure.querySelector('figcaption')).toHaveTextContent(
-        'Knight from b1 to d2, then f1, then g3'
-      );
-      expect(figure.querySelector('figcaption')).toHaveTextContent('Position after 5.d3');
+      expect(screen.getByRole('figure')).toBe(figure);
+      expect(caption()).toBe('Knight from b1 to d2, then f1, then g3');
       expect(lastOptions?.arrows).toHaveLength(3);
     });
 
-    test('tapping the same reference again closes the board', () => {
+    test('tapping a reference in another plan moves the drawing, not the board', () => {
+      renderIt({ variant: 'mobile', plans: ['White: Nbd2-f1-g3', 'Black: ...Nf6 and ...d6'] });
+      const figure = screen.getByRole('figure');
+      fireEvent.click(screen.getByRole('button', { name: 'Nbd2-f1-g3' }));
+      fireEvent.click(screen.getByRole('button', { name: '...d6' }));
+      expect(screen.getAllByRole('figure')).toEqual([figure]);
+      expect(screen.getByRole('button', { name: 'Nbd2-f1-g3' })).toHaveAttribute(
+        'aria-pressed',
+        'false'
+      );
+      expect(caption()).toBe('Black pawn from d7 to d6');
+    });
+
+    test('tapping the same reference again clears the drawing and keeps the board', () => {
       renderIt({ variant: 'mobile' });
       const ref = screen.getByRole('button', { name: 'Nbd2-f1-g3' });
       fireEvent.click(ref);
       fireEvent.click(ref);
       expect(ref).toHaveAttribute('aria-pressed', 'false');
-      expect(screen.queryByRole('figure')).toBeNull();
+      expect(lastOptions?.arrows).toEqual([]);
+      expect(screen.getByRole('figure')).toBeInTheDocument();
     });
 
-    test('only one board is open across the plans', () => {
-      renderIt({ variant: 'mobile', plans: ['White: Nbd2-f1-g3', 'Black: ...Nf6 and ...d6'] });
+    test('there is no Clear button: a second tap clears', () => {
+      renderIt({ variant: 'mobile' });
       fireEvent.click(screen.getByRole('button', { name: 'Nbd2-f1-g3' }));
-      fireEvent.click(screen.getByRole('button', { name: '...d6' }));
-      expect(screen.getAllByRole('figure')).toHaveLength(1);
-      expect(screen.getByRole('button', { name: 'Nbd2-f1-g3' })).toHaveAttribute(
-        'aria-pressed',
-        'false'
-      );
+      expect(screen.queryByRole('button', { name: 'Clear' })).toBeNull();
     });
 
     test('focus and hover change nothing: only the click does', () => {
@@ -164,24 +169,7 @@ describe('PlansWithDiagram', () => {
       fireEvent.mouseEnter(ref);
       fireEvent.focus(ref);
       act(() => vi.advanceTimersByTime(500));
-      expect(screen.queryByRole('figure')).toBeNull();
-    });
-
-    test('pinning keeps the tapped button where it was on the screen', () => {
-      const scrollBy = vi.spyOn(window, 'scrollBy').mockImplementation(() => {});
-      renderIt({ variant: 'mobile', plans: ['White: Nbd2-f1-g3', 'Black: ...Nf6 and ...d6'] });
-      fireEvent.click(screen.getByRole('button', { name: 'Nbd2-f1-g3' }));
-      scrollBy.mockClear();
-      const second = screen.getByRole('button', { name: '...d6' });
-      // Before the tap the button is at 500; closing the board above lifts it to 460.
-      const rect = vi
-        .spyOn(second, 'getBoundingClientRect')
-        .mockReturnValueOnce({ top: 500 } as DOMRect)
-        .mockReturnValue({ top: 460 } as DOMRect);
-      fireEvent.click(second);
-      expect(rect).toHaveBeenCalledTimes(2);
-      expect(scrollBy).toHaveBeenCalledWith(0, -40);
-      scrollBy.mockRestore();
+      expect(lastOptions?.arrows).toEqual([]);
     });
 
     test('a page with no references keeps the static diagram, captioned with the position', () => {

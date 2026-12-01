@@ -43,7 +43,10 @@ for (const i of [0, 1, 2]) {
   console.error('file', i, 'done');
 }
 // Per level: a rating window, two fit thresholds (strict = night 11, lenient = the owner's "more often").
-const WIN = { u1400: [600, 1400], '1400': [1300, 1800], '1800': [1700, 2200], '2200': [2100, 3400] };
+// Night 12 critic: puzzle ratings run above game ratings, so each window starts above its band's
+// floor, and windows do not overlap. A line short of 3 is filled from the level below.
+const WIN = { u1400: [800, 1500], '1400': [1500, 1900], '1800': [1900, 2300], '2200': [2300, 3400] };
+const BELOW = { u1400: null, '1400': 'u1400', '1800': '1400', '2200': '1800' };
 const FIT = { strict: [0.75, 0.8], lenient: [0.66, 0.7] };
 const pick = (s, band, fit, side) => { const [lo, hi] = WIN[band]; const [m, b] = FIT[fit]; const seen = new Set(); const out = [];
   for (const x of s.c.filter((x) => x[2] >= m && x[1] >= b && x[4] >= lo && x[4] <= hi && reach(s, x[6])).sort((a, b) => b[2] - a[2] || b[1] - a[1] || b[5] - a[5])) {
@@ -51,8 +54,11 @@ const pick = (s, band, fit, side) => { const [lo, hi] = WIN[band]; const [m, b] 
   return out; };
 const sideOf = (name) => { let side = 'white'; for (const m of name.matchAll(/(Defen[cs]e|Declined|Accepted|Countergambit|Counterattack)|(Gambit|Attack|System|Opening)/g)) side = m[1] ? 'black' : 'white'; return side; }; // as PlayThrough's defaultSide
 const stats = {}; const files = {};
+const pickFill = (s, band, fit, side) => { let out = pick(s, band, fit, side).slice(0, 3); const seen = new Set(out.map((x) => x[0]));
+  for (let b = BELOW[band]; out.length < 3 && b; b = BELOW[b]) for (const x of pick(s, b, fit, side)) if (out.length < 3 && !seen.has(x[0])) { seen.add(x[0]); out.push(x); }
+  return out; };
 for (const band of Object.keys(WIN)) for (const fit of Object.keys(FIT)) { const k = band + ':' + fit; const st = { any: 0, three: 0, both: 0, n: 0, med: [] }; const o = {};
-  for (const s of spec) { const w = pick(s, band, fit, 'white').slice(0, 3), bl = pick(s, band, fit, 'black').slice(0, 3);
+  for (const s of spec) { const w = pickFill(s, band, fit, 'white'), bl = pickFill(s, band, fit, 'black');
     if (w.length || bl.length) st.both++; if (w.length + bl.length) { st.n += w.length + bl.length; for (const x of [...w, ...bl]) st.med.push(x[3]); }
     const mine = sideOf(s.name) === 'white' ? w : bl; if (mine.length) st.any++; if (mine.length >= 3) st.three++;
     const f = (x) => ({ id: x[0], fen: x[6], moves: x[7].split(' '), rating: x[4] });

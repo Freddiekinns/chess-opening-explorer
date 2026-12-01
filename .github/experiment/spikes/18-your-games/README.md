@@ -35,8 +35,15 @@ lines of `spikes/17` (3+ ply, 5,000+ games at 1400). `leave.mjs`.
 
 ## What it means
 
-- **Killed: "the line you keep leaving"** (the deviation trainer's premise).
-- **Reframed (idea 29): "your lines".** From a player's own games, the lines
+- **Not supported: "the line you keep forgetting".** The repeated move is the
+  same move, not a varying slip, so whatever it is, it is not forgetting.
+  Whether it is a fair choice or a misconception the data cannot tell (the
+  critic, same night): "you keep going wrong here" would need the engine's
+  verdict on the player's move, and night 9 showed score is not soundness. The
+  sample is also biased to binge blitz players (20+ games in a few hours), and
+  "the book" is the whole ECO tree, not the player's intended line. 59 of 361
+  positions (16%) did vary.
+- **Holds (idea 29): "your lines".** From a player's own games, the lines
   they actually reach most, each opening the play-through. The Analyse page
   already fetches up to 500 games by username and links each opening to its
   page; with 500 games instead of 23, a 6+ ply line recurring is the norm, not

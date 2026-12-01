@@ -55,7 +55,8 @@ page reaches almost nobody.
   most, each opening the play-through. **The deviation-trainer premise died
   tonight:** 211 of 300 club players leave the book at the same place in 2+
   games, median ply 4, but in 302 of 361 cases with the same move every time.
-  It is a habit, not a forgotten line. What holds: 84% of their games reach a
+  Not forgetting: a choice or a misconception, which only an engine check on
+  their move could tell apart (critic, same night). What holds: 84% of their games reach a
   popular line's end, and a 6+ ply line recurs in 2+ of ~23 games for 168 of
   300. Risk: Analyse's traffic (15 people a month).
 - **30. A course per family** — `testing` (`spikes/19`). "Learn the Caro-Kann

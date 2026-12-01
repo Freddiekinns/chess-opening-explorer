@@ -20,7 +20,7 @@ behind Practice rather than on a page of its own.
 | C. Your lines (idea 29) | A player who links their Lichess or Chess.com name | 300 real club players' games (`spikes/18`) | Small: a link from Analyse, later |
 | D. "How do I beat the London?" (idea 33) | After a loss | Site search (`spikes/` in `ideas.md`) | Real gap, but it is search and Google, not a new feature |
 | E. Course in chapters (idea 30) | The "free chess book" | Named lines as chapters | **Killed**, became B |
-| F. The line you keep leaving (deviation trainer) | Same as C | Same 300 players | **Killed** |
+| F. The line you keep leaving (deviation trainer) | Same as C | Same 300 players | **Not supported**: a habit or a misconception, not forgetting; needs the engine to say which |
 
 ## What the tests showed
 
@@ -49,8 +49,9 @@ player keeps _forgetting_ a line at the same place. In ~3 hours of real Lichess
 games, 300 club players (1000–1800, about 23 games each): 211 do leave the book
 at the same place twice or more, at a median of move 2. But in 302 of 361 cases
 they play **the same move every time**: 1.d4 Nf6 2.Nc3 e6, seven games out of
-seven. That's a habit, not a slip, and telling them they "go wrong" there would
-be false. What does hold: 84% of their games reach the end of one of our
+seven. Whatever that is, it isn't forgetting a line. It may be a fair choice
+or a misconception, and only an engine check on their move could say which, so
+"you keep going wrong here" can't be said from the games alone. What does hold: 84% of their games reach the end of one of our
 popular lines, and for 168 of 300 a 6+ move line comes up at least twice. So
 "your lines, each one a play-through" works, from the Analyse page that already
 fetches 500 games. It's a link, and 15 people a month use that page.

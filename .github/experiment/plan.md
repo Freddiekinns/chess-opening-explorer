@@ -17,8 +17,8 @@ added the per-level surprises to #252, wrote the Gate C plan
    Night 15 writes the retrospective whether or not anything ships; night 14
    gathers its facts (gates and dates, owner questions answered, assumptions
    that proved wrong, rework, cost per night from the journal's Cost lines).
-3. If the owner says yes to 9: **Gate C PR 1** (data and route) as
-   `gates/gate-c-plan.md` says; check the `api/data/` bundling first.
+3. If the owner says yes to 9: **the one Gate C PR** behind the flag, as
+   `gates/gate-c-plan.md` says (bundling already checked by night 13's critic).
 4. If B is chosen: **engine-check the tree's options** (spike 27's picks, spike
    22's fills) and only offer a pick on lines with enough games.
 5. `[local]` Search Console: do people search "how to beat the London"? Now only

@@ -280,6 +280,13 @@ describe('parsePlan: exchanges, lists and named sides', () => {
 });
 
 describe('parsePlan: never guess', () => {
+  test('a numbered line lists every move, so no unsaid one is guessed in between', () => {
+    const FRENCH = 'rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2';
+    // Nd2 needs d4 first; in "(3.Nd2)" that is history, not a plan to draw.
+    expect(refs(FRENCH, 'White: in the Tarrasch (3.Nd2), keep a flexible centre.')).toEqual([]);
+    expect(only(FRENCH, 'White: develop with Nd2 later.').status).toBe('later');
+  });
+
   test('text with no references is one plain segment', () => {
     const parsed = parsePlan(GIUOCO, 'White: create threats against the king');
     expect(parsed.segments).toEqual(['Create threats against the king']);

@@ -456,11 +456,14 @@ class PlanReader {
    * Now, later, or null: one step for one side. `running` reads it on the
    * plan's board first, for a move the text puts after earlier ones ("Be3
    * followed by Qd2 and Bh6": the bishop goes to h6 from e3, not c1).
+   * `exact` skips the guess at an unsaid move first: a numbered line lists
+   * every move, and the search for one is most of the parse time.
    */
   private step(
     colour: Color,
     move: string | { from: string; to: string },
-    running = false
+    running = false,
+    exact = false
   ): { move: Move; later: boolean } | null {
     const sim = running ? this.sim(colour) : null;
     const onRunning = sim ? tryMove(new Chess(sim.fen()), move) : null;
@@ -481,10 +484,13 @@ class PlanReader {
       this.advance(colour, move);
       return { move: later, later: true };
     }
+    if (exact) return null;
     const fresh = boardFor(this.fen, colour);
+    // Until the plan has moved its board, the two searches are the same one.
+    const same = simCopy && fresh && simCopy.fen() === fresh.fen();
     const prepared =
       (simCopy && this.afterOneQuietMove(simCopy, colour, move)) ||
-      (fresh && this.afterOneQuietMove(fresh, colour, move));
+      (fresh && !same && this.afterOneQuietMove(fresh, colour, move));
     if (prepared) {
       this.advance(colour, move);
       return { move: prepared, later: true };
@@ -532,7 +538,13 @@ class PlanReader {
 
   move(
     text: string,
-    opts: { named?: Color | null; reply?: boolean; sequence?: Color | null } = {}
+    opts: {
+      named?: Color | null;
+      reply?: boolean;
+      sequence?: Color | null;
+      /** Part of a numbered line: no unsaid move is guessed in between. */
+      exact?: boolean;
+    } = {}
   ): PlanReference {
     const san = normaliseSan(text);
     const answer = opts.reply ? this.reply(san) : null;
@@ -540,7 +552,7 @@ class PlanReader {
     for (const colour of colours) {
       const result = answer
         ? { move: answer.move, later: true }
-        : this.step(colour, san, colour === opts.sequence);
+        : this.step(colour, san, colour === opts.sequence, opts.exact);
       if (!result) continue;
       const { move, later } = result;
       const description = move.san.startsWith('O-O')
@@ -802,6 +814,8 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
       reader.colourOf(previous) !== null &&
       (FOLLOWS.test(gap) || (previousSequenced && LIST_GAP.test(gap)));
     const sequence = sequenced && previous ? reader.colourOf(previous) : null;
+    // "6.Rf1 Qxe4+": a move straight after a numbered one carries on its line.
+    const inLine: boolean = MOVE_NUMBER.test(before) || (previousInLine && /^\s+$/.test(gap));
     let ref: PlanReference;
 
     if (groups.fianchetto) {
@@ -819,13 +833,13 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
       if (/^[- ]diagonal/i.test(after)) continue;
       ref = reader.route(match[0], namedColour);
     } else if (groups.castle) {
-      ref = reader.move(match[0], { named: namedColour, sequence });
+      ref = reader.move(match[0], { named: namedColour, sequence, exact: inLine });
     } else {
       const token = match[0];
       if (/^[a-h][1-8]$/.test(token) && (SQUARE_CONTEXT.test(before) || inSquareList)) {
         ref = reader.square(token, token as Square);
       } else {
-        ref = reader.move(token, { named: namedColour, sequence });
+        ref = reader.move(token, { named: namedColour, sequence, exact: inLine });
         if (ref.status === 'invalid' && answersPrevious) {
           const answer = reader.move(token, { reply: true });
           if (answer.status !== 'invalid')
@@ -852,8 +866,6 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
         { text: previous.text, arrows: previous.arrows },
       ]);
     }
-    // "6.Rf1 Qxe4+": a move straight after a numbered one carries on its line.
-    const inLine: boolean = MOVE_NUMBER.test(before) || (previousInLine && /^\s+$/.test(gap));
     previous = ref;
     previousEnd = at + match[0].length;
     previousInLine = inLine;

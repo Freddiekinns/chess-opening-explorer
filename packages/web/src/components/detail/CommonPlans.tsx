@@ -61,8 +61,10 @@ const MobilePlanGroup: React.FC<{
   const shown = expanded ? plans : plans.slice(0, MOBILE_GROUP_COLLAPSED);
 
   return (
-    <div className={`${styles.mobileGroup} ${SIDE_CONFIG[side].className}`}>
-      <div className={styles.mobileGroupLabel}>{MOBILE_GROUP_LABELS[side]}</div>
+    <div className={`${styles.sideGroup} ${SIDE_CONFIG[side].className}`}>
+      <div className={`${styles.sideLabel} ${styles.mobileGroupLabel}`}>
+        {MOBILE_GROUP_LABELS[side]}
+      </div>
       <div className={styles.mobileGroupPlans}>
         {shown.map((plan, i) => (
           <div key={i} className={styles.mobilePlanRow}>
@@ -225,8 +227,11 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
         {columns.map(
           ([label, side, sidePlans]) =>
             sidePlans.length > 0 && (
-              <div key={side} className={styles.structuredColumn}>
-                <div className={styles.structuredColumnLabel}>{label}</div>
+              <div
+                key={side}
+                className={`${styles.structuredColumn} ${styles.sideGroup} ${SIDE_CONFIG[side].className}`}
+              >
+                <div className={`${styles.structuredColumnLabel} ${styles.sideLabel}`}>{label}</div>
                 {sidePlans.map((plan, i) => (
                   <p key={i} className={`${styles.cardPlanText} ${styles.byColourPlan}`}>
                     {renderPlanText(plan.raw, plan.text)}

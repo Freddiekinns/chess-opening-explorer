@@ -12,6 +12,14 @@
   top: calc(60px + var(--space-4));
 }
 
+/* Room kept for the longest caption a reference gets (76 characters across
+   every page in 2026-12: two lines, and the position under them), so picking
+   or hovering one never changes the diagram's height and moves the sections
+   below. */
+.diagramColumn figcaption {
+  min-height: calc(3 * 1.5em + var(--space-1));
+}
+
 @media (max-width: 1023px) {
   .layout {
     grid-template-columns: minmax(0, 720px);

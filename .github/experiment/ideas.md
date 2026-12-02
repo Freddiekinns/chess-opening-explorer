@@ -95,7 +95,31 @@ page reaches almost nobody.
   the london" and "how to play against caro kann" return **no results**;
   "against london system" returns the Accelerated London, then the Modern
   Defense and Van't Kruijs. Site search is little used (10 starts a month), so
-  what matters is Google's queries (`[local]`, Search Console).
+  what matters is Google's queries (`[local]`, Search Console). **Night 13
+  (`spikes/24`), `testing` → a door, not a feature:** Google's suggestions show
+  the intent is common ("how to play against the…" → an opening 8 in 10). But
+  the stats can't answer it: no clear best reply for 6 of 15 systems; where
+  there is one, 11 of 18 lose 30+ cp (Blackburne Shilling, Nxf7 vs Stafford).
+  The 7 sound ones are named lines we have. Needs a crawlable page type (owner,
+  crawl graph); not built.
+- **36. The page plays the line by itself** — `untested`. Spike 23: Practice is
+  above the fold at 390 px and 89% don't press it, so visibility isn't the
+  lever. The board animates the line once on arrival (reduced motion: no), and
+  Practice becomes "now you try". Risk: a lookup visitor wanted the end
+  position; at ~30 people a week only the owner can judge it.
+- **37. One move, inline** — `untested`. Under the board: "What does White play
+  next here?" One drag on the page's own board, no overlay; right or wrong, it
+  offers the rest as the play-through. A one-move commitment for a one-glance
+  visit. Risk: it is a quiz on a page someone came to read.
+- **38. Re-test reminder as a calendar file** — `untested`. The end screen
+  offers "Test me again on Friday" as an `.ics` download with a link back to the
+  page: a return reason with no account and no server (question 11). Risk:
+  nobody adds calendar events from a chess site; trivial to build, untestable
+  here.
+- **39. Opening of the day** — `untested`. One line a day for everyone on the
+  landing page, played from memory, with a shareable result grid. A return
+  reason and growth (32) in one. Risk: home has 80 people a month; a daily habit
+  needs many more than that to show.
 - **34. Guess what your level plays** — `untested` (was 12). In Watch, guess
   before the bars show. Risk: Watch pauses only at real splits (top move under
   60%), so the guess is close to a coin flip there.

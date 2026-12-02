@@ -63,6 +63,16 @@ the Modern Defense second. The page and "Play as Black instead" already answer
 the question once you're there. Whether people search like this on Google is a
 Search Console question (`[local]`).
 
+_Night 13 (`spikes/24`):_ people do search like this: Google completes "how to
+play against the…" to a chess opening 8 times in 10. But our stats can't be the
+answer. For 6 of 15 common systems every reply scores within 3 points at most
+levels; where one scores clearly better, Stockfish says it is a trick 11 times
+in 18 (the Blackburne Shilling against the Italian, Nxf7 against the Stafford).
+The 7 sound ones (...c5 against the London, d5 against the Alapin) are theory
+the site already has as named lines. So D is a door from Google into A, which
+means a new kind of crawlable page and the owner's yes on the crawl graph, not a
+feature of its own.
+
 ## My recommendation
 
 1. **A now:** plan Gate C for the play-through behind Practice, as three small

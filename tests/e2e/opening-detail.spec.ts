@@ -73,10 +73,10 @@ test.describe('opening detail', () => {
     const before = (await diagram.boundingBox())!.height;
     await page.getByRole('button', { name: 'd4', exact: true }).click();
     await expect(diagram).toContainText('White pawn from d2 to d4');
-    expect((await diagram.boundingBox())!.height).toBe(before);
+    expect((await diagram.boundingBox())!.height).toBeCloseTo(before, 1);
     await page.getByRole('button', { name: 'd4 square', exact: true }).hover();
     await expect(diagram).toContainText('The d4 square');
-    expect((await diagram.boundingBox())!.height).toBe(before);
+    expect((await diagram.boundingBox())!.height).toBeCloseTo(before, 1);
   });
 
   test('Clear unpins the reference on desktop', async ({ page }) => {

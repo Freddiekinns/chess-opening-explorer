@@ -89,7 +89,12 @@ page reaches almost nobody.
   filter stays. One level deeper: 68 of 102 new positions filled. The games' top
   move matches our shards' at 92 of 94 known positions. So B needs a generator
   under `tools/` (like the puzzles), not a token-limited data run. Flat holes
-  could accept both top moves where both are sound.
+  could accept both top moves where both are sound. **Spike 26:** simulated
+  rounds now end at a hole 0–1% of the time (was 14–88%; Najdorf still 38%),
+  with 11–32 positions a family. New problem: the most played move is split
+  (under 40%) on 100% of Italian, Scandinavian and Vienna rounds, so the drill
+  must let the learner pick their line once at a split and keep it: the tree
+  becomes their repertoire.
 - **31. A line a day** — `untested`. Two minutes, one line from your saved
   openings or your last session, a local streak. Risk: with no notification,
   nothing brings anyone back to see it; `/repertoire` has 5 people.

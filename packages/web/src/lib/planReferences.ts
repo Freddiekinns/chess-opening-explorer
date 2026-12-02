@@ -81,6 +81,8 @@ const TOKEN = new RegExp(
   '(?<![A-Za-z0-9])(?:' +
     [
       `(?<fianchetto>[Ff]ianchetto(?:e[sd]|ing|s)?)`,
+      `(?<castleWord>(?:(?:[Kk]ing|[Qq]ueen)-?side\\s+|(?:[Ll]ong|[Ss]hort)\\s+)?[Cc]astl(?:es|e|ing)(?:\\s+(?:on\\s+the\\s+)?(?:king|queen)-?side|\\s+(?:short|long))?)`,
+      `(?<fileRook>[a-h])-rook`,
       `(?<breakSq>${SQ})[- ]pawn[- ](?:break|push|advance|lever|thrust|storm)s?(?![A-Za-z])`,
       `(?<pieceSq>${SQ})[- ](?<pieceName>bishop|knight|rook|queen|king|pawn)(?![A-Za-z])`,
       `(?<square>${SQ})[- ](?:squares?|outposts?)(?![A-Za-z])`,
@@ -99,6 +101,14 @@ const SQUARE_CONTEXT =
 /** A side named just before a move, in the same clause: "after White plays c4". */
 const NAMED_SIDE =
   /\b(white|black)\s+(?:(?:often|usually|typically|can|may|might|will|then|later)\s+)?(?:plays?|playing|push(?:es)?|castles?|answers?|repl(?:y|ies)|responds?|captures?|takes?|recaptures?)\s+(?:with\s+)?$/i;
+
+/** "Black castles", "White can castle": the side just before a castling word. */
+const CASTLING_SIDE =
+  /\b(white|black)\s+(?:(?:often|usually|typically|can|may|might|will|then|later|must|should)\s+)?$/i;
+
+/** Castling a plan stops, rather than makes: "can't castle", "from castling". */
+const CASTLING_DENIED =
+  /\b(?:can(?:not|'t|’t)|unable\s+to|from|prevent(?:s|ing)?|stop(?:s|ping)?|before\s+(?:white|black|the\s+opponent)\s+can|without)\s+$/i;
 
 /** What separates items of a list: ", ", " and ", " or ", ", and ". */
 const LIST_GAP = /^\s*(?:,|\/|and|or|,\s*(?:and|or))\s*$/;
@@ -275,12 +285,17 @@ class PlanReader {
   }
 
   /** Records an accepted reference, so later ones can show it as a lead-in. */
-  private remember(ref: PlanReference, colour: Color, leads: LeadIn[] = []): PlanReference {
+  private remember(
+    ref: PlanReference,
+    colour: Color,
+    leads: LeadIn[] = [],
+    label = ref.text
+  ): PlanReference {
     const result = withLeadIn(ref, leads);
     this.made.set(result, { colour, leads });
     const list = this.played.get(colour) ?? [];
     list.push({
-      text: ref.text,
+      text: label,
       arrows: ref.arrows,
       steps: ref.arrows.map(({ from, to }) => ({ from, to })),
     });
@@ -297,10 +312,10 @@ class PlanReader {
     return result;
   }
 
-  /** Whether `move` can be played once the given earlier moves are. */
-  private playableAfter(colour: Color, earlier: { steps: Step[] }[], move: Step): boolean {
+  /** The position once the given earlier moves are played, `colour` to move. */
+  private boardAfter(colour: Color, earlier: { steps: Step[] }[]): Chess | null {
     const board = boardFor(this.fen, colour);
-    if (!board) return false;
+    if (!board) return null;
     for (const entry of earlier) {
       for (const step of entry.steps) {
         if (!tryMove(board, step)) break;
@@ -308,7 +323,137 @@ class PlanReader {
         if (board.turn() !== colour) board.undo();
       }
     }
-    return tryMove(board, move) !== null;
+    return board;
+  }
+
+  /** Whether `move` can be played once the given earlier moves are. */
+  private playableAfter(colour: Color, earlier: { steps: Step[] }[], move: Step): boolean {
+    return tryMove(this.boardAfter(colour, earlier), move) !== null;
+  }
+
+  /** Whether one side could make `san`, now or after the plan's moves so far. */
+  private couldPlay(colour: Color, san: string): boolean {
+    const sim = this.sim(colour);
+    return Boolean(
+      tryMove(boardFor(this.fen, colour), san) ||
+      (sim && tryMove(new Chess(sim.fen()), san)) ||
+      (sim && this.afterOneQuietMove(new Chess(sim.fen()), colour, san))
+    );
+  }
+
+  /** The side a word-only reference is for: the side named, then the plan's. */
+  private wordColour(named: Color | null): Color | null {
+    return named ?? (this.side === 'white' ? 'w' : this.side === 'black' ? 'b' : null);
+  }
+
+  /**
+   * "Castle", "castle kingside", "queenside castling": the castling move. With
+   * no wing said, the one castling that can happen; null when both can, or
+   * neither, or when the word isn't a move ("castling rights"), so the text
+   * stays plain rather than counting as a failed reference.
+   */
+  castling(
+    text: string,
+    before: string,
+    after: string,
+    named: Color | null,
+    sequence: Color | null = null
+  ): PlanReference | null {
+    const side = CASTLING_SIDE.exec(before)?.[1]?.toLowerCase();
+    const colour = this.wordColour(side === 'white' ? 'w' : side === 'black' ? 'b' : named);
+    if (
+      !colour ||
+      CASTLING_DENIED.test(before) ||
+      /^\s+rights?\b/i.test(after) ||
+      /\bopposite(?:-side)?\s+$/i.test(before) ||
+      // "castle early with 0-0": the notation is the link.
+      /^[^.;]*?(?:O-O|0-0)/.test(after)
+    ) {
+      return null;
+    }
+    let san: 'O-O' | 'O-O-O' | null = /king|short/i.test(text)
+      ? 'O-O'
+      : /queen|long/i.test(text)
+        ? 'O-O-O'
+        : null;
+    if (!san) {
+      const open = (['O-O', 'O-O-O'] as const).filter((m) => this.couldPlay(colour, m));
+      if (open.length !== 1) return null;
+      san = open[0];
+    }
+    // Remembered for "the f-rook", but kept off the running board: prose that
+    // says "castle, then f4" skips the move that unpins f2 ("...Qb6" pins it
+    // to a king on g1), and would fail a move it means.
+    const sim = this.sim(colour);
+    const kept = { sim: sim && new Chess(sim.fen()), lastMove: this.lastMove };
+    const ref = this.move(san, { named: colour, label: san, sequence });
+    this.sims.set(colour, kept.sim);
+    this.lastMove = kept.lastMove;
+    if (ref.status === 'invalid') return null;
+    const result = { ...ref, text };
+    const made = this.made.get(ref);
+    if (made) this.made.set(result, made);
+    return result;
+  }
+
+  /**
+   * "The f-rook": the side's rook on that file, or the one the plan's earlier
+   * moves put there (castling puts the h-rook on f1). Null when there is none,
+   * so the text stays plain.
+   */
+  fileRook(text: string, file: string, named: Color | null): PlanReference | null {
+    const colour = this.wordColour(named);
+    if (!colour) return null;
+    const rooksOn = (board: Chess | null) =>
+      board
+        ? ['1', '2', '3', '4', '5', '6', '7', '8']
+            .map((rank) => `${file}${rank}` as Square)
+            .filter((sq) => {
+              const p = board.get(sq);
+              return p?.type === 'r' && p.color === colour;
+            })
+        : [];
+    const now = rooksOn(this.base);
+    if (now.length === 1) {
+      return {
+        text,
+        kind: 'piece',
+        status: 'on-board',
+        arrows: [],
+        before: [],
+        highlight: [],
+        rings: now,
+        description: `The ${COLOUR_NAME[colour]} rook on ${now[0]}`,
+      };
+    }
+    if (now.length) return null;
+    const earlier = this.played.get(colour) ?? [];
+    const later = rooksOn(this.boardAfter(colour, earlier));
+    if (later.length !== 1) return null;
+    const leads = earlier
+      .filter(
+        (_, i) =>
+          !rooksOn(
+            this.boardAfter(
+              colour,
+              earlier.filter((__, j) => j !== i)
+            )
+          ).length
+      )
+      .map(({ text: t, arrows }) => ({ text: t, arrows }));
+    return withLeadIn(
+      {
+        text,
+        kind: 'piece',
+        status: 'later',
+        arrows: [],
+        before: [],
+        highlight: [],
+        rings: later,
+        description: `The ${COLOUR_NAME[colour]} rook on ${later[0]}`,
+      },
+      leads
+    );
   }
 
   /**
@@ -542,6 +687,8 @@ class PlanReader {
       named?: Color | null;
       reply?: boolean;
       sequence?: Color | null;
+      /** How a later lead-in names this move: "O-O" for "castle". */
+      label?: string;
       /** Part of a numbered line: no unsaid move is guessed in between. */
       exact?: boolean;
     } = {}
@@ -571,7 +718,8 @@ class PlanReader {
           description: later ? `${description}, once the earlier moves are made` : description,
         },
         colour,
-        leads
+        leads,
+        opts.label
       );
     }
     const target = sanTarget(san);
@@ -820,6 +968,14 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
 
     if (groups.fianchetto) {
       const found = reader.fianchetto(match[0], before, after);
+      if (!found) continue;
+      ref = found;
+    } else if (groups.castleWord) {
+      const found = reader.castling(match[0], before, after, namedColour, sequence);
+      if (!found) continue;
+      ref = found;
+    } else if (groups.fileRook) {
+      const found = reader.fileRook(match[0], groups.fileRook, namedColour);
       if (!found) continue;
       ref = found;
     } else if (groups.breakSq) {

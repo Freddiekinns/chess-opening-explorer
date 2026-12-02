@@ -64,6 +64,21 @@ test.describe('opening detail', () => {
     await expect(diagram).toContainText('White pawn from d2 to d4');
   });
 
+  test('picking references on desktop never changes the diagram height', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto(`/opening/${encodeURIComponent(testOpenings[0].fen)}`);
+
+    const diagram = page.getByRole('figure', { name: 'Position after 2...d6' });
+    await expect(diagram).toContainText('Pick a move or square in the plans');
+    const before = (await diagram.boundingBox())!.height;
+    await page.getByRole('button', { name: 'd4', exact: true }).click();
+    await expect(diagram).toContainText('White pawn from d2 to d4');
+    expect((await diagram.boundingBox())!.height).toBe(before);
+    await page.getByRole('button', { name: 'd4 square', exact: true }).hover();
+    await expect(diagram).toContainText('The d4 square');
+    expect((await diagram.boundingBox())!.height).toBe(before);
+  });
+
   test('Clear unpins the reference on desktop', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto(`/opening/${encodeURIComponent(testOpenings[0].fen)}`);

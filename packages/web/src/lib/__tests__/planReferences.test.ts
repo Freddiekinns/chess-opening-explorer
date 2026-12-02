@@ -403,3 +403,49 @@ describe('parsePlan: fianchetto', () => {
     expect(found[1].before.map((a) => a.to)).toEqual(['g3', 'g2']);
   });
 });
+
+describe('parsePlan: castling in words', () => {
+  const SCOTCH_GAMBIT = 'r1bqkbnr/pppp1ppp/2n5/8/2BpP3/5N2/PPP2PPP/RNBQK2R b KQkq - 1 4';
+  const START = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1';
+
+  test('"castle" with only one castling possible is that one', () => {
+    const ref = only(SCOTCH_GAMBIT, 'White: castle quickly.');
+    expect(ref).toMatchObject({ text: 'castle', kind: 'move', status: 'now' });
+    expect(ref.arrows).toEqual([{ from: 'e1', to: 'g1', later: false }]);
+    expect(ref.description).toBe('White castles kingside');
+  });
+
+  test('the wing said beside it is part of the link', () => {
+    const QGD = 'r1bqk2r/pppnbppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR w KQkq - 1 6';
+    expect(only(QGD, 'White: castle queenside and attack.').text).toBe('castle queenside');
+    expect(only(QGD, 'White: castle queenside and attack.').arrows[0].to).toBe('c1');
+    expect(only(QGD, 'White: queenside castling, then a pawn storm.').arrows[0].to).toBe('c1');
+  });
+
+  test('with both castlings open and no wing said, it stays text', () => {
+    const OPEN = 'r3kbnr/pppqpppp/2n5/3p1b2/3P1B2/2N1PN2/PPPQBPPP/R3K2R w KQkq - 6 7';
+    expect(refs(OPEN, 'White: castle and attack.')).toEqual([]);
+  });
+
+  test('"the castled king" and castling rights are not moves', () => {
+    expect(refs(SCOTCH_GAMBIT, 'White: attack the castled king')).toEqual([]);
+    expect(refs(START, 'White: keep the castling rights')).toEqual([]);
+  });
+
+  test('the f-rook after castling is the rook castling put there', () => {
+    const found = refs(SCOTCH_GAMBIT, 'White: castle quickly and use the f-rook against f7.');
+    const rook = found.find((r) => r.text === 'f-rook')!;
+    expect(rook).toMatchObject({ kind: 'piece', status: 'later', rings: ['f1'] });
+    expect(rook.before).toEqual([{ from: 'e1', to: 'g1', later: false }]);
+    expect(rook.description).toBe('The White rook on f1, after O-O');
+  });
+
+  test('a rook already on its file is ringed; one that never gets there is text', () => {
+    const OPEN_E = 'r1bqk2r/pppp1ppp/2n2n2/2b5/2B5/5N2/PPP2PPP/RNBQR1K1 w kq - 0 7';
+    expect(only(OPEN_E, 'White: the e-rook pins along the file')).toMatchObject({
+      status: 'on-board',
+      rings: ['e1'],
+    });
+    expect(refs(START, 'White: double on the c-rook')).toEqual([]);
+  });
+});

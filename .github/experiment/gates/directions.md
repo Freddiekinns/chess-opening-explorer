@@ -16,7 +16,7 @@ behind Practice rather than on a page of its own.
 | Direction                                        | Who, when                                                                       | Tested tonight                                                                      | Verdict                                                                                      |
 | ------------------------------------------------ | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | **A. Play-through behind Practice** (Gate B)     | Anyone on an opening page who wants to learn the line                           | Your two phone tests; Revision 2 (`gate-b.md`)                                      | **Pick.** Ready to plan Gate C                                                               |
-| **B. Your opening as a tree** (idea 35)          | Someone who has picked an opening: "the Caro-Kann at your level is 8 positions" | Built from the stats for 10 families (`spikes/19`); a clickable spike (`spikes/21`) | **Promising, next.** Needs a data run to fill holes                                          |
+| **B. Your opening as a tree** (idea 35)          | Someone who has picked an opening: "the Caro-Kann at your level is 8 positions" | Built from the stats for 10 families (`spikes/19`); a clickable spike (`spikes/21`) | **Promising, next.** Holes fill from CC0 games (`spikes/22`)                                 |
 | C. Your lines (idea 29)                          | A player who links their Lichess or Chess.com name                              | 300 real club players' games (`spikes/18`)                                          | Small: a link from Analyse, later                                                            |
 | D. "How do I beat the London?" (idea 33)         | After a loss                                                                    | Site search on the local API (`ideas.md`, 33)                                       | Real gap, but it is search and Google, not a new feature                                     |
 | E. Course in chapters (idea 30)                  | The "free chess book"                                                           | Named lines as chapters                                                             | **Killed**, became B                                                                         |
@@ -43,6 +43,15 @@ the tree has about as many unanswered opponent moves as answers (Caro-Kann 8 and
 0–2 a family. Filling them needs the Lichess explorer through our proxy: about
 1,200 calls for 30 families at four levels, ~50 minutes of its 25 a minute. That
 is a data run, so it is your call.
+
+_Night 13 (`spikes/22`): no explorer needed._ Two monthly files of Lichess's own
+CC0 game database (2.8M games, free from Hugging Face) fill 42 of the 56 holes
+across ten families at Intermediate, and 12 of 13 at Beginner. The rest are
+positions where two moves are equally common (11) or too rare (3). The filled
+answers are real theory (5...Bxd3 against the Advance's 5.Bd3; 5...Bg4 in the
+Exchange with 4.Nf3); Stockfish rejects 3 of 42, so the engine filter stays. One
+move deeper, two thirds of the new positions fill too. So B is a generator under
+`tools/` next to the puzzles', not a run against our token.
 
 **C and F. Your own games.** The deviation trainer we planned in July assumes a
 player keeps _forgetting_ a line at the same place. In ~3 hours of real Lichess

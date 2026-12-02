@@ -10,17 +10,20 @@ not answered by the next night. Answered ones move to **Decided** with the date.
    named "surprises" in the prototype and per level. _Meanwhile: kept, and asked
    again inside question 12._
 
-9. **Gate B, Revision 2: good enough to plan Gate C?** (Asked in #249 as
-   "12".) The play-through behind
-   Practice, as three small PRs behind the flag (`gates/gate-b.md`, Revision 2;
-   PR #252's preview). Also answers 8 (are "surprises" the connected test)
-   and 10. _Meanwhile: nights write the Gate C plan as a file and build nothing
-   for production._ Night 13 wrote it: `gates/gate-c-plan.md`.
+9. **Gate B, Revision 2: good enough to plan Gate C?** (Asked in #249 as "12".)
+   The play-through behind Practice, as three small PRs behind the flag
+   (`gates/gate-b.md`, Revision 2; PR #252's preview). Also answers 8 (are
+   "surprises" the connected test) and 10. _Meanwhile: nights write the Gate C
+   plan as a file and build nothing for production._ Night 13 wrote it:
+   `gates/gate-c-plan.md`.
 
-10. (Asked in #249 as "13".) **After the play-through, which next: the opening as a tree (B) or "how do I
-    beat X" (D)?** (`gates/directions.md`.) And may a run fill the tree's holes
-    from the explorer through our proxy (~1,200 cached calls, ~50 minutes at 25
-    a minute)? _Default: B, and no data run until you say yes._
+10. (Asked in #249 as "13".) **After the play-through, which next: the opening
+    as a tree (B) or "how do I beat X" (D)?** (`gates/directions.md`.) And may a
+    run fill the tree's holes from the explorer through our proxy (~1,200 cached
+    calls, ~50 minutes at 25 a minute)? _Default: B, and no data run until you
+    say yes._ Night 13: B no longer needs the explorer at all; the Lichess CC0
+    game files fill 42 of 56 holes (`spikes/22`). The remaining question is only
+    B or D.
 
 11. **Is a re-test in a few days (local, no account) inside the 2026-11-10 "no
     trainer" decision?** It is the only one of the three return reasons that

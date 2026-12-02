@@ -81,7 +81,15 @@ page reaches almost nobody.
   a data run and needs the owner's yes. Measured (`spikes/19`, holes): the tree
   has about as many holes as answers (Caro 8 and 8, KID 21 and 10), and the
   named lines fill 0–2 a family. Free elsewhere with an account (Chessbook,
-  `research/05`); ours: no account, your level's real moves.
+  `research/05`); ours: no account, your level's real moves. **Night 13
+  (`spikes/22`): the holes fill without the explorer.** Two shards of the
+  Lichess CC0 games (Sept 2025, 2.8M games, Hugging Face) fill 42 of 56 holes at
+  1400 (11 flat, 3 thin) and 12 of 13 at Beginner; 3 filled answers lose 50+ cp
+  (French Nc6 after 5.Bb5+, Ruy Ba4 in a Berlin, Vienna dxe5), so the engine
+  filter stays. One level deeper: 68 of 102 new positions filled. The games' top
+  move matches our shards' at 92 of 94 known positions. So B needs a generator
+  under `tools/` (like the puzzles), not a token-limited data run. Flat holes
+  could accept both top moves where both are sound.
 - **31. A line a day** — `untested`. Two minutes, one line from your saved
   openings or your last session, a local streak. Risk: with no notification,
   nothing brings anyone back to see it; `/repertoire` has 5 people.
@@ -110,7 +118,10 @@ page reaches almost nobody.
 - **37. One move, inline** — `untested`. Under the board: "What does White play
   next here?" One drag on the page's own board, no overlay; right or wrong, it
   offers the rest as the play-through. A one-move commitment for a one-glance
-  visit. Risk: it is a quiz on a page someone came to read.
+  visit. Risk: it is a quiz on a page someone came to read. **Night 13
+  (`spikes/25`):** a clear next move at 1400 exists on 41% of pages and on none
+  of the 4,681 rarest, where Google sends people. Only works as "play the line
+  that got here", i.e. A's memory step shrunk to one move.
 - **38. Re-test reminder as a calendar file** — `untested`. The end screen
   offers "Test me again on Friday" as an `.ics` download with a link back to the
   page: a return reason with no account and no server (question 11). Risk:

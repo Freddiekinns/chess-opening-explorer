@@ -22,8 +22,9 @@ not answered by the next night. Answered ones move to **Decided** with the date.
     run fill the tree's holes from the explorer through our proxy (~1,200 cached
     calls, ~50 minutes at 25 a minute)? _Default: B, and no data run until you
     say yes._ Night 13: B no longer needs the explorer at all; the Lichess CC0
-    game files fill 42 of 56 holes (`spikes/22`). The remaining question is only
-    B or D.
+    game files fill 42 of 56 holes (`spikes/22`). Running that generator is
+    still a data run, so the yes is still asked: B or D, and may a run build B's
+    tree from the CC0 game files?
 
 11. **Is a re-test in a few days (local, no account) inside the 2026-11-10 "no
     trainer" decision?** It is the only one of the three return reasons that

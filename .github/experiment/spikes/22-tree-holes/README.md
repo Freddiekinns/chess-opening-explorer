@@ -66,8 +66,10 @@ holes, 12 filled, 0 unsound; deeper 36 new positions, 25 filled, 11 new holes.
 
 ## Caveats
 
-One month (Sep 2025), two shards that are two slices of the same month's file
-order, not a random sample; blitz+rapid only (the site's bands also include
+About one day, not one month (critic, night 13: the shards' `UTCDate` run from
+2025-09-15 15:38 to 2025-09-16 14:39 UTC, a year older than the site's
+July–September 2026 window). Two shards that are two slices of the same month's
+file order, not a random sample; blitz+rapid only (the site's bands also include
 classical); "both in range" is stricter than the site's average-rating bands;
 first 26 plies; en-passant and move-counter dropped from keys, so transpositions
 merge as on the site. Depth-18 Stockfish has about 10-15cp noise (a Bg4 "best"

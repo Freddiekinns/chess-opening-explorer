@@ -44,14 +44,16 @@ the tree has about as many unanswered opponent moves as answers (Caro-Kann 8 and
 1,200 calls for 30 families at four levels, ~50 minutes of its 25 a minute. That
 is a data run, so it is your call.
 
-_Night 13 (`spikes/22`): no explorer needed._ Two monthly files of Lichess's own
-CC0 game database (2.8M games, free from Hugging Face) fill 42 of the 56 holes
-across ten families at Intermediate, and 12 of 13 at Beginner. The rest are
-positions where two moves are equally common (11) or too rare (3). The filled
-answers are real theory (5...Bxd3 against the Advance's 5.Bd3; 5...Bg4 in the
-Exchange with 4.Nf3); Stockfish rejects 3 of 42, so the engine filter stays. One
-move deeper, two thirds of the new positions fill too. So B is a generator under
-`tools/` next to the puzzles', not a run against our token.
+_Night 13 (`spikes/22`): no explorer needed._ Two files of Lichess's own CC0
+game database (2.8M games, about one day of September 2025, free from Hugging
+Face) fill 42 of the 56 holes across ten families at Intermediate, and 12 of 13
+at Beginner. The rest are positions where two moves are equally common (11) or
+too rare (3). The filled answers are real theory (5...Bxd3 against the Advance's
+5.Bd3; 5...Bg4 in the Exchange with 4.Nf3); Stockfish rejects 3 of 42, so the
+engine filter stays. One move deeper, two thirds of the new positions fill too.
+So B needs no calls against our Lichess token: it is a generator under `tools/`
+next to the puzzles'. Running it is still a data run, so it still needs your
+yes.
 
 **C and F. Your own games.** The deviation trainer we planned in July assumes a
 player keeps _forgetting_ a line at the same place. In ~3 hours of real Lichess
@@ -75,12 +77,14 @@ Search Console question (`[local]`).
 _Night 13 (`spikes/24`):_ people do search like this: Google completes "how to
 play against the…" to a chess opening 8 times in 10. But our stats can't be the
 answer. For 6 of 15 common systems every reply scores within 3 points at most
-levels; where one scores clearly better, Stockfish says it is a trick 11 times
-in 18 (the Blackburne Shilling against the Italian, Nxf7 against the Stafford).
-The 7 sound ones (...c5 against the London, d5 against the Alapin) are theory
-the site already has as named lines. So D is a door from Google into A, which
-means a new kind of crawlable page and the owner's yes on the crawl graph, not a
-feature of its own.
+levels; where one scores clearly better, 11 of 18 lose 30+ cp at depth 18, and
+about half of those are outright traps (the Blackburne Shilling against the
+Italian, Nxf7 against the Stafford); the rest are respectable but second-rate
+(2...Bg4 against the London). And a rare move's score is confounded by who
+chooses it. The 7 sound ones (...c5 against the London, d5 against the Alapin)
+are theory the site already has as named lines. So D is a door from Google into
+A, which means a new kind of crawlable page and the owner's yes on the crawl
+graph, not a feature of its own.
 
 ## My recommendation
 

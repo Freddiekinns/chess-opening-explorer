@@ -83,18 +83,19 @@ page reaches almost nobody.
   named lines fill 0–2 a family. Free elsewhere with an account (Chessbook,
   `research/05`); ours: no account, your level's real moves. **Night 13
   (`spikes/22`): the holes fill without the explorer.** Two shards of the
-  Lichess CC0 games (Sept 2025, 2.8M games, Hugging Face) fill 42 of 56 holes at
-  1400 (11 flat, 3 thin) and 12 of 13 at Beginner; 3 filled answers lose 50+ cp
-  (French Nc6 after 5.Bb5+, Ruy Ba4 in a Berlin, Vienna dxe5), so the engine
-  filter stays. One level deeper: 68 of 102 new positions filled. The games' top
-  move matches our shards' at 92 of 94 known positions. So B needs a generator
-  under `tools/` (like the puzzles), not a token-limited data run. Flat holes
-  could accept both top moves where both are sound. **Spike 26:** simulated
-  rounds now end at a hole 0–1% of the time (was 14–88%; Najdorf still 38%),
-  with 11–32 positions a family. New problem: the most played move is split
-  (under 40%) on 100% of Italian, Scandinavian and Vienna rounds, so the drill
-  must let the learner pick their line once at a split and keep it: the tree
-  becomes their repertoire.
+  Lichess CC0 games (about one day of Sept 2025, 2.8M games, Hugging Face) fill
+  42 of 56 holes at 1400 (11 flat, 3 thin) and 12 of 13 at Beginner; 3 filled
+  answers lose 50+ cp (French Nc6 after 5.Bb5+, Ruy Ba4 in a Berlin, Vienna
+  dxe5), so the engine filter stays. One level deeper: 68 of 102 new positions
+  filled. The games' top move matches our shards' at 92 of 94 known positions.
+  So B needs a generator under `tools/` (like the puzzles), not calls against
+  our token (but still a data run: owner's yes). Flat holes could accept both
+  top moves where both are sound. **Spike 26:** simulated rounds now end at a
+  hole 0–1% of the time (was 14–88%; Najdorf still 38%), with 11–32 positions a
+  family. New problem: the most played move is split (under 40%) on 100% of
+  Italian, Scandinavian and Vienna rounds, so the drill must let the learner
+  pick their line once at a split and keep it: the tree becomes their
+  repertoire.
 - **31. A line a day** — `untested`. Two minutes, one line from your saved
   openings or your last session, a local streak. Risk: with no notification,
   nothing brings anyone back to see it; `/repertoire` has 5 people.
@@ -112,7 +113,8 @@ page reaches almost nobody.
   (`spikes/24`), `testing` → a door, not a feature:** Google's suggestions show
   the intent is common ("how to play against the…" → an opening 8 in 10). But
   the stats can't answer it: no clear best reply for 6 of 15 systems; where
-  there is one, 11 of 18 lose 30+ cp (Blackburne Shilling, Nxf7 vs Stafford).
+  there is one, 11 of 18 lose 30+ cp at depth 18, about half outright traps
+  (Blackburne Shilling, Nxf7 vs Stafford), confounded by who picks a rare move.
   The 7 sound ones are named lines we have. Needs a crawlable page type (owner,
   crawl graph); not built.
 - **36. The page plays the line by itself** — `untested`. Spike 23: Practice is

@@ -410,14 +410,14 @@ describe('parsePlan: castling in words', () => {
 
   test('"castle" with only one castling possible is that one', () => {
     const ref = only(SCOTCH_GAMBIT, 'White: castle quickly.');
-    expect(ref).toMatchObject({ text: 'castle', kind: 'move', status: 'now' });
+    expect(ref).toMatchObject({ text: 'Castle', kind: 'move', status: 'now' });
     expect(ref.arrows).toEqual([{ from: 'e1', to: 'g1', later: false }]);
     expect(ref.description).toBe('White castles kingside');
   });
 
   test('the wing said beside it is part of the link', () => {
     const QGD = 'r1bqk2r/pppnbppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR w KQkq - 1 6';
-    expect(only(QGD, 'White: castle queenside and attack.').text).toBe('castle queenside');
+    expect(only(QGD, 'White: castle queenside and attack.').text).toBe('Castle queenside');
     expect(only(QGD, 'White: castle queenside and attack.').arrows[0].to).toBe('c1');
     expect(only(QGD, 'White: queenside castling, then a pawn storm.').arrows[0].to).toBe('c1');
   });
@@ -430,6 +430,40 @@ describe('parsePlan: castling in words', () => {
   test('"the castled king" and castling rights are not moves', () => {
     expect(refs(SCOTCH_GAMBIT, 'White: attack the castled king')).toEqual([]);
     expect(refs(START, 'White: keep the castling rights')).toEqual([]);
+  });
+
+  test('castling in words leaves later moves read as before', () => {
+    // After O-O, ...Qb6 pins f2 to the king on g1; the prose skips the move
+    // that unpins it, and still means f4 then f5.
+    const SOZIN = 'r1b1kb1r/pp3ppp/1qnppn2/8/2B1P3/1NN5/PPP2PPP/R1BQK2R w KQkq - 0 8';
+    const found = refs(SOZIN, 'White: Castle, then prepare f4 and f5.');
+    expect(found.map((r) => [r.text, r.status])).toEqual([
+      ['Castle', 'now'],
+      ['f4', 'now'],
+      ['f5', 'later'],
+    ]);
+  });
+
+  test('castling a plan stops, or the other side does, is not its move', () => {
+    expect(refs(SCOTCH_GAMBIT, 'White: attack before Black can castle')).toEqual([]);
+    expect(refs(SCOTCH_GAMBIT, 'White: keep Black from castling')).toEqual([]);
+    expect(refs(SCOTCH_GAMBIT, "White: hit f7 so Black can't castle").map((r) => r.text)).toEqual([
+      'f7',
+    ]);
+    const OPEN_E = 'r1bqk2r/pppp1ppp/2n2n2/2b5/2B5/5N2/PPP2PPP/RNBQR1K1 w kq - 0 7';
+    const [after] = refs(OPEN_E, 'White: Once Black castles, push h4.');
+    expect(after.description).toMatch(/^Black castles kingside/);
+  });
+
+  test('"long castling" names the wing before the word', () => {
+    const QGD = 'r1bqk2r/pppnbppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR w KQkq - 1 6';
+    const ref = only(QGD, 'White: long castling.');
+    expect(ref.text).toBe('Long castling');
+    expect(ref.arrows[0].to).toBe('c1');
+  });
+
+  test('castling then notation is one link, the notation', () => {
+    expect(refs(SCOTCH_GAMBIT, 'White: castle early with 0-0').map((r) => r.text)).toEqual(['0-0']);
   });
 
   test('the f-rook after castling is the rook castling put there', () => {

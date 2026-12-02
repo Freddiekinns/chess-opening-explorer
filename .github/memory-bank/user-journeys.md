@@ -70,12 +70,13 @@ The dedicated learning environment for mastering a specific position.
 - **Overview**: High-level win rate statistics and move progression. On desktop
   the Overview card leads the right column, ahead of the level lens and the data
   panels it governs.
-- **Plans**: White, Black, Shared beside a flat diagram of the final position
-  (sticky on desktop). Moves, squares and pieces that pass a legality check are
-  buttons: hover previews, click pins (Clear unpins), the caption says it. On
-  mobile a tap opens a 288px board under that plan, closed by a second tap; a
-  page with no valid references keeps the static diagram above. Failing ones
-  stay text (`plan-check.js` lists them). Off in Practice.
+- **Plans**: White, Black, Shared (keyed cream/amber/grey like the result bars)
+  beside a flat 400px diagram, sticky and fixed-height on desktop. Moves,
+  squares, pieces, fianchettos, castling words and "the f-rook" that pass a
+  legality check are buttons: hover previews, click pins (Clear unpins), the
+  caption says it, with any earlier moves it needs drawn faintly first. On
+  mobile one 240px board sits above the plans, sticky on tall screens; a tap
+  redraws it. Failing ones stay text (`plan-check.js`). Off in Practice.
 - **Studies Gallery**: Curated Lichess study chapters matched by FEN position
   (6,100+ chapters).
 - **Video Gallery**: Hand-picked YouTube videos from top educators matched to
@@ -99,7 +100,7 @@ The dedicated learning environment for mastering a specific position.
   grid, so long openings can be read at a glance.
 - **Collapsed by default**: master games, videos and studies live in accordions
   with match-specificity subtitles; common plans group into White / Black /
-  Both-sides left-rule sub-sections showing three plans each.
+  Both-sides sub-sections, each keyed by its rule colour, three plans each.
 - **Save feedback**: starring an opening shows a "Saved to repertoire" toast.
 
 ### Navigation & Feedback
@@ -119,8 +120,7 @@ Connect your real-game performance with the opening database.
 
 ### Data Integration
 
-- **Personal History Import**: One-click import from Chess.com or Lichess by
-  username.
+- **Personal History Import**: One-click import from Chess.com or Lichess.
 - **Smart Filtering**: Automatically identifies Rated Rapid, Blitz, and
   Classical games (excluding Bullet and variants).
 

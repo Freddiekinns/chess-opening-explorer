@@ -115,6 +115,31 @@ type stripping (Node 24), so the report and the page can't disagree. Keep that
 file to `chess.js` and erasable TypeScript. Its tests are
 `packages/web/src/lib/__tests__/planReferences.test.ts`.
 
+What it reads, beyond SAN moves, routes, squares and named pieces:
+
+- **Fianchettos** ("fianchetto the king's bishop"), including one already begun,
+  drawn as the pawn move and the bishop's.
+- **Castling in words** ("castle quickly", "long castling", "once Black
+  castles"). The side comes from the words before it, else the plan's side; the
+  wing from king/short or queen/long, else the only one possible. It stays text
+  where castling is denied ("so Black can't castle", "before White can castle"),
+  for "castling rights", "opposite-side castling", and where SAN `O-O` follows
+  in the same clause. The castle is kept off the plan's running board, so later
+  moves are checked as if it hadn't happened: putting it on made three
+  references wrongly invalid (a pin the prose skips).
+- **A rook named by its file** ("the f-rook"): on the board now, or after the
+  plan's earlier moves, shown with them as lead-ins ("after O-O").
+- **Lead-ins.** A move needing earlier moves is drawn after them; a numbered
+  line lists every move, so none is guessed between them, and a lead-in is shown
+  only when that particular move is needed.
+
+A word the parser can't place returns nothing and stays plain text; only a
+reference it can place and that fails the position counts as invalid. The
+overnight routine compares its count against the baseline (50 references on 42
+pages, 2026-12-02), so a parser change that turns unreadable words into failures
+shows up there as new work. Compare the report before and after any parser
+change: castling and the file rook added 1,814 links and none failed.
+
 Reasons worth knowing: "ambiguous" is a notation slip (`Ne7` when two knights
 can go there; write `Nge7`). "No piece can play" covers both plans written for
 another position and plans that skip several preparatory moves.

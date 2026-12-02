@@ -1,8 +1,8 @@
 # Plan
 
-Phase: **Gate B, Revision 2 waiting on the owner; Gate C plan written** (Gate A passed 2026-11-26;
-prototype on draft PR #252, `gates/gate-b.md`; first phone test 2026-11-27).
-Previously: Discover, by testing (revised 2026-11-25).
+Phase: **Gate B, Revision 2 waiting on the owner; Gate C plan written** (Gate A
+passed 2026-11-26; prototype on draft PR #252, `gates/gate-b.md`; first phone
+test 2026-11-27). Previously: Discover, by testing (revised 2026-11-25).
 
 ## Next
 
@@ -21,8 +21,8 @@ added the per-level surprises to #252, wrote the Gate C plan
    `gates/gate-c-plan.md` says; check the `api/data/` bundling first.
 4. If B is chosen: **engine-check the tree's options** (spike 27's picks, spike
    22's fills) and only offer a pick on lines with enough games.
-5. `[local]` Search Console: do people search "how to beat the London"? Now
-   only decides whether D is worth a crawlable page (owner, crawl graph).
+5. `[local]` Search Console: do people search "how to beat the London"? Now only
+   decides whether D is worth a crawlable page (owner, crawl graph).
 
 ## Later
 

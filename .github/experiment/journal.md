@@ -2,6 +2,88 @@
 
 Newest first. Template in `operating.md`.
 
+## Night 13 — 2026-12-02 — the tree's holes fill from free game files; "how do I beat X" can't come from our stats; Gate C as one PR
+
+Run date: Wednesday 01:00 UTC (Tuesday night). No owner reply since night 12's
+comment (2026-12-01 01:45), so nothing to copy into `questions.md`.
+
+Plan: the plan's own items (per-level surprises into #252, the Gate C plan),
+then test the riskiest assumption of each direction still open: B (the tree)
+dies if its holes can't be filled without a data run; D ("how do I beat X") dies
+if the data can't say what beats X. What would change my mind: holes that stay
+holes in the game files; a clear, sound "best reply" in the stats.
+
+Tested:
+
+- **#252:** surprises per level (u1400 273, 1800 291, 2200 355 questions), the
+  three files from `spikes/16-off-the-line/band/`; the component already read
+  per-level files. Pushed (one build).
+- **B's holes** (`spikes/22`, Sonnet subagent): two files of the Lichess CC0
+  game database (2.8M games, about one day of September 2025) fill 42 of 56
+  holes at Intermediate, 12 of 13 at Beginner; Stockfish rejects 3 fills. The
+  games' top move matches our shards' at 92 of 94 known positions. **Rounds**
+  (`spikes/26`): with the fills, a round ends at a hole 0–1% of the time (was
+  14–88%; the Najdorf stays at 38%). **New problem found:** the most played
+  answer is split on every Italian, Scandinavian and Vienna round. **Spike 27:**
+  the throwaway tree page with "pick your line" at a split (3...Qd8 38% /
+  3...Qa5 35%), clicked through at 390 px: 11 positions, 5 picks, clean in 14
+  rounds; 1 of 20 options unsound, on a thin side line that shouldn't offer a
+  pick.
+- **D** (`spikes/24`): Google completes "how to play against the…" to an opening
+  8 times in 10, so the intent is real. But for 6 of 15 systems no reply scores
+  clearly better, and where one does, 11 of 18 lose 30+ cp, about half of them
+  outright traps (Blackburne Shilling, Nxf7 against the Stafford).
+- **Idea 37** (`spikes/25`): a clear next move exists on 41% of pages, none of
+  the rarest. **Spike 23:** Practice is above the fold at 390 px; that only
+  rules out placement.
+- **Gate C plan** (`gates/gate-c-plan.md`), then the **critic (Opus, high)**:
+  seven findings, all taken. The plan ignored the deadline (three PRs with two
+  nights left), so it is now one PR behind the flag. It hid that only ~7% of
+  pages get puzzles. Six figures were wrong (file sizes, brotli ~107 KB per
+  session not per visit, 256-shard hash, analytics meaning). "Trick 11 in 18"
+  was overstated. "One month" was one day. And I had quietly dropped the
+  data-run consent for B's generator; it is back in question 10. It also retired
+  the bundling risk: `@vercel/nft` ships all of `api/data`.
+- **Rule breach, recorded:** the critic created and deleted
+  `api/data/__critic_probe/00.json` in the container to trace the bundle.
+  Nothing was committed; `git status` was clean. Its brief now needs "not even
+  temporarily".
+
+Killed / promoted: D becomes a door from Google into A, not a feature; B
+promising, its blocker (holes) retired and replaced by a design question (the
+pick); 37 reduced to A's memory step; 36–39 new, untested.
+
+New ideas: 36 (the page plays the line by itself), 37 (one move inline), 38 (a
+calendar file for the re-test), 39 (opening of the day).
+
+Assumed: "filled" means 30+ games and a 40% top move (or 25% with a 10-point
+lead); a split offers moves with 20%+; one PR for Gate C instead of three.
+
+Installed in the container only: chess.js 1.0.0, hyparquet 1.8.0 (scratchpad
+npm), Stockfish (apt), two Lichess CC0 game shards (2.0 GB), and `@vercel/nft`
+in the critic's scratch area. `package.json` and the lockfile are unchanged.
+
+Builds: two. PR #252 once (d74bf086) and this state push. No checkpoint push,
+for the same reason as night 12.
+
+Also: a whole-folder Prettier run reformatted 100 old experiment files; caught
+in the commit stat and undone before pushing.
+
+Next: `plan.md`. Not done tonight: Gate C PR (waits on question 9); the
+retrospective's facts (better gathered on night 14 with one more night in them);
+the tree's pick rule for thin lines (waits on question 10).
+
+Checkpoint: past ~80 main calls I carried on, because the critic's findings and
+the spike 27 engine check were doable tonight.
+
+Stopped because: what is left needs the owner (questions 9 and 10), and
+tonight's testable items are done.
+
+Cost: 01:01–01:28 UTC (container clock, which barely moves across long steps).
+Main tool calls ~125. Subagents 2, ~221k tokens: Sonnet holes run (~92k), Opus
+critic (~129k). Web: Hugging Face (2 game shards), Google's suggest endpoint (7
+queries), production openingbook.xyz (Playwright, 4 page loads), the GitHub API.
+
 ## Night 12 — 2026-12-01 — Revision 2 built from the owner's reply; six directions compared, the opening-as-a-tree is next
 
 Run date: Tuesday 01:00 UTC (Monday night). Owner (#249, 2026-11-29 19:27):

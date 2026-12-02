@@ -34,3 +34,12 @@ What clicking through showed (`1-pick.png`, `2-pick.png`, `3-miss.png`,
   unsound; every option would pass Stockfish before reaching a learner.
 - Spike-only fault: the page throws "Invalid move" when its timer races a new
   round (as in spike 21).
+
+## Engine check of every option (`engine-opts.js`, `engine-out.txt`)
+
+Stockfish 16, depth 18, one thread, on all 20 learner options in the tree. **1
+loses more than 50 cp:** 3...c5 after 2.e5 d4 3.f4 (63), on one of the thin
+side lines that shouldn't offer a pick anyway. Both main forks are sound
+(3...Qd8 and 3...Qa5 within 5 cp of each other). Borderline: 3...Qd8 against
+3.Nf3 (48) and both options after 4.Bc4 (32–35). A build would drop options
+over 50 cp and say nothing about the borderline ones.

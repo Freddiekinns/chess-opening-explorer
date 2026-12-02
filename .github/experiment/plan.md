@@ -1,33 +1,28 @@
 # Plan
 
-Phase: **Gate B, Revision 2 waiting on the owner** (Gate A passed 2026-11-26;
+Phase: **Gate B, Revision 2 waiting on the owner; Gate C plan written** (Gate A passed 2026-11-26;
 prototype on draft PR #252, `gates/gate-b.md`; first phone test 2026-11-27).
 Previously: Discover, by testing (revised 2026-11-25).
 
 ## Next
 
-**Night 13 (Wednesday 01:00 UTC).** Night 12 answered the owner's second Gate B
-reply with Revision 2 on PR #252 (drill goes back on a slip, puzzles per level
-and more often, Practice opens it, warmer copy) and compared six directions in
-`gates/directions.md` (pick: A now, the tree B next).
+**Night 14 (Thursday 01:00 UTC).** Night 13 had no owner reply to answer. It
+added the per-level surprises to #252, wrote the Gate C plan
+(`gates/gate-c-plan.md`), and tested B and D: CC0 games fill the tree's holes
+(`spikes/22`, `26`, `27`); the stats can't answer "how do I beat X"
+(`spikes/24`).
 
-1. **Owner replies first:** questions 12 and 13 (and 11).
-2. **Add the per-level surprises to #252** with the next push
-   (`spikes/16-off-the-line/band/`, three files to `packages/web/public/lab/`),
-   with any owner-requested change. Check the counts on the preview.
-3. **Gate C plan as a file** (`gates/gate-c-plan.md`): three PRs — the route and
-   flag; the component; the data files with their generators under `tools/`
-   (puzzles per level, surprises per level, engine filter), documented as a data
-   step. Split the puzzle files per family (they are 0.4–0.8 MB). Keep the old
-   practice as a "just play the moves" link.
-4. **Puzzles between parts** (critic): one puzzle after part 1 instead of all at
-   the end, if the owner's next phone test still finds them rare.
-5. ~~Idea 35 without the data run~~: settled on night 12. A hole is a position
-   with no stats by definition, so there is no "players at your level go X" to
-   show there; the tree either ends with "your book ends here" or waits on the
-   data run (question 13).
-6. `[local]` Search Console: do people search "how to beat the London"? Decides
-   D (idea 33).
+1. **Owner replies first:** questions 9, 10, 11 (asked in #249 as 12, 13).
+2. **Two nights left (14, 15), then `retro.md`** (charter: 15 working nights).
+   Night 15 writes the retrospective whether or not anything ships; night 14
+   gathers its facts (gates and dates, owner questions answered, assumptions
+   that proved wrong, rework, cost per night from the journal's Cost lines).
+3. If the owner says yes to 9: **Gate C PR 1** (data and route) as
+   `gates/gate-c-plan.md` says; check the `api/data/` bundling first.
+4. If B is chosen: **engine-check the tree's options** (spike 27's picks, spike
+   22's fills) and only offer a pick on lines with enough games.
+5. `[local]` Search Console: do people search "how to beat the London"? Now
+   only decides whether D is worth a crawlable page (owner, crawl graph).
 
 ## Later
 

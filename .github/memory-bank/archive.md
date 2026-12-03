@@ -5,6 +5,27 @@ loaded into context automatically** — read on demand only.
 
 ---
 
+## Plans merge preparation — review and routine-safe landing (2026-12-03)
+
+Code review of the plans diff (high effort): no blocking bugs; five nits, four
+fixed (shared labels into `lib/openingBook.ts`, hover timer cleared on a new
+position, token order, this file), one not needed (no page has duplicate plan
+text, so `${raw}#${i}` ids can't collide). Impeccable critique, dual-agent,
+25/36: fixed the double instruction (desktop hint beside the heading, phone
+caption "Tap an underlined move or square…"), a ring on the pinned reference
+while another is previewed, word references ("Castle", "f7-pawn") in the body
+font, Clear 44px tall on phones. Not fixed here, because each changes the parser
+the routine edits or is a feature: making the "In … plan" tag jump to its plan,
+darker arrows on light squares, drawing a move that waits for the other side's
+move (Two Knights `...d5` before `Ng5`), a legend for faint arrows and rings,
+caption colour naming for routes ("Pawn from d2 to d4").
+
+Merge strategy: merge #235 into `main` with a merge commit outside the routine
+window, delete `feat/228` and `feat/230`, point both routine prompts at `main`.
+The routine's lock and branch stay as they are.
+
+---
+
 ## Plans diagram and plan references, review round — detail (2026-12-02)
 
 #235 brought up to date with `main` (merge d89314633), then reviewed and fixed

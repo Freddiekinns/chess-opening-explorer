@@ -4,6 +4,8 @@ One line per completed task. Detail lives in git commits and `archive.md`.
 
 ## What's Done (newest first)
 
+- **2026-12-03**: plans pre-merge code and design review, fixes; merge plan that
+  keeps the overnight routine running (merge commit, prompts → `main`).
 - **2026-12-02**: #230/#228 — plans beside a diagram; moves, castling, file
   rooks and fianchettos link and draw; plan-check baseline 50 (#234, #235).
 - **2026-11-11**: video matching — family from ECO, overview/variation level,

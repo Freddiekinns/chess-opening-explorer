@@ -144,6 +144,31 @@ Reasons worth knowing: "ambiguous" is a notation slip (`Ne7` when two knights
 can go there; write `Nge7`). "No piece can play" covers both plans written for
 another position and plans that skip several preparatory moves.
 
+## Overnight routine
+
+Two cloud routines ("Opening Book plan fixes", Sunday and Monday) run hourly
+from Sunday 19:00 to Monday 13:00 UTC and review pages in batches of ten,
+plan-check failures first, then every page the ledger says is due. They push
+only to `overnight/233-plan-references`, which is never force-pushed, and keep
+one draft pull request from it into `main` up to date. Vercel previews are off
+for `overnight/**` in `vercel.json`.
+
+Each run starts by merging `origin/main` into that branch and stops on any
+conflict. So:
+
+- **Merge the routine's pull request with a merge commit, never squash or
+  rebase.** A squash puts the same edits on `main` under new SHAs, and the next
+  run's merge conflicts on every page it has edited since. A conflicting run
+  does nothing for the rest of the window.
+- **Land changes to ECO text or `ledger.json` outside a window** (Sunday 18:30
+  to Monday 13:30 UTC). Anything else can merge at any time; a run picks it up
+  at its next start.
+- **A fix pushed to the branch by hand** carries `[check-in]` in its message, or
+  the routine reads it as a run in progress and waits 40 minutes.
+- A data change on `main` that touches the same pages (the monthly batch above
+  edits ECO text and `ledger.json`) conflicts with the routine's branch. Merge
+  the routine's pull request first, then bring the other branch up to date.
+
 ## History
 
 | Batch      | Views since | Pages | Fixed | Notes                              |

@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback, useRef, CSSProperties } from 'react';
-import { useParams, useLocation, Link } from 'react-router-dom';
+import { useParams, useLocation, useNavigate, Link } from 'react-router-dom';
 import { Chess, Move, Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
 import { ChessOpening, ResourceContext, Video } from '../../../shared/src';
@@ -120,14 +120,36 @@ const OpeningDetailPage: React.FC = () => {
   const { fen } = useParams<{ fen: string }>();
   // The middleware's content for this URL, if this is the visit's first page.
   const prerender = prerenderFor(useLocation().pathname);
-  // Experiment prototype (Gate B): unlinked. On by default on Vercel previews,
-  // whose protection breaks query-string URLs to opening pages; elsewhere only
-  // via ?lab=playthrough. With it on, Practice opens the play-through (night 12:
-  // the owner asked how it fits the real flow).
+  // The play-through (experiment, Gate C): Practice opens it behind
+  // ?lab=playthrough, and by default on Vercel previews, whose protection breaks
+  // query-string URLs to opening pages. Open is a history entry, so the phone's
+  // Back button closes it instead of leaving the page.
+  const location = useLocation();
+  const navigate = useNavigate();
   const labPlayThrough =
-    new URLSearchParams(useLocation().search).get('lab') === 'playthrough' ||
+    new URLSearchParams(location.search).get('lab') === 'playthrough' ||
     window.location.hostname.endsWith('.vercel.app');
-  const [playThroughOpen, setPlayThroughOpen] = useState(false);
+  const locationState = (location.state ?? {}) as Record<string, unknown>;
+  const playThroughOpen = labPlayThrough && locationState.playThrough === true;
+  const openedPlayThrough = useRef(false);
+  const openPlayThrough = useCallback(() => {
+    openedPlayThrough.current = true;
+    navigate(location.pathname + location.search, {
+      state: { ...locationState, playThrough: true },
+    });
+  }, [navigate, location.pathname, location.search, locationState]);
+  const closePlayThrough = useCallback(() => {
+    if (openedPlayThrough.current) {
+      openedPlayThrough.current = false;
+      navigate(-1);
+    } else {
+      // Reopened from history (a reload): there is no entry of ours to go back over.
+      navigate(location.pathname + location.search, {
+        replace: true,
+        state: { ...locationState, playThrough: false },
+      });
+    }
+  }, [navigate, location.pathname, location.search, locationState]);
   const [opening, setOpening] = useState<Opening | null>(null);
   const [videos, setVideos] = useState<Video[]>([]);
   const [game, setGame] = useState(new Chess());
@@ -504,13 +526,14 @@ const OpeningDetailPage: React.FC = () => {
 
   // Only the Practice button counts as a start; restarts also call startPractice.
   const handlePracticeClick = useCallback(() => {
-    trackEvent('practice_start');
     if (labPlayThrough) {
-      setPlayThroughOpen(true);
+      trackEvent('playthrough_start');
+      openPlayThrough();
       return;
     }
+    trackEvent('practice_start');
     startPractice();
-  }, [startPractice, labPlayThrough]);
+  }, [startPractice, labPlayThrough, openPlayThrough]);
 
   const exitPractice = useCallback(() => {
     if (autoPlayTimeoutRef.current) {
@@ -1041,7 +1064,7 @@ const OpeningDetailPage: React.FC = () => {
           moves={getMovesList()}
           band={myLevel}
           onBandChange={(next) => saveMyLevel(next, 'detail')}
-          onClose={() => setPlayThroughOpen(false)}
+          onClose={closePlayThrough}
         />
       )}
       <title>{seoTitle}</title>

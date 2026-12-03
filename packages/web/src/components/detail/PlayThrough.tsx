@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Chess, type Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
 import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
@@ -169,14 +169,36 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
   }, [bands, side, level, moves]);
 
   const [stage, setStage] = useState<Stage>('watch');
-  // Practice's own events, so a play-through session is not read as abandoned (night 12 critic).
+  // Its own events: practice_complete means "played the line once", and a
+  // play-through finishes only after the test (Gate C plan).
   useEffect(() => {
-    if (stage === 'done') trackEvent('practice_complete', { moves: moves.length });
+    if (stage === 'done') trackEvent('playthrough_complete', { moves: moves.length });
   }, [stage, moves.length]);
   const close = () => {
-    if (stage !== 'done') trackEvent('practice_abandon', { stage, of: moves.length });
+    if (stage !== 'done') trackEvent('playthrough_abandon', { stage, of: moves.length });
     onClose();
   };
+
+  // A dialog over the page: focus moves in and comes back, Escape closes, and
+  // the page behind does not scroll under a finger.
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef(close);
+  closeRef.current = close;
+  useEffect(() => {
+    const before = document.activeElement as HTMLElement | null;
+    dialogRef.current?.focus();
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeRef.current();
+    };
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.body.style.overflow = overflow;
+      before?.focus?.();
+    };
+  }, []);
 
   // ── Watch ──
   const [ply, setPly] = useState(0);
@@ -615,10 +637,17 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
   const endRows = bands ? rowsAt(moves.length) : [];
 
   return (
-    <div className={styles.overlay} role="dialog" aria-label={`Play through ${name}`}>
+    <div
+      ref={dialogRef}
+      className={styles.overlay}
+      role="dialog"
+      aria-modal="true"
+      aria-label={`Practise ${name}`}
+      tabIndex={-1}
+    >
       <header className={styles.head}>
         <div>
-          <p className={styles.kicker}>Play through · prototype</p>
+          <p className={styles.kicker}>Practice</p>
           <h2 className={styles.title}>{name}</h2>
         </div>
         <button type="button" className={styles.close} onClick={close} aria-label="Close">
@@ -639,299 +668,305 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
         ))}
       </ol>
 
-      <div className={styles.board}>
-        <Chessboard
-          options={{
-            position: boardFen,
-            boardOrientation: orientation,
-            allowDragging: interactive,
-            onPieceDrop: interactive
-              ? ({ sourceSquare, targetSquare }) =>
-                  targetSquare ? tryMove(sourceSquare, targetSquare) : false
-              : undefined,
-            onSquareClick: interactive ? onSquareClick : undefined,
-            squareStyles: highlight,
-            boardStyle: { borderRadius: '8px', touchAction: interactive ? 'none' : 'auto' },
-          }}
-        />
-      </div>
+      <div className={styles.body}>
+        <div className={styles.board}>
+          <Chessboard
+            options={{
+              position: boardFen,
+              boardOrientation: orientation,
+              allowDragging: interactive,
+              onPieceDrop: interactive
+                ? ({ sourceSquare, targetSquare }) =>
+                    targetSquare ? tryMove(sourceSquare, targetSquare) : false
+                : undefined,
+              onSquareClick: interactive ? onSquareClick : undefined,
+              squareStyles: highlight,
+              boardStyle: { borderRadius: '8px', touchAction: interactive ? 'none' : 'auto' },
+            }}
+          />
+        </div>
 
-      <section className={styles.panel} aria-live="polite">
-        {stage === 'watch' && (
-          <>
-            {!bands && <p className={styles.muted}>Loading what players at your level play…</p>}
-            {bands && ply === 0 && !playing && paused === null && (
-              <>
-                <p>
-                  We&apos;ll play the line through as <strong>{sideName(side)}</strong>, pausing
-                  wherever players at <strong>{levelText}</strong> tend to go different ways.
-                </p>
-                {onBandChange && (
-                  <label className={styles.level}>
-                    Your level
-                    <select
-                      value={level}
-                      onChange={(e) => onBandChange(e.target.value as BandId)}
-                      aria-label="Your level"
+        <section className={styles.panel} aria-live="polite">
+          {stage === 'watch' && (
+            <>
+              {!bands && <p className={styles.muted}>Loading what players at your level play…</p>}
+              {bands && ply === 0 && !playing && paused === null && (
+                <>
+                  <p>
+                    We&apos;ll play the line through as <strong>{sideName(side)}</strong>, pausing
+                    wherever players at <strong>{levelText}</strong> tend to go different ways.
+                  </p>
+                  {onBandChange && (
+                    <label className={styles.level}>
+                      Your level
+                      <select
+                        value={level}
+                        onChange={(e) => onBandChange(e.target.value as BandId)}
+                        aria-label="Your level"
+                      >
+                        {!FILE_LEVELS.includes(level) && <option value={level}>{levelText}</option>}
+                        {PICKABLE.map((b) => (
+                          <option key={b.id} value={b.id}>
+                            {b.label} ({b.range})
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  )}
+                  <div className={styles.row}>
+                    <button type="button" className={styles.primary} onClick={restartWatch}>
+                      ▶ Play the line
+                    </button>
+                    <button
+                      type="button"
+                      className={styles.ghost}
+                      onClick={() => setSide(side === 'white' ? 'black' : 'white')}
                     >
-                      {!FILE_LEVELS.includes(level) && <option value={level}>{levelText}</option>}
-                      {PICKABLE.map((b) => (
-                        <option key={b.id} value={b.id}>
-                          {b.label} ({b.range})
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                )}
-                <div className={styles.row}>
-                  <button type="button" className={styles.primary} onClick={restartWatch}>
-                    ▶ Play the line
+                      Play as {side === 'white' ? 'Black' : 'White'} instead
+                    </button>
+                  </div>
+                  <button type="button" className={styles.skip} onClick={startMemory}>
+                    Know it already? Skip to playing it from memory
                   </button>
-                  <button
-                    type="button"
-                    className={styles.ghost}
-                    onClick={() => setSide(side === 'white' ? 'black' : 'white')}
-                  >
-                    Play as {side === 'white' ? 'Black' : 'White'} instead
-                  </button>
-                </div>
-              </>
-            )}
-            {playing && (
-              <p className={styles.muted}>
-                {ply > 0 ? moveLabel(ply - 1, moves[ply - 1]) : 'Starting…'}
-              </p>
-            )}
-            {!playing && paused !== null && paused < moves.length && (
-              <>
-                <p>
-                  <strong>{opp} has a real choice here.</strong> What players at {levelText} go for:
-                </p>
-                <Bars data={rowsAt(paused)} line={moves[paused]} mover={moverAt(paused)} />
+                </>
+              )}
+              {playing && (
                 <p className={styles.muted}>
-                  This line carries on with {moveLabel(paused, moves[paused])}.
-                </p>
-                <button type="button" className={styles.primary} onClick={resume}>
-                  Continue
-                </button>
-              </>
-            )}
-            {!playing && paused === moves.length && (
-              <>
-                <p>
-                  <strong>That&apos;s the line.</strong>
-                  {endRows.length > 0
-                    ? ` From here, ${sideName(moverAt(moves.length))} at ${levelText} usually goes:`
-                    : ''}
-                </p>
-                {endRows.length > 0 && <Bars data={endRows} mover={moverAt(moves.length)} />}
-                <div className={styles.row}>
-                  <button type="button" className={styles.primary} onClick={startMemory}>
-                    Now you play it →
-                  </button>
-                  <button type="button" className={styles.ghost} onClick={restartWatch}>
-                    Watch again
-                  </button>
-                </div>
-              </>
-            )}
-          </>
-        )}
-
-        {stage === 'memory' && (
-          <>
-            {memPly < moves.length || rewindTo !== null ? (
-              <p>
-                {pass === 'whole' ? (
-                  <>The whole line in one go. We&apos;ll play {opp}&apos;s moves.</>
-                ) : (
-                  <>
-                    Play {sideName(side)}&apos;s moves from memory. We&apos;ll play {opp}&apos;s.
-                  </>
-                )}
-                <span className={styles.muted}>
-                  {' '}
-                  {pass === 'parts' && parts.length > 1
-                    ? `Part ${partOf(mine.find((i) => i >= memPly) ?? mine[mine.length - 1]) + 1} of ${parts.length} · `
-                    : ''}
-                  Move {Math.min(mine.filter((i) => i < memPly).length + 1, mine.length)} of{' '}
-                  {mine.length}.
-                </span>
-              </p>
-            ) : (
-              <p>
-                <strong>
-                  {repeats === 0
-                    ? 'Spot on: the whole line from memory, first go.'
-                    : wholeMisses === 0
-                      ? `Done: the whole line from memory${parts.length > 1 ? ', in one go' : ''}.`
-                      : `Done: the whole line clean, after going back over ${wholeMisses} ${wholeMisses === 1 ? 'slip' : 'slips'}.`}
-                </strong>
-                {repeats > 0 && (
-                  <span className={styles.muted}>
-                    {' '}
-                    {partsRepeated.length} {partsRepeated.length === 1 ? 'part' : 'parts'} needed
-                    another go.
-                  </span>
-                )}
-              </p>
-            )}
-            {pass === 'parts' &&
-              parts.length > 1 &&
-              (memPly < moves.length || rewindTo !== null) && (
-                <p className={styles.muted} aria-label="Parts">
-                  {parts.map((part, k) => {
-                    const cur = partOf(mine.find((i) => i >= memPly) ?? mine[mine.length - 1]);
-                    const label = part
-                      .map((i) => (i === part[0] ? String(Math.floor(i / 2) + 1) : ''))
-                      .filter(Boolean)
-                      .join('');
-                    return (
-                      <span key={k}>
-                        {k > 0 && ' · '}
-                        {k < cur ? '✓ ' : k === cur ? '▸ ' : ''}
-                        Part {k + 1} (from move {label})
-                      </span>
-                    );
-                  })}
+                  {ply > 0 ? moveLabel(ply - 1, moves[ply - 1]) : 'Starting…'}
                 </p>
               )}
-            {memNote && <p className={styles.note}>{memNote}</p>}
-            {memPly >= moves.length && rewindTo === null && (
+              {!playing && paused !== null && paused < moves.length && (
+                <>
+                  <p>
+                    <strong>{opp} has a real choice here.</strong> What players at {levelText} go
+                    for:
+                  </p>
+                  <Bars data={rowsAt(paused)} line={moves[paused]} mover={moverAt(paused)} />
+                  <p className={styles.muted}>
+                    This line carries on with {moveLabel(paused, moves[paused])}.
+                  </p>
+                  <button type="button" className={styles.primary} onClick={resume}>
+                    Continue
+                  </button>
+                </>
+              )}
+              {!playing && paused === moves.length && (
+                <>
+                  <p>
+                    <strong>That&apos;s the line.</strong>
+                    {endRows.length > 0
+                      ? ` From here, ${sideName(moverAt(moves.length))} at ${levelText} usually goes:`
+                      : ''}
+                  </p>
+                  {endRows.length > 0 && <Bars data={endRows} mover={moverAt(moves.length)} />}
+                  <div className={styles.row}>
+                    <button type="button" className={styles.primary} onClick={startMemory}>
+                      Now you play it →
+                    </button>
+                    <button type="button" className={styles.ghost} onClick={restartWatch}>
+                      Watch again
+                    </button>
+                  </div>
+                </>
+              )}
+            </>
+          )}
+
+          {stage === 'memory' && (
+            <>
+              {memPly < moves.length || rewindTo !== null ? (
+                <p>
+                  {pass === 'whole' ? (
+                    <>The whole line in one go. We&apos;ll play {opp}&apos;s moves.</>
+                  ) : (
+                    <>
+                      Play {sideName(side)}&apos;s moves from memory. We&apos;ll play {opp}&apos;s.
+                    </>
+                  )}
+                  <span className={styles.muted}>
+                    {' '}
+                    {pass === 'parts' && parts.length > 1
+                      ? `Part ${partOf(mine.find((i) => i >= memPly) ?? mine[mine.length - 1]) + 1} of ${parts.length} · `
+                      : ''}
+                    Move {Math.min(mine.filter((i) => i < memPly).length + 1, mine.length)} of{' '}
+                    {mine.length}.
+                  </span>
+                </p>
+              ) : (
+                <p>
+                  <strong>
+                    {repeats === 0
+                      ? 'Spot on: the whole line from memory, first go.'
+                      : wholeMisses === 0
+                        ? `Done: the whole line from memory${parts.length > 1 ? ', in one go' : ''}.`
+                        : `Done: the whole line clean, after going back over ${wholeMisses} ${wholeMisses === 1 ? 'slip' : 'slips'}.`}
+                  </strong>
+                  {repeats > 0 && (
+                    <span className={styles.muted}>
+                      {' '}
+                      {partsRepeated.length} {partsRepeated.length === 1 ? 'part' : 'parts'} needed
+                      another go.
+                    </span>
+                  )}
+                </p>
+              )}
+              {pass === 'parts' &&
+                parts.length > 1 &&
+                (memPly < moves.length || rewindTo !== null) && (
+                  <p className={styles.muted} aria-label="Parts">
+                    {parts.map((part, k) => {
+                      const cur = partOf(mine.find((i) => i >= memPly) ?? mine[mine.length - 1]);
+                      const label = part
+                        .map((i) => (i === part[0] ? String(Math.floor(i / 2) + 1) : ''))
+                        .filter(Boolean)
+                        .join('');
+                      return (
+                        <span key={k}>
+                          {k > 0 && ' · '}
+                          {k < cur ? '✓ ' : k === cur ? '▸ ' : ''}
+                          Part {k + 1} (from move {label})
+                        </span>
+                      );
+                    })}
+                  </p>
+                )}
+              {memNote && <p className={styles.note}>{memNote}</p>}
+              {memPly >= moves.length && rewindTo === null && (
+                <div className={styles.row}>
+                  <button
+                    type="button"
+                    className={styles.primary}
+                    onClick={branches.length > 0 ? startBranches : startPuzzles}
+                    disabled={puzzleSet === null || branchSet === null}
+                  >
+                    {puzzleSet === null || branchSet === null
+                      ? 'Getting the test ready…'
+                      : branches.length + puzzles.length > 0
+                        ? `Test yourself: ${[
+                            branches.length > 0 &&
+                              `${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
+                            puzzles.length > 0 &&
+                              `${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'}`,
+                          ]
+                            .filter(Boolean)
+                            .join(', ')} →`
+                        : 'Finish'}
+                  </button>
+                  <button type="button" className={styles.ghost} onClick={startMemory}>
+                    Play it again
+                  </button>
+                </div>
+              )}
+            </>
+          )}
+
+          {stage === 'branches' && branch && (
+            <>
+              <p className={styles.muted}>
+                Surprise {bIndex + 1} of {branches.length}
+              </p>
+              {!bShown ? (
+                <p>Back to move {Math.floor(branch.ply / 2) + 1}…</p>
+              ) : (
+                <p>
+                  <strong>
+                    What if {opp} plays {moveLabel(branch.ply, branch.dev)} instead of{' '}
+                    {moveLabel(branch.ply, moves[branch.ply])}?
+                  </strong>{' '}
+                  That happens in {pct(branch.devShare)} of games at your level.
+                  {!bDone && " What's your move?"}
+                </p>
+              )}
+              {bNote && <p className={bDone ? undefined : styles.note}>{bNote}</p>}
+              {bDone && (
+                <button type="button" className={styles.primary} onClick={nextBranch}>
+                  {bIndex + 1 < branches.length
+                    ? 'Next →'
+                    : puzzles.length > 0
+                      ? `${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'} →`
+                      : 'Finish'}
+                </button>
+              )}
+            </>
+          )}
+
+          {stage === 'puzzles' && puzzle && (
+            <>
+              <p className={styles.muted}>
+                Puzzle {pIndex + 1} of {puzzles.length} · move {puzzle.fen.split(' ')[5]} of a
+                Lichess game in the {variationOf(name)}
+              </p>
+              {!puzzleDone && pStep === 0 && (
+                <p>
+                  {puzzleSide && sideName(puzzleSide === 'white' ? 'black' : 'white')} is about to
+                  go wrong…
+                </p>
+              )}
+              {!puzzleDone && pStep > 0 && puzzleSide && (
+                <p>
+                  <strong>Your move as {sideName(puzzleSide)}.</strong> That was a mistake. How do
+                  you punish it?
+                </p>
+              )}
+              {pNote && <p className={styles.note}>{pNote}</p>}
+              {puzzleDone && (
+                <>
+                  <p>
+                    <strong>
+                      {pMisses >= 2 ? 'That one is worth another look later.' : 'Solved!'}
+                    </strong>
+                  </p>
+                  <button type="button" className={styles.primary} onClick={nextPuzzle}>
+                    {pIndex + 1 < puzzles.length ? 'Next puzzle →' : 'Finish'}
+                  </button>
+                </>
+              )}
+              <p className={styles.credit}>
+                Puzzle{' '}
+                <a
+                  href={`https://lichess.org/training/${puzzle.id}`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {puzzle.id}
+                </a>{' '}
+                from the Lichess puzzle database (CC0).
+              </p>
+            </>
+          )}
+
+          {stage === 'done' && (
+            <>
+              <p>
+                <strong>Nice work.</strong> You learned the line
+                {branches.length > 0 &&
+                  `, found ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`}
+                {puzzles.length > 0 && `, solved ${solved} of ${puzzles.length} puzzles`}.
+              </p>
+              {branches.length + puzzles.length === 0 && (
+                <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
+              )}
               <div className={styles.row}>
                 <button
                   type="button"
                   className={styles.primary}
-                  onClick={branches.length > 0 ? startBranches : startPuzzles}
-                  disabled={puzzleSet === null || branchSet === null}
+                  onClick={() => {
+                    setStage('watch');
+                    setPly(0);
+                    setPaused(null);
+                    setPlaying(false);
+                  }}
                 >
-                  {puzzleSet === null || branchSet === null
-                    ? 'Getting the test ready…'
-                    : branches.length + puzzles.length > 0
-                      ? `Test yourself: ${[
-                          branches.length > 0 &&
-                            `${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
-                          puzzles.length > 0 &&
-                            `${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'}`,
-                        ]
-                          .filter(Boolean)
-                          .join(', ')} →`
-                      : 'Finish'}
+                  Start again
                 </button>
-                <button type="button" className={styles.ghost} onClick={startMemory}>
-                  Play it again
+                <button type="button" className={styles.ghost} onClick={onClose}>
+                  Back to the page
                 </button>
               </div>
-            )}
-          </>
-        )}
-
-        {stage === 'branches' && branch && (
-          <>
-            <p className={styles.muted}>
-              Surprise {bIndex + 1} of {branches.length}
-            </p>
-            {!bShown ? (
-              <p>Back to move {Math.floor(branch.ply / 2) + 1}…</p>
-            ) : (
-              <p>
-                <strong>
-                  What if {opp} plays {moveLabel(branch.ply, branch.dev)} instead of{' '}
-                  {moveLabel(branch.ply, moves[branch.ply])}?
-                </strong>{' '}
-                That happens in {pct(branch.devShare)} of games at your level.
-                {!bDone && " What's your move?"}
-              </p>
-            )}
-            {bNote && <p className={bDone ? undefined : styles.note}>{bNote}</p>}
-            {bDone && (
-              <button type="button" className={styles.primary} onClick={nextBranch}>
-                {bIndex + 1 < branches.length
-                  ? 'Next →'
-                  : puzzles.length > 0
-                    ? `${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'} →`
-                    : 'Finish'}
-              </button>
-            )}
-          </>
-        )}
-
-        {stage === 'puzzles' && puzzle && (
-          <>
-            <p className={styles.muted}>
-              Puzzle {pIndex + 1} of {puzzles.length} · move {puzzle.fen.split(' ')[5]} of a Lichess
-              game in the {variationOf(name)}
-            </p>
-            {!puzzleDone && pStep === 0 && (
-              <p>
-                {puzzleSide && sideName(puzzleSide === 'white' ? 'black' : 'white')} is about to go
-                wrong…
-              </p>
-            )}
-            {!puzzleDone && pStep > 0 && puzzleSide && (
-              <p>
-                <strong>Your move as {sideName(puzzleSide)}.</strong> That was a mistake. How do you
-                punish it?
-              </p>
-            )}
-            {pNote && <p className={styles.note}>{pNote}</p>}
-            {puzzleDone && (
-              <>
-                <p>
-                  <strong>
-                    {pMisses >= 2 ? 'That one is worth another look later.' : 'Solved!'}
-                  </strong>
-                </p>
-                <button type="button" className={styles.primary} onClick={nextPuzzle}>
-                  {pIndex + 1 < puzzles.length ? 'Next puzzle →' : 'Finish'}
-                </button>
-              </>
-            )}
-            <p className={styles.credit}>
-              Puzzle{' '}
-              <a
-                href={`https://lichess.org/training/${puzzle.id}`}
-                target="_blank"
-                rel="noreferrer"
-              >
-                {puzzle.id}
-              </a>{' '}
-              from the Lichess puzzle database (CC0).
-            </p>
-          </>
-        )}
-
-        {stage === 'done' && (
-          <>
-            <p>
-              <strong>Nice work.</strong> You learned the line
-              {branches.length > 0 &&
-                `, found ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`}
-              {puzzles.length > 0 && `, solved ${solved} of ${puzzles.length} puzzles`}.
-            </p>
-            {branches.length + puzzles.length === 0 && (
-              <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
-            )}
-            <div className={styles.row}>
-              <button
-                type="button"
-                className={styles.primary}
-                onClick={() => {
-                  setStage('watch');
-                  setPly(0);
-                  setPaused(null);
-                  setPlaying(false);
-                }}
-              >
-                Start again
-              </button>
-              <button type="button" className={styles.ghost} onClick={onClose}>
-                Back to the page
-              </button>
-            </div>
-          </>
-        )}
-      </section>
+            </>
+          )}
+        </section>
+      </div>
     </div>
   );
 }

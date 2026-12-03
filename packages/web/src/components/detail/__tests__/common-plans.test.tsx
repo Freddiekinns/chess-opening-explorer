@@ -58,7 +58,7 @@ describe('CommonPlans', () => {
     expect(screen.queryByText('Keep queens on the board')).not.toBeInTheDocument();
   });
 
-  test('byColour layout stacks White, then Black, then Both sides, each counting its plans', () => {
+  test('byColour layout stacks White, then Black, then Both sides, with no count of its plans', () => {
     render(
       <CommonPlans
         layout="byColour"
@@ -72,7 +72,7 @@ describe('CommonPlans', () => {
     );
 
     const labels = ['White', 'Black', 'Both sides'].map((name) => screen.getByText(name));
-    expect(screen.getAllByText('1 plan')).toHaveLength(3);
+    expect(screen.queryByText(/^d+ plans?$/)).toBeNull();
     expect(
       labels[0].compareDocumentPosition(labels[1]) & Node.DOCUMENT_POSITION_FOLLOWING
     ).toBeTruthy();

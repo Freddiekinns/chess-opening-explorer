@@ -230,9 +230,6 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
               <div key={side} className={`${styles.sideCard} ${SIDE_CONFIG[side].className}`}>
                 <div className={styles.sideCardHeader}>
                   <div className={styles.sideCardTitle}>{label}</div>
-                  <span className={styles.sideCardCount}>
-                    {sidePlans.length} {sidePlans.length === 1 ? 'plan' : 'plans'}
-                  </span>
                 </div>
                 <div className={styles.sideCardBody}>
                   {sidePlans.map((plan, i) => (

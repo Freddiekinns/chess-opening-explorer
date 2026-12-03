@@ -1,34 +1,205 @@
-<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><style>
-body{padding:24px;background:var(--surface-base);font-family:var(--font-family-primary);color:var(--color-text-primary)}
-.board{width:240px;max-width:100%;margin:0 auto 12px}
-.grid{display:grid;grid-template-columns:repeat(8,1fr);aspect-ratio:1}
-.grid i{display:block}
-.cap{margin-top:8px;font-size:14px;color:var(--color-text-secondary);min-height:4.5em}
-.group{border-left:2px solid var(--side);padding-left:16px;margin-top:16px;max-width:340px}
-.group.white{--side:var(--color-result-white)}.group.black{--side:var(--color-result-black)}.group.both{--side:var(--color-result-draw)}
-.label{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;margin-bottom:8px}
-.label::before{content:'';width:8px;height:8px;border-radius:2px;background:var(--side)}
-.plan{display:flex;gap:10px}
-.dot{flex:none;width:4px;height:4px;border-radius:50%;background:var(--color-result-draw);margin-top:8px}
-p{margin:0;font-size:16px;line-height:1.65}
-.ref{font-family:var(--font-family-mono);font-size:.95em;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--color-annotation) 60%,transparent);text-underline-offset:3px}
-.ref.on{background:var(--color-annotation);color:var(--surface-base);text-decoration:none;padding:0 2px;border-radius:var(--radius-sm)}
-.note{margin-top:16px;font-size:12px;color:var(--color-text-muted);font-style:italic;line-height:1.4}
-</style></head><body>
-<figure class="board">
-  <div class="grid"><!-- 8 x 8, flat, no frame -->
-    <script>for(var r=0;r<8;r++)for(var c=0;c<8;c++){var d=document.createElement('i');d.style.background=(r+c)%2?'#7a6a52':'#b8a98f';if((r==7&&c==4)||(r==7&&c==6))d.style.background='color-mix(in srgb,var(--color-annotation) 50%,transparent)';document.currentScript.parentNode.appendChild(d)}</script>
-  </div>
-  <figcaption class="cap">White castles kingside</figcaption>
-</figure>
-<div class="group white"><div class="label">White</div>
-<div class="plan"><span class="dot"></span><p>The main plan is to <span class="ref on">castle</span> quickly, use the <span class="ref">f-rook</span> against f7, and often play <span class="ref">c3</span>.</p></div>
-</div>
-<div class="group black"><div class="label">Black</div>
-<div class="plan"><span class="dot"></span><p>Develop with <span class="ref">...Nf6</span> and <span class="ref">...Be7</span>, then break with <span class="ref">...d5</span>.</p></div>
-</div>
-<div class="group both"><div class="label">Both sides</div>
-<div class="plan"><span class="dot"></span><p>The e-file opens early; whoever controls it first decides the middlegame.</p></div>
-</div>
-<div class="note">Phone: one 240px board above the plans, kept in view under the top bar while they scroll; its caption keeps room for three lines so the plans never move. Desktop: the same groups beside a 400px board. Each side is keyed like the result bars: cream White, amber Black, grey both.</div>
-</body></html>
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../colors_and_type.css" />
+    <style>
+      body {
+        padding: 24px;
+        background: var(--surface-base);
+        font-family: var(--font-family-primary);
+        color: var(--color-text-primary);
+      }
+      .board {
+        width: 240px;
+        max-width: 100%;
+        margin: 0 auto 12px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(8, 1fr);
+        aspect-ratio: 1;
+      }
+      .grid i {
+        display: block;
+      }
+      .cap {
+        margin-top: 8px;
+        font-size: 14px;
+        color: var(--color-text-secondary);
+        min-height: 4.5em;
+      }
+      .group {
+        border-left: 2px solid var(--side);
+        padding-left: 16px;
+        margin-top: 16px;
+        max-width: 340px;
+      }
+      .group.white {
+        --side: var(--color-result-white);
+      }
+      .group.black {
+        --side: var(--color-result-black);
+      }
+      .group.both {
+        --side: var(--color-result-draw);
+      }
+      .label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+      .label::before {
+        content: '';
+        width: 8px;
+        height: 8px;
+        border-radius: 2px;
+        background: var(--side);
+      }
+      .plan {
+        display: flex;
+        gap: 10px;
+      }
+      .dot {
+        flex: none;
+        width: 4px;
+        height: 4px;
+        border-radius: 50%;
+        background: var(--color-result-draw);
+        margin-top: 8px;
+      }
+      p {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.65;
+      }
+      .ref {
+        font-family: var(--font-family-mono);
+        font-size: 0.95em;
+        text-decoration: underline;
+        text-decoration-color: color-mix(in srgb, var(--color-annotation) 60%, transparent);
+        text-underline-offset: 3px;
+      }
+      .ref.on {
+        background: var(--color-annotation);
+        color: var(--surface-base);
+        text-decoration: none;
+        padding: 0 2px;
+        border-radius: var(--radius-sm);
+      }
+      .card {
+        background: var(--surface-raised);
+        border: 1px solid var(--border-default);
+        border-radius: var(--radius-lg);
+        margin-top: 16px;
+        max-width: 340px;
+      }
+      .card-head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        padding: 12px 16px 8px;
+      }
+      .card-title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--font-family-headline);
+        font-size: var(--text-md);
+        font-weight: var(--font-weight-extrabold);
+        line-height: 1;
+      }
+      .card-title::before {
+        content: '';
+        width: 8px;
+        height: 8px;
+        border-radius: 2px;
+        background: var(--color-result-white);
+      }
+      .card-count {
+        font-size: var(--text-xs);
+        font-weight: 600;
+        color: var(--color-text-muted);
+      }
+      .card-body {
+        padding: 4px 16px 16px;
+      }
+      .note {
+        margin-top: 16px;
+        font-size: 12px;
+        color: var(--color-text-muted);
+        font-style: italic;
+        line-height: 1.4;
+      }
+    </style>
+  </head>
+  <body>
+    <figure class="board">
+      <div class="grid">
+        <!-- 8 x 8, flat, no frame -->
+        <script>
+          for (var r = 0; r < 8; r++)
+            for (var c = 0; c < 8; c++) {
+              var d = document.createElement('i');
+              d.style.background = (r + c) % 2 ? '#7a6a52' : '#b8a98f';
+              if ((r == 7 && c == 4) || (r == 7 && c == 6))
+                d.style.background = 'color-mix(in srgb,var(--color-annotation) 50%,transparent)';
+              document.currentScript.parentNode.appendChild(d);
+            }
+        </script>
+      </div>
+      <figcaption class="cap">White castles kingside</figcaption>
+    </figure>
+    <div class="group white">
+      <div class="label">White</div>
+      <div class="plan">
+        <span class="dot"></span>
+        <p>
+          The main plan is to <span class="ref on">castle</span> quickly, use the
+          <span class="ref">f-rook</span> against f7, and often play <span class="ref">c3</span>.
+        </p>
+      </div>
+    </div>
+    <div class="group black">
+      <div class="label">Black</div>
+      <div class="plan">
+        <span class="dot"></span>
+        <p>
+          Develop with <span class="ref">...Nf6</span> and <span class="ref">...Be7</span>, then
+          break with <span class="ref">...d5</span>.
+        </p>
+      </div>
+    </div>
+    <div class="group both">
+      <div class="label">Both sides</div>
+      <div class="plan">
+        <span class="dot"></span>
+        <p>The e-file opens early; whoever controls it first decides the middlegame.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="card-title">White</div>
+        <span class="card-count">1 plan</span>
+      </div>
+      <div class="card-body">
+        <p>
+          The main plan is to <span class="ref">castle</span> quickly, use the
+          <span class="ref">f-rook</span> against f7, and often play <span class="ref">c3</span>.
+        </p>
+      </div>
+    </div>
+    <div class="note">
+      Phone: one 240px board above the plans, kept in view under the top bar while they scroll; its
+      caption keeps room for three lines so the plans never move. Phone groups are keyed like the
+      result bars: cream White, amber Black, grey both. Desktop: each side in a card titled like
+      Master games (last sample), with the side's swatch and a plan count; plans at 16px/1.65, 65ch
+      at most, a hairline between two. The board is 400px, and the hint 'Select an underlined move
+      or square to see it on the board' sits right of the section heading. Every reference's target
+      is at least 24px.
+    </div>
+  </body>
+</html>

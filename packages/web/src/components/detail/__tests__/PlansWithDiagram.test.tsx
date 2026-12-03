@@ -98,6 +98,32 @@ describe('PlansWithDiagram', () => {
     expect(screen.queryByRole('button', { name: 'Clear' })).toBeNull();
   });
 
+  test('Escape clears a pinned reference', () => {
+    renderIt();
+    const ref = screen.getByRole('button', { name: 'Nbd2-f1-g3' });
+    fireEvent.click(ref);
+    fireEvent.keyDown(ref, { key: 'Escape' });
+    expect(ref).toHaveAttribute('aria-pressed', 'false');
+    expect(caption()).toMatch(/^Position after/);
+  });
+
+  // Nothing on the board shows the castling the rook waits for, so its arrow is
+  // drawn fainter than one that can be played now.
+  test('a reference only possible later, with no earlier move drawn, is drawn fainter', () => {
+    const SCOTCH_GAMBIT = 'r1bqkbnr/pppp1ppp/2n5/8/2BpP3/5N2/PPP2PPP/RNBQK2R b KQkq - 1 4';
+    renderIt({
+      fen: SCOTCH_GAMBIT,
+      moves: ['e4', 'e5', 'Nf3', 'Nc6', 'd4', 'exd4', 'Bc4'],
+      plans: ['White: castle quickly and use the f-rook against f7.'],
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Castle' }));
+    expect(lastOptions?.arrows?.[0].color).toBe('#9bb26a');
+    fireEvent.click(screen.getByRole('button', { name: 'f-rook' }));
+    expect(lastOptions?.arrows?.map((a) => [a.startSquare, a.endSquare, a.color])).toEqual([
+      ['h1', 'f1', '#9bb26ab3'],
+    ]);
+  });
+
   test('focus previews at once, like hover', () => {
     renderIt();
     fireEvent.focus(screen.getByRole('button', { name: 'Nbd2-f1-g3' }));
@@ -123,14 +149,15 @@ describe('PlansWithDiagram', () => {
       expect(lastOptions?.arrows).toEqual([]);
     });
 
-    test('a tap draws on that same board, captioned with the description', () => {
+    // The tapped words can scroll under the sticky board, so the caption repeats them.
+    test('a tap draws on that same board, captioned with the words tapped and the description', () => {
       renderIt({ variant: 'mobile' });
       const figure = screen.getByRole('figure');
       const ref = screen.getByRole('button', { name: 'Nbd2-f1-g3' });
       fireEvent.click(ref);
       expect(ref).toHaveAttribute('aria-pressed', 'true');
       expect(screen.getByRole('figure')).toBe(figure);
-      expect(caption()).toBe('Knight from b1 to d2, then f1, then g3');
+      expect(caption()).toBe('Nbd2-f1-g3: Knight from b1 to d2, then f1, then g3');
       expect(lastOptions?.arrows).toHaveLength(3);
     });
 
@@ -144,7 +171,7 @@ describe('PlansWithDiagram', () => {
         'aria-pressed',
         'false'
       );
-      expect(caption()).toBe('Black pawn from d7 to d6');
+      expect(caption()).toBe('...d6: Black pawn from d7 to d6');
     });
 
     test('tapping the same reference again clears the drawing and keeps the board', () => {
@@ -157,10 +184,13 @@ describe('PlansWithDiagram', () => {
       expect(screen.getByRole('figure')).toBeInTheDocument();
     });
 
-    test('there is no Clear button: a second tap clears', () => {
+    test('Clear shows while a reference is pinned, as on desktop', () => {
       renderIt({ variant: 'mobile' });
-      fireEvent.click(screen.getByRole('button', { name: 'Nbd2-f1-g3' }));
       expect(screen.queryByRole('button', { name: 'Clear' })).toBeNull();
+      const ref = screen.getByRole('button', { name: 'Nbd2-f1-g3' });
+      fireEvent.click(ref);
+      fireEvent.click(screen.getByRole('button', { name: 'Clear' }));
+      expect(ref).toHaveAttribute('aria-pressed', 'false');
     });
 
     test('focus and hover change nothing: only the click does', () => {

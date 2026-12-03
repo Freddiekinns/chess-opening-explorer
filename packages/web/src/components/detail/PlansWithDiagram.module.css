@@ -1,8 +1,30 @@
+/* The section heading, with the hint beside it: what the underlined words do
+   is said where the reader starts, not under the board. */
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-4);
+}
+
+.header > :first-child {
+  margin-bottom: 0;
+}
+
+.hint {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
 /* Common plans beside their diagram (#230). The diagram sticks at the same
-   offset as the main board's column, so it stays in view through the plans. */
+   offset as the main board's column, so it stays in view through the plans.
+   The plans reach the page's right edge, like the cards above them. */
 .layout {
   display: grid;
-  grid-template-columns: 400px minmax(0, 720px);
+  grid-template-columns: 400px minmax(0, 1fr);
   gap: var(--space-8);
   align-items: start;
 }
@@ -22,7 +44,7 @@
 
 @media (max-width: 1023px) {
   .layout {
-    grid-template-columns: minmax(0, 720px);
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-4);
   }
 
@@ -68,9 +90,10 @@
   }
 }
 
-/* A move, route or piece in the plan text: monospace with a faint underline
-   at rest, filled when it is on the diagram. No legend. */
+/* A move, route or piece in the plan text: monospace with an underline at
+   rest, filled when it is on the diagram. */
 .reference {
+  position: relative;
   display: inline;
   padding: 0 2px;
   margin: 0;
@@ -82,9 +105,17 @@
   font-family: var(--font-family-mono);
   font-size: 0.95em;
   text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--color-annotation) 60%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--color-annotation) 80%, transparent);
   text-underline-offset: 3px;
   cursor: pointer;
+}
+
+/* A two-character move is about 21px square: this makes every target at least 24px
+   (WCAG 2.2) without moving the text. */
+.reference::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
 }
 
 /* Squares read as places, not notation: body font, dotted underline. */

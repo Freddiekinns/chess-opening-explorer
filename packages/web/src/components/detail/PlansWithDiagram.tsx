@@ -11,6 +11,9 @@ interface PlansWithDiagramProps {
   variant: 'desktop' | 'mobile';
   /** False in Practice mode: the plans read as plain text. */
   interactive?: boolean;
+  /** Desktop: the section heading, set in a row with the hint that the
+   *  underlined words draw on the board. */
+  heading?: React.ReactNode;
 }
 
 /** Hovering waits this long, so reading across the text doesn't flicker the board. */
@@ -36,6 +39,7 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
   plans,
   variant,
   interactive = true,
+  heading,
 }) => {
   const parsed = useMemo(() => {
     const byRaw = new Map<string, ParsedPlan>();
@@ -127,14 +131,23 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
       moves={moves}
       reference={activeRef}
       invite={interactive && references.size > 0}
-      onClear={!mobile && interactive && pinned ? () => setPinned(null) : undefined}
+      onClear={interactive && pinned ? () => setPinned(null) : undefined}
+      echo={mobile}
       className={mobile ? `${styles.mobileDiagram} ${tapOnly ? styles.stuck : ''}` : undefined}
     />
   );
 
+  // Escape anywhere in the plans unpins, as Clear does.
+  const onKeyDown = (e: React.KeyboardEvent) => {
+    if (e.key !== 'Escape' || !pinned) return;
+    clearTimer();
+    setPreview(null);
+    setPinned(null);
+  };
+
   if (mobile) {
     return (
-      <div className={styles.mobilePlans}>
+      <div className={styles.mobilePlans} onKeyDown={onKeyDown}>
         {diagram}
         <CommonPlans
           plans={plans}
@@ -146,17 +159,30 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
     );
   }
 
+  const hint = interactive && references.size > 0;
   return (
-    <div className={styles.layout}>
-      <div className={styles.diagramColumn}>{diagram}</div>
-      <CommonPlans
-        plans={plans}
-        layout="byColour"
-        hideTitle
-        className={styles.plansText}
-        renderPlanText={renderPlanText}
-      />
-    </div>
+    <>
+      {heading && (
+        <div className={styles.header}>
+          {heading}
+          {hint && (
+            <p className={styles.hint}>
+              Select an underlined move or square to see it on the board
+            </p>
+          )}
+        </div>
+      )}
+      <div className={styles.layout} onKeyDown={onKeyDown}>
+        <div className={styles.diagramColumn}>{diagram}</div>
+        <CommonPlans
+          plans={plans}
+          layout="byColour"
+          hideTitle
+          className={styles.plansText}
+          renderPlanText={renderPlanText}
+        />
+      </div>
+    </>
   );
 };
 

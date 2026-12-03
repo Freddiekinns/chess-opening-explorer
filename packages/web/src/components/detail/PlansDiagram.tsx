@@ -17,6 +17,9 @@ interface PlansDiagramProps {
   compact?: boolean;
   /** Shown beside the caption while a reference is pinned: unpins it. */
   onClear?: () => void;
+  /** Starts the caption with the reference's own words, for when they can
+   *  scroll out of sight (under the phone's sticky board). */
+  echo?: boolean;
   className?: string;
 }
 
@@ -51,6 +54,7 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
   invite = false,
   compact = false,
   onClear,
+  echo = false,
   className = '',
 }) => {
   const position = positionCaption(moves);
@@ -61,7 +65,7 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
     const squareStyles: Record<string, React.CSSProperties> = {};
     for (const sq of reference.highlight) {
       squareStyles[sq] = {
-        background: 'color-mix(in srgb, var(--color-annotation) 50%, transparent)',
+        background: 'color-mix(in srgb, var(--color-annotation) 65%, transparent)',
       };
     }
     for (const sq of reference.rings) {
@@ -72,7 +76,10 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
       };
     }
     // The moves it follows first and fainter, then the reference itself, so
-    // "Bg2" after "g3" reads as the second step of one plan.
+    // "Bg2" after "g3" reads as the second step of one plan. A reference only
+    // possible later, with none of those moves drawn, is fainter too: nothing
+    // on the board shows what it waits for.
+    const waiting = reference.status === 'later' && !reference.before?.length;
     return {
       arrows: [
         ...(reference.before ?? []).map((a) => ({
@@ -80,14 +87,20 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
           endSquare: a.to,
           color: fainter(colour),
         })),
-        ...reference.arrows.map((a) => ({ startSquare: a.from, endSquare: a.to, color: colour })),
+        ...reference.arrows.map((a) => ({
+          startSquare: a.from,
+          endSquare: a.to,
+          color: waiting ? fainter(colour) : colour,
+        })),
       ],
       squareStyles,
     };
   }, [reference]);
 
   const caption = reference
-    ? reference.description
+    ? echo
+      ? `${reference.text}: ${reference.description}`
+      : reference.description
     : invite
       ? `${position}. Pick a move or square in the plans to see it here.`
       : position;

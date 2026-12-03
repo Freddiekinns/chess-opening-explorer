@@ -1541,10 +1541,10 @@ const OpeningDetailPage: React.FC = () => {
           {/* Plans */}
           {commonPlans.length > 0 && (
             <div className={styles.stackedSection}>
-              <h2 className={styles.sectionHeading}>Common plans</h2>
               {/* The diagram stays beside the plans while they scroll, because
                   by now the main board is off screen (#228). */}
               <PlansWithDiagram
+                heading={<h2 className={styles.sectionHeading}>Common plans</h2>}
                 fen={opening.fen}
                 moves={getMovesList()}
                 plans={commonPlans}

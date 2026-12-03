@@ -120,7 +120,7 @@ test.describe('opening detail on a touch screen', () => {
     await reference.tap();
 
     await expect(reference).toHaveAttribute('aria-pressed', 'true');
-    await expect(page.getByText('The d4 square', { exact: true })).toBeInViewport();
+    await expect(page.getByText('d4 square: The d4 square', { exact: true })).toBeInViewport();
   });
 
   test('pinning a reference below an open board keeps the tapped button in place', async ({

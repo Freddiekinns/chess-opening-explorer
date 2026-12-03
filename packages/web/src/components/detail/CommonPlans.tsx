@@ -15,7 +15,7 @@ interface CommonPlansProps {
    *  'structured' renders shared plans full-width, White/Black side-by-side below.
    *  'mobileGroups' (design 2a) stacks White/Black/Both accent cards with
    *  bullet rows, three visible per group and a Show-more toggle.
-   *  'byColour' stacks White, Black, then Shared in one column, to sit
+   *  'byColour' stacks White, Black, then Both sides in one column, to sit
    *  beside the plans diagram (#230). */
   layout?: 'stacked' | 'sideBySide' | 'cards' | 'structured' | 'mobileGroups' | 'byColour';
   /** When true, hides the built-in "Common Plans" heading (parent provides its own). */
@@ -37,7 +37,7 @@ const plainText: RenderPlanText = (_raw, text) => text;
 const SIDE_CONFIG: Record<PlanSide, { label: string; cardLabel: string; className: string }> = {
   white: { label: 'White', cardLabel: 'White perspective', className: styles.white },
   black: { label: 'Black', cardLabel: 'Black perspective', className: styles.black },
-  general: { label: 'Both', cardLabel: 'Shared objectives', className: styles.general },
+  general: { label: 'Both sides', cardLabel: 'Shared objectives', className: styles.general },
 };
 
 const MOBILE_GROUP_LABELS: Record<PlanSide, string> = {
@@ -177,7 +177,7 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
         {/* Shared/general plans — full width */}
         {grouped.general.length > 0 && (
           <div className={styles.structuredColumn}>
-            <div className={styles.structuredColumnLabel}>Shared</div>
+            <div className={styles.structuredColumnLabel}>Both sides</div>
             {grouped.general.map((plan, i) => (
               <div key={i} className={`${styles.structuredPlanCard} ${styles.general}`}>
                 <p className={styles.cardPlanText}>{plan.text}</p>
@@ -219,7 +219,7 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
     const columns: [string, PlanSide, ClassifiedPlan[]][] = [
       ['White', 'white', grouped.white],
       ['Black', 'black', grouped.black],
-      ['Shared', 'general', grouped.general],
+      ['Both sides', 'general', grouped.general],
     ];
     return (
       <div className={`${styles.structuredLayout} ${className}`}>
@@ -227,16 +227,20 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
         {columns.map(
           ([label, side, sidePlans]) =>
             sidePlans.length > 0 && (
-              <div
-                key={side}
-                className={`${styles.structuredColumn} ${styles.sideGroup} ${SIDE_CONFIG[side].className}`}
-              >
-                <div className={`${styles.structuredColumnLabel} ${styles.sideLabel}`}>{label}</div>
-                {sidePlans.map((plan, i) => (
-                  <p key={i} className={`${styles.cardPlanText} ${styles.byColourPlan}`}>
-                    {renderPlanText(plan.raw, plan.text)}
-                  </p>
-                ))}
+              <div key={side} className={`${styles.sideCard} ${SIDE_CONFIG[side].className}`}>
+                <div className={styles.sideCardHeader}>
+                  <div className={styles.sideCardTitle}>{label}</div>
+                  <span className={styles.sideCardCount}>
+                    {sidePlans.length} {sidePlans.length === 1 ? 'plan' : 'plans'}
+                  </span>
+                </div>
+                <div className={styles.sideCardBody}>
+                  {sidePlans.map((plan, i) => (
+                    <p key={i} className={`${styles.cardPlanText} ${styles.byColourPlan}`}>
+                      {renderPlanText(plan.raw, plan.text)}
+                    </p>
+                  ))}
+                </div>
               </div>
             )
         )}

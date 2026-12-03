@@ -5,18 +5,6 @@ not answered by the next night. Answered ones move to **Decided** with the date.
 
 ## Open
 
-8. **Does "they leave the line" feel like the connected test you meant?**
-   (`gates/gate-b.md`, Revision 1.) The 2026-11-29 reply did not say; it is now
-   named "surprises" in the prototype and per level. _Meanwhile: kept, and asked
-   again inside question 12._
-
-9. **Gate B, Revision 2: good enough to plan Gate C?** (Asked in #249 as "12".)
-   The play-through behind Practice, as three small PRs behind the flag
-   (`gates/gate-b.md`, Revision 2; PR #252's preview). Also answers 8 (are
-   "surprises" the connected test) and 10. _Meanwhile: nights write the Gate C
-   plan as a file and build nothing for production._ Night 13 wrote it:
-   `gates/gate-c-plan.md`.
-
 10. (Asked in #249 as "13".) **After the play-through, which next: the opening
     as a tree (B) or "how do I beat X" (D)?** (`gates/directions.md`.) And may a
     run fill the tree's holes from the explorer through our proxy (~1,200 cached
@@ -31,6 +19,16 @@ not answered by the next night. Answered ones move to **Decided** with the date.
     brings someone back. _Default: not built; (a) and (b) only._
 
 ## Decided
+
+- 2026-12-02 10:32 UTC — **Gate B passed: build the complete version.** "I like
+  the idea enough that I want to see what a 'complete' version of the feature
+  will look like integrated into the existing user experience. When testing be
+  thorough with the ux and ui experience for a learner don't settle for 'it
+  probably works'." Night 14 reads this as yes to question 9 (and 8: surprises
+  stay): build `gates/gate-c-plan.md`'s one PR behind the flag, integrated with
+  the detail page as a learner meets it, and walk every stage at 390 px before
+  calling it done. It is not a yes to the switch (Practice on openingbook.xyz),
+  which stays the owner's merge, nor to question 10's data run. (Owner, #249.)
 
 - 2026-11-29 19:27 UTC — **Gate B, second answer.** "I like the practice mode."
   A miss in the final run "didn't reset or make me do it again": it should make

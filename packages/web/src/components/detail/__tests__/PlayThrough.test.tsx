@@ -502,4 +502,25 @@ describe('PlayThrough (experiment prototype)', () => {
     });
     expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
   });
+
+  it('does not refetch or restart Watch when the page re-renders with the same line', async () => {
+    mockFetch(CARO);
+    const props = {
+      name: 'Caro-Kann Defense: Advance Variation',
+      fen: CARO_FEN,
+      band: '1400' as BandId,
+      onClose: vi.fn(),
+    };
+    let view: ReturnType<typeof render> | undefined;
+    await act(async () => {
+      view = render(<PlayThrough {...props} moves={[...CARO]} />);
+    });
+    await act(async () => {
+      view!.rerender(<PlayThrough {...props} moves={[...CARO]} />);
+    });
+    const bandCalls = (
+      global.fetch as unknown as { mock: { calls: string[][] } }
+    ).mock.calls.filter((c) => c[0].includes('line-bands'));
+    expect(bandCalls).toHaveLength(1);
+  });
 });

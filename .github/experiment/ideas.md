@@ -262,7 +262,14 @@ from the page's position, pausing where your level splits. Idea 1, re-aimed.
   off the named tree there is no data: the u1400 path leaves it at ply 3 in the
   Italian and ply 1 in the London. Blocked on data reach, not on the idea.
 
-### 1. Board-first play-through of a named line — `Gate A passed`; Gate B prototype built
+### 1. Board-first play-through of a named line — `Gate B passed`; Gate C PR #263 (draft)
+
+- Night 14: owner (12-02) asked for the "complete" version integrated into the
+  page. Built as one PR behind the flag. A scripted learner walk (`spikes/28`)
+  found what the happy path hid: Back left the page, Escape did nothing, the
+  page scrolled behind it, Continue sat below the fold at 667 px, no next step,
+  and the next line flipped a Black player to White. All fixed; the finish
+  screen now offers the most played next line on the same side.
 
 - 2026-11-27 (night 10, `spikes/13`): built in the real app behind
   `?lab=playthrough`: watch with opponent-split pauses, memory, three CC0

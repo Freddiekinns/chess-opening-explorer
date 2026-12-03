@@ -1,28 +1,23 @@
 # Plan
 
-Phase: **Gate B, Revision 2 waiting on the owner; Gate C plan written** (Gate A
-passed 2026-11-26; prototype on draft PR #252, `gates/gate-b.md`; first phone
-test 2026-11-27). Previously: Discover, by testing (revised 2026-11-25).
+Phase: **Gate C, PR #263 waiting on the owner's phone test** (Gate A passed
+2026-11-26; Gate B passed 2026-12-02: "build the complete version"). Merging
+#263 changes nothing on openingbook.xyz; the switch is a separate one-line PR.
 
 ## Next
 
-**Night 14 (Thursday 01:00 UTC).** Night 13 had no owner reply to answer. It
-added the per-level surprises to #252, wrote the Gate C plan
-(`gates/gate-c-plan.md`), and tested B and D: CC0 games fill the tree's holes
-(`spikes/22`, `26`, `27`); the stats can't answer "how do I beat X"
-(`spikes/24`).
+**Night 15 (Friday 01:00 UTC) is the last working night.**
 
-1. **Owner replies first:** questions 9, 10, 11 (asked in #249 as 12, 13).
-2. **Two nights left (14, 15), then `retro.md`** (charter: 15 working nights).
-   Night 15 writes the retrospective whether or not anything ships; night 14
-   gathers its facts (gates and dates, owner questions answered, assumptions
-   that proved wrong, rework, cost per night from the journal's Cost lines).
-3. If the owner says yes to 9: **the one Gate C PR** behind the flag, as
-   `gates/gate-c-plan.md` says (bundling already checked by night 13's critic).
-4. If B is chosen: **engine-check the tree's options** (spike 27's picks, spike
-   22's fills) and only offer a pick on lines with enough games.
-5. `[local]` Search Console: do people search "how to beat the London"? Now only
-   decides whether D is worth a crawlable page (owner, crawl graph).
+1. **Owner replies first** (#249, PR #263). Fix anything the phone test finds on
+   #263 (one push).
+2. **Write `retro.md`** from `retro-facts.md` plus night 15 itself: what was
+   built, owner's time, questions, wrong assumptions, rework, usage, and whether
+   to keep running this way.
+3. If the owner says yes on #263: **the switch PR** (Practice opens the
+   play-through on openingbook.xyz, one line), draft, for the owner to merge.
+4. Still open, not for night 15 unless asked: question 10 (tree or "beat X", and
+   the data run), question 11 (re-test). #252 (prototype) can be closed once
+   #263 is reviewed: the owner's call.
 
 ## Later
 

@@ -2,6 +2,73 @@
 
 Newest first. Template in `operating.md`.
 
+## Night 14 — 2026-12-03 — the complete play-through, built behind the flag and walked like a learner: draft PR #263
+
+Run date: Thursday 01:00 UTC. Owner reply in #249 (12-02 10:32): wants to see a
+"complete" version integrated into the existing experience, tested thoroughly
+for a learner. Read as yes to question 9 (and 8), not to the switch or the data
+run; recorded in `questions.md`.
+
+Plan: build `gates/gate-c-plan.md`'s one PR, but first walk the #252 prototype
+the way a learner would, at phone sizes, to find what "integrated" lacks. What
+would change my mind: a walk that finds nothing (then the PR is just the plan).
+
+Tested:
+
+- **The learner walk** (`spikes/28`, Playwright, scripted): every step on five
+  lines (Black, White, no test, one move), with deliberate misses and wrong
+  answers, at 390×844, 375×667 and 1280×800, plus a dialog check (Back, ×,
+  Escape, Forward, reload, focus, scroll lock). The prototype passed its own
+  tests and still failed a learner: Back left the opening page, Escape did
+  nothing, the page scrolled behind the overlay, Continue was below the fold on
+  a 667 px phone, desktop stacked the panel under the board, it said
+  "prototype", and it ended with nowhere to go.
+- **PR #263** (`feat/exp-play-through-prod`, draft): the test data moved to
+  `api/data/play-through/` behind `GET /api/openings/play-through/:fen` (~1 KB a
+  session instead of ~650 KB); the dialog fixes above; a skip to From memory
+  (replacing the plan's "keep old practice as a link": it is the same thing,
+  done better); the finish screen offers the most played next line. **Walking
+  that found one more bug: the next line flipped a French player to White**
+  (side guessed from the name), now carried over. `playthrough_*` events;
+  `tools/play-through/` generators (Sonnet port; one glue step had no spike
+  script, reconstructed and labelled); docs in the scoped `AGENTS.md`.
+- **Checks:** verifier (Haiku): `format:check`, `test:all` (1,284 + 761),
+  `build`, `build:vercel` all pass. `build:vercel` rewrote the sitemaps, which I
+  discarded (out of bounds). **Review (Opus):** no important defects, 11 nits;
+  fixed 7, including a real one (a page re-render refetched the line and
+  restarted Watch; failing test committed first), and page tests for the flag
+  gate and Back. Left and said in the PR: Masters uses Expert's data, 40-ply
+  cap, memory bank at its cap.
+
+Killed / promoted: idea 1 is Gate B passed, Gate C PR open.
+
+New ideas: none tonight; the night was the build.
+
+Assumed: "complete" = production-quality behind the flag, not the switch;
+skip-to-memory replaces the old practice mode inside the play-through; the next
+line is the tree child with the most games.
+
+Installed in the container only: `npm ci` in a second worktree
+(`/home/user/prod`) for the PR branch. `package.json` and the lockfile are
+unchanged.
+
+Builds: three. State checkpoint push (01:24), PR #263, and this end push. The
+stop hook asked for the checkpoint push; it was within the plan's two-a-night
+spirit but is one over.
+
+Also: `retro-facts.md` gathers the retrospective's facts (night 14's plan item).
+The retrospective itself is drafted in `retro.md` for night 15 to finish.
+
+Next: `plan.md`. Not done tonight: the switch PR (needs the owner's yes on
+#263); the final retrospective (needs night 15 and the owner's verdict).
+
+Stopped because: what is left needs the owner (the phone test of #263).
+
+Cost: 01:02–01:35 UTC (container clock). Main tool calls ~140. Subagents 4,
+~199k tokens: Sonnet tools port (~79k), Haiku verifier (~15k), Opus reviewer
+(~90k), plus ~15k unattributed. Web: the GitHub API only (production not loaded;
+the walk ran against a local dev server).
+
 ## Night 13 — 2026-12-02 — the tree's holes fill from free game files; "how do I beat X" can't come from our stats; Gate C as one PR
 
 Run date: Wednesday 01:00 UTC (Tuesday night). No owner reply since night 12's

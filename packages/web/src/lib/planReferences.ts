@@ -98,6 +98,17 @@ const TOKEN = new RegExp(
 const SQUARE_CONTEXT =
   /(?:\be\.g\.,?|\b(?:on|onto|at|of|the|to|from|into|towards?|via|against|control(?:s|ling)?|occup(?:y|ies|ying)|attack(?:s|ing)?|target(?:s|ing)?|pressur(?:e|es|ing)|undermin(?:e|es|ing)|blockad(?:e|es|ing)|support(?:s|ing)?|weaken(?:s|ing)?|exploit(?:s|ing)?))\s+\(?$/i;
 
+/**
+ * A square a piece is sent to, in the same clause: "move it to a safe square
+ * such as the d6-square". What already controls it says nothing about that.
+ */
+const NOT_SENT = String.raw`(?:(?!\b(?:control|pressur|attack|target|undermin|blockad|weaken|exploit|support))[^,;.:])*`;
+const SENT_TO = new RegExp(
+  String.raw`\b(?:move[sd]?|moving|retreat(?:s|ed|ing)?|bring(?:s|ing)?|brought|put(?:s|ting)?|place[sd]?|placing|reroute[sd]?|rerouting|redeploy(?:s|ed|ing)?|transfer(?:s|red|ring)?|head(?:s|ed|ing)?|go(?:es|ing)?|jump(?:s|ed|ing)?|drop(?:s|ped|ping)?)\b` +
+    `${NOT_SENT}?\\bto\\b${NOT_SENT}$`,
+  'i'
+);
+
 /** A side named just before a move, in the same clause: "after White plays c4". */
 const NAMED_SIDE =
   /\b(white|black)\s+(?:(?:often|usually|typically|can|may|might|will|then|later)\s+)?(?:plays?|playing|push(?:es)?|castles?|answers?|repl(?:y|ies)|responds?|captures?|takes?|recaptures?)\s+(?:with\s+)?$/i;
@@ -428,8 +439,16 @@ class PlanReader {
     }
     if (now.length) return null;
     const earlier = this.played.get(colour) ?? [];
-    const later = rooksOn(this.boardAfter(colour, earlier));
+    const after = this.boardAfter(colour, earlier);
+    const later = rooksOn(after);
     if (later.length !== 1) return null;
+    // The rook that moved there, so the diagram shows it going, not an empty square.
+    const from = this.base
+      .board()
+      .flat()
+      .find(
+        (p) => p?.type === 'r' && p.color === colour && after?.get(p.square)?.type !== 'r'
+      )?.square;
     const leads = earlier
       .filter(
         (_, i) =>
@@ -440,16 +459,20 @@ class PlanReader {
             )
           ).length
       )
-      .map(({ text: t, arrows }) => ({ text: t, arrows }));
+      // Castling's king arrow would lie on top of the rook's: the caption names it instead.
+      .map(({ text: t, arrows }) => ({
+        text: t,
+        arrows: arrows.filter((a) => !from || a.from[1] !== from[1] || a.to[1] !== from[1]),
+      }));
     return withLeadIn(
       {
         text,
         kind: 'piece',
         status: 'later',
-        arrows: [],
+        arrows: from ? [{ from, to: later[0], later: true }] : [],
         before: [],
         highlight: [],
-        rings: later,
+        rings: from ? [] : later,
         description: `The ${COLOUR_NAME[colour]} rook on ${later[0]}`,
       },
       leads
@@ -865,9 +888,9 @@ class PlanReader {
     return arrows;
   }
 
-  square(text: string, square: Square): PlanReference {
+  square(text: string, square: Square, sent = false): PlanReference {
     const colour: Color | null = this.side === 'white' ? 'w' : this.side === 'black' ? 'b' : null;
-    const rings = colour ? this.base.attackers(square, colour) : [];
+    const rings = colour && !sent ? this.base.attackers(square, colour) : [];
     return {
       text,
       kind: 'square',
@@ -983,7 +1006,7 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
     } else if (groups.pieceSq) {
       ref = reader.piece(match[0], groups.pieceSq as Square, groups.pieceName);
     } else if (groups.square) {
-      ref = reader.square(match[0], groups.square as Square);
+      ref = reader.square(match[0], groups.square as Square, SENT_TO.test(before));
     } else if (groups.route) {
       // "the a2-g8 diagonal" names a line, which this version leaves as text.
       if (/^[- ]diagonal/i.test(after)) continue;
@@ -993,7 +1016,7 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
     } else {
       const token = match[0];
       if (/^[a-h][1-8]$/.test(token) && (SQUARE_CONTEXT.test(before) || inSquareList)) {
-        ref = reader.square(token, token as Square);
+        ref = reader.square(token, token as Square, SENT_TO.test(before));
       } else {
         ref = reader.move(token, { named: namedColour, sequence, exact: inLine });
         if (ref.status === 'invalid' && answersPrevious) {

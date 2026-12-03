@@ -153,6 +153,19 @@ describe('parsePlan: squares and pieces', () => {
     expect(ref.description).toBe('The d4 square, and the Black pieces that already control it');
   });
 
+  test('a square a piece is sent to rings nothing', () => {
+    // The c7 and e7 pawns cover d6, but that says nothing about the queen going there.
+    const SCANDINAVIAN = 'rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq d6 0 2';
+    const found = refs(
+      SCANDINAVIAN,
+      'Black: After White takes on d5, recapture with the queen, move it to a safe square such as the a5- or d6-square when it is attacked.'
+    );
+    const d6 = found.find((r) => r.text === 'd6-square')!;
+    expect(d6).toMatchObject({ kind: 'square', highlight: ['d6'], rings: [] });
+    expect(d6.description).toBe('The d6 square');
+    expect(only(GIUOCO, 'Black: put pressure on the d4-square').rings).not.toEqual([]);
+  });
+
   test('"the b5 square" is a square, not a move', () => {
     const ref = only(GIUOCO, 'Black: control the b5 square');
     expect(ref).toMatchObject({ kind: 'square', highlight: ['b5'] });
@@ -469,8 +482,11 @@ describe('parsePlan: castling in words', () => {
   test('the f-rook after castling is the rook castling put there', () => {
     const found = refs(SCOTCH_GAMBIT, 'White: castle quickly and use the f-rook against f7.');
     const rook = found.find((r) => r.text === 'f-rook')!;
-    expect(rook).toMatchObject({ kind: 'piece', status: 'later', rings: ['f1'] });
-    expect(rook.before).toEqual([{ from: 'e1', to: 'g1', later: false }]);
+    // The rook is still on h1: draw it going to f1, not a ring on an empty square.
+    expect(rook).toMatchObject({ kind: 'piece', status: 'later', rings: [] });
+    // Castling's king arrow would lie on top of the rook's, so the caption says it instead.
+    expect(rook.arrows).toEqual([{ from: 'h1', to: 'f1', later: true }]);
+    expect(rook.before).toEqual([]);
     expect(rook.description).toBe('The White rook on f1, after O-O');
   });
 

@@ -83,7 +83,9 @@
 
 .board {
   width: 100%;
-  max-width: 480px;
+  /* Leaves room under the board for the step's bars and its button, so a
+     short phone (667 px) does not hide Continue below the fold. */
+  max-width: clamp(240px, calc(100dvh - 380px), 480px);
   margin: 0 auto;
 }
 
@@ -157,7 +159,7 @@
 
 .bars li {
   display: grid;
-  grid-template-columns: 52px 1fr 40px 72px;
+  grid-template-columns: 48px 1fr 36px auto;
   align-items: center;
   gap: 8px;
   font-size: 14px;
@@ -196,6 +198,7 @@
 .wins {
   color: var(--color-text-secondary);
   font-size: 13px;
+  white-space: nowrap;
 }
 
 .level {

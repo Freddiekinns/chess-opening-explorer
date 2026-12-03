@@ -1,0 +1,99 @@
+/**
+ * @fileoverview The play-through is behind a flag, and opens as a history entry.
+ *
+ * Without `?lab=playthrough` (and off a Vercel preview), Practice must stay the
+ * old practice mode: that is what keeps openingbook.xyz unchanged until the
+ * switch. With the flag, Practice opens the play-through, and the phone's Back
+ * button closes it instead of leaving the page.
+ */
+
+import { render, screen, act } from '@testing-library/react';
+import { MemoryRouter, Route, Routes, useNavigate, type NavigateFunction } from 'react-router-dom';
+import { vi, describe, test, expect, beforeEach } from 'vitest';
+import OpeningDetailPage from '../OpeningDetailPage';
+import { mockOpeningDataSimple } from '../../test/fixtures/openingData';
+
+const mockFetch = vi.fn();
+global.fetch = mockFetch;
+
+const opening = {
+  ...mockOpeningDataSimple,
+  name: 'Italian Game',
+  eco: 'C50',
+  moves: '1.e4 e5 2.Nf3 Nc6 3.Bc4',
+  fen: 'r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3',
+};
+
+const respond = (body: unknown) =>
+  Promise.resolve({ ok: true, status: 200, json: () => Promise.resolve(body) });
+
+let navigate: NavigateFunction;
+const GrabNavigate = () => {
+  navigate = useNavigate();
+  return null;
+};
+
+const renderPage = async (search: string) => {
+  await act(async () => {
+    render(
+      <MemoryRouter initialEntries={[`/opening/${encodeURIComponent(opening.fen)}${search}`]}>
+        <GrabNavigate />
+        <Routes>
+          <Route path="/opening/:fen" element={<OpeningDetailPage />} />
+        </Routes>
+      </MemoryRouter>
+    );
+  });
+  await screen.findAllByRole('button', { name: /Practice/ });
+};
+
+const pressPractice = async () => {
+  await act(async () => {
+    screen.getAllByRole('button', { name: /Practice/ })[0].click();
+  });
+};
+
+describe('Practice and the play-through flag', () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    mockFetch.mockImplementation((url: string) => {
+      if (url.includes('/sounds/')) {
+        return Promise.resolve({
+          ok: true,
+          arrayBuffer: () => Promise.resolve(new ArrayBuffer(8)),
+        });
+      }
+      if (url.includes('/api/openings/page/')) {
+        return respond({
+          success: true,
+          data: {
+            opening,
+            stats: null,
+            videos: [],
+            courses: { courses: [], searchLinks: null },
+            tree: null,
+          },
+        });
+      }
+      return respond({ success: true, data: [] });
+    });
+  });
+
+  test('without the flag, Practice is the old practice mode', async () => {
+    await renderPage('');
+    await pressPractice();
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    expect(screen.getAllByRole('button', { name: 'Exit' }).length).toBeGreaterThan(0);
+  });
+
+  test('with the flag, Practice opens the play-through and Back closes it on the page', async () => {
+    await renderPage('?lab=playthrough');
+    await pressPractice();
+    expect(screen.getByRole('dialog', { name: /Practise Italian Game/ })).toBeInTheDocument();
+    await act(async () => {
+      navigate(-1);
+    });
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    expect(screen.getAllByRole('button', { name: /Practice/ }).length).toBeGreaterThan(0);
+  });
+});

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback, useRef, CSSProperties } from 'react';
+import React, { useState, useEffect, useCallback, useRef, useMemo, CSSProperties } from 'react';
 import { useParams, useLocation, useNavigate, Link } from 'react-router-dom';
 import { Chess, Move, Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
@@ -129,7 +129,10 @@ const OpeningDetailPage: React.FC = () => {
   const labPlayThrough =
     new URLSearchParams(location.search).get('lab') === 'playthrough' ||
     window.location.hostname.endsWith('.vercel.app');
-  const locationState = (location.state ?? {}) as Record<string, unknown>;
+  const locationState = useMemo(
+    () => (location.state ?? {}) as Record<string, unknown>,
+    [location.state]
+  );
   const playThroughOpen = labPlayThrough && locationState.playThrough === true;
   const openedPlayThrough = useRef(false);
   const openPlayThrough = useCallback(() => {
@@ -538,7 +541,8 @@ const OpeningDetailPage: React.FC = () => {
         onGo: (side: 'white' | 'black') => {
           trackEvent('playthrough_next');
           navigate(`/opening/${encodeURIComponent(nextChild.fen)}${location.search}`, {
-            replace: openedPlayThrough.current,
+            // Replace, never push: Back from the next line should not reopen this one.
+            replace: true,
             state: { playThrough: true, playThroughSide: side },
           });
           openedPlayThrough.current = false;

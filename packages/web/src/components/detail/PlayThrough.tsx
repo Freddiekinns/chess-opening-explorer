@@ -127,13 +127,18 @@ function Bars({ data, line, mover }: { data: MoveRow[]; line?: string; mover: Si
 export default function PlayThrough({
   name,
   fen,
-  moves,
+  moves: movesProp,
   band,
   onBandChange,
   onClose,
   next,
   initialSide,
 }: Props) {
+  // The page passes a new array on every render: keyed on the moves themselves,
+  // so a re-render neither refetches the line nor restarts Watch (night 14 review).
+  const movesKey = movesProp.join(' ');
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const moves = useMemo(() => movesProp, [movesKey]);
   // Masters has no level files of its own: it gets Expert's (night 12 critic).
   const level = band === 'masters' ? '2200' : (band ?? '1400');
   // 'all' has no file of its own: its puzzles are Intermediate's, and it gets no branches,
@@ -187,13 +192,19 @@ export default function PlayThrough({
   useEffect(() => {
     if (stage === 'done') trackEvent('playthrough_complete', { moves: moves.length });
   }, [stage, moves.length]);
+  // Abandon is sent when the dialog goes away before the end, however it goes:
+  // ×, Escape, or the phone's Back button (which unmounts it without close()).
+  const stageRef = useRef(stage);
+  stageRef.current = stage;
+  const closing = useRef(false);
   const close = () => {
-    if (stage !== 'done') trackEvent('playthrough_abandon', { stage, of: moves.length });
+    if (closing.current) return; // a double tap before Back's popstate lands
+    closing.current = true;
     onClose();
   };
 
-  // A dialog over the page: focus moves in and comes back, Escape closes, and
-  // the page behind does not scroll under a finger.
+  // A dialog over the page: focus moves in, stays in, and comes back; Escape
+  // closes; the page behind does not scroll under a finger.
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef(close);
   closeRef.current = close;
@@ -204,13 +215,32 @@ export default function PlayThrough({
     document.body.style.overflow = 'hidden';
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') closeRef.current();
+      if (e.key !== 'Tab' || !dialogRef.current) return;
+      const focusable = dialogRef.current.querySelectorAll<HTMLElement>(
+        'button:not([disabled]), select, a[href], [tabindex="0"]'
+      );
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const inside = dialogRef.current.contains(document.activeElement);
+      if (e.shiftKey && (document.activeElement === first || !inside)) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && (document.activeElement === last || !inside)) {
+        e.preventDefault();
+        first.focus();
+      }
     };
     document.addEventListener('keydown', onKey);
     return () => {
       document.removeEventListener('keydown', onKey);
       document.body.style.overflow = overflow;
       before?.focus?.();
+      if (stageRef.current !== 'done') {
+        trackEvent('playthrough_abandon', { stage: stageRef.current, of: moves.length });
+      }
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // ── Watch ──
@@ -699,7 +729,7 @@ export default function PlayThrough({
           />
         </div>
 
-        <section className={styles.panel} aria-live="polite">
+        <section className={styles.panel} aria-live={playing ? 'off' : 'polite'}>
           {stage === 'watch' && (
             <>
               {!bands && <p className={styles.muted}>Loading what players at your level play…</p>}

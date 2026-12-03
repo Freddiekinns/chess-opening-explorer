@@ -66,8 +66,10 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
     timer.current = null;
   };
   useEffect(() => clearTimer, []);
-  // A new position or Practice clears whatever was drawn.
+  // A new position or Practice clears whatever was drawn, and a hover still
+  // waiting on its delay.
   useEffect(() => {
+    clearTimer();
     setPinned(null);
     setPreview(null);
   }, [fen, interactive]);
@@ -89,11 +91,13 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
         }
         const id = `${raw}#${i}`;
         const area = seg.kind === 'square';
+        // "Castle", "the f-rook", "fianchetto": words, not notation.
+        const words = /[a-z]{4,}/.test(seg.text);
         return (
           <button
             key={i}
             type="button"
-            className={`${styles.reference} ${area ? styles.area : ''} ${
+            className={`${styles.reference} ${area ? styles.area : ''} ${words ? styles.words : ''} ${
               active === id ? styles.active : ''
             }`}
             aria-pressed={pinned === id}
@@ -130,7 +134,8 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
       fen={fen}
       moves={moves}
       reference={activeRef}
-      invite={interactive && references.size > 0}
+      // Desktop says this once, beside the heading; a phone has only the caption.
+      invite={mobile && interactive && references.size > 0}
       onClear={interactive && pinned ? () => setPinned(null) : undefined}
       echo={mobile}
       className={mobile ? `${styles.mobileDiagram} ${tapOnly ? styles.stuck : ''}` : undefined}

@@ -40,11 +40,34 @@ describe('PlansWithDiagram', () => {
     expect(screen.getByText(/Qh7/)).toBeInTheDocument();
   });
 
-  test('at rest the caption names the position and invites a pick', () => {
-    renderIt();
-    expect(caption()).toBe(
-      'Position after 5.d3. Pick a move or square in the plans to see it here.'
+  test('at rest the desktop caption names the position; the hint beside the heading invites a pick', () => {
+    renderIt({ heading: <h2>Common plans</h2> });
+    expect(caption()).toBe('Position after 5.d3');
+    expect(
+      screen.getByText('Select an underlined move or square to see it on the board')
+    ).toBeInTheDocument();
+    expect(lastOptions?.arrows ?? []).toEqual([]);
+  });
+
+  test('at rest the phone caption names the position and invites a tap', () => {
+    renderIt({ variant: 'mobile' });
+    expect(caption()).toBe('Position after 5.d3. Tap an underlined move or square to see it here.');
+  });
+
+  test('a hover still waiting when the position changes draws nothing on the new one', () => {
+    const { rerender } = renderIt();
+    fireEvent.mouseEnter(screen.getByRole('button', { name: 'Nbd2-f1-g3' }));
+    // Same plans on the next page (a transposition), so the stale id still resolves.
+    rerender(
+      <PlansWithDiagram
+        fen={GIUOCO.replace(' 0 5', ' 0 6')}
+        moves={MOVES}
+        plans={PLANS}
+        variant="desktop"
+      />
     );
+    act(() => vi.advanceTimersByTime(250));
+    expect(caption()).toMatch(/^Position after/);
     expect(lastOptions?.arrows ?? []).toEqual([]);
   });
 
@@ -145,7 +168,7 @@ describe('PlansWithDiagram', () => {
       renderIt({ variant: 'mobile' });
       const figure = screen.getByRole('figure');
       expect(figure.className).toMatch(/mobileDiagram/);
-      expect(caption()).toMatch(/Pick a move or square/);
+      expect(caption()).toMatch(/Tap an underlined move or square/);
       expect(lastOptions?.arrows).toEqual([]);
     });
 

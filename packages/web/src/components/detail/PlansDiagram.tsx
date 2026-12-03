@@ -11,7 +11,8 @@ interface PlansDiagramProps {
   moves: string[];
   /** The plan reference to draw, if one is picked or previewed. */
   reference?: PlanReference | null;
-  /** Whether the plans beside it have references to pick. */
+  /** Whether to invite a tap on the plans' references (phone only: the
+   *  desktop says it beside the section heading). */
   invite?: boolean;
   /** The small board under a plan: the position goes under the description. */
   compact?: boolean;
@@ -102,7 +103,7 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
       ? `${reference.text}: ${reference.description}`
       : reference.description
     : invite
-      ? `${position}. Pick a move or square in the plans to see it here.`
+      ? `${position}. Tap an underlined move or square to see it here.`
       : position;
 
   return (

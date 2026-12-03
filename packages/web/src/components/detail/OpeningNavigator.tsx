@@ -8,9 +8,11 @@ import { mergeExplorerMoves, type MergedMoveRow } from '../../lib/bookExplorerMe
 import { alternativesCaption, movesCaption } from '../../lib/explorerStats';
 import type { BandId } from '../../lib/lichessExplorer';
 import {
+  alternativesToggleLabel,
   deduplicateAncestors,
   formatCount,
   getMoveNumber,
+  planTagLabel,
   pliesFromFen,
   sortNodesByPopularity,
   stripMoveNumber,
@@ -41,14 +43,6 @@ interface OpeningNavigatorProps {
   live?: boolean;
   /** Moves the page's Common plans name as playable now, by side (Next moves only). */
   planned?: Map<string, 'white' | 'black'>;
-}
-
-/** "Instead of 5...a6 · 6 other moves", or "Alternatives · 6 moves". */
-function alternativesToggleLabel(label: string, count: number): string {
-  const noun = count === 1 ? 'move' : 'moves';
-  return label === 'Alternatives'
-    ? `${label} · ${count} ${noun}`
-    : `${label} · ${count} other ${noun}`;
 }
 
 function statsTitle(row: MergedMoveRow): string | undefined {
@@ -115,11 +109,7 @@ const MoveRows: React.FC<MoveRowsProps> = ({
                 <span className={styles.offBookTag}>off-book</span>
               </span>
             )}
-            {plannedSide && (
-              <span className={styles.planTag}>
-                In {plannedSide === 'white' ? 'White' : 'Black'}'s plan
-              </span>
-            )}
+            {plannedSide && <span className={styles.planTag}>{planTagLabel(plannedSide)}</span>}
           </span>
           <span className={styles.rowBottom}>
             {row.stats && (

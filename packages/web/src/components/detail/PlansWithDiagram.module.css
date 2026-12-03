@@ -61,6 +61,12 @@
   margin: 0 auto var(--space-3);
 }
 
+/* Clear at a thumb's size (44px); the caption's three lines already make the
+   row this tall, so the box doesn't grow when it appears. */
+.mobileDiagram button {
+  min-height: 44px;
+}
+
 /* Three lines kept for the caption, the most a description usually needs at
    this width, so a longer one doesn't grow the box and nudge the plans. */
 .mobileDiagram.stuck figcaption {
@@ -125,6 +131,12 @@
   text-decoration-style: dotted;
 }
 
+/* Words ("Castle", "the f-rook") read as prose: body font, solid underline. */
+.reference.words {
+  font-family: inherit;
+  font-size: inherit;
+}
+
 .reference:hover,
 .reference:focus-visible {
   text-decoration-color: var(--color-annotation);
@@ -133,6 +145,12 @@
 .reference:focus-visible {
   outline: 2px solid var(--color-annotation);
   outline-offset: 1px;
+}
+
+/* The pinned reference keeps a ring while another is previewed, so it can be
+   found again; filled as well when it is the one drawn. */
+.reference[aria-pressed='true'] {
+  box-shadow: 0 0 0 1px var(--color-annotation);
 }
 
 .reference.active {

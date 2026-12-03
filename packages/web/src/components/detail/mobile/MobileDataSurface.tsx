@@ -8,9 +8,11 @@ import type { ExplorerQuery } from '../../../hooks/useExplorerResult';
 import { withoutCheckMark } from '../../../lib/plannedMoves';
 import { mergeExplorerMoves, type MergedMoveRow } from '../../../lib/bookExplorerMerge';
 import {
+  alternativesToggleLabel,
   deduplicateAncestors,
   formatCount,
   getMoveNumber,
+  planTagLabel,
   pliesFromFen,
   sortNodesByPopularity,
   stripMoveNumber,
@@ -53,14 +55,6 @@ interface MobileDataSurfaceProps {
   planned?: Map<string, 'white' | 'black'>;
 }
 
-/** "Instead of 5...a6 · 6 other moves", or "Alternatives · 6 moves". */
-function alternativesToggleLabel(label: string, count: number): string {
-  const noun = count === 1 ? 'move' : 'moves';
-  return label === 'Alternatives'
-    ? `${label} · ${count} ${noun}`
-    : `${label} · ${count} other ${noun}`;
-}
-
 function rowStatsTitle(row: MergedMoveRow): string | undefined {
   if (!row.stats) return undefined;
   const { whitePct, drawPct, blackPct, games } = row.stats;
@@ -101,11 +95,7 @@ const MoveRow: React.FC<{
         </span>
         {row.name === null && <span className={styles.offBookTag}>off-book</span>}
         <span className={styles.rowName}>{row.name ?? ''}</span>
-        {plannedSide && (
-          <span className={styles.planTag}>
-            In {plannedSide === 'white' ? 'White' : 'Black'}'s plan
-          </span>
-        )}
+        {plannedSide && <span className={styles.planTag}>{planTagLabel(plannedSide)}</span>}
       </span>
       <span className={styles.rowBottom}>
         {row.stats ? (

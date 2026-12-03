@@ -20,6 +20,18 @@ not answered by the next night. Answered ones move to **Decided** with the date.
 
 ## Decided
 
+- 2026-12-03 22:09 UTC — **Gate C, first answer on PR #263: design how it fits
+  the page.** "As a prototype this works well. but we need to work out how to
+  work it into the actual user flow. you will need to do the ux and ui design
+  work to integrate it into how the existing pages work together and a user
+  interacts with. I suspect they will click practice and they can play it out on
+  the board on the page but how that works in practice not sure. Maybe we also
+  have a separate button for puzzles? unsure. Investigate and try different
+  approaches." Night 15 reads this as: the full-screen dialog is not the answer;
+  explore several ways to run the steps on the opening page's own board and
+  panel (and puzzles as their own entry point), spike them at 390 px and
+  desktop, and bring a comparison with a pick. (Owner, PR #263.)
+
 - 2026-12-02 10:32 UTC — **Gate B passed: build the complete version.** "I like
   the idea enough that I want to see what a 'complete' version of the feature
   will look like integrated into the existing user experience. When testing be

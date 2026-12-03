@@ -8,8 +8,13 @@ Phase: **Gate C, PR #263 waiting on the owner's phone test** (Gate A passed
 
 **Night 15 (Friday 01:00 UTC) is the last working night.**
 
-1. **Owner replies first** (#249, PR #263). Fix anything the phone test finds on
-   #263 (one push).
+1. **The owner's PR #263 reply (2026-12-03) first:** the dialog works as a
+   prototype, but design how it fits the page. Widen (at least four approaches:
+   the steps on the page's own board and panel, Practice as a mode of the page,
+   puzzles as their own button, a hybrid), spike the strongest two or three in
+   the container with `spikes/28/walk.js`-style walks at 390 px and desktop,
+   screenshot them, and bring a short comparison with a pick in
+   `gates/gate-c-flow.md`. No push to #263 until one is picked.
 2. **Write `retro.md`** from `retro-facts.md` plus night 15 itself: what was
    built, owner's time, questions, wrong assumptions, rework, usage, and whether
    to keep running this way.

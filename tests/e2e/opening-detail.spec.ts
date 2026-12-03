@@ -58,7 +58,10 @@ test.describe('opening detail', () => {
     await page.goto(`/opening/${encodeURIComponent(testOpenings[0].fen)}`);
 
     const diagram = page.getByRole('figure', { name: 'Position after 2...d6' });
-    await expect(diagram).toContainText('Pick a move or square in the plans');
+    await expect(diagram).toContainText('Position after 2...d6');
+    await expect(
+      page.getByText('Select an underlined move or square to see it on the board')
+    ).toBeVisible();
 
     await page.getByRole('button', { name: 'd4', exact: true }).click();
     await expect(diagram).toContainText('White pawn from d2 to d4');
@@ -69,7 +72,10 @@ test.describe('opening detail', () => {
     await page.goto(`/opening/${encodeURIComponent(testOpenings[0].fen)}`);
 
     const diagram = page.getByRole('figure', { name: 'Position after 2...d6' });
-    await expect(diagram).toContainText('Pick a move or square in the plans');
+    await expect(diagram).toContainText('Position after 2...d6');
+    await expect(
+      page.getByText('Select an underlined move or square to see it on the board')
+    ).toBeVisible();
     const before = (await diagram.boundingBox())!.height;
     await page.getByRole('button', { name: 'd4', exact: true }).click();
     await expect(diagram).toContainText('White pawn from d2 to d4');
@@ -99,7 +105,9 @@ test.describe('opening detail', () => {
 
     await expect(page.getByText('control the center and develop quickly')).toBeVisible();
     await expect(page.getByRole('figure')).toHaveCount(1);
-    await expect(page.getByRole('figure')).toContainText('Pick a move or square in the plans');
+    await expect(page.getByRole('figure')).toContainText(
+      'Tap an underlined move or square to see it here.'
+    );
   });
 });
 
@@ -133,7 +141,10 @@ test.describe('opening detail on a touch screen', () => {
     await expect(page.getByRole('figure')).toBeVisible();
 
     const reference = page.getByRole('button', { name: 'd4 square', exact: true });
-    await reference.scrollIntoViewIfNeeded();
+    // Mid-screen, clear of the sticky board and the fixed bottom navigation:
+    // scrollIntoViewIfNeeded can leave it under the nav bar, and the tap's own
+    // scroll to reach it then reads as the layout moving.
+    await reference.evaluate((el) => el.scrollIntoView({ block: 'center' }));
     const before = (await reference.boundingBox())!.y;
     await reference.tap();
 

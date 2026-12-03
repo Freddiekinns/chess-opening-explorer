@@ -1,3 +1,4 @@
+import React from 'react';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { render, screen, fireEvent, act } from '@testing-library/react';
 import { Chess } from 'chess.js';
@@ -120,7 +121,8 @@ async function mount(
   fen: string,
   moves: string[],
   band: BandId | null = '1400',
-  onBandChange?: (b: BandId) => void
+  onBandChange?: (b: BandId) => void,
+  extra: Partial<React.ComponentProps<typeof PlayThrough>> = {}
 ) {
   mockFetch(moves);
   await act(async () => {
@@ -132,6 +134,7 @@ async function mount(
         band={band}
         onBandChange={onBandChange}
         onClose={vi.fn()}
+        {...extra}
       />
     );
   });
@@ -453,6 +456,50 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount("King's Knight Opening", fensOf(moves)[3], moves);
     expect(screen.getByText(/play the line through as/).textContent).toContain('White');
     fireEvent.click(screen.getByRole('button', { name: /Play as Black instead/ }));
+    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+  });
+
+  it('closes on Escape', async () => {
+    const onClose = vi.fn();
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      onClose,
+    });
+    fireEvent.keyDown(document, { key: 'Escape' });
+    expect(onClose).toHaveBeenCalledTimes(1);
+  });
+
+  it('lets a learner who knows the line skip Watch', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    expect(screen.getByText(/from memory/).textContent).toContain("Play Black's moves");
+  });
+
+  it('offers the next line at the end, keeping the side the learner played', async () => {
+    const onGo = vi.fn();
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, {
+      next: { name: 'Caro-Kann Defense: Main Line, 3...dxe4', move: '3...dxe4', onGo },
+    });
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+    fireEvent.click(screen.getByRole('button', { name: /3\.\.\.dxe4\) →/ }));
+    expect(onGo).toHaveBeenCalledWith('black');
+  });
+
+  it('starts on the side carried over from the previous line', async () => {
+    const moves = ['e4', 'e5', 'Nf3'];
+    await mount('French: Exchange, 4.Nf3 Nf6', fensOf(moves)[3], moves, '1400', undefined, {
+      initialSide: 'black',
+    });
     expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
   });
 });

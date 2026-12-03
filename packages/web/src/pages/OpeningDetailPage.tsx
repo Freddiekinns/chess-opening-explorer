@@ -525,6 +525,26 @@ const OpeningDetailPage: React.FC = () => {
   }, [practiceColor, practiceLine, getMovesList, playAudio]);
 
   // Only the Practice button counts as a start; restarts also call startPractice.
+  // The play-through ends by offering the most played named line from here,
+  // opened straight into its own play-through.
+  const nextChild = treeData?.children?.length
+    ? treeData.children.reduce((a, b) => (b.gamesPlayed > a.gamesPlayed ? b : a))
+    : null;
+  const nextLine = nextChild
+    ? {
+        name: nextChild.name,
+        move: nextChild.move,
+        onGo: (side: 'white' | 'black') => {
+          trackEvent('playthrough_next');
+          navigate(`/opening/${encodeURIComponent(nextChild.fen)}${location.search}`, {
+            replace: openedPlayThrough.current,
+            state: { playThrough: true, playThroughSide: side },
+          });
+          openedPlayThrough.current = false;
+        },
+      }
+    : null;
+
   const handlePracticeClick = useCallback(() => {
     if (labPlayThrough) {
       trackEvent('playthrough_start');
@@ -1065,6 +1085,12 @@ const OpeningDetailPage: React.FC = () => {
           band={myLevel}
           onBandChange={(next) => saveMyLevel(next, 'detail')}
           onClose={closePlayThrough}
+          next={nextLine}
+          initialSide={
+            locationState.playThroughSide === 'white' || locationState.playThroughSide === 'black'
+              ? locationState.playThroughSide
+              : undefined
+          }
         />
       )}
       <title>{seoTitle}</title>

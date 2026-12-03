@@ -28,6 +28,21 @@
   cursor: pointer;
 }
 
+.next {
+  margin: 12px 0;
+}
+
+.nextLink {
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--color-brand-orange);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
 .head {
   display: flex;
   justify-content: space-between;

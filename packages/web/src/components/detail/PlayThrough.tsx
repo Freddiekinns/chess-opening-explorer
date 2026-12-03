@@ -12,7 +12,7 @@ import styles from './PlayThrough.module.css';
  * `?lab=playthrough` on an opening page.
  */
 
-type Side = 'white' | 'black';
+export type Side = 'white' | 'black';
 type LineBands = { fen: string; bands: Record<string, ExplorerResult | null> | null };
 type Puzzle = { id: string; fen: string; moves: string[]; rating: number };
 type TestSet = {
@@ -49,6 +49,10 @@ interface Props {
   band: BandId | null;
   onBandChange?: (band: BandId) => void;
   onClose: () => void;
+  /** The most played named line from here, offered when the session ends. */
+  next?: { name: string; move: string; onGo: (side: Side) => void } | null;
+  /** The side carried over from the previous line's session, if any. */
+  initialSide?: Side;
 }
 
 /**
@@ -120,7 +124,16 @@ function Bars({ data, line, mover }: { data: MoveRow[]; line?: string; mover: Si
   );
 }
 
-export default function PlayThrough({ name, fen, moves, band, onBandChange, onClose }: Props) {
+export default function PlayThrough({
+  name,
+  fen,
+  moves,
+  band,
+  onBandChange,
+  onClose,
+  next,
+  initialSide,
+}: Props) {
   // Masters has no level files of its own: it gets Expert's (night 12 critic).
   const level = band === 'masters' ? '2200' : (band ?? '1400');
   // 'all' has no file of its own: its puzzles are Intermediate's, and it gets no branches,
@@ -131,7 +144,7 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
     ? `${levelInfo.label}${levelInfo.range && level !== 'all' ? ` (${levelInfo.range})` : ''}`
     : level;
 
-  const [side, setSide] = useState<Side>(() => defaultSide(name));
+  const [side, setSide] = useState<Side>(() => initialSide ?? defaultSide(name));
   const fens = useMemo(() => {
     const g = new Chess();
     const out = [g.fen()];
@@ -945,6 +958,16 @@ export default function PlayThrough({ name, fen, moves, band, onBandChange, onCl
               </p>
               {branches.length + puzzles.length === 0 && (
                 <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
+              )}
+              {next && (
+                <p className={styles.next}>
+                  <span className={styles.muted}>
+                    Next, the line most players go into from here:
+                  </span>{' '}
+                  <button type="button" className={styles.nextLink} onClick={() => next.onGo(side)}>
+                    {next.name} ({next.move}) →
+                  </button>
+                </p>
               )}
               <div className={styles.row}>
                 <button

@@ -533,7 +533,8 @@ const OpeningDetailPage: React.FC = () => {
   const nextLine = nextChild
     ? {
         name: nextChild.name,
-        move: nextChild.move,
+        // Tree labels come as both "4...Nf6" and "6. cxd4".
+        move: nextChild.move.replace(/\.\s+/, '.'),
         onGo: (side: 'white' | 'black') => {
           trackEvent('playthrough_next');
           navigate(`/opening/${encodeURIComponent(nextChild.fen)}${location.search}`, {

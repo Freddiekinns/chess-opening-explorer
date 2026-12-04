@@ -17,7 +17,9 @@ guidance; advanced players for quick reference.
    database (all rated players, not master games)
 3. **LLM Content** - AI-generated descriptions, strategic insights, key ideas.
    Its old style fields are superseded by the fixed style taxonomy
-   (`api/data/style-tags.json`)
+   (`api/data/style-tags.json`). Common plans link the moves they name to a
+   diagram; `plan-check.js` checks each against its position with the page's own
+   parser (`lib/planReferences.ts`)
 4. **Video Integration** - Curated YouTube videos matched to openings
 5. **Curated Studies** - 17,079 study chapters from 444 curated Lichess studies,
    matched to 4,500 positions by FEN and sorted by likes. Two-step pipeline:
@@ -50,7 +52,8 @@ guidance; advanced players for quick reference.
 - **Python**: Lichess popularity analysis only (`tools/analysis/`)
 - **Node.js**: Video discovery (`tools/video-pipeline/`), study import
   (`tools/course-discovery/`), LLM enrichment (`tools/llm-enrichment/`), style
-  tags (`tools/style-tags/`), family taxonomy (`tools/family-taxonomy/`)
+  tags (`tools/style-tags/`), family taxonomy (`tools/family-taxonomy/`),
+  content review and plan check (`tools/content-review/`)
 - **External APIs**: Lichess, YouTube Data API, Google Vertex AI, Jev (TypeSafe)
 
 ## Key Architecture Decisions

@@ -1,0 +1,106 @@
+{
+  "views": "data/content-review/views/2026-11-01.json",
+  "created": "2026-11-30",
+  "pages": [
+    {
+      "fen": "r1bqr1k1/pp1n1pbp/2pp1np1/4p3/2PPP3/1PN2NPP/P4PB1/R1BQ1RK1 b - - 0 10",
+      "name": "King's Indian: Fianchetto, Classical, 9.h3 Re8 10.b3",
+      "eco": "E69",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 3 had ...Qb8 with the c8-bishop in the way. British spelling."
+    },
+    {
+      "fen": "r1bqr1k1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N2NPP/PP3PB1/R1BQR1K1 b - - 2 10",
+      "name": "King's Indian: Fianchetto, Classical, 9.h3 Re8 10.Re1",
+      "eco": "E69",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 4 sent the queen to a8 via c8, where Black's bishop stands; plan 2 had ...exd4 targeting a d4-pawn the capture removes. British spelling."
+    },
+    {
+      "fen": "r1bqr1k1/pp3pbp/2pp1np1/2n5/2PNP3/2N3PP/PP3PB1/R1BQR1K1 w - - 1 12",
+      "name": "King's Indian: Fianchetto, Classical, 9.h3 Re8 10.Re1 exd4, 11...Nc5",
+      "eco": "E69",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "needs-research",
+      "notes": "Plan 2 had ...Qa5 after ...a5 put a pawn on a5; fixed. Plan 4 (...Nh7-g5 with Black's pawn on h7) rewrites rejected twice (an unsupported ...h5 knight route; then ...h5 against a g4 advance that is not White's plan here); old text kept with British spelling and its reference added to the skips. British spelling."
+    },
+    {
+      "fen": "r1bqr1k1/pp3pbp/2pp1np1/2n5/2PNP3/2N3PP/PP3PB1/1RBQR1K1 b - - 2 12",
+      "name": "King's Indian: Fianchetto, Classical, 9.h3 Re8 10.Re1 exd4, 11...Nc5 12.Rb1",
+      "eco": "E69",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 read White's b4 as a Black move; plan 3 had Nd2, which no White knight can reach; plan 4 rerouted a d7-knight that has gone to c5. Reviewer rejected a first redraft of plan 3 (Bf1 takes a defender off e4); fixed. British spelling."
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/6B1/2PPP3/2N5/PP3PPP/R2QKBNR b KQkq - 1 5",
+      "name": "King's Indian Defense: Accelerated Averbakh Variation",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview and plans called 5.Bg5 a pin (only the e7-pawn stands behind the f6-knight); plan 2 had an impossible ...Na6-c7-e8-d6 route and ...g5 onto White's bishop. British spelling."
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+      "name": "King's Indian Defense: Normal Variation",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had ...f5-f4 behind the f6-knight; plan 2 promised a passed pawn; plan 3 sent the knight to e8 with the king still there. British spelling."
+    },
+    {
+      "fen": "rnbqk2r/ppp2pbp/3p1np1/4p3/2PPP3/2NB4/PP3PPP/R1BQK1NR w KQkq - 0 6",
+      "name": "King's Indian: 4.e4 d6 5.Bd3 e5",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had ...f4 behind the f6-knight and a ...Nh5-g7 route onto Black's own bishop; plan 2 promised a passed pawn; plan 4 activated the g7-bishop after dxe5 dxe5, when the e5-pawn blocks it. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2NB4/PP3PPP/R1BQK1NR w KQ - 2 6",
+      "name": "King's Indian: 4.e4 d6 5.Bd3 O-O",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...f5-f4 behind the f6-knight. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2NB4/PP2NPPP/R1BQK2R b KQ - 3 6",
+      "name": "King's Indian: 4.e4 d6 5.Bd3 O-O 6.Nge2",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White fianchettoing with g3 and Bg2 when the bishop is already on d3. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/3p1np1/2p5/2PPP3/2NB4/PP2NPPP/R1BQK2R w KQ - 0 7",
+      "name": "King's Indian: 4.e4 d6 5.Bd3 O-O 6.Nge2 c5",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 had a malformed ...Na6-c7 route; plan 1 had f3 followed by f4. British spelling."
+    }
+  ]
+}

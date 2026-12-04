@@ -1,46 +1,35 @@
 # Active Context
 
-**Date:** 2026-12-03
+**Date:** 2026-12-04
 
-## Current Task: land the plans work on `main` without stopping the routine
+## Current Task: PR #268 — phone breadcrumb links, and plan routes in words
 
-#235 (`feat/228-plan-references`, which contains #234's `feat/230`) merges into
-`main` with a **merge commit**, between routine windows (not Sun 18:30 – Mon
-13:30 UTC). Then both feature branches are deleted.
+Two fixes from two sessions in one PR (`fix/mobile-breadcrumb-links`).
 
-- **Why a merge commit:** `overnight/233-plan-references` is built on 228's
-  history. Squash or rebase would leave main with the same edits under other
-  SHAs, and the routine's next `git merge origin/main` would conflict on every
-  page it has touched since, which stops the run ("on conflict, stop").
-- **After the merge** the routines merge `origin/main` and open their draft PR
-  against `main` (their prompt names `main` since 2026-12-03). Merge that PR
-  with a merge commit too, never squash: `tools/content-review/README.md` →
-  Overnight routine.
-- **Monthly review #262** conflicts with 228 in four ECO files and
-  `ledger.json`: redo it on `main` after this lands.
-- Pre-merge review 2026-12-03: code review (5 nits) and an Impeccable critique
-  (25/36). Fixed in c7005dac0: one instruction per breakpoint, a ring on the
-  pinned reference, word references in the body font, 44px Clear on phones, the
-  hover timer cleared with the position, shared labels in `lib/openingBook.ts`.
-  Left for issues: tag → plan link, faint arrows, out-of-turn drawing.
+- **Breadcrumb**: the collapsed phone breadcrumb's crumbs are links, so
+  Googlebot (which renders the phone tree) sees links up the opening tree; the
+  chevron alone toggles. `seo-crawl-graph` skill notes the ≤767px check.
+- **Plan routes in words**: "Reroute the knight from f6 to d7 and then to b6 or
+  c5" (Najdorf, Opocensky Modern Line) was four squares, f6 ringed with the
+  pieces controlling it and no arrow. `lib/planReferences.ts` now reads "[piece]
+  from X to Y (then to Z) (or W)" through the same `routeFor` check as
+  `Nf6-d7-b6`; a route followed by "via" stays text. Over 41,062 plans: 178 new
+  routes (127 now, 51 later), 33 matched phrases stay text, invalid unchanged
+  at 50. Runbook: `tools/content-review/README.md`.
+- Two sessions shared one checkout here and one switched branches under the
+  other. Give a second session its own worktree.
 
-## Previous Task: plans diagram and plan references (#230, #228)
+## Previous Task: land the plans work on `main` (#235, merged 2026-12-04)
 
-- **Parser** `lib/planReferences.ts`, shared with `plan-check.js` (Node type
-  stripping, erasable TS only). Unreadable words stay text, never `invalid`.
-  Plan-check baseline 50 invalid on 42 pages; Phase 1 of #233 finished
-  2026-11-30 (0 after skips). Runbook: `tools/content-review/README.md`.
-- **Desktop**: 400px sticky diagram; each side's plans in a card titled like
-  Master games, without a plan count (owner, 2026-12-03); the caption keeps room
-  for three lines, so nothing shifts.
-- **Mobile**: one 240px board above the plans, sticky under the top bar on
-  screens 600px+ tall; a tap redraws it, focus stops below it.
-- **Explorer**: "In White's plan" tags on the phone's Next moves only (owner
-  took them off desktop 2026-12-03); alternatives closed behind a disclosure,
-  rows kept in the DOM.
+#235 merged with a merge commit so `overnight/233-plan-references` keeps merging
+`origin/main` cleanly. Merge the routine's draft PR with a merge commit too,
+never squash: `tools/content-review/README.md` → Overnight routine. Monthly
+review #262 conflicts with 228 in four ECO files and `ledger.json`: redo it on
+`main`. Left for issues from the pre-merge review: tag → plan link, faint
+arrows, out-of-turn drawing. Detail: `archive.md` (2026-12-03, 12-04).
 
 Running `plan-check` or `build:vercel` locally rewrites tracked files
 (`plan-check-summary.md`, sitemaps, `family-coverage-report.json`); restore them
-before committing. Detail: `archive.md` (2026-12-02).
+before committing.
 
 Standing: search ranking stays paused until the analytics review (`archive.md`).

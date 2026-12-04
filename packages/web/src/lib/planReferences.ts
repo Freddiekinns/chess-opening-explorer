@@ -83,6 +83,8 @@ const TOKEN = new RegExp(
       `(?<fianchetto>[Ff]ianchetto(?:e[sd]|ing|s)?)`,
       `(?<castleWord>(?:(?:[Kk]ing|[Qq]ueen)-?side\\s+|(?:[Ll]ong|[Ss]hort)\\s+)?[Cc]astl(?:es|e|ing)(?:\\s+(?:on\\s+the\\s+)?(?:king|queen)-?side|\\s+(?:short|long))?)`,
       `(?<fileRook>[a-h])-rook`,
+      // "the knight from f6 to d7 and then to b6 or c5": a route in words.
+      `(?<=\\b(?:[Kk]night|[Bb]ishop|[Rr]ook|[Qq]ueen|[Kk]ing|[Pp]awn)\\s+from\\s+)(?<prose>${SQ}\\s+to\\s+${SQ}(?:,?\\s+(?:and\\s+)?then\\s+to\\s+${SQ})*(?:\\s+or\\s+${SQ})?)`,
       `(?<breakSq>${SQ})[- ]pawn[- ](?:break|push|advance|lever|thrust|storm)s?(?![A-Za-z])`,
       `(?<pieceSq>${SQ})[- ](?<pieceName>bishop|knight|rook|queen|king|pawn)(?![A-Za-z])`,
       `(?<square>${SQ})[- ](?:squares?|outposts?)(?![A-Za-z])`,
@@ -835,6 +837,53 @@ class PlanReader {
     return invalid(text, 'route', ambiguous || `One step of ${text} can't be played here`);
   }
 
+  /**
+   * "the knight from f6 to d7 and then to b6 or c5": checked as the route
+   * Nf6-d7-b6 is, for a piece of the named kind on the first square. A
+   * closing "or" is a second last step, from the same square as the first.
+   */
+  prose(text: string, name: string, named: Color | null): PlanReference | null {
+    const squares = text.match(/[a-h][1-8]/g) as Square[];
+    const branch = /\sor\s+[a-h][1-8]$/.test(text) ? squares.pop()! : null;
+    const there = this.base.get(squares[0]);
+    const colour = this.wordColour(named) ?? there?.color;
+    if (!there || there.color !== colour || there.type !== PIECE_BY_NAME[name.toLowerCase()])
+      return null;
+    const first = `${there.type === 'p' ? '' : there.type.toUpperCase()}${squares[0]}`;
+    let alternative: PlanArrow | null = null;
+    if (branch) {
+      // Checked first and then forgotten, so the main route plays on the plan's board.
+      const sims = new Map([...this.sims].map(([c, b]) => [c, b && new Chess(b.fen())]));
+      const lastMove = this.lastMove;
+      alternative =
+        this.routeFor(colour, first, [...squares.slice(1, -1), branch])?.slice(-1)[0] ?? null;
+      this.sims = sims;
+      this.lastMove = lastMove;
+      if (!alternative) return null;
+    }
+    const arrows = this.routeFor(colour, first, squares.slice(1));
+    if (!arrows) return null;
+    if (alternative) arrows.push(alternative);
+    const leads = arrows[0].later
+      ? this.leadIn(colour, { from: arrows[0].from, to: arrows[0].to })
+      : [];
+    const ends = squares.slice(1).join(', then ') + (branch ? ` or ${branch}` : '');
+    return this.remember(
+      {
+        text,
+        kind: 'route',
+        status: arrows[0].later ? 'later' : 'now',
+        arrows,
+        before: [],
+        highlight: [],
+        rings: [],
+        description: `${capitaliseFirst(PIECE_NAMES[there.type])} from ${squares[0]} to ${ends}`,
+      },
+      colour,
+      leads
+    );
+  }
+
   private pieceName(from: string, colour: Color, first: string): string {
     const letter = /^[KQRBN]/.exec(first)?.[0];
     if (letter) return PIECE_NAMES[letter.toLowerCase() as PieceSymbol];
@@ -999,6 +1048,13 @@ export function parsePlan(fen: string, plan: string): ParsedPlan {
       ref = found;
     } else if (groups.fileRook) {
       const found = reader.fileRook(match[0], groups.fileRook, namedColour);
+      if (!found) continue;
+      ref = found;
+    } else if (groups.prose) {
+      // "from f3 to g3 via f1": the route goes somewhere it doesn't name.
+      if (/^\s*\(?via\b/i.test(after)) continue;
+      const name = /(\w+)\s+from\s+$/.exec(before)![1];
+      const found = reader.prose(match[0], name, namedColour);
       if (!found) continue;
       ref = found;
     } else if (groups.breakSq) {

@@ -596,6 +596,29 @@ describe('VideoMatcher — family recall and video level', () => {
         expect(scoreOn(result, 'london-a48', 'speedrun')).toBeUndefined();
       });
 
+      it('ignores the chapters of a played-game stream whose title names no series', async () => {
+        // Only the description says it is an arena stream; its chapters list
+        // one game per opening, each "<opening> - vs <opponent>"
+        const stream = candidate(
+          'stream',
+          'How to Beat Amateurs | Instructive Rapid Chess',
+          50000,
+          {
+            description:
+              'In this stream, I played some instructive chess games in the Hourly Rapid Arena.\n\n' +
+              '00:00 Joining the Hourly Rapid Arena\n' +
+              '01:09 Sicilian Defense: Alapin Variation - vs lilgeorge123 (2110)\n' +
+              '18:30 Rapport-Jobava System - vs antrex (1494)\n' +
+              "25:05 Petrov's Defense - vs PolinaSAVA (1866)",
+            channelTitle: 'Eric Rosen',
+          }
+        );
+        const petrov = { id: 'petrov', name: "Petrov's Defense", eco: 'C42' };
+        const result = await run([...pages, petrov], [stream]);
+        expect(scoreOn(result, 'jobava', 'stream')).toBeUndefined();
+        expect(scoreOn(result, 'petrov', 'stream')).toBeUndefined();
+      });
+
       it('does not read a connecting word of the page name as the opening', async () => {
         // "with" is in the page name, not a name for the opening
         const episode = candidate(

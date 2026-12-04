@@ -1,0 +1,106 @@
+{
+  "views": "data/content-review/views/2026-11-01.json",
+  "created": "2026-11-29",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/pp2bpp1/2n2n1p/3p2B1/3N4/2N3P1/PP2PPBP/R2Q1RK1 w - - 0 11",
+      "name": "QGD Tarrasch: 9.Bg5 cxd4 10.Nxd4 h6",
+      "eco": "D34",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 2 named \"outposts such as e4\" (read as a pawn move); reworded as a knight outpost on e4."
+    },
+    {
+      "fen": "r1bqrbk1/pp3pp1/2n2n1p/3p4/3N4/2N1B1P1/PP2PPBP/2RQ1RK1 w - - 4 13",
+      "name": "QGD Tarrasch: 9.Bg5 cxd4 10.Nxd4 h6 11.Be3 Re8 12.Rc1 Bf8",
+      "eco": "D34",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 2 wrote Nxc6 bxc6 (a White move inside a Black plan); reworded as recapturing with the b-pawn after an exchange on c6."
+    },
+    {
+      "fen": "r2q1rk1/pp3ppp/2n1bB2/2bp4/8/2N2NP1/PP2PPBP/R2Q1RK1 b - - 0 11",
+      "name": "QGD Tarrasch: 9.dxc5 Bxc5 10.Bg5 Be6 11.Bxf6",
+      "eco": "D34",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 2 wrote ...Qxb2 after White's Nxd5; reworded as taking the b2-pawn with the queen."
+    },
+    {
+      "fen": "rnbqk2r/ppp1bppp/5n2/3p2B1/3P4/2N5/PP2PPPP/R2QKBNR w KQkq - 2 6",
+      "name": "QGD: Exchange, 5.Bg5 Be7",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview called the Carlsbad structure symmetrical; corrected. Black plan 3 wrote White's b4-b5 inside a Black plan; rewritten around ...c6, ...Nbd7, ...O-O and ...a5."
+    },
+    {
+      "fen": "rnbqk2r/pp2bppp/2p2n2/3p2B1/3P4/2NBP3/PP3PPP/R2QK1NR b KQkq - 2 7",
+      "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 2 proposed an ...e5 break, impossible since Black's e-pawn was exchanged on d5; rewritten around the half-open e-file, ...Nbd7-f8 and ...c5. British spelling in the overview and plans 3-4."
+    },
+    {
+      "fen": "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2NBP3/PP3PPP/R2QK1NR w KQkq - 3 8",
+      "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Nbd7",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview called the Carlsbad structure symmetrical; corrected. White plan 3 Ne2-g3 was ambiguous (Nge2-g3); Black plan 4 claimed a central pawn majority Black does not have (White has the central majority), now the e-file and e4-square. British spelling."
+    },
+    {
+      "fen": "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2NBPN2/PP3PPP/R2QK2R b KQkq - 4 8",
+      "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Nbd7 8.Nf3",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 3 used ...f5-f4 (no pawn on f5); rewritten as ...O-O, ...Re8, ...Nf8, ...Ng6 or a knight on e4 backed by ...f5. Plan 4 called ...Ne4 a break. British spelling."
+    },
+    {
+      "fen": "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2NBP3/PP2NPPP/R2QK2R b KQkq - 4 8",
+      "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Nbd7 8.Nge2",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 3 proposed an impossible ...e5; plan 4 used ...g5 with White's bishop on g5, now ...h6 and ...Nd7-f8-g6. White plan 1 said f3/e4 usually after castling queenside; the Botvinnik plan follows kingside castling. British spelling."
+    },
+    {
+      "fen": "rnbqk2r/pp2bppp/2p5/3p2B1/3Pn3/2NBP3/PP3PPP/R2QK1NR w KQkq - 3 8",
+      "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Ne4",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "needs-research",
+      "notes": "Overview said 7...Ne4 relieves a Bg5 pin that did not exist and that the Carlsbad structure stays after exchanges on e4 (the recapture is ...dxe4); rewritten. Plan 2 (f3 and e4) flagged e4: two rewrites rejected by the reviewer (after f3 an exchange on e4 drops the e4-pawn to fxe4), old text kept and the reference added to the skips. needs-research: plan 2. British spelling in plans 3-4."
+    },
+    {
+      "fen": "r1bqkb1r/pppn1ppp/5n2/3p2B1/3P4/2N5/PP2PPPP/R2QKBNR w KQkq - 2 6",
+      "name": "QGD: Exchange, 5.Bg5 Nbd7",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview called the structure symmetrical and missed the Elephant Trap (6.Nxd5? Nxd5! 7.Bxd8 Bb4+); both fixed. Black plan 2 (...a6 and ...b5) replaced by standard development; plan 3 \"particularly c4\" read as a move, reworded. British spelling."
+    }
+  ]
+}

@@ -103,6 +103,22 @@ function renderSurface(props: Partial<React.ComponentProps<typeof MobileDataSurf
 }
 
 describe('MobileDataSurface', () => {
+  test('tags a Next moves row the plans name, and no alternatives row', () => {
+    renderSurface({
+      planned: new Map([
+        ['Qxd5', 'black'],
+        ['Bc4', 'white'],
+      ]),
+    });
+    expect(screen.getByText("In Black's plan")).toBeInTheDocument();
+    expect(screen.queryByText("In White's plan")).toBeNull();
+  });
+
+  test('a row the plans do not name carries no tag', () => {
+    renderSurface({ planned: new Map([['Nf3', 'white']]) });
+    expect(screen.queryByText(/plan$/)).toBeNull();
+  });
+
   test('renders live level stats scoped and sourced to the active level', () => {
     renderSurface();
     expect(screen.getByRole('heading', { name: 'Opening explorer' })).toBeInTheDocument();
@@ -160,8 +176,24 @@ describe('MobileDataSurface', () => {
     expect(screen.getByText('Loading Lichess data…')).toBeInTheDocument();
   });
 
-  test('renders continuations and anchored alternatives with book rows as links', () => {
+  test('alternatives are closed by default, keep their rows hidden in the DOM, and toggle', async () => {
     renderSurface();
+    const toggle = screen.getByRole('button', { name: 'Instead of 4.Nxd5 · 1 other move' });
+    expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    const region = document.getElementById(toggle.getAttribute('aria-controls') as string);
+    expect(region).toHaveAttribute('hidden');
+    expect(region?.querySelector('a[href="/opening/fen-sib"]')).not.toBeNull();
+    expect(screen.queryByRole('link', { name: /4\.Bc4/ })).toBeNull();
+
+    await userEvent.click(toggle);
+    expect(screen.getByRole('link', { name: /4\.Bc4/ })).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Hide alternatives' }));
+    expect(screen.queryByRole('link', { name: /4\.Bc4/ })).toBeNull();
+  });
+
+  test('renders continuations and anchored alternatives with book rows as links', async () => {
+    renderSurface();
+    await userEvent.click(screen.getByRole('button', { name: /^Instead of 4\.Nxd5/ }));
     expect(screen.getByText('Next moves')).toBeInTheDocument();
     expect(screen.getByText('Most popular at 1400–1800')).toBeInTheDocument();
     expect(screen.getByText('Instead of 4.Nxd5')).toBeInTheDocument();
@@ -206,10 +238,11 @@ describe('MobileDataSurface', () => {
     renderSurface();
 
     const closed = screen.getByRole('button', { name: 'Show opening hierarchy' });
-    expect(closed).toHaveTextContent("King's Pawn Game");
-    expect(closed).toHaveTextContent('4.Nxd5');
+    const row = closed.parentElement as HTMLElement;
+    expect(row).toHaveTextContent("King's Pawn Game");
+    expect(row).toHaveTextContent('4.Nxd5');
     // Middle crumbs collapse behind an ellipsis
-    expect(closed).toHaveTextContent('…');
+    expect(row).toHaveTextContent('…');
 
     await user.click(closed);
     expect(screen.getByRole('link', { name: 'Alekhine Defense' })).toBeInTheDocument();
@@ -217,6 +250,29 @@ describe('MobileDataSurface', () => {
 
     await user.click(screen.getByRole('button', { name: 'Collapse opening hierarchy' }));
     expect(screen.getByRole('button', { name: 'Show opening hierarchy' })).toBeInTheDocument();
+  });
+
+  // Googlebot renders as a phone and never taps the toggle, so the crumbs the
+  // collapsed row shows must already be links: before this, every page's
+  // rendered DOM had no link up the tree.
+  test('collapsed breadcrumb links the crumbs it shows, without expanding', async () => {
+    const user = userEvent.setup();
+    renderSurface();
+    vi.mocked(trackEvent).mockClear();
+
+    expect(screen.getByRole('link', { name: "King's Pawn Game" })).toHaveAttribute(
+      'href',
+      '/opening/fen-a1'
+    );
+    expect(screen.getByRole('link', { name: 'Alekhine: Scandinavian, Exchange' })).toHaveAttribute(
+      'href',
+      '/opening/fen-a3'
+    );
+    // The middle crumb stays behind the ellipsis until expanded
+    expect(screen.queryByRole('link', { name: 'Alekhine Defense' })).toBeNull();
+
+    await user.click(screen.getByRole('link', { name: "King's Pawn Game" }));
+    expect(vi.mocked(trackEvent).mock.calls).toEqual([['opening_nav', { via: 'breadcrumb' }]]);
   });
 
   test('names the payload of the move reveal', () => {

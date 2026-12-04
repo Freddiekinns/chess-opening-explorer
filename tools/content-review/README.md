@@ -95,6 +95,86 @@ Monthly, or whenever enough new pages have been visited.
 5. **Commit the batch in one commit**: the views export, the batch file, the
    ledger and the ECO fixes together, with the owner approving the fixes first.
 
+## Plan reference check
+
+The plans diagram (#228) draws the moves, routes, squares and pieces a plan
+names, but only those that pass a check against the position: a move some piece
+can make now, or once the plan's earlier moves (or one unstated quiet move) are
+made. Everything else shows as plain text. `plan-check.js` runs the page's own
+parser over every opening and lists what fails, so the plans can be fixed:
+
+    node tools/content-review/plan-check.js [--views data/content-review/views/<date>.json]
+
+It writes `data/content-review/plan-check-report.json` (every flagged page,
+plan, reference and reason, most viewed first when a views file is given) and
+`plan-check-summary.md` (the counts and the top 30 pages). It takes about four
+minutes.
+
+The parser is `packages/web/src/lib/planReferences.ts`, imported through Node's
+type stripping (Node 24), so the report and the page can't disagree. Keep that
+file to `chess.js` and erasable TypeScript. Its tests are
+`packages/web/src/lib/__tests__/planReferences.test.ts`.
+
+What it reads, beyond SAN moves, routes, squares and named pieces:
+
+- **Fianchettos** ("fianchetto the king's bishop"), including one already begun,
+  drawn as the pawn move and the bishop's.
+- **Castling in words** ("castle quickly", "long castling", "once Black
+  castles"). The side comes from the words before it, else the plan's side; the
+  wing from king/short or queen/long, else the only one possible. It stays text
+  where castling is denied ("so Black can't castle", "before White can castle"),
+  for "castling rights", "opposite-side castling", and where SAN `O-O` follows
+  in the same clause. The castle is kept off the plan's running board, so later
+  moves are checked as if it hadn't happened: putting it on made three
+  references wrongly invalid (a pin the prose skips).
+- **A rook named by its file** ("the f-rook"): on the board now, or after the
+  plan's earlier moves, shown with them as lead-ins ("after O-O").
+- **A route in words** ("the knight from f6 to d7 and then to b6 or c5"),
+  checked as its notation (`Nf6-d7-b6`) would be, for a piece of the named kind
+  on the first square; a closing "or" is a second last step. It stays text when
+  the words go on "via" a square they don't name, since the direct arrow would
+  be wrong even where it is legal.
+- **Lead-ins.** A move needing earlier moves is drawn after them; a numbered
+  line lists every move, so none is guessed between them, and a lead-in is shown
+  only when that particular move is needed.
+
+A word the parser can't place returns nothing and stays plain text; only a
+reference it can place and that fails the position counts as invalid. The
+overnight routine compares its count against the baseline (50 references on 42
+pages, 2026-12-02), so a parser change that turns unreadable words into failures
+shows up there as new work. Compare the report before and after any parser
+change: castling and the file rook added 1,814 links and none failed; routes in
+words added 178 and none failed.
+
+Reasons worth knowing: "ambiguous" is a notation slip (`Ne7` when two knights
+can go there; write `Nge7`). "No piece can play" covers both plans written for
+another position and plans that skip several preparatory moves.
+
+## Overnight routine
+
+Two cloud routines ("Opening Book plan fixes", Sunday and Monday) run hourly
+from Sunday 19:00 to Monday 13:00 UTC and review pages in batches of ten,
+plan-check failures first, then every page the ledger says is due. They push
+only to `overnight/233-plan-references`, which is never force-pushed, and keep
+one draft pull request from it into `main` up to date. Vercel previews are off
+for `overnight/**` in `vercel.json`.
+
+Each run starts by merging `origin/main` into that branch and stops on any
+conflict. So:
+
+- **Merge the routine's pull request with a merge commit, never squash or
+  rebase.** A squash puts the same edits on `main` under new SHAs, and the next
+  run's merge conflicts on every page it has edited since. A conflicting run
+  does nothing for the rest of the window.
+- **Land changes to ECO text or `ledger.json` outside a window** (Sunday 18:30
+  to Monday 13:30 UTC). Anything else can merge at any time; a run picks it up
+  at its next start.
+- **A fix pushed to the branch by hand** carries `[check-in]` in its message, or
+  the routine reads it as a run in progress and waits 40 minutes.
+- A data change on `main` that touches the same pages (the monthly batch above
+  edits ECO text and `ledger.json`) conflicts with the routine's branch. Merge
+  the routine's pull request first, then bring the other branch up to date.
+
 ## History
 
 | Batch      | Views since | Pages | Fixed | Notes                              |

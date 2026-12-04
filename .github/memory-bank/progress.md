@@ -4,6 +4,10 @@ One line per completed task. Detail lives in git commits and `archive.md`.
 
 ## What's Done (newest first)
 
+- **2026-12-04**: #268 — phone breadcrumb crumbs are links; plan routes in words
+  ("knight from f6 to d7") draw, 178 routes, invalid still 50.
+- **2026-12-02/03**: #230/#228 — plans beside a diagram; moves, castling, file
+  rooks, fianchettos draw; baseline 50; reviewed, merged by merge commit (#235).
 - **2026-11-11**: video matching — family from ECO, overview/variation level,
   intro lift, creator spread, Jev over the new pairs; 68% → 92.1% of pages.
 - **2026-11-01**: #208 content review ledger and queue; batch 1, 50 pages, 17
@@ -39,8 +43,6 @@ One line per completed task. Detail lives in git commits and `archive.md`.
   acceptances half wrong; pipeline now drops confident rejections (31,605 of
   72,283 pairs), then pins 18 Jev-and-judge-agreed videos (top-200 own-page
   coverage 181). Style tags proposal gated on `query_shape` data.
-- **Sixth Dependabot pass** (2026-09-28, #149-#152): both groups; vitest 5 pair
-  as one PR, unblocked by importing `@testing-library/jest-dom/vitest`.
 - **Logo refresh** (2026-09-27): the raster pawn-on-a-book became a flat SVG of
   the same idea — pawn seated in curved pages; favicon set, `og:image`, TopBar
   mark, design-system masters. Two rejected rounds in `explorations/`.
@@ -60,9 +62,8 @@ One line per completed task. Detail lives in git commits and `archive.md`.
   ~100 Dependabot deployments filled Functions Storage to 7.98/10 GB, so
   `dependabot/**` no longer deploys. 81 soft 404s were "Opening not found"
   painted on any failed fetch; the 568 KB site icon is 46 KB. **`archive.md`.**
-- **Fourth and fifth Dependabot passes** (2026-08-29/31, #71-#129): jest 30,
-  vite 8 / vitest 4, CI on Node 24. **`archive.md`**,
-  `docs/reviews/2026-08-29-*`.
+- **Dependabot passes 4-6** (2026-08-29 to 09-28, #71-#152): jest 30, vite 8 /
+  vitest 4 and 5, CI on Node 24. **`archive.md`**, `docs/reviews/2026-08-29-*`.
 - **The opening corpus got a crawl graph** (2026-08-28, #80/#81/#82): ancestor
   and related-opening links before hydration, shared `STATIC_ROUTES`, `lastmod`
   omitted on Vercel. **`archive.md`.**

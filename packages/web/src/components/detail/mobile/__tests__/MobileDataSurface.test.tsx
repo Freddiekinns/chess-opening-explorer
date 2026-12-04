@@ -238,10 +238,11 @@ describe('MobileDataSurface', () => {
     renderSurface();
 
     const closed = screen.getByRole('button', { name: 'Show opening hierarchy' });
-    expect(closed).toHaveTextContent("King's Pawn Game");
-    expect(closed).toHaveTextContent('4.Nxd5');
+    const row = closed.parentElement as HTMLElement;
+    expect(row).toHaveTextContent("King's Pawn Game");
+    expect(row).toHaveTextContent('4.Nxd5');
     // Middle crumbs collapse behind an ellipsis
-    expect(closed).toHaveTextContent('…');
+    expect(row).toHaveTextContent('…');
 
     await user.click(closed);
     expect(screen.getByRole('link', { name: 'Alekhine Defense' })).toBeInTheDocument();
@@ -249,6 +250,29 @@ describe('MobileDataSurface', () => {
 
     await user.click(screen.getByRole('button', { name: 'Collapse opening hierarchy' }));
     expect(screen.getByRole('button', { name: 'Show opening hierarchy' })).toBeInTheDocument();
+  });
+
+  // Googlebot renders as a phone and never taps the toggle, so the crumbs the
+  // collapsed row shows must already be links: before this, every page's
+  // rendered DOM had no link up the tree.
+  test('collapsed breadcrumb links the crumbs it shows, without expanding', async () => {
+    const user = userEvent.setup();
+    renderSurface();
+    vi.mocked(trackEvent).mockClear();
+
+    expect(screen.getByRole('link', { name: "King's Pawn Game" })).toHaveAttribute(
+      'href',
+      '/opening/fen-a1'
+    );
+    expect(screen.getByRole('link', { name: 'Alekhine: Scandinavian, Exchange' })).toHaveAttribute(
+      'href',
+      '/opening/fen-a3'
+    );
+    // The middle crumb stays behind the ellipsis until expanded
+    expect(screen.queryByRole('link', { name: 'Alekhine Defense' })).toBeNull();
+
+    await user.click(screen.getByRole('link', { name: "King's Pawn Game" }));
+    expect(vi.mocked(trackEvent).mock.calls).toEqual([['opening_nav', { via: 'breadcrumb' }]]);
   });
 
   test('names the payload of the move reveal', () => {

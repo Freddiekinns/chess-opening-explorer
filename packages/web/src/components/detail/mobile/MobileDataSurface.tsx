@@ -272,10 +272,11 @@ export const MobileDataSurface: React.FC<MobileDataSurfaceProps> = ({
       : 'Alternatives';
 
   // Collapsed breadcrumb: first crumb › … › last crumb › current move
+  // (null is the ellipsis)
   const crumbSummary =
     breadcrumbAncestors.length > 2
-      ? [breadcrumbAncestors[0].name, '…', breadcrumbAncestors[breadcrumbAncestors.length - 1].name]
-      : breadcrumbAncestors.map((a) => a.name);
+      ? [breadcrumbAncestors[0], null, breadcrumbAncestors[breadcrumbAncestors.length - 1]]
+      : breadcrumbAncestors;
   const currentShort = currentSan
     ? `${getMoveNumber(Math.max(currentMoveIdx, 0))}${currentSan}`
     : (current?.name ?? '');
@@ -388,17 +389,25 @@ export const MobileDataSurface: React.FC<MobileDataSurfaceProps> = ({
                 </button>
               </div>
             ) : (
-              <button
-                type="button"
-                className={styles.crumbClosed}
-                aria-expanded="false"
-                aria-label="Show opening hierarchy"
-                onClick={() => setCrumbOpen(true)}
-              >
+              // The crumbs are links even collapsed: Googlebot renders as a
+              // phone and never opens the trail, so this row is all of the
+              // breadcrumb it sees.
+              <div className={styles.crumbClosed}>
                 <span className={styles.crumbSummary}>
-                  {crumbSummary.map((name, i) => (
-                    <React.Fragment key={i}>
-                      {name}
+                  {crumbSummary.map((ancestor, i) => (
+                    <React.Fragment key={ancestor?.fen ?? i}>
+                      {ancestor ? (
+                        <Link
+                          to={`/opening/${encodeURIComponent(ancestor.fen)}`}
+                          className={styles.crumbLink}
+                          state={EXPLORER_STEP}
+                          onClick={() => trackEvent('opening_nav', { via: 'breadcrumb' })}
+                        >
+                          {ancestor.name}
+                        </Link>
+                      ) : (
+                        '…'
+                      )}
                       <span className={styles.crumbSep} aria-hidden="true">
                         {' › '}
                       </span>
@@ -406,8 +415,16 @@ export const MobileDataSurface: React.FC<MobileDataSurfaceProps> = ({
                   ))}
                   <span className={styles.crumbCurrentMove}>{currentShort}</span>
                 </span>
-                <ChevronDown size={14} className={styles.crumbChevron} />
-              </button>
+                <button
+                  type="button"
+                  className={styles.crumbToggle}
+                  aria-expanded="false"
+                  aria-label="Show opening hierarchy"
+                  onClick={() => setCrumbOpen(true)}
+                >
+                  <ChevronDown size={14} className={styles.crumbChevron} />
+                </button>
+              </div>
             ))}
 
           {childRows.length > 0 && (

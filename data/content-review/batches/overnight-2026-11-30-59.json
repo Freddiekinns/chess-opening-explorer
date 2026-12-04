@@ -1,0 +1,106 @@
+{
+  "views": "data/content-review/views/2026-11-01.json",
+  "created": "2026-11-30",
+  "pages": [
+    {
+      "fen": "rnbqr1k1/pp3pbp/2pp1np1/8/2PNP3/2N2P2/PP2B1PP/R1BQ1RK1 w - - 0 10",
+      "name": "King's Indian: 7.O-O exd4 8.Nxd4 Re8 9.f3 c6",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had a ...Na6-c7 route the parser could not read; plan 2 met ...d5 with cxd5 against a d6-pawn that ...d5 removes, and gave Kh1 the wrong reason. British spelling."
+    },
+    {
+      "fen": "rnbqr1k1/pp3pbp/2pp1np1/8/2PNP3/2N2P2/PP2B1PP/R1BQ1R1K b - - 1 10",
+      "name": "King's Indian: 7.O-O exd4 8.Nxd4 Re8 9.f3 c6 10.Kh1",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 3 rerouted a knight from f3, where White has a pawn, via f1-g3 and f1-e3; plan 1 had b2-b4 and Nc3-e2 without purpose; plan 2 had ...Na6-c7. British spelling."
+    },
+    {
+      "fen": "r1bqr1k1/ppp2pbp/2np1np1/8/2PNP3/2N2P2/PP2B1PP/R1BQ1RK1 w - - 1 10",
+      "name": "King's Indian: 7.O-O exd4 8.Nxd4 Re8 9.f3 Nc6",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 rerouted the c6-knight via e7 to d5, which White's pawns cover, and named a d4-pawn (the d4-piece is a knight); plan 1 had Be3-d2 against the g7-bishop. British spelling."
+    },
+    {
+      "fen": "r1bqr1k1/ppp2pbp/2np1np1/8/2PNP3/2N1BP2/PP2B1PP/R2Q1RK1 b - - 2 10",
+      "name": "King's Indian: 7.O-O exd4 8.Nxd4 Re8 9.f3 Nc6 10.Be3",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview called the exd4 structure a Mar del Plata; plan 1 had an Nc2-e3 route onto White's own bishop; plan 2 had ...Ng4 into the f3-pawn and an ...e7-g8 route; plan 3 had ...c5 with the c6-knight blocking the c-pawn. British spelling."
+    },
+    {
+      "fen": "r1bqr1k1/pppn1pbp/3p1np1/4p3/2PPP3/2N1BN2/PP2BPPP/R2Q1RK1 w - - 4 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.Be3 Re8",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had an Nc3-d2-e1-c2 route that is not a knight path; plan 3 had Nxd4 the parser could not read; plan 4 said ...c6 pressures e4. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/ppp2pbp/3p1np1/2nPp3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 w - - 1 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.d5 Nc5",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had c4-c5 with the black knight on c5, and the b1-knight that is already on c3. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/ppp2pbp/3p1np1/2nPp3/2P1P3/2N2N2/PPQ1BPPP/R1B2RK1 b - - 2 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.d5 Nc5 9.Qc2",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 had a c5 break with the black knight on c5; plan 2 had ...f5, ...f4 and ...Rf7-g7 with the f6-knight still blocking the f-pawn. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/1pp2pbp/3p1np1/p1nPp3/2P1P3/2N2N2/PPQ1BPPP/R1B2RK1 w - - 0 10",
+      "name": "King's Indian: 7.O-O Nbd7 8.d5 Nc5 9.Qc2 a5",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 had c4-c5 with the black knight on c5 and promised a passed pawn; plan 3 had a bishop reaching g4 through the f3-knight. British spelling."
+    },
+    {
+      "fen": "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PPP3/2N2N2/PPQ1BPPP/R1B2RK1 b - - 3 8",
+      "name": "King's Indian: 7.O-O Nbd7 8.Qc2",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...f5-f4 with the f-pawn on f7 and an ...Nf8-g6 route through the f8-rook. British spelling."
+    },
+    {
+      "fen": "rnbq1rk1/pp3pbp/2pp1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian: Donner, 8.d5",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview missed that 8.d5 attacks the c6-pawn; plan 4 rerouted a knight via e8 to g7, where Black's bishop stands; plan 1 promised a passed pawn. British spelling."
+    }
+  ]
+}

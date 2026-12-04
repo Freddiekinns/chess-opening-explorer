@@ -70,7 +70,13 @@ The dedicated learning environment for mastering a specific position.
 - **Overview**: High-level win rate statistics and move progression. On desktop
   the Overview card leads the right column, ahead of the level lens and the data
   panels it governs.
-- **Plans**: Deep dive into strategic themes and common goals for both sides.
+- **Plans**: White, Black, Shared (keyed cream/amber/grey like the result bars)
+  beside a flat 400px diagram, sticky and fixed-height on desktop. Moves,
+  squares, pieces, fianchettos, castling words and "the f-rook" that pass a
+  legality check are buttons: hover previews, click pins (Clear unpins), the
+  caption says it, with any earlier moves it needs drawn faintly first. On
+  mobile one 240px board sits above the plans, sticky on tall screens; a tap
+  redraws it. Failing ones stay text (`plan-check.js`). Off in Practice.
 - **Studies Gallery**: Curated Lichess study chapters matched by FEN position
   (6,100+ chapters).
 - **Video Gallery**: Hand-picked YouTube videos from top educators matched to
@@ -78,10 +84,10 @@ The dedicated learning environment for mastering a specific position.
 
 ### Mobile Experience (≤767px, design 2a "one data surface")
 
-- **Single data surface**: level pills (sticky while scrolling), win-rate stats,
-  breadcrumb, continuations and alternatives merge into one card so changing the
-  level visibly re-shades every number below it. It is the page's _one_ card — a
-  deliberate "instrument" amid the surrounding editorial content.
+- **Single data surface**: level pills (sticky), win-rate stats, breadcrumb,
+  Next moves (tagged "In White's plan" when a Common plan names the move) and
+  alternatives (closed behind "Instead of 5...a6 · 6 other moves", on desktop
+  too) share one card, the page's _one_ card: a deliberate "instrument".
 - **Editorial reading zone**: Overview and Common plans share one voice —
   sentence-case section headings over un-carded, left-rule prose (matched font
   size), so they read as book-like commentary rather than competing data cards.
@@ -94,7 +100,7 @@ The dedicated learning environment for mastering a specific position.
   grid, so long openings can be read at a glance.
 - **Collapsed by default**: master games, videos and studies live in accordions
   with match-specificity subtitles; common plans group into White / Black /
-  Both-sides left-rule sub-sections showing three plans each.
+  Both-sides sub-sections, each keyed by its rule colour, three plans each.
 - **Save feedback**: starring an opening shows a "Saved to repertoire" toast.
 
 ### Navigation & Feedback
@@ -114,8 +120,7 @@ Connect your real-game performance with the opening database.
 
 ### Data Integration
 
-- **Personal History Import**: One-click import from Chess.com or Lichess by
-  username.
+- **Personal History Import**: One-click import from Chess.com or Lichess.
 - **Smart Filtering**: Automatically identifies Rated Rapid, Blitz, and
   Classical games (excluding Bullet and variants).
 

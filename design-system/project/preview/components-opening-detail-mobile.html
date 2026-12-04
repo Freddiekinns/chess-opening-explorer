@@ -452,23 +452,41 @@
         border-top: 1px solid rgba(255, 255, 255, 0.06);
       }
       /* Plans: un-carded left-rule sub-sections matching the Overview, so the
-         reading zone is one voice and the data surface stays the one card. */
+         reading zone is one voice and the data surface stays the one card.
+         Each side is keyed the way the result bars are: cream for White,
+         amber for Black, grey for both, on the rule and a swatch by the label. */
       .plan {
-        border-left: 2px solid rgba(255, 255, 255, 0.25);
+        border-left: 2px solid #5a554e;
         padding: 0 0 0 16px;
         margin-top: 16px;
       }
       .plan.white {
-        border-left-color: rgba(255, 255, 255, 0.25);
+        border-left-color: #d4cfc7;
       }
       .plan.black {
-        border-left-color: rgba(255, 255, 255, 0.1);
+        border-left-color: #c08840;
       }
       .plan .pl {
-        font-size: 12px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
         font-weight: 700;
-        color: #9a958e;
+        color: #ece8e1;
         margin-bottom: 8px;
+      }
+      .plan .pl::before {
+        content: '';
+        width: 8px;
+        height: 8px;
+        border-radius: 2px;
+        background: #5a554e;
+      }
+      .plan.white .pl::before {
+        background: #d4cfc7;
+      }
+      .plan.black .pl::before {
+        background: #c08840;
       }
       .plan .li {
         display: flex;
@@ -489,7 +507,6 @@
         line-height: 1.65;
         color: #ece8e1;
         margin: 0;
-        opacity: 0.82;
       }
       .plan .more {
         font-size: 12px;

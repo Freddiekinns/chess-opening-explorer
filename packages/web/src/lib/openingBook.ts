@@ -34,6 +34,26 @@ export function getMoveNumber(plyIndex: number): string {
   return isBlack ? `${moveNum}...` : `${moveNum}.`;
 }
 
+/** The alternatives disclosure, closed: "Instead of 5...a6 · 6 other moves",
+ *  or "Alternatives · 6 moves". Shared by the desktop and mobile trees. */
+export function alternativesToggleLabel(label: string, count: number): string {
+  const noun = count === 1 ? 'move' : 'moves';
+  return label === 'Alternatives'
+    ? `${label} · ${count} ${noun}`
+    : `${label} · ${count} other ${noun}`;
+}
+
+/** The Next moves tag for a move a side's plans name: "In White's plan". */
+export function planTagLabel(side: 'white' | 'black'): string {
+  return `In ${side === 'white' ? 'White' : 'Black'}'s plan`;
+}
+
+/** "Position after 5.d3" — a line's last move, numbered the way a book prints it. */
+export function positionCaption(moves: string[]): string {
+  if (moves.length === 0) return 'Starting position';
+  return `Position after ${getMoveNumber(moves.length - 1)}${moves[moves.length - 1]}`;
+}
+
 /**
  * Plies played to reach a position, read straight from the FEN (side to move
  * + fullmove number). The tree's ancestors array is one node per ply but has

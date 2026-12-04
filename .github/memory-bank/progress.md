@@ -4,10 +4,10 @@ One line per completed task. Detail lives in git commits and `archive.md`.
 
 ## What's Done (newest first)
 
-- **2026-12-03**: plans pre-merge code and design review, fixes; merge plan that
-  keeps the overnight routine running (merge commit, prompts → `main`).
-- **2026-12-02**: #230/#228 — plans beside a diagram; moves, castling, file
-  rooks and fianchettos link and draw; plan-check baseline 50 (#234, #235).
+- **2026-12-04**: #268 — phone breadcrumb crumbs are links; plan routes in words
+  ("knight from f6 to d7") draw, 178 routes, invalid still 50.
+- **2026-12-02/03**: #230/#228 — plans beside a diagram; moves, castling, file
+  rooks, fianchettos draw; baseline 50; reviewed, merged by merge commit (#235).
 - **2026-11-11**: video matching — family from ECO, overview/variation level,
   intro lift, creator spread, Jev over the new pairs; 68% → 92.1% of pages.
 - **2026-11-01**: #208 content review ledger and queue; batch 1, 50 pages, 17

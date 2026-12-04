@@ -372,7 +372,10 @@ Smith-Morra page over a Naroditsky Smith-Morra speedrun.
   streams, training games and rating-ladder games list every opening their games
   reached, so a description or tag mention counts only when the title names the
   line or a word of the opening ("Bird" for "Bird Opening", as Naroditsky's
-  speedrun titles do). Their scores are untouched.
+  speedrun titles do). Their scores are untouched. A stream is a played game by
+  its title ("speedrun", "arena", …) or by two or more chapters of the form
+  "18:30 Rapport-Jobava System - vs antrex", whatever its title says ("How to
+  Beat Amateurs | Instructive Rapid Chess" sat on 12 pages until it was).
 - **2-word alias minimum**: Alias fragments from comma/semicolon splitting must
   have 2+ words (prevents "Accepted" matching everything); bare shared variation
   names ("Exchange Variation") are skipped entirely

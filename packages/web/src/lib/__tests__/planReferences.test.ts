@@ -144,6 +144,54 @@ describe('parsePlan: a route is all or nothing', () => {
   });
 });
 
+describe('parsePlan: a route in words', () => {
+  const OPOCENSKY = 'rn1qk2r/1p2bppp/p2pbn2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 w kq - 4 9';
+  const arrowsOf = (ref: PlanReference) => ref.arrows.map((a) => [a.from, a.to, a.later]);
+
+  test('"the knight from f6 to d7 and then to b6 or c5" is one route', () => {
+    const ref = only(
+      OPOCENSKY,
+      "Black: Reroute the knight from f6 to d7 and then to b6 or c5 to support the queenside and challenge White's central control."
+    );
+    expect(ref).toMatchObject({
+      kind: 'route',
+      status: 'now',
+      text: 'f6 to d7 and then to b6 or c5',
+      rings: [],
+    });
+    expect(arrowsOf(ref)).toEqual([
+      ['f6', 'd7', false],
+      ['d7', 'b6', true],
+      ['d7', 'c5', true],
+    ]);
+    expect(ref.description).toBe('Knight from f6 to d7, then b6 or c5');
+  });
+
+  test('a single step in words is a route of one leg', () => {
+    const ref = only(GIUOCO, 'Black: bring the knight from c6 to e7');
+    expect(ref).toMatchObject({ kind: 'route', status: 'now' });
+    expect(arrowsOf(ref)).toEqual([['c6', 'e7', false]]);
+  });
+
+  test('with no such piece on the first square, the words stay plain text', () => {
+    expect(refs(GIUOCO, 'Black: bring the bishop from c6 to e7')).toEqual([]);
+  });
+
+  test('a route that goes "via" another square draws no arrow', () => {
+    // c6-e7 is a knight move, but the plan sends the knight round by b8.
+    for (const plan of [
+      'Black: bring the knight from c6 to e7 (via b8)',
+      'Black: bring the knight from c6 to e7 via b8',
+    ]) {
+      expect(refs(GIUOCO, plan).flatMap((r) => r.arrows)).toEqual([]);
+    }
+  });
+
+  test('a step the piece cannot make leaves the words as plain text', () => {
+    expect(refs(GIUOCO, 'Black: bring the knight from c6 to c4')).toEqual([]);
+  });
+});
+
 describe('parsePlan: squares and pieces', () => {
   test('the d4-square rings the Black pieces that control it', () => {
     const ref = only(GIUOCO, 'Black: control the d4-square');

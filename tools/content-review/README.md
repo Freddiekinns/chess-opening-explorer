@@ -129,6 +129,11 @@ What it reads, beyond SAN moves, routes, squares and named pieces:
   references wrongly invalid (a pin the prose skips).
 - **A rook named by its file** ("the f-rook"): on the board now, or after the
   plan's earlier moves, shown with them as lead-ins ("after O-O").
+- **A route in words** ("the knight from f6 to d7 and then to b6 or c5"),
+  checked as its notation (`Nf6-d7-b6`) would be, for a piece of the named kind
+  on the first square; a closing "or" is a second last step. It stays text when
+  the words go on "via" a square they don't name, since the direct arrow would
+  be wrong even where it is legal.
 - **Lead-ins.** A move needing earlier moves is drawn after them; a numbered
   line lists every move, so none is guessed between them, and a lead-in is shown
   only when that particular move is needed.
@@ -138,7 +143,8 @@ reference it can place and that fails the position counts as invalid. The
 overnight routine compares its count against the baseline (50 references on 42
 pages, 2026-12-02), so a parser change that turns unreadable words into failures
 shows up there as new work. Compare the report before and after any parser
-change: castling and the file rook added 1,814 links and none failed.
+change: castling and the file rook added 1,814 links and none failed; routes in
+words added 178 and none failed.
 
 Reasons worth knowing: "ambiguous" is a notation slip (`Ne7` when two knights
 can go there; write `Nge7`). "No piece can play" covers both plans written for

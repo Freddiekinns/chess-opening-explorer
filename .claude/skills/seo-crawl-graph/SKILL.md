@@ -155,6 +155,14 @@ putting them back. The moving parts are `middleware.ts` (repo root),
   impressions in 90 days. **Do not take the links back out.** Empty arrays are
   trimmed like trailing nulls, so read all three slots defensively.
 
+- **Googlebot renders the phone tree, so check links at ≤767px.**
+  `OpeningNavigator` is desktop-only; on phones `MobileDataSurface` draws the
+  breadcrumb, and until 2026-12-04 its collapsed row was a button of plain
+  names: the ancestors became links only after a tap. Google's live test of a
+  dropped page found 3 opening links in the rendered DOM (the alternatives),
+  none up the tree, against 11 at desktop width. The collapsed crumbs are now
+  links. A desktop-width check of the rendered DOM proves nothing here.
+
 - **The breadcrumb is deduplicated by consecutive _name_, then capped at
   three.** `deduplicateAncestors` in `lib/openingBook.ts` is the rule React
   applies and the generator now matches it, because the two have to show the

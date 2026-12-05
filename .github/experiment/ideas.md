@@ -264,6 +264,16 @@ from the page's position, pausing where your level splits. Idea 1, re-aimed.
 
 ### 1. Board-first play-through of a named line — `Gate B passed`; Gate C PR #263 (draft)
 
+- Night 15: owner on #263 (12-03): works as a prototype, but design how it fits
+  the page. Four placements measured at 390×844, 375×667 and 1280×800
+  (`spikes/29`): A (card in the board's place, steps under it) loses its
+  buttons below the fold on desktop and under the phone's tab bar; B (an
+  Explore/Practise page mode) works but is the dialog with the site header; C
+  (A plus a Puzzles button) shows the button on ~8% of pages (985 of 12,377 at
+  Intermediate). **D kept:** the board in place, the steps in the right column
+  on desktop and under the board on a phone, step names tappable ("Test
+  yourself" one tap away), the tab bar stepping aside while practising.
+  Production version on branch `feat/exp-pt-in-page` (stacked on #263, no PR).
 - Night 14: owner (12-02) asked for the "complete" version integrated into the
   page. Built as one PR behind the flag. A scripted learner walk (`spikes/28`)
   found what the happy path hid: Back left the page, Escape did nothing, the

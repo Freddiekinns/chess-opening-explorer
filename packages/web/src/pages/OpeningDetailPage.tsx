@@ -1517,15 +1517,19 @@ const OpeningDetailPage: React.FC = () => {
               </div>
             )}
 
-            <MobileDataSurface
-              fen={opening.fen}
-              band={band}
-              onBandChange={setBand}
-              popularityStats={popularityStats}
-              explorer={explorerQuery}
-              parentExplorer={parentExplorer}
-              treeData={treeData}
-            />
+            {/* While practising, the explorer would describe the page's position,
+                not the one on the practice board (as on desktop). */}
+            {!playingThrough && (
+              <MobileDataSurface
+                fen={opening.fen}
+                band={band}
+                onBandChange={setBand}
+                popularityStats={popularityStats}
+                explorer={explorerQuery}
+                parentExplorer={parentExplorer}
+                treeData={treeData}
+              />
+            )}
 
             {/* Straight after the explorer surface, because this is more of the
                 same thing: who played the position and how it went. What follows
@@ -1545,7 +1549,7 @@ const OpeningDetailPage: React.FC = () => {
                 §3.2 of docs/superpowers/specs/2026-07-27-ux-review-implementation-design.md
                 before moving it back, and the order guard in
                 pages/__tests__/mobile-stack-order.test.tsx. */}
-            <MasterGamesCard fen={opening.fen} variant="accordion" />
+            {!playingThrough && <MasterGamesCard fen={opening.fen} variant="accordion" />}
 
             {commonPlans.length > 0 && (
               <div className={styles.mobileSection}>

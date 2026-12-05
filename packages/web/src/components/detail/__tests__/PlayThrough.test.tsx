@@ -470,12 +470,32 @@ describe('PlayThrough (experiment prototype)', () => {
 
   it('jumps straight to the test from the step list', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: '3. Test yourself' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
     await tick(1200);
     expect(screen.getByText(/What if White plays 2.Nf3 instead of 2.d4\?/)).toBeTruthy();
-    expect(
-      screen.getByRole('button', { name: '3. Test yourself' }).getAttribute('aria-current')
-    ).toBe('step');
+    expect(screen.getByRole('button', { name: 'Test yourself' }).getAttribute('aria-current')).toBe(
+      'step'
+    );
+  });
+
+  it('does not say the line was learned after a jump straight to the test', async () => {
+    const puzzles = PUZZLES[CARO_FEN].black;
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+    await tick(1200);
+    expect(drop('d7', 'd5')).toBe(true);
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    for (const p of puzzles) {
+      await tick(900);
+      for (let j = 1; j < p.moves.length; j += 2) {
+        drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+        await tick(600);
+      }
+      fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
+    }
+    expect(screen.getByText(/Found 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
+    expect(screen.getByText('Test done.')).toBeTruthy();
+    expect(screen.queryByText(/learned the line/)).toBeNull();
   });
 
   it('offers no test step for a line without one', async () => {
@@ -483,10 +503,7 @@ describe('PlayThrough (experiment prototype)', () => {
     const g = new Chess();
     moves.forEach((m) => g.move(m));
     await mount('Caro-Kann Defense: Main Line', g.fen(), moves);
-    expect(screen.getByRole('button', { name: '3. Test yourself' })).toHaveProperty(
-      'disabled',
-      true
-    );
+    expect(screen.getByRole('button', { name: 'Test yourself' })).toHaveProperty('disabled', true);
   });
 
   it('puts the steps in the slot it is given, and hides the tab bar while open', async () => {

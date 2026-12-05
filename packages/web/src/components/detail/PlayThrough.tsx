@@ -309,6 +309,7 @@ export default function PlayThrough({
   }, [stage, memPly, side, moves.length, rewindTo]);
 
   const startMemory = () => {
+    setLearned(false);
     setStage('memory');
     setMemPly(0);
     setMisses(0);
@@ -467,9 +468,13 @@ export default function PlayThrough({
   };
   // "3. Test yourself" tapped before the test has loaded starts it on arrival.
   const [wantTest, setWantTest] = useState(false);
+  // Set when the memory step is passed, so the finish says "you learned the
+  // line" only when the learner did; a jump straight to the test did not.
+  const [learned, setLearned] = useState(false);
   const startTest = () => {
     if (puzzleSet === null || branchSet === null) return setWantTest(true);
     setWantTest(false);
+    if (branches.length + puzzles.length === 0) return;
     if (branches.length > 0) startBranches();
     else startPuzzles();
   };
@@ -683,6 +688,14 @@ export default function PlayThrough({
   const opp = sideName(side === 'white' ? 'black' : 'white');
   const endRows = bands ? rowsAt(moves.length) : [];
 
+  const doneParts = [
+    learned && 'you learned the line',
+    branches.length > 0 &&
+      `found ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
+    puzzles.length > 0 && `solved ${solved} of ${puzzles.length} puzzles`,
+  ].filter(Boolean) as string[];
+  const doneSummary = doneParts.join(', ').replace(/^./, (c) => c.toUpperCase());
+
   const panel = (
     <section className={styles.panel} aria-live={playing ? 'off' : 'polite'}>
       {stage === 'watch' && (
@@ -831,7 +844,11 @@ export default function PlayThrough({
               <button
                 type="button"
                 className={styles.primary}
-                onClick={branches.length > 0 ? startBranches : startPuzzles}
+                onClick={() => {
+                  setLearned(true);
+                  if (branches.length > 0) startBranches();
+                  else startPuzzles();
+                }}
                 disabled={puzzleSet === null || branchSet === null}
               >
                 {puzzleSet === null || branchSet === null
@@ -929,10 +946,7 @@ export default function PlayThrough({
       {stage === 'done' && (
         <>
           <p>
-            <strong>Nice work.</strong> You learned the line
-            {branches.length > 0 &&
-              `, found ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`}
-            {puzzles.length > 0 && `, solved ${solved} of ${puzzles.length} puzzles`}.
+            <strong>{learned ? 'Nice work.' : 'Test done.'}</strong> {doneSummary}.
           </p>
           {branches.length + puzzles.length === 0 && (
             <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
@@ -1004,7 +1018,7 @@ export default function PlayThrough({
     >
       <div className={styles.head}>
         <ol className={styles.stages} aria-label="Steps">
-          {STEPS.map(([s, label], i) => {
+          {STEPS.map(([s, label]) => {
             const on = stage === s || (s === 'puzzles' && stage === 'branches');
             const off = s === 'puzzles' && !hasTest;
             return (
@@ -1017,7 +1031,7 @@ export default function PlayThrough({
                   title={off ? 'No test for this line yet' : undefined}
                   onClick={() => goTo(s)}
                 >
-                  {i + 1}. {label}
+                  {label}
                 </button>
               </li>
             );

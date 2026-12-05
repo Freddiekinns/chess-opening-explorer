@@ -1,0 +1,501 @@
+diff --git a/packages/web/src/components/detail/PlayThrough.module.css b/packages/web/src/components/detail/PlayThrough.module.css
+index 1a4d2d56..bd42628d 100644
+--- a/packages/web/src/components/detail/PlayThrough.module.css
++++ b/packages/web/src/components/detail/PlayThrough.module.css
+@@ -253,3 +253,79 @@
+     margin: 0;
+   }
+ }
++
++/* Spike 29 (night 15, local only) */
++.card {
++  display: flex;
++  flex-direction: column;
++  gap: 12px;
++  padding: 12px;
++  background: var(--surface-raised, #262220);
++  border: 1px solid var(--border-default);
++  border-radius: 12px;
++  color: var(--color-text-primary);
++}
++.card .body {
++  flex-direction: column !important;
++}
++.card .board {
++  flex: none !important;
++  width: 100%;
++  max-width: clamp(240px, calc(100dvh - 380px), 480px);
++  margin: 0 auto !important;
++}
++.card .panel {
++  flex: none !important;
++  width: 100%;
++  max-width: 480px;
++  margin: 0 auto !important;
++}
++.mode {
++  display: flex;
++  flex-direction: column;
++  gap: 12px;
++  max-width: 1100px;
++  margin: 0 auto;
++  color: var(--color-text-primary);
++}
++.stageBtn {
++  padding: 4px 0;
++  background: none;
++  border: none;
++  color: inherit;
++  font: inherit;
++  cursor: pointer;
++}
++.slotPanel {
++  padding: 16px;
++  background: var(--surface-raised, #262220);
++  border: 1px solid var(--border-default);
++  border-radius: 12px;
++}
++.card,
++.mode {
++  position: relative;
++}
++.card .kicker,
++.mode .kicker {
++  display: none;
++}
++.card .head,
++.mode .head {
++  position: absolute;
++  right: 12px;
++  top: 6px;
++}
++.card .stages,
++.mode .stages {
++  min-height: 40px;
++  align-items: center;
++  padding-right: 48px;
++}
++
++/* Spike 29: on a phone, practising is a focused mode; the tab bar steps aside. */
++@media (max-width: 639px) {
++  :global(body[data-practising]) nav[class*='bottomTabBar'] {
++    display: none;
++  }
++}
+diff --git a/packages/web/src/components/detail/PlayThrough.tsx b/packages/web/src/components/detail/PlayThrough.tsx
+index 6affa125..f5c6c121 100644
+--- a/packages/web/src/components/detail/PlayThrough.tsx
++++ b/packages/web/src/components/detail/PlayThrough.tsx
+@@ -1,4 +1,5 @@
+ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
++import { createPortal } from 'react-dom';
+ import { Chess, type Square } from 'chess.js';
+ import { Chessboard } from 'react-chessboard';
+ import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
+@@ -53,6 +54,12 @@ interface Props {
+   next?: { name: string; move: string; onGo: (side: Side) => void } | null;
+   /** The side carried over from the previous line's session, if any. */
+   initialSide?: Side;
++  /** Spike 29: a full-screen dialog, a card in the board's place, or the page's mode. */
++  variant?: 'dialog' | 'card' | 'mode';
++  /** Spike 29: open straight on the test step (a separate Puzzles button). */
++  startTest?: boolean;
++  /** Spike 29 (d): where the panel goes, e.g. the page's right column. */
++  panelSlot?: HTMLElement | null;
+ }
+ 
+ /**
+@@ -132,8 +139,7 @@ export default function PlayThrough({
+   onBandChange,
+   onClose,
+   next,
+-  initialSide,
+-}: Props) {
++  initialSide, variant = 'dialog', startTest = false, panelSlot = null }: Props) {
+   // The page passes a new array on every render: keyed on the moves themselves,
+   // so a re-render neither refetches the line nor restarts Watch (night 14 review).
+   const movesKey = movesProp.join(' ');
+@@ -210,6 +216,16 @@ export default function PlayThrough({
+   closeRef.current = close;
+   useEffect(() => {
+     const before = document.activeElement as HTMLElement | null;
++    if (variant !== 'dialog') {
++      document.body.setAttribute('data-practising', '');
++      if (window.innerWidth >= 900 && document.querySelector('[data-pt-slot]')) return;
++      return () => {
++        document.body.removeAttribute('data-practising');
++        if (stageRef.current !== 'done') {
++          trackEvent('playthrough_abandon', { stage: stageRef.current, of: moves.length });
++        }
++      };
++    }
+     dialogRef.current?.focus();
+     const overflow = document.body.style.overflow;
+     document.body.style.overflow = 'hidden';
+@@ -405,6 +421,7 @@ export default function PlayThrough({
+ 
+   // ── Puzzles ──
+   const [puzzleSet, setPuzzleSet] = useState<Record<Side, Puzzle[]> | null>(null);
++  const [wantTest, setWantTest] = useState(startTest);
+   // A new level after "Start again" fetches that level's test (night 12 critic).
+   useEffect(() => {
+     setPuzzleSet(null);
+@@ -412,7 +429,7 @@ export default function PlayThrough({
+   }, [fileLevel]);
+   // The test step for this page, fetched when the memory step starts.
+   useEffect(() => {
+-    if (stage !== 'memory' || puzzleSet) return;
++    if ((stage !== 'memory' && !wantTest) || puzzleSet) return;
+     let alive = true;
+     const none = { puzzles: { white: [], black: [] }, surprises: null };
+     fetch(`/api/openings/play-through/${encodeURIComponent(fen)}?level=${fileLevel}`)
+@@ -428,7 +445,7 @@ export default function PlayThrough({
+       alive = false;
+     };
+     // eslint-disable-next-line react-hooks/exhaustive-deps
+-  }, [stage, puzzleSet, fen, fileLevel]);
++  }, [stage, puzzleSet, fen, fileLevel, wantTest]);
+   // Only puzzles the learner's side solves.
+   const puzzles = puzzleSet?.[side] ?? [];
+   const [pIndex, setPIndex] = useState(0);
+@@ -475,6 +492,13 @@ export default function PlayThrough({
+     setPMisses(0);
+     setSolved(0);
+   };
++  useEffect(() => {
++    if (!wantTest || puzzleSet === null || branchSet === null) return;
++    setWantTest(false);
++    if (branches.length > 0) startBranches();
++    else startPuzzles();
++    // eslint-disable-next-line react-hooks/exhaustive-deps
++  }, [puzzleSet, branchSet, wantTest]);
+   const nextPuzzle = () => {
+     if (pIndex + 1 >= puzzles.length) return setStage('done');
+     setPIndex((i) => i + 1);
+@@ -679,57 +703,20 @@ export default function PlayThrough({
+   const opp = sideName(side === 'white' ? 'black' : 'white');
+   const endRows = bands ? rowsAt(moves.length) : [];
+ 
+-  return (
+-    <div
+-      ref={dialogRef}
+-      className={styles.overlay}
+-      role="dialog"
+-      aria-modal="true"
+-      aria-label={`Practise ${name}`}
+-      tabIndex={-1}
+-    >
+-      <header className={styles.head}>
+-        <div>
+-          <p className={styles.kicker}>Practice</p>
+-          <h2 className={styles.title}>{name}</h2>
+-        </div>
+-        <button type="button" className={styles.close} onClick={close} aria-label="Close">
+-          ×
+-        </button>
+-      </header>
+-
+-      <ol className={styles.stages}>
+-        {(['watch', 'memory', 'puzzles'] as const).map((s, i) => (
+-          <li
+-            key={s}
+-            className={
+-              stage === s || (s === 'puzzles' && stage === 'branches') ? styles.stageOn : undefined
+-            }
+-          >
+-            {i + 1}. {s === 'watch' ? 'Watch' : s === 'memory' ? 'From memory' : 'Test yourself'}
+-          </li>
+-        ))}
+-      </ol>
+-
+-      <div className={styles.body}>
+-        <div className={styles.board}>
+-          <Chessboard
+-            options={{
+-              position: boardFen,
+-              boardOrientation: orientation,
+-              allowDragging: interactive,
+-              onPieceDrop: interactive
+-                ? ({ sourceSquare, targetSquare }) =>
+-                    targetSquare ? tryMove(sourceSquare, targetSquare) : false
+-                : undefined,
+-              onSquareClick: interactive ? onSquareClick : undefined,
+-              squareStyles: highlight,
+-              boardStyle: { borderRadius: '8px', touchAction: interactive ? 'none' : 'auto' },
+-            }}
+-          />
+-        </div>
+-
+-        <section className={styles.panel} aria-live={playing ? 'off' : 'polite'}>
++  // In the page (spike 29): after each step changes the card, scroll only as
++  // far as it needs to fit, never past its top, so the title stays when it can.
++  useEffect(() => {
++    if (variant === 'dialog') return;
++    const t = setTimeout(() => {
++      const box = dialogRef.current?.getBoundingClientRect();
++      if (!box || box.top < 0) return;
++      const over = box.bottom - window.innerHeight;
++      if (over > 0) window.scrollBy({ top: Math.min(over, box.top - 64) });
++    }, 50);
++    return () => clearTimeout(t);
++  }, [variant, stage, paused, bands, pIndex, bIndex, playing]);
++  const panelEl = (
++        <section data-pt-panel className={styles.panel} aria-live={playing ? 'off' : 'polite'}>
+           {stage === 'watch' && (
+             <>
+               {!bands && <p className={styles.muted}>Loading what players at your level play…</p>}
+@@ -1019,6 +1006,79 @@ export default function PlayThrough({
+             </>
+           )}
+         </section>
++  );
++  return (
++    <div
++      ref={dialogRef}
++      className={variant === 'dialog' ? styles.overlay : variant === 'card' ? styles.card : styles.mode}
++      data-pt
++      role={variant === 'dialog' ? 'dialog' : 'region'}
++      aria-modal={variant === 'dialog' ? 'true' : undefined}
++      aria-label={`Practise ${name}`}
++      tabIndex={-1}
++    >
++      <header className={styles.head}>
++        <div>
++          <p className={styles.kicker}>Practice</p>
++          {variant === 'dialog' && <h2 className={styles.title}>{name}</h2>}
++        </div>
++        <button type="button" className={styles.close} onClick={close} aria-label="Close">
++          ×
++        </button>
++      </header>
++
++      <ol className={styles.stages}>
++        {(['watch', 'memory', 'puzzles'] as const).map((s, i) => (
++          <li
++            key={s}
++            className={
++              stage === s || (s === 'puzzles' && stage === 'branches') ? styles.stageOn : undefined
++            }
++          >
++            {variant === 'dialog' ? (
++              <>
++                {i + 1}. {s === 'watch' ? 'Watch' : s === 'memory' ? 'From memory' : 'Test yourself'}
++              </>
++            ) : (
++              <button
++                type="button"
++                className={styles.stageBtn}
++                onClick={() => {
++                  if (s === 'watch') {
++                    setStage('watch');
++                    setPly(0);
++                    setPaused(null);
++                    setPlaying(false);
++                  } else if (s === 'memory') startMemory();
++                  else setWantTest(true);
++                }}
++              >
++                {i + 1}. {s === 'watch' ? 'Watch' : s === 'memory' ? 'From memory' : 'Test yourself'}
++              </button>
++            )}
++          </li>
++        ))}
++      </ol>
++
++      <div className={styles.body}>
++        <div className={styles.board}>
++          <Chessboard
++            options={{
++              position: boardFen,
++              boardOrientation: orientation,
++              allowDragging: interactive,
++              onPieceDrop: interactive
++                ? ({ sourceSquare, targetSquare }) =>
++                    targetSquare ? tryMove(sourceSquare, targetSquare) : false
++                : undefined,
++              onSquareClick: interactive ? onSquareClick : undefined,
++              squareStyles: highlight,
++              boardStyle: { borderRadius: '8px', touchAction: interactive ? 'none' : 'auto' },
++            }}
++          />
++        </div>
++
++        {panelSlot ? createPortal(panelEl, panelSlot) : panelEl}
+       </div>
+     </div>
+   );
+diff --git a/packages/web/src/pages/OpeningDetailPage.tsx b/packages/web/src/pages/OpeningDetailPage.tsx
+index ca243f0d..ab0fd7e0 100644
+--- a/packages/web/src/pages/OpeningDetailPage.tsx
++++ b/packages/web/src/pages/OpeningDetailPage.tsx
+@@ -134,11 +134,15 @@ const OpeningDetailPage: React.FC = () => {
+     [location.state]
+   );
+   const playThroughOpen = labPlayThrough && locationState.playThrough === true;
++  // Spike 29 (night 15, local only): where the play-through sits on the page.
++  const fit = new URLSearchParams(location.search).get('fit');
++  const [hasTest, setHasTest] = useState(false);
++  const [ptSlot, setPtSlot] = useState<HTMLElement | null>(null);
+   const openedPlayThrough = useRef(false);
+-  const openPlayThrough = useCallback(() => {
++  const openPlayThrough = useCallback((test?: boolean) => {
+     openedPlayThrough.current = true;
+     navigate(location.pathname + location.search, {
+-      state: { ...locationState, playThrough: true },
++      state: { ...locationState, playThrough: true, playThroughTest: test === true },
+     });
+   }, [navigate, location.pathname, location.search, locationState]);
+   const closePlayThrough = useCallback(() => {
+@@ -154,6 +158,17 @@ const OpeningDetailPage: React.FC = () => {
+     }
+   }, [navigate, location.pathname, location.search, locationState]);
+   const [opening, setOpening] = useState<Opening | null>(null);
++  useEffect(() => {
++    setHasTest(false);
++    if (fit !== 'c' || !opening?.fen) return;
++    fetch(`/api/openings/play-through/${encodeURIComponent(opening.fen)}?level=1400`)
++      .then((r) => (r.ok ? r.json() : null))
++      .then((b) => {
++        const d = b?.data;
++        setHasTest(!!d && (d.surprises?.items?.length ?? 0) + d.puzzles.white.length + d.puzzles.black.length > 0);
++      })
++      .catch(() => undefined);
++  }, [fit, opening?.fen]);
+   const [videos, setVideos] = useState<Video[]>([]);
+   const [game, setGame] = useState(new Chess());
+   const [gameHistory, setGameHistory] = useState<string[]>([]);
+@@ -1079,25 +1094,29 @@ const OpeningDetailPage: React.FC = () => {
+     });
+   };
+ 
++  const ptEl = (variant: 'dialog' | 'card' | 'mode') => (
++    <PlayThrough
++      key={opening.fen + String(locationState.playThroughTest === true)}
++      variant={variant}
++      startTest={locationState.playThroughTest === true}
++      panelSlot={fit === 'd' && !isMobile ? ptSlot : null}
++      name={opening.name}
++      fen={opening.fen}
++      moves={getMovesList()}
++      band={myLevel}
++      onBandChange={(next) => saveMyLevel(next, 'detail')}
++      onClose={closePlayThrough}
++      next={nextLine}
++      initialSide={
++        locationState.playThroughSide === 'white' || locationState.playThroughSide === 'black'
++          ? locationState.playThroughSide
++          : undefined
++      }
++    />
++  );
+   return (
+     <div className="detail-page-body">
+-      {labPlayThrough && playThroughOpen && opening?.moves && (
+-        <PlayThrough
+-          key={opening.fen}
+-          name={opening.name}
+-          fen={opening.fen}
+-          moves={getMovesList()}
+-          band={myLevel}
+-          onBandChange={(next) => saveMyLevel(next, 'detail')}
+-          onClose={closePlayThrough}
+-          next={nextLine}
+-          initialSide={
+-            locationState.playThroughSide === 'white' || locationState.playThroughSide === 'black'
+-              ? locationState.playThroughSide
+-              : undefined
+-          }
+-        />
+-      )}
++      {labPlayThrough && playThroughOpen && opening?.moves && !fit && ptEl('dialog')}
+       <title>{seoTitle}</title>
+       <meta name="description" content={seoDescription} />
+       <meta property="og:title" content={seoTitle} />
+@@ -1136,10 +1155,32 @@ const OpeningDetailPage: React.FC = () => {
+       </div>
+ 
+       {/* Two-Column Layout */}
++      {fit === 'b' && labPlayThrough && (
++        <div className="pt-modes" role="tablist" style={{ display: 'flex', gap: 4, justifyContent: 'center', margin: '0 0 12px' }}>
++          {(['Explore', 'Practise'] as const).map((m) => {
++            const on = (m === 'Practise') === playThroughOpen;
++            return (
++              <button key={m} role="tab" aria-selected={on}
++                onClick={() => (on ? undefined : m === 'Practise' ? openPlayThrough() : closePlayThrough())}
++                style={{ padding: '6px 18px', borderRadius: 999, font: 'inherit', fontSize: 14, fontWeight: 600, cursor: 'pointer',
++                  border: '1px solid var(--border-default)', color: on ? '#1a1714' : 'var(--color-text-secondary)',
++                  background: on ? 'var(--color-brand-orange)' : 'transparent' }}>
++                {m}
++              </button>
++            );
++          })}
++        </div>
++      )}
++      {fit === 'b' && playThroughOpen && opening?.moves ? (
++        <div style={{ padding: '0 16px 24px' }}>{ptEl('mode')}</div>
++      ) : (
+       <div className="two-column-layout">
+         {/* Left Column - Position Explorer (45%) */}
+         <div className="left-column position-explorer">
+           {/* Interactive Chessboard with immediate navigation */}
++          {fit && fit !== 'b' && playThroughOpen && opening?.moves ? (
++            ptEl('card')
++          ) : (
+           <div className={`chessboard-section ${styles.boardSectionCompact}`}>
+             <div
+               className="chessboard-container"
+@@ -1372,6 +1413,11 @@ const OpeningDetailPage: React.FC = () => {
+                     <Play size={12} />
+                     Practice
+                   </button>
++                  {fit === 'c' && hasTest && (
++                    <button className={styles.mobilePracticeBtn} onClick={() => openPlayThrough(true)}>
++                      Puzzles
++                    </button>
++                  )}
+                   <button
+                     className={styles.mobileNavBtn}
+                     onClick={() => setPositionSheetOpen(true)}
+@@ -1448,6 +1494,11 @@ const OpeningDetailPage: React.FC = () => {
+                   <Play size={14} />
+                   Practice
+                 </button>
++                {fit === 'c' && hasTest && (
++                  <button className="chessboard-nav-btn practice-toggle-btn" onClick={() => openPlayThrough(true)}>
++                    Puzzles
++                  </button>
++                )}
+               </div>
+             )}
+ 
+@@ -1478,6 +1529,7 @@ const OpeningDetailPage: React.FC = () => {
+               </div>
+             )}
+           </div>
++          )}
+         </div>
+ 
+         {isMobile ? (
+@@ -1559,6 +1611,10 @@ const OpeningDetailPage: React.FC = () => {
+              the level filter and everything it governs, then master games
+              outside that border because the filter does not reach them. */
+           <div className={`right-column ${styles.rightColumn}`}>
++            {fit === 'd' && playThroughOpen && (
++              <div ref={setPtSlot} data-pt-slot style={{ padding: 16, border: '1px solid var(--border-default)', borderRadius: 12, background: 'var(--surface-raised, #262220)' }} />
++            )}
++            {!(fit === 'd' && playThroughOpen) && (<>
+             {/* Overview — about this opening */}
+             {opening?.eco && (
+               <div className={styles.overviewCard}>
+@@ -1579,9 +1635,11 @@ const OpeningDetailPage: React.FC = () => {
+             />
+ 
+             <MasterGamesCard fen={opening.fen} />
++            </>)}
+           </div>
+         )}
+       </div>
++      )}
+ 
+       {/* Mobile overlay: position tools sheet */}
+       {isMobile && (

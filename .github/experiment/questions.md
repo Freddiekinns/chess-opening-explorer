@@ -5,6 +5,12 @@ not answered by the next night. Answered ones move to **Decided** with the date.
 
 ## Open
 
+12. **(Night 15) Is D, practice on the page's own board, how Practice should
+    work?** (`gates/gate-c-flow.md`; preview of `feat/exp-pt-in-page` next to
+    #263's.) _Default: nothing moves; #263 stays the dialog until you pick._
+    The separate Puzzles button is answered there with data: not added (it
+    would show on ~8% of pages); "3. Test yourself" is a tappable step instead.
+
 10. (Asked in #249 as "13".) **After the play-through, which next: the opening
     as a tree (B) or "how do I beat X" (D)?** (`gates/directions.md`.) And may a
     run fill the tree's holes from the explorer through our proxy (~1,200 cached

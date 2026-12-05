@@ -1,28 +1,21 @@
 # Plan
 
-Phase: **Gate C, PR #263 waiting on the owner's phone test** (Gate A passed
-2026-11-26; Gate B passed 2026-12-02: "build the complete version"). Merging
-#263 changes nothing on openingbook.xyz; the switch is a separate one-line PR.
+Phase: **the experiment's 15 working nights are done** (night 15, 2026-12-05).
+The retrospective is in `retro.md`. Gate C is open: PR #263 (dialog) and branch
+`feat/exp-pt-in-page` (the same feature on the page's own board) wait on the
+owner's phone test and pick (`gates/gate-c-flow.md`). Neither changes
+openingbook.xyz; the switch is a separate one-line PR.
 
-## Next
+## Next (for whoever picks this up: the owner, or a session they start)
 
-**Night 15 (Friday 01:00 UTC) is the last working night.**
-
-1. **The owner's PR #263 reply (2026-12-03) first:** the dialog works as a
-   prototype, but design how it fits the page. Widen (at least four approaches:
-   the steps on the page's own board and panel, Practice as a mode of the page,
-   puzzles as their own button, a hybrid), spike the strongest two or three in
-   the container with `spikes/28/walk.js`-style walks at 390 px and desktop,
-   screenshot them, and bring a short comparison with a pick in
-   `gates/gate-c-flow.md`. No push to #263 until one is picked.
-2. **Write `retro.md`** from `retro-facts.md` plus night 15 itself: what was
-   built, owner's time, questions, wrong assumptions, rework, usage, and whether
-   to keep running this way.
-3. If the owner says yes on #263: **the switch PR** (Practice opens the
-   play-through on openingbook.xyz, one line), draft, for the owner to merge.
-4. Still open, not for night 15 unless asked: question 10 (tree or "beat X", and
-   the data run), question 11 (re-test). #252 (prototype) can be closed once
-   #263 is reviewed: the owner's call.
+1. **The owner tries both previews on a phone** and picks a placement
+   (`gates/gate-c-flow.md`). If D: fast-forward #263's branch to
+   `feat/exp-pt-in-page` (one commit on top), let CI run, review, merge.
+2. **The switch PR** (Practice opens the play-through on openingbook.xyz, one
+   line), draft, for the owner to merge after #263.
+3. Whether to keep running the experiment this way: `retro.md`'s five changes.
+4. Still open, not started: question 10 (tree or "beat X", and the data run),
+   question 11 (re-test). #252 (prototype) can be closed once #263 is decided.
 
 ## Later
 

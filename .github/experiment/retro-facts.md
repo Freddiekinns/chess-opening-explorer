@@ -19,17 +19,21 @@ checks the owner's latest replies.
 | 11-29      | **Gate B, second answer**: likes practice mode; asks for repeats, level-aligned puzzles, human copy, other ideas                           |
 | 12-01      | Night 12: Revision 2; six directions compared                                                                                              |
 | 12-02      | Night 13: Gate C plan (one PR). **Owner 10:32**: wants the "complete" version integrated; test the UX thoroughly                           |
-| 12-03      | Night 14: the Gate C PR built behind the flag (see the journal)                                                                            |
+| 12-03      | Night 14: the Gate C PR built behind the flag (see the journal). **Owner 22:09 on #263**: works as a prototype; design how it fits the page |
+| 12-04      | **No run**: no commit, no journal entry (found by night 15)                                                                                |
+| 12-05      | Night 15: four placements measured (`spikes/29`); in-page version on `feat/exp-pt-in-page`; retrospective                                  |
 
-Nights 3–5 ran as extra runs on 11-23, so "night N" numbering skips. 15 working
-nights end with night 15 on 12-04.
+Nights 3–5 ran as extra runs on 11-23, so "night N" numbering skips. The 12-04
+run never happened, so night 15 ran on 12-05 (Friday night).
 
 ## The owner's time
 
 - 8 comments by the owner in #249 (11-22, 11-24 ×2, 11-26, 11-27 ×2, 11-29,
   12-02), against 9 posted by runs. Several decisions also came in chat
   (`questions.md`, Decided: 11-22, 11-23 ×4, 11-25 ×3, 11-26).
-- Phone tests of the preview: 11-27 and 11-29 (both on PR #252).
+- Phone tests of the preview: 11-27 and 11-29 (both on PR #252), and #263
+  before the 12-03 reply.
+- One comment on PR #263 (12-03 22:09): fit it into the page.
 - 11 numbered questions asked; answered: 1–5, 8, 9 (explicitly or by default),
   A; still open: 10 (tree or "beat X", and the data run), 11 (re-test).
 - A local session fixed the preview by hand (commit d616d3d, 11-27): the `?lab=`
@@ -54,6 +58,8 @@ nights end with night 15 on 12-04.
    Escape did nothing, the page scrolled behind it, Continue sat below the fold
    on a 667 px phone, and the next line flipped a Black player to White. Found
    only by walking it like a learner (`spikes/28`).
+9. A full-screen dialog is an acceptable home for the feature (nights 10–14).
+   Owner, at Gate C: it has to fit how the page works (`spikes/29`).
 
 ## Rework
 
@@ -73,7 +79,8 @@ nights end with night 15 on 12-04.
 | 11          | 76 min      | ~145        | 163 (Haiku ×2, Opus high)    | —                    |
 | 12          | 46 min      | ~170        | 186 (Sonnet, Opus, Haiku)    | —                    |
 | 13          | (clock off) | ~125        | 221 (Sonnet, Opus)           | —                    |
-| 14          | see journal | see journal | see journal                  | —                    |
+| 14          | 33 min      | ~140        | 199 (Sonnet, Haiku, Opus)    | —                    |
+| 15          | see journal | see journal | see journal                  | —                    |
 
 ## Process incidents
 

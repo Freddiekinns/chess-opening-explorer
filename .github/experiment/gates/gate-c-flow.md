@@ -50,7 +50,7 @@ done", not "you learned the line".
 ## What I built
 
 Branch **`feat/exp-pt-in-page`**, two commits on top of #263, no PR (I said I
-would not change #263 until you pick). Preview: _PREVIEW_. The play-through
+would not change #263 until you pick). Preview: https://openingbook-git-feat-exp-pt-in-page-fred-wildis-projects.vercel.app (open any opening, press Practice; #263's is https://openingbook-git-feat-exp-play-through-prod-fred-wildis-projects.vercel.app). The play-through
 tests pass with four new ones (jump to the test, its honest finish, no test
 step, steps in the right column); `format:check`, `test:all`, `build` and
 `build:vercel` pass. A scripted learner walked whole sessions on

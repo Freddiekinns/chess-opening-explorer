@@ -2,6 +2,80 @@
 
 Newest first. Template in `operating.md`.
 
+## Night 15 — 2026-12-05 — practice on the page's own board: four placements measured, one built; the retrospective
+
+Run date: Saturday 01:00 UTC (Friday night). **The 12-04 run never happened**:
+no commit, no journal entry, nothing on the branch since the owner's reply was
+recorded at 12-03 22:10. Cause unknown from here (the routine did not fire, or
+died before its first commit). So this is night 15, the last working night.
+
+Owner reply since night 14 (PR #263, 12-03 22:09, already in `questions.md`):
+the dialog works as a prototype; design how it fits the page, "click practice
+and … play it out on the board on the page", maybe a separate button for
+puzzles. Plan: widen placements, measure the strongest against the fold at
+390×844, 375×667 and 1280×800, walk the winner like a learner, critic, then the
+retrospective. What would change my mind: no placement keeping the step's
+button on screen at 667 px without the dialog's full screen.
+
+Tested:
+
+- **Four placements** in the real app (`spikes/29`, local only): A, the card in
+  the board's place with steps under it, killed (desktop buttons below the
+  fold; the explorer beside it describes another position; at 667 px the tab bar
+  covers Continue). B, an Explore/Practise page mode, works but is the dialog
+  with the site header. C, a Puzzles button, fits. **D**: board in place, steps
+  in the right column on desktop and under the board on a phone, steps
+  tappable. Two fixes found by measuring: the phone's tab bar hides while
+  practising, and the card scrolls only as far as each step needs (title stays
+  in view at 390×844).
+- **Whole sessions** walked on D (spike 28's walker, retargeted) at 390, 375,
+  768 and 1280, with misses and wrong answers, next line and Back: nothing off
+  screen at any step.
+- **Production version**, branch `feat/exp-pt-in-page`, two commits on top of
+  #263, pushed, no PR (I had told the owner #263 would not change before a
+  pick). Four new tests. Verifier (Haiku), twice: `format:check`, `test:all`,
+  `build` pass, and `build:vercel` on the first commit (its sitemap rewrites
+  discarded).
+- **Critic** (Opus, high) walked D on five pages. It found that a jump to the
+  test ended on "you learned the line" with nothing played, the step names
+  didn't look tappable, the stale explorer below the board on a phone, and a
+  spike-only cleanup bug. It also showed my 8% argument against a Puzzles
+  button was misleading: a test exists on 72 of the 200 most-played positions
+  (re-run here). The first three are fixed on the branch. The puzzles question
+  goes to the owner with both numbers. Its untried approach (the page's own
+  move list driving the steps) is recorded as next.
+
+Killed / promoted: placement A killed; D promoted to the owner's choice
+(`gates/gate-c-flow.md`, question 12).
+
+New ideas: the page's own board and move list driving the steps (move list in
+Watch only, since it gives From memory away); a "Test yourself" card on pages
+with a test.
+
+Assumed: a separate branch without a PR doesn't break "nothing pushed to #263
+until you pick". Ending on "Test done" for a test-only session.
+
+Installed in the container only: `npm ci` in two worktrees (`/home/user/prod`,
+`/home/user/prod2`). `package.json` and the lockfile are unchanged.
+
+Builds: three (state checkpoint push, which the stop hook asked for; the
+`feat/exp-pt-in-page` branch; this end push). One over the owner's two.
+
+Also: `retro.md` finished, `retro-facts.md` brought up to night 15.
+
+Next: `plan.md` (the owner's pick, then the switch PR). Not done tonight: the
+move-list version (needs the owner to say D feels like the dialog first; it's a
+larger change to the page's board code), and the Puzzles card (needs the owner's
+answer).
+
+Stopped because: what's left needs the owner, and the experiment's 15 nights
+are done.
+
+Cost: ~01:01–01:30 UTC by the container clock, which ran slow against the
+work done (the critic alone took ~6 minutes). Main tool calls ~115. Subagents 4,
+~238k tokens: Opus critic (~104k), Haiku verifier ×2 (~29k), plus the
+container's own. Web: the GitHub API only.
+
 ## Night 14 — 2026-12-03 — the complete play-through, built behind the flag and walked like a learner: draft PR #263
 
 Run date: Thursday 01:00 UTC. Owner reply in #249 (12-02 10:32): wants to see a

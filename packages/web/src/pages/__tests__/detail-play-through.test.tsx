@@ -82,18 +82,18 @@ describe('Practice and the play-through flag', () => {
   test('without the flag, Practice is the old practice mode', async () => {
     await renderPage('');
     await pressPractice();
-    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    expect(screen.queryByRole('region', { name: /Practise/ })).not.toBeInTheDocument();
     expect(screen.getAllByRole('button', { name: 'Exit' }).length).toBeGreaterThan(0);
   });
 
   test('with the flag, Practice opens the play-through and Back closes it on the page', async () => {
     await renderPage('?lab=playthrough');
     await pressPractice();
-    expect(screen.getByRole('dialog', { name: /Practise Italian Game/ })).toBeInTheDocument();
+    expect(screen.getByRole('region', { name: /Practise Italian Game/ })).toBeInTheDocument();
     await act(async () => {
       navigate(-1);
     });
-    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    expect(screen.queryByRole('region', { name: /Practise/ })).not.toBeInTheDocument();
     expect(screen.getAllByRole('button', { name: /Practice/ }).length).toBeGreaterThan(0);
   });
 });

@@ -1,6 +1,6 @@
 import React from 'react';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { render, screen, fireEvent, act } from '@testing-library/react';
+import { render, screen, fireEvent, act, cleanup } from '@testing-library/react';
 import { Chess } from 'chess.js';
 import type { BandId } from '../../../lib/lichessExplorer';
 import PlayThrough from '../PlayThrough';
@@ -466,6 +466,40 @@ describe('PlayThrough (experiment prototype)', () => {
     });
     fireEvent.keyDown(document, { key: 'Escape' });
     expect(onClose).toHaveBeenCalledTimes(1);
+  });
+
+  it('jumps straight to the test from the step list', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: '3. Test yourself' }));
+    await tick(1200);
+    expect(screen.getByText(/What if White plays 2.Nf3 instead of 2.d4\?/)).toBeTruthy();
+    expect(
+      screen.getByRole('button', { name: '3. Test yourself' }).getAttribute('aria-current')
+    ).toBe('step');
+  });
+
+  it('offers no test step for a line without one', async () => {
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves);
+    expect(screen.getByRole('button', { name: '3. Test yourself' })).toHaveProperty(
+      'disabled',
+      true
+    );
+  });
+
+  it('puts the steps in the slot it is given, and hides the tab bar while open', async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      panelSlot: slot,
+    });
+    expect(slot.textContent).toContain('Play the line');
+    expect(document.body.hasAttribute('data-practising')).toBe(true);
+    cleanup();
+    expect(document.body.hasAttribute('data-practising')).toBe(false);
+    slot.remove();
   });
 
   it('lets a learner who knows the line skip Watch', async () => {

@@ -22214,7 +22214,121 @@
   "r1bqk1nr/pppp1ppp/2n5/2b1p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 4 4": {
     "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "84a8d18f7fbf4a1e",
-    "notes": "Overview and plan 1 described 4.Nxe5 as a real knight sacrifice; it is the fork trick (5.d4 regains the piece). Plan 3 said 4.Be2 or 4.d3 transpose to an Italian; now 4.Bc4 or 4.Bb5. British spelling."
+    "contentHash": "5d07ce7a1818b288",
+    "notes": "Follow-up to batch 17: overview dropped the claim that the fork trick leaves White with the bishop pair, which the reviewer noted is not automatic."
+  },
+  "rnbqkbnr/pp1ppppp/2p5/8/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "e8c6caefa0f2864e",
+    "notes": "Plan 1 proposed a queenside minority attack with no structure for it; now ...d5 with 3.Nf3 (Two Knights) or 3.d4. British spelling."
+  },
+  "rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "f5ec91655077a2da",
+    "notes": "Plan 3 had White exploit a passive light-squared bishop, which the Slav exists to avoid; now a4 against ...b5 and e3/Bxc4 or e4 after ...dxc4. British spelling."
+  },
+  "rnbqkb1r/ppp1pppp/5n2/3P4/8/2N5/PPPP1PPP/R1BQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "70a5d9371c4177a4",
+    "notes": "Plan 2 (a ...c5 break) now gives 3...Nxd5 with 4.Nxd5 Qxd5 or 4.Bc4. British spelling."
+  },
+  "r1bqkb1r/ppp2ppp/2n2n2/3Pp1N1/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "18d3b0159f1559f0",
+    "notes": "Plan 1 was generic; now 6.Bb5+ after 5...Na5, and 6.d4 or 6.Nxf7 after 5...Nxd5. British spelling."
+  },
+  "rnbqkbnr/ppp2ppp/8/3pp3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "4e4c494732e3ef17",
+    "notes": "Plan 3 called the bishop going to c5 light-squared; plan 1 recaptured with the queen; plan 4 chased that queen. Now 3...e4 or 3...Bd6, both bishops correctly coloured, and 4.Qe2 pinning e4. British spelling."
+  },
+  "rnbqkbnr/ppp1pppp/8/8/4p3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "34a46690d1aad0fa",
+    "notes": "Plan 2 used an open e-file that does not exist (Black still has pawns on e7 and e4); now 3.Ng5 with Nc3, Qe2 or Nxe4 to regain the pawn (first rewrite rejected for omitting how the pawn is won back). British spelling."
+  },
+  "rnbqk1nr/pppp1ppp/8/2b1p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "ok",
+    "contentHash": "c3f1623717a3de5e",
+    "notes": "Spelling only (manoeuvre, centre, favourable)."
+  },
+  "rnbqkbnr/pppp1ppp/4p3/8/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "ok",
+    "contentHash": "e90c800a1dd3193a",
+    "notes": "Spelling only (Defence, centre)."
+  },
+  "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "82bde55d8c30070c",
+    "notes": "Plan 3 labelled f4, Be3 and Qd2 together as the Austrian Attack; now f4 (Austrian) or Be3, Qd2, h4 (150 Attack). British spelling."
+  },
+  "rnbqkbnr/pp2pppp/2p5/3p4/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "ok",
+    "contentHash": "38fc683577ff4283",
+    "notes": "Spelling only (Defence, centre, favourable)."
+  },
+  "r1bqkbnr/pppp1ppp/2n5/4p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq - 1 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "ffd21609cc7c87c4",
+    "notes": "Plan 4 used an open f-file while both f-pawns are on the board; now the half-open f-file after fxe5. British spelling."
+  },
+  "rnbqkbnr/pppp1ppp/8/8/3pP3/2P5/PP3PPP/RNBQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "844f038af5e682b1",
+    "notes": "Plan 1 used open e- and d-files; the d-file is half-open and the e-file is not White's; now bishops on c4 and b2 against f7 and g7. British spelling."
+  },
+  "rnbqkb1r/pppppppp/8/3nP3/8/8/PPPP1PPP/RNBQKBNR w KQkq - 1 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "77c0007aa9a5edcc",
+    "notes": "Plan 3 targeted Black's exposed king; now Modern Variation development with Nf3 and Be2. British spelling."
+  },
+  "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 5 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "795d9b0a2fb4539f",
+    "notes": "Plan 1 rerouted Ng1-e2 with no knight on g1 (both are developed); now Nc3-e2-g3. British spelling."
+  },
+  "r1bqkbnr/pppp1ppp/2n5/8/3QP3/8/PPP2PPP/RNB1KBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "c6c99f888f14dc64",
+    "notes": "Plan 4 attacked a white pawn on d4 that is not there (the queen is); plan 1 called the d-file open. British spelling."
+  },
+  "rnbqkb1r/ppp2ppp/5n2/3p4/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq - 2 5": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "d2aa55465d312e5f",
+    "notes": "Plan 1 proposed a minority attack in the symmetrical Exchange French; now Re1, c3 or Bg5, the c4 break or Ne5. 0-0 written for O-O. British spelling."
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 2 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "967e1f287a095dc6",
+    "notes": "Plan 1 made the minority attack unconditional; now tied to an exchange on d5, with the e4 break as the alternative. British spelling."
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "368c3fe809331c66",
+    "notes": "Plan 1 made the minority attack unconditional; now tied to cxd5 exd5. British spelling."
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 3 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "a29751380a695d06",
+    "notes": "Plan 1 now ties the minority attack to cxd5 exd5. British spelling."
   }
 }

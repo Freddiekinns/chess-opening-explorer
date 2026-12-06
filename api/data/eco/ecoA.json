@@ -5457,7 +5457,7 @@
     "name": "Mieses: 1...d5",
     "scid": "A00j",
     "analysis_json": {
-      "description": "The Mieses Opening with 1...d5 is a quiet, flexible, and highly transpositional system. White's 1.d3 modestly prepares to control the e4-square and develop the light-squared bishop, while Black's principled 1...d5 stakes an immediate claim in the center. The game typically avoids sharp, early tactical clashes, instead leading to a strategic battle where understanding transpositions into openings like the King's Indian Attack or Colle System is key. This opening is ideal for positional players who wish to sidestep heavy theory and outmaneuver their opponents in a less-charted middlegame.",
+      "description": "After 1.d3 d5 White has a modest set-up that opens the dark-squared c1-bishop and prepares e4, while Black takes the centre at once. White usually heads for a King's Indian Attack with Nf3, g3, Bg2, O-O, Nbd2 and e4, though c4 for an English or Réti-type game is also possible. Black can build a broad centre with ...e5 or develop simply with ...Nf6, ...e6 and ...c5. The game avoids early tactics and turns on transpositions and manoeuvring, so it suits positional players who want a familiar set-up with little theory to learn.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -5499,10 +5499,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White often fianchettoes the king's bishop (Nf3, g3, Bg2, O-O) to enter a King's Indian Attack setup, aiming for a central push with e4.",
-        "White can opt for a Colle System setup with c3, e3, Nf3, and Bd3, controlling d4 and preparing an attack.",
-        "Black develops classically to control the center (...Nf6, ...e6, ...Be7) and often challenges White's plans with a ...c5 pawn break.",
-        "Black can also adopt a reversed Philidor or Old Indian setup to create a solid, resilient position."
+        "White: Head for a King's Indian Attack with Nf3, g3, Bg2, O-O and Nbd2, then push e4 to challenge d5; if the pawn reaches e5, follow with a kingside attack using Re1, Nf1 and h4.",
+        "White: Alternatively pair d3 with c4 to hit the d5-pawn, steering the game towards an English or Réti-type position.",
+        "Black: Take the centre with ...e5, or develop with ...Nf6, ...e6 and ...Be7; against a King's Indian Attack, the set-up with ...c5 and ...Nc6 followed by queenside expansion with ...b5 and ...c4 is a standard plan.",
+        "Black: Develop the light-squared bishop actively, usually to g4 once White has a knight on f3, before playing ...e6, so that it does not end up shut in behind the pawn chain."
       ],
       "books": [
         {
@@ -12873,7 +12873,7 @@
       "eco_js": "Nimzo-Larsen Attack: Modern Variation, 2. Bb2 Nc6"
     },
     "analysis_json": {
-      "description": "The Nimzo-Larsen Attack with 2...Nc6 sets the stage for a dynamic and strategic struggle. White adopts a hypermodern approach, aiming to control the center from the flank with the powerful b2-bishop, while Black establishes a classical pawn center to challenge White's influence. This opening is perfect for flexible players who enjoy maneuvering and creating long-term pressure, rather than engaging in immediate, forced tactical lines.",
+      "description": "The Nimzo-Larsen Attack with 2...Nc6 sets the stage for a dynamic and strategic struggle. White adopts a hypermodern approach, aiming to control the centre from the flank with the powerful b2-bishop, while Black establishes a classical pawn centre to challenge White's influence. This opening is perfect for flexible players who enjoy manoeuvring and creating long-term pressure, rather than engaging in immediate, forced tactical lines.",
       "style_tags": [
         "Hypermodern",
         "Strategic",
@@ -12915,8 +12915,8 @@
         "Fighting for the e5-square"
       ],
       "common_plans": [
-        "White's main plan is to increase pressure on the long diagonal, often by playing e3, Nf3, and then looking to challenge Black's center with moves like c4 or f4. The goal is to undermine Black's central pawn on e5 and exploit any resulting weaknesses.",
-        "Black aims to solidify the center, often with ...d5, develop pieces harmoniously (...Nf6, ...Be7), and blunt the power of White's b2-bishop. Black may seek to launch a kingside attack or expand on the queenside if White is too focused on the long diagonal."
+        "White: Increase the pressure on e5 with e3 and Bb5, hitting the c6-knight that defends it, then bring in Nf3 or f4 and later challenge Black's centre with c4. The goal is to undermine the e5-pawn and exploit the weaknesses that follow.",
+        "Black aims to solidify the centre, often with ...d5, develop pieces harmoniously (...Nf6, ...Be7), and blunt the power of White's b2-bishop. Black may seek to launch a kingside attack or expand on the queenside if White is too focused on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:29:36.113Z"
@@ -78175,7 +78175,7 @@
     "name": "Queen's Pawn: Modern",
     "scid": "A40x",
     "analysis_json": {
-      "description": "The Modern Defense against 1.d4 is a hypermodern and highly flexible system where Black immediately fianchettoes the dark-squared bishop to control the long diagonal. Instead of occupying the center with pawns, Black aims to undermine and counter-attack White's central structure, leading to complex and strategically rich positions. This opening is perfect for creative and adaptable players who are comfortable navigating a wide variety of pawn structures and are not afraid to cede a temporary space advantage for long-term counter-punching opportunities.",
+      "description": "The Modern Defence against 1.d4 is a hypermodern and highly flexible system where Black immediately fianchettoes the dark-squared bishop to control the long diagonal. Instead of occupying the centre with pawns, Black aims to undermine and counter-attack White's central structure, leading to complex and strategically rich positions. This opening is perfect for creative and adaptable players who are comfortable navigating a wide variety of pawn structures and are not afraid to cede a temporary space advantage for long-term counter-punching opportunities.",
       "style_tags": [
         "Hypermodern",
         "Flexible",
@@ -78215,10 +78215,10 @@
         "Transpositional Play"
       ],
       "common_plans": [
-        "Black: Challenge White's center with moves like ...d6 followed by ...e5 or ...c5, often transposing to King's Indian or Pirc setups.",
+        "Black: Challenge White's centre with moves like ...d6 followed by ...e5 or ...c5, often transposing to King's Indian or Pirc set-ups.",
         "White: Seize central space with e2-e4, develop pieces to control key squares, and prepare to either attack the kingside or expand on the queenside.",
-        "Black: Use the g7-bishop to create pressure on White's center and queenside, often provoking weaknesses to exploit later.",
-        "White: Restrict the g7-bishop with a solid pawn structure (e.g., the Averbakh System with Be3 and Qd2) and prepare a central pawn break to open lines."
+        "Black: Use the g7-bishop to create pressure on White's centre and queenside, often provoking weaknesses to exploit later.",
+        "White: Restrict the g7-bishop with a solid pawn structure (for example the Averbakh System, with e4, Be2 and Bg5) and prepare a central pawn break to open lines."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T16:18:14.838Z"

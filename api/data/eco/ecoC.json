@@ -77029,8 +77029,8 @@
         "Rapid Development vs. Central Buildup"
       ],
       "common_plans": [
-        "For White: Establish a broad pawn center with the d4 push, aiming to use the resulting space advantage to develop pieces and launch an attack.",
-        "For Black: Immediately attack the e4-pawn, often following up with ...d5 to blow open the center and create tactical opportunities.",
+        "For White: Establish a broad pawn centre with the d4 push, aiming to use the resulting space advantage to develop pieces and launch an attack.",
+        "For Black: Take on e4 at once: after 4.d4 Nxe4 5.d5 the knight goes back to e7 or b8, and once White regains the pawn with Nxe5, Black hits back with ...Ng6 or ...d6 and quick development.",
         "For White: In quieter lines (e.g., 4. d3), solidify the e4-pawn and aim for a more positional game with a slight, lasting space advantage.",
         "For Black: Focus on rapid development and piece activity to punish White's slightly passive 3. c3 before they can consolidate their ideal central structure."
       ],
@@ -79345,7 +79345,7 @@
       "eco_js": "Scotch Game: Scotch Gambit, Dubois Reti Defense"
     },
     "analysis_json": {
-      "description": "The Scotch Gambit, Dubois Réti Defense, is a sharp and aggressive opening where White sacrifices a central pawn to accelerate development and seize the initiative. This line leads to wide-open positions ripe with tactical possibilities, demanding accurate calculation from both sides. It is perfectly suited for dynamic players who enjoy attacking, are comfortable with gambits, and thrive in complex, double-edged situations.",
+      "description": "This position, also reached from the Two Knights Defence, arises when Black meets the Scotch Gambit with 4...Nf6, attacking e4 instead of holding the extra pawn with ...Bc5. White usually answers 5.e5, when 5...d5 6.Bb5 Ne4 7.Nxd4 regains the pawn in an open game, or 5.O-O, when 5...Nxe4 6.Re1 d5 7.Bxd5 Qxd5 8.Nc3 leads to sharp play on the open e-file; 5...Bc5 instead transposes to the Max Lange Attack. The play is open and tactical, with quick development counting for more than the pawn, so it suits dynamic players who enjoy calculating.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -79388,10 +79388,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Castle quickly, play Re1 to pressure the e5 pawn, and use superior development to launch an attack against Black's king, often before Black can consolidate.",
-        "Black: Defend carefully against White's initial threats, complete development, and aim to return the pawn at an opportune moment to neutralize the initiative or consolidate the material advantage for the endgame.",
-        "White: Use the e5 push to dislodge the f6 knight and open lines towards the kingside.",
-        "Black: Challenge White's central control with a timely ...d5 push, aiming to trade pieces and simplify into a favorable position."
+        "White: Play 5.e5 to drive the f6-knight away; after 5...d5 6.Bb5 Ne4 7.Nxd4 White regains the pawn and keeps a space edge from the e5-pawn.",
+        "White: Or castle with 5.O-O and use the open e-file: after 5...Nxe4 6.Re1 d5 7.Bxd5 Qxd5 8.Nc3 White hits the queen and the pinned e4-knight and gains time for an attack.",
+        "Black: Meet 5.e5 with the central counter ...d5, so the f6-knight can jump to e4 and Black's pieces develop with gain of time.",
+        "Black: Against 5.O-O, choose between 5...Nxe4, returning material later for a free game, and 5...Bc5, entering the sharp Max Lange Attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:06:41.592Z"
@@ -150743,7 +150743,7 @@
     "eco": "C20",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Parham Attack is a hyper-aggressive and somewhat unorthodox opening where White develops the queen on move 2 to create immediate threats against Black's weak f7-pawn. While considered dubious at the highest levels, it poses practical problems for the unprepared opponent, leading to sharp, tactical skirmishes right from the start. This opening is perfect for aggressive players who enjoy seizing the initiative and creating chaos, forcing Black to defend accurately from the outset.",
+      "description": "The Parham Attack brings White's queen out on move two to hit e5 and, with Bc4, to threaten mate on f7. With 3...g6 Black parries both threats and drives the queen away; after the usual 4.Qf3 the f7 threat returns, so Black blocks it with 4...Nf6 and then develops with gain of time (...Bg7, ...O-O, sometimes ...Nd4). The early queen sortie costs White tempi, so Black equalises easily, but the line sets traps for unprepared opponents and is a practical weapon in fast club games.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -150782,10 +150782,10 @@
         "Development vs. Initiative"
       ],
       "common_plans": [
-        "White: Retreat the queen to f3 to maintain pressure on f7, develop with Nf3 and d3, and prepare to attack the kingside.",
+        "White: Retreat the queen to f3 to renew the threat on f7, then develop with Ne2, Nbc3 and d3, since the queen now occupies the knight's usual f3 square.",
         "Black: Complete kingside development with ...Nf6, ...Bg7, and ...O-O, gaining tempi by attacking the white queen.",
-        "Black: Strike in the center with ...d5 to challenge White's setup and open lines for their pieces.",
-        "White: Consider long castling to use the kingside pawns in a direct assault on the fianchettoed Black king."
+        "Black: Strike in the centre with ...d5 to challenge White's set-up and open lines for their pieces.",
+        "White: Watch for ...Nd4, which hits both the queen on f3 and the c2-pawn, and keep the queen out of the knights' reach while completing development with d3, Nc3 and Be3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:46:01.866Z"

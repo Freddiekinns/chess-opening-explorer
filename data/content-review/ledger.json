@@ -12810,10 +12810,10 @@
     "notes": "Plan 1 routed the d2-knight through the f1-rook. Rewrote it. British spelling."
   },
   "r2q1rk1/2p1b1pp/p1n1bP2/1p1p4/4n3/2P2N2/PPBN1PPP/R1BQ1RK1 b - - 0 12": {
-    "reviewedAt": "2026-11-23",
-    "verdict": "needs-research",
-    "contentHash": "889077e7c8b9b1c8",
-    "notes": "Overview and plans 2-3 rewritten and accepted (plan 2 had a ...c5 break blocked by the c6-knight; overview was generic). Plan 1 (targets an e6-pawn that is a bishop; routes the d2-knight through the f1-rook) is still wrong: two rewrites were rejected (Nb3 has no kingside role; knights on d4 and c5 do not eye d5, and Re1 is blocked by the e4-knight), so the old text was restored and its references added to the skips file."
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "f47f5e921984471e",
+    "notes": "Plan 1 named an e6-pawn (e6 holds the bishop) and routed the d2-knight via f1, where the rook stands; now Re1 and Nd2-b3-d4 against e6 and d5. British spellings."
   },
   "r2q1rk1/2p1b1pp/p1n1b3/1p1pPp2/4n3/1NP2N2/PPB2PPP/R1BQ1RK1 b - - 1 12": {
     "reviewedAt": "2026-11-23",
@@ -20592,10 +20592,10 @@
     "notes": "British spelling only (neutralise, centre)."
   },
   "rnbqk1nr/ppp2ppp/4p3/3p4/1bPP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4": {
-    "reviewedAt": "2026-11-30",
-    "verdict": "ok",
-    "contentHash": "0c236cbdbd67c685",
-    "notes": "British spelling only (Defence, centre)."
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "a62e44d081788043",
+    "notes": "Plan 4 gave the minority attack as b4-b5 while Black's bishop stands on b4; now pushes the b-pawn once the bishop has left, or f3 and e4."
   },
   "rnb2rk1/p1p1qpp1/1p5p/3p4/3P4/4PN2/PP2BPPP/R2QK2R b KQ - 1 11": {
     "reviewedAt": "2026-11-30",
@@ -20622,10 +20622,10 @@
     "notes": "Plan 2 replaced vague f3/c5-square idea with Bd3, Nf3 and a4 against b5. Spelling only in the overview."
   },
   "rnbqkbnr/ppp1pppp/8/3p4/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq - 0 2": {
-    "reviewedAt": "2026-11-30",
+    "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "99ad9ab0546cfce2",
-    "notes": "Plan 3 was generic; now the concrete ways to meet 2...dxc4 (Qa4+, Na3xc4) and 2...d4 (e3, b4). British spellings elsewhere."
+    "contentHash": "2c2760f9fdbc9e1f",
+    "notes": "Plan 3 wrote Nxc4 without the ...dxc4 it answers, so the parser read an impossible capture; reworded as a knight recapture on c4."
   },
   "rnbqkbnr/ppp1pp1p/6p1/3p4/8/5NP1/PPPPPPBP/RNBQK2R b KQkq - 1 3": {
     "reviewedAt": "2026-11-30",
@@ -20634,10 +20634,10 @@
     "notes": "Plan 1 pushed an e4-e5 kingside attack that does not fit the double fianchetto; now the slow KIA or c4 Réti plans. British spellings."
   },
   "r1bq1rk1/pppp1ppp/1bn2n2/1B2p3/3PP3/2P2N2/PP3PPP/RNBQ1RK1 w - - 1 7": {
-    "reviewedAt": "2026-11-30",
+    "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "c4fe6bcc55982321",
-    "notes": "Plan 4 rerouted a b8-knight that is on c6; overview and plans 2-3 now give the real ideas (Bg5 pin, ...d6, ...h6, pressure on d4 and f2). British spellings."
+    "contentHash": "079bfcd2e3a251c4",
+    "notes": "Black plan named White's Bg5 as if Black played it; now \"meet the bishop pin on the f6-knight with ...h6\". Reviewer rejected a vaguer \"meet the pin\"; re-accepted."
   },
   "r1bqkbnr/pppp1ppp/8/8/2BpP3/8/PPP2PPP/RNBQK2R b KQkq - 1 5": {
     "reviewedAt": "2026-11-30",
@@ -20760,10 +20760,10 @@
     "notes": "Plan 1 assumed gxf4 and a g-file attack as the usual course; plan 2 had Black targeting light squares after giving up its light-squared bishop. Both rewritten (castle, Rf1 against f4; ...Bd6 supporting f4)."
   },
   "rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 1 1": {
-    "reviewedAt": "2026-11-30",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-06",
+    "verdict": "ok",
     "contentHash": "26f8c96146e982a2",
-    "notes": "Plan 1 had the KIA set-up controlling e5; now the knight heads for f4, eyeing d5 and e6. British spellings."
+    "notes": "Plan 1 is correct (Nf4 eyes d5 and e6); added to plan-fix-skips."
   },
   "rnbqkbnr/ppp1pppp/8/3p4/8/7N/PPPPPPPP/RNBQKB1R w KQkq - 0 2": {
     "reviewedAt": "2026-11-30",
@@ -20778,10 +20778,10 @@
     "notes": "Spelling only (centre)."
   },
   "rnbqkbnr/ppp2ppp/8/3pp3/5P2/6PN/PPPPP2P/RNBQKB1R b KQkq - 0 3": {
-    "reviewedAt": "2026-11-30",
+    "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "d200e971063ff5dd",
-    "notes": "Plan 1 combined an f-file attack with Rg1; now Nxf4 or Bg2 and castling with the rook aimed at f7. British spellings."
+    "contentHash": "c1721e71a9cb40ed",
+    "notes": "Nxf4 after 3...exf4 was not read by the parser; reworded as taking on f4 with the knight."
   },
   "rnb1kbnr/ppp1pppp/8/3q4/4N3/8/PPPP1PPP/R1BQKBNR w KQkq - 1 4": {
     "reviewedAt": "2026-11-30",
@@ -20796,10 +20796,10 @@
     "notes": "Plan 1 sent the knight to f2/f7, which the f-pawns occupy; now f4/f5, or f2/f7 once the f-pawn has moved. British spellings."
   },
   "r1bqkb1r/ppp2ppp/2np1n2/4p3/2P5/1PN1P3/P2P1PPP/R1BQKBNR w KQkq - 1 5": {
-    "reviewedAt": "2026-11-30",
+    "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "331949f6f3b665a7",
-    "notes": "Overview called the b2-bishop light-squared; plan 3 had d4 transposing to a Sicilian a tempo up; plan 4 invented a minority attack. All fixed. British spellings."
+    "contentHash": "9518af6946d1d2f7",
+    "notes": "Plan 4 (a Black plan) named White's a3 and b4 as if Black played them; now Black meets the expansion with ...a5."
   },
   "rnbqkbnr/pppppppp/8/8/8/P7/1PPPPPPP/RNBQKBNR b KQkq - 0 1": {
     "reviewedAt": "2026-11-30",
@@ -20820,10 +20820,10 @@
     "notes": "No change needed."
   },
   "rnbqkbnr/ppp1pp1p/6p1/8/3Pp3/2P2P2/PP4PP/RNBQKBNR b KQkq - 0 4": {
-    "reviewedAt": "2026-11-30",
+    "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "bb18ce8cea52e3cf",
-    "notes": "Plan 3 named the f3-square as a weakness with a pawn on it; now the dark squares and the e1-h4 diagonal. British spellings."
+    "contentHash": "21d6cc02f5bd3bc3",
+    "notes": "\"weaknesses left by f2-f3\" read as a move to play; now \"left by 1.f3\"."
   },
   "rnbqkbnr/ppppp1pp/8/8/4p3/2N2P2/PPPP2PP/R1BQKBNR b KQkq - 1 3": {
     "reviewedAt": "2026-11-30",
@@ -20994,10 +20994,10 @@
     "notes": "Overview said Black sacrifices the exchange to trap the bishop; in fact the a8-queen hits the h1-rook down the long diagonal. Plan 1 now names the ...Qxh1 threat. British spellings."
   },
   "rnbqkbnr/ppp2ppp/8/3p4/3p2P1/2P5/PP2PPBP/RNBQK1NR b KQkq - 0 4": {
-    "reviewedAt": "2026-11-30",
+    "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "e3a0630b1574dd5a",
-    "notes": "Plan 1 used an open g-file with the pawn still on g4 and castled queenside; now Qxd4/cxd4 or Nxc3 and the g2-bishop on d5 and b7."
+    "contentHash": "9760f20c9f82293a",
+    "notes": "Nxc3 placed before the ...dxc3 it answers; dxc3 missing its ... prefix."
   },
   "rnbqkbnr/pp2pppp/2p5/8/2p3P1/1P6/P2PPPBP/RNBQK1NR b KQkq - 0 4": {
     "reviewedAt": "2026-11-30",
@@ -21120,10 +21120,10 @@
     "notes": "Plan 2 put the bishop on e7 in a ...g6 structure; replaced with the ...Bg7 fianchetto and the brief's ...Nxd4, ...Bd7-c6 trades."
   },
   "r1bqk2r/pp1pppbp/2n3p1/8/2PNP1Q1/2N1B3/PP3PPP/R3KB1R b KQkq - 0 8": {
-    "reviewedAt": "2026-12-02",
-    "verdict": "fixed",
-    "contentHash": "2db4d9ccc20dd386",
-    "notes": "Description and plan 1 gave White the bishop pair and a compromised structure; 8...Nxd4 just regains the piece, both sides keep both bishops. Plan 4's 'structural weaknesses' made concrete as the d4 hole."
+    "reviewedAt": "2026-12-06",
+    "verdict": "ok",
+    "contentHash": "94d5d1e4b1028c97",
+    "notes": "Plan 4 is correct (d4 is a dark-square hole in the Maroczy); added to plan-fix-skips. Spelling only (centre, utilise, manoeuvring)."
   },
   "r1bqk2r/pp1p1pbp/6p1/4p3/2PnP3/2N1B3/PP3PPP/R2QKB1R w KQkq - 0 10": {
     "reviewedAt": "2026-12-02",
@@ -21144,10 +21144,10 @@
     "notes": ""
   },
   "r1bqk1nr/pppp1ppp/2n5/2b5/2B1P3/2Pp1N2/PP3PPP/RNBQK2R w KQkq - 0 6": {
-    "reviewedAt": "2026-12-02",
-    "verdict": "fixed",
-    "contentHash": "5e0247e7921e824c",
-    "notes": "Plan 2 said the d3-pawn restricts the c1-bishop and b1-knight; it blocks neither (it covers c2 and e2)."
+    "reviewedAt": "2026-12-06",
+    "verdict": "ok",
+    "contentHash": "487d4076093ab0f7",
+    "notes": "Plan 2 is correct (the d3-pawn covers c2 and e2); added to plan-fix-skips, parser cannot read squares a pawn covers. Spelling only (centre)."
   },
   "rnbqkbnr/ppp1pppp/8/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2": {
     "reviewedAt": "2026-12-02",

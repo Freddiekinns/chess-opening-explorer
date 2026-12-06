@@ -2839,7 +2839,7 @@
     "name": "French: 2.Nf3 d5 3.e5 c5",
     "scid": "C00j",
     "analysis_json": {
-      "description": "This variation represents Black's most principled and immediate challenge to White's Advance-style setup. By striking with ...c5, Black immediately contests the center and aims to undermine White's pawn on e5, leading to a strategically rich and dynamic game. This opening is well-suited for proactive players who enjoy fighting for the initiative and excel at understanding the nuances of pawn breaks and central tension.",
+      "description": "After 2.Nf3 d5 3.e5 c5 White has an Advance French structure but has not yet committed the d-pawn. 4.d4 transposes to the main Advance Variation, where Black piles up on d4 with ...Nc6 and ...Qb6; 4.b4 is the Wing Gambit, offering a pawn to deflect the c5-pawn from the centre, and 4.c3 keeps d4 in reserve. Black follows the usual French plan: pressure on d4, the ...f6 break against e5, and a solution for the c8-bishop shut in behind e6. It suits players who enjoy fighting over a fixed pawn chain.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -2879,8 +2879,8 @@
         "Queenside Pressure vs. Kingside Space"
       ],
       "common_plans": [
-        "Black: Attack the d4-square with ...Nc6 and ...Qb6, prepare the ...f6 pawn break, and develop the light-squared bishop via the queenside.",
-        "White: Solidify the center with c3 and d4, control the d4-square, and use the space advantage to prepare a kingside attack."
+        "Black: Pile up on d4 with ...Nc6 and ...Qb6 once White plays d4, prepare the ...f6 break against e5, and free the c8-bishop via d7 or with ...b6 and ...Ba6.",
+        "White: Transpose to the Advance with c3 and d4, or try the Wing Gambit 4.b4 to deflect the c5-pawn, then use the space from e5 to prepare a kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:39:14.372Z"
@@ -7154,7 +7154,7 @@
     "name": "French: Advance, 5.Nf3 Qb6",
     "scid": "C02r",
     "analysis_json": {
-      "description": "This is a primary and combative line in the French Advance, where Black immediately challenges White's central pawn on d4 with the queen. The game becomes a tense, strategic struggle defined by White's space advantage versus Black's counter-attacking pressure on the queenside and center. It suits players who are comfortable maneuvering in cramped positions and excel at creating concrete threats to undermine the opponent's structure.",
+      "description": "This is a primary and combative line in the French Advance, where Black immediately challenges White's central pawn on d4 with the queen. The game becomes a tense, strategic struggle defined by White's space advantage versus Black's counter-attacking pressure on the queenside and centre. It suits players who are comfortable manoeuvring in cramped positions and excel at creating concrete threats to undermine the opponent's structure.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -7196,8 +7196,8 @@
         "The f6-pawn break"
       ],
       "common_plans": [
-        "White: Solidify the center with moves like Be3, complete development, and use the space advantage to prepare a kingside attack.",
-        "Black: Increase pressure on d4, execute the ...f6 pawn break to challenge the center, and create counterplay on the queenside, often targeting the b2 pawn."
+        "White: Hold d4 with Be2 and O-O, or play a3 and b4 to gain queenside space; Bd3 instead offers the d4-pawn in the Milner-Barry Gambit. In the long run, use the space from e5 for a kingside attack.",
+        "Black: Increase pressure on d4, execute the ...f6 pawn break to challenge the centre, and create counterplay on the queenside, often targeting the b2 pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:01:22.502Z"
@@ -34985,7 +34985,7 @@
     "name": "Danish Gambit: Accepted, 4.Bc4",
     "scid": "C21",
     "analysis_json": {
-      "description": "The Danish Gambit is a quintessential romantic opening, embodying the spirit of attack over material. White sacrifices one or two pawns to achieve a massive lead in development, unleashing both bishops to create immediate and dangerous threats against the Black king. This opening is perfect for aggressive, tactical players who thrive on initiative and are comfortable navigating sharp, open positions where every tempo counts.",
+      "description": "The Danish Gambit is a quintessential romantic opening, embodying the spirit of attack over material. White sacrifices one or two pawns to achieve a massive lead in development: after 4...cxb2 5.Bxb2 both bishops rake Black's kingside, the c4-bishop aiming at f7 and the b2-bishop at g7. Black's most reliable answer is to take the material and give some back with ...d5 at the right moment, reaching an equal endgame. This opening is perfect for aggressive, tactical players who thrive on initiative and are comfortable navigating sharp, open positions where every tempo counts.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -35027,9 +35027,9 @@
       ],
       "common_plans": [
         "For White, develop rapidly with Nc3 and O-O, using the two powerful bishops to attack Black's kingside, especially the f7-pawn.",
-        "For White, prevent Black from consolidating by maintaining constant pressure and seeking tactical opportunities.",
-        "For Black, carefully accept the material and then focus on rapid development to counter White's initiative.",
-        "For Black, prepare to return a pawn with a timely ...d5 to blunt the attack and simplify into a favorable endgame."
+        "For White, after 4...cxb2 5.Bxb2 bring the knights to c3 and f3, castle, and put the rooks on the central files (the d-file is already half-open), looking for e4-e5 or a sacrifice on f7 before Black is fully developed.",
+        "For Black, take the second pawn with 4...cxb2 and develop carefully, watching f7 and the long diagonal towards g7, so that the extra material can tell later.",
+        "For Black, return material with ...d5 at the right moment (as in 4...cxb2 5.Bxb2 d5 6.Bxd5 Nf6 7.Bxf7+ Kxf7 8.Qxd8 Bb4+), opening lines for development and heading for an equal endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T00:01:24.898Z"
@@ -49703,10 +49703,10 @@
         "The central pawn break (...d5)"
       ],
       "common_plans": [
-        "White aims to complete development, control the center with d4, and use the semi-open f-file for a kingside attack.",
-        "Black focuses on solidifying the center, completing development (...Nf6, ...Be7, ...0-0), and preparing the ...d5 pawn break to challenge White's central control.",
-        "White may play fxe5 to open the position, after which Black recaptures with ...dxe5, leading to a fight for the open d-file and e4-square.",
-        "Black often seeks to neutralize White's pressure on the f-file and may later target White's king, which can be exposed due to the f4-pawn advance."
+        "White: Develop with Bc4 or Bb5 (pinning the c6-knight), Nc3 and O-O, and build a centre with d3 or d4; after fxe5 dxe5 the half-open f-file points at f7.",
+        "Black focuses on solidifying the centre, completing development (...Nf6, ...Be7, ...O-O), and preparing the ...d5 pawn break to challenge White's central control.",
+        "White may play fxe5 to open the f-file, after which Black recaptures with ...dxe5; White aims Bc4 and the rooks at f7, while Black uses the a7-g1 diagonal against White's king with ...Bc5.",
+        "Black: Develop actively with ...Nf6 and ...Bg4, pinning the f3-knight against the queen, and use the a7-g1 diagonal, weakened by f4, against White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:07:57.413Z"

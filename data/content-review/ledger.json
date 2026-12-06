@@ -20436,10 +20436,10 @@
     "notes": "British spelling only (centre)."
   },
   "rnbqkbnr/pppppp1p/8/6p1/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 2": {
-    "reviewedAt": "2026-11-30",
+    "reviewedAt": "2026-12-06",
     "verdict": "ok",
-    "contentHash": "d0ef2f6cdbd22c11",
-    "notes": "British spelling only (characterised)."
+    "contentHash": "9907aab3be43c19f",
+    "notes": ""
   },
   "rn1qkbnr/ppp1pppp/8/3p4/2P3b1/8/PP1PPPBP/RNBQK1NR b KQkq - 0 3": {
     "reviewedAt": "2026-11-30",
@@ -21290,8 +21290,8 @@
   "rn1qkb1r/pb1p1ppp/1p2pn2/2p5/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 b kq - 1 6": {
     "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "e68bf4fabcaeff6d",
-    "notes": "Plans were generic; now d4 and Qxd4-style recapture, e4, Rd1, b3/Bb2 for White, and the ...Be7, ...d6, ...a6, ...Nbd7 set-up for Black. British spellings."
+    "contentHash": "5ad050e98f817e57",
+    "notes": "Follow-up to batch 2026-12-06-1: plan 1 wrote ...cxd4 before the d4 it answers, which the parser drew as impossible; reworded."
   },
   "rn1qk2r/pb1pbppp/1p2pn2/2p5/2P5/2N2NP1/PP1PPPBP/R1BQR1K1 b kq - 3 7": {
     "reviewedAt": "2026-12-06",
@@ -21314,8 +21314,8 @@
   "r1bqkb1r/ppp2ppp/4pn2/8/3P4/3B1N2/PPP2PPP/R1BQK2R b KQkq - 1 7": {
     "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "aa505bdb05152aa8",
-    "notes": "Description claimed exchanging on e4 frees the c8-bishop (e6 still blocks it); plan 1 proposed a queenside minority attack with b4, which does not fit this structure. Now O-O, Qe2, Bg5/Bf4 and dxc5 or c3 against ...c5. 0-0 to O-O; British spellings."
+    "contentHash": "63ebc3fe7fe68baf",
+    "notes": "Follow-up to batch 2026-12-06-1: dxc5 in plan 1 reworded as \"taking on c5\" for the parser."
   },
   "r1bqkb1r/ppp2ppp/4pn2/6B1/3P4/5N2/PPP2PPP/R2QKB1R b KQkq - 1 7": {
     "reviewedAt": "2026-12-06",
@@ -21326,13 +21326,67 @@
   "rnb1k1nr/ppq2ppp/4p3/2ppP3/3P2Q1/P1P5/2P2PPP/R1B1KBNR b KQkq - 2 7": {
     "reviewedAt": "2026-12-06",
     "verdict": "fixed",
-    "contentHash": "6a76dd8bf72ddfb8",
-    "notes": "Plan 1 had White pressuring its own d4-pawn and an h4-h5 attack; plan 2 had Black castling kingside after giving up g7. Now the Poisoned Pawn (Qxg7, Qxh7, Ne2, f4, passed h-pawn) and ...f5 gaining time, ...Rg8, ...cxd4, ...O-O-O. Reviewer rejected \"...f5 covers g7\"; reworded and re-accepted."
+    "contentHash": "4f4f6e2592f84f0f",
+    "notes": "Follow-up to batch 2026-12-06-1: \"...Rg8 after Qxg7\" reworded as \"once White has taken on g7\" for the parser."
   },
   "r1bq1b1r/ppp2kpp/2n5/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R b KQ - 1 7": {
     "reviewedAt": "2026-12-06",
     "verdict": "fixed",
     "contentHash": "30e1e2497846e4f1",
     "notes": "Plan 1 had White castling queenside and using the h-pawn; now the main idea after 7...Ke6: Nc3 against the pinned d5-knight and d4. British spellings."
+  },
+  "rnbqkbnr/pp2pppp/2p5/3p4/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "ea1b8c9669dae5c8",
+    "notes": "Plan 2 had Black playing ...Nc6 with the c6-pawn still there; plans 1 and 3 kept pressure on f7 while the bishop is attacked and gave only Bb3. Now 3.exd5 cxd5 4.Bb5+ or Bb3, ...Nc6 after ...cxd5, and 3.Bb3 as the Schaeffer Gambit. British spellings."
+  },
+  "rnbqkbnr/pp2pppp/2p5/3p4/4P3/1B6/PPPP1PPP/RNBQK1NR b KQkq - 1 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "f642e4f22a0ab9b2",
+    "notes": "0-0 written for O-O; British spellings."
+  },
+  "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 1 2": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "ok",
+    "contentHash": "97847d3ac1071f22",
+    "notes": "Spelling only (Defence, centre)."
+  },
+  "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "ok",
+    "contentHash": "1738599ea2ca437e",
+    "notes": "Spelling only (Defence, centre)."
+  },
+  "r1bqkb1r/pppp1ppp/2n5/8/2Bpn3/2N2N2/PPP2PPP/R1BQ1RK1 b kq - 1 6": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "5f0d6cda862c0591",
+    "notes": "Plan 1 called the d-file open (Black's d7-pawn is there); now the main line 7.Bxf7+ Kxf7 8.Qd5+, Re1 and Bg5 on the open e-file. British spellings."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/3Pp3/2P1P3/2N2N1P/PP3PP1/R1BQKB1R b KQ - 0 7": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "5f9fdcb7f41214e2",
+    "notes": "Overview called the line a hallmark of the Mar del Plata (that is 7.O-O Nc6 8.d5); plan 3 rerouted the c3-knight to d2, which it cannot reach; plan 2 suggested ...Nh7. Now h3 against ...Ng4/...Bg4 with g4 in reserve, ...Nh5/...Ne8/...Nd7 before ...f5, and Nf3-d2. British spellings."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQ1RK1 w - - 2 8": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "ok",
+    "contentHash": "be32acf2f0b2cac8",
+    "notes": "Spelling only (centre, neutralise)."
+  },
+  "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "4451f5e32a803b74",
+    "notes": "Plan 1 gave Black an isolated queen's pawn, which this line does not produce; now 3.cxd5 Nxd5 4.e4 Nf6 5.Nc3 (or 4.Nf3) and a broad centre."
+  },
+  "rnbqk1nr/ppp1ppbp/3p2p1/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "c39fcb724426ecf0",
+    "notes": "Plan 2 had the g7-bishop \"creating pins\" from the long diagonal; now pressure on d4 backed by ...c5 or ...e5 and ...Nc6. British spellings."
   }
 }

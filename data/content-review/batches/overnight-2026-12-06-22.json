@@ -1,0 +1,83 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-06",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/pp1ppppp/2p5/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+      "name": "Queen's Pawn: 1...c6",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 gave c4 as if it were Black's move (unreadable reference); reworded around a Slav set-up.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pppppppp/5n2/4P3/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2",
+      "name": "Alekhine: 2.e5",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 named ...Nb6 with the knight move to d5 in words, so the reference could not be placed; now ...Nd5, retreating to b6 when the c-pawn attacks it.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/8/3p4/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 0 4",
+      "name": "Caro-Kann: Exchange, 3...cxd5",
+      "eco": "B13",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 3 gave White's c3 as a move inside Black's plan; reworded as a pawn on c3.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pp1ppppp/8/8/3pP3/2P5/PP3PPP/RNBQKBNR b KQkq - 0 3",
+      "name": "Sicilian Defense: Smith-Morra Gambit",
+      "eco": "B21",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 3 listed Rd1 and Rc1 as moves, which need castling, a knight and the c1-bishop moved first; now the queen on e2 and the rooks on the c- and d-files.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/8/8/3QP3/8/PPP2PPP/RNB1KB1R b KQkq - 0 5",
+      "name": "Scotch Game: Lolli Variation",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 wrote ...Ne7-c6 for a knight still on g8; now ...Ne7 heading for c6. Plan 4 said trades ease White's space advantage; now ease Black's game. British spelling (centralises).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 5 4",
+      "name": "Giuoco Piano: 4.O-O",
+      "eco": "C50",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 4 named White's b4 and d4 as moves inside Black's plan; now White's b- and d-pawn advances. British spelling (emphasises, prioritises).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4",
+      "name": "Slav: 3.Nc3 Nf6",
+      "eco": "D10",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 3 wrote Bxc4 without the earlier moves the parser needs; now regains the pawn on c4 with e3 and the f1-bishop.",
+      "severity": "format"
+    }
+  ]
+}

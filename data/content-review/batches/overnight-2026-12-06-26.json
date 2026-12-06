@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-06",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/ppp2ppp/4p3/3pP3/8/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "French: 2.Nf3 d5 3.e5",
+      "eco": "C00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White controlling f4 to stop ...f6, which does not follow; now e5 kept protected by d4, Bf4 and the f3-knight against the ...f6 break. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pppppppp/2n5/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 1 2",
+      "name": "Mikenas Defense",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said it transposes to the English Defence; now the Chigorin, the Nimzowitsch Defence after 2.e4, or Dutch-style structures. Plan 3 used the c-pawn, which the c6-knight blocks; now piece pressure on d4. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/4p3/8/8/5N2/PPPPPPPP/RNBQKB1R w KQkq - 0 2",
+      "name": "Zukertort Opening: Queen's Gambit Invitation",
+      "eco": "A04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 vague; now ...d5, ...Nf6, ...Be7, ...O-O with ...c5 or ...b6 and ...Bb7. British spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/ppp2ppp/2np4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 1 4",
+      "name": "Philidor Defense: 3...Nc6",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said dxe5 gains space; it trades queens (4.dxe5 dxe5 5.Qxd8+ Kxd8) and costs Black castling. Now also 4.Bb5 (a real pin) and 4.d5. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/ppp2ppp/2np4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+      "name": "Scotch: 3...d6",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Same position as the Philidor 3...Nc6: plan 1 said dxe5 plays on a space advantage; now the queen trade that costs Black castling, or 4.Bb5. Plan 4 proposed a dubious ...f5; now ...exd4 and pressure on e4. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp1p1ppp/4p3/2p5/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
+      "name": "French Defense: Franco-Sicilian Defense",
+      "eco": "C00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 (...b5 and ...d6 undermining the centre) did not fit the position; now the Benoni-type structure after 3.d5 and the Open Sicilian after 3.Nf3. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppppppbp/5np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq - 0 4",
+      "name": "King's Indian Defense: Normal Variation",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 called White's queenside expansion a pawn majority aiming for a passed pawn; now b4 and c5 to open the c-file. British spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kbnr/ppp1pppp/8/3q4/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3",
+      "name": "Scandinavian: 2...Qxd5 3.d4",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called d4 with c4 a Maroczy Bind (a Sicilian structure); label removed.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3P4/4PN2/PPP2PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Queen's Pawn Game",
+      "eco": "D02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": "Spelling only (manoeuvring, memorising, neutralise)."
+    },
+    {
+      "fen": "rnbqkbnr/ppp1pppp/8/3p4/8/5NP1/PPPPPP1P/RNBQKB1R b KQkq - 1 2",
+      "name": "King's Indian Attack, 1. g3",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 proposed f4-f5 with the knight on f3; now the e4 break after d3 and Nbd2, then h4-h5 and the knight via f1 once the pawn reaches e5. British spelling.",
+      "severity": "minor"
+    }
+  ]
+}

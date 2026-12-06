@@ -130,7 +130,7 @@
       "icsbot": "Vienna Variation, BDG "
     },
     "analysis_json": {
-      "description": "The Blackmar-Diemer Gambit is a fiercely aggressive and tactical opening where White sacrifices a pawn on the second move to seize the initiative and launch a rapid attack. It leads to wide-open positions where White aims for a quick checkmate by developing pieces at maximum speed, often targeting the f7 square. This opening is perfect for daring, attacking players who thrive on tactical complications and are willing to risk everything for a decisive result.",
+      "description": "In the Blackmar-Diemer Gambit White offers the e-pawn and follows up with 4.f3, striking at Black's extra pawn on e4. After 4...exf3 5.Nxf3 White is a pawn down but ahead in development, with a half-open f-file and attacking chances built on Bd3 or Bc4, castling short and ideas such as Qe1-h4 against h7. Black chooses among the Euwe (5...e6), Teichmann (5...Bg4), Ziegler (5...c6) and Bogoljubov (5...g6) defences, and with accurate play consolidates and keeps an edge. It suits daring attacking players and scores well below master level.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -173,9 +173,9 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Play f3 to support the e4 pawn, develop with Bc4 and Nf3, castle short, and launch a direct assault on Black's kingside, often with sacrifices.",
-        "Black: Accept the pawn, develop cautiously to neutralize White's initiative, challenge White's center with moves like ...c5 or ...e6, and aim to consolidate the material advantage for the endgame.",
-        "White: Control the center and use open e and f-files to create threats against the uncastled or newly castled Black king.",
+        "White: Play 4.f3 to strike at the e4-pawn; after 4...exf3 5.Nxf3 develop with Bd3 or Bc4, castle short and use the half-open f-file for a kingside attack, often with sacrifices.",
+        "Black: Accept the pawn, develop cautiously to neutralise White's initiative, challenge White's centre with moves like ...c5 or ...e6, and aim to consolidate the material advantage for the endgame.",
+        "White: Bring the queen to h4 via e1 and aim the pieces at h7 and f7, using the half-open e- and f-files against Black's king.",
         "Black: Trade pieces to relieve the pressure and simplify into a winning endgame with the extra pawn."
       ],
       "version": "1.0",
@@ -3302,7 +3302,7 @@
     "name": "Blackmar-Diemer: 3...dxe4",
     "scid": "D00t",
     "analysis_json": {
-      "description": "The Blackmar-Diemer Gambit is a fiercely aggressive and tactical opening where White sacrifices a central pawn for a powerful initiative and rapid development. The goal is to launch a swift attack against the Black king, often involving open files and piece sacrifices. This opening is perfect for daring, attacking players who thrive in sharp, complex positions and are willing to take calculated risks for the chance of a brilliant victory.",
+      "description": "This is the Blackmar-Diemer Gambit, reached here by the move order 2.Nc3 Nf6 3.e4 dxe4. White has given the e-pawn and normally continues 4.f3 to strike at Black's extra pawn on e4; after 4...exf3 5.Nxf3 White is a pawn down but ahead in development, with a half-open f-file and attacking chances against Black's king. With careful defence Black can consolidate and keep the extra pawn, so the gambit suits daring attacking players who are willing to take calculated risks.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -3346,10 +3346,10 @@
         "Initiative"
       ],
       "common_plans": [
-        "For White: Rapidly develop pieces (Nf3, Bc4), castle quickly, and use the open f-file to launch a direct attack on Black's kingside, often targeting the f7 pawn.",
-        "For White: Sacrifice additional material to maintain momentum and prevent Black from consolidating their extra pawn.",
-        "For Black: Accept the gambit, carefully consolidate the position with moves like ...e6 and ...Be7, and neutralize White's initiative through exchanges.",
-        "For Black: Survive the initial onslaught and leverage the extra pawn in the middlegame or endgame, often by counter-attacking in the center."
+        "For White: Play f3 to challenge the e4-pawn, recapture with Nxf3 after ...exf3, then develop with Bd3 or Bc4, castle quickly and use the half-open f-file against f7.",
+        "For White: Keep up the pressure rather than rush to regain the pawn: Bg5, Ne5 and the queen manoeuvre Qe1-h4 are typical ways to build an attack before Black can consolidate.",
+        "For Black: Accept the gambit, carefully consolidate the position with moves like ...e6 and ...Be7, and neutralise White's initiative through exchanges.",
+        "For Black: Survive the initial onslaught and leverage the extra pawn in the middlegame or endgame, often by counter-attacking in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:14:35.477Z"

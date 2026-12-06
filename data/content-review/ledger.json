@@ -21274,5 +21274,65 @@
     "verdict": "ok",
     "contentHash": "d3480752757d5b01",
     "notes": ""
+  },
+  "rnbqkbnr/ppp2ppp/8/3Pp3/8/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "c66606058398c4e8",
+    "notes": "Plans 1-2 were vague (\"open files\", d3/f3 against the e-pawn); now concrete: ...e4 driving the knight, ...Nf6/...Bd6/...O-O, and 4.Qe2 with d3 after 3...e4. British spellings."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P1P3/2N2N2/PP1P1PPP/R1BQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "cc4ad455da465706",
+    "notes": "Plan 1 had a kingside attack with f2-f4 while the f3-knight blocks the pawn; plan 4 said ...d6 fights for c5. Now d5 grip, d3, f4 once the knight moves; ...Bb4 with ...Bxc3, or ...Bc5 and ...d6 with a knight to d4. Reviewer rejected a ...Bb4 pin claim (d2 blocks); removed. British spellings."
+  },
+  "rn1qkb1r/pb1p1ppp/1p2pn2/2p5/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 b kq - 1 6": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "e68bf4fabcaeff6d",
+    "notes": "Plans were generic; now d4 and Qxd4-style recapture, e4, Rd1, b3/Bb2 for White, and the ...Be7, ...d6, ...a6, ...Nbd7 set-up for Black. British spellings."
+  },
+  "rn1qk2r/pb1pbppp/1p2pn2/2p5/2P5/2N2NP1/PP1PPPBP/R1BQR1K1 b kq - 3 7": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "6fffdb43dab24727",
+    "notes": "Plan 1 now gives the 7.Re1 idea concretely: e4 then d4 (7...d6 8.e4 a6 9.d4). British spellings."
+  },
+  "rnbqkbnr/pp3ppp/4p3/2ppP3/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "e1790c275a40814f",
+    "notes": "Plan 1 said White solidifies d4, which is the c3 Advance, not the 4.Nf3 Nimzowitsch idea of giving up d4 for development and holding e5. British spellings."
+  },
+  "r1bqkbnr/pppn1ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "d25fa1624d8f72e2",
+    "notes": "0-0 written for O-O; American spellings converted."
+  },
+  "r1bqkb1r/ppp2ppp/4pn2/8/3P4/3B1N2/PPP2PPP/R1BQK2R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "aa505bdb05152aa8",
+    "notes": "Description claimed exchanging on e4 frees the c8-bishop (e6 still blocks it); plan 1 proposed a queenside minority attack with b4, which does not fit this structure. Now O-O, Qe2, Bg5/Bf4 and dxc5 or c3 against ...c5. 0-0 to O-O; British spellings."
+  },
+  "r1bqkb1r/ppp2ppp/4pn2/6B1/3P4/5N2/PPP2PPP/R2QKB1R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "cd1d4923eab08bc0",
+    "notes": "0-0 and 0-0-0 written for O-O and O-O-O; British spellings."
+  },
+  "rnb1k1nr/ppq2ppp/4p3/2ppP3/3P2Q1/P1P5/2P2PPP/R1B1KBNR b KQkq - 2 7": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "6a76dd8bf72ddfb8",
+    "notes": "Plan 1 had White pressuring its own d4-pawn and an h4-h5 attack; plan 2 had Black castling kingside after giving up g7. Now the Poisoned Pawn (Qxg7, Qxh7, Ne2, f4, passed h-pawn) and ...f5 gaining time, ...Rg8, ...cxd4, ...O-O-O. Reviewer rejected \"...f5 covers g7\"; reworded and re-accepted."
+  },
+  "r1bq1b1r/ppp2kpp/2n5/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R b KQ - 1 7": {
+    "reviewedAt": "2026-12-06",
+    "verdict": "fixed",
+    "contentHash": "30e1e2497846e4f1",
+    "notes": "Plan 1 had White castling queenside and using the h-pawn; now the main idea after 7...Ke6: Nc3 against the pinned d5-knight and d4. British spellings."
   }
 }

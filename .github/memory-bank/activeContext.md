@@ -1,38 +1,35 @@
 # Active Context
 
-**Date:** 2026-11-01
+**Date:** 2026-12-04
 
-## Current Task: #205, rank by your level (merged #216; #219 open)
+## Current Task: PR #268 — phone breadcrumb links, and plan routes in words
 
-Plan: `docs/superpowers/plans/2026-10-29-level-ranking.md`, Phase 3, on
-`feat/your-level`. `hooks/useMyLevel.ts` is the saved band, live across
-components and tabs; its setter tracks `band_select` with a surface. Discover
-gets a "Your level" facet (first, divided off, outside Clear filters and the
-URL) and "Popular with intermediate players". Search takes `?band=` on both
-halves (`searchService.gamesFor`, `NameIndex.search(q, gamesOf)`, a slice per
-band) with a "Ranked for intermediate players · Change" line on all three
-surfaces. Saved Masters ranks as All. Owner's call (2026-11-01, reversing
-ranges-only): levels are named Beginner/Intermediate/Advanced/Expert everywhere,
-the Lichess range beside the name in the menu (heading "Lichess rating") and in
-the note by the count, so chess.com players pick by name. The words name players
-only: the Difficulty facet is retired (#206), `?level=` is ignored. Not built:
-setting the level from Analyse (#205 step 2), the rating input, the rest of #206
-(Theory: Light/Moderate/Heavy; scores well at your level). Stacked on it,
-`feat/level-words-search`: a level word in a query ranks by that band instead of
-filtering on the LLM tag ("openings for beginners" = Discover's list). Next:
-review `data/popularity-2026-10` when October lands, then Task 3c.
+Two fixes from two sessions in one PR (`fix/mobile-breadcrumb-links`).
 
-## Previous Task: #208, progressive content review
+- **Breadcrumb**: the collapsed phone breadcrumb's crumbs are links, so
+  Googlebot (which renders the phone tree) sees links up the opening tree; the
+  chevron alone toggles. `seo-crawl-graph` skill notes the ≤767px check.
+- **Plan routes in words**: "Reroute the knight from f6 to d7 and then to b6 or
+  c5" (Najdorf, Opocensky Modern Line) was four squares, f6 ringed with the
+  pieces controlling it and no arrow. `lib/planReferences.ts` now reads "[piece]
+  from X to Y (then to Z) (or W)" through the same `routeFor` check as
+  `Nf6-d7-b6`; a route followed by "via" stays text. Over 41,062 plans: 178 new
+  routes (127 now, 51 later), 33 matched phrases stay text, invalid unchanged
+  at 50. Runbook: `tools/content-review/README.md`.
+- Two sessions shared one checkout here and one switched branches under the
+  other. Give a second session its own worktree.
 
-Pages now have a review record: `data/content-review/ledger.json`, keyed by FEN,
-with the date, a verdict and a hash of the description and plans. A page is due
-again when its text changes or after 12 months. Seeded with the 105
-brief-audited roots (2026-10-11). Batch 2026-11-01: PostHog views since
-2026-09-24 (142 paths, 132 pages), top 50 by people reviewed, 17 fixed in
-`api/data/eco/` (mostly bishop colours and pieces that aren't there; three
-misread positions). 76 visited pages still due. Runbook:
-`tools/content-review/README.md`. #208 stays open; #188 should export the
-viewed-pages list so step 1 stops needing Chrome.
+## Previous Task: land the plans work on `main` (#235, merged 2026-12-04)
 
-Standing: revisit analytics late Nov 2026 with six weeks of the new events;
-search ranking and the video pipeline are paused until then (`archive.md`).
+#235 merged with a merge commit so `overnight/233-plan-references` keeps merging
+`origin/main` cleanly. Merge the routine's draft PR with a merge commit too,
+never squash: `tools/content-review/README.md` → Overnight routine. Monthly
+review #262 conflicts with 228 in four ECO files and `ledger.json`: redo it on
+`main`. Left for issues from the pre-merge review: tag → plan link, faint
+arrows, out-of-turn drawing. Detail: `archive.md` (2026-12-03, 12-04).
+
+Running `plan-check` or `build:vercel` locally rewrites tracked files
+(`plan-check-summary.md`, sitemaps, `family-coverage-report.json`); restore them
+before committing.
+
+Standing: search ranking stays paused until the analytics review (`archive.md`).

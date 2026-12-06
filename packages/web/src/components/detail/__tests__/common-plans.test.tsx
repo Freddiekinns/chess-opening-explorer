@@ -23,7 +23,7 @@ describe('CommonPlans', () => {
     // Side labels for white, black, and shared plans
     expect(screen.getByText('White')).toBeInTheDocument();
     expect(screen.getByText('Black')).toBeInTheDocument();
-    expect(screen.getByText('Both')).toBeInTheDocument();
+    expect(screen.getByText('Both sides')).toBeInTheDocument();
   });
 
   test('mobileGroups layout groups by side and collapses beyond three plans', async () => {
@@ -58,7 +58,7 @@ describe('CommonPlans', () => {
     expect(screen.queryByText('Keep queens on the board')).not.toBeInTheDocument();
   });
 
-  test('byColour layout stacks White, then Black, then Shared', () => {
+  test('byColour layout stacks White, then Black, then Both sides, with no count of its plans', () => {
     render(
       <CommonPlans
         layout="byColour"
@@ -71,7 +71,8 @@ describe('CommonPlans', () => {
       />
     );
 
-    const labels = ['White', 'Black', 'Shared'].map((name) => screen.getByText(name));
+    const labels = ['White', 'Black', 'Both sides'].map((name) => screen.getByText(name));
+    expect(screen.queryByText(/^d+ plans?$/)).toBeNull();
     expect(
       labels[0].compareDocumentPosition(labels[1]) & Node.DOCUMENT_POSITION_FOLLOWING
     ).toBeTruthy();

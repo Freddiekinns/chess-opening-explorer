@@ -90,6 +90,16 @@ install — run `npm ci` before committing, or rely on CI, which runs lint and
   `metadata` pair is an error, never a clean tree. Reasoning and the full
   triage: `docs/reviews/2026-08-28-dependency-security-scanning.md`.
 
+- **`sqlite3` is a devDependency because nothing in production loads it.** Only
+  `tools/video-pipeline` requires it; the API reads the JSON it exports. It sat
+  in `dependencies` until 2026-12-04, which put its install-time build chain
+  (`tar` via its source-build fallback and `node-gyp`) in the production audit.
+  Every fix for that round of `tar` advisories was in `tar` 8, a rewrite that
+  drops `sync: true` and stream piping — both call sites use them — while
+  `sqlite3` and `node-gyp` still pin `^7`, so neither an upgrade nor an override
+  existed. CI, the video-refresh Action and Vercel all install devDependencies,
+  so nothing lost it. Don't move it back unless the API starts requiring it.
+
 - **Never spawn `npm` by name from a build script.** npm is `npm.cmd` on
   Windows, a batch shim: `execFileSync('npm', …)` throws ENOENT, and naming
   `npm.cmd` explicitly is no better because Node refuses to `execFile` a `.cmd`
@@ -154,6 +164,14 @@ install — run `npm ci` before committing, or rely on CI, which runs lint and
   that vanishes is not a test that fails. Compare per-file test counts against
   `main`, not the total. Full triage:
   `docs/reviews/2026-08-29-dependabot-triage.md`.
+
+- **Merge the batch one PR at a time, and redo a conflicted bump yourself.**
+  Each merge moves the lockfile, so update the next PR from `main` and let CI
+  rerun before merging it. A remote session cannot steer Dependabot: the GitHub
+  tool garbles `@`-mentions, so `@dependabot rebase` and `recreate` never
+  arrive. Once a PR's lockfile conflicts, make the same bump on your own branch
+  with npm 11, check the diff matches Dependabot's, open it as a new PR, and
+  close the old one as superseded (#254 replaced #240).
 
 - **Closing a Dependabot PR suppresses only the version you closed**, so a
   package blocked on tracked work returns on its next release — #76 came back as

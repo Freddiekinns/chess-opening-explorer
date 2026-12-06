@@ -192,9 +192,109 @@
   border-color: var(--accent-a30);
 }
 
-/* byColour: plans read as prose under the side label, with no card around them. */
+/* byColour: the longest prose on the page, at the size and measure of body
+   reading text and at full strength. A hairline separates two plans in one card. */
 .byColourPlan {
   margin: 0;
+  opacity: 1;
+  max-width: 65ch;
+  font-size: var(--text-md);
+  line-height: 1.65;
+}
+
+.byColourPlan + .byColourPlan {
+  border-top: 1px solid var(--border-default);
+  padding-top: var(--space-3);
+}
+
+/* Desktop: each side in a card, boxed and titled like Master games above it,
+   with the swatch the result bars use for that side beside the title. */
+.sideCard {
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+}
+
+.sideCard.white {
+  --side-colour: var(--color-result-white);
+}
+
+.sideCard.black {
+  --side-colour: var(--color-result-black);
+}
+
+.sideCard.general {
+  --side-colour: var(--color-result-draw);
+}
+
+.sideCardHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4) var(--space-2);
+}
+
+.sideCardTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-family-headline);
+  font-size: var(--text-md);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.sideCardTitle::before {
+  content: '';
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--side-colour);
+}
+
+.sideCardBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-1) var(--space-4) var(--space-4);
+}
+
+/* Phone: each side's group, keyed the way the result bars are: a rule down its left
+   and a swatch by its label, cream for White, amber for Black, grey for both. */
+.sideGroup {
+  border-left: 2px solid var(--side-colour);
+  padding-left: var(--space-4);
+}
+
+.sideGroup.white {
+  --side-colour: var(--color-result-white);
+}
+
+.sideGroup.black {
+  --side-colour: var(--color-result-black);
+}
+
+.sideGroup.general {
+  --side-colour: var(--color-result-draw);
+}
+
+.sideLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-primary);
+}
+
+.sideLabel::before {
+  content: '';
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--side-colour);
 }
 
 @media (max-width: 768px) {
@@ -215,27 +315,9 @@
   gap: var(--space-3);
 }
 
-.mobileGroup {
-  border-left: 2px solid transparent;
-  padding-left: var(--space-4);
-}
-
-.mobileGroup.white {
-  border-left-color: var(--border-strong);
-}
-
-.mobileGroup.black {
-  border-left-color: var(--border-default);
-}
-
-.mobileGroup.general {
-  border-left-color: var(--color-result-draw);
-}
-
 .mobileGroupLabel {
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
   font-weight: var(--font-weight-bold);
-  color: var(--color-text-secondary);
   margin-bottom: var(--space-2);
 }
 
@@ -251,11 +333,6 @@
   align-items: flex-start;
 }
 
-.mobilePlanBody {
-  flex: 1;
-  min-width: 0;
-}
-
 .mobilePlanDot {
   flex: none;
   width: 4px;
@@ -267,10 +344,11 @@
 
 .mobilePlanText {
   font-size: var(--text-base);
-  line-height: 1.65;
+  /* Room between lines, so the taller tap targets of references on
+     neighbouring lines don't overlap. */
+  line-height: 1.8;
   color: var(--color-text-primary);
   margin: 0;
-  opacity: 0.82;
 }
 
 .mobileGroupToggle {

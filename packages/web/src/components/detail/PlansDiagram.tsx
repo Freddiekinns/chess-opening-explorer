@@ -11,12 +11,16 @@ interface PlansDiagramProps {
   moves: string[];
   /** The plan reference to draw, if one is picked or previewed. */
   reference?: PlanReference | null;
-  /** Whether the plans beside it have references to pick. */
+  /** Whether to invite a tap on the plans' references (phone only: the
+   *  desktop says it beside the section heading). */
   invite?: boolean;
   /** The small board under a plan: the position goes under the description. */
   compact?: boolean;
   /** Shown beside the caption while a reference is pinned: unpins it. */
   onClear?: () => void;
+  /** Starts the caption with the reference's own words, for when they can
+   *  scroll out of sight (under the phone's sticky board). */
+  echo?: boolean;
   className?: string;
 }
 
@@ -31,8 +35,8 @@ function annotationColour(): string {
   return value || ANNOTATION_FALLBACK;
 }
 
-/** The same colour, lighter, for steps later in the plan. Half opacity
- *  disappeared on the light squares, so this keeps about 70%. */
+/** The same colour, lighter, for the moves a reference follows. Half
+ *  opacity disappeared on the light squares, so this keeps about 70%. */
 function fainter(hex: string): string {
   return /^#[0-9a-f]{6}$/i.test(hex) ? `${hex}b3` : hex;
 }
@@ -51,6 +55,7 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
   invite = false,
   compact = false,
   onClear,
+  echo = false,
   className = '',
 }) => {
   const position = positionCaption(moves);
@@ -61,7 +66,7 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
     const squareStyles: Record<string, React.CSSProperties> = {};
     for (const sq of reference.highlight) {
       squareStyles[sq] = {
-        background: 'color-mix(in srgb, var(--color-annotation) 50%, transparent)',
+        background: 'color-mix(in srgb, var(--color-annotation) 65%, transparent)',
       };
     }
     for (const sq of reference.rings) {
@@ -71,20 +76,34 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
         borderRadius: '50%',
       };
     }
+    // The moves it follows first and fainter, then the reference itself, so
+    // "Bg2" after "g3" reads as the second step of one plan. A reference only
+    // possible later, with none of those moves drawn, is fainter too: nothing
+    // on the board shows what it waits for.
+    const waiting = reference.status === 'later' && !reference.before?.length;
     return {
-      arrows: reference.arrows.map((a) => ({
-        startSquare: a.from,
-        endSquare: a.to,
-        color: a.later ? fainter(colour) : colour,
-      })),
+      arrows: [
+        ...(reference.before ?? []).map((a) => ({
+          startSquare: a.from,
+          endSquare: a.to,
+          color: fainter(colour),
+        })),
+        ...reference.arrows.map((a) => ({
+          startSquare: a.from,
+          endSquare: a.to,
+          color: waiting ? fainter(colour) : colour,
+        })),
+      ],
       squareStyles,
     };
   }, [reference]);
 
   const caption = reference
-    ? reference.description
+    ? echo
+      ? `${reference.text}: ${reference.description}`
+      : reference.description
     : invite
-      ? `${position}. Pick a move or square in the plans to see it here.`
+      ? `${position}. Tap an underlined move or square to see it here.`
       : position;
 
   return (

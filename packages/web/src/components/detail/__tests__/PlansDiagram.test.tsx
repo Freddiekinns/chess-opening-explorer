@@ -9,6 +9,7 @@ type BoardOptions = {
   allowDragging?: boolean;
   onPieceDrop?: unknown;
   onSquareClick?: unknown;
+  arrows?: { startSquare: string; endSquare: string; color: string }[];
 };
 let lastOptions: BoardOptions | undefined;
 vi.mock('react-chessboard', () => ({
@@ -45,6 +46,37 @@ describe('PlansDiagram', () => {
     );
 
     expect(screen.getByRole('figure', { name: 'Position after 5.d3' })).toBeInTheDocument();
+  });
+});
+
+describe('PlansDiagram: the moves a reference follows', () => {
+  test('draws the lead-in fainter, then the reference itself at full strength', () => {
+    render(
+      <PlansDiagram
+        fen={GIUOCO}
+        moves={['e4', 'e5', 'Nf3', 'Nc6', 'Bc4', 'Bc5', 'c3', 'Nf6', 'd3']}
+        reference={{
+          text: '...Bg7',
+          kind: 'move',
+          status: 'later',
+          before: [{ from: 'g7', to: 'g6', later: false }],
+          arrows: [{ from: 'f8', to: 'g7', later: true }],
+          highlight: [],
+          rings: [],
+          description: 'Black bishop from f8 to g7, after ...g6',
+        }}
+      />
+    );
+
+    const [lead, own] = lastOptions?.arrows ?? [];
+    expect([lead.startSquare, lead.endSquare, own.startSquare, own.endSquare]).toEqual([
+      'g7',
+      'g6',
+      'f8',
+      'g7',
+    ]);
+    expect(lead.color).not.toBe(own.color);
+    expect(own.color).toMatch(/^#[0-9a-f]{6}$/i);
   });
 });
 

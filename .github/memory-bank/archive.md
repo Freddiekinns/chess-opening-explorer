@@ -5,6 +5,143 @@ loaded into context automatically** — read on demand only.
 
 ---
 
+## Plans diagram and plan references — activeContext text retired 2026-12-04 (#230, #228)
+
+- **Parser** `lib/planReferences.ts`, shared with `plan-check.js` (Node type
+  stripping, erasable TS only). Unreadable words stay text, never `invalid`.
+  Plan-check baseline 50 invalid on 42 pages; Phase 1 of #233 finished
+  2026-11-30 (0 after skips). Runbook: `tools/content-review/README.md`.
+- **Desktop**: 400px sticky diagram; each side's plans in a card titled like
+  Master games, without a plan count (owner, 2026-12-03); the caption keeps room
+  for three lines, so nothing shifts.
+- **Mobile**: one 240px board above the plans, sticky under the top bar on
+  screens 600px+ tall; a tap redraws it, focus stops below it.
+- **Explorer**: "In White's plan" tags on the phone's Next moves only (owner
+  took them off desktop 2026-12-03); alternatives closed behind a disclosure,
+  rows kept in the DOM.
+
+Running `plan-check` or `build:vercel` locally rewrites tracked files
+(`plan-check-summary.md`, sitemaps, `family-coverage-report.json`); restore them
+before committing. Detail: `archive.md` (2026-12-02).
+
+## Plans merge preparation — review and routine-safe landing (2026-12-03)
+
+Code review of the plans diff (high effort): no blocking bugs; five nits, four
+fixed (shared labels into `lib/openingBook.ts`, hover timer cleared on a new
+position, token order, this file), one not needed (no page has duplicate plan
+text, so `${raw}#${i}` ids can't collide). Impeccable critique, dual-agent,
+25/36: fixed the double instruction (desktop hint beside the heading, phone
+caption "Tap an underlined move or square…"), a ring on the pinned reference
+while another is previewed, word references ("Castle", "f7-pawn") in the body
+font, Clear 44px tall on phones. Not fixed here, because each changes the parser
+the routine edits or is a feature: making the "In … plan" tag jump to its plan,
+darker arrows on light squares, drawing a move that waits for the other side's
+move (Two Knights `...d5` before `Ng5`), a legend for faint arrows and rings,
+caption colour naming for routes ("Pawn from d2 to d4").
+
+Merge strategy: merge #235 into `main` with a merge commit outside the routine
+window, delete `feat/228` and `feat/230`, point both routine prompts at `main`.
+The routine's lock and branch stay as they are.
+
+---
+
+## Plans diagram and plan references, review round — detail (2026-12-02)
+
+#235 brought up to date with `main` (merge d89314633), then reviewed and fixed
+on the owner's feedback:
+
+- **Mobile board jump**: the board used to open under the tapped plan and close
+  under the last one. Now one 240px board above the plans, sticky under the top
+  bar only when the screen is 600px+ tall (a phone on its side would be all
+  board), caption reserving three lines, `scroll-margin-top: 400px` so keyboard
+  focus stops below it.
+- **Fianchetto**, including one already begun, links as pawn plus bishop.
+- **Lead-ins**: a move needing earlier moves shows them faintly first; no
+  lead-in when either of two moves would do; a numbered line lists every move,
+  so none is guessed between them (also removed a duplicate search, perf).
+- **Castling in words** and **"the f-rook"** (Scotch Gambit: "castle quickly,
+  use the f-rook against f7"). Side from "White/Black (often…) castles", else
+  the plan's side; stays text when denied ("can't", "before Black can",
+  "prevent"), for "rights", "opposite-side", or when SAN castling follows in the
+  clause. Kept off the running board: putting it on made three references
+  invalid (a Qb6 pin of f2 after O-O the prose skips; "castles long" then
+  "0-0"). +1,814 links, 0 lost, 0 newly invalid; baseline stays 50 on 42 pages.
+- **Desktop height**: the caption reserves room for the longest one on any page
+  (76 characters, two lines plus the position line), so Learning resources no
+  longer jumps on hover or pick. e2e compares heights with `toBeCloseTo` (layout
+  gives 470.5 and 470.49997 for the same box).
+- **Groups**: White/Black/Both had looked identical in grey. Now a 2px rule and
+  8px swatch in `--color-result-white/black/draw`, labels and text in
+  `--color-text-primary`.
+
+Measured: page performance unchanged against `main` within noise. Verified:
+`test:all` 1,277, `build`, `build:vercel`, e2e 8/8 (`--workers=1`).
+
+---
+
+## Video matching — recall, levels, creators — full activeContext text (2026-11-11)
+
+Branch `feat/video-matching-recall`. The owner lifted the video pause on
+2026-11-11 after a measured review. Rematched 2026-11-11, Jev filter included.
+
+- **Recall.** A page's family comes from its ECO code and the title's from
+  `opening-families.js`, with a prefix path for families that have no detector
+  ("Bishop's Opening: …"), umlauts folded ("Saemisch") and a keyword that is the
+  page's own opening no longer read as a sibling. Pages with videos: 8,421 →
+  11,398 of 12,377 (68% → 92.1%); "QGD:" 27 → 532 of 532. Top-200 184/200.
+- **Level.** Each video is an overview or a variation video (`videos.level`,
+  `level` in the index). Root pages demote variation videos and lift
+  introductions (not played games); variation pages drop lectures on other
+  lines; the family shelf ranks overviews first. Root pages led by an
+  introduction: 22 → 256.
+- **Creators.** "Learn", "Introduction", "10-Minute" count as educational, views
+  add 0–20, Finegold's tier resolves by handle, a creator's third video on a
+  page takes -20. Pages with 3+ of their four visible videos from one channel:
+  35.6% → 7.6%. Gotham's primers sit #1–#5 on their root pages.
+- **Jev** was asked about the 42,741 new pairs ($0.23) and removed 12,332,
+  mostly family overviews on lines they do not cover. Top-200 fell 188 → 184:
+  the four emptied pages held another opening's overview.
+- Contamination 1 pair, ties 0. "#1 names the variation" 52.9% → 55.9%.
+
+Open: `video-index.json` is 31 MB (was 24), after capping family-level videos at
+six per variation page. Not done: Jev's run-2 families, a judged baseline.
+
+---
+
+## #205 rank by your level, and #208 content review — full activeContext text (2026-11-01)
+
+### #205, rank by your level (merged #216; #219 open)
+
+Plan: `docs/superpowers/plans/2026-10-29-level-ranking.md`, Phase 3, on
+`feat/your-level`. `hooks/useMyLevel.ts` is the saved band, live across
+components and tabs; its setter tracks `band_select` with a surface. Discover
+gets a "Your level" facet (first, divided off, outside Clear filters and the
+URL) and "Popular with intermediate players". Search takes `?band=` on both
+halves (`searchService.gamesFor`, `NameIndex.search(q, gamesOf)`, a slice per
+band) with a "Ranked for intermediate players · Change" line on all three
+surfaces. Saved Masters ranks as All. Owner's call (2026-11-01, reversing
+ranges-only): levels are named Beginner/Intermediate/Advanced/Expert everywhere,
+the Lichess range beside the name in the menu (heading "Lichess rating") and in
+the note by the count, so chess.com players pick by name. The words name players
+only: the Difficulty facet is retired (#206), `?level=` is ignored. Not built:
+setting the level from Analyse (#205 step 2), the rating input, the rest of #206
+(Theory: Light/Moderate/Heavy; scores well at your level). Stacked on it,
+`feat/level-words-search`: a level word in a query ranks by that band instead of
+filtering on the LLM tag ("openings for beginners" = Discover's list). Next:
+review `data/popularity-2026-10` when October lands, then Task 3c.
+
+### #208, progressive content review
+
+Pages now have a review record: `data/content-review/ledger.json`, keyed by FEN,
+with the date, a verdict and a hash of the description and plans. A page is due
+again when its text changes or after 12 months. Seeded with the 105
+brief-audited roots (2026-10-11). Batch 2026-11-01: PostHog views since
+2026-09-24 (142 paths, 132 pages), top 50 by people reviewed, 17 fixed in
+`api/data/eco/` (mostly bishop colours and pieces that aren't there; three
+misread positions). 76 visited pages still due. Runbook:
+`tools/content-review/README.md`. #208 stays open; #188 should export the
+viewed-pages list so step 1 stops needing Chrome.
+
 ## #187 — clean up unused Claude skills and agents — full activeContext text (2026-10-21)
 
 Transcripts from 11 Jul to 20 Oct showed `scout`, `implementer` and `/docs-sync`

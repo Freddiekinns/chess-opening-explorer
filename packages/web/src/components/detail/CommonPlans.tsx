@@ -15,7 +15,7 @@ interface CommonPlansProps {
    *  'structured' renders shared plans full-width, White/Black side-by-side below.
    *  'mobileGroups' (design 2a) stacks White/Black/Both accent cards with
    *  bullet rows, three visible per group and a Show-more toggle.
-   *  'byColour' stacks White, Black, then Shared in one column, to sit
+   *  'byColour' stacks White, Black, then Both sides in one column, to sit
    *  beside the plans diagram (#230). */
   layout?: 'stacked' | 'sideBySide' | 'cards' | 'structured' | 'mobileGroups' | 'byColour';
   /** When true, hides the built-in "Common Plans" heading (parent provides its own). */
@@ -23,9 +23,6 @@ interface CommonPlansProps {
   /** Renders a plan's text in place of the plain string (byColour and
    *  mobileGroups only): how the plans diagram makes references clickable. */
   renderPlanText?: (raw: string, text: string) => React.ReactNode;
-  /** Content shown under a plan's text (mobileGroups only): the small board
-   *  that opens under a tapped reference. */
-  renderPlanExtra?: (raw: string) => React.ReactNode;
 }
 
 interface ClassifiedPlan {
@@ -40,7 +37,7 @@ const plainText: RenderPlanText = (_raw, text) => text;
 const SIDE_CONFIG: Record<PlanSide, { label: string; cardLabel: string; className: string }> = {
   white: { label: 'White', cardLabel: 'White perspective', className: styles.white },
   black: { label: 'Black', cardLabel: 'Black perspective', className: styles.black },
-  general: { label: 'Both', cardLabel: 'Shared objectives', className: styles.general },
+  general: { label: 'Both sides', cardLabel: 'Shared objectives', className: styles.general },
 };
 
 const MOBILE_GROUP_LABELS: Record<PlanSide, string> = {
@@ -56,8 +53,7 @@ const MobilePlanGroup: React.FC<{
   side: PlanSide;
   plans: ClassifiedPlan[];
   renderPlanText: RenderPlanText;
-  renderPlanExtra?: (raw: string) => React.ReactNode;
-}> = ({ side, plans, renderPlanText, renderPlanExtra }) => {
+}> = ({ side, plans, renderPlanText }) => {
   const [expanded, setExpanded] = useState(false);
   if (plans.length === 0) return null;
 
@@ -65,16 +61,15 @@ const MobilePlanGroup: React.FC<{
   const shown = expanded ? plans : plans.slice(0, MOBILE_GROUP_COLLAPSED);
 
   return (
-    <div className={`${styles.mobileGroup} ${SIDE_CONFIG[side].className}`}>
-      <div className={styles.mobileGroupLabel}>{MOBILE_GROUP_LABELS[side]}</div>
+    <div className={`${styles.sideGroup} ${SIDE_CONFIG[side].className}`}>
+      <div className={`${styles.sideLabel} ${styles.mobileGroupLabel}`}>
+        {MOBILE_GROUP_LABELS[side]}
+      </div>
       <div className={styles.mobileGroupPlans}>
         {shown.map((plan, i) => (
           <div key={i} className={styles.mobilePlanRow}>
             <span className={styles.mobilePlanDot} aria-hidden="true" />
-            <div className={styles.mobilePlanBody}>
-              <p className={styles.mobilePlanText}>{renderPlanText(plan.raw, plan.text)}</p>
-              {renderPlanExtra?.(plan.raw)}
-            </div>
+            <p className={styles.mobilePlanText}>{renderPlanText(plan.raw, plan.text)}</p>
           </div>
         ))}
       </div>
@@ -101,7 +96,6 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
   layout = 'stacked',
   hideTitle = false,
   renderPlanText = plainText,
-  renderPlanExtra,
 }) => {
   const grouped = useMemo(() => {
     const white: ClassifiedPlan[] = [];
@@ -168,24 +162,9 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
     return (
       <div className={`${styles.mobileGroupsLayout} ${className}`}>
         {!hideTitle && <h3 className="title-subsection">Common plans</h3>}
-        <MobilePlanGroup
-          side="white"
-          plans={grouped.white}
-          renderPlanText={renderPlanText}
-          renderPlanExtra={renderPlanExtra}
-        />
-        <MobilePlanGroup
-          side="black"
-          plans={grouped.black}
-          renderPlanText={renderPlanText}
-          renderPlanExtra={renderPlanExtra}
-        />
-        <MobilePlanGroup
-          side="general"
-          plans={grouped.general}
-          renderPlanText={renderPlanText}
-          renderPlanExtra={renderPlanExtra}
-        />
+        <MobilePlanGroup side="white" plans={grouped.white} renderPlanText={renderPlanText} />
+        <MobilePlanGroup side="black" plans={grouped.black} renderPlanText={renderPlanText} />
+        <MobilePlanGroup side="general" plans={grouped.general} renderPlanText={renderPlanText} />
       </div>
     );
   }
@@ -198,7 +177,7 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
         {/* Shared/general plans — full width */}
         {grouped.general.length > 0 && (
           <div className={styles.structuredColumn}>
-            <div className={styles.structuredColumnLabel}>Shared</div>
+            <div className={styles.structuredColumnLabel}>Both sides</div>
             {grouped.general.map((plan, i) => (
               <div key={i} className={`${styles.structuredPlanCard} ${styles.general}`}>
                 <p className={styles.cardPlanText}>{plan.text}</p>
@@ -240,7 +219,7 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
     const columns: [string, PlanSide, ClassifiedPlan[]][] = [
       ['White', 'white', grouped.white],
       ['Black', 'black', grouped.black],
-      ['Shared', 'general', grouped.general],
+      ['Both sides', 'general', grouped.general],
     ];
     return (
       <div className={`${styles.structuredLayout} ${className}`}>
@@ -248,13 +227,17 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
         {columns.map(
           ([label, side, sidePlans]) =>
             sidePlans.length > 0 && (
-              <div key={side} className={styles.structuredColumn}>
-                <div className={styles.structuredColumnLabel}>{label}</div>
-                {sidePlans.map((plan, i) => (
-                  <p key={i} className={`${styles.cardPlanText} ${styles.byColourPlan}`}>
-                    {renderPlanText(plan.raw, plan.text)}
-                  </p>
-                ))}
+              <div key={side} className={`${styles.sideCard} ${SIDE_CONFIG[side].className}`}>
+                <div className={styles.sideCardHeader}>
+                  <div className={styles.sideCardTitle}>{label}</div>
+                </div>
+                <div className={styles.sideCardBody}>
+                  {sidePlans.map((plan, i) => (
+                    <p key={i} className={`${styles.cardPlanText} ${styles.byColourPlan}`}>
+                      {renderPlanText(plan.raw, plan.text)}
+                    </p>
+                  ))}
+                </div>
               </div>
             )
         )}

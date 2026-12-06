@@ -845,12 +845,15 @@ const OpeningDetailPage: React.FC = () => {
     prevFenRef.current = fen;
   }, [fen, practiceMode, exitPractice]);
 
-  // The moves this page's plans name as playable now, for the Next moves rows.
+  // The moves this page's plans name as playable now, for the phone's Next
+  // moves rows (desktop rows carry no tag: the owner found it noisy there).
   // Plans are plain text in Practice, so the rows carry no tag there either.
   const plannedFromPlans = useMemo(
     () =>
-      practiceMode || !opening ? undefined : plannedMoves(opening.fen, opening.common_plans ?? []),
-    [practiceMode, opening]
+      practiceMode || !isMobile || !opening
+        ? undefined
+        : plannedMoves(opening.fen, opening.common_plans ?? []),
+    [practiceMode, isMobile, opening]
   );
 
   // Our own middleware's escaped HTML, from this same response.
@@ -1514,7 +1517,6 @@ const OpeningDetailPage: React.FC = () => {
               parentExplorer={parentExplorer}
               treeData={treeData}
               treeLoading={treeLoading}
-              planned={plannedFromPlans}
             />
 
             <MasterGamesCard fen={opening.fen} />
@@ -1541,10 +1543,10 @@ const OpeningDetailPage: React.FC = () => {
           {/* Plans */}
           {commonPlans.length > 0 && (
             <div className={styles.stackedSection}>
-              <h2 className={styles.sectionHeading}>Common plans</h2>
               {/* The diagram stays beside the plans while they scroll, because
                   by now the main board is off screen (#228). */}
               <PlansWithDiagram
+                heading={<h2 className={styles.sectionHeading}>Common plans</h2>}
                 fen={opening.fen}
                 moves={getMovesList()}
                 plans={commonPlans}

@@ -9749,7 +9749,7 @@
     "name": "Queen's Pawn: 2.Nf3 Nc6 3.Bf4",
     "scid": "D02f",
     "analysis_json": {
-      "description": "This opening is a solid and flexible system for White, closely related to the popular London System. By developing the light-squared bishop to f4 before committing the e-pawn, White creates a robust structure, avoids early tactical complications, and aims for a slight but lasting positional advantage. This approach is ideal for strategic players who prefer to understand plans and ideas rather than memorizing long, concrete lines of theory, leading to a game of patient maneuvering.",
+      "description": "This opening is a solid and flexible system for White, closely related to the popular London System. By developing the dark-squared bishop to f4 before committing the e-pawn, White creates a robust structure, avoids early tactical complications, and aims for a slight but lasting positional advantage. This approach is ideal for strategic players who prefer to understand plans and ideas rather than memorising long, concrete lines of theory, leading to a game of patient manoeuvring.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -9789,10 +9789,10 @@
         "Kingside pressure"
       ],
       "common_plans": [
-        "White aims to complete development with e3, Bd3, 0-0, and c3, creating a solid central triangle and preparing to place a knight on the key e5 square.",
-        "Black often challenges White's setup by developing with ...Bf5 or ...Bg4 to trade off the f4 bishop, or prepares a central break with ...e6 and ...c5.",
-        "A typical White plan involves building up a slow kingside attack, often starting with h3 and maneuvering pieces towards the black king.",
-        "Black seeks counterplay by undermining White's d4 pawn, expanding on the queenside, or achieving a favorable trade of minor pieces."
+        "White aims to complete development with e3, Bd3, O-O, and c3, creating a solid central triangle and preparing to place a knight on the key e5 square.",
+        "Black often develops the light-squared bishop actively with ...Bf5 or ...Bg4 before ...e6, then offers a trade of the f4-bishop with ...Bd6 or prepares a central break with ...e5.",
+        "A typical White plan involves building up a slow kingside attack, often starting with h3 and manoeuvring pieces towards the black king.",
+        "Black seeks counterplay by undermining White's d4 pawn, expanding on the queenside, or achieving a favourable trade of minor pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:50:35.524Z"
@@ -37354,7 +37354,7 @@
     "name": "QGA: 3.Nc3",
     "scid": "D20i",
     "analysis_json": {
-      "description": "The 3.Nc3 variation of the Queen's Gambit Accepted is a solid and flexible system where White prioritizes rapid development and central control over an immediate pawn recapture with e4. This approach leads to a strategically rich game, often transposing to other openings, where White aims to use a slight space advantage and active pieces. It is well-suited for players who appreciate classical principles and prefer to outmaneuver their opponents in the middlegame.",
+      "description": "The 3.Nc3 variation of the Queen's Gambit Accepted is a less common line in which White develops the queen's knight and prepares e4 before regaining the c4-pawn, instead of the usual 3.Nf3, 3.e3 or 3.e4. This approach leads to a strategically rich game, often transposing to other openings, where White aims to use a slight space advantage and active pieces. It is well-suited for players who appreciate classical principles and prefer to outmanoeuvre their opponents in the middlegame.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -37394,9 +37394,9 @@
         "Flexibility"
       ],
       "common_plans": [
-        "White aims to recapture on c4, often with the knight, followed by establishing a strong center with e4 and using active pieces to pressure Black's position.",
-        "Black seeks to challenge White's central control with pawn breaks like ...c5 or ...e5, aiming to neutralize White's initiative and create counterplay.",
-        "White often completes development with Nf3, Bg5, and castles, looking to exploit the d5-pawn as a long-term target.",
+        "White aims to build a big centre with e4 and regain the c4-pawn with Bxc4, using the lead in development to pressure Black's position.",
+        "Black seeks to challenge White's central control with pawn breaks like ...c5 or ...e5, aiming to neutralise White's initiative and create counterplay.",
+        "White often completes development with Nf3, e3, Bxc4 and castles, keeping the d4-pawn as a strong central point while Black prepares ...c5 or ...e5.",
         "Black can adopt a solid setup with ...e6, ...Nf6, and ...a6, preparing to expand on the queenside with ...b5."
       ],
       "version": "1.0",
@@ -131553,7 +131553,7 @@
     "eco": "D00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The 2.e3 system in the Queen's Pawn Game is a quiet and solid approach, avoiding immediate confrontation and sharp theoretical lines. It leads to a strategically rich game where both sides focus on harmonious development and long-term plans, often transposing into structures like the Colle System or a slow Queen's Gambit Declined. This opening is perfect for positional players who prefer understanding systems and accumulating small advantages over memorizing complex variations.",
+      "description": "The 2.e3 system in the Queen's Pawn Game is a quiet and solid approach, avoiding immediate confrontation and sharp theoretical lines. It leads to a strategically rich game where both sides focus on harmonious development and long-term plans, often transposing into structures like the Colle System or a slow Queen's Gambit Declined. This opening is perfect for positional players who prefer understanding systems and accumulating small advantages over memorising complex variations.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -131594,10 +131594,10 @@
         "Controlling Key Squares (e4, e5)"
       ],
       "common_plans": [
-        "White: Complete development with Nf3, Bd3, 0-0, and often play c3 (Colle System) to support the center and prepare a kingside attack, or play c4 to challenge Black's d5-pawn.",
-        "Black: Develop with ...Nf6, ...Be7/Bd6, ...0-0 and prepare the ...c5 pawn break to challenge White's central control.",
+        "White: Complete development with Nf3, Bd3, O-O, and often play c3 (Colle System) to support the centre and prepare a kingside attack, or play c4 to challenge Black's d5-pawn.",
+        "Black: Develop with ...Nf6, ...Be7/Bd6, ...O-O and prepare the ...c5 pawn break to challenge White's central control.",
         "Black: A common alternative plan involves ...b6 and ...Bb7 to control the long diagonal and the e4-square.",
-        "White: Maneuver the queen's knight via d2 to support the center and prepare to challenge Black's structure."
+        "White: Put the queen's knight on d2 to back the e3-e4 break, the Colle's main lever against d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:05:54.534Z"

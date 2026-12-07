@@ -22974,16 +22974,16 @@
     "notes": "Plan 4 described the Averbakh as Be3 and Qd2; it is e4, Be2 and Bg5. British spelling in overview and plans 1 and 3."
   },
   "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR w KQkq - 1 3": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-07",
     "verdict": "fixed",
-    "contentHash": "7bf16331b4d94e5f",
-    "notes": "Vague \"control d5\" plan replaced with the standard isolated-d-pawn line (d4 cxd4 cxd4 d5 exd5 Qxd5). British spelling elsewhere."
+    "contentHash": "fbb52318a903404e",
+    "notes": "Plan 3 line written without move numbers so the parser could not replay it; numbered. Plan 4 was generic; now names ...Nf6/...d5 against e4 and play against an isolated d4-pawn."
   },
   "r1bqkb1r/pppp1ppp/2n2n2/4p3/4P3/2P2N2/PP1P1PPP/RNBQKB1R w KQkq - 1 4": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-07",
     "verdict": "fixed",
-    "contentHash": "f9fbd0dcf157fef5",
-    "notes": "Plan 2 made concrete (4.d4 Nxe4 5.d5 Ne7/Nb8, Nxe5, ...Ng6/...d6). British spelling in plan 1."
+    "contentHash": "dd97df7cd5af6ec3",
+    "notes": "Plan 2 described the knight retreat in words so Nxe5 and ...Ng6 failed to replay; now gives the main line 4.d4 Nxe4 5.d5 Ne7 6.Nxe5 Ng6. Overview no longer claims Black seizes the initiative."
   },
   "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 1 4": {
     "reviewedAt": "2026-12-06",
@@ -22992,10 +22992,10 @@
     "notes": "Generic \"trade pieces\" plan replaced with ...Bg4xf3 then ...e5/...c5. British spelling in overview and plans 1-2."
   },
   "rnbqkb1r/pppp1ppp/4pn2/8/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq - 0 3": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-07",
     "verdict": "fixed",
-    "contentHash": "acc7e94f6ac3d343",
-    "notes": "Overview called the f4-bishop light-squared; plan 3 had f2-f4 support while the bishop stands on f4. Fixed both; plan 2 now names the ...Qb6 pressure on b2. British spelling elsewhere."
+    "contentHash": "63a76a2a7c3a7ee7",
+    "notes": "Plan 2 said the bishop \"left c1\", which the parser drew as a move to c1; reworded to name the dark-squared bishop on f4."
   },
   "rnbqkbnr/pppp1ppp/8/8/2B1P3/2p5/PP3PPP/RNBQK1NR b KQkq - 1 4": {
     "reviewedAt": "2026-12-06",
@@ -23076,10 +23076,10 @@
     "notes": "Plan 1 said f3 supports \"the e4 pawn\" (it is Black's pawn, f3 attacks it); plan 3 claimed open e- and f-files. Rewrote overview around 4.f3 exf3 5.Nxf3 and the named defences, and plans 1 and 3."
   },
   "rnbqkb1r/ppp1pppp/5n2/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-07",
     "verdict": "fixed",
-    "contentHash": "076a674432588a64",
-    "notes": "Plan 1 used an open f-file before f3 had been played; plan 2 was generic. Rewrote overview (move-order transposition, 4.f3) and plans 1-2; British spelling in plans 3-4."
+    "contentHash": "49a102694af606db",
+    "notes": "Plans 1 and 2 named Nxf3, Ne5 and Qe1-h4 before the moves that make them possible; numbered the line and described the queen route in words."
   },
   "rnbqkbnr/pppp1ppp/8/4p3/1P6/8/P1PPPPPP/RNBQKBNR w KQkq - 0 2": {
     "reviewedAt": "2026-12-06",
@@ -23110,5 +23110,41 @@
     "verdict": "fixed",
     "contentHash": "33e26650af9d0ff4",
     "notes": "Overview missed that 3.c4 holds the d5-pawn and that Black answers with gambits: 3...c6 (Panov transposition) and 3...e6 (Icelandic). British spelling in plans."
+  },
+  "rnbqkbnr/pp1ppppp/8/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR b KQkq - 1 2": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "d6195bc548abc824",
+    "notes": "British spelling only (centre, manoeuvres)."
+  },
+  "rn1qkbnr/pp2pppp/2p5/5b2/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "9194d7f673af3963",
+    "notes": "Plan 1 gave Black a queenside minority attack, which is not the Classical plan; now ...Nd7, ...e6, ...Ngf6, ...Qc7 and the ...c5 break. Plan 2 now gives the main line idea (Ng3, h4-h5, Bd3 trade, long castling). British spelling elsewhere."
+  },
+  "rnbqkbnr/ppp1pppp/8/3p4/3P4/2P5/PP2PPPP/RNBQKBNR b KQkq - 0 2": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "3b1573e9ec01d467",
+    "notes": "Plans 3 and 4 were generic; now a knight on e5 with Bd3/Qc2 aiming at h7, and Black developing the light-squared bishop before ...e6. British spelling elsewhere."
+  },
+  "rnbqk1nr/pppp1ppp/8/2b1p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "98974162eee494ae",
+    "notes": "Overview called the c5-bishop light-squared (it is dark-squared) and called 3.f4 the Vienna Gambit; plan 2 rewritten around 3.Nf3, 3.Bc4 and 3.Qg4. British spelling."
+  },
+  "r1bqkbnr/pp1ppppp/2n5/2p5/4PP2/5N2/PPPP2PP/RNBQKB1R b KQkq - 2 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "3537656e54436c36",
+    "notes": "Overview called 3.Bb5 more common and 3.Nf3 more solid; plan 1 suggested Be2 and wrote 0-0; plan 2 said d3 prevents ...d5. Rewritten with Bb5/Bc4, the queen to h4 via e1 and f4-f5."
+  },
+  "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "db85df8053d24cbf",
+    "notes": "British spelling only (Defence, centre, manoeuvring)."
   }
 }

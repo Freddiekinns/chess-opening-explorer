@@ -30299,9 +30299,9 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: Execute the '150 Attack' plan with f3, Qd2, and 0-0-0, followed by a kingside pawn storm (h4-h5, g4) to open lines against the Black king.",
-        "Black: Absorb White's initial pressure and launch a counterattack, either in the center with ...c5 or on the queenside with ...a6 and ...b5 against White's king.",
-        "Black: Utilize the power of the fianchettoed bishop on g7 for both defense and to pressure White's center and queenside.",
+        "White: Execute the '150 Attack' plan with Qd2, f3, Bh6 to trade Black's g7-bishop, and O-O-O, followed by a kingside pawn storm (h4-h5, g4) to open lines against the Black king.",
+        "Black: Absorb White's initial pressure and counter on the queenside with ...c6 or ...a6 and ...b5 against White's king, or strike in the centre with ...c5 or ...e5.",
+        "Black: Use the power of the fianchettoed bishop on g7 for both defence and to pressure White's centre and queenside.",
         "White: Maintain central stability with the e4-d4 pawn duo while prosecuting the flank attack."
       ],
       "version": "1.0",
@@ -32412,7 +32412,7 @@
     "name": "Pirc: Classical, 5.Be3",
     "scid": "B08h",
     "analysis_json": {
-      "description": "The Classical Pirc with 5.Be3 is a sharp and ambitious system for White, often leading to the aggressive English Attack setup. White aims for rapid development, often followed by queenside castling and a direct pawn storm against Black's kingside. This creates a dynamic, double-edged battle where White's initiative clashes with Black's hypermodern counter-attacking potential, making it ideal for players who enjoy seizing the initiative and navigating complex, tactical positions.",
+      "description": "The Classical Pirc with 5.Be3 adds Qd2 and Bh6 ideas to White's knight on f3: White aims to trade Black's key g7-bishop and keeps the option of castling queenside. It is sharper than the quiet 5.Be2 main line, but with the knight on f3 a kingside pawn storm is slower than in the 150 Attack (4.Be3 without Nf3). Black usually castles and counters with ...c6 and ...b5 on the queenside, or breaks in the centre with ...e5, using the fianchetto bishop against White's centre. The result is a double-edged battle between White's initiative and Black's counter-attacking chances.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -32453,10 +32453,10 @@
         "Hypermodern defense vs. Classical setup"
       ],
       "common_plans": [
-        "White: Develop with Qd2, castle queenside, and launch a kingside pawn storm with h4-h5 to attack the Black king.",
-        "Black: Challenge White's center with a ...c5 pawn break, create queenside counterplay with ...a6 and ...b5, and use the powerful g7-bishop.",
-        "White: Maintain central control and use the e-file as an avenue for attack if the center opens.",
-        "Black: Defend the kingside tenaciously while seeking to undermine White's extended position and over-aggressive plans."
+        "White: Develop with Qd2, castle queenside and launch a kingside pawn storm with h4-h5 to attack the Black king.",
+        "Black: Castle and create queenside counterplay with ...c6 and ...b5 (or ...a6 and ...b5), using the powerful g7-bishop against White's centre.",
+        "White: Trade Black's g7-bishop with Qd2 and Bh6, weakening the dark squares around the black king.",
+        "Black: Strike at the centre with ...e5 or ...c5, especially once White's king has gone long, so that the opened lines work for Black."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:29:04.885Z"
@@ -53753,7 +53753,7 @@
       "icsbot": "Steinitz; Tartakower, Lasker-Dunne Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Lasker-Dunne Attack is a flexible, system-based approach against the Sicilian Defense, sidestepping the sharp, theoretical main lines. White opts for a kingside fianchetto with 2.g3, aiming for long-term positional pressure and control of the long diagonal rather than an immediate central confrontation. This opening is perfect for strategic players who enjoy building their position slowly and outmaneuvering opponents in a less-forced, more plan-oriented game.",
+      "description": "The Lasker-Dunne Attack is a flexible, system-based approach against the Sicilian Defence, sidestepping the sharp, theoretical main lines. White opts for a kingside fianchetto with 2.g3, often heading for a Closed Sicilian set-up with Bg2, d3, Nc3 or Ne2 and f4, aiming for long-term pressure along the long diagonal and kingside play rather than an immediate central confrontation. This opening is perfect for strategic players who enjoy building their position slowly and outmanoeuvring opponents in a less-forced, more plan-oriented game.",
       "style_tags": [
         "System-based",
         "Positional",
@@ -53794,8 +53794,8 @@
         "King's Indian Attack setup"
       ],
       "common_plans": [
-        "White: Complete the kingside fianchetto (Bg2, Nf3, O-O), support the center with d3, and prepare for a middlegame based on the bishop's influence.",
-        "Black: Challenge White's setup by either seizing central space with ...d5 or adopting a flexible development scheme to counter White's plans on the flank."
+        "White: Complete the kingside fianchetto with Bg2, then choose between a Closed Sicilian set-up (d3, Nc3 or Ne2, f4) for kingside play and a quieter Nf3, d3 and O-O, relying on the bishop's grip on the long diagonal.",
+        "Black: Challenge White's set-up by either seizing central space with ...d5 or adopting a flexible development scheme (...Nc6, ...g6, ...Bg7, ...d6) with queenside counterplay from ...Rb8 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:56:16.207Z"
@@ -65869,8 +65869,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Execute a kingside attack, often initiated by the f2-f4-f5 pawn push, while controlling the center.",
-        "Black: Create queenside counterplay with ...a6 and ...b5-b4, or challenge the center with a ...d5 break.",
+        "White: Build up with Bg2, d3, Be3 and Qd2 or Nge2, then play f4-f5 to attack the black king, keeping d4 in reserve.",
+        "Black: Create queenside counterplay with ...Rb8, ...a6 and ...b5-b4, or challenge the centre with a ...d5 break.",
         "Both sides often fianchetto their king's bishop, leading to a strategic battle for the long diagonal."
       ],
       "version": "1.0",
@@ -95319,7 +95319,7 @@
     "name": "Sicilian: Taimanov, 5.Nxc6",
     "scid": "B44i",
     "analysis_json": {
-      "description": "The 5.Nxc6 variation against the Taimanov Sicilian immediately clarifies the central pawn structure, steering the game into highly strategic channels. White aims to use a space advantage and the strong e4-pawn to control the center, while Black obtains a solid, flexible setup with long-term counterplay on the semi-open b-file. This opening is perfect for players who enjoy a positional battle, focusing on pawn structure, piece maneuvering, and accumulating small advantages rather than immediate tactical fireworks.",
+      "description": "The 5.Nxc6 variation against the Taimanov Sicilian swaps knights before Black has developed the kingside, fixing the pawn structure early. After the usual 5...bxc6 Black has an extra central pawn and the half-open b-file, and normally plays ...d5 at once (6.Bd3 d5 7.O-O Nf6), reaching a solid, compact centre. White's chances lie in the e4-e5 push, which gains kingside space and drives the f6-knight away, or in exchanging on d5 and pressing against Black's c- and d-pawns. It is a quiet, low-theory line in which Black usually equalises comfortably, suited to players who enjoy a strategic battle over pawn structure.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -95359,10 +95359,10 @@
         "Majority vs. Minority Attack"
       ],
       "common_plans": [
-        "White: Solidify the center with c4, develop with Bd3 and Qe2, and use the space advantage to build a kingside attack or pressure Black's d6-pawn.",
-        "Black: After ...bxc6, control the d5-square, often with a ...d5 push. Develop pieces harmoniously (...Nf6, ...Be7, ...a6) and generate counterplay on the b-file with ...Rb8.",
-        "Black: Fianchetto the light-squared bishop to b7 to challenge White's central control and put pressure on the e4 pawn.",
-        "White: Prevent Black's ...d5 break and try to create a weakness on d6, which can become a long-term target."
+        "White: Develop with Bd3, O-O and Nd2 or Nc3, then choose between e4-e5, gaining space and pushing the f6-knight back, and exchanging on d5 followed by c4 to put pressure on Black's central pawns.",
+        "Black: After ...bxc6, play ...d5 straight away, develop with ...Nf6, ...Be7 or ...Bd6 and ...O-O, and use the half-open b-file with ...Rb8.",
+        "Black: If White pushes the e-pawn to e5, retreat the knight to d7 and strike at White's pawn chain with the c-pawn advance, then ...Qc7 and ...Bb7 to put pressure on e5 and the long diagonal.",
+        "White: Aim to leave Black with weak pawns: exchange on d5 and target the c-pawn and the c5-square, keeping the knights and the queenside majority for a long game."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:19:32.250Z"
@@ -97314,10 +97314,10 @@
         "Prophylaxis against Nb5"
       ],
       "common_plans": [
-        "Black: Achieve the ...d5 pawn break to equalize in the center.",
-        "Black: Expand on the queenside with ...b5 to create counterplay.",
-        "White: Control the d5 square, often by occupying it with a knight.",
-        "White: Launch a kingside attack, frequently with the English Attack setup (f3, Be3, Qd2, g4)."
+        "Black: Achieve the ...d5 pawn break to equalise in the centre.",
+        "Black: Expand on the queenside with ...b5 and ...Bb7 to create counterplay against e4.",
+        "White: Keep e4 well protected (Bd3, f3 or Qf3) against ...b5-b4, and watch for a knight sacrifice on d5 while Black's king is still in the centre.",
+        "White: Launch a kingside attack, frequently with the English Attack set-up (Be3, Qd2, f3, O-O-O and g4)."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:41:05.570Z"

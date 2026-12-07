@@ -28451,7 +28451,7 @@
     "name": "Pirc: 2.f4 Nf6 3.Nc3",
     "scid": "B07c",
     "analysis_json": {
-      "description": "This is a sharp and aggressive approach against the Pirc Defense, often transposing to lines of the Austrian Attack. By playing an early f4, White signals clear attacking intentions on the kingside, aiming to seize space and launch a direct assault. The resulting positions are typically double-edged and tactical, suiting players who enjoy taking risks, fighting for the initiative, and navigating complex, unbalanced middlegames.",
+      "description": "This is a sharp and aggressive approach against the Pirc Defence, often transposing to the Austrian Attack after ...g6 and d4. By playing an early f4, White signals clear attacking intentions, aiming to seize space and either push e5 to drive away the f6-knight or build a kingside attack with Bd3, O-O and f4-f5. The resulting positions are typically double-edged and tactical, suiting players who enjoy taking risks, fighting for the initiative and navigating complex, unbalanced middlegames.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -28493,8 +28493,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with g4-g5, develop pieces to support the attack (e.g., Bd3, Qe2), and often castle queenside to create a direct assault on Black's king.",
-        "Black: Counter in the center with ...c5 or ...e5, fianchetto the bishop to g7 to control key diagonals and pressure White's center, and seek to exploit the weaknesses created by White's f-pawn advance."
+        "White: Develop with Nf3, then either push e5 to drive the f6-knight away or castle short after Bd3 or Be2 and attack by bringing the queen to h4 via e1 and pushing f4-f5.",
+        "Black: Counter in the centre with ...c5 or ...e5, fianchetto the bishop to g7 to control key diagonals and pressure White's centre, and seek to exploit the weaknesses created by White's f-pawn advance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:07:04.724Z"
@@ -70759,7 +70759,7 @@
     "name": "Sicilian: Hungarian, 3.c3 Bg7 4.d4 cxd4 5.cxd4",
     "scid": "B27h",
     "analysis_json": {
-      "description": "This line of the Alapin Sicilian leads to a strategic battle centered around White's powerful pawn duo on e4 and d4. White enjoys a space advantage and aims to develop pieces to support the center, often preparing for a kingside attack. Black's strategy is to undermine and pressure the d4-pawn, utilizing the active fianchettoed bishop on g7 to create counterplay. This opening is ideal for strategic players who enjoy fighting against a strong center and understanding long-term structural plans.",
+      "description": "This c3 line against the Hyperaccelerated Dragon leads to a strategic battle centred on White's pawn duo on e4 and d4. White enjoys a space advantage and develops to support the centre, often preparing a kingside attack, while Black pressures the d4-pawn with the fianchettoed g7-bishop and ...Nc6, or strikes with ...d5. This opening is ideal for strategic players who enjoy fighting against a strong centre and understanding long-term structural plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -70800,10 +70800,10 @@
         "Transition to an IQP structure"
       ],
       "common_plans": [
-        "White: Support the d4-pawn with Nc3, develop with Be3, 0-0, and Qd2. Use the space advantage to build a kingside attack or squeeze Black positionally.",
-        "Black: Challenge the center with the ...d5 pawn break. Develop with ...Nf6 and prepare to pressure the d4-pawn, aiming to neutralize White's space advantage.",
-        "White: Solidify the center with f2-f4, preparing to expand on the kingside and restricting Black's pieces.",
-        "Black: After a ...d5 exchange, Black aims to blockade and attack the resulting Isolated Queen's Pawn (IQP) on d4, simplifying into a favorable endgame."
+        "White: Develop with Nc3, Be3 (which guards d4), Be2 or Bd3 and O-O, and use the space advantage to squeeze Black positionally or build a kingside attack.",
+        "Black: Challenge the centre with the ...d5 pawn break. Develop with ...Nf6 and ...Nc6 to pressure the d4-pawn, aiming to neutralise White's space advantage.",
+        "White: Meet ...d5 with e5, gaining space and shutting the g7-bishop's diagonal with the e5-pawn.",
+        "Black: After an exchange on d5, blockade and attack White's isolated d4-pawn, aiming to simplify into a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:33:04.603Z"
@@ -80812,7 +80812,7 @@
       "icsbot": "Pelikan Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Sicilian Sveshnikov is a sharp and theoretically demanding defense where Black intentionally accepts a backward pawn on d6 and a hole on d5. In return, Black gains rapid development, excellent piece activity, and long-term counter-attacking chances, particularly with the ...f5 pawn break. This opening leads to highly complex and dynamic middlegames, suiting players who are well-prepared, enjoy concrete calculation, and thrive on fighting for the initiative from the very beginning.",
+      "description": "The Sicilian Sveshnikov is a sharp and theoretically demanding defence where Black intentionally accepts a backward pawn on d6 and a hole on d5. In return, Black gains rapid development, excellent piece activity and long-term counter-attacking chances, particularly with the ...f5 pawn break. The main line runs 7.Bg5 a6 8.Na3 b5, when Bxf6 gxf6 and Nd5 give White a grip on d5 and Black the bishop pair and ...f5. This opening leads to highly complex and dynamic middlegames, suiting players who are well-prepared and enjoy concrete calculation.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -80857,7 +80857,7 @@
       ],
       "common_plans": [
         "White: Control the d5-hole with a knight, pressure the backward d6-pawn, and use the space advantage to develop an attack.",
-        "Black: Execute the ...f5 pawn break to challenge White's center and activate pieces for a kingside attack.",
+        "Black: Execute the ...f5 pawn break to challenge White's centre and activate pieces for a kingside attack.",
         "White: Exchange on f6 (e.g., with Bg5) to permanently weaken Black's pawn structure and control of d5.",
         "Black: Use the bishop pair and active knights to create threats across the board, proving that dynamic advantages outweigh static weaknesses."
       ],
@@ -103740,7 +103740,7 @@
     "name": "Sicilian: 2.Nf3 d6 3.Bc4 Nf6 4.d3",
     "scid": "B50h",
     "analysis_json": {
-      "description": "This is a quiet and strategic Anti-Sicilian system where White sidesteps the sharp, theoretical battles of the Open Sicilian. By developing the bishop to c4 and solidifying with d3, White aims for a more positional game reminiscent of the Giuoco Piano, focusing on solid development and long-term plans. This opening is excellent for players who prefer strategic maneuvering and building a slow kingside attack over memorizing complex tactical variations.",
+      "description": "This is a quiet and strategic Anti-Sicilian system where White sidesteps the sharp, theoretical battles of the Open Sicilian. By developing the bishop to c4 and solidifying with d3, White aims for a more positional game reminiscent of the Giuoco Piano, focusing on solid development and long-term plans. This opening is excellent for players who prefer strategic manoeuvring and building a slow kingside attack over memorising complex tactical variations.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -103779,8 +103779,8 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Castle short, play Nc3-Be3-Qe2, and prepare a slow kingside expansion with h3 and g4.",
-        "Black: Develop with ...e6, ...Be7, ...0-0, and prepare queenside expansion with ...a6 and ...b5 or a central break with ...e5."
+        "White: Castle short, retreat the bishop to b3 before ...d5 or ...b5 can hit it, and choose between c3 with a later d4 and Nc3 with Be3 and a slow kingside build-up.",
+        "Black: Develop with ...e6, ...Be7 and ...O-O, and prepare queenside expansion with ...a6 and ...b5 or a central break with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T11:55:51.434Z"

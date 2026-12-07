@@ -6038,7 +6038,7 @@
       "icsbot": "Euwe Variation, French "
     },
     "analysis_json": {
-      "description": "The Euwe Variation is a highly respected and solid system for Black against the French Advance. By playing 5...Bd7, Black adopts a flexible setup, preparing to challenge White's central space advantage by undermining the d4 pawn, often with a subsequent ...Qb6. This opening leads to a complex, strategic battle centered on pawn structure and piece maneuvering, making it ideal for patient players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "The Euwe Variation is a respected and solid system for Black against the French Advance. With 5...Bd7, Black develops the problem bishop flexibly and keeps the attack on d4 going, often with ...Qb6, ...cxd4 and ...Nge7-f5. White usually continues with Be2 or with a3 and b4. This leads to a strategic battle centred on the pawn chain, suiting patient players who enjoy long-term planning and subtle positional nuances.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -6081,8 +6081,8 @@
         "Blockade"
       ],
       "common_plans": [
-        "Black: Pressure d4 with ...Qb6, prepare the ...f6 break, and maneuver the light-squared bishop.",
-        "White: Solidify the center, develop pieces to support d4, and often seek a kingside attack with the f-pawn."
+        "Black: Pressure d4 with ...Qb6 and ...cxd4, bring the king's knight to f5 with ...Nge7-f5, and prepare the ...f6 break against e5.",
+        "White: Develop with Be2 and O-O, or play a3 and b4 to gain queenside space, keep d4 supported with c3 and Nf3, and use the e5 wedge as the basis for a later kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:55:51.161Z"
@@ -40495,7 +40495,7 @@
       "eco_js": "Vienna Game: Zhuravlev Countergambit"
     },
     "analysis_json": {
-      "description": "Black's 2...Bb4 is a sharp and provocative response to the Vienna Game, immediately challenging White's central control by pinning the c3-knight. This often leads to a structural imbalance where White accepts doubled pawns in exchange for the bishop pair and open files. The resulting middlegames are dynamic and double-edged, suiting players who enjoy creating early complications and fighting for the initiative.",
+      "description": "2...Bb4 is a rare sideline of the Vienna. The bishop eyes the c3-knight, but there is no pin yet, since the d2-pawn shields the king. Black's idea is to trade on c3 and play against White's doubled c-pawns, or to support a later ...Nf6 and ...d5. White can develop calmly with Nf3, Bc4 or Nge2, keeping a pleasant game with the bishop pair if Black takes on c3, or play the direct 3.Nd5, which hits the b4-bishop and c7 at once.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -40536,10 +40536,10 @@
         "Disrupting White's Development"
       ],
       "common_plans": [
-        "For White: Use the bishop pair and open d-file for a central or kingside attack after the common ...Bxc3 exchange.",
-        "For Black: Pressure White's doubled c-pawns and control the light squares, particularly d5.",
-        "For White: Advance the f-pawn (f2-f4) to challenge Black's central grip and open lines for attack.",
-        "For Black: Develop quickly and seek counterplay against the white king, especially if White overextends."
+        "White: If Black plays ...Bxc3, recapture with dxc3 for open lines and quick development, or with bxc3 to keep the central pawns, and use the bishop pair.",
+        "Black: After ...Bxc3, play against the doubled c-pawns with ...d6, ...Nf6 and ...Nc6, keeping the position closed so the knights can outweigh the bishops.",
+        "White: Develop with Nf3 or Nge2 and Bc4, keeping the f2-f4 break in reserve to open the f-file as in other Vienna lines.",
+        "Black: Strike in the centre with ...Nf6 and ...d5 when it can be played safely, the standard way to equalise against the Vienna."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:20:15.198Z"

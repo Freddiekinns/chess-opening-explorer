@@ -26206,5 +26206,125 @@
     "verdict": "fixed",
     "contentHash": "f929f74e58ea7a9b",
     "notes": "White plan named an e3-e4 break with no pawn on e3; now Qb3 (often after cxd5), Nf3, e3 and Nh4 against the f5-bishop. British spellings."
+  },
+  "r1bqk2r/ppp2ppp/2p2n2/2b5/4P3/3P4/PPP2PPP/RNBQKB1R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "59c1c6ad98772c2f",
+    "notes": "Plans (h3/c3 defence, utilise open lines) were vague; now ...Ng4 with ...Qh4/...Qf6 and ...h5, the 6.Bg5? Nxe4! 7.Bxd8? Bxf2+ 8.Ke2 Bg4# trap, Be2/Nc3 and Be3. British spellings."
+  },
+  "rnbqk2r/ppppppbp/5np1/8/3P4/5NP1/PPP1PPBP/RNBQK2R b KQkq - 2 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "89bbaed83823e6e4",
+    "notes": "Plans targeted a d5-pawn that isn't there and a ...f5 storm; now c4/Nc3 or b3/Bb2 for White and ...d6/...Nbd7/...e5 or ...c5/...Nc6 for Black. British spellings."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/8/2BpP3/5N2/PPP2PPP/RNBQ1RK1 b kq - 1 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "dc2ef6c941e464ed",
+    "notes": "Overview now names 5...Nxe4 6.Re1 d5 7.Bxd5 and the 5...Bc5 6.e5 d5 Max Lange. British spellings."
+  },
+  "rnbqkbnr/pppp2pp/4p3/5p2/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "f9ce2c5dd3f586c5",
+    "notes": "Black plan now ...Nf6 with ...d5 (Stonewall) or ...Bb4 against the c3-knight that supports e4. British spellings."
+  },
+  "r1bqkb1r/ppp2ppp/2p2n2/8/4P3/3P4/PPP2PPP/RNBQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "76e85946df2648d3",
+    "notes": "British spellings only. Black plan 1 calls the c5-bishop light-squared (it is dark-squared); its fix was rejected once for calling the d-file open, so the old plan stays here and the corrected version went to batch 2026-12-07-58."
+  },
+  "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "c9771bccfe37b451",
+    "notes": "Hedgehog plan replaced by ...Nf6 with ...Bb4 or ...Bc5; White's Bd3 option added. British spellings."
+  },
+  "rnbqk2r/ppp1bppp/3p1n2/8/2BNP3/2N5/PPP2PPP/R1BQK2R b KQkq - 4 6": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "d9d819dd04f46e6a",
+    "notes": "White plan 3 (use the bishop pair if Black exchanges on d4) made no sense here; now Be3/Bf4, Qd2/Qe2, the d5-square and pressure on f7. British spellings."
+  },
+  "r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 1 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "e43e3c6b6645031e",
+    "notes": "Black's bishop-pair plan made concrete: ...f6, ...Bg4 pin, long castling after ...Qd6/...Qd7. British spellings."
+  },
+  "rn1qkbnr/pp2pppp/2p5/3p1b2/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 3 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "af380f6f6a9e3b53",
+    "notes": "White plan said Ne5 challenges the f5-bishop; now Qb3 (often after cxd5 cxd5) and Nh4 to win the bishop pair. British spellings."
+  },
+  "rnbqk2r/ppp1ppbp/3p1np1/8/2PPPP2/2N5/PP4PP/R1BQKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "f11cf8033c5f62ed",
+    "notes": "White plan aimed at a queenside attack opening the c-file and Black's plan at a kingside assault behind a closed centre; now Nf3/Be2/O-O with e4-e5, d4-d5 into a Benoni structure, and Black's ...e6, exchange on d5, ...Re8 and ...b5. British spellings."
+  },
+  "rnbqkbnr/pp2pppp/2p5/3p4/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "ab4d863a6a407e93",
+    "notes": "White plan routed the f3-knight to g5 via e1 or h4; now e4-e5 with the queen's knight via d2 and f1 and h4-h5. Black plan now ...Bf5/...Bg4 before ...e6. British spellings."
+  },
+  "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N2N2/PP2PPPP/R2QKB1R w KQ - 6 6": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "65f6c5ec1c452445",
+    "notes": "White plan said Bxf6 inflicts a pawn weakness (Black recaptures with the bishop); now e3, Rc1, Bd3, Qc2 with e3-e4 or the minority attack after cxd5 exd5. Tartakower named. British spellings."
+  },
+  "rn1qkbnr/pp2pppp/2p5/3pPb2/3P4/2P5/PP3PPP/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "5a569965bec06f75",
+    "notes": "Overview's 'Short Variation' label removed; White plan now Nf3, Be2 or Bd3, O-O, Qb3 and Bd3 to trade Black's good bishop. British spellings."
+  },
+  "rnbqkbnr/ppp1pp1p/3p2p1/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "db5dbbaf057d495f",
+    "notes": "British spellings only."
+  },
+  "rnbqk1nr/ppp1ppbp/3p2p1/8/3PP3/2P2N2/PP3PPP/RNBQKB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "6fbf171b94bf7698",
+    "notes": "Black plan rerouted a knight from f6 that isn't there; now ...Nd7 supporting ...e5 or ...Nf6, ...O-O, ...c6 and ...b5. White plan made concrete. British spellings."
+  },
+  "rnbqk1nr/ppp1ppbp/3p2p1/8/3PP3/2P2N2/PP3PPP/RNBQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "f5004affabb90497",
+    "notes": "Vague 'win in the endgame' plan replaced by keeping the g7-bishop blunted with dxe5 or d5. British spellings."
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/8/1bBPP3/2N2N2/PP3PPP/R1BQK2R b KQkq - 2 7": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "34500f9862dbb61d",
+    "notes": "Plans named a White bishop pair and 'sacrificing the f7 square'; now O-O and Re1 after 7...Nxe4, the Møller Attack 8.O-O Bxc3 9.d5, and ...d5 against 9.bxc3. The overview rewrite was rejected (after 9.bxc3 d5 Black stays a pawn up), so the old overview stays here and a corrected one goes to batch 2026-12-07-59."
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP1B2/2N5/PP2PPPP/R2QKBNR b KQkq - 3 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "72b6639602a1e6a0",
+    "notes": "Overview called the f4-bishop light-squared; now dark-squared, developed before e3, with e3/Nf3/Rc1 or Qc2 and O-O-O, and Black's ...Be7, ...O-O, ...c5 or ...c6. British spellings."
+  },
+  "rnbqkb1r/ppp1pppp/1n1P4/8/2PP4/8/PP3PPP/RNBQKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "3e07edfac1970067",
+    "notes": "Black plan (after ...cxd6) proposed ...c5, but the c-pawn has gone; now ...g6, ...Bg7, ...Nc6, ...Bg4 or ...Bf5 and the half-open c-file. White plan's f3 and kingside attack dropped. British spellings."
+  },
+  "rnbqkbnr/pp2pppp/2p5/8/3Pp3/5P2/PPP3PP/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "3fb02e56d83a3207",
+    "notes": "British spellings only."
   }
 }

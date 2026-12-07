@@ -9469,7 +9469,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Tarrasch Variation with 3...Nf6 is a highly respected and strategically complex response to the French Defense. By advancing with 4.e5, White secures a space advantage and a locked central pawn structure, often aiming for a kingside attack. Black, in turn, seeks to undermine White's center with the characteristic ...c5 pawn break, creating a tense, maneuvering game. This opening is perfect for strategic players who enjoy long-term planning and fighting for control over key squares and pawn levers.",
+      "description": "The Tarrasch Variation with 3...Nf6 is a highly respected and strategically complex response to the French Defence. By advancing with 4.e5, White secures a space advantage and a locked central pawn structure, often aiming for a kingside attack. Black, in turn, hits the pawn chain with the characteristic ...c5 break and later ...f6, creating a tense, manoeuvring game. This opening is perfect for strategic players who enjoy long-term planning and fighting for control over key squares and pawn levers.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -9509,10 +9509,10 @@
         "Pawn Breaks (...c5, ...f6)"
       ],
       "common_plans": [
-        "White: Advance the e-pawn to e5, support the center, and launch a kingside attack using pieces and the f-pawn.",
-        "Black: Challenge White's center with the ...c5 pawn break, followed by developing pieces to pressure d4 and the queenside.",
+        "White: Advance the e-pawn to e5, support d4 with c3, develop with Bd3 and Ne2, and use f4 or piece play for a kingside attack.",
+        "Black: Challenge White's centre with the ...c5 pawn break, followed by ...Nc6 and ...Qb6 to pressure d4.",
         "White: Control the light squares, restrict Black's 'bad' light-squared bishop, and methodically improve piece placement.",
-        "Black: Trade off White's key attacking pieces and aim to exploit the potentially overextended white pawn on e5 in the endgame."
+        "Black: Hit the head of the chain with ...f6, usually after ...c5 and ...Nc6, to open the f-file for the rook and free the position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:14:16.541Z"
@@ -55283,7 +55283,7 @@
     "name": "KGA: Fischer, 4.Bc4",
     "scid": "C34",
     "analysis_json": {
-      "description": "The Fischer Defense to the King's Gambit is a solid and respected system, aiming to neutralize White's early aggression while maintaining the extra pawn. By playing 3...d6, Black prepares to challenge White's central control and blunt the attack. White's 4.Bc4 continues with classical development, leading to a sharp, dynamic struggle where White's initiative and attacking potential are pitted against Black's material advantage and resilient structure. This opening suits players who enjoy complex, double-edged positions with clear strategic objectives for both sides.",
+      "description": "The Fischer Defence meets the King's Gambit with 3...d6, a quiet move that covers e5 so that Black can later hold the extra pawn with ...g5 without allowing a knight jump to e5. White's 4.Bc4 aims the bishop at f7 and prepares to castle quickly; Black usually answers 4...h6 to keep the knight out of g5 before playing ...g5. The result is a sharp, tactical fight: White has the faster development and play on the f-file to come, while Black keeps the pawn and must defend accurately.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -55324,10 +55324,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White aims for rapid development, castles, and uses the open f-file and the active Bc4 to generate a strong kingside attack, often targeting the f7 square.",
-        "Black seeks to consolidate the extra pawn, often with ...h6 and ...g5, complete development, and neutralize White's initiative before launching a counterattack or simplifying to a winning endgame.",
-        "White often plays d4 to open the center and challenge Black's d6-pawn, creating more attacking avenues.",
-        "Black may counter in the center with ...c6 and ...d5, or develop the queenside to create threats of their own, diverting White's attention from the kingside."
+        "White aims for rapid development with d4 and O-O, then uses the Bc4 and play on the f-file to attack the kingside, often targeting the f7 square.",
+        "Black seeks to consolidate the extra pawn, often with ...h6 and ...g5, complete development, and neutralise White's initiative before launching a counterattack or simplifying to a winning endgame.",
+        "White often plays d4 to build a broad centre, then tries to win back the f4-pawn with moves such as Nc3, g3 or Qd2 and Bxf4.",
+        "Black must watch the f7-square and White's knight jump to g5 (...h6 is the usual safeguard) and can look for a timely ...d5 to shut the c4-bishop out of play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:35:05.975Z"
@@ -86710,7 +86710,7 @@
     "name": "Four Knights: Scotch, 4...exd4 5.Nxd4 Bb4 6.Nxc6 bxc6",
     "scid": "C47s",
     "analysis_json": {
-      "description": "This variation of the Scotch Four Knights leads to a strategically rich and balanced position. White secures a central space advantage with the e4 pawn, while Black obtains a solid pawn structure and long-term counterplay along the open b-file. The game revolves around White's attempts to exploit the center versus Black's efforts to challenge it and create queenside pressure, making it ideal for players who enjoy strategic maneuvering and understanding pawn structures.",
+      "description": "In the Scotch Four Knights, 5...Bb4 6.Nxc6 bxc6 gives Black doubled c-pawns but a half-open b-file and the chance to strike in the centre with ...d5. The main line runs 7.Bd3 d5 8.exd5 cxd5 9.O-O O-O 10.Bg5, when White pins the f6-knight and has slightly freer pieces, while Black has a sound centre built on the d5-pawn and an isolated a-pawn to look after. It is a quiet, well-mapped line for players who like clear structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -86751,10 +86751,10 @@
         "Bishop pair potential for Black"
       ],
       "common_plans": [
-        "White: Solidify the center with Bd3, O-O, and Qe2, control the d-file, and prepare to pressure Black's d-pawn or launch a kingside attack.",
-        "Black: Prepare the ...d5 pawn break to challenge White's center, use the open b-file for the rook to create queenside pressure, and aim to neutralize White's space advantage.",
-        "White: Restrain Black's pieces and try to prove that the doubled c-pawns are a long-term liability.",
-        "Black: Complete development harmoniously (e.g., ...Bd6, ...O-O) and seek an endgame where the two bishops can become a major asset."
+        "White: Develop with Bd3 and O-O, take back on d5 when Black plays ...d5, then pin the f6-knight with the dark-squared bishop on g5 and bring the queen to f3 and the rooks to the centre.",
+        "Black: Hit back with ...d5 at once, recapture with the c-pawn for a central pawn, castle and use the half-open b-file with ...Rb8.",
+        "White: If Black is slow to play ...d5, aim the pieces at the weakened queenside, where the doubled c-pawns and the a7-pawn can become targets.",
+        "Black: Meet the pin from White's bishop on g5 with ...c6 and ...Be7, which unpins the f6-knight and supports the d5-pawn, then bring the c8-bishop out to e6 or g4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:49:18.385Z"
@@ -110224,7 +110224,7 @@
     "name": "Spanish: Old Steinitz, 4.d4 exd4",
     "scid": "C62",
     "analysis_json": {
-      "description": "This variation of the Old Steinitz leads to a more open and dynamic game than its closed counterparts. By exchanging pawns in the center, Black accepts a slightly passive but very solid structure, aiming to neutralize White's initiative and gradually equalize. The resulting positions are strategically rich, revolving around White's central space advantage versus Black's robust setup and counter-attacking potential, making it suitable for resilient players who enjoy a classical fight for control.",
+      "description": "This variation of the Old Steinitz leads to a more open game than its closed counterparts. By exchanging pawns in the centre, Black accepts a slightly passive but very solid structure, aiming to neutralise White's initiative and gradually equalise. The resulting positions revolve around White's central space advantage, with the e4-pawn against Black's d6-pawn, versus Black's robust set-up and counterplay on the half-open e-file, making it suitable for resilient players who enjoy a classical fight for control.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -110264,10 +110264,10 @@
         "Controlling the d-file"
       ],
       "common_plans": [
-        "White: After 5.Nxd4, White will complete development, often with Nc3 and Be3, to control the center and prepare for a potential kingside expansion.",
+        "White: After 5.Nxd4, White will complete development, often with Nc3 and Be3, to control the centre and prepare for a potential kingside expansion.",
         "Black: Develop with ...Bd7 (breaking the pin), ...Nf6, and ...Be7, aiming to challenge White's central control and seek equality by trading pieces.",
-        "White: Use the space advantage to restrict Black's pieces and slowly build pressure on the kingside or in the center.",
-        "Black: Prepare the ...d5 pawn break to liquidate the center or create counterplay against White's e4-pawn."
+        "White: In the 5.Qxd4 lines, exchange on c6, develop with Nc3 and Bg5 and often castle long, aiming at Black's d6-pawn and the kingside.",
+        "Black: Castle short, put a rook on e8 to pressure the e4-pawn along the half-open e-file, and free the position with well-timed piece play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:37:24.433Z"
@@ -171683,7 +171683,7 @@
       "icsbot": "Spielmann Attack, Bishop "
     },
     "analysis_json": {
-      "description": "The Bishop's Opening, Vienna Hybrid is a flexible and solid system that blends the rapid development of the Bishop's Opening with the positional soundness of the Vienna Game. By playing 3.d3, White creates a stable central pawn structure, preventing Black's immediate ...d5 break and steering the game towards a strategic battle. This opening is perfect for players who prefer to rely on classical principles and long-term plans rather than memorizing sharp, tactical theory.",
+      "description": "The Bishop's Opening, Vienna Hybrid is a flexible and solid system that blends the rapid development of the Bishop's Opening with the positional soundness of the Vienna Game. With d3 and Nc3, White reaches an Italian-like set-up while keeping the g1-knight uncommitted, so the f2-f4 push stays available. Black's ...Bc5 mirrors White's bishop, and the game becomes a slow manoeuvring fight. This opening is perfect for players who prefer to rely on classical principles and long-term plans rather than memorising sharp, tactical theory.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -171723,10 +171723,10 @@
         "Prophylaxis against Black's central breaks"
       ],
       "common_plans": [
-        "White: Complete development with Nf3 and O-O, then prepare the f2-f4 pawn break to challenge the center and attack the kingside.",
-        "White: Maneuver the c3-knight to e2 to support the center and prepare for kingside action.",
-        "Black: Solidify the position with ...d6, complete development, and prepare for a timely ...d5 pawn break to equalize.",
-        "Black: Create queenside counterplay with ...a6 and ...b5 to challenge White's bishop on c4 and gain space."
+        "White: Develop with Nf3 or Nge2 and choose between castling short and an f4 push, which opens the f-file but must be timed against Black's c5-bishop on the g1-a7 diagonal.",
+        "White: Use Na4 to trade off Black's c5-bishop, or pin the f6-knight with Bg5.",
+        "Black: Solidify the position with ...d6, complete development, and prepare for a timely ...d5 pawn break to equalise.",
+        "Black: Create queenside counterplay with ...a6 and ...b5 to challenge White's bishop on c4 and gain space; ...a6 also gives the c5-bishop a retreat to a7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:40:02.329Z"

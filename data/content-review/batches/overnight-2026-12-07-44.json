@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-07",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/ppp2ppp/3p4/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 1 4",
+      "name": "KGA: Fischer, 4.Bc4",
+      "eco": "C34",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan spoke of an open f-file (Black still has f7 and f4 pawns) and d4 challenging d6; overview missed the point of 3...d6 (covering e5 for ...g5) and 4...h6. Now explains both, f-file to come, d4 with Bxf4 recovery, ...h6 against Ng5 and ...d5 to blunt the c4-bishop. British spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1kb1r/ppp1pppp/5n2/3q4/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 1 4",
+      "name": "Scandinavian: 2...Qxd5 3.d4 Nf6",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan proposed a b-pawn minority attack, which has no target in this structure; overview was generic. Now: queen gains time for White after Nc3/c4, Black ...Bf5/...Bg4 before ...e6, ...c6, later ...c5 or ...e5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp1p1ppp/4p3/2pP4/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 3",
+      "name": "Old Benoni: 2.d5 e6",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan had ...b6 and ...Bb7 supporting ...b5 and missed ...exd5; overview did not say what 2...e6 is for. Now ...exd5 into a Modern Benoni structure after c4 and cxd5, ...g6/...Bg7, ...a6/...b5 against White's e4-e5. Reviewer first rejected \"recapture with a pawn\" (exd5 gives no e4-e5), fixed to c4 and cxd5, re-accepted.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/4Pn2/8/2P5/8/PP1P1PPP/RNBQKBNR b KQkq - 0 4",
+      "name": "Scandinavian: Icelandic Gambit Accepted",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were vague (pawn storm after long castling, unspecified Black weaknesses, d4 to blunt bishops). Now ...Bxe6/...Nc6/...Bc5, long castling against the backward d-pawn, and d4 weighed against pressure on it. Reviewer rejected ...Bb4+ (not check with d2 on the board) and a claim that the slow set-up is preferred; both fixed and re-accepted.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/p1pp1ppp/2p2n2/8/1b2P3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 7",
+      "name": "Four Knights: Scotch, 4...exd4 5.Nxd4 Bb4 6.Nxc6 bxc6",
+      "eco": "C47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview claimed a lasting White e4 space edge and Black two-bishop endgames; in the main line e4 is exchanged and both sides keep their bishops. Now gives the 7.Bd3 d5 8.exd5 cxd5 9.O-O O-O 10.Bg5 main line, ...Rb8, ...c6/...Be7 against the pin. Reviewer rejected an e4-e5 plan; replaced with play against the doubled c-pawns and a7, re-accepted.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/p1pppppp/1p6/8/2P5/8/PP1PPPPP/RNBQKBNR w KQkq - 0 2",
+      "name": "English: 1...b6",
+      "eco": "A10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan named an e4-pawn that is not on the board; now the e4-square. White plan 4 made concrete (Nc3, g3, Bg2 against the b7-bishop). British spellings, including Defence.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/8/PPPN1PPP/R1BQKBNR w KQkq - 2 4",
+      "name": "French Defense: Tarrasch Variation, Closed Variation",
+      "eco": "C05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed Black's main ...f6 break against the chain; plan 4 was about trading attackers and an e5-pawn endgame. Now ...c5 then ...f6 with ...Nc6 and ...Qb6, and White c3, Bd3, Ne2, f4. British spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/ppp2ppp/2np4/1B6/3pP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 5",
+      "name": "Spanish: Old Steinitz, 4.d4 exd4",
+      "eco": "C62",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan proposed a ...d5 break that is not the standard idea; White plan 3 was generic. Now 5.Qxd4 lines with Bxc6, Nc3, Bg5 and O-O-O, and ...O-O/...Re8 against e4 on the half-open e-file. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pppp1ppp/5n2/2b1p3/2B1P3/2NP4/PPP2PPP/R1BQK1NR b KQkq - 2 4",
+      "name": "Bishop's Opening, Vienna Hybrid",
+      "eco": "C26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said 3.d3 prevents ...d5 (it does not), and White plan suggested routing the c3-knight to e2. Now: g1-knight uncommitted with f4 in reserve, timed against the c5-bishop; Na4 to trade the bishop or Bg5 pin; ...a6 gives the bishop a7. British spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/ppp1ppbp/3p2p1/8/2PPP3/8/PP3PPP/RNBQKBNR w KQkq - 1 4",
+      "name": "Neo-Old Indian: Modern, 3.e4 Bg7",
+      "eco": "A41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan sent the g8-knight to d7, which it cannot reach; now ...Nd7 or ...Nc6, with the g8-knight to f6 or, after ...e5 or ...e6, to e7. Reviewer rejected the first version (e7 blocked by the e-pawn); fixed and re-accepted. British spellings.",
+      "severity": "substantive"
+    }
+  ]
+}

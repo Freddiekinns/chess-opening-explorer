@@ -47,7 +47,7 @@
       ],
       "common_plans": [
         "White's Plan: Seize the centre with 2.d4, develop pieces rapidly towards the kingside (e.g., Bc4, Nf3, Qh5), and launch a direct attack against the weakened Black king.",
-        "Black's Plan: Attempt to solidify the kingside, often with ...g6 and ...Bg7, while seeking counterplay on the queenside or in the center with moves like ...d5 and ...c5 to distract White.",
+        "Black's Plan: Develop with ...d6, ...Nc6 and ...e5 or ...e6, so that the e5-square is supported before it is contested, and keep the e8-h5 diagonal in mind: ...g6 is sometimes needed against a queen check on h5.",
         "White's Plan: Develop naturally with Nf3, Bd3 or Bc4, c4 and O-O, keeping the big centre and aiming at the weakened light squares around Black's king.",
         "Black's Plan: Trade pieces to relieve the pressure and aim for an endgame where the king weakness is less pronounced."
       ],
@@ -28392,7 +28392,7 @@
     "name": "Pirc: 2.f4 Nf6",
     "scid": "B07c",
     "analysis_json": {
-      "description": "This is a sharp and provocative system where White immediately stakes a claim on the center and kingside with 2.f4, aiming for a space advantage and attacking chances. Black's principled 2...Nf6 response immediately challenges White's setup, forcing the game into dynamic and often tactical channels from the very beginning. This opening is ideal for aggressive players who enjoy double-edged positions and are not afraid to fight for the initiative early on.",
+      "description": "This is a sharp and provocative system where White immediately stakes a claim on the centre and kingside with 2.f4, aiming for a space advantage and attacking chances. Black's principled 2...Nf6 response immediately challenges White's set-up, forcing the game into dynamic and often tactical channels from the very beginning. This opening is ideal for aggressive players who enjoy double-edged positions and are not afraid to fight for the initiative early on.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -28435,8 +28435,8 @@
         "Provocative Play"
       ],
       "common_plans": [
-        "White: Defend the e4-pawn (typically with 3.Nc3), complete development, and use the f-pawn as a lever for a kingside attack, sometimes involving queenside castling.",
-        "Black: Challenge White's center, often preparing ...g6 and ...Bg7 (fianchetto). Seek counterplay against White's extended structure and potentially exposed king, frequently via a central break with ...c5 or ...e5."
+        "White: Defend the e4-pawn with 3.Nc3, develop with Nf3 and Bd3 or Bc4, castle short, and use the e4-e5 and f4-f5 pushes for a kingside attack.",
+        "Black: Challenge White's centre, often preparing ...g6 and ...Bg7 (fianchetto). Seek counterplay against White's extended structure and potentially exposed king, frequently via a central break with ...c5 or ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:06:46.195Z"
@@ -64713,7 +64713,7 @@
       "icsbot": "Grand Prix Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Closed Sicilian with 3.f4 is a strategic, system-based approach where White sidesteps the sharp, theoretical main lines of the Open Sicilian. White aims for a slow but powerful kingside attack, often involving a pawn storm, while maintaining central control. This opening is perfect for strategic players who enjoy building up an attack over time and prefer understanding plans and structures to memorizing complex variations.",
+      "description": "The Closed Sicilian with 3.f4 is a Grand Prix Attack set-up, a strategic, system-based approach where White sidesteps the sharp, theoretical main lines of the Open Sicilian. White aims for a kingside attack with Nf3, a bishop on c4 or b5, O-O and the f4-f5 push, while maintaining central control. This opening is perfect for players who enjoy building up an attack over time and prefer understanding plans and structures to memorising complex variations.",
       "style_tags": [
         "Strategic",
         "System-based",
@@ -64753,9 +64753,9 @@
         "Flank Attack"
       ],
       "common_plans": [
-        "White: Develop with g3, Bg2, and prepare a kingside attack with the f4-f5 pawn push, often supported by a g4-g5 pawn storm.",
-        "Black: Create a solid setup (e.g., ...Nc6, ...g6, ...Bg7) and launch a queenside counterattack with ...b5-b4 to undermine White's central control.",
-        "White: Maneuver pieces towards the kingside to support the attack, often aiming the queen at h4 or g3.",
+        "White: Develop with Nf3 and Bc4 or Bb5 (or g3 and Bg2 for a closed set-up), castle and prepare a kingside attack with the f4-f5 pawn push.",
+        "Black: Create a solid set-up (e.g., ...Nc6, ...g6, ...Bg7) and launch a queenside counterattack with ...b5-b4 to undermine White's central control.",
+        "White: Manoeuvre pieces towards the kingside to support the attack, often bringing the queen to h4 via e1.",
         "Black: Seek opportunities for a central break with ...d5, especially if White overcommits to the flank attack."
       ],
       "version": "1.0",
@@ -76533,7 +76533,7 @@
     "moves": "1. e4 c5 2. Nf3 Nc6 3. d4 e6",
     "name": "Sicilian Defense: Franco-Sicilian Variation",
     "analysis_json": {
-      "description": "The Franco-Sicilian is a solid and flexible response, sidestepping the sharpest lines of the Open Sicilian by delaying the capture on d4. It leads to a strategically complex game where understanding pawn structures and long-term plans is paramount. This opening is well-suited for positional players who enjoy maneuvering and creating subtle advantages rather than engaging in immediate tactical brawls.",
+      "description": "The Franco-Sicilian is a solid and flexible response, sidestepping the sharpest lines of the Open Sicilian by delaying the capture on d4. It leads to a strategically complex game where understanding pawn structures and long-term plans is paramount. This opening is well-suited for positional players who enjoy manoeuvring and creating subtle advantages rather than engaging in immediate tactical brawls.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -76572,8 +76572,8 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Advance d4-d5 to gain space, establish a Maroczy Bind with c4, or transpose into Taimanov/Kan variations after an exchange on d4.",
-        "Black: Prepare the ...d5 pawn break to challenge the center, develop pieces to control key squares, and initiate queenside play with ...a6 and ...b5."
+        "White: Gain space with d4-d5, or develop with Nc3 and recapture with the knight if Black takes on d4, transposing to a Taimanov or Four Knights Sicilian.",
+        "Black: Prepare the ...d5 pawn break to challenge the centre, develop pieces to control key squares, and initiate queenside play with ...a6 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:05:05.693Z"
@@ -139904,8 +139904,8 @@
         "Race to Attack"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with f3-g4-h4, castle queenside, and attack the Black king.",
-        "Black: Counterattack on the queenside with ...b5-b4 and in the center with a timely ...e5 pawn break.",
+        "White: Play f3, Qd2 and O-O-O, then launch a kingside pawn storm with g4-g5 and h4 against the Black king.",
+        "Black: Hit the e3-bishop with ...Ng4 while White's f-pawn is still at home, or choose ...e5 or ...e6, then counterattack on the queenside with ...b5-b4 and in the centre with a timely ...d5 break.",
         "Both sides often castle on opposite wings, leading to a direct race to checkmate the enemy king."
       ],
       "version": "1.0",

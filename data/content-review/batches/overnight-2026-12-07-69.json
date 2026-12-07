@@ -1,0 +1,127 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-07",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/2B1P3/3P4/PPP2PPP/RNBQK1NR w KQkq - 0 4",
+      "name": "Bishop's Opening: 3.d3 d5",
+      "eco": "C24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 said both sides fight for 'the open e-file and d-file'; after exd5 Nxd5 each side has a half-open file (White the e-file against e5, Black the d-file against d3). British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2NP4/PPP2PPP/R1BQK1NR b KQkq - 0 4",
+      "name": "Vienna: 2...Nc6 3.Bc4 Bc5 4.d3",
+      "eco": "C25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan had Nf3 before f4, which blocks the break; now f4 first, then Nf3 or Nge2. Nc3-e2-g3 manoeuvre replaced with Na4 or Be3 against the c5-bishop. Castling 0-0 fixed. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/6p1/3n4/3PP3/2N5/PP3PPP/R1BQKBNR b KQkq - 0 5",
+      "name": "Gruenfeld: Exchange, 5.e4",
+      "eco": "D85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called 5.e4 an attempt to refute the Grünfeld with a 'decisive attack'; now names 5...Nxc3 6.bxc3 and the fight over d4. White plan's f4-f5 kingside attack replaced with Nf3/Ne2, Be3, Rc1 and a passed d-pawn. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/5n2/8/2BpP3/8/PPP2PPP/RNBQK1NR w KQkq - 0 4",
+      "name": "Bishop's Opening: Ponziani-Urusov Gambit",
+      "eco": "C24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan made concrete: 4.Nf3 Nxe4 5.Qxd4 or 4.e5 d5 5.Bb5+. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp1ppbp/3p2p1/8/2PPP3/5N2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Neo-Old Indian: Modern, 3.Nf3 Bg7 4.e4",
+      "eco": "A41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spellings only (Defences, centre, set-up).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq - 0 3",
+      "name": "English, Symmetrical",
+      "eco": "A16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spellings only (fianchettoes, centre, manoeuvring, set-up).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq - 2 3",
+      "name": "English: Symmetrical, 2...Nf6",
+      "eco": "A34",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spellings only (manoeuvring, favourable). A first pass wrote 'Manoeuvreing'; the reviewer rejected it and it was corrected.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/pppppppp/2n2n2/8/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 3 3",
+      "name": "Nimzowitsch Defence: 2.Nc3 Nf6",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan called the f8-bishop light-squared; it is dark-squared. British spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1kb1r/ppp1pppp/5n2/q7/3P4/2N5/PPPB1PPP/R2QKBNR b KQkq - 2 5",
+      "name": "Scandinavian: 2...Qxd5, 5.Bd2",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan had c4 hitting the queen; the point of Bd2 is Nd5 uncovering an attack on the a5-queen. Black plan had ...c6 with ...Nc6; now ...c6, ...Bf5 or ...Bg4, ...e6, ...Nbd7 and often ...O-O-O. Castling 0-0 fixed. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/P7/1PPP1PPP/RNBQKBNR b KQkq - 0 2",
+      "name": "King's Pawn Game: Mengarini's Opening",
+      "eco": "C20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan spoke of a favourable Ruy Lopez without the ...Bb4 pin; now Italian or Vienna set-ups, with a3 preparing b4 and Bb2. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/ppp1pppp/5n2/3p1bB1/3P4/2N2N2/PPP1PPPP/R2QKB1R b KQkq - 5 4",
+      "name": "Richter-Veresov: 3...Bf5 4.Nf3",
+      "eco": "D01",
+      "views": 0,
+      "people": 0,
+      "reason": "follow-up",
+      "verdict": "fixed",
+      "notes": "Follow-up: misspelling 'centreed' (introduced by an earlier spelling pass) corrected to 'centred'.",
+      "severity": "format"
+    }
+  ]
+}

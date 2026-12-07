@@ -32382,7 +32382,7 @@
       "icsbot": "Mengarini Opening "
     },
     "analysis_json": {
-      "description": "Mengarini's Opening is a quiet, prophylactic system where White's 2. a3 aims to prevent a future ...Bb4 pin, often in anticipation of playing Nc3 and d4. It sidesteps mainstream theory, leading to a strategic game where White hopes to achieve a favorable version of a Ruy Lopez or Italian Game structure. This opening is ideal for patient, creative players who prefer to navigate unique positions and outmaneuver their opponents in the middlegame rather than engage in sharp theoretical debates.",
+      "description": "Mengarini's Opening is a quiet, prophylactic system where White's 2.a3 rules out a future ...Bb4 and prepares b4. It sidesteps mainstream theory, leading to a strategic game where White hopes to reach a favourable version of an Italian or Vienna structure, though the tempo spent lets Black develop freely. This opening is ideal for patient, creative players who prefer to navigate unique positions and outmanoeuvre their opponents in the middlegame rather than engage in sharp theoretical debates.",
       "style_tags": [
         "Quiet",
         "Positional",
@@ -32422,9 +32422,9 @@
         "Sidestepping theory"
       ],
       "common_plans": [
-        "White aims to play Nc3 and d4 to control the center, often fianchettoing a bishop to g2 or b2.",
-        "White may try to transpose into a favorable Ruy Lopez or Italian Game setup without the annoyance of a ...Bb4 pin.",
-        "Black can seize the initiative in the center with an early ...d5, challenging White's passive play.",
+        "White keeps options open: b4 and Bb2 aiming at e5, or Nc3 with d4 to control the centre.",
+        "White may steer towards an Italian or Vienna set-up in which a3 rules out ...Bb4 and can later support b4.",
+        "Black can seize the initiative in the centre with an early ...d5, challenging White's passive play.",
         "Black develops actively with ...Nf6 and ...Bc5, looking to exploit White's loss of tempo."
       ],
       "version": "1.0",
@@ -37219,7 +37219,7 @@
     "name": "Bishop's Opening: 3.d3 d5",
     "scid": "C24",
     "analysis_json": {
-      "description": "This variation of the Bishop's Opening leads to a balanced and strategic game where both sides immediately contest the center. White's quiet 3.d3 aims for a solid structure, but Black's principled 3...d5 response forces the issue, often leading to an open and equal middlegame. This opening is ideal for players who appreciate classical principles, piece maneuvering, and fighting for subtle positional advantages over sharp, tactical skirmishes.",
+      "description": "This variation of the Bishop's Opening leads to a balanced and strategic game where both sides immediately contest the centre. White's quiet 3.d3 aims for a solid structure, but Black's principled 3...d5 response forces the issue, often leading to an open and equal middlegame. This opening is ideal for players who appreciate classical principles, piece manoeuvring, and fighting for subtle positional advantages over sharp, tactical skirmishes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -37259,9 +37259,9 @@
         "The role of the d5-square"
       ],
       "common_plans": [
-        "White typically plays exd5 Nxd5, followed by developing with Nf3, O-O, and often c3 to bolster the center and prepare a future d4 push.",
-        "Black aims to complete development smoothly (...Be7, ...O-O), utilize the active knight on d5, and can challenge White's central setup with moves like ...c5.",
-        "Both sides often maneuver to control the open e-file and d-file after the central pawns are exchanged.",
+        "White typically plays exd5 Nxd5, followed by developing with Nf3, O-O, and often c3 to bolster the centre and prepare a future d4 push.",
+        "Black aims to complete development smoothly (...Be7, ...O-O), utilise the active knight on d5, and can challenge White's central set-up with moves like ...c5.",
+        "After the central exchange on d5, White can use the half-open e-file against the e5-pawn with a rook on e1, while Black has the half-open d-file against d3.",
         "The game frequently simplifies into a balanced endgame where small structural differences or piece activity can be decisive."
       ],
       "version": "1.0",
@@ -40902,7 +40902,7 @@
     "name": "Vienna: 2...Nc6 3.Bc4 Bc5 4.d3",
     "scid": "C25k",
     "analysis_json": {
-      "description": "This variation of the Vienna Game leads to a quiet, strategic battle reminiscent of the Giuoco Pianissimo. Both sides develop symmetrically, creating a solid foundation for a maneuvering middlegame. The game's character is defined by long-term planning and the patient accumulation of small advantages, often revolving around White's eventual f2-f4 pawn break. It is ideal for positional players who enjoy subtle piece play and understanding pawn structures over sharp, tactical complications.",
+      "description": "This variation of the Vienna Game leads to a quiet, strategic battle reminiscent of the Giuoco Pianissimo. Both sides develop symmetrically, creating a solid foundation for a manoeuvring middlegame. The game's character is defined by long-term planning and the patient accumulation of small advantages, often revolving around White's eventual f2-f4 pawn break. It is ideal for positional players who enjoy subtle piece play and understanding pawn structures over sharp, tactical complications.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -40942,10 +40942,10 @@
         "Symmetrical development"
       ],
       "common_plans": [
-        "For White, a primary plan is to complete development (Nf3, 0-0) and prepare the f2-f4 pawn break to challenge Black's central grip and open the f-file for an attack.",
-        "For Black, the goal is to create a solid, flexible setup with moves like ...Nf6, ...d6, and ...0-0, ready to react to White's plans, often by preparing a counter-break with ...d5.",
-        "White may maneuver the queen's knight via Nc3-e2-g3 to support the kingside and the f4-push, while also preparing to challenge Black's light-squared bishop.",
-        "Both sides often engage in a slow maneuvering game, improving piece placement and waiting for the opponent to create a weakness before committing to a concrete plan."
+        "For White, the main idea is the f2-f4 pawn break: play f4 before committing the g1-knight (Nf3 or Nge2 afterwards), castle, and open the f-file for an attack.",
+        "For Black, the goal is to create a solid, flexible set-up with moves like ...Nf6, ...d6, and ...O-O, ready to react to White's plans, often by preparing a counter-break with ...d5.",
+        "White may play Na4 to exchange Black's dark-squared bishop, or Be3 to challenge it, reducing Black's pressure on f2 and g1.",
+        "Both sides often engage in a slow manoeuvring game, improving piece placement and waiting for the opponent to create a weakness before committing to a concrete plan."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:22:23.445Z"
@@ -150482,8 +150482,8 @@
         "Attack on the King"
       ],
       "common_plans": [
-        "White aims to recapture on d4 (often with the queen after Nf3), complete development rapidly, and use open files to launch an attack on Black's king.",
-        "Black seeks to consolidate the extra pawn, challenge White's central control with a timely ...d5, and neutralize the initiative to reach a favorable middlegame or endgame."
+        "White: Play 4.Nf3 and meet 4...Nxe4 with 5.Qxd4, or choose 4.e5 d5 5.Bb5+; either way, complete development rapidly and use the open lines to attack Black's king.",
+        "Black seeks to consolidate the extra pawn, challenge White's central control with a timely ...d5, and neutralise the initiative to reach a favourable middlegame or endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:44:14.467Z"

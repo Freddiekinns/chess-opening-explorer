@@ -26446,5 +26446,65 @@
     "verdict": "fixed",
     "contentHash": "64c325e9faca0089",
     "notes": "British spellings only."
+  },
+  "r1bqkb1r/ppp2ppp/5n2/3Pp1N1/2Bn4/8/PPPP1PPP/RNBQK2R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "2e08f55dbd6c8dae",
+    "notes": "Black plan supported the d4-knight with ...c6 and missed the point of the line; now 6.c3 b5! 7.Bf1 Nxd5 8.cxd4 Qxg5, regaining the material. British spellings."
+  },
+  "rnbqkbnr/pppp2pp/8/4pP2/8/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "b98f8df22e8d4eb7",
+    "notes": "Black plan used an f-file blocked by the f5-pawn; now 3...e4 4.Ne5, ...Nf6, ...d6 or ...d5 and ...Bxf5. British spellings."
+  },
+  "r1bqkbnr/pp1p1ppp/2n1p3/2p5/4PP2/2N5/PPPP2PP/R1BQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "2d64882d3959ad97",
+    "notes": "White plan routed the c3-knight via e2 to g3; now Qe1-h4 and the f-file after f4-f5. British spellings."
+  },
+  "rnbqkbnr/pppppp1p/8/6p1/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "6d006ec203d46ec4",
+    "notes": "Plans now Bxg5 or h4 against the g5-pawn, ...Bg7 hitting d4, ...h6 and ...c5 or ...d6. British spellings."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/8/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQ - 0 6": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "6196d53ae3f7b67c",
+    "notes": "British spellings only."
+  },
+  "rnbqkb1r/ppp1pp1p/3p1np1/8/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "b0e982e2eab02916",
+    "notes": "British spellings only."
+  },
+  "rnbqkb1r/p2ppppp/5n2/1PpP4/8/8/PP2PPPP/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "1d4c22f4add92b60",
+    "notes": "British spellings only."
+  },
+  "r1bqkbnr/1pp2ppp/p1p5/4N3/4P3/8/PPPP1PPP/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "fe730361363cde98",
+    "notes": "Overview called 5.Nxe5 sharp and aimed at a kingside majority; 5...Qd4 6.Nf3 Qxe4+ 7.Qe2 Qxe2+ 8.Kxe2 regains the pawn, leaves Black the bishop pair and removes White's majority. The first rewrite kept the 4-v-3 majority and was rejected, then corrected and accepted."
+  },
+  "rnbqkb1r/pppppppp/5n2/8/1P6/8/P1PPPPPP/RNBQKBNR w KQkq - 1 2": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "55c2600f8f66e65a",
+    "notes": "British spellings only."
+  },
+  "rnb1kb1r/pp2pppp/2p2n2/q7/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "f10d7c8e2fb64df0",
+    "notes": "White plan (Be2, O-O, a3 against the queen) replaced by Bc4 and Bd2, breaking the pin on the c3-knight, then Ne5 and Qe2. Castling written 0-0 corrected; British spellings."
   }
 }

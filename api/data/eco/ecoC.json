@@ -63573,7 +63573,7 @@
       "scid": "Latvian Gambit: 3.exf5"
     },
     "analysis_json": {
-      "description": "The Latvian Gambit Accepted is a hyper-aggressive and risky defense where Black immediately challenges the center at the cost of a pawn and significant king safety. This opening leads to a sharp, double-edged tactical battle where initiative and calculation are paramount. It is best suited for daring, attacking players who enjoy chaotic positions and are willing to gamble for a quick knockout, fully aware that their own king is often the primary target.",
+      "description": "The Latvian Gambit Accepted is a hyper-aggressive and risky defence where Black immediately challenges the centre at the cost of a pawn and significant king safety. This opening leads to a sharp, double-edged tactical battle where initiative and calculation are paramount. It is best suited for daring, attacking players who enjoy chaotic positions and are willing to gamble for a quick knockout, fully aware that their own king is often the primary target.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -63616,8 +63616,8 @@
         "King Hunt"
       ],
       "common_plans": [
-        "White: Consolidate the extra pawn, control the d4-square, develop rapidly, and launch a decisive attack against Black's exposed king.",
-        "Black: Use the open f-file to attack, develop pieces to pressure White's center, and create immediate threats to prevent White from consolidating.",
+        "White: Meet 3...e4 with 4.Ne5, keeping the knight centralised, then develop with Be2 or d3 and castle, holding the extra pawn while Black's king is loose.",
+        "Black: Push ...e4 to drive the f3-knight, develop with ...Nf6 and ...d6 or ...d5, and win back the f5-pawn with ...Bxf5 when possible, creating threats before White consolidates.",
         "White: Systematically exchange pieces to transition into a winning endgame with an extra pawn.",
         "Black: Sacrifice more material if necessary to maintain the attack and complicate the position."
       ],
@@ -103161,7 +103161,7 @@
       "icsbot": "Fritz Variation, 2 Knights "
     },
     "analysis_json": {
-      "description": "The Fritz Variation is a sharp and ambitious counter-attack within the Two Knights Defense, where Black sacrifices a pawn with 5...Nd4 to seize the initiative. Instead of passively defending, Black creates immediate tactical complications, banking on superior development and the power of the centralized knight to overwhelm White. This opening is perfect for dynamic, creative players who enjoy sharp battles and are comfortable playing for compensation rather than material.",
+      "description": "The Fritz Variation is a sharp and ambitious counter-attack within the Two Knights Defence, where Black sacrifices a pawn with 5...Nd4 to seize the initiative. Instead of passively defending, Black creates immediate tactical complications, banking on superior development and the power of the centralized knight to overwhelm White. This opening is perfect for dynamic, creative players who enjoy sharp battles and are comfortable playing for compensation rather than material.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -103202,8 +103202,8 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "Black's Plan: Support the d4-knight with ...c6, develop rapidly, and use active pieces to create threats against White's king and weak points like f2 and c2.",
-        "White's Plan: Challenge the d4-knight with c3, consolidate the extra pawn, complete development, and neutralize Black's initiative to convert the material advantage in the endgame."
+        "Black's Plan: Answer 6.c3 with 6...b5!, deflecting the c4-bishop, so that after 7.Bf1 Nxd5 8.cxd4 Qxg5 Black has regained the material, with active pieces and threats against White's uncastled king.",
+        "White's Plan: Challenge the d4-knight with c3, consolidate the extra pawn, complete development, and neutralise Black's initiative to convert the material advantage in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:03:01.769Z"
@@ -151903,7 +151903,7 @@
     "eco": "C68",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The 5. Nxe5 line of the Ruy Lopez Exchange Variation is a sharp and highly tactical departure from the quieter, more strategic main lines. White immediately challenges Black's pawn structure, aiming to leverage a kingside pawn majority in the endgame, but this comes at the cost of allowing Black significant counterplay. This opening leads to concrete, forcing variations where precise calculation is paramount, suiting players who enjoy tactical skirmishes and are comfortable defending against immediate threats to achieve long-term strategic goals.",
+      "description": "Taking on e5 at once is premature in the Ruy Lopez Exchange Variation: 5...Qd4 hits the knight and the e4-pawn, and after 6.Nf3 Qxe4+ 7.Qe2 Qxe2+ 8.Kxe2 Black has regained the pawn and keeps the bishop pair in a level, queenless position. With the e4-pawn gone, White no longer has the kingside pawn majority that is the usual point of the Exchange Variation, so Black is at least equal. It suits players who are happy with a quiet endgame rather than a sharp middlegame.",
       "style_tags": [
         "Tactical",
         "Sharp",
@@ -151943,7 +151943,7 @@
         "Transition to a Favorable Endgame"
       ],
       "common_plans": [
-        "White: Survive Black's initial queen activity, consolidate, trade pieces to simplify into a winning king and pawn endgame by pushing the kingside majority.",
+        "White: After 5...Qd4 6.Nf3 Qxe4+ 7.Qe2, accept the queen trade and complete development with d3, Nc3 and Be3 or Bf4, aiming to neutralise the bishop pair; apart from Black's doubled c-pawns the structure is now symmetrical.",
         "Black: Use the queen (via ...Qd4) to create immediate threats, regain the pawn, and leverage the bishop pair and open files for a middlegame attack."
       ],
       "version": "1.0",

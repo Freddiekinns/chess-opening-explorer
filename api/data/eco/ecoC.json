@@ -1465,7 +1465,7 @@
       "icsbot": "Mediterranean Defense, French "
     },
     "analysis_json": {
-      "description": "The Mediterranean Defense is a provocative and less common line within the French Defense. By immediately challenging the e4-pawn with 2...Nf6, Black forces White to make an early decision about the center, often leading to structures resembling the Advance Variation. This opening is ideal for strategic players who enjoy taking their opponents out of mainstream theory and are comfortable navigating closed positions where understanding pawn breaks and piece maneuvering is paramount.",
+      "description": "The Mediterranean Defence (2...Nf6) attacks e4 at once instead of playing ...d5. White can transpose to the Classical French with 3.Nc3 d5, or gain space with 3.e5, after which 3...Nd5 leads to Alekhine-like positions in which White chases the knight with c4 or supports the centre with Nf3 and c3. It suits strategic players who enjoy taking opponents out of mainstream theory and are comfortable with pawn-chain structures.",
       "style_tags": [
         "Provocative",
         "Strategic",
@@ -1505,9 +1505,9 @@
         "Provocation"
       ],
       "common_plans": [
-        "Black's Plan: After White's likely 3.e5, Black repositions the knight to d7 and prepares the ...c5 pawn break to attack the base of White's pawn chain at d4. This is often supported by ...Nc6, ...Qb6, and developing the light-squared bishop via ...b6.",
-        "White's Plan: Solidify the central space advantage gained by e5. Support the d4-pawn with moves like c3 and Nf3, and develop pieces to control key squares and restrict Black's counterplay.",
-        "Black's Counterplay: Black aims to create counterplay on the queenside and in the center, targeting the d4 pawn and seeking to trade off White's active pieces, particularly the light-squared bishop.",
+        "Black's Plan: After 3.e5, put the knight on d5 and attack White's centre: with ...d6, as in the Alekhine, if White chases it, or with ...c5, ...Nc6 and ...Qb6 against d4 if White supports the centre instead.",
+        "White's Plan: After 3.e5, gain space and time against the knight with c4, or support the d4-pawn with Nf3 and c3, and keep the e5-pawn as a cramping wedge.",
+        "Black's Counterplay: If White plays 3.Nc3, answer 3...d5 and enter a Classical French, where Black's counterplay comes from ...c5 and the queenside.",
         "White's Attack: With a space advantage, White may launch a kingside attack, especially if Black castles short, using the advanced e5-pawn as a launching pad."
       ],
       "version": "1.0",
@@ -57136,7 +57136,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Modern Defense is a direct and ambitious response to the King's Gambit, immediately challenging White's central control with the ...d5 thrust. Instead of clinging to the extra pawn, Black aims to neutralize White's initiative, open lines for rapid development, and create a dynamic, often balanced, struggle. This opening is perfect for players who want to meet aggression with a principled and active counter-strike, leading to a rich tactical and strategic battle.",
+      "description": "The Modern Defence is a direct and ambitious response to the King's Gambit, immediately challenging White's central control with the ...d5 thrust. Instead of clinging to the extra pawn, Black aims to neutralise White's initiative, open lines for rapid development, and create a dynamic, often balanced, struggle. This opening is perfect for players who want to meet aggression with a principled and active counter-strike, leading to a rich tactical and strategic battle.",
       "style_tags": [
         "Dynamic",
         "Counter-attacking",
@@ -57177,10 +57177,10 @@
         "Exploiting the open f-file (White)"
       ],
       "common_plans": [
-        "White: After exd5, develop with Nc3 and Bc4, castle kingside, and use the open f-file to generate an attack against the black king.",
-        "Black: Recapture on d5 (often with the Queen), complete development quickly (Nc6, Nf6), and challenge White's control, often by pinning the Nf3 with ...Bg4.",
-        "Black: Neutralize White's pressure on the f-file and seek to exploit the slightly weakened position of the white king.",
-        "White: Control the center and prove that Black's early queen development can be punished."
+        "White: Take with exd5, then develop with Bc4 or Bb5+, Nc3 and O-O, aiming to regain the f4-pawn and open the f-file.",
+        "Black: After exd5, win the pawn back, usually by developing the knight to f6 and taking with it, or at once with the queen; complete development quickly and often pin the f3-knight with ...Bg4.",
+        "Black: After exd5, keep the f4-pawn when it is safe to do so, and use the newly opened e-file against White's uncastled king.",
+        "White: Control the centre and prove that Black's early queen development can be punished."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:10:48.124Z"
@@ -57198,7 +57198,7 @@
       "scid": "KGA: Scandinavian, 4.exd5"
     },
     "analysis_json": {
-      "description": "The Modern Defense is a sharp and principled response to the King's Gambit, where Black immediately challenges White's central control with ...d5. Instead of clinging to the extra pawn, Black seeks to neutralize White's initiative through rapid development and counterplay, leading to dynamic and open positions. This opening suits players who are confident in tactical exchanges and prefer to fight for the initiative rather than passively defend.",
+      "description": "The Modern Defence is a sharp and principled response to the King's Gambit, where Black immediately challenges White's central control with ...d5. Instead of clinging to the extra pawn, Black seeks to neutralise White's initiative through rapid development and counterplay, leading to dynamic and open positions. This opening suits players who are confident in tactical exchanges and prefer to fight for the initiative rather than passively defend.",
       "style_tags": [
         "Dynamic",
         "Counter-attacking",
@@ -57241,10 +57241,10 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Develop quickly with moves like Bc4 and Nc3, castle kingside, and use the open f-file to generate an attack against Black's king.",
-        "Black: Recapture on d5 (e.g., with ...Nf6 followed by ...Nxd5), complete development, and neutralize White's pressure, often aiming for a favorable endgame.",
-        "White: Exert pressure on the d5-pawn and try to establish a space advantage in the center.",
-        "Black: Challenge White's central setup and create counter-chances by targeting White's slightly exposed king."
+        "White: Develop quickly with Bc4 or Bb5+, Nc3 and O-O, and aim to win back the f4-pawn, after which the f-file opens for the rook.",
+        "Black: Recapture on d5 (e.g., with ...Nf6 followed by ...Nxd5), complete development, and neutralise White's pressure, often aiming for a favourable endgame.",
+        "White: Try to keep the extra d5-pawn for a while with c4 or Bc4, so that Black must work to regain it.",
+        "Black: Hold the f4-pawn where it is safe to do so, for example with ...Bd6 or ...g5, and use the open e-file against White's king while it is still in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:11:00.734Z"
@@ -91651,7 +91651,7 @@
     "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. c3",
     "name": "Italian Game: Classical Variation, Albin Gambit",
     "analysis_json": {
-      "description": "This position marks a critical crossroads in the Italian Game. White's 5.c3 is a clear declaration of intent to build a powerful pawn center with d4, leading to a strategically rich game. The 'Albin Gambit' name refers to one of Black's sharpest replies (5...d5 6.exd5 e4!?), highlighting the dynamic and tactical potential of the position. This opening is perfect for players who enjoy classical principles and are ready to navigate complex middlegames arising from the central struggle.",
+      "description": "This position marks a critical crossroads in the Italian Game. White's 5.c3 is a clear declaration of intent to build a powerful pawn centre with d4, leading to a strategically rich game. The 'Albin Gambit' name refers to one of Black's sharpest replies (5...d5 6.exd5 e4!?), highlighting the dynamic and tactical potential of the position. This opening is perfect for players who enjoy classical principles and are ready to navigate complex middlegames arising from the central struggle.",
       "style_tags": [
         "Classical",
         "Strategic",
@@ -91695,9 +91695,9 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Execute the d4 pawn break to seize the center, develop pieces to active squares, and use the space advantage to build an attack.",
-        "Black: Counter White's central plan with an immediate ...d5 strike, potentially sacrificing a pawn for initiative and rapid development.",
-        "Black: Adopt a more solid setup with ...d6, controlling the d5-square and preparing to challenge White's center later.",
+        "White: Execute the d4 pawn break to seize the centre, develop pieces to active squares, and use the space advantage to build an attack.",
+        "Black: Counter White's central plan with an immediate ...d5, opening the centre before White can play d4.",
+        "Black: Adopt a more solid setup with ...d6, controlling the d5-square and preparing to challenge White's centre later.",
         "White: After d4, manage the central tension, often leading to an Isolated Queen's Pawn or hanging pawns, and play around those structures."
       ],
       "version": "1.0",
@@ -152829,7 +152829,7 @@
     "eco": "C23",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This is a hyper-aggressive and primitive attempt to achieve the famous Scholar's Mate by targeting the f7 pawn. While highly effective against unsuspecting beginners, it is considered unsound at higher levels as the early queen development can be easily punished. This opening is perfect for players learning the fundamentals of attack and defense, highlighting the importance of king safety and the risks of premature attacks.",
+      "description": "This is a hyper-aggressive and primitive attempt to achieve the famous Scholar's Mate by targeting the f7 pawn. While highly effective against unsuspecting beginners, it is considered unsound at higher levels as the early queen development can be easily punished. This opening is perfect for players learning the fundamentals of attack and defence, highlighting the importance of king safety and the risks of premature attacks.",
       "style_tags": [
         "Aggressive",
         "Tactical",

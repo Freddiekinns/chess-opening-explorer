@@ -11938,7 +11938,7 @@
       "icsbot": "Ware; Meadow Hay; Crab "
     },
     "analysis_json": {
-      "description": "The Ware Opening is a highly unconventional flank move, immediately sidestepping all mainstream theory. By playing 1. a4, White prepares to develop the a1-rook and exerts control over the b5 square, but cedes central control to Black from the very first move. This opening is best suited for creative or psychological players who wish to surprise their opponents and navigate unique, non-theoretical positions where general understanding and ingenuity are more important than memorized lines.",
+      "description": "The Ware Opening is a highly unconventional flank move, immediately sidestepping all mainstream theory. By playing 1. a4, White prepares to develop the a1-rook and exerts control over the b5 square, but cedes central control to Black from the very first move. This opening is best suited for creative or psychological players who wish to surprise their opponents and navigate unique, non-theoretical positions where general understanding and ingenuity are more important than memorised lines.",
       "style_tags": [
         "Unorthodox",
         "Irregular",
@@ -11977,9 +11977,9 @@
         "Transpositional Possibilities"
       ],
       "common_plans": [
-        "White aims for queenside expansion with an early Rb1 and b4, often fianchettoing the bishop to b2 to control the long diagonal.",
-        "White may use the rook on the third rank (Ra3) to support the center or transfer to the kingside.",
-        "Black typically seizes the center with ...e5 and/or ...d5, gaining a space advantage and developing pieces naturally.",
+        "White aims for queenside expansion with b4 and Bb2, the bishop controlling the long diagonal, with a4 supporting a later b5.",
+        "White may use the rook on the third rank (Ra3) to support the centre or transfer to the kingside.",
+        "Black typically seizes the centre with ...e5 and/or ...d5, gaining a space advantage and developing pieces naturally.",
         "Black can challenge White's queenside plan by playing ...a5 or simply focus on exploiting White's slow development."
       ],
       "version": "1.0",
@@ -13625,7 +13625,7 @@
       "eco_js": "Bird Opening, 1... Nf6"
     },
     "analysis_json": {
-      "description": "The Bird Opening is a flank opening where White immediately stakes a claim on the critical e5 square. Black's response 1...Nf6 is the most common, preventing an immediate e2-e4 and developing a piece. The game typically evolves into a strategic battle where White aims to control the center from the wing, often leading to unique and less-theoretical positions. This opening suits creative and strategic players who enjoy steering the game into unorthodox channels and understanding specific pawn structures over memorizing long lines.",
+      "description": "The Bird Opening (1.f4) stakes a claim to the e5 square from the wing. 1...Nf6 is a flexible reply that develops a piece and keeps an eye on e4, leaving Black free to choose ...d5, ...g6 or ...d6 with ...e5 later. White usually continues with Nf3 and either g3, Bg2 and O-O (a reversed Leningrad Dutch) or b3 and Bb2, and the play is strategic and less theoretical, suiting creative players who like unusual structures rather than memorising long lines.",
       "style_tags": [
         "Flank Opening",
         "Strategic",
@@ -13666,8 +13666,8 @@
       ],
       "common_plans": [
         "White: Establish control over the e5 square, often with a fianchetto (b3, Bb2) or a Stonewall setup (d4, e3), and prepare a kingside attack.",
-        "Black: Challenge White's central ambitions with ...d5, develop quickly, and prepare to counterattack in the center or exploit the weaknesses around White's king.",
-        "White: Utilize the open f-file for the rook, sometimes by keeping the king in the center or castling queenside in aggressive variations.",
+        "Black: Challenge White's central ambitions with ...d5, develop quickly, and prepare to counterattack in the centre or exploit the weaknesses around White's king.",
+        "White: Develop with Nf3, e3 and Be2, castle short, and use the f-pawn and the f1-rook for kingside play, often with the queen swinging to h4 by way of e1.",
         "Black: Often fianchettoes the king's bishop (...g6, ...Bg7) to control key diagonals and put pressure on White's central setup."
       ],
       "version": "1.0",
@@ -18784,7 +18784,7 @@
     "name": "Reti: 1...c5",
     "scid": "A04",
     "analysis_json": {
-      "description": "This variation of the Reti is a hypermodern and highly flexible system that typically transposes into a Symmetrical English. Both sides delay occupying the center with pawns, instead opting to control it from the flanks with pieces, particularly fianchettoed bishops. The resulting game is deeply strategic, focusing on subtle maneuvering and long-term structural plans, making it ideal for patient players who excel at understanding positional nuances and outplaying their opponents in complex middlegames.",
+      "description": "This variation of the Reti is a hypermodern and highly flexible system that typically transposes into a Symmetrical English. Both sides delay occupying the centre with pawns, instead opting to control it from the flanks with pieces, particularly fianchettoed bishops. The resulting game is deeply strategic, focusing on subtle manoeuvring and long-term structural plans, making it ideal for patient players who excel at understanding positional nuances and outplaying their opponents in complex middlegames.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -18827,10 +18827,10 @@
         "Fianchetto"
       ],
       "common_plans": [
-        "For White: Complete the kingside fianchetto (Bg2, 0-0), play c4 to challenge the center, and seek to control the d5 square. Often prepares a queenside expansion with Rb1 and b4.",
+        "For White: Complete the kingside fianchetto (Bg2, O-O), play c4 to challenge the centre, and seek to control the d5 square. Often prepares a queenside expansion with Rb1 and b4.",
         "For Black: Mirror White's setup with ...g6, ...Bg7, and ...Nc6 to fight for central control, particularly the d4 square. A key decision is when and if to play the ...d5 pawn break.",
-        "Both sides often maneuver to provoke weaknesses in the opponent's camp before committing to a central pawn break.",
-        "The game can transpose to various Sicilian or King's Indian Attack structures depending on the move order and plans chosen."
+        "White: Instead of c4, White can keep the Réti flexible with d3, O-O and e4, reaching a King's Indian Attack against Black's Sicilian set-up.",
+        "Black: If White plays c4 the game becomes a Symmetrical English, where Black can strike with ...d5 at the right moment or keep the symmetry with ...g6 and ...Bg7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:01:48.618Z"
@@ -107786,7 +107786,7 @@
     "name": "Old Indian: 3.Nf3",
     "scid": "A53",
     "analysis_json": {
-      "description": "The Old Indian Defense is a highly solid and resilient response to 1.d4, characterized by its emphasis on creating a robust, flexible pawn structure. Unlike the more aggressive King's Indian, Black develops the king's bishop to e7, leading to a more closed and strategic game where maneuvering and long-term planning are paramount. This opening is perfect for patient, strategic players who enjoy slowly outplaying their opponents from a secure foundation.",
+      "description": "The Old Indian Defence is a highly solid and resilient response to 1.d4, characterised by its emphasis on creating a robust, flexible pawn structure. Unlike the more aggressive King's Indian, Black develops the king's bishop to e7, leading to a more closed and strategic game where manoeuvring and long-term planning are paramount. This opening is perfect for patient, strategic players who enjoy slowly outplaying their opponents from a secure foundation.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -107827,9 +107827,9 @@
       ],
       "common_plans": [
         "For Black, a key plan is to achieve the ...e5 pawn break to challenge White's central control, often supported by ...Nbd7.",
-        "Black often prepares queenside expansion with ...c6 and ...a6, aiming for a minority attack with ...b5 to create weaknesses in White's camp.",
-        "White typically aims to secure a space advantage in the center, often with a fianchetto setup (g3, Bg2) to control the long diagonal and prepare for a central push with e4.",
-        "White will maneuver pieces to exploit Black's slightly passive setup, aiming to restrict Black's pieces and build pressure on the queenside or in the center."
+        "Black often prepares queenside expansion with ...c6 and ...a6, followed by ...b5 to gain space and create weaknesses in White's camp.",
+        "White typically takes space with Nc3 and e4, or fianchettoes with g3 and Bg2, keeping firm control of the centre.",
+        "White: Once Black plays ...e5, choose between keeping the tension, exchanging on e5 to open the d-file, and closing the centre with d5 to gain queenside space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:55:49.826Z"

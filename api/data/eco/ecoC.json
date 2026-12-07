@@ -4306,7 +4306,7 @@
     "name": "French: Exchange, 4.Bd3",
     "scid": "C01h",
     "analysis_json": {
-      "description": "The French Exchange with 4.Bd3 is a subtle and ambitious approach to a seemingly quiet opening. While the symmetrical pawn structure often leads to a strategic game, White's active bishop development signals an intent to seize the initiative and play for a kingside attack. This opening is perfect for strategic players who enjoy building a small, persistent advantage through superior piece activity and clear planning, rather than engaging in the sharp, theoretical battles of other French variations.",
+      "description": "The French Exchange with 4.Bd3 puts the king's bishop on its best diagonal at once, eyeing h7 and keeping Black's light-squared bishop off f5. The pawns are symmetrical, the e-file is open and Black's light-squared bishop, usually the French's problem piece, is free, so the position is level and calm. The fight is about piece activity: pins with Bg5 and ...Bg4, control of the open e-file, and imbalancing breaks such as c2-c4 for White or ...c5 for Black. It suits players who like clear, quiet positions where a small edge in activity can decide the game.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -4346,10 +4346,10 @@
         "Breaking the Symmetry"
       ],
       "common_plans": [
-        "White: Develop harmoniously with Nf3, 0-0, and c3, often followed by preparing a kingside attack with moves like Ng5, h4, or even Qh5.",
-        "Black: Complete development, neutralize White's initiative, and seek to create imbalances, often by challenging for the center with ...c5 or rerouting the 'bad' bishop.",
-        "White: Play for a space advantage and better piece coordination, leveraging the active bishop on d3.",
-        "Black: Achieve equality by trading pieces and transitioning into a balanced endgame where the symmetrical pawns offer no disadvantage."
+        "White: Develop with Nf3, O-O, Re1 and c3 or Bg5, contest the open e-file and keep the d3-bishop aimed at h7.",
+        "Black: Develop actively with ...Bd6, ...Nf6 or ...Ne7, ...O-O and ...Bg4 to pin the f3-knight, and challenge the e-file with ...Re8.",
+        "White: Create an imbalance with c2-c4, accepting an isolated d-pawn in return for active pieces, or plant a knight on e5.",
+        "Black: Free the game with ...c5, or trade the major pieces on the open e-file and head for a level endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:46:27.808Z"
@@ -50155,7 +50155,7 @@
       "icsbot": "Falkbeer Countergambit Accepted, KGD "
     },
     "analysis_json": {
-      "description": "The Falkbeer Countergambit is a sharp and aggressive response to the King's Gambit, where Black immediately challenges White's central ambitions. By accepting the counter-gambit with 3.exd5, White enters a dynamic and open battle where Black typically sacrifices a pawn for a lead in development and lasting initiative. This opening is ideal for tactical players who enjoy seizing the momentum and launching early attacks, often at the cost of material.",
+      "description": "The Falkbeer Countergambit meets the King's Gambit with 2...d5, and here White has taken the pawn with 3.exd5. Black is a pawn down and plays for compensation, usually with 3...e4, a wedge that cramps White's development, followed by quick piece play against a king loosened by f2-f4. White's task is to undermine the e4-pawn, typically with d3, and consolidate the extra pawn. It suits tactical players who enjoy open lines and an early initiative, at the cost of material.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -50198,8 +50198,8 @@
         "Exploiting King Weaknesses"
       ],
       "common_plans": [
-        "Black: Follow up with 3...e4 to cramp White, develop pieces rapidly (Nc6, Bc5, Nf6), and attack White's vulnerable king position.",
-        "White: Challenge Black's advanced e-pawn with moves like d4 and Nc3, try to consolidate the extra pawn, and use the semi-open f-file for counterplay against f7."
+        "Black: Play 3...e4 to cramp White, then develop quickly with ...Nf6, ...Bc5 and ...O-O, aiming at White's loosened kingside and the g1-a7 diagonal.",
+        "White: Strike at the e4-pawn with d3 (4.d3 Nf6 5.dxe4 Nxe4), then develop with Nf3, Qe2 and Be3 to consolidate the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:10:17.651Z"
@@ -70841,7 +70841,7 @@
       "eco_js": "Petrov's Defense, 3. Nxe5 d6 4. Nf3"
     },
     "analysis_json": {
-      "description": "Petrov's Defense, also known as the Russian Game, is a highly respected and solid response to 1.e4. By immediately challenging White's central knight, Black aims to neutralize the first-player advantage and create a symmetrical, balanced position. This opening is perfect for strategic players who are comfortable with precise maneuvering, understanding subtle pawn structures, and are often happy to steer the game towards a technical endgame.",
+      "description": "Petrov's Defence, also known as the Russian Game, is a highly respected and solid response to 1.e4. Instead of defending e5, Black counter-attacks the e4-pawn; after 3.Nxe5 d6 4.Nf3 Black usually recaptures with 4...Nxe4, reaching a symmetrical position with the e-file the main open line. Black aims to neutralise the first-move advantage, and the opening suits strategic players who are comfortable with precise manoeuvring and are often happy to steer the game towards a technical endgame.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -70881,9 +70881,9 @@
         "Transition to Favorable Endgame"
       ],
       "common_plans": [
-        "White: Play d4 and c4 to challenge the center, seeking a space advantage and preventing Black from equalizing easily.",
-        "Black: Complete development, challenge White's central pawn with ...c5, and trade pieces to simplify into an equal endgame.",
-        "Both sides: Maneuver pieces to control key files (d- and e-files) and prepare for a potential endgame where pawn structure is critical."
+        "White: After 4...Nxe4 5.d4 d5 6.Bd3, castle, put a rook on e1 and attack the e4-knight and d5-pawn with c4 to make use of the small lead in development; 5.Nc3, often followed by long castling, is a sharper option.",
+        "Black: Recapture with 4...Nxe4, support the knight with ...d5, develop with ...Bd6 or ...Be7, ...Nc6 and ...O-O, and trade pieces towards an equal position.",
+        "Both sides: Manoeuvre pieces to control key files (d- and e-files) and prepare for a potential endgame where pawn structure is critical."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:23:06.531Z"

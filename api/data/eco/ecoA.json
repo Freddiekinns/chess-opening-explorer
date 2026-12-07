@@ -13860,9 +13860,9 @@
       ],
       "common_plans": [
         "For Black: After 2.fxe5, play ...d6 to open the position, develop pieces rapidly towards the kingside, and launch a direct attack on the exposed white king.",
-        "For White: Accept the gambit with 2.fxe5, try to consolidate the extra pawn, secure the king (often with g3 and Bg2), and fend off Black's initiative.",
-        "For Black: Maintain pressure and the initiative at all costs, often using the open f- and e-files for major pieces to create threats, even if it requires further material investment.",
-        "For White: If Black's attack is neutralized, use the material advantage to transition into a favorable endgame."
+        "For White: Accept the gambit with 2.fxe5 and, after 2...d6 3.exd6 Bxd6, play 4.Nf3 to cover h4, then continue with d4 or g3, ready to return material to blunt the ...Qh4+ check and bishop sacrifices on g3.",
+        "For Black: Keep up the pressure with ...Nf6, ...Ng4 or the ...g5-g4 push, aiming the d6-bishop at g3 and h2, and invest more material if that keeps the attack going.",
+        "For White: If Black's attack is neutralised, use the material advantage to transition into a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:35:00.023Z"
@@ -14788,7 +14788,7 @@
     "name": "Bird: 1..c5",
     "scid": "A02",
     "analysis_json": {
-      "description": "This is a sharp and asymmetrical response to Bird's Opening, immediately challenging White's central ambitions. By playing ...c5, Black stakes a claim on the d4 square and prepares for queenside counterplay, creating a dynamic and unbalanced game reminiscent of the Sicilian Defense. This opening suits players who enjoy complex, non-standard positions and are comfortable fighting for the initiative from the very first move.",
+      "description": "This is a sharp and asymmetrical response to Bird's Opening, immediately challenging White's central ambitions. By playing ...c5, Black stakes a claim on the d4 square and prepares for queenside counterplay, creating a dynamic and unbalanced game reminiscent of the Sicilian Defence. This opening suits players who enjoy complex, non-standard positions and are comfortable fighting for the initiative from the very first move.",
       "style_tags": [
         "Asymmetrical",
         "Dynamic",
@@ -14827,9 +14827,9 @@
         "Asymmetrical Pawn Structures"
       ],
       "common_plans": [
-        "White: Support the f4-pawn with Nf3, play e3 and b3 to fianchetto the light-squared bishop, and prepare a kingside attack.",
+        "White: Support the f4-pawn with Nf3, play e3 and b3 to fianchetto the queen's bishop on b2, aiming it at e5 and Black's kingside, and prepare a kingside attack.",
         "Black: Control the d4-square with ...Nc6, often fianchettoing the dark-squared bishop with ...g6 and ...Bg7 to create pressure.",
-        "Black: Challenge the center directly with a timely ...d5 pawn push.",
+        "Black: Challenge the centre directly with a timely ...d5 pawn push.",
         "White: Aim to control the e5 square and use it as an outpost for a knight."
       ],
       "version": "1.0",
@@ -78594,7 +78594,7 @@
       "ct": "Modern Defense, General"
     },
     "analysis_json": {
-      "description": "The Modern Defense is a hypermodern and highly flexible system where Black allows White to build a large pawn center, intending to undermine and attack it from the flanks. It leads to complex, strategically rich middlegames that are less about memorizing theory and more about understanding plans. This opening is perfect for creative, counter-attacking players who are comfortable defending with less space initially and excel at provoking and exploiting weaknesses in the opponent's setup.",
+      "description": "The Modern Defence is a hypermodern and highly flexible system where Black allows White to build a large pawn centre, intending to undermine and attack it from the flanks. It leads to complex, strategically rich middlegames that are less about memorizing theory and more about understanding plans. This opening is perfect for creative, counter-attacking players who are comfortable defending with less space initially and excel at provoking and exploiting weaknesses in the opponent's setup.",
       "style_tags": [
         "Hypermodern",
         "Flexible",
@@ -78637,9 +78637,9 @@
       ],
       "common_plans": [
         "Black: Prepare and execute a central pawn break with ...e5 or ...c5 to challenge White's space advantage and activate the powerful fianchettoed bishop on g7.",
-        "White: Solidify the center, restrict the scope of the Bg7, and use the space advantage to launch an attack on the kingside or expand on the queenside.",
+        "White: Solidify the centre, restrict the scope of the Bg7, and use the space advantage to launch an attack on the kingside or expand on the queenside.",
         "Black: Create queenside counterplay with moves like ...a6 and ...b5 to create a second front and distract White from their central plans.",
-        "White: Often aims to achieve a favorable King's Indian Attack setup or a Maroczy Bind structure to clamp down on Black's counter-play."
+        "White: Take more space with e4 and Nf3 (or the aggressive f4), heading for Averbakh or King's Indian structures, and meet ...c5 with d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T16:20:31.378Z"
@@ -79695,7 +79695,7 @@
       "chronos": "Modern defence"
     },
     "analysis_json": {
-      "description": "The Neo-Old Indian is a flexible and modern hybrid defense that combines ideas from the Old Indian and King's Indian. Black fianchettoes the dark-squared bishop to exert long-range pressure on the center, while the initial ...d6 move maintains solidity and keeps options open, often delaying the development of the g8-knight. This opening leads to a strategically complex and dynamic game, ideal for players who enjoy fighting for the initiative and understanding the nuances of hypermodern counter-attack.",
+      "description": "The Neo-Old Indian is a flexible and modern hybrid defence that combines ideas from the Old Indian and King's Indian. Black fianchettoes the dark-squared bishop to exert long-range pressure on the centre, while the initial ...d6 move maintains solidity and keeps options open, often delaying the development of the g8-knight. This opening leads to a strategically complex and dynamic game, ideal for players who enjoy fighting for the initiative and understanding the nuances of hypermodern counter-attack.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -79739,8 +79739,8 @@
         "Flexibility vs. Space"
       ],
       "common_plans": [
-        "For Black: Prepare and execute the ...e5 pawn break to challenge White's center, often supported by ...Nbd7. Use the g7-bishop to create long-term pressure on White's d4-pawn and queenside. Maintain flexibility with knight development, sometimes opting for ...f5 plans.",
-        "For White: Establish a broad pawn center with e4, aiming for a space advantage. Develop pieces to control key squares and prepare to meet Black's central challenges. Common plans involve a queenside expansion or a central pawn push to open lines for the better-developed pieces."
+        "For Black: Prepare and execute the ...e5 pawn break to challenge White's centre, often supported by ...Nbd7. Use the g7-bishop to create long-term pressure on White's d4-pawn and queenside. Maintain flexibility with knight development, sometimes opting for ...f5 plans.",
+        "For White: Establish a broad pawn centre with e4, aiming for a space advantage. Typical set-ups are Nf3 with Be2, or the more aggressive f4, and White often answers ...e5 with d5 and then expands on the queenside with b4 and c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T16:41:38.595Z"
@@ -137200,7 +137200,7 @@
     "name": "Dutch: 2.Nf3",
     "scid": "A80q",
     "analysis_json": {
-      "description": "The Dutch Defense with 2.Nf3 is a flexible and common way for White to meet Black's ambitious 1...f5. By developing the knight, White prepares to control the key e5-square and keeps options open for various setups, often leading to a fianchetto with g3. The resulting games are strategically complex and imbalanced, suiting players who enjoy fighting for the initiative and navigating asymmetrical pawn structures where long-term plans are paramount.",
+      "description": "The Dutch Defence with 2.Nf3 is a flexible and common way for White to meet Black's ambitious 1...f5. By developing the knight, White prepares to control the key e5-square and keeps options open for various setups, often leading to a fianchetto with g3. The resulting games are strategically complex and imbalanced, suiting players who enjoy fighting for the initiative and navigating asymmetrical pawn structures where long-term plans are paramount.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -137243,7 +137243,7 @@
         "Black: Establish a Stonewall (...d5, ...e6) or Leningrad (...g6, ...Bg7) structure to control e4 and launch a kingside attack.",
         "White: Fianchetto the king's bishop (g3, Bg2), control the e5-square, and expand on the queenside with c4 and b4.",
         "White: Aim to trade Black's dark-squared bishop in the Stonewall to exploit the resulting weak squares.",
-        "Black: Maneuver pieces to support a central pawn break or a flank attack, depending on White's setup."
+        "Black: Manoeuvre pieces to support a central pawn break or a flank attack, depending on White's setup."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:31:13.086Z"

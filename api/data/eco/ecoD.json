@@ -50709,7 +50709,7 @@
     "name": "QGD: 3.cxd5",
     "scid": "D30d",
     "analysis_json": {
-      "description": "The Exchange Variation of the Queen's Gambit Declined creates a symmetrical pawn structure, leading to a game rich in strategic ideas rather than immediate tactical fireworks. White's primary plan is the 'minority attack' on the queenside (b4-b5) to create a weakness in Black's camp, while Black aims for solid development and central control. This opening is perfect for positional players who enjoy executing long-term plans and exploiting subtle structural advantages.",
+      "description": "The Exchange Variation of the Queen's Gambit Declined creates the Carlsbad pawn structure, leading to a game rich in strategic ideas rather than immediate tactical fireworks. White's primary plan is the 'minority attack' on the queenside (b4-b5) to create a weakness in Black's camp, while Black aims for solid development and central control. This opening is perfect for positional players who enjoy executing long-term plans and exploiting subtle structural advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -50752,9 +50752,9 @@
       ],
       "common_plans": [
         "White: Initiate the minority attack with Rb1 and b4-b5 to create a weakness on c6.",
-        "Black: Neutralize White's queenside pressure and seek counterplay in the center or on the kingside.",
+        "Black: Neutralise White's queenside pressure and seek counterplay in the centre or on the kingside.",
         "White: Control the c-file and pressure Black's potential backward c-pawn.",
-        "Black: Solve the problem of the light-squared bishop, often via ...b6 and ...Ba6 or ...Bb7."
+        "Black: Develop the light-squared bishop, which ...exd5 has freed, actively to f5 or g4 (or trade it off), and use pieces such as ...Ne4 and ...Re8 for kingside play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:03:56.073Z"
@@ -70534,7 +70534,7 @@
       "icsbot": "Ragozin Variation, QGD; D38 "
     },
     "analysis_json": {
-      "description": "The Ragozin Defense is a dynamic and highly respected system against the Queen's Gambit, blending the solidity of the QGD with the active piece play of the Nimzo-Indian. By pinning the c3 knight, Black immediately challenges White's central control and creates complex, unbalanced positions. This opening is perfect for ambitious players who enjoy strategic complexity and are comfortable with both positional maneuvering and sharp tactical skirmishes.",
+      "description": "The Ragozin Defence is a dynamic and highly respected system against the Queen's Gambit, blending the solidity of the QGD with the active piece play of the Nimzo-Indian. By pinning the c3 knight, Black immediately challenges White's central control and creates complex, unbalanced positions. This opening is perfect for ambitious players who enjoy strategic complexity and are comfortable with both positional manoeuvring and sharp tactical skirmishes.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -70575,10 +70575,10 @@
         "Development of the light-squared bishop"
       ],
       "common_plans": [
-        "For Black: Exchange the b4-bishop for the c3-knight to inflict pawn weaknesses, then attack the center with a ...c5 pawn break.",
-        "For White: Resolve the pin with moves like Qa4 or a3, complete development, and fight for central space, often aiming to create a passed d-pawn.",
+        "For Black: Exchange the b4-bishop for the c3-knight to inflict pawn weaknesses, then attack the centre with a ...c5 pawn break.",
+        "For White: Resolve the pin with Qa4+ or a3, or carry on with Bg5 or cxd5, complete development, and fight for central space with e3 or e4.",
         "The game often revolves around specific pawn structures like the Isolated Queen's Pawn (IQP) or hanging pawns, with both sides playing to either attack or support the structure.",
-        "For Black: A key plan is to solve the problem of the 'bad' c8-bishop, often by developing it to b7 or sometimes more actively to a6."
+        "For Black: After cxd5 exd5, the c8-bishop is freed and often goes to f5 or g4; otherwise it can come out via ...b6 and ...Bb7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:46:39.231Z"
@@ -71578,7 +71578,7 @@
     "moves": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4",
     "name": "Queen's Gambit Declined: Ragozin Defense",
     "analysis_json": {
-      "description": "The Ragozin Defense is a dynamic and highly respected system against the Queen's Gambit, blending ideas from the Nimzo-Indian and the Queen's Gambit Declined. By pinning the c3-knight, Black immediately challenges White's central control and creates active piece play, often leading to complex and strategically rich middlegames. This opening is perfect for ambitious players who enjoy a flexible approach, are comfortable with both tactical skirmishes and long-term positional battles, and want to fight for the initiative from the start.",
+      "description": "The Ragozin Defence is a dynamic and highly respected system against the Queen's Gambit, blending ideas from the Nimzo-Indian and the Queen's Gambit Declined. By pinning the c3-knight, Black immediately challenges White's central control and creates active piece play, often leading to complex and strategically rich middlegames. This opening is perfect for ambitious players who enjoy a flexible approach, are comfortable with both tactical skirmishes and long-term positional battles, and want to fight for the initiative from the start.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -71623,7 +71623,7 @@
         "Black: Exchanging on c3 to create doubled pawns, followed by targeting the weak pawns and controlling dark squares. Alternatively, maintaining the pin to restrict White's development.",
         "White: Breaking the pin with moves like Qa4+ or a3, completing development, and using the bishop pair or a central space advantage.",
         "Black: Preparing the ...c5 or ...e5 pawn breaks to open the position and challenge White's central grip.",
-        "White: Consolidating the center with e3, developing pieces, and preparing to expand on the queenside or in the center depending on Black's setup."
+        "White: Consolidating the centre with e3, developing pieces, and preparing to expand on the queenside or in the centre depending on Black's setup."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:52:24.953Z"
@@ -77979,7 +77979,7 @@
       "icsbot": "Anti-Meran Gambit, QGD "
     },
     "analysis_json": {
-      "description": "The Anti-Meran with 5.Bg5 is one of the sharpest and most theoretically demanding systems in chess, leading to incredibly complex and double-edged positions. White immediately challenges Black's setup, often resulting in wild, sacrificial battles where precise calculation and deep preparation are paramount. This opening is tailor-made for aggressive, tactical players who enjoy high-stakes complications and are not afraid to navigate chaos from the earliest moves.",
+      "description": "The Anti-Meran with 5.Bg5 pins the f6-knight and asks Black to choose. 5...dxc4 leads to the Botvinnik System (6.e4 b5 7.e5 h6 8.Bh4 g5), one of the sharpest and most theoretically demanding lines in chess, with piece sacrifices and pawn majorities on opposite wings; 5...h6 heads for the calmer Moscow Variation, and 5...Nbd7 for the Cambridge Springs. This line is tailor-made for well-prepared players who enjoy high-stakes complications and are not afraid to navigate chaos from the earliest moves.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -78021,8 +78021,8 @@
         "Provoking weaknesses"
       ],
       "common_plans": [
-        "For White: Sacrifice material to open lines against the Black king, exploit Black's overextended queenside, and maintain the initiative at all costs.",
-        "For Black: Counterattack in the center and on the queenside, create a passed pawn with the ...dxc4 capture, and survive the initial attack to exploit White's own weaknesses."
+        "For White: In the Botvinnik, push e4-e5 and, after ...h6 and ...g5, regain material with Nxg5 and a timely sacrifice, keeping pressure on Black's king; in the Moscow, take the f6-knight or keep the pin with Bh4.",
+        "For Black: In the Botvinnik, hold the extra c4-pawn with ...b5 and use the queenside pawn majority (often ...Bb7, ...Nbd7 and ...c5) while surviving White's kingside pressure; in the Moscow, use the bishop pair after Bxf6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:27:07.529Z"

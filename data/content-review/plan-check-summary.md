@@ -1,10 +1,10 @@
 # Plan reference check
 
-43 references on 36 of 12377 pages fail the check and show as plain text.
+55 references on 42 of 12377 pages fail the check and show as plain text.
 
-- Plans: 41062, of which 5157 name no move, route, square or piece
-- References by kind: {"move":59955,"square":17207,"piece":17427,"route":9296}
-- References by result: {"now":76217,"on-board":16539,"later":11086,"invalid":43}
+- Plans: 41062, of which 5153 name no move, route, square or piece
+- References by kind: {"move":60103,"square":17226,"piece":17442,"route":9292}
+- References by result: {"now":76335,"on-board":16554,"later":11119,"invalid":55}
 
 ## Most viewed flagged pages (views from 2026-12-02.json)
 
@@ -28,6 +28,11 @@
   - `Re1`: No piece can play Re1 here, now or after the plan's earlier moves
 - **A52 Budapest: Rubinstein, Main Line, 6.Nbd2 Qe7 7.e3** (0 views)
   - `...O-O-O`: No piece can play O-O-O here, now or after the plan's earlier moves
+- **B02 Alekhine: Chase Variation** (0 views)
+  - `exd6`: No piece can play exd6 here, now or after the plan's earlier moves
+- **B10 Caro-Kann Defense: Accelerated Panov Attack** (0 views)
+  - `...Nxd5`: No piece can play Nxd5 here, now or after the plan's earlier moves
+  - `...Qxd5`: No piece can play Qxd5 here, now or after the plan's earlier moves
 - **B30 Sicilian Defense: Nyezhmetdinov-Rossolimo Attack: 3...a6?!** (0 views)
   - `d5`: No piece can play d5 here, now or after the plan's earlier moves
 - **B44 Sicilian, Taimanov, Szen, 7.N1c3 a6** (0 views)
@@ -53,6 +58,8 @@
   - `Ne2-g3`: One step of Ne2-g3 can't be played here
 - **C42 Petrov's Defense: Kaufmann Attack** (0 views)
   - `e4 pawn`: There is no pawn on e4, or on its way
+- **C44 Scotch Game: Göring Gambit** (0 views)
+  - `Nxc3`: No piece can play Nxc3 here, now or after the plan's earlier moves
 - **C48 Four Knights: Rubinstein, 5.Nxe5** (0 views)
   - `d4`: No piece can play d4 here, now or after the plan's earlier moves
 - **C50 Giuoco Pianissimo: Italian Four Knights, 5...d6 6.Be3** (0 views)
@@ -67,9 +74,3 @@
 - **D05 Colle: 5.c3 Nc6 6.Nbd2 Bd6 7.O-O O-O** (0 views)
   - `e4`: No piece can play e4 here, now or after the plan's earlier moves
   - `dxc4`: No piece can play dxc4 here, now or after the plan's earlier moves
-- **D35 QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Ne4** (0 views)
-  - `e4`: No piece can play e4 here, now or after the plan's earlier moves
-- **D41 QGD: Semi-Tarrasch, 6.e4, Main Line** (0 views)
-  - `c5`: No piece can play c5 here, now or after the plan's earlier moves
-- **D76 Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.e3 e5** (0 views)
-  - `c4-c5`: One step of c4-c5 can't be played here

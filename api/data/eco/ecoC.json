@@ -49601,7 +49601,7 @@
     "name": "King's Gambit: 2...d6 3.Nf3",
     "scid": "C30c",
     "analysis_json": {
-      "description": "This variation of the King's Gambit, often leading to the Fischer Defense, represents a more solid and strategic approach for both sides. Black's 2...d6 shores up the central e5-pawn, declining the immediate gambit and aiming for a robust, classical development. White's 3.Nf3 continues with natural development, maintaining pressure and keeping options open for a kingside attack, but the game often takes on a more positional character than the wilder lines of the King's Gambit Accepted. This opening suits players who enjoy the strategic tension of a gambit but prefer to avoid immediate, chaotic tactical complications.",
+      "description": "This variation of the King's Gambit, often leading to the Fischer Defence, represents a more solid and strategic approach for both sides. Black's 2...d6 shores up the central e5-pawn, declining the immediate gambit and aiming for a robust, classical development. White's 3.Nf3 continues with natural development, maintaining pressure and keeping options open for a kingside attack, but the game often takes on a more positional character than the wilder lines of the King's Gambit Accepted. This opening suits players who enjoy the strategic tension of a gambit but prefer to avoid immediate, chaotic tactical complications.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -49642,10 +49642,10 @@
         "Development race"
       ],
       "common_plans": [
-        "White: Complete development (Bc4, 0-0, d4), control the center, and use the open f-file to build a kingside attack.",
-        "Black: Solidify the center, challenge White's control with moves like ...Nf6 and ...c6, and prepare to counter-attack, often targeting White's slightly exposed king.",
-        "White: Play d4 to open the center and challenge Black's e5-pawn, creating attacking chances for the pieces.",
-        "Black: Develop pieces to safe squares (...Be7, ...Nf6, ...0-0) and look to neutralize White's initiative before launching their own plans on the queenside or in the center."
+        "White: Complete development with Bc4, Nc3 and O-O, then open lines with d4 or fxe5 to use the f-file against f7.",
+        "Black: Either take on f4 with ...exf4, reaching the Fischer Defence by transposition, or keep the e5-pawn with ...Nf6, ...Nc6 and ...Be7, ready to hit back at White's loosened kingside.",
+        "White: Play d4 to open the centre and challenge Black's e5-pawn, creating attacking chances for the pieces.",
+        "Black: Develop pieces to safe squares (...Be7, ...Nf6, ...O-O) and look to neutralise White's initiative before launching their own plans on the queenside or in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:07:41.329Z"
@@ -66169,7 +66169,7 @@
       "eco_js": "Philidor Defense, 2. Nf3 d6 3. Bc4 Be7"
     },
     "analysis_json": {
-      "description": "The Philidor Defense with 3...Be7 is a highly solid and resilient, though sometimes passive, response to 1.e4. Black prioritizes creating a robust, defensible structure, often ceding a space advantage to White in the early stages. This opening is perfect for the patient, strategic player who is comfortable maneuvering in cramped positions, aiming to neutralize White's initiative and outplay them in a long-term struggle.",
+      "description": "The Philidor Defence with 3...Be7 is a highly solid and resilient, though sometimes passive, response to 1.e4. Black prioritises creating a robust, defensible structure, often ceding a space advantage to White in the early stages. This opening is perfect for the patient, strategic player who is comfortable manoeuvring in cramped positions, aiming to neutralise White's initiative and outplay them in a long-term struggle.",
       "style_tags": [
         "Solid",
         "Positional",
@@ -66209,10 +66209,10 @@
         "Restricted Piece Activity (Black)"
       ],
       "common_plans": [
-        "Black: Consolidate with ...Nf6 and ...0-0, then prepare the liberating ...c5 pawn break to challenge the center and gain space.",
-        "Black: Maneuver the knight from b8 to d7 to support the center and prepare to reroute pieces for counterplay.",
+        "Black: Consolidate with ...Nf6 and ...O-O and hold the e5-point; when White plays d4, either keep the centre with ...Nbd7 and ...c6 (the Hanham set-up) or give it up by taking on d4 for free piece play.",
+        "Black: Maneuver the knight from b8 to d7 to support the centre and prepare to reroute pieces for counterplay.",
         "White: Seize a space advantage with d4, develop pieces actively, and use the extra room to restrict Black's development.",
-        "White: Prevent or control Black's ...c5 break, and if possible, build an attack on the kingside by leveraging the advanced central pawns."
+        "White: Keep the centre under control so that Black's freeing exchange on d4 or ...d5 comes at a cost, and use the c4-bishop's pressure on f7 to support a kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:00:44.756Z"
@@ -91637,7 +91637,7 @@
       ],
       "common_plans": [
         "White: Accept the gambit with 4.Nxe5 and carefully defend against Black's threats, aiming to consolidate the material advantage. Alternatively, play 4.Nxd4 or 4.O-O to gain a safer, positional edge.",
-        "Black: After 4.Nxe5, play 4...Qg5 to create a double attack on g2 and e5. The goal is to generate a decisive attack against the white king, leveraging the initiative to compensate for the sacrificed pawn and lagging development."
+        "Black: After 4.Nxe5, play 4...Qg5, hitting g2 and the e5-knight; the point is the trap 5.Nxf7? Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3 mate. Against a safe reply such as 5.Bxf7+ Black has little for the pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:08:41.675Z"

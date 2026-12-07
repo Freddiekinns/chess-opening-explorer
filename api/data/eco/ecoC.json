@@ -956,7 +956,7 @@
       "icsbot": "Reti (Horwitz) Variation, French "
     },
     "analysis_json": {
-      "description": "The Horwitz Attack is a flexible and system-based approach against the French Defense, sidestepping the main theoretical battlegrounds of 2.d4. White's primary plan is to fianchetto the light-squared bishop to b2, exerting long-range pressure on Black's center and creating unique strategic problems. This opening is ideal for creative and strategic players who want to steer the game into less-traveled paths, focusing on long-term plans rather than sharp, immediate tactics.",
+      "description": "The Horwitz Attack is a flexible, system-based approach against the French Defence, sidestepping the main theoretical battlegrounds of 2.d4. White's primary plan is to fianchetto the dark-squared bishop to b2, where it exerts long-range pressure on Black's centre and kingside along the long diagonal. Black usually answers 2...d5, and after 3.Bb2 can take on e4 or play ...Nf6 or ...c5. This opening suits creative, strategic players who want to steer the game into less-travelled paths.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -996,10 +996,10 @@
         "Provoking light-square weaknesses"
       ],
       "common_plans": [
-        "White: Fianchetto to b2, support the e4-pawn, and use the long-diagonal bishop to create pressure on Black's center and kingside.",
-        "Black: Establish a solid pawn center with ...d5, challenge White's e4-pawn, and develop pieces to either neutralize the b2-bishop or launch a queenside counterattack.",
+        "White: Fianchetto to b2, support the e4-pawn, and use the long-diagonal bishop to create pressure on Black's centre and kingside.",
+        "Black: Challenge the e4-pawn with ...d5, then develop with ...Nf6, ...c5 and ...Nc6, taking a share of the centre.",
         "White: Prepare a central pawn break with c2-c4 or a kingside expansion with f2-f4 to open lines for the major pieces.",
-        "Black: Complete development and seek to trade White's powerful b2-bishop, often by maneuvering a knight to d4 or a bishop to f6."
+        "Black: Blunt the b2-bishop by blocking the long diagonal, for instance with a knight on d4 after ...c5 and ...Nc6, or oppose it with a bishop on f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:13:30.031Z"
@@ -4248,7 +4248,7 @@
     "name": "French: Exchange, 3...Qxd5",
     "scid": "C01a",
     "analysis_json": {
-      "description": "This is a provocative and dynamic response to the Exchange French, where Black immediately brings the queen out to solve the problem of the 'bad' light-squared bishop. This choice leads to an open game where White aims to gain time and initiative by targeting the queen, while Black seeks active piece play and accepts a slight lag in development for better long-term prospects. It suits players who enjoy less symmetrical positions and are comfortable handling early pressure.",
+      "description": "Instead of 3...exd5, Black recaptures with the queen. This avoids the symmetrical Exchange structure, but the c8-bishop stays shut in behind the e6-pawn and the queen on d5 can be hit with tempo by Nc3. The result resembles a Scandinavian in which Black has already committed to ...e6: solid but passive, with White enjoying free development and a small lead in time. It suits players who are happy to defend a sound, slightly cramped position rather than chase an early initiative.",
       "style_tags": [
         "Dynamic",
         "Open Position",
@@ -4290,7 +4290,7 @@
         "Queenside vs. Kingside Play"
       ],
       "common_plans": [
-        "White: Develop with tempo via Nc3, control the centre, and use the development lead to create threats.",
+        "White: Gain time on the queen with Nc3, then develop with Nf3, Bd2 or Be3, Bd3 or Bc4 and O-O, and use the lead in development before Black frees the c8-bishop.",
         "Black: Relocate the queen to a safe square with ...Qa5, ...Qd6 or ...Qd8, develop with ...Nf6, ...Be7 or ...Bd6 and castle, solving the c8-bishop with ...b6 and ...Bb7; queenside castling is a sharper option."
       ],
       "version": "1.0",
@@ -4660,7 +4660,7 @@
     "name": "French: Exchange, 4.c4 Nf6",
     "scid": "C01d",
     "analysis_json": {
-      "description": "This variation transforms the typically placid French Exchange into a dynamic and strategically rich battle. By playing 4.c4, White immediately challenges Black's central foothold, often leading to positions with an Isolated Queen's Pawn (IQP). The game revolves around control of the center and the strategic nuances of the resulting pawn structure, making it ideal for players who enjoy blending classical principles with active piece play.",
+      "description": "With 4.c4 White turns the symmetrical French Exchange into an isolated queen's pawn game: once Black takes on c4 or White takes on d5, White is usually left with an isolated pawn on d4. The fight is White's active pieces, the open e-file and the e5 outpost against Black's blockade on d5 and the prospect of a good endgame. Black's most common reply is 5...Bb4+, developing with check. It suits players who enjoy blending classical principles with active piece play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -4700,9 +4700,9 @@
         "Development Advantage"
       ],
       "common_plans": [
-        "White aims to create and then attack an Isolated Queen's Pawn on d5, controlling the open c- and e-files and building pressure.",
-        "Black seeks to solidify the d5-pawn, complete development harmoniously, and use the central tension to generate counterplay, either by blockading the IQP or using active pieces.",
-        "Both sides maneuver for control of the key d4 and e5 squares, which often become outposts for knights.",
+        "White: Accept the isolated d4-pawn for active play with Nc3, Bd3 or Be2 and O-O, then use the open e-file and the e5 outpost, with ideas such as Bg5 and Ne5.",
+        "Black: Develop with ...Bb4+ or ...Be7 and castle, take on c4 at a good moment, and blockade d5 with a knight, aiming to trade pieces so the isolated d4-pawn becomes weak in an ending.",
+        "White can instead keep the tension or play c4-c5 for queenside space; Black then strikes at the pawn chain with ...b6.",
         "The position can transpose to structures similar to the Queen's Gambit Declined or the Panov-Botvinnik Attack, requiring flexible planning."
       ],
       "version": "1.0",
@@ -35049,7 +35049,7 @@
       "icsbot": "Berger Variation, Center "
     },
     "analysis_json": {
-      "description": "The Berger Variation of the Center Game is a dynamic and often sharp line where White places the queen on the active e3-square. This move sidesteps the main lines, preparing to support a central advance or a kingside attack, often involving queenside castling. The opening leads to a lively, open game where both sides must be alert to tactical possibilities, making it suitable for players who enjoy fighting for the initiative from the very beginning.",
+      "description": "The Berger Variation is the main line of the Centre Game: the queen sits on e3 and Black's 4...Nf6 develops while hitting the e4-pawn. White normally defends with 5.Nc3, and after 5...Bb4 6.Bd2 O-O 7.O-O-O Re8 the kings are on opposite wings and both sides attack. Black has the easier development and uses the e-file to press against the e4-pawn and the queen on e3, while White hopes the active pieces and a kingside pawn storm make up for it. It suits players who enjoy sharp, tactical fights from the opening.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -35091,9 +35091,9 @@
       ],
       "common_plans": [
         "White: Castle queenside and launch a kingside pawn storm (f4-g4) to attack the black king.",
-        "White: Maintain central tension and use the active queen on e3 to support piece play across the board.",
+        "White: Defend e4 with Nc3 and Bd2, castle queenside and bring the bishop to c4, using the active queen to support play on both wings.",
         "Black: Complete development rapidly, castle kingside, and challenge White's central control with a ...d5 pawn break.",
-        "Black: Exploit the position of the white queen by developing with tempo and creating threats against it."
+        "Black: Use the white queen's exposed position to develop with tempo, pinning the c3-knight with ...Bb4, then castling and lining up a rook on e8 against e4 and the queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T00:01:44.866Z"
@@ -62812,7 +62812,7 @@
       "icsbot": "Levenstein; Queen's Defense; Brazilian; Gunderam "
     },
     "analysis_json": {
-      "description": "The Gunderam Defense is a rare and solid, but somewhat passive, response to the King's Pawn Game. By defending the e5-pawn with the queen, Black sidesteps mainstream theory but accepts a slightly cramped position where the queen can be awkwardly placed, blocking the light-squared bishop. This opening is best suited for resilient, strategic players who enjoy navigating unusual positions and are comfortable defending before launching counter-play.",
+      "description": "The Gunderam Defence is a rare response to 2.Nf3 in which Black defends the e5-pawn with the queen. It sidesteps mainstream theory, but the queen on e7 blocks the f8-bishop and can become a target, so Black accepts a cramped, somewhat passive position. White gets easy development and a central space edge with moves such as Nc3, Bc4 and d4. It is best suited to resilient players who enjoy unusual positions and are comfortable defending before looking for counterplay.",
       "style_tags": [
         "Solid",
         "Positional",
@@ -62852,9 +62852,9 @@
         "Fighting for tempo"
       ],
       "common_plans": [
-        "White: Seize the center with an early d4, develop quickly, and exploit Black's passive queen placement.",
-        "Black: Solidify the position with ...d6, complete development (e.g., ...Nf6, ...Be7), and prepare a central counter-break with ...d5.",
-        "Black: Aim to neutralize White's initiative and steer the game towards a playable, often simplified, middlegame or endgame."
+        "White: Seize the centre with an early d4, develop quickly, and exploit the awkward queen, for instance with Nc3-d5 hitting it.",
+        "Black: Support e5 with ...d6 and ...Nc6, then develop with ...Nf6, and later ...g6 and ...Bg7 or a queen move, so the f8-bishop can come out.",
+        "Black: Aim to neutralise White's initiative and steer the game towards a playable, often simplified, middlegame or endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:45:00.384Z"

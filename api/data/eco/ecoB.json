@@ -32948,7 +32948,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Austrian Attack is White's most ambitious and aggressive response to the Pirc Defense, immediately seizing space in the center and preparing a kingside attack. This opening leads to sharp, double-edged positions where White's central dominance is pitted against Black's counter-attacking potential, often targeting the overextended white pawns. It is perfect for tactical players who thrive on initiative and are not afraid of complex, high-stakes battles.",
+      "description": "The Austrian Attack is White's most ambitious and aggressive response to the Pirc Defence, immediately seizing space in the centre and preparing a kingside attack. This opening leads to sharp, double-edged positions where White's central dominance is pitted against Black's counter-attacking potential, often targeting the overextended white pawns. It is perfect for tactical players who thrive on initiative and are not afraid of complex, high-stakes battles.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -32989,10 +32989,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "For White: Execute a kingside attack, often with Be3, Qd2, and a pawn storm (g4-g5). Castle queenside to intensify the attack.",
+        "For White: Develop with Nf3 and Bd3 or Be3, castle, and use the f4-pawn to back an e4-e5 push or a kingside attack.",
         "For Black: Undermine White's center with the ...c5 pawn break, challenging the d4-pawn.",
         "For White: Maintain the space advantage and restrict Black's pieces, preventing counterplay.",
-        "For Black: Utilize the fianchettoed bishop on g7 to pressure White's center and long diagonal, and prepare a counter-attack against White's king."
+        "For Black: Use the fianchettoed bishop on g7 to pressure White's centre along the long diagonal, and prepare a counter-attack against White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:31:44.799Z"
@@ -38915,9 +38915,9 @@
       ],
       "common_plans": [
         "White initiates a kingside pawn storm with h4 and g4 to challenge the Bf5 bishop.",
-        "Black counters in the center with ...e6 followed by the ...c5 pawn break.",
-        "White develops to support a direct attack on the black king, often after Black castles kingside.",
-        "Black seeks to exploit weaknesses created by White's aggressive pawn pushes on the kingside."
+        "Black counters with ...e6 and the ...c5 break, often answering White's g- and h-pawn advances with ...Bg6 and ...h5 to keep the bishop.",
+        "White follows up with Nge2 and Nf4 to hit the g6-bishop, keeping the e5-wedge that cramps Black's kingside.",
+        "Black seeks to exploit the weaknesses White's pawn pushes leave on the kingside, using the light squares and pressure on d4 with ...Nc6 and ...Qb6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:04:59.862Z"
@@ -54768,7 +54768,7 @@
     "name": "Sicilian: 2.d3 e6",
     "scid": "B20",
     "analysis_json": {
-      "description": "This opening represents a quiet and flexible system for White, sidestepping the sharp tactical battles of the main-line Open Sicilians. It leads to a closed, strategic game where both sides build up slowly, with White often adopting a King's Indian Attack setup aiming for a long-term kingside attack. This approach is perfect for positional players who prefer understanding plans and structures over memorizing complex, forcing variations.",
+      "description": "This opening represents a quiet and flexible system for White, sidestepping the sharp tactical battles of the main-line Open Sicilians. It leads to a closed, strategic game where both sides build up slowly, with White often adopting a King's Indian Attack setup aiming for a long-term kingside attack. This approach is perfect for positional players who prefer understanding plans and structures over memorising complex, forcing variations.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -54808,8 +54808,8 @@
         "Positional Maneuvering"
       ],
       "common_plans": [
-        "White: Complete a King's Indian Attack setup (Nf3, g3, Bg2, 0-0) and slowly build for a kingside attack, often with f2-f4.",
-        "Black: Challenge for the center with ...d5, develop pieces soundly, and create counterplay on the queenside or in the center."
+        "White: Complete a King's Indian Attack setup (Nf3, g3, Bg2, O-O) and slowly build for a kingside attack, often with f2-f4.",
+        "Black: Challenge for the centre with ...d5, develop pieces soundly, and create counterplay on the queenside or in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:01:16.806Z"
@@ -80880,7 +80880,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Exchange Variation against the Accelerated Dragon is a strategic approach where White immediately trades knights on c6 to alter the pawn structure. This steers the game away from the typical sharp, tactical lines of the Dragon, leading to a more positional battle. White aims to use a central pawn majority and often establishes a Maroczy Bind (c4/e4) to restrict Black, suiting players who enjoy squeezing their opponents and playing for long-term advantages.",
+      "description": "White exchanges knights on c6 at once. After 5...bxc6 Black has a strong pawn centre and the half-open b-file, while White has a queenside pawn majority and aims to stop ...d5, often with 6.Qd4, which hits the h8-rook and gains time, or with a Maroczy-style c4. The game is more positional than the usual Dragon lines and suits players who like a clear structure.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -80921,8 +80921,8 @@
         "Queenside pressure via the b-file"
       ],
       "common_plans": [
-        "White: Solidify the center with c4, restrict Black's development, and slowly build pressure on the queenside or prepare for a central pawn push.",
-        "Black: Use the open b-file for counterplay, challenge White's central control with a timely ...d5 pawn break, and activate the fianchettoed bishop on the long diagonal."
+        "White: Restrain ...d5 with Qd4, Nc3 and c4 or Bc4, keep Black's centre under control, and use the queenside majority in the long run.",
+        "Black: Use the half-open b-file for counterplay, strike with a timely ...d5 to use the central majority, and activate the fianchettoed bishop on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:28:30.989Z"

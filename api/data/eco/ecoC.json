@@ -70476,7 +70476,7 @@
     "name": "Philidor: Nimzowitsch Variation",
     "scid": "C41q",
     "analysis_json": {
-      "description": "The Nimzowitsch Variation is a highly respected and solid response to White's central push in the Philidor Defense. By developing the knight to f6, Black immediately challenges the e4-pawn, leading to a more dynamic and less passive game than traditional Philidor lines. This opening is perfect for strategic players who enjoy a tense battle for central control and are comfortable maneuvering in slightly cramped but resilient positions.",
+      "description": "The Nimzowitsch Variation is a highly respected and solid response to White's central push in the Philidor Defence. By developing the knight to f6, Black immediately challenges the e4-pawn, leading to a more dynamic and less passive game than traditional Philidor lines. This opening is perfect for strategic players who enjoy a tense battle for central control and are comfortable manoeuvring in slightly cramped but resilient positions.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -70515,8 +70515,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to use their space advantage to build pressure, often by expanding on the kingside or opening the position with dxe5 to exploit the d-file.",
-        "Black focuses on maintaining a solid, resilient pawn structure, preparing to counter-attack White's center with a timely ...c5 pawn break.",
+        "White aims to use the space advantage: Bc4, O-O, a4 (to stop ...b5) and Re1 are typical, and dxe5 can force a queen exchange and leave Black's pieces passive.",
+        "Black holds the e5-point with the Hanham set-up (...Nbd7, ...Be7, ...c6, ...O-O), then frees the game with ...exd4 or ...d5 when ready; ...b5 or ...a5 can gain queenside space.",
         "A key struggle revolves around piece activity; White tries to restrict Black's pieces, while Black seeks to trade off key attackers and find active squares.",
         "Black often completes development with ...Nbd7, ...Be7, and ...O-O, aiming for a solid setup before initiating counterplay."
       ],
@@ -82992,7 +82992,7 @@
       "icsbot": "Mieses Variation, Scotch "
     },
     "analysis_json": {
-      "description": "The 5.Nxc6 variation of the Scotch Game immediately creates a structural imbalance, giving White a central pawn majority in exchange for Black's queenside majority and semi-open b-file. This leads to a strategically rich and dynamic middlegame where both sides pursue clear, opposing plans. The opening is perfect for players who enjoy fighting for the initiative based on long-term structural advantages rather than immediate tactical complications.",
+      "description": "With 5.Nxc6 White gives up the centralised d4-knight to double Black's c-pawns. After 5...bxc6 the main test is 6.e5 (the Mieses Variation): the f6-knight is driven to d5, and after 6...Qe7 7.Qe2 Nd5 8.c4 it must move again, leaving White with space and the cramping e5-pawn. Black answers with active pieces, pressure on e5 and the half-open b-file, while the quieter 6.Bd3 d5 gives Black an easy share of the centre. It suits players who like concrete, open positions built on a clear structural imbalance.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -83034,8 +83034,8 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Advance the central pawn majority, often via e5, to gain space and restrict Black's pieces. Develop harmoniously to support the center and prepare for a kingside attack.",
-        "Black: Challenge White's center with an eventual ...d5 pawn break. Utilize the semi-open b-file for queenside counterplay, often fianchettoing the light-squared bishop to b7."
+        "White: Play 6.e5 to kick the f6-knight, defend the pawn with Qe2, and chase the knight from d5 with c4. Then finish development (b3 and Bb2, or g3 and Bg2) and keep the e5-pawn, which cramps Black's kingside.",
+        "Black: Recapture 5...bxc6, meet 6.e5 with ...Qe7 to hit the pawn and ...Nd5, then pin the c4-pawn with ...Ba6 and attack e5 with ...g6, ...Bg7 and ...O-O. The half-open b-file and, after quieter moves, a free ...d5 give Black counterplay for the doubled pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:25:41.056Z"
@@ -86656,7 +86656,7 @@
     "name": "Four Knights: Scotch, 4...exd4 5.Nxd4 Bb4",
     "scid": "C47r",
     "analysis_json": {
-      "description": "This variation of the Four Knights Game immediately creates tension by challenging White's central control. Black's 5...Bb4 pin forces an early crisis, often leading to a trade on c6 where White gets a superior pawn structure in exchange for Black's bishop pair. The resulting middlegames are strategically complex, revolving around the dynamic imbalance of these advantages, making it ideal for players who enjoy blending tactical clarity with long-term strategic planning.",
+      "description": "With 5...Bb4 Black pins the c3-knight to the king, so it can no longer recapture on e4 and the f6-knight threatens to take that pawn. The main line is 6.Nxc6 bxc6 7.Bd3 d5 8.exd5 cxd5 9.O-O O-O 10.Bg5 c6: White has the more harmonious development and some pressure on f6 and Black's centre pawns, while Black has free piece play and the half-open b-file. It is one of the most solid ways to meet the Scotch Four Knights, suiting players who like classical, open positions.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -86694,8 +86694,8 @@
         "Development with Tempo"
       ],
       "common_plans": [
-        "White: Solidify the center (Bd3, 0-0, f4), restrict Black's bishop pair, and leverage the superior pawn structure, often by preparing a queenside pawn advance.",
-        "Black: Utilize the bishop pair for long-range pressure, challenge White's center with a ...d5 pawn break, and use the open b-file for counterplay."
+        "White: Exchange on c6 and cover e4 with Bd3, castle, and after ...d5 and exd5 play Bg5 and Qf3 to press against the f6-knight and Black's centre pawns.",
+        "Black: Strike with ...d5 once e4 is attacked, castle, and use the half-open b-file (...Rb8) and active bishops (...Bg4 or ...Be6) for counterplay; ...c6 shores up the d5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:48:59.625Z"
@@ -92495,7 +92495,7 @@
       "icsbot": "Rosentreter Gambit, Italian "
     },
     "analysis_json": {
-      "description": "The Rosentreter Gambit is an aggressive and dynamic line in the Italian Game where White immediately challenges the center with 4.d4. This gambit leads to sharp, open positions, prioritizing rapid development and initiative over material. It is perfectly suited for tactical players who enjoy seizing the early momentum and launching attacks, forcing Black to navigate a complex and dangerous middlegame.",
+      "description": "The Rosentreter Gambit is an aggressive and dynamic line in the Italian Game where White immediately challenges the centre with 4.d4. This gambit leads to sharp, open positions, prioritising rapid development and initiative over material. It is perfectly suited for tactical players who enjoy seizing the early momentum and launching attacks, forcing Black to navigate a complex and dangerous middlegame.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -92538,10 +92538,10 @@
         "Attacking the f7-pawn"
       ],
       "common_plans": [
-        "White aims to open lines for attack by sacrificing the d-pawn, often following up with c3 to build a strong pawn center and develop pieces rapidly towards the Black king.",
-        "White often castles quickly and uses the open files (d and e) to pressure Black's position, with pieces like the queen on b3 and bishop on g5 creating threats.",
-        "Black's primary plan is to accept the gambit with 4...exd4, then either try to hold the extra pawn or return it to neutralize White's initiative and achieve a solid, consolidated position.",
-        "Black can also challenge White's plan by exchanging bishops with 4...Bxd4, aiming for a slightly simpler position where White's compensation is less direct."
+        "White aims to open lines for attack by sacrificing the d-pawn, often following up with c3 to build a strong pawn centre and develop pieces rapidly towards the Black king.",
+        "White often castles quickly and uses the c4-bishop's pressure on f7; after 4...exd4 5.O-O Nf6 6.e5 the game becomes the Max Lange Attack, while 5.c3 offers a second pawn: if Black takes, Nxc3 brings quick development, and if not, cxd4 builds a big centre.",
+        "Black's primary plan is to accept the gambit with 4...exd4, then either try to hold the extra pawn or return it to neutralise White's initiative and achieve a solid, consolidated position.",
+        "Black can also take with 4...Bxd4 5.Nxd4 Nxd4, giving up the bishop for a knight to keep an extra pawn; White relies on quicker development and pressure on f7 for compensation."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:12:55.274Z"

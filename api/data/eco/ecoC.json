@@ -38487,7 +38487,7 @@
       "icsbot": "Alapin Variation, Vienna "
     },
     "analysis_json": {
-      "description": "The Vienna Gambit is a sharp, aggressive opening where White immediately challenges Black's central control by offering the f-pawn. This gambit leads to dynamic, tactical battles, with White aiming for rapid development, central dominance with a d4 push, and a powerful attack along the open f-file. It's an excellent choice for attacking players who thrive on initiative and are comfortable navigating unbalanced, double-edged positions.",
+      "description": "The Vienna Gambit is a sharp, aggressive opening where White immediately challenges Black's central control by offering the f-pawn. This gambit leads to dynamic, tactical battles, with White aiming for rapid development, central dominance with a d4 push, and a powerful attack along the half-open f-file once Black has taken on f4. It's an excellent choice for attacking players who thrive on initiative and are comfortable navigating unbalanced, double-edged positions.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -38530,10 +38530,10 @@
         "Gambit Play"
       ],
       "common_plans": [
-        "White: Push d4 to control the center, develop quickly, and use the open f-file for a rook lift and attack on Black's king.",
-        "Black: Accept the gambit with ...exf4, challenge White's center with ...d5, and try to consolidate the material advantage while fending off White's attack.",
+        "White: After 3...exf4, play Nf3 (stopping ...Qh4+) and d4 to take the centre, develop quickly and use the half-open f-file against f7 once the king has castled.",
+        "Black: Accept the gambit with ...exf4, challenge White's centre with ...d5, and try to consolidate the material advantage while fending off White's attack.",
         "Black: Develop pieces rapidly to counter-attack against White's slightly exposed king position.",
-        "White: Create threats against the f7 square, often involving the knight on c3, a bishop on c4, and the rook on f1."
+        "White: Aim a bishop on c4 and a rook on the f-file at the f7-pawn, and meet ...g5 with h4 to break up Black's kingside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:10:41.765Z"
@@ -120537,7 +120537,7 @@
       "icsbot": "Caro Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Caro Variation of the Morphy Defense is a dynamic and ambitious response where Black immediately seizes space on the queenside. By playing ...b5, Black challenges the Spanish bishop and prepares to develop with tempo, but this can also create long-term structural weaknesses. The resulting positions are often strategically complex and double-edged, appealing to players who enjoy fighting for the initiative and are comfortable with unbalanced pawn structures.",
+      "description": "The Caro Variation of the Morphy Defence is a dynamic and ambitious response where Black immediately seizes space on the queenside. By playing ...b5, Black challenges the Spanish bishop and prepares to develop with tempo, but this can also create long-term structural weaknesses. The resulting positions are often strategically complex and double-edged, appealing to players who enjoy fighting for the initiative and are comfortable with unbalanced pawn structures.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -120575,9 +120575,9 @@
         "The 'Spanish' Bishop"
       ],
       "common_plans": [
-        "White: Challenge Black's queenside with the a4 pawn push, open the center with d4, and reroute the knight (e.g., Nf3-d2-f1-g3) to prepare for central or kingside action.",
-        "Black: Solidify the queenside with ...Bb7, prepare a central break with ...d5, and use the space advantage to launch an attack or create a passed pawn.",
-        "Both sides: Maneuver pieces to control key squares (especially d5 for Black and d4 for White) and time pawn breaks to undermine the opponent's structure."
+        "White: Challenge Black's queenside with the a4 pawn push, open the centre with d4, and reroute the queen's knight (Nbd2-f1-g3) to prepare for central or kingside action.",
+        "Black: Develop with ...Bb7 or ...Bc5, consider ...Na5 to trade off White's light-squared bishop once it retreats to b3, and keep the queenside pawns defended against a4.",
+        "Both sides: Manoeuvre pieces to control key squares (especially d5 for Black and d4 for White) and time pawn breaks to undermine the opponent's structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:28:01.563Z"

@@ -32878,7 +32878,7 @@
       "ct": "King Pawn Opening, Not Named"
     },
     "analysis_json": {
-      "description": "The 2. b3 variation of the King's Pawn Opening is a quiet, hypermodern system where White immediately prepares to fianchetto the light-squared bishop to b2. This approach sidesteps mainstream theory, aiming for a strategic game based on long-diagonal pressure rather than an immediate central confrontation. It is ideal for creative and positional players who enjoy maneuvering and understanding subtle plans, avoiding sharp, memorized lines in favor of a fresh position.",
+      "description": "The 2.b3 variation of the King's Pawn Opening is a quiet, hypermodern system where White immediately prepares to fianchetto the dark-squared bishop to b2, where it presses on the e5-pawn. This approach sidesteps mainstream theory, aiming for a strategic game based on long-diagonal pressure rather than an immediate central confrontation. It is ideal for creative and positional players who enjoy manoeuvring and understanding subtle plans, avoiding sharp, memorised lines in favour of a fresh position.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -32921,8 +32921,8 @@
       ],
       "common_plans": [
         "For White: Fianchetto the bishop to b2 to pressure e5, support a d4 pawn push, and control the long diagonal. Develop with Nf3, d3, and prepare to challenge Black's central control.",
-        "For Black: Solidify the center with moves like ...Nf6, ...d5, and ...Be6 to blunt the b2 bishop. Develop pieces actively and challenge White's flank-oriented setup, potentially targeting the b3 pawn.",
-        "For White: Adopt a double-fianchetto setup with g3 and Bg2, aiming for maximum long-range piece activity and control over key squares.",
+        "For Black: Protect e5 with ...Nc6 and ...d6, or take the centre with ...Nf6 and ...d5, develop actively, and look to exploit White's slow flank set-up.",
+        "For White: Adopt a double-fianchetto set-up with g3 and Bg2, aiming for maximum long-range piece activity and control over key squares.",
         "For Black: Develop the queenside with ...Nc6 and ...a5 to challenge White's b3-pawn and control the b4 square, restricting the b2-bishop's influence."
       ],
       "version": "1.0",
@@ -33351,7 +33351,7 @@
       "ct": "Portuguese Opening, General"
     },
     "analysis_json": {
-      "description": "The Portuguese Opening is an unconventional and strategic alternative to the more common Ruy Lopez or Italian Game. By developing the bishop to b5 immediately, White puts subtle pressure on Black's position and aims to sidestep mainstream theory, leading to a game where strategic understanding is more important than rote memorization. This opening is well-suited for creative and positional players who enjoy taking their opponents into less-charted territory and playing for long-term structural advantages.",
+      "description": "The Portuguese Opening is an unconventional alternative to the more common Ruy Lopez or Italian Game. By developing the bishop to b5 before Nf3, White aims to sidestep mainstream theory, but the e4-pawn is left without a defender, so Black can attack it at once with ...Nf6 or gain time with ...c6 and ...d5. Strategic understanding matters more than rote memorisation here. This opening is well-suited for creative players who enjoy taking their opponents into less-charted territory.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -33392,8 +33392,8 @@
       "common_plans": [
         "White: Trade the bishop for the knight on c6 (after ...Nc6) to inflict doubled pawns, then target this weakness.",
         "White: Prepare to play d4 to challenge Black's central e5-pawn.",
-        "Black: Challenge the bishop with ...a6, gaining a tempo and space on the queenside.",
-        "Black: Develop rapidly with moves like ...Nf6 and ...c6, solidifying the center and preparing to complete development."
+        "Black: Hit the undefended e4-pawn at once with ...Nf6, or kick the bishop with ...c6 and follow up with ...d5 to take the centre.",
+        "Black: Develop rapidly with moves like ...Nf6 and ...c6, solidifying the centre and preparing to complete development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:54:06.204Z"
@@ -98991,7 +98991,7 @@
       "chronos": "Giuoco Piano: Greco's attack"
     },
     "analysis_json": {
-      "description": "The Greco's Attack is a sharp and ambitious gambit in the Italian Game, where White sacrifices a pawn with 7.Nc3 to seize a powerful initiative and launch a swift attack. This opening bypasses the quieter, strategic waters of the main Giuoco Piano, leading to wild, tactical complications where piece activity and central control are paramount. It is perfectly suited for aggressive players who thrive on calculation, risk-taking, and fighting for a decisive advantage from the earliest moves.",
+      "description": "Greco's Attack arises when White answers 6...Bb4+ with 7.Nc3, offering the e4-pawn rather than blocking with Bd2. After 7...Nxe4 8.O-O Bxc3, White chooses 9.d5, the Møller Attack, with wild tactics on the e-file, or 9.bxc3 d5, when Black hits the c4-bishop and keeps a sound position with an extra pawn. This opening bypasses the quieter, strategic waters of the main Giuoco Piano, leading to sharp, tactical complications where piece activity and central control are paramount. It is perfectly suited for aggressive players who thrive on calculation and risk-taking.",
       "style_tags": [
         "Aggressive",
         "Gambit",

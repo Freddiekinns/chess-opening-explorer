@@ -6812,7 +6812,7 @@
       "icsbot": "St George; Birmingham; Baker "
     },
     "analysis_json": {
-      "description": "The St. George Defense is a rare and provocative hypermodern opening where Black immediately challenges for control of the b5 square. By ceding the center early, Black aims to lure White into overextending, creating targets to attack from the flank, often with a fianchettoed bishop on b7. This opening is perfect for creative and unorthodox players who enjoy steering the game into unfamiliar territory and outmaneuvering opponents in complex strategic battles.",
+      "description": "The St. George Defence is a rare and provocative hypermodern opening where Black immediately challenges for control of the b5 square. By ceding the centre early, Black aims to lure White into overextending, creating targets to attack from the flank, often with a fianchettoed bishop on b7. This opening is perfect for creative and unorthodox players who enjoy steering the game into unfamiliar territory and outmaneuvering opponents in complex strategic battles.",
       "style_tags": [
         "Unorthodox",
         "Hypermodern",
@@ -6853,10 +6853,10 @@
         "Control of key squares (b5, d5)"
       ],
       "common_plans": [
-        "Black: Prepare ...b5 and ...Bb7 to pressure White's center from the flank.",
-        "Black: Maintain a solid, flexible pawn structure to react to White's central play.",
-        "White: Seize a space advantage in the center with d2-d4.",
-        "White: Develop rapidly and challenge Black's queenside expansion before it gets established."
+        "Black: Prepare ...b5 and ...Bb7 to pressure White's centre from the flank.",
+        "Black: Follow up with ...e6 and ...c5 in a flexible, hedgehog-like set-up, striking at White's centre once it is committed.",
+        "White: Seize a space advantage in the centre with d2-d4.",
+        "White: Develop rapidly (Nf3, Bd3, O-O) and meet ...b5 with a2-a4 or c2-c4 to undermine Black's queenside pawns before they get established."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:03:41.735Z"
@@ -42467,7 +42467,7 @@
     "name": "Caro-Kann: Exchange, 4.Bd3",
     "scid": "B13e",
     "analysis_json": {
-      "description": "The Exchange Variation with 4.Bd3 is a classical and solid approach against the Caro-Kann, leading to a symmetrical pawn structure. White aims to leverage a slight lead in development and space to build a lasting positional advantage, often focusing on the minority attack or central control. This opening is perfect for strategic players who enjoy clear plans, maneuvering, and patiently outplaying their opponents in a less tactical environment.",
+      "description": "The Exchange Variation with 4.Bd3 is a classical and solid approach against the Caro-Kann, leading to a symmetrical pawn structure. White aims to leverage a slight lead in development and space to build a lasting positional advantage, often with kingside play from an e5 outpost, while Black looks for a queenside minority attack. This opening is perfect for strategic players who enjoy clear plans, manoeuvring, and patiently outplaying their opponents in a less tactical environment.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -42507,10 +42507,10 @@
         "Improving the 'Bad' Bishop"
       ],
       "common_plans": [
-        "White: Execute a queenside minority attack (a4, b4-b5) to pressure the d5-pawn.",
-        "White: Build a kingside attack, often starting with f4-f5, after securing the center.",
+        "White: Set up with c3, Bf4, Nf3 and Qb3 or Qc2, aiming at b7 and h7, and plant a knight on e5.",
+        "White: Use the half-open e-file, with a rook on e1 after castling, and the e5 outpost to build kingside pressure, with the d3-bishop pointing at h7.",
         "Black: Solve the problem of the light-squared bishop, typically by developing it to f5 or g4 before playing ...e6.",
-        "Black: Neutralize White's initiative, trade pieces, and counter on the kingside or in the center with breaks like ...e5."
+        "Black: Play the minority attack with ...a6, ...b5 and ...b4 against the c3-pawn, using the half-open c-file for the rooks."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:17:19.612Z"
@@ -62087,7 +62087,7 @@
     "name": "Sicilian: Alapin, 2...Nc6 3.d4",
     "scid": "B22b",
     "analysis_json": {
-      "description": "The Alapin with 2...Nc6 followed by 3.d4 is a direct and principled approach where White immediately stakes a claim in the center. This variation often leads to a classical struggle for central control and initiative, bypassing the razor-sharp tactical complexities of the Open Sicilian. It suits players who enjoy clear strategic plans based on a solid pawn structure and active piece play, offering a blend of positional understanding and tactical opportunities.",
+      "description": "The Alapin with 2...Nc6 followed by 3.d4 is a direct and principled approach where White immediately stakes a claim in the centre. This variation often leads to a classical struggle for central control and initiative, bypassing the razor-sharp tactical complexities of the Open Sicilian. It suits players who enjoy clear strategic plans based on a solid pawn structure and active piece play, offering a blend of positional understanding and tactical opportunities.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -62126,8 +62126,8 @@
         "Isolated Queen's Pawn (IQP) Positions"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn, use the central space to develop pieces, and prepare for a potential kingside attack with f2-f4.",
-        "Black: Challenge White's center with ...d5, pressure the d4-pawn, and seek rapid development and counterplay.",
+        "White: After 3...cxd4 4.cxd4 d5, either push the e-pawn on for a French-style structure or capture on d5 and develop with Nf3 and Nc3, gaining time on Black's queen.",
+        "Black: Challenge White's centre with ...d5, pressure the d4-pawn, and seek rapid development and counterplay.",
         "Transformation into Isolated Queen's Pawn (IQP) structures, where White attacks and Black blockades and targets the weak pawn."
       ],
       "version": "1.0",
@@ -78875,8 +78875,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Control the center, build a kingside attack with f4-f5, and use the space advantage.",
-        "Black: Create queenside counterplay on the c-file, pressure the e4-pawn, and challenge for central squares like d5."
+        "White: Play 5.Nc3; against 5...d6 (the Classical) choose Bg5 (the Richter-Rauzer) or Bc4 (the Sozin), and against 5...e5 (the Sveshnikov) jump into d5 via Ndb5, Na3 and Nd5.",
+        "Black: Choose between 5...e5, the Sveshnikov, which gains time on the d4-knight at the cost of a hole on d5, and 5...d6, the Classical; then seek counterplay on the c-file and with ...d5 when it can be achieved."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:16:44.787Z"

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-07",
+  "pages": [
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/8/3pP3/2P2N2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Scotch Game: Göring Gambit",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 named Nxc3 before Black has taken on c3, so the diagram could not draw it; now 4...dxc3 5.Nxc3. Reopened by batch 2026-12-07-11.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/4p3/3P4/3P4/8/PP2PPPP/RNBQKBNR b KQkq - 0 3",
+      "name": "QGD: 3.cxd5",
+      "eco": "D30",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 4 named ...Ne4 and ...Re8, which need ...Nf6 and castling first; now a knight on e4 and a rook on the e-file. Reopened by batch 2026-12-07-12.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/8/3p4/3P4/8/PP2PPPP/RNBQKBNR w KQkq - 0 4",
+      "name": "QGD: 3.cxd5",
+      "eco": "D30",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 4 named ...Ne4 and ...Re8, which need ...Nf6 and castling first; now a knight on e4 and a rook on the e-file. Reopened by batch 2026-12-07-14.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/8/3p4/3P4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 4",
+      "name": "QGD: 3.cxd5",
+      "eco": "D30",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 4 named ...Ne4 and ...Re8, which need ...Nf6 and castling first; now a knight on e4 and a rook on the e-file. Reopened by batch 2026-12-07-16.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppppppp/1n6/4P3/2P5/8/PP1P1PPP/RNBQKBNR w KQkq - 1 4",
+      "name": "Alekhine: Chase Variation",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1 named exd6 without the ...d6 it needs; now 4.d4 d6 5.f4 or 5.exd6. Reopened by batch 2026-12-07-13.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/5np1/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Grünfeld Defense",
+      "eco": "D80",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 3 wrote the pawn centre as 'c3-d4-e4' (read as a route); plan 4 named Bc4, Ne2 and d4-d5 before 4.cxd5 Nxd5 5.e4 Nxc3 6.bxc3. Reopened by batch 2026-12-07-14.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/2p5/3p4/2P1P3/8/PP1P1PPP/RNBQKBNR w KQkq - 0 3",
+      "name": "Caro-Kann Defense: Accelerated Panov Attack",
+      "eco": "B10",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2 named ...Nxd5 and ...Qxd5 before 3.exd5 cxd5 4.cxd5; now a numbered line. Reopened by batch 2026-12-07-15.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/2p1pn2/3p2B1/2PP4/2N2N2/PP2PPPP/R2QKB1R b KQkq - 1 5",
+      "name": "Semi-Slav: Botvinnik (Anti-Meran)",
+      "eco": "D43",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 1's Botvinnik moves (...g5, Nxg5) and plan 2's Bxf6 could not be placed; plan 1 is now numbered lines, plan 2 says 'once White has taken on f6'. Reopened by batch 2026-12-07-16.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppppp1pp/8/5p2/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "name": "Duras Gambit",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 2's ...Bxf5 needed several unstated moves; now 'the c8-bishop taking on f5'. Reopened by batch 2026-12-07-16.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPP1PPP/RNBQKB1R w KQkq - 0 4",
+      "name": "Petrov's Defense: Damiano Variation",
+      "eco": "C42",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan 4's 'e5-pawn' was read as a pawn on e5 now (a knight stands there); now 'the advanced white e-pawn'. Reopened by batch 2026-12-07-16.",
+      "severity": "minor"
+    }
+  ]
+}

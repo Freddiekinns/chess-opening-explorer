@@ -128,7 +128,7 @@
       "icsbot": "Basman Defense; Macho Grob "
     },
     "analysis_json": {
-      "description": "The Borg Defense is a highly unorthodox and provocative response to 1.e4, immediately weakening the kingside to challenge White's central ambitions from the flank. It's a hypermodern concept taken to its extreme, aiming to create a sharp, unbalanced, and chaotic game where tactical awareness trumps classical principles. This opening is best suited for creative, aggressive players who enjoy surprising their opponents and are comfortable navigating positions with inherent structural weaknesses in exchange for dynamic counter-attacking chances.",
+      "description": "The Borg Defence is a highly unorthodox and provocative response to 1.e4, immediately weakening the kingside to challenge White's central ambitions from the flank. It's a hypermodern concept taken to its extreme, aiming to create a sharp, unbalanced, and chaotic game where tactical awareness trumps classical principles. This opening is best suited for creative, aggressive players who enjoy surprising their opponents and are comfortable navigating positions with inherent structural weaknesses in exchange for dynamic counter-attacking chances.",
       "style_tags": [
         "Unorthodox",
         "Aggressive",
@@ -171,8 +171,8 @@
         "Long Diagonal Play"
       ],
       "common_plans": [
-        "Black's Plan: Fianchetto the bishop to g7, challenge White's center with moves like ...d6 and ...c5, and create tactical complications to exploit any overextension by White.",
-        "White's Plan: Seize the center with d4, develop pieces rapidly, and launch a direct attack against the weakened Black kingside, often using the h-pawn (h4-h5) to open lines."
+        "Black's Plan: Fianchetto the bishop to g7 to press on d4 and the long diagonal, challenge White's centre with ...c5 and ...d6, and accept that the g5-pawn may be lost for the sake of quick counterplay.",
+        "White's Plan: Seize the centre with d4, which opens the c1-bishop's path to g5 so that White can win the loose g5-pawn, then develop rapidly and use the h-pawn (h4) to prise open Black's weakened kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:27:05.113Z"
@@ -8502,7 +8502,7 @@
       "icsbot": "Mieses Variation, Center Counter "
     },
     "analysis_json": {
-      "description": "The Mieses Variation is a classical and highly respected line in the Scandinavian Defense, where Black's queen finds a stable square on a5. This leads to a strategically rich game where Black aims to neutralize White's central space advantage while developing soundly. It suits players who appreciate solid structures and are comfortable maneuvering their pieces to create long-term counterplay, rather than seeking immediate tactical complications.",
+      "description": "The Mieses Variation is a classical and highly respected line in the Scandinavian Defence, where Black's queen finds a stable square on a5. This leads to a strategically rich game where Black aims to neutralise White's central space advantage while developing soundly. It suits players who appreciate solid structures and are comfortable manoeuvring their pieces to create long-term counterplay, rather than seeking immediate tactical complications.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -8542,10 +8542,10 @@
         "Queenside counterplay"
       ],
       "common_plans": [
-        "White: Complete development with Nf3, Be2, 0-0, and use the central space to build an attack or restrict Black's pieces. Often, White plays a4 to challenge the queen and gain queenside space.",
-        "Black: Develop solidly with ...e6 or ...g6/...Bg7, followed by ...c6 to prepare a ...b5 pawn break, creating queenside counterplay.",
-        "Black: Challenge White's center with moves like ...c5 or ...e5 after sufficient preparation.",
-        "White: Maneuver the knight from c3 (e.g., to e2 or d1) to break the pin and prepare to challenge Black's setup."
+        "White: Complete development with Nf3, Bc4 and Bd2, castle and use the extra space, watching for discovered attacks on the a5-queen once the bishop is on d2.",
+        "Black: Build a Caro-Kann-like set-up with ...c6, ...Bf5 or ...Bg4 and ...e6, giving the queen a retreat on c7 and often castling long.",
+        "Black: Challenge White's centre with moves like ...c5 or ...e5 after sufficient preparation.",
+        "White: Break the pin on the c3-knight with Bd2, then use the space advantage with Nf3 and Ne5 or the d4-d5 push once the pieces are ready."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:11:33.480Z"
@@ -39697,7 +39697,7 @@
       "icsbot": "Modern Variation, Caro-Kann "
     },
     "analysis_json": {
-      "description": "The Modern Variation with 3.Nd2 is a classical and highly respected response to the Caro-Kann, offering White a flexible and solid setup. By preparing to recapture on d4 with the knight, White avoids early structural commitments and aims to build a lasting space advantage. This opening leads to a strategically complex game where understanding pawn breaks and piece maneuvering is key, making it ideal for patient, strategic players who enjoy building pressure over time.",
+      "description": "With 3.Nd2 White defends the e4-pawn while keeping the c-pawn free. Black usually replies 3...dxe4 4.Nxe4, and the game follows the main Caro-Kann lines: Black develops the light-squared bishop to f5 or chooses ...Nd7 or ...Nf6, and White keeps a slight space advantage thanks to the d4-pawn. This leads to a strategically complex game where understanding pawn breaks and piece manoeuvring is key, making it ideal for patient, strategic players who enjoy building pressure over time.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -39738,10 +39738,10 @@
         "Prophylaxis against pawn breaks"
       ],
       "common_plans": [
-        "White: Utilize the space advantage to prepare a kingside attack, often involving f2-f4-f5.",
-        "White: Maintain central tension and restrict Black's pieces, preventing the ...e5 pawn break.",
+        "White: After 3...dxe4 4.Nxe4 Bf5, chase the bishop with 5.Ng3 Bg6 6.h4 h6 7.Nf3 Nd7 8.h5 to gain kingside space, then develop with Bd3 and often castle long.",
+        "White: After 3...dxe4 4.Nxe4 Nd7, play 5.Nf3 or the sharper 5.Bc4 Ngf6 6.Ng5, keeping a slight space advantage and watching for sacrifices on e6 and f7.",
         "Black: Solve the problem of the light-squared bishop, often by developing it to f5 or g4 after ...dxe4.",
-        "Black: Create queenside counterplay with moves like ...a5 and ...b5 to challenge White's control."
+        "Black: Once developed, challenge the d4-pawn with ...c5 or ...e5 to free the position, usually after castling."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:09:38.082Z"
@@ -57752,7 +57752,7 @@
       ],
       "common_plans": [
         "White: Develop with Nf3, Bc4/Bb5, and O-O, followed by pushing f5 to open the f-file and attack the black king, often with a queen lift (Qe1-h4).",
-        "Black: Develop pieces to control the center (...Nf6, ...Nc6, ...e6), prepare queenside expansion with ...a6 and ...b5, and seek a central pawn break with ...d5."
+        "Black: Develop pieces to control the centre (...Nf6, ...Nc6, ...e6), prepare queenside expansion with ...a6 and ...b5, and seek a central pawn break with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:16:42.349Z"

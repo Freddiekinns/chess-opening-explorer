@@ -12828,8 +12828,8 @@
         "Exploiting structural weaknesses"
       ],
       "common_plans": [
-        "White: Break the pin with Be2, challenge Black's center with c4, and often recapture on f3 with the queen or g-pawn, leading to distinct middlegame structures.",
-        "Black: Maintain pressure with the pin, prepare the ...e5 or ...c5 pawn breaks, and aim to exploit the structural changes that occur if White is forced to play Bxf3."
+        "White: Break the pin with Be2 or h3, play c4 and Qb3 to hit the b7-pawn the bishop has left undefended, and recapture on f3 with the bishop, queen or g-pawn if Black trades.",
+        "Black: Keep the pin, develop with ...e6, ...Nbd7 and ...Bd6, prepare the ...c5 or ...e5 break, and give up the bishop with ...Bxf3 when it damages White's structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:08:45.906Z"
@@ -20234,7 +20234,7 @@
       "eco_js": "Slav Defense, 2. c4 c6 3. Nc3 dxc4"
     },
     "analysis_json": {
-      "description": "The Slav Defense with 3...dxc4 is a solid yet ambitious system where Black temporarily cedes the center to challenge White's plans directly. This capture initiates a dynamic struggle: White aims to regain the pawn with a central space advantage (often via e4), while Black must decide whether to defend the pawn with ...b5 or use the gained tempo to complete development and generate counterplay. This opening suits versatile players who are comfortable navigating both concrete tactical sequences and complex strategic positions.",
+      "description": "The Slav Defence with 3...dxc4 is a solid yet ambitious system where Black temporarily cedes the centre to challenge White's plans directly. This capture initiates a dynamic struggle: White aims to regain the pawn with a central space advantage (often via e4), while Black must decide whether to defend the pawn with ...b5 or use the gained tempo to complete development and generate counterplay. This opening suits versatile players who are comfortable navigating both concrete tactical sequences and complex strategic positions.",
       "style_tags": [
         "Solid",
         "Dynamic",
@@ -20275,8 +20275,8 @@
         "Solving the 'problem' light-squared bishop"
       ],
       "common_plans": [
-        "White: Play a4 to prevent ...b5 and prepare to recapture on c4. Push e4 to gain a strong pawn center and a space advantage. Develop pieces rapidly to exploit Black's temporary lack of central influence.",
-        "Black: Support the c4-pawn with ...b5. Develop the light-squared bishop to f5 or g4 before playing ...e6. Give the pawn back at an opportune moment to accelerate development and create counterplay against White's center."
+        "White: Play a4 to prevent ...b5 and prepare to recapture on c4. Push e4 to gain a strong pawn centre and a space advantage. Develop pieces rapidly to exploit Black's temporary lack of central influence.",
+        "Black: Support the c4-pawn with ...b5. Develop the light-squared bishop to f5 or g4 before playing ...e6. Give the pawn back at an opportune moment to accelerate development and create counterplay against White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:18:29.113Z"
@@ -29534,7 +29534,7 @@
     "name": "Slav: 4.Nc3 Bf5",
     "scid": "D15b",
     "analysis_json": {
-      "description": "The 4...Bf5 Slav is a highly reliable and popular defense, directly addressing the classic problem of the 'bad' light-squared bishop by developing it outside the pawn chain. This leads to a fundamentally sound position that can branch into either quiet, strategic maneuvering or sharp, concrete lines if White challenges the setup with 5.cxd5 and 6.Qb3. It suits players who appreciate a solid foundation but are well-prepared to engage in a theoretical battle for the initiative.",
+      "description": "The 4...Bf5 Slav is a highly reliable and popular defence, solving the classic problem of the light-squared bishop by developing it outside the pawn chain before ...e6. White's most testing tries target the b7-pawn the bishop has left behind, with 5.Qb3 (met by ...Qb6) or 5.cxd5 cxd5 6.Qb3, or the f5-bishop itself with e3 and Nh4. It leads to sound positions that can be quietly manoeuvring or sharp and concrete, suiting players who like a solid foundation but are ready for a theoretical battle.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -29574,8 +29574,8 @@
         "Fight for Initiative"
       ],
       "common_plans": [
-        "White: Exert queenside pressure with Qb3, control the d4-square, and challenge Black's active bishop.",
-        "Black: Neutralize White's pressure (e.g., with ...Qb6), complete development, and use the symmetrical structure to outmaneuver White or create a central break."
+        "White: Hit b7 with Qb3, either at once or after cxd5 cxd5, and chase the f5-bishop with e3 and Nh4 to win the bishop pair.",
+        "Black: Meet the white queen's arrival on b3 with ...Qb6 or by covering b7, and complete development with ...e6 and ...Nbd7; if a knight jumps to h4, retreat the bishop to g6 and, when it is taken, recapture with the h-pawn for a half-open h-file in return for the bishop pair."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:08:45.524Z"
@@ -78037,7 +78037,7 @@
     "name": "Semi-Slav: Botvinnik, 5...Be7",
     "scid": "D43f",
     "analysis_json": {
-      "description": "The 5...Be7 variation of the Semi-Slav is a solid and classical response, deliberately sidestepping the razor-sharp tactical battles of the Botvinnik and Moscow variations. Black prioritizes safe development and a robust pawn structure, preparing to challenge White's central influence after completing castling. This opening leads to a strategically complex game of maneuver, ideal for patient players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "The 5...Be7 variation of the Semi-Slav is a solid and classical response, deliberately sidestepping the razor-sharp tactical battles of the Botvinnik and Moscow variations. Black prioritises safe development and a robust pawn structure, preparing to challenge White's central influence after completing castling. This opening leads to a strategically complex game of manoeuvre, ideal for patient players who excel at long-term planning and understanding subtle positional nuances.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -78078,10 +78078,10 @@
         "Preparing central pawn breaks (...c5 or ...e5)"
       ],
       "common_plans": [
-        "White: Maintain central pressure, often with e3, Bd3, O-O, and look to exploit Black's slightly passive setup, sometimes by exchanging on d5 to create a static target.",
-        "Black: Break the pin with ...h6, complete development with ...O-O, and then seek counterplay by either challenging the center with ...c5 or ...e5, or by fianchettoing the light-squared bishop via ...b5 and ...Bb7.",
-        "Black: At an opportune moment, play ...dxc4 to transition into a favorable Queen's Gambit Accepted structure where White's bishop is misplaced on g5.",
-        "White: Prepare the e4 pawn push to seize a space advantage in the center if Black is not careful."
+        "White: Develop with e3, Bd3 and O-O, and sometimes exchange on d5 to fix a Carlsbad structure, with a later minority attack against the c6- and d5-pawns.",
+        "Black: Castle, develop with ...Nbd7 and question the g5-bishop with ...h6; then free the game with ...dxc4 and ...c5 or ...e5, or develop the c8-bishop with ...b6 and ...Bb7.",
+        "Black: Wait until White's bishop has gone to d3 before taking on c4, so that it must move again, and follow up with ...b5 or ...c5.",
+        "White: Prepare the e4 pawn push to seize a space advantage in the centre if Black is not careful."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:27:24.552Z"

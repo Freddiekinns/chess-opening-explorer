@@ -10607,7 +10607,7 @@
     "name": "Scandinavian: 2...Nf6 3.Nf3",
     "scid": "B01r",
     "analysis_json": {
-      "description": "The 3.Nf3 Scandinavian is a modern and flexible response, sidestepping the main lines with 2...Qxd5. Black aims for rapid, solid development by recapturing the pawn with the knight, leading to a strategically rich game where White enjoys a space advantage. This opening is ideal for patient, positional players who are comfortable defending against a central space advantage and seeking counter-chances in the middlegame.",
+      "description": "2...Nf6 is the Scandinavian's main alternative to 2...Qxd5, and 3.Nf3 is White's quiet, flexible reply, making no attempt to hold the d5-pawn with c4 or Bb5+. Black aims for rapid, solid development by recapturing the pawn with the knight, leading to a strategically rich game where White enjoys a space advantage. This opening is ideal for patient, positional players who are comfortable defending against a central space advantage and seeking counter-chances in the middlegame.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -10646,10 +10646,10 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Establish a strong pawn center with d4, develop pieces, and use the space advantage to create threats.",
-        "Black: Recapture on d5, complete development with ...e6, ...Be7, ...0-0, and challenge White's center with ...c5.",
-        "White: Restrict Black's pieces and prevent counterplay on the queenside or in the center.",
-        "Black: Neutralize White's initiative and aim for an equal endgame by exchanging pieces."
+        "White: Establish a strong pawn centre with d4, develop pieces, and use the space advantage to create threats.",
+        "Black: Recapture with ...Nxd5, develop the light-squared bishop actively with ...Bg4 or ...Bf5 before ...e6, then complete development with ...Be7 and ...O-O and challenge White's centre with ...c5.",
+        "White: Restrict Black's pieces and prevent counterplay on the queenside or in the centre.",
+        "Black: Neutralise White's initiative and aim for an equal endgame by exchanging pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:23:23.047Z"
@@ -16992,7 +16992,7 @@
     "name": "Alekhine: Chase Variation",
     "scid": "B02r",
     "analysis_json": {
-      "description": "The Chase Variation is one of the most aggressive and direct ways for White to challenge the Alekhine Defense. By immediately advancing the c-pawn, White aims to seize a massive space advantage and cramp Black's position. However, this ambitious approach can lead to overextension, and Black's strategy revolves around undermining White's pawn center and exploiting the resulting weaknesses. The resulting positions are often sharp and unbalanced, appealing to dynamic players who are comfortable defending against early pressure and launching potent counterattacks.",
+      "description": "The Chase Variation is one of the most aggressive and direct ways for White to challenge the Alekhine Defence. By immediately advancing the c-pawn, White aims to seize a massive space advantage and cramp Black's position. However, this ambitious approach can lead to overextension, and Black's strategy revolves around undermining White's pawn centre and exploiting the resulting weaknesses. The resulting positions are often sharp and unbalanced, appealing to dynamic players who are comfortable defending against early pressure and launching potent counterattacks.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -17033,9 +17033,9 @@
         "Provocation and Overextension"
       ],
       "common_plans": [
-        "White: Solidify the center with d4, develop pieces to support the advanced pawns, and use the space advantage to restrict Black and prepare an attack.",
-        "Black: Challenge White's pawn center with ...d6, often followed by fianchettoing the king's bishop (...g6, ...Bg7) to increase pressure.",
-        "Black: Create queenside counterplay with moves like ...c5 or ...a5 to attack the base of White's pawn chain.",
+        "White: Either chase the knight again with 4.c5 Nd5, or play 4.d4 to build a broad centre (heading for the Four Pawns Attack with f4 or the Exchange with exd6), then use the space advantage to restrict Black and prepare an attack.",
+        "Black: Challenge White's pawn centre with ...d6, often followed by fianchettoing the king's bishop (...g6, ...Bg7) to increase pressure.",
+        "Black: If White plays 4.c5 Nd5, hit the advanced pawns with ...b6 or ...d6 and use the d5 outpost for the knight.",
         "White: Prevent Black's pawn breaks and maintain the initiative, converting the space advantage into a tangible attack or a superior endgame."
       ],
       "version": "1.0",
@@ -46581,7 +46581,7 @@
       "icsbot": "Tartakower Variation, Caro "
     },
     "analysis_json": {
-      "description": "The Tartakower Variation is a highly resilient and strategic response within the Caro-Kann, where Black accepts a doubled f-pawn for long-term positional compensation. This leads to a complex struggle centered on pawn structure, piece activity, and control of the open e-file. It is an excellent choice for patient, strategic players who appreciate subtle maneuvering and are comfortable defending slightly compromised structures in exchange for dynamic possibilities.",
+      "description": "The Tartakower Variation is a highly resilient and strategic response within the Caro-Kann, where Black accepts a doubled f-pawn for long-term positional compensation. This leads to a complex struggle centred on pawn structure, piece activity, and control of the open e-file. It is an excellent choice for patient, strategic players who appreciate subtle manoeuvring and are comfortable defending slightly compromised structures in exchange for dynamic possibilities.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -46622,8 +46622,8 @@
         "Kingside Attack/Defense"
       ],
       "common_plans": [
-        "Black: Develops with ...c5, ...Nc6, ...Bd6, and uses the open e-file for the rook. A key plan is to challenge White's central control and potentially launch a kingside attack using the semi-open g-file.",
-        "White: Often plays c3, Be3, Qd2, and castles long to attack on the kingside. Alternatively, White can play more positionally with Be2 and 0-0, aiming to exploit Black's pawn weaknesses in the long run."
+        "Black: Develop with ...Bd6, ...O-O and ...Re8, using the open e-file and active bishops; the extra kingside pawn can later support a pawn advance against White's king.",
+        "White: Develop with Bc4 or Bd3, Nf3 or Ne2, c3 and O-O, and aim for simplification, since the healthy queenside majority (four pawns against three) is White's long-term trump; some players prefer Qd2 and long castling for a sharper fight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:38:49.766Z"
@@ -81453,8 +81453,8 @@
         "Control of the d5 square"
       ],
       "common_plans": [
-        "White: Establish a Maroczy Bind with c4 to restrain Black's position and control the critical d5 square, often followed by a kingside expansion with f3-g4. Alternatively, White can castle queenside and launch a direct pawn storm against the Black king.",
-        "Black: Utilize the powerful fianchettoed bishop (Bg7) to pressure White's center and queenside. Plans revolve around challenging for the d5 square, trading off White's active pieces (like the Be3), and generating counterplay against the e4-pawn."
+        "White: With the knight already on c3, the Maróczy Bind (c4) is off; White usually plays Bc4, keeping an eye on d5 and f7, and Bb3, then aims for f3, Qd2 and long castling with a kingside pawn storm, or castles short for a quieter game.",
+        "Black: Develop with ...Nf6 and ...O-O, strike with ...d5 in one go if White allows it, and use the fianchettoed bishop on g7 against d4 and b2, trading off White's active pieces (like the Be3) where possible."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:31:32.037Z"

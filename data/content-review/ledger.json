@@ -20874,10 +20874,10 @@
     "notes": "Spelling only (manoeuvring, outmanoeuvring)."
   },
   "rnbqkbnr/p1pppppp/1p6/8/8/6P1/PPPPPPBP/RNBQK1NR b KQkq - 1 2": {
-    "reviewedAt": "2026-11-30",
-    "verdict": "ok",
-    "contentHash": "9eac6bdb6789b0e3",
-    "notes": "Spelling only (characterised, manoeuvring, memorising, neutralise)."
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "f502f5e85ec1d12d",
+    "notes": "Follow-up to a 2026-11-30 batch: a plan read \"Manoeuvr\" (a truncated British spelling from a script); now \"Manoeuvre\". Nothing else changed."
   },
   "rnbqkb1r/pppppppp/7n/8/6P1/8/PPPPPP1P/RNBQKBNR w KQkq - 1 2": {
     "reviewedAt": "2026-11-30",
@@ -20922,10 +20922,10 @@
     "notes": "Spelling only (centre)."
   },
   "rnbqkbnr/ppppp2p/8/5pp1/5PP1/8/PPPPP2P/RNBQKBNR w KQkq - 0 3": {
-    "reviewedAt": "2026-11-30",
-    "verdict": "ok",
-    "contentHash": "0318e85a04887a7e",
-    "notes": "Spelling only (favour, manoeuvre)."
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "06dd79c85bb03b82",
+    "notes": "Follow-up to a 2026-11-30 batch: a plan read \"Manoeuvr\" (a truncated British spelling from a script); now \"Manoeuvre\". Nothing else changed."
   },
   "r1bq1rk1/ppp2ppp/2nb1n2/3pp3/8/PPPPPPP1/7P/RNBQKBNR b KQ - 0 7": {
     "reviewedAt": "2026-11-30",
@@ -25606,5 +25606,65 @@
     "verdict": "fixed",
     "contentHash": "698e5dff28e5c7a7",
     "notes": "Plan 3 spoke of an open f-file that is closed by the f4- and f7-pawns; now e3, Be2/Bd3, O-O and Qe1-h4 or Ne5. Spelling: Defence, manoeuvring, centre; 0-0 to O-O."
+  },
+  "rnbqkb1r/ppp2ppp/3p1n2/4p3/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "0a6b7dfbfeaf52c8",
+    "notes": "Black plan said the king goes to c7 and uses a semi-open d-file (it is fully open after dxe5 dxe5); plans 3 and 4 were generic. Now 4.Nf3 Nbd7 Philidor set-up, ...c6 and ...Nbd7 in the queenless line, king to e8 or c7."
+  },
+  "rnb1kbnr/ppp2ppp/8/3qp3/8/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "4783df4ad5b6eec8",
+    "notes": "Black plan suggested ...Qe5, impossible with Black's own pawn on e5. Now ...Qa5 or ...Qd6 guarding e5, ...Nc6 and ...Bg4 pinning the f3-knight; White strikes e5 with d4. Reviewer rejected ...Qe6 with ...Bg4 (the queen blocks the c8-bishop); dropped and re-accepted."
+  },
+  "rnbqkb1r/pppp1ppp/5n2/4p3/2P5/6P1/PP1PPP1P/RNBQKBNR w KQkq - 1 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "41e691d36679993f",
+    "notes": "Plans 2 and 3 were vague; now ...d5 for a reversed Dragon after an exchange on d5, and the fight over d5. British spellings."
+  },
+  "rnbqkbnr/pp1p1ppp/4p3/2p5/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "97fa23fc84e38e84",
+    "notes": "White plan claimed c4 leads to Tarrasch or IQP structures with White pressing; now c4 transposing to Tarrasch, Benoni or English structures, or e3/c3 set-ups. Spelling: Defence."
+  },
+  "rnbqkb1r/pppppp1p/5np1/8/8/5NP1/PPPPPPBP/RNBQK2R b KQkq - 1 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "4002448ea07c984e",
+    "notes": "White plan said c4 and b4 transpose to a Catalan, impossible with Black's ...g6 set-up; now English or Fianchetto King's Indian/Grünfeld. British spellings (a truncated \"outmanoeuvr\" from a script was caught by the reviewer and corrected)."
+  },
+  "rnbqkbnr/ppppppp1/8/7p/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "cb67c0977baf1ca3",
+    "notes": "Black plan proposed ...g6 and ...Bg7 to cover weakened light squares; the g7-bishop is dark-squared. Now sound central moves and quick development. British spellings."
+  },
+  "rnbqk2r/ppp1ppbp/3p1np1/8/3PPP2/2N5/PPP3PP/R1BQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "edb663d79f81bfa9",
+    "notes": "Plans were vague (Qd2 and long castling with g4-g5, 'overextended center'); now Nf3, Bd3/Be3, e4-e5 against the f6-knight, and ...O-O with ...c5 or ...e5. British spellings."
+  },
+  "r1bqkbnr/pppp1ppp/2n5/8/2B1P3/2p2N2/PP3PPP/RNBQK2R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "ok",
+    "contentHash": "a4ca4d427b292461",
+    "notes": ""
+  },
+  "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPPQPPP/RNB1KB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "dea88790f7da26ba",
+    "notes": "White plan claimed 4...Qe7 5.Qxe4 d6 6.d4 forces a favourable queen trade; in fact White wins a pawn after 6...dxe5 7.dxe5 and Black seeks to regain it with ...Nc6. British spellings."
+  },
+  "rnbqkbnr/pp1ppp1p/6p1/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-07",
+    "verdict": "fixed",
+    "contentHash": "f61917654a88f8c1",
+    "notes": "White plan proposed f4, g4 and h4; now g3, Bg2, d3, f4 and f4-f5, or Be3, Qd2 and Bh6. British spellings (a truncated 'manoeuvr' caught by the reviewer and corrected)."
   }
 }

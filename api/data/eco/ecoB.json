@@ -675,7 +675,7 @@
       "icsbot": "Pickering (Goldsmith) Defense "
     },
     "analysis_json": {
-      "description": "The Goldsmith Defense is a highly unorthodox and dubious response to 1.e4, immediately weakening the kingside without fighting for the center or aiding development. It is a purely provocative opening, aiming to take the opponent out of their preparation and into a strange, unbalanced game where psychology plays a major role. This opening is suited for experimental players who enjoy navigating difficult, disadvantaged positions and thrive on creating chaos, fully aware they are ceding the objective advantage from the very first move.",
+      "description": "The Goldsmith Defence is a highly unorthodox and dubious response to 1.e4, immediately weakening the kingside without fighting for the centre or aiding development. It is a purely provocative opening, aiming to take the opponent out of their preparation and into a strange, unbalanced game where psychology plays a major role. This opening is suited for experimental players who enjoy navigating difficult, disadvantaged positions and thrive on creating chaos, fully aware they are ceding the objective advantage from the very first move.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -715,8 +715,8 @@
         "Kingside attack"
       ],
       "common_plans": [
-        "White: Immediately seize the center with 2.d4, develop pieces rapidly (Nf3, Bc4), and prepare an attack against the weakened Black kingside, often targeting the h5 pawn and f7 square.",
-        "Black: Attempt to consolidate the position, often with a fianchetto setup (...g6, ...Bg7) to control the weakened light squares. Black must play reactively, aiming to survive the early pressure and hope to create counter-chances if White overextends."
+        "White: Immediately seize the centre with 2.d4, develop pieces rapidly (Nf3, Bc4), and prepare an attack against the weakened Black kingside, often targeting the h5 pawn and f7 square.",
+        "Black: Attempt to consolidate with sound central moves such as ...d5 or ...e5 and quick development, playing reactively and hoping for counter-chances if White overextends."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:30:03.651Z"
@@ -29949,9 +29949,9 @@
       ],
       "common_plans": [
         "For White: After 4.dxe5 dxe5 5.Qxd8+ Kxd8, White aims to exploit Black's exposed king with rapid development and pressure on the d-file.",
-        "For Black: After the queen trade, Black will tuck the king away (usually to c7), complete development, and use the semi-open d-file to create counterplay.",
-        "For White: In lines where tension is maintained (e.g., 4.Nf3), White tries to prove Black's ...e5 push was premature by building pressure against the center.",
-        "For Black: Neutralize White's central space advantage, challenge for control of key squares like d5, and transition into a favorable endgame."
+        "For Black: After the queen trade, Black tucks the king away (back to e8 or, after ...c6, to c7), completes development and contests the open d-file.",
+        "For White: Keeping the tension with 4.Nf3 lets Black reach a Philidor set-up with ...Nbd7, ...Be7 and ...c6, where White develops with Bc4 and O-O and keeps a small space edge.",
+        "For Black: In the queenless middlegame, cover the d-file with ...c6 and ...Nbd7, develop the bishops actively, and use the solid e5-pawn to hold the centre and reach an equal endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:15:16.039Z"
@@ -33464,7 +33464,7 @@
     "name": "Pirc: Austrian Attack",
     "scid": "B09b",
     "analysis_json": {
-      "description": "The Austrian Attack is White's most ambitious and aggressive response to the Pirc Defense, immediately seizing space and preparing a kingside assault with the f4 pawn push. This leads to sharp, double-edged positions where White's central dominance is pitted against Black's counter-attacking chances and the power of the fianchettoed bishop. It's an opening for players who thrive on tactical complexity and are willing to fight for the initiative from the very beginning.",
+      "description": "The Austrian Attack is White's most ambitious and aggressive response to the Pirc Defence, immediately seizing space and preparing a kingside assault with the f4 pawn push. This leads to sharp, double-edged positions where White's central dominance is pitted against Black's counter-attacking chances and the power of the fianchettoed bishop. It's an opening for players who thrive on tactical complexity and are willing to fight for the initiative from the very beginning.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -33506,10 +33506,10 @@
         "Opposite-side Castling"
       ],
       "common_plans": [
-        "White: Develop with Nf3, Be3, Qd2, and often castle queenside to launch a pawn storm (g4-g5) against the Black king.",
-        "Black: Challenge White's center with the ...c5 pawn break to undermine the d4-pawn.",
-        "White: Use the space advantage to cramp Black and create threats on the kingside.",
-        "Black: Develop counterplay on the queenside or against White's overextended center, utilizing the long diagonal for the g7-bishop."
+        "White: Develop with Nf3 and Bd3 or Be3, castle, and use the f4-pawn to support an e4-e5 push that drives the f6-knight away, or a kingside attack.",
+        "Black: Challenge White's centre with the ...c5 pawn break to undermine the d4-pawn.",
+        "White: Push e4-e5 when it gains time on the f6-knight, cramping Black's pieces and supporting a kingside attack.",
+        "Black: Castle quickly and counter in the centre with ...c5 or ...e5, so that the g7-bishop's long diagonal opens against White's pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:34:15.327Z"
@@ -64475,7 +64475,7 @@
     "name": "Sicilian: Closed",
     "scid": "B23b",
     "analysis_json": {
-      "description": "The Closed Sicilian is a strategic and system-based approach against the Sicilian Defense, sidestepping the sharp, theoretical main lines. White aims for a slow buildup, often culminating in a powerful kingside attack, while Black seeks counterplay on the queenside or by challenging the center. This opening is ideal for strategic players who enjoy long-term maneuvering and building pressure gradually rather than engaging in immediate tactical combat.",
+      "description": "The Closed Sicilian is a strategic and system-based approach against the Sicilian Defence, sidestepping the sharp, theoretical main lines. White aims for a slow buildup, often culminating in a powerful kingside attack, while Black seeks counterplay on the queenside or by challenging the centre. This opening is ideal for strategic players who enjoy long-term manoeuvring and building pressure gradually rather than engaging in immediate tactical combat.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -64515,9 +64515,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare a kingside pawn storm with f4, g4, and h4 to attack the Black king.",
+        "White: Set up g3, Bg2, d3 and f4, then attack on the kingside with f4-f5, or with Be3, Qd2 and Bh6 to exchange Black's g7-bishop.",
         "Black: Fianchetto the dark-squared bishop, control d4, and create queenside counterplay with ...b5-b4.",
-        "White: Maintain a solid center with d3 and maneuver pieces for a kingside assault.",
+        "White: Maintain a solid centre with d3 and manoeuvre pieces for a kingside assault.",
         "Black: Prepare the ...d5 pawn break to challenge White's central control and open lines for their pieces."
       ],
       "version": "1.0",

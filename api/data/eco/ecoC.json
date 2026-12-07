@@ -2094,7 +2094,7 @@
       "icsbot": "San Jorge Variation "
     },
     "analysis_json": {
-      "description": "The French Defense: St. George Defense is a rare and provocative system designed to immediately sidestep mainstream theory and create an unbalanced game. Black cedes central control early, intending to challenge White's structure from the flank with the characteristic ...b5 push, leading to a strategically complex battle. This opening is ideal for creative, resourceful players who enjoy unconventional positions and are skilled at generating counterplay from a seemingly passive setup.",
+      "description": "The St. George Defence is a rare, provocative French in which Black plays 2...a6 instead of 2...d5, sidestepping mainstream theory. Black lets White take the centre for now and plans to challenge it from the flank with ...b5, ...Bb7 and ...c5, keeping the option of ...d5 later. White usually builds a broad centre with Nf3, Bd3 and c3, or takes space with 3.c4, which makes ...b5 cost a pawn. It suits creative, resourceful players who enjoy unconventional positions and generating counterplay from a seemingly passive set-up.",
       "style_tags": [
         "Unconventional",
         "Provocative",
@@ -2137,8 +2137,8 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "Black's primary plan is to expand on the queenside with ...b5, fianchetto the light-squared bishop to b7 to pressure White's center, and seek counterplay on the flank.",
-        "White aims to seize a significant space advantage in the center, develop pieces harmoniously, and use the central control to either launch a kingside attack or slowly squeeze Black's position.",
+        "Black's primary plan is to expand on the queenside with ...b5, fianchetto the light-squared bishop to b7 to pressure White's centre, and seek counterplay on the flank.",
+        "White: Build a broad centre with Nf3, Bd3 and c3, or take space with c4 so that an early ...b5 simply loses a pawn, and use the extra space to squeeze Black or attack on the kingside.",
         "A key struggle revolves around the d4-pawn: White will work to reinforce it (e.g., with c3), while Black will aim to undermine it with pieces and pawn breaks like ...c5."
       ],
       "version": "1.0",
@@ -34223,7 +34223,7 @@
       "icsbot": "Von der Lasa Gambit "
     },
     "analysis_json": {
-      "description": "The von der Lasa Gambit is an aggressive and romantic approach to the Center Game, where White sacrifices a pawn for rapid development and immediate pressure against Black's f7-square. This opening leads to sharp, open, and tactical positions, ideal for players who thrive on seizing the initiative and launching early attacks. It bypasses quieter strategic struggles in favor of a direct fight for control and a race to checkmate.",
+      "description": "The von der Lasa Gambit is an aggressive, romantic approach to the Centre Game, in which White leaves the d4-pawn and develops the bishop to c4 at once, aiming at f7. Black's most principled reply is 3...Nf6, hitting e4, and after 4.e5 d5 5.Bb5+ the game becomes a fight between White's lead in development and Black's extra pawn. The positions are sharp, open and tactical, ideal for players who thrive on seizing the initiative and launching early attacks.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -34266,7 +34266,7 @@
       ],
       "common_plans": [
         "For White: Rapid development with Nf3 and O-O, building pressure on f7, and using open files for an attack.",
-        "For Black: Solidify the position with ...Nf6 and ...Nc6, challenge White's active pieces with a timely ...d5, and aim to neutralize the attack to realize the pawn advantage."
+        "For Black: Solidify the position with ...Nf6 and ...Nc6, challenge White's active pieces with a timely ...d5, and aim to neutralise the attack to realise the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:58:06.239Z"
@@ -67990,7 +67990,7 @@
       "icsbot": "Jaenisch Counter-Attack, Philidor; Nimzovich Variation "
     },
     "analysis_json": {
-      "description": "The Nimzowitsch Variation is a dynamic and ambitious way to handle the Philidor Defense, immediately challenging White's central control by counter-attacking the e4 pawn. This approach steers the game away from the traditionally passive Philidor lines into a more tactical and strategically complex battle for the initiative. It is well-suited for resilient players who enjoy creating counter-chances and are comfortable navigating tense, non-symmetrical positions.",
+      "description": "The Nimzowitsch Variation is the most active way to handle the Philidor Defence: instead of defending e5 passively, Black counter-attacks the e4-pawn with 3...Nf6. White's main reply 4.Nc3 leads to the Hanham set-up (...Nbd7, ...Be7, ...c6 and ...O-O), solid but slightly cramped, in which Black waits for the right moment for ...exd4 or ...d5. The sharper 4.dxe5 Nxe4 lets White chase the knight with Qd5 or Nbd2 while Black relies on quick development. It suits resilient players who enjoy creating counter-chances in tense, non-symmetrical positions.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -68031,9 +68031,9 @@
       ],
       "common_plans": [
         "White: Maintain central tension with Nc3, often looking to play e5 to cramp Black's position and gain a space advantage.",
-        "Black: Undermine White's center, often by exchanging on d4 or e5 at the right moment, aiming to achieve equality and create counterplay.",
-        "White: After an early dxe5, White aims to exploit a slight lead in development and control of the open d-file.",
-        "Black: Create a solid pawn structure and reroute the light-squared bishop (e.g., via ...b6 and ...Bb7) to challenge White's central control."
+        "Black: Undermine White's centre, often by exchanging on d4 or e5 at the right moment, aiming to achieve equality and create counterplay.",
+        "White: Alternatively take with 4.dxe5 Nxe4 and hit the knight at once with Qd5 or Nbd2, aiming to exploit a lead in development.",
+        "Black: Build the Hanham set-up with ...Nbd7, ...Be7, ...c6 and ...O-O, keeping the e5-pawn firm before choosing between ...exd4 and ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:09:23.416Z"
@@ -87769,8 +87769,8 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White aims to play d4, control the center with knights, and restrict the mobility of Black's bishops, often targeting the doubled c-pawns as a long-term weakness.",
-        "Black typically recaptures with the d-pawn (5...dxc6), develops the bishop pair, and seeks to open the position with a ...d5 pawn break to unleash their main strategic asset."
+        "White aims to play d4, control the centre with the knights, and restrict the mobility of Black's bishops, often targeting the doubled c-pawns as a long-term weakness.",
+        "Black typically recaptures with 5...dxc6, opening the d-file and the c8-bishop's diagonal, and answers 6.Nxe5 with ...Nxe4 7.Nxe4 Qd4, hitting both knights to regain the pawn; then the bishop pair comes into its own as the position opens."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:55:03.362Z"
@@ -97506,7 +97506,7 @@
       "icsbot": "Labourdonnais Variation, Italian "
     },
     "analysis_json": {
-      "description": "The La Bourdonnais Variation is a solid and strategic response within the Italian Game. By retreating the bishop to b6, Black avoids immediate tactical complications and aims for a resilient setup, putting long-term pressure on White's central d4-pawn. This opening leads to a maneuvering game where White tries to leverage a space advantage, while Black seeks to undermine the center and create counterplay. It's well-suited for players who appreciate positional nuance and long-term planning over sharp, early confrontations.",
+      "description": "The La Bourdonnais Variation is a solid and strategic response within the Italian Game. By retreating the bishop to b6, Black avoids immediate tactical complications and aims for a resilient set-up, putting long-term pressure on White's central d4-pawn. This opening leads to a manoeuvring game where White tries to leverage a space advantage, while Black seeks to undermine the centre and create counterplay. It's well-suited for players who appreciate positional nuance and long-term planning over sharp, early confrontations.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97542,9 +97542,9 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White: Utilize the central pawn duo (e4, d4) to gain a space advantage, develop pieces (Nc3, Be3, 0-0), and prepare a kingside attack.",
-        "Black: Maintain a solid structure, complete development with ...Nf6 and ...0-0, and exert long-term pressure on the d4-pawn with the Bb6.",
-        "Black: Seek counterplay by challenging White's center, either by preparing a future ...d5 pawn break or by attacking the c4-bishop with moves like ...a6 followed by ...b5."
+        "White: Use the central pawn duo (e4, d4) to gain space, develop with Nc3, Be3 and O-O, and look for d5 to drive the c6-knight away or e5 to open lines against the king.",
+        "Black: Maintain a solid structure, complete development with ...Nf6 and ...O-O, and exert long-term pressure on the d4-pawn with the Bb6, often adding ...Bg4 to pin the f3-knight that defends it.",
+        "Black: Seek counterplay by challenging White's centre, either by preparing a future ...d5 pawn break or by attacking the c4-bishop with moves like ...a6 followed by ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:36:09.906Z"

@@ -13879,7 +13879,7 @@
       "ct": "Bird Opening, From Gabit"
     },
     "analysis_json": {
-      "description": "The Bahr Gambit is a rare and highly aggressive response to the From's Gambit, where White ignores the offered e-pawn and instead develops a piece. This creates a chaotic, double-edged game where White gambles on rapid development and central control to compensate for a potentially exposed king after Black captures on f4. This opening is for adventurous players who thrive on tactical complications and enjoy steering the game into unorthodox territory from the very beginning.",
+      "description": "The Bahr Gambit answers From's Gambit (1...e5) not by taking on e5 but with 2.Nc3, letting Black take on f4. After 2...exf4 White usually plays 3.e4 or 3.Nf3 (which stops ...Qh4+), and the game often reaches a King's Gambit or Vienna Gambit structure with the f-file open for White's rook. Black can also keep the tension with 2...d5 or 2...Nf6. It is a rare, tactical sideline for adventurous players who enjoy gambits and unorthodox positions.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -13922,10 +13922,10 @@
         "Provocation"
       ],
       "common_plans": [
-        "White aims for rapid development with moves like d4 and Nf3, seeking to control the center and use the open f-file for an attack, even at the cost of king safety.",
-        "Black's primary plan is to accept the gambit with 2...exf4 and immediately launch an attack against White's exposed king, often with moves like ...d5 and ...Qh4+.",
-        "White often tries to prove that the knight on c3 and subsequent central expansion provide more than enough compensation for the pawn and structural weaknesses.",
-        "Black seeks to exploit White's awkward setup, preventing consolidation and keeping the position as open and tactical as possible."
+        "White: After 2...exf4, play e4, or Nf3 first to stop ...Qh4+, then d4, regaining the f4-pawn with the c1-bishop and using the open f-file against f7.",
+        "Black: Take on f4 and either hold the extra pawn with ...g5, as in the King's Gambit, or strike in the centre with ...d5 and develop quickly; ...Qh4+ is a threat whenever White's king lacks cover.",
+        "White: Develop with Nf3, e4 and Bc4, pointing the pieces at f7 along the open f-file and the a2-g8 diagonal.",
+        "Black: Stop White regaining the pawn easily, keeping the f4-pawn with ...g5 and ...Bg7 and keeping the position open and tactical."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:35:15.298Z"
@@ -25120,7 +25120,7 @@
     "moves": "1. b4 d5 2. Nf3",
     "name": "Zukertort Opening: Santasiere's Folly",
     "analysis_json": {
-      "description": "The Zukertort Opening, with this specific move order, is a flexible and hypermodern system that sidesteps mainstream theory. White aims to control the center from the flank, often with a fianchettoed queen's bishop, leading to unique and strategically complex positions. This opening is perfect for creative and strategic players who enjoy navigating unconventional structures and outmaneuvering opponents in less-charted territory.",
+      "description": "Santasiere's Folly is 1.b4 met by 1...d5 and 2.Nf3, more often reached by 1.Nf3 d5 2.b4. White builds a Reti-like set-up with Bb2, e3 and often c4, using the b4-pawn for queenside space and the bishop on the long diagonal to fight for e5. Black has a free hand in the centre and can question the advanced b-pawn with ...a5 or ...Qd6. It is offbeat system play for creative players who enjoy unconventional structures, rather than main-line theory.",
       "style_tags": [
         "Hypermodern",
         "Flank Opening",
@@ -25164,8 +25164,8 @@
       "common_plans": [
         "White: Fianchetto the queen's bishop to b2 to pressure the long diagonal, expand on the queenside with a4/c4, and challenge Black's central control.",
         "Black: Solidify the center with pawns (e.g., ...e6, ...c5), develop pieces to challenge White's flank play, and potentially launch a central pawn break to open lines.",
-        "White: Control the e4-square with moves like e3 and Ne5, preventing Black from easily dominating the center.",
-        "Black: Develop the queenside to counter White's pressure, often with moves like ...c6, ...b6, and ...Bb7."
+        "White: Follow up with e3, c4 and Be2 in Reti style, so the b2-bishop and the f3-knight control e5 while c4 challenges Black's d5-pawn.",
+        "Black: Question the b4-pawn with ...a5 or ...Qd6, and develop the light-squared bishop to f5 or g4 before closing it in with ...e6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:37:27.819Z"
@@ -46962,7 +46962,7 @@
       "icsbot": "Kramnik-Shirov Variation, English "
     },
     "analysis_json": {
-      "description": "The Kramnik-Shirov Counterattack is a sharp and ambitious reply to the English Opening, immediately challenging White's central control. By pinning the c3 knight, Black provokes an imbalanced struggle, often sacrificing the bishop pair to inflict a structural weakness on White. This opening is perfect for dynamic, creative players who enjoy complex strategic battles and are not afraid to seize the initiative with counter-attacking ideas.",
+      "description": "The Kramnik-Shirov Counterattack is a sharp and ambitious reply to the English Opening. By pinning the c3-knight at once, Black is ready to give up the bishop pair with ...Bxc3 to double White's c-pawns. White's most direct answer is 3.Nd5, hitting the bishop and gaining time; 3.g3 and Bg2 is the quieter alternative. It suits dynamic, creative players who enjoy imbalanced strategic battles.",
       "style_tags": [
         "Dynamic",
         "Counterattack",
@@ -47006,10 +47006,10 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White: Break the pin with moves like Nd5 or g3, leverage the long-term advantage of the bishop pair, and utilize the semi-open b-file after an exchange on c3.",
-        "Black: Create a structural weakness by capturing on c3 (Bxc3 bxc3), control the central d4-square, and launch a counterattack using the newly opened lines and White's compromised queenside.",
-        "White: Complete development, control the d5-square, and prove that Black's structural concessions outweigh the initiative.",
-        "Black: Develop pieces quickly to exploit the tempo gained from disrupting White's plans, often aiming for a kingside attack."
+        "White: Answer the pin with 3.Nd5, gaining time on the b4-bishop, or with g3 and Bg2; if Black takes on c3, use the bishop pair and the half-open b-file.",
+        "Black: Take on c3 when it costs White most, then build a solid centre with ...d6 and ...Nc6 and aim at the doubled c-pawns, especially c4, with ...Na5 or ...Be6.",
+        "White: Develop with g3, Bg2 and e3 or Nf3, keep a grip on d5, and show that the bishop pair outweighs the doubled pawns.",
+        "Black: After 3.Nd5, retreat the bishop to a5, c5 or e7 and develop with ...Nf6 and ...O-O, or challenge the d5-knight with ...c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:44:13.847Z"

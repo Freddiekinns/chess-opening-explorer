@@ -16019,7 +16019,7 @@
     "moves": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 Bb4",
     "name": "Nimzo-Indian Defense: Three Knights Variation, Duchamp Variation",
     "analysis_json": {
-      "description": "The Duchamp Variation is a sophisticated and flexible response within the Nimzo-Indian complex, blending ideas from both the Nimzo and Queen's Indian Defenses. Black delays the signature ...Bb4 pin until after White has committed to Nf3, leading to a strategically rich and nuanced battle for control of the center, particularly the critical e4-square. This opening is ideal for patient, strategic players who excel at understanding subtle piece placement and long-term structural plans over immediate tactical fireworks.",
+      "description": "The Duchamp Variation is a hybrid of the Queen's Indian and the Nimzo-Indian. White's 3.Nf3 avoided the Nimzo, but after 3...b6 White's 4.Nc3 lets Black pin the knight with 4...Bb4 after all. The fight is over the e4-square: the pin on c3 and the bishop coming to b7 both aim at it, while White tries to break through with e4. White's main tries are 5.Bg5, pinning the f6-knight in turn, and the quieter 5.e3 or 5.Qc2. It suits patient, strategic players who understand piece placement and long-term structural plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -16061,8 +16061,8 @@
       ],
       "common_plans": [
         "Black: Exchange on c3 to create doubled pawns, then blockade them, often followed by a ...c5 or ...d5 pawn break.",
-        "White: Break the pin with moves like Qc2 or Bg5, aiming to achieve the e4 pawn push to seize central space.",
-        "Black: Fianchetto the light-squared bishop to b7 to control the long diagonal and support the center.",
+        "White: Pin the f6-knight with Bg5, or support the c3-knight with Qc2 or e3 and Bd3, aiming to achieve the e4 push and seize central space.",
+        "Black: Fianchetto the light-squared bishop to b7 to control the long diagonal and support the centre.",
         "White: Harass the b4-bishop with moves like a3 to gain time or force a decision, potentially winning the bishop pair."
       ],
       "version": "1.0",
@@ -81628,7 +81628,7 @@
     "name": "King's Indian: Saemisch, 5...O-O 6.Be3",
     "scid": "E81j",
     "analysis_json": {
-      "description": "The Saemisch Variation is one of White's most aggressive and direct attempts to refute the King's Indian Defense. By building a massive pawn center with f3, White aims to blunt Black's fianchettoed bishop and launch a devastating kingside attack, often involving a pawn storm. This opening leads to incredibly sharp, double-edged positions where both sides race to execute their plans, making it ideal for aggressive, tactical players who thrive in complex and confrontational battles.",
+      "description": "The Saemisch Variation is one of White's most direct attempts against the King's Indian Defence. With f3 White supports e4 and covers g4, so Be3 and Qd2 can follow without ...Ng4 harassment; long castling and a g4-h4 pawn storm are the classic plan. After 6.Be3 Black chooses between ...e5 (locking the centre after d5, then ...f5), the gambit-like ...c5, and ...Nc6 with ...a6 and ...Rb8 (the Panno) to break with ...b5. Opposite-side castling races are common, making it ideal for players who thrive in sharp, confrontational battles.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -81670,9 +81670,9 @@
       ],
       "common_plans": [
         "White: Launch a kingside pawn storm with g4-h4-g5, often after castling long, to attack the Black king.",
-        "Black: Counter-attack on the queenside with moves like ...c5, ...a6, and ...b5 to undermine White's structure.",
-        "White: Maintain central control and use the space advantage to restrict Black's pieces.",
-        "Black: Challenge White's center with the ...e5 pawn break to open lines for the pieces."
+        "Black: Counter on the queenside with ...c5, or with ...Nc6, ...a6 and ...Rb8 (the Panno), preparing ...b5 to open lines against White's king if it castles long.",
+        "White: Play Qd2 and Bh6 to trade off the g7-bishop, then h4-h5 to open the h-file against the black king.",
+        "Black: Challenge White's centre with the ...e5 pawn break to open lines for the pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:04:54.851Z"
@@ -95697,7 +95697,7 @@
     "moves": "1. d4 Nf6 2. c4 d6 3. Nc3 Nbd7 4. e4 e5 5. Nf3 g6 6. Be2 Bg7 7. O-O O-O",
     "name": "King's Indian Defense: Orthodox Variation, Positional Defense",
     "analysis_json": {
-      "description": "The King's Indian Defense is a hypermodern and ambitious response to 1.d4, where Black allows White to build a formidable pawn center before launching a decisive counter-attack. This opening leads to complex, strategically rich middlegames, often characterized by a race between White's queenside expansion and Black's kingside assault. It is perfect for dynamic, fighting players who are comfortable defending against a space advantage and excel at creating sharp, tactical complications.",
+      "description": "This is the old main line of the King's Indian Orthodox, in which Black develops the queen's knight to d7 rather than c6 and keeps the central tension. White usually holds the centre with 8.Re1 c6 9.Bf1, or with Qc2 or Be3, and Black answers with ...c6, ...a5 and ...Re8, often releasing the tension with ...exd4 at a good moment to open the e-file against e4 and bring the knight to c5. If White closes the centre with d5 instead, the game turns into the familiar King's Indian race of queenside expansion against ...f5. It suits patient, fighting players who are comfortable defending against a space advantage.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -95737,10 +95737,10 @@
         "The Power of the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "For Black, the primary plan is to launch a kingside attack, often initiated by the ...f5 pawn break, to undermine White's center and target the king.",
-        "For White, the main strategy is to use the space advantage to expand on the queenside with moves like b4 and c5, creating a second front and challenging Black's structure.",
-        "A key battle involves Black maneuvering pieces (e.g., ...Nh5-f4) to support the attack, while White organizes a defense (e.g., with f3) and seeks to trade Black's key attacking pieces.",
-        "An alternative plan for Black is to challenge the center with the ...c5 pawn break, leading to a different type of strategic struggle focused on the d-file and queenside."
+        "White: Keep the central tension with Re1 and Bf1 (or Qc2 and Be3), and if Black takes on d4, recapture with the f3-knight, keeping a broad centre that limits Black's pieces.",
+        "Black: Play ...c6, ...a5 and ...Re8, then ...exd4 at the right moment to open the e-file against the e4-pawn, with the d7-knight heading for c5.",
+        "White: If Black lets the tension stand, close the centre with d5 and expand on the queenside with b4 and c5; Black then switches to ...Ne8 or ...Nh5 and the ...f5 break.",
+        "Black: Gain queenside space with ...a5, which deters White's queenside pawn expansion and secures the c5-square for the knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:24:47.550Z"

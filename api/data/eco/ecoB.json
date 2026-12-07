@@ -1528,7 +1528,7 @@
     "name": "Nimzowitsch Defence: 2.d4 e5 3.dxe5",
     "scid": "B00u",
     "analysis_json": {
-      "description": "This variation of the Nimzowitsch Defence is a dynamic and fighting response to White's central setup. By immediately challenging the center with ...e5, Black steers the game into open, tactical waters where piece activity and initiative often outweigh static positional factors. It's an excellent choice for creative and aggressive players who enjoy less common lines and are comfortable handling unbalanced positions.",
+      "description": "This variation of the Nimzowitsch Defence is a dynamic and fighting response to White's central setup. By immediately challenging the centre with ...e5, Black steers the game into open, tactical waters where piece activity and initiative often outweigh static positional factors. It's an excellent choice for creative and aggressive players who enjoy less common lines and are comfortable handling unbalanced positions.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -1569,10 +1569,10 @@
         "Provoking Weaknesses"
       ],
       "common_plans": [
-        "White: Challenge the e5-knight with f4, develop quickly, and use the central pawn majority.",
-        "Black: Solidify the e5-knight with ...d6, develop actively, and create counterplay against White's center.",
-        "White: Castle and prepare to control the open d-file.",
-        "Black: Complete development and seek pawn breaks like ...f6 to undermine White's control."
+        "White: After 3...Nxe5, gain time on the knight with f4 or Nf3, develop quickly, and use the e4-pawn's extra central influence.",
+        "Black: Recapture with 3...Nxe5, keep the knight centralised (backing it with ...d6 if needed), develop with ...Bc5 or ...Nf6, and create counterplay against e4.",
+        "White: Castle and use the half-open d-file against Black's d-pawn.",
+        "Black: Complete development and challenge the centre with ...d5 when it can be played safely."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:34:58.213Z"
@@ -22851,7 +22851,7 @@
     "name": "Modern",
     "scid": "B06c",
     "analysis_json": {
-      "description": "This variation of the Modern Defense sees White adopt an aggressive, King's Indian Attack-style setup with an early f4. The game becomes a sharp, strategic battle where White aims to use a space advantage to launch a kingside attack, while Black relies on the hypermodern concept of controlling the center with pieces, primarily the powerful fianchettoed bishop on g7. This opening is perfect for dynamic players who enjoy unbalanced positions and are comfortable navigating complex, non-standard structures where strategic understanding and counter-attacking prowess are paramount.",
+      "description": "White meets the Modern with an early f4 and Nf3, heading for an Austrian Attack-style centre after d4 or a quieter set-up with d3. Black relies on the hypermodern concept of controlling the centre with pieces, primarily the fianchettoed bishop on g7, and strikes back with ...c5, ...d5 or ...d6 and ...e5. This opening is perfect for dynamic players who enjoy unbalanced positions and are comfortable navigating complex, non-standard structures.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -22893,9 +22893,9 @@
         "The Power of the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Complete a King's Indian Attack setup with d3 and O-O, then prepare a kingside pawn storm (h4-h5) or a central break with d4 to cramp Black.",
-        "Black: Solidify the center with ...d6, then strike back with ...c5 or ...e5 to challenge White's pawn grip and open lines for the g7-bishop.",
-        "White: Restrict the Bg7 by controlling the long diagonal and seek to trade it off, neutralizing Black's key piece.",
+        "White: Play d4 for an Austrian Attack-style centre (e4, d4, f4) and aim for e4-e5 or a kingside attack, or keep it quieter with d3, Be2 and O-O.",
+        "Black: Solidify the centre with ...d6, then strike back with ...c5 or ...e5 to challenge White's pawn grip and open lines for the g7-bishop.",
+        "White: Restrict the Bg7 by controlling the long diagonal and seek to trade it off, neutralising Black's key piece.",
         "Black: Create queenside counterplay with moves like ...a6 and ...b5 to distract White from their kingside ambitions."
       ],
       "version": "1.0",
@@ -60342,7 +60342,7 @@
     "name": "Sicilian: Alapin, 2...d5 3.exd5 Qxd5 4.d4",
     "scid": "B22f",
     "analysis_json": {
-      "description": "The Alapin with 2...d5 is a highly respected and solid system where White aims for classical central control, sidestepping the sharpest lines of the Sicilian. The resulting positions are often strategic and open, frequently revolving around an Isolated Queen's Pawn (IQP) for one side, typically Black. This opening is perfect for players who enjoy clear plans, logical development, and maneuvering in positions where understanding pawn structures is paramount.",
+      "description": "The Alapin with 2...d5 is a highly respected and solid system where White aims for classical central control, sidestepping the sharpest lines of the Sicilian. The resulting positions are often strategic and open, frequently revolving around an isolated queen's pawn for White after ...cxd4 and cxd4: White gets active pieces and attacking chances, Black a solid blockade on d5. This opening is perfect for players who enjoy clear plans, logical development, and manoeuvring in positions where understanding pawn structures is paramount.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -60381,8 +60381,8 @@
         "Development with Tempo"
       ],
       "common_plans": [
-        "White: Develop rapidly, control the d5-square, and either attack using the space advantage or trade pieces to exploit a potential IQP in the endgame.",
-        "Black: Complete development, use the active queen and potential IQP to generate piece play, and aim for a central pawn break to free the position.",
+        "White: Develop rapidly with Nf3, Be2 or Bd3 and O-O, and after ...cxd4 cxd4 use the isolated d-pawn as a base for active pieces and a kingside attack.",
+        "Black: Complete development with ...Nf6, ...e6, ...Nc6 and ...Be7, blockade the isolated d-pawn on d5 and aim to trade pieces.",
         "Both sides fight for control of the key central squares, which dictates the flow of the middlegame."
       ],
       "version": "1.0",
@@ -61800,7 +61800,7 @@
     "name": "Sicilian: Alapin, 2...e6 3.Nf3 d5",
     "scid": "B22c",
     "analysis_json": {
-      "description": "This variation of the Alapin Sicilian leads to a strategically rich and classical game. By immediately challenging the center with ...d5, Black steers the game towards well-defined pawn structures, often an Isolated Queen's Pawn or a setup resembling the French Defense. This opening is perfect for the positional player who enjoys maneuvering, understanding structural nuances, and fighting for central control rather than engaging in early tactical chaos.",
+      "description": "This variation of the Alapin Sicilian leads to a strategically rich and classical game. By immediately challenging the centre with ...d5, Black steers the game towards well-defined pawn structures, often an Isolated Queen's Pawn or a setup resembling the French Defence. This opening is perfect for the positional player who enjoys manoeuvring, understanding structural nuances, and fighting for central control rather than engaging in early tactical chaos.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -61844,7 +61844,7 @@
       ],
       "common_plans": [
         "White: Blockade and attack the isolated d5-pawn, or use a space advantage from e5 to launch a kingside attack.",
-        "Black: Use the dynamic potential of an Isolated Queen's Pawn for an attack, or undermine White's pawn center (e5) with breaks like ...c4 and ...f6."
+        "Black: After exd5 exd5, use the active pieces that come with an isolated d-pawn; after e5, play as in a French Advance with ...Nc6, ...Qb6 and ...Bd7 against d4 once White plays it, and break with ...f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:54:48.266Z"

@@ -431,7 +431,7 @@
       "ct": "Carr Defense, General"
     },
     "analysis_json": {
-      "description": "The Carr Defense is a rare and provocative sideline where Black immediately cedes central control to White. By playing 1...h6, Black avoids all major opening theory and aims for a unique, often cramped, position, hoping to outplay the opponent in an unfamiliar strategic landscape. This opening suits creative, offbeat players who are comfortable defending a slightly worse position and thrive on surprising their opponents.",
+      "description": "The Carr Defence is a rare and provocative sideline where Black immediately cedes central control to White. By playing 1...h6, Black avoids all major opening theory and aims for a unique, often cramped, position, hoping to outplay the opponent in an unfamiliar strategic landscape. This opening suits creative, offbeat players who are comfortable defending a slightly worse position and thrive on surprising their opponents.",
       "style_tags": [
         "Unorthodox",
         "Reactive",
@@ -470,9 +470,9 @@
         "Surviving the Opening"
       ],
       "common_plans": [
-        "White: Seize the full center with d4, develop rapidly, and use the space advantage to launch a kingside attack.",
-        "Black: Adopt a flexible, often fianchetto-based setup, challenge the center later with pawn breaks, and absorb pressure to create counter-chances.",
-        "Black: Aim to neutralize White's initiative and steer the game into a complex middlegame where the initial move is less relevant."
+        "White: Seize the full centre with d4, develop rapidly, and use the space advantage to launch a kingside attack.",
+        "Black: Adopt a flexible, often fianchetto-based set-up, challenge the centre later with pawn breaks, and absorb pressure to create counter-chances.",
+        "Black: Aim to neutralise White's initiative and steer the game into a complex middlegame where the initial move is less relevant."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:28:53.575Z"
@@ -18113,7 +18113,7 @@
       "eco_js": "Alekhine Defense, 3. d4 d6 4. c4"
     },
     "analysis_json": {
-      "description": "The Alekhine Defense is a provocative and hypermodern opening where Black immediately challenges White's central e-pawn, inviting it forward. This variation, the Four Pawns Attack, is White's most ambitious reply, seizing a massive space advantage. The resulting game is a sharp, unbalanced struggle where White tries to consolidate the center and launch an attack, while Black aims to undermine the overextended pawns and counter-attack. It's an opening for dynamic, counter-attacking players who are comfortable defending cramped positions and creating tactical complications.",
+      "description": "The Alekhine Defence is a provocative, hypermodern opening in which Black invites White's pawns forward in order to attack them later. With 4.c4 White kicks the d5-knight, which almost always retreats to b6; White then chooses between 5.f4, the ambitious Four Pawns Attack, and 5.exd6, the Exchange Variation. In the Four Pawns Attack Black undermines the overextended centre with ...dxe5, ...Nc6, ...Bf5 or ...Bg4 and ...c5; after 5.exd6 Black recaptures on d6 and develops against White's c- and d-pawns. It is an opening for dynamic, counter-attacking players who are comfortable defending cramped positions and creating tactical complications.",
       "style_tags": [
         "Hypermodern",
         "Sharp",
@@ -18157,7 +18157,7 @@
       ],
       "common_plans": [
         "White: Solidify the central pawns, often with f4, develop pieces to support the space advantage, and launch a kingside attack.",
-        "Black: Attack the base of White's pawn chain (d4) with moves like ...c5 and ...Nb6, fianchetto the bishop to g7 to increase pressure, and exploit any weaknesses created by White's overextension.",
+        "Black: Retreat the knight to b6, then attack the pawn centre with ...dxe5, ...Nc6 and ...Bf5 or ...Bg4 against d4, and strike at its base with ...c5, exploiting any weaknesses created by White's overextension.",
         "White: Restrict Black's pieces and prevent counter-play, aiming to convert the space advantage into a decisive attack or a superior endgame.",
         "Black: Seek piece exchanges to relieve the spatial cramp and simplify into a position where White's central pawns become weaknesses rather than strengths."
       ],
@@ -55403,7 +55403,7 @@
     "name": "Sicilian: English, 2...Nc6 3.Nc3",
     "scid": "B20",
     "analysis_json": {
-      "description": "This is a positional and flexible approach against the Sicilian, sidestepping the main lines. White adopts an English-style setup with c4, aiming to control the d5 square and create a solid, Maroczy-like bind, often leading to a strategic game focused on long-term plans and pawn structure. It suits players who prefer maneuvering and accumulating small advantages over the sharp, tactical battles of the Open Sicilians.",
+      "description": "This is a positional and flexible approach against the Sicilian, sidestepping the main lines. White adopts an English-style set-up with c4, controlling the d5-square with a Maróczy-like bind, and often follows with g3, Bg2, d3 and Nge2 in a Botvinnik formation. It leads to a strategic game focused on long-term plans and pawn structure, and suits players who prefer manoeuvring and accumulating small advantages over the sharp, tactical battles of the Open Sicilians.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -55445,10 +55445,10 @@
         "Queenside play"
       ],
       "common_plans": [
-        "White: Complete a kingside fianchetto (g3, Bg2), control the d5 square, and expand on the queenside with a3 and b4.",
+        "White: Set up the Botvinnik formation with g3, Bg2, d3, Nge2 and O-O, then expand on the kingside with f4.",
         "Black: Challenge White's central control with ...e6 and a ...d5 break, or adopt a fianchetto with ...g6 and ...Bg7 to fight for key squares.",
-        "White: Maneuver pieces to support a central e4-e5 push if Black is passive.",
-        "Black: Create counterplay on the queenside or by targeting White's e4 pawn."
+        "White: Use the d5 outpost, planting a knight there whenever Black cannot easily drive it away.",
+        "Black: Create counterplay on the queenside with ...a6, ...Rb8 and ...b5, or by targeting White's e4 pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:04:37.875Z"
@@ -89823,7 +89823,7 @@
     "name": "Sicilian: 2...e6 3.d3",
     "scid": "B40f",
     "analysis_json": {
-      "description": "This is a quiet and strategic approach against the Sicilian, often transposing into a King's Indian Attack setup. White forgoes the immediate central confrontation of 3.d4, instead opting for a solid pawn structure and a slow, maneuvering game. This opening is perfect for positional players who enjoy building up pressure gradually and understanding long-term plans rather than navigating sharp, tactical complications.",
+      "description": "This is a quiet, strategic approach against the Sicilian, often leading to a King's Indian Attack set-up. White forgoes the immediate central confrontation of 3.d4 and builds with g3, Bg2, O-O and Nbd2; if Black plays ...d5, White often pushes e4-e5 and attacks on the kingside, while Black expands on the queenside. This opening is perfect for positional players who enjoy building up pressure gradually and understanding long-term plans rather than navigating sharp, tactical complications.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -89863,10 +89863,10 @@
         "Positional maneuvering"
       ],
       "common_plans": [
-        "White: Develop with g3, Bg2, O-O, and prepare for a kingside attack with f4 or central expansion.",
-        "Black: Challenge the center with ...d5, develop pieces harmoniously, and seek counterplay based on White's setup.",
-        "White: Control key central squares and slowly build an attack on the flank where the king resides.",
-        "Black: Neutralize White's fianchettoed bishop and exploit any overextensions by White."
+        "White: Develop with g3, Bg2, O-O, Nbd2 and Re1, keeping e4 well supported.",
+        "Black: Challenge the centre with ...d5, develop pieces harmoniously with ...Nc6, ...Nf6 and ...Be7 or ...Bd6, and seek counterplay based on White's set-up.",
+        "White: If Black has played ...d5, gain kingside space with e4-e5 and h4, then bring the d2-knight towards the king via f1.",
+        "Black: Expand on the queenside with ...b5 and ...b4 while White commits on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:18:25.346Z"
@@ -154583,9 +154583,9 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "Black: Fianchetto the queen's bishop to ...Bb7 to pressure e4, control the c4-square, and create an unbalanced position.",
-        "White: Seize a space advantage in the center, challenge Black's queenside structure with moves like a4, and develop rapidly to punish Black's slow setup.",
-        "White: Target potential weaknesses in Black's camp, such as the d6-square or the extended queenside pawns."
+        "Black: Fianchetto the queen's bishop to b7 to pressure e4 and control the c4-square, then follow with ...e6, ...Nf6 and ...c5 to undermine d4.",
+        "White: Seize a space advantage in the centre, challenge Black's queenside structure with moves like a4, and develop rapidly to punish Black's slow set-up.",
+        "White: Develop naturally with Nf3, Bd3 and O-O, with Qe2 often supporting e4 against the b7-bishop, and keep the space advantage."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:14:53.246Z"

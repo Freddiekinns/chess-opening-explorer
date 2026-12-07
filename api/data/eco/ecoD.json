@@ -5213,7 +5213,7 @@
       "icsbot": "Mason Attack, Queen Pawn Game "
     },
     "analysis_json": {
-      "description": "The Mason Attack is an ambitious and unconventional system where White immediately stakes a claim in the center with 2.f4. This move prepares to build a Stonewall-like pawn structure to control the e5-square, but it comes at the cost of slightly weakening the kingside and delaying knight development. It's an excellent choice for creative players looking to sidestep main lines and steer the game into complex, strategic territory where understanding pawn structures is key.",
+      "description": "The Mason Attack is an ambitious and unconventional system where White immediately stakes a claim in the centre with 2.f4. This move prepares to build a Stonewall-like pawn structure to control the e5-square, but it comes at the cost of slightly weakening the kingside and delaying knight development. It's an excellent choice for creative players looking to sidestep main lines and steer the game into complex, strategic territory where understanding pawn structures is key.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -5253,9 +5253,9 @@
         "The Problem of the Light-Squared Bishop"
       ],
       "common_plans": [
-        "White: Establish a Stonewall pawn structure (d4, e3, f4) and launch a kingside attack, often involving a knight lift to f5 or a g-pawn push.",
-        "White: Control the e4-square and use it as a powerful outpost for a knight.",
-        "Black: Challenge White's center with the ...c5 pawn break to open lines and fight for space.",
+        "White: Establish a Stonewall pawn structure (c3, d4, e3, f4), plant a knight on e5, and launch a kingside attack with Bd3, O-O and moves such as Qf3 or g4.",
+        "White: Use the e5-square, supported by the d4 and f4 pawns, as a powerful outpost for a knight (Nf3-e5).",
+        "Black: Challenge White's centre with the ...c5 pawn break to open lines and fight for space.",
         "Black: Control the weakened e4-square, often with a knight, and exploit the vulnerability of White's king."
       ],
       "version": "1.0",
@@ -50649,7 +50649,7 @@
     "name": "QGD: 3.cxd5",
     "scid": "D30d",
     "analysis_json": {
-      "description": "The Queen's Gambit Declined, Exchange Variation (3.cxd5 exd5) immediately clarifies the central pawn structure, leading to a game rich in strategic nuance rather than tactical chaos. White aims to leverage a slight space advantage and often pursues a 'minority attack' on the queenside, while Black establishes a solid, resilient setup, seeking to neutralize White's pressure and create counterplay. This opening is perfect for positional players who enjoy long-term planning, understanding pawn structures, and methodically improving their position.",
+      "description": "The Queen's Gambit Declined, Exchange Variation (3.cxd5 exd5) immediately clarifies the central pawn structure, leading to a game rich in strategic nuance rather than tactical chaos. White aims to leverage a slight space advantage and often pursues a 'minority attack' on the queenside, while Black establishes a solid, resilient setup, seeking to neutralise White's pressure and create counterplay. This opening is perfect for positional players who enjoy long-term planning, understanding pawn structures, and methodically improving their position.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -50692,9 +50692,9 @@
       ],
       "common_plans": [
         "White: Execute the 'minority attack' (b4-b5) to weaken Black's queenside pawn structure, specifically the c6-pawn.",
-        "White: Control the c-file and develop pieces to pressure Black's position, often targeting the c6 and d5 pawns.",
-        "Black: Solidify the position, neutralize White's queenside pressure, and prepare a central pawn break (e.g., ...c5) or a kingside attack.",
-        "Black: Develop the 'bad' light-squared bishop, often via ...b6 and ...Ba6 or by rerouting it to a more active square."
+        "White: Use the half-open c-file and develop pieces to pressure Black's queenside, often targeting the c6 and d5 pawns once Black has played ...c6.",
+        "Black: Solidify the position, neutralise White's queenside pressure, and prepare a central pawn break (e.g., ...c5) or a kingside attack.",
+        "Black: Develop the light-squared bishop, which ...exd5 has freed, actively to f5 or g4 (or trade it off), and look for kingside play with pieces such as ...Ne4 and ...Re8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:03:40.006Z"
@@ -113927,7 +113927,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Grünfeld Defense is a hypermodern and combative response to 1.d4, where Black immediately challenges the center. Instead of occupying the center with pawns, Black allows White to build a large pawn structure, only to attack it from the flanks with pieces, most notably the powerful fianchettoed bishop on g7. This leads to sharp, dynamic, and often unbalanced positions, making it ideal for ambitious and tactical players who are well-prepared, unafraid of complexity, and excel at fighting for the initiative.",
+      "description": "The Grünfeld Defence is a hypermodern and combative response to 1.d4, where Black immediately challenges the centre. Instead of occupying the centre with pawns, Black allows White to build a large pawn structure, only to attack it from the flanks with pieces, most notably the powerful fianchettoed bishop on g7. This leads to sharp, dynamic, and often unbalanced positions, making it ideal for ambitious and tactical players who are well-prepared, unafraid of complexity, and excel at fighting for the initiative.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -113971,10 +113971,10 @@
         "Creating Strategic Imbalances"
       ],
       "common_plans": [
-        "For Black: Undermine White's center with the ...c5 pawn break, pressure the d4-pawn, and activate the g7-bishop along the long diagonal.",
-        "For White: Solidify the pawn center, use the space advantage to develop and restrict Black's pieces, and often launch a kingside attack or push the central pawns forward.",
-        "For Black: Exchange the d5-pawn for the c3-knight (...dxc4 followed by ...Nxc3) to disrupt White's structure and open lines for Black's pieces.",
-        "For White: Control the critical d5-square, neutralize the g7-bishop, and convert the central space into a lasting positional advantage or a decisive attack."
+        "For Black: Undermine White's centre with the ...c5 pawn break, pressure the d4-pawn, and activate the g7-bishop along the long diagonal.",
+        "For White: Solidify the pawn centre, use the space advantage to develop and restrict Black's pieces, and often launch a kingside attack or push the central pawns forward.",
+        "For Black: After 4.cxd5 Nxd5 5.e4, trade knights with ...Nxc3 and then hit the c3-d4-e4 centre with ...c5, ...Bg7 and ...Nc6, opening lines for Black's pieces.",
+        "For White: Support the big centre with Be3, Bc4 or Rb1 and Ne2 or Nf3, neutralise the g7-bishop, and convert the central space into a d4-d5 advance or a kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:34:38.214Z"

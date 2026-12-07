@@ -16621,7 +16621,7 @@
       "icsbot": "Hunt Gambit, Alekhine; Two Pawn Attack "
     },
     "analysis_json": {
-      "description": "The Two Pawns Attack is one of the most aggressive and ambitious responses to the Alekhine Defense, where White immediately seizes a massive space advantage in the center. This creates a sharp, double-edged game where White aims to consolidate their central dominance, while Black seeks to undermine and counterattack the 'overextended' pawn structure. This opening is perfect for dynamic players who thrive on initiative and are comfortable navigating complex, unbalanced positions.",
+      "description": "The Two Pawns Attack is one of the most aggressive and ambitious responses to the Alekhine Defence, where White kicks the knight again and immediately seizes a massive space advantage. After 3...Nb6, White chooses between 4.c5 Nd5, gaining more time with Bc4 and Nc3, and 4.d4, which builds a broad centre. This creates a sharp, double-edged game where White aims to consolidate their central dominance, while Black seeks to undermine and counterattack the 'overextended' pawn structure. This opening is perfect for dynamic players who thrive on initiative and are comfortable navigating complex, unbalanced positions.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -16663,10 +16663,10 @@
         "Provoking Weaknesses"
       ],
       "common_plans": [
-        "White: Solidify the central pawn phalanx with d4, develop pieces rapidly (Nc3, Nf3, Be2), and use the space advantage to restrict Black and prepare an attack.",
-        "Black: Challenge White's extended center immediately with moves like ...Nb6 and ...d6, aiming to create weaknesses and open lines for counterplay.",
+        "White: Chase the knight again with 4.c5 Nd5 and develop rapidly with Bc4 and Nc3, or play 4.d4 to build a broad centre, then use the space advantage to restrict Black and prepare an attack.",
+        "Black: After the usual 3...Nb6, undermine White's advanced pawns with ...d6, ...e6 and ...b6, aiming to create weaknesses and open lines for counterplay.",
         "Black: Develop pieces to active squares, often fianchettoing the king's bishop (...g6, ...Bg7) to pressure the e5 pawn and control key diagonals.",
-        "White: Prevent Black's counterplay by controlling key squares and, if the center is stable, launching a decisive attack on the kingside."
+        "White: Prevent Black's counterplay by controlling key squares and, if the centre is stable, launching a decisive attack on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:03:05.056Z"
@@ -28628,7 +28628,7 @@
     "name": "Pirc: 2.Nc3",
     "scid": "B07a",
     "analysis_json": {
-      "description": "This variation against the Pirc is a flexible and solid system for White, developing the knight to its most natural square while keeping options open. The game often takes on a strategic character, focusing on central control and piece placement rather than immediate, sharp confrontations. It's well-suited for players who prefer a less theoretical and more maneuvering game, aiming to outplay their opponent in a complex middlegame.",
+      "description": "After 2.Nc3 Nf6, Black attacks e4 and keeps the choice between a Pirc set-up with ...g6 and lines with ...e5. White's main reply is 3.d4, reaching the main Pirc after 3...g6, where White picks between the sharp Austrian Attack (f4) and 150 Attack (Be3, Qd2) and the quieter Classical (Nf3, Be2). Moves such as 3.Nf3 or 3.g3 avoid the main lines and lead to a slower manoeuvring game. It suits players on both sides who are happy with a strategic, imbalanced fight.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -28668,8 +28668,8 @@
         "Flexible development schemes"
       ],
       "common_plans": [
-        "White: Often adopts a King's Indian Attack setup with g3, Bg2, and Nf3, aiming for a slow buildup and kingside pressure.",
-        "White: Can play d4, transposing into more mainstream Pirc lines where the knight is already committed to c3.",
+        "White: Can avoid the main lines with g3, Bg2 and Nge2 or Nf3, aiming for a slow buildup and kingside pressure.",
+        "White: Usually plays 3.d4, reaching the main Pirc after 3...g6, then chooses an aggressive set-up with f4 or Be3 and Qd2, or the Classical with Nf3 and Be2.",
         "Black: Fianchetto the dark-squared bishop with ...g6 and ...Bg7 to control key diagonals and prepare for action.",
         "Black: Prepare central pawn breaks like ...e5 or ...c5 to challenge White's central influence and create counterplay."
       ],
@@ -40056,7 +40056,7 @@
     "name": "Caro-Kann: Advance, 4.Bd3",
     "scid": "B12o",
     "analysis_json": {
-      "description": "This variation of the Caro-Kann Advance is a direct and strategic approach by White, aiming to immediately challenge Black's well-placed light-squared bishop. The resulting positions, typically after 4...Bxd3 5.Qxd3, lead to a battle of White's space advantage against Black's solid and resilient pawn structure. This opening is perfect for strategic players who enjoy clear plans, maneuvering their pieces to exploit a lasting spatial edge, and patiently building pressure.",
+      "description": "This variation of the Caro-Kann Advance is a direct and strategic approach by White, aiming to immediately challenge Black's well-placed light-squared bishop. The resulting positions, typically after 4...Bxd3 5.Qxd3, lead to a battle of White's space advantage against Black's solid and resilient pawn structure. This opening is perfect for strategic players who enjoy clear plans, manoeuvring their pieces to exploit a lasting spatial edge, and patiently building pressure.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -40096,8 +40096,8 @@
         "Central Control"
       ],
       "common_plans": [
-        "White: Solidify the center with c3, develop with Nf3-Nc3, and use the space advantage to build an attack or squeeze Black.",
-        "Black: Play ...e6 to secure the center, prepare the ...c5 pawn break to challenge d4, and develop pieces to counter White's spatial plus."
+        "White: After 4...Bxd3 5.Qxd3, complete development with Nf3 or Ne2, O-O and c3, keeping the e5-pawn as a space advantage and using it to build an attack or squeeze Black.",
+        "Black: Play ...e6 to secure the centre, prepare the ...c5 pawn break to challenge d4, and develop pieces to counter White's spatial plus."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:11:38.226Z"

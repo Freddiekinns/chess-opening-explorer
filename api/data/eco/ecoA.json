@@ -11147,7 +11147,7 @@
       "icsbot": "Napoleon Attack, Dunst "
     },
     "analysis_json": {
-      "description": "The Van Geet with 2.Nf3 is a flexible and less-trodden path that immediately challenges Black's central e5-pawn, often transposing into more common openings like the Vienna Game or Four Knights. It sidesteps heavy theory, creating a strategically rich game where understanding principles is more important than memorization. This opening is ideal for creative players who enjoy dynamic positions and want to steer the game into less familiar territory from the start.",
+      "description": "The Van Geet with 2.Nf3 is a flexible and less-trodden path that immediately attacks Black's e5-pawn and often transposes into more common openings: after 2...Nc6 3.e4 it is a Four Knights or similar open game, while 3.d4 exd4 4.Nxd4 gives a Scotch-like position. It sidesteps heavy theory, creating a game where understanding principles matters more than memorisation. This opening is ideal for creative players who want to steer the game into less familiar territory from the start.",
       "style_tags": [
         "Flexible",
         "Transpositional",
@@ -11186,10 +11186,10 @@
         "Avoiding main lines"
       ],
       "common_plans": [
-        "For White, challenge Black's e5-pawn, often preparing a d2-d4 push to open the center.",
-        "For White, develop pieces harmoniously and aim to transpose into a favorable version of a King's Pawn opening.",
+        "For White, challenge Black's e5-pawn, often preparing a d2-d4 push to open the centre.",
+        "For White, develop pieces harmoniously and aim to transpose into a favourable version of a King's Pawn opening.",
         "For Black, solidify the e5-pawn with moves like ...Nc6 or ...d6, completing development to counter White's central pressure.",
-        "For Black, aim to equalize and exploit White's slightly unusual move order to seize the initiative if possible."
+        "For Black, develop with ...Nc6 and ...Nf6, meeting e4 with Four Knights play, and answering White's central pawn break by exchanging pawns and developing freely."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:20:08.810Z"
@@ -27207,7 +27207,7 @@
       "scid": "Reti: KIA, 2...c5  3.Bg2 Nc6"
     },
     "analysis_json": {
-      "description": "The King's Indian Attack against a French/Sicilian setup is a highly strategic and flexible system for White. Instead of directly contesting the center, White develops pieces to support a future kingside attack, creating a complex battle between a flank assault and Black's solid central control. This opening is perfect for patient, strategic players who enjoy building up their position methodically and executing long-term plans rather than engaging in immediate tactical brawls.",
+      "description": "The King's Indian Attack against a French/Sicilian set-up is a highly strategic and flexible system for White. Instead of directly contesting the centre, White develops pieces to support a future kingside attack, creating a complex battle between a flank assault and Black's solid central control. This opening is perfect for patient, strategic players who enjoy building up their position methodically and executing long-term plans rather than engaging in immediate tactical brawls.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -27251,7 +27251,7 @@
       ],
       "common_plans": [
         "White aims to complete development with d3, O-O, and Nbd2, followed by the central e4-push to challenge Black's grip and open lines for a kingside attack.",
-        "Black seeks to solidify the center with ...e6, develop pieces, and counter White's flank ambitions by expanding on the queenside (...b5-b4) or breaking in the center with ...d4."
+        "Black seeks to solidify the centre with ...e6, develop pieces, and counter White's flank ambitions by expanding on the queenside (...b5-b4) or breaking in the centre with ...d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:48:59.738Z"
@@ -80045,7 +80045,7 @@
     "name": "Neo-Old Indian: Modern, 3.Nf3 Bg7",
     "scid": "A41r",
     "analysis_json": {
-      "description": "The Neo-Old Indian is a highly flexible and modern defense that blends ideas from the King's Indian and Pirc/Modern systems. By delaying ...Nf6, Black maintains flexibility, often aiming to challenge White's classical center with a timely ...e5 or ...c5 pawn break. This opening is perfect for strategic players who appreciate positional nuance, long-term planning, and generating counterplay against White's space advantage.",
+      "description": "The Neo-Old Indian with 3.Nf3 Bg7 is a highly flexible, modern defence that blends ideas from the King's Indian and the Pirc/Modern systems. By delaying ...Nf6, Black keeps options open, often aiming to challenge White's classical centre with a timely ...e5 or ...c5 pawn break; after e4 the game often transposes to a King's Indian or Modern structure. This opening is perfect for strategic players who appreciate positional nuance, long-term planning, and generating counterplay against White's space advantage.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -80086,10 +80086,10 @@
         "Transpositional Possibilities"
       ],
       "common_plans": [
-        "Black: Complete the fianchetto, prepare the ...e5 pawn break, and develop pieces to support the central challenge.",
-        "White: Solidify the center with Nc3 and Be2, control space, and prepare to meet Black's central break, often by playing e4.",
-        "Black: Reroute the knight via ...Nbd7 to support ...e5 or prepare queenside expansion with ...c5.",
-        "White: Expand on the queenside if Black focuses on the center and kingside."
+        "Black: Use the g7-bishop against d4, prepare the ...e5 pawn break, and develop pieces to support the central challenge.",
+        "White: Solidify the centre with Nc3 and Be2, control space, and prepare to meet Black's central break, often by playing e4.",
+        "Black: Develop the knight via ...Nbd7 to support ...e5, or prepare queenside expansion with ...c5.",
+        "White: If Black closes the centre with ...e5 and White answers d5, expand on the queenside with b4 and c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T16:43:28.228Z"
@@ -101936,7 +101936,7 @@
     "name": "Neo-King's Indian",
     "scid": "A48e",
     "analysis_json": {
-      "description": "The Neo-King's Indian, also known as the Barry Attack or Blackmar-Diemer Gambit Deferred, is a flexible and aggressive system for White. By playing 3. Nc3, White sidesteps the vast theory of the main line King's Indian Defense, aiming for rapid development and control of the crucial e4-square. The game often becomes a sharp, strategic battle where White's central ambitions clash with Black's fianchetto setup and counter-attacking potential, suiting players who enjoy less-trodden paths and creating problems for their opponent from the outset.",
+      "description": "The Neo-King's Indian with 3.Nc3 is a flexible system in which White keeps the c-pawn back and aims for e4. If Black continues 3...Bg7, 4.e4 d6 leads to a Pirc-type position; if Black plays 3...d5, White can choose the Barry Attack with 4.Bf4, e3 and Be2, often followed by Ne5 and h4 against the fianchetto. White sidesteps the main-line King's Indian theory and gets quick development, while Black relies on the g7-bishop and counter-strikes in the centre. It suits players who enjoy less-trodden paths and creating problems for their opponent from the outset.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -101979,9 +101979,9 @@
       ],
       "common_plans": [
         "White: Achieve the e2-e4 pawn push to seize central space and launch a kingside attack.",
-        "Black: Counter-strike in the center with ...d5 or ...c5 to undermine White's pawn structure.",
-        "White: Develop pieces quickly to pressure Black before they can consolidate their fianchetto setup.",
-        "Black: Use the g7-bishop to exert long-range pressure on White's center and queenside."
+        "Black: Counter-strike in the centre with ...d5 or ...c5 to undermine White's pawn structure.",
+        "White: If Black plays ...d5, set up the Barry Attack with Bf4, e3 and Be2, then use Ne5 and the h-pawn against the fianchetto.",
+        "Black: Use the g7-bishop to exert long-range pressure on White's centre and queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:24:49.127Z"
@@ -154568,7 +154568,7 @@
       "scid": "Polish (Sokolsky; Orang-Utan)"
     },
     "analysis_json": {
-      "description": "The Polish Opening with 1...e6 is a flexible and strategic system where White's flank ambitions meet Black's solid central approach. White's 1.b4 aims for queenside space and pressure along the long diagonal with a future Bb2, while Black's 1...e6 prepares to challenge the center with ...d5, leading to structures resembling a French or Queen's Gambit Declined. This opening suits players who enjoy non-standard positions and maneuvering for long-term advantages rather than immediate tactical clashes.",
+      "description": "The Polish Opening with 1...e6 is a flexible, strategic system where White's flank ambitions meet Black's solid central approach. White's 1.b4 aims for queenside space and pressure along the long diagonal with a future Bb2, while 1...e6 opens the f8-bishop's path to b4 and prepares ...d5, leading to structures resembling a French or Queen's Gambit Declined. This opening suits players who enjoy non-standard positions and manoeuvring for long-term advantages rather than immediate tactical clashes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -154611,8 +154611,8 @@
         "Transpositional Play"
       ],
       "common_plans": [
-        "White: Fianchetto the light-squared bishop to b2, control the c5-square, expand on the queenside with a4, and challenge Black's central pawn structure from the wing.",
-        "Black: Establish central control with ...d5, develop pieces harmoniously (e.g., ...Nf6, ...Be7), and either challenge White's queenside setup or launch a counter-attack in the center or on the kingside.",
+        "White: Fianchetto the dark-squared bishop to b2, keep the b4-pawn protected (a3 is common, since ...e6 lets the f8-bishop hit b4), expand on the queenside, and challenge Black's centre from the wing.",
+        "Black: Establish central control with ...d5, develop pieces harmoniously (e.g., ...Nf6, ...Be7), and either challenge White's queenside set-up or launch a counter-attack in the centre or on the kingside.",
         "White: Prepare a central break with e3 and d4 to create a more classical pawn structure where the b4-pawn provides a space advantage.",
         "Black: Undermine White's b4-pawn with ...a5, aiming to open the a-file and create weaknesses in White's queenside pawn structure."
       ],
@@ -158775,7 +158775,7 @@
     "eco": "A04",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This variation of the Reti Opening represents a classic strategic battle between hypermodern and classical ideas. White adopts a flexible fianchetto setup, aiming to control the center from the flank, while Black immediately stakes a claim in the center with pawns, leading to a rich, strategic game. This opening is ideal for positional players who enjoy maneuvering, understanding pawn structures, and fighting for long-term advantages rather than seeking immediate tactical complications.",
+      "description": "This line of the Réti is a classic battle between hypermodern and classical ideas. White adopts a flexible fianchetto set-up, aiming to control the centre from the flank, while Black stakes a broad claim in the centre with pawns on c5 and d5 and the knight on c6. White can choose a King's Indian Attack with d3 and e4, or strike at d5 with c4, leading to a rich, strategic game. This opening is ideal for positional players who enjoy manoeuvring, understanding pawn structures, and fighting for long-term advantages rather than seeking immediate tactical complications.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -158816,10 +158816,10 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White: Support the center with d3 and prepare the e2-e4 pawn break, or play d4 to transpose into Catalan-like structures, using the g2-bishop to pressure Black's position.",
+        "White: Support the centre with d3 and prepare the e2-e4 pawn break, or play c4 to attack d5 for an English-type game, using the g2-bishop to pressure Black's position.",
         "Black: Solidify the d5-pawn with moves like ...e6, complete development, and either challenge White's flank control or prepare a central expansion with ...e5.",
-        "White: Castle kingside and use the knight on f3 to control key central squares, rerouting it if necessary to support an attack or defend.",
-        "Black: Develop the queenside and potentially launch a minority attack with ...b5-b4 to undermine White's structure."
+        "White: Castle kingside and, in the King's Indian Attack set-up with d3, Nbd2 and e4, meet ...e6 by pushing e5 and attacking on the kingside.",
+        "Black: Develop the queenside and expand there with ...b5-b4 to undermine White's structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:54:14.101Z"

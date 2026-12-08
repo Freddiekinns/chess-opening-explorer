@@ -5,13 +5,18 @@ not answered by the next night. Answered ones move to **Decided** with the date.
 
 ## Open
 
-12. **(Night 15) Is D, practice on the page's own board, how Practice should
-    work?** (`gates/gate-c-flow.md`; preview of `feat/exp-pt-in-page` next to
-    #263's.) _Default: nothing moves; #263 stays the dialog until you pick._
-    The separate Puzzles button is answered there with data: not added (it
-    would show on ~8% of pages); "3. Test yourself" is a tappable step instead.
+13. **(12-08) The 15 nights are over. Should the routine stop?** It still fires
+    every weeknight, and each run spends usage. _Default: until you answer, a
+    run only checks for your replies, keeps `feat/exp-pt-in-page` mergeable with
+    `main`, and stops early. No new product work._
 
-10. (Asked in #249 as "13".) **After the play-through, which next: the opening
+14. **(Night 15) Is D, practice on the page's own board, how Practice should
+    work?** (`gates/gate-c-flow.md`; preview of `feat/exp-pt-in-page` next to
+    #263's.) _Default: nothing moves; #263 stays the dialog until you pick._ The
+    separate Puzzles button is answered there with data: not added (it would
+    show on ~8% of pages); "3. Test yourself" is a tappable step instead.
+
+15. (Asked in #249 as "13".) **After the play-through, which next: the opening
     as a tree (B) or "how do I beat X" (D)?** (`gates/directions.md`.) And may a
     run fill the tree's holes from the explorer through our proxy (~1,200 cached
     calls, ~50 minutes at 25 a minute)? _Default: B, and no data run until you
@@ -20,7 +25,7 @@ not answered by the next night. Answered ones move to **Decided** with the date.
     still a data run, so the yes is still asked: B or D, and may a run build B's
     tree from the CC0 game files?
 
-11. **Is a re-test in a few days (local, no account) inside the 2026-11-10 "no
+16. **Is a re-test in a few days (local, no account) inside the 2026-11-10 "no
     trainer" decision?** It is the only one of the three return reasons that
     brings someone back. _Default: not built; (a) and (b) only._
 

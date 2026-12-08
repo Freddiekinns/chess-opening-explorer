@@ -2,6 +2,40 @@
 
 Newest first. Template in `operating.md`.
 
+## Run after the end — 2026-12-08 — the in-page branch merged with the new `main` and re-walked; the routine still fires
+
+Run date: Tuesday 01:00 UTC. The charter's 15 working nights ended on night 15
+(12-05), but the routine still fires. No owner reply since night 15 (#249,
+#263). So this run did only work that keeps the owner's pick ready, and asks
+whether the routine should stop.
+
+Tested: whether the night-15 branches still merge. They don't. `main` moved 83
+commits (common plans #228, Dependabot), and both `feat/exp-play-through-prod`
+(#263) and `feat/exp-pt-in-page` conflict in `OpeningDetailPage.tsx`. Resolved
+on `feat/exp-pt-in-page` with a merge commit (pushed, no force). Checks pass
+(Haiku verifier: format, 1,285 tests, build). The learner walk on a 26-ply line
+with puzzles and plans finds nothing off screen at 390×844, 375×667 and 1280×800
+(`spikes/30-merge-main`). #263 is left as promised; picking D fast-forwards it
+to this branch.
+
+Killed / promoted: none. New ideas: none. Product work past the charter's end
+waits on the owner. Assumed: keeping the owner's test branch mergeable is inside
+the charter's Gate C work; a merge commit from `main` doesn't count as touching
+the lockfile (the branch's diff against `main` has no package files).
+
+Next: the owner's pick (question 12), and whether the routine keeps running
+(question 13). Not done tonight: the move-list version and the Puzzles card both
+need the owner's answer to 12.
+
+Stopped because: what's left needs the owner, and the experiment's length is
+over.
+
+Installed in the container only: `npm ci` in worktree `/home/user/wt`. Builds:
+two (`feat/exp-pt-in-page`, and this state push).
+
+Cost: 01:00–~01:25 UTC, main tool calls ~30, subagents 1 (Haiku verifier, ~15k
+tokens), web: the GitHub API only.
+
 ## Night 15 — 2026-12-05 — practice on the page's own board: four placements measured, one built; the retrospective
 
 Run date: Saturday 01:00 UTC (Friday night). **The 12-04 run never happened**:
@@ -14,20 +48,20 @@ the dialog works as a prototype; design how it fits the page, "click practice
 and … play it out on the board on the page", maybe a separate button for
 puzzles. Plan: widen placements, measure the strongest against the fold at
 390×844, 375×667 and 1280×800, walk the winner like a learner, critic, then the
-retrospective. What would change my mind: no placement keeping the step's
-button on screen at 667 px without the dialog's full screen.
+retrospective. What would change my mind: no placement keeping the step's button
+on screen at 667 px without the dialog's full screen.
 
 Tested:
 
 - **Four placements** in the real app (`spikes/29`, local only): A, the card in
-  the board's place with steps under it, killed (desktop buttons below the
-  fold; the explorer beside it describes another position; at 667 px the tab bar
+  the board's place with steps under it, killed (desktop buttons below the fold;
+  the explorer beside it describes another position; at 667 px the tab bar
   covers Continue). B, an Explore/Practise page mode, works but is the dialog
   with the site header. C, a Puzzles button, fits. **D**: board in place, steps
-  in the right column on desktop and under the board on a phone, steps
-  tappable. Two fixes found by measuring: the phone's tab bar hides while
-  practising, and the card scrolls only as far as each step needs (title stays
-  in view at 390×844).
+  in the right column on desktop and under the board on a phone, steps tappable.
+  Two fixes found by measuring: the phone's tab bar hides while practising, and
+  the card scrolls only as far as each step needs (title stays in view at
+  390×844).
 - **Whole sessions** walked on D (spike 28's walker, retargeted) at 390, 375,
   768 and 1280, with misses and wrong answers, next line and Back: nothing off
   screen at any step.
@@ -39,11 +73,11 @@ Tested:
 - **Critic** (Opus, high) walked D on five pages. It found that a jump to the
   test ended on "you learned the line" with nothing played, the step names
   didn't look tappable, the stale explorer below the board on a phone, and a
-  spike-only cleanup bug. It also showed my 8% argument against a Puzzles
-  button was misleading: a test exists on 72 of the 200 most-played positions
-  (re-run here). The first three are fixed on the branch. The puzzles question
-  goes to the owner with both numbers. Its untried approach (the page's own
-  move list driving the steps) is recorded as next.
+  spike-only cleanup bug. It also showed my 8% argument against a Puzzles button
+  was misleading: a test exists on 72 of the 200 most-played positions (re-run
+  here). The first three are fixed on the branch. The puzzles question goes to
+  the owner with both numbers. Its untried approach (the page's own move list
+  driving the steps) is recorded as next.
 
 Killed / promoted: placement A killed; D promoted to the owner's choice
 (`gates/gate-c-flow.md`, question 12).
@@ -68,11 +102,11 @@ move-list version (needs the owner to say D feels like the dialog first; it's a
 larger change to the page's board code), and the Puzzles card (needs the owner's
 answer).
 
-Stopped because: what's left needs the owner, and the experiment's 15 nights
-are done.
+Stopped because: what's left needs the owner, and the experiment's 15 nights are
+done.
 
-Cost: ~01:01–01:30 UTC by the container clock, which ran slow against the
-work done (the critic alone took ~6 minutes). Main tool calls ~115. Subagents 4,
+Cost: ~01:01–01:30 UTC by the container clock, which ran slow against the work
+done (the critic alone took ~6 minutes). Main tool calls ~115. Subagents 4,
 ~238k tokens: Opus critic (~104k), Haiku verifier ×2 (~29k), plus the
 container's own. Web: the GitHub API only.
 

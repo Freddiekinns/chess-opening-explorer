@@ -6,6 +6,13 @@ The retrospective is in `retro.md`. Gate C is open: PR #263 (dialog) and branch
 owner's phone test and pick (`gates/gate-c-flow.md`). Neither changes
 openingbook.xyz; the switch is a separate one-line PR.
 
+## 2026-12-08
+
+The 15 nights are over, but the routine still fires (question 13). Until the
+owner answers, a run checks #249, #263 and the merge state of
+`feat/exp-pt-in-page` against `main`, fixes a conflict if one appears, and
+stops. `feat/exp-pt-in-page` merged with `main` on 12-08 (`spikes/30`).
+
 ## Next (for whoever picks this up: the owner, or a session they start)
 
 1. **The owner tries both previews on a phone** and picks a placement

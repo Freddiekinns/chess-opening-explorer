@@ -1,8 +1,7 @@
-import React, { useState, useEffect, useCallback, useRef, useMemo, CSSProperties } from 'react';
+import React, { useState, useEffect, useCallback, useRef, CSSProperties } from 'react';
 import { useParams, useLocation, Link } from 'react-router-dom';
 import { Chess, Move, Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
-import { plannedMoves } from '../lib/plannedMoves';
 import { ChessOpening, ResourceContext, Video } from '../../../shared/src';
 import {
   PlansWithDiagram,
@@ -24,6 +23,7 @@ import {
   ChevronRight,
   ChevronsRight,
   ChevronDown,
+  ExternalLink,
   MoreHorizontal,
   Play,
 } from 'lucide-react';
@@ -124,6 +124,7 @@ const OpeningDetailPage: React.FC = () => {
   const [videos, setVideos] = useState<Video[]>([]);
   const [game, setGame] = useState(new Chess());
   const [gameHistory, setGameHistory] = useState<string[]>([]);
+  const [fenCopied, setFenCopied] = useState(false);
   const [currentMoveIndex, setCurrentMoveIndex] = useState(0);
   const [loading, setLoading] = useState(true);
   const [loadFailure, setLoadFailure] = useState<'not-found' | 'failed' | null>(null);
@@ -845,17 +846,6 @@ const OpeningDetailPage: React.FC = () => {
     prevFenRef.current = fen;
   }, [fen, practiceMode, exitPractice]);
 
-  // The moves this page's plans name as playable now, for the phone's Next
-  // moves rows (desktop rows carry no tag: the owner found it noisy there).
-  // Plans are plain text in Practice, so the rows carry no tag there either.
-  const plannedFromPlans = useMemo(
-    () =>
-      practiceMode || !isMobile || !opening
-        ? undefined
-        : plannedMoves(opening.fen, opening.common_plans ?? []),
-    [practiceMode, isMobile, opening]
-  );
-
   // Our own middleware's escaped HTML, from this same response.
   const prerendered = prerender && <div dangerouslySetInnerHTML={{ __html: prerender }} />;
 
@@ -934,7 +924,12 @@ const OpeningDetailPage: React.FC = () => {
     opening.description ||
     opening.analysis?.description ||
     opening.analysis_json?.description ||
-    `The ${opening?.name || 'opening'} is a chess opening classified under ECO code ${opening?.eco || 'unknown'}. This opening has been played in ${opening?.games_analyzed?.toLocaleString() || 'many'} games and offers strategic opportunities for both sides.`;
+    // No written overview yet: state only what the data shows, never a
+    // generic claim ("offers strategic opportunities for both sides").
+    `The ${opening?.name || 'opening'} is classified under ECO code ${opening?.eco || 'unknown'}.` +
+      (opening?.games_analyzed
+        ? ` It appears in ${opening.games_analyzed.toLocaleString()} rated Lichess games.`
+        : '');
   // Clamp heuristic: below this the text fits three lines at 390px anyway,
   // so a Read-more toggle would be dead weight.
   const overviewClampable = overviewText.length > 220;
@@ -1301,7 +1296,7 @@ const OpeningDetailPage: React.FC = () => {
                   <button
                     className={styles.mobilePracticeBtn}
                     onClick={handlePracticeClick}
-                    title="Practice this opening"
+                    title="Practise this opening"
                   >
                     <Play size={12} />
                     Practice
@@ -1377,7 +1372,7 @@ const OpeningDetailPage: React.FC = () => {
                 <button
                   className="chessboard-nav-btn practice-toggle-btn"
                   onClick={handlePracticeClick}
-                  title="Practice this opening"
+                  title="Practise this opening"
                 >
                   <Play size={14} />
                   Practice
@@ -1395,18 +1390,28 @@ const OpeningDetailPage: React.FC = () => {
                 <div className="fen-display">
                   <input type="text" value={game.fen()} readOnly className="fen-input" />
                   <button
-                    onClick={() => navigator.clipboard.writeText(game.fen())}
+                    onClick={async () => {
+                      try {
+                        await navigator.clipboard.writeText(game.fen());
+                        setFenCopied(true);
+                        window.setTimeout(() => setFenCopied(false), 1500);
+                      } catch {
+                        // Clipboard can be unavailable; the FEN stays selectable in the field.
+                      }
+                    }}
                     className="copy-btn"
                   >
-                    Copy
+                    {fenCopied ? 'Copied' : 'Copy'}
                   </button>
                   <a
                     href={`https://lichess.org/analysis/${game.fen()}`}
+                    aria-label="Open this position on Lichess (new tab)"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="analyze-btn"
                   >
-                    Analyse
+                    Lichess
+                    <ExternalLink size={12} aria-hidden="true" />
                   </a>
                 </div>
               </div>
@@ -1450,7 +1455,6 @@ const OpeningDetailPage: React.FC = () => {
               explorer={explorerQuery}
               parentExplorer={parentExplorer}
               treeData={treeData}
-              planned={plannedFromPlans}
             />
 
             {/* Straight after the explorer surface, because this is more of the
@@ -1642,7 +1646,11 @@ const OpeningDetailPage: React.FC = () => {
                             studyContext?.source === 'family',
                             'No studies focus on this exact position yet.'
                           )}
-                          <StudiesGallery studies={studies} openingName={opening?.name || ''} />
+                          <StudiesGallery
+                            studies={studies}
+                            openingName={opening?.name || ''}
+                            fromFamily={studyContext?.source === 'family'}
+                          />
                         </div>
                       )}
                     </div>

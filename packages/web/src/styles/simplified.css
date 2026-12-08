@@ -881,6 +881,7 @@ body {
 
 .chessboard-fen-utilities .copy-btn,
 .chessboard-fen-utilities .analyze-btn {
+  gap: var(--space-1);
   background-color: var(--accent-a12);
   color: var(--color-text-secondary);
   border: 1px solid var(--accent-a20);
@@ -1536,19 +1537,11 @@ body {
   line-height: 1.4;
 }
 
-.complexity-pill.complexity-beginner {
-  background: rgba(16, 185, 129, 0.15);
-  color: rgba(16, 185, 129, 0.9);
-}
-
-.complexity-pill.complexity-intermediate {
-  background: var(--accent-a12);
-  color: var(--color-brand-orange);
-}
-
-.complexity-pill.complexity-advanced {
-  background: rgba(239, 68, 68, 0.15);
-  color: rgba(239, 68, 68, 0.9);
+/* A level is a description, not a warning: neutral like StyleTags, not a
+   traffic light (red "Advanced" read as an error in the repertoire). */
+.complexity-pill {
+  background: var(--border-subtle);
+  color: var(--color-text-secondary);
 }
 
 .eco-pill {
@@ -1582,7 +1575,7 @@ body {
   font-family: monospace;
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-medium);
-  color: var(--color-brand-orange);
+  color: var(--color-text-secondary);
 }
 
 .card-games {

@@ -108,7 +108,11 @@ export const MobileResources: React.FC<MobileResourcesProps> = ({
               open={studiesOpen}
               onToggle={() => setStudiesOpen(!studiesOpen)}
             >
-              <StudiesGallery studies={studies} openingName={openingName} />
+              <StudiesGallery
+                studies={studies}
+                openingName={openingName}
+                fromFamily={studyContext?.source === 'family'}
+              />
             </AccordionRow>
           )}
         </div>

@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { ChevronDown } from 'lucide-react';
 import { Video } from '../../../../shared/src/types/video.js';
 import { isVideoWatched, markVideoWatched } from '../../lib/watchedVideos';
 import { trackEvent } from '../../lib/analytics';
@@ -252,7 +253,8 @@ const VideoGallery: React.FC<VideoGalleryProps> = ({ videos, hideTitle = false }
 
       {hasMore && !showAll && (
         <button className={styles.showMoreButton} onClick={() => setShowAll(true)}>
-          Show {remainingCount} more {remainingCount === 1 ? 'video' : 'videos'} ▾
+          Show {remainingCount} more {remainingCount === 1 ? 'video' : 'videos'}
+          <ChevronDown size={14} aria-hidden="true" />
         </button>
       )}
     </div>

@@ -43,6 +43,8 @@ stops. `feat/exp-pt-in-page` merged with `main` on 12-08 (`spikes/30`).
 
 ## Local items `[local]`
 
+**2026-12-08, local session:** the PostHog items (landing pages, the w/c 11-09 spike, `/assets/`, `practice_abandon`) are answered in `research/06-analytics-2026-12-08.md`. The Search Console item is still open.
+
 - **Which opening pages do visitors land on?** PostHog, landing pageviews by
   page over 60 days, split by games at the 1400 band (popular vs obscure).
   Decides idea 8 (popular pages only) against idea 11 (obscure pages).

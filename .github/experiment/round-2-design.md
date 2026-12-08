@@ -146,8 +146,10 @@ on the page's own board), both behind `?lab=playthrough`. See
   The owner edits the digest by replying, or by silence.
 - **Silence means carry on**, never merge. A question always says what happens
   meanwhile.
-- **Outside the digest**, a run comments only when it is blocked on something
-  only the owner can give.
+- **Outside the digest**, the team may message the owner in #249 whenever it
+  judges a message worth the owner's time: a finding, a decision it made, a
+  question, an ask, or a block (owner, 2026-12-08). The weekly digest is the
+  one fixed message; anything else is the team's call.
 - **Previews.** Pushing a feature branch builds a Vercel preview on the free
   plan, so pushes are batched to at most two builds a night, as in round 1.
 

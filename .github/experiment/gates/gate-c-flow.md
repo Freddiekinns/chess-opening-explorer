@@ -10,14 +10,14 @@ Investigate and try different approaches."
 
 Someone on an opening page presses Practice. Today on openingbook.xyz that turns
 the page's own board into a practice board, with a small bar under it (W/B,
-Move 1/5, Hint, Exit; `spikes/29` 02). PR #263 replaced that with a full-screen
+Move 1/5, Hint, Exit; `round-1/spikes/29` 02). PR #263 replaced that with a full-screen
 dialog: a separate screen with its own title, board and steps, over the page
 (03). It works, but you leave the page to use it, and on desktop it covers
 everything the page shows. The question is where the steps go.
 
 ## Four placements, measured
 
-Each was built in the real app (local only, `spikes/29/spike.diff`), opened on
+Each was built in the real app (local only, `round-1/spikes/29/spike.diff`), opened on
 the French Exchange at 390×844, 375×667 and 1280×800, and measured: does every
 step's button land on screen, above the phone's fixed tab bar?
 

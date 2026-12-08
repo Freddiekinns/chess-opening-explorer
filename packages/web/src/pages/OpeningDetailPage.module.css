@@ -14,8 +14,10 @@
   margin: 0 0.15em;
 }
 
+/* The one orange exception for text: it separates the variation from the
+   family name, which the owner wants kept (2026-12-08). */
 .titleVariation {
-  color: var(--color-text-primary);
+  color: var(--color-brand-orange);
 }
 
 .boardSectionCompact.boardSectionCompact {
@@ -186,6 +188,7 @@
 }
 
 .overviewLabel {
+  margin-top: 0;
   font-family: var(--font-family-headline);
   font-size: var(--text-lg);
   font-weight: var(--font-weight-extrabold);
@@ -194,12 +197,14 @@
   margin-bottom: var(--space-2);
 }
 
+/* Reading prose: the same size, measure and strength as the Common plans
+   text (CommonPlans .byColourPlan), so the page reads in one voice. */
 .overviewText {
   color: var(--color-text-primary);
-  font-size: var(--text-base);
-  line-height: 1.6;
+  font-size: var(--text-md);
+  line-height: 1.65;
+  max-width: 65ch;
   margin: 0;
-  opacity: 0.78;
 }
 
 /* ============================
@@ -325,6 +330,7 @@
 }
 
 .resourceLabel {
+  margin-top: 0;
   font-family: var(--font-family-headline);
   font-size: var(--text-lg);
   font-weight: var(--font-weight-extrabold);
@@ -585,7 +591,6 @@
   font-size: var(--text-base);
   line-height: 1.65;
   margin: 0;
-  opacity: 0.82;
 }
 
 .mobileOverviewClamped {

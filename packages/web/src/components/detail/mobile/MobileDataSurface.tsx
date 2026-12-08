@@ -415,7 +415,7 @@ export const MobileDataSurface: React.FC<MobileDataSurfaceProps> = ({
 
           {childRows.length > 0 && (
             <>
-              <div className={styles.bookHeading}>Next moves</div>
+              <h3 className={styles.bookHeading}>Next moves</h3>
               <div className={styles.bookSubheading}>
                 <span>{movesCaption(band, live)}</span>
                 {keyOnNext && <RowKey />}
@@ -439,9 +439,9 @@ export const MobileDataSurface: React.FC<MobileDataSurfaceProps> = ({
               </button>
               {/* Closed, not removed: the rows and their links stay in the DOM. */}
               <div id={alternativesId} hidden={!alternativesOpen}>
-                <div className={`${styles.bookHeading} ${styles.bookHeadingAlt}`}>
+                <h3 className={`${styles.bookHeading} ${styles.bookHeadingAlt}`}>
                   {alternativesLabel}
-                </div>
+                </h3>
                 <div className={styles.bookSubheading}>
                   <span>{alternativesCaption(band, live)}</span>
                   {keyOnAlternatives && <RowKey />}

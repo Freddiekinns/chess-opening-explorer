@@ -1507,7 +1507,7 @@ const OpeningDetailPage: React.FC = () => {
             {/* Overview — about this opening */}
             {opening?.eco && (
               <div className={styles.overviewCard}>
-                <div className={styles.overviewLabel}>Overview</div>
+                <h2 className={styles.overviewLabel}>Overview</h2>
                 <p className={styles.overviewText}>{overviewText}</p>
               </div>
             )}
@@ -1621,11 +1621,11 @@ const OpeningDetailPage: React.FC = () => {
                     >
                       {videos.length > 0 && (
                         <div>
-                          <div className={styles.resourceLabel}>
+                          <h3 className={styles.resourceLabel}>
                             {videoContext?.source === 'family' && videoContext.family
                               ? `Videos from the ${videoContext.family.name} family (${videos.length})`
                               : `Videos (${videos.length})`}
-                          </div>
+                          </h3>
                           {noteSlot(
                             videoContext?.source === 'family',
                             'No videos focus on this exact position yet.'
@@ -1637,11 +1637,11 @@ const OpeningDetailPage: React.FC = () => {
                       )}
                       {studies.length > 0 && (
                         <div>
-                          <div className={styles.resourceLabel}>
+                          <h3 className={styles.resourceLabel}>
                             {studyContext?.source === 'family' && studyContext.family
                               ? `Studies from the ${studyContext.family.name} family (${studies.length})`
                               : `Studies (${studies.length})`}
-                          </div>
+                          </h3>
                           {noteSlot(
                             studyContext?.source === 'family',
                             'No studies focus on this exact position yet.'

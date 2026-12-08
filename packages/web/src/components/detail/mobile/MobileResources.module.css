@@ -15,6 +15,12 @@
   border-top: 1px solid var(--border-subtle);
 }
 
+/* A heading for navigation only: the button inside carries every style. */
+.rowHeading {
+  margin: 0;
+  font: inherit;
+}
+
 .rowHeader {
   width: 100%;
   display: flex;

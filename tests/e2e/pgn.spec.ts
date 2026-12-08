@@ -14,7 +14,7 @@ test.describe('pgn modal', () => {
     const pgnInput = page.getByLabel('PGN input');
     await pgnInput.fill('1. e4 c5 2. Nf3 d6');
 
-    await page.getByRole('button', { name: 'Find Opening' }).click();
+    await page.getByRole('button', { name: 'Find opening' }).click();
     await expect(page.getByRole('button', { name: 'Go to Opening' })).toBeVisible();
 
     await page.getByRole('button', { name: 'Go to Opening' }).click();

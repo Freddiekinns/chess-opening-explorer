@@ -5,6 +5,17 @@ loaded into context automatically** — read on demand only.
 
 ---
 
+## #235 merge notes — activeContext text retired 2026-12-08
+
+land the plans work on `main` (#235, merged 2026-12-04)
+
+#235 merged with a merge commit so `overnight/233-plan-references` keeps merging
+`origin/main` cleanly. Merge the routine's draft PR with a merge commit too,
+never squash: `tools/content-review/README.md` → Overnight routine. Monthly
+review #262 conflicts with 228 in four ECO files and `ledger.json`: redo it on
+`main`. Left for issues from the pre-merge review: tag → plan link, faint
+arrows, out-of-turn drawing. Detail: `archive.md` (2026-12-03, 12-04).
+
 ## Plans diagram and plan references — activeContext text retired 2026-12-04 (#230, #228)
 
 - **Parser** `lib/planReferences.ts`, shared with `plan-check.js` (Node type

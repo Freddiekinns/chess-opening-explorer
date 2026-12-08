@@ -16,6 +16,6 @@ decisions (charter, "Who the owner is"). Round 1's questions are in
   - Phase 1 finishes the play-through to production-ready. Phase 2, a clean
     slate, starts only after phase 1's two PRs are ready.
   - The team may message the owner in #249 whenever it judges a message worth
-    his time, besides the weekly report.
+    the owner's time, besides the weekly report.
   - The routine keeps running (round 1's question 13).
   - Merging and switching features on stay with the owner.

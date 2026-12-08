@@ -1,7 +1,6 @@
 # Brief
 
-Rewritten by every run (≤60 lines). This is the state; the journal is the
-history.
+Rewritten by every run (≤60 lines): the state. The journal is the history.
 
 ## Where we are
 

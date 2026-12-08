@@ -90,6 +90,16 @@ install — run `npm ci` before committing, or rely on CI, which runs lint and
   `metadata` pair is an error, never a clean tree. Reasoning and the full
   triage: `docs/reviews/2026-08-28-dependency-security-scanning.md`.
 
+- **`sqlite3` is a devDependency because nothing in production loads it.** Only
+  `tools/video-pipeline` requires it; the API reads the JSON it exports. It sat
+  in `dependencies` until 2026-12-04, which put its install-time build chain
+  (`tar` via its source-build fallback and `node-gyp`) in the production audit.
+  Every fix for that round of `tar` advisories was in `tar` 8, a rewrite that
+  drops `sync: true` and stream piping — both call sites use them — while
+  `sqlite3` and `node-gyp` still pin `^7`, so neither an upgrade nor an override
+  existed. CI, the video-refresh Action and Vercel all install devDependencies,
+  so nothing lost it. Don't move it back unless the API starts requiring it.
+
 - **Never spawn `npm` by name from a build script.** npm is `npm.cmd` on
   Windows, a batch shim: `execFileSync('npm', …)` throws ENOENT, and naming
   `npm.cmd` explicitly is no better because Node refuses to `execFile` a `.cmd`
@@ -181,6 +191,8 @@ install — run `npm ci` before committing, or rely on CI, which runs lint and
   does want a preview (speed-insights 2 did), push the commit to a
   non-Dependabot branch: `git push origin <sha>:refs/heads/preview/<name>`.
   `repo-invariants.test.js` fails if the `dependabot/**` entry goes.
+  `overnight/**` is off for the same reason: the unattended plan-fix job (#233)
+  pushes after every batch, and none of those pushes need a preview.
 
 ## Cross-platform paths
 

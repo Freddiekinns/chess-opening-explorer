@@ -1,0 +1,106 @@
+{
+  "views": "data/content-review/views/2026-11-01.json",
+  "created": "2026-11-29",
+  "pages": [
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n2n2/3p4/3N4/2N3P1/PP2PPBP/R1BQK2R b KQkq - 0 8",
+      "name": "QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan said the blockading knight \"leaves d4\" (parser read d4 as a pawn move); reworded as \"once the d4-knight moves away\"."
+    },
+    {
+      "fen": "r1bqk2r/pp2bppp/2n2n2/3p4/3N4/2N3P1/PP2PPBP/R1BQK2R w KQkq - 1 9",
+      "name": "QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4 Be7",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan said the blockading knight \"leaves d4\" (parser read d4 as a pawn move); reworded as \"once the d4-knight moves away\". White plan 1 named control of d5 (Black's pawn) instead of the d4 blockade square; plan 3 named a c6-pawn that only exists after bxc6, reworded; Knight lower-cased."
+    },
+    {
+      "fen": "r1bqk2r/pp2bppp/2n2n2/3p4/3N4/2N3P1/PP2PPBP/R1BQ1RK1 b kq - 2 9",
+      "name": "QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4 Be7",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan said the blockading knight \"leaves d4\" (parser read d4 as a pawn move); reworded as \"once the d4-knight moves away\"."
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2n2n2/3p4/3N4/2N3P1/PP2PPBP/R1BQ1RK1 w - - 3 10",
+      "name": "QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4 Be7",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan said the blockading knight \"leaves d4\" (parser read d4 as a pawn move); reworded as \"once the d4-knight moves away\"."
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2n2n2/3p4/3N4/2N1B1P1/PP2PPBP/R2Q1RK1 b - - 4 10",
+      "name": "QGD Tarrasch: 7.Bg2 cxd4 8.Nxd4 Be7 9.O-O O-O 10.Be3",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan said the blockading knight \"leaves d4\" (parser read d4 as a pawn move); reworded as \"once the d4-knight moves away\"."
+    },
+    {
+      "fen": "r1bqkbnr/pp3ppp/2n5/3p4/2pP4/2N2NP1/PP2PPBP/R1BQK2R b KQkq - 1 7",
+      "name": "QGD Tarrasch: Swedish, 7.Bg2",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 2 said to meet b2-b3 (a White move inside a Black plan); reworded around ...b5 supporting c4 when White plays b3 (reviewer rejected a first wording that credited ...a5 with defending c4)."
+    },
+    {
+      "fen": "r1bqk2r/pp2nppp/2n5/3p4/1bpP4/P1N2NP1/1P2PPBP/R1BQ1RK1 b kq - 0 9",
+      "name": "QGD Tarrasch: Swedish, 9.a3",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Both plans wrote the recapture bxc3 after ...Bxc3 inside a single side's plan; reworded as recapturing with the b-pawn."
+    },
+    {
+      "fen": "r1bqk2r/pp2nppp/2n5/3p4/1bpPP3/2N2NP1/PP3PBP/R1BQ1RK1 b kq - 0 9",
+      "name": "QGD Tarrasch: Swedish, 9.e4",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Overview called 9.e4 a response to the Tarrasch rather than White's answer to the Swedish 6...c4; rewritten. Plan 1 recapture Nxe4 after ...dxe4 reworded as recapturing with the c3-knight."
+    },
+    {
+      "fen": "r1bqkbnr/pp3ppp/2n5/3p4/2pP4/2N2NP1/PP2PP1P/R1BQKB1R w KQkq - 0 7",
+      "name": "Tarrasch Defense: Swedish Variation",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "White plan 1 said b2-b3 opens the b-file (after ...cxb3 axb3 it is the a-file); now \"open lines on the queenside\". Black plan 4 reworded so b3 is attributed to White and ...cxb3 becomes \"exchange on b3\"."
+    },
+    {
+      "fen": "r2q1rk1/pp2bppp/2N1bn2/3p2B1/2pP4/2N3P1/PP2PPBP/R2Q1RK1 b - - 0 11",
+      "name": "QGD Tarrasch: 9.Bg5 c4 10.Ne5 Be6 11.Nxc6",
+      "eco": "D34",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Black plan 2 skipped the immediate recapture ...bxc6 that half-opens the b-file and wrote b2-b3 as a Black move; reworded (reviewer rejected the first wording)."
+    }
+  ]
+}

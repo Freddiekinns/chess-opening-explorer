@@ -76,6 +76,17 @@ components and tabs); Discover and search rank by it, it stays out of the URL
 and out of Clear filters, and its setter is the one place `band_select` is
 tracked.
 
+## Common plans
+
+`lib/planReferences.ts` turns plan prose into the references the diagram draws
+(`PlansWithDiagram`, `CommonPlans`). `tools/content-review/plan-check.js`
+imports the same file through Node's type stripping, so **keep it to `chess.js`
+and erasable TypeScript** (no enums, no parameter properties): anything else
+breaks the overnight content review, not the build. A word the parser can't
+place must return nothing (plain text), never `invalid`, or the routine's count
+of plans to fix jumps. Run `plan-check.js` before and after a parser change and
+compare; what it reads and its traps are in `tools/content-review/README.md`.
+
 ## Imports
 
 **Use relative imports for the shared package, not the package name.**

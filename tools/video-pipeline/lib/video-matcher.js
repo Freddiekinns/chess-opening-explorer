@@ -188,6 +188,17 @@ const INTRODUCTION_TITLE =
 const PLAYED_GAME_SERIES = /\bspeedrun\b|\btraining games?\b|\brating ladder\b|\barena\b/;
 
 /**
+ * A chapter that is one game against an opponent: "18:30 Rapport-Jobava System
+ * - vs antrex (1494)". Two of them mark a played-game stream whatever its title
+ * says ("How to Beat Amateurs | Instructive Rapid Chess").
+ */
+const GAME_CHAPTER = /^\s*\d{1,2}:\d{2}(?::\d{2})?\s.*\s[-–]\s*vs\.?\s/gim;
+
+function isPlayedGame(title, description) {
+  return PLAYED_GAME_SERIES.test(title) || (description || '').match(GAME_CHAPTER)?.length >= 2;
+}
+
+/**
  * New FEN-based Video Matching System
  * Implements the pipeline overhaul plan with weighted scoring
  */
@@ -1206,7 +1217,7 @@ class VideoMatcher {
     // name is too long to match outright, or names the opening even loosely,
     // as Naroditsky's speedrun titles list their openings ("…, Bird").
     const isVariationPage = openingName.includes(':');
-    const titleCorroborates = PLAYED_GAME_SERIES.test(title)
+    const titleCorroborates = isPlayedGame(title, video.description)
       ? variationMatch.anyCleanWord ||
         (!isVariationPage && this.titleNamesWordOf(title, openingName))
       : !isVariationPage || variationMatch.anyCleanWord;

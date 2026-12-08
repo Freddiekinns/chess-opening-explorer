@@ -1,46 +1,35 @@
 # Active Context
 
-**Date:** 2026-11-11
+**Date:** 2026-12-04
 
-## Current Task: video matching — recall, levels, creators
+## Current Task: PR #268 — phone breadcrumb links, and plan routes in words
 
-Branch `feat/video-matching-recall`. The owner lifted the video pause on
-2026-11-11 after a measured review. Rematched 2026-11-11, Jev filter included.
+Two fixes from two sessions in one PR (`fix/mobile-breadcrumb-links`).
 
-- **Recall.** A page's family comes from its ECO code and the title's from
-  `opening-families.js`, with a prefix path for families that have no detector
-  ("Bishop's Opening: …"), umlauts folded ("Saemisch") and a keyword that is the
-  page's own opening no longer read as a sibling. Pages with videos: 8,421 →
-  11,398 of 12,377 (68% → 92.1%); "QGD:" 27 → 532 of 532. Top-200 184/200.
-- **Level.** Each video is an overview or a variation video (`videos.level`,
-  `level` in the index). Root pages demote variation videos and lift
-  introductions (not played games); variation pages drop lectures on other
-  lines; the family shelf ranks overviews first. Root pages led by an
-  introduction: 22 → 256.
-- **Creators.** "Learn", "Introduction", "10-Minute" count as educational, views
-  add 0–20, Finegold's tier resolves by handle, a creator's third video on a
-  page takes -20. Pages with 3+ of their four visible videos from one channel:
-  35.6% → 7.6%. Gotham's primers sit #1–#5 on their root pages.
-- **Jev** was asked about the 42,741 new pairs ($0.23) and removed 12,332,
-  mostly family overviews on lines they do not cover. Top-200 fell 188 → 184:
-  the four emptied pages held another opening's overview.
-- Contamination 1 pair, ties 0. "#1 names the variation" 52.9% → 55.9%.
+- **Breadcrumb**: the collapsed phone breadcrumb's crumbs are links, so
+  Googlebot (which renders the phone tree) sees links up the opening tree; the
+  chevron alone toggles. `seo-crawl-graph` skill notes the ≤767px check.
+- **Plan routes in words**: "Reroute the knight from f6 to d7 and then to b6 or
+  c5" (Najdorf, Opocensky Modern Line) was four squares, f6 ringed with the
+  pieces controlling it and no arrow. `lib/planReferences.ts` now reads "[piece]
+  from X to Y (then to Z) (or W)" through the same `routeFor` check as
+  `Nf6-d7-b6`; a route followed by "via" stays text. Over 41,062 plans: 178 new
+  routes (127 now, 51 later), 33 matched phrases stay text, invalid unchanged
+  at 50. Runbook: `tools/content-review/README.md`.
+- Two sessions shared one checkout here and one switched branches under the
+  other. Give a second session its own worktree.
 
-Open: `video-index.json` is 31 MB (was 24), after capping family-level videos at
-six per variation page. Normalising it is in `docs/backlog.md`.
+## Previous Task: land the plans work on `main` (#235, merged 2026-12-04)
 
-Not done: Jev's run-2 families, a judged baseline. Detail: the `video-pipeline`
-skill and `tools/video-pipeline/README.md`.
+#235 merged with a merge commit so `overnight/233-plan-references` keeps merging
+`origin/main` cleanly. Merge the routine's draft PR with a merge commit too,
+never squash: `tools/content-review/README.md` → Overnight routine. Monthly
+review #262 conflicts with 228 in four ECO files and `ledger.json`: redo it on
+`main`. Left for issues from the pre-merge review: tag → plan link, faint
+arrows, out-of-turn drawing. Detail: `archive.md` (2026-12-03, 12-04).
 
-## Previous Task: #205, rank by your level (merged #216; #219 open)
+Running `plan-check` or `build:vercel` locally rewrites tracked files
+(`plan-check-summary.md`, sitemaps, `family-coverage-report.json`); restore them
+before committing.
 
-`hooks/useMyLevel.ts` is the saved band; Discover has a "Your level" facet and
-search takes `?band=` on both halves, with a "Ranked for … players · Change"
-line. Levels are named Beginner/Intermediate/Advanced/Expert with the Lichess
-range beside them (owner, 2026-11-01). Not built: setting the level from
-Analyse, the rating input, the rest of #206. Stacked: `feat/level-words-search`.
-Next there: review `data/popularity-2026-10`, then Task 3c. Full text and the
-#208 content-review note: `archive.md`.
-
-Standing: revisit analytics late Nov 2026 with six weeks of the new events;
-search ranking stays paused until then (`archive.md`).
+Standing: search ranking stays paused until the analytics review (`archive.md`).

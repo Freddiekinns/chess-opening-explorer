@@ -62,6 +62,10 @@
   --accent-a30: rgba(232, 93, 4, 0.3); /* border highlight, shadow     */
   --accent-a50: rgba(232, 93, 4, 0.5); /* strong border                */
 
+  /* Annotation — what a plan draws on a board (arrows, squares, rings).
+     Never brand orange: orange is a bookmark ribbon, not wallpaper.     */
+  --color-annotation: #9bb26a;
+
   /* -----------------------------------------------------------------------
      TEXT — Warm whites and greys
      Pure #fff is harsh on dark warm surfaces. Using warm off-whites

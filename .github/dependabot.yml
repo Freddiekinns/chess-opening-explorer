@@ -16,8 +16,11 @@ version: 2
 #
 # Outstanding as of 2026-08-31, triage on each PR:
 #   - typescript 7 (#107), the native port. `baseUrl` is gone and `paths` must
-#     be relative, and typescript-eslint peers typescript <6.1.0 (8.68.0 is
-#     latest and still does), so the bump cannot land before that moves.
+#     be relative, and typescript-eslint peers typescript <6.1.0 (8.74.0 is
+#     latest and still does on 2026-12-04), so the bump cannot land before
+#     that moves. 7.0.2 also ships no JS API (`main` is absent) for it to
+#     load. Its type-check errors are only the new `types: []` default (no
+#     `global`, `process`, `NodeJS`), a tsconfig line once the rest allows.
 #
 # react-router 7 (#102) was on this list and landed, along with helmet 8 (#98),
 # googleapis 176 (#100), lucide-react 1 (#108), express 5 (#114) and jest 30

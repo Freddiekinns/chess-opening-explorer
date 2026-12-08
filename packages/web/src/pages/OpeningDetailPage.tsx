@@ -2,9 +2,10 @@ import React, { useState, useEffect, useCallback, useRef, useMemo, CSSProperties
 import { useParams, useLocation, useNavigate, Link } from 'react-router-dom';
 import { Chess, Move, Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
+import { plannedMoves } from '../lib/plannedMoves';
 import { ChessOpening, ResourceContext, Video } from '../../../shared/src';
 import {
-  CommonPlans,
+  PlansWithDiagram,
   VideoGallery,
   StudiesGallery,
   ExplorerCard,
@@ -908,6 +909,17 @@ const OpeningDetailPage: React.FC = () => {
     prevFenRef.current = fen;
   }, [fen, practiceMode, exitPractice]);
 
+  // The moves this page's plans name as playable now, for the phone's Next
+  // moves rows (desktop rows carry no tag: the owner found it noisy there).
+  // Plans are plain text in Practice, so the rows carry no tag there either.
+  const plannedFromPlans = useMemo(
+    () =>
+      practiceMode || !isMobile || !opening
+        ? undefined
+        : plannedMoves(opening.fen, opening.common_plans ?? []),
+    [practiceMode, isMobile, opening]
+  );
+
   // Our own middleware's escaped HTML, from this same response.
   const prerendered = prerender && <div dangerouslySetInnerHTML={{ __html: prerender }} />;
 
@@ -1528,6 +1540,7 @@ const OpeningDetailPage: React.FC = () => {
                 explorer={explorerQuery}
                 parentExplorer={parentExplorer}
                 treeData={treeData}
+                planned={plannedFromPlans}
               />
             )}
 
@@ -1554,7 +1567,13 @@ const OpeningDetailPage: React.FC = () => {
             {commonPlans.length > 0 && (
               <div className={styles.mobileSection}>
                 <h2 className={styles.mobileSectionHeading}>Common plans</h2>
-                <CommonPlans plans={commonPlans} layout="mobileGroups" hideTitle />
+                <PlansWithDiagram
+                  fen={opening.fen}
+                  moves={getMovesList()}
+                  plans={commonPlans}
+                  variant="mobile"
+                  interactive={!practiceMode}
+                />
               </div>
             )}
 
@@ -1622,8 +1641,16 @@ const OpeningDetailPage: React.FC = () => {
           {/* Plans */}
           {commonPlans.length > 0 && (
             <div className={styles.stackedSection}>
-              <h2 className={styles.sectionHeading}>Common plans</h2>
-              <CommonPlans plans={commonPlans} layout="structured" hideTitle />
+              {/* The diagram stays beside the plans while they scroll, because
+                  by now the main board is off screen (#228). */}
+              <PlansWithDiagram
+                heading={<h2 className={styles.sectionHeading}>Common plans</h2>}
+                fen={opening.fen}
+                moves={getMovesList()}
+                plans={commonPlans}
+                variant="desktop"
+                interactive={!practiceMode}
+              />
             </div>
           )}
 

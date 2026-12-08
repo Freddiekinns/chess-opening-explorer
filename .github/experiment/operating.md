@@ -9,8 +9,8 @@ Round 1's manual is in `round-1/` if a precedent is needed.
 1. **Check out** `overnight/experiment-state`, then run `date -u`.
    - If `STOP` exists, exit.
    - If `journal.md` already has an entry dated today (UTC), exit. The
-     exception is an extra run the owner asked for, recorded under Decided in
-     `questions.md`.
+     exception is an extra run the owner asked for today, in a comment the
+     charter's "Who the owner is" accepts.
 2. **Look for a missed run.** If the last journal entry is older than the
    previous run night, say so: in the next report, or in #249 at once if two
    nights are missing.
@@ -20,8 +20,10 @@ Round 1's manual is in `round-1/` if a precedent is needed.
    - Every night: `brief.md`, the last two journal entries, `questions.md`,
      and the owner's comments in #249 and on open experiment PRs since the
      last run.
-   - On the week's first run night, and whenever in doubt: `charter.md` and
-     this file in full.
+   - Every night, also: `charter.md` in full. It holds the boundaries and
+     who the owner is.
+   - This file in full on the week's first run night, on round 2's first
+     night (no night entry in `journal.md` yet), and whenever in doubt.
    - Everything else only when the work needs it.
 4. **Plan the night in a few lines,** in the journal:
    - explore or deliver;
@@ -101,7 +103,8 @@ in the Cost line.
 - **The path:**
   1. **Idea** in `ideas.md`.
   2. **Spike,** in the container only, never pushed. Commit what it showed
-     under `spikes/NN-name/`.
+     under `spikes/NN-name/`,
+     numbering on from round 1 (31 onwards).
   3. **Prototype** on a `feat/exp-…` branch with a draft PR, so the owner can
      open it on a phone.
   4. **Release PR** behind a flag, opened only after the cold tester and the

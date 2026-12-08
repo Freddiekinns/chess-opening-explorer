@@ -15,13 +15,16 @@ Placement: **D** (practice on the page's own board), the team's call
 1. Fast-forward #263's branch `feat/exp-play-through-prod` to
    `feat/exp-pt-in-page`. That is a push, not a force-push, and #263 becomes
    the release PR. If it isn't a fast-forward, merge, don't rebase.
+   Night 1 may use three Vercel builds (this push and two state pushes).
 2. Tell the owner in #249, in two or three lines: round 2 started, D chosen
    and why, how to veto, and the target for the release candidate.
 3. Work through the checklist below.
 
 ## Production-ready checklist (charter, phase 1)
 
-- [ ] `format:check`, `test:all`, `build`, `build:vercel`, `test:e2e` green
+- [ ] `format:check`, `test:all`, `build`, `build:vercel` green; `test:e2e`
+      green in CI's `test-e2e` job (read its check run via REST; don't
+      download Playwright's browser)
 - [ ] Code review clean (`superpowers:requesting-code-review`, `REVIEW.md`)
 - [ ] Cold tester's walk at 375×667, 390×844, 768 and 1280×800: nothing off
       screen, no dead end (write `skills/learner-walk/` here)
@@ -46,7 +49,6 @@ Placement: **D** (practice on the page's own board), the team's call
   - "how do I beat X" (killed once, in `round-1/spikes/24`);
   - a re-test a few days later (round 1's question 16, against the
     2026-11-10 "no trainer" decision).
-- **Tidy-up:** close draft PR #252 (round 1's prototype) once #263 carries D.
 
 ## Counters
 

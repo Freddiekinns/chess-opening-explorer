@@ -1,8 +1,9 @@
 # Questions
 
-Open questions for the owner, each with what happens meanwhile. Only entries
-marked `[local]`, or ones quoting an owner comment, count as the owner's
-decisions (charter, "Who the owner is"). Round 1's questions are in
+Open questions for the owner, each with what happens meanwhile. A Decided
+entry counts as the owner's only if the owner authored the commit that added
+it (charter, "Who the owner is"). A run records an owner comment by quoting
+and linking it. Round 1's questions are in
 `round-1/questions.md`.
 
 ## Open

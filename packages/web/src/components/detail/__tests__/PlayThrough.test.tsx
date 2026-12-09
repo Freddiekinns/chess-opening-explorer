@@ -653,6 +653,56 @@ describe('PlayThrough (experiment prototype)', () => {
     expect((screen.getByLabelText('Type your move') as HTMLInputElement).value).toBe('');
   });
 
+  // Code review (round 2, night 1): the focus fix-up ran on every render, so a
+  // learner who had clicked away (focus on the body) was pulled back each tick.
+  it('leaves focus alone when the learner has moved it off the practice', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    (document.activeElement as HTMLElement | null)?.blur();
+    expect(document.activeElement).toBe(document.body);
+    await tick(1800);
+    expect(document.activeElement).toBe(document.body);
+  });
+
+  it('counts a completion once, however many puzzles are drilled after', async () => {
+    vi.mocked(trackEvent).mockClear();
+    extraBlack = PUZZLES[CARO_FEN].black.slice(0, 1).map((p) => ({ ...p, id: 'extra' }));
+    try {
+      await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+      fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+      await tick(1200);
+      drop('d7', 'd5');
+      fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+      const solve = async (p: { moves: string[] }) => {
+        await tick(900);
+        for (let j = 1; j < p.moves.length; j += 2) {
+          drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+          await tick(600);
+        }
+        fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
+      };
+      for (const p of PUZZLES[CARO_FEN].black) await solve(p);
+      fireEvent.click(screen.getByRole('button', { name: '1 more puzzle →' }));
+      await solve(extraBlack[0]);
+      cleanup();
+      const names = vi.mocked(trackEvent).mock.calls.map(([e]) => e);
+      expect(names.filter((e) => e === 'playthrough_complete')).toHaveLength(1);
+      expect(names).not.toContain('playthrough_abandon');
+    } finally {
+      extraBlack = [];
+    }
+  });
+
+  it('reads a typed move with a lowercase piece letter', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    const box = screen.getByLabelText('Type your move');
+    fireEvent.change(box, { target: { value: 'nf6' } });
+    fireEvent.submit(box);
+    expect(screen.getByText("Nf6 isn't this line. Have another go.")).toBeTruthy();
+  });
+
   it('ends at memory when no puzzles fit the line', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();

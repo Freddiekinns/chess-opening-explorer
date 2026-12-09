@@ -410,7 +410,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    fireEvent.click(screen.getByRole('button', { name: /Test yourself/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Test yourself:/ }));
     await tick(1200);
     drop('a7', 'a6');
     drop('a7', 'a5');

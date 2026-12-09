@@ -41,6 +41,9 @@ type Branch = {
 const FILE_LEVELS = ['u1400', '1400', '1800', '2200'];
 const PICKABLE = BANDS.filter((b) => FILE_LEVELS.includes(b.id));
 const STEP_MS = 900;
+// --color-annotation (simplified.css): react-chessboard draws arrows in SVG and
+// needs a colour value, not a var().
+const ANSWER_COLOUR = '#9bb26a';
 const MIN_GAMES = 500;
 const TOP_SPLIT = 0.6;
 const SECOND_SPLIT = 0.2;
@@ -685,6 +688,20 @@ export default function PlayThrough({
     (stage === 'puzzles' && pStep % 2 === 1 && !puzzleDone);
   if (selected && interactive) highlight[selected] = { background: 'var(--accent-a50)' };
 
+  // Once a note names the move, the board draws it too (owner, #249, 2026-12-08),
+  // in the plans diagram's annotation colour.
+  const answer: string | null =
+    stage === 'memory' && misses >= 2 && rewindTo === null && memPly < moves.length
+      ? lastSquares(fens[memPly], moves[memPly])
+      : stage === 'branches' && branch && devFen && bMisses >= 2 && bMove === branch.reply
+        ? lastSquares(devFen, branch.reply)
+        : stage === 'puzzles' && puzzle && pNote && pMisses >= 2 && !puzzleDone
+          ? puzzle.moves[pStep].slice(0, 4)
+          : null;
+  const arrows = answer
+    ? [{ startSquare: answer.slice(0, 2), endSquare: answer.slice(2, 4), color: ANSWER_COLOUR }]
+    : [];
+
   const opp = sideName(side === 'white' ? 'black' : 'white');
   const endRows = bands ? rowsAt(moves.length) : [];
 
@@ -1055,6 +1072,7 @@ export default function PlayThrough({
                 : undefined,
               onSquareClick: interactive ? onSquareClick : undefined,
               squareStyles: highlight,
+              arrows,
               boardStyle: { borderRadius: '8px', touchAction: interactive ? 'none' : 'auto' },
             }}
           />

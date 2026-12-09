@@ -30,6 +30,11 @@ describe('StudiesGallery', () => {
     expect(screen.getByText('Covers this variation')).toBeInTheDocument();
   });
 
+  test('a family shelf shows no match badge: the match was to another position', () => {
+    render(<StudiesGallery studies={[study()]} openingName="x" fromFamily />);
+    expect(screen.queryByText('Covers this variation')).toBeNull();
+  });
+
   test('line-context studies get the deeper-lines badge', () => {
     render(
       <StudiesGallery

@@ -336,7 +336,7 @@ describe('Practice Mode - Accessibility', () => {
     });
 
     const practiceButton = screen.getByText('Practice');
-    expect(practiceButton).toHaveAttribute('title', 'Practice this opening');
+    expect(practiceButton).toHaveAttribute('title', 'Practise this opening');
   });
 
   test('should have proper button titles in practice mode', async () => {

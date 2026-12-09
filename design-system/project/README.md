@@ -96,9 +96,10 @@ Avoid taglines, sub-subtitles, or marketing prose around components.
 
 The system has one rule that governs everything: **orange is a bookmark ribbon,
 not wallpaper.** It is reserved for primary CTAs, the active nav state, the star
-icon, the logo mark, and the single word "Book" in the hero — and that's it.
-Hover states, emphasised text, data values, decorative borders, and section
-accents all use neutral warm tones.
+icon, the logo mark, the single word "Book" in the hero, and the variation half
+of an opening title (it separates the variation from the family name) — and
+that's it. Hover states, emphasised text, data values, decorative borders, and
+section accents all use neutral warm tones.
 
 ### Foundation
 

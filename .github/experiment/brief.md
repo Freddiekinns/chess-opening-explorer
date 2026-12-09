@@ -55,7 +55,6 @@ after #263 merges. Work in the `../rel` worktree:
   (`skills/learner-walk/`). Agents reused: the critic.
 
 ## Last result
-
 2026-12-09 night 2: #263's red Lint fixed and both PRs green. Phase 2 opened
 with 15 ideas; spike 31 found a narrow, sound data lead (idea 1), and idea 9
 is the first prototype. Owner told in #249, with asks 4 and 5.

@@ -1875,7 +1875,7 @@
     "name": "Queen's Pawn: Neo-Indian, 3...c5",
     "scid": "E00f",
     "analysis_json": {
-      "description": "This ambitious and dynamic response immediately challenges White's central control, often transposing into the Modern Benoni Defense after the critical 4.d5. Black intentionally creates an imbalanced pawn structure, seeking active counterplay on the queenside and kingside at the cost of conceding a space advantage. This opening is perfect for aggressive, tactical players who thrive in complex, double-edged positions and are comfortable fighting for the initiative from the outset.",
+      "description": "This ambitious and dynamic response immediately challenges White's central control, often transposing into the Modern Benoni Defence after the critical 4.d5. Black intentionally creates an imbalanced pawn structure, seeking active counterplay on the queenside and kingside at the cost of conceding a space advantage. This opening is perfect for aggressive, tactical players who thrive in complex, double-edged positions and are comfortable fighting for the initiative from the outset.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -1916,8 +1916,8 @@
         "Space Advantage"
       ],
       "common_plans": [
-        "Black: Fianchetto the light-squared bishop to g7 to pressure the center, prepare the ...a6 and ...b5 pawn break on the queenside, and potentially launch a kingside pawn storm with ...f5.",
-        "White: Solidify the center (often with e4), use the space advantage to restrict Black's pieces, prepare a queenside pawn majority advance (a4, b4), and neutralize Black's counterplay on the e-file."
+        "Black: After 4.d5 exd5 5.cxd5 d6, play ...g6 and ...Bg7, put a rook on the half-open e-file, and expand with ...a6 and ...b5 using the queenside pawn majority.",
+        "White: Use the central majority with e4, Nf3 and Be2, restrain ...b5 with a4, and prepare the e4-e5 break; 4.Nf3 cxd4 5.Nxd4 is a quieter alternative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:39:45.456Z"
@@ -78232,7 +78232,7 @@
     "name": "King's Indian: Four Pawns Attack, 5...O-O 6.Nf3",
     "scid": "E76e",
     "analysis_json": {
-      "description": "The Four Pawns Attack is one of White's most ambitious and aggressive responses to the King's Indian Defense. By establishing a massive pawn center, White aims to seize a significant space advantage and launch a crushing kingside attack. This opening leads to exceptionally sharp, complex, and double-edged positions, suiting aggressive, tactical players who are comfortable navigating chaos and calculating deeply. Black's strategy is to absorb the initial pressure and strike back dynamically against White's overextended center, typically with the ...c5 pawn break.",
+      "description": "The Four Pawns Attack is one of White's most ambitious and aggressive responses to the King's Indian Defence. By establishing a massive pawn centre, White aims to seize a significant space advantage and launch a crushing kingside attack. This opening leads to exceptionally sharp, complex, and double-edged positions, suiting aggressive, tactical players who are comfortable navigating chaos and calculating deeply. Black's strategy is to absorb the initial pressure and strike back dynamically against White's overextended centre, typically with the ...c5 pawn break.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -78274,10 +78274,10 @@
         "Undermining the Center"
       ],
       "common_plans": [
-        "White: Advance with e4-e5, develop with Be3 and Qd2 to support a kingside attack, and try to suffocate Black's position.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center, often followed by ...Na6, ...Rb8, and ...b5 to create queenside counterplay.",
-        "White: Maintain central stability and prevent Black's counterplay, rerouting pieces to support the attack or defend weak points like d4.",
-        "Black: If White plays e5, Black will often blockade on d5 and attack the base of the pawn chain on d4."
+        "White: Meet 6...c5 with 7.d5, develop with Be2 and O-O, and prepare the e4-e5 break to drive the f6-knight away and open lines towards the black king.",
+        "Black: Prepare and execute the ...c5 pawn break to challenge White's centre, often followed by ...Na6, ...Rb8, and ...b5 to create queenside counterplay.",
+        "White: Keep the big centre protected: the e4-pawn needs constant care, so finish development and castle before pushing too far.",
+        "Black: If White pushes e5, undermine it at once with ...dxe5 or ...Nfd7, so the advanced pawns become targets for the g7-bishop and the knights."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:28:47.523Z"

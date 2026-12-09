@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-09",
+  "pages": [
+    {
+      "fen": "rnbqk1nr/pppp1ppp/8/8/2B1Pp1b/5N2/PPPP2PP/RNBQK2R w KQkq - 4 5",
+      "name": "King's Gambit Accepted: Cunningham Defense",
+      "eco": "C35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Plan 1 said White harasses the h4-bishop 'to gain tempo' without naming the line; overview and plans now give 5.Kf1 and the Bertin Gambit 5.g3 fxg3 6.O-O, Black's ...d5 return, and a Bertin plan replacing a generic 'both sides' line. British spellings."
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPPP2/2N2N2/PP4PP/R1BQKB1R b KQ - 2 6",
+      "name": "King's Indian: Four Pawns Attack, 5...O-O 6.Nf3",
+      "eco": "E76",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Plans 1, 3 and 4 were vague (Be3/Qd2 with f4 and Nf3, a 'blockade on d5'); now 6...c5 7.d5 with Be2, O-O and the e5 break, and ...dxe5 or ...Nfd7 against e5. British spellings."
+    },
+    {
+      "fen": "r1bqkb1r/p4ppp/2p2n2/n3p1N1/B7/8/PPPP1PPP/RNBQK2R b KQkq - 1 8",
+      "name": "Two Knights: Morphy, Polerio, 6...c6",
+      "eco": "C58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Overview rewritten (8...h6 9.Nf3 e4 10.Ne5, ...Bd6/...Bc5) and Plan 1 fixed: it told Black to advance a d-pawn that has been exchanged. Plan 2 (a4-bishop 'retreats to c2', where White's own pawn stands) was rewritten twice and rejected by the reviewer both times (first: bishop to b3 unconfirmed with the a5-knight covering b3; then: it named an e4-pawn that only exists after 8...h6 9.Nf3 e4); old text restored with British spellings. Needs White's correct plan after 8.Ba4."
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/5n2/1B2p3/3nP3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 5",
+      "name": "Four Knights Game: Spanish Variation, Rubinstein Variation",
+      "eco": "C48",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 4 put Black's light-squared bishop on g7; the overview called the line sharp and structurally risky when it is Black's reliable, mostly drawish answer. Overview and plans rewritten around 5.Ba4, 5.Nxe5 Qe7 and 5.Nxd4 exd4 6.e5 dxc3 7.exf6 Qxf6 8.dxc3 (reviewer rejected 'ignores the pin', since d7 blocks it; fixed and re-accepted)."
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5B2/3p4/3P4/8/PPP1PPPP/RN1QKBNR b KQkq - 0 3",
+      "name": "Trompowsky: 2...d5 3.Bxf6",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 3 sent the light-squared bishop to g7 after ...gxf6; files after ...gxf6 and ...exf6 are half-open, not open. Plans 2 and 3 rewritten (bishop pair, ...Bd6/...c6/...f5; ...c5 and ...e5 breaks). British spellings."
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/3ppn2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Sicilian Defense: Scheveningen Variation",
+      "eco": "B80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Plan 3 was generic; now the Classical set-up (Be2, O-O, f4, Kh1, a4). British spellings."
+    },
+    {
+      "fen": "r1bqkbnr/ppp1pppp/2n5/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 2 cited an impossible 4.dxe4 queen trade, Plan 1 had White recapture on e4 at once (which drops d4), and the overview misread 3...dxe4. Now 4.d5 Ne5 5.Qd4 Ng6 6.Qxe4 and Black's ...Nf6/...Bf5 set-up. British spellings."
+    },
+    {
+      "fen": "r1bqkbnr/ppp1pppp/2n5/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4",
+      "name": "Mieses; Nimzovich Var, BDG",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 2 said White's f3 'supports the e4 pawn', which is Black's; now 4.f3 exf3 5.Nxf3 for the half-open f-file and development, with 4...e5 as Black's best answer (reviewer rejected 'offers the pawn back'; fixed and re-accepted). British spellings."
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/4pn2/2p5/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Queen's Pawn: Neo-Indian, 3...c5",
+      "eco": "E00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 1 fianchettoed the light-squared bishop to g7; Plan 2 gave White a queenside majority it doesn't have. Now the Benoni 4.d5 exd5 5.cxd5 d6 with ...g6/...Bg7, ...a6/...b5, and White's central majority, a4 and e4-e5. British spellings."
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 2 3",
+      "name": "English: King's, Nimzowitsch, 2...Nc6",
+      "eco": "A20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only (manoeuvring, centre); rest checked and kept."
+    }
+  ]
+}

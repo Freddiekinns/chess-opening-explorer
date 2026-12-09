@@ -87792,7 +87792,7 @@
       "icsbot": "Rubinstein Variation, 4 Knights "
     },
     "analysis_json": {
-      "description": "The Rubinstein Variation is a sharp and ambitious response to the Spanish Four Knights, immediately challenging White's plans with the active 4...Nd4. This move sidesteps quiet positional lines and steers the game into dynamic, tactical waters where Black seeks the initiative, often at the cost of a slightly inferior pawn structure. It's an excellent choice for players who enjoy creating immediate problems for their opponent and are comfortable navigating complex, unbalanced positions.",
+      "description": "In the Rubinstein Variation Black answers the bishop's pressure on c6 by moving the knight to d4, offering the e5-pawn. Taking it with 5.Nxe5 runs into ...Qe7 with tricks, so White usually chooses 5.Ba4, 5.O-O or the simplifying 5.Nxd4 exd4 6.e5 dxc3 7.exf6 Qxf6 8.dxc3, which leads to a level game that often heads for a queen trade. It is Black's most reliable answer to the Spanish Four Knights: sharp in a few gambit branches, balanced and drawish in the main lines.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -87832,10 +87832,10 @@
         "Fight for central control"
       ],
       "common_plans": [
-        "For White: Neutralize the d4-knight via exchange (Nxd4) or retreat (Ba4), complete development, and exploit Black's potential structural weaknesses.",
-        "For Black: Use the active d4-knight to create threats and disrupt White's coordination. After an exchange on d4, use the open e-file and central pawn majority to generate an attack.",
-        "For White: Castle quickly and try to prove that Black's knight on d4 is a weakness rather than a strength, often targeting the e5 pawn.",
-        "For Black: Develop pieces rapidly to support the central knight, often preparing to fianchetto the light-squared bishop to g7 to control the long diagonal."
+        "White: Pick the line: 5.Ba4 keeps the bishop and the tension, while 5.Nxd4 exd4 6.e5 dxc3 7.exf6 Qxf6 8.dxc3 heads for a simple, level position.",
+        "Black: Use the d4-knight to trade off the f3-knight or the b5-bishop, then free the game with ...c6 and ...d5, or with ...Bc5 and ...O-O.",
+        "White: In the 5.O-O and 5.Ba4 lines, castle and play d3, then challenge the d4-knight with Nxd4 at a moment when the recapture leaves Black's e-pawn a target.",
+        "Black: Develop the dark-squared bishop actively, usually to c5, and castle; if White grabs e5, answer with ...Qe7 or ...O-O and ...d6 to regain the time."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:55:23.317Z"
@@ -159159,7 +159159,7 @@
     "eco": "C58",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Polerio Defense is a sharp and highly respected gambit line in the Two Knights Defense where Black sacrifices a pawn for a lasting initiative and rapid development. This opening leads to complex, dynamic positions where Black's superior piece activity and central control compensate for the material deficit. It is ideal for aggressive, tactical players who are comfortable handling the initiative and creating long-term pressure against the opponent's king.",
+      "description": "The Polerio Defence gives a pawn for quick development, and with 8.Ba4 White keeps the bishop on the a4-e8 diagonal but leaves it offside. Black usually gains time at once with 8...h6 9.Nf3 e4 10.Ne5, then develops with ...Bd6 or ...Bc5, getting open lines and active pieces for the pawn. White must survive the initiative to cash in the extra pawn, so the play is sharp and suits players who like to attack or to defend accurately.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -159204,8 +159204,8 @@
         "Central Pawn Majority"
       ],
       "common_plans": [
-        "Black's Plan: Use the initiative with rapid development (...h6, ...Be7, ...O-O). Control the center and prepare to advance the d-pawn. Utilize the open b-file for the rook to create pressure. Launch an attack on the white king.",
-        "White's Plan: Consolidate the position and neutralize Black's threats. Complete development safely (d3, O-O, c3). Trade pieces to blunt the attack and simplify into a favorable endgame with an extra pawn. The bishop on a4 often retreats to c2 to aid in defense and control key diagonals."
+        "Black: Chase the white pieces with ...h6 and ...e4, develop with ...Bd6 or ...Bc5, ...Qc7 and ...O-O, and use the half-open b-file for a rook to keep the initiative.",
+        "White's Plan: Consolidate the position and neutralise Black's threats. Complete development safely (d3, O-O, c3). Trade pieces to blunt the attack and simplify into a favourable endgame with an extra pawn. The bishop on a4 often retreats to c2 to aid in defence and control key diagonals."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:32:06.325Z"
@@ -172518,7 +172518,7 @@
       "icsbot": "Wild Cunningham Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Cunningham Defense, particularly the provocative 4...Bh4+ check, throws the game into immediate, sharp complications. Black's goal is to disrupt White's development and force the white king into the open, hoping to capitalize on its exposure. This opening is perfect for aggressive, tactical players who are comfortable navigating chaotic positions and fighting for the initiative, even at the cost of their own king's immediate safety.",
+      "description": "The Cunningham Defence keeps the gambit pawn and develops the bishop to e7, ready for the check 4...Bh4+. White must then choose between 5.Kf1, giving up castling to keep a solid centre, and the Bertin Gambit 5.g3 fxg3 6.O-O, which gives a second pawn for a fierce attack down the f-file. Black often returns material with ...d5 to open lines and catch up in development. The play is sharp and theoretical, suiting tactical players on both sides.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -172558,9 +172558,9 @@
         "Fighting for Initiative"
       ],
       "common_plans": [
-        "White: After Kf1, attack the h4-bishop to gain tempo, control the center with d4, and launch a powerful counterattack against the black king.",
-        "Black: Keep pressure on the exposed white king, challenge the center with ...d5, and develop pieces quickly to support the attack before White can consolidate.",
-        "Both sides: Fight for the initiative at all costs, often involving sacrifices to open lines against the enemy king."
+        "White: After 5.Kf1, build the centre with d4 and Nc3, harass the h4-bishop, and aim to win back the f4-pawn so the f-file opens for the rooks.",
+        "Black: Return the pawn with ...d5 to open lines while the white king sits on f1, develop with ...Nf6 and ...O-O, and keep the f4-pawn if White is slow to regain it.",
+        "White: In the Bertin Gambit, 5.g3 fxg3 6.O-O, give a second pawn for a lead in development and pressure on f7 from the c4-bishop and the f-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:44:31.417Z"

@@ -4,8 +4,11 @@ import { render, screen, fireEvent, act, cleanup } from '@testing-library/react'
 import { Chess } from 'chess.js';
 import type { BandId } from '../../../lib/lichessExplorer';
 import PlayThrough from '../PlayThrough';
+import { trackEvent } from '../../../lib/analytics';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
+
+vi.mock('../../../lib/analytics', () => ({ trackEvent: vi.fn() }));
 
 type DropHandler = (move: { sourceSquare: string; targetSquare: string | null }) => boolean;
 let onPieceDrop: DropHandler | undefined;
@@ -527,6 +530,54 @@ describe('PlayThrough (experiment prototype)', () => {
     miss();
     expect(screen.getByText('Not quite. Have another go.')).toBeTruthy();
     expect(screen.queryByText(/The best move is/)).toBeNull();
+  });
+
+  // research/06: practice_abandon misses most exits (a closed tab sends
+  // nothing), so each step reached is its own event; the last one a learner
+  // sends is where they stopped.
+  it('records each step a learner reaches, and drilling on', async () => {
+    const steps = () =>
+      vi
+        .mocked(trackEvent)
+        .mock.calls.filter(([e]) => e === 'playthrough_step' || e === 'playthrough_more')
+        .map(
+          ([e, p]) =>
+            `${e}:${(p as { stage?: string; n?: number }).stage ?? (p as { n: number }).n}`
+        );
+    vi.mocked(trackEvent).mockClear();
+    extraBlack = PUZZLES[CARO_FEN].black.slice(0, 1).map((p) => ({ ...p, id: 'extra' }));
+    try {
+      await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+      await watchToTheEnd();
+      fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+      await tick(600);
+      drop('c7', 'c6');
+      await tick(600);
+      drop('d7', 'd5');
+      await tick(600);
+      fireEvent.click(screen.getByRole('button', { name: /Test yourself:/ }));
+      await tick(1200);
+      drop('d7', 'd5');
+      fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+      for (const p of PUZZLES[CARO_FEN].black) {
+        await tick(900);
+        for (let j = 1; j < p.moves.length; j += 2) {
+          drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+          await tick(600);
+        }
+        fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
+      }
+      fireEvent.click(screen.getByRole('button', { name: '1 more puzzle →' }));
+      expect(steps()).toEqual([
+        'playthrough_step:memory',
+        'playthrough_step:branches',
+        'playthrough_step:puzzles',
+        'playthrough_step:done',
+        'playthrough_more:1',
+      ]);
+    } finally {
+      extraBlack = [];
+    }
   });
 
   it('ends at memory when no puzzles fit the line', async () => {

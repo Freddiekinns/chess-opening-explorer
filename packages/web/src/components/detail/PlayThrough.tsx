@@ -242,7 +242,14 @@ export default function PlayThrough({
     (panelRef.current ?? dialogRef.current)?.focus({ preventScroll: true });
     document.body.setAttribute('data-practising', '');
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') closeRef.current();
+      if (e.key !== 'Escape') return;
+      // Escape in a field elsewhere on the page (the header's search) is that
+      // field's, not practice's.
+      const t = e.target as HTMLElement | null;
+      const field = t?.closest?.('input, textarea, select, [contenteditable="true"]');
+      if (field && !dialogRef.current?.contains(field) && !panelRef.current?.contains(field))
+        return;
+      closeRef.current();
     };
     document.addEventListener('keydown', onKey);
     return () => {
@@ -1147,7 +1154,7 @@ export default function PlayThrough({
             >
               Start again
             </button>
-            <button type="button" className={styles.ghost} onClick={onClose}>
+            <button type="button" className={styles.ghost} onClick={close}>
               Back to the page
             </button>
           </div>

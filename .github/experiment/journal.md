@@ -25,6 +25,37 @@ Did:
   line"; the level picker beside Finish shows only when there is a test; the
   page remembers the side picked for that position, so Back then Practice
   keeps "Play as Black".
+- **The switch couldn't be one line.** Flipping the flag broke 16 old-practice
+  tests, three analytics tests and an e2e step. So in #263 the switch became
+  one constant, `PLAY_THROUGH_ON` in `lib/playThroughSwitch.ts` (`b3db9a60`).
+  The old mode's tests pin it off with `vi.mock`, so flipping it fails only the
+  test of the default. Switch PR [#275](https://github.com/Freddiekinns/chess-opening-explorer/pull/275):
+  the constant, that test, the e2e step (now opens and closes the play-through),
+  and a line in the web `AGENTS.md`. Draft, base #263's branch; its CI runs
+  only once retargeted to `main`. Locally: web suite 893 green, e2e spec 8/8.
+- Checks: format, test:all (1,288 + 893), build, build:vercel green (Haiku
+  verifier) on `a24bf0cf`; CI all green on `b3db9a60`, Test E2E included.
+  `build:vercel` rewrote the sitemaps and coverage report in the worktree;
+  discarded, never committed.
+- Code review (Sonnet) of the day's diff: nits only, none acted on. #263 out of
+  draft; its body now names #275.
+Killed / promoted: nothing.
+Decided: hide the level picker beside Finish only for the current level, since
+other levels' tests aren't fetched; it still shows before Watch. The side is
+kept per position for the page's lifetime. The old practice mode stays,
+unreachable, after the switch; retiring it is a later PR.
+Asked / told the owner: [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7559713513),
+phase 1 ready, merge order, what to check on a phone. A critic (Opus) caught
+two errors first: I'd put the constant in #275, and called #275 mergeable
+while its CI hadn't run.
+Next: the owner's answers; then phase 2 from an empty `ideas.md`.
+Stopped because: phase 1 is with the owner; phase 2 shouldn't start in an
+afternoon sitting before the owner has seen phase 1.
+Installed in the container: npm ci in the `../rel` worktree; `../sw` borrowed
+its node_modules by symlink, removed before commit. Nothing committed.
+Cost: 16:40–17:25 UTC (13:39 exit run aside), main calls ~75; subagents 4
+(verifier Haiku ~14k, reviewer Sonnet ~55k, critic Opus ~54k); builds 3 (#263,
+#275, this state push).
 
 ## Night 1 — 2026-12-09 — the owner's 12-08 asks done; release PR green locally, one side question
 Tag: deliver

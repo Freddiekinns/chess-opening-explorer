@@ -106,4 +106,21 @@ describe('Practice and the play-through flag', () => {
     });
     expect(document.activeElement?.textContent).toContain('Practice');
   });
+
+  // Cold tester (round 2, night 1): reopening after Back forgot "Play as Black".
+  test('reopening after Back keeps the side the learner switched to', async () => {
+    await renderPage('?lab=playthrough');
+    await pressPractice();
+    const toBlack = await screen.findByRole('button', { name: /Play as Black instead/ });
+    await act(async () => {
+      toBlack.click();
+    });
+    await act(async () => {
+      navigate(-1);
+    });
+    await pressPractice();
+    expect(
+      await screen.findByRole('button', { name: /Play as White instead/ })
+    ).toBeInTheDocument();
+  });
 });

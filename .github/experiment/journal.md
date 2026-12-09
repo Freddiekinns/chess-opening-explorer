@@ -3,6 +3,17 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 2 — 2026-12-09 — #263's lint fixed; phase 2 opens (in progress)
+Tag: explore
+Plan: the owner started this run by hand at 23:02 and then wrote "Run" in the
+session, read as the ask for an extra run. First, #263: CI's Lint failed on
+`33eaf8bf` (react-refresh flagged `BLACK_FAMILIES` exported beside the
+component), so the release PR the owner was told is ready was red. Fix that.
+Then phase 2's first explore night: widen with three ways to diverge (learners'
+own words, outside chess, the site's own data), test the kill assumption of the
+two or three best, narrow. Would change my mind: an owner comment asking for
+changes, or the lint fix failing anything else.
+
 ## Night 1, third sitting — 2026-12-09 — question 1 answered: Black's families open as Black
 Tag: deliver
 Plan: the owner answered question 1 in #249 at 17:46 and started this run by

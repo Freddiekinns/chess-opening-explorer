@@ -15,13 +15,20 @@ let onPieceDrop: DropHandler | undefined;
 let position: string | undefined;
 type Arrow = { startSquare: string; endSquare: string; color: string };
 let arrows: Arrow[] | undefined;
+let squareStyles: Record<string, { background?: string }> | undefined;
 const arrowSquares = () => (arrows ?? []).map((a) => a.startSquare + a.endSquare);
 vi.mock('react-chessboard', () => ({
   Chessboard: ({
     options,
   }: {
-    options: { onPieceDrop?: DropHandler; position?: string; arrows?: Arrow[] };
+    options: {
+      onPieceDrop?: DropHandler;
+      position?: string;
+      arrows?: Arrow[];
+      squareStyles?: Record<string, { background?: string }>;
+    };
   }) => {
+    squareStyles = options.squareStyles;
     onPieceDrop = options.onPieceDrop;
     position = options.position;
     arrows = options.arrows;
@@ -581,6 +588,20 @@ describe('PlayThrough (experiment prototype)', () => {
     } finally {
       extraBlack = [];
     }
+  });
+
+  // Design pass (round 2, night 1): a right move got no acknowledgement and a
+  // wrong one snapped back silently. Each now tints its square for a moment.
+  it('tints the square a move lands on: green when right, red when wrong', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    drop('e7', 'e5');
+    expect(squareStyles?.e5?.background).toContain('--color-perf-loss');
+    await tick(600);
+    expect(squareStyles?.e5).toBeUndefined();
+    drop('c7', 'c6');
+    expect(squareStyles?.c6?.background).toContain('--color-annotation');
   });
 
   it('ends at memory when no puzzles fit the line', async () => {

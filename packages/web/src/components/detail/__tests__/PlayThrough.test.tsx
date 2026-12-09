@@ -503,6 +503,32 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(onBandChange).toHaveBeenCalledWith('1800');
   });
 
+  // Found by the learner walk (round 2, night 1): misses added up across a
+  // puzzle's moves, so one miss on its second move gave the answer away.
+  it("names a puzzle's move only after two misses on that move", async () => {
+    const p = PUZZLES[CARO_FEN].black[0]; // two moves for the learner
+    expect(p.moves.length).toBe(4);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+    await tick(1200);
+    drop('d7', 'd5');
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    await tick(900);
+    const miss = () => {
+      const w = new Chess(position!)
+        .moves({ verbose: true })
+        .find((m) => !p.moves.some((u) => u.startsWith(m.from + m.to)))!;
+      drop(w.from, w.to);
+    };
+    miss();
+    expect(screen.getByText('Not quite. Have another go.')).toBeTruthy();
+    drop(p.moves[1].slice(0, 2), p.moves[1].slice(2, 4));
+    await tick(600);
+    miss();
+    expect(screen.getByText('Not quite. Have another go.')).toBeTruthy();
+    expect(screen.queryByText(/The best move is/)).toBeNull();
+  });
+
   it('ends at memory when no puzzles fit the line', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();

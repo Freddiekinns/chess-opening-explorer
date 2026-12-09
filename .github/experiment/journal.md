@@ -3,6 +3,13 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 1 — 2026-12-09 — (in progress) the owner's 12-08 feedback first
+Tag: deliver
+Plan: answer the owner's #249 comment of 12-08 first (arrows on corrections,
+the board resizing on scroll, puzzle level/variety/drilling, playtesting by
+agents, more usage and tools), then the phase 1 checklist. Would change my
+mind: the resize being on the page's own board rather than the practice board.
+
 ## Local session — 2026-12-08 — round 2 set up with the owner
 
 The owner reviewed round 1. It built an OK feature that isn't production-ready

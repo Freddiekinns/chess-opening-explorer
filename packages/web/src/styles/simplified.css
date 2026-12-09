@@ -304,6 +304,15 @@ body {
   overflow-x: clip; /* modern: clips overflow without blocking pinch-to-zoom */
 }
 
+/* Form controls take the browser's font, not the page's: buttons and the
+   search fields rendered in Arial. Every control inherits it here. */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
 #root {
   min-height: 100vh;
   width: 100%;
@@ -858,6 +867,7 @@ body {
 
 .chessboard-fen-utilities .fen-input {
   flex: 1;
+  font-family: var(--font-family-mono);
   min-width: 0; /* Allow input to shrink below browser default */
   background-color: var(--color-bg-alt);
   color: var(--color-text-secondary);
@@ -881,6 +891,7 @@ body {
 
 .chessboard-fen-utilities .copy-btn,
 .chessboard-fen-utilities .analyze-btn {
+  gap: var(--space-1);
   background-color: var(--accent-a12);
   color: var(--color-text-secondary);
   border: 1px solid var(--accent-a20);
@@ -1222,6 +1233,36 @@ body {
   box-shadow: var(--shadow-sm);
 }
 
+/* A card's name link covers the whole card, so the card navigates without
+   being an <a> that wraps the star button. The card must be positioned. */
+.stretched-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.stretched-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.stretched-link:focus-visible {
+  outline: none;
+}
+
+.stretched-link:focus-visible::after {
+  outline: 2px solid var(--color-brand-orange);
+  outline-offset: -2px;
+}
+
+/* Style words keep their glossary tooltips above the overlay. */
+.opening-card .card-meta-row > * {
+  position: relative;
+  z-index: 2;
+}
+
 .card-body {
   flex: 1;
   display: flex;
@@ -1325,7 +1366,8 @@ body {
   flex: 1;
   margin: 0;
   line-height: var(--line-height-snug);
-  font-size: var(--font-size-xl);
+  /* One step below the 24px section heading above the grid, not equal to it. */
+  font-size: var(--text-xl);
 }
 
 .header-badges {
@@ -1536,19 +1578,11 @@ body {
   line-height: 1.4;
 }
 
-.complexity-pill.complexity-beginner {
-  background: rgba(16, 185, 129, 0.15);
-  color: rgba(16, 185, 129, 0.9);
-}
-
-.complexity-pill.complexity-intermediate {
-  background: var(--accent-a12);
-  color: var(--color-brand-orange);
-}
-
-.complexity-pill.complexity-advanced {
-  background: rgba(239, 68, 68, 0.15);
-  color: rgba(239, 68, 68, 0.9);
+/* A level is a description, not a warning: neutral like StyleTags, not a
+   traffic light (red "Advanced" read as an error in the repertoire). */
+.complexity-pill {
+  background: var(--border-subtle);
+  color: var(--color-text-secondary);
 }
 
 .eco-pill {
@@ -1582,7 +1616,7 @@ body {
   font-family: monospace;
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-medium);
-  color: var(--color-brand-orange);
+  color: var(--color-text-secondary);
 }
 
 .card-games {
@@ -2092,6 +2126,15 @@ body {
   padding: 0 var(--space-4);
 }
 
+/* Section headings in the headline face, as on the opening page
+   (.sectionHeading): it was the body face at the card titles' size. */
+.section-header h2 {
+  font-family: var(--font-family-headline);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: -0.02em;
+}
+
 /* The .section-title family (and its orange gradient underline) was removed in
    UX phase 0: no component referenced it, and orange is for action, not
    decoration. */
@@ -2140,7 +2183,7 @@ body {
 
 .section-subtitle {
   color: var(--color-text-secondary);
-  font-size: var(--font-size-lg);
+  font-size: var(--text-lg); /* lead text: a step below the card titles */
   margin-top: var(--space-3);
 }
 

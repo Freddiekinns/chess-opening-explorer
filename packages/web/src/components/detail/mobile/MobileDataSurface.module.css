@@ -105,7 +105,7 @@
 }
 
 .statValueElo {
-  color: var(--color-brand-orange);
+  color: var(--color-text-primary);
 }
 
 .resultBar {
@@ -185,7 +185,7 @@
 }
 
 .crumbCurrentMove {
-  color: var(--color-brand-orange);
+  color: var(--color-text-primary);
   font-weight: var(--font-weight-semibold);
 }
 
@@ -227,6 +227,8 @@
 }
 
 .crumbLink {
+  /* Inline padding grows the tap target to 24px without moving the text. */
+  padding: 4px 0;
   color: var(--color-text-secondary);
   text-decoration: underline;
   text-decoration-color: var(--border-hover, rgba(255, 255, 255, 0.18));
@@ -245,11 +247,14 @@
 
 .crumbCurrent {
   font-weight: var(--font-weight-semibold);
-  color: var(--color-brand-orange);
+  color: var(--color-text-primary);
 }
 
 .crumbToggle {
   flex: none;
+  min-width: 24px;
+  min-height: 24px;
+  justify-content: center;
   background: none;
   border: none;
   padding: var(--space-1);
@@ -263,6 +268,7 @@
 /* ── Move rows ── */
 
 .bookHeading {
+  margin-top: 0;
   font-family: var(--font-family-headline);
   font-size: var(--text-sm);
   font-weight: var(--font-weight-extrabold);
@@ -339,14 +345,6 @@
   border-radius: var(--radius-full);
   padding: 1px var(--space-1-5);
   flex: none;
-}
-
-/* A move the page's Common plans name: neutral, a notch above off-book. */
-.planTag {
-  composes: offBookTag;
-  flex: none;
-  color: var(--color-text-secondary);
-  border-color: var(--border-hover);
 }
 
 .rowName {

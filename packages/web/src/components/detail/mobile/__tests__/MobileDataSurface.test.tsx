@@ -103,19 +103,8 @@ function renderSurface(props: Partial<React.ComponentProps<typeof MobileDataSurf
 }
 
 describe('MobileDataSurface', () => {
-  test('tags a Next moves row the plans name, and no alternatives row', () => {
-    renderSurface({
-      planned: new Map([
-        ['Qxd5', 'black'],
-        ['Bc4', 'white'],
-      ]),
-    });
-    expect(screen.getByText("In Black's plan")).toBeInTheDocument();
-    expect(screen.queryByText("In White's plan")).toBeNull();
-  });
-
-  test('a row the plans do not name carries no tag', () => {
-    renderSurface({ planned: new Map([['Nf3', 'white']]) });
+  test('Next moves rows carry no plan tag', () => {
+    renderSurface();
     expect(screen.queryByText(/plan$/)).toBeNull();
   });
 

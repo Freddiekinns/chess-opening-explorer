@@ -102,8 +102,10 @@
 .board {
   width: 100%;
   /* Leaves room under the board for the step's bars and its button, so a
-     short phone (667 px) does not hide Continue below the fold. */
-  max-width: clamp(240px, calc(100dvh - 380px), 480px);
+     short phone (667 px) does not hide Continue below the fold. svh, because the
+     dynamic unit follows the address bar and resized the board on scroll. */
+  max-width: clamp(240px, calc(100vh - 380px), 480px);
+  max-width: clamp(240px, calc(100svh - 380px), 480px);
   margin: 0 auto;
 }
 

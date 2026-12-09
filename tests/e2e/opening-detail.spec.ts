@@ -33,10 +33,10 @@ test.describe('opening detail', () => {
     await expect(alternatives).toHaveCount(0);
     await expect(page.getByText('Sicilian Defense: Alapin').first()).toBeVisible();
 
-    // Practice mode arms and exits
+    // Practice opens the play-through and closes back to the page
     await page.getByRole('button', { name: 'Practice' }).click();
-    await expect(page.getByRole('button', { name: 'Exit' }).first()).toBeVisible();
-    await page.getByRole('button', { name: 'Exit' }).first().click();
+    await expect(page.getByRole('region', { name: /^Practise / })).toBeVisible();
+    await page.getByRole('button', { name: 'Close practice' }).click();
     await expect(page.getByRole('button', { name: 'Practice' })).toBeVisible();
   });
 

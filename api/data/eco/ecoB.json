@@ -58356,7 +58356,7 @@
     "name": "Sicilian: Grand Prix, Tal Defence, 3.exd5",
     "scid": "B21j",
     "analysis_json": {
-      "description": "This opening represents a sharp and principled confrontation against the Grand Prix Attack. By immediately striking in the center with 2...d5, Black challenges White's flank strategy, leading to dynamic and tactical positions. The game's character revolves around Black's pressure against the e4-pawn versus White's long-term attacking potential on the kingside, making it ideal for players who thrive on initiative and open, double-edged battles.",
+      "description": "This opening represents a sharp and principled confrontation against the Grand Prix Attack. By immediately striking in the centre with 2...d5, Black challenges White's flank strategy, leading to dynamic and tactical positions. After 3.exd5 Black either gambits a pawn with 3...Nf6, aiming to recapture on d5 with the knight, or takes back at once with 3...Qxd5; White's f4-pawn gives kingside potential but loosens the e4-square and the king's diagonal, making it ideal for players who thrive on initiative and open, double-edged battles.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -58397,9 +58397,9 @@
       ],
       "common_plans": [
         "White: Develop quickly with Nf3 and Bc4, castle, and use the f-pawn to support a kingside attack, often aiming for f5.",
-        "Black: Recapture with ...Nf6 to pressure e4, develop to control the center, and exploit the weaknesses created by White's f-pawn advance.",
-        "White: Solidify the center with c3 and d4 to blunt Black's activity and create a strong pawn duo.",
-        "Black: Neutralize White's bishop on c4 and prepare to counterattack on the queenside or in the center if White overcommits to the kingside."
+        "Black: Play 3...Nf6 for the Tal Gambit (4.Bb5+ Bd7 5.Bxd7+ Qxd7 6.c4 e6, giving a pawn for quick development), or recapture with 3...Qxd5 and develop, using the squares weakened by f4.",
+        "White: Hold the extra d5-pawn with Bb5+ and c4, or return it for quick development with Nf3, Bb5 and O-O.",
+        "Black: Win the d5-pawn back with the knight or queen, then use the a7-g1 diagonal, weakened by f4, against the white king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:20:02.441Z"
@@ -70096,7 +70096,7 @@
       "icsbot": "Jalalabad Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Jalalabad Variation is a rare and provocative response to the Open Sicilian, characterized by the immediate thrust 2...e5. This move aims to disrupt White's standard plans and steer the game into unorthodox, tactical channels, but it does so at a significant strategic cost, most notably creating a permanent weakness on the d5-square. This opening is suited for creative and aggressive players who enjoy surprising their opponents and are comfortable navigating complex, often objectively inferior, positions in search of counterplay.",
+      "description": "The Jalalabad Variation is a rare and provocative response to 2.Nf3 in the Sicilian, characterised by the immediate thrust 2...e5. This move aims to disrupt White's standard plans and steer the game into unorthodox, tactical channels, but it does so at a significant strategic cost, most notably creating a permanent weakness on the d5-square. This opening is suited for creative and aggressive players who enjoy surprising their opponents and are comfortable navigating complex, often objectively inferior, positions in search of counterplay.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -70140,7 +70140,7 @@
       ],
       "common_plans": [
         "For White: Immediately challenge the e5-pawn with 3.Nxe5, aiming to exploit the weak d5-square and Black's awkward development.",
-        "For White: Develop rapidly with moves like Bc4 and d4 to open the center and punish Black's structural concessions.",
+        "For White: Develop rapidly with moves like Bc4 and d4 to open the centre and punish Black's structural concessions.",
         "For Black: Attempt to generate counterplay with ...Qe7 to recover the e5-pawn or create threats against White's king.",
         "For Black: Solidify the position, control the d4-square, and seek dynamic chances on the kingside if White plays passively."
       ],
@@ -92629,7 +92629,7 @@
       ],
       "common_plans": [
         "White often responds with a quick kingside attack, using moves like f4, g4, and Be3-Qd2 to build pressure. Another key plan is to challenge Black's queenside by playing a4 to undermine the b5 pawn.",
-        "Black's main plan is to complete queenside development with ...Bb7, pressure White's e4 pawn, and use the queenside pawn majority to create an attack. Black must remain vigilant against White's central breaks and kingside threats."
+        "Black's main plan is to complete development with ...Bb7, pressure White's e4-pawn, and push ...b4 to drive the c3-knight away from its defence. Black must remain vigilant against White's central breaks and kingside threats."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:33:47.370Z"
@@ -107399,7 +107399,7 @@
     "name": "Sicilian: Moscow 3...Bd7 4.Bxd7+ Qxd7",
     "scid": "B52f",
     "analysis_json": {
-      "description": "The Moscow Variation with 4...Qxd7 is a highly respected and solid system against White's 3.Bb5+. Black immediately resolves the pin, recapturing with the queen to maintain a flexible and sound pawn structure. This opening bypasses the razor-sharp tactical complexities of the Open Sicilians, leading to a more strategic and positional game where long-term plans, such as utilizing the bishop pair, take precedence. It is ideal for patient players who excel at maneuvering and understanding subtle structural nuances.",
+      "description": "The Moscow Variation with 4...Qxd7 is a highly respected and solid system against White's 3.Bb5+. Black recaptures with the queen after the light-squared bishops are traded, keeping a flexible and sound pawn structure. This opening bypasses the razor-sharp tactical complexities of the Open Sicilians, leading to a more strategic and positional game where long-term plans take precedence. It is ideal for patient players who excel at manoeuvring and understanding subtle structural nuances.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -107441,10 +107441,10 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White: Establish central control with c3 and d4, or play c4 to create a Maroczy Bind, restricting Black's position.",
-        "Black: Complete development, often fianchettoing the king's bishop (...g6, ...Bg7), and prepare to challenge the center with ...e5 or expand on the queenside with ...a6 and ...b5.",
-        "White: Use the semi-open c-file for pressure and try to exploit a temporary lead in development.",
-        "Black: Leverage the long-term potential of the bishop pair, especially if the position opens up."
+        "White: Establish central control with c3 and d4, or play c4 to create a Maroczy Bind (5.c4 Nc6 6.Nc3 g6 7.d4), restricting Black's position.",
+        "Black: Complete development, often fianchettoing the king's bishop (...g6, ...Bg7), and prepare to challenge the centre with ...e5 or expand on the queenside with ...a6 and ...b5.",
+        "White: Once the centre opens after the d-pawn advance and the exchange of c- and d-pawns, use the half-open d-file and a temporary lead in development.",
+        "Black: Fight for the d4-square with ...Nc6 and ...Bg7, and with the light-squared bishops gone, aim for a sound structure where the remaining minor pieces are well placed."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:15:44.570Z"

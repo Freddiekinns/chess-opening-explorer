@@ -616,6 +616,23 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.getByRole('region').contains(document.activeElement)).toBe(true);
   });
 
+  // Both cold testers (round 2, night 1): after a right move in a longer puzzle
+  // the opponent replied and the text still said "That was a mistake".
+  it('says a puzzle move was right before asking for the next one', async () => {
+    const p = PUZZLES[CARO_FEN].black[0]; // two moves for the learner
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+    await tick(1200);
+    drop('d7', 'd5');
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    await tick(900);
+    expect(screen.getByText(/That was a mistake/)).toBeTruthy();
+    drop(p.moves[1].slice(0, 2), p.moves[1].slice(2, 4));
+    await tick(600);
+    expect(screen.queryByText(/That was a mistake/)).toBeNull();
+    expect(screen.getByText(/Right\. .* replied/)).toBeTruthy();
+  });
+
   it('ends at memory when no puzzles fit the line', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();

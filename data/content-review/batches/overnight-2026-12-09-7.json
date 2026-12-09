@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-09",
+  "pages": [
+    {
+      "fen": "rnbqk2r/ppp1bppp/5n2/3p2B1/3P4/2N1P3/PP3PPP/R2QKBNR b KQkq - 0 6",
+      "name": "QGD: Exchange, 5.Bg5 Be7 6.e3",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan developed the c8-bishop via ...b6/...Bb7 although the exchange on d5 frees it; now ...Bf5/...Bg4, ...c6, ...Nbd7, ...Re8, ...Nf8 and ...Ne4/...Ng6. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/2P5/3P4/PP2PPPP/RNBQKBNR b KQkq - 0 2",
+      "name": "English: King's, 2.d3",
+      "eco": "A20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spellings only.",
+      "severity": "format"
+    },
+    {
+      "fen": "rn1qkb1r/pbpp1ppp/1p2pn2/8/3P1B2/4PN2/PPP2PPP/RN1QKB1R w KQkq - 0 5",
+      "name": "Neo-Queen's Indian",
+      "eco": "A47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan now ...Be7/...O-O with ...c5 or ...d5 and ...Nh5 against the f4-bishop; White plan's 'Nbd2-Be2-0-0' notation fixed. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/5n2/3pP3/4P3/2N5/PPPP2PP/R1BQKBNR b KQkq - 0 4",
+      "name": "Vienna Gambit: 4.fxe5",
+      "eco": "C29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans spoke of an e4-knight and an 'open' f-file before ...Nxe4 is played; now 4...Nxe4 with d3/Qf3/Nf3 and the half-open f-file. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N1B3/PPP2PPP/R2QKBNR b KQkq - 1 4",
+      "name": "Pirc: 4.Be3",
+      "eco": "B07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spellings only.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/6B1/3PN3/8/PPP2PPP/R2QKBNR b KQkq - 0 5",
+      "name": "French: Burn, 5.Nxe4",
+      "eco": "C11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spellings only.",
+      "severity": "format"
+    },
+    {
+      "fen": "rn1qkbnr/pp2pppp/2p5/3pPb2/3P2P1/8/PPP2P1P/RNBQKBNR b KQkq - 0 4",
+      "name": "Caro-Kann Defense: Advance Variation, Bayonet Attack",
+      "eco": "B12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan had 4...Bg6 directly; now the main line 4...Be4 5.f3 Bg6 with ...h5 and ...c5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n5/4p1N1/2B1n3/8/PPPP1PPP/RNBQK2R w KQkq - 0 5",
+      "name": "Italian Game: Two Knights Defense, Ponziani-Steinitz Gambit",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Black plan leveraged 'the central pawn on d5', which does not exist; fixed to ...d5 (reviewer accepted). White plan 1 restored after two reviewer rejections: after 5.Bxf7+ Ke7 material is level (4...Nxe4 took e4), so 'consolidate the extra material' is wrong; plan 3's 'endgame with an extra pawn' is wrong for the same reason. Both White plans need rewriting around 5.Bxf7+ Ke7 (king in the open) and 5.Nxe4 d5 (fork, level). British spellings."
+    },
+    {
+      "fen": "rnbqkbnr/ppp1pp1p/3p2p1/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+      "name": "Neo-Old Indian / Modern",
+      "eco": "A41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spellings only.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkbnr/pp2pppp/2n5/2PpP3/8/8/PPP2PPP/RNBQKBNR w KQkq - 1 5",
+      "name": "Caro-Kann: Advance, 3...c5 4.dxc5 Nc6",
+      "eco": "B12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and Black plan pressured a d4-pawn that 4.dxc5 removed; White plan controlled 'the weak d5-square' (Black's pawn). Now pressure on e5 with ...Qa5+/...Qc7 and White's use of d4. British spellings.",
+      "severity": "substantive"
+    }
+  ]
+}

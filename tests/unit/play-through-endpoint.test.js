@@ -73,6 +73,34 @@ describe('GET /api/openings/play-through/:fen', () => {
     expect(res.body.data).toEqual({ puzzles: { white: [], black: [] }, surprises: null });
   });
 
+  // Owner, #249 (2026-12-08): "All the Najdorf ones were the same concept" and
+  // "should we stop at three or allow someone to keep drilling". A level's three
+  // puzzles often share their solving move; the other levels hold more.
+  test('one puzzle per solving move, then the other levels: nearest first, harder before easier', async () => {
+    const p = (id, solve, rating) => ({ id, fen: 'f', moves: ['a2a3', solve], rating });
+    FILES['/mock/api/play-through/puzzles-u1400.json'] = {
+      [FRENCH]: { black: [p('u1', 'c6d4', 1200), p('u2', 'b7b5', 1300)] },
+    };
+    FILES['/mock/api/play-through/puzzles-1400.json'] = {
+      [FRENCH]: { black: [p('a', 'c6d4', 1550), p('b', 'c6d4', 1600), p('c', 'e7e5', 1650)] },
+    };
+    FILES['/mock/api/play-through/puzzles-1800.json'] = {
+      [FRENCH]: { black: [p('h1', 'e7e5', 1950), p('h2', 'f8b4', 2000), p('a', 'c6d4', 1550)] },
+    };
+    FILES['/mock/api/play-through/puzzles-2200.json'] = {
+      [FRENCH]: { black: [p('x1', 'h7h6', 2400)] },
+    };
+    try {
+      const res = await get(FRENCH, '1400');
+      expect(res.body.data.puzzles.black.map((q) => q.id)).toEqual(['a', 'c', 'h2', 'u2', 'x1']);
+    } finally {
+      FILES['/mock/api/play-through/puzzles-1400.json'] = { [FRENCH]: { black: [PUZZLE] } };
+      FILES['/mock/api/play-through/puzzles-2200.json'] = {};
+      delete FILES['/mock/api/play-through/puzzles-u1400.json'];
+      delete FILES['/mock/api/play-through/puzzles-1800.json'];
+    }
+  });
+
   test('rejects a level that has no files', async () => {
     const res = await get(FRENCH, 'all');
     expect(res.status).toBe(400);

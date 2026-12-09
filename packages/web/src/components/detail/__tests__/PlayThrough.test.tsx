@@ -29,7 +29,10 @@ vi.mock('react-chessboard', () => ({
   },
 }));
 
-const PUZZLES: Record<string, Record<'white' | 'black', { moves: string[] }[]>> = JSON.parse(
+const PUZZLES: Record<
+  string,
+  Record<'white' | 'black', { id: string; fen: string; moves: string[]; rating: number }[]>
+> = JSON.parse(
   readFileSync(
     resolve(__dirname, '../../../../../../api/data/play-through/puzzles-1400.json'),
     'utf8'

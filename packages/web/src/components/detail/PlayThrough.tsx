@@ -203,6 +203,14 @@ export default function PlayThrough({
   useEffect(() => {
     if (stage === 'done') trackEvent('playthrough_complete', { moves: moves.length });
   }, [stage, moves.length]);
+  // Each step reached, so the last one a learner sends is where they stopped: a
+  // closed tab sends no abandon (research/06). Watch at open is playthrough_start,
+  // and drilling on is playthrough_more, not another puzzles step.
+  const quietStep = useRef(true);
+  useEffect(() => {
+    if (!quietStep.current) trackEvent('playthrough_step', { stage });
+    quietStep.current = false;
+  }, [stage]);
   // Abandon is sent when the dialog goes away before the end, however it goes:
   // ×, Escape, or the phone's Back button (which unmounts it without close()).
   const stageRef = useRef(stage);
@@ -479,6 +487,8 @@ export default function PlayThrough({
     setSolved(0);
   };
   const drillMore = () => {
+    trackEvent('playthrough_more', { n: morePuzzles });
+    quietStep.current = true;
     setStage('puzzles');
     setPIndex(puzzles.length);
     setPLimit((l) => l + TEST_PUZZLES);

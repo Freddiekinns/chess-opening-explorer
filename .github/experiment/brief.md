@@ -7,57 +7,63 @@ Rewritten by every run (≤60 lines): the state. The journal is the history.
 **Round 2, phase 1: finish the play-through.** Started 2026-12-08. Phase 2
 (clean slate) doesn't begin until both phase 1 PRs are ready for the owner.
 
-Placement: **D** (practice on the page's own board), the team's call
-(`gates/gate-c-flow.md`). The owner can veto it until the release PR merges.
+Placement: **D** (practice on the page's own board). #263
+(`feat/exp-play-through-prod`) is the release PR, at `c0b35d7d`, merged with
+`main` on 12-09 and conflict-free. Work in the `../rel` worktree pattern:
+`git worktree add ../rel origin/feat/exp-play-through-prod`, `npm ci`.
 
-## First move (night 1 of round 2)
+## First move (next run)
 
-1. Fast-forward #263's branch `feat/exp-play-through-prod` to
-   `feat/exp-pt-in-page`. That is a push, not a force-push, and #263 becomes
-   the release PR. If it isn't a fast-forward, merge, don't rebase.
-   Night 1 may use three Vercel builds (this push and two state pushes).
-2. Tell the owner in #249, in two or three lines: round 2 started, D chosen
-   and why, how to veto, and the target for the release candidate.
-3. Work through the checklist below.
+1. Read #263's check runs on its head (REST) if it moved; green at `c0b35d7d`.
+2. Read #249 for the owner's answer to question 1 (the default side).
+3. Open the switch PR: branch `feat/exp-play-through-switch` off #263's head,
+   one line making `labPlayThrough` true, draft, base #263's branch. Say it
+   must be retargeted to `main` after #263 merges.
+4. Then the cold tester's leftovers below, smallest first.
 
 ## Production-ready checklist (charter, phase 1)
 
-- [ ] `format:check`, `test:all`, `build`, `build:vercel` green; `test:e2e`
-      green in CI's `test-e2e` job (read its check run via REST; don't
-      download Playwright's browser)
-- [ ] Code review clean (`superpowers:requesting-code-review`, `REVIEW.md`)
-- [ ] Cold tester's walk at 375×667, 390×844, 768 and 1280×800: nothing off
-      screen, no dead end (write `skills/learner-walk/` here)
-- [ ] Accessibility: keyboard use, focus order, contrast against the design
-      system
-- [ ] Weight: the JS and data the feature adds per page load, measured
-- [ ] Analytics: an event for each step, so we can see where a learner stops
-      (`practice_abandon` misses most exits; `research/06`). Read
-      `packages/web/AGENTS.md` before touching `trackEvent`
-- [ ] Docs in the same PR: scoped `AGENTS.md`, `.github/memory-bank/`
-- [ ] Switch PR: a one-line change to the flag's default, as a draft
+- [x] CI green on `c0b35d7d` (12-09): Build, Test E2E, Frontend, Backend,
+      Type Check, Lint, Audit, Coverage; local verifier green too
+- [x] Code review: one Important (the side rule) dropped, nits fixed (12-09)
+- [x] Learner walk at 375×667, 390×844, 768, 1280×800: nothing off screen,
+      no dead end (Najdorf, French Exchange; `skills/learner-walk/`)
+- [x] Accessibility: typed moves, focus order, Escape; contrast AA (min 4.56)
+- [x] Weight: +0.8 KB page chunk; 7.0 KB lazy chunk with the flag; ≤3.4 KB
+      test data per page
+- [x] Analytics: `playthrough_step` per step reached, abandon with stage
+- [x] Docs: scoped `AGENTS.md` (web, api), `tools/play-through/README.md`;
+      memory bank not yet
+- [ ] Switch PR (draft)
 - [ ] The owner has a release candidate to try on a phone, and a message
-      saying what to look at
+
+## Cold tester leftovers (12-09), not yet done
+
+- The memory step doesn't say you can tap, drag or type a move.
+- "Nice work. You learned the line." is a big claim after three moves.
+- The level picker sits beside Finish even when no level has a test.
+- Reopening after Back forgets "Play as Black".
+
+## Open with the owner
+
+- Question 1: the default side, and rebuilding the surprise files to match.
 
 ## Roadmap
 
 - **Doing:** phase 1.
-- **Next:** phase 2 starts from an empty `ideas.md`.
-- **Round 1 leftovers, as phase 2 seeds, not owner questions:**
-  - the opening as a tree, filled from CC0 games (`round-1/spikes/22`, 26,
-    27);
-  - "how do I beat X" (killed once, in `round-1/spikes/24`);
-  - a re-test a few days later (round 1's question 16, against the
-    2026-11-10 "no trainer" decision).
+- **Next:** phase 2 from an empty `ideas.md`. Seeds: practice joined to the
+  page's plans and continuations (the owner, 12-08); the opening as a tree
+  from CC0 games (`round-1/spikes/22`, 26, 27); "how do I beat X"; a re-test
+  a few days later.
 
 ## Counters
 
-- Week of 2026-12-07: explore 0, deliver 0.
+- Week of 2026-12-07: explore 0, deliver 1.
 - Phase 2 nights: 0 of 20.
-- Capability asks made: 0. Tools or skills built: 0.
+- Capability asks made: 1 (question 1's data run). Tools or skills built: 1
+  (`skills/learner-walk/`, used twice on 12-09).
 
 ## Last result
 
-2026-12-08, local session: round 2 approved, round 1 archived, PostHog read
-(`research/06`). `feat/exp-pt-in-page` was merged with `main` on 12-08 and
-passes its checks (`round-1/spikes/30-merge-main`).
+2026-12-09: the owner's 12-08 asks built into #263; `main` merged in; review
+and cold-test fixes. The 01:00 run was cut off; the owner re-ran it by hand.

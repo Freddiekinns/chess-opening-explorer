@@ -3,12 +3,64 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
-## Night 1 — 2026-12-09 — (in progress) the owner's 12-08 feedback first
+## Night 1 — 2026-12-09 — the owner's 12-08 asks done; release PR green locally, one side question
 Tag: deliver
 Plan: answer the owner's #249 comment of 12-08 first (arrows on corrections,
 the board resizing on scroll, puzzle level/variety/drilling, playtesting by
 agents, more usage and tools), then the phase 1 checklist. Would change my
 mind: the resize being on the page's own board rather than the practice board.
+Did:
+- **Two sittings.** The 01:00 run was cut off at 01:52 with this entry still
+  "(in progress)" and nothing written up or messaged. The owner re-ran the
+  routine by hand at 10:21; I read that as "finish night 1", not as a second
+  night, and say so here because `operating.md` says to exit on a dated entry.
+- **01:00 sitting** (commits on #263, `d25e4788`…`d0f8a609`): the corrected
+  move drawn as an arrow; the practice board's size fixed against the phone's
+  address bar (svh); puzzles pooled across levels, one per piece and landing
+  square (the Najdorf's tests were all one idea), three to test then drill on;
+  level picker just before the test; a puzzle's move named only after two
+  misses; every move tinted green/red; one event per step reached; the feature
+  as its own 7.0 KB chunk; desktop board keeps 460 px; typed moves and focus
+  for keyboard users. A design pass (`research/07-…/design-pass.md`) and a
+  critic ran; `skills/learner-walk/` written and used.
+- **10:21 sitting:** `main` (#274) had made #263 conflict, so CI wasn't running.
+  Merged it in (`efd796c0`, kept main's Practise/Copy/Lichess/h2 changes; the
+  reviewer confirmed). format, test:all (1,288 + 885), build, build:vercel
+  green (Haiku verifier). Learner walk, Najdorf and French Exchange, four
+  sizes: no issues off screen, Back and Escape fine. Code review (Opus) and a
+  cold tester (Sonnet) in parallel.
+- Fixed, test first: the next line said "…7.f4 (7.f4)"; Escape in the header
+  search closed practice; "Back to the page" skipped the double-tap guard;
+  event payloads documented as sent; docs say `*.vercel.app` turns it on.
+- Contrast: every text colour the feature uses is AA on its surface (lowest
+  4.56:1). Weight: +0.8 KB page chunk, 7.0 KB lazy chunk with the flag only,
+  ≤3.4 KB per page of test data.
+Killed / promoted: my side fix. 7,658 of 12,377 names carry no side word, so
+the Sicilian, French, QGD, King's Indian etc. open as White. I made Black's
+families open as Black (5,538 pages); the reviewer showed the surprise files
+were built with the old rule, so 182 pages lost their test. Dropped before
+push; it needs the data regenerated with the same rule (question 1).
+Decided: the cold tester's other points stay as designed: a slip repeats its
+part (the owner asked for that; the last move shows 1.2 s first), the answer
+after two misses, Watch at 900 ms a move. Noted for later: the memory step
+doesn't say you can tap, drag or type; "Nice work. You learned the line" after
+three moves is a big claim; the level picker shows beside Finish even when no
+level has a test; most pages have no test (known, ~7%).
+Asked / told the owner: [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7548586473),
+the 12-08 answers and question 1, after a critic (Opus) corrected four
+claims (puzzle distance now measured: median 3–4 moves past the line, ~90%
+within 5, max 12; 28% of lines have fewer than three puzzles). CI on
+`c0b35d7d` is all green, test-e2e included.
+Next: the switch PR (deferred to keep to
+the build budget); question 1's answer; phone test by the owner.
+Stopped because: the checklist left is CI's result, the switch PR (a build),
+and an owner answer.
+Installed in the container: npm ci in the `../rel` worktree only (nothing
+committed).
+Cost: 01:00–01:52 and 10:21–11:30 UTC; this sitting ~75 main calls; subagents
+5 (verifier Haiku ~15k, code review Opus ~116k, cold tester Sonnet ~124k,
+critic Opus ~69k), the
+01:00 sitting's not recorded; builds 3 (two #263 pushes, this state push).
 
 ## Local session — 2026-12-08 — round 2 set up with the owner
 

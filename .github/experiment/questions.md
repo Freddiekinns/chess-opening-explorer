@@ -8,7 +8,15 @@ and linking it. Round 1's questions are in
 
 ## Open
 
-(none)
+- **1. 2026-12-09 — which side should Practice start on, and may I rebuild the
+  surprise files to match?** 7,658 of 12,377 opening names have no word like
+  "Defense" or "Gambit", so the Sicilian (1,293 pages), French, QGD, King's
+  Indian, Caro-Kann and others open as White. Making Black's families open as
+  Black is a few lines, but the surprise files were built with the old rule:
+  on 182 pages the test would disappear until they are rebuilt with
+  `tools/play-through/dev-cover.js` (local Stockfish, no paid API, a pipeline
+  run). Anti-Sicilians such as the Alapin would open as Black too.
+  Meanwhile: #263 keeps the current rule; "Play as Black instead" is one tap.
 
 ## Decided
 

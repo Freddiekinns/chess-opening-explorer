@@ -4,6 +4,9 @@ One line per completed task. Detail lives in git commits and `archive.md`.
 
 ## What's Done (newest first)
 
+- **2026-12-08**: #274 — UX/UI review and polish: plan tags off, cards no longer
+  wrap the star in a link, one type scale, orange back to a ribbon (title
+  variation kept), controls inherit the page font.
 - **2026-12-04**: #268 — phone breadcrumb crumbs are links; plan routes in words
   ("knight from f6 to d7") draw, 178 routes, invalid still 50.
 - **2026-12-02/03**: #230/#228 — plans beside a diagram; moves, castling, file
@@ -62,13 +65,9 @@ One line per completed task. Detail lives in git commits and `archive.md`.
   ~100 Dependabot deployments filled Functions Storage to 7.98/10 GB, so
   `dependabot/**` no longer deploys. 81 soft 404s were "Opening not found"
   painted on any failed fetch; the 568 KB site icon is 46 KB. **`archive.md`.**
-- **Dependabot passes 4-6** (2026-08-29 to 09-28, #71-#152): jest 30, vite 8 /
-  vitest 4 and 5, CI on Node 24. **`archive.md`**, `docs/reviews/2026-08-29-*`.
-- **The opening corpus got a crawl graph** (2026-08-28, #80/#81/#82): ancestor
-  and related-opening links before hydration, shared `STATIC_ROUTES`, `lastmod`
-  omitted on Vercel. **`archive.md`.**
-- Everything up to 2026-08-10 — **all detail in `archive.md`**: opening pages
-  carry their content in the HTML (2026-08-07); video matching stopped trusting
+- Everything up to 2026-08-10, plus the crawl graph (#80–#82) and Dependabot
+  passes 4–6 (#71–#152) — **all detail in `archive.md`**: opening pages carry
+  their content in the HTML (2026-08-07); video matching stopped trusting
   descriptions (2026-08-10); search answers in milliseconds via `NameIndex`
   (2026-08-04); the UX-stack review pass; search consolidated into
   `useOpeningSearch`; the UX review programme (phases 0–5,

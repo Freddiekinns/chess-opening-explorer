@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 import { Compass, Star, BarChart3 } from 'lucide-react';
 import { useRepertoire } from '../../hooks/useRepertoire';
 import styles from './BottomTabBar.module.css';
@@ -13,6 +13,8 @@ const tabItems = [
 
 export default function BottomTabBar() {
   const { count } = useRepertoire();
+  // Detail pages belong to Discover, as in the desktop TopBar.
+  const isDetailPage = useLocation().pathname.startsWith('/opening/');
 
   return (
     <nav className={styles.bottomTabBar}>
@@ -21,7 +23,9 @@ export default function BottomTabBar() {
           key={to}
           to={to}
           end={end}
-          className={({ isActive }) => `${styles.tab} ${isActive ? styles.tabActive : ''}`}
+          className={({ isActive }) =>
+            `${styles.tab} ${isActive || (to === '/' && isDetailPage) ? styles.tabActive : ''}`
+          }
         >
           <span className={styles.iconWrap}>
             <Icon size={20} />

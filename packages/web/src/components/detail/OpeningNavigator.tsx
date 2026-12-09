@@ -321,7 +321,7 @@ export const OpeningNavigator: React.FC<OpeningNavigatorProps> = ({
             <div
               className={`${styles.section} ${breadcrumbAncestors.length === 0 ? styles.sectionFirst : ''}`}
             >
-              <div className={styles.sectionLabel}>Next moves</div>
+              <h3 className={styles.sectionLabel}>Next moves</h3>
               <div className={styles.sectionSublabel}>
                 <span>{movesCaption(band, live)}</span>
                 {keyOnNext && <RowKey />}

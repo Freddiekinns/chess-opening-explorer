@@ -34,7 +34,7 @@
 
 .heroSubtitle {
   font-family: var(--font-family-primary);
-  font-size: 17px;
+  font-size: var(--text-lg); /* lead text; was an off-scale 17px */
   color: var(--color-text-secondary);
   line-height: 1.6;
   margin: 0;

@@ -43,11 +43,6 @@ export function alternativesToggleLabel(label: string, count: number): string {
     : `${label} · ${count} other ${noun}`;
 }
 
-/** The Next moves tag for a move a side's plans name: "In White's plan". */
-export function planTagLabel(side: 'white' | 'black'): string {
-  return `In ${side === 'white' ? 'White' : 'Black'}'s plan`;
-}
-
 /** "Position after 5.d3" — a line's last move, numbered the way a book prints it. */
 export function positionCaption(moves: string[]): string {
   if (moves.length === 0) return 'Starting position';

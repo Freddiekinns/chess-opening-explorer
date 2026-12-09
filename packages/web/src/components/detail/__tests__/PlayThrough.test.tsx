@@ -790,6 +790,37 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(onClose).toHaveBeenCalledTimes(1);
   });
 
+  it('leaves Escape alone while the learner types in a field elsewhere on the page', async () => {
+    const onClose = vi.fn();
+    const search = document.body.appendChild(document.createElement('input'));
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      onClose,
+    });
+    fireEvent.keyDown(search, { key: 'Escape' });
+    expect(onClose).not.toHaveBeenCalled();
+    search.remove();
+  });
+
+  it('closes once from Back to the page, however fast it is tapped', async () => {
+    const onClose = vi.fn();
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, { onClose });
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+    const back = screen.getByRole('button', { name: 'Back to the page' });
+    fireEvent.click(back);
+    fireEvent.click(back);
+    expect(onClose).toHaveBeenCalledTimes(1);
+  });
+
   it('jumps straight to the test from the step list', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));

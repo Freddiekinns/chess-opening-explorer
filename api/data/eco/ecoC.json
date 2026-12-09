@@ -3892,7 +3892,7 @@
     "moves": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. exd5 exd5 5. Bg5",
     "name": "French Defense: Exchange Variation, Svenonius Variation",
     "analysis_json": {
-      "description": "The Svenonius Variation is an ambitious and active approach for White within the French Exchange structure. By developing the bishop to g5, White immediately creates a pin and fights for the initiative, steering the game away from the typically placid nature of the pure Exchange. This opening leads to a strategically complex game where White seeks to exploit the pin and central control, while Black aims to neutralize the pressure and generate counterplay, often against the d4-pawn.",
+      "description": "The Svenonius Variation is an ambitious and active approach for White within the French Exchange structure. By developing the bishop to g5, White immediately creates a pin and fights for the initiative, steering the game away from the typically placid nature of the pure Exchange. This opening leads to a strategically complex game where White seeks to exploit the pin and central control, while Black aims to neutralise the pressure and generate counterplay, often against the d4-pawn.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -3934,7 +3934,7 @@
       "common_plans": [
         "White: Pressure the f6-knight, control e5 with pieces, and prepare a central or kingside expansion. Often involves Nf3, Bd3, and O-O.",
         "Black: Break the pin with ...Be7, challenge White's central control with moves like ...c6 or ...c5, and develop pieces harmoniously.",
-        "Both: Maneuver minor pieces to optimal squares, control the open e-file, and seek favorable piece trades to transition into a better endgame."
+        "Both: Manoeuvre minor pieces to optimal squares, control the open e-file, and seek favourable piece trades to transition into a better endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:44:23.022Z"
@@ -5719,7 +5719,7 @@
       "icsbot": "Svenius Variation, French "
     },
     "analysis_json": {
-      "description": "The Svenonius Variation is an ambitious attempt by White to inject life and complexity into the otherwise symmetrical French Exchange. By pinning the f6 knight with 5. Bg5, White aims to create immediate pressure and fight for the initiative, steering the game away from drawish tendencies. This opening leads to a strategically rich struggle centered on piece activity and control of the center, making it ideal for players who enjoy creating problems for their opponent in seemingly quiet positions.",
+      "description": "The Svenonius Variation is an ambitious attempt by White to inject life and complexity into the otherwise symmetrical French Exchange. By pinning the f6 knight with 5. Bg5, White aims to create immediate pressure and fight for the initiative, steering the game away from drawish tendencies. This opening leads to a strategically rich struggle centred on piece activity and control of the centre, making it ideal for players who enjoy creating problems for their opponent in seemingly quiet positions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -5758,10 +5758,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Maintain the pin, castle queenside to support a kingside pawn storm (h4-h5), and control the d4-square.",
-        "Black: Break the pin with ...Be7, challenge White's center with a ...c5 pawn break, and develop pieces to neutralize White's pressure.",
-        "White: Exchange the bishop for the f6-knight (Bxf6) to create long-term structural weaknesses in Black's kingside.",
-        "Black: Complete development harmoniously, often with ...c6, ...Bd6, and ...0-0, aiming to prove that White's early aggression is premature."
+        "White: Keep the pin, develop with Bd3 and Qd2, and consider castling queenside to support a kingside pawn advance (h4-h5).",
+        "Black: Break the pin with ...Be7, challenge White's centre with a ...c5 pawn break, and develop pieces to neutralise White's pressure.",
+        "White: Complete development with Bd3, Nge2 or Nf3 and castling, then use the open e-file and the e5-square, where a knight can settle.",
+        "Black: Complete development harmoniously, often with ...c6, ...Bd6, and ...O-O, aiming to prove that White's early aggression is premature."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:54:12.208Z"
@@ -80786,7 +80786,7 @@
       "icsbot": "Intermezzo Variation, Scotch "
     },
     "analysis_json": {
-      "description": "The Intermezzo Variation is a sharp and provocative response to the Scotch Classical, defined by Black's clever 5...Qf6. This move sidesteps an immediate recapture to create immediate threats against f2, forcing White to play precisely. The resulting positions are highly tactical and dynamic, where Black accepts a slightly weakened pawn structure in exchange for powerful piece activity and attacking chances, making it ideal for aggressive, tactical players.",
+      "description": "The Intermezzo Variation is a sharp and provocative response to the Scotch Classical, defined by Black's 5...Qf6. Instead of recapturing on c6 at once, Black threatens ...Qxf2 mate, so White must react first, most often with 6.Qf3 or 6.Qd2, and only then does Black take back on c6. Black accepts doubled c-pawns in exchange for quick development and the active c5-bishop, while White aims for a lasting structural edge; after 6.Qf3 an early queen trade is common.",
       "style_tags": [
         "Tactical",
         "Sharp",
@@ -80826,7 +80826,7 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: Neutralize the f2 threat (e.g., 6.Qd2), complete development, and aim to exploit Black's doubled c-pawns in the long term, often by castling queenside.",
+        "White: Meet the threat of ...Qxf2 mate, usually with 6.Qf3 (or 6.Qd2), then complete development and play against Black's doubled c-pawns in the long run.",
         "Black: After recapturing (...bxc6), use the open b-file and superior piece activity as dynamic compensation, often targeting White's king and central files.",
         "Black: Push for a quick ...d5 pawn break to challenge White's central control and open lines for attack."
       ],
@@ -152072,7 +152072,7 @@
     "eco": "C50",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The 3...a6 variation of the Italian Game is a solid and flexible, if slightly passive, approach for Black. By preventing White's Nb5 jumps and preparing to challenge the c4-bishop with ...b5, Black aims for a strategically sound position while sidestepping the heavy theory of the main lines. This opening suits players who prefer to react to their opponent's plans and steer the game into less-traveled, strategic waters.",
+      "description": "3...a6 is a rare, non-committal reply in the Italian Game. Black spends a tempo on a queenside pawn move, mainly to prepare ...b5 and chase the c4-bishop, rather than developing a kingside piece. White gets a free hand in the centre: c3 and d4 to build a broad pawn centre, or d4 at once, while the f7-pawn remains a target. Black usually follows with ...Nf6 or ...Bc5 and has to avoid falling too far behind in development.",
       "style_tags": [
         "Positional",
         "Solid",
@@ -152112,10 +152112,10 @@
         "Queenside expansion"
       ],
       "common_plans": [
-        "White: Play c3 and d4 to build a strong center and exploit the lead in development.",
+        "White: Play c3 and d4 to build a strong centre and exploit the lead in development.",
         "Black: Follow up with ...b5 to challenge the c4-bishop, gain queenside space, and complete development.",
         "White: Maintain the initiative and pressure, often targeting f7, to prevent Black from comfortably equalizing.",
-        "Black: Solidify the position with ...Nf6 and ...d6, aiming to neutralize White's central control and create counterplay."
+        "Black: Solidify the position with ...Nf6 and ...d6, aiming to neutralise White's central control and create counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:53:47.185Z"

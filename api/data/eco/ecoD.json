@@ -37581,7 +37581,7 @@
     "name": "QGA: 3.Nc3 e5",
     "scid": "D20i",
     "analysis_json": {
-      "description": "The 3...e5 variation of the Queen's Gambit Accepted is a sharp and ambitious counter-strike, immediately challenging White's central intentions. This move steers the game away from typical QGA positional struggles and into dynamic, often open, tactical battles. It's an excellent choice for aggressive players who enjoy seizing the initiative and are comfortable with concrete, forcing variations where calculation is paramount.",
+      "description": "3...e5 strikes at d4 at once, using the moment before White has played e3 or Nf3. The main reply is 4.d5, gaining space and cramping Black, after which White aims to regain the c4-pawn with e4 and Bxc4; 4.dxe5 Qxd1+ 5.Kxd1 leads to an early queenless middlegame, and 4.e3 heads for more open play. Black aims for quick development and pressure on White's centre in return for the space White gains.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -37621,10 +37621,10 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Clamp down on the center with d5, develop pieces to pressure Black's e5-pawn, and exploit potential structural weaknesses.",
-        "Black: Undermine White's central control with moves like ...f6 or ...c5, complete development quickly, and use open lines for counterplay.",
+        "White: Push 4.d5 to gain space, then play e4 and Bxc4 to regain the pawn, using the extra space to restrict Black's pieces.",
+        "Black: Develop quickly with ...Nf6 and ...Bc5 or ...Bd6, castle, and challenge the d5-pawn or White's centre with ...c6 or ...f5.",
         "White: Develop the kingside and castle quickly, preparing to challenge Black's central pawn.",
-        "Black: Create threats against the c4-pawn and use the open d-file for piece activity."
+        "Black: Do not try to hold the c4-pawn at any cost; once White regains it, use quick development and the e5-pawn's control of d4 and f4 for counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:53:11.184Z"
@@ -69735,7 +69735,7 @@
       "eco_js": "Queen's Gambit Declined: Harrwitz Attack, 4. Nc3 Be7 5. Bf4"
     },
     "analysis_json": {
-      "description": "The Harrwitz Attack is a popular and ambitious system against the Queen's Gambit Declined. By developing the light-squared bishop to f4 before committing to e3, White avoids the classic 'bad bishop' problem and puts immediate, active pressure on Black's position. This opening leads to a strategically complex game where White aims for a space advantage and active piece play, while Black seeks to neutralize the pressure and exploit White's slightly exposed setup. It suits players who enjoy a blend of positional understanding and active, dynamic play.",
+      "description": "The Harrwitz Attack (5.Bf4) is a popular and ambitious system against the Queen's Gambit Declined. By developing the dark-squared bishop to f4 before playing e3, White gets it outside the pawn chain instead of shutting it in, and sidesteps the classical, heavily analysed 5.Bg5 lines. The main line runs 5...O-O 6.e3 c5 7.dxc5 Bxc5, with play revolving around the c-file, the d5-pawn and piece activity, while Black can also choose a solid set-up with ...c6 and ...Nbd7. It suits players who enjoy a blend of positional understanding and active, dynamic play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -69776,9 +69776,9 @@
       ],
       "common_plans": [
         "White: Play e3, Rc1, and prepare a central break with e4 or queenside expansion.",
-        "Black: Castle and challenge the center with ...c5, often followed by developing the light-squared bishop to b7.",
-        "White: Create kingside pressure by maneuvering a knight to e5, supported by the f4 bishop.",
-        "Black: Neutralize White's active bishop with ...Nh5 or challenge the center with ...dxc4 to free the position."
+        "Black: Castle, then strike with ...c5; after dxc5 Bxc5, the main line continues ...Nc6 and often ...Qa5. A solid alternative is ...c6 with ...Nbd7.",
+        "White: Create kingside pressure by manoeuvring a knight to e5, supported by the f4-bishop.",
+        "Black: Neutralise White's active bishop with ...Nh5 or challenge the centre with ...dxc4 to free the position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:42:27.578Z"

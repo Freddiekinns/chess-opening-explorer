@@ -54,8 +54,8 @@ function forPage(fen, level) {
  * nearest level first, harder before easier. A level's three often share their
  * solving move (36% at Intermediate; the Najdorf's Black three are two
  * ...Nxd4 and ...e5 forks), so only the first puzzle for each solving move is
- * kept. The key is the move alone, not its position: two puzzles on one page
- * solved by the same from-to move are taken as the same idea. The client tests on the first three and offers the rest.
+ * kept. A solving move is its piece and the square it lands on, so ...e5 from
+ * e7 and from e6 are one idea (the Najdorf's Beginner three were all ...e5). The client tests on the first three and offers the rest.
  */
 function puzzlesFor(fen, level, side) {
   const i = LEVELS.indexOf(level);
@@ -69,13 +69,29 @@ function puzzlesFor(fen, level, side) {
   const out = [];
   for (const l of order) {
     for (const p of load('puzzles', l)?.[fen]?.[side] ?? []) {
-      if (ids.has(p.id) || solves.has(p.moves[1])) continue;
+      const solve = solvingMove(p);
+      if (ids.has(p.id) || solves.has(solve)) continue;
       ids.add(p.id);
-      solves.add(p.moves[1]);
+      solves.add(solve);
       out.push(p);
     }
   }
   return out;
+}
+
+/**
+ * 'n' + 'd4' for ...Nxd4. The learner's piece stands on its from-square in the
+ * puzzle's FEN: the move before it is the opponent's and can't land there.
+ */
+function solvingMove(p) {
+  const from = p.moves[1].slice(0, 2);
+  const rank = p.fen.split(' ')[0].split('/')[8 - Number(from[1])] ?? '';
+  let file = 0;
+  for (const c of rank) {
+    if (/\d/.test(c)) file += Number(c);
+    else if (String.fromCharCode(97 + file++) === from[0]) return c.toLowerCase() + p.moves[1].slice(2, 4);
+  }
+  return p.moves[1];
 }
 
 module.exports = { LEVELS, forPage, reset };

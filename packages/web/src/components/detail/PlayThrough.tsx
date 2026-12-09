@@ -62,6 +62,8 @@ interface Props {
   next?: { name: string; move: string; onGo: (side: Side) => void } | null;
   /** The side carried over from the previous line's session, if any. */
   initialSide?: Side;
+  /** Told when the learner switches sides, so reopening keeps the choice. */
+  onSideChange?: (side: Side) => void;
   /** Where the steps go instead of under the board: the page's right column on desktop. */
   panelSlot?: HTMLElement | null;
 }
@@ -144,6 +146,7 @@ export default function PlayThrough({
   onClose,
   next,
   initialSide,
+  onSideChange,
   panelSlot = null,
 }: Props) {
   // The page passes a new array on every render: keyed on the moves themselves,
@@ -847,7 +850,7 @@ export default function PlayThrough({
   const endRows = bands ? rowsAt(moves.length) : [];
 
   const doneParts = [
-    learned && 'you learned the line',
+    learned && 'you played it from memory',
     branches.length > 0 &&
       `found ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
     puzzles.length > 0 && `solved ${solved} of ${puzzles.length} puzzles`,
@@ -897,7 +900,11 @@ export default function PlayThrough({
                 <button
                   type="button"
                   className={styles.ghost}
-                  onClick={() => setSide(side === 'white' ? 'black' : 'white')}
+                  onClick={() => {
+                    const other = side === 'white' ? 'black' : 'white';
+                    setSide(other);
+                    onSideChange?.(other);
+                  }}
                 >
                   Play as {side === 'white' ? 'Black' : 'White'} instead
                 </button>
@@ -966,6 +973,10 @@ export default function PlayThrough({
                   : ''}
                 Move {Math.min(mine.filter((i) => i < memPly).length + 1, mine.length)} of{' '}
                 {mine.length}.
+                {pass === 'parts' &&
+                  repeats === 0 &&
+                  !mine.some((i) => i < memPly) &&
+                  ' Tap or drag a piece, or type the move.'}
               </span>
             </p>
           ) : (
@@ -1005,7 +1016,7 @@ export default function PlayThrough({
             </p>
           )}
           {memNote && <p className={answer ? styles.noteAnswer : styles.note}>{memNote}</p>}
-          {memPly >= moves.length && rewindTo === null && levelPicker}
+          {memPly >= moves.length && rewindTo === null && hasTest && levelPicker}
           {memPly >= moves.length && rewindTo === null && (
             <div className={styles.row}>
               <button

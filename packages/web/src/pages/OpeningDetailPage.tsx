@@ -152,6 +152,11 @@ const OpeningDetailPage: React.FC = () => {
     [location.state]
   );
   const playThroughOpen = labPlayThrough && locationState.playThrough === true;
+  // The side the learner switched to on this page, so reopening after Back
+  // keeps it (cold tester, round 2 night 1).
+  const [pickedSide, setPickedSide] = useState<{ fen: string; side: 'white' | 'black' } | null>(
+    null
+  );
   const [practiceSlot, setPracticeSlot] = useState<HTMLDivElement | null>(null);
   const openedPlayThrough = useRef(false);
   const openPlayThrough = useCallback(() => {
@@ -1176,8 +1181,11 @@ const OpeningDetailPage: React.FC = () => {
                   locationState.playThroughSide === 'white' ||
                   locationState.playThroughSide === 'black'
                     ? locationState.playThroughSide
-                    : undefined
+                    : pickedSide?.fen === opening.fen
+                      ? pickedSide.side
+                      : undefined
                 }
+                onSideChange={(side) => setPickedSide({ fen: opening.fen, side })}
               />
             </Suspense>
           ) : (

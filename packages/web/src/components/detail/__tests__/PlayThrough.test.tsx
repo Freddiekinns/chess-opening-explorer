@@ -864,8 +864,28 @@ describe('PlayThrough (experiment prototype)', () => {
     drop('d7', 'd5');
     await tick(600);
     fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
-    fireEvent.click(screen.getByRole('button', { name: /3\.\.\.dxe4\) →/ }));
+    fireEvent.click(screen.getByRole('button', { name: /3\.\.\.dxe4\)? →/ }));
     expect(onGo).toHaveBeenCalledWith('black');
+  });
+
+  it("names the next line's move once when the name already ends with it", async () => {
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, {
+      next: { name: 'Caro-Kann Defense: Main Line, 3...dxe4', move: '3...dxe4', onGo: vi.fn() },
+    });
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+    expect(
+      screen.getByRole('button', { name: 'Caro-Kann Defense: Main Line, 3...dxe4 →' })
+    ).toBeTruthy();
   });
 
   it('starts on the side carried over from the previous line', async () => {

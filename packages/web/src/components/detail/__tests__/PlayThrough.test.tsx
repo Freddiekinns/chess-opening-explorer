@@ -91,12 +91,17 @@ const BRANCHES = {
   },
 };
 
+// More puzzles past the first three: the server pools the other levels' (night 1, round 2).
+let extraBlack: { id: string; fen: string; moves: string[]; rating: number }[] = [];
+
 // What /api/openings/play-through/:fen answers for the page in the URL.
 function testFor(url: string) {
   const fen = decodeURIComponent(url.split('/play-through/')[1].split('?')[0]);
   return {
     data: {
-      puzzles: PUZZLES[fen] ?? { white: [], black: [] },
+      puzzles: PUZZLES[fen]
+        ? { ...PUZZLES[fen], black: [...PUZZLES[fen].black, ...extraBlack] }
+        : { white: [], black: [] },
       surprises: BRANCHES[fen as keyof typeof BRANCHES] ?? null,
     },
   };
@@ -441,6 +446,61 @@ describe('PlayThrough (experiment prototype)', () => {
     drop(wrong[1].from, wrong[1].to);
     expect(screen.getByText(/The best move is/)).toBeTruthy();
     expect(arrowSquares()).toEqual([want.slice(0, 4)]);
+  });
+
+  // Owner, #249 (2026-12-08): "should we stop at three or allow someone to keep
+  // drilling on puzzles", and "can someone change the puzzle level".
+  it('tests on three puzzles, then offers the rest to keep drilling', async () => {
+    const more = JSON.parse(
+      readFileSync(
+        resolve(__dirname, '../../../../../../api/data/play-through/puzzles-1800.json'),
+        'utf8'
+      )
+    )[CARO_FEN].black.slice(0, 2);
+    extraBlack = more;
+    try {
+      await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+      fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+      await tick(1200);
+      drop('d7', 'd5'); // the surprise first
+      fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+      for (let k = 0; k < 3; k++) {
+        await tick(900);
+        expect(screen.getByText(new RegExp(`Puzzle ${k + 1} of 3`))).toBeTruthy();
+        const p = PUZZLES[CARO_FEN].black[k];
+        for (let j = 1; j < p.moves.length; j += 2) {
+          drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+          await tick(600);
+        }
+        fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
+      }
+      expect(screen.getByText(/solved 3 of 3 puzzles/)).toBeTruthy();
+      fireEvent.click(screen.getByRole('button', { name: '2 more puzzles →' }));
+      await tick(900);
+      expect(screen.getByText(/Puzzle 4 of 5/)).toBeTruthy();
+      for (let j = 1; j < more[0].moves.length; j += 2) {
+        drop(more[0].moves[j].slice(0, 2), more[0].moves[j].slice(2, 4));
+        await tick(600);
+      }
+      fireEvent.click(screen.getByRole('button', { name: 'Next puzzle →' }));
+      await tick(900);
+      expect(screen.getByText(/Puzzle 5 of 5/)).toBeTruthy();
+    } finally {
+      extraBlack = [];
+    }
+  });
+
+  it('lets the learner change level just before the test', async () => {
+    const onBandChange = vi.fn();
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', onBandChange);
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.change(screen.getByLabelText('Your level'), { target: { value: '1800' } });
+    expect(onBandChange).toHaveBeenCalledWith('1800');
   });
 
   it('ends at memory when no puzzles fit the line', async () => {

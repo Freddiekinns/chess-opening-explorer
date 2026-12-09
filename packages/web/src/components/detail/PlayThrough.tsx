@@ -6,6 +6,7 @@ import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplor
 import { trackEvent } from '../../lib/analytics';
 import { useAudio } from '../../hooks/useAudio';
 import styles from './PlayThrough.module.css';
+import { BLACK_FAMILIES } from './blackFamilies';
 
 /**
  * Gate B prototype (experiment, unlinked): watch the line with pauses where
@@ -69,26 +70,6 @@ interface Props {
   /** Where the steps go instead of under the board: the page's right column on desktop. */
   panelSlot?: HTMLElement | null;
 }
-
-/** The families `api/data/families.json` marks as Black's; a test keeps them in step. */
-export const BLACK_FAMILIES = new Set([
-  'sicilian',
-  'french',
-  'caro-kann',
-  'pirc-modern',
-  'scandinavian',
-  'alekhine',
-  'petroff',
-  'philidor',
-  'slav',
-  'kings-indian',
-  'nimzo-indian',
-  'queens-indian',
-  'grunfeld',
-  'dutch',
-  'benoni-benko',
-  'offbeat-e4',
-]);
 
 /**
  * The learner's side from the name's last telling word: Defense, Declined,

@@ -6,6 +6,7 @@ import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplor
 import { trackEvent } from '../../lib/analytics';
 import { useAudio } from '../../hooks/useAudio';
 import styles from './PlayThrough.module.css';
+import { BLACK_FAMILIES } from './blackFamilies';
 
 /**
  * Gate B prototype (experiment, unlinked): watch the line with pauses where
@@ -53,6 +54,8 @@ const SECOND_SPLIT = 0.2;
 
 interface Props {
   name: string;
+  /** The opening's family id, for the side when the name doesn't say. */
+  family?: string;
   fen: string;
   moves: string[];
   band: BandId | null;
@@ -72,14 +75,15 @@ interface Props {
  * The learner's side from the name's last telling word: Defense, Declined,
  * Accepted, Countergambit or Counterattack are Black's; Gambit, Attack, System
  * or Opening are White's. Center Attack is White's, Traxler Counterattack
- * Black's. No such word: White.
+ * Black's. No such word: the family's side, so "Sicilian: Sozin-Najdorf" is
+ * Black's (owner, #249: a rough rubric for the obvious ones). Otherwise White.
  */
-function defaultSide(name: string): Side {
-  let side: Side = 'white';
+function defaultSide(name: string, family?: string): Side {
+  let side: Side | null = null;
   const re =
     /(Defen[cs]e|Declined|Accepted|Countergambit|Counterattack)|(Gambit|Attack|System|Opening)/g;
   for (const m of name.matchAll(re)) side = m[1] ? 'black' : 'white';
-  return side;
+  return side ?? (family && BLACK_FAMILIES.has(family) ? 'black' : 'white');
 }
 
 interface MoveRow {
@@ -139,6 +143,7 @@ function Bars({ data, line, mover }: { data: MoveRow[]; line?: string; mover: Si
 
 export default function PlayThrough({
   name,
+  family,
   fen,
   moves: movesProp,
   band,
@@ -164,7 +169,7 @@ export default function PlayThrough({
     ? `${levelInfo.label}${levelInfo.range && level !== 'all' ? ` (${levelInfo.range})` : ''}`
     : level;
 
-  const [side, setSide] = useState<Side>(() => initialSide ?? defaultSide(name));
+  const [side, setSide] = useState<Side>(() => initialSide ?? defaultSide(name, family));
   const fens = useMemo(() => {
     const g = new Chess();
     const out = [g.fen()];

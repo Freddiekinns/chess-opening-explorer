@@ -62,6 +62,8 @@ const PlayThrough = lazy(loadPlayThrough);
 // Use ChessOpening type from shared
 type Opening = ChessOpening & {
   src?: string;
+  /** families.json id, sent by the page aggregate. */
+  family_id?: string;
   scid?: string;
   aliases?: Record<string, string>;
   analysis?: {
@@ -1172,6 +1174,7 @@ const OpeningDetailPage: React.FC = () => {
               <PlayThrough
                 key={opening.fen}
                 name={opening.name}
+                family={opening.family_id}
                 fen={opening.fen}
                 moves={getMovesList()}
                 band={myLevel}

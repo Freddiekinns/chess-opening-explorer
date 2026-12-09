@@ -223,7 +223,8 @@ export default function PlayThrough({
     onClose();
   };
 
-  // On the page: focus moves to the practice board (without a scroll jump),
+  // On the page: focus moves to the steps panel (without a scroll jump; Tab then
+  // reaches its buttons before the board's 32 pieces),
   // Escape closes, and a phone's tab bar steps aside while practising
   // (BottomTabBar.module.css) so it does not cover the step's button.
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -231,7 +232,7 @@ export default function PlayThrough({
   const closeRef = useRef(close);
   closeRef.current = close;
   useEffect(() => {
-    dialogRef.current?.focus({ preventScroll: true });
+    (panelRef.current ?? dialogRef.current)?.focus({ preventScroll: true });
     document.body.setAttribute('data-practising', '');
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') closeRef.current();
@@ -771,6 +772,51 @@ export default function PlayThrough({
     ? [{ startSquare: answer.slice(0, 2), endSquare: answer.slice(2, 4), color: ANSWER_COLOUR }]
     : [];
 
+  // A move typed instead of played on the board: the only way to move from a
+  // keyboard (cold tester, night 1). Hidden until it has focus.
+  const [typed, setTyped] = useState('');
+  const [typedNote, setTypedNote] = useState<string | null>(null);
+  const typedFen =
+    stage === 'memory'
+      ? fens[memPly]
+      : stage === 'branches'
+        ? devFen
+        : stage === 'puzzles'
+          ? puzzleFen
+          : null;
+  const submitTyped = (e: React.FormEvent) => {
+    e.preventDefault();
+    const text = typed.trim();
+    if (!text || !typedFen || !interactive) return;
+    let m;
+    try {
+      m = new Chess(typedFen).move(text);
+    } catch {
+      setTypedNote(`${text} isn't a legal move here. Try again, for example Nf3.`);
+      return;
+    }
+    setTypedNote(null);
+    setTyped('');
+    tryMove(m.from, m.to);
+  };
+  // Mounted through the whole step, not only on the learner's turn, so focus
+  // stays in it while the opponent's move plays.
+  const typedForm = typedFen && (
+    <form className={styles.typed} onSubmit={submitTyped}>
+      <label>
+        Type your move
+        <input
+          value={typed}
+          onChange={(e) => setTyped(e.target.value)}
+          autoComplete="off"
+          autoCapitalize="off"
+          spellCheck={false}
+        />
+      </label>
+      {typedNote && <p className={styles.note}>{typedNote}</p>}
+    </form>
+  );
+
   const opp = sideName(side === 'white' ? 'black' : 'white');
   const endRows = bands ? rowsAt(moves.length) : [];
 
@@ -1088,6 +1134,7 @@ export default function PlayThrough({
           </div>
         </>
       )}
+      {typedForm}
     </section>
   );
 

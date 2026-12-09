@@ -648,9 +648,9 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.getByText(/Ke2 isn't a legal move here/)).toBeTruthy();
     fireEvent.change(box, { target: { value: 'c6' } });
     fireEvent.submit(box);
-    expect((box as HTMLInputElement).value).toBe('');
     await tick(600);
     expect(screen.getByText(/Move 2 of 2/)).toBeTruthy();
+    expect((screen.getByLabelText('Type your move') as HTMLInputElement).value).toBe('');
   });
 
   it('ends at memory when no puzzles fit the line', async () => {

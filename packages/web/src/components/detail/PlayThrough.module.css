@@ -273,3 +273,35 @@
 .slot .panel {
   margin: 0;
 }
+
+/* The typed move: out of sight until a keyboard user tabs to it. */
+.typed {
+  margin-top: 8px;
+}
+
+.typed:not(:focus-within) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.typed label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.typed input {
+  width: 8em;
+  padding: 6px 8px;
+  background: var(--surface-base);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  font: inherit;
+}

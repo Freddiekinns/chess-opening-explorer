@@ -570,6 +570,16 @@ const OpeningDetailPage: React.FC = () => {
     : null;
 
   const playingThrough = playThroughOpen && !!opening?.moves;
+  // Closing gives keyboard focus back to the Practice button that opened it,
+  // whichever layout's is showing (cold tester, round 2 night 1).
+  const wasPlayingThrough = useRef(false);
+  useEffect(() => {
+    if (wasPlayingThrough.current && !playingThrough) {
+      const buttons = document.querySelectorAll<HTMLElement>('[data-practice-button]');
+      [...buttons].find((b) => b.offsetParent !== null)?.focus({ preventScroll: true });
+    }
+    wasPlayingThrough.current = playingThrough;
+  }, [playingThrough]);
 
   const handlePracticeClick = useCallback(() => {
     if (labPlayThrough) {
@@ -1406,6 +1416,7 @@ const OpeningDetailPage: React.FC = () => {
                     <button
                       className={styles.mobilePracticeBtn}
                       onClick={handlePracticeClick}
+                      data-practice-button
                       title="Practice this opening"
                     >
                       <Play size={12} />
@@ -1482,6 +1493,7 @@ const OpeningDetailPage: React.FC = () => {
                   <button
                     className="chessboard-nav-btn practice-toggle-btn"
                     onClick={handlePracticeClick}
+                    data-practice-button
                     title="Practice this opening"
                   >
                     <Play size={14} />

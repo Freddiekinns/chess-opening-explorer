@@ -10,10 +10,18 @@ import { resolve } from 'path';
 type DropHandler = (move: { sourceSquare: string; targetSquare: string | null }) => boolean;
 let onPieceDrop: DropHandler | undefined;
 let position: string | undefined;
+type Arrow = { startSquare: string; endSquare: string; color: string };
+let arrows: Arrow[] | undefined;
+const arrowSquares = () => (arrows ?? []).map((a) => a.startSquare + a.endSquare);
 vi.mock('react-chessboard', () => ({
-  Chessboard: ({ options }: { options: { onPieceDrop?: DropHandler; position?: string } }) => {
+  Chessboard: ({
+    options,
+  }: {
+    options: { onPieceDrop?: DropHandler; position?: string; arrows?: Arrow[] };
+  }) => {
     onPieceDrop = options.onPieceDrop;
     position = options.position;
+    arrows = options.arrows;
     return <div data-testid="board" />;
   },
 }));
@@ -379,6 +387,47 @@ describe('PlayThrough (experiment prototype)', () => {
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
     expect(screen.getByText(/found 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
+  });
+
+  // Owner, #249 (2026-12-08): "where we correct the player and say move is x we
+  // should draw the lines on the board."
+  it('draws the named move as an arrow when it gives the answer away', async () => {
+    const p = PUZZLES[CARO_FEN].black[0];
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('e7', 'e5');
+    expect(arrowSquares()).toEqual([]); // a first miss is only a nudge
+    drop('e7', 'e6');
+    expect(arrowSquares()).toEqual(['c7c6']);
+    drop('c7', 'c6');
+    expect(arrowSquares()).toEqual([]);
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(1800);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: /Test yourself/ }));
+    await tick(1200);
+    drop('a7', 'a6');
+    drop('a7', 'a5');
+    expect(screen.getByText(/The usual answer here is 2...d5/)).toBeTruthy();
+    expect(arrowSquares()).toEqual(['d7d5']);
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    expect(arrowSquares()).toEqual([]);
+    await tick(900);
+    const want = p.moves[1];
+    const wrong = new Chess(position!)
+      .moves({ verbose: true })
+      .filter((m) => m.from + m.to !== want.slice(0, 4))
+      .slice(0, 2);
+    drop(wrong[0].from, wrong[0].to);
+    drop(wrong[1].from, wrong[1].to);
+    expect(screen.getByText(/The best move is/)).toBeTruthy();
+    expect(arrowSquares()).toEqual([want.slice(0, 4)]);
   });
 
   it('ends at memory when no puzzles fit the line', async () => {

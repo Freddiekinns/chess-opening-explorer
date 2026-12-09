@@ -46516,7 +46516,7 @@
       "icsbot": "Milner-Barry Gambit, Caro; Rasa-Studier Gambit "
     },
     "analysis_json": {
-      "description": "The Rasa-Studier Gambit is a sharp and aggressive attempt to disrupt the solid Caro-Kann Defense. By sacrificing the f-pawn, White aims to seize the initiative, accelerate development, and launch a quick attack, often along the newly opened f-file. This opening is perfect for daring, tactical players who enjoy taking calculated risks to steer the game into complex and dynamic territory, avoiding the main theoretical battlegrounds.",
+      "description": "The Rasa-Studier Gambit is a sharp and aggressive attempt to disrupt the solid Caro-Kann Defence. After 4...exf3 5.Nxf3 White is a pawn down but aims to seize the initiative, accelerate development, and launch a quick attack, often along the half-open f-file. This opening is perfect for daring, tactical players who enjoy taking calculated risks to steer the game into complex and dynamic territory, avoiding the main theoretical battlegrounds.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -46557,9 +46557,9 @@
         "Fighting for the Center"
       ],
       "common_plans": [
-        "For White, develop quickly with Nf3 and Bc4, castle short, and use the open f-file to attack Black's king.",
-        "For White, control the center with the d4 pawn and active pieces, preventing Black from consolidating their extra material.",
-        "For Black, accept the gambit with ...exf3, complete development safely, and prepare to return the pawn to neutralize White's initiative.",
+        "For White, develop quickly with Nf3 and Bc4 or Bd3, castle short, and use the half-open f-file to attack Black's king.",
+        "For White, control the centre with the d4 pawn and active pieces, preventing Black from consolidating their extra material.",
+        "For Black, accept the gambit with ...exf3, complete development safely, and prepare to return the pawn to neutralise White's initiative.",
         "For Black, decline the gambit with moves like ...e6 or ...Nf6, aiming for a solid structure and challenging White's slightly weakened kingside."
       ],
       "version": "1.0",
@@ -59310,7 +59310,7 @@
     "name": "Sicilian: Smith-Morra, 5.Nf3 d6 6.Bc4",
     "scid": "B21y",
     "analysis_json": {
-      "description": "The Smith-Morra Gambit is a sharp and aggressive response to the Sicilian Defense, where White sacrifices a pawn for a significant lead in development and lasting initiative. By placing the bishop on c4, White immediately targets Black's weak f7-square, setting the stage for a tactical battle where White's piece activity clashes with Black's extra pawn. This opening is perfect for attacking players who enjoy seizing the initiative and are comfortable playing with dynamic compensation.",
+      "description": "The Smith-Morra Gambit is a sharp and aggressive response to the Sicilian Defence, where White sacrifices a pawn for a significant lead in development and lasting initiative. By placing the bishop on c4, White immediately targets Black's weak f7-square, setting the stage for a tactical battle where White's piece activity clashes with Black's extra pawn. This opening is perfect for attacking players who enjoy seizing the initiative and are comfortable playing with dynamic compensation.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -59350,9 +59350,9 @@
         "Use of Open Files"
       ],
       "common_plans": [
-        "White aims for rapid development (O-O), placing rooks on the open c and d-files to fuel an attack, often targeting the f7-square.",
-        "White often tries to create a 'Morra bind' by preventing Black's freeing pawn breaks and building up pressure.",
-        "Black seeks to consolidate, neutralize White's initiative through careful development (...e6, ...Nf6, ...Be7), and eventually leverage the extra pawn in the endgame.",
+        "White aims for rapid development (O-O, Qe2), placing rooks on the open c-file and the half-open d-file to fuel an attack, often targeting the f7-square.",
+        "White often builds up with Qe2, Rd1 and Bf4 to prepare the e4-e5 break, opening lines before Black can untangle.",
+        "Black seeks to consolidate, neutralise White's initiative through careful development (...e6, ...Nf6, ...Be7), and eventually leverage the extra pawn in the endgame.",
         "Black often prepares counterplay with moves like ...a6 and ...b5 to challenge White's bishop on c4 and create queenside space."
       ],
       "version": "1.0",
@@ -83527,7 +83527,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Maróczy Bind is a powerful, strategic system against the Accelerated Dragon, characterized by White's pawn clamp on the d5-square with c4 and e4. This creates a significant space advantage for White and leads to a tense, positional struggle where White tries to squeeze Black, while Black adopts a resilient, flexible 'Hedgehog' formation. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding deep positional concepts rather than engaging in immediate tactical melees.",
+      "description": "The Maróczy Bind is a powerful, strategic system against the Accelerated Dragon, characterised by White's pawn clamp on the d5-square with c4 and e4. This creates a significant space advantage for White and leads to a tense, positional struggle where White tries to squeeze Black, while Black, a little cramped, seeks exchanges and counterplay on the dark squares with the bishop fianchettoed on g7. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding deep positional concepts rather than engaging in immediate tactical melees.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -83569,8 +83569,8 @@
         "Undermining the Center"
       ],
       "common_plans": [
-        "White: Solidify central control, develop pieces harmoniously (Be2, Be3, f3), and use the space advantage to launch a queenside or kingside attack.",
-        "Black: Adopt a flexible Hedgehog setup (...d6, ...a6, ...e6, ...b6), challenge White's center, and prepare for a liberating pawn break with ...b5 or ...d5."
+        "White: Solidify central control, develop pieces harmoniously (Be2, Be3, Nc3, O-O), avoid unnecessary exchanges, and use the space advantage to restrict Black.",
+        "Black: Develop with ...Bg7, ...Nf6, ...d6 and ...O-O, trade pieces to ease the cramp (often ...Nxd4), and prepare the ...b5 or ...f5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:43:16.294Z"
@@ -84783,7 +84783,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Maróczy Bind is a positional system against the Accelerated Dragon, where White's c4 and e4 pawns clamp down on the d5 square to gain a significant space advantage. This leads to a tense, strategic struggle where White aims to slowly squeeze the opponent, while Black seeks to undermine White's center and generate counterplay with the powerful fianchettoed bishop. This opening is ideal for patient, strategic players who enjoy maneuvering and exploiting subtle positional weaknesses over sharp tactical exchanges.",
+      "description": "The Maróczy Bind is a positional system against the Accelerated Dragon, where White's c4 and e4 pawns clamp down on the d5 square to gain a significant space advantage. This leads to a tense, strategic struggle where White aims to slowly squeeze the opponent, while Black seeks to undermine White's centre and generate counterplay with the powerful fianchettoed bishop. This opening is ideal for patient, strategic players who enjoy manoeuvring and exploiting subtle positional weaknesses over sharp tactical exchanges.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -84826,8 +84826,8 @@
         "The Hedgehog formation"
       ],
       "common_plans": [
-        "White: Solidify the center with Be3, f3, and expand on the queenside with a3 and b4 to restrict Black's counterplay. Exchange pieces to accentuate the space advantage and target queenside weaknesses.",
-        "Black: Adopt a 'Hedgehog' setup, preparing the ...b5 pawn break to create queenside counterplay. Maneuver pieces (...a6, ...Rb8, ...Qc7) to challenge White's central control and seek the ideal moment for a liberating ...d5 break."
+        "White: Develop with Be3, Nc3, Be2 and O-O, often retreating the d4-knight to c2 to avoid exchanges, and use the space advantage to restrict Black's pawn breaks; beware the trick 6.Be3 Nf6 7.Nc3 Ng4.",
+        "Black: Relieve the cramp by exchanging pieces, for example with ...Nxd4 and ...Be6, or ...Ng4 against the e3-bishop, then seek counterplay on the dark squares and with the ...b5 or ...f5 breaks."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:50:34.624Z"

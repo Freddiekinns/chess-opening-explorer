@@ -1524,7 +1524,11 @@ const OpeningDetailPage: React.FC = () => {
           /* Mobile (design 2a): overview under the board, then the one data
              surface, master games, plans and resources in a single stack */
           <div className={styles.mobileStack}>
-            {opening?.eco && (
+            {/* While practising, the stack under the practice card starts at the
+                videos: Overview read as part of the practice, and Common plans'
+                diagram put a second board under the practice board (design
+                pass, round 2 night 1). */}
+            {opening?.eco && !playingThrough && (
               <div className={styles.mobileSection}>
                 <h2 className={styles.mobileSectionHeading}>Overview</h2>
                 <div className={styles.mobileOverview}>
@@ -1583,7 +1587,7 @@ const OpeningDetailPage: React.FC = () => {
                 pages/__tests__/mobile-stack-order.test.tsx. */}
             {!playingThrough && <MasterGamesCard fen={opening.fen} variant="accordion" />}
 
-            {commonPlans.length > 0 && (
+            {commonPlans.length > 0 && !playingThrough && (
               <div className={styles.mobileSection}>
                 <h2 className={styles.mobileSectionHeading}>Common plans</h2>
                 <PlansWithDiagram

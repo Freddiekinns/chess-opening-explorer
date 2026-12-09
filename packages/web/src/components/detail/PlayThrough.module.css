@@ -109,6 +109,15 @@
   margin: 0 auto;
 }
 
+/* Desktop: the steps sit in the right column, not under the board, so the
+   board keeps the page board's size (simplified.css) instead of shrinking. */
+@media (min-width: 1024px) {
+  .board {
+    max-width: calc(100vh - 340px);
+    max-width: calc(100svh - 340px);
+  }
+}
+
 .panel {
   max-width: 480px;
   width: 100%;

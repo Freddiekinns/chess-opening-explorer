@@ -68053,7 +68053,7 @@
       "chronos": "Philidor: Nimzovich variation"
     },
     "analysis_json": {
-      "description": "The Nimzowitsch Variation of the Philidor Defense is a solid and respectable, yet challenging, system for Black. By capturing on e5, White immediately creates an asymmetrical pawn structure and seizes the initiative, forcing Black to play precisely to equalize. The resulting positions are often strategic and require a deep understanding of piece activity and pawn breaks, suiting players who are comfortable defending a slightly cramped but resilient position while looking for counter-attacking chances.",
+      "description": "In the Nimzowitsch Variation of the Philidor Defence, 3...Nf6 counterattacks e4 instead of defending e5, and 4.dxe5 is White's most testing reply. After 4...Nxe4 White hits the knight and f7 with 5.Qd5, gaining time for Bg5 and Nc3, so Black must defend precisely to reach a playable, if slightly passive, position. It suits players who are comfortable defending under early pressure while looking for counter-attacking chances.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -68092,10 +68092,10 @@
         "Black's ...c5 Pawn Break"
       ],
       "common_plans": [
-        "White: Utilize the space advantage with moves like c4, develop pieces to strong squares (Be3, Rc1), and control the d-file to pressure Black's d6-pawn.",
-        "Black: Complete development, prepare the liberating ...c7-c5 pawn break to challenge White's center, and exchange pieces to relieve the cramped position.",
-        "White: Restrict Black's counterplay and slowly build up pressure on the queenside and in the center.",
-        "Black: Seek counterplay by targeting the e5-pawn and activating the light-squared bishop, often via ...b6 and ...Bb7."
+        "White: After 4...Nxe4, play 5.Qd5 (hitting e4 and f7) and continue with Bg5 and Nc3 (5...Nc5 6.Bg5 Be7 7.exd6 Qxd6 8.Nc3), using the lead in development and the open d-file.",
+        "Black: Retreat the knight with 5...Nc5, develop with ...Be7, ...O-O and ...Nc6, and exchange pieces to relieve the pressure.",
+        "White: Keep the e5-pawn while it cramps Black, then exchange on d6 to open lines while ahead in development.",
+        "Black: Seek counterplay against the e5-pawn with ...Nc6 and ...Qe7, and develop the light-squared bishop to e6 or f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:09:48.763Z"
@@ -96141,7 +96141,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Evans Gambit is a quintessential Romantic-era opening, offering a pawn for a significant lead in development and a powerful central initiative. By playing 5...Ba5, Black chooses the most solid and respected defense, retreating the bishop to a safe square to challenge White's central ambitions. The resulting positions are sharp and dynamic, demanding precise calculation and a deep understanding of initiative from White and resilient defense and counter-attack from Black.",
+      "description": "The Evans Gambit is a quintessential Romantic-era opening, offering a pawn for a significant lead in development and a powerful central initiative. By playing 5...Ba5, Black chooses the most solid and respected defence, retreating the bishop to a safe square to challenge White's central ambitions. The resulting positions are sharp and dynamic, demanding precise calculation and a deep understanding of initiative from White and resilient defence and counter-attack from Black.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -96183,10 +96183,10 @@
         "Attacking the King"
       ],
       "common_plans": [
-        "For White, the primary plan is to rapidly play d4, seizing the center and opening lines for attack, even at the cost of another pawn.",
-        "White aims to complete development, castle quickly, and use the open a- and e-files to generate a decisive attack against the uncastled Black king.",
-        "For Black, the goal is to consolidate the position with ...d6, complete development with ...Nf6, and prepare to challenge White's central control.",
-        "Black seeks to neutralize White's initiative through careful defense and timely piece exchanges, aiming to survive the middlegame storm and convert the material advantage in the endgame."
+        "For White, the primary plan is to rapidly play d4, seizing the centre and opening lines for attack, even at the cost of another pawn.",
+        "White aims to complete development, castle quickly, and use the half-open b-file, Qb3 and the c4-bishop against f7 to attack the uncastled black king.",
+        "For Black, the goal is to hold the centre with ...d6 (6.d4 d6 7.Qb3 Qd7) or return the pawn with 6...exd4 7.O-O Nge7, then castle and complete development.",
+        "Black seeks to neutralise White's initiative through careful defence and timely piece exchanges, aiming to survive the middlegame storm and convert the material advantage in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:29:53.578Z"
@@ -105857,7 +105857,7 @@
     "name": "Two Knights: Morphy, Polerio, 6...Bd7",
     "scid": "C58d",
     "analysis_json": {
-      "description": "This variation of the Two Knights Defense is a sharp and highly theoretical battle where Black sacrifices a pawn for significant long-term compensation. By playing 6...Bd7, Black solidifies their position, challenges White's active bishop, and aims to seize the initiative through rapid development and pressure. This opening is perfect for dynamic, counter-attacking players who are comfortable handling material imbalances and thrive on active piece play.",
+      "description": "This variation of the Two Knights Defence is a sharp and highly theoretical battle where Black sacrifices a pawn for significant long-term compensation. By playing 6...Bd7, Black solidifies their position, challenges White's active bishop, and aims to seize the initiative through rapid development and pressure. This opening is perfect for dynamic, counter-attacking players who are comfortable handling material imbalances and thrive on active piece play.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -105897,8 +105897,8 @@
         "Development Advantage"
       ],
       "common_plans": [
-        "Black aims to gain a development lead and initiative by playing ...h6, ...O-O, and challenging White's center.",
-        "White seeks to consolidate the extra pawn, neutralize Black's activity through piece trades, and eventually convert the material advantage.",
+        "Black aims to gain a development lead by kicking the g5-knight with ...h6, developing with ...Bd6 and ...O-O, and winning back the d5-pawn later.",
+        "White seeks to consolidate the extra pawn, neutralise Black's activity through piece trades, and eventually convert the material advantage.",
         "Black often uses the a-pawn (...a6) to harass the b5-bishop and gain space on the queenside.",
         "White's central break with d4 is a key idea, aiming to open lines and solidify control."
       ],
@@ -170029,7 +170029,7 @@
     "src": "eco_tsv",
     "eco": "C56",
     "analysis_json": {
-      "description": "The Max Lange Attack is a fiercely sharp and tactical variation where White immediately challenges Black in the center, aiming to seize a powerful initiative. This opening leads to double-edged, open positions where precise calculation and a feel for the attack are paramount. It is perfectly suited for aggressive, tactical players who thrive in complex and dynamic battles.",
+      "description": "The Max Lange Attack is a fiercely sharp and tactical variation where White immediately challenges Black in the centre, aiming to seize a powerful initiative. This opening leads to double-edged, open positions where precise calculation and a feel for the attack are paramount. It is perfectly suited for aggressive, tactical players who thrive in complex and dynamic battles.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -170069,8 +170069,8 @@
         "Development vs. Material"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm (g4-h4), and attack the f7-pawn to exploit Black's king position.",
-        "Black: Neutralize White's initiative, complete development, challenge White's central control, and create counterplay against White's king, often using the Ne4 as a key piece."
+        "White: Recapture with 7.Nxd4, castle short and drive the e4-knight away with f3 (7...Bd7 8.Bxc6 bxc6 9.O-O Bc5 10.f3 Ng5), then use the e5-pawn and the f-pawn for a kingside attack.",
+        "Black: Develop with ...Bd7, ...Bc5 and ...O-O, keep the e4-knight active as long as possible, and use the bishops once White has exchanged on c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:30:02.999Z"

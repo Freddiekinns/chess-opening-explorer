@@ -29200,5 +29200,65 @@
     "verdict": "fixed",
     "contentHash": "8c82a09b75d2ae46",
     "notes": "Plan 1 gave Be2, O-O and g4 instead of the main line 7.Nf3 Nd7 8.h5 Bh7 9.Bd3 Bxd3 10.Qxd3 with long castling; plan 2 vague. British spellings."
+  },
+  "rnbqkbnr/pp1ppp1p/6p1/2p5/4PP2/8/PPPP2PP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "bf2565caf7aabff5",
+    "notes": "Plan 2 had Black develop ...Nf6, which runs into e4-e5 with f4 played; now ...Nc6, ...e6, ...Nge7 and ...d5 or ...Rb8/...b5. British spellings."
+  },
+  "rnbqk2r/pppp1ppp/5n2/2b1p3/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "228d07c1b2a7d07f",
+    "notes": "Overview called the c5-bishop light-squared; plan 3 had the c3-knight going to e2 (it is the g1-knight). Plans rewritten: Bg2, e3, Nge2, d4 or a3/b4; Black ...d6, ...a5. British spellings."
+  },
+  "r1bqk1nr/pppp1ppp/2n5/b3p3/2B1P3/2P2N2/P2P1PPP/RNBQK2R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "b8c08b218e37cc56",
+    "notes": "Plan 2 used 'open a- and e-files' (neither is open; the b-file is half-open). Plan 3 now gives 6.d4 d6 7.Qb3 Qd7 or 6...exd4 7.O-O Nge7. British spellings."
+  },
+  "r2qkb1r/pppb1ppp/5n2/nB1Pp1N1/8/8/PPPP1PPP/RNBQK2R w KQkq - 3 7": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "cc6c2c49d7abe6d2",
+    "notes": "Plan 1 had Black 'challenging White's centre' (White has no centre pawns); now ...h6 against the g5-knight, ...Bd6, ...O-O and regaining d5. British spellings."
+  },
+  "r1bqkb1r/ppp2ppp/2n5/1B1pP3/3pn3/5N2/PPP2PPP/RNBQK2R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "2b41cc9131ab55dd",
+    "notes": "Plan 1 had White castle queenside with a g4-h4 storm; the main line is 7.Nxd4 Bd7 8.Bxc6 bxc6 9.O-O Bc5 10.f3 Ng5 with a kingside attack. Plan 2 made concrete. British spelling."
+  },
+  "rnbqkb1r/ppp1pppp/5n2/3p4/8/3P1N2/PPP1PPPP/RNBQKB1R w KQkq - 1 3": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "ce5e75ddd32179a0",
+    "notes": "Plan 2 suggested Ne1-d3 with a pawn on d3; now the King's Indian Attack plan (e4-e5, h4, Re1, knight via d2, f1, h2 to g4). Plan 4 rewritten (...c5/...Nc6/...e5 or ...Bg4/...Bf5 and ...e6). British spellings."
+  },
+  "rnbqkbnr/pp3ppp/2P5/4p3/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "9747068b50bf1fbc",
+    "notes": "Plan 1 listed ...Nc6 with a White pawn on c6 (it is ...Nxc6); castling written 0-0. British spellings."
+  },
+  "rnb1kb1r/pp2pppp/2p2n2/q7/3P4/2N5/PPPB1PPP/R2QKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "9511213079ba7255",
+    "notes": "Overview said 5...c6 supports 'the central d5-pawn' (Black has none); its real point is covering b5 and d5 against knight jumps that uncover Bd2 on the a5-queen. Plans rewritten (...Bf5/...Bg4, ...e6, ...Nbd7, ...Qc7; White's knight tricks). British spellings."
+  },
+  "rnbqkb1r/pppppppp/5n2/8/8/4PN2/PPPP1PPP/RNBQKB1R b KQkq - 0 2": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "f9128026644b072c",
+    "notes": "Plan 1 called the b2-bishop light-squared; plan 2 offered a Catalan, which e3 and b3 do not reach. British spellings."
+  },
+  "rnbqkb1r/ppp2ppp/3p1n2/4P3/4P3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "1586087c4462859e",
+    "notes": "Overview and plans were generic (c4, Rc1, ...b6/...Bb7) and missed the position: 3...Nf6 4.dxe5 Nxe4 5.Qd5 Nc5 6.Bg5 Be7 7.exd6 Qxd6 8.Nc3, White ahead in development. Rewritten. British spelling."
   }
 }

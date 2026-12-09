@@ -434,6 +434,8 @@ export default function PlayThrough({
   const [pStep, setPStep] = useState(0); // index into puzzle.moves already played
   const [pNote, setPNote] = useState<string | null>(null);
   const [pMisses, setPMisses] = useState(0);
+  // Misses on the move being played: two name it. pMisses counts the whole puzzle.
+  const [pTries, setPTries] = useState(0);
   const [solved, setSolved] = useState(0);
   const puzzle = puzzles[pIndex];
   const puzzleFen = useMemo(() => {
@@ -473,6 +475,7 @@ export default function PlayThrough({
     setPStep(0);
     setPNote(null);
     setPMisses(0);
+    setPTries(0);
     setSolved(0);
   };
   const drillMore = () => {
@@ -482,6 +485,7 @@ export default function PlayThrough({
     setPStep(0);
     setPNote(null);
     setPMisses(0);
+    setPTries(0);
   };
   // "3. Test yourself" tapped before the test has loaded starts it on arrival.
   const [wantTest, setWantTest] = useState(false);
@@ -507,6 +511,7 @@ export default function PlayThrough({
     setPStep(0);
     setPNote(null);
     setPMisses(0);
+    setPTries(0);
   };
 
   // ── Moves on the board (memory and puzzles) ──
@@ -600,11 +605,13 @@ export default function PlayThrough({
         const uci = played.from + played.to + (played.promotion ?? '');
         if (uci === want || uci === want.slice(0, 4) + 'q' || g.isCheckmate()) {
           setPNote(null);
+          setPTries(0);
           setPStep((s) => (g.isCheckmate() ? puzzle.moves.length : s + 1));
           return true;
         }
-        const n = pMisses + 1;
-        setPMisses(n);
+        setPMisses((m) => m + 1);
+        const n = pTries + 1;
+        setPTries(n);
         const hint = new Chess(puzzleFen).move({
           from: want.slice(0, 2),
           to: want.slice(2, 4),
@@ -627,7 +634,7 @@ export default function PlayThrough({
       puzzleFen,
       pStep,
       puzzleDone,
-      pMisses,
+      pTries,
       pass,
       partMissed,
       repeats,
@@ -709,7 +716,7 @@ export default function PlayThrough({
       ? lastSquares(fens[memPly], moves[memPly])
       : stage === 'branches' && branch && devFen && bMisses >= 2 && bMove === branch.reply
         ? lastSquares(devFen, branch.reply)
-        : stage === 'puzzles' && puzzle && pNote && pMisses >= 2 && !puzzleDone
+        : stage === 'puzzles' && puzzle && pNote && pTries >= 2 && !puzzleDone
           ? puzzle.moves[pStep].slice(0, 4)
           : null;
   const arrows = answer

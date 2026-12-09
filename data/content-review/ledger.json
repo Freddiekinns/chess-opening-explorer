@@ -27992,8 +27992,8 @@
   "rnbqk2r/ppp1bppp/4pn2/3p4/2PP1B2/2N2N2/PP2PPPP/R2QKB1R b KQkq - 3 5": {
     "reviewedAt": "2026-12-09",
     "verdict": "fixed",
-    "contentHash": "c8a2dd1b71c9c3a9",
-    "notes": "Overview called the f4-bishop light-squared; now dark-squared, with the main line 5...O-O 6.e3 c5 7.dxc5 Bxc5. Plan 2 replaced ...Bb7 with the real ...Nc6/...Qa5 follow-up or ...c6/...Nbd7. Reviewer rejected a reference to a Bg5 pin that cannot exist after ...Be7; reworded and re-accepted. British spellings."
+    "contentHash": "c14bee0ef74eba5e",
+    "notes": "Plan 2's 'after dxc5 Bxc5' failed the reference check in a Black plan; now the numbered main line 5...O-O 6.e3 c5 7.dxc5 Bxc5."
   },
   "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/5NP1/PP2PPBP/RNBQK2R b KQkq - 1 5": {
     "reviewedAt": "2026-12-09",
@@ -28484,14 +28484,14 @@
   "rnbqk1nr/pppp1ppp/8/8/2B1Pp1b/5N2/PPPP2PP/RNBQK2R w KQkq - 4 5": {
     "reviewedAt": "2026-12-09",
     "verdict": "fixed",
-    "contentHash": "9e44acd391e01584",
-    "notes": "Plan 1 said White harasses the h4-bishop 'to gain tempo' without naming the line; overview and plans now give 5.Kf1 and the Bertin Gambit 5.g3 fxg3 6.O-O, Black's ...d5 return, and a Bertin plan replacing a generic 'both sides' line. British spellings."
+    "contentHash": "8c01e721381e43f3",
+    "notes": "Plan-check follow-up to batch 2026-12-09-21: Plan 2's '...O-O' failed the reference check; now ...Nf6 and ...Nc6."
   },
   "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPPP2/2N2N2/PP4PP/R1BQKB1R b KQ - 2 6": {
     "reviewedAt": "2026-12-09",
     "verdict": "fixed",
-    "contentHash": "e85bc96b6e9376e3",
-    "notes": "Plans 1, 3 and 4 were vague (Be3/Qd2 with f4 and Nf3, a 'blockade on d5'); now 6...c5 7.d5 with Be2, O-O and the e5 break, and ...dxe5 or ...Nfd7 against e5. British spellings."
+    "contentHash": "7f54d61e1c7a105b",
+    "notes": "Plan-check follow-up to batch 2026-12-09-21: Plan 4's '...dxe5' (a reply to an unstated e5 push) failed the reference check; reworded as taking on e5 with the d6-pawn."
   },
   "r1bqkb1r/p4ppp/2p2n2/n3p1N1/B7/8/PPPP1PPP/RNBQK2R b KQkq - 1 8": {
     "reviewedAt": "2026-12-09",
@@ -28540,5 +28540,65 @@
     "verdict": "fixed",
     "contentHash": "b941a57df965af4c",
     "notes": "British spellings only (manoeuvring, centre); rest checked and kept."
+  },
+  "rnbqkb1r/pppppppp/8/3nP3/2B5/8/PPPP1PPP/RNBQK1NR b KQkq - 2 3": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "0b99bde4b922f359",
+    "notes": "British spellings only (centre, Defence); rest checked and kept."
+  },
+  "rnbqkbnr/ppp2ppp/3p4/4p3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "91a36c1828136f06",
+    "notes": "British spellings only; rest checked and kept."
+  },
+  "rnbqkbnr/ppp2ppp/4p3/3p4/2P5/6P1/PP1PPP1P/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "38b9c83d00be075d",
+    "notes": "Plan 1 called b3 queenside expansion; now the choice between b3/Bb2 (Réti) and d4 (Catalan). Plan 2 '...O-O' prefix. British spellings."
+  },
+  "rnbq1rk1/ppp1bppp/4pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQ - 1 6": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "9a4f2f5d22125aab",
+    "notes": "Plan 1 gave a minority attack without the cxd5 exd5 exchange it needs; Plan 2 now names ...dxc4 and ...c5 or ...e5 prepared by ...Nbd7 and ...c6. British spellings."
+  },
+  "rnbqkbnr/p1pppppp/1p6/8/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 0 2": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "b579b5dd8ac5b851",
+    "notes": "British spellings only; rest checked and kept."
+  },
+  "rnbqkb1r/pppp1ppp/4pn2/8/2P1P3/2N5/PP1P1PPP/R1BQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "000f3143c2aa469d",
+    "notes": "Plan 4 sent the light-squared bishop to b4; overview called 3.e4 a system 'against' the English. Plan 1 now gives 3...d5 4.e5 d4 5.exf6 dxc3 6.bxc3 Qxf6 7.d4; Plan 3 castling as O-O. British spellings (reviewer rejected a 'centreed' typo from the spelling pass; fixed)."
+  },
+  "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/3B4/PPP2PPP/RNBQK2R b KQkq - 2 5": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "645d04d5aafff954",
+    "notes": "Castling written 0-0 in Plan 2; British spellings; rest checked and kept."
+  },
+  "r1bqk1nr/pp1pppbp/2n3p1/2p5/4P3/2N3P1/PPPP1PBP/R1BQK1NR w KQkq - 2 5": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "48be6cc6022f379b",
+    "notes": "British spellings only; rest checked and kept."
+  },
+  "rnbqkbnr/pppp1ppp/8/4p3/P7/8/1PPPPPPP/RNBQKBNR w KQkq - 0 2": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "5fc99854d7a0a47c",
+    "notes": "Plan 1 proposed a 'queenside fianchetto (Ra2-b2)', a rook move onto White's own b2-pawn; now queenside space with a5 or b3/Bb2, then e3/d3 and Nf3, with Ra3 as a rook lift. British spellings."
+  },
+  "rnbqkbnr/pp2pppp/8/2pp4/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "61a01d97345eeb45",
+    "notes": "Plan 3 was generic; now the choice between 3...e6 (Tarrasch-type isolated d-pawn) and 3...cxd4 4.cxd5 Nf6 5.Nxd4 Nxd5 (symmetrical open game). British spellings."
   }
 }

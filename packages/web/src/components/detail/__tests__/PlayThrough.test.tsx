@@ -3,7 +3,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { render, screen, fireEvent, act, cleanup } from '@testing-library/react';
 import { Chess } from 'chess.js';
 import type { BandId } from '../../../lib/lichessExplorer';
-import PlayThrough from '../PlayThrough';
+import PlayThrough, { BLACK_FAMILIES } from '../PlayThrough';
 import { trackEvent } from '../../../lib/analytics';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
@@ -827,6 +827,39 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.getByText(/play the line through as/).textContent).toContain('White');
     fireEvent.click(screen.getByRole('button', { name: /Play as Black instead/ }));
     expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+  });
+
+  // Owner, #249 (12-09): a rough rubric for the obvious ones. A name with no
+  // telling word takes its family's side, so the Sicilian opens as Black.
+  it("plays Black when the name has no telling word but the family is Black's", async () => {
+    const moves = ['e4', 'c5', 'Nf3'];
+    await mount('Sicilian: Sozin-Najdorf', fensOf(moves)[3], moves, '1400', undefined, {
+      family: 'sicilian',
+    });
+    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+  });
+
+  it("keeps the name's own word over the family's side", async () => {
+    const moves = ['e4', 'c5', 'd4'];
+    await mount(
+      'Sicilian Defense: Smith-Morra Gambit',
+      fensOf(moves)[3],
+      moves,
+      '1400',
+      undefined,
+      {
+        family: 'sicilian',
+      }
+    );
+    expect(screen.getByText(/play the line through as/).textContent).toContain('White');
+  });
+
+  it("lists exactly the families that families.json marks as Black's", () => {
+    const families = JSON.parse(
+      readFileSync(resolve(__dirname, '../../../../../../api/data/families.json'), 'utf8')
+    ) as Record<string, { colour_for: string }>;
+    const black = Object.keys(families).filter((id) => families[id].colour_for === 'black');
+    expect([...BLACK_FAMILIES].sort()).toEqual(black.sort());
   });
 
   // Cold tester, round 2 night 1: reopening after Back forgot "Play as Black",

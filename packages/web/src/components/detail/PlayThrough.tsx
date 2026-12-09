@@ -1125,7 +1125,7 @@ export default function PlayThrough({
             <p className={styles.next}>
               <span className={styles.muted}>Next, the line most players go into from here:</span>{' '}
               <button type="button" className={styles.nextLink} onClick={() => next.onGo(side)}>
-                {next.name} ({next.move}) →
+                {next.name.endsWith(next.move) ? next.name : `${next.name} (${next.move})`} →
               </button>
             </p>
           )}

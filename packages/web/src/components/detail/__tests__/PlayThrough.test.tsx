@@ -633,6 +633,26 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.getByText(/Right\. .* replied/)).toBeTruthy();
   });
 
+  // Cold tester (round 2, night 1): a keyboard user could not make a move at
+  // all. A move can be typed instead, in the notation the panel uses.
+  it('takes a typed move from the keyboard', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    const box = screen.getByLabelText('Type your move');
+    fireEvent.change(box, { target: { value: 'e5' } });
+    fireEvent.submit(box);
+    expect(screen.getByText("e5 isn't this line. Have another go.")).toBeTruthy();
+    fireEvent.change(box, { target: { value: 'Ke2' } });
+    fireEvent.submit(box);
+    expect(screen.getByText(/Ke2 isn't a legal move here/)).toBeTruthy();
+    fireEvent.change(box, { target: { value: 'c6' } });
+    fireEvent.submit(box);
+    expect((box as HTMLInputElement).value).toBe('');
+    await tick(600);
+    expect(screen.getByText(/Move 2 of 2/)).toBeTruthy();
+  });
+
   it('ends at memory when no puzzles fit the line', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();

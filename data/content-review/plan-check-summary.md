@@ -1,10 +1,10 @@
 # Plan reference check
 
-45 references on 37 of 12377 pages fail the check and show as plain text.
+43 references on 36 of 12377 pages fail the check and show as plain text.
 
-- Plans: 41062, of which 5053 name no move, route, square or piece
-- References by kind: {"move":62003,"square":17591,"piece":17786,"route":9257}
-- References by result: {"now":78212,"on-board":16870,"later":11510,"invalid":45}
+- Plans: 41062, of which 5045 name no move, route, square or piece
+- References by kind: {"move":62218,"square":17612,"piece":17818,"route":9253}
+- References by result: {"now":78396,"on-board":16902,"later":11560,"invalid":43}
 
 ## Most viewed flagged pages (views from 2026-12-02.json)
 
@@ -69,8 +69,7 @@
   - `dxc4`: No piece can play dxc4 here, now or after the plan's earlier moves
 - **D35 QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Ne4** (0 views)
   - `e4`: No piece can play e4 here, now or after the plan's earlier moves
-- **D37 Queen's Gambit Declined: Harrwitz Attack** (0 views)
-  - `dxc5`: No piece can play dxc5 here, now or after the plan's earlier moves
-  - `Bxc5`: No piece can play Bxc5 here, now or after the plan's earlier moves
 - **D41 QGD: Semi-Tarrasch, 6.e4, Main Line** (0 views)
   - `c5`: No piece can play c5 here, now or after the plan's earlier moves
+- **D76 Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.e3 e5** (0 views)
+  - `c4-c5`: One step of c4-c5 can't be played here

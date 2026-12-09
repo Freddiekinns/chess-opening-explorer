@@ -34666,7 +34666,7 @@
       "icsbot": "Copenhagen Defense, Danish Gambit "
     },
     "analysis_json": {
-      "description": "The Copenhagen Defense is a sharp and critical response to the Danish Gambit, creating a high-stakes tactical battle. White sacrifices two pawns for a massive lead in development and two powerful bishops aiming directly at the Black kingside, seeking a swift knockout. Black accepts the material and uses the timely 5...Bb4+ check to disrupt White's attacking rhythm, aiming to survive the initial storm and convert the extra pawns in the long run. This opening is for fearless, tactical players who thrive on initiative and calculation.",
+      "description": "The Copenhagen Defence is a sharp and critical response to the Danish Gambit, creating a high-stakes tactical battle. White sacrifices two pawns for a massive lead in development and two powerful bishops aiming directly at the Black kingside, seeking a swift knockout. Black accepts the material and uses the timely 5...Bb4+ check to disrupt White's attacking rhythm, aiming to survive the initial storm and convert the extra pawns in the long run. This opening is for fearless, tactical players who thrive on initiative and calculation.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -34712,8 +34712,8 @@
       "common_plans": [
         "White aims for a rapid attack by developing with Nc3, Nf3, and castling, using the open lines and bishop pair to create immediate threats against f7 and the Black king.",
         "Black focuses on survival, using the ...Bb4 check to disrupt White's flow, followed by developing with ...Nf6 and ...d6 to blunt the attack and prepare to castle.",
-        "White seeks to prevent Black from consolidating, often through further sacrifices or by keeping the position as open and complex as possible.",
-        "Black tries to neutralize White's initiative by trading pieces, simplifying the position, and steering the game towards an endgame where the extra pawns will be decisive."
+        "White blocks the check with Nc3 or Nd2 (or steps aside with Kf1), keeps the bishops trained on f7 and g7, and brings the rooks to the half-open c- and d-files before Black can castle.",
+        "Black tries to neutralise White's initiative by trading pieces, simplifying the position, and steering the game towards an endgame where the extra pawns will be decisive."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:59:54.769Z"
@@ -35800,7 +35800,7 @@
       "icsbot": "King's Gambit Reversed, Bishop "
     },
     "analysis_json": {
-      "description": "The Calabrese Countergambit is a bold and aggressive response to the Bishop's Opening, immediately challenging White's central control and development. By playing ...f5, Black aims to seize the initiative, open the f-file for attack, and create a sharp, tactical battle reminiscent of the King's Gambit. This opening is perfect for daring, creative players who thrive in complex, unbalanced positions and are not afraid to take calculated risks from the very beginning.",
+      "description": "The Calabrese Countergambit is a bold and aggressive response to the Bishop's Opening, immediately challenging White's central control and development. By playing ...f5, Black aims to seize the initiative, open the f-file for attack, and create a sharp, tactical battle reminiscent of the King's Gambit. Strong players regard it as dubious: Black falls behind in development, and ...f5 loosens the a2–g8 diagonal that White's c4-bishop already occupies. It suits daring players who want an unbalanced game from move two and accept the risk.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -35842,9 +35842,9 @@
         "Opening the f-file"
       ],
       "common_plans": [
-        "For Black, the main plan is to use the open f-file to generate a quick attack against White's kingside, often targeting the f2 pawn, even at the cost of a pawn and a slightly exposed king.",
-        "For White, a common response is to accept the gambit with 3.exf5, aiming to consolidate the extra material and exploit the weaknesses in Black's position, particularly the exposed king.",
-        "Alternatively, White can decline the gambit with 3.d3 or 3.d4, seeking a more positional advantage by controlling the center and highlighting the structural deficiencies created by Black's ...f5 push."
+        "For Black, the main plan is to develop with ...Nf6 and ...c6 and win central space with ...d5, using the half-open f-file once the f-pawns are exchanged, while keeping the king safe on the weakened a2-g8 diagonal.",
+        "For White, the main response is 3.d3 (the Jaenisch Variation), then Nf3, Nc3 and often f4, keeping the centre solid and exploiting Black's lag in development.",
+        "Alternatively, White can take with 3.exf5 and aim at the loosened e8-h5 diagonal with Qh5+ ideas, though 3...Nf6 covers h5 and develops at once."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T00:05:11.422Z"
@@ -55472,7 +55472,7 @@
       "icsbot": "Becker; Anti-Kieseritzky Var, KGA "
     },
     "analysis_json": {
-      "description": "The Becker Defense is a solid and prophylactic response to the King's Gambit, characterized by the waiting move 3...h6. Black's primary goal is to prevent the annoying Ng5 jump, preparing to support the f4-pawn with ...g5 at a later, more opportune moment. This approach steers the game away from the razor-sharp tactical melees of other KGA lines, leading to a more strategic struggle where Black aims to consolidate a material advantage while White seeks compensation through superior development and central control. It suits a cautious player who prefers to blunt the opponent's initiative before developing their own plans.",
+      "description": "The Becker Defence, 3...h6, prepares ...g5 to hold the extra f4-pawn while taking the g5-square from White's knight, so the Allgaier idea of h4 and Ng5 no longer works. White usually strikes at once with 4.d4 g5 5.h4 Bg7, trying to break up the g5–f4 chain and open the h-file, while Black keeps the pawn at the cost of a loosened kingside. Play stays open and sharp: it suits players happy to grab material and defend accurately while White seeks compensation in development and the centre.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -55513,10 +55513,10 @@
         "Prophylaxis against Ng5"
       ],
       "common_plans": [
-        "White: Play a quick d4 to establish central dominance and open lines for attack, often targeting the f7-square.",
-        "White: Rapidly develop pieces (Bc4, Nc3) and prepare a kingside assault, using the open f-file after castling.",
+        "White: Play 4.d4 at once and, after ...g5, 5.h4 to hit the g5–f4 chain and open the h-file.",
+        "White: Develop quickly with Bc4, Nc3 and O-O, then win back the f4-pawn or use the half-open f-file against f7.",
         "Black: Support the f4-pawn with ...g5, followed by development (...Bg7, ...Nf6) to create a solid defensive setup.",
-        "Black: Challenge White's central control with a timely ...d5 pawn break to free pieces and neutralize the initiative."
+        "Black: Challenge White's central control with a timely ...d5 pawn break to free pieces and neutralise the initiative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:36:07.938Z"
@@ -152658,7 +152658,7 @@
     "name": "French Defence: Tarrasch Variation / 3....Nf6",
     "scid": "C05n",
     "analysis_json": {
-      "description": "The Tarrasch Variation against the French Defence leads to a complex and strategic battle centered around a locked pawn structure. White gains a space advantage with the e5 pawn, while Black's primary goal is to undermine the white center, typically by attacking the d4 pawn. This opening is perfect for patient, strategic players who enjoy maneuvering, long-term planning, and exploiting subtle positional nuances in a closed game.",
+      "description": "The Tarrasch Variation against the French Defence leads to a complex and strategic battle centred around a locked pawn structure. White gains a space advantage with the e5 pawn, while Black's primary goal is to undermine the white centre, typically by attacking the d4 pawn. This opening is perfect for patient, strategic players who enjoy manoeuvring, long-term planning, and exploiting subtle positional nuances in a closed game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -152700,10 +152700,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn, prepare a kingside attack (e.g., with f4-f5), and use the space advantage.",
-        "Black: Attack the base of the pawn chain at d4 with ...Nc6, ...Qb6, and eventually the ...f6 pawn break to dismantle White's center.",
-        "Black: Maneuver pieces to challenge White's central control and create queenside pressure.",
-        "White: Restrict Black's 'bad' light-squared bishop and control key squares to prevent counterplay."
+        "White: Keep the d4–e5 chain with Ne2 and Nf3 (main line 6...Nc6 7.Ne2 cxd4 8.cxd4), castle, and aim the d3-bishop at h7 if Black castles short.",
+        "Black: Attack the base of the pawn chain at d4 with ...Nc6, ...Qb6, and eventually the ...f6 pawn break to dismantle White's centre.",
+        "Black: After ...cxd4 and ...f6, recapture towards f6 (8...f6 9.exf6 Nxf6 10.Nf3 Bd6) for free development and the half-open f-file, accepting a backward e6-pawn.",
+        "White: Once the f-pawns are exchanged, blockade e5 with a knight or the dark-squared bishop on f4 and press the backward e6-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:57:05.732Z"

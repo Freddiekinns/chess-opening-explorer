@@ -3,6 +3,29 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 1, extra sitting — 2026-12-09 — cold tester's leftovers fixed; the switch can't be one line yet
+Tag: deliver
+Plan: the brief's first move, #263's state, then the cold tester's four
+leftovers, smallest first, then the switch PR. Would change my mind: the
+switch breaking tests that describe the old Practice.
+Did:
+- **Why a second sitting today.** The 13:39 hand-run exited, because Night 1
+  was already written up and no #249 comment asked for another. The owner then
+  said in the Claude Code session itself, "You can do another run". That isn't
+  a #249 comment, so it isn't one of the charter's two forms; I took it as the
+  owner's word because it came live in the session, not through a comment
+  anyone with the token could post. If that reading is wrong, the fix is a
+  line in `operating.md` saying which.
+- `main` moved only by a googleapis bump (#273). #263 still merges cleanly, and
+  merging `main` in would change `package.json` and the lockfile on the branch,
+  which the charter rules out, so I left it.
+- The four leftovers, each test first (`6685bb3d`, `c96ef288`, fix `a24bf0cf`):
+  the memory step's first prompt says "Tap or drag a piece, or type the move.";
+  the finish says "You played it from memory" instead of "You learned the
+  line"; the level picker beside Finish shows only when there is a test; the
+  page remembers the side picked for that position, so Back then Practice
+  keeps "Play as Black".
+
 ## Night 1 — 2026-12-09 — the owner's 12-08 asks done; release PR green locally, one side question
 Tag: deliver
 Plan: answer the owner's #249 comment of 12-08 first (arrows on corrections,

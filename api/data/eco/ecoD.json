@@ -2920,7 +2920,7 @@
       "icsbot": "Von Popiel Gambit "
     },
     "analysis_json": {
-      "description": "The von Popiel Gambit is a highly aggressive and tactical variation of the Blackmar-Diemer Gambit where White prioritizes development and pressure over immediate pawn recapture. By playing 4. Bg5, White pins the f6-knight, aiming to create immediate threats and launch a fierce kingside attack, often at the cost of material. This opening is ideal for daring, tactical players who thrive on seizing the initiative and navigating sharp, imbalanced positions from the very first moves.",
+      "description": "The von Popiel Gambit is an aggressive sideline of the Blackmar-Diemer Gambit. Instead of the main-line f3, White plays 4.Bg5, developing a piece and putting pressure on the f6-knight, the defender of the e4-pawn: if that knight is exchanged with Bxf6, White can often win the pawn back with Nxe4. Black can keep the extra pawn with ...Bf5 or ...Nbd7, or question the bishop with ...h6, and White plays for quick development and attacking chances. It suits daring players who like to seize the initiative and are happy with sharp, imbalanced positions.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -2965,8 +2965,8 @@
       ],
       "common_plans": [
         "White: Castle queenside, play f3 followed by a g4-h4 pawn storm to open lines against the Black king.",
-        "White: Maintain the pin on f6 to create tactical complications and restrict Black's development.",
-        "Black: Challenge the pin with ...Nbd7 or ...Bf5, aiming to trade pieces and relieve pressure.",
+        "White: Use the pressure on the f6-knight, which guards the e4-pawn: Bxf6 followed by Nxe4 regains the pawn, while f3 offers more material for open lines.",
+        "Black: Hold the e4-pawn with ...Bf5 or ...Nbd7, or ask the bishop a question with ...h6, aiming to trade pieces and relieve the pressure.",
         "Black: Consolidate the extra pawn, complete development, and counterattack against White's potentially overextended position or exposed king."
       ],
       "version": "1.0",
@@ -3619,7 +3619,7 @@
     "name": "Blackmar-Diemer: von Popiel Attack",
     "scid": "D00t",
     "analysis_json": {
-      "description": "The von Popiel Attack is a sharp and aggressive line within the Blackmar-Diemer Gambit. Instead of immediately recapturing with 4.f3, White develops with 4.Bg5, pinning the f6-knight and prioritizing rapid development and initiative over material. This opening is perfect for attacking players who thrive in open, tactical positions and enjoy seizing the initiative from the very first moves.",
+      "description": "The von Popiel Attack is a sharp and aggressive line within the Blackmar-Diemer Gambit. Instead of the main-line 4.f3, White develops with 4.Bg5, putting pressure on the f6-knight, which defends the e4-pawn, and prioritising rapid development and initiative over material. This opening is perfect for attacking players who thrive in open, tactical positions and enjoy seizing the initiative from the very first moves.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -3660,7 +3660,7 @@
       ],
       "common_plans": [
         "White plans to recapture on e4, develop pieces aggressively towards the kingside, and often castle queenside to launch an attack.",
-        "Black aims to consolidate the extra pawn, neutralize White's initiative through careful defense and exchanges, and exploit White's potential overextension."
+        "Black aims to consolidate the extra pawn, neutralise White's initiative through careful defence and exchanges, and exploit White's potential overextension."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:16:25.343Z"
@@ -4834,7 +4834,7 @@
       "icsbot": "Irish Gambit, QP "
     },
     "analysis_json": {
-      "description": "The Irish Gambit is a sharp and provocative response to the Chigorin Variation, where Black immediately challenges White's central control with 2...c5. This opening leads to a tactical battle where Black sacrifices a pawn to seize the initiative, disrupt White's development, and create immediate threats. It is best suited for aggressive, risk-taking players who thrive in complex, unbalanced positions and enjoy fighting from the very first moves.",
+      "description": "The Irish Gambit is a rare and provocative reply to 2.Nc3, in which Black strikes at d4 at once with 2...c5. It exploits the fact that the c3-knight blocks White's c-pawn, so White cannot support d4 with c3. The line is little explored: after 3.dxc5 Black can push ...d4 to gain space and drive the c3-knight away, or develop quickly with ...e6 and ...Nf6 and try to regain the pawn, while 3.e4 opens the centre at once. It suits players who like unbalanced positions and are willing to give up a pawn for activity.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -4875,10 +4875,10 @@
         "Development vs. Material"
       ],
       "common_plans": [
-        "White: Accept the gambit with dxc5, consolidate the extra pawn, and neutralize Black's initiative before it becomes dangerous.",
+        "White: Accept the gambit with dxc5, consolidate the extra pawn, and neutralise Black's initiative before it becomes dangerous.",
         "Black: After dxc5, develop rapidly with moves like ...e6 and ...Nf6 to create threats and regain the pawn or generate a lasting attack.",
         "White: Trade pieces to simplify the position and transition into a winning endgame with an extra pawn.",
-        "Black: Use open lines and active pieces to target weaknesses in White's position, often aiming for a kingside attack."
+        "Black: After dxc5, gain space with ...d4 to drive the c3-knight away, then use the time and the active pieces to win the c5-pawn back."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:23:03.903Z"
@@ -89778,10 +89778,10 @@
         "Rapid piece development"
       ],
       "common_plans": [
-        "Black: Maintain pressure on the c3 knight, often followed by ...dxc4 to disrupt White's center and create active piece play.",
-        "White: Break the pin with moves like Qc2 or a3, complete development, and aim to establish a strong pawn center, often with a timely e2-e4 push.",
-        "White: Often plays cxd5 to clarify the central tension, aiming to exploit a potential structural advantage against Black's isolated or hanging pawns.",
-        "Black: Create counterplay against White's center and queenside, sometimes sacrificing a pawn for long-term initiative and attacking chances."
+        "Black: Maintain pressure on the c3 knight, often followed by ...dxc4 to disrupt White's centre and create active piece play.",
+        "White: Break the pin with moves like Qc2 or a3, complete development, and aim to establish a strong pawn centre, often with a timely e2-e4 push.",
+        "White: Often plays cxd5 to fix a Carlsbad pawn structure after ...exd5, then aims for a minority attack on the queenside or a central expansion with e3, Bd3 and Nge2.",
+        "Black: Create counterplay against White's centre and queenside, sometimes sacrificing a pawn for long-term initiative and attacking chances."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:25:41.878Z"

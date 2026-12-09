@@ -58,10 +58,17 @@ const RepertoirePage: React.FC = () => {
           <ul className={styles.list}>
             {repertoire.map((entry) => (
               <li key={entry.fen} className={styles.item}>
-                <Link to={`/opening/${encodeURIComponent(entry.fen)}`} className={styles.itemLink}>
+                <div className={styles.itemLink}>
                   <MiniBoard fen={entry.fen} size={72} />
                   <span className={styles.itemInfo}>
-                    <h3 className={styles.itemName}>{entry.name}</h3>
+                    <h3 className={styles.itemName}>
+                      <Link
+                        to={`/opening/${encodeURIComponent(entry.fen)}`}
+                        className="stretched-link"
+                      >
+                        {entry.name}
+                      </Link>
+                    </h3>
                     <span className={styles.itemMeta}>
                       {entry.complexity && (
                         <span
@@ -87,7 +94,7 @@ const RepertoirePage: React.FC = () => {
                       })
                     }
                   />
-                </Link>
+                </div>
               </li>
             ))}
           </ul>

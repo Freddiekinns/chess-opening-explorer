@@ -213,14 +213,17 @@
 }
 
 .matchBadgeVariation {
-  border-color: var(--accent-a30);
-  background: var(--accent-a6);
+  border-color: var(--border-hover);
+  background: var(--border-default);
   color: var(--color-text-secondary);
 }
 
 /* Show more button — matches StudiesGallery */
 .showMoreButton {
   align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
   padding: var(--space-2) var(--space-6);
   background: var(--border-subtle);
   border: 1px solid var(--border-default);

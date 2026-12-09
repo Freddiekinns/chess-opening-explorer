@@ -28,6 +28,7 @@
 }
 
 .sectionLabel {
+  margin-top: 0;
   font-family: var(--font-family-headline);
   font-size: var(--text-md);
   font-weight: var(--font-weight-extrabold);
@@ -112,7 +113,7 @@
 .breadcrumbCurrent {
   font-size: var(--text-sm);
   font-weight: var(--font-weight-semibold);
-  color: var(--color-brand-orange, #e85d04);
+  color: var(--color-text-primary);
 }
 
 /* ── Continuation rows ── */
@@ -279,7 +280,7 @@
   display: block;
   height: 100%;
   border-radius: 2px;
-  background: linear-gradient(90deg, var(--color-brand-orange, #e85d04), #ff9d4d);
+  background: var(--color-text-muted);
   transition: width 400ms ease-out;
   min-width: 2px;
 }

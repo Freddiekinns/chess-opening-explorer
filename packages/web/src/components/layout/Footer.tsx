@@ -10,7 +10,7 @@ export const Footer: React.FC = () => {
       <div className={styles.meta}>
         <span className={styles.copyright}>&copy; 2026 Opening Book &middot; MIT License</span>
         <a href={KOFI_URL} className={styles.support} target="_blank" rel="noopener noreferrer">
-          Support Opening Book &#9749;
+          Support Opening Book
         </a>
         <a
           href="https://forms.gle/3DfV8NpbhapzyTi26"

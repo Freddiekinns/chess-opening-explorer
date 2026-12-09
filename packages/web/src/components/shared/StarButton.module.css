@@ -1,4 +1,7 @@
 .starButton {
+  /* Above a card's .stretched-link overlay, so the star stays clickable. */
+  position: relative;
+  z-index: 2;
   background: none;
   border: none;
   cursor: pointer;

@@ -170,7 +170,7 @@ export const PGNInputModal: React.FC<PGNInputModalProps> = ({
             onClick={handleFindOpening}
             disabled={!canSearch || isSearching}
           >
-            {isSearching ? 'Searching...' : 'Find Opening'}
+            {isSearching ? 'Searching...' : 'Find opening'}
           </button>
 
           {result && (

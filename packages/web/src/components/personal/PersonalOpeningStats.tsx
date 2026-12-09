@@ -680,7 +680,7 @@ export const PersonalOpeningStats: React.FC<{
                     <div className={`${styles.cardLabel} ${styles.cardLabelAccent}`}>
                       This analysis
                     </div>
-                    <h3 className={styles.cardTitle}>Your record</h3>
+                    <h3 className={styles.cardTitle}>{sample ? 'Record' : 'Your record'}</h3>
                     {recordStats}
                   </div>
 

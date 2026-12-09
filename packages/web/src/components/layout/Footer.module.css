@@ -12,8 +12,7 @@
   font-family: var(--font-family-headline);
   font-size: var(--text-sm);
   font-weight: var(--font-weight-extrabold);
-  color: var(--color-brand-orange);
-  opacity: 0.5;
+  color: var(--color-text-muted);
   letter-spacing: var(--letter-spacing-tight);
   flex-shrink: 0;
 }
@@ -27,7 +26,7 @@
 }
 
 .copyright {
-  font-size: var(--text-3xs);
+  font-size: var(--text-xs);
   color: var(--color-text-muted);
   letter-spacing: var(--letter-spacing-wide);
   white-space: nowrap;
@@ -35,7 +34,7 @@
 
 .contribute,
 .support {
-  font-size: var(--text-3xs);
+  font-size: var(--text-xs);
   color: var(--color-text-muted);
   letter-spacing: var(--letter-spacing-wide);
   text-decoration: none;

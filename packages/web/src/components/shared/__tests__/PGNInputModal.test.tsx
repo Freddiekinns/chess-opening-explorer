@@ -72,7 +72,7 @@ describe('PGNInputModal Component', () => {
       expect(textarea).toHaveAttribute('placeholder', '1. e4 e5 2. Nf3 Nc6 3. Bc4...');
     });
 
-    it('should render Find Opening button', () => {
+    it('should render Find opening button', () => {
       render(<PGNInputModal {...defaultProps} />);
 
       expect(screen.getByRole('button', { name: /find opening/i })).toBeInTheDocument();

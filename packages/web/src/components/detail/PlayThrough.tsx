@@ -227,6 +227,7 @@ export default function PlayThrough({
   // Escape closes, and a phone's tab bar steps aside while practising
   // (BottomTabBar.module.css) so it does not cover the step's button.
   const dialogRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLElement>(null);
   const closeRef = useRef(close);
   closeRef.current = close;
   useEffect(() => {
@@ -791,7 +792,12 @@ export default function PlayThrough({
   );
 
   const panel = (
-    <section className={styles.panel} aria-live={playing ? 'off' : 'polite'}>
+    <section
+      ref={panelRef}
+      tabIndex={-1}
+      className={styles.panel}
+      aria-live={playing ? 'off' : 'polite'}
+    >
       {stage === 'watch' && (
         <>
           {!bands && <p className={styles.muted}>Loading what players at your level play…</p>}
@@ -1078,6 +1084,15 @@ export default function PlayThrough({
     }, 50);
     return () => clearTimeout(t);
   }, [stage, paused, bands, pIndex, bIndex, playing]);
+
+  // Pressing a step's button usually removes it, which dropped keyboard focus to
+  // the body (cold tester, night 1). The panel takes it instead, so Tab goes on
+  // to the next step's buttons rather than through the board's pieces.
+  useEffect(() => {
+    const a = document.activeElement;
+    if (a && a !== document.body && document.contains(a)) return;
+    panelRef.current?.focus({ preventScroll: true });
+  });
 
   const STEPS = [
     ['watch', 'Watch'],

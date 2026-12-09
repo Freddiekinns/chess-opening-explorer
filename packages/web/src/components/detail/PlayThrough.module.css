@@ -126,6 +126,10 @@
   line-height: 1.5;
 }
 
+.panel:focus {
+  outline: none;
+}
+
 .panel p {
   margin: 0 0 8px;
 }

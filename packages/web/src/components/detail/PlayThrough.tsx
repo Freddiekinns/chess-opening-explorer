@@ -41,6 +41,8 @@ type Branch = {
 const FILE_LEVELS = ['u1400', '1400', '1800', '2200'];
 const PICKABLE = BANDS.filter((b) => FILE_LEVELS.includes(b.id));
 const STEP_MS = 900;
+// The test's puzzles; the server sends more, from other levels, to drill on after.
+const TEST_PUZZLES = 3;
 // --color-annotation (simplified.css): react-chessboard draws arrows in SVG and
 // needs a colour value, not a var().
 const ANSWER_COLOUR = '#9bb26a';
@@ -423,8 +425,11 @@ export default function PlayThrough({
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [puzzleSet, fen, fileLevel]);
-  // Only puzzles the learner's side solves.
-  const puzzles = puzzleSet?.[side] ?? [];
+  // Only puzzles the learner's side solves: the test's three, then more on request.
+  const allPuzzles = puzzleSet?.[side] ?? [];
+  const [pLimit, setPLimit] = useState(TEST_PUZZLES);
+  const puzzles = allPuzzles.slice(0, pLimit);
+  const morePuzzles = Math.min(TEST_PUZZLES, allPuzzles.length - puzzles.length);
   const [pIndex, setPIndex] = useState(0);
   const [pStep, setPStep] = useState(0); // index into puzzle.moves already played
   const [pNote, setPNote] = useState<string | null>(null);
@@ -463,11 +468,20 @@ export default function PlayThrough({
   const startPuzzles = () => {
     if (puzzles.length === 0) return setStage('done');
     setStage('puzzles');
+    setPLimit(TEST_PUZZLES);
     setPIndex(0);
     setPStep(0);
     setPNote(null);
     setPMisses(0);
     setSolved(0);
+  };
+  const drillMore = () => {
+    setStage('puzzles');
+    setPIndex(puzzles.length);
+    setPLimit((l) => l + TEST_PUZZLES);
+    setPStep(0);
+    setPNote(null);
+    setPMisses(0);
   };
   // "3. Test yourself" tapped before the test has loaded starts it on arrival.
   const [wantTest, setWantTest] = useState(false);
@@ -713,6 +727,25 @@ export default function PlayThrough({
   ].filter(Boolean) as string[];
   const doneSummary = doneParts.join(', ').replace(/^./, (c) => c.toUpperCase());
 
+  // Also just before the test, whose surprises and puzzles are per level (owner, #249).
+  const levelPicker = onBandChange && (
+    <label className={styles.level}>
+      Your level
+      <select
+        value={level}
+        onChange={(e) => onBandChange(e.target.value as BandId)}
+        aria-label="Your level"
+      >
+        {!FILE_LEVELS.includes(level) && <option value={level}>{levelText}</option>}
+        {PICKABLE.map((b) => (
+          <option key={b.id} value={b.id}>
+            {b.label} ({b.range})
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+
   const panel = (
     <section className={styles.panel} aria-live={playing ? 'off' : 'polite'}>
       {stage === 'watch' && (
@@ -724,23 +757,7 @@ export default function PlayThrough({
                 We&apos;ll play the line through as <strong>{sideName(side)}</strong>, pausing
                 wherever players at <strong>{levelText}</strong> tend to go different ways.
               </p>
-              {onBandChange && (
-                <label className={styles.level}>
-                  Your level
-                  <select
-                    value={level}
-                    onChange={(e) => onBandChange(e.target.value as BandId)}
-                    aria-label="Your level"
-                  >
-                    {!FILE_LEVELS.includes(level) && <option value={level}>{levelText}</option>}
-                    {PICKABLE.map((b) => (
-                      <option key={b.id} value={b.id}>
-                        {b.label} ({b.range})
-                      </option>
-                    ))}
-                  </select>
-                </label>
-              )}
+              {levelPicker}
               <div className={styles.row}>
                 <button type="button" className={styles.primary} onClick={restartWatch}>
                   ▶ Play the line
@@ -856,6 +873,7 @@ export default function PlayThrough({
             </p>
           )}
           {memNote && <p className={styles.note}>{memNote}</p>}
+          {memPly >= moves.length && rewindTo === null && levelPicker}
           {memPly >= moves.length && rewindTo === null && (
             <div className={styles.row}>
               <button
@@ -977,9 +995,14 @@ export default function PlayThrough({
             </p>
           )}
           <div className={styles.row}>
+            {puzzles.length > 0 && morePuzzles > 0 && (
+              <button type="button" className={styles.primary} onClick={drillMore}>
+                {morePuzzles} more {morePuzzles === 1 ? 'puzzle' : 'puzzles'} →
+              </button>
+            )}
             <button
               type="button"
-              className={styles.primary}
+              className={puzzles.length > 0 && morePuzzles > 0 ? styles.ghost : styles.primary}
               onClick={() => {
                 setStage('watch');
                 setPly(0);

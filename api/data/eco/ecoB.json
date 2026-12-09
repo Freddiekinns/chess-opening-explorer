@@ -41711,7 +41711,7 @@
       "chronos": "Caro-Kann: exchange, Rubinstein variation"
     },
     "analysis_json": {
-      "description": "The Rubinstein Variation of the Caro-Kann Exchange is a solid and strategic system where White aims for a slight, enduring edge in a symmetrical pawn structure. The game revolves around clear development, control of the key e5-square, and long-term maneuvering rather than immediate tactical clashes. This opening is perfect for positional players who enjoy accumulating small advantages and appreciate a low-risk, high-understanding approach to the middlegame.",
+      "description": "The Rubinstein Variation of the Caro-Kann Exchange is a solid and strategic system where White aims for a slight, enduring edge in a symmetrical pawn structure. The game revolves around clear development, control of the key e5-square, and long-term manoeuvring rather than immediate tactical clashes. This opening is perfect for positional players who enjoy accumulating small advantages and appreciate a low-risk, high-understanding approach to the middlegame.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -41752,8 +41752,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Complete development (Nf3, O-O, Re1), control e5, and prepare either a kingside expansion (h3, g4) or a queenside minority attack (Rb1, b4).",
-        "Black: Develop solidly with ...e6, ...Be7, ...O-O, challenge White's central control, and create counterplay against d4 and b2, often with ...Qb6."
+        "White: Complete development with Nf3 (or Nd2 and Ngf3) and O-O, meet ...Bg4 with Qb3 to hit the b7-pawn, use the e5-square for a knight, and build kingside pressure with Qc2 behind the d3-bishop, aimed at h7.",
+        "Black: Develop the c8-bishop first, usually with ...Bg4, then ...e6, ...Bd6 or ...Be7 and ...O-O; counterplay comes from ...Qb6 against b2 and d4 and from a minority attack with the a- and b-pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:21:26.274Z"
@@ -50554,10 +50554,10 @@
         "Pawn Break Timing"
       ],
       "common_plans": [
-        "White: Push h5 to cramp Black's kingside, develop with Nf3-Bc4-0-0, and prepare an attack on the h-file, sometimes sacrificing the h-pawn.",
-        "Black: Retreat the bishop to h7, solidify the center with ...e6, develop pieces (...Nd7, ...Ngf6), and seek counterplay with the ...c5 pawn break or queenside expansion.",
-        "White: Control the center, restrict Black's pieces, and exploit any weaknesses created by Black's response to the h-pawn push.",
-        "Black: Neutralize White's kingside initiative, trade pieces to relieve pressure, and aim for a favorable endgame where White's advanced h-pawn can become a weakness."
+        "White: Push h5 to gain space and fix Black's kingside, develop with Nf3 and Bd3 to trade the light-squared bishops, then usually castle queenside, as in the main line 6...h6 7.Nf3 Nd7 8.h5 Bh7 9.Bd3 Bxd3 10.Qxd3.",
+        "Black: Retreat the bishop to h7, solidify the centre with ...e6, develop pieces (...Nd7, ...Ngf6), and seek counterplay with the ...c5 pawn break or queenside expansion.",
+        "White: Control the centre, restrict Black's pieces, and exploit any weaknesses created by Black's response to the h-pawn push.",
+        "Black: Neutralise White's kingside initiative, trade pieces to relieve pressure, and aim for a favourable endgame where White's advanced h-pawn can become a weakness."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:38:48.436Z"
@@ -60691,7 +60691,7 @@
     "name": "Sicilian: Alapin, 2...d5 3.exd5 Qxd5 4.d4 Nc6 5.Nf3",
     "scid": "B22h",
     "analysis_json": {
-      "description": "The Alapin with 2...d5 leads to a classical, open-center game where both sides fight for central control and the initiative. White aims to build a strong pawn center and exploit Black's early queen development, while Black seeks to neutralize White's pressure and create counterplay against the d4-pawn. This opening suits players who enjoy clear strategic plans and are comfortable navigating open positions where piece activity is paramount.",
+      "description": "The Alapin with 2...d5 leads to a classical, open-centre game where both sides fight for central control and the initiative. White aims to build a strong pawn centre and exploit Black's early queen development, while Black seeks to neutralise White's pressure and create counterplay against the d4-pawn. This opening suits players who enjoy clear strategic plans and are comfortable navigating open positions where piece activity is paramount.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -60731,9 +60731,9 @@
         "Pressure against the d4-pawn"
       ],
       "common_plans": [
-        "White: Complete development, often creating an Isolated Queen's Pawn (IQP) to fuel a middlegame attack and control central space.",
-        "Black: Neutralize White's central pressure, often by exchanging on d4, and then blockading and attacking the resulting IQP.",
-        "Both: Fight for control of the open d-file and the critical d5-square."
+        "White: Develop with Be2 and O-O (or Nc3 later to gain time on the queen); after ...cxd4 cxd4 White usually has an isolated d-pawn, which supports active piece play and kingside attacking chances.",
+        "Black: Neutralise White's central pressure, often by exchanging on d4, and then blockading and attacking the resulting IQP.",
+        "Both: Fight over the d4-pawn and the d5-square: Black adds pressure with ...Bg4, ...e6 and ...cxd4, while White keeps d4 supported and aims to use the e5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:48:09.973Z"
@@ -81469,7 +81469,7 @@
     "name": "Sicilian: Accelerated Fianchetto, Modern, 6.Be3 d6",
     "scid": "B34n",
     "analysis_json": {
-      "description": "This variation of the Accelerated Dragon is a flexible and strategically rich system for Black. By playing 6...d6, Black creates a solid central structure, transposing to lines similar to the Classical Dragon but often avoiding the sharpest Yugoslav Attack variations. The game revolves around the classic Sicilian theme of White's central space and potential kingside attack versus Black's pressure on the long diagonal and queenside counterplay, making it ideal for versatile players who are comfortable in both positional and tactical struggles.",
+      "description": "By playing 6...d6, Black gives up the Accelerated Dragon's main trump, the chance to strike with ...d5 in one move, and once ...Nf6 follows the game usually transposes to a Dragon. White can choose f3, Qd2 and long castling for a Yugoslav-style attack, or a quieter set-up with Bc4 or Be2 and short castling. The game revolves around the classic Sicilian theme of White's central space and potential kingside attack versus Black's pressure on the long diagonal and queenside counterplay, making it ideal for versatile players who are comfortable in both positional and tactical struggles.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -81509,8 +81509,8 @@
         "Pressure on the long diagonal"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack with f3, g4, and h4. Play c4 to establish a Maroczy Bind and restrict Black's position. Control the d5-square to prevent Black's central break.",
-        "Black: Exert pressure on the long h8-a1 diagonal with the Bg7. Prepare the ...d5 pawn break to challenge White's center. Create queenside counterplay with moves like ...a6 and ...b5."
+        "White: Choose the set-up: f3, Qd2 and O-O-O followed by h4-h5 and Bh6 to attack the king, or Bc4 or Be2 with short castling for a calmer game; in both cases control the d5-square to hold back Black's central break.",
+        "Black: Exert pressure on the long h8-a1 diagonal with the g7-bishop. Prepare the ...d5 pawn break to challenge White's centre. Create queenside counterplay with moves like ...a6 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:31:50.898Z"

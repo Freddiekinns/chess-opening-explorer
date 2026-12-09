@@ -1,4 +1,13 @@
-import React, { useState, useEffect, useCallback, useRef, useMemo, CSSProperties } from 'react';
+import React, {
+  useState,
+  useEffect,
+  useCallback,
+  useRef,
+  useMemo,
+  CSSProperties,
+  lazy,
+  Suspense,
+} from 'react';
 import { useParams, useLocation, useNavigate, Link } from 'react-router-dom';
 import { Chess, Move, Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
@@ -42,7 +51,12 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
-import PlayThrough from '../components/detail/PlayThrough';
+
+// The play-through is its own chunk (about 7 KB gzipped), so a page view that
+// never practises doesn't pay for it; with the flag on, the page fetches it
+// after render so Practice opens without a wait.
+const loadPlayThrough = () => import('../components/detail/PlayThrough');
+const PlayThrough = lazy(loadPlayThrough);
 
 // Use ChessOpening type from shared
 type Opening = ChessOpening & {
@@ -130,6 +144,9 @@ const OpeningDetailPage: React.FC = () => {
   const labPlayThrough =
     new URLSearchParams(location.search).get('lab') === 'playthrough' ||
     window.location.hostname.endsWith('.vercel.app');
+  useEffect(() => {
+    if (labPlayThrough) void loadPlayThrough();
+  }, [labPlayThrough]);
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -1139,23 +1156,25 @@ const OpeningDetailPage: React.FC = () => {
         <div className="left-column position-explorer">
           {/* Practice takes the page's own board (experiment, Gate C). */}
           {playingThrough ? (
-            <PlayThrough
-              key={opening.fen}
-              name={opening.name}
-              fen={opening.fen}
-              moves={getMovesList()}
-              band={myLevel}
-              onBandChange={(next) => saveMyLevel(next, 'detail')}
-              onClose={closePlayThrough}
-              panelSlot={isMobile ? null : practiceSlot}
-              next={nextLine}
-              initialSide={
-                locationState.playThroughSide === 'white' ||
-                locationState.playThroughSide === 'black'
-                  ? locationState.playThroughSide
-                  : undefined
-              }
-            />
+            <Suspense fallback={null}>
+              <PlayThrough
+                key={opening.fen}
+                name={opening.name}
+                fen={opening.fen}
+                moves={getMovesList()}
+                band={myLevel}
+                onBandChange={(next) => saveMyLevel(next, 'detail')}
+                onClose={closePlayThrough}
+                panelSlot={isMobile ? null : practiceSlot}
+                next={nextLine}
+                initialSide={
+                  locationState.playThroughSide === 'white' ||
+                  locationState.playThroughSide === 'black'
+                    ? locationState.playThroughSide
+                    : undefined
+                }
+              />
+            </Suspense>
           ) : (
             /* Interactive Chessboard with immediate navigation */
             <div className={`chessboard-section ${styles.boardSectionCompact}`}>

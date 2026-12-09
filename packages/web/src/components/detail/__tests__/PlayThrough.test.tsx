@@ -716,8 +716,56 @@ describe('PlayThrough (experiment prototype)', () => {
     drop('d7', 'd5');
     await tick(600);
     fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
-    expect(screen.getByText(/You learned the line\./)).toBeTruthy();
+    expect(screen.getByText(/You played it from memory\./)).toBeTruthy();
     expect(screen.getByText(/We don't have a good test for this line/)).toBeTruthy();
+  });
+
+  // Cold tester, round 2 night 1: the memory step never said how to move.
+  it('tells the learner how to move at the start of the memory step', async () => {
+    const moves = ['e4', 'e5', 'Nf3'];
+    await mount("King's Knight Opening", fensOf(moves)[3], moves);
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    expect(screen.getByText(/Tap or drag a piece, or type the move\./)).toBeTruthy();
+    drop('e2', 'e4');
+    await tick(600);
+    expect(screen.queryByText(/Tap or drag a piece/)).toBeNull();
+  });
+
+  // Cold tester, round 2 night 1: "You learned the line" is a big claim after
+  // three moves; what the learner did was play it from memory.
+  it('says what the learner did rather than that the line is learned', async () => {
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves);
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+    expect(screen.queryByText(/learned the line/)).toBeNull();
+  });
+
+  // Cold tester, round 2 night 1: beside Finish, with no test to change, the
+  // level picker has nothing to act on.
+  it('shows no level picker beside Finish when the line has no test', async () => {
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', vi.fn());
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    expect(screen.getByRole('button', { name: 'Finish' })).toBeTruthy();
+    expect(screen.queryByLabelText('Your level')).toBeNull();
   });
 
   it.each([
@@ -779,6 +827,18 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.getByText(/play the line through as/).textContent).toContain('White');
     fireEvent.click(screen.getByRole('button', { name: /Play as Black instead/ }));
     expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+  });
+
+  // Cold tester, round 2 night 1: reopening after Back forgot "Play as Black",
+  // so the page keeps the side the learner picked.
+  it('tells the page when the learner switches sides', async () => {
+    const moves = ['e4', 'e5', 'Nf3'];
+    const onSideChange = vi.fn();
+    await mount("King's Knight Opening", fensOf(moves)[3], moves, '1400', undefined, {
+      onSideChange,
+    });
+    fireEvent.click(screen.getByRole('button', { name: /Play as Black instead/ }));
+    expect(onSideChange).toHaveBeenLastCalledWith('black');
   });
 
   it('closes on Escape', async () => {
@@ -848,7 +908,7 @@ describe('PlayThrough (experiment prototype)', () => {
     }
     expect(screen.getByText(/Found 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
     expect(screen.getByText('Test done.')).toBeTruthy();
-    expect(screen.queryByText(/learned the line/)).toBeNull();
+    expect(screen.queryByText(/played it from memory/)).toBeNull();
   });
 
   it('offers no test step for a line without one', async () => {

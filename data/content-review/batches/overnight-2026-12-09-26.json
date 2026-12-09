@@ -3,14 +3,26 @@
   "created": "2026-12-09",
   "pages": [
     {
+      "fen": "r1bqkb1r/pppp1Bpp/2n5/4p3/4n3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 0 5",
+      "name": "Four Knights Game: Italian Variation, Noa Gambit",
+      "eco": "C47",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Plan-check follow-up to batch 2026-12-09-25: Plan 3's 'Neg5+' (which needs ...d5 and Nxe4 first) failed the reference check; reworded as knight checks with a jump to g5 once Black plays ...d5."
+    },
+    {
       "fen": "rnbqk1nr/ppppppbp/6p1/8/2BPP3/8/PPP2PPP/RNBQK1NR b KQkq - 2 3",
       "name": "Modern Defense: Bishop Attack",
       "eco": "B06",
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Plan 2 told Black to 'complete the fianchetto' with ...d6 and ...Nf6 when the bishop is already on g7; now ...d6/...Nf6 or ...e6/...Ne7 blunting the c4-bishop. British spellings."
     },
     {
       "fen": "rnbqkbnr/ppp1pppp/8/3p4/7P/8/PPPPPPP1/RNBQKBNR w KQkq - 0 2",
@@ -19,8 +31,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only (centre, favour, capitalise); rest checked and kept."
     },
     {
       "fen": "rnb1kbnr/pp2pppp/2p5/3q4/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 0 4",
@@ -29,8 +42,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only; rest checked and kept."
     },
     {
       "fen": "rnbqkbnr/pp1ppp1p/6p1/2p5/3PP3/2P5/PP3PPP/RNBQKBNR b KQkq - 0 3",
@@ -39,8 +53,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 4 promised White a passed d-pawn that Black's e-pawn stops; now the choice after an early ...d5 between pushing past it (French-like space) and exchanging on d5 for an isolated d-pawn with active pieces. British spellings."
     },
     {
       "fen": "rnbq1rk1/ppp1ppbp/3p1np1/6B1/2PP4/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 6",
@@ -49,8 +64,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 2 had Black 'break the pin' on f6, but the e7-pawn blocks the g5-bishop from d8; now ...h6 to kick the bishop and ...c5 or ...e5. British spellings (Defence)."
     },
     {
       "fen": "r1bqk2r/pppp1ppp/2n2n2/4p3/1b1PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 1 5",
@@ -59,8 +75,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only; rest checked and kept."
     },
     {
       "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/8/2N2N2/PPPPPPPP/R1BQKB1R w KQkq - 2 3",
@@ -69,8 +86,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 1 offered a Colle System, which needs c3 where White's knight stands, and a 'Scotch-like' structure; now Jobava London (Bf4) or Veresov (Bg5) after d4, or e4 prepared by d3 or g3/Bg2. British spellings."
     },
     {
       "fen": "rnbqk2r/pppnbppp/4p3/3pP1B1/3P4/2N5/PPP2PPP/R2QKBNR w KQkq - 1 6",
@@ -79,8 +97,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 3 said White plays for light-square control after Bxe7; with the dark-squared bishops gone it is the dark squares. Now 6.Bxe7 Qxe7 with f4 and Nf3 against ...c5 and ...Nc6. British spellings."
     },
     {
       "fen": "r1bqk2r/pppp1Npp/2n2n2/4p3/2B1P3/8/PPPP1bPP/RNBQK2R w KQkq - 0 6",
@@ -89,8 +108,8 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "ok",
+      "notes": "Checked: the overview and plans describe the Traxler sacrifice and its aims correctly; no changes."
     },
     {
       "fen": "rnbqkbnr/1p1p1ppp/p3p3/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
@@ -99,8 +118,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only; rest checked and kept."
     }
   ]
 }

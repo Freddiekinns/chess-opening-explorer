@@ -29,7 +29,10 @@ Log: 12-09, 486 positions where the 2200 move scores ≥4 points better at the
 low band itself, with ≥50 games (`spikes/31`). Stockfish 16, depth 18: the
 2200 move is ≥30 cp better in 223, level in 247, worse in 16. Survives, in
 two kinds: "sounder and scores better" and "scores better at your level".
-Say "better" only where the engine agrees; engine verdicts on the site need
+The critic: popular moves often score below some alternative (1,765 of
+4,538 positions), so part of the gap is who plays the move. With duplicates
+removed, a z-test and the engine, about 142 positions survive. Small, but
+sound. Say "better" only where the engine agrees; engine verdicts on the site need
 a committed data file (an owner ask). Without it, the honest claim is the
 score at your level, which the page already has.
 
@@ -61,16 +64,21 @@ Anything built on band stats reaches under half the landing pages.
 
 **9. Guess before you see.** A Google lander on an opening page, in their
 first ten seconds. Before the stats show, one tap: "What would you play
-here?" Then reveal what your level plays and what scores. Pretesting helps
-recall even when the guess is wrong (Kornell 2009, `research/09`). It joins
+here?" Then reveal what your level plays and what scores. Lab studies with
+word pairs suggest guessing first helps recall, even when wrong (Kornell
+2009, abstract not read; `research/09`). It joins
 ideas 1 and 3 into one page element.
 Rests on: landers being willing to guess before they get their answer.
 Kill: they skip it, or it hides what they came for. Only a prototype tests
 that. Status: `promising`; the first prototype candidate.
 Log: 12-09, the data holds up. The crowd's move is uncertain enough to
 guess (idea 3), and in 486 positions the reveal has a lesson in it (idea 1).
-Reaches 45% of landing pages; the rest would show the guess without a band
-split, or nothing.
+Reaches 45% of named pages at the depths Google lands on (u1400 data); the
+rest would show nothing. The critic: a guess alone is not a study session,
+and the page must ask the learner's level. So the prototype is guess →
+reveal → "practise this line" into the play-through, and the measure is how
+many guessers start practice. The crowd's move is worth learning only as a
+"what you'll meet" fact; the lesson is in the ~142 positions of idea 1.
 
 **10. A calendar reminder instead of an account.** After a practice session:
 "Re-test this on Friday", downloading an `.ics` file. An if-then plan has a

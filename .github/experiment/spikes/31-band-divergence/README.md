@@ -24,6 +24,26 @@ repo root (`engine.js` takes the scratch folder holding `bands.json`).
   better; most of the rest score better for practical reasons (Vienna 3.f4
   scores 60% at the low band, engine −37 cp).
 
+## The critic's corrections (Opus, same night; `c1.js`, `c2.js`)
+
+- **Duplicates:** 12,377 ECO rows are 12,106 unique positions. Deduplicated:
+  4,538 → 4,400; 486 → 467; engine buckets 223/247/16 → 212/239/16.
+- **Placebo:** in 1,765 of the 4,538 positions, *some* other move with 50+
+  low-band games scores ≥4 points above the most played one. A popular move
+  scoring below an alternative is normal, so "the 2200 move scores better"
+  is weaker evidence than it looks; part of it is who plays it.
+- **Sample:** 190 of the 486 have under 200 games on the 2200 move at the low
+  band (SE ~4–5 points). About 274 pass z ≥ 2.6; about **142 unique
+  positions** pass that *and* are ≥30 cp better by the engine. That is the
+  set a feature could honestly use.
+- Holds: the engine sign, the side the score is for, the Scotch numbers
+  (u1400: Nxd4 55% of games, scores 43.7%; Nf6 50.6%), and 484 of 486 are
+  the true u1400 band (median avg rating ~1,220). In the 1800 band the 2200
+  move also scores better in 444 of 479.
+- In the 486 the low-band top move has under half the games in 382 (median
+  38%): "most low-rated players play X" is false; "the most common move" is
+  right.
+
 ## Examples (most played first)
 
 | Position | Low band plays | 2200 plays | Score at low band | Engine |

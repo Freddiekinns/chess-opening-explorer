@@ -41,12 +41,39 @@ function reset() {
  * @returns {{puzzles: {white: object[], black: object[]}, surprises: {side: string, items: object[]} | null}}
  */
 function forPage(fen, level) {
-  const puzzles = load('puzzles', level)?.[fen];
   const surprises = load('surprises', level)?.[fen];
   return {
-    puzzles: { white: puzzles?.white ?? [], black: puzzles?.black ?? [] },
+    puzzles: { white: puzzlesFor(fen, level, 'white'), black: puzzlesFor(fen, level, 'black') },
     surprises: surprises ?? null,
   };
+}
+
+/**
+ * The level's puzzles first, then the other levels' as more to drill on: the
+ * nearest level first, harder before easier. A level's three often share their
+ * solving move (36% at Intermediate; the Najdorf's Black three are two
+ * ...Nxd4 and ...e5 forks), so only the first puzzle for each solving move is
+ * kept. The client tests on the first three and offers the rest.
+ */
+function puzzlesFor(fen, level, side) {
+  const i = LEVELS.indexOf(level);
+  const order = [level];
+  for (let d = 1; d < LEVELS.length; d++) {
+    if (LEVELS[i + d]) order.push(LEVELS[i + d]);
+    if (LEVELS[i - d]) order.push(LEVELS[i - d]);
+  }
+  const ids = new Set();
+  const solves = new Set();
+  const out = [];
+  for (const l of order) {
+    for (const p of load('puzzles', l)?.[fen]?.[side] ?? []) {
+      if (ids.has(p.id) || solves.has(p.moves[1])) continue;
+      ids.add(p.id);
+      solves.add(p.moves[1]);
+      out.push(p);
+    }
+  }
+  return out;
 }
 
 module.exports = { LEVELS, forPage, reset };

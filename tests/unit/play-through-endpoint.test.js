@@ -67,9 +67,14 @@ describe('GET /api/openings/play-through/:fen', () => {
     expect(res.body.data.puzzles.black).toEqual([PUZZLE]);
   });
 
-  test('a page with no entry, or a level whose file is missing, gets empty lists', async () => {
+  test('a level with no entry borrows puzzles from the others; a missing file means no surprises', async () => {
     const res = await get(FRENCH, '2200');
     expect(res.status).toBe(200);
+    expect(res.body.data).toEqual({ puzzles: { white: [], black: [PUZZLE] }, surprises: null });
+  });
+
+  test('a page with no entry at any level gets empty lists', async () => {
+    const res = await get('8/8/8/8/8/8/8/K6k w - - 0 1', '1400');
     expect(res.body.data).toEqual({ puzzles: { white: [], black: [] }, surprises: null });
   });
 

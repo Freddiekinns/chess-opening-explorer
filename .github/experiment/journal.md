@@ -53,9 +53,9 @@ Stopped because: phase 1 is with the owner; phase 2 shouldn't start in an
 afternoon sitting before the owner has seen phase 1.
 Installed in the container: npm ci in the `../rel` worktree; `../sw` borrowed
 its node_modules by symlink, removed before commit. Nothing committed.
-Cost: 16:40–17:25 UTC (13:39 exit run aside), main calls ~75; subagents 4
-(verifier Haiku ~14k, reviewer Sonnet ~55k, critic Opus ~54k); builds 3 (#263,
-#275, this state push).
+Cost: ended 17:20 UTC, start not recorded (13:39 exit run aside), main calls ~75; subagents 4
+(verifier Haiku ~14k, reviewer Sonnet ~55k, critic Opus ~54k); builds 4 (#263,
+#275, two state pushes).
 
 ## Night 1 — 2026-12-09 — the owner's 12-08 asks done; release PR green locally, one side question
 Tag: deliver

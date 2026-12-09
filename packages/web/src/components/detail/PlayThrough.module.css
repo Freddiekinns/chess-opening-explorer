@@ -134,8 +134,17 @@
   color: var(--color-text-secondary);
 }
 
-.note {
-  color: var(--color-text-warning);
+/* A coaching note, not an alert: neutral, with a rule. When it names the move,
+   the rule takes the answer arrow's colour, so the two read as one. */
+.note,
+.noteAnswer {
+  padding-left: 10px;
+  border-left: 2px solid var(--border-default);
+  color: var(--color-text-primary);
+}
+
+.noteAnswer {
+  border-left-color: var(--color-annotation);
 }
 
 .credit {

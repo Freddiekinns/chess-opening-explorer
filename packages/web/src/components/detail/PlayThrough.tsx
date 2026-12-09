@@ -4,6 +4,7 @@ import { Chess, type Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
 import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
 import { trackEvent } from '../../lib/analytics';
+import { useAudio } from '../../hooks/useAudio';
 import styles from './PlayThrough.module.css';
 
 /**
@@ -525,6 +526,19 @@ export default function PlayThrough({
   };
 
   // ── Moves on the board (memory and puzzles) ──
+  // Each move the learner plays is acknowledged: its square tints for a moment,
+  // and a right one clicks like the page's own board (design pass, night 1).
+  const { playAudio } = useAudio();
+  const [flash, setFlash] = useState<{ square: string; right: boolean } | null>(null);
+  useEffect(() => {
+    if (!flash) return;
+    const t = setTimeout(() => setFlash(null), 400);
+    return () => clearTimeout(t);
+  }, [flash]);
+  const mark = (square: string, right: boolean) => {
+    setFlash({ square, right });
+    if (right) playAudio('move');
+  };
   const tryMove = useCallback(
     (from: string, to: string): boolean => {
       if (stage === 'memory') {
@@ -537,12 +551,14 @@ export default function PlayThrough({
           return false;
         }
         if (played.san === moves[memPly]) {
+          mark(to, true);
           setMemPly((p) => p + 1);
           setMisses(0);
           setMemNote(null);
           afterCorrect(memPly);
           return true;
         }
+        mark(to, false);
         const n = misses + 1;
         setMisses(n);
         setPartMissed(true);
@@ -581,6 +597,7 @@ export default function PlayThrough({
           branch.common.includes(played.san) ||
           branch.top.includes(played.san);
         if (found) {
+          mark(to, true);
           setBMove(played.san);
           setBGood((n) => n + 1);
           setBNote(
@@ -590,6 +607,7 @@ export default function PlayThrough({
           );
           return true;
         }
+        mark(to, false);
         const n = bMisses + 1;
         setBMisses(n);
         if (n >= 2) {
@@ -614,11 +632,13 @@ export default function PlayThrough({
         }
         const uci = played.from + played.to + (played.promotion ?? '');
         if (uci === want || uci === want.slice(0, 4) + 'q' || g.isCheckmate()) {
+          mark(to, true);
           setPNote(null);
           setPTries(0);
           setPStep((s) => (g.isCheckmate() ? puzzle.moves.length : s + 1));
           return true;
         }
+        mark(to, false);
         setPMisses((m) => m + 1);
         const n = pTries + 1;
         setPTries(n);
@@ -718,6 +738,13 @@ export default function PlayThrough({
     (stage === 'branches' && bShown && !bDone) ||
     (stage === 'puzzles' && pStep % 2 === 1 && !puzzleDone);
   if (selected && interactive) highlight[selected] = { background: 'var(--accent-a50)' };
+  if (flash) {
+    highlight[flash.square] = {
+      background: flash.right
+        ? 'color-mix(in srgb, var(--color-annotation) 45%, transparent)'
+        : 'color-mix(in srgb, var(--color-perf-loss) 60%, transparent)',
+    };
+  }
 
   // Once a note names the move, the board draws it too (owner, #249, 2026-12-08),
   // in the plans diagram's annotation colour.
@@ -889,7 +916,7 @@ export default function PlayThrough({
               })}
             </p>
           )}
-          {memNote && <p className={styles.note}>{memNote}</p>}
+          {memNote && <p className={answer ? styles.noteAnswer : styles.note}>{memNote}</p>}
           {memPly >= moves.length && rewindTo === null && levelPicker}
           {memPly >= moves.length && rewindTo === null && (
             <div className={styles.row}>
@@ -941,7 +968,9 @@ export default function PlayThrough({
               {!bDone && " What's your move?"}
             </p>
           )}
-          {bNote && <p className={bDone ? undefined : styles.note}>{bNote}</p>}
+          {bNote && (
+            <p className={answer ? styles.noteAnswer : bDone ? undefined : styles.note}>{bNote}</p>
+          )}
           {bDone && (
             <button type="button" className={styles.primary} onClick={nextBranch}>
               {bIndex + 1 < branches.length
@@ -972,7 +1001,7 @@ export default function PlayThrough({
               punish it?
             </p>
           )}
-          {pNote && <p className={styles.note}>{pNote}</p>}
+          {pNote && <p className={answer ? styles.noteAnswer : styles.note}>{pNote}</p>}
           {puzzleDone && (
             <>
               <p>

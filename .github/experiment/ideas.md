@@ -24,9 +24,14 @@ played move under 1400 is not the 2200 move. Show the move the 2200s choose,
 and what it scores at the learner's own level.
 Rests on: the 2200 move also scoring better at low levels, and that not being
 only because stronger players within the band choose it.
-Kill: an engine says the low-band move is as good. Status: `testing`.
+Kill: an engine says the low-band move is as good. Status: `promising`.
 Log: 12-09, 486 positions where the 2200 move scores ≥4 points better at the
-low band itself, with ≥50 games (`spikes/31`). Engine check running.
+low band itself, with ≥50 games (`spikes/31`). Stockfish 16, depth 18: the
+2200 move is ≥30 cp better in 223, level in 247, worse in 16. Survives, in
+two kinds: "sounder and scores better" and "scores better at your level".
+Say "better" only where the engine agrees; engine verdicts on the site need
+a committed data file (an owner ask). Without it, the honest claim is the
+score at your level, which the page already has.
 
 **2. "What you'll face": the three replies to prepare.** A learner choosing or
 checking a line, before their next game. Your opponent's top three replies at
@@ -61,7 +66,11 @@ recall even when the guess is wrong (Kornell 2009, `research/09`). It joins
 ideas 1 and 3 into one page element.
 Rests on: landers being willing to guess before they get their answer.
 Kill: they skip it, or it hides what they came for. Only a prototype tests
-that. Status: `promising`.
+that. Status: `promising`; the first prototype candidate.
+Log: 12-09, the data holds up. The crowd's move is uncertain enough to
+guess (idea 3), and in 486 positions the reveal has a lesson in it (idea 1).
+Reaches 45% of landing pages; the rest would show the guess without a band
+split, or nothing.
 
 **10. A calendar reminder instead of an account.** After a practice session:
 "Re-test this on Friday", downloading an `.ics` file. An if-then plan has a

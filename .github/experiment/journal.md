@@ -3,6 +3,43 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 1, third sitting — 2026-12-09 — question 1 answered: Black's families open as Black
+Tag: deliver
+Plan: the owner answered question 1 in #249 at 17:46 and started this run by
+hand at 17:48. Do that, nothing else: no phase 2 in an afternoon sitting.
+Would change my mind: the family rule losing far more tests than the 182 the
+question guessed.
+Did:
+- **Why a third sitting.** Today's journal already had entries, and no
+  comment asked for a run. A hand start two minutes after an answer reads as
+  "do this now", and the owner's changes come first. Question 3 asks whether
+  that reading should be written down.
+- **The rubric** ([comment](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7560464895)):
+  the name's last telling word still decides; a name with none takes its
+  family's side from `families.json` (`colour_for`), and otherwise White.
+  Test first (`b97a1912`), fix `33eaf8bf` on #263. `BLACK_FAMILIES` is a
+  16-id set in `PlayThrough.tsx`, and a test checks it against `families.json`.
+  The page aggregate already sends `family_id`.
+- **Effect:** 4,799 pages now open as Black (Sicilian 1,298, King's Indian
+  750, Nimzo 378, Slav 356 …). Anti-Sicilians with no telling word (Alapin,
+  Rossolimo) open as Black too: accepted, "doesn't have to be perfect".
+  131 of the 1,134 pages with a test lose it as Black until the surprise files
+  are rebuilt (question 2). "Play as White instead" brings it back.
+- Swap: unchanged. It is one tap on Practice's first screen, beside Play.
+- Checks: PlayThrough suite 48/48, `tsc` clean; test:all, build, format
+  through the Haiku verifier: green (1,288 + 896). Code review (Sonnet): clean.
+Killed / promoted: nothing.
+Decided: a name's own word beats its family, so the Smith-Morra stays White's.
+The tool chain (`pages.js`, `dev-cover.js`, `puzzles.mjs`) keeps the old rule
+until the rebuild is approved.
+Asked / told the owner: #249, done, and questions 2 and 3.
+Next: the owner's answers; phase 2 from an empty `ideas.md` on the next
+scheduled night if phase 1 is still only waiting on the merge.
+Stopped because: the owner's ask is done; the rest waits on the owner.
+Installed in the container: npm ci in the `../rel` worktree. Nothing committed.
+Cost: 17:48–18:35 UTC, main calls ~50; subagents 2 (verifier Haiku ~14k,
+reviewer Sonnet ~52k); builds 2 (#263, state push).
+
 ## Night 1, extra sitting — 2026-12-09 — cold tester's leftovers fixed; the switch can't be one line yet
 Tag: deliver
 Plan: the brief's first move, #263's state, then the cold tester's four

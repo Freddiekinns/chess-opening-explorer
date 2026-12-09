@@ -96,4 +96,14 @@ describe('Practice and the play-through flag', () => {
     expect(screen.queryByRole('region', { name: /Practise/ })).not.toBeInTheDocument();
     expect(screen.getAllByRole('button', { name: /Practice/ }).length).toBeGreaterThan(0);
   });
+
+  // Cold tester (round 2, night 1): closing dropped keyboard focus to the body.
+  test('closing the play-through gives focus back to Practice', async () => {
+    await renderPage('?lab=playthrough');
+    await pressPractice();
+    await act(async () => {
+      navigate(-1);
+    });
+    expect(document.activeElement?.textContent).toContain('Practice');
+  });
 });

@@ -604,6 +604,18 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(squareStyles?.c6?.background).toContain('--color-annotation');
   });
 
+  // Cold tester (round 2, night 1): each step's button goes away when pressed,
+  // and keyboard focus fell to the body every time.
+  it('keeps keyboard focus in the steps when the button pressed goes away', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    const play = screen.getByRole('button', { name: /Play the line/ });
+    play.focus();
+    fireEvent.click(play);
+    await tick(300);
+    expect(document.activeElement).not.toBe(document.body);
+    expect(screen.getByRole('region').contains(document.activeElement)).toBe(true);
+  });
+
   it('ends at memory when no puzzles fit the line', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();

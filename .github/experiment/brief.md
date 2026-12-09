@@ -8,62 +8,52 @@ Rewritten by every run (≤60 lines): the state. The journal is the history.
 (clean slate) doesn't begin until both phase 1 PRs are ready for the owner.
 
 Placement: **D** (practice on the page's own board). #263
-(`feat/exp-play-through-prod`) is the release PR, at `c0b35d7d`, merged with
-`main` on 12-09 and conflict-free. Work in the `../rel` worktree pattern:
+(`feat/exp-play-through-prod`) is the release PR, at `b3db9a60`. The switch
+PR is #275 (`feat/exp-play-through-switch`, draft, base #263's branch: retarget
+to `main` after #263 merges). Work in the `../rel` worktree pattern:
 `git worktree add ../rel origin/feat/exp-play-through-prod`, `npm ci`.
+`main` is one googleapis bump ahead; merging it in touches `package.json` and
+the lockfile, so leave it unless #263 conflicts.
 
 ## First move (next run)
 
-1. Read #263's check runs on its head (REST) if it moved; green at `c0b35d7d`.
-2. Read #249 for the owner's answer to question 1 (the default side).
-3. Open the switch PR: branch `feat/exp-play-through-switch` off #263's head,
-   one line making `labPlayThrough` true, draft, base #263's branch. Say it
-   must be retargeted to `main` after #263 merges.
-4. Then the cold tester's leftovers below, smallest first.
+1. Read #263's and #275's check runs (REST), and #249 and both PRs for the
+   owner's word: question 1, the phone test, anything to change.
+2. If the owner asked for changes, they come first.
+3. Otherwise phase 1 is waiting on the owner (merge, switch). Phase 2 starts
+   only once both PRs are ready, which they are: start it from an empty
+   `ideas.md` on an explore night.
 
 ## Production-ready checklist (charter, phase 1)
 
-- [x] CI green on `c0b35d7d` (12-09): Build, Test E2E, Frontend, Backend,
-      Type Check, Lint, Audit, Coverage; local verifier green too
-- [x] Code review: one Important (the side rule) dropped, nits fixed (12-09)
-- [x] Learner walk at 375×667, 390×844, 768, 1280×800: nothing off screen,
-      no dead end (Najdorf, French Exchange; `skills/learner-walk/`)
-- [x] Accessibility: typed moves, focus order, Escape; contrast AA (min 4.56)
-- [x] Weight: +0.8 KB page chunk; 7.0 KB lazy chunk with the flag; ≤3.4 KB
-      test data per page
-- [x] Analytics: `playthrough_step` per step reached, abandon with stage
-- [x] Docs: scoped `AGENTS.md` (web, api), `tools/play-through/README.md`;
-      memory bank not yet
-- [ ] Switch PR (draft)
-- [ ] The owner has a release candidate to try on a phone, and a message
-
-## Cold tester leftovers (12-09), not yet done
-
-- The memory step doesn't say you can tap, drag or type a move.
-- "Nice work. You learned the line." is a big claim after three moves.
-- The level picker sits beside Finish even when no level has a test.
-- Reopening after Back forgets "Play as Black".
+All eight met by 12-09: CI and local checks green; code review; learner walk
+at four sizes; accessibility (AA, min 4.56); weight (+0.8 KB page, 7.0 KB lazy
+chunk); analytics; docs (memory bank waits for the switch); switch PR #275.
+Also done: the cold tester's four leftovers, and the owner told in #249.
 
 ## Open with the owner
 
 - Question 1: the default side, and rebuilding the surprise files to match.
+- The phone test of #263's preview, then the merge order: #263, retarget
+  #275 to `main`, merge it.
 
 ## Roadmap
 
-- **Doing:** phase 1.
+- **Doing:** phase 1, waiting on the owner.
 - **Next:** phase 2 from an empty `ideas.md`. Seeds: practice joined to the
   page's plans and continuations (the owner, 12-08); the opening as a tree
   from CC0 games (`round-1/spikes/22`, 26, 27); "how do I beat X"; a re-test
-  a few days later.
+  a few days later; retiring the old practice mode after the switch.
 
 ## Counters
 
-- Week of 2026-12-07: explore 0, deliver 1.
+- Week of 2026-12-07: explore 0, deliver 1 (night 1, in two sittings plus
+  an extra one the owner asked for).
 - Phase 2 nights: 0 of 20.
 - Capability asks made: 1 (question 1's data run). Tools or skills built: 1
   (`skills/learner-walk/`, used twice on 12-09).
 
 ## Last result
 
-2026-12-09: the owner's 12-08 asks built into #263; `main` merged in; review
-and cold-test fixes. The 01:00 run was cut off; the owner re-ran it by hand.
+2026-12-09, extra sitting: cold tester's leftovers fixed test first; the
+switch made one constant; switch PR #275 opened; owner told in #249.

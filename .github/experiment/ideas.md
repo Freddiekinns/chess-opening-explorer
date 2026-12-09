@@ -34,7 +34,11 @@ your level cover a median of 79% of games (p25: 71%). So "learn these three"
 is a finite, honest promise on any page.
 Rests on: three answers being few enough to study, and the answers existing
 on the site. Kill: the three replies lead to pages with nothing to learn.
-Status: `untested`.
+Status: `killed` (as a page feature).
+Log: 12-09, only 375 of 4,538 positions (8%) have all three top replies land
+on a named page with stats; 2,639 (58%) have at least one. The answers to
+most replies are off the named tree, so they would come from the live
+explorer (25 req/min). Revive only as part of the tree idea (5).
 
 **3. Daily "guess what they play".** A returning visitor, once a day, for
 30 seconds. Show a position and ask what players at a level play most. The
@@ -43,6 +47,59 @@ Rests on: the answer being uncertain enough to be a game. Kill: the top move
 is obvious. 12-09: the top move has under 50% of games in 61% of positions
 (median 44%), so it is not obvious (`spikes/31`). Next kill: is guessing the
 crowd's move worth learning? Status: `untested`.
+
+**Coverage limit on 1 and 3** (12-09, `spikes/31`): of 8,724 named pages at
+4–15 ply, where Google lands learners, 3,939 (45%) have 300+ games under 1800.
+Anything built on band stats reaches under half the landing pages.
+
+## From outside chess (`research/09`) and learners (`research/08`)
+
+**9. Guess before you see.** A Google lander on an opening page, in their
+first ten seconds. Before the stats show, one tap: "What would you play
+here?" Then reveal what your level plays and what scores. Pretesting helps
+recall even when the guess is wrong (Kornell 2009, `research/09`). It joins
+ideas 1 and 3 into one page element.
+Rests on: landers being willing to guess before they get their answer.
+Kill: they skip it, or it hides what they came for. Only a prototype tests
+that. Status: `promising`.
+
+**10. A calendar reminder instead of an account.** After a practice session:
+"Re-test this on Friday", downloading an `.ics` file. An if-then plan has a
+medium effect on follow-through (Gollwitzer and Sheeran, d=0.65,
+`research/09`). No email, no login. Looks wrong; that's why it is here.
+Kill: nobody taps it (needs analytics). Status: `untested`.
+
+**11. Lines due today, in localStorage.** The home page shows "2 lines due"
+for a returning visitor who practised before. Spacing works (Cepeda 2006),
+but almost no one finishes a review queue (Zwischenzug, `research/08`), so
+it shows at most three, never a backlog. Merges with 7.
+Kill: too few people return for the list to show. About 13% of sessions
+are multi-page; return rate unknown (needs PostHog). Status: `untested`.
+
+**12. "Don't learn this line yet."** A beginner under 1200, landing on a
+deep line. Say honestly how rarely their opponents reach it, and what to
+learn instead (the first branch point). One 1,000-rated learner won more
+with the colour they never studied (`research/08`). Looks wrong for an
+opening site. Round 1 measured a 9+ ply named line is reached in ~1.3% of
+low-rated games. Kill: it sends people away with nothing to do.
+Status: `untested`.
+
+**13. A board a screen reader can use.** Blind and visually impaired
+players: screen readers don't say where the pieces are (ChessBase,
+`research/08`). A text walk of the line ("White knight to f3; the knight
+now attacks e5") and a square-by-square readout. A learner the site doesn't
+serve. Kill: audience too small to find us; the board must stay usable for
+everyone else. Status: `untested`.
+
+**14. Mixed review across openings.** Interleaving beats blocks in maths
+and motor skills (`research/09`). Practise three lines from different
+openings in one session, not one line three times. Looks wrong to a
+learner. Kill: needs several practised lines (accounts or localStorage
+history). Status: `untested`.
+
+**15. Weakest part first.** Keybr drills the letter you miss most. Practice
+restarts at the move you missed last time. Kill: the play-through already
+repeats a slip, so this adds little. Status: `untested`.
 
 ## Seeds carried from the brief
 

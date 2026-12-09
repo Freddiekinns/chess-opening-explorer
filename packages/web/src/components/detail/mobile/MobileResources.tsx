@@ -59,13 +59,15 @@ const AccordionRow: React.FC<AccordionRowProps> = ({
   children,
 }) => (
   <div className={styles.row}>
-    <button type="button" className={styles.rowHeader} aria-expanded={open} onClick={onToggle}>
-      <span className={styles.rowText}>
-        <span className={styles.rowTitle}>{title}</span>
-        <span className={styles.rowSubtitle}>{subtitle}</span>
-      </span>
-      <ChevronDown size={16} className={`${styles.chevron} ${open ? styles.chevronOpen : ''}`} />
-    </button>
+    <h3 className={styles.rowHeading}>
+      <button type="button" className={styles.rowHeader} aria-expanded={open} onClick={onToggle}>
+        <span className={styles.rowText}>
+          <span className={styles.rowTitle}>{title}</span>
+          <span className={styles.rowSubtitle}>{subtitle}</span>
+        </span>
+        <ChevronDown size={16} className={`${styles.chevron} ${open ? styles.chevronOpen : ''}`} />
+      </button>
+    </h3>
     {open && <div className={styles.rowBody}>{children}</div>}
   </div>
 );
@@ -108,7 +110,11 @@ export const MobileResources: React.FC<MobileResourcesProps> = ({
               open={studiesOpen}
               onToggle={() => setStudiesOpen(!studiesOpen)}
             >
-              <StudiesGallery studies={studies} openingName={openingName} />
+              <StudiesGallery
+                studies={studies}
+                openingName={openingName}
+                fromFamily={studyContext?.source === 'family'}
+              />
             </AccordionRow>
           )}
         </div>

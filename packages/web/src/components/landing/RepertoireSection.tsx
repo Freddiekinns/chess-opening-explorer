@@ -64,17 +64,17 @@ export const RepertoireSection: React.FC = () => {
 
       <div className={styles.cardScroller}>
         {repertoire.map((entry) => (
-          <Link
-            key={entry.fen}
-            className={styles.repCard}
-            to={`/opening/${encodeURIComponent(entry.fen)}`}
-          >
+          <div key={entry.fen} className={styles.repCard}>
             <div className={styles.repCardBoard}>
               <MiniBoard fen={entry.fen} size={120} />
             </div>
             <div className={styles.repCardInfo}>
               <div className={styles.repCardHeader}>
-                <h3 className={styles.repCardName}>{entry.name}</h3>
+                <h3 className={styles.repCardName}>
+                  <Link to={`/opening/${encodeURIComponent(entry.fen)}`} className="stretched-link">
+                    {entry.name}
+                  </Link>
+                </h3>
                 <StarButton
                   filled
                   size="sm"
@@ -99,7 +99,7 @@ export const RepertoireSection: React.FC = () => {
               </div>
               <span className={styles.repCardMoves}>{getFirstMovesDisplay(entry.moves)}</span>
             </div>
-          </Link>
+          </div>
         ))}
       </div>
 

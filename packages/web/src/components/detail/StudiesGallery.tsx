@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { ChevronDown } from 'lucide-react';
 import styles from './StudiesGallery.module.css';
 
 // Types matching `courses` in the /api/openings/page/:fen payload (schema v2)
@@ -24,6 +25,8 @@ export interface SearchLinks {
 interface StudiesGalleryProps {
   studies: Study[];
   openingName: string;
+  /** A family shelf: each study's badge describes its match to another position. */
+  fromFamily?: boolean;
 }
 
 const INITIAL_DISPLAY_COUNT = 5;
@@ -33,7 +36,7 @@ const MATCH_REASON_LABELS: Record<Study['match']['reason'], string> = {
   'line-context': 'Explores deeper lines',
 };
 
-const StudyCard: React.FC<{ study: Study }> = ({ study }) => (
+const StudyCard: React.FC<{ study: Study; fromFamily: boolean }> = ({ study, fromFamily }) => (
   <div className={styles.studyCard}>
     <div className={styles.studyInfo}>
       <h4 className={styles.studyTitle}>{study.study_title}</h4>
@@ -46,7 +49,7 @@ const StudyCard: React.FC<{ study: Study }> = ({ study }) => (
         <span className={styles.metaSeparator}>·</span>
         <span className={styles.platformBadge}>{study.platform}</span>
       </div>
-      {study.match && (
+      {study.match && !fromFamily && (
         <span
           className={`${styles.matchBadge} ${
             study.match.reason === 'covers-position' ? styles.matchBadgeVariation : ''
@@ -76,7 +79,11 @@ const StudyCard: React.FC<{ study: Study }> = ({ study }) => (
   </div>
 );
 
-const StudiesGallery: React.FC<StudiesGalleryProps> = ({ studies, openingName: _openingName }) => {
+const StudiesGallery: React.FC<StudiesGalleryProps> = ({
+  studies,
+  openingName: _openingName,
+  fromFamily = false,
+}) => {
   const [showAll, setShowAll] = useState(false);
 
   if (!studies || studies.length === 0) {
@@ -91,13 +98,14 @@ const StudiesGallery: React.FC<StudiesGalleryProps> = ({ studies, openingName: _
     <div className={styles.gallery}>
       <div className={styles.studyList}>
         {displayedStudies.map((study, index) => (
-          <StudyCard key={`${study.study_url}-${index}`} study={study} />
+          <StudyCard key={`${study.study_url}-${index}`} study={study} fromFamily={fromFamily} />
         ))}
       </div>
 
       {hasMore && !showAll && (
         <button className={styles.showMoreButton} onClick={() => setShowAll(true)}>
-          Show {remainingCount} more {remainingCount === 1 ? 'study' : 'studies'} ▾
+          Show {remainingCount} more {remainingCount === 1 ? 'study' : 'studies'}
+          <ChevronDown size={14} aria-hidden="true" />
         </button>
       )}
     </div>

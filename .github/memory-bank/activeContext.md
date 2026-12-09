@@ -1,8 +1,24 @@
 # Active Context
 
-**Date:** 2026-12-04
+**Date:** 2026-12-08
 
-## Current Task: PR #268 — phone breadcrumb links, and plan routes in words
+## Current Task: PR #274 — UX/UI review and polish pass
+
+`polish/ux-review-2026-12`. Removals and corrections only, no new elements.
+
+- Phone Next moves lose the "In White's/Black's plan" tags (`plannedMoves.ts`
+  deleted); family study shelf drops "Covers this variation".
+- Cards and repertoire rows: the name is a `.stretched-link` over the card, so
+  the star `<button>` is no longer inside an `<a>`.
+- One type scale: Overview prose = plans prose (16px, full strength); card
+  titles 18px; section headings in the headline face; all form controls inherit
+  the page font (they were Arial).
+- Orange back to a ribbon. Owner kept it on the title's variation half, and
+  Lichess spellings (Defense/Defence) are never normalised.
+- Left out: duplicate positions (SEO), Irregular Openings shelf pooling,
+  Practice default side, muted greys under 4.5:1 on hover surfaces.
+
+## Previous Task: PR #268 — phone breadcrumb links, and plan routes in words (merged)
 
 Two fixes from two sessions in one PR (`fix/mobile-breadcrumb-links`).
 
@@ -18,15 +34,6 @@ Two fixes from two sessions in one PR (`fix/mobile-breadcrumb-links`).
   at 50. Runbook: `tools/content-review/README.md`.
 - Two sessions shared one checkout here and one switched branches under the
   other. Give a second session its own worktree.
-
-## Previous Task: land the plans work on `main` (#235, merged 2026-12-04)
-
-#235 merged with a merge commit so `overnight/233-plan-references` keeps merging
-`origin/main` cleanly. Merge the routine's draft PR with a merge commit too,
-never squash: `tools/content-review/README.md` → Overnight routine. Monthly
-review #262 conflicts with 228 in four ECO files and `ledger.json`: redo it on
-`main`. Left for issues from the pre-merge review: tag → plan link, faint
-arrows, out-of-turn drawing. Detail: `archive.md` (2026-12-03, 12-04).
 
 Running `plan-check` or `build:vercel` locally rewrites tracked files
 (`plan-check-summary.md`, sitemaps, `family-coverage-report.json`); restore them

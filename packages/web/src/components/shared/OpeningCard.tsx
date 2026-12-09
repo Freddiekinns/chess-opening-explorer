@@ -128,11 +128,11 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
   }
 
   // Card variant (default — desktop grid)
+  // The card is a box, not an <a>: the star is a button, and a button inside
+  // a link is invalid and announced confusingly. The name's link stretches
+  // over the whole card instead (.stretched-link).
   return (
-    <Link
-      to={openingHref}
-      className={`opening-card compact ${showBoard ? 'has-board' : ''} ${className}`}
-    >
+    <div className={`opening-card compact ${showBoard ? 'has-board' : ''} ${className}`}>
       {showBoard && (
         <div className="card-board-wrapper">
           <MiniBoard fen={opening.fen} size={280} className="card-board" />
@@ -143,8 +143,10 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
         {/* 1. Name — dominant, full width */}
         <div className="card-header" data-testid="card-header">
           <h3 className="title-subsection">
-            <span className="card-title-name">{opening.name}</span>
-            {qualifier && <span className="name-qualifier">{qualifier}</span>}
+            <Link to={openingHref} className="stretched-link">
+              <span className="card-title-name">{opening.name}</span>
+              {qualifier && <span className="name-qualifier">{qualifier}</span>}
+            </Link>
           </h3>
           {showStar && (
             <StarButton filled={isStarred} onClick={() => onStarClick?.(opening)} size="sm" />
@@ -172,6 +174,6 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
           <ResultBar stats={gameStats} className="card-winrate" />
         </div>
       </div>
-    </Link>
+    </div>
   );
 };

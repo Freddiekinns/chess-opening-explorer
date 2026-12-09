@@ -14,8 +14,8 @@ export interface SampleReport {
 }
 
 export const SAMPLE_REPORTS: ReadonlyArray<{ id: SampleId; label: string }> = [
-  { id: 'magnus', label: 'Magnus' },
-  { id: 'hikaru', label: 'Hikaru' },
+  { id: 'magnus', label: 'Magnus Carlsen' },
+  { id: 'hikaru', label: 'Hikaru Nakamura' },
 ];
 
 // Explicit map, not a template literal — the bundler can only code-split an

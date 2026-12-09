@@ -42,7 +42,7 @@ describe('sample reports', () => {
     const report = await loadSampleReport('magnus');
     renderComponent();
 
-    await user.click(screen.getByRole('button', { name: 'Magnus' }));
+    await user.click(screen.getByRole('button', { name: 'Magnus Carlsen' }));
 
     await waitFor(() =>
       expect(screen.getAllByRole('heading', { name: report.username }).length).toBeGreaterThan(0)
@@ -57,7 +57,7 @@ describe('sample reports', () => {
     const user = userEvent.setup();
     renderComponent();
 
-    await user.click(screen.getByRole('button', { name: 'Magnus' }));
+    await user.click(screen.getByRole('button', { name: 'Magnus Carlsen' }));
     await waitFor(() => expect(screen.getAllByText(/Sample report/).length).toBeGreaterThan(0));
 
     const keys = Object.keys(sessionStorage);

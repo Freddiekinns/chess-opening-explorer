@@ -462,6 +462,16 @@ export default function PlayThrough({
       : 'white'
     : null;
   const puzzleDone = puzzle ? pStep >= puzzle.moves.length : false;
+  // The opponent's last move in a puzzle, for "Right. Black replied …".
+  const puzzleReply = useMemo(() => {
+    if (!puzzle || pStep < 2) return null;
+    const g = new Chess(puzzle.fen);
+    let san = '';
+    for (const uci of puzzle.moves.slice(0, pStep)) {
+      san = g.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] }).san;
+    }
+    return san;
+  }, [puzzle, pStep]);
 
   useEffect(() => {
     if (stage !== 'puzzles' || !puzzle || puzzleDone) return;
@@ -1001,10 +1011,18 @@ export default function PlayThrough({
               wrong…
             </p>
           )}
-          {!puzzleDone && pStep > 0 && puzzleSide && (
+          {!puzzleDone && pStep === 1 && puzzleSide && (
             <p>
               <strong>Your move as {sideName(puzzleSide)}.</strong> That was a mistake. How do you
               punish it?
+            </p>
+          )}
+          {!puzzleDone && pStep > 1 && pStep % 2 === 1 && puzzleSide && (
+            <p>
+              <strong>
+                Right. {sideName(puzzleSide === 'white' ? 'black' : 'white')} replied {puzzleReply}.
+              </strong>{' '}
+              What&apos;s your next move?
             </p>
           )}
           {pNote && <p className={answer ? styles.noteAnswer : styles.note}>{pNote}</p>}

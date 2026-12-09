@@ -25,8 +25,7 @@ after #263 merges. Work in the `../rel` worktree:
 
 ## Phase 2 in flight
 
-- Production build: none yet (phase 1 waits on the merge).
-- Prototypes: none yet. Next: idea 9.
+- Production build and prototypes: none yet. Next: idea 9.
 - Live ideas: 14 in `ideas.md`. Promising: 1 (~142 positions where the 2200
   move scores better at u1400 and the engine agrees, `spikes/31`) and 9.
   Killed: 2.
@@ -45,8 +44,7 @@ after #263 merges. Work in the `../rel` worktree:
 - **Next:** idea 1's ~142 positions as a feature if question 4 is yes;
   re-test later (7/11) once practice is live; retire the old practice mode
   after #275.
-- **Ideas worth a look:** 10 (`.ics` reminder), 12 ("don't learn this line
-  yet"), 13 (a board a screen reader can use: a learner not served).
+- **Worth a look:** 10 (`.ics` reminder), 12, 13 (screen-reader board).
 
 ## Counters
 

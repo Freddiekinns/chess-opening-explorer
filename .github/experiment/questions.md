@@ -23,6 +23,17 @@ and linking it. Round 1's questions are in
   asking for a run; I took the hand start as the ask and did only question 1.
   Meanwhile: I read a hand run that way, and do only what the owner asked.
 
+- **4. 2026-12-09 — may I build an engine-verdict data file with local
+  Stockfish?** Spike 31: about 142 positions where the 2200 move scores better
+  at u1400 and the engine agrees. Saying "better" on the site needs that
+  verdict committed; building it is a data run (free, minutes). Asked in
+  [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7569197477).
+  Meanwhile: prototypes show scores at each level only, never "better".
+- **5. 2026-12-09 — learners' own words from a local session.** Reddit, the
+  Lichess forum and Chess.com refuse the cloud (`research/08`). Ask: 10–20
+  club-player threads saved into `research/`. Meanwhile: the Hacker News
+  quotes are weighed as thin.
+
 ## Decided
 
 - **2026-12-09 — question 1, the default side (recorded by a run).** The

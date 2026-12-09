@@ -3,16 +3,53 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
-## Night 2 — 2026-12-09 — #263's lint fixed; phase 2 opens (in progress)
+## Night 2 — 2026-12-09 — #263's lint fixed; phase 2's first explore night: 15 ideas, one data lead
 Tag: explore
 Plan: the owner started this run by hand at 23:02 and then wrote "Run" in the
 session, read as the ask for an extra run. First, #263: CI's Lint failed on
-`33eaf8bf` (react-refresh flagged `BLACK_FAMILIES` exported beside the
-component), so the release PR the owner was told is ready was red. Fix that.
-Then phase 2's first explore night: widen with three ways to diverge (learners'
-own words, outside chess, the site's own data), test the kill assumption of the
-two or three best, narrow. Would change my mind: an owner comment asking for
-changes, or the lint fix failing anything else.
+`33eaf8bf`, so the release PR was red. Then phase 2: widen with three ways to
+diverge (learners' own words, outside chess, the site's data), test the kill
+assumption of the best, narrow. Would change my mind: an owner comment asking
+for changes.
+Did:
+- **#263 lint.** `react-refresh/only-export-components` flagged
+  `BLACK_FAMILIES` exported beside the component (web lint allows 0
+  warnings). Moved to `detail/blackFamilies.ts` (`c89c322c`). Lint, tsc,
+  PlayThrough 48/48 locally; CI all green. Merged #263 into #275's branch
+  (`88dd319c`, no force): web 896/896, lint, tsc clean. Lesson: the side
+  sitting's local checks skipped `lint`; run it with format before a push.
+- **Widen.** Research 08 (learners' words, Sonnet): thin. Reddit, Stack
+  Exchange, Lichess and Chess.com refused, so the quotes are mostly Hacker
+  News fragments through a summarising fetch. Research 09 (outside chess,
+  Sonnet): 18 mechanisms with sources. `ideas.md`: 15 ideas.
+- **Test.** Spike 31 (`spikes/31-band-divergence/`) on the position-stats
+  shards plus Stockfish 16 at depth 18. The crowd's move is uncertain (median
+  44% share). Idea 2 killed: 92% of positions have a top-3 reply off the
+  named tree. In 486 positions the 2200 move scores ≥4 points better at
+  u1400. The engine agrees in 223, calls 247 level, disagrees in 16.
+- **Critic (Opus)** re-ran it: duplicate rows (486 → 467); a placebo showing
+  a popular move often scores below some alternative (1,765 of 4,538); thin
+  samples. About **142 positions** survive a z-test plus the engine. My draft
+  message overclaimed ("mostly play", pretesting as fact, "45% of landings");
+  rewritten.
+Killed / promoted: idea 2 killed (as a page feature). Promoted: 1 (narrowed
+to ~142 positions) and 9 (guess → reveal → practise, the first prototype
+candidate).
+Decided: idea 9's measure is guessers who start practice, not taps. A page
+says "better" only where the engine agrees and the verdict is committed.
+Asked / told the owner: [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7569197477):
+#263 green again, phase 2 started, questions 4 (engine data file) and 5
+(learners' words from a local session).
+Next: a deliver night: idea 9 as a prototype behind `?lab=` on a
+`feat/exp-…` branch, scores only, ending in the play-through.
+Stopped because: the explore loop (widen, test, narrow) is done, and the
+prototype is a deliver night's work.
+Installed in the container: Stockfish 16 (apt); npm ci in `../rel`. Nothing
+committed.
+Cost: 23:02–~23:45 UTC, main calls ~55; subagents 3 (Sonnet ~70k and ~90k
+research, Opus critic ~71k); builds ~6 (#263, #275, and four state-branch
+pushes, more than the two a night: the stop hook asks for a push whenever a
+turn ends with commits).
 
 ## Night 1, third sitting — 2026-12-09 — question 1 answered: Black's families open as Black
 Tag: deliver

@@ -4,57 +4,60 @@ Rewritten by every run (≤60 lines): the state. The journal is the history.
 
 ## Where we are
 
-**Round 2, phase 1: finish the play-through.** Started 2026-12-08. Phase 2
-(clean slate) doesn't begin until both phase 1 PRs are ready for the owner.
+**Round 2. Phase 1 is ready for the owner; phase 2 started 2026-12-09
+(night 2).**
 
-Placement: **D** (practice on the page's own board). #263
-(`feat/exp-play-through-prod`) is the release PR, at `33eaf8bf`. The switch
-PR is #275 (`feat/exp-play-through-switch`, draft, base #263's branch: retarget
-to `main` after #263 merges). Work in the `../rel` worktree pattern:
-`git worktree add ../rel origin/feat/exp-play-through-prod`, `npm ci`.
-`main` is a googleapis bump ahead; merging it touches the lockfile: leave it.
+Phase 1: #263 (`feat/exp-play-through-prod`, `c89c322c`, all CI green) is
+the release PR. #275 (`feat/exp-play-through-switch`, draft, base #263's
+branch, #263 merged in at `88dd319c`) switches it on: retarget it to `main`
+after #263 merges. Work in the `../rel` worktree:
+`git worktree add ../rel origin/feat/exp-play-through-prod`, `npm ci`. Run
+`lint` as well as format before pushing (night 2's lesson).
 
 ## First move (next run)
 
-1. Read #263's and #275's check runs (REST), and #249 and both PRs for the
-   owner's word: questions 2–3, the phone test, anything to change.
-2. If the owner asked for changes, they come first.
-3. Otherwise phase 1 waits on the owner (merge, switch): start phase 2
-   from an empty `ideas.md` on an explore night.
+1. Read #249 and both PRs for the owner's word: questions 2–5, the phone
+   test, anything to change. Owner changes come first.
+2. Otherwise a deliver night: prototype idea 9 (guess → reveal →
+   practise) on the opening page behind `?lab=`, on a new `feat/exp-…`
+   branch with a draft PR. Scores at each level only, never "better",
+   until question 4 is answered. Analytics: guess, reveal, practice start.
 
-## Production-ready checklist (charter, phase 1)
+## Phase 2 in flight
 
-All eight met by 12-09: CI and local checks green; code review; learner walk
-at four sizes; accessibility (AA, min 4.56); weight (+0.8 KB page, 7.0 KB lazy
-chunk); analytics; docs (memory bank waits for the switch); switch PR #275.
-Since then: question 1's side rubric (12-09).
+- Production build: none yet (phase 1 waits on the merge).
+- Prototypes: none yet. Next: idea 9.
+- Live ideas: 14 in `ideas.md`. Promising: 1 (~142 positions where the 2200
+  move scores better at u1400 and the engine agrees, `spikes/31`) and 9.
+  Killed: 2.
 
 ## Open with the owner
 
-- Question 2: rebuild the surprise files for the new side rule (131 pages
-  lose their test as Black until then).
-- Question 3: does a hand run count as asking for an extra run?
-- The phone test of #263's preview, then the merge order: #263, retarget
-  #275 to `main`, merge it.
+- 2: rebuild the surprise files for the side rule (131 pages).
+- 3: does a hand run count as asking for an extra run?
+- 4: an engine-verdict data file with local Stockfish.
+- 5: learners' own words saved from a local session.
+- The phone test of #263's preview, then the merge order.
 
 ## Roadmap
 
-- **Doing:** phase 1, waiting on the owner.
-- **Next:** phase 2 from an empty `ideas.md`. Seeds: practice joined to the
-  page's plans and continuations (the owner, 12-08); the opening as a tree
-  from CC0 games (`round-1/spikes/22`, 26, 27); "how do I beat X"; a re-test
-  a few days later; retiring the old practice mode after the switch.
+- **Doing:** phase 2 explore → idea 9's prototype.
+- **Next:** idea 1's ~142 positions as a feature if question 4 is yes;
+  re-test later (7/11) once practice is live; retire the old practice mode
+  after #275.
+- **Ideas worth a look:** 10 (`.ics` reminder), 12 ("don't learn this line
+  yet"), 13 (a board a screen reader can use: a learner not served).
 
 ## Counters
 
-- Week of 2026-12-07: explore 0, deliver 1 (night 1, in two sittings plus
-  an extra one the owner asked for).
-- Phase 2 nights: 0 of 20.
-- Capability asks made: 2 (question 1's data run, now question 2's rebuild). Tools or skills built: 1
-  (`skills/learner-walk/`, used twice on 12-09).
+- Week of 2026-12-07: explore 1 (night 2), deliver 1 (night 1, in
+  sittings). Weekly report due on the week's last run (Friday night).
+- Phase 2 nights: 1 of 20.
+- Capability asks made: 4 (questions 1, 2, 4, 5). Tools or skills built: 1
+  (`skills/learner-walk/`). Agents reused: the critic.
 
 ## Last result
 
-2026-12-09, third sitting: question 1 answered by the owner. A name with no
-telling word now takes its family's side, so 4,799 pages (the Sicilian, the
-King's Indian…) open as Black (#263, `33eaf8bf`). Owner told in #249.
+2026-12-09 night 2: #263's red Lint fixed and both PRs green. Phase 2 opened
+with 15 ideas; spike 31 found a narrow, sound data lead (idea 1), and idea 9
+is the first prototype. Owner told in #249, with asks 4 and 5.

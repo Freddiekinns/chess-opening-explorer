@@ -7,8 +7,9 @@ const pathResolver = require('../utils/path-resolver');
  * Read from api/data/play-through/, which tools/play-through/ writes. Each file
  * is read whole on first use and kept, so a page costs one lookup.
  *
- * Most pages have neither (about 7% have a test), and a page with no entry gets
- * empty lists: the play-through still runs Watch and From memory.
+ * Most pages have neither (about 8% have puzzles at some level), and a page
+ * with no entry gets empty lists: the play-through still runs Watch and From
+ * memory. A level with no puzzles of its own borrows the others' (puzzlesFor).
  */
 
 const LEVELS = ['u1400', '1400', '1800', '2200'];
@@ -53,7 +54,8 @@ function forPage(fen, level) {
  * nearest level first, harder before easier. A level's three often share their
  * solving move (36% at Intermediate; the Najdorf's Black three are two
  * ...Nxd4 and ...e5 forks), so only the first puzzle for each solving move is
- * kept. The client tests on the first three and offers the rest.
+ * kept. The key is the move alone, not its position: two puzzles on one page
+ * solved by the same from-to move are taken as the same idea. The client tests on the first three and offers the rest.
  */
 function puzzlesFor(fen, level, side) {
   const i = LEVELS.indexOf(level);

@@ -201,17 +201,24 @@ export default function PlayThrough({
   const [stage, setStage] = useState<Stage>('watch');
   // Its own events: practice_complete means "played the line once", and a
   // play-through finishes only after the test (Gate C plan).
-  useEffect(() => {
-    if (stage === 'done') trackEvent('playthrough_complete', { moves: moves.length });
-  }, [stage, moves.length]);
   // Each step reached, so the last one a learner sends is where they stopped: a
-  // closed tab sends no abandon (research/06). Watch at open is playthrough_start,
-  // and drilling on is playthrough_more, not another puzzles step.
-  const quietStep = useRef(true);
+  // closed tab sends no abandon (research/06). Watch at open is playthrough_start;
+  // after the finish, drilling on is playthrough_more, not more steps. Keyed on
+  // the previous stage, so StrictMode's second effect run sends nothing.
+  const completed = useRef(false);
+  const prevStage = useRef<Stage>(stage);
   useEffect(() => {
-    if (!quietStep.current) trackEvent('playthrough_step', { stage });
-    quietStep.current = false;
+    if (prevStage.current === stage) return;
+    prevStage.current = stage;
+    if (!completed.current) trackEvent('playthrough_step', { stage });
   }, [stage]);
+  // Once per session: drilling more puzzles reaches 'done' again, and a close
+  // after that is not an abandon (code review, night 1).
+  useEffect(() => {
+    if (stage !== 'done' || completed.current) return;
+    completed.current = true;
+    trackEvent('playthrough_complete', { moves: moves.length });
+  }, [stage, moves.length]);
   // Abandon is sent when the dialog goes away before the end, however it goes:
   // ×, Escape, or the phone's Back button (which unmounts it without close()).
   const stageRef = useRef(stage);
@@ -241,7 +248,7 @@ export default function PlayThrough({
     return () => {
       document.removeEventListener('keydown', onKey);
       document.body.removeAttribute('data-practising');
-      if (stageRef.current !== 'done') {
+      if (!completed.current) {
         trackEvent('playthrough_abandon', { stage: stageRef.current, of: moves.length });
       }
     };
@@ -501,7 +508,6 @@ export default function PlayThrough({
   };
   const drillMore = () => {
     trackEvent('playthrough_more', { n: morePuzzles });
-    quietStep.current = true;
     setStage('puzzles');
     setPIndex(puzzles.length);
     setPLimit((l) => l + TEST_PUZZLES);
@@ -552,13 +558,13 @@ export default function PlayThrough({
     if (right) playAudio('move');
   };
   const tryMove = useCallback(
-    (from: string, to: string): boolean => {
+    (from: string, to: string, promotion = 'q'): boolean => {
       if (stage === 'memory') {
         if (memPly >= moves.length || moverAt(memPly) !== side) return false;
         const g = new Chess(fens[memPly]);
         let played;
         try {
-          played = g.move({ from, to, promotion: 'q' });
+          played = g.move({ from, to, promotion });
         } catch {
           return false;
         }
@@ -598,7 +604,7 @@ export default function PlayThrough({
         const g = new Chess(devFen);
         let played;
         try {
-          played = g.move({ from, to, promotion: 'q' });
+          played = g.move({ from, to, promotion });
         } catch {
           return false;
         }
@@ -638,7 +644,7 @@ export default function PlayThrough({
         const g = new Chess(puzzleFen);
         let played;
         try {
-          played = g.move({ from, to, promotion: 'q' });
+          played = g.move({ from, to, promotion });
         } catch {
           return false;
         }
@@ -776,6 +782,10 @@ export default function PlayThrough({
   // keyboard (cold tester, night 1). Hidden until it has focus.
   const [typed, setTyped] = useState('');
   const [typedNote, setTypedNote] = useState<string | null>(null);
+  useEffect(() => {
+    setTyped('');
+    setTypedNote(null);
+  }, [stage, pIndex, bIndex]);
   const typedFen =
     stage === 'memory'
       ? fens[memPly]
@@ -787,17 +797,26 @@ export default function PlayThrough({
   const submitTyped = (e: React.FormEvent) => {
     e.preventDefault();
     const text = typed.trim();
-    if (!text || !typedFen || !interactive) return;
-    let m;
-    try {
-      m = new Chess(typedFen).move(text);
-    } catch {
+    if (!text || !typedFen) return;
+    if (!interactive) return setTypedNote('Wait for your turn, then type your move.');
+    // A phone types 'nf3'; SAN wants the piece letter capital. The text as
+    // typed goes first, so 'bxc3' stays a pawn capture.
+    let m = null;
+    for (const t of [text, text[0].toUpperCase() + text.slice(1)]) {
+      try {
+        m = new Chess(typedFen).move(t);
+        break;
+      } catch {
+        // try the next spelling
+      }
+    }
+    if (!m) {
       setTypedNote(`${text} isn't a legal move here. Try again, for example Nf3.`);
       return;
     }
     setTypedNote(null);
     setTyped('');
-    tryMove(m.from, m.to);
+    tryMove(m.from, m.to, m.promotion ?? 'q');
   };
   // Mounted through the whole step, not only on the learner's turn, so focus
   // stays in it while the opponent's move plays.
@@ -1153,7 +1172,15 @@ export default function PlayThrough({
   // Pressing a step's button usually removes it, which dropped keyboard focus to
   // the body (cold tester, night 1). The panel takes it instead, so Tab goes on
   // to the next step's buttons rather than through the board's pieces.
+  // Only when focus was in the practice before this render: a learner who has
+  // clicked or read elsewhere on the page is left there (code review, night 1).
+  const focusWasIn =
+    typeof document !== 'undefined' &&
+    !!document.activeElement &&
+    (!!dialogRef.current?.contains(document.activeElement) ||
+      !!panelRef.current?.contains(document.activeElement));
   useEffect(() => {
+    if (!focusWasIn) return;
     const a = document.activeElement;
     if (a && a !== document.body && document.contains(a)) return;
     panelRef.current?.focus({ preventScroll: true });

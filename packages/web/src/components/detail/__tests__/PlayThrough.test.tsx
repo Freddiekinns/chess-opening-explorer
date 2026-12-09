@@ -157,6 +157,19 @@ async function watchToTheEnd() {
   }
 }
 
+// Owner, #249 (2026-12-08): "The board seems to change size on scroll." dvh
+// tracks a phone's collapsing address bar, so a board sized from it grows and
+// shrinks as the learner scrolls (287 to 333 px at 375x667, round 2 night 1).
+// svh is the small viewport, fixed while scrolling.
+describe('PlayThrough board size', () => {
+  it('sizes the board from a viewport unit that does not change on scroll', () => {
+    const css = readFileSync(resolve(__dirname, '../PlayThrough.module.css'), 'utf8');
+    const board = css.match(/\.board \{[^}]*\}/)![0];
+    expect(board).not.toMatch(/dvh/);
+    expect(board).toMatch(/svh/);
+  });
+});
+
 describe('PlayThrough (experiment prototype)', () => {
   beforeEach(() => vi.useFakeTimers());
   afterEach(() => vi.useRealTimers());

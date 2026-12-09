@@ -51,6 +51,7 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
+import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that
 // never practises doesn't pay for it; with the flag on, the page fetches it
@@ -142,6 +143,7 @@ const OpeningDetailPage: React.FC = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const labPlayThrough =
+    PLAY_THROUGH_ON ||
     new URLSearchParams(location.search).get('lab') === 'playthrough' ||
     window.location.hostname.endsWith('.vercel.app');
   useEffect(() => {

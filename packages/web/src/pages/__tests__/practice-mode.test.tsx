@@ -13,6 +13,11 @@ import {
   mockVideoData,
 } from '../../test/fixtures/openingData';
 
+// These cover the old practice mode, which Practice opens while the
+// play-through's switch is off; pinned off so switching it on leaves them testing
+// the mode until it is retired.
+vi.mock('../../lib/playThroughSwitch', () => ({ PLAY_THROUGH_ON: false }));
+
 // Mock fetch API
 const mockFetch = vi.fn();
 global.fetch = mockFetch;

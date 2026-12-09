@@ -106,6 +106,29 @@ describe('GET /api/openings/play-through/:fen', () => {
     }
   });
 
+  // Critic (round 2, night 1): ...e5 from e7 and ...e5 from e6 are one idea
+  // (the Najdorf's Beginner puzzles), but their from-to moves differ.
+  test('takes the same piece landing on the same square as the same idea', async () => {
+    // After 1.e4 (a2a3 stands in for the opponent's mistake): e7e5 and e6e5.
+    const START = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
+    const E6 = 'rnbqkbnr/pppp1ppp/4p3/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 2';
+    FILES['/mock/api/play-through/puzzles-1400.json'] = {
+      [FRENCH]: {
+        black: [
+          { id: 'p1', fen: START, moves: ['a2a3', 'e7e5'], rating: 1500 },
+          { id: 'p2', fen: E6, moves: ['a2a3', 'e6e5'], rating: 1500 },
+          { id: 'p3', fen: START, moves: ['a2a3', 'g8f6'], rating: 1500 },
+        ],
+      },
+    };
+    try {
+      const res = await get(FRENCH, '1400');
+      expect(res.body.data.puzzles.black.map((q) => q.id)).toEqual(['p1', 'p3']);
+    } finally {
+      FILES['/mock/api/play-through/puzzles-1400.json'] = { [FRENCH]: { black: [PUZZLE] } };
+    }
+  });
+
   test('rejects a level that has no files', async () => {
     const res = await get(FRENCH, 'all');
     expect(res.status).toBe(400);

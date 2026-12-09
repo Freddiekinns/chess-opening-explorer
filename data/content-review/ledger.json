@@ -28840,5 +28840,65 @@
     "verdict": "fixed",
     "contentHash": "68e154ad738ab988",
     "notes": "British spellings only; rest checked and kept."
+  },
+  "r1b1kbnr/ppp1pppp/2n5/3q4/3P4/8/PP2PPPP/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "e6a340016e3ad01d",
+    "notes": "British spellings only (centre, Defence); rest checked and kept."
+  },
+  "rnbqkb1r/pppppp1p/5np1/8/1P6/8/PBPPPPPP/RN1QKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "48b4ed01b884f919",
+    "notes": "Plan 2 had Black attack with ...f5 while the knight sits on f6 and play ...d5 by default; now ...d6 and ...e5 to blunt the b2-bishop, or ...d5. British spellings."
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 3 5": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "89b0fa70b4039d8c",
+    "notes": "British spellings only; rest checked and kept."
+  },
+  "rn1qkbnr/1bpppppp/p7/1p6/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 2 4": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "d63e94cbd5d528f4",
+    "notes": "Plan 1 gave Black a queenside pawn majority that doesn't exist (three pawns each); now pressure on e4 with ...e6 and ...Nf6, then ...c5. Plan 2 now has Bd3 or Nbd2, c3 and the a4 lever against b5."
+  },
+  "rnbqkb1r/pp1p1ppp/4pn2/2p5/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "28590061a7ee6668",
+    "notes": "Plan 2 had White launch a kingside attack in a Benoni structure; now the central majority with Nc3, e4 and Be2 aiming for e4-e5 after 4.d5 exd5 5.cxd5 d6. British spellings."
+  },
+  "r1bqkb1r/pp1n1ppp/2p1pn2/3p2B1/2PP4/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "c289e01c53dc410e",
+    "notes": "Plan 1 gave a minority attack without the cxd5 exd5 exchange it needs; Plan 2 now frees with ...dxc4 and ...e5 or ...c5 instead of a ...c5 break after ...c6. British spellings."
+  },
+  "rnbqkb1r/1p3ppp/p2p1n2/4p3/3NP3/2N1B3/PPP2PPP/R2QKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "6d3c723722a0a6b4",
+    "notes": "British spellings only; rest checked and kept."
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/6P1/PP2PPBP/RNBQK1NR b KQkq - 1 4": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "b88cad77f29020ef",
+    "notes": "Plan 1 named an e3-e4 break with the pawn still on e2; now e2-e4. British spellings."
+  },
+  "rnbqkbnr/pppp2pp/8/5P2/4p3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "ef626a1aa9e22453",
+    "notes": "Plan 2 was generic; now 4.Ne5 (or Nd4), d3 against e4, and Qh5+ ideas on the open e8-h5 diagonal. British spellings."
+  },
+  "rnbqkb1r/pp2pppp/5n2/3p4/3P1B2/2N5/PP2PPPP/R2QKBNR b KQkq - 3 5": {
+    "reviewedAt": "2026-12-09",
+    "verdict": "fixed",
+    "contentHash": "e1f1ff5b7bc4b902",
+    "notes": "Overview called the f4-bishop light-squared; Plan 2 put Black's light-squared bishop on b7 and leaned on ...e5. Now the dark-squared bishop, and ...Nc6, ...Bf5, ...e6 with ...Qb6 against b2. British spellings."
   }
 }

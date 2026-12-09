@@ -519,7 +519,7 @@
       "icsbot": "Chigorin Variation, French "
     },
     "analysis_json": {
-      "description": "The Chigorin Variation is a flexible and subtle system against the French Defense, sidestepping the main theoretical battlegrounds. By developing the queen to e2, White bolsters the e4-pawn and prepares for a variety of setups, often transposing into a King's Indian Attack structure. This opening is perfect for strategic players who prefer to understand plans and ideas rather than memorize long, concrete variations, leading to a game of maneuver and long-term strategy.",
+      "description": "The Chigorin Variation is a flexible and subtle system against the French Defence, sidestepping the main theoretical battlegrounds. By developing the queen to e2, White bolsters the e4-pawn and prepares for a variety of setups, often transposing into a King's Indian Attack structure. This opening is perfect for strategic players who prefer to understand plans and ideas rather than memorise long, concrete variations, leading to a game of manoeuvre and long-term strategy.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -559,9 +559,9 @@
         "Restricting the 'bad' French bishop"
       ],
       "common_plans": [
-        "White aims for a King's Indian Attack formation (Nf3, g3, Bg2, 0-0) to launch a kingside attack, often starting with f2-f4.",
-        "White maintains flexibility, keeping the center fluid and reacting to Black's setup, sometimes castling queenside to support a central pawn push.",
-        "Black typically challenges the center with ...d5 and ...c5, aiming to either open lines for their pieces or create a solid pawn chain.",
+        "White aims for a King's Indian Attack formation (Nf3, g3, Bg2, O-O and d3), meeting ...d5 with e4-e5 and then attacking on the kingside.",
+        "White uses the queen on e2 to discourage ...d5: after 2...d5 3.exd5 the e6-pawn cannot recapture, because it shields the black king from the queen, so Black must take with the queen.",
+        "Black typically starts with 2...c5, then ...Nc6 and ...d5 or ...g6, aiming either to open lines for the pieces or to build a solid pawn chain.",
         "Black prepares for queenside expansion (...b5-b4) to counter White's kingside ambitions, a classic theme against the King's Indian Attack."
       ],
       "version": "1.0",
@@ -125713,7 +125713,7 @@
     "name": "Spanish: 5.O-O b5 6.Bb3 Bc5",
     "scid": "C78h",
     "analysis_json": {
-      "description": "The Arkhangelsk (or Archangel) Variation is a sharp and dynamic response to the Ruy Lopez where Black prioritizes rapid piece development and initiative over a solid pawn structure. By developing the bishop to the active c5 square, Black immediately challenges White's central control and creates threats, leading to complex, tactical positions. This opening is perfect for aggressive, tactical players who are comfortable with unbalanced positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "The Neo-Arkhangelsk Variation (6...Bc5) is a sharp and dynamic response to the Ruy Lopez where Black prioritises rapid piece development and initiative over a solid pawn structure. By developing the bishop to the active c5 square, Black immediately challenges White's central control and creates threats, leading to complex, tactical positions. This opening is perfect for aggressive, tactical players who are comfortable with unbalanced positions and enjoy fighting for the initiative from the very beginning.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -125757,10 +125757,10 @@
         "Pressure on f2/f7"
       ],
       "common_plans": [
-        "White: Play c3 and d4 to challenge the Bc5 and seize the center, often followed by maneuvering the knight from f3 to g3 or e3.",
-        "Black: Maintain pressure on the center, develop the queenside with ...Bb7, and use active pieces to generate counterplay before White can consolidate.",
+        "White: Play c3 and d4 to hit the c5-bishop and seize the centre (7.c3 d6 8.d4 Bb6), often after a4 to question the b5-pawn; the queen's knight later heads via d2 and f1 to the g3- or e3-square.",
+        "Black: Maintain pressure on the centre, develop the queenside with ...Bb7, and use active pieces to generate counterplay before White can consolidate.",
         "White: Target Black's extended queenside pawns (a6, b5) as a long-term weakness.",
-        "Black: Create kingside threats, often involving the ...d6 pawn push to free the light-squared bishop and prepare to challenge White's center."
+        "Black: Support e5 with ...d6, castle, and use the bishop on c5 or b6 against f2, with ...Bg4 or ...Ng4 ideas."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T07:53:16.153Z"

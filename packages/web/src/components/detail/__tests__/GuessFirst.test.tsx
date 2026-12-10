@@ -82,8 +82,25 @@ describe('GuessFirst (experiment, idea 9)', () => {
     render(<GuessFirst bands={bands} level={null} fen={FEN} onPractise={onPractise} />);
     fireEvent.click(screen.getByRole('button', { name: 'Bb5' }));
     fireEvent.click(screen.getByRole('button', { name: 'Practise this line' }));
-    expect(onPractise).toHaveBeenCalled();
+    expect(onPractise).toHaveBeenCalledWith('white');
     expect(trackEvent).toHaveBeenCalledWith('guess_practise', { level: '1400' });
+  });
+
+  it('focuses the answer after a guess, for keyboard and screen-reader users', () => {
+    render(<GuessFirst bands={bands} level="1400" fen={FEN} onPractise={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Bb5' }));
+    expect(document.activeElement).toBe(screen.getByRole('status'));
+  });
+
+  it('drops the Expert column when the level is Expert', () => {
+    const expertOnly = { ...bands, '2200': bands['1400'] } as PageBands;
+    render(<GuessFirst bands={expertOnly} level="2200" fen={FEN} onPractise={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Bb5' }));
+    expect(screen.getAllByRole('columnheader').map((h) => h.textContent)).toEqual([
+      'Move',
+      'Played at Expert',
+      'Scores at Expert',
+    ]);
   });
 
   it('can be skipped', () => {

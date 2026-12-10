@@ -170,12 +170,15 @@ const OpeningDetailPage: React.FC = () => {
   );
   const [practiceSlot, setPracticeSlot] = useState<HTMLDivElement | null>(null);
   const openedPlayThrough = useRef(false);
-  const openPlayThrough = useCallback(() => {
-    openedPlayThrough.current = true;
-    navigate(location.pathname + location.search, {
-      state: { ...locationState, playThrough: true },
-    });
-  }, [navigate, location.pathname, location.search, locationState]);
+  const openPlayThrough = useCallback(
+    (side?: 'white' | 'black') => {
+      openedPlayThrough.current = true;
+      navigate(location.pathname + location.search, {
+        state: { ...locationState, playThrough: true, ...(side && { playThroughSide: side }) },
+      });
+    },
+    [navigate, location.pathname, location.search, locationState]
+  );
   const closePlayThrough = useCallback(() => {
     if (openedPlayThrough.current) {
       openedPlayThrough.current = false;
@@ -616,7 +619,11 @@ const OpeningDetailPage: React.FC = () => {
         bands={pageBands?.bands}
         level={myLevel}
         fen={opening.fen}
-        onPractise={handlePracticeClick}
+        onPractise={(side) => {
+          // The guess's side, so practice plays the side the learner just moved for.
+          trackEvent('playthrough_start');
+          openPlayThrough(side);
+        }}
       />
     ) : null;
 
@@ -1577,6 +1584,8 @@ const OpeningDetailPage: React.FC = () => {
                 videos: Overview read as part of the practice, and Common plans'
                 diagram put a second board under the practice board (design
                 pass, round 2 night 1). */}
+            {guessCard}
+
             {opening?.eco && !playingThrough && (
               <div className={styles.mobileSection}>
                 <h2 className={styles.mobileSectionHeading}>Overview</h2>
@@ -1600,8 +1609,6 @@ const OpeningDetailPage: React.FC = () => {
                 </div>
               </div>
             )}
-
-            {guessCard}
 
             {/* While practising, the explorer would describe the page's position,
                 not the one on the practice board (as on desktop). */}

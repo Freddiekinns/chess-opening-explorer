@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { PageBands } from '../../hooks/useExplorerResult';
 import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
 import { trackEvent } from '../../lib/analytics';
@@ -14,8 +14,8 @@ interface Props {
   /** The learner's saved level; Intermediate when none is saved. */
   level: BandId | null;
   fen: string;
-  /** Opens practice of the page's line. */
-  onPractise: () => void;
+  /** Opens practice of the page's line, as the side that guessed. */
+  onPractise: (side: 'white' | 'black') => void;
 }
 
 interface Row {
@@ -51,6 +51,12 @@ export function GuessFirst({ bands, level, fen, onPractise }: Props) {
   const expert = rowsOf(bands?.['2200'], white);
   const [guess, setGuess] = useState<string | null>(null);
   const [skipped, setSkipped] = useState(false);
+  // After a guess the buttons are gone; focus the answer so keyboard and
+  // screen-reader users land on it (cold tester, night 3).
+  const answer = useRef<HTMLParagraphElement>(null);
+  useEffect(() => {
+    if (guess) answer.current?.focus();
+  }, [guess]);
   if (mine.length < 2 || skipped) return null;
 
   const choices = mine.slice(0, 4);
@@ -61,6 +67,7 @@ export function GuessFirst({ bands, level, fen, onPractise }: Props) {
     return (
       <section className={styles.card} aria-label="Guess the move">
         <p className={styles.title}>What would you play here, as {white ? 'White' : 'Black'}?</p>
+        <p className={styles.note}>The moves {label} players choose most.</p>
         <div className={styles.choices}>
           {[...choices]
             .sort((a, b) => a.san.localeCompare(b.san))
@@ -94,7 +101,7 @@ export function GuessFirst({ bands, level, fen, onPractise }: Props) {
   const expertOf = new Map(expert.map((r) => [r.san, r]));
   return (
     <section className={styles.card} aria-label="Guess the move">
-      <p className={styles.title} role="status">
+      <p className={styles.title} role="status" tabIndex={-1} ref={answer}>
         {guess === top.san
           ? `${top.san} is what most ${label} players play here.`
           : `Most ${label} players play ${top.san} here.`}
@@ -105,7 +112,7 @@ export function GuessFirst({ bands, level, fen, onPractise }: Props) {
             <th scope="col">Move</th>
             <th scope="col">Played at {label}</th>
             <th scope="col">Scores at {label}</th>
-            <th scope="col">Played at Expert</th>
+            {lv !== '2200' && <th scope="col">Played at Expert</th>}
           </tr>
         </thead>
         <tbody>
@@ -117,7 +124,9 @@ export function GuessFirst({ bands, level, fen, onPractise }: Props) {
               </th>
               <td>{pct(c.share)}</td>
               <td>{pct(c.score)}</td>
-              <td>{expertOf.has(c.san) ? pct(expertOf.get(c.san)!.share) : '—'}</td>
+              {lv !== '2200' && (
+                <td>{expertOf.has(c.san) ? pct(expertOf.get(c.san)!.share) : '—'}</td>
+              )}
             </tr>
           ))}
         </tbody>
@@ -130,7 +139,7 @@ export function GuessFirst({ bands, level, fen, onPractise }: Props) {
         className={styles.practise}
         onClick={() => {
           trackEvent('guess_practise', { level: lv });
-          onPractise();
+          onPractise(white ? 'white' : 'black');
         }}
       >
         Practise this line

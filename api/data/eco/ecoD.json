@@ -6035,7 +6035,7 @@
     "name": "Trompowsky: 2...d5 3.Bxf6 exf6",
     "scid": "D00k",
     "analysis_json": {
-      "description": "The Trompowsky with 3...exf6 creates a profound strategic imbalance right from the start. White voluntarily gives up the bishop pair to inflict doubled, isolated f-pawns on Black, aiming to exploit the resulting structural weaknesses and control of the light squares, particularly e5. This opening is perfect for strategic players who enjoy long-term planning and squeezing advantages from seemingly quiet positions, rather than engaging in immediate tactical fireworks.",
+      "description": "The Trompowsky with 3...exf6 creates a clear strategic imbalance right from the start. White gives up the bishop pair to double Black's f-pawns, while Black gets two bishops, a half-open e-file and easy development with ...Bd6 and ...O-O. White usually builds with e3, c4 and Nc3, keeping the position under control and aiming to show that the doubled pawn matters more than the bishops. This opening is perfect for strategic players who enjoy long-term planning and squeezing advantages from seemingly quiet positions, rather than engaging in immediate tactical fireworks.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -6077,9 +6077,9 @@
       ],
       "common_plans": [
         "White: Control the e5-square with moves like e3, c4, Nc3, and Nf3, aiming to exploit Black's long-term structural weaknesses.",
-        "Black: Utilize the bishop pair and the semi-open e-file for counterplay, often challenging White's center with ...c5.",
-        "White: Prepare a potential kingside attack by targeting the doubled f-pawns, sometimes using an h-pawn push.",
-        "Black: Solidify the pawn structure, complete development, and often prepare to castle queenside to move the king to safety."
+        "Black: Utilise the bishop pair and the semi-open e-file for counterplay, often challenging White's centre with ...c5.",
+        "White: Pressure d5 with c4 and Nc3, keep the position fairly closed to limit the bishops, and aim for a minor-piece middlegame or endgame in which the doubled f-pawns count.",
+        "Black: Develop with ...Bd6, ...O-O and ...c6, and use the doubled pawn actively with ...f5, which covers the e4-square and frees the position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:29:44.249Z"
@@ -69021,7 +69021,7 @@
     "name": "QGD: Classical, 5...O-O",
     "scid": "D37i",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined is a modern and highly respected system where White develops the light-squared bishop to f4 before committing to e3, avoiding the classic 'bad bishop' problem. The resulting positions are strategically complex and balanced, revolving around central control and the timing of pawn breaks like ...c5 for Black and e4 for White. It suits players who enjoy a deep, strategic struggle and appreciate subtle positional nuances over immediate tactical clashes.",
+      "description": "This variation of the Queen's Gambit Declined is a modern and highly respected system where White develops the dark-squared bishop to f4 before committing to e3, keeping it outside the pawn chain instead of shutting it in. The resulting positions are strategically complex and balanced, revolving around central control and the timing of pawn breaks like ...c5 for Black (the main line runs 6.e3 c5 7.dxc5 Bxc5) and e4 for White. It suits players who enjoy a deep, strategic struggle and appreciate subtle positional nuances over immediate tactical clashes.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -69063,8 +69063,8 @@
         "Minority attack"
       ],
       "common_plans": [
-        "White's Plan: Complete development with e3, Bd3, and Rc1, then prepare the central e3-e4 push. Control the c-file and exert long-term pressure, sometimes via a queenside minority attack with b4-b5.",
-        "Black's Plan: Achieve the freeing ...c7-c5 pawn break to challenge the center and activate the light-squared bishop. Neutralize White's central control and seek counterplay on the queenside or against White's d4-pawn."
+        "White's Plan: Complete development with e3, Bd3 or Be2, and Rc1, then prepare the central e3-e4 push. Control the c-file and exert long-term pressure, sometimes, after cxd5 exd5, via a queenside minority attack with b4-b5.",
+        "Black's Plan: Achieve the freeing ...c7-c5 pawn break to challenge the centre and activate the light-squared bishop. Neutralise White's central control and seek counterplay on the queenside or against White's d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:38:28.973Z"
@@ -112169,7 +112169,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Neo-Grünfeld with ...c6 and ...d5 is a highly reliable and strategic system, blending the fianchetto setup of the Grünfeld with the structural solidity of the Slav Defense. Black aims to challenge the center without entering the razor-sharp tactical lines of the main Grünfeld, leading to a game rich in positional maneuvering and long-term planning. This opening is perfect for strategic players who appreciate solid pawn structures, subtle piece play, and accumulating small advantages over time.",
+      "description": "The Neo-Grünfeld with ...c6 and ...d5 is a highly reliable and strategic system, blending the fianchetto set-up of the Grünfeld with the structural solidity of the Slav Defence. Black aims to challenge the centre without entering the razor-sharp tactical lines of the main Grünfeld, leading to a game rich in positional manoeuvring and long-term planning. This opening is perfect for strategic players who appreciate solid pawn structures, subtle piece play, and accumulating small advantages over time.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -112211,8 +112211,8 @@
       "common_plans": [
         "White: Exchange on d5 (cxd5) to open the c-file for the rook and pressure Black's queenside.",
         "White: Maintain central tension with moves like Qb3 and Rc1, preparing a potential e2-e4 pawn break.",
-        "Black: Solidify the center and prepare queenside expansion with moves like ...a6 and ...b5 to create counterplay.",
-        "Black: Develop the knight to d7, support the d5-pawn, and potentially challenge White's center with a future ...e5 break."
+        "Black: Develop the light-squared bishop to f5 or g4 while it still has an open diagonal, and use ...Ne4 or ...Qb6 to challenge White's pieces before the centre is fixed.",
+        "Black: Develop the knight to d7, support the d5-pawn, and potentially challenge White's centre with a future ...e5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:25:26.662Z"

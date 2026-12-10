@@ -56840,7 +56840,7 @@
     "name": "QGD Tarrasch: 4.e3",
     "scid": "D32a",
     "analysis_json": {
-      "description": "This is a solid and flexible response to the Tarrasch Defense, sidestepping the sharpest theoretical lines. White aims for a classical development scheme, often leading to positions where Black has an Isolated Queen's Pawn (IQP). The game becomes a strategic battle centered on controlling the d5-square and exploiting or utilizing the dynamic potential of the IQP, suiting players who prefer positional understanding over immediate tactical complications.",
+      "description": "4.e3 is a quiet answer to the Tarrasch Defence: White supports d4 at the cost of shutting in the c1-bishop, avoiding the main lines with cxd5 and g3. The centre can resolve either way: if Black takes on c4 and d4, White is left with an isolated queen's pawn; if White exchanges on d5 and takes on c5, the isolated pawn is Black's. The game becomes a strategic battle over d4 and d5 and the activity an isolated pawn brings, suiting players who prefer positional understanding over immediate tactical complications.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -56881,10 +56881,10 @@
         "Development vs. Structure"
       ],
       "common_plans": [
-        "White: Complete development with Nf3, Be2, 0-0. If Black creates an IQP with ...cxd4, White will blockade the d5-pawn, trade minor pieces to reduce Black's attacking potential, and target the pawn in the endgame.",
-        "Black: Develop actively with ...Nf6, ...Nc6, ...Be7. Use the IQP (if created) as a strength to support piece activity, control central space, and launch a potential kingside attack.",
-        "White: Maintain central tension, develop pieces to strong squares, and prepare a timely pawn break like d4xc5 or sometimes f3 and e4 to challenge Black's central grip.",
-        "Black: Resolve the central tension with ...cxd4 to gain space and piece activity. Alternatively, maintain the tension and challenge White's control with moves like ...b6 and ...Bb7."
+        "White: Complete development with Nf3, Bd3 or Be2 and O-O. If Black ends up with an isolated d5-pawn (after cxd5 exd5 and dxc5), blockade it, trade minor pieces to reduce Black's attacking potential, and target the pawn in the endgame.",
+        "Black: Develop actively with ...Nf6, ...Nc6, ...Be7. Use an isolated d5-pawn (if it arises) as a strength to support piece activity, control central space, and launch a potential kingside attack.",
+        "White: Keep the tension and choose the moment for cxd5 or dxc5; or accept an isolated d4-pawn after ...dxc4 Bxc4 and ...cxd4 exd4, and use it for piece activity and attacking chances.",
+        "Black: Resolve the central tension with ...dxc4 and ...cxd4 to leave White with the isolated pawn. Alternatively, maintain the tension and challenge White's control with moves like ...b6 and ...Bb7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:36:05.730Z"
@@ -63494,7 +63494,7 @@
     "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7",
     "scid": "D35o",
     "analysis_json": {
-      "description": "The QGD Exchange Variation with 5.Bg5 leads to a strategically rich and complex middlegame, defined by the Carlsbad pawn structure. White aims to leverage a slight space advantage and the initiative by launching a 'minority attack' on the queenside, while Black seeks to neutralize this pressure and create counterplay. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and have a deep understanding of pawn structures and long-term planning.",
+      "description": "The QGD Exchange Variation with 5.Bg5 leads to a strategically rich and complex middlegame, defined by the Carlsbad pawn structure. White aims to leverage a slight space advantage and the initiative by launching a 'minority attack' on the queenside, while Black seeks to neutralise this pressure and create counterplay. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and have a deep understanding of pawn structures and long-term planning.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63537,9 +63537,9 @@
       ],
       "common_plans": [
         "White: Execute the minority attack with Rb1, b4-b5 to create a weakness on c6. Place a knight on the e5 outpost and control the c-file.",
-        "Black: Neutralize the minority attack, often with ...a6 and ...b5. Prepare a central break with ...f5 or ...c5 to challenge White's control.",
-        "White: Develop with Bd3, Qc2, and castles kingside, preparing to control the center and support the queenside attack.",
-        "Black: Complete development with ...O-O, ...Nbd7, and seek counterplay on the kingside or in the center if White overcommits to the queenside."
+        "Black: Slow the minority attack with ...a5, bring the queen's knight round via d7 and f8 to g6 or e6, and look for kingside play with ...Ne4 and ...f5 or a central ...c5 break.",
+        "White: Develop with Bd3, Qc2, and castles kingside, preparing to control the centre and support the queenside attack.",
+        "Black: Complete development with ...O-O, ...Nbd7, and seek counterplay on the kingside or in the centre if White overcommits to the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:09:43.075Z"

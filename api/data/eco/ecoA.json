@@ -8174,7 +8174,7 @@
     "name": "Polish: 2...Bxb4 3.Bxe5 Nf6",
     "scid": "A00s",
     "analysis_json": {
-      "description": "This variation of the Polish Opening leads to a sharp and dynamic struggle right from the start. White sacrifices a wing pawn to eliminate Black's central e5-pawn, creating an open, tactical game where piece activity and initiative are paramount. This line is well-suited for players who enjoy imbalanced positions and are comfortable navigating early tactical complications rather than engaging in a slow, strategic buildup.",
+      "description": "In this line of the Polish Opening the b- and e-pawns have been traded: 2...Bxb4 took White's b-pawn and 3.Bxe5 took back the e5-pawn, so material is level. White has the half-open b-file and a bishop on the long diagonal, while Black develops quickly and gains time by hitting the e5-bishop with ...Nc6, ...O-O and ...Re8 or ...d6, giving an open game where piece activity is paramount. This line is well-suited for players who enjoy imbalanced positions and are comfortable navigating early tactical complications rather than engaging in a slow, strategic buildup.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -8215,8 +8215,8 @@
         "Exploiting Open Lines"
       ],
       "common_plans": [
-        "White: Develop rapidly with Nf3, c4, and Nc3 to control the center and challenge Black's setup. The bishop on e5 is a key piece, but can also become a target. White often seeks to use the open b-file.",
-        "Black: Complete development with moves like ...d6, ...Be7, and ...0-0. Challenge White's active bishop on e5, often forcing it to move again, thereby gaining time. Black aims to consolidate and use the temporary material advantage to fuel a counterattack."
+        "White: Develop with Nf3 and e3 (or c4), castle kingside and use the half-open b-file and the long-diagonal bishop. The e5-bishop is a target, and Bxf6 is risky while ...Qxf6 would hit the a1-rook down the emptied diagonal.",
+        "Black: Complete development with ...O-O, ...Nc6 and ...d5 or ...d6, chasing White's active bishop on e5 to gain time, and aim for easy equality with the more harmonious pieces."
       ],
       "books": [
         {
@@ -32572,7 +32572,7 @@
     "name": "English: 1...g6",
     "scid": "A10",
     "analysis_json": {
-      "description": "The English with 1...g6 is a hypermodern and highly flexible defense. Black immediately fianchettoes the dark-squared bishop to control the long diagonal and influence the center from afar, rather than occupying it with pawns. This approach leads to a strategic, maneuvering game where Black waits to see White's setup before committing, often transposing into King's Indian or Grünfeld-like structures. It's perfect for patient, strategic players who enjoy flexibility and understanding subtle positional nuances.",
+      "description": "The English with 1...g6 is a hypermodern and highly flexible defence. Black immediately fianchettoes the dark-squared bishop to control the long diagonal and influence the centre from afar, rather than occupying it with pawns. This approach leads to a strategic, manoeuvring game where Black waits to see White's set-up before committing, often transposing into King's Indian or Grünfeld-like structures. It's perfect for patient, strategic players who enjoy flexibility and understanding subtle positional nuances.",
       "style_tags": [
         "Hypermodern",
         "Positional",
@@ -32614,7 +32614,7 @@
       ],
       "common_plans": [
         "For Black: Complete the kingside fianchetto and then challenge White's central space with pawn breaks like ...c5 or ...d6 followed by ...e5, using the Bg7 to exert long-range pressure.",
-        "For White: Establish a broad pawn center, typically with d4, control the key d5-square, and use the resulting space advantage to restrict Black's pieces and prepare an expansion on the queenside or in the center."
+        "For White: Establish a broad pawn centre, typically with d4, control the key d5-square, and use the resulting space advantage to restrict Black's pieces and prepare an expansion on the queenside or in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:18:09.079Z"
@@ -42915,7 +42915,7 @@
     "name": "English: Anglo-Indian, 2.Nc3 g6 3.g3",
     "scid": "A16",
     "analysis_json": {
-      "description": "This variation of the English Opening is a highly flexible and strategic system where White combines the flank control of c4 with a King's Indian Attack setup (g3, Bg2, Nf3). The game is characterized by a subtle, maneuvering battle for control of the center, particularly the critical d5 square. It is ideal for patient, strategic players who enjoy building pressure slowly and outplaying their opponents in complex middlegames, rather than seeking immediate tactical confrontations.",
+      "description": "This variation of the English Opening is a highly flexible and strategic system where White combines the flank control of c4 with a kingside fianchetto (g3, Bg2, Nf3), while Black has a King's Indian set-up. The game is characterised by a subtle, manoeuvring battle for control of the centre, particularly the critical d5 square. It is ideal for patient, strategic players who enjoy building pressure slowly and outplaying their opponents in complex middlegames, rather than seeking immediate tactical confrontations.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -42958,7 +42958,7 @@
       ],
       "common_plans": [
         "White: Prepare queenside expansion with Rb1 and b4-b5 to gain space and create weaknesses.",
-        "White: Play d4 at an opportune moment, often transposing into favorable King's Indian Defense structures where White is a tempo up.",
+        "White: Play d4 at an opportune moment, transposing into a Fianchetto King's Indian (or a Grünfeld if Black has played ...d5).",
         "Black: Challenge White's central control with a timely ...d5 pawn break.",
         "Black: Prepare a central push with ...d6 followed by ...e5 to fight for space and activate the light-squared bishop."
       ],
@@ -69017,7 +69017,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Symmetrical English with a double fianchetto is a highly strategic and flexible opening. Both sides mirror each other's setup, leading to a subtle battle for control of the center, particularly the critical d5 square. This opening is ideal for patient, positional players who enjoy maneuvering, understanding pawn structures, and accumulating small advantages over a long game rather than seeking immediate tactical clashes.",
+      "description": "The Symmetrical English with a double fianchetto is a highly strategic and flexible opening. Both sides mirror each other's set-up, leading to a subtle battle for control of the centre, particularly the critical d5 square. This opening is ideal for patient, positional players who enjoy manoeuvring, understanding pawn structures, and accumulating small advantages over a long game rather than seeking immediate tactical clashes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -69062,8 +69062,8 @@
       "common_plans": [
         "White's primary plan is to prepare and execute the d2-d4 pawn break to seize central space and open lines for the fianchettoed bishop.",
         "Black aims to control the d5 square, often preparing their own ...d7-d5 break to challenge White's central ambitions.",
-        "Both sides will maneuver to improve their pieces, often rerouting knights to optimal squares before committing to a central break.",
-        "A queenside expansion with a timely b4 (for White) or ...b5 (for Black) can be used to gain space and create a minority attack."
+        "Both sides will manoeuvre to improve their pieces, often rerouting knights to optimal squares before committing to a central break.",
+        "A queenside expansion with a timely b4 (for White) or ...b5 (for Black) can be used to gain space and open lines on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:00:58.416Z"

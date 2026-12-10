@@ -79,6 +79,12 @@ and the page must ask the learner's level. So the prototype is guess →
 reveal → "practise this line" into the play-through, and the measure is how
 many guessers start practice. The crowd's move is worth learning only as a
 "what you'll meet" fact; the lesson is in the ~142 positions of idea 1.
+12-10: prototype, draft [#276](https://github.com/Freddiekinns/chess-opening-explorer/pull/276)
+behind `?lab=guess`, stacked on #263. Up to four moves at the learner's level
+(5%+), alphabetical; the reveal gives share and score at the level and the
+Expert share, then practice. Status: `prototype`. Next: a cold tester's walk,
+then the owner's phone test. Open: on a phone it sits under the Overview,
+below the fold.
 
 **10. A calendar reminder instead of an account.** After a practice session:
 "Re-test this on Friday", downloading an `.ics` file. An if-then plan has a

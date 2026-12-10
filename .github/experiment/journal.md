@@ -3,6 +3,16 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 3 — 2026-12-10 — (in progress) the owner's Alapin answer, and the surprise rebuild
+Tag: deliver
+Plan: night 2 missed an owner comment ([#249, 23:06](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7568851330)):
+"Alapin is clearly an opening for white. We need to be somewhat sensible. We
+may need a slightly better rubric in that case. Questions yes and yes." That
+comes first: a better side rule on #263, then the surprise rebuild (question
+2: yes), and question 3 (yes) recorded. Idea 9 only if the night has room.
+Would change my mind: a rule that flips the main lines (KID Fianchetto, Open
+Sicilian) to White.
+
 ## Night 2 — 2026-12-09 — #263's lint fixed; phase 2's first explore night: 15 ideas, one data lead
 Tag: explore
 Plan: the owner started this run by hand at 23:02 and then wrote "Run" in the

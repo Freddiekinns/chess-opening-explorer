@@ -10388,7 +10388,7 @@
     "name": "Queen's Pawn: 3.g3 g6",
     "scid": "D02u",
     "analysis_json": {
-      "description": "This double fianchetto system leads to a highly strategic and flexible game, often resembling a quiet Catalan or a reversed King's Indian Attack. Both sides prioritize solid development and long-term positional pressure, creating a 'battle of the bishops' on the long diagonals. This opening is perfect for patient, strategic players who enjoy maneuvering and accumulating small advantages rather than engaging in immediate tactical complications.",
+      "description": "Both sides fianchetto the king's bishop in a symmetrical set-up with pawns on d4 and d5, so the bishops face each other down the long diagonals and the centre stays closed for now. Play is quiet and strategic: White's main way to create tension is c2-c4, which turns the game into a Neo-Grünfeld, while Black can strike first with ...c5. This opening is perfect for patient, strategic players who enjoy manoeuvring and accumulating small advantages rather than engaging in immediate tactical complications.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -10428,9 +10428,9 @@
         "Transpositional Play"
       ],
       "common_plans": [
-        "White: Playing c2-c4 to challenge Black's d5 pawn, transposing into a Catalan setup and fighting for central control.",
-        "Black: Countering in the center with ...c5 or solidifying with ...e6, aiming to neutralize the g2 bishop and create queenside counterplay.",
-        "Both sides: Maneuvering pieces to control the long diagonals and preparing for a slow, strategic middlegame battle focused on pawn breaks."
+        "White: Castling and then playing c2-c4 to challenge the d5-pawn, steering into a Neo-Grünfeld structure, or keeping things quieter with c2-c3 and Nbd2.",
+        "Black: Castling and challenging d4 with ...c5, or playing ...c6 with ...Bf5 or ...Bg4, aiming to neutralise the g2-bishop and develop smoothly.",
+        "Both sides: Manoeuvring pieces to control the long diagonals and preparing for a slow, strategic middlegame battle focused on pawn breaks."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:54:25.623Z"
@@ -17901,7 +17901,7 @@
       "eco_js": "Queen's Gambit Refused: Chigorin Defense, Modern Gambit"
     },
     "analysis_json": {
-      "description": "The Chigorin Defense's Modern Gambit is a sharp and provocative response to the Queen's Gambit, immediately creating an imbalanced and dynamic struggle. Black temporarily cedes the center by capturing on c4, aiming for rapid piece development and counter-attacking chances against White's central setup. This opening is perfect for aggressive, tactical players who thrive in complex positions and enjoy fighting for the initiative from the very first moves.",
+      "description": "The Chigorin Defence's Modern Gambit is a sharp and provocative response to the Queen's Gambit, immediately creating an imbalanced and dynamic struggle. Black temporarily cedes the centre by capturing on c4, aiming for rapid piece development and counter-attacking chances against White's central set-up. This opening is perfect for aggressive, tactical players who thrive in complex positions and enjoy fighting for the initiative from the very first moves.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -17943,8 +17943,8 @@
         "Central tension"
       ],
       "common_plans": [
-        "White: Recapture the c4-pawn (often via e3 and Bxc4), consolidate the center, and use the space advantage to build an attack.",
-        "Black: Challenge White's center with ...e5, use the active knight on c6 to pressure d4, and develop pieces quickly to create threats.",
+        "White: Recapture the c4-pawn (often via e3 and Bxc4), consolidate the centre, and use the space advantage to build an attack.",
+        "Black: Challenge White's centre with ...e5, use the active knight on c6 to pressure d4, and develop pieces quickly to create threats.",
         "White: Aim to play a timely e4 to seize a dominant central pawn duo and restrict Black's pieces.",
         "Black: Often develops the light-squared bishop to g4 to pin the f3-knight, increasing pressure on White's central defenders."
       ],
@@ -133623,7 +133623,7 @@
       "icsbot": "Modern Gambit, Chigorin Defense "
     },
     "analysis_json": {
-      "description": "The Chigorin Defense is a provocative and dynamic response to the Queen's Gambit, characterized by developing the knight to c6 to immediately challenge White's central control. This specific line, where Black captures on c4, leads to sharp, unbalanced positions where Black relies on rapid development and piece activity to compensate for White's potential space advantage. It is an excellent choice for creative and tactical players who enjoy fighting for the initiative from the very beginning and are comfortable in less conventional structures.",
+      "description": "The Chigorin Defence is a provocative and dynamic response to the Queen's Gambit, characterised by developing the knight to c6 to immediately challenge White's central control. This specific line, where Black captures on c4, leads to sharp, unbalanced positions where Black relies on rapid development and piece activity to compensate for White's potential space advantage. It is an excellent choice for creative and tactical players who enjoy fighting for the initiative from the very beginning and are comfortable in less conventional structures.",
       "style_tags": [
         "Dynamic",
         "Counter-attacking",
@@ -133664,9 +133664,9 @@
         "Fighting for the initiative"
       ],
       "common_plans": [
-        "White: Play 5. e4 or 5. a4 to regain the c4-pawn, build a strong pawn center, and try to exploit the unorthodox placement of Black's knight on c6.",
-        "Black: Challenge White's center with a timely ...e5 pawn break, develop the light-squared bishop to g4 to pin the f3-knight, and use active piece play to create threats and disrupt White's coordination.",
-        "Black: Sometimes attempt to hold the c4-pawn with ...b5, leading to sharp, gambit-like complications."
+        "White: Build a big centre with 5.e4 and regain the c4-pawn later with Bxc4, or kick the c6-knight at once with 5.d5, trying to exploit the knight's placement in front of Black's c-pawn.",
+        "Black: Challenge White's centre with a timely ...e5 pawn break, develop the light-squared bishop to g4 to pin the f3-knight, and use active piece play to create threats and disrupt White's coordination.",
+        "Black: Don't try to keep the c4-pawn (...b5 simply drops a pawn to Nxb5); instead use the time White spends regaining it to develop with ...Bg4 and ...e6 and put pressure on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:16:50.775Z"
@@ -134575,7 +134575,7 @@
     "moves": "1. d4 d5 2. e4 dxe4 3. Nc3 e6 4. f3",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Giertz-Peters Gambit is a sharp and aggressive line within the Blackmar-Diemer Gambit complex, where White immediately challenges Black's solid 3...e6 setup. By playing 4.f3, White commits to sacrificing a pawn to open the f-file, aiming for rapid development and a direct kingside attack. This opening is perfect for aggressive, tactical players who thrive on initiative and are willing to embrace risk for the chance of a quick knockout.",
+      "description": "The Giertz-Peters Gambit is a sharp and aggressive line within the Blackmar-Diemer Gambit complex, where White immediately challenges Black's solid 3...e6 set-up. By playing 4.f3, White commits to sacrificing a pawn to open the f-file, aiming for rapid development and a direct kingside attack. This opening is perfect for aggressive, tactical players who thrive on initiative and are willing to embrace risk for the chance of a quick knockout.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -134618,10 +134618,10 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "White aims to recapture on f3 with the knight, develop the light-squared bishop to c4, and often castle queenside to launch a pawn storm and use the open f-file for a rook lift and direct attack on Black's king.",
-        "Black seeks to neutralize White's initiative by completing development soundly (e.g., ...Nf6, ...Be7, ...0-0), challenging White's attacking pieces, and aiming to consolidate the extra pawn.",
+        "White: After 4...exf3 5.Nxf3, develop quickly with Bd3, Bg5 and Qe2, castle kingside and use the half-open f-file and the d3-bishop's aim at h7 for a direct attack on Black's king.",
+        "Black seeks to neutralise White's initiative by completing development soundly (e.g., ...Nf6, ...Be7, ...O-O), challenging White's attacking pieces, and aiming to consolidate the extra pawn.",
         "If Black survives the initial onslaught, the plan shifts to exploiting White's structural weaknesses and converting the material advantage in the middlegame or endgame.",
-        "White often sacrifices more material to keep the attack going, while Black looks for opportunities to counter-attack in the center or on the queenside once White is overextended."
+        "White often sacrifices more material to keep the attack going, while Black looks for opportunities to counter-attack in the centre or on the queenside once White is overextended."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:21:29.860Z"

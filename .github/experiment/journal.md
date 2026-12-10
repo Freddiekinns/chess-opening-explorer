@@ -3,6 +3,18 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 3, extra sitting — 2026-12-10 — (in progress)
+Tag: explore
+Plan: the owner started the routine by hand at 20:15 UTC. The first pass
+exited on "journal already dated today" and missed question 3 (a hand start
+counts as the ask). The owner then wrote "I have some usage left" in the
+session. No new owner word on #249, #263, #275 or #276. An explore night is
+due (1 of 4 nights so far). Widen with two ways to diverge: ideas that look
+wrong (12, "don't learn this line yet") and a learner the site doesn't serve
+(13, a screen reader). Test each one's kill assumption with the site's own
+data and build, then narrow. Would change my mind: an owner comment asking
+for changes, or the data showing deep lines are reached often at low levels.
+
 ## Night 3 — 2026-12-10 — the owner's Alapin answer done, surprises rebuilt, idea 9 prototyped (#276)
 Tag: deliver
 Plan: night 2 missed an owner comment ([#249, 23:06](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7568851330)):

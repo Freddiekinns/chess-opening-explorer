@@ -866,6 +866,12 @@ describe('PlayThrough (experiment prototype)', () => {
     ['Sicilian: Rossolimo', 'White'],
     ['Sicilian Defense: Moscow Variation', 'White'],
     ['Sicilian: 3.Bb5+', 'White'],
+    // Critic, night 3: sublines named with moves, the Smith-Morra, and names with no colon.
+    ['Sicilian: Moscow 3...Nc6 4.O-O', 'White'],
+    ['Sicilian: 3.Bb5+ Bd7 4.Bxd7+ Qxd7 5.O-O', 'White'],
+    ['Sicilian Defense: Smith-Morra Gambit Accepted', 'White'],
+    ['Sicilian: Smith-Morra, 3...dxc3', 'White'],
+    ['Sicilian Defense, Alapin Variation', 'White'],
     ['Sicilian: Najdorf', 'Black'],
     ['Sicilian: Open', 'Black'],
   ])("plays White's systems against a Black family as White: %s → %s", async (name, side) => {

@@ -6,7 +6,7 @@ import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplor
 import { trackEvent } from '../../lib/analytics';
 import { useAudio } from '../../hooks/useAudio';
 import styles from './PlayThrough.module.css';
-import { BLACK_FAMILIES, WHITE_SYSTEMS } from './blackFamilies';
+import { defaultSide } from './blackFamilies';
 
 /**
  * Gate B prototype (experiment, unlinked): watch the line with pauses where
@@ -69,28 +69,6 @@ interface Props {
   onSideChange?: (side: Side) => void;
   /** Where the steps go instead of under the board: the page's right column on desktop. */
   panelSlot?: HTMLElement | null;
-}
-
-/**
- * The learner's side from the name's last telling word: Defense, Declined,
- * Accepted, Countergambit or Counterattack are Black's; Gambit, Attack, System
- * or Opening are White's. Center Attack is White's, Traxler Counterattack
- * Black's. No such word: the family's side, so "Sicilian: Sozin-Najdorf" is
- * Black's (owner, #249: a rough rubric for the obvious ones). Otherwise White.
- * Before all that, White's own systems against a Black family, such as the
- * Alapin Sicilian, are White's with every subline (`WHITE_SYSTEMS`).
- */
-function defaultSide(name: string, family?: string): Side {
-  const variation = name
-    .split(': ')[1]
-    ?.split(', ')[0]
-    .replace(/ Variation$/, '');
-  if (family && variation && WHITE_SYSTEMS[family]?.has(variation)) return 'white';
-  let side: Side | null = null;
-  const re =
-    /(Defen[cs]e|Declined|Accepted|Countergambit|Counterattack)|(Gambit|Attack|System|Opening)/g;
-  for (const m of name.matchAll(re)) side = m[1] ? 'black' : 'white';
-  return side ?? (family && BLACK_FAMILIES.has(family) ? 'black' : 'white');
 }
 
 interface MoveRow {

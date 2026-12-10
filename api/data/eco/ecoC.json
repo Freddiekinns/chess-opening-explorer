@@ -41583,7 +41583,7 @@
       "icsbot": "Mieses Variation, Vienna "
     },
     "analysis_json": {
-      "description": "The Vienna Game: Mieses Variation is a quiet and flexible system where White opts for a kingside fianchetto. Instead of immediate central confrontation, White builds a solid, strategic position, often resembling a King's Indian Attack setup. This opening is perfect for positional players who enjoy subtle maneuvering, long-term planning, and building pressure slowly rather than engaging in early tactical brawls.",
+      "description": "The Vienna Game: Mieses Variation is a quiet and flexible system where White opts for a kingside fianchetto. Instead of immediate central confrontation, White builds a solid, strategic position with Bg2, d3 and Nge2, keeping the f-pawn free for a later f2-f4. This opening is perfect for positional players who enjoy subtle manoeuvring, long-term planning, and building pressure slowly rather than engaging in early tactical brawls.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -41625,10 +41625,10 @@
         "Flexible Central Structure"
       ],
       "common_plans": [
-        "White: Complete development with Bg2, Nf3, and O-O, often followed by d3 to create a solid pawn chain and prepare a future f2-f4 push.",
-        "White: Control the center and use the Bg2 to pressure Black's position, potentially preparing a d4 pawn break later in the game.",
-        "Black: Challenge White's setup with an early ...d5, aiming to open the center and neutralize the g2 bishop.",
-        "Black: Develop harmoniously with moves like ...Bc5 and ...d6, creating a solid structure and looking for counterplay on the queenside or in the center."
+        "White: Complete development with Bg2, d3 and Nge2 (keeping the f-pawn free), castle, and prepare a later f2-f4 push.",
+        "White: Control the centre and use the Bg2 to pressure Black's position, potentially preparing a d4 pawn break later in the game.",
+        "Black: Challenge White's setup with an early ...d5, aiming to open the centre and neutralise the g2 bishop.",
+        "Black: Develop harmoniously with moves like ...Bc5 and ...d6, creating a solid structure and looking for counterplay on the queenside or in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:25:50.146Z"
@@ -68117,7 +68117,7 @@
       "icsbot": "Klein Variation, Philidor "
     },
     "analysis_json": {
-      "description": "The Klein Variation is a sharp and aggressive approach against the Nimzowitsch Variation of the Philidor Defense. White prioritizes rapid development and attacking potential, often sacrificing the e4 pawn to gain a powerful initiative against the Black king. This opening leads to tactical, open games and is well-suited for aggressive players who thrive on seizing the initiative and are comfortable navigating complex, unbalanced positions.",
+      "description": "The Klein Variation is a sharp and aggressive approach against the Nimzowitsch Variation of the Philidor Defence. White prioritises rapid development and attacking potential, often sacrificing the e4 pawn to gain a powerful initiative against the Black king. This opening leads to tactical, open games and is well-suited for aggressive players who thrive on seizing the initiative and are comfortable navigating complex, unbalanced positions.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -92622,7 +92622,7 @@
     "name": "Italian: Hungarian Defence, 4.d4 d6",
     "scid": "C50g",
     "analysis_json": {
-      "description": "The Hungarian Defence with 4...d6 is a highly solid and reliable system against the Italian Game. By reinforcing the center without exchanging pawns, Black steers the game into quieter, more strategic waters, avoiding the sharp tactical battles common in other Italian lines. This opening is perfect for the positional player who enjoys maneuvering, building a robust pawn structure, and outplaying their opponent in a long-term strategic struggle.",
+      "description": "The Hungarian Defence with 4...d6 is a highly solid and reliable system against the Italian Game. By reinforcing the centre without exchanging pawns, Black steers the game into quieter, more strategic waters, avoiding the sharp tactical battles common in other Italian lines. This opening is perfect for the positional player who enjoys manoeuvring, building a robust pawn structure, and outplaying their opponent in a long-term strategic struggle.",
       "style_tags": [
         "Solid",
         "Positional",
@@ -92661,9 +92661,9 @@
         "Prophylactic play"
       ],
       "common_plans": [
-        "White: Complete development, control the center, and often play c3 to prepare for a queenside expansion or a central push.",
-        "Black: Maintain a solid pawn structure, complete development with ...Nf6 and ...0-0, and prepare for counterplay with moves like ...a6 and ...b5 or a fianchetto with ...b6 and ...Bb7.",
-        "Both sides often maneuver behind their pawn chains, looking for the right moment to open the position on their own terms."
+        "White: Choose between d4-d5, gaining space and driving the c6-knight back, and dxe5 dxe5 Qxd8+, a queenless position where White keeps a small edge; otherwise develop with Nc3, h3 and O-O.",
+        "Black: Complete development with ...Nf6 and ...O-O and hold the e5-point; if White closes the centre by advancing the d-pawn, answer with ...Nb8 or ...Na5 (hitting the c4-bishop), then prepare ...c6 or ...f5.",
+        "Both sides often manoeuvre behind their pawn chains, looking for the right moment to open the position on their own terms."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:13:29.531Z"
@@ -105074,8 +105074,8 @@
         "King Hunt"
       ],
       "common_plans": [
-        "White: Consolidate the king's position, complete development, neutralize threats, and convert the material advantage.",
-        "Black: Maintain the initiative with relentless attacks on the exposed king, use queen and knight coordination to create mating nets, and prevent White from stabilizing."
+        "White: After 6...Nxe4+, find a safe square for the king (Kg1 and Ke3 are the main tries), give back material where needed, complete development and convert the extra piece.",
+        "Black: Strike at once with 6...Nxe4+, then bring the queen to h4 and the rook to f8, using the exposed king and the f-file to regain material or build a mating attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:11:18.463Z"

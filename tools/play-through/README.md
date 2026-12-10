@@ -118,7 +118,9 @@ moved (below).
 moved (filter `pages.json`), back up the four surprises files first, then put
 the old entries back for every other page. That keeps the engine's
 non-determinism (below) off pages the change didn't touch. Done this way on
-2026-12-10: 463 pages, of which 115 had White-side surprises.
+2026-12-10: 457 pages (439 Black-defence pages that `dev-cover.js` had built as
+White, and 18 White systems); their 203 questions were all for the wrong side,
+and they now have 396, all for the page's side.
 
 ## Reproducibility
 

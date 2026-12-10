@@ -31420,5 +31420,65 @@
     "verdict": "fixed",
     "contentHash": "ce1656e13e8e1fab",
     "notes": "Plan 1 b3/Bb2 now described as a double fianchetto. Spellings (Defense, maneuvering, center)."
+  },
+  "rnbqk2r/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 b kq - 4 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "373993aa202653dc",
+    "notes": "Plan 1 b4-b5 push replaced with b3/Bb2 or d4 and pressure on d5 (Qc2, Rd1). Spellings (maneuvering, center)."
+  },
+  "rnbqkbnr/pp3ppp/4p3/2pP4/3P4/2P5/PP3PPP/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "fd71d4ad7918131a",
+    "notes": "Overview said 4...exd5 typically gives Black an IQP and ignored 4...Qxd5 (the main Alapin route); now both recaptures, with dxc5 creating the IQP. Plan 1 blockade now conditional on dxc5. Spellings."
+  },
+  "r1bqkb1r/pppp1ppp/2n5/4p3/2BPn3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "needs-research",
+    "contentHash": "90b0258ad34cdedc",
+    "notes": "Overview rewritten (5.Bd5 hits both knights, 5.dxe5 regains the pawn; accepted). Plan 1 still wrong: it calls 5.dxe5 a recapture on e4 and claims a development lead White does not have. Two rewrites were rejected (\"regain the e5-pawn\" wording; \"extra tempo\" White does not have), so the old plan stays with spelling fixed only. Reviewer suggested: win the pawn back with dxe5 or hit the knight with Bd5/Qe2 and use the exposed knight to gain time."
+  },
+  "rnbqkb1r/pp2pppp/2p2n2/3p4/2P5/4PN2/PP1P1PPP/RNBQKB1R w KQkq - 1 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "ed1881a910981aba",
+    "notes": "Plan 4 called b2-bishop vs f5/g6-bishop a bishop battle; they are on opposite colours. Now ...Bf5/...Bg4 before ...e6. Spellings."
+  },
+  "rnbqkb1r/ppp1pppp/3p1n2/8/5P2/5N2/PPPPP1PP/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "21fe0cd3cf0ee132",
+    "notes": "American spellings only (Defense, centered, maneuvering, center)."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/2N2NP1/PP1PPP1P/R1BQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "c91653c6bb90c57e",
+    "notes": "Plan 2 called the c5/b4 bishop light-squared (it is the f8, dark-squared bishop); now ...d5 reversed Dragon or ...Bb4/...Bc5. Generic plan 4 replaced with reversed-Dragon queenside play (a3, b4, Rb1). Spellings."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/8/2PNP3/2N1B3/PP2BPPP/R2Q1RK1 b - - 1 9": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "570103e58ce28a37",
+    "notes": "Plan 4 made concrete (...Nd7-c5, ...a5, ...Qa5, ...b5/...f5). Spellings (Utilize, center, favorable, maneuver)."
+  },
+  "rnbqkb1r/ppp1pppp/5n2/3p4/8/1P3N2/P1PPPPPP/RNBQKB1R w KQkq - 1 3": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "c32da283687eb289",
+    "notes": "Castling written 0-0; spellings (center, maneuvering)."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/8/8/3P1NP1/PPP1PPBP/RNBQ1RK1 w - - 0 6": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "767d48a6bf148acb",
+    "notes": "American spellings only (maneuvering, neutralize, center)."
+  },
+  "r1bqkbnr/pp1ppp1p/2n3p1/8/4P3/2N2N2/PP3PPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "b786ad225f7a6a0e",
+    "notes": "Plans made concrete: White uses e4-e5 to blunt g7, Black ...d6 stops it. Spellings (neutralize, neutralizing, defense)."
   }
 }

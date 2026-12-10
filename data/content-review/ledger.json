@@ -30880,5 +30880,65 @@
     "verdict": "fixed",
     "contentHash": "0e327ea778a1a759",
     "notes": "Overview said 4.exd5 forces ...Nxd5 (4...exd5 is the main reply) and Plan 1 had c4 hitting a d5-knight. Rewritten for the Exchange French structure."
+  },
+  "rnbqkbnr/1p3ppp/p2pp3/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "4feb4344d8fdddf8",
+    "notes": "American spellings only (defense, maneuvering, center)."
+  },
+  "r1bqkbnr/pppp1ppp/2n5/8/2Q1P3/8/PPP2PPP/RNB1KBNR b KQkq - 2 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "4a0705f541a884c3",
+    "notes": "Plan 1 developed the bishop to c4, where White's queen stands; overview missed the queen's pressure on f7 and the tempo-gaining ...d5, ...Ne5, ...Bb4+; Plan 4 vague. Spellings (Center Game, center). Reviewer rejected a first overview that listed an impossible Qa5 retreat; corrected to a4 and re-accepted."
+  },
+  "rnbqkb1r/pp1ppppp/5n2/2p5/2P5/2N3P1/PP1PPP1P/R1BQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "ec6ed41bace482d1",
+    "notes": "Plan 4 was generic ('break the symmetry favorably'); now Black's main 3...d5 4.cxd5 Nxd5. Spellings (maneuver, neutralize)."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/8/2PP4/2N3P1/PP2PPBP/R1BQK1NR w KQ - 0 6": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "6be92f2ac00af2c0",
+    "notes": "Plan 3 (neutralise Black's dark-squared bishop) was vague; now Nf3, O-O and the e2-e4 / d4-d5 choice. Spellings (maneuvering, center, maneuver)."
+  },
+  "r1bqk1nr/ppp1ppbp/2np2p1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "62cea4dc4fe898a6",
+    "notes": "White plan (Be3 and f3) and Black plan 3 (open the position) ignored the usual 5.Be3 e5 6.d5 Nce7 closed centre and ...f5. Spellings (Defense, center, neutralize)."
+  },
+  "rnbqkb1r/pp3ppp/3p1n2/2pP4/8/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "7b948b1cf2d652fd",
+    "notes": "White plan proposed f2-f4 with no e-pawn advanced; now e2-e4 and the e4-e5 break. Spellings (defense, center)."
+  },
+  "r1bqk1nr/pppp1ppp/2n5/2b5/2BpP3/5N2/PPP2PPP/RNBQ1RK1 b kq - 3 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "d6f51fdab754e90a",
+    "notes": "Plan 3 used an open d-file that does not exist (Black pawn on d4); now 5...Nf6 6.e5 Max Lange and 5...d6 6.c3. Spellings (prioritizes, center, neutralize)."
+  },
+  "rn1qkbnr/pp2pppp/2p5/3p4/4P3/2N2b1P/PPPP1PP1/R1BQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "5d56be250bfa2574",
+    "notes": "American spellings only (neutralize, maneuvering, Utilize, center, favorable)."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/8/2PNP3/2N1B3/PP2BPPP/R2QK2R w KQ - 0 9": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "a210f484683f1bb1",
+    "notes": "Black plan centred on ...d5 and Plan 3 named White's own pawn squares as Black targets; now ...Nxd4, ...Bd7-c6, ...a5, ...Nd7-c5 and White's O-O, Qd2, Rac1. Spellings (characterized, maneuvering, Utilize)."
+  },
+  "rnbqkbnr/pppp1p1p/8/6p1/3PPp2/5N2/PPP3PP/RNBQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "f1df7d284333af4c",
+    "notes": "Plans 2 and 3 missed 4...g4 and White's Bxf4 or Ne5; now concrete. Spellings (center, favorable)."
   }
 }

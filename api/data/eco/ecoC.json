@@ -35175,7 +35175,7 @@
       "icsbot": "Hall Variation, Center "
     },
     "analysis_json": {
-      "description": "The Center Game's Hall Variation (4.Qc4) is an offbeat and strategic approach where White repositions the queen to a square that eyes the center and the queenside. Unlike the more common 4.Qe3, this move leads to a less theoretical game, where White aims to prove the queen is an asset rather than a target. This opening is well-suited for creative, strategic players who enjoy posing unique problems and navigating unbalanced positions where understanding tempo and piece activity is key.",
+      "description": "The Centre Game's Hall Variation (4.Qc4) puts White's early queen on c4, where she eyes f7 and the c-file, instead of the usual retreats to e3, a4 or d1. Black can gain further time on the exposed queen with ...Nf6, ...d5, ...Ne5 or ...Bb4+, so White must be careful not to fall behind in development. The line is rare and little analysed, and suits creative players who enjoy unbalanced positions where tempo and piece activity decide the game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -35215,10 +35215,10 @@
         "Prophylaxis against Black's central breaks"
       ],
       "common_plans": [
-        "White: Develop with Nf3, Bc4/Bb5, and O-O, using the queen to control the center and prepare for potential queenside pressure.",
+        "White: Develop quickly with Nf3, Nc3 and a bishop to e2 or d3 (the queen occupies c4), castle, and keep the queen out of reach of ...d5, ...Ne5 and ...b5, which all gain time on her.",
         "Black: Develop rapidly with ...Nf6 and ...Be7/Bc5, aiming to challenge White's central setup with a timely ...d5 pawn break, gaining tempo on the white queen.",
         "Black: Adopt a fianchetto setup with ...g6 and ...Bg7 to control the long diagonal and prepare to undermine White's central pawn.",
-        "White: Maintain flexibility, often delaying the development of the c1-bishop, and trying to create a solid pawn structure that justifies the queen's early excursion."
+        "White: Avoid further queen moves where possible, support the e4-pawn with Nc3 and finish development smoothly; once the king is safe, the queen's early activity against f7 can become an asset rather than a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T00:02:17.023Z"
@@ -58870,7 +58870,7 @@
       "icsbot": "Rosentreter Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Rosentreter Gambit is a fiercely aggressive and double-edged response to Black's g5 push in the King's Gambit. White immediately challenges Black's flank expansion by building a powerful center with 4.d4, aiming to blow the position open for a decisive attack. This opening leads to wild, tactical complications and is perfect for daring, attacking players who are comfortable with high-risk, high-reward scenarios.",
+      "description": "The Rosentreter Gambit is a fiercely aggressive and double-edged response to Black's g5 push in the King's Gambit. White immediately challenges Black's flank expansion by building a powerful centre with 4.d4, aiming to blow the position open for a decisive attack. This opening leads to wild, tactical complications and is perfect for daring, attacking players who are comfortable with high-risk, high-reward scenarios.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -58911,10 +58911,10 @@
         "Attacking a Weakened King"
       ],
       "common_plans": [
-        "White: Rapidly develop pieces towards the center and kingside, often with Bc4, preparing to sacrifice more material to open lines against the weakened Black king.",
-        "White: Control the center with the d-pawn and prepare a central break with c3 and/or e5 to dismantle Black's defenses.",
-        "Black: Solidify the kingside pawn structure with ...h6, develop quickly with moves like ...Bg7 and ...d5, and prepare to counter-attack White's potentially exposed king.",
-        "Black: Consolidate the extra pawn, trade pieces when favorable, and aim to survive the initial onslaught to convert the material advantage in the endgame."
+        "White: Rapidly develop pieces towards the centre and kingside, often with Bc4, preparing to sacrifice more material to open lines against the weakened Black king.",
+        "White: Use the d4-e4 centre and the half-open f-file, win back the f4-pawn with Bxf4 when possible, and prepare e4-e5 to open lines against the black king.",
+        "Black: Kick the f3-knight with ...g4, taking more material if White answers with Bxf4 or Ne5, or keep the pawn chain with ...h6 and ...Bg7; then develop quickly and counter in the centre with ...d6 or ...d5.",
+        "Black: Consolidate the extra material, trade pieces when favourable, and aim to survive the initial onslaught to convert the material advantage in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:17:52.493Z"
@@ -78205,7 +78205,7 @@
     "name": "Scotch Gambit: 5.O-O",
     "scid": "C44y",
     "analysis_json": {
-      "description": "The Scotch Gambit with 5.O-O is a dynamic and aggressive approach where White prioritizes rapid development and king safety over immediate material recovery. By sacrificing a central pawn, White aims to seize the initiative, create attacking chances against the f7-square, and exploit open files for the rooks. This opening is perfect for players who enjoy open, tactical positions and are comfortable playing with long-term compensation for a pawn.",
+      "description": "The Scotch Gambit with 5.O-O is a dynamic and aggressive approach where White prioritises rapid development and king safety over immediate material recovery. By sacrificing a central pawn, White aims to seize the initiative, create attacking chances against the f7-square, and exploit open files for the rooks. This opening is perfect for players who enjoy open, tactical positions and are comfortable playing with long-term compensation for a pawn.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -78247,9 +78247,9 @@
       ],
       "common_plans": [
         "White: Play c3 to challenge the d4 pawn, followed by Qb3 to add pressure on f7 and b7. Develop the rook to e1 to support the e4 pawn and create threats along the e-file.",
-        "Black: Solidify the center with ...d6, develop the knight to f6, and prepare to challenge White's active bishop, often with ...Na5 or by preparing a ...d5 pawn break.",
-        "White: Use the open d-file for the queen or rook and seek tactical opportunities based on superior development.",
-        "Black: Complete development, castle, and use the extra pawn to create a solid central structure, aiming to neutralize White's initiative and convert the material advantage."
+        "Black: Solidify the centre with ...d6, develop the knight to f6, and prepare to challenge White's active bishop, often with ...Na5 or by preparing a ...d5 pawn break.",
+        "White: Meet 5...Nf6 with e4-e5, steering into the sharp Max Lange Attack, or after 5...d6 play c3 to reopen the centre and use the lead in development.",
+        "Black: Complete development, castle, and use the extra pawn to create a solid central structure, aiming to neutralise White's initiative and convert the material advantage."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:00:53.702Z"

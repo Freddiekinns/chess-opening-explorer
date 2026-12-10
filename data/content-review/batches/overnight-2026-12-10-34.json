@@ -9,8 +9,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 1 suggested consolidating d4 with e3; the main move is e4 (Exchange Grünfeld after ...Nxc3 bxc3), with Bd2/Qb3 as quieter tries. Spelling (center).",
+      "severity": "minor"
     },
     {
       "fen": "rnbqkbnr/pppppp1p/8/6p1/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
@@ -19,8 +20,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 1 said 2.e4 challenges the g5-pawn and missed that it simply hangs to 2.Bxg5; overview now explains the gambit (2.Bxg5, ...Bg7/...c5 against d4). Spellings (Defense, materializes).",
+      "severity": "substantive"
     },
     {
       "fen": "rnbq1rk1/ppppppbp/5np1/8/2P5/5NP1/PP1PPPBP/RNBQK2R w KQ - 3 5",
@@ -29,8 +31,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "American spellings only (characterized, maneuvering, center).",
+      "severity": "format"
     },
     {
       "fen": "rnbqkb1r/pp3ppp/2p2p2/8/2BP4/8/PPP2PPP/R1BQK1NR b KQkq - 1 6",
@@ -39,8 +42,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 1 now names the main idea, White's healthy queenside majority against the doubled f-pawns. Plan 3 claimed a fight for d5; now c3 and Qb3 with the c4-bishop against f7 (a first version with Qc2 was rejected; reworded and accepted). Spellings.",
+      "severity": "minor"
     },
     {
       "fen": "r2qkbnr/pp1npppp/3p4/2p5/4P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 1 5",
@@ -49,8 +53,8 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "needs-research",
+      "notes": "Plan 4 is wrong: it sends the d7-knight to c5, where Black's own pawn stands. Two rewrites were rejected (...Nb6 unconfirmed; ...Ne5 is not an outpost with Nf3 and c3/d4 to come), so the old plan stays with spelling fixed only. Other spellings fixed (center, maneuvering, Maneuver)."
     },
     {
       "fen": "rnbqkb1r/pppppppp/8/8/2B1n3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 3",
@@ -59,8 +63,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "American spellings only (neutralize).",
+      "severity": "format"
     },
     {
       "fen": "rn1qkb1r/ppp1pppp/5n2/3p1b2/8/5NP1/PPPPPPBP/RNBQK2R w KQkq - 3 4",
@@ -69,8 +74,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "American spellings only (prioritizes, maneuvering, center).",
+      "severity": "format"
     },
     {
       "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2PP4/4P3/PP3PPP/RNBQKBNR b KQkq - 0 3",
@@ -79,8 +85,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 2 had Black creating an IQP for themselves; after ...exd4 exd4 and ...d5/cxd5 the isolated pawn is White's. Overview and plans 1-3 rewritten around that. Castling 0-0, spellings.",
+      "severity": "substantive"
     },
     {
       "fen": "r1bqkb1r/pppppppp/2n2n2/8/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 2 3",
@@ -89,8 +96,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 1 proposed an immediate ...e5; now ...d6/...e5 or ...e6/...Bb4. Plan 3 sent the knight to e7; after d4-d5 (before ...e5) it goes to e5. Spellings (center).",
+      "severity": "minor"
     },
     {
       "fen": "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/5P2/PPP3PP/RNBQKB1R b KQkq - 0 5",
@@ -99,8 +107,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 2 called the squares weakened by f3 light; they are dark (e3, the g1-a7 diagonal). Plan 3 now Be3, Qd2 and O-O-O with g4/h4 against ...g6. Castling 0-0, spellings.",
+      "severity": "substantive"
     }
   ]
 }

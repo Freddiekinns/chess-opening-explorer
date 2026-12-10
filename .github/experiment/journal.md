@@ -39,7 +39,7 @@ your level"). Idea 13 → testing.
 Decided: #277 stacks on #263 rather than `main`, to spare the owner a
 conflict. Losing the undocumented right-click arrows on the page board is
 accepted unless the owner objects.
-Asked / told the owner: [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7595316708), #277.
+Asked / told the owner: [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7599489682), #277.
 Next: the owner's word on #263/#276/#277 and the borderline lines; idea 12
 as a `?lab=` line on the page; weekly report on Friday's run.
 Stopped because: the explore loop is done for two ideas and the fix is

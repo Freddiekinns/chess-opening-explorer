@@ -12792,7 +12792,7 @@
     "name": "French: Tarrasch, Open, 4.exd5",
     "scid": "C07i",
     "analysis_json": {
-      "description": "The Open Tarrasch, initiated by 4.exd5, leads to one of the most classic and instructive pawn structures in chess: the Isolated Queen's Pawn (IQP). The game becomes a strategic battle where White tries to blockade and attack the isolated d5-pawn, while Black uses it as a source of dynamic potential and central control to launch an attack. This opening is perfect for players who enjoy clear strategic plans and want to master the nuances of a fundamental middlegame theme.",
+      "description": "After 4.exd5 Black chooses between 4...exd5, which usually leaves Black with an isolated queen's pawn once White plays dxc5, and 4...Qxd5, which avoids the isolated pawn but lets White gain time on the queen with Ngf3 and Bc4. In the IQP lines White tries to blockade and attack the d5-pawn, while Black uses it for space and active piece play. This opening is perfect for players who enjoy clear strategic plans and want to master the nuances of a fundamental middlegame theme.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -12833,10 +12833,10 @@
         "Piece Activity vs. Structural Weakness"
       ],
       "common_plans": [
-        "White: Blockade the d5-pawn (often with a knight on d4), exchange pieces to reach a favorable endgame, and attack the weak pawn.",
+        "White: Blockade the d5-pawn (often with a knight on d4), exchange pieces to reach a favourable endgame, and attack the weak pawn.",
         "Black: Use the d5-pawn to support active pieces and a kingside attack, avoid simplifying exchanges, and aim for the d5-d4 pawn break.",
-        "White: Develop pieces harmoniously (Ngf3, Bc4, O-O) to put pressure on Black's center and prepare to exploit the weak pawn.",
-        "Black: Utilize the semi-open c-file for the rook and challenge White's control of the center with active piece play."
+        "White: Develop with Ngf3, Bb5 (pinning a knight on c6) and O-O, then take on c5 at a good moment to leave Black with an isolated d-pawn.",
+        "Black: Use the half-open c-file for a rook and challenge White's control of the centre with active piece play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:41:02.078Z"
@@ -17649,7 +17649,7 @@
       "icsbot": "Svenonius Variation, French "
     },
     "analysis_json": {
-      "description": "White releases the central tension, but by delaying the exchange until after ...Nf6, forces Black to recapture with the knight. This leads to a more open and dynamic game than the standard Exchange Variation, focusing on piece play rather than complex pawn structures. It's an excellent choice for players who want to sidestep the main theoretical battles of the French while aiming for a small but persistent edge in a clear, strategic position.",
+      "description": "White releases the central tension with 4.exd5. Black nearly always recaptures 4...exd5, reaching an Exchange French structure with symmetrical pawns and an open e-file; 4...Nxd5 is a rarer alternative. The play revolves around piece activity, the pins Bg5 and ...Bb4 or ...Bg4, and the fight for the open e-file rather than pawn breaks. It's a choice for players who want to sidestep the main theoretical battles of the French in a clear, strategic position.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -17689,8 +17689,8 @@
         "Transition to an open middlegame"
       ],
       "common_plans": [
-        "White: Develop harmoniously (Nf3, Bd3), challenge the d5-knight with c4, and control the center.",
-        "Black: Solidify the d5-knight, challenge White's center with ...c5, and complete development to achieve equality."
+        "White: Develop with Bd3, Nf3 (or Nge2) and O-O, pin the f6-knight with Bg5, and fight for the open e-file and the e5-square.",
+        "Black: Develop actively with ...Bd6 or ...Bb4 (pinning the c3-knight), ...O-O and ...Re8 to contest the e-file, and use ...Bg4 or a later ...c5 to unbalance the symmetry."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:07:37.765Z"
@@ -72205,7 +72205,7 @@
     "name": "Russian Game: Classical, 6.Bd3",
     "scid": "C42q",
     "analysis_json": {
-      "description": "The Classical Variation with 6.Bd3 is a cornerstone of the Russian Game, leading to a strategically rich and balanced position. White develops naturally, puts pressure on the center, and prepares to castle, while Black maintains a rock-solid structure. The game typically evolves into a sophisticated maneuvering battle, where understanding piece placement and long-term plans is more critical than sharp tactics, making it ideal for strategic players who enjoy accumulating small advantages.",
+      "description": "The Classical Variation with 6.Bd3 is a cornerstone of the Russian Game, leading to a strategically rich and balanced position. White develops naturally, puts pressure on the centre, and prepares to castle, while Black maintains a rock-solid structure. The game typically evolves into a sophisticated manoeuvring battle, where understanding piece placement and long-term plans is more critical than sharp tactics, making it ideal for strategic players who enjoy accumulating small advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -72247,8 +72247,8 @@
       ],
       "common_plans": [
         "White's Plan: Challenge Black's central d5-pawn with c2-c4, develop the b1-knight (to c3 or d2), and use the active Bd3 to create pressure.",
-        "Black's Plan: Solidify the center with ...Be7, ...Nc6, and ...O-O, neutralize White's pressure, and seek counterplay by rerouting the e4-knight or preparing a ...c5 pawn break.",
-        "Both sides often maneuver to trade pieces, aiming to reach a favorable endgame by creating and exploiting small, lasting advantages."
+        "Black's Plan: Keep the e4-knight posted, develop with ...Be7 or ...Bd6, ...Nc6 and ...O-O, then harass the d3-bishop with ...Nb4 or pin the f3-knight with ...Bg4.",
+        "Both sides often manoeuvre to trade pieces, aiming to reach a favourable endgame by creating and exploiting small, lasting advantages."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:29:16.884Z"

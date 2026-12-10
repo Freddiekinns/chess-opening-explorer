@@ -145,18 +145,19 @@ const OpeningDetailPage: React.FC = () => {
   // Back button closes it instead of leaving the page.
   const location = useLocation();
   const navigate = useNavigate();
+  const lab = new URLSearchParams(location.search).get('lab');
+  // ?lab=guess practises in the play-through too: its reveal leads there.
   const labPlayThrough =
     PLAY_THROUGH_ON ||
-    new URLSearchParams(location.search).get('lab') === 'playthrough' ||
+    lab === 'playthrough' ||
+    lab === 'guess' ||
     window.location.hostname.endsWith('.vercel.app');
   useEffect(() => {
     if (labPlayThrough) void loadPlayThrough();
   }, [labPlayThrough]);
   // Guess the move before the stats (experiment, idea 9): ?lab=guess, and on
   // Vercel previews for the same reason as the play-through.
-  const labGuess =
-    new URLSearchParams(location.search).get('lab') === 'guess' ||
-    window.location.hostname.endsWith('.vercel.app');
+  const labGuess = lab === 'guess' || window.location.hostname.endsWith('.vercel.app');
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -606,6 +607,18 @@ const OpeningDetailPage: React.FC = () => {
     trackEvent('practice_start');
     startPractice();
   }, [startPractice, labPlayThrough, openPlayThrough]);
+
+  // Above the stats: under the board on a phone, atop the right column on desktop.
+  const guessCard =
+    labGuess && !playingThrough && opening ? (
+      <GuessFirst
+        key={opening.fen}
+        bands={pageBands?.bands}
+        level={myLevel}
+        fen={opening.fen}
+        onPractise={handlePracticeClick}
+      />
+    ) : null;
 
   const exitPractice = useCallback(() => {
     if (autoPlayTimeoutRef.current) {
@@ -1588,15 +1601,7 @@ const OpeningDetailPage: React.FC = () => {
               </div>
             )}
 
-            {labGuess && !playingThrough && (
-              <GuessFirst
-                key={opening.fen}
-                bands={pageBands?.bands}
-                level={myLevel}
-                fen={opening.fen}
-                onPractise={handlePracticeClick}
-              />
-            )}
+            {guessCard}
 
             {/* While practising, the explorer would describe the page's position,
                 not the one on the practice board (as on desktop). */}
@@ -1662,6 +1667,7 @@ const OpeningDetailPage: React.FC = () => {
             {/* While practising, the steps take this column: the explorer below
                 would describe the page's position, not the one on the board. */}
             <div ref={setPracticeSlot} />
+            {guessCard}
             {!playingThrough && (
               <>
                 {/* Overview — about this opening */}

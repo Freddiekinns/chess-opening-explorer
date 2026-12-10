@@ -19,14 +19,36 @@ const ps = require(
   )
 );
 const pages = JSON.parse(fs.readFileSync(process.argv[2]));
-// The prototype's defaultSide: the name's last telling word.
-const side = (n) => {
-  let s = 'w';
+// The page's defaultSide (PlayThrough.tsx): White's own systems against a Black
+// family first, then the name's last telling word, then the family's side.
+// WHITE_SYSTEMS is kept in step with packages/web/.../detail/blackFamilies.ts.
+const families = JSON.parse(
+  fs.readFileSync(path.resolve(__dirname, '..', '..', 'api', 'data', 'families.json'))
+);
+const WHITE_SYSTEMS = {
+  sicilian: new Set([
+    'Alapin',
+    'Delayed Alapin',
+    'Closed',
+    'Grand Prix',
+    'Rossolimo',
+    'Moscow',
+    '3.Bb5+',
+    'Bowdler Attack',
+  ]),
+};
+const side = (n, family) => {
+  const v = n
+    .split(': ')[1]
+    ?.split(', ')[0]
+    .replace(/ Variation$/, '');
+  if (family && v && WHITE_SYSTEMS[family]?.has(v)) return 'w';
+  let s = null;
   for (const m of n.matchAll(
     /(Defen[cs]e|Declined|Accepted|Countergambit|Counterattack)|(Gambit|Attack|System|Opening)/g
   ))
     s = m[1] ? 'b' : 'w';
-  return s;
+  return s ?? (families[family]?.colour_for === 'black' ? 'b' : 'w');
 };
 const out = [];
 let lines = 0,
@@ -37,7 +59,7 @@ let lines = 0,
   clear = 0;
 for (const p of pages) {
   const mv = p.moves.split(' ');
-  const me = side(p.name);
+  const me = side(p.name, p.family);
   const g = new Chess();
   const items = [];
   for (let i = 0; i < mv.length; i++) {

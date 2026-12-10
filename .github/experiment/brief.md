@@ -25,7 +25,7 @@ Worktrees: `git worktree add ../rel origin/<branch>`, `npm ci` once (without
 ## Phase 2 in flight
 - Fix: [#277](https://github.com/Freddiekinns/chess-opening-explorer/pull/277)
   (draft, stacked on #263): static boards out of the tab order (64 dead
-  stops; Practice from 39th to 9th). Retarget to `main` after #263.
+  stops; Practice 39th → 9th). CI runs only on PRs into `main`: none yet.
 - Prototypes: 1 of 2, [#276](https://github.com/Freddiekinns/chess-opening-explorer/pull/276)
   (idea 9, guess → reveal → practise, `?lab=guess`, stacked on #263).
   Production build: none.

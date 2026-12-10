@@ -31360,5 +31360,65 @@
     "verdict": "fixed",
     "contentHash": "450a42c55acab67b",
     "notes": "American spellings only (defense, favor, center)."
+  },
+  "rnbqkb1r/ppp1pp1p/5np1/3p4/3P4/2N2N2/PPP1PPPP/R1BQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "3aeea12301ca1ccc",
+    "notes": "American spelling only (center)."
+  },
+  "rnbqkb1r/pp3ppp/4pn2/2pP4/3P4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "db19545b12f9b1d7",
+    "notes": "Overview and plans assumed an isolated queen's pawn for Black; after 5...Nxd5 Black avoids it. Now 6.e4 big-centre line vs 6.e3 White IQP; plans rewritten to match. Spellings (Defense, center, favorable)."
+  },
+  "rnbqk2r/pp2ppbp/2p2np1/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "b29b77aa63ca5caa",
+    "notes": "Plan 2 had ...e6 (not part of this set-up); now ...Bf5/...Bg4, ...Nbd7, ...dxc4 with ...e5 or ...c5. Generic plan 4 replaced with Qb3 / exchange on d5. Spellings (defense, maneuvering, center)."
+  },
+  "rnbqkbnr/1p1p1ppp/p3p3/8/4P3/2N2N2/PP3PPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "b61733bd4fe1d880",
+    "notes": "Black plan proposed a ...d5 push; now ...b5, ...Bb7, ...Nf6, ...d6/...Qc7 and trading into an endgame. Spellings (neutralize, capitalize, defense, center, favorable)."
+  },
+  "r1bqkb1r/ppp2ppp/2n2n2/3pp3/4P3/2PP1N2/PP3PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "203a4cbe1cc17fb4",
+    "notes": "American spellings only (center)."
+  },
+  "rnbqk2r/pp2ppbp/6p1/2p5/3PP3/2P2N2/P4PPP/R1BQKB1R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "7951664a151fb00c",
+    "notes": "Plan 3 put Rb1 on the c-file; now the half-open b-file against b7. Plan 4 proposed a minority attack with ...a6/...b5; now ...Qa5/...cxd4 and the queenside majority. Overview/plan 1 kingside attack replaced with d4-d5. Reviewer rejected a first plan 3 claim about ...Qa5; reworded and accepted. Spellings."
+  },
+  "rnbqkbnr/pp3ppp/8/2pp4/3P4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "f96ec0e8646879c1",
+    "notes": "Plan 3 now leads with the g3/Bg2 main line and dxc5. Spellings (Defense, center, favorable)."
+  },
+  "rnb1kbnr/ppppqppp/8/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "1dda95ea67e4447c",
+    "notes": "Castling written 0-0; American spellings (center, neutralize)."
+  },
+  "rnbqkb1r/pp3ppp/4pn2/2pp4/3P4/1P1BPN2/P1P2PPP/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "170d63643412c7ee",
+    "notes": "Overview called the b2 bishop light-squared; it is dark-squared. Plan 3 claimed ...cxd4 gives White an IQP or hanging pawns (c2 pawn remains); plan 4 had a Hedgehog and ...b5-b4 minority attack that do not fit; now standard Colle-Zukertort ideas. Castling 0-0, spellings. A Black rewrite of plan 4 was rejected by the reviewer (d5 blocks the b7-bishop), so plan 4 is the accepted White plan."
+  },
+  "rnbqk2r/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 b kq - 3 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "ce1656e13e8e1fab",
+    "notes": "Plan 1 b3/Bb2 now described as a double fianchetto. Spellings (Defense, maneuvering, center)."
   }
 }

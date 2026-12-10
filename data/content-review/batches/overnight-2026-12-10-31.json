@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-10",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/5np1/3p4/3P4/2N2N2/PPP1PPPP/R1BQKB1R w KQkq - 0 4",
+      "name": "Queen's Pawn: Veresov, 3.Nf3 g6",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spelling only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/4pn2/2pP4/3P4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 0 5",
+      "name": "Queen's Gambit Declined: Semi-Tarrasch Defense",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans assumed an isolated queen's pawn for Black; after 5...Nxd5 Black avoids it. Now 6.e4 big-centre line vs 6.e3 White IQP; plans rewritten to match. Spellings (Defense, center, favorable).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/pp2ppbp/2p2np1/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Gruenfeld: Slav/Schlecter",
+      "eco": "D94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...e6 (not part of this set-up); now ...Bf5/...Bg4, ...Nbd7, ...dxc4 with ...e5 or ...c5. Generic plan 4 replaced with Qb3 / exchange on d5. Spellings (defense, maneuvering, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/1p1p1ppp/p3p3/8/4P3/2N2N2/PP3PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation",
+      "eco": "B21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan proposed a ...d5 push; now ...b5, ...Bb7, ...Nf6, ...d6/...Qc7 and trading into an endgame. Spellings (neutralize, capitalize, defense, center, favorable).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/4P3/2PP1N2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+      "name": "Ponziani Opening: Jaenisch Counterattack",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/pp2ppbp/6p1/2p5/3PP3/2P2N2/P4PPP/R1BQKB1R w KQkq - 0 8",
+      "name": "Grünfeld Defense: Exchange Variation, Modern Exchange Variation",
+      "eco": "D85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 put Rb1 on the c-file; now the half-open b-file against b7. Plan 4 proposed a minority attack with ...a6/...b5; now ...Qa5/...cxd4 and the queenside majority. Overview/plan 1 kingside attack replaced with d4-d5. Reviewer rejected a first plan 3 claim about ...Qa5; reworded and accepted. Spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/8/2pp4/3P4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 1 5",
+      "name": "Tarrasch Defense: Two Knights Variation",
+      "eco": "D32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 now leads with the g3/Bg2 main line and dxc5. Spellings (Defense, center, favorable).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kbnr/ppppqppp/8/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3",
+      "name": "Bishop's Opening: 2... Qe7?",
+      "eco": "C23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling written 0-0; American spellings (center, neutralize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/4pn2/2pp4/3P4/1P1BPN2/P1P2PPP/RNBQK2R b KQkq - 0 5",
+      "name": "Rubinstein Opening",
+      "eco": "D05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the b2 bishop light-squared; it is dark-squared. Plan 3 claimed ...cxd4 gives White an IQP or hanging pawns (c2 pawn remains); plan 4 had a Hedgehog and ...b5-b4 minority attack that do not fit; now standard Colle-Zukertort ideas. Castling 0-0, spellings. A Black rewrite of plan 4 was rejected by the reviewer (d5 blocks the b7-bishop), so plan 4 is the accepted White plan.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 b kq - 3 5",
+      "name": "English Opening: Agincourt Defense, Neo-Catalan Declined",
+      "eco": "A14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 b3/Bb2 now described as a double fianchetto. Spellings (Defense, maneuvering, center).",
+      "severity": "minor"
+    }
+  ]
+}

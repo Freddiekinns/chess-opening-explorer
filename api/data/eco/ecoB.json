@@ -14860,7 +14860,7 @@
     "name": "Scandinavian: Portuguese, 4.Nf3 Qxd5",
     "scid": "B01u",
     "analysis_json": {
-      "description": "This line is a sharp and provocative variation of the Scandinavian Defense where Black aims for rapid development and immediate pressure. By pinning the f3-knight, Black justifies the queen's recapture on d5, leading to dynamic, double-edged positions. This opening is ideal for players who enjoy tactical complications and fighting for the initiative from the very beginning.",
+      "description": "This line is a sharp and provocative variation of the Scandinavian Defence where Black aims for rapid development and immediate pressure. By pinning the f3-knight, Black justifies the queen's recapture on d5, leading to dynamic, double-edged positions. This opening is ideal for players who enjoy tactical complications and fighting for the initiative from the very beginning.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -14900,10 +14900,10 @@
         "Exploiting pins"
       ],
       "common_plans": [
-        "Black: Complete development with ...e6, ...c6, and often long-castling (...0-0-0) to launch a direct attack, using the active queen and bishop to create threats.",
+        "Black: Complete development with ...Nc6 and ...e6, then often castle long (...O-O-O) so the rook joins the queen and the g4-bishop in pressing d4, using the active pieces to create threats.",
         "White: Break the pin with Be2, challenge Black's active pieces, and consolidate the central space advantage with moves like c4.",
-        "White: Develop harmoniously (Be2, 0-0) to neutralize Black's initiative and exploit potential weaknesses in Black's structure.",
-        "Black: Maintain pressure on the center and d-file, preventing White from achieving a comfortable setup."
+        "White: Develop harmoniously (Be2, O-O, Nc3) to neutralise Black's initiative and exploit potential weaknesses in Black's structure.",
+        "Black: Keep up the pressure on d4 and the d-file, and when White plays c4, move the queen to an active square such as f5, h5 or a5 rather than retreating passively."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:54:10.465Z"
@@ -55231,7 +55231,7 @@
     "name": "Sicilian: English, 2...d6",
     "scid": "B20",
     "analysis_json": {
-      "description": "The English Attack setup with 2.c4 against the Sicilian is a positional and strategic choice, steering the game away from the sharp, open lines. White establishes a Maroczy Bind-like structure to clamp down on the critical d5 square, leading to a game of maneuver and long-term planning. This opening is excellent for strategic players who enjoy building pressure, controlling key squares, and understanding complex pawn structures.",
+      "description": "Against the Sicilian, 2.c4 (sometimes called the Staunton-Cochrane Variation) puts White's pawns on c4 and e4 at once, clamping the d5-square in a Maróczy-style bind and avoiding the Open Sicilian. The price is a hole on d4, which Black's pieces can use, and after 2...d6 the game becomes slow and positional, closer to a Closed Sicilian or an English than to a sharp Sicilian. It suits strategic players who like a firm grip on key squares and long manoeuvring battles.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -55271,8 +55271,8 @@
         "Fianchetto setups"
       ],
       "common_plans": [
-        "White: Solidify control of d5 with Nc3, develop with g3 and Bg2, and slowly expand space.",
-        "Black: Adopt a King's Indian or Hedgehog setup, challenge White's central grip, and seek counterplay on the queenside with ...a6 and ...b5."
+        "White: Control the d5-square with Nc3, then develop with g3, Bg2, d3 and Nge2 in a Botvinnik-style set-up, keeping d2-d4 in reserve and often preparing f2-f4 to gain space on the kingside.",
+        "Black: Develop with ...Nc6, ...g6 and ...Bg7 to bear down on the d4-square, which White's c- and e-pawns no longer guard, then choose ...e5 for a firm hold on d4, or ...e6 and ...Nge7 for a later ...d5 or ...f5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:03:46.130Z"
@@ -146549,7 +146549,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The 6. Bg5 variation of the Najdorf is one of the most theoretically challenging and double-edged battlegrounds in chess. White's aggressive setup with Bg5 and f4 aims to dismantle Black's central control and launch a direct attack, while Black seeks to weather the storm and unleash potent counterplay on the queenside and against White's extended center. This opening is perfect for deeply prepared, tactical players who thrive on complexity and are willing to engage in a fierce fight for the initiative.",
+      "description": "After 6.Bg5 e6 7.f4 White has the most aggressive set-up against the Najdorf: the bishop pins the f6-knight, f4 prepares e4-e5, and White usually follows with Qf3 and O-O-O. Black's main answers are 7...Be7 (the main line), 7...Qb6 grabbing the b2-pawn in the Poisoned Pawn, 7...Qc7, and the wild 7...b5 (Polugaevsky Variation). Play is sharp and deeply analysed, with opposite-side castling and sacrifices on e6, d5 or b5 common, and it suits well-prepared tactical players.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -146592,10 +146592,10 @@
         "King Safety vs. Initiative"
       ],
       "common_plans": [
-        "White: Launch a direct kingside attack, often with 0-0-0, targeting the weak e6 and d6 pawns. This frequently involves piece sacrifices to open lines to the black king.",
+        "White: Bring the queen to f3, castle long and play for e4-e5 or f4-f5 against the pinned f6-knight and the e6-pawn; knight or bishop sacrifices on e6, d5 or b5 are common ways to break through.",
         "Black: Create queenside counterplay with the ...b5-b4 pawn push to undermine White's central control and attack the white king, especially after White castles long.",
-        "Black: Neutralize the pressure from the Bg5 pin, often with ...Be7, and prepare to challenge for the center, particularly the critical d5 square.",
-        "White: Maintain the initiative and central space advantage, preventing Black from consolidating and launching their own counterattack."
+        "Black: Neutralise the pressure from the Bg5 pin, often with ...Be7, and prepare to challenge for the centre, particularly the critical d5 square.",
+        "White: Meet 7...Qb6 either with 8.Nb3, shutting the queen out of b2, or with 8.Qd2 Qxb2 9.Rb1 Qa3, giving up the pawn for a big lead in development (the Poisoned Pawn)."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:35:33.206Z"

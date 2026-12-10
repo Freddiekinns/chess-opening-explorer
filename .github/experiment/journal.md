@@ -3,15 +3,55 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
-## Night 3 — 2026-12-10 — (in progress) the owner's Alapin answer, and the surprise rebuild
+## Night 3 — 2026-12-10 — the owner's Alapin answer done, surprises rebuilt, idea 9 prototyped (#276)
 Tag: deliver
 Plan: night 2 missed an owner comment ([#249, 23:06](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7568851330)):
 "Alapin is clearly an opening for white. We need to be somewhat sensible. We
 may need a slightly better rubric in that case. Questions yes and yes." That
-comes first: a better side rule on #263, then the surprise rebuild (question
-2: yes), and question 3 (yes) recorded. Idea 9 only if the night has room.
-Would change my mind: a rule that flips the main lines (KID Fianchetto, Open
-Sicilian) to White.
+first: a better side rule on #263, then the surprise rebuild (question 2), and
+question 3 recorded. Then idea 9's prototype. Would change my mind: a rule
+that flips the main lines (KID Fianchetto, Open Sicilian) to White.
+Did:
+- **Side rule (#263).** A generic rule (the variation's naming move is
+  White's, by ply 5) flipped the KID Fianchetto (106) and the Open Sicilian:
+  rejected. Shipped a named list, `WHITE_SYSTEMS` (Sicilian: Alapin, Delayed
+  Alapin, Closed, Grand Prix, Rossolimo, Moscow, 3.Bb5+, Smith-Morra), matched
+  on the start of the first variation, checked before the telling word. 284
+  pages now open as White. Tests first (`26b5183f`, `96b9633e` after the critic).
+  `defaultSide` moved to `blackFamilies.ts` to be shared.
+- **Surprise rebuild (question 2).** Found a second bug: `dev-cover.js` took
+  the side from the name only, so Black-family pages had White surprises. It
+  now mirrors `defaultSide`; `pages.js` passes the family. Rebuilt only the 457
+  pages whose side changed and restored every other entry byte for byte (no
+  engine noise on untouched pages). Their 203 questions were all for the wrong
+  side; now 396 over 165 pages, all right. Local Stockfish 16, ~10 min a pass.
+- **Flaky test** on #263: `detail-play-through` asserted the lazy
+  play-through synchronously; failed whenever the dev server loaded the box.
+  Now `findByRole` (`cf7f0410`). One other single failure on #275's web suite,
+  not reproduced in two reruns: unidentified.
+- **Idea 9 → draft [#276](https://github.com/Freddiekinns/chess-opening-explorer/pull/276)**
+  (`feat/exp-guess-first`, stacked on #263, `?lab=guess`, on by default on
+  previews). Cold tester (Sonnet): 4 should-fix (below the fold on a phone,
+  practice on the wrong side, focus lost after a guess, Expert column twice):
+  fixed. Critic (Opus): Moscow/Smith-Morra sublines still Black, the card
+  asked "as Black" on the Alapin page, the message's numbers wrong: all fixed
+  before posting. Own walk at the four sizes: no issues.
+- Checks on #263: format, test:all (1,288 + 911), build, build:vercel (Haiku
+  verifier, before the critic round), then web, backend, lint, tsc inline after.
+Killed / promoted: idea 9 → prototype.
+Decided: a named list, not a rule; the French and Caro-Kann Advance/Exchange
+and the KID Sämisch stay Black (asked in the message). The guess card frames
+the page's side; when the opponent is to move it asks what they play.
+Asked / told the owner: [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7571817172).
+Next: the owner's word on #276 and the borderline lines; then #276's
+analytics (where a guesser stops) and a phone-sized placement test.
+Stopped because: the owner's asks are done and the prototype is reviewed;
+the next step needs the owner's phone test.
+Installed in the container: Stockfish 16 (apt); npm ci in `../rel`
+(symlinked into `../guess`, `../sw`). Nothing committed.
+Cost: ~01:00–01:40 UTC by the container clock, main calls ~150; subagents 4
+(Sonnet cold tester ~64k, Opus critic ~78k, Haiku verifier ~16k); builds ~8
+(#263 ×2, #275 ×2, #276 ×3, state branch).
 
 ## Night 2 — 2026-12-09 — #263's lint fixed; phase 2's first explore night: 15 ideas, one data lead
 Tag: explore

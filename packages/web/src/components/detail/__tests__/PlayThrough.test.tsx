@@ -855,6 +855,25 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.getByText(/play the line through as/).textContent).toContain('White');
   });
 
+  // Owner, #249 (12-09 23:06): "Alapin is clearly an opening for white." White's
+  // own systems against a Black defence are White's, sublines and all.
+  it.each([
+    ['Sicilian: Alapin, 2...d5', 'White'],
+    ['Sicilian Defense: Alapin Variation, Barmen Defense', 'White'],
+    ['Sicilian Defense: Delayed Alapin Variation', 'White'],
+    ['Sicilian: Closed', 'White'],
+    ['Sicilian: Grand Prix, Tal Defence', 'White'],
+    ['Sicilian: Rossolimo', 'White'],
+    ['Sicilian Defense: Moscow Variation', 'White'],
+    ['Sicilian: 3.Bb5+', 'White'],
+    ['Sicilian: Najdorf', 'Black'],
+    ['Sicilian: Open', 'Black'],
+  ])("plays White's systems against a Black family as White: %s → %s", async (name, side) => {
+    const moves = ['e4', 'c5', 'c3'];
+    await mount(name, fensOf(moves)[3], moves, '1400', undefined, { family: 'sicilian' });
+    expect(screen.getByText(/play the line through as/).textContent).toContain(side);
+  });
+
   it("lists exactly the families that families.json marks as Black's", () => {
     const families = JSON.parse(
       readFileSync(resolve(__dirname, '../../../../../../api/data/families.json'), 'utf8')

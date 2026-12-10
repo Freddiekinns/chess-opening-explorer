@@ -3,17 +3,51 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
-## Night 3, extra sitting — 2026-12-10 — (in progress)
+## Night 3, extra sitting — 2026-12-10 — deep lines are rarely reached at low levels; static boards added 64 dead tab stops (#277)
 Tag: explore
 Plan: the owner started the routine by hand at 20:15 UTC. The first pass
 exited on "journal already dated today" and missed question 3 (a hand start
 counts as the ask). The owner then wrote "I have some usage left" in the
 session. No new owner word on #249, #263, #275 or #276. An explore night is
-due (1 of 4 nights so far). Widen with two ways to diverge: ideas that look
-wrong (12, "don't learn this line yet") and a learner the site doesn't serve
-(13, a screen reader). Test each one's kill assumption with the site's own
-data and build, then narrow. Would change my mind: an owner comment asking
-for changes, or the data showing deep lines are reached often at low levels.
+due. Two ways to diverge: an idea that looks wrong (12, "don't learn this
+line yet") and a learner the site doesn't serve (13, a screen reader). Would
+change my mind: deep lines reached often at low levels.
+Did:
+- **Spike 32** (`spikes/32-reach/`): reach of 8,724 named lines from the
+  shards, replayed with chess.js. Of u1400 opponents who enter the opening,
+  a 9-ply line is reached in a median 5.4%, 15-ply 0.8% (upper bounds); 85%
+  of deep lines under 10%. Where they leave, the common move is a named page
+  97% of the time. At 2200 deep lines are reached two to four times as often.
+- **Idea 13, hands-on:** Playwright's accessibility tree on the Scotch page.
+  The text is good; the board isn't. react-chessboard makes every piece a
+  focusable, disabled, unnamed button: 32 tab stops per board, 64 on #263
+  with the plans diagram, so Practice was the 39th stop. Phase 1's
+  criterion 4 had never measured this.
+- **Fix, draft [#277](https://github.com/Freddiekinns/chess-opening-explorer/pull/277)**
+  (stacked on #263; built on `main` first, but #263 rewrites the block, so it
+  conflicted). Test first (`11142cf5`), then `inert` on the static page board
+  and the plans diagram (`83961a0f`). Practice is now the 9th stop (6th at
+  390 wide); diagram size unchanged. Play-through board untouched: dnd-kit's
+  keyboard sensor makes its pieces usable when interactive.
+- Checks: format, build, build:vercel pass (Haiku verifier); web 913/913;
+  backend 1,284/1,284 with one suite not loading, because `--ignore-scripts`
+  skipped sqlite3's native build here. Code review (Sonnet): no important
+  findings; nit, right-click arrows on the page board stop working outside
+  practice (named in the PR).
+Killed / promoted: idea 12 → promising (reframed: "how deep to learn at
+your level"). Idea 13 → testing.
+Decided: #277 stacks on #263 rather than `main`, to spare the owner a
+conflict. Losing the undocumented right-click arrows on the page board is
+accepted unless the owner objects.
+Asked / told the owner: [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7595316708), #277.
+Next: the owner's word on #263/#276/#277 and the borderline lines; idea 12
+as a `?lab=` line on the page; weekly report on Friday's run.
+Stopped because: the explore loop is done for two ideas and the fix is
+reviewed; a prototype for 12 is a deliver night's work.
+Installed in the container: `npm ci --ignore-scripts` in the main clone
+(symlinked into `../rel`, `../a11y`); Stockfish not used. Nothing committed.
+Cost: 20:15–~21:10 UTC, main calls ~85; subagents 2 (Sonnet reviewer ~48k,
+Haiku verifier ~15k); builds 2 (#277, state branch).
 
 ## Night 3 — 2026-12-10 — the owner's Alapin answer done, surprises rebuilt, idea 9 prototyped (#276)
 Tag: deliver

@@ -105,14 +105,36 @@ learn instead (the first branch point). One 1,000-rated learner won more
 with the colour they never studied (`research/08`). Looks wrong for an
 opening site. Round 1 measured a 9+ ply named line is reached in ~1.3% of
 low-rated games. Kill: it sends people away with nothing to do.
-Status: `untested`.
+Status: `promising`.
+Log: 12-10, spike 32 (`spikes/32-reach/`). Of u1400 opponents who enter the
+opening, a 9-ply named line is reached in a median 5.4%, 11-ply 2.6%,
+15-ply 0.8% (upper bounds: unnamed plies count as followed). 85% of the
+5,352 deep lines are reached by under 10%. The kill fails: where opponents
+leave, their most common move lands on a named page in 97%, so "learn this
+first" always has a page. Ruy Lopez Closed (W): 0.5%, most leave at 3…a6
+(19%) or 3…Nf6. Depth is level-dependent: at 2200 deep lines are reached two
+to four times as often, so the honest framing is "how deep to learn at your
+level", not "don't". Untested: whether deep-page landers are beginners, and
+whether they follow the link. Next: a prototype line on the page ("At your
+level, about 1 in 20 opponents reach this; most leave at 3…Nf6 →") behind
+`?lab=`; the numbers come from the shards, no new data.
 
 **13. A board a screen reader can use.** Blind and visually impaired
 players: screen readers don't say where the pieces are (ChessBase,
 `research/08`). A text walk of the line ("White knight to f3; the knight
 now attacks e5") and a square-by-square readout. A learner the site doesn't
 serve. Kill: audience too small to find us; the board must stay usable for
-everyone else. Status: `untested`.
+everyone else. Status: `testing`.
+Log: 12-10, hands-on with Playwright's accessibility tree on the Scotch page.
+The page reads well as text: moves, stats and the next-move links all have
+full names. The board does not: react-chessboard gives each of its 32 pieces
+`role=button`, `tabIndex=0` and `aria-disabled` even with dragging off, so a
+keyboard user tabs through 32 unnamed stops per board (64 on #263, with the
+plans diagram) and Practice is the 39th stop. That also hurts phase 1's
+criterion 4 (keyboard use, focus order), which no run had measured. Fixed
+with `inert` on the static boards, stacked on #263: Practice is now the
+9th stop. The rest of the idea (a spoken position, a text walk of the line)
+stays untested; the audience size is still unknown.
 
 **14. Mixed review across openings.** Interleaving beats blocks in maths
 and motor skills (`research/09`). Practise three lines from different

@@ -619,8 +619,10 @@ const OpeningDetailPage: React.FC = () => {
         bands={pageBands?.bands}
         level={myLevel}
         fen={opening.fen}
+        name={opening.name}
+        family={opening.family_id}
         onPractise={(side) => {
-          // The guess's side, so practice plays the side the learner just moved for.
+          // The side the card framed the learner as (the page's own side).
           trackEvent('playthrough_start');
           openPlayThrough(side);
         }}

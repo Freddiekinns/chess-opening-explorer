@@ -47,7 +47,9 @@ const bands = {
 
 describe('GuessFirst (experiment, idea 9)', () => {
   it('asks for a guess among the moves played at the level, in no telling order', () => {
-    render(<GuessFirst bands={bands} level="1400" fen={FEN} onPractise={vi.fn()} />);
+    render(
+      <GuessFirst bands={bands} level="1400" fen={FEN} name="Italian Game" onPractise={vi.fn()} />
+    );
     expect(screen.getByText('What would you play here, as White?')).toBeTruthy();
     const names = screen
       .getAllByRole('button')
@@ -57,29 +59,43 @@ describe('GuessFirst (experiment, idea 9)', () => {
   });
 
   it('reveals shares and scores at the level and the Expert share, never "better"', () => {
-    render(<GuessFirst bands={bands} level="1400" fen={FEN} onPractise={vi.fn()} />);
+    render(
+      <GuessFirst bands={bands} level="1400" fen={FEN} name="Italian Game" onPractise={vi.fn()} />
+    );
     fireEvent.click(screen.getByRole('button', { name: 'd4' }));
-    expect(screen.getByRole('status').textContent).toBe('Most Intermediate players play Bc4 here.');
+    expect(screen.getByRole('status').textContent).toBe(
+      'The most played move at Intermediate is Bc4.'
+    );
     const bb5 = screen.getByRole('row', { name: /Bb5/ });
     expect(bb5.textContent).toContain('30%'); // played at 1400
     expect(bb5.textContent).toContain('53%'); // 48 + 10/2
     expect(bb5.textContent).toContain('75%'); // played at 2200
-    expect(screen.getByRole('row', { name: /Nc3/ }).textContent).toContain('—');
+    expect(screen.getByRole('row', { name: /Nc3/ }).textContent).toContain('<5%');
     expect(document.body.textContent).not.toMatch(/better/i);
     expect(trackEvent).toHaveBeenCalledWith('guess_pick', { match: 0, level: '1400' });
   });
 
   it('says so when the guess is the level’s most played move', () => {
-    render(<GuessFirst bands={bands} level="1400" fen={FEN} onPractise={vi.fn()} />);
+    render(
+      <GuessFirst bands={bands} level="1400" fen={FEN} name="Italian Game" onPractise={vi.fn()} />
+    );
     fireEvent.click(screen.getByRole('button', { name: 'Bc4' }));
     expect(screen.getByRole('status').textContent).toBe(
-      'Bc4 is what most Intermediate players play here.'
+      'Yes: Bc4 is the most played move at Intermediate.'
     );
   });
 
   it('opens practice from the reveal', () => {
     const onPractise = vi.fn();
-    render(<GuessFirst bands={bands} level={null} fen={FEN} onPractise={onPractise} />);
+    render(
+      <GuessFirst
+        bands={bands}
+        level={null}
+        fen={FEN}
+        name="Italian Game"
+        onPractise={onPractise}
+      />
+    );
     fireEvent.click(screen.getByRole('button', { name: 'Bb5' }));
     fireEvent.click(screen.getByRole('button', { name: 'Practise this line' }));
     expect(onPractise).toHaveBeenCalledWith('white');
@@ -87,14 +103,24 @@ describe('GuessFirst (experiment, idea 9)', () => {
   });
 
   it('focuses the answer after a guess, for keyboard and screen-reader users', () => {
-    render(<GuessFirst bands={bands} level="1400" fen={FEN} onPractise={vi.fn()} />);
+    render(
+      <GuessFirst bands={bands} level="1400" fen={FEN} name="Italian Game" onPractise={vi.fn()} />
+    );
     fireEvent.click(screen.getByRole('button', { name: 'Bb5' }));
     expect(document.activeElement).toBe(screen.getByRole('status'));
   });
 
   it('drops the Expert column when the level is Expert', () => {
     const expertOnly = { ...bands, '2200': bands['1400'] } as PageBands;
-    render(<GuessFirst bands={expertOnly} level="2200" fen={FEN} onPractise={vi.fn()} />);
+    render(
+      <GuessFirst
+        bands={expertOnly}
+        level="2200"
+        fen={FEN}
+        name="Italian Game"
+        onPractise={vi.fn()}
+      />
+    );
     fireEvent.click(screen.getByRole('button', { name: 'Bb5' }));
     expect(screen.getAllByRole('columnheader').map((h) => h.textContent)).toEqual([
       'Move',
@@ -103,15 +129,35 @@ describe('GuessFirst (experiment, idea 9)', () => {
     ]);
   });
 
+  it("frames the guess as the opponent's move when the page's side is not to move", () => {
+    const onPractise = vi.fn();
+    render(
+      <GuessFirst
+        bands={bands}
+        level="1400"
+        fen={FEN}
+        name="Sicilian Defense: Najdorf Variation"
+        family="sicilian"
+        onPractise={onPractise}
+      />
+    );
+    expect(screen.getByText('Your opponent, White, is to move. What do they play?')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Bb5' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Practise this line' }));
+    expect(onPractise).toHaveBeenCalledWith('black');
+  });
+
   it('can be skipped', () => {
-    render(<GuessFirst bands={bands} level="1400" fen={FEN} onPractise={vi.fn()} />);
+    render(
+      <GuessFirst bands={bands} level="1400" fen={FEN} name="Italian Game" onPractise={vi.fn()} />
+    );
     fireEvent.click(screen.getByRole('button', { name: 'Skip' }));
     expect(screen.queryByLabelText('Guess the move')).toBeNull();
   });
 
   it('shows nothing when the level has too few games to guess from', () => {
     const { container } = render(
-      <GuessFirst bands={bands} level="u1400" fen={FEN} onPractise={vi.fn()} />
+      <GuessFirst bands={bands} level="u1400" fen={FEN} name="Italian Game" onPractise={vi.fn()} />
     );
     expect(container.textContent).toBe('');
   });

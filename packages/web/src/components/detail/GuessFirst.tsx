@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { PageBands } from '../../hooks/useExplorerResult';
 import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
 import { trackEvent } from '../../lib/analytics';
+import { defaultSide } from './blackFamilies';
 import styles from './GuessFirst.module.css';
 
 type Level = Exclude<BandId, 'all' | 'masters'>;
@@ -14,6 +15,9 @@ interface Props {
   /** The learner's saved level; Intermediate when none is saved. */
   level: BandId | null;
   fen: string;
+  /** The page's name and family, for the side the learner plays (as practice). */
+  name: string;
+  family?: string;
   /** Opens practice of the page's line, as the side that guessed. */
   onPractise: (side: 'white' | 'black') => void;
 }
@@ -44,8 +48,13 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
  * here?", then what players at your level and at 2200 play and how it
  * scores, then practice. Scores only: never says a move is better.
  */
-export function GuessFirst({ bands, level, fen, onPractise }: Props) {
+export function GuessFirst({ bands, level, fen, name, family, onPractise }: Props) {
   const white = fen.split(' ')[1] !== 'b';
+  // The learner's side, as practice picks it; when the other side is to move,
+  // the guess is what the opponent plays (critic, night 3: the Alapin page).
+  const side = defaultSide(name, family);
+  const mover = white ? 'White' : 'Black';
+  const yours = (side === 'white') === white;
   const lv: Level = LEVELS.includes(level as Level) ? (level as Level) : '1400';
   const mine = rowsOf(bands?.[lv], white);
   const expert = rowsOf(bands?.['2200'], white);
@@ -66,7 +75,11 @@ export function GuessFirst({ bands, level, fen, onPractise }: Props) {
   if (!guess)
     return (
       <section className={styles.card} aria-label="Guess the move">
-        <p className={styles.title}>What would you play here, as {white ? 'White' : 'Black'}?</p>
+        <p className={styles.title}>
+          {yours
+            ? `What would you play here, as ${mover}?`
+            : `Your opponent, ${mover}, is to move. What do they play?`}
+        </p>
         <p className={styles.note}>The moves {label} players choose most.</p>
         <div className={styles.choices}>
           {[...choices]
@@ -103,8 +116,8 @@ export function GuessFirst({ bands, level, fen, onPractise }: Props) {
     <section className={styles.card} aria-label="Guess the move">
       <p className={styles.title} role="status" tabIndex={-1} ref={answer}>
         {guess === top.san
-          ? `${top.san} is what most ${label} players play here.`
-          : `Most ${label} players play ${top.san} here.`}
+          ? `Yes: ${top.san} is the most played move at ${label}.`
+          : `The most played move at ${label} is ${top.san}.`}
       </p>
       <table className={styles.table}>
         <thead>
@@ -125,21 +138,28 @@ export function GuessFirst({ bands, level, fen, onPractise }: Props) {
               <td>{pct(c.share)}</td>
               <td>{pct(c.score)}</td>
               {lv !== '2200' && (
-                <td>{expertOf.has(c.san) ? pct(expertOf.get(c.san)!.share) : '—'}</td>
+                <td>
+                  {expertOf.has(c.san)
+                    ? pct(expertOf.get(c.san)!.share)
+                    : expert.length
+                      ? '<5%'
+                      : '—'}
+                </td>
               )}
             </tr>
           ))}
         </tbody>
       </table>
       <p className={styles.note}>
-        Score: wins plus half the draws for {white ? 'White' : 'Black'}, in games on Lichess.
+        Score: wins plus half the draws for {mover}, in games on Lichess.
+        {expert.length === 0 && ' A dash: too few Expert games here.'}
       </p>
       <button
         type="button"
         className={styles.practise}
         onClick={() => {
           trackEvent('guess_practise', { level: lv });
-          onPractise(white ? 'white' : 'black');
+          onPractise(side);
         }}
       >
         Practise this line

@@ -8,21 +8,6 @@ and linking it. Round 1's questions are in
 
 ## Open
 
-- **2. 2026-12-09 — may I rebuild the surprise files for the new side rule?**
-  Question 1's rubric (below) opens 4,799 pages as Black. 131 of the 1,134
-  pages with a test had surprises built for White only, so as Black they show
-  no test until the files are rebuilt. The rebuild is the `tools/play-through/`
-  chain: local Stockfish, about 40 minutes, no paid API, but a pipeline run.
-  `pages.js`, `dev-cover.js` and `puzzles.mjs` each carry the old side rule
-  and would get the family fallback first.
-  Meanwhile: those 131 pages keep their test under "Play as White instead".
-- **3. 2026-12-09 — does a hand run of the routine count as asking for an
-  extra run?** `operating.md` says a run exits when today's journal already
-  has an entry, unless an owner comment asked for another. The 17:48 run was
-  started by hand two minutes after your answer to question 1, with no comment
-  asking for a run; I took the hand start as the ask and did only question 1.
-  Meanwhile: I read a hand run that way, and do only what the owner asked.
-
 - **4. 2026-12-09 — may I build an engine-verdict data file with local
   Stockfish?** Spike 31: about 142 positions where the 2200 move scores better
   at u1400 and the engine agrees. Saying "better" on the site needs that
@@ -35,6 +20,15 @@ and linking it. Round 1's questions are in
   quotes are weighed as thin.
 
 ## Decided
+
+- **2026-12-09 — questions 2 and 3, and the Alapin (recorded by a run).** The
+  owner, [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7568851330):
+  "Alapin is clearly an opening for white. We need to be somewhat sensible. We
+  may need a slightly better rubric in that case. Questions yes and yes." The
+  comment is the authority. Read as: 2, rebuild the surprise files (done on
+  #263, night 3); 3, a hand start of the routine counts as the ask for an extra
+  run. The rubric: White's own systems against a Black defence open as White
+  (#263, night 3).
 
 - **2026-12-09 — question 1, the default side (recorded by a run).** The
   owner, [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7560464895):

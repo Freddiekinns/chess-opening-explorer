@@ -31900,5 +31900,65 @@
     "verdict": "fixed",
     "contentHash": "86ce09bf70829ea1",
     "notes": "Plan 4 called the g-file open after ...Bxf3 gxf3; it is half-open. Spellings (center)."
+  },
+  "r1bqkbnr/pppp1ppp/2n5/4P3/8/8/PPPPP1PP/RNBQKBNR w KQkq - 1 3": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "df7b3c7799e5fb26",
+    "notes": "Overview and plan 1 called the f-file open; Black's f7-pawn makes it half-open. Spellings (center)."
+  },
+  "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P4/2PBPN2/PP1N1PPP/R1BQK2R b KQkq - 2 6": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "939034faee64bbbb",
+    "notes": "Plan 2 said ...Bd6 and ...Qc7 control e4; they control e5, while d5 and the f6-knight cover e4. Spellings (center)."
+  },
+  "rnbqk2r/ppp1ppbp/3p1np1/8/2PP4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "06a47e122175ddae",
+    "notes": "Overview said the light-squared g2-bishop neutralises the dark-squared g7-bishop; it controls the long light diagonal and guards the king. Spellings (Defense, neutralize, maneuver, center)."
+  },
+  "r1bqkbnr/pppp2pp/2B5/4pp2/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "a89e7a11cccfbbfe",
+    "notes": "Plan 2 gave White the bishop pair after Bxc6; Black has it. Plan 3 had a non-standard ...Qh4; now ...dxc6 and ...Qd4 against Nxe5. Spellings (center, favorable, Utilize)."
+  },
+  "rnbqkbnr/pp2pppp/8/2pp4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "f9af4ea24e2191a5",
+    "notes": "Plan 4 fianchettoed the light-squared bishop to g7; a first fix (dark-squared, ...g6/...Bg7) was rejected as unconfirmed, so now 3.exd5 Qxd5 with ...cxd4, ...Nf6 and ...Nc6 (accepted). Spellings (center)."
+  },
+  "rnbqk1nr/pp1pppbp/6p1/2pP4/2P5/2N5/PP2PPPP/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "255edfca7a37bc51",
+    "notes": "Plan 3 rerouted the c3-knight to e2; now e4, Nf3 or Nge2 and Be2, with a4 or cxb5 against ...b5. Spellings (Defense, center, utilize)."
+  },
+  "r1bqk2r/ppp2ppp/2n2n2/2bpP3/2Bp4/2P2N2/PP3PPP/RNBQK2R w KQkq d6 0 7": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "01395c4ec066b572",
+    "notes": "Plan 1 attacked a \"pinned\" d5-pawn that is not pinned and missed that the c4-bishop is attacked; now 7.Bb5 Ne4 8.cxd4 (or exf6 dxc4). Plan 2 adds ...Ne4."
+  },
+  "rnbqkbnr/pp2pppp/2p5/3p4/2P5/5NP1/PP1PPP1P/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "3ae74666e826bfa3",
+    "notes": "Plan 3 said ...Bf5/...Bg4 challenges the g2-bishop; the point is developing the bishop before ...e6. Spellings (center, maneuvering)."
+  },
+  "r2qkbnr/pp1npppb/2p4p/7P/3P4/5NN1/PPP2PP1/R1BQKB1R w KQkq - 1 9": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "cdc305f6a80f11d4",
+    "notes": "American spellings only (Neutralize, favorable, center)."
+  },
+  "rnbqkbnr/ppp1pp1p/3p2p1/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "3b46fb0767572cc3",
+    "notes": "Overview called the f4-bishop light-squared; it is dark-squared. Plan 3 traded the f4-bishop for an f6-knight it cannot reach; now Qd2 and Bh6 against the g7-bishop. Spellings (defense, center, memorize, maneuvering)."
   }
 }

@@ -107,6 +107,19 @@ that are in `ok`. Easy questions are dropped: one acceptable move, 90%+
 agreement, a reply the learner already plays in the line, castling, or a
 recapture on the square the opponent just took. Up to 3 per page, one per ply.
 
+**Side.** A page's surprises are for the side the page opens as, so
+`dev-cover.js` carries the page's rule (`defaultSide` in `PlayThrough.tsx`):
+White's own systems against a Black family (`WHITE_SYSTEMS`, kept in step with
+`blackFamilies.ts`), then the name's last telling word, then the family's side
+in `families.json`. Change one, change both, and rebuild the pages whose side
+moved (below).
+
+**Rebuilding after a side change.** Run the chain on only the pages whose side
+moved (filter `pages.json`), back up the four surprises files first, then put
+the old entries back for every other page. That keeps the engine's
+non-determinism (below) off pages the change didn't touch. Done this way on
+2026-12-10: 463 pages, of which 115 had White-side surprises.
+
 ## Reproducibility
 
 Stockfish with 4 threads is not deterministic. In spike 16, two runs on the same

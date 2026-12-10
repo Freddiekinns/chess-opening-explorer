@@ -15,7 +15,7 @@ for (const f of fs.readdirSync(ECO_DIR))
     if (plies.length < +(process.env.MINPLY || 6) || !o.name || !o.name.includes(':')) continue;
     const b = ps.bandsFor(fen);
     const g = b && b['1400'] ? b['1400'].totalGames : 0;
-    if (g >= 5000) out.push({ fen, name: o.name, moves: plies.join(' '), g });
+    if (g >= 5000) out.push({ fen, name: o.name, family: o.family_id, moves: plies.join(' '), g });
   }
 out.sort((a, b) => b.g - a.g);
 console.log(JSON.stringify(out));

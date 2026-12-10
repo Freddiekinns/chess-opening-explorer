@@ -85,7 +85,10 @@ describe('Practice and the play-through flag', () => {
   test('with the flag, Practice opens the play-through and Back closes it on the page', async () => {
     await renderPage('?lab=playthrough');
     await pressPractice();
-    expect(screen.getByRole('region', { name: /Practise Italian Game/ })).toBeInTheDocument();
+    // The play-through is lazy: wait for its chunk rather than assume it has loaded.
+    expect(
+      await screen.findByRole('region', { name: /Practise Italian Game/ })
+    ).toBeInTheDocument();
     await act(async () => {
       navigate(-1);
     });

@@ -30700,5 +30700,65 @@
     "verdict": "fixed",
     "contentHash": "69409b26c99e977f",
     "notes": "Black plan said ...Nxf3+ gxf3 wins the bishop pair, but knight takes knight gives no such thing; White plan spoke of an exchange on e5 that does not happen. Both rewritten around 4...Nxf3+ 5.Qxf3. Spellings (centralized, 0-0, center)."
+  },
+  "r1bq1rk1/pppnppbp/3p1np1/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - - 2 7": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "b7b073ea979cde14",
+    "notes": "American spellings only (Defense, setup, center, maneuvering)."
+  },
+  "rnbqk2r/pppp1ppp/5n2/4p3/1bP5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "5eee34290dba4c3d",
+    "notes": "Overview and plans described a pin on the c3-knight that does not exist (the d2-pawn blocks the b4-e1 diagonal) and suggested Na4 to break it; now ...Bxc3 doubling the c-pawns, and Nd5 hitting the bishop. Spellings (setup, maneuvering, center)."
+  },
+  "r1bq1rk1/pppnbppp/4pn2/3p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R w KQ - 3 7": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "94d964cad591b00d",
+    "notes": "White plan ran the minority attack against c6 without the cxd5 exchange it needs; now after cxd5 exd5, or e3-e4. Spellings (maneuvering, outmaneuvering, Neutralize, center)."
+  },
+  "r1bq1rk1/pppnbppp/4pn2/3p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R w KQ - 1 7": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "4c43bde299a4e905",
+    "notes": "White plan ran the minority attack against c6 without the cxd5 exchange it needs; now worded with cxd5 first. Spellings (Defense, center, maneuvering, outmaneuvering, maneuver)."
+  },
+  "r1bqkb1r/5ppp/p1np1n2/1p2p1B1/4P3/N1N5/PPP2PPP/R2QKB1R w KQkq - 0 9": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "6ace976dd76e20cd",
+    "notes": "Plan called Bxf6 an exchange of dark-squared bishops; it gives the g5-bishop for the f6-knight, removing a d5 defender, with 9.Bxf6 gxf6 damaging Black's pawns. Na3 regrouping made concrete (c2 or c4). Spellings (center)."
+  },
+  "r1bqkb1r/pp1p1ppp/2n2n2/4p3/4P3/1NN5/PPP2PPP/R1BQKB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "c3590b94e4371c64",
+    "notes": "Black plan developed the f8-bishop to both b4 and e7, and called ...a5-a4 a minority attack; now ...Bb4 (a real pin here) or ...d6/...Be7, and ...a5-a4 against the b3-knight. Spellings (setup, centered, maneuvering, center, Neutralize)."
+  },
+  "rnbqkb1r/ppp1pppp/8/3n4/3P4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "d9c21258c8c450f9",
+    "notes": "American spellings only (centralized, center)."
+  },
+  "r1bqkb1r/pppp1ppp/2n5/4p3/3Pn3/2P2N2/PP3PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "bff1e24cdb09e098",
+    "notes": "Overview said White sacrifices a pawn; White usually regains it at once with 5.d5 and 6.Nxe5. White plan now gives that line. Spellings (center, neutralize, favorable)."
+  },
+  "rnbqkbnr/ppp1pp1p/3p2p1/8/4PP2/8/PPPP2PP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "4cb2042e237529a8",
+    "notes": "White pawn storm was written as a route g4-h4; now g2-g4 and h2-h4. Spellings (Defense, characterized, setup, center, organize)."
+  },
+  "rnbqkb1r/pp2pppp/2pp1n2/8/3PPP2/2N5/PPP3PP/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-10",
+    "verdict": "fixed",
+    "contentHash": "b8c1b8ef43e3b776",
+    "notes": "Black plan targeted the a2-g8 diagonal, which f4 does not weaken towards White's king; now ...Qb6 on the g1-a7 diagonal. White pawn storm written as a route g4-g5; reworded. Spellings (center)."
   }
 }

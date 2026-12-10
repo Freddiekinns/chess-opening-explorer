@@ -11374,7 +11374,7 @@
     "name": "Van Geet: Sicilian Variation, 2.Nf3",
     "scid": "A00l",
     "analysis_json": {
-      "description": "This is a flexible and transpositional approach against the Sicilian setup. White develops knights to their natural squares, often aiming to play d4 and transpose directly into a main-line Open Sicilian, leading to a sharp and dynamic battle. This move order allows White to sidestep some specific anti-Sicilian lines while still reaching the complex and strategically rich middlegames typical of the Sicilian Defense, suiting players who enjoy tactical and imbalanced positions.",
+      "description": "This is a flexible and transpositional approach against the Sicilian setup. White develops both knights and keeps the centre pawns uncommitted: a later e2-e4 transposes into an Open or Closed Sicilian, while an early d2-d4 cxd4 Nxd4 gives a Sicilian-type position with White's e-pawn still at home. This move order lets White sidestep some specific anti-Sicilian lines while still reaching the complex middlegames typical of the Sicilian Defence, suiting players who enjoy tactical and imbalanced positions.",
       "style_tags": [
         "Transpositional",
         "Dynamic",
@@ -11417,7 +11417,7 @@
         "Opposite-side Attacks"
       ],
       "common_plans": [
-        "White: Play an early d2-d4 to open the center, develop pieces rapidly, and often prepare a kingside attack targeting the Black king.",
+        "White: Choose the structure after Black's reply, either e2-e4 followed by d4 for an Open Sicilian, or an early d2-d4 to open the centre and use the lead in development.",
         "Black: Control the d4 square, create a queenside pawn majority for a counterattack, and exploit any weaknesses created by White's central push.",
         "Both: Fight for the initiative and control of the d5 square, which is often a key strategic outpost."
       ],
@@ -37827,7 +37827,7 @@
       "icsbot": "Neo-Catalan, Reti "
     },
     "analysis_json": {
-      "description": "The Agincourt Variation is a modern and highly flexible system within the English Opening, often transposing to a Catalan or Reti setup. White forgoes an immediate fight for the center with pawns, instead opting to control it from the flank with a kingside fianchetto. This opening is perfect for strategic players who enjoy building long-term pressure, maneuvering their pieces to optimal squares, and patiently exploiting small positional advantages.",
+      "description": "The Agincourt Variation is a modern and highly flexible system within the English Opening, often transposing to a Catalan or Réti setup. White forgoes an immediate fight for the centre with pawns, instead opting to control it from the flank with a kingside fianchetto. This opening is perfect for strategic players who enjoy building long-term pressure, manoeuvring their pieces to optimal squares, and patiently exploiting small positional advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -37868,8 +37868,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Complete the fianchetto (Bg2, 0-0), pressure d5 with moves like b3 and cxd5, and expand on the queenside.",
-        "Black: Solidify the center (e.g., with ...c6), complete development, and seek to neutralize the g2 bishop or create counterplay with a ...c5 break."
+        "White: Complete the fianchetto (Bg2, O-O), then either play d4 for a Catalan or b3 and Bb2 for a Réti setup, keeping pressure on d5 and expanding on the queenside.",
+        "Black: Solidify the centre (e.g., with ...c6), complete development, and seek to neutralise the g2 bishop or create counterplay with a ...c5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:46:39.131Z"
@@ -102351,7 +102351,7 @@
     "name": "Neo-King's Indian: London System",
     "scid": "A48k",
     "analysis_json": {
-      "description": "The Neo-King's Indian with a London setup is a modern, hybrid system where White's solid and reliable development scheme meets Black's flexible fianchetto defense. The game typically unfolds into a strategic, maneuvering battle, bypassing sharp, early tactical complications in favor of long-term planning. This opening is perfect for players who prefer a safe, system-based approach, aiming to build a solid position from which to gradually outplay their opponent in a complex middlegame.",
+      "description": "The Neo-King's Indian with a London setup is a modern, hybrid system where White's solid and reliable development scheme meets Black's flexible fianchetto defence. The game typically unfolds into a strategic, manoeuvring battle, bypassing sharp, early tactical complications in favour of long-term planning. This opening is perfect for players who prefer a safe, system-based approach, aiming to build a solid position from which to gradually outplay their opponent in a complex middlegame.",
       "style_tags": [
         "System-based",
         "Positional",
@@ -102394,10 +102394,10 @@
         "Slow kingside buildup"
       ],
       "common_plans": [
-        "White: Complete development with c3 and Nbd2, control the e5-square, and slowly build an attack on the kingside, often starting with h3.",
-        "Black: Prepare and execute the ...e5 pawn break to challenge White's center and free the g7-bishop.",
+        "White: Complete development with c3, Nbd2, h3 and O-O, keep the bishop on f4 (retreating to h2 if ...Nh5 hits it), control the e5-square and build slowly on the kingside.",
+        "Black: Prepare and execute the ...e5 pawn break to challenge White's centre and free the g7-bishop.",
         "Black: Alternatively, prepare the ...c5 pawn break to undermine White's d4-pawn and create queenside counterplay.",
-        "White: Play c4 to challenge Black's structure, transitioning into a type of Catalan or Queen's Gambit setup where the Bf4 is a unique feature."
+        "White: Play c2-c4 to gain space, steering into a King's Indian structure where the f4-bishop stands outside the pawn chain."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:26:52.568Z"
@@ -157849,7 +157849,7 @@
     "eco": "A52",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Adler Variation is a solid and respected line within the dynamic Budapest Gambit. Black immediately challenges the center, sacrificing a pawn to gain rapid development and initiative. The game revolves around Black's attempt to regain the e5 pawn with active pieces, leading to sharp, tactical positions where understanding tempo is key. This opening is perfect for aggressive players who enjoy fighting for the initiative from the very first moves and are comfortable in unbalanced, tactical skirmishes.",
+      "description": "The Adler Variation is a solid and respected line within the dynamic Budapest Gambit. Black immediately challenges the centre, sacrificing a pawn to gain rapid development and initiative. The game revolves around Black's attempt to regain the e5 pawn with active pieces, leading to sharp, tactical positions where understanding tempo is key. This opening is perfect for aggressive players who enjoy fighting for the initiative from the very first moves and are comfortable in unbalanced, tactical skirmishes.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -157890,10 +157890,10 @@
         "Pressure on the d4-pawn"
       ],
       "common_plans": [
-        "Black: Recapture the e5 pawn, often with the Ng4, followed by developing the light-squared bishop to b4 or c5 to pressure White's center and queenside.",
-        "White: Solidify the center with moves like e3, develop pieces harmoniously (e.g., Bf4, Be2, 0-0), and either hold the extra pawn or return it for a lasting positional advantage.",
+        "Black: Regain the e5 pawn with the g4-knight, often after ...Bb4+ and ...Qe7 to add pressure, using the dark-squared bishop on b4 or c5 to hit White's centre and queenside.",
+        "White: Solidify the centre with moves like e3, develop pieces harmoniously (e.g., Bf4, Be2, O-O), and either hold the extra pawn or return it for a lasting positional advantage.",
         "Black: Create threats against the c4-pawn and f2-square to disrupt White's coordination.",
-        "White: Challenge Black's active pieces, aiming to trade down into a more favorable endgame where the structural advantages can be realized."
+        "White: Challenge Black's active pieces, aiming to trade down into a more favourable endgame where the structural advantages can be realised."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:49:02.206Z"

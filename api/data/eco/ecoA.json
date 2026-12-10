@@ -20571,7 +20571,7 @@
     "moves": "1. Nf3 f6",
     "name": "Zukertort Opening: Arctic Defense",
     "analysis_json": {
-      "description": "The Arctic Defense is a rare and provocative response to the Zukertort Opening, characterized by Black immediately weakening their own kingside. By playing 1...f6, Black prepares to challenge the center with ...e5 but creates significant long-term structural weaknesses around the king. This opening leads to sharp, unbalanced, and often strategically risky positions, suiting players who enjoy surprising their opponents and are comfortable defending against direct attacks in exchange for central counter-chances.",
+      "description": "The Arctic Defence, 1...f6, is a rare reply to the Zukertort that opens the e8-h5 and a2-g8 diagonals towards Black's king and takes the f6-square from Black's own knight. Black hopes to follow with ...e5, but once White has played e4 that move order is the Damiano Defence, where the knight sacrifice on e5 punishes it. White simply takes the centre with e4 and d4 and develops quickly, so the line relies on surprise value rather than soundness.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -20612,8 +20612,8 @@
         "Unbalanced Positions"
       ],
       "common_plans": [
-        "White's plan is to immediately punish Black's setup by playing d4 and e4, opening the center, and developing pieces like Bc4 and Qh5 to attack the weakened kingside.",
-        "Black aims to justify 1...f6 by quickly playing ...e5, fighting for central space, and hoping to generate enough counterplay to compensate for the compromised king position.",
+        "White's plan is to take the centre with e4 and d4 and develop quickly with Bc4 and O-O, aiming at the weakened a2-g8 diagonal; once the f3-knight moves aside, Qh5+ along the opened e8-h5 diagonal becomes a threat.",
+        "Black aims to claim some centre with ...e5 or ...d5, but after e4 the ...e5 push is the Damiano Defence, where the knight capture on e5 is a strong sacrifice because taking it back with the f-pawn runs into a queen check on h5, so Black must defend accurately and is often slow to castle.",
         "White often seeks to open the e-file or the a2-g8 diagonal to create direct threats against the Black king.",
         "Black will try to trade pieces, especially queens, to relieve the pressure on their king and steer the game towards an endgame where the f6-pawn is less of a liability."
       ],
@@ -29026,7 +29026,7 @@
     "name": "Reti: Accepted, 3.e3",
     "scid": "A09r",
     "analysis_json": {
-      "description": "The Reti Accepted with 3.e3 is a classical and reliable system for White, prioritizing rapid development and solid central control over immediate pawn recovery. By preparing to recapture the c4-pawn with the bishop, White aims for a comfortable, flexible position with a slight but enduring spatial advantage. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn structures, and gradually outplaying their opponents in a less forceful, more nuanced manner.",
+      "description": "The Réti Accepted with 3.e3 is a classical and reliable system for White, prioritising rapid development and solid central control over immediate pawn recovery. By preparing to recapture the c4-pawn with the bishop, White aims for a comfortable, flexible position with a slight but enduring spatial advantage. This opening is perfect for strategic players who enjoy manoeuvring, understanding pawn structures, and gradually outplaying their opponents in a less forceful, more nuanced manner.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -29067,8 +29067,8 @@
         "Flexible Pawn Structure"
       ],
       "common_plans": [
-        "White: Recapture on c4 with the Bishop, establish central control with d4, and use a space advantage for a queenside initiative, often involving a minority attack.",
-        "Black: Challenge White's center with a timely ...c5 pawn break, complete development smoothly, and neutralize White's pressure.",
+        "White: Regain the pawn with Bxc4, castle, and either play d4 for a Queen's Gambit Accepted structure or keep the Réti character with b3 and Bb2.",
+        "Black: Challenge White's centre with a timely ...c5 pawn break, complete development smoothly, and neutralise White's pressure.",
         "Black: Alternatively, try to hold the extra pawn with ...b5, leading to sharper positions where Black seeks queenside counterplay."
       ],
       "version": "1.0",
@@ -32685,7 +32685,7 @@
     "name": "English: 1...g6 2.g3",
     "scid": "A10",
     "analysis_json": {
-      "description": "This variation of the English Opening represents a hypermodern duel where both sides opt for flexibility and flank control. White's double fianchetto setup (c4 and g3) aims to control the center from a distance, while Black's symmetrical response with ...g6 prepares to challenge White's central influence. The resulting games are typically strategic and maneuvering, appealing to players who enjoy system-based approaches and understanding long-term positional plans rather than memorizing sharp, theoretical lines.",
+      "description": "This variation of the English Opening is a hypermodern duel in which both sides prepare to fianchetto the king's bishop. White's c4 and g3 aim at d5 and the long diagonal from a distance, while Black's ...g6 keeps every option open, from a King's Indian set-up with ...Nf6 and ...d6 to a symmetrical English with ...c5 or a reversed Botvinnik with ...e5. The resulting games are typically strategic and manoeuvring, appealing to players who enjoy system-based approaches and understanding long-term positional plans rather than memorising sharp, theoretical lines.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -32726,8 +32726,8 @@
       ],
       "common_plans": [
         "White: Complete the fianchetto with Bg2, control the d5 square, and often prepare a central push with d4 or queenside expansion with b4.",
-        "Black: Develop a King's Indian Defense setup (...Bg7, ...Nf6, ...d6) to solidify the kingside and challenge White's central control, often via ...e5 or ...c5 pawn breaks.",
-        "White: Often aims for a 'Botvinnik' setup with c4, g3, e4, creating a small but solid center and preparing to meet Black's plans on either flank.",
+        "Black: Develop a King's Indian Defence set-up (...Bg7, ...Nf6, ...d6) to solidify the kingside and challenge White's central control, often via ...e5 or ...c5 pawn breaks.",
+        "White: Often aims for a 'Botvinnik' set-up with c4, g3, e4, creating a small but solid centre and preparing to meet Black's plans on either flank.",
         "Black: Seek counterplay on the flank where White is less active. If White expands on the queenside, Black may launch a kingside attack with ...f5."
       ],
       "version": "1.0",
@@ -46708,7 +46708,7 @@
     "name": "English: King's, 2.g3 Nf6 3.Bg2 Nc6",
     "scid": "A20",
     "analysis_json": {
-      "description": "This variation of the English Opening is a highly flexible and modern system where both sides prioritize piece development and strategic maneuvering over immediate central conflict. White's fianchettoed bishop on g2 exerts long-term pressure on the center and queenside, while Black maintains flexibility, often preparing to challenge for the key d5-square. The game typically evolves into a complex strategic battle, appealing to players who enjoy subtle positional play and understanding long-term plans rather than memorizing sharp, tactical lines.",
+      "description": "This variation of the English Opening is a highly flexible and modern system where both sides prioritise piece development and strategic manoeuvring over immediate central conflict. White's fianchettoed bishop on g2 exerts long-term pressure on the centre and queenside, while Black maintains flexibility, often preparing to challenge for the key d5-square. The game typically evolves into a complex strategic battle, appealing to players who enjoy subtle positional play and understanding long-term plans rather than memorising sharp, tactical lines.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -46749,10 +46749,10 @@
         "Transpositional possibilities"
       ],
       "common_plans": [
-        "White aims to complete development with Nc3, Nf3, O-O and use the Bg2 to control the center, often preparing a queenside expansion with Rb1 and b4.",
+        "White aims to complete development with Nc3, Nf3, O-O and use the Bg2 to control the centre, often preparing a queenside expansion with Rb1 and b4.",
         "Black's primary plan is to challenge for central control, typically by preparing and executing the ...d7-d5 pawn break.",
-        "Black can adopt a King's Indian Defense setup with ...g6, ...Bg7, and ...d6, aiming to control the center and potentially launch a kingside attack.",
-        "White often seeks to trade Black's active pieces or force structural weaknesses to exploit in the long run."
+        "Black: Develop the dark-squared bishop actively with ...Bc5 or ...Bb4 (pinning a knight on c3 once White's d-pawn has moved), castle, and keep the e5-pawn as a central anchor before choosing between ...d5 and ...d6.",
+        "White: If Black plays ...d5, take on d5 and use the g2-bishop and the c-file against Black's queenside, as in a Sicilian Dragon with colours reversed and an extra tempo."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:42:51.779Z"
@@ -49440,7 +49440,7 @@
     "name": "English: Bremen, Reverse Dragon, 4.cxd5 Nxd5 5.Bg2",
     "scid": "A22",
     "analysis_json": {
-      "description": "This variation, known as the Bremen System or Reverse Dragon, is a sophisticated and strategic approach for White. By fianchettoing the king's bishop, White exerts long-term pressure on the long diagonal, mirroring the ideas of the Sicilian Dragon with colors reversed. The game is typically positional and nuanced, focusing on central control and piece maneuvering rather than immediate tactical clashes, making it ideal for players who enjoy accumulating small advantages and outplaying their opponents in the middlegame.",
+      "description": "This variation, known as the Bremen System or Reverse Dragon, is a sophisticated and strategic approach for White. By fianchettoing the king's bishop, White exerts long-term pressure on the long diagonal, mirroring the ideas of the Sicilian Dragon with colours reversed. The game is typically positional and nuanced, focusing on central control and piece manoeuvring rather than immediate tactical clashes, making it ideal for players who enjoy accumulating small advantages and outplaying their opponents in the middlegame.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -49482,8 +49482,8 @@
         "Queenside expansion"
       ],
       "common_plans": [
-        "White aims to control the center, particularly the d4-square, and use the g2-bishop to pressure Black's position. A common plan involves queenside expansion with b4-b5.",
-        "Black seeks to neutralize the g2-bishop, often with ...Be6, and create counterplay. Black may challenge White's central grip or trade the d5-knight for the c3-knight to disrupt White's pawn structure."
+        "White: Develop with Nf3, O-O and d3, aim the g2-bishop at the queenside along the long diagonal, and expand with a3 and b4.",
+        "Black: Keep the knight with ...Nb6 or support it with ...Be6, then develop with ...Nc6, ...Be7 and ...O-O, as in an Open Sicilian with colours reversed; exchanging knights on c3 is also played but strengthens White's centre after the b-pawn recaptures."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:57:29.832Z"
@@ -101406,7 +101406,7 @@
       "icsbot": "King's Indian Variation "
     },
     "analysis_json": {
-      "description": "The Colle System against a King's Indian setup is a solid, system-based approach for White that prioritizes safety and strategic maneuvering over early tactical clashes. White builds a robust pawn structure and develops harmoniously, aiming for a gradual buildup culminating in the central e3-e4 pawn break. This opening is perfect for positional players who enjoy a quiet, strategic game and prefer to understand long-term plans rather than memorize sharp, theoretical lines.",
+      "description": "The Colle System against a King's Indian set-up is a solid, system-based approach for White that prioritises safety and strategic manoeuvring over early tactical clashes. White builds a robust pawn structure and develops harmoniously, aiming for a gradual buildup culminating in the central e3-e4 pawn break. This opening is perfect for positional players who enjoy a quiet, strategic game and prefer to understand long-term plans rather than memorise sharp, theoretical lines.",
       "style_tags": [
         "System-based",
         "Positional",
@@ -101447,9 +101447,9 @@
       ],
       "common_plans": [
         "White: Complete development with O-O, Nbd2, and c3, then execute the central e3-e4 push to challenge Black's control and open lines for an attack.",
-        "Black: Solidify the center with moves like ...O-O, ...e5, and ...Nbd7, using the powerful g7-bishop to control the long diagonal and create counterplay.",
+        "Black: Solidify the centre with moves like ...O-O, ...e5, and ...Nbd7, using the powerful g7-bishop to control the long diagonal and create counterplay.",
         "White: After achieving e4, White often repositions pieces for a kingside attack, using the Bd3 as a key attacking piece.",
-        "Black: Challenge White's central setup with a ...c5 pawn break, aiming to open the c-file and generate queenside pressure."
+        "Black: Challenge White's central set-up with a ...c5 pawn break, aiming to open the c-file and generate queenside pressure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:21:40.692Z"
@@ -101463,7 +101463,7 @@
     "moves": "1. e3 d6 2. d4 g6 3. Nf3 Bg7 4. Bd3 Nf6",
     "name": "Indian Game: Colle System, King's Indian Variation",
     "analysis_json": {
-      "description": "This opening represents a strategic clash where White's solid, system-based Colle setup meets Black's flexible King's Indian formation. The game revolves around White's attempt to achieve the central e3-e4 pawn break and launch a kingside attack, while Black aims for counterplay using the power of the fianchettoed bishop and central pawn breaks like ...e5 or ...c5. It's ideal for strategic players who prefer understanding plans over memorizing sharp theoretical lines.",
+      "description": "This opening represents a strategic clash where White's solid, system-based Colle set-up meets Black's flexible King's Indian formation. The game revolves around White's attempt to achieve the central e3-e4 pawn break and launch a kingside attack, while Black aims for counterplay using the power of the fianchettoed bishop and central pawn breaks like ...e5 or ...c5. It's ideal for strategic players who prefer understanding plans over memorising sharp theoretical lines.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -101504,7 +101504,7 @@
       ],
       "common_plans": [
         "White: Prepare and execute the e3-e4 pawn push, often supported by Nbd2 and c3, followed by a potential kingside attack.",
-        "Black: Challenge White's center with ...e5 or ...c5, complete development, and use the g7-bishop to control the long diagonal and aid in defense or counter-attack."
+        "Black: Challenge White's centre with ...e5 or ...c5, complete development, and use the g7-bishop to control the long diagonal and aid in defence or counter-attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:22:01.076Z"

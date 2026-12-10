@@ -26,7 +26,7 @@ const families = JSON.parse(
   fs.readFileSync(path.resolve(__dirname, '..', '..', 'api', 'data', 'families.json'))
 );
 const WHITE_SYSTEMS = {
-  sicilian: new Set([
+  sicilian: [
     'Alapin',
     'Delayed Alapin',
     'Closed',
@@ -34,15 +34,14 @@ const WHITE_SYSTEMS = {
     'Rossolimo',
     'Moscow',
     '3.Bb5+',
-    'Bowdler Attack',
-  ]),
+    'Smith-Morra',
+  ],
 };
 const side = (n, family) => {
-  const v = n
-    .split(': ')[1]
-    ?.split(', ')[0]
-    .replace(/ Variation$/, '');
-  if (family && v && WHITE_SYSTEMS[family]?.has(v)) return 'w';
+  const rest = n.includes(': ') ? n.split(': ')[1] : n.split(', ')[1];
+  const v = rest?.split(', ')[0];
+  if (family && v && WHITE_SYSTEMS[family]?.some((s) => v === s || v.startsWith(s + ' ')))
+    return 'w';
   let s = null;
   for (const m of n.matchAll(
     /(Defen[cs]e|Declined|Accepted|Countergambit|Counterattack)|(Gambit|Attack|System|Opening)/g

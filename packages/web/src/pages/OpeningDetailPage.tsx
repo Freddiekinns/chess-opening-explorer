@@ -1199,6 +1199,9 @@ const OpeningDetailPage: React.FC = () => {
               <div
                 className="chessboard-container"
                 style={practiceMode ? { touchAction: 'none' } : undefined}
+                // react-chessboard makes every piece a focusable "button" even
+                // when dragging is off; inert keeps them out of the tab order.
+                inert={!practiceMode}
               >
                 <Chessboard
                   options={{

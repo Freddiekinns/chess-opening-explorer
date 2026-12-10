@@ -14277,7 +14277,7 @@
     "name": "Scandinavian: Marshall, 4.Nf3 Bg4 5.Be2",
     "scid": "B01w",
     "analysis_json": {
-      "description": "This line of the Scandinavian leads to a solid, strategic game where both sides develop logically and fight for central control. White aims to leverage a slight space advantage and a solid pawn on d4, while Black's plan revolves around neutralizing this pressure, often using the pin from the Bg4 bishop to create counterplay. This opening is well-suited for players who prefer understanding positional nuances and long-term plans over navigating sharp, tactical complications.",
+      "description": "This line of the Scandinavian leads to a solid, strategic game where both sides develop logically and fight for central control. White aims to leverage a slight space advantage and a solid pawn on d4, while Black's plan revolves around neutralising this pressure, often using the g4-bishop's grip on the f3-knight, a defender of d4, to create counterplay. This opening is well-suited for players who prefer understanding positional nuances and long-term plans over navigating sharp, tactical complications.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -14317,8 +14317,8 @@
         "Timely pawn breaks (...c5 or ...e5 for Black)"
       ],
       "common_plans": [
-        "White: Support the center with c4, complete development with Nc3 and 0-0, and use the space advantage to build pressure. The move h3 is often played to challenge the g4-bishop.",
-        "Black: Complete development with ...e6, ...Be7, and ...0-0. Challenge White's center with a ...c5 pawn break. Decide whether to maintain the pin or exchange on f3 (...Bxf3) to damage White's pawn structure."
+        "White: Support the centre with c4, complete development with Nc3 and O-O, and use the space advantage to build pressure. The move h3 is often played to challenge the g4-bishop.",
+        "Black: Complete development with ...e6, ...Be7, and ...O-O. Challenge White's centre with a ...c5 pawn break. Decide whether to keep the bishop on g4 or exchange on f3 (...Bxf3) to remove a defender of the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:51:07.136Z"
@@ -19872,7 +19872,7 @@
       "chronos": "Alekhine's defence: four pawns attack, 6...Nc6"
     },
     "analysis_json": {
-      "description": "The Four Pawns Attack is White's most ambitious and aggressive response to the Alekhine Defense, leading to a sharp, double-edged struggle. By playing 6...Nc6, Black immediately challenges White's massive pawn center, creating a tense battle where White's space advantage is pitted against Black's dynamic counterplay. This opening is perfect for tactical players who thrive in complex positions and are not afraid to engage in a theoretical fight for the initiative from the very first moves.",
+      "description": "The Four Pawns Attack is White's most ambitious and aggressive response to the Alekhine Defence, leading to a sharp, double-edged struggle. By playing 6...Nc6, Black immediately challenges White's massive pawn centre, creating a tense battle where White's space advantage is pitted against Black's dynamic counterplay. This opening is perfect for tactical players who thrive in complex positions and are not afraid to engage in a theoretical fight for the initiative from the very first moves.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -19916,8 +19916,8 @@
         "King Safety"
       ],
       "common_plans": [
-        "White's Plan: Solidify the center with Nf3 and Be3, complete development, and use the space advantage to launch a kingside attack.",
-        "Black's Plan: Intensify pressure on the d4-pawn with ...Bf5 and ...e6, aiming to dismantle White's center and exploit the resulting weaknesses.",
+        "White's Plan: Solidify the centre with Nf3 and Be3, complete development, and use the space advantage to launch a kingside attack.",
+        "Black's Plan: Intensify pressure on the d4-pawn with ...Bf5 and ...e6, aiming to dismantle White's centre and exploit the resulting weaknesses.",
         "White's Plan: Restrict Black's pieces and slowly suffocate the opponent, converting the spatial plus into a tangible advantage.",
         "Black's Plan: Exchange pieces to relieve the spatial cramp and transition into an endgame where White's central pawns might become long-term liabilities."
       ],
@@ -23892,9 +23892,9 @@
       ],
       "common_plans": [
         "Black: Undermine d4 via direct assault (...cxd4) or by fixing it with ...d6 after d5, followed by queenside expansion with ...a6-b5.",
-        "Black: Develop the queen to a5 or b6 to pressure White's center and queenside, often creating pins.",
-        "White: Establish a space advantage by pushing d5, aiming for a kingside attack or clamping down on the d5-square.",
-        "White: Challenge Black's setup with dxc5, aiming to create a favorable pawn structure (e.g., an IQP for Black) or exploit Black's developmental lag."
+        "Black: Develop the queen to a5 or b6 to pressure White's centre and queenside, often creating pins.",
+        "White: Gain space with d4-d5 for a Benoni-like structure, or play Nf3 and recapture on d4 with the knight to steer into an Accelerated Dragon type of game.",
+        "White: Consider dxc5, after which Black usually plays ...Qa5 to win the pawn back on c5; answer it with Bd2, which breaks the pin on the c3-knight, and then develop with Nf3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:42:12.443Z"
@@ -151071,7 +151071,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Najdorf Variation with 6.Bg5 is one of the most theoretically challenging and combative lines in all of chess, leading to exceptionally sharp and double-edged positions. Black adopts a solid but flexible setup, aiming to control the d5 square and launch a powerful queenside counter-attack, while White seeks to exploit the pin on the f6-knight to build a decisive kingside attack. This opening is perfect for ambitious, tactical players who thrive on complexity, are deeply prepared, and excel at navigating dynamic imbalances.",
+      "description": "The Najdorf Variation with 6.Bg5 is one of the most theoretically challenging and combative lines in all of chess, leading to exceptionally sharp and double-edged positions. Black adopts a solid but flexible setup, aiming to control the d5 square and launch a powerful queenside counter-attack, while White builds a kingside attack with Qf3, queenside castling and the g4-g5 advance against the f6-knight. This opening is perfect for ambitious, tactical players who thrive on complexity, are deeply prepared, and excel at navigating dynamic imbalances.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -151113,8 +151113,8 @@
         "Dynamic Imbalance"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm (g4-g5) and attack, often after castling queenside, aiming to exploit the pin on f6.",
-        "Black: Initiate a queenside counter-attack with ...b5-b4 to undermine White's center and create threats against the white king.",
+        "White: Launch a kingside pawn storm (g4-g5) and attack, often after castling queenside, aiming to drive the f6-knight away from the defence of Black's king.",
+        "Black: Initiate a queenside counter-attack with ...b5-b4 to drive the c3-knight away from e4 and d5 and create threats against the white king.",
         "Black: Prepare the central break ...d5 to challenge White's spatial advantage and liberate the position.",
         "White: Maintain central control, prevent ...d5, and target the potential weakness on d6."
       ],

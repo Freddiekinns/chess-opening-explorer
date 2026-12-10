@@ -1,10 +1,7 @@
 /**
- * @fileoverview The play-through is behind a flag, and opens as a history entry.
- *
- * Without `?lab=playthrough` (and off a Vercel preview), Practice must stay the
- * old practice mode: that is what keeps openingbook.xyz unchanged until the
- * switch. With the flag, Practice opens the play-through, and the phone's Back
- * button closes it instead of leaving the page.
+ * @fileoverview The play-through is what Practice opens since its switch went
+ * on, and it opens as a history entry: the phone's Back button closes it
+ * instead of leaving the page.
  */
 
 import { render, screen, act } from '@testing-library/react';
@@ -79,11 +76,10 @@ describe('Practice and the play-through flag', () => {
     });
   });
 
-  test('without the flag, Practice is the old practice mode', async () => {
+  test('with the switch on, Practice opens the play-through without the flag', async () => {
     await renderPage('');
     await pressPractice();
-    expect(screen.queryByRole('region', { name: /Practise/ })).not.toBeInTheDocument();
-    expect(screen.getAllByRole('button', { name: 'Exit' }).length).toBeGreaterThan(0);
+    expect(screen.getByRole('region', { name: /Practise Italian Game/ })).toBeInTheDocument();
   });
 
   test('with the flag, Practice opens the play-through and Back closes it on the page', async () => {

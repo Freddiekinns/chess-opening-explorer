@@ -21,6 +21,8 @@ interface PlansDiagramProps {
   /** Starts the caption with the reference's own words, for when they can
    *  scroll out of sight (under the phone's sticky board). */
   echo?: boolean;
+  /** The side at the bottom, following the main board's flip. */
+  orientation?: 'white' | 'black';
   className?: string;
 }
 
@@ -56,6 +58,7 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
   compact = false,
   onClear,
   echo = false,
+  orientation = 'white',
   className = '',
 }) => {
   const position = positionCaption(moves);
@@ -115,6 +118,7 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
         options={{
           id: 'plans-diagram',
           position: fen,
+          boardOrientation: orientation,
           allowDragging: false,
           allowDrawingArrows: false,
           showNotation: true,

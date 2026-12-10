@@ -471,6 +471,30 @@
   cursor: default;
 }
 
+/* Flip board, while the board is turned to Black (#232) */
+.mobileNavBtn[aria-pressed='true'],
+.boardSectionCompact :global(.chessboard-nav-btn[aria-pressed='true']) {
+  background: var(--accent-a12);
+  color: var(--color-text-primary);
+}
+
+/* With Flip board the row needs ~355px; narrower phones tighten it rather
+   than drop a button. The ::before keeps each target 40px. */
+@media (max-width: 359px) {
+  .mobileControls {
+    gap: var(--space-0-5);
+  }
+
+  .mobileNavBtn {
+    width: 32px;
+  }
+
+  /* Doubled: the base rule comes later in this file. */
+  .mobileControls .mobilePracticeBtn {
+    padding-inline: var(--space-3);
+  }
+}
+
 .moveStripInline.moveStripInline {
   flex: 1;
   min-width: 0;

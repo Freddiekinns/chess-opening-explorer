@@ -18,6 +18,7 @@ import styles from './OpeningDetailPage.module.css';
 import practiceStyles from '../components/detail/PracticeControls.module.css';
 import { VideoErrorBoundary } from '../components/shared/VideoErrorBoundary';
 import {
+  ArrowUpDown,
   ChevronsLeft,
   ChevronLeft,
   ChevronRight,
@@ -178,6 +179,13 @@ const OpeningDetailPage: React.FC = () => {
   // Practice mode state
   const [practiceMode, setPracticeMode] = useState(false);
   const [practiceColor, setPracticeColor] = useState<'white' | 'black'>('white');
+  // The study board's side (#232). Practice's "Playing as" wins while it runs.
+  const [flipped, setFlipped] = useState(false);
+  const studySide = flipped ? 'black' : 'white';
+  const toggleFlip = () => {
+    trackEvent('board_flipped', { to: flipped ? 'white' : 'black' });
+    setFlipped((f) => !f);
+  };
   const [practiceIndex, setPracticeIndex] = useState(0);
   const [practiceGame, setPracticeGame] = useState<Chess | null>(null);
   const [incorrectAttempts, setIncorrectAttempts] = useState(0);
@@ -1077,7 +1085,7 @@ const OpeningDetailPage: React.FC = () => {
               <Chessboard
                 options={{
                   position: practiceMode ? practiceGame?.fen() : game.fen(),
-                  boardOrientation: practiceMode ? practiceColor : 'white',
+                  boardOrientation: practiceMode ? practiceColor : studySide,
                   allowDragging: practiceMode && isUserTurn() && !isComplete,
                   dragActivationDistance: 5, // Lower threshold - library v5.2.2+ properly handles tap vs drag on mobile
                   onPieceDrop: practiceMode ? validateAndHandleMove : undefined,
@@ -1294,6 +1302,15 @@ const OpeningDetailPage: React.FC = () => {
                     <ChevronRight size={18} />
                   </button>
                   <button
+                    onClick={toggleFlip}
+                    className={styles.mobileNavBtn}
+                    aria-label="Flip board"
+                    aria-pressed={flipped}
+                    title="Flip board"
+                  >
+                    <ArrowUpDown size={16} />
+                  </button>
+                  <button
                     className={styles.mobilePracticeBtn}
                     onClick={handlePracticeClick}
                     title="Practise this opening"
@@ -1368,6 +1385,15 @@ const OpeningDetailPage: React.FC = () => {
                   title="Go to end"
                 >
                   <ChevronsRight size={20} />
+                </button>
+                <button
+                  onClick={toggleFlip}
+                  className="chessboard-nav-btn"
+                  aria-label="Flip board"
+                  aria-pressed={flipped}
+                  title="Flip board"
+                >
+                  <ArrowUpDown size={18} />
                 </button>
                 <button
                   className="chessboard-nav-btn practice-toggle-btn"
@@ -1486,6 +1512,7 @@ const OpeningDetailPage: React.FC = () => {
                   plans={commonPlans}
                   variant="mobile"
                   interactive={!practiceMode}
+                  orientation={studySide}
                 />
               </div>
             )}
@@ -1556,6 +1583,7 @@ const OpeningDetailPage: React.FC = () => {
                 plans={commonPlans}
                 variant="desktop"
                 interactive={!practiceMode}
+                orientation={studySide}
               />
             </div>
           )}

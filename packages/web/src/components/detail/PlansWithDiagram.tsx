@@ -14,6 +14,8 @@ interface PlansWithDiagramProps {
   /** Desktop: the section heading, set in a row with the hint that the
    *  underlined words draw on the board. */
   heading?: React.ReactNode;
+  /** The side at the bottom, following the main board's flip. */
+  orientation?: 'white' | 'black';
 }
 
 /** Hovering waits this long, so reading across the text doesn't flicker the board. */
@@ -40,6 +42,7 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
   variant,
   interactive = true,
   heading,
+  orientation = 'white',
 }) => {
   const parsed = useMemo(() => {
     const byRaw = new Map<string, ParsedPlan>();
@@ -134,6 +137,7 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
       fen={fen}
       moves={moves}
       reference={activeRef}
+      orientation={orientation}
       // Desktop says this once, beside the heading; a phone has only the caption.
       invite={mobile && interactive && references.size > 0}
       onClear={interactive && pinned ? () => setPinned(null) : undefined}

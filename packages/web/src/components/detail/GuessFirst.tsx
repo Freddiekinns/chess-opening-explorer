@@ -1,0 +1,140 @@
+import { useState } from 'react';
+import type { PageBands } from '../../hooks/useExplorerResult';
+import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
+import { trackEvent } from '../../lib/analytics';
+import styles from './GuessFirst.module.css';
+
+type Level = Exclude<BandId, 'all' | 'masters'>;
+const LEVELS: Level[] = ['u1400', '1400', '1800', '2200'];
+/** Below this many games at the learner's level the shares are noise. */
+const MIN_GAMES = 300;
+
+interface Props {
+  bands: PageBands | null | undefined;
+  /** The learner's saved level; Intermediate when none is saved. */
+  level: BandId | null;
+  fen: string;
+  /** Opens practice of the page's line. */
+  onPractise: () => void;
+}
+
+interface Row {
+  san: string;
+  share: number;
+  score: number;
+}
+
+/** Each move's share and score for the side to move, most played first. */
+function rowsOf(result: ExplorerResult | null | undefined, white: boolean): Row[] {
+  if (!result || result.totalGames < MIN_GAMES) return [];
+  return result.moves
+    .filter((m) => m.games / result.totalGames >= 0.05)
+    .map((m) => ({
+      san: m.san,
+      share: m.games / result.totalGames,
+      score: ((white ? m.whitePct : m.blackPct) + m.drawPct / 2) / 100,
+    }))
+    .sort((a, b) => b.share - a.share);
+}
+
+const pct = (x: number) => `${Math.round(x * 100)}%`;
+
+/**
+ * Experiment (idea 9, `?lab=guess`): before the stats, "what would you play
+ * here?", then what players at your level and at 2200 play and how it
+ * scores, then practice. Scores only: never says a move is better.
+ */
+export function GuessFirst({ bands, level, fen, onPractise }: Props) {
+  const white = fen.split(' ')[1] !== 'b';
+  const lv: Level = LEVELS.includes(level as Level) ? (level as Level) : '1400';
+  const mine = rowsOf(bands?.[lv], white);
+  const expert = rowsOf(bands?.['2200'], white);
+  const [guess, setGuess] = useState<string | null>(null);
+  const [skipped, setSkipped] = useState(false);
+  if (mine.length < 2 || skipped) return null;
+
+  const choices = mine.slice(0, 4);
+  const label = BANDS.find((b) => b.id === lv)?.label ?? lv;
+  const top = choices[0];
+
+  if (!guess)
+    return (
+      <section className={styles.card} aria-label="Guess the move">
+        <p className={styles.title}>What would you play here, as {white ? 'White' : 'Black'}?</p>
+        <div className={styles.choices}>
+          {[...choices]
+            .sort((a, b) => a.san.localeCompare(b.san))
+            .map((c) => (
+              <button
+                key={c.san}
+                type="button"
+                className={styles.choice}
+                onClick={() => {
+                  setGuess(c.san);
+                  trackEvent('guess_pick', { match: c.san === top.san ? 1 : 0, level: lv });
+                }}
+              >
+                {c.san}
+              </button>
+            ))}
+        </div>
+        <button
+          type="button"
+          className={styles.skip}
+          onClick={() => {
+            setSkipped(true);
+            trackEvent('guess_skip');
+          }}
+        >
+          Skip
+        </button>
+      </section>
+    );
+
+  const expertOf = new Map(expert.map((r) => [r.san, r]));
+  return (
+    <section className={styles.card} aria-label="Guess the move">
+      <p className={styles.title} role="status">
+        {guess === top.san
+          ? `${top.san} is what most ${label} players play here.`
+          : `Most ${label} players play ${top.san} here.`}
+      </p>
+      <table className={styles.table}>
+        <thead>
+          <tr>
+            <th scope="col">Move</th>
+            <th scope="col">Played at {label}</th>
+            <th scope="col">Scores at {label}</th>
+            <th scope="col">Played at Expert</th>
+          </tr>
+        </thead>
+        <tbody>
+          {choices.map((c) => (
+            <tr key={c.san} className={c.san === guess ? styles.picked : undefined}>
+              <th scope="row">
+                {c.san}
+                {c.san === guess && <span className={styles.yours}> your pick</span>}
+              </th>
+              <td>{pct(c.share)}</td>
+              <td>{pct(c.score)}</td>
+              <td>{expertOf.has(c.san) ? pct(expertOf.get(c.san)!.share) : '—'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className={styles.note}>
+        Score: wins plus half the draws for {white ? 'White' : 'Black'}, in games on Lichess.
+      </p>
+      <button
+        type="button"
+        className={styles.practise}
+        onClick={() => {
+          trackEvent('guess_practise', { level: lv });
+          onPractise();
+        }}
+      >
+        Practise this line
+      </button>
+    </section>
+  );
+}

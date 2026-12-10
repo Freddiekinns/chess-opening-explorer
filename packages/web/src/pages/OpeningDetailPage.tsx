@@ -51,6 +51,7 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
+import { GuessFirst } from '../components/detail/GuessFirst';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that
@@ -151,6 +152,11 @@ const OpeningDetailPage: React.FC = () => {
   useEffect(() => {
     if (labPlayThrough) void loadPlayThrough();
   }, [labPlayThrough]);
+  // Guess the move before the stats (experiment, idea 9): ?lab=guess, and on
+  // Vercel previews for the same reason as the play-through.
+  const labGuess =
+    new URLSearchParams(location.search).get('lab') === 'guess' ||
+    window.location.hostname.endsWith('.vercel.app');
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -1580,6 +1586,16 @@ const OpeningDetailPage: React.FC = () => {
                   )}
                 </div>
               </div>
+            )}
+
+            {labGuess && !playingThrough && (
+              <GuessFirst
+                key={opening.fen}
+                bands={pageBands?.bands}
+                level={myLevel}
+                fen={opening.fen}
+                onPractise={handlePracticeClick}
+              />
             )}
 
             {/* While practising, the explorer would describe the page's position,

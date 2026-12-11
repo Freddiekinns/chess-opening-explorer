@@ -1,0 +1,40 @@
+/* Experiment (idea 12): how deep to learn this line at your level. */
+.card {
+  margin: var(--space-3) 0;
+  padding: var(--space-4);
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+}
+
+.title {
+  margin: 0 0 var(--space-2);
+  color: var(--color-text-primary);
+  font-size: var(--text-base);
+  font-weight: 600;
+}
+
+.lead,
+.leave {
+  margin: 0 0 var(--space-2);
+  color: var(--color-text-primary);
+  line-height: 1.5;
+}
+
+.link {
+  display: inline-block;
+  min-height: 44px;
+  line-height: 44px;
+  color: var(--color-brand-orange);
+  font-weight: 600;
+}
+
+.note {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+}
+
+.move {
+  white-space: nowrap;
+}

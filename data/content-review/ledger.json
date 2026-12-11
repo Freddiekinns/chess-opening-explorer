@@ -32920,5 +32920,65 @@
     "verdict": "fixed",
     "contentHash": "5af7b828c484511b",
     "notes": "Plans 1 and 4 gave White an open c-file it doesn't have (c4-pawn; the file is half-open for Black); now the half-open d-file for White and the c-file for Black. Plan 2's ...Nxd4 and ...e5 became ...Nxd4, ...d6, ...Be6, ...Rb8 or ...Qa5. Spellings."
+  },
+  "rnbqkb1r/pp2pppp/2p2n2/8/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "84bca6f8e72c6672",
+    "notes": "Plan 4 gave Black a ...b5-b4 minority attack with level queenside pawns; now flexible queen and knight play and piece exchanges. Spellings (Defense, neutralizing, center)."
+  },
+  "rnbqkbnr/p1pppppp/1p6/8/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq - 1 2": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "3f3af52ccefb4f6a",
+    "notes": "Plan 2 had Black challenging White's control of d5; now fighting for e4 and d5 with ...Nf6 and ...Bb7. Spellings (memorizing, neutralize, center)."
+  },
+  "rnbqkb1r/pp3ppp/4pn2/3p4/2Pp4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "272e900e914c38cb",
+    "notes": "Plan 3 called the e-file open after exd4 (Black's e6-pawn makes it half-open for White); now Re1, Ne5 and the c-file. Spellings (defense, utilize)."
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2NB4/PPP2PPP/R1BQK1NR b KQkq - 3 4": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "b953daf5fcc0bea8",
+    "notes": "Spellings only (maneuvering, center)."
+  },
+  "rnbqkb1r/pp3p1p/3p1np1/2pP4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "b3aa9f8210dd32d0",
+    "notes": "Plan 2 gave White a kingside pawn storm with f4 or g4; the Benoni plan is the e4-e5 break, sometimes backed by f4. Plan 3 had Black pressuring an e4-pawn not yet on the board; now ...Re8 and ...Nbd7 against e4 and e4-e5. Spellings (defense, maneuvers)."
+  },
+  "rnbqkbnr/pp3ppp/2p1p3/8/2PPN3/8/PP3PPP/R1BQKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "209108f8fc720025",
+    "notes": "Plan 1 called the e-file open (Black's e6-pawn is there); now half-open, with the dark squares after the bishop trade. Spellings (center, defense, neutralize)."
+  },
+  "r1bqkbnr/ppp2ppp/2n5/3p4/3pP3/2P2N2/PP3PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "aa288abab78d9332",
+    "notes": "Spelling only (utilize)."
+  },
+  "rnbqkbnr/pp2pppp/8/3pN3/8/8/PPPP1PPP/RNBQKB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "843f287b99eb4518",
+    "notes": "Spellings only (prioritizing)."
+  },
+  "rn1qkb1r/pp2pppp/2p2n2/3p1b2/2PP4/5NP1/PP2PPBP/RNBQK2R b KQkq - 2 5": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "fb5313be3f4c7ed2",
+    "notes": "Plan 1 now names Qb3 against b7, the standard reply once the bishop has left c8. Spellings (maneuvering, center, neutralize)."
+  },
+  "r1bqkbnr/pp1p1ppp/2p5/1B6/3pP3/8/PPPP1PPP/RNBQ1RK1 w kq - 0 6": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "100727e6fa948041",
+    "notes": "Plan 1 had White play c3 followed by d4, but d2-d4 is blocked by Black's d4-pawn; now c3 striking at it after the bishop retreats. Overview said ...c6 supports d4; it prepares ...d5. Spellings (Defense, maneuvering)."
   }
 }

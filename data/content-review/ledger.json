@@ -32140,5 +32140,65 @@
     "verdict": "fixed",
     "contentHash": "3aa696d8bc274b94",
     "notes": "Plan 4 treated the freed c8-bishop as bad (...b6/...Ba6); now ...c6, ...g6 and ...Bf5. Plan 2's ...f5-f4 attack replaced by ...Re8, ...Nbd7-f8 and ...Ne4 backed by ...f5. Spellings."
+  },
+  "r1bqk2r/pp1pppbp/2n2np1/8/3NP3/2N1B3/PPP1BPPP/R2QK2R b KQkq - 5 7": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "11d48a1d089743c4",
+    "notes": "Plan 1 gave White the Yugoslav f3/g4 plan in a 7.Be2 line; now kingside castling, Nb3 and f4. Plan 2 now names the standard ...d5 equaliser (8.O-O d5) or ...d6 Dragon set-up; plan 3 drops Nf5. Spellings."
+  },
+  "r1bqkbnr/1pp2ppp/p1p5/8/3pP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "c51bf08c6ba7fb3a",
+    "notes": "Plans were vague ('winning endgame', f4-g4 to pressure the king, ...f6 or ...Bg4); now Qxd4 and the queen trade, the kingside majority making a passed pawn, and Black's ...Bd7, ...O-O-O, ...c5. Spellings."
+  },
+  "rnbqkb1r/ppp1pp1p/5np1/3p4/2PP4/2N1P3/PP3PPP/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "fec6ef33beb474bb",
+    "notes": "Castling written 0-0; spellings (center, maneuvering)."
+  },
+  "rnbqkb1r/pp2pppp/2p2n2/3p4/2P5/6P1/PP1PPPBP/RNBQK1NR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "cbe6c86daa07a278",
+    "notes": "Spellings only (Defense, center, maneuvering, utilize)."
+  },
+  "rnbqkbnr/ppp1p1pp/3p4/5p2/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "ea68ca1961178266",
+    "notes": "Plan 2 called the f-file open; it is half-open for Black once the f-pawn is exchanged. Spellings (Defense, characterized, center)."
+  },
+  "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/1P3N2/P1PP1PPP/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "ceacb543b936b778",
+    "notes": "Overview called the b2-bishop light-squared; it is the dark-squared bishop. Plan 1's c3 with d4 (blocking the bishop) replaced by Bb5/Bc4, Nc3, O-O and a timed d4. Spellings."
+  },
+  "r1bqkb1r/pp3ppp/2n2n2/2pp4/3P4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "acae383a21d4e9c2",
+    "notes": "Plan 3 had Bg5, which e3 blocks; now Be2/Bb5, O-O and dxc5 or b3/Bb2. Plan 4's ...b6/...Bb7 replaced by the c8-bishop to g4 or e6. Spellings."
+  },
+  "rnbqkb1r/ppp2ppp/5n2/3pp3/2P5/6P1/PP1PPPBP/RNBQK1NR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "6f46c26c23cd94fa",
+    "notes": "Spellings only (center, maneuvering)."
+  },
+  "rnbqkb1r/ppppnppp/8/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq - 2 4": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "15a57f58f858ba7c",
+    "notes": "Plan 3 gave Black counterplay on the f-file, which Black's own f7- and f4-pawns close; now castling once f4 is secure and meeting h4-h5 against the g6-knight. Spellings (maneuver)."
+  },
+  "r1bqkb1r/ppp2ppp/2np1n2/8/2BpP3/5N2/PPP2PPP/RNBQ1RK1 w kq - 0 6": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "dadc85d833f9ae90",
+    "notes": "Spellings only (Defense, neutralize, center, outmaneuver)."
   }
 }

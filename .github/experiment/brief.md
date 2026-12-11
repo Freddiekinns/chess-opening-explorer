@@ -30,8 +30,7 @@ Worktrees: `git worktree add ../rel origin/<branch>`, then `npm ci` in each
   [#276](https://github.com/Freddiekinns/chess-opening-explorer/pull/276)
   (idea 9, guess → reveal → practise, `?lab=guess`);
   [#278](https://github.com/Freddiekinns/chess-opening-explorer/pull/278)
-  (idea 12, how deep to learn this line at your level, `?lab=depth`). Both
-  stacked on #263, reviewed and cold-tested. Production build: none.
+  (idea 12, how deep to learn at your level, `?lab=depth`), on #263.
 - Live ideas: 14 in `ideas.md`. Promising: 1 (~142 positions, needs
   question 4). Prototype: 9, 12. Testing: 13. Killed: 2.
 

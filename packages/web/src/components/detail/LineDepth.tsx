@@ -30,7 +30,8 @@ type LineBands = {
   > | null;
 };
 
-const key = (fen: string) => fen.split(' ').slice(0, 4).join(' ');
+// Board, side and castling: en passant differs between chess.js and the book.
+const key = (fen: string) => fen.split(' ').slice(0, 3).join(' ');
 
 function oneIn(reach: number): string {
   if (reach >= 0.95) return 'nearly all';

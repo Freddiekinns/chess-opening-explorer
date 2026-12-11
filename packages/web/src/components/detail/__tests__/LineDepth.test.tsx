@@ -88,6 +88,22 @@ describe('LineDepth', () => {
     expect(fetch).toHaveBeenCalledTimes(1);
   });
 
+  it('rounds rare reaches to one figure', async () => {
+    const data = moves.concat('').map((_, i) => ({ fen: `f${i}`, bands: null as unknown }));
+    data[5].bands = band({ Nf6: 60, a6: 4, Bc5: 36 });
+    data[7].bands = band({ Nf6: 11, d6: 89 }); // 0.04 × 0.11 = 1 in 227
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => ({ ok: true, json: async () => ({ data }) }))
+    );
+    render(
+      <MemoryRouter>
+        <LineDepth moves={moves} name="Ruy Lopez: Closed" band="u1400" tree={tree} />
+      </MemoryRouter>
+    );
+    expect(await screen.findByText('about 1 in 200')).toBeTruthy();
+  });
+
   it('renders nothing for a short line, and asks for no stats', () => {
     const fetchMock = vi.fn();
     vi.stubGlobal('fetch', fetchMock);

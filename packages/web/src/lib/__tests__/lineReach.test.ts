@@ -86,6 +86,14 @@ it('counts a line move missing from a short move list as unplayed', () => {
   expect(r!.reach).toBe(0);
 });
 
+it('does not call a near tie "most leave"', () => {
+  const bands = fens.map(() => null) as (ReturnType<typeof at> | null)[];
+  bands[5] = at({ Nf6: 33, a6: 32, Bc5: 35 }); // top 35% vs the line's 32%
+  const r = lineReach({ moves, bands, side: 'white', band: 'u1400' });
+  expect(r!.leave).toBeNull();
+  expect(r!.thin).toEqual({ ply: 5, lineShare: 0.32 });
+});
+
 describe('moveLabel', () => {
   it('numbers White and Black moves', () => {
     expect(moveLabel(4, 'Bb5')).toBe('3.Bb5');

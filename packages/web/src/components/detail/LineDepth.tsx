@@ -30,7 +30,7 @@ type LineBands = {
   > | null;
 };
 
-// Board, side and castling: en passant differs between chess.js and the book.
+// Board, side and castling: the en passant field can differ between chess.js and the book.
 const key = (fen: string) => fen.split(' ').slice(0, 3).join(' ');
 
 function oneIn(reach: number): string {

@@ -259,8 +259,38 @@
   },
   {
     "fen": "r1b1qrk1/ppp2pbp/n5p1/4p1B1/2P1P1n1/2N2N1P/PP2BPP1/R2Q1RK1 b - - 0 11",
-    "plan": "Black: Immediately challenge the center with ...f5. Launch a kingside pawn storm with ...g5-g4 to open lines against the white king. Maneuver the Na6 to c5 to pressure White's central pawns. Use the queen on e8 to support the attack and control key squares.",
+    "plan": "Black: Immediately challenge the centre with ...f5. Launch a kingside pawn storm with ...g5-g4 to open lines against the white king. Manoeuvre the Na6 to c5 to pressure White's central pawns. Use the queen on e8 to support the attack and control key squares.",
     "reference": "...g5-g4",
     "reason": "needs-research: two rewrites rejected (11...f5 is not played after 11.h3; ...f6 does not shut out the g5-bishop and loses a pawn); old plan kept"
+  },
+  {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b5/2B1P3/2Pp1N2/PP3PPP/RNBQK2R w KQkq - 0 6",
+    "plan": "Black: Use the d3-pawn as a wedge that covers c2 and e2 and hampers White's coordination, develop rapidly with ...Nf6, and seek counterplay on the queenside or against White's centre.",
+    "reference": "c2",
+    "reason": "correct plan, parser can't read squares a pawn covers (\"covers c2 and e2\") yet"
+  },
+  {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b5/2B1P3/2Pp1N2/PP3PPP/RNBQK2R w KQkq - 0 6",
+    "plan": "Black: Use the d3-pawn as a wedge that covers c2 and e2 and hampers White's coordination, develop rapidly with ...Nf6, and seek counterplay on the queenside or against White's centre.",
+    "reference": "e2",
+    "reason": "correct plan, parser can't read squares a pawn covers (\"covers c2 and e2\") yet"
+  },
+  {
+    "fen": "r1bqk2r/pp1pppbp/2n3p1/8/2PNP1Q1/2N1B3/PP3PPP/R3KB1R b KQkq - 0 8",
+    "plan": "Black: Exchange pieces to relieve the space disadvantage and aim for an endgame where the dark-square holes in White's camp, such as d4, can be exploited.",
+    "reference": "d4",
+    "reason": "correct plan, parser can't read a square named as a weakness (\"dark-square holes ... such as d4\") yet"
+  },
+  {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 1 1",
+    "plan": "White: Follow up with g3, Bg2 and d3 for a King's Indian Attack set-up, with the h3-knight heading for f4 to eye d5 and e6.",
+    "reference": "d5",
+    "reason": "correct plan, parser can't read squares a piece eyes (\"to eye d5 and e6\") yet"
+  },
+  {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 1 1",
+    "plan": "White: Follow up with g3, Bg2 and d3 for a King's Indian Attack set-up, with the h3-knight heading for f4 to eye d5 and e6.",
+    "reference": "e6",
+    "reason": "correct plan, parser can't read squares a piece eyes (\"to eye d5 and e6\") yet"
   }
 ]

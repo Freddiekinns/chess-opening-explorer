@@ -1,0 +1,94 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-10",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/2P5/2N3P1/PP1PPP1P/R1BQKBNR b KQkq - 0 3",
+      "name": "English Opening: Symmetrical Variation, Fianchetto Variation",
+      "eco": "A34",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Reference cxd5/...Nxd5 written after ...d5 failed to replay (introduced in batch 2026-12-10-22); reworded in words.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqk1nr/ppp1ppbp/2np2p1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 1 5",
+      "name": "Modern Defense: Kotov Variation",
+      "eco": "A42",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "d4-d5 in a Black plan before ...e5 failed to replay (batch 2026-12-10-22); now after ...e5, the d-pawn advance in words.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/pppp1ppp/8/2b1P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 3 5",
+      "name": "Budapest: Adler, 4...Bc5",
+      "eco": "A52",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "b2-b4 after ...a5 failed to replay (batch 2026-12-10-21); now a queenside pawn advance in words.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/ppp3pp/4p3/3p1p2/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Dutch: Rubinstein, 3...d5",
+      "eco": "A84",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "...Qe8-h5 routed the queen through e8 while the king still stood there (batch 2026-12-10-21); now ...O-O, then ...Qe8 and ...Qh5. b4-b5 in plan 3 reworded in words.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp1p1ppp/2n1pn2/8/1b1NP3/2N1B3/PPP2PPP/R2QKB1R w KQkq - 5 7",
+      "name": "Sicilian: Taimanov, Four Knights, 6.Be3 Bb4",
+      "eco": "B45",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "bxc6 failed to replay in a Black plan (batch 2026-12-10-21); reworded in words.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1p1p/8/6p1/3PPp2/5N2/PPP3PP/RNBQKB1R b KQkq - 0 4",
+      "name": "King's Gambit Accepted: Rosentreter Gambit",
+      "eco": "C37",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Ne5 after Bxf4 failed to replay (batch 2026-12-10-22); reworded in words.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PP4/2N2NP1/PP2PP1P/R1BQKB1R w KQ - 1 6",
+      "name": "King's Indian: Fianchetto Variation",
+      "eco": "E62",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "a5 was parsed as a pawn move (batch 2026-12-10-21); now the edge of the board.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pppppppp/8/8/3PnB2/8/PPP1PPPP/RN1QKBNR b KQkq - 4 3",
+      "name": "Trompowsky: 2...Ne4 3.Bf4",
+      "eco": "A45",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "e2-e4 was proposed while Black's knight stood on e4 (batch 2026-12-10-23); now once the knight has left.",
+      "severity": "minor"
+    }
+  ]
+}

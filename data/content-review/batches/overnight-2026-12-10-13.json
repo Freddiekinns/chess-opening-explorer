@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-10",
+  "pages": [
+    {
+      "fen": "rnbqk1nr/ppppppbp/6p1/8/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 2 3",
+      "name": "English: 1...g6",
+      "eco": "A10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (defense, center, maneuvering, setup).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p2p1n2/4p3/4P3/1NN1B3/PPP2PPP/R2QKB1R b KQkq - 1 7",
+      "name": "Sicilian: Najdorf, 6.Be3 e5 7.Nb3",
+      "eco": "B90",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppppppbp/5np1/8/2P5/2N2NP1/PP1PPPBP/R1BQK2R b KQ - 4 5",
+      "name": "English: Anglo-Indian, 2.Nc3 g6 3.g3",
+      "eco": "A16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan said d4 transposes to a King's Indian with White a tempo up; it gives a Fianchetto King's Indian (or Grünfeld) with normal colours. Overview called g3/Bg2/Nf3 a King's Indian Attack set-up. Spellings (characterized, maneuvering, center, favorable, Defense).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/pppp1ppp/5n2/4B3/1b6/8/P1PPPPPP/RN1QKBNR w KQkq - 1 4",
+      "name": "Polish: 2...Bxb4 3.Bxe5 Nf6",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the b4-for-e5 trade a White pawn sacrifice and Black plan spoke of a material advantage; material is level. Overview and both plans rewritten (half-open b-file, the ...Qxf6 trick against a1, ...Nc6/...O-O/...d5). Castling 0-0 fixed.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1pppbp/2n2np1/8/2BNP3/2N1B3/PPP2PPP/R2QK2R w KQ - 6 8",
+      "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 O-O",
+      "eco": "B35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan proposed a sacrifice on e6, where there is no pawn, and plan 3 credited White with the bishop pair, which neither side has. Plans rewritten around Bb3 and the Yugoslav set-up, and Black's ...a5-a4, ...Na5, ...Ng4 and ...d5. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R b KQkq - 3 5",
+      "name": "English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation",
+      "eco": "A37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan called queenside expansion in a symmetrical structure a minority attack. Spellings (setup, center, maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/4p3/2pp4/2PP4/2N1P3/PP3PPP/R1BQKBNR b KQkq - 0 4",
+      "name": "QGD Tarrasch: 4.e3",
+      "eco": "D32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans said ...cxd4 gives Black an isolated pawn; after 4.e3 ...cxd4 exd4 (with ...dxc4) leaves White the isolani, and Black's comes from cxd5 exd5 dxc5. Overview and plans rewritten; castling 0-0 and spellings (Defense, centered, utilizing) fixed.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppp1p/2n3p1/8/2BNP3/8/PPP2PPP/RNBQK2R b KQkq - 1 5",
+      "name": "Sicilian: Accelerated Fianchetto, 5.Bc4",
+      "eco": "B34",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan described a battery on f7 with the queen on d1 or e2, neither of which lines up with the c4-bishop; now a queen on f3. Spellings (Maroczy, defense, Neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppp1p/2n3p1/1Bp5/4P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 1 4",
+      "name": "Sicilian: Rossolimo, 3...g6 4.Nc3",
+      "eco": "B31",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan named d3-d4 with the pawn still on d2; now d2-d4 or d2-d3 and the Nxd4 cxd4 Ne2 answer to ...Nd4 (an e4-e5 idea was rejected by the reviewer and removed). Black plan adds ...Nd4. Spellings (maneuvering, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp2bppp/2p2n2/3p2B1/3P4/2N1P3/PP3PPP/R2QKBNR w KQkq - 1 7",
+      "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan relied on ...a6 and ...b5; now ...a5, the Nd7-f8 regrouping and the ...Ne4/...f5 and ...c5 ideas. Spellings (neutralize, center).",
+      "severity": "minor"
+    }
+  ]
+}

@@ -1,27 +1,62 @@
 # Plan reference check
 
-40 references on 34 of 12377 pages fail the check and show as plain text.
+68 references on 56 of 12377 pages fail the check and show as plain text.
 
-- Plans: 41062, of which 5410 name no move, route, square or piece
-- References by kind: {"square":17510,"piece":16922,"move":57278,"route":8032}
-- References by result: {"now":73750,"on-board":16050,"later":9902,"invalid":40}
+- Plans: 41062, of which 4981 name no move, route, square or piece
+- References by kind: {"move":63695,"square":17890,"piece":18122,"route":9272}
+- References by result: {"now":79847,"on-board":17194,"later":11870,"invalid":68}
 
-## Most viewed flagged pages (views from 2026-11-01.json)
+## Most viewed flagged pages (views from 2026-12-02.json)
 
+- **C44 Scotch Gambit: 5.c3 d3** (7 views)
+  - `c2`: No piece can play c2 here, now or after the plan's earlier moves
+  - `e2`: No piece can play e2 here, now or after the plan's earlier moves
 - **C00 French Defense: Horwitz Attack, Papa-Ticulat Gambit** (4 views)
   - `Nc3-Nxe4`: One step of Nc3-Nxe4 can't be played here
+- **B39 Sicilian: Maroczy Bind, Breyer, 8.Qxg4** (2 views)
+  - `d4`: No piece can play d4 here, now or after the plan's earlier moves
 - **A67 Benoni: Four Pawns, Taimanov, 9.Bd3 O-O 10.Nf3 a6** (1 views)
   - `...Na6-b4`: One step of ...Na6-b4 can't be played here
 - **B13 Caro-Kann: Panov-Botvinnik, 5...Nc6 6.Nf3 Bg4** (1 views)
   - `d4-d5`: One step of d4-d5 can't be played here
+- **A00 Amar Opening** (0 views)
+  - `d5`: No piece can play d5 here, now or after the plan's earlier moves
+  - `e6`: No piece can play e6 here, now or after the plan's earlier moves
 - **A00 Polish: Schuehler Gambit** (0 views)
   - `Bxb5`: No piece can play Bxb5 here, now or after the plan's earlier moves
 - **A03 Bird Opening: Thomas Gambit** (0 views)
   - `Re1`: No piece can play Re1 here, now or after the plan's earlier moves
+- **A10 English: 1...b6 2.Nc3 Bb7 3.e4** (0 views)
+  - `d4`: No piece can play d4 here, now or after the plan's earlier moves
+- **A10 English: 1...b6 2.Nf3** (0 views)
+  - `e4`: No piece can play e4 here, now or after the plan's earlier moves
+- **A11 English: Caro-Kann Defence, 3.e3 Nf6 4.Nc3** (0 views)
+  - `Rc1`: No piece can play Rc1 here, now or after the plan's earlier moves
+  - `...Rc8`: No piece can play Rc8 here, now or after the plan's earlier moves
+- **A21 English: King's, 2.Nc3 f5** (0 views)
+  - `...Qe8-h5`: One step of ...Qe8-h5 can't be played here
+- **A45 Trompowsky: 2...c5** (0 views)
+  - `Qc1`: No piece can play Qc1 here, now or after the plan's earlier moves
+  - `Nc3`: No piece can play Nc3 here, now or after the plan's earlier moves
+- **A47 Neo-Queen's Indian** (0 views)
+  - `O-O`: No piece can play O-O here, now or after the plan's earlier moves
 - **A52 Budapest: Rubinstein, Main Line, 6.Nbd2 Qe7 7.e3** (0 views)
   - `...O-O-O`: No piece can play O-O-O here, now or after the plan's earlier moves
+- **A58 Benko Gambit: 5.bxa6 Bxa6** (0 views)
+  - `Kxf1`: No piece can play Kxf1 here, now or after the plan's earlier moves
+  - `Kg2`: No piece can play Kg2 here, now or after the plan's earlier moves
+- **A61 Benoni Defense** (0 views)
+  - `...Re8`: No piece can play Re8 here, now or after the plan's earlier moves
+  - `e4-e5`: One step of e4-e5 can't be played here
+- **B01 Scandinavian: Portuguese, 4.Be2 Bxe2** (0 views)
+  - `e5`: No piece can play e5 here, now or after the plan's earlier moves
+  - `c5`: No piece can play c5 here, now or after the plan's earlier moves
+- **B22 Sicilian: Alapin, 2...d5 3.exd5 Qxd5 4.d4 Nc6 5.Nf3 Bg4** (0 views)
+  - `d4-d5`: One step of d4-d5 can't be played here
 - **B30 Sicilian Defense: Nyezhmetdinov-Rossolimo Attack: 3...a6?!** (0 views)
   - `d5`: No piece can play d5 here, now or after the plan's earlier moves
+- **B43 Sicilian: Kan, 5.Nc3 Qc7 6.Bd3** (0 views)
+  - `Kh1`: No piece can play Kh1 here, now or after the plan's earlier moves
 - **B44 Sicilian, Taimanov, Szen, 7.N1c3 a6** (0 views)
   - `...b5`: No piece can play b5 here, now or after the plan's earlier moves
 - **B45 Sicilian: Taimanov, Four Knights, 6.Nxc6 bxc6 7.e5 Nd5** (0 views)
@@ -32,6 +67,8 @@
   - `d5`: No piece can play d5 here, now or after the plan's earlier moves
 - **B57 Sicilian: Sozin, Benko, 7.Nb3** (0 views)
   - `c1-d3`: One step of c1-d3 can't be played here
+- **B90 Sicilian Defense: Najdorf Variation, Adams Attack** (0 views)
+  - `g2-g4`: One step of g2-g4 can't be played here
 - **C02 French Defense: Advance Variation, Paulsen Attack** (0 views)
   - `...b5-b4`: One step of ...b5-b4 can't be played here
 - **C07 French Defense: Tarrasch Variation, Open System, Shaposhnikov Gambit** (0 views)
@@ -39,36 +76,3 @@
 - **C19 French: Winawer, 6...Ne7 7.Nf3 b6 8.Bb5+** (0 views)
   - `Qg4`: No piece can play Qg4 here, now or after the plan's earlier moves
   - `h4-h5`: One step of h4-h5 can't be played here
-- **C19 French: Winawer, 6...Ne7 7.Nf3 Nbc6 8.a4 Qa5+ 9.Bd2 Bd7 10.Bb5** (0 views)
-  - `Ba3`: No piece can play Ba3 here, now or after the plan's earlier moves
-- **C28 Vienna: 3.Bc4 Nc6 4.d3 Bb4 5.Nf3** (0 views)
-  - `Ne2-g3`: One step of Ne2-g3 can't be played here
-- **C42 Petrov's Defense: Kaufmann Attack** (0 views)
-  - `e4 pawn`: There is no pawn on e4, or on its way
-- **C48 Four Knights: Rubinstein, 5.Nxe5** (0 views)
-  - `d4`: No piece can play d4 here, now or after the plan's earlier moves
-- **C50 Giuoco Pianissimo: Italian Four Knights, 5...d6 6.Be3** (0 views)
-  - `fxe3`: No piece can play fxe3 here, now or after the plan's earlier moves
-- **C55 Italian Game: Two Knights Defense, Max Lange Attack, Loman Defense** (0 views)
-  - `fxg7`: No piece can play fxg7 here, now or after the plan's earlier moves
-- **C83 Spanish: Open, Classical, 10.Nbd2 O-O 11.Bc2 f5 12.exf6** (0 views)
-  - `e6 pawn`: There is no pawn on e6, or on its way
-  - `f1-e3`: One step of f1-e3 can't be played here
-- **C90  Leonhardt Variation, Ruy Lopez ** (0 views)
-  - `f5`: No piece can play f5 here, now or after the plan's earlier moves
-  - `...Nh6-f7`: One step of ...Nh6-f7 can't be played here
-- **C92 Spanish: Closed, Karpov Variation, 10.d4 Bf6 11.a4 Bb7 12.Na3** (0 views)
-  - `c4`: No piece can play c4 here, now or after the plan's earlier moves
-- **D05 Colle: 5.c3 Nc6 6.Nbd2 Bd6 7.O-O O-O** (0 views)
-  - `e4`: No piece can play e4 here, now or after the plan's earlier moves
-  - `dxc4`: No piece can play dxc4 here, now or after the plan's earlier moves
-- **D35 QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Ne4** (0 views)
-  - `e4`: No piece can play e4 here, now or after the plan's earlier moves
-- **D41 QGD: Semi-Tarrasch, 6.e4, Main Line** (0 views)
-  - `c5`: No piece can play c5 here, now or after the plan's earlier moves
-- **D76 Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.e3 e5** (0 views)
-  - `c4-c5`: One step of c4-c5 can't be played here
-- **D85 Gruenfeld: Modern Exchange, 8.Rb1 O-O 9.Be2 Qa5** (0 views)
-  - `f2-f4-f5`: One step of f2-f4-f5 can't be played here
-- **E05 Catalan: Open, Classical, 8.Qxc4, 10.Bd2 Be4** (0 views)
-  - `e2-e4`: One step of e2-e4 can't be played here

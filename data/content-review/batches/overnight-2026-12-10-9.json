@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-10",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+      "name": "Queen's Gambit Accepted: Normal Variation, Traditional System",
+      "eco": "D26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan's 'use the d5-square if an IQP arises' replaced with Bxc4, castling and the IQP plans (e5-square, d4-d5). British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppppp/2n5/2p5/1P2P3/5N2/P1PP1PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Sicilian Defense: Portsmouth Gambit",
+      "eco": "B30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "'Open a and b-files' (neither is open yet) tied to a3 and an exchange. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kbnr/1pqp1ppp/p1n1p3/8/3NP3/2N1B3/PPP2PPP/R2QKB1R w KQkq - 0 7",
+      "name": "Sicilian: Taimanov, 6.Be3 a6",
+      "eco": "B48",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (defense, setup).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pppp2pp/5p2/4N3/4P3/8/PPPP1PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Damiano Defence",
+      "eco": "C40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said 4.Qh5+ forks king and rook; the fork is 4...g6 5.Qxe5+. Plan 1 said 'sacrifice the knight on e5' after it was already played; rewritten with 3...Qe7 4.Nf3 Qxe4+ 5.Be2. Reviewer rejected 'White keeps the extra pawn'; fixed and re-accepted.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp1ppppp/2n5/2pnP3/8/2P2N2/PP1P1PPP/RNBQKB1R w KQkq - 3 5",
+      "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5 4.Nf3 Nc6",
+      "eco": "B22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan proposed ...d5 with Black's own knight on d5; rewritten as ...d6 against e5, or ...e6 and later ...d6. 0-0 notation and spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/3PP3/2N2N2/PPP1BPPP/R1BQK2R b KQkq - 3 5",
+      "name": "Pirc Defense: Classical Variation, Quiet System",
+      "eco": "B08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's 'queenside expansion with a4 and b4' replaced with h3/Be3 or a4 against ...b5, and the e4-e5 or d4-d5 breaks. American spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/4PN2/PP3PPP/RN1QKB1R b KQkq - 0 5",
+      "name": "QGD: 3.Nf3 Nf6 4.Bg5 Be7 5.e3",
+      "eco": "D30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Minority attack tied to cxd5 exd5. American spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/8/2pPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 5",
+      "name": "Queen's Gambit Accepted",
+      "eco": "D24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's '...Be7, ...0-0' replaced with the main 5...Bb4 pin and ...c5 (Vienna-type play). American spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PP4/2N1PN2/PP2BPPP/R1BQK2R b KQ - 1 6",
+      "name": "King's Indian Defense: Semi-Classical Variation",
+      "eco": "E61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's 'Nf6-e8 to support ...e5' replaced with ...Nbd7 or ...Nc6, then the knight via e8 or d7 for ...f5. American spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kb1r/ppp1pppp/3q1n2/8/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 5",
+      "name": "Scandinavian: Schiller, 4.d4 Nf6",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 called the c1-bishop light-squared and Bg5 a pin; corrected to the dark-squared bishop on e3 or g5, with Nb5 against the d6-queen. 0-0 notation and spellings.",
+      "severity": "substantive"
+    }
+  ]
+}

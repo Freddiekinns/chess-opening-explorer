@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-07",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/5NP1/PPP1PP1P/RNBQKB1R b KQkq - 0 3",
+      "name": "Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan",
+      "eco": "D02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White preparing e4 against ...d5 without c4 and plan 4 was generic; now the Catalan transposition, the b3/Bb2/Ne5 set-up and Black's ...Bf5/...Bg4 before ...e6. British spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N2N2/PP2PPPP/R2QKB1R b KQkq - 5 5",
+      "name": "QGD: 4.Bg5 Be7 5.Nf3",
+      "eco": "D53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 said Bxf6 creates structural weaknesses around Black's king (after ...Be7 it does not) and plan 3 gave ...Ba6 instead of the Tartakower ...b6/...Bb7. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/6P1/PPP1PP1P/RNBQKBNR b KQkq - 0 2",
+      "name": "Queen's Pawn: 2.g3",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spelling only.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2ppp/3b4/3p4/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq - 2 5",
+      "name": "French: Exchange, 4.Nf3 Bd6",
+      "eco": "C01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called 4...Bd6 an ambitious bid for an advantage; plan 1 offered a b4-b5 minority attack in a symmetrical structure. Now Re1, Bg5 and the c4 imbalance. Castling written 0-0. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2BPP3/2N2N2/PPP2PPP/R1BQK2R b KQkq - 3 5",
+      "name": "Pirc: Classical, 5.Bc4",
+      "eco": "B08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans made concrete: Qe2 and e4-e5 for White, ...c6/...b5 against the c4-bishop for Black. British spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2P5/2N3P1/PP1PPP1P/R1BQKBNR b KQkq - 0 3",
+      "name": "English Opening: Carls-Bremen System",
+      "eco": "A22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 called ...Bb4 a pin of the c3-knight, but the d2-pawn blocks the diagonal; now pressure and ...Bxc3 doubling the c-pawns. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/2pp1n2/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Czech Defense",
+      "eco": "B07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 made ...d5 Black's main break; the Czech's ideas are ...e5, ...Qa5 (a real pin of the c3-knight) and ...b5. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2",
+      "name": "Englund Gambit Declined: Reversed Alekhine",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spelling only.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/8/1B2p3/3NP3/8/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+      "name": "Spanish: Bird's, 4.Nxd4",
+      "eco": "C61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said Black resolves the b5-bishop and grants White a queenside majority; after 4...exd4 Black has doubled d-pawns with a wedge on d4. Plans had White pushing d4 onto Black's pawn and Black playing ...c5. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/2p5/3p4/8/6P1/PPPPPPBP/RNBQK1NR w KQkq - 0 3",
+      "name": "Hungarian Opening: Slav Formation",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spelling only.",
+      "severity": "format"
+    }
+  ]
+}

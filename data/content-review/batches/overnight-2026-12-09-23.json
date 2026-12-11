@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-09",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/ppp2ppp/3p4/4p3/2P5/2N3P1/PP1PPP1P/R1BQKBNR b KQkq - 0 3",
+      "name": "English: King's, 2.Nc3 d6 3.g3",
+      "eco": "A21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 3 had Black play ...Nf6 and then ...f5 with the knight still blocking f6; now ...g6, ...Bg7, ...Nc6 and ...f5 with the g8-knight to e7 or f6 afterwards. British spellings."
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/1n1p4/8/2PP4/8/PP3PPP/RNBQKBNR w KQkq - 0 6",
+      "name": "Alekhine: Exchange, 5...cxd6",
+      "eco": "B03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Overview gave White the central pawn majority, which is Black's (the extra e-pawn); the c-file is half-open, not open. British spellings."
+    },
+    {
+      "fen": "r1bqkbnr/pp2pppp/2np4/8/3QP3/5N2/PPP2PPP/RNB1KB1R w KQkq - 1 5",
+      "name": "Sicilian, Chekhover, 4...Nc6",
+      "eco": "B53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Overview read the Chekhover as Black's system and had White move the queen to e3 or a4; now 4.Qxd4 as White's choice, 5.Bb5 pinning the knight and the main line 5...Bd7 6.Bxc6 Bxc6 7.Nc3 Nf6 8.Bg5. Plan 3 claimed 'structural pluses' White doesn't have; now the half-open d-file against d6. British spellings."
+    },
+    {
+      "fen": "rnbqkbnr/pp1ppp1p/6p1/8/3pP3/2P5/PP3PPP/RNBQKBNR w KQkq - 0 4",
+      "name": "Sicilian: Alapin, 2...g6 3.d4 cxd4",
+      "eco": "B22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "Castling written 0-0; British spellings; rest checked and kept."
+    },
+    {
+      "fen": "r1bqkbnr/pp1p1ppp/2B1p3/2p5/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+      "name": "Sicilian: Rossolimo, 3...e6 4.Bxc6",
+      "eco": "B30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Plan 1's a3-b4 queenside expansion isn't the Rossolimo plan; now O-O, d3 with b3 or Nc3, and e4-e5 after ...bxc6. British spellings."
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 0 3",
+      "name": "Symmetrical English",
+      "eco": "A15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only; rest checked and kept."
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 2 3",
+      "name": "English: Symmetrical, 2.Nf3 Nf6",
+      "eco": "A30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only; rest checked and kept."
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/5n2/3P4/8/2N5/PP1P1PPP/R1BQKBNR b KQkq - 2 5",
+      "name": "Caro-Kann: English, Exchange, 4...Nf6 5.Nc3",
+      "eco": "B10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Overview and plans gave Black an isolated d-pawn and had White attack and push its own d5-pawn; rewritten: White is a pawn up for now, Black regains it with 5...Nxd5, and White's d4 gives White the isolated pawn, as in the Panov. Plan 3 files corrected (open c-file, half-open d-file). British spellings."
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/8/4p3/2pP4/4P3/PP3PPP/RNBQKBNR w KQkq - 0 4",
+      "name": "QGA: 3.e3 e5",
+      "eco": "D20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Overview had White play against a black isolated pawn after ...exd4 when White gets it; rewritten around 4.Bxc4 exd4 5.exd4, with Plans 1, 2 and 4 fixed (castling written 0-0, '...' prefixes). Plan 3 (an 'open d-file and c-file') was rewritten twice and rejected both times (the c-file is half-open only for White after 5.exd4, Black keeps c7); old text restored with British spellings. Needs a correct statement of the files after 4.Bxc4 exd4 5.exd4."
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N4P/PP3PP1/R1BQKBNR w KQ - 1 6",
+      "name": "King's Indian: Makagonov, 5...O-O",
+      "eco": "E71",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Plan 4 rerouted the f6-knight to h7, where Black's own pawn stands; now e8, d7 or h5. British spellings."
+    }
+  ]
+}

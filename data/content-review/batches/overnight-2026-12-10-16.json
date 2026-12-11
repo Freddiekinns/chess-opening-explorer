@@ -1,0 +1,83 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-10",
+  "pages": [
+    {
+      "fen": "rnbqk2r/pppp1ppp/5n2/4B3/1b6/8/P1PPPPPP/RN1QKBNR w KQkq - 1 4",
+      "name": "Polish: 2...Bxb4 3.Bxe5 Nf6",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference ...Qxf6 failed to parse (written as a condition); renumbered as 4.Bxf6 ... 4...Qxf6.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/pp1ppppp/2n2n2/2p5/2P5/2N2N2/PP1PPPPP/R1BQKB1R w KQkq - 4 4",
+      "name": "English: Symmetrical, Four Knights",
+      "eco": "A35",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "References d2-d4 and ...cxd4 failed to parse; renumbered as 4.d4 4...cxd4.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppp1p/2n3p1/1Bp5/4P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 1 4",
+      "name": "Sicilian: Rossolimo, 3...g6 4.Nc3",
+      "eco": "B31",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "References Nxd4 and cxd4 failed to parse; given as the line 4...Bg7 5.O-O Nd4 6.Nxd4 cxd4 7.Ne2.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/p1pp1ppp/2p2n2/8/4P3/3B4/PPP2PPP/RNBQK2R b KQkq - 1 6",
+      "name": "Scotch: 4.Nxd4 Nf6 5.Nxc6 bxc6 6.Bd3",
+      "eco": "C45",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "References exd5 and cxd5 failed to parse; given as 6...d5 7.exd5 cxd5 (or 7.e5).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/ppp1pppp/2n2n2/8/2pP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+      "name": "Queen's Gambit Refused, Chigorin Defense",
+      "eco": "D06",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Reference Nxb5 failed to parse, and the reviewer found the claim behind it wrong: after 5.e4 b5 6.Nxb5 Nxe4 Black regains the pawn. Plan reworded without the claim (written in batch 2026-12-10-11).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pppbpppp/5n2/1B1P4/8/8/PPPP1PPP/RNBQK1NR w KQkq - 3 4",
+      "name": "Scandinavian: 2...Nf6 3.Bb5+ Bd7",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "References f3 and ...Nbd7-b6 failed to parse (d7 is occupied by the bishop now); renumbered as 5.f3 5...Bf5 and the knight route described in words.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/2p2n2/4p3/2P5/2N3P1/PP1PPPBP/R1BQK1NR b KQkq - 1 4",
+      "name": "English: Bremen, Keres, 4.Bg2",
+      "eco": "A23",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Reference cxd5 failed to parse; renumbered as 4...d5 5.cxd5 cxd5.",
+      "severity": "format"
+    }
+  ]
+}

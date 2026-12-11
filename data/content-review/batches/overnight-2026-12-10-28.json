@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-10",
+  "pages": [
+    {
+      "fen": "r1bqkb1r/ppp2ppp/3P1n2/4p1N1/2Bn4/8/PPPP1PPP/RNBQK2R b KQkq - 0 6",
+      "name": "Two Knights Defence:Fritz variation",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Spellings only (neutralize, favorable). The plans treat White as keeping an extra pawn after 6.d6, which hands the pawn back (6...Qxd6); the line after that was not settled from the board."
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/2pp1n2/8/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 1 4",
+      "name": "Old Indian: Czech Variation",
+      "eco": "A53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan supported ...e5 with ...a6; now ...Nbd7 and ...Qc7. Spellings (defense, characterized, maneuvering, center, favorably).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/2N1P3/PP1P1PPP/R1BQKBNR w KQkq - 1 4",
+      "name": "English: Closed",
+      "eco": "A25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan offered only g3 and b4 with e3 already played; now d2-d4 supported by e3 as well. Spellings (favor, maneuvering, outmaneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppppp1p/5np1/8/2PP4/6P1/PP2PP1P/RNBQKBNR b KQkq - 0 3",
+      "name": "King's Indian Defense: Fianchetto Variation, Immediate Fianchetto",
+      "eco": "E60",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had d4-d5 challenging an e6-pawn that does not exist; now d4-d5 against ...c5 or ...Nc6. Spellings (neutralize, maneuvering, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp2pppp/2n5/2pp4/3P4/5NP1/PPP1PPBP/RNBQK2R b KQkq - 0 4",
+      "name": "Zukertort Opening: Reversed Grünfeld",
+      "eco": "A08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White exchanging on d5 with no pawn able to capture there; now dxc5 or c2-c4. Spellings (center, Defense, maneuvering).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/3PP3/2N2N2/PPP1BPPP/R1BQK2R w KQ - 4 6",
+      "name": "Pirc: Classical, 5.Be2 O-O",
+      "eco": "B08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan proposed a3/b4 queenside clamp; now O-O, h3, Re1, Be3/Qd2, a4 and d5 or e5. Black plan now ...Bg4 with ...Nc6 or ...c6/...Nbd7. Reviewer rejected a first version that called ...Bg4 a pin (Be2 stands behind the knight); revised and re-accepted. Spellings (Defense, center, maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2pbp/3pp1p1/8/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 0 5",
+      "name": "Small Center Variation, Pirc",
+      "eco": "B06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan proposed f2-f3 with the knight on f3; now Be2 or Bd3, O-O and Be3 (rejected first round as carried over, revised and re-accepted). Spellings (Defense, maneuvering, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppppp/2n5/2p5/4PP2/3P4/PPP3PP/RNBQKBNR b KQkq - 0 3",
+      "name": "Sicilian: Grand Prix, 2...Nc6 3.d3",
+      "eco": "B21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (center, memorize).",
+      "severity": "format"
+    },
+    {
+      "fen": "r3kb1r/ppp1pppp/2n2n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQK2R w KQkq - 2 6",
+      "name": "Scandinavian: Portuguese, 4.Nf3 Qxd5 5.Be2 Nc6",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (center, Neutralize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/1ppppppp/p7/8/2B1P3/8/PPPP1PPP/RNBQK1NR b KQkq - 1 2",
+      "name": "St. George Defence",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (center, less-traveled).",
+      "severity": "format"
+    }
+  ]
+}

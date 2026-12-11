@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-06",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/pp2pppp/3p4/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3",
+      "name": "Sicilian: Closed",
+      "eco": "B23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 made concrete (Be3, f4-f5, Qd2 and Bh6). British spelling elsewhere.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1p1p/2n3p1/4p3/2B1P3/5Q2/PPPP1PPP/RNB1K1NR b KQkq - 1 4",
+      "name": "Parham Attack",
+      "eco": "C20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 suggested Nf3 with the queen on f3 and long castling; overview did not say that 4.Qf3 renews the Qxf7 mate threat. Rewrote overview and plan 1; British spelling in plan 2.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp1ppppp/2p5/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2",
+      "name": "Queen's Pawn: 1...c6 2.Nf3",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spelling only (defences, centre, set-up).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4",
+      "name": "Blackmar-Diemer Gambit",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said f3 supports \"the e4 pawn\" (it is Black's pawn, f3 attacks it); plan 3 claimed open e- and f-files. Rewrote overview around 4.f3 exf3 5.Nxf3 and the named defences, and plans 1 and 3.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Blackmar-Diemer: 3...dxe4",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 used an open f-file before f3 had been played; plan 2 was generic. Rewrote overview (move-order transposition, 4.f3) and plans 1-2; British spelling in plans 3-4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/1P6/8/P1PPPPPP/RNBQKBNR w KQkq - 0 2",
+      "name": "Polish: 1...e5",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the b2-bishop light-squared; plan 3 proposed 2...exb4, which is impossible. Rewrote both around 2.Bb2 Bxb4 3.Bxe5 Nf6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/4p3/8/4P3/3P4/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+      "name": "French Defense: King's Indian Attack",
+      "eco": "C00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling written 0-0; British spelling (Defence, set-up, centre, memorising).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/8/3N4/8/8/PPPP1PPP/R1BQKBNR b KQkq - 0 4",
+      "name": "Alekhine: Scandinavian, Exchange, 4.Nxd5",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 claimed Nf3 and d4 attack the queen; reworded (d4, Nf3, Be2, c4 to gain time). British spelling elsewhere.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq - 2 4",
+      "name": "King's Gambit Accepted: MacLeod Defense",
+      "eco": "C34",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called the f-file open (Black pawns on f7 and f4); now half-open after Bxf4 and castling. British spelling elsewhere.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/3P4/2P5/8/PP1P1PPP/RNBQKBNR b KQkq - 0 3",
+      "name": "Scandinavian: 2...Nf6 3.c4",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview missed that 3.c4 holds the d5-pawn and that Black answers with gambits: 3...c6 (Panov transposition) and 3...e6 (Icelandic). British spelling in plans.",
+      "severity": "minor"
+    }
+  ]
+}

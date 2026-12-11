@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-07",
+  "pages": [
+    {
+      "fen": "r1bqk2r/ppp2ppp/2p2n2/2b5/4P3/3P4/PPP2PPP/RNBQKB1R w KQkq - 1 6",
+      "name": "Petrov Defense: Stafford Gambit",
+      "eco": "C42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans (h3/c3 defence, utilise open lines) were vague; now ...Ng4 with ...Qh4/...Qf6 and ...h5, the 6.Bg5? Nxe4! 7.Bxd8? Bxf2+ 8.Ke2 Bg4# trap, Be2/Nc3 and Be3. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppppppbp/5np1/8/3P4/5NP1/PPP1PPBP/RNBQK2R b KQkq - 2 4",
+      "name": "Neo-King's Indian: Fianchetto System",
+      "eco": "A49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans targeted a d5-pawn that isn't there and a ...f5 storm; now c4/Nc3 or b3/Bb2 for White and ...d6/...Nbd7/...e5 or ...c5/...Nc6 for Black. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/8/2BpP3/5N2/PPP2PPP/RNBQ1RK1 b kq - 1 5",
+      "name": "Italian Game: Scotch Gambit",
+      "eco": "C55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview now names 5...Nxe4 6.Re1 d5 7.Bxd5 and the 5...Bc5 6.e5 d5 Max Lange. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pppp2pp/4p3/5p2/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 3",
+      "name": "Dutch Defense: Rubinstein Variation",
+      "eco": "A84",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan now ...Nf6 with ...d5 (Stonewall) or ...Bb4 against the c3-knight that supports e4. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2p2n2/8/4P3/3P4/PPP2PPP/RNBQKB1R b KQkq - 0 5",
+      "name": "Petrov Defense: Stafford Gambit",
+      "eco": "C42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spellings only. Black plan 1 calls the c5-bishop light-squared (it is dark-squared); its fix was rejected once for calling the d-file open, so the old plan stays here and the corrected version went to batch 2026-12-07-58.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 2 6",
+      "name": "Sicilian: Kan, 5.Nc3 Qc7",
+      "eco": "B43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Hedgehog plan replaced by ...Nf6 with ...Bb4 or ...Bc5; White's Bd3 option added. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1bppp/3p1n2/8/2BNP3/2N5/PPP2PPP/R1BQK2R b KQkq - 4 6",
+      "name": "Philidor: 3...exd4 4.Nxd4 Nf6 5.Nc3 Be7 6.Bc4",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan 3 (use the bishop pair if Black exchanges on d4) made no sense here; now Be3/Bf4, Qd2/Qe2, the d5-square and pressure on f7. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 1 5",
+      "name": "Ruy Lopez: Exchange Variation, Normal Variation",
+      "eco": "C69",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's bishop-pair plan made concrete: ...f6, ...Bg4 pin, long castling after ...Qd6/...Qd7. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkbnr/pp2pppp/2p5/3p1b2/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 3 4",
+      "name": "Slav: 3.Nf3 Bf5 4.Nc3",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan said Ne5 challenges the f5-bishop; now Qb3 (often after cxd5 cxd5) and Nh4 to win the bishop pair. British spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPPP2/2N5/PP4PP/R1BQKBNR b KQkq - 0 5",
+      "name": "King's Indian Defense: Four Pawns Attack",
+      "eco": "E76",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan aimed at a queenside attack opening the c-file and Black's plan at a kingside assault behind a closed centre; now Nf3/Be2/O-O with e4-e5, d4-d5 into a Benoni structure, and Black's ...e6, exchange on d5, ...Re8 and ...b5. British spellings.",
+      "severity": "substantive"
+    }
+  ]
+}

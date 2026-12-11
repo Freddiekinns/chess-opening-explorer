@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-10",
+  "pages": [
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/4P3/8/8/PPPPP1PP/RNBQKBNR w KQkq - 1 3",
+      "name": "Bird Opening: Schlechter Gambit",
+      "eco": "A02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 called the f-file open; Black's f7-pawn makes it half-open. Spellings (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P4/2PBPN2/PP1N1PPP/R1BQK2R b KQkq - 2 6",
+      "name": "Colle: 5.c3 Nc6 6.Nbd2",
+      "eco": "D05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said ...Bd6 and ...Qc7 control e4; they control e5, while d5 and the f6-knight cover e4. Spellings (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PP4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 0 5",
+      "name": "King's Indian Defense: Fianchetto Variation, Delayed Fianchetto",
+      "eco": "E62",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said the light-squared g2-bishop neutralises the dark-squared g7-bishop; it controls the long light diagonal and guards the king. Spellings (Defense, neutralize, maneuver, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pppp2pp/2B5/4pp2/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+      "name": "Ruy Lopez: Schliemann Defense, Exchange Variation",
+      "eco": "C63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 gave White the bishop pair after Bxc6; Black has it. Plan 3 had a non-standard ...Qh4; now ...dxc6 and ...Qd4 against Nxe5. Spellings (center, favorable, Utilize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/8/2pp4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
+      "name": "Sicilian: Smith-Morra, 2...d5",
+      "eco": "B21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 fianchettoed the light-squared bishop to g7; a first fix (dark-squared, ...g6/...Bg7) was rejected as unconfirmed, so now 3.exd5 Qxd5 with ...cxd4, ...Nf6 and ...Nc6 (accepted). Spellings (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/pp1pppbp/6p1/2pP4/2P5/2N5/PP2PPPP/R1BQKBNR b KQkq - 0 4",
+      "name": "Queen's Pawn: Modern",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 rerouted the c3-knight to e2; now e4, Nf3 or Nge2 and Be2, with a4 or cxb5 against ...b5. Spellings (Defense, center, utilize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/ppp2ppp/2n2n2/2bpP3/2Bp4/2P2N2/PP3PPP/RNBQK2R w KQkq d6 0 7",
+      "name": "Italian Game: Classical Variation, Greco Gambit",
+      "eco": "C53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 attacked a \"pinned\" d5-pawn that is not pinned and missed that the c4-bishop is attacked; now 7.Bb5 Ne4 8.cxd4 (or exf6 dxc4). Plan 2 adds ...Ne4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/2p5/3p4/2P5/5NP1/PP1PPP1P/RNBQKB1R b KQkq - 0 3",
+      "name": "English: Caro-Kann Defence, 3.g3",
+      "eco": "A11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 said ...Bf5/...Bg4 challenges the g2-bishop; the point is developing the bishop before ...e6. Spellings (center, maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qkbnr/pp1npppb/2p4p/7P/3P4/5NN1/PPP2PP1/R1BQKB1R w KQkq - 1 9",
+      "name": "Caro-Kann: Classical, Spassky Variation",
+      "eco": "B19",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (Neutralize, favorable, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/ppp1pp1p/3p2p1/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+      "name": "Neo-Old Indian / Modern: 3.Bf4",
+      "eco": "A41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the f4-bishop light-squared; it is dark-squared. Plan 3 traded the f4-bishop for an f6-knight it cannot reach; now Qd2 and Bh6 against the g7-bishop. Spellings (defense, center, memorize, maneuvering).",
+      "severity": "substantive"
+    }
+  ]
+}

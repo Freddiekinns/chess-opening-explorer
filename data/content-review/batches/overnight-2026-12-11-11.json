@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-11",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/p1pp1ppp/1p2pn2/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R w KQkq - 0 4",
+      "name": "Neo-Queen's Indian",
+      "eco": "A47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 called ...a6 and ...b5 a minority attack; now ...Bd6 or ...Be7 with ...Nh5 against the f4-bishop, castling and ...c5. Plan 4 was generic; now Bg3, Bd3, Nbd2 and O-O contesting e4 (rejected once for claiming c4 covers e4, fixed and accepted). Overview now names the e4/e5 fight. Spellings (center, outmaneuver).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pppp1ppp/4pn2/8/1bPP4/2N5/PP1BPPPP/R2QKBNR w KQ - 4 5",
+      "name": "Nimzo-Indian: 4.Bd2 O-O",
+      "eco": "E20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 called Black's queenside play a minority attack; now ...d5 or ...b6 and ...Ba6 against c4, and ...Ne4 after ...Bxc3. Spellings (center, maneuvering, utilize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2bppp/2p1pn2/3p4/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 1 7",
+      "name": "Catalan: Closed, 6.O-O c6 7.Nc3",
+      "eco": "E06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 rerouted the b8-knight via d7 to f8, which the f8-rook occupies; now ...Nbd7, ...b6 with ...Bb7 or ...Ba6 and ...c5 or ...dxc4 and ...b5. Plan 3's a4/b4 'minority attack' (pawns are level) became Qc2/Rd1 or b3/Bb2 meeting ...dxc4 with e4. Spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppppppbp/5np1/4P3/2PP4/2N5/PP3PPP/R1BQKBNR b KQ - 0 5",
+      "name": "King's Indian: 4.e4 O-O 5.e5",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 put ...f6 first; now ...Ne8 and ...c5 against d4. Plan 4 was generic; now Nf3 and Be3 holding d4 and e5. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qkb1r/pp2pppp/2n2n2/3p4/3P1Bb1/1QPB4/PP3PPP/RN2K1NR b KQkq - 4 7",
+      "name": "Caro-Kann Exchange Variation",
+      "eco": "B13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said 7.Qb3 targets d5 and called the line a sharp departure; now it hits b7 because the bishop left c8, met by ...Qd7, ...Qc8 or ...Na5. Plan 1 suggested queenside castling; now Nd2, Ngf3, O-O, Ne5 and h3. Plan 2 said ...Na5 defends b7 (it hits the queen); added ...e6, ...Bd6 and the ...b5-b4 minority attack.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/4B3/PPP2PPP/RN1QKBNR b KQkq - 1 3",
+      "name": "French Defense: Alapin Gambit",
+      "eco": "C00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave White the move ...dxe4; now f3 after ...dxe4, with Nc3, Bd3 and Qd2. Spellings (French Defense, center, neutralizing).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/2p2n2/3p4/2P5/2N1PN2/PP1P1PPP/R1BQKB1R b KQkq - 2 4",
+      "name": "English: Caro-Kann Defence, 3.e3 Nf6 4.Nc3",
+      "eco": "A11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 called the c-file semi-open after cxd5 cxd5 (it is open); now Rc1/Qb3 against d5 and b7, contested by ...Nc6 and ...Rc8. Plan 1 (g3 and Bg2 after e3) now offers d4 for a Slav/Semi-Slav or b3, Bb2 and Be2. Spellings (defenses, outmaneuver).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/3PP3/2N2N2/PPP1BPPP/R1BQ1RK1 b - - 5 6",
+      "name": "Pirc: Classical, 5.Be2 O-O 6.O-O",
+      "eco": "B08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 proposed f2-f4 with the knight on f3; now h3, Be3, Re1, a4 or e5. Spellings (center, maneuvering, neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/1p3ppp/p2pbn2/4p3/4P3/1NN1B3/PPP2PPP/R2QKB1R w KQkq - 2 8",
+      "name": "Najdorf Sicilian, English Attack",
+      "eco": "B90",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 gave White the bishop pair, which neither side has; now f3, Qd2 and Nd5 for the d5-square. Plan 4 now ...Be7, ...O-O, ...Nbd7 and the ...d5 break.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kbnr/pp2pppp/2n5/3q4/3p4/2P2N2/PP3PPP/RNBQKB1R w KQkq - 0 6",
+      "name": "Sicilian: Alapin, 2...d5 3.exd5 Qxd5 4.d4 Nc6 5.Nf3 cxd4",
+      "eco": "B22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": ""
+    }
+  ]
+}

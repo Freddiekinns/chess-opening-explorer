@@ -71,9 +71,10 @@ and drill for it.
 1. **No trainer of our own** (owner decision, 2026-11-10). A drilling trainer in
    the Chessable mould (courses of lines, a looping drill) is dropped. The owner
    learns from videos and then plays, does not drill, and expects most learners
-   to be the same. Kept from the idea: practice hints now escalate over wrong
-   moves on a position (nothing, then the piece, then an arrow to its square).
-   Revisit only with evidence that people drill.
+   to be the same. Revisit only with evidence that people drill. The hint ladder
+   kept from the idea (#241) was never merged: practice is being replaced by the
+   play-through (#263). #195, #196 and #207 were closed under this decision on
+   2026-12-11.
 2. **Named lines cannot judge a move.** A throwaway script walked the owner's
    2,867 rated chess.com games against every named line. The book ran out before
    either player left it in 1,209 games (42%), the opponent left first in 1,061

@@ -28,6 +28,8 @@ const ENTER_PLY = 4;
 const MIN_PLIES = 7;
 // Moves per position that /api/openings/line-bands returns.
 const LISTED = 6;
+// How far the commonest move must lead the line's to count as where most leave.
+const LEAD = 0.05;
 
 export function lineReach({
   moves,
@@ -65,7 +67,8 @@ export function lineReach({
     if (lineShare < 0.5 && (!thin || lineShare < thin.lineShare)) thin = { ply: i, lineShare };
     if (!leave && lineShare < 0.5) {
       const top = here.moves.reduce((a, b) => (b.games > a.games ? b : a));
-      if (top.san !== moves[i]) {
+      // A clear lead only: a near tie is a split, not "most leave" (cold tester, night 4).
+      if (top.san !== moves[i] && top.games / here.totalGames >= lineShare + LEAD) {
         leave = { ply: i, played: top.san, share: top.games / here.totalGames, lineShare };
       }
     }

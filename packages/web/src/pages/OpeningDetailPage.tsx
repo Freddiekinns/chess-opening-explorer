@@ -609,7 +609,7 @@ const OpeningDetailPage: React.FC = () => {
 
   // Above the stats: under the board on a phone, atop the right column on desktop.
   const depthCard =
-    labDepth && !playingThrough && opening ? (
+    labDepth && !playingThrough && !practiceMode && opening ? (
       <LineDepth
         key={opening.fen}
         moves={getMovesList()}

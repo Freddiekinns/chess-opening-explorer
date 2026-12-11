@@ -45,6 +45,10 @@ const tree = {
   children: [],
 } as unknown as TreeContext;
 
+// A paragraph by its whole text: move labels are their own spans.
+const para = (re: RegExp) =>
+  screen.getByText((_, el) => el?.tagName === 'P' && re.test(el.textContent ?? ''));
+
 afterEach(() => {
   cleanup();
   vi.unstubAllGlobals();
@@ -69,7 +73,9 @@ describe('LineDepth', () => {
           )
       )
     ).toBeTruthy();
-    expect(screen.getByText(/Most leave at 3…Nf6 \(40%\), against 20% for 3…a6/)).toBeTruthy();
+    expect(
+      para(/^The commonest move off the line is 3…Nf6 \(40%\), against 20% for 3…a6\./)
+    ).toBeTruthy();
     const link = screen.getByRole('link', { name: 'Learn Ruy Lopez: Berlin Defence first →' });
     expect(link.getAttribute('href')).toBe(`/opening/${encodeURIComponent(berlin)}`);
   });

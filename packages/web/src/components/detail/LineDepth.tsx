@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { Chess } from 'chess.js';
 import { BANDS, type BandId } from '../../lib/lichessExplorer';
 import { lineReach, moveLabel } from '../../lib/lineReach';
@@ -37,9 +37,17 @@ function oneIn(reach: number): string {
   if (reach >= 0.95) return 'nearly all';
   if (reach >= 0.25) return `about ${Math.round(reach * 10)} in 10`;
   if (reach >= 0.095) return `about 1 in ${Math.round(1 / reach)}`;
-  if (reach >= 0.001) return `about 1 in ${Math.round(1 / reach / 10) * 10}`;
+  // One significant figure: the shares are upper bounds, not a count.
+  const n = 1 / reach;
+  const unit = 10 ** Math.floor(Math.log10(n));
+  if (reach >= 0.001) return `about 1 in ${(Math.round(n / unit) * unit).toLocaleString('en-GB')}`;
   return 'under 1 in 1,000';
 }
+
+// A move label never breaks after its "…" (cold tester, night 4).
+const Move = ({ ply, san }: { ply: number; san: string }) => (
+  <span className={styles.move}>{moveLabel(ply, san)}</span>
+);
 
 const pct = (share: number) => `${Math.round(share * 100)}%`;
 
@@ -53,6 +61,8 @@ export function LineDepth({ moves: movesProp, name, family, band, tree }: Props)
   const level = band === 'masters' ? '2200' : (band ?? 'all');
   const levelInfo = BANDS.find((b) => b.id === level);
   const side = defaultSide(name, family);
+  // The link keeps ?lab=depth, so the next page shows its card too.
+  const { search } = useLocation();
 
   const fens = useMemo(() => {
     const g = new Chess();
@@ -126,16 +136,18 @@ export function LineDepth({ moves: movesProp, name, family, band, tree }: Props)
         How deep to learn this as {side === 'white' ? 'White' : 'Black'}
       </h2>
       <p className={styles.lead}>
-        After {enter}, <strong>{oneIn(result.reach)}</strong> {who} play on into this line.
+        After <span className={styles.move}>{enter}</span>, <strong>{oneIn(result.reach)}</strong>{' '}
+        {who} play on into this line.
       </p>
       {leave && (
         <p className={styles.leave}>
-          Most leave at {moveLabel(leave.ply, leave.played)} ({pct(leave.share)}), against{' '}
-          {pct(leave.lineShare)} for {moveLabel(leave.ply, moves[leave.ply])}.{' '}
+          The commonest move off the line is <Move ply={leave.ply} san={leave.played} /> (
+          {pct(leave.share)}), against {pct(leave.lineShare)} for{' '}
+          <Move ply={leave.ply} san={moves[leave.ply]} />.{' '}
           {leavePage && (
             <Link
               className={styles.link}
-              to={`/opening/${encodeURIComponent(leavePage.fen)}`}
+              to={`/opening/${encodeURIComponent(leavePage.fen)}${search}`}
               onClick={() => trackEvent('depth_follow', { band: level })}
             >
               Learn {leavePage.name} first →
@@ -145,13 +157,14 @@ export function LineDepth({ moves: movesProp, name, family, band, tree }: Props)
       )}
       {!leave && thin && (
         <p className={styles.leave}>
-          It thins out at {moveLabel(thin.ply, moves[thin.ply])}: {pct(thin.lineShare)} play it, so
-          learn the moves before it first.
+          The biggest drop is at <Move ply={thin.ply} san={moves[thin.ply]} />:{' '}
+          {pct(thin.lineShare)} of these opponents play it. Know the line to there well before going
+          deeper.
         </p>
       )}
       <p className={styles.note}>
-        Rated Lichess games{level === 'all' ? '' : ' at this level'}. Moves without stats count as
-        played, so the real share is lower.
+        Rated Lichess games{level === 'all' ? '' : ' at this level'}. Where a position has no stats,
+        everyone is counted as staying in, so the true number may be lower.
       </p>
     </section>
   );

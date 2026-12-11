@@ -33,7 +33,7 @@ type LineBands = {
 const key = (fen: string) => fen.split(' ').slice(0, 4).join(' ');
 
 function oneIn(reach: number): string {
-  if (reach >= 0.5) return `about ${Math.round(reach * 10)} in 10`;
+  if (reach >= 0.25) return `about ${Math.round(reach * 10)} in 10`;
   if (reach >= 0.095) return `about 1 in ${Math.round(1 / reach)}`;
   if (reach >= 0.001) return `about 1 in ${Math.round(1 / reach / 10) * 10}`;
   return 'under 1 in 1,000';
@@ -105,7 +105,7 @@ export function LineDepth({ moves, name, family, band, tree }: Props) {
       ? 'rated players'
       : `${levelInfo?.label ?? level}${levelInfo?.range ? ` (${levelInfo.range})` : ''} opponents`;
   const enter = moveLabel(result.enterPly - 1, moves[result.enterPly - 1]);
-  const leave = result.leave;
+  const { leave, thin } = result;
 
   return (
     <section className={styles.card} aria-labelledby="line-depth-title">
@@ -113,7 +113,7 @@ export function LineDepth({ moves, name, family, band, tree }: Props) {
         How deep to learn this as {side === 'white' ? 'White' : 'Black'}
       </h2>
       <p className={styles.lead}>
-        Of {who} who reach {enter}, <strong>{oneIn(result.reach)}</strong> play on into this line.
+        After {enter}, <strong>{oneIn(result.reach)}</strong> {who} play on into this line.
       </p>
       {leave && (
         <p className={styles.leave}>
@@ -128,6 +128,12 @@ export function LineDepth({ moves, name, family, band, tree }: Props) {
               Learn {leavePage.name} first →
             </Link>
           )}
+        </p>
+      )}
+      {!leave && thin && (
+        <p className={styles.leave}>
+          It thins out at {moveLabel(thin.ply, moves[thin.ply])}: {pct(thin.lineShare)} play it, so
+          learn the moves before it first.
         </p>
       )}
       <p className={styles.note}>

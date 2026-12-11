@@ -19,6 +19,8 @@ export type LineReach = {
   measured: number;
   /** The first opponent ply where the line's move has under half the games. */
   leave: { ply: number; played: string; share: number; lineShare: number } | null;
+  /** The opponent ply where the fewest play the line's move, when under half. */
+  thin: { ply: number; lineShare: number } | null;
 };
 
 const ENTER_PLY = 4;
@@ -42,6 +44,7 @@ export function lineReach({
   let reach = 1;
   let measured = 0;
   let leave: LineReach['leave'] = null;
+  let thin: LineReach['thin'] = null;
   for (let i = ENTER_PLY; i < moves.length; i++) {
     if (i % 2 !== opponentMoves) continue;
     const here = bands[i]?.[band];
@@ -52,6 +55,7 @@ export function lineReach({
     const lineGames = line ? line.games : Math.min(...here.moves.map((m) => m.games));
     const lineShare = lineGames / here.totalGames;
     reach *= lineShare;
+    if (lineShare < 0.5 && (!thin || lineShare < thin.lineShare)) thin = { ply: i, lineShare };
     if (!leave && lineShare < 0.5) {
       const top = here.moves.reduce((a, b) => (b.games > a.games ? b : a));
       if (top.san !== moves[i]) {
@@ -60,7 +64,7 @@ export function lineReach({
     }
   }
   if (measured === 0) return null;
-  return { reach, enterPly: ENTER_PLY, measured, leave };
+  return { reach, enterPly: ENTER_PLY, measured, leave, thin };
 }
 
 /** "3.Bb5" for ply 4, "3…a6" for ply 5. */

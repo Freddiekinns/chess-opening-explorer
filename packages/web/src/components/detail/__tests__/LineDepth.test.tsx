@@ -60,7 +60,15 @@ describe('LineDepth', () => {
     );
     expect(await screen.findByText('about 1 in 10')).toBeTruthy();
     expect(screen.getByRole('heading').textContent).toBe('How deep to learn this as White');
-    expect(screen.getByText(/Beginner \(under 1400\) opponents who reach 2…Nc6/)).toBeTruthy();
+    expect(
+      screen.getByText(
+        (_, el) =>
+          el?.tagName === 'P' &&
+          /^After 2…Nc6, about 1 in 10 Beginner \(under 1400\) opponents play on/.test(
+            el.textContent ?? ''
+          )
+      )
+    ).toBeTruthy();
     expect(screen.getByText(/Most leave at 3…Nf6 \(40%\), against 20% for 3…a6/)).toBeTruthy();
     const link = screen.getByRole('link', { name: 'Learn Ruy Lopez: Berlin Defence first →' });
     expect(link.getAttribute('href')).toBe(`/opening/${encodeURIComponent(berlin)}`);

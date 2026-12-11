@@ -37,6 +37,7 @@ describe('lineReach', () => {
     const r = lineReach({ moves, bands, side: 'white', band: 'u1400' });
     expect(r!.reach).toBeCloseTo(0.72);
     expect(r!.leave).toBeNull();
+    expect(r!.thin).toBeNull();
   });
 
   it('counts a ply with no stats as followed, so the reach is an upper bound', () => {
@@ -67,6 +68,15 @@ describe('lineReach', () => {
     expect(lineReach({ moves: moves.slice(0, 6), bands, side: 'white', band: 'u1400' })).toBeNull();
     expect(lineReach({ moves, bands, side: 'white', band: 'u1400' })).toBeNull();
   });
+});
+
+it('finds where the line thins out when its move is the most common but under half', () => {
+  const bands = fens.map(() => null) as (ReturnType<typeof at> | null)[];
+  bands[5] = at({ a6: 40, Nf6: 30, Bc5: 30 });
+  bands[7] = at({ Nf6: 45, d6: 35, b5: 20 });
+  const r = lineReach({ moves, bands, side: 'white', band: 'u1400' });
+  expect(r!.leave).toBeNull();
+  expect(r!.thin).toEqual({ ply: 5, lineShare: 0.4 });
 });
 
 describe('moveLabel', () => {

@@ -1,0 +1,108 @@
+/* Experiment (idea 9): guess the move before the stats. */
+.card {
+  margin: var(--space-3) 0;
+  padding: var(--space-4);
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+}
+
+.title {
+  margin: 0 0 var(--space-3);
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.choice,
+.practise,
+.skip {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: var(--radius-md);
+  font-size: var(--text-base);
+  cursor: pointer;
+}
+
+.choice {
+  min-width: 64px;
+  background: none;
+  color: var(--color-text-primary);
+  border: 1px solid var(--border-default);
+  font-weight: 600;
+}
+
+.choice:hover {
+  background: var(--accent-a6);
+  border-color: var(--accent-a50);
+}
+
+.skip {
+  margin-top: var(--space-2);
+  padding: 0 var(--space-2);
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  padding: var(--space-1) var(--space-2);
+  text-align: right;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.table th:first-child {
+  text-align: left;
+}
+
+.table thead th {
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.picked {
+  background: var(--accent-a12);
+}
+
+.yours {
+  color: var(--color-text-secondary);
+  font-weight: 400;
+}
+
+.note {
+  margin: var(--space-2) 0 var(--space-3);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.practise {
+  background: var(--color-brand-orange);
+  color: var(--color-text-inverse);
+  border: none;
+  font-weight: 600;
+}
+
+.choice:focus-visible,
+.practise:focus-visible,
+.skip:focus-visible {
+  outline: 2px solid var(--color-brand-orange);
+  outline-offset: 2px;
+}
+
+.title:focus {
+  outline: none;
+}

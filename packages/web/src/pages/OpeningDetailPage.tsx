@@ -51,6 +51,7 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
+import { GuessFirst } from '../components/detail/GuessFirst';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that
@@ -144,13 +145,19 @@ const OpeningDetailPage: React.FC = () => {
   // Back button closes it instead of leaving the page.
   const location = useLocation();
   const navigate = useNavigate();
+  const lab = new URLSearchParams(location.search).get('lab');
+  // ?lab=guess practises in the play-through too: its reveal leads there.
   const labPlayThrough =
     PLAY_THROUGH_ON ||
-    new URLSearchParams(location.search).get('lab') === 'playthrough' ||
+    lab === 'playthrough' ||
+    lab === 'guess' ||
     window.location.hostname.endsWith('.vercel.app');
   useEffect(() => {
     if (labPlayThrough) void loadPlayThrough();
   }, [labPlayThrough]);
+  // Guess the move before the stats (experiment, idea 9): ?lab=guess, and on
+  // Vercel previews for the same reason as the play-through.
+  const labGuess = lab === 'guess' || window.location.hostname.endsWith('.vercel.app');
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -163,12 +170,15 @@ const OpeningDetailPage: React.FC = () => {
   );
   const [practiceSlot, setPracticeSlot] = useState<HTMLDivElement | null>(null);
   const openedPlayThrough = useRef(false);
-  const openPlayThrough = useCallback(() => {
-    openedPlayThrough.current = true;
-    navigate(location.pathname + location.search, {
-      state: { ...locationState, playThrough: true },
-    });
-  }, [navigate, location.pathname, location.search, locationState]);
+  const openPlayThrough = useCallback(
+    (side?: 'white' | 'black') => {
+      openedPlayThrough.current = true;
+      navigate(location.pathname + location.search, {
+        state: { ...locationState, playThrough: true, ...(side && { playThroughSide: side }) },
+      });
+    },
+    [navigate, location.pathname, location.search, locationState]
+  );
   const closePlayThrough = useCallback(() => {
     if (openedPlayThrough.current) {
       openedPlayThrough.current = false;
@@ -600,6 +610,24 @@ const OpeningDetailPage: React.FC = () => {
     trackEvent('practice_start');
     startPractice();
   }, [startPractice, labPlayThrough, openPlayThrough]);
+
+  // Above the stats: under the board on a phone, atop the right column on desktop.
+  const guessCard =
+    labGuess && !playingThrough && opening ? (
+      <GuessFirst
+        key={opening.fen}
+        bands={pageBands?.bands}
+        level={myLevel}
+        fen={opening.fen}
+        name={opening.name}
+        family={opening.family_id}
+        onPractise={(side) => {
+          // The side the card framed the learner as (the page's own side).
+          trackEvent('playthrough_start');
+          openPlayThrough(side);
+        }}
+      />
+    ) : null;
 
   const exitPractice = useCallback(() => {
     if (autoPlayTimeoutRef.current) {
@@ -1558,6 +1586,8 @@ const OpeningDetailPage: React.FC = () => {
                 videos: Overview read as part of the practice, and Common plans'
                 diagram put a second board under the practice board (design
                 pass, round 2 night 1). */}
+            {guessCard}
+
             {opening?.eco && !playingThrough && (
               <div className={styles.mobileSection}>
                 <h2 className={styles.mobileSectionHeading}>Overview</h2>
@@ -1646,6 +1676,7 @@ const OpeningDetailPage: React.FC = () => {
             {/* While practising, the steps take this column: the explorer below
                 would describe the page's position, not the one on the board. */}
             <div ref={setPracticeSlot} />
+            {guessCard}
             {!playingThrough && (
               <>
                 {/* Overview — about this opening */}

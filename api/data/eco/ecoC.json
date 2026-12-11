@@ -6809,7 +6809,7 @@
       "icsbot": "Wade Variation, French "
     },
     "analysis_json": {
-      "description": "The Wade Variation is a subtle and highly strategic system against the French Advance. By developing the light-squared bishop to d7, Black maintains flexibility, prepares to challenge White's central pawn chain, and sidesteps some of White's more aggressive plans. This opening leads to a complex positional struggle where understanding pawn breaks and piece maneuvering is paramount, making it ideal for patient, strategic players who enjoy outmaneuvering their opponents.",
+      "description": "The Wade Variation is a subtle and highly strategic system against the French Advance. Black develops the light-squared bishop to d7 so that it can go to b5 and trade itself for White's light-squared bishop, solving the French's usual problem piece, while the queen on b6 keeps up the pressure on d4 and b2. This opening leads to a complex positional struggle where understanding pawn breaks and piece manoeuvring is paramount, making it ideal for patient, strategic players who enjoy outmanoeuvring their opponents.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -6849,8 +6849,8 @@
         "Struggle for the c-file"
       ],
       "common_plans": [
-        "Black: Continue pressure on the center with ...Nc6, prepare the ...f6 pawn break to challenge e5, and create queenside play by attacking the b2 pawn and controlling the c-file after an exchange on d4.",
-        "White: Solidify the center with Be2 and O-O, often playing a3 to prevent ...Bb5 ideas, and prepare for a gradual kingside expansion with moves like f4 to support an eventual attack."
+        "Black: Continue pressure on the centre with ...Nc6, swap off the light-squared bishops with ...Bb5, prepare the ...f6 pawn break to challenge e5, and create queenside play by attacking the b2 pawn and controlling the c-file after an exchange on d4.",
+        "White: Develop with Be2 and O-O, keep the d4-e5 chain secure, and look to gain space on the queenside with a3 and b4, or prepare a kingside expansion with f4 later on."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:59:27.403Z"
@@ -93802,7 +93802,7 @@
       "icsbot": "Anderssen Variation, Evans "
     },
     "analysis_json": {
-      "description": "The Anderssen Variation is a solid and reliable response to the Evans Gambit, where Black immediately returns the gambit pawn to prioritize safe development and a sound pawn structure. This choice steers the game away from the wild tactical complications of other lines, leading to a more strategic battle where White's space advantage and initiative are pitted against Black's robust, counter-attacking setup. It's well-suited for players who want to meet a gambit with positional understanding rather than a tactical slugfest.",
+      "description": "The Anderssen Variation is a solid response to the Evans Gambit: the bishop retreats to a safe square on e7, Black keeps the extra pawn for now, and the usual answer to 6.d4 is ...Na5, hitting the c4-bishop. White's compensation is a lead in development and a broad centre, so the game turns on whether Black can untangle before that initiative becomes an attack. It's well-suited for players who want to meet a gambit with positional understanding rather than a tactical slugfest.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -93842,10 +93842,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Push d4 to build a strong pawn center, develop pieces rapidly, and use the space advantage to create threats.",
-        "Black: Complete development with ...Nf6 and ...d6, castle quickly, and prepare to challenge White's center with a timely ...d5 pawn break.",
-        "White: Utilize the open b-file for the rook and pressure Black's queenside.",
-        "Black: Neutralize White's pressure and aim for a favorable middlegame or endgame by exploiting any overextension by White."
+        "White: Push d4 to build a strong pawn centre, develop pieces rapidly, and use the space advantage to create threats.",
+        "Black: Answer d4 with ...Na5 to hit the c4-bishop, then develop with ...Nf6 or ...d6 and castle, giving the pawn back with ...d5 if that frees the game.",
+        "White: Bring a rook to the half-open b-file and pressure Black's queenside.",
+        "Black: Trade pieces to blunt the initiative and carry the extra pawn into an endgame, where it counts most."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:19:07.944Z"

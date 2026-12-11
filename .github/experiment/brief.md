@@ -8,9 +8,9 @@ Rewritten by every run (≤60 lines): the state. The journal is the history.
 
 Phase 1: #263 (`feat/exp-play-through-prod`) is the release PR, with the
 owner's side rule; #275 (draft) switches it on, retarget to `main` after #263.
-Worktrees: `git worktree add ../rel origin/<branch>`, `npm ci` once (without
-`--ignore-scripts`, or sqlite3 breaks one backend suite), symlink
-`node_modules` into the others. Run `lint` and `format` before pushing.
+Worktrees: `git worktree add ../rel origin/<branch>`, then `npm ci` in each
+(a symlinked `node_modules` got committed on #276). `build` rewrites
+`api/data/family-coverage-report.json`: restore it, never commit it.
 
 ## First move (next run)
 
@@ -45,14 +45,12 @@ Worktrees: `git worktree add ../rel origin/<branch>`, `npm ci` once (without
 
 ## Roadmap
 - **Doing:** #276 and #278 to the owner's phone test.
-- **Next:** the weekly report; pick one prototype for production build once
-  #263 merges; idea 1 if question 4 is yes; retire the old practice mode
-  after #275.
+- **Next:** the report; one prototype to production build after #263
+  merges; idea 1 if question 4 is yes; retire the old practice mode.
 - **Worth a look:** 10 (`.ics` reminder), 11 (lines due), 13.
 
 ## Counters
-- Week of 2026-12-07: explore 2 (night 2, night 3 extra), deliver 3
-  (nights 1, 3, 4). Weekly report on the Saturday 01:00 UTC run.
+- Week of 2026-12-07: explore 2 (nights 2, 3 extra), deliver 3 (1, 3, 4).
 - Phase 2 nights: 4 of 20 (counting night 3's extra sitting).
 - Capability asks: 4 (questions 1, 2, 4, 5). Built: 1 (`skills/learner-walk/`).
   Agents reused: critic (twice), cold tester (twice), code reviewer (twice).

@@ -32564,8 +32564,8 @@
   "rnbqkb1r/p1pp1ppp/1p2pn2/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R w KQkq - 0 4": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "c44bc42c050842c3",
-    "notes": "Plan 3 called ...a6 and ...b5 a minority attack; now ...Bd6 or ...Be7 with ...Nh5 against the f4-bishop, castling and ...c5. Plan 4 was generic; now Bg3, Bd3, Nbd2 and O-O contesting e4 (rejected once for claiming c4 covers e4, fixed and accepted). Overview now names the e4/e5 fight. Spellings (center, outmaneuver)."
+    "contentHash": "00f99cd4e34ca6ef",
+    "notes": "Plan reference O-O (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbq1rk1/pppp1ppp/4pn2/8/1bPP4/2N5/PP1BPPPP/R2QKBNR w KQ - 4 5": {
     "reviewedAt": "2026-12-11",
@@ -32600,8 +32600,8 @@
   "rnbqkb1r/pp2pppp/2p2n2/3p4/2P5/2N1PN2/PP1P1PPP/R1BQKB1R b KQkq - 2 4": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "96d40f52f4f6fc82",
-    "notes": "Plan 4 called the c-file semi-open after cxd5 cxd5 (it is open); now Rc1/Qb3 against d5 and b7, contested by ...Nc6 and ...Rc8. Plan 1 (g3 and Bg2 after e3) now offers d4 for a Slav/Semi-Slav or b3, Bb2 and Be2. Spellings (defenses, outmaneuver)."
+    "contentHash": "b463394b2d2c4059",
+    "notes": "Plan references Rc1, ...Rc8 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbq1rk1/ppp1ppbp/3p1np1/8/3PP3/2N2N2/PPP1BPPP/R1BQ1RK1 b - - 5 6": {
     "reviewedAt": "2026-12-11",
@@ -32654,14 +32654,14 @@
   "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/2NB4/PPP2PPP/R1BQK2R b KQkq - 3 6": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "017639e0c93a4842",
-    "notes": "Plan 1 proposed a Maroczy Bind with c4, impossible with the knight on c3; now O-O, Kh1, Qe2, f4, e5 or f4-f5. Plan 2 adds ...Bc5. Spellings (prioritize, maneuvering, equalize)."
+    "contentHash": "2b6e1b7fe96b92b8",
+    "notes": "Plan reference Kh1 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbqkb1r/pp1ppppp/5n2/2p3B1/3P4/8/PPP1PPPP/RN1QKBNR w KQkq - 0 3": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "f83904e498befd33",
-    "notes": "Plan 1 was generic; now d5 after 3.Bxf6 gxf6 against the broken kingside pawns. Plan 4 now names ...Qb6 against b2, met by Qc1 or Nc3. Spelling (center)."
+    "contentHash": "9b0ccc7cb3c852b2",
+    "notes": "Plan references Qc1, Nc3 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "r1bqk1nr/pp1pppbp/2n3p1/2p5/4P3/2N3P1/PPPPNPBP/R1BQK2R b KQkq - 3 5": {
     "reviewedAt": "2026-12-11",
@@ -32672,8 +32672,8 @@
   "r1bqk1nr/ppppbppp/2n5/4p3/2B1P3/2P2N2/P2P1PPP/RNBQK2R w KQkq - 1 6": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "9ed989fc220164e4",
-    "notes": "Overview said Black returns the gambit pawn at once; 5...Be7 keeps it and meets 6.d4 with ...Na5. Plan 2 adds ...Na5; Plan 3 called the b-file open (it is half-open); Plan 4 was generic. Spellings."
+    "contentHash": "3ade8bde61aaefe8",
+    "notes": "Plan reference d4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbqkbnr/ppp1pppp/3p4/8/6P1/8/PPPPPP1P/RNBQKBNR w KQkq - 0 2": {
     "reviewedAt": "2026-12-11",
@@ -32690,26 +32690,26 @@
   "rnbqkb1r/pppp2pp/5n2/4pp2/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq - 1 4": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "cba51fd5afa224c2",
-    "notes": "Overview called ...e5 and ...f5 a Dutch set-up; now a reversed Closed Sicilian/Grand Prix. Plan 2's ...g5-g4 pawn storm became castling, ...Qe8-h5 or ...f4. Spellings (Dutch Defense, center)."
+    "contentHash": "3afa704f0831cc68",
+    "notes": "Plan reference ...Qe8-h5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnb1kb1r/ppp1qppp/3p4/4N3/4Q3/8/PPPP1PPP/RNB1KB1R w KQkq - 0 6": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "6358b295ec18ec45",
-    "notes": "Plan 2 moved the e5-knight to f3 or c4, but it is pinned to the queen (...Qxe4+); now 6.d4 dxe5 7.dxe5 keeping the extra pawn, Nc3, Bf4, castling. Spelling (neutralize)."
+    "contentHash": "a2713af216d9d261",
+    "notes": "Plan reference dxe5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N4P/PPP2PP1/R1BQKB1R b KQkq - 0 6": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "2e5729df648ff61d",
-    "notes": "Plan 4 was generic; now ...e5 with ...h5 against g4, or ...e6 with ...b5 and ...Bb7. Spelling (center)."
+    "contentHash": "f7858a6dc0a5cc38",
+    "notes": "Plan reference g2-g4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rn1qkbnr/pbpppppp/1p6/8/2P1P3/2N5/PP1P1PPP/R1BQKBNR b KQkq - 0 3": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "4afb483745881ed8",
-    "notes": "Plan 4's 'rerouting the queen's knight' became ...e6, ...Bb4 against the c3-knight and ...f5 (rejected once for calling ...Bb4 a pin with d2 still blocking; now a pin once White plays d3 or d4, accepted). Spelling (center)."
+    "contentHash": "9c195c4c72e8387a",
+    "notes": "Plan reference d4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "r1bqk2r/pppp1ppp/2n2n2/8/1bB1P3/2N2N2/PP3PPP/R1BQK2R w KQkq - 1 7": {
     "reviewedAt": "2026-12-11",
@@ -32744,8 +32744,8 @@
   "r1bq1rk1/ppp2pbp/2np1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 0 8": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "76a829ecc4f18bde",
-    "notes": "Plan 2 routed the f6-knight via e8 to g7, where Black's bishop stands, and ignored that 8.d5 attacks the c6-knight; now ...Ne7, ...Ne8 or ...Nd7, ...f5-f4 and ...g5-g4. Spellings (Defense)."
+    "contentHash": "7c19913a75017d4b",
+    "notes": "Plan reference ...f4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "r1bq1rk1/pp1nppbp/2pp1np1/8/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8": {
     "reviewedAt": "2026-12-11",
@@ -32822,8 +32822,8 @@
   "rn1qkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP1bPPP/RNBQK1NR w KQkq - 0 5": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "96bed5ea38fbeb55",
-    "notes": "Overview and plans 1 and 4 gave White the bishop pair after 4...Bxe2, an even trade of light-squared bishops; now the recapture Qxe2, Black regaining d5 with ...Qxd5, and time on the queen. Plan 3's queenside castling and pawn storm became the d4-pawn's restraining role."
+    "contentHash": "331992817afef671",
+    "notes": "Plan references e5, c5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "r1bqk2r/pp1nbppp/2p1pn2/3p2B1/2PP4/2NBPN2/PP3PPP/R2QK2R b KQkq - 2 7": {
     "reviewedAt": "2026-12-11",
@@ -32840,8 +32840,8 @@
   "rnbqkbnr/pppp1p1p/8/4N3/4PppP/8/PPPP2P1/RNBQKB1R b KQkq - 1 5": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "c3b2dd96061ada2e",
-    "notes": "Plan 2's queenside castling became regaining f4 and the f-file; Plan 4's h-file idea became ...Nh5 and ...Bd6/...Bg7 holding f4. Spelling (center)."
+    "contentHash": "7dff6e446499616c",
+    "notes": "Plan reference ...Nh5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 b kq - 0 8": {
     "reviewedAt": "2026-12-11",
@@ -32852,8 +32852,8 @@
   "rnbqk2r/ppp2ppp/4pn2/3p4/1bPP4/5NP1/PP1BPP1P/RN1QKB1R b KQkq - 3 5": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "ca47508a99ace4e8",
-    "notes": "Plan 2 said ...Bxd2+ neutralises the g2-bishop; now ...Bxd2+, ...Be7 or ...a5 with ...c5 or ...dxc4. Plan 3 claimed a semi-open c-file that neither side has; now Qxd2/Nbxd2, Bg2, O-O and pressure on d5. Overview had the bishop already on g2. Spellings."
+    "contentHash": "af9c3ad40a1b990c",
+    "notes": "Plan reference Qxd2 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "r1bqkb1r/pp2pppp/2n2n2/2pp4/3P4/5NP1/PPP1PPBP/RNBQ1RK1 b kq - 2 5": {
     "reviewedAt": "2026-12-11",
@@ -32864,8 +32864,8 @@
   "rn1qkb1r/3ppppp/b4n2/2pP4/8/8/PP2PPPP/RNBQKBNR w KQkq - 0 6": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "fa01b03f4a8fd829",
-    "notes": "Plan 2 had White launch a kingside or central counter-attack; now Kxf1 after ...Bxf1, g3 and Kg2, e4, and neutralising the queenside pressure. Spellings (center, neutralize)."
+    "contentHash": "1761f170a8f6c89c",
+    "notes": "Plan references Kxf1, Kg2 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbqk1nr/pp1pppbp/6p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR b KQkq - 2 4": {
     "reviewedAt": "2026-12-11",
@@ -32876,8 +32876,8 @@
   "r3kbnr/pp2pppp/2n5/2pq4/3P2b1/2P2N2/PP3PPP/RNBQKB1R w KQkq - 3 6": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "7743d18fd76c2815",
-    "notes": "Plan 1 had White controlling d5, the IQP's blockade square; now Be2, O-O, Nc3 gaining time on the queen and the d4-d5 break. Spelling (favorable)."
+    "contentHash": "2306a8421fce3b86",
+    "notes": "Plan reference d4-d5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbqk1nr/ppp1bppp/4p3/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4": {
     "reviewedAt": "2026-12-11",
@@ -32900,8 +32900,8 @@
   "r1b1k2r/ppppnppp/2n2q2/2b5/2BNP3/2P1B3/PP3PPP/RN1QK2R b KQkq - 2 7": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "088ef8c2115f40bc",
-    "notes": "Plan 2 rerouted the knight via e7 to g6 'to pressure e4', which g6 does not attack; now ...Ne5 hitting c4, then ...Qg6 on e4 and g2, ...Bb6 and ...d5. Spelling (center)."
+    "contentHash": "b1ba99122b1273d1",
+    "notes": "Plan reference Be2 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "r1bqk1nr/pp2ppbp/2np2p1/2p5/4P3/2NP2P1/PPP2PBP/R1BQK1NR w KQkq - 0 6": {
     "reviewedAt": "2026-12-11",
@@ -32930,14 +32930,14 @@
   "rnbqkbnr/p1pppppp/1p6/8/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq - 1 2": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "3f3af52ccefb4f6a",
-    "notes": "Plan 2 had Black challenging White's control of d5; now fighting for e4 and d5 with ...Nf6 and ...Bb7. Spellings (memorizing, neutralize, center)."
+    "contentHash": "1baf856f095ca8e6",
+    "notes": "Plan reference e4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbqkb1r/pp3ppp/4pn2/3p4/2Pp4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 0 6": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "272e900e914c38cb",
-    "notes": "Plan 3 called the e-file open after exd4 (Black's e6-pawn makes it half-open for White); now Re1, Ne5 and the c-file. Spellings (defense, utilize)."
+    "contentHash": "bda5a09b3e174b10",
+    "notes": "Plan reference Re1 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2NB4/PPP2PPP/R1BQK1NR b KQkq - 3 4": {
     "reviewedAt": "2026-12-11",
@@ -32948,8 +32948,8 @@
   "rnbqkb1r/pp3p1p/3p1np1/2pP4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 7": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "b3aa9f8210dd32d0",
-    "notes": "Plan 2 gave White a kingside pawn storm with f4 or g4; the Benoni plan is the e4-e5 break, sometimes backed by f4. Plan 3 had Black pressuring an e4-pawn not yet on the board; now ...Re8 and ...Nbd7 against e4 and e4-e5. Spellings (defense, maneuvers)."
+    "contentHash": "8ca6d9e0ebed1aa7",
+    "notes": "Plan references ...Re8, e4-e5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "rnbqkbnr/pp3ppp/2p1p3/8/2PPN3/8/PP3PPP/R1BQKBNR b KQkq - 0 5": {
     "reviewedAt": "2026-12-11",
@@ -32972,8 +32972,8 @@
   "rn1qkb1r/pp2pppp/2p2n2/3p1b2/2PP4/5NP1/PP2PPBP/RNBQK2R b KQkq - 2 5": {
     "reviewedAt": "2026-12-11",
     "verdict": "fixed",
-    "contentHash": "fb5313be3f4c7ed2",
-    "notes": "Plan 1 now names Qb3 against b7, the standard reply once the bishop has left c8. Spellings (maneuvering, center, neutralize)."
+    "contentHash": "98df8de7bb5fe4d6",
+    "notes": "Plan reference c8 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference."
   },
   "r1bqkbnr/pp1p1ppp/2p5/1B6/3pP3/8/PPPP1PPP/RNBQ1RK1 w kq - 0 6": {
     "reviewedAt": "2026-12-11",

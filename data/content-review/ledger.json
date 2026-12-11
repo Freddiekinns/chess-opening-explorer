@@ -32680,5 +32680,65 @@
     "verdict": "fixed",
     "contentHash": "e0ec4b3199f8bfc6",
     "notes": "Plan 1 named ...Nf6 and ...h5 against g4 but missed that 1...d6 opens the c8-bishop onto the undefended g4-pawn (rejected once for this, fixed and accepted); overview now says so. Plan 1 also had ...Bg7 without ...g6. Plan 2's \"premature attack\" became h3, Bg2 at b7, c4 and Nc3. Spelling (center)."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/8/3PP3/2N1BN1P/PPP2PP1/R2QKB1R b KQ - 2 6": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "19bbdc2db5a2dda5",
+    "notes": "Overview called ...Ng4 a pin; h3 stops ...Bg4 pinning the f3-knight and ...Ng4 hitting the e3-bishop. Spellings (outmaneuvering, center)."
+  },
+  "rnbqkb1r/pppp2pp/5n2/4pp2/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "cba51fd5afa224c2",
+    "notes": "Overview called ...e5 and ...f5 a Dutch set-up; now a reversed Closed Sicilian/Grand Prix. Plan 2's ...g5-g4 pawn storm became castling, ...Qe8-h5 or ...f4. Spellings (Dutch Defense, center)."
+  },
+  "rnb1kb1r/ppp1qppp/3p4/4N3/4Q3/8/PPPP1PPP/RNB1KB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "6358b295ec18ec45",
+    "notes": "Plan 2 moved the e5-knight to f3 or c4, but it is pinned to the queen (...Qxe4+); now 6.d4 dxe5 7.dxe5 keeping the extra pawn, Nc3, Bf4, castling. Spelling (neutralize)."
+  },
+  "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N4P/PPP2PP1/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "2e5729df648ff61d",
+    "notes": "Plan 4 was generic; now ...e5 with ...h5 against g4, or ...e6 with ...b5 and ...Bb7. Spelling (center)."
+  },
+  "rn1qkbnr/pbpppppp/1p6/8/2P1P3/2N5/PP1P1PPP/R1BQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "4afb483745881ed8",
+    "notes": "Plan 4's 'rerouting the queen's knight' became ...e6, ...Bb4 against the c3-knight and ...f5 (rejected once for calling ...Bb4 a pin with d2 still blocking; now a pin once White plays d3 or d4, accepted). Spelling (center)."
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/8/1bB1P3/2N2N2/PP3PPP/R1BQK2R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "9255276ae6e7356a",
+    "notes": "Plan 1 called the d-file open (Black's d7-pawn is there; half-open). Plan 3's queen to g4 or h5 became Qb3 behind the c4-bishop against f7 and hitting b4. Spellings (neutralize, center, favorable)."
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/8/1bB1P3/2N2N2/PP3PPP/R1BQK2R w KQkq - 3 7": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "f6251c50873c6f6e",
+    "notes": "Plan 2 called the d-file open; it is half-open for White."
+  },
+  "rnbqkb1r/ppp1pppp/3p1n2/8/3PP3/8/PPPN1PPP/R1BQKBNR b KQkq - 2 3": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "31d4d3815d86828e",
+    "notes": "Plan 1 had Qd2 with the knight on d2, and the overview said 3.Nd2 prevents ...Bg4 (it doesn't); now c3, Ngf3, Bd3, O-O, and the c-pawn kept free for c3 or c4. Spellings (center, outmaneuvering)."
+  },
+  "r1bqkb1r/pppn1ppp/4pn2/3p2B1/2PP4/2N2N2/PP2PPPP/R2QKB1R b KQkq - 5 5": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "3ede8bb0ae622979",
+    "notes": "Plan 1 offered the minority attack without the cxd5 exd5 exchange it needs; now e3, Bd3, Rc1 first. Plan 2 adds the Cambridge Springs ...c6 and ...Qa5. Spellings (maneuvering, neutralize, favorable)."
+  },
+  "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPPNPPPP/R1BQKBNR b KQkq - 2 2": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "64f990d020a6cd35",
+    "notes": "Plan 3 offered a King's Indian Attack, which needs d3; now a Colle with Ngf3, e3, c3 and Bd3. Castling written 0-0. Spellings (Defenses, center, less-traveled, favorable)."
   }
 }

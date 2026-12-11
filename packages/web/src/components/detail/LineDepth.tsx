@@ -33,6 +33,7 @@ type LineBands = {
 const key = (fen: string) => fen.split(' ').slice(0, 4).join(' ');
 
 function oneIn(reach: number): string {
+  if (reach >= 0.95) return 'nearly all';
   if (reach >= 0.25) return `about ${Math.round(reach * 10)} in 10`;
   if (reach >= 0.095) return `about 1 in ${Math.round(1 / reach)}`;
   if (reach >= 0.001) return `about 1 in ${Math.round(1 / reach / 10) * 10}`;
@@ -41,7 +42,12 @@ function oneIn(reach: number): string {
 
 const pct = (share: number) => `${Math.round(share * 100)}%`;
 
-export function LineDepth({ moves, name, family, band, tree }: Props) {
+export function LineDepth({ moves: movesProp, name, family, band, tree }: Props) {
+  // The page passes a new array on every render: keyed on the moves themselves,
+  // so a re-render doesn't refetch the line (code review, night 4).
+  const movesKey = movesProp.join(' ');
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const moves = useMemo(() => movesProp, [movesKey]);
   // Masters has no level stats: Expert's stand in, as in the play-through.
   const level = band === 'masters' ? '2200' : (band ?? 'all');
   const levelInfo = BANDS.find((b) => b.id === level);
@@ -50,16 +56,21 @@ export function LineDepth({ moves, name, family, band, tree }: Props) {
   const fens = useMemo(() => {
     const g = new Chess();
     const out = [g.fen()];
-    for (const san of moves) {
-      g.move(san);
-      out.push(g.fen());
+    try {
+      for (const san of moves) {
+        g.move(san);
+        out.push(g.fen());
+      }
+    } catch {
+      return null; // an unplayable line: no card, rather than a broken page
     }
     return out;
   }, [moves]);
 
   const [bands, setBands] = useState<LineBands[] | null>(null);
   useEffect(() => {
-    if (moves.length < 7) return;
+    // The route takes at most 40 positions; past that the card stays hidden.
+    if (!fens || moves.length < 7 || fens.length > 40) return;
     let alive = true;
     fetch(`/api/openings/line-bands?fens=${encodeURIComponent(fens.join('|'))}`)
       .then((r) => (r.ok ? r.json() : null))
@@ -79,6 +90,7 @@ export function LineDepth({ moves, name, family, band, tree }: Props) {
   // The named page where most opponents leave, if the tree knows it.
   const leavePage = useMemo<TreeNode | null>(() => {
     if (!result?.leave || !tree) return null;
+    if (!fens) return null;
     const g = new Chess(fens[result.leave.ply]);
     g.move(result.leave.played);
     const target = key(g.fen());

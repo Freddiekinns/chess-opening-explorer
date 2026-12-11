@@ -53,12 +53,12 @@ describe('lineReach', () => {
     bands[5] = {
       u1400: {
         totalGames: 100,
-        moves: [
-          { san: 'Nf6', games: 60 },
-          { san: 'Bc5', games: 30 },
-        ],
+        moves: [60, 10, 9, 8, 7, 6].map((games, k) => ({
+          san: ['Nf6', 'Bc5', 'd6', 'g6', 'f5', 'Nge7'][k],
+          games,
+        })),
       },
-    };
+    }; // six listed, a6 not among them
     const r = lineReach({ moves, bands, side: 'white', band: 'u1400' });
     expect(r!.reach).toBeCloseTo(0.3);
   });

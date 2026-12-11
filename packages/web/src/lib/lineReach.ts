@@ -26,6 +26,8 @@ export type LineReach = {
 const ENTER_PLY = 4;
 // Fewer plies past the opening than this, and there is no depth to advise on.
 const MIN_PLIES = 7;
+// Moves per position that /api/openings/line-bands returns.
+const LISTED = 6;
 
 export function lineReach({
   moves,
@@ -51,8 +53,13 @@ export function lineReach({
     if (!here || here.totalGames <= 0 || here.moves.length === 0) continue;
     measured++;
     const line = here.moves.find((m) => m.san === moves[i]);
-    // Outside the listed moves: at most as common as the rarest one listed.
-    const lineGames = line ? line.games : Math.min(...here.moves.map((m) => m.games));
+    // Outside the listed moves: unplayed if the list is short, else at most as
+    // common as the rarest one listed (the route lists the top six).
+    const lineGames = line
+      ? line.games
+      : here.moves.length < LISTED
+        ? 0
+        : Math.min(...here.moves.map((m) => m.games));
     const lineShare = lineGames / here.totalGames;
     reach *= lineShare;
     if (lineShare < 0.5 && (!thin || lineShare < thin.lineShare)) thin = { ply: i, lineShare };

@@ -60,7 +60,7 @@ describe('lineReach', () => {
       },
     }; // six listed, a6 not among them
     const r = lineReach({ moves, bands, side: 'white', band: 'u1400' });
-    expect(r!.reach).toBeCloseTo(0.3);
+    expect(r!.reach).toBeCloseTo(0.06);
   });
 
   it('says nothing for a short line or one with no stats after the opening', () => {

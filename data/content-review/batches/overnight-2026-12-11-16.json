@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-11",
+  "pages": [
+    {
+      "fen": "rn1qkb1r/3ppppp/b4n2/2pP4/8/8/PP2PPPP/RNBQKBNR w KQkq - 0 6",
+      "name": "Benko Gambit: 5.bxa6 Bxa6",
+      "eco": "A58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had White launch a kingside or central counter-attack; now Kxf1 after ...Bxf1, g3 and Kg2, e4, and neutralising the queenside pressure. Spellings (center, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/pp1pppbp/6p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR b KQkq - 2 4",
+      "name": "English: Symmetrical, 2...g6",
+      "eco": "A34",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said ...e5 controls d5; now mirroring with ...Nf6 and ...O-O, or ...Nc6 and ...e5 clamping d4, with ...a6, ...Rb8 and ...b5. Spellings (maneuvering, maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r3kbnr/pp2pppp/2n5/2pq4/3P2b1/2P2N2/PP3PPP/RNBQKB1R w KQkq - 3 6",
+      "name": "Sicilian: Alapin, 2...d5 3.exd5 Qxd5 4.d4 Nc6 5.Nf3 Bg4",
+      "eco": "B22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White controlling d5, the IQP's blockade square; now Be2, O-O, Nc3 gaining time on the queen and the d4-d5 break. Spelling (favorable).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp1bppp/4p3/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4",
+      "name": "Queen's Gambit Declined: Charousek Variation",
+      "eco": "D31",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave Black a minority attack with ...b5 in a QGD; now ...c5, or ...c6 and ...Bf5 after cxd5 exd5. Castling written 0-0. Spellings (favorable, maneuvering, maneuver).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/3p1n2/8/3QP3/2N2N2/PPP2PPP/R1B1KB1R b KQkq - 2 5",
+      "name": "Philidor: Morphy, 4...Nf6 5.Nc3",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's ...c5 break became ...Nc6 gaining time on the queen, ...Re8 against e4 and ...d5. Spellings (center, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pppn1ppp/4pn2/8/3PN3/3B1N2/PPP2PPP/R1BQK2R b KQkq - 4 6",
+      "name": "French: Rubinstein, 5.Nf3 Ngf6 6.Bd3",
+      "eco": "C10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said the d3-bishop controls e5; now O-O, Qe2 or Bg5 and keeping the e4-knight. Spellings (Defense, neutralize, maneuvering, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1k2r/ppppnppp/2n2q2/2b5/2BNP3/2P1B3/PP3PPP/RN1QK2R b KQkq - 2 7",
+      "name": "Scotch: 4.Nxd4 Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4",
+      "eco": "C45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 rerouted the knight via e7 to g6 'to pressure e4', which g6 does not attack; now ...Ne5 hitting c4, then ...Qg6 on e4 and g2, ...Bb6 and ...d5. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pp2ppbp/2np2p1/2p5/4P3/2NP2P1/PPP2PBP/R1BQK1NR w KQkq - 0 6",
+      "name": "Sicilian Defense: Closed",
+      "eco": "B25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's vague knight reroute became Be3, Qd2, f4-f5 and the king's knight to e2 or f3; Plan 2's ...d5 with the pawn on d6 became ...Rb8, ...b5 and ...e5 or ...e6. Spellings (maneuvering, center, utilize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/1P1p4/8/4P3/PBPP1PPP/RN1QKBNR b KQkq - 0 4",
+      "name": "Polish Opening: Schiffler-Sokolsky Variation",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling written 0-0; spelling (maneuvering).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bq1rk1/pp1pppbp/2n2np1/8/2PN4/2N3P1/PP2PPBP/R1BQ1RK1 b - - 0 8",
+      "name": "English: Symmetrical, Main Line 7.d4",
+      "eco": "A39",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 and 4 gave White an open c-file it doesn't have (c4-pawn; the file is half-open for Black); now the half-open d-file for White and the c-file for Black. Plan 2's ...Nxd4 and ...e5 became ...Nxd4, ...d6, ...Be6, ...Rb8 or ...Qa5. Spellings.",
+      "severity": "substantive"
+    }
+  ]
+}

@@ -105,7 +105,7 @@ learn instead (the first branch point). One 1,000-rated learner won more
 with the colour they never studied (`research/08`). Looks wrong for an
 opening site. Round 1 measured a 9+ ply named line is reached in ~1.3% of
 low-rated games. Kill: it sends people away with nothing to do.
-Status: `promising`.
+Status: `prototype` ([#278](https://github.com/Freddiekinns/chess-opening-explorer/pull/278), `?lab=depth`).
 Log: 12-10, spike 32 (`spikes/32-reach/`). Of u1400 opponents who enter the
 opening, a 9-ply named line is reached in a median 5.4%, 11-ply 2.6%,
 15-ply 0.8% (upper bounds: unnamed plies count as followed). 85% of the
@@ -118,6 +118,11 @@ level", not "don't". Untested: whether deep-page landers are beginners, and
 whether they follow the link. Next: a prototype line on the page ("At your
 level, about 1 in 20 opponents reach this; most leave at 3…Nf6 →") behind
 `?lab=`; the numbers come from the shards, no new data.
+12-11, prototype #278 (stacked on #263, client-only from `/line-bands`).
+Real pages at u1400: Ruy Lopez Closed 1 in 220 (most leave at 3…Nf6 →
+Berlin), Caro-Kann Advance Short 1 in 5, Najdorf English Attack 1 in 6; at
+2200, 3 in 10, 1 in 10, 6 in 10. Untested: whether learners follow the link
+(`depth_follow`).
 
 **13. A board a screen reader can use.** Blind and visually impaired
 players: screen readers don't say where the pieces are (ChessBase,

@@ -3,6 +3,18 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 4 — 2026-12-11 — (in progress)
+Tag: deliver
+Plan: no owner word on #249, #263, #275, #276 or #277 since night 3's extra
+sitting. Found #276 had committed a `packages/web/node_modules` symlink
+(`.gitignore`'s `node_modules/` matches directories only): removed first.
+Then idea 12's prototype (2 of 2): one line on the page, behind
+`?lab=depth`, "at your level, about 1 in N opponents who enter this opening
+reach this position; most leave at X →". Client-only: #263's
+`/line-bands` already returns every band along the line, so no API change and
+no new data. Would change my mind: the numbers on real pages read as noise
+(most pages say "1 in 2" or the leave-point is the page itself).
+
 ## Night 3, extra sitting — 2026-12-10 — deep lines are rarely reached at low levels; static boards added 64 dead tab stops (#277)
 Tag: explore
 Plan: the owner started the routine by hand at 20:15 UTC. The first pass

@@ -79,6 +79,13 @@ it('finds where the line thins out when its move is the most common but under ha
   expect(r!.thin).toEqual({ ply: 5, lineShare: 0.4 });
 });
 
+it('counts a line move missing from a short move list as unplayed', () => {
+  const bands = fens.map(() => null) as (ReturnType<typeof at> | null)[];
+  bands[5] = at({ Nf6: 60, Bc5: 40 }); // fewer than six listed: a6 wasn't played
+  const r = lineReach({ moves, bands, side: 'white', band: 'u1400' });
+  expect(r!.reach).toBe(0);
+});
+
 describe('moveLabel', () => {
   it('numbers White and Black moves', () => {
     expect(moveLabel(4, 'Bb5')).toBe('3.Bb5');

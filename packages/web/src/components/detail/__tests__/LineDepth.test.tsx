@@ -74,6 +74,20 @@ describe('LineDepth', () => {
     expect(link.getAttribute('href')).toBe(`/opening/${encodeURIComponent(berlin)}`);
   });
 
+  it('fetches the line once when the page re-renders with an equal moves array', async () => {
+    mockLine();
+    const view = (m: string[]) => (
+      <MemoryRouter>
+        <LineDepth moves={m} name="Ruy Lopez: Closed" band="u1400" tree={tree} />
+      </MemoryRouter>
+    );
+    const { rerender } = render(view([...moves]));
+    await screen.findByText('about 1 in 10');
+    rerender(view([...moves]));
+    rerender(view([...moves]));
+    expect(fetch).toHaveBeenCalledTimes(1);
+  });
+
   it('renders nothing for a short line, and asks for no stats', () => {
     const fetchMock = vi.fn();
     vi.stubGlobal('fetch', fetchMock);

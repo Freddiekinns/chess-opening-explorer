@@ -3,17 +3,53 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
-## Night 4 — 2026-12-11 — (in progress)
+## Night 4 — 2026-12-11 — idea 12 prototyped (#278): a Ruy Lopez Closed is reached by about 1 in 200 beginners
 Tag: deliver
 Plan: no owner word on #249, #263, #275, #276 or #277 since night 3's extra
 sitting. Found #276 had committed a `packages/web/node_modules` symlink
 (`.gitignore`'s `node_modules/` matches directories only): removed first.
-Then idea 12's prototype (2 of 2): one line on the page, behind
-`?lab=depth`, "at your level, about 1 in N opponents who enter this opening
-reach this position; most leave at X →". Client-only: #263's
-`/line-bands` already returns every band along the line, so no API change and
-no new data. Would change my mind: the numbers on real pages read as noise
-(most pages say "1 in 2" or the leave-point is the page itself).
+Then idea 12's prototype (2 of 2): a card on the page behind `?lab=depth`.
+Client-only: #263's `/line-bands` already returns every band along the line.
+Would change my mind: the numbers on real pages read as noise.
+Did:
+- **#276:** `d5757d5a` drops the committed symlink (plain commit, no rewrite).
+- **Draft [#278](https://github.com/Freddiekinns/chess-opening-explorer/pull/278)**
+  (`feat/exp-line-depth`, stacked on #263). `lib/lineReach.ts` multiplies the
+  opponent's share of the line's move from ply 5, for the page's default side
+  at the saved level (all players when none); `LineDepth` shows "After 2…Nc6,
+  about 1 in 200 Beginner (under 1400) opponents play on into this line", the
+  commonest move off the line with a link to its page, or the biggest drop.
+  Events `depth_view`, `depth_follow`. No API change, no data, no dependency.
+- Real pages at u1400 / 2200: Ruy Lopez Closed 1 in 200 / 3 in 10; Caro-Kann
+  Advance Short 1 in 5 / 1 in 10; Najdorf English Attack 1 in 6 / 6 in 10. The
+  numbers don't read as noise: the prediction that would kill it failed.
+- Code review (Sonnet): one important, a new `moves` array per page render
+  refetched the line; fixed test-first (`dbff39da`, `d1a6ec4b`). Nits taken:
+  an unlisted move in a short list is unplayed (share 0), an unplayable line
+  hides the card, en passant ignored in the link match, "nearly all".
+- Cold tester (Sonnet, four sizes, eight pages): the card stayed up in the
+  page's own practice; near ties called "most leave"; "1 in 220" falsely
+  precise; "thins out" misleading; link dropped `?lab=depth`; "5…" broke at
+  375. All fixed (`34862b62`), ties and rounding test-first. Not taken: the
+  card ignores the learner's own moves, so the Evans Gambit reads like the
+  Giuoco Pianissimo (by design: your own moves are chosen); tab order (42
+  stops) is #277's board fix, not this card.
+- Checks: web 924/924, backend 1,288/1,288, format, build, build:vercel (Haiku
+  verifier). The build rewrites `api/data/family-coverage-report.json`; it
+  was restored both times, never committed. One slip: `d1a6ec4b` was
+  committed with a fixture expectation still failing; `dbff39da` follows it.
+Killed / promoted: idea 12 → prototype.
+Decided: the count starts after four plies ("entering the opening"), the
+learner's moves don't count, and a 5-point lead is needed to name where
+opponents leave. On by default on previews, like #276.
+Asked / told the owner: nothing tonight; #278 goes in Friday's weekly report.
+Next: weekly report on the next run (Saturday 01:00 UTC), critic first;
+the owner's word on #263/#276/#277/#278 and questions 4–5.
+Stopped because: the prototype is built, reviewed and cold-tested; prototypes
+are at the limit (2 of 2) and the production build waits on #263.
+Installed in the container: `npm ci` in `../depth` (worktree, not committed).
+Cost: 01:00–01:20 UTC, main calls ~85; subagents 5 (Sonnet reviewer ~56k,
+Sonnet cold tester ~65k, Haiku verifier ×2 ~31k); builds 2 (#278 ×2) + #276 ×1.
 
 ## Night 3, extra sitting — 2026-12-10 — deep lines are rarely reached at low levels; static boards added 64 dead tab stops (#277)
 Tag: explore

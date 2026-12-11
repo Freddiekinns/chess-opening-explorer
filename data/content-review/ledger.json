@@ -32740,5 +32740,65 @@
     "verdict": "fixed",
     "contentHash": "64f990d020a6cd35",
     "notes": "Plan 3 offered a King's Indian Attack, which needs d3; now a Colle with Ngf3, e3, c3 and Bd3. Castling written 0-0. Spellings (Defenses, center, less-traveled, favorable)."
+  },
+  "r1bq1rk1/ppp2pbp/2np1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "76a829ecc4f18bde",
+    "notes": "Plan 2 routed the f6-knight via e8 to g7, where Black's bishop stands, and ignored that 8.d5 attacks the c6-knight; now ...Ne7, ...Ne8 or ...Nd7, ...f5-f4 and ...g5-g4. Spellings (Defense)."
+  },
+  "r1bq1rk1/pp1nppbp/2pp1np1/8/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "e70a1f1695733089",
+    "notes": "Plan 3 said ...Nbd7 controls d5 (only ...c6 does). Plan 2 now names e4, h3 and Re1. Spellings (maneuvering, center, favorably)."
+  },
+  "r1bqkbnr/pp2pp1p/2p3p1/2p5/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "a28c508d096d9711",
+    "notes": "Plan 1 called d4 a light square and planned d4; now d3, h3, Nc3, Be3, Qd2 and Bh6 against the doubled c-pawns. The d-file was called open (half-open for Black). Spellings (utilize, center, maneuver, favorable)."
+  },
+  "rnbqkbnr/p3pppp/2p5/1p6/P1pPP3/2N5/1P3PPP/R1BQKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "9d73c053dcb220b4",
+    "notes": "Plans 1-2 now give the main line: ...b4 drives the knight and Black usually returns the c4-pawn after ...Nf6, e5 ...Nd5, Bxc4 (rejected once for saying Black keeps the pawn and that Bxc4 follows a knight move; fixed and accepted). Spellings (Defense, center)."
+  },
+  "r1bqkb1r/pp1p1ppp/2n1p3/3nP3/3P4/5N2/PP3PPP/RNBQKB1R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "8a45177a040a4f80",
+    "notes": "Spellings only (center, maneuvering)."
+  },
+  "r1bqkb1r/pp1ppppp/2n5/3nP3/3P4/8/PP3PPP/RNBQKBNR w KQkq - 1 6": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "9986beb4cb49962f",
+    "notes": "Spellings only (centered, center, maneuvering)."
+  },
+  "rnbqk2r/ppp2ppp/4pb2/8/3PN3/8/PPP2PPP/R2QKBNR w KQkq - 0 7": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "c42b7627c2ac46b9",
+    "notes": "Overview and both plans gave White the bishop pair after 6.Bxf6 Bxf6; Black has it. Now White's space and e4-knight against Black's ...c5/...e5 breaks and ...b6/...Bb7. Spellings (Defense, maneuvering, neutralize, favorable)."
+  },
+  "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "aea4b27623747acf",
+    "notes": "Spellings only (center, maneuvering, neutralize)."
+  },
+  "rnbqkb1r/pp1p1ppp/4pn2/2p5/2PP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "e9d56ef799c177f2",
+    "notes": "Plan 4 called ...a6 and ...b5 a minority attack; now queenside expansion hitting c4 (an interim ...b5 'Blumenfeld-style' rewrite was rejected). Spellings (center, maneuvering)."
+  },
+  "r1bqk2r/pp2ppbp/2np1np1/8/2PNP3/2N1B3/PP3PPP/R2QKB1R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-11",
+    "verdict": "fixed",
+    "contentHash": "2fc8a5a72f85c84d",
+    "notes": "Plan 2 offered a Hedgehog set-up; now ...Nxd4, ...Be6/...Bd7, ...Qa5, ...Rfc8 and ...a6/...b5. Plan 1 drops a3-b4 for b3 and a3; Plan 3 adds Qd2 before Bh6. Spellings (center, favorable)."
   }
 }

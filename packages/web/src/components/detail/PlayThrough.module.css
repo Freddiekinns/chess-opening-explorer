@@ -350,6 +350,9 @@
 .bar .stage::before,
 .bar .stageOn::before {
   content: counter(step) '. ';
+  /* Seen, not read: the step buttons keep their names ("Watch"), so the
+     number is not announced twice with the list's own position. */
+  content: counter(step) '. ' / '';
 }
 
 /* Desktop: the line's moves under the steps, played moves dimmed. */

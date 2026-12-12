@@ -602,7 +602,15 @@ const OpeningDetailPage: React.FC = () => {
   useEffect(() => {
     if (playingThrough || !toPlans.current) return;
     toPlans.current = false;
-    document.getElementById('common-plans')?.scrollIntoView({ block: 'start' });
+    // A frame later: closing is a Back, and the browser's own scroll restore
+    // for it lands after this effect and would undo the scroll.
+    const frame = requestAnimationFrame(() => {
+      const plans = document.getElementById('common-plans');
+      plans?.scrollIntoView({ block: 'start' });
+      // Focus follows, so the next Tab starts in the plans, not back at Practice.
+      plans?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
   }, [playingThrough]);
 
   const handlePracticeClick = useCallback(() => {
@@ -1636,7 +1644,11 @@ const OpeningDetailPage: React.FC = () => {
             {!playingThrough && <MasterGamesCard fen={opening.fen} variant="accordion" />}
 
             {commonPlans.length > 0 && !playingThrough && (
-              <div className={styles.mobileSection} id="common-plans">
+              <div
+                className={`${styles.mobileSection} ${styles.plansAnchor}`}
+                id="common-plans"
+                tabIndex={-1}
+              >
                 <h2 className={styles.mobileSectionHeading}>Common plans</h2>
                 <PlansWithDiagram
                   fen={opening.fen}
@@ -1713,7 +1725,11 @@ const OpeningDetailPage: React.FC = () => {
         <div className={styles.fullWidthSections}>
           {/* Plans */}
           {commonPlans.length > 0 && (
-            <div className={styles.stackedSection} id="common-plans">
+            <div
+              className={`${styles.stackedSection} ${styles.plansAnchor}`}
+              id="common-plans"
+              tabIndex={-1}
+            >
               {/* The diagram stays beside the plans while they scroll, because
                   by now the main board is off screen (#228). */}
               <PlansWithDiagram

@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Chess, type Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
@@ -1162,7 +1162,15 @@ export default function PlayThrough({
               Start again
             </button>
             {onPlans ? (
-              <button type="button" className={styles.ghost} onClick={onPlans}>
+              <button
+                type="button"
+                className={styles.ghost}
+                onClick={() => {
+                  if (closing.current) return;
+                  closing.current = true;
+                  onPlans();
+                }}
+              >
                 Read the plans for this line
               </button>
             ) : (
@@ -1258,18 +1266,19 @@ export default function PlayThrough({
 
   // Desktop: the line's moves fill the column under the steps, marked as played.
   // From memory shows only the moves already on the board: the rest is the test.
+  const lineId = useId();
   const at = stage === 'watch' ? ply : stage === 'memory' ? memPly : moves.length;
   const line = (
     <div className={styles.lineCard}>
-      <p className={styles.lineHead} id="pt-line">
+      <p className={styles.lineHead} id={lineId}>
         The line
       </p>
-      <ol className={styles.line} aria-labelledby="pt-line">
+      <ol className={styles.line} aria-labelledby={lineId}>
         {moves.map((san, i) => (
           <li
             key={i}
             data-done={i < at ? '' : undefined}
-            aria-current={i === at ? 'true' : undefined}
+            aria-current={i === at && !(stage === 'memory') ? 'true' : undefined}
           >
             {i % 2 === 0 ? `${i / 2 + 1}.` : ''}
             {stage === 'memory' && i >= at ? '…' : san}

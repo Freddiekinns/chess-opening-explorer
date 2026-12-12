@@ -1154,6 +1154,48 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(onGo).toHaveBeenCalledWith('black');
   });
 
+  // Critique F19 (2026-12-12): the finish led with drilling and left the next
+  // line as a text link. The next line is the main action; drilling follows.
+  it('leads the finish with the next line, with more puzzles after it', async () => {
+    extraBlack = JSON.parse(
+      readFileSync(
+        resolve(__dirname, '../../../../../../api/data/play-through/puzzles-1800.json'),
+        'utf8'
+      )
+    )[CARO_FEN].black.slice(0, 2);
+    try {
+      await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, undefined, undefined, {
+        next: {
+          name: 'Caro-Kann Defense: Advance Variation, Short Variation',
+          move: '4.Nf3',
+          onGo: vi.fn(),
+        },
+      });
+      fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+      await tick(1200);
+      drop('d7', 'd5');
+      fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+      for (let k = 0; k < 3; k++) {
+        await tick(900);
+        const p = PUZZLES[CARO_FEN].black[k];
+        for (let j = 1; j < p.moves.length; j += 2) {
+          drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+          await tick(600);
+        }
+        fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
+      }
+      const nextLine = screen.getByRole('button', { name: /Short Variation \(4\.Nf3\) →/ });
+      const drill = screen.getByRole('button', { name: '2 more puzzles →' });
+      expect(nextLine.className).toMatch(/primary/);
+      expect(drill.className).not.toMatch(/primary/);
+      expect(
+        nextLine.compareDocumentPosition(drill) & Node.DOCUMENT_POSITION_FOLLOWING
+      ).toBeTruthy();
+    } finally {
+      extraBlack = [];
+    }
+  });
+
   it("names the next line's move once when the name already ends with it", async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();

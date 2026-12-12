@@ -376,10 +376,11 @@ export default function PlayThrough({
       setPartMissed(false);
       setRepeats((r) => r + 1);
       setPartsRepeated((ks) => (ks.includes(k) ? ks : [...ks, k]));
+      // Critique F2: say the move was right before the board goes back.
       setMemNote(
-        parts.length > 1
-          ? `Part ${k + 1} again, until it's clean.`
-          : "Once more from the start, until it's clean."
+        k > 0
+          ? `Right. Once more from move ${Math.floor(part[0] / 2) + 1}, until it's clean.`
+          : "Right. Once more from the start, until it's clean."
       );
       setRewindTo(part[0] - (part[0] > 0 && moverAt(part[0] - 1) !== side ? 1 : 0));
     } else if (backToWhole) {
@@ -763,8 +764,13 @@ export default function PlayThrough({
             : null;
   const highlight: Record<string, React.CSSProperties> = {};
   if (lastMove) {
-    highlight[lastMove.slice(0, 2)] = { background: 'var(--accent-a30)' };
-    highlight[lastMove.slice(2, 4)] = { background: 'var(--accent-a30)' };
+    // A right move that ends a part stays green until the board rewinds (F2).
+    const background =
+      stage === 'memory' && rewindTo !== null
+        ? 'color-mix(in srgb, var(--color-annotation) 45%, transparent)'
+        : 'var(--accent-a30)';
+    highlight[lastMove.slice(0, 2)] = { background };
+    highlight[lastMove.slice(2, 4)] = { background };
   }
   const orientation = stage === 'puzzles' && puzzleSide ? puzzleSide : side;
   const interactive =

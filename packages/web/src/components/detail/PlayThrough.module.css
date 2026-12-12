@@ -123,7 +123,11 @@
   }
 }
 
+/* A stop's height (bars, level, Continue), reserved from the first step: the
+   card keeps one size, so the one fit-to-screen scroll is on opening and the
+   board then stays still (critique F11, F12). */
 .panel {
+  min-height: 14rem;
   max-width: 480px;
   width: 100%;
   margin: 0 auto;

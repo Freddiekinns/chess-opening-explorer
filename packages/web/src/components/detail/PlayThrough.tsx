@@ -265,6 +265,7 @@ export default function PlayThrough({
   const [ply, setPly] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [paused, setPaused] = useState<number | null>(null);
+  const [held, setHeld] = useState(false);
   useEffect(() => {
     if (!playing || stage !== 'watch') return;
     if (ply >= moves.length) {
@@ -291,8 +292,20 @@ export default function PlayThrough({
   const restartWatch = () => {
     setPly(0);
     setPaused(null);
+    setHeld(false);
     setPlaying(true);
   };
+  // Critique F1: the learner can hold the line, or jump to where it next stops.
+  const nextStop = [...pauses]
+    .sort((a, b) => a - b)
+    .find((i) => i > ply || (i === ply && paused !== ply));
+  const skipAhead = () => {
+    setPly(nextStop ?? moves.length);
+    setPaused(null);
+    setHeld(false);
+    setPlaying(true);
+  };
+  const skipLabel = nextStop === undefined ? 'Skip to the end' : 'Skip to the next stop';
 
   // ── Memory ──
   // The learner's moves come in parts of two (a lone last move joins the part before). A part
@@ -911,10 +924,33 @@ export default function PlayThrough({
               </button>
             </>
           )}
-          {playing && (
-            <p className={styles.muted}>
-              {ply > 0 ? moveLabel(ply - 1, moves[ply - 1]) : 'Starting…'}
-            </p>
+          {(playing || held) && (
+            <>
+              <p className={playing ? styles.muted : undefined}>
+                {playing
+                  ? ply > 0
+                    ? moveLabel(ply - 1, moves[ply - 1])
+                    : 'Starting…'
+                  : ply > 0
+                    ? `Paused after ${moveLabel(ply - 1, moves[ply - 1])}.`
+                    : 'Paused.'}
+              </p>
+              <div className={styles.row}>
+                <button
+                  type="button"
+                  className={styles.ghost}
+                  onClick={() => {
+                    setHeld(playing);
+                    setPlaying(!playing);
+                  }}
+                >
+                  {playing ? 'Pause' : 'Play'}
+                </button>
+                <button type="button" className={styles.ghost} onClick={skipAhead}>
+                  {skipLabel}
+                </button>
+              </div>
+            </>
           )}
           {!playing && paused !== null && paused < moves.length && (
             <>
@@ -1161,6 +1197,7 @@ export default function PlayThrough({
                 setStage('watch');
                 setPly(0);
                 setPaused(null);
+                setHeld(false);
                 setPlaying(false);
               }}
             >
@@ -1229,6 +1266,7 @@ export default function PlayThrough({
       setStage('watch');
       setPly(0);
       setPaused(null);
+      setHeld(false);
       setPlaying(false);
     } else if (s === 'memory') startMemory();
     else startTest();

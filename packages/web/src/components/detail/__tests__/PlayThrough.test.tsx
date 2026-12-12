@@ -189,6 +189,18 @@ describe('PlayThrough board size', () => {
   });
 });
 
+// Owner, 2026-12-12 (critique F11, F12): the panel was 143 px at the intro, 29
+// while the line played and 217 at a stop, so the fit-to-screen scroll ran again
+// at the first stop and moved the board 74 px on a 375x667 phone. Reserving a
+// stop's height lets the one scroll on opening be the last.
+describe('PlayThrough panel height', () => {
+  it("reserves a stop's height, so the card does not resize between steps", () => {
+    const css = readFileSync(resolve(__dirname, '../PlayThrough.module.css'), 'utf8');
+    const panel = css.match(/\.panel \{[^}]*\}/)![0];
+    expect(panel).toMatch(/min-height: 13\.5rem/);
+  });
+});
+
 describe('PlayThrough (experiment prototype)', () => {
   beforeEach(() => vi.useFakeTimers());
   afterEach(() => vi.useRealTimers());

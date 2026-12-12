@@ -69,6 +69,10 @@ interface Props {
   onSideChange?: (side: Side) => void;
   /** Where the steps go instead of under the board: the page's right column on desktop. */
   panelSlot?: HTMLElement | null;
+  /** Where the mode bar goes: across the page's two columns on desktop. */
+  barSlot?: HTMLElement | null;
+  /** Back to the page's plans for the line, from the finish. */
+  onPlans?: () => void;
 }
 
 interface MoveRow {
@@ -138,6 +142,8 @@ export default function PlayThrough({
   initialSide,
   onSideChange,
   panelSlot = null,
+  barSlot = null,
+  onPlans,
 }: Props) {
   // The page passes a new array on every render: keyed on the moves themselves,
   // so a re-render neither refetches the line nor restarts Watch (night 14 review).
@@ -1155,9 +1161,15 @@ export default function PlayThrough({
             >
               Start again
             </button>
-            <button type="button" className={styles.ghost} onClick={close}>
-              Back to the page
-            </button>
+            {onPlans ? (
+              <button type="button" className={styles.ghost} onClick={onPlans}>
+                Read the plans for this line
+              </button>
+            ) : (
+              <button type="button" className={styles.ghost} onClick={close}>
+                Back to the page
+              </button>
+            )}
           </div>
         </>
       )}
@@ -1209,6 +1221,63 @@ export default function PlayThrough({
     else startTest();
   };
 
+  // Desktop: the steps and the way out sit in one bar across both columns, so
+  // the page reads as in a mode (owner feedback, #249, 2026-12-11).
+  const head = (
+    <div className={barSlot ? styles.bar : styles.head}>
+      {barSlot && (
+        <p className={styles.mode}>
+          Practising as <strong>{side === 'white' ? 'White' : 'Black'}</strong>
+        </p>
+      )}
+      <ol className={styles.stages} aria-label="Steps">
+        {STEPS.map(([s, label]) => {
+          const on = stage === s || (s === 'puzzles' && stage === 'branches');
+          const off = s === 'puzzles' && !hasTest;
+          return (
+            <li key={s}>
+              <button
+                type="button"
+                className={on ? styles.stageOn : styles.stage}
+                aria-current={on ? 'step' : undefined}
+                disabled={off}
+                title={off ? 'No test for this line yet' : undefined}
+                onClick={() => goTo(s)}
+              >
+                {label}
+              </button>
+            </li>
+          );
+        })}
+      </ol>
+      <button type="button" className={styles.close} onClick={close} aria-label="Close practice">
+        ×
+      </button>
+    </div>
+  );
+
+  // Desktop: the line's moves fill the column under the steps, marked as played.
+  const at = stage === 'watch' ? ply : stage === 'memory' ? memPly : moves.length;
+  const line = (
+    <div className={styles.lineCard}>
+      <p className={styles.lineHead} id="pt-line">
+        The line
+      </p>
+      <ol className={styles.line} aria-labelledby="pt-line">
+        {moves.map((san, i) => (
+          <li
+            key={i}
+            data-done={i < at ? '' : undefined}
+            aria-current={i === at ? 'true' : undefined}
+          >
+            {i % 2 === 0 ? `${i / 2 + 1}.` : ''}
+            {san}
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+
   return (
     <div
       ref={dialogRef}
@@ -1217,31 +1286,7 @@ export default function PlayThrough({
       aria-label={`Practise ${name}`}
       tabIndex={-1}
     >
-      <div className={styles.head}>
-        <ol className={styles.stages} aria-label="Steps">
-          {STEPS.map(([s, label]) => {
-            const on = stage === s || (s === 'puzzles' && stage === 'branches');
-            const off = s === 'puzzles' && !hasTest;
-            return (
-              <li key={s}>
-                <button
-                  type="button"
-                  className={on ? styles.stageOn : styles.stage}
-                  aria-current={on ? 'step' : undefined}
-                  disabled={off}
-                  title={off ? 'No test for this line yet' : undefined}
-                  onClick={() => goTo(s)}
-                >
-                  {label}
-                </button>
-              </li>
-            );
-          })}
-        </ol>
-        <button type="button" className={styles.close} onClick={close} aria-label="Close practice">
-          ×
-        </button>
-      </div>
+      {barSlot ? createPortal(head, barSlot) : head}
 
       <div className={styles.body}>
         <div className={styles.board}>
@@ -1262,7 +1307,15 @@ export default function PlayThrough({
           />
         </div>
 
-        {panelSlot ? createPortal(<div className={styles.slot}>{panel}</div>, panelSlot) : panel}
+        {panelSlot
+          ? createPortal(
+              <>
+                <div className={styles.slot}>{panel}</div>
+                {line}
+              </>,
+              panelSlot
+            )
+          : panel}
       </div>
     </div>
   );

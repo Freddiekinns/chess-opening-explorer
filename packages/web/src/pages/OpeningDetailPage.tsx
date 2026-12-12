@@ -162,6 +162,7 @@ const OpeningDetailPage: React.FC = () => {
     null
   );
   const [practiceSlot, setPracticeSlot] = useState<HTMLDivElement | null>(null);
+  const [practiceBar, setPracticeBar] = useState<HTMLDivElement | null>(null);
   const openedPlayThrough = useRef(false);
   const openPlayThrough = useCallback(() => {
     openedPlayThrough.current = true;
@@ -589,6 +590,19 @@ const OpeningDetailPage: React.FC = () => {
       [...buttons].find((b) => b.offsetParent !== null)?.focus({ preventScroll: true });
     }
     wasPlayingThrough.current = playingThrough;
+  }, [playingThrough]);
+
+  // The finish's "Read the plans": close, then bring the plans into view once
+  // they are back on the page.
+  const toPlans = useRef(false);
+  const readPlans = useCallback(() => {
+    toPlans.current = true;
+    closePlayThrough();
+  }, [closePlayThrough]);
+  useEffect(() => {
+    if (playingThrough || !toPlans.current) return;
+    toPlans.current = false;
+    document.getElementById('common-plans')?.scrollIntoView({ block: 'start' });
   }, [playingThrough]);
 
   const handlePracticeClick = useCallback(() => {
@@ -1164,6 +1178,9 @@ const OpeningDetailPage: React.FC = () => {
         />
       </div>
 
+      {/* Desktop: practice's mode bar, across both columns. */}
+      {!isMobile && <div ref={setPracticeBar} />}
+
       {/* Two-Column Layout */}
       <div className="two-column-layout">
         {/* Left Column - Position Explorer (45%) */}
@@ -1181,6 +1198,8 @@ const OpeningDetailPage: React.FC = () => {
                 onBandChange={(next) => saveMyLevel(next, 'detail')}
                 onClose={closePlayThrough}
                 panelSlot={isMobile ? null : practiceSlot}
+                barSlot={isMobile ? null : practiceBar}
+                onPlans={commonPlans.length > 0 ? readPlans : undefined}
                 next={nextLine}
                 initialSide={
                   locationState.playThroughSide === 'white' ||
@@ -1617,7 +1636,7 @@ const OpeningDetailPage: React.FC = () => {
             {!playingThrough && <MasterGamesCard fen={opening.fen} variant="accordion" />}
 
             {commonPlans.length > 0 && !playingThrough && (
-              <div className={styles.mobileSection}>
+              <div className={styles.mobileSection} id="common-plans">
                 <h2 className={styles.mobileSectionHeading}>Common plans</h2>
                 <PlansWithDiagram
                   fen={opening.fen}
@@ -1688,11 +1707,13 @@ const OpeningDetailPage: React.FC = () => {
 
       {/* Full-width sections below two-column layout (desktop only — the
           mobile stack renders plans + resources itself) */}
-      {!isMobile && (
+      {/* While practising, the page below steps aside on desktop as it does on a
+          phone, so the practice reads as a mode (owner feedback, #249). */}
+      {!isMobile && !playingThrough && (
         <div className={styles.fullWidthSections}>
           {/* Plans */}
           {commonPlans.length > 0 && (
-            <div className={styles.stackedSection}>
+            <div className={styles.stackedSection} id="common-plans">
               {/* The diagram stays beside the plans while they scroll, because
                   by now the main board is off screen (#228). */}
               <PlansWithDiagram

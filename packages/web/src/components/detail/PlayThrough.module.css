@@ -305,3 +305,91 @@
   color: var(--color-text-primary);
   font: inherit;
 }
+
+/* Desktop: the mode bar across both columns (owner feedback, #249). It names
+   the mode and the side, numbers the steps, and holds the one way out. */
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding: 10px 12px 10px 16px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-left: 3px solid var(--color-brand-orange);
+  border-radius: var(--radius-lg);
+}
+
+.mode {
+  margin: 0;
+  white-space: nowrap;
+  color: var(--color-text-secondary);
+}
+
+.mode strong {
+  color: var(--color-text-primary);
+}
+
+.bar .stages {
+  flex: 1;
+  counter-reset: step;
+  align-items: center;
+}
+
+.bar .stages li {
+  counter-increment: step;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bar .stages li + li::before {
+  content: '→';
+  color: var(--color-text-muted);
+}
+
+.bar .stage::before,
+.bar .stageOn::before {
+  content: counter(step) '. ';
+}
+
+/* Desktop: the line's moves under the steps, played moves dimmed. */
+.lineCard {
+  margin-top: 12px;
+  padding: 16px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+}
+
+.lineHead {
+  margin: 0 0 8px;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-family-mono);
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+}
+
+.line li {
+  padding: 2px 4px;
+  border-radius: var(--radius-sm);
+}
+
+.line li[data-done] {
+  color: var(--color-text-muted);
+}
+
+.line li[aria-current] {
+  outline: 1px solid var(--color-brand-orange);
+}

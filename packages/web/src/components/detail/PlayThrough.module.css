@@ -1,0 +1,418 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-primary);
+}
+
+.root:focus {
+  outline: none;
+}
+
+.skip {
+  margin-top: 12px;
+  padding: 8px 0;
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: var(--text-base);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.next {
+  margin: 12px 0;
+}
+
+.nextLink {
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--color-brand-orange);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.close {
+  background: none;
+  border: 1px solid var(--border-default);
+  color: var(--color-text-primary);
+  border-radius: var(--radius-md);
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.stages {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.stage,
+.stageOn {
+  min-height: 32px;
+  padding: 4px 8px;
+  white-space: nowrap;
+  background: none;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-full);
+  color: var(--color-text-secondary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.stage:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.stageOn {
+  color: var(--color-text-primary);
+  border-color: var(--color-brand-orange);
+  font-weight: 600;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.board {
+  width: 100%;
+  /* Leaves room under the board for the step's bars and its button, so a
+     short phone (667 px) does not hide Continue below the fold. svh, because the
+     dynamic unit follows the address bar and resized the board on scroll. */
+  max-width: clamp(240px, calc(100vh - 380px), 480px);
+  max-width: clamp(240px, calc(100svh - 380px), 480px);
+  margin: 0 auto;
+}
+
+/* Desktop: the steps sit in the right column, not under the board, so the
+   board keeps the page board's size (simplified.css) instead of shrinking. */
+@media (min-width: 1024px) {
+  .board {
+    max-width: calc(100vh - 340px);
+    max-width: calc(100svh - 340px);
+  }
+}
+
+.panel {
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+.panel:focus {
+  outline: none;
+}
+
+.panel p {
+  margin: 0 0 8px;
+}
+
+.muted {
+  color: var(--color-text-secondary);
+}
+
+/* A coaching note, not an alert: neutral, with a rule. When it names the move,
+   the rule takes the answer arrow's colour, so the two read as one. */
+.note,
+.noteAnswer {
+  padding-left: 10px;
+  border-left: 2px solid var(--border-default);
+  color: var(--color-text-primary);
+}
+
+.noteAnswer {
+  border-left-color: var(--color-annotation);
+}
+
+.credit {
+  margin-top: 12px;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.credit a {
+  color: var(--color-text-accent);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.primary,
+.ghost {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: var(--radius-md);
+  font-size: var(--text-base);
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--color-brand-orange);
+  color: var(--color-text-inverse);
+  border: none;
+  font-weight: 600;
+}
+
+.ghost {
+  background: none;
+  color: var(--color-text-primary);
+  border: 1px solid var(--border-default);
+}
+
+.bars {
+  list-style: none;
+  margin: 4px 0 8px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bars li {
+  display: grid;
+  grid-template-columns: 48px 1fr 36px auto;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-base);
+}
+
+.barLine .san {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.san {
+  font-weight: 500;
+}
+
+.track {
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-subtle);
+  overflow: hidden;
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  background: var(--color-text-secondary);
+}
+
+.barLine .fill {
+  /* The line's move stands out by weight, not orange: orange is the brand's
+     bookmark, kept for actions (design pass). */
+  background: var(--color-text-primary);
+}
+
+.num {
+  text-align: right;
+}
+
+.wins {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+}
+
+.level {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-secondary);
+}
+
+.level select {
+  min-height: 36px;
+  padding: 0 8px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  background: none;
+  color: var(--color-text-primary);
+  font: inherit;
+}
+
+/* Desktop: the steps sit in the page's right column (panelSlot). */
+.slot {
+  padding: 16px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+}
+
+.slot .panel {
+  margin: 0;
+}
+
+/* The typed move: out of sight until a keyboard user tabs to it. */
+.typed {
+  margin-top: 8px;
+}
+
+.typed:not(:focus-within) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.typed label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.typed input {
+  width: 8em;
+  padding: 6px 8px;
+  background: var(--surface-base);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  font: inherit;
+}
+
+/* Desktop: the mode bar across both columns (owner feedback, #249). It names
+   the mode and the side, numbers the steps, and holds the one way out. */
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 12px 10px 16px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-left: 3px solid var(--color-brand-orange);
+  border-radius: var(--radius-lg);
+}
+
+.mode {
+  margin: 0;
+  white-space: nowrap;
+  color: var(--color-text-secondary);
+}
+
+.mode strong {
+  color: var(--color-text-primary);
+}
+
+.bar .stages {
+  flex: 1;
+  counter-reset: step;
+  align-items: center;
+}
+
+.bar .stages li {
+  counter-increment: step;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bar .stages li + li::before {
+  content: '→';
+  color: var(--color-text-muted);
+}
+
+.bar .stage::before,
+.bar .stageOn::before {
+  content: counter(step) '. ';
+  /* Seen, not read: the step buttons keep their names ("Watch"), so the
+     number is not announced twice with the list's own position. */
+  content: counter(step) '. ' / '';
+}
+
+/* Desktop: the line's moves under the steps, played moves dimmed. */
+.lineCard {
+  margin-top: 12px;
+  padding: 16px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+}
+
+.lineHead {
+  margin: 0 0 8px;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.line {
+  /* A scoresheet: one move pair per row, White's move under its number. */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-family-mono);
+  font-size: var(--text-base);
+  color: var(--color-text-primary);
+}
+
+.line li {
+  min-height: 1.9em;
+  padding: 3px 6px;
+  border-radius: var(--radius-sm);
+}
+
+/* White's move: the number takes the first column's start. */
+.lineNum {
+  display: inline-block;
+  min-width: 2.5em;
+  color: var(--color-text-muted);
+}
+
+.line li:nth-child(even) {
+  padding-left: calc(6px + 2.5em);
+}
+
+.line li[data-done] {
+  color: var(--color-text-muted);
+}
+
+/* From memory: a move still to play is a blank line to fill in. */
+.line li[data-blank]::after {
+  content: '';
+  display: inline-block;
+  width: 3em;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.line li[aria-current] {
+  outline: 1px solid var(--color-brand-orange);
+}

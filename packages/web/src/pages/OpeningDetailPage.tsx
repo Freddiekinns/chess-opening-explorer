@@ -1,5 +1,14 @@
-import React, { useState, useEffect, useCallback, useRef, CSSProperties } from 'react';
-import { useParams, useLocation, Link } from 'react-router-dom';
+import React, {
+  useState,
+  useEffect,
+  useCallback,
+  useRef,
+  useMemo,
+  CSSProperties,
+  lazy,
+  Suspense,
+} from 'react';
+import { useParams, useLocation, useNavigate, Link } from 'react-router-dom';
 import { Chess, Move, Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
 import { ChessOpening, ResourceContext, Video } from '../../../shared/src';
@@ -42,10 +51,19 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
+import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
+
+// The play-through is its own chunk (about 7 KB gzipped), so a page view that
+// never practises doesn't pay for it; with the flag on, the page fetches it
+// after render so Practice opens without a wait.
+const loadPlayThrough = () => import('../components/detail/PlayThrough');
+const PlayThrough = lazy(loadPlayThrough);
 
 // Use ChessOpening type from shared
 type Opening = ChessOpening & {
   src?: string;
+  /** families.json id, sent by the page aggregate. */
+  family_id?: string;
   scid?: string;
   aliases?: Record<string, string>;
   analysis?: {
@@ -120,6 +138,50 @@ const OpeningDetailPage: React.FC = () => {
   const { fen } = useParams<{ fen: string }>();
   // The middleware's content for this URL, if this is the visit's first page.
   const prerender = prerenderFor(useLocation().pathname);
+  // The play-through (experiment, Gate C): Practice opens it behind
+  // ?lab=playthrough, and by default on Vercel previews, whose protection breaks
+  // query-string URLs to opening pages. Open is a history entry, so the phone's
+  // Back button closes it instead of leaving the page.
+  const location = useLocation();
+  const navigate = useNavigate();
+  const labPlayThrough =
+    PLAY_THROUGH_ON ||
+    new URLSearchParams(location.search).get('lab') === 'playthrough' ||
+    window.location.hostname.endsWith('.vercel.app');
+  useEffect(() => {
+    if (labPlayThrough) void loadPlayThrough();
+  }, [labPlayThrough]);
+  const locationState = useMemo(
+    () => (location.state ?? {}) as Record<string, unknown>,
+    [location.state]
+  );
+  const playThroughOpen = labPlayThrough && locationState.playThrough === true;
+  // The side the learner switched to on this page, so reopening after Back
+  // keeps it (cold tester, round 2 night 1).
+  const [pickedSide, setPickedSide] = useState<{ fen: string; side: 'white' | 'black' } | null>(
+    null
+  );
+  const [practiceSlot, setPracticeSlot] = useState<HTMLDivElement | null>(null);
+  const [practiceBar, setPracticeBar] = useState<HTMLDivElement | null>(null);
+  const openedPlayThrough = useRef(false);
+  const openPlayThrough = useCallback(() => {
+    openedPlayThrough.current = true;
+    navigate(location.pathname + location.search, {
+      state: { ...locationState, playThrough: true },
+    });
+  }, [navigate, location.pathname, location.search, locationState]);
+  const closePlayThrough = useCallback(() => {
+    if (openedPlayThrough.current) {
+      openedPlayThrough.current = false;
+      navigate(-1);
+    } else {
+      // Reopened from history (a reload): there is no entry of ours to go back over.
+      navigate(location.pathname + location.search, {
+        replace: true,
+        state: { ...locationState, playThrough: false },
+      });
+    }
+  }, [navigate, location.pathname, location.search, locationState]);
   const [opening, setOpening] = useState<Opening | null>(null);
   const [videos, setVideos] = useState<Video[]>([]);
   const [game, setGame] = useState(new Chess());
@@ -496,10 +558,70 @@ const OpeningDetailPage: React.FC = () => {
   }, [practiceColor, practiceLine, getMovesList, playAudio]);
 
   // Only the Practice button counts as a start; restarts also call startPractice.
+  // The play-through ends by offering the most played named line from here,
+  // opened straight into its own play-through.
+  const nextChild = treeData?.children?.length
+    ? treeData.children.reduce((a, b) => (b.gamesPlayed > a.gamesPlayed ? b : a))
+    : null;
+  const nextLine = nextChild
+    ? {
+        name: nextChild.name,
+        // Tree labels come as both "4...Nf6" and "6. cxd4".
+        move: nextChild.move.replace(/\.\s+/, '.'),
+        onGo: (side: 'white' | 'black') => {
+          trackEvent('playthrough_next');
+          navigate(`/opening/${encodeURIComponent(nextChild.fen)}${location.search}`, {
+            // Replace, never push: Back from the next line should not reopen this one.
+            replace: true,
+            state: { playThrough: true, playThroughSide: side },
+          });
+          openedPlayThrough.current = false;
+        },
+      }
+    : null;
+
+  const playingThrough = playThroughOpen && !!opening?.moves;
+  // Closing gives keyboard focus back to the Practice button that opened it,
+  // whichever layout's is showing (cold tester, round 2 night 1).
+  const wasPlayingThrough = useRef(false);
+  useEffect(() => {
+    if (wasPlayingThrough.current && !playingThrough) {
+      const buttons = document.querySelectorAll<HTMLElement>('[data-practice-button]');
+      [...buttons].find((b) => b.offsetParent !== null)?.focus({ preventScroll: true });
+    }
+    wasPlayingThrough.current = playingThrough;
+  }, [playingThrough]);
+
+  // The finish's "Read the plans": close, then bring the plans into view once
+  // they are back on the page.
+  const toPlans = useRef(false);
+  const readPlans = useCallback(() => {
+    toPlans.current = true;
+    closePlayThrough();
+  }, [closePlayThrough]);
+  useEffect(() => {
+    if (playingThrough || !toPlans.current) return;
+    toPlans.current = false;
+    // A frame later: closing is a Back, and the browser's own scroll restore
+    // for it lands after this effect and would undo the scroll.
+    const frame = requestAnimationFrame(() => {
+      const plans = document.getElementById('common-plans');
+      plans?.scrollIntoView({ block: 'start' });
+      // Focus follows, so the next Tab starts in the plans, not back at Practice.
+      plans?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [playingThrough]);
+
   const handlePracticeClick = useCallback(() => {
+    if (labPlayThrough) {
+      trackEvent('playthrough_start');
+      openPlayThrough();
+      return;
+    }
     trackEvent('practice_start');
     startPractice();
-  }, [startPractice]);
+  }, [startPractice, labPlayThrough, openPlayThrough]);
 
   const exitPractice = useCallback(() => {
     if (autoPlayTimeoutRef.current) {
@@ -1064,113 +1186,221 @@ const OpeningDetailPage: React.FC = () => {
         />
       </div>
 
+      {/* Desktop: practice's mode bar, across both columns. */}
+      {!isMobile && <div ref={setPracticeBar} className={styles.practiceBar} />}
+
       {/* Two-Column Layout */}
       <div className="two-column-layout">
         {/* Left Column - Position Explorer (45%) */}
         <div className="left-column position-explorer">
-          {/* Interactive Chessboard with immediate navigation */}
-          <div className={`chessboard-section ${styles.boardSectionCompact}`}>
-            <div
-              className="chessboard-container"
-              style={practiceMode ? { touchAction: 'none' } : undefined}
-            >
-              <Chessboard
-                options={{
-                  position: practiceMode ? practiceGame?.fen() : game.fen(),
-                  boardOrientation: practiceMode ? practiceColor : 'white',
-                  allowDragging: practiceMode && isUserTurn() && !isComplete,
-                  dragActivationDistance: 5, // Lower threshold - library v5.2.2+ properly handles tap vs drag on mobile
-                  onPieceDrop: practiceMode ? validateAndHandleMove : undefined,
-                  onSquareClick:
-                    practiceMode && isUserTurn() && !isComplete ? handleSquareClick : undefined,
-                  squareStyle: {
-                    touchAction: practiceMode ? 'none' : 'auto',
-                    userSelect: 'none',
-                    WebkitUserSelect: 'none',
-                  },
-                  squareStyles: highlightSquares,
-                  boardStyle: {
-                    borderRadius: '8px',
-                    touchAction: practiceMode ? 'none' : 'auto',
-                    userSelect: 'none',
-                    WebkitUserSelect: 'none',
-                  },
-                }}
+          {/* Practice takes the page's own board (experiment, Gate C). */}
+          {playingThrough ? (
+            <Suspense fallback={null}>
+              <PlayThrough
+                key={opening.fen}
+                name={opening.name}
+                family={opening.family_id}
+                fen={opening.fen}
+                moves={getMovesList()}
+                band={myLevel}
+                onBandChange={(next) => saveMyLevel(next, 'detail')}
+                onClose={closePlayThrough}
+                panelSlot={isMobile ? null : practiceSlot}
+                barSlot={isMobile ? null : practiceBar}
+                onPlans={commonPlans.length > 0 ? readPlans : undefined}
+                next={nextLine}
+                initialSide={
+                  locationState.playThroughSide === 'white' ||
+                  locationState.playThroughSide === 'black'
+                    ? locationState.playThroughSide
+                    : pickedSide?.fen === opening.fen
+                      ? pickedSide.side
+                      : undefined
+                }
+                onSideChange={(side) => setPickedSide({ fen: opening.fen, side })}
               />
-            </div>
+            </Suspense>
+          ) : (
+            /* Interactive Chessboard with immediate navigation */
+            <div className={`chessboard-section ${styles.boardSectionCompact}`}>
+              <div
+                className="chessboard-container"
+                style={practiceMode ? { touchAction: 'none' } : undefined}
+              >
+                <Chessboard
+                  options={{
+                    position: practiceMode ? practiceGame?.fen() : game.fen(),
+                    boardOrientation: practiceMode ? practiceColor : 'white',
+                    allowDragging: practiceMode && isUserTurn() && !isComplete,
+                    dragActivationDistance: 5, // Lower threshold - library v5.2.2+ properly handles tap vs drag on mobile
+                    onPieceDrop: practiceMode ? validateAndHandleMove : undefined,
+                    onSquareClick:
+                      practiceMode && isUserTurn() && !isComplete ? handleSquareClick : undefined,
+                    squareStyle: {
+                      touchAction: practiceMode ? 'none' : 'auto',
+                      userSelect: 'none',
+                      WebkitUserSelect: 'none',
+                    },
+                    squareStyles: highlightSquares,
+                    boardStyle: {
+                      borderRadius: '8px',
+                      touchAction: practiceMode ? 'none' : 'auto',
+                      userSelect: 'none',
+                      WebkitUserSelect: 'none',
+                    },
+                  }}
+                />
+              </div>
 
-            {/* Practice Mode Controls */}
-            {practiceMode ? (
-              <>
-                {/* Desktop controls — hidden on mobile via CSS */}
-                <div className={`${practiceStyles.controls} ${practiceStyles.desktopOnly}`}>
-                  <div className={practiceStyles.row}>
-                    <div className={practiceStyles.colorToggle}>
-                      <span className={practiceStyles.label}>Playing as:</span>
-                      <div className={practiceStyles.pillGroup}>
-                        <button
-                          className={`${practiceStyles.colorBtn} ${practiceColor === 'white' ? practiceStyles.colorBtnActive : ''}`}
-                          aria-pressed={practiceColor === 'white'}
-                          onClick={() => {
-                            setPracticeColor('white');
-                            if (practiceMode) startPractice();
-                          }}
-                          disabled={isComplete}
-                        >
-                          White
-                        </button>
-                        <button
-                          className={`${practiceStyles.colorBtn} ${practiceColor === 'black' ? practiceStyles.colorBtnActive : ''}`}
-                          aria-pressed={practiceColor === 'black'}
-                          onClick={() => {
-                            setPracticeColor('black');
-                            if (practiceMode) {
-                              const newGame = new Chess();
-                              const movesArray =
-                                activePracticeLine.length > 0 ? activePracticeLine : getMovesList();
-                              if (movesArray.length > 0) {
-                                const move = newGame.move(movesArray[0]);
-                                if (move) {
-                                  setPracticeGame(new Chess(newGame.fen()));
-                                  setPracticeIndex(1);
-                                  setIncorrectAttempts(0);
-                                  setShowHint(false);
-                                  setHighlightSquares({});
-                                  setIsComplete(false);
+              {/* Practice Mode Controls */}
+              {practiceMode ? (
+                <>
+                  {/* Desktop controls — hidden on mobile via CSS */}
+                  <div className={`${practiceStyles.controls} ${practiceStyles.desktopOnly}`}>
+                    <div className={practiceStyles.row}>
+                      <div className={practiceStyles.colorToggle}>
+                        <span className={practiceStyles.label}>Playing as:</span>
+                        <div className={practiceStyles.pillGroup}>
+                          <button
+                            className={`${practiceStyles.colorBtn} ${practiceColor === 'white' ? practiceStyles.colorBtnActive : ''}`}
+                            aria-pressed={practiceColor === 'white'}
+                            onClick={() => {
+                              setPracticeColor('white');
+                              if (practiceMode) startPractice();
+                            }}
+                            disabled={isComplete}
+                          >
+                            White
+                          </button>
+                          <button
+                            className={`${practiceStyles.colorBtn} ${practiceColor === 'black' ? practiceStyles.colorBtnActive : ''}`}
+                            aria-pressed={practiceColor === 'black'}
+                            onClick={() => {
+                              setPracticeColor('black');
+                              if (practiceMode) {
+                                const newGame = new Chess();
+                                const movesArray =
+                                  activePracticeLine.length > 0
+                                    ? activePracticeLine
+                                    : getMovesList();
+                                if (movesArray.length > 0) {
+                                  const move = newGame.move(movesArray[0]);
+                                  if (move) {
+                                    setPracticeGame(new Chess(newGame.fen()));
+                                    setPracticeIndex(1);
+                                    setIncorrectAttempts(0);
+                                    setShowHint(false);
+                                    setHighlightSquares({});
+                                    setIsComplete(false);
+                                  }
                                 }
                               }
-                            }
-                          }}
-                          disabled={isComplete}
+                            }}
+                            disabled={isComplete}
+                          >
+                            Black
+                          </button>
+                        </div>
+                      </div>
+
+                      <div className={practiceStyles.progress}>
+                        {isComplete ? (
+                          <span className={practiceStyles.complete}>Complete!</span>
+                        ) : (
+                          <span className={practiceStyles.counter}>
+                            Move {Math.floor(practiceIndex / 2) + 1} of{' '}
+                            {Math.ceil(activePracticeLine.length / 2)}
+                            {activePracticeLine.length > getMovesList().length && (
+                              <span
+                                className={practiceStyles.extensionTag}
+                                title="The named line is extended with the most popular book continuation"
+                              >
+                                incl. book continuation
+                              </span>
+                            )}
+                          </span>
+                        )}
+                      </div>
+
+                      <div className={practiceStyles.actions}>
+                        {!isComplete && !showHint && (
+                          <button
+                            className={`${practiceStyles.btn} ${practiceStyles.hintBtn}`}
+                            onClick={showHintHighlight}
+                            title="Show which piece to move"
+                          >
+                            Hint
+                          </button>
+                        )}
+                        <button
+                          className={`${practiceStyles.btn} ${practiceStyles.exitBtn}`}
+                          onClick={handleExitClick}
                         >
-                          Black
+                          Exit
                         </button>
                       </div>
                     </div>
+                  </div>
 
-                    <div className={practiceStyles.progress}>
+                  {/* Mobile bottom bar — shown only on mobile via CSS */}
+                  <div className={practiceStyles.mobileBar}>
+                    <div className={practiceStyles.mobilePillGroup}>
+                      <button
+                        className={`${practiceStyles.mobileColorBtn} ${practiceColor === 'white' ? practiceStyles.mobileColorBtnActive : ''}`}
+                        aria-pressed={practiceColor === 'white'}
+                        onClick={() => {
+                          setPracticeColor('white');
+                          if (practiceMode) startPractice();
+                        }}
+                        disabled={isComplete}
+                        title="Play as White"
+                      >
+                        W
+                      </button>
+                      <button
+                        className={`${practiceStyles.mobileColorBtn} ${practiceColor === 'black' ? practiceStyles.mobileColorBtnActive : ''}`}
+                        aria-pressed={practiceColor === 'black'}
+                        onClick={() => {
+                          setPracticeColor('black');
+                          if (practiceMode) {
+                            const newGame = new Chess();
+                            const movesArray =
+                              activePracticeLine.length > 0 ? activePracticeLine : getMovesList();
+                            if (movesArray.length > 0) {
+                              const move = newGame.move(movesArray[0]);
+                              if (move) {
+                                setPracticeGame(new Chess(newGame.fen()));
+                                setPracticeIndex(1);
+                                setIncorrectAttempts(0);
+                                setShowHint(false);
+                                setHighlightSquares({});
+                                setIsComplete(false);
+                              }
+                            }
+                          }
+                        }}
+                        disabled={isComplete}
+                        title="Play as Black"
+                      >
+                        B
+                      </button>
+                    </div>
+
+                    <div className={practiceStyles.mobileProgress}>
                       {isComplete ? (
-                        <span className={practiceStyles.complete}>Complete!</span>
+                        <span className={practiceStyles.mobileComplete}>Complete!</span>
                       ) : (
-                        <span className={practiceStyles.counter}>
-                          Move {Math.floor(practiceIndex / 2) + 1} of{' '}
+                        <span className={practiceStyles.mobileCounter}>
+                          Move {Math.floor(practiceIndex / 2) + 1}/
                           {Math.ceil(activePracticeLine.length / 2)}
-                          {activePracticeLine.length > getMovesList().length && (
-                            <span
-                              className={practiceStyles.extensionTag}
-                              title="The named line is extended with the most popular book continuation"
-                            >
-                              incl. book continuation
-                            </span>
-                          )}
                         </span>
                       )}
                     </div>
 
-                    <div className={practiceStyles.actions}>
+                    <div className={practiceStyles.mobileActions}>
                       {!isComplete && !showHint && (
                         <button
-                          className={`${practiceStyles.btn} ${practiceStyles.hintBtn}`}
+                          className={`${practiceStyles.mobileBtn} ${practiceStyles.mobileHintBtn}`}
                           onClick={showHintHighlight}
                           title="Show which piece to move"
                         >
@@ -1178,252 +1408,184 @@ const OpeningDetailPage: React.FC = () => {
                         </button>
                       )}
                       <button
-                        className={`${practiceStyles.btn} ${practiceStyles.exitBtn}`}
+                        className={`${practiceStyles.mobileBtn} ${practiceStyles.mobileExitBtn}`}
                         onClick={handleExitClick}
+                        title="Exit practice mode"
                       >
                         Exit
                       </button>
                     </div>
                   </div>
-                </div>
-
-                {/* Mobile bottom bar — shown only on mobile via CSS */}
-                <div className={practiceStyles.mobileBar}>
-                  <div className={practiceStyles.mobilePillGroup}>
-                    <button
-                      className={`${practiceStyles.mobileColorBtn} ${practiceColor === 'white' ? practiceStyles.mobileColorBtnActive : ''}`}
-                      aria-pressed={practiceColor === 'white'}
-                      onClick={() => {
-                        setPracticeColor('white');
-                        if (practiceMode) startPractice();
-                      }}
-                      disabled={isComplete}
-                      title="Play as White"
-                    >
-                      W
-                    </button>
-                    <button
-                      className={`${practiceStyles.mobileColorBtn} ${practiceColor === 'black' ? practiceStyles.mobileColorBtnActive : ''}`}
-                      aria-pressed={practiceColor === 'black'}
-                      onClick={() => {
-                        setPracticeColor('black');
-                        if (practiceMode) {
-                          const newGame = new Chess();
-                          const movesArray =
-                            activePracticeLine.length > 0 ? activePracticeLine : getMovesList();
-                          if (movesArray.length > 0) {
-                            const move = newGame.move(movesArray[0]);
-                            if (move) {
-                              setPracticeGame(new Chess(newGame.fen()));
-                              setPracticeIndex(1);
-                              setIncorrectAttempts(0);
-                              setShowHint(false);
-                              setHighlightSquares({});
-                              setIsComplete(false);
-                            }
-                          }
-                        }
-                      }}
-                      disabled={isComplete}
-                      title="Play as Black"
-                    >
-                      B
-                    </button>
-                  </div>
-
-                  <div className={practiceStyles.mobileProgress}>
-                    {isComplete ? (
-                      <span className={practiceStyles.mobileComplete}>Complete!</span>
-                    ) : (
-                      <span className={practiceStyles.mobileCounter}>
-                        Move {Math.floor(practiceIndex / 2) + 1}/
-                        {Math.ceil(activePracticeLine.length / 2)}
-                      </span>
-                    )}
-                  </div>
-
-                  <div className={practiceStyles.mobileActions}>
-                    {!isComplete && !showHint && (
-                      <button
-                        className={`${practiceStyles.mobileBtn} ${practiceStyles.mobileHintBtn}`}
-                        onClick={showHintHighlight}
-                        title="Show which piece to move"
-                      >
-                        Hint
-                      </button>
-                    )}
-                    <button
-                      className={`${practiceStyles.mobileBtn} ${practiceStyles.mobileExitBtn}`}
-                      onClick={handleExitClick}
-                      title="Exit practice mode"
-                    >
-                      Exit
-                    </button>
-                  </div>
-                </div>
-              </>
-            ) : isMobile ? (
-              /* Mobile (design 2a): a compact control row (nav chevrons,
+                </>
+              ) : isMobile ? (
+                /* Mobile (design 2a): a compact control row (nav chevrons,
                  Practice, "…" position sheet) above a full-width move row —
                  a horizontal carousel by default, expandable to the whole
                  line so long openings can be read at a glance. */
-              <div className={styles.mobileBoardControls}>
-                <div className={styles.mobileControls}>
+                <div className={styles.mobileBoardControls}>
+                  <div className={styles.mobileControls}>
+                    <button
+                      onClick={() => goToMove(0)}
+                      className={styles.mobileNavBtn}
+                      disabled={currentMoveIndex === 0}
+                      title="Go to start"
+                    >
+                      <ChevronsLeft size={18} />
+                    </button>
+                    <button
+                      onClick={previousMove}
+                      className={styles.mobileNavBtn}
+                      disabled={currentMoveIndex === 0}
+                      title="Previous move"
+                    >
+                      <ChevronLeft size={18} />
+                    </button>
+                    <button
+                      onClick={nextMove}
+                      className={styles.mobileNavBtn}
+                      disabled={currentMoveIndex >= getMovesList().length}
+                      title="Next move"
+                    >
+                      <ChevronRight size={18} />
+                    </button>
+                    <button
+                      className={styles.mobilePracticeBtn}
+                      onClick={handlePracticeClick}
+                      data-practice-button
+                      title="Practise this opening"
+                    >
+                      <Play size={12} />
+                      Practice
+                    </button>
+                    <button
+                      className={styles.mobileNavBtn}
+                      onClick={() => setPositionSheetOpen(true)}
+                      aria-label="Position tools"
+                      title="Position tools"
+                    >
+                      <MoreHorizontal size={16} />
+                    </button>
+                  </div>
+                  {getMovesList().length > 0 && (
+                    <div className={styles.mobileMoveRow}>
+                      {moveListExpanded ? (
+                        <div className={styles.moveListExpanded}>{renderMoveNodes()}</div>
+                      ) : (
+                        renderMoveStrip(true)
+                      )}
+                      {(moveStripOverflows || moveListExpanded) && (
+                        <button
+                          className={styles.moveExpandBtn}
+                          onClick={() => setMoveListExpanded((v) => !v)}
+                          aria-expanded={moveListExpanded}
+                          aria-label={moveListExpanded ? 'Collapse move list' : 'Show full line'}
+                          title={moveListExpanded ? 'Collapse moves' : 'Show full line'}
+                        >
+                          <ChevronDown
+                            size={18}
+                            className={`${styles.moveExpandChevron} ${moveListExpanded ? styles.moveExpandChevronOpen : ''}`}
+                          />
+                        </button>
+                      )}
+                    </div>
+                  )}
+                </div>
+              ) : (
+                /* Navigation Controls - Shown when not in practice mode */
+                <div className="chessboard-navigation">
                   <button
                     onClick={() => goToMove(0)}
-                    className={styles.mobileNavBtn}
+                    className="chessboard-nav-btn"
                     disabled={currentMoveIndex === 0}
                     title="Go to start"
                   >
-                    <ChevronsLeft size={18} />
+                    <ChevronsLeft size={20} />
                   </button>
                   <button
                     onClick={previousMove}
-                    className={styles.mobileNavBtn}
+                    className="chessboard-nav-btn"
                     disabled={currentMoveIndex === 0}
                     title="Previous move"
                   >
-                    <ChevronLeft size={18} />
+                    <ChevronLeft size={20} />
                   </button>
                   <button
                     onClick={nextMove}
-                    className={styles.mobileNavBtn}
+                    className="chessboard-nav-btn"
                     disabled={currentMoveIndex >= getMovesList().length}
                     title="Next move"
                   >
-                    <ChevronRight size={18} />
+                    <ChevronRight size={20} />
                   </button>
                   <button
-                    className={styles.mobilePracticeBtn}
+                    onClick={() => goToMove(getMovesList().length)}
+                    className="chessboard-nav-btn"
+                    disabled={currentMoveIndex >= getMovesList().length}
+                    title="Go to end"
+                  >
+                    <ChevronsRight size={20} />
+                  </button>
+                  <button
+                    className="chessboard-nav-btn practice-toggle-btn"
                     onClick={handlePracticeClick}
+                    data-practice-button
                     title="Practise this opening"
                   >
-                    <Play size={12} />
+                    <Play size={14} />
                     Practice
                   </button>
-                  <button
-                    className={styles.mobileNavBtn}
-                    onClick={() => setPositionSheetOpen(true)}
-                    aria-label="Position tools"
-                    title="Position tools"
-                  >
-                    <MoreHorizontal size={16} />
-                  </button>
                 </div>
-                {getMovesList().length > 0 && (
-                  <div className={styles.mobileMoveRow}>
-                    {moveListExpanded ? (
-                      <div className={styles.moveListExpanded}>{renderMoveNodes()}</div>
-                    ) : (
-                      renderMoveStrip(true)
-                    )}
-                    {(moveStripOverflows || moveListExpanded) && (
-                      <button
-                        className={styles.moveExpandBtn}
-                        onClick={() => setMoveListExpanded((v) => !v)}
-                        aria-expanded={moveListExpanded}
-                        aria-label={moveListExpanded ? 'Collapse move list' : 'Show full line'}
-                        title={moveListExpanded ? 'Collapse moves' : 'Show full line'}
-                      >
-                        <ChevronDown
-                          size={18}
-                          className={`${styles.moveExpandChevron} ${moveListExpanded ? styles.moveExpandChevronOpen : ''}`}
-                        />
-                      </button>
-                    )}
+              )}
+
+              {/* Move Strip - position scrubber (desktop; mobile inlines it above) */}
+              {!practiceMode && !isMobile && renderMoveStrip()}
+
+              {/* FEN Utilities - desktop only; mobile moves these into the position sheet */}
+              {!practiceMode && !isMobile && (
+                <div className="chessboard-fen-utilities">
+                  <label className="fen-utilities-label">Position (FEN)</label>
+                  <div className="fen-display">
+                    <input type="text" value={game.fen()} readOnly className="fen-input" />
+                    <button
+                      onClick={async () => {
+                        try {
+                          await navigator.clipboard.writeText(game.fen());
+                          setFenCopied(true);
+                          window.setTimeout(() => setFenCopied(false), 1500);
+                        } catch {
+                          // Clipboard can be unavailable; the FEN stays selectable in the field.
+                        }
+                      }}
+                      className="copy-btn"
+                    >
+                      {fenCopied ? 'Copied' : 'Copy'}
+                    </button>
+                    <a
+                      href={`https://lichess.org/analysis/${game.fen()}`}
+                      aria-label="Open this position on Lichess (new tab)"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="analyze-btn"
+                    >
+                      Lichess
+                      <ExternalLink size={12} aria-hidden="true" />
+                    </a>
                   </div>
-                )}
-              </div>
-            ) : (
-              /* Navigation Controls - Shown when not in practice mode */
-              <div className="chessboard-navigation">
-                <button
-                  onClick={() => goToMove(0)}
-                  className="chessboard-nav-btn"
-                  disabled={currentMoveIndex === 0}
-                  title="Go to start"
-                >
-                  <ChevronsLeft size={20} />
-                </button>
-                <button
-                  onClick={previousMove}
-                  className="chessboard-nav-btn"
-                  disabled={currentMoveIndex === 0}
-                  title="Previous move"
-                >
-                  <ChevronLeft size={20} />
-                </button>
-                <button
-                  onClick={nextMove}
-                  className="chessboard-nav-btn"
-                  disabled={currentMoveIndex >= getMovesList().length}
-                  title="Next move"
-                >
-                  <ChevronRight size={20} />
-                </button>
-                <button
-                  onClick={() => goToMove(getMovesList().length)}
-                  className="chessboard-nav-btn"
-                  disabled={currentMoveIndex >= getMovesList().length}
-                  title="Go to end"
-                >
-                  <ChevronsRight size={20} />
-                </button>
-                <button
-                  className="chessboard-nav-btn practice-toggle-btn"
-                  onClick={handlePracticeClick}
-                  title="Practise this opening"
-                >
-                  <Play size={14} />
-                  Practice
-                </button>
-              </div>
-            )}
-
-            {/* Move Strip - position scrubber (desktop; mobile inlines it above) */}
-            {!practiceMode && !isMobile && renderMoveStrip()}
-
-            {/* FEN Utilities - desktop only; mobile moves these into the position sheet */}
-            {!practiceMode && !isMobile && (
-              <div className="chessboard-fen-utilities">
-                <label className="fen-utilities-label">Position (FEN)</label>
-                <div className="fen-display">
-                  <input type="text" value={game.fen()} readOnly className="fen-input" />
-                  <button
-                    onClick={async () => {
-                      try {
-                        await navigator.clipboard.writeText(game.fen());
-                        setFenCopied(true);
-                        window.setTimeout(() => setFenCopied(false), 1500);
-                      } catch {
-                        // Clipboard can be unavailable; the FEN stays selectable in the field.
-                      }
-                    }}
-                    className="copy-btn"
-                  >
-                    {fenCopied ? 'Copied' : 'Copy'}
-                  </button>
-                  <a
-                    href={`https://lichess.org/analysis/${game.fen()}`}
-                    aria-label="Open this position on Lichess (new tab)"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="analyze-btn"
-                  >
-                    Lichess
-                    <ExternalLink size={12} aria-hidden="true" />
-                  </a>
                 </div>
-              </div>
-            )}
-          </div>
+              )}
+            </div>
+          )}
         </div>
 
         {isMobile ? (
           /* Mobile (design 2a): overview under the board, then the one data
              surface, master games, plans and resources in a single stack */
           <div className={styles.mobileStack}>
-            {opening?.eco && (
+            {/* While practising, the stack under the practice card starts at the
+                videos: Overview read as part of the practice, and Common plans'
+                diagram put a second board under the practice board (design
+                pass, round 2 night 1). */}
+            {opening?.eco && !playingThrough && (
               <div className={styles.mobileSection}>
                 <h2 className={styles.mobileSectionHeading}>Overview</h2>
                 <div className={styles.mobileOverview}>
@@ -1447,15 +1609,19 @@ const OpeningDetailPage: React.FC = () => {
               </div>
             )}
 
-            <MobileDataSurface
-              fen={opening.fen}
-              band={band}
-              onBandChange={setBand}
-              popularityStats={popularityStats}
-              explorer={explorerQuery}
-              parentExplorer={parentExplorer}
-              treeData={treeData}
-            />
+            {/* While practising, the explorer would describe the page's position,
+                not the one on the practice board (as on desktop). */}
+            {!playingThrough && (
+              <MobileDataSurface
+                fen={opening.fen}
+                band={band}
+                onBandChange={setBand}
+                popularityStats={popularityStats}
+                explorer={explorerQuery}
+                parentExplorer={parentExplorer}
+                treeData={treeData}
+              />
+            )}
 
             {/* Straight after the explorer surface, because this is more of the
                 same thing: who played the position and how it went. What follows
@@ -1475,10 +1641,14 @@ const OpeningDetailPage: React.FC = () => {
                 §3.2 of docs/superpowers/specs/2026-07-27-ux-review-implementation-design.md
                 before moving it back, and the order guard in
                 pages/__tests__/mobile-stack-order.test.tsx. */}
-            <MasterGamesCard fen={opening.fen} variant="accordion" />
+            {!playingThrough && <MasterGamesCard fen={opening.fen} variant="accordion" />}
 
-            {commonPlans.length > 0 && (
-              <div className={styles.mobileSection}>
+            {commonPlans.length > 0 && !playingThrough && (
+              <div
+                className={`${styles.mobileSection} ${styles.plansAnchor}`}
+                id="common-plans"
+                tabIndex={-1}
+              >
                 <h2 className={styles.mobileSectionHeading}>Common plans</h2>
                 <PlansWithDiagram
                   fen={opening.fen}
@@ -1504,26 +1674,33 @@ const OpeningDetailPage: React.FC = () => {
              the level filter and everything it governs, then master games
              outside that border because the filter does not reach them. */
           <div className={`right-column ${styles.rightColumn}`}>
-            {/* Overview — about this opening */}
-            {opening?.eco && (
-              <div className={styles.overviewCard}>
-                <h2 className={styles.overviewLabel}>Overview</h2>
-                <p className={styles.overviewText}>{overviewText}</p>
-              </div>
+            {/* While practising, the steps take this column: the explorer below
+                would describe the page's position, not the one on the board. */}
+            <div ref={setPracticeSlot} />
+            {!playingThrough && (
+              <>
+                {/* Overview — about this opening */}
+                {opening?.eco && (
+                  <div className={styles.overviewCard}>
+                    <h2 className={styles.overviewLabel}>Overview</h2>
+                    <p className={styles.overviewText}>{overviewText}</p>
+                  </div>
+                )}
+
+                <ExplorerCard
+                  fen={opening.fen}
+                  band={band}
+                  onBandChange={setBand}
+                  popularityStats={popularityStats}
+                  explorer={explorerQuery}
+                  parentExplorer={parentExplorer}
+                  treeData={treeData}
+                  treeLoading={treeLoading}
+                />
+
+                <MasterGamesCard fen={opening.fen} />
+              </>
             )}
-
-            <ExplorerCard
-              fen={opening.fen}
-              band={band}
-              onBandChange={setBand}
-              popularityStats={popularityStats}
-              explorer={explorerQuery}
-              parentExplorer={parentExplorer}
-              treeData={treeData}
-              treeLoading={treeLoading}
-            />
-
-            <MasterGamesCard fen={opening.fen} />
           </div>
         )}
       </div>
@@ -1542,11 +1719,17 @@ const OpeningDetailPage: React.FC = () => {
 
       {/* Full-width sections below two-column layout (desktop only — the
           mobile stack renders plans + resources itself) */}
-      {!isMobile && (
+      {/* While practising, the page below steps aside on desktop as it does on a
+          phone, so the practice reads as a mode (owner feedback, #249). */}
+      {!isMobile && !playingThrough && (
         <div className={styles.fullWidthSections}>
           {/* Plans */}
           {commonPlans.length > 0 && (
-            <div className={styles.stackedSection}>
+            <div
+              className={`${styles.stackedSection} ${styles.plansAnchor}`}
+              id="common-plans"
+              tabIndex={-1}
+            >
               {/* The diagram stays beside the plans while they scroll, because
                   by now the main board is off screen (#228). */}
               <PlansWithDiagram

@@ -1,0 +1,1333 @@
+import React, { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { Chess, type Square } from 'chess.js';
+import { Chessboard } from 'react-chessboard';
+import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
+import { trackEvent } from '../../lib/analytics';
+import { useAudio } from '../../hooks/useAudio';
+import styles from './PlayThrough.module.css';
+import { defaultSide } from './blackFamilies';
+
+/**
+ * Gate B prototype (experiment, unlinked): watch the line with pauses where
+ * your opponents split at your level, play it from memory, then solve Lichess
+ * puzzles (CC0) from games in the same variation. Reached only through
+ * `?lab=playthrough` on an opening page, where it takes the page's board: the
+ * steps sit under the board on a phone, and in `panelSlot` (the page's right
+ * column) on desktop.
+ */
+
+export type Side = 'white' | 'black';
+type LineBands = { fen: string; bands: Record<string, ExplorerResult | null> | null };
+type Puzzle = { id: string; fen: string; moves: string[]; rating: number };
+type TestSet = {
+  puzzles: Record<Side, Puzzle[]>;
+  surprises: { side: Side; items: Branch[] } | null;
+};
+type Stage = 'watch' | 'memory' | 'branches' | 'puzzles' | 'done';
+// A common opponent move off the line at 1400, and the learner's reply (most played at 1400 and
+// within 50 cp of Stockfish's best). Found: the reply, `common` (other replies in 10%+ of games
+// that the engine accepts) or `top` (within 15 cp of the engine's best). `ok`: within 50 cp.
+type Branch = {
+  ply: number;
+  dev: string;
+  devShare: number;
+  reply: string;
+  replyShare: number;
+  common: string[];
+  top: string[];
+  ok: string[];
+};
+
+// One file per level (night 12): puzzles rated for the level, branches with that level's shares.
+const FILE_LEVELS = ['u1400', '1400', '1800', '2200'];
+const PICKABLE = BANDS.filter((b) => FILE_LEVELS.includes(b.id));
+const STEP_MS = 900;
+// The test's puzzles; the server sends more, from other levels, to drill on after.
+const TEST_PUZZLES = 3;
+// --color-annotation (simplified.css): react-chessboard draws arrows in SVG and
+// needs a colour value, not a var().
+const ANSWER_COLOUR = '#9bb26a';
+const MIN_GAMES = 500;
+const TOP_SPLIT = 0.6;
+const SECOND_SPLIT = 0.2;
+
+interface Props {
+  name: string;
+  /** The opening's family id, for the side when the name doesn't say. */
+  family?: string;
+  fen: string;
+  moves: string[];
+  band: BandId | null;
+  onBandChange?: (band: BandId) => void;
+  onClose: () => void;
+  /** The most played named line from here, offered when the session ends. */
+  next?: { name: string; move: string; onGo: (side: Side) => void } | null;
+  /** The side carried over from the previous line's session, if any. */
+  initialSide?: Side;
+  /** Told when the learner switches sides, so reopening keeps the choice. */
+  onSideChange?: (side: Side) => void;
+  /** Where the steps go instead of under the board: the page's right column on desktop. */
+  panelSlot?: HTMLElement | null;
+  /** Where the mode bar goes: across the page's two columns on desktop. */
+  barSlot?: HTMLElement | null;
+  /** Back to the page's plans for the line, from the finish. */
+  onPlans?: () => void;
+}
+
+interface MoveRow {
+  san: string;
+  share: number;
+  wins: number;
+}
+
+function rows(result: ExplorerResult | null | undefined, mover: Side, line?: string): MoveRow[] {
+  if (!result || result.totalGames < MIN_GAMES) return [];
+  const all = result.moves.map((m) => ({
+    san: m.san,
+    share: m.games / result.totalGames,
+    wins: mover === 'white' ? m.whitePct : m.blackPct,
+  }));
+  const top = all.slice(0, 3);
+  const mine = line ? all.find((r) => r.san === line) : undefined;
+  return mine && !top.includes(mine) ? [...top, mine] : top;
+}
+
+function isSplit(r: MoveRow[]): boolean {
+  return r.length > 1 && r[0].share < TOP_SPLIT && r[1].share > SECOND_SPLIT;
+}
+
+function lastSquares(before: string, san: string): string {
+  const m = new Chess(before).move(san);
+  return m.from + m.to;
+}
+
+/** The variation Lichess tags its puzzles with: the name's first part after the family. */
+function variationOf(name: string): string {
+  const [family, rest] = name.split(': ');
+  return rest ? rest.split(',')[0] : family;
+}
+
+const pct = (x: number) => `${Math.round(x * 100)}%`;
+const sideName = (s: Side) => (s === 'white' ? 'White' : 'Black');
+
+function Bars({ data, line, mover }: { data: MoveRow[]; line?: string; mover: Side }) {
+  return (
+    <ul className={styles.bars}>
+      {data.map((r) => (
+        <li key={r.san} className={r.san === line ? styles.barLine : undefined}>
+          <span className={styles.san}>{r.san}</span>
+          <span className={styles.track}>
+            <span className={styles.fill} style={{ width: pct(r.share) }} />
+          </span>
+          <span className={styles.num}>{pct(r.share)}</span>
+          <span className={styles.wins}>
+            {sideName(mover)} wins {Math.round(r.wins)}%
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export default function PlayThrough({
+  name,
+  family,
+  fen,
+  moves: movesProp,
+  band,
+  onBandChange,
+  onClose,
+  next,
+  initialSide,
+  onSideChange,
+  panelSlot = null,
+  barSlot = null,
+  onPlans,
+}: Props) {
+  // The page passes a new array on every render: keyed on the moves themselves,
+  // so a re-render neither refetches the line nor restarts Watch (night 14 review).
+  const movesKey = movesProp.join(' ');
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const moves = useMemo(() => movesProp, [movesKey]);
+  // Masters has no level files of its own: it gets Expert's (night 12 critic).
+  const level = band === 'masters' ? '2200' : (band ?? '1400');
+  // 'all' has no file of its own: its puzzles are Intermediate's, and it gets no branches,
+  // whose shares belong to one level.
+  const fileLevel = FILE_LEVELS.includes(level) ? level : '1400';
+  const levelInfo = BANDS.find((b) => b.id === level);
+  const levelText = levelInfo
+    ? `${levelInfo.label}${levelInfo.range && level !== 'all' ? ` (${levelInfo.range})` : ''}`
+    : level;
+
+  const [side, setSide] = useState<Side>(() => initialSide ?? defaultSide(name, family));
+  const fens = useMemo(() => {
+    const g = new Chess();
+    const out = [g.fen()];
+    for (const san of moves) {
+      g.move(san);
+      out.push(g.fen());
+    }
+    return out;
+  }, [moves]);
+
+  const [bands, setBands] = useState<LineBands[] | null>(null);
+  useEffect(() => {
+    let alive = true;
+    fetch(`/api/openings/line-bands?fens=${encodeURIComponent(fens.join('|'))}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((body) => alive && setBands(body?.data ?? []))
+      .catch(() => alive && setBands([]));
+    return () => {
+      alive = false;
+    };
+  }, [fens]);
+
+  const moverAt = (i: number): Side => (fens[i].split(' ')[1] === 'w' ? 'white' : 'black');
+  const rowsAt = (i: number) => rows(bands?.[i]?.bands?.[level], moverAt(i), moves[i]);
+
+  // Pauses: before an opponent's move where the opponents split, and the end.
+  const pauses = useMemo(() => {
+    const set = new Set<number>();
+    if (!bands) return set;
+    moves.forEach((_, i) => {
+      if (moverAt(i) !== side && isSplit(rowsAt(i))) set.add(i);
+    });
+    return set;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [bands, side, level, moves]);
+
+  const [stage, setStage] = useState<Stage>('watch');
+  // Its own events: practice_complete means "played the line once", and a
+  // play-through finishes only after the test (Gate C plan).
+  // Each step reached, so the last one a learner sends is where they stopped: a
+  // closed tab sends no abandon (research/06). Watch at open is playthrough_start;
+  // after the finish, drilling on is playthrough_more, not more steps. Keyed on
+  // the previous stage, so StrictMode's second effect run sends nothing.
+  const completed = useRef(false);
+  const prevStage = useRef<Stage>(stage);
+  useEffect(() => {
+    if (prevStage.current === stage) return;
+    prevStage.current = stage;
+    if (!completed.current) trackEvent('playthrough_step', { stage });
+  }, [stage]);
+  // Once per session: drilling more puzzles reaches 'done' again, and a close
+  // after that is not an abandon (code review, night 1).
+  useEffect(() => {
+    if (stage !== 'done' || completed.current) return;
+    completed.current = true;
+    trackEvent('playthrough_complete', { moves: moves.length });
+  }, [stage, moves.length]);
+  // Abandon is sent when the dialog goes away before the end, however it goes:
+  // ×, Escape, or the phone's Back button (which unmounts it without close()).
+  const stageRef = useRef(stage);
+  stageRef.current = stage;
+  const closing = useRef(false);
+  const close = () => {
+    if (closing.current) return; // a double tap before Back's popstate lands
+    closing.current = true;
+    onClose();
+  };
+
+  // On the page: focus moves to the steps panel (without a scroll jump; Tab then
+  // reaches its buttons before the board's 32 pieces),
+  // Escape closes, and a phone's tab bar steps aside while practising
+  // (BottomTabBar.module.css) so it does not cover the step's button.
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLElement>(null);
+  const closeRef = useRef(close);
+  closeRef.current = close;
+  useEffect(() => {
+    (panelRef.current ?? dialogRef.current)?.focus({ preventScroll: true });
+    document.body.setAttribute('data-practising', '');
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      // Escape in a field elsewhere on the page (the header's search) is that
+      // field's, not practice's.
+      const t = e.target as HTMLElement | null;
+      const field = t?.closest?.('input, textarea, select, [contenteditable="true"]');
+      if (field && !dialogRef.current?.contains(field) && !panelRef.current?.contains(field))
+        return;
+      closeRef.current();
+    };
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.body.removeAttribute('data-practising');
+      if (!completed.current) {
+        trackEvent('playthrough_abandon', { stage: stageRef.current, of: moves.length });
+      }
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // ── Watch ──
+  const [ply, setPly] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  const [paused, setPaused] = useState<number | null>(null);
+  useEffect(() => {
+    if (!playing || stage !== 'watch') return;
+    if (ply >= moves.length) {
+      setPlaying(false);
+      setPaused(moves.length);
+      return;
+    }
+    if (pauses.has(ply) && paused !== ply) {
+      setPlaying(false);
+      setPaused(ply);
+      return;
+    }
+    const t = setTimeout(() => {
+      setPaused(null);
+      setPly((p) => p + 1);
+    }, STEP_MS);
+    return () => clearTimeout(t);
+  }, [playing, ply, pauses, paused, moves.length, stage]);
+
+  const resume = () => {
+    setPaused(ply); // mark this pause as seen
+    setPlaying(true);
+  };
+  const restartWatch = () => {
+    setPly(0);
+    setPaused(null);
+    setPlaying(true);
+  };
+
+  // ── Memory ──
+  // The learner's moves come in parts of two (a lone last move joins the part before). A part
+  // with a miss repeats from its start until it is played clean; if any part needed that, the
+  // whole line follows once through.
+  const mine = moves.map((_, i) => i).filter((i) => moverAt(i) === side);
+  const parts = useMemo(() => {
+    const out: number[][] = [];
+    for (let i = 0; i < mine.length; i += 2) out.push(mine.slice(i, i + 2));
+    if (out.length > 1 && out[out.length - 1].length === 1) out[out.length - 2].push(out.pop()![0]);
+    return out;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mine.join(',')]);
+  const partOf = (ply: number) => parts.findIndex((p) => p.includes(ply));
+  const [memPly, setMemPly] = useState(0);
+  const [misses, setMisses] = useState(0);
+  const [memNote, setMemNote] = useState<string | null>(null);
+  const [selected, setSelected] = useState<Square | null>(null);
+  const [pass, setPass] = useState<'parts' | 'whole'>('parts');
+  const [partMissed, setPartMissed] = useState(false);
+  const [repeats, setRepeats] = useState(0);
+  const [partsRepeated, setPartsRepeated] = useState<number[]>([]);
+  const [wholeMisses, setWholeMisses] = useState(0);
+  const [rewindTo, setRewindTo] = useState<number | null>(null);
+  // A miss in the once-through sends you back to that part; clean, you go once through again.
+  const [backToWhole, setBackToWhole] = useState(false);
+
+  useEffect(() => {
+    if (stage !== 'memory') return;
+    if (rewindTo !== null) {
+      const t = setTimeout(() => {
+        setMemPly(rewindTo);
+        setRewindTo(null);
+      }, 1200);
+      return () => clearTimeout(t);
+    }
+    if (memPly >= moves.length) return;
+    if (moverAt(memPly) !== side) {
+      const t = setTimeout(() => setMemPly((p) => p + 1), 500);
+      return () => clearTimeout(t);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stage, memPly, side, moves.length, rewindTo]);
+
+  const startMemory = () => {
+    setLearned(false);
+    setStage('memory');
+    setMemPly(0);
+    setMisses(0);
+    setMemNote(null);
+    setSelected(null);
+    setPass('parts');
+    setPartMissed(false);
+    setRepeats(0);
+    setPartsRepeated([]);
+    setWholeMisses(0);
+    setRewindTo(null);
+    setBackToWhole(false);
+  };
+
+  // After a correct move: finish the part (repeat it if it had a miss) or the parts pass.
+  const afterCorrect = (ply: number) => {
+    if (pass === 'whole') return;
+    const k = partOf(ply);
+    const part = parts[k];
+    if (ply !== part[part.length - 1]) return;
+    if (partMissed) {
+      setPartMissed(false);
+      setRepeats((r) => r + 1);
+      setPartsRepeated((ks) => (ks.includes(k) ? ks : [...ks, k]));
+      setMemNote(
+        parts.length > 1
+          ? `Part ${k + 1} again, until it's clean.`
+          : "Once more from the start, until it's clean."
+      );
+      setRewindTo(part[0] - (part[0] > 0 && moverAt(part[0] - 1) !== side ? 1 : 0));
+    } else if (backToWhole) {
+      setBackToWhole(false);
+      setPass('whole');
+      setMemNote('Got it. Now the whole line again, from the top.');
+      setRewindTo(0);
+    } else if (k === parts.length - 1 && repeats > 0 && parts.length > 1) {
+      setPass('whole');
+      setMemNote('Every part is clean. Now the whole line in one go.');
+      setRewindTo(0);
+    }
+  };
+
+  // ── Off the line ──
+  const [branchSet, setBranchSet] = useState<{ side: Side; items: Branch[] } | null>(null);
+  const branches =
+    branchSet && branchSet.side === side && fileLevel === level ? branchSet.items : [];
+  const [bIndex, setBIndex] = useState(0);
+  const [bShown, setBShown] = useState(false);
+  const [bMove, setBMove] = useState<string | null>(null);
+  const [bNote, setBNote] = useState<string | null>(null);
+  const [bMisses, setBMisses] = useState(0);
+  const [bGood, setBGood] = useState(0);
+  const branch = branches[bIndex];
+  const devFen = useMemo(() => {
+    if (!branch) return null;
+    const g = new Chess(fens[branch.ply]);
+    g.move(branch.dev);
+    return g.fen();
+  }, [branch, fens]);
+  const bDone = bMove !== null;
+  useEffect(() => {
+    if (stage !== 'branches' || bShown) return;
+    const t = setTimeout(() => setBShown(true), 900);
+    return () => clearTimeout(t);
+  }, [stage, bShown, bIndex]);
+  const startBranches = () => {
+    setStage('branches');
+    setBIndex(0);
+    setBShown(false);
+    setBMove(null);
+    setBNote(null);
+    setBMisses(0);
+    setBGood(0);
+  };
+  const nextBranch = () => {
+    if (bIndex + 1 >= branches.length) return startPuzzles();
+    setBIndex((i) => i + 1);
+    setBShown(false);
+    setBMove(null);
+    setBNote(null);
+    setBMisses(0);
+  };
+
+  // ── Puzzles ──
+  const [puzzleSet, setPuzzleSet] = useState<Record<Side, Puzzle[]> | null>(null);
+  // A new level after "Start again" fetches that level's test (night 12 critic).
+  useEffect(() => {
+    setPuzzleSet(null);
+    setBranchSet(null);
+  }, [fileLevel]);
+  // The test step for this page, fetched at open: the step list needs to know
+  // whether there is one.
+  useEffect(() => {
+    if (puzzleSet) return;
+    let alive = true;
+    const none = { puzzles: { white: [], black: [] }, surprises: null };
+    fetch(`/api/openings/play-through/${encodeURIComponent(fen)}?level=${fileLevel}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((body: { data?: TestSet } | null) => body?.data ?? none)
+      .catch((): TestSet => none)
+      .then((data) => {
+        if (!alive) return;
+        setPuzzleSet(data.puzzles);
+        setBranchSet(data.surprises ?? { side, items: [] });
+      });
+    return () => {
+      alive = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [puzzleSet, fen, fileLevel]);
+  // Only puzzles the learner's side solves: the test's three, then more on request.
+  const allPuzzles = puzzleSet?.[side] ?? [];
+  const [pLimit, setPLimit] = useState(TEST_PUZZLES);
+  const puzzles = allPuzzles.slice(0, pLimit);
+  const morePuzzles = Math.min(TEST_PUZZLES, allPuzzles.length - puzzles.length);
+  const [pIndex, setPIndex] = useState(0);
+  const [pStep, setPStep] = useState(0); // index into puzzle.moves already played
+  const [pNote, setPNote] = useState<string | null>(null);
+  const [pMisses, setPMisses] = useState(0);
+  // Misses on the move being played: two name it. pMisses counts the whole puzzle.
+  const [pTries, setPTries] = useState(0);
+  const [solved, setSolved] = useState(0);
+  const puzzle = puzzles[pIndex];
+  const puzzleFen = useMemo(() => {
+    if (!puzzle) return null;
+    const g = new Chess(puzzle.fen);
+    for (const uci of puzzle.moves.slice(0, pStep)) {
+      g.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] });
+    }
+    return g.fen();
+  }, [puzzle, pStep]);
+  const puzzleSide: Side | null = puzzle
+    ? new Chess(puzzle.fen).turn() === 'w'
+      ? 'black'
+      : 'white'
+    : null;
+  const puzzleDone = puzzle ? pStep >= puzzle.moves.length : false;
+  // The opponent's last move in a puzzle, for "Right. Black replied …".
+  const puzzleReply = useMemo(() => {
+    if (!puzzle || pStep < 2) return null;
+    const g = new Chess(puzzle.fen);
+    let san = '';
+    for (const uci of puzzle.moves.slice(0, pStep)) {
+      san = g.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] }).san;
+    }
+    return san;
+  }, [puzzle, pStep]);
+
+  useEffect(() => {
+    if (stage !== 'puzzles' || !puzzle || puzzleDone) return;
+    // Even steps are the opponent's: the mistake, then each reply.
+    if (pStep % 2 === 0) {
+      const t = setTimeout(() => setPStep((s) => s + 1), pStep === 0 ? 800 : 500);
+      return () => clearTimeout(t);
+    }
+  }, [stage, puzzle, pStep, puzzleDone]);
+
+  useEffect(() => {
+    if (stage === 'puzzles' && puzzleDone) setSolved((n) => (pMisses < 2 ? n + 1 : n));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [puzzleDone]);
+
+  const startPuzzles = () => {
+    if (puzzles.length === 0) return setStage('done');
+    setStage('puzzles');
+    setPLimit(TEST_PUZZLES);
+    setPIndex(0);
+    setPStep(0);
+    setPNote(null);
+    setPMisses(0);
+    setPTries(0);
+    setSolved(0);
+  };
+  const drillMore = () => {
+    trackEvent('playthrough_more', { n: morePuzzles });
+    setStage('puzzles');
+    setPIndex(puzzles.length);
+    setPLimit((l) => l + TEST_PUZZLES);
+    setPStep(0);
+    setPNote(null);
+    setPMisses(0);
+    setPTries(0);
+  };
+  // "3. Test yourself" tapped before the test has loaded starts it on arrival.
+  const [wantTest, setWantTest] = useState(false);
+  // Set when the memory step is passed, so the finish says "you learned the
+  // line" only when the learner did; a jump straight to the test did not.
+  const [learned, setLearned] = useState(false);
+  const startTest = () => {
+    if (puzzleSet === null || branchSet === null) return setWantTest(true);
+    setWantTest(false);
+    if (branches.length + puzzles.length === 0) return;
+    if (branches.length > 0) startBranches();
+    else startPuzzles();
+  };
+  useEffect(() => {
+    if (wantTest && puzzleSet !== null && branchSet !== null) startTest();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [wantTest, puzzleSet, branchSet]);
+  const hasTest = puzzleSet === null || branches.length + puzzles.length > 0;
+
+  const nextPuzzle = () => {
+    if (pIndex + 1 >= puzzles.length) return setStage('done');
+    setPIndex((i) => i + 1);
+    setPStep(0);
+    setPNote(null);
+    setPMisses(0);
+    setPTries(0);
+  };
+
+  // ── Moves on the board (memory and puzzles) ──
+  // Each move the learner plays is acknowledged: its square tints for a moment,
+  // and a right one clicks like the page's own board (design pass, night 1).
+  const { playAudio } = useAudio();
+  const [flash, setFlash] = useState<{ square: string; right: boolean } | null>(null);
+  useEffect(() => {
+    if (!flash) return;
+    const t = setTimeout(() => setFlash(null), 400);
+    return () => clearTimeout(t);
+  }, [flash]);
+  const mark = (square: string, right: boolean) => {
+    setFlash({ square, right });
+    if (right) playAudio('move');
+  };
+  const tryMove = useCallback(
+    (from: string, to: string, promotion = 'q'): boolean => {
+      if (stage === 'memory') {
+        if (memPly >= moves.length || moverAt(memPly) !== side) return false;
+        const g = new Chess(fens[memPly]);
+        let played;
+        try {
+          played = g.move({ from, to, promotion });
+        } catch {
+          return false;
+        }
+        if (played.san === moves[memPly]) {
+          mark(to, true);
+          setMemPly((p) => p + 1);
+          setMisses(0);
+          setMemNote(null);
+          afterCorrect(memPly);
+          return true;
+        }
+        mark(to, false);
+        const n = misses + 1;
+        setMisses(n);
+        setPartMissed(true);
+        if (pass === 'whole') {
+          // Owner, Gate B (2026-11-29): a slip in the final run should not just pass.
+          setWholeMisses((w) => w + 1);
+          setPass('parts');
+          setBackToWhole(true);
+        }
+        // A miss that many players at this level make is a real move, just another line.
+        const r = bands?.[memPly]?.bands?.[level];
+        const g2 =
+          r && r.totalGames >= MIN_GAMES ? r.moves.find((m) => m.san === played.san) : null;
+        const share = g2 && r ? g2.games / r.totalGames : 0;
+        setMemNote(
+          n >= 2
+            ? `The move here is ${moveLabel(memPly, moves[memPly])}. Play it to carry on.`
+            : share >= 0.05
+              ? `${played.san} is a real move here (${pct(share)} of games at your level), but it's a different line. Have another go.`
+              : `${played.san} isn't this line. Have another go.`
+        );
+        return false;
+      }
+      if (stage === 'branches' && branch && devFen && bShown && !bDone) {
+        const g = new Chess(devFen);
+        let played;
+        try {
+          played = g.move({ from, to, promotion });
+        } catch {
+          return false;
+        }
+        const mv = moveLabel(branch.ply + 1, branch.reply);
+        const sh = pct(branch.replyShare);
+        const found =
+          played.san === branch.reply ||
+          branch.common.includes(played.san) ||
+          branch.top.includes(played.san);
+        if (found) {
+          mark(to, true);
+          setBMove(played.san);
+          setBGood((n) => n + 1);
+          setBNote(
+            played.san === branch.reply
+              ? `Yes! ${mv} is the usual answer at your level (${sh} of games), and the engine rates it sound.`
+              : `Good move: the engine rates it sound. The usual answer at your level is ${mv} (${sh} of games).`
+          );
+          return true;
+        }
+        mark(to, false);
+        const n = bMisses + 1;
+        setBMisses(n);
+        if (n >= 2) {
+          setBMove(branch.reply);
+          setBNote(`The usual answer here is ${mv} (${sh} of games at your level).`);
+        } else
+          setBNote(
+            branch.ok.includes(played.san)
+              ? `${played.san} is fine by the engine, but rare at your level. Look for the usual answer.`
+              : `The engine doesn't like ${played.san} here. Have another go.`
+          );
+        return false;
+      }
+      if (stage === 'puzzles' && puzzle && puzzleFen && pStep % 2 === 1 && !puzzleDone) {
+        const want = puzzle.moves[pStep];
+        const g = new Chess(puzzleFen);
+        let played;
+        try {
+          played = g.move({ from, to, promotion });
+        } catch {
+          return false;
+        }
+        const uci = played.from + played.to + (played.promotion ?? '');
+        if (uci === want || uci === want.slice(0, 4) + 'q' || g.isCheckmate()) {
+          mark(to, true);
+          setPNote(null);
+          setPTries(0);
+          setPStep((s) => (g.isCheckmate() ? puzzle.moves.length : s + 1));
+          return true;
+        }
+        mark(to, false);
+        setPMisses((m) => m + 1);
+        const n = pTries + 1;
+        setPTries(n);
+        const hint = new Chess(puzzleFen).move({
+          from: want.slice(0, 2),
+          to: want.slice(2, 4),
+          promotion: want[4],
+        }).san;
+        setPNote(n >= 2 ? `The best move is ${hint}.` : 'Not quite. Have another go.');
+        return false;
+      }
+      return false;
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [
+      stage,
+      memPly,
+      misses,
+      side,
+      fens,
+      moves,
+      puzzle,
+      puzzleFen,
+      pStep,
+      puzzleDone,
+      pTries,
+      pass,
+      partMissed,
+      repeats,
+      parts,
+      branch,
+      devFen,
+      bShown,
+      bDone,
+      bMisses,
+      bands,
+      level,
+    ]
+  );
+
+  const onSquareClick = ({ square }: { square: string }) => {
+    if (selected && selected !== square) {
+      tryMove(selected, square);
+      setSelected(null);
+      return;
+    }
+    setSelected(square as Square);
+  };
+
+  function moveLabel(i: number, san: string) {
+    const n = Math.floor(i / 2) + 1;
+    return i % 2 === 0 ? `${n}.${san}` : `${n}...${san}`;
+  }
+
+  // ── Render ──
+  const boardFen =
+    stage === 'watch'
+      ? fens[ply]
+      : stage === 'memory'
+        ? fens[Math.min(memPly, moves.length)]
+        : stage === 'branches' && branch && devFen
+          ? !bShown
+            ? fens[branch.ply]
+            : bMove
+              ? new Chess(devFen).move(bMove).after
+              : devFen
+          : stage === 'puzzles' && puzzleFen
+            ? puzzleFen
+            : fens[moves.length];
+  // The move just played, highlighted so a puzzle's mistake is visible.
+  const lastMove: string | null =
+    stage === 'watch' && ply > 0
+      ? lastSquares(fens[ply - 1], moves[ply - 1])
+      : stage === 'memory' && memPly > 0
+        ? lastSquares(fens[memPly - 1], moves[memPly - 1])
+        : stage === 'branches' && branch && devFen && bShown
+          ? bMove
+            ? (() => {
+                const m = new Chess(devFen).move(bMove);
+                return m.from + m.to;
+              })()
+            : lastSquares(fens[branch.ply], branch.dev)
+          : stage === 'puzzles' && puzzle && pStep > 0
+            ? puzzle.moves[pStep - 1].slice(0, 4)
+            : null;
+  const highlight: Record<string, React.CSSProperties> = {};
+  if (lastMove) {
+    highlight[lastMove.slice(0, 2)] = { background: 'var(--accent-a30)' };
+    highlight[lastMove.slice(2, 4)] = { background: 'var(--accent-a30)' };
+  }
+  const orientation = stage === 'puzzles' && puzzleSide ? puzzleSide : side;
+  const interactive =
+    (stage === 'memory' &&
+      rewindTo === null &&
+      memPly < moves.length &&
+      moverAt(memPly) === side) ||
+    (stage === 'branches' && bShown && !bDone) ||
+    (stage === 'puzzles' && pStep % 2 === 1 && !puzzleDone);
+  if (selected && interactive) highlight[selected] = { background: 'var(--accent-a50)' };
+  if (flash) {
+    highlight[flash.square] = {
+      background: flash.right
+        ? 'color-mix(in srgb, var(--color-annotation) 45%, transparent)'
+        : 'color-mix(in srgb, var(--color-perf-loss) 60%, transparent)',
+    };
+  }
+
+  // Once a note names the move, the board draws it too (owner, #249, 2026-12-08),
+  // in the plans diagram's annotation colour.
+  const answer: string | null =
+    stage === 'memory' && misses >= 2 && rewindTo === null && memPly < moves.length
+      ? lastSquares(fens[memPly], moves[memPly])
+      : stage === 'branches' && branch && devFen && bMisses >= 2 && bMove === branch.reply
+        ? lastSquares(devFen, branch.reply)
+        : stage === 'puzzles' && puzzle && pNote && pTries >= 2 && !puzzleDone
+          ? puzzle.moves[pStep].slice(0, 4)
+          : null;
+  const arrows = answer
+    ? [{ startSquare: answer.slice(0, 2), endSquare: answer.slice(2, 4), color: ANSWER_COLOUR }]
+    : [];
+
+  // A move typed instead of played on the board: the only way to move from a
+  // keyboard (cold tester, night 1). Hidden until it has focus.
+  const [typed, setTyped] = useState('');
+  const [typedNote, setTypedNote] = useState<string | null>(null);
+  useEffect(() => {
+    setTyped('');
+    setTypedNote(null);
+  }, [stage, pIndex, bIndex]);
+  const typedFen =
+    stage === 'memory'
+      ? fens[memPly]
+      : stage === 'branches'
+        ? devFen
+        : stage === 'puzzles'
+          ? puzzleFen
+          : null;
+  const submitTyped = (e: React.FormEvent) => {
+    e.preventDefault();
+    const text = typed.trim();
+    if (!text || !typedFen) return;
+    if (!interactive) return setTypedNote('Wait for your turn, then type your move.');
+    // A phone types 'nf3'; SAN wants the piece letter capital. The text as
+    // typed goes first, so 'bxc3' stays a pawn capture.
+    let m = null;
+    for (const t of [text, text[0].toUpperCase() + text.slice(1)]) {
+      try {
+        m = new Chess(typedFen).move(t);
+        break;
+      } catch {
+        // try the next spelling
+      }
+    }
+    if (!m) {
+      setTypedNote(`${text} isn't a legal move here. Try again, for example Nf3.`);
+      return;
+    }
+    setTypedNote(null);
+    setTyped('');
+    tryMove(m.from, m.to, m.promotion ?? 'q');
+  };
+  // Mounted through the whole step, not only on the learner's turn, so focus
+  // stays in it while the opponent's move plays.
+  const typedForm = typedFen && (
+    <form className={styles.typed} onSubmit={submitTyped}>
+      <label>
+        Type your move
+        <input
+          value={typed}
+          onChange={(e) => setTyped(e.target.value)}
+          autoComplete="off"
+          autoCapitalize="off"
+          spellCheck={false}
+        />
+      </label>
+      {typedNote && <p className={styles.note}>{typedNote}</p>}
+    </form>
+  );
+
+  const opp = sideName(side === 'white' ? 'black' : 'white');
+  const endRows = bands ? rowsAt(moves.length) : [];
+
+  const doneParts = [
+    learned && 'you played it from memory',
+    branches.length > 0 &&
+      `found ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
+    puzzles.length > 0 && `solved ${solved} of ${puzzles.length} puzzles`,
+  ].filter(Boolean) as string[];
+  const doneSummary = doneParts.join(', ').replace(/^./, (c) => c.toUpperCase());
+
+  // Also just before the test, whose surprises and puzzles are per level (owner, #249).
+  const levelPicker = onBandChange && (
+    <label className={styles.level}>
+      Your level
+      <select
+        value={level}
+        onChange={(e) => onBandChange(e.target.value as BandId)}
+        aria-label="Your level"
+      >
+        {!FILE_LEVELS.includes(level) && <option value={level}>{levelText}</option>}
+        {PICKABLE.map((b) => (
+          <option key={b.id} value={b.id}>
+            {b.label} ({b.range})
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+
+  const panel = (
+    <section
+      ref={panelRef}
+      tabIndex={-1}
+      className={styles.panel}
+      aria-live={playing ? 'off' : 'polite'}
+    >
+      {stage === 'watch' && (
+        <>
+          {!bands && <p className={styles.muted}>Loading what players at your level play…</p>}
+          {bands && ply === 0 && !playing && paused === null && (
+            <>
+              <p>
+                We&apos;ll play the line through as <strong>{sideName(side)}</strong>, pausing
+                wherever players at <strong>{levelText}</strong> tend to go different ways.
+              </p>
+              {levelPicker}
+              <div className={styles.row}>
+                <button type="button" className={styles.primary} onClick={restartWatch}>
+                  ▶ Play the line
+                </button>
+                <button
+                  type="button"
+                  className={styles.ghost}
+                  onClick={() => {
+                    const other = side === 'white' ? 'black' : 'white';
+                    setSide(other);
+                    onSideChange?.(other);
+                  }}
+                >
+                  Play as {side === 'white' ? 'Black' : 'White'} instead
+                </button>
+              </div>
+              <button type="button" className={styles.skip} onClick={startMemory}>
+                Know it already? Skip to playing it from memory
+              </button>
+            </>
+          )}
+          {playing && (
+            <p className={styles.muted}>
+              {ply > 0 ? moveLabel(ply - 1, moves[ply - 1]) : 'Starting…'}
+            </p>
+          )}
+          {!playing && paused !== null && paused < moves.length && (
+            <>
+              <p>
+                <strong>{opp} has a real choice here.</strong> What players at {levelText} go for:
+              </p>
+              <Bars data={rowsAt(paused)} line={moves[paused]} mover={moverAt(paused)} />
+              <p className={styles.muted}>
+                This line carries on with {moveLabel(paused, moves[paused])}.
+              </p>
+              <button type="button" className={styles.primary} onClick={resume}>
+                Continue
+              </button>
+            </>
+          )}
+          {!playing && paused === moves.length && (
+            <>
+              <p>
+                <strong>That&apos;s the line.</strong>
+                {endRows.length > 0
+                  ? ` From here, ${sideName(moverAt(moves.length))} at ${levelText} usually goes:`
+                  : ''}
+              </p>
+              {endRows.length > 0 && <Bars data={endRows} mover={moverAt(moves.length)} />}
+              <div className={styles.row}>
+                <button type="button" className={styles.primary} onClick={startMemory}>
+                  Now you play it →
+                </button>
+                <button type="button" className={styles.ghost} onClick={restartWatch}>
+                  Watch again
+                </button>
+              </div>
+            </>
+          )}
+        </>
+      )}
+
+      {stage === 'memory' && (
+        <>
+          {memPly < moves.length || rewindTo !== null ? (
+            <p>
+              {pass === 'whole' ? (
+                <>The whole line in one go. We&apos;ll play {opp}&apos;s moves.</>
+              ) : (
+                <>
+                  Play {sideName(side)}&apos;s moves from memory. We&apos;ll play {opp}&apos;s.
+                </>
+              )}
+              <span className={styles.muted}>
+                {' '}
+                {pass === 'parts' && parts.length > 1
+                  ? `Part ${partOf(mine.find((i) => i >= memPly) ?? mine[mine.length - 1]) + 1} of ${parts.length} · `
+                  : ''}
+                Move {Math.min(mine.filter((i) => i < memPly).length + 1, mine.length)} of{' '}
+                {mine.length}.
+                {pass === 'parts' &&
+                  repeats === 0 &&
+                  !mine.some((i) => i < memPly) &&
+                  ' Tap or drag a piece, or type the move.'}
+              </span>
+            </p>
+          ) : (
+            <p>
+              <strong>
+                {repeats === 0
+                  ? 'Spot on: the whole line from memory, first go.'
+                  : wholeMisses === 0
+                    ? `Done: the whole line from memory${parts.length > 1 ? ', in one go' : ''}.`
+                    : `Done: the whole line clean, after going back over ${wholeMisses} ${wholeMisses === 1 ? 'slip' : 'slips'}.`}
+              </strong>
+              {repeats > 0 && (
+                <span className={styles.muted}>
+                  {' '}
+                  {partsRepeated.length} {partsRepeated.length === 1 ? 'part' : 'parts'} needed
+                  another go.
+                </span>
+              )}
+            </p>
+          )}
+          {pass === 'parts' && parts.length > 1 && (memPly < moves.length || rewindTo !== null) && (
+            <p className={styles.muted} aria-label="Parts">
+              {parts.map((part, k) => {
+                const cur = partOf(mine.find((i) => i >= memPly) ?? mine[mine.length - 1]);
+                const label = part
+                  .map((i) => (i === part[0] ? String(Math.floor(i / 2) + 1) : ''))
+                  .filter(Boolean)
+                  .join('');
+                return (
+                  <span key={k}>
+                    {k > 0 && ' · '}
+                    {k < cur ? '✓ ' : k === cur ? '▸ ' : ''}
+                    Part {k + 1} (from move {label})
+                  </span>
+                );
+              })}
+            </p>
+          )}
+          {memNote && <p className={answer ? styles.noteAnswer : styles.note}>{memNote}</p>}
+          {memPly >= moves.length && rewindTo === null && hasTest && levelPicker}
+          {memPly >= moves.length && rewindTo === null && (
+            <div className={styles.row}>
+              <button
+                type="button"
+                className={styles.primary}
+                onClick={() => {
+                  setLearned(true);
+                  if (branches.length > 0) startBranches();
+                  else startPuzzles();
+                }}
+                disabled={puzzleSet === null || branchSet === null}
+              >
+                {puzzleSet === null || branchSet === null
+                  ? 'Getting the test ready…'
+                  : branches.length + puzzles.length > 0
+                    ? `Test yourself: ${[
+                        branches.length > 0 &&
+                          `${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
+                        puzzles.length > 0 &&
+                          `${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'}`,
+                      ]
+                        .filter(Boolean)
+                        .join(', ')} →`
+                    : 'Finish'}
+              </button>
+              <button type="button" className={styles.ghost} onClick={startMemory}>
+                Play it again
+              </button>
+            </div>
+          )}
+        </>
+      )}
+
+      {stage === 'branches' && branch && (
+        <>
+          <p className={styles.muted}>
+            Surprise {bIndex + 1} of {branches.length}
+          </p>
+          {!bShown ? (
+            <p>Back to move {Math.floor(branch.ply / 2) + 1}…</p>
+          ) : (
+            <p>
+              <strong>
+                What if {opp} plays {moveLabel(branch.ply, branch.dev)} instead of{' '}
+                {moveLabel(branch.ply, moves[branch.ply])}?
+              </strong>{' '}
+              That happens in {pct(branch.devShare)} of games at your level.
+              {!bDone && " What's your move?"}
+            </p>
+          )}
+          {bNote && (
+            <p className={answer ? styles.noteAnswer : bDone ? undefined : styles.note}>{bNote}</p>
+          )}
+          {bDone && (
+            <button type="button" className={styles.primary} onClick={nextBranch}>
+              {bIndex + 1 < branches.length
+                ? 'Next →'
+                : puzzles.length > 0
+                  ? `${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'} →`
+                  : 'Finish'}
+            </button>
+          )}
+        </>
+      )}
+
+      {stage === 'puzzles' && puzzle && (
+        <>
+          <p className={styles.muted}>
+            Puzzle {pIndex + 1} of {puzzles.length} · move {puzzle.fen.split(' ')[5]} of a Lichess
+            game in the {variationOf(name)}
+          </p>
+          {!puzzleDone && pStep === 0 && (
+            <p>
+              {puzzleSide && sideName(puzzleSide === 'white' ? 'black' : 'white')} is about to go
+              wrong…
+            </p>
+          )}
+          {!puzzleDone && pStep === 1 && puzzleSide && (
+            <p>
+              <strong>Your move as {sideName(puzzleSide)}.</strong> That was a mistake. How do you
+              punish it?
+            </p>
+          )}
+          {!puzzleDone && pStep > 1 && pStep % 2 === 1 && puzzleSide && (
+            <p>
+              <strong>
+                Right. {sideName(puzzleSide === 'white' ? 'black' : 'white')} replied {puzzleReply}.
+              </strong>{' '}
+              What&apos;s your next move?
+            </p>
+          )}
+          {pNote && <p className={answer ? styles.noteAnswer : styles.note}>{pNote}</p>}
+          {puzzleDone && (
+            <>
+              <p>
+                <strong>
+                  {pMisses >= 2 ? 'That one is worth another look later.' : 'Solved!'}
+                </strong>
+              </p>
+              <button type="button" className={styles.primary} onClick={nextPuzzle}>
+                {pIndex + 1 < puzzles.length ? 'Next puzzle →' : 'Finish'}
+              </button>
+            </>
+          )}
+          <p className={styles.credit}>
+            Puzzle{' '}
+            <a href={`https://lichess.org/training/${puzzle.id}`} target="_blank" rel="noreferrer">
+              {puzzle.id}
+            </a>{' '}
+            from the Lichess puzzle database (CC0).
+          </p>
+        </>
+      )}
+
+      {stage === 'done' && (
+        <>
+          <p>
+            <strong>{learned ? 'Nice work.' : 'Test done.'}</strong> {doneSummary}.
+          </p>
+          {branches.length + puzzles.length === 0 && (
+            <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
+          )}
+          {next && (
+            <p className={styles.next}>
+              <span className={styles.muted}>Next, the line most players go into from here:</span>{' '}
+              <button type="button" className={styles.nextLink} onClick={() => next.onGo(side)}>
+                {next.name.endsWith(next.move) ? next.name : `${next.name} (${next.move})`} →
+              </button>
+            </p>
+          )}
+          <div className={styles.row}>
+            {puzzles.length > 0 && morePuzzles > 0 && (
+              <button type="button" className={styles.primary} onClick={drillMore}>
+                {morePuzzles} more {morePuzzles === 1 ? 'puzzle' : 'puzzles'} →
+              </button>
+            )}
+            <button
+              type="button"
+              className={puzzles.length > 0 && morePuzzles > 0 ? styles.ghost : styles.primary}
+              onClick={() => {
+                setStage('watch');
+                setPly(0);
+                setPaused(null);
+                setPlaying(false);
+              }}
+            >
+              Start again
+            </button>
+            {onPlans ? (
+              <button
+                type="button"
+                className={styles.ghost}
+                onClick={() => {
+                  if (closing.current) return;
+                  closing.current = true;
+                  onPlans();
+                }}
+              >
+                Read the plans for this line
+              </button>
+            ) : (
+              <button type="button" className={styles.ghost} onClick={close}>
+                Back to the page
+              </button>
+            )}
+          </div>
+        </>
+      )}
+      {typedForm}
+    </section>
+  );
+
+  // After each step changes the card, scroll only as far as it needs to fit,
+  // never past its top, so the page's title stays in view where there is room.
+  useEffect(() => {
+    const t = setTimeout(() => {
+      const box = dialogRef.current?.getBoundingClientRect();
+      if (!box || box.top < 0) return;
+      const over = box.bottom - window.innerHeight;
+      if (over > 0) window.scrollBy({ top: Math.min(over, box.top - 64) });
+    }, 50);
+    return () => clearTimeout(t);
+  }, [stage, paused, bands, pIndex, bIndex, playing]);
+
+  // Pressing a step's button usually removes it, which dropped keyboard focus to
+  // the body (cold tester, night 1). The panel takes it instead, so Tab goes on
+  // to the next step's buttons rather than through the board's pieces.
+  // Only when focus was in the practice before this render: a learner who has
+  // clicked or read elsewhere on the page is left there (code review, night 1).
+  const focusWasIn =
+    typeof document !== 'undefined' &&
+    !!document.activeElement &&
+    (!!dialogRef.current?.contains(document.activeElement) ||
+      !!panelRef.current?.contains(document.activeElement));
+  useEffect(() => {
+    if (!focusWasIn) return;
+    const a = document.activeElement;
+    if (a && a !== document.body && document.contains(a)) return;
+    panelRef.current?.focus({ preventScroll: true });
+  });
+
+  const STEPS = [
+    ['watch', 'Watch'],
+    ['memory', 'From memory'],
+    ['puzzles', 'Test yourself'],
+  ] as const;
+  const goTo = (s: (typeof STEPS)[number][0]) => {
+    if (s === 'watch') {
+      setStage('watch');
+      setPly(0);
+      setPaused(null);
+      setPlaying(false);
+    } else if (s === 'memory') startMemory();
+    else startTest();
+  };
+
+  // Desktop: the steps and the way out sit in one bar across both columns, so
+  // the page reads as in a mode (owner feedback, #249, 2026-12-11).
+  const head = (
+    <div className={barSlot ? styles.bar : styles.head}>
+      {barSlot && (
+        <p className={styles.mode}>
+          Practising as <strong>{side === 'white' ? 'White' : 'Black'}</strong>
+        </p>
+      )}
+      <ol className={styles.stages} aria-label="Steps">
+        {STEPS.map(([s, label]) => {
+          const on = stage === s || (s === 'puzzles' && stage === 'branches');
+          const off = s === 'puzzles' && !hasTest;
+          return (
+            <li key={s}>
+              <button
+                type="button"
+                className={on ? styles.stageOn : styles.stage}
+                aria-current={on ? 'step' : undefined}
+                disabled={off}
+                title={off ? 'No test for this line yet' : undefined}
+                onClick={() => goTo(s)}
+              >
+                {label}
+              </button>
+            </li>
+          );
+        })}
+      </ol>
+      <button type="button" className={styles.close} onClick={close} aria-label="Close practice">
+        ×
+      </button>
+    </div>
+  );
+
+  // Desktop: the line's moves fill the column under the steps, marked as played.
+  // From memory shows only the moves already on the board: the rest is the test.
+  const lineId = useId();
+  const at = stage === 'watch' ? ply : stage === 'memory' ? memPly : moves.length;
+  const line = (
+    <div className={styles.lineCard}>
+      <p className={styles.lineHead} id={lineId}>
+        The line
+      </p>
+      <ol className={styles.line} aria-labelledby={lineId}>
+        {moves.map((san, i) => (
+          <li
+            key={i}
+            data-done={i < at ? '' : undefined}
+            data-blank={stage === 'memory' && i >= at ? '' : undefined}
+            aria-current={i === at && !(stage === 'memory') ? 'true' : undefined}
+          >
+            {i % 2 === 0 && <span className={styles.lineNum}>{`${i / 2 + 1}.`}</span>}
+            {stage === 'memory' && i >= at ? '' : san}
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+
+  return (
+    <div
+      ref={dialogRef}
+      className={styles.root}
+      role="region"
+      aria-label={`Practise ${name}`}
+      tabIndex={-1}
+    >
+      {barSlot ? createPortal(head, barSlot) : head}
+
+      <div className={styles.body}>
+        <div className={styles.board}>
+          <Chessboard
+            options={{
+              position: boardFen,
+              boardOrientation: orientation,
+              allowDragging: interactive,
+              onPieceDrop: interactive
+                ? ({ sourceSquare, targetSquare }) =>
+                    targetSquare ? tryMove(sourceSquare, targetSquare) : false
+                : undefined,
+              onSquareClick: interactive ? onSquareClick : undefined,
+              squareStyles: highlight,
+              arrows,
+              boardStyle: { borderRadius: '8px', touchAction: interactive ? 'none' : 'auto' },
+            }}
+          />
+        </div>
+
+        {panelSlot
+          ? createPortal(
+              <>
+                <div className={styles.slot}>{panel}</div>
+                {line}
+              </>,
+              panelSlot
+            )
+          : panel}
+      </div>
+    </div>
+  );
+}

@@ -227,6 +227,21 @@ describe('PlayThrough (experiment prototype)', () => {
     }
   });
 
+  // Owner, 2026-12-12, on a real phone: with the board at full size, about 80 px
+  // is left under it (390x664). Each step's way on comes first, the detail after.
+  it("puts each step's way on before its detail, so a phone sees it under the board", async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    const follows = (a: Element, b: Element) =>
+      !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+    const play = screen.getByRole('button', { name: /Play the line/ });
+    expect(follows(play, screen.getByText(/often leave it/))).toBe(true);
+    fireEvent.click(play);
+    await tick(5000);
+    const go = screen.getByRole('button', { name: 'Continue' });
+    expect(follows(go, screen.getByText('This line carries on with 2.d4.'))).toBe(true);
+    expect(follows(go, screen.getAllByText(/^\d+%$/)[0])).toBe(true);
+  });
+
   // Owner, 2026-12-12: "Part 1 (from move 1)" was a second, muddled counter.
   it('shows no strip of parts in From memory', async () => {
     const moves = ['e4', 'e5', 'Nf3', 'Nc6', 'Bc4', 'Bc5', 'c3', 'Nf6', 'd4', 'exd4'];

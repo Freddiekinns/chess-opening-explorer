@@ -120,18 +120,16 @@
   gap: 12px;
 }
 
+/* The page board's size, so practice never resizes it: the column's width
+   below 1024 px (owner, 2026-12-12: a cap from the phone's height shrank it
+   from 340 to 284 px at 390x664, a real phone with its browser bars). */
 .board {
   width: 100%;
-  /* Leaves room under the board for the step's bars and its button, so a
-     short phone (667 px) does not hide Continue below the fold. svh, because the
-     dynamic unit follows the address bar and resized the board on scroll. */
-  max-width: clamp(240px, calc(100vh - 380px), 480px);
-  max-width: clamp(240px, calc(100svh - 380px), 480px);
   margin: 0 auto;
 }
 
-/* Desktop: the steps sit in the right column, not under the board, so the
-   board keeps the page board's size (simplified.css) instead of shrinking. */
+/* Desktop: the page board's cap (OpeningDetailPage.module.css), in svh, since
+   the dynamic unit follows a phone's address bar and resized it on scroll. */
 @media (min-width: 1024px) {
   .board {
     max-width: calc(100vh - 340px);
@@ -139,11 +137,7 @@
   }
 }
 
-/* A stop's height (bars, level, Continue), reserved from the first step: the
-   card keeps one size, so the one fit-to-screen scroll is on opening and the
-   board then stays still (critique F11, F12). */
 .panel {
-  min-height: 14rem;
   max-width: 480px;
   width: 100%;
   margin: 0 auto;
@@ -329,16 +323,54 @@
   font: inherit;
 }
 
-/* Desktop: the steps sit in the page's right column (panelSlot). */
-.slot {
+/* Desktop: one card in the page's right column (panelSlot), as tall as what
+   it holds: its head, the step, then the line with any stop under its move. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
   padding: 16px;
   background: var(--surface-raised);
   border: 1px solid var(--border-default);
   border-radius: var(--radius-lg);
 }
 
-.slot .panel {
+.card .panel {
   margin: 0;
+}
+
+.card .panel:empty {
+  display: none;
+}
+
+/* The mode and the way out on one line, the steps under them as a running
+   head. */
+.cardHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 12px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cardHead .mode {
+  flex: 1;
+}
+
+.cardHead .stages {
+  order: 3;
+  flex-basis: 100%;
+}
+
+.cardHead .stage,
+.cardHead .stageOn {
+  min-height: 36px;
+}
+
+.cardHead .close {
+  width: 36px;
+  height: 36px;
 }
 
 /* The typed move: out of sight until a keyboard user tabs to it. */
@@ -373,20 +405,7 @@
   font: inherit;
 }
 
-/* Desktop: the mode bar across both columns (owner feedback, #249). It names
-   the mode and the side, numbers the steps, and holds the one way out. */
-.bar {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  /* Slim, to fit where the style tags sit, so the board doesn't move. */
-  padding: 3px 4px 3px 16px;
-  text-align: left;
-  background: var(--surface-raised);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
-}
-
+/* "Practising as Black", heading the desktop card. */
 .mode {
   margin: 0;
   white-space: nowrap;
@@ -398,45 +417,33 @@
   color: var(--color-text-primary);
 }
 
-/* The bar keeps the style tags' slim height: pointer-sized steps there. */
-.bar .stage,
-.bar .stageOn {
-  min-height: 32px;
-}
-
-.bar .close {
-  width: 32px;
-  height: 32px;
-}
-
-.bar .stages {
-  flex: 1;
-  counter-reset: step;
-  align-items: center;
-}
-
-.bar .stages li {
-  counter-increment: step;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.bar .stage::before,
-.bar .stageOn::before {
-  content: counter(step) '. ';
-  /* Seen, not read: the step buttons keep their names ("Watch"), so the
-     number is not announced twice with the list's own position. */
-  content: counter(step) '. ' / '';
-}
-
-/* Desktop: the line's moves under the steps, played moves dimmed. */
+/* Desktop: the line's moves under the step, played moves dimmed; inside the
+   card, not a second box. */
 .lineCard {
-  margin-top: 12px;
-  padding: 16px;
-  background: var(--surface-raised);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
+  margin: 0;
+}
+
+/* A stop under its move: a note set into the column, the book's annotation. */
+.stop {
+  margin: 8px 0 10px;
+  padding: 12px 0 12px 16px;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.stop p {
+  margin: 0 0 8px;
+}
+
+/* A step's first line and its way on, side by side: on a phone the button
+   sits right under the board, with the detail below it (owner, 2026-12-12). */
+.stopHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-bottom: 8px;
 }
 
 .lineHead {
@@ -488,6 +495,9 @@
   border-bottom: 1px solid var(--border-default);
 }
 
+/* The move about to be played: marked in ink, not orange, which the page
+   keeps for its one action (critique F25). */
 .line li[aria-current] {
-  outline: 1px solid var(--color-brand-orange);
+  background: var(--color-surface-subtle);
+  color: var(--color-text-primary);
 }

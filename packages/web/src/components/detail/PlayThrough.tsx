@@ -14,8 +14,9 @@ import { defaultSide } from './blackFamilies';
  * your opponents split at your level, play it from memory, then solve Lichess
  * puzzles (CC0) from games in the same variation. Reached only through
  * `?lab=playthrough` on an opening page, where it takes the page's board: the
- * steps sit under the board on a phone, and in `panelSlot` (the page's right
- * column) on desktop.
+ * steps sit under the board on a phone, and in one card in `panelSlot` (the
+ * page's right column) on desktop, with the line written out and each stop
+ * under its move. It never moves the page (owner, 2026-12-12).
  */
 
 export type Side = 'white' | 'black';
@@ -70,8 +71,6 @@ interface Props {
   onSideChange?: (side: Side) => void;
   /** Where the steps go instead of under the board: the page's right column on desktop. */
   panelSlot?: HTMLElement | null;
-  /** Where the mode bar goes: across the page's two columns on desktop. */
-  barSlot?: HTMLElement | null;
   /** Back to the page's plans for the line, from the finish. */
   onPlans?: () => void;
 }
@@ -143,7 +142,6 @@ export default function PlayThrough({
   initialSide,
   onSideChange,
   panelSlot = null,
-  barSlot = null,
   onPlans,
 }: Props) {
   // The page passes a new array on every render: keyed on the moves themselves,
@@ -897,6 +895,50 @@ export default function PlayThrough({
       </label>
     );
 
+  // A Watch stop, or the line's end. On desktop it opens in the line, under
+  // the move it follows, as a note does in a book (owner, 2026-12-12); on a
+  // phone it is the panel under the board.
+  const stopNote =
+    stage === 'watch' && !playing && paused !== null ? (
+      <>
+        {!playing && paused !== null && paused < moves.length && (
+          <>
+            <div className={styles.stopHead}>
+              <strong className={styles.lead}>What {opp} plays here</strong>
+              <button type="button" className={styles.primary} onClick={resume}>
+                Continue
+              </button>
+            </div>
+            <Bars data={rowsAt(paused)} line={moves[paused]} mover={moverAt(paused)} />
+            <p className={styles.muted}>
+              This line carries on with {moveLabel(paused, moves[paused])}.
+            </p>
+            {levelPicker(true)}
+          </>
+        )}
+        {!playing && paused === moves.length && (
+          <>
+            <div className={styles.stopHead}>
+              <strong className={styles.lead}>That&apos;s the line.</strong>
+              <button type="button" className={styles.primary} onClick={startMemory}>
+                Now you play it →
+              </button>
+            </div>
+            {endRows.length > 0 && (
+              <>
+                <p className={styles.muted}>What {sideName(moverAt(moves.length))} plays next:</p>
+                <Bars data={endRows} mover={moverAt(moves.length)} />
+                {levelPicker(true)}
+              </>
+            )}
+            <button type="button" className={styles.ghost} onClick={restartWatch}>
+              Watch again
+            </button>
+          </>
+        )}
+      </>
+    ) : null;
+
   const panel = (
     <section
       ref={panelRef}
@@ -910,8 +952,7 @@ export default function PlayThrough({
           {bands && ply === 0 && !playing && paused === null && (
             <>
               <p>
-                Watch the line as <strong>{sideName(side)}</strong>. It stops where your opponents
-                often leave it.
+                Watch the line as <strong>{sideName(side)}</strong>.
               </p>
               <div className={styles.row}>
                 <button type="button" className={styles.primary} onClick={restartWatch}>
@@ -929,6 +970,7 @@ export default function PlayThrough({
                   Play as {side === 'white' ? 'Black' : 'White'} instead
                 </button>
               </div>
+              <p className={styles.muted}>It stops where your opponents often leave it.</p>
               <button type="button" className={styles.skip} onClick={startMemory}>
                 Know it already? Skip to playing it from memory
               </button>
@@ -962,48 +1004,14 @@ export default function PlayThrough({
               </div>
             </>
           )}
-          {!playing && paused !== null && paused < moves.length && (
-            <>
-              <p>
-                <strong className={styles.lead}>What {opp} plays here</strong>
-              </p>
-              <Bars data={rowsAt(paused)} line={moves[paused]} mover={moverAt(paused)} />
-              {levelPicker(true)}
-              <p className={styles.muted}>
-                This line carries on with {moveLabel(paused, moves[paused])}.
-              </p>
-              <button type="button" className={styles.primary} onClick={resume}>
-                Continue
-              </button>
-            </>
-          )}
-          {!playing && paused === moves.length && (
-            <>
-              <p>
-                <strong className={styles.lead}>That&apos;s the line.</strong>
-                {endRows.length > 0 ? ` What ${sideName(moverAt(moves.length))} plays next:` : ''}
-              </p>
-              {endRows.length > 0 && (
-                <>
-                  <Bars data={endRows} mover={moverAt(moves.length)} />
-                  {levelPicker(true)}
-                </>
-              )}
-              <div className={styles.row}>
-                <button type="button" className={styles.primary} onClick={startMemory}>
-                  Now you play it →
-                </button>
-                <button type="button" className={styles.ghost} onClick={restartWatch}>
-                  Watch again
-                </button>
-              </div>
-            </>
-          )}
+          {!panelSlot && stopNote}
         </>
       )}
 
       {stage === 'memory' && (
         <>
+          {/* The note first: on a phone it sits right under the board. */}
+          {memNote && <p className={answer ? styles.noteAnswer : styles.note}>{memNote}</p>}
           {memPly < moves.length || rewindTo !== null ? (
             <p>
               {pass === 'whole' ? (
@@ -1045,25 +1053,6 @@ export default function PlayThrough({
               )}
             </p>
           )}
-          {pass === 'parts' && parts.length > 1 && (memPly < moves.length || rewindTo !== null) && (
-            <p className={styles.muted} aria-label="Parts">
-              {parts.map((part, k) => {
-                const cur = partOf(mine.find((i) => i >= memPly) ?? mine[mine.length - 1]);
-                const label = part
-                  .map((i) => (i === part[0] ? String(Math.floor(i / 2) + 1) : ''))
-                  .filter(Boolean)
-                  .join('');
-                return (
-                  <span key={k}>
-                    {k > 0 && ' · '}
-                    {k < cur ? '✓ ' : k === cur ? '▸ ' : ''}
-                    Part {k + 1} (from move {label})
-                  </span>
-                );
-              })}
-            </p>
-          )}
-          {memNote && <p className={answer ? styles.noteAnswer : styles.note}>{memNote}</p>}
           {memPly >= moves.length && rewindTo === null && hasTest && levelPicker()}
           {memPly >= moves.length && rewindTo === null && (
             <div className={styles.row}>
@@ -1250,18 +1239,6 @@ export default function PlayThrough({
     </section>
   );
 
-  // After each step changes the card, scroll only as far as it needs to fit,
-  // never past its top, so the page's title stays in view where there is room.
-  useEffect(() => {
-    const t = setTimeout(() => {
-      const box = dialogRef.current?.getBoundingClientRect();
-      if (!box || box.top < 0) return;
-      const over = box.bottom - window.innerHeight;
-      if (over > 0) window.scrollBy({ top: Math.min(over, box.top - 64) });
-    }, 50);
-    return () => clearTimeout(t);
-  }, [stage, paused, bands, pIndex, bIndex, playing]);
-
   // Pressing a step's button usually removes it, which dropped keyboard focus to
   // the body (cold tester, night 1). The panel takes it instead, so Tab goes on
   // to the next step's buttons rather than through the board's pieces.
@@ -1295,11 +1272,11 @@ export default function PlayThrough({
     else startTest();
   };
 
-  // Desktop: the steps and the way out sit in one bar across both columns, so
-  // the page reads as in a mode (owner feedback, #249, 2026-12-11).
+  // Desktop: the card heads itself with the mode, the side, the steps and the
+  // way out (owner, 2026-12-12: a bar over the style tags read as odd).
   const head = (
-    <div className={barSlot ? styles.bar : styles.head}>
-      {barSlot && (
+    <div className={panelSlot ? styles.cardHead : styles.head}>
+      {panelSlot && (
         <p className={styles.mode}>
           Practising as <strong>{side === 'white' ? 'White' : 'Black'}</strong>
         </p>
@@ -1330,28 +1307,46 @@ export default function PlayThrough({
     </div>
   );
 
-  // Desktop: the line's moves fill the column under the steps, marked as played.
-  // From memory shows only the moves already on the board: the rest is the test.
+  // Desktop: the line written out under the steps, marked as played; a stop
+  // opens under the row of the move it follows. From memory shows only the
+  // moves already on the board: the rest is the test. The puzzles leave the
+  // line, so it goes (critique F9).
   const lineId = useId();
   const at = stage === 'watch' ? ply : stage === 'memory' ? memPly : moves.length;
-  const line = (
-    <div className={styles.lineCard}>
+  const split =
+    stopNote && paused !== null
+      ? paused >= moves.length
+        ? moves.length
+        : Math.min(moves.length, ((paused - 1) | 1) + 1)
+      : moves.length;
+  const item = (san: string, i: number) => (
+    <li
+      key={i}
+      data-done={i < at ? '' : undefined}
+      data-blank={stage === 'memory' && i >= at ? '' : undefined}
+      aria-current={i === at && !(stage === 'memory') ? 'true' : undefined}
+    >
+      {i % 2 === 0 && <span className={styles.lineNum}>{`${i / 2 + 1}.`}</span>}
+      {stage === 'memory' && i >= at ? '' : san}
+    </li>
+  );
+  const line = (stage === 'watch' || stage === 'memory' || stage === 'branches') && (
+    // Polite, additions only: a stop opening, or a move filling its blank.
+    <div className={styles.lineCard} aria-live="polite" aria-relevant="additions">
       <p className={styles.lineHead} id={lineId}>
         The line
       </p>
-      <ol className={styles.line} aria-labelledby={lineId}>
-        {moves.map((san, i) => (
-          <li
-            key={i}
-            data-done={i < at ? '' : undefined}
-            data-blank={stage === 'memory' && i >= at ? '' : undefined}
-            aria-current={i === at && !(stage === 'memory') ? 'true' : undefined}
-          >
-            {i % 2 === 0 && <span className={styles.lineNum}>{`${i / 2 + 1}.`}</span>}
-            {stage === 'memory' && i >= at ? '' : san}
-          </li>
-        ))}
-      </ol>
+      {split > 0 && (
+        <ol className={styles.line} aria-labelledby={lineId}>
+          {moves.slice(0, split).map(item)}
+        </ol>
+      )}
+      {stopNote && <div className={styles.stop}>{stopNote}</div>}
+      {split < moves.length && (
+        <ol className={styles.line} aria-label="The line, continued">
+          {moves.slice(split).map((san, k) => item(san, split + k))}
+        </ol>
+      )}
     </div>
   );
 
@@ -1363,10 +1358,6 @@ export default function PlayThrough({
       aria-label={`Practise ${name}`}
       tabIndex={-1}
     >
-      {/* Desktop: the steps go to the bar over the page's style tags. Phone:
-          under the board, so the board stays where the page board was. */}
-      {barSlot && createPortal(head, barSlot)}
-
       <div className={styles.body}>
         <div className={styles.board}>
           <Chessboard
@@ -1386,17 +1377,23 @@ export default function PlayThrough({
           />
         </div>
 
-        {!barSlot && head}
-
-        {panelSlot
-          ? createPortal(
-              <>
-                <div className={styles.slot}>{panel}</div>
-                {line}
-              </>,
-              panelSlot
-            )
-          : panel}
+        {/* Phone: the steps under the board, then the step, so the board stays
+            where the page board was. Desktop: one card beside it. */}
+        {panelSlot ? (
+          createPortal(
+            <div className={styles.card}>
+              {head}
+              {panel}
+              {line}
+            </div>,
+            panelSlot
+          )
+        ) : (
+          <>
+            {head}
+            {panel}
+          </>
+        )}
       </div>
     </div>
   );

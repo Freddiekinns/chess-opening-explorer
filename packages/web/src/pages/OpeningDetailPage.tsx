@@ -161,7 +161,6 @@ const OpeningDetailPage: React.FC = () => {
     null
   );
   const [practiceSlot, setPracticeSlot] = useState<HTMLDivElement | null>(null);
-  const [practiceBar, setPracticeBar] = useState<HTMLDivElement | null>(null);
   const openedPlayThrough = useRef(false);
   const openPlayThrough = useCallback(() => {
     openedPlayThrough.current = true;
@@ -1177,23 +1176,12 @@ const OpeningDetailPage: React.FC = () => {
           </h1>
           <StarButton filled={isSaved(opening.fen)} onClick={handleToggleRepertoire} size="md" />
         </div>
-        {/* Desktop: practice's mode bar takes the style tags' place, laid over
-            them, so the board below doesn't move when practice opens. */}
-        <div
-          className={
-            playingThrough && !isMobile
-              ? `${styles.tagsSlot} ${styles.practising}`
-              : styles.tagsSlot
-          }
-        >
-          <StyleTags
-            profile={opening.style_profile}
-            showPlans
-            centred
-            className={styles.tagPillsRow}
-          />
-          {!isMobile && <div ref={setPracticeBar} className={styles.practiceBar} />}
-        </div>
+        <StyleTags
+          profile={opening.style_profile}
+          showPlans
+          centred
+          className={styles.tagPillsRow}
+        />
       </div>
 
       {/* Two-Column Layout */}
@@ -1212,7 +1200,6 @@ const OpeningDetailPage: React.FC = () => {
               onBandChange={(next) => saveMyLevel(next, 'detail')}
               onClose={closePlayThrough}
               panelSlot={isMobile ? null : practiceSlot}
-              barSlot={isMobile ? null : practiceBar}
               onPlans={commonPlans.length > 0 ? readPlans : undefined}
               next={nextLine}
               initialSide={

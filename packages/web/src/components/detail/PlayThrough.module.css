@@ -372,24 +372,45 @@
 }
 
 .line {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 10px;
+  /* A scoresheet: one move pair per row, White's move under its number. */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 12px;
   margin: 0;
   padding: 0;
   list-style: none;
   font-family: var(--font-family-mono);
-  font-size: var(--text-sm);
+  font-size: var(--text-base);
   color: var(--color-text-primary);
 }
 
 .line li {
-  padding: 2px 4px;
+  min-height: 1.9em;
+  padding: 3px 6px;
   border-radius: var(--radius-sm);
+}
+
+/* White's move: the number takes the first column's start. */
+.lineNum {
+  display: inline-block;
+  min-width: 2.5em;
+  color: var(--color-text-muted);
+}
+
+.line li:nth-child(even) {
+  padding-left: calc(6px + 2.5em);
 }
 
 .line li[data-done] {
   color: var(--color-text-muted);
+}
+
+/* From memory: a move still to play is a blank line to fill in. */
+.line li[data-blank]::after {
+  content: '';
+  display: inline-block;
+  width: 3em;
+  border-bottom: 1px solid var(--border-default);
 }
 
 .line li[aria-current] {

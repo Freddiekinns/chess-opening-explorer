@@ -1278,10 +1278,11 @@ export default function PlayThrough({
           <li
             key={i}
             data-done={i < at ? '' : undefined}
+            data-blank={stage === 'memory' && i >= at ? '' : undefined}
             aria-current={i === at && !(stage === 'memory') ? 'true' : undefined}
           >
-            {i % 2 === 0 ? `${i / 2 + 1}.` : ''}
-            {stage === 'memory' && i >= at ? '…' : san}
+            {i % 2 === 0 && <span className={styles.lineNum}>{`${i / 2 + 1}.`}</span>}
+            {stage === 'memory' && i >= at ? '' : san}
           </li>
         ))}
       </ol>

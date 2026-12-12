@@ -176,7 +176,8 @@ async function walk(browser, W, H) {
       if (!done) await page.waitForTimeout(500);
       continue;
     }
-    if (/Your move as/.test(text)) {
+    // A longer puzzle's later moves say "What's your next move?" (fixed night 5).
+    if (/Your move as|your next move/.test(text)) {
       const id = (await panel.locator('a[href*="training"]').innerText()).trim();
       const pz = [...test.puzzles.white, ...test.puzzles.black].find((q) => q.id === id);
       if (!pz) { issues.push(`puzzle ${id} not in the API answer`); break; }

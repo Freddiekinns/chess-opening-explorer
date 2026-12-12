@@ -37,20 +37,24 @@ Did:
   went into the report with an offer of a cheaper rule.
 - Checks (Haiku verifier + inline): format, build, build:vercel pass; web
   916/916; backend 1,284/1,284 with sqlite3's suite not loading
-  (`--ignore-scripts`). Walks: Scotch at 4 sizes, no issues; WALK2.
+  (`--ignore-scripts`). Walks: Scotch at 4 sizes, no issues; the Ruy Lopez Closed
+  through every step at 375 and 1280, no issues, after fixing the walk script:
+  it stalled on a longer puzzle's second move ("What's your next move?", copy
+  from night 1), a gap in `walk.js`, not the feature.
 - Report posted in #249 (the week's last run).
 Killed / promoted: none.
 Decided: the comment counts as data; Q4 stays open. The finish on the phone
 also links to the plans. The team stays off #263 unless the owner says
 otherwise, since the comment says the owner takes it from Saturday.
-Asked / told the owner: the weekly report, REPORTLINK.
+Asked / told the owner: the weekly report,
+[7641276450](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7641276450).
 Next: the owner's word on the comment and Q4; then drop Watch folded into
 #276 (the comment's item 2 and 4), one level per page (item 3).
 Stopped because: #263's rework is done, reviewed, walked and pushed; the next
 items need a prototype slot or the owner's word, and #263 is the owner's now.
 Installed in the container: `npm ci --ignore-scripts` in `../rel` (worktree,
 not committed).
-Cost: 01:00–~02:15 UTC, main calls ~75; subagents 3 (Haiku verifier ~16k,
+Cost: 01:00–~02:40 UTC, main calls ~85; subagents 3 (Haiku verifier ~16k,
 Sonnet reviewer ~75k, Opus critic ~87k); builds 2 (#263 ×2) + state branch.
 
 ## Night 4 — 2026-12-11 — idea 12 prototyped (#278): a Ruy Lopez Closed is reached by about 1 in 200 beginners

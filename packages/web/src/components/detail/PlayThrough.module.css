@@ -55,19 +55,28 @@
 }
 
 .close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
   background: none;
-  border: 1px solid var(--border-default);
-  color: var(--color-text-primary);
+  border: none;
   border-radius: var(--radius-md);
-  width: 36px;
-  height: 36px;
-  font-size: 20px;
+  color: var(--color-text-secondary);
   cursor: pointer;
+  transition: var(--transition-fast);
 }
 
+.close:hover {
+  color: var(--color-text-primary);
+}
+
+/* The steps read as a book's running head: plain words, the current one
+   underlined in orange like the active nav, not pills (book-like pass). */
 .stages {
   display: flex;
-  gap: 6px;
+  gap: 4px 16px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -77,15 +86,21 @@
 
 .stage,
 .stageOn {
-  min-height: 32px;
-  padding: 4px 8px;
+  min-height: 44px;
+  padding: 0 2px;
   white-space: nowrap;
   background: none;
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-full);
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
   color: var(--color-text-secondary);
   font: inherit;
   cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.stage:not(:disabled):hover {
+  color: var(--color-text-primary);
 }
 
 .stage:disabled {
@@ -95,7 +110,7 @@
 
 .stageOn {
   color: var(--color-text-primary);
-  border-color: var(--color-brand-orange);
+  border-bottom-color: var(--color-brand-orange);
   font-weight: 600;
 }
 
@@ -148,6 +163,16 @@
   color: var(--color-text-secondary);
 }
 
+/* The first words of a stop, a note or the finish, set as a book sets a
+   section's opening: the headline face, on a line of its own. */
+.lead {
+  display: block;
+  margin-bottom: 2px;
+  font: var(--heading-card);
+  letter-spacing: -0.01em;
+  color: var(--color-text-primary);
+}
+
 /* A coaching note, not an alert: neutral, with a rule. When it names the move,
    the rule takes the answer arrow's colour, so the two read as one. */
 .note,
@@ -174,7 +199,8 @@
 .row {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 8px 16px;
   margin-top: 8px;
 }
 
@@ -194,10 +220,22 @@
   font-weight: 600;
 }
 
+/* Secondary actions read as the book's cross-references: underlined words
+   with a full-height hit area, so the one orange button is the way on. */
 .ghost {
+  padding: 0 4px;
   background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+  text-decoration-color: var(--border-default);
+  text-underline-offset: 4px;
+  transition: var(--transition-fast);
+}
+
+.ghost:hover {
   color: var(--color-text-primary);
-  border: 1px solid var(--border-default);
+  text-decoration-color: currentColor;
 }
 
 .bars {
@@ -346,7 +384,6 @@
   text-align: left;
   background: var(--surface-raised);
   border: 1px solid var(--border-default);
-  border-left: 3px solid var(--color-brand-orange);
   border-radius: var(--radius-lg);
 }
 
@@ -357,7 +394,19 @@
 }
 
 .mode strong {
+  font-family: var(--font-family-headline);
   color: var(--color-text-primary);
+}
+
+/* The bar keeps the style tags' slim height: pointer-sized steps there. */
+.bar .stage,
+.bar .stageOn {
+  min-height: 32px;
+}
+
+.bar .close {
+  width: 32px;
+  height: 32px;
 }
 
 .bar .stages {
@@ -371,11 +420,6 @@
   display: flex;
   align-items: center;
   gap: 6px;
-}
-
-.bar .stages li + li::before {
-  content: '→';
-  color: var(--color-text-muted);
 }
 
 .bar .stage::before,

@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useId, useMemo, useRef, useState } from 
 import { createPortal } from 'react-dom';
 import { Chess, type Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
+import { X } from 'lucide-react';
 import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
 import { trackEvent } from '../../lib/analytics';
 import { useAudio } from '../../hooks/useAudio';
@@ -961,7 +962,7 @@ export default function PlayThrough({
           {!playing && paused !== null && paused < moves.length && (
             <>
               <p>
-                <strong>What {opp} plays here</strong>
+                <strong className={styles.lead}>What {opp} plays here</strong>
               </p>
               <Bars data={rowsAt(paused)} line={moves[paused]} mover={moverAt(paused)} />
               {levelPicker(true)}
@@ -976,7 +977,7 @@ export default function PlayThrough({
           {!playing && paused === moves.length && (
             <>
               <p>
-                <strong>That&apos;s the line.</strong>
+                <strong className={styles.lead}>That&apos;s the line.</strong>
                 {endRows.length > 0 ? ` What ${sideName(moverAt(moves.length))} plays next:` : ''}
               </p>
               {endRows.length > 0 && (
@@ -1024,7 +1025,7 @@ export default function PlayThrough({
             </p>
           ) : (
             <p>
-              <strong>
+              <strong className={styles.lead}>
                 {repeats === 0
                   ? 'Spot on: the whole line from memory, first go.'
                   : wholeMisses === 0
@@ -1102,7 +1103,7 @@ export default function PlayThrough({
             <p>Back to move {Math.floor(branch.ply / 2) + 1}…</p>
           ) : (
             <p>
-              <strong>
+              <strong className={styles.lead}>
                 What if {opp} plays {moveLabel(branch.ply, branch.dev)} instead of{' '}
                 {moveLabel(branch.ply, moves[branch.ply])}?
               </strong>{' '}
@@ -1139,13 +1140,13 @@ export default function PlayThrough({
           )}
           {!puzzleDone && pStep === 1 && puzzleSide && (
             <p>
-              <strong>Your move as {sideName(puzzleSide)}.</strong> That was a mistake. How do you
-              punish it?
+              <strong className={styles.lead}>Your move as {sideName(puzzleSide)}.</strong> That was
+              a mistake. How do you punish it?
             </p>
           )}
           {!puzzleDone && pStep > 1 && pStep % 2 === 1 && puzzleSide && (
             <p>
-              <strong>
+              <strong className={styles.lead}>
                 Right. {sideName(puzzleSide === 'white' ? 'black' : 'white')} replied {puzzleReply}.
               </strong>{' '}
               What&apos;s your next move?
@@ -1155,7 +1156,7 @@ export default function PlayThrough({
           {puzzleDone && (
             <>
               <p>
-                <strong>
+                <strong className={styles.lead}>
                   {pMisses >= 2 ? 'That one is worth another look later.' : 'Solved!'}
                 </strong>
               </p>
@@ -1177,7 +1178,8 @@ export default function PlayThrough({
       {stage === 'done' && (
         <>
           <p>
-            <strong>{learned ? 'Nice work.' : 'Test done.'}</strong> {doneSummary}.
+            <strong className={styles.lead}>{learned ? 'Nice work.' : 'Test done.'}</strong>{' '}
+            {doneSummary}.
           </p>
           {branches.length + puzzles.length === 0 && (
             <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
@@ -1319,7 +1321,7 @@ export default function PlayThrough({
         })}
       </ol>
       <button type="button" className={styles.close} onClick={close} aria-label="Close practice">
-        ×
+        <X size={18} strokeWidth={1.75} aria-hidden="true" />
       </button>
     </div>
   );

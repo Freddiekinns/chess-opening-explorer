@@ -197,7 +197,8 @@ describe('PlayThrough panel height', () => {
   it("reserves a stop's height, so the card does not resize between steps", () => {
     const css = readFileSync(resolve(__dirname, '../PlayThrough.module.css'), 'utf8');
     const panel = css.match(/\.panel \{[^}]*\}/)![0];
-    expect(panel).toMatch(/min-height: 13\.5rem/);
+    // 14rem (224 px): a stop measured 217 px, just over 13.5rem's 216.
+    expect(panel).toMatch(/min-height: 14rem/);
   });
 });
 

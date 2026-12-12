@@ -273,8 +273,13 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('c7', 'c6')).toBe(true);
     await tick(600);
     expect(drop('d7', 'd5')).toBe(true);
-    // A miss means the part again, from the start, until it is clean.
-    expect(screen.getByText("Once more from the start, until it's clean.")).toBeTruthy();
+    // A miss means the part again, from the start, until it is clean. The
+    // right move is acknowledged first, and stays green until the rewind
+    // (critique F2, 2026-12-12).
+    expect(screen.getByText("Right. Once more from the start, until it's clean.")).toBeTruthy();
+    await tick(600);
+    expect(squareStyles?.d5?.background).toContain('--color-annotation');
+    expect(squareStyles?.d7?.background).toContain('--color-annotation');
     await tick(1800);
     expect(drop('c7', 'c6')).toBe(true);
     await tick(600);
@@ -307,7 +312,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('c2', 'c3')).toBe(true);
     await tick(600);
     expect(drop('d2', 'd4')).toBe(true);
-    expect(screen.getByText("Part 2 again, until it's clean.")).toBeTruthy();
+    expect(screen.getByText("Right. Once more from move 3, until it's clean.")).toBeTruthy();
     await tick(1800); // back to the position before 2...Nc6, which replays
     expect(position).toBe(fensOf(moves)[4]);
     for (const [f, t] of white.slice(2)) {
@@ -359,7 +364,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('c2', 'c3')).toBe(true);
     await tick(600);
     expect(drop('d2', 'd4')).toBe(true);
-    expect(screen.getByText("Part 2 again, until it's clean.")).toBeTruthy();
+    expect(screen.getByText("Right. Once more from move 3, until it's clean.")).toBeTruthy();
     await tick(1800);
     expect(position).toBe(fensOf(moves)[4]);
     for (const [f, t] of white.slice(2)) {

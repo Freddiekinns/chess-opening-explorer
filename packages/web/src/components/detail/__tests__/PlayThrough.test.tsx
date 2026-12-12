@@ -1039,7 +1039,8 @@ describe('PlayThrough (experiment prototype)', () => {
     const items = within(within(slot).getByRole('list', { name: 'The line' })).getAllByRole(
       'listitem'
     );
-    expect(items.map((li) => li.textContent)).toEqual(['1.e4', '…', '2.…', '…', '3.…']);
+    // A scoresheet with blank slots: "2.…" would read as Black's second move.
+    expect(items.map((li) => li.textContent)).toEqual(['1.e4', '', '2.', '', '3.']);
     cleanup();
     slot.remove();
   });

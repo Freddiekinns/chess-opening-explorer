@@ -286,7 +286,8 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('d7', 'd5')).toBe(true);
     await tick(600);
     expect(screen.getByText('Done: the whole line from memory.')).toBeTruthy();
-    expect(screen.getByText(/1 part needed another go/)).toBeTruthy();
+    // A one-part line never showed parts, so the count is in goes (critique F12).
+    expect(screen.getByText(/It took 1 more go\./)).toBeTruthy();
   });
 
   it('repeats only the part with a miss, then plays the whole line once through', async () => {
@@ -378,9 +379,7 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(drop(f, t)).toBe(true);
       await tick(600);
     }
-    expect(
-      screen.getByText('Done: the whole line clean, after going back over 1 slip.')
-    ).toBeTruthy();
+    expect(screen.getByText('Done: the whole line clean, after fixing 1 mistake.')).toBeTruthy();
   });
 
   it('says when a miss is a move many players at this level play', async () => {
@@ -454,7 +453,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    fireEvent.click(screen.getByRole('button', { name: 'Test yourself: 1 surprise, 3 puzzles →' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself: 1 sideline, 3 puzzles →' }));
     await tick(1200);
     expect(screen.getByText(/What if White plays 2.Nf3 instead of 2.d4\?/)).toBeTruthy();
     expect(position).toBe(fensOf(['e4', 'c6', 'Nf3'])[3]);
@@ -467,7 +466,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('d7', 'd5')).toBe(true);
     expect(
       screen.getByText(
-        'Yes! 2...d5 is the usual answer at your level (60% of games), and the engine rates it sound.'
+        'Yes! 2...d5 is the usual answer at your level (60% of games), and the engine likes it too.'
       )
     ).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -482,7 +481,7 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(screen.getByText('Solved!')).toBeTruthy();
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(screen.getByText(/found 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
+    expect(screen.getByText(/answered 1 of 1 sideline, solved 3 of 3 puzzles/)).toBeTruthy();
   });
 
   // Owner, #249 (2026-12-08): "where we correct the player and say move is x we
@@ -710,7 +709,10 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.getByText("e5 isn't this line. Try again.")).toBeTruthy();
     fireEvent.change(box, { target: { value: 'Ke2' } });
     fireEvent.submit(box);
-    expect(screen.getByText(/Ke2 isn't a legal move here/)).toBeTruthy();
+    // The example is a move Black can play here, not White's Nf3 (critique F17).
+    expect(
+      screen.getByText(/Ke2 isn't a legal move here\. Try again, for example N[acfh]6\./)
+    ).toBeTruthy();
     fireEvent.change(box, { target: { value: 'c6' } });
     fireEvent.submit(box);
     await tick(600);
@@ -791,7 +793,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount("King's Knight Opening", fensOf(moves)[3], moves);
     await watchToTheEnd();
     fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
-    expect(screen.getByText(/Tap or drag a piece, or type the move\./)).toBeTruthy();
+    expect(screen.getByText(/Tap or drag a piece, or press Tab to type the move\./)).toBeTruthy();
     drop('e2', 'e4');
     await tick(600);
     expect(screen.queryByText(/Tap or drag a piece/)).toBeNull();
@@ -1029,7 +1031,7 @@ describe('PlayThrough (experiment prototype)', () => {
       }
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(screen.getByText(/Found 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
+    expect(screen.getByText(/Answered 1 of 1 sideline, solved 3 of 3 puzzles/)).toBeTruthy();
     expect(screen.getByText('Test done.')).toBeTruthy();
     expect(screen.queryByText(/played it from memory/)).toBeNull();
   });

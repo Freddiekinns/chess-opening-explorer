@@ -672,11 +672,33 @@
   }
 }
 
-/* Practice's mode bar (PlayThrough), lined up with the two columns below it. */
+/* Practice's mode bar (PlayThrough) sits over the style tags, in the title
+   area's lower band, rather than in a new row above the columns: opening
+   practice moved the board down 74 px (owner, 2026-12-12). */
+.tagsSlot {
+  position: relative;
+}
+
+/* A page with no tags still has the room the bar needs. */
+.practising {
+  min-height: 21px;
+}
+
+.practising > :not(.practiceBar) {
+  visibility: hidden;
+}
+
 .practiceBar {
-  max-width: 1400px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -12px;
+}
+
+/* Lined up with the two columns below. */
+.practiceBar > * {
+  max-width: calc(1400px - 2 * var(--space-4));
   margin: 0 auto;
-  padding: var(--space-4) var(--space-4) 0;
 }
 
 .practiceBar:empty {

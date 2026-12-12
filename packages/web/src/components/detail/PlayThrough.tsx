@@ -599,10 +599,10 @@ export default function PlayThrough({
         const share = g2 && r ? g2.games / r.totalGames : 0;
         setMemNote(
           n >= 2
-            ? `The move here is ${moveLabel(memPly, moves[memPly])}. Play it to carry on.`
+            ? `It's ${moveLabel(memPly, moves[memPly])}. Play it to continue.`
             : share >= 0.05
-              ? `${played.san} is a real move here (${pct(share)} of games at your level), but it's a different line. Have another go.`
-              : `${played.san} isn't this line. Have another go.`
+              ? `${played.san} is played in ${pct(share)} of games at your level, but it's another line. Try again.`
+              : `${played.san} isn't this line. Try again.`
         );
         return false;
       }
@@ -853,24 +853,26 @@ export default function PlayThrough({
   ].filter(Boolean) as string[];
   const doneSummary = doneParts.join(', ').replace(/^./, (c) => c.toUpperCase());
 
-  // Also just before the test, whose surprises and puzzles are per level (owner, #249).
-  const levelPicker = onBandChange && (
-    <label className={styles.level}>
-      Your level
-      <select
-        value={level}
-        onChange={(e) => onBandChange(e.target.value as BandId)}
-        aria-label="Your level"
-      >
-        {!FILE_LEVELS.includes(level) && <option value={level}>{levelText}</option>}
-        {PICKABLE.map((b) => (
-          <option key={b.id} value={b.id}>
-            {b.label} ({b.range})
-          </option>
-        ))}
-      </select>
-    </label>
-  );
+  // Where Watch shows the shares (owner, 2026-12-12: not asked up front), and
+  // just before the test, whose surprises and puzzles are per level (owner, #249).
+  const levelPicker = (inline = false) =>
+    onBandChange && (
+      <label className={inline ? styles.levelInline : styles.level}>
+        {inline ? 'At' : 'Your level'}
+        <select
+          value={level}
+          onChange={(e) => onBandChange(e.target.value as BandId)}
+          aria-label="Your level"
+        >
+          {!FILE_LEVELS.includes(level) && <option value={level}>{levelText}</option>}
+          {PICKABLE.map((b) => (
+            <option key={b.id} value={b.id}>
+              {b.label} ({b.range})
+            </option>
+          ))}
+        </select>
+      </label>
+    );
 
   const panel = (
     <section
@@ -885,10 +887,9 @@ export default function PlayThrough({
           {bands && ply === 0 && !playing && paused === null && (
             <>
               <p>
-                We&apos;ll play the line through as <strong>{sideName(side)}</strong>, pausing
-                wherever players at <strong>{levelText}</strong> tend to go different ways.
+                Watch the line as <strong>{sideName(side)}</strong>. It stops where your opponents
+                often leave it.
               </p>
-              {levelPicker}
               <div className={styles.row}>
                 <button type="button" className={styles.primary} onClick={restartWatch}>
                   ▶ Play the line
@@ -918,9 +919,10 @@ export default function PlayThrough({
           {!playing && paused !== null && paused < moves.length && (
             <>
               <p>
-                <strong>{opp} has a real choice here.</strong> What players at {levelText} go for:
+                <strong>What {opp} plays here</strong>
               </p>
               <Bars data={rowsAt(paused)} line={moves[paused]} mover={moverAt(paused)} />
+              {levelPicker(true)}
               <p className={styles.muted}>
                 This line carries on with {moveLabel(paused, moves[paused])}.
               </p>
@@ -933,11 +935,14 @@ export default function PlayThrough({
             <>
               <p>
                 <strong>That&apos;s the line.</strong>
-                {endRows.length > 0
-                  ? ` From here, ${sideName(moverAt(moves.length))} at ${levelText} usually goes:`
-                  : ''}
+                {endRows.length > 0 ? ` What ${sideName(moverAt(moves.length))} plays next:` : ''}
               </p>
-              {endRows.length > 0 && <Bars data={endRows} mover={moverAt(moves.length)} />}
+              {endRows.length > 0 && (
+                <>
+                  <Bars data={endRows} mover={moverAt(moves.length)} />
+                  {levelPicker(true)}
+                </>
+              )}
               <div className={styles.row}>
                 <button type="button" className={styles.primary} onClick={startMemory}>
                   Now you play it →
@@ -1012,7 +1017,7 @@ export default function PlayThrough({
             </p>
           )}
           {memNote && <p className={answer ? styles.noteAnswer : styles.note}>{memNote}</p>}
-          {memPly >= moves.length && rewindTo === null && hasTest && levelPicker}
+          {memPly >= moves.length && rewindTo === null && hasTest && levelPicker()}
           {memPly >= moves.length && rewindTo === null && (
             <div className={styles.row}>
               <button

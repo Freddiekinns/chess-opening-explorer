@@ -195,10 +195,10 @@ describe('PlayThrough (experiment prototype)', () => {
 
   it('pauses where the opponents split, then shows what comes next at the end', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
     fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
     await tick(5000);
-    expect(screen.getByText(/White has a real choice here/)).toBeTruthy();
+    expect(screen.getByText(/What White plays here/)).toBeTruthy();
     expect(screen.getByText('This line carries on with 2.d4.')).toBeTruthy();
     expect(screen.getByText('40%')).toBeTruthy(); // of all 10,000 games, not of the top moves
     expect(screen.getAllByText('White wins 48%')).toHaveLength(3);
@@ -215,9 +215,9 @@ describe('PlayThrough (experiment prototype)', () => {
     fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     await tick(600); // White's 1.e4 plays itself
     expect(drop('e7', 'e5')).toBe(false);
-    expect(screen.getByText("e5 isn't this line. Have another go.")).toBeTruthy();
+    expect(screen.getByText("e5 isn't this line. Try again.")).toBeTruthy();
     expect(drop('e7', 'e6')).toBe(false);
-    expect(screen.getByText('The move here is 1...c6. Play it to carry on.')).toBeTruthy();
+    expect(screen.getByText("It's 1...c6. Play it to continue.")).toBeTruthy();
     expect(drop('c7', 'c6')).toBe(true);
     await tick(600);
     expect(drop('d7', 'd5')).toBe(true);
@@ -335,25 +335,32 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('a2', 'a3')).toBe(false); // 2,000 of 10,000 games in the mock
     expect(
       screen.getByText(
-        "a3 is a real move here (20% of games at your level), but it's a different line. Have another go."
+        "a3 is played in 20% of games at your level, but it's another line. Try again."
       )
     ).toBeTruthy();
     expect(drop('h2', 'h3')).toBe(false);
-    expect(screen.getByText('The move here is 1.e4. Play it to carry on.')).toBeTruthy();
+    expect(screen.getByText("It's 1.e4. Play it to continue.")).toBeTruthy();
   });
 
-  it("fetches the learner's level's test, and offers the level to change", async () => {
+  // Owner, 2026-12-12: not asked up front, but changeable where the shares show.
+  it("fetches the learner's level's test, and offers the level where the moves are shown", async () => {
     const onBandChange = vi.fn();
-    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1800', onBandChange);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', onBandChange);
+    expect(screen.queryByLabelText('Your level')).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    await tick(5000);
+    expect(screen.getByText(/What White plays here/)).toBeTruthy();
     fireEvent.change(screen.getByLabelText('Your level'), { target: { value: 'u1400' } });
     expect(onBandChange).toHaveBeenCalledWith('u1400');
-    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+    await tick(5000);
+    expect(screen.getByLabelText('Your level')).toBeTruthy(); // and at the line's end
     fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     await tick(600);
     const urls = (global.fetch as unknown as { mock: { calls: string[][] } }).mock.calls.map(
       (c) => c[0]
     );
-    expect(urls).toContain(`/api/openings/play-through/${encodeURIComponent(CARO_FEN)}?level=1800`);
+    expect(urls).toContain(`/api/openings/play-through/${encodeURIComponent(CARO_FEN)}?level=1400`);
   });
 
   it('uses Intermediate puzzles and no surprises for All levels', async () => {
@@ -643,7 +650,7 @@ describe('PlayThrough (experiment prototype)', () => {
     const box = screen.getByLabelText('Type your move');
     fireEvent.change(box, { target: { value: 'e5' } });
     fireEvent.submit(box);
-    expect(screen.getByText("e5 isn't this line. Have another go.")).toBeTruthy();
+    expect(screen.getByText("e5 isn't this line. Try again.")).toBeTruthy();
     fireEvent.change(box, { target: { value: 'Ke2' } });
     fireEvent.submit(box);
     expect(screen.getByText(/Ke2 isn't a legal move here/)).toBeTruthy();
@@ -701,7 +708,7 @@ describe('PlayThrough (experiment prototype)', () => {
     const box = screen.getByLabelText('Type your move');
     fireEvent.change(box, { target: { value: 'nf6' } });
     fireEvent.submit(box);
-    expect(screen.getByText("Nf6 isn't this line. Have another go.")).toBeTruthy();
+    expect(screen.getByText("Nf6 isn't this line. Try again.")).toBeTruthy();
   });
 
   it('ends at memory when no puzzles fit the line', async () => {
@@ -777,7 +784,7 @@ describe('PlayThrough (experiment prototype)', () => {
   ])('picks the side from the name: %s → %s', async (name, side) => {
     const moves = ['e4', 'e5', 'Nf3'];
     await mount(name, fensOf(moves)[3], moves);
-    expect(screen.getByText(/play the line through as/).textContent).toContain(side);
+    expect(screen.getByText(/Watch the line as/).textContent).toContain(side);
   });
 
   it('shows the line move at a pause even when it is not in the top three', async () => {
@@ -825,9 +832,9 @@ describe('PlayThrough (experiment prototype)', () => {
   it('plays White by default for a White opening, and can switch sides', async () => {
     const moves = ['e4', 'e5', 'Nf3'];
     await mount("King's Knight Opening", fensOf(moves)[3], moves);
-    expect(screen.getByText(/play the line through as/).textContent).toContain('White');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('White');
     fireEvent.click(screen.getByRole('button', { name: /Play as Black instead/ }));
-    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
   });
 
   // Owner, #249 (12-09): a rough rubric for the obvious ones. A name with no
@@ -837,7 +844,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount('Sicilian: Sozin-Najdorf', fensOf(moves)[3], moves, '1400', undefined, {
       family: 'sicilian',
     });
-    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
   });
 
   it("keeps the name's own word over the family's side", async () => {
@@ -852,7 +859,7 @@ describe('PlayThrough (experiment prototype)', () => {
         family: 'sicilian',
       }
     );
-    expect(screen.getByText(/play the line through as/).textContent).toContain('White');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('White');
   });
 
   // Owner, #249 (12-09 23:06): "Alapin is clearly an opening for white." White's
@@ -877,7 +884,7 @@ describe('PlayThrough (experiment prototype)', () => {
   ])("plays White's systems against a Black family as White: %s → %s", async (name, side) => {
     const moves = ['e4', 'c5', 'c3'];
     await mount(name, fensOf(moves)[3], moves, '1400', undefined, { family: 'sicilian' });
-    expect(screen.getByText(/play the line through as/).textContent).toContain(side);
+    expect(screen.getByText(/Watch the line as/).textContent).toContain(side);
   });
 
   it("lists exactly the families that families.json marks as Black's", () => {
@@ -1115,7 +1122,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount('French: Exchange, 4.Nf3 Nf6', fensOf(moves)[3], moves, '1400', undefined, {
       initialSide: 'black',
     });
-    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
   });
 
   it('does not refetch or restart Watch when the page re-renders with the same line', async () => {

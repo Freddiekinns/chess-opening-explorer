@@ -1,13 +1,4 @@
-import React, {
-  useState,
-  useEffect,
-  useCallback,
-  useRef,
-  useMemo,
-  CSSProperties,
-  lazy,
-  Suspense,
-} from 'react';
+import React, { useState, useEffect, useCallback, useRef, useMemo, CSSProperties } from 'react';
 import { useParams, useLocation, useNavigate, Link } from 'react-router-dom';
 import { Chess, Move, Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
@@ -55,9 +46,14 @@ import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that
 // never practises doesn't pay for it; with the flag on, the page fetches it
-// after render so Practice opens without a wait.
-const loadPlayThrough = () => import('../components/detail/PlayThrough');
-const PlayThrough = lazy(loadPlayThrough);
+// after render so Practice opens without a wait. Not React.lazy: a lazy
+// component suspends on its first render even with its chunk loaded, and the
+// board blanked for ~300 ms (owner, 2026-12-12). The page board stays until the
+// module is in hand, then practice replaces it in one render.
+type PlayThroughComponent = (typeof import('../components/detail/PlayThrough'))['default'];
+let loadedPlayThrough: PlayThroughComponent | null = null;
+const loadPlayThrough = () =>
+  import('../components/detail/PlayThrough').then((m) => (loadedPlayThrough = m.default));
 
 // Use ChessOpening type from shared
 type Opening = ChessOpening & {
@@ -148,9 +144,12 @@ const OpeningDetailPage: React.FC = () => {
     PLAY_THROUGH_ON ||
     new URLSearchParams(location.search).get('lab') === 'playthrough' ||
     window.location.hostname.endsWith('.vercel.app');
+  const [PlayThrough, setPlayThrough] = useState<PlayThroughComponent | null>(
+    () => loadedPlayThrough
+  );
   useEffect(() => {
-    if (labPlayThrough) void loadPlayThrough();
-  }, [labPlayThrough]);
+    if (labPlayThrough && !PlayThrough) void loadPlayThrough().then((c) => setPlayThrough(() => c));
+  }, [labPlayThrough, PlayThrough]);
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -1202,32 +1201,30 @@ const OpeningDetailPage: React.FC = () => {
         {/* Left Column - Position Explorer (45%) */}
         <div className="left-column position-explorer">
           {/* Practice takes the page's own board (experiment, Gate C). */}
-          {playingThrough ? (
-            <Suspense fallback={null}>
-              <PlayThrough
-                key={opening.fen}
-                name={opening.name}
-                family={opening.family_id}
-                fen={opening.fen}
-                moves={getMovesList()}
-                band={myLevel}
-                onBandChange={(next) => saveMyLevel(next, 'detail')}
-                onClose={closePlayThrough}
-                panelSlot={isMobile ? null : practiceSlot}
-                barSlot={isMobile ? null : practiceBar}
-                onPlans={commonPlans.length > 0 ? readPlans : undefined}
-                next={nextLine}
-                initialSide={
-                  locationState.playThroughSide === 'white' ||
-                  locationState.playThroughSide === 'black'
-                    ? locationState.playThroughSide
-                    : pickedSide?.fen === opening.fen
-                      ? pickedSide.side
-                      : undefined
-                }
-                onSideChange={(side) => setPickedSide({ fen: opening.fen, side })}
-              />
-            </Suspense>
+          {playingThrough && PlayThrough ? (
+            <PlayThrough
+              key={opening.fen}
+              name={opening.name}
+              family={opening.family_id}
+              fen={opening.fen}
+              moves={getMovesList()}
+              band={myLevel}
+              onBandChange={(next) => saveMyLevel(next, 'detail')}
+              onClose={closePlayThrough}
+              panelSlot={isMobile ? null : practiceSlot}
+              barSlot={isMobile ? null : practiceBar}
+              onPlans={commonPlans.length > 0 ? readPlans : undefined}
+              next={nextLine}
+              initialSide={
+                locationState.playThroughSide === 'white' ||
+                locationState.playThroughSide === 'black'
+                  ? locationState.playThroughSide
+                  : pickedSide?.fen === opening.fen
+                    ? pickedSide.side
+                    : undefined
+              }
+              onSideChange={(side) => setPickedSide({ fen: opening.fen, side })}
+            />
           ) : (
             /* Interactive Chessboard with immediate navigation */
             <div className={`chessboard-section ${styles.boardSectionCompact}`}>

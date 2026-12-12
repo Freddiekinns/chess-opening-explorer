@@ -1,11 +1,16 @@
+/* The page board's own frame (.chessboard-section with OpeningDetailPage's
+   boardSectionCompact), so practice replaces the board in place: with 12 px
+   sides the board came out 8 px wider wherever the column's width, not the
+   window's height, set its size (owner, 2026-12-12, at 2560 px). */
 .root {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding: 12px;
-  background: var(--surface-raised);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
   color: var(--color-text-primary);
 }
 

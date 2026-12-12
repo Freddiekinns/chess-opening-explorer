@@ -1302,7 +1302,9 @@ export default function PlayThrough({
       aria-label={`Practise ${name}`}
       tabIndex={-1}
     >
-      {barSlot ? createPortal(head, barSlot) : head}
+      {/* Desktop: the steps go to the bar over the page's style tags. Phone:
+          under the board, so the board stays where the page board was. */}
+      {barSlot && createPortal(head, barSlot)}
 
       <div className={styles.body}>
         <div className={styles.board}>
@@ -1322,6 +1324,8 @@ export default function PlayThrough({
             }}
           />
         </div>
+
+        {!barSlot && head}
 
         {panelSlot
           ? createPortal(

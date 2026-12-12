@@ -1028,6 +1028,22 @@ describe('PlayThrough (experiment prototype)', () => {
     slot.remove();
   });
 
+  it("doesn't give From memory's answers away in the line's moves", async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      panelSlot: slot,
+    });
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    const items = within(within(slot).getByRole('list', { name: 'The line' })).getAllByRole(
+      'listitem'
+    );
+    expect(items.map((li) => li.textContent)).toEqual(['1.e4', '…', '2.…', '…', '3.…']);
+    cleanup();
+    slot.remove();
+  });
+
   it('links back to the plans at the finish', async () => {
     const onPlans = vi.fn();
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];

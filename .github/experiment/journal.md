@@ -3,20 +3,55 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
-## Night 5 — 2026-12-12 — (in progress)
+## Night 5 — 2026-12-12 — #263's practice is a mode with edges; the 12-11 comment held as data
 Tag: deliver
 Plan: #249 has a long feedback comment from the `Freddiekinns` login
 ([7621982616](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7621982616)),
 but it carries Claude Code's footer, and no owner-authored commit backs it, so
 under the charter it is data, not the owner's word. What it asks for on #263
-(practice as a mode with edges: one bar, the line's moves in the empty column,
-the page below hidden on desktop) is a design call the team owns, and it
-matches spike 29's own note of the desktop gap. So I take that up on my own
-judgment, and hold what needs a real yes: question 4 (a data run) stays open.
-Then the weekly report through the critic, with a line asking the owner to
-confirm the comment. Explore is deferred: the mode rework comes first.
-Would change my mind: the rework can't be done without a large rewrite of
-#263, or the owner's own commits land on #263 tonight.
+(practice as a mode with edges) is a design call the team owns, and it matches
+spike 29's note of the desktop gap. So I take that up on my own judgment, and
+hold what needs a real yes: question 4 (a data run). Then the weekly report
+through the critic. Explore deferred: the mode rework first.
+Would change my mind: a large rewrite needed, or owner commits on #263 tonight.
+Did:
+- **#263** (`9a738313`…`dae518fa`, pushed, tests first each time). Desktop: a
+  mode bar across both columns ("Practising as White · 1. Watch → 2. From
+  memory → 3. Test yourself", ×), portalled from PlayThrough into a page slot;
+  the line as a scoresheet in the right column (played dimmed, next ringed,
+  From memory's moves still to play as blank slots: a first version showed the
+  whole line and gave the answers away); plans and resources hidden while
+  practising. Both sizes: the finish's "Back to the page" becomes "Read the
+  plans for this line", which scrolls a frame after Back's scroll restore and
+  focuses the plans.
+- Code review (Sonnet): 2 important, both fixed and checked in Chromium: CSS
+  counter numbers leaked into the step buttons' names (now `content: … / ''`);
+  focus stayed on Practice off screen after "Read the plans". Nits taken:
+  double-tap guard, `useId`, no `aria-current` on a hidden move. Not taken:
+  the bar's own landmark role.
+- Critic (Opus, high) on the report: "the phone is unchanged" was false (the
+  finish changed); the line card filled only part of the column and "2.…"
+  reads as Black's move (→ the scoresheet); the report leaned on the comment
+  as the owner's while saying it wasn't; the walk covered only the Scotch.
+  All taken. Its view of the owner's likely objection ("of course it's mine")
+  went into the report with an offer of a cheaper rule.
+- Checks (Haiku verifier + inline): format, build, build:vercel pass; web
+  916/916; backend 1,284/1,284 with sqlite3's suite not loading
+  (`--ignore-scripts`). Walks: Scotch at 4 sizes, no issues; WALK2.
+- Report posted in #249 (the week's last run).
+Killed / promoted: none.
+Decided: the comment counts as data; Q4 stays open. The finish on the phone
+also links to the plans. The team stays off #263 unless the owner says
+otherwise, since the comment says the owner takes it from Saturday.
+Asked / told the owner: the weekly report, REPORTLINK.
+Next: the owner's word on the comment and Q4; then drop Watch folded into
+#276 (the comment's item 2 and 4), one level per page (item 3).
+Stopped because: #263's rework is done, reviewed, walked and pushed; the next
+items need a prototype slot or the owner's word, and #263 is the owner's now.
+Installed in the container: `npm ci --ignore-scripts` in `../rel` (worktree,
+not committed).
+Cost: 01:00–~02:15 UTC, main calls ~75; subagents 3 (Haiku verifier ~16k,
+Sonnet reviewer ~75k, Opus critic ~87k); builds 2 (#263 ×2) + state branch.
 
 ## Night 4 — 2026-12-11 — idea 12 prototyped (#278): a Ruy Lopez Closed is reached by about 1 in 200 beginners
 Tag: deliver

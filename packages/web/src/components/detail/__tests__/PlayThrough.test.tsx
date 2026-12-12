@@ -193,6 +193,15 @@ describe('PlayThrough (experiment prototype)', () => {
   beforeEach(() => vi.useFakeTimers());
   afterEach(() => vi.useRealTimers());
 
+  // Owner, 2026-12-12: the board must stay where the page board was. On a phone
+  // (no bar slot) the steps above it pushed it 44 px down; below it, it stays.
+  it('puts the steps under the board on a phone, so the board does not move', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    const steps = screen.getByRole('list', { name: 'Steps' });
+    const board = screen.getByTestId('board');
+    expect(board.compareDocumentPosition(steps) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
   it('pauses where the opponents split, then shows what comes next at the end', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');

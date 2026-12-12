@@ -641,8 +641,8 @@ export default function PlayThrough({
           setBGood((n) => n + 1);
           setBNote(
             played.san === branch.reply
-              ? `Yes! ${mv} is the usual answer at your level (${sh} of games), and the engine rates it sound.`
-              : `Good move: the engine rates it sound. The usual answer at your level is ${mv} (${sh} of games).`
+              ? `Yes! ${mv} is the usual answer at your level (${sh} of games), and the engine likes it too.`
+              : `Good move, and the engine agrees. Most players at your level go ${mv} here (${sh} of games).`
           );
           return true;
         }
@@ -837,7 +837,10 @@ export default function PlayThrough({
       }
     }
     if (!m) {
-      setTypedNote(`${text} isn't a legal move here. Try again, for example Nf3.`);
+      // The example is one the learner's side can play here (critique F17).
+      const legal = new Chess(typedFen).moves();
+      const eg = legal.find((x) => /^N[a-h][1-8]$/.test(x)) ?? legal[0];
+      setTypedNote(`${text} isn't a legal move here. Try again, for example ${eg}.`);
       return;
     }
     setTypedNote(null);
@@ -868,7 +871,7 @@ export default function PlayThrough({
   const doneParts = [
     learned && 'you played it from memory',
     branches.length > 0 &&
-      `found ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
+      `answered ${bGood} of ${branches.length} ${branches.length === 1 ? 'sideline' : 'sidelines'}`,
     puzzles.length > 0 && `solved ${solved} of ${puzzles.length} puzzles`,
   ].filter(Boolean) as string[];
   const doneSummary = doneParts.join(', ').replace(/^./, (c) => c.toUpperCase());
@@ -878,7 +881,7 @@ export default function PlayThrough({
   const levelPicker = (inline = false) =>
     onBandChange && (
       <label className={inline ? styles.levelInline : styles.level}>
-        {inline ? 'At' : 'Your level'}
+        Your level
         <select
           value={level}
           onChange={(e) => onBandChange(e.target.value as BandId)}
@@ -912,7 +915,7 @@ export default function PlayThrough({
               </p>
               <div className={styles.row}>
                 <button type="button" className={styles.primary} onClick={restartWatch}>
-                  ▶ Play the line
+                  Play the line
                 </button>
                 <button
                   type="button"
@@ -1020,7 +1023,7 @@ export default function PlayThrough({
                 {pass === 'parts' &&
                   repeats === 0 &&
                   !mine.some((i) => i < memPly) &&
-                  ' Tap or drag a piece, or type the move.'}
+                  ' Tap or drag a piece, or press Tab to type the move.'}
               </span>
             </p>
           ) : (
@@ -1030,13 +1033,14 @@ export default function PlayThrough({
                   ? 'Spot on: the whole line from memory, first go.'
                   : wholeMisses === 0
                     ? `Done: the whole line from memory${parts.length > 1 ? ', in one go' : ''}.`
-                    : `Done: the whole line clean, after going back over ${wholeMisses} ${wholeMisses === 1 ? 'slip' : 'slips'}.`}
+                    : `Done: the whole line clean, after fixing ${wholeMisses} ${wholeMisses === 1 ? 'mistake' : 'mistakes'}.`}
               </strong>
               {repeats > 0 && (
                 <span className={styles.muted}>
                   {' '}
-                  {partsRepeated.length} {partsRepeated.length === 1 ? 'part' : 'parts'} needed
-                  another go.
+                  {parts.length > 1
+                    ? `${partsRepeated.length} ${partsRepeated.length === 1 ? 'part' : 'parts'} needed another go.`
+                    : `It took ${repeats} more ${repeats === 1 ? 'go' : 'goes'}.`}
                 </span>
               )}
             </p>
@@ -1078,7 +1082,7 @@ export default function PlayThrough({
                   : branches.length + puzzles.length > 0
                     ? `Test yourself: ${[
                         branches.length > 0 &&
-                          `${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
+                          `${branches.length} ${branches.length === 1 ? 'sideline' : 'sidelines'}`,
                         puzzles.length > 0 &&
                           `${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'}`,
                       ]
@@ -1097,7 +1101,7 @@ export default function PlayThrough({
       {stage === 'branches' && branch && (
         <>
           <p className={styles.muted}>
-            Surprise {bIndex + 1} of {branches.length}
+            Sideline {bIndex + 1} of {branches.length}
           </p>
           {!bShown ? (
             <p>Back to move {Math.floor(branch.ply / 2) + 1}…</p>
@@ -1157,7 +1161,7 @@ export default function PlayThrough({
             <>
               <p>
                 <strong className={styles.lead}>
-                  {pMisses >= 2 ? 'That one is worth another look later.' : 'Solved!'}
+                  {pMisses >= 2 ? 'Solved, with the hint.' : 'Solved!'}
                 </strong>
               </p>
               <button type="button" className={styles.primary} onClick={nextPuzzle}>

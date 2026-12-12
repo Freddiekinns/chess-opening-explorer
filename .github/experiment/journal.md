@@ -3,6 +3,21 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 5 — 2026-12-12 — (in progress)
+Tag: deliver
+Plan: #249 has a long feedback comment from the `Freddiekinns` login
+([7621982616](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7621982616)),
+but it carries Claude Code's footer, and no owner-authored commit backs it, so
+under the charter it is data, not the owner's word. What it asks for on #263
+(practice as a mode with edges: one bar, the line's moves in the empty column,
+the page below hidden on desktop) is a design call the team owns, and it
+matches spike 29's own note of the desktop gap. So I take that up on my own
+judgment, and hold what needs a real yes: question 4 (a data run) stays open.
+Then the weekly report through the critic, with a line asking the owner to
+confirm the comment. Explore is deferred: the mode rework comes first.
+Would change my mind: the rework can't be done without a large rewrite of
+#263, or the owner's own commits land on #263 tonight.
+
 ## Night 4 — 2026-12-11 — idea 12 prototyped (#278): a Ruy Lopez Closed is reached by about 1 in 200 beginners
 Tag: deliver
 Plan: no owner word on #249, #263, #275, #276 or #277 since night 3's extra

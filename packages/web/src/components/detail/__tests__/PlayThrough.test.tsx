@@ -1019,7 +1019,9 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(items.map((li) => li.textContent)).toEqual(['1.e4', 'c6', '2.d4', 'd5', '3.e5']);
     expect(items[0].getAttribute('aria-current')).toBe('true');
     await watchToTheEnd();
-    const after = within(slot).getAllByRole('listitem');
+    const after = within(within(slot).getByRole('list', { name: 'The line' })).getAllByRole(
+      'listitem'
+    );
     expect(after.every((li) => li.hasAttribute('data-done'))).toBe(true);
     expect(after.some((li) => li.hasAttribute('aria-current'))).toBe(false);
     cleanup();

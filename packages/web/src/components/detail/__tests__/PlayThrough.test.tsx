@@ -1,6 +1,6 @@
 import React from 'react';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { render, screen, fireEvent, act, cleanup } from '@testing-library/react';
+import { render, screen, fireEvent, act, cleanup, within } from '@testing-library/react';
 import { Chess } from 'chess.js';
 import type { BandId } from '../../../lib/lichessExplorer';
 import PlayThrough from '../PlayThrough';
@@ -989,6 +989,59 @@ describe('PlayThrough (experiment prototype)', () => {
     cleanup();
     expect(document.body.hasAttribute('data-practising')).toBe(false);
     slot.remove();
+  });
+
+  // Owner feedback (#249, 2026-12-11): practice is a mode with edges. One bar
+  // names it, the side and the steps, with a single way out.
+  it('names the mode and the side in the bar slot, with the steps and one way out', async () => {
+    const bar = document.createElement('div');
+    document.body.appendChild(bar);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      barSlot: bar,
+    });
+    expect(bar.textContent).toContain('Practising as Black');
+    expect(within(bar).getByRole('button', { name: 'From memory' })).toBeTruthy();
+    expect(within(bar).getByRole('button', { name: 'Close practice' })).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: /Play as White instead/ }));
+    expect(bar.textContent).toContain('Practising as White');
+    cleanup();
+    bar.remove();
+  });
+
+  it("lists the line's moves beside the steps, marking how far the learner is", async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      panelSlot: slot,
+    });
+    const line = within(slot).getByRole('list', { name: 'The line' });
+    const items = within(line).getAllByRole('listitem');
+    expect(items.map((li) => li.textContent)).toEqual(['1.e4', 'c6', '2.d4', 'd5', '3.e5']);
+    expect(items[0].getAttribute('aria-current')).toBe('true');
+    await watchToTheEnd();
+    const after = within(slot).getAllByRole('listitem');
+    expect(after.every((li) => li.hasAttribute('data-done'))).toBe(true);
+    expect(after.some((li) => li.hasAttribute('aria-current'))).toBe(false);
+    cleanup();
+    slot.remove();
+  });
+
+  it('links back to the plans at the finish', async () => {
+    const onPlans = vi.fn();
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, { onPlans });
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Read the plans for this line' }));
+    expect(onPlans).toHaveBeenCalled();
   });
 
   it('lets a learner who knows the line skip Watch', async () => {

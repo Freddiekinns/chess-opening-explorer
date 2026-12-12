@@ -126,4 +126,23 @@ describe('Practice and the play-through flag', () => {
       await screen.findByRole('button', { name: /Play as White instead/ })
     ).toBeInTheDocument();
   });
+
+  // Owner feedback (#249, 2026-12-11): on desktop the page under the board
+  // steps aside while practising, as it already does on a phone.
+  test('the plans under the board step aside while practising, and come back after', async () => {
+    Object.assign(opening, { common_plans: ['Castle kingside'] });
+    try {
+      await renderPage('?lab=playthrough');
+      expect(screen.getByRole('heading', { name: 'Common plans' })).toBeInTheDocument();
+      await pressPractice();
+      await screen.findByRole('region', { name: /Practise Italian Game/ });
+      expect(screen.queryByRole('heading', { name: 'Common plans' })).not.toBeInTheDocument();
+      await act(async () => {
+        navigate(-1);
+      });
+      expect(screen.getByRole('heading', { name: 'Common plans' })).toBeInTheDocument();
+    } finally {
+      delete (opening as { common_plans?: string[] }).common_plans;
+    }
+  });
 });

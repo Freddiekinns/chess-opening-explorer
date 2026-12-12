@@ -671,3 +671,14 @@
     animation: none;
   }
 }
+
+/* Practice's mode bar (PlayThrough), lined up with the two columns below it. */
+.practiceBar {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-4) 0;
+}
+
+.practiceBar:empty {
+  display: none;
+}

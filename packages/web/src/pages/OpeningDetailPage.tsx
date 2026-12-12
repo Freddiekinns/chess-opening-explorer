@@ -1179,7 +1179,7 @@ const OpeningDetailPage: React.FC = () => {
       </div>
 
       {/* Desktop: practice's mode bar, across both columns. */}
-      {!isMobile && <div ref={setPracticeBar} />}
+      {!isMobile && <div ref={setPracticeBar} className={styles.practiceBar} />}
 
       {/* Two-Column Layout */}
       <div className="two-column-layout">

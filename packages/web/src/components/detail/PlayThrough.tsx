@@ -1257,6 +1257,7 @@ export default function PlayThrough({
   );
 
   // Desktop: the line's moves fill the column under the steps, marked as played.
+  // From memory shows only the moves already on the board: the rest is the test.
   const at = stage === 'watch' ? ply : stage === 'memory' ? memPly : moves.length;
   const line = (
     <div className={styles.lineCard}>
@@ -1271,7 +1272,7 @@ export default function PlayThrough({
             aria-current={i === at ? 'true' : undefined}
           >
             {i % 2 === 0 ? `${i / 2 + 1}.` : ''}
-            {san}
+            {stage === 'memory' && i >= at ? '…' : san}
           </li>
         ))}
       </ol>

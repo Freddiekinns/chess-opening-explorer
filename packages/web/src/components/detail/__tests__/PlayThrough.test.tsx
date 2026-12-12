@@ -181,24 +181,20 @@ async function watchToTheEnd() {
 // shrinks as the learner scrolls (287 to 333 px at 375x667, round 2 night 1).
 // svh is the small viewport, fixed while scrolling.
 describe('PlayThrough board size', () => {
-  it('sizes the board from a viewport unit that does not change on scroll', () => {
-    const css = readFileSync(resolve(__dirname, '../PlayThrough.module.css'), 'utf8');
-    const board = css.match(/\.board \{[^}]*\}/)![0];
-    expect(board).not.toMatch(/dvh/);
-    expect(board).toMatch(/svh/);
-  });
-});
+  const css = readFileSync(resolve(__dirname, '../PlayThrough.module.css'), 'utf8');
 
-// Owner, 2026-12-12 (critique F11, F12): the panel was 143 px at the intro, 29
-// while the line played and 217 at a stop, so the fit-to-screen scroll ran again
-// at the first stop and moved the board 74 px on a 375x667 phone. Reserving a
-// stop's height lets the one scroll on opening be the last.
-describe('PlayThrough panel height', () => {
-  it("reserves a stop's height, so the card does not resize between steps", () => {
-    const css = readFileSync(resolve(__dirname, '../PlayThrough.module.css'), 'utf8');
-    const panel = css.match(/\.panel \{[^}]*\}/)![0];
-    // 14rem (224 px): a stop measured 217 px, just over 13.5rem's 216.
-    expect(panel).toMatch(/min-height: 14rem/);
+  // Owner, 2026-12-12, on a real phone: opening practice shrank the board. A
+  // phone's visible height with the browser's bars is short (390x664), so a
+  // cap of 100svh - 380px took the board from the page's 340 px to 284.
+  it('fills the column below 1024 px, as the page board does', () => {
+    const board = css.match(/^\.board \{[^}]*\}/m)![0];
+    expect(board).not.toMatch(/vh/);
+  });
+
+  it('caps the desktop board by a viewport unit that does not change on scroll', () => {
+    const desktop = css.match(/@media \(min-width: 1024px\) \{\s*\.board \{[^}]*\}/)![0];
+    expect(desktop).not.toMatch(/dvh/);
+    expect(desktop).toMatch(/svh/);
   });
 });
 
@@ -208,6 +204,38 @@ describe('PlayThrough (experiment prototype)', () => {
 
   // Owner, 2026-12-12: the board must stay where the page board was. On a phone
   // (no bar slot) the steps above it pushed it 44 px down; below it, it stays.
+  // Owner, 2026-12-12, on a real phone: opening practice scrolled the title
+  // away, and every scroll since read as the page jumping. Practice never
+  // moves the page; the learner scrolls if they want to.
+  it('never scrolls the page, whatever the step', async () => {
+    const scrollBy = vi.spyOn(window, 'scrollBy').mockImplementation(() => {});
+    const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => {});
+    const rect = vi
+      .spyOn(HTMLElement.prototype, 'getBoundingClientRect') // setup.ts stubs it here
+      .mockReturnValue({ top: 300, bottom: 1200, height: 900 } as DOMRect);
+    try {
+      await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+      await watchToTheEnd();
+      fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+      await tick(1200);
+      expect(scrollBy).not.toHaveBeenCalled();
+      expect(scrollTo).not.toHaveBeenCalled();
+    } finally {
+      scrollBy.mockRestore();
+      scrollTo.mockRestore();
+      rect.mockRestore();
+    }
+  });
+
+  // Owner, 2026-12-12: "Part 1 (from move 1)" was a second, muddled counter.
+  it('shows no strip of parts in From memory', async () => {
+    const moves = ['e4', 'e5', 'Nf3', 'Nc6', 'Bc4', 'Bc5', 'c3', 'Nf6', 'd4', 'exd4'];
+    await mount('Italian Game: Center Attack', fensOf(moves)[10], moves);
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    expect(screen.queryByLabelText('Parts')).toBeNull();
+  });
+
   it('puts the steps under the board on a phone, so the board does not move', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     const steps = screen.getByRole('list', { name: 'Steps' });
@@ -1059,19 +1087,45 @@ describe('PlayThrough (experiment prototype)', () => {
 
   // Owner feedback (#249, 2026-12-11): practice is a mode with edges. One bar
   // names it, the side and the steps, with a single way out.
-  it('names the mode and the side in the bar slot, with the steps and one way out', async () => {
-    const bar = document.createElement('div');
-    document.body.appendChild(bar);
+  // Owner, 2026-12-12: the bar over the style tags, with the × in its corner,
+  // read as odd beside a second box. One card heads itself instead.
+  it('heads its card with the mode, the side, the steps and one way out', async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
-      barSlot: bar,
+      panelSlot: slot,
     });
-    expect(bar.textContent).toContain('Practising as Black');
-    expect(within(bar).getByRole('button', { name: 'From memory' })).toBeTruthy();
-    expect(within(bar).getByRole('button', { name: 'Close practice' })).toBeTruthy();
+    expect(slot.textContent).toContain('Practising as Black');
+    expect(within(slot).getByRole('button', { name: 'From memory' })).toBeTruthy();
+    expect(within(slot).getByRole('button', { name: 'Close practice' })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /Play as White instead/ }));
-    expect(bar.textContent).toContain('Practising as White');
+    expect(slot.textContent).toContain('Practising as White');
     cleanup();
-    bar.remove();
+    slot.remove();
+  });
+
+  // Owner, 2026-12-12: the box beside the board stood mostly blank while the
+  // line played. The line fills it, and a stop opens under its move, as a
+  // note does in a book.
+  it('opens a stop under its move in the line', async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      panelSlot: slot,
+    });
+    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    await tick(5000);
+    const stop = within(slot).getByText(/What White plays here/);
+    const line = within(slot).getByRole('list', { name: 'The line' });
+    expect(
+      within(line)
+        .getAllByRole('listitem')
+        .map((li) => li.textContent)
+    ).toEqual(['1.e4', 'c6']);
+    expect(line.compareDocumentPosition(stop) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(slot.textContent).toContain('2.d4');
+    cleanup();
+    slot.remove();
   });
 
   it("lists the line's moves beside the steps, marking how far the learner is", async () => {

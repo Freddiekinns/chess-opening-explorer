@@ -231,6 +231,36 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(position).toBe(CARO_FEN);
   });
 
+  // Critique F1 (2026-12-12): Watch was a locked slideshow, about 12 s on a
+  // 13-ply line with no way to pause or skip.
+  it('skips to the next stop, then to the end, without waiting', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    await tick(100);
+    fireEvent.click(screen.getByRole('button', { name: 'Skip to the next stop' }));
+    await tick(100);
+    expect(screen.getByText(/What White plays here/)).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+    await tick(100);
+    fireEvent.click(screen.getByRole('button', { name: 'Skip to the end' }));
+    await tick(100);
+    expect(screen.getByText(/That's the line/)).toBeTruthy();
+  });
+
+  it('pauses the line, holds, and plays on', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    await tick(1000); // 1.e4 played
+    fireEvent.click(screen.getByRole('button', { name: 'Pause' }));
+    expect(screen.getByText('Paused after 1.e4.')).toBeTruthy();
+    await tick(5000);
+    expect(screen.queryByText(/What White plays here/)).toBeNull();
+    expect(position).not.toBe(CARO_FEN);
+    fireEvent.click(screen.getByRole('button', { name: 'Play' }));
+    await tick(5000);
+    expect(screen.getByText(/What White plays here/)).toBeTruthy();
+  });
+
   it('plays the line from memory, naming the move after a second miss', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     await watchToTheEnd();

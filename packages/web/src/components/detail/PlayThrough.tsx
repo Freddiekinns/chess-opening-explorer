@@ -1182,23 +1182,34 @@ export default function PlayThrough({
           {branches.length + puzzles.length === 0 && (
             <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
           )}
+          {/* Critique F19: what comes next leads; drilling and the rest follow. */}
           {next && (
-            <p className={styles.next}>
-              <span className={styles.muted}>Next, the line most players go into from here:</span>{' '}
-              <button type="button" className={styles.nextLink} onClick={() => next.onGo(side)}>
+            <div className={styles.next}>
+              <p className={styles.muted}>Next, the line most players go into from here:</p>
+              <button
+                type="button"
+                className={`${styles.primary} ${styles.nextLine}`}
+                onClick={() => next.onGo(side)}
+              >
                 {next.name.endsWith(next.move) ? next.name : `${next.name} (${next.move})`} →
               </button>
-            </p>
+            </div>
           )}
           <div className={styles.row}>
             {puzzles.length > 0 && morePuzzles > 0 && (
-              <button type="button" className={styles.primary} onClick={drillMore}>
+              <button
+                type="button"
+                className={next ? styles.ghost : styles.primary}
+                onClick={drillMore}
+              >
                 {morePuzzles} more {morePuzzles === 1 ? 'puzzle' : 'puzzles'} →
               </button>
             )}
             <button
               type="button"
-              className={puzzles.length > 0 && morePuzzles > 0 ? styles.ghost : styles.primary}
+              className={
+                next || (puzzles.length > 0 && morePuzzles > 0) ? styles.ghost : styles.primary
+              }
               onClick={() => {
                 setStage('watch');
                 setPly(0);

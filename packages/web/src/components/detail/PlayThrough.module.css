@@ -35,15 +35,16 @@
   margin: 12px 0;
 }
 
-.nextLink {
-  padding: 0;
-  background: none;
-  border: none;
-  color: var(--color-brand-orange);
-  font: inherit;
-  font-weight: 600;
+.next p {
+  margin: 0 0 8px;
+}
+
+/* A line's name can run long: it wraps inside the button, left-aligned. */
+.nextLine {
+  width: 100%;
+  padding: 10px 16px;
   text-align: left;
-  cursor: pointer;
+  line-height: 1.35;
 }
 
 .head {

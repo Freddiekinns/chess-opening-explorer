@@ -86,6 +86,21 @@ describe('Practice and the play-through flag', () => {
     expect(screen.getAllByRole('button', { name: 'Exit' }).length).toBeGreaterThan(0);
   });
 
+  // Owner, 2026-12-12: on the first open after the page loads, the board blanked
+  // for ~300 ms. The lazy component suspended on its first render, though its
+  // chunk had already loaded, and its fallback was nothing.
+  // First of the tests that open it, so no earlier test has loaded it yet.
+  test('the first open swaps the board for practice in one render, never a blank', async () => {
+    await renderPage('?lab=playthrough');
+    await act(async () => {
+      await import('../../components/detail/PlayThrough');
+    });
+    act(() => {
+      screen.getAllByRole('button', { name: /Practice/ })[0].click();
+    });
+    expect(screen.getByRole('region', { name: /Practise Italian Game/ })).toBeInTheDocument();
+  });
+
   test('with the flag, Practice opens the play-through and Back closes it on the page', async () => {
     await renderPage('?lab=playthrough');
     await pressPractice();

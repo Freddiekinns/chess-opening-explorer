@@ -323,6 +323,9 @@
   background: none;
   color: var(--color-text-primary);
   font: inherit;
+  /* The phone draws the select's arrow and its list from the page's scheme:
+     without this, a black arrow on the dark card (owner, 2026-12-13). */
+  color-scheme: dark;
 }
 
 /* "At Intermediate (1400–1800)" under the shares it governs: a quiet aside. */
@@ -342,6 +345,9 @@
   background: none;
   color: var(--color-text-secondary);
   font: inherit;
+  /* The phone draws the select's arrow and its list from the page's scheme:
+     without this, a black arrow on the dark card (owner, 2026-12-13). */
+  color-scheme: dark;
 }
 
 /* Desktop: one card in the page's right column (panelSlot), as tall as what

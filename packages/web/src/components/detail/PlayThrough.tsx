@@ -266,7 +266,9 @@ export default function PlayThrough({
   const [paused, setPaused] = useState<number | null>(null);
   const [held, setHeld] = useState(false);
   useEffect(() => {
-    if (!playing || stage !== 'watch') return;
+    // The button shows at once; the playback waits for the shares, which say
+    // where it stops (owner, 2026-12-13: a wait before the button appeared).
+    if (!playing || stage !== 'watch' || !bands) return;
     if (ply >= moves.length) {
       setPlaying(false);
       setPaused(moves.length);
@@ -282,7 +284,7 @@ export default function PlayThrough({
       setPly((p) => p + 1);
     }, STEP_MS);
     return () => clearTimeout(t);
-  }, [playing, ply, pauses, paused, moves.length, stage]);
+  }, [playing, ply, pauses, paused, moves.length, stage, bands]);
 
   const resume = () => {
     setPaused(ply); // mark this pause as seen
@@ -552,6 +554,10 @@ export default function PlayThrough({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wantTest, puzzleSet, branchSet]);
   const hasTest = puzzleSet === null || branches.length + puzzles.length > 0;
+  // Known to have none, once loaded: the Puzzles step is left out.
+  const noPuzzles =
+    puzzleSet !== null && branchSet !== null && branches.length + puzzles.length === 0;
+  const puzzlesReady = puzzleSet !== null && branchSet !== null && !noPuzzles;
 
   const nextPuzzle = () => {
     if (pIndex + 1 >= puzzles.length) return setStage('done');
@@ -978,8 +984,7 @@ export default function PlayThrough({
     >
       {stage === 'watch' && (
         <>
-          {!bands && <p className={styles.muted}>Loading what players at your level play…</p>}
-          {bands && ply === 0 && !playing && paused === null && (
+          {ply === 0 && !playing && paused === null && (
             <>
               <p>
                 Watch the line as <strong>{sideName(side)}</strong>.
@@ -1086,20 +1091,17 @@ export default function PlayThrough({
                 disabled={puzzleSet === null || branchSet === null}
               >
                 {puzzleSet === null || branchSet === null
-                  ? 'Getting the test ready…'
-                  : branches.length + puzzles.length > 0
-                    ? `Test yourself: ${[
-                        branches.length > 0 &&
-                          `${branches.length} ${branches.length === 1 ? 'sideline' : 'sidelines'}`,
-                        puzzles.length > 0 &&
-                          `${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'}`,
-                      ]
-                        .filter(Boolean)
-                        .join(', ')} →`
-                    : 'Finish'}
+                  ? 'Loading puzzles…'
+                  : noPuzzles
+                    ? 'Finish'
+                    : 'On to the puzzles →'}
               </button>
               <button type="button" className={styles.ghost} onClick={startMemory}>
                 Play it again
+              </button>
+              {/* A way out once the line is played (owner, 2026-12-13). */}
+              <button type="button" className={styles.ghost} onClick={close}>
+                Back to the page
               </button>
             </div>
           )}
@@ -1195,7 +1197,7 @@ export default function PlayThrough({
       {(stage === 'branches' || stage === 'puzzles') && (
         <>
           {(puzzleSet === null || branchSet === null) && (
-            <p className={styles.muted}>Loading the test at your level…</p>
+            <p className={styles.muted}>Loading puzzles at your level…</p>
           )}
           <div className={styles.settings}>
             {levelPicker(true)}
@@ -1207,11 +1209,11 @@ export default function PlayThrough({
       {stage === 'done' && (
         <>
           <p>
-            <strong className={styles.lead}>{learned ? 'Nice work.' : 'Test done.'}</strong>{' '}
+            <strong className={styles.lead}>{learned ? 'Nice work.' : 'Puzzles done.'}</strong>{' '}
             {doneSummary}.
           </p>
           {branches.length + puzzles.length === 0 && (
-            <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
+            <p className={styles.muted}>We don&apos;t have puzzles for this line yet.</p>
           )}
           {/* The way back leads (owner, 2026-12-13, over critique F19: the main
               button took him into a new variation when he wanted the page). */}
@@ -1291,7 +1293,7 @@ export default function PlayThrough({
   const STEPS = [
     ['watch', 'Watch'],
     ['memory', 'From memory'],
-    ['puzzles', 'Test yourself'],
+    ['puzzles', 'Puzzles'],
   ] as const;
   const goTo = (s: (typeof STEPS)[number][0]) => {
     if (s === 'watch') {
@@ -1314,17 +1316,16 @@ export default function PlayThrough({
         </p>
       )}
       <ol className={styles.stages} aria-label="Steps">
-        {STEPS.map(([s, label]) => {
+        {/* Puzzles once they have loaded, and only if the line has some (owner,
+            2026-12-13: a greyed-out step read as odd). */}
+        {STEPS.filter(([s]) => s !== 'puzzles' || puzzlesReady).map(([s, label]) => {
           const on = stage === s || (s === 'puzzles' && stage === 'branches');
-          const off = s === 'puzzles' && !hasTest;
           return (
             <li key={s}>
               <button
                 type="button"
                 className={on ? styles.stageOn : styles.stage}
                 aria-current={on ? 'step' : undefined}
-                disabled={off}
-                title={off ? 'No test for this line yet' : undefined}
                 onClick={() => goTo(s)}
               >
                 {label}

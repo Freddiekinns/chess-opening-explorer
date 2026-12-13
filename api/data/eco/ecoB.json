@@ -19516,7 +19516,7 @@
     "name": "Alekhine: Exchange, 5...exd6 6.Nc3",
     "scid": "B03p",
     "analysis_json": {
-      "description": "The Exchange Variation with 5...exd6 leads to a more classical and strategic game compared to other Alekhine lines. By creating a symmetrical pawn structure, the play shifts from sharp tactical skirmishes to a nuanced battle of maneuver, focusing on central control and the accumulation of small advantages. This opening is perfect for positional players who enjoy building pressure slowly and outplaying their opponents in a strategically complex middlegame.",
+      "description": "With 5...exd6 Black opens the e-file and leaves White with a c4/d4 pawn centre against the d6-pawn. White keeps a small space advantage, while Black develops quickly with ...Be7, ...O-O, ...Nc6 and ...Bf6 or ...Bg4, pressing on d4 and using the open e-file. It is a calm, classical game suited to positional players: White tries to make the space count, Black to show that the centre is a target.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -19556,9 +19556,9 @@
         "White's space advantage vs. Black's solidity"
       ],
       "common_plans": [
-        "White: Utilize the space advantage, prepare a queenside minority attack with a4 and b4-b5, and control the center.",
-        "Black: Solidify the position, challenge for central control with a ...c5 pawn break, and seek counterplay via active piece development.",
-        "Both sides maneuver to control the open e-file after development is complete."
+        "White: Develop with Nf3, Be2 or Bd3 and O-O, keep the d4-pawn well protected with Nf3 and Be3 (b3 shores up c4), and use the extra space.",
+        "Black: Pressure d4 with ...Nc6 and ...Bg4, and with ...Be7 followed by ...Bf6, keeping ...d5 or ...c5 in reserve to free the game.",
+        "Both sides fight for the open e-file with their rooks once development is complete."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:18:35.112Z"
@@ -55635,7 +55635,7 @@
     "name": "Sicilian: Snyder, 2...d6",
     "scid": "B20",
     "analysis_json": {
-      "description": "The Snyder Variation is a flexible, system-based approach against the Sicilian, sidestepping mainstream theory. White's plan is to fianchetto the light-squared bishop to b2, exerting long-range pressure on the center and kingside. This opening leads to a strategic, maneuvering game, ideal for players who prefer understanding positional concepts and plans over memorizing sharp, tactical lines.",
+      "description": "The Snyder Variation is a flexible, system-based approach against the Sicilian, sidestepping mainstream theory. White's plan is to fianchetto the dark-squared bishop on b2, aiming it down the long diagonal at e5 and g7, while 2...d6 prepares ...e5 to blunt it. This opening leads to a strategic, manoeuvring game, ideal for players who prefer understanding positional concepts and plans over memorising sharp, tactical lines.",
       "style_tags": [
         "System-based",
         "Positional",
@@ -55675,8 +55675,8 @@
         "Flank pressure vs. Central control"
       ],
       "common_plans": [
-        "White: Fianchetto to b2, control the e5-square, and build slow pressure on the kingside.",
-        "Black: Solidify the center, challenge the b2-bishop's influence, and prepare a central pawn break like ...e5."
+        "White: Play Bb2 against e5 and g7, then Nf3 and Nc3, often with f4, keeping a flexible centre and slow pressure on the kingside.",
+        "Black: Develop with ...Nf6 and ...Nc6, and blunt the b2-bishop with ...e5 for a solid, comfortable centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:05:51.916Z"
@@ -83934,8 +83934,8 @@
         "Struggle for the Dark Squares"
       ],
       "common_plans": [
-        "White: Control the center, restrict Black's pieces, and expand on the queenside with a4-a5. Often seeks to exchange dark-squared bishops to weaken the d5-square.",
-        "Black: Prepare the liberating ...d5 pawn break to challenge White's central grip. Develop counterplay on the queenside with moves like ...a6 and ...b5, or by rerouting the knight to c7.",
+        "White: Complete development with Be2, Be3 and O-O, keep the c4-e4 clamp so that ...d5 never comes, and use the space with Qd2, Rc1 and sometimes f3.",
+        "Black: Ease the cramp by trading pieces with ...d6, ...Bg7, ...O-O and ...Nxd4, then pressure c4 with ...Be6, ...Qa5 and ...Rfc8, keeping ...b5 or ...f5 as the freeing breaks.",
         "White: Systematically improve piece placement, targeting potential weaknesses in Black's camp, and patiently await an opportunity to convert the space advantage.",
         "Black: Use the fianchettoed bishop on g7 to pressure White's center and queenside, and be ready to create tactical complications if White overextends."
       ],
@@ -97036,7 +97036,7 @@
     "name": "Sicilian: Taimanov, Four Knights, 6.Nxc6 bxc6 7.e5",
     "scid": "B45l",
     "analysis_json": {
-      "description": "This variation of the Taimanov leads to a sharp and strategically complex middlegame. White's advance e5 grabs a space advantage and puts immediate pressure on Black, but also creates a target. The resulting positions are unbalanced, revolving around White's control of the center versus Black's solid pawn structure and counterattacking potential, particularly against the e5-pawn and on the queenside. This opening is excellent for dynamic players who are comfortable navigating complex structures and fighting for the initiative.",
+      "description": "After 6.Nxc6 bxc6 White kicks the f6-knight with 7.e5, and the main line is 7...Nd5 8.Ne4, where White's knight eyes the d6-square and Black hits the e5-pawn with ...Qc7. White has space and a target square on d6; Black has the half-open b-file, a strong d5-knight and central pawns that can later advance. The resulting positions are sharp and unbalanced, excellent for dynamic players who are comfortable navigating complex structures and fighting for the initiative.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -97077,8 +97077,8 @@
         "Undermining the e5 pawn"
       ],
       "common_plans": [
-        "White: Support the e5 pawn (f4), develop for a kingside attack (Bd3, Qe2), and control the d6-square.",
-        "Black: Prepare the ...d5 pawn break, challenge the e5 pawn, and generate queenside pressure with the open b-file (...Rb8, ...Ba6)."
+        "White: After 7...Nd5 8.Ne4, aim the knight at d6, keep e5 supported with f4, and gain time against the d5-knight with c4.",
+        "Black: Hit e5 with ...Qc7 and later ...f6 or ...d6, and use the half-open b-file with ...Rb8 and ...Ba6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:39:48.578Z"

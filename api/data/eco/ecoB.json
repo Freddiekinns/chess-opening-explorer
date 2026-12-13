@@ -45101,7 +45101,7 @@
     "name": "Caro-Kann: Panov-Botvinnik, 5...e6 6.Nf3 Be7",
     "scid": "B14k",
     "analysis_json": {
-      "description": "This variation of the Panov-Botvinnik Attack leads to one of the most classical and strategically rich positions in chess, centered around an Isolated Queen's Pawn (IQP) for White. Black opts for a solid, flexible setup, creating a dynamic struggle where White's space and initiative are pitted against Black's solid structure and the long-term weakness of the d4-pawn. This opening is perfect for strategic players who enjoy maneuvering, understanding positional nuances, and executing long-term plans.",
+      "description": "This variation of the Panov-Botvinnik Attack leads to one of the most classical and strategically rich positions in chess, centred around an Isolated Queen's Pawn (IQP) for White once the c4-pawn takes on d5 and Black recaptures with the knight. Black opts for a solid, flexible setup, creating a dynamic struggle where White's space and initiative are pitted against Black's solid structure and the long-term weakness of the d4-pawn. This opening is perfect for strategic players who enjoy manoeuvring, understanding positional nuances, and executing long-term plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -45144,10 +45144,10 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Utilize the central space to build a kingside attack, often using the d5-square as a springboard.",
+        "White: Use the central space and the e5-square for a knight to build a kingside attack, often with Bd3, O-O and Re1, and look for a well-timed advance of the isolated d-pawn.",
         "Black: Blockade the d4-pawn, exchange pieces to reduce White's attacking potential, and exploit the weak pawn in the endgame.",
-        "White: Avoid simplifying exchanges and use the open c and e-files to activate the rooks.",
-        "Black: Develop counterplay against the d4-pawn and on the queenside via the semi-open c-file."
+        "White: Avoid simplifying exchanges and use the open c-file and half-open e-file to activate the rooks.",
+        "Black: Develop counterplay against the d4-pawn and on the queenside via the open c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:30:51.858Z"
@@ -82528,7 +82528,7 @@
     "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 O-O 8.Bb3",
     "scid": "B35i",
     "analysis_json": {
-      "description": "This line of the Accelerated Dragon leads to a sharp, theoretically rich battle. White's setup with Bc4 and the prophylactic 8.Bb3 aims to blunt Black's fianchettoed bishop and prepare a direct kingside attack, often involving f4-f5. This opening is perfect for aggressive, well-prepared players who enjoy complex tactical skirmishes where the initiative is paramount.",
+      "description": "This line of the Accelerated Dragon leads to a sharp, theoretically rich battle. White's Bc4 eyes f7 and the d5-square, and the prophylactic 8.Bb3 steps out of tactics such as ...Nxe4 followed by ...d5 before White commits to f3 or f4 and Qd2. This opening is perfect for aggressive, well-prepared players who enjoy complex tactical skirmishes where the initiative is paramount.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -82570,9 +82570,9 @@
       ],
       "common_plans": [
         "White: Initiate a kingside attack with f2-f4-f5, often supported by Qd2, aiming to open lines against the Black king.",
-        "Black: Create queenside counterplay with ...a6 and ...b5-b4 to harass White's pieces and distract from the kingside.",
-        "White: Maintain a firm grip on the center, preventing Black's freeing ...d5 pawn break.",
-        "Black: Neutralize White's dangerous light-squared bishop or trade it, and use the g7-bishop to control key diagonals."
+        "Black: Play ...d6, ...Bd7 and ...Rc8, often trading on d4 and expanding with ...b5, or hunt the b3-bishop with ...Na5.",
+        "White: Maintain a firm grip on the centre, preventing Black's freeing ...d5 pawn break.",
+        "Black: Neutralise White's dangerous light-squared bishop, often by trading it with ...Na5, and use the g7-bishop to control key diagonals."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:37:42.225Z"
@@ -103563,7 +103563,7 @@
     "name": "Sicilian: 2.Nf3 d6 3.b3",
     "scid": "B50c",
     "analysis_json": {
-      "description": "The 3.b3 system is a quiet and flexible Anti-Sicilian, sidestepping the sharp, theoretical main lines. White's plan is to fianchetto the light-squared bishop to b2, exerting long-range pressure on the center and the a1-h8 diagonal. This opening leads to a strategic, maneuvering game, ideal for positional players who enjoy building up pressure slowly and understanding long-term plans rather than engaging in immediate tactical brawls.",
+      "description": "The 3.b3 system is a quiet and flexible Anti-Sicilian, sidestepping the sharp, theoretical main lines. White's plan is to fianchetto the dark-squared bishop on b2, exerting long-range pressure on the centre and the a1-h8 diagonal towards e5 and g7. This opening leads to a strategic, manoeuvring game, ideal for positional players who enjoy building up pressure slowly and understanding long-term plans rather than engaging in immediate tactical brawls.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -103603,10 +103603,10 @@
         "Positional Maneuvering"
       ],
       "common_plans": [
-        "White: Fianchetto the bishop to b2, control the e5-square, and create a solid King's Indian Attack-style setup.",
-        "Black: Challenge for the center with ...e5, develop pieces harmoniously, and seek to exploit the slow nature of White's plan.",
+        "White: Fianchetto the bishop to b2, control the e5-square, and develop with Nc3, Bc4 or Bb5+ and O-O.",
+        "Black: Challenge for the centre with ...e5, develop pieces harmoniously, and seek to exploit the slow nature of White's plan.",
         "White: Prepare a central push with c3 and d4 after completing development.",
-        "Black: Expand on the queenside with ...a6 and ...b5 to challenge White's fianchettoed bishop."
+        "Black: Expand on the queenside with ...a6 and ...b5 to gain space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T11:54:41.087Z"
@@ -125520,7 +125520,7 @@
     "name": "Sicilian: Dragon, Classical, 8.O-O O-O",
     "scid": "B73",
     "analysis_json": {
-      "description": "The Classical Dragon is a sharp and theoretically rich battleground where both sides have clear, opposing plans. White typically aims to control the center and launch a kingside attack, while Black relies on the immense power of the 'Dragon' bishop on g7 to generate counterplay on the queenside and in the center. This opening is perfect for dynamic, well-prepared players who thrive in complex, double-edged positions and are not afraid of tactical calculation.",
+      "description": "The Classical Dragon is a sharp and theoretically rich battleground where both sides have clear, opposing plans. White typically aims to control the centre and launch a kingside attack, while Black relies on the immense power of the 'Dragon' bishop on g7 to generate counterplay on the queenside and in the centre. This opening is perfect for dynamic, well-prepared players who thrive in complex, double-edged positions and are not afraid of tactical calculation.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -125561,8 +125561,8 @@
         "Exchange Sacrifice on c3"
       ],
       "common_plans": [
-        "White: Play f4-f5 to attack the kingside, control the d5-square, and exchange the Dragon bishop with Bh6.",
-        "Black: Create pressure on the c-file with ...Rc8, prepare the liberating ...d5 pawn break, and utilize the g7-bishop for long-range pressure."
+        "White: Retreat the knight to b3, play f4 (often with Kh1 and Bf3), control the d5-square, and look for f5 or g4 to attack the kingside.",
+        "Black: Create pressure on the c-file with ...Rc8, prepare the liberating ...d5 pawn break, and utilise the g7-bishop for long-range pressure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:48:13.738Z"

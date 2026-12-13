@@ -87287,7 +87287,7 @@
     "name": "Four Knights: Scotch, Main Line, 7...d5 8.exd5 cxd5",
     "scid": "C47t",
     "analysis_json": {
-      "description": "This variation of the Four Knights Game leads to a classical, symmetrical pawn structure and a strategically rich middlegame. White aims to exploit a slight space advantage and pressure Black's central d5-pawn, while Black relies on the long-term potential of the bishop pair and solid development. The game is ideal for positional players who enjoy maneuvering, understanding pawn structures, and fighting for control of the center.",
+      "description": "This main line of the Scotch Four Knights leaves Black with a central d5-pawn but a weakened queenside, since the a7-pawn is isolated, while White's pawns are healthy. After the usual 9.O-O O-O 10.Bg5, White pins the f6-knight and builds active pressure; Black holds d5 with ...c6, finishes development and uses the open lines for the bishops. It suits positional players who enjoy structure play and small, lasting edges.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -87328,10 +87328,10 @@
         "Exploiting Pawn Structure"
       ],
       "common_plans": [
-        "White: Castle and place rooks on the e and d-files to pressure Black's d5-pawn. Develop the light-squared bishop to e3 or g5 to increase central influence.",
-        "Black: Complete development, often with ...Be6 to bolster the d5-pawn. Aim to neutralize White's central pressure and create opportunities for the bishop pair in the middlegame or endgame.",
-        "Both sides maneuver to control the open d-file and prepare for a potential minority attack or central pawn break.",
-        "White may try to prove Black's doubled c-pawns are a weakness, while Black uses them to control the key d4-square."
+        "White: Castle and pin the f6-knight with Bg5, the dark-squared bishop, then put rooks on the open e-file and aim the pieces at the d5-pawn.",
+        "Black: Complete development with ...O-O, ...c6 and ...Be6 or ...Bg4, keep d5 well protected, and look for activity on the half-open b-file.",
+        "Both sides fight for the open e-file, where rooks are often traded, while White targets the d5-pawn with pieces.",
+        "White: Play against the isolated a7-pawn and the c7/d5 pair in the endgame, while Black uses the d5-pawn to control c4 and e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:53:06.924Z"
@@ -150382,7 +150382,7 @@
     "eco": "C20",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Basman Attack is a highly eccentric and provocative opening, designed to immediately take the opponent out of their theoretical preparation. By developing the knight to the rim, White creates an unusual and unbalanced position, aiming for a creative and psychological battle rather than a standard fight for the center. This opening is perfect for maverick players who thrive in unique situations and enjoy surprising their opponents with unorthodox plans.",
+      "description": "The Basman Attack is a highly eccentric and provocative opening, designed to immediately take the opponent out of their theoretical preparation. By developing the knight to the rim, White creates an unusual and unbalanced position, aiming for a creative and psychological battle rather than a standard fight for the centre. This opening is perfect for maverick players who thrive in unique situations and enjoy surprising their opponents with unorthodox plans.",
       "style_tags": [
         "Unorthodox",
         "Creative",
@@ -150423,7 +150423,7 @@
       ],
       "common_plans": [
         "White: Follow up with g3, Bg2, and Nf2 to create a solid, flexible setup.",
-        "White: Play the aggressive 'Creepy Crawly' with g4 to launch a quick kingside attack.",
+        "White: Prepare f4, which the h3-knight supports, to open the f-file in King's Gambit style.",
         "Black: Seize central control with ...d5 and develop pieces rapidly with ...Nf6 and ...Bc5.",
         "Black: Exploit the awkward placement of the h3-knight by challenging White's setup before it consolidates."
       ],
@@ -164413,7 +164413,7 @@
       "eco_js": "Italian Game: Schilling-Kostic Gambit"
     },
     "analysis_json": {
-      "description": "The Blackburne-Kostić Gambit is a wildly sharp and tactical variation of the Italian Game, bordering on unsound but incredibly dangerous in practice. Black sacrifices material to launch a ferocious, immediate attack against the white king, creating a chaotic battle where calculation and nerve are paramount. This opening is perfect for aggressive, creative players who thrive on the initiative and enjoy forcing their opponent into a complex, defensive struggle from the very first moves.",
+      "description": "This is the point of the trap: after 6...Qxe4+ White has only two ways out of check. Blocking with the bishop on e2 allows the knight jump to f3, which is mate because the bishop is pinned to the king, and blocking with the queen allows a queen trade followed by a knight fork of king and rook on c2. The gambit itself is dubious against correct play (4.Nxd4, or 5.Bxf7+), but here White has already gone wrong and Black is winning.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -164456,10 +164456,10 @@
         "Counterattack"
       ],
       "common_plans": [
-        "Black: Continue the attack on the exposed white king, often involving the queen, knights, and bishops to create mating nets before White can consolidate.",
-        "White: Defend accurately against the immediate threats, aiming to survive the onslaught and consolidate the material advantage.",
-        "Black: Prevent White from trading queens, as the black queen is the primary attacking piece and its exchange would likely lead to a lost endgame.",
-        "White: Seek to exchange pieces, especially queens, to defuse Black's initiative and transition into a winning endgame with an extra piece."
+        "Black: Answer a bishop block on e2 with the knight jump to f3, which is mate, and a queen block with the queen trade and the knight fork on c2.",
+        "White: Avoid the mate by blocking with the queen, then limit the damage once the fork on c2 costs the a1-rook.",
+        "Black: After winning the rook, try to extract the knight from a1 and develop the queenside, using the extra material.",
+        "White: Win back what material is possible with the f7-knight, which can take the h8-rook, and complete development quickly."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:59:58.896Z"

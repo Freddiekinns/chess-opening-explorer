@@ -43,6 +43,7 @@ import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
+import { prefetchTest, testLevel } from '../lib/playThroughTest';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that
 // never practises doesn't pay for it; with the flag on, the page fetches it
@@ -206,6 +207,12 @@ const OpeningDetailPage: React.FC = () => {
   // without waiting for an explicit level choice.
   const [myLevel, saveMyLevel] = useMyLevel();
   const band: BandId = myLevel ?? 'all';
+  // Practice's puzzles, fetched with the page so its Puzzles step shows as it
+  // opens (owner, 2026-12-13). Small and CDN-cached; only while practice is on.
+  const openingFen = opening?.fen;
+  useEffect(() => {
+    if (labPlayThrough && openingFen) prefetchTest(openingFen, testLevel(myLevel));
+  }, [labPlayThrough, openingFen, myLevel]);
   const setBand = useCallback(
     (next: BandId | null) => {
       if (next) saveMyLevel(next, 'detail');

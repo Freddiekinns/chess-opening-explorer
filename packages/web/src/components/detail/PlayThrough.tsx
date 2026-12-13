@@ -5,6 +5,7 @@ import { Chessboard } from 'react-chessboard';
 import { X } from 'lucide-react';
 import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
 import { trackEvent } from '../../lib/analytics';
+import { fetchTest, peekTest, testLevel } from '../../lib/playThroughTest';
 import { useAudio } from '../../hooks/useAudio';
 import styles from './PlayThrough.module.css';
 import { defaultSide } from './blackFamilies';
@@ -26,6 +27,7 @@ type TestSet = {
   puzzles: Record<Side, Puzzle[]>;
   surprises: { side: Side; items: Branch[] } | null;
 };
+const NO_TEST: TestSet = { puzzles: { white: [], black: [] }, surprises: null };
 type Stage = 'watch' | 'memory' | 'branches' | 'puzzles' | 'done';
 // A common opponent move off the line at 1400, and the learner's reply (most played at 1400 and
 // within 50 cp of Stockfish's best). Found: the reply, `common` (other replies in 10%+ of games
@@ -153,7 +155,7 @@ export default function PlayThrough({
   const level = band === 'masters' ? '2200' : (band ?? '1400');
   // 'all' has no file of its own: its puzzles are Intermediate's, and it gets no branches,
   // whose shares belong to one level.
-  const fileLevel = FILE_LEVELS.includes(level) ? level : '1400';
+  const fileLevel = testLevel(band);
   const levelInfo = BANDS.find((b) => b.id === level);
   const levelText = levelInfo
     ? `${levelInfo.label}${levelInfo.range && level !== 'all' ? ` (${levelInfo.range})` : ''}`
@@ -396,8 +398,16 @@ export default function PlayThrough({
     }
   };
 
+  // The test, if the page fetched it ahead (lib/playThroughTest): then the
+  // Puzzles step is there from the first frame.
+  const [ahead] = useState(() => peekTest<TestSet>(fen, fileLevel));
+  const aheadData = ahead && 'data' in ahead ? (ahead.data ?? NO_TEST) : null;
+  const pendingAhead = useRef(ahead && 'pending' in ahead ? ahead.pending : null);
+
   // ── Off the line ──
-  const [branchSet, setBranchSet] = useState<{ side: Side; items: Branch[] } | null>(null);
+  const [branchSet, setBranchSet] = useState<{ side: Side; items: Branch[] } | null>(() =>
+    aheadData ? (aheadData.surprises ?? { side, items: [] }) : null
+  );
   const branches =
     branchSet && branchSet.side === side && fileLevel === level ? branchSet.items : [];
   const [bIndex, setBIndex] = useState(0);
@@ -438,9 +448,15 @@ export default function PlayThrough({
   };
 
   // ── Puzzles ──
-  const [puzzleSet, setPuzzleSet] = useState<Record<Side, Puzzle[]> | null>(null);
+  const [puzzleSet, setPuzzleSet] = useState<Record<Side, Puzzle[]> | null>(
+    () => aheadData?.puzzles ?? null
+  );
   // A new level after "Start again" fetches that level's test (night 12 critic).
+  // Not on opening, which keeps what the page fetched ahead.
+  const testLevelSeen = useRef(fileLevel);
   useEffect(() => {
+    if (testLevelSeen.current === fileLevel) return;
+    testLevelSeen.current = fileLevel;
     setPuzzleSet(null);
     setBranchSet(null);
   }, [fileLevel]);
@@ -449,11 +465,11 @@ export default function PlayThrough({
   useEffect(() => {
     if (puzzleSet) return;
     let alive = true;
-    const none = { puzzles: { white: [], black: [] }, surprises: null };
-    fetch(`/api/openings/play-through/${encodeURIComponent(fen)}?level=${fileLevel}`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((body: { data?: TestSet } | null) => body?.data ?? none)
-      .catch((): TestSet => none)
+    // The page's request, if still running, else practice's own.
+    const got = pendingAhead.current ?? fetchTest<TestSet>(fen, fileLevel);
+    pendingAhead.current = null;
+    got
+      .then((d) => d ?? NO_TEST)
       .then((data) => {
         if (!alive) return;
         setPuzzleSet(data.puzzles);

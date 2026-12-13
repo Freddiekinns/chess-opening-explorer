@@ -1166,24 +1166,23 @@ export default function PlayThrough({
             Puzzle {pIndex + 1} of {puzzles.length} · rated {puzzle.rating} · move{' '}
             {puzzle.fen.split(' ')[5]} of a Lichess game in the {variationOf(name)}
           </p>
+          {/* Each prompt keeps two lines' room, so the box holds its height
+              from one to the next (owner, 2026-12-13). */}
           {!puzzleDone && pStep === 0 && puzzleSide && (
-            <p>
+            <p className={styles.prompt}>
               <strong className={styles.lead}>
                 {sideName(puzzleSide === 'white' ? 'black' : 'white')} is about to go wrong…
               </strong>
-              {/* Two lines, as the prompt after it, so the box keeps its height
-                  (owner, 2026-12-13). */}
-              Watch their next move.
             </p>
           )}
           {!puzzleDone && pStep === 1 && puzzleSide && (
-            <p>
+            <p className={styles.prompt}>
               <strong className={styles.lead}>Your move as {sideName(puzzleSide)}.</strong> That was
               a mistake. How do you punish it?
             </p>
           )}
           {!puzzleDone && pStep > 1 && pStep % 2 === 1 && puzzleSide && (
-            <p>
+            <p className={styles.prompt}>
               <strong className={styles.lead}>
                 Right. {sideName(puzzleSide === 'white' ? 'black' : 'white')} replied {puzzleReply}.
               </strong>{' '}

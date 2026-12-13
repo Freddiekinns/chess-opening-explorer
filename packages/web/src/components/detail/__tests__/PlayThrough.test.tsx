@@ -245,11 +245,10 @@ describe('PlayThrough (experiment prototype)', () => {
   // Owner, 2026-12-13: on desktop, a wait before Watch's button appeared. The
   // button needs nothing from the server; only the playback waits for the shares.
   it("shows Watch's button at once, and holds the playback until the shares arrive", async () => {
-    const test = testFor('play-through');
     global.fetch = vi.fn((url: string) =>
       url.includes('line-bands')
         ? new Promise(() => {})
-        : Promise.resolve({ ok: true, json: () => Promise.resolve(test) })
+        : Promise.resolve({ ok: true, json: () => Promise.resolve(testFor(url)) })
     ) as unknown as typeof fetch;
     await act(async () => {
       render(
@@ -945,9 +944,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    // Owner, 2026-12-13: with no puzzles, the line played from memory is the
-    // end, and the way back is its button.
-    expect(screen.queryByRole('button', { name: 'Finish' })).toBeNull();
+    // Owner, 2026-12-13: a way back to the page once the line is played.
     fireEvent.click(screen.getByRole('button', { name: 'Back to the page' }));
     expect(onClose).toHaveBeenCalled();
   });

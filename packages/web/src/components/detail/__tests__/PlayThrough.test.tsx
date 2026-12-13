@@ -387,8 +387,15 @@ describe('PlayThrough (experiment prototype)', () => {
     const before = screen.getByText(/about to go wrong/);
     const first = before.className;
     expect(first).toMatch(/lead/);
+    // Owner, 2026-12-13: one line, then two, and the box jumped. Each prompt
+    // is its lead and a sentence after it.
+    const after = (lead: HTMLElement) =>
+      lead.parentElement!.textContent!.slice(lead.textContent!.length).trim();
+    expect(after(before)).not.toBe('');
     await tick(1200);
-    expect(screen.getByText(/^Your move as/).className).toBe(first);
+    const yours = screen.getByText(/^Your move as/);
+    expect(yours.className).toBe(first);
+    expect(after(yours)).not.toBe('');
   });
 
   // Owner, 2026-12-12: "Part 1 (from move 1)" was a second, muddled counter.

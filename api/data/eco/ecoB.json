@@ -10202,7 +10202,7 @@
     "name": "Scandinavian: 2...Nf6 3.Bb5+ Bd7 4.Bc4",
     "scid": "B01s",
     "analysis_json": {
-      "description": "This variation of the Scandinavian sidesteps the main theoretical battles, leading to a dynamic and open game where piece activity is paramount. White's active bishop on c4 creates immediate challenges for Black to solve, making this line suitable for players who enjoy fighting for the initiative and creating tactical possibilities from the opening.",
+      "description": "Instead of the main 3.d4, White checks on b5 and, after ...Bd7, drops the bishop back to c4, where it guards the extra d5-pawn. Black's task is to win that pawn back with gain of time, usually by hitting the bishop with ...b5 or the queen with ...Bg4, so the game is open and piece activity matters more than structure. It suits players who enjoy fighting for the initiative from the opening.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -10243,10 +10243,10 @@
         "Targeting the f7-pawn"
       ],
       "common_plans": [
-        "White: Develop quickly with Nc3 and d4, support the active bishop on c4, and create threats against Black's f7-pawn.",
-        "Black: Drive the white bishop back with ...b5, gaining queenside space, and then complete development before seeking counterplay.",
+        "White: Hold the extra d5-pawn with the c4-bishop and Nc3, develop with Nf3 or d4, and keep the bishop active against f7.",
+        "Black: Win back the d5-pawn, either by gaining time on the bishop with ...b5 or by hitting the queen with ...Bg4, then complete development.",
         "White: After being pushed by ...b5, reposition the bishop (e.g., to b3) and focus on controlling the d4-square and the long diagonal.",
-        "Black: Neutralize White's central control by preparing a pawn break, often with ...c5, after development is complete."
+        "Black: Neutralise White's central control by preparing a pawn break, often with ...c5, after development is complete."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:20:57.669Z"
@@ -63022,7 +63022,7 @@
     "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 d6",
     "scid": "B22t",
     "analysis_json": {
-      "description": "This variation of the Alapin leads to a strategically complex game centered around White's space advantage and Black's active knight on d5. Unlike the sharpest Sicilians, the play is more positional, resembling a French Defense structure where Black has already achieved the ...cxd4 pawn break. It's a battle of central control versus counterplay, suiting players who enjoy maneuvering and understanding pawn structures.",
+      "description": "This variation of the Alapin leads to a strategically complex game centred around White's space advantage and Black's active knight on d5. Unlike the sharpest Sicilians, the play is more positional, resembling a French Defence structure where Black has already achieved the ...cxd4 pawn break. It's a battle of central control versus counterplay, suiting players who enjoy manoeuvring and understanding pawn structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63065,8 +63065,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Solidify the center with Nc3, develop with Bc4 and O-O, and use the space advantage to restrict Black's pieces. White often prepares to meet ...Nc6 with Be3 to control d4.",
-        "Black: Challenge White's center with ...Nc6 and ...e6. Develop pieces harmoniously (...Be7, ...O-O) and prepare to undermine White's pawn on e5 with a timely ...f6 pawn break or create queenside counterplay with ...b5."
+        "White: Solidify the centre with Nc3, develop with Bc4 and O-O, and use the space advantage to restrict Black's pieces. White often prepares to meet ...Nc6 with Be3 to control d4.",
+        "Black: Challenge White's centre with ...Nc6 and ...e6. Develop pieces harmoniously (...Be7, ...O-O) and prepare to undermine White's pawn on e5 with a timely ...f6 pawn break or create queenside counterplay with ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T02:01:45.108Z"
@@ -138707,7 +138707,7 @@
     "moves": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Bc4 e6",
     "name": "Sicilian Defense: Sozin Attack, Leonhardt Variation",
     "analysis_json": {
-      "description": "The Sozin Attack with 6...e6, known as the Leonhardt Variation, creates a sharp and strategically complex battle. White's bishop on c4 aims for a direct kingside attack, while Black establishes a solid 'small center' to blunt the bishop's influence and prepare for counterplay. This opening is perfect for players who enjoy dynamic, double-edged positions where both attack and defense require precise calculation.",
+      "description": "The Sozin Attack with 6...e6, known as the Leonhardt Variation, creates a sharp and strategically complex battle. White's bishop on c4 aims for a direct kingside attack, while Black establishes a solid 'small centre' to blunt the bishop's influence and prepare for counterplay. This opening is perfect for players who enjoy dynamic, double-edged positions where both attack and defence require precise calculation.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -138749,10 +138749,10 @@
         "Pawn breaks (f4-f5 for White, d6-d5 for Black)"
       ],
       "common_plans": [
-        "For White: Castle short or long, prepare the f2-f4-f5 pawn push to open lines against the Black king, and maneuver pieces to attack the f7 and e6 squares.",
-        "For Black: Complete development with ...Be7 and ...0-0, challenge the Bc4 with ...a6 and ...b5, and prepare the central ...d5 break to seize the initiative.",
+        "For White: Castle short or long, prepare the f2-f4-f5 pawn push to open lines against the Black king, and manoeuvre pieces to attack the f7 and e6 squares.",
+        "For Black: Complete development with ...Be7 and ...O-O, challenge the Bc4 with ...a6 and ...b5, and prepare the central ...d5 break to seize the initiative.",
         "For White: Reposition the c4 bishop (e.g., to b3) to maintain pressure while avoiding exchanges, and build up an attack on the kingside.",
-        "For Black: Generate counterplay on the queenside using the semi-open c-file and a potential minority attack with the b-pawn."
+        "For Black: Generate counterplay on the half-open c-file, often with ...a6 and ...b5, or with ...Na5 to trade off the light-squared bishop once it retreats."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:55:29.259Z"

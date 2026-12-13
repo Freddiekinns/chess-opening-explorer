@@ -65163,7 +65163,7 @@
       "icsbot": "Mason Countergambit, Latvian "
     },
     "analysis_json": {
-      "description": "The Mason Countergambit is White's most principled and challenging response to the aggressive Latvian Gambit. By striking back in the center with 3.d4, White immediately seizes the initiative and aims to punish Black's risky play, often leading to a significant development advantage. The resulting positions are exceptionally sharp and tactical, demanding precise calculation from both sides, making it ideal for players who thrive in chaotic, double-edged battles.",
+      "description": "The Mason Countergambit, 3.d4, answers the Latvian Gambit by striking at e5 rather than taking it at once with 3.Nxe5. Black usually replies 3...fxe4 4.Nxe5 Nf6, and White develops quickly with Bg5 or Bc4, aiming at the e4-pawn and at the light squares that the missing f-pawn has left around Black's king. The positions are sharp and tactical, demanding precise calculation from both sides, making it ideal for players who like to punish loose openings with fast development.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -65208,10 +65208,10 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: Open the center (e.g., with d4-d5 or after an exchange on d4) to exploit a lead in development and target Black's exposed king.",
-        "Black: Continue the kingside assault, often with moves like ...Qh4 or ...g5, aiming to create decisive threats before White can consolidate.",
-        "White: Quickly complete development, castle, and use the open e-file and d-file to attack Black's central weaknesses and vulnerable king.",
-        "Black: Undermine White's central control, often by challenging the d4 pawn, to disrupt coordination and create counterplay."
+        "White: After 3...fxe4 4.Nxe5 Nf6, develop with Bg5 or Bc4 and Nc3, put pressure on the e4-pawn, and exploit the weakened light squares around Black's king.",
+        "Black: Take with 3...fxe4, develop with ...Nf6 and ...d6 or ...d5 to fight for the centre, and defend the advanced e4-pawn, which White will try to win.",
+        "White: Castle quickly and open lines against Black's uncastled king, where the missing f-pawn leaves the light-squared diagonals exposed to Qh5+ and Bc4.",
+        "Black: Develop quickly, castle and look for activity on the half-open f-file, since slow defence usually loses to White's lead in development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:56:00.978Z"
@@ -87983,7 +87983,7 @@
       "chronos": "Four knights: Rubinstein counter-gambit, exchange variation"
     },
     "analysis_json": {
-      "description": "The Rubinstein Variation Accepted leads to a strategically complex middlegame, diverging from the symmetrical nature of other Four Knights lines. By trading a knight for Black's active Nd4, White aims to challenge the resulting d4-pawn, while Black seeks to use this central foothold to generate piece activity. This opening is excellent for strategic players who enjoy maneuvering and fighting over key structural elements, offering a balanced struggle for the initiative.",
+      "description": "The Rubinstein Variation Accepted is a forcing line of the Spanish Four Knights. After 5.Nxd4 exd4, White's main try is 6.e5, and 6...dxc3 7.exf6 Qxf6 8.dxc3 clears the centre into a level, simplified position: White has doubled c-pawns but quick development and open lines, while Black has the healthier pawn structure. This opening suits players who like a clear, balanced game and are comfortable in early endgame-like positions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -88022,8 +88022,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "For White: Challenge the d4-pawn with a timely c3 and d4 push, develop the light-squared bishop to an active square, and control the open e-file.",
-        "For Black: Solidify the d4-pawn, complete development, and use the central pawn as a springboard for piece activity, often preparing a ...c5 pawn break."
+        "For White: Kick the f6-knight with 6.e5; after 6...dxc3 7.exf6 Qxf6 8.dxc3, castle quickly and use the open e-file and half-open d-file to keep Black busy before the better structure tells.",
+        "For Black: After 6.e5 dxc3 7.exf6 Qxf6 8.dxc3, develop with ...Bc5 or ...Be7 and ...O-O, cover the e-file, and aim for an endgame where White's doubled c-pawns are the only structural weakness on the board."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:56:27.021Z"

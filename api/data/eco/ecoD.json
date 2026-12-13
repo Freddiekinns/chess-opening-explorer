@@ -4397,7 +4397,7 @@
     "moves": "1. d4 d5 2. Bf4 c5 3. dxc5",
     "name": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted",
     "analysis_json": {
-      "description": "The Steinitz Countergambit Accepted turns the typically solid London System into a sharp, dynamic affair. Black immediately challenges White's setup by sacrificing a pawn on c5, aiming to seize the initiative and create tactical complications. This opening leads to an open, unbalanced game where Black fights for rapid development and counterplay in exchange for the pawn, suiting players who enjoy tactical battles and are willing to take calculated risks to disrupt their opponent's comfort.",
+      "description": "In the Steinitz Countergambit, Black meets the Accelerated London with 2...c5, hitting d4 at once. After 3.dxc5 the pawn is usually only lost for a moment: Black regains it with ...Qa5+ and ...Qxc5, or with ...e6 and ...Bxc5, getting quick development and an open game. White can try to hold the extra pawn with e3 and b2-b4, which makes the position sharper but loosens the queenside. It suits players who want an active, open game against the London rather than a slow manoeuvring one.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -4437,8 +4437,8 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "White: Consolidate the c5-pawn with Nc3 and e3, complete development, and neutralize Black's initiative. If pressure becomes too great, White may return the pawn for a positional advantage.",
-        "Black: Develop rapidly with ...Nc6 and ...e6 to regain the c5-pawn. Exploit open lines and White's slightly exposed queenside to create threats and maintain the initiative."
+        "White: Develop with e3 and Nf3 and decide whether to hold the c5-pawn with b2-b4, which loosens the queenside, or return it for smooth development and the usual London set-up.",
+        "Black: Win the pawn back, either at once with ...Qa5+ followed by taking on c5 with the queen, or by developing with ...e6, ...Nc6 and ...Bxc5, then use the half-open c-file and active pieces to keep the initiative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:20:33.887Z"
@@ -29153,7 +29153,7 @@
       "icsbot": "Geller Variation; Geller-Tolush Var, Slav "
     },
     "analysis_json": {
-      "description": "The Geller Gambit is a sharp and aggressive response to the Slav Defense, where White immediately challenges Black's solid setup by sacrificing a pawn for a powerful center and rapid development. This opening leads to dynamic, tactical positions where White seeks to use their space advantage and initiative to launch an attack, while Black aims to consolidate, neutralize the pressure, and exploit their extra material. It's an excellent choice for ambitious players who enjoy open games and are comfortable with taking calculated risks to fight for an advantage.",
+      "description": "The Geller Gambit is a sharp and aggressive response to the Slav Defence, where White immediately challenges Black's solid setup by sacrificing a pawn for a powerful centre and rapid development. This opening leads to dynamic, tactical positions where White seeks to use their space advantage and initiative to launch an attack, while Black aims to consolidate, neutralise the pressure, and exploit their extra material. It's an excellent choice for ambitious players who enjoy open games and are comfortable with taking calculated risks to fight for an advantage.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -29194,9 +29194,9 @@
         "Development Lead"
       ],
       "common_plans": [
-        "For White: Push the central pawns (e5, d5) to break open lines, develop pieces rapidly to target Black's king, and use the space advantage to create threats.",
-        "For Black: Challenge White's center with ...b5 and ...e5, complete development while defending, and aim to trade pieces to transition into a favorable endgame with an extra pawn.",
-        "For White: Prevent Black from consolidating, especially stopping the ...e7-e5 break, to maintain long-term pressure.",
+        "For White: Gain space with e4-e5 to drive the f6-knight away, undermine Black's queenside pawns with a2-a4, and use the lead in development for a kingside attack, often with Ng5 and the queen coming to h5 or g4.",
+        "For Black: Hold the extra c4-pawn with ...b5, meet the advance of White's e-pawn with ...Nd5, complete development with ...e6, ...Bb7 and ...Be7, and aim to trade pieces into a favourable endgame with the extra pawn.",
+        "For White: Keep the initiative rather than rush to regain the pawn; Black's king often stays in the centre for a while, and open lines matter more than the material.",
         "For Black: Create counterplay on the queenside using the pawn majority created by the ...b5 advance."
       ],
       "version": "1.0",
@@ -91397,7 +91397,7 @@
       "icsbot": "Cambridge Springs; Pillsbury Variation, QGD "
     },
     "analysis_json": {
-      "description": "The Cambridge Springs is a sharp and counter-attacking system within the Queen's Gambit Declined. With the signature move 6...Qa5, Black immediately creates tactical problems by pinning the c3-knight and putting pressure on White's center. This opening is ideal for dynamic players who enjoy seizing the initiative and navigating complex, tactical positions, rather than engaging in a slow, strategic battle.",
+      "description": "The Cambridge Springs is a sharp and counter-attacking system within the Queen's Gambit Declined. With the signature move 6...Qa5, Black immediately creates tactical problems by pinning the c3-knight and putting pressure on White's centre. This opening is ideal for dynamic players who enjoy seizing the initiative and navigating complex, tactical positions, rather than engaging in a slow, strategic battle.",
       "style_tags": [
         "Counter-attacking",
         "Tactical",
@@ -91439,10 +91439,10 @@
         "Queenside expansion"
       ],
       "common_plans": [
-        "Black: Maintain the pin on c3 to restrict White's development and create tactical threats against the d4-pawn.",
-        "Black: Prepare a ...b5 pawn break to develop the light-squared bishop to b7, increasing queenside pressure.",
+        "Black: Use the pin on the c3-knight for tactics with ...Ne4, which hits both the pinned knight and the g5-bishop, or with ...dxc4, and back them up with ...Bb4 and ...O-O.",
+        "Black: Once castled, free the position with the ...e5 or ...c5 break; ...e5 also opens the diagonal of the c8-bishop.",
         "White: Break the pin with Nd2, rerouting the knight to a better square and preparing to challenge Black's central setup.",
-        "White: Clarify the center with cxd5, aiming to simplify into a position where Black's queen may become a target."
+        "White: Clarify the centre with cxd5, aiming to simplify into a position where Black's queen may become a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:33:51.230Z"

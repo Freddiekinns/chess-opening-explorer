@@ -33160,5 +33160,65 @@
     "verdict": "fixed",
     "contentHash": "32f15dc68250487e",
     "notes": "Spellings only (centre)."
+  },
+  "rnbqkb1r/pp2pppp/2p2n2/8/2pPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "bc1dc13282b09890",
+    "notes": "Plan 2 said ...b5 challenges White's centre (it holds the extra c4-pawn) and plan 3 centred on stopping ...e7-e5, which is not the line's issue. Plans 1-3 rewritten around e4-e5, a2-a4 and the kingside attack with Ng5 and Qh5/Qg4; spellings."
+  },
+  "rnbqkbnr/pppp2pp/8/4pp2/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "af49479afe82e186",
+    "notes": "Overview called 3.d4 White's most principled reply (3.Nxe5 is the main line); Black's plan was a kingside assault with ...Qh4 or ...g5. Rewritten around 3...fxe4 4.Nxe5 Nf6 and the light-square weaknesses. Reviewer rejected plan 2 ('extra e4-pawn': material is level); reworded and re-accepted."
+  },
+  "r1bqk2r/ppp2ppp/2p2n2/2b5/4P3/2NP4/PPP2PPP/R1BQKB1R b KQkq - 2 6": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "needs-research",
+    "contentHash": "c29f762908ef3b9f",
+    "notes": "Text treats 6.Nc3 as walking into a known ...Ng4 / knight sacrifice on f2, and the page is really the Stafford Gambit (Petrov), not a Two Knights line; no engine available to confirm whether 6.Nc3 Ng4 is a real trap. Left unchanged."
+  },
+  "rn1qkbnr/ppp1pppp/8/3p1b2/1P6/8/PBPPPPPP/RN1QKBNR w KQkq - 2 3": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "cf7a5a6a8f8dcb19",
+    "notes": "Black's plan said only 'neutralise the Bb2'; now names ...e6 opening the f8-bishop onto b4 (forcing a3) and ...a5. Spellings (Defence, neutralise)."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N1BN2/PP3PPP/R2QKB1R b KQ - 3 6": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "efa1b3f24a96de38",
+    "notes": "Spellings only (Defence, manoeuvring, centre, neutralise, Manoeuvre)."
+  },
+  "rnbqk1nr/pppp1ppp/4p3/8/1bPP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 2 3": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "6b351d3793374ea7",
+    "notes": "Spellings only (Defence, favourable, centre, utilise)."
+  },
+  "rnbqkbnr/pp2pppp/8/2Pp4/5B2/8/PPP1PPPP/RN1QKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "782acfb8c28caa69",
+    "notes": "Overview presented 2...c5 as a lasting pawn sacrifice for the initiative; White's plan held c5 with Nc3. Rewritten: Black usually regains the pawn with ...Qa5+ or ...e6/...Bxc5, White can try b2-b4."
+  },
+  "rnbqkb1r/pp1p1ppp/2p2n2/4p3/2P1P3/2N5/PP1P1PPP/R1BQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "9f897a2008464bf4",
+    "notes": "Plan 4 had White pressing the d-file after '...dxc4' with Black's d-pawn still on d7; plan 3 claimed IQP or hanging-pawn structures. Plans 3-4 rewritten (open centre after d4 vs closed d3 set-up, Botvinnik set-up); spellings."
+  },
+  "r1bqkb1r/pppp1ppp/5n2/1B2p3/3NP3/2N5/PPPP1PPP/R1BQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "95103e4442b69e4d",
+    "notes": "Plan 1 had White pushing d4 against Black's pawn on d4; the forcing main line 6.e5 dxc3 7.exf6 Qxf6 8.dxc3 was missing. Overview and both plans rewritten."
+  },
+  "r1b1kb1r/pp1n1ppp/2p1pn2/q2p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "931a04eb3ddf54ae",
+    "notes": "Plan 1 said the pin creates threats against d4 (the point is ...Ne4/...dxc4 tactics against the pinned knight and g5-bishop); plan 2's ...b5/...Bb7 was not the usual freeing idea. Plans 1-2 rewritten (reviewer rejected the first wording of both: g5-bishop called loose, ...c5 said to free the c8-bishop; reworded and re-accepted); spellings."
   }
 }

@@ -168,7 +168,7 @@ async function mount(
 }
 
 async function watchToTheEnd() {
-  fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+  fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
   await tick(5000);
   if (screen.queryByRole('button', { name: 'Continue' })) {
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
@@ -233,13 +233,72 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     const follows = (a: Element, b: Element) =>
       !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
-    const play = screen.getByRole('button', { name: /Play the line/ });
+    const play = screen.getByRole('button', { name: /Watch the line$/ });
     expect(follows(play, screen.getByText(/often leave it/))).toBe(true);
     fireEvent.click(play);
     await tick(5000);
     const go = screen.getByRole('button', { name: 'Continue' });
     expect(follows(go, screen.getByText('This line carries on with 2.d4.'))).toBe(true);
     expect(follows(go, screen.getAllByText(/^\d+%$/)[0])).toBe(true);
+  });
+
+  // Owner, 2026-12-13: "Play the line" when you only watch it, and "It stops
+  // where your opponents often leave it" read as stray commentary.
+  it('names the Watch button for what it does, with no aside under it', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    expect(screen.getByRole('button', { name: 'Watch the line' })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /Play the line/ })).toBeNull();
+    expect(screen.queryByText(/often leave it/)).toBeNull();
+  });
+
+  // Owner, 2026-12-13: switching sides was only on Watch's first screen.
+  it('switches sides from memory, starting the step again as the other side', async () => {
+    const onSideChange = vi.fn();
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      onSideChange,
+    });
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Play as White instead' }));
+    await tick(600);
+    expect(onSideChange).toHaveBeenCalledWith('white');
+    expect(screen.getByText(/from memory/).textContent).toContain("Play White's moves");
+    expect(screen.getByText(/Move 1 of/)).toBeTruthy();
+  });
+
+  // Owner, 2026-12-13: no way to change level or side once in the test, and
+  // the puzzle's level went unsaid.
+  it('lets the learner change level and side in the test, and rates each puzzle', async () => {
+    const onBandChange = vi.fn();
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', onBandChange);
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+    await tick(1200);
+    expect(screen.getByLabelText('Your level')).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Play as White instead' })).toBeTruthy();
+    drop('d7', 'd5');
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    await tick(300);
+    const p = PUZZLES[CARO_FEN].black[0];
+    expect(screen.getByText(new RegExp(`rated ${p.rating}`))).toBeTruthy();
+    fireEvent.change(screen.getByLabelText('Your level'), { target: { value: '1800' } });
+    expect(onBandChange).toHaveBeenCalledWith('1800');
+  });
+
+  // Owner, 2026-12-13: "Black is about to go wrong" in body text, then "Your
+  // move as White" bigger and bolder: one voice, one size.
+  it("sets a puzzle's first two lines in the same type", async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+    await tick(1200);
+    drop('d7', 'd5');
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    const before = screen.getByText(/about to go wrong/);
+    const first = before.className;
+    expect(first).toMatch(/lead/);
+    await tick(1200);
+    expect(screen.getByText(/^Your move as/).className).toBe(first);
   });
 
   // Owner, 2026-12-12: "Part 1 (from move 1)" was a second, muddled counter.
@@ -261,7 +320,7 @@ describe('PlayThrough (experiment prototype)', () => {
   it('pauses where the opponents split, then shows what comes next at the end', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(5000);
     expect(screen.getByText(/What White plays here/)).toBeTruthy();
     expect(screen.getByText('This line carries on with 2.d4.')).toBeTruthy();
@@ -278,7 +337,7 @@ describe('PlayThrough (experiment prototype)', () => {
   // 13-ply line with no way to pause or skip.
   it('skips to the next stop, then to the end, without waiting', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(100);
     fireEvent.click(screen.getByRole('button', { name: 'Skip to the next stop' }));
     await tick(100);
@@ -292,7 +351,7 @@ describe('PlayThrough (experiment prototype)', () => {
 
   it('pauses the line, holds, and plays on', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(1000); // 1.e4 played
     fireEvent.click(screen.getByRole('button', { name: 'Pause' }));
     expect(screen.getByText('Paused after 1.e4.')).toBeTruthy();
@@ -446,7 +505,7 @@ describe('PlayThrough (experiment prototype)', () => {
     const onBandChange = vi.fn();
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', onBandChange);
     expect(screen.queryByLabelText('Your level')).toBeNull();
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(5000);
     expect(screen.getByText(/What White plays here/)).toBeTruthy();
     fireEvent.change(screen.getByLabelText('Your level'), { target: { value: 'u1400' } });
@@ -715,7 +774,7 @@ describe('PlayThrough (experiment prototype)', () => {
   // and keyboard focus fell to the body every time.
   it('keeps keyboard focus in the steps when the button pressed goes away', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    const play = screen.getByRole('button', { name: /Play the line/ });
+    const play = screen.getByRole('button', { name: /Watch the line$/ });
     play.focus();
     fireEvent.click(play);
     await tick(300);
@@ -767,7 +826,7 @@ describe('PlayThrough (experiment prototype)', () => {
   // learner who had clicked away (focus on the body) was pulled back each tick.
   it('leaves focus alone when the learner has moved it off the practice', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     (document.activeElement as HTMLElement | null)?.blur();
     expect(document.activeElement).toBe(document.body);
     await tick(1800);
@@ -924,7 +983,7 @@ describe('PlayThrough (experiment prototype)', () => {
         />
       );
     });
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(3000);
     expect(screen.getByText('This line carries on with 2.h4.')).toBeTruthy();
     expect(screen.getByText('h4')).toBeTruthy();
@@ -1093,7 +1152,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
       panelSlot: slot,
     });
-    expect(slot.textContent).toContain('Play the line');
+    expect(slot.textContent).toContain('Watch the line');
     expect(document.body.hasAttribute('data-practising')).toBe(true);
     cleanup();
     expect(document.body.hasAttribute('data-practising')).toBe(false);
@@ -1128,7 +1187,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
       panelSlot: slot,
     });
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(5000);
     const stop = within(slot).getByText(/What White plays here/);
     const line = within(slot).getByRole('list', { name: 'The line' });
@@ -1225,9 +1284,10 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(onGo).toHaveBeenCalledWith('black');
   });
 
-  // Critique F19 (2026-12-12): the finish led with drilling and left the next
-  // line as a text link. The next line is the main action; drilling follows.
-  it('leads the finish with the next line, with more puzzles after it', async () => {
+  // Owner, 2026-12-13, overruling critique F19: after the puzzles, the main
+  // button took him into a new variation when he wanted the page back. Back to
+  // the page leads; the next line and drilling follow.
+  it('leads the finish with the way back to the page, the next line after it', async () => {
     extraBlack = JSON.parse(
       readFileSync(
         resolve(__dirname, '../../../../../../api/data/play-through/puzzles-1800.json'),
@@ -1257,10 +1317,12 @@ describe('PlayThrough (experiment prototype)', () => {
       }
       const nextLine = screen.getByRole('button', { name: /Short Variation \(4\.Nf3\) →/ });
       const drill = screen.getByRole('button', { name: '2 more puzzles →' });
-      expect(nextLine.className).toMatch(/primary/);
+      const back = screen.getByRole('button', { name: 'Back to the page' });
+      expect(back.className).toMatch(/primary/);
+      expect(nextLine.className).not.toMatch(/primary/);
       expect(drill.className).not.toMatch(/primary/);
       expect(
-        nextLine.compareDocumentPosition(drill) & Node.DOCUMENT_POSITION_FOLLOWING
+        back.compareDocumentPosition(nextLine) & Node.DOCUMENT_POSITION_FOLLOWING
       ).toBeTruthy();
     } finally {
       extraBlack = [];

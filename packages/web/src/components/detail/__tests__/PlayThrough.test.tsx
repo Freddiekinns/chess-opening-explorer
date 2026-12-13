@@ -243,9 +243,31 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(follows(go, screen.getAllByText(/^\d+%$/)[0])).toBe(true);
   });
 
+  // Review, 2026-12-13: at 375x667 the memory step's way on was cut in half and
+  // a surprise's Next sat wholly below the fold, under the level and the note.
+  it("puts the test's way on before the level and the note, as Watch does", async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    const follows = (a: Element, b: Element) =>
+      !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    const test = screen.getByRole('button', { name: 'Test yourself →' });
+    expect(follows(test, screen.getByLabelText('Your level'))).toBe(true);
+    fireEvent.click(test);
+    await tick(1200);
+    drop('d7', 'd5');
+    const next = screen.getByRole('button', { name: '3 puzzles →' });
+    expect(follows(next, screen.getByText(/is the usual answer at your level/))).toBe(true);
+  });
+
   // Owner, 2026-12-13: on a phone the Puzzles step came in late, after its own
   // request on opening. The page fetches the test as it loads; practice uses it.
-  it('shows the Puzzles step at once when the page fetched the test ahead', async () => {
+  it('shows the Test step at once when the page fetched the test ahead', async () => {
     try {
       mockFetch(CARO);
       prefetchTest(CARO_FEN, '1400');
@@ -267,7 +289,7 @@ describe('PlayThrough (experiment prototype)', () => {
           />
         );
       });
-      expect(screen.getByRole('button', { name: 'Puzzles' })).toBeTruthy();
+      expect(screen.getByRole('button', { name: 'Test' })).toBeTruthy();
     } finally {
       forgetTests();
     }
@@ -363,7 +385,7 @@ describe('PlayThrough (experiment prototype)', () => {
   it('lets the learner change level and side in the test, and rates each puzzle', async () => {
     const onBandChange = vi.fn();
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', onBandChange);
-    fireEvent.click(screen.getByRole('button', { name: 'Puzzles' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     expect(screen.getByLabelText('Your level')).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Play as White instead' })).toBeTruthy();
@@ -380,7 +402,7 @@ describe('PlayThrough (experiment prototype)', () => {
   // move as White" bigger and bolder: one voice, one size.
   it("sets a puzzle's first two lines in the same type", async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: 'Puzzles' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     drop('d7', 'd5');
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -626,7 +648,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    expect(screen.getByRole('button', { name: 'On to the puzzles →' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Test yourself →' })).toBeTruthy();
   });
 
   it('ends at once through when the first pass is clean', async () => {
@@ -651,9 +673,11 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    fireEvent.click(screen.getByRole('button', { name: 'On to the puzzles →' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself →' }));
     await tick(1200);
     expect(screen.getByText(/What if White plays 2.Nf3 instead of 2.d4\?/)).toBeTruthy();
+    // Review, 2026-12-13: "Sideline" for 3.e5 in 44% of games, more than the line's own move.
+    expect(screen.getByText('Surprise 1 of 1')).toBeTruthy();
     expect(position).toBe(fensOf(['e4', 'c6', 'Nf3'])[3]);
     expect(drop('g7', 'g6')).toBe(false);
     expect(
@@ -679,7 +703,7 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(screen.getByText('Solved!')).toBeTruthy();
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(screen.getByText(/answered 1 of 1 sideline, solved 3 of 3 puzzles/)).toBeTruthy();
+    expect(screen.getByText(/answered 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
   });
 
   // Owner, #249 (2026-12-08): "where we correct the player and say move is x we
@@ -703,7 +727,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    fireEvent.click(screen.getByRole('button', { name: 'On to the puzzles →' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself →' }));
     await tick(1200);
     drop('a7', 'a6');
     drop('a7', 'a5');
@@ -735,7 +759,7 @@ describe('PlayThrough (experiment prototype)', () => {
     extraBlack = more;
     try {
       await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-      fireEvent.click(screen.getByRole('button', { name: 'Puzzles' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Test' }));
       await tick(1200);
       drop('d7', 'd5'); // the surprise first
       fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -784,7 +808,7 @@ describe('PlayThrough (experiment prototype)', () => {
     const p = PUZZLES[CARO_FEN].black[0]; // two moves for the learner
     expect(p.moves.length).toBe(4);
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: 'Puzzles' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     drop('d7', 'd5');
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -827,7 +851,7 @@ describe('PlayThrough (experiment prototype)', () => {
       await tick(600);
       drop('d7', 'd5');
       await tick(600);
-      fireEvent.click(screen.getByRole('button', { name: 'On to the puzzles →' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Test yourself →' }));
       await tick(1200);
       drop('d7', 'd5');
       fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -883,7 +907,7 @@ describe('PlayThrough (experiment prototype)', () => {
   it('says a puzzle move was right before asking for the next one', async () => {
     const p = PUZZLES[CARO_FEN].black[0]; // two moves for the learner
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: 'Puzzles' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     drop('d7', 'd5');
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -934,7 +958,7 @@ describe('PlayThrough (experiment prototype)', () => {
     extraBlack = PUZZLES[CARO_FEN].black.slice(0, 1).map((p) => ({ ...p, id: 'extra' }));
     try {
       await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-      fireEvent.click(screen.getByRole('button', { name: 'Puzzles' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Test' }));
       await tick(1200);
       drop('d7', 'd5');
       fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -996,6 +1020,26 @@ describe('PlayThrough (experiment prototype)', () => {
     drop('e2', 'e4');
     await tick(600);
     expect(screen.queryByText(/Tap or drag a piece/)).toBeNull();
+  });
+
+  // Review, 2026-12-13: a phone has no Tab key to press.
+  it('leaves the Tab key out of how to move on a touch screen', async () => {
+    vi.stubGlobal('matchMedia', (query: string) => ({
+      matches: query === '(pointer: coarse)',
+      media: query,
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    }));
+    try {
+      const moves = ['e4', 'e5', 'Nf3'];
+      await mount("King's Knight Opening", fensOf(moves)[3], moves);
+      await watchToTheEnd();
+      fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+      expect(screen.getByText(/Tap or drag a piece\./)).toBeTruthy();
+      expect(screen.queryByText(/press Tab/)).toBeNull();
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 
   // Cold tester, round 2 night 1: "You learned the line" is a big claim after
@@ -1207,18 +1251,16 @@ describe('PlayThrough (experiment prototype)', () => {
 
   it('jumps straight to the test from the step list', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: 'Puzzles' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     expect(screen.getByText(/What if White plays 2.Nf3 instead of 2.d4\?/)).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Puzzles' }).getAttribute('aria-current')).toBe(
-      'step'
-    );
+    expect(screen.getByRole('button', { name: 'Test' }).getAttribute('aria-current')).toBe('step');
   });
 
   it('does not say the line was learned after a jump straight to the test', async () => {
     const puzzles = PUZZLES[CARO_FEN].black;
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: 'Puzzles' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     expect(drop('d7', 'd5')).toBe(true);
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -1230,18 +1272,18 @@ describe('PlayThrough (experiment prototype)', () => {
       }
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(screen.getByText(/Answered 1 of 1 sideline, solved 3 of 3 puzzles/)).toBeTruthy();
-    expect(screen.getByText('Puzzles done.')).toBeTruthy();
+    expect(screen.getByText(/Answered 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
+    expect(screen.getByText('Test done.')).toBeTruthy();
     expect(screen.queryByText(/played it from memory/)).toBeNull();
   });
 
   // Owner, 2026-12-13: a greyed-out step for a line with no puzzles read as odd.
-  it('leaves the Puzzles step out for a line without puzzles', async () => {
+  it('leaves the Test step out for a line without puzzles', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();
     moves.forEach((m) => g.move(m));
     await mount('Caro-Kann Defense: Main Line', g.fen(), moves);
-    expect(screen.queryByRole('button', { name: 'Puzzles' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Test' })).toBeNull();
     expect(screen.getByRole('list', { name: 'Steps' }).querySelectorAll('button')).toHaveLength(2);
   });
 
@@ -1401,7 +1443,7 @@ describe('PlayThrough (experiment prototype)', () => {
           onGo: vi.fn(),
         },
       });
-      fireEvent.click(screen.getByRole('button', { name: 'Puzzles' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Test' }));
       await tick(1200);
       drop('d7', 'd5');
       fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -1446,6 +1488,63 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(
       screen.getByRole('button', { name: 'Caro-Kann Defense: Main Line, 3...dxe4 →' })
     ).toBeTruthy();
+  });
+
+  // Review, 2026-12-13: "French: Exchange, 4.Nf3 Nf6 (4...Nf6) →". A name ending
+  // in a move pair has the move without its number.
+  it("names the next line's move once when the name ends with its move pair", async () => {
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, {
+      next: { name: 'French: Exchange, 4.Nf3 Nf6', move: '4...Nf6', onGo: vi.fn() },
+    });
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+    expect(screen.getByRole('button', { name: 'French: Exchange, 4.Nf3 Nf6 →' })).toBeTruthy();
+  });
+
+  // Review, 2026-12-13: "Nice work." over "solved 0 of 3 puzzles".
+  it('praises the finish only when most of the test went right', async () => {
+    const puzzles = PUZZLES[CARO_FEN].black;
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself →' }));
+    await tick(1200);
+    drop('g7', 'g6');
+    drop('a7', 'a6'); // two misses: the surprise is answered for the learner
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    for (const p of puzzles) {
+      await tick(900);
+      // Two misses on the first move: solved with the hint, so not counted.
+      const g = new Chess(p.fen);
+      g.move({ from: p.moves[0].slice(0, 2), to: p.moves[0].slice(2, 4) });
+      const wrong = g
+        .moves({ verbose: true })
+        .find((m) => m.from + m.to !== p.moves[1].slice(0, 4) && !m.san.includes('#'))!;
+      drop(wrong.from, wrong.to);
+      drop(wrong.from, wrong.to);
+      for (let j = 1; j < p.moves.length; j += 2) {
+        drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+        await tick(600);
+      }
+      fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
+    }
+    expect(screen.getByText(/answered 0 of 1 surprise, solved 0 of 3 puzzles/)).toBeTruthy();
+    expect(screen.queryByText('Nice work.')).toBeNull();
+    expect(screen.getByText('Done.')).toBeTruthy();
   });
 
   it('starts on the side carried over from the previous line', async () => {

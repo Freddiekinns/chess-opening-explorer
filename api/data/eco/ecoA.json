@@ -22265,7 +22265,7 @@
     "moves": "1. Nf3 Nf6 2. g3 g6 3. Bg2 Bg7 4. O-O O-O 5. d3 d5",
     "name": "King's Indian Attack: Wahls Defense",
     "analysis_json": {
-      "description": "The Wahls Defense is a solid and symmetrical response to the King's Indian Attack, characterized by Black mirroring White's setup and then challenging the center with ...d5. This leads to a strategic game where both sides vie for central control and the initiative, often revolving around White's attempt to achieve the e2-e4 pawn break. It's an excellent choice for players who enjoy subtle maneuvering and understanding how to exploit small imbalances in seemingly equal positions.",
+      "description": "The Wahls Defense is a solid and symmetrical response to the King's Indian Attack, characterized by Black mirroring White's setup and then challenging the centre with ...d5. This leads to a strategic game where both sides vie for central control and the initiative, often revolving around White's attempt to achieve the e2-e4 pawn break. It's an excellent choice for players who enjoy subtle manoeuvring and understanding how to exploit small imbalances in seemingly equal positions.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -22306,9 +22306,9 @@
       ],
       "common_plans": [
         "White: Prepare and execute the e2-e4 pawn break, often supported by Nbd2 and Re1, to open lines for an attack.",
-        "Black: Control the e4-square to prevent White's main plan, often with moves like ...Nbd7.",
+        "Black: Use the extra central space with ...c5 and ...Nc6, a reversed King's Indian set-up, and add control of e4 with ...Bf5.",
         "Black: Challenge White's central control with a ...c5 pawn break.",
-        "White: Reposition the knight from f3 (e.g., to h2 or e1) to support the kingside or prepare e4."
+        "White: Reposition the f3-knight via e1 or d2, freeing the f-pawn for an f2-f4 push or adding support to the e2-e4 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:21:32.093Z"
@@ -45836,7 +45836,7 @@
     "name": "English: King's, 2.g3 c6",
     "scid": "A20",
     "analysis_json": {
-      "description": "This is a highly solid and strategic response to the English Opening, where Black prepares to challenge the center with an early ...d5. The resulting positions often resemble a reversed Slav or Caro-Kann Defense, leading to a game focused on pawn structure, maneuvering, and long-term plans. It is an excellent choice for players who prefer structural soundness and avoiding sharp, early tactical complications, aiming to slowly outplay their opponent in a strategic battle.",
+      "description": "This is a solid and strategic response to the English Opening, where Black prepares to take the centre with an early ...d5. The resulting positions resemble a reversed Alapin Sicilian, with Black using ...c6 to support a broad pawn centre, leading to a game focused on pawn structure, manoeuvring, and long-term plans. It is an excellent choice for players who prefer structural soundness, aiming to slowly outplay their opponent in a strategic battle.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -45878,7 +45878,7 @@
       ],
       "common_plans": [
         "White: Complete the fianchetto (Bg2), control the d5-square, prepare the d2-d4 pawn break, and potentially expand on the queenside with Rb1 and b4.",
-        "Black: Establish a central pawn foothold with ...d5, develop pieces solidly (e.g., ...Nf6, ...Be7), and neutralize White's fianchettoed bishop's influence."
+        "Black: Establish a central pawn foothold with ...d5, develop pieces solidly (e.g., ...Nf6, ...Be7), and neutralise White's fianchettoed bishop's influence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:38:06.423Z"
@@ -92146,10 +92146,10 @@
         "Unbalanced Positions"
       ],
       "common_plans": [
-        "For White: Challenge the Ne4 with h3, often followed by c4 to fight for the center and develop the queenside.",
+        "For White: Kick the e4-knight with f3, often followed by the e-pawn's advance to build a broad centre; Nd2 is another way to challenge the knight.",
         "For White: Develop pieces rapidly, aiming to exploit any weaknesses Black creates (e.g., after ...g5) with a kingside attack.",
-        "For Black: Solidify the Ne4 outpost and challenge White's center with moves like ...c5 or ...d5.",
-        "For Black: Harass the Bh4 with ...g5, accepting a potential kingside weakness in exchange for space and trapping the bishop."
+        "For Black: Solidify the Ne4 outpost and challenge White's centre with moves like ...c5 or ...d5.",
+        "For Black: Hit the h4-bishop with ...g5, often after ...c5, accepting kingside weaknesses; in lines such as 3...c5 4.f3 g5 5.fxe4 gxh4 the bishop is traded for the knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:29:14.416Z"
@@ -96979,7 +96979,7 @@
     "name": "Indian: 2.Nf3 e6 3.c3",
     "scid": "A46j",
     "analysis_json": {
-      "description": "This is a quiet and solid system for White, often leading to a Colle-Zukertort or a slow Slav-type structure. By delaying the development of the queen's bishop and the c-pawn push to c4, White aims for a safe, flexible setup, focusing on piece development and avoiding early theoretical battles. This opening is perfect for players who prefer a strategic, low-risk game where understanding piece placement and long-term plans is more important than sharp tactics.",
+      "description": "This is a quiet and solid system for White, often leading to a Colle set-up (e3, Bd3, Nbd2) or a London- or Torre-style game with the queen's bishop developed first. By delaying the c-pawn push to c4 and supporting d4 with c3, White aims for a safe, flexible set-up, focusing on piece development and avoiding early theoretical battles. This opening is perfect for players who prefer a strategic, low-risk game where understanding piece placement and long-term plans is more important than sharp tactics.",
       "style_tags": [
         "System-based",
         "Positional",
@@ -97019,10 +97019,10 @@
         "Flexibility"
       ],
       "common_plans": [
-        "White aims for a solid setup with e3, Bd3, 0-0, and Nbd2, often preparing the central e4 pawn break or a kingside attack.",
-        "White can adopt a Colle-Zukertort formation with b3 and Bb2, putting pressure on Black's kingside.",
-        "Black typically challenges the center with ...d5, followed by developing pieces and seeking counterplay on the queenside with moves like ...c5 and ...b5.",
-        "A common plan for Black is to fianchetto the queen's bishop with ...b6 and ...Bb7 to control the long diagonal and pressure White's center."
+        "White aims for a solid setup with e3, Bd3, O-O, and Nbd2, often preparing the central e4 pawn break or a kingside attack.",
+        "White can instead bring the queen's bishop out before e3, with Bg5 (Torre style) or Bf4 (London style), since c3 already supports d4.",
+        "Black typically challenges the centre with ...d5, followed by developing pieces and seeking counterplay on the queenside with moves like ...c5 and ...b5.",
+        "A common plan for Black is to fianchetto the queen's bishop with ...b6 and ...Bb7 to control the long diagonal and pressure White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:57:01.655Z"
@@ -138394,7 +138394,7 @@
     "name": "Dutch: 2.g3 Nf6 3.Nf3",
     "scid": "A81",
     "analysis_json": {
-      "description": "This is a modern, flexible, and highly strategic approach against the Dutch Defense, often leading to a 'King's Indian Attack in reverse'. White opts for a solid fianchetto setup, aiming for long-term pressure on the long diagonal and control over the key e4-square, rather than an immediate central confrontation. The game is ideal for patient, strategic players who enjoy maneuvering, understanding pawn structures, and slowly building an advantage against Black's ambitious but potentially weakening f5-pawn.",
+      "description": "This is a modern, flexible, and highly strategic approach against the Dutch Defence, usually leading to Leningrad, Stonewall or Classical Dutch structures against a fianchetto. White opts for a solid fianchetto set-up, aiming for long-term pressure on the long diagonal and control over the key e4-square, rather than an immediate central confrontation. The game is ideal for patient, strategic players who enjoy manoeuvring, understanding pawn structures, and slowly building an advantage against Black's ambitious but potentially weakening f5-pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -138436,9 +138436,9 @@
         "Exploiting structural weaknesses"
       ],
       "common_plans": [
-        "White: Complete the fianchetto with Bg2 and O-O, play c4 to challenge the center, and prepare a timely e4-break to open the position for the bishop.",
-        "Black: Solidify the center with ...e6 and ...d5 (Stonewall setup) or ...g6 and ...Bg7 (Leningrad setup), and prepare for a kingside attack, often starting with ...Qe8.",
-        "White: Maneuver the b1-knight via d2 to support the center and prepare to challenge Black's space.",
+        "White: Complete the fianchetto with Bg2 and O-O, play c4 to challenge the centre, and prepare a timely e4-break to open the position for the bishop.",
+        "Black: Solidify the centre with ...e6 and ...d5 (Stonewall setup) or ...g6 and ...Bg7 (Leningrad setup), and prepare for a kingside attack, often starting with ...Qe8.",
+        "White: Manoeuvre the b1-knight via d2 to support the centre and prepare to challenge Black's space.",
         "Black: Fight for the initiative on the kingside, using the f-pawn as a launching point for an attack on the white king."
       ],
       "version": "1.0",

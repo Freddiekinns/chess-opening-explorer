@@ -234,7 +234,7 @@ describe('PlayThrough (experiment prototype)', () => {
     const follows = (a: Element, b: Element) =>
       !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
     const play = screen.getByRole('button', { name: /Watch the line$/ });
-    expect(follows(play, screen.getByText(/often leave it/))).toBe(true);
+    expect(follows(play, screen.getByRole('button', { name: /Skip to playing it/ }))).toBe(true);
     fireEvent.click(play);
     await tick(5000);
     const go = screen.getByRole('button', { name: 'Continue' });

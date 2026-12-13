@@ -19695,7 +19695,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The MacCutcheon Variation is a sharp and provocative response to the Classical French, where Black immediately creates imbalances by pinning the c3 knight. This choice steers the game away from quiet strategic waters and into a complex, tactical battle where both sides fight for the initiative. It is ideal for dynamic, counter-attacking players who are well-prepared and thrive in chaotic positions where concrete calculation is paramount.",
+      "description": "The MacCutcheon Variation is a sharp and provocative response to the Classical French, where Black counter-pins the c3-knight instead of breaking the g5-bishop's pin. The main line 5.e5 h6 6.Bd2 Bxc3 7.bxc3 Ne4 8.Qg4 steers the game away from quiet strategic waters and into a complex, tactical battle where both sides fight for the initiative. It is ideal for dynamic, counter-attacking players who are well-prepared and thrive in chaotic positions where concrete calculation is paramount.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -19736,10 +19736,10 @@
         "Fighting for the initiative"
       ],
       "common_plans": [
-        "Black: Undermine White's center with ...c5, often supported by ...f6, to create counterplay and challenge White's space advantage.",
+        "Black: After 5.e5 h6, hit the bishop and then the centre with ...Bxc3, ...Ne4 and ...c5, accepting a loosened kingside in return for activity.",
         "White: Advance the e-pawn to e5, cramp Black's position, and launch a kingside attack, often initiated by Qg4 to target the g7 pawn and Black's king.",
         "Black: Exchange the bishop on c3 (...Bxc3) to shatter White's queenside pawn structure, aiming to exploit the resulting doubled c-pawns later in the game.",
-        "White: Consolidate the central space advantage, complete development, and use the active pieces to neutralize Black's counterplay before converting the structural pluses."
+        "White: Consolidate the central space advantage, complete development, and use the active pieces to neutralise Black's counterplay before converting the structural pluses."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:43:02.741Z"
@@ -24866,7 +24866,7 @@
     "name": "French: Winawer, 4.exd5 Qxd5",
     "scid": "C15b",
     "analysis_json": {
-      "description": "This variation of the Winawer sees Black immediately recapture with the queen, leading to a more open and dynamic game than the main lines. The character of the struggle revolves around Black's active but potentially vulnerable queen, creating a battle for tempo and central control. It is well-suited for strategic players who enjoy fighting for the initiative and are comfortable with less common, dynamic positions.",
+      "description": "This rare variation of the Winawer sees Black recapture with the queen instead of the usual 4...exd5 Exchange structure. The queen is safe on d5 only because the c3-knight is pinned by the b4-bishop, so the fight is about tempo: White breaks the pin and gains time on the queen, while Black tries to keep it active and pressure d4. It suits players who like open positions and fighting for the initiative.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -24903,8 +24903,8 @@
         "Central pawn breaks"
       ],
       "common_plans": [
-        "White: Develop with tempo by challenging the Black queen (e.g., Nf3, Bd2), control the d4-square, and use the development advantage.",
-        "Black: Solidify the queen's central post, challenge White's center with ...c5, and complete development to create counterplay."
+        "White: Develop with Nf3 and Bd2 to break the pin on the c3-knight, so that the queen on d5 comes under attack, then castle and use the lead in development.",
+        "Black: Keep the queen active, add ...Nf6 and ...c5 to pressure d4, and consider ...Bxc3+ to double White's c-pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:07:13.017Z"
@@ -157759,7 +157759,7 @@
     "eco": "C23",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This line of the Bishop's Opening, characterized by White's early 3.Qh5, is a direct and aggressive attempt to exploit the f7-square. It forces a sharp, tactical game where Black must react precisely to neutralize the immediate threats. While popular at the beginner level, this opening is considered somewhat dubious at higher levels as it brings the queen out prematurely, allowing Black to gain time and development by attacking it.",
+      "description": "This line of the Bishop's Opening, characterised by White's early 3.Qh5, is a direct and aggressive attempt to exploit the f7-square. It forces a sharp, tactical game where Black must react precisely to neutralise the immediate threats; 3...Qe7 guards both e5 and f7. While popular at the beginner level, this opening is considered somewhat dubious at higher levels as it brings the queen out prematurely, allowing Black to gain time and development by attacking it.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -157803,8 +157803,8 @@
       ],
       "common_plans": [
         "White: Continue the attack with Nf3, aiming for Ng5 to add pressure on f7, and try to prevent Black from consolidating and developing.",
-        "Black: Develop quickly with Nf6 (attacking the queen), d6, and O-O, aiming to drive the white queen back and use the resulting lead in development to launch a counterattack.",
-        "White: Support the center with d3 and try to create new threats before the queen becomes a major liability.",
+        "Black: Develop quickly with ...Nf6 (attacking the queen), ...d6 and ...O-O, aiming to drive the white queen back and use the resulting lead in development to launch a counterattack.",
+        "White: Support the centre with d3 and try to create new threats before the queen becomes a major liability.",
         "Black: Challenge White's central control and exploit the exposed position of the white queen to gain a lasting advantage."
       ],
       "version": "1.0",

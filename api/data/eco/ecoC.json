@@ -105676,7 +105676,7 @@
       "icsbot": "Kieseritzky; Morphy Var, 2 Knights "
     },
     "analysis_json": {
-      "description": "The Kieseritzky Variation is a solid and strategic approach against the main line of the Two Knights Defense. By playing 6. d3, White sidesteps the sharpest tactical lines and aims for a more positional game, hoping to exploit Black's awkwardly placed knight on a5. The resulting positions are complex and double-edged, suiting players who enjoy a rich strategic fight where understanding piece placement and long-term plans is more important than memorizing sharp tactical variations.",
+      "description": "The Kieseritzky Variation is a less common alternative to the usual 6.Bb5+ in the Two Knights Defence. With 6.d3 White keeps the extra d5-pawn, and the main line 6...h6 7.Nf3 e4 8.Qe2 Nxc4 9.dxc4 Bc5 sees Black win the bishop pair and gain time on the white knight and queen in return for the pawn. The resulting positions are double-edged: White hopes to consolidate the extra pawn, Black to make the lead in development count, suiting players who enjoy concrete fights over long-term plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -105716,8 +105716,8 @@
         "Exploiting Imbalances"
       ],
       "common_plans": [
-        "White: Retreat the Bc4 to b3, play a4 to restrict the Na5, complete development, and use the central space advantage.",
-        "Black: Play ...h6 to kick the Ng5, solidify the center with ...c6, develop pieces, and try to prove the Na5 is a strength by controlling key squares or rerouting it."
+        "White: Hold the extra d5-pawn, meet ...h6 and ...e4 with Nf3 and Qe2, and finish development to consolidate before Black's lead in development tells.",
+        "Black: Kick the knight with ...h6 and ...e4, take the c4-bishop with ...Nxc4, and develop quickly with ...Bc5 and ...O-O to exploit the lead in development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:14:49.260Z"
@@ -110596,7 +110596,7 @@
       "icsbot": "Berger (Dyckhoff) Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Dyckhoff Variation is White's most solid and principled response to the aggressive Schliemann Defense. Instead of immediately engaging in tactical chaos, White calmly develops with 4.Nc3, reinforcing the center and preparing to punish the long-term structural weaknesses Black incurs with the ...f5 push. This opening leads to a sharp, double-edged struggle where Black must justify their gambit with relentless initiative, while White aims to weather the storm and convert a positional advantage. It's a line for players who enjoy complex, tactical battles grounded in sound strategic principles.",
+      "description": "The Dyckhoff Variation is White's most solid and principled response to the aggressive Schliemann Defence. Instead of immediately engaging in tactical chaos, White calmly develops with 4.Nc3, reinforcing the centre and preparing to punish the long-term structural weaknesses Black incurs with the ...f5 push. This opening leads to a sharp, double-edged struggle where Black must justify the loosened kingside with relentless initiative, while White aims to weather the storm and convert a positional advantage. It's a line for players who enjoy complex, tactical battles grounded in sound strategic principles.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -110639,8 +110639,8 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Consolidate the center with d4, challenge the f5-pawn, and exploit Black's weakened kingside, aiming to transition into a favorable endgame.",
-        "Black: Maintain the initiative by opening the f-file for the rook, creating threats against White's e4-pawn, and preventing White from stabilizing the position.",
+        "White: Meet 4...fxe4 with 5.Nxe4 d5 6.Nxe5, or 4...Nf6 with 5.exf5, opening lines against the loosened black king and the e5-pawn and aiming for a favourable endgame.",
+        "Black: Maintain the initiative by opening the f-file for the rook, creating threats against White's e4-pawn, and preventing White from stabilising the position.",
         "White: Complete development, castle, and use the exposed Black king as a long-term target.",
         "Black: Use piece activity and tactical tricks to compensate for the compromised pawn structure and potential king exposure."
       ],
@@ -162056,7 +162056,7 @@
     "name": "Two Knights: Traxler, 5.Nxf7 & 6.Kf1",
     "scid": "C57c",
     "analysis_json": {
-      "description": "The Traxler Counterattack is one of the most audacious and tactically complex openings in chess, where Black ignores the threat on f7 to launch a direct sacrificial assault on the white king. This line leads to a chaotic, double-edged battle where king safety is thrown to the wind in favor of a wild, all-or-nothing attack. It is the epitome of romantic, swashbuckling chess, ideal for fearless, creative players who thrive in tactical melees and are willing to risk everything for the initiative.",
+      "description": "The Traxler Counterattack is one of the most audacious and tactically complex openings in chess, where Black ignores the threat on f7 to launch a direct sacrificial assault on the white king. With 6.Kf1 White declines the bishop and keeps the f7-knight's fork alive, and after 6...Qe7 7.Nxh8 d5 8.exd5 Nd4 Black gives up a whole rook for a strong attack. This line leads to a chaotic, double-edged battle where king safety is thrown to the wind in favour of a wild, all-or-nothing attack, ideal for fearless, creative players who thrive in tactical melees.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -162100,9 +162100,9 @@
         "Sacrifice for Attack"
       ],
       "common_plans": [
-        "Black aims to continue the attack at all costs, often with ...Qh4, developing pieces rapidly to fuel the assault on the exposed white king before White can consolidate.",
-        "White's primary plan is to survive the initial onslaught, secure the king (often by moving to g1), neutralize Black's attacking pieces, and convert the material advantage in the long run.",
-        "Black will use the open f-file and active pieces to create constant threats, preventing White from untangling their position.",
+        "Black aims to continue the attack at all costs, typically with ...d5 to open lines and ...Nd4, developing pieces rapidly to fuel the assault on the exposed white king before White can consolidate.",
+        "White's primary plan is to take the h8-rook, survive the initial onslaught, untangle the king, neutralise Black's attacking pieces, and convert the material advantage in the long run.",
+        "Black will use the open centre and active pieces such as ...Bg4 and ...Nd4 to create constant threats, preventing White from untangling the position.",
         "White seeks to trade queens or key attacking pieces to diffuse Black's initiative and simplify into a winning endgame."
       ],
       "version": "1.0",

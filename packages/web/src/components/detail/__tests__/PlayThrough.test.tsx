@@ -410,6 +410,38 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(onBandChange).toHaveBeenCalledWith('1800');
   });
 
+  // Code review of #263: a puzzle won by promoting to a knight took a queen
+  // as solved, then drew the knight on the board.
+  it('does not take a queen for a puzzle that promotes to a knight', async () => {
+    const PAGE_FEN = 'rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2';
+    PUZZLES[PAGE_FEN] = {
+      white: [
+        {
+          id: 'under',
+          fen: '7k/4P3/8/8/8/8/8/K7 b - - 0 50',
+          moves: ['h8g7', 'e7e8n'],
+          rating: 1500,
+        },
+      ],
+      black: [],
+    };
+    try {
+      await mount('Italian Game', PAGE_FEN, ['e4', 'e5']);
+      fireEvent.click(screen.getByRole('button', { name: 'Test' }));
+      await tick(1200);
+      expect(drop('e7', 'e8')).toBe(false);
+      expect(screen.queryByText('Solved!')).toBeNull();
+      expect(screen.getByText('Not quite. Have another go.')).toBeTruthy();
+      // Typed, the knight can still be played.
+      const field = screen.getByLabelText('Type your move');
+      fireEvent.change(field, { target: { value: 'e8=N' } });
+      fireEvent.submit(field.closest('form')!);
+      expect(screen.getByText('Solved!')).toBeTruthy();
+    } finally {
+      delete PUZZLES[PAGE_FEN];
+    }
+  });
+
   // Owner, 2026-12-13: "Black is about to go wrong" in body text, then "Your
   // move as White" bigger and bolder: one voice, one size.
   it("sets a puzzle's first two lines in the same type", async () => {

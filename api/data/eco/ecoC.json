@@ -102133,7 +102133,7 @@
     "name": "Two Knights: Classical, 7.Bxd5",
     "scid": "C56d",
     "analysis_json": {
-      "description": "The 7.Bxd5 variation of the Two Knights is a sharp, sacrificial line where White gives up a bishop to shatter Black's central control and seize a powerful initiative. The resulting positions are highly tactical and open, with White's rapid development and pressure compensating for the material deficit. This opening is perfect for players who enjoy dynamic, concrete battles and are comfortable playing with the initiative in exchange for material.",
+      "description": "7.Bxd5 gives up the bishop for the d5-pawn in order to win the material back: after 7...Qxd5 8.Nc3 the queen is attacked and the e4-knight is pinned against the king on the open e-file, so White usually regains the piece with Nxe4. Black ends up a pawn ahead, with the bishop pair, while White has a lead in development and pressure against the uncastled king. The play is sharp and concrete, suiting players who enjoy the initiative.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -102178,8 +102178,8 @@
       "common_plans": [
         "White aims to use the open e-file and rapid development to attack Black's king, often starting with Nc3 to harass the queen.",
         "White seeks to prevent Black from consolidating, castling, and activating the long-term advantage of the bishop pair.",
-        "Black's primary goal is to survive the initial storm, complete development, and neutralize White's initiative.",
-        "Black plans to leverage the bishop pair and solid central pawn structure in the middlegame and endgame if they can consolidate."
+        "Black's primary goal is to survive the initial storm, complete development, and neutralise White's initiative.",
+        "Black: Once the king is safe, often after ...Be6 and long castling, use the extra d4-pawn and the bishop pair in the middlegame and endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:57:58.540Z"
@@ -113442,7 +113442,7 @@
     "name": "Spanish: Classical, 4.O-O Qf6",
     "scid": "C64m",
     "analysis_json": {
-      "description": "The 4...Qf6 variation of the Classical Spanish is a provocative and fighting choice, immediately steering the game away from quiet, strategic lines. Black develops the queen early to exert pressure on the center and the f2-pawn, aiming for active counterplay at the cost of potentially making the queen a target. This opening is well-suited for dynamic, tactical players who enjoy creating imbalances and are not afraid of sharp, double-edged positions.",
+      "description": "The 4...Qf6 variation of the Classical Spanish is a provocative and fighting choice, immediately steering the game away from quiet, strategic lines. Black develops the queen early to exert pressure on the centre and the f2-pawn, aiming for active counterplay at the cost of potentially making the queen a target. This opening is well-suited for dynamic, tactical players who enjoy creating imbalances and are not afraid of sharp, double-edged positions.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -113484,7 +113484,7 @@
         "Provoking a central confrontation"
       ],
       "common_plans": [
-        "White: Play c3 followed by d4 to seize the center, challenging Black's setup and potentially gaining time by attacking the exposed queen.",
+        "White: Play c3 followed by d4 to seize the centre, challenging Black's setup and potentially gaining time by attacking the exposed queen.",
         "Black: Control the d4-square, often with ...Nge7 and ...d6, and use the active queen to create threats and disrupt White's coordination.",
         "White: Develop with Nc3, challenge the active Bc5, and exploit any awkwardness in Black's setup caused by the early queen move.",
         "Black: Maintain the strongpoint on e5 and use the Bc5 bishop to pressure White's kingside, particularly the f2-pawn."
@@ -163597,7 +163597,7 @@
       "eco_js": "Italian Game: Schilling-Kostic Gambit"
     },
     "analysis_json": {
-      "description": "The Schilling-Kostic Gambit is a hyper-aggressive and exceptionally sharp variation of the Italian Game, leading to immediate tactical chaos. Both sides sacrifice material for initiative, launching direct attacks against the enemy king from the very first moves. This opening is perfect for fearless, tactical players who excel at calculation and thrive in wild, double-edged positions where a single misstep can be fatal.",
+      "description": "After 6.Rf1 White has walked into the trap this gambit is known for: 6...Qxe4+ 7.Be2 Nf3 is checkmate, because the e2-bishop is pinned to the king and cannot take the knight, and the alternative 7.Qe2 Qxe2+ 8.Bxe2 Nxc2+ forks the king and the a1-rook. White's safe choices came earlier (4.Nxd4, or 5.Bxf7+ instead of 5.Nxf7), so this position is worth knowing mainly as a trap to set or to avoid.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -163640,10 +163640,10 @@
         "Initiative over Material"
       ],
       "common_plans": [
-        "For White: Survive the initial attack, consolidate the king position, complete development, and try to exploit the material advantage in the long run.",
-        "For Black: Maintain the initiative at all costs, use the queen and open files to create unstoppable threats against the white king, and prevent White from consolidating.",
-        "For White: Develop the queenside pieces (e.g., with d3, Be3, Nc3) to control the center and support the defense.",
-        "For Black: Continue the attack with moves like ...Qxe4+ or opening the center with ...d5 to expose the white king further."
+        "White: There is no good defence: after 6...Qxe4+, blocking with the bishop allows mate by the knight on f3, so the queen must block on e2 and White fights on after losing the a1-rook to the knight fork on c2.",
+        "Black: Play 6...Qxe4+; if the bishop blocks on e2, the d4-knight goes to f3 for mate, and if the queen blocks, trade queens and fork king and rook on c2.",
+        "White: If forced to play on, give up the a1-rook, collect what material can be won back with the f7-knight, and complete development as quickly as possible.",
+        "Black: After winning the rook, rescue the knight from a1 if possible, develop the queenside and use the extra material."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:55:36.466Z"

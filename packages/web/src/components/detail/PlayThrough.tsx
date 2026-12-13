@@ -1171,6 +1171,9 @@ export default function PlayThrough({
               <strong className={styles.lead}>
                 {sideName(puzzleSide === 'white' ? 'black' : 'white')} is about to go wrong…
               </strong>
+              {/* Two lines, as the prompt after it, so the box keeps its height
+                  (owner, 2026-12-13). */}
+              Watch their next move.
             </p>
           )}
           {!puzzleDone && pStep === 1 && puzzleSide && (

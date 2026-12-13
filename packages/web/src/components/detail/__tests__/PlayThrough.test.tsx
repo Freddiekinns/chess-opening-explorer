@@ -4,6 +4,7 @@ import { render, screen, fireEvent, act, cleanup, within } from '@testing-librar
 import { Chess } from 'chess.js';
 import type { BandId } from '../../../lib/lichessExplorer';
 import PlayThrough from '../PlayThrough';
+import { forgetTests, prefetchTest } from '../../../lib/playThroughTest';
 import { BLACK_FAMILIES } from '../blackFamilies';
 import { trackEvent } from '../../../lib/analytics';
 import { readFileSync } from 'fs';
@@ -240,6 +241,36 @@ describe('PlayThrough (experiment prototype)', () => {
     const go = screen.getByRole('button', { name: 'Continue' });
     expect(follows(go, screen.getByText('This line carries on with 2.d4.'))).toBe(true);
     expect(follows(go, screen.getAllByText(/^\d+%$/)[0])).toBe(true);
+  });
+
+  // Owner, 2026-12-13: on a phone the Puzzles step came in late, after its own
+  // request on opening. The page fetches the test as it loads; practice uses it.
+  it('shows the Puzzles step at once when the page fetched the test ahead', async () => {
+    try {
+      mockFetch(CARO);
+      prefetchTest(CARO_FEN, '1400');
+      await act(async () => {});
+      const bands = bandsFor(CARO);
+      global.fetch = vi.fn((url: string) =>
+        url.includes('line-bands')
+          ? Promise.resolve({ ok: true, json: () => Promise.resolve({ data: bands }) })
+          : new Promise(() => {})
+      ) as unknown as typeof fetch;
+      await act(async () => {
+        render(
+          <PlayThrough
+            name="Caro-Kann Defense: Advance Variation"
+            fen={CARO_FEN}
+            moves={CARO}
+            band="1400"
+            onClose={vi.fn()}
+          />
+        );
+      });
+      expect(screen.getByRole('button', { name: 'Puzzles' })).toBeTruthy();
+    } finally {
+      forgetTests();
+    }
   });
 
   // Owner, 2026-12-13: on desktop, a wait before Watch's button appeared. The

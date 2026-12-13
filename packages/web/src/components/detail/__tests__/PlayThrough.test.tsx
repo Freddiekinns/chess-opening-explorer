@@ -201,7 +201,19 @@ describe('PlayThrough board size', () => {
 
 describe('PlayThrough (experiment prototype)', () => {
   beforeEach(() => vi.useFakeTimers());
-  afterEach(() => vi.useRealTimers());
+  afterEach(() => {
+    vi.useRealTimers();
+    forgetTests();
+  });
+
+  // Code review of #263: opened with its page (the next line, a reload),
+  // practice asked for the test and the page's prefetch asked again.
+  it('asks once for the test when the page prefetches it after practice opens', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    await act(async () => prefetchTest(CARO_FEN, '1400'));
+    const calls = (global.fetch as unknown as ReturnType<typeof vi.fn>).mock.calls;
+    expect(calls.filter(([url]) => String(url).includes('/play-through/'))).toHaveLength(1);
+  });
 
   // Owner, 2026-12-12: the board must stay where the page board was. On a phone
   // (no bar slot) the steps above it pushed it 44 px down; below it, it stays.

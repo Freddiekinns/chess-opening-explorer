@@ -84,6 +84,9 @@ describe('GET /api/openings/line-bands', () => {
     expect(first.bands.all.totalGames).toBe(1000);
     expect(second).toEqual({ fen: AFTER_E4, bands: null });
     expect(res.headers['cache-control']).toMatch(/s-maxage=86400/);
+    // Code review of #263: the browser keeps it too, so reopening practice
+    // doesn't fetch the line again.
+    expect(res.headers['cache-control']).toMatch(/(^|[ ,])max-age=3600/);
   });
 
   it('rejects a missing list and one longer than 40 positions', async () => {

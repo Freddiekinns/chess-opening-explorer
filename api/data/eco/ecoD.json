@@ -2253,10 +2253,10 @@
         "Development vs. Material"
       ],
       "common_plans": [
-        "White: Develop rapidly with Nf3 and O-O, using the active bishop on c4 and open lines to attack the Black king, often targeting the f7-pawn.",
-        "Black: Solidify the position with ...Nf6 and ...e6, complete development, and neutralize White's initiative before the extra pawn becomes a decisive advantage.",
+        "White: Develop with Nc3 and open the f-file with f3, using the active c4-bishop and open lines to attack the black king, often targeting the f7-pawn; a knight on f3 is best brought there only after Black's e4-pawn has gone.",
+        "Black: Solidify the position with ...Nf6 and ...e6, complete development, and neutralise White's initiative before the extra pawn becomes a decisive advantage.",
         "White: Consider further sacrifices on f7 or e6 to rip open the position and maintain the attack.",
-        "Black: Challenge White's central control and aim to trade pieces to simplify the position and transition into a favorable endgame."
+        "Black: Challenge White's central control and aim to trade pieces to simplify the position and transition into a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:09:29.606Z"
@@ -2276,7 +2276,7 @@
       "icsbot": "Lemberger Counter-Gambit, BDG "
     },
     "analysis_json": {
-      "description": "The Lemberger Countergambit is a sharp and ambitious response to the Blackmar-Diemer Gambit, where Black immediately strikes back in the center with 3...e5. This creates a double-edged, tactical battle where the fight for initiative takes precedence over material. The opening is perfect for aggressive, calculating players who enjoy complex, open positions and are not afraid to challenge their opponent's intentions from the very first moves.",
+      "description": "The Lemberger Countergambit is a sharp-looking response to the Blackmar-Diemer Gambit, where Black strikes back in the centre with 3...e5 before White can play f3. The main line 4.dxe5 Qxd1+ trades queens at once and leads to a level, queenless position with few winning chances for either side, while White's sharper tries are 4.Nxe4 and 4.Nge2. It suits Black players who want to take the sting out of the gambit early.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -2319,10 +2319,10 @@
         "Provocation"
       ],
       "common_plans": [
-        "White aims to punish Black's central thrust by accepting the challenge with dxe5, developing rapidly with Nf3 and Bc4, and targeting Black's potentially exposed king.",
-        "Black seeks to justify the counter-gambit by creating immediate threats, often with ...Qh4 or ...Qf6, disrupting White's coordination and seizing the initiative before White can consolidate.",
-        "Both sides must calculate precisely as the position can quickly become chaotic, with piece activity and tempo often being more important than the initial pawn structure.",
-        "A key struggle revolves around control of the d4-square and the open e-file, which often becomes a highway for attacks."
+        "White: After 4.dxe5 Qxd1+, recapture on d1 and develop quickly with Bf4 and Nge2, aiming to round up the advanced e4-pawn; for a sharper game, 4.Nxe4 keeps the queens on.",
+        "Black: After the queen trade, develop with ...Nc6, ...Bf5 and ...O-O-O, defending the e4-pawn and using the open d-file; Black's position is easy to play.",
+        "Both sides: In the queenless main line, development and king activity matter more than attack; after 4.Nxe4 the game stays open and tactical.",
+        "A key struggle revolves around the open d-file and Black's advanced e4-pawn, which can cramp White or become a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:09:44.526Z"
@@ -4898,7 +4898,7 @@
       "icsbot": "Shaviliuk Gambit, QP "
     },
     "analysis_json": {
-      "description": "The Shaviliuk Gambit is a rare and provocative response to the Queen's Pawn Game, where Black immediately challenges the center with a pawn sacrifice. This opening leads to a sharp, tactical battle, steering the game away from quiet positional lines and into unbalanced territory. It is designed for aggressive players who enjoy taking calculated risks to seize the initiative and create immediate complications for their opponent.",
+      "description": "The Shaviliuk Gambit is a rare and provocative response to the Queen's Pawn Game, where Black immediately challenges the centre with a pawn sacrifice. This opening leads to a sharp, tactical battle, steering the game away from quiet positional lines and into unbalanced territory. It is designed for aggressive players who enjoy taking calculated risks to seize the initiative and create immediate complications for their opponent.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -18419,8 +18419,8 @@
         "Compensation for a Pawn"
       ],
       "common_plans": [
-        "White: Expand on the queenside with b4, fianchetto the light-squared bishop to g2 to pressure the d4 pawn, and slowly neutralize Black's central influence.",
-        "Black: Support the d4 pawn, often with ...Bf5 or ...g6/...Bg7, and use it as a springboard for a kingside attack or to create central outposts.",
+        "White: Expand with b4 and Bb2, which bears down on the d4-pawn, fianchetto the other bishop with g3 and Bg2, castle, and give back the extra pawn only when it suits.",
+        "Black: Develop with ...Be6 or ...Bg4, ...Qd7 and ...O-O-O, or route the knight via e7 to g6 to win back the e5-pawn, using the d4-pawn to cramp White.",
         "White: Control key squares like c5 and e4 to prevent Black from solidifying their central grip and breaking free.",
         "Black: Seek active piece play and try to provoke weaknesses in White's camp to justify the sacrificed pawn."
       ],
@@ -89854,7 +89854,7 @@
     "name": "QGD: 4.Bg5 dxc4",
     "scid": "D50",
     "analysis_json": {
-      "description": "This variation, often called the Vienna Variation, injects immediate dynamism into the solid Queen's Gambit Declined. By capturing on c4, Black challenges White to prove compensation for the pawn, leading to sharp, open positions where piece activity and precise calculation are paramount. It suits players who enjoy tactical battles and are comfortable navigating complex, theory-heavy lines.",
+      "description": "This capture turns the solid Queen's Gambit Declined into an open game. By taking on c4, Black gives up the strong point on d5 and invites White to build a big centre with e2-e4, hoping to hit back with ...c5 or to pin the c3-knight with ...Bb4; after Nf3 and ...Bb4 it can transpose to the sharp Vienna Variation. Piece activity and precise calculation matter more than in most QGD lines, so it suits players who enjoy tactical battles and are comfortable with theory.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -89895,9 +89895,9 @@
         "Queenside Pawn Play"
       ],
       "common_plans": [
-        "White: Play e4 to seize the center, develop quickly, and regain the c4 pawn with an initiative.",
-        "Black: Defend the c4 pawn with ...b5, complete development, and counter-attack in the center with a timely ...c5 break.",
-        "White: Develop with e3, Nf3, and aim to recapture on c4, leading to a more positional struggle over the center.",
+        "White: Play e4 to seize the centre, develop quickly, and regain the c4 pawn with an initiative.",
+        "Black: Strike at White's centre with ...c5, or pin the c3-knight with ...Bb4, and use the time White spends regaining the c4-pawn to finish development.",
+        "White: Develop with e3, Nf3, and aim to recapture on c4, leading to a more positional struggle over the centre.",
         "Black: Break the pin with ...Be7, castle quickly, and challenge White's central space advantage."
       ],
       "version": "1.0",

@@ -21197,7 +21197,7 @@
       "icsbot": "Chatard-Alekhine; Albin Attack, Fr "
     },
     "analysis_json": {
-      "description": "The Alekhine-Chatard Attack is a fiercely aggressive and tactical gambit against the French Defense, where White sacrifices a pawn with 6.h4 to rip open the Black kingside. This opening leads to sharp, double-edged positions where White seeks a decisive attack, while Black aims to weather the storm and exploit their central counterplay and potential material advantage. It is perfectly suited for daring, tactical players who thrive on initiative and are comfortable with high-risk, high-reward scenarios.",
+      "description": "The Alekhine-Chatard Attack is a fiercely aggressive and tactical gambit against the French Defence, where White sacrifices a pawn with 6.h4 to rip open the Black kingside. This opening leads to sharp, double-edged positions where White seeks a decisive attack, while Black aims to weather the storm and exploit their central counterplay and potential material advantage. It is perfectly suited for daring, tactical players who thrive on initiative and are comfortable with high-risk, high-reward scenarios.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -21239,8 +21239,8 @@
         "Exploiting Weak King"
       ],
       "common_plans": [
-        "White's Plan: Open the h-file for the rook, often via the h4-h5 push, and coordinate pieces (e.g., Qg4, Nf3-g5) for a direct assault on the Black king, even at the cost of material.",
-        "Black's Plan: Accept the gambit and consolidate, or decline and prepare the ...c7-c5 pawn break to undermine White's center and create counterplay against the d4-pawn.",
+        "White's Plan: After 6...Bxg5 7.hxg5 Qxg5, use the open h-file and the lead in development, gaining time on the queen with 8.Nh3 and following with Nf4, Qg4 and long castling against the kingside.",
+        "Black's Plan: Accept the gambit and consolidate, or decline and prepare the ...c7-c5 pawn break to undermine White's centre and create counterplay against the d4-pawn.",
         "White's Plan: Maintain the initiative and prevent Black from consolidating by creating constant threats and keeping the position complex.",
         "Black's Plan: Defend tenaciously, trade pieces to relieve pressure, and aim to convert the material or positional advantage gained from White's over-extension in the endgame."
       ],
@@ -44116,7 +44116,7 @@
       "eco_js": "Bishop's Opening: Vienna Hybrid, Hromadka Variation"
     },
     "analysis_json": {
-      "description": "The Hromádka Variation is a subtle and highly flexible system against the Four Knights setup of the Bishop's Opening. By playing 5. Ne2, White avoids the structural damage of doubled pawns after a ...Bxc3+ exchange, preparing to challenge the pin with a3 or to support a central d4-break. This opening leads to a rich, strategic game where understanding long-term plans, such as White's f2-f4 advance, is more important than memorizing sharp tactical lines, making it ideal for patient, positional players.",
+      "description": "The Hromádka Variation is a subtle and highly flexible system in the Vienna and Bishop's Opening hybrid. By playing 5. Ne2, White avoids the structural damage of doubled pawns after a ...Bxc3+ exchange, preparing to challenge the pin with a3 or to support a central d4-break. This opening leads to a rich, strategic game where understanding long-term plans, such as White's f2-f4 advance, is more important than memorising sharp tactical lines, making it ideal for patient, positional players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -44158,9 +44158,9 @@
         "Knight maneuvering"
       ],
       "common_plans": [
-        "White: Prepare and execute the f2-f4 pawn break to open the f-file and attack the center, often after playing a3 to question the Black bishop.",
+        "White: Prepare and execute the f2-f4 pawn break to open the f-file and attack the centre, often after playing a3 to question the Black bishop.",
         "Black: Maintain central tension, often preparing the ...d7-d5 pawn break to challenge White's control and open lines for their own pieces.",
-        "White: Consolidate the center and slowly build up for a d3-d4 push, rerouting the e2-knight to g3 to support the kingside.",
+        "White: Consolidate the centre and slowly build up for a d3-d4 push, rerouting the e2-knight to g3 to support the kingside.",
         "Black: Complete development and decide whether to exchange the bishop on c3 to disrupt White's pawn structure or retreat it to maintain the bishop pair."
       ],
       "version": "1.0",
@@ -104773,9 +104773,9 @@
         "Piece Coordination"
       ],
       "common_plans": [
-        "Black aims to continue the attack with moves like ...Qh4, bringing more pieces to bear on the exposed white king, often with further sacrifices.",
+        "Black: Continue with ...Qe7 and ...d5, usually letting the knight take the h8-rook, to open the centre against the king on f1 before White can untangle; the f2-bishop can drop back to c5 or b6 when needed.",
         "White's primary plan is to survive the initial assault, consolidate the material advantage, and use their own active pieces to counter-attack Black's king.",
-        "White seeks to trade pieces, especially queens, to simplify the position and transition into a winning endgame up a piece.",
+        "White: Look to trade pieces, especially queens, to blunt the attack and reach an endgame where the extra material tells.",
         "Black must maintain the initiative at all costs, preventing White from developing harmoniously and creating constant threats to justify the material deficit."
       ],
       "version": "1.0",
@@ -161875,7 +161875,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Ponziani-Steinitz Gambit is a wild and highly tactical variation where Black deliberately walks into a check to displace the king. In return for forfeiting the right to castle, Black gains time by attacking White's overextended pieces and aims to seize a powerful central initiative. This opening leads to exceptionally sharp, unbalanced positions and is suited for audacious, creative players who are comfortable navigating tactical chaos with an exposed king.",
+      "description": "After 5.Bxf7+ the king had to go to e7, the only legal move, so Black can no longer castle. Material is level for now (White's bishop has taken on f7, Black's knight on e4), but the f7-bishop's only defender is the g5-knight, so both white pieces are exposed to attack, while Black's knight sits in the centre. White must act fast to exploit the king in the centre before Black wins time, or material, against the loose pieces, so the positions are exceptionally sharp and unbalanced, suited to players who are comfortable calculating in chaos.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -161918,10 +161918,10 @@
         "The Initiative"
       ],
       "common_plans": [
-        "White aims to consolidate, neutralize Black's initiative, and exploit the permanently exposed black king, often by castling queenside and launching an attack.",
-        "Black's plan is to use the active king and central pawns (especially with ...d5) to create immediate threats, harass White's pieces, and open lines before White can complete development.",
+        "White: Keep the black king in the centre: castle short (the kingside is already clear), open lines with d3 or d4, and bring the queen and rooks to bear on e7 before Black consolidates.",
+        "Black: Target the advanced pieces, starting with the g5-knight, which is the f7-bishop's only defender, to win time or material; then bring the king to safety.",
         "White often tries to trade pieces to simplify the position and reduce Black's attacking potential, heading for an endgame where the weak king might be a decisive factor.",
-        "Black seeks to maintain the tension and use superior development and central space to overwhelm White's defenses, often ignoring traditional rules of king safety."
+        "Black: Develop with gain of time against White's exposed pieces rather than defend passively, and avoid opening the centre while the king still stands on e7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:45:42.682Z"

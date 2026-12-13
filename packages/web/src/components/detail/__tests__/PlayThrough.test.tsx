@@ -246,7 +246,7 @@ describe('PlayThrough (experiment prototype)', () => {
   // Review, 2026-12-13: at 375x667 the memory step's way on was cut in half and
   // a surprise's Next sat wholly below the fold, under the level and the note.
   it("puts the test's way on before the level and the note, as Watch does", async () => {
-    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', vi.fn());
     const follows = (a: Element, b: Element) =>
       !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
     await watchToTheEnd();

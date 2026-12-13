@@ -148,9 +148,15 @@ const OpeningDetailPage: React.FC = () => {
   const [PlayThrough, setPlayThrough] = useState<PlayThroughComponent | null>(
     () => loadedPlayThrough
   );
+  // A chunk that never comes (an old tab asking for one a deploy replaced)
+  // leaves Practice as the old practice mode, not a page with nothing on it.
+  const [playThroughFailed, setPlayThroughFailed] = useState(false);
   useEffect(() => {
-    if (labPlayThrough && !PlayThrough) void loadPlayThrough().then((c) => setPlayThrough(() => c));
-  }, [labPlayThrough, PlayThrough]);
+    if (labPlayThrough && !PlayThrough && !playThroughFailed)
+      void loadPlayThrough()
+        .then((c) => setPlayThrough(() => c))
+        .catch(() => setPlayThroughFailed(true));
+  }, [labPlayThrough, PlayThrough, playThroughFailed]);
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -585,7 +591,8 @@ const OpeningDetailPage: React.FC = () => {
       }
     : null;
 
-  const playingThrough = playThroughOpen && !!opening?.moves;
+  // Only once the chunk is in hand: until then the page keeps its content.
+  const playingThrough = playThroughOpen && !!opening?.moves && !!PlayThrough;
   // Closing gives keyboard focus back to the Practice button that opened it,
   // whichever layout's is showing (cold tester, round 2 night 1).
   const wasPlayingThrough = useRef(false);
@@ -619,14 +626,14 @@ const OpeningDetailPage: React.FC = () => {
   }, [playingThrough]);
 
   const handlePracticeClick = useCallback(() => {
-    if (labPlayThrough) {
+    if (labPlayThrough && !playThroughFailed) {
       trackEvent('playthrough_start');
       openPlayThrough();
       return;
     }
     trackEvent('practice_start');
     startPractice();
-  }, [startPractice, labPlayThrough, openPlayThrough]);
+  }, [startPractice, labPlayThrough, playThroughFailed, openPlayThrough]);
 
   const exitPractice = useCallback(() => {
     if (autoPlayTimeoutRef.current) {

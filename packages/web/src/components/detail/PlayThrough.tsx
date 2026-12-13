@@ -697,7 +697,8 @@ export default function PlayThrough({
           return false;
         }
         const uci = played.from + played.to + (played.promotion ?? '');
-        if (uci === want || uci === want.slice(0, 4) + 'q' || g.isCheckmate()) {
+        // The promotion piece counts: a queen is not the knight a puzzle wants.
+        if (uci === want || g.isCheckmate()) {
           mark(to, true);
           setPNote(null);
           setPTries(0);

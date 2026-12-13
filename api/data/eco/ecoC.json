@@ -395,7 +395,7 @@
       "icsbot": "Bird Invitation, French "
     },
     "analysis_json": {
-      "description": "The Bird Invitation is a rare and provocative sideline against the French Defense, designed to sidestep mainstream theory and pose immediate, unusual questions. White's 2.Bb5 aims to disrupt Black's typical development, often by exchanging the bishop for the c6-knight to create structural imbalances. This opening is ideal for creative players who enjoy surprising their opponents and navigating less-charted strategic territory, rather than seeking a theoretical advantage from the outset.",
+      "description": "The Bird Invitation, 2.Bb5, is a rare sideline against the French Defence. The bishop has little to hit on b5, as there is no knight on c6 and the d7-pawn is well guarded, so Black can gain time against it with 2...c6 or 2...a6 and then play ...d5 with a good share of the centre. White is mainly avoiding French theory to reach an unfamiliar game, accepting that the bishop may have to retreat. It suits creative players who value surprise more than a theoretical edge.",
       "style_tags": [
         "Offbeat",
         "Provocative",
@@ -434,10 +434,10 @@
         "Creating structural imbalances"
       ],
       "common_plans": [
-        "White: Exchange the bishop on c6 to create doubled pawns, then target the weakness and control the light squares.",
-        "Black: Challenge the bishop with ...a6, or develop with ...c5, accepting doubled pawns for the bishop pair and an open b-file.",
-        "White: Develop quickly, castle, and try to exploit the time before Black can coordinate and use the bishop pair.",
-        "Black: Use the tempo gained from White's bishop maneuver to seize the initiative in the center."
+        "White: When the bishop is kicked with ...c6 or ...a6, drop it back to a4 or e2, develop with Nf3 and O-O, and meet ...d5 by advancing with e4-e5 or exchanging on d5, depending on which structure suits.",
+        "Black: Gain time on the bishop with 2...c6, then play ...d5 for a solid French or Caro-Kann style centre with an easy game.",
+        "White: Develop quickly and castle, and try to use the game's unfamiliarity rather than any concrete advantage.",
+        "Black: Use the time gained on the bishop to develop smoothly with ...Nf6, ...Be7 and ...O-O; White's early bishop move leaves Black with nothing to fear."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:10:24.272Z"
@@ -5483,7 +5483,7 @@
     "name": "French: Exchange, 4.Nf3 Bd6 5.c4",
     "scid": "C01q",
     "analysis_json": {
-      "description": "By playing 5.c4, White immediately injects dynamism into the otherwise symmetrical and often quiet Exchange Variation. The game's character is defined by the central tension, frequently leading to an Isolated Queen's Pawn (IQP) position for one side. This opening is ideal for strategic players who enjoy creating imbalances and understand the classic struggle between piece activity and long-term structural advantages.",
+      "description": "By playing 5.c4, White immediately injects dynamism into the otherwise symmetrical and often quiet Exchange Variation. The game's character is defined by the central tension, frequently leading to an Isolated Queen's Pawn (IQP) position usually for White. This opening is ideal for strategic players who enjoy creating imbalances and understand the classic struggle between piece activity and long-term structural advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -5525,7 +5525,7 @@
       ],
       "common_plans": [
         "For White: Use the c4-pawn to challenge Black's d5-pawn, often aiming for an IQP structure where White's piece activity and attacking chances compensate for the long-term pawn weakness.",
-        "For Black: Neutralize White's initiative by either accepting an IQP to free their pieces or maintaining a solid structure with ...c6. The primary plan is to blockade the d-pawn, exchange pieces to simplify into a favorable endgame, and exploit the static weakness."
+        "For Black: Develop quickly with ...Nf6 and ...O-O, often taking on c4 with ...dxc4 so that White is left with an isolated d4-pawn once the bishop recaptures on c4. Then blockade the pawn on d5, exchange pieces and aim for a favourable endgame where the pawn is a static weakness."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:52:50.958Z"
@@ -16441,7 +16441,7 @@
     "name": "French: Rubinstein, 4...Bd7 5.Nf3",
     "scid": "C10s",
     "analysis_json": {
-      "description": "The Rubinstein Variation with 4...Bd7 is a highly solid and reliable system against the French Defense. Black immediately resolves the central tension, aiming for a strategic game where understanding and maneuver take precedence over sharp tactics. This line is perfect for the positional player who enjoys neutralizing the opponent's initiative and slowly building a solid, resilient position, often aiming for favorable endgame transitions.",
+      "description": "The Rubinstein with 4...Bd7, known as the Fort Knox, is one of the most solid systems in the French Defence. Black plans ...Bc6 followed by ...Bxe4 or ...Bxf3, trading the French's usual problem piece, the light-squared bishop, for one of White's knights. White gets the bishop pair and a little more space, but Black's position has no weaknesses and is very hard to break down. This line is perfect for the positional player who is happy to hold a solid, slightly passive position and aim for a sound endgame.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -16482,8 +16482,8 @@
         "Symmetrical pawn structures"
       ],
       "common_plans": [
-        "Black's Plan: Challenge the e4-knight with ...Bc6, complete development with ...Nf6 and ...Be7, and often seek queenside counterplay with moves like ...a6 and ...b5.",
-        "White's Plan: Maintain central control, complete development with Bd3 and O-O, and use the slight space advantage to create pressure. White may trade on c6 to create doubled pawns or play c3 to solidify the center."
+        "Black's Plan: Play ...Bc6 to trade the bishop for one of White's knights on e4 or f3, develop with ...Nd7, ...Ngf6 and ...Be7, castle, and free the position later with ...c5 or ...c6 and ...Qc7.",
+        "White's Plan: Develop with Bd3 and O-O, keep the knight away from the trade with Ng3 when Black threatens to take on e4, and use the space advantage and, if Black takes a knight, the bishop pair to press slowly; Qe2 and Re1 are typical."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:01:23.503Z"
@@ -73054,7 +73054,7 @@
       "icsbot": "French Attack, Petroff "
     },
     "analysis_json": {
-      "description": "The French Attack is a quiet and solid sideline in the Petrov's Defense, sidestepping the heavily theoretical main lines. By playing 5. d3, White gently nudges the Black knight back, aiming for a comfortable, strategic game rather than an immediate tactical confrontation. This opening leads to more positional and maneuvering play, ideal for players who prefer to build small advantages and outplay their opponent in a less volatile setting.",
+      "description": "The French Attack is a quiet sideline in the Petrov's Defence that sidesteps the heavily theoretical main lines. 5.d3 hits the e4-knight and sends it back, usually with 5...Nf6. White then chooses between 6.d4 d5, a symmetrical structure close to the Exchange French, and a slower set-up with Be2 and O-O that keeps the pawn on d3. Either way the e-file is open and the play is calm and positional, ideal for players who prefer to build small advantages rather than enter early tactics.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -73093,9 +73093,9 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White aims to follow up with d4, completing development and using the slight tempo advantage to build central pressure.",
-        "Black retreats the knight to f6, develops harmoniously, and often challenges White's center with a timely ...c5 pawn break.",
-        "Both sides maneuver their pieces for optimal placement, often leading to a struggle for control of the d-file and key central squares.",
+        "White: After 5...Nf6, either play 6.d4 and develop with Bd3 and O-O, or keep the pawn on d3 and set up with Be2 and O-O; then put a rook on the open e-file and use the extra tempo of the first move for a small initiative.",
+        "Black: Retreat the knight to f6, develop harmoniously with ...Be7 and ...O-O, and mirror White's set-up; answering White's d-pawn advance with ...d5 gives a solid, symmetrical centre.",
+        "Both sides manoeuvre their pieces for optimal placement, with the struggle centred on the open e-file and on the e4- and e5-squares.",
         "The game frequently transitions into a balanced endgame where small structural differences can become decisive."
       ],
       "version": "1.0",
@@ -99553,7 +99553,7 @@
     "moves": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Nf6 5. O-O Be7",
     "name": "Italian Game: Scotch Gambit, de Riviere Defense",
     "analysis_json": {
-      "description": "The de Riviere Defense is a solid and reliable response to the Scotch Gambit, sidestepping the razor-sharp tactical complications of the main lines. Black prioritizes king safety and rapid development, content to return the gambit pawn for a comfortable, if slightly passive, position. This opening suits players who prefer to neutralize their opponent's early initiative and steer the game towards a more strategic middlegame battle.",
+      "description": "The de Riviere Defense is a solid and reliable response to the Scotch Gambit, sidestepping the razor-sharp tactical complications of the main lines. Black prioritizes king safety and rapid development, content to return the gambit pawn for a comfortable, if slightly passive, position. This opening suits players who prefer to neutralise their opponent's early initiative and steer the game towards a more strategic middlegame battle.",
       "style_tags": [
         "Positional",
         "Solid",
@@ -99592,8 +99592,8 @@
         "Neutralizing Initiative"
       ],
       "common_plans": [
-        "White aims to use the lead in development to build an attack, often with Re1 to pressure the e-file, c3 to build a strong pawn center, and leveraging the active Bc4.",
-        "Black focuses on completing development safely with ...O-O, challenging White's central control with a timely ...d5 pawn break, and neutralizing White's initiative before it becomes dangerous."
+        "White aims to use the lead in development to build an attack, often with Re1 to pressure the e-file, c3 to build a strong pawn centre, and leveraging the active Bc4.",
+        "Black focuses on completing development safely with ...O-O, challenging White's central control with a timely ...d5 pawn break, and neutralising White's initiative before it becomes dangerous."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:45:59.946Z"
@@ -127137,7 +127137,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Steinitz Deferred is a solid and highly respected defense to the Ruy Lopez, delaying the characteristic ...d6 to avoid some of the more passive setups of the immediate Steinitz. By developing the knight to f6 first, Black maintains flexibility and aims for a strategically complex game focused on central control and piece coordination. This opening is perfect for resilient, strategic players who are comfortable maneuvering in closed to semi-open positions and appreciate building a solid foundation before initiating active operations.",
+      "description": "The Steinitz Deferred is a solid and highly respected defence to the Ruy Lopez, delaying the characteristic ...d6 to avoid some of the more passive setups of the immediate Steinitz. By developing the knight to f6 first, Black maintains flexibility and aims for a strategically complex game focused on central control and piece coordination. This opening is perfect for resilient, strategic players who are comfortable manoeuvring in closed to semi-open positions and appreciate building a solid foundation before initiating active operations.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -127179,7 +127179,7 @@
       ],
       "common_plans": [
         "White: Execute the c3-d4 pawn push to seize central space and challenge Black's e5-pawn.",
-        "Black: Solidify the center with ...d6, preparing to break the pin with ...Be7 and challenge White's control.",
+        "Black: Break the pin on the c6-knight with ...Bd7 (or ...b5), then develop with ...Be7 or ...g6 and ...Bg7, and hold the e5-strongpoint against White's planned d-pawn advance.",
         "White: Maintain long-term pressure with the 'Spanish' bishop, often retreating to b3 or c2 to keep influencing the position.",
         "Black: Challenge White's bishop with ...b5 and ...Na5, aiming to trade it or force it to a less active square to relieve pressure."
       ],

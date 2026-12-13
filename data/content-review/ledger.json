@@ -33400,5 +33400,65 @@
     "verdict": "fixed",
     "contentHash": "d1013f8d83a6fa54",
     "notes": "Black's plan used an 'open' d-file (half-open, White's d2-pawn is there). Fixed; spellings (centre, favourable)."
+  },
+  "r1bqk2r/pppp1ppp/2n5/8/2BPn3/2b2N2/PP3PPP/R1BQ1RK1 w kq - 0 9": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "81cf42546d2dc736",
+    "notes": "White's plan assumed 9.bxc3 with open b- and c-files (the c-file stays closed) and missed the main line 9.d5, the Moller Attack. Plan 1 rewritten; spellings (neutralising, centre)."
+  },
+  "r1bqkbnr/pp1ppppp/2n5/2p5/2P5/5NP1/PP1PPP1P/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "3826150b80f93d33",
+    "notes": "Overview and Black's plan predicted Hedgehog structures, which do not fit ...Nc6 set-ups; castling written 0-0. Rewritten around symmetrical fianchetto positions, ...d5 and ...Rb8/...b5 (reviewer rejected 'double-fianchetto', reworded and re-accepted); spellings."
+  },
+  "r1bqkbnr/1p1p1ppp/p1N1p3/8/4P3/2N5/PPP2PPP/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "cdd660a5db6196d4",
+    "notes": "Overview and White's plan proposed a Maroczy Bind and c-file pressure (White's c-pawn is still on c2). Rewritten around Bd3, O-O and the d6-square; spellings (centred, manoeuvring, half-open)."
+  },
+  "rnbqkbnr/ppppp1pp/8/5p2/8/5NP1/PPPPPP1P/RNBQKB1R b KQkq - 0 2": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "2e4b77c8cb99b891",
+    "notes": "Spellings only (Defence, centre)."
+  },
+  "rnbqkb1r/1p2pppp/p2p1n2/8/P2NP3/2N5/1PP2PPP/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "374492379b821816",
+    "notes": "Black's plan called the ...e5 structure 'Maroczy Bind-like'. Rewritten (hole on d5 against pressure on e4, ...Nc6-b4 using the b4 hole); spellings."
+  },
+  "rnbqkb1r/pp2pppp/2p2n2/8/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "7a72665d00e426dc",
+    "notes": "Overview said 4...c6 reinforces the d5-pawn, which no longer exists (Black's d-pawn has taken on e4). Rewritten around ...c6 as a waiting move and 5.fxe4 e5; spellings (Defence, centre)."
+  },
+  "rnbqkb1r/pp3ppp/3ppn2/8/2BNP3/2N5/PPP2PPP/R1BQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "c23a119f4375c47a",
+    "notes": "Spellings only (Defence, centre, neutralise)."
+  },
+  "rn1qkb1r/pbpppppp/1p3n2/8/3P4/4PN2/PPP2PPP/RNBQKB1R w KQkq - 1 4": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "9498f21d34017271",
+    "notes": "Spellings only (defence, centre, manoeuvring, favourable)."
+  },
+  "rnbqkb1r/ppp1pp1p/5np1/3p4/3P4/5NP1/PPP1PP1P/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "dbb4787009737128",
+    "notes": "Overview and White's plan said c4 leads to a Catalan; with ...g6 and ...d5 it is a Neo-Grünfeld. Fixed; spellings."
+  },
+  "rnbqk1nr/ppp1ppbp/3p2p1/8/3P4/5NP1/PPP1PP1P/RNBQKB1R w KQkq - 1 4": {
+    "reviewedAt": "2026-12-13",
+    "verdict": "fixed",
+    "contentHash": "bc7af7d35f90ecbb",
+    "notes": "Black's ...Nbd7-b6-c4 reroute was not a real plan; the overview's 'double fianchetto' was the wrong term. Plan 3 and overview reworded (reviewer flagged the same term on the English page); spellings."
   }
 }

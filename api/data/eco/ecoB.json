@@ -46136,7 +46136,7 @@
       "icsbot": "Tarrasch (Alekhine) Gambit, Caro "
     },
     "analysis_json": {
-      "description": "The Alekhine Gambit is a subtle and somewhat misleadingly named sideline against the Caro-Kann. Rather than a true gambit, White's 5.Bd3 is a quiet developing move that sidesteps the main theoretical lines, aiming for a solid, strategic game. This opening is well-suited for players who prefer to outmaneuver their opponents in less-traveled territory, focusing on rapid development and central influence rather than immediate tactical confrontations.",
+      "description": "The Alekhine Gambit, 5.Bd3, really is a gambit: with the bishop on d3, the queen no longer guards d4, and after 5...Qxd4 6.Nf3 White gets fast development and attacking chances for the pawn. Black can instead play solidly with 5...Nxe4 6.Bxe4 and a normal Caro-Kann set-up. It suits players who enjoy quick development and open lines in less-travelled territory.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -46178,7 +46178,7 @@
       ],
       "common_plans": [
         "White aims for rapid, solid development (Nf3, O-O) and central control, often gaining a comfortable position after the typical ...Nxe4 Bxe4 exchange.",
-        "Black seeks to neutralize White's central influence, complete development smoothly (often with ...Nd7, ...e6, and ...Bf5 or ...Be7), and achieve full equality."
+        "Black: Either accept the pawn with ...Qxd4 and defend carefully, or trade knights with ...Nxe4 and develop smoothly with ...Nd7, ...e6 and ...Bd6 or ...Be7, aiming for full equality."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:36:58.350Z"
@@ -96339,7 +96339,7 @@
     "name": "Sicilian: Taimanov, Four Knights, 6.Bg5",
     "scid": "B45e",
     "analysis_json": {
-      "description": "This is a sharp and classical line against the Taimanov Sicilian where White immediately challenges Black's setup. The move 6.Bg5 creates an immediate pin on the f6-knight, leading to a tense, tactical battle where White seeks to exploit this pressure and Black aims to counterattack or neutralize the threat. This opening is well-suited for players who enjoy dynamic positions and are comfortable navigating complex, double-edged scenarios that require precise theoretical knowledge.",
+      "description": "This is a sharp and classical line against the Taimanov Sicilian where White immediately challenges Black's setup. The move 6.Bg5 creates an immediate pin on the f6-knight, leading to a tense, tactical battle where White seeks to exploit this pressure and Black aims to counterattack or neutralise the threat. This opening is well-suited for players who enjoy dynamic positions and are comfortable navigating complex, double-edged scenarios that require precise theoretical knowledge.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -96382,9 +96382,9 @@
       ],
       "common_plans": [
         "White: Exchange on f6 (Bxf6) to damage Black's pawn structure, control the d5-square, and potentially launch a kingside attack.",
-        "Black: Break the pin with ...h6 or ...Be7, challenge White's center with a ...d5 pawn break, and create queenside counterplay, often with ...a6 and ...b5.",
+        "Black: Question the bishop with ...h6, unpin with ...Be7, or counter-pin the c3-knight with ...Bb4; then aim for the ...d5 break and queenside play with ...a6 and ...b5.",
         "White: Maintain the initiative by developing quickly and putting pressure on Black's d6-pawn if it appears.",
-        "Black: Neutralize White's pressure and aim to exploit the bishop pair if White exchanges the bishop for the knight on f6."
+        "Black: Neutralise White's pressure and aim to exploit the bishop pair if White exchanges the bishop for the knight on f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:24:33.307Z"
@@ -135529,7 +135529,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Scheveningen is a classical and highly flexible system against the Open Sicilian, characterized by Black's 'small center' with pawns on d6 and e6. It leads to a strategically deep and complex game where both sides maneuver for control of the center and prepare for pawn breaks. This opening is perfect for versatile players who enjoy a rich blend of positional understanding and tactical alertness, and who are comfortable navigating complex middlegames.",
+      "description": "The Scheveningen is a classical and highly flexible system against the Open Sicilian, characterized by Black's 'small centre' with pawns on d6 and e6. It leads to a strategically deep and complex game where both sides manoeuvre for control of the centre and prepare for pawn breaks. This opening is perfect for versatile players who enjoy a rich blend of positional understanding and tactical alertness, and who are comfortable navigating complex middlegames.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -135572,9 +135572,9 @@
       ],
       "common_plans": [
         "White: Initiate a kingside attack, often with f4 and g4, aiming at the black king.",
-        "White: Control the center and d-file, putting pressure on the d6 pawn.",
-        "Black: Prepare and execute the central pawn break ...d5 to equalize and challenge for the initiative.",
-        "Black: Launch a queenside minority attack with ...b5-b4 to create weaknesses and counterplay."
+        "White: Control the centre and d-file, putting pressure on the d6 pawn.",
+        "Black: Prepare and execute the central pawn break ...d5 to equalise and challenge for the initiative.",
+        "Black: Expand on the queenside with ...b5 and ...b4 to drive away the c3-knight and gain space for counterplay, often supported by ...Bb7 and ...Nbd7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:38:12.546Z"

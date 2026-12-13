@@ -27,7 +27,10 @@ const ready = new Map<string, unknown>();
 const inFlight = new Map<string, Promise<unknown>>();
 const keyOf = (fen: string, level: string) => `${level} ${fen}`;
 
-/** Starts fetching the test, once per page and level. */
+/**
+ * Starts fetching the test, once per page and level. A failed request is not
+ * kept, so the next open asks again rather than showing no test all visit.
+ */
 export function prefetchTest(fen: string, level: string): void {
   const key = keyOf(fen, level);
   if (ready.has(key) || inFlight.has(key)) return;
@@ -35,7 +38,7 @@ export function prefetchTest(fen: string, level: string): void {
     key,
     fetchTest(fen, level).then((data) => {
       inFlight.delete(key);
-      ready.set(key, data);
+      if (data !== null) ready.set(key, data);
       return data;
     })
   );

@@ -5,7 +5,7 @@ import { Chessboard } from 'react-chessboard';
 import { X } from 'lucide-react';
 import { BANDS, type BandId, type ExplorerResult } from '../../lib/lichessExplorer';
 import { trackEvent } from '../../lib/analytics';
-import { fetchTest, peekTest, testLevel } from '../../lib/playThroughTest';
+import { peekTest, prefetchTest, testLevel } from '../../lib/playThroughTest';
 import { useAudio } from '../../hooks/useAudio';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
 import styles from './PlayThrough.module.css';
@@ -405,7 +405,6 @@ export default function PlayThrough({
   // A phone has no Tab key to press (review, 2026-12-13).
   const coarse = useMediaQuery('(pointer: coarse)');
   const aheadData = ahead && 'data' in ahead ? (ahead.data ?? NO_TEST) : null;
-  const pendingAhead = useRef(ahead && 'pending' in ahead ? ahead.pending : null);
 
   // ── Off the line ──
   const [branchSet, setBranchSet] = useState<{ side: Side; items: Branch[] } | null>(() =>
@@ -468,9 +467,14 @@ export default function PlayThrough({
   useEffect(() => {
     if (puzzleSet) return;
     let alive = true;
-    // The page's request, if still running, else practice's own.
-    const got = pendingAhead.current ?? fetchTest<TestSet>(fen, fileLevel);
-    pendingAhead.current = null;
+    // Through the page's cache, so its prefetch and this are one request.
+    prefetchTest(fen, fileLevel);
+    const seen = peekTest<TestSet>(fen, fileLevel);
+    const got = !seen
+      ? Promise.resolve(null)
+      : 'data' in seen
+        ? Promise.resolve(seen.data)
+        : seen.pending;
     got
       .then((d) => d ?? NO_TEST)
       .then((data) => {

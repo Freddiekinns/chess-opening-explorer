@@ -39,12 +39,27 @@
   margin: 0 0 8px;
 }
 
-/* A line's name can run long: it wraps inside the button, left-aligned. */
+/* A line's name can run long: it wraps, left-aligned. */
 .nextLine {
-  width: 100%;
-  padding: 10px 16px;
   text-align: left;
   line-height: 1.35;
+}
+
+/* The step's level and side, the same in each step: last, under a rule, so
+   the step's own button stays first (owner, 2026-12-13). */
+.settings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+  margin-top: 12px;
+  padding-top: 4px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: var(--text-sm);
+}
+
+.settings .ghost {
+  font-size: var(--text-sm);
 }
 
 .head {
@@ -157,14 +172,20 @@
   color: var(--color-text-secondary);
 }
 
-/* The first words of a stop, a note or the finish, set as a book sets a
-   section's opening: the headline face, on a line of its own. */
+/* The first words of a step, on a line of their own: the body's face and
+   size, only weightier (owner, 2026-12-13: a larger headline face beside the
+   body text read as two voices). */
 .lead {
   display: block;
   margin-bottom: 2px;
-  font: var(--heading-card);
-  letter-spacing: -0.01em;
+  font-weight: 600;
   color: var(--color-text-primary);
+}
+
+/* Where the learner is: "Puzzle 1 of 3", "Sideline 1 of 2". */
+.meta {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
 }
 
 /* A coaching note, not an alert: neutral, with a rule. When it names the move,
@@ -328,8 +349,8 @@
 .card {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 16px;
+  gap: 16px;
+  padding: 20px;
   background: var(--surface-raised);
   border: 1px solid var(--border-default);
   border-radius: var(--radius-lg);
@@ -456,7 +477,8 @@
 .line {
   /* A scoresheet: one move pair per row, White's move under its number. */
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  /* Narrow columns, so Black's move sits by White's, as on a scoresheet. */
+  grid-template-columns: repeat(2, minmax(0, 9em));
   gap: 2px 12px;
   margin: 0;
   padding: 0;

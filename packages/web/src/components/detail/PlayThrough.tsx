@@ -874,6 +874,36 @@ export default function PlayThrough({
   ].filter(Boolean) as string[];
   const doneSummary = doneParts.join(', ').replace(/^./, (c) => c.toUpperCase());
 
+  // Either side, from any step: the step starts again as the other side
+  // (owner, 2026-12-13: only Watch's first screen had it).
+  const [switched, setSwitched] = useState(0);
+  const switchSide = () => {
+    const other = side === 'white' ? 'black' : 'white';
+    setSide(other);
+    onSideChange?.(other);
+    setSwitched((n) => n + 1);
+  };
+  useEffect(() => {
+    if (!switched) return;
+    if (stage === 'memory') startMemory();
+    else if (stage === 'branches' || stage === 'puzzles') {
+      if (puzzleSet !== null && branchSet !== null && branches.length + puzzles.length === 0)
+        setStage('watch');
+      else startTest();
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [switched]);
+  // A new level in the middle of the test starts it again at that level.
+  useEffect(() => {
+    if (stage === 'branches' || stage === 'puzzles') setWantTest(true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [fileLevel]);
+  const sideSwitch = (
+    <button type="button" className={styles.ghost} onClick={switchSide}>
+      Play as {side === 'white' ? 'Black' : 'White'} instead
+    </button>
+  );
+
   // Where Watch shows the shares (owner, 2026-12-12: not asked up front), and
   // just before the test, whose surprises and puzzles are per level (owner, #249).
   const levelPicker = (inline = false) =>
@@ -956,21 +986,10 @@ export default function PlayThrough({
               </p>
               <div className={styles.row}>
                 <button type="button" className={styles.primary} onClick={restartWatch}>
-                  Play the line
+                  Watch the line
                 </button>
-                <button
-                  type="button"
-                  className={styles.ghost}
-                  onClick={() => {
-                    const other = side === 'white' ? 'black' : 'white';
-                    setSide(other);
-                    onSideChange?.(other);
-                  }}
-                >
-                  Play as {side === 'white' ? 'Black' : 'White'} instead
-                </button>
+                {sideSwitch}
               </div>
-              <p className={styles.muted}>It stops where your opponents often leave it.</p>
               <button type="button" className={styles.skip} onClick={startMemory}>
                 Know it already? Skip to playing it from memory
               </button>
@@ -1087,9 +1106,13 @@ export default function PlayThrough({
         </>
       )}
 
+      {stage === 'memory' && (memPly < moves.length || rewindTo !== null) && (
+        <div className={styles.settings}>{sideSwitch}</div>
+      )}
+
       {stage === 'branches' && branch && (
         <>
-          <p className={styles.muted}>
+          <p className={styles.meta}>
             Sideline {bIndex + 1} of {branches.length}
           </p>
           {!bShown ? (
@@ -1121,14 +1144,15 @@ export default function PlayThrough({
 
       {stage === 'puzzles' && puzzle && (
         <>
-          <p className={styles.muted}>
-            Puzzle {pIndex + 1} of {puzzles.length} · move {puzzle.fen.split(' ')[5]} of a Lichess
-            game in the {variationOf(name)}
+          <p className={styles.meta}>
+            Puzzle {pIndex + 1} of {puzzles.length} · rated {puzzle.rating} · move{' '}
+            {puzzle.fen.split(' ')[5]} of a Lichess game in the {variationOf(name)}
           </p>
-          {!puzzleDone && pStep === 0 && (
+          {!puzzleDone && pStep === 0 && puzzleSide && (
             <p>
-              {puzzleSide && sideName(puzzleSide === 'white' ? 'black' : 'white')} is about to go
-              wrong…
+              <strong className={styles.lead}>
+                {sideName(puzzleSide === 'white' ? 'black' : 'white')} is about to go wrong…
+              </strong>
             </p>
           )}
           {!puzzleDone && pStep === 1 && puzzleSide && (
@@ -1168,6 +1192,18 @@ export default function PlayThrough({
         </>
       )}
 
+      {(stage === 'branches' || stage === 'puzzles') && (
+        <>
+          {(puzzleSet === null || branchSet === null) && (
+            <p className={styles.muted}>Loading the test at your level…</p>
+          )}
+          <div className={styles.settings}>
+            {levelPicker(true)}
+            {sideSwitch}
+          </div>
+        </>
+      )}
+
       {stage === 'done' && (
         <>
           <p>
@@ -1177,13 +1213,19 @@ export default function PlayThrough({
           {branches.length + puzzles.length === 0 && (
             <p className={styles.muted}>We don&apos;t have a good test for this line yet.</p>
           )}
-          {/* Critique F19: what comes next leads; drilling and the rest follow. */}
+          {/* The way back leads (owner, 2026-12-13, over critique F19: the main
+              button took him into a new variation when he wanted the page). */}
+          <div className={styles.row}>
+            <button type="button" className={styles.primary} onClick={close}>
+              Back to the page
+            </button>
+          </div>
           {next && (
             <div className={styles.next}>
               <p className={styles.muted}>Next, the line most players go into from here:</p>
               <button
                 type="button"
-                className={`${styles.primary} ${styles.nextLine}`}
+                className={`${styles.ghost} ${styles.nextLine}`}
                 onClick={() => next.onGo(side)}
               >
                 {next.name.endsWith(next.move) ? next.name : `${next.name} (${next.move})`} →
@@ -1192,19 +1234,13 @@ export default function PlayThrough({
           )}
           <div className={styles.row}>
             {puzzles.length > 0 && morePuzzles > 0 && (
-              <button
-                type="button"
-                className={next ? styles.ghost : styles.primary}
-                onClick={drillMore}
-              >
+              <button type="button" className={styles.ghost} onClick={drillMore}>
                 {morePuzzles} more {morePuzzles === 1 ? 'puzzle' : 'puzzles'} →
               </button>
             )}
             <button
               type="button"
-              className={
-                next || (puzzles.length > 0 && morePuzzles > 0) ? styles.ghost : styles.primary
-              }
+              className={styles.ghost}
               onClick={() => {
                 setStage('watch');
                 setPly(0);
@@ -1215,7 +1251,7 @@ export default function PlayThrough({
             >
               Start again
             </button>
-            {onPlans ? (
+            {onPlans && (
               <button
                 type="button"
                 className={styles.ghost}
@@ -1226,10 +1262,6 @@ export default function PlayThrough({
                 }}
               >
                 Read the plans for this line
-              </button>
-            ) : (
-              <button type="button" className={styles.ghost} onClick={close}>
-                Back to the page
               </button>
             )}
           </div>

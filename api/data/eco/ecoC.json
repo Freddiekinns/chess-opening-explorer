@@ -647,7 +647,7 @@
       "ct": "French Defense, Diemer-Duhm Gambit"
     },
     "analysis_json": {
-      "description": "The Diemer-Duhm Gambit is a sharp and aggressive attempt to disrupt the solid French Defense. By sacrificing the c-pawn, White aims to seize the initiative, open lines for attack, and challenge Black's central foothold, leading to a dynamic and imbalanced struggle. This opening is perfect for players who enjoy tactical complications and are willing to play with a material deficit in exchange for active piece play and attacking chances.",
+      "description": "The Diemer-Duhm Gambit is a sharp attempt to unsettle the solid French Defence: after 3.c4 dxe4 White has given up the e-pawn and plans Nc3 and f3, much as in the Blackmar-Diemer Gambit, for quick development and open lines. Black keeps the extra pawn and tries to consolidate, so the struggle is dynamic and unbalanced, suiting players who enjoy tactical complications and will play a pawn down for active pieces and attacking chances.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -688,8 +688,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White's Plan: Rapidly develop pieces (Nc3, Nf3), prepare f2-f3 to challenge the e4 pawn, and use the open c-file to generate pressure.",
-        "Black's Plan: Solidify the e4-pawn with ...Nf6 and ...c5, complete development, and aim to neutralize White's initiative before converting the material advantage.",
+        "White's Plan: Develop quickly with Nc3, then strike at the e4-pawn with f3 to regain it or open the f-file for an attack.",
+        "Black's Plan: Hold the e4-pawn with ...Nf6 and ...Bb4 (pinning the c3-knight that attacks it), complete development, and neutralise White's initiative before cashing in the extra pawn.",
         "The game often revolves around White's attempt to prove compensation for the pawn through a development lead and attacking chances against Black's king."
       ],
       "version": "1.0",
@@ -709,7 +709,7 @@
       "icsbot": "Franco-Hiva Gambit I, French "
     },
     "analysis_json": {
-      "description": "The Franco-Hiva Gambit is a rare and highly aggressive response to the French Defense, immediately challenging White's center at the cost of seriously weakening Black's own kingside. This opening leads to sharp, double-edged, and unbalanced positions, making it a potent surprise weapon. It is best suited for audacious players who enjoy taking calculated risks to seize the initiative and thrive in chaotic, tactical battles.",
+      "description": "The Franco-Hiva Gambit is a rare and highly aggressive response to the French Defence, immediately challenging White's centre at the cost of seriously weakening Black's own kingside. This opening leads to sharp, double-edged, and unbalanced positions, making it a potent surprise weapon. It is best suited for audacious players who enjoy taking calculated risks to seize the initiative and thrive in chaotic, tactical battles.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -754,7 +754,7 @@
       "common_plans": [
         "Black's Plan: After the common 3.exf5, Black aims to regain the pawn with ...Nf6, develop pieces rapidly, and use the newly opened f-file to generate a swift attack against the white king.",
         "White's Plan: Accept the gambit with 3.exf5, consolidate the extra pawn, and systematically target the weaknesses in Black's position, particularly the exposed king and the backward e6-pawn.",
-        "White's Alternative: Decline the gambit with 3.e5, clamping down on the center, restricting Black's light-squared bishop, and preparing to exploit the kingside weaknesses Black has self-inflicted."
+        "White's Alternative: Decline the gambit with 3.e5, clamping down on the centre, restricting Black's light-squared bishop, and preparing to exploit the kingside weaknesses Black has self-inflicted."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:12:05.142Z"
@@ -23959,7 +23959,7 @@
       "icsbot": "Fingerslip Variation, French "
     },
     "analysis_json": {
-      "description": "The Fingerslip Variation is a subtle and strategic approach against the Winawer, sidestepping the razor-sharp main lines. White develops quickly and accepts a potentially altered pawn structure after ...Bxc3+, aiming for a positional game where understanding piece play is key. This opening is ideal for players who prefer to outmaneuver their opponents in less-trodden territory rather than engage in a deep theoretical debate.",
+      "description": "With 4.Bd2 White unpins the c3-knight at once, so that ...Bxc3 can be met by Bxc3 with no doubled pawns. The price is the e4-pawn: after 4...dxe4 White often plays 5.Qg4, attacking g7 and the e4-pawn, and the game quickly becomes sharp and unbalanced. It is a less-trodden alternative to the main Winawer lines for players who like early piece play and are happy to outmanoeuvre their opponents away from the deepest theory.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -23998,8 +23998,8 @@
         "Development vs. Structure"
       ],
       "common_plans": [
-        "White: Recapture on c3 with the bishop, use the bishop pair, and control the center, often with f4.",
-        "Black: Exchange on c3 to create doubled pawns, challenge the d4-pawn, and exploit light-square control.",
+        "White: Recapture on c3 with the bishop after any exchange there, keeping the bishop pair and an intact pawn structure, and after ...dxe4 use Qg4 against g7 or regain the e4-pawn with the knight.",
+        "Black: Develop with ...Nf6 or ...Ne7 and strike at d4 with ...c5; exchanging on c3 gives up the bishop pair without damaging White's pawns, since the bishop recaptures.",
         "Black: Capture on e4 (4...dxe4) to open the position and fight for the initiative."
       ],
       "version": "1.0",
@@ -32059,7 +32059,7 @@
       "icsbot": "King's Head Opening "
     },
     "analysis_json": {
-      "description": "The King's Head Opening is a rare and passive system against 1...e5, characterized by the unusual 2.f3. White aims for a solid, if somewhat unambitious, setup, often preparing to support a d4-pawn push while avoiding mainstream theory. This opening leads to a strategic game where Black often seizes the initiative, suiting players who enjoy surprising their opponents and navigating slightly inferior but playable positions.",
+      "description": "The King's Head Opening is a rare and passive system against 1...e5, characterised by the unusual 2.f3. White aims for a solid, if somewhat unambitious, setup, often preparing to support a d4-pawn push while avoiding mainstream theory. This opening leads to a strategic game where Black often seizes the initiative, suiting players who enjoy surprising their opponents and navigating slightly inferior but playable positions.",
       "style_tags": [
         "Passive",
         "Solid",
@@ -32100,8 +32100,8 @@
       ],
       "common_plans": [
         "White's primary plan is to achieve the d2-d4 pawn break, challenging Black's central control. After this, White will try to complete development, often with Nge2, Be3, and castling, aiming for a solid but slightly passive position.",
-        "Black should aim to exploit their lead in development and White's awkward f3-pawn. Plans often involve quick development with ...Bc5 or ...Bb4, controlling the center, and putting pressure on White's position before they can consolidate.",
-        "A key plan for Black is to play an early ...d5, opening the center to take advantage of their better development and White's potentially vulnerable king."
+        "Black should aim to exploit their lead in development and White's awkward f3-pawn. Plans often involve quick development with ...Bc5 or ...Bb4, controlling the centre, and putting pressure on White's position before they can consolidate.",
+        "A key plan for Black is to play an early ...d5, opening the centre to take advantage of their better development and White's potentially vulnerable king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:47:28.204Z"
@@ -161800,9 +161800,9 @@
       ],
       "common_plans": [
         "White aims to prevent Black from castling by applying immediate pressure with moves like Nc3, Qb3 (targeting f7), and sometimes O-O-O to bring a rook into the attack.",
-        "Black's primary plan is to survive the initial storm, often by challenging White's center with a quick ...d5.",
-        "Black must prioritize development and king safety, even if it means returning one of the extra pawns to neutralize White's initiative.",
-        "White seeks to create decisive threats against the f7 and g7 squares, using the powerful bishop pair to overwhelm the defense before Black can consolidate the material advantage."
+        "Black's primary plan is to survive the initial storm, often by challenging White's centre with a quick ...d5.",
+        "Black must prioritise development and king safety, even if it means returning one of the extra pawns to neutralise White's initiative.",
+        "White seeks to create decisive threats against the f7 and g7 squares, using the powerful bishop pair to overwhelm the defence before Black can consolidate the material advantage."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:45:07.642Z"

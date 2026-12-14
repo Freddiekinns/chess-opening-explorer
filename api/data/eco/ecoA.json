@@ -77703,7 +77703,7 @@
     "name": "Queen's Pawn: Keres Defence, 3.Bd2 Bxd2+",
     "scid": "A40q",
     "analysis_json": {
-      "description": "The Keres Defence is a solid and strategic system where Black immediately resolves the problem of the 'bad' light-squared bishop by trading it. In exchange for ceding the bishop pair, Black obtains a resilient pawn structure and a simplified position free of immediate weaknesses. This opening is ideal for patient, positional players who are comfortable neutralizing an opponent's long-term advantages and steering the game towards a technical middlegame or endgame.",
+      "description": "In this line of the Keres Defence Black gives check with the dark-squared bishop and trades it for White's bishop on d2. White keeps the bishop pair and a free hand in the centre after recapturing with the queen or the b1-knight, but Black has simplified with no weaknesses and usually continues with ...Nf6, ...O-O and either ...d6 and ...e5 or ...b6 and ...Bb7. This opening is ideal for patient, positional players who are comfortable neutralising an opponent's long-term advantages and steering the game towards a technical middlegame or endgame.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -77743,8 +77743,8 @@
         "Prophylaxis and Simplification"
       ],
       "common_plans": [
-        "White: Use the bishop pair and space to build pressure, often by preparing a central pawn break to open lines.",
-        "Black: Solidify the pawn structure (e.g., with ...d5, ...c5), control the dark squares, and seek to trade pieces to neutralize White's bishop advantage."
+        "White: Recapture on d2, develop with Nc3, Nf3 and e4 or g3, and use the bishop pair and central space to build pressure.",
+        "Black: With the dark-squared bishops gone, put pawns on dark squares with ...d6 and ...e5, or fianchetto the queen's bishop, and trade pieces to blunt White's bishop pair."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:48:30.760Z"
@@ -98254,7 +98254,7 @@
     "name": "Torre Attack: 3...c5 4.c3",
     "scid": "A46t",
     "analysis_json": {
-      "description": "The Torre Attack with 3...c5 4.c3 leads to a strategically rich and flexible game. White opts for a solid setup, reinforcing the center and preparing quiet development, while Black's active ...c5 immediately challenges White's control and creates dynamic tension. The resulting middlegames often revolve around central pawn structure and piece maneuvering, making it ideal for players who appreciate a blend of positional soundness and the potential for tactical skirmishes.",
+      "description": "The Torre Attack with 3...c5 4.c3 leads to a strategically rich and flexible game. White opts for a solid setup, reinforcing the centre and preparing quiet development, while Black's active ...c5 immediately challenges White's control and creates dynamic tension. The resulting middlegames often revolve around central pawn structure and piece manoeuvring, making it ideal for players who appreciate a blend of positional soundness and the potential for tactical skirmishes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -98294,10 +98294,10 @@
         "Development Schemes"
       ],
       "common_plans": [
-        "White: Solidify the center with e3 and Nbd2, complete development, and seek a timely e4-pawn break or kingside pressure.",
-        "Black: Resolve the central tension via ...cxd4 or maintain it with ...Nc6 and ...d5. Develop pieces to challenge White's setup and create queenside counterplay, often with ...b5.",
-        "White: Maneuver the light-squared bishop to d3 or e2, castle, and prepare to control the e5-square.",
-        "Black: Often fianchettoes the queen's bishop to b7 to control the long diagonal and pressure White's center."
+        "White: Solidify the centre with e3 and Nbd2, complete development, and seek a timely e4-pawn break or kingside pressure.",
+        "Black: Hit b2 with ...Qb6 now that the c1-bishop has left, or develop with ...Be7, ...d5 and ...Nc6; ...cxd4 can release the central tension.",
+        "White: Manoeuvre the light-squared bishop to d3 or e2, castle, and prepare the e4 break or a knight jump to e5.",
+        "Black: Often fianchettoes the queen's bishop to b7 to control the long diagonal and pressure White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:03:50.759Z"
@@ -112802,7 +112802,7 @@
     "name": "Benoni: 2...c5 3.e3 g6",
     "scid": "A56c",
     "analysis_json": {
-      "description": "This is a quiet and strategic variation where White's 3.e3 sidesteps the sharp, imbalanced positions of the main-line Benoni. The game takes on a more classical character, often transposing to Catalan or Queen's Indian Reversed structures. It leads to a maneuvering, strategic battle where understanding pawn breaks and long-term plans is paramount, making it ideal for patient players who enjoy subtle positional struggles.",
+      "description": "This is a quiet and strategic variation where White's 3.e3 supports the d4-pawn instead of pushing d5, sidestepping the sharp, imbalanced positions of the main-line Benoni. Black fianchettoes the king's bishop, and the game can still become a Benoni if White later plays d5, or, after ...cxd4 exd4 and ...d5, a Panov-type structure with an isolated queen's pawn in play. It leads to a manoeuvring, strategic battle where understanding pawn breaks and long-term plans is paramount, making it ideal for patient players who enjoy subtle positional struggles.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112845,9 +112845,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify the center with Nf3, Be2, 0-0, and slowly build pressure, often preparing a timely d5 push or queenside expansion with b4.",
-        "Black: Complete the kingside fianchetto (...Bg7), challenge White's central control with moves like ...d6 and ...e5, and create counterplay using the long diagonal.",
-        "White: Often aims to transpose into a favorable Catalan setup with a later g3, putting pressure on Black's queenside.",
+        "White: Develop with Nc3, Nf3 and Be2 or Bd3, castle, and choose between d5 for a Benoni structure and keeping the centre, answering ...cxd4 with exd4.",
+        "Black: Complete the kingside fianchetto with ...Bg7 and ...O-O, then hit the centre with ...cxd4 and ...d5, or, if White pushes d5, play ...d6 with ...e6 or ...b5 and use the long diagonal.",
+        "White: If the centre opens after ...cxd4 exd4 and ...d5, play for active pieces with Bg5, Qb3 or the c5 push, as in a Panov Caro-Kann where Black has fianchettoed.",
         "Black: Develop flexibly and wait for White to commit, aiming to exploit any positional concessions or passive play."
       ],
       "version": "1.0",
@@ -142250,7 +142250,7 @@
     "name": "Dutch: 2.c4 Nf6 3.Nc3 g6 4.Nf3 Bg7 5.e3",
     "scid": "A85",
     "analysis_json": {
-      "description": "This variation represents a solid and classical approach by White against the ambitious Leningrad Dutch. By playing 5.e3, White forgoes an immediate fianchetto and instead builds a robust central pawn structure, aiming for a slow, strategic game. The resulting positions are rich in long-term plans, focusing on control of the key e4 and e5 squares, making it ideal for patient players who excel at positional maneuvering and exploiting subtle structural weaknesses.",
+      "description": "This variation represents a solid and classical approach by White against the ambitious Leningrad Dutch. By playing 5.e3, White forgoes an immediate fianchetto and instead builds a robust central pawn structure, aiming for a slow, strategic game. The resulting positions are rich in long-term plans, focusing on control of the key e4 and e5 squares, making it ideal for patient players who excel at positional manoeuvring and exploiting subtle structural weaknesses.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -142293,8 +142293,8 @@
       ],
       "common_plans": [
         "White: Prepare the e3-e4 pawn break to challenge Black's central grip and open the position.",
-        "Black: Prepare the ...e7-e5 pawn break to equalize in the center and unleash the power of the fianchettoed bishop.",
-        "White: Develop pieces (Bd3, Qe2) to control the e5 square and prepare for a queenside expansion with b4.",
+        "Black: Prepare the ...e7-e5 pawn break to equalise in the centre and unleash the power of the fianchettoed bishop.",
+        "White: Develop with Be2 or Bd3 and castle, then gain queenside space with b4 and c5 or d5 while Black looks to the kingside.",
         "Black: Initiate a kingside attack, often starting with ...Qe8, followed by transferring pieces towards the white king."
       ],
       "version": "1.0",
@@ -156984,7 +156984,7 @@
       "fics": "Queens Pawn Game"
     },
     "analysis_json": {
-      "description": "The Borg Gambit (1...g5) is a highly unorthodox and dubious defense where Black immediately weakens their kingside to create chaos. By accepting with 2. Bxg5, White takes the most principled path, grabbing a pawn and aiming to exploit the glaring weaknesses around the Black king. The resulting game is a sharp, unbalanced struggle where White seeks to consolidate and punish Black's reckless strategy, while Black hopes to generate a swift, often desperate, attack. This opening is for players who enjoy refuting unsound ideas or, on the Black side, for gamblers who thrive on surprising their opponents.",
+      "description": "The Borg Gambit (1...g5) is a highly unorthodox and dubious defence where Black immediately weakens their kingside to create chaos. By accepting with 2. Bxg5, White takes the most principled path, grabbing a pawn and aiming to exploit the glaring weaknesses around the Black king. The resulting game is a sharp, unbalanced struggle where White seeks to consolidate and punish Black's reckless strategy, while Black hopes to generate a swift, often desperate, attack. This opening is for players who enjoy refuting unsound ideas or, on the Black side, for gamblers who thrive on surprising their opponents.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -157026,8 +157026,8 @@
         "Punishing Unsound Play"
       ],
       "common_plans": [
-        "White's Plan: Consolidate the extra pawn, complete development quickly (e.g., Nc3, e4, Nf3), and launch a decisive attack against the exposed Black king, often using the h-file and light-square diagonals.",
-        "Black's Plan: Generate a rapid kingside attack using the open g-file (...Bg7, ...Rg8), challenge the center with moves like ...c5, and create maximum tactical complications before White can organize their forces."
+        "White's Plan: Keep the extra pawn, develop quickly (e.g., e3 or e4, Nf3, Nc3 or c3), and guard d4 and b2 against ...c5 and ...Qb6, then use the open lines against Black's weakened kingside.",
+        "Black's Plan: Generate counterplay along the long diagonal and the half-open g-file: ...Bg7 and ...c5 to hit d4, ...Qb6 against b2, and ...h6 or ...Rg8 to harass the g5-bishop, creating complications before White can organise their forces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:43:38.429Z"

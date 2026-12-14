@@ -37240,5 +37240,65 @@
     "verdict": "fixed",
     "contentHash": "a6e5ed587acbdd0c",
     "notes": "Plan 2 had Black regaining the e5-pawn with ...Qe7; that pawn is gone and ...Qe7 hits the knight, aiming to win back the pawn on e4. Spelling (center)."
+  },
+  "rnbqkb1r/3ppppp/pP3n2/2pP4/8/8/PP2PPPP/RNBQKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "97e894adb03b9a42",
+    "notes": "Overview said 5.b6 blocks the b-file; plan 1 had White playing against its own b6-pawn and plan 2 had Black using it. Now White hands the pawn back so the a-file stays shut; Black recaptures with ...Qxb6 and White aims at c4 and the isolated a6-pawn. First overview rewrite claimed the b-file stays closed too (it is half-open after ...Qxb6); rejected, fixed and re-reviewed. Spelling (neutralize, outmaneuvering, less-traveled, center)."
+  },
+  "rn1qk1nr/ppp1ppbp/3p2p1/8/2PPP1b1/5N2/PP3PPP/RNBQKB1R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "5f6b421f85b4ac79",
+    "notes": "Plan 1 had ...Bxf3 damaging White's structure and plan 4 a g-file attack, both assuming gxf3; now ...Nc6, ...e5, ...Bxf3 against d4 and ...Nce7 after d5, and White closing with d5 then c5. Spelling (center)."
+  },
+  "r1bqkbnr/pp1p1ppp/2p5/8/2BpP3/8/PPPP1PPP/RNBQ1RK1 b kq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "7c2214a74aba14fb",
+    "notes": "Plan 2 named ...Be6, impossible while the d7-pawn blocks the c8-bishop; now ...Nf6 and ...d5 gaining time on the c4-bishop, ...Bd6 and castling. Plan 1 now d3, c3, the knight via d2 to f3, Re1 and f4. Spelling (centered, outmaneuver, maneuver, center)."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/1P6/PB1PPPPP/RN1QKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "49c5481138659c36",
+    "notes": "Plan 3 said a d3 set-up controls d4 (e3 does); now e3, Nf3 and d3 or Nc3 and g3 holding d4 and e4. Plan 2 wrote castling 0-0. Spelling (maneuvering, memorizing, center)."
+  },
+  "r1bqkbnr/pp2pppp/2n5/3p4/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "72de36bf92f83f83",
+    "notes": "Plan 1 had Nc3 and Be3 gaining time on the queen; after exd5 Qxd5, Nc3 first loses the d4-knight. Now the 5.Bb5 pin, or exd5, Be3 to hold d4 and then Nc3. First rewrite also offered a swap on c6 before Nc3; rejected, fixed and re-reviewed. Spelling (center, defense, favorable)."
+  },
+  "rnbqkb1r/pp3ppp/2p1pn2/8/2PPN3/8/PP3PPP/R1BQKBNR w KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "80f7c490b33be9f3",
+    "notes": "Plans 1 to 3 were vague or unconfirmed (queenside castling, ...Bb4 \"undermining\"); now the c4-d4 pawns with Nxf6+, Nf3, Bd3 and O-O, Black's ...c5 or ...e5 breaks with the half-open d-file, and keeping pieces on. First plan 1 rewrite claimed a lead in development White does not have; rejected, fixed and re-reviewed. Spelling (defense, center, neutralize)."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "4b03631c9a229407",
+    "notes": "Plan 4 sent the d7-knight to f8; now ...Nc5 hitting e4 and the f6-knight to e8 or h5 to free the f-pawn. Spelling (center, maneuver)."
+  },
+  "rnbqkb1r/ppp1pp1p/3p2p1/3nP3/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "1758449df4c45ec5",
+    "notes": "Plans were generic and wrote castling 0-0; now Bc4 ...Nb6, Bb3 and a4, Black ...Bg7, ...dxe5 and ...Nc6 or ...Nd7, and Qe2 holding e5. Spelling (center)."
+  },
+  "rnbqkbnr/p2ppppp/1p6/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "27df3df5611a892a",
+    "notes": "Spelling only (center, memorizing)."
+  },
+  "rnbqk2r/pp2ppbp/6p1/2p5/3PP3/2P1BN2/P4PPP/R2QKB1R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "334bc02e00eec1e5",
+    "notes": "Overview and plan 1 had White preparing a kingside attack; now White keeps the centre intact with Qd2 and Rc1 or Rb1, Be2 or Bd3 and d4-d5. Spelling (center, neutralize)."
   }
 }

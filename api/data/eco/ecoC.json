@@ -6467,9 +6467,9 @@
         "Punishing Provocative Play"
       ],
       "common_plans": [
-        "White: Attack the g7-pawn, often provoking ...g6 to create dark-square weaknesses. Use the queen to support a kingside attack, often involving Nf3-g5 and Bh6. Maintain the initiative at all costs.",
-        "Black: Challenge the white queen with moves like ...Nc6. Continue the primary French plan of attacking the d4-pawn via ...cxd4 and ...Qb6. Develop quickly to exploit the queen's exposed position and seize the initiative.",
-        "Black: A common response is ...cxd4, after which White often recaptures with the queen. Black then develops with tempo by playing ...Nc6, attacking the queen and continuing to pressure the center.",
+        "White: Hit g7 with the queen and, after 4...cxd4, gambit the d-pawn with Nf3 and Bd3, aiming for quick development and kingside pressure while Black's dark squares are short of defenders.",
+        "Black: Take on d4 with ...cxd4, develop with ...Nc6 and ...Nge7 so the knight can reach f5 or g6, and pressure the e5-pawn with ...Qc7, using the extra pawn and White's early queen sortie as the basis for counterplay.",
+        "Black: A common response is ...cxd4, after which White often recaptures with the queen. Black then develops with tempo by playing ...Nc6, attacking the queen and continuing to pressure the centre.",
         "White: If Black plays ...f6, White can consider sacrificing the e5 pawn to open lines for an attack against the weakened Black king."
       ],
       "version": "1.0",
@@ -16556,7 +16556,7 @@
     "name": "French: Rubinstein, 4...Bd7 5.Nf3 Bc6 6.Bd3 Nd7",
     "scid": "C10u",
     "analysis_json": {
-      "description": "The Rubinstein variation with ...Bd7 and ...Bc6 is a solid and strategic approach for Black against the French Defense. Instead of accepting a cramped position, Black immediately clarifies the central tension and aims to neutralize White's strong knight on e4. This opening leads to a game of maneuver and positional understanding, ideal for patient players who excel at subtle piece play and long-term planning rather than immediate tactical fireworks.",
+      "description": "This is the Fort Knox Variation of the French Rubinstein. After 3...dxe4, Black brings the light-squared bishop, normally the French problem piece, to c6 to trade it for White's e4-knight. Black gives up the bishop pair in return for a very solid position with no bad bishop, then develops with ...Ngf6, ...Be7 and ...O-O and frees the game later with ...c6, ...c5 or ...e5. White has more space and, after the exchange, the two bishops, but few targets. It suits patient players who are happy to defend a sound position.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -16597,10 +16597,10 @@
         "Undermining the d4 pawn"
       ],
       "common_plans": [
-        "White: Support the center with c3, complete development, and use the space advantage to create kingside pressure or control key files.",
-        "Black: Exchange or force the e4 knight to move, challenge the center with ...c5, and develop pieces to active squares to achieve full equality.",
-        "White: Often castles kingside (O-O) and may try to trade on c6 (Bxc6) to inflict a pawn weakness, followed by targeting the doubled pawns.",
-        "Black: Aims to complete development with ...Ngf6, ...Be7, and O-O, creating a solid setup from which to launch counter-play."
+        "White: Castle short and choose whether to allow ...Bxe4 or sidestep it with Ng3 or Ned2, then gain space with Qe2 and c4.",
+        "Black: Trade the light-squared bishop for the e4-knight with ...Bxe4, then develop with ...Ngf6, ...Be7 and ...O-O behind a solid wall of pawns.",
+        "White: After ...Bxe4, recapture with the bishop so it eyes b7 and h7, then press slowly with c3, Qe2 and Re1, using the bishop pair as the long-term asset.",
+        "Black: Free the position with ...c5 or ...e5 once development is complete, after which Black's pieces have room and the game is close to level."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:02:04.872Z"
@@ -45532,7 +45532,7 @@
     "name": "Vienna Gambit: 5.Nf3",
     "scid": "C29n",
     "analysis_json": {
-      "description": "The 5.Nf3 variation of the Vienna Gambit is a sharp and dynamic response, steering the game into open, tactical waters. White prioritizes rapid development and central control, aiming to use the open f-file for an attack, while Black relies on the powerful knight on e4 to generate counterplay. This opening is perfect for players who enjoy complex, double-edged positions where initiative and precise calculation are paramount.",
+      "description": "The 5.Nf3 variation of the Vienna Gambit is a sharp and dynamic response, steering the game into open, tactical waters. White prioritises rapid development and central control, aiming to use the open f-file for an attack, while Black relies on the powerful knight on e4 to generate counterplay. This opening is perfect for players who enjoy complex, double-edged positions where initiative and precise calculation are paramount.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -45573,9 +45573,9 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Develop with Be2, O-O, and d4 to challenge the center and the e4-knight, using the open f-file for a kingside attack.",
+        "White: Develop with Be2, O-O, and d4 to challenge the centre and the e4-knight, using the open f-file for a kingside attack.",
         "Black: Solidify the e4-knight with moves like ...Be7 and ...O-O, then prepare a central counter-strike with ...c5 or ...Nc6 to undermine White's control.",
-        "White: Exchange on e4 (Nxe4) to clarify the central tension, often followed by recapturing with the d-pawn to open lines for the pieces.",
+        "White: Hit the e4-knight with Qe2; if Black trades it with ...Nxc3, recapture dxc3 to open the d-file and free the c1-bishop, then castle behind the e5-pawn.",
         "Black: Complete development and seek counter-attacking chances against White's king, which can be slightly exposed due to the f4 push."
       ],
       "version": "1.0",
@@ -50615,7 +50615,7 @@
       "chronos": "KGD: Falkbeer, Milner-Barry variation"
     },
     "analysis_json": {
-      "description": "The Milner-Barry Variation is a sharp and ambitious response to the Falkbeer Countergambit, immediately creating a complex and dynamic struggle for the center. By developing the knight instead of resolving the central tension, White sidesteps the main theoretical lines and aims for a tactical battle where piece activity and initiative are paramount. This opening is perfect for aggressive, creative players who are comfortable with unbalanced positions and enjoy fighting for an advantage from the earliest moves.",
+      "description": "The Milner-Barry Variation is a sharp and ambitious response to the Falkbeer Countergambit, immediately creating a complex and dynamic struggle for the centre. By developing the knight instead of resolving the central tension, White sidesteps the main theoretical lines and aims for a tactical battle where piece activity and initiative are paramount. This opening is perfect for aggressive, creative players who are comfortable with unbalanced positions and enjoy fighting for an advantage from the earliest moves.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -50658,8 +50658,8 @@
         "Exploiting the Open f-file"
       ],
       "common_plans": [
-        "White: Recapture on e4 with the knight, complete kingside development (Nf3, Bc4, 0-0), and use the open f-file to pressure Black's position.",
-        "Black: Challenge White's central control with moves like ...c5, develop pieces actively (...Nf6, ...Nc6), and aim to neutralize White's initiative while creating counter-threats.",
+        "White: Develop quickly with Nf3, Bc4 and O-O, recapturing the central pawns as the tension resolves, and use the f-file against f7 once the f-pawn has been exchanged.",
+        "Black: Challenge White's central control with moves like ...c5, develop pieces actively (...Nf6, ...Nc6), and aim to neutralise White's initiative while creating counter-threats.",
         "Both Sides: Fight for control of the key d4 and e5 squares, as this will often dictate the flow of the middlegame.",
         "White: Create an attack on the kingside, often targeting the f7-pawn."
       ],
@@ -75576,7 +75576,7 @@
       "icsbot": "Symmetrical Variation, Petroff "
     },
     "analysis_json": {
-      "description": "The Petrov's Defense, Modern Attack, Symmetrical Variation is a direct and classical confrontation where both sides immediately challenge the center. The resulting symmetrical pawn structure often leads to early exchanges, opening up the position for a dynamic battle of piece activity and development. This opening is well-suited for strategic players who are comfortable with classical principles and excel in open games where precise maneuvering and control of key files are paramount.",
+      "description": "The Petrov's Defence, Modern Attack, Symmetrical Variation is a direct and classical confrontation where both sides immediately challenge the centre. The resulting symmetrical pawn structure often leads to early exchanges, opening up the position for a dynamic battle of piece activity and development. This opening is well-suited for strategic players who are comfortable with classical principles and excel in open games where precise manoeuvring and control of key files are paramount.",
       "style_tags": [
         "Classical",
         "Symmetrical",
@@ -75616,7 +75616,7 @@
       ],
       "common_plans": [
         "For White: Exchange central pawns to open lines, complete development rapidly, and use a potential space advantage to create pressure.",
-        "For Black: Maintain central equality through exchanges, neutralize White's initiative with solid development, and seek counterplay along the open files.",
+        "For Black: Maintain central equality through exchanges, neutralise White's initiative with solid development, and seek counterplay along the open files.",
         "Both sides often aim to control the open d- and e-files, castle quickly, and prepare for a middlegame where piece activity is the deciding factor."
       ],
       "version": "1.0",
@@ -82145,7 +82145,7 @@
         "Creating immediate imbalances"
       ],
       "common_plans": [
-        "White: Gain tempi by attacking the Black queen, complete development rapidly, and exploit Black's exposed king position.",
+        "White: Develop with Be2 or Qd3 and O-O, gaining time on the exposed black queen with Nf3 or Nf5; if Black grabs e4 after ...Bb4, White looks for Ndb5 and fast development as compensation.",
         "Black: Create immediate threats with the queen and other pieces (like ...Bb4), disrupt White's coordination, and aim to consolidate after creating chaos.",
         "White: Secure the king by castling and use the central space advantage to launch an attack.",
         "Black: Undermine White's central pawns and try to trade the active queen for value once its mission is accomplished."
@@ -86317,7 +86317,7 @@
     "name": "Four Knights: Glek, 4...Bc5",
     "scid": "C47g",
     "analysis_json": {
-      "description": "The Glek System against the Four Knights is a quiet, strategic approach where White fianchettoes the king's bishop instead of engaging in immediate central conflict. This leads to a maneuvering game focused on long-term plans, piece placement, and control of key squares, particularly d4. It is well-suited for positional players who prefer to outmaneuver their opponents in a less theoretical and more intuitive battle.",
+      "description": "The Glek System against the Four Knights is a quiet, strategic approach where White fianchettoes the king's bishop instead of engaging in immediate central conflict. This leads to a manoeuvring game focused on long-term plans, piece placement, and control of key squares, particularly d4. It is well-suited for positional players who prefer to outmanoeuvre their opponents in a less theoretical and more intuitive battle.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -86356,8 +86356,8 @@
         "Long Diagonal Pressure"
       ],
       "common_plans": [
-        "White: Complete the kingside fianchetto (Bg2), castle, play d3 to solidify the center, and prepare a timely d4 pawn break.",
-        "Black: Solidify the center with ...d6, complete development, and use the active c5-bishop to create pressure or exchange it for a key white knight."
+        "White: Complete the kingside fianchetto (Bg2), castle, play d3 to solidify the centre, and prepare a timely d4 pawn break.",
+        "Black: Develop with ...d6 and ...O-O, keeping ...a6 in hand so the c5-bishop can drop to a7 if Na4 hits it, and watch for the fork trick Nxe5 Nxe5 d4, which wins the piece back with a strong centre; ...Bg4 or ...Nd4 then puts pressure on the f3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:47:06.429Z"
@@ -156839,8 +156839,8 @@
         "Disrupting Coordination"
       ],
       "common_plans": [
-        "Black aims to maintain the initiative with rapid development, often with moves like ...h6, ...c5, and developing the light-squared bishop to attack White's vulnerable king.",
-        "White seeks to consolidate the material advantage, neutralize Black's threats, and trade pieces to simplify into a winning endgame.",
+        "Black: Keep White busy with ...Nxd5 or ...h6 against the g5-knight, using the d4-knight and the b-pawn to deny White's bishop a safe square and keep White's king in the centre.",
+        "White: Retreat the bishop with Bf1 rather than lose time, keep the extra pawn and then deal with the d4-knight with cxd4 or by completing development.",
         "Black often sacrifices more material to keep the attack going, preventing White from untangling their pieces and castling safely.",
         "White must carefully navigate the tactical complications, often by returning the extra pawn to defuse Black's pressure and complete development."
       ],

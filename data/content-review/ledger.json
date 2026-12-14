@@ -34780,5 +34780,125 @@
     "verdict": "fixed",
     "contentHash": "f8d6c95b3041cb2c",
     "notes": "Plan 2 had ...e5 challenging the g2-bishop; now ...e5 clamps d4; spellings."
+  },
+  "rnbqkbnr/pppp1ppp/8/4p3/P6P/8/1PPPPPP1/RNBQKBNR b KQkq - 0 2": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "b7037dd322f1a1d9",
+    "notes": "Plan 1 suggested b3 and g3 development behind the rook pawns; made concrete (e3, d4, Nf3, the Ra3/Rh3 lifts). Spelling (center)."
+  },
+  "r2qkbnr/pppn1ppp/2b1p3/8/3PN3/3B1N2/PPP2PPP/R1BQK2R w KQkq - 5 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "0b20f8a91c10f95b",
+    "notes": "Plan 3 had White trading Bxc6 from d3, which is impossible, and plan 4 wrote Black castling as O-O without \"...\". Overview did not name the Fort Knox idea (...Bc6xe4). Overview and all plans rewritten; spellings."
+  },
+  "rnbqkbnr/ppppp1pp/8/5p2/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 2": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "74f76509f2b2d1cb",
+    "notes": "Plan 1 had d4 and the open e-file; made concrete (3.Ng5 hits e4, d3 opens lines, pressure on e6/f7/h7). Spellings."
+  },
+  "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/2Bn4/2P5/PP1P1PPP/RNBQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "6de346427ecb112b",
+    "notes": "Plans 1 and 2 were generic; now name ...Nxd5/...h6 against Ng5 and the main 7.Bf1 retreat. Spellings."
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/2b1p3/4P3/2N2NP1/PPPP1P1P/R1BQKB1R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "53f6c7047d805fd3",
+    "notes": "Plan 2 had the c5-bishop \"exchange for a key white knight\" and missed the fork trick Nxe5 Nxe5 d4; rewritten (first rewrite rejected by the reviewer, the second accepted). Spellings."
+  },
+  "rnbqkbnr/pp3ppp/4p3/2ppP3/3P2Q1/8/PPP2PPP/RNB1KBNR b KQkq - 1 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "04577342c4c0e011",
+    "notes": "Plan 2 said ...Nc6 challenges the queen on g4, which it does not; plans 1 and 2 rewritten around the 4...cxd4 5.Nf3 gambit. Spellings."
+  },
+  "rn1qkb1r/ppp1pppp/5n2/3p4/5Pb1/4PN2/PPPP2PP/RNBQKB1R w KQkq - 1 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a9ac51bcf0b4559e",
+    "notes": "Plan 1 made concrete (b3/Bb2, Ne5 hitting g4). Spellings."
+  },
+  "rnbqkb1r/ppp2ppp/8/3pP3/4n3/2N2N2/PPPP2PP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "76754d3acace052c",
+    "notes": "Plan 3 had White exchanging Nxe4 and recapturing with the d-pawn, which is muddled; now Qe2 and dxc3 after ...Nxc3. Spellings."
+  },
+  "rn1qkb1r/pp3ppp/2p1pn2/3p1b2/2PP4/2N1PN2/PP2BPPP/R1BQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "351f9f2cd6fe2999",
+    "notes": "Plan 2 wrote castling as 0-0; plan 3 was generic (\"both sides will manoeuvre\") and now gives ...h6 to keep the bishop against Nh4. Spellings."
+  },
+  "rnbqkbnr/pp2pppp/8/2p5/2pP4/4P3/PP3PPP/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c6760d00cd993039",
+    "notes": "Plan 4 put the light-squared bishop on g7, a dark square; rewritten. Spellings (Utilize, center, favorable)."
+  },
+  "rnbqkbnr/ppp2ppp/8/3pp3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq - 1 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "b08ee27838812302",
+    "notes": "Plan 1 had White recapturing on e4 with the knight before Black had taken anything there, and castling written 0-0; rewritten. Spellings."
+  },
+  "rnb1kbnr/pp3ppp/4p3/2pq4/3P4/2P5/PP3PPP/RNBQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "6f9eca0f5eac094d",
+    "notes": "Plan 3 was generic; now Nf3/Bd3/O-O and Nc3 gaining time on the d5-queen after ...cxd4 cxd4. Spelling (Utilize, center)."
+  },
+  "rnbqkb1r/ppp2ppp/5n2/3pp3/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "60833bf73bbb75e9",
+    "notes": "Spelling only (Defense, center, maneuvering, neutralize)."
+  },
+  "rnbqk1nr/ppp2ppp/4p3/3p4/1bPP4/P1N5/1P2PPPP/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "bc67894fe73907cb",
+    "notes": "Plan 1 (e3-e4-e5 kingside attack) made concrete: e3, Bd3, Ne2, f3 and e4. Spellings."
+  },
+  "rnbqkb1r/pppppppp/1n6/4P3/P1P5/8/1P1P1PPP/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "5f1b7ca43e9de22c",
+    "notes": "Spelling only (Defense, center)."
+  },
+  "rnbqk2r/pp1p1ppp/2p2n2/2b1p3/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c644b7db6c269130",
+    "notes": "Spelling only (center, favorable, centered, maneuvering)."
+  },
+  "rn1qkb1r/pp2pppp/2p2n2/3p1b2/2PP4/1QN2N2/PP2PPPP/R1B1KB1R b KQkq - 5 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "0445c2da2b82b94e",
+    "notes": "Plan 2 offered ...b6, which weakens c6; plan 3 had cxd5 creating a queenside majority. Rewritten around ...Qb6/...Qc7 and c5. Spellings."
+  },
+  "rnbqkb1r/ppp1pppp/5n2/3p2B1/3P4/2P5/PP2PPPP/RN1QKBNR b KQkq - 2 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "fc785b44c5bdbdd1",
+    "notes": "Overview and plan 2 described a pin on the f6-knight that does not exist (the e7-pawn stands between it and the queen); rewritten. Spellings."
+  },
+  "rnbqkbnr/p1pp1ppp/1p2p3/8/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "dc47691b10ab2833",
+    "notes": "Spelling only (center, maneuvering)."
+  },
+  "r1b1kbnr/pppp1ppp/2n5/8/3NP2q/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a52a12f043fd1bcd",
+    "notes": "Plan 1 said Black's king was exposed (it is the queen); rewritten around gaining time on the h4-queen and the ...Bb4/Qxe4 Ndb5 line. Spellings."
   }
 }

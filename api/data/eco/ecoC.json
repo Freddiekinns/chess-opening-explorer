@@ -11877,7 +11877,7 @@
     "name": "French: Tarrasch, Closed, 8...Qb6 9.Nf3",
     "scid": "C06i",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch leads to a tense and strategically complex middlegame. White leverages a central space advantage to prepare a kingside attack, while Black aims to undermine the d4-pawn and generate counterplay on the queenside. The opening is ideal for patient, strategic players who excel at long-term planning and understanding the dynamics of a locked center.",
+      "description": "This variation of the French Tarrasch leads to a tense and strategically complex middlegame. White leverages a central space advantage to prepare a kingside attack, while Black aims to undermine the d4-pawn and generate counterplay on the queenside. The opening is ideal for patient, strategic players who excel at long-term planning and understanding the dynamics of a locked centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -11918,7 +11918,7 @@
         "The ...f6 pawn break"
       ],
       "common_plans": [
-        "White: Support the d4 pawn and launch a kingside attack, often with the f2-f4 pawn break, aiming to checkmate the black king.",
+        "White: Keep the d4-pawn defended with the f3-knight and Be3, castle, develop the e2-knight to c3, and after Black's f-pawn break and the exchange on f6, use the e5-square and target the backward e6-pawn.",
         "Black: Exert maximum pressure on the d4 pawn, create queenside counterplay along the c-file, and challenge White's central control with the ...f6 break."
       ],
       "version": "1.0",
@@ -12910,7 +12910,7 @@
     "name": "French: Tarrasch, Open, 4.exd5 Qxd5 5.Ngf3 cxd4",
     "scid": "C07l",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch leads to one of the most classic and instructive middlegame structures: the Isolated Queen's Pawn (IQP). White gains a space advantage and active piece play, aiming for a direct attack, while Black seeks to blockade the d4-pawn, trade pieces, and exploit its weakness in the long run. The resulting positions are dynamic and strategically complex, offering chances for both sides and rewarding a deep understanding of positional play and initiative.",
+      "description": "This variation of the French Tarrasch leads to an open position with few pawns in the centre. Black's queen has recaptured on d5, and White usually wins back the d4-pawn after Bc4 and Nb3, gaining time on the exposed queen and a lead in development. Black has a sound structure with no weaknesses and an e6-pawn that covers d5 and f5, and aims to complete development and reach a solid middlegame. The resulting positions are dynamic and strategically complex, offering chances for both sides and rewarding a deep understanding of positional play and initiative.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -12952,10 +12952,10 @@
         "King-side Attack"
       ],
       "common_plans": [
-        "White: Utilize the space advantage and active pieces for a kingside attack, often preparing the d4-d5 pawn break.",
-        "Black: Blockade the isolated d4-pawn, seek favorable piece exchanges, and create counterplay against the pawn and on the c-file.",
-        "White: Establish a knight on the strong e5 outpost to support the attack.",
-        "Black: Aim to neutralize White's initiative and transition into an endgame where the d4-pawn becomes a clear weakness."
+        "White: Gain time on the queen with Bc4, castle, and win back the d4-pawn with Nb3 and Nbxd4, using the lead in development.",
+        "Black: Retreat the queen to d6 or d8, develop with ...Nf6, ...Nc6 and ...Be7, and castle, relying on a sound pawn structure.",
+        "White: Once the d4-pawn is won back, put the queen on e2 and a rook on d1, using the open d-file and the central squares for the pieces.",
+        "Black: Neutralise White's initiative, then use the extra central pawn (the e6-pawn against White's queenside majority) to gain space with a timely ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:41:43.600Z"
@@ -13432,7 +13432,7 @@
     "name": "French: Tarrasch, Open, 4.Ngf3 cxd4",
     "scid": "C07h",
     "analysis_json": {
-      "description": "This variation of the Tarrasch French leads to open, dynamic positions, a significant departure from the typically closed nature of the French Defense. Black immediately challenges the center, and the subsequent capture on d4 often leads to an Isolated Queen's Pawn (IQP) structure for Black. The game becomes a strategically rich battle revolving around this pawn: White aims to blockade and attack it, while Black uses the enhanced piece activity and open lines it provides to generate counterplay. This opening is perfect for strategic players who enjoy dynamic piece play and understand the specific plans associated with IQP positions.",
+      "description": "This variation of the Tarrasch French leads to open, dynamic positions, a significant departure from the typically closed nature of the French Defence. Black immediately challenges the centre, and the subsequent capture on d4 often leads to an Isolated Queen's Pawn (IQP) structure for Black. The game becomes a strategically rich battle revolving around this pawn: White aims to blockade and attack it, while Black uses the enhanced piece activity and open lines it provides to generate counterplay. This opening is perfect for strategic players who enjoy dynamic piece play and understand the specific plans associated with IQP positions.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -13474,8 +13474,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Control the d5 square, restrain Black's pieces, build pressure against the isolated d-pawn, and often launch a kingside attack.",
-        "Black: Utilize active pieces and open c and e-files, create threats to distract from the d-pawn, seek favorable piece trades, and potentially advance the d-pawn to liquidate the weakness."
+        "White: Exchange on d5 and, once Black recaptures with the e-pawn, win back the d4-pawn, blockade the isolated d5-pawn with a knight on d4 and build pressure against it; a check on b5 often speeds up development.",
+        "Black: Utilise active pieces and open c and e-files, create threats to distract from the d-pawn, seek favourable piece trades, and potentially advance the d-pawn to liquidate the weakness."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:44:56.467Z"
@@ -21725,7 +21725,7 @@
       "icsbot": "Anderssen (Richter) Attack, French "
     },
     "analysis_json": {
-      "description": "The Richter Attack is a sharp and strategically complex response to the Classical French. By exchanging the bishop for the knight on f6, White immediately creates an imbalance, conceding the bishop pair in exchange for inflicting a structural weakness on Black's kingside. This leads to a double-edged game where White aims to exploit the weakened pawn structure, while Black seeks to use the bishop pair and the open g-file for dynamic counterplay. It suits players who enjoy strategic battles with clear, long-term plans stemming from an asymmetrical position.",
+      "description": "The Richter Attack is a sharp and strategically complex response to the Classical French. By exchanging the bishop for the knight on f6, White gives up the bishop pair to gain time in the centre. Black usually recaptures with the bishop, keeping a sound structure and the two bishops, while White aims for e4-e5 or Nf3 and a solid space advantage; the rarer recapture with the g-pawn gives Black the half-open g-file at the cost of a weakened kingside. It suits players who enjoy strategic battles with clear, long-term plans stemming from an asymmetrical position.",
       "style_tags": [
         "Strategic",
         "Sharp",
@@ -21767,8 +21767,8 @@
         "Queenside Castling"
       ],
       "common_plans": [
-        "White often castles queenside and initiates a kingside pawn storm (g4, h4) to attack Black's structurally weakened kingside.",
-        "Black leverages the bishop pair and the semi-open g-file for counterplay, often targeting White's king or challenging for central control with ...c5.",
+        "White: If Black recaptures with the bishop, play e5 to gain space and kick it, then Qg4 or Nf3 and Bd3; if Black takes with the g-pawn, castle queenside and play against the broken kingside.",
+        "Black: Use the bishop pair and strike at White's centre with ...c5 or ...dxe4, which opens diagonals for the bishops.",
         "A key struggle revolves around the e5 square; White aims to occupy it with a knight, while Black works to control it and prevent White's domination."
       ],
       "version": "1.0",

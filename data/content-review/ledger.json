@@ -37748,26 +37748,26 @@
   "rnbq1rk1/ppp2ppp/4pn2/3p4/1bPP4/2NBP3/PP3PPP/R1BQK1NR w KQ - 0 6": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "507b1fc8d98f700a",
-    "notes": "Plan 1 (cxd5 as the main idea) now Nf3, O-O and the isolated d-pawn after ...c5, ...dxc4, ...cxd4; plan 2 made concrete. Spelling (Defense, maneuvering)."
+    "contentHash": "6d744ae3f7b8d028",
+    "notes": "Follow-up to batch 2026-12-14-51: spelling left in plans that batch did not touch (center, mobilization, prioritizing)."
   },
   "rnbk1b1r/ppp2ppp/5n2/4p3/2P5/2N5/PP2PPPP/R1B1KBNR w KQ - 0 6": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "c4927f86348e776a",
-    "notes": "Plans 3 and 4 were generic (manoeuvring, a queenside passed pawn); now the e5-pawn and open d-file, and the c4-pawn's grip on d5 with g3 and Bg2. Spelling (maneuvering)."
+    "contentHash": "767e53ebf7198b72",
+    "notes": "Follow-up to batch 2026-12-14-51: spelling left in plans that batch did not touch (center, mobilization, prioritizing)."
   },
   "rn1qkb1r/pbpppppp/1p3n2/8/3P4/5NP1/PPP1PPBP/RNBQK2R b KQkq - 2 4": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "8f08477f987a8a2e",
-    "notes": "Spelling only (center, maneuvering). A rewrite of plan 3 was rejected by the reviewer and the old text restored."
+    "contentHash": "4cca24f8ebfd8005",
+    "notes": "Follow-up to batch 2026-12-14-51: spelling left in plans that batch did not touch (center, mobilization, prioritizing)."
   },
   "r1bqkb1r/pp3ppp/2nppn2/8/2BNP3/2N5/PPP2PPP/R1BQ1RK1 b kq - 3 7": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "d71db1a2f89cba47",
-    "notes": "Plan 3 (vague control of d5 with a piece on e3) now Bb3 before ...Na5 or ...b5, Be3, Kh1 and the Nd5 or Bxe6 sacrifices. Spelling (center)."
+    "contentHash": "fd749dc0a0c62ef8",
+    "notes": "Follow-up to batch 2026-12-14-51: spelling left in plans that batch did not touch (center, mobilization, prioritizing)."
   },
   "rn1qkbnr/pb1p1ppp/1p2p3/2p5/3PP3/2PB1N2/PP3PPP/RNBQK2R b KQkq - 0 5": {
     "reviewedAt": "2026-12-14",
@@ -37778,7 +37778,67 @@
   "rnbqkbnr/ppp1pppp/8/8/4pP2/3P4/PPP3PP/RNBQKBNR b KQkq - 0 3": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "8a8ed99c4707c41a",
-    "notes": "Plan 1 gave Bg2, which this structure does not use; now 3...exd3 4.Bxd3 with Nf3, Nc3, O-O, the open d-file and the bishop aimed at h7. Spelling (neutralize, favorable)."
+    "contentHash": "ae8d6560ced0ef59",
+    "notes": "Follow-up to batch 2026-12-14-51: spelling left in plans that batch did not touch (center, mobilization, prioritizing)."
+  },
+  "rnbqkbnr/pp1ppppp/8/8/4P3/2p2N2/PP3PPP/RNBQKB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "13619184fa02b736",
+    "notes": "Overview and plan 1 treated 4.Nf3 as a normal Morra and claimed open c- and d-files with a black pawn still on c3; now 4.Nf3 offers a second pawn (4...cxb2 5.Bxb2, Danish-style), or 4...Nc6 5.Nxc3. Spelling (Defense, neutralize)."
+  },
+  "rnbqkbnr/ppp2ppp/4p3/8/4pP2/5N2/PPPP2PP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "cf268f7116bec07a",
+    "notes": "Overview and plan 1 said the f-file was open (both f-pawns are on it); now 4.Ng5 against e4 and f7, Nc3 and Bc4, f4 controlling e5. Plan 3 made concrete; castling written 0-0; spelling (Defense, neutralize)."
+  },
+  "r1bqk2r/ppp2ppp/2p2n2/2b3B1/4P3/3P4/PPP2PPP/RN1QKB1R b KQkq - 2 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "09307582ceae0111",
+    "notes": "Plan 1 called 7...Bxf2+ after 7.dxe4 a fork; it is an in-between check, 8.Kxf2 Qxd1 winning the queen. Mate line given in full (8.Ke2 Bg4#). Spelling (Defense)."
+  },
+  "rnbqk1nr/pp3ppp/2p1p3/3p4/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "320219f2c65e9ef9",
+    "notes": "Spelling only (center)."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/1B6/3pP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "26dc73130732dd4c",
+    "notes": "Overview claimed a compromised White structure and plan 1 an open e-file; plans 3-4 an isolated d-pawn. Now 5.O-O or 5.e5 Ne4 6.O-O, regaining d4 with Nxd4, the e5 wedge and ...d5. Spelling (Defense, center, neutralize, favorable)."
+  },
+  "rnbq1rk1/pp2ppbp/6p1/2p5/2BPP3/2P5/P3NPPP/R1BQK2R w KQ - 0 9": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "0e371f5f3f0d7c3a",
+    "notes": "Plan 3 sent the e2-knight to d4, where White's own pawn stands; now f3 against ...Bg4 and Bd3 against a knight on a5. Overview's 'decisive attack' toned down; spelling (Gruenfeld Defense, center, Maneuver)."
+  },
+  "rnbq1rk1/pp2ppbp/6p1/2p5/2BPP3/2P5/P3NPPP/R1BQK2R w KQ - 2 9": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "69a1ec7010d91e8f",
+    "notes": "Plans 1 and 3 made consistent with the 8.Ne2 lines (Be3, f3 against ...Bg4, Rc1, d4-d5 in reserve). Spelling (center, characterized, utilize)."
+  },
+  "r1bqk1nr/pp2ppbp/2np2p1/2p5/2P1P3/2N3P1/PP1P1PBP/R1BQK1NR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "f7941ea43216dcde",
+    "notes": "Overview called it a double fianchetto with a hedgehog-like Black set-up and plan 1 gave d2-d4, which the Botvinnik system avoids; now d3, Nge2, O-O with f4 or Rb1 and b4, and Black's ...e5 or ...e6/...Nge7. Spelling (maneuvering, characterized)."
+  },
+  "rnbqkb1r/pp3ppp/4pn2/2pp2B1/3P4/4PN2/PPP2PPP/RN1QKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "3d2ef8df81a48f7f",
+    "notes": "Plan 4 gave a minority attack, which belongs to another structure; now ...Qb6 against the b2-pawn the g5-bishop left, or ...c4 and ...b5. Spelling (center, favorably, memorizing)."
+  },
+  "rnbqkb1r/pp1ppppp/5n2/2pP2B1/8/8/PPP1PPPP/RN1QKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "f4de32c20e98b13a",
+    "notes": "Plans made concrete: ...Qb6 against b2 (met by Qc1 or the Nc3 gambit) and ...Ne4 against the bishop."
   }
 }

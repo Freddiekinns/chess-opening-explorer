@@ -1402,7 +1402,7 @@
       "ct": "French Defense, La Bourdonnais Variation"
     },
     "analysis_json": {
-      "description": "The Reuter Gambit is a sharp and unorthodox line against the French Defense where White sacrifices the e-pawn to accelerate development and launch a quick attack. By opening the f-file and fighting for the initiative, White aims for a tactical, unbalanced game, often targeting Black's kingside. This opening is perfect for aggressive players who enjoy taking calculated risks and steering the game into dynamic, less-trodden territory from the outset.",
+      "description": "The Reuter Gambit is a sharp and unorthodox line against the French Defence where White gives up the e-pawn to accelerate development and launch a quick attack. With 4.Ng5 White hits the e4-pawn and the f7-square, aiming either to win the pawn back with a lead in development or to keep the initiative against Black's kingside, with the f4-pawn controlling e5. This opening is perfect for aggressive players who enjoy taking calculated risks and steering the game into dynamic, less-trodden territory from the outset.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -1444,10 +1444,10 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "White: Play Ng5 to pressure e4 and f7, develop with Bc4 and 0-0, and use the open f-file for a direct attack on the Black king.",
+        "White: Play Ng5 to hit e4 and f7, then Nc3 and Bc4 to pile up on the e4-pawn and the e6-f7 point, castling short and keeping f4-f5 in reserve as a lever against e6.",
         "Black: Consolidate the extra pawn with moves like ...Nf6 and ...Be7, complete development, and prepare to counterattack against White's exposed king.",
-        "White: Focus on rapid piece development to create threats and regain the sacrificed pawn with a superior position.",
-        "Black: Neutralize White's initiative and aim to convert the material advantage in the middlegame or endgame."
+        "White: Win back the e4-pawn with a knight where possible, coming out of the opening with quicker development and the f4-pawn controlling e5.",
+        "Black: Neutralise White's initiative and aim to convert the material advantage in the middlegame or endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:15:48.346Z"
@@ -114796,7 +114796,7 @@
     "name": "Spanish: Berlin, 4.d4 exd4",
     "scid": "C65d",
     "analysis_json": {
-      "description": "This variation of the Berlin Defense sidesteps the famous 'Berlin Wall' endgame, leading to a much sharper and more open game. By immediately challenging the center with 4.d4, White aims for rapid development and attacking chances, often at the cost of a slightly compromised pawn structure. The resulting positions are dynamic and tactical, appealing to players who enjoy a direct fight for the initiative and are comfortable navigating complex, open battles.",
+      "description": "This line of the Berlin Defence sidesteps the 'Berlin Wall' endgame. White strikes at once with 4.d4 and, after 4...exd4, usually plays 5.O-O or 5.e5 Ne4 6.O-O, aiming to win back the d4-pawn with Nxd4 while keeping the initiative. The resulting positions are open and lively, with White's e-pawn often pushed to e5 to gain space and drive the f6-knight away, and Black relying on quick development and the ...d5 break to equalise. It appeals to players who prefer a direct fight to the slow manoeuvring of the main lines.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -114839,10 +114839,10 @@
         "King Safety in Open Positions"
       ],
       "common_plans": [
-        "White: Rapidly develop pieces (O-O, Re1), use the open e-file to pressure Black's king, and create attacking chances against f7.",
-        "Black: Complete development quickly (Be7, O-O), challenge White's central control with moves like ...d5, and neutralize White's initiative while looking for counter-attacking opportunities.",
-        "White: Accept an isolated d-pawn in some lines in exchange for superior piece activity and long-term pressure.",
-        "Black: Exploit any structural weaknesses in White's camp, particularly an isolated d-pawn, and aim for a favorable endgame."
+        "White: Castle and win back the d4-pawn with Nxd4, often after e4-e5 to drive the f6-knight away, then bring a rook to e1 and use the space the e5-pawn gives on the kingside.",
+        "Black: Complete development quickly (...Be7, ...O-O), strike back in the centre with ...d5, and neutralise White's initiative while looking for counter-attacking opportunities.",
+        "White: Use the e5-pawn as a wedge that cramps Black's kingside, supported by a rook on e1, and keep the pieces active rather than chasing material.",
+        "Black: Aim for exchanges after ...d5, when White's advanced e-pawn can become a target and an equal, open game results."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:00:13.369Z"
@@ -160697,7 +160697,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This variation of the Two Knights Defense features a critical tactical blunder by White. The move 6. Bg5 appears to be a standard developing pin, but it allows Black to unleash a stunning sacrificial combination with 6...Nxe4!, leading to a decisive advantage or even a forced checkmate. This line is a classic example of an opening trap, perfect for tactical players who are alert and ready to punish their opponent's mistakes.",
+      "description": "This variation of the Two Knights Defence features a critical tactical blunder by White. The move 6. Bg5 appears to be a standard developing pin, but it allows Black to unleash a stunning sacrificial combination with 6...Nxe4!, leading to a decisive advantage or even a forced checkmate. This line is a classic example of an opening trap, perfect for tactical players who are alert and ready to punish their opponent's mistakes.",
       "style_tags": [
         "Tactical",
         "Sharp",
@@ -160738,7 +160738,7 @@
         "The power of the initiative"
       ],
       "common_plans": [
-        "Black's primary plan is to execute the decisive 6...Nxe4! sacrifice. If White captures the queen with 7. Bxd8, Black delivers mate via 7...Bxf2+ followed by ...Bg4#. If White captures the knight with 7. dxe4, Black wins the queen with the fork 7...Bxf2+.",
+        "Black's primary plan is to execute the decisive 6...Nxe4! sacrifice. If White captures the queen with 7. Bxd8, Black delivers mate via 7...Bxf2+ 8. Ke2 Bg4#. If White captures the knight with 7. dxe4, the in-between check 7...Bxf2+ draws the king forward, and after 8. Kxf2 Qxd1 Black wins the queen instead of merely trading it.",
         "White's plan after 6. Bg5 is simply survival, which is nearly impossible against correct play. A correct plan for White would be to avoid 6. Bg5 entirely and instead play moves like 6. Be2 or 6. c3 to safely complete development and challenge Black's active pieces."
       ],
       "version": "1.0",

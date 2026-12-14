@@ -6967,7 +6967,7 @@
       "eco_js": "Queen's Pawn Game: Veresov Attack, Boyce Defense"
     },
     "analysis_json": {
-      "description": "The Boyce Defense is a sharp and provocative response to the Richter-Veresov Attack, immediately challenging White's aggressive intentions. By thrusting the knight to e4, Black breaks the pin, attacks the bishop, and fights for the initiative, leading to highly tactical and unbalanced positions. This opening is perfect for dynamic players who enjoy creating early complications and are comfortable navigating sharp, unorthodox lines.",
+      "description": "The Boyce Defence is a sharp and provocative response to the Richter-Veresov Attack. Instead of leaving the f6-knight to be hit by White's bishop, Black jumps it to e4 at once, attacking the g5-bishop and offering to trade knights; after Nxe4 dxe4 Black has a forward e4-pawn that cramps White but can become a target. This opening is perfect for dynamic players who enjoy creating early complications and are comfortable navigating sharp, unorthodox lines.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -7008,10 +7008,10 @@
         "Central Knight Outpost"
       ],
       "common_plans": [
-        "Black aims to use the active Ne4 knight to create threats and disrupt White's coordination, often accepting a compromised pawn structure for dynamic piece play.",
-        "White often tries to eliminate the active Ne4 knight (via Nxe4 or Bh4 followed by f3) or trade the bishop on f6 to inflict long-term structural weaknesses, aiming to consolidate and exploit the damaged pawns.",
+        "Black aims to use the e4-knight to gain time on the g5-bishop, to trade it on c3 when that leaves White with doubled c-pawns, and to follow up with ...c5 or ...Bf5 for active piece play.",
+        "White often retreats the bishop to f4 or h4 and challenges the e4-knight with f3, or exchanges knights on e4, when Black recaptures with the d-pawn and is left with a forward pawn on e4 for White to attack.",
         "Black will develop quickly to support the central knight and challenge White's control of the light squares.",
-        "White may seek to complete development and launch an attack based on Black's structural concessions, often involving the f-pawn and control of the e-file."
+        "White: After Nxe4 dxe4, complete development with e3 and Ne2, then undermine the e4-pawn with f3, opening the f-file for the rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:35:15.754Z"
@@ -45704,7 +45704,7 @@
     "name": "QGA: Classical, 6.Nc3",
     "scid": "D26h",
     "analysis_json": {
-      "description": "The Classical Variation of the Queen's Gambit Accepted is a fundamentally sound and strategic opening. Both sides develop logically, leading to a balanced struggle for central control and initiative. The game frequently revolves around the theme of the Isolated Queen's Pawn (IQP), making it an excellent training ground for understanding this critical pawn structure. This opening is perfect for positional players who enjoy maneuvering, long-term planning, and exploiting subtle structural advantages.",
+      "description": "The Classical Variation of the Queen's Gambit Accepted is a fundamentally sound and strategic opening. Both sides develop logically, leading to a balanced struggle for central control and initiative. The game frequently revolves around the theme of the Isolated Queen's Pawn (IQP), making it an excellent training ground for understanding this critical pawn structure. This opening is perfect for positional players who enjoy manoeuvring, long-term planning, and exploiting subtle structural advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -45745,9 +45745,9 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Complete development, often aiming for a d4-d5 pawn break to open the center. If Black gets an IQP, White's plan is to blockade the d5-pawn, exchange pieces, and exploit the weakness in the endgame.",
-        "Black: Challenge White's center with ...c5. A key plan is to resolve the central tension, often by accepting an IQP on d5 in exchange for active pieces and attacking chances, or by playing ...a6 and ...b5 to expand on the queenside.",
-        "Both sides: Fight for control of the d4-square, which is a key strategic outpost in IQP positions.",
+        "White: Complete development with O-O, Qe2 and Rd1, preparing the d4-d5 break to open the centre, or e3-e4 for more space.",
+        "Black: Develop with ...a6, ...b5 and ...Bb7 to gain queenside space with tempo on the c4-bishop, or resolve the tension with ...cxd4, leaving White an isolated d-pawn to blockade on d5.",
+        "Both sides: In the isolated d-pawn positions, fight for the d5-square: Black wants a blockading piece there, White wants to push d4-d5 to free the pawn.",
         "White: If White gets an IQP, the plan is to use the space advantage and piece activity to launch a kingside attack before the endgame arrives."
       ],
       "version": "1.0",
@@ -131968,7 +131968,7 @@
     "eco": "D02",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Krause Variation is a flexible and strategic response to Black's early ...c5 challenge. White opts for a fianchetto setup, aiming to control the long diagonal and exert positional pressure, while Black seeks active counterplay and a stake in the center. This opening leads to a complex, non-standard middlegame where understanding pawn tension and long-term piece placement is more critical than memorizing sharp tactical lines, making it ideal for strategic players who appreciate nuanced positions.",
+      "description": "The Krause Variation is a flexible and strategic response to Black's early ...c5 challenge. White opts for a fianchetto setup, aiming to control the long diagonal and exert positional pressure, while Black seeks active counterplay and a stake in the centre. This opening leads to a complex, non-standard middlegame where understanding pawn tension and long-term piece placement is more critical than memorising sharp tactical lines, making it ideal for strategic players who appreciate nuanced positions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -132010,8 +132010,8 @@
       ],
       "common_plans": [
         "White: Complete the fianchetto with Bg2 and O-O, play c4 to challenge Black's d5 pawn, and use the g2 bishop to exert long-term pressure on the long diagonal.",
-        "Black: Solidify the center with ...e6, develop pieces actively, and decide whether to resolve the central tension with ...cxd4 or maintain it to build queenside pressure.",
-        "White: Control the e5-square with the f3-knight and prepare to challenge Black's central grip.",
+        "Black: Solidify the centre with ...e6, develop pieces actively, and decide whether to resolve the central tension with ...cxd4 or maintain it to build queenside pressure.",
+        "White: After castling, strike at Black's centre with c4, reaching a Catalan-type position, or take on c5 and aim for e4, so that the g2-bishop bears down on d5.",
         "Black: Seek counterplay by challenging White's d4-pawn and developing the queenside pieces."
       ],
       "version": "1.0",

@@ -55874,7 +55874,7 @@
     "name": "English: Four Knights, 4.e3 Bb4",
     "scid": "A28",
     "analysis_json": {
-      "description": "This variation of the English Four Knights is a highly flexible and strategically rich system. Black's move 4...Bb4 immediately creates tension by pinning the c3 knight, forcing White to address this threat and steering the game into nuanced positional channels. The resulting middlegames often revolve around the classic strategic trade-off of the bishop pair versus a compromised pawn structure, making it ideal for patient, strategic players who excel at long-term planning and understanding subtle positional advantages.",
+      "description": "This variation of the English Four Knights is a flexible and strategically rich system. Black's 4...Bb4 pins the c3-knight and fights for the d5- and e4-squares; White usually answers 5.Qc2, so that ...Bxc3 can be met by Qxc3 without doubled pawns, or 5.Nd5 to challenge the bishop at once. The resulting middlegames often revolve around the classic trade-off of the bishop pair against Black's lead in development and central space, making it ideal for patient, strategic players who excel at long-term planning and understanding subtle positional advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -55915,8 +55915,8 @@
         "Maneuvering warfare"
       ],
       "common_plans": [
-        "White: Play Qc2 to unpin, followed by a3 to question the bishop. If Black plays ...Bxc3, White aims to use the long-term advantage of the bishop pair and central space.",
-        "Black: Decide whether to exchange on c3, creating pawn weaknesses for White, or retreat the bishop. Black will fight for central control, often with a timely ...d5 pawn break, and seek to exploit White's potential structural issues."
+        "White: Play Qc2, so that a capture on c3 can be answered by recapturing with the queen, avoiding doubled pawns, or Nd5 to hit the bishop; a3 then questions it. If Black gives up the bishop on c3, White aims to use the bishop pair and the dark squares in the long run.",
+        "Black: Castle and play ...Re8, often with ...e4 to drive the f3-knight away and gain space. Decide whether to exchange on c3 or keep the bishop, and prepare ...d5 or ...d6 to fight for the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T10:24:02.776Z"
@@ -101153,7 +101153,7 @@
     "name": "Neo-Queen's Indian",
     "scid": "A47",
     "analysis_json": {
-      "description": "The Neo-Queen's Indian is a flexible and solid hypermodern system where both sides fianchetto a bishop. The game revolves around a strategic battle for control of the center and the long diagonals, eschewing early pawn confrontations for a more nuanced maneuvering phase. This opening is perfect for patient, strategic players who enjoy subtle piece play, long-term planning, and understanding the power of fianchettoed pieces.",
+      "description": "The Neo-Queen's Indian is a flexible and solid hypermodern system where both sides fianchetto a bishop. The game revolves around a strategic battle for control of the centre and the long diagonals, eschewing early pawn confrontations for a more nuanced manoeuvring phase. This opening is perfect for patient, strategic players who enjoy subtle piece play, long-term planning, and understanding the power of fianchettoed pieces.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -101194,7 +101194,7 @@
         "Flexibility and Transpositions"
       ],
       "common_plans": [
-        "White: Solidify the center with c4, castle, and prepare the e2-e4 pawn break to seize space.",
+        "White: Solidify the centre with c4, castle, and prepare the e2-e4 pawn break to seize space.",
         "Black: Use the Bb7 to control e4 and pressure White's center, often preparing a ...c5 or ...d5 pawn break.",
         "White: Use the g2-bishop to exert long-term pressure on Black's queenside.",
         "Black: Complete development harmoniously (...e6, ...Be7, ...O-O) and challenge White's central ambitions."
@@ -108299,7 +108299,7 @@
     "name": "Old Indian: Ukrainian, Queenswap",
     "scid": "A53",
     "analysis_json": {
-      "description": "The Old Indian, Ukrainian Queenswap variation leads to an immediate queenless middlegame, fundamentally altering the nature of the struggle. By trading queens on d8, White forces the black king to move, aiming to exploit this slight awkwardness for a long-term initiative. Black, in return, obtains a solid and resilient pawn structure, accepting the challenge of a strategic, maneuvering game. This opening is perfect for patient, positional players who are comfortable in endgames and excel at accumulating small advantages through superior piece coordination and structural understanding.",
+      "description": "The Old Indian, Ukrainian Queenswap variation leads to an immediate queenless middlegame, fundamentally altering the nature of the struggle. By trading queens on d8, White forces the black king to move, aiming to exploit this slight awkwardness for a long-term initiative. Black, in return, obtains a solid and resilient pawn structure, accepting the challenge of a strategic, manoeuvring game. This opening is perfect for patient, positional players who are comfortable in endgames and excel at accumulating small advantages through superior piece coordination and structural understanding.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -108341,8 +108341,8 @@
       "common_plans": [
         "White aims to develop quickly (e.g., Nf3, Bg5, e3, Be2) and often castles long to pressure the d-file and target the exposed black king.",
         "Black focuses on consolidating the position with moves like ...c6 and ...Kc7, untangling pieces, and challenging White's control of the center.",
-        "Both sides maneuver their minor pieces to gain control of key squares and files, often leading to a slow-burning strategic battle.",
-        "White may try to create a passed pawn on the queenside, while Black seeks counterplay by activating the rooks and challenging White's central space."
+        "Both sides: Play revolves around the e5-pawn and the open d-file. White presses with Nf3 and a rook on d1, while Black defends e5 with ...Nbd7 or ...Bd6 and contests the file with a rook once the king steps to e8 or c7.",
+        "White: Aim for a small, lasting edge from the c4-pawn's grip on d5, often with g3 and Bg2; Black seeks counterplay by activating the rooks and eyeing the d4-square for a knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:58:29.934Z"
@@ -160761,10 +160761,10 @@
         "Surprise Weapon"
       ],
       "common_plans": [
-        "White aims for rapid development (Nc3, Bg2, Nf3), using the open e and d-files to create immediate threats against Black's uncastled king.",
+        "White: After 3...exd3 4.Bxd3, develop quickly with Nf3, Nc3 and O-O, using the open d-file, the half-open e-file and the d3-bishop's diagonal towards h7 to create threats against Black's uncastled king.",
         "White seeks to prevent Black from consolidating, often with further sacrifices to maintain the initiative and attack.",
         "Black's primary plan is to accept the material, carefully complete development (e.g., ...Nf6, ...e6, ...Be7), and weather the initial storm.",
-        "Black often looks to return a pawn at an opportune moment to neutralize White's pressure and transition into a favorable endgame."
+        "Black often looks to return a pawn at an opportune moment to neutralise White's pressure and transition into a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:06:00.967Z"

@@ -39160,5 +39160,65 @@
     "verdict": "fixed",
     "contentHash": "3b7c122c29a0ece8",
     "notes": "Plan 3 used 'the semi-open f-file', closed by the f2- and f7-pawns; now long castling after Qd2 or Qd3 and h4 and g4 with the e4-knight. Spelling (Defense, neutralize, maneuvering, center, Maneuver, favorable)."
+  },
+  "r1bqk2r/pp2bppp/2n2n2/2pp4/3P4/5NP1/PP2PPBP/RNBQ1RK1 w kq - 5 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a5f2d6c7210540b5",
+    "notes": "Plan 1 said blockade d5 without saying how the isolani arises; now dxc5 creates it and the knight blockades on d4. Spelling (Defense, Utilize, neutralizing, favorably)."
+  },
+  "rnbqkbnr/ppp1pp1p/3p2p1/8/3P4/5NP1/PPP1PP1P/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "fdb41eb5442cae70",
+    "notes": "Spelling only (maneuvering, center). Plans checked: Bg2, O-O and c4; ...Bg7, ...Nf6 and ...e5 or ...c5 are sound."
+  },
+  "r1b1k1nr/pppp1ppp/2n2q2/1Nb5/4P3/4B3/PPP2PPP/RN1QKB1R b KQkq - 4 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "9c3ce8f6cbac4588",
+    "notes": "Plan 2 offered ...a6 as a defence to the double threat Bxc5 and Nxc7+; now 6...Bxe3 7.fxe3 Qh4+ 8.g3 Qxe4, or ...Bb6/...Kd8 guarding c7. Plan 1 now names both threats. Spelling (Neutralize, center)."
+  },
+  "rn1qkb1r/pppbpppp/5n2/3P4/8/8/PPPPBPPP/RNBQK1NR b KQkq - 4 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "1ad15be17d612bb1",
+    "notes": "Plan 1 sent the bishop to g4 and omitted d4; plan 4 spoke of neutralising a bishop pair neither side has, now ...Nxd5 and rerouting the d7 bishop. Castling written 0-0, spelling (center, maneuvering)."
+  },
+  "rnbqkbnr/ppp1pppp/8/8/2Pp4/5NP1/PP1PPP1P/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "4a4debc4a9e2e88b",
+    "notes": "Plan 2 had d3 'challenging the centre'; now e3 (or d3 then e3) against d4. Spelling (maneuvering, center)."
+  },
+  "rnbqkb1r/pp2pp1p/3p1np1/8/3NPP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a09c9ea6d7993f99",
+    "notes": "Plan 2 missed Black's main task of stopping e5 (6...Nbd7 or 6...Nc6) and the 6...Bg7 7.e5 trap. Spelling (center, maneuvering)."
+  },
+  "r1bq3r/ppppk1pp/2n2n2/2b1p1N1/4P3/1B6/PPPP1PPP/RNBQK2R b KQ - 2 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "5f77a2d996191465",
+    "notes": "Plan 2 told White to neutralise its own g5 knight; plan 1's ...d5 break walks into the b3 bishop; now ...Rf8, ...d6, ...Bg4 against f2 and White castling, d3, Nc3, Nf3."
+  },
+  "rnbq1rk1/ppp1bppp/4pn2/4N3/2pP4/6P1/PP2PPBP/RNBQ1RK1 b - - 5 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "99a434c3f133a341",
+    "notes": "Description said 7.Ne5 forgoes regaining c4, when the knight's point is Nxc4 and opening the g2 diagonal; rewritten around 7...Nc6 8.Bxc6 bxc6 9.Nxc6. Plan 1 recapture via Qc2 replaced. Spelling (Neutralize, center)."
+  },
+  "rnbq1rk1/pp2bppp/2p2n2/3p2B1/3P4/2NBP3/PP2NPPP/R2QK2R b KQ - 4 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "517ab7247fa2a442",
+    "notes": "Plan 2 called ...Ne4 a break and offered ...a6/...b5; now the ...Nbd7-f8 regroup, ...Re8, ...Ne4 and ...c5 against f3-e4. Spelling (maneuvering, center)."
+  },
+  "rnbq1rk1/1pp1bppp/p3pn2/8/2pP4/5NP1/PPQ1PPBP/RNB2RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "needs-research",
+    "contentHash": "5d5ffc3fcdcda30a",
+    "notes": "Description fixed (Black does not aim to keep the pawn long term) and plan 3 (Nbd2-b3) replaced with Bf4/Bg5, Rd1, Nc3; both reviewer-accepted. Plan 4 (Black aims for an endgame where the extra pawn decides) still doubtful; reviewer rejected the replacement (after 8.a4 Bd7 9.Qxc4 Bc6 the bishop blocks ...c5; Black's setup is ...a5 and ...Na6-b4), old text restored."
   }
 }

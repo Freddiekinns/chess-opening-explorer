@@ -5709,7 +5709,7 @@
     "name": "Catalan: Open, Classical Main Line",
     "scid": "E05j",
     "analysis_json": {
-      "description": "The Open Catalan is a sophisticated and strategically rich opening where White temporarily sacrifices a pawn to gain a lead in development and exert long-term positional pressure. By fianchettoing the light-squared bishop, White aims to control the long diagonal, while Black's plan, initiated by ...dxc4 and ...a6, is to hold onto the extra pawn and create queenside counterplay. This opening is perfect for patient, strategic players who enjoy maneuvering, understanding subtle positional nuances, and building pressure over time.",
+      "description": "The Open Catalan is a sophisticated and strategically rich opening where White temporarily sacrifices a pawn to gain a lead in development and exert long-term positional pressure. By fianchettoing the light-squared bishop, White aims to control the long diagonal, while Black's ...a6 prepares ...b5, either to hold the extra pawn for a while or to gain time with ...b5 and ...Bb7 once White regains it. This opening is perfect for patient, strategic players who enjoy manoeuvring, understanding subtle positional nuances, and building pressure over time.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -5752,8 +5752,8 @@
       ],
       "common_plans": [
         "White: Play a4 to prevent or challenge Black's ...b5, aiming to recapture the c4 pawn and exploit the resulting pressure on the queenside and long diagonal.",
-        "Black: Solidify the c4 pawn with ...b5, develop the light-squared bishop to b7, and generate counterplay against White's center or on the queenside.",
-        "White: Maneuver pieces to optimal squares (e.g., Nbd2-b3) to attack Black's queenside pawn structure and support central control.",
+        "Black: Solidify the c4 pawn with ...b5, develop the light-squared bishop to b7, and generate counterplay against White's centre or on the queenside.",
+        "White: After regaining the pawn with Qxc4, build pressure with Bf4 or Bg5, Rd1 and Nc3, keeping the g2 bishop's grip on the long diagonal and the queenside.",
         "Black: Seek timely piece trades to alleviate White's pressure and aim for an endgame where the extra pawn can become a decisive advantage."
       ],
       "version": "1.0",
@@ -6063,7 +6063,7 @@
     "name": "Catalan: Open, Classical, 7.Ne5",
     "scid": "E05g",
     "analysis_json": {
-      "description": "The 7.Ne5 variation of the Open Catalan is an ambitious and principled approach where White immediately challenges for the initiative. Instead of focusing on the quick recapture of the c4-pawn, White places a knight on a dominant central square, creating immediate problems for Black and leveraging the long-term pressure of the fianchettoed bishop. This opening leads to strategically complex and dynamic middlegames, suiting players who enjoy fighting for the initiative and understand dynamic compensation.",
+      "description": "The 7.Ne5 variation of the Open Catalan is an ambitious way to get the c4-pawn back. The knight eyes c4 (Nxc4, or Na3xc4) and clears the long diagonal for the g2 bishop, so Black must deal with it at once, most often with 7...Nc6, which invites Bxc6 bxc6 Nxc6 and leaves Black's queenside pawns broken in return for the bishop pair. This leads to strategically complex and dynamic middlegames, suiting players who enjoy fighting for the initiative and understand dynamic compensation.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -6104,8 +6104,8 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White: Use the Ne5 and Bg2 to create pressure, regain the c4-pawn with advantage (often via Qc2), and control the center.",
-        "Black: Neutralize White's initiative, challenge the Ne5 with moves like ...Nc6, and consolidate the position, often returning the pawn to achieve equality."
+        "White: Regain the c4-pawn quickly (Nxc4, Na3xc4 or Qa4) and use the knight and the g2 bishop to press on Black's queenside along the long diagonal.",
+        "Black: Neutralise White's initiative, challenge the Ne5 with moves like ...Nc6, and consolidate the position, often returning the pawn to achieve equality."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T17:10:27.241Z"

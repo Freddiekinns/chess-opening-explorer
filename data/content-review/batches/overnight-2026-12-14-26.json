@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp2pp1p/2p2np1/3p4/2PP4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+      "name": "Slav: 4.e3 g6",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, maneuvering).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/8/8/1nPP4/8/PP3PPP/RNBQKBNR w KQkq - 1 5",
+      "name": "Scandinavian Defense: Kiel Variation",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, center). Plan 1's Qa4+ checked: it is check, since Black's d-pawn has gone.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NPP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 6",
+      "name": "Sicilian Defense: Najdorf Variation, Amsterdam Variation",
+      "eco": "B93",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said ...e5 fights for control of d5; it concedes d5 and hits d4 and f4. Rewritten accordingly.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppn1ppp/4p3/3pP3/3P4/2P5/PP1N1PPP/R1BQKBNR b KQkq - 0 5",
+      "name": "French: Tarrasch, Closed, 5.c3",
+      "eco": "C05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 ('controlling the c4 square') made concrete: keep d4 protected against ...c5, ...Nc6 and ...Qb6. Spelling (center, Organize, Maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kbnr/pp2pppp/2pq4/8/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 5",
+      "name": "Scandinavian Defense: Schiller-Pytel Variation",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 had White's c4 challenging 'Black's d5-pawn' and creating an isolated pawn for Black, but Black has no d-pawn; now Bf4 or Ne4 gaining time on the d6-queen, or c4 for space. Castling written 0-0. Spelling (Defense, maneuvering, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp1ppp1p/6p1/2p5/2P1P3/5N2/PP1P1PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Sicilian: Hungarian, 3.c4",
+      "eco": "B27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's queenside expansion with a3 and b4 does not fit; now d4 for a Maróczy Bind or a closed Nc3/d3 set-up. Spelling (center, favoring, Maroczy).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/3B4/PPP2PPP/RNBQK2R w KQkq - 2 6",
+      "name": "Sicilian: Kan, 5.Bd3 Qc7",
+      "eco": "B42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 and 4 (c3; knight to c2 to support f4-f5) made concrete: c4 against ...b5 or Qe2 with c3, and the knight to b3 or f3 against ...Bc5 or ...Nc6. Spelling (defense, maneuvering, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2ppp/3p4/2b1p3/4PP2/2P2N2/PP1P2PP/RNBQKB1R b KQkq - 0 4",
+      "name": "King's Gambit Declined: Classical Variation",
+      "eco": "C30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bq1rk1/pp1pppbp/2n2np1/2p5/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 7",
+      "name": "English Opening: Symmetrical Variation, Mecking Variation",
+      "eco": "A39",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, center, utilize).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/pppn1ppp/3p1n2/4p3/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 1 5",
+      "name": "Old Indian Defense: Normal Variation",
+      "eco": "A55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's f2-f4 expansion does not fit with the knight on f3, and plan 2's ...c5/...f5 breaks are not this line's ideas; now Be2, O-O and d4-d5 for White, ...c6, ...Qc7 and a well-timed ...exd4 for Black. Spelling (Defense, maneuvering, Utilize).",
+      "severity": "minor"
+    }
+  ]
+}

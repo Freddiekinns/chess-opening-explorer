@@ -36220,5 +36220,65 @@
     "verdict": "fixed",
     "contentHash": "af0e4a436b547ba6",
     "notes": "Spelling only (center)."
+  },
+  "rnbqkb1r/pp2pp1p/2p2np1/3p4/2PP4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "de95276af2ce45e2",
+    "notes": "Spelling only (center, maneuvering)."
+  },
+  "rnbqkb1r/ppp1pppp/8/8/1nPP4/8/PP3PPP/RNBQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a856a2ff2f3f93a5",
+    "notes": "Spelling only (Defense, center). Plan 1's Qa4+ checked: it is check, since Black's d-pawn has gone."
+  },
+  "rnbqkb1r/1p2pppp/p2p1n2/8/3NPP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "4d1cdd39b83d4933",
+    "notes": "Plan 2 said ...e5 fights for control of d5; it concedes d5 and hits d4 and f4. Rewritten accordingly."
+  },
+  "rnbqkb1r/pppn1ppp/4p3/3pP3/3P4/2P5/PP1N1PPP/R1BQKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "f2ce0258e137eddb",
+    "notes": "Plan 3 ('controlling the c4 square') made concrete: keep d4 protected against ...c5, ...Nc6 and ...Qb6. Spelling (center, Organize, Maneuver)."
+  },
+  "rnb1kbnr/pp2pppp/2pq4/8/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "91a48aaf43a0eb9c",
+    "notes": "Plan 4 had White's c4 challenging 'Black's d5-pawn' and creating an isolated pawn for Black, but Black has no d-pawn; now Bf4 or Ne4 gaining time on the d6-queen, or c4 for space. Castling written 0-0. Spelling (Defense, maneuvering, center)."
+  },
+  "rnbqkbnr/pp1ppp1p/6p1/2p5/2P1P3/5N2/PP1P1PPP/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "1d6b1fabe4b30440",
+    "notes": "Plan 1's queenside expansion with a3 and b4 does not fit; now d4 for a Maróczy Bind or a closed Nc3/d3 set-up. Spelling (center, favoring, Maroczy)."
+  },
+  "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/3B4/PPP2PPP/RNBQK2R w KQkq - 2 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "3b9d52ddb612b9a8",
+    "notes": "Plans 1 and 4 (c3; knight to c2 to support f4-f5) made concrete: c4 against ...b5 or Qe2 with c3, and the knight to b3 or f3 against ...Bc5 or ...Nc6. Spelling (defense, maneuvering, center)."
+  },
+  "rnbqk1nr/ppp2ppp/3p4/2b1p3/4PP2/2P2N2/PP1P2PP/RNBQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "e4bce707007965c3",
+    "notes": "Spelling only (maneuvering, center)."
+  },
+  "r1bq1rk1/pp1pppbp/2n2np1/2p5/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "98540430d6fe95ce",
+    "notes": "Spelling only (maneuvering, center, utilize)."
+  },
+  "r1bqkb1r/pppn1ppp/3p1n2/4p3/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "5800d42b72bb5b7a",
+    "notes": "Plan 1's f2-f4 expansion does not fit with the knight on f3, and plan 2's ...c5/...f5 breaks are not this line's ideas; now Be2, O-O and d4-d5 for White, ...c6, ...Qc7 and a well-timed ...exd4 for Black. Spelling (Defense, maneuvering, Utilize)."
   }
 }

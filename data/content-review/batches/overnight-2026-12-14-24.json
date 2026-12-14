@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "r1bqkbnr/ppp2ppp/2n5/4P3/2Pp4/5NP1/PP2PP1P/RNBQKB1R b KQkq - 0 5",
+      "name": "Queen's Gambit Declined: Albin Countergambit, Fianchetto Variation",
+      "eco": "D09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 (...Ne7 and ...c5 to hold d4, 'kingside attacking chances') made concrete: ...Be6/...Bg4, ...Qd7, queenside castling, ...Bh3 and ...h5-h4, and the knight to g6 via e7 to regain e5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/p1pppppp/1p3n2/8/8/5NP1/PPPPPPBP/RNBQK2R b KQkq - 1 3",
+      "name": "Reti: KIA",
+      "eco": "A05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/3p1n2/8/2N1P3/8/PPPP1PPP/RNBQKB1R b KQkq - 1 4",
+      "name": "Petrov's Defense: Paulsen Attack",
+      "eco": "C42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had Qe2 pinning a knight on e4 that is not there yet, and plan 2 said ...f5 breaks an e-file pin; plans rewritten around 4...Nxe4 5.Qe2 Qe7, d3 and ...d5. Spelling (Defense).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N5/PPP1BPPP/R1BQK1NR b KQkq - 1 4",
+      "name": "Pirc: 4.Be2",
+      "eco": "B07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's queenside expansion with a3 and b4 is not this Classical Pirc's plan; now Nf3, O-O, h3/Be3/Re1 and holding or advancing d4-d5. Spelling (Defense, outmaneuver, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/3p1n2/3Pp3/4P3/5P2/PPP3PP/RNBQKBNR b KQkq - 0 4",
+      "name": "Pirc: 3.f3 e5 4.d5",
+      "eco": "B07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling written 0-0. Spelling (Defense, maneuvering, center, maneuver).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/4pn2/2p3B1/3P4/5N2/PPP1PPPP/RN1QKB1R w KQkq - 0 4",
+      "name": "Torre Attack: 3...c5",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said Bxf6 damages Black's pawns, but ...Qxf6 recaptures with no damage; now c3, Nbd2 and Qc2/Qb3 against ...Qb6 with Bxf6 kept in reserve. Spelling (center, utilize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1bpp1/4pn1p/3p4/2PP3B/2N2N2/PP2PPPP/R2QKB1R w KQ - 2 7",
+      "name": "QGD: 4.Bg5 Be7 5.Nf3 h6 6.Bh4 O-O",
+      "eco": "D53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, maneuvering, maneuver).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/8/2pP4/5NP1/PP2PP1P/RNBQKB1R b KQkq - 0 4",
+      "name": "QGA: 3.Nf3 Nf6 4.g3",
+      "eco": "D23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 regained c4 with Bxc4, which the fianchettoed g2-bishop cannot do; now the queen check on a4 and Qxc4, or Na3 and Nxc4. Spelling (favor, maneuvering, center, neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/1p2pppp/p1p2n2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 0 5",
+      "name": "Slav: Chameleon, 5.e3",
+      "eco": "D15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's 'minority attack with b4' does not fit this structure; now Bd3, O-O, e3-e4, and b3 or c5 against ...b5. Spelling (maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pp1p1ppp/2n1pn2/8/2PN4/2N5/PP2PPPP/R1BQKB1R w KQkq - 0 6",
+      "name": "English Opening: Symmetrical Variation, Anti-Benoni Variation, Spielmann Defense",
+      "eco": "A33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling written 0-0. Spelling (Defense, maneuvering, center).",
+      "severity": "format"
+    }
+  ]
+}

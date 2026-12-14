@@ -38200,5 +38200,65 @@
     "verdict": "fixed",
     "contentHash": "a6d06797fd29410e",
     "notes": "Plan 1 called Bf4 or Bg5 the light-squared bishop; the c1-bishop is dark-squared. Black's plan made concrete (...Nc6, ...Bf5 or ...Bg4, ...Rc8). Spelling (maneuvering, center)."
+  },
+  "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/2NQ4/PPP1PPPP/R1B1KBNR b KQkq - 1 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "fd898967c9f502bc",
+    "notes": "Plan 1 now gives the real point of 3.Qd3: queen and knight back e2-e4, then queenside castling and the pawn storm. Spelling (center)."
+  },
+  "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/2NQ4/PPP1PPPP/R1B1KBNR b KQkq - 3 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c46df325578bb5c8",
+    "notes": "Overview and plan 1 now name the e4 push the queen and knight support, not just a kingside assault."
+  },
+  "r1bq1b1r/ppp1n1pp/4k3/3np3/2B5/2N2Q2/PPPP1PPP/R1B1K2R w KQ - 4 9": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "9ca9b29825f52653",
+    "notes": "Plan 1's O-O and Re1 replaced with the main line idea: d4, Bg5 to remove the e7-knight defending the pinned d5-knight, and castling (often queenside). Spelling (center, maneuver)."
+  },
+  "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/4PN2/PP1N1PPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "afc478aa62a3c01a",
+    "notes": "Plan 1's Nd2-f1-e3 replaced with b3 and Bb2 or Qc2 for e4; Black's 'minority attack' after ...dxc4 replaced with Meran-style ...b5 and ...Bb7. Castling written 0-0 corrected; spelling (favor, maneuvering)."
+  },
+  "rnb1kbnr/ppp3pp/3p1q2/5p2/2NPP3/8/PPP2PPP/RNBQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "76f72ef053eff584",
+    "notes": "Plan 1's c3 and Be3 replaced with Nc3 against the e4-pawn after ...fxe4, the main line. Spelling (center)."
+  },
+  "rnbqkbnr/ppp2ppp/8/3pp3/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "820fac028a311c69",
+    "notes": "Plan 4's 3.Bg2 allows ...e4 hitting the knight; now 3.d3, which stops it. Spelling (center, neutralizing)."
+  },
+  "r1bqkb1r/ppp2ppp/2np1n2/4p3/4P3/P1N2N1P/1PPP1PP1/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "5bf32f94ecd224a6",
+    "notes": "Spelling only (characterized, prioritizes, outmaneuver, center, maneuver)."
+  },
+  "rnbqkbnr/ppppp2p/6p1/5p2/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a27221d40abb4d47",
+    "notes": "Spelling only (Defense, center)."
+  },
+  "r2qkbnr/ppp2ppp/2n5/4P3/2Pp2b1/P4N2/1P2PPPP/RNBQKB1R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "05f80db72f560a1a",
+    "notes": "Overview and both plans had ...Bg4 pinning the f3-knight; the e2-pawn blocks the diagonal to d1, so there is no pin. Rewritten around pressure on f3 as e5's defender, ...Qe7 and ...O-O-O to win the pawn back, and h3 with b4 for White. Reviewer rejected the first rewrite (it kept the pin); fixed and re-reviewed."
+  },
+  "rnbqkb1r/pp2pp1p/2pp1np1/8/3PP3/2N1B3/PPP2PPP/R2QKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "b38b7a2d178a87ab",
+    "notes": "Spelling only (center)."
   }
 }

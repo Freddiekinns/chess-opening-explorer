@@ -641,4 +641,4 @@ independent reviewer before commit; notes per page are in
 | 2026-12-14 06:25 | 2      | 10    | 10 (3 / 5 / 2) / 0 / 0 | 14 / 0; 1 plan reworded for the parser before review | none (batch 2026-12-14-45) |
 | 2026-12-14 06:28 | 2      | 10    | 10 (2 / 5 / 3) / 0 / 0 | 8 / 1; re-review 1 / 0 (fixed and re-accepted); 1 plan reworded for the parser before review | none (batch 2026-12-14-46) |
 | 2026-12-14 06:30 | 2      | 10    | 10 (2 / 5 / 3) / 0 / 0 | 10 / 0 | none (batch 2026-12-14-47) |
-| 2026-12-14 06:34 | 2      | 10    | 10 (5 / 4 / 1) / 0 / 0 | 16 / 1; re-review 1 / 0 (fixed and re-accepted) | none (batch 2026-12-14-48) |
+| 2026-12-14 06:34 | 2      | 10    | 10 (5 / 4 / 1) / 0 / 0 | 16 / 1; re-review 1 / 0 (fixed and re-accepted) | none; `npm run test:all` passed after batch 48 (1,278 Jest, 844 Vitest) (batch 2026-12-14-48) |

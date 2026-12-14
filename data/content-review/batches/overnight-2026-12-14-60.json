@@ -1,0 +1,114 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp2pp1p/2p2p2/8/3P4/5N2/PPP2PPP/R1BQKB1R b KQkq - 1 6",
+      "name": "Caro-Kann: Bronstein-Larsen, 6.Nf3",
+      "eco": "B16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 called the f8-bishop (...Bg7, ...Bh6) light-squared; now the light-squared bishop to f5 or g4 and the dark-squared one to g7 or h6. 'Open g-file' corrected to half-open; 'bishop pair' dropped (both sides still have both bishops). Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pppp2pp/2n5/4pp2/2P5/2N2N2/PP1PPPPP/R1BQKB1R w KQkq - 0 4",
+      "name": "English: Three Knights, 3...f5",
+      "eco": "A27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 sent the queen's bishop to b4 to pin the c3-knight; it is the king's bishop, and the d2-pawn means there is no pin. Now ...Nf6 with ...Bb4 or ...Bc5 and ...e4 against d4. Spelling (Defense, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/ppp2ppp/2np1n2/2b1p3/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 b kq - 1 6",
+      "name": "English: Four Knights, 4.g3 Bc5",
+      "eco": "A29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, center, Maneuver).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/pp2pp1p/2np1np1/8/2PNP3/2N5/PP2BPPP/R1BQK2R b KQkq - 1 7",
+      "name": "Sicilian: Maroczy Bind, 5...Nf6 6.Nc3 d6 7.Be2",
+      "eco": "B36",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 gave a Hedgehog set-up with ...b5, which does not fit the Accelerated Dragon Maróczy; now ...Nxd4, ...Be6 or ...Bd7-c6, ...a5 and ...Nd7-c5. Plan 1 made concrete (Be3, Qd2, Rac1, f3, Bh6). Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/2pp1ppp/p7/np2p3/4P3/1B3N2/PPPP1PPP/RNBQK2R w KQkq - 2 6",
+      "name": "Ruy Lopez: Morphy Defense, Norwegian Variation",
+      "eco": "C70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 gave 6.Ba2 or 6.Bc2, both illegal (own pawns on a2 and c2); now the main reply 6.Bxf7+ Kxf7 7.Nxe5+. Spelling (Defense, center, neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq - 0 3",
+      "name": "Vienna Game: Fyfe Gambit",
+      "eco": "C25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Plan 1 gives 4.Nxd4, which is impossible (no knight reaches d4). A rewrite with 4.Qxd4 was rejected by the reviewer (4...Nxd4 wins the queen), and a short search did not settle the main line after 3...exd4. Spelling converted only (center)."
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/5n2/3Pp3/5P2/2N5/PPPP2PP/R1BQKBNR b KQkq - 0 4",
+      "name": "Vienna Gambit: 3...d5 4.exd5",
+      "eco": "C29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Plan 2 tells White to challenge 'Black's central pawn on d5', but after 4.exd5 that pawn is White's. The reviewer rejected a rewrite (fxe5 is ruled out after ...exf4 or ...e4); the main plans after 4.exd5 need a sourced pass. Spelling converted only (center, neutralize)."
+    },
+    {
+      "fen": "r1bqkb1r/1ppp1ppp/p1n5/4p3/B2Pn3/5N2/PPP2PPP/RNBQ1RK1 b kq - 0 6",
+      "name": "Ruy Lopez: Open",
+      "eco": "C80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had Black consolidating an extra pawn and plan 3 White regaining e5; in the main line material is level after ...b5, ...d5 and dxe5. Both now follow 6...b5 7.Bb3 d5 8.dxe5 Be6 with c3 and Nbd2. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1p2pppp/p1p2n2/3p4/2PP4/2N1P3/PP3PPP/R1BQKBNR w KQkq - 0 5",
+      "name": "Slav: 3.Nc3 Nf6 4.e3 a6",
+      "eco": "D10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/pp2bppp/4pn2/2pp4/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - - 0 7",
+      "name": "Catalan: Closed, 6.O-O c5",
+      "eco": "E06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said dxc5 alone creates an isolated pawn; it takes dxc5 and cxd5. Spelling.",
+      "severity": "minor"
+    }
+  ]
+}

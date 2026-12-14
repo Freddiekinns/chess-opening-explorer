@@ -42111,8 +42111,8 @@
         "Pawn breaks (d4 for White, d5 for Black)"
       ],
       "common_plans": [
-        "White: Castle (O-O), prepare the d2-d4 pawn break to seize central space, maneuver pieces to support the center, and create threats against Black's kingside, often targeting f7.",
-        "Black: Solidify the center with ...d6 or challenge it with ...d5, decide whether to exchange on c3 (creating doubled pawns for White but giving up the bishop pair), and develop pieces to counter White's plans."
+        "White: Castle, support the centre with d3, and consider Nd5 to challenge the b4-bishop or Bg5 to pin the f6-knight against the queen, while the c4-bishop keeps its eye on f7.",
+        "Black: Solidify the centre with ...d6 or challenge it with ...d5, decide whether to exchange on c3 (creating doubled pawns for White but giving up the bishop pair), and develop pieces to counter White's plans."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:28:09.897Z"
@@ -90862,7 +90862,7 @@
       "common_plans": [
         "For Black: Lure White into capturing on e5 and f7, then launch a decisive king hunt with the queen and knights.",
         "For Black: Aim for a quick smothered checkmate pattern if White is greedy.",
-        "For White (Correct Play): Decline the pawn with 4. Nxd4 or 4. O-O, develop normally, and exploit Black's awkward knight on d4 for a lasting positional advantage."
+        "For White (Correct Play): Do not take on e5. 4.Nxd4 exd4 5.O-O or simply 4.O-O, then building the centre with the c- and d-pawns, leaves Black with a misplaced knight (or doubled d-pawns after the exchange) and White with a clear lead in development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:04:33.348Z"
@@ -101574,7 +101574,7 @@
     "name": "Two Knights: Modern, Main Line, 8.Bxc6 bxc6 9.O-O Bc5",
     "scid": "C55r",
     "analysis_json": {
-      "description": "This main line of the Two Knights Defense leads to a sharp and strategically complex middlegame. White accepts a structural advantage by doubling Black's c-pawns, hoping to exploit this weakness long-term. In return, Black gains dynamic compensation through active pieces, notably the bishop on c5 which pressures f2, and control of the open b-file. The game becomes a fascinating battle between White's static pluses and Black's dynamic counterplay, suiting players who thrive in unbalanced, tactical positions and understand how to convert activity into a tangible advantage.",
+      "description": "This main line of the Two Knights Defence leads to a sharp and strategically complex middlegame. White accepts a structural advantage by doubling Black's c-pawns, hoping to exploit this weakness long-term. In return, Black gains dynamic compensation through active pieces, notably the bishop on c5 which pressures f2, and control of the open b-file. The game becomes a fascinating battle between White's static pluses and Black's dynamic counterplay, suiting players who thrive in unbalanced, tactical positions and understand how to convert activity into a tangible advantage.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -101615,8 +101615,8 @@
         "Piece Activity"
       ],
       "common_plans": [
-        "White: Play f3 to solidify the center, followed by Be3 to challenge Black's active bishop. Target the weak c6-pawn with moves like Nb3-a5. Use the space advantage to build a central or kingside attack.",
-        "Black: Develop counterplay on the b-file with ...Rb8. Use the active Bc5 to create threats against f2 and the white king. Challenge White's central pawn on e5 with moves like ...f5. Seek to trade pieces to alleviate pressure and simplify into a favorable endgame."
+        "White: Play f3 to solidify the centre, followed by Be3 to challenge Black's active bishop. Target the weak c6-pawn with moves like Nb3-a5. Use the space advantage to build a central or kingside attack.",
+        "Black: Develop counterplay on the b-file with ...Rb8. Use the active Bc5 to create threats against f2 and the white king. Challenge White's central pawn on e5 with moves like ...f5. Seek to trade pieces to alleviate pressure and simplify into a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:55:40.053Z"
@@ -103484,7 +103484,7 @@
       "icsbot": "Lolli Attack, 2 Knights "
     },
     "analysis_json": {
-      "description": "The Lolli Attack is a fiercely aggressive and tactical line against the Two Knights Defense, serving as a sharp alternative to the main-line Fried Liver. By playing 6. d4, White immediately challenges the center and seeks to open lines to exploit a lead in development against Black's slightly exposed position. This opening is perfect for daring, tactical players who thrive on complexity and fighting for the initiative from the very first moves.",
+      "description": "The Lolli Attack is a fiercely aggressive and tactical line against the Two Knights Defence, serving as a sharp alternative to the main-line Fried Liver. By playing 6. d4, White immediately challenges the centre and seeks to open lines to exploit a lead in development against Black's slightly exposed position. This opening is perfect for daring, tactical players who thrive on complexity and fighting for the initiative from the very first moves.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -103527,10 +103527,10 @@
         "Fighting for the initiative"
       ],
       "common_plans": [
-        "White: Develop rapidly with Nc3 and Be3, castle queenside or kingside, and use the open e-file to attack Black's king. The sacrifice Nxf7 remains a constant threat.",
-        "Black: Solidify the center with ...Be6 or ...c6. Develop pieces to defend the king, often aiming to castle quickly. Counterattack against White's extended pieces and challenge for central control.",
+        "White: After 6...exd4, castle and use the opened e-file with Re1 or Qe2+, often sacrificing on f7 with Nxf7 and following up with Qf3+ to drag Black's king into the centre.",
+        "Black: Take on d4 (6...exd4), then develop with ...Be7 or ...Be6 and castle quickly; returning material to get the king safe is often the best defence.",
         "White: Maintain pressure on the d5-knight and the weak f7-pawn, aiming to overwhelm Black with a swift attack before they can consolidate.",
-        "Black: Seek to trade pieces to relieve the pressure and neutralize White's initiative, transitioning into a more manageable middlegame or endgame."
+        "Black: Seek to trade pieces to relieve the pressure and neutralise White's initiative, transitioning into a more manageable middlegame or endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:04:20.828Z"

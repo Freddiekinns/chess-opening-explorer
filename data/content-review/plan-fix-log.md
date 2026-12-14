@@ -667,4 +667,4 @@ independent reviewer before commit; notes per page are in
 | 2026-12-14 11:31 | 2      | 10    | 10 (2 / 5 / 3) / 0 / 0 | 12 / 0 | none (batch 2026-12-14-71) |
 | 2026-12-14 11:34 | 2      | 10    | 10 (3 / 3 / 4) / 0 / 0 | 8 / 0 | none (batch 2026-12-14-72) |
 | 2026-12-14 11:37 | 2      | 10    | 10 (5 / 1 / 4) / 0 / 0 | 9 / 2; re-review 2 / 0 (fixed and re-accepted) | none (batch 2026-12-14-73) |
-| 2026-12-14 11:40 | 2      | 10    | 10 (4 / 3 / 3) / 0 / 0 | 11 / 0 | none (batch 2026-12-14-74) |
+| 2026-12-14 11:40 | 2      | 10    | 10 (4 / 3 / 3) / 0 / 0 | 11 / 0 | none; `npm run test:all` passed (1,278 Jest, 844 Vitest) (batch 2026-12-14-74) |

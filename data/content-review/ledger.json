@@ -38500,5 +38500,65 @@
     "verdict": "fixed",
     "contentHash": "d31d2f8332af7cd0",
     "notes": "Plan 4 had the e7-knight going to g6 'to challenge the g2-bishop', which it cannot do; now it supports ...d5 or goes to f5 against d4. Spelling (maneuvering, equalize)."
+  },
+  "rnbqkb1r/pppp1ppp/8/4P3/3pn3/5N2/PPP2PPP/RNBQKB1R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a3d47b6f9df05651",
+    "notes": "Plan 4 had Black undermining 'White's d4-pawn', but the d4-pawn is Black's; now ...d5 to support the e4-knight and, after 5.Qxd4 d5 6.exd6 Nxd6, ...Nc6 with tempo. Reviewer rejected a first rewrite (holding the d4-pawn, which 5.Qxd4 wins back at once); fixed and re-accepted. Spelling (center)."
+  },
+  "rnbqk2r/pp2bppp/2p1pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w kq - 0 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "ca1a237bef478cf6",
+    "notes": "Spelling only (defense, maneuvering, center, Maneuver)."
+  },
+  "rnb1kbnQ/ppppq2p/6p1/8/4P3/8/PPPP1PPP/RNB1KB1R b KQq - 0 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "needs-research",
+    "contentHash": "d5ec9044be1ff003",
+    "notes": "After 6.Qxh8 Black is said to be strategically lost, but 6...Nf6 threatening to trap the queen on h8 (with ...Kf7) is a known resource and 6.Qxe7+ is the safe move; the overview and plans need a sourced pass. Spelling converted only (Defense)."
+  },
+  "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/3P2P1/PPP2P1P/RNBQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "67d568e587681e78",
+    "notes": "Spelling only (Defense, maneuvering, memorizing)."
+  },
+  "rnbq1rk1/pp2ppbp/2p2np1/3p4/2PP4/2NBPN2/PP3PPP/R1BQK2R w KQ - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c07518d37551f457",
+    "notes": "Spelling only (maneuvering, outmaneuvering, center)."
+  },
+  "r1bqk1nr/ppp2pbp/2np2p1/3Pp3/2P1P3/2N1B3/PP3PPP/R2QKBNR b KQkq - 0 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "e82b59183868daf0",
+    "notes": "Spelling only (Defense, center, maneuvering)."
+  },
+  "rnbqkb1r/ppp2ppp/4p3/3n4/2B5/2N5/PPPP1PPP/R1BQK1NR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "6b7cb1d3283c7fd4",
+    "notes": "Spelling only (Defense, maneuvering, center)."
+  },
+  "rnbq1rk1/pp2p1bp/2pp1np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "1c7853b463b297f4",
+    "notes": "Spelling only (maneuvering, center)."
+  },
+  "rnbqkb1r/pp1ppp1p/5np1/2p5/3P4/4PN2/PPP2PPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "290a10f62eec4697",
+    "notes": "Spelling only (center, Maneuver)."
+  },
+  "rnbq1rk1/pp2ppbp/2p2np1/3p4/2PP4/2N1PN2/PP2BPPP/R1BQ1RK1 b - - 3 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "47f66c044fb8315d",
+    "notes": "Plan 1 had White trading 'the light-squared bishops' with b3 and Ba3; the c1-bishop is dark-squared and Black's dark-squared bishop is on g7, so Ba3 trades nothing. Now b3 with Bb2 or Qb3, e4 or a4 and b4. Spelling (Gruenfeld kept; Defenses, maneuvering, center)."
   }
 }

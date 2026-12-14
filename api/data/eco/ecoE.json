@@ -7129,7 +7129,7 @@
       "chessGraph": "E06"
     },
     "analysis_json": {
-      "description": "The Closed Catalan is a sophisticated and highly respected opening system where White combines the space-gaining moves of the Queen's Gambit with a kingside fianchetto. The game revolves around the long-term pressure exerted by White's light-squared bishop, leading to a deep, strategic battle focused on positional nuances and subtle maneuvering. This opening is perfect for patient, strategic players who excel at long-term planning and understanding the power of piece potential over immediate threats.",
+      "description": "The Closed Catalan is a sophisticated and highly respected opening system where White combines the space-gaining moves of the Queen's Gambit with a kingside fianchetto. The game revolves around the long-term pressure exerted by White's light-squared bishop, leading to a deep, strategic battle focused on positional nuances and subtle manoeuvring. This opening is perfect for patient, strategic players who excel at long-term planning and understanding the power of piece potential over immediate threats.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -7174,9 +7174,9 @@
       ],
       "common_plans": [
         "White: Complete development (Nf3, O-O), exert pressure on the long diagonal, and prepare queenside expansion with Rb1 and b4, or a central break with e4.",
-        "Black: Solidify the position with ...O-O and ...Nbd7, prepare a counter-break in the center (e.g., ...c5), and challenge White's control of the queenside.",
-        "White: Maneuver the queen's knight (e.g., Nbd2-f1-e3) to support the center and prepare for action on either flank.",
-        "Black: Seek to trade off White's powerful Catalan bishop or neutralize its influence by controlling the long diagonal."
+        "Black: Castle and play ...Nbd7 and ...c6, or take on c4 with ...dxc4 and either hold the pawn with ...b5 or free the position with ...c5.",
+        "White: Develop the queen's knight to d2 or c3 and the queen to c2, keeping e4 in reserve as a central break.",
+        "Black: Seek to trade off White's powerful Catalan bishop or neutralise its influence by controlling the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T22:48:31.502Z"
@@ -35419,8 +35419,8 @@
         "Pressure on the d4-pawn"
       ],
       "common_plans": [
-        "White: Resolve central tension with d4-d5 to gain space, or play against Black's structural weaknesses after an exchange on d4.",
-        "Black: Maintain pressure on d4, often preparing ...dxc4 followed by ...b5 to challenge for the center, or adopting a solid Hedgehog setup.",
+        "White: Fianchetto with g3, the main line, take back on d4 with the knight and use the long diagonal; d5 is the space-gaining alternative.",
+        "Black: Exchange with ...cxd4 and, after White recaptures with the knight, castle and strike with ...d5, using the pin on the c3-knight to free the position.",
         "Both sides: Fight for control of the critical d5-square, which often determines the strategic direction of the game."
       ],
       "version": "1.0",
@@ -105605,7 +105605,7 @@
       "icsbot": "Kasparov-Petrosian Variation, QID "
     },
     "analysis_json": {
-      "description": "The Kasparov-Petrosian Variation is a sophisticated and highly strategic system against the Queen's Indian Defense. White's subtle 5. a3 is a prophylactic move that prevents the annoying ...Bb4 pin, thereby preparing to seize the center with e2-e4 without disruption. This opening leads to a complex, strategic battle revolving around central control and long-term planning, making it ideal for advanced players who appreciate nuanced positional struggles and deep preparation.",
+      "description": "The Kasparov-Petrosian Variation is a sophisticated and highly strategic system against the Queen's Indian Defence. White's subtle 5. a3 is a prophylactic move that prevents the annoying ...Bb4 pin, thereby preparing to seize the centre with e2-e4 without disruption. This opening leads to a complex, strategic battle revolving around central control and long-term planning, making it ideal for advanced players who appreciate nuanced positional struggles and deep preparation.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -105646,10 +105646,10 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White: Prepare and execute the e2-e4 pawn push to gain a space advantage in the center, often supported by Qc2.",
+        "White: Prepare and execute the e2-e4 pawn push to gain a space advantage in the centre, often supported by Qc2.",
         "Black: Challenge White's central ambitions with the ...d7-d5 pawn break, transposing to a complex Queen's Gambit Declined-style structure.",
-        "White: Expand on the queenside with b2-b4 to restrict Black's fianchettoed bishop and create threats.",
-        "Black: Utilize the long diagonal for the b7-bishop to exert pressure on White's e4-pawn and queenside."
+        "White: After 5...d5 6.cxd5, Black's recapture shapes the game: a knight recapture invites Qc2 or e3 and a later e4, while the pawn recapture gives a Queen's Gambit Declined structure in which Bg5 and e3 are natural.",
+        "Black: Use the b7-bishop on the long diagonal to watch the e4-square and make White's central push harder."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:20:28.243Z"

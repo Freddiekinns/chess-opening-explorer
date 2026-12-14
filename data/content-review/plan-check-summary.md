@@ -1,10 +1,10 @@
 # Plan reference check
 
-43 references on 36 of 12377 pages fail the check and show as plain text.
+50 references on 40 of 12377 pages fail the check and show as plain text.
 
 - Plans: 41062, of which 4888 name no move, route, square or piece
-- References by kind: {"move":65713,"square":18403,"piece":18639,"route":9186}
-- References by result: {"now":81913,"on-board":17690,"later":12295,"invalid":43}
+- References by kind: {"move":65764,"square":18419,"piece":18639,"route":9188}
+- References by result: {"now":81969,"on-board":17689,"later":12302,"invalid":50}
 
 ## Most viewed flagged pages (views from 2026-12-02.json)
 
@@ -28,6 +28,8 @@
   - `Re1`: No piece can play Re1 here, now or after the plan's earlier moves
 - **A52 Budapest: Rubinstein, Main Line, 6.Nbd2 Qe7 7.e3** (0 views)
   - `...O-O-O`: No piece can play O-O-O here, now or after the plan's earlier moves
+- **B06 Modern: Pseudo-Austrian Attack** (0 views)
+  - `f3`: No piece can play f3 here, now or after the plan's earlier moves
 - **B30 Sicilian Defense: Nyezhmetdinov-Rossolimo Attack: 3...a6?!** (0 views)
   - `d5`: No piece can play d5 here, now or after the plan's earlier moves
 - **B44 Sicilian, Taimanov, Szen, 7.N1c3 a6** (0 views)
@@ -40,6 +42,8 @@
   - `d5`: No piece can play d5 here, now or after the plan's earlier moves
 - **B57 Sicilian: Sozin, Benko, 7.Nb3** (0 views)
   - `c1-d3`: One step of c1-d3 can't be played here
+- **B71 Sicilian Defense: Dragon Variation, Levenfish Variation** (0 views)
+  - `e4-e5`: One step of e4-e5 can't be played here
 - **C02 French Defense: Advance Variation, Paulsen Attack** (0 views)
   - `...b5-b4`: One step of ...b5-b4 can't be played here
 - **C07 French Defense: Tarrasch Variation, Open System, Shaposhnikov Gambit** (0 views)
@@ -69,7 +73,3 @@
   - `dxc4`: No piece can play dxc4 here, now or after the plan's earlier moves
 - **D35 QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 Ne4** (0 views)
   - `e4`: No piece can play e4 here, now or after the plan's earlier moves
-- **D41 QGD: Semi-Tarrasch, 6.e4, Main Line** (0 views)
-  - `c5`: No piece can play c5 here, now or after the plan's earlier moves
-- **D76 Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.e3 e5** (0 views)
-  - `c4-c5`: One step of c4-c5 can't be played here

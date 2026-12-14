@@ -39170,8 +39170,8 @@
   "rnbqkbnr/ppp1pp1p/3p2p1/8/3P4/5NP1/PPP1PP1P/RNBQKB1R b KQkq - 0 3": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "fdb41eb5442cae70",
-    "notes": "Spelling only (maneuvering, center). Plans checked: Bg2, O-O and c4; ...Bg7, ...Nf6 and ...e5 or ...c5 are sound."
+    "contentHash": "e887aeef4be709eb",
+    "notes": "Spelling only (maneuvering, center, memorizing). Plans checked: Bg2, O-O and c4; ...Bg7, ...Nf6 and ...e5 or ...c5 are sound."
   },
   "r1b1k1nr/pppp1ppp/2n2q2/1Nb5/4P3/4B3/PPP2PPP/RN1QKB1R b KQkq - 4 6": {
     "reviewedAt": "2026-12-14",
@@ -39280,5 +39280,65 @@
     "verdict": "fixed",
     "contentHash": "93e081fed7d84f0f",
     "notes": "Plan 1's 'f-pawn push' and plan 2's 'neutralise the bishop with ...Ngf6 and ...e6' replaced with the main line ideas: Ng5 and Qe2 against f7 and e6, ...Nb6 and ...c5. Spelling (center)."
+  },
+  "rnbqkb1r/ppp1pp1p/6p1/3p2B1/2PPn3/2N5/PP2PPPP/R2QKBNR w KQkq - 2 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "2fc151177774884b",
+    "notes": "Plan 1 missed Black's main idea after 5.Bh4 Nxc3 6.bxc3, taking on c4 and playing ...c5; plan 2 now covers both 5.Bh4 and 5.Nxe4 dxe4 6.Qd2. Reviewer rejected a first wording that had Black targeting its own e4-pawn; fixed and re-accepted. Spelling (center)."
+  },
+  "rnbqk2r/ppp2ppp/5n2/8/1bBP4/2N5/PP3PPP/R1BQK1NR w KQkq - 3 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "1b6ca52dbda1c92d",
+    "notes": "Overview and plan 3 called the structure symmetrical; after 4.Bxc4 exd4 5.exd4 White has an isolated d-pawn, now described with the blockade on d5. Spelling (center)."
+  },
+  "r1bq1rk1/pppnppbp/3p1np1/6B1/2PP4/2N1PN2/PP2BPPP/R2QK2R b KQ - 2 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "2ebd86a2b2108936",
+    "notes": "Spelling only (Defense, maneuvering, center). Plans checked: d4-d5, ...e5 after ...Re8, ...c5 are sound."
+  },
+  "rnbq1rk1/pp2bppp/2p1pn2/3p4/2P5/1P3NP1/PB1PPPBP/RN1Q1RK1 b - - 4 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c5f5e4e8a47bb764",
+    "notes": "Spelling only (favor, maneuvering, center). Plans checked: d4, b4-b5, ...Nbd7 and ...b5 or ...e5 are sound."
+  },
+  "rnbq1rk1/pp2bppp/2p1pn2/3p4/2P5/1P3NP1/PB1PPPBP/RN1Q1RK1 b - - 1 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "7881260d03e7b9ce",
+    "notes": "Overview called Black's c6-d5-e6 set-up a Stonewall, though ...f5 is not played; plan 2's ...Qe8 before ...e5 replaced with ...Nbd7, ...b6, ...Bb7 and ...c5 or ...e5. Spelling (center, Neutralize, neutralize, maneuvering)."
+  },
+  "rnb1kbnr/ppqppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "5dfb75ada39b1a04",
+    "notes": "Spelling only (outmaneuver, center). Plans checked: ...a6, ...e6, ...Nf6 into Kan or Taimanov set-ups, and c4 Maroczy after d4."
+  },
+  "r1bqkbnr/pppp1ppp/6n1/8/4PP2/8/PPP3PP/RNBQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "d951ad73f25223b3",
+    "notes": "Plan 1 used g4-g5 to dislodge the g6-knight, which g5 does not attack; now f4-f5. Spelling (center)."
+  },
+  "r1bq1rk1/pp1nbppp/2p2n2/3p2B1/3P4/2NBP3/PPQ2PPP/R3K1NR w KQ - 3 9": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "09951aeb54fe295c",
+    "notes": "Plan 4 had ...b6 and ...Ba6 or ...Bb7 for the light-squared bishop, which weakens c6 in the Carlsbad; now the ...Re8, ...Nf8-e6/g6 regroup and the bishop to g4 or e6. Spelling (neutralizing, Neutralize)."
+  },
+  "r1bq1rk1/ppp1ppbp/n2p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 4 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "9d2601c4a29168d1",
+    "notes": "Overview and plan 1 built the line around ...c5 with ...Rb8; the main follow-up to 6...Na6 is ...e5, with the knight going to c5 after d4-d5. Spelling (Defense, analyzed, maneuvering)."
+  },
+  "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N3P1/PPP2P1P/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "ca975695f98d3995",
+    "notes": "Overview called 6.Bg5 the Poisoned Pawn (that arises after 6...e6 7.f4 Qb6); plan 3 rerouted the c3-knight to e2, now the d4-knight to e2 or b3 after ...e5. Spelling (maneuvering, center)."
   }
 }

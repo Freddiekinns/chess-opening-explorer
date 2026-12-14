@@ -36580,5 +36580,65 @@
     "verdict": "fixed",
     "contentHash": "9bffc236d8ac70d2",
     "notes": "Plan 1 proposed a minority attack to create a weakness on c6, where Black has no pawn; now e3 with Qb3 against b7 or Bb5/Qa4 against the c6-knight, Ne5, Rc1. Plan 2 said ...e6 controls e4; now development with ...Bb4/...Bd6 and the c-file. Plan 3 made concrete. Spelling (maneuvering, center)."
+  },
+  "r2qkb1r/pp2pppp/2n2n2/3p1b2/3P1B2/2N2N2/PP2PPPP/R2QKB1R w KQkq - 4 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "43dfb022512a5b46",
+    "notes": "Plan 1 proposed a minority attack to create a weakness on c6, where Black has no pawn; now e3 with Qb3 against b7 or Bb5/Qa4 against the c6-knight, Ne5, Rc1. Plan 4 'targeting White's e2-pawn' now the c-file, ...Na5/...Bb4 against Qb3 and ...a6/...b5. Spelling (maneuvering, Neutralize, Maneuver)."
+  },
+  "rnbq1rk1/ppp1ppbp/6p1/8/3PP3/2P2N2/P4PPP/R1BQKB1R w KQ - 3 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "3d6484698b93f332",
+    "notes": "Plan 3 had White controlling the c-file (White's c3-pawn closes it) against a 'weak c7 pawn'; now Rb1 on the half-open b-file against b7 and cxd4 recaptures. Plan 1 (e5, kingside attack) now Be3, Be2, O-O, Rc1/Qd2 and d4-d5 against a knight on c6. Spelling (center)."
+  },
+  "r1bqk1nr/pppp1ppp/2n5/2b1p3/4P3/2N3P1/PPPP1P1P/R1BQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "9a3cfeaac667cac7",
+    "notes": "Plan 1 suggested queenside expansion with a4; now Bg2, d3, Nge2 and the f2-f4 break once Na4 or Be3 has dealt with the c5-bishop (reviewer rejected a first draft that ignored the pin on f2 after castling). Spelling (favor, setup, maneuvering, center)."
+  },
+  "rnbqkbnr/ppp1pppp/8/8/3Pp3/4B3/PPP2PPP/RN1QKBNR b KQkq - 1 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "968802f33772bfbd",
+    "notes": "Overview said 3.Be3 prepares to recapture on e4 with the bishop, which it cannot; plan 1 spoke of an open e-file. Now f3 to gambit the pawn and open the f-file, or Nc3/Nd2 to win it back (reviewer could not confirm a first draft's Qd2/O-O-O plan; reworded and re-accepted). Spelling (center, neutralize, equalize)."
+  },
+  "rnbqkb1r/ppppp1pp/5n2/5p2/2P5/6P1/PP1PPP1P/RNBQKBNR w KQkq - 1 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c0a4e7b4a7b29f2a",
+    "notes": "Spelling only (Defense, center, memorizing, setup)."
+  },
+  "rnbqkb1r/ppppp1pp/5n2/5p2/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 2 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "f0d7cedfb81e6694",
+    "notes": "Spelling only (center, maneuvering, setup)."
+  },
+  "rnbqkbnr/ppp1p1pp/3p4/5p2/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "f6e02fff51e24377",
+    "notes": "Plan 2 called the f-pawn a 'hook'; now a spearhead with the queen via e8 to h5 or g6. Plan 3 said controlling e4 prevents Black's central break (...e5); now Nc3, a g2-bishop and the e2-e4 advance against f5. Spelling (Defense, maneuvering, center)."
+  },
+  "rnbqk2r/pppp2pp/4pn2/5p2/1bPP4/2N1P3/PP3PPP/R1BQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "05b654f184889e78",
+    "notes": "Plan 3 had ...Ba6 'challenging White's control of the long diagonal'; now ...Ba6 against c4 or ...Bb7 for e4. Castling written 0-0 in plan 4. Spelling (Defense, maneuvering, center)."
+  },
+  "r1bqk2r/pp2ppbp/2np1np1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "345b0b41323c326d",
+    "notes": "Plan 2 gave a ...d6-d5 break; now ...e5 or ...Bd7 and ...Rb8 with ...a6/...b5. Spelling (maneuvering, center, maneuver)."
+  },
+  "rnbqkbnr/pp4pp/2p1p3/3p1p2/2PP4/2N1P3/PP3PPP/R1BQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "ac5047fab09de4bd",
+    "notes": "Plan 1 now adds the knight on e4 and the bishop's route via d7 and e8 to h5. Castling written 0-0 in plans 1 and 2. Spelling (center, maneuvering, setup, Maneuver)."
   }
 }

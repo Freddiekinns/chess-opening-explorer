@@ -2149,7 +2149,7 @@
       "icsbot": "Diemer-Rosenberg Attack, BDG "
     },
     "analysis_json": {
-      "description": "The Diemer-Rosenberg Attack is a less common but intriguing variation of the Blackmar-Diemer Gambit. By playing 3. Be3, White opts for a more solid and developmental approach, preparing to recapture on e4 with the bishop while controlling key central squares. This line still leads to sharp, open positions where White seeks rapid development and attacking chances, making it suitable for aggressive players who enjoy fighting for the initiative from the very beginning.",
+      "description": "The Diemer-Rosenberg Attack is a less common but intriguing variation of the Blackmar-Diemer Gambit. By playing 3. Be3, White develops the dark-squared bishop and supports d4 before deciding what to do about the e4-pawn: f3 offers it in true gambit style to open the f-file, while Nc3 or Nd2 tries to win it back. This line still leads to sharp, open positions where White seeks rapid development and attacking chances, making it suitable for aggressive players who enjoy fighting for the initiative from the very beginning.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -2190,8 +2190,8 @@
         "Initiative"
       ],
       "common_plans": [
-        "For White, the plan is to recapture on e4, complete development with Nc3, Nf3, and O-O, and use the open e-file to launch an attack against Black's king.",
-        "For Black, a common strategy is to solidify the position with ...Nf6 and ...e6, challenge White's center with a ...c5 pawn break, and neutralize White's initiative while completing development.",
+        "For White, the plan is to win the e4-pawn back with Nc3 or Nd2, or to open the f-file with f3 and use the lead in development against Black's king, with the knights, Bd3 and castling following quickly.",
+        "For Black, a common strategy is to solidify the position with ...Nf6 and ...e6, challenge White's centre with a ...c5 pawn break, and neutralise White's initiative while completing development.",
         "White aims to use active pieces to create threats before Black can consolidate their extra pawn.",
         "Black may return the pawn at an opportune moment to equalize the position and transition into a more stable middlegame."
       ],
@@ -28027,7 +28027,7 @@
       "icsbot": "Symmetrical Line, Slav; D14 "
     },
     "analysis_json": {
-      "description": "The Slav Exchange Variation with 6.Bf4 Bf5 leads to one of the most symmetrical and seemingly quiet positions in all of chess. However, this tranquility is deceptive, as both sides engage in a deep strategic battle for subtle advantages. The game revolves around piece maneuvering, control of key squares, and understanding the nuances of the pawn structure, making it ideal for patient, positional players who excel at long-term planning and endgame technique.",
+      "description": "The Slav Exchange Variation with 6.Bf4 Bf5 leads to one of the most symmetrical and seemingly quiet positions in all of chess. However, this tranquility is deceptive, as both sides engage in a deep strategic battle for subtle advantages. The game revolves around piece manoeuvring, control of key squares, and understanding the nuances of the pawn structure, making it ideal for patient, positional players who excel at long-term planning and endgame technique.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -28069,10 +28069,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Initiate a queenside minority attack with the b-pawn (b4-b5) to create a weakness on c6.",
-        "Black: Neutralize White's pressure, complete development with ...e6, ...Be7, and seek to trade pieces to reach an equal endgame.",
-        "White: Maneuver pieces to control the e5-square, potentially using it as an outpost for a knight.",
-        "Black: Challenge White's space advantage and look for opportunities to break the symmetry, often by targeting White's e2-pawn or preparing a central pawn break."
+        "White: After e3, use the absence of Black's light-squared bishop from c8 to press on the queenside, with Qb3 against b7 or Bb5 and Qa4 against the c6-knight, while Ne5 and Rc1 add to the pressure.",
+        "Black: Neutralise White's pressure, complete development with ...e6, ...Be7, and seek to trade pieces to reach an equal endgame.",
+        "White: Manoeuvre pieces to control the e5-square, potentially using it as an outpost for a knight.",
+        "Black: Contest the open c-file with ...Rc8, meet the queen's arrival on b3 with ...Na5 or ...Bb4, and look to break the symmetry with ...a6 and ...b5 on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:00:58.002Z"
@@ -117670,7 +117670,7 @@
     "name": "Gruenfeld: Modern Exchange, 7...O-O",
     "scid": "D85i",
     "analysis_json": {
-      "description": "The Modern Exchange Gruenfeld is a battleground of opposing strategic ideas, where White's formidable pawn center is pitted against Black's dynamic flank pressure. Black aims to systematically undermine White's central control with the powerful g7-bishop and a timely ...c5 pawn break, leading to sharp, complex, and often asymmetrical positions. This opening is perfect for ambitious, tactical players who thrive on initiative, are well-prepared theoretically, and enjoy fighting for a win with the Black pieces.",
+      "description": "The Modern Exchange Gruenfeld is a battleground of opposing strategic ideas, where White's formidable pawn centre is pitted against Black's dynamic flank pressure. Black aims to systematically undermine White's central control with the powerful g7-bishop and a timely ...c5 pawn break, leading to sharp, complex, and often asymmetrical positions. This opening is perfect for ambitious, tactical players who thrive on initiative, are well-prepared theoretically, and enjoy fighting for a win with the Black pieces.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -117713,9 +117713,9 @@
         "Converting a Space Advantage"
       ],
       "common_plans": [
-        "White: Advance the central pawns (e5, d5) to cramp Black and launch a kingside attack, often supported by Be3, Qd2, and O-O.",
+        "White: Hold the big centre with Be3, Be2, O-O and Rc1 or Qd2, and push d4-d5 when it gains space with tempo against a knight on c6.",
         "Black: Execute the ...c5 pawn break to challenge White's d4 pawn, open lines, and activate pieces.",
-        "White: Control the c-file and pressure Black's queenside, especially the weak c7 pawn.",
+        "White: Use the half-open b-file with Rb1 against b7, and if Black exchanges on d4, recapture with the c-pawn to keep two strong central pawns that may later produce a passed d-pawn.",
         "Black: Gang up on the d4-pawn with pieces like ...Nc6, ...Qa5, and ...Rc8 to create a critical weakness."
       ],
       "version": "1.0",

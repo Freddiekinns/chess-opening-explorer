@@ -9768,7 +9768,7 @@
     "name": "French: Tarrasch, Closed, 4...Ne4 5.Nxe4",
     "scid": "C05c",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch leads to a highly strategic and unbalanced struggle. By playing the provocative 4...Ne4, Black immediately challenges White's central control, aiming to create a unique pawn structure where their 'bad' French bishop is liberated. The resulting positions are less about sharp tactics and more about long-term plans, focusing on control of key squares and the exploitation of structural nuances. This line is perfect for strategic players who enjoy non-standard middlegames and are comfortable navigating complex, imbalanced positions.",
+      "description": "This line of the French Tarrasch sees Black answer 4.e5 with the active 4...Ne4, offering a knight trade on e4. After 5.Nxe4 dxe4 Black has given up the d5 strongpoint and gets an advanced pawn on e4 that cramps White's kingside development but can become a target, while White keeps the e5-pawn and more space. The play is strategic rather than sharp, revolving around whether White can win or undermine the e4-pawn before Black's ...c5 counter against d4 takes effect. It suits players who enjoy non-standard French structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -9810,8 +9810,8 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White: Support the e5 pawn with moves like Bd3, c3, and Ne2. Prepare the f2-f4 pawn break to open the f-file for an attack. Control the d4 square and restrict Black's counterplay on the queenside.",
-        "Black: Undermine White's center with the ...c7-c5 pawn break. Develop the 'good' light-squared bishop, often to b7 via ...b6. Exert pressure on the d4 square and prepare the ...f7-f6 break to dismantle White's central clamp."
+        "White: After 5...dxe4, play c3 to hold d4 and bring the king's knight round via e2 to g3 to attack Black's advanced pawn, keeping the e5-pawn as a kingside space-gainer.",
+        "Black: Recapture with 5...dxe4, then hit the d4-pawn with ...c5, ...Nc6 and ...Qb6, and keep the advanced pawn protected until it can be exchanged or traded for White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:15:41.838Z"
@@ -56936,7 +56936,7 @@
     "name": "KGA: Scandinavian, Modern, 5.Nc3",
     "scid": "C36",
     "analysis_json": {
-      "description": "This is a modern and highly respected response to the King's Gambit, where Black immediately challenges White's central control instead of clinging to the gambit pawn. The resulting positions are dynamic and strategic, focusing on rapid development and the fight for the initiative. This opening is ideal for players who want to meet an aggressive gambit with sound, active play, aiming to neutralize White's attack and create their own counter-chances.",
+      "description": "This is a modern and highly respected response to the King's Gambit, where Black immediately challenges White's central control instead of clinging to the gambit pawn. The resulting positions are dynamic and strategic, focusing on rapid development and the fight for the initiative. This opening is ideal for players who want to meet an aggressive gambit with sound, active play, aiming to neutralise White's attack and create their own counter-chances.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -56979,9 +56979,9 @@
       ],
       "common_plans": [
         "White aims to recapture the f4-pawn, often with the bishop, complete development with Bc4 and O-O, and use the open f-file for pressure.",
-        "Black typically plays ...Nxd5, followed by developing pieces actively (...Be7, ...c5, ...0-0) to neutralize White's initiative and create counterplay.",
+        "Black typically plays ...Nxd5, followed by developing pieces actively (...Be7, ...c5, ...O-O) to neutralise White's initiative and create counterplay.",
         "White seeks to exploit their lead in development and central space to create threats against the black king.",
-        "Black looks to simplify into a favorable endgame, often leveraging a sounder pawn structure after the central tension resolves."
+        "Black looks to simplify into a favourable endgame, often leveraging a sounder pawn structure after the central tension resolves."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:39:17.645Z"
@@ -163518,10 +163518,10 @@
         "King Hunt"
       ],
       "common_plans": [
-        "For Black: Use the bishop pair and open lines to create threats against White's king, often by castling queenside to intensify the attack.",
-        "For White: Consolidate the position, secure the king (usually by castling short), and aim to trade pieces to simplify into a winning endgame with the extra pawn.",
-        "For Black: Maintain the initiative at all costs, developing pieces rapidly to exploit White's slightly exposed king and prevent them from organizing their forces.",
-        "For White: Challenge Black's central control and use the extra pawn as a long-term trump card once the immediate threats are neutralized."
+        "For Black: Use the bishop pair, the lead in development and the queen's pressure on g2 along the long diagonal to keep White on the defensive, chasing the g5-knight with ...h6 and developing quickly with ...Bb7 and ...Bc5 or ...Bd6.",
+        "For White: Deal with the threat to g2 first (Qf3 or O-O), secure the king, and trade pieces to head for an endgame where the extra pawn counts.",
+        "For Black: Maintain the initiative at all costs, developing pieces rapidly to exploit White's slightly exposed king and prevent them from organising their forces.",
+        "For White: Challenge Black's central control and use the extra pawn as a long-term trump card once the immediate threats are neutralised."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:55:02.859Z"

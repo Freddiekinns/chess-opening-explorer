@@ -36880,5 +36880,65 @@
     "verdict": "fixed",
     "contentHash": "4428ca0874f8660d",
     "notes": "Plan 2 routed the queen 'Qd2-h6' through the e3-bishop; now Qd2, O-O-O and Bh6 to trade the g7-bishop. Plan 3 adds ...Na5 against the b3-bishop and the a-pawn push. Spelling (Defense, setup, defense); a converter error 'vigourous' caught by the reviewer and corrected."
+  },
+  "r1bq1rk1/pppnbppp/3p1n2/4p3/2BPP3/2N2N2/PPP2PPP/R1BQ1RK1 w - - 7 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "35493c27703722be",
+    "notes": "Plan 1 asked for an f2-f4 break with the knight on f3 and a rook lift via e3; now Re1, h3, a4 against ...b5, the bishop to a2 or b3 and the d6 target after ...exd4. Spelling (defense, maneuvering, favorable, center, Maneuver)."
+  },
+  "rnbqkb1r/pp1ppppp/2p2n2/8/2P1P3/2N5/PP1P1PPP/R1BQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "02a3b16cc69fa8b6",
+    "notes": "Spelling only (center, Defense)."
+  },
+  "rnbqkb1r/p1pppppp/1p3n2/8/3P4/4PN2/PPP2PPP/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "6501df8036280a2c",
+    "notes": "Plan 3 had Black advancing the a- and c-pawns against a weakness on c4; now the b7-bishop's grip on e4 with ...Ne4 and ...f5, or ...c5. Spelling (defense, center, maneuvering)."
+  },
+  "r2qkb1r/pp3ppp/2n1pn2/3p1b2/3P1B2/2N1PN2/PP3PPP/R2QKB1R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "41f41205eb1bf0e8",
+    "notes": "Plan 1 proposed a minority attack to create a weakness on d5, which the e6-pawn supports; now Qb3 against b7, or Bb5 and Qa4 against the c6-knight, with Rc1 on the open c-file. Spelling (center, maneuvering, maneuver, neutralize)."
+  },
+  "rnbqkbnr/pppp1p1p/8/8/3PPpp1/5N2/PPP3PP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "344782054843d4ea",
+    "notes": "Plan 1 called 5.Ne5 the main move; the Rosentreter is 5.Bxf4 gxf3 6.Qxf3, with 5.Ne5 Qh4+ 6.g3 the alternative. Overview now says White gives up the knight for development and the f-file. Spelling (center)."
+  },
+  "rnbqkbnr/ppp2ppp/8/4P3/2Pp4/P7/1P2PPPP/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "40ee23221b2ea2c2",
+    "notes": "Overview said 4.a3 prevents 'the ...Bb4 pin'; it rules out the check ...Bb4+. Castling written 0-0 in plan 1; spelling (realize, center)."
+  },
+  "r1bq1rk1/pp1pppbp/2n2np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1RK1 b - - 7 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "3257e8d9e1c7512c",
+    "notes": "Spelling only (setup, maneuvering, center, equalize, utilize)."
+  },
+  "r1bqk2r/ppppbppp/2n2n2/1B2p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 6 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "9016c8453ed840a4",
+    "notes": "Plan 4 rerouted 'the b8-knight via d7', but Black's queen's knight is on c6; now ...d6 with a well-timed exchange on d4, or ...Re8 and ...Bf8 (reviewer could not confirm a draft's ...Nb8-d7 manoeuvre; reworded and re-accepted). Spelling (Defense, maneuver, center, equalizing)."
+  },
+  "rnbqk2r/pp3pbp/3p1np1/2pP4/4PP2/2N5/PP4PP/R1BQKBNR w KQkq - 1 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "5acd6ea195ac5043",
+    "notes": "Plan 4 rerouted 'the f6 knight' via d7-b6 or a6, which are the queen's knight's routes; now ...Nbd7-b6 or ...Na6 towards c7. Overview now names the e4-e5 break. Spelling (Defense, center)."
+  },
+  "r1bq1rk1/pp2bppp/2n1pn2/2pp4/4P3/3P1NP1/PPPN1PBP/R1BQR1K1 b - - 2 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "79fc69f46e911d74",
+    "notes": "Plan 1 routed a knight 'Nfd2-f1-g3' with the other knight already on d2; plan 2 proposed f2-f4 with the knight on f3; plan 3 started a ...c5-c4 'break'. Now e5 with Nd2-f1 to h2 or e3, h4, Bf4 and Ng4, and ...b5-b4, ...a5-a4 and ...c4. Spelling (setup, maneuvers, neutralize, favorable)."
   }
 }

@@ -16676,7 +16676,7 @@
     "name": "Bird: 1...d5 2.b3",
     "scid": "A03",
     "analysis_json": {
-      "description": "This variation of the Bird's Opening is a hypermodern and flexible system where White immediately prepares to fianchetto the light-squared bishop. By playing 2.b3, White aims to control the crucial e5-square from a distance and exert long-range pressure, rather than fighting for the center with pawns. This approach leads to strategic, less-trodden positions, making it ideal for creative players who prefer understanding plans and piece placement over memorizing dense theory.",
+      "description": "This variation of the Bird's Opening is a hypermodern and flexible system where White immediately prepares to fianchetto the dark-squared bishop on b2. By playing 2.b3, White aims to control the crucial e5-square from a distance and exert long-range pressure on the long diagonal, rather than fighting for the centre with pawns. This approach leads to strategic, less-trodden positions, making it ideal for creative players who prefer understanding plans and piece placement over memorising dense theory.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -16716,8 +16716,8 @@
         "Prophylaxis against Black's central expansion"
       ],
       "common_plans": [
-        "White's plan is to complete the fianchetto with Bb2, support the center with Nf3 and e3, and often prepare a kingside expansion with moves like Ne5 and g4.",
-        "Black aims to solidify the center with ...Nf6, ...e6, and ...c5, challenge White's flank control, and potentially exploit the weaknesses created by White's f4-pawn."
+        "White's plan is to complete the fianchetto with Bb2, support the centre with Nf3 and e3, plant a knight on e5, and after castling look for kingside play by swinging the queen to h4 via e1, or with g4.",
+        "Black aims to build the centre with ...Nf6, ...c5, ...Nc6 and ...e6 or ...g6, blunt the b2-bishop with ...d4 when it suits, and use the e4-square, which White's f4-pawn leaves uncovered, for a knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:49:57.349Z"
@@ -61580,7 +61580,7 @@
     "name": "English: Symmetrical, Two Knights, 4...Nc6",
     "scid": "A31",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English leads to a highly flexible and strategic middlegame. Black's fianchetto setup with ...g6 challenges White's central space, often leading to structures resembling a reversed Accelerated Dragon or a Hedgehog system. The game is a sophisticated battle of ideas, ideal for players who enjoy maneuvering, understanding subtle positional nuances, and fighting for the initiative from a solid base.",
+      "description": "Black's ...g6 heads for an Accelerated Dragon set-up with White's pawn already on c4, so after e2-e4 White gets the Maróczy Bind: pawns on c4 and e4 clamp the d5-square and leave Black short of pawn breaks. Black answers with pressure on the d4-knight and the long diagonal from g7, often trading with ...Nxd4 to ease the cramp. If White avoids e4, Black can free the game with ...d5. It is a slow manoeuvring fight in which White holds the space and Black waits for the right moment to break, suiting patient positional players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -61620,10 +61620,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Establish a Maroczy Bind (e4, Be3, f3) to control the center and restrict Black's counterplay.",
-        "Black: Complete the kingside fianchetto (...Bg7, ...O-O) and prepare to undermine White's center with pawn breaks like ...d5 or ...b5.",
-        "White: Develop harmoniously and use the space advantage to probe for weaknesses on either flank.",
-        "Black: Adopt a flexible 'Hedgehog' setup, absorbing pressure and waiting for the right moment to counterattack on the queenside or in the center."
+        "White: Play e4 to set up the Maróczy Bind, then Be3 and Be2 (f3 is also common), keeping the d5-square under control and Black's counterplay restricted.",
+        "Black: Complete the kingside fianchetto (...Bg7, ...O-O), press on the d4-knight and the long diagonal, and prepare the ...b5 or ...f5 break once ...d6 is in; ...d5 comes into play if White never sets up the bind.",
+        "White: Keep the space with Rc1, b3 and f3, and after a trade on d4 consider Qd2 and Bh6 to exchange Black's g7-bishop.",
+        "Black: Trade with ...Nxd4 to relieve the cramp, then develop with ...d6, ...Be6 or ...Bd7-c6, and use ...a5 to fix White's queenside pawns before looking for a break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T13:22:42.251Z"
@@ -70258,7 +70258,7 @@
     "name": "English: Symmetrical, 5.Nf3 e6 6.O-O",
     "scid": "A37l",
     "analysis_json": {
-      "description": "The Symmetrical English with 5...e6 is a highly strategic and nuanced system where both sides mirror each other's fianchetto setup. The game revolves around subtle maneuvering and the fight for central control, particularly the d4 and d5 squares, rather than immediate tactical clashes. This opening is perfect for patient, positional players who enjoy accumulating small advantages and understanding the long-term implications of pawn structures.",
+      "description": "The Symmetrical English with 5...e6 is a highly strategic and nuanced system where both sides mirror each other's fianchetto setup. The game revolves around subtle manoeuvring and the fight for central control, particularly the d4 and d5 squares, rather than immediate tactical clashes. This opening is perfect for patient, positional players who enjoy accumulating small advantages and understanding the long-term implications of pawn structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -70298,10 +70298,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute the d2-d4 pawn break to seize the center and activate the Bg2.",
-        "Black: Prepare ...d7-d5 to challenge for the center, often preceded by ...Nge7.",
-        "White: Control the d5 square, often by placing a knight there, to restrict Black's position.",
-        "Black: Develop pieces to challenge White's space and create queenside counterplay if White overextends in the center."
+        "White: Prepare and execute the d2-d4 pawn break to seize the centre and activate the Bg2.",
+        "Black: Prepare ...d7-d5 to challenge for the centre, often preceded by ...Nge7.",
+        "White: Expand on the queenside with a3, Rb1 and b4 to open lines against the c5-pawn, backed by the g2-bishop on the long diagonal.",
+        "Black: Castle and contest the long diagonal with ...b6 and ...Bb7, or answer White's d-pawn break by taking on d4 and following with ...d5 to free the game."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:07:13.552Z"
@@ -97788,7 +97788,7 @@
     "name": "Neo-Benoni: 3.g3",
     "scid": "A46f",
     "analysis_json": {
-      "description": "The Neo-Benoni with 3.g3 is a flexible and positional system where White sidesteps the sharp, theoretical battles of the main-line Benoni. By fianchettoing the king's bishop, White aims for solid development and long-term pressure on the long diagonal, leading to a strategic maneuvering game. This opening is excellent for system-based players who enjoy accumulating small advantages and understanding structural nuances rather than memorizing sharp tactical lines.",
+      "description": "The Neo-Benoni with 3.g3 is a flexible and positional system where White sidesteps the sharp, theoretical battles of the main-line Benoni. By fianchettoing the king's bishop, White aims for solid development and long-term pressure on the long diagonal, leading to a strategic manoeuvring game. This opening is excellent for system-based players who enjoy accumulating small advantages and understanding structural nuances rather than memorising sharp tactical lines.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -97827,8 +97827,8 @@
         "Transpositional Possibilities"
       ],
       "common_plans": [
-        "White: Fianchetto the bishop to g2, control the long diagonal, play c4 to challenge the center, and seek a stable positional edge.",
-        "Black: Challenge White's setup with ...cxd4 followed by ...e5, expand on the queenside with ...b5, or develop flexibly and transpose into a favorable structure."
+        "White: Fianchetto the bishop to g2 and castle, then choose between c4 for an English or Catalan-type game, d5 for a Benoni structure with the g2-bishop on the long diagonal, or c3 to keep the d4-pawn supported.",
+        "Black: Release the tension with ...cxd4 and, after the knight recaptures, develop with ...Nc6, ...g6 and ...Bg7 or strike with ...d5; if White pushes d5 instead, answer with ...g6, ...d6 and ...b5 in Benoni or Benko style."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:01:17.907Z"
@@ -159302,7 +159302,7 @@
     "name": "Zukertort Opening: Tennison Gambit, Brigg's Trap",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The Tennison Gambit is a sharp, aggressive line where White sacrifices a pawn for rapid development and attacking chances. The Brigg's Trap variation, initiated by Black's provocative 5...Qd4, is a specific attempt to lure the opponent into a devastating tactical sequence. This opening is not about quiet strategic play; it's a high-stakes battle of calculation, perfect for tactical players who enjoy setting traps and seizing the initiative from the very first moves.",
+      "description": "The Tennison Gambit gives up the e-pawn for quick development and play against f7 with Ng5. Brigg's Trap is the line where Black defends the e4-pawn with 5...Qd4, a natural-looking move that runs into 6.Qb5+: the check also hits the b7-pawn and the f5-bishop, and every reply drops one of them. After 6...Bd7 7.Qxb7 the rook on a8 is attacked. It is a trick line for fast games rather than sound theory, and Black does better to avoid it with 5...Nc6.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -159343,10 +159343,10 @@
         "Seizing the Initiative"
       ],
       "common_plans": [
-        "White's Plan: Provoke the trap with 6. Qb5+. If Black falls for it (7...Bc6??), execute the winning pin with 8. Bb5!. If Black plays correctly, White continues to pressure the e4-pawn and Black's exposed queen to maintain the initiative.",
-        "Black's Plan: Defend the e4-pawn and challenge White to find a concrete advantage. If facing 6. Qb5+ Bd7 7. Qxb7, the key is to avoid the trap and play 7...Qb6!, consolidating the position and aiming to convert the extra pawn in the long run.",
-        "White's Alternative: If Black avoids 5...Qd4, White will play f3 to undermine the e4-pawn, complete development, and use superior piece activity to compensate for the gambited pawn.",
-        "Black's Alternative: Instead of 5...Qd4, Black can play safer moves like 5...e6 or 5...c6, aiming for a more solid structure and challenging White to prove compensation for the pawn."
+        "White's Plan: Play 6. Qb5+, hitting the king, the b7-pawn and the f5-bishop at once. After 6...Bd7 7. Qxb7 the a8-rook is attacked, and if Black tries to trap the queen with 7...Bc6, 8. Bb5 pins that bishop to the king.",
+        "Black's Plan: After 6. Qb5+ there is no clean escape, since every reply loses the b7-pawn or the f5-bishop; the practical aim is to limit the damage, hold the e4-pawn and finish development before White's queen does more harm.",
+        "White's Alternative: Against other fifth moves, aim to win back the e4-pawn by piling up on it with the c3 and g5 knights and the queen, while developing quickly.",
+        "Black's Alternative: Instead of 5...Qd4, develop with 5...Nc6, keeping the extra pawn and leaving White to prove compensation for it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:57:39.086Z"

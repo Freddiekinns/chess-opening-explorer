@@ -37120,5 +37120,65 @@
     "verdict": "fixed",
     "contentHash": "71e74f96c2b1e47d",
     "notes": "Castling written 0-0 in plan 1."
+  },
+  "rnb1kbnr/pppp1ppp/8/4P3/7q/8/PPP1PPPP/RNBQKBNR w KQkq - 1 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "0f29ddffc0b64d60",
+    "notes": "Plan 2 named Nc3 as a move hitting the queen and was vague; now Nf3 or g3 to gain time, Nc3 and Bf4 to hold e5. Spelling (characterized, center)."
+  },
+  "rnbq1rk1/pppp1ppp/4pn2/6B1/1bPP4/2N5/PP2PPPP/R2QKBNR w KQ - 4 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "dd75ff168ffeddfe",
+    "notes": "Plan 1 combined Nf3 with f3-e4, which cannot both happen; now e3, Bd3, Nf3 or Nge2, Bh4 after ...h6 and e3-e4. Plan 3 (vague queenside castling) now the bxc3 bishop-pair plan. Spelling (center, utilize)."
+  },
+  "r1bqk2r/pp1p1ppp/2n1pn2/8/1b1NP3/2NBB3/PPP2PPP/R2QK2R b KQkq - 6 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "3ea585d8ae43af40",
+    "notes": "Spelling only (center)."
+  },
+  "rnbqk2r/p1pp1ppp/1p2pn2/8/1bPP4/2N5/PPQ1PPPP/R1B1KBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "daeed9c857858844",
+    "notes": "Plan 3 said ...Bxc3 leaves White weak queenside pawns, but after 4.Qc2 White recaptures with the queen; now the bishop-pair trade with ...Bb7 and ...Ne4 play. Spelling (prioritizes, maneuvering)."
+  },
+  "rnbqkb1r/pp3pp1/2p1pn1p/3p4/2PP3B/2N2N2/PP2PPPP/R2QKB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "2d4ee69644f6b602",
+    "notes": "Plans 3 and 4 were generic; now the 7.e4 g5 8.Bg3 b5 9.Be2 main line with O-O and Ne5, and Black holding c4 with ...b5, ...Bb7 and ...c5. Spelling (center)."
+  },
+  "rnbqkbnr/pp1ppp1p/6p1/2p5/2P5/2N3P1/PP1PPP1P/R1BQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "d5e98cfba3f80ae0",
+    "notes": "Overview called the structure a double fianchetto (that means both bishops of one side); plans 3 and 4 were generic, now Bg2 with a3, Rb1, b4 and Black mirror or ...e6/...Nge7 set-ups. Spelling (center, maneuvering)."
+  },
+  "rn1qkb1r/pbpp1ppp/1p2pn2/8/2PP4/P4N2/1P2PPPP/RNBQKB1R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "f9f77260bbf7c3e5",
+    "notes": "Plan 3 (b4 expansion) was not a standard idea and plan 4 was generic; now cxd5 Nxd5 with Qc2 and e4, and Black ...Nxc3 bxc3 then ...c5. Spelling (center, maneuvering, centered)."
+  },
+  "r1bqkb1r/pp3ppp/2n1pn2/3p4/3P1B2/2N1PN2/PP3PPP/R2QKB1R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "81c56a16fe1ed1c3",
+    "notes": "Overview called Bf4 the light-squared bishop; plan 1 proposed a minority attack that does not fit this symmetrical structure. Now Bd3 or Bb5, Rc1, Ne5 or Qb3, and Black ...Bd6 or ...Bb4 with the c8-bishop via ...Bd7. Spelling (maneuver, favorable)."
+  },
+  "r1b1k2r/1pqnbppp/p2ppn2/6B1/3NPP2/2N2Q2/PPP3PP/2KR1B1R w kq - 5 10": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "b1eb889fb9372235",
+    "notes": "Plans 2 and 4 were generic; now Bd3, Rhe1, e5 or sacrifices on b5 and e6, and Black ...b5, ...Bb7, ...Nc5, ...h6. Spelling (center)."
+  },
+  "rnbqkb1r/1p3ppp/p2ppn2/6B1/3NP3/2NB4/PPP2PPP/R2QK2R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "bf3e773f702ee87a",
+    "notes": "Plan 2 wrote castling 0-0; plan 3 was generic, now f4 with e4-e5 against d6 or Qe2/Qf3 and Re1."
   }
 }

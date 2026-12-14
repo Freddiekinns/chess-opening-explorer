@@ -2,9 +2,9 @@
 
 43 references on 36 of 12377 pages fail the check and show as plain text.
 
-- Plans: 41062, of which 4934 name no move, route, square or piece
-- References by kind: {"move":64842,"square":18140,"piece":18400,"route":9213}
-- References by result: {"now":80980,"on-board":17466,"later":12106,"invalid":43}
+- Plans: 41062, of which 4927 name no move, route, square or piece
+- References by kind: {"move":65008,"square":18224,"piece":18435,"route":9204}
+- References by result: {"now":81174,"on-board":17498,"later":12156,"invalid":43}
 
 ## Most viewed flagged pages (views from 2026-12-02.json)
 

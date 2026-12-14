@@ -38680,5 +38680,65 @@
     "verdict": "fixed",
     "contentHash": "fa0a80a3da2279a2",
     "notes": "Plan 3 sent the e2-knight to g3 'via f1', a square a knight on e2 cannot reach; now Be3, Qd2 and h3 with the knight covering d4 and f4, and Bh6 to trade the g7-bishop. Spelling (maneuvering)."
+  },
+  "rnbq1rk1/ppppb1pp/4pn2/5p2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b - - 5 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "541c0611fee192cd",
+    "notes": "Plan 2 called ...d6 with ...Be7 the Leningrad set-up (that is the ...g6/...Bg7 Dutch); now the Ilyin-Zhenevsky ...d6, ...Qe8, ...e5 with ...Qh5, or the Stonewall ...d5. Plan 1 had Qe2 supporting e4 while the e2-pawn still stands; now Nc3, Qc2 and Re1. Spelling (Defense, maneuvering, maneuvers)."
+  },
+  "rnbq1rk1/pp2bppp/4pn2/2pp4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R w KQ - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "e5b33842a7c1278b",
+    "notes": "Plan 3 aimed the Bf4 at Black's kingside (it works on the h2-b8 diagonal against the queenside); Plan 4's ...dxc4 and ...b5 replaced by the main-line ...Bxc5, ...Nc6, ...Qa5 and acceptance of an isolated d-pawn. Spelling (centered, center)."
+  },
+  "r1bqkb1r/pppnpppp/5n2/1B1P4/8/8/PPPP1PPP/RNBQK1NR w KQkq - 3 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "3a755716c914e44e",
+    "notes": "Overview missed that Black is a pawn down and must regain d5; Plan 4 had Bxd7+ inflicting doubled pawns, though Black recaptures with a piece. Overview and plans 1, 2 and 4 rewritten around winning back d5 with ...a6, ...Nb6 or ...Nxd5, and the ...b5 gambit against c4. Spelling (maneuvering, neutralize, center)."
+  },
+  "rnbqk2r/ppp1ppbp/5np1/8/2BP4/2N1PN2/PP3PPP/R1BQK2R b KQkq - 2 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "03ad910c17eef5b0",
+    "notes": "Overview compared the line to the Catalan; now only the Grünfeld. Spelling (Defenses, center, maneuvering)."
+  },
+  "r1bqkb1r/pp3ppp/2n1pn2/3p4/3P1B2/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "ebacca59c2e51b69",
+    "notes": "Overview named White's light-squared bishop as the active one (it is the dark-squared Bf4); Plan 1 proposed a minority attack in a structure with no c-pawns; Plan 4's ...e5 replaced. Now the open c-file (Rc1, Qb3, Nb5 or Ne5), Bg3 against ...Bd6 or ...Nh5, and ...Bd7, ...Rc8. Castling written 0-0 corrected."
+  },
+  "rnbqk2r/ppp1ppbp/3p1np1/8/5P2/5NP1/PPPPP1BP/RNBQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "9b11ac3ab5558e44",
+    "notes": "Plan 1's Ne1-g2 route ends on the g2-bishop's square; overview called the set-up a King's Indian Attack. Now a reversed Leningrad with d3, Nc3, Qe1 and e2-e4, then f4-f5. Spelling (memorizing, center)."
+  },
+  "r1bqkb1r/ppp2ppp/2pn4/4p3/3P4/5N2/PPP2PPP/RNBQ1RK1 w kq - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "028431fb8c4b2f8e",
+    "notes": "Overview and plans never mentioned the Berlin endgame (7.dxe5 Nf5 8.Qxd8+ Kxd8) and had White playing on the queenside with Nc3-a4; now White's kingside majority led by e5 against Black's crippled queenside majority and the bishop pair. Spelling (maneuvering, center, favorable)."
+  },
+  "rnbqkb1r/ppp1pp1p/5p2/3p4/3P4/4P3/PPP2PPP/RN1QKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "f3304cba6ff38f9a",
+    "notes": "Overview and Plan 2 gave Black an 'open g-file'; White's g2-pawn makes it half-open. Spelling (center, Utilize)."
+  },
+  "rn1qkb1r/ppp1pppp/3p1n2/8/3P2b1/4PN2/PPP2PPP/RNBQKB1R w KQkq - 1 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "8ab1c884e0b71595",
+    "notes": "Castling written 0-0 corrected. Spelling (characterized, maneuvering, center)."
+  },
+  "r1bq1rk1/4bppp/p2p1n2/npp1p3/3PP3/2P2N1P/PPB2PP1/RNBQR1K1 b - - 0 11": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "ea3639cc119fcec9",
+    "notes": "Plan 1 routed the f3-knight via d2 to g3; the standard Chigorin manoeuvre is Nb1-d2-f1-g3. Spelling (maneuvering, Maneuver, center, neutralize)."
   }
 }

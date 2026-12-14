@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbq1rk1/ppppb1pp/4pn2/5p2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b - - 5 6",
+      "name": "Dutch: 2.c4 Nf6 3.g3 e6 4.Bg2 Be7 5.Nf3 O-O 6.O-O",
+      "eco": "A92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 called ...d6 with ...Be7 the Leningrad set-up (that is the ...g6/...Bg7 Dutch); now the Ilyin-Zhenevsky ...d6, ...Qe8, ...e5 with ...Qh5, or the Stonewall ...d5. Plan 1 had Qe2 supporting e4 while the e2-pawn still stands; now Nc3, Qc2 and Re1. Spelling (Defense, maneuvering, maneuvers).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2bppp/4pn2/2pp4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R w KQ - 0 7",
+      "name": "QGD: Classical, 5...O-O 6.e3 c5",
+      "eco": "D37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 aimed the Bf4 at Black's kingside (it works on the h2-b8 diagonal against the queenside); Plan 4's ...dxc4 and ...b5 replaced by the main-line ...Bxc5, ...Nc6, ...Qa5 and acceptance of an isolated d-pawn. Spelling (centered, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pppnpppp/5n2/1B1P4/8/8/PPPP1PPP/RNBQK1NR w KQkq - 3 4",
+      "name": "Scandinavian: 2...Nf6 3.Bb5+ Nbd7",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview missed that Black is a pawn down and must regain d5; Plan 4 had Bxd7+ inflicting doubled pawns, though Black recaptures with a piece. Overview and plans 1, 2 and 4 rewritten around winning back d5 with ...a6, ...Nb6 or ...Nxd5, and the ...b5 gambit against c4. Spelling (maneuvering, neutralize, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/5np1/8/2BP4/2N1PN2/PP3PPP/R1BQK2R b KQkq - 2 6",
+      "name": "QGA: Smyslov, 5.Bxc4 Bg7 6.Nc3",
+      "eco": "D25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview compared the line to the Catalan; now only the Grünfeld. Spelling (Defenses, center, maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/3p4/3P1B2/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 7",
+      "name": "Slav: Exchange, 6.Bf4 e6",
+      "eco": "D13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview named White's light-squared bishop as the active one (it is the dark-squared Bf4); Plan 1 proposed a minority attack in a structure with no c-pawns; Plan 4's ...e5 replaced. Now the open c-file (Rc1, Qb3, Nb5 or Ne5), Bg3 against ...Bd6 or ...Nh5, and ...Bd7, ...Rc8. Castling written 0-0 corrected.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/5P2/5NP1/PPPPP1BP/RNBQK2R w KQkq - 0 5",
+      "name": "Bird: 1..Nf6 2.Nf3 g6 3.g3",
+      "eco": "A02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's Ne1-g2 route ends on the g2-bishop's square; overview called the set-up a King's Indian Attack. Now a reversed Leningrad with d3, Nc3, Qe1 and e2-e4, then f4-f5. Spelling (memorizing, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2pn4/4p3/3P4/5N2/PPP2PPP/RNBQ1RK1 w kq - 0 7",
+      "name": "Spanish: Open Berlin, 5.d4 Nd6 6.Bxc6 dxc6",
+      "eco": "C67",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans never mentioned the Berlin endgame (7.dxe5 Nf5 8.Qxd8+ Kxd8) and had White playing on the queenside with Nc3-a4; now White's kingside majority led by e5 against Black's crippled queenside majority and the bishop pair. Spelling (maneuvering, center, favorable).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/5p2/3p4/3P4/4P3/PPP2PPP/RN1QKBNR b KQkq - 0 4",
+      "name": "Trompowsky: 2...d5 3.Bxf6 gxf6 4.e3",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and Plan 2 gave Black an 'open g-file'; White's g2-pawn makes it half-open. Spelling (center, Utilize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/ppp1pppp/3p1n2/8/3P2b1/4PN2/PPP2PPP/RNBQKB1R w KQkq - 1 4",
+      "name": "Neo-Old Indian: Wade Defence, 3.e3 Nf6",
+      "eco": "A41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling written 0-0 corrected. Spelling (characterized, maneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bq1rk1/4bppp/p2p1n2/npp1p3/3PP3/2P2N1P/PPB2PP1/RNBQR1K1 b - - 0 11",
+      "name": "Spanish: Closed, Chigorin, 11.d4",
+      "eco": "C96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 routed the f3-knight via d2 to g3; the standard Chigorin manoeuvre is Nb1-d2-f1-g3. Spelling (maneuvering, Maneuver, center, neutralize).",
+      "severity": "minor"
+    }
+  ]
+}

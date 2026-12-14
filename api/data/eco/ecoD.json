@@ -6440,7 +6440,7 @@
     "name": "Trompowsky: 2...d5 3.Bxf6 gxf6 4.e3",
     "scid": "D00j",
     "analysis_json": {
-      "description": "This variation of the Trompowsky creates a profound strategic imbalance from the outset. White voluntarily gives up the bishop pair to inflict a permanently weakened pawn structure on Black, aiming for a long-term positional squeeze. The game suits patient, strategic players who excel at exploiting structural weaknesses, while Black's compensation in the bishop pair and open g-file offers rich counter-attacking possibilities for those who enjoy dynamic, imbalanced positions.",
+      "description": "This variation of the Trompowsky creates a profound strategic imbalance from the outset. White voluntarily gives up the bishop pair to inflict a permanently weakened pawn structure on Black, aiming for a long-term positional squeeze. The game suits patient, strategic players who excel at exploiting structural weaknesses, while Black's compensation in the bishop pair and half-open g-file offers rich counter-attacking possibilities for those who enjoy dynamic, imbalanced positions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -6480,8 +6480,8 @@
         "Kingside Counterplay"
       ],
       "common_plans": [
-        "White: Play c2-c4, control the center, and aim to exploit Black's pawn weaknesses in the middlegame and endgame.",
-        "Black: Utilize the bishop pair and the open g-file for counterplay, often with moves like ...c5 to challenge the center and ...Rg8 to pressure the kingside."
+        "White: Play c2-c4, control the centre, and aim to exploit Black's pawn weaknesses in the middlegame and endgame.",
+        "Black: Utilise the bishop pair and the half-open g-file for counterplay, often with moves like ...c5 to challenge the centre and ...Rg8 to pressure the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:32:07.341Z"
@@ -27608,7 +27608,7 @@
     "name": "Slav: Exchange, 6.Bf4 e6",
     "scid": "D13p",
     "analysis_json": {
-      "description": "The Exchange Slav with 6.Bf4 e6 leads to a symmetrical and highly strategic position. The game's character is defined by the classic imbalance of White's active light-squared bishop versus Black's more passive one, which is hemmed in by the ...e6 pawn. This opening is perfect for patient, strategic players who enjoy maneuvering, exploiting subtle weaknesses, and understanding long-term plans related to pawn structure and piece activity.",
+      "description": "The Exchange Slav with 6.Bf4 e6 leads to a symmetrical and highly strategic position with an open c-file. The game's character is defined by White's active dark-squared bishop on f4, already outside the pawn chain, against Black's light-squared bishop, which ...e6 has shut in on c8. This opening is perfect for patient, strategic players who enjoy manoeuvring, exploiting subtle weaknesses, and understanding long-term plans related to pawn structure and piece activity.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -27648,10 +27648,10 @@
         "Symmetrical Structure Play"
       ],
       "common_plans": [
-        "White: Play e3, Be2, 0-0, and prepare a queenside minority attack with Rb1 and b4-b5 to create a weakness on c6 or d5.",
-        "White: Maneuver the Bf4 to a more active square like g3 or h2 to support a kingside attack or avoid exchanges.",
-        "Black: Develop with ...Be7, ...0-0, and prepare to challenge White's control, often by playing ...a6 and ...b5 to gain queenside space.",
-        "Black: Seek opportunities to execute the ...e5 pawn break to liberate the c8 bishop and equalize in the center."
+        "White: Play e3, Bd3 or Be2 and O-O, then use the open c-file with Rc1 and Qb3, or a knight jump to b5 or e5, to press on c7 and c6.",
+        "White: Retreat the Bf4 to g3 when Black tries to trade it with ...Bd6 or ...Nh5, keeping the bishop on the h2-b8 diagonal.",
+        "Black: Develop with ...Be7 or ...Bd6, the latter offering to trade the f4-bishop, castle, and contest the c-file with ...Bd7 and ...Rc8.",
+        "Black: Look for ...Nh5 or ...Ne4 to trade off White's active pieces, especially the f4-bishop, and equalise in the symmetrical structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:58:47.406Z"
@@ -44993,7 +44993,7 @@
     "name": "QGA: Smyslov, 5.Bxc4 Bg7 6.Nc3",
     "scid": "D25d",
     "analysis_json": {
-      "description": "The Smyslov variation of the Queen's Gambit Accepted is a highly respected and flexible system for Black. By fianchettoing the dark-squared bishop, Black aims for solid development and long-term pressure against White's center, often leading to positions reminiscent of the Catalan or Grünfeld Defenses. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn structures, and fighting for the initiative from a sound positional basis.",
+      "description": "The Smyslov variation of the Queen's Gambit Accepted is a highly respected and flexible system for Black. By fianchettoing the dark-squared bishop, Black aims for solid development and long-term pressure against White's centre, often leading to positions reminiscent of the Grünfeld Defence. This opening is perfect for strategic players who enjoy manoeuvring, understanding pawn structures, and fighting for the initiative from a sound positional basis.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -45033,8 +45033,8 @@
         "Control of the long diagonal"
       ],
       "common_plans": [
-        "White: Solidify the center, complete development, and restrict the influence of Black's Bg7, often preparing the e3-e4 push.",
-        "Black: Complete the fianchetto, castle, and challenge White's center with ...c5, using the Bg7 to exert pressure on the long diagonal."
+        "White: Solidify the centre, complete development, and restrict the influence of Black's Bg7, often preparing the e3-e4 push.",
+        "Black: Complete the fianchetto, castle, and challenge White's centre with ...c5, using the Bg7 to exert pressure on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:33:07.730Z"
@@ -69079,7 +69079,7 @@
     "name": "QGD: Classical, 5...O-O 6.e3 c5",
     "scid": "D37m",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined represents a modern and ambitious battleground. By playing 6...c5, Black immediately challenges White's central control, often leading to dynamic positions centered around an Isolated Queen's Pawn (IQP). The game becomes a highly strategic and nuanced struggle, ideal for players who appreciate deep positional understanding and the fight for the initiative.",
+      "description": "This variation of the Queen's Gambit Declined represents a modern and ambitious battleground. By playing 6...c5, Black immediately challenges White's central control, often leading to dynamic positions centred around an Isolated Queen's Pawn (IQP). The game becomes a highly strategic and nuanced struggle, ideal for players who appreciate deep positional understanding and the fight for the initiative.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -69121,9 +69121,9 @@
       ],
       "common_plans": [
         "White: Establish control of the d4 square, often leading to an IQP for Black. White then aims to blockade the pawn, exchange pieces, and exploit the weakness in the endgame.",
-        "Black: Create counterplay against White's center. If Black gets an IQP, they will use the resulting space and open lines to generate an attack. If White gets the IQP, Black will blockade and attack the isolated pawn.",
-        "White: Complete development smoothly and use the active Bf4 to pressure Black's kingside or control key central squares.",
-        "Black: Resolve the central tension with dxc4, followed by developing the queenside with ...b5 and ...Bb7 to challenge White's control."
+        "Black: Create counterplay against White's centre. If Black gets an IQP, they will use the resulting space and open lines to generate an attack. If White gets the IQP, Black will blockade and attack the isolated pawn.",
+        "White: Complete development and use the Bf4 on the h2-b8 diagonal against Black's queenside, often with Qc2 and a3; long castling leads to sharper play.",
+        "Black: When White takes on c5, recapture with the bishop, then develop with ...Nc6 and ...Qa5 to pressure c3, and be ready to accept an isolated d-pawn in return for active pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:38:45.704Z"

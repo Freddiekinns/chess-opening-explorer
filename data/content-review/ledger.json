@@ -38860,5 +38860,65 @@
     "verdict": "fixed",
     "contentHash": "b921197024c77b1b",
     "notes": "Plan 3 used 'the open e-file and d-file', both closed (e4 and d7 pawns stand); now castling, regaining the d4-pawn and Re1 for when the e-file opens. Spelling (Defense, center, neutralize, favorable)."
+  },
+  "rnbqk2r/ppp1bppp/5n2/3p4/3P1B2/2N2N2/PP2PPPP/R2QKB1R b KQkq - 3 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "736c632a80802b8b",
+    "notes": "Plan 1 targeted 'the c6-pawn', which is not on the board yet; now a pawn on c6 once Black has played ...c6. Spelling (center, maneuvering, neutralize)."
+  },
+  "r1bq1rk1/5ppp/p1np1b2/1p1Np3/4P3/N1P5/PP3PPP/R2QKB1R w KQ - 1 12": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a6d159d8a194b42b",
+    "notes": "Plan 1 wrote the route as Nc2-e3 for a knight on a3 and proposed an f2-f4 kingside attack; now the a3-knight via c2 to e3 behind the d5-knight, Be2 and O-O, then queenside play. Spelling (center)."
+  },
+  "rnbqkb1r/1ppppppp/p4n2/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "cdc6aa2ba613d027",
+    "notes": "Plan 2 proposed an early e2-e4, which hangs the pawn to the f6-knight; now Nc3 first. Spelling (center, favorable)."
+  },
+  "r1bqk2r/pp1pppbp/2n2np1/1Bp5/4P3/2P2N2/PP1P1PPP/RNBQR1K1 b kq - 0 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "9a4d9dc85e2043d6",
+    "notes": "Spelling only (maneuvering, center)."
+  },
+  "rnbq1rk1/pppp1ppp/4pn2/8/1bPP4/2N2N2/PPQ1PPPP/R1B1KB1R b KQ - 5 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "fa45290735b78f2b",
+    "notes": "Plan 3 sent the light-squared bishop to g2 'via a3 and g3' or to f4 (f4 is the dark-squared bishop's square); now Bg5 or Bf4 for the dark-squared bishop, or a3 forcing ...Bxc3 so the queen recaptures and White keeps the bishop pair. Spelling (center)."
+  },
+  "rnbqkb1r/1p3ppp/p3pn2/2p5/2BP4/4PN2/PP3PPP/RNBQ1RK1 w kq - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "dd5057bb680c81fd",
+    "notes": "Plan 1 put a knight on d4, where White's own pawn stands; now Qe2 and Rd1 preparing d4-d5 or e3-e4, or a4 against ...b5. Spelling (Defense, center, Utilize, favorable)."
+  },
+  "rnbqk1nr/pp3ppp/4p3/3pP3/1b1p4/P1N5/1PP2PPP/R1BQKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "dca6dfa14d4d2ef9",
+    "notes": "Plan 1 used 'the open a-file', closed while White's a3-pawn stands; now the half-open a-file after axb4, Qg4 and Nf3. Plan 2's queenside majority with ...a5-a4 and ...b5 replaced by the real gambit play: ...dxc3, ...cxb2, ...a5, ...Qc7 and ...Nc6 against e5. Spelling (Defense, center)."
+  },
+  "rnbqk2r/pp2bppp/2p2n2/3p2B1/3P4/2N5/PPQ1PPPP/R3KBNR w KQkq - 2 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "b08c36dc2b7267a4",
+    "notes": "Plan 4 suggested ...b6 with ...Bb7 for the light-squared bishop, behind the c6- and d5-pawns; now ...Bg4, or ...g6 and ...Bf5 to trade bishops, and the ...Nd7-f8-e6 regroup. Spelling (maneuvering, maneuver)."
+  },
+  "r1bqk2r/p2pppbp/2p2np1/4P3/8/2N1B3/PPP2PPP/R2QKB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "d935c28ad74431a2",
+    "notes": "Plan 2 gave ...Ng8 as the usual retreat and missed the main line 8...Nd5 9.Nxd5 cxd5 10.Qxd5 Rb8, a pawn offer for the b-file and long diagonal; both now named."
+  },
+  "rnbqk1nr/pppp1pbp/8/6p1/2BPPp2/5N2/PPP3PP/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "d1e893107bea5d3c",
+    "notes": "Spelling only (center). Plans checked: h2-h4 against g5, ...d5, ...d6/...Nc6/...Nf6 are sound."
   }
 }

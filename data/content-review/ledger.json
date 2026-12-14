@@ -39194,8 +39194,8 @@
   "rnbqkb1r/pp2pp1p/3p1np1/8/3NPP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 6": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "a09c9ea6d7993f99",
-    "notes": "Plan 2 missed Black's main task of stopping e5 (6...Nbd7 or 6...Nc6) and the 6...Bg7 7.e5 trap. Spelling (center, maneuvering)."
+    "contentHash": "1802e77396029c5d",
+    "notes": "Plan-check: plan 2 (rewritten in batch 75) wrote White's push as e4-e5 inside Black's plan; reworded, content unchanged."
   },
   "r1bq3r/ppppk1pp/2n2n2/2b1p1N1/4P3/1B6/PPPP1PPP/RNBQK2R b KQ - 2 6": {
     "reviewedAt": "2026-12-14",
@@ -39206,14 +39206,14 @@
   "rnbq1rk1/ppp1bppp/4pn2/4N3/2pP4/6P1/PP2PPBP/RNBQ1RK1 b - - 5 7": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "99a434c3f133a341",
-    "notes": "Description said 7.Ne5 forgoes regaining c4, when the knight's point is Nxc4 and opening the g2 diagonal; rewritten around 7...Nc6 8.Bxc6 bxc6 9.Nxc6. Plan 1 recapture via Qc2 replaced. Spelling (Neutralize, center)."
+    "contentHash": "e23c9521cd6da600",
+    "notes": "Plan-check: plan 1 (rewritten in batch 75) wrote Na3xc4; now Nxc4 with the e5-knight, Qa4, or Na3 and a knight recapture."
   },
   "rnbq1rk1/pp2bppp/2p2n2/3p2B1/3P4/2NBP3/PP2NPPP/R2QK2R b KQ - 4 8": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "517ab7247fa2a442",
-    "notes": "Plan 2 called ...Ne4 a break and offered ...a6/...b5; now the ...Nbd7-f8 regroup, ...Re8, ...Ne4 and ...c5 against f3-e4. Spelling (maneuvering, center)."
+    "contentHash": "a1c39c9778d62d42",
+    "notes": "Plan-check: plan 2 (rewritten in batch 75) wrote ...Nbd7-f8-g6 while the rook still stands on f8 and the knight on b8; now ...Nbd7 and ...Re8 first, and White's f3/e4 plan in words."
   },
   "rnbq1rk1/1pp1bppp/p3pn2/8/2pP4/5NP1/PPQ1PPBP/RNB2RK1 w - - 0 8": {
     "reviewedAt": "2026-12-14",
@@ -39272,8 +39272,8 @@
   "rnbqk1nr/pp2ppbp/2pp2p1/8/3PPP2/2N5/PPP3PP/R1BQKBNR w KQkq - 0 5": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "cf68852a78077aa1",
-    "notes": "Plan 2 had ...a6 and ...b5 undermining d4; now ...Bg4 and ...Qb6 against d4 and b2, or ...b5 for space. Spelling (maneuvering, counter, center)."
+    "contentHash": "fc943452192a6a3e",
+    "notes": "Plan-check: plan 2 (rewritten in batch 76) named f3 for a Black plan; reworded without the square, content unchanged."
   },
   "r1bqkbnr/pp1npppp/2p5/8/2BPN3/8/PPP2PPP/R1BQK1NR b KQkq - 2 5": {
     "reviewedAt": "2026-12-14",
@@ -39284,8 +39284,8 @@
   "rnbqkb1r/ppp1pp1p/6p1/3p2B1/2PPn3/2N5/PP2PPPP/R2QKBNR w KQkq - 2 5": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "2fc151177774884b",
-    "notes": "Plan 1 missed Black's main idea after 5.Bh4 Nxc3 6.bxc3, taking on c4 and playing ...c5; plan 2 now covers both 5.Bh4 and 5.Nxe4 dxe4 6.Qd2. Reviewer rejected a first wording that had Black targeting its own e4-pawn; fixed and re-accepted. Spelling (center)."
+    "contentHash": "b97ab03c996357a1",
+    "notes": "Plan-check: plan 1 (rewritten in batch 77) named an e4-pawn that exists only after 5.Nxe4 dxe4; reworded."
   },
   "rnbqk2r/ppp2ppp/5n2/8/1bBP4/2N5/PP3PPP/R1BQK1NR w KQkq - 3 7": {
     "reviewedAt": "2026-12-14",
@@ -39326,14 +39326,14 @@
   "r1bq1rk1/pp1nbppp/2p2n2/3p2B1/3P4/2NBP3/PPQ2PPP/R3K1NR w KQ - 3 9": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "09951aeb54fe295c",
-    "notes": "Plan 4 had ...b6 and ...Ba6 or ...Bb7 for the light-squared bishop, which weakens c6 in the Carlsbad; now the ...Re8, ...Nf8-e6/g6 regroup and the bishop to g4 or e6. Spelling (neutralizing, Neutralize)."
+    "contentHash": "018dab115d6d1a42",
+    "notes": "Plan-check: plan 4 (rewritten in batch 77) parsed e6 as a Black move; reworded with ...Bg4 or ...Be6 written as moves."
   },
   "r1bq1rk1/ppp1ppbp/n2p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 4 7": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "9d2601c4a29168d1",
-    "notes": "Overview and plan 1 built the line around ...c5 with ...Rb8; the main follow-up to 6...Na6 is ...e5, with the knight going to c5 after d4-d5. Spelling (Defense, analyzed, maneuvering)."
+    "contentHash": "74a3dea6c7a3f119",
+    "notes": "Plan-check: plan 1 (rewritten in batch 77) wrote d4-d5 inside Black's plan; reworded. Reviewer also rejected ...Na6-c7 while the c-pawn is still on c7; plan 1 and the overview (batch 77, same flaw) now say after ...c6. Both re-accepted."
   },
   "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N3P1/PPP2P1P/R1BQKB1R b KQkq - 0 6": {
     "reviewedAt": "2026-12-14",

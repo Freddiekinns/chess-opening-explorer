@@ -12851,7 +12851,7 @@
     "name": "French: Tarrasch, Open, 4.exd5 Qxd5 5.Ngf3",
     "scid": "C07k",
     "analysis_json": {
-      "description": "The Open Tarrasch with 4...Qxd5 leads to a strategically rich and dynamic struggle, diverging from the closed nature of many French Defense lines. Black accepts a potentially weak Isolated Queen's Pawn in exchange for active piece play and central influence, suiting players who are comfortable handling dynamic imbalances. White, in turn, aims to restrain Black's activity and exploit the long-term structural weakness, making this a classic battle of static versus dynamic advantages.",
+      "description": "The Open Tarrasch with 4...Qxd5 avoids the isolated queen's pawn that 4...exd5 brings. After 5...cxd4 6.Bc4 the queen must move, and White regains the d4-pawn with Nb3 and Nbxd4, gaining time and a lead in development. Black's reward is a sound structure without weaknesses and the extra central e-pawn. The game is open and dynamic, suiting players comfortable with a lively early middlegame: White presses with active pieces, Black aims to finish developing safely and then make the better structure count.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -12893,8 +12893,8 @@
         "Piece Activity vs. Structure"
       ],
       "common_plans": [
-        "White's Plan: Blockade the isolated d-pawn (often with a knight on d4), control the d4 square, exchange pieces to transition into a favorable endgame where the pawn is a clear weakness.",
-        "Black's Plan: Use the space and open lines for active piece play, generate a kingside attack, and use the initiative to compensate for the long-term structural weakness.",
+        "White's Plan: After 5...cxd4, play Bc4 to gain time on the queen, castle, and win back d4 with Nb3 and Nbxd4, then use the lead in development with Re1, Qe2 and pressure on e6.",
+        "Black's Plan: Develop quickly and safely with ...Nf6, ...Nc6, ...Be7 and ...O-O, keeping the queen out of harm's way; in the long run the central e-pawn gives Black a sound, slightly better structure.",
         "Both sides fight for control of the key d4 and e5 squares, which dictates the flow of the middlegame."
       ],
       "version": "1.0",
@@ -61682,7 +61682,7 @@
         "Exploiting Exposed Kings"
       ],
       "common_plans": [
-        "White aims to break in the center with d4, targeting f7 with Bc4, and often castles queenside to launch a counterattack.",
+        "White aims to break in the centre with d4, targeting f7 with Bc4, and often castles queenside to launch a counterattack.",
         "Black seeks to consolidate the kingside pawn structure, develop pieces like ...Nf6 and ...Bg7, and use the advanced pawns to launch a direct assault on the White king."
       ],
       "version": "1.0",
@@ -79916,7 +79916,7 @@
     "name": "Scotch: Goring Gambit, 4...d3",
     "scid": "C44v",
     "analysis_json": {
-      "description": "The 4...d3 variation of the Goring Gambit is a solid and popular way for Black to decline the gambit's main challenges. By immediately returning the pawn, Black blunts White's aggressive intentions, steering the game away from a wild tactical melee into a more positional and strategic battle. White retains a space advantage and easy development, but must solve the problem of the d3-pawn which restricts the light-squared bishop, making this a nuanced struggle for the initiative.",
+      "description": "The 4...d3 variation of the Goring Gambit is a solid and popular way for Black to decline the gambit's main challenges. Instead of taking on c3, Black pushes the pawn on to d3 and gives it back: White recaptures with Bxd3 and keeps the c3-pawn, so the gambit turns into a quiet position with no material imbalance. White retains the central e4-pawn, a little more space and easy development, while Black develops calmly and looks for ...d5 to free the game, making this a nuanced struggle for a small initiative rather than a wild tactical melee.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -79956,8 +79956,8 @@
         "Neutralizing an Aggressor"
       ],
       "common_plans": [
-        "White: Develop the c1-bishop, often via b2 after preparing with a3 and b4, to pressure Black's kingside. Use the space advantage to maneuver and build an attack.",
-        "Black: Complete development calmly with ...Nf6, ...Be7, and ...O-O. Challenge White's central influence, often with a timely ...d5 pawn break, to neutralize White's initiative and equalize.",
+        "White: Recapture with Bxd3, castle, and use the e4-pawn and quick development (Be3, Nbd2 or c4 followed by Nc3) to keep a small but lasting edge.",
+        "Black: Complete development calmly with ...Nf6, ...Be7, and ...O-O. Challenge White's central influence, often with a timely ...d5 pawn break, to neutralise White's initiative and equalise.",
         "White: Castle and connect the rooks, placing them on the central d and e-files to exert pressure on Black's position.",
         "Black: Trade pieces to relieve pressure and aim for a stable endgame where White's early initiative has dissipated."
       ],
@@ -107655,7 +107655,7 @@
       "icsbot": "Lucena Defense, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Lucena Variation is a solid and flexible defense to the Ruy Lopez, often chosen by players who wish to sidestep the heavily-trodden main lines. By developing the bishop to e7 immediately, Black prepares to castle quickly and maintains a robust, if slightly passive, pawn structure. This opening leads to a strategic game where understanding piece placement and long-term plans is more crucial than sharp tactical calculation, making it suitable for patient, positional players.",
+      "description": "The Lucena Variation is a solid and flexible defence to the Ruy Lopez, often chosen by players who wish to sidestep the heavily-trodden main lines. By developing the bishop to e7 immediately, Black prepares to castle quickly and maintains a robust, if slightly passive, pawn structure. This opening leads to a strategic game where understanding piece placement and long-term plans is more crucial than sharp tactical calculation, making it suitable for patient, positional players.",
       "style_tags": [
         "Positional",
         "Solid",
@@ -107697,8 +107697,8 @@
         "Maneuvering and Piece Placement"
       ],
       "common_plans": [
-        "White: Establish a strong pawn center with c3 and d4, develop pieces harmoniously (e.g., the knight maneuver Nbd2-f1-g3), and maintain long-term pressure on Black's position.",
-        "Black: Achieve a solid setup by castling quickly, supporting the center with ...d6, and preparing to challenge White's bishop with ...a6. Black aims to untangle their pieces and seek counterplay on the queenside or a timely ...d5 break.",
+        "White: Establish a strong pawn centre with c3 and d4, develop pieces harmoniously (e.g., the knight manoeuvre Nbd2-f1-g3), and maintain long-term pressure on Black's position.",
+        "Black: Achieve a solid setup by castling quickly, supporting the centre with ...d6, and preparing to challenge White's bishop with ...a6. Black aims to untangle their pieces and seek counterplay on the queenside or a timely ...d5 break.",
         "White: Decide on the timing of Bxc6, creating a pawn structure imbalance where White has a kingside majority and Black has the bishop pair.",
         "Black: If White plays Bxc6, use the bishop pair and open b-file for counterplay, while carefully managing the weakness of the doubled c-pawns."
       ],

@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2p2np1/8/2pP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8",
+      "name": "Neo-Gruenfeld, 6.O-O c6 7.Nc3 dxc4",
+      "eco": "D78",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White recapturing on c4 with the bishop, which is on g2; now e4 with Ne5 or Qe2 and a4 to regain the pawn. Spelling (Gruenfeld kept as the page name; center, favorable).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/1p2pppp/p1n2n2/3p4/3P1Bb1/2N1PN2/PP3PPP/R2QKB1R w KQkq - 1 8",
+      "name": "Slav: Exchange, 6.Bf4 a6 7.e3 Bg4",
+      "eco": "D13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 adds Qb3 against the b7-pawn left unguarded by ...Bg4, and Rc1 on the open c-file. Castling written 0-0 corrected in plans 1 and 4; spelling (maneuvering, center, favorable).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/5n2/2pp4/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 0 4",
+      "name": "Sicilian: Nimzowitsch, 3.Nc3 d5",
+      "eco": "B29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 named a knight on d5 before it gets there; now 4.exd5 Nxd5 with Bb5+ or the knight trade and d4. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/1Bb1N3/4P3/8/PPPP1PPP/RNBQ1RK1 b kq - 0 5",
+      "name": "Spanish: Berlin, Beverwijk, 5.Nxe5",
+      "eco": "C65",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Reviewer rejected a rewrite of plan 2: the old text's 'open f-file' does not exist (f2 is still there), but the replacement claimed a lead in development White lacks. The page as a whole misses the fork trick (5...Nxe5 6.d4) as the point of 5.Nxe5; a short search did not settle the main line after 5.Nxe5. Spelling converted only (Defense, center, neutralize)."
+    },
+    {
+      "fen": "r1bq1rk1/pp1nppbp/3p1np1/2p5/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 2 8",
+      "name": "King's Indian: Fianchetto, Yugoslav, 7.O-O Nbd7",
+      "eco": "E65",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, center, maneuvering, utilize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/2p5/8/2pP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Slav: 3.Nf3 dxc4 4.e3",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling written 0-0 corrected; spelling (Defense, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/6P1/PP1BPP1P/RN1QKBNR b KQkq - 2 4",
+      "name": "Catalan: 3...Bb4+ 4.Bd2",
+      "eco": "E00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 called the b4-bishop (dark-squared, and the good bishop in this pawn structure) a 'bad' bishop to trade; now the real options: ...Bxd2+, ...Be7 before ...d5, or ...Qe7 and ...a5. Spelling (centered, maneuvering, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1p1bp/3p1np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQK2R w KQ - 0 7",
+      "name": "Dutch: Leningrad, Main Line, 6.Nc3 d6",
+      "eco": "A87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/ppp2ppp/3b4/3pN3/3Pn3/3B4/PPP2PPP/RNBQK2R w KQkq - 1 6",
+      "name": "Russian Game: Modern Attack, 3...Nxe4 4.Bd3 d5 5.Nxe5 Bd6",
+      "eco": "C43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's f2-f4 and 'queen on c2 pressuring the e4-e5 diagonal' replaced with the main line idea: c4 against d5, then Qc2 with the d3-bishop against e4 and h7; Black's ...c5 replaced with ...Bxe5, ...Nc6 and ...Nb4. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pp1p/5np1/3p4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Gruenfeld: Schlechter, Exchange",
+      "eco": "D90",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called Bf4 or Bg5 the light-squared bishop; the c1-bishop is dark-squared. Black's plan made concrete (...Nc6, ...Bf5 or ...Bg4, ...Rc8). Spelling (maneuvering, center).",
+      "severity": "substantive"
+    }
+  ]
+}

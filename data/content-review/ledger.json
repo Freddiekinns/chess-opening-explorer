@@ -37420,5 +37420,65 @@
     "verdict": "fixed",
     "contentHash": "b32bc52c916e4b37",
     "notes": "Overview called the pawn structure symmetrical (c4 and d4 against d6); plan 1 aimed at f4, plan 4 rerouted the knight via c8; castling was written 0-0. Now Bd3, Nge2 or Nf3, O-O and h3, Black ...Bf6 and ...Bg4 against d4, and the b6-knight via d7 to f6. Spelling (maneuvering, center)."
+  },
+  "rnbq1rk1/pp2ppbp/3p1np1/2p5/2PPP3/2N2N1P/PP3PP1/R1BQKB1R w KQ - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "58ac0dec115b78fa",
+    "notes": "Spelling only (center)."
+  },
+  "r1bq1rk1/1p2ppbp/p1np1np1/8/2PNP3/2N1B3/PP2BPPP/R2Q1RK1 w - - 0 10": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "430f8f7aa9460b1e",
+    "notes": "Plan 1 had White attacking with f2-f4-f5, which is not the usual Maroczy plan; now Qd2 and Rac1 or Rc1 holding the c4-e4 clamp and d5, ready for ...b5. Spelling (maneuvering, favorable, Maneuver)."
+  },
+  "rnbqkbnr/p1pp1ppp/1p6/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "1f3dcc5e201aa1cf",
+    "notes": "Spelling only (center)."
+  },
+  "rnbqkb1r/pp2pp1p/5np1/3p4/2PP4/2N2N2/PP3PPP/R1BQKB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "29ae9832a84c8fd4",
+    "notes": "Spelling only (flavor, Defense)."
+  },
+  "rnbqkb1r/pppp1ppp/8/4p3/2B5/2n2N2/PPPP1PPP/R1BQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "9ae01ef8c26be2dd",
+    "notes": "Plan 1 left out the forced recapture on c3; now dxc3 opening the d-file, castling, a rook to d1 or e1, and Nh4 eyeing Qh5+ and Nf5 after ...f6. First rewrite offered Ng5 and Qd5, which ...f6 makes unconvincing; rejected, fixed and re-reviewed. Plan 2 now adds ...f6 holding e5. Spelling (prioritize, neutralize, favorable)."
+  },
+  "r1bq1rk1/pppnppbp/3p1np1/8/2PPP3/2N1BP2/PP1Q2PP/R3KBNR b KQ - 4 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "64a56284daf105b0",
+    "notes": "Plan 2 \"used the f-file\", which the f3-pawn blocks; now a solid centre and Bh6 after long castling to trade the g7-bishop. Spelling (center)."
+  },
+  "rnbqkb1r/pp3ppp/4pn2/3p4/3P1B2/2N2N2/PP2PPPP/R2QKB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "93eae5913756a81f",
+    "notes": "Plan 1 called Bf4 the light-squared bishop and offered a minority attack that does not fit the symmetrical structure; now the dark-squared bishop on f4 with e3, Bd3 and Rc1 against Black's bishop shut in by e6. Spelling (center)."
+  },
+  "rnbqkbnr/p1pppppp/8/1p6/8/5N2/PPPPPPPP/RNBQKB1R w KQkq - 0 2": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "3c4b2c672f84ea64",
+    "notes": "Plan 2 had White challenging b5 with a3-b4, which does not attack it; now e4 and d4 with the f1-bishop eyeing b5, or a4."
+  },
+  "r1bqkb1r/1ppp1ppp/p1n5/4p3/B3n3/5N2/PPPP1PPP/RNBQR1K1 b kq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "2f592359f3ae3ed8",
+    "notes": "Plan 3 had ...d5 while the e4-knight is attacked by the rook; now ...Nc5, and after Bxc6 dxc6 and Nxe5, ...Be7 and ...O-O with the bishop pair. Plan 1 now Bxc6 and Nxe5, then d4. Spelling (center)."
+  },
+  "rnbq1b1r/ppp2kpp/3p1n2/8/2B1P3/8/PPPP1PPP/RNBQK2R b KQ - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "befad6a55d090211",
+    "notes": "Plan 3 had the king centralise \"via Ke8-f8\", but it stands on f7 after 4...Kxf7; now ...d5 or ...Be6 to block the check, then a safer square for the king. Spelling (centralize, neutralize)."
   }
 }

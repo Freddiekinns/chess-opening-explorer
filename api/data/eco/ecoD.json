@@ -28961,7 +28961,7 @@
       "icsbot": "Alekhine Variation, Slav "
     },
     "analysis_json": {
-      "description": "The Alekhine Variation of the Slav Defense is a quiet and strategic system where White prioritizes solid development over immediate confrontation. By playing 5. e3, White prepares to recapture the c4 pawn and build a stable central presence, leading to a game focused on positional maneuvering and long-term plans. This opening is well-suited for strategic players who enjoy accumulating small advantages and exploiting subtle weaknesses in the opponent's pawn structure.",
+      "description": "The Alekhine Variation of the Slav Defence is a quiet and strategic system where White prioritizes solid development over immediate confrontation. By playing 5. e3, White prepares to recapture the c4 pawn and build a stable central presence, leading to a game focused on positional manoeuvring and long-term plans. This opening is well-suited for strategic players who enjoy accumulating small advantages and exploiting subtle weaknesses in the opponent's pawn structure.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -29003,7 +29003,7 @@
       "common_plans": [
         "White: Recapture on c4 with the bishop, challenge Black's queenside with the a-pawn (a4), and use a central space advantage to create long-term pressure.",
         "Black: Solidify the c4 pawn with ...b5, complete development (often fianchettoing the light-squared bishop to b7), and use the queenside pawn majority as a long-term strength.",
-        "Both sides maneuver for control of key squares and files, often leading to a complex endgame where Black's extra pawn is weighed against White's superior activity."
+        "Black: Develop the light-squared bishop with ...Bg4 or ...Bf5 before playing ...e6 so it is not shut in, or after ...b5 put it on b7, and aim for ...c5 or ...e5 to free the position once White regains the pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:05:43.657Z"
@@ -64087,7 +64087,7 @@
     "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Nf3 Bf5",
     "scid": "D35p",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined Exchange Variation is a highly strategic and subtle battle. Black's characteristic 7...Bf5 move proactively challenges White's pinning bishop, aiming to trade off Black's traditionally 'bad' bishop and neutralize White's primary pressure. The resulting positions revolve around long-term plans, particularly White's minority attack on the queenside versus Black's solid central control and potential kingside counterplay, making it ideal for patient, strategic players.",
+      "description": "This line of the Queen's Gambit Declined Exchange Variation is a highly strategic and subtle battle. Black's 7...Bf5 develops the light-squared bishop before ...Nbd7 can shut it in, aiming to trade it for White's bishop when it comes to d3 and so ease Black's game. In return the b7-pawn loses its defender, so White often answers with Qb3. The resulting positions revolve around long-term plans, particularly White's minority attack on the queenside versus Black's solid central control and potential kingside counterplay, making it ideal for patient, strategic players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -64128,8 +64128,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Initiate the minority attack with Rb1 and b4-b5 to create a weakness on c6, control the c-file, and exploit the queenside space advantage.",
-        "Black: Neutralize White's Bg5 via trade, maintain a solid central pawn structure, prepare to meet the minority attack (e.g., with ...a6), and seek counterplay in the center or on the kingside."
+        "White: Initiate the minority attack with Rb1 and b4-b5 to create a weakness on c6 and use the half-open c-file, or exploit the bishop's absence from c8 at once with an early Qb3 against b7.",
+        "Black: Trade the light-squared bishop when White plays Bd3, complete development with ...Nbd7 and ...O-O, meet the minority attack with ...a5, and use the e4-square (...Ne4) for counterplay in the centre or on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:12:31.701Z"
@@ -115391,7 +115391,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Grünfeld Gambit within the Brinckmann Attack is a sharp and ambitious system for Black. Instead of a quiet setup, Black immediately challenges White's central control, often sacrificing a pawn with an early ...c5 to seize the initiative and unleash active piece play. This opening leads to complex, tactical battles where dynamic compensation is valued over material, making it ideal for aggressive players who thrive on creating threats and fighting for the attack.",
+      "description": "The Grünfeld Gambit within the Brinckmann Attack is a sharp and ambitious system for Black. Black simply castles and leaves the c7-pawn to its fate: after 6.cxd5 Nxd5 7.Nxd5 Qxd5 8.Bxc7 Black has given a pawn for a big lead in development and open lines against White's centre and uncastled king. This opening leads to complex, tactical battles where dynamic compensation is valued over material, making it ideal for aggressive players who thrive on creating threats and fighting for the attack.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -115432,8 +115432,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "Black's Plan: Immediately strike at the center with ...c5. Often sacrifice the c-pawn and sometimes the d-pawn to open lines for the pieces, gain a lead in development, and create lasting pressure on White's position.",
-        "White's Plan: Accept the gambit and try to consolidate the material advantage while neutralizing Black's initiative. Alternatively, decline the gambit with moves like Rc1, aiming for a small but stable positional edge by controlling the center and completing development smoothly."
+        "Black's Plan: Let White win the c7-pawn (6.cxd5 Nxd5 7.Nxd5 Qxd5 8.Bxc7) and use the lead in development: ...Nc6 or ...Na6, the c8-bishop to f5 or g4, and the rooks on the c- and d-files. If White declines the pawn, strike at the centre with ...c5.",
+        "White's Plan: Accept the gambit and try to consolidate the material advantage while neutralising Black's initiative. Alternatively, decline the gambit with moves like Rc1, aiming for a small but stable positional edge by controlling the centre and completing development smoothly."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:41:46.335Z"

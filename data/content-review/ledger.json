@@ -39220,5 +39220,65 @@
     "verdict": "needs-research",
     "contentHash": "5d5ffc3fcdcda30a",
     "notes": "Description fixed (Black does not aim to keep the pawn long term) and plan 3 (Nbd2-b3) replaced with Bf4/Bg5, Rd1, Nc3; both reviewer-accepted. Plan 4 (Black aims for an endgame where the extra pawn decides) still doubtful; reviewer rejected the replacement (after 8.a4 Bd7 9.Qxc4 Bc6 the bishop blocks ...c5; Black's setup is ...a5 and ...Na6-b4), old text restored."
+  },
+  "r1bqkb1r/pp3ppp/4pn2/2p5/3P4/3B1N2/PPP2PPP/R1BQK2R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "1aef012a3842dd64",
+    "notes": "Overview and plans 2 and 4 had ...cxd4 leaving White an isolated queen's pawn and White playing against 'hanging pawns on c5 and d5' (Black has no d-pawn); now the open centre after dxc5 Bxc5, White's queenside majority against Black's central e-pawn. Spelling (0-0, center, neutralize)."
+  },
+  "r1bqkbnr/1pp2ppp/p1np4/4p3/B3P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "ab886039cbed7242",
+    "notes": "Spelling only (maneuvering, center, maneuver). Plans checked: O-O, Re1, d4 and Nc3-e2; ...Bd7, ...Nf6, ...O-O are sound."
+  },
+  "rnbqkb1r/pppp1pp1/4pB1p/8/3PP3/8/PPP2PPP/RN1QKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "be4856562f095c74",
+    "notes": "Plan 2 had Black playing ...d5, which e4-e5 meets with tempo on the f6-queen; now ...d6 or ...Bb4 and ...c5/...e5 with the bishop pair. Spelling (Defense, center, utilize)."
+  },
+  "rnbqkb1r/pp2pppp/2p2n2/3P4/3P4/8/PP2PPPP/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "bc130b58bf6e3ff0",
+    "notes": "Spelling only (Defense, center, neutralizing). Plans checked: 4.dxc6 Nxc6 with ...e5 and ...Bf5 for the pawn."
+  },
+  "rnbqk1nr/pppp1pbp/6p1/4p3/2P5/2N3P1/PP1PPPBP/R1BQK1NR b KQkq - 2 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "240be43595c9656e",
+    "notes": "Plan 2 made ...d5 Black's primary plan; now the reversed Closed Sicilian set-up (...d6, ...Nc6, ...f5, ...Nf6) or ...c6 and ...d5. Spelling (maneuvering, center)."
+  },
+  "r1b1kb1r/pp3ppp/1qn1p2n/2ppP3/3P4/P1P2N2/1P3PPP/RNBQKB1R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "b1c74ce4313f61ee",
+    "notes": "Overview said ...Nh6 sidesteps 'the pin after ...Nf6; Bg5', but the knight cannot use f6 with the pawn on e5; now ...Nf5 against d4. Spelling (Defense, center, Maneuver)."
+  },
+  "r1bqk1nr/ppp2ppp/2np4/8/1bB1P3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "568a841db2f9d01d",
+    "notes": "Plan 1 had Qb3 pressuring d6 and b7 (the b4-bishop blocks the b-file and nothing hits d6); now Qb3 hits the bishop and lines up with Bc4 against f7. Spelling (neutralize, center)."
+  },
+  "rnbqkb1r/pp2pppp/5n2/2pp2B1/3P4/5N2/PPP1PPPP/RN1QKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "355713ec15ee023c",
+    "notes": "Plan 3 had dxc5 leaving Black an isolated queen's pawn, but e6 still supports d5; now Qc1 against ...Qb6 or Bxf6 with e3, c3, Bd3. Spelling (center)."
+  },
+  "rnbqk1nr/pp2ppbp/2pp2p1/8/3PPP2/2N5/PPP3PP/R1BQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "cf68852a78077aa1",
+    "notes": "Plan 2 had ...a6 and ...b5 undermining d4; now ...Bg4 and ...Qb6 against d4 and b2, or ...b5 for space. Spelling (maneuvering, counter, center)."
+  },
+  "r1bqkbnr/pp1npppp/2p5/8/2BPN3/8/PPP2PPP/R1BQK1NR b KQkq - 2 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "93e081fed7d84f0f",
+    "notes": "Plan 1's 'f-pawn push' and plan 2's 'neutralise the bishop with ...Ngf6 and ...e6' replaced with the main line ideas: Ng5 and Qe2 against f7 and e6, ...Nb6 and ...c5. Spelling (center)."
   }
 }

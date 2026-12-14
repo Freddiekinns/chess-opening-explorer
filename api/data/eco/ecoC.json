@@ -6228,7 +6228,7 @@
       "icsbot": "Lputian Variation, French "
     },
     "analysis_json": {
-      "description": "The Lputian Variation is a sharp and ambitious response to the modern treatment of the French Advance. Black's unusual `...Nh6` immediately challenges White's setup, preparing to attack the e5-pawn from f5 while sidestepping the pin after `...Nf6; Bg5`. This leads to a complex, double-edged struggle where both sides must play precisely, often involving tactical skirmishes and a race to control key squares. It suits players who enjoy concrete, tactical battles and are not afraid of unconventional piece placement.",
+      "description": "The Lputian Variation is a sharp and ambitious response to the modern treatment of the French Advance. Black's unusual `...Nh6` heads for f5 to add pressure on d4, since the knight cannot use f6 while White's pawn stands on e5. This leads to a complex, double-edged struggle where both sides must play precisely, often involving tactical skirmishes and a race to control key squares. It suits players who enjoy concrete, tactical battles and are not afraid of unconventional piece placement.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -6272,7 +6272,7 @@
       "common_plans": [
         "White: Play b4 to gain queenside space, challenge the c5-pawn, and clamp down on Black's position. Consider exchanging on h6 (Bxh6) to create pawn weaknesses, at the cost of giving Black the open g-file.",
         "Black: Transfer the knight to f5 to pressure d4 and e5. Prepare the ...f6 pawn break to dismantle White's central pawn chain. Use the queen on b6 to pressure d4 and b2.",
-        "White: Solidify the center with moves like Bd3, and prepare to meet Black's ...f6 break. Maneuver the f3-knight to support the d4-pawn or join an attack.",
+        "White: Solidify the centre with moves like Bd3, and prepare to meet Black's ...f6 break. Manoeuvre the f3-knight to support the d4-pawn or join an attack.",
         "Black: Complete development, often with ...Bd7 and ...O-O, and seek counterplay on the kingside using the semi-open g-file if White plays Bxh6."
       ],
       "version": "1.0",
@@ -17143,7 +17143,7 @@
     "name": "French: Rubinstein, 7.Bd3 c5",
     "scid": "C10o",
     "analysis_json": {
-      "description": "The Rubinstein Variation with 7...c5 is a classical and highly reliable response for Black, immediately challenging White's central control. The resulting positions are often strategic and balanced, revolving around the fight for the d4-square and the potential creation of an Isolated Queen's Pawn for White. This opening is perfect for players who enjoy clear plans, understanding pawn structures, and gradually outplaying their opponents in a technical middlegame.",
+      "description": "The Rubinstein Variation with 7...c5 is a classical and highly reliable response for Black, striking at d4 at once. After the usual 8.dxc5 Bxc5 (or an exchange on d4) the centre opens up: White has a queenside pawn majority and a small lead in development, while Black has the only central pawn, on e6, and easy piece play. This opening is perfect for players who enjoy clear plans, understanding pawn structures, and gradually outplaying their opponents in a technical middlegame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -17184,10 +17184,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Maintain the d4-pawn, complete development, and use the space advantage to launch a kingside attack.",
-        "Black: Exchange on d4 (cxd4) to create an IQP for White, then blockade the d5-square and attack the weak pawn.",
-        "Black: Develop pieces harmoniously (...Be7, ...0-0, ...b6, ...Bb7) to pressure the center and neutralize White's initiative.",
-        "White: After dxc5, play against Black's potential hanging pawns on c5 and d5."
+        "White: Take on c5 (dxc5 Bxc5) and use the small lead in development with Qe2, Bg5 or Bd2 and castling, either to attack the king or to head for an endgame where the queenside pawn majority counts.",
+        "Black: Recapture on c5 with the bishop (or exchange with ...cxd4), castle and finish development with ...b6 and ...Bb7, using the long diagonal and the central e-pawn for counterplay.",
+        "Black: Develop pieces harmoniously (...Be7, ...O-O, ...b6, ...Bb7) to pressure the centre and neutralise White's initiative.",
+        "White: In the endgame, use the queenside pawn majority (a-, b- and c-pawns against two) to create a passed pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:05:14.213Z"
@@ -80199,9 +80199,9 @@
         "Exploiting the Pin"
       ],
       "common_plans": [
-        "White: Castle short, play Qb3 to pressure d6 and b7, and prepare a kingside attack with moves like Ng5 and f4.",
-        "Black: Complete development with ...Nf6 and ...O-O, neutralize White's pressure by exchanging pieces, and aim to consolidate the extra pawn for an endgame advantage.",
-        "White: Use the open files and active pieces to create immediate threats against Black's center and king.",
+        "White: Castle short, play Qb3 to hit the b4-bishop and line up with the c4-bishop against f7, and prepare a kingside attack with moves like Ng5 and f4.",
+        "Black: Complete development with ...Nf6 and ...O-O, neutralise White's pressure by exchanging pieces, and aim to consolidate the extra pawn for an endgame advantage.",
+        "White: Use the open files and active pieces to create immediate threats against Black's centre and king.",
         "Black: Resolve the pin on c3 via ...Bxc3, damaging White's pawn structure but giving up the bishop pair, or maintain the pressure and focus on solidifying the position."
       ],
       "version": "1.0",
@@ -121492,7 +121492,7 @@
       "chronos": "Ruy Lopez: modern Steinitz defence, Three knights variation"
     },
     "analysis_json": {
-      "description": "The Modern Steinitz with 5. Nc3 is a solid and strategic approach to the Ruy Lopez. Black's early ...d6 creates a robust central pawn structure, while White's 5. Nc3 opts for classical piece development over the more common central pawn pushes, leading to a less theoretical but positionally rich game. This opening is ideal for strategic players who enjoy maneuvering and understanding long-term plans rather than engaging in immediate tactical complications.",
+      "description": "The Modern Steinitz with 5. Nc3 is a solid and strategic approach to the Ruy Lopez. Black's early ...d6 creates a robust central pawn structure, while White's 5. Nc3 opts for classical piece development over the more common central pawn pushes, leading to a less theoretical but positionally rich game. This opening is ideal for strategic players who enjoy manoeuvring and understanding long-term plans rather than engaging in immediate tactical complications.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -121532,7 +121532,7 @@
         "Queenside expansion for Black"
       ],
       "common_plans": [
-        "White: Complete development with O-O and Re1, prepare the d2-d4 pawn push to open the center, and maneuver the c3-knight to a better square if needed (e.g., e2).",
+        "White: Complete development with O-O and Re1, prepare the d2-d4 pawn push to open the centre, and manoeuvre the c3-knight to a better square if needed (e.g., e2).",
         "Black: Develop the light-squared bishop (usually to d7), challenge the white bishop with ...b5, complete development with ...Nf6 and ...O-O, and prepare for a central break or queenside play."
       ],
       "version": "1.0",

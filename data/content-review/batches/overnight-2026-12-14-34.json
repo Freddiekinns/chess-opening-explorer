@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/pp2pppp/8/2pp4/4PP2/5N2/PPPP2PP/RNBQKB1R b KQkq - 0 3",
+      "name": "Bird: Batavo Gambit",
+      "eco": "A03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White pushing d4 against a declined gambit with Black pawns on c5 and d5; now exd5 or e5 with the f4-pawn as a kingside base. Spelling (neutralize, center, setup).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp1p1ppp/2n1pn2/8/1bPNP3/2N5/PP3PPP/R1BQKB1R w KQkq - 3 7",
+      "name": "Sicilian: Taimanov, 5.c4 Nf6 6.Nc3 Bb4",
+      "eco": "B44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 suggested f3 and a3 against the pin; now the point that e4 has lost its defender, met with Bd3 or Qd3, often after Nxc6 bxc6. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/3p1np1/2p5/2PPP3/2N1BP2/PP4PP/R2QKBNR w KQ - 0 7",
+      "name": "King's Indian Defense: Sämisch Variation, Sämisch Gambit",
+      "eco": "E81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 gave Black 'the open c- and d-files' after 7.dxc5 dxc5, but the c-file stays closed (c4 against c5); now 8.Qxd8 Rxd8 9.Bxc5 Nc6 with the d-file and the g7-bishop as compensation. Spelling (Defense, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/2p2n2/6B1/2pP4/2N5/PP2PPPP/R2QKBNR w KQkq - 0 5",
+      "name": "Slav: 3.Nc3 Nf6 4.Bg5 dxc4",
+      "eco": "D10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview had White sacrificing a pawn 'for a powerful center' as if it were White's gambit; plan 3 garbled who is gambiting; plan 4 spoke of a pin on f6 that the e7-pawn prevents. Now ...b5 holds the pawn, e4/e5 or a4/e3 for White, ...h6 against the bishop. Spelling (center, neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k2r/1pq1bppp/p2ppn2/6B1/3NPP2/2N2Q2/PPP3PP/2KR1B1R b kq - 4 9",
+      "name": "Sicilian: Najdorf, 8...Qc7 9.O-O-O",
+      "eco": "B98",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2ppp/4pn2/3p4/1bPP4/2NBPN2/PP3PPP/R1BQK2R b KQ - 1 6",
+      "name": "Nimzo-Indian: 4.e3 O-O 5.Nf3 d5 6.Bd3",
+      "eco": "E51",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had cxd5 exd5 creating an IQP for Black, which it does not; now a3, ...Bxc3 bxc3 with e3-e4, or an IQP for White after ...c5 and exchanges on c4 and d4. Spelling (center, maneuvering).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/4pn2/2p5/3P4/5NP1/PPP1PP1P/RNBQKB1R w KQkq - 0 4",
+      "name": "Indian: 1.d4 Nf6 2.Nf3 e6 3.g3 c5",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, maneuvering, setup).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/1n6/8/2B5/2N5/PPPP1PPP/R1BQK1NR w KQkq - 2 5",
+      "name": "Alekhine: Scandinavian, Exchange, 4.Bc4 Nb6",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview claimed a White space advantage, but White has no centre pawn beyond d2; now Black claims the centre with ...Nc6 and ...e5. Plan 2 made concrete (reviewer rejected a draft saying an e5-pawn blocks the b3-f7 diagonal; reworded). Castling written 0-0; spelling (Defense, maneuvering, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/1pp2ppp/p3pn2/8/2BP4/4PN2/PP3PPP/RNBQK2R w KQkq - 0 6",
+      "name": "QGA: 4.e3 e6 5.Bxc4 a6",
+      "eco": "D26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 offered Black a 'minority attack' with a queenside majority; now ...c5 and play against an isolated d-pawn (reviewer rejected a draft that still claimed a majority; reworded). Plan 2 'open c-file' now half-open, a3 now a4 to stop ...b5. Spelling (center, maneuvering).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/p1pp1ppp/1p2pn2/8/3P4/5NP1/PPP1PP1P/RNBQKB1R w KQkq - 0 4",
+      "name": "Neo-Queen's Indian",
+      "eco": "A47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (defense, center, maneuvering).",
+      "severity": "format"
+    }
+  ]
+}

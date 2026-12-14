@@ -38920,5 +38920,65 @@
     "verdict": "fixed",
     "contentHash": "d1e893107bea5d3c",
     "notes": "Spelling only (center). Plans checked: h2-h4 against g5, ...d5, ...d6/...Nc6/...Nf6 are sound."
+  },
+  "rnbqkb1r/1p2pppp/p4n2/3p4/3P1B2/2N2N2/PP2PPPP/R2QKB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "455b07fda0c366e7",
+    "notes": "Overview called Bf4 the light-squared bishop; Plan 1 proposed a minority attack with no c-pawns on the board and castling written 0-0; Plan 4 traded the c8-bishop via ...b5 and ...Bb7 for the f3-knight. Now the dark-squared Bf4, the open c-file with Rc1 and Ne5, ...Ne4 trades, and ...Bf5 or ...Bg4 before ...e6. Spelling (maneuvering, equalize)."
+  },
+  "r1bqkb1r/pp3ppp/2n1pn2/2pp4/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQkq - 2 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c1575473d0eb6fe4",
+    "notes": "Spelling only (maneuvering, favorably, maneuver, favorable)."
+  },
+  "rnbqkb1r/pp1ppp1p/5np1/8/2PN4/2N5/PP2PPPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "0ef84d7652a944bd",
+    "notes": "Plan 4 called e4 a Maroczy Bind 'against a King's Indian or Grünfeld-type setup'; now the Accelerated Dragon-style Maroczy that stops ...d5. Spelling (maneuvering, center, neutralize, Maneuver)."
+  },
+  "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQ1RK1 b kq - 1 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "baa03b66478802f6",
+    "notes": "Plan 1's Ng5 and Qe2-g4 (the f3-knight blocks e2-g4) replaced by Qe2, Rd1, Be3 or Bf4 and a knight jump to b5 against d6 and c7; overview now says the c3-pawn is offered too. Spelling (neutralizing)."
+  },
+  "rn1qkb1r/pp2ppp1/2p2nbp/8/3P3P/5NN1/PPP2PP1/R1BQKB1R w KQkq - 2 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "14e56514fe0e9fa7",
+    "notes": "Plan 1's h5 'to open the h-file' replaced by the standard h4-h5 driving the bishop to h7, the Bd3 trade and long castling. Spelling (center, maneuvering, neutralize)."
+  },
+  "rnbqkb1r/pp1p1ppp/4pn2/8/2Pp4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "16ac2b0c46e3fa7f",
+    "notes": "Plan 4 gave Black a 'minority attack' if White gets a queenside majority, which does not fit the structure; now blockading an isolated d4-pawn on d5 and trading towards an endgame. Spelling (center, centered, maneuvering, maneuver)."
+  },
+  "rnbqkbnr/pp1pppp1/7p/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "03a4e42c54b3608e",
+    "notes": "Spelling only (Defense, center, neutralize)."
+  },
+  "rnbqkb1r/pp1p1ppp/4pn2/2p5/2PP4/6P1/PP2PP1P/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "b0b17b4a3f5aa2bb",
+    "notes": "Plan 1 had the g2-bishop pressing the kingside; it works along the long diagonal. Spelling (center, maneuver, Neutralize)."
+  },
+  "rnbqkb1r/pppp2pp/4pn2/5p2/2PP4/P1N5/1P2PPPP/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "5eec33eaa3f867f3",
+    "notes": "Spelling only (Defense). Plans checked: e2-e4, g3 and Bg2, ...d5 Stonewall, ...b6 and ...Bb7 are sound."
+  },
+  "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/2N1B3/PPP1BPPP/R2QK2R w KQkq - 2 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c6d6da15adc28ff6",
+    "notes": "Plan 2 developed the light-squared bishop 'to b7 or c8' (it stands on c8); Plan 1 offered an English Attack with Be2 already played. Now O-O, Kh1, f2-f4 and Qe1-g3, and Black's ...Bb4 pin with ...b5 and ...Bb7. Spelling (defense, center, Maneuver)."
   }
 }

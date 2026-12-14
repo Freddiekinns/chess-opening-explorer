@@ -18873,7 +18873,7 @@
       "icsbot": "Trifunovic Variation, Alekhine "
     },
     "analysis_json": {
-      "description": "The Trifunovic Variation is a sharp and principled response to White's ambitious Four Pawns Attack. White seizes a massive space advantage, aiming for a decisive kingside attack, while Black adopts a solid, counter-punching strategy by developing the light-squared bishop before it can be trapped. This creates a complex, double-edged battle where White must justify their pawn advances against Black's attempts to undermine the overextended center, making it ideal for tactical players who thrive in dynamic and unbalanced positions.",
+      "description": "The Trifunovic Variation develops the light-squared bishop to f5 against the Four Pawns Attack, before ...e6 shuts it in. White has a huge pawn centre on c4, d4, e5 and f4 and a big space advantage, but must finish development while holding it together. Black aims to undermine that centre with ...e6, ...dxe5 and ...Nc6, then the breaks ...c5 or ...f6; if the centre cracks, White's advanced pawns become targets. This creates a complex, double-edged battle, ideal for tactical players who thrive in dynamic and unbalanced positions.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -18914,8 +18914,8 @@
         "Development vs. Space"
       ],
       "common_plans": [
-        "White: Consolidate the massive pawn center, often with Nc3 and Be3, and launch a kingside attack with moves like g4-g5 to overwhelm Black.",
-        "Black: Undermine White's center with pawn breaks like ...c5 or ...e6 followed by ...dxe5, pressure the d4-pawn, and create counterplay against White's overextended structure."
+        "White: Complete development with Nc3, Nf3, Be3 and Be2, castle, and keep the c4-d4-e5-f4 centre intact; once it is secure, the extra space supports a d4-d5 push or a kingside attack.",
+        "Black: Play ...e6, ...dxe5 and ...Nc6 to pressure the d4-pawn, then strike at the centre with ...c5 or ...f6 and create counterplay against White's overextended structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:14:57.788Z"
@@ -93179,7 +93179,7 @@
     "name": "Sicilian: Kan, 5.Nc3 Qc7 6.Bd3 Nf6 7.O-O",
     "scid": "B43o",
     "analysis_json": {
-      "description": "The Sicilian Kan is a flexible and resilient defense, characterized by a patient, strategic approach. Black avoids immediate confrontation, instead creating a solid pawn structure and preparing to react to White's plans. This particular line, with White's classical Bd3 and O-O setup, often leads to a complex middlegame where understanding pawn breaks and piece maneuvering is more crucial than memorizing sharp tactical lines. It's an excellent choice for versatile players who enjoy a rich, strategic battle and are comfortable outplaying their opponents in the long run.",
+      "description": "The Sicilian Kan is a flexible and resilient defence, characterised by a patient, strategic approach. Black avoids immediate confrontation, instead creating a solid pawn structure and preparing to react to White's plans. This particular line, with White's classical Bd3 and O-O setup, often leads to a complex middlegame where understanding pawn breaks and piece manoeuvring is more crucial than memorising sharp tactical lines. It's an excellent choice for versatile players who enjoy a rich, strategic battle and are comfortable outplaying their opponents in the long run.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93219,7 +93219,7 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Prepare a kingside attack, often with f4 and piece transfers like Qe1-g3. Alternatively, White can play c4 to create a Maroczy Bind, restricting Black's counterplay.",
+        "White: Build a kingside attack with Kh1, f4 and Qe1-g3 or Qf3, aiming for e4-e5 to drive the f6-knight away from the defence of the king.",
         "Black: Prepare the central break ...d5 to challenge White's control and free the position. Another key plan is to expand on the queenside with ...b5-b4 to create counterplay against White's pieces."
       ],
       "version": "1.0",
@@ -125328,7 +125328,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Classical Variation is a strategically rich and respected method of combating the Sicilian Dragon. Unlike the hyper-aggressive Yugoslav Attack, White opts for a more flexible development, aiming to control the center and slowly build pressure. The resulting middlegames are tense and double-edged, often revolving around White's central and kingside ambitions versus Black's powerful counterplay on the queenside and along the long diagonal, making it ideal for players who enjoy complex strategic battles with sharp tactical possibilities.",
+      "description": "The Classical Variation is a strategically rich and respected method of combating the Sicilian Dragon. Unlike the hyper-aggressive Yugoslav Attack, White opts for a more flexible development, aiming to control the centre and slowly build pressure. The resulting middlegames are tense and double-edged, often revolving around White's central and kingside ambitions versus Black's powerful counterplay on the queenside and along the long diagonal, making it ideal for players who enjoy complex strategic battles with sharp tactical possibilities.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -125371,10 +125371,10 @@
         "Thematic Exchange Sacrifice on c3"
       ],
       "common_plans": [
-        "White: Execute the f2-f4 pawn push to challenge Black's center and open the f-file for an attack.",
+        "White: Execute the f2-f4 pawn push to challenge Black's centre and open the f-file for an attack.",
         "Black: Generate queenside counterplay using the semi-open c-file, often with ...Rc8 and the ...a6-b5 pawn advance.",
         "White: Control the d5-square, often by exchanging knights on d4 and playing f4, to blunt the g7-bishop and restrict Black's pieces.",
-        "Black: Utilize the powerful g7-bishop to pressure White's center and queenside, and look for opportunities for the liberating ...d5 pawn break."
+        "Black: Utilise the powerful g7-bishop to pressure White's centre and queenside, and look for opportunities for the liberating ...d5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:47:24.365Z"

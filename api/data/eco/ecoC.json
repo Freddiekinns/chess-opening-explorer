@@ -84067,7 +84067,7 @@
       "icsbot": "Schlechter Variation, Three Knights "
     },
     "analysis_json": {
-      "description": "The Schlechter Variation is a dynamic and challenging line in the Three Knights Game, where both sides fight for the initiative from the outset. White's aggressive 4.Nd5 creates immediate central tension, while Black's solid 4...Nf6 aims to neutralize this pressure and complete development. The resulting positions are often strategically complex and tactical, appealing to players who enjoy a rich, non-symmetrical battle where understanding piece activity and tempo is key.",
+      "description": "The Schlechter Variation meets 3...Bb4 with 4.Nd5, offering to trade the knight for the bishop, and Black simply develops with 4...Nf6. After the usual 5.Nxb4 Nxb4 White has the bishop pair and can play quietly with c3 and d4, or take the e5-pawn with Nxe5, when Black counters with ...Qe7 against the knight and the e4-pawn. Black relies on quick development and active pieces to offset the two bishops, and the play is usually balanced rather than sharp.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -84105,10 +84105,10 @@
         "Bishop Pair vs. Better Pawn Structure"
       ],
       "common_plans": [
-        "White: Exchange on f6 (Nxf6+) to damage Black's pawn structure, then control the light squares and challenge Black's center with a timely d4.",
-        "White: Maintain the powerful d5-knight to restrict Black's development, provoke weaknesses, and create threats.",
-        "Black: Neutralize the d5-knight via exchange (...Nxd5) or challenge it, then complete development and fight for central control with a ...d5 pawn break.",
-        "Black: Accept a slightly compromised pawn structure after Nxf6+ in exchange for the bishop pair and long-term attacking chances against the white king."
+        "White: Trade the d5-knight for the b4-bishop with Nxb4 to gain the bishop pair, then aim for c3 and d4 to open the centre for the bishops.",
+        "White: Grab the e5-pawn with Nxe5 after the trade on b4, then meet Black's ...Qe7 counterattack on the knight and the e4-pawn with d4, leading to an open and more tactical game.",
+        "Black: When White takes the bishop, recapture with the c6-knight, then develop quickly with ...O-O, ...d6 and ...Re8, using active pieces and pressure on e4 to offset White's two bishops.",
+        "Black: If White takes on e5, hit back at once with ...Qe7 against the knight and the e4-pawn, and keep the b4-knight's jump to c2, forking king and rook, in mind as a threat."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:35:47.597Z"
@@ -115535,7 +115535,7 @@
     "name": "Spanish: Closed Berlin, 5.d4 Bd7",
     "scid": "C66",
     "analysis_json": {
-      "description": "The Closed Berlin is a classical and highly respected response to the Ruy Lopez, offering a more strategic and less forced alternative to the main 'Berlin Wall' endgame. By playing 4...d6 and 5...Bd7, Black creates an exceptionally solid pawn structure, aiming for a complex middlegame where maneuvering and long-term planning are paramount. This opening is perfect for patient, strategic players who excel at understanding central tension, piece placement, and accumulating small advantages in a closed to semi-open position.",
+      "description": "This line turns the Berlin into a Steinitz Defence Deferred: with 4...d6 and 5...Bd7 Black holds the e5-pawn with pieces and avoids the Berlin endgame altogether. After the usual 6.Nc3 Be7 7.Re1, castling at once walks into the Tarrasch trap, which costs Black material, so Black normally gives up the centre with ...exd4. White then has more space and freer piece play, while Black's position is cramped but solid. It suits patient players who are happy to defend and manoeuvre while waiting for a freeing break.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -115576,10 +115576,10 @@
         "Maneuvering and piece repositioning"
       ],
       "common_plans": [
-        "White: Exert central pressure with Nc3 and Re1, aiming to provoke weaknesses or achieve the d4-d5 pawn break.",
-        "Black: Solidify the center with ...Be7 and ...O-O, then challenge White's bishop with ...a6 and ...Na5.",
-        "White: Maintain the bishop on the a4-e8 diagonal to create long-term pressure on Black's structure.",
-        "Black: Seek counterplay through the ...c5 pawn break or by rerouting pieces to active squares."
+        "White: Develop with Nc3 and Re1, piling up on the e5-pawn so that Black has to give up the centre with ...exd4.",
+        "Black: Develop with ...Be7 and play ...exd4 before castling, then ...O-O and ...Re8 to put pressure on the e4-pawn along the e-file.",
+        "White: Once Black has given up the centre with ...exd4, recapture with the f3-knight and use the extra space: keep a knight on d4, defend e4 solidly, and prepare f4 or a slow queenside expansion while Black lacks active squares.",
+        "Black: Ease the cramp by trading pieces, often with ...Nxd4, and regroup with ...Bf8 behind the e-file pressure, looking for a freeing ...d5 break later."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:03:36.959Z"

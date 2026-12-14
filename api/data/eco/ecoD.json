@@ -15660,8 +15660,8 @@
         "Restricting Enemy Pieces"
       ],
       "common_plans": [
-        "For Black: Support the d4 pawn with moves like ...e5 and ...Nf6, develop pieces quickly to attack White's cramped position, and use the d4 pawn as a wedge to launch an attack.",
-        "For White: Challenge the d4 pawn immediately with moves like Nf3, e3, and eventually b4, develop pieces to target the d4 pawn and prove it is a weakness, and aim to consolidate the material advantage for the endgame."
+        "For Black: Support the d4-pawn with ...e5 and ...Nc6, win back the c5-pawn with ...Bxc5 when possible, and use the d4-pawn as a wedge that cramps White's development.",
+        "For White: Hit the d4-pawn with Nf3 and e3, keep the extra c5-pawn if Black allows it, and develop quickly to show that Black's space is not worth the pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:23:57.730Z"
@@ -71238,7 +71238,7 @@
       "icsbot": "Alekhine Variation, QGD "
     },
     "analysis_json": {
-      "description": "The 5.Qa4+ variation of the Ragozin is a sharp and forcing line where White immediately challenges Black's setup. This check forces a response, typically ...Nc6, leading to a tactical and concrete game centered around the initiative and piece activity. It is well-suited for aggressive players who enjoy seizing the initiative early and navigating complex, double-edged positions.",
+      "description": "The 5.Qa4+ variation of the Ragozin is a sharp and forcing line where White immediately challenges Black's setup. This check forces a response, typically ...Nc6, leading to a tactical and concrete game centred around the initiative and piece activity. It is well-suited for aggressive players who enjoy seizing the initiative early and navigating complex, double-edged positions.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -71278,8 +71278,8 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "White aims to exploit the pin on the c-file, often with Bg5, to pressure Black's center and disrupt development.",
-        "Black seeks to complete development, challenge White's active queen with moves like ...a6, and prove that White's early aggression is premature."
+        "White: After 5...Nc6, use the queen's pin on the c6-knight along the a4-e8 diagonal, develop with Bg5 or e3, and often bring the queen back to c2 once Black has castled.",
+        "Black: Answer the check with ...Nc6, castle to end the pin, and complete development quickly, keeping the b4-bishop's pressure on the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:50:23.154Z"
@@ -71637,7 +71637,7 @@
     "moves": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4 5. Qa4+",
     "name": "Queen's Gambit Declined: Ragozin Defense, Alekhine Variation",
     "analysis_json": {
-      "description": "The Ragozin Defense is a dynamic and ambitious system against the Queen's Gambit, and the Alekhine Variation with 5. Qa4+ is one of its sharpest and most direct tests. White immediately challenges the signature pin on c3, forcing Black into the response ...Nc6, which creates a unique and unbalanced pawn structure. This opening leads to a complex, tactical game where White seeks to exploit the slightly awkward placement of Black's knight, while Black relies on active pieces and central tension to generate counterplay. It is well-suited for tactical players who enjoy concrete, theoretical battles and are comfortable in less-traveled territory.",
+      "description": "The Alekhine Variation of the Ragozin, 5.Qa4+, checks along the a4-e8 diagonal and is usually met by 5...Nc6, which blocks Black's c-pawn and leaves the knight pinned until Black castles. White hopes the c6-knight will prove awkward, since it rules out the freeing ...c5, while Black relies on quick development, the b4-bishop's pressure on c3 and central breaks such as ...dxc4 or ...e5. It suits players who like concrete, theoretical battles.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -71678,8 +71678,8 @@
         "Early Queen Activity"
       ],
       "common_plans": [
-        "White: Play a3 to challenge the b4-bishop, complete development, and try to exploit the blocked c-pawn by controlling the center and preparing an eventual e4 push.",
-        "Black: Solidify the b4-bishop with ...a5, complete development, and use active pieces to create counterplay against White's center, often preparing a timely ...e5 pawn break."
+        "White: Play a3 to challenge the b4-bishop, complete development, and try to exploit the blocked c-pawn by controlling the centre and preparing an eventual e4 push.",
+        "Black: Solidify the b4-bishop with ...a5, complete development, and use active pieces to create counterplay against White's centre, often preparing a timely ...e5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:52:44.385Z"
@@ -79444,7 +79444,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Semi-Slav Accepted, often leading to the Botvinnik or Anti-Meran systems, is one of the sharpest and most theoretically demanding openings in chess. Black challenges White's central control by capturing the c4-pawn, leading to a wild, tactical battle where White sacrifices for a powerful initiative against the Black king. This opening is perfect for aggressive, well-prepared players who thrive in complex, double-edged positions and have a knack for both attack and defense under pressure.",
+      "description": "The Semi-Slav Accepted, usually leading to the Botvinnik or the Anti-Moscow Gambit, is one of the sharpest and most theoretical openings in chess. Black takes on c4 and holds the pawn with ...b5, and after 6.e4 White often gives material for a powerful initiative, with both sides' kings and passed pawns in play. It suits aggressive, well-prepared players who thrive in complex, double-edged positions and enjoy both attack and defence.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -79487,8 +79487,8 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "White: Play e4 immediately to seize the center, develop rapidly, and launch a direct attack on the Black king, often sacrificing material to maintain momentum.",
-        "Black: Attempt to consolidate the extra c4-pawn with ...b5, develop the queenside pieces to create counter-threats, and navigate the tactical storm to survive into a favorable endgame."
+        "White: Play 6.e4 at once; in the Botvinnik, 6...b5 7.e5 h6 8.Bh4 g5 9.Nxg5 gives up a piece for a wild fight in which White's strong pawns and attack balance the material.",
+        "Black: Hold the c4-pawn with ...b5, then develop with ...Nbd7, ...Bb7 and ...Qb6, break with ...c5 and often castle queenside in the Botvinnik lines."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:31:26.620Z"

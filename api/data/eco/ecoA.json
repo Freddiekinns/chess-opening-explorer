@@ -10466,7 +10466,7 @@
     "moves": "1. Nc3 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4",
     "name": "Van Geet Opening: Sicilian Two Knights",
     "analysis_json": {
-      "description": "This opening immediately transposes into a standard Open Sicilian, offering a flexible, less-trodden path into one of chess's most dynamic battlegrounds. The character of the game is a sharp, double-edged struggle where White fights for central space and initiative, while Black seeks counterplay on the queenside and challenges White's control. It is ideal for tactical players who enjoy open positions and are well-versed in the strategic ideas of the Sicilian Defense.",
+      "description": "This line reaches an Open Sicilian pawn structure by an unusual move order: White has recaptured on d4 with the e-pawn still at home, so e2-e4 next usually transposes into a standard Open Sicilian, while the knight on c3 already rules out a Maroczy Bind with c4. The character of the game is a sharp, double-edged struggle where White fights for central space and initiative, while Black seeks counterplay on the queenside and challenges White's control. It is ideal for tactical players who enjoy open positions and are well-versed in the strategic ideas of the Sicilian Defence.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -10506,8 +10506,8 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Seize central control, develop pieces to active squares, and often prepare a kingside attack or apply pressure on the d-file.",
-        "Black: Utilize the semi-open c-file for pressure, challenge the center with pawn breaks like ...e5 or ...d5, and create queenside counterplay."
+        "White: Play e2-e4 to reach an Open Sicilian, develop pieces to active squares, and often prepare a kingside attack or apply pressure on the d-file.",
+        "Black: Use the half-open c-file for pressure, consider Accelerated Dragon set-ups with ...g6 (no Maroczy Bind is possible with the knight on c3), and challenge the centre with ...e5 or ...d5."
       ],
       "books": [
         {
@@ -47926,7 +47926,7 @@
     "name": "English: Kramnik-Shirov, 3.g3 Bxc3 4.bxc3",
     "scid": "A21",
     "analysis_json": {
-      "description": "This variation of the English Opening leads to a deeply strategic and positional struggle. By accepting doubled pawns, White gains a powerful center with the c4-pawn controlling the key d5 square and prepares to fianchetto the light-squared bishop for long-range pressure. This opening is perfect for patient, strategic players who enjoy maneuvering and exploiting long-term structural imbalances rather than engaging in immediate tactical skirmishes.",
+      "description": "This variation of the English Opening leads to a deeply strategic and positional struggle. By accepting doubled pawns, White gains a powerful centre with the c4-pawn controlling the key d5 square and prepares to fianchetto the light-squared bishop for long-range pressure. This opening is perfect for patient, strategic players who enjoy manoeuvring and exploiting long-term structural imbalances rather than engaging in immediate tactical skirmishes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -47967,8 +47967,8 @@
         "Structural Imbalance"
       ],
       "common_plans": [
-        "White's primary plan is to complete the fianchetto with Bg2, control the center with a timely d4 push, and use the open b-file for the rook. White will exert long-term pressure on the h1-a8 diagonal and the d5 square, aiming to prove that central control outweighs the structural weakness.",
-        "Black aims to challenge White's central control, often with moves like ...d6 followed by ...d5, or by putting pressure on the c4-pawn. Black will develop pieces to active squares, seek counterplay, and try to exploit the static weakness of the doubled c-pawns in the long run."
+        "White's primary plan is to complete the fianchetto with Bg2, control the centre with a timely d4 push, and use the half-open b-file for the rook. White will exert long-term pressure on the h1-a8 diagonal and the d5 square, aiming to prove that the bishop pair and central control outweigh the structural weakness.",
+        "Black aims to fix the doubled c-pawns, often with ...d6 and ...c5, or to target c4 with ...Nc6-a5 and ...b6, develops with ...Nf6 and ...O-O, and keeps the position closed to blunt White's bishop pair."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:49:16.279Z"
@@ -64853,7 +64853,7 @@
     "name": "English: Symmetrical, 2...Nf6 3.g3",
     "scid": "A34",
     "analysis_json": {
-      "description": "The Symmetrical English with 3.g3 is a highly flexible and strategic system where White fianchettoes the light-squared bishop to exert long-term pressure on the central d5-square and the long diagonal. Black immediately challenges this setup with ...d5, leading to a complex positional battle centered around control of key squares and subtle piece maneuvering. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding the nuances of pawn structures and piece placement.",
+      "description": "The Symmetrical English with 3.g3 is a highly flexible and strategic system where White fianchettoes the light-squared bishop to exert long-term pressure on the central d5-square and the long diagonal. Black immediately challenges this setup with ...d5, leading to a complex positional battle centred around control of key squares and subtle piece manoeuvring. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding the nuances of pawn structures and piece placement.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -64896,9 +64896,9 @@
       ],
       "common_plans": [
         "White aims to complete development (Nf3, O-O), use the Bg2 to control the long diagonal, and often prepares queenside expansion with Rb1 and b4.",
-        "Black's main plan involves neutralizing the pressure on d5, often by retreating the knight (e.g., 5...Nc7) to prepare ...e6 and challenge White's control.",
-        "A key decision for Black is whether to play ...Nxc3, conceding the bishop pair for a damaged white pawn structure, which fundamentally changes the nature of the game.",
-        "Both sides maneuver for control of the center and queenside, often leading to complex endgames where small structural differences become decisive."
+        "Black's main plan involves neutralising the pressure on d5, often by retreating the knight (5...Nc7) and following with ...Nc6 and ...e5, a reversed Maroczy set-up with pawns on c5 and e5.",
+        "A key decision for Black is whether to exchange knights on c3 with ...Nxc3: White recaptures with the b-pawn and gets a strong pawn centre (with d4 to come) and the half-open b-file against Black's queenside, so Black usually keeps the knight with ...Nc7 or ...Nb6.",
+        "Both sides manoeuvre for control of the centre and queenside, often leading to complex endgames where small structural differences become decisive."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T13:40:15.146Z"

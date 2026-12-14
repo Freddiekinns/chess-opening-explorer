@@ -26206,7 +26206,7 @@
     "name": "Slav: 4.e3 Bf5 5.Nc3 e6 6.Bd3 Bxd3",
     "scid": "D12l",
     "analysis_json": {
-      "description": "This variation of the Slav Defense leads to a quiet, highly strategic game. By exchanging the light-squared bishops early, Black solves their main opening problem, resulting in an extremely solid and resilient pawn structure. The game's character revolves around White's attempt to utilize the long-term advantage of the bishop pair against Black's robust setup and queenside counterplay, making it ideal for patient players who excel at maneuvering and long-term planning.",
+      "description": "This variation of the Slav Defence leads to a quiet, highly strategic game. By exchanging the light-squared bishops at once (White recaptures with the queen), Black solves the usual problem of the c8-bishop and keeps a solid ...c6, ...d5 and ...e6 structure. White, with a lead in development and a little more space, aims for the e3-e4 break, while Black looks to free the position with ...dxc4 followed by ...e5 or ...c5. It suits patient players who excel at manoeuvring and long-term planning.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -26246,8 +26246,8 @@
         "Queenside Pawn Majority"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair by preparing the e3-e4 pawn break to open the center. Expand on the queenside with the pawn majority (a4, b4). Systematically improve piece placement while preventing Black's counterplay.",
-        "Black: Initiate a minority attack on the queenside with ...b5-b4 to create a weakness on c4. Prepare the ...c5 pawn break to challenge White's center. Neutralize White's bishops and aim for a favorable endgame."
+        "White: Recapture with Qxd3, castle and prepare the e3-e4 break to gain central space; if Black takes on c4, recapture with the queen and keep the more active pieces.",
+        "Black: Develop with ...Nbd7 and ...Bd6 or ...Bb4, castle, then free the game with ...dxc4 followed by ...e5 or ...c5, aiming for an equal, solid position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:51:00.939Z"
@@ -121797,7 +121797,7 @@
       "icsbot": "Seville Variation, Grunfeld "
     },
     "analysis_json": {
-      "description": "The Classical Exchange Gruenfeld is a battleground of strategic ideas, pitting White's formidable pawn center against Black's dynamic piece play. White aims to consolidate their spatial advantage and use it as a springboard for an attack, while Black relentlessly pressures the d4-pawn, seeking to undermine the center and seize the initiative. This opening leads to sharp, strategically complex middlegames and is perfect for ambitious players who thrive in dynamic, double-edged positions and have a deep understanding of pawn structures and counterattack.",
+      "description": "The Classical Exchange Gruenfeld is a battleground of strategic ideas, pitting White's formidable pawn centre against Black's dynamic piece play. White aims to consolidate their spatial advantage and use it as a springboard for an attack, while Black relentlessly pressures the d4-pawn, seeking to undermine the centre and seize the initiative. This opening leads to sharp, strategically complex middlegames and is perfect for ambitious players who thrive in dynamic, double-edged positions and have a deep understanding of pawn structures and counterattack.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -121839,10 +121839,10 @@
         "The Power of the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn, often with moves like Rb1, and prepare to use the central space to launch a kingside attack, sometimes involving an f2-f4 push.",
+        "White: Meet ...Bg4 with f3; if Black follows with ...Na5, choose between Bd3 and the sharp Bxf7+, keep the d4-pawn well protected, and look for d4-d5 to gain space.",
         "Black: Increase pressure on d4 with moves like ...Qa5 and ...Bg4. Often exchanges on d4 (...cxd4) to open lines for the pieces and create a queenside pawn majority.",
-        "White: Restrict Black's counterplay, trade Black's active pieces (especially the Bg7), and slowly convert the space advantage into a tangible plus.",
-        "Black: Create queenside counterplay, often with an ...a5-a4 push, to distract White from their central and kingside plans."
+        "White: If Black exchanges on d4, recapture with the c3-pawn to keep a full centre, and use it to restrict Black's pieces while the rooks come to c1 and d1.",
+        "Black: Create queenside counterplay with ...Na5 against the c4-bishop and a rook or queen on the c-file, aiming to turn the queenside majority into a passed pawn in the long run."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:14:51.173Z"

@@ -4954,7 +4954,7 @@
     "name": "French: Exchange, 4.c4 Nf6 5.Nc3 Be7",
     "scid": "C01f",
     "analysis_json": {
-      "description": "This variation transforms the typically placid French Exchange into a rich, strategic battle. By playing 4.c4, White immediately challenges the center, often leading to positions resembling a Queen's Gambit Declined or Semi-Tarrasch, frequently featuring an Isolated Queen's Pawn (IQP) for one side. The game revolves around controlling the central squares, understanding the dynamic potential versus the long-term weakness of the IQP, and careful piece maneuvering. It is ideal for strategic players who appreciate classical structures and long-term planning.",
+      "description": "This variation transforms the typically placid French Exchange into a rich, strategic battle. By playing 4.c4, White immediately challenges the centre, often leading to positions resembling a Queen's Gambit Declined or Semi-Tarrasch, frequently featuring an Isolated Queen's Pawn (IQP) for one side. The game revolves around controlling the central squares, understanding the dynamic potential versus the long-term weakness of the IQP, and careful piece manoeuvring. It is ideal for strategic players who appreciate classical structures and long-term planning.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -4998,8 +4998,8 @@
       "common_plans": [
         "For the side with the IQP: Use the pawn to support a kingside attack and leverage open files for piece activity before it becomes a weakness.",
         "For the side playing against the IQP: Blockade the isolated pawn (typically on d4 or d5), trade minor pieces to reduce the opponent's attacking potential, and aim to win the pawn in the endgame.",
-        "White often seeks to complete development, control the center, and use the d4-square as an outpost.",
-        "Black aims to neutralize White's central pressure, often with ...c5 or ...Bb4, and challenge for the initiative."
+        "White: Develop with Bd3 or Be2 and castle, keeping pressure on d5 with the c4-pawn; if Black takes on c4, the recapture leaves White an isolated d4-pawn that backs active piece play and a knight on e5.",
+        "Black: Castle and develop with ...Nc6 and ...Bg4 or ...Be6 to pressure d4; after taking on c4, blockade White's isolated d-pawn with a knight on d5 and aim to win it in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:49:56.922Z"
@@ -8752,7 +8752,7 @@
     "name": "French: Tarrasch, Guimard, 4.Ngf3",
     "scid": "C03o",
     "analysis_json": {
-      "description": "The Guimard Variation of the Tarrasch French is a flexible and strategic system where Black immediately challenges White's central control. Unlike more traditional French lines, this opening often leads to a more open and fluid game focused on piece play rather than locked pawn structures. It's an excellent choice for players who prefer to understand strategic concepts and piece maneuvering over memorizing long, sharp theoretical variations.",
+      "description": "In the Guimard Variation Black develops the queen's knight to c6, hitting d4 at once but blocking the c-pawn, so the usual French ...c5 break is harder to arrange. After 4.Ngf3 Nf6 White normally gains space with 5.e5 Nd7, and the game turns on the locked centre: White supports the d4 and e5 pawns with c3 or Nb3 and Bd3, while Black strikes at the chain with ...f6, or reroutes the c6-knight to free the c-pawn for ...c5. It suits players happy in closed French structures who prefer piece play against the centre to long theoretical lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -8792,10 +8792,10 @@
         "Flexible development schemes"
       ],
       "common_plans": [
-        "White: Solidify the center with c3, develop harmoniously with Be2 and O-O, and use the space advantage to build an attack or squeeze Black.",
-        "Black: Increase pressure on d4 with ...Nf6, develop the light-squared bishop actively, and prepare pawn breaks like ...c5 or ...f6 to undermine White's center.",
-        "White: Exchange on d5 (exd5) to clarify the central tension and play against a potentially isolated d5-pawn.",
-        "Black: Trade knights on d4 to disrupt White's structure and seek counterplay against the resulting pawn weaknesses."
+        "White: Answer ...Nf6 with e5, then support the chain with c3 or Nb3 and Bd3, castle, and use the extra space for a kingside build-up.",
+        "Black: Hit the centre with ...Nf6 and, after e5 and ...Nd7, break with ...f6; reroute the c6-knight (for example via e7) to free the c-pawn for ...c5.",
+        "White: Release the tension with exd5 exd5 for a quieter, symmetrical structure, then develop with Bb5, pinning the c6-knight, and castle, aiming for a small edge from the more active pieces.",
+        "Black: Once White has played e5 and Black has answered ...f6, use the half-open f-file after the exchange on e5, with ...Be7, ...O-O and the rooks, to target e5 and d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:10:37.408Z"
@@ -118329,7 +118329,7 @@
     "name": "Spanish: Exchange, 5.O-O Bd6 6.d4 exd4",
     "scid": "C68m",
     "analysis_json": {
-      "description": "This variation of the Ruy Lopez Exchange leads to a strategically rich and open game, defined by a classic imbalance. White accepts a damaged pawn structure for Black in exchange for the bishop pair, but Black's active development with ...Bd6 and the quick central exchange creates a dynamic struggle. The game revolves around White's attempt to leverage a kingside pawn majority versus Black's efforts to prove the superiority of the two bishops in an open position. This opening is excellent for strategic players who enjoy fighting for the initiative based on long-term positional factors.",
+      "description": "In this Ruy Lopez Exchange White has given up the bishop for the c6-knight to double Black's c-pawns, and 6.d4 exd4 trades White's d-pawn for Black's e-pawn, leaving White a healthy four-against-three kingside majority. Black's compensation is the bishop pair and easy development. After 7.Qxd4 the queen eyes g7, so Black usually shuts the diagonal with ...f6 and develops with ...Be6 and ...Ne7. White wants exchanges and an endgame in which the majority produces a passed pawn; Black wants to keep pieces on and make the two bishops tell. It suits strategic players comfortable with long-term structural play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -118371,8 +118371,8 @@
         "Transition to the Endgame"
       ],
       "common_plans": [
-        "White: After 7.Qxd4, control the d-file, prepare a kingside pawn storm (f4-g4-h4) to create a passed pawn, and restrict the mobility of Black's bishops.",
-        "Black: Use the bishop pair to create threats, challenge White's central queen with ...f6, develop the light-squared bishop actively, and seek counterplay on the queenside or against the white king."
+        "White: After 7.Qxd4, develop with Be3, Nbd2 and the rooks to the d-file, seek piece exchanges, and advance the kingside majority with f4 and e5 to create a passed pawn while keeping Black's bishops restricted.",
+        "Black: Meet 7.Qxd4 with ...f6 to shut the queen's diagonal towards g7, develop with ...Be6, ...Ne7 and ...Qd7, and use the bishop pair to keep the pieces active and avoid a simple endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:16:37.221Z"

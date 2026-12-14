@@ -36040,5 +36040,65 @@
     "verdict": "fixed",
     "contentHash": "b5362cb7420b7fa6",
     "notes": "Plans 1 and 2 (Nc3/Be3, 'open e-file' while the e5-pawn stands, ...Be6/...c6) made concrete around 6...exd4, Nxf7 and Qf3+, Re1 or Qe2+, ...Be7 and castling. Spelling (center, neutralize)."
+  },
+  "rnbq1rk1/ppp1ppbp/5np1/3p4/2PP1B2/2N2N2/PP2PPPP/R2QKB1R w KQ - 4 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "e85bb5e681743e38",
+    "notes": "Overview called the f4-bishop light-squared; it is dark-squared. Spelling (Defense, maneuvering, center)."
+  },
+  "r1bqkb1r/pp1p1ppp/2n1pn2/8/3NP3/2N5/PPP1BPPP/R1BQK2R b KQkq - 4 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "2521f515fb4866ce",
+    "notes": "Plan 1 mixed an English Attack f3/g4 set-up into a Be2 line; now O-O, Be3, Kh1 and f4, watching the ...Bb4 pin and ...d5. Spelling (favor, maneuvering, center)."
+  },
+  "rnbqkbnr/2pppppp/p7/1p6/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "bb1d9e9b8c2878b5",
+    "notes": "Plan 3 ignored that 2...b5 attacks the c4-bishop; now 3.Bb3 or 3.Bd5 first, then d4 and protecting e4. Spelling (center)."
+  },
+  "rnbqkbnr/pppp1p1p/8/4N3/2B1Ppp1/8/PPPP2PP/RNBQK2R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "bbd8e1b81b36b567",
+    "notes": "Plan 1 (targeting 'f7 and h4') made concrete: 5...Qh4+ 6.Kf1, ...Nh6 defending f7, ...f3; d4 for White."
+  },
+  "r1bqkbnr/ppp2ppp/3p4/8/3QP3/3B4/PPP2PPP/RNB1K2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "e98f886fc67d54c6",
+    "notes": "Plans called ...c5 Black's freeing central break (it only kicks the d4-queen and weakens d5); rewritten around development, the half-open e-file and gaining time on the queen. Castling written 0-0."
+  },
+  "rnbqkbnr/p1p1pppp/8/1p6/2pP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c0557df4783e84b4",
+    "notes": "Plan 2 recommended ...a6 to support b5, which loses a rook to a4, axb5 axb5 Rxa8; now ...c6, with White's exchange on b5 and b-pawn push."
+  },
+  "rnbqkbnr/2pppppp/p7/1p6/2PPP3/8/PP3PPP/RNBQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "1a126b83bdd078a9",
+    "notes": "Plan 3 (a3 and f4 'barrier') replaced with recapturing on c4 with the bishop and protecting e4 against ...Bb7. Spelling (center)."
+  },
+  "rnbqk1nr/ppp2ppp/3b4/3Pp3/8/5N2/PPPP1PPP/RNBQKB1R w KQkq - 1 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "39035fb60455d720",
+    "notes": "Plan 1 promised threats along the f-file, closed by Black's own f7-pawn, and missed ...e4; rewritten. Spelling (center, neutralize, favorable)."
+  },
+  "rnbqkb1r/pppp1ppp/4p3/4P3/3Pn3/8/PPP2PPP/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "fa34f9c855266e73",
+    "notes": "Plan 1 recommended f3 against the e4-knight, which 3...e6 meets with ...Qh4+; now Bd3 and c4. Spelling (Defense, center)."
+  },
+  "rnbqkb1r/pppp1Bpp/8/4p3/4n3/5N2/PPPP1PPP/RNBQK2R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "ok",
+    "contentHash": "841f6030dd9b7213",
+    "notes": ""
   }
 }

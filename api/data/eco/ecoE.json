@@ -30170,7 +30170,7 @@
       "ct": "Queen's Indian Defense, Classical Variation"
     },
     "analysis_json": {
-      "description": "The Nimzowitsch Line of the Queen's Indian is a classical and highly respected defense, characterized by Black's direct challenge to the center with ...d5. This leads to a rich, strategic battle where understanding pawn structures, particularly the Isolated Queen's Pawn, is paramount. It is an excellent choice for patient, positional players who enjoy maneuvering and accumulating small advantages in a solid, low-risk framework.",
+      "description": "The Nimzowitsch Line of the Queen's Indian is a classical and highly respected defence, characterised by Black's direct challenge to the centre with ...d5. This leads to a rich, strategic battle where understanding pawn structures is paramount: the d5-pawn after an exchange on d5, and the hanging pawns on c5 and d5 that a later ...c5 often produces. It is an excellent choice for patient, positional players who enjoy manoeuvring and accumulating small advantages in a solid, low-risk framework.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -30211,8 +30211,8 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "White: Resolve central tension with cxd5 to create an IQP for Black, which is then blockaded and attacked.",
-        "Black: Maintain central control, use the dynamic potential of an IQP if it arises, and neutralize White's queenside pressure.",
+        "White: Exchange with cxd5, and after Black recaptures with the e-pawn press on d5 and the queenside with Bf4, Rc1 and Ne5, ready to meet ...c5 by targeting the hanging pawns.",
+        "Black: Recapture on d5 with the e-pawn, develop the b8-knight to a6 or d7, and play ...c5, accepting hanging pawns in return for active pieces.",
         "White: Prepare the e3-e4 pawn break to seize central space and challenge Black's setup.",
         "Black: Complete development, reroute the knight from f6 (e.g., to d7), and prepare the ...c5 pawn break to undermine White's d4-pawn."
       ],
@@ -67940,7 +67940,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Classical Variation of the Fianchetto King's Indian is a battleground of strategic ideas where both sides adopt solid, principled setups. White establishes a broad pawn center and fianchettoes the light-squared bishop, aiming for central control and a potential queenside space advantage. Black counters with the typical KID structure, challenging the center and preparing for a kingside attack, often initiated by the ...f5 pawn break. This opening leads to a complex, strategically deep struggle, ideal for players who enjoy long-term planning and understanding the nuances of pawn structures and piece maneuvering.",
+      "description": "The Classical Variation of the Fianchetto King's Indian is a battleground of strategic ideas where both sides adopt solid, principled setups. White establishes a broad pawn centre and fianchettoes the light-squared bishop, aiming for central control and a potential queenside space advantage. Black counters with the typical KID structure, challenging the centre and preparing for a kingside attack, often initiated by the ...f5 pawn break. This opening leads to a complex, strategically deep struggle, ideal for players who enjoy long-term planning and understanding the nuances of pawn structures and piece manoeuvring.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -67980,9 +67980,9 @@
       ],
       "common_plans": [
         "White: Maintain central control and prepare the d4-d5 push to gain space, blunt the Bg7, and launch a queenside attack with moves like Rb1 and b4.",
-        "Black: Prepare and execute the thematic ...f5 pawn break to launch a kingside attack, often preceded by moves like ...Re8 and ...Nf8.",
-        "White: Exchange on e5 (after ...exd4) to clarify the central structure and target the d6-pawn, while developing a positional advantage.",
-        "Black: Challenge the center with ...exd4 to open the long diagonal for the Bg7 and create dynamic, unbalanced play."
+        "Black: If White closes the centre with d5, prepare and execute the thematic ...f5 pawn break, usually after moving the f6-knight to h5 or e8.",
+        "White: Recapture with the knight if Black exchanges on d4, then guard e4 with h3, Re1 and Be3, and use the extra space to restrict Black's pieces.",
+        "Black: Challenge the centre with ...exd4 to open the long diagonal for the Bg7 and create dynamic, unbalanced play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:28:28.494Z"
@@ -68116,7 +68116,7 @@
     "name": "King's Indian: Fianchetto, Classical, 8.e4 c6",
     "scid": "E68j",
     "analysis_json": {
-      "description": "The King's Indian Fianchetto with 8...c6 is a highly strategic and robust system where Black adopts a solid, waiting approach. Instead of immediate confrontation, Black prepares to undermine White's classical space advantage through queenside expansion (...b5) or a timely central exchange, leading to a complex, maneuvering middlegame. This opening is perfect for patient, strategic players who excel at long-term planning and creating counterplay from a compact position.",
+      "description": "The King's Indian Fianchetto with 8...c6 is a highly strategic and robust system where Black adopts a solid, waiting approach. Instead of immediate confrontation, Black prepares to undermine White's classical space advantage through queenside expansion (...b5) or a timely central exchange, leading to a complex, manoeuvring middlegame. This opening is perfect for patient, strategic players who excel at long-term planning and creating counterplay from a compact position.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68160,10 +68160,10 @@
         "Fighting for the d5-square"
       ],
       "common_plans": [
-        "White: Maintain central control, often with moves like Rb1 or a3 to prepare for Black's ...b5 break, and slowly build up pressure.",
-        "Black: Prepare and execute the ...b5 pawn break to challenge White's center and create queenside counterplay.",
-        "Black: Exchange on d4 (...exd4) to open lines and target the d4-pawn, often coordinating with ...Re8 and ...Qa5.",
-        "White: If the center becomes blocked, White may seek to organize a kingside attack."
+        "White: Hold the centre with h3, Be3 and Qc2 or Re1, keeping the tension and ready to recapture with the knight if Black exchanges on d4.",
+        "Black: Prepare and execute the ...b5 pawn break to challenge White's centre and create queenside counterplay.",
+        "Black: Exchange with ...exd4, and after the knight recaptures press on the e4-pawn with ...Re8, often adding ...Qb6 against the d4-knight and b2.",
+        "White: If Black plays slowly, close the centre with d4-d5 and expand on the queenside, while Black looks for ...f5 or an exchange on d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:29:34.057Z"

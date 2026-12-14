@@ -647,4 +647,4 @@ independent reviewer before commit; notes per page are in
 | 2026-12-14 07:09 | 2      | 10    | 10 (1 / 7 / 2) / 0 / 0 | 16 / 2; re-review 1 / 0 (1 fixed and re-accepted, 1 plan restored to old text); 1 plan reworded for the parser before review | none (batch 2026-12-14-51) |
 | 2026-12-14 07:14 | 2      | 15    | 15 (5 / 4 / 6) / 0 / 0 | 22 / 1; re-review 1 / 0 (fixed and re-accepted); 3 plans reworded for the parser before review | none; 5 follow-ups to batch 51 (spelling left in untouched plans) (batch 2026-12-14-52) |
 | 2026-12-14 07:18 | 2      | 10    | 10 (2 / 7 / 1) / 0 / 0 | 19 / 0; 1 plan reworded for the parser before review | none (batch 2026-12-14-53) |
-| 2026-12-14 07:22 | 2      | 10    | 10 (2 / 4 / 4) / 0 / 0 | 10 / 2; re-review 2 / 0 (both fixed and re-accepted); 3 plans reworded for the parser before review | none (batch 2026-12-14-54) |
+| 2026-12-14 07:22 | 2      | 10    | 10 (2 / 4 / 4) / 0 / 0 | 10 / 2; re-review 2 / 0 (both fixed and re-accepted); 3 plans reworded for the parser before review | none; `npm run test:all` passed after batch 54 (1,278 Jest, 844 Vitest) (batch 2026-12-14-54) |

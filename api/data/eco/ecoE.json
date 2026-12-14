@@ -237,10 +237,10 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Control the center (especially e4), utilize the long diagonal for the g2-bishop, and create pressure on the queenside.",
-        "Black: Solidify the center with ...d5, challenge White's control of e4, and seek counterplay by either targeting the d4 pawn or expanding on the queenside with ...c5 or ...b6.",
-        "White: After 4.Bd2 Bxd2+, play to exploit the long-term advantage of the bishop pair in an open position.",
-        "Black: After 4.Bd2 Bxd2+, aim to keep the position closed to nullify White's bishop pair and prove that the simplified structure is equal."
+        "White: Control the centre (especially e4), utilise the long diagonal for the g2-bishop, and create pressure on the queenside.",
+        "Black: Solidify the centre with ...d5, challenge White's control of e4, and seek counterplay by either targeting the d4 pawn or expanding on the queenside with ...c5 or ...b6.",
+        "White: After 4.Bd2, play Bg2 and Nf3; if Black trades bishops on d2, the exchange of dark-squared bishops leaves White a comfortable Catalan with the g2-bishop on the long diagonal.",
+        "Black: After 4.Bd2, either trade bishops for an easy game or keep the tension with ...Be7 or ...Qe7, then play ...d5 and blunt the g2-bishop with ...c6, or take on c4 and try to hold the pawn with ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:30:06.985Z"
@@ -2472,7 +2472,7 @@
     "name": "Catalan: 4...c6 5.Nf3 Nbd7",
     "scid": "E01",
     "analysis_json": {
-      "description": "This variation of the Catalan represents one of Black's most solid and reliable responses, establishing a robust central pawn triangle often seen in the Semi-Slav Defense. The game takes on a highly strategic character, where Black aims to neutralize the pressure from White's fianchettoed bishop before launching counter-play, often via the ...b5 pawn break. This opening is perfect for patient, positional players who enjoy maneuvering, understanding pawn structures, and gradually outplaying their opponents in a complex middlegame.",
+      "description": "This variation of the Catalan represents one of Black's most solid and reliable responses, establishing a robust central pawn triangle often seen in the Semi-Slav Defence. The game takes on a highly strategic character, where Black aims to neutralise the pressure from White's fianchettoed bishop before launching counter-play, often via the ...b5 pawn break. This opening is perfect for patient, positional players who enjoy manoeuvring, understanding pawn structures, and gradually outplaying their opponents in a complex middlegame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -2515,8 +2515,8 @@
       "common_plans": [
         "White: Play Qc2, O-O, and place rooks on d1 and c1 to build pressure. White aims to prove the strength of the Bg2 and may prepare the e2-e4 pawn break.",
         "Black: Complete development with ...Be7 and ...O-O. The main plan is to achieve the liberating ...b7-b5 pawn break to challenge White's central control and free the light-squared bishop.",
-        "White: Maneuver to restrict Black's ...b5 break or meet it favorably, often trying to create a passed d-pawn if Black captures on c4.",
-        "Black: Reroute the b8-knight (e.g., to f8 via d7) to support the center or prepare an eventual ...e6-e5 break. Black seeks to fully equalize and then exploit any overextension by White."
+        "White: If Black takes on c4, win the pawn back with Qc2 or Qa4; if Black follows up with ...b5, answer with a4 to open the queenside.",
+        "Black: Prepare the ...e5 break with ...Qc7, or ...Be7, ...O-O and ...Re8, or take on c4 and use ...b5 to free the c8-bishop on b7, aiming to equalise first and then exploit any overextension by White."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:50:59.227Z"
@@ -50161,7 +50161,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Normal Variation is one of the most classical and respected lines in the Nimzo-Indian Defense, leading to a strategically rich and complex middlegame. White aims for a solid central setup, preparing to develop harmoniously and challenge Black's control of the e4-square. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn structures, and fighting for long-term positional advantages rather than engaging in immediate tactical brawls.",
+      "description": "The Normal Variation is one of the most classical and respected lines in the Nimzo-Indian Defence, leading to a strategically rich and complex middlegame. White aims for a solid central setup, preparing to develop harmoniously and challenge Black's control of the e4-square. This opening is perfect for strategic players who enjoy manoeuvring, understanding pawn structures, and fighting for long-term positional advantages rather than engaging in immediate tactical brawls.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -50202,8 +50202,8 @@
         "Blockade on light squares"
       ],
       "common_plans": [
-        "White: Complete development with Nge2 (or f3), play a3 to force a decision from the b4-bishop, and prepare the central advance e3-e4. If Black exchanges on c3, White will leverage the long-term advantage of the bishop pair.",
-        "Black: Challenge White's center with the ...c5 pawn break, often followed by ...b6 and ...Bb7 to control the long diagonal and pressure the e4-square. Black aims to create a solid, flexible structure and exploit any weaknesses in White's camp."
+        "White: Complete development with Nge2 (or Nf3), play a3 to force a decision from the b4-bishop, and prepare the central advance e3-e4. If Black exchanges on c3, White will leverage the long-term advantage of the bishop pair.",
+        "Black: Challenge White's centre with the ...c5 pawn break, often followed by ...b6 and ...Bb7 to control the long diagonal and pressure the e4-square. Black aims to create a solid, flexible structure and exploit any weaknesses in White's camp."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:50:49.844Z"

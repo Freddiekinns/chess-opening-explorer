@@ -36122,8 +36122,8 @@
   "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N5/PPP1BPPP/R1BQK1NR b KQkq - 1 4": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "8f8b8b9662c77498",
-    "notes": "Plan 1's queenside expansion with a3 and b4 is not this Classical Pirc's plan; now Nf3, O-O, h3/Be3/Re1 and holding or advancing d4-d5. Spelling (Defense, outmaneuver, center)."
+    "contentHash": "44f22b34dfb994ea",
+    "notes": "Plan 1's queenside expansion with a3 and b4 is not this Classical Pirc's plan; now Nf3, O-O, h3/Be3/Re1 and holding or advancing d4-d5. Spelling (Defense, outmaneuver, center). Follow-up in batch 27: spelling (outmaneuver)."
   },
   "rnbqkb1r/ppp2ppp/3p1n2/3Pp3/4P3/5P2/PPP3PP/RNBQKBNR b KQkq - 0 4": {
     "reviewedAt": "2026-12-14",
@@ -36134,8 +36134,8 @@
   "rnbqkb1r/pp1p1ppp/4pn2/2p3B1/3P4/5N2/PPP1PPPP/RN1QKB1R w KQkq - 0 4": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "40cda941e6221995",
-    "notes": "Plan 2 said Bxf6 damages Black's pawns, but ...Qxf6 recaptures with no damage; now c3, Nbd2 and Qc2/Qb3 against ...Qb6 with Bxf6 kept in reserve. Spelling (center, utilize)."
+    "contentHash": "304a6b7392a40d44",
+    "notes": "Plan 2 said Bxf6 damages Black's pawns, but ...Qxf6 recaptures with no damage; now c3, Nbd2 and Qc2/Qb3 against ...Qb6 with Bxf6 kept in reserve. Spelling (center, utilize). Follow-up in batch 27: spelling (memorizing)."
   },
   "rnbq1rk1/ppp1bpp1/4pn1p/3p4/2PP3B/2N2N2/PP2PPPP/R2QKB1R w KQ - 2 7": {
     "reviewedAt": "2026-12-14",
@@ -36236,8 +36236,8 @@
   "rnbqkb1r/1p2pppp/p2p1n2/8/3NPP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 6": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "4d1cdd39b83d4933",
-    "notes": "Plan 2 said ...e5 fights for control of d5; it concedes d5 and hits d4 and f4. Rewritten accordingly."
+    "contentHash": "dc62a4ce353eb899",
+    "notes": "Plan 2 said ...e5 fights for control of d5; it concedes d5 and hits d4 and f4. Rewritten accordingly. Follow-up in batch 27: spelling (center)."
   },
   "rnbqkb1r/pppn1ppp/4p3/3pP3/3P4/2P5/PP1N1PPP/R1BQKBNR b KQkq - 0 5": {
     "reviewedAt": "2026-12-14",
@@ -36254,14 +36254,14 @@
   "rnbqkbnr/pp1ppp1p/6p1/2p5/2P1P3/5N2/PP1P1PPP/RNBQKB1R b KQkq - 0 3": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "1d6b1fabe4b30440",
-    "notes": "Plan 1's queenside expansion with a3 and b4 does not fit; now d4 for a Maróczy Bind or a closed Nc3/d3 set-up. Spelling (center, favoring, Maroczy)."
+    "contentHash": "d9e2c10111f489ed",
+    "notes": "Plan 1's queenside expansion with a3 and b4 does not fit; now d4 for a Maróczy Bind or a closed Nc3/d3 set-up. Spelling (center, favoring, Maroczy). Follow-up in batch 27: spelling (favoring)."
   },
   "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/3B4/PPP2PPP/RNBQK2R w KQkq - 2 6": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "3b9d52ddb612b9a8",
-    "notes": "Plans 1 and 4 (c3; knight to c2 to support f4-f5) made concrete: c4 against ...b5 or Qe2 with c3, and the knight to b3 or f3 against ...Bc5 or ...Nc6. Spelling (defense, maneuvering, center)."
+    "contentHash": "ba8ccbd511d76c96",
+    "notes": "Plans 1 and 4 (c3; knight to c2 to support f4-f5) made concrete: c4 against ...b5 or Qe2 with c3, and the knight to b3 or f3 against ...Bc5 or ...Nc6. Spelling (defense, maneuvering, center). Follow-up in batch 27: spelling (memorizing)."
   },
   "rnbqk1nr/ppp2ppp/3p4/2b1p3/4PP2/2P2N2/PP1P2PP/RNBQKB1R b KQkq - 0 4": {
     "reviewedAt": "2026-12-14",
@@ -36280,5 +36280,65 @@
     "verdict": "fixed",
     "contentHash": "5800d42b72bb5b7a",
     "notes": "Plan 1's f2-f4 expansion does not fit with the knight on f3, and plan 2's ...c5/...f5 breaks are not this line's ideas; now Be2, O-O and d4-d5 for White, ...c6, ...Qc7 and a well-timed ...exd4 for Black. Spelling (Defense, maneuvering, Utilize)."
+  },
+  "rnb1kbnr/pppp1ppp/8/4p1q1/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "d16022165d92066d",
+    "notes": "Plan 1 spoke of Black's 'exposed king position' and an open g-file; now Nf3 with tempo, Rg1 against ...Qxg2 on the half-open g-file, and the Bxf7+ / Ng5+ fork."
+  },
+  "rnbqk2r/ppp2ppp/3b4/3p4/3Pn3/3B1N2/PPP2PPP/RNBQK2R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "47d6ea3c329c7bc2",
+    "notes": "Plan 2's ...c5 counter is not this line's idea; now ...c6 against c4, the e4-knight backed by ...Bf5 or ...f5, or ...Bg4. Spelling (Defense, maneuvering, center, favorable, neutralize)."
+  },
+  "r1bqkbnr/ppp2ppp/2n5/3pp3/Q3P3/2P2N2/PP1P1PPP/RNB1KB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a1820dd87f6cc864",
+    "notes": "Plan 1 said d4 increases pressure on the pinned c6-knight, and plan 2 said ...f6 breaks the pin; plans rewritten around Bb5, exd5 and d4, and ...f6/...Nge7 or ...Bd7 with the ...Nd4 trick."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/2p5/2P1P3/2N3P1/PP1PNPBP/R1BQ1RK1 w - - 4 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "8f40591d26b83eb9",
+    "notes": "Plan 1's d2-d4 break and plan 3's Black control of d5 misread the Botvinnik structure (White's c4/e4 hold d5); now d3, Be3, a knight on d5 and f4 for White, and ...Nd4 or ...e5 and ...a6/...Rb8/...b5 for Black. Spelling (maneuvering, center)."
+  },
+  "rn1qkb1r/ppp1pppp/3p4/3nP3/3P2b1/5N2/PPP1BPPP/RNBQK2R b KQkq - 3 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "61dd161f0a6862c6",
+    "notes": "Plan 4 fianchettoed 'the light-squared bishop to g7' (it is on g4, and g7 is a dark square); now ...e6, ...Be7, ...O-O with ...Nc6 or ...c6. Spelling (Defense, maneuvering, center)."
+  },
+  "r1bqk1nr/pp2ppbp/2np2p1/8/2PNP3/4B3/PP3PPP/RN1QKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "b6eeab011d9598a8",
+    "notes": "Spelling only (center, outmaneuvering)."
+  },
+  "rnbqk1nr/pp2ppbp/3p2p1/2pP4/4P3/5N2/PPP2PPP/RNBQKB1R w KQkq - 2 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "fb5359d3580288ff",
+    "notes": "Castling written 0-0. Spelling (maneuvering, center)."
+  },
+  "rnbqkb1r/p1pp1ppp/1p2pn2/8/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c0f857a172990aa9",
+    "notes": "Spelling only (center)."
+  },
+  "r1bqkbnr/pppp1ppp/2n5/8/4PP2/8/PPP3PP/RNBQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "0587ffb80f9fa467",
+    "notes": "Plan 3's 'open d-file' is half-open (Black's d7-pawn). Spelling (Defense, center)."
+  },
+  "rnbq1rk1/pp2ppbp/2pp1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "e9aec963f0b20f6a",
+    "notes": "Spelling only (center)."
   }
 }

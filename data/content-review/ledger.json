@@ -39368,7 +39368,7 @@
   "rnbqkb1r/pp2pppp/2p2n2/8/2pP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 0 5": {
     "reviewedAt": "2026-12-14",
     "verdict": "fixed",
-    "contentHash": "a6a25ba37c807c18",
+    "contentHash": "0cf832589aac164b",
     "notes": "Plan 3 was a generic 'both sides manoeuvre' note about Black's extra pawn; now ...Bg4 or ...Bf5 before ...e6, or ...b5 with ...Bb7, and the ...c5 or ...e5 break. Spelling (Defense, prioritizes, maneuvering)."
   },
   "rnbqkb1r/1p3ppp/p2ppn2/6B1/3NP3/2N5/PPPQ1PPP/R3KB1R b KQkq - 1 7": {
@@ -39520,5 +39520,65 @@
     "verdict": "fixed",
     "contentHash": "40794157f1cab92d",
     "notes": "Plan 1 blockaded a d5-pawn that is not yet isolated; now dxc5 Bxc5 creates it. Plan 2: utilize, and the e4 and c4 outposts named. Spelling (Defense, favorable)."
+  },
+  "rn1qkb1r/pp2pppp/1n1p4/8/2PP2b1/5N2/PP3PPP/RNBQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "7efa7ec75d92cd33",
+    "notes": "Plan 1 used 'the e5 space advantage' after the e5-pawn was exchanged; plan 2 called ...g6 and ...Bg7 a fianchetto of the light-squared bishop (it is on g4). Overview's open c-file is half-open. Spelling (Defense, center)."
+  },
+  "r3kb1r/pp1qpppp/2n2n2/3p4/3P1Bb1/1QPB4/PP1N1PPP/R3K1NR b KQkq - 6 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "a251d67f6f76ad3b",
+    "notes": "Plan 1 had Nd2-f1-g3, a White minority attack with a4-a5 and h3 'challenging the pin' (Bg4 pins nothing); plan 2 had ...e6 to develop the light-squared bishop already on g4. Now Ngf3, O-O, Rae1 and Ne5 for White, ...Bd6 and the ...b5-b4 minority attack for Black."
+  },
+  "r1bqkbnr/pppp2pp/2n5/1B2p3/4p3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "5cd55203150dc181",
+    "notes": "Overview and plan 4 called 4...fxe4 a pawn sacrifice and a gambit; after 5.Nxe4 d5 material is level, now with the main line 6.Nxe5 dxe4 7.Nxc6 Qg5. Spelling (Defense, center)."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2NB4/PP2NPPP/R1BQK2R w KQ - 0 7": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "e39605f0d7f19424",
+    "notes": "Spelling only (Defense, center). Plans checked: d4-d5 with b4 and c5; ...f5 and ...g5-g4; Ng3 and f4."
+  },
+  "rnbq1rk1/pp3pbp/3ppnp1/2pP4/2P1PP2/2N2N2/PP2B1PP/R1BQK2R b KQ - 1 8": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "c35317acd4bc002f",
+    "notes": "Plan 1 had Be3 and g4-g5; the Four Pawns plan after 8...exd5 9.cxd5 is the e4-e5 break. Plan 2 adds ...Re8 and ...Bg4xf3. Spelling (center, materializes)."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/8/2PNP3/2N1BP2/PP2B1PP/R2QK2R b KQ - 0 9": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "bfe7a72002ed4f77",
+    "notes": "Plan 1's f4-f5 (with the pawn on f3) replaced with Qd2, O-O, Rac1 and b3, a3, b4; plan 3's ...Nf6-d7-b6 replaced with ...Nxd4, ...Be6, ...Qa5, ...Rfc8 and ...a6. Spelling (maneuvering, Maneuver)."
+  },
+  "rnb1kb1r/pp3ppp/4pn2/2pq4/3P4/2P2N2/PP2BPPP/RNBQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "9d93d0eb67155388",
+    "notes": "Spelling only (maneuvering, center, 0-0, Neutralize). Plans checked: ...cxd4 and pressure on d4, Nc3 with tempo on the queen."
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/6P1/PP2PPBP/RNBQK1NR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "26b7fb6709d74da9",
+    "notes": "Spelling only (center). Plans checked: Qa4 or Qc2 to regain c4; ...a6 and ...b5."
+  },
+  "r2qkb1r/ppp1pppp/2np1n2/8/3PP1b1/2N2N2/PPP1BPPP/R1BQK2R b KQkq - 4 5": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "0e6aeaf5ec691ca1",
+    "notes": "Overview and plan 3 had ...Bg4 pinning the f3-knight, but 5.Be2 has already unpinned it; plan 2's doubled pawns and plan 4's g-pawn recapture are wrong once the e2-bishop can take back on f3. Spelling (maneuvering)."
+  },
+  "r1bqkb1r/pppn1ppp/4pn2/6B1/3PN3/8/PPP2PPP/R2QKBNR w KQkq - 1 6": {
+    "reviewedAt": "2026-12-14",
+    "verdict": "fixed",
+    "contentHash": "20df786decd8e945",
+    "notes": "Plan 3 had Black trading the d7-knight for the e4-knight; now exchanges on f6 after ...Be7. Spelling (Defense, maneuvering, center, neutralize)."
   }
 }

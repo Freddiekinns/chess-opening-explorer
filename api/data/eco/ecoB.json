@@ -2057,7 +2057,7 @@
     "name": "Nimzowitsch Defence: 2.Nf3 d6 3.d4 Nf6 4.Nc3 Bg4 5.Be2",
     "scid": "B00r",
     "analysis_json": {
-      "description": "This variation of the Nimzowitsch Defence is a solid and strategically complex system where Black immediately challenges White's central control with piece play. The characteristic move ...Bg4 puts pressure on White's setup by pinning the f3-knight, forcing White to respond carefully. The resulting positions are often rich in positional nuance, focusing on piece maneuvering and control of key squares, making it ideal for strategic players who enjoy creating subtle, long-term problems for their opponent.",
+      "description": "This variation of the Nimzowitsch Defence is a solid and strategically complex system where Black immediately challenges White's central control with piece play. The characteristic ...Bg4 puts pressure on the f3-knight, which guards d4; 5.Be2 has already unpinned it, so Black chooses between ...e5 or ...e6 and the option of ...Bxf3. The resulting positions are often rich in positional nuance, focusing on piece manoeuvring and control of key squares, making it ideal for strategic players who enjoy creating subtle, long-term problems for their opponent.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -2096,9 +2096,9 @@
       ],
       "common_plans": [
         "Black: Prepare and execute the ...e5 pawn break to challenge White's central pawn duo.",
-        "Black: Exchange the bishop on f3 (...Bxf3) to inflict a structural weakness (doubled pawns) on White.",
-        "White: Break the pin with h3, forcing a decision from the g4-bishop, and continue development.",
-        "White: Solidify central control and use the space advantage, potentially launching a kingside attack if Black exchanges on f3 and White recaptures with the g-pawn."
+        "Black: Trade on f3 to remove a defender of d4, then press on d4 with ...e5 or with ...e6 and ...d5, conceding the bishop pair for a solid position.",
+        "White: Kick the bishop with h3 to force a decision from it, castle and continue development.",
+        "White: Keep the d4-e4 centre and use the space advantage; if Black takes on f3, White recaptures with the bishop and keeps the bishop pair."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:37:49.891Z"
@@ -21559,7 +21559,7 @@
     "name": "Alekhine: Modern, Alekhine Variation, 6.exd6 cxd6",
     "scid": "B05d",
     "analysis_json": {
-      "description": "This variation of the Alekhine Defense leads to a strategically complex and dynamic middlegame. By recapturing with the c-pawn, Black creates an asymmetrical pawn structure, gaining an open c-file for counterplay against White's center, particularly the d4-pawn. This opening is perfect for players who enjoy fighting for the initiative from a slightly cramped but resilient position, using long-term pressure rather than immediate tactical fireworks.",
+      "description": "This variation of the Alekhine Defence leads to a strategically complex and dynamic middlegame. By recapturing with the c-pawn, Black creates an asymmetrical pawn structure, gaining a half-open c-file for counterplay against White's centre, particularly the c4- and d4-pawns. This opening is perfect for players who enjoy fighting for the initiative from a slightly cramped but resilient position, using long-term pressure rather than immediate tactical fireworks.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -21601,8 +21601,8 @@
         "Pressure on d4"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn, complete development with Nc3, Be2, and O-O, and use the e5 space advantage to launch a kingside attack or restrict Black's pieces.",
-        "Black: Pressure White's central d4-pawn, often by fianchettoing the light-squared bishop (...g6, ...Bg7), control the open c-file, and seek counterplay by undermining White's extended pawn chain."
+        "White: Complete development with Be2, O-O and Nc3, keep the c4-d4 centre well protected, and use the extra space; h3 asks the g4-bishop to commit, and d4-d5 can cramp Black's knights later.",
+        "Black: Pressure the d4-pawn with ...Nc6, ...g6 and ...Bg7 (the dark-squared bishop on the long diagonal), often trading on f3 to remove a defender of d4, and use the half-open c-file against c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:29:02.213Z"
@@ -61103,7 +61103,7 @@
     "name": "Sicilian: Alapin, 2...d5 3.exd5 Qxd5 4.d4 Nf6 5.Nf3 e6 6.Be2",
     "scid": "B22n",
     "analysis_json": {
-      "description": "The Alapin Sicilian with 2...d5 leads to a strategically rich and semi-open game, often resembling a Queen's Gambit Declined structure. White aims to build a solid central presence and leverage a space advantage, while Black seeks to undermine the d4-pawn and achieve equality through harmonious development. This opening is perfect for players who prefer clear strategic plans and positional maneuvering over the chaotic tactical battles of the Open Sicilians.",
+      "description": "The Alapin Sicilian with 2...d5 leads to a strategically rich and semi-open game, often resembling a Queen's Gambit Declined structure. White aims to build a solid central presence and leverage a space advantage, while Black seeks to undermine the d4-pawn and achieve equality through harmonious development. This opening is perfect for players who prefer clear strategic plans and positional manoeuvring over the chaotic tactical battles of the Open Sicilians.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -61144,9 +61144,9 @@
       ],
       "common_plans": [
         "White: Complete development, maintain central control, and use the d4-pawn as a strength, potentially launching a kingside attack if an IQP is formed.",
-        "Black: Undermine White's center with ...cxd4, develop harmoniously (...Be7, ...Nc6, ...0-0), and pressure the d4-pawn.",
+        "Black: Undermine White's centre with ...cxd4, develop harmoniously (...Be7, ...Nc6, ...O-O), and pressure the d4-pawn.",
         "White: Gain tempi by developing pieces that attack Black's early-developed queen (e.g., Nc3).",
-        "Black: Neutralize White's space advantage, blockade the d-pawn, and seek counterplay on the open c-file."
+        "Black: Neutralise White's space advantage, blockade the d-pawn, and seek counterplay on the open c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:50:45.037Z"
@@ -86929,7 +86929,7 @@
     "name": "Sicilian: Maroczy Bind, 7.Nc3 O-O 8.Be2 d6 9.f3",
     "scid": "B38m",
     "analysis_json": {
-      "description": "The Maroczy Bind is a powerful, strategic system for White against the Sicilian, aiming to seize a significant space advantage and clamp down on Black's central counterplay. By establishing pawns on c4 and e4, White restricts the vital ...d5 pawn break, leading to a game of positional maneuvering and slow pressure. This opening is perfect for patient, strategic players who enjoy building up an advantage and squeezing their opponents, rather than engaging in immediate tactical brawls.",
+      "description": "The Maroczy Bind is a powerful, strategic system for White against the Sicilian, aiming to seize a significant space advantage and clamp down on Black's central counterplay. By establishing pawns on c4 and e4, White restricts the vital ...d5 pawn break, leading to a game of positional manoeuvring and slow pressure. This opening is perfect for patient, strategic players who enjoy building up an advantage and squeezing their opponents, rather than engaging in immediate tactical brawls.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -86970,9 +86970,9 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White: Maintain the central bind, often followed by kingside expansion with f4-f5 or queenside play with a3 and b4.",
+        "White: Keep the c4-e4 bind with Qd2, O-O and Rac1, then expand on the queenside with b3, a3 and b4.",
         "Black: Prepare the ...b5 pawn break to undermine the c4-pawn and create queenside counterplay.",
-        "Black: Maneuver pieces to pressure White's central strongpoints, often via ...Nf6-d7-b6 or ...a6, ...Rb8, and ...Qc7.",
+        "Black: Ease the cramp with ...Nxd4 and ...Be6 (hitting c4), and bring pieces to bear on the bind with ...Qa5, ...Rfc8 and ...a6 before ...b5.",
         "White: Systematically improve the position with moves like O-O, Kh1, and Qd2, preparing to meet Black's plans while slowly building pressure."
       ],
       "version": "1.0",
@@ -160451,7 +160451,7 @@
     "eco": "B13",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Rubinstein variation of the Caro-Kann Exchange leads to a highly strategic and positional game. White adopts a solid, system-based setup reminiscent of a reversed Carlsbad structure, aiming for a slight space advantage and long-term pressure. Black's response is equally robust, creating a resilient structure that promises a complex maneuvering battle. This opening is ideal for patient, strategic players who excel at understanding pawn structures, piece coordination, and accumulating small, lasting advantages over immediate tactical skirmishes.",
+      "description": "The Rubinstein variation of the Caro-Kann Exchange leads to a highly strategic and positional game. White adopts a solid, system-based setup reminiscent of a reversed Carlsbad structure, aiming for a slight space advantage and long-term pressure. Black's response is equally robust, creating a resilient structure that promises a complex manoeuvring battle. This opening is ideal for patient, strategic players who excel at understanding pawn structures, piece coordination, and accumulating small, lasting advantages over immediate tactical skirmishes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -160493,8 +160493,8 @@
         "Queenside Pressure vs. Central Control"
       ],
       "common_plans": [
-        "White: Execute the knight maneuver Nd2-f1-g3 to bolster the kingside and control e4/f5. Prepare a queenside minority attack with a4-a5 to create weaknesses. Use h3 to challenge the pin from the Bg4.",
-        "Black: Solidify the center with ...e6, preparing to develop the light-squared bishop. Challenge White's control by rerouting the knight (...Ne8-g7) or preparing a queenside expansion with ...a6 and ...b5. Resolve the pin on f3 by trading on f3 or retreating the bishop."
+        "White: Develop with Ngf3, O-O and Rae1, use the e5-square for a knight with the f4-bishop's support, and play for the kingside; h3 asks the g4-bishop to commit.",
+        "Black: Play ...e6 and ...Bd6 to trade the dark-squared bishops, and use the queenside minority attack (...a6, ...b5 and ...b4) against the c3-pawn; the g4-bishop can trade itself on f3 or drop back to h5 when White plays h3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:47:41.124Z"

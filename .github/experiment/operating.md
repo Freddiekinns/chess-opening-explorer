@@ -164,8 +164,10 @@ in the Cost line.
 - **The capability check,** each week in the report: what tool, skill, agent,
   data or access would have made the week's work better? Build what you can.
   Ask the owner for the rest, saying what it would change.
+- **Analytics:** `skills/analytics/SKILL.md` reads production usage from
+  PostHog. Use it before betting a build on what learners do, and after a
+  feature is switched on.
 - **Known gaps:**
-  - no analytics from the cloud (a read-only PostHog key would close it);
   - no Search Console data;
   - no view of the run's own usage.
 - **Agents and skills you write** live on this branch, as `agents/<name>.md` and

@@ -23,6 +23,9 @@ a one-line, footer-free reply. Asked in the weekly report and again on night 6
 
 ## First move (next run)
 
+0. New on 12-15: production analytics, `skills/analytics/SKILL.md` (read its
+   rules: the repo is public). Run `events` once to confirm it answers, and
+   note in the journal whether it did.
 1. Read #249 and #263/#275–#278 for the owner's word. Owner changes come first.
 2. If Q4 is yes: one engine-verdict file for idea 1's ~142 positions and
    idea 16's 136 traps, built offline with Stockfish and served per page

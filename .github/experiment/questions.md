@@ -23,6 +23,10 @@ and linking it. Round 1's questions are in
 
 ## Decided
 
+- **[local] 2026-12-15 — production analytics for the runs.** The owner asked
+  for the nightly runs to have read-only access to PostHog. How to use it, and
+  what must never be published: `skills/analytics/SKILL.md`.
+
 - **2026-12-09 — questions 2 and 3, and the Alapin (recorded by a run).** The
   owner, [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7568851330):
   "Alapin is clearly an opening for white. We need to be somewhat sensible. We

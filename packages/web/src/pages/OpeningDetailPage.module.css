@@ -671,3 +671,12 @@
     animation: none;
   }
 }
+
+/* "Read the plans" at practice's finish scrolls and focuses here. */
+.plansAnchor {
+  scroll-margin-top: 72px;
+}
+
+.plansAnchor:focus {
+  outline: none;
+}

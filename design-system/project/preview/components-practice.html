@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><style>
+body{padding:24px;background:var(--surface-base);font-family:var(--font-family-primary);color:var(--color-text-primary);display:flex;gap:32px;flex-wrap:wrap;align-items:flex-start}
+.panel{width:340px;font-size:var(--text-base);line-height:1.5}
+.panel p{margin:0 0 8px}
+.steps{display:flex;align-items:center;gap:16px;margin-bottom:12px;color:var(--color-text-secondary)}
+.steps span{display:inline-flex;align-items:center;min-height:32px;border-bottom:2px solid transparent}
+.steps .on{color:var(--color-text-primary);font-weight:600;border-bottom-color:var(--color-brand-orange)}
+.steps .x{margin-left:auto;font-size:18px}
+.lead{display:block;margin-bottom:2px;font-weight:600}
+.bars{display:grid;grid-template-columns:40px 1fr 36px auto;gap:6px 8px;align-items:center;margin:4px 0 8px}
+.san{font-weight:600}
+.track{height:8px;border-radius:var(--radius-full);background:var(--color-surface-subtle);overflow:hidden}
+.track i{display:block;height:100%;background:var(--color-text-secondary)}
+.track.line i{background:var(--color-text-primary)}
+.num{text-align:right}.wins{font-size:var(--text-sm);color:var(--color-text-secondary)}
+.muted{color:var(--color-text-secondary)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:8px}
+.primary{min-height:44px;padding:0 16px;border:none;border-radius:var(--radius-md);background:var(--color-brand-orange);color:var(--color-text-inverse);font:inherit;font-weight:600}
+.primary.wide{width:100%;text-align:left}
+.ref{min-height:44px;padding:0 4px;background:none;border:none;color:var(--color-text-secondary);font:inherit;text-decoration:underline;text-decoration-color:var(--border-default);text-underline-offset:4px}
+.note{margin-top:24px;flex-basis:100%;max-width:720px;font-size:12px;color:var(--color-text-muted);font-style:italic;line-height:1.4}
+</style></head><body>
+<div class="panel">
+  <div class="steps"><span class="on">Watch</span><span>From memory</span><span>Test</span><span class="x" aria-hidden="true">&#x2715;</span></div>
+  <p><span class="lead">White's most popular moves</span></p>
+  <div class="bars">
+    <span class="san">d4</span><span class="track line"><i style="width:42%"></i></span><span class="num">42%</span><span class="wins">White wins 49%</span>
+    <span class="san">Nf3</span><span class="track"><i style="width:30%"></i></span><span class="num">30%</span><span class="wins">White wins 46%</span>
+  </div>
+  <p class="muted">This line carries on with 2.d4.</p>
+  <div class="row"><button class="primary">Continue</button></div>
+</div>
+<div class="panel">
+  <p><span class="lead">Test done.</span> Solved 3 of 3 puzzles.</p>
+  <p class="muted">Next, the line most players go into from here:</p>
+  <button class="primary wide">Caro-Kann: Advance, 3...Bf5 &rarr;</button>
+  <div class="row"><button class="ref">3 more puzzles &rarr;</button><button class="ref">Start again</button><button class="ref">Read the plans for this line</button></div>
+</div>
+<div class="note">Practice (PlayThrough), book-like pass 2026-12-12. Steps are a running head: plain words, the current one underlined in orange like the active nav. Each stop opens with a lead line in the body's face and size, only weightier; step names, leads, moves and buttons are all 14 px, small stats and the level 13 px. One orange button per step; everything else is an underlined cross-reference with a 44 px hit area. At the finish the next line leads (critique F19). In production the close mark is Lucide's X icon, drawn here as a glyph.</div>
+</body></html>

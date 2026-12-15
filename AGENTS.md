@@ -105,7 +105,10 @@ search payloads) and the skills (pipelines, dependencies and tooling).
   `/api/openings/page/:fen` for the detail page. Crawlers index 12,000+ pages
   and will amplify any unbounded payload into a large origin-transfer bill. **Do
   not return raw service results from a search route** — see
-  `packages/api/AGENTS.md`.
+  `packages/api/AGENTS.md`. One small request does go out on load: practice's
+  puzzles (`lib/playThroughTest.ts`, a few KB, CDN-cached per page and level),
+  only while practice is switched on, so its Puzzles step shows as it opens.
+  Flipping `PLAY_THROUGH_ON` makes that one request per page view.
 
 - **Never call Lichess from the client or bypass `/api/explorer`.** The explorer
   needs a token limited to 25 requests/min, so the proxy's CDN caching is

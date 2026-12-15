@@ -1,0 +1,226 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-11",
+  "pages": [
+    {
+      "fen": "rn1qkbnr/pbpppppp/1p6/8/2P1P3/2N5/PP1P1PPP/R1BQKBNR b KQkq - 0 3",
+      "name": "English: 1...b6 2.Nc3 Bb7 3.e4",
+      "eco": "A10",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference d4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/p1pppppp/1p6/8/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq - 1 2",
+      "name": "English: 1...b6 2.Nf3",
+      "eco": "A10",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference e4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/2p2n2/3p4/2P5/2N1PN2/PP1P1PPP/R1BQKB1R b KQkq - 2 4",
+      "name": "English: Caro-Kann Defence, 3.e3 Nf6 4.Nc3",
+      "eco": "A11",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan references Rc1, ...Rc8 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pppp2pp/5n2/4pp2/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq - 1 4",
+      "name": "English: King's, 2.Nc3 f5",
+      "eco": "A21",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference ...Qe8-h5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppppp/5n2/2p3B1/3P4/8/PPP1PPPP/RN1QKBNR w KQkq - 0 3",
+      "name": "Trompowsky: 2...c5",
+      "eco": "A45",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan references Qc1, Nc3 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/p1pp1ppp/1p2pn2/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R w KQkq - 0 4",
+      "name": "Neo-Queen's Indian",
+      "eco": "A47",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference O-O (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rn1qkb1r/3ppppp/b4n2/2pP4/8/8/PP2PPPP/RNBQKBNR w KQkq - 0 6",
+      "name": "Benko Gambit: 5.bxa6 Bxa6",
+      "eco": "A58",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan references Kxf1, Kg2 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp3p1p/3p1np1/2pP4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 7",
+      "name": "Benoni Defense",
+      "eco": "A61",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan references ...Re8, e4-e5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rn1qkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP1bPPP/RNBQK1NR w KQkq - 0 5",
+      "name": "Scandinavian: Portuguese, 4.Be2 Bxe2",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan references e5, c5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: moves needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "r3kbnr/pp2pppp/2n5/2pq4/3P2b1/2P2N2/PP3PPP/RNBQKB1R w KQkq - 3 6",
+      "name": "Sicilian: Alapin, 2...d5 3.exd5 Qxd5 4.d4 Nc6 5.Nf3 Bg4",
+      "eco": "B22",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference d4-d5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/2NB4/PPP2PPP/R1BQK2R b KQkq - 3 6",
+      "name": "Sicilian: Kan, 5.Nc3 Qc7 6.Bd3",
+      "eco": "B43",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference Kh1 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N4P/PPP2PP1/R1BQKB1R b KQkq - 0 6",
+      "name": "Sicilian Defense: Najdorf Variation, Adams Attack",
+      "eco": "B90",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference g2-g4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1p1p/8/4N3/4PppP/8/PPPP2P1/RNBQKB1R b KQkq - 1 5",
+      "name": "King's Gambit Accepted: Kieseritzky Gambit",
+      "eco": "C39",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference ...Nh5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnb1kb1r/ppp1qppp/3p4/4N3/4Q3/8/PPPP1PPP/RNB1KB1R w KQkq - 0 6",
+      "name": "Petrov's Defence, Damiano Variation",
+      "eco": "C42",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference dxe5 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1b1k2r/ppppnppp/2n2q2/2b5/2BNP3/2P1B3/PP3PPP/RN1QK2R b KQkq - 2 7",
+      "name": "Scotch: 4.Nxd4 Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4",
+      "eco": "C45",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference Be2 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqk1nr/ppppbppp/2n5/4p3/2B1P3/2P2N2/P2P1PPP/RNBQK2R w KQkq - 1 6",
+      "name": "Italian Game: Evans Gambit, Anderssen Variation",
+      "eco": "C51",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference d4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rn1qkb1r/pp2pppp/2p2n2/3p1b2/2PP4/5NP1/PP2PPBP/RNBQK2R b KQkq - 2 5",
+      "name": "Slav: Slav-Reti System",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference c8 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/4pn2/3p4/2Pp4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "QGD: Semi-Tarrasch, 5.e3 cxd4",
+      "eco": "D40",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference Re1 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/ppp2ppp/4pn2/3p4/1bPP4/5NP1/PP1BPP1P/RN1QKB1R b KQkq - 3 5",
+      "name": "Catalan: 4.Nf3 Bb4+ 5.Bd2",
+      "eco": "E00",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference Qxd2 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bq1rk1/ppp2pbp/2np1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian: Mar del Plata, 8.d5",
+      "eco": "E97",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan reference ...f4 (introduced by this job's 2026-12-11 rewrite) failed the plan check: a move needing the opponent's reply or a step the parser can't place. Reworded in words with the same meaning; re-parsed with no invalid reference.",
+      "severity": "format"
+    }
+  ]
+}

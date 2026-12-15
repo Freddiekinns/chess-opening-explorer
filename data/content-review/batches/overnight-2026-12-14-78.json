@@ -1,0 +1,83 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqk1nr/pp2ppbp/2pp2p1/8/3PPP2/2N5/PPP3PP/R1BQKBNR w KQkq - 0 5",
+      "name": "Modern: Pseudo-Austrian Attack",
+      "eco": "B06",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan-check: plan 2 (rewritten in batch 76) named f3 for a Black plan; reworded without the square, content unchanged.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pp1p/3p1np1/8/3NPP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 6",
+      "name": "Sicilian Defense: Dragon Variation, Levenfish Variation",
+      "eco": "B71",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan-check: plan 2 (rewritten in batch 75) wrote White's push as e4-e5 inside Black's plan; reworded, content unchanged.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/pp2bppp/2p2n2/3p2B1/3P4/2NBP3/PP2NPPP/R2QK2R b KQ - 4 8",
+      "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Bd3 O-O 8.Nge2",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan-check: plan 2 (rewritten in batch 75) wrote ...Nbd7-f8-g6 while the rook still stands on f8 and the knight on b8; now ...Nbd7 and ...Re8 first, and White's f3/e4 plan in words.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2p2n2/3p2B1/3P4/2NBP3/PPQ2PPP/R3K1NR w KQ - 3 9",
+      "name": "QGD: Exchange, Main Line",
+      "eco": "D36",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan-check: plan 4 (rewritten in batch 77) parsed e6 as a Black move; reworded with ...Bg4 or ...Be6 written as moves.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/6p1/3p2B1/2PPn3/2N5/PP2PPPP/R2QKBNR w KQkq - 2 5",
+      "name": "Gruenfeld: Stockholm, 4...Ne4",
+      "eco": "D80",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan-check: plan 1 (rewritten in batch 77) named an e4-pawn that exists only after 5.Nxe4 dxe4; reworded.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/4N3/2pP4/6P1/PP2PPBP/RNBQ1RK1 b - - 5 7",
+      "name": "Catalan: Open, Classical, 7.Ne5",
+      "eco": "E05",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan-check: plan 1 (rewritten in batch 75) wrote Na3xc4; now Nxc4 with the e5-knight, Qa4, or Na3 and a knight recapture.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bq1rk1/ppp1ppbp/n2p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 4 7",
+      "name": "King's Indian Defense: Kazakh Variation",
+      "eco": "E91",
+      "views": 0,
+      "people": 0,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Plan-check: plan 1 (rewritten in batch 77) wrote d4-d5 inside Black's plan; reworded. Reviewer also rejected ...Na6-c7 while the c-pawn is still on c7; plan 1 and the overview (batch 77, same flaw) now say after ...c6. Both re-accepted.",
+      "severity": "substantive"
+    }
+  ]
+}

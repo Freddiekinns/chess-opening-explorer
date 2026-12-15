@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/ppppp1pp/8/5p2/1P6/8/P1PPPPPP/RNBQKBNR w KQkq - 0 2",
+      "name": "Polish Opening: Dutch Defense",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 2-4 replaced: ...g5-g4 attack, a b2-bishop 'repurposed' to defend, and vague queenside play; now ...Nf6, ...e6, ...d5 with ...Qe8-h5, the b2-bishop on the long diagonal with a3 or b5, and ...e6/...e5 exposing b4 to the f8-bishop. Spelling (Defense).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/8/3p2B1/3Pn3/2N5/PPP1PPPP/R2QKBNR w KQkq - 2 4",
+      "name": "Richter-Veresov Attack: Boyce Defense",
+      "eco": "D01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said 3...Ne4 breaks a pin (there is none: e7 blocks the diagonal); plan 2 had White trading a bishop on f6, where no knight stands any more. Now ...Ne4 hits the g5-bishop and c3-knight, Bf4/Bh4 with f3 or Nxe4 dxe4, and e3, Ne2, f3 against the e4-pawn. Spelling (Defense).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp2pppp/2n5/2pp4/3P4/5NP1/PPP1PP1P/RNBQKB1R w KQkq - 1 4",
+      "name": "Queen's Pawn Game: Krause Variation",
+      "eco": "D02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 (vague control of e5) now c4 for a Catalan-type position or dxc5 with e4. Spelling (center, memorizing).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/4pn2/2pp4/2P5/5NP1/PP1PPPBP/RNBQK2R w KQkq - 0 5",
+      "name": "English: Neo-Catalan, 4...c5",
+      "eco": "A13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the structure symmetrical; Black has c5, d5 and e6 against the g2-bishop. Castling written ...0-0; spelling (maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp1p1ppp/2n1pn2/1N6/1b2P3/2N5/PPP2PPP/R1BQKB1R w KQkq - 5 7",
+      "name": "Sicilian: Taimanov, Four Knights, 6.Ndb5 Bb4",
+      "eco": "B45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 aimed at a d6 outpost after a3, which ...Bxc3+ answers; plan 2 claimed an attack on the white king. Now 7.a3 Bxc3+ 8.Nxc3 d5 9.exd5 exd5 (Black's isolated d-pawn for free play) or 7.Nd6+ Ke7.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/3p1ppp/p1p1p3/8/4P3/2NB4/PPP2PPP/R1BQK2R b KQkq - 1 7",
+      "name": "Sicilian: Taimanov, 5...a6 6.Nxc6 bxc6 7.Bd3",
+      "eco": "B46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 2 called the b-file open (b2 is still there); plan 3 said f4 restrains ...d5, now Qe2 or Re1 holding e4 and e4-e5 against ...d5. Spelling (center, Utilize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppp2pp/4pn2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR w KQkq - 0 5",
+      "name": "Dutch: Staunton Gambit, 4.Bg5 e6",
+      "eco": "A83",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling written 0-0; spelling (center, neutralize, realize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq - 0 3",
+      "name": "Indian Defense: Maddigan Gambit",
+      "eco": "A45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 held the e5-pawn with f4; now Nf3 and Bf4. Spelling (neutralize, favorable).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kbnr/ppp2ppp/8/q3P3/8/2N5/PPP2PPP/R1BQKBNR b KQkq - 0 5",
+      "name": "Scandinavian: Anderssen Counterattack, 5.dxe5",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 (vague pressure on the centre) now ...Nc6 regaining e5 with ...Bb4 and ...Bg4 pins. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/4pn2/2p5/2BP4/2N1PN2/PP3PPP/R1BQK2R b KQkq - 1 6",
+      "name": "QGA: Classical, 6.Nc3",
+      "eco": "D26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1-3 gave Black the isolated d-pawn (blockade of d5 by White, an IQP on d5 for Black, the d4-square as outpost); after ...cxd4 exd4 the isolated pawn is White's, blockaded on d5. Now O-O, Qe2, Rd1 and d4-d5, ...a6/...b5/...Bb7. Spelling (maneuvering).",
+      "severity": "substantive"
+    }
+  ]
+}

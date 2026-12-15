@@ -237,10 +237,10 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Control the center (especially e4), utilize the long diagonal for the g2-bishop, and create pressure on the queenside.",
-        "Black: Solidify the center with ...d5, challenge White's control of e4, and seek counterplay by either targeting the d4 pawn or expanding on the queenside with ...c5 or ...b6.",
-        "White: After 4.Bd2 Bxd2+, play to exploit the long-term advantage of the bishop pair in an open position.",
-        "Black: After 4.Bd2 Bxd2+, aim to keep the position closed to nullify White's bishop pair and prove that the simplified structure is equal."
+        "White: Control the centre (especially e4), utilise the long diagonal for the g2-bishop, and create pressure on the queenside.",
+        "Black: Solidify the centre with ...d5, challenge White's control of e4, and seek counterplay by either targeting the d4 pawn or expanding on the queenside with ...c5 or ...b6.",
+        "White: After 4.Bd2, play Bg2 and Nf3; if Black trades bishops on d2, the exchange of dark-squared bishops leaves White a comfortable Catalan with the g2-bishop on the long diagonal.",
+        "Black: After 4.Bd2, either trade bishops for an easy game or keep the tension with ...Be7 or ...Qe7, then play ...d5 and blunt the g2-bishop with ...c6, or take on c4 and try to hold the pawn with ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:30:06.985Z"
@@ -255,7 +255,7 @@
     "name": "Catalan: 3...Bb4+ 4.Bd2",
     "scid": "E00j",
     "analysis_json": {
-      "description": "This variation of the Catalan is a highly strategic and respected system where Black immediately challenges White's setup with the 3...Bb4+ check. White's solid 4.Bd2 response leads to a sophisticated battle centered on long-term plans rather than immediate tactical skirmishes. The game's character is defined by Black's decision on how to resolve the tension with the b4-bishop, often leading to subtle maneuvering for control of key squares and the long diagonal. This opening is perfect for patient, strategic players who excel at understanding pawn structures and accumulating small, lasting advantages.",
+      "description": "This variation of the Catalan is a highly strategic and respected system where Black immediately challenges White's setup with the 3...Bb4+ check. White's solid 4.Bd2 response leads to a sophisticated battle centreed on long-term plans rather than immediate tactical skirmishes. The game's character is defined by Black's decision on how to resolve the tension with the b4-bishop, often leading to subtle manoeuvring for control of key squares and the long diagonal. This opening is perfect for patient, strategic players who excel at understanding pawn structures and accumulating small, lasting advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -296,8 +296,8 @@
         "Queenside pressure"
       ],
       "common_plans": [
-        "White: Complete development with Bg2, Nf3, O-O. Control the center and prepare a timely e2-e4 push. Exploit the long diagonal to create pressure on Black's queenside.",
-        "Black: Resolve the b4-bishop (often via ...Bxd2+ to trade a 'bad' bishop). Solidify the center with ...d5 and prepare the ...c5 pawn break to challenge White's structure. Neutralize the g2-bishop's influence."
+        "White: Complete development with Bg2, Nf3, O-O. Control the centre and prepare a timely e2-e4 push. Exploit the long diagonal to create pressure on Black's queenside.",
+        "Black: Decide what to do with the b4-bishop: trade it on d2, retreat it to e7 before ...d5, or keep it with ...Qe7 or ...a5. Then hold the centre with ...d5 and prepare ...c5 or ...dxc4, while neutralising the g2-bishop's influence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:30:29.194Z"
@@ -637,10 +637,10 @@
         "Pressure on the Long Diagonal"
       ],
       "common_plans": [
-        "White: Play d5 to gain a space advantage, use the g2-bishop to pressure the kingside, and prepare the e4 pawn break.",
-        "Black: Undermine White's center with the ...b5 pawn push, create a queenside pawn majority, and maneuver pieces to support a queenside attack.",
+        "White: Play d5 to gain a space advantage, use the g2-bishop along the long diagonal, and prepare the e4 pawn break.",
+        "Black: Undermine White's centre with the ...b5 pawn push, create a queenside pawn majority, and manoeuvre pieces to support a queenside attack.",
         "White: If Black plays ...cxd4, White can play on an Isolated Queen's Pawn or hanging pawns, using piece activity to compensate for the structural feature.",
-        "Black: Neutralize White's powerful g2-bishop, often by exchanging it or blockading the long diagonal."
+        "Black: Neutralise White's powerful g2-bishop, often by exchanging it or blockading the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:32:31.425Z"
@@ -655,7 +655,7 @@
     "name": "Catalan: 3...c5 4.Nf3",
     "scid": "E00h",
     "analysis_json": {
-      "description": "This line leads to a dynamic and open version of the Catalan. By challenging the center immediately with 3...c5, Black forces White to clarify their intentions, often leading to the Open Catalan after 4...cxd4 5.Nxd4. The game revolves around White's powerful g2-bishop and central control versus Black's active piece play and counter-attacking chances, suiting players who enjoy a blend of strategic understanding and tactical alertness in open positions.",
+      "description": "This line leads to a dynamic and open version of the Catalan. By challenging the centre immediately with 3...c5, Black forces White to clarify the d4-pawn; the usual 4...cxd4 5.Nxd4 gives an open, Symmetrical English-type position where Black hits back with ...d5 or develops quickly with ...Bc5 or ...Qb6 against the d4-knight. The game revolves around White's powerful g2-bishop and central control versus Black's active piece play and counter-attacking chances, suiting players who enjoy a blend of strategic understanding and tactical alertness in open positions.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -697,9 +697,9 @@
         "Transition to favorable endgames"
       ],
       "common_plans": [
-        "White: Exerting pressure with the g2-bishop, controlling the center with the d4-knight, and preparing a kingside expansion.",
-        "Black: Neutralizing the g2-bishop, creating counterplay with ...b5 or ...d5 pawn breaks, and challenging White's central control.",
-        "Both sides: Maneuvering pieces to optimal squares in an open position, often leading to tactical skirmishes."
+        "White: Recapture on d4 with the knight, complete the fianchetto with Bg2 and O-O, and use the long diagonal and the c4-pawn to press on Black's queenside and the d5-square.",
+        "Black: Hit back with ...d5 to free the game, or develop actively with ...Bc5 and ...Nc6 to harass the d4-knight, aiming to blunt the g2-bishop's pressure along the long diagonal.",
+        "Both sides: Manoeuvring pieces to optimal squares in an open position, often leading to tactical skirmishes."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:32:48.374Z"
@@ -1815,7 +1815,7 @@
     "name": "Queen's Pawn: Neo-Indian, 3...b6",
     "scid": "E00e",
     "analysis_json": {
-      "description": "This variation is a sharp, hypermodern system where Black immediately challenges White's central ambitions from the flank. By playing 4.e4, White seizes a classical pawn center, leading to a dynamic and unbalanced struggle where Black aims to undermine White's structure, while White seeks to use the space advantage to launch an attack. This opening is perfect for creative and tactical players who thrive in complex, non-standard positions and enjoy fighting for the initiative.",
+      "description": "This variation is a sharp, hypermodern system where Black immediately challenges White's central ambitions from the flank. By playing 4.e4, White seizes a classical pawn centre, leading to a dynamic and unbalanced struggle where Black aims to undermine White's structure, while White seeks to use the space advantage to launch an attack. This opening is perfect for creative and tactical players who thrive in complex, non-standard positions and enjoy fighting for the initiative.",
       "style_tags": [
         "Dynamic",
         "Hypermodern",
@@ -1857,9 +1857,9 @@
         "Space Advantage"
       ],
       "common_plans": [
-        "Black: Pressure the e4-pawn with ...Bb7, undermine the center with ...c5 or ...d5, and create counterplay on the long diagonal.",
-        "White: Solidify the d4-e4 pawn center, develop pieces to attack, and use the space advantage to restrict Black's pieces.",
-        "Black: Often plays ...Bb4 to pin the c3 knight, disrupting White's coordination and adding pressure to the center.",
+        "Black: Pressure the e4-pawn with ...Bb7, undermine the centre with ...c5 or ...d5, and create counterplay on the long diagonal.",
+        "White: Solidify the d4-e4 pawn centre, develop pieces to attack, and use the space advantage to restrict Black's pieces.",
+        "Black: Often plays ...Bb4 to pin the c3 knight, disrupting White's coordination and adding pressure to the centre.",
         "White: May launch a kingside pawn storm with moves like f4 and g4 to attack the Black king."
       ],
       "version": "1.0",
@@ -2354,7 +2354,7 @@
     "name": "Catalan: 4...c6",
     "scid": "E01",
     "analysis_json": {
-      "description": "The 4...c6 variation of the Catalan is a highly solid and reliable system for Black, often referred to as the Closed Catalan. By reinforcing the d5-pawn, Black creates a robust central fortress and prepares for sound development, leading to a strategically complex game of maneuvering. This opening is perfect for patient, positional players who enjoy accumulating small advantages and understanding the nuances of pawn structure and piece placement.",
+      "description": "The 4...c6 variation of the Catalan is a highly solid and reliable system for Black. By reinforcing the d5-pawn, Black creates a robust central fortress, blunts the g2-bishop's diagonal and keeps the option of ...dxc4 backed by ...b5 later, leading to a strategically complex game of manoeuvring. This opening is perfect for patient, positional players who enjoy accumulating small advantages and understanding the nuances of pawn structure and piece placement.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -2397,9 +2397,9 @@
       ],
       "common_plans": [
         "White's Plan: Complete development (Nf3, O-O), exert pressure on the long diagonal with the g2-bishop, and prepare for a central break (e4) or queenside expansion (Rb1, b4).",
-        "Black's Plan: Solidify the center, complete development (Be7, O-O, Nbd7), and then seek counterplay through the ...c5 pawn break or by expanding on the queenside with ...a6 and ...b5.",
-        "Both sides maneuver to control key squares, particularly e4 and c5, often leading to a slow-burning strategic battle.",
-        "Transitioning into favorable endgames where White's bishop might be strong or Black's solid structure holds firm."
+        "Black's Plan: Solidify the centre, complete development (Be7, O-O, Nbd7), and then seek counterplay through the ...c5 pawn break or by expanding on the queenside with ...a6 and ...b5.",
+        "Both sides manoeuvre to control key squares, particularly e4 and c5, often leading to a slow-burning strategic battle.",
+        "Transitioning into favourable endgames where White's bishop might be strong or Black's solid structure holds firm."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:50:21.605Z"
@@ -2472,7 +2472,7 @@
     "name": "Catalan: 4...c6 5.Nf3 Nbd7",
     "scid": "E01",
     "analysis_json": {
-      "description": "This variation of the Catalan represents one of Black's most solid and reliable responses, establishing a robust central pawn triangle often seen in the Semi-Slav Defense. The game takes on a highly strategic character, where Black aims to neutralize the pressure from White's fianchettoed bishop before launching counter-play, often via the ...b5 pawn break. This opening is perfect for patient, positional players who enjoy maneuvering, understanding pawn structures, and gradually outplaying their opponents in a complex middlegame.",
+      "description": "This variation of the Catalan represents one of Black's most solid and reliable responses, establishing a robust central pawn triangle often seen in the Semi-Slav Defence. The game takes on a highly strategic character, where Black aims to neutralise the pressure from White's fianchettoed bishop before launching counter-play, often via the ...b5 pawn break. This opening is perfect for patient, positional players who enjoy manoeuvring, understanding pawn structures, and gradually outplaying their opponents in a complex middlegame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -2515,8 +2515,8 @@
       "common_plans": [
         "White: Play Qc2, O-O, and place rooks on d1 and c1 to build pressure. White aims to prove the strength of the Bg2 and may prepare the e2-e4 pawn break.",
         "Black: Complete development with ...Be7 and ...O-O. The main plan is to achieve the liberating ...b7-b5 pawn break to challenge White's central control and free the light-squared bishop.",
-        "White: Maneuver to restrict Black's ...b5 break or meet it favorably, often trying to create a passed d-pawn if Black captures on c4.",
-        "Black: Reroute the b8-knight (e.g., to f8 via d7) to support the center or prepare an eventual ...e6-e5 break. Black seeks to fully equalize and then exploit any overextension by White."
+        "White: If Black takes on c4, win the pawn back with Qc2 or Qa4; if Black follows up with ...b5, answer with a4 to open the queenside.",
+        "Black: Prepare the ...e5 break with ...Qc7, or ...Be7, ...O-O and ...Re8, or take on c4 and use ...b5 to free the c8-bishop on b7, aiming to equalise first and then exploit any overextension by White."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:50:59.227Z"
@@ -2595,7 +2595,7 @@
       "chessGraph": "E02"
     },
     "analysis_json": {
-      "description": "The Open Catalan is a highly dynamic and theoretically rich response where Black challenges White's central ambitions by capturing the c4 pawn. White gambits the pawn for rapid development, long-term pressure from the powerful g2-bishop, and control of the center. This opening leads to complex, double-edged positions, ideal for players who enjoy navigating strategic tension and are comfortable with both tactical skirmishes and long-term positional compensation.",
+      "description": "The Open Catalan is a highly dynamic and theoretically rich response where Black challenges White's central ambitions by capturing the c4 pawn. White gambits the pawn for rapid development, long-term pressure from the powerful g2-bishop, and control of the centre. This opening leads to complex, double-edged positions, ideal for players who enjoy navigating strategic tension and are comfortable with both tactical skirmishes and long-term positional compensation.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -2635,8 +2635,8 @@
         "Development vs. Material"
       ],
       "common_plans": [
-        "For White, the plan is to regain the c4-pawn with moves like Qa4 or Qc2, leveraging superior development and the g2-bishop to create lasting pressure on Black's center and queenside.",
-        "For Black, the primary goal is to consolidate the extra pawn, often with an ...a6-b5 structure, complete development safely, and generate counterplay against White's center."
+        "For White, the plan is to regain the c4-pawn with moves like Qa4 or Qc2, leveraging superior development and the g2-bishop to create lasting pressure on Black's centre and queenside.",
+        "For Black, the primary goal is to consolidate the extra pawn, often with an ...a6-b5 structure, complete development safely, and generate counterplay against White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:51:38.277Z"
@@ -3971,7 +3971,7 @@
       "icsbot": "Tarrasch Defense, Catalan "
     },
     "analysis_json": {
-      "description": "The Catalan Open, Tarrasch Defense is a highly ambitious and principled response where Black immediately challenges White's central control with ...c5. This leads to dynamic, open positions, often revolving around the theme of an Isolated Queen's Pawn (IQP) for Black. The game becomes a fascinating strategic battle between White's long-term positional pressure from the fianchettoed bishop and Black's active piece play and central space. This opening is perfect for players who enjoy complex, double-edged middlegames and have a deep understanding of pawn structures.",
+      "description": "The Catalan Open, Tarrasch Defence is a highly ambitious and principled response where Black immediately challenges White's central control with ...c5. This leads to dynamic, open positions, often revolving around the theme of an Isolated Queen's Pawn (IQP) for Black. The game becomes a fascinating strategic battle between White's long-term positional pressure from the fianchettoed bishop and Black's active piece play and central space. This opening is perfect for players who enjoy complex, double-edged middlegames and have a deep understanding of pawn structures.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -4012,7 +4012,7 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White's Plan: Exchange on d5 to create an IQP, blockade the d-pawn, and exert pressure with the g2-bishop. Develop pieces to control the center and eventually attack the weak pawn.",
+        "White's Plan: Exchange on d5 to create an IQP, blockade the d-pawn, and exert pressure with the g2-bishop. Develop pieces to control the centre and eventually attack the weak pawn.",
         "Black's Plan: Use the space and activity granted by the IQP to develop quickly and create an attack. Control the e4 and e5 squares, trade minor pieces to relieve pressure, and aim for a kingside initiative."
       ],
       "version": "1.0",
@@ -5294,7 +5294,7 @@
     "name": "Catalan: Open, 5.Nf3 Nc6",
     "scid": "E04s",
     "analysis_json": {
-      "description": "The Open Catalan with 5...Nc6 is a sophisticated and strategically deep main line. White aims to leverage the long-term pressure of the fianchettoed bishop, while Black adopts a solid, classical development scheme to challenge White's central ambitions. The resulting middlegames are complex and nuanced, revolving around the fight for the center and the fate of the c4-pawn, making it ideal for strategic players who appreciate long-term planning and subtle maneuvering.",
+      "description": "The Open Catalan with 5...Nc6 is a sophisticated and strategically deep main line. White aims to leverage the long-term pressure of the fianchettoed bishop, while Black adopts a solid, classical development scheme to challenge White's central ambitions. The resulting middlegames are complex and nuanced, revolving around the fight for the centre and the fate of the c4-pawn, making it ideal for strategic players who appreciate long-term planning and subtle manoeuvring.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -5709,7 +5709,7 @@
     "name": "Catalan: Open, Classical Main Line",
     "scid": "E05j",
     "analysis_json": {
-      "description": "The Open Catalan is a sophisticated and strategically rich opening where White temporarily sacrifices a pawn to gain a lead in development and exert long-term positional pressure. By fianchettoing the light-squared bishop, White aims to control the long diagonal, while Black's plan, initiated by ...dxc4 and ...a6, is to hold onto the extra pawn and create queenside counterplay. This opening is perfect for patient, strategic players who enjoy maneuvering, understanding subtle positional nuances, and building pressure over time.",
+      "description": "The Open Catalan is a sophisticated and strategically rich opening where White temporarily sacrifices a pawn to gain a lead in development and exert long-term positional pressure. By fianchettoing the light-squared bishop, White aims to control the long diagonal, while Black's ...a6 prepares ...b5, either to hold the extra pawn for a while or to gain time with ...b5 and ...Bb7 once White regains it. This opening is perfect for patient, strategic players who enjoy manoeuvring, understanding subtle positional nuances, and building pressure over time.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -5752,8 +5752,8 @@
       ],
       "common_plans": [
         "White: Play a4 to prevent or challenge Black's ...b5, aiming to recapture the c4 pawn and exploit the resulting pressure on the queenside and long diagonal.",
-        "Black: Solidify the c4 pawn with ...b5, develop the light-squared bishop to b7, and generate counterplay against White's center or on the queenside.",
-        "White: Maneuver pieces to optimal squares (e.g., Nbd2-b3) to attack Black's queenside pawn structure and support central control.",
+        "Black: Solidify the c4 pawn with ...b5, develop the light-squared bishop to b7, and generate counterplay against White's centre or on the queenside.",
+        "White: After regaining the pawn with Qxc4, build pressure with Bf4 or Bg5, Rd1 and Nc3, keeping the g2 bishop's grip on the long diagonal and the queenside.",
         "Black: Seek timely piece trades to alleviate White's pressure and aim for an endgame where the extra pawn can become a decisive advantage."
       ],
       "version": "1.0",
@@ -6063,7 +6063,7 @@
     "name": "Catalan: Open, Classical, 7.Ne5",
     "scid": "E05g",
     "analysis_json": {
-      "description": "The 7.Ne5 variation of the Open Catalan is an ambitious and principled approach where White immediately challenges for the initiative. Instead of focusing on the quick recapture of the c4-pawn, White places a knight on a dominant central square, creating immediate problems for Black and leveraging the long-term pressure of the fianchettoed bishop. This opening leads to strategically complex and dynamic middlegames, suiting players who enjoy fighting for the initiative and understand dynamic compensation.",
+      "description": "The 7.Ne5 variation of the Open Catalan is an ambitious way to get the c4-pawn back. The knight eyes c4 (Nxc4, or Na3xc4) and clears the long diagonal for the g2 bishop, so Black must deal with it at once, most often with 7...Nc6, which invites Bxc6 bxc6 Nxc6 and leaves Black's queenside pawns broken in return for the bishop pair. This leads to strategically complex and dynamic middlegames, suiting players who enjoy fighting for the initiative and understand dynamic compensation.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -6104,8 +6104,8 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White: Use the Ne5 and Bg2 to create pressure, regain the c4-pawn with advantage (often via Qc2), and control the center.",
-        "Black: Neutralize White's initiative, challenge the Ne5 with moves like ...Nc6, and consolidate the position, often returning the pawn to achieve equality."
+        "White: Regain the c4-pawn quickly (Nxc4 with the e5-knight, Qa4, or Na3 followed by a knight recapture) and use the knights and the g2 bishop to press on Black's queenside along the long diagonal.",
+        "Black: Neutralise White's initiative, challenge the Ne5 with moves like ...Nc6, and consolidate the position, often returning the pawn to achieve equality."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T17:10:27.241Z"
@@ -7129,7 +7129,7 @@
       "chessGraph": "E06"
     },
     "analysis_json": {
-      "description": "The Closed Catalan is a sophisticated and highly respected opening system where White combines the space-gaining moves of the Queen's Gambit with a kingside fianchetto. The game revolves around the long-term pressure exerted by White's light-squared bishop, leading to a deep, strategic battle focused on positional nuances and subtle maneuvering. This opening is perfect for patient, strategic players who excel at long-term planning and understanding the power of piece potential over immediate threats.",
+      "description": "The Closed Catalan is a sophisticated and highly respected opening system where White combines the space-gaining moves of the Queen's Gambit with a kingside fianchetto. The game revolves around the long-term pressure exerted by White's light-squared bishop, leading to a deep, strategic battle focused on positional nuances and subtle manoeuvring. This opening is perfect for patient, strategic players who excel at long-term planning and understanding the power of piece potential over immediate threats.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -7174,9 +7174,9 @@
       ],
       "common_plans": [
         "White: Complete development (Nf3, O-O), exert pressure on the long diagonal, and prepare queenside expansion with Rb1 and b4, or a central break with e4.",
-        "Black: Solidify the position with ...O-O and ...Nbd7, prepare a counter-break in the center (e.g., ...c5), and challenge White's control of the queenside.",
-        "White: Maneuver the queen's knight (e.g., Nbd2-f1-e3) to support the center and prepare for action on either flank.",
-        "Black: Seek to trade off White's powerful Catalan bishop or neutralize its influence by controlling the long diagonal."
+        "Black: Castle and play ...Nbd7 and ...c6, or take on c4 with ...dxc4 and either hold the pawn with ...b5 or free the position with ...c5.",
+        "White: Develop the queen's knight to d2 or c3 and the queen to c2, keeping e4 in reserve as a central break.",
+        "Black: Seek to trade off White's powerful Catalan bishop or neutralise its influence by controlling the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T22:48:31.502Z"
@@ -7354,10 +7354,10 @@
         "Minority attack"
       ],
       "common_plans": [
-        "White: Capture on c5 (dxc5) to create an Isolated Queen's Pawn for Black, which becomes a long-term target.",
-        "Black: Recapture on d4 (...cxd4) to liquidate the center and relieve pressure, aiming for an equal middlegame.",
+        "White: Take on c5 and d5 (dxc5 and cxd5), which often leaves Black with an isolated d5-pawn as a long-term target for the g2-bishop and the pieces.",
+        "Black: Recapture on d4 (...cxd4) to liquidate the centre and relieve pressure, aiming for an equal middlegame.",
         "White: Maintain central tension, complete development, and use the g2 bishop to pressure Black's queenside.",
-        "Black: Develop pieces to active squares, neutralize the Catalan bishop, and seek counterplay against White's center."
+        "Black: Develop pieces to active squares, neutralise the Catalan bishop, and seek counterplay against White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T22:49:18.926Z"
@@ -7549,7 +7549,7 @@
     "name": "Catalan: Closed, 6.O-O c6 7.Nbd2",
     "scid": "E06",
     "analysis_json": {
-      "description": "The Closed Catalan with 7.Nbd2 is a sophisticated and highly strategic system where White aims to exert long-term pressure with the powerful g2-bishop. By developing the knight to d2, White maintains flexibility, prepares to support the central e4-break, and avoids certain tactical annoyances. This opening leads to a complex maneuvering game, ideal for patient, strategic players who enjoy building up small advantages and understanding subtle positional nuances.",
+      "description": "The Closed Catalan with 7.Nbd2 is a sophisticated and highly strategic system where White aims to exert long-term pressure with the powerful g2-bishop. By developing the knight to d2, White maintains flexibility, prepares to support the central e4-break, and avoids certain tactical annoyances. This opening leads to a complex manoeuvring game, ideal for patient, strategic players who enjoy building up small advantages and understanding subtle positional nuances.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -7592,7 +7592,7 @@
         "The problem of the light-squared bishop"
       ],
       "common_plans": [
-        "White's Plan: Methodically prepare and execute the central e4-pawn break, often rerouting the d2-knight to f1. Exert long-term pressure on the long diagonal with the g2-bishop, targeting Black's queenside.",
+        "White's Plan: Prepare the central e2-e4 break with Qc2, and often b3 and Bb2, keeping the g2-bishop's long-term pressure on the long diagonal against Black's queenside.",
         "Black's Plan: Solidify the d5-pawn and seek counterplay via queenside expansion (...a6, ...b5). Systematically solve the development of the 'problem' c8-bishop, often via ...b6 and ...Bb7 to challenge White's control."
       ],
       "version": "1.0",
@@ -7787,7 +7787,7 @@
     "name": "Catalan: Closed, 6.O-O c6 7.Qc2",
     "scid": "E06",
     "analysis_json": {
-      "description": "The Closed Catalan with 7.Qc2 is a highly strategic and flexible system for White, embodying a patient, positional approach. White's setup aims for long-term pressure, primarily from the powerful g2-bishop, while the queen on c2 supports the d4-pawn and prepares to meet Black's ...dxc4. This opening leads to a complex, maneuvering game where understanding pawn structures and subtle piece placement is paramount, making it ideal for strategic players who enjoy accumulating small, lasting advantages.",
+      "description": "The Closed Catalan with 7.Qc2 is a highly strategic and flexible system for White, embodying a patient, positional approach. White's set-up aims for long-term pressure, primarily from the powerful g2-bishop, while the queen on c2 guards the c4-pawn, so that ...dxc4 can be met by Qxc4, and supports a later e2-e4. This opening leads to a complex, manoeuvring game where understanding pawn structures and subtle piece placement is paramount, making it ideal for strategic players who enjoy accumulating small, lasting advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -7831,8 +7831,8 @@
       "common_plans": [
         "White's Plan: Complete development with b3, Bb2, and prepare the central e2-e4 pawn break to open the position for the g2-bishop.",
         "Black's Plan: Solve the problem of the light-squared bishop, typically with the ...b6 and ...Bb7 fianchetto, while preparing the ...c5 counter-break.",
-        "White's Plan: Maintain tension and slowly improve the pieces, putting pressure on Black's queenside and waiting for a favorable moment to act.",
-        "Black's Plan: Solidify the center with ...Nbd7, challenge White's control, and seek equality through careful piece exchanges and neutralization of White's bishop."
+        "White's Plan: Maintain tension and slowly improve the pieces, putting pressure on Black's queenside and waiting for a favourable moment to act.",
+        "Black's Plan: Solidify the centre with ...Nbd7, challenge White's control, and seek equality through careful piece exchanges and neutralisation of White's bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T22:59:05.211Z"
@@ -7972,7 +7972,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Catalan Opening: Closed is a sophisticated and strategically rich system where White combines the space-gaining moves of a Queen's Gambit with a fianchetto of the light-squared bishop. This creates long-term pressure on Black's queenside and center, leading to a complex positional struggle. This opening is perfect for patient, strategic players who enjoy maneuvering their pieces to build up a decisive advantage over time, rather than seeking immediate tactical confrontations.",
+      "description": "The Catalan Opening: Closed is a sophisticated and strategically rich system where White combines the space-gaining moves of a Queen's Gambit with a fianchetto of the light-squared bishop. This creates long-term pressure on Black's queenside and centre, leading to a complex positional struggle. This opening is perfect for patient, strategic players who enjoy manoeuvring their pieces to build up a decisive advantage over time, rather than seeking immediate tactical confrontations.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -8012,10 +8012,10 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White: Maximize the g2-bishop's influence, often by preparing the e4 pawn break or expanding on the queenside with b4-b5.",
-        "Black: Neutralize White's pressure and challenge the center, typically by preparing the liberating ...c5 pawn break.",
-        "White: Maneuver pieces (e.g., Nc3, Qe2) to support the center and prepare to exploit any weaknesses created on the long diagonal.",
-        "Black: Solidify the position, complete development, and reroute the b8-knight (e.g., to b6) to control key squares and prepare counterplay."
+        "White: Maximise the g2-bishop's influence, often by preparing the e4 pawn break, or develop with b3 and Bb2 to keep the long diagonal under control.",
+        "Black: Neutralise White's pressure and challenge the centre, typically by preparing the liberating ...c5 pawn break.",
+        "White: Bring the queen to c2 and the b1-knight to d2 or c3 to support the e4 push and keep up the pressure on the long diagonal.",
+        "Black: Complete development with ...c6, ...b6 and ...Bb7, keeping the d7-knight ready to support the ...c5 or ...e5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:00:07.626Z"
@@ -8509,7 +8509,7 @@
     "name": "Catalan: Closed, 6...Nbd7 7.Nc3 c6",
     "scid": "E07",
     "analysis_json": {
-      "description": "The Closed Catalan with 7...c6 is one of Black's most solid and reliable responses, creating a resilient central pawn triangle. The resulting middlegames are deeply strategic, revolving around White's long-term pressure from the g2-bishop versus Black's solid structure and counter-attacking potential on the queenside. This opening is perfect for patient, strategic players who enjoy maneuvering and accumulating small advantages rather than engaging in immediate tactical skirmishes.",
+      "description": "The Closed Catalan with 7...c6 is one of Black's most solid and reliable responses, creating a resilient central pawn triangle. The resulting middlegames are deeply strategic, revolving around White's long-term pressure from the g2-bishop versus Black's solid structure and counter-attacking potential on the queenside. This opening is perfect for patient, strategic players who enjoy manoeuvring and accumulating small advantages rather than engaging in immediate tactical skirmishes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -8550,7 +8550,7 @@
         "Timing of pawn breaks"
       ],
       "common_plans": [
-        "White: Exert pressure with the g2-bishop, prepare the e4 pawn break, and control the center. After ...dxc4, White aims to exploit the open lines and pressure Black's queenside.",
+        "White: Exert pressure with the g2-bishop, prepare the e4 pawn break, and control the centre. After ...dxc4, White aims to exploit the open lines and pressure Black's queenside.",
         "Black: Maintain a solid central fortress with the c6-d5-e6 triangle, prepare queenside expansion with ...a6 and ...b5, and carefully time the ...dxc4 capture to create dynamic counterplay.",
         "Black: A key plan involves solving the development of the c8-bishop, often via ...b6-Ba6 or by preparing a central break with ...e5."
       ],
@@ -9291,7 +9291,7 @@
     "name": "Catalan: Closed, 7.Qc2 c6",
     "scid": "E08d",
     "analysis_json": {
-      "description": "The Closed Catalan with 7...c6 is a highly strategic and solid system for both sides. Black creates a resilient pawn triangle (c6-d5-e6), aiming for a robust, if slightly passive, setup, while White maintains pressure with the powerful g2-bishop and seeks to build a central advantage. This opening leads to a slow, maneuvering game where understanding pawn breaks and long-term positional plans is paramount, making it ideal for patient, strategic players.",
+      "description": "The Closed Catalan with 7...c6 is a highly strategic and solid system for both sides. Black creates a resilient pawn triangle (c6-d5-e6), aiming for a robust, if slightly passive, setup, while White maintains pressure with the powerful g2-bishop and seeks to build a central advantage. This opening leads to a slow, manoeuvring game where understanding pawn breaks and long-term positional plans is paramount, making it ideal for patient, strategic players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -9334,8 +9334,8 @@
       "common_plans": [
         "White's Plan: Methodically prepare the central e2-e4 pawn break to open lines for the powerful g2-bishop and seize the initiative.",
         "Black's Plan: Solidify the position with moves like ...b6 and ...Bb7, challenging the long diagonal and preparing a timely ...c5 or ...e5 pawn break to counter White's central control.",
-        "White's Plan: Use piece maneuvers, such as placing a knight on e5, to create pressure and restrict Black's development.",
-        "Black's Plan: Neutralize White's pressure, complete development, and seek counterplay on the queenside, often after an exchange on c4."
+        "White's Plan: Use piece manoeuvres, such as placing a knight on e5, to create pressure and restrict Black's development.",
+        "Black's Plan: Neutralise White's pressure, complete development, and seek counterplay on the queenside, often after an exchange on c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:38:47.549Z"
@@ -12353,7 +12353,7 @@
     "name": "Neo-Indian: 3.Nf3 Be7",
     "scid": "E10c",
     "analysis_json": {
-      "description": "The Neo-Indian with 3...Be7 is a highly solid and flexible defense, characterized by its strategic depth and avoidance of immediate confrontation. Black develops calmly, prepares to castle, and keeps options open to transpose into a Queen's Gambit Declined (with ...d5) or a Queen's Indian Defense (with ...b6). This opening is ideal for patient, strategic players who enjoy maneuvering and understanding subtle positional nuances rather than engaging in early tactical brawls.",
+      "description": "The Neo-Indian with 3...Be7 is a highly solid and flexible defence, characterised by its strategic depth and avoidance of immediate confrontation. Black develops calmly, prepares to castle, and keeps options open to transpose into a Queen's Gambit Declined (with ...d5) or a Queen's Indian Defence (with ...b6). This opening is ideal for patient, strategic players who enjoy manoeuvring and understanding subtle positional nuances rather than engaging in early tactical brawls.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -12394,7 +12394,7 @@
         "Preparing Pawn Breaks"
       ],
       "common_plans": [
-        "Black: Play ...d5 to enter a Queen's Gambit Declined, often followed by the ...c5 pawn break to challenge White's center.",
+        "Black: Play ...d5 to enter a Queen's Gambit Declined, often followed by the ...c5 pawn break to challenge White's centre.",
         "Black: Adopt a Queen's Indian setup with ...b6 and ...Bb7, controlling the long diagonal and the e4-square.",
         "White: Develop with g3 and Bg2 to enter a Catalan system, putting long-term pressure on Black's queenside.",
         "White: Aim for central expansion with moves like Nc3 and eventually e4, seeking a space advantage."
@@ -12597,7 +12597,7 @@
     "name": "Neo-Indian: Blumenfeld/Benoni, 4.e3 cxd4",
     "scid": "E10j",
     "analysis_json": {
-      "description": "This variation represents a quiet and strategic approach against Black's Benoni/Blumenfeld setup. By recapturing on d4, White opts for a solid central structure, sidestepping the sharp, tactical battles of the main lines. The resulting game is often a nuanced, positional struggle centered on pawn breaks, piece maneuvering, and the control of key squares, making it ideal for players who appreciate long-term strategic planning over immediate fireworks.",
+      "description": "This variation represents a quiet and strategic approach against Black's Benoni/Blumenfeld setup. By recapturing on d4, White opts for a solid central structure, sidestepping the sharp, tactical battles of the main lines. The resulting game is often a nuanced, positional struggle centred on pawn breaks, piece manoeuvring, and the control of key squares, making it ideal for players who appreciate long-term strategic planning over immediate fireworks.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -12637,10 +12637,10 @@
         "Development vs. Structure"
       ],
       "common_plans": [
-        "White: Solidify the center, develop pieces, and prepare a gradual kingside expansion or pressure on the queenside.",
-        "Black: Challenge the center with ...d5, develop actively, and create counterplay against the d4-pawn or along the c-file.",
-        "Both sides often maneuver to either create or play against an Isolated Queen's Pawn (IQP).",
-        "Black may aim for a minority attack on the queenside if White establishes a pawn majority there."
+        "White: Solidify the centre, develop pieces, and prepare a gradual kingside expansion or pressure on the queenside.",
+        "Black: Challenge the centre with ...d5, develop actively, and create counterplay against the d4-pawn or along the c-file.",
+        "Both sides often manoeuvre to either create or play against an Isolated Queen's Pawn (IQP).",
+        "Black: If White ends up with an isolated pawn on d4, blockade it on d5 with a knight and trade pieces towards an endgame where the pawn is weak."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:56:04.803Z"
@@ -13022,7 +13022,7 @@
       "icsbot": "Nimzovich Variation, Bogo-Indian "
     },
     "analysis_json": {
-      "description": "The Nimzowitsch Variation of the Bogo-Indian is a highly respected and solid defense, characterized by its flexibility and strategic depth. By playing 4...Qe7, Black prepares to recapture on b4 with the queen, avoiding doubled pawns and keeping the pawn structure intact, while also preparing central pawn breaks like ...e5 or ...c5. This opening is perfect for the patient, positional player who enjoys maneuvering, controlling key squares, and outplaying the opponent in a long, strategic battle.",
+      "description": "The Nimzowitsch Variation of the Bogo-Indian is a highly respected and solid defence, characterised by its flexibility and strategic depth. By playing 4...Qe7, Black prepares to recapture on b4 with the queen, avoiding doubled pawns and keeping the pawn structure intact, while also preparing central pawn breaks like ...e5 or ...c5. This opening is perfect for the patient, positional player who enjoys manoeuvring, controlling key squares, and outplaying the opponent in a long, strategic battle.",
       "style_tags": [
         "Positional",
         "Solid",
@@ -13063,10 +13063,10 @@
         "Flexibility"
       ],
       "common_plans": [
-        "Black: Prepare central breaks with ...c5 or ...d5 and develop queenside counterplay.",
-        "White: Secure the bishop pair with a3, control the center, and prepare to open the position, often via a g3 fianchetto.",
-        "Black: Maintain a solid, flexible structure, neutralize White's initiative, and exploit any created weaknesses.",
-        "White: Use the space advantage and bishop pair to create threats on both sides of the board."
+        "Black: Castle and play ...Nc6 with ...d6 and ...e5 (or ...d5), keeping the queen on e7 so that if White plays Bxb4, the queen recaptures.",
+        "White: Fianchetto with g3 and Bg2, castle and play Nc3; if Black takes on c3, White keeps the bishop pair and a sound centre.",
+        "Black: Maintain a solid, flexible structure, neutralise White's initiative, and exploit any created weaknesses.",
+        "White: If Black has traded on c3, use the space advantage and the bishop pair to create threats on both sides of the board."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:58:32.366Z"
@@ -13500,7 +13500,7 @@
     "name": "Bogo-Indian: 4.Bd2 Be7 5.g3 d5",
     "scid": "E11g",
     "analysis_json": {
-      "description": "This variation of the Bogo-Indian leads to a highly strategic and positional game, often transposing into Catalan-like structures. Black establishes a solid central foothold with ...d5, while White's fianchettoed bishop on g2 will exert long-term pressure. The game revolves around subtle maneuvering, control of the center, and the fight for key squares, making it ideal for players who appreciate deep strategic planning over immediate tactical fireworks.",
+      "description": "This variation of the Bogo-Indian leads to a highly strategic and positional game, often transposing into Catalan-like structures. Black establishes a solid central foothold with ...d5, while White's fianchettoed bishop on g2 will exert long-term pressure. The game revolves around subtle manoeuvring, control of the centre, and the fight for key squares, making it ideal for players who appreciate deep strategic planning over immediate tactical fireworks.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -13541,8 +13541,8 @@
         "Central Pawn Tension"
       ],
       "common_plans": [
-        "White: Complete the fianchetto with Bg2 and O-O, pressure Black's d5-pawn, and prepare the e2-e4 pawn break to open the center.",
-        "Black: Solidify the center with ...Nbd7 and ...O-O, often resolving the tension with ...dxc4 followed by ...b5 to challenge for queenside space.",
+        "White: Complete the fianchetto with Bg2 and O-O, pressure Black's d5-pawn, and prepare the e2-e4 pawn break to open the centre.",
+        "Black: Solidify the centre with ...Nbd7 and ...O-O, often resolving the tension with ...dxc4 followed by ...b5 to challenge for queenside space.",
         "White: Play for a queenside space advantage with moves like a4 and Rb1, restricting Black's counterplay.",
         "Black: Create counterplay by challenging White's control of the e4-square and preparing to reroute pieces to active squares."
       ],
@@ -13562,7 +13562,7 @@
       "scid": "Bogo-Indian: 4.Bd2 Be7 5.g3 d5 6.Bg2"
     },
     "analysis_json": {
-      "description": "The Bogo-Indian Retreat Variation is a highly solid and strategic system where Black avoids early tactical complications in favor of a stable pawn structure. The game often transposes into a Catalan-like setup, revolving around White's powerful fianchettoed bishop and Black's attempts to neutralize it and control the center. This opening is perfect for patient, positional players who enjoy maneuvering and accumulating small advantages in a low-risk environment.",
+      "description": "The Bogo-Indian Retreat Variation is a highly solid and strategic system where Black avoids early tactical complications in favour of a stable pawn structure. The game often transposes into a Catalan-like setup, revolving around White's powerful fianchettoed bishop and Black's attempts to neutralise it and control the centre. This opening is perfect for patient, positional players who enjoy manoeuvring and accumulating small advantages in a low-risk environment.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -13602,8 +13602,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Pressure the d5-pawn and prepare a central break with e2-e4, utilizing the power of the g2-bishop.",
-        "Black: Solidify the center with ...c6, followed by queenside expansion with ...b5-b4 or a central challenge with ...c5.",
+        "White: Pressure the d5-pawn and prepare a central break with e2-e4, utilising the power of the g2-bishop.",
+        "Black: Castle and either hold the centre with ...c6, ...Nbd7, ...b6 and ...Bb7, or take on c4 and try to keep the pawn with ...b5, striking with ...c5 when ready.",
         "White: Control the long diagonal and seek a space advantage, often preparing to expand on the queenside with a3 and b4.",
         "Black: Aim to trade light-squared bishops or reroute pieces to blunt the g2-bishop's influence, seeking equality and counterplay."
       ],
@@ -16333,7 +16333,7 @@
       "scid": "Queen's Indian: Petrosian, 5.Nc3"
     },
     "analysis_json": {
-      "description": "The Kasparov-Petrosian Variation is a highly respected and flexible system against the Queen's Indian Defense. White's 4. a3 is a subtle, prophylactic move that prevents the ...Bb4 pin, preparing to claim space on the queenside while maintaining central options. The game becomes a sophisticated strategic battle centered on control of the critical e4-square, making it ideal for patient, versatile players who excel at long-term planning and understanding deep positional concepts.",
+      "description": "The Kasparov-Petrosian Variation is a highly respected and flexible system against the Queen's Indian Defence. White's 4. a3 is a subtle, prophylactic move that prevents the ...Bb4 pin, preparing to claim space on the queenside while maintaining central options. The game becomes a sophisticated strategic battle centred on control of the critical e4-square, making it ideal for patient, versatile players who excel at long-term planning and understanding deep positional concepts.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -16374,9 +16374,9 @@
         "Transpositional possibilities (to Nimzo-Indian structures)"
       ],
       "common_plans": [
-        "White aims to control the center, often by preparing the e2-e4 push, and use their space advantage to restrict Black's pieces.",
-        "Black focuses on controlling the e4-square with pieces, challenging White's center with pawn breaks like ...d5 or ...c5.",
-        "White often develops with g3 and Bg2 to create a solid setup and neutralize Black's fianchettoed bishop.",
+        "White aims to control the centre, often by preparing the e2-e4 push, and use their space advantage to restrict Black's pieces.",
+        "Black focuses on controlling the e4-square with pieces, challenging White's centre with pawn breaks like ...d5 or ...c5.",
+        "White: After 5...d5 6.cxd5 Nxd5, play Qc2 or e3 and Bd3, aiming for e4 with a broad centre.",
         "Black seeks to create counterplay on the queenside or by undermining White's central pawn formation."
       ],
       "version": "1.0",
@@ -17148,7 +17148,7 @@
       "icsbot": "Petrosian Variation, QID "
     },
     "analysis_json": {
-      "description": "The Petrosian Variation is a subtle and prophylactic approach against the Queen's Indian Defense, immediately preventing the annoying ...Bb4 pin. White aims to build a strong pawn center with d4 and e4, leading to a strategic game where control of key squares is paramount. This opening is perfect for patient, strategic players who enjoy preventing their opponent's plans and slowly building a space advantage.",
+      "description": "The Petrosian Variation is a subtle and prophylactic approach against the Queen's Indian Defence, immediately preventing the annoying ...Bb4 pin. White aims to build a strong pawn centre with d4 and e4, leading to a strategic game where control of key squares is paramount. This opening is perfect for patient, strategic players who enjoy preventing their opponent's plans and slowly building a space advantage.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -17188,8 +17188,8 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "White: Achieve the e2-e4 pawn break to establish a classical pawn center.",
-        "White: Develop pieces to support the center and prepare a kingside attack if Black is passive.",
+        "White: Achieve the e2-e4 pawn break to establish a classical pawn centre.",
+        "White: Develop pieces to support the centre and prepare a kingside attack if Black is passive.",
         "Black: Control the e4-square with ...Bb7 and ...d5, preventing White's central expansion.",
         "Black: Exert pressure on the c4-pawn with ...Ba6, disrupting White's setup."
       ],
@@ -18487,7 +18487,7 @@
     "name": "Queen's Indian: Petrosian, 4...Bb7",
     "scid": "E12j",
     "analysis_json": {
-      "description": "The Petrosian System against the Queen's Indian is a subtle and strategic approach, where White's 4. a3 prevents the ...Bb4 pin and prepares for queenside expansion. Black's solid 4...Bb7 response develops the powerful fianchettoed bishop to control the center, leading to a complex maneuvering game centered around the control of the critical e4-square. This opening is perfect for patient, strategic players who excel at prophylaxis, long-term planning, and understanding subtle positional nuances.",
+      "description": "The Petrosian System against the Queen's Indian is a subtle and strategic approach, where White's 4. a3 prevents the ...Bb4 pin and prepares for queenside expansion. Black's solid 4...Bb7 response develops the powerful fianchettoed bishop to control the centre, leading to a complex manoeuvring game centreed around the control of the critical e4-square. This opening is perfect for patient, strategic players who excel at prophylaxis, long-term planning, and understanding subtle positional nuances.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -18528,10 +18528,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to control the center with Nc3 and e3, preparing the e4 pawn push to gain a space advantage.",
-        "Black focuses on controlling the e4-square with the Bb7 and Nf6, often preparing the ...c5 pawn break to challenge White's center.",
-        "White often expands on the queenside with b4, challenging Black's setup and fighting for space.",
-        "Black seeks flexibility, often rerouting pieces to optimal squares before committing to a central pawn break."
+        "White aims to control the centre with Nc3 and e3, preparing the e4 pawn push to gain a space advantage.",
+        "Black focuses on controlling the e4-square with the Bb7 and Nf6, often preparing the ...c5 pawn break to challenge White's centre.",
+        "White: Develop with Nc3, take on d5 if Black plays ...d5, and after Black recaptures with the knight build a centre with Qc2 and e4, or with e3 and Bd3.",
+        "Black: Strike at the centre with ...d5 or ...c5; after an exchange on d5 Black often recaptures with the knight and swaps it on c3, then hits White's pawn centre with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:29:20.850Z"
@@ -21386,7 +21386,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Queen's Indian Defense: Spassky System is a solid and flexible setup for White, characterized by the modest but effective 4.e3. Instead of immediately challenging Black's fianchetto with 4.g3, White opts for a classical development scheme, reinforcing the center and preparing to complete development smoothly. This approach leads to a strategically rich game where understanding piece placement, pawn breaks, and long-term plans is more crucial than memorizing sharp tactical lines, making it ideal for positional players who enjoy a subtle battle of ideas.",
+      "description": "The Queen's Indian Defence: Spassky System is a solid and flexible setup for White, characterised by the modest but effective 4.e3. Instead of immediately challenging Black's fianchetto with 4.g3, White opts for a classical development scheme, reinforcing the centre and preparing to complete development smoothly. This approach leads to a strategically rich game where understanding piece placement, pawn breaks, and long-term plans is more crucial than memorising sharp tactical lines, making it ideal for positional players who enjoy a subtle battle of ideas.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -21428,8 +21428,8 @@
       ],
       "common_plans": [
         "White: Develop with Bd3, O-O, and prepare the e3-e4 pawn break to challenge Black's central control.",
-        "Black: Complete development with ...Bb7 and ...Be7, then challenge the center with the ...c5 pawn break.",
-        "White: Maneuver the queen's knight (often via d2 to f1-e3/g3) to support the center and prepare for kingside activity.",
+        "Black: Complete development with ...Bb7 and ...Be7, then challenge the centre with the ...c5 pawn break.",
+        "White: Develop the queen's knight to c3 to support the e4 push, and sometimes add b3 and Bb2 to contest the long diagonal.",
         "Black: Exert long-term pressure on the e4-square and White's queenside, sometimes aiming for a Hedgehog-like structure."
       ],
       "version": "1.0",
@@ -23665,7 +23665,7 @@
     "name": "Queen's Indian: 4.e3 Bb7 5.Nc3 d5",
     "scid": "E14d",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian quickly transitions into a classical, central struggle reminiscent of the Queen's Gambit Declined. By playing ...d5, Black directly challenges White's control, leading to a strategically rich game focused on pawn structure and piece coordination. This opening is perfect for solid, positional players who enjoy maneuvering and understanding the nuances of central tension.",
+      "description": "This variation of the Queen's Indian quickly transitions into a classical, central struggle reminiscent of the Queen's Gambit Declined. By playing ...d5, Black directly challenges White's control, leading to a strategically rich game focused on pawn structure and piece coordination. This opening is perfect for solid, positional players who enjoy manoeuvring and understanding the nuances of central tension.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -23706,10 +23706,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Resolve the central tension via cxd5. In the common Isolated Queen's Pawn (IQP) structure that follows (...exd5), White aims to blockade the d5 pawn and exploit it as a weakness in the endgame.",
-        "Black: Use the active fianchettoed bishop to pressure White's center, particularly the e4 square. In IQP positions, Black uses the d5 pawn to support active piece play and potential kingside attacks.",
-        "Both Sides: Maneuver to control key central squares and prepare for pawn breaks. Black often seeks the ...c5 break to undermine d4, while White may prepare a d5 push to open the position.",
-        "White: Develop the light-squared bishop to d3, castle, and place a rook on e1 to support the center and prepare for future action."
+        "White: Resolve the central tension via cxd5 exd5, reaching a Queen's Gambit Declined structure, then develop with Bd3, O-O and often b3 and Bb2, pressing against the d5-pawn.",
+        "Black: Use the b7-bishop to watch the e4-square and the long diagonal, develop with ...Bd6, ...O-O and ...Nbd7, and prepare ...c5; if hanging pawns on c5 and d5 arise, they give Black active piece play.",
+        "Both Sides: Manoeuvre to control key central squares and prepare for pawn breaks. Black often seeks the ...c5 break to undermine d4, while White may prepare a d5 push to open the position.",
+        "White: Develop the light-squared bishop to d3, castle, and place a rook on e1 to support the centre and prepare for future action."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:59:31.533Z"
@@ -24168,7 +24168,7 @@
       "icsbot": "Nimzovich Variation, QID "
     },
     "analysis_json": {
-      "description": "The Nimzowitsch Variation (4...Ba6) is a sharp and provocative response to White's fianchetto setup in the Queen's Indian Defense. By immediately attacking the c4 pawn, Black dictates the course of the game, leading to highly theoretical and dynamic positions where initiative and concrete calculation are paramount. This opening is ideal for ambitious, well-prepared players who enjoy creating immediate problems and navigating complex, unbalanced middlegames.",
+      "description": "The Nimzowitsch Variation (4...Ba6) is a sharp and provocative response to White's fianchetto setup in the Queen's Indian Defence. By immediately attacking the c4 pawn, Black dictates the course of the game, leading to highly theoretical and dynamic positions where initiative and concrete calculation are paramount. This opening is ideal for ambitious, well-prepared players who enjoy creating immediate problems and navigating complex, unbalanced middlegames.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -24209,8 +24209,8 @@
         "Battle for the Initiative"
       ],
       "common_plans": [
-        "Black's primary plan is to maintain pressure on the c4-pawn, forcing White into a defensive posture or to make concessions. This is often followed by fianchettoing the other bishop to b7 to control the long diagonal and the critical e4-square.",
-        "White has several plans depending on the 5th move (e.g., 5.b3, 5.Nbd2, 5.Qc2). The general goal is to neutralize the pressure on c4, complete development, and use the g2-bishop to challenge Black's control of the center and long diagonal.",
+        "Black's primary plan is to keep pressure on the c4-pawn, forcing White to spend a move defending it with the b-pawn, the queen or a knight on d2. Checking with the dark-squared bishop from b4 to draw White's bishop to d2 is a typical follow-up, and the light-squared bishop often returns to b7 once White's queenside has been loosened, to control the long diagonal and the e4-square.",
+        "White has several plans depending on the 5th move (e.g., 5.b3, 5.Nbd2, 5.Qc2). The general goal is to neutralise the pressure on c4, complete development, and use the g2-bishop to challenge Black's control of the centre and long diagonal.",
         "The game often revolves around White's attempt to prove the a6-bishop is misplaced, while Black aims to demonstrate that it's a powerful piece that disrupts White's harmony and creates lasting weaknesses."
       ],
       "version": "1.0",
@@ -28252,7 +28252,7 @@
       "icsbot": "Classical Variation, QID "
     },
     "analysis_json": {
-      "description": "The Queen's Indian Defense is a hypermodern and highly respected system against 1.d4, where Black controls the center with pieces rather than pawns. The Classical Variation, marked by White's kingside fianchetto, leads to a sophisticated strategic battle centered on control of the key e4-square and the long diagonals. This opening is perfect for patient, strategic players who enjoy subtle maneuvering, understanding pawn structures, and accumulating small advantages over a long game.",
+      "description": "The Queen's Indian Defence is a hypermodern and highly respected system against 1.d4, where Black controls the centre with pieces rather than pawns. The Classical Variation, marked by White's kingside fianchetto, leads to a sophisticated strategic battle centred on control of the key e4-square and the long diagonals. This opening is perfect for patient, strategic players who enjoy subtle manoeuvring, understanding pawn structures, and accumulating small advantages over a long game.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -28293,8 +28293,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black: Control the e4-square, often by rerouting the f6-knight. Prepare central pawn breaks with ...c5 or ...d5 to challenge White's space advantage. Utilize the Bb7 to pressure White's center and queenside.",
-        "White: Prepare and execute the e2-e4 pawn push to seize central control and space. Develop pieces to support this central strategy. Neutralize Black's active Bb7, sometimes with an a2-a3 and Ba3 plan."
+        "Black: Castle and control the e4-square, often by playing the f6-knight to e4 to trade pieces once White has developed the queen's knight. Prepare central pawn breaks with ...c5 or ...d5 to challenge White's space advantage, and use the Bb7 to press on the long diagonal.",
+        "White: Play Nc3 and Qc2 to prepare the e2-e4 push and seize central space. The g2-bishop opposes Black's Bb7 on the long diagonal, and a well-timed d4-d5 advance can also blunt it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:23:13.421Z"
@@ -28696,7 +28696,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Queen's Indian Defense: Traditional Variation is a hypermodern and highly respected system, embodying strategic depth and flexibility. Black forgoes immediate central pawn occupation, instead controlling key squares like e4 from the flank with the powerful fianchettoed bishop on b7. This opening leads to a complex, maneuvering game, ideal for patient, positional players who excel at long-term planning, understanding pawn structures, and subtle piece play.",
+      "description": "The Queen's Indian Defence: Traditional Variation is a hypermodern and highly respected system, embodying strategic depth and flexibility. Black forgoes immediate central pawn occupation, instead controlling key squares like e4 from the flank with the powerful fianchettoed bishop on b7. This opening leads to a complex, manoeuvring game, ideal for patient, positional players who excel at long-term planning, understanding pawn structures, and subtle piece play.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -28738,9 +28738,9 @@
       ],
       "common_plans": [
         "Black: Challenge White's center with a timely ...c5 or ...d5 pawn break, often rerouting the f6-knight to support the advance.",
-        "White: Complete development, control the center, and aim to achieve the e2-e4 pawn push to gain a space advantage.",
-        "Black: Neutralize White's powerful g2-bishop, often by trading dark-squared bishops via ...Ba6 or ...Ne4-d6.",
-        "White: Expand on the queenside with moves like a4 and b4 to challenge Black's structure and create weaknesses."
+        "White: Complete development, control the centre, and aim to achieve the e2-e4 pawn push to gain a space advantage.",
+        "Black: Neutralise the g2-bishop by contesting the long diagonal with the b7-bishop, often after ...Ne4, so that the light-squared bishops can be traded.",
+        "White: Castle and play Nc3, meeting ...Ne4 with Qc2, so that a trade on c3 helps prepare the e4 push."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:25:43.345Z"
@@ -29218,7 +29218,7 @@
     "name": "Queen's Indian: 6.O-O O-O",
     "scid": "E17n",
     "analysis_json": {
-      "description": "The Queen's Indian Defense is a hypermodern and highly respected opening where Black controls the center with pieces rather than pawns. This main line (6...O-O) leads to a sophisticated, strategic battle where both sides complete their initial development before engaging. The game revolves around Black's pressure from the fianchettoed bishop on b7 against White's central pawn on d4 and the critical e4-square, making it ideal for patient, positional players who excel at maneuvering and long-term planning.",
+      "description": "The Queen's Indian Defence is a hypermodern and highly respected opening where Black controls the centre with pieces rather than pawns. This main line (6...O-O) leads to a sophisticated, strategic battle where both sides complete their initial development before engaging. The game revolves around Black's pressure from the fianchettoed bishop on b7 against White's central pawn on d4 and the critical e4-square, making it ideal for patient, positional players who excel at manoeuvring and long-term planning.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -29260,7 +29260,7 @@
       ],
       "common_plans": [
         "White's Plan: Solidify central control, often with Nc3, and prepare the e2-e4 pawn push to gain space. Restrain Black's Bb7 and challenge Black's influence on the long diagonal.",
-        "Black's Plan: Use the Bb7 to exert pressure on White's center. Prepare the ...c5 pawn break to undermine the d4-pawn and open lines for the pieces. Maneuver to create counterplay on the queenside or in the center."
+        "Black's Plan: Use the Bb7 to exert pressure on White's centre. Prepare the ...c5 pawn break to undermine the d4-pawn and open lines for the pieces. Manoeuvre to create counterplay on the queenside or in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:28:43.200Z"
@@ -30170,7 +30170,7 @@
       "ct": "Queen's Indian Defense, Classical Variation"
     },
     "analysis_json": {
-      "description": "The Nimzowitsch Line of the Queen's Indian is a classical and highly respected defense, characterized by Black's direct challenge to the center with ...d5. This leads to a rich, strategic battle where understanding pawn structures, particularly the Isolated Queen's Pawn, is paramount. It is an excellent choice for patient, positional players who enjoy maneuvering and accumulating small advantages in a solid, low-risk framework.",
+      "description": "The Nimzowitsch Line of the Queen's Indian is a classical and highly respected defence, characterised by Black's direct challenge to the centre with ...d5. This leads to a rich, strategic battle where understanding pawn structures is paramount: the d5-pawn after an exchange on d5, and the hanging pawns on c5 and d5 that a later ...c5 often produces. It is an excellent choice for patient, positional players who enjoy manoeuvring and accumulating small advantages in a solid, low-risk framework.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -30211,8 +30211,8 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "White: Resolve central tension with cxd5 to create an IQP for Black, which is then blockaded and attacked.",
-        "Black: Maintain central control, use the dynamic potential of an IQP if it arises, and neutralize White's queenside pressure.",
+        "White: Exchange with cxd5, and after Black recaptures with the e-pawn press on d5 and the queenside with Bf4, Rc1 and Ne5, ready to meet ...c5 by targeting the hanging pawns.",
+        "Black: Recapture on d5 with the e-pawn, develop the b8-knight to a6 or d7, and play ...c5, accepting hanging pawns in return for active pieces.",
         "White: Prepare the e3-e4 pawn break to seize central space and challenge Black's setup.",
         "Black: Complete development, reroute the knight from f6 (e.g., to d7), and prepare the ...c5 pawn break to undermine White's d4-pawn."
       ],
@@ -35362,9 +35362,9 @@
         "Exploiting the c4-pawn weakness"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair for central control and kingside pressure, often preparing the e3-e4 pawn break to open the position.",
-        "Black: Establish a blockade on the light squares (especially d5), target the weak c4-pawn, and use the semi-open b-file.",
-        "Black: Develop with moves like ...b6, ...d5, and ...c5 to challenge White's center and prepare to attack the doubled pawns."
+        "White: Utilise the bishop pair for central control and kingside pressure, often preparing the e3-e4 pawn break to open the position.",
+        "Black: Fix and attack the c4-pawn with ...b6 and a bishop on a6, with a knight heading for a5 via c6, and keep the position closed so that White's bishop pair has little scope.",
+        "Black: Develop with moves like ...b6, ...d5, and ...c5 to challenge White's centre and prepare to attack the doubled pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:28:28.253Z"
@@ -35419,8 +35419,8 @@
         "Pressure on the d4-pawn"
       ],
       "common_plans": [
-        "White: Resolve central tension with d4-d5 to gain space, or play against Black's structural weaknesses after an exchange on d4.",
-        "Black: Maintain pressure on d4, often preparing ...dxc4 followed by ...b5 to challenge for the center, or adopting a solid Hedgehog setup.",
+        "White: Fianchetto with g3, the main line, take back on d4 with the knight and use the long diagonal; d5 is the space-gaining alternative.",
+        "Black: Exchange with ...cxd4 and, after White recaptures with the knight, castle and strike with ...d5, using the pin on the c3-knight to free the position.",
         "Both sides: Fight for control of the critical d5-square, which often determines the strategic direction of the game."
       ],
       "version": "1.0",
@@ -36525,7 +36525,7 @@
     "name": "Nimzo-Indian: Saemisch, 5...b6",
     "scid": "E24",
     "analysis_json": {
-      "description": "The 5...b6 variation against the Saemisch is a highly strategic and flexible system where Black immediately challenges White's central control. By preparing to fianchetto the light-squared bishop to b7, Black aims to restrain White's pawn center, particularly the key e4-square, and exploit the long-term structural weaknesses of the doubled c-pawns. This opening leads to a complex positional battle, suiting players who enjoy subtle maneuvering and fighting for long-term advantages over immediate tactical skirmishes.",
+      "description": "The 5...b6 variation against the Saemisch is a highly strategic and flexible system where Black immediately challenges White's central control. By preparing to fianchetto the light-squared bishop to b7, Black aims to restrain White's pawn centre, particularly the key e4-square, and exploit the long-term structural weaknesses of the doubled c-pawns. This opening leads to a complex positional battle, suiting players who enjoy subtle manoeuvring and fighting for long-term advantages over immediate tactical skirmishes.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -36567,10 +36567,10 @@
         "Light-square control"
       ],
       "common_plans": [
-        "White: Prepare the f3-e4 pawn push to seize the center and activate the bishop pair for a kingside attack.",
-        "Black: Play ...Bb7 to control e4, followed by ...c5 or ...d5 to challenge White's center and create pressure on the c4-pawn.",
-        "White: Use the open b-file for the rook and transfer pieces to the kingside.",
-        "Black: Maneuver pieces to blockade and attack the weak c4-pawn, often creating queenside counterplay."
+        "White: Prepare the f3-e4 pawn push to seize the centre and activate the bishop pair for a kingside attack.",
+        "Black: Play ...Bb7 to control e4, followed by ...c5 or ...d5 to challenge White's centre and create pressure on the c4-pawn.",
+        "White: Use the half-open b-file for the rook and transfer pieces to the kingside.",
+        "Black: Manoeuvre pieces to blockade and attack the weak c4-pawn, often creating queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:35:04.232Z"
@@ -36682,8 +36682,8 @@
         "Queenside Pressure vs. Kingside Attack"
       ],
       "common_plans": [
-        "Black: Pressure the c4-pawn with moves like ...Nc6, ...Qa5, and sometimes ...Ba6. Control the d5-square and blockade White's center.",
-        "White: Solidify the center with f3, followed by a push for e4. Use the bishop pair to generate a kingside attack, often starting with g4.",
+        "Black: Pressure the c4-pawn with moves like ...Nc6, ...Qa5, and sometimes ...Ba6. Control the d5-square and blockade White's centre.",
+        "White: Solidify the centre with f3, followed by a push for e4. Use the bishop pair to generate a kingside attack, often starting with g4.",
         "Black: Restrain White's bishops and exploit the weak c3-pawn as a long-term target.",
         "White: Create a passed d-pawn and leverage the open lines for the bishops in the endgame."
       ],
@@ -37748,7 +37748,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Sämisch Variation of the Nimzo-Indian is a strategically rich and complex battleground defined by a fundamental imbalance. White accepts doubled, weak c-pawns in exchange for the long-term potential of the bishop pair and a powerful pawn center. This opening leads to a tense, strategic struggle where White aims to build a central or kingside attack, while Black works to blockade, exploit the static pawn weaknesses, and control key squares like e4. It is ideal for patient, strategic players who enjoy fighting over long-term structural advantages and disadvantages.",
+      "description": "The Sämisch Variation of the Nimzo-Indian is a strategically rich and complex battleground defined by a fundamental imbalance. White accepts doubled, weak c-pawns in exchange for the long-term potential of the bishop pair and a powerful pawn centre. This opening leads to a tense, strategic struggle where White aims to build a central or kingside attack, while Black works to blockade, exploit the static pawn weaknesses, and control key squares like e4. It is ideal for patient, strategic players who enjoy fighting over long-term structural advantages and disadvantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -37791,9 +37791,9 @@
       ],
       "common_plans": [
         "White: Prepare the f2-f3 and e2-e4 pawn advance to seize central dominance and activate the light-squared bishop, often leading to a kingside attack.",
-        "Black: Exert pressure on the weak c4-pawn with moves like ...c5, ...b6, and ...Ba6. Control the critical e4-square to restrain White's center.",
+        "Black: Exert pressure on the weak c4-pawn with moves like ...c5, ...b6, and ...Ba6. Control the critical e4-square to restrain White's centre.",
         "White: Use the bishop pair for a long-range attack, often targeting the Black king after preparing with moves like f3, g4, and h4.",
-        "Black: Create a light-square blockade to neutralize White's bishop and seek counterplay on the queenside by exploiting White's pawn weaknesses."
+        "Black: Create a light-square blockade to neutralise White's bishop and seek counterplay on the queenside by exploiting White's pawn weaknesses."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:41:09.930Z"
@@ -39144,7 +39144,7 @@
     "name": "Nimzo-Indian: Leningrad, 4...c5",
     "scid": "E30",
     "analysis_json": {
-      "description": "The Leningrad Variation is a sharp and provocative response to White's aggressive 4.Bg5. By immediately striking at the center with 4...c5, Black creates an imbalanced and dynamic struggle, often at the cost of a slightly compromised pawn structure. This opening is perfect for combative players who thrive in complex, tactical positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "The Leningrad Variation is a sharp and provocative response to White's aggressive 4.Bg5. By immediately striking at the centre with 4...c5, Black creates an imbalanced and dynamic struggle, often at the cost of a slightly compromised pawn structure. This opening is perfect for combative players who thrive in complex, tactical positions and enjoy fighting for the initiative from the very beginning.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -39185,9 +39185,9 @@
         "Bishop Pair vs. Space Advantage"
       ],
       "common_plans": [
-        "White: Solidify the center with d5, creating a space advantage and cramping Black's position. Develop pieces to support the central clamp and potentially prepare a kingside attack.",
-        "Black: Challenge the g5-bishop with ...h6. Undermine White's central pawn on d5 with moves like ...b6 and ...Ba6. Utilize the bishop pair for long-term pressure against White's position.",
-        "Black: Accept doubled c-pawns after ...Bxc3+ in exchange for control of the center and open lines for the rooks.",
+        "White: Solidify the centre with d5, creating a space advantage and cramping Black's position. Develop pieces to support the central clamp and potentially prepare a kingside attack.",
+        "Black: Challenge the g5-bishop with ...h6, then often take on c3 to double White's c-pawns and set up ...d6 and ...e5, or strike at d5 with ...b5.",
+        "Black: Exchange on c3 to leave White with doubled c-pawns, then fix the c4-pawn and blockade the dark squares with ...d6 and ...e5.",
         "White: Maintain the pin on f6 to restrict Black's development and create tactical possibilities."
       ],
       "version": "1.0",
@@ -39618,7 +39618,7 @@
     "name": "Nimzo-Indian: Leningrad, 4...h6 5.Bh4",
     "scid": "E30",
     "analysis_json": {
-      "description": "The Leningrad Variation of the Nimzo-Indian is a sharp and highly theoretical system where both sides fight for the initiative from the outset. By maintaining the pin with 5.Bh4, White signals aggressive intentions, while Black's typical response ...c5 immediately challenges the center, often leading to complex, double-edged positions. This opening is perfect for dynamic, tactical players who are well-prepared and enjoy navigating concrete, forcing variations.",
+      "description": "The Leningrad Variation of the Nimzo-Indian is a sharp and highly theoretical system where both sides fight for the initiative from the outset. By maintaining the pin with 5.Bh4, White signals aggressive intentions, while Black's typical response ...c5 immediately challenges the centre, often leading to complex, double-edged positions. This opening is perfect for dynamic, tactical players who are well-prepared and enjoy navigating concrete, forcing variations.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -39660,9 +39660,9 @@
       ],
       "common_plans": [
         "White: Maintain central control with the d-pawn, exploit the pin on the f6-knight, and prepare for a potential kingside attack.",
-        "Black: Immediately counter-attack in the center with ...c5, often sacrificing a pawn (...b5) to undermine White's structure and seize the initiative.",
+        "Black: Immediately counter-attack in the centre with ...c5, often sacrificing a pawn (...b5) to undermine White's structure and seize the initiative.",
         "Black: Break the pin with ...g5, aiming to redeploy the knight and challenge White's bishop.",
-        "White: Consolidate the center after d4-d5 and use the space advantage to restrict Black's pieces."
+        "White: Consolidate the centre after d4-d5 and use the space advantage to restrict Black's pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:51:56.733Z"
@@ -39735,7 +39735,7 @@
     "name": "Nimzo-Indian: Leningrad, 4...h6 5.Bxf6",
     "scid": "E30",
     "analysis_json": {
-      "description": "The Leningrad Variation with 5.Bxf6 is a highly strategic and complex system in the Nimzo-Indian. White immediately resolves the tension by trading the bishop for the knight, conceding the bishop pair to inflict a structural change on Black's position. The character of the game hinges on Black's recapture: 5...Qxf6 leads to a more positional struggle, while the more common 5...gxf6 creates a sharp, unbalanced battle where Black's damaged kingside is compensated by an open g-file and central control. This opening is perfect for strategic players who enjoy navigating complex structures and fighting for long-term advantages.",
+      "description": "In this line White gives up the dark-squared bishop for the f6-knight at once, handing Black the bishop pair in return for time and a simple structure. Black can recapture with the queen, 5...Qxf6, when the game is positional and the queen eyes d4 from f6, or with 5...gxf6, a sharper choice that gives Black a half-open g-file and control of e5 at the cost of a damaged kingside. White aims to use quick development and the central pawns before Black's bishops come into their own. This opening is perfect for strategic players who enjoy navigating complex structures and fighting for long-term advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -39776,9 +39776,9 @@
         "Light-square vs. Dark-square control"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair to control the board, often by preparing the e2-e4 pawn push to open the position. Restrict Black's pieces and exploit any created weaknesses.",
-        "Black (after ...gxf6): Use the open g-file for a kingside attack with the rook. Solidify control over the e5-square to blunt White's bishops and create a central stronghold.",
-        "Black (after ...Qxf6): Maintain a solid structure, challenge White's central ambitions with ...d5, and aim to neutralize the bishop pair by trading pieces or keeping the position relatively closed."
+        "White: Develop with e3, Nf3 and Qc2, so that a bishop capture on c3 can be met by the queen without doubled pawns, then aim for e3-e4 to use the central pawns before Black's bishop pair counts.",
+        "Black (after ...gxf6): Use the half-open g-file for a kingside attack with the rook. Solidify control over the e5-square to blunt White's centre and create a central stronghold.",
+        "Black (after ...Qxf6): Keep the bishop pair, press on d4 with the queen, and challenge the centre with ...c5 or ...d5 when ready."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:52:42.186Z"
@@ -39833,10 +39833,10 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White: Maintain the pin with e3, Nf3, Qc2, and prepare central expansion with f3-e4.",
-        "Black: Undermine White's center with ...c5 or ...d5, and break the pin with ...h6.",
-        "White: In some lines, castle queenside and launch a kingside attack.",
-        "Black: Create queenside counterplay, often targeting the c4-pawn, and utilize the bishop pair if White captures on f6."
+        "White: Keep the pin with e3, Bd3 and Nf3 or Nge2, answering ...h6 with Bh4, and aim for e3-e4 once the centre is secure.",
+        "Black: Undermine White's centre with ...c5 or ...d5, and break the pin with ...h6.",
+        "White: If Black takes on c3 with check, recapture with the b-pawn and use the bishop pair and the extra central pawn to prepare e3-e4.",
+        "Black: Create queenside counterplay, often targeting the c4-pawn, and utilise the bishop pair if White captures on f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:53:01.396Z"
@@ -41228,7 +41228,7 @@
     "name": "Nimzo-Indian: Classical, 4...b6",
     "scid": "E32b",
     "analysis_json": {
-      "description": "The 4...b6 variation of the Classical Nimzo-Indian is a highly flexible and strategic system where Black prioritizes long-term influence over immediate confrontation. By preparing to fianchetto the light-squared bishop to b7, Black aims to control the crucial e4-square from a distance, leading to a complex, maneuvering game. This opening is perfect for sophisticated, strategic players who enjoy subtle piece play and accumulating long-term positional advantages.",
+      "description": "The 4...b6 variation of the Classical Nimzo-Indian is a highly flexible and strategic system where Black prioritises long-term influence over immediate confrontation. By preparing to fianchetto the light-squared bishop to b7, Black aims to control the crucial e4-square from a distance, leading to a complex, manoeuvring game. This opening is perfect for sophisticated, strategic players who enjoy subtle piece play and accumulating long-term positional advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -41271,7 +41271,7 @@
       "common_plans": [
         "White's Plan: Achieve the e2-e4 pawn push to gain central space, often preceded by a3 to question the b4-bishop. After establishing a central presence, White seeks to consolidate and develop an attack.",
         "Black's Plan: Complete the fianchetto with ...Bb7 to exert pressure on the long diagonal and control e4. Prepare a central counter-strike with ...c5 or ...d5, often after developing with ...O-O and ...d6.",
-        "Black's Alternative: Trade the bishop on c3 (...Bxc3), conceding the bishop pair for structural advantages. Black then aims to blockade and attack White's potentially weak queenside pawns."
+        "Black's Alternative: Give up the bishop with ...Bxc3+. With the queen recapturing, White keeps the bishop pair and has no doubled pawns, so Black relies on ...Bb7, ...Ne4 hitting the queen, and control of the light squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:01:00.036Z"
@@ -42287,7 +42287,7 @@
     "name": "Nimzo-Indian: Classical, 4...O-O 5.e4",
     "scid": "E32f",
     "analysis_json": {
-      "description": "The Classical Nimzo-Indian with 5.e4 is an ambitious and direct attempt by White to seize a full pawn center and a lasting space advantage. This line transforms the typically strategic Nimzo into a sharp, dynamic battle where Black must counter-attack White's center, often leading to complex, open positions. It's an excellent choice for players who enjoy fighting for the initiative and are comfortable navigating tactical complications stemming from a central pawn clash.",
+      "description": "The Classical Nimzo-Indian with 5.e4 is an ambitious and direct attempt by White to seize a full pawn centre and a lasting space advantage. This line transforms the typically strategic Nimzo into a sharp, dynamic battle where Black must counter-attack White's centre, often leading to complex, open positions. It's an excellent choice for players who enjoy fighting for the initiative and are comfortable navigating tactical complications stemming from a central pawn clash.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -42328,10 +42328,10 @@
         "King's Indian-style Attack"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 pawn center, restrict Black's pieces, and use the space advantage to prepare a kingside attack, often involving f2-f4.",
-        "Black: Immediately challenge White's center with the ...d5 pawn break, aiming to open lines for the pieces and create counterplay against the d4-pawn.",
+        "White: Solidify the d4-e4 pawn centre, restrict Black's pieces, and use the space advantage to prepare a kingside attack, often involving f2-f4.",
+        "Black: Immediately challenge White's centre with the ...d5 pawn break, aiming to open lines for the pieces and create counterplay against the d4-pawn.",
         "White: Complete development, control the critical d5-square, and slowly improve the position, squeezing Black who lacks space.",
-        "Black: Develop quickly and create pressure on the queenside and center via moves like ...c5 and ...Nc6, aiming to undermine White's spatial grip."
+        "Black: Develop quickly and create pressure on the queenside and centre via moves like ...c5 and ...Nc6, aiming to undermine White's spatial grip."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:06:57.607Z"
@@ -42389,8 +42389,8 @@
       ],
       "common_plans": [
         "White: Preparing and executing the e2-e4 pawn push to gain central space and activate the pieces.",
-        "Black: Challenging White's center with an early ...c5, aiming to open the c-file and create queenside pressure.",
-        "White: Developing the light-squared bishop to g2 (via a3 and g3) or f4 to control key diagonals.",
+        "Black: Challenging White's centre with an early ...c5, aiming to open the c-file and create queenside pressure.",
+        "White: Develop the dark-squared bishop actively with Bg5 or Bf4, or play a3 to force the b4-bishop to take on c3, so that the queen recaptures and White keeps the bishop pair.",
         "Black: Exerting pressure on the c4-pawn and preparing to blockade White's central pawns, often creating a solid dark-square setup."
       ],
       "version": "1.0",
@@ -42958,7 +42958,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Noa Variation is a classical and highly respected response to White's 4.Qc2, leading to a rich strategic battle. Black immediately challenges the center with ...d5, often transposing to structures reminiscent of the Queen's Gambit Declined, but with the unique Nimzo-Indian dynamic of the pin on c3. The game revolves around central control, pawn structure, and the potential exchange of Black's bishop for White's knight, making it ideal for strategic players who appreciate long-term planning and positional nuance.",
+      "description": "The Noa Variation is a classical and highly respected response to White's 4.Qc2, leading to a rich strategic battle. Black immediately challenges the centre with ...d5, often transposing to structures reminiscent of the Queen's Gambit Declined, but with the unique Nimzo-Indian dynamic of the pin on c3. The game revolves around central control, pawn structure, and the potential exchange of Black's bishop for White's knight, making it ideal for strategic players who appreciate long-term planning and positional nuance.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -42999,10 +42999,10 @@
         "Control of the e4-square"
       ],
       "common_plans": [
-        "White: Resolve the central tension with cxd5, play for a space advantage, and try to utilize the bishop pair if Black exchanges on c3.",
-        "Black: Maintain central tension, decide on the optimal moment to capture on c3 (...Bxc3+) to inflict doubled pawns, and create counterplay against White's center or queenside.",
-        "White: Complete development with a3, Bg5, and e3, preparing to fight for the e4 square and expand in the center or on the queenside.",
-        "Black: Develop pieces to challenge White's control (e.g., ...c5 or ...b6 followed by ...Ba6), aiming to neutralize White's initiative and exploit any structural weaknesses."
+        "White: Resolve the central tension with cxd5, play for a space advantage, and try to use the bishop pair if Black exchanges on c3.",
+        "Black: Maintain central tension, decide on the optimal moment to capture on c3 (...Bxc3+) to inflict doubled pawns, and create counterplay against White's centre or queenside.",
+        "White: Complete development with a3, Bg5, and e3, preparing to fight for the e4 square and expand in the centre or on the queenside.",
+        "Black: Develop pieces to challenge White's control (e.g., ...c5 or ...b6 followed by ...Ba6), aiming to neutralise White's initiative and exploit any structural weaknesses."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:10:36.681Z"
@@ -45102,10 +45102,10 @@
         "Development and Tempo"
       ],
       "common_plans": [
-        "White: Recapture on c5 (often via Na4), complete development, and use the central pawn majority to control the game. Often aims to pressure a potential isolated d-pawn for Black.",
-        "Black: Recapture on c5 (with ...Na6 or ...Bxc5), complete development quickly, and use active pieces to create counterplay against White's center, often involving a ...d5 pawn break.",
+        "White: Let Black win the c5-pawn back, gain time with a3 against the b4-bishop, develop with Nf3 and Bg5 or Bf4, and use the queenside pawn majority in the long run.",
+        "Black: Regain the pawn (...Bxc5, or ...Na6 followed by a knight recapture), complete development quickly, and use active pieces to create counterplay against White's centre, often involving a ...d5 pawn break.",
         "White: Control the key e4-square and challenge Black's grip on the light squares.",
-        "Black: Utilize the open c-file for rooks and queen, and challenge White's control of the d4-square."
+        "Black: Use the half-open c-file for rooks and queen against the c4-pawn, and the central pawn majority (d- and e-pawns) to fight for the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:21:58.702Z"
@@ -47026,7 +47026,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Rubinstein System is one of the most solid and classical responses within the Nimzo-Indian, characterized by Black's immediate challenge to the center with 4...c5. This variation typically leads to a strategically complex game where understanding pawn structures, particularly the isolated queen's pawn (IQP) or hanging pawns, is paramount. It's an excellent choice for positional players who enjoy maneuvering and accumulating small advantages rather than engaging in immediate tactical fireworks.",
+      "description": "The Rubinstein System is one of the most solid and classical responses within the Nimzo-Indian, characterised by Black's immediate challenge to the centre with 4...c5. This variation typically leads to a strategically complex game where understanding pawn structures, particularly the isolated queen's pawn (IQP) or hanging pawns, is paramount. It's an excellent choice for positional players who enjoy manoeuvring and accumulating small advantages rather than engaging in immediate tactical fireworks.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -47069,7 +47069,7 @@
       "common_plans": [
         "White: Establish central control, often accepting an Isolated Queen's Pawn (IQP) in exchange for active pieces and attacking chances.",
         "Black: Pressure the d4-pawn, control the e4-square, and aim to blockade and exploit the IQP if it arises.",
-        "White: Develop pieces harmoniously (e.g., Bd3, Nf3, 0-0) and prepare the d4-d5 pawn break to open lines for the attack.",
+        "White: Develop pieces harmoniously (e.g., Bd3, Nf3, O-O) and prepare the d4-d5 pawn break to open lines for the attack.",
         "Black: Complete development and prepare queenside counterplay, often involving ...b6, ...Ba6 to trade off White's key light-squared bishop."
       ],
       "version": "1.0",
@@ -48297,7 +48297,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The St. Petersburg Variation is a sophisticated and flexible system within the Nimzo-Indian, where Black adopts a hypermodern strategy with 4...b6. Instead of occupying the center with pawns, Black aims to control it from the flanks, primarily by fianchettoing the light-squared bishop to b7 to pressure the crucial e4-square. This opening leads to a strategically complex game, ideal for patient players who excel at subtle maneuvering, long-term planning, and exploiting structural imbalances like the doubled pawns that often arise.",
+      "description": "The St. Petersburg Variation is a sophisticated and flexible system within the Nimzo-Indian, where Black adopts a hypermodern strategy with 4...b6. Instead of occupying the centre with pawns, Black aims to control it from the flanks, primarily by fianchettoing the light-squared bishop to b7 to pressure the crucial e4-square. This opening leads to a strategically complex game, ideal for patient players who excel at subtle manoeuvring, long-term planning, and exploiting structural imbalances like the doubled pawns that often arise.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -48338,8 +48338,8 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "Black: Fianchetto to b7, challenge the center with ...c5 or ...d5, trade on c3 to create pawn weaknesses, and exert long-term pressure on White's center.",
-        "White: Play a3 to challenge the b4-bishop, complete development (Nf3, Bd3), control the center and prepare the e4-pawn push, and try to utilize the bishop pair if Black exchanges on c3."
+        "Black: Fianchetto to b7, challenge the centre with ...c5 or ...d5, trade on c3 to create pawn weaknesses, and exert long-term pressure on White's centre.",
+        "White: Play a3 to challenge the b4-bishop, complete development (Nf3, Bd3), control the centre and prepare the e4-pawn push, and try to utilise the bishop pair if Black exchanges on c3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:40:47.166Z"
@@ -48468,7 +48468,7 @@
     "name": "Nimzo-Indian: Nimzowitsch, 5.Nf3 Bb7",
     "scid": "E43",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian is a sophisticated and flexible system where Black combines ideas from the Nimzo and the Queen's Indian Defense. By fianchettoing the queen's bishop to b7, Black intensifies the fight for the crucial e4-square, leading to a strategically complex and nuanced middlegame. This opening is perfect for patient, strategic players who excel at maneuvering, understanding pawn structures, and fighting for control of key squares rather than seeking immediate tactical fireworks.",
+      "description": "This variation of the Nimzo-Indian is a sophisticated and flexible system where Black combines ideas from the Nimzo and the Queen's Indian Defence. By fianchettoing the queen's bishop to b7, Black intensifies the fight for the crucial e4-square, leading to a strategically complex and nuanced middlegame. This opening is perfect for patient, strategic players who excel at manoeuvring, understanding pawn structures, and fighting for control of key squares rather than seeking immediate tactical fireworks.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -48509,10 +48509,10 @@
         "Flexibility in pawn structure"
       ],
       "common_plans": [
-        "White aims to complete development with Bd3 and O-O, often playing a3 to question the b4-bishop, and strives to achieve the e4 pawn break under favorable circumstances.",
-        "Black solidifies the center with ...d5, prepares the ...c5 pawn break to challenge White's d4-pawn, and uses the b7-bishop to exert long-term pressure on White's central setup.",
+        "White aims to complete development with Bd3 and O-O, often playing a3 to question the b4-bishop, and strives to achieve the e4 pawn break under favourable circumstances.",
+        "Black solidifies the centre with ...d5, prepares the ...c5 pawn break to challenge White's d4-pawn, and uses the b7-bishop to exert long-term pressure on White's central setup.",
         "A key decision for Black is whether to exchange on c3 (...Bxc3+), conceding the bishop pair in exchange for creating doubled pawns and structural weaknesses in White's camp.",
-        "Both sides maneuver their pieces to support their central strategy, often leading to a slow-burning game where piece placement and timing are paramount."
+        "Both sides manoeuvre their pieces to support their central strategy, often leading to a slow-burning game where piece placement and timing are paramount."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:41:46.095Z"
@@ -50161,7 +50161,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Normal Variation is one of the most classical and respected lines in the Nimzo-Indian Defense, leading to a strategically rich and complex middlegame. White aims for a solid central setup, preparing to develop harmoniously and challenge Black's control of the e4-square. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn structures, and fighting for long-term positional advantages rather than engaging in immediate tactical brawls.",
+      "description": "The Normal Variation is one of the most classical and respected lines in the Nimzo-Indian Defence, leading to a strategically rich and complex middlegame. White aims for a solid central setup, preparing to develop harmoniously and challenge Black's control of the e4-square. This opening is perfect for strategic players who enjoy manoeuvring, understanding pawn structures, and fighting for long-term positional advantages rather than engaging in immediate tactical brawls.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -50202,8 +50202,8 @@
         "Blockade on light squares"
       ],
       "common_plans": [
-        "White: Complete development with Nge2 (or f3), play a3 to force a decision from the b4-bishop, and prepare the central advance e3-e4. If Black exchanges on c3, White will leverage the long-term advantage of the bishop pair.",
-        "Black: Challenge White's center with the ...c5 pawn break, often followed by ...b6 and ...Bb7 to control the long diagonal and pressure the e4-square. Black aims to create a solid, flexible structure and exploit any weaknesses in White's camp."
+        "White: Complete development with Nge2 (or Nf3), play a3 to force a decision from the b4-bishop, and prepare the central advance e3-e4. If Black exchanges on c3, White will leverage the long-term advantage of the bishop pair.",
+        "Black: Challenge White's centre with the ...c5 pawn break, often followed by ...b6 and ...Bb7 to control the long diagonal and pressure the e4-square. Black aims to create a solid, flexible structure and exploit any weaknesses in White's camp."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:50:49.844Z"
@@ -50520,7 +50520,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Nimzo-Indian Classical Defense is a robust and highly respected system where Black immediately challenges White's central control with ...d5. This opening leads to a strategically rich game, often revolving around central pawn tension, the fate of the pinned knight on c3, and control of the critical e4-square. It is ideal for patient, strategic players who excel at understanding pawn structures, maneuvering pieces for long-term advantages, and navigating complex, balanced middlegames.",
+      "description": "The Nimzo-Indian Classical Defence is a robust and highly respected system where Black immediately challenges White's central control with ...d5. This opening leads to a strategically rich game, often revolving around central pawn tension, the fate of the pinned knight on c3, and control of the critical e4-square. It is ideal for patient, strategic players who excel at understanding pawn structures, manoeuvring pieces for long-term advantages, and navigating complex, balanced middlegames.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -50561,10 +50561,10 @@
         "Transition to Queen's Gambit Declined structures"
       ],
       "common_plans": [
-        "White: Resolve the center with cxd5, develop harmoniously, and use a slight space advantage to build pressure.",
-        "Black: Maintain a solid structure, complete development, and either neutralize White's pressure or use the pin to create long-term weaknesses.",
+        "White: Develop with Nf3 and O-O; after ...c5, ...dxc4 Bxc4 and ...cxd4 exd4, White often plays with an isolated d-pawn, using active pieces and the chance of a kingside attack. Exchanging with cxd5 instead gives a steadier game.",
+        "Black: Complete development with ...Nc6 or ...Nbd7, choose the moment for ...dxc4, and either blockade White's isolated d-pawn or use the pin to inflict doubled c-pawns.",
         "White: Play a3 to force the bishop's hand, often accepting doubled pawns in exchange for the bishop pair and central control.",
-        "Black: Prepare the ...c5 pawn break to challenge White's center and open lines for their pieces."
+        "Black: Prepare the ...c5 pawn break to challenge White's centre and open lines for their pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:52:35.872Z"
@@ -52396,7 +52396,7 @@
     "name": "Nimzo-Indian: 4.e3 O-O 5.Nf3 d5 6.Bd3",
     "scid": "E51",
     "analysis_json": {
-      "description": "The Nimzo-Indian 4.e3 with 6.Bd3 is a classical and highly respected system, leading to a rich, strategic battle. White develops logically, aiming to control the center, while Black maintains flexibility and pressure on the c3-knight. The game often revolves around long-term plans concerning pawn structure (especially the potential for an Isolated Queen's Pawn or doubled c-pawns) and the fight for the bishop pair. This opening is perfect for strategic players who enjoy maneuvering, understanding subtle positional nuances, and accumulating small advantages.",
+      "description": "The Nimzo-Indian 4.e3 with 6.Bd3 is a classical and highly respected system, leading to a rich, strategic battle. White develops logically, aiming to control the centre, while Black maintains flexibility and pressure on the c3-knight. The game often revolves around long-term plans concerning pawn structure (especially the potential for an Isolated Queen's Pawn or doubled c-pawns) and the fight for the bishop pair. This opening is perfect for strategic players who enjoy manoeuvring, understanding subtle positional nuances, and accumulating small advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -52438,8 +52438,8 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Resolve central tension with cxd5 exd5, creating an IQP for Black to attack. Play a3 to force the bishop's decision, then expand on the queenside or prepare the e4-break.",
-        "Black: Decide whether to capture on c3 (Bxc3+), conceding the bishop pair for structural weaknesses, or maintain the pin. Challenge the center with ...c5, aiming to either isolate the d4-pawn or open lines for active piece play.",
+        "White: Castle, then play a3 to force the bishop's decision; after ...Bxc3 bxc3 White has the bishop pair and aims for e3-e4, while if Black takes on c4 and d4 White often gets an isolated d-pawn with active pieces.",
+        "Black: Decide whether to capture on c3 (Bxc3+), conceding the bishop pair for structural weaknesses, or maintain the pin. Challenge the centre with ...c5, aiming to either isolate the d4-pawn or open lines for active piece play.",
         "White: Complete development, castle, and use the active bishop on d3 to control key squares and support an attack or central push.",
         "Black: Control the e4-square, blockade White's central pawns, and create counterplay on the queenside, often targeting the potentially weak c4-pawn."
       ],
@@ -57888,7 +57888,7 @@
       "icsbot": "Anti-Grunfeld Variation "
     },
     "analysis_json": {
-      "description": "The Anti-Grünfeld Advance Variation is an ambitious and direct attempt by White to seize a significant space advantage and cramp Black's position from the outset. By immediately pushing the d-pawn, White dictates the strategic nature of the game, leading to a tense struggle where Black must actively work to undermine the advanced pawn. This opening is perfect for players who enjoy squeezing their opponents, controlling the center, and converting a space advantage into a long-term initiative.",
+      "description": "The Anti-Grünfeld Advance Variation is an ambitious and direct attempt by White to seize a significant space advantage and cramp Black's position from the outset. By immediately pushing the d-pawn, White dictates the strategic nature of the game, leading to a tense struggle where Black must actively work to undermine the advanced pawn. This opening is perfect for players who enjoy squeezing their opponents, controlling the centre, and converting a space advantage into a long-term initiative.",
       "style_tags": [
         "Aggressive",
         "Positional",
@@ -57928,10 +57928,10 @@
         "Restricting Piece Mobility"
       ],
       "common_plans": [
-        "White aims to solidify the d5 pawn, often with e4, restrict Black's counterplay (e.g., a3 against ...b5), and use the space advantage to launch an attack.",
-        "Black seeks to undermine the d5 pawn with pawn breaks like ...b5, ...e6, or ...c6, creating counterplay against White's extended center.",
-        "The game often revolves around Black's fianchettoed bishop on g7 pressuring White's center and White's attempts to neutralize it.",
-        "White often develops with Nc3, Be3, and f4 to support the center and prepare for a kingside expansion."
+        "White aims to support the d5-pawn with Nc3 and e4, restrict Black's counterplay, and use the space advantage to launch an attack.",
+        "Black seeks to undermine the d5 pawn with pawn breaks like ...b5, ...e6, or ...c6, creating counterplay against White's extended centre.",
+        "The game often revolves around Black's fianchettoed bishop on g7 pressuring White's centre and White's attempts to neutralise it.",
+        "White often develops with Nc3, Be3, and f4 to support the centre and prepare for a kingside expansion."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:32:08.014Z"
@@ -58410,7 +58410,7 @@
       "ct": "King's Indian Defense, Fianchetto Variation"
     },
     "analysis_json": {
-      "description": "The Yugoslav System is a highly respected and strategic response to White's Fianchetto Variation against the King's Indian. By playing 6...c5, Black immediately challenges White's central d4-pawn, leading to a complex and often symmetrical game focused on control of the d5-square and the open c-file. This opening is perfect for patient, strategic players who excel at maneuvering and understanding subtle positional nuances, rather than those seeking the wild tactical melees common in other King's Indian lines.",
+      "description": "The Yugoslav System is a highly respected and strategic response to White's Fianchetto Variation against the King's Indian. By playing 6...c5, Black immediately challenges White's central d4-pawn, leading to a complex and often symmetrical game focused on control of the d5-square and the open c-file. This opening is perfect for patient, strategic players who excel at manoeuvring and understanding subtle positional nuances, rather than those seeking the wild tactical melees common in other King's Indian lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -58451,10 +58451,10 @@
         "Battle of the fianchettoed bishops"
       ],
       "common_plans": [
-        "White: Exchange with dxc5 to create a target on d6, or maintain tension with Nc3 and prepare queenside expansion with b4.",
-        "Black: Exchange with ...cxd4 to open the c-file for the rook and pressure White's center, often followed by moves like ...Nc6 and ...Qa5.",
-        "Both sides maneuver for control of the critical d5-square, often leading to a tense battle between the fianchettoed bishops.",
-        "Black may prepare a queenside pawn push with ...a6 and ...b5 to create counterplay."
+        "White: Develop with Nc3 and, after ...Nc6, gain space with d5, driving the knight to a5; Nd2, Qc2 and b3 then protect the c4-pawn.",
+        "Black: Exchange with ...cxd4 to open the c-file for the rook and pressure White's centre, often followed by moves like ...Nc6 and ...Qa5.",
+        "Both sides manoeuvre for control of the critical d5-square, often leading to a tense battle between the fianchettoed bishops.",
+        "Black: When White's pawn push to d5 drives the knight from c6 to the edge, play ...a6, ...Rb8 and ...b5 to open the queenside against the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:34:51.620Z"
@@ -58700,7 +58700,7 @@
     "name": "King's Indian: 3.Bg5",
     "scid": "E60b",
     "analysis_json": {
-      "description": "The 3.Bg5 system is a direct and challenging way to meet the King's Indian setup, aiming to disrupt Black's standard development. By pinning the f6 knight, White immediately poses questions and steers the game away from the heavily theoretical main lines. This opening leads to a strategically complex game where White seeks to control the center and exploit the pin, while Black aims to break free and prove the bishop on g5 is a target, often leading to dynamic and unbalanced positions.",
+      "description": "3.Bg5 develops the bishop before Nc3 and steers the game away from the heavily theoretical King's Indian main lines. The bishop eyes the f6-knight, but there is no pin: the e7-pawn still stands between it and the queen. Black's most direct answers are to attack the bishop with ...Ne4 or ...h6, or to hit b2, which the bishop no longer guards, with ...c5 and ...Qb6. The result is a less charted, often unbalanced game in which Black's dark-squared play decides whether the early bishop sortie was useful or a target.",
       "style_tags": [
         "Strategic",
         "System-based",
@@ -58740,10 +58740,10 @@
         "Provoking weaknesses"
       ],
       "common_plans": [
-        "White: Solidify the center with e3 and Nf3, complete development, and use the g5-bishop to restrict Black's plans, particularly the ...e5 break.",
+        "White: Build a classical centre with Nc3 and e3 or e4, develop with Nf3, and keep an eye on the b2-pawn, which the bishop no longer guards.",
         "Black: Challenge the g5-bishop with moves like ...Ne4 or ...h6, aiming to prove it is a target rather than a strength.",
-        "White: Maintain the pin and pressure, sometimes rerouting the bishop via h4 and f2 after ...h6 to maintain control.",
-        "Black: Complete development with ...Bg7, ...O-O, and fight for central control, often via a ...c5 or a delayed ...e5 pawn break."
+        "White: Meet ...h6 with Bh4 to keep the pressure on f6, or exchange on f6 when recapturing with the e-pawn would leave Black with doubled f-pawns.",
+        "Black: Complete development with ...Bg7 and ...O-O, then strike at the centre with ...c5 (often with ...Qb6 against b2) or with ...d6 and ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:36:31.306Z"
@@ -58815,7 +58815,7 @@
     "name": "King's Indian: 3.g3",
     "scid": "E60e",
     "analysis_json": {
-      "description": "The Fianchetto Variation against the King's Indian is a positional and highly strategic approach by White. Instead of the direct confrontations of classical lines, White mirrors Black's fianchetto to control the long diagonal, leading to a complex game of maneuver where understanding pawn breaks and long-term plans is paramount. This opening is ideal for patient, strategic players who excel at prophylaxis and accumulating small, lasting advantages.",
+      "description": "The Fianchetto Variation against the King's Indian is a positional and highly strategic approach by White. Instead of the direct confrontations of classical lines, White mirrors Black's fianchetto to control the long diagonal, leading to a complex game of manoeuvre where understanding pawn breaks and long-term plans is paramount. This opening is ideal for patient, strategic players who excel at prophylaxis and accumulating small, lasting advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -58858,8 +58858,8 @@
         "Prophylaxis against Black's kingside attack"
       ],
       "common_plans": [
-        "White: Control the center, neutralize the Bg7, prepare the d4-d5 pawn break, and exploit queenside space.",
-        "Black: Challenge White's center with ...c5 or ...e5, create counterplay on the queenside, and seek to activate the dark-squared bishop."
+        "White: Develop with Nc3 and Nf3 and castle, keep the centre stable while the g2-bishop blunts Black's play on the long diagonal, and gain space with d5 or on the queenside depending on Black's set-up.",
+        "Black: Play ...d6 and strike with ...e5 (often prepared by ...Nbd7) or ...c5, or choose the Panno set-up with ...Nc6, ...a6 and ...Rb8 to prepare ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:37:06.338Z"
@@ -60717,7 +60717,7 @@
     "name": "King's Indian: 3.Nc3 c6",
     "scid": "E61a",
     "analysis_json": {
-      "description": "The 3...c6 system against the King's Indian setup is a solid, flexible, and strategically rich choice for Black. By preparing to support a ...d5 pawn push, Black can transpose into favorable Semi-Slav structures, while still keeping the option of a more traditional King's Indian plan in reserve. This opening is ideal for patient, strategic players who enjoy system-based approaches and are comfortable navigating different types of central pawn structures.",
+      "description": "The 3...c6 system against the King's Indian setup is a solid, flexible, and strategically rich choice for Black. By preparing to support a ...d5 pawn push, Black can steer the game into Slav structures with a kingside fianchetto (the Schlechter or Slav-Gruenfeld set-up), while still keeping the option of a more traditional King's Indian plan in reserve. This opening is ideal for patient, strategic players who enjoy system-based approaches and are comfortable navigating different types of central pawn structures.",
       "style_tags": [
         "Solid",
         "Flexible",
@@ -60756,8 +60756,8 @@
         "Delayed Central Confrontation"
       ],
       "common_plans": [
-        "Black: Play ...d5 to transpose into a Semi-Slav, developing the light-squared bishop to b7 or d7.",
-        "Black: Maintain flexibility with ...Bg7 and ...0-0, deciding on a central break (...d5 or ...d6 followed by ...e5) based on White's setup.",
+        "Black: Play ...d5 for a Slav set-up with ...g6 and ...Bg7, developing the light-squared bishop to f5 or g4 before ...e6.",
+        "Black: Maintain flexibility with ...Bg7 and ...O-O, deciding on a central break (...d5 or ...d6 followed by ...e5) based on White's setup.",
         "White: Play e4 to seize central space, aiming for a classical pawn duo and challenging Black's system directly.",
         "White: Adopt a fianchetto setup with g3 and Bg2, aiming for a long-term positional battle."
       ],
@@ -61067,7 +61067,7 @@
     "name": "King's Indian: 4.g3",
     "scid": "E61f",
     "analysis_json": {
-      "description": "The King's Indian with 4.g3, often called the Fianchetto Variation, is a positional and strategic approach by White. Instead of directly occupying the center with pawns, White develops the light-squared bishop to g2 to challenge Black's powerful g7 bishop and control the long diagonal. This leads to a more nuanced, maneuvering game compared to the sharp main lines, suiting players who enjoy accumulating small advantages and understanding complex pawn structures.",
+      "description": "The King's Indian with 4.g3, often called the Fianchetto Variation, is a positional and strategic approach by White. Instead of directly occupying the centre with pawns, White develops the light-squared bishop to g2 to challenge Black's powerful g7 bishop and control the long diagonal. This leads to a more nuanced, manoeuvring game compared to the sharp main lines, suiting players who enjoy accumulating small advantages and understanding complex pawn structures.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -61110,7 +61110,7 @@
       ],
       "common_plans": [
         "White aims to complete development, control the long diagonal with Bg2, and often prepares a queenside expansion with b4 or a central push with e4 to restrict Black's pieces.",
-        "Black typically castles, solidifies the center with ...d6, and seeks counterplay through the ...c5 or ...e5 pawn breaks, aiming to activate the g7 bishop and challenge White's central grip."
+        "Black typically castles, solidifies the centre with ...d6, and seeks counterplay through the ...c5 or ...e5 pawn breaks, aiming to activate the g7 bishop and challenge White's central grip."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:48:37.948Z"
@@ -61125,7 +61125,7 @@
     "name": "King's Indian: 4.g3 d6",
     "scid": "E61f",
     "analysis_json": {
-      "description": "The King's Indian Fianchetto Variation with 4...d6 is a highly strategic and flexible system, steering the game away from the sharp, tactical melees of the main lines. Black adopts a solid setup, preparing to challenge the center while White relies on the long-term pressure of the fianchettoed bishop on g2. This opening leads to a complex maneuvering game, ideal for patient, strategic players who excel at understanding pawn structures and fighting for key squares.",
+      "description": "The King's Indian Fianchetto Variation with 4...d6 is a highly strategic and flexible system, steering the game away from the sharp, tactical melees of the main lines. Black adopts a solid setup, preparing to challenge the centre while White relies on the long-term pressure of the fianchettoed bishop on g2. This opening leads to a complex manoeuvring game, ideal for patient, strategic players who excel at understanding pawn structures and fighting for key squares.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -61166,7 +61166,7 @@
         "White's queenside expansion"
       ],
       "common_plans": [
-        "White's Plan: Control the d4-square, use the g2-bishop for long-range pressure, and often seek a space advantage on the queenside with a timely b2-b4 push.",
+        "White's Plan: Support the d4-pawn against ...e5 and ...c5, use the g2-bishop for long-range pressure, and often seek a space advantage on the queenside with a timely b2-b4 push.",
         "Black's Plan: Prepare and execute the central pawn break ...e7-e5 to challenge White's control and activate the g7-bishop.",
         "Black's Alternative Plan: If the ...e5 break is well-controlled by White, Black often pivots to queenside counterplay with moves like ...c6 and ...b5, or ...a5-a4."
       ],
@@ -62124,7 +62124,7 @@
     "name": "King's Indian: 4.Nf3 O-O 5.g3",
     "scid": "E61l",
     "analysis_json": {
-      "description": "The Fianchetto Variation against the King's Indian Defense is a highly strategic and positional system where White opts for solid development over immediate confrontation. By fianchettoing the light-squared bishop, White aims to control the long diagonal and neutralize Black's typical kingside attacking ideas, leading to a complex maneuvering game. This opening is perfect for strategic players who enjoy building pressure slowly, fighting for key squares, and understanding the nuances of pawn structure rather than engaging in early, sharp tactical battles.",
+      "description": "The Fianchetto Variation against the King's Indian Defence is a highly strategic and positional system where White opts for solid development over immediate confrontation. By fianchettoing the light-squared bishop, White aims to control the long diagonal and neutralise Black's typical kingside attacking ideas, leading to a complex manoeuvring game. This opening is perfect for strategic players who enjoy building pressure slowly, fighting for key squares, and understanding the nuances of pawn structure rather than engaging in early, sharp tactical battles.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -62165,7 +62165,7 @@
       ],
       "common_plans": [
         "White: Control the long diagonal with Bg2, expand on the queenside with moves like Rb1 and b4, and restrict Black's central breaks.",
-        "Black: Prepare and execute the ...e5 pawn break to challenge the center, open the position, and activate the g7 bishop.",
+        "Black: Prepare and execute the ...e5 pawn break to challenge the centre, open the position, and activate the g7 bishop.",
         "Black: An alternative plan involves the ...c5 break, putting pressure on d4 and fighting for queenside influence.",
         "White: Systematically improve the position, often aiming to trade Black's powerful g7 bishop to blunt their counterplay."
       ],
@@ -62591,7 +62591,7 @@
     "name": "King's Indian: Smyslov System, 5...O-O 6.e3 Nbd7 7.Be2",
     "scid": "E61y",
     "analysis_json": {
-      "description": "The Smyslov System is a quiet and positional approach against the King's Indian Defense, sidestepping the sharp, theoretical main lines. White aims for solid central control and a slight space advantage, intending to slowly squeeze Black rather than engage in a tactical brawl. This opening leads to a strategically complex game of maneuvering, ideal for patient players who excel at long-term planning and understanding subtle pawn structure shifts.",
+      "description": "The Smyslov System is a quiet and positional approach against the King's Indian Defence, sidestepping the sharp, theoretical main lines. White aims for solid central control and a slight space advantage, intending to slowly squeeze Black rather than engage in a tactical brawl. This opening leads to a strategically complex game of manoeuvring, ideal for patient players who excel at long-term planning and understanding subtle pawn structure shifts.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -62630,9 +62630,9 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Complete development, control the center, and prepare a timely d4-d5 push to gain space.",
+        "White: Complete development, control the centre, and prepare a timely d4-d5 push to gain space.",
         "Black: Prepare and execute the liberating ...e7-e5 pawn break, often preceded by ...Re8, to challenge White's central grip.",
-        "Black: Alternatively, challenge the center with ...c7-c5, aiming to create counterplay on the queenside and against the d4-pawn.",
+        "Black: Alternatively, challenge the centre with ...c7-c5, aiming to create counterplay on the queenside and against the d4-pawn.",
         "White: Respond to ...c5 by reinforcing the queenside (e.g., Rb1, b3) and exploiting the d6-pawn as a potential weakness."
       ],
       "version": "1.0",
@@ -63006,7 +63006,7 @@
     "moves": "1. d4 Nf6 2. c4 g6 3. g3 Bg7 4. Bg2 O-O 5. Nc3 d6 6. Nf3 Nc6",
     "name": "King's Indian Defense: Fianchetto Variation, Carlsbad Variation",
     "analysis_json": {
-      "description": "The Carlsbad Variation of the KID Fianchetto is a highly strategic and flexible system where both sides engage in a sophisticated battle for central control. Unlike more aggressive King's Indian lines, this variation leads to a maneuvering game focused on pawn structure and piece placement, often revolving around Black's central ...e5 break. It is ideal for patient, strategic players who enjoy accumulating small advantages and understanding deep positional nuances.",
+      "description": "The Carlsbad Variation of the KID Fianchetto is a highly strategic and flexible system where both sides engage in a sophisticated battle for central control. Unlike more aggressive King's Indian lines, this variation leads to a manoeuvring game focused on pawn structure and piece placement, often revolving around Black's central ...e5 break. It is ideal for patient, strategic players who enjoy accumulating small advantages and understanding deep positional nuances.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63047,9 +63047,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify central control, often by playing d5 to gain space, and use the g2-bishop to pressure the queenside.",
-        "Black: Prepare and execute the ...e5 pawn break to challenge the center, often leading to an exchange on d4 or increased central tension.",
-        "Black: If White plays d5, reroute the f6-knight (e.g., to e8 or h5) and attack the white center, particularly the d5 pawn.",
+        "White: Castle and keep the centre flexible; d5 gains space with tempo on the c6-knight, and the g2-bishop presses on the queenside along the long diagonal.",
+        "Black: Prepare and execute the ...e5 pawn break to challenge the centre, often leading to an exchange on d4 or increased central tension.",
+        "Black: If White plays d5, move the attacked c6-knight, often to a5 against c4, then strike at the white centre with ...c5 or ...e6.",
         "White: Develop pieces harmoniously, control the long diagonal, and slowly build pressure, often waiting for Black to commit before choosing a definitive plan."
       ],
       "version": "1.0",
@@ -63377,7 +63377,7 @@
       "icsbot": "Szabo Variation "
     },
     "analysis_json": {
-      "description": "The Uhlmann-Szabo System is a sophisticated and strategically rich response to the King's Indian Fianchetto. By challenging the center with ...Nc6 and ...e5, Black creates a dynamic and complex middlegame where positional understanding and long-term planning are paramount. This opening is perfect for players who enjoy a deep strategic fight, balancing central tension with active piece play, rather than immediate, sharp tactical skirmishes.",
+      "description": "The Uhlmann-Szabo System is a sophisticated and strategically rich response to the King's Indian Fianchetto. By challenging the centre with ...Nc6 and ...e5, Black creates a dynamic and complex middlegame where positional understanding and long-term planning are paramount. This opening is perfect for players who enjoy a deep strategic fight, balancing central tension with active piece play, rather than immediate, sharp tactical skirmishes.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63419,8 +63419,8 @@
       ],
       "common_plans": [
         "White: Resolve central tension with d4-d5, followed by queenside expansion with b4 and c5.",
-        "White: Exchange on e5 (dxe5), control the d-file, and aim to trade pieces for a favorable endgame.",
-        "Black: After d5, reroute the knight (Ne7) and prepare the ...f7-f5 pawn break to launch a kingside attack.",
+        "White: Exchange on e5 (dxe5), control the d-file, and aim to trade pieces for a favourable endgame.",
+        "Black: After d5, reroute the knight with ...Ne7 and prepare the ...f7-f5 pawn break to launch a kingside attack.",
         "Black: After dxe5, fight for control of the d-file, activate the light-squared bishop, and create pressure on White's position."
       ],
       "version": "1.0",
@@ -63554,7 +63554,7 @@
     "name": "King's Indian: Fianchetto, 6...c6",
     "scid": "E62c",
     "analysis_json": {
-      "description": "The 6...c6 variation of the Fianchetto King's Indian is a highly solid and strategic system, steering the game away from the sharp, attacking lines typical of the KID. Black aims for a flexible setup, preparing to challenge the center with ...d5 or expand on the queenside with ...b5, leading to a maneuvering game of attrition. This opening is ideal for patient, positional players who excel at understanding pawn structures and creating long-term counterplay.",
+      "description": "The 6...c6 variation of the Fianchetto King's Indian is a highly solid and strategic system, steering the game away from the sharp, attacking lines typical of the KID. Black aims for a flexible setup, preparing to challenge the centre with ...d5 or expand on the queenside with ...b5, leading to a manoeuvring game of attrition. This opening is ideal for patient, positional players who excel at understanding pawn structures and creating long-term counterplay.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63596,7 +63596,7 @@
       ],
       "common_plans": [
         "For Black: Prepare and execute the ...b5 pawn break to gain queenside space. Control the d5 square, often with ...Na6-c7. Reroute pieces to optimal squares for a long strategic battle.",
-        "For White: Control the center and prevent Black's ...d5 break. Expand on the queenside with a3 and b4. Use the g2-bishop for long-term pressure and seek a favorable endgame."
+        "For White: Control the centre and prevent Black's ...d5 break. Expand on the queenside with a3 and b4. Use the g2-bishop for long-term pressure and seek a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:04:11.015Z"
@@ -63774,7 +63774,7 @@
       ],
       "common_plans": [
         "Black: Prepare and execute the ...e5 pawn break, often rerouting the Nc6 to e7. Undermine White's queenside with ...a5-a4 or ...Rb8 and ...b5.",
-        "White: Solidify control of the center, often by playing d5 to blunt the Bg7. Expand on the queenside with moves like b4. Control the d-file if pawns are exchanged on e5."
+        "White: Castle and choose between d5, which gains space with tempo on the c6-knight, and a quieter build-up with h3, e4 and Be3; if pawns are exchanged on e5, use the open d-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:05:13.703Z"
@@ -64501,7 +64501,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Panno Variation is a sophisticated and flexible response to the King's Indian Fianchetto system. By playing 7...a6, Black prepares queenside expansion with ...b5, aiming to challenge White's central control and create counterplay, rather than launching the typical KID kingside attack. This leads to a complex, strategic battle where understanding pawn structures and long-term plans is paramount, appealing to players who enjoy maneuvering and fighting for the initiative on the queenside.",
+      "description": "The Panno Variation is a sophisticated and flexible response to the King's Indian Fianchetto system. By playing 7...a6, Black prepares queenside expansion with ...b5, aiming to challenge White's central control and create counterplay, rather than launching the typical KID kingside attack. This leads to a complex, strategic battle where understanding pawn structures and long-term plans is paramount, appealing to players who enjoy manoeuvring and fighting for the initiative on the queenside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -64543,7 +64543,7 @@
       ],
       "common_plans": [
         "Black's Plan: Prepare and execute the ...b5 pawn break, often supported by ...Rb8, to gain space and create weaknesses in White's queenside. Control the c4-square and reroute the knight from c6 if necessary.",
-        "White's Plan: Restrain Black's ...b5 push, often with a timely a4 or h3 (to prepare Be3 without allowing ...Ng4). Solidify central control, often with e4, and develop pieces to challenge Black's setup."
+        "White's Plan: Gain space with d4-d5, driving the c6-knight to a5, then meet ...c5 and ...b5 with Nd2, Qc2 and b3; alternatives are h3 with Be3, or e4 to build a broad centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:09:17.017Z"
@@ -65487,10 +65487,10 @@
         "Control of the Long Diagonal"
       ],
       "common_plans": [
-        "White: Solidify the center with d5 or dxc5 followed by e4, restrict Black's pieces (especially the Bg7), and control the d5-square.",
+        "White: Castle, then either gain space with d5 for a Benoni-type structure or exchange with dxc5 and play against Black's c5-pawn and along the d-file, with the g2-bishop on the long diagonal.",
         "Black: Undermine the d4-pawn, create queenside pressure with moves like ...a6 and ...b5, and fight for active piece play to compensate for a potential space disadvantage.",
-        "Black: Recapture on c5 (after dxc5) with the d-pawn to maintain central influence or with the b-pawn to open the b-file for the rook.",
-        "White: Use the g2-bishop to exert long-term pressure on Black's queenside and center."
+        "Black: After dxc5, recapture with ...dxc5 for a symmetrical structure in which the g7-bishop's diagonal is open and the d-file is contested.",
+        "White: Use the g2-bishop to exert long-term pressure on Black's queenside and centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:14:55.513Z"
@@ -65918,7 +65918,7 @@
     "name": "King's Indian: Fianchetto, Yugoslav, 7.O-O Nbd7",
     "scid": "E65c",
     "analysis_json": {
-      "description": "The Fianchetto variation against the King's Indian Defense leads to a highly strategic and complex struggle, diverging from the wild tactical battles of classical lines. Black's early ...c5 challenges White's central control, creating a tense positional game where the key theme is the fight for the d5 square and Black's potential ...e5 pawn break. This opening is perfect for sophisticated players who appreciate deep maneuvering, long-term planning, and the subtle interplay of pawn structures.",
+      "description": "The Fianchetto variation against the King's Indian Defence leads to a highly strategic and complex struggle, diverging from the wild tactical battles of classical lines. Black's early ...c5 challenges White's central control, creating a tense positional game where the key theme is the fight for the d5 square and Black's potential ...e5 pawn break. This opening is perfect for sophisticated players who appreciate deep manoeuvring, long-term planning, and the subtle interplay of pawn structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -65959,7 +65959,7 @@
         "Fianchetto bishop duel"
       ],
       "common_plans": [
-        "White: Control the center, often by playing d5, expand on the queenside with Rb1 and b4, and utilize the power of the g2 bishop.",
+        "White: Control the centre, often by playing d5, expand on the queenside with Rb1 and b4, and utilise the power of the g2 bishop.",
         "Black: Prepare and execute the ...e5 pawn break to liberate the position, counter on the queenside with ...a6 and ...b5, and challenge White's central space."
       ],
       "version": "1.0",
@@ -65975,7 +65975,7 @@
     "name": "King's Indian: Fianchetto, Yugoslav, 7.O-O Nc6",
     "scid": "E65d",
     "analysis_json": {
-      "description": "This variation of the King's Indian Fianchetto is a major theoretical battleground where Black immediately challenges White's central control with ...c5. The resulting positions are strategically complex and dynamic, revolving around the critical d5-square and the open c-file. It suits versatile players who are comfortable navigating a tense, double-edged struggle that blends deep positional understanding with sharp tactical possibilities.",
+      "description": "This variation of the King's Indian Fianchetto is a major theoretical battleground where Black immediately challenges White's central control with ...c5. The resulting positions are strategically complex and dynamic, revolving around the critical d5-square and Black's queenside play with ...a6 and ...b5. It suits versatile players who are comfortable navigating a tense, double-edged struggle that blends deep positional understanding with sharp tactical possibilities.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -66016,10 +66016,10 @@
         "Battle of the fianchettoed bishops"
       ],
       "common_plans": [
-        "White: Push d5 to gain a space advantage and restrict Black's Bg7, or play dxc5 to open the c-file and target the d6-pawn.",
+        "White: Push d5 to gain space and answer ...Na5 by defending the c4-pawn, or exchange with dxc5 for a symmetrical game on the open d-file.",
         "Black: Maintain pressure on d4, often preparing a queenside expansion with ...a6 and ...b5. Recapture on c5 with the d-pawn to maintain a central foothold.",
-        "White: Control the c-file after an exchange on c5, often with Rc1, and maneuver to control the key d5 square.",
-        "Black: Use the long diagonal for the Bg7 to pressure White's queenside, and seek counterplay against White's center."
+        "White: In the d5 line, defend the c4-pawn with Nd2, Qc2 and b3, meeting Black's ...a6, ...Rb8 and ...b5.",
+        "Black: Use the long diagonal for the Bg7 to pressure White's queenside, and seek counterplay against White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:17:32.533Z"
@@ -67940,7 +67940,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Classical Variation of the Fianchetto King's Indian is a battleground of strategic ideas where both sides adopt solid, principled setups. White establishes a broad pawn center and fianchettoes the light-squared bishop, aiming for central control and a potential queenside space advantage. Black counters with the typical KID structure, challenging the center and preparing for a kingside attack, often initiated by the ...f5 pawn break. This opening leads to a complex, strategically deep struggle, ideal for players who enjoy long-term planning and understanding the nuances of pawn structures and piece maneuvering.",
+      "description": "The Classical Variation of the Fianchetto King's Indian is a battleground of strategic ideas where both sides adopt solid, principled setups. White establishes a broad pawn centre and fianchettoes the light-squared bishop, aiming for central control and a potential queenside space advantage. Black counters with the typical KID structure, challenging the centre and preparing for a kingside attack, often initiated by the ...f5 pawn break. This opening leads to a complex, strategically deep struggle, ideal for players who enjoy long-term planning and understanding the nuances of pawn structures and piece manoeuvring.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -67980,9 +67980,9 @@
       ],
       "common_plans": [
         "White: Maintain central control and prepare the d4-d5 push to gain space, blunt the Bg7, and launch a queenside attack with moves like Rb1 and b4.",
-        "Black: Prepare and execute the thematic ...f5 pawn break to launch a kingside attack, often preceded by moves like ...Re8 and ...Nf8.",
-        "White: Exchange on e5 (after ...exd4) to clarify the central structure and target the d6-pawn, while developing a positional advantage.",
-        "Black: Challenge the center with ...exd4 to open the long diagonal for the Bg7 and create dynamic, unbalanced play."
+        "Black: If White closes the centre with d5, prepare and execute the thematic ...f5 pawn break, usually after moving the f6-knight to h5 or e8.",
+        "White: Recapture with the knight if Black exchanges on d4, then guard e4 with h3, Re1 and Be3, and use the extra space to restrict Black's pieces.",
+        "Black: Challenge the centre with ...exd4 to open the long diagonal for the Bg7 and create dynamic, unbalanced play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:28:28.494Z"
@@ -68116,7 +68116,7 @@
     "name": "King's Indian: Fianchetto, Classical, 8.e4 c6",
     "scid": "E68j",
     "analysis_json": {
-      "description": "The King's Indian Fianchetto with 8...c6 is a highly strategic and robust system where Black adopts a solid, waiting approach. Instead of immediate confrontation, Black prepares to undermine White's classical space advantage through queenside expansion (...b5) or a timely central exchange, leading to a complex, maneuvering middlegame. This opening is perfect for patient, strategic players who excel at long-term planning and creating counterplay from a compact position.",
+      "description": "The King's Indian Fianchetto with 8...c6 is a highly strategic and robust system where Black adopts a solid, waiting approach. Instead of immediate confrontation, Black prepares to undermine White's classical space advantage through queenside expansion (...b5) or a timely central exchange, leading to a complex, manoeuvring middlegame. This opening is perfect for patient, strategic players who excel at long-term planning and creating counterplay from a compact position.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68160,10 +68160,10 @@
         "Fighting for the d5-square"
       ],
       "common_plans": [
-        "White: Maintain central control, often with moves like Rb1 or a3 to prepare for Black's ...b5 break, and slowly build up pressure.",
-        "Black: Prepare and execute the ...b5 pawn break to challenge White's center and create queenside counterplay.",
-        "Black: Exchange on d4 (...exd4) to open lines and target the d4-pawn, often coordinating with ...Re8 and ...Qa5.",
-        "White: If the center becomes blocked, White may seek to organize a kingside attack."
+        "White: Hold the centre with h3, Be3 and Qc2 or Re1, keeping the tension and ready to recapture with the knight if Black exchanges on d4.",
+        "Black: Prepare and execute the ...b5 pawn break to challenge White's centre and create queenside counterplay.",
+        "Black: Exchange with ...exd4, and after the knight recaptures press on the e4-pawn with ...Re8, often adding ...Qb6 against the d4-knight and b2.",
+        "White: If Black plays slowly, close the centre with d4-d5 and expand on the queenside, while Black looks for ...f5 or an exchange on d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:29:34.057Z"
@@ -71152,8 +71152,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Expand on the queenside with a4 and b4, aiming to create a passed pawn or open lines. Restrict Black's counterplay and prepare to meet ...f5.",
-        "Black: Prepare and execute the ...f5 pawn break, often preceded by moves like ...Na6, ...Rb8, and ...Re8. Launch a full-scale attack on the kingside."
+        "White: Expand on the queenside with a3 and b4 (or hold back ...b5 with a4), aiming to open lines there, while restricting Black's counterplay and preparing to meet ...f5.",
+        "Black: Close the centre with ...e5, then prepare the ...f5 break with ...Ne8 or ...Nh5 and launch a kingside attack; alternatively play ...e6 for Benoni-style counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:48:15.376Z"
@@ -71285,7 +71285,7 @@
     "name": "King's Indian: 4.e4 d6 5.Bd3 O-O 6.Nge2 e5",
     "scid": "E70q",
     "analysis_json": {
-      "description": "This variation of the King's Indian Defense sees White adopt a solid, flexible setup with Bd3 and Nge2, aiming for central control without committing to the sharpest lines. Black's standard ...e5 response immediately creates central tension, leading to a strategically complex middlegame where both sides vie for the initiative. The game is perfect for players who enjoy dynamic, strategic battles, understanding when to maintain pawn tension and when to release it to launch an attack or exploit positional advantages.",
+      "description": "This variation of the King's Indian Defence sees White adopt a solid, flexible setup with Bd3 and Nge2, aiming for central control without committing to the sharpest lines. Black's standard ...e5 response immediately creates central tension, leading to a strategically complex middlegame where both sides vie for the initiative. The game is perfect for players who enjoy dynamic, strategic battles, understanding when to maintain pawn tension and when to release it to launch an attack or exploit positional advantages.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -71326,9 +71326,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Push d4-d5 to gain space, close the center, and initiate a queenside attack with moves like b4 and c5.",
+        "White: Push d4-d5 to gain space, close the centre, and initiate a queenside attack with moves like b4 and c5.",
         "Black: Respond to d5 with a kingside pawn storm, typically initiated by the ...f7-f5 break, followed by ...g5-g4.",
-        "Black: Maintain central tension with moves like ...Na6 or ...c6, preparing to either break with ...f5 or open the center with ...exd4.",
+        "Black: Maintain central tension with moves like ...Na6 or ...c6, preparing to either break with ...f5 or open the centre with ...exd4.",
         "White: Maintain central tension, develop with Ng3, and prepare f2-f4 to challenge Black's e5-pawn and fight for central superiority."
       ],
       "version": "1.0",
@@ -73714,7 +73714,7 @@
       "icsbot": "Averbakh Variation, KID "
     },
     "analysis_json": {
-      "description": "The Averbakh Variation is a highly respected and strategic system against the King's Indian Defense. White aims to clamp down on Black's counter-attacking ambitions by developing rapidly and creating an annoying pin with Bg5, often leading to a complex positional struggle. This opening is perfect for strategic players who enjoy fighting for the initiative and exploiting subtle positional advantages, rather than engaging in the wild tactical melees common to other KID lines.",
+      "description": "The Averbakh Variation is a respected positional system against the King's Indian. With Be2 and Bg5, White develops quickly and uses the bishop to make Black's usual ...e5 awkward: after 6...e5 7.dxe5 dxe5 8.Qxd8 Rxd8 9.Nd5, White hits f6 and c7. The bishop does not pin the f6-knight, since the e7-pawn shields the queen, but it is annoying. Black usually replies 6...c5 or 6...h6, or prepares ...e5 with ...Na6 or ...Nbd7. The play is more positional than in the sharp main lines, suiting players who like to restrain the opponent's counterplay.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -73754,10 +73754,10 @@
         "Pawn structure transformation"
       ],
       "common_plans": [
-        "White: Consolidate the center, complete queenside development (b4, Rb1), and launch a queenside pawn storm, exploiting the pin on f6.",
-        "Black: Break the pin with ...h6, challenge White's center with the ...c5 pawn break, and create counterplay on the queenside.",
-        "White: Trade the bishop on f6 (Bxf6) to inflict a long-term structural weakness on Black's kingside.",
-        "Black: Develop with ...Na6-c7 to prepare the ...c5 break and control key queenside squares."
+        "White: Meet ...c5 with d5 and develop with Qd2 and Nf3 (or h4 in aggressive lines), keeping the g5-bishop to restrain Black's ...e5.",
+        "Black: Question the bishop with ...h6, challenge White's centre with the ...c5 pawn break, and create counterplay on the queenside.",
+        "White: Answer ...h6 with Be3, where the bishop eyes the h6-pawn, so that a later Qd2 gains time against it.",
+        "Black: Develop with ...Na6 or ...Nbd7 to support ...e5 or ...c5, choosing the break that suits White's set-up."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:03:19.928Z"
@@ -78158,10 +78158,10 @@
         "Prophylaxis against Pawn Breaks"
       ],
       "common_plans": [
-        "White aims to consolidate the center, often with Nf3 and Be2, and then launch a decisive kingside attack with moves like Be3, Qd2, and a g2-g4 pawn push.",
-        "Black's primary plan is to undermine White's center and create queenside counterplay, typically initiated by the ...a6 and ...b5 pawn break, even at the cost of a pawn.",
+        "White: Complete development with Nf3, Be2 and O-O, then use the pawn mass to break with e4-e5, which can tear open the centre while Black's pieces are still on the queenside.",
+        "Black: Open the e-file with ...e6 and ...exd5, then hit e4 with ...Re8 and prepare ...b5 for queenside counterplay, even at the cost of a pawn.",
         "White must carefully time their attack while preventing Black's queenside play, often by controlling the b5-square or blockading the queenside.",
-        "Black seeks to activate the fianchettoed bishop on g7, which becomes a monster if the center opens, and must constantly be vigilant about king safety."
+        "Black seeks to activate the fianchettoed bishop on g7, which becomes a monster if the centre opens, and must constantly be vigilant about king safety."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:28:11.317Z"
@@ -78351,7 +78351,7 @@
     "name": "King's Indian: Four Pawns Attack, 6.Nf3 c5",
     "scid": "E76k",
     "analysis_json": {
-      "description": "The Four Pawns Attack against the King's Indian Defense is one of the most aggressive and ambitious systems White can employ, aiming to seize a massive space advantage in the center. Black's immediate counter-strike with 6...c5 signals a refusal to be suffocated, leading to an exceptionally sharp and complex battle where the central tension must be resolved quickly. This opening is perfect for fearless, tactical players who enjoy high-stakes, dynamic positions and are adept at navigating chaotic middlegames.",
+      "description": "The Four Pawns Attack against the King's Indian Defence is one of the most aggressive and ambitious systems White can employ, aiming to seize a massive space advantage in the centre. Black's immediate counter-strike with 6...c5 signals a refusal to be suffocated, leading to an exceptionally sharp and complex battle where the central tension must be resolved quickly. This opening is perfect for fearless, tactical players who enjoy high-stakes, dynamic positions and are adept at navigating chaotic middlegames.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -78393,10 +78393,10 @@
         "Benoni-like Structures"
       ],
       "common_plans": [
-        "White: Solidify the massive pawn center with d5, restricting Black's pieces and launching a queenside attack.",
+        "White: Advance with d5; when Black answers with ...e6 and exchanges on d5, recapture with the c-pawn, develop with Be2 and O-O, and prepare the e4-e5 break to blast open the centre.",
         "White: Maintain the central tension, complete development, and use the space advantage to overwhelm Black.",
-        "Black: Immediately challenge and undermine White's center with ...cxd4, followed by pressure against the d4 and e4 pawns.",
-        "Black: Develop rapid counterplay on the queenside with moves like ...b5 and ...a6, aiming to prove White's center is overextended."
+        "Black: Immediately challenge and undermine White's centre with ...cxd4, followed by pressure against the d4 and e4 pawns.",
+        "Black: Develop rapid counterplay on the queenside with moves like ...b5 and ...a6, aiming to prove White's centre is overextended."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:29:30.727Z"
@@ -78590,7 +78590,7 @@
     "name": "King's Indian: Four Pawns Attack, 6.Nf3 c5 7.d5 e6",
     "scid": "E76r",
     "analysis_json": {
-      "description": "The Four Pawns Attack against the King's Indian Defense is one of the most aggressive and ambitious systems White can choose, leading to a sharp, double-edged struggle. By seizing a massive pawn center, White aims to cramp Black and launch a decisive kingside attack. Black's response creates a Benoni-like structure, immediately challenging White's central control and seeking dynamic counterplay on the queenside, making this opening a thrilling battle of space versus initiative for players who thrive in complex, tactical positions.",
+      "description": "The Four Pawns Attack against the King's Indian Defence is one of the most aggressive and ambitious systems White can choose, leading to a sharp, double-edged struggle. By seizing a massive pawn centre, White aims to cramp Black and launch a decisive kingside attack. Black's response creates a Benoni-like structure, immediately challenging White's central control and seeking dynamic counterplay on the queenside, making this opening a thrilling battle of space versus initiative for players who thrive in complex, tactical positions.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -78632,8 +78632,8 @@
         "Kingside Attack vs. Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Solidify the center, prepare a kingside attack with moves like g4-g5, and restrict Black's queenside expansion with a4.",
-        "Black: Undermine White's center via ...exd5, followed by queenside counterplay with ...a6 and ...b5 to create threats against White's extended structure.",
+        "White: Develop with Be2 and O-O, recapture on d5 and prepare the e4-e5 break, which uses the pawn mass to open lines; a4 can restrain ...b5.",
+        "Black: Undermine White's centre via ...exd5, followed by queenside counterplay with ...a6 and ...b5 to create threats against White's extended structure.",
         "White: Maintain the pawn chain, develop pieces to support it (Be3, Qd2), and prepare to meet Black's ...b5 break.",
         "Black: Reposition pieces to optimal squares (...Na6-c7, ...Rb8) to support the queenside pawn storm and pressure the d5-pawn."
       ],
@@ -79322,7 +79322,7 @@
       "chronos": "King's Indian: Four pawns attack"
     },
     "analysis_json": {
-      "description": "The Four Pawns Attack is White's most ambitious and aggressive response to the King's Indian, creating a massive pawn center to cramp Black and launch a decisive attack. This opening leads to a sharp, double-edged struggle where White's space advantage clashes with Black's dynamic counter-attacking potential. It is perfect for fearless, tactical players who thrive in complex positions and enjoy fighting for the initiative from the very first moves.",
+      "description": "The Four Pawns Attack is White's most ambitious and aggressive response to the King's Indian, creating a massive pawn centre to cramp Black and launch a decisive attack. This opening leads to a sharp, double-edged struggle where White's space advantage clashes with Black's dynamic counter-attacking potential. It is perfect for fearless, tactical players who thrive in complex positions and enjoy fighting for the initiative from the very first moves.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -79361,8 +79361,8 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Solidify the center, often with Be3, and launch a kingside attack with moves like g4-g5, aiming to overwhelm Black before the counter-attack materializes.",
-        "Black: Challenge White's center immediately with ...exd5. Follow up by developing queenside counterplay with ...Na6-c7 and the crucial ...b5 pawn break to open lines and attack the base of White's pawn chain."
+        "White: After 8...exd5 9.cxd5, castle and prepare the e4-e5 break, backed by the f4-pawn, to open lines towards the black king and use the space advantage.",
+        "Black: Challenge White's centre with ...exd5, then hit e4 with ...Re8 and consider ...Bg4 and ...Bxf3 to remove the knight that supports White's e5 push. Develop queenside counterplay with ...Na6-c7 and the ...b5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:34:49.202Z"
@@ -81503,7 +81503,7 @@
       "scid": "King's Indian: Saemisch, 5...O-O 6.Be3 c5"
     },
     "analysis_json": {
-      "description": "The Sämisch Gambit is a sharp and ambitious response to one of White's most aggressive systems against the King's Indian Defense. By immediately challenging White's broad center with ...c5, Black sacrifices a pawn to seize the initiative, open lines for their pieces, and create dynamic, unbalanced positions. This opening is perfect for aggressive, tactical players who are unafraid of complications and thrive on creating immediate counterplay against White's plans for a kingside onslaught.",
+      "description": "The Sämisch Gambit is a sharp and ambitious response to one of White's most aggressive systems against the King's Indian Defence. By immediately challenging White's broad centre with ...c5, Black sacrifices a pawn to seize the initiative, open lines for their pieces, and create dynamic, unbalanced positions. This opening is perfect for aggressive, tactical players who are unafraid of complications and thrive on creating immediate counterplay against White's plans for a kingside onslaught.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -81550,7 +81550,7 @@
       "common_plans": [
         "White: Accept the gambit with 7.dxc5, aiming to consolidate the extra pawn and fend off Black's initiative.",
         "White: Decline the gambit with 7.d5, transposing to a Benoni-type structure and launching a massive kingside pawn storm with g4-h4.",
-        "Black: After 7.dxc5 dxc5, use the open c- and d-files to pressure White's center and develop rapidly.",
+        "Black: After 7.dxc5 dxc5 8.Qxd8 Rxd8 9.Bxc5 Nc6, use the lead in development, the open d-file and the long diagonal of the g7-bishop as compensation for the pawn.",
         "Black: After 7.d5, execute a queenside expansion with moves like ...e6, ...b5, and ...a6 to undermine White's central control."
       ],
       "version": "1.0",
@@ -81571,7 +81571,7 @@
       "icsbot": "Steiner Attack, KID "
     },
     "analysis_json": {
-      "description": "The Steiner Attack is a sharp and aggressive line against the King's Indian Defense, characterized by White's early development of the light-squared bishop to g5. This move immediately puts pressure on Black's f6-knight and signals White's intent to seize the initiative, often leading to a double-edged middlegame with opposite-side castling. It suits players who enjoy direct, confrontational chess and are not afraid of tactical complications.",
+      "description": "The Steiner Attack is a sharp and aggressive line against the King's Indian Defence, characterised by White's early development of the dark-squared bishop to g5 in the Sämisch structure with f3. The bishop puts pressure on Black's f6-knight and signals White's intent to seize the initiative, often leading to a double-edged middlegame with opposite-side castling. It suits players who enjoy direct, confrontational chess and are not afraid of tactical complications.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -81612,8 +81612,8 @@
         "Kingside pawn storm"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm (g4-h4-g5), and exchange the g5-bishop for the f6-knight to damage Black's pawn structure.",
-        "Black: Create queenside counterplay with moves like ...c5, ...a6, and ...b5, or challenge White's center directly with ...e5."
+        "White: Add Qd2 and castle queenside, then storm the kingside with h4-h5 and g4, keeping the g5-bishop to pressure the f6-knight.",
+        "Black: Create queenside counterplay with moves like ...c5, ...a6, and ...b5, or challenge White's centre directly with ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:04:37.036Z"
@@ -82159,7 +82159,7 @@
     "name": "King's Indian: Saemisch, 5...O-O 6.Be3 c6",
     "scid": "E81l",
     "analysis_json": {
-      "description": "The Saemisch variation against the King's Indian Defense is a direct and ambitious system where White builds a massive pawn center. Black's reply, 6...c6, is a solid and flexible approach, preparing to either challenge White's center with ...d5 or launch a queenside counter-attack with ...a6 and ...b5. This opening leads to a tense, strategically complex struggle, ideal for patient players who enjoy maneuvering and executing long-term plans in a high-stakes environment.",
+      "description": "The Saemisch variation against the King's Indian Defence is a direct and ambitious system where White builds a massive pawn centre. Black's reply, 6...c6, is a solid and flexible approach, preparing to either challenge White's centre with ...d5 or launch a queenside counter-attack with ...a6 and ...b5. This opening leads to a tense, strategically complex struggle, ideal for patient players who enjoy manoeuvring and executing long-term plans in a high-stakes environment.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -82203,7 +82203,7 @@
         "White: Castle queenside (via Qd2) and launch a kingside pawn storm with g4-g5 and h4-h5 to attack the Black king.",
         "White: Maintain central control, restrict Black's pieces, and slowly improve the position.",
         "Black: Prepare queenside expansion with ...a6, ...Rb8, and ...b5 to create counterplay against the White king.",
-        "Black: Challenge White's center with a timely ...d5 break, often after preparing with ...Qc7 and ...Nbd7."
+        "Black: Challenge White's centre with a timely ...d5 break, often after preparing with ...Qc7 and ...Nbd7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:08:10.575Z"
@@ -82218,7 +82218,7 @@
     "name": "King's Indian: Saemisch, 5...O-O 6.Be3 Nbd7",
     "scid": "E81q",
     "analysis_json": {
-      "description": "The Saemisch Variation against the King's Indian Defense is a battle of titanic strategic concepts. White establishes a formidable pawn center with f3, aiming for a space advantage and a powerful kingside attack, while Black seeks to undermine this structure and launch a potent counterattack. This opening leads to incredibly complex and double-edged middlegames, ideal for strategic players who thrive on long-term planning and are unafraid of sharp, committal decisions.",
+      "description": "The Saemisch Variation against the King's Indian Defence is a battle of titanic strategic concepts. White establishes a formidable pawn centre with f3, aiming for a space advantage and a powerful kingside attack, while Black seeks to undermine this structure and launch a potent counterattack. This opening leads to incredibly complex and double-edged middlegames, ideal for strategic players who thrive on long-term planning and are unafraid of sharp, committal decisions.",
       "style_tags": [
         "Strategic",
         "Complex",
@@ -82260,8 +82260,8 @@
       ],
       "common_plans": [
         "White: Launch a kingside pawn storm with g4-g5, often after castling queenside, to attack the Black king.",
-        "Black: Undermine White's center with a timely ...e5 or ...c5 pawn break.",
-        "White: Solidify the massive pawn center and slowly restrict Black's pieces.",
+        "Black: Undermine White's centre with a timely ...e5 or ...c5 pawn break.",
+        "White: Solidify the massive pawn centre and slowly restrict Black's pieces.",
         "Black: Initiate queenside counterplay with moves like ...a6, ...Rb8, and ...b5 to distract White from their kingside ambitions."
       ],
       "version": "1.0",
@@ -82277,7 +82277,7 @@
     "name": "King's Indian: Saemisch, 5...O-O 6.Be3 Nbd7 7.Qd2",
     "scid": "E81r",
     "analysis_json": {
-      "description": "The Saemisch Variation is one of White's most ambitious and aggressive systems against the King's Indian Defense, aiming to seize a massive space advantage with a powerful pawn center. By playing 7.Qd2, White prepares to castle queenside and launch a direct attack on the Black king, often with a pawn storm. This opening leads to incredibly sharp, double-edged positions where both sides attack on opposite wings, making it ideal for aggressive, tactical players who thrive in complex, high-stakes middlegames.",
+      "description": "The Saemisch Variation is one of White's most ambitious and aggressive systems against the King's Indian Defence, aiming to seize a massive space advantage with a powerful pawn centre. By playing 7.Qd2, White prepares to castle queenside and launch a direct attack on the Black king, often with a pawn storm. This opening leads to incredibly sharp, double-edged positions where both sides attack on opposite wings, making it ideal for aggressive, tactical players who thrive in complex, high-stakes middlegames.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -82320,8 +82320,8 @@
       ],
       "common_plans": [
         "White: Castle queenside, launch a kingside pawn storm with g4-h4-g5, and attack the Black king.",
-        "White: Maintain central control and use the f-file to support the attack.",
-        "Black: Undermine White's center with the ...c5 pawn break, opening lines for queenside counterplay.",
+        "White: Keep the centre solid and, after castling queenside, use Bh6 to trade off Black's g7-bishop before the pawn storm.",
+        "Black: Undermine White's centre with the ...c5 pawn break, opening lines for queenside counterplay.",
         "Black: Expand on the queenside with ...a6 and ...b5 to create threats against the White king."
       ],
       "version": "1.0",
@@ -84187,7 +84187,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Yates Defense is a dynamic and combative response to the aggressive Sämisch Variation. Black immediately challenges White's broad pawn center with ...Nc6, aiming to provoke a central crisis with a quick ...e5 pawn break. This leads to a sharp, strategically complex middlegame where Black seeks to undermine White's space advantage, making it ideal for resourceful players who thrive on counter-attacking and creating imbalances.",
+      "description": "The Yates Defence is a dynamic and combative response to the aggressive Sämisch Variation. Black immediately challenges White's broad pawn centre with ...Nc6, aiming to provoke a central crisis with a quick ...e5 pawn break. This leads to a sharp, strategically complex middlegame where Black seeks to undermine White's space advantage, making it ideal for resourceful players who thrive on counter-attacking and creating imbalances.",
       "style_tags": [
         "Counter-attacking",
         "Dynamic",
@@ -84230,8 +84230,8 @@
         "Exploiting White's slow development"
       ],
       "common_plans": [
-        "White: Solidify the center with Nge2, castle queenside, and launch a massive kingside pawn storm with g4-h4-h5.",
-        "Black: Execute the ...e5 pawn break to open the center and attack the d4 pawn, often after preparing with ...Re8.",
+        "White: Solidify the centre with Nge2, castle queenside, and launch a massive kingside pawn storm with g4-h4-h5.",
+        "Black: Execute the ...e5 pawn break to open the centre and attack the d4 pawn, often after preparing with ...Re8.",
         "White: Maintain central tension, restrict Black's pieces, and slowly build up an attack, exploiting the space advantage.",
         "Black: Create queenside counterplay with ...a6, ...Rb8, and ...b5, especially if White castles long."
       ],
@@ -88879,7 +88879,7 @@
       "icsbot": "Larsen Variation, KID "
     },
     "analysis_json": {
-      "description": "The Larsen Variation is a subtle and flexible system against the King's Indian Defense, aiming to sidestep the sharpest main lines. White develops harmoniously with 6. Be3, controlling key squares and preparing to meet Black's central breaks (...e5 or ...c5) with a solid, positional approach. This opening leads to a strategically complex game where understanding long-term plans and piece maneuvering is paramount, appealing to players who enjoy a nuanced battle for control.",
+      "description": "The Larsen Variation is a subtle and flexible system against the King's Indian Defence, aiming to sidestep the sharpest main lines. White develops harmoniously with 6. Be3, controlling key squares and preparing to meet Black's central breaks (...e5 or ...c5) with a solid, positional approach. This opening leads to a strategically complex game where understanding long-term plans and piece manoeuvring is paramount, appealing to players who enjoy a nuanced battle for control.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -88919,10 +88919,10 @@
         "Pawn Structure Transformation"
       ],
       "common_plans": [
-        "White: Control the center with the d4-e4 pawn duo, expand on the queenside with moves like b4, and neutralize Black's kingside counterplay.",
-        "Black: Challenge White's center with ...e5 or ...c5, initiate a kingside attack with ...f5, and create counterplay against White's position.",
-        "White: Often plays d5 after ...e5, leading to a closed center where both sides play on opposite flanks.",
-        "Black: Maneuver the knight from f6 (e.g., to h5 or d7) to support the ...f5 pawn break and attack the white king."
+        "White: Control the centre with the d4-e4 pawn duo, expand on the queenside with moves like b4, and neutralise Black's kingside counterplay.",
+        "Black: Challenge White's centre with ...e5 or ...c5, initiate a kingside attack with ...f5, and create counterplay against White's position.",
+        "White: Often plays d5 after ...e5, leading to a closed centre where both sides play on opposite flanks.",
+        "Black: Manoeuvre the knight from f6 (e.g., to h5 or d7) to support the ...f5 pawn break and attack the white king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:45:45.244Z"
@@ -89697,10 +89697,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Push d5 to gain space and enter a Benoni-type structure, control the center, and restrain Black's queenside play.",
+        "White: Push d5 to gain space and enter a Benoni-type structure, control the centre, and restrain Black's queenside play.",
         "Black: Maintain pressure on d4, execute the ...b5 pawn break to open the queenside, and activate the g7 bishop.",
         "White: Prepare a kingside expansion with g4-g5 to attack the Black king.",
-        "Black: Create counterplay against White's extended center, often targeting the e4 and d5 pawns."
+        "Black: Create counterplay against White's extended centre, often targeting the e4 and d5 pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:50:13.758Z"
@@ -91057,7 +91057,7 @@
     "name": "King's Indian: 5.Nf3 O-O 6.h3 Nbd7",
     "scid": "E90l",
     "analysis_json": {
-      "description": "This variation of the King's Indian Defense is a modern and strategically complex battle. White's 6.h3 is a prophylactic move, preventing Black's ...Ng4 and preparing to expand on the kingside with g4, while often pursuing a queenside space advantage. Black's flexible 6...Nbd7 prepares the central ...e5 break while keeping other plans in reserve, leading to a rich, maneuvering game that suits strategic players who enjoy building pressure and creating counterplay from a solid, if slightly cramped, position.",
+      "description": "This variation of the King's Indian Defence is a modern and strategically complex battle. White's 6.h3 is a prophylactic move, preventing Black's ...Ng4 and preparing to expand on the kingside with g4, while often pursuing a queenside space advantage. Black's flexible 6...Nbd7 prepares the central ...e5 break while keeping other plans in reserve, leading to a rich, manoeuvring game that suits strategic players who enjoy building pressure and creating counterplay from a solid, if slightly cramped, position.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -91097,8 +91097,8 @@
         "Prophylaxis and Space Control"
       ],
       "common_plans": [
-        "White: Develop with Be3, Qd2, often castling long, and launch a queenside pawn storm with b4-c5.",
-        "White: Play g4 to restrict Black's kingside play, then focus on consolidating the center and queenside space advantage.",
+        "White: Develop with Be3 and Bd3 or Be2 (h3 has taken g4 away from Black's knights), meet ...e5 with d5, then expand on the queenside with c5 or on the kingside with g4.",
+        "White: Play g4 to restrict Black's kingside play, then focus on consolidating the centre and queenside space advantage.",
         "Black: Prepare and execute the central ...e5 pawn break to challenge White's control and open lines for the fianchettoed bishop.",
         "Black: Initiate a kingside attack, often starting with ...f5, aiming to open the f-file and storm White's king."
       ],
@@ -91411,7 +91411,7 @@
       "chronos": "King's Indian: Kazakh variation"
     },
     "analysis_json": {
-      "description": "The Kazakh Variation is a flexible and somewhat unorthodox sideline in the King's Indian Defense, sidestepping the heavily analyzed main lines. By developing the knight to a6, Black prepares to challenge White's central control with a ...c5 pawn break, while keeping the long diagonal open for the powerful fianchettoed bishop. This system is ideal for creative and strategic players who enjoy maneuvering and fighting for the initiative from a less-traveled path, often leading to complex and unbalanced middlegames.",
+      "description": "The Kazakh Variation is a flexible and somewhat unorthodox sideline in the King's Indian Defence, sidestepping the heavily analysed main lines. By developing the knight to a6, Black keeps the c8-bishop's diagonal open and prepares ...e5 (or ...c5), with the knight ready to jump to c5 once the centre closes, or to c7 after ...c6 to support ...b5. This system is ideal for creative and strategic players who enjoy manoeuvring and fighting for the initiative from a less-travelled path, often leading to complex and unbalanced middlegames.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -91451,10 +91451,10 @@
         "Creating structural imbalances"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...c5 pawn break, often supported by ...Rb8. The knight on a6 can reroute to c7 to support a ...b5 push or jump to c5 to pressure the center.",
-        "White: Solidify the center with moves like O-O and Re1. Aim to exploit the slightly peripheral knight on a6, often by expanding on the queenside with a4-a5.",
+        "Black: Strike at the centre with ...e5 (or ...c5). Once White closes the centre by advancing the d-pawn, the knight on a6 can jump to c5 to hit e4, supported by ...a5, or, after ...c6, go to c7 to support a ...b5 push.",
+        "White: Solidify the centre with moves like O-O and Re1. Aim to exploit the slightly peripheral knight on a6, often by expanding on the queenside with a4-a5.",
         "Black: Maintain flexibility and react to White's setup, keeping options to either play on the queenside or revert to more traditional KID kingside attacking ideas if the opportunity arises.",
-        "White: Control the c5-square to prevent Black's main plan and seek a space advantage in the center, hoping to prove the a6-knight is misplaced."
+        "White: Control the c5-square to prevent Black's main plan and seek a space advantage in the centre, hoping to prove the a6-knight is misplaced."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:00:53.657Z"
@@ -92001,7 +92001,7 @@
     "name": "King's Indian: 6.Be2 c5 7.d5",
     "scid": "E91g",
     "analysis_json": {
-      "description": "This variation of the King's Indian Defense leads to one of the most strategically complex and double-edged battles in chess. By playing 7.d5, White locks the center, creating a massive space advantage and initiating a race: White will expand and attack on the queenside, while Black will launch a furious assault against the white king on the kingside. This opening is perfect for aggressive, strategic players who thrive in unbalanced positions and enjoy executing long-term plans with decisive action.",
+      "description": "With 6...c5 7.d5 the King's Indian turns into Benoni territory: White has a broad centre and more space, and Black chooses the structure. The main reply, 7...e6, opens the e-file and reaches Modern Benoni positions where Black plays on the queenside majority and the long diagonal. 7...e5 instead locks the centre, giving a closed King's Indian structure in which Black aims for ...f5 and White for b4, and 7...b5 is a Benko-style gambit. Play is double-edged and rewards players who know the typical pawn structures.",
       "style_tags": [
         "Strategic",
         "Aggressive",
@@ -92042,8 +92042,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Expand on the queenside with a3 and b4, aiming for the c5 break. Maneuver pieces to the queenside to support the attack and restrain Black's counterplay.",
-        "Black: Prepare and execute the ...f5 pawn break to open lines towards the white king. Launch a pawn storm with ...g5-g4 and ...h5, transferring pieces to the kingside for a decisive attack."
+        "White: After 7...e6, castle and recapture on d5, keeping the extra central space; if Black closes the centre with ...e5 instead, prepare b4 with a3 and Rb1 to open the queenside.",
+        "Black: Open the centre with ...e6 and ...exd5, then use the e-file, the g7-bishop and a queenside majority advanced with ...a6 and ...b5; after ...e5 instead, regroup with ...Ne8 or ...Nh5 and break with ...f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:04:17.249Z"
@@ -92453,7 +92453,7 @@
         "Control of the d5 square"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...b5 pawn push to gain queenside space and challenge White's center. Reposition the knight via ...Na6-c7 to support the queenside.",
+        "Black: Prepare and execute the ...b5 pawn push to gain queenside space and challenge White's centre. Reposition the knight via ...Na6-c7 to support the queenside.",
         "White: Solidify central control, often with an early d5. Prevent Black's ...b5 plan with a4. Develop pieces to prepare for either a central clamp or a kingside attack."
       ],
       "version": "1.0",
@@ -95759,7 +95759,7 @@
       "ct": "King's Indian Defense, Orthodox Variation"
     },
     "analysis_json": {
-      "description": "The Closed King's Indian is a classic strategic battleground where White's 8.d5 locks the center, defining the plans for both sides. The game becomes a tense race: White seeks to expand and break through on the queenside, while Black must generate a decisive kingside attack, typically initiated by the ...f5 pawn break. This opening is perfect for strategic players who enjoy executing long-term plans and understand the dynamic tension of attacking on opposite wings.",
+      "description": "The Closed King's Indian is a classic strategic battleground where White's 8.d5 locks the centre, defining the plans for both sides. The game becomes a tense race: White seeks to expand and break through on the queenside, while Black must generate a decisive kingside attack, typically initiated by the ...f5 pawn break. This opening is perfect for strategic players who enjoy executing long-term plans and understand the dynamic tension of attacking on opposite wings.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -95802,8 +95802,8 @@
       "common_plans": [
         "White: Execute a queenside expansion with moves like c5, b4, and Rb1, aiming to create a passed pawn or break through to Black's weak pawns.",
         "Black: Launch a kingside attack, typically initiated by the ...f5 pawn break, followed by transferring pieces to assault the white king.",
-        "White: Maintain a firm grip on the center and use prophylactic moves (like Kh1) to prepare for Black's kingside storm.",
-        "Black: Maneuver the knight from d7, often to f8 or c5, to support the kingside attack or challenge White's queenside control."
+        "White: Maintain a firm grip on the centre and use prophylactic moves (like Kh1) to prepare for Black's kingside storm.",
+        "Black: Bring the d7-knight to c5, where it hits e4, and move the f6-knight to e8 or h5 to free the f-pawn for the kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:25:08.475Z"
@@ -104324,7 +104324,7 @@
     "name": "Catalan Opening: Open Defense",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The Open Catalan is a dynamic and strategically complex system where Black accepts the challenge by capturing the c4 pawn. This leads to a fascinating struggle where White plays for long-term positional compensation, initiative, and pressure along the long diagonal, while Black aims to consolidate the extra pawn and neutralize White's activity. The opening is ideal for strategic players who appreciate the subtle interplay between material and positional advantages and are comfortable navigating complex, unbalanced middlegames.",
+      "description": "The Open Catalan is a dynamic and strategically complex system where Black accepts the challenge by capturing the c4 pawn. This leads to a fascinating struggle where White plays for long-term positional compensation, initiative, and pressure along the long diagonal, while Black aims to consolidate the extra pawn and neutralise White's activity. The opening is ideal for strategic players who appreciate the subtle interplay between material and positional advantages and are comfortable navigating complex, unbalanced middlegames.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -104368,7 +104368,7 @@
       ],
       "common_plans": [
         "White's Plan: Use moves like Qc2 and Ne5 to pressure and regain the c4 pawn. Exploit the powerful g2-bishop to create weaknesses in Black's camp and maintain a lasting initiative.",
-        "Black's Plan: Attempt to hold the c4 pawn with ...a6 and ...b5. Develop pieces quickly to counter White's pressure, and be prepared to return the pawn at a favorable moment to simplify into an equal or slightly better endgame."
+        "Black's Plan: Attempt to hold the c4 pawn with ...a6 and ...b5. Develop pieces quickly to counter White's pressure, and be prepared to return the pawn at a favourable moment to simplify into an equal or slightly better endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:13:30.149Z"
@@ -105605,7 +105605,7 @@
       "icsbot": "Kasparov-Petrosian Variation, QID "
     },
     "analysis_json": {
-      "description": "The Kasparov-Petrosian Variation is a sophisticated and highly strategic system against the Queen's Indian Defense. White's subtle 5. a3 is a prophylactic move that prevents the annoying ...Bb4 pin, thereby preparing to seize the center with e2-e4 without disruption. This opening leads to a complex, strategic battle revolving around central control and long-term planning, making it ideal for advanced players who appreciate nuanced positional struggles and deep preparation.",
+      "description": "The Kasparov-Petrosian Variation is a sophisticated and highly strategic system against the Queen's Indian Defence. White's subtle 5. a3 is a prophylactic move that prevents the annoying ...Bb4 pin, thereby preparing to seize the centre with e2-e4 without disruption. This opening leads to a complex, strategic battle revolving around central control and long-term planning, making it ideal for advanced players who appreciate nuanced positional struggles and deep preparation.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -105646,10 +105646,10 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White: Prepare and execute the e2-e4 pawn push to gain a space advantage in the center, often supported by Qc2.",
+        "White: Prepare and execute the e2-e4 pawn push to gain a space advantage in the centre, often supported by Qc2.",
         "Black: Challenge White's central ambitions with the ...d7-d5 pawn break, transposing to a complex Queen's Gambit Declined-style structure.",
-        "White: Expand on the queenside with b2-b4 to restrict Black's fianchettoed bishop and create threats.",
-        "Black: Utilize the long diagonal for the b7-bishop to exert pressure on White's e4-pawn and queenside."
+        "White: After 5...d5 6.cxd5, Black's recapture shapes the game: a knight recapture invites Qc2 or e3 and a later e4, while the pawn recapture gives a Queen's Gambit Declined structure in which Bg5 and e3 are natural.",
+        "Black: Use the b7-bishop on the long diagonal to watch the e4-square and make White's central push harder."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:20:28.243Z"

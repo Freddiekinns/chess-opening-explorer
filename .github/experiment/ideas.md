@@ -151,6 +151,64 @@ history). Status: `untested`.
 restarts at the move you missed last time. Kill: the play-through already
 repeats a slip, so this adds little. Status: `untested`.
 
+## Night 6 (2026-12-15): from the data, ideas that look wrong, and a learner not served
+
+**16. "The traps you'll actually spring, at your level."** A learner between
+games who wants quick wins they can use tonight. Some opponent moves are
+common at low levels, score badly, and the engine confirms they are bad. Show
+these as one destination page, not a box on every page. Looks wrong for a
+serious study site: it teaches cheap tricks. It belongs here because real
+stats make the "how often" honest.
+Rests on: the mistakes being frequent, real (engine-checked) and in lines
+learners play. Kill: too few, or only the score says "mistake".
+Status: `promising` (as a destination); `killed` (as an element on every page).
+Log: 12-15, spike 33 (`spikes/33-common-mistakes/`). At u1400, 117 positions
+(2.6%) have a move played by 10%+ that scores 45% or less and 8+ points below
+the position's average. On landing pages, one appears within 4 plies on only
+3.9% (strict rule 1.3%), so the per-page box dies. Stockfish 16 at depth 16,
+274 candidates from both low bands: 136 lose 100+ cp; 52 lose under 30 cp,
+which the score alone would have called mistakes. So the page needs question
+4's engine-verdict file. Examples: the Rousseau Gambit's 4.exf5? (34% of u1400,
+scores 39%), Blackburne–Kostić Nxe5? (30%, 26%), Fried Liver Ke8? (39%,
+18%). 122 of the 136 positions already have creators' videos on the site, 36
+with trap-style titles. Untested: whether landers want a trap page, and
+whether it leads into practice (the play-through could drill the punishing
+line).
+
+**17. "Don't fall for it": the same data, from the victim's side.** A learner
+the site doesn't serve: someone who keeps losing to the same trick, and the
+parent teaching a child. Quotes: "they walk into the same trap the next week"
+and "would still lose to people who would play into the gambit"
+(`research/08` #35, #9; Hacker News, thin). For each confirmed trap, the
+safe move and how often players at your level miss it. Rests on: spike 33's
+136. Kill: the safe move is the page's own top move, so nothing is new.
+Status: `untested`.
+
+**18. A printable line sheet.** A club player before an over-the-board event:
+one page with the line, the two or three moments that matter (ideas 1 and 16)
+and the shares at their level. Looks wrong in 2026. Kill: nobody prints it
+(needs analytics). Status: `untested`.
+
+**19. A coach's link.** A coach or parent sends one link that opens a line on
+the right side and level, ready to practise (URL state, no account). A
+learner the site doesn't serve. Kill: no coaches find the site. Status:
+`untested`.
+
+**20. A finite repertoire: "these N lines cover 80% of your games".** A
+learner choosing what to learn next. Rests on: band stats along the tree.
+Known risk: stats exist only for named positions, the rock idea 2 broke on.
+Status: `untested`.
+
+**21. Practise the other side.** Music students learn the accompaniment to
+understand the melody. Playing the opponent's moves shows what they want.
+Looks wrong. Kill: learners won't spend practice on a side they never play.
+Status: `untested`.
+
+**22. A line by ear.** A learner on a commute, with no board or screen
+attention: the line read aloud, pausing for the learner to say the next move.
+Joins idea 13's text walk. Kill: recall without a board doesn't carry over to
+the board. Status: `untested`.
+
 ## Seeds carried from the brief
 
 **4. Practice joined to the page's plans and continuations** (the owner,

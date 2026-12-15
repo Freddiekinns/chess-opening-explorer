@@ -170,7 +170,7 @@ the position's average. On landing pages, one appears within 4 plies on only
 1400–1800), 86 lose 30–99 cp, and 52 under 30 cp. The score alone would have
 called all of them mistakes. So the page needs question
 4's engine-verdict file. Examples (shares of the band's games in the position): Blackburne–Kostić
-4.Nxe5? (u1400 30%, scores 26%), Fried Liver 6…Ke8? (u1400 39%, 18%), the
+4.Nxe5? (u1400 30%, scores 26%), Fried Liver 7…Ke8? (u1400 39%, 18%), the
 Rousseau's 4.exf5? (1400–1800 34%, 39%). 116 of the 129 positions have
 creators' videos on their page, about the opening rather than the trap. Untested: whether landers want a trap page, and
 whether it leads into practice (the play-through could drill the punishing

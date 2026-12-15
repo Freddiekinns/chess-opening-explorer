@@ -48,8 +48,8 @@ with full move orders:
 
 - u1400: Blackburne–Kostić 4.Nxe5? (after 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4): 30%,
   White scores 26%.
-- u1400: Fried Liver 6…Ke8?: 39%, Black scores 18%.
-- u1400: Stafford 5.Bg5?: 21%, White scores 25%.
+- u1400: Fried Liver 7…Ke8?: 39%, Black scores 18%.
+- u1400: Stafford 6.Bg5? (after 5.d3 Bc5): 21%, White scores 25%.
 - u1400: 1.e4 e5 2.Bc4 Bc5 3.Qh5 g6?? (4.Qxe5+ forks king and rook): 20%.
 - 1400–1800: Rousseau Gambit 4.exf5? (1.e4 e5 2.Nf3 Nc6 3.Bc4 f5): 34%,
   White scores 39%. At u1400 it is 42% of games, but it misses the 8-point rule.

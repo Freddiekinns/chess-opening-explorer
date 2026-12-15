@@ -14,6 +14,8 @@ and linking it. Round 1's questions are in
   verdict committed; building it is a data run (free, minutes). Asked in
   [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7569197477).
   Meanwhile: prototypes show scores at each level only, never "better".
+  12-15: a second use, spike 33's 136 engine-confirmed traps (idea 16).
+  Asked again in [7719654106](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7719654106).
 - **5. 2026-12-09 — learners' own words from a local session.** Reddit, the
   Lichess forum and Chess.com refuse the cloud (`research/08`). Ask: 10–20
   club-player threads saved into `research/`. Meanwhile: the Hacker News

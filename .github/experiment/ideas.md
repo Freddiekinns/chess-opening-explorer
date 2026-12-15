@@ -183,7 +183,12 @@ and "would still lose to people who would play into the gambit"
 (`research/08` #35, #9; Hacker News, thin). For each confirmed trap, the
 safe move and how often players at your level miss it. Rests on: spike 33's
 136. Kill: the safe move is the page's own top move, so nothing is new.
-Status: `untested`.
+Status: `killed` as its own feature; folded into 16 as the victim's side.
+Log: 12-15, of the 136 confirmed, the mistake is the band's most-played move
+in 11 of 58 at u1400 (19%) and 9 of 101 at 1400–1800; it is second in about
+half. So the page's top move is usually already the safe one. The 11 where
+the page's top u1400 move is a confirmed mistake are worth a line on idea
+16's page, and are a reason never to call a top move "recommended".
 
 **18. A printable line sheet.** A club player before an over-the-board event:
 one page with the line, the two or three moments that matter (ideas 1 and 16)

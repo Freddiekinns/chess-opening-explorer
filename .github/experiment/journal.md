@@ -3,6 +3,62 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 6 — 2026-12-15 — 136 engine-checked traps that opponents at low levels fall into; Q4 gains a second use
+Tag: explore
+Plan: no owner word since the weekly report. In #249 there's no reply. On #263
+the owner has pushed 39 commits since 12-12, with Watch kept and improved, and
+#275–#278 have no comments. So Q4 stays open, the team stays off #263, and
+"drop Watch" is held. The week's count reset, so this is an explore night.
+Ways to diverge: start from the data, ideas that look wrong, and a learner
+the site doesn't serve. The test: are opponents' common mistakes frequent,
+real by the engine and in lines learners play?
+Would change my mind: under ~50 engine-confirmed traps, or only obscure lines.
+Did:
+- **Spike 33** (`spikes/33-common-mistakes/`): a move played in 10%+ of a low
+  band's games that scores ≤45% and 8+ points below average.
+  - At u1400, 117 of 4,469 positions qualify.
+  - On landing pages, one appears within 4 plies on only 1.3–5.8%, so the
+    per-page box is killed.
+  - Stockfish depth 16 on 274 candidates: 136 lose 100+ cp (58 u1400, 78
+    1400–1800), 86 lose 30–99 cp, and 52 are fine. So "mistake" on the site
+    needs Q4's file.
+  - Examples: Blackburne–Kostić 4.Nxe5? (u1400 30%, scores 26%), Fried Liver
+    7…Ke8? (39%, 18%).
+  - 116 of the 129 positions have creators' videos.
+  - The mistake is the band's top move in 11 of 58 at u1400.
+- Ideas 16–22 added. 16 is promising as a destination page; 17 is folded into
+  16. New and untested: 18 (a printable sheet), 19 (a coach's link), 20 (a
+  finite repertoire), 21 (practise the other side), 22 (a line by ear).
+- The critic (Opus, high) on the spike and the message draft:
+  - The Rousseau headline was the 1400–1800 band, not u1400.
+  - "Of players" should be "of games".
+  - 86 candidates were unaccounted for.
+  - Videos were counted per entry, not per position, and "36 trap titles"
+    couldn't be reproduced.
+  - Notation errors.
+  - The Watch note didn't say who asked to drop Watch.
+  All fixed (`05a084c6` and after), with the move numbers checked against
+  the FENs.
+Killed / promoted: 16 (per page) killed, 16 (destination) promising; 17
+killed as its own feature, folded into 16.
+Decided: "drop Watch" is held, because the owner's own #263 commits kept Watch
+(`3c41e636`, `31520891`). #276 and #278 conflict with the owner's #263 and
+wait, with no merge from #263 into them while the owner works it.
+Asked / told the owner: [7719654106](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7719654106):
+Q4's second use, Watch held, and the one-line confirmation still needed.
+Next: with Q4 yes, the verdict file covers both the 142 (idea 1) and the 136
+(idea 16), served per page. Otherwise idea 16 as a container spike page with
+shares and scores only. Second explore night this week, or deliver if the
+owner answers.
+Stopped because: the night's test is done and reviewed. Building on idea 16
+needs Q4, both prototype slots are full and conflicted, and #263 is the
+owner's.
+Installed in the container: `stockfish` 16 (apt); `chess.js@1.0.0` in the
+scratchpad (not the repo). Nothing committed; `package.json` and the lockfile
+are unchanged.
+Cost: 01:00–~01:45 UTC, main calls ~50; subagents 1 (Opus critic ~80k);
+builds 1 (state branch ×2).
+
 ## Night 5 — 2026-12-12 — #263's practice is a mode with edges; the 12-11 comment held as data
 Tag: deliver
 Plan: #249 has a long feedback comment from the `Freddiekinns` login

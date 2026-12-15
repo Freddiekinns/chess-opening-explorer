@@ -967,7 +967,7 @@ export default function PlayThrough({
         {!playing && paused !== null && paused < moves.length && (
           <>
             <div className={styles.stopHead}>
-              <strong className={styles.lead}>What {opp} plays here</strong>
+              <strong className={styles.lead}>{opp}&apos;s most popular moves</strong>
               <button type="button" className={styles.primary} onClick={resume}>
                 Continue
               </button>
@@ -989,7 +989,9 @@ export default function PlayThrough({
             </div>
             {endRows.length > 0 && (
               <>
-                <p className={styles.muted}>What {sideName(moverAt(moves.length))} plays next:</p>
+                <p className={styles.muted}>
+                  {sideName(moverAt(moves.length))}&apos;s most popular next moves:
+                </p>
                 <Bars data={endRows} mover={moverAt(moves.length)} />
                 {levelPicker(true)}
               </>

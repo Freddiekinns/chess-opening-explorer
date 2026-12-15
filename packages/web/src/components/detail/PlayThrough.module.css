@@ -95,7 +95,7 @@
   list-style: none;
   margin: 0;
   padding: 0;
-  font-size: var(--text-sm);
+  font-size: var(--text-base);
   color: var(--color-text-muted);
 }
 
@@ -456,12 +456,16 @@
   margin: 0;
 }
 
-/* A stop under its move: a note set into the column, the book's annotation. */
+/* A stop under its move: a note set into the column, the book's annotation.
+   It sits outside .panel, so it sets the panel's type size itself: without it
+   the page's 16 px came through on desktop only. */
 .stop {
   margin: 8px 0 10px;
   padding: 12px 0 12px 16px;
   border-top: 1px solid var(--border-subtle);
   border-bottom: 1px solid var(--border-subtle);
+  font-size: var(--text-base);
+  line-height: 1.5;
 }
 
 .stop p {

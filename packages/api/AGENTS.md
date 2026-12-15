@@ -85,6 +85,14 @@ It is now 4.4 KB. **Do not return raw service results from a search route.**
 Read data from `api/data/` — it is canonical in every environment.
 `packages/api/src/data/` holds only `seed.sql`; it is not a data mirror.
 
+`api/data/play-through/` holds the play-through's test step, one puzzles and
+one surprises file per level, made by `tools/play-through/` (a data run: needs
+the owner's yes). `/api/openings/play-through/:fen?level=` answers one page
+from them, so the client never downloads a whole level (~650 KB) for ~1 KB.
+Its puzzle lists are the level's first, then the other levels' (nearest first,
+harder before easier), one puzzle per solving move: the client tests on three
+and offers the rest to drill on. So it reads all four puzzle files (~2.6 MB).
+
 ## Coverage
 
 `npm run test:coverage` counts every file under `packages/api/` except the

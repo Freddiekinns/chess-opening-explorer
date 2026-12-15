@@ -1,0 +1,541 @@
+/* The page board's own frame (.chessboard-section with OpeningDetailPage's
+   boardSectionCompact), so practice replaces the board in place: with 12 px
+   sides the board came out 8 px wider wherever the column's width, not the
+   window's height, set its size (owner, 2026-12-12, at 2560 px). */
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  color: var(--color-text-primary);
+}
+
+.root:focus {
+  outline: none;
+}
+
+.skip {
+  margin-top: 12px;
+  padding: 8px 0;
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: var(--text-base);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.next {
+  margin: 12px 0;
+}
+
+.next p {
+  margin: 0 0 8px;
+}
+
+/* A line's name can run long: it wraps, left-aligned. */
+.nextLine {
+  text-align: left;
+  line-height: 1.35;
+}
+
+/* The step's level and side, the same in each step: last, under a rule, so
+   the step's own button stays first (owner, 2026-12-13). */
+.settings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+  margin-top: 12px;
+  padding-top: 4px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: var(--text-sm);
+}
+
+.settings .ghost {
+  font-size: var(--text-sm);
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.close:hover {
+  color: var(--color-text-primary);
+}
+
+/* The steps read as a book's running head: plain words, the current one
+   underlined in orange like the active nav, not pills (book-like pass). */
+.stages {
+  display: flex;
+  gap: 4px 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+}
+
+.stage,
+.stageOn {
+  min-height: 44px;
+  padding: 0 2px;
+  white-space: nowrap;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  color: var(--color-text-secondary);
+  font: inherit;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.stage:not(:disabled):hover {
+  color: var(--color-text-primary);
+}
+
+.stage:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.stageOn {
+  color: var(--color-text-primary);
+  border-bottom-color: var(--color-brand-orange);
+  font-weight: 600;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* The page board's size, so practice never resizes it: the column's width
+   below 1024 px (owner, 2026-12-12: a cap from the phone's height shrank it
+   from 340 to 284 px at 390x664, a real phone with its browser bars). */
+.board {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Desktop: the page board's cap (OpeningDetailPage.module.css), in svh, since
+   the dynamic unit follows a phone's address bar and resized it on scroll. */
+@media (min-width: 1024px) {
+  .board {
+    max-width: calc(100vh - 340px);
+    max-width: calc(100svh - 340px);
+  }
+}
+
+.panel {
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+.panel:focus {
+  outline: none;
+}
+
+.panel p {
+  margin: 0 0 8px;
+}
+
+.muted {
+  color: var(--color-text-secondary);
+}
+
+/* The first words of a step, on a line of their own: the body's face and
+   size, only weightier (owner, 2026-12-13: a larger headline face beside the
+   body text read as two voices). */
+.lead {
+  display: block;
+  margin-bottom: 2px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+/* A puzzle's prompt: two lines' room (its lead and the sentence after),
+   whether or not it fills them, so the box keeps one height. */
+.prompt {
+  min-height: calc(3em + 2px);
+}
+
+/* Where the learner is: "Puzzle 1 of 3", "Sideline 1 of 2". */
+.meta {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+/* A coaching note, not an alert: neutral, with a rule. When it names the move,
+   the rule takes the answer arrow's colour, so the two read as one. */
+.note,
+.noteAnswer {
+  padding-left: 10px;
+  border-left: 2px solid var(--border-default);
+  color: var(--color-text-primary);
+}
+
+.noteAnswer {
+  border-left-color: var(--color-annotation);
+}
+
+.credit {
+  margin-top: 12px;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.credit a {
+  color: var(--color-text-accent);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 8px;
+}
+
+.primary,
+.ghost {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: var(--radius-md);
+  font-size: var(--text-base);
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--color-brand-orange);
+  color: var(--color-text-inverse);
+  border: none;
+  font-weight: 600;
+}
+
+/* Secondary actions read as the book's cross-references: underlined words
+   with a full-height hit area, so the one orange button is the way on. */
+.ghost {
+  padding: 0 4px;
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+  text-decoration-color: var(--border-default);
+  text-underline-offset: 4px;
+  transition: var(--transition-fast);
+}
+
+.ghost:hover {
+  color: var(--color-text-primary);
+  text-decoration-color: currentColor;
+}
+
+.bars {
+  list-style: none;
+  margin: 4px 0 8px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bars li {
+  display: grid;
+  grid-template-columns: 48px 1fr 36px auto;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-base);
+}
+
+.barLine .san {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.san {
+  font-weight: 500;
+}
+
+.track {
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-subtle);
+  overflow: hidden;
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  background: var(--color-text-secondary);
+}
+
+.barLine .fill {
+  /* The line's move stands out by weight, not orange: orange is the brand's
+     bookmark, kept for actions (design pass). */
+  background: var(--color-text-primary);
+}
+
+.num {
+  text-align: right;
+}
+
+.wins {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+}
+
+.level {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-secondary);
+}
+
+.level select {
+  min-height: 36px;
+  padding: 0 8px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  background: none;
+  color: var(--color-text-primary);
+  font: inherit;
+  /* The phone draws the select's arrow and its list from the page's scheme:
+     without this, a black arrow on the dark card (owner, 2026-12-13). */
+  color-scheme: dark;
+}
+
+/* "At Intermediate (1400–1800)" under the shares it governs: a quiet aside. */
+.levelInline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.levelInline select {
+  min-height: 32px;
+  padding: 0 6px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  background: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  /* The phone draws the select's arrow and its list from the page's scheme:
+     without this, a black arrow on the dark card (owner, 2026-12-13). */
+  color-scheme: dark;
+}
+
+/* Desktop: one card in the page's right column (panelSlot), as tall as what
+   it holds: its head, the step, then the line with any stop under its move. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+}
+
+.card .panel {
+  margin: 0;
+}
+
+.card .panel:empty {
+  display: none;
+}
+
+/* The mode and the way out on one line, the steps under them as a running
+   head. */
+.cardHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 12px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cardHead .mode {
+  flex: 1;
+}
+
+.cardHead .stages {
+  order: 3;
+  flex-basis: 100%;
+}
+
+.cardHead .stage,
+.cardHead .stageOn {
+  min-height: 36px;
+}
+
+.cardHead .close {
+  width: 36px;
+  height: 36px;
+}
+
+/* The typed move: out of sight until a keyboard user tabs to it. */
+.typed {
+  margin-top: 8px;
+}
+
+.typed:not(:focus-within) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.typed label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.typed input {
+  width: 8em;
+  padding: 6px 8px;
+  background: var(--surface-base);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  font: inherit;
+}
+
+/* "Practising as Black", heading the desktop card. */
+.mode {
+  margin: 0;
+  white-space: nowrap;
+  color: var(--color-text-secondary);
+}
+
+.mode strong {
+  font-family: var(--font-family-headline);
+  color: var(--color-text-primary);
+}
+
+/* Desktop: the line's moves under the step, played moves dimmed; inside the
+   card, not a second box. */
+.lineCard {
+  margin: 0;
+}
+
+/* A stop under its move: a note set into the column, the book's annotation.
+   It sits outside .panel, so it sets the panel's type size itself: without it
+   the page's 16 px came through on desktop only. */
+.stop {
+  margin: 8px 0 10px;
+  padding: 12px 0 12px 16px;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+.stop p {
+  margin: 0 0 8px;
+}
+
+/* A step's first line and its way on, side by side: on a phone the button
+   sits right under the board, with the detail below it (owner, 2026-12-12). */
+.stopHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.lineHead {
+  margin: 0 0 8px;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.line {
+  /* A scoresheet: one move pair per row, White's move under its number. */
+  display: grid;
+  /* Narrow columns, so Black's move sits by White's, as on a scoresheet. */
+  grid-template-columns: repeat(2, minmax(0, 9em));
+  gap: 2px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-family-mono);
+  font-size: var(--text-base);
+  color: var(--color-text-primary);
+}
+
+.line li {
+  min-height: 1.9em;
+  padding: 3px 6px;
+  border-radius: var(--radius-sm);
+}
+
+/* White's move: the number takes the first column's start. */
+.lineNum {
+  display: inline-block;
+  min-width: 2.5em;
+  color: var(--color-text-muted);
+}
+
+.line li:nth-child(even) {
+  padding-left: calc(6px + 2.5em);
+}
+
+.line li[data-done] {
+  color: var(--color-text-muted);
+}
+
+/* From memory: a move still to play is a blank line to fill in. */
+.line li[data-blank]::after {
+  content: '';
+  display: inline-block;
+  width: 3em;
+  border-bottom: 1px solid var(--border-default);
+}
+
+/* The move about to be played: marked in ink, not orange, which the page
+   keeps for its one action (critique F25). */
+.line li[aria-current] {
+  background: var(--color-surface-subtle);
+  color: var(--color-text-primary);
+}

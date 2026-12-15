@@ -30,30 +30,39 @@ miss transpositions.
 **Engine (depth 16, mover's view, best move against the mistake), 274
 candidates from both bands:**
 - 136 lose 100 cp or more, 80 of them 200 cp or more;
-- 52 lose under 30 cp. They score badly only because of who plays them.
+- 86 lose 30–99 cp;
+- 52 lose under 30 cp: the score is low, but the engine says the move is fine
+  (a Sicilian …Nc6 is the engine's top move, yet scores 39% against 48%).
 
-So the score alone would mislabel one in five. Saying "mistake" on the site
-needs the engine's verdict in a committed file: question 4's data file again.
+So the score alone is not enough: only half the candidates lose a pawn.
+Saying "mistake" on the site needs the engine's verdict in a committed file:
+question 4's data file again.
 
-Biggest by games, confirmed:
+The critic re-checked four at depth 20, within 15 cp. Of the 136, 58 qualify
+at u1400 and the other 78 only at 1400–1800. They cover 129 positions, 116 of
+which have creators' videos on their page. The videos are about the opening,
+not necessarily the trap.
 
-- Rousseau Gambit, 4.exf5?: 34% of u1400 play it, scoring 39%.
-- Blackburne–Kostić, Nxe5?: 30%, scoring 26%.
-- Fried Liver, Ke8?: 39%, scoring 18%.
-- Pirc, …e5?: 13%.
-- Kennedy Linksspringer, …Nd4?: 13%.
-- Scholar's Mate, …g6?: 20%.
-- Caro-Kann Advance Tal, …e6?: 21%.
-- Stafford, Bg5?: 21%.
+Shares are of the band's games in that position. Biggest by games, confirmed,
+with full move orders:
+
+- u1400: Blackburne–Kostić 4.Nxe5? (after 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4): 30%,
+  White scores 26%.
+- u1400: Fried Liver 6…Ke8?: 39%, Black scores 18%.
+- u1400: Stafford 5.Bg5?: 21%, White scores 25%.
+- u1400: 1.e4 e5 2.Bc4 Bc5 3.Qh5 g6?? (4.Qxe5+ forks king and rook): 20%.
+- 1400–1800: Rousseau Gambit 4.exf5? (1.e4 e5 2.Nf3 Nc6 3.Bc4 f5): 34%,
+  White scores 39%. At u1400 it is 42% of games, but it misses the 8-point rule.
+- Pirc 3.e5? (White's move): 13%.
 
 They cluster in the Italian, the Two Knights, the King's Gambit and the
-Sicilian, which are popular beginner lines.
+Sicilian.
 
 ## What it means
 
 - **As an element on every page: killed.** One appears on 1–6% of landing pages.
 - **As a destination, "the traps you'll actually spring, at your level": promising.**
-  About 136 verified entries in lines beginners play, each with a real share
+  About 136 verified entries (58 at u1400, 78 at 1400–1800), each with a real share
   and score, on a page of its own.
 
 `traps.json` holds every candidate with its engine loss.

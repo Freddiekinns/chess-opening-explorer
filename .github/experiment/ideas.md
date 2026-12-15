@@ -166,12 +166,13 @@ Log: 12-15, spike 33 (`spikes/33-common-mistakes/`). At u1400, 117 positions
 (2.6%) have a move played by 10%+ that scores 45% or less and 8+ points below
 the position's average. On landing pages, one appears within 4 plies on only
 3.9% (strict rule 1.3%), so the per-page box dies. Stockfish 16 at depth 16,
-274 candidates from both low bands: 136 lose 100+ cp; 52 lose under 30 cp,
-which the score alone would have called mistakes. So the page needs question
-4's engine-verdict file. Examples: the Rousseau Gambit's 4.exf5? (34% of u1400,
-scores 39%), Blackburne–Kostić Nxe5? (30%, 26%), Fried Liver Ke8? (39%,
-18%). 122 of the 136 positions already have creators' videos on the site, 36
-with trap-style titles. Untested: whether landers want a trap page, and
+274 candidates from both low bands: 136 lose 100+ cp (58 at u1400, 78 only at
+1400–1800), 86 lose 30–99 cp, and 52 under 30 cp. The score alone would have
+called all of them mistakes. So the page needs question
+4's engine-verdict file. Examples (shares of the band's games in the position): Blackburne–Kostić
+4.Nxe5? (u1400 30%, scores 26%), Fried Liver 6…Ke8? (u1400 39%, 18%), the
+Rousseau's 4.exf5? (1400–1800 34%, 39%). 116 of the 129 positions have
+creators' videos on their page, about the opening rather than the trap. Untested: whether landers want a trap page, and
 whether it leads into practice (the play-through could drill the punishing
 line).
 

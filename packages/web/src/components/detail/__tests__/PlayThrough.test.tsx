@@ -484,7 +484,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
     fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(5000);
-    expect(screen.getByText(/What White plays here/)).toBeTruthy();
+    expect(screen.getByText(/White's most popular moves/)).toBeTruthy();
     expect(screen.getByText('This line carries on with 2.d4.')).toBeTruthy();
     expect(screen.getByText('40%')).toBeTruthy(); // of all 10,000 games, not of the top moves
     expect(screen.getAllByText('White wins 48%')).toHaveLength(3);
@@ -503,7 +503,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(100);
     fireEvent.click(screen.getByRole('button', { name: 'Skip to the next stop' }));
     await tick(100);
-    expect(screen.getByText(/What White plays here/)).toBeTruthy();
+    expect(screen.getByText(/White's most popular moves/)).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
     await tick(100);
     fireEvent.click(screen.getByRole('button', { name: 'Skip to the end' }));
@@ -518,11 +518,11 @@ describe('PlayThrough (experiment prototype)', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Pause' }));
     expect(screen.getByText('Paused after 1.e4.')).toBeTruthy();
     await tick(5000);
-    expect(screen.queryByText(/What White plays here/)).toBeNull();
+    expect(screen.queryByText(/White's most popular moves/)).toBeNull();
     expect(position).not.toBe(CARO_FEN);
     fireEvent.click(screen.getByRole('button', { name: 'Play' }));
     await tick(5000);
-    expect(screen.getByText(/What White plays here/)).toBeTruthy();
+    expect(screen.getByText(/White's most popular moves/)).toBeTruthy();
   });
 
   it('plays the line from memory, naming the move after a second miss', async () => {
@@ -669,7 +669,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.queryByLabelText('Your level')).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(5000);
-    expect(screen.getByText(/What White plays here/)).toBeTruthy();
+    expect(screen.getByText(/White's most popular moves/)).toBeTruthy();
     fireEvent.change(screen.getByLabelText('Your level'), { target: { value: 'u1400' } });
     expect(onBandChange).toHaveBeenCalledWith('u1400');
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
@@ -1374,7 +1374,7 @@ describe('PlayThrough (experiment prototype)', () => {
     });
     fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(5000);
-    const stop = within(slot).getByText(/What White plays here/);
+    const stop = within(slot).getByText(/White's most popular moves/);
     const line = within(slot).getByRole('list', { name: 'The line' });
     expect(
       within(line)

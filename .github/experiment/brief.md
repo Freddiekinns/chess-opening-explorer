@@ -46,8 +46,6 @@ it.
 - A phone test of #276 on the Scotch (the engine line).
 - Q5: learners' own words (Reddit, Lichess forum and Chess.com refuse the
   cloud).
-- The 12-11 comment's other items (one level per page) remain data, not the
-  owner's word.
 
 ## Counters
 - Week of 2026-12-14: explore 1, deliver 1.

@@ -8,20 +8,20 @@ and linking it. Round 1's questions are in
 
 ## Open
 
-- **4. 2026-12-09 — may I build an engine-verdict data file with local
-  Stockfish?** Spike 31: about 142 positions where the 2200 move scores better
-  at u1400 and the engine agrees. Saying "better" on the site needs that
-  verdict committed; building it is a data run (free, minutes). Asked in
-  [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7569197477).
-  Meanwhile: prototypes show scores at each level only, never "better".
-  12-15: a second use, spike 33's 136 engine-confirmed traps (idea 16).
-  Asked again in [7719654106](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7719654106).
 - **5. 2026-12-09 — learners' own words from a local session.** Reddit, the
   Lichess forum and Chess.com refuse the cloud (`research/08`). Ask: 10–20
   club-player threads saved into `research/`. Meanwhile: the Hacker News
   quotes are weighed as thin.
 
 ## Decided
+
+- **2026-12-15 — question 4, engine verdicts (recorded by a run).** The owner,
+  [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7752093707):
+  "And yes my response to question 4. If local stockfish doesn't impact
+  performance then we can try it." The comment is the authority. Read as: the
+  engine runs offline only and the site serves a small committed file per
+  page. Built night 7 as #284. The same comment says phase 1 is merged and on,
+  and Watch stays.
 
 - **[local] 2026-12-15 — production analytics for the runs.** The owner asked
   for the nightly runs to have read-only access to PostHog. How to use it, and

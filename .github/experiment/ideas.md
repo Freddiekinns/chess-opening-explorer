@@ -35,6 +35,9 @@ removed, a z-test and the engine, about 142 positions survive. Small, but
 sound. Say "better" only where the engine agrees; engine verdicts on the site need
 a committed data file (an owner ask). Without it, the honest claim is the
 score at your level, which the page already has.
+12-16: the owner said yes (Q4). [#284](https://github.com/Freddiekinns/chess-opening-explorer/pull/284)
+holds Stockfish 16's verdicts on 699 positions, depth 18. Each position's
+listed moves are scored in one MultiPV search. First shown in #276's reveal.
 
 **2. "What you'll face": the three replies to prepare.** A learner choosing or
 checking a line, before their next game. Your opponent's top three replies at
@@ -85,6 +88,10 @@ behind `?lab=guess`, stacked on #263. Up to four moves at the learner's level
 Expert share, then practice. Status: `prototype`. Next: a cold tester's walk,
 then the owner's phone test. Open: on a phone it sits under the Overview,
 below the fold.
+12-16: merged with `main` after #263 and with #284. The reveal ranks every
+shown move by the engine on 722 pages ("Nf6, Qf6 and Bc5 are about equal;
+Nxd4 is about half a pawn worse"), or says nothing. The critic's catch: a
+first version named only some moves, often leaving out the learner's pick.
 
 **10. A calendar reminder instead of an account.** After a practice session:
 "Re-test this on Friday", downloading an `.ics` file. An if-then plan has a

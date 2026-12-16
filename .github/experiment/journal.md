@@ -24,9 +24,11 @@ Did:
   - `tools/engine-verdicts/build.js` and its README. Spike 31's and 33's
     rules, run with Stockfish 16 at depth 16 (4 engines, 1 thread each,
     about 3 minutes).
-  - `api/data/engine-verdicts.json`: 699 positions, 1,226 moves, 78 KB.
-  - The service, and `engine` on `/page/:fen`. A page gets at most 135
-    bytes, or null.
+  - `api/data/engine-verdicts.json`: first version 699 positions, 1,226
+    moves, 78 KB; rebuilt after the critic (below): depth 18, 3,206 moves,
+    89 KB, about 10 minutes.
+  - The service, and `engine` on `/page/:fen`. A page gets about 150
+    bytes, or null. Parsing takes about 2 ms, once per instance.
   - Tests first: 5 service cases and 2 endpoint cases.
 - **#276**:
   - Merged `main` (one conflict, the play-through loader) and #284.
@@ -36,17 +38,45 @@ Did:
     scroll, no errors.
   - Haiku verifier: `format:check` and `build` pass. `test:all` passes
     1,292 of 1,292; the sqlite3 suite doesn't load (`--ignore-scripts`).
+- **Critic** (Opus, high) on #284, #276 and the message draft. Its numbers
+  reproduced exactly. Problems:
+  1. The reveal named some shown moves and not others, often the learner's
+     own pick (1,348 of 2,557 shown moves unjudged).
+  2. Separate searches carry 10–15 cp of noise, so "its best move" was
+     overprecise.
+  3. "Gives away 0.5 of a pawn" reads as losing material, and 95–99 cp
+     printed as "1.0 of a pawn".
+  4. The message's "754 within 0.3" counted the engine's own best moves.
+  5. Speed was not measured.
+  All taken:
+  - `build.js` now also judges every move a page lists (top four with 5%+
+    at any of the four levels), all scored in one MultiPV search at depth 18.
+  - The card ranks every shown move ("about equal" within 0.3, half pawns,
+    "allows a forced mate") or says nothing.
+  - All 714 Intermediate cards on verdict pages now show a full line. The 6
+    mate cases were checked; each allows a real mate (e.g. 5…Ngf6?? 6.Nd6#).
+  Not taken: its claim that `$REAL` drops only bots. The skill says it also
+  drops the owner's devices.
+- Walked again on the Scotch and the Traxler (8.Kg1) at 375 and 1280: fits,
+  no errors. CI on #284's first push passed all 9 checks; then unsubscribed.
 Killed / promoted: none.
 Decided: the "performance" reading above. #284 is its own PR, so the owner
 gets the data without idea 9. The Stockfish line names the engine and depth,
 and covers only the shown moves it judged.
-Asked / told the owner: see below.
-Next: see below.
-Stopped because: see below.
+Asked / told the owner: [7755832860](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7755832860):
+Q4 done as #284, the "performance" reading, #276's engine line and a phone
+test, the analytics totals, and Watch kept.
+Next: idea 16 (a traps-at-your-level page) on the same file. It needs a
+prototype slot: #276 and #278 fill both, so first #278 is merged with `main`
+or killed. Read the play-through analytics next week.
+Stopped because: Q4 is answered in a PR, its first use is reviewed and walked,
+and the owner is told. Starting idea 16 would break the two-prototype limit.
 Installed in the container: `stockfish` 16 (already present); `npm ci
 --ignore-scripts` in the worktrees `../guess` and `../verdicts`. Nothing
 committed; `package.json` and the lockfile are unchanged.
-Cost: see below.
+Cost: 01:00–~01:40 UTC, main calls ~95; subagents 2 (Haiku verifier ~15k,
+Opus critic ~88k); builds 4 (#284 ×2, #276 ×2), over the ~2
+guideline because the critic's fixes needed a second push.
 
 ## Night 6 — 2026-12-15 — 136 engine-checked traps that opponents at low levels fall into; Q4 gains a second use
 Tag: explore

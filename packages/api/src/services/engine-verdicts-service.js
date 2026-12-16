@@ -29,8 +29,8 @@ function reset(replacement) {
 const positionOf = (fen) => fen.split(' ').slice(0, 4).join(' ');
 
 /**
- * The engine's best move here and how many centipawns each judged move gives
- * away against it, from the mover's side.
+ * The engine's best move here and how many centipawns each judged move scores
+ * below it, from the mover's side.
  * @returns {{ engine: string, depth: number, best: string, moves: Record<string, number> } | null}
  */
 function verdictFor(fen) {

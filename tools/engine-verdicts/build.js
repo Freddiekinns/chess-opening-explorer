@@ -18,8 +18,13 @@
  *   mover scores 45% or less and 8+ points below the position's average
  *   (spike 33). That move is evaluated, at u1400 and at 1400.
  *
- * Each move's `loss` is in centipawns from the mover's side: the engine's best
- * move minus this move, never below 0. Mates count as 3000.
+ * A chosen position also gets every move a page can list there: the top four
+ * with 5%+ of the games at u1400, 1400, 1800 or 2200.
+ *
+ * The judged moves and the engine's own choice are scored side by side in one
+ * MultiPV search, so they compare fairly. Each move's number is centipawns
+ * below the best of them, from the mover's side (0 for the best). Mate in n
+ * counts as 3000 - n.
  */
 const fs = require('fs');
 const path = require('path');
@@ -30,9 +35,10 @@ const ROOT = path.resolve(__dirname, '../..');
 const STATS = path.join(ROOT, 'api/data/position-stats');
 const OUT = path.join(ROOT, 'api/data/engine-verdicts.json');
 const ENGINE = process.env.STOCKFISH || 'stockfish';
-const DEPTH = 16;
+const DEPTH = 18;
 const WORKERS = Number(process.env.WORKERS) || 4;
 const MATE = 3000;
+const CARD_BANDS = ['u1400', '1400', '1800', '2200'];
 
 /** The four FEN fields that define a position; move counters are dropped. */
 const key = (fen) => fen.split(' ').slice(0, 4).join(' ');
@@ -75,6 +81,21 @@ function candidates() {
           if (m.g >= 100 && m.g / total >= 0.1 && s <= 0.45 && avg - s >= 0.08) want(fen, m.san);
         }
       }
+      // A chosen position also gets every move a page can list beside these
+      // (the guess card: the top four with 5%+ at any level), so no shown
+      // move goes unjudged.
+      if (wanted.has(key(fen))) {
+        for (const band of CARD_BANDS) {
+          const b = bands[band];
+          if (!b || b.g < 300 || !b.moves?.length) continue;
+          const total = b.moves.reduce((s, m) => s + m.g, 0);
+          b.moves
+            .filter((m) => m.g / total >= 0.05)
+            .sort((x, y) => y.g - x.g)
+            .slice(0, 4)
+            .forEach((m) => want(fen, m.san));
+        }
+      }
     }
   }
   return [...wanted.entries()].sort(([a], [b]) => (a < b ? -1 : 1));
@@ -100,10 +121,17 @@ function engine() {
       proc.stdin.write(cmd + '\n');
       if (!token) resolve();
     });
-  const lastScore = (out) => {
-    const lines = out.split('\n').filter((l) => l.startsWith('info') && l.includes(' score '));
-    const [, kind, n] = lines[lines.length - 1].match(/score (cp|mate) (-?\d+)/);
-    return kind === 'cp' ? Number(n) : Number(n) > 0 ? MATE : -MATE;
+  // Mate in n scores MATE - n, mated in n scores -MATE + n.
+  const toCp = (kind, n) => (kind === 'cp' ? n : n > 0 ? MATE - n : -MATE - n);
+  /** Each root move's score at the final depth, from a MultiPV search. */
+  const scores = (out) => {
+    const byMove = {};
+    for (const line of out.split('\n')) {
+      const m = line.match(/^info depth (\d+) .*?score (cp|mate) (-?\d+).*? pv (\S+)/);
+      if (m && Number(m[1]) === DEPTH && !/ (upper|lower)bound /.test(line))
+        byMove[m[4]] = toCp(m[2], Number(m[3]));
+    }
+    return byMove;
   };
   return {
     async init() {
@@ -113,11 +141,20 @@ function engine() {
       await send('setoption name Hash value 64');
       await send('isready', 'readyok');
     },
-    async evaluate(fen, uci) {
+    /** The engine's own choice here, from a full search. */
+    async best(fen) {
+      await send('setoption name MultiPV value 1');
       await send('ucinewgame');
       await send(`position fen ${fen}`);
-      const out = await send(`go depth ${DEPTH}${uci ? ` searchmoves ${uci}` : ''}`, 'bestmove');
-      return { cp: lastScore(out), best: out.match(/bestmove (\S+)/)[1] };
+      const out = await send(`go depth ${DEPTH}`, 'bestmove');
+      return out.match(/bestmove (\S+)/)[1];
+    },
+    /** These moves scored side by side in one search, so they compare fairly. */
+    async compare(fen, ucis) {
+      await send(`setoption name MultiPV value ${ucis.length}`);
+      await send('ucinewgame');
+      await send(`position fen ${fen}`);
+      return scores(await send(`go depth ${DEPTH} searchmoves ${ucis.join(' ')}`, 'bestmove'));
     },
     quit: () => proc.kill(),
   };
@@ -134,19 +171,26 @@ async function main() {
     await sf.init();
     while (next < todo.length) {
       const [k, { fen, moves }] = todo[next++];
-      const best = await sf.evaluate(fen);
-      const board = new Chess(fen);
-      const bestSan = board.move({
-        from: best.best.slice(0, 2),
-        to: best.best.slice(2, 4),
-        promotion: best.best[4],
-      }).san;
-      const entry = { best: bestSan, cp: best.cp, moves: {} };
-      for (const san of [...moves].sort()) {
-        const m = new Chess(fen).move(san);
-        const uci = m.from + m.to + (m.promotion || '');
-        const { cp } = san === bestSan ? best : await sf.evaluate(fen, uci);
-        entry.moves[san] = Math.max(0, best.cp - cp);
+      const uciOf = (move) => move.from + move.to + (move.promotion || '');
+      const sanOf = {};
+      for (const san of moves) sanOf[uciOf(new Chess(fen).move(san))] = san;
+      const bestUci = await sf.best(fen);
+      if (!sanOf[bestUci]) {
+        const m = new Chess(fen).move({
+          from: bestUci.slice(0, 2),
+          to: bestUci.slice(2, 4),
+          promotion: bestUci[4],
+        });
+        sanOf[bestUci] = m.san;
+      }
+      const cp = await sf.compare(fen, Object.keys(sanOf).sort());
+      const top = Math.max(...Object.values(cp));
+      const best = Object.keys(cp).find((u) => cp[u] === top);
+      const entry = { best: sanOf[best], moves: {} };
+      for (const uci of Object.keys(sanOf).sort()) {
+        if (cp[uci] == null) throw new Error(`no score for ${uci} in ${fen}`);
+        // Judged moves only; the engine's own pick is the yardstick.
+        if (moves.has(sanOf[uci])) entry.moves[sanOf[uci]] = top - cp[uci];
       }
       positions[k] = entry;
       if (++done % 50 === 0) console.log(`${done}/${todo.length}`);
@@ -162,7 +206,7 @@ async function main() {
   const file = {
     engine: 'Stockfish 16',
     depth: DEPTH,
-    note: "loss: centipawns the move gives away against the best move, mover's side. Written by tools/engine-verdicts/build.js.",
+    note: "moves: centipawns each move scores below best, the engine's choice, all scored in one MultiPV search, mover's side. Written by tools/engine-verdicts/build.js.",
     positions: sorted,
   };
   fs.writeFileSync(OUT, JSON.stringify(file) + '\n');

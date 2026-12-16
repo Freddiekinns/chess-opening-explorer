@@ -275,7 +275,7 @@ router.get('/line-bands', (req, res) => {
     );
     return { fen, bands: trimmed };
   });
-  res.set('Cache-Control', 'public, s-maxage=86400, stale-while-revalidate=604800');
+  res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
   res.json({ success: true, data });
 });
 
@@ -292,7 +292,7 @@ router.get('/play-through/:fen', (req, res) => {
       .status(400)
       .json({ success: false, error: `level must be one of ${playThrough.LEVELS.join(', ')}` });
   }
-  res.set('Cache-Control', 'public, s-maxage=86400, stale-while-revalidate=604800');
+  res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
   res.json({ success: true, data: playThrough.forPage(req.params.fen, level) });
 });
 

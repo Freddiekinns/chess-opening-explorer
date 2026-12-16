@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-11",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/ppp2pbp/2np1np1/3Pp3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian: Mar del Plata, 8.d5",
+      "eco": "E97",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 routed the f6-knight via e8 to g7, where Black's bishop stands, and ignored that 8.d5 attacks the c6-knight; now ...Ne7, ...Ne8 or ...Nd7, ...f5-f4 and ...g5-g4. Spellings (Defense).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nppbp/2pp1np1/8/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8",
+      "name": "King's Indian: Fianchetto with 6...Nd7 7.O-O c6",
+      "eco": "E67",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 said ...Nbd7 controls d5 (only ...c6 does). Plan 2 now names e4, h3 and Re1. Spellings (maneuvering, center, favorably).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pp2pp1p/2p3p1/2p5/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 5",
+      "name": "Sicilian: Rossolimo, 3...g6 4.Bxc6 dxc6",
+      "eco": "B31",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called d4 a light square and planned d4; now d3, h3, Nc3, Be3, Qd2 and Bh6 against the doubled c-pawns. The d-file was called open (half-open for Black). Spellings (utilize, center, maneuver, favorable).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/p3pppp/2p5/1p6/P1pPP3/2N5/1P3PPP/R1BQKBNR b KQkq - 0 5",
+      "name": "Slav: 3.Nc3 dxc4 4.e4 b5 5.a4",
+      "eco": "D10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1-2 now give the main line: ...b4 drives the knight and Black usually returns the c4-pawn after ...Nf6, e5 ...Nd5, Bxc4 (rejected once for saying Black keeps the pawn and that Bxc4 follows a knight move; fixed and accepted). Spellings (Defense, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pp1p1ppp/2n1p3/3nP3/3P4/5N2/PP3PPP/RNBQKB1R w KQkq - 2 7",
+      "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 e6 6.Nf3 Nc6",
+      "eco": "B22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spellings only (center, maneuvering).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/pp1ppppp/2n5/3nP3/3P4/8/PP3PPP/RNBQKBNR w KQkq - 1 6",
+      "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 Nc6",
+      "eco": "B22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spellings only (centered, center, maneuvering).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/ppp2ppp/4pb2/8/3PN3/8/PPP2PPP/R2QKBNR w KQkq - 0 7",
+      "name": "French: Burn, 6.Bxf6 Bxf6",
+      "eco": "C11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and both plans gave White the bishop pair after 6.Bxf6 Bxf6; Black has it. Now White's space and e4-knight against Black's ...c5/...e5 breaks and ...b6/...Bb7. Spellings (Defense, maneuvering, neutralize, favorable).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 0 5",
+      "name": "Semi-Slav: 5.g3",
+      "eco": "D43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spellings only (center, maneuvering, neutralize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/4pn2/2p5/2PP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Neo-Indian: Blumenfeld/Benoni, 4.e3",
+      "eco": "E10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 called ...a6 and ...b5 a minority attack; now queenside expansion hitting c4 (an interim ...b5 'Blumenfeld-style' rewrite was rejected). Spellings (center, maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp2ppbp/2np1np1/8/2PNP3/2N1B3/PP3PPP/R2QKB1R w KQkq - 0 8",
+      "name": "Sicilian: Maroczy Bind, 6.Be3 Nf6 7.Nc3 d6",
+      "eco": "B38",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 offered a Hedgehog set-up; now ...Nxd4, ...Be6/...Bd7, ...Qa5, ...Rfc8 and ...a6/...b5. Plan 1 drops a3-b4 for b3 and a3; Plan 3 adds Qd2 before Bh6. Spellings (center, favorable).",
+      "severity": "minor"
+    }
+  ]
+}

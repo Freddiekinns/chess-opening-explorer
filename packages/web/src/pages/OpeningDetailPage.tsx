@@ -42,6 +42,7 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
+import { GuessFirst, type EngineVerdict } from '../components/detail/GuessFirst';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
 
@@ -129,6 +130,8 @@ type OpeningPageData = {
   /** Every Lichess band here and one move back; null if unreadable. */
   bands?: PageBands | null;
   parentBands?: PageBands | null;
+  /** Stockfish on a few moves here, built offline; null on most pages. */
+  engine?: EngineVerdict | null;
 };
 
 const OpeningDetailPage: React.FC = () => {
@@ -141,9 +144,12 @@ const OpeningDetailPage: React.FC = () => {
   // Back button closes it instead of leaving the page.
   const location = useLocation();
   const navigate = useNavigate();
+  const lab = new URLSearchParams(location.search).get('lab');
+  // ?lab=guess practises in the play-through too: its reveal leads there.
   const labPlayThrough =
     PLAY_THROUGH_ON ||
-    new URLSearchParams(location.search).get('lab') === 'playthrough' ||
+    lab === 'playthrough' ||
+    lab === 'guess' ||
     window.location.hostname.endsWith('.vercel.app');
   const [PlayThrough, setPlayThrough] = useState<PlayThroughComponent | null>(
     () => loadedPlayThrough
@@ -157,6 +163,9 @@ const OpeningDetailPage: React.FC = () => {
         .then((c) => setPlayThrough(() => c))
         .catch(() => setPlayThroughFailed(true));
   }, [labPlayThrough, PlayThrough, playThroughFailed]);
+  // Guess the move before the stats (experiment, idea 9): ?lab=guess, and on
+  // Vercel previews for the same reason as the play-through.
+  const labGuess = lab === 'guess' || window.location.hostname.endsWith('.vercel.app');
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -169,12 +178,15 @@ const OpeningDetailPage: React.FC = () => {
   );
   const [practiceSlot, setPracticeSlot] = useState<HTMLDivElement | null>(null);
   const openedPlayThrough = useRef(false);
-  const openPlayThrough = useCallback(() => {
-    openedPlayThrough.current = true;
-    navigate(location.pathname + location.search, {
-      state: { ...locationState, playThrough: true },
-    });
-  }, [navigate, location.pathname, location.search, locationState]);
+  const openPlayThrough = useCallback(
+    (side?: 'white' | 'black') => {
+      openedPlayThrough.current = true;
+      navigate(location.pathname + location.search, {
+        state: { ...locationState, playThrough: true, ...(side && { playThroughSide: side }) },
+      });
+    },
+    [navigate, location.pathname, location.search, locationState]
+  );
   const closePlayThrough = useCallback(() => {
     if (openedPlayThrough.current) {
       openedPlayThrough.current = false;
@@ -230,6 +242,7 @@ const OpeningDetailPage: React.FC = () => {
     bands: PageBands | null;
     parentBands: PageBands | null;
   }>();
+  const [engineVerdict, setEngineVerdict] = useState<EngineVerdict | null>(null);
   const explorerQuery = useExplorerQuery(opening?.fen ?? null, band, pageBands?.bands);
   const parentFen =
     treeData?.ancestors && treeData.ancestors.length > 0
@@ -354,6 +367,7 @@ const OpeningDetailPage: React.FC = () => {
           );
           setTreeData(page.tree || null);
           setPageBands({ bands: page.bands ?? null, parentBands: page.parentBands ?? null });
+          setEngineVerdict(page.engine ?? null);
         } else {
           setLoadFailure('failed');
         }
@@ -634,6 +648,25 @@ const OpeningDetailPage: React.FC = () => {
     trackEvent('practice_start');
     startPractice();
   }, [startPractice, labPlayThrough, playThroughFailed, openPlayThrough]);
+
+  // Above the stats: under the board on a phone, atop the right column on desktop.
+  const guessCard =
+    labGuess && !playingThrough && opening ? (
+      <GuessFirst
+        key={opening.fen}
+        bands={pageBands?.bands}
+        level={myLevel}
+        fen={opening.fen}
+        name={opening.name}
+        family={opening.family_id}
+        engine={engineVerdict}
+        onPractise={(side) => {
+          // The side the card framed the learner as (the page's own side).
+          trackEvent('playthrough_start');
+          openPlayThrough(side);
+        }}
+      />
+    ) : null;
 
   const exitPractice = useCallback(() => {
     if (autoPlayTimeoutRef.current) {
@@ -1591,6 +1624,8 @@ const OpeningDetailPage: React.FC = () => {
                 videos: Overview read as part of the practice, and Common plans'
                 diagram put a second board under the practice board (design
                 pass, round 2 night 1). */}
+            {guessCard}
+
             {opening?.eco && !playingThrough && (
               <div className={styles.mobileSection}>
                 <h2 className={styles.mobileSectionHeading}>Overview</h2>
@@ -1683,6 +1718,7 @@ const OpeningDetailPage: React.FC = () => {
             {/* While practising, the steps take this column: the explorer below
                 would describe the page's position, not the one on the board. */}
             <div ref={setPracticeSlot} />
+            {guessCard}
             {!playingThrough && (
               <>
                 {/* Overview — about this opening */}

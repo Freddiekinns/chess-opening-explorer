@@ -8,6 +8,7 @@ const BrowseService = require('../services/browse-service');
 const styleTags = require('../services/style-tags-service');
 const bandStats = require('../services/band-stats-service');
 const positionStats = require('../services/position-stats-service');
+const engineVerdicts = require('../services/engine-verdicts-service');
 const playThrough = require('../services/play-through-service');
 const { nameQualifiers } = require('../services/name-qualifiers');
 const {
@@ -238,6 +239,8 @@ router.get('/page/:fen', async (req, res) => {
         tree,
         bands: positionStats.bandsFor(decodedFen),
         parentBands: parentFen ? positionStats.bandsFor(parentFen) : null,
+        // Stockfish on a few moves here, built offline; null on most pages.
+        engine: engineVerdicts.verdictFor(decodedFen),
       },
     });
   } catch (error) {

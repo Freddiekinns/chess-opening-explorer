@@ -18,8 +18,39 @@ interface Props {
   /** The page's name and family, for the side the learner plays (as practice). */
   name: string;
   family?: string;
+  /** Stockfish on a few moves here (api/data/engine-verdicts.json); null on most pages. */
+  engine?: EngineVerdict | null;
   /** Opens practice of the page's line, as the side that guessed. */
   onPractise: (side: 'white' | 'black') => void;
+}
+
+export interface EngineVerdict {
+  engine: string;
+  depth: number;
+  best: string;
+  /** Centipawns each judged move gives away against the best, mover's side. */
+  moves: Record<string, number>;
+}
+
+/** Within this the engine calls a move as good as its best. */
+const SOUND_CP = 30;
+
+/** "Stockfish 16 (depth 16): Nf6 is its best move; Nxd4 gives away 0.6 of a pawn." */
+function engineLine(verdict: EngineVerdict | null | undefined, shown: string[]): string | null {
+  if (!verdict) return null;
+  const judged = shown
+    .filter((san) => verdict.moves[san] != null)
+    .sort((a, b) => verdict.moves[a] - verdict.moves[b]);
+  if (judged.length === 0) return null;
+  const parts = judged.map((san) => {
+    const loss = verdict.moves[san];
+    if (san === verdict.best) return `${san} is its best move`;
+    if (loss < SOUND_CP) return `${san} is about as good as its best move`;
+    const pawns = (loss / 100).toFixed(1);
+    if (loss >= 1000) return `${san} loses heavily`;
+    return loss < 100 ? `${san} gives away ${pawns} of a pawn` : `${san} gives away ${pawns} pawns`;
+  });
+  return `${verdict.engine} (depth ${verdict.depth}): ${parts.join('; ')}.`;
 }
 
 interface Row {
@@ -46,9 +77,10 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
 /**
  * Experiment (idea 9, `?lab=guess`): before the stats, "what would you play
  * here?", then what players at your level and at 2200 play and how it
- * scores, then practice. Scores only: never says a move is better.
+ * scores, then practice. Says a move is better or worse only where the
+ * engine's committed verdict does.
  */
-export function GuessFirst({ bands, level, fen, name, family, onPractise }: Props) {
+export function GuessFirst({ bands, level, fen, name, family, engine, onPractise }: Props) {
   const white = fen.split(' ')[1] !== 'b';
   // The learner's side, as practice picks it; when the other side is to move,
   // the guess is what the opponent plays (critic, night 3: the Alapin page).
@@ -112,6 +144,10 @@ export function GuessFirst({ bands, level, fen, name, family, onPractise }: Prop
     );
 
   const expertOf = new Map(expert.map((r) => [r.san, r]));
+  const verdict = engineLine(
+    engine,
+    choices.map((c) => c.san)
+  );
   return (
     <section className={styles.card} aria-label="Guess the move">
       <p className={styles.title} role="status" tabIndex={-1} ref={answer}>
@@ -154,6 +190,7 @@ export function GuessFirst({ bands, level, fen, name, family, onPractise }: Prop
         Score: wins plus half the draws for {mover}, in games on Lichess.
         {expert.length === 0 && ' A dash: too few Expert games here.'}
       </p>
+      {verdict && <p className={styles.engine}>{verdict}</p>}
       <button
         type="button"
         className={styles.practise}

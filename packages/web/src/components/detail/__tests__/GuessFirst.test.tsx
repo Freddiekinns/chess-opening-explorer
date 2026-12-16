@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
-import { GuessFirst } from '../GuessFirst';
+import { GuessFirst, type EngineVerdict } from '../GuessFirst';
 import type { PageBands } from '../../../hooks/useExplorerResult';
 import type { ExplorerResult } from '../../../lib/lichessExplorer';
 
@@ -160,5 +160,46 @@ describe('GuessFirst (experiment, idea 9)', () => {
       <GuessFirst bands={bands} level="u1400" fen={FEN} name="Italian Game" onPractise={vi.fn()} />
     );
     expect(container.textContent).toBe('');
+  });
+
+  describe('with the engine’s verdict', () => {
+    const engine: EngineVerdict = {
+      engine: 'Stockfish 16',
+      depth: 16,
+      best: 'Bb5',
+      moves: { Bb5: 0, Bc4: 64 },
+    };
+    const reveal = (verdict: EngineVerdict | null) => {
+      render(
+        <GuessFirst
+          bands={bands}
+          level="1400"
+          fen={FEN}
+          name="Italian Game"
+          engine={verdict}
+          onPractise={vi.fn()}
+        />
+      );
+      fireEvent.click(screen.getByRole('button', { name: 'd4' }));
+    };
+
+    it('says what Stockfish makes of the shown moves it judged, soundest first', () => {
+      reveal(engine);
+      expect(
+        screen.getByText(
+          'Stockfish 16 (depth 16): Bb5 is its best move; Bc4 gives away 0.6 of a pawn.'
+        )
+      ).toBeTruthy();
+    });
+
+    it('makes no engine claim where the engine did not look', () => {
+      reveal(null);
+      expect(screen.queryByText(/Stockfish/)).toBeNull();
+    });
+
+    it('makes no claim about a move it judged that is not shown', () => {
+      reveal({ ...engine, moves: { Qh5: 300 } });
+      expect(screen.queryByText(/Stockfish/)).toBeNull();
+    });
   });
 });

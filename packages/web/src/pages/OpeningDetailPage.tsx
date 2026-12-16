@@ -42,7 +42,7 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
-import { GuessFirst } from '../components/detail/GuessFirst';
+import { GuessFirst, type EngineVerdict } from '../components/detail/GuessFirst';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
 
@@ -130,6 +130,8 @@ type OpeningPageData = {
   /** Every Lichess band here and one move back; null if unreadable. */
   bands?: PageBands | null;
   parentBands?: PageBands | null;
+  /** Stockfish on a few moves here, built offline; null on most pages. */
+  engine?: EngineVerdict | null;
 };
 
 const OpeningDetailPage: React.FC = () => {
@@ -240,6 +242,7 @@ const OpeningDetailPage: React.FC = () => {
     bands: PageBands | null;
     parentBands: PageBands | null;
   }>();
+  const [engineVerdict, setEngineVerdict] = useState<EngineVerdict | null>(null);
   const explorerQuery = useExplorerQuery(opening?.fen ?? null, band, pageBands?.bands);
   const parentFen =
     treeData?.ancestors && treeData.ancestors.length > 0
@@ -364,6 +367,7 @@ const OpeningDetailPage: React.FC = () => {
           );
           setTreeData(page.tree || null);
           setPageBands({ bands: page.bands ?? null, parentBands: page.parentBands ?? null });
+          setEngineVerdict(page.engine ?? null);
         } else {
           setLoadFailure('failed');
         }
@@ -655,6 +659,7 @@ const OpeningDetailPage: React.FC = () => {
         fen={opening.fen}
         name={opening.name}
         family={opening.family_id}
+        engine={engineVerdict}
         onPractise={(side) => {
           // The side the card framed the learner as (the page's own side).
           trackEvent('playthrough_start');

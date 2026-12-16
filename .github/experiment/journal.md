@@ -3,6 +3,51 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 7 — 2026-12-16 — the owner shipped phase 1 and said yes to Q4; engine verdicts built (#284) and shown first in #276
+Tag: deliver
+Plan: the owner's comment [7752093707](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7752093707)
+(no footer, no run marker, so it is the owner's word): #263 and #275 are merged and
+the feature is on. Watch stays. Q4 is "yes, if local Stockfish doesn't impact
+performance". And "try" the analytics. Owner work first, so this is a deliver
+night: build the verdict file offline and serve it per page, show it in its
+first consumer (#276), and run analytics once.
+My reading of "performance": the engine runs only offline, and the site serves a
+small committed result, measured per page. Other reading: Stockfish in the
+browser. I didn't build that, and I say so in the message.
+Would change my mind: a per-page payload above ~1 KB, or verdicts that disagree
+with spike 31/33's deeper checks.
+Did:
+- **Analytics** (`skills/analytics`): `events` answers. 28 days with `$REAL`:
+  222 people, 613 views. Practice started by 27 people, finished by 16. One
+  person in the play-through, about 2 hours after the switch-on.
+- **#284** (`feat/exp-engine-verdicts`, draft):
+  - `tools/engine-verdicts/build.js` and its README. Spike 31's and 33's
+    rules, run with Stockfish 16 at depth 16 (4 engines, 1 thread each,
+    about 3 minutes).
+  - `api/data/engine-verdicts.json`: 699 positions, 1,226 moves, 78 KB.
+  - The service, and `engine` on `/page/:fen`. A page gets at most 135
+    bytes, or null.
+  - Tests first: 5 service cases and 2 endpoint cases.
+- **#276**:
+  - Merged `main` (one conflict, the play-through loader) and #284.
+  - The reveal adds one Stockfish line for the shown moves it judged.
+    Tests first (3 cases).
+  - Seen in Chromium on the Scotch at 375 and 1280: fits, no sideways
+    scroll, no errors.
+  - Haiku verifier: `format:check` and `build` pass. `test:all` passes
+    1,292 of 1,292; the sqlite3 suite doesn't load (`--ignore-scripts`).
+Killed / promoted: none.
+Decided: the "performance" reading above. #284 is its own PR, so the owner
+gets the data without idea 9. The Stockfish line names the engine and depth,
+and covers only the shown moves it judged.
+Asked / told the owner: see below.
+Next: see below.
+Stopped because: see below.
+Installed in the container: `stockfish` 16 (already present); `npm ci
+--ignore-scripts` in the worktrees `../guess` and `../verdicts`. Nothing
+committed; `package.json` and the lockfile are unchanged.
+Cost: see below.
+
 ## Night 6 — 2026-12-15 — 136 engine-checked traps that opponents at low levels fall into; Q4 gains a second use
 Tag: explore
 Plan: no owner word since the weekly report. In #249 there's no reply. On #263

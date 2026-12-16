@@ -28,29 +28,46 @@ export interface EngineVerdict {
   engine: string;
   depth: number;
   best: string;
-  /** Centipawns each judged move gives away against the best, mover's side. */
+  /** Centipawns each judged move scores below the engine's best, mover's side. */
   moves: Record<string, number>;
 }
 
-/** Within this the engine calls a move as good as its best. */
-const SOUND_CP = 30;
+/** Moves within this many centipawns of the best shown are "about equal". */
+const EQUAL_CP = 30;
+/** Only a mate puts a move this far behind (the build scores mate as 3000). */
+const MATE_CP = 2000;
 
-/** "Stockfish 16 (depth 16): Nf6 is its best move; Nxd4 gives away 0.6 of a pawn." */
+const listed = (sans: string[]) =>
+  sans.length === 1 ? sans[0] : `${sans.slice(0, -1).join(', ')} and ${sans[sans.length - 1]}`;
+
+/** To the nearest half pawn, in words. */
+function pawns(cp: number): string {
+  const halves = Math.max(1, Math.round(cp / 50));
+  if (halves === 1) return 'half a pawn';
+  if (halves === 2) return 'a pawn';
+  return `${halves / 2} pawns`;
+}
+
+/**
+ * "Stockfish 16 (depth 18) on these moves: Bc5 and Nf6 are about equal; Nxd4
+ * is about half a pawn worse." Only when the engine judged every shown move,
+ * so no move, the learner's pick included, is left out.
+ */
 function engineLine(verdict: EngineVerdict | null | undefined, shown: string[]): string | null {
-  if (!verdict) return null;
-  const judged = shown
-    .filter((san) => verdict.moves[san] != null)
-    .sort((a, b) => verdict.moves[a] - verdict.moves[b]);
-  if (judged.length === 0) return null;
-  const parts = judged.map((san) => {
-    const loss = verdict.moves[san];
-    if (san === verdict.best) return `${san} is its best move`;
-    if (loss < SOUND_CP) return `${san} is about as good as its best move`;
-    const pawns = (loss / 100).toFixed(1);
-    if (loss >= 1000) return `${san} loses heavily`;
-    return loss < 100 ? `${san} gives away ${pawns} of a pawn` : `${san} gives away ${pawns} pawns`;
-  });
-  return `${verdict.engine} (depth ${verdict.depth}): ${parts.join('; ')}.`;
+  if (!verdict || shown.length === 0 || shown.some((san) => verdict.moves[san] == null))
+    return null;
+  const behind = (san: string) => verdict.moves[san];
+  const sorted = [...shown].sort((a, b) => behind(a) - behind(b));
+  const floor = behind(sorted[0]);
+  const top = sorted.filter((san) => behind(san) - floor < EQUAL_CP);
+  const parts = [
+    top.length > 1 ? `${listed(top)} are about equal` : `${top[0]} is the best of these`,
+    ...sorted.slice(top.length).map((san) => {
+      const gap = behind(san) - floor;
+      return gap >= MATE_CP ? `${san} allows a forced mate` : `${san} is about ${pawns(gap)} worse`;
+    }),
+  ];
+  return `${verdict.engine} (depth ${verdict.depth}) on these moves: ${parts.join('; ')}.`;
 }
 
 interface Row {

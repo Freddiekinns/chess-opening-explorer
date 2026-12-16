@@ -163,11 +163,12 @@ describe('GuessFirst (experiment, idea 9)', () => {
   });
 
   describe('with the engine’s verdict', () => {
+    // The card shows Bb5, Bc4, d4 and Nc3 at Intermediate.
     const engine: EngineVerdict = {
       engine: 'Stockfish 16',
-      depth: 16,
+      depth: 18,
       best: 'Bb5',
-      moves: { Bb5: 0, Bc4: 64 },
+      moves: { Bb5: 0, Bc4: 12, d4: 64, Nc3: 140 },
     };
     const reveal = (verdict: EngineVerdict | null) => {
       render(
@@ -183,13 +184,18 @@ describe('GuessFirst (experiment, idea 9)', () => {
       fireEvent.click(screen.getByRole('button', { name: 'd4' }));
     };
 
-    it('says what Stockfish makes of the shown moves it judged, soundest first', () => {
+    it('ranks every shown move, calling close ones equal and the rest worse by half pawns', () => {
       reveal(engine);
       expect(
         screen.getByText(
-          'Stockfish 16 (depth 16): Bb5 is its best move; Bc4 gives away 0.6 of a pawn.'
+          'Stockfish 16 (depth 18) on these moves: Bb5 and Bc4 are about equal; d4 is about half a pawn worse; Nc3 is about 1.5 pawns worse.'
         )
       ).toBeTruthy();
+    });
+
+    it('says a move that allows mate does', () => {
+      reveal({ ...engine, moves: { ...engine.moves, Nc3: 2990 } });
+      expect(screen.getByText(/Nc3 allows a forced mate\.$/)).toBeTruthy();
     });
 
     it('makes no engine claim where the engine did not look', () => {
@@ -197,8 +203,11 @@ describe('GuessFirst (experiment, idea 9)', () => {
       expect(screen.queryByText(/Stockfish/)).toBeNull();
     });
 
-    it('makes no claim about a move it judged that is not shown', () => {
-      reveal({ ...engine, moves: { Qh5: 300 } });
+    it('says nothing when any shown move is unjudged, so no pick is left out', () => {
+      const three = Object.fromEntries(
+        Object.entries(engine.moves).filter(([san]) => san !== 'Nc3')
+      );
+      reveal({ ...engine, moves: three });
       expect(screen.queryByText(/Stockfish/)).toBeNull();
     });
   });

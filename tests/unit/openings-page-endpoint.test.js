@@ -27,6 +27,8 @@ const STATS = {
   analysis_date: '2025-07-15',
 };
 
+const VERDICT = { best: 'Nf3', cp: 30, moves: { Nf3: 0, Qh5: 120 } };
+
 const WINDOW = { since: '2026-07', until: '2026-09' };
 
 function buildApp() {
@@ -70,6 +72,13 @@ describe('GET /api/openings/page/:fen (aggregate detail-page payload)', () => {
             moves: '1.e4 c5',
             games_analyzed: 1200,
           },
+        });
+      }
+      if (p.includes('engine-verdicts.json')) {
+        return JSON.stringify({
+          engine: 'Stockfish 16',
+          depth: 16,
+          positions: { [VAR_FEN.split(' ').slice(0, 4).join(' ')]: VERDICT },
         });
       }
       if (p.includes('popularity-bands.json')) {
@@ -140,5 +149,20 @@ describe('GET /api/openings/page/:fen (aggregate detail-page payload)', () => {
     // The fixture's shards hold no positions: every band is there, and null.
     expect(bands).toEqual({ all: null, u1400: null, 1400: null, 1800: null, 2200: null });
     expect(parentBands === null || typeof parentBands === 'object').toBe(true);
+  });
+
+  it('carries the engine verdict for a position the engine judged', async () => {
+    const res = await request(app).get(`/api/openings/page/${encodeURIComponent(VAR_FEN)}`);
+    expect(res.body.data.engine).toEqual({
+      engine: 'Stockfish 16',
+      depth: 16,
+      best: 'Nf3',
+      moves: VERDICT.moves,
+    });
+  });
+
+  it('carries no engine verdict for any other position', async () => {
+    const res = await request(app).get(`/api/openings/page/${encodeURIComponent(MAINLINE_FEN)}`);
+    expect(res.body.data.engine).toBeNull();
   });
 });

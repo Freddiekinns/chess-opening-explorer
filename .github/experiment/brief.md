@@ -54,8 +54,6 @@ it.
   Reused: critic 5, tester 2, reviewer 3, analytics 2.
 
 ## Last result
-2026-12-17 night 8 (explore): 19 of 405 people (4.7%) came back on another
-day in 90 days, and 4 of 50 practisers (same `localStorage` id as these
-features would use). Ideas 7, 11 and 15 killed, 14
-reframed within one visit. New: 23–26. Google landers almost never land on
-trap positions (1 of 132).
+2026-12-17 night 8 (explore): 19 of 405 people (4.7%) came back another day
+in 90 days, 4 of 50 practisers. Ideas 7, 11, 15 killed; 14 reframed within
+one visit; 23–26 new. Google landers almost never hit trap positions (1/132).

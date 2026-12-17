@@ -23,8 +23,8 @@ it.
    (`research/10`).
 3. Deliver: merge `main` into #278 (one conflict in `OpeningDetailPage.tsx`,
    the play-through loader, as #276's was), or kill it.
-4. Next prototype: weigh idea 25 (the end screen, with idea 10's calendar
-   link) against 16 (traps; landers don't come for them, so it needs a way in).
+4. Next prototype: idea 25 (end screen + idea 10's calendar link) or 16
+   (traps; landers don't come for them, so it needs a way in).
 
 ## Phase 2 in flight
 - Production build (0 of 1): none. #284 is data plus an API field, nothing

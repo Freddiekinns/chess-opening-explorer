@@ -3,6 +3,43 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 8 — 2026-12-17 — about 19 in 20 people come once; ideas that wait for a return visit killed
+Tag: explore
+Plan: no owner word since night 7 (#249, #276–#278, #284: only bots). The
+week has explore 1 and deliver 1, and Friday's run writes the report, so
+tonight is the second explore night. Ways to diverge: start from the data,
+outside chess, ideas that look wrong. Test the assumption under four ideas
+(7, 11, 14, 15): that learners come back to the same browser. Then idea 16's
+demand: do landers come for traps?
+Would change my mind: a return rate near 1 in 5 or above.
+Did:
+- **Play-through since 12-15:** 5 people started, 2 completed. Still too
+  early to read.
+- **Returns** (`research/10`, 90 days, `$REAL`): 19 of 405 people (4.7%)
+  seen on a second day. 4 of 50 practisers came back after practising.
+  `repertoire_toggle`, the site's one memory feature, was used by 3 people.
+  Checked that PostHog keeps its id in `localStorage`
+  (`packages/web/src/lib/analytics.ts`), so this counts exactly the people a
+  `localStorage` feature could greet.
+- **Idea 16's demand:** of 132 Google visits that landed on named pages, 1
+  landed on a confirmed trap position. 73 of 1,418 indexed videos have "trap"
+  in the title. Learners want traps, but don't reach this site through them.
+- Ideas 23–26 added, for the one-visit learner.
+Killed / promoted: killed 7 and 11 (in-site queues), 15. 14 reframed to work
+within one visit (idea 24). 10 (calendar reminder) is now the lead return
+idea. 16 stays promising but weaker: it needs a way in.
+Decided: in-site memory waits until returns pass about 1 in 5.
+Asked / told the owner: nothing. The finding goes in Friday's report,
+through the critic.
+Next: Friday, the week's last run: the report (critic first). Deliver: merge
+`main` into #278 or kill it. For the next prototype slot, weigh 25 (the end
+screen, with 10's calendar link) against 16.
+Stopped because: the night's test is done. The rest is delivery (#278) or
+the report, both for the next run. A critic pass then covers tonight's
+numbers.
+Installed in the container: nothing.
+Cost: 01:00–~01:25 UTC, main calls ~25; subagents 0; builds 1 (state branch).
+
 ## Night 7 — 2026-12-16 — the owner shipped phase 1 and said yes to Q4; engine verdicts built (#284) and shown first in #276
 Tag: deliver
 Plan: the owner's comment [7752093707](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7752093707)

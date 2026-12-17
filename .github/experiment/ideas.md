@@ -291,7 +291,7 @@ reach the end (19 people completed practice in 90 days). Status: `untested`.
 lander came with one question ("what is the Monte Carlo French?"). Answer it
 in the first screen in two sentences and one board, and measure the share
 who leave satisfied rather than bounce (under 5 s). 90 of 177 Google
-landings on opening pages left in under 5 seconds (28 days,
+landings on opening pages left in under 5 seconds (90 days,
 `skills/analytics` landings). Kill: the under-5s share doesn't move. Status:
 `untested`.
 

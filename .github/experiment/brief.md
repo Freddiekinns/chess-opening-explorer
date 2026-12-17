@@ -18,13 +18,13 @@ it.
 
 1. Read #249, #276, #278 and #284 for the owner's word. Owner changes come
    first.
-2. Analytics: `node .github/experiment/skills/analytics/query.js playthrough`
-   for the play-through since 12-15 (1 person on 12-16, too early to read).
-3. The week so far: deliver 1 (night 7), explore 1 (night 6). Make one of the
-   next nights an explore night.
-4. Idea 16 (a traps-at-your-level page) is next, built on #284's file. It needs
-   a prototype slot, so first merge `main` into #278 (one conflict in
-   `OpeningDetailPage.tsx`, the play-through loader, as #276's was), or kill it.
+2. Friday is the week's last run: write the weekly report for #249 (critic
+   first). Lead with night 8's finding: about 19 in 20 people come once
+   (`research/10`).
+3. Deliver: merge `main` into #278 (one conflict in `OpeningDetailPage.tsx`,
+   the play-through loader, as #276's was), or kill it.
+4. Next prototype: weigh idea 25 (the end screen, with idea 10's calendar
+   link) against 16 (traps; landers don't come for them, so it needs a way in).
 
 ## Phase 2 in flight
 - Production build (0 of 1): none. #284 is data plus an API field, nothing
@@ -48,13 +48,14 @@ it.
   cloud).
 
 ## Counters
-- Week of 2026-12-14: explore 1, deliver 1.
-- Phase 2 nights: 7 of 20.
+- Week of 2026-12-14: explore 2, deliver 1.
+- Phase 2 nights: 8 of 20.
 - Asks: 4. Built: 2 (`skills/learner-walk/`, `tools/engine-verdicts/`).
-  Reused: critic 5, tester 2, reviewer 3, analytics 1.
+  Reused: critic 5, tester 2, reviewer 3, analytics 2.
 
 ## Last result
-2026-12-16 night 7 (deliver): Q4 built as #284 and first shown in #276. The
-critic caught a reveal that named only some moves, often leaving out the
-learner's pick, and noise from separate searches. Both were fixed with one
-MultiPV search per position, and every shown move is ranked.
+2026-12-17 night 8 (explore): 19 of 405 people (4.7%) came back on another
+day in 90 days, and 4 of 50 practisers. PostHog keeps its id in
+`localStorage`, as these features would. Ideas 7, 11 and 15 killed, 14
+reframed within one visit. New: 23–26. Google landers almost never land on
+trap positions (1 of 132).

@@ -55,7 +55,7 @@ it.
 
 ## Last result
 2026-12-17 night 8 (explore): 19 of 405 people (4.7%) came back on another
-day in 90 days, and 4 of 50 practisers. PostHog keeps its id in
-`localStorage`, as these features would. Ideas 7, 11 and 15 killed, 14
+day in 90 days, and 4 of 50 practisers (same `localStorage` id as these
+features would use). Ideas 7, 11 and 15 killed, 14
 reframed within one visit. New: 23–26. Google landers almost never land on
 trap positions (1 of 132).

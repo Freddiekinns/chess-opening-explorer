@@ -97,14 +97,23 @@ first version named only some moves, often leaving out the learner's pick.
 "Re-test this on Friday", downloading an `.ics` file. An if-then plan has a
 medium effect on follow-through (Gollwitzer and Sheeran, d=0.65,
 `research/09`). No email, no login. Looks wrong; that's why it is here.
-Kill: nobody taps it (needs analytics). Status: `untested`.
+Kill: nobody taps it (needs analytics). Status: `untested`, now the
+lead return idea.
+Log: 12-17, with in-site memory dead (`research/10`), this is the only
+return idea that doesn't need the site to remember the learner. The
+reminder carries the line's URL with side and level, so it works on any
+device. Untested: whether anyone taps it.
 
 **11. Lines due today, in localStorage.** The home page shows "2 lines due"
 for a returning visitor who practised before. Spacing works (Cepeda 2006),
 but almost no one finishes a review queue (Zwischenzug, `research/08`), so
 it shows at most three, never a backlog. Merges with 7.
 Kill: too few people return for the list to show. About 13% of sessions
-are multi-page; return rate unknown (needs PostHog). Status: `untested`.
+are multi-page; return rate unknown (needs PostHog). Status: `killed`.
+Log: 12-17, `research/10`: 19 of 405 people (4.7%) came back on another day
+in 90 days, and 4 of 50 practisers. PostHog keeps its id in `localStorage`,
+the same store this list would use, so the list would show for about 4
+practisers a quarter. Revive if returns grow past ~1 in 5.
 
 **12. "Don't learn this line yet."** A beginner under 1200, landing on a
 deep line. Say honestly how rarely their opponents reach it, and what to
@@ -152,11 +161,18 @@ stays untested; the audience size is still unknown.
 and motor skills (`research/09`). Practise three lines from different
 openings in one session, not one line three times. Looks wrong to a
 learner. Kill: needs several practised lines (accounts or localStorage
-history). Status: `untested`.
+history). Status: `untested` (reframed).
+Log: 12-17, across visits it is dead for the same reason as 11
+(`research/10`). Within one visit it needs no memory: after a completed
+line, "two more from other openings, 10 minutes". 13 of 52 practice
+sessions already start practice more than once. See idea 24.
 
 **15. Weakest part first.** Keybr drills the letter you miss most. Practice
 restarts at the move you missed last time. Kill: the play-through already
-repeats a slip, so this adds little. Status: `untested`.
+repeats a slip, so this adds little. Status: `killed`.
+Log: 12-17, needs the last visit's slip, so it reaches the ~1 in 20 who
+return (`research/10`). Within a visit the play-through already repeats a
+slip.
 
 ## Night 6 (2026-12-15): from the data, ideas that look wrong, and a learner not served
 
@@ -182,6 +198,12 @@ Rousseau's 4.exf5? (1400–1800 34%, 39%). 116 of the 129 positions have
 creators' videos on their page, about the opening rather than the trap. Untested: whether landers want a trap page, and
 whether it leads into practice (the play-through could drill the punishing
 line).
+12-17, demand (`research/10`): of 132 Google visits to named pages in 90
+days, 1 landed on a confirmed trap position. Creators put "trap" in 73 of
+1,418 video titles, so learners want traps, but they don't find this site
+through them. A trap page would need search to find it (sitemaps are out
+of bounds) or a link from pages learners do land on. Stays `promising`,
+weaker: build it only with a way in.
 
 **17. "Don't fall for it": the same data, from the victim's side.** A learner
 the site doesn't serve: someone who keeps losing to the same trick, and the
@@ -233,7 +255,43 @@ Status: `untested`.
 **6. "How do I beat X".** Status: `untested`.
 
 **7. Re-test a few days later** (localStorage, no account). Status:
-`untested`.
+`killed` as an in-site queue, 12-17 (`research/10`, as idea 11). The
+carry-away form is idea 10.
 
 **8. Retire the old practice mode after the switch.** Housekeeping, not an
 idea; it waits for #275. Status: `untested`.
+
+## Night 8 (2026-12-17): one visit is all we get
+
+Ways to diverge: the data (`research/10`), outside chess (a lesson as a
+fixed short unit; a recipe card you take to the kitchen), and ideas that
+look wrong. Starting fact: about 19 in 20 people come once.
+
+**23. Take the line with you.** A learner who has just practised, at the end
+of the visit. One tap copies the line as PGN or opens it in a Lichess study
+import (a plain link with the moves, no API call). Their own tool remembers
+it, so the site doesn't need to. Kill: nobody copies (one event). Status:
+`untested`.
+
+**24. A session that ends.** A Google lander with ten minutes. A fixed
+three-line lesson: this line, the reply your opponents play most at your
+level (idea 12's branch), and one line from another opening (idea 14), each
+practised once, then a clear "done". Language-app lessons are a fixed short
+unit, not an open feed. Rests on: the play-through's `playthrough_next`.
+Kill: almost nobody finishes one line (22 of 52 practice sessions had a
+complete, so the floor is there). Status: `untested`.
+
+**25. The end screen as the product.** Looks wrong: put effort into the
+moment a learner leaves. After a completed line: what you learnt in one
+sentence, the one move to remember, and three ways to come back that need
+no account (calendar, copy, share link). Joins 10, 19 and 23. Kill: few
+reach the end (19 people completed practice in 90 days). Status: `untested`.
+
+**26. Answer the search, then stop.** Looks wrong for engagement: the Google
+lander came with one question ("what is the Monte Carlo French?"). Answer it
+in the first screen in two sentences and one board, and measure the share
+who leave satisfied rather than bounce (under 5 s). 90 of 177 Google
+landings on opening pages left in under 5 seconds (28 days,
+`skills/analytics` landings). Kill: the under-5s share doesn't move. Status:
+`untested`.
+

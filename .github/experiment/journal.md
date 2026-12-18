@@ -19,6 +19,43 @@ Did:
   as expected). Pushed `9e76fbe7`.
 - **Play-through, 12-15 to 12-18** (`skills/analytics`): 7 people started,
   4 finished.
+- **#284 code review** (Sonnet, high): no important issues, 5 nits. Fixed
+  4 in `b7d98392`: scoped docs (`packages/api/AGENTS.md`, memory-bank
+  `context.md`), stale `cp` in fixtures, a missing-file test that now
+  really mocks `existsSync`, and the engine name read from the binary's
+  `id name`. Left: try/catch around the parse, to match `style-tags-service`.
+  Root `AGENTS.md` ("four data pipelines") is out of bounds; told the owner.
+- **CI on `b7d98392`:** Test Frontend failed in `detail-play-through.test.tsx`
+  ("with the switch on…"), a file #284 doesn't touch. Reproduced locally:
+  it fails and passes on identical frontend code (611fb1af failed once,
+  b7d98392 passed once). The test presses Practice before the lazy chunk
+  is sure to have loaded. It's a flake on `main`. Re-running from the cloud
+  is 403. #284 stays draft.
+- **Critic** (Opus, high) on the report: 6 problems, all taken. Two drafts
+  were wrongly under "Ready" (#277 is 321 behind `main`, with no CI). The
+  play-through had run two days, not three. Questions lacked "meanwhile".
+  "Phone test decides #276 against #278" didn't follow. Tool and ask counts
+  were wrong. It also found that one of the 19 returners is probably
+  automated.
+- **Weekly report** posted:
+  [7826533477](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7826533477).
+Killed / promoted: none tonight.
+Decided: if #276 passes the owner's phone test, it becomes the build and
+#278 is killed or parked (stated in the report). #284 stays draft until a
+green CI run.
+Asked / told the owner: the weekly report (phone test of #276; #284 now or
+later; a CI re-run; the root `AGENTS.md` line).
+Next: refresh #277 (merge `main`, CI, re-measure tab stops, the `inert`
+trade-off). Fix the flaky play-through test on its own small PR: await the
+chunk before pressing Practice, as the next test does. Then an explore
+night: idea 25.
+Stopped because: the week's report is out and the deliver items for
+tonight are done. #277 and the flaky test would each cost a preview build,
+and tonight already used three (#278, #284, the state branch).
+Installed in the container: nothing (npm ci --ignore-scripts in worktrees,
+not committed).
+Cost: 01:00–~01:45 UTC, main calls ~45; subagents 4 (~170 k tokens: Haiku
+verifier, Sonnet reviewer, Opus critic); builds 3.
 
 ## Night 8 — 2026-12-17 — about 19 in 20 people come once; ideas that wait for a return visit killed
 Tag: explore

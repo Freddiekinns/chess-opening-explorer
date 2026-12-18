@@ -27,7 +27,7 @@ const STATS = {
   analysis_date: '2025-07-15',
 };
 
-const VERDICT = { best: 'Nf3', cp: 30, moves: { Nf3: 0, Qh5: 120 } };
+const VERDICT = { best: 'Nf3', moves: { Nf3: 0, Qh5: 120 } };
 
 const WINDOW = { since: '2026-07', until: '2026-09' };
 

@@ -134,12 +134,14 @@ function engine() {
     return byMove;
   };
   return {
+    /** Starts the engine and returns its own name, e.g. "Stockfish 16". */
     async init() {
-      await send('uci', 'uciok');
+      const id = (await send('uci', 'uciok')).match(/^id name (.+)$/m);
       // One thread per engine keeps each search deterministic.
       await send('setoption name Threads value 1');
       await send('setoption name Hash value 64');
       await send('isready', 'readyok');
+      return id ? id[1].trim() : 'unknown engine';
     },
     /** The engine's own choice here, from a full search. */
     async best(fen) {
@@ -166,9 +168,10 @@ async function main() {
   const positions = {};
   let next = 0;
   let done = 0;
+  let engineName;
   const worker = async () => {
     const sf = engine();
-    await sf.init();
+    engineName = await sf.init();
     while (next < todo.length) {
       const [k, { fen, moves }] = todo[next++];
       const uciOf = (move) => move.from + move.to + (move.promotion || '');
@@ -204,7 +207,7 @@ async function main() {
       .map((k) => [k, positions[k]])
   );
   const file = {
-    engine: 'Stockfish 16',
+    engine: engineName,
     depth: DEPTH,
     note: "moves: centipawns each move scores below best, the engine's choice, all scored in one MultiPV search, mover's side. Written by tools/engine-verdicts/build.js.",
     positions: sorted,

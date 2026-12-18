@@ -1,3 +1,4 @@
+const fs = require('fs');
 const verdicts = require('../../packages/api/src/services/engine-verdicts-service');
 
 const SCOTCH = 'r1bqkbnr/pppp1ppp/2n5/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4';
@@ -7,7 +8,6 @@ const FIXTURE = {
   positions: {
     'r1bqkbnr/pppp1ppp/2n5/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq -': {
       best: 'Nf6',
-      cp: -20,
       moves: { Nf6: 0, Nxd4: 56 },
     },
   },
@@ -36,8 +36,13 @@ describe('engine-verdicts-service', () => {
   });
 
   test('a missing file means no verdicts, not a broken page', () => {
-    verdicts.reset(null);
-    expect(verdicts.verdictFor(SCOTCH)).toBeNull();
+    verdicts.reset(undefined);
+    const exists = jest.spyOn(fs, 'existsSync').mockReturnValue(false);
+    try {
+      expect(verdicts.verdictFor(SCOTCH)).toBeNull();
+    } finally {
+      exists.mockRestore();
+    }
   });
 });
 

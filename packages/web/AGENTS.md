@@ -186,19 +186,18 @@ reads the URL synchronously because callers navigate straight after tracking.
 `capture_pageview`, so turning page views off had left visits with no end time.
 Practice records its outcome as well as its start (`practice_complete`,
 `practice_abandon`); without them a session looked over at `practice_start`. The
-play-through (Practice behind `?lab=playthrough`, and on by default on any
-`*.vercel.app` host so previews show it; `PLAY_THROUGH_ON` in
-`lib/playThroughSwitch.ts` turns it on for everyone) sends its own
-`playthrough_start`, `playthrough_step` (`{ stage }`, each step reached, so the
-last one shows where a learner stopped even when the tab closed),
-`playthrough_complete` (`{ moves }`, after the test step, once a session),
-`playthrough_more` (`{ n }`, extra puzzles), `playthrough_abandon`
-(`{ stage, of }`, `of` the line's length in plies) and `playthrough_next`, so
-`practice_*` keeps meaning "played the line once". Testing it on production:
-PostHog can take ~5 minutes to show events, so a missing event is not yet a lost
-one — check the browser's requests to `eu.i.posthog.com` for a 200 first. Test
-traffic is excluded by the project's test-user filter, keyed on Device ID (=
-`openingbook:anon-id` in localStorage); add a new test browser's id there.
+play-through (what Practice opens, since `PLAY_THROUGH_ON` in
+`lib/playThroughSwitch.ts` was switched on) sends its own `playthrough_start`,
+`playthrough_step` (`{ stage }`, each step reached, so the last one shows where
+a learner stopped even when the tab closed), `playthrough_complete`
+(`{ moves }`, after the test step, once a session), `playthrough_more` (`{ n }`,
+extra puzzles), `playthrough_abandon` (`{ stage, of }`, `of` the line's length
+in plies) and `playthrough_next`, so `practice_*` keeps meaning "played the line
+once". Testing it on production: PostHog can take ~5 minutes to show events, so
+a missing event is not yet a lost one — check the browser's requests to
+`eu.i.posthog.com` for a 200 first. Test traffic is excluded by the project's
+test-user filter, keyed on Device ID (= `openingbook:anon-id` in localStorage);
+add a new test browser's id there.
 
 ## E2E specs
 

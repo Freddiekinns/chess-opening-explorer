@@ -1,0 +1,109 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-06",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/p1pppppp/1p6/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+      "name": "Owen Defence",
+      "eco": "B00",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Plan 4 (White plays a4 to restrict a ...b5 push) is doubtful: Black's pawn is on b6. Reviewer rejected a4-a5 against b6 as unconfirmed and then a version naming the b7-bishop before 2...Bb7; a third version (\"After 2...Bb7, hold the d4-e4 centre against the bishop's pressure, supporting it with Bd3, Nc3 or Nd2, and c3 or c4\") was accepted but exceeds the one-retry rule, so the old text stays. Spelling (centre) converted."
+    },
+    {
+      "fen": "rnbqkb1r/ppp2Npp/3p1n2/8/4P3/8/PPPP1PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Petrov's Defense: Cochrane Gambit",
+      "eco": "C42",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had White castling queenside to bring the h-rook down the f-file, which cannot happen; now 4...Kxf7 with d4, Nc3, f4 and e5 against the f6-knight. British spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Petrov's Defense: Modern Attack",
+      "eco": "C43",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": "Spelling only (centre, neutralise)."
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/3p1n2/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3",
+      "name": "Pirc Defense",
+      "eco": "B00",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": "Spelling only (Defence, centre)."
+    },
+    {
+      "fen": "rnbqkb1r/pp2pp1p/2pp1np1/8/3PP3/2N1B3/PPPQ1PPP/R3KBNR b KQkq - 1 5",
+      "name": "Pirc Defense: 150 Attack",
+      "eco": "B07",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": "Spelling only (Defence, centre)."
+    },
+    {
+      "fen": "rnb1k1nr/pp2ppbp/3p2p1/q1pP4/2P1P3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 6",
+      "name": "Pterodactyl Defense: Central, Benoni Quetzalcoatlus",
+      "eco": "B06",
+      "views": 1,
+      "people": 1,
+      "reason": "changed",
+      "verdict": "ok",
+      "notes": ""
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p3pn2/2p5/2BP4/2N1PN2/PP3PPP/R1BQ1RK1 b kq - 1 7",
+      "name": "QGA: Classical, 6...a6 7.Nc3",
+      "eco": "D27",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 called the c-file open; it is half-open (Black's c5-pawn). British spellings (favourable, centre, manoeuvring).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp3ppp/2n2n2/2bp4/8/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 10",
+      "name": "QGD Tarrasch: 9.dxc5 Bxc5",
+      "eco": "D34",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": "Spelling only (Defence)."
+    },
+    {
+      "fen": "r1bqrnk1/pp2bppp/2p2n2/3p2B1/3P4/2NBPN2/PPQ2PPP/1R3RK1 b - - 8 11",
+      "name": "QGD: Exchange, Main Line, 9.Nf3 Re8 10.O-O Nf8 11.Rab1",
+      "eco": "D36",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": "Spelling only (manoeuvring, defence, centre)."
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 0 3",
+      "name": "Queen's Gambit Declined, Queen's Knight Variation",
+      "eco": "D31",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave the minority attack without the cxd5 exd5 exchange it needs. British spellings.",
+      "severity": "minor"
+    }
+  ]
+}

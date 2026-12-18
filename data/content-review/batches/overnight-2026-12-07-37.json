@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-07",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pppppppp/5n2/8/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 1 2",
+      "name": "Bird Opening",
+      "eco": "A02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White using the open f-file (the f4-pawn is on it) and castling long; overview called 1...Nf6 the most common reply and said it prevents e4. Rewritten with the reversed Leningrad and b3/Bb2 set-ups and the Qe1-h4 kingside plan.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pppppppp/8/8/P7/8/1PPPPPPP/RNBQKBNR b KQkq - 0 1",
+      "name": "Ware Opening",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 began with an odd early Rb1; now b4, Bb2 and a4 supporting b5. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/8/4p3/2BNP3/8/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+      "name": "Italian Game: Blackburne-Kostić Gambit",
+      "eco": "C50",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said Black sacrifices a pawn after 4.Nxd4 exd4 (material is level) and Plan 1 had White playing d2-d4 onto Black's d4-pawn. Rewritten: a trap line (4.Nxe5? Qg5), with White better after 4.Nxd4 exd4 and c3 against the d4-pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/3P1N2/PPP2PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Sicilian: 2...Nc6 3.d3",
+      "eco": "B30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 was a generic both-sides line with no side prefix; now White's c3/d4 or Nbd2, Re1 and e5 options. Plan 1 wording (support, not control, e4).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2P1PN2/PP3PPP/RN1QKB1R w KQkq - 1 6",
+      "name": "Queen's Pawn: London",
+      "eco": "D02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were vague (...b5, a chain of moves written as a route); now ...Qb6 against b2, ...Bd6 against the f4-bishop, and White's Ne5 or h3/g4.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pp2pppp/2np4/1Bp5/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 4",
+      "name": "Sicilian: Moscow 3...Nc6",
+      "eco": "B51",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only: manoeuvring, utilise.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/3p1n2/8/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 3",
+      "name": "Old Indian: 3.Nf3",
+      "eco": "A53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 called ...b5 a minority attack; plans 3 and 4 were generic and now give Nc3/e4 or the fianchetto, and the dxe5 / d5 choice after ...e5. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp1ppppp/8/2p5/8/5NP1/PPPPPP1P/RNBQKB1R b KQkq - 0 2",
+      "name": "Reti: 1...c5",
+      "eco": "A04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were generic and had no side prefix; now the King's Indian Attack option and the Symmetrical English after c4. 0-0 written O-O; British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n1p3/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
+      "name": "Nimzowitsch Defence, 2...e6",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 fianchettoed ...b6/...Bb7 behind the c6-knight and plan 3 proposed an early d5 push; now ...f6 and ...Nge7-f5 against an e5 chain, and White's e5 or exchange on d5. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppnpppp/3p4/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3",
+      "name": "Rat Defense: Antal Defense",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only: Defence (in the opening name too), centre, manoeuvring.",
+      "severity": "format"
+    }
+  ]
+}

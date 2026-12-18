@@ -1,10 +1,7 @@
 /**
- * @fileoverview The play-through is behind a flag, and opens as a history entry.
- *
- * Without `?lab=playthrough` (and off a Vercel preview), Practice must stay the
- * old practice mode: that is what keeps openingbook.xyz unchanged until the
- * switch. With the flag, Practice opens the play-through, and the phone's Back
- * button closes it instead of leaving the page.
+ * @fileoverview The play-through is what Practice opens since its switch went
+ * on, and it opens as a history entry: the phone's Back button closes it
+ * instead of leaving the page.
  */
 
 import { render, screen, act } from '@testing-library/react';
@@ -79,11 +76,25 @@ describe('Practice and the play-through flag', () => {
     });
   });
 
-  test('without the flag, Practice is the old practice mode', async () => {
+  test('with the switch on, Practice opens the play-through without the flag', async () => {
     await renderPage('');
     await pressPractice();
-    expect(screen.queryByRole('region', { name: /Practise/ })).not.toBeInTheDocument();
-    expect(screen.getAllByRole('button', { name: 'Exit' }).length).toBeGreaterThan(0);
+    expect(screen.getByRole('region', { name: /Practise Italian Game/ })).toBeInTheDocument();
+  });
+
+  // Owner, 2026-12-12: on the first open after the page loads, the board blanked
+  // for ~300 ms. The lazy component suspended on its first render, though its
+  // chunk had already loaded, and its fallback was nothing.
+  // First of the tests that open it, so no earlier test has loaded it yet.
+  test('the first open swaps the board for practice in one render, never a blank', async () => {
+    await renderPage('?lab=playthrough');
+    await act(async () => {
+      await import('../../components/detail/PlayThrough');
+    });
+    act(() => {
+      screen.getAllByRole('button', { name: /Practice/ })[0].click();
+    });
+    expect(screen.getByRole('region', { name: /Practise Italian Game/ })).toBeInTheDocument();
   });
 
   test('with the flag, Practice opens the play-through and Back closes it on the page', async () => {
@@ -125,5 +136,24 @@ describe('Practice and the play-through flag', () => {
     expect(
       await screen.findByRole('button', { name: /Play as White instead/ })
     ).toBeInTheDocument();
+  });
+
+  // Owner feedback (#249, 2026-12-11): on desktop the page under the board
+  // steps aside while practising, as it already does on a phone.
+  test('the plans under the board step aside while practising, and come back after', async () => {
+    Object.assign(opening, { common_plans: ['Castle kingside'] });
+    try {
+      await renderPage('?lab=playthrough');
+      expect(screen.getByRole('heading', { name: 'Common plans' })).toBeInTheDocument();
+      await pressPractice();
+      await screen.findByRole('region', { name: /Practise Italian Game/ });
+      expect(screen.queryByRole('heading', { name: 'Common plans' })).not.toBeInTheDocument();
+      await act(async () => {
+        navigate(-1);
+      });
+      expect(screen.getByRole('heading', { name: 'Common plans' })).toBeInTheDocument();
+    } finally {
+      delete (opening as { common_plans?: string[] }).common_plans;
+    }
   });
 });

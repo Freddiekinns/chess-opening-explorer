@@ -139,4 +139,11 @@ describe('GET /api/openings/play-through/:fen', () => {
     expect(res.headers['cache-control']).toMatch(/s-maxage=86400/);
     expect(res.headers['cache-control']).toMatch(/stale-while-revalidate=604800/);
   });
+
+  // Code review of #263: with no max-age, every reopen of practice went back to
+  // the network for an answer that changes only with a deploy.
+  test('lets the browser keep it an hour', async () => {
+    const res = await get(FRENCH, '1400');
+    expect(res.headers['cache-control']).toMatch(/(^|[ ,])max-age=3600/);
+  });
 });

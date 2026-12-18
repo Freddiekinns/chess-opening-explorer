@@ -1,0 +1,145 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-06",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/pppppp1p/8/6p1/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 2",
+      "name": "Grob Opening: Double Grob, Coca-Cola Gambit",
+      "eco": "A00",
+      "views": 1,
+      "people": 1,
+      "reason": "changed",
+      "verdict": "ok",
+      "notes": ""
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/2p5/3p4/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 3",
+      "name": "Hillbilly Attack",
+      "eco": "B10",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had Black playing ...Nc6 with the c6-pawn still there; plans 1 and 3 kept pressure on f7 while the bishop is attacked and gave only Bb3. Now 3.exd5 cxd5 4.Bb5+ or Bb3, ...Nc6 after ...cxd5, and 3.Bb3 as the Schaeffer Gambit. British spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/2p5/3p4/4P3/1B6/PPPP1PPP/RNBQK1NR b KQkq - 1 3",
+      "name": "Hillbilly Attack, Schaeffer Gambit",
+      "eco": "B10",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "0-0 written for O-O; British spellings.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 1 2",
+      "name": "Indian Defense",
+      "eco": "A45",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": "Spelling only (Defence, centre)."
+    },
+    {
+      "fen": "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2",
+      "name": "Indian Defense: Normal Variation",
+      "eco": "A50",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": "Spelling only (Defence, centre)."
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n5/8/2Bpn3/2N2N2/PPP2PPP/R1BQ1RK1 b kq - 1 6",
+      "name": "Italian Game: Scotch Gambit, Nakhmanson Gambit",
+      "eco": "C56",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called the d-file open (Black's d7-pawn is there); now the main line 7.Bxf7+ Kxf7 8.Qd5+, Re1 and Bg5 on the open e-file. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/3p1np1/3Pp3/2P1P3/2N2N1P/PP3PP1/R1BQKB1R b KQ - 0 7",
+      "name": "King's Indian: 5.Nf3 O-O 6.h3 e5 7.d5",
+      "eco": "E90",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the line a hallmark of the Mar del Plata (that is 7.O-O Nc6 8.d5); plan 3 rerouted the c3-knight to d2, which it cannot reach; plan 2 suggested ...Nh7. Now h3 against ...Ng4/...Bg4 with g4 in reserve, ...Nh5/...Ne8/...Nd7 before ...f5, and Nf3-d2. British spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQ1RK1 w - - 2 8",
+      "name": "King's Indian: 7.O-O Nbd7",
+      "eco": "E94",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": "Spelling only (centre, neutralise)."
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+      "name": "Marshall Defence",
+      "eco": "D06",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave Black an isolated queen's pawn, which this line does not produce; now 3.cxd5 Nxd5 4.e4 Nf6 5.Nc3 (or 4.Nf3) and a broad centre.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/ppp1ppbp/3p2p1/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Modern Defense: Standard Defense",
+      "eco": "B06",
+      "views": 1,
+      "people": 1,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had the g7-bishop \"creating pins\" from the long diagonal; now pressure on d4 backed by ...c5 or ...e5 and ...Nc6. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/pb1p1ppp/1p2pn2/2p5/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 b kq - 1 6",
+      "name": "English: Symmetrical, Hedgehog System",
+      "eco": "A30",
+      "views": 0,
+      "people": 1,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Follow-up to batch 2026-12-06-1: plan 1 wrote ...cxd4 before the d4 it answers, which the parser drew as impossible; reworded.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/4pn2/8/3P4/3B1N2/PPP2PPP/R1BQK2R b KQkq - 1 7",
+      "name": "French: Rubinstein, 7.Bd3",
+      "eco": "C10",
+      "views": 0,
+      "people": 1,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Follow-up to batch 2026-12-06-1: dxc5 in plan 1 reworded as \"taking on c5\" for the parser.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnb1k1nr/ppq2ppp/4p3/2ppP3/3P2Q1/P1P5/2P2PPP/R1B1KBNR b KQkq - 2 7",
+      "name": "French: Winawer, 6...Qc7 7.Qg4",
+      "eco": "C18",
+      "views": 0,
+      "people": 1,
+      "reason": "plan-check",
+      "verdict": "fixed",
+      "notes": "Follow-up to batch 2026-12-06-1: \"...Rg8 after Qxg7\" reworded as \"once White has taken on g7\" for the parser.",
+      "severity": "format"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-07",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N1P3/PP3PPP/R1BQKBNR b KQkq - 0 4",
+      "name": "QGD: 3.Nc3 Nf6 4.e3",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave the Exchange Variation's minority attack in a line with no exchange on d5; plan 4 implied the isolated d-pawn after ...cxd4 would be Black's (it is White's). Now Nf3, Bd3, O-O and e4. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pppppp1p/8/6p1/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "name": "Borg Defense",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans did not say that 2.d4 lets the c1-bishop win the loose g5-pawn; now explicit for both sides. British spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppppp/2n5/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq - 2 3",
+      "name": "English Opening: Symmetrical Variation, Two Knights Variation",
+      "eco": "A35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had both sides fighting for the c-file, which the c4 and c5 pawns close; plan 4 was generic. Now the Rb1/a3/b4 expansion and the mirrored fianchetto. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2p2n2/nB1Pp1N1/8/8/PPPP1PPP/RNBQK2R w KQkq - 0 7",
+      "name": "Two Knights: Morphy, Polerio, 6...c6",
+      "eco": "C58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called the b-file open (half-open after ...bxc6) and lacked ...e4; made concrete. British spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/3p4/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR b KQkq - 1 3",
+      "name": "Vienna: 2...d6 3.Bc4",
+      "eco": "C25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had Nf3 supporting f2-f4 (it blocks the f-pawn); plan 3 made concrete with ...Be6 and ...c6/...d5. British spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/4pn2/8/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq - 0 3",
+      "name": "English Opening: Anglo-Indian Defense, Hedgehog System",
+      "eco": "A17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Hedgehog set-up lacked ...c5 and ...a6 and its breaks. British spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPPN1PPP/R1BQKBNR b KQkq - 1 3",
+      "name": "Caro-Kann Defense: Modern Variation",
+      "eco": "B12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said 3.Nd2 prepares to recapture on d4 with the knight; plans offered an f2-f4-f5 attack and ...a5/...b5 counterplay. Rewritten around 3...dxe4 4.Nxe4 and the main Bf5 and Nd7 lines. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/3p4/2p5/4PP2/8/PPPP2PP/RNBQKBNR w KQkq - 0 3",
+      "name": "Sicilian: Grand Prix, 2...d6",
+      "eco": "B21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "British spelling only.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2P2n2/nB2p1N1/8/8/PPPP1PPP/RNBQK2R b KQkq - 0 7",
+      "name": "Two Knights Defence",
+      "eco": "C58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 aimed Black at a bishop on c4 and knight on f3 (they are on b5 and g5); plan 4 had White castling queenside after a3; plan 1 called the b- and c-files open. Rewritten around 7...bxc6 8.Be2 h6 9.Nf3 e4 10.Ne5. British spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1kb1r/ppp1pppp/5n2/q7/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 5",
+      "name": "Scandinavian Defense: Main Line, Mieses Variation",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans had a4 against the queen and the c3-knight rerouting to break the pin; now Bd2, Bc4, the Caro-Kann-like ...c6/...Bf5/...e6 set-up and the queen's c7 retreat. Castling written 0-0. British spelling.",
+      "severity": "minor"
+    }
+  ]
+}

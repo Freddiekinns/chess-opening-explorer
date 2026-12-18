@@ -44,6 +44,7 @@ import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
+import { LineDepth } from '../components/detail/LineDepth';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that
 // never practises doesn't pay for it; with the flag on, the page fetches it
@@ -157,6 +158,11 @@ const OpeningDetailPage: React.FC = () => {
         .then((c) => setPlayThrough(() => c))
         .catch(() => setPlayThroughFailed(true));
   }, [labPlayThrough, PlayThrough, playThroughFailed]);
+  // How deep to learn this line at your level (experiment, idea 12): ?lab=depth,
+  // and on Vercel previews for the same reason as the play-through.
+  const labDepth =
+    new URLSearchParams(location.search).get('lab') === 'depth' ||
+    window.location.hostname.endsWith('.vercel.app');
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -634,6 +640,19 @@ const OpeningDetailPage: React.FC = () => {
     trackEvent('practice_start');
     startPractice();
   }, [startPractice, labPlayThrough, playThroughFailed, openPlayThrough]);
+
+  // Above the stats: under the board on a phone, atop the right column on desktop.
+  const depthCard =
+    labDepth && !playingThrough && !practiceMode && opening ? (
+      <LineDepth
+        key={opening.fen}
+        moves={getMovesList()}
+        name={opening.name}
+        family={opening.family_id}
+        band={myLevel}
+        tree={treeData}
+      />
+    ) : null;
 
   const exitPractice = useCallback(() => {
     if (autoPlayTimeoutRef.current) {
@@ -1591,6 +1610,8 @@ const OpeningDetailPage: React.FC = () => {
                 videos: Overview read as part of the practice, and Common plans'
                 diagram put a second board under the practice board (design
                 pass, round 2 night 1). */}
+            {isMobile && depthCard}
+
             {opening?.eco && !playingThrough && (
               <div className={styles.mobileSection}>
                 <h2 className={styles.mobileSectionHeading}>Overview</h2>
@@ -1683,6 +1704,7 @@ const OpeningDetailPage: React.FC = () => {
             {/* While practising, the steps take this column: the explorer below
                 would describe the page's position, not the one on the board. */}
             <div ref={setPracticeSlot} />
+            {!isMobile && depthCard}
             {!playingThrough && (
               <>
                 {/* Overview — about this opening */}

@@ -3,6 +3,23 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 9 — 2026-12-18 — weekly report; #278 brought up to date with `main`; #284 reviewed
+Tag: deliver
+Plan: no owner word since night 7 (#249, #276–#278, #284: only bots and
+runs). Friday's run, so the weekly report, critic first. Deliver: merge
+`main` into #278 (the brief's step 3), and give #284 its code review so the
+report can say whether it is ready.
+Would change my mind: #278's merge breaking tests in ways that need a
+redesign. That would mean killing it, not patching.
+Did:
+- **#278:** merged `main`. One conflict in `OpeningDetailPage.tsx`: kept
+  main's play-through loader (with its failure fallback) and the depth
+  import and flag. Haiku verifier: `build` passes; `test:all` passes
+  1,285 of 1,285, and the sqlite3 suite doesn't load (`--ignore-scripts`,
+  as expected). Pushed `9e76fbe7`.
+- **Play-through, 12-15 to 12-18** (`skills/analytics`): 7 people started,
+  4 finished.
+
 ## Night 8 — 2026-12-17 — about 19 in 20 people come once; ideas that wait for a return visit killed
 Tag: explore
 Plan: no owner word since night 7 (#249, #276–#278, #284: only bots). The

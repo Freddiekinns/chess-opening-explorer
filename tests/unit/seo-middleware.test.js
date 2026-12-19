@@ -346,6 +346,17 @@ describe('SEO middleware — shard failure must fail open', () => {
     expect(html).not.toContain('Opening not found');
   });
 
+  // The FEN is known even when its shard is not: a degraded page must not
+  // become the slash-separated address's own canonical either.
+  it('canonicalises a slash-separated FEN to the encoded URL when the shard is down', async () => {
+    failShardWith(() => new Response('', { status: 500 }));
+    const html = await (await get(`/opening/${AMAR_FEN.replace(/ /g, '%20')}`)).text();
+    const canonical = html.match(/<link rel="canonical" href="([^"]*)"/)[1];
+
+    expect(shardRequests).toBeGreaterThan(0);
+    expect(canonical).toBe(`https://openingbook.xyz${openingUrl(AMAR_FEN)}`);
+  });
+
   it('holds a degraded response for a minute, not a day', async () => {
     failShardWith(() => new Response('', { status: 500 }));
     const res = await get(openingUrl(AMAR_FEN));

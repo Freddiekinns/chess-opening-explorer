@@ -3,6 +3,44 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 10 — 2026-12-19 — flaky play-through test fixed (#285); #277 up to date and out of draft
+Tag: deliver
+Plan: no owner word since night 9 (#249, #276–#278, #284: only bots and
+runs). Night 9's brief called the next run "Monday", but this is the week's
+fifth run night (Friday night, Saturday 01:00 UTC). Night 9 posted the weekly
+report a night early, so it isn't posted again. The week has explore 2 and
+deliver 2, so tonight is deliver: the brief's step 2.
+Would change my mind: the flake turning out to be in production code, not
+in the test.
+Did:
+- **#285** (base `main`): the "with the switch on…" test now waits with
+  `findByRole` for the lazy play-through. Run with `practice-mode` and
+  `PlansDiagram` in the same process, the old test failed 4 of 4 and the new
+  one passed 7 of 7. Test only. CI green.
+- **#277:** merged `main` (`565154f3`, no conflicts; base was already
+  `main`). Web 944/944. Backend 1,285/1,285, and the sqlite3 suite didn't load
+  (`--ignore-scripts`), as expected. `build` and `format:check` pass (Haiku
+  verifier). The play-through renders its own board, so `inert` doesn't touch
+  it. Re-measured on the Scotch: 113 tab stops down to 49 at 1280×800, and 99
+  down to 35 at 390×844. Practice takes 9 Tab presses instead of 41 (6 instead
+  of 38 on a phone), and Enter on Practice opens the play-through. "Before"
+  means `inert` removed in the browser. CI green, PR body updated, out of
+  draft.
+Killed / promoted: none.
+Decided: #277 left draft without a fresh code review. The merge changed
+nothing in its diff, and the review from the night it was built still holds.
+Asked / told the owner: [7858093931](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7858093931),
+two PRs ready to merge, and the arrow-drawing trade-off.
+Next: after #285 merges, merge `main` into #284 and take it out of draft
+when CI is green. Read the owner's answers to the report. Next week's
+explore nights: idea 25.
+Stopped because: tonight's deliver items are done. #284 waits on #285, and
+#276 on the owner's phone test, so no new build is allowed.
+Installed in the container: nothing committed (npm ci --ignore-scripts in two
+worktrees; `../flaky`, `../tabs`).
+Cost: 01:00–~01:35 UTC, main calls ~30; subagents 1 (~17 k tokens, Haiku
+verifier); builds 3 (#285, #277, state branch).
+
 ## Night 9 — 2026-12-18 — weekly report; #278 brought up to date with `main`; #284 reviewed
 Tag: deliver
 Plan: no owner word since night 7 (#249, #276–#278, #284: only bots and

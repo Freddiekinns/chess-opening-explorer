@@ -10,37 +10,37 @@ and switched the play-through on, keeping Watch
 Weekly report for 12-14 posted
 ([7826533477](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7826533477)).
 
-Worktrees: `git worktree add ../x origin/<branch>`, then `npm ci
---ignore-scripts` (sqlite3's suite then won't load; that's expected). `build`
-may rewrite `api/data/family-coverage-report.json`: restore it, never commit
-it. Runs can't re-run CI (`rerun-failed-jobs` is 403).
+Worktrees: `git worktree add ../x origin/<branch>`, `npm ci --ignore-scripts`
+(sqlite3's suite won't load; expected). Restore `api/data/family-coverage-report.json`
+if `build` rewrites it. Runs can't re-run CI (403).
 
-## First move (next run, Monday, the week's first: read `operating.md` in full)
+## First move (next run: Tuesday 01:00 UTC, the week's first; read `operating.md` in full)
 
-1. Read #249, #276, #278 and #284 for the owner's answers to the report:
-   the phone test of #276, and #284 now or later. Owner changes come first.
-2. Deliver: fix the flaky `detail-play-through.test.tsx` "with the switch
-   on…" test on its own small PR (it presses Practice before the lazy chunk
-   is sure to have loaded; await it, as the next test does). Then refresh
-   #277: merge `main`, let CI run, re-measure tab stops, set out the `inert`
-   trade-off.
+1. Read #249, #276, #277, #278, #284 and #285 for the owner's word: the
+   report's asks (#276 phone test, #284 now or later) and night 10's message.
+   Owner changes come first.
+2. If #285 is merged: merge `main` into #284; take it out of draft once CI is
+   green.
 3. If the owner passed #276: it becomes the build; kill or park #278.
-4. Explore next: idea 25 (end screen + idea 10's `.ics` reminder).
+4. Explore: idea 25 (end screen + idea 10's `.ics` reminder).
 
 ## Phase 2 in flight
 - Production build (0 of 1): none.
 - [#284](https://github.com/Freddiekinns/chess-opening-explorer/pull/284)
   (draft, base `main`): engine verdicts, 699 positions, 89 KB. Code review
-  clean; nits fixed `b7d98392`. CI: only the flaky frontend test failed.
-  Leave draft once CI is green. Root `AGENTS.md` "four data pipelines" is
+  clean; nits fixed `b7d98392`. CI: only the flaky test (#285) failed.
+  After #285 merges: merge `main`, then leave draft. Root `AGENTS.md` "four data pipelines" is
   the owner's line to change.
 - Prototypes: 2 of 2 (full).
   - [#276](https://github.com/Freddiekinns/chess-opening-explorer/pull/276)
     (idea 9, `?lab=guess`): contains #284; up to date with `main`.
   - [#278](https://github.com/Freddiekinns/chess-opening-explorer/pull/278)
     (idea 12, `?lab=depth`): merged `main` 12-18, CI green.
-- Fix: [#277](https://github.com/Freddiekinns/chess-opening-explorer/pull/277)
-  (draft): 321 behind `main`, CI never ran. Needs the refresh above.
+- Ready for the owner, CI green:
+  [#277](https://github.com/Freddiekinns/chess-opening-explorer/pull/277)
+  (static boards out of the tab order; up to date 12-19) and
+  [#285](https://github.com/Freddiekinns/chess-opening-explorer/pull/285)
+  (flaky play-through test, test only).
 
 ## Open with the owner
 - A phone test of #276 on the Scotch. Meanwhile no new build.
@@ -49,13 +49,13 @@ it. Runs can't re-run CI (`rerun-failed-jobs` is 403).
   cloud).
 
 ## Counters
-- Week of 2026-12-14: explore 2, deliver 2 (closed). Report posted.
-- Phase 2 nights: 9 of 20.
+- Week of 2026-12-14: explore 2, deliver 3 (closed). Report posted night 9.
+- Phase 2 nights: 10 of 20.
 - Asks: 4. Built: 3 (`skills/learner-walk`, `skills/analytics`,
   `tools/engine-verdicts`). Reused: critic 6, tester 2, reviewer 4,
   analytics 3.
 
 ## Last result
-2026-12-18 night 9 (deliver): weekly report out, after the critic took two
-drafts out of "Ready". #278 merged `main`, green. #284 reviewed clean, nits
-fixed; a flaky play-through test on `main` turned its CI red.
+2026-12-19 night 10 (deliver): #285 fixes the flaky test (4 of 4 failures
+before, 7 of 7 passes after). #277 is up to date and out of draft: 9 Tab
+presses to Practice instead of 41. Both green; owner told in #249.

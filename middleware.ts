@@ -368,6 +368,11 @@ export default async function middleware(request: Request): Promise<Response> {
 
     try {
       fen = decodeURIComponent(fenEncoded);
+      // The canonical is the FEN encoded the way the sitemap and the links
+      // write it, not the request path: `%2F` and `/` are different paths
+      // that both decode to this FEN, and echoing the path made the
+      // slash-separated address a second self-canonical copy of every page.
+      canonicalUrl = buildSiteUrl(`/opening/${encodeURIComponent(fen)}`);
       result = await getSeoEntry(url.origin, fen);
     } catch {
       // Malformed percent-encoding: no position can exist at this URL.
@@ -391,12 +396,9 @@ export default async function middleware(request: Request): Promise<Response> {
       // Only a genuine duplicate gets a canonical: 271 URLs whose FEN differs
       // from another's in nothing but the move counters, so both address the
       // same board.
-      //
-      // Every other page canonicalises to its FEN encoded the way the sitemap
-      // and the links write it, not to the request path: `%2F` and `/` are
-      // different paths that both decode to this FEN, and echoing the path
-      // made the slash-separated address a second self-canonical copy.
-      canonicalUrl = buildSiteUrl(`/opening/${encodeURIComponent(canonical || fen)}`);
+      if (canonical) {
+        canonicalUrl = buildSiteUrl(`/opening/${encodeURIComponent(canonical)}`);
+      }
 
       body = buildOpeningBody(entry, name, eco);
       jsonLd = buildOpeningJsonLd(name, description, canonicalUrl);

@@ -71,6 +71,19 @@ putting them back. The moving parts are `middleware.ts` (repo root),
   middleware knows which page owns a shared opening name, so a second
   self-canonical would contradict it on 1,677 pages.
 
+  **The title follows the same rule, through `buildOpeningTitle`.** React puts
+  its `<title>` ahead of the middleware's, so the page's is the one the rendered
+  DOM reads. Until 2026-12-19 the page left out the move list the middleware
+  adds to shared names, and 1,853 pages rendered a title another page also had.
+  The page payload's `shares_name` comes from `services/shared-names.js`, the
+  rule `generate-seo-lookup.js` uses; `page-shares-name.test.js` checks the two
+  flag the same rows.
+
+- **The canonical is the encoded FEN, never the request path.** `%2F` and `/`
+  are different paths that decode to the same FEN, and until 2026-12-19 every
+  opening also answered at the slash-separated address with a self-canonical of
+  its own.
+
 - **The `seo-lookup` shards and `middleware.ts` share a djb2 hash and a payload
   shape.** Change either and both must change together, plus the golden values
   in `seo-lookup-shards.test.js`. `seo-middleware.test.js` bundles the real

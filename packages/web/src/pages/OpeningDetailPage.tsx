@@ -40,7 +40,7 @@ import { StarButton } from '../components/shared/StarButton';
 import { StyleTags } from '../components/shared/StyleTags';
 import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
-import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
+import { buildOpeningDescription, buildOpeningTitle, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
@@ -98,6 +98,8 @@ type Opening = ChessOpening & {
   black_win_rate?: number;
   draw_rate?: number;
   style_profile?: StyleProfile | null;
+  // Another page has this name; the title names the line (see buildOpeningTitle).
+  shares_name?: boolean;
 };
 
 // Aggregate endpoint: opening + stats + videos + courses + tree in one
@@ -1026,7 +1028,12 @@ const OpeningDetailPage: React.FC = () => {
   }
 
   const seoTitle = opening
-    ? `${opening.name}${opening.eco ? ` (${opening.eco})` : ''} — ${SITE_NAME}`
+    ? buildOpeningTitle({
+        name: opening.name,
+        eco: opening.eco,
+        moves: opening.moves,
+        sharesName: opening.shares_name,
+      })
     : `Chess Opening — ${SITE_NAME}`;
   // Must match what middleware.ts already wrote into <head>: React 19 hoists
   // these tags beside the existing ones rather than replacing them, so a

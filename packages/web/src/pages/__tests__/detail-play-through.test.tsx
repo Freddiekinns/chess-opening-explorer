@@ -79,7 +79,10 @@ describe('Practice and the play-through flag', () => {
   test('with the switch on, Practice opens the play-through without the flag', async () => {
     await renderPage('');
     await pressPractice();
-    expect(screen.getByRole('region', { name: /Practise Italian Game/ })).toBeInTheDocument();
+    // The lazy chunk may not have loaded by the click, so wait for the region.
+    expect(
+      await screen.findByRole('region', { name: /Practise Italian Game/ })
+    ).toBeInTheDocument();
   });
 
   // Owner, 2026-12-12: on the first open after the page loads, the board blanked

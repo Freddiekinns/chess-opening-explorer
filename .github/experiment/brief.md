@@ -56,6 +56,5 @@ if `build` rewrites it. Runs can't re-run CI (403).
   analytics 3.
 
 ## Last result
-2026-12-19 night 10 (deliver): #285 fixes the flaky test (4 of 4 failures
-before, 7 of 7 passes after). #277 is up to date and out of draft: 9 Tab
-presses to Practice instead of 41. Both green; owner told in #249.
+Night 10 (12-19, deliver): #285 fixes the flaky test (failed 4/4 before, passed 7/7
+after); #277 out of draft, 9 Tabs to Practice, not 41. Both green; owner told.

@@ -1,13 +1,4 @@
-import React, {
-  useState,
-  useEffect,
-  useCallback,
-  useRef,
-  useMemo,
-  CSSProperties,
-  lazy,
-  Suspense,
-} from 'react';
+import React, { useState, useEffect, useCallback, useRef, useMemo, CSSProperties } from 'react';
 import { useParams, useLocation, useNavigate, Link } from 'react-router-dom';
 import { Chess, Move, Square } from 'chess.js';
 import { Chessboard } from 'react-chessboard';
@@ -52,12 +43,18 @@ import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
+import { prefetchTest, testLevel } from '../lib/playThroughTest';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that
 // never practises doesn't pay for it; with the flag on, the page fetches it
-// after render so Practice opens without a wait.
-const loadPlayThrough = () => import('../components/detail/PlayThrough');
-const PlayThrough = lazy(loadPlayThrough);
+// after render so Practice opens without a wait. Not React.lazy: a lazy
+// component suspends on its first render even with its chunk loaded, and the
+// board blanked for ~300 ms (owner, 2026-12-12). The page board stays until the
+// module is in hand, then practice replaces it in one render.
+type PlayThroughComponent = (typeof import('../components/detail/PlayThrough'))['default'];
+let loadedPlayThrough: PlayThroughComponent | null = null;
+const loadPlayThrough = () =>
+  import('../components/detail/PlayThrough').then((m) => (loadedPlayThrough = m.default));
 
 // Use ChessOpening type from shared
 type Opening = ChessOpening & {
@@ -148,9 +145,18 @@ const OpeningDetailPage: React.FC = () => {
     PLAY_THROUGH_ON ||
     new URLSearchParams(location.search).get('lab') === 'playthrough' ||
     window.location.hostname.endsWith('.vercel.app');
+  const [PlayThrough, setPlayThrough] = useState<PlayThroughComponent | null>(
+    () => loadedPlayThrough
+  );
+  // A chunk that never comes (an old tab asking for one a deploy replaced)
+  // leaves Practice as the old practice mode, not a page with nothing on it.
+  const [playThroughFailed, setPlayThroughFailed] = useState(false);
   useEffect(() => {
-    if (labPlayThrough) void loadPlayThrough();
-  }, [labPlayThrough]);
+    if (labPlayThrough && !PlayThrough && !playThroughFailed)
+      void loadPlayThrough()
+        .then((c) => setPlayThrough(() => c))
+        .catch(() => setPlayThroughFailed(true));
+  }, [labPlayThrough, PlayThrough, playThroughFailed]);
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -207,6 +213,12 @@ const OpeningDetailPage: React.FC = () => {
   // without waiting for an explicit level choice.
   const [myLevel, saveMyLevel] = useMyLevel();
   const band: BandId = myLevel ?? 'all';
+  // Practice's puzzles, fetched with the page so its Puzzles step shows as it
+  // opens (owner, 2026-12-13). Small and CDN-cached; only while practice is on.
+  const openingFen = opening?.fen;
+  useEffect(() => {
+    if (labPlayThrough && openingFen) prefetchTest(openingFen, testLevel(myLevel));
+  }, [labPlayThrough, openingFen, myLevel]);
   const setBand = useCallback(
     (next: BandId | null) => {
       if (next) saveMyLevel(next, 'detail');
@@ -579,7 +591,8 @@ const OpeningDetailPage: React.FC = () => {
       }
     : null;
 
-  const playingThrough = playThroughOpen && !!opening?.moves;
+  // Only once the chunk is in hand: until then the page keeps its content.
+  const playingThrough = playThroughOpen && !!opening?.moves && !!PlayThrough;
   // Closing gives keyboard focus back to the Practice button that opened it,
   // whichever layout's is showing (cold tester, round 2 night 1).
   const wasPlayingThrough = useRef(false);
@@ -591,15 +604,36 @@ const OpeningDetailPage: React.FC = () => {
     wasPlayingThrough.current = playingThrough;
   }, [playingThrough]);
 
+  // The finish's "Read the plans": close, then bring the plans into view once
+  // they are back on the page.
+  const toPlans = useRef(false);
+  const readPlans = useCallback(() => {
+    toPlans.current = true;
+    closePlayThrough();
+  }, [closePlayThrough]);
+  useEffect(() => {
+    if (playingThrough || !toPlans.current) return;
+    toPlans.current = false;
+    // A frame later: closing is a Back, and the browser's own scroll restore
+    // for it lands after this effect and would undo the scroll.
+    const frame = requestAnimationFrame(() => {
+      const plans = document.getElementById('common-plans');
+      plans?.scrollIntoView({ block: 'start' });
+      // Focus follows, so the next Tab starts in the plans, not back at Practice.
+      plans?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [playingThrough]);
+
   const handlePracticeClick = useCallback(() => {
-    if (labPlayThrough) {
+    if (labPlayThrough && !playThroughFailed) {
       trackEvent('playthrough_start');
       openPlayThrough();
       return;
     }
     trackEvent('practice_start');
     startPractice();
-  }, [startPractice, labPlayThrough, openPlayThrough]);
+  }, [startPractice, labPlayThrough, playThroughFailed, openPlayThrough]);
 
   const exitPractice = useCallback(() => {
     if (autoPlayTimeoutRef.current) {
@@ -1169,30 +1203,29 @@ const OpeningDetailPage: React.FC = () => {
         {/* Left Column - Position Explorer (45%) */}
         <div className="left-column position-explorer">
           {/* Practice takes the page's own board (experiment, Gate C). */}
-          {playingThrough ? (
-            <Suspense fallback={null}>
-              <PlayThrough
-                key={opening.fen}
-                name={opening.name}
-                family={opening.family_id}
-                fen={opening.fen}
-                moves={getMovesList()}
-                band={myLevel}
-                onBandChange={(next) => saveMyLevel(next, 'detail')}
-                onClose={closePlayThrough}
-                panelSlot={isMobile ? null : practiceSlot}
-                next={nextLine}
-                initialSide={
-                  locationState.playThroughSide === 'white' ||
-                  locationState.playThroughSide === 'black'
-                    ? locationState.playThroughSide
-                    : pickedSide?.fen === opening.fen
-                      ? pickedSide.side
-                      : undefined
-                }
-                onSideChange={(side) => setPickedSide({ fen: opening.fen, side })}
-              />
-            </Suspense>
+          {playingThrough && PlayThrough ? (
+            <PlayThrough
+              key={opening.fen}
+              name={opening.name}
+              family={opening.family_id}
+              fen={opening.fen}
+              moves={getMovesList()}
+              band={myLevel}
+              onBandChange={(next) => saveMyLevel(next, 'detail')}
+              onClose={closePlayThrough}
+              panelSlot={isMobile ? null : practiceSlot}
+              onPlans={commonPlans.length > 0 ? readPlans : undefined}
+              next={nextLine}
+              initialSide={
+                locationState.playThroughSide === 'white' ||
+                locationState.playThroughSide === 'black'
+                  ? locationState.playThroughSide
+                  : pickedSide?.fen === opening.fen
+                    ? pickedSide.side
+                    : undefined
+              }
+              onSideChange={(side) => setPickedSide({ fen: opening.fen, side })}
+            />
           ) : (
             /* Interactive Chessboard with immediate navigation */
             <div className={`chessboard-section ${styles.boardSectionCompact}`}>
@@ -1620,7 +1653,11 @@ const OpeningDetailPage: React.FC = () => {
             {!playingThrough && <MasterGamesCard fen={opening.fen} variant="accordion" />}
 
             {commonPlans.length > 0 && !playingThrough && (
-              <div className={styles.mobileSection}>
+              <div
+                className={`${styles.mobileSection} ${styles.plansAnchor}`}
+                id="common-plans"
+                tabIndex={-1}
+              >
                 <h2 className={styles.mobileSectionHeading}>Common plans</h2>
                 <PlansWithDiagram
                   fen={opening.fen}
@@ -1691,11 +1728,17 @@ const OpeningDetailPage: React.FC = () => {
 
       {/* Full-width sections below two-column layout (desktop only — the
           mobile stack renders plans + resources itself) */}
-      {!isMobile && (
+      {/* While practising, the page below steps aside on desktop as it does on a
+          phone, so the practice reads as a mode (owner feedback, #249). */}
+      {!isMobile && !playingThrough && (
         <div className={styles.fullWidthSections}>
           {/* Plans */}
           {commonPlans.length > 0 && (
-            <div className={styles.stackedSection}>
+            <div
+              className={`${styles.stackedSection} ${styles.plansAnchor}`}
+              id="common-plans"
+              tabIndex={-1}
+            >
               {/* The diagram stays beside the plans while they scroll, because
                   by now the main board is off screen (#228). */}
               <PlansWithDiagram

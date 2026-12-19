@@ -1,9 +1,10 @@
 import React from 'react';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { render, screen, fireEvent, act, cleanup } from '@testing-library/react';
+import { render, screen, fireEvent, act, cleanup, within } from '@testing-library/react';
 import { Chess } from 'chess.js';
 import type { BandId } from '../../../lib/lichessExplorer';
 import PlayThrough from '../PlayThrough';
+import { forgetTests, prefetchTest } from '../../../lib/playThroughTest';
 import { BLACK_FAMILIES } from '../blackFamilies';
 import { trackEvent } from '../../../lib/analytics';
 import { readFileSync } from 'fs';
@@ -168,7 +169,7 @@ async function mount(
 }
 
 async function watchToTheEnd() {
-  fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+  fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
   await tick(5000);
   if (screen.queryByRole('button', { name: 'Continue' })) {
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
@@ -181,24 +182,309 @@ async function watchToTheEnd() {
 // shrinks as the learner scrolls (287 to 333 px at 375x667, round 2 night 1).
 // svh is the small viewport, fixed while scrolling.
 describe('PlayThrough board size', () => {
-  it('sizes the board from a viewport unit that does not change on scroll', () => {
-    const css = readFileSync(resolve(__dirname, '../PlayThrough.module.css'), 'utf8');
-    const board = css.match(/\.board \{[^}]*\}/)![0];
-    expect(board).not.toMatch(/dvh/);
-    expect(board).toMatch(/svh/);
+  const css = readFileSync(resolve(__dirname, '../PlayThrough.module.css'), 'utf8');
+
+  // Owner, 2026-12-12, on a real phone: opening practice shrank the board. A
+  // phone's visible height with the browser's bars is short (390x664), so a
+  // cap of 100svh - 380px took the board from the page's 340 px to 284.
+  it('fills the column below 1024 px, as the page board does', () => {
+    const board = css.match(/^\.board \{[^}]*\}/m)![0];
+    expect(board).not.toMatch(/vh/);
+  });
+
+  it('caps the desktop board by a viewport unit that does not change on scroll', () => {
+    const desktop = css.match(/@media \(min-width: 1024px\) \{\s*\.board \{[^}]*\}/)![0];
+    expect(desktop).not.toMatch(/dvh/);
+    expect(desktop).toMatch(/svh/);
   });
 });
 
 describe('PlayThrough (experiment prototype)', () => {
   beforeEach(() => vi.useFakeTimers());
-  afterEach(() => vi.useRealTimers());
+  afterEach(() => {
+    vi.useRealTimers();
+    forgetTests();
+  });
+
+  // Code review of #263: opened with its page (the next line, a reload),
+  // practice asked for the test and the page's prefetch asked again.
+  it('asks once for the test when the page prefetches it after practice opens', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    await act(async () => prefetchTest(CARO_FEN, '1400'));
+    const calls = (global.fetch as unknown as ReturnType<typeof vi.fn>).mock.calls;
+    expect(calls.filter(([url]) => String(url).includes('/play-through/'))).toHaveLength(1);
+  });
+
+  // Owner, 2026-12-12: the board must stay where the page board was. On a phone
+  // (no bar slot) the steps above it pushed it 44 px down; below it, it stays.
+  // Owner, 2026-12-12, on a real phone: opening practice scrolled the title
+  // away, and every scroll since read as the page jumping. Practice never
+  // moves the page; the learner scrolls if they want to.
+  it('never scrolls the page, whatever the step', async () => {
+    const scrollBy = vi.spyOn(window, 'scrollBy').mockImplementation(() => {});
+    const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => {});
+    const rect = vi
+      .spyOn(HTMLElement.prototype, 'getBoundingClientRect') // setup.ts stubs it here
+      .mockReturnValue({ top: 300, bottom: 1200, height: 900 } as DOMRect);
+    try {
+      await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+      await watchToTheEnd();
+      fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+      await tick(1200);
+      expect(scrollBy).not.toHaveBeenCalled();
+      expect(scrollTo).not.toHaveBeenCalled();
+    } finally {
+      scrollBy.mockRestore();
+      scrollTo.mockRestore();
+      rect.mockRestore();
+    }
+  });
+
+  // Owner, 2026-12-12, on a real phone: with the board at full size, about 80 px
+  // is left under it (390x664). Each step's way on comes first, the detail after.
+  it("puts each step's way on before its detail, so a phone sees it under the board", async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    const follows = (a: Element, b: Element) =>
+      !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+    const play = screen.getByRole('button', { name: /Watch the line$/ });
+    expect(follows(play, screen.getByRole('button', { name: /Skip to playing it/ }))).toBe(true);
+    fireEvent.click(play);
+    await tick(5000);
+    const go = screen.getByRole('button', { name: 'Continue' });
+    expect(follows(go, screen.getByText('This line carries on with 2.d4.'))).toBe(true);
+    expect(follows(go, screen.getAllByText(/^\d+%$/)[0])).toBe(true);
+  });
+
+  // Review, 2026-12-13: at 375x667 the memory step's way on was cut in half and
+  // a surprise's Next sat wholly below the fold, under the level and the note.
+  it("puts the test's way on before the level and the note, as Watch does", async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', vi.fn());
+    const follows = (a: Element, b: Element) =>
+      !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    const test = screen.getByRole('button', { name: 'Test yourself →' });
+    expect(follows(test, screen.getByLabelText('Your level'))).toBe(true);
+    fireEvent.click(test);
+    await tick(1200);
+    drop('d7', 'd5');
+    const next = screen.getByRole('button', { name: '3 puzzles →' });
+    expect(follows(next, screen.getByText(/is the usual answer at your level/))).toBe(true);
+  });
+
+  // Owner, 2026-12-13: on a phone the Puzzles step came in late, after its own
+  // request on opening. The page fetches the test as it loads; practice uses it.
+  it('shows the Test step at once when the page fetched the test ahead', async () => {
+    try {
+      mockFetch(CARO);
+      prefetchTest(CARO_FEN, '1400');
+      await act(async () => {});
+      const bands = bandsFor(CARO);
+      global.fetch = vi.fn((url: string) =>
+        url.includes('line-bands')
+          ? Promise.resolve({ ok: true, json: () => Promise.resolve({ data: bands }) })
+          : new Promise(() => {})
+      ) as unknown as typeof fetch;
+      await act(async () => {
+        render(
+          <PlayThrough
+            name="Caro-Kann Defense: Advance Variation"
+            fen={CARO_FEN}
+            moves={CARO}
+            band="1400"
+            onClose={vi.fn()}
+          />
+        );
+      });
+      expect(screen.getByRole('button', { name: 'Test' })).toBeTruthy();
+    } finally {
+      forgetTests();
+    }
+  });
+
+  // Owner, 2026-12-13: on desktop, a wait before Watch's button appeared. The
+  // button needs nothing from the server; only the playback waits for the shares.
+  it("shows Watch's button at once, and holds the playback until the shares arrive", async () => {
+    global.fetch = vi.fn((url: string) =>
+      url.includes('line-bands')
+        ? new Promise(() => {})
+        : Promise.resolve({ ok: true, json: () => Promise.resolve(testFor(url)) })
+    ) as unknown as typeof fetch;
+    await act(async () => {
+      render(
+        <PlayThrough
+          name="Caro-Kann Defense: Advance Variation"
+          fen={CARO_FEN}
+          moves={CARO}
+          band="1400"
+          onClose={vi.fn()}
+        />
+      );
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Watch the line' }));
+    await tick(3000);
+    expect(screen.getByText('Starting…')).toBeTruthy();
+  });
+
+  // Owner, 2026-12-13: "Loading puzzles", not "the test"; and a way back to the
+  // page once the line is played from memory.
+  it('says puzzles are loading, and offers the way back, once the line is played', async () => {
+    const bands = bandsFor(CARO);
+    global.fetch = vi.fn((url: string) =>
+      url.includes('line-bands')
+        ? Promise.resolve({ ok: true, json: () => Promise.resolve({ data: bands }) })
+        : new Promise(() => {})
+    ) as unknown as typeof fetch;
+    const onClose = vi.fn();
+    await act(async () => {
+      render(
+        <PlayThrough
+          name="Caro-Kann Defense: Advance Variation"
+          fen={CARO_FEN}
+          moves={CARO}
+          band="1400"
+          onClose={onClose}
+        />
+      );
+    });
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    expect(screen.getByRole('button', { name: 'Loading puzzles…' })).toHaveProperty(
+      'disabled',
+      true
+    );
+    fireEvent.click(screen.getByRole('button', { name: 'Back to the page' }));
+    expect(onClose).toHaveBeenCalled();
+  });
+
+  // Owner, 2026-12-13: "Play the line" when you only watch it, and "It stops
+  // where your opponents often leave it" read as stray commentary.
+  it('names the Watch button for what it does, with no aside under it', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    expect(screen.getByRole('button', { name: 'Watch the line' })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /Play the line/ })).toBeNull();
+    expect(screen.queryByText(/often leave it/)).toBeNull();
+  });
+
+  // Owner, 2026-12-13: switching sides was only on Watch's first screen.
+  it('switches sides from memory, starting the step again as the other side', async () => {
+    const onSideChange = vi.fn();
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      onSideChange,
+    });
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Play as White instead' }));
+    await tick(600);
+    expect(onSideChange).toHaveBeenCalledWith('white');
+    expect(screen.getByText(/from memory/).textContent).toContain("Play White's moves");
+    expect(screen.getByText(/Move 1 of/)).toBeTruthy();
+  });
+
+  // Owner, 2026-12-13: no way to change level or side once in the test, and
+  // the puzzle's level went unsaid.
+  it('lets the learner change level and side in the test, and rates each puzzle', async () => {
+    const onBandChange = vi.fn();
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', onBandChange);
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
+    await tick(1200);
+    expect(screen.getByLabelText('Your level')).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Play as White instead' })).toBeTruthy();
+    drop('d7', 'd5');
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    await tick(300);
+    const p = PUZZLES[CARO_FEN].black[0];
+    expect(screen.getByText(new RegExp(`rated ${p.rating}`))).toBeTruthy();
+    fireEvent.change(screen.getByLabelText('Your level'), { target: { value: '1800' } });
+    expect(onBandChange).toHaveBeenCalledWith('1800');
+  });
+
+  // Code review of #263: a puzzle won by promoting to a knight took a queen
+  // as solved, then drew the knight on the board.
+  it('does not take a queen for a puzzle that promotes to a knight', async () => {
+    const PAGE_FEN = 'rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2';
+    PUZZLES[PAGE_FEN] = {
+      white: [
+        {
+          id: 'under',
+          fen: '7k/4P3/8/8/8/8/8/K7 b - - 0 50',
+          moves: ['h8g7', 'e7e8n'],
+          rating: 1500,
+        },
+      ],
+      black: [],
+    };
+    try {
+      await mount('Italian Game', PAGE_FEN, ['e4', 'e5']);
+      fireEvent.click(screen.getByRole('button', { name: 'Test' }));
+      await tick(1200);
+      expect(drop('e7', 'e8')).toBe(false);
+      expect(screen.queryByText('Solved!')).toBeNull();
+      expect(screen.getByText('Not quite. Have another go.')).toBeTruthy();
+      // Typed, the knight can still be played.
+      const field = screen.getByLabelText('Type your move');
+      fireEvent.change(field, { target: { value: 'e8=N' } });
+      fireEvent.submit(field.closest('form')!);
+      expect(screen.getByText('Solved!')).toBeTruthy();
+    } finally {
+      delete PUZZLES[PAGE_FEN];
+    }
+  });
+
+  // Owner, 2026-12-13: "Black is about to go wrong" in body text, then "Your
+  // move as White" bigger and bolder: one voice, one size.
+  it("sets a puzzle's first two lines in the same type", async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
+    await tick(1200);
+    drop('d7', 'd5');
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    const before = screen.getByText(/about to go wrong/);
+    const first = before.className;
+    expect(first).toMatch(/lead/);
+    // Owner, 2026-12-13: one line, then two, and the box jumped. Both prompts
+    // sit in a block that keeps two lines' room, without more copy.
+    expect(before.parentElement!.className).toMatch(/prompt/);
+    expect(before.parentElement!.textContent).toMatch(/about to go wrong…$/);
+    await tick(1200);
+    const yours = screen.getByText(/^Your move as/);
+    expect(yours.className).toBe(first);
+    expect(yours.parentElement!.className).toBe(before.parentElement!.className);
+  });
+
+  // Owner, 2026-12-12: "Part 1 (from move 1)" was a second, muddled counter.
+  it('shows no strip of parts in From memory', async () => {
+    const moves = ['e4', 'e5', 'Nf3', 'Nc6', 'Bc4', 'Bc5', 'c3', 'Nf6', 'd4', 'exd4'];
+    await mount('Italian Game: Center Attack', fensOf(moves)[10], moves);
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    expect(screen.queryByLabelText('Parts')).toBeNull();
+  });
+
+  it('puts the steps under the board on a phone, so the board does not move', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    const steps = screen.getByRole('list', { name: 'Steps' });
+    const board = screen.getByTestId('board');
+    expect(board.compareDocumentPosition(steps) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
 
   it('pauses where the opponents split, then shows what comes next at the end', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(5000);
-    expect(screen.getByText(/White has a real choice here/)).toBeTruthy();
+    expect(screen.getByText(/White's most popular moves/)).toBeTruthy();
     expect(screen.getByText('This line carries on with 2.d4.')).toBeTruthy();
     expect(screen.getByText('40%')).toBeTruthy(); // of all 10,000 games, not of the top moves
     expect(screen.getAllByText('White wins 48%')).toHaveLength(3);
@@ -209,27 +495,63 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(position).toBe(CARO_FEN);
   });
 
+  // Critique F1 (2026-12-12): Watch was a locked slideshow, about 12 s on a
+  // 13-ply line with no way to pause or skip.
+  it('skips to the next stop, then to the end, without waiting', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
+    await tick(100);
+    fireEvent.click(screen.getByRole('button', { name: 'Skip to the next stop' }));
+    await tick(100);
+    expect(screen.getByText(/White's most popular moves/)).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+    await tick(100);
+    fireEvent.click(screen.getByRole('button', { name: 'Skip to the end' }));
+    await tick(100);
+    expect(screen.getByText(/That's the line/)).toBeTruthy();
+  });
+
+  it('pauses the line, holds, and plays on', async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
+    await tick(1000); // 1.e4 played
+    fireEvent.click(screen.getByRole('button', { name: 'Pause' }));
+    expect(screen.getByText('Paused after 1.e4.')).toBeTruthy();
+    await tick(5000);
+    expect(screen.queryByText(/White's most popular moves/)).toBeNull();
+    expect(position).not.toBe(CARO_FEN);
+    fireEvent.click(screen.getByRole('button', { name: 'Play' }));
+    await tick(5000);
+    expect(screen.getByText(/White's most popular moves/)).toBeTruthy();
+  });
+
   it('plays the line from memory, naming the move after a second miss', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     await watchToTheEnd();
     fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     await tick(600); // White's 1.e4 plays itself
     expect(drop('e7', 'e5')).toBe(false);
-    expect(screen.getByText("e5 isn't this line. Have another go.")).toBeTruthy();
+    expect(screen.getByText("e5 isn't this line. Try again.")).toBeTruthy();
     expect(drop('e7', 'e6')).toBe(false);
-    expect(screen.getByText('The move here is 1...c6. Play it to carry on.')).toBeTruthy();
+    expect(screen.getByText("It's 1...c6. Play it to continue.")).toBeTruthy();
     expect(drop('c7', 'c6')).toBe(true);
     await tick(600);
     expect(drop('d7', 'd5')).toBe(true);
-    // A miss means the part again, from the start, until it is clean.
-    expect(screen.getByText("Once more from the start, until it's clean.")).toBeTruthy();
+    // A miss means the part again, from the start, until it is clean. The
+    // right move is acknowledged first, and stays green until the rewind
+    // (critique F2, 2026-12-12).
+    expect(screen.getByText("Right. Once more from the start, until it's clean.")).toBeTruthy();
+    await tick(600);
+    expect(squareStyles?.d5?.background).toContain('--color-annotation');
+    expect(squareStyles?.d7?.background).toContain('--color-annotation');
     await tick(1800);
     expect(drop('c7', 'c6')).toBe(true);
     await tick(600);
     expect(drop('d7', 'd5')).toBe(true);
     await tick(600);
     expect(screen.getByText('Done: the whole line from memory.')).toBeTruthy();
-    expect(screen.getByText(/1 part needed another go/)).toBeTruthy();
+    // A one-part line never showed parts, so the count is in goes (critique F12).
+    expect(screen.getByText(/It took 1 more go\./)).toBeTruthy();
   });
 
   it('repeats only the part with a miss, then plays the whole line once through', async () => {
@@ -255,7 +577,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('c2', 'c3')).toBe(true);
     await tick(600);
     expect(drop('d2', 'd4')).toBe(true);
-    expect(screen.getByText("Part 2 again, until it's clean.")).toBeTruthy();
+    expect(screen.getByText("Right. Once more from move 3, until it's clean.")).toBeTruthy();
     await tick(1800); // back to the position before 2...Nc6, which replays
     expect(position).toBe(fensOf(moves)[4]);
     for (const [f, t] of white.slice(2)) {
@@ -307,7 +629,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('c2', 'c3')).toBe(true);
     await tick(600);
     expect(drop('d2', 'd4')).toBe(true);
-    expect(screen.getByText("Part 2 again, until it's clean.")).toBeTruthy();
+    expect(screen.getByText("Right. Once more from move 3, until it's clean.")).toBeTruthy();
     await tick(1800);
     expect(position).toBe(fensOf(moves)[4]);
     for (const [f, t] of white.slice(2)) {
@@ -321,9 +643,7 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(drop(f, t)).toBe(true);
       await tick(600);
     }
-    expect(
-      screen.getByText('Done: the whole line clean, after going back over 1 slip.')
-    ).toBeTruthy();
+    expect(screen.getByText('Done: the whole line clean, after fixing 1 mistake.')).toBeTruthy();
   });
 
   it('says when a miss is a move many players at this level play', async () => {
@@ -335,25 +655,32 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('a2', 'a3')).toBe(false); // 2,000 of 10,000 games in the mock
     expect(
       screen.getByText(
-        "a3 is a real move here (20% of games at your level), but it's a different line. Have another go."
+        "a3 is played in 20% of games at your level, but it's another line. Try again."
       )
     ).toBeTruthy();
     expect(drop('h2', 'h3')).toBe(false);
-    expect(screen.getByText('The move here is 1.e4. Play it to carry on.')).toBeTruthy();
+    expect(screen.getByText("It's 1.e4. Play it to continue.")).toBeTruthy();
   });
 
-  it("fetches the learner's level's test, and offers the level to change", async () => {
+  // Owner, 2026-12-12: not asked up front, but changeable where the shares show.
+  it("fetches the learner's level's test, and offers the level where the moves are shown", async () => {
     const onBandChange = vi.fn();
-    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1800', onBandChange);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', onBandChange);
+    expect(screen.queryByLabelText('Your level')).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
+    await tick(5000);
+    expect(screen.getByText(/White's most popular moves/)).toBeTruthy();
     fireEvent.change(screen.getByLabelText('Your level'), { target: { value: 'u1400' } });
     expect(onBandChange).toHaveBeenCalledWith('u1400');
-    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+    await tick(5000);
+    expect(screen.getByLabelText('Your level')).toBeTruthy(); // and at the line's end
     fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     await tick(600);
     const urls = (global.fetch as unknown as { mock: { calls: string[][] } }).mock.calls.map(
       (c) => c[0]
     );
-    expect(urls).toContain(`/api/openings/play-through/${encodeURIComponent(CARO_FEN)}?level=1800`);
+    expect(urls).toContain(`/api/openings/play-through/${encodeURIComponent(CARO_FEN)}?level=1400`);
   });
 
   it('uses Intermediate puzzles and no surprises for All levels', async () => {
@@ -365,7 +692,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    expect(screen.getByRole('button', { name: 'Test yourself: 3 puzzles →' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Test yourself →' })).toBeTruthy();
   });
 
   it('ends at once through when the first pass is clean', async () => {
@@ -390,9 +717,11 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    fireEvent.click(screen.getByRole('button', { name: 'Test yourself: 1 surprise, 3 puzzles →' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself →' }));
     await tick(1200);
     expect(screen.getByText(/What if White plays 2.Nf3 instead of 2.d4\?/)).toBeTruthy();
+    // Review, 2026-12-13: "Sideline" for 3.e5 in 44% of games, more than the line's own move.
+    expect(screen.getByText('Surprise 1 of 1')).toBeTruthy();
     expect(position).toBe(fensOf(['e4', 'c6', 'Nf3'])[3]);
     expect(drop('g7', 'g6')).toBe(false);
     expect(
@@ -403,7 +732,7 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(drop('d7', 'd5')).toBe(true);
     expect(
       screen.getByText(
-        'Yes! 2...d5 is the usual answer at your level (60% of games), and the engine rates it sound.'
+        'Yes! 2...d5 is the usual answer at your level (60% of games), and the engine likes it too.'
       )
     ).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -418,7 +747,7 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(screen.getByText('Solved!')).toBeTruthy();
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(screen.getByText(/found 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
+    expect(screen.getByText(/answered 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
   });
 
   // Owner, #249 (2026-12-08): "where we correct the player and say move is x we
@@ -442,7 +771,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    fireEvent.click(screen.getByRole('button', { name: /Test yourself:/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself →' }));
     await tick(1200);
     drop('a7', 'a6');
     drop('a7', 'a5');
@@ -474,7 +803,7 @@ describe('PlayThrough (experiment prototype)', () => {
     extraBlack = more;
     try {
       await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-      fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Test' }));
       await tick(1200);
       drop('d7', 'd5'); // the surprise first
       fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -523,7 +852,7 @@ describe('PlayThrough (experiment prototype)', () => {
     const p = PUZZLES[CARO_FEN].black[0]; // two moves for the learner
     expect(p.moves.length).toBe(4);
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     drop('d7', 'd5');
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -566,7 +895,7 @@ describe('PlayThrough (experiment prototype)', () => {
       await tick(600);
       drop('d7', 'd5');
       await tick(600);
-      fireEvent.click(screen.getByRole('button', { name: /Test yourself:/ }));
+      fireEvent.click(screen.getByRole('button', { name: 'Test yourself →' }));
       await tick(1200);
       drop('d7', 'd5');
       fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -609,7 +938,7 @@ describe('PlayThrough (experiment prototype)', () => {
   // and keyboard focus fell to the body every time.
   it('keeps keyboard focus in the steps when the button pressed goes away', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    const play = screen.getByRole('button', { name: /Play the line/ });
+    const play = screen.getByRole('button', { name: /Watch the line$/ });
     play.focus();
     fireEvent.click(play);
     await tick(300);
@@ -622,7 +951,7 @@ describe('PlayThrough (experiment prototype)', () => {
   it('says a puzzle move was right before asking for the next one', async () => {
     const p = PUZZLES[CARO_FEN].black[0]; // two moves for the learner
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     drop('d7', 'd5');
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -643,10 +972,13 @@ describe('PlayThrough (experiment prototype)', () => {
     const box = screen.getByLabelText('Type your move');
     fireEvent.change(box, { target: { value: 'e5' } });
     fireEvent.submit(box);
-    expect(screen.getByText("e5 isn't this line. Have another go.")).toBeTruthy();
+    expect(screen.getByText("e5 isn't this line. Try again.")).toBeTruthy();
     fireEvent.change(box, { target: { value: 'Ke2' } });
     fireEvent.submit(box);
-    expect(screen.getByText(/Ke2 isn't a legal move here/)).toBeTruthy();
+    // The example is a move Black can play here, not White's Nf3 (critique F17).
+    expect(
+      screen.getByText(/Ke2 isn't a legal move here\. Try again, for example N[acfh]6\./)
+    ).toBeTruthy();
     fireEvent.change(box, { target: { value: 'c6' } });
     fireEvent.submit(box);
     await tick(600);
@@ -658,7 +990,7 @@ describe('PlayThrough (experiment prototype)', () => {
   // learner who had clicked away (focus on the body) was pulled back each tick.
   it('leaves focus alone when the learner has moved it off the practice', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     (document.activeElement as HTMLElement | null)?.blur();
     expect(document.activeElement).toBe(document.body);
     await tick(1800);
@@ -670,7 +1002,7 @@ describe('PlayThrough (experiment prototype)', () => {
     extraBlack = PUZZLES[CARO_FEN].black.slice(0, 1).map((p) => ({ ...p, id: 'extra' }));
     try {
       await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-      fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Test' }));
       await tick(1200);
       drop('d7', 'd5');
       fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -701,14 +1033,15 @@ describe('PlayThrough (experiment prototype)', () => {
     const box = screen.getByLabelText('Type your move');
     fireEvent.change(box, { target: { value: 'nf6' } });
     fireEvent.submit(box);
-    expect(screen.getByText("Nf6 isn't this line. Have another go.")).toBeTruthy();
+    expect(screen.getByText("Nf6 isn't this line. Try again.")).toBeTruthy();
   });
 
   it('ends at memory when no puzzles fit the line', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();
     moves.forEach((m) => g.move(m));
-    await mount('Caro-Kann Defense: Main Line', g.fen(), moves);
+    const onClose = vi.fn();
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, { onClose });
     await watchToTheEnd();
     fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
     await tick(600);
@@ -716,9 +1049,9 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
-    expect(screen.getByText(/You played it from memory\./)).toBeTruthy();
-    expect(screen.getByText(/We don't have a good test for this line/)).toBeTruthy();
+    // Owner, 2026-12-13: a way back to the page once the line is played.
+    fireEvent.click(screen.getByRole('button', { name: 'Back to the page' }));
+    expect(onClose).toHaveBeenCalled();
   });
 
   // Cold tester, round 2 night 1: the memory step never said how to move.
@@ -727,10 +1060,30 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount("King's Knight Opening", fensOf(moves)[3], moves);
     await watchToTheEnd();
     fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
-    expect(screen.getByText(/Tap or drag a piece, or type the move\./)).toBeTruthy();
+    expect(screen.getByText(/Tap or drag a piece, or press Tab to type the move\./)).toBeTruthy();
     drop('e2', 'e4');
     await tick(600);
     expect(screen.queryByText(/Tap or drag a piece/)).toBeNull();
+  });
+
+  // Review, 2026-12-13: a phone has no Tab key to press.
+  it('leaves the Tab key out of how to move on a touch screen', async () => {
+    vi.stubGlobal('matchMedia', (query: string) => ({
+      matches: query === '(pointer: coarse)',
+      media: query,
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    }));
+    try {
+      const moves = ['e4', 'e5', 'Nf3'];
+      await mount("King's Knight Opening", fensOf(moves)[3], moves);
+      await watchToTheEnd();
+      fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+      expect(screen.getByText(/Tap or drag a piece\./)).toBeTruthy();
+      expect(screen.queryByText(/press Tab/)).toBeNull();
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 
   // Cold tester, round 2 night 1: "You learned the line" is a big claim after
@@ -753,7 +1106,7 @@ describe('PlayThrough (experiment prototype)', () => {
 
   // Cold tester, round 2 night 1: beside Finish, with no test to change, the
   // level picker has nothing to act on.
-  it('shows no level picker beside Finish when the line has no test', async () => {
+  it('shows no level picker beside the way back when the line has no puzzles', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();
     moves.forEach((m) => g.move(m));
@@ -765,7 +1118,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await tick(600);
     drop('d7', 'd5');
     await tick(600);
-    expect(screen.getByRole('button', { name: 'Finish' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Back to the page' })).toBeTruthy();
     expect(screen.queryByLabelText('Your level')).toBeNull();
   });
 
@@ -777,7 +1130,7 @@ describe('PlayThrough (experiment prototype)', () => {
   ])('picks the side from the name: %s → %s', async (name, side) => {
     const moves = ['e4', 'e5', 'Nf3'];
     await mount(name, fensOf(moves)[3], moves);
-    expect(screen.getByText(/play the line through as/).textContent).toContain(side);
+    expect(screen.getByText(/Watch the line as/).textContent).toContain(side);
   });
 
   it('shows the line move at a pause even when it is not in the top three', async () => {
@@ -815,7 +1168,7 @@ describe('PlayThrough (experiment prototype)', () => {
         />
       );
     });
-    fireEvent.click(screen.getByRole('button', { name: /Play the line/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
     await tick(3000);
     expect(screen.getByText('This line carries on with 2.h4.')).toBeTruthy();
     expect(screen.getByText('h4')).toBeTruthy();
@@ -825,9 +1178,9 @@ describe('PlayThrough (experiment prototype)', () => {
   it('plays White by default for a White opening, and can switch sides', async () => {
     const moves = ['e4', 'e5', 'Nf3'];
     await mount("King's Knight Opening", fensOf(moves)[3], moves);
-    expect(screen.getByText(/play the line through as/).textContent).toContain('White');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('White');
     fireEvent.click(screen.getByRole('button', { name: /Play as Black instead/ }));
-    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
   });
 
   // Owner, #249 (12-09): a rough rubric for the obvious ones. A name with no
@@ -837,7 +1190,7 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount('Sicilian: Sozin-Najdorf', fensOf(moves)[3], moves, '1400', undefined, {
       family: 'sicilian',
     });
-    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
   });
 
   it("keeps the name's own word over the family's side", async () => {
@@ -852,7 +1205,7 @@ describe('PlayThrough (experiment prototype)', () => {
         family: 'sicilian',
       }
     );
-    expect(screen.getByText(/play the line through as/).textContent).toContain('White');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('White');
   });
 
   // Owner, #249 (12-09 23:06): "Alapin is clearly an opening for white." White's
@@ -877,7 +1230,7 @@ describe('PlayThrough (experiment prototype)', () => {
   ])("plays White's systems against a Black family as White: %s → %s", async (name, side) => {
     const moves = ['e4', 'c5', 'c3'];
     await mount(name, fensOf(moves)[3], moves, '1400', undefined, { family: 'sicilian' });
-    expect(screen.getByText(/play the line through as/).textContent).toContain(side);
+    expect(screen.getByText(/Watch the line as/).textContent).toContain(side);
   });
 
   it("lists exactly the families that families.json marks as Black's", () => {
@@ -942,18 +1295,16 @@ describe('PlayThrough (experiment prototype)', () => {
 
   it('jumps straight to the test from the step list', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     expect(screen.getByText(/What if White plays 2.Nf3 instead of 2.d4\?/)).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Test yourself' }).getAttribute('aria-current')).toBe(
-      'step'
-    );
+    expect(screen.getByRole('button', { name: 'Test' }).getAttribute('aria-current')).toBe('step');
   });
 
   it('does not say the line was learned after a jump straight to the test', async () => {
     const puzzles = PUZZLES[CARO_FEN].black;
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
-    fireEvent.click(screen.getByRole('button', { name: 'Test yourself' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Test' }));
     await tick(1200);
     expect(drop('d7', 'd5')).toBe(true);
     fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
@@ -965,17 +1316,19 @@ describe('PlayThrough (experiment prototype)', () => {
       }
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(screen.getByText(/Found 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
+    expect(screen.getByText(/Answered 1 of 1 surprise, solved 3 of 3 puzzles/)).toBeTruthy();
     expect(screen.getByText('Test done.')).toBeTruthy();
     expect(screen.queryByText(/played it from memory/)).toBeNull();
   });
 
-  it('offers no test step for a line without one', async () => {
+  // Owner, 2026-12-13: a greyed-out step for a line with no puzzles read as odd.
+  it('leaves the Test step out for a line without puzzles', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();
     moves.forEach((m) => g.move(m));
     await mount('Caro-Kann Defense: Main Line', g.fen(), moves);
-    expect(screen.getByRole('button', { name: 'Test yourself' })).toHaveProperty('disabled', true);
+    expect(screen.queryByRole('button', { name: 'Test' })).toBeNull();
+    expect(screen.getByRole('list', { name: 'Steps' }).querySelectorAll('button')).toHaveLength(2);
   });
 
   it('puts the steps in the slot it is given, and hides the tab bar while open', async () => {
@@ -984,11 +1337,109 @@ describe('PlayThrough (experiment prototype)', () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
       panelSlot: slot,
     });
-    expect(slot.textContent).toContain('Play the line');
+    expect(slot.textContent).toContain('Watch the line');
     expect(document.body.hasAttribute('data-practising')).toBe(true);
     cleanup();
     expect(document.body.hasAttribute('data-practising')).toBe(false);
     slot.remove();
+  });
+
+  // Owner feedback (#249, 2026-12-11): practice is a mode with edges. One bar
+  // names it, the side and the steps, with a single way out.
+  // Owner, 2026-12-12: the bar over the style tags, with the × in its corner,
+  // read as odd beside a second box. One card heads itself instead.
+  it('heads its card with the mode, the side, the steps and one way out', async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      panelSlot: slot,
+    });
+    expect(slot.textContent).toContain('Practising as Black');
+    expect(within(slot).getByRole('button', { name: 'From memory' })).toBeTruthy();
+    expect(within(slot).getByRole('button', { name: 'Close practice' })).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: /Play as White instead/ }));
+    expect(slot.textContent).toContain('Practising as White');
+    cleanup();
+    slot.remove();
+  });
+
+  // Owner, 2026-12-12: the box beside the board stood mostly blank while the
+  // line played. The line fills it, and a stop opens under its move, as a
+  // note does in a book.
+  it('opens a stop under its move in the line', async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      panelSlot: slot,
+    });
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
+    await tick(5000);
+    const stop = within(slot).getByText(/White's most popular moves/);
+    const line = within(slot).getByRole('list', { name: 'The line' });
+    expect(
+      within(line)
+        .getAllByRole('listitem')
+        .map((li) => li.textContent)
+    ).toEqual(['1.e4', 'c6']);
+    expect(line.compareDocumentPosition(stop) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(slot.textContent).toContain('2.d4');
+    cleanup();
+    slot.remove();
+  });
+
+  it("lists the line's moves beside the steps, marking how far the learner is", async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      panelSlot: slot,
+    });
+    const line = within(slot).getByRole('list', { name: 'The line' });
+    const items = within(line).getAllByRole('listitem');
+    expect(items.map((li) => li.textContent)).toEqual(['1.e4', 'c6', '2.d4', 'd5', '3.e5']);
+    expect(items[0].getAttribute('aria-current')).toBe('true');
+    await watchToTheEnd();
+    const after = within(within(slot).getByRole('list', { name: 'The line' })).getAllByRole(
+      'listitem'
+    );
+    expect(after.every((li) => li.hasAttribute('data-done'))).toBe(true);
+    expect(after.some((li) => li.hasAttribute('aria-current'))).toBe(false);
+    cleanup();
+    slot.remove();
+  });
+
+  it("doesn't give From memory's answers away in the line's moves", async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      panelSlot: slot,
+    });
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    const items = within(within(slot).getByRole('list', { name: 'The line' })).getAllByRole(
+      'listitem'
+    );
+    // A scoresheet with blank slots: "2.…" would read as Black's second move.
+    expect(items.map((li) => li.textContent)).toEqual(['1.e4', '', '2.', '', '3.']);
+    cleanup();
+    slot.remove();
+  });
+
+  it('links back to the plans at the finish', async () => {
+    const onPlans = vi.fn();
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, { onPlans });
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Read the plans for this line' }));
+    expect(onPlans).toHaveBeenCalled();
   });
 
   it('lets a learner who knows the line skip Watch', async () => {
@@ -1018,6 +1469,51 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(onGo).toHaveBeenCalledWith('black');
   });
 
+  // Owner, 2026-12-13, overruling critique F19: after the puzzles, the main
+  // button took him into a new variation when he wanted the page back. Back to
+  // the page leads; the next line and drilling follow.
+  it('leads the finish with the way back to the page, the next line after it', async () => {
+    extraBlack = JSON.parse(
+      readFileSync(
+        resolve(__dirname, '../../../../../../api/data/play-through/puzzles-1800.json'),
+        'utf8'
+      )
+    )[CARO_FEN].black.slice(0, 2);
+    try {
+      await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, undefined, undefined, {
+        next: {
+          name: 'Caro-Kann Defense: Advance Variation, Short Variation',
+          move: '4.Nf3',
+          onGo: vi.fn(),
+        },
+      });
+      fireEvent.click(screen.getByRole('button', { name: 'Test' }));
+      await tick(1200);
+      drop('d7', 'd5');
+      fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+      for (let k = 0; k < 3; k++) {
+        await tick(900);
+        const p = PUZZLES[CARO_FEN].black[k];
+        for (let j = 1; j < p.moves.length; j += 2) {
+          drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+          await tick(600);
+        }
+        fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
+      }
+      const nextLine = screen.getByRole('button', { name: /Short Variation \(4\.Nf3\) →/ });
+      const drill = screen.getByRole('button', { name: '2 more puzzles →' });
+      const back = screen.getByRole('button', { name: 'Back to the page' });
+      expect(back.className).toMatch(/primary/);
+      expect(nextLine.className).not.toMatch(/primary/);
+      expect(drill.className).not.toMatch(/primary/);
+      expect(
+        back.compareDocumentPosition(nextLine) & Node.DOCUMENT_POSITION_FOLLOWING
+      ).toBeTruthy();
+    } finally {
+      extraBlack = [];
+    }
+  });
+
   it("names the next line's move once when the name already ends with it", async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();
@@ -1038,12 +1534,69 @@ describe('PlayThrough (experiment prototype)', () => {
     ).toBeTruthy();
   });
 
+  // Review, 2026-12-13: "French: Exchange, 4.Nf3 Nf6 (4...Nf6) →". A name ending
+  // in a move pair has the move without its number.
+  it("names the next line's move once when the name ends with its move pair", async () => {
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const g = new Chess();
+    moves.forEach((m) => g.move(m));
+    await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, {
+      next: { name: 'French: Exchange, 4.Nf3 Nf6', move: '4...Nf6', onGo: vi.fn() },
+    });
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+    expect(screen.getByRole('button', { name: 'French: Exchange, 4.Nf3 Nf6 →' })).toBeTruthy();
+  });
+
+  // Review, 2026-12-13: "Nice work." over "solved 0 of 3 puzzles".
+  it('praises the finish only when most of the test went right', async () => {
+    const puzzles = PUZZLES[CARO_FEN].black;
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    await watchToTheEnd();
+    fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself →' }));
+    await tick(1200);
+    drop('g7', 'g6');
+    drop('a7', 'a6'); // two misses: the surprise is answered for the learner
+    fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+    for (const p of puzzles) {
+      await tick(900);
+      // Two misses on the first move: solved with the hint, so not counted.
+      const g = new Chess(p.fen);
+      g.move({ from: p.moves[0].slice(0, 2), to: p.moves[0].slice(2, 4) });
+      const wrong = g
+        .moves({ verbose: true })
+        .find((m) => m.from + m.to !== p.moves[1].slice(0, 4) && !m.san.includes('#'))!;
+      drop(wrong.from, wrong.to);
+      drop(wrong.from, wrong.to);
+      for (let j = 1; j < p.moves.length; j += 2) {
+        drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+        await tick(600);
+      }
+      fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
+    }
+    expect(screen.getByText(/answered 0 of 1 surprise, solved 0 of 3 puzzles/)).toBeTruthy();
+    expect(screen.queryByText('Nice work.')).toBeNull();
+    expect(screen.getByText('Done.')).toBeTruthy();
+  });
+
   it('starts on the side carried over from the previous line', async () => {
     const moves = ['e4', 'e5', 'Nf3'];
     await mount('French: Exchange, 4.Nf3 Nf6', fensOf(moves)[3], moves, '1400', undefined, {
       initialSide: 'black',
     });
-    expect(screen.getByText(/play the line through as/).textContent).toContain('Black');
+    expect(screen.getByText(/Watch the line as/).textContent).toContain('Black');
   });
 
   it('does not refetch or restart Watch when the page re-renders with the same line', async () => {

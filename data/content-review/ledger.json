@@ -42280,5 +42280,65 @@
     "verdict": "fixed",
     "contentHash": "89dcf5247408f7e9",
     "notes": "Plan 1 had White castling long; in the 6.f4 line White usually castles short and attacks with the queen via e1 or f3. Spelling."
+  },
+  "rnbqk1nr/pp3ppp/4p3/b1ppP3/3P4/P1N5/1PP2PPP/R1BQKBNR w KQkq - 1 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "318a48c5eae83dea",
+    "notes": "Plan 3 said Qg4 breaks the pin, which it does not; now Qg4 against g7 and Bd2. Plans 1 and 4 now give the real 6.b4 cxd4 7.Nb5 or 7.Qg4 idea (plan 1 corrected once after a reviewer rejection). Spelling."
+  },
+  "rnbqkbnr/ppppp1pp/8/5p2/3P4/3Q4/PPP1PPPP/RNB1KBNR b KQkq - 1 2": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "a4f9f1663fcde4c1",
+    "notes": "Spelling only."
+  },
+  "r1bqk2r/pp1nbppp/2p1pn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 b kq - 4 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "4303c1a5b8003c8c",
+    "notes": "Plan 4 had the queen's knight going from d7 to f8 'via b8'; now ...Qc7 supporting ...e5 against Qc2 and e4. Plan 3 was generic; now Bxc4 and the retreat after ...b5. Spelling."
+  },
+  "rnbqkb1r/ppp2ppp/4pn2/6B1/2pP4/5N2/PP2PPPP/RN1QKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "cf59e85fd0e28270",
+    "notes": "Overview called 4...dxc4 the Vienna Variation, which has 4...Bb4+; now 'close to the Vienna'. Plan 2's holding the pawn with ...b5 replaced with ...c5 or ...Bb4+. Spelling."
+  },
+  "r3kbnr/pp1qpppp/2np4/2p5/4P3/2P2N2/PP1P1PPP/RNBQ1RK1 b kq - 0 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "6df5eebdcc326689",
+    "notes": "Overview spoke of a Maróczy Bind-like structure, which c3 and d4 do not give; plan 2's queenside 'minority attack' replaced with ...Nf6, ...g6 or ...e6, the exchange on d4 and ...d5 or ...e5. Spelling."
+  },
+  "rn1qk2r/pbp1bppp/1p2pn2/3p4/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w kq - 0 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "a1406431ed4d6649",
+    "notes": "Plan 2 proposed a minority attack with ...b5-b4, though Black's b-pawn is on b6; now ...O-O, ...Nbd7, ...c5 and ...Ne4. Plan 1 said cxd5 opens the c-file; it only half-opens it (fixed after a reviewer rejection). Spelling."
+  },
+  "r1bq1rk1/1p1pppbp/p1n2np1/8/2PN4/2N3P1/PP2PPBP/R1BQ1RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "91aa8dbe0e8d3c76",
+    "notes": "Overview and plan 2 had ...b5 challenging the d4-knight; ...b5 hits the c4-pawn. Spelling."
+  },
+  "rnbqkb1r/pp1p1ppp/4pn2/2pP4/2P5/6P1/PP2PP1P/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "7170db589796630d",
+    "notes": "Spelling only."
+  },
+  "rnbqk2r/ppp1p1bp/3p1np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "5952a97b543b1f88",
+    "notes": "Plan 3's ...h6 and ...g5 pawn storm replaced with the standard ...Qe8, ...e5 and ...f4; plan 2's d4-d5 now explained. Spelling."
+  },
+  "rnbqkb1r/pp1ppp1p/5p2/2p5/3P4/8/PPP1PPPP/RN1QKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "213a529d3018fa71",
+    "notes": "Overview and plan 2 called the g-file open; after gxf6 it is half-open. Plan 3 aimed at a d6-pawn 'if it appears' and plan 4 at ...Ke7; now 4.d5 Qb6 5.Qc1, ...f5 with ...Bh6, the isolated h-pawn and the king's safety. Spelling."
   }
 }

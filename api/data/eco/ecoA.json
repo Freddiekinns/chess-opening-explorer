@@ -19740,7 +19740,7 @@
     "name": "Reti: 1...f5 2.d3 Nf6",
     "scid": "A04",
     "analysis_json": {
-      "description": "This variation represents a strategic clash where Black's aggressive Dutch Defense setup is met by White's flexible and prophylactic response. White's d3 prepares to control the center with a future e4 push, often transposing into a King's Indian Attack, while aiming to exploit the long-term weaknesses created by Black's ...f5. This opening is ideal for patient, strategic players who enjoy system-based approaches and accumulating small advantages in complex positions.",
+      "description": "This variation represents a strategic clash where Black's aggressive Dutch Defence setup is met by White's flexible and prophylactic response. White's d3 prepares to control the centre with a future e4 push, often transposing into a King's Indian Attack, while aiming to exploit the long-term weaknesses created by Black's ...f5. This opening is ideal for patient, strategic players who enjoy system-based approaches and accumulating small advantages in complex positions.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -19780,10 +19780,10 @@
         "Flexible Development"
       ],
       "common_plans": [
-        "White: Complete a King's Indian Attack setup (g3, Bg2, 0-0) and push e4 to seize central control.",
+        "White: Complete a King's Indian Attack setup (g3, Bg2, O-O) and push e4 to seize central control.",
         "Black: Develop to support a kingside attack, often with ...g6 and ...Bg7, while fighting to control the e4-square.",
-        "White: Target the potential weaknesses around the Black king and the backward e-pawn.",
-        "Black: Create a space advantage on the kingside and challenge White's pieces."
+        "White: Prepare e4 with Nbd2 or Nc3; if Black takes on e4 and White recaptures with the d-pawn, White gains central space, and the a2-g8 diagonal opened by Black's ...f5 becomes a route towards the black king.",
+        "Black: Keep control of the e4-square with the f6-knight and the f5-pawn, and choose a set-up: ...g6 and ...Bg7 as in the Leningrad Dutch, or ...e6 and ...d5 for a Stonewall."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:06:48.476Z"
@@ -56056,7 +56056,7 @@
     "name": "English: Four Knights, 4.g3 Bb4",
     "scid": "A29",
     "analysis_json": {
-      "description": "The English Four Knights with 4.g3 Bb4 is a highly respected and strategically complex system. Black's signature move immediately pins the c3-knight, creating a dynamic struggle for central control and challenging White's fianchetto plans. The game revolves around nuanced positional themes, such as the bishop pair versus a compromised pawn structure, making it ideal for sophisticated players who enjoy a rich, strategic battle from the outset.",
+      "description": "The English Four Knights with 4.g3 Bb4 is a highly respected and strategically complex system. Black's bishop eyes the c3-knight, which guards e4 and d5, and the main line runs 5.Bg2 O-O 6.O-O e4, kicking the f3-knight, often followed by ...Bxc3. The game revolves around nuanced positional themes, such as White's bishop pair against Black's grip on e4 and White's doubled c-pawns, making it ideal for sophisticated players who enjoy a rich, strategic battle from the outset.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -56097,8 +56097,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete the fianchetto with Bg2, challenge the pinning bishop with Nd5 or a3, and leverage the long-term advantage of the bishop pair if Black exchanges on c3.",
-        "Black: Maintain pressure with the pin, prepare the ...d5 pawn break to contest the center, and decide whether to capture on c3 to inflict doubled pawns or retreat the bishop to maintain flexibility."
+        "White: Complete the fianchetto with Bg2 and castle; meet ...e4 by moving the f3-knight, usually Ng5, and undermining the e4-pawn with d3 or f3, and use the bishop pair if Black exchanges on c3. Nd5 is another way to challenge the bishop.",
+        "Black: Castle and push ...e4 to drive the f3-knight from the centre, then decide whether to capture on c3 to inflict doubled pawns and hold e4 with ...Re8, or keep the bishop for flexibility."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T10:24:53.531Z"
@@ -68774,7 +68774,7 @@
     "name": "English: Symmetrical, Keres-Parma System",
     "scid": "A36c",
     "analysis_json": {
-      "description": "The Keres-Parma System is a highly flexible and strategic response to the Symmetrical English. By playing ...e6, Black breaks the symmetry to prepare the central advance ...d5, directly challenging White's flank control. This leads to a complex, maneuvering game where understanding pawn structures, particularly the fight for the d5 square, is paramount. It's an excellent choice for patient, strategic players who thrive on accumulating small advantages and outplaying their opponents in the middlegame.",
+      "description": "The Keres-Parma System is a highly flexible and strategic response to the Symmetrical English. By playing ...e6, Black breaks the symmetry to prepare the central advance ...d5, directly challenging White's flank control. This leads to a complex, manoeuvring game where understanding pawn structures, particularly the fight for the d5 square, is paramount. It's an excellent choice for patient, strategic players who thrive on accumulating small advantages and outplaying their opponents in the middlegame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68814,8 +68814,8 @@
         "Central pawn breaks"
       ],
       "common_plans": [
-        "White: Play d2-d4 to open the center, often aiming for a Maroczy Bind structure (pawns on c4 and e4) to restrain Black. Use the g2-bishop to exert long-term pressure. Expand on the queenside with a3 and b4.",
-        "Black: Achieve the ...d7-d5 pawn break under favorable circumstances. Develop pieces to active squares to counter White's flank pressure. If White establishes a Maroczy Bind, Black aims to create counterplay on the queenside and prepare breaks like ...b5 or ...d5."
+        "White: Fianchetto with Bg2, castle and play d4, so that after the exchange on d4 the g2-bishop bears down the long diagonal on c6 and b7; if Black plays ...d5 first, exchanging on d5 and a later d4 can leave Black an isolated d-pawn to target.",
+        "Black: Achieve the ...d7-d5 pawn break under favourable circumstances, recapture with the knight after the exchange on d5 to keep the structure fluid, and develop with ...Be7 and ...O-O; an isolated or hanging pawn on d5 gives active pieces in return."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T14:01:36.584Z"
@@ -161428,7 +161428,7 @@
     "moves": "1. c4 c5 2. Nc3 Nf6 3. Nf3 e6 4. g3 Nc6",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Keres-Parma System is a sophisticated and flexible setup within the Symmetrical English, characterized by White's fianchetto (g3) against Black's solid e6/Nf6/Nc6 structure. It leads to a strategically complex game where both sides maneuver for control of the center and key squares, often resulting in \"Hedgehog\" formations. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding deep positional nuances rather than engaging in early tactical brawls.",
+      "description": "The Keres-Parma System is a sophisticated and flexible setup within the Symmetrical English, where White's fianchetto (g3) meets Black's ...e6, ...Nf6 and ...Nc6. Black's set-up prepares an early ...d5; after cxd5 the game often takes on a Semi-Tarrasch character, with White pressing on d5 from the long diagonal and Black seeking free piece play or accepting an isolated d-pawn for activity. This opening suits patient, strategic players who enjoy accumulating small advantages and understanding deep positional nuances rather than engaging in early tactical brawls.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -161472,10 +161472,10 @@
         "Prophylactic play"
       ],
       "common_plans": [
-        "White: Complete the fianchetto with Bg2 and O-O, often followed by playing d4 to challenge the center. White aims to control the d5 square and use the long diagonal for the bishop.",
-        "Black: Adopt a solid Hedgehog setup with ...Be7, ...b6, and ...Bb7. Black maintains flexibility, controls key central squares (especially d5), and waits for the right moment to counterattack with pawn breaks like ...d5 or ...b5.",
-        "Both sides engage in a slow maneuvering game, trying to provoke weaknesses and improve piece placement before committing to a central pawn break.",
-        "Transitioning into an endgame where White's space advantage is weighed against Black's solid structure and potential for counterplay."
+        "White: Complete the fianchetto with Bg2 and O-O, often followed by playing d4 to challenge the centre. White aims to control the d5 square and use the long diagonal for the bishop.",
+        "Black: Break with ...d5 at once to claim a share of the centre, then develop with ...Be7 and ...O-O; recapturing with the knight after the exchange on d5 keeps the pawn structure flexible.",
+        "White: Meet ...d5 by exchanging on d5; if Black recaptures with the knight, trading it off and following up with d4 can leave Black an isolated d-pawn for the g2-bishop and rooks to target.",
+        "Black: Develop with ...Be7 and ...O-O and keep the pieces active; an isolated or hanging pawn on d5 gives Black open lines and central space in return for a static target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:10:33.116Z"

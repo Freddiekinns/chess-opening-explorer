@@ -39716,7 +39716,7 @@
   "r1bqkb1r/pp1ppppp/1nn5/2p1P3/8/1BP2N2/PP1P1PPP/RNBQK2R b KQkq - 6 6": {
     "reviewedAt": "2026-12-20",
     "verdict": "fixed",
-    "contentHash": "1e5650e008a4c5bc",
+    "contentHash": "6aa3faf2e1af9861",
     "notes": "Plan 2 made concrete: 6...c4 7.Bc2, then ...Qc7 and ...d6 against e5, or ...d5. Spelling (center)."
   },
   "rnbq1rk1/ppp2pbp/3p1np1/4P3/2P1P3/2N2N2/PP2BPPP/R1BQK2R b KQ - 0 7": {
@@ -39728,7 +39728,7 @@
   "r1bqkb1r/p2ppp1p/2p2np1/8/4P3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 7": {
     "reviewedAt": "2026-12-20",
     "verdict": "fixed",
-    "contentHash": "b985abef58583bb4",
+    "contentHash": "f47239d6d7b55a1f",
     "notes": "Overview claimed Black has doubled c-pawns (6...bxc6 leaves none) and blamed a space edge from the capture; the point is 7.e5 Ng8 with Bc4 and Qf3 against f7. Overview and plans 1, 3 and 4 rewritten. Spelling (utilize)."
   },
   "rnbq1rk1/ppp1ppbp/3p1np1/8/2PP4/1P2PN2/PB3PPP/RN1QKB1R b KQ - 0 6": {
@@ -39740,7 +39740,7 @@
   "r1bqkbnr/pp1npppp/3p4/1Bp5/3PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 4": {
     "reviewedAt": "2026-12-20",
     "verdict": "fixed",
-    "contentHash": "0edd9e4750d81074",
+    "contentHash": "09cb4591ecae9ce3",
     "notes": "Plan 1's 0-0, Be3, f3 set-up (castling also written 0-0) replaced with Qxd4 after ...cxd4 and fast development; plan 3 made concrete: ...e5 gains time on the queen at the cost of d5. Spelling (center, maneuver)."
   },
   "rnbqkbnr/pp1ppppp/8/2p5/P3P3/8/1PPP1PPP/RNBQKBNR b KQkq - 0 2": {
@@ -39764,7 +39764,7 @@
   "r1bqk2r/pp1n1ppp/2pbpn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 b kq - 4 7": {
     "reviewedAt": "2026-12-20",
     "verdict": "fixed",
-    "contentHash": "c7c815d798af922a",
+    "contentHash": "b24db5aa22b74dab",
     "notes": "Overview and plans 1, 2 and 4 promised an isolated queen's pawn (8.e4 dxe4 9.Nxe4 Nxe4 10.Bxe4 leaves none) and rerouted a b8-knight already on d7. Now the e4 and ...e5 breaks and the c8-bishop's problem. Spelling (maneuvering, favorable, center)."
   },
   "rnbq1rk1/ppp2pbp/5np1/4p3/2P1P3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 8": {
@@ -39788,7 +39788,7 @@
   "r1bqkbnr/pppp2pp/2n5/1B2p3/4N3/5N2/PPPP1PPP/R1BQK2R b KQkq - 0 5": {
     "reviewedAt": "2026-12-20",
     "verdict": "fixed",
-    "contentHash": "b54f2742e6eefa5a",
+    "contentHash": "49489b412a68886c",
     "notes": "Plans 2 and 3 made concrete: 5...d5 6.Nxe5 dxe4 7.Nxc6 Qg5 or Qd5, with 6.Nxe5 using the pin on c6, or 6.Ng3 (the old plans had ...Qd6/...Qe7 and Qg4/Qh5). Spelling (center, neutralize)."
   },
   "r1bqk1nr/pp1p1pbp/2n1p1p1/2p5/2P5/2N1P1P1/PP1PNPBP/R1BQK2R b KQkq - 1 6": {
@@ -39820,5 +39820,65 @@
     "verdict": "fixed",
     "contentHash": "50c8ef3d45a5c6e2",
     "notes": "Spelling only (Defense, characterized, maneuvering, center). Plans checked: Bg2, O-O and d4; ...Nf6, ...Be7, ...O-O and ...b5; ...b6 and ...Bb7."
+  },
+  "r1bq1rk1/pp2ppbp/3p1np1/8/3nP3/2N1BP2/PPPQ2PP/2KR1B1R w - - 0 10": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "ok",
+    "contentHash": "24da0e3a567b4545",
+    "notes": ""
+  },
+  "r1bqkb1r/ppp2ppp/2n5/3np3/8/2N2NP1/PP1PPP1P/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "ca7fc8e722108ec9",
+    "notes": "Overview's 'g2-bishop versus Black's powerful knight on d5' (the knight usually retreats) replaced with the reversed-Dragon picture; plan 2 now ...Nb6, ...Be7, ...O-O, ...Be6 and ...f6 or ...f5 instead of 'challenge the fianchetto bishop with ...Be6'."
+  },
+  "rnbqk2r/pppp1ppp/5n2/2b1p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "7d838e3b1cbf3dbf",
+    "notes": "The page called 3...Nf6 Black's correct response; it allows 4.Qxf7#. Overview and all four plans rewritten: the mate, and 3...Qe7 or 3...Qf6 as the right answer to 3.Qh5."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/4p3/2P1P3/2N3P1/PP1PNPBP/R1BQK2R w KQ - 2 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "246660ba6da6fd25",
+    "notes": "Plan 1's d2-d4 and Ne2-d4 replaced with the Botvinnik plan (O-O, d3, f2-f4, the d5-square); plan 2 adds ...c6 and ...Ne8 before ...f5. Spelling (maneuvering, maneuvering, center)."
+  },
+  "rnbqkb1r/1p3ppp/p2p1n2/4p3/4P3/2N2N2/PPP1BPPP/R1BQK2R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "c574da742860f8db",
+    "notes": "Overview and plan 1 had the knight rerouting Nf3-d2-f1-g3 for f5; now Bg5 and Bxf6 for d5, O-O and a4; plan 3 made concrete (Nd5 once d5's defenders are traded, then the d6-pawn). Spelling (characterized, favor, maneuvering, center, favorable)."
+  },
+  "rnbqkb1r/pppp1ppp/8/8/2BQn3/5N2/PPP2PPP/RNB1K2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "17198997e50d432a",
+    "notes": "Spelling only (realize, neutralize). Plans checked: Qxd4 hits the e4-knight; White develops and castles long for the d- and e-files."
+  },
+  "r1bqkbnr/pppp1ppp/2n5/8/3PPp2/2N5/PPP3PP/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "5e8858f0458f68b3",
+    "notes": "Spelling only (center, prioritizing). Plans checked: 4...Qh4+ is check, ...d5 against the king on e2."
+  },
+  "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP2NPPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "a72a26fcbc41fcce",
+    "notes": "Overview and plan 3 said Ng3 challenges the g7-bishop (it covers f5 and h5); now the f-pawn kept free and Ng3 against ...f5. Spelling (Defense, maneuver, center)."
+  },
+  "r2qkb1r/pp2pppp/2n5/3n4/3P2b1/1QN2N2/PP3PPP/R1B1KB1R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "99178abd2d56b40b",
+    "notes": "Plan 2's vague c-file pressure replaced with the forcing 8...Bxf3 9.gxf3 e6 10.Qxb7 line to a level endgame. Spelling (neutralize, favorable)."
+  },
+  "rn1qkb1r/pp3ppp/2p1pn2/3p1b2/8/3P1NP1/PPPNPPBP/R1BQ1RK1 b kq - 1 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "a2d8612a263aa164",
+    "notes": "Plan 1 dropped Nf1 (which does not support e4); plan 3 replaced the d2-f1 knight route with Nh4 against a bishop on g6 (first version rejected for move order, then re-accepted). Spelling (center, centered, maneuvering, memorizing, Maneuver)."
   }
 }

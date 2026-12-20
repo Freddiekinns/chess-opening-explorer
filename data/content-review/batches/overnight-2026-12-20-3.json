@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/pp2ppbp/3p1np1/8/3nP3/2N1BP2/PPPQ2PP/2KR1B1R w - - 0 10",
+      "name": "Sicilian: Dragon, Yugoslav, 9.O-O-O Nxd4",
+      "eco": "B76",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": ""
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2n5/3np3/8/2N2NP1/PP1PPP1P/R1BQKB1R w KQkq - 0 6",
+      "name": "English: Four Knights, 4.g3 d5 5.cxd5 Nxd5",
+      "eco": "A29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview's 'g2-bishop versus Black's powerful knight on d5' (the knight usually retreats) replaced with the reversed-Dragon picture; plan 2 now ...Nb6, ...Be7, ...O-O, ...Be6 and ...f6 or ...f5 instead of 'challenge the fianchetto bishop with ...Be6'.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pppp1ppp/5n2/2b1p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+      "name": "Bishop's Opening: Boi Variation",
+      "eco": "C23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The page called 3...Nf6 Black's correct response; it allows 4.Qxf7#. Overview and all four plans rewritten: the mate, and 3...Qe7 or 3...Qf6 as the right answer to 3.Qh5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/3p1np1/4p3/2P1P3/2N3P1/PP1PNPBP/R1BQK2R w KQ - 2 7",
+      "name": "English: Bremen, 3...g6",
+      "eco": "A24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's d2-d4 and Ne2-d4 replaced with the Botvinnik plan (O-O, d3, f2-f4, the d5-square); plan 2 adds ...c6 and ...Ne8 before ...f5. Spelling (maneuvering, maneuvering, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p2p1n2/4p3/4P3/2N2N2/PPP1BPPP/R1BQK2R b KQkq - 1 7",
+      "name": "Sicilian: Najdorf, 6.Be2 e5 7.Nf3",
+      "eco": "B92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 had the knight rerouting Nf3-d2-f1-g3 for f5; now Bg5 and Bxf6 for d5, O-O and a4; plan 3 made concrete (Nd5 once d5's defenders are traded, then the d6-pawn). Spelling (characterized, favor, maneuvering, center, favorable).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/8/8/2BQn3/5N2/PPP2PPP/RNB1K2R b KQkq - 0 5",
+      "name": "Bishop's Opening: Urusov Gambit, Keidansky Gambit",
+      "eco": "C43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (realize, neutralize). Plans checked: Qxd4 hits the e4-knight; White develops and castles long for the d- and e-files.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/8/3PPp2/2N5/PPP3PP/R1BQKBNR b KQkq - 0 4",
+      "name": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit",
+      "eco": "C25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, prioritizing). Plans checked: 4...Qh4+ is check, ...d5 against the king on e2.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP2NPPP/R1BQKB1R b KQkq - 1 5",
+      "name": "King's Indian Defense: Kramer Variation",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 3 said Ng3 challenges the g7-bishop (it covers f5 and h5); now the f-pawn kept free and Ng3 against ...f5. Spelling (Defense, maneuver, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/pp2pppp/2n5/3n4/3P2b1/1QN2N2/PP3PPP/R1B1KB1R b KQkq - 1 8",
+      "name": "Caro-Kann: Panov-Botvinnik, 5...Nc6 6.Nf3 Bg4: 8.Qb3",
+      "eco": "B13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's vague c-file pressure replaced with the forcing 8...Bxf3 9.gxf3 e6 10.Qxb7 line to a level endgame. Spelling (neutralize, favorable).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/pp3ppp/2p1pn2/3p1b2/8/3P1NP1/PPPNPPBP/R1BQ1RK1 b kq - 1 6",
+      "name": "Reti: KIA, Petrosian Variation",
+      "eco": "A07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 dropped Nf1 (which does not support e4); plan 3 replaced the d2-f1 knight route with Nh4 against a bishop on g6 (first version rejected for move order, then re-accepted). Spelling (center, centered, maneuvering, memorizing, Maneuver).",
+      "severity": "minor"
+    }
+  ]
+}

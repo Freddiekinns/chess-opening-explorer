@@ -42460,5 +42460,65 @@
     "verdict": "fixed",
     "contentHash": "85d0d14a19d9fdac",
     "notes": "Plans 1 and 2 had White using a bishop pair after an exchange on d3; trading light-squared bishops leaves no pair. Now Qxd3 and the minority attack, and Black's ...Bxd3, ...Nbd7 and ...Ne4. Spelling."
+  },
+  "r1bq1rk1/p2nbppp/1pp1pn2/3p4/2PP4/5NP1/PPQNPPBP/R1B2RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "0e59825f51ace4c1",
+    "notes": "Plan 3 had b3 and Ba3 'targeting Black's pawn structure'; now b3 and Bb2 with e2-e4 in reserve (after a reviewer rejection). Spelling."
+  },
+  "r1bqr1k1/pppn1pbp/3p1np1/4p3/2PPP3/2N2NP1/PP3PBP/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "5362369015aa3bfd",
+    "notes": "Plan 1 had Black liquidating with ...c6 and ...d5; now ...exd4, ...Nc5, ...a5 and pressure on e4. Spelling."
+  },
+  "rnbqkb1r/pp1p1ppp/4pn2/8/3p4/5NP1/PPP1PPBP/RNBQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "2be51b9963e68f6f",
+    "notes": "Plan 2 had Black targeting a d4-pawn that White's knight recapture removes; now ...d5, the half-open c-file and pressure on the d4-knight. Spelling."
+  },
+  "rnbq1rk1/ppp1ppbp/3p1np1/6B1/3P4/2P2N2/PP1NPPPP/R2QKB1R w KQ - 0 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "66db5ee5ab5b7bd7",
+    "notes": "Overview called the g5-bishop light-squared; plan 1 had Bxf6 creating structural weaknesses though the g7-bishop recaptures. Plan 3's 'attack race' replaced with the fight between e2-e4 and ...e5 (after a reviewer rejection). Spelling."
+  },
+  "rnbqk2r/pp3ppp/4p3/8/3PP3/5N2/P2b1PPP/R2QKB1R w KQkq - 0 10": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "e147f271504bf231",
+    "notes": "Overview called this an IQP line with an exchange of light-squared bishops; it is the d4/e4 centre against a queenside majority after dark-squared bishops are traded. Plan 2 rewritten to match (once more after a reviewer rejection: a b7-bishop hits e4, not d4)."
+  },
+  "rnbqkb1r/ppp3pp/8/3pPp2/4n3/2N2Q2/PPPP2PP/R1B1KBNR w KQkq f6 0 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "80547809a81203dc",
+    "notes": "Plan 3's Nh3-g5 manoeuvre replaced, after a reviewer rejection, with d2-d3, ...Nxc3 bxc3 and Be2 with Nh3 or Ne2. Spelling."
+  },
+  "rnb1kb1r/1p3ppp/pq1ppn2/6B1/3NPP2/2N5/PPP3PP/R2QKB1R w KQkq - 1 8": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "91651f0b1d31d147",
+    "notes": "Spelling only."
+  },
+  "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N2NPP/PP3PB1/R1BQ1RK1 b - - 0 9": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "ad1c7b02585352f2",
+    "notes": "Plan 1's b4 expansion replaced with Re1, Be3, Rb1 against ...Qb6 and d4-d5. Spelling."
+  },
+  "rnbq1rk1/ppppb1pp/4pn2/5p2/2PP4/2N2NP1/PP2PPBP/R1BQK2R b KQ - 5 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "ed52103eafa68937",
+    "notes": "Plan 1 had Qe2 and a d5 push to 'open the centre'; now Qc2 and e2-e4, or d4-d5 for space. Spelling."
+  },
+  "r2qkb1r/pp1n1ppp/2p1pn2/3p4/2PP2b1/5NP1/PP2PPBP/RNBQ1RK1 w kq - 2 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "5334019b94e10e25",
+    "notes": "Plan 1 had b3 followed by Qb3, which the pawn blocks; plan 3 said the trade on f3 gives White doubled f-pawns and the two bishops, but the g2-bishop recaptures. Spelling."
   }
 }

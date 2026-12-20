@@ -19807,7 +19807,7 @@
     "name": "Alekhine: Four Pawns Attack, 6...c5",
     "scid": "B03k",
     "analysis_json": {
-      "description": "The Four Pawns Attack against the Alekhine Defense is one of the most aggressive and ambitious systems White can choose. By playing 6...c5, Black immediately challenges White's massive pawn center, leading to a sharp, double-edged struggle. The game becomes a fascinating battle between White's huge space advantage and Black's counter-attacking potential against the potentially over-extended white pawns. This opening is perfect for dynamic players who thrive in complex, tactical positions and are not afraid to fight for the initiative from the very first moves.",
+      "description": "The Four Pawns Attack against the Alekhine Defence is one of the most aggressive and ambitious systems White can choose. By playing 6...c5, Black immediately challenges White's massive pawn centre, leading to a sharp, double-edged struggle. The game becomes a fascinating battle between White's huge space advantage and Black's counter-attacking potential against the potentially over-extended white pawns. This opening is perfect for dynamic players who thrive in complex, tactical positions and are not afraid to fight for the initiative from the very first moves.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -19850,10 +19850,10 @@
         "Attack and Defense"
       ],
       "common_plans": [
-        "White: Solidify the center with d5, leading to a Benoni-like structure where White uses the space for a kingside attack with moves like Be2, Nf3, O-O, and h3.",
-        "Black: Increase pressure on the d4-pawn with ...Nc6, fianchetto the king's bishop via ...g6 and ...Bg7 to control key diagonals, and seek counterplay on the queenside with ...b5.",
+        "White: Push 7.d5 to gain space and support the advanced d- and e-pawns with Nc3 and Nf3; with Be2 and O-O, the centre can become a springboard for a kingside attack or a passed d-pawn.",
+        "Black: After 7.d5, strike back with ...e6 and open the centre with a capture on d5, then use ...c4 and ...Bc5, or an early ...Qh4+ to harass the white king, against the loose white centre.",
         "White: Maintain the central tension, develop pieces like Nc3 and Nf3 to support the d4 and e5 pawns, and prepare to meet Black's challenges directly.",
-        "Black: Create a central crisis by exchanging on d4 (...cxd4), aiming to isolate and attack the white d-pawn as a long-term weakness."
+        "Black: If White keeps the d-pawn back instead of advancing it, target the e5-pawn, which has no f-pawn beside it, with ...Nc6, ...g6 and ...Bg7; an exchange on d4 would leave it isolated."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:20:06.241Z"
@@ -26724,7 +26724,7 @@
       "ct": "Pterodactyl Defense, Eastern"
     },
     "analysis_json": {
-      "description": "The Pterodactyl Defense with 4.dxc5 is a sharp and dynamic line where Black immediately challenges White's center, often sacrificing a pawn temporarily for rapid development and initiative. This opening leads to unbalanced, tactical positions where Black's active pieces, especially the fianchettoed bishop, fight against White's central space. It is ideal for aggressive, counter-attacking players who thrive on concrete calculation and seizing the initiative from the outset.",
+      "description": "The Pterodactyl Defence with 4.dxc5 is a sharp and dynamic line where Black immediately challenges White's centre, often sacrificing a pawn temporarily for rapid development and initiative. This opening leads to unbalanced, tactical positions where Black's active pieces, especially the fianchettoed bishop, fight against White's central space. It is ideal for aggressive, counter-attacking players who thrive on concrete calculation and seizing the initiative from the outset.",
       "style_tags": [
         "Dynamic",
         "Counter-attacking",
@@ -26764,7 +26764,7 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "Black: Recapture the c5 pawn via ...Qa5 or ...Na6, prioritizing rapid development and piece activity. Use the powerful g7-bishop to exert long-range pressure on White's center and queenside.",
+        "Black: Recapture the c5-pawn via ...Qa5, which also pins the c3-knight now that the d-pawn has gone, or ...Na6, prioritising rapid development and piece activity. Use the powerful g7-bishop to exert long-range pressure on White's centre and queenside.",
         "White: Focus on sound development with moves like Nf3 and Be3. Decide whether to return the c5-pawn for a stable development advantage or attempt to consolidate the extra material, which often involves navigating sharp tactical complications."
       ],
       "version": "1.0",
@@ -42643,7 +42643,7 @@
     "name": "Caro-Kann: Exchange, 4.Bd3 Nc6 5.c3 g6",
     "scid": "B13g",
     "analysis_json": {
-      "description": "This variation of the Caro-Kann Exchange leads to a highly strategic and nuanced game. By playing 5...g6, Black signals an intention to fianchetto the light-squared bishop, creating a solid, flexible setup that challenges White's central control from the flank. The resulting positions are often about long-term maneuvering and understanding pawn structure, particularly the 'Carlsbad' formation, making it ideal for patient, positional players who enjoy accumulating small advantages.",
+      "description": "This variation of the Caro-Kann Exchange leads to a highly strategic and nuanced game. By playing 5...g6, Black prepares to fianchetto the dark-squared bishop on g7, where it bears on d4 and the long diagonal, while the light-squared bishop stays free for ...Bf5 or ...Bg4. The structure is a reversed Carlsbad: White usually plays on the kingside, often with a knight on the e5 outpost, while the queenside minority attack is Black's long-term resource. The positions reward manoeuvring and an understanding of pawn structure, making it ideal for patient, positional players who enjoy accumulating small advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -42685,8 +42685,8 @@
         "Fianchetto Bishop Power"
       ],
       "common_plans": [
-        "White: Initiate a queenside minority attack with b4-b5 to create a weakness on d5. Develop pieces to control the center, often aiming to place a knight on the e5 outpost.",
-        "Black: Complete the fianchetto with ...Bg7 to pressure White's center. Use the semi-open c-file for counterplay with the queen and rooks. Prepare for a potential central break with ...e5."
+        "White: Develop with Nf3, Bf4, O-O and Re1, aim a knight at the e5 outpost and play on the kingside, with Bh6 as a way to trade off the g7-bishop.",
+        "Black: Complete the fianchetto with ...Bg7, develop the c8-bishop to f5 or g4, and use the half-open c-file; the minority attack with ...b5-b4 against White's c3-pawn is the long-term plan."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:18:15.294Z"
@@ -64419,7 +64419,7 @@
     "name": "Sicilian: Chameleon, 3...g6",
     "scid": "B23n",
     "analysis_json": {
-      "description": "The Sicilian Chameleon with 3...g6 is a flexible and modern system against White's Closed Sicilian setup. Black opts for a fianchetto, aiming to control the long diagonal and create a solid, yet dynamic, position that can transpose into various other Sicilian structures. This opening leads to a strategically rich game where understanding piece placement and long-term plans is more crucial than memorizing sharp tactical lines, making it ideal for patient, strategic players who appreciate flexibility.",
+      "description": "The Sicilian Chameleon with 3...g6 is a flexible and modern system against White's Closed Sicilian setup. Black opts for a fianchetto, aiming to control the long diagonal and create a solid, yet dynamic, position that can transpose into various other Sicilian structures. This opening leads to a strategically rich game where understanding piece placement and long-term plans is more crucial than memorising sharp tactical lines, making it ideal for patient, strategic players who appreciate flexibility.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -64459,8 +64459,8 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White: Prepare and execute the d4 pawn break to open the center, or keep the position closed with g3 and f4 to launch a kingside attack.",
-        "Black: Complete the kingside fianchetto with ...Bg7, challenge White's central control with a timely ...d5 pawn break, and create counterplay on the queenside or in the center."
+        "White: Prepare and execute the d4 pawn break to open the centre, recapturing with the e2-knight for an Open Sicilian, or keep the position closed with g3 and f4 to launch a kingside attack.",
+        "Black: Complete the kingside fianchetto with ...Bg7 and play ...d6 with ...e6 or ...e5 against a closed set-up; if White plays d4, exchanging on d4 gives an Accelerated Dragon structure, and ...Rb8 with ...b5 is the usual queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T02:08:37.170Z"
@@ -104087,7 +104087,7 @@
     "name": "Sicilian: 2.Nf3 d6 3.c3 Nf6 4.Be2 g6",
     "scid": "B50v",
     "analysis_json": {
-      "description": "This variation of the c3 Sicilian leads to a highly strategic and positional game. White aims for solid central control with the d2-d4 push, sidestepping the sharp tactical battles of the Open Sicilian, while Black adopts a flexible fianchetto setup. The resulting positions are often closed and require patient maneuvering, making this opening ideal for strategic players who enjoy accumulating small advantages and understanding long-term plans.",
+      "description": "This variation of the c3 Sicilian leads to a highly strategic and positional game. White aims for solid central control with the d2-d4 push, sidestepping the sharp tactical battles of the Open Sicilian, while Black adopts a flexible fianchetto setup. After d4 and the exchange of pawns there, White often gets a broad centre that Black attacks with pieces, so the play calls for patient manoeuvring, making this opening ideal for strategic players who enjoy accumulating small advantages and understanding long-term plans.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -104127,8 +104127,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete development with O-O, achieve the d4 pawn break, control the d5 square, and use the space advantage to organize an attack or squeeze Black.",
-        "Black: Complete the kingside fianchetto with ...Bg7 and ...O-O, challenge White's center with pawn breaks like ...e5 or ...b5, and create counterplay against White's extended pawn center."
+        "White: Castle and achieve the d4 pawn break, control the d5 square, and use the space advantage to squeeze Black. If Black grabs the e4-pawn with ...Nxe4 while the a4-e8 diagonal is open, Qa4+ wins the knight.",
+        "Black: Complete the kingside fianchetto with ...Bg7 and ...O-O, develop with ...Nc6 and ...Bg4, and meet White's d-pawn advance with an exchange on d4, then press on the white centre with the pieces, keeping ...d5 as a central break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T11:57:43.868Z"

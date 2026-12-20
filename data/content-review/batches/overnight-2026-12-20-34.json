@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "rnbqk2r/ppp2pp1/4pn1p/3pP3/1b1P4/2N5/PPPB1PPP/R2QKBNR b KQkq - 1 6",
+      "name": "French: MacCutcheon, 6.Bd2",
+      "eco": "C12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 called the b4-bishop Black's 'bad' French bishop (the bad one is on c8); now ...Bxc3 and ...Ne4 against d2 and c3. Plans 1 and 3 made concrete (bxc3, the bishop pair, Qg4 against g7). Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qk2r/pp1bppbp/2np1np1/8/3NP3/2N1BP2/PPPQ2PP/R3KB1R w KQkq - 3 9",
+      "name": "Sicilian: Dragon, Yugoslav, 7...Nc6 8.Qd2 Bd7",
+      "eco": "B75",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...Rxc3 wreck White's kingside cover in a line where White castles queenside. Spelling (memorize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppppb1pp/4pn2/5p2/2PP4/2N3P1/PP2PPBP/R1BQK1NR b KQkq - 3 5",
+      "name": "Dutch: 2.c4 Nf6 3.g3 e6 4.Bg2 Be7 5.Nc3",
+      "eco": "A91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, center, maneuvering, neutralize).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/2pp1ppp/p1n5/1p2p3/B2Pn3/5N2/PPP2PPP/RNBQ1RK1 w kq - 0 7",
+      "name": "Spanish: Open, 6.d4 b5",
+      "eco": "C80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 and 2 were vague ('Black's slightly exposed king'); now Bb3, dxe5 after ...d5, c3, Nbd2, Qe2 or Re1, and ...d5, ...Be6 with ...Be7 or ...Bc5. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/2BP4/B1b2N2/P4PPP/R2Q1RK1 b kq - 1 10",
+      "name": "Italian Game: Giuoco Piano, Aitken Variation",
+      "eco": "C54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 used an 'open f-file' (closed by f2 and f7) and Qb3 against f7 through White's own c4-bishop; now Ba3 stopping O-O, Rc1, Re1, Qa4 or Qb3. Plan 2 now two extra pawns, ...d5 or ...d6. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n5/8/3Nn3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Four Knights Game: Scotch Variation, Schmid Defense",
+      "eco": "C47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Unclear whether 5...Nxe4 is a real gambit or a trick that regains the piece (6.Nxe4 Qe7, or 6.Nxc6 Nxc3); the overview calls it a gambit and plan 1 has White consolidating extra material. Only spelling changed."
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/3p1np1/2p5/2PP4/2N1PN2/PP2BPPP/R1BQK2R w KQ - 0 7",
+      "name": "King's Indian: 4.Nf3 O-O 5.e3 d6 6.Be2 c5",
+      "eco": "E61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 had d4-d5 create a Maroczy Bind (needs e4 and c4 against a Sicilian structure); now a Benoni-type space gain. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/p4ppp/2p1pn2/1p4B1/2pPP3/2N2N2/PP3PPP/R2QKB1R w KQkq - 0 7",
+      "name": "Semi-Slav: Botvinnik, 6.e4",
+      "eco": "D44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's ...a6 replaced by the real main line: 7.e5 h6 8.Bh4 g5 with ...Nbd7, ...Bb7, ...Qb6, ...c5 and long castling. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP2P/2N5/PPP2PP1/R1BQKBNR b KQkq - 0 4",
+      "name": "Pirc: 3...g6",
+      "eco": "B07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said 4.h4 prevents ...Bg4 (it doesn't, and there is no f3-knight to pin yet); now h4-h5 against kingside castling. Plan 2's ...e5 dropped (5.dxe5 dxe5 6.Qxd8+ costs Black castling). Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp2ppp/4pn2/3p4/2PP4/P1P2P2/4P1PP/R1BQKBNR b KQkq - 0 6",
+      "name": "Nimzo-Indian: Saemisch, 5...d5 6.f3",
+      "eco": "E24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, neutralize).",
+      "severity": "format"
+    }
+  ]
+}

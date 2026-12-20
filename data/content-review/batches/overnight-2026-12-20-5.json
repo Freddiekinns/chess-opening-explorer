@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp1ppppp/5n2/8/3N4/6P1/PPP1PP1P/RNBQKB1R b KQkq - 0 4",
+      "name": "Neo-Benoni: 3.g3 cxd4 4.Nxd4",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (memorizing). Plans checked: Bg2, O-O, c4; ...d5 or ...e5 against the d4-knight.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqk1nr/pppp1ppp/2n5/4p3/1bP5/2N2N2/PP1PPPPP/R1BQKB1R w KQkq - 4 4",
+      "name": "English: Three Knights, 3...Bb4",
+      "eco": "A27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 treated 3...Bb4 as a pin of the c3-knight (the d2-pawn stands between it and the king); now the threat of ...Bxc3, with Nd5 or Qc2 to avoid doubled pawns; plan 2's 'control the light squares' replaced with fixing the doubled pawns on dark squares. Spelling (centered, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/1ppppppp/8/p7/8/5N2/PPPPPPPP/RNBQKB1R w KQkq - 0 2",
+      "name": "Zukertort Opening: Ware Defense",
+      "eco": "A04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 2 overstated 1...a5 ('primary goal is survival', 'cramped and underdeveloped'); now a lost tempo in a playable position. Spelling (Defense, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk1nr/pp2ppbp/2np2p1/2p5/4PP2/2NP2P1/PPP3BP/R1BQK1NR b KQkq - 0 6",
+      "name": "Sicilian Defense: Closed",
+      "eco": "B25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's Nge2-g3 replaced with the usual Nf3, O-O, Be3 and the queen via e1 to f2 or h4 before f4-f5. Spelling (Defense, maneuvering, memorizing, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/1n6/8/2PP4/5N2/PP3PPP/RNBQKB1R b KQkq - 2 5",
+      "name": "Scandinavian: Marshall, 4.c4 Nb6 5.Nf3",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4's 'queenside minority attack' (Black has no minority there) replaced with pressure on d4 and ...Nd5 after c4-c5; plan 2's moves given their '...' prefixes; plan 1's castling written 0-0. Spelling (Defense, center, maneuvering, emphasize, favorable).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1bppp/3p1n2/3Pp3/2P5/2N5/PP2PPPP/R1BQKBNR w KQkq - 1 5",
+      "name": "Old Indian: Ukrainian, 4.d5 Be7",
+      "eco": "A53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, maneuvering, center). Plans checked: a4, b4 and e4; ...Ne8-g7 for ...f5, ...c6.",
+      "severity": "format"
+    },
+    {
+      "fen": "rn2kb1r/pp3ppp/4pn2/2pq4/3P2b1/2P2N2/PP2BPPP/RNBQK2R w KQkq - 0 7",
+      "name": "Sicilian: Alapin, 2...d5 3.exd5 Qxd5 4.d4 Nf6 5.Nf3 Bg4 6.Be2 e6",
+      "eco": "B22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called ...Bg4 a pin and plan 3 had White 'break the pin' with h3, though the e2-bishop shields the queen; plan 1's Rc1 'supporting d4' and Nc3 with a pawn on c3 fixed after review. Castling written 0-0 in plans 1 and 4. Spelling (center, maneuvering, utilize, neutralizing).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp1pnpbp/2n1p1p1/2p5/2P5/2N1P1P1/PP1PNPBP/R1BQK2R w KQkq - 2 7",
+      "name": "English: Symmetrical, 5.e3 e6",
+      "eco": "A36",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 read 'd4 for White or d4 for Black'; now d4 after the c-pawns are exchanged, and ...Nf5 for the e7-knight. Spelling (maneuvering, maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kb1r/ppppq1pp/2n2n2/3Q4/8/5N2/PPP1PPPP/RNB1KB1R w KQkq - 0 6",
+      "name": "Queen's Pawn Game: Englund Gambit",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 made concrete: the f6-knight attacks the queen on d5, so Black gains time. Spelling (neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp2pp1/4pb1p/3p4/2PP4/2N1PN2/PP3PPP/R2QKB1R b KQkq - 0 7",
+      "name": "QGD: 4.Bg5 Be7 5.Nf3 h6 6.Bxf6 Bxf6 7.e3",
+      "eco": "D53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's minority attack 'to create a weakness on c6' (the pawn is on c7) now comes after cxd5 exd5 against Black's c-pawn. Spelling (center, maneuvering, Utilize).",
+      "severity": "minor"
+    }
+  ]
+}

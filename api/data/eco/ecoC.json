@@ -8934,7 +8934,7 @@
       "icsbot": "Guimard Variation, French "
     },
     "analysis_json": {
-      "description": "The Tarrasch Guimard variation is a highly strategic and resilient response to the French Defense. Black accepts a temporary space disadvantage to build a solid, flexible pawn structure, aiming to systematically undermine White's center with the ...c5 pawn break. This opening leads to a complex maneuvering game, ideal for patient, strategic players who excel at understanding pawn dynamics and long-term planning rather than immediate tactical fireworks.",
+      "description": "In the Guimard Black blocks the c-pawn with 3...Nc6, so after 5.e5 Nd7 the usual French lever ...c5 is not available at once. Instead Black strikes at the e5-pawn with ...f6, accepting a backward e6-pawn for quick development and a half-open f-file, and frees the c-pawn later by moving the c6-knight (...Nb4 or ...Ne7). White keeps the d4-e5 chain with c3, Bd3 or Bb5 and castles, aiming at e6 and the e5-square if Black opens the position. It is a solid, positional choice that sidesteps the main Tarrasch lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -8977,10 +8977,10 @@
         "Blockade and Pawn Breaks"
       ],
       "common_plans": [
-        "White's Plan: Solidify the center with c3, develop pieces towards the kingside (Be2, O-O), and use the space advantage to launch an attack, often initiated by f2-f4.",
-        "Black's Plan: Systematically prepare and execute the ...c5 pawn break to challenge White's central control. Maneuver the Nd7 knight (to f8 or b6) and develop queenside counterplay.",
-        "A key struggle revolves around Black's light-squared bishop on c8. Black aims to activate it via ...b6-Ba6 or after a successful ...c5 break, while White tries to keep it passive.",
-        "Both sides often maneuver extensively, with Black aiming to trade pieces to relieve the cramped position and White trying to maintain space and piece activity."
+        "White's Plan: Keep the d4-e5 chain with c3, develop with Bd3 or Bb5 and castle; if Black plays ...f6 and White captures on f6, use the e5-square for a knight and press the backward e6-pawn on the half-open e-file.",
+        "Black's Plan: Strike at e5 with ...f6; if White captures on f6, recapture with the queen or the d7-knight for quick development, castle and use the half-open f-file against f2.",
+        "Black's light-squared bishop on c8 is hemmed in by e6. Black can activate it after ...f6 opens the position, or with ...b6 and ...Ba6 to trade it, while White tries to keep it passive.",
+        "Black: Free the c-pawn by moving the c6-knight, with ...Nb4 against a bishop on d3 or ...Ne7, and then play ...c5 against the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:11:37.378Z"
@@ -47190,7 +47190,7 @@
     "name": "KGD: Classical, 3.Nf3 d6 4.Nc3 Nf6 5.Bc4",
     "scid": "C30m",
     "analysis_json": {
-      "description": "This variation of the King's Gambit Declined leads to a rich, classical game with elements of both the Italian Game and the King's Gambit. By declining the gambit with 2...Bc5 and developing solidly, Black aims for a stable position, while White retains attacking chances on the kingside due to the f4 pawn. The resulting positions are often strategic and complex, suiting players who enjoy maneuvering and understanding subtle positional nuances rather than engaging in immediate, wild tactical skirmishes.",
+      "description": "This King's Gambit Declined line looks like an Italian Game with White's f-pawn already on f4: both bishops aim at the opposing king, and Black's bishop on c5 stops White from castling short for now. Black has declined the pawn with 2...Bc5 and supported e5 with ...d6, and the usual continuation is 5...Nc6 6.d3, after which White waits for the right moment to open the f-file with fxe5 or to gain space with f4-f5. It is less forcing than the accepted King's Gambit, but the tension on e5 and along the two bishops' diagonals keeps it sharp.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47231,8 +47231,8 @@
         "Symmetrical Development"
       ],
       "common_plans": [
-        "White: Prepare the d2-d4 pawn break to seize the center, initiate a kingside attack using the f-pawn, and target Black's f7 pawn.",
-        "Black: Control the d4-square to restrain White, develop pieces to challenge the center, and prepare a counterattack on the queenside or in the center."
+        "White: Play d3 and remove the c5-bishop with Na4, so the king can castle short; then open the f-file with fxe5 or gain space with f4-f5.",
+        "Black: Develop with ...Nc6 and ...Bg4, pinning the f3-knight, and keep the c5-bishop on its diagonal so the white king stays in the centre; ...Na5 can swap off the c4-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:54:59.363Z"
@@ -76492,9 +76492,9 @@
       ],
       "common_plans": [
         "Black aims to quickly develop pieces towards the kingside, often with ...Nf6, ...Bc5, and ...d5, to create threats against f2 and the white king.",
-        "White focuses on safe development (g3, Bg2, 0-0), controlling the center, and neutralizing Black's initiative.",
-        "White often plans to challenge Black's setup with a timely c3-d4 push to seize the center and open the position favorably.",
-        "Black may use the open f-file for their rook to add pressure, while White looks to exchange pieces to simplify into a position with a lasting structural advantage."
+        "White focuses on safe development (g3, Bg2, O-O), controlling the centre, and neutralising Black's initiative.",
+        "White often plans to challenge Black's setup with c3 and a timely d3-d4 push to seize the centre and open the position favourably.",
+        "Black: Win back the f5-pawn with ...d5 and ...Bxf5, then use the half-open f-file for a rook after castling; White aims to exchange pieces and keep a sounder structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:51:18.332Z"

@@ -41980,5 +41980,65 @@
     "verdict": "fixed",
     "contentHash": "eff6f87178c42c17",
     "notes": "Spelling only (maneuvering, Maneuver)."
+  },
+  "rnbqkbnr/pp2pppp/8/8/2pp4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "30d56cf5a9b81728",
+    "notes": "Plan 1's IQP attack used Ng5; now the standard Bd3 or Bc4, Qe2, Ne5 and rooks on d1 and e1. Spelling."
+  },
+  "r1bqk2r/pp1p1ppp/2n1pn2/1N6/1b2P3/P1N5/1PP2PPP/R1BQKB1R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "f1e4052e1d1dee30",
+    "notes": "Overview and plan 2 had 7...Bxc3+ give White doubled c-pawns and a weak c4-square, but the b5-knight recaptures; now 8.Nxc3 d5 9.exd5 exd5, bishop pair against an isolated d-pawn. Plan 1's f2-f4 attack replaced. Spelling."
+  },
+  "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/2N1BP2/PPPQ2PP/R3KB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "5098747eb922cad0",
+    "notes": "Spelling only (center)."
+  },
+  "rnbqk2r/ppp1ppbp/5np1/8/2QP4/2N2N2/PP2PPPP/R1B1KB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "ef4cfce3b5a70bbd",
+    "notes": "Overview and plan 2 had Black aim for an early ...c5; now 7.e4 and the Smyslov (...Bg4, ...Nfd7-b6), Hungarian (...a6, ...b5) and Prins (...Na6, ...c5) systems. Plan 1's kingside attack replaced by e4, Be2, O-O and d4-d5. Spelling."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/4P3/3N4/8/PPP2PPP/RNBQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "needs-research",
+    "contentHash": "b257b9be8d731834",
+    "notes": "Unsure of the main lines after 5.e5 (5...Qe7, 5...Ng4 or a knight retreat) and whether White supports e5 with f2-f4 or Black castles long as plans 1 and 4 say. Only spelling changed."
+  },
+  "r2qkb1r/pp3ppp/2bppn2/6B1/3QP3/2N2N2/PPP2PPP/R3K2R w KQkq - 0 9": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "5bea125ae0355cdf",
+    "notes": "Spelling only (maneuvering)."
+  },
+  "rnbqkbnr/pppppp1p/8/6p1/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 2": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "26366c2baf39e9df",
+    "notes": "Plan 2 had ...Nh6 and 'open' g- and h-files; now ...h6, Bxh6 after gxh6, and the half-open files. Spelling."
+  },
+  "r1bqk2r/pp1n1ppp/2pbpn2/3p4/2PP4/2N1PN2/PPQ2PPP/R1B1KB1R w KQkq - 3 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "d0c94312ebe65ce1",
+    "notes": "Plan 3 developed the bishop to b2 'after a3'; now after b3. Overview now names e3-e4, g2-g4 (Shabalov) and ...O-O, ...dxc4, ...e5. Spelling."
+  },
+  "rnb1kb1r/1pqp1ppp/p3pn2/8/3NP3/2N5/PPP1BPPP/R1BQ1RK1 b kq - 5 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "d7828d237c44d720",
+    "notes": "Spelling only (maneuvering, center)."
+  },
+  "rnbqkb1r/pp3ppp/4pn2/2pp4/2PP4/6P1/PP2PPBP/RNBQK1NR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "d5edb28be5b3a678",
+    "notes": "Overview said 4...c5 leads to the Open Catalan (that is 4...dxc4); now the early exchanges and the isolated d-pawn against the g2-bishop. Spelling."
   }
 }

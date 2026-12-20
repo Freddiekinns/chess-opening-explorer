@@ -41200,5 +41200,65 @@
     "verdict": "fixed",
     "contentHash": "416c5aa83ea9dd7a",
     "notes": "Plan 3 said the b6-knight supports ...c5, which it does not attack; now it eyes c4 and d5 and can return to d7 against e5. Spelling (center, maneuvering)."
+  },
+  "r1bq1rk1/ppp1ppbp/2np1np1/8/3PPP2/2NB1N2/PPP3PP/R1BQK2R w KQ - 5 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "b67e033aee52e36d",
+    "notes": "Plan 3 said White often castles queenside, but with Nf3 and Bd3 White castles short; now O-O, fxe5 dxe5 d5 against ...e5, and the Qe1-h4 swing. Spelling (center)."
+  },
+  "r1b2rk1/5ppp/p1pb4/1p1n4/3P3q/1BP5/PP3PPP/RNBQR1K1 w - - 3 14": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "7edd5d9d735cea22",
+    "notes": "Plan 2 had White defending with h3, impossible once the queen reaches h3 after g3; plan 3 gave Black a queenside pawn majority that does not exist (three pawns against four). Now g3, Be3, Qd3, Nd2 and Qf1, and ...a5 and ...b4 as levers. Spelling."
+  },
+  "r1bqk1nr/1pppbppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "2a40f6d46f9872da",
+    "notes": "Plan 2 called ...b5 a pawn break; now ...Nf6, ...O-O, ...d6, holding e5, and ...b5 to drive the bishop to b3. Spelling (neutralize, maneuvering)."
+  },
+  "rn1qkb1r/pbp2ppp/1p2pn2/3p4/2PP4/P1N2N2/1P2PPPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "8dec024857feabfa",
+    "notes": "Plan 1 was vague (control d4, a minority attack or kingside pressure); plan 4 had an isolated pawn arising after ...dxc4, which gives none. Now cxd5 with Bg5, e3, Bd3 or Qc2 and e4, and hanging pawns or an isolated d-pawn after ...c5. Spelling."
+  },
+  "rnbqkb1r/pppp1ppp/8/4P3/2P3n1/4P3/PP3PPP/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "b446599e3d49ea67",
+    "notes": "Overview had White preparing to recapture the e5-pawn, which White already holds; Black is the side that wins it back with ...Nxe5. Spelling."
+  },
+  "rnbq1rk1/ppppp1bp/5np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQK2R b KQ - 5 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "c1c1b1f755648e9b",
+    "notes": "Plan 2 proposed ...h6 and ...g5, not a Leningrad plan; now ...d6 and ...Qe8 preparing ...e5, with ...c6 and ...Qa5 or ...a5 and ...Na6. Spelling (defense)."
+  },
+  "rnbqk2r/pppp1ppp/4pn2/8/1bP5/2N2N2/PP1PPPPP/R1BQKB1R w KQkq - 2 4": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "5cf235b7176c41ff",
+    "notes": "Spelling only (utilize, maneuvering)."
+  },
+  "r1bqkb1r/pp3ppp/2np1n2/4p3/3NP3/2N1B3/PPP2PPP/R2QKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "c6b55bf4b7c19c3b",
+    "notes": "Plan 4 had Black using the d5 hole as an outpost, but d5 is a weakness in Black's camp; now ...Be6 to trade the pieces that reach it and the freeing ...d5. Spelling (center, maneuver)."
+  },
+  "rnbqk2r/p1pp1ppp/1p2pn2/8/1bPP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "7f1c4ab34699b38a",
+    "notes": "Overview had the b7-bishop pressing \"White's e4-pawn\", but White has a pawn on e3; now the bishop fights for the e4-square. Spelling (defense, center, maneuvering)."
+  },
+  "r1bq1rk1/ppp2pbp/2np1np1/4p3/2P1P3/2NP2P1/PP2NPBP/R1BQ1RK1 b - - 4 8": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "87f09eb2d99ae62d",
+    "notes": "Plan 4 offered ...Ne8 or ...Kh7 passively; now ...Nh5 meeting f4 with ...exf4, or ...Ne8 and ...f5 to contest e4."
   }
 }

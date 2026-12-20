@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp2pppp/5n2/2pp4/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq - 0 4",
+      "name": "English: Symmetrical, 2...Nf6",
+      "eco": "A34",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had Black \"solidifying the central knight on d5\" with ...e6 and ...Be7 only; now the choice between ...e6 and the Rubinstein set-up ...Nc7, ...Nc6, ...e5, ...g6. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp1p1ppp/2N1pn2/8/1bP1P3/2N5/PP3PPP/R1BQKB1R b KQkq - 0 7",
+      "name": "Sicilian: Taimanov, 5.c4 Nf6 6.Nc3 Bb4 7.Nxc6",
+      "eco": "B44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans said 7.Nxc6 gives Black the bishop pair; it does not (a trade of the b4-bishop on c3 would give it to White). Now ...bxc6 with ...e5 and ...d6 or ...d5, and Bd3, O-O, Bg5 for White. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/5p1p/p1np4/1p1Npp2/4P3/N7/PPP2PPP/R2QKB1R w KQkq - 0 11",
+      "name": "Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation",
+      "eco": "B33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White reinforcing the d5-knight with f2-f4; now the a3-knight via c2 to e3, Bd3, Qh5 or exf5 against the loosened kingside. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/3p1np1/4p3/2P5/2N1P1P1/PP1PNPBP/R1BQK2R w KQ - 2 7",
+      "name": "English: Bremen, 3...g6",
+      "eco": "A24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the set-up a double fianchetto (each side has one); plan 3 had f2-f4; now a3, Rb1 and b4. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2n5/3pP3/4n3/2N2Q2/PPPP2PP/R1B1KBNR w KQkq - 2 6",
+      "name": "Vienna Gambit: Paulsen Attack, 5...Nc6",
+      "eco": "C29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had White playing d4 to challenge \"Black's pawn on e5\", which is White's own pawn; plan 1 had castling queenside. Now Bb5 pinning the c6-knight, the half-open f-file, and holding e5 with d3 or d4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp2pppp/1nnp4/1B2P3/3P4/5N2/PP3PPP/RNBQK2R b KQkq - 5 8",
+      "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 d6 6.Nf3 Nc6 7.Bc4 Nb6 8.Bb5",
+      "eco": "B22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans 1 and 3 described a black knight outpost on d5, but the knight has retreated to b6. Now 8...dxe5 with White recapturing by knight, ...Bd7 breaking the pin, and White's isolated d4-pawn. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/p3pppp/2p5/1p6/2pP4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+      "name": "Slav: 3.Nf3 dxc4 4.e3 b5",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 2 and 3 had Nbd2 rerouting and ...Bf5 without the a4 and b3 plan; now a4 then b3 against c4, and ...a6 or ...e6 with ...Bb4+. Spelling (Defense).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/ppp2ppp/2np1n2/2b1p3/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 w - - 2 7",
+      "name": "English: Four Knights, 4.g3 Bc5",
+      "eco": "A29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 and 2 were muddled (d3 then d4, ...d6 already played, rerouting the f6-knight); now e3 and d4 or d3 with a3, Rb1, b4, and ...a6 or ...a5 for the c5-bishop. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kb1r/p1qp1ppp/2p1p3/3nP3/4N3/8/PPP2PPP/R1BQKB1R w KQkq - 3 9",
+      "name": "Sicilian: Taimanov, Four Knights, 6.Nxc6 bxc6 7.e5 Nd5 8.Ne4 Qc7",
+      "eco": "B45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 proposed the ...d6-d5 break with a knight already on d5; now pressure on e5 with the queen and ...d6 or ...f6, the b-file, and ...c5 with ...Bb7.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/2N5/PPP1BPPP/R1BQ1RK1 w kq - 2 8",
+      "name": "Sicilian: Taimanov, 6.Be2 a6 7.O-O Nf6",
+      "eco": "B47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave White an f3 and g4 attack that does not fit Be2 and O-O; plan 2 had ...b5-b4 creating threats against White's king on the other wing. Now Be3, Kh1, f4, Qe1-g3 or Na4, and ...b5, ...Bb7, ...Bb4 against the c3-knight (reviewer rejection on a non-existent pin fixed). Spelling.",
+      "severity": "substantive"
+    }
+  ]
+}

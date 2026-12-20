@@ -40467,7 +40467,7 @@
     "name": "Caro-Kann: Advance, 4.Nf3 e6 5.Be2 c5 6.Be3",
     "scid": "B12u",
     "analysis_json": {
-      "description": "This variation of the Advance Caro-Kann leads to a highly theoretical and strategic battle. White establishes a space advantage with the e5-pawn and reinforces the center, while Black immediately challenges this setup with the principled c5-break. The resulting positions are complex and double-edged, demanding precise calculation and a deep understanding of central tension, making it ideal for strategic players who enjoy a rich, dynamic middlegame.",
+      "description": "This is the Short System of the Advance Caro-Kann: White develops quietly with Nf3, Be2 and Be3 and lets Black break with ...c5. The bishop on e3 overprotects d4 and is ready for a recapture on d4 with the knight, keeping the e5-pawn as a space wedge, while Black aims at d4 and b2 with ...Nc6 and ...Qb6. The positions are French-like but with Black's light-squared bishop already outside the chain, and they reward players who handle central tension well.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -40507,10 +40507,10 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn (often with c3), complete development, and use the space advantage to build a kingside attack or control the center.",
+        "White: Castle and, after ...cxd4, recapture with the knight, centralising it against the f5-bishop and keeping the e5-pawn as a space wedge; c2-c4 against d5 can follow.",
         "Black: Increase pressure on the d4-pawn via moves like ...cxd4, ...Qb6, and ...Nc6 to force concessions or create a weakness.",
-        "White: Exchange on c5 (dxc5) and try to exploit the open d-file or target a potential isolated d-pawn for Black.",
-        "Black: Neutralize White's central control, complete development, and create counterplay on the queenside."
+        "White: Take on c5 with dxc5 when it suits and, once Black recaptures with the bishop, trade dark-squared bishops on c5, leaving Black weak on the dark squares while the e5-pawn stays.",
+        "Black: Finish development with ...Nc6 and ...Nge7, castle, and use the c-file opened by ...cxd4 for queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:13:43.973Z"
@@ -83287,7 +83287,7 @@
     "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 Qa5",
     "scid": "B35b",
     "analysis_json": {
-      "description": "This variation of the Accelerated Dragon is a sharp and provocative line where Black immediately challenges White's central control. The queen sortie to a5 creates immediate tactical tension, putting pressure on the e4 pawn and forcing White to play precisely. The resulting positions are typically double-edged and complex, suiting players who thrive on dynamic counter-attack and are well-versed in tactical skirmishes.",
+      "description": "This variation of the Accelerated Dragon is a sharp and provocative line where Black immediately challenges White's central control. The queen sortie to a5 pins the c3-knight to the king, so the knight no longer really defends the e4-pawn and White must play precisely. The resulting positions are typically double-edged and complex, suiting players who thrive on dynamic counter-attack and are well-versed in tactical skirmishes.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -83328,8 +83328,8 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White: Solidify the center with O-O and f3, prepare a kingside attack with f4-f5, and restrain Black's ...d5 pawn break.",
-        "Black: Maintain pressure on e4, prepare the liberating ...d5 pawn break, utilize the long diagonal for the g7-bishop, and create counterplay against White's king."
+        "White: Castle at once, which also breaks the pin on the c3-knight, retreat the bishop to b3 before ...d5 or ...Nxe4 tricks can hit it, and expand on the kingside with f2-f4.",
+        "Black: Use the pin to press e4, castle, and continue with ...d6 and ...Bd7, keeping the ...d5 break in mind; the g7-bishop on the long diagonal backs queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:41:59.621Z"
@@ -91759,7 +91759,7 @@
     "name": "Sicilian: Kan, 5.Bd3 Nf6",
     "scid": "B42h",
     "analysis_json": {
-      "description": "The Sicilian Kan with 5.Bd3 is a flexible and strategic system for Black, avoiding immediate confrontation in favor of long-term counter-attacking potential. It often leads to a 'hedgehog' formation where Black patiently organizes behind a solid pawn structure, waiting for the right moment to strike with a ...d5 or ...b5 pawn break. This opening suits players who enjoy subtle maneuvering and understanding positional nuances rather than engaging in early, sharp tactical battles.",
+      "description": "The Sicilian Kan with 5.Bd3 is a flexible and strategic system for Black, avoiding immediate confrontation in favour of long-term counter-attacking potential. It often leads to a 'hedgehog' formation where Black patiently organises behind a solid pawn structure, waiting for the right moment to strike with a ...d5 or ...b5 pawn break. This opening suits players who enjoy subtle manoeuvring and understanding positional nuances rather than engaging in early, sharp tactical battles.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -91799,10 +91799,10 @@
         "Prophylaxis and Patience"
       ],
       "common_plans": [
-        "White: Establish a Maroczy Bind with c4, control the center, and build a kingside attack with moves like f4-f5.",
+        "White: Castle, defend e4 with Qe2 and play c4 for a Maróczy Bind, then develop with Nc3, b3 and Bb2 or prepare f4.",
         "Black: Adopt a hedgehog setup (...b6, ...Bb7, ...d6), control the d5-square, and prepare for a central break with ...d5 or queenside counterplay with ...b5.",
-        "White: Use the space advantage to probe for weaknesses before Black can fully consolidate and create counterplay.",
-        "Black: Exchange pieces to relieve pressure and aim for a favorable endgame where White's space advantage is less relevant."
+        "White: Keep the c-pawn free: with the bishop on d3 and the queen on e2 holding e4, c4 comes before Nc3 without loss of time.",
+        "Black: Use the pieces actively before the bind is set: ...Qc7, ...Bc5 against the d4-knight, or ...Nc6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:28:51.015Z"

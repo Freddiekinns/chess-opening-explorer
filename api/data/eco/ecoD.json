@@ -11975,7 +11975,7 @@
     "name": "Torre Attack: 3...g6",
     "scid": "D03l",
     "analysis_json": {
-      "description": "The Torre Attack with 3...g6 is a strategic and system-based opening where White aims for a controlled kingside buildup, often targeting the f6-knight to create structural weaknesses. Black responds with a solid fianchetto setup, seeking to neutralize White's pressure and create counterplay based on a robust pawn structure. This opening is well-suited for strategic players who enjoy developing clear plans and executing long-term attacks rather than engaging in sharp, tactical melees.",
+      "description": "The Torre Attack with 3...g6 is a system opening in which White develops with Bg5, Nbd2, e3 and c3 and aims for the e3-e4 break. Black answers with a solid fianchetto, castling quickly and striking back with ...c5 or hitting the bishop with ...Ne4. It suits players who like clear plans and slow manoeuvring rather than sharp, tactical melees.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -12017,8 +12017,8 @@
         "Dark-square control"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break, build a kingside attack with pieces like Qe2-Qh5, exchange on f6 to damage Black's pawn structure.",
-        "Black: Challenge the center with ...c5, utilize the g7-bishop for long-range pressure, neutralize the pin with ...Ne4 or ...h6, seek queenside counterplay."
+        "White: Build the pyramid with e3, c3 and Bd3, castle, then prepare e3-e4 with Qe2 or Re1; Bxf6 removes a defender of d5 and e4.",
+        "Black: Challenge the centre with ...c5, use the g7-bishop for long-range pressure, hit the g5-bishop with ...Ne4 or ...h6, seek queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:03:53.176Z"
@@ -16136,7 +16136,7 @@
       "icsbot": "Queen Attack, Baltic Defens, QGD "
     },
     "analysis_json": {
-      "description": "The Queen Attack Deferred is a sharp and direct response to the Baltic Defense, immediately challenging Black's early bishop development. By playing 4. Qb3, White creates an immediate threat against the b7 pawn, forcing a concrete and tactical battle from the outset. This opening suits players who enjoy seizing the initiative and posing immediate problems, leading to a dynamic game centered on queenside pressure versus Black's central counterplay.",
+      "description": "The Queen Attack Deferred is a sharp and direct response to the Baltic Defence, aimed at the b7-pawn that Black's early ...Bf5 left without its bishop's protection. Black's standard answer is 4...Nc6, offering the pawn: after 5.Qxb7 Nb4 the knight threatens ...Nc2+, forking king and rook, and Black gains time against the queen. This line suits players who enjoy concrete, tactical play from the opening, with White's pressure on d5 and b7 weighed against Black's development and counterplay.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -16177,9 +16177,9 @@
         "Development with tempo"
       ],
       "common_plans": [
-        "White: Continue pressure on b7 (often with Rb1), control the center, and exploit Black's slightly exposed queenside.",
-        "Black: Defend b7 (e.g., ...b6, ...Nc6), counterattack in the center with a ...c5 pawn break, and complete development.",
-        "Black can sometimes sacrifice the b7-pawn for rapid development and central initiative."
+        "White: Decide whether the b7-pawn is worth taking; often White prefers quiet development with Nf3 and e3, keeping the threat in reserve and pressing d5.",
+        "Black: Counterattack with ...Nc6, which hits d4 and prepares ...Nb4 if the queen takes on b7, then develop with ...Nf6 and ...Bb4 or ...Be7 and castle.",
+        "Black: If White exchanges on d5, recapture with ...exd5 for a solid structure with the light-squared bishop already outside the pawn chain."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:26:11.308Z"
@@ -94386,7 +94386,7 @@
     "name": "QGD: 6.Nf3 b6 7.cxd5 exd5",
     "scid": "D55e",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined leads to a highly strategic and classical battle. By exchanging on d5, White clarifies the central pawn structure, gaining a slight space advantage, while Black achieves a solid, resilient setup. The game revolves around long-term maneuvering, with key themes being White's minority attack and Black's fight for central counterplay, making it ideal for patient, positional players.",
+      "description": "Exchanging on d5 gives a Carlsbad-type structure in which Black's ...b6 prepares ...Bb7 and the ...c5 break. The central question is the hanging pawns: once Black plays ...c5 and White exchanges on c5, Black's c- and d-pawns give space and active pieces, while White aims to make them a target. It is a classical, positional battle of slow manoeuvring, ideal for patient players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -94426,10 +94426,10 @@
         "Carlsbad Structure Dynamics"
       ],
       "common_plans": [
-        "White: Execute a queenside minority attack (b4-b5) to create weaknesses.",
-        "Black: Prepare the ...c5 pawn break to challenge the center and create counterplay.",
+        "White: Develop with Bd3, O-O, Rc1 and Qe2, then take on c5 when Black plays ...c5 and pile up against the hanging pawns.",
+        "Black: Develop with ...Bb7 and ...Nbd7, then break with ...c5, accepting hanging c- and d-pawns in exchange for central space and active pieces.",
         "White: Control the c-file and build pressure on Black's queenside.",
-        "Black: Neutralize White's initiative and aim for a favorable endgame."
+        "Black: Ease the pin with ...h6 or trade pieces with ...Ne4, so the hanging pawns face fewer attackers."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:49:37.786Z"

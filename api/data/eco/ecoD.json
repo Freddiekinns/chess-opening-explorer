@@ -93237,7 +93237,7 @@
     "name": "QGD: 4.Bg5 Be7 5.Nf3 h6 6.Bxf6",
     "scid": "D53e",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined, known as the Exchange Variation, leads to a rich strategic battle. By trading the light-squared bishop for the knight, White cedes the bishop pair but creates a more favorable pawn structure, aiming to exploit this long-term advantage. The game revolves around White's attempts to use the minority attack and control key central squares, while Black leverages the two bishops to generate counterplay. This opening is perfect for patient, strategic players who enjoy maneuvering and accumulating small advantages based on structural understanding.",
+      "description": "This variation of the Queen's Gambit Declined leads to a rich strategic battle. By trading the dark-squared bishop for the knight, White cedes the bishop pair in return for quick development and pressure on d5; after the usual 6...Bxf6 Black's structure stays intact. The game revolves around White's central and queenside play, sometimes with a minority attack after an exchange on d5, while Black leverages the two bishops and breaks with ...c5 or ...c6 and ...e5. This opening is perfect for patient, strategic players who enjoy manoeuvring and accumulating small advantages based on structural understanding.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93278,8 +93278,8 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White: Initiate a queenside minority attack with a4 and b4-b5 to create a weakness on c6. Control the center, often aiming to place a knight on the e5 outpost. Systematically improve piece placement while restricting Black's bishops.",
-        "Black: Utilize the bishop pair to create threats and control key diagonals. Prepare the ...c5 pawn break to challenge White's central space advantage. Neutralize White's queenside pressure and seek counterplay on the kingside or in the center."
+        "White: After 6...Bxf6, play e3 and Rc1 or Qb3 against d5 and b7, or exchange on d5 to reach a Carlsbad structure and a minority attack with the b-pawn. A knight on e5 can blunt Black's bishops.",
+        "Black: Recapture with the bishop and use the bishop pair to control key diagonals. Prepare the ...c5 pawn break, or ...c6 and ...Nd7, to challenge White's central space and neutralise the pressure on d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:43:57.914Z"
@@ -93294,7 +93294,7 @@
     "name": "QGD: 4.Bg5 Be7 5.Nf3 h6 6.Bxf6 Bxf6",
     "scid": "D53f",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined is a classical and deeply strategic battle. By trading the bishop for the knight on f6, White cedes the bishop pair to Black in exchange for solid central control and long-term pressure on the light squares. The resulting positions are rich in positional nuance, focusing on pawn structure, piece maneuvering, and the strategic duel between Black's two bishops and White's space advantage. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding long-term plans.",
+      "description": "This variation of the Queen's Gambit Declined is a classical and deeply strategic battle. By trading the bishop for the knight on f6, White cedes the bishop pair to Black in exchange for quick development and a firm hold on the centre, with Black's light-squared bishop on c8 still hemmed in by the e6-pawn. The resulting positions are rich in positional nuance, focusing on pawn structure, piece manoeuvring, and the strategic duel between Black's two bishops and White's space advantage. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding long-term plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93336,10 +93336,10 @@
         "Queenside Minority Attack"
       ],
       "common_plans": [
-        "White: Solidify the center with e3, prepare the central e3-e4 pawn break, control the light squares, and potentially launch a queenside minority attack with b4-b5.",
-        "Black: Utilize the bishop pair, prepare the liberating ...c7-c5 pawn break to challenge White's center, control the e4-square, and develop queenside play.",
-        "White: Maneuver knights to strong outposts (e.g., Ne5) to challenge Black's bishops and control the center.",
-        "Black: Reposition the f6-bishop to a more active diagonal (e.g., g7 or d8-h4) and create pressure on White's kingside or center."
+        "White: Continue with e3 and Rc1 or Qb3 to press on d5 and the queenside, or exchange on d5 to reach a Carlsbad structure and a minority attack with the b-pawn; a central e3-e4 push is another aim.",
+        "Black: Use the bishop pair, prepare the liberating ...c7-c5 pawn break to challenge White's centre, control the e4-square, and develop queenside play.",
+        "White: Manoeuvre knights to strong outposts (e.g., Ne5) to challenge Black's bishops and control the centre.",
+        "Black: Keep the f6-bishop on its long diagonal, aimed at d4 and the queenside, and back it up with ...c6 and ...Nd7 or with the ...c5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:44:14.080Z"
@@ -134515,7 +134515,7 @@
     "moves": "1. d4 d5 2. e4 dxe4 3. Nc3 Bf5 4. f3 exf3 5. Qxf3 Bc8",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Zeller Defense is a sharp and critical response to the Blackmar-Diemer Gambit, where Black immediately challenges White's central intentions. White sacrifices a pawn for a powerful initiative and attacking chances, aiming to exploit open files and rapid development. This opening leads to a tactical, double-edged game ideal for aggressive players who thrive on calculating complex variations and fighting for the initiative from the very first moves.",
+      "description": "The Zeller Defence is a sharp and critical response to the Blackmar-Diemer Gambit: Black develops the bishop to f5 early and, after 5.Qxf3, retreats it to c8, where it guards the b7-pawn that the queen attacks. White has given a pawn for a powerful initiative and attacking chances, aiming to exploit the half-open f-file and rapid development. This opening leads to a tactical, double-edged game ideal for aggressive players who thrive on calculating complex variations and fighting for the initiative from the very first moves.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -134558,9 +134558,9 @@
         "Defensive Consolidation"
       ],
       "common_plans": [
-        "White: Develop quickly with Nf3, Bc4, and O-O, aiming to build a decisive attack against the f7-pawn and the uncastled Black king.",
-        "Black: Consolidate the position with ...Nf6, ...e6, and ...Be7, aiming to complete development, neutralize White's threats, and leverage the extra pawn in the long run.",
-        "White: Use the open e and f-files for rooks to pressure Black's center and kingside.",
+        "White: Develop quickly with Bf4 or Be3, Bc4, Nge2 and castling, using the f3-queen against f7 and b7 and aiming at the uncastled black king.",
+        "Black: Consolidate the position with ...Nf6, ...e6, and ...Be7, aiming to complete development, neutralise White's threats, and leverage the extra pawn in the long run.",
+        "White: Use the half-open e- and f-files for the rooks to pressure Black's centre and kingside.",
         "Black: Seek counterplay by challenging White's center or creating threats on the queenside once the initial attack is weathered."
       ],
       "version": "1.0",

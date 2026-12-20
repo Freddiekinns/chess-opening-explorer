@@ -12680,7 +12680,7 @@
     "moves": "1. b3 d5 2. Ba3",
     "name": "Nimzo-Larsen Attack: Graz Attack",
     "analysis_json": {
-      "description": "The Graz Attack is a provocative and rare sideline in the Nimzo-Larsen Attack, characterized by the surprising move 2. Ba3. Instead of a quiet fianchetto, White immediately challenges Black's central control, aiming to disrupt development and create structural imbalances, often by exchanging the bishop for a knight on c6. This opening leads to sharp, unconventional positions and is perfect for creative, aggressive players who enjoy taking their opponents out of their comfort zone from the very beginning.",
+      "description": "The Graz Attack is a provocative and rare sideline in the Nimzo-Larsen Attack, characterised by the surprising move 2. Ba3. Instead of a quiet fianchetto, White puts the dark-squared bishop on the a3-f8 diagonal, where it eyes e7 and f8 and offers to trade off Black's dark-squared bishop, which can cost Black the right to castle if the king has to recapture. This leads to unconventional positions and suits creative players who enjoy taking their opponents out of their comfort zone from the very beginning.",
       "style_tags": [
         "Aggressive",
         "Unorthodox",
@@ -12723,9 +12723,9 @@
         "Unbalancing the position"
       ],
       "common_plans": [
-        "For White, exchange the bishop on c6 to inflict doubled pawns, then target the weakened structure and control the dark squares.",
-        "For Black, challenge the a3 bishop with moves like ...c6 or ...e6, complete development, and aim to use the long-term advantage of the bishop pair.",
-        "White often continues with e3, Nf3, and Bb2, controlling the center and preparing to exert pressure on the queenside.",
+        "For White, trade the dark-squared bishops on f8 if Black opens the diagonal with ...e6 or ...e5 too early, so that Black has to recapture with the king, then develop with e3, Nf3 and c4.",
+        "For Black, claim the centre with ...Nf6 and ...c5, which blocks the a3-bishop's diagonal, or fianchetto with ...g6 and ...Bg7 so that the f8-bishop is never exposed to the trade on f8.",
+        "White often continues with e3, Nf3, and Bb2, controlling the centre and preparing to exert pressure on the queenside.",
         "Black seeks to solidify the center, prove White's opening was merely eccentric, and exploit any developmental lag."
       ],
       "version": "1.0",
@@ -97843,7 +97843,7 @@
     "name": "Neo-Benoni: 3.g3 cxd4",
     "scid": "A46f",
     "analysis_json": {
-      "description": "The Neo-Benoni with 3.g3 cxd4 is a flexible and strategic approach where White sidesteps the sharpest Benoni lines. By fianchettoing the king's bishop, White aims for solid central control and long-term pressure, while Black immediately clarifies the tension to seek active counterplay. This opening leads to a dynamic, asymmetrical game ideal for strategic players who appreciate maneuvering and understanding pawn structure nuances.",
+      "description": "The Neo-Benoni with 3.g3 cxd4 is a flexible and strategic approach where White sidesteps the sharpest Benoni lines. By fianchettoing the king's bishop, White aims for solid central control and long-term pressure, while Black immediately clarifies the tension to seek active counterplay. This opening leads to a dynamic, asymmetrical game ideal for strategic players who appreciate manoeuvring and understanding pawn structure nuances.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -97883,8 +97883,8 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Recapture with Nxd4, complete the kingside fianchetto (Bg2), control the center, and use the a-pawn to restrict Black's queenside.",
-        "Black: Challenge the center with ...d6 and ...e5, or create queenside pressure with the ...b5-b4 push and a fianchettoed bishop on b7."
+        "White: Recapture with Nxd4, fianchetto with Bg2 and castle, and consider c4 for a Maróczy-type or Symmetrical English structure.",
+        "Black: Hit the d4-knight with ...e5 or ...Qb6, or strike in the centre with ...d5; ...g6 and ...Bg7 can contest the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:01:36.668Z"

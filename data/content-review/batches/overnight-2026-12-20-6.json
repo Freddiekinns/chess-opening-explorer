@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp2pp1p/1n1p2p1/8/2PP4/2N1B3/PP3PPP/R2QKBNR b KQkq - 1 7",
+      "name": "Alekhine: Exchange, 5...cxd6 6.Nc3 g6 7.Be3",
+      "eco": "B03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, center, maneuvering). Plans checked: Nf3, Be2 or Bd3, O-O, f4; ...Bg7, ...O-O, ...Nc6, ...e5; Qd2 and Bh6.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/2N1B3/PPP1BPPP/R2Q1RK1 b kq - 3 8",
+      "name": "Sicilian: Taimanov, 6.Be3 a6 7.Be2 Nf6 8.O-O",
+      "eco": "B49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 spoke of a knight outpost on d5, which the e6-pawn covers; now f4 and Bf3 reinforcing e4 against ...d5 (first version said Bf3 pressed d5, rejected, then fixed and re-accepted). Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp2ppbp/6p1/2p5/3PP3/2P1B3/P4PPP/R2QKBNR w KQkq - 0 8",
+      "name": "Gruenfeld: Exchange, 7.Be3 c5",
+      "eco": "D85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's ...Qb6 and ...Rfd8 (Black has not castled) replaced with ...Nc6, ...Bg4, ...cxd4 and ...Qa5 after 8.Qd2, with the queenside majority. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p1p1pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Semi-Slav Defense: Accelerated Meran Variation",
+      "eco": "D45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (characterized, analyzed, maneuvering, center). Plans checked: ...b5 and ...Bb7, a4, b3 or c5, ...e5.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/8/4n3/3PP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "King's Pawn Game: Schulze-Müller Gambit",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans made concrete: White chases the knight with d5 and f4 (4...Nc6 5.d5 Ne5 6.f4); Black retreats it and returns material if needed (old plan had ...d5 challenging the centre). Spelling (center, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1nppp/4p3/3pP3/1b1P4/P1N5/1PP2PPP/R1BQKBNR b KQkq - 0 5",
+      "name": "French: Winawer, Advance, 4...Ne7 5.a3",
+      "eco": "C16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 rerouted the light-squared bishop to a2 or b1; plan 4 had the e7-knight supporting the queenside 'via ...c6'. Now Qg4 against g7 after 5...Bxc3+ 6.bxc3 with a4 and Ba3, and ...Nf5 or ...Ng6 with ...Nbc6 (first version of plan 3 omitted the exchange, rejected, then fixed and re-accepted). Spelling (center, Maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkbnr/pp3ppp/2p1p3/3p4/3PP3/2N2Q1P/PPP2PP1/R1B1KB1R b KQkq - 0 6",
+      "name": "Caro-Kann: Two Knights, 3...Bg4 4.h3 Bxf3 5.Qxf3 e6 6.d4",
+      "eco": "B11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 proposed a d5 break with Black's pawn on d5; plan 2's ...dxe4 and ...c5 replaced with ...Nf6, ...Nbd7 and ...Bb4 or ...Be7 keeping the c6-d5-e6 structure; castling written 0-0. Spelling (maneuvering, Utilize, Neutralize, center, favorable).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn2kb1r/pp3ppp/2p1pn2/q4b2/2BP4/2N2N2/PPPB1PPP/R2QK2R w KQkq - 0 8",
+      "name": "Scandinavian: 2...Qxd5, Main Line, 6.Bc4 Bf5 7.Bd2 e6",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's 'queenside minority attack with ...b5-b4' and plan 3's Bd2 rerouting to c3 or e1 replaced with ...Nbd7, ...Bb4 or ...Be7 and ...O-O, and the discovered attack on the a5-queen when the c3-knight moves; plan 1 adds Qe2 and O-O-O. Spelling (Defense, neutralizing, Maneuver, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/8/8/2BpP3/8/PPPP1PPP/RNBQK2R b KQkq - 1 5",
+      "name": "Spanish: Bird's, 5.Bc4",
+      "eco": "C61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said f2-f4 undermines d4 (it cannot); now c3 against d4, castling, the c4-bishop on f7 and e5 against a knight on f6. Spelling (favor, memorization, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/pppp1pbp/4p1p1/8/2BPP3/5Q2/PPP2PPP/RNB1K1NR b KQkq - 0 4",
+      "name": "Modern Defense",
+      "eco": "B06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had ...Nf6 and ...Nc6 harassing the queen on f3 (neither attacks it); now ...Ne7 and ...Nbc6 against d4 before ...d5. Spelling (defense, neutralizing, center).",
+      "severity": "minor"
+    }
+  ]
+}

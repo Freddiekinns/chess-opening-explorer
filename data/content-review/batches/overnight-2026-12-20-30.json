@@ -9,8 +9,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 2 put the light-squared bishop on b7 behind Black's own d5-pawn; now ...Nf6, ...Nc6, ...Bc5 or ...Be7 and ...e5 against the d4-knight. Spelling (center, maneuvering).",
+      "severity": "minor"
     },
     {
       "fen": "rnbqkbnr/p2ppppp/1p6/2P5/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 3",
@@ -19,8 +20,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 1 had ...Qb6 after ...axb6, with a pawn standing on b6; now the a-file against a2 and ...Nc6, ...e6, ...Bb7 or ...Ba6. Spelling.",
+      "severity": "substantive"
     },
     {
       "fen": "rnbqkbnr/ppp2ppp/3p4/8/2PPp3/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4",
@@ -29,8 +31,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 2 relied on f2-f3 alone; now Ng5 or Nfd2 and Nc3 against e4, with f3 or g4 against a pawn on f5. Spelling (defense).",
+      "severity": "minor"
     },
     {
       "fen": "r1bqkbnr/1pp3pp/p1p2p2/4p3/4P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 0 6",
@@ -39,8 +42,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 1 gave White a minority attack with a4 and b4, which does not fit this structure; now d4 and the 4-against-3 kingside majority for the endgame. Spelling.",
+      "severity": "substantive"
     },
     {
       "fen": "rnbqkb1r/pp3ppp/3ppn2/8/3NP3/2N5/PPP1BPPP/R1BQK2R b KQkq - 1 6",
@@ -49,8 +53,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Castling written 0-0 in plans 1 and 2, and plan 1 repeated the Be2 already played; now O-O, Be3, f4, Kh1, Qe1-g3. Spelling (maneuvering, center).",
+      "severity": "format"
     },
     {
       "fen": "rnbqkb1r/pp2pppp/5n2/2pp2B1/3P4/2N5/PPP1PPPP/R2QKBNR w KQkq - 0 4",
@@ -59,8 +64,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 1 was vague (\"control light squares\"); now Bxf6 to damage the pawns, e3 or e4, and queenside castling. Spelling.",
+      "severity": "minor"
     },
     {
       "fen": "rn1qkb1r/ppp1pppp/4bn2/8/2pP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 2 5",
@@ -69,8 +75,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 1 had Na4 challenging the e6-bishop, which it does not attack; plan 2 had a3 and b4 against c4; plan 3 had ...c5 and ...Nc6. Now Ng5 against the bishop, a4 to stop ...b5, and ...c6 and ...b5 to hold c4. Spelling.",
+      "severity": "substantive"
     },
     {
       "fen": "rnbq1rk1/ppp1ppbp/5np1/3p4/2PP4/2N2NP1/PP2PPBP/R1BQK2R b KQ - 5 6",
@@ -79,8 +86,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Plan 3 had White recapturing on c4 \"with Qa4+ first\", but Black has castled so Qa4 is not check; now Qa4 and Qxc4 or e4, and the central majority. Spelling (fianchettos, Gruenfeld, maneuvering).",
+      "severity": "substantive"
     },
     {
       "fen": "rnbqkb1r/ppp2pp1/4pn1p/3p2B1/2PP4/5N2/PP2PPPP/RN1QKB1R w KQkq - 0 5",
@@ -89,8 +97,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Overview said 4...h6 decides the fate of White's light-squared bishop; the bishop on g5 is the dark-squared one. Spelling.",
+      "severity": "substantive"
     },
     {
       "fen": "r1bqkb1r/1p3ppp/p1nppn2/6B1/3NP3/2N5/PPPQ1PPP/R3KB1R w KQkq - 0 8",
@@ -99,8 +108,9 @@
       "views": 0,
       "people": 0,
       "reason": "unreviewed",
-      "verdict": null,
-      "notes": ""
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
     }
   ]
 }

@@ -40720,5 +40720,65 @@
     "verdict": "fixed",
     "contentHash": "fa2c133f22b25ab1",
     "notes": "Plan 1 had the c3-knight going via e2 to g3 'to attack f6'; now rooks to the centre files and Ne2 towards d4 or f4. Spelling (neutralize, maneuvering, center)."
+  },
+  "r1bqk2r/pppp1ppp/1bn2n2/8/1PBpP3/2P2N2/P4PPP/RNBQK2R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "d3e2283c5a087ebd",
+    "notes": "Plan 1 used an open b-file (White's b-pawn is on b4); now e5 against the f6-knight, cxd4 when possible and a4-a5 against the b6-bishop. Spelling (Center, center, Neutralize, favorable)."
+  },
+  "r1bqkb1r/pp1n2pp/2n1pp2/3pP3/3P4/3B4/PP1NNPPP/R1BQK2R w KQkq - 0 9": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "64c131abde1aea0e",
+    "notes": "Plan 2 gave Black a minority attack with ...b5-b4; plan 1 was muddled ('targeting the d4 pawn as a strength'); overview called the f-file open. Now White's play against the backward e6-pawn and e5, and Black's half-open f-file, pressure on the isolated d4-pawn and ...e5."
+  },
+  "rnbqkb1r/pppp1pp1/4pn1p/8/3P3B/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "7aa5bdd2d59f3482",
+    "notes": "Plan 4 had ...g5 'breaking the pin' on f6; the e7-pawn shields d8, so there is no pin. Now ...g5 chasing the bishop or a quiet ...Be7/...O-O. Spelling (center, maneuvers)."
+  },
+  "rn1qk2r/pbpp1ppp/1p2pn2/8/1bPP4/2N2N2/PPQ1PPPP/R1B1KB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "60a75bfe2c19edc9",
+    "notes": "Spelling only (maneuvering, center)."
+  },
+  "rnbqkbnr/pppp2pp/4p3/5p2/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "1d262da470a134ea",
+    "notes": "Plan 3 was vague; now Nc3 and d3 preparing e2-e4. Castling written 0-0. Spelling (Defense, center)."
+  },
+  "r1bqkb1r/p2n1ppp/2p1pn2/1p6/3P4/2NBPN2/PP3PPP/R1BQK2R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "88a3b267f4830437",
+    "notes": "Plan 1 had e3-e4 attacking a d5-pawn that ...dxc4 has removed; now e4 met by ...b4 or ...c5, and a4 against b5. Spelling (Defense, center, Maneuver)."
+  },
+  "rnbq1rk1/pp2ppbp/3p1np1/2p3B1/2PP4/2N1PN2/PP3PPP/R2QKB1R w KQ - 0 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "88d29027a7b98459",
+    "notes": "Spelling only (center, maneuvering, favorable)."
+  },
+  "rnbqkbnr/3p1ppp/p3p3/1p6/3NP3/2NB4/PPP2PPP/R1BQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "5f9f9ac4e9a6606b",
+    "notes": "Plan 4 proposed a Hedgehog structure, which doesn't fit after ...b5; now ...Nf6/...Be7 and ...b4 against the c3-knight's defence of e4. Spelling (centered, outmaneuvering)."
+  },
+  "rnbq1rk1/ppp1ppbp/6p1/8/2BPP3/2P5/P4PPP/R1BQK1NR w KQ - 3 8": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "4c8093c0c49b4980",
+    "notes": "Plan 4 had Black exchanging a bishop for a knight on c3 (the c3-knight was exchanged on move 5); plan 2's passed d-pawn needed qualifying. Now ...c5, ...Nc6, ...Bg4, ...Qa5 or ...Qc7 and the c-file, and d4-d5 for White; plan 1 adds Ne2, Be3, O-O and f3. Spelling (center)."
+  },
+  "r1bqk1nr/ppp1npbp/3p2p1/3Pp3/2P1P3/2N1B3/PP3PPP/R2QKBNR w KQkq - 1 7": {
+    "reviewedAt": "2026-12-20",
+    "verdict": "fixed",
+    "contentHash": "cf0110c0fa927861",
+    "notes": "Overview and plan 1 had White attacking on the kingside with f4; with the centre locked White plays c5, or g4 and h4 against ...f5; plan 4 said ...f5 activates the g7-bishop (the e5-pawn blocks it). Reviewer rejected a claim that the g8-knight usually goes to f6 first; reworded and re-accepted. Spelling (Defense, characterized, maneuvering, Utilize)."
   }
 }

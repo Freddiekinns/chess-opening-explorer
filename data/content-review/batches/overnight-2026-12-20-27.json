@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "r1bqk2r/pppnppbp/3p1np1/8/2PPP3/2N2P2/PP4PP/R1BQKBNR w KQkq - 1 6",
+      "name": "King's Indian: Saemisch, 5...Nbd7",
+      "eco": "E80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/p1p1bpp1/1p2pn1p/3P4/3P3B/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 8",
+      "name": "QGD: Tartakower, 8.cxd5",
+      "eco": "D58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 and 3 gave White a minority attack against c6 and pressure on \"Black's d5-pawn\", but after 8.cxd5 the d5-pawn is White's until Black recaptures and Black has played ...b6, not ...c6. Overview and plans now cover the recapture choice, ...c5 and hanging pawns, and Rc1, Qa4, Qa3. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N3P1/PPP2P1P/R1BQKBNR b KQkq - 0 4",
+      "name": "Pirc Defense: Sveshnikov System",
+      "eco": "B07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pppp2pp/4p3/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Dutch: Staunton Gambit, 3.Nc3 e6",
+      "eco": "A82",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 wrote castling 0-0 and used an \"open e-file\"; now development, the f3 gambit idea and winning back e4 with Nxe4. Spelling (neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/4pnp1/3p4/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - - 0 7",
+      "name": "Neo-Gruenfeld, 6.O-O e6",
+      "eco": "D77",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had b4 and Rb1 as a common queenside plan; now Nc3 with Qb3 or b3 and Bb2, and the e2-e4 advance. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/6p1/2p5/2BPP3/2P5/P3NPPP/R1BQ1RK1 b - - 1 9",
+      "name": "Gruenfeld: Classical Exchange, 9.O-O",
+      "eco": "D87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 told Black to play ...c5, already on the board; plan 3 sent a knight on a Ne2-g3-f5 route; plan 4 used the a-file. Now ...Nc6, ...Bg4, ...cxd4 and ...Na5 (reviewer rejection on ...Na5 fixed), Be3, Rc1 and f3, and the queenside majority. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/p2pppbp/2p3p1/4P3/8/2N1B3/PPP2PPP/R2QKB1R w KQkq - 1 9",
+      "name": "Sicilian: Accelerated Fianchetto, Modern, 6.Be3 Nf6 7.Nxc6 bxc6 8.e5 Ng8",
+      "eco": "B34",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 2 had Black breaking with ...d5 and rerouting the g8-knight to e7 (blocked by the e7-pawn); now ...d6 or ...f6 against e5, the knight via h6 and f5, and ...Qa5 with ...Rb8.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kb1r/ppp2ppp/2n5/7q/3pn3/2N2N2/PPP2PPP/R1BQR1K1 w kq - 2 9",
+      "name": "Two Knights: Classical, 8.Nc3 Qh5",
+      "eco": "C56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview missed that the e4-knight is pinned on the e-file so White wins the piece back; plan 1 had g3 gaining time on the h5-queen, which it does not attack. Now Nxe4 and Bg5 or Neg5. Spelling (defense).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppnbppp/4pn2/3p4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R w KQ - 1 7",
+      "name": "Queen's Gambit Declined: Harrwitz Attack, Two Knights Defense",
+      "eco": "D37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said ...c5 frees the c8-bishop; plan 3 rerouted the \"b8-knight\" via f8, which holds a rook, when the knight is already on d7. Now ...c5 or ...dxc4 with ...e5, and ...c6, ...b6, ...a5 against a c5 chain.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pppppppp/5n2/8/3P2P1/8/PPP1PP1P/RNBQKBNR b KQkq - 0 2",
+      "name": "Indian Defense: Gibbins-Weidenhagen Gambit",
+      "eco": "A45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": ""
+    }
+  ]
+}

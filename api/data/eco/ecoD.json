@@ -70108,7 +70108,7 @@
       "ct": "Queen's Gambit Declined, Harrwitz Attack"
     },
     "analysis_json": {
-      "description": "The Harrwitz Attack is a modern and ambitious system against the Queen's Gambit Declined, characterized by White's early Bf4. This move avoids the classic 'bad bishop' problem and puts immediate, subtle pressure on Black's center. Black's Two Knights setup is a solid and flexible response, preparing for central counter-breaks. The resulting game is a deep, strategic battle focused on maneuvering, pawn structure, and long-term planning, ideal for players who enjoy outwitting their opponents in complex positions.",
+      "description": "The Harrwitz Attack is a modern and ambitious system against the Queen's Gambit Declined, characterised by White's early Bf4. This move avoids the classic 'bad bishop' problem and puts immediate, subtle pressure on Black's centre. Black's Two Knights setup is a solid and flexible response, preparing for central counter-breaks. The resulting game is a deep, strategic battle focused on manoeuvring, pawn structure, and long-term planning, ideal for players who enjoy outwitting their opponents in complex positions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -70150,8 +70150,8 @@
       ],
       "common_plans": [
         "White: Play c5 to gain space and restrict Black, or prepare a minority attack with a3 and b4 to create a weakness on c6.",
-        "Black: Prepare and execute the liberating ...c5 pawn break to challenge the center and free the c8-bishop.",
-        "Black: Solidify the position and reroute the b8-knight (e.g., via f8 to g6) to challenge White's control.",
+        "Black: Prepare the liberating ...c5 break to challenge the centre, or ...dxc4 followed by ...c5 or ...e5 to free the c8-bishop.",
+        "Black: If White plays c5, undermine the queenside chain with ...c6, ...b6 and ...a5; otherwise keep a solid set-up and wait for the right moment for a central break.",
         "White: Maintain the tension, improve piece placement, and react to Black's central break, often leading to an IQP or hanging pawns structure."
       ],
       "version": "1.0",
@@ -97469,7 +97469,7 @@
     "name": "QGD: Tartakower, 8.cxd5",
     "scid": "D58s",
     "analysis_json": {
-      "description": "The Tartakower Defense is a highly respected and solid system against the Queen's Gambit Declined. White's 8.cxd5 immediately clarifies the central tension, leading to a strategically rich middlegame where long-term planning is paramount. The resulting positions are typically balanced and require deep positional understanding, focusing on themes like the minority attack and control of key files. This opening is perfect for strategic players who enjoy maneuvering and accumulating small advantages over a long game.",
+      "description": "The Tartakower Defence is a highly respected and solid system against the Queen's Gambit Declined. White's 8.cxd5 clarifies the central tension at once and asks Black to choose a recapture: 8...Nxd5 trades pieces (9.Bxe7 Qxe7 10.Nxd5 exd5), while 8...exd5 keeps more material on the board. Either way Black gets a pawn on d5, develops with ...Bb7 or ...Be6 and aims for ...c5, accepting hanging pawns on c5 and d5 in return for active pieces, while White plays against them along the c-file. This opening is perfect for strategic players who enjoy manoeuvring and accumulating small advantages over a long game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97510,9 +97510,9 @@
         "Central Pawn Tension"
       ],
       "common_plans": [
-        "White: Execute a queenside minority attack with b4-b5 to create a weakness on c6.",
-        "Black: Develop the light-squared bishop to b7, control the center, and neutralize White's queenside pressure.",
-        "White: Maneuver pieces to control the c-file and exert pressure on Black's d5-pawn.",
+        "White: Put a rook on c1 and use the queen on the queenside (Qa4 and Qa3, as in the Fischer-Spassky line) to pressure c5 once Black plays ...c5, aiming to leave Black with weak hanging pawns.",
+        "Black: Recapture on d5, develop the light-squared bishop to b7 or e6, and prepare ...c5; hanging pawns on c5 and d5 give the pieces active play.",
+        "White: Develop with Bd3 or Bb5 and castle, then decide whether to take on c5, which can leave Black with hanging pawns or an isolated d-pawn, or to keep up the pressure on the c-file.",
         "Black: Seek counterplay by challenging White's central control, often preparing a ...c5 pawn break."
       ],
       "version": "1.0",
@@ -110933,7 +110933,7 @@
     "name": "Neo-Gruenfeld, 6.O-O e6",
     "scid": "D77b",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 6...e6 is a highly solid and strategic system for Black, transposing the game into a character more akin to a Catalan or Queen's Gambit Declined. Instead of the sharp, open battles of the main Gruenfeld, Black creates a robust pawn structure, leading to a complex maneuvering game. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding the nuances of pawn breaks and piece placement.",
+      "description": "The Neo-Gruenfeld with 6...e6 is a highly solid and strategic system for Black, transposing the game into a character more akin to a Catalan or Queen's Gambit Declined. Instead of the sharp, open battles of the main Gruenfeld, Black creates a robust pawn structure, leading to a complex manoeuvring game. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding the nuances of pawn breaks and piece placement.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -110974,7 +110974,7 @@
         "Light-square vs. Dark-square control"
       ],
       "common_plans": [
-        "White's Plan: Utilize the powerful Bg2 to control the long diagonal, often preparing the e2-e4 pawn break to seize the center. Queenside expansion with b4 and Rb1 is also a common strategy to gain space.",
+        "White's Plan: Use the Bg2 against Black's queenside, with Nc3 and Qb3 or b3 and Bb2, and prepare the e2-e4 advance (after Nc3 or Nbd2) to gain central space.",
         "Black's Plan: Prepare and execute the ...c7-c5 pawn break to challenge White's central pawn duo and open lines for their pieces. An alternative plan involves the ...b6 and ...Bb7 fianchetto, creating a solid defensive setup and fighting for control of the light squares."
       ],
       "version": "1.0",
@@ -121674,7 +121674,7 @@
     "name": "Gruenfeld: Classical Exchange, 9.O-O",
     "scid": "D87e",
     "analysis_json": {
-      "description": "The Classical Exchange Gruenfeld is a battleground of strategic opposites, pitting White's formidable pawn center against Black's dynamic flank counter-pressure. The resulting positions are sharp and complex, demanding precise calculation and a deep understanding of long-term plans. This opening is perfect for ambitious, well-prepared players who thrive in double-edged situations where both tactical acuity and strategic vision are essential for success.",
+      "description": "The Classical Exchange Gruenfeld is a battleground of strategic opposites, pitting White's formidable pawn centre against Black's dynamic flank counter-pressure. The resulting positions are sharp and complex, demanding precise calculation and a deep understanding of long-term plans. This opening is perfect for ambitious, well-prepared players who thrive in double-edged situations where both tactical acuity and strategic vision are essential for success.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -121718,9 +121718,9 @@
       ],
       "common_plans": [
         "White: Advance the d-pawn (d5) to cramp Black and launch a kingside attack.",
-        "Black: Exert maximum pressure on the d4-pawn with pieces and the ...c5 break.",
-        "White: Use the space advantage to maneuver pieces for an attack, often via Ne2-g3-f5.",
-        "Black: Create queenside counterplay, often targeting the c3 pawn and using the a-file."
+        "Black: Pile up on d4 with ...Nc6, ...Bg4 (hitting the e2-knight that guards it) and ...cxd4, and use ...Na5 to drive the c4-bishop off the a2-g8 diagonal.",
+        "White: Develop with Be3 and Rc1, meet ...Bg4 with f3, and keep the c4-bishop aimed at f7 while preparing d5 to gain space.",
+        "Black: Use the queenside pawn majority (a- and b-pawns against White's lone a-pawn once the c-pawns are exchanged) as a long-term trump, and target the c3-pawn while White's centre is still fluid."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:14:10.121Z"

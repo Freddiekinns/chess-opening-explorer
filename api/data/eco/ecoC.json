@@ -117136,7 +117136,7 @@
     "name": "Spanish: Open Berlin, 5.d4 Nd6 Queenswap",
     "scid": "C67r",
     "analysis_json": {
-      "description": "This variation of the Open Spanish, famously known as the 'Berlin Wall', leads directly into a complex, queenless middlegame or endgame. The character of the game is highly strategic, revolving around the classic imbalance of White's superior pawn structure versus Black's bishop pair. This opening is perfect for patient, technical players who excel in understanding subtle positional nuances and have strong endgame technique, rather than those seeking immediate tactical fireworks.",
+      "description": "This is the Berlin Wall endgame: after 8.Qxd8+ Kxd8 the queens are gone, Black has lost the right to castle and has doubled c-pawns, but owns the bishop pair and a very solid structure. White has a healthy 4-against-3 kingside majority (e5, f2, g2 and h2 against f7, g7 and h7), while Black's queenside majority is crippled by the doubled pawns, so White has a small but lasting edge and Black a hard position to break down. It is a line for patient, technical players with good endgame technique, not for those seeking early tactics.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -117176,10 +117176,10 @@
         "King Activity"
       ],
       "common_plans": [
-        "White aims to use their kingside pawn majority, often trying to create a passed e-pawn, while restricting Black's bishops and targeting the doubled c-pawns.",
-        "Black leverages the bishop pair for long-range control, maintains the strong knight on f5, and seeks counterplay by challenging White's central control.",
-        "Both sides will activate their king early, often bringing it towards the center to participate in the struggle.",
-        "White often plays Re1 to support the e-pawn and prepares to challenge Black's knight on f5 with moves like h3 and g4."
+        "White: Make the kingside majority count: h3 and g4 drive the knight from f5, and with the f3-knight moved, f4 and f5 can create a passed pawn or cramp Black's bishops.",
+        "Black: Tuck the king away on e8 or c8, develop with ...h6 or ...h5 (to discourage g4) and ...Be6 or ...Bd7, and keep the bishop pair for when the position opens; ...b6 and ...c5 tidy up the queenside.",
+        "Both sides will activate their king early, often bringing it towards the centre to participate in the struggle.",
+        "White: Develop with Nc3 and Rd1 (often with check after ...Kxd8), and use h3 and g4 to dislodge the knight from f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:10:55.715Z"
@@ -153354,7 +153354,7 @@
     "eco": "C39",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Kolisch Defense is a solid and reliable response to the sharp Kieseritzky Gambit. By immediately challenging the advanced knight with 5...d6, Black forces a clarification of the position, often leading to White recapturing with 6.Nxg4. This transforms the game from a wild tactical melee into a more strategic and dynamic struggle, where White's open f-file and initiative are balanced against Black's solid development and central counter-play. It's an excellent choice for players who enjoy the dynamic nature of the King's Gambit but prefer to navigate a more controlled and strategically rich middlegame.",
+      "description": "The Kolisch Defence meets the Kieseritzky Gambit's 5.Ne5 with 5...d6, driving the knight away. After 6.Nxg4 White has won back the g-pawn, so material is level, and the fight is over Black's advanced f4-pawn: if White regains it with d4 and Bxf4, White is a pawn up with a strong centre, so Black develops quickly and tries to hold it. Black's broken kingside means neither king is entirely safe. It is a sharp, open line for players who like the King's Gambit but want a clearer structure.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -153395,9 +153395,9 @@
         "Development Race"
       ],
       "common_plans": [
-        "White aims to complete development with d4, Bc4, and castling, using the open f-file to build an attack against Black's king.",
-        "White often tries to restrain Black's pieces and exploit the slightly weakened Black kingside pawn structure.",
-        "Black focuses on rapid and solid development with ...Nf6, ...Be7, and ...0-0, neutralizing White's immediate threats.",
+        "White: Win back the f4-pawn with d4 and Bxf4 (or Nc3 and Qf3), then castle and use the half-open f-file once the pawn has gone.",
+        "White: Keep the g4-knight active against f6 and h6, and use Black's missing g-pawn to make the black king's position uncomfortable.",
+        "Black: Develop rapidly with ...Nf6 (after Nxf6+ Qxf6 the queen guards f4), ...Nc6 and ...Be7, and keep the f4-pawn as long as possible.",
         "Black prepares central counterplay, often with ...c6 followed by a ...d5 pawn break to challenge White's control and open lines for their own pieces."
       ],
       "version": "1.0",

@@ -15088,7 +15088,7 @@
     "name": "QGD: Austrian, Rubinstein, 4.Nf3",
     "scid": "D06c",
     "analysis_json": {
-      "description": "The Austrian Defense with 4.Nf3 is a dynamic and strategically rich response to the Queen's Gambit. By challenging the center immediately with 2...c5, Black creates an unbalanced game that often revolves around an Isolated Queen's Pawn (IQP) structure. This opening is ideal for players who enjoy complex middlegames, understand how to leverage piece activity, and are comfortable playing with the long-term strengths and weaknesses of an isolated pawn.",
+      "description": "The Austrian Defence meets the Queen's Gambit with an immediate 2...c5. After 3.cxd5 Nf6 4.Nf3 White is briefly a pawn up, and Black usually regains it with 4...cxd4 5.Nxd4 Nxd5 (or 5.Qxd4 Qxd5, inviting a queen trade). Both sides' c- and d-pawns then disappear, leaving a symmetrical pawn structure, so the game turns on development and piece activity rather than pawn weaknesses: White has a small lead and can gain space with e4, Black aims to finish developing and equalise. It suits players who like open, simplified positions.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -15127,8 +15127,8 @@
         "Attack vs. Restraint"
       ],
       "common_plans": [
-        "For Black: Use the IQP as a springboard for a kingside attack, utilize open files for active pieces, and execute the d5-d4 pawn break to dissolve the weakness.",
-        "For White: Restrain and blockade the isolated d-pawn, exchange pieces to simplify into a favorable endgame, and exploit the weak squares around the pawn (especially d4)."
+        "Black: Win back the pawn with ...cxd4 and ...Nxd5, then complete development with ...e6 and ...Be7 or ...g6 and ...Bg7, plus ...Nc6 and ...O-O; a queen trade on d4 or d5 takes the sting out of White's lead.",
+        "White: Recapture on d4 with the knight, play e4 to gain space and drive a knight from d5, then develop quickly with Nc3, Be2 or Bc4 and O-O, using the lead in development before Black is fully mobilised."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:21:09.742Z"
@@ -23612,7 +23612,7 @@
     "name": "Slav: 4.e3 a6",
     "scid": "D11s",
     "analysis_json": {
-      "description": "The Chebanenko Slav (4...a6) is a highly flexible and solid system against the Queen's Gambit. Black's key idea is to prepare queenside expansion with ...b5, solving the problem of the light-squared bishop, while maintaining a robust central pawn structure. This opening leads to a strategically complex game, ideal for patient players who enjoy system-based approaches and maneuvering for long-term advantages rather than immediate tactical clashes.",
+      "description": "The Chebanenko Slav (4...a6) is a flexible and solid system against the Queen's Gambit. Black's key idea is ...b5, gaining queenside space and threatening ...dxc4 with the pawn protected, while the c8-bishop stays free to come out to f5 or g4 before ...e6. This leads to a strategically complex game, ideal for patient players who enjoy system-based approaches and manoeuvring for long-term advantages rather than immediate tactical clashes.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -23654,9 +23654,9 @@
         "The Light-Square Bishop Problem"
       ],
       "common_plans": [
-        "Black's Plan: Execute the ...b5 pawn break to gain queenside space and develop the c8-bishop to b7. Control the center and prepare to challenge White's space advantage.",
-        "White's Plan: Complete development with moves like Bd3, 0-0, and Qc2. Control the center and decide whether to prevent Black's ...b5 with a4 or to allow it and play against Black's extended queenside.",
-        "Black's Plan: After developing, reroute the b8-knight to d7 to support the center and prepare to challenge for the e4-square.",
+        "Black's Plan: Play ...b5 to gain queenside space and threaten ...dxc4, and develop the c8-bishop to f5 or g4 before ...e6 shuts it in.",
+        "White's Plan: Complete development with moves like Nc3, Bd3, O-O and Qc2. Decide whether to stop ...b5 with a4, meet it with b3 to hold c4, or clamp the queenside with c5.",
+        "Black's Plan: After developing, reroute the b8-knight to d7 to support the centre and prepare to challenge for the e4-square.",
         "White's Plan: Seek a central break with e3-e4 at an opportune moment to open the position and challenge Black's solid setup."
       ],
       "version": "1.0",
@@ -45165,7 +45165,7 @@
     "name": "QGA: Smyslov, 5.Bxc4 Bg7 6.O-O O-O 7.Nc3",
     "scid": "D25e",
     "analysis_json": {
-      "description": "The Smyslov Variation of the Queen's Gambit Accepted is a highly strategic and flexible system where both sides achieve harmonious development. White establishes a classical pawn center, while Black opts for a solid fianchetto setup, creating a rich, positional battle. The game revolves around White's attempt to use their space advantage versus Black's long-term pressure against the center, making it ideal for patient, strategic players who enjoy maneuvering and subtle planning.",
+      "description": "The Smyslov Variation of the Queen's Gambit Accepted is a flexible system in which both sides develop smoothly. White has regained the pawn with Bxc4 and aims to add e3-e4 for a broad centre, while Black's fianchettoed bishop on g7 and an eventual ...c5 aim at d4. The result is a positional battle over the centre, suited to patient, strategic players who enjoy manoeuvring and long-term planning.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -45205,8 +45205,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Solidify the center, often with a3 to control b4, and prepare the e3-e4 pawn break to gain space. The queen often develops to c2 to support the center and connect the rooks.",
-        "Black: Challenge White's center with an eventual ...c5 pawn break. Develop the queenside with ...Nbd7 followed by ...b5 and ...a6 to create counterplay. The fianchettoed bishop on g7 is a key piece, pressuring the d4-pawn and the long diagonal."
+        "White: Play Qe2 and Rd1, then e3-e4 to build a broad centre; h3 stops ...Bg4, and a3 can take b4 from Black's pieces.",
+        "Black: Strike at d4 with ...c5, backed by ...Nc6 and ...Bg4 pinning the f3-knight; the g7-bishop joins in once the f6-knight moves. ...a6 and ...b5, gaining time on the c4-bishop, is the other route to queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:34:11.377Z"

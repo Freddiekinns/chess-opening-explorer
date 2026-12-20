@@ -32589,7 +32589,7 @@
     "name": "Pirc: Classical, 5.h3",
     "scid": "B08b",
     "analysis_json": {
-      "description": "The Classical Pirc with 5.h3 is a modern and strategically rich system. White's fifth move is a useful prophylactic measure, preventing the annoying ...Bg4 pin and preparing a potential kingside expansion with g4. This leads to a nuanced battle where White often seeks a space advantage and a slow-building attack, while Black aims for queenside counterplay or a central pawn break. It's an excellent choice for strategic players who enjoy maneuvering and long-term planning over immediate tactical clashes.",
+      "description": "The Classical Pirc with 5.h3 is a modern and strategically rich system. White's fifth move is a useful prophylactic measure, preventing the annoying ...Bg4 pin and preparing a potential kingside expansion with g4. This leads to a nuanced battle where White often seeks a space advantage and a slow-building attack, while Black aims for queenside counterplay or a central pawn break. It's an excellent choice for strategic players who enjoy manoeuvring and long-term planning over immediate tactical clashes.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -32631,7 +32631,7 @@
       "common_plans": [
         "White: Prepare a kingside expansion with Be3, Qd2, and g4-g5 to challenge Black's knight on f6.",
         "White: Maintain central tension and restrict Black's pieces, slowly improving the position before committing to a plan.",
-        "Black: Prepare queenside counterplay with ...a6 followed by ...b5 to undermine White's d4-pawn.",
+        "Black: Use the ...c6 move to prepare ...b5, then ...b4 to drive the c3-knight away from the defence of e4; ...Qa5 is another way to put the queenside to work.",
         "Black: Build up for a central break with ...e5 or ...d5 to challenge White's space advantage and open lines for the pieces."
       ],
       "version": "1.0",
@@ -36882,7 +36882,7 @@
     "name": "Caro-Kann: English, Exchange, 4...Nf6 5.Bb5+",
     "scid": "B10l",
     "analysis_json": {
-      "description": "This variation of the Panov-Botvinnik Attack structure leads to a sharp and dynamic struggle centered around Black's isolated queen's pawn. White's early 5.Bb5+ check aims to disrupt Black's development and seize the initiative, creating an open game where tactical alertness is paramount. This opening is perfect for players who enjoy fighting for the initiative and navigating complex, unbalanced positions right from the start.",
+      "description": "Here White meets 3...cxd5 with 4.cxd5 and, after 4...Nf6, checks with 5.Bb5+ to hold on to the extra d5-pawn for a while: Black has to block on d7 before going after it. Black usually regains the pawn with ...Nxd5, and if White then plays d4 the structure is that of the Panov Attack, with White's isolated d-pawn against Black's e-pawn. White gets space, open lines and attacking chances; Black gets a fine blockade on d5. It suits players who enjoy early piece play and dynamic, open positions.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -36923,10 +36923,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Exert pressure on the isolated d5-pawn, control the d4-square, and use superior development to launch an attack.",
-        "Black: Utilize the d5-pawn as a strength to support active piece play, create counter-chances against White's king, and aim for a favorable endgame if the pawn is exchanged.",
-        "White: Trade minor pieces to simplify the position and accentuate the weakness of the d5-pawn in the endgame.",
-        "Black: Avoid premature exchanges, maintain piece activity, and use the d-pawn as a launching pad for a kingside attack."
+        "White: Hold on to d5 for as long as possible with Nc3 and Bc4, and develop quickly so that winning it back costs Black time.",
+        "Black: Block the check with ...Nbd7 or ...Bd7, then regain the pawn with ...Nxd5, preparing it with ...g6 and ...Bg7 or ...Nb6.",
+        "White: After ...Nxd5, play d4, Nf3 and O-O: an isolated d-pawn as in the Panov, giving space and open lines for an attack.",
+        "Black: Blockade the d4-pawn with a knight on d5, trade minor pieces and aim for an endgame in which the isolated pawn is a weakness."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:54:05.020Z"
@@ -84125,7 +84125,7 @@
     "name": "Sicilian: Maroczy Bind, 5...Nf6 6.Nc3 d6 7.Be2 Nxd4 8.Qxd4 Bg7",
     "scid": "B36i",
     "analysis_json": {
-      "description": "The Maroczy Bind is a highly strategic and positional system where White uses pawns on c4 and e4 to clamp down on the critical d5 square, restricting Black's central counterplay. This leads to a complex, maneuvering game where White aims to slowly build a space advantage, while Black patiently prepares pawn breaks (like ...b5) to undermine White's structure. This opening is ideal for strategic players who enjoy accumulating small advantages and appreciate the subtleties of pawn structure and piece placement over immediate tactical clashes.",
+      "description": "The Maroczy Bind is a highly strategic and positional system where White uses pawns on c4 and e4 to clamp down on the critical d5 square, restricting Black's central counterplay. This leads to a complex, manoeuvring game where White aims to slowly build a space advantage, while Black patiently prepares pawn breaks (like ...b5) to undermine White's structure. This opening is ideal for strategic players who enjoy accumulating small advantages and appreciate the subtleties of pawn structure and piece placement over immediate tactical clashes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -84167,9 +84167,9 @@
         "The 'Hedgehog' Formation"
       ],
       "common_plans": [
-        "White: Consolidate the space advantage with Be3, f3, 0-0, and Qd2, preparing to meet Black's queenside play or expand on the kingside.",
+        "White: Consolidate the space advantage with Be3, O-O and Qd2, often adding f3 and Rac1 or Rfc1, ready to meet Black's queenside play.",
         "Black: Prepare the ...b5 pawn break with ...a6 and ...Rb8 to challenge White's c4-pawn and create queenside counterplay.",
-        "Black: Reroute pieces to challenge the center, often via ...e6 and ...Be6, putting pressure on d5 and preparing to challenge White's control.",
+        "Black: Develop with ...O-O, ...Be6 and ...Qa5, then ...Rfc8 to press the c4-pawn; ...Nd7 opens the g7-bishop's diagonal towards the queen on d4.",
         "White: Exploit the d6-pawn as a potential long-term weakness, especially if Black overextends elsewhere."
       ],
       "version": "1.0",
@@ -98644,7 +98644,7 @@
     "name": "Sicilian: Taimanov, 6.Be2 a6 7.O-O",
     "scid": "B47t",
     "analysis_json": {
-      "description": "The Taimanov Sicilian with 6.Be2 is a flexible and strategically rich defense, blending solid positional foundations with dynamic potential. Unlike more volatile Sicilians, it often leads to a complex maneuvering game where both sides fight for central control, particularly the critical d5 square. This opening is perfect for versatile players who enjoy intricate middlegames, appreciate long-term planning, and are adept at generating counterplay from a sound structure.",
+      "description": "The Taimanov Sicilian with 6.Be2 is a flexible and strategically rich defence, blending solid positional foundations with dynamic potential. Unlike more volatile Sicilians, it often leads to a complex manoeuvring game where both sides fight for central control, particularly the critical d5 square. This opening is perfect for versatile players who enjoy intricate middlegames, appreciate long-term planning, and are adept at generating counterplay from a sound structure.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98684,10 +98684,10 @@
         "Prophylaxis against pawn breaks"
       ],
       "common_plans": [
-        "White: Support the center with f4, prepare for a kingside attack, and restrain Black's ...b5 push.",
+        "White: Support the centre with f4, prepare for a kingside attack, and restrain Black's ...b5 push.",
         "Black: Expand on the queenside with ...b5-b4, prepare the ...d5 pawn break, and exert pressure on the e4-pawn.",
-        "White: Maneuver the c3-knight to a better square (e.g., Nb1-d2) to control d5 and prepare for action.",
-        "Black: Develop the light-squared bishop to b7 or c8, aiming to control key diagonals and support the center."
+        "White: Build behind the f4 advance with Be3 and Kh1, then Qe1-g3 to aim at g7 and the black kingside; Nxc6 at the right moment can break up Black's queenside.",
+        "Black: After ...b5, develop the c8-bishop on b7, where it bears down on e4 once the c6-knight moves (for example after ...Ne5 or a trade on d4), with ...Nf6, ...Bb4 or ...Be7, and ...Rc8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:49:39.902Z"

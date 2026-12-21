@@ -20345,7 +20345,7 @@
       "icsbot": "Lasker Variation, French "
     },
     "analysis_json": {
-      "description": "The Lasker Variation of the MacCutcheon is a highly strategic and respected response where Black immediately trades the b4-bishop for the c3-knight. This creates a characteristic pawn structure: White gets the bishop pair and a space advantage, but is saddled with doubled c-pawns. The game revolves around this imbalance, with Black aiming to undermine White's center and exploit the weak pawns, while White seeks to use the two bishops to generate a kingside attack. This opening is perfect for strategic players who enjoy long-term planning and fighting against structural weaknesses.",
+      "description": "The Lasker Variation of the MacCutcheon is a highly strategic and respected response where Black immediately trades the b4-bishop for the c3-knight. This creates a characteristic pawn structure: White gets the bishop pair and a space advantage, but is saddled with doubled c-pawns. The game revolves around this imbalance, with Black aiming to undermine White's centre and exploit the weak pawns, while White seeks to use the two bishops to generate a kingside attack. This opening is perfect for strategic players who enjoy long-term planning and fighting against structural weaknesses.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -20385,8 +20385,8 @@
         "Kingside Attack vs. Central Pressure"
       ],
       "common_plans": [
-        "White's Plan: Use the long-term advantage of the bishop pair and the space granted by the e5-pawn to prepare a kingside attack, often involving the f2-f4 advance. A key goal is to keep the d4-pawn well-defended and neutralize Black's central pressure.",
-        "Black's Plan: Systematically target the weaknesses in White's pawn structure, specifically the d4-pawn and the doubled c-pawns. This is achieved through moves like ...c5, ...Qb6, and maneuvering the knight to c6, aiming to create queenside and central counterplay."
+        "White: Recapture with 7.bxc3, then after 7...Ne4 attack g7 with 8.Qg4, forcing ...Kf8 or ...g6, and use the bishop pair and the space the e5-pawn gives for a kingside initiative, with Bd3 and h4 or Nf3 to follow.",
+        "Black: After 7.bxc3, play 7...Ne4 to hit the d2-bishop and the doubled pawns, meet 8.Qg4 with ...Kf8 or ...g6, then strike with ...c5 and ...Nc6 against d4 and the weak c-pawns; the king is uncomfortable but safe enough."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:45:47.817Z"
@@ -24807,7 +24807,7 @@
     "name": "French: Winawer, 4.Bd3 dxe4 5.Bxe4 Nf6",
     "scid": "C15g",
     "analysis_json": {
-      "description": "This variation of the French Winawer sidesteps the main theoretical battles, leading to a more open and dynamic game. By playing 4.Bd3, White prioritizes quick development over creating the typical Winawer pawn structures, while Black's immediate challenge with ...Nf6 seizes the initiative. The resulting positions are strategically complex, revolving around piece activity and central control, making it ideal for flexible players who enjoy a dynamic fight from the opening.",
+      "description": "With 4.Bd3 White defends e4 with the bishop rather than entering the main Winawer with 4.e5, and after 4...dxe4 5.Bxe4 Nf6 the structure is open rather than locked by the usual Winawer pawn chain. Black develops with gain of time on the e4-bishop, which usually drops back to f3 or d3. Black aims for a quick ...c5 against d4, while White relies on active pieces and the bishop pair if Black takes on c3. It suits players who want free piece play rather than a closed structure.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -24848,9 +24848,8 @@
         "Control of the e4-square"
       ],
       "common_plans": [
-        "White: Consolidate the center after moving the bishop (e.g., to g3 or f3), complete development with castles and rooks to central files, and use the slightly better development to create pressure.",
-        "Black: Use the tempo gained on the bishop to complete development (e.g., ...Be7, ...0-0), challenge White's central control with a timely ...c5 pawn break, and create counterplay against White's setup.",
-        "White: If the bishop retreats to g3, White often prepares the f2-f4 pawn push to challenge Black's central grip and open the f-file for the rook.",
+        "White: Retreat the bishop to f3 or d3, develop with Ne2 or Nf3, a3 and O-O, and use the free piece play and the bishop pair if Black gives up the b4-bishop for the c3-knight.",
+        "Black: Use the tempo gained on the bishop to complete development with ...O-O and ...Nbd7 or ...Nc6, strike at d4 with a timely ...c5, and aim for easy equality with no pawn weaknesses.",
         "Black: Develop the light-squared bishop, often to d7 or to b7 via ...b6, connect the rooks, and aim for a harmonious and active piece setup to exploit any inaccuracies from White."
       ],
       "version": "1.0",
@@ -51676,7 +51675,7 @@
       "chronos": "KGD: Falkbeer, 5.de"
     },
     "analysis_json": {
-      "description": "The Charousek Gambit Accepted is a sharp and highly tactical variation of the Falkbeer Countergambit where both sides fight for the initiative from the outset. Black sacrifices a pawn to establish a strong central pawn on e4 and achieve rapid development, while White accepts the challenge, leading to an open, dynamic game. This opening is perfect for aggressive, tactical players who thrive in complex positions and enjoy playing for an attack.",
+      "description": "In the Charousek line of the Falkbeer Countergambit White takes a second pawn with 5.dxe4. Black normally answers 5...Nxe4, regaining one pawn with a knight centralised on e4, and follows with ...Bc5 and quick castling, aiming at f2 and the g1-a7 diagonal while White's king is loosened by the f4 advance. White keeps the extra d5-pawn and tries to consolidate with Nf3, Qe2 and Be3, often challenging the e4-knight. It is a sharp line in which Black's lead in development is the compensation for the pawn, suited to aggressive, tactical players.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -51719,8 +51718,8 @@
         "King Safety in an Open Position"
       ],
       "common_plans": [
-        "For White: Challenge the e4-pawn with moves like Nc3 and Qe2, complete development to consolidate the extra pawn, and use the open d-file for piece activity.",
-        "For Black: Develop pieces rapidly to support the e4-pawn (e.g., ...Bc5, ...Nc6), maintain the initiative by creating threats against the white king, and prevent White from consolidating their material advantage."
+        "White: After 5...Nxe4, develop with Nf3, Qe2 and Be3 to blunt the bishop on c5, challenge the e4-knight with Nc3 or Nbd2, castle, and keep the extra d5-pawn.",
+        "Black: Regain a pawn with ...Nxe4, develop quickly with ...Bc5, ...O-O and ...Re8, aim the pieces at f2 and the e-file, and use the lead in development against White's loosened kingside before White can castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:17:10.985Z"
@@ -127823,7 +127822,7 @@
       "icsbot": "Malkin Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Open Ruy Lopez is a sharp and theoretically rich defense where Black immediately challenges the center by capturing the e4 pawn. This leads to dynamic, double-edged positions where Black accepts a slight structural inferiority in exchange for active piece play and counterattacking chances. It is an excellent choice for ambitious and well-prepared players who thrive in complex, tactical battles and are not afraid to fight for the initiative from the very beginning.",
+      "description": "In the Open Ruy Lopez Black takes the e4-pawn with 5...Nxe4 instead of defending e5, and after 6.d4 b5 7.Bb3 d5 8.dxe5 the knight on e4 stands actively in the centre, backed by the d5-pawn. Black usually continues 8...Be6, with ...Be7 or ...Bc5 to follow, accepting a loosened queenside in return for free piece play. White's assets are the e5-pawn, which cramps Black's kingside, and pressure against the d5-pawn and the queenside. It is a sharp, concrete opening for well-prepared players who value activity over structure.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -127864,8 +127863,8 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White aims to consolidate the central e5-pawn, restrict Black's pieces, and use the space advantage to build a kingside attack. Key moves involve Be3, Nc3, and Re1 to support the center.",
-        "Black seeks to neutralize White's central pressure by blockading the e5-pawn (often with ...Be6), completing development, and creating counterplay against White's center or on the queenside with moves like ...c5."
+        "White: Play c3, Nbd2 and Qe2 or Bc2, challenge the e4-knight with Nxe4, keep the e5-pawn as a spearhead and pressure the d5-pawn, aiming for a queenside edge or a kingside attack along the b1-h7 diagonal.",
+        "Black: Support the e4-knight and the d5-pawn with ...Be6 and ...Be7 or ...Bc5, consider ...Nc5 or the counterthrust ...d4, and use the active pieces before White's pressure on d5 and the queenside weaknesses tell."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:04:39.984Z"
@@ -161262,8 +161261,8 @@
         "Provoking Weaknesses"
       ],
       "common_plans": [
-        "White: Challenge and remove the intrusive d4-knight, consolidate the extra pawn, complete development, and use the central pawn majority to open the position under favorable terms.",
-        "Black: Use the active d4-knight to disrupt White's coordination, develop pieces rapidly to attack, prevent White from consolidating, and maintain the initiative as compensation for the pawn."
+        "White: After the main line 7...Nxd5 8.cxd4 Qxg5 9.Bxb5+ Kd8, guard g2 and hit the d5-knight with Qf3, castle, and exploit Black's displaced king while keeping the extra pawn.",
+        "Black: Regain the material with 7...Nxd5 8.cxd4 Qxg5, hitting g2, then develop fast with ...Bb7 and a capture on d4, and use the open centre against White's undeveloped queenside; the black king, often driven to d8 by a bishop check on b5, is the price."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:42:16.116Z"

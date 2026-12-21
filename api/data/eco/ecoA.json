@@ -16964,7 +16964,7 @@
     "name": "Bird: 1...d5 2.g3",
     "scid": "A03",
     "analysis_json": {
-      "description": "This setup is a modern and flexible way to play the Bird's Opening, often resembling a reversed Leningrad Dutch with an extra tempo. White forgoes an immediate central fight, instead opting to control key squares and diagonals with the fianchettoed bishop on g2 and the f4-pawn. The resulting game is highly strategic, focusing on long-term plans and piece maneuvering, making it ideal for players who prefer to understand systems and concepts rather than memorizing sharp, theoretical lines.",
+      "description": "This setup is a modern and flexible way to play the Bird's Opening, often resembling a reversed Leningrad Dutch with an extra tempo. White forgoes an immediate central fight, instead opting to control key squares and diagonals with the fianchettoed bishop on g2 and the f4-pawn. The resulting game is highly strategic, focusing on long-term plans and piece manoeuvring, making it ideal for players who prefer to understand systems and concepts rather than memorising sharp, theoretical lines.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -17006,8 +17006,8 @@
         "Flank Control"
       ],
       "common_plans": [
-        "White aims to complete development with Nf3, O-O, and then either prepare a central push with e3 and d4 or launch a kingside attack with moves like Qe1-h4.",
-        "Black often challenges White's flank control by establishing a solid center with moves like ...c5 and ...e6, aiming for a solid pawn structure.",
+        "White aims to complete development with Nf3 and O-O, then prepare the central e4 push with d3, Qe1 and Nc3, as in a Leningrad Dutch with colours reversed.",
+        "Black often takes central space with ...c5, ...Nc6 and ...e6 or ...g6, aiming for a solid pawn structure and ...d4 to cramp White.",
         "White seeks to use the f-pawn to create pressure, potentially opening the f-file for the rook after castling.",
         "Black develops pieces to challenge White's control of the long diagonal and exploit any potential weaknesses around the white king."
       ],
@@ -17776,7 +17776,7 @@
     "name": "Bird: 1...d5 2.Nf3 Nf6 3.g3 g6: 5.O-O",
     "scid": "A03",
     "analysis_json": {
-      "description": "This is a highly strategic and system-based approach to the Bird's Opening, often resembling a Reversed King's Indian Attack. Both sides fianchetto their bishops, leading to a slow, maneuvering game where understanding pawn structures and long-term plans is paramount. This opening is perfect for patient, strategic players who enjoy a \"battle of ideas\" rather than immediate tactical fireworks.",
+      "description": "This is a highly strategic and system-based approach to the Bird's Opening, often resembling a Leningrad Dutch with colours reversed. Both sides fianchetto their king's bishops, leading to a slow, manoeuvring game where understanding pawn structures and long-term plans is paramount. This opening is perfect for patient, strategic players who enjoy a \"battle of ideas\" rather than immediate tactical fireworks.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -17815,9 +17815,9 @@
         "Symmetrical Pawn Structures"
       ],
       "common_plans": [
-        "White aims to prepare the e2-e4 pawn break to challenge the center and may use the f-pawn to support a kingside attack.",
+        "White aims to prepare the e2-e4 break with d3, Qe1 and Nc3, and may push f4-f5 to support a kingside attack.",
         "Black often challenges the center with ...c5 or ...e5, seeking to exploit the potential weaknesses created by White's f4-pawn.",
-        "Both sides maneuver to control key squares, particularly e5, and improve their piece placement before committing to a decisive plan."
+        "Both sides manoeuvre to control key squares, particularly e4 and e5, and improve their piece placement before committing to a decisive plan."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:56:20.944Z"
@@ -90904,7 +90904,7 @@
     "name": "Indian: 2.g3 c5",
     "scid": "A45i",
     "analysis_json": {
-      "description": "This opening is a dynamic and ambitious way for Black to challenge White's flexible fianchetto setup. By immediately striking at the d4-pawn with 2...c5, Black creates an asymmetrical pawn structure and steers the game towards complex, often unbalanced middlegames, frequently resembling Benoni or English Attack formations. It suits players who enjoy seizing the initiative and are comfortable with sharp, strategic battles where understanding pawn breaks and piece activity is paramount.",
+      "description": "This opening is a dynamic and ambitious way for Black to challenge White's flexible fianchetto setup. By immediately striking at the d4-pawn with 2...c5, Black creates an asymmetrical pawn structure and steers the game towards complex, often unbalanced middlegames, frequently resembling Benoni or Benko formations after d4-d5. It suits players who enjoy seizing the initiative and are comfortable with sharp, strategic battles where understanding pawn breaks and piece activity is paramount.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -90944,10 +90944,10 @@
         "Control of Key Squares (d5, e4)"
       ],
       "common_plans": [
-        "White: Advance with d5 to gain space, control the center, and prepare a kingside attack, often involving the f2-f4 pawn push.",
+        "White: Advance with d5 to gain space, follow with Bg2 and Nf3 or c4, and aim for e4 to support the advanced pawn.",
         "Black: Undermine White's center with queenside pawn expansion (...a6, ...b5) or prepare a central break with ...e6.",
         "White: Develop the g2-bishop to control the long diagonal and support the center, aiming to restrict Black's counterplay.",
-        "Black: Fianchetto the dark-squared bishop to g7 to challenge White's control of the long diagonal and prepare to attack the d5-pawn."
+        "Black: Fianchetto the dark-squared bishop to g7 and play ...d6, reaching Benoni-like positions where the bishop presses along the long diagonal towards b2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:22:39.470Z"
@@ -143677,7 +143677,7 @@
     "name": "Dutch: Leningrad, Main Line, 5...O-O",
     "scid": "A87",
     "analysis_json": {
-      "description": "The Leningrad Dutch is an ambitious and dynamic defense where Black combines the characteristic Dutch pawn on f5 with a King's Indian fianchetto setup. This creates a sharp, double-edged game where Black often seeks kingside attacking chances, while White aims to control the center and exploit the weaknesses inherent in Black's structure. It is ideal for creative and aggressive players who thrive in complex, strategically rich positions and are not afraid to take calculated risks.",
+      "description": "The Leningrad Dutch is an ambitious and dynamic defence where Black combines the characteristic Dutch pawn on f5 with a King's Indian fianchetto setup. This creates a sharp, double-edged game where Black often seeks kingside attacking chances, while White aims to control the centre and exploit the weaknesses inherent in Black's structure. It is ideal for creative and aggressive players who thrive in complex, strategically rich positions and are not afraid to take calculated risks.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -143722,7 +143722,7 @@
       "common_plans": [
         "Black aims to achieve the ...e7-e5 pawn break to challenge the center and unleash the g7-bishop.",
         "White seeks to control the e4-square, often with moves like Nc3 and O-O, and then expand on the queenside with b4-b5.",
-        "Black often prepares a kingside pawn storm with ...h6 and ...g5 to attack the white king.",
+        "Black: Develop with ...d6 and ...Qe8 (or ...c6), and support kingside play with the queen on f7, often adding ...a5 to hold back White's queenside expansion.",
         "White can challenge Black's setup by preparing a central e2-e4 push or by targeting weaknesses on the queenside."
       ],
       "version": "1.0",
@@ -148459,7 +148459,7 @@
     "name": "Dutch: 2.c4 Nf6 3.g3 e6 4.Bg2 Be7 5.Nc3 O-O",
     "scid": "A91",
     "analysis_json": {
-      "description": "This variation of the Dutch Defense leads to a sophisticated and strategic battle. White employs a fianchetto setup, aiming for long-term pressure on the long diagonal, while Black establishes a solid, flexible structure focused on controlling the crucial e4-square. The game is less about immediate tactical clashes and more about deep maneuvering and the fight for central dominance, making it ideal for patient, strategic players who enjoy complex positional struggles.",
+      "description": "This variation of the Dutch Defence leads to a sophisticated and strategic battle. White employs a fianchetto setup, aiming for long-term pressure on the long diagonal, while Black establishes a solid, flexible structure focused on controlling the crucial e4-square. The game is less about immediate tactical clashes and more about deep manoeuvring and the fight for central dominance, making it ideal for patient, strategic players who enjoy complex positional struggles.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -148502,7 +148502,7 @@
       ],
       "common_plans": [
         "White: Complete development with Nf3 and O-O, then prepare the e2-e4 pawn break to challenge Black's central grip. Alternatively, White can play on the queenside with moves like Rb1 and b4-b5.",
-        "Black: Solidify the center, often with a timely ...d5 push. Prepare for kingside counterplay, sometimes starting with ...Qe8 to support an eventual ...g5 push. A key goal is to neutralize or trade off White's powerful fianchettoed bishop."
+        "Black: Choose between ...d6 with ...Qe8 and ...e5, often bringing the queen to g6 or h5 for kingside play, and a Stonewall with ...d5. A key goal is to neutralise or trade off White's powerful fianchettoed bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:41:14.464Z"

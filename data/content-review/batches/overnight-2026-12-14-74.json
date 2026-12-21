@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqk1nr/pppp1ppp/8/2b5/3pP3/2P2N2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Center Game: Lanc-Arnold Gambit",
+      "eco": "C21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White usually recapturing on c3 with the b-pawn for a big centre; now Nxc3 or the Danish-style Bc4 with Bxb2 after ...cxb2, with play against f7. Spelling (Center Game, center, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qk2r/1p2bppp/p2pbn2/4p3/4P3/1NN1B3/PPP1BPPP/R2QK2R w KQkq - 4 9",
+      "name": "Sicilian: Najdorf, 6.Be2 e5 7.Nb3 Be7 8.Be3 Be6",
+      "eco": "B92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Maneuver). Plans checked: f2-f4-f5 and g4, ...b5-b4, ...Nbd7-b6 for d5, and long castling are sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/5np1/3p4/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQ - 4 6",
+      "name": "Paris Variation, Grunfeld",
+      "eco": "D80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Grunfeld Defense, outmaneuver, center, maneuvering, favorable).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/5np1/3p4/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQ - 2 6",
+      "name": "Grünfeld Defense: Three Knights Variation, Paris Variation",
+      "eco": "D94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, maneuvering, center, Maneuver).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/6B1/2PPP3/2N2P2/PP4PP/R2QKBNR b KQ - 2 6",
+      "name": "King's Indian Defense: Steiner Attack",
+      "eco": "E81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called Bg5 the light-squared bishop (it is the c1 dark-squared bishop); Plan 1 traded on f6 'to damage Black's pawn structure', though ...Bxf6 recaptures cleanly. Now Qd2, long castling, h4-h5 and g4 with the bishop pressing f6. Spelling (Defense, characterized).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1b1pp/3ppn2/5p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 1 7",
+      "name": "Dutch: Classical, 7.Nc3",
+      "eco": "A96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 called ...c6 'entering a Stonewall setup', which needs ...d5 and contradicts the ...d6 already played; now ...Qe8-h5, the ...e5 break with ...Nc6 or ...a5 and ...Na6, and ...Ne4. Spelling (center, Maneuver).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2p1pn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 5 8",
+      "name": "Semi-Slav: Bogoljubow, 7.O-O O-O",
+      "eco": "D46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 offered a minority attack in a structure that does not have one yet; now tied to an exchange on d5 with ...exd5. Spelling (Defense, maneuvering, out-maneuvering, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2pbp/3p2p1/3Pp3/2P1P3/2N5/PP3PPP/R1BQKBNR b KQkq - 0 5",
+      "name": "Modern: Averbakh, 4...e5 5.d5",
+      "eco": "A42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and Plan 1 had White expanding on the kingside with f2-f4-f5, the reverse of the structure's logic; now White plays b4 and c5 on the queenside and Black breaks with ...f5 after ...Ne7 or ...Nh6, with ...a5 and ...Na6-c5 to slow White. Spelling (maneuvering).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/3p1n2/8/2BNP3/8/PPP2PPP/RNBQK2R b KQkq - 2 5",
+      "name": "Sicilian Defense: Modern Variations, Ginsberg Gambit",
+      "eco": "B54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 targeted 'f7 and e5' after 5...Nxe4 6.Qh5 (e5 is empty); now Qh5 or Bxf7+ against f7. Plan 2 'develops the bishop' already on c4; now Bb3, Nc3 and O-O if Black declines.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2ppp/4pb2/8/3PN3/5N2/PPP2PPP/R2QKB1R w KQ - 2 8",
+      "name": "French Defense: Classical Variation, Burn Variation, Main Line",
+      "eco": "C11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 used 'the semi-open f-file', closed by the f2- and f7-pawns; now long castling after Qd2 or Qd3 and h4 and g4 with the e4-knight. Spelling (Defense, neutralize, maneuvering, center, Maneuver, favorable).",
+      "severity": "substantive"
+    }
+  ]
+}

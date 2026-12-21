@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/2N2P2/PP2P1PP/R1BQKBNR w KQkq - 0 5",
+      "name": "Nimzo-Indian: 4.f3 c5",
+      "eco": "E20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, characterized, neutralize).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/pp1p1ppp/2N1pn2/8/4P3/3B4/PPP2PPP/RNBQK2R b KQkq - 0 6",
+      "name": "Sicilian: Open, 2...e6, 4.Nxd4 Nf6 5.Bd3 Nc6 6.Nxc6",
+      "eco": "B40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 was generic ('maneuver pieces to optimal squares'); now e4-e5 against the f6-knight with ...Nd5 and ...d6 in reply. Spelling (maneuvering, Maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/3p1np1/8/2Pp4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8",
+      "name": "King's Indian: Fianchetto, Yugoslav, 7.O-O cxd4",
+      "eco": "E65",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...e5 activating the g7-bishop (it would block it); plan 1 had White consolidating d4 'with f3' in a fianchetto set-up. Now ...Nc6 against the d4-knight with ...Bd7, ...a6, ...Rb8 and ...b5, and b3/Bb2 or Be3 for White. Reviewer rejected a claim that the long diagonal already bears on d4 (the f6-knight blocks it); reworded and re-accepted. Spelling (neutralize, utilize, maneuvering).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/pp3ppp/4p3/2ppP3/1b1P4/2N5/PPPB1PPP/R2QKBNR b KQkq - 1 5",
+      "name": "French Defense: Winawer Variation, Bogoljubow Variation",
+      "eco": "C17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 now adds the Nb5 jump against ...Ne7 or the exchange on d4. Spelling (maneuvering, maneuver, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkbnr/pp3ppp/2p1p3/3p1b2/2PP4/1QN2N2/PP2PPPP/R1B1KB1R b KQkq - 1 5",
+      "name": "Slav: 3.Nf3 Bf5 4.Nc3 e6 5.Qb3",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 and 3 were vague (controlling the c-file, restricting the f5-bishop); now development with Bf4 or Bd2 and a later c5, and Nh4 to win the bishop pair. Spelling (Defense, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkbnr/pp2pppp/2p3b1/8/2BP4/6N1/PPP2PPP/R1BQK1NR b KQkq - 4 6",
+      "name": "Caro-Kann: Classical, 6.Bc4",
+      "eco": "B18",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's f2-f4 support for an attack on f7 replaced with the main-line N1e2-f4 and h4-h5 against the g6-bishop, with sacrifices on e6. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pp1p1ppp/2n1p3/2p5/2P5/2N2NP1/PP1PPP1P/R1BQKB1R b KQkq - 1 4",
+      "name": "English: Symmetrical, 3.g3 e6 4.Nf3",
+      "eco": "A36",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were generic; now the exchange on d5 with d4 aiming at an isolated d-pawn, and Black's development with the IQP trade-off. Spelling (center, maneuvering, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qk2r/pbpp1ppp/1p2pn2/8/1bPP4/2NBPN2/PP3PPP/R1BQK2R b KQkq - 3 6",
+      "name": "Nimzo-Indian Defense: St. Petersburg Variation",
+      "eco": "E43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, maneuvering, utilize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/3p4/2PP4/5NP1/PP1BPPBP/RN1QK2R w KQ - 2 7",
+      "name": "Bogo-Indian Defense: Retreat Variation",
+      "eco": "E11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (defense, maneuver, maneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n4n/2b3NQ/2BpP3/8/PPP2PPP/RNB1K2R b KQkq - 5 6",
+      "name": "Scotch Game: Vitzthum Attack",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (neutralize).",
+      "severity": "format"
+    }
+  ]
+}

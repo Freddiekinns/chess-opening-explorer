@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/ppp2ppp/3ppn2/8/2P1P3/2N5/PP1P1PPP/R1BQKBNR w KQkq - 0 4",
+      "name": "English: Mikenas, 3...d6",
+      "eco": "A18",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 developed with ...g6 and ...Bg7, which fits badly after ...e6 and ...d6; now ...Be7, ...O-O and ...Nbd7 before ...e5 or ...c5. Spelling (Defense, center, maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/pppp1pbp/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQ1RK1 b kq - 3 5",
+      "name": "King's Gambit Accepted: Hanstein Gambit",
+      "eco": "C38",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 used 'the open f-file' (Black's f4- and f7-pawns stand on it); now half-open. Spelling (center, neutralize, Maneuver).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/ppp1pp1p/2np1np1/8/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 0 5",
+      "name": "Nimzowitsch Defence: 2.Nf3 d6 3.d4 Nf6 4.Nc3 g6",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 rerouted the c6-knight 'via e7 to g6', but the e7-pawn blocks e7 and a Black pawn already stands on g6; now the knight presses d4 and supports ...e5, dropping back to e7 after ...e5 if White pushes to d5. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/5n2/3P4/4pP2/2NP4/PPP3PP/R1BQKBNR b KQkq - 2 5",
+      "name": "KGD: Falkbeer, 4.d3 Nf6 5.Nc3",
+      "eco": "C32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 relied on ...Qh4, which the f6-knight blocks; Plan 3 had White pressing f7 down an f-file closed by the f4-pawn. Now ...e3 (the 5...Bb4 6.Bd2 e3 gambit) or ...Bb4, ...O-O and ...Re8, and White's Bd2, taking on e3 or capturing on e4 with the d-pawn. Reviewer rejected a first Plan 3 (Qe2 against e4, not a known idea here); fixed and re-accepted.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pbpppppp/1p3n2/8/3P4/3BPN2/PPP2PPP/RNBQK2R b KQkq - 2 4",
+      "name": "Neo-Queen's Indian",
+      "eco": "A47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's ...e5 break, hard to achieve against Bd3 and Nf3, replaced by ...e6 with ...c5 or ...d5. Spelling (maneuvering, memorizing, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppppp1p/5np1/8/6P1/1P6/PBPPPP1P/RN1QKBNR b KQkq - 0 3",
+      "name": "Nimzo-Larsen Attack: Spike Variation",
+      "eco": "A01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview missed that 3.g4 offers the pawn (3...Nxg4) and aims g4-g5 at the f6-knight; rewritten. Plans checked: g5 and h4, ...d5, ...h5 are sound.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pppp1ppp/5n2/4p3/2P5/2b3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 5",
+      "name": "English: Bremen, Smyslov, 4.Bg2 Bxc3",
+      "eco": "A22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, utilize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/5np1/3P4/3P4/2N1PN2/PP3PPP/R1BQKB1R b KQ - 0 6",
+      "name": "Gruenfeld: 5.e3 O-O 6.cxd5",
+      "eco": "D94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, favorable).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/pp1ppppp/2n2n2/2p5/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 0 4",
+      "name": "English: Symmetrical, Four Knights, 4.d4",
+      "eco": "A35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, neutralize).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B2PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 5",
+      "name": "Ruy Lopez: Morphy Defense, Mackenzie Variation",
+      "eco": "C77",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 used 'the open e-file and d-file', both closed (e4 and d7 pawns stand); now castling, regaining the d4-pawn and Re1 for when the e-file opens. Spelling (Defense, center, neutralize, favorable).",
+      "severity": "substantive"
+    }
+  ]
+}

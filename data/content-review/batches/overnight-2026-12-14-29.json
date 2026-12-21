@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "r1bq2nr/pppp1kpp/2n5/2b1N3/4P3/8/PPPP1PPP/RNBQK2R b KQ - 0 5",
+      "name": "Italian Game: Jerome Gambit",
+      "eco": "C50",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (neutralize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/8/3n4/8/2N2N2/PP1PPPPP/R1BQKB1R b KQkq - 1 4",
+      "name": "English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation",
+      "eco": "A16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 promised a transposition to King's Indian structures, which the d5-knight set-up does not reach; now d4 or e4 with Grünfeld-type structures. Spelling (center, favorable, centralized).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk1nr/pppp1ppp/2n5/2b1N3/4P3/8/PPPP1PPP/RNBQKB1R w KQkq - 1 4",
+      "name": "King's Pawn Game: Busch-Gass Gambit, Chiodini Gambit",
+      "eco": "C40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had Black playing ...d5 (impossible after 4.Nxc6 dxc6, and not the point); plan 2's d4 straight after Nxc6 drops the pawn to the c5-bishop and d8-queen. Now ...Qh4, ...Nf6 and castling for Black, Nxc6, c3 and d4 for White. Spelling (center, neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQK2R w KQkq - 2 8",
+      "name": "Sicilian: Najdorf, 6.Be2 e5 7.Nb3 Be7",
+      "eco": "B92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3's knight reroute to d2 and 'f1-rook' replaced with the real fight for d5: Be3, Nd5 ideas, and Bg5 to trade the f6-knight. Spelling (maneuvering, Maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2p5/4P3/4n3/8/PPPP1PPP/RNBQKB1R w KQkq - 1 6",
+      "name": "Petrov Defense: Stafford Gambit",
+      "eco": "C42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 recommended d3, which walks into 6...Bc5 and the attack on f2; now 6.d4 and Be3, Qe2 or Qf3 against ...Qh4. Castling written 0-0 and 0-0-0. Spelling (Defense, center, neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp2ppbp/2n2np1/3p4/3P4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 2 9",
+      "name": "Neo-Gruenfeld, 6.O-O c6 7.cxd5 cxd5 8.Nc3 Nc6",
+      "eco": "D79",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called the c1-bishop light-squared; it is dark-squared. Spelling (maneuvering, Neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/2N5/PPP1BPPP/R1BQK2R b KQkq - 3 6",
+      "name": "Sicilian: Kan, 5.Nc3 Qc7 6.Be2",
+      "eco": "B43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (memorizing, Utilize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/3pP3/2P5/2N5/PP1P1PPP/R1BQKBNR b KQkq - 0 4",
+      "name": "English Opening: Mikenas-Carls Variation",
+      "eco": "A18",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 sent a bishop to b7 to attack 'the base of the pawn chain on c4' and ignored that the f6-knight is attacked; now ...c5 and ...Nc6 once the knight has moved. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1p1p/2n3p1/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4",
+      "name": "Ruy Lopez: Fianchetto Defense",
+      "eco": "C60",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, maneuvering, neutralize, equalize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/pp2ppbp/2pp1np1/8/3PP3/2N1BN2/PPP2PPP/R2QKB1R w KQkq - 0 6",
+      "name": "Pirc: Classical, 5.Be3 c6",
+      "eco": "B08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's h4-h5-h6 replaced with h4-h5 and Bh6 to trade the g7-bishop. Castling written 0-0-0. Spelling (Defense, center).",
+      "severity": "minor"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-21",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/p1pppppp/5n2/1p6/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq - 0 3",
+      "name": "King's Indian Attack: Spassky Variation",
+      "eco": "A05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the line sharp and said ...b5 aims at c4; plan 3 claimed a3 controls c4. Now ...Bb7 contesting the long diagonal against Bg2, a reversed Sokolsky, with White's d3/e4 build-up and a4 or c4 against the b5-pawn. All four plans rewritten.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pppppBpp/8/8/4n3/8/PPPP1PPP/RNBQK1NR b KQkq - 0 3",
+      "name": "Alekhine Defense: Krejcik Variation, Krejcik Gambit",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans had Black keeping an extra piece and White attacking down the f-file. Now 3...Kxf7 4.Qh5+ and Qd5+ regaining the e4-knight, roughly level material, Black's bishop pair and ...d5 gaining time; White's rook to e1 on the half-open e-file (reviewer rejected a half-open f-file claim; fixed and re-accepted).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/pbppbppp/1p2pn2/8/2PP4/P1N2N2/1P2PPPP/R1BQKB1R w KQkq - 1 6",
+      "name": "Queen's Indian Defense, Kasparov-Petrosian Variation",
+      "eco": "E12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 sent the light-squared bishop to f4. Now d5, ...exd5 cxd5 cramping Black, then e4 or g3/Bg2. A rewrite of plan 4 was rejected twice (a pin with Bg5 that pins nothing, then a ...d5 line that is not this position), so plan 4 keeps its old text with spelling only (favourable). Spelling (centre, manoeuvring).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k1nr/pp1pppbp/6p1/q1P5/4P3/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 0 5",
+      "name": "Pterodactyl Defense, Sicilian",
+      "eco": "B06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defence, centre).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnb1k1nr/pp1pppbp/6p1/q1P5/4P3/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 2 5",
+      "name": "Pterodactyl Defense: Sicilian, Rhamphorhynchus",
+      "eco": "B27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said Black gambits a pawn (Black normally wins c5 back, often with ...Bxc3+); plan 4 had a3 blunting the g7-bishop. Now Bd2 to unpin the c3-knight so ...Bxc3 is met by Bxc3. Spelling (Defence, centre, neutralise).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pppp2pp/2n5/2b1p1N1/2B1Pp2/3P4/PPP2PPP/RNBQK2R w KQkq - 0 6",
+      "name": "Italian Game: Giuoco Pianissimo, Dubois Variation",
+      "eco": "C50",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Obscure line. The copy never mentions the obvious tactical points (Nf7 forking queen and rook, ...Qh4 against f2 with the c5-bishop), and plan 1's Qh5 idea could not be confirmed from the board or memory. Left unchanged for the sourced pass (#259)."
+    },
+    {
+      "fen": "r1bq1rk1/pp2ppbp/2n2np1/3pN3/3P4/2N3P1/PP2PPBP/R1BQ1RK1 b - - 3 9",
+      "name": "Neo-Gruenfeld, 6.O-O c6 7.cxd5 cxd5 8.Nc3 Nc6 9.Ne5",
+      "eco": "D79",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's minority attack with b4-b5 replaced with the standard Nxc6 bxc6 idea: pressure on the backward c-pawn down the half-open c-file and the c5-square via Na4. Spelling (manoeuvring, centre, manoeuvre).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qkb1r/pp1bpppp/2np1n2/8/2BNP3/2N5/PPP2PPP/R1BQK2R w KQkq - 5 7",
+      "name": "Sicilian: Sozin, 6...Bd7",
+      "eco": "B57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (neutralise).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pppp2pp/4pn2/5p2/2PP4/2N5/PPQ1PPPP/R1B1KBNR b KQkq - 1 4",
+      "name": "Dutch: 2.c4 Nf6 3.Nc3 e6 4.Qc2",
+      "eco": "A85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defence, manoeuvring, centre).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1p1p/8/6p1/4Pp2/2N2N2/PPPP2PP/R1BQKB1R b KQkq - 1 4",
+      "name": "King's Gambit Accepted: Quaade Gambit",
+      "eco": "C37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said d4 activates the light-squared bishop and used an 'open' f-file. Now d4 opens the c1-bishop against f4, the half-open f-file once that pawn falls, and Ne5 after ...g4. Spelling (Defence, centre).",
+      "severity": "substantive"
+    }
+  ]
+}

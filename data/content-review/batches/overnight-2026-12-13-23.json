@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-13",
+  "pages": [
+    {
+      "fen": "rnb1k1nr/ppppqppp/8/2b1p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+      "name": "Bishop's Opening",
+      "eco": "C23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's moves in plan 2 lacked the '...' prefix (Nf6, d6, O-O); overview notes that 3...Qe7 guards e5 and f7; spellings.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/5np1/3p4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 6",
+      "name": "Grünfeld Defense: Three Knights Variation, Hungarian Variation",
+      "eco": "D93",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White trading the f4-bishop for the f6-knight, which it cannot reach. Rewritten around Rc1, Qb3 against b7 and the bishop's control of e5 and c7; spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/2PP4/P1N1PN2/1P3PPP/R1BQKB1R b KQkq - 0 6",
+      "name": "QGD: Semi-Tarrasch, 5.e3 Nc6 6.a3",
+      "eco": "D40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, center, favorable).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqk2r/5ppp/p1np1b2/1p1Np3/4P3/N1P5/PP3PPP/R2QKB1R b KQkq - 0 11",
+      "name": "Sicilian: Pelikan, Chelyabinsk, 9.Nd5 Be7, 11.c3",
+      "eco": "B33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, Utilize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnb1k1nr/ppp2ppp/4p3/3q4/1b1P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 5",
+      "name": "French: Winawer, 4.exd5 Qxd5",
+      "eco": "C15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans missed that the queen is safe on d5 only because the c3-knight is pinned, and had Nf3 challenging the queen. Rewritten around breaking the pin with Bd2, and ...c5/...Bxc3+ for Black.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp2ppp/4pn2/3p2B1/1b1PP3/2N5/PPP2PPP/R2QKBNR w KQkq - 4 5",
+      "name": "French Defense: MacCutcheon Variation",
+      "eco": "C12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had ...c5 supported by ...f6; rewritten around 5.e5 h6 6.Bd2 Bxc3 7.bxc3 Ne4 8.Qg4, now named in the overview; spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppppp/5n2/8/3p4/4PN2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+      "name": "Neo-Benoni: 3.e3 cxd4",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave White a minority attack against a c6-pawn that does not exist after 3...cxd4; overview called the structure symmetrical. Overview and plans 1-3 rewritten around 4.exd4, the half-open e- and c-files and Black's ...d5 or ...d6 set-ups.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/ppp1pppp/2n2n2/8/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq - 1 5",
+      "name": "Blackmar-Diemer Gambit Declined: Lamb Defense",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called the bishop going to f4 or g3 light-squared. Rewritten around 5.d5 Ne5, Bf4 and Bg3 against the knight and fxe4; spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp3ppp/2n5/2pp4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 2 6",
+      "name": "QGD Tarrasch: 5.Nf3 Nc6",
+      "eco": "D32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said the line already is an IQP position; White plan now leads with the standard g3/Bg2 fianchetto against d5; spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppppp1pp/5n2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR b KQkq - 3 4",
+      "name": "Dutch Defense: Staunton Gambit",
+      "eco": "A83",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White recapture on e4 then storm with g4-h4; rewritten around f3 to open the f-file, Qd2 and queenside castling; spellings.",
+      "severity": "minor"
+    }
+  ]
+}

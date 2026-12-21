@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnb1kbnr/pppp1ppp/8/4p1q1/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3",
+      "name": "Bishop's Opening: 2... Qg5?",
+      "eco": "C23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 spoke of Black's 'exposed king position' and an open g-file; now Nf3 with tempo, Rg1 against ...Qxg2 on the half-open g-file, and the Bxf7+ / Ng5+ fork.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp2ppp/3b4/3p4/3Pn3/3B1N2/PPP2PPP/RNBQK2R w KQkq - 2 7",
+      "name": "Petrov's Defense: Classical Attack, Marshall Variation",
+      "eco": "C42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's ...c5 counter is not this line's idea; now ...c6 against c4, the e4-knight backed by ...Bf5 or ...f5, or ...Bg4. Spelling (Defense, maneuvering, center, favorable, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/ppp2ppp/2n5/3pp3/Q3P3/2P2N2/PP1P1PPP/RNB1KB1R b KQkq - 1 4",
+      "name": "Ponziani: 3...d5 4.Qa4",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said d4 increases pressure on the pinned c6-knight, and plan 2 said ...f6 breaks the pin; plans rewritten around Bb5, exd5 and d4, and ...f6/...Nge7 or ...Bd7 with the ...Nd4 trick.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp2ppbp/2np1np1/2p5/2P1P3/2N3P1/PP1PNPBP/R1BQ1RK1 w - - 4 8",
+      "name": "English: Symmetrical, Botvinnik System, 5...d6, 7.O-O O-O",
+      "eco": "A36",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's d2-d4 break and plan 3's Black control of d5 misread the Botvinnik structure (White's c4/e4 hold d5); now d3, Be3, a knight on d5 and f4 for White, and ...Nd4 or ...e5 and ...a6/...Rb8/...b5 for Black. Spelling (maneuvering, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P2b1/5N2/PPP1BPPP/RNBQK2R b KQkq - 3 5",
+      "name": "Alekhine: Modern, 5.Be2",
+      "eco": "B05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 fianchettoed 'the light-squared bishop to g7' (it is on g4, and g7 is a dark square); now ...e6, ...Be7, ...O-O with ...Nc6 or ...c6. Spelling (Defense, maneuvering, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pp2ppbp/2np2p1/8/2PNP3/4B3/PP3PPP/RN1QKB1R w KQkq - 0 7",
+      "name": "Sicilian: Maroczy Bind, 6.Be3 d6",
+      "eco": "B38",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, outmaneuvering).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk1nr/pp2ppbp/3p2p1/2pP4/4P3/5N2/PPP2PPP/RNBQKB1R w KQkq - 2 5",
+      "name": "Old Benoni: Schmidt, 3.e4 g6",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling written 0-0. Spelling (maneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/p1pp1ppp/1p2pn2/8/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq - 0 4",
+      "name": "Queen's Pawn: Neo-Indian, 3...b6",
+      "eco": "E00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/8/4PP2/8/PPP3PP/RNBQKBNR w KQkq - 1 5",
+      "name": "Nimzowitsch Defense: Kennedy Variation, Riemann Defense",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3's 'open d-file' is half-open (Black's d7-pawn). Spelling (Defense, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2pp1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 7",
+      "name": "King's Indian: 6.Be2 c6",
+      "eco": "E91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
+    }
+  ]
+}

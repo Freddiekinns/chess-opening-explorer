@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "rnbqk2r/pp2ppbp/3p1np1/8/3NPP2/2N5/PPP3PP/R1BQKB1R w KQkq - 1 7",
+      "name": "Sicilian: Dragon, Levenfish, 6...Bg7",
+      "eco": "B71",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Plan 3 now explains 7.e5 dxe5 8.fxe5 and Bb5+, why ...Nbd7 usually comes before ...Bg7. Plan 4 (generic) kept with spelling only: the reviewer rejected two rewrites, the second because after 7.e5 every knight move costs Black castling or material, so plan 4 needs a precise account of what Black does here. Spelling."
+    },
+    {
+      "fen": "rnbqkbnr/p3pppp/2p5/1p6/P1pP4/4PN2/1P3PPP/RNBQKB1R b KQkq - 0 5",
+      "name": "Slav: 3.Nf3 dxc4 4.e3 b5 5.a4",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White undermining b5 with b3 to 'create a weakness on c6'; now axb5 and b3 against c4 with the half-open a-file (corrected once after a reviewer rejection). Plan 2's ...a6 replaced with ...e6, ...Bb4+ or ...b4. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppppbppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R w KQkq - 4 5",
+      "name": "King's Gambit Accepted: Cunningham Defense, McCormick Defense",
+      "eco": "C35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense in the opening names).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/pppp1ppp/4pn2/8/2PP4/5N2/PP1QPPPP/RN2KB1R b KQkq - 0 5",
+      "name": "Bogo-Indian: 4.Bd2 Bxd2+ 5.Qxd2",
+      "eco": "E11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 said White gains the bishop pair; after 4...Bxd2+ 5.Qxd2 both sides have one bishop. Now the trade of dark-squared bishops, ...d5 or ...d6 and ...e5, and g3, Bg2, Nc3, e2-e4. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/1p2pppp/p1np1n2/8/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 0 7",
+      "name": "Sicilian: Boleslavsky, 6...a6",
+      "eco": "B58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 recommended an immediate ...b5, which loses a piece to Nxc6 (the b-pawn can no longer recapture); now ...e5 or ...e6 first (rewritten after a reviewer rejection).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1bpp1/4pB1p/3p4/2PP4/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 7",
+      "name": "Queen's Gambit Declined: Anti-Tartakower Variation",
+      "eco": "D55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2ppp/4p3/8/1b1Pp3/2NB4/PPP2PPP/R1BQK1NR w KQkq - 0 5",
+      "name": "French: Winawer, 4.Bd3 dxe4",
+      "eco": "C15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 (generic) replaced with 5.Bxe4, development and a2-a3 against the b4-bishop (reworded after a reviewer rejection that the bishop on d3 must recapture first); plan 4 now ...c5. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2ppp/4p3/8/1b1PB3/2N5/PPP2PPP/R1BQK1NR b KQkq - 0 5",
+      "name": "French: Winawer, 4.Bd3 dxe4 5.Bxe4",
+      "eco": "C15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3's f2-f4 expansion, not a plan in this line, replaced with Ne2 or Nf3, Bd2, O-O and a2-a3 (after a reviewer rejection); plan 4 now ...c5 and ...Nc6. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kbnr/1pqp1ppp/p1n1p3/8/3NP3/2N3P1/PPP2P1P/R1BQKB1R w KQkq - 0 7",
+      "name": "Sicilian: Taimanov, 6.g3 a6",
+      "eco": "B47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 suggested a Maróczy Bind with c4, impossible with the knight on c3; now pressure on d5, a4 and Re1. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qk2r/pp2bppp/2p2n2/3p1bB1/3P4/2NBPN2/PP3PPP/R2QK2R b KQkq - 4 8",
+      "name": "QGD: Exchange, 5.Bg5 c6 6.e3 Be7 7.Nf3 Bf5 8.Bd3",
+      "eco": "D35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 and 2 had White using a bishop pair after an exchange on d3; trading light-squared bishops leaves no pair. Now Qxd3 and the minority attack, and Black's ...Bxd3, ...Nbd7 and ...Ne4. Spelling.",
+      "severity": "substantive"
+    }
+  ]
+}

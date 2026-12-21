@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "r3kb1r/pp1qpppp/2n2n2/3p4/3P1Bb1/1QPB4/PP3PPP/RN2K1NR w KQkq - 5 8",
+      "name": "Caro-Kann: Exchange, Rubinstein, 7.Qb3 Qd7",
+      "eco": "B13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, neutralize). Plans checked: Nbd2, Nf3, O-O against b7; Black's ...a6, ...b5 minority attack; ...h6 or ...Nh5 against the f4-bishop are sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/5np1/2pp4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R w KQ - 0 7",
+      "name": "Gruenfeld: 5.Bf4 O-O 6.e3 c5",
+      "eco": "D93",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, center). Plans checked: dxc5 with Rc1 and Qb3, ...Qa5 or ...Na6 regaining c5 are sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "rn1q1rk1/1p2bppp/p2pbn2/4p3/4P3/1NN1BP2/PPPQ2PP/R3KB1R w KQ - 3 10",
+      "name": "Sicilian: Najdorf, 6.Be3 e5 7.Nb3 Be6 8.f3 Be7 9.Qd2 O-O",
+      "eco": "B90",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White attacking 'the e6 and f7 pawns', but e6 holds Black's bishop; now O-O-O, g4-g5 and h4 against the f6-knight and Black's king. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pppp1ppp/5n2/4p3/1bP5/2N3P1/PP1PPPBP/R1BQK1NR w KQ - 3 5",
+      "name": "English: Bremen, Smyslov, 4.Bg2 O-O",
+      "eco": "A22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and both plans said ...Bb4 pins the c3-knight, but the d2-pawn stands between it and the king; now pressure on c3. Plan 1's 'open b-file' after bxc3 is half-open.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/1pp1ppbp/p1np1np1/8/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8",
+      "name": "King's Indian Defense: Fianchetto Variation, Panno Variation",
+      "eco": "E63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 missed White's main answer to the Panno, d4-d5 driving the knight to a5, then Nd2, Qc2 and b3 against ...c5 and ...b5; now named, with h3 and Be3 or e4 as alternatives. Spelling (Defense, maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2ppp/8/3p4/1b1P4/2NB4/PPP2PPP/R1BQK1NR b KQkq - 3 5",
+      "name": "French: Exchange Winawer, 5.Bd3",
+      "eco": "C01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 used 'the open b-file' after ...Bxc3 bxc3; Black's b7-pawn makes it half-open. Spelling (maneuvering).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/ppp2ppp/2n5/3pp3/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4",
+      "name": "Queen's Gambit Declined: Chigorin Defense, Lazard Gambit",
+      "eco": "D07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, neutralize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/ppppp1pp/8/6N1/4p3/8/PPPP1PPP/RNBQKB1R b KQkq - 1 3",
+      "name": "Lisitsin Gambit",
+      "eco": "A04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had White attacking down 'the open f-file', but White's f2-pawn stands on it; Plan 3 had Black consolidating the extra pawn, though White usually wins it back. Now d3 or Nc3 and Nxe4, the g5-knight on f7 and h7, Qh5+ ideas and a bishop on d3, against Black's ...Nf6, ...e5 and ...d5 centre. Reviewer rejected first wordings of plans 2 and 3 (d3 said to open the f1-bishop; 'keep the extra pawn'); fixed and re-accepted. Spelling (Defense).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/pp2bppp/2p1pn2/3p1b2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w kq - 2 7",
+      "name": "Slav: Slav-Reti System",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 prepared e2-e4 with Qe2, impossible while the e2-pawn stands; now Nc3, Nh4 against the f5-bishop, Qb3 or Nd2. Plan 3's minority attack is now tied to the Carlsbad structure after an exchange on d5 with ...exd5. Spelling (defense, maneuvering, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/5n2/2Pp4/3P4/8/PP3PPP/RNBQKBNR b KQkq - 0 5",
+      "name": "Caro-Kann Defense: Panov Attack, Gunderam Attack",
+      "eco": "B13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (favorable). Plans checked: Nc3, Be3 and b4; ...b6 and ...e6 against the chain; ...Nc6 and ...Bg4 against d4 are sound.",
+      "severity": "format"
+    }
+  ]
+}

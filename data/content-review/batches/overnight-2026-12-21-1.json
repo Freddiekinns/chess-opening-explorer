@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-21",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp3ppp/4pn2/2p5/2pP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 1 6",
+      "name": "Catalan: Open, 5.Nf3 c5 6.O-O",
+      "eco": "E04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White pressing a d5-pawn that doesn't exist and plan 2 promised an IQP; now Qa4/Ne5 to regain c4 and the 7.dxc5 Qxd1 queen trade. Overview rewritten around ...c5 against d4. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/2p2ppp/p1n5/1p1pP3/4n3/1B3N2/PPP2PPP/RNBQ1RK1 b kq - 0 8",
+      "name": "Ruy Lopez: Open",
+      "eco": "C80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...Be6 'blockading' e5 and ...c5; plan 1 had Nc3 and a kingside space attack. Now c3, Nbd2, Qe2/Bc2 and pressure on d5 against ...Be6, ...Bc5, ...Nc5, ...d4. Overview made concrete.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/5n2/3P4/4PP2/8/PPP3PP/RNBQKBNR b KQkq - 0 5",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit Accepted",
+      "eco": "C32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans had Black owning a 'strong e4-pawn' that 5.dxe4 has just taken, with plans to support it; now 5...Nxe4 regains one pawn, ...Bc5 and the lead in development against White's extra d5-pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp2ppbp/2np1np1/2p5/4PP2/2NP2P1/PPP3BP/R1BQK1NR w KQkq - 1 7",
+      "name": "Sicilian: Closed, 6.f4 Nf6",
+      "eco": "B25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called it a slow manoeuvring game; now the opposite-wing race with f4-f5 against ...Rb8/...b5. Plans made concrete (...b5-b4 against the c3-knight, Ne2), the vague 'neutralise the fianchettoed bishop' plan removed. A reviewer rejection (f-pawn 'supports e4') was fixed.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1pp2ppp/p3pn2/8/2pP4/5NP1/PP2PPBP/RNBQK2R w KQkq - 0 6",
+      "name": "Catalan: Open, 5.Nf3 a6",
+      "eco": "E04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 now adds a2-a4 against ...b5. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppn1pppp/8/2p5/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 2 6",
+      "name": "English Opening: Symmetrical Variation, Rubinstein Variation",
+      "eco": "A34",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 2 described Hedgehog set-ups; the Rubinstein is ...Nc7, ...Nc6 and ...e5, a reversed Maróczy bind, met by b2-b4. Rewritten.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1p1p/2n3p1/4p3/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq - 0 4",
+      "name": "English: Closed",
+      "eco": "A25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's plan was a ...d5 break that the ...g6 set-up rarely gets; now ...Bg7, ...d6, ...f5 and ...Nf6/...Nge7 kingside play. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/3n4/2P5/PP1P1PPP/RNBQKB1R b KQkq - 0 7",
+      "name": "Two Knights Defence:Fritz variation",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Generic plans replaced with the main line 7...Nxd5 8.cxd4 Qxg5 9.Bxb5+ Kd8 10.Qf3. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp2pp1/4pn1p/3pP3/3P4/2b5/PPPB1PPP/R2QKBNR w KQkq - 0 7",
+      "name": "French Defense: MacCutcheon Variation, Lasker Variation",
+      "eco": "C12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's plan missed 7.bxc3 Ne4 8.Qg4, the main line, for an f2-f4 advance; Black's plan now includes ...Ne4. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp2ppp/4pn2/8/1b1PB3/2N5/PPP2PPP/R1BQK1NR w KQkq - 1 6",
+      "name": "French: Winawer, 4.Bd3 dxe4 5.Bxe4 Nf6",
+      "eco": "C15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans had the e4-bishop retreating to g3, a dark square it can't reach, then f2-f4 off that; now Bf3/Bd3, Ne2, a3 and ...c5. ...0-0 written O-O. A reviewer rejection (4.Bd3 'offers' the e4-pawn) was fixed.",
+      "severity": "substantive"
+    }
+  ]
+}

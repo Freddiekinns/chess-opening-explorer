@@ -35669,7 +35669,7 @@
     "name": "Bishop's Opening: Anderssen Gambit",
     "scid": "C23",
     "analysis_json": {
-      "description": "The Anderssen Gambit is a rare and provocative response to the Bishop's Opening, immediately challenging White's key piece. Black sacrifices a pawn to gain time, seize the initiative, and build a strong center, often leading to sharp, tactical skirmishes. This opening is perfect for creative and aggressive players who enjoy surprising their opponents and are comfortable navigating unbalanced, dynamic positions.",
+      "description": "The Anderssen Gambit is a rare and provocative response to the Bishop's Opening, immediately challenging White's key piece. Black sacrifices a pawn to gain time, seize the initiative, and build a strong centre, often leading to sharp, tactical skirmishes. This opening is perfect for creative and aggressive players who enjoy surprising their opponents and are comfortable navigating unbalanced, dynamic positions.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -35709,9 +35709,9 @@
         "Central Control vs. Material"
       ],
       "common_plans": [
-        "For Black, sacrifice the b-pawn to displace White's bishop, gain tempi with ...c6, and then strike in the center with ...d5 to open lines for an attack.",
-        "For White (if accepting), capture on b5, consolidate the extra pawn, challenge Black's central ambitions with d3 or d4, and aim to neutralize the initiative.",
-        "For White (if declining), retreat the bishop to b3, maintain its influence on the long diagonal, and look to exploit the weaknesses in Black's extended queenside pawn structure."
+        "For Black, sacrifice the b-pawn to displace White's bishop, gain tempi with ...c6, and then strike in the centre with ...d5 to open lines for an attack.",
+        "For White (if accepting), capture on b5, consolidate the extra pawn, challenge Black's central ambitions with d3 or d4, and aim to neutralise the initiative.",
+        "For White (if declining), retreat the bishop to b3, keep it on the a2-g8 diagonal aimed at f7, and look to exploit the weaknesses in Black's advanced queenside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T00:04:41.609Z"
@@ -45185,7 +45185,7 @@
     "name": "Vienna Gambit: 3...d5 4.exd5 exf4",
     "scid": "C29d",
     "analysis_json": {
-      "description": "The Vienna Gambit with 4...exf4 leads to a sharp and highly tactical struggle where both sides fight for the initiative. White sacrifices a pawn to open the f-file for an attack and disrupt Black's central setup, while Black accepts the challenge, aiming to consolidate the extra material and counter-attack. This opening is perfect for aggressive, dynamic players who are comfortable navigating complex, unbalanced positions and are not afraid of taking calculated risks.",
+      "description": "After 3...d5 4.exd5 exf4 the Vienna Gambit turns into a King's Gambit-type position: White has taken on d5 and Black on f4, so material is level for now. Each side has a loose pawn in the other's camp. White's d5-pawn is hard to hold, while Black's f4-pawn cramps White's dark-squared bishop, so the fight is over which pawn survives and whose king is safer. Play is open and sharp, and rewards quick development and accurate calculation.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -45225,8 +45225,8 @@
         "Material Imbalance vs. Positional Compensation"
       ],
       "common_plans": [
-        "White: Develop rapidly with Nf3 and Bc4, often followed by d4 to open the center. Use the open f-file for a rook attack, sometimes by castling queenside or playing Kf1-g1.",
-        "Black: Consolidate the central d5-pawn and the extra f4-pawn. Develop pieces to safe squares (...Nc6, ...Be7), castle kingside, and prepare to blunt White's initiative before launching a counterattack."
+        "White: Develop with Nf3 and Bc4 (or Bb5+), play d4 and aim to win back the f4-pawn with Bxf4, then castle and use the half-open f-file.",
+        "Black: Win back the d5-pawn, usually with ...Nxd5, develop quickly with ...Bd6, ...O-O and ...Re8, and use the e-file and the f4-pawn's grip on e3 and g3 to keep White's king and dark-squared bishop uncomfortable."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:44:34.418Z"
@@ -102427,7 +102427,7 @@
     "name": "Two Knights: Classical, Moller Variation",
     "scid": "C56h",
     "analysis_json": {
-      "description": "The Moller Variation is one of the sharpest and most theoretically demanding lines in the Two Knights Defense. White sacrifices a pawn to seize the initiative, creating a dynamic and unbalanced position where piece activity and precise calculation are paramount. This opening is perfect for aggressive, tactical players who enjoy navigating complex, double-edged middlegames and are not afraid to play with fire.",
+      "description": "A sharp and heavily analysed line of the Two Knights, reached through the Scotch Gambit. After 7.Bxd5 Qxd5 8.Nc3 the e4-knight is pinned on the e-file, so White wins the piece back with 9.Nxe4 and plays on a pawn down for quick development and pressure on Black's uncastled king. Black blocks the e-file with ...Be6, often castles queenside and tries to keep the extra d4-pawn. It suits tactical players who are happy to calculate long, forcing lines.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -102470,10 +102470,10 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "White: Use the open e-file and development lead to launch a direct attack against the Black king, often starting with 9.Nxe4.",
-        "Black: Consolidate the king position, neutralize White's initiative, and use the extra pawn as a long-term advantage in the endgame.",
+        "White: Regain the piece at once with 9.Nxe4, then aim a knight at e6 with Neg5, bring the bishop to g5 or d2, and keep the rook on the e-file to stop Black's king settling.",
+        "Black: Block the e-file with ...Be6, castle queenside with ...O-O-O, and keep the extra d4-pawn, accepting doubled e-pawns if White exchanges on e6.",
         "White: Coordinate the rooks and major pieces to maintain pressure, preventing Black from untangling.",
-        "Black: Create queenside counterplay with the Qa5, often targeting White's a-pawn or creating threats with ...Qb4."
+        "Black: Hold the d4-pawn with the c6-knight, a rook on the d-file and, where possible, ...Bc5, and bring the last minor piece out before counter-attacking."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:59:27.944Z"
@@ -115163,7 +115163,7 @@
       "icsbot": "Closed Wolf Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Closed Wolf Variation of the Berlin Defense sidesteps the main 'Berlin Wall' endgame lines, leading to a more classical and strategic middlegame. Black establishes a solid, resilient pawn structure, aiming to neutralize White's early initiative and gradually equalize. The game is less about sharp tactics and more about subtle maneuvering, making it suitable for players who enjoy a complex strategic battle and are comfortable defending a slightly passive but fundamentally sound position.",
+      "description": "This line of the Berlin Defence sidesteps the main 'Berlin Wall' endgame. With 6...exd4 Black gives up the centre and reaches a Steinitz-style structure, where the d6-pawn faces White's e4-pawn. Black is solid but cramped, and aims to neutralise White's space advantage and gradually equalise. The game is less about sharp tactics and more about subtle manoeuvring, making it suitable for players who are comfortable defending a slightly passive but fundamentally sound position.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -115204,8 +115204,8 @@
         "Queenside expansion"
       ],
       "common_plans": [
-        "White: Recapture with 7.Nxd4, develop pieces (Be3, Qd2), and often prepare a queenside minority attack with a4 and c4.",
-        "Black: Complete development with ...Be7 and ...O-O, challenge White's central control with a timely ...c5 pawn break, and aim for equality through solid play."
+        "White: Recapture with 7.Nxd4, keep the extra space that the e4-pawn gives against d6, and build up with Re1, b3 and Bb2 or f4, aiming for pressure in the centre and on the kingside.",
+        "Black: Complete development with ...Be7, ...O-O and ...Re8, trade a pair of knights on d4 to ease the cramp, and wait for the right moment to free the game with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:01:53.702Z"

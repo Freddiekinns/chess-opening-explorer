@@ -47167,7 +47167,7 @@
     "name": "Caro-Kann: Gurgenidze: 4.e5 Bg7 5.f4",
     "scid": "B15g",
     "analysis_json": {
-      "description": "This variation of the Gurgenidze System leads to a sharp, strategically complex battle reminiscent of the King's Indian Defense with colors reversed. White establishes an aggressive pawn wedge with e5 and f4, aiming for a powerful kingside attack and a space advantage. Black, in turn, uses the fianchettoed bishop to pressure the center and will seek to undermine White's structure with pawn breaks like ...c5 or ...f6. The resulting middlegames are often double-edged, suiting players who enjoy tense, strategic struggles with clear, opposing plans.",
+      "description": "With 4.e5 and 5.f4 White builds a big pawn chain on d4, e5 and f4 against Black's fianchetto, gaining space and blunting the g7-bishop. Black's main reply is 5...h5, making g2-g4 harder, followed by development on the light squares that White's pawns have left behind: ...Bg4, ...Nh6 and ...Nf5, often with ...e6 to complete a solid wall. Later ...c5 or ...f6 can challenge the chain. White has space and attacking chances; Black has a solid, light-squared blockade.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -47208,10 +47208,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to consolidate the center, develop pieces (Nf3, Be2, O-O), and launch a kingside pawn storm with g4-g5 to attack the black king.",
-        "Black's primary plan is to challenge White's pawn center with the ...c5 pawn break, creating queenside counterplay and opening lines for their pieces.",
-        "Another key plan for Black is to prepare the ...f6 break, often preceded by ...Nh6-f7, to directly dismantle White's central control.",
-        "White often tries to prevent Black's counterplay by controlling the c5-square and rerouting pieces to support the kingside offensive."
+        "White: Develop with Nf3, Be3, Be2 and Qd2, keep the pawn chain on d4, e5 and f4 intact, and use the extra space to prepare a kingside break with h3 and g4 or f4-f5.",
+        "Black: Play ...h5 to slow White's g-pawn advance, develop with ...Bg4 and ...Nh6, and use the light squares, especially f5, for the pieces.",
+        "Black: Once development is complete, challenge the chain with ...c5 or ...f6, opening lines for the g7-bishop that the e5-pawn currently blunts."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:21:26.153Z"
@@ -100695,7 +100694,7 @@
     "name": "Sicilian: Taimanov, 6.Be3 a6 7.Bd3 Nf6",
     "scid": "B48m",
     "analysis_json": {
-      "description": "The Taimanov Sicilian is a highly flexible and respected defense, blending solid positional foundations with dynamic potential. Black aims for rapid development and control over the crucial d5 square, often delaying a commitment to a specific pawn structure. This opening is perfect for strategic players who enjoy maneuvering and are prepared for sharp tactical battles that can arise from the central tension.",
+      "description": "In this line of the Taimanov White develops classically with Be3 and Bd3, and after 7...Nf6 usually castles kingside. Black's set-up with ...Qc7, ...a6 and ...Nf6 keeps the d-pawn flexible; typical ideas are ...Ne5 to hit the d3-bishop, ...b5 and ...Bb7 on the queenside, and a central ...d5 break when White's pieces are not ready for it. White aims for f2-f4 and e4-e5 or a kingside build-up. The play is flexible and strategic, with sharp moments when the centre opens.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -100736,8 +100735,8 @@
         "Piece Maneuvering"
       ],
       "common_plans": [
-        "White: Castle kingside, prepare a kingside pawn storm with f4-f5 or an English Attack setup (f3, g4), and restrain Black's central ...d5 break.",
-        "Black: Complete development, prepare the central ...d5 break, and initiate queenside counterplay with ...b5-b4 to challenge White's knight on c3."
+        "White: Castle kingside, then play f4, often with the king on h1 and the queen on e1 or f3, for kingside pressure and an e4-e5 push; Nxc6 can blunt Black's queenside play, and the pieces restrain the central ...d5 break.",
+        "Black: Hit the d3-bishop with ...Ne5, develop with ...Bc5 or ...Be7, expand with ...b5 and ...Bb7, and prepare the central ...d5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T11:01:58.951Z"

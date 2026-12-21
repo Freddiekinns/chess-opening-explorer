@@ -18751,7 +18751,7 @@
     "name": "French: Burn, 6.Bxf6 gxf6 7.Nf3",
     "scid": "C11v",
     "analysis_json": {
-      "description": "The Burn Variation with 6...gxf6 creates a highly unbalanced and strategically complex battle. White aims to exploit Black's shattered kingside pawn structure and potential king safety issues, often by castling queenside and launching a pawn storm. In return, Black gains the powerful bishop pair and an open g-file for counter-attacking chances, making this a double-edged opening for dynamic players who thrive on navigating sharp, non-standard positions.",
+      "description": "The Burn Variation with 6...gxf6 creates a highly unbalanced and strategically complex battle. White aims to exploit Black's damaged kingside pawn structure and potential king safety issues, often by castling queenside and launching a pawn storm. In return, Black gains the bishop pair, a half-open g-file and the ...f5 lever against the e4-knight, making this a double-edged opening for dynamic players who thrive on navigating sharp, non-standard positions.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -18792,10 +18792,10 @@
         "Struggle for the Initiative"
       ],
       "common_plans": [
-        "White: Castle queenside, initiate a kingside attack with h4-h5, and try to neutralize Black's bishop pair.",
-        "Black: Use the bishop pair and open g-file for counterplay, challenge the center with ...c5, and often keep the king flexible or castle queenside.",
-        "White: Control the light squares weakened by the absence of Black's light-squared bishop.",
-        "Black: Create a solid central pawn mass to blunt White's attack and provide outposts for the pieces."
+        "White: Castle queenside, initiate a kingside attack with h4-h5, and try to neutralise Black's bishop pair.",
+        "Black: Use the bishop pair and half-open g-file for counterplay, challenge the centre with ...c5, and often keep the king flexible or castle queenside.",
+        "White: Aim the pieces at Black's loosened kingside with Qd2 and Bc4 or Bd3, and use the d-file after castling long.",
+        "Black: Play ...f5 to drive the e4-knight away and free the pieces, often with ...b6 and ...Bb7 to put the light-squared bishop on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:13:06.819Z"
@@ -108740,7 +108740,7 @@
     "name": "Spanish: Fianchetto, 4.O-O",
     "scid": "C60k",
     "analysis_json": {
-      "description": "The Fianchetto Variation of the Spanish is a solid and strategic system where Black opts to challenge the center from the flank. By preparing to place the bishop on g7, Black creates a robust defensive structure and puts long-term pressure on White's central pawns. This opening leads to a less theoretical and more maneuvering game compared to the main lines, appealing to players who value positional understanding and flexibility over rote memorization.",
+      "description": "The Fianchetto Variation of the Spanish is a solid and strategic system where Black opts to challenge the centre from the flank. By preparing to place the bishop on g7, Black creates a robust defensive structure and puts long-term pressure on White's central pawns. This opening leads to a less theoretical and more manoeuvring game compared to the main lines, appealing to players who value positional understanding and flexibility over rote memorisation.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -108781,10 +108781,10 @@
         "Flexible pawn structures"
       ],
       "common_plans": [
-        "White: Achieve the d2-d4 pawn break to open the center and challenge Black's setup.",
-        "Black: Complete the fianchetto with ...Bg7, castle, and use the bishop to control the long diagonal and pressure the center.",
+        "White: Achieve the d2-d4 pawn break, usually prepared with c3, to open the centre and challenge Black's setup.",
+        "Black: Complete the fianchetto with ...Bg7, castle, and use the bishop to control the long diagonal and pressure the centre.",
         "White: Develop pieces harmoniously, often with c3, to support the center and prepare to expand.",
-        "Black: Prepare a central counter-thrust with ...d5 or undermine White's center from the wings."
+        "Black: Develop with ...Nge7 and ...O-O, and answer White's central break by taking on d4, followed by ...d5 or ...d6 to contest the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:30:05.285Z"
@@ -119925,7 +119925,7 @@
     "name": "Spanish: Exchange, Gligoric, 6.d4 exd4 7.Qxd4",
     "scid": "C69h",
     "analysis_json": {
-      "description": "The Gligoric Variation of the Ruy Lopez Exchange leads to a strategically complex middlegame where White's superior pawn structure is pitted against Black's bishop pair. White aims to leverage a long-term kingside majority, often steering the game towards a favorable endgame. This opening is ideal for patient, strategic players who enjoy accumulating small advantages and understand how to convert structural pluses into a win.",
+      "description": "The Gligoric Variation of the Ruy Lopez Exchange leads to a strategically complex middlegame where White's superior pawn structure is pitted against Black's bishop pair. White aims to leverage a long-term kingside majority, often steering the game towards a favourable endgame. This opening is ideal for patient, strategic players who enjoy accumulating small advantages and understand how to convert structural pluses into a win.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -119965,10 +119965,10 @@
         "Central Control"
       ],
       "common_plans": [
-        "White's primary plan is to utilize the 4-on-3 kingside pawn majority, often advancing with f4-g4 to create a passed pawn in the endgame.",
+        "White's primary plan is to utilise the 4-on-3 kingside pawn majority, advancing it in the endgame to create a passed pawn.",
         "Black aims to activate the bishop pair, often by playing ...c5 to challenge White's center and open lines for the pieces.",
-        "A frequent continuation is an early queen trade with 7...Qxd4 8.Nxd4, leading directly to a strategically rich middlegame/endgame.",
-        "White seeks to restrict Black's light-squared bishop and trade pieces to simplify into a winning pawn-up endgame."
+        "A frequent continuation is 7...c5, driving the knight away (often 8.Nb3) and offering a queen trade on d1, leading directly to a strategically rich endgame.",
+        "White seeks to restrict Black's light-squared bishop and trade pieces, simplifying into an endgame where the healthy kingside majority can produce a passed pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:25:06.793Z"
@@ -174707,7 +174707,7 @@
     "moves": "1. e4 e6 2. f4 d5 3. Nf3 dxe4 4. Ng5",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Reuter Gambit is a sharp and unorthodox response to the French Defense, where White sacrifices the e-pawn for rapid development and immediate attacking chances. By placing the knight on g5, White aims to create immediate threats against f7 and fight for the initiative, leading to unbalanced and tactical positions. This opening is perfect for aggressive, creative players who enjoy taking calculated risks to steer the game into chaotic, double-edged territory from the outset.",
+      "description": "The Reuter Gambit is a sharp and unorthodox response to the French Defence, where White gives up the e-pawn for rapid development and immediate attacking chances. By placing the knight on g5, White hits the e4-pawn and eyes f7, fighting for the initiative and leading to unbalanced and tactical positions. This opening is perfect for aggressive, creative players who enjoy taking calculated risks to steer the game into chaotic, double-edged territory from the outset.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -174749,10 +174749,10 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "White: Develop quickly with Bc4 and 0-0 to attack f7, use the g5-knight to create threats, and seek a swift kingside assault.",
-        "Black: Challenge the g5-knight with ...Nf6, consolidate the extra pawn, and exploit the weaknesses around White's king.",
+        "White: Develop quickly with Bc4 and O-O to aim at f7, use the g5-knight to create threats, and seek a swift kingside assault.",
+        "Black: Hold the e4-pawn with ...Nf6, drive the g5-knight away with ...h6, and exploit the weaknesses around White's king left by f4.",
         "White: Recapture the e4 pawn and transition into an open game where their piece activity compensates for any structural issues.",
-        "Black: Complete development, secure the king, and aim to neutralize White's initiative before converting the material advantage in the endgame."
+        "Black: Complete development, secure the king, and aim to neutralise White's initiative before converting the material advantage in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:56:29.814Z"

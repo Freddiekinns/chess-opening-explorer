@@ -43180,5 +43180,65 @@
     "verdict": "fixed",
     "contentHash": "f273101327fac5a0",
     "notes": "Plan 3 said ...d6 undermines White's d5-pawn; only ...e6 does. Overview now says White returns the pawn. Spelling."
+  },
+  "rnbqkbnr/pp3ppp/4p3/2p5/2pP4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "a9bace36b7082c05",
+    "notes": "Plans were generic IQP advice; now says which side gets the IQP (White after ...cxd4 exd4), with Qe2, Nc3 and a d-file rook, and Black's ...a6, ...Nf6, ...b5, ...Bb7. Spelling."
+  },
+  "rnbqk1nr/ppp2ppp/4p3/3p4/1b1PP1Q1/2N5/PPP2PPP/R1B1KBNR b KQkq - 3 4": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "34835455f32a1051",
+    "notes": "Plan 2 vague; now ...Nf6 hitting the queen and e4 (the c3-knight is pinned), ...Rg8 after Qxg7, and ...c5."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/2pP4/2P5/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "64dd8c87c30aa81b",
+    "notes": "Plans now name 8...Na5 against c4, White's Nd2, b3 and Qc2, and Black's ...a6, ...Rb8, ...b5. Spelling."
+  },
+  "r1bqkbnr/pppp1ppp/2n5/8/Q7/2N5/PPP1PPPP/R1B1KBNR b KQkq - 2 4": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "07b740708ba6b260",
+    "notes": "Overview claimed queenside pressure and plan 1 said the a4-queen supports an a-pawn advance; neither is a real idea. Now development with Nf3, Bf4 or Bg5 and e3, and Black's ...Nf6, ...d5, ...Be7 or ...Bc5. Spelling."
+  },
+  "r1bqkbnr/pppp2pp/2n5/4pP2/5P2/5N2/PPPP2PP/RNBQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "1d3142475f18fbfb",
+    "notes": "Overview and plan 1 had White attacking along an open f-file, but White's pawns stand on f4 and f5; plan 3 targeted an e5-pawn that 4...e4 removes. Now 4...e4 5.Ne5 with ...Nf6 and ...d5, d3 against e4, and ...Bxf5 later."
+  },
+  "rnbqkb1r/ppp2ppp/5n2/3pp3/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "a55768c08363a720",
+    "notes": "Plan 3 recommended 4.d5, impossible with a black pawn on d5; overview and plan 1 had Black sacrificing a pawn, but 4.dxe5 Nxe4 5.Nxe4 dxe4 is level. Now the 6.Qxd8+ Kxd8 queenless middlegame with Bg5+, long castling, Ne2-g3 against e4, and ...Bf5 and ...Nc6."
+  },
+  "rnbqkb1r/pp3ppp/4p3/2pn4/3P4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "bd851cc0ea882908",
+    "notes": "Plan 1 had Bd2 and Rc1 'challenging' the d5-knight; now Bd3 or Bc4 and O-O with White's IQP after ...cxd4 exd4, and Black's blockade with ...Be7-f6. Overview notes the IQP is usually White's. Spelling."
+  },
+  "rnbqkb1r/pppppp1p/5np1/8/2PP3P/8/PP2PPP1/RNBQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "e516313056512fe8",
+    "notes": "Plan 3 vague ('cramp Black's kingside'); now h5 and hxg6 to open the h-file. Spelling (Defences, characterised)."
+  },
+  "rnbqkbnr/p1pppppp/8/1p6/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 0 2": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "ff47e9be0a75e949",
+    "notes": "Plan 2 called the b7-bishop dark-squared; it is the light-squared bishop. Spelling (manoeuvre, flavour)."
+  },
+  "rnbq1rk1/pp2ppbp/2pp1np1/8/3PP3/2N2N2/PPP1BPPP/R1BQ1RK1 w - - 0 7": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "fd2bf9e6978a2e52",
+    "notes": "Overview and plan 3 gave ...d5 as Black's central break; in this structure it is ...e5, prepared with ...Nbd7 or ...Qc7. Plan 1's vague d5 push replaced. Spelling."
   }
 }

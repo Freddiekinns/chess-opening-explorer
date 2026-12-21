@@ -3175,7 +3175,7 @@
       "chronos": "Blackmar-Diemer: Lemberg counter-gambit"
     },
     "analysis_json": {
-      "description": "The Lemberger Countergambit is a rare and highly aggressive response to the Blackmar-Diemer Gambit, where Black immediately challenges White's central ambitions with a counter-thrust of their own. This opening leads to a sharp, tactical battle where Black sacrifices a pawn to seize the initiative, open lines, and create immediate threats. It is best suited for audacious, tactical players who thrive in chaotic positions and enjoy using surprise as a weapon.",
+      "description": "The Lemberger Countergambit is a rare reply to the Blackmar-Diemer's 3.e4, in which Black hits d4 with 3...e5 instead of taking on e4. The critical line 4.dxe5 Nxe4 5.Nxe4 dxe4 leaves material level, and 6.Qxd8+ Kxd8 reaches an early queenless middlegame: Black's king has lost the right to castle, while White tries to win the advanced e4-pawn. It suits players who like to surprise Blackmar-Diemer fans and steer them into a technical game.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -3218,10 +3218,10 @@
         "Material vs. Activity"
       ],
       "common_plans": [
-        "White: Accept the gambit with 4.dxe5, aiming to consolidate the extra pawn, complete development, and fend off Black's initiative. White must play carefully to neutralize Black's active pieces.",
-        "Black: After 4.dxe5, play 4...Nxe4 to immediately challenge White's center, open the position for their pieces, and generate a strong attack. The focus is on creating threats against the white king to compensate for the sacrificed pawn.",
-        "White: Alternatively, White can play 4.d5, transposing to an Albin-like structure, trying to gain a space advantage and cramp Black's position.",
-        "Black: Develop pieces rapidly, often targeting the f2-square, and prevent White from achieving a stable, consolidated position."
+        "White: Take with 4.dxe5; after 4...Nxe4 5.Nxe4 dxe4 6.Qxd8+ Kxd8, develop with tempo using Bg5+ and long castling against Black's uncastled king.",
+        "Black: After 4.dxe5, play 4...Nxe4 to regain the pawn at once; after the queen trade, untangle the king and complete development before White's lead tells.",
+        "White: In the queenless middlegame, bring the king's knight to g3 via e2 to attack the e4-pawn, and use the e5-pawn to cramp Black's position.",
+        "Black: Defend the e4-pawn with ...Bf5, bring the knight to c6 to attack the e5-pawn, and keep the pieces active to offset the displaced king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:14:02.564Z"
@@ -39698,7 +39698,7 @@
     "name": "QGA: 3.Nf3 e6 4.e3 c5",
     "scid": "D21g",
     "analysis_json": {
-      "description": "This is a classical and solid treatment of the Queen's Gambit Accepted, leading to a strategically rich game. Black immediately challenges White's central control, often resulting in symmetrical pawn structures or positions with an Isolated Queen's Pawn (IQP). This opening is ideal for positional players who enjoy maneuvering, long-term planning, and exploiting subtle structural nuances rather than engaging in immediate tactical brawls.",
+      "description": "This is a classical and solid treatment of the Queen's Gambit Accepted, leading to a strategically rich game. Black opens the f8-bishop's diagonal with ...e6 and strikes at White's centre with ...c5, while White normally regains the c4-pawn with Bxc4. After ...cxd4 exd4 White often gets an Isolated Queen's Pawn (IQP); otherwise the structure stays symmetrical. This opening is ideal for positional players who enjoy manoeuvring, long-term planning, and exploiting subtle structural nuances rather than engaging in immediate tactical brawls.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -39740,10 +39740,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "For the side with the Isolated Queen's Pawn (IQP): Utilize the space advantage and active pieces to generate a kingside attack.",
-        "For the side playing against the IQP: Blockade the isolated pawn, exchange pieces to transition into a favorable endgame, and target the weak pawn.",
-        "For White: Recapture on c4 (usually with the bishop), complete development, and fight for a slight space advantage and initiative in the center.",
-        "For Black: Complete development smoothly, neutralize White's central pressure, and aim for equality in a symmetrical structure."
+        "For the side with the Isolated Queen's Pawn (IQP), usually White after ...cxd4 exd4: Utilise the space and active pieces (Qe2, Nc3 and a rook on the d-file) to generate a kingside attack or a d4-d5 break.",
+        "For the side playing against the IQP: Blockade the isolated pawn, exchange pieces to transition into a favourable endgame, and target the weak pawn.",
+        "For White: Recapture on c4 (usually with the bishop), complete development, and fight for a slight space advantage and initiative in the centre.",
+        "For Black: Develop with ...a6, ...Nf6, ...b5 and ...Bb7, gaining queenside space and putting the bishop on the long diagonal, and aim for equality."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:05:02.445Z"
@@ -76046,7 +76046,7 @@
       "chronos": "QGD: Semi-Tarrasch with e3"
     },
     "analysis_json": {
-      "description": "The Pillsbury Variation of the Semi-Tarrasch is a solid and strategic response to the Queen's Gambit. By recapturing with the knight on d5, Black avoids the isolated queen's pawn often associated with Tarrasch structures, leading to a more balanced and less volatile game. The resulting positions are rich in positional nuance, focusing on central control, piece maneuvering, and long-term plans, making it ideal for strategic players who prefer to outplay their opponents in a complex middlegame.",
+      "description": "The Pillsbury Variation of the Semi-Tarrasch is a solid and strategic response to the Queen's Gambit. By recapturing with the knight on d5, Black avoids the isolated queen's pawn often associated with Tarrasch structures; with 6.e3 White chooses a quieter path, and after ...cxd4 exd4 it is often White who ends up with the isolated pawn. The resulting positions are rich in positional nuance, focusing on central control, piece manoeuvring, and long-term plans, making it ideal for strategic players who prefer to outplay their opponents in a complex middlegame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -76087,10 +76087,10 @@
         "Piece Maneuvering"
       ],
       "common_plans": [
-        "White aims to complete development smoothly (Be2, O-O), control the center, and often challenge Black's d5-knight with moves like Bd2 and Rc1.",
+        "White aims to complete development smoothly (Bd3 or Bc4, O-O); after ...cxd4 exd4, the isolated d4-pawn gives White space, active pieces and kingside attacking chances.",
         "Black will typically play ...Nc6, ...Be7, and ...O-O, maintaining a solid structure and using the d5-knight as a strong central post before seeking counterplay.",
-        "The game often revolves around the fight for the c-file and control of the key d4 and e5 squares.",
-        "A common plan for Black involves the ...b6 and ...Bb7 setup to challenge White's central pawn on d4 and control the long diagonal."
+        "Black: After ...cxd4 exd4, keep the knight blockading on d5, trade pieces and target the isolated d4-pawn with ...Be7 and ...Bf6 and the rooks.",
+        "An alternative for Black when White keeps the tension is the ...b6 and ...Bb7 setup, putting the light-squared bishop on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:17:04.565Z"

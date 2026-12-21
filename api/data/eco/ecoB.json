@@ -15790,7 +15790,7 @@
       "icsbot": "Fried Fox, Alekhine; Krejcik Gambit "
     },
     "analysis_json": {
-      "description": "The Krejcik Gambit is a rare and highly aggressive sideline against the Alekhine Defense, characterized by an early bishop sacrifice on f7. White aims to exploit Black's exposed king and loss of castling rights to launch a swift and decisive attack. This opening leads to a wild, tactical melee and is perfect for creative, risk-taking players who thrive in chaos and are looking for a surprise weapon.",
+      "description": "The Krejcik Gambit is a rare surprise weapon against the Alekhine Defence: after 2...Nxe4 White gives up the bishop on f7 to drag the black king into the open. The point is that after 3...Kxf7 4.Qh5+ and 5.Qd5+ the queen checks and attacks the knight on e4, winning the piece back. Material ends roughly level, but Black keeps the bishop pair and gains time against the queen with ...d5, so the gambit's value lies mainly in its traps. It suits creative players looking for an early fight against an unprepared opponent.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -15833,10 +15833,10 @@
         "Surprise Weapon"
       ],
       "common_plans": [
-        "For White: Develop rapidly with Nc3 and d4, aiming to open lines (especially the f-file) towards the Black king. Use the queen and rooks to create immediate threats before Black can consolidate.",
-        "For Black: Accept the material advantage and carefully consolidate the position. Use the extra piece to defend, trade down when possible, and neutralize White's initiative.",
-        "For White: Prevent Black from trading pieces to diffuse the attack and maintain pressure at all costs.",
-        "For Black: Develop pieces to safe squares and prepare to counterattack once the initial storm has passed."
+        "For White: After 3...Kxf7, check with 4.Qh5+ and follow with Qd5+, so that the queen checks and hits the knight on e4 at once and regains the piece.",
+        "For Black: Take the bishop with 3...Kxf7, meet 4.Qh5+ with ...g6 or ...Kg8 and Qd5+ with ...e6, then gain time on the queen with ...d5 once it has taken on e4.",
+        "For White: Once material is level, develop quickly with Nf3, d3 and O-O, then bring a rook to e1 to use the half-open e-file against a king that can no longer castle.",
+        "For Black: Use the bishop pair and the central pawns, tuck the king away on g7 behind ...g6 or keep it on g8, and connect the rooks before opening the position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:58:54.967Z"
@@ -69224,7 +69224,7 @@
       "eco_js": "Pterodactyl Defense: Sicilian, Rhamporhynchus"
     },
     "analysis_json": {
-      "description": "The Rhamphorhynchus variation is a sharp and provocative line where Black immediately challenges White's central pawn grab with an early queen check. This leads to highly tactical and imbalanced positions where Black gambits a pawn for rapid development and initiative, relying on the power of the fianchettoed bishop. This opening is best suited for audacious players who thrive on tactical complications and are comfortable playing with material deficits in exchange for dynamic compensation.",
+      "description": "The Rhamphorhynchus variation is a sharp line in which Black answers White's capture on c5 with an early queen check. With the queen on a5 pinning the c3-knight and the g7-bishop raking the long diagonal, Black usually wins the c5-pawn back, often by ...Bxc3+ and wrecking White's queenside pawns. The positions are unbalanced and tactical, suiting players who are happy to bring the queen out early in exchange for quick piece play.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -69266,9 +69266,9 @@
       ],
       "common_plans": [
         "Black aims to regain the c5 pawn, often after ...Bxc3, disrupting White's structure and using the active queen and g7-bishop to create threats.",
-        "White seeks to consolidate the extra pawn, complete development, neutralize Black's active pieces, and leverage the material and space advantage.",
-        "Black often develops the b8-knight to c6 to increase pressure on the center and prepare to challenge White's control.",
-        "White may play a3 to blunt the g7-bishop and prepare b4 to secure the c5 pawn and gain queenside space."
+        "White seeks to consolidate the extra pawn, complete development, neutralise Black's active pieces, and leverage the material and space advantage.",
+        "Black often develops the b8-knight to c6 to increase pressure on the centre and prepare to challenge White's control.",
+        "White: Unpin the c3-knight with Bd2, so that ...Bxc3 can be met by Bxc3 without spoiling the pawns, and develop quickly with Bd3 or Be2 and O-O to exploit the time Black's queen spends."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:25:01.538Z"
@@ -111595,7 +111595,7 @@
     "name": "Sicilian: Sozin, 6...Bd7",
     "scid": "B57b",
     "analysis_json": {
-      "description": "The 6...Bd7 variation of the Sozin is a solid and flexible system against White's aggressive bishop development. Black's plan is to neutralize the dangerous bishop on c4, often via ...Qb6 or ...a6-b5, before launching a characteristic Sicilian queenside counterattack. This opening leads to a strategically rich and double-edged middlegame, appealing to versatile players who are comfortable navigating both tactical and positional complexities.",
+      "description": "The 6...Bd7 variation of the Sozin is a solid and flexible system against White's aggressive bishop development. Black's plan is to neutralise the dangerous bishop on c4, often via ...Qb6 or ...a6-b5, before launching a characteristic Sicilian queenside counterattack. This opening leads to a strategically rich and double-edged middlegame, appealing to versatile players who are comfortable navigating both tactical and positional complexities.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -162255,7 +162255,7 @@
     "eco": "B06",
     "src": "ct",
     "analysis_json": {
-      "description": "The Pterodactyl Defense, Sicilian variation with 4...Qa5, is a sharp and provocative system where Black immediately challenges White's central control with an early queen sortie. By playing 5.dxc5, White accepts the challenge, leading to an open, dynamic game where tactical alertness and piece activity are paramount. This opening is well-suited for players who enjoy creating immediate imbalances and are comfortable navigating complex, non-standard positions.",
+      "description": "The Pterodactyl Defence, Sicilian variation with 4...Qa5, is a sharp and provocative system where Black immediately challenges White's central control with an early queen sortie. By playing 5.dxc5, White accepts the challenge, leading to an open, dynamic game where tactical alertness and piece activity are paramount. This opening is well-suited for players who enjoy creating immediate imbalances and are comfortable navigating complex, non-standard positions.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -162297,9 +162297,9 @@
       ],
       "common_plans": [
         "Black: Recapture on c5, often via ...Bxc3+ bxc3 Qxc5, to shatter White's queenside pawn structure and activate the queen.",
-        "Black: Exert pressure on the center with the g7-bishop and develop pieces quickly to support the active queen.",
+        "Black: Exert pressure on the centre with the g7-bishop and develop pieces quickly to support the active queen.",
         "White: Develop pieces rapidly to challenge the exposed black queen, forcing it to move and lose tempo.",
-        "White: Consolidate the center, control the d-file, and use the space advantage to build an attack."
+        "White: Consolidate the centre, control the d-file, and use the space advantage to build an attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:57:20.905Z"

@@ -43724,20 +43724,20 @@
   "rnbqkb1r/p1pppppp/5n2/1p6/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq - 0 3": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "b88cc4df0aa1c319",
-    "notes": "Overview called the line sharp and said ...b5 aims at c4; plan 3 claimed a3 controls c4. Now ...Bb7 contesting the long diagonal against Bg2, a reversed Sokolsky, with White's d3/e4 build-up and a4 or c4 against the b5-pawn. All four plans rewritten."
+    "contentHash": "6a85a6eb09b0266c",
+    "notes": "Plan 4's 'White's e4 and d4 breaks' read as Black moves by the parser; reworded as White's central pawn breaks."
   },
   "rnbqkb1r/pppppBpp/8/8/4n3/8/PPPP1PPP/RNBQK1NR b KQkq - 0 3": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "676932fb43ffa487",
-    "notes": "Overview and plans had Black keeping an extra piece and White attacking down the f-file. Now 3...Kxf7 4.Qh5+ and Qd5+ regaining the e4-knight, roughly level material, Black's bishop pair and ...d5 gaining time; White's rook to e1 on the half-open e-file (reviewer rejected a half-open f-file claim; fixed and re-accepted)."
+    "contentHash": "f97e3004fdc112ad",
+    "notes": "Plans 1 and 2 had Qd5+ straight after 4.Qh5+ with no Black move between, and plan 3's O-O failed to parse; reworded (check again from d5 after Black's reply; short castling)."
   },
   "rn1qk2r/pbppbppp/1p2pn2/8/2PP4/P1N2N2/1P2PPPP/R1BQKB1R w KQkq - 1 6": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "ba1f62a379d3daef",
-    "notes": "Plan 1 sent the light-squared bishop to f4. Now d5, ...exd5 cxd5 cramping Black, then e4 or g3/Bg2. A rewrite of plan 4 was rejected twice (a pin with Bg5 that pins nothing, then a ...d5 line that is not this position), so plan 4 keeps its old text with spelling only (favourable). Spelling (centre, manoeuvring)."
+    "contentHash": "cc65c0db5595816a",
+    "notes": "Plan 1's '...exd5 cxd5' failed to parse; reworded (if Black exchanges on d5 and White recaptures with the c-pawn)."
   },
   "rnb1k1nr/pp1pppbp/6p1/q1P5/4P3/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 0 5": {
     "reviewedAt": "2026-12-21",
@@ -43748,8 +43748,8 @@
   "rnb1k1nr/pp1pppbp/6p1/q1P5/4P3/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 2 5": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "4042dff872ac6341",
-    "notes": "Overview said Black gambits a pawn (Black normally wins c5 back, often with ...Bxc3+); plan 4 had a3 blunting the g7-bishop. Now Bd2 to unpin the c3-knight so ...Bxc3 is met by Bxc3. Spelling (Defence, centre, neutralise)."
+    "contentHash": "863361957d96ad3e",
+    "notes": "Plan 4's '...Bxc3 can be met by Bxc3' failed to parse; reworded as recapturing with the bishop."
   },
   "r1bqk1nr/pppp2pp/2n5/2b1p1N1/2B1Pp2/3P4/PPP2PPP/RNBQK2R w KQkq - 0 6": {
     "reviewedAt": "2026-12-21",
@@ -43760,8 +43760,8 @@
   "r1bq1rk1/pp2ppbp/2n2np1/3pN3/3P4/2N3P1/PP2PPBP/R1BQ1RK1 b - - 3 9": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "ed15d1620519ecb9",
-    "notes": "Plan 1's minority attack with b4-b5 replaced with the standard Nxc6 bxc6 idea: pressure on the backward c-pawn down the half-open c-file and the c5-square via Na4. Spelling (manoeuvring, centre, manoeuvre)."
+    "contentHash": "2f8cdff226ee3aca",
+    "notes": "Plan 1's '...bxc6' after Nxc6 failed to parse; reworded as recapturing with the b-pawn. Typo 'manoeuvr' in plan 3 fixed."
   },
   "r2qkb1r/pp1bpppp/2np1n2/8/2BNP3/2N5/PPP2PPP/R1BQK2R w KQkq - 5 7": {
     "reviewedAt": "2026-12-21",
@@ -43826,8 +43826,8 @@
   "r1bqk2r/pp1pnpbp/2n1p1p1/2p5/2P5/2NP1NP1/PP2PPBP/R1BQ1RK1 b kq - 0 7": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "26b5296ae2b38063",
-    "notes": "Overview and plan 2 called the set-up a Hedgehog for both sides; plan 1 had White breaking with d3-d4. Now ...e6 and ...Nge7 preparing ...d5, White's Rb1, a3, b4 expansion or e4 to stop ...d5. Spelling (manoeuvring, manoeuvre, centre)."
+    "contentHash": "a41ed23e3eb95433",
+    "notes": "Plan 2's 'after cxd5' parsed as a Black move; reworded. Typo 'Manoeuvr' in plan 3 fixed."
   },
   "rnbqkb1r/1p3ppp/p2ppn2/8/3NP3/2N1B3/PPPQ1PPP/R3KB1R b KQkq - 1 7": {
     "reviewedAt": "2026-12-21",
@@ -43850,14 +43850,14 @@
   "r2qkbnr/pp2pppp/2n3b1/1B1p4/6P1/2N2N1P/PPPP1P2/R1BQK2R w KQkq - 1 8": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "10c270937f95a49e",
-    "notes": "Plan 1's sacrifices against Black's king now Ne5 and h4-h5 against the g6-bishop while Bb5 pins the c6-knight; plan 2 now ...Rc8 to defend the pinned knight; plan 4's '...e6 pawn break' now development with ...e6, ...Bd6 and ...Nge7 (reviewer rejected a version that put ...Be7 and ...Nge7 on the same square; fixed and re-accepted)."
+    "contentHash": "8a301e17d2c55f67",
+    "notes": "Plan 2's 'h4-h5' route started from a square the h-pawn is not on; reworded as White's advancing h-pawn."
   },
   "r1bqk2r/ppp1bppp/1nn5/4p3/8/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 4 8": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "670535306ef2d7d8",
-    "notes": "Overview called the line symmetrical; it is a reversed Dragon with White's extra tempo. Plan 2's ...b5 break and plan 4's b6-knight reroutes to d7 or c8-e7 replaced with ...Be6, ...f6 and ...a5 against b4, and the ...Nd4 trade. Spelling (manoeuvring, centre, manoeuvre)."
+    "contentHash": "7adc390cfa3de563",
+    "notes": "Plan 2's 'to stop b4' and plan 4's bare squares d5 and c4 failed to parse; reworded. Plan 1's 'minority attack' replaced with b4-b5 driving the c6-knight from the defence of e5."
   },
   "rnbqkb1r/pp1p1ppp/4pn2/2P5/2P5/8/PP2PPPP/RNBQKBNR w KQkq - 0 4": {
     "reviewedAt": "2026-12-21",
@@ -43904,8 +43904,8 @@
   "rn1qk2r/pbpp1pp1/1p2pn1p/8/1bPP3B/2N1PN2/PP3PPP/R2QKB1R b KQkq - 0 7": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "09083bd6a5492a0a",
-    "notes": "Overview said Bg5-h4 pressures Black's kingside (it pins the f6-knight to the queen); plan 2's g2-g4 storm replaced with Bd3, O-O and the light-square weaknesses after ...g5; plan 4 now ...g5, Bg3 and ...Ne4, or ...c5/...d5. Spelling (Defence, manoeuvre, centre)."
+    "contentHash": "8ca261adf373fecc",
+    "notes": "Plan 4's 'Bg3' in a Black plan was read as a Black move; reworded (...g5 driving the bishop back to g3)."
   },
   "rnbq1rk1/pp3pbp/3p1np1/2pP4/4P3/2NB4/PP2NPPP/R1BQ1RK1 b - - 5 9": {
     "reviewedAt": "2026-12-21",
@@ -43940,8 +43940,8 @@
   "r1bqkb1r/pp3ppp/2nppn2/8/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 2 7": {
     "reviewedAt": "2026-12-21",
     "verdict": "fixed",
-    "contentHash": "ccf2390f20b607e6",
-    "notes": "Plan 1 gave the Keres Attack (g4), which no longer fits with the bishop on e2; plan 2 called d5 an outpost though e6 covers it; plan 3 called ...a6 and ...b5 a minority attack. Now the Classical Be3, f4, Qe1-g3 attack, a4 against ...b5 and the e4-e5 break, and ...a6, ...Qc7, ...b5 with the half-open c-file. Spelling (centre)."
+    "contentHash": "2dbacf684273afff",
+    "notes": "Plan 1's Qe1-g3 route and Kh1 failed to parse; reworded (queen swung via e1 to g3, king move to h1)."
   },
   "rnbq1rk1/p3bppp/1pp1pn2/3p4/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8": {
     "reviewedAt": "2026-12-21",

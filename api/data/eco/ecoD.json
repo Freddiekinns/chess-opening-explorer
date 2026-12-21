@@ -4003,9 +4003,9 @@
       ],
       "common_plans": [
         "White: Prepare and execute the e3-e4 pawn break to gain central space and activate pieces.",
-        "Black: Develop solidly with ...Bf5 or ...g6, challenge White's central control, and use the c-file for counterplay (e.g., ...Qb6).",
+        "Black: Develop solidly with ...Bf5 or ...g6, and hit the b2-pawn with ...Qb6 now that White's dark-squared bishop no longer guards it.",
         "White: Exchange the dark-squared bishop on f6 to inflict doubled pawns, then play against that structural weakness.",
-        "Black: Complete development, neutralize White's bishop, and aim for a favorable endgame, especially if White concedes the bishop pair."
+        "Black: Complete development, neutralise White's bishop, and aim for a favourable endgame, especially if White concedes the bishop pair."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:18:21.583Z"
@@ -62790,7 +62790,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Tarrasch Defense, Prague Variation, is a theoretically rich and dynamic response to the Queen's Gambit, leading to classic Isolated Queen's Pawn (IQP) positions. Black accepts a potential long-term structural weakness in exchange for active piece play, central space, and attacking chances. This opening is perfect for ambitious, well-rounded players who enjoy complex strategic battles and understand how to balance dynamic potential against static weaknesses.",
+      "description": "The Tarrasch Defence, Prague Variation, is a theoretically rich and dynamic response to the Queen's Gambit, leading to classic Isolated Queen's Pawn (IQP) positions once Black's c-pawn is exchanged. Black accepts a potential long-term structural weakness in exchange for active piece play, central space, and attacking chances. This opening is perfect for ambitious, well-rounded players who enjoy complex strategic battles and understand how to balance dynamic potential against static weaknesses.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -62830,10 +62830,10 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Blockade the d5-pawn, exchange pieces to reach a favorable endgame, and pressure the IQP.",
+        "White: After O-O and Bg5, or once Black plays ...cxd4 and White recaptures with the knight, blockade the isolated d5-pawn from d4, exchange pieces to reach a favourable endgame, and pressure the IQP.",
         "Black: Use active pieces to generate a kingside attack, avoid premature exchanges, and push ...d4 to open lines.",
         "White: Control the long diagonal with Bg2, targeting d5 and b7.",
-        "Black: Complete development and challenge White's central control before the IQP becomes a liability."
+        "Black: Complete development with ...O-O, ...Be6 and ...Re8 or ...Rc8, keeping the pieces active to support the d5-pawn before the IQP becomes a liability."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:06:06.808Z"
@@ -95050,7 +95050,7 @@
       "ct": "Queen's Gambit Declined, Lasker Defense"
     },
     "analysis_json": {
-      "description": "The Lasker Defence is a highly respected and solid variation of the Queen's Gambit Declined, characterized by the early ...Ne4 move. Black's primary goal is to challenge White's central control and force simplifying exchanges, particularly trading off White's influential light-squared bishop. This approach often leads to a simplified middlegame or an early endgame, making it an excellent choice for resilient, technical players who are comfortable defending and exploiting subtle positional nuances.",
+      "description": "The Lasker Defence is a highly respected and solid variation of the Queen's Gambit Declined, characterised by the early ...Ne4 move. Black's primary goal is to ease the position through exchanges: after 8.Bxe7 Qxe7 White's dark-squared bishop is gone, and ...Nxc3 removes a pair of knights. This often leads to a simplified middlegame or an early endgame, making it an excellent choice for resilient, technical players who are comfortable defending and exploiting subtle positional nuances.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -95091,9 +95091,9 @@
         "Struggle for central control"
       ],
       "common_plans": [
-        "Black: Simplify the position via exchanges on e4, neutralize White's bishop pair potential, and steer the game towards a tenable endgame.",
-        "White: Maintain a slight space advantage, often launching a queenside minority attack (b2-b4-b5) to create weaknesses in Black's pawn structure.",
-        "Black: Prepare for the ...c5 or ...e5 pawn breaks to challenge White's central control and create counterplay.",
+        "Black: After 8.Bxe7 Qxe7, trade knights on c3 and follow with ...c6, ...dxc4 and ...Nd7, steering towards a solid, level middlegame.",
+        "White: Keep a slight space advantage with Rc1, Be2 or Qc2, recapturing on c3 with the rook where possible to keep the pawn structure intact.",
+        "Black: Prepare for the ...c5 or ...e5 pawn breaks, often after ...b6 and ...Bb7, to challenge White's central control and create counterplay.",
         "White: Avoid over-simplification and try to exploit slightly better development and piece coordination in the middlegame."
       ],
       "version": "1.0",
@@ -95520,7 +95520,7 @@
       "eco_js": "Queen's Gambit Declined: Lasker Defense, 6. Bh4 O-O 7. e3 Ne4"
     },
     "analysis_json": {
-      "description": "The Lasker Defense is a highly respected and solid variation of the Queen's Gambit Declined, characterized by the simplifying maneuver 7...Ne4. Black's goal is to trade pieces, relieve the pressure of the pin on the f-file, and steer the game towards a balanced middlegame or endgame. This opening is ideal for patient, strategic players who are confident in their endgame technique and excel at neutralizing an opponent's initiative.",
+      "description": "The Lasker Defence is a highly respected and solid variation of the Queen's Gambit Declined, characterised by the simplifying manoeuvre 7...Ne4. Black's goal is to trade pieces, relieve the pressure of White's h4-bishop by exchanging the dark-squared bishops, and steer the game towards a balanced middlegame or endgame. This opening is ideal for patient, strategic players who are confident in their endgame technique and excel at neutralising an opponent's initiative.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -95561,8 +95561,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "For Black: Trade pieces via ...Ne4, prepare the ...c5 pawn break to challenge the center, and neutralize White's space advantage to reach an equal endgame.",
-        "For White: Maintain a slight space advantage, execute the minority attack with b2-b4-b5 to create a weakness on c6, and exploit superior piece activity in the simplified position."
+        "For Black: After 8.Bxe7 Qxe7, trade knights on c3, free the position with ...c6, ...dxc4 and then ...e5 or ...c5, and neutralise White's space advantage to reach an equal endgame.",
+        "For White: Maintain a slight space advantage with Rc1 and Be2, keep the pawn structure healthy by recapturing on c3 with the rook, and exploit superior piece activity in the simplified position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:56:04.410Z"

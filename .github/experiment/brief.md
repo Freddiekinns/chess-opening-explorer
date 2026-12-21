@@ -16,34 +16,28 @@ if `build` rewrites it. Runs can't re-run CI (403).
 
 ## First move (next run: Tuesday 01:00 UTC, the week's first; read `operating.md` in full)
 
-1. Read #249, #276, #277, #278, #284 and #285 for the owner's word: the
-   report's asks (#276 phone test, #284 now or later) and night 10's message.
-   Owner changes come first.
-2. If #285 is merged: merge `main` into #284; take it out of draft once CI is
-   green.
-3. If the owner passed #276: it becomes the build; kill or park #278.
-4. Explore: idea 25 (end screen + idea 10's `.ics` reminder).
+1. Read `questions.md` Decided, 2026-12-21 [local]: the owner killed #276
+   (no "so what" after the guess) and set three directions to investigate:
+   an at-a-glance view, discoverability (what's found, used, completed,
+   sticky; possible landing-page redesign), and better practice.
+2. Close or park #276. #277 merged and #285 closed (main had its fix) on
+   12-21. Merge `main` into #284; take it out of draft once CI is green.
+3. Explore: the owner's three directions come first.
 
 ## Phase 2 in flight
 - Production build (0 of 1): none.
 - [#284](https://github.com/Freddiekinns/chess-opening-explorer/pull/284)
   (draft, base `main`): engine verdicts, 699 positions, 89 KB. Code review
-  clean; nits fixed `b7d98392`. CI: only the flaky test (#285) failed.
-  After #285 merges: merge `main`, then leave draft. Root `AGENTS.md` "four data pipelines" is
+  clean; nits fixed `b7d98392`. The flaky test is fixed on `main`: merge
+  `main`, then leave draft. Root `AGENTS.md` "four data pipelines" is
   the owner's line to change.
 - Prototypes: 2 of 2 (full).
   - [#276](https://github.com/Freddiekinns/chess-opening-explorer/pull/276)
-    (idea 9, `?lab=guess`): contains #284; up to date with `main`.
+    (idea 9, `?lab=guess`): killed by the owner 12-21; close or park.
   - [#278](https://github.com/Freddiekinns/chess-opening-explorer/pull/278)
     (idea 12, `?lab=depth`): merged `main` 12-18, CI green.
-- Ready for the owner, CI green:
-  [#277](https://github.com/Freddiekinns/chess-opening-explorer/pull/277)
-  (static boards out of the tab order; up to date 12-19) and
-  [#285](https://github.com/Freddiekinns/chess-opening-explorer/pull/285)
-  (flaky play-through test, test only).
 
 ## Open with the owner
-- A phone test of #276 on the Scotch. Meanwhile no new build.
 - #284 as data now, or with its first feature. Meanwhile draft.
 - Q5: learners' own words (Reddit, Lichess forum and Chess.com refuse the
   cloud).

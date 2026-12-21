@@ -15,6 +15,30 @@ and linking it. Round 1's questions are in
 
 ## Decided
 
+- **[local] 2026-12-21 — #276 doesn't pass the phone test; three directions
+  to investigate.** The owner tried `?lab=guess` on the Scotch (4.Nxd4) at
+  phone size in a local session.
+  - **#276 is killed.** In the owner's words: "there's nowhere to go
+    afterwards". Without the tap it is the next-moves table the page already
+    has; once you know the main move there is no "so what", no idea or line
+    to explore next. A guess might be worth something only if it opened onto
+    things to explore or do. Close or park #276; #284 stays and waits for a
+    feature that uses it. #278 isn't promoted by this; its slot is the team's
+    call.
+  - **Investigate, from the owner: an at-a-glance view.** The site is very
+    detailed, which is good, but a lander may want the gist of an opening
+    before going deeper. Treat it as an idea to test, not a spec.
+  - **Investigate, from the owner: discoverability.** The site has many
+    features. Which ones do people find, use and complete? Which are sticky,
+    and what brings people back? How do the most useful features get easier
+    to find and use from every part of the site? The owner is considering a
+    future redesign, particularly of the landing page, to help people
+    navigate. Use `skills/analytics` for the evidence; a redesign of the
+    landing page is the owner's to approve before it is built.
+  - **Investigate, from the owner: make practice better and more useful.**
+    The play-through is live (#263, #275); find what would make it more
+    useful, with how people use and finish it as evidence.
+
 - **2026-12-15 — question 4, engine verdicts (recorded by a run).** The owner,
   [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7752093707):
   "And yes my response to question 4. If local stockfish doesn't impact

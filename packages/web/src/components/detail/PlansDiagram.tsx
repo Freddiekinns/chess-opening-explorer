@@ -111,18 +111,21 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
       className={`${styles.diagram} ${onClear ? styles.withClear : ''} ${className}`}
       aria-label={position}
     >
-      <Chessboard
-        options={{
-          id: 'plans-diagram',
-          position: fen,
-          allowDragging: false,
-          allowDrawingArrows: false,
-          showNotation: true,
-          arrows,
-          squareStyles,
-          boardStyle: { borderRadius: '0' },
-        }}
-      />
+      {/* Every piece would otherwise be a focusable, unnamed "button". */}
+      <div inert>
+        <Chessboard
+          options={{
+            id: 'plans-diagram',
+            position: fen,
+            allowDragging: false,
+            allowDrawingArrows: false,
+            showNotation: true,
+            arrows,
+            squareStyles,
+            boardStyle: { borderRadius: '0' },
+          }}
+        />
+      </div>
       <figcaption className={styles.caption} aria-live="polite">
         {compact && reference ? (
           <>

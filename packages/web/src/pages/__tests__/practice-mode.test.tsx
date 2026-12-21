@@ -118,6 +118,37 @@ describe('Practice Mode', () => {
     });
   });
 
+  describe('Keyboard', () => {
+    // The board library makes every piece a focusable, unnamed "button" even
+    // when dragging is off: 32 dead tab stops before Practice.
+    const focusablePieces = () =>
+      Array.from(document.querySelectorAll('[aria-roledescription="draggable"]')).filter(
+        (piece) => !piece.closest('[inert]')
+      );
+
+    test('keeps the pieces out of the tab order until practice starts', async () => {
+      await act(async () => {
+        renderOpeningDetailPage(mockPracticeOpening.fen);
+      });
+
+      await waitFor(() => {
+        expect(screen.getByText('Italian Game')).toBeInTheDocument();
+      });
+
+      expect(
+        document.querySelectorAll('[aria-roledescription="draggable"]').length
+      ).toBeGreaterThan(0);
+      expect(focusablePieces()).toHaveLength(0);
+
+      fireEvent.click(screen.getByText('Practice'));
+
+      await waitFor(() => {
+        expect(screen.getByText('Playing as:')).toBeInTheDocument();
+      });
+      expect(focusablePieces().length).toBeGreaterThan(0);
+    });
+  });
+
   describe('Practice Mode Controls', () => {
     test('should show color toggle with White selected by default', async () => {
       await act(async () => {

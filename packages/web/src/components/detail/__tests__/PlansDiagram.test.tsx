@@ -37,6 +37,17 @@ describe('PlansDiagram', () => {
     expect(lastOptions?.onSquareClick).toBeUndefined();
   });
 
+  test('keeps its pieces out of the tab order', () => {
+    render(
+      <PlansDiagram
+        fen={GIUOCO}
+        moves={['e4', 'e5', 'Nf3', 'Nc6', 'Bc4', 'Bc5', 'c3', 'Nf6', 'd3']}
+      />
+    );
+
+    expect(screen.getByTestId('diagram-board').closest('[inert]')).not.toBeNull();
+  });
+
   test('is a figure captioned with the last move', () => {
     render(
       <PlansDiagram

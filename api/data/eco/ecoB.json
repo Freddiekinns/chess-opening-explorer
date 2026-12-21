@@ -49595,8 +49595,8 @@
       ],
       "common_plans": [
         "White aims to play Qe2, often followed by queenside castling, to intensify the pressure on the kingside and specifically the f7 and e6 squares.",
-        "White often prepares a kingside pawn storm with h4-h5 to open lines against the Black king.",
-        "Black's primary plan is to neutralize the f7 threat with ...e6, complete development (...Be7, ...0-0), and challenge White's aggressive setup with moves like ...h6.",
+        "After ...e6 and ...Nb6, White retreats the bishop to d3 or b3 and brings the other knight to f3, keeping pressure on e6 and f7 and often castling queenside.",
+        "Black's primary plan is to close the f7-weakness with ...e6, hit the c4-bishop with ...Nb6, drive the g5-knight back with ...h6, and then free the position with ...c5.",
         "Black seeks counterplay by challenging White's central control or attacking on the queenside if White castles long."
       ],
       "version": "1.0",
@@ -87813,7 +87813,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Breyer Variation is a highly ambitious and tactical response to the Maróczy Bind. By immediately challenging White's central pieces with 7...Ng4, Black provokes a crisis, aiming to disrupt White's pawn structure and seize the initiative. This line leads to sharp, complex positions where concrete calculation is paramount, making it ideal for dynamic and resourceful players who thrive in tactical melees.",
+      "description": "The Breyer Variation hits the e3-bishop at once with 7...Ng4, using a tactical point to ease Black's cramp against the Maróczy Bind. After the usual 8.Qxg4 Nxd4 9.Qd1 Black has traded a pair of knights and typically retreats with ...Ne6, then sets up a compact position with ...d6, ...Bd7 and ...Bc6. White keeps the space advantage from the c4 and e4 pawns, so the game becomes a slow positional struggle rather than a tactical one. It suits patient players who are happy to defend a slightly cramped but sound position.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -87854,10 +87854,10 @@
         "Exploiting the Bishop Pair"
       ],
       "common_plans": [
-        "Black: Trade pieces to relieve pressure, attack the e4-pawn, and create queenside counterplay with ...a6-b5.",
-        "White: Maintain the spatial advantage, control the d5-square, and use the open g-file for a kingside attack after the common 8.Qxg4.",
-        "Black: Exploit White's compromised pawn structure after an exchange on c3 or d4.",
-        "White: Prove that the space advantage and central control outweigh any structural defects or the loss of the bishop pair."
+        "Black: After 8.Qxg4 Nxd4 9.Qd1, retreat the knight to e6 and complete development with ...d6, ...Bd7 and ...Bc6, pressing against the e4-pawn from the long diagonal.",
+        "White: Keep the bind with the c4 and e4 pawns, develop with Be2 or Bd3, O-O and Rc1, and make sure the ...d5 and ...b5 breaks never work.",
+        "Black: Use the g7-bishop, whose diagonal the knight trade has opened, against the c3-knight and the queenside, and look to trade further pieces to relieve the lack of space.",
+        "White: Turn the extra space into a plan on either wing, such as b4 and c5 on the queenside or f4 when the centre is secure, while avoiding the trades that would ease Black's game."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:07:26.899Z"
@@ -130897,7 +130897,7 @@
       "chronos": "Sicilian: Scheveningen, English variation"
     },
     "analysis_json": {
-      "description": "The English Attack is White's most aggressive and direct plan against the Scheveningen Sicilian, signaling an immediate intention to launch a kingside pawn storm. By developing the queen to d2, White prepares to castle long and support the f3-g4-g5 advance, leading to a sharp, double-edged battle. This opening is perfect for aggressive, tactical players who enjoy a race between White's attack on the king and Black's counterplay on the queenside and in the center.",
+      "description": "The English Attack is White's most aggressive and direct plan against the Scheveningen Sicilian, signalling an immediate intention to launch a kingside pawn storm. By developing the queen to d2, White prepares to castle long and support the f3-g4-g5 advance, leading to a sharp, double-edged battle. This opening is perfect for aggressive, tactical players who enjoy a race between White's attack on the king and Black's counterplay on the queenside and in the centre.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -130941,7 +130941,7 @@
       "common_plans": [
         "White: Launch a kingside pawn storm with f3, g4, and h4-h5, often after castling long, to attack the Black king.",
         "Black: Create queenside counterplay with the ...b5-b4 pawn advance, targeting White's king if it castles long.",
-        "Black: Prepare the central ...d5 pawn break to undermine White's center and relieve pressure.",
+        "Black: Prepare the central ...d5 pawn break to undermine White's centre and relieve pressure.",
         "White: Control the d5-square and use the bishop on e3 to pressure Black's position, sometimes sacrificing material to open lines."
       ],
       "version": "1.0",

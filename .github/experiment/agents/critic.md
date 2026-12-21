@@ -23,6 +23,12 @@ Written night 11, after the third time the same brief was written (nights 8, 10,
      each "better"/"the engine agrees" actually checked?
   4. Ask whether the work answers what the owner asked, or only something near
      it.
+  5. **The "so what" check,** for anything a learner uses: after it, what do
+     they know or can do that the page didn't already give them, and where
+     can they go next? If the honest answer is "nothing new" or "nowhere",
+     that is the top problem, above any data or layout issue. (Added
+     2026-12-21: the owner killed #276 for this in ten seconds, after this
+     brief had passed it.)
 - **What it returns (under 600 words):** a ranked list of problems, each with
   its evidence (the command or record) and the smallest fix; then what holds up;
   then the one objection the owner is most likely to raise first.

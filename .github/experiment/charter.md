@@ -78,6 +78,14 @@ reference when needed, not the starting point.
 - **Messages in between,** in #249, whenever the team judges a message worth
   the owner's time: a finding, a decision, a question, an ask or a block.
 - **Silence means carry on.** It never means merge.
+- **Every ask has a deadline and a default** (owner, 2026-12-21): "if there's
+  no answer by <date>, I'll <action>". At the deadline the default happens, so
+  waiting never stalls the work. A default is never anything that needs the
+  owner's yes under the boundaries (merging, switching on, the rest).
+- **The weekly review** (owner, 2026-12-21): a short local session with the
+  owner on Monday, before the week's first run. The weekly report is its
+  agenda. Decisions made there are recorded under the owner's name in
+  `questions.md`.
 
 ## Who the owner is
 

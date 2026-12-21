@@ -1,6 +1,7 @@
 # Questions
 
-Open questions for the owner, each with what happens meanwhile. A Decided
+Open questions for the owner, each with a deadline and a default: what
+happens if there's no answer by then (charter). A Decided
 entry counts as the owner's only if the owner authored the commit that added
 it (charter, "Who the owner is"). A run records an owner comment by quoting
 and linking it. Round 1's questions are in

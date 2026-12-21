@@ -106,7 +106,13 @@ in the Cost line.
      under `spikes/NN-name/`,
      numbering on from round 1 (31 onwards).
   3. **Prototype** on a `feat/exp-…` branch with a draft PR, so the owner can
-     open it on a phone.
+     open it on a phone. Before the owner is asked to test it, the critic
+     and the cold tester each answer **the "so what" check**: after using
+     it, what does the learner know or can do that the page didn't already
+     give them, and where can they go next? "Nothing new" or "nowhere" is a
+     failure, fixed or killed before the owner sees it. (#276, killed by the
+     owner 2026-12-21: "there's nowhere to go afterwards", which neither
+     review had asked.)
   4. **Release PR** behind a flag, opened only after the cold tester and the
      code reviewer have passed it.
   5. **Switch PR,** a one-line change to the flag's default.
@@ -147,8 +153,14 @@ in the Cost line.
   finding worth knowing now, a decision the owner might want to reverse, an
   ask, a block. A night's progress is not a message; that belongs in the
   report.
-- **Every question says what happens meanwhile.** Never wait on an answer:
-  while one thing waits, work on another.
+- **Every ask has a deadline and a default** (charter). Write it as: "If
+  there's no answer by <day>, I'll <action>." Pick the deadline from the next
+  weekly review, normally that Monday. At the deadline, do the default and
+  say so in the journal. While one thing waits, work on another; a pending
+  ask never holds up a whole slot for more than a week.
+- **The report is the agenda for Monday's review.** It opens with "For
+  Monday": each item to test or decide, one plain sentence on what it is (no
+  PR number alone), how to open it (page, `?lab=` flag), and its default.
 - **End every comment** with the line `🤖 Experiment run`.
 - **Only some comments come from the owner:** the charter's "Who the owner is"
   decides which.

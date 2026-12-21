@@ -23,6 +23,10 @@ if `build` rewrites it. Runs can't re-run CI (403).
 2. Close or park #276. #277 merged and #285 closed (main had its fix) on
    12-21. Merge `main` into #284; take it out of draft once CI is green.
 3. Explore: the owner's three directions come first.
+4. New rules from the owner (charter, 12-21): every ask gets a deadline and a
+   default, so add them to the two open asks; the weekly report opens with
+   "For Monday", the agenda for the owner's Monday review; prototypes pass the
+   "so what" check before the owner tests them.
 
 ## Phase 2 in flight
 - Production build (0 of 1): none.

@@ -45,7 +45,10 @@ panel text in order) and a numbered screenshot per screen. An issue is:
 - a page error, or 400 steps without reaching the finish.
 
 It reads the screens; it doesn't judge them. Look at the screenshots, or give
-them to a cold tester, for what a script can't see.
+them to a cold tester, for what a script can't see. The cold tester's brief
+always includes the "so what" check (`operating.md`, the path to release):
+after the walk, what does the learner know or can do that the page didn't
+already give them, and where can they go next?
 
 ## Limits
 

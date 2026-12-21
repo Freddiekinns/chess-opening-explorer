@@ -44140,5 +44140,65 @@
     "verdict": "fixed",
     "contentHash": "c1c85c7e1bbb5b43",
     "notes": "Plan 1's f2-f4 does not attack the e4-pawn; now f2-f3 to open lines. Spelling (neutralise)."
+  },
+  "rnbqk2r/ppp2pp1/4pP1p/3p2B1/1b1P4/2N5/PPP2PPP/R2QKBNR b KQkq - 0 6": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "302874aa0c6fb487",
+    "notes": "Plan 2 had White 'solidify the e5-pawn' after 6.exf6, when no white pawn stands on e5; now 6...hxg5 7.fxg7 Rg8 with the g7-pawn tying the rook and h4 opening the h-file. Spelling (Defence, centre)."
+  },
+  "r1bqk1nr/ppppbppp/2n5/8/4Pp2/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 2 5": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "1e57043ee02a0243",
+    "notes": "Overview missed 4...Be7's point, ...Bh4+ after d4 driving the king to e2. Castling written ...0-0; spelling (Defence, prioritises, neutralises, centre)."
+  },
+  "rnb1kbnr/ppppq1pp/8/4Np2/4P3/8/PPPP1PPP/RNBQKB1R w KQkq - 1 4": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "91b4adbd3f464665",
+    "notes": "Plan 1 had Black 'recapture on e5' and use an 'open f-file'; now ...d6 against the e5-knight and ...fxe4 with the half-open f-file. Overview's 'advanced Knight' made the undefended e5-knight. Spelling (centre)."
+  },
+  "rnbqkb1r/pp2pppp/5n2/2p5/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "7c3dbbb7a55c9054",
+    "notes": "Spelling only (centre)."
+  },
+  "r1bqkb1r/pppn1ppp/8/3pN3/3Pn3/3B4/PPP2PPP/RNBQK2R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "05f465e324e3f647",
+    "notes": "Spelling only (neutralise)."
+  },
+  "rnbq1rk1/ppp1bppp/4p3/3p2B1/2PPn3/2N1PN2/PP3PPP/R2QKB1R w KQ - 3 7": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "3dbfc4dbc0cde286",
+    "notes": "Plan 1 began 'Recapture on e4' and promised the bishop pair; the Lasker's main line is 7.Bxe7 Qxe7 8.cxd5 Nxc3 9.bxc3 exd5 with Qb3 and c3-c4. Spelling (Defence, neutralise, manoeuvring, centre)."
+  },
+  "rnbqkbnr/ppp1pp1p/6p1/3p2B1/3P4/8/PPP1PPPP/RN1QKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "3f7fe0519af8947c",
+    "notes": "Overview said ...Nf6 would be pinned by Bg5 (the e7-pawn stands between); now Bxf6 damaging the pawns. Spelling (centre, memorising, set-up)."
+  },
+  "rn1qkb1r/pp2pppp/2p2n2/3p4/4P3/2N2Q1P/PPPP1PP1/R1B1KB1R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "74170ec0475fd727",
+    "notes": "Overview said White gets doubled f-pawns and Black can 'exploit the f4-pawn' (White recaptured with the queen; there is no f4-pawn); plan 2 targeted the same pawn. Rewritten around bishop pair against a sound structure."
+  },
+  "rnbqkbnr/pp2pp1p/3p2p1/2pP4/8/2N5/PPP1PPPP/R1BQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "eeb7ca5901394e30",
+    "notes": "Spelling only (centre)."
+  },
+  "rnbqk2r/ppp2ppp/3p1n2/2b1p3/4P3/2N3P1/PPPP1PBP/R1BQK1NR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-21",
+    "verdict": "fixed",
+    "contentHash": "b686649ccd95e504",
+    "notes": "Plan 1 combined Nf3 with f4, which the knight blocks; now d3, Nge2 or Na4, O-O and f4 after Kh1 (the c5-bishop pins f2 once White castles). Spelling (favour, manoeuvring)."
   }
 }

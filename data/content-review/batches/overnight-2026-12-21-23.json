@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-21",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/pp2npbp/2npp1p1/2p5/4PP2/2NP1NP1/PPP3BP/R1BQ1RK1 w - - 4 9",
+      "name": "Sicilian: Closed, 6.f4 e6",
+      "eco": "B25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (manoeuvring, centre).",
+      "severity": "format"
+    },
+    {
+      "fen": "r2qkbnr/pp2pppp/2n3b1/1B1p4/6P1/2N2N1P/PPPP1P2/R1BQK2R w KQkq - 1 8",
+      "name": "Caro-Kann: Two Knights, 3...Bg4 4.h3 Bh5, 7.g4 Bg6",
+      "eco": "B11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's sacrifices against Black's king now Ne5 and h4-h5 against the g6-bishop while Bb5 pins the c6-knight; plan 2 now ...Rc8 to defend the pinned knight; plan 4's '...e6 pawn break' now development with ...e6, ...Bd6 and ...Nge7 (reviewer rejected a version that put ...Be7 and ...Nge7 on the same square; fixed and re-accepted).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/ppp1bppp/1nn5/4p3/8/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 4 8",
+      "name": "English: Four Knights, 4.g3 d5 5.cxd5 Nxd5 6.Bg2 Nb6 7.O-O Be7",
+      "eco": "A29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the line symmetrical; it is a reversed Dragon with White's extra tempo. Plan 2's ...b5 break and plan 4's b6-knight reroutes to d7 or c8-e7 replaced with ...Be6, ...f6 and ...a5 against b4, and the ...Nd4 trade. Spelling (manoeuvring, centre, manoeuvre).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/4pn2/2P5/2P5/8/PP2PPPP/RNBQKBNR w KQkq - 0 4",
+      "name": "Benoni Defense: Weenink Variation",
+      "eco": "A56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had Black pressing with ...a6 and ...Rb8 and a minority attack; now ...Bxc5 regaining the pawn and quick development (reviewer rejected a version naming the c5-bishop before the recapture; fixed and re-accepted). Spelling (prioritises, manoeuvring).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppnppbp/3p1np1/8/2PPP3/2N4P/PP3PP1/R1BQKBNR w KQkq - 1 6",
+      "name": "King's Indian: Makagonov, 5...Nbd7",
+      "eco": "E71",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's Nf8-g6 and plan 4's knight to f8 replaced with ...Nc5 and ...Nh5 preparing ...f5 after d5, or ...exd4 and ...Re8 against e4; castling written '0-0' fixed. Spelling (Defence, centre, manoeuvring, memorising).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/4p3/3pP3/3p4/3B1N2/PPP2PPP/RNBQK2R b KQkq - 1 5",
+      "name": "French Defense: Advance Variation, Ruisdonk Gambit",
+      "eco": "C02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "Rare gambit: plan 1's Ng5 and f4-f5 attack with a pawn already on e5 looks wrong, but White's real plan (recovering d4 with Re1, Bf4 and Nbd2-b3, or similar) could not be confirmed from the board or memory. Spelling converted only (Defence, neutralise, favourable); left for the sourced pass (#259)."
+    },
+    {
+      "fen": "r1bq1rk1/pppnbppp/4pn2/6B1/2BP4/2N1PN2/PP3PPP/R2QK2R b KQ - 0 8",
+      "name": "QGD: Orthodox, Botvinnik, 7...dxc4 8.Bxc4",
+      "eco": "D60",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 put a minority attack in a position without the Carlsbad structure; plan 4 gave White a bishop pair it does not have. Now the bishop's double move to c4, Black's ...c5 or ...a6, ...b5, ...Bb7 and ...c5, and White's Qe2, Rfd1 and e4 or the IQP after ...cxd4 exd4. Spelling (Defence, centre).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp1p1ppp/4p3/2p5/4P3/3P2P1/PPP2P1P/RNBQKBNR b KQkq - 0 3",
+      "name": "Sicilian: 2.d3 e6 3.g3",
+      "eco": "B20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's f4, Ne1-g2 and h4 replaced with the King's Indian Attack plan against ...d5: Nbd2, Re1, e5, h4 and Nf1-h2-g4. Spelling (favour, manoeuvring).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppnbppp/3p1n2/4p3/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQkq - 2 6",
+      "name": "Old Indian: 5.e4 Be7 6.Be2",
+      "eco": "A55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called d4-d5 a break that opens the position (it closes the centre before b4 and c5); plan 2's ...c5 replaced with the Old Indian's ...c6, ...Qc7, ...Re8 or ...exd4 against e4. Spelling (Defence, centre, manoeuvring, manoeuvre).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp3ppp/2n1p3/2pp4/4P3/3P1NP1/PPP2P1P/RNBQKB1R w KQkq - 0 5",
+      "name": "Sicilian: 2...Nc6 3.g3 e6 4.d3 d5",
+      "eco": "B30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 gave Black a semi-open c-file with the c-pawn still on c5; now ...b5-b4 and ...a5. Plan 3's vague fight for d5 now the e4-d5 tension: Nbd2, exd5 or e5. Spelling (manoeuvring, centre).",
+      "severity": "substantive"
+    }
+  ]
+}

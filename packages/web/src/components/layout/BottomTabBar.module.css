@@ -19,6 +19,11 @@
     border-top: 1px solid var(--border-subtle);
     z-index: 100;
   }
+  /* Practising on an opening page (PlayThrough): the steps' buttons sit at the
+     bottom of a short phone, where this bar would cover them. */
+  :global(body[data-practising]) .bottomTabBar {
+    display: none;
+  }
 
   .tab {
     display: flex;

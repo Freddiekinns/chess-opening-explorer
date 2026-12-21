@@ -269,6 +269,19 @@ describe('SEO middleware — meta and canonicals', () => {
     expect(parsed.about.name).toBe('Amar Opening');
   });
 
+  // `%2F` and `/` are different paths, but the middleware decodes both to the
+  // same FEN and serves the same page. Echoing the request path into the
+  // canonical made every opening a second self-canonical page at the
+  // slash-separated address.
+  it('canonicalises a slash-separated FEN to the encoded URL the sitemap lists', async () => {
+    const res = await get(`/opening/${AMAR_FEN.replace(/ /g, '%20')}`);
+    const html = await res.text();
+    const canonical = html.match(/<link rel="canonical" href="([^"]*)"/)[1];
+
+    expect(res.status).toBe(200);
+    expect(canonical).toBe(`https://openingbook.xyz${openingUrl(AMAR_FEN)}`);
+  });
+
   it('keeps exactly one title, description and canonical', async () => {
     const html = await (await get(openingUrl(AMAR_FEN))).text();
     expect(html.match(/<title>/g)).toHaveLength(1);
@@ -331,6 +344,17 @@ describe('SEO middleware — shard failure must fail open', () => {
     expect(shardRequests).toBeGreaterThan(0);
     expect(res.status).toBe(200);
     expect(html).not.toContain('Opening not found');
+  });
+
+  // The FEN is known even when its shard is not: a degraded page must not
+  // become the slash-separated address's own canonical either.
+  it('canonicalises a slash-separated FEN to the encoded URL when the shard is down', async () => {
+    failShardWith(() => new Response('', { status: 500 }));
+    const html = await (await get(`/opening/${AMAR_FEN.replace(/ /g, '%20')}`)).text();
+    const canonical = html.match(/<link rel="canonical" href="([^"]*)"/)[1];
+
+    expect(shardRequests).toBeGreaterThan(0);
+    expect(canonical).toBe(`https://openingbook.xyz${openingUrl(AMAR_FEN)}`);
   });
 
   it('holds a degraded response for a minute, not a day', async () => {

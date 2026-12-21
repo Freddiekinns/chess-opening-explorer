@@ -1,5 +1,6 @@
 import {
   buildOpeningDescription,
+  buildOpeningTitle,
   buildSiteUrl,
   LEGACY_VERCEL_HOST,
   SITE_NAME,
@@ -363,9 +364,16 @@ export default async function middleware(request: Request): Promise<Response> {
   } else if (pathname.startsWith('/opening/')) {
     const fenEncoded = pathname.slice('/opening/'.length);
     let result: LookupResult;
+    let fen = '';
 
     try {
-      result = await getSeoEntry(url.origin, decodeURIComponent(fenEncoded));
+      fen = decodeURIComponent(fenEncoded);
+      // The canonical is the FEN encoded the way the sitemap and the links
+      // write it, not the request path: `%2F` and `/` are different paths
+      // that both decode to this FEN, and echoing the path made the
+      // slash-separated address a second self-canonical copy of every page.
+      canonicalUrl = buildSiteUrl(`/opening/${encodeURIComponent(fen)}`);
+      result = await getSeoEntry(url.origin, fen);
     } catch {
       // Malformed percent-encoding: no position can exist at this URL.
       result = { status: 'missing' };
@@ -374,14 +382,11 @@ export default async function middleware(request: Request): Promise<Response> {
     if (result.status === 'found') {
       const entry = result.entry;
       const [name, eco, moves, entryDescription, , , , , canonical, sharesName] = entry;
-      const ecoLabel = eco ? ` (${eco})` : '';
-
       // 2,071 pages carry a name another page also has — different positions,
       // same ECO label. They are not duplicates and keep their own URL, but two
       // identical <title>s in a SERP are indistinguishable, so the sharers name
       // the line that reaches them. Every shared name separates this way.
-      const disambiguator = sharesName && moves ? `: ${moves}` : '';
-      title = `${name}${disambiguator}${ecoLabel} — ${SITE_NAME}`;
+      title = buildOpeningTitle({ name, eco, moves, sharesName: Boolean(sharesName) });
 
       // The opening's own writing, not a mail-merge sentence — and built by the
       // same helper the React page uses, because React 19 hoists its <meta> to

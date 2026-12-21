@@ -11,6 +11,9 @@ import { trackEvent } from '../../lib/analytics';
 import { mockOpeningDataSimple } from '../../test/fixtures/openingData';
 
 vi.mock('../../lib/analytics', () => ({ trackEvent: vi.fn() }));
+// The old practice mode's events, pinned to the switch's off position (see
+// practice-mode.test.tsx).
+vi.mock('../../lib/playThroughSwitch', () => ({ PLAY_THROUGH_ON: false }));
 
 type DropHandler = (move: { sourceSquare: string; targetSquare: string }) => boolean;
 let onPieceDrop: DropHandler | undefined;

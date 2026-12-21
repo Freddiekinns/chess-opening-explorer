@@ -36422,7 +36422,7 @@
     "name": "QGA: 3.e4 c5",
     "scid": "D20s",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted is a sharp, ambitious line where Black immediately challenges White's central dominance with the Sicilian-like thrust ...c5. The resulting positions are typically open and highly tactical, with both sides fighting for the initiative from the very beginning. This opening is perfect for dynamic players who thrive in complex, unbalanced situations and are comfortable with concrete calculation.",
+      "description": "With 3...c5 Black hits the d4-pawn at once instead of holding on to the c4-pawn. After 4.Nf3 cxd4 White usually recaptures 5.Qxd4, and the queens often come off with 5...Qxd4 6.Nxd4, leading to an open, queenless middlegame in which White regains the c4-pawn with Bxc4 and keeps a lead in development and more central space. Black aims for quick, harmonious development with ...Nf6, ...e6 and ...Bc5 or ...Nc6 to neutralise that edge. It suits players who are comfortable in open, technical positions.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -36464,8 +36464,8 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 pawn center, complete development, and use the space advantage to launch a kingside attack or control key files.",
-        "Black: Undermine White's center with ...cxd4, develop quickly to pressure the e4-pawn, and generate counterplay along the c-file and against White's extended center."
+        "White: After 4...cxd4 5.Qxd4 Qxd4 6.Nxd4, recover the c4-pawn with Bxc4, develop with Nc3 and Be3, and use the lead in development and the space the e4-pawn gives.",
+        "Black: Release the tension with ...cxd4, trade queens if White recaptures with the queen, and develop quickly with ...Nf6, ...e6 and ...Bc5 or ...Nc6 to hit back at e4 and the knight on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:46:28.756Z"
@@ -68058,7 +68058,7 @@
     "name": "QGD: Exchange, Main Line, 9.Nge2",
     "scid": "D36k",
     "analysis_json": {
-      "description": "The Exchange Variation of the Queen's Gambit Declined with 9.Nge2 leads to the famous Carlsbad pawn structure, setting the stage for a deep strategic battle. White typically aims for a queenside minority attack (b4-b5) or a central break with f3-e4, while Black focuses on solidifying their position and creating counterplay. This opening is perfect for patient, strategic players who enjoy long-term planning, maneuvering, and exploiting subtle positional nuances.",
+      "description": "The Exchange Variation of the Queen's Gambit Declined with 9.Nge2 leads to the famous Carlsbad pawn structure, setting the stage for a deep strategic battle. White typically aims for a queenside minority attack (b4-b5) or a central break with f3 and e4, which the e2-knight leaves the f-pawn free to support, while Black focuses on solidifying their position and creating counterplay. This opening is perfect for patient, strategic players who enjoy long-term planning, manoeuvring, and exploiting subtle positional nuances.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68101,8 +68101,8 @@
       "common_plans": [
         "White's Minority Attack: White plays Rb1, b4, and b5 to attack Black's queenside pawn structure and create a weakness on c6.",
         "White's Central Push: White prepares and executes the f3 and e4 pawn break to challenge Black's central control and open lines for their pieces.",
-        "Black's Defensive Setup: Black counters the minority attack with moves like ...a6 and ...b5, aiming to neutralize White's queenside pressure.",
-        "Black's Counterplay: Black seeks counterplay by challenging the center with ...Ne4, rerouting pieces for a kingside attack, or exploiting any overextension by White."
+        "Black's Defensive Setup: Black regroups with ...Re8 and ...Nf8, looks to ease the position by trading pieces with ...Ne4 or ...Nh5 against the g5-bishop, and meets the minority attack with ...a5 or ...a6.",
+        "Black's Counterplay: Black seeks counterplay by challenging the centre with ...Ne4, rerouting pieces for a kingside attack, or exploiting any overextension by White."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:33:40.859Z"
@@ -81508,7 +81508,7 @@
     "name": "Semi-Slav: 6.a3",
     "scid": "D45g",
     "analysis_json": {
-      "description": "The 6.a3 variation of the Semi-Slav is a quiet, prophylactic, and highly strategic system. White sidesteps the razor-sharp theoretical battles of the Meran and Anti-Meran, instead choosing a flexible setup that prevents Black's typical queenside expansion with ...b5. This opening leads to a slow, maneuvering game where deep positional understanding, long-term planning, and patience are paramount, making it ideal for strategic players who enjoy accumulating small advantages and outplaying their opponents in complex positions.",
+      "description": "With 6.a3 White keeps out ...Bb4 and prepares c4-c5 with b2-b4, a space-gaining plan against the Semi-Slav structure, while also avoiding the main Meran lines. Black usually chooses between ...Bd6, when c4-c5 gains time on the bishop, ...dxc4 followed by ...b5 or ...c5, and the solid ...Be7. White aims for queenside space or a central e3-e4 push, Black for the freeing ...e6-e5 or ...c6-c5 breaks. It leads to a strategic, manoeuvring game for players who value space and structure.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -81548,10 +81548,10 @@
         "Pawn breaks in the center"
       ],
       "common_plans": [
-        "White: Develop the LSB to d3, complete development, and prepare the central e3-e4 pawn break to challenge Black's structure.",
-        "Black: Develop the LSB (often via ...b6 and ...Bb7), prepare the ...e6-e5 central break to free the position, and create counterplay on the queenside.",
+        "White: Gain queenside space with c4-c5 and b2-b4 if Black's bishop goes to d6, or develop with Bd3 and O-O and prepare the central e3-e4 break.",
+        "Black: Prepare the freeing ...e6-e5 or ...c6-c5 break, develop the light-squared bishop (often via ...b6 and ...Bb7, or after ...dxc4 and ...b5), and create counterplay on the queenside.",
         "White: Maintain a space advantage and slowly build pressure, restricting Black's pieces before seeking a decisive breakthrough.",
-        "Black: Trade pieces to relieve pressure and aim for a favorable endgame where White's space advantage is less relevant."
+        "Black: Trade pieces to relieve pressure and aim for a favourable endgame where White's space advantage is less relevant."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:41:33.799Z"

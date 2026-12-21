@@ -38938,7 +38938,7 @@
     "name": "QGA: 3.Nf3 c5 4.d5",
     "scid": "D21l",
     "analysis_json": {
-      "description": "This variation leads to a sharp and imbalanced game, often transposing into Benoni-like structures where White seizes a significant space advantage with the d5-pawn. Black, in turn, aims to undermine White's center and generate counterplay on the queenside. The resulting positions are dynamic and strategically complex, suiting players who enjoy fighting for the initiative and navigating asymmetrical pawn structures.",
+      "description": "This variation leads to a sharp and imbalanced game. White pushes 4.d5 to gain a significant space advantage, while Black is for now a pawn up on c4, which White usually regains with e4 and Bxc4 or with Qa4+. The result is often a Benoni-like structure in which Black aims to undermine White's centre with ...e6 and generate counterplay on the queenside. The resulting positions are dynamic and strategically complex, suiting players who enjoy fighting for the initiative and navigating asymmetrical pawn structures.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -38978,10 +38978,10 @@
         "Control of the e4-square"
       ],
       "common_plans": [
-        "White: Solidify the d5-pawn, often with e4, and use the space advantage to develop an attack or restrict Black's pieces.",
+        "White: Support the d5-pawn with e4, regain the c4-pawn with Bxc4, and use the space advantage to restrict Black's pieces.",
         "Black: Undermine the d5-pawn with the ...e6 pawn break, often preceded by moves like ...Nf6, ...a6, and ...b5.",
-        "White: Develop the kingside bishop to g5 or f4 to pressure Black's setup and hinder development.",
-        "Black: Fianchetto the f8-bishop to g7 to control key dark squares and pressure the center from a distance."
+        "White: Win back the c4-pawn quickly, either with e4 and Bxc4 or with the check Qa4+, before Black can hold it with ...b5.",
+        "Black: Fianchetto the f8-bishop to g7 to control key dark squares and pressure the centre from a distance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:00:52.532Z"
@@ -94444,7 +94444,7 @@
     "name": "QGD: 6.Nf3 b6 7.cxd5 Nxd5",
     "scid": "D55f",
     "analysis_json": {
-      "description": "This variation, often called the Exchange Variation with ...b6, leads to a simplified and often symmetrical pawn structure after the central exchanges. Black solves the problem of the light-squared bishop by preparing its fianchetto, resulting in a very solid and resilient setup. The game becomes a highly strategic and technical battle, ideal for positional players who excel at maneuvering and exploiting subtle inaccuracies in the middlegame and endgame.",
+      "description": "In this line of the Tartakower complex Black's ...b6 prepares to develop the light-squared bishop on b7, and 7...Nxd5 offers knight trades to ease the position. After 8.Bxe7 Qxe7 9.Nxd5 exd5 Black usually follows with ...c5 and accepts hanging pawns on c5 and d5 in return for active pieces, while White targets them from the c- and d-files. The game becomes a strategic and technical battle, ideal for positional players who excel at manoeuvring and exploiting subtle inaccuracies in the middlegame and endgame.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -94486,8 +94486,8 @@
         "Good Knight vs Bad Bishop"
       ],
       "common_plans": [
-        "White: Execute a queenside minority attack with b4-b5 to create a weakness on c6. Control the open c-file and maneuver pieces to optimal squares.",
-        "Black: Solidify the position, use the b7-bishop to exert pressure, and challenge for the c-file. Prepare a central break with ...c5 or ...e5 at an opportune moment."
+        "White: Trade on e7 and d5, put a rook on c1 to use the half-open c-file, and target Black's hanging pawns on c5 and d5 once ...c5 is played.",
+        "Black: Develop the light-squared bishop on b7, break with ...c5, and use the space the hanging pawns give for active piece play, with ...d4 or ...c4 as possible advances."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:49:56.556Z"
@@ -113684,7 +113684,7 @@
     "name": "Gruenfeld: Stockholm, 4...Ne4 5.Nxe4",
     "scid": "D80",
     "analysis_json": {
-      "description": "This variation is a sharp and provocative response to the Stockholm Variation. By immediately challenging the bishop with 4...Ne4, Black creates an imbalanced position where their central e4-pawn becomes the main strategic element. The resulting middlegames are concrete and tactical, revolving around White's attempts to undermine this pawn and Black's efforts to use it as a springboard for counterplay. This line suits players who enjoy dynamic, non-standard positions and are comfortable with early tactical skirmishes.",
+      "description": "This variation is a sharp and provocative response to the Stockholm Variation. By immediately challenging the bishop with 4...Ne4, Black heads for 5.Nxe4 dxe4, an imbalanced position where Black's advanced e4-pawn becomes the main strategic element. The resulting middlegames are concrete and tactical, revolving around White's attempts to undermine this pawn and Black's efforts to use it as a springboard for counterplay against d4. This line suits players who enjoy dynamic, non-standard positions and are comfortable with early tactical skirmishes.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -113725,10 +113725,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Challenge the e4-pawn with f2-f3, aiming to open the f-file and dismantle Black's central control.",
-        "Black: Solidify the e4-pawn with ...c5 and prepare to use the g7-bishop along the long diagonal for counterplay.",
-        "White: Complete development rapidly, often with Qd2 and 0-0-0, to create pressure and attack.",
-        "Black: Develop the queenside and challenge White's c4-pawn to undermine their central grip and create weaknesses."
+        "White: After 5...dxe4, undermine the e4-pawn with e3 and Ne2-g3, or with f2-f3, to win it or open lines for the pieces.",
+        "Black: Recapture 5...dxe4, then hit d4 with ...c5 and the g7-bishop, keeping the e4-pawn as a space-gaining wedge.",
+        "White: Complete development rapidly, often with Qd2 and O-O-O, to create pressure and attack.",
+        "Black: Defend the e4-pawn with ...Bf5 and bring the knight to c6 to add pressure on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:33:28.734Z"

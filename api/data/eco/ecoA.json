@@ -14312,7 +14312,7 @@
     "moves": "1. f4 e5 2. fxe5 f6",
     "name": "Bird Opening: Lasker Gambit",
     "analysis_json": {
-      "description": "The Lasker Gambit is a hyper-aggressive and sharp response within the From's Gambit, where Black sacrifices a second pawn to blow open the center and the f-file. This opening is defined by a fierce battle for the initiative, leading to wild, tactical positions where Black's rapid development and attacking chances serve as compensation for the material deficit. It is perfectly suited for daring, creative players who thrive in chaos and are comfortable calculating complex, double-edged variations.",
+      "description": "The Lasker Gambit is a dubious, aggressive try: Black answers 2.fxe5 with 2...f6 rather than From's 2...d6, offering a second pawn to open lines towards White's king, which has already lost the cover of its f-pawn. After 3.exf6 Nxf6 Black has regained one of the pawns and is a pawn down, with quick development, an open f-file and a half-open e-file. White's task is to develop calmly, return material if needed and keep a healthy extra pawn. It is rare, and suits daring players who like early attacks.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -14353,8 +14353,8 @@
         "King Hunt"
       ],
       "common_plans": [
-        "For Black: Rapidly develop pieces towards the center and kingside, use the open f-file for a rook attack, and push ...d5 to challenge White's central control.",
-        "For White: Consolidate the material advantage, neutralize Black's initiative with careful defensive moves, complete development (often with g3 and Bg2), and aim to trade pieces to reach a winning endgame."
+        "For Black: After 3.exf6 Nxf6, develop fast with ...d5, ...Bd6 or ...Bc5 and ...O-O, using the open f-file and the a7-g1 diagonal against White's king.",
+        "For White: Accept with 3.exf6 Nxf6, then develop with Nf3, d4 or g3 and Bg2, castle and keep the extra pawn; giving it back to defuse the attack is often wise."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:37:28.392Z"
@@ -68534,7 +68534,7 @@
     "name": "English: Symmetrical, Botvinnik, 5...e6, 8.d3",
     "scid": "A36q",
     "analysis_json": {
-      "description": "The Symmetrical English with the Botvinnik setup is a highly strategic and nuanced opening. By playing 8.d3, White creates a solid pawn pyramid, aiming for long-term control of the center, particularly the critical d5 square. The game revolves around subtle maneuvering and preparing for key pawn breaks, making it ideal for patient, positional players who excel at accumulating small advantages and understanding complex pawn structures.",
+      "description": "The Symmetrical English with the Botvinnik setup is a highly strategic and nuanced opening. By playing 8.d3, White completes the c4-d3-e4 pawn chain, which gives long-term control of the centre, particularly the critical d5 square, at the cost of a hole on d4. Black's ...e6 and ...Nge7 keep d5 under watch and prepare the ...d5 break. The game revolves around subtle manoeuvring and the timing of pawn breaks, making it ideal for patient, positional players who excel at accumulating small advantages and understanding complex pawn structures.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -68575,10 +68575,10 @@
         "Preparing pawn breaks (d4 vs ...d5)"
       ],
       "common_plans": [
-        "White's primary plan is to prepare and execute the d3-d4 pawn break to open the center and seize the initiative.",
-        "Black aims to counter by preparing the ...d7-d5 break, often rerouting the knight from e7 to c8 to support it.",
-        "Both sides maneuver to control key squares and improve piece placement before committing to a central break.",
-        "Queenside expansion with a6/b5 for Black or Rb1/b4 for White is a common secondary plan."
+        "White: Develop with Be3 and Qd2, then expand on the queenside with Rb1, a3 and b4 to undermine Black's c5-pawn.",
+        "Black: Break with ...d5, backed by the e6-pawn and the e7-knight, to free the position and challenge White's e4-pawn.",
+        "White: Prepare f2-f4 for kingside space, keeping the option of f4-f5 to open lines against Black's king.",
+        "Black: Use the hole on d4 with ...d6 and ...Nd4, and expand on the queenside with ...Rb8, ...a6 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T14:00:17.586Z"
@@ -89284,7 +89284,7 @@
     "name": "Old Benoni: Czech, 3.e4 d6 4.Nc3 Nf6",
     "scid": "A44r",
     "analysis_json": {
-      "description": "The Czech Benoni is a highly solid and strategic defense where Black creates a robust, closed pawn structure in the center. Unlike its more dynamic cousins, this opening leads to a game of patient maneuvering, where understanding long-term plans and pawn breaks is paramount. It's an excellent choice for positional players who are comfortable defending a slightly cramped position in exchange for rock-solid security and counter-attacking potential.",
+      "description": "The Czech Benoni is a solid, strategic defence in which Black locks the centre with pawns on c5, d6 and e5 against White's d5 and e4. With no open lines, the game becomes slow manoeuvring: Black prepares ...f5 on the kingside or ...b5 on the queenside, while White aims for f4 or a queenside expansion with b4. Black's dark-squared bishop is hemmed in behind its own pawns, so the opening suits patient players who are happy to sit a little cramped and pick the right moment for a break.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -89327,8 +89327,8 @@
       "common_plans": [
         "White's Plan: Execute the f2-f4 pawn break to challenge Black's central pawn chain and open lines for a kingside attack.",
         "Black's Plan: Prepare queenside expansion with ...a6 followed by ...b5 to undermine White's center and create counterplay.",
-        "White's Plan: Utilize the space advantage to slowly improve piece placement, often rerouting a knight to d2 to support the center and prepare for action on either flank.",
-        "Black's Plan: Complete development with ...Be7, ...0-0, and ...Nbd7, maintaining flexibility before committing to a central break with ...f5 or queenside action."
+        "White's Plan: Develop with Bd3, Nge2 and O-O, then expand on the queenside with a3, Rb1 and b4 to open lines there.",
+        "Black's Plan: Complete development with ...Be7, ...O-O and ...Nbd7, maintaining flexibility before committing to a central break with ...f5 or queenside action."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:14:07.995Z"
@@ -115182,7 +115182,7 @@
     "name": "Benko Gambit: 4.cxb5 a6 5.b6 Qxb6",
     "scid": "A57j",
     "analysis_json": {
-      "description": "This variation of the Benko Gambit sidesteps the main lines, creating a unique and dynamic struggle. By playing 5.b6, White avoids the typical queenside pressure but allows Black's queen to develop early, leading to a game centered on piece activity and central control rather than long-term pawn structure compensation. This opening is perfect for resourceful players who enjoy navigating complex, non-standard positions and are adept at using active pieces to create threats.",
+      "description": "This variation of the Benko Gambit sidesteps the main lines, creating a unique and dynamic struggle. By playing 5.b6, White returns the pawn and avoids the typical queenside pressure but allows Black's queen to develop early, leading to a game centred on piece activity and central control rather than long-term pawn structure compensation. This opening is perfect for resourceful players who enjoy navigating complex, non-standard positions and are adept at using active pieces to create threats.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -115223,7 +115223,7 @@
       "common_plans": [
         "Black: Develop quickly with ...g6, ...Bg7, and ...Nbd7, using the active queen to pressure White's center and queenside.",
         "White: Solidify the center with Nc3 and g3/Bg2, complete development, and try to harass the black queen to gain time.",
-        "Black: Prepare central breaks with ...e6 or ...d6 to undermine White's d5-pawn.",
+        "Black: Strike at White's d5-pawn with ...e6, opening lines for the pieces and freeing the position.",
         "White: Use the central space advantage to restrict Black's pieces and prepare a kingside expansion or a central pawn break with e4."
       ],
       "version": "1.0",

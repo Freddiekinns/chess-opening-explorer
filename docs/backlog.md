@@ -193,6 +193,26 @@ and drill for it.
   #208 reviews the visited pages batch by batch instead (first batch
   2026-11-01).
 
+## Known gaps
+
+Carried over from `progress.md` when it was retired (2026-12-22).
+
+- **Search ranking and the video pipeline are paused** until the review of six
+  weeks of the October 2026 analytics events, due late November 2026.
+- **Search is not a real combobox** — no roles, no live region. The biggest
+  accessibility gap.
+- **Toasts need one host** — two within 4s cover an Undo.
+- **Search near-duplicates** — four identical "najdorf" rows, ECO apart (data).
+- **Mobile Discover** — facet chips, win-rate filtering, ARIA tooltips.
+- **SEO recovery** — next lever is slug URLs with 301s. Read the
+  `seo-crawl-graph` skill first.
+- **Lazy-load `video-index.json`** if Vercel Active CPU nears Hobby's 4h a
+  month.
+- **`packages/shared`** — its `tests/` runs in no CI suite, and its barrels
+  export without extensions. `tools/analysis` has no CI at all.
+- **TypeScript 7** (#107) — blocked while typescript-eslint peers an older
+  `typescript`.
+
 ## Open decisions
 
 1. ~~Archive list~~ — **agreed 2026-09-24**, applied below.

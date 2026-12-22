@@ -31,6 +31,7 @@ const edit = (file_path, new_string) => ({
   tool_input: { file_path, new_string },
 });
 const bash = (command) => ({ tool_name: 'Bash', tool_input: { command } });
+const powershell = (command) => ({ tool_name: 'PowerShell', tool_input: { command } });
 
 describe('the hook blocks a test being switched off', () => {
   test.each([
@@ -63,6 +64,55 @@ describe('the hook blocks a test being switched off', () => {
 
   test('a shell command that writes a disabled test is blocked', () => {
     expect(callHook(bash("sed -i 's/it(/it.skip(/' tests/unit/a.test.js")).code).toBe(2);
+  });
+});
+
+describe('the hook covers PowerShell as it does Bash', () => {
+  test('settings.json sends PowerShell calls to the hook', () => {
+    const settings = JSON.parse(
+      fs.readFileSync(path.join(__dirname, '..', '..', '.claude', 'settings.json'), 'utf8')
+    );
+    const entry = settings.hooks.PreToolUse.find((e) =>
+      e.hooks.some((h) => h.command.includes('test-integrity.js'))
+    );
+    expect(entry.matcher.split('|')).toEqual(expect.arrayContaining(['Bash', 'PowerShell']));
+  });
+
+  test.each([
+    ['Remove-Item', 'Remove-Item tests/unit/a.test.js'],
+    ['any case', 'remove-item tests/unit/a.test.js'],
+    ['a Windows path', 'Remove-Item -Force packages\\web\\src\\lib\\__tests__\\a.test.tsx'],
+    ['a quoted path', "Remove-Item -Path 'tests\\unit\\a.test.js'"],
+    ['the whole tests directory', 'Remove-Item -Recurse -Force "tests"'],
+    ['an alias', 'del tests\\unit\\a.test.js'],
+    ['git rm', 'git rm tests/unit/a.test.js'],
+    ['a move out of the tree', 'Move-Item tests/unit/a.test.js C:\\temp'],
+    ['a file list piped into the delete', 'Get-ChildItem tests -Recurse | Remove-Item'],
+    ['a delete inside a block', 'if ($x) { Remove-Item tests/unit/a.test.js }'],
+    ['a delete after another command', 'npm run build && Remove-Item tests/unit/a.test.js'],
+  ])('removal by %s is blocked', (_label, command) => {
+    expect(callHook(powershell(command)).code).toBe(2);
+  });
+
+  test('a command that writes a disabled test is blocked', () => {
+    const command =
+      "(Get-Content tests\\unit\\a.test.js) -replace 'it\\(', 'it.skip(' | Set-Content tests\\unit\\a.test.js";
+    expect(callHook(powershell(command)).code).toBe(2);
+  });
+
+  test.each([
+    ['an unrelated delete', 'Remove-Item -Recurse -Force node_modules'],
+    ['a directory that merely starts with "tests"', 'Remove-Item -Recurse coverage\\tests-output'],
+    ['a delete, then a test run', 'Remove-Item -Recurse dist; npx jest tests/unit/a.test.js'],
+    ['running the suite', 'npx jest tests\\unit\\a.test.js | Select-Object -Last 20'],
+    ['a commit message about a move', "git commit -m 'refactor: move tests/unit helpers'"],
+  ])('%s is allowed', (_label, command) => {
+    expect(callHook(powershell(command)).code).toBe(0);
+  });
+
+  test('setting the escape variable in the command clears it', () => {
+    const command = "$env:ALLOW_TEST_SKIP = '1'; Remove-Item tests/unit/a.test.js";
+    expect(callHook(powershell(command)).code).toBe(0);
   });
 });
 

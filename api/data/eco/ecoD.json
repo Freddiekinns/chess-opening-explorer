@@ -3118,7 +3118,7 @@
       "icsbot": "Soller Attack, BDG "
     },
     "analysis_json": {
-      "description": "The Soller Attack is a sharp and direct response to the Zeller Defense in the Blackmar-Diemer Gambit. White prioritizes rapid development and a fierce kingside attack, often targeting the f7-square, in exchange for a pawn. This opening creates a highly tactical and dynamic struggle, ideal for aggressive players who enjoy seizing the initiative and calculating complex variations from the very first moves.",
+      "description": "The Soller Attack is a sharp and direct response to the Zeller Defence in the Blackmar-Diemer Gambit. White prioritises rapid development and a fierce kingside attack, often targeting the f7-square, in exchange for a pawn. This opening creates a highly tactical and dynamic struggle, ideal for aggressive players who enjoy seizing the initiative and calculating complex variations from the very first moves.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -3157,8 +3157,8 @@
         "Seizing the Initiative"
       ],
       "common_plans": [
-        "White aims for a quick kingside attack by developing pieces towards the king, opening the f-file, and often sacrificing more material to expose the f7-pawn.",
-        "Black seeks to consolidate the extra pawn, neutralize White's immediate threats by developing soundly (...e6, ...Be7), and launch a counterattack in the center or on the queenside."
+        "White: If Black takes on f3, recapture with the queen, hitting the f5-bishop and the b7-pawn at once. Then develop with Nge2 or Bg5, castle, and use the half-open f-file against f7.",
+        "Black seeks to consolidate the extra pawn, neutralise White's immediate threats by developing soundly (...e6, ...Be7), and launch a counterattack in the centre or on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:13:49.190Z"
@@ -23379,7 +23379,7 @@
     "name": "Slav: 3.Nf3 dxc4 4.e3 b5 5.a4 e6",
     "scid": "D11f",
     "analysis_json": {
-      "description": "This variation of the Slav Defense initiates a complex strategic battle centered on the queenside. Black boldly holds onto the captured c4-pawn with ...b5, creating a pawn chain, which White immediately challenges with a4. The resulting positions are rich in strategic tension, revolving around White's attempts to undermine the queenside versus Black's efforts to consolidate and use the extra pawn. This opening is excellent for players who enjoy navigating structural imbalances and appreciate a deep blend of positional planning and concrete calculation.",
+      "description": "This variation of the Slav Defence initiates a complex strategic battle centred on the queenside. Black boldly holds onto the captured c4-pawn with ...b5, creating a pawn chain, which White immediately challenges with a4. The resulting positions are rich in strategic tension, revolving around White's attempts to undermine the queenside versus Black's efforts to consolidate and use the extra pawn. This opening is excellent for players who enjoy navigating structural imbalances and appreciate a deep blend of positional planning and concrete calculation.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -23423,7 +23423,7 @@
       ],
       "common_plans": [
         "White: Play axb5 to open the a-file for the rook, followed by the b2-b3 pawn break to shatter Black's queenside. Use the central space advantage to develop pieces and restrict Black's counterplay.",
-        "Black: Solidify the queenside with ...a6, prepare the ...c5 pawn break to challenge White's center and free the position. Develop the light-squared bishop, often to b7 after ...b4, and create counterplay against White's d4-pawn."
+        "Black: Recapture on b5 with the c-pawn, then meet the b3 break with ...Bb4+ and ...a5, giving the c4-pawn back for a pair of connected passed pawns on the a- and b-files. The other bishop goes to b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:35:09.231Z"
@@ -30835,7 +30835,7 @@
       "icsbot": "Steiner Variation, Slav "
     },
     "analysis_json": {
-      "description": "The Steiner Variation is a sharp and provocative line against the main line Slav, where Black immediately challenges White's central control with the ...Bg4 pin. This choice steers the game away from the typical quiet, strategic Slav waters and into a tactical battle where piece activity and initiative are paramount. It is an excellent choice for dynamic players who are unafraid of creating early imbalances and thrive in complex, double-edged positions.",
+      "description": "The Steiner Variation is a sharp and provocative line against the main line Slav, where Black immediately challenges White's central control by attacking the f3-knight with ...Bg4. This choice steers the game away from the typical quiet, strategic Slav waters and into a tactical battle where piece activity and initiative are paramount. It is an excellent choice for dynamic players who are unafraid of creating early imbalances and thrive in complex, double-edged positions.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -30876,10 +30876,10 @@
         "Pinning and unpinning"
       ],
       "common_plans": [
-        "Black: Trade the g4-bishop for the f3-knight to damage White's pawn structure, followed by ...e6 to solidify the center and develop the light-squared bishop.",
-        "White: Immediately challenge the g4-bishop with 6. Ne5, often followed by f3 to break the pin and seize space.",
-        "Black: Maintain pressure on the d4-pawn and seek counterplay on the queenside or in the center.",
-        "White: Consolidate the center, complete development, and aim to prove that Black's provocative setup has created long-term weaknesses."
+        "Black: Meet a knight on e5 with ...Bh5, then hit it with ...Nfd7 and break with ...e5 to free the position.",
+        "White: Play Ne5, attacking both the bishop and the c4-pawn. When the bishop drops back to h5, follow with f3 to shut it out of g4 and prepare e4, then take on c4 with the knight.",
+        "Black: Maintain pressure on the d4-pawn and seek counterplay on the queenside or in the centre.",
+        "White: Consolidate the centre, complete development, and aim to prove that Black's provocative setup has created long-term weaknesses."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:16:01.359Z"

@@ -7,6 +7,7 @@ import { SpeedInsights } from '@vercel/speed-insights/react';
 import TopBar from './components/layout/TopBar';
 import BottomTabBar from './components/layout/BottomTabBar';
 import { Footer } from './components/layout/Footer';
+import { AppErrorBoundary } from './components/shared/AppErrorBoundary';
 import { trackEvent, withoutUsernameInUrl } from './lib/analytics';
 import { isExplorerStep } from './lib/openingBook';
 
@@ -47,7 +48,7 @@ const STATIC_ROUTE_ELEMENTS: Record<StaticRoute, ReactElement> = {
 
 function App() {
   // PostHog's slim build cannot see SPA navigation, so the router reports it.
-  const { pathname } = useLocation();
+  const { pathname, key } = useLocation();
   useEffect(() => {
     trackEvent('$pageview');
   }, [pathname]);
@@ -57,15 +58,17 @@ function App() {
       <ScrollToTop />
       <TopBar />
       <main className="app-content">
-        <Suspense fallback={<RouteFallback />}>
-          <Routes>
-            {STATIC_ROUTES.map((path) => (
-              <Route key={path} path={path} element={STATIC_ROUTE_ELEMENTS[path]} />
-            ))}
-            <Route path="/opening/:fen" element={<OpeningDetailPage />} />
-            <Route path="*" element={<LandingPage />} />
-          </Routes>
-        </Suspense>
+        <AppErrorBoundary resetKey={key}>
+          <Suspense fallback={<RouteFallback />}>
+            <Routes>
+              {STATIC_ROUTES.map((path) => (
+                <Route key={path} path={path} element={STATIC_ROUTE_ELEMENTS[path]} />
+              ))}
+              <Route path="/opening/:fen" element={<OpeningDetailPage />} />
+              <Route path="*" element={<LandingPage />} />
+            </Routes>
+          </Suspense>
+        </AppErrorBoundary>
       </main>
       <Footer />
       <BottomTabBar />

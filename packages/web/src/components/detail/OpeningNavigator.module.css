@@ -45,6 +45,11 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
+  margin-bottom: var(--space-1);
+}
+
+.sectionHead > .sectionLabel {
+  margin-bottom: 0;
 }
 
 /* Popularity caption under each section label ("Most popular next moves" /

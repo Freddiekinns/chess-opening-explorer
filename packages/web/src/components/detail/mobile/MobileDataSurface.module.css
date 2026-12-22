@@ -281,10 +281,14 @@
 /* The heading with its sort control at the other end of the line. */
 .bookHead {
   display: flex;
-  margin-bottom: var(--space-1);
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
+  margin-bottom: var(--space-1);
+}
+
+.bookHead > .bookHeading {
+  margin-bottom: 0;
 }
 
 .bookHeadingAlt {

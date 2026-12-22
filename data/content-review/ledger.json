@@ -49534,5 +49534,65 @@
     "verdict": "fixed",
     "contentHash": "0df5f7109b26bd78",
     "notes": "Plans missed that 5.c5 attacks the b6-knight and that taking on c5 can lead to a queen trade. Spelling."
+  },
+  "r1bq1rk1/ppp2pbp/2np1np1/4p3/2PPP3/2N3P1/PP2NPBP/R1BQK2R w KQ - 2 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "df0afa3a8e3feba3",
+    "notes": "Plans missed the tactical reply ...Nd4 to d5; plan 3 sent the knight to f4, where the e5-pawn takes it; plan 4 was generic. Spelling."
+  },
+  "rnb1kbnr/pp1ppppp/8/q7/3pP3/2P5/PP3PPP/RNBQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "b454aff4ff05a24f",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbqkbnr/ppp2ppp/8/3p4/2B1Pp2/8/PPPP2PP/RNBQK1NR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "1f413ec6e4b20c72",
+    "notes": "Plan 2 missed the disruptive check on h4, which also spoils the castling in plan 1. Spelling."
+  },
+  "rnbq1rk1/1pp1ppbp/p2p1np1/8/2PPP3/2N1BP2/PP1Q2PP/R3KBNR b KQ - 1 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "0d5bd344d864ad66",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbQ1rk1/ppp2pbp/5np1/4p3/2P1P3/2N2N1P/PP3PP1/R1B1KB1R b KQ - 0 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "80771da39a595388",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbq1rk1/ppp2pbp/3p2p1/4p3/2PPP1n1/2N1BN2/PP2BPPP/R2QK2R w KQ - 2 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "64e98b5ff30df39d",
+    "notes": "Plans missed the main line 8.Bg5 f6 and gave White an h-pawn attack that is not part of the opening. Spelling."
+  },
+  "r2qkb1r/1p1b1ppp/p1nppn2/6B1/3NPP2/2N5/PPPQ2PP/2KR1B1R b kq - 0 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "1e1b7ceb2e43f480",
+    "notes": "Plan 1's g4-g5 is blocked by White's own bishop on g5; the standard exchange on f6 was missing. Spelling."
+  },
+  "rnbqkbnr/p2ppppp/1p6/2p5/2P5/5NP1/PP1PPP1P/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "e723f9b96669f36a",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r1bq1rk1/ppp1ppbp/n2p1np1/8/2PPP3/2N2N1P/PP3PP1/R1BQKB1R w KQ - 1 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "f5879b313bf1ca50",
+    "notes": "Overview called 6.h3 the Averbakh system (that is Be2 and Bg5) and both it and plan 1 put a knight on c5 while the d4-pawn covers it. Spelling."
+  },
+  "r1bqk2r/pppp1ppp/2n1pn2/8/1bPP4/1QN5/PP2PPPP/R1B1KBNR w KQkq - 4 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "4b85272756968b71",
+    "notes": "Overview missed that ...Nc6 defends the b4-bishop. Plan 1 recommended a quick ...c5 with a knight on c6 in front of the c-pawn. Spelling."
   }
 }

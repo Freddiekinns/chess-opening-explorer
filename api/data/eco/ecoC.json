@@ -205,7 +205,7 @@
       "icsbot": "Baeuerle Gambit, French "
     },
     "analysis_json": {
-      "description": "The Baeuerle Gambit is a rare and highly provocative response within the French Defense, immediately challenging White's central setup by sacrificing a queenside pawn. This opening is designed to create sharp, unbalanced positions, steering the game into unconventional territory from the second move. It suits creative and aggressive players who thrive on chaos and are willing to accept structural weaknesses in exchange for initiative and surprise value.",
+      "description": "The Baeuerle Gambit is a rare and highly provocative response within the French Defence, immediately challenging White's central setup by sacrificing a queenside pawn. This opening is designed to create sharp, unbalanced positions, steering the game into unconventional territory from the second move. It suits creative and aggressive players who thrive on chaos and are willing to accept structural weaknesses in exchange for initiative and surprise value.",
       "style_tags": [
         "Gambit",
         "Unorthodox",
@@ -247,7 +247,7 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "For Black: After 3.Bxb5, play ...c6 to gain a tempo, followed by ...Bb7 to pressure the e4 pawn and create queenside counterplay.",
+        "For Black: After 3.Bxb5, play ...Bb7 to attack the e4-pawn, then add ...Nf6 and ...c5 to keep up the pressure on White's centre.",
         "For White: Accept the gambit with 3.Bxb5, consolidate the extra pawn, and use the central space advantage to develop pieces and target Black's structural weaknesses."
       ],
       "version": "1.0",
@@ -51299,7 +51299,7 @@
     "name": "KGD: Falkbeer, 5.dxe4 Nxe4 6.Nf3",
     "scid": "C32",
     "analysis_json": {
-      "description": "The Falkbeer Countergambit leads to a sharp, open game where both sides fight for the initiative. Black's active knight on e4 is a central feature, creating immediate tactical possibilities, while White aims to complete development, challenge this knight, and exploit the open f-file. This opening is a dynamic battle ideal for players who enjoy tactical complications and are comfortable with fluid, non-symmetrical positions.",
+      "description": "This is a main line of the Falkbeer Countergambit. White is a pawn up with the extra pawn on d5, and in return Black has a strong knight on e4 and quick, easy development. After ...Bc5 Black aims at f2 and makes it hard for White to castle, so White tries to challenge the knight first. It suits players who like open positions with chances for both sides.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -51342,8 +51342,8 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Develop with Be2, O-O, and c4 to challenge Black's center. Prepare to challenge the e4-knight with moves like Qe2 or Nc3 and use the open f-file for an attack.",
-        "Black: Develop with ...Bc5 to pressure f2. Castle quickly (...O-O) and use the e4-knight as a pivot for attacks, aiming to create threats before White can consolidate."
+        "White: Challenge the e4-knight with Qe2 first and only then Nc3. Be3 can oppose a black bishop on c5, which would otherwise stop White from castling short.",
+        "Black: Play ...Bc5 to aim at f2 and stop White from castling short. If White's queen attacks the knight from e2, support it with ...Bf5 and ...Qe7 before thinking about castling."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:15:23.122Z"
@@ -115226,7 +115226,7 @@
       "icsbot": "Hedgehog Defense, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "This is a solid and strategic variation of the Berlin Defense. Black adopts a compact, resilient \"Hedgehog\" setup, ceding a space advantage to White in exchange for a position free of weaknesses and full of latent potential. The game revolves around White's attempts to break through Black's flexible structure, while Black waits patiently to counter-attack, making it ideal for strategic players who enjoy maneuvering and exploiting subtle inaccuracies.",
+      "description": "This is a solid and strategic variation of the Berlin Defence. Black adopts a compact, resilient \"Hedgehog\" setup, ceding a space advantage to White in exchange for a position free of weaknesses and full of latent potential. The game revolves around White's attempts to break through Black's flexible structure, while Black waits patiently to counter-attack, making it ideal for strategic players who enjoy manoeuvring and exploiting subtle inaccuracies.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -115267,8 +115267,8 @@
         "Maneuvering"
       ],
       "common_plans": [
-        "White: Utilize the space advantage with moves like Re1 and h3, preparing to expand on the kingside or in the center. Aim to provoke weaknesses in Black's solid setup.",
-        "Black: Complete development, control the d5-square, and prepare for the ...exd4 pawn break to open lines for pieces. Patiently improve the position and wait for a chance to counter-attack."
+        "White: Play Re1, which sets the Tarrasch Trap: if Black castles, Bxc6 followed by dxe5 wins material. Otherwise, use the extra space to build up in the centre.",
+        "Black: Answer 7.Re1 with 7...exd4 so the trap doesn't work. Then castle and use ...Re8 and ...Bf8 to put pressure on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:02:10.090Z"
@@ -133045,7 +133045,7 @@
     "name": "Spanish: Closed, 6.Nc3 b5 7.Bb3",
     "scid": "C84c",
     "analysis_json": {
-      "description": "This variation of the Closed Ruy Lopez sidesteps the main theoretical highways, leading to a strategically complex and dynamic struggle. White develops actively with 6.Nc3, while Black immediately seizes queenside space with ...b5, creating an imbalanced position from the outset. The game is well-suited for versatile players who are comfortable navigating both strategic maneuvering and sharp tactical possibilities that can arise from the central tension.",
+      "description": "This variation of the Closed Ruy Lopez sidesteps the main theoretical highways, leading to a strategically complex and dynamic struggle. White develops actively with 6.Nc3, while Black immediately seizes queenside space with ...b5, creating an imbalanced position from the outset. The game is well-suited for versatile players who are comfortable navigating both strategic manoeuvring and sharp tactical possibilities that can arise from the central tension.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -133086,8 +133086,8 @@
         "Prophylaxis against Black's counterplay"
       ],
       "common_plans": [
-        "White: Achieve the d2-d4 pawn break to open the center, maneuver the c3-knight to support central or kingside plans, and exert pressure along the a2-g8 diagonal.",
-        "Black: Solidify the center with ...d6, continue queenside expansion with moves like ...c5, and create counterplay against White's center, often targeting the e4 pawn."
+        "White: Support e4 with d3, and use the c3-knight's jump to d5. The a4 push puts the b5-pawn under pressure.",
+        "Black: Play ...d6 and ...O-O, then ...Na5 to go after the b3-bishop, and follow with ...c5 to gain more space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:33:37.985Z"

@@ -51,6 +51,9 @@ to open one if coverage collapses >20%). Two one-time steps enable it:
 Until both are in place the workflow fails fast at its guard steps with a
 message pointing here.
 
+**Close and reopen the PR before merging it.** `main` requires green CI, and a
+PR opened by the Actions bot gets no usable run until a person reopens it.
+
 ## Modes
 
 | Mode          | Command                    | Discovery     | API Cost | Use Case                       |

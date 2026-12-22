@@ -43,16 +43,14 @@ The dedicated learning environment for mastering a specific position.
 
 - **Mainline Move Navigation**: Interactive chessboard with a list of historical
   moves for quick navigation.
-- **Practice Mode (Move Trainer)**:
-  - **Interactive Play**: Play through the opening sequence with real-time
-    feedback (accepts correct moves, rejects others).
-  - **Perspective Flip**: Practice as either White or Black with board flip
-    support.
-  - **Dynamic Hint System**: Receive visual "amber" hints if stuck
-    (automatically triggers after 2 incorrect attempts).
-  - **Sensory Feedback**: Audio feedback for moves and completions, plus
-    Lichess-style visual move indicators.
-  - **Mobile-First UX**: Full "Tap-to-Move" support for mobile devices.
+- **Play-through** (the Practice button): takes over the page's board in place.
+  - **Watch**: the line plays itself, pausing where players at your level part.
+  - **From memory**: play your side in parts of two moves; a part with a miss
+    repeats until clean, then the whole line once. Can be started directly.
+  - **Test** (about 7% of pages, hidden on the rest): surprise replies common at
+    your level, then Lichess puzzles from games that began in this line.
+  - **Finish**: back to the page, or on to the line most players enter next.
+  - Either side at any step; Back, × and Escape close it.
 
 ### Strategic Content
 

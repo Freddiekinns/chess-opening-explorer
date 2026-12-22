@@ -5,12 +5,13 @@ Chess learning platform at [openingbook.xyz](https://openingbook.xyz). React
 and four data pipelines (video, study, LLM enrichment, popularity stats).
 
 Commands live in `package.json`; the ones that verify your work are under
-**Working here** below. Architecture and current state live in
-`.github/memory-bank/` — read `activeContext.md` first; `progress.md` and
-`archive.md` are history, read on demand. `REVIEW.md` is the review policy: what
-a pass over a diff looks for here, and what to leave alone because CI already
-covers it. Work ready to build is a GitHub issue; `docs/backlog.md` holds the
-ranking, the decisions and the ideas not yet ready, and says when one moves.
+**Working here** below. Architecture is in `.github/memory-bank/context.md` and
+the flows the product promises in `user-journeys.md` beside it. For what is in
+flight or was done lately, read the open PRs and issues and `git log`; nothing
+in the repo keeps a diary of it. `REVIEW.md` is the review policy: what a pass
+over a diff looks for here, and what to leave alone because CI already covers
+it. Work ready to build is a GitHub issue; `docs/backlog.md` holds the ranking,
+the decisions and the ideas not yet ready, and says when one moves.
 
 Scoped rules load automatically when you work in these directories:
 
@@ -188,7 +189,7 @@ twice, the Jev filter). Two rules that reach beyond any one pipeline:
 
 Read the `dependencies-tooling` skill before touching a dependency, the
 lockfile, a Dependabot PR, the audit gate, ESLint config, or a script that
-spawns a process. Every rule in it broke CI or a deploy once. Three that any
+spawns a process. Every rule in it broke CI or a deploy once. Five that any
 session can trip:
 
 - **A failing test comes first, and a hook stops it being unwritten.**
@@ -199,6 +200,12 @@ session can trip:
 - **A fresh remote session commits with no git hooks** until `npm ci` has run,
   because `prepare: husky` is what sets `core.hooksPath`. Install before
   committing, or rely on CI, which runs lint and `format:check` on every PR.
+- **`main` needs its CI checks green to merge** (a GitHub ruleset, no bypass).
+  Renaming a job in `ci.yml` blocks every PR until the ruleset follows, and the
+  monthly video refresh PR needs closing and reopening to start CI. The skill
+  has both.
+- **Two sessions never share a checkout.** One switched branches under the other
+  once (#268). Give the second its own worktree.
 - **Never `npm install --package-lock-only`, and regenerate the lockfile only
   with the npm CI runs (11).** Each has dropped nested entries and failed every
   CI job at `npm ci`.
@@ -222,15 +229,9 @@ Write a new skill or agent only once the same instructions have been needed
 three times, not as the default way to wrap up a session. One that never loads
 stops being checked, and is wrong the one time it does (#187 removed five).
 
-Memory bank size caps (enforced by hand, so respect them):
-
-| File               | Cap       | Contents                            |
-| ------------------ | --------- | ----------------------------------- |
-| `activeContext.md` | 50 lines  | Current task + previous task only   |
-| `progress.md`      | 100 lines | One line per completed task         |
-| `context.md`       | 160 lines | Architecture, stack, decisions      |
-| `archive.md`       | none      | Full session detail, read on demand |
-| `user-journeys.md` | 150 lines | The flows the product promises      |
-
-Never append to `activeContext.md` — replace the current task section. Move
-completed detail to `archive.md`.
+`.github/memory-bank/` describes the product as it is now: `context.md`
+(architecture and decisions, cap 160 lines) and `user-journeys.md` (the flows,
+cap 150). Edit them in place when a change makes them wrong. Don't add a log of
+finished work: `activeContext.md` and `progress.md` were that, and were retired
+on 2026-12-22 after six PRs in a row had skipped them. The PR description is the
+record. `archive.md` is their frozen history; never add to it.

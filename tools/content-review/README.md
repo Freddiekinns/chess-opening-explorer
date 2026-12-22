@@ -108,7 +108,8 @@ parser over every opening and lists what fails, so the plans can be fixed:
 It writes `data/content-review/plan-check-report.json` (every flagged page,
 plan, reference and reason, most viewed first when a views file is given) and
 `plan-check-summary.md` (the counts and the top 30 pages). It takes about four
-minutes.
+minutes. The summary is a tracked file, so a run made only to look leaves a
+diff: restore it before committing.
 
 The parser is `packages/web/src/lib/planReferences.ts`, imported through Node's
 type stripping (Node 24), so the report and the page can't disagree. Keep that

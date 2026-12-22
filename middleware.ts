@@ -63,12 +63,19 @@ const seoShardCache = new Map<number, SeoLookup>();
 type LookupResult =
   { status: 'found'; entry: SeoEntry } | { status: 'missing' } | { status: 'unavailable' };
 
-async function getSeoEntry(origin: string, fen: string): Promise<LookupResult> {
+/** One of this deployment's own files. The cookie goes with it because a preview
+ *  answers without one with Vercel's sign-in page, at 200. */
+function fetchOwn(request: Request, path: string): Promise<Response> {
+  const cookie = request.headers.get('cookie');
+  return fetch(new URL(path, request.url), cookie ? { headers: { cookie } } : undefined);
+}
+
+async function getSeoEntry(request: Request, fen: string): Promise<LookupResult> {
   const shard = shardForFen(fen);
   let lookup = seoShardCache.get(shard);
   if (!lookup) {
     try {
-      const res = await fetch(`${origin}/seo-lookup/${shard.toString(16)}.json`);
+      const res = await fetchOwn(request, `/seo-lookup/${shard.toString(16)}.json`);
       if (!res.ok) return { status: 'unavailable' };
       const parsed = await res.json();
       // Valid JSON that is not an object — `null`, an array, a truncated body
@@ -241,9 +248,9 @@ const NOT_FOUND_BODY =
   `<p style="color:var(--color-text-secondary)">We could not find that page. <a href="/" style="color:var(--color-brand-orange)">Search the openings</a>.</p>` +
   `</main>`;
 
-async function fetchIndexHtml(origin: string): Promise<string> {
+async function fetchIndexHtml(request: Request): Promise<string> {
   // Fetch index.html directly (not the original URL) to avoid a middleware loop.
-  const res = await fetch(new URL('/index.html', origin));
+  const res = await fetchOwn(request, '/index.html');
   return res.text();
 }
 
@@ -348,14 +355,16 @@ export default async function middleware(request: Request): Promise<Response> {
     }
     if (isPage) {
       // index.html as built names the landing page's files; this route has its own.
-      return new Response(swapRoutePreloads(await fetchIndexHtml(url.origin), pathname), {
+      const page = await fetch(request);
+      if (page.status !== 200) return page;
+      return new Response(swapRoutePreloads(await page.text(), pathname), {
         headers: {
           'content-type': 'text/html; charset=utf-8',
           'cache-control': 's-maxage=86400, stale-while-revalidate=604800',
         },
       });
     }
-    return notFoundResponse(await fetchIndexHtml(url.origin));
+    return notFoundResponse(await fetchIndexHtml(request));
   }
 
   let title = `${SITE_NAME} — Discover, explore and learn chess openings`;
@@ -386,7 +395,7 @@ export default async function middleware(request: Request): Promise<Response> {
       // that both decode to this FEN, and echoing the path made the
       // slash-separated address a second self-canonical copy of every page.
       canonicalUrl = buildSiteUrl(`/opening/${encodeURIComponent(fen)}`);
-      result = await getSeoEntry(url.origin, fen);
+      result = await getSeoEntry(request, fen);
     } catch {
       // Malformed percent-encoding: no position can exist at this URL.
       result = { status: 'missing' };
@@ -439,7 +448,7 @@ export default async function middleware(request: Request): Promise<Response> {
     }
   }
 
-  const html = swapRoutePreloads(await fetchIndexHtml(url.origin), pathname, preloadData);
+  const html = swapRoutePreloads(await fetchIndexHtml(request), pathname, preloadData);
 
   const metaTags = buildMetaTags({
     title,

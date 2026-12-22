@@ -9,7 +9,7 @@ type Hook = (event: Record<string, unknown>) => { url: string } | null;
  *  `beforeSend`, then send the `url` of whatever that returns. */
 function sentBy(queue: [string, unknown?][] | undefined, event: Record<string, unknown>) {
   const hooks = (queue ?? []).filter(([name]) => name === 'beforeSend');
-  const hook = hooks.at(-1)?.[1] as Hook | undefined;
+  const hook = hooks[hooks.length - 1]?.[1] as Hook | undefined;
   return hook ? hook(event) : event;
 }
 

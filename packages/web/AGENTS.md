@@ -213,6 +213,24 @@ a missing event is not yet a lost one — check the browser's requests to
 test-user filter, keyed on Device ID (= `openingbook:anon-id` in localStorage);
 add a new test browser's id there.
 
+### Browser crashes
+
+`lib/errorReporting.ts` sends `client_error` through `trackEvent`: `error_name`,
+`message`, `route` (the pattern, `/opening/:fen`), and `source` — `boundary`
+(`AppErrorBoundary`, round the routes in `App.tsx`), `window` or `promise` (the
+listeners `main.tsx` installs before the first render). One report per distinct
+crash, five per page load. Aborts, extension errors and error events with no
+error object ("Script error.", ResizeObserver notices) are dropped.
+
+**Messages are scrubbed before sending**: URLs, query strings, emails and quoted
+text go, because a message can quote what a visitor typed. An error we throw
+ourselves must not put user text in its message unquoted. The event also
+replaces `$current_url` with one that has no query string, since `/analyse`
+takes a `?username=`.
+
+A crash in the top bar or footer is outside the boundary: it still blanks the
+page, but React hands it to `window`, so it is reported.
+
 ## E2E specs
 
 `tests/e2e/` (Playwright) runs in CI as **Test E2E**. Every `/api` call is
@@ -222,6 +240,31 @@ state. Specs select by role and accessible name, so a renamed button or heading
 breaks them on purpose — they had sat at 8 of 9 failing for months on exactly
 that before they were wired into CI. First run on a machine:
 `npx playwright install chromium`.
+
+CI retries a failed spec twice, so a flaky one still goes green. The run's
+summary page names any that did (`tests/e2e/utils/flakySummaryReporter.js`): fix
+it, or it will fail someone else's PR.
+
+## Page download size
+
+`npm run size`, after a build, adds up the gzipped JS and CSS that the landing
+page and an opening page fetch without a click, and CI's Build job fails when
+either is over its limit in `scripts/bundle-limits.json`. The failure names the
+chunks that grew. Load the new code on demand first; if the page is worth the
+extra download, `npm run size -- --update` records today's sizes plus 5 kB, and
+the PR says why. A page's own lazy chunks are listed in `PAGES` in
+`scripts/check-bundle-size.js`: add one there when it starts loading without a
+click.
+
+## Phone speed
+
+CI's **Phone Speed** job runs Lighthouse's simulated phone against the built
+site and the real API, for the landing page and the Sicilian's page, and puts
+the median of three runs on the run's summary page. It warns when a page shows
+its main content (largest contentful paint) more than 5% later than `REFERENCE`
+in `scripts/phone-speed-report.js`, and never blocks. It runs on localhost, so
+it leaves out PostHog, the edge middleware and Vercel's CDN: read it for change
+between commits, not as what a visitor gets.
 
 ## Coverage
 
@@ -236,3 +279,7 @@ file, so a file with no test shows at 0% instead of vanishing from the total.
 - Respect `prefers-reduced-motion` for animations
 - Measure `scrollHeight` for expand/collapse animations rather than CSS
   `max-height`
+- A new third-party origin (script, fetch, image or iframe) goes in the CSP in
+  `vercel.json` too. It is report-only, so a missing one shows in the console
+  and breaks nothing yet. PostHog's hosts are in it although previews never load
+  PostHog: a clean preview console does not cover them.

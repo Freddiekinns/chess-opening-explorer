@@ -17,6 +17,8 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
+    // dist/.vite/manifest.json, which `npm run size` reads.
+    manifest: true,
     sourcemap: true,
     rollupOptions: {
       output: {

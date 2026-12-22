@@ -188,7 +188,11 @@ scripts.
 links to openings), so PostHog's `before_send` hook in `lib/analytics.ts` takes
 that parameter out of every property. It has to be there, not in `trackEvent`:
 the SDK adds `$session_entry_url`, `$referrer` and the whole of `$pageleave`
-itself. A new URL parameter holding anything personal must be added to it.
+itself. Vercel's `<Analytics>` and `<SpeedInsights>` report the page URL too, so
+`App` passes both a `beforeSend` that does the same. That hook covers only the
+event's `url`: the browser's own `Referer` header on their requests to
+`/_vercel/` still holds the full address. A new URL parameter holding anything
+personal must be added to `withoutUsername`, which all three share.
 
 **Page views are Vercel's, events are PostHog's.** Vercel Web Analytics is on
 (dashboard → Analytics) even though its API answers "Web Analytics not found" —

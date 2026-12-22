@@ -71,6 +71,12 @@ function removeUsernames(event: CaptureResult | null): CaptureResult | null {
   };
 }
 
+/** `beforeSend` for Vercel's Analytics and SpeedInsights, which report the full
+ *  page URL and send the `url` this returns. */
+export function withoutUsernameInUrl<T extends { url: string }>(event: T): T {
+  return { ...event, url: withoutUsername(event.url) };
+}
+
 let client: Promise<PostHog | null> | null = null;
 
 function loadPostHog(): Promise<PostHog | null> {

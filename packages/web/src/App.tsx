@@ -7,7 +7,7 @@ import { SpeedInsights } from '@vercel/speed-insights/react';
 import TopBar from './components/layout/TopBar';
 import BottomTabBar from './components/layout/BottomTabBar';
 import { Footer } from './components/layout/Footer';
-import { trackEvent } from './lib/analytics';
+import { trackEvent, withoutUsernameInUrl } from './lib/analytics';
 import { isExplorerStep } from './lib/openingBook';
 
 // Route-level code splitting: each page loads on demand, so the landing
@@ -69,8 +69,8 @@ function App() {
       </main>
       <Footer />
       <BottomTabBar />
-      <Analytics />
-      <SpeedInsights />
+      <Analytics beforeSend={withoutUsernameInUrl} />
+      <SpeedInsights beforeSend={withoutUsernameInUrl} />
     </div>
   );
 }

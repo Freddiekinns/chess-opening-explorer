@@ -9233,10 +9233,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Solidify the kingside space, develop quickly (e.g., g2, Bg2, Nf3), and use the space to attack while defending the weakened king position.",
-        "Black: Exploit the light-square weaknesses around White's king, challenge the center with ...c5 or ...e6, and generate a swift counterattack before White can consolidate.",
+        "White: Hold the extra d5-pawn with c4, develop with Nc3 and Bg2 or Bd3, and use the kingside space while keeping an eye on the weakened king.",
+        "Black: Drop the bishop back to g6, then open the centre with ...e6, offering a second pawn for quick development against White's exposed king.",
         "White: Try to trade off Black's active pieces to relieve the pressure on the weakened kingside.",
-        "Black: Keep pieces on the board to maximize attacking potential against White's exposed king."
+        "Black: Keep pieces on the board to maximise attacking potential against White's exposed king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:15:00.789Z"
@@ -20544,7 +20544,7 @@
     "name": "Alekhine: Modern, Fianchetto, 5.Bc4 Nb6",
     "scid": "B04l",
     "analysis_json": {
-      "description": "This modern and dynamic line of the Alekhine Defense sees Black immediately challenge White's active bishop, preparing to fianchetto and exert pressure on the center from the flank. The resulting positions are strategically complex, pitting White's space advantage against Black's flexible, counter-attacking setup. This opening is well-suited for creative and strategic players who are comfortable handling asymmetrical positions and fighting for the initiative from a slightly cramped but resilient base.",
+      "description": "This modern and dynamic line of the Alekhine Defence sees Black immediately challenge White's active bishop, preparing to fianchetto and exert pressure on the centre from the flank. The resulting positions are strategically complex, pitting White's space advantage against Black's flexible, counter-attacking setup. This opening is well-suited for creative and strategic players who are comfortable handling asymmetrical positions and fighting for the initiative from a slightly cramped but resilient base.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -20585,8 +20585,8 @@
         "Knight Maneuvering"
       ],
       "common_plans": [
-        "White: Solidify the center (c4), use the space advantage for a kingside attack, and challenge the fianchetto bishop (h4-h5).",
-        "Black: Complete the fianchetto (...Bg7, ...0-0), undermine White's center with a ...c5 pawn break, and create counterplay against the e5-pawn."
+        "White: Tuck the bishop away on b3, where it still aims at f7, and keep the e5-pawn supported with Qe2 or h3 and O-O. The a4 push can harass the b6-knight.",
+        "Black: Complete the fianchetto with ...Bg7 and castle, then press the e5-pawn with ...Nc6 and ...dxe5, and play ...a5 or ...Na5 against White's light-squared bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:23:59.275Z"
@@ -21324,7 +21324,7 @@
     "name": "Alekhine: Modern, 5.Be2 e6 6.O-O",
     "scid": "B05l",
     "analysis_json": {
-      "description": "This variation of the Alekhine Defense represents a classical and strategic approach from White, aiming to secure a stable space advantage rather than engaging in immediate tactical skirmishes. Black responds with a solid setup, preparing to challenge White's central control through timely pawn breaks. The resulting middlegames are rich in positional maneuvering, ideal for players who appreciate long-term strategy and the subtle art of undermining an opponent's structural strengths.",
+      "description": "This variation of the Alekhine Defence represents a classical and strategic approach from White, aiming to secure a stable space advantage rather than engaging in immediate tactical skirmishes. Black responds with a solid setup, preparing to challenge White's central control through timely pawn breaks. The resulting middlegames are rich in positional manoeuvring, ideal for players who appreciate long-term strategy and the subtle art of undermining an opponent's structural strengths.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -21365,9 +21365,9 @@
         "Pawn breaks (c5, f4)"
       ],
       "common_plans": [
-        "White: Solidify the center with c4, prepare the f2-f4 pawn break to challenge Black, and use the space advantage to build a kingside attack.",
-        "Black: Challenge White's center with the ...c5 pawn break, develop pieces harmoniously, and seek to trade pieces to relieve the space disadvantage.",
-        "White: Complete development and reroute pieces to optimal squares, often preparing to challenge the pinned knight on f3 with h3.",
+        "White: Play c4 to drive the d5-knight to b6, then Nc3 and Be3 to support the d4-pawn, keeping the extra space.",
+        "Black: Develop with ...Be7 and castle, answer the attack on the knight with ...Nb6, and press the d4-pawn with ...Nc6 and ...Bxf3.",
+        "White: Ask the g4-bishop its business with h3. Once c4 and Nc3 are in, trade on d6 and advance the d-pawn to gain more space.",
         "Black: Create counterplay against the d4-pawn and potentially on the queenside after playing ...c5."
       ],
       "version": "1.0",
@@ -91872,7 +91872,7 @@
     "name": "Sicilian: Kan, 5.Bd3 Nf6 6.O-O",
     "scid": "B42h",
     "analysis_json": {
-      "description": "The Sicilian Kan with 5.Bd3 is a flexible and strategically rich system where both sides prioritize solid development before committing to a specific plan. Black aims for a resilient setup, often preparing the ...d5 break or queenside expansion, while White enjoys a slight space advantage and harmonious piece placement. This opening suits patient, strategic players who are comfortable maneuvering and reacting to their opponent's plans in a semi-open game.",
+      "description": "The Sicilian Kan with 5.Bd3 is a flexible and strategically rich system where both sides prioritise solid development before committing to a specific plan. Black aims for a resilient setup, often preparing the ...d5 break or queenside expansion, while White enjoys a slight space advantage and harmonious piece placement. This opening suits patient, strategic players who are comfortable manoeuvring and reacting to their opponent's plans in a semi-open game.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -91912,8 +91912,8 @@
         "Prophylaxis against opponent's plans"
       ],
       "common_plans": [
-        "White: Support the center with c3, reposition the d4-knight (e.g., to b3 or f3), and prepare to meet Black's plans, sometimes launching a kingside attack with f4.",
-        "Black: Complete development with ...Qc7 and ...d6, then carefully prepare and execute the central ...d5 pawn break to equalize and open the position.",
+        "White: Play c4 for a Maroczy-style bind, which is possible because the b1-knight hasn't gone to c3 yet. Then develop with Nc3 and Qe2 and prepare f4.",
+        "Black: Set up with ...Qc7 and ...d6, develop with ...Be7 and ...Nbd7, and wait for the right moment to break with ...d5 or ...b5.",
         "Black: An alternative plan involves queenside expansion with ...b5-b4 to challenge White's central grip and create counterplay on the c-file."
       ],
       "version": "1.0",

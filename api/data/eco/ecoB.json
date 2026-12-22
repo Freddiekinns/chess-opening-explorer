@@ -3412,7 +3412,7 @@
       "icsbot": "Hammer Gambit, Nimzovich Defense "
     },
     "analysis_json": {
-      "description": "The Hammer Gambit is a rare and highly aggressive response within the Nimzowitsch Defense, where Black immediately sacrifices the f-pawn to challenge White's central control. This opening leads to sharp, tactical positions, prioritizing rapid development and a direct attack along the newly opened f-file over material or structural soundness. It is best suited for creative, risk-taking players who thrive on seizing the initiative and creating chaos from the very first moves.",
+      "description": "The Hammer Gambit is a rare and highly aggressive response within the Nimzowitsch Defence, where Black gives up the e-pawn and offers to swap the f-pawn too, to challenge White's e5-pawn. This opening leads to sharp, tactical positions, prioritising rapid development and pressure along the half-open f-file over material or structural soundness. It is best suited for creative, risk-taking players who thrive on seizing the initiative and creating chaos from the very first moves.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -3453,8 +3453,8 @@
         "King Safety vs. Attack"
       ],
       "common_plans": [
-        "Black's Plan: Recapture on f6, develop pieces rapidly towards the kingside, use the open f-file for the rook, and often castle queenside to launch a pawn storm.",
-        "White's Plan: Accept the gambit, solidify central control with moves like Nf3 and c4, exploit Black's weakened king position, and aim to consolidate the material advantage for the endgame."
+        "Black: If White takes on f6, recapture with the knight, develop rapidly and use the half-open f-file after castling short. If not, win the pawn back with ...fxe5.",
+        "White: Develop with Nf3 and Bc4, when the weakened diagonal towards g8 makes it hard for Black to castle, or take on f6 and keep the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:45:27.409Z"
@@ -21383,7 +21383,7 @@
     "name": "Alekhine: Modern, 5.Be2 Nc6",
     "scid": "B05g",
     "analysis_json": {
-      "description": "This variation of the Alekhine Defense is a dynamic and strategically rich battleground. Black actively challenges White's central space advantage by developing the knight to c6, putting immediate pressure on the d4-pawn. The resulting positions are complex and double-edged, suiting players who enjoy fighting for the initiative and are comfortable creating counterplay against a strong center.",
+      "description": "This variation of the Alekhine Defence is a dynamic and strategically rich battleground. Black actively challenges White's central space advantage by developing the knight to c6, putting immediate pressure on the d4-pawn. The resulting positions are complex and double-edged, suiting players who enjoy fighting for the initiative and are comfortable creating counterplay against a strong centre.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -21420,7 +21420,7 @@
         "Fight for initiative"
       ],
       "common_plans": [
-        "White: Solidify the center with c4, challenge the Nd5 knight, and use the space advantage to develop an attack.",
+        "White: Solidify the centre with c4, challenge the Nd5 knight, and use the space advantage to develop an attack.",
         "Black: Increase pressure on d4, exchange pieces to relieve spatial pressure, and create counterplay by undermining White's pawn structure."
       ],
       "version": "1.0",
@@ -81058,7 +81058,7 @@
     "name": "Sicilian: Accelerated Fianchetto, 5.Be2",
     "scid": "B34d",
     "analysis_json": {
-      "description": "The 5.Be2 system against the Accelerated Fianchetto is a classical and solid approach, sidestepping the sharpest theoretical battles. White aims for straightforward development and central control, while Black relies on the power of the fianchettoed bishop on g7 to exert long-range pressure. This opening leads to a strategically rich middlegame where maneuvering and understanding pawn structures are more critical than immediate tactical fireworks, making it ideal for positional players.",
+      "description": "The 5.Be2 system against the Accelerated Fianchetto is a classical and solid approach, sidestepping the sharpest theoretical battles. White aims for straightforward development and central control, while Black relies on the power of the fianchettoed bishop on g7 to exert long-range pressure. This opening leads to a strategically rich middlegame where manoeuvring and understanding pawn structures are more critical than immediate tactical fireworks, making it ideal for positional players.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -81097,9 +81097,9 @@
         "Queenside vs. Kingside play"
       ],
       "common_plans": [
-        "White: Complete development with O-O and Nc3, control the center, and use the space advantage to restrict Black's pieces, often preparing a timely f4-f5 push.",
+        "White: Complete development with O-O and Nc3, control the centre, and use the space advantage to restrict Black's pieces, often preparing a timely f4-f5 push.",
         "Black: Fianchetto the bishop to g7, control the long diagonal, and create queenside counterplay with moves like ...a6 and ...b5.",
-        "Black: Challenge White's central control, often by targeting the e4 pawn, and seek favorable exchanges to transition into a comfortable endgame."
+        "Black: Strike with ...d5 in one go when White allows it. Black hasn't spent a move on ...d6, and that is the point of this move order."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:29:30.108Z"

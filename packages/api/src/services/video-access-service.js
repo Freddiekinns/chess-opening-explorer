@@ -20,10 +20,61 @@ class VideoAccessService {
     
     // Check for consolidated video index first (for production/Vercel)
     this.consolidatedIndexPath = pathResolver.getAPIDataPath('video-index.json');
-    this.videoIndex = null;
-    this.useConsolidatedIndex = false;
-    
-    this._initializeVideoAccess();
+    this._indexState = null;
+    this._indexText = null;
+
+    // Without the file there is nothing to defer.
+    if (!fs.existsSync(this.consolidatedIndexPath)) this._index();
+  }
+
+  /**
+   * The parsed index, on first use. It is 31 MB, and one function serves
+   * browse and search as well as the opening page, so nothing loads it until
+   * something asks for all of it (the family shelves).
+   * @private
+   */
+  _index() {
+    if (!this._indexState) {
+      this._indexState = { videoIndex: null, useConsolidatedIndex: false };
+      this._initializeVideoAccess();
+    }
+    return this._indexState;
+  }
+
+  /**
+   * One position's entry, parsed out of the index's text, so a page view does
+   * not parse 12,377 positions for one. Relies on the two-space indentation
+   * scripts/consolidate-video-index.js writes; null when the block is not
+   * found, and the caller then reads the whole index.
+   * @private
+   */
+  _readPositionBlock(key) {
+    try {
+      if (!this._indexText) this._indexText = fs.readFileSync(this.consolidatedIndexPath);
+      const start = this._indexText.indexOf(`\n    ${JSON.stringify(key)}: {`);
+      const end = start === -1 ? -1 : this._indexText.indexOf('\n    }', start);
+      if (end === -1) return null;
+      const block = this._indexText.toString('utf8', start, end);
+      return JSON.parse(`${block.slice(block.indexOf(': {') + 2)}}`);
+    } catch {
+      return null;
+    }
+  }
+
+  get videoIndex() {
+    return this._index().videoIndex;
+  }
+
+  set videoIndex(value) {
+    this._indexState = { useConsolidatedIndex: false, ...this._indexState, videoIndex: value };
+  }
+
+  get useConsolidatedIndex() {
+    return this._index().useConsolidatedIndex;
+  }
+
+  set useConsolidatedIndex(value) {
+    this._indexState = { videoIndex: null, ...this._indexState, useConsolidatedIndex: value };
   }
 
   /**
@@ -35,7 +86,8 @@ class VideoAccessService {
     if (fs.existsSync(this.consolidatedIndexPath)) {
       try {
         const loadStart = Date.now();
-        const indexContent = fs.readFileSync(this.consolidatedIndexPath, 'utf8');
+        const indexContent = this._indexText || fs.readFileSync(this.consolidatedIndexPath, 'utf8');
+        this._indexText = null;
         this.videoIndex = JSON.parse(indexContent);
         this.useConsolidatedIndex = true;
         // Cold-start visibility (review P10): the 16 MB video index is a
@@ -125,6 +177,17 @@ class VideoAccessService {
 
     try {
       let videos = [];
+
+      if (!this._indexState) {
+        for (const key of this._getFenKeyCandidates(fen)) {
+          const position = this._readPositionBlock(key);
+          if (position) {
+            videos = position.videos || [];
+            this._cacheVideos(fen, videos);
+            return videos;
+          }
+        }
+      }
       
       if (this.useConsolidatedIndex) {
         // Use consolidated index (production)

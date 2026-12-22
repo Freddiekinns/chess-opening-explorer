@@ -171,8 +171,10 @@ A defined elevation system — never hardcode `box-shadow`:
 - `--transition-fast 0.12s ease`, `--transition-base 0.2s ease`,
   `--transition-slow 0.35s ease`.
 - Cards fade up on mount (`@keyframes cardSlideIn` — opacity 0→1, translateY
-  20px→0, 500ms ease-out, staggered 100ms per child up to ~12).
-- The repertoire row uses `sectionReveal` (350ms delay, 400ms ease-out).
+  20px→0, 250ms ease-out, staggered 25ms per child up to 12).
+- Page sections use `sectionReveal` (200ms ease-out, delays of 80ms at most).
+  Motion here hides content that is ready, so it stays short: until 2026-12-22
+  the twelfth card appeared 1.7s after its data.
 - Hover states are gentle: cards lift `translateY(-2px)`, buttons lift `-1px`.
   No bounce, no springs.
 - Accordions use `cubic-bezier(0.4, 0, 0.2, 1)` for icon rotations.

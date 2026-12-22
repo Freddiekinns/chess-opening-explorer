@@ -30,7 +30,7 @@ const RepertoirePage: React.FC = () => {
   }, []);
 
   return (
-    <main className={styles.page}>
+    <div className={styles.page}>
       <title>{`Your repertoire — ${SITE_NAME}`}</title>
       <link rel="canonical" href={buildSiteUrl('/repertoire')} />
       {/* Personal, device-local and thin — not a page worth indexing. */}
@@ -102,7 +102,7 @@ const RepertoirePage: React.FC = () => {
       )}
 
       {toast && <Toast message={toast.message} onUndo={toast.onUndo} />}
-    </main>
+    </div>
   );
 };
 

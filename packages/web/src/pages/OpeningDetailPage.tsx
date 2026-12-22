@@ -35,6 +35,7 @@ import { useExplorerQuery, useExplorerResult, type PageBands } from '../hooks/us
 import { useIsMobile } from '../hooks/useMediaQuery';
 import { useMyLevel } from '../hooks/useMyLevel';
 import { recordRecentOpening } from '../lib/recentOpenings';
+import { fetchOpeningPage } from '../lib/openingPage';
 import { prerenderFor } from '../lib/prerender';
 import type { BandId } from '../lib/lichessExplorer';
 import { StarButton } from '../components/shared/StarButton';
@@ -102,10 +103,6 @@ type Opening = ChessOpening & {
   // Another page has this name; the title names the line (see buildOpeningTitle).
   shares_name?: boolean;
 };
-
-// Aggregate endpoint: opening + stats + videos + courses + tree in one
-// serverless invocation (was a 5-call fan-out across 4 functions).
-const PAGE_BY_FEN = '/api/openings/page/';
 
 interface PopularityStats {
   games_analyzed?: number;
@@ -329,7 +326,7 @@ const OpeningDetailPage: React.FC = () => {
         setTreeLoading(true);
         setLoadFailure(null);
 
-        const response = await fetch(`${PAGE_BY_FEN}${encodeURIComponent(fenString)}`);
+        const response = await fetchOpeningPage(fenString);
 
         // Only the API's own 404 means the position does not exist. A timeout,
         // a 5xx or a crawler's renderer declining the request is a failed load,

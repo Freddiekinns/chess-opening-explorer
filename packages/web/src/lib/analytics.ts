@@ -46,6 +46,19 @@ export function getAnonId(): string {
   }
 }
 
+/** The SDK is nearly as large as React, and asked for on mount it shared a
+ *  phone's connection with the page's own first content. Events wait in the
+ *  promise until the page has loaded and gone quiet. */
+async function pageSettled(): Promise<void> {
+  if (document.readyState !== 'complete') {
+    await new Promise((resolve) => window.addEventListener('load', resolve, { once: true }));
+  }
+  // Safari has no requestIdleCallback.
+  if (typeof requestIdleCallback === 'function') {
+    await new Promise((resolve) => requestIdleCallback(resolve, { timeout: 2000 }));
+  }
+}
+
 // `?username=` on /analyse and on its links to openings is a player's Lichess or
 // Chess.com name. Only that parameter goes: the rest say where a visit came from.
 function withoutUsername(text: string): string {
@@ -78,7 +91,8 @@ function loadPostHog(): Promise<PostHog | null> {
     client =
       typeof location === 'undefined' || location.hostname !== PRODUCTION_HOST
         ? Promise.resolve(null)
-        : import('posthog-js/dist/module.slim')
+        : pageSettled()
+            .then(() => import('posthog-js/dist/module.slim'))
             .then(({ default: posthog }) => {
               posthog.init(POSTHOG_KEY, {
                 api_host: POSTHOG_HOST,

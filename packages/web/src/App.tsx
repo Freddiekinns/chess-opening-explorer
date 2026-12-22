@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react';
+import { Suspense, useEffect } from 'react';
 import type { ReactElement } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { STATIC_ROUTES, type StaticRoute } from './lib/siteConfig';
@@ -10,14 +10,7 @@ import { Footer } from './components/layout/Footer';
 import { AppErrorBoundary } from './components/shared/AppErrorBoundary';
 import { trackEvent } from './lib/analytics';
 import { isExplorerStep } from './lib/openingBook';
-
-// Route-level code splitting: each page loads on demand, so the landing
-// bundle no longer carries the Analyse page or the detail page's chess stack
-// (chess.js + react-chessboard live in their own chunk — see vite.config).
-const LandingPage = lazy(() => import('./pages/LandingPage'));
-const AnalyseGamesPage = lazy(() => import('./pages/AnalyseGamesPage'));
-const OpeningDetailPage = lazy(() => import('./pages/OpeningDetailPage'));
-const RepertoirePage = lazy(() => import('./pages/RepertoirePage'));
+import { AnalyseGamesPage, LandingPage, OpeningDetailPage, RepertoirePage } from './pages';
 
 /** SPA navigation keeps the previous page's scroll offset — reset to the top
  *  whenever the route changes so every page opens at its heading. */

@@ -185,6 +185,13 @@ putting them back. The moving parts are `middleware.ts` (repo root),
   plus the two nearest, and slot `[12]` tells the middleware to draw an ellipsis
   rather than imply the trail is whole.
 
+- **The middleware also names each page's downloads.** index.html ships with the
+  landing page's `data-route-preload` links, and `swapRoutePreloads`
+  (`lib/routePreloads.ts`) replaces them with the requested route's, adding the
+  API URL on an opening. That is why `/repertoire` is rewritten too. A page
+  served without the swap still works; it downloads the landing page's files as
+  well. `packages/web/AGENTS.md`, under First load, has the rest.
+
 - **Host-based redirects belong in `vercel.json`, not `middleware.ts`.**
   Vercel's edge resolves host-level redirects (www↔apex, custom domains)
   _before_ middleware runs, so any `if (url.host === …)` branch in middleware is

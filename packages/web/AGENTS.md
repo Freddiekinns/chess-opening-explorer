@@ -213,6 +213,24 @@ a missing event is not yet a lost one — check the browser's requests to
 test-user filter, keyed on Device ID (= `openingbook:anon-id` in localStorage);
 add a new test browser's id there.
 
+### Browser crashes
+
+`lib/errorReporting.ts` sends `client_error` through `trackEvent`: `error_name`,
+`message`, `route` (the pattern, `/opening/:fen`), and `source` — `boundary`
+(`AppErrorBoundary`, round the routes in `App.tsx`), `window` or `promise` (the
+listeners `main.tsx` installs before the first render). One report per distinct
+crash, five per page load. Aborts, extension errors and error events with no
+error object ("Script error.", ResizeObserver notices) are dropped.
+
+**Messages are scrubbed before sending**: URLs, query strings, emails and quoted
+text go, because a message can quote what a visitor typed. An error we throw
+ourselves must not put user text in its message unquoted. The event also
+replaces `$current_url` with one that has no query string, since `/analyse`
+takes a `?username=`.
+
+A crash in the top bar or footer is outside the boundary: it still blanks the
+page, but React hands it to `window`, so it is reported.
+
 ## E2E specs
 
 `tests/e2e/` (Playwright) runs in CI as **Test E2E**. Every `/api` call is

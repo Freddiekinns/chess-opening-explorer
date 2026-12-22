@@ -14,6 +14,7 @@ visit, 50 at a time, and records each review so nothing is done twice (#208).
 | `data/content-review/batches/<date>.json`                     | The ranked pages picked for a review, with each page's verdict     |
 | `tools/content-review/ledger.js`                              | Hashing, the due rule, ranking, the move check                     |
 | `export-views.js`, `queue.js`, `sheet.js`, `record.js` (here) | The steps below                                                    |
+| `sourced-queue.js` (here)                                     | The queue for the sourced pass                                     |
 
 A page is **due** when it has no ledger entry, when its description or plans
 changed after the review (`contentHash` no longer matches), or when the review
@@ -94,6 +95,26 @@ Monthly, or whenever enough new pages have been visited.
 
 5. **Commit the batch in one commit**: the views export, the batch file, the
    ledger and the ECO fixes together, with the owner approving the fixes first.
+
+## Sourced pass
+
+The passes above check the text against the board and the reviewer's own
+knowledge. The sourced pass (#259) checks each substantive claim against a
+reference, for the 200 most-played positions first:
+
+    node tools/content-review/sourced-queue.js --batch 20 --write data/content-review/batches/sourced-<date>.json
+
+Review, fix and record it as any other batch. Put the source URLs in each page's
+`notes`, on `ok` pages too. The batch carries `"pass": "sourced"`, which
+`record.js` copies to the ledger; an entry with no `pass` had the memory pass. A
+page leaves the queue once sourced, and returns if its text changes or the
+review goes stale. `--top` is the scope, so finished pages are not replaced by
+rarer ones.
+
+Start from the style brief, which is already sourced. Fetch articles one at a
+time: Wikimedia's API answers 429 after a couple of dozen quick requests. The
+first batch's errors were mostly plans true of one variation and given for the
+whole opening (a minority attack in "many lines" of the Queen's Gambit).
 
 ## Plan reference check
 
@@ -177,8 +198,9 @@ conflict. So:
 
 ## History
 
-| Batch      | Views since | Pages | Fixed | Notes                              |
-| ---------- | ----------- | ----- | ----- | ---------------------------------- |
-| 2026-11-01 | 2026-09-24  | 50    | 17    | 142 paths, 132 pages; 76 still due |
-| 2026-11-02 | 2026-09-24  | 50    | 18    | 147 paths, 137 pages; 31 still due |
-| 2026-12-02 | 2026-09-24  | 50    | 18    | 318 paths; 99 still due            |
+| Batch      | Views since | Pages | Fixed | Notes                                    |
+| ---------- | ----------- | ----- | ----- | ---------------------------------------- |
+| 2026-11-01 | 2026-09-24  | 50    | 17    | 142 paths, 132 pages; 76 still due       |
+| 2026-11-02 | 2026-09-24  | 50    | 18    | 147 paths, 137 pages; 31 still due       |
+| 2026-12-02 | 2026-09-24  | 50    | 18    | 318 paths; 99 still due                  |
+| 2026-12-22 | sourced     | 20    | 7     | Top 20 by games; 180 of the top 200 left |

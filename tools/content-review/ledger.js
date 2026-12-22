@@ -15,6 +15,8 @@ const REPO = path.join(__dirname, '../..');
 const LEDGER = path.join(REPO, 'data/content-review/ledger.json');
 const STALE_MONTHS = 12;
 const VERDICTS = ['ok', 'fixed', 'needs-research'];
+// How a page was checked. An entry with no `pass` had the memory pass.
+const PASSES = ['memory', 'sourced'];
 
 function contentHash(record) {
   const a = record.analysis_json || {};
@@ -70,14 +72,35 @@ function buildQueue({ pages, ledger, records, today, top }) {
   return { queue: queue.slice(0, top), unmatched };
 }
 
+// The most-played pages whose current text hasn't had the sourced pass (#259).
+// `top` cuts by popularity before the filter: it is the scope, not a batch size.
+function buildSourcedQueue({ stats, ledger, records, today, top }) {
+  return Object.entries(records)
+    .map(([fen, r]) => ({
+      fen,
+      name: r.name,
+      eco: r.eco,
+      games: stats[fen]?.games_analyzed || 0,
+      reason:
+        ledger[fen]?.pass === 'sourced'
+          ? dueReason(ledger[fen], contentHash(r), today)
+          : 'unsourced',
+    }))
+    .sort((a, b) => b.games - a.games || a.name.localeCompare(b.name))
+    .slice(0, top)
+    .filter((q) => q.reason);
+}
+
 function recordReviews(ledger, reviews, records, today) {
   const out = { ...ledger };
-  for (const { fen, verdict, notes = '' } of reviews) {
+  for (const { fen, verdict, notes = '', pass = 'memory' } of reviews) {
     if (verdict == null) continue;
     if (!VERDICTS.includes(verdict)) throw new Error(`${fen}: verdict must be one of ${VERDICTS}`);
     if (verdict !== 'ok' && !notes) throw new Error(`${fen}: a ${verdict} verdict needs notes`);
+    if (!PASSES.includes(pass)) throw new Error(`${fen}: pass must be one of ${PASSES}`);
     if (!records[fen]) throw new Error(`${fen}: no ECO record`);
     out[fen] = { reviewedAt: today, verdict, contentHash: contentHash(records[fen]), notes };
+    if (pass !== 'memory') out[fen].pass = pass;
   }
   return out;
 }
@@ -144,6 +167,7 @@ module.exports = {
   fenFromPath,
   dueReason,
   buildQueue,
+  buildSourcedQueue,
   recordReviews,
   checkMoves,
   loadRecords,

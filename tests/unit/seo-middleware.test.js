@@ -613,3 +613,28 @@ describe('SEO middleware — route preloads', () => {
     expect(await res.text()).not.toContain('/api/openings/page/');
   });
 });
+
+describe('SEO middleware — its own requests to the origin', () => {
+  // A preview deployment answers a request without the visitor's cookie with
+  // Vercel's sign-in page, at 200. Served as index.html that is a blank page.
+  it.each([['/repertoire'], ['/analyse'], [openingUrl(AMAR_FEN)], ['/some-random-page']])(
+    '%s sends the visitor’s cookie with each one',
+    async (pathname) => {
+      await middleware(
+        new Request(`https://openingbook.xyz${pathname}`, { headers: { cookie: 'a=1' } })
+      );
+      const calls = global.fetch.mock.calls;
+      expect(calls.length).toBeGreaterThan(0);
+      calls.forEach(([input, init]) =>
+        expect(new Request(input, init).headers.get('cookie')).toBe('a=1')
+      );
+    }
+  );
+
+  it('hands on a failed page instead of serving it at 200', async () => {
+    global.fetch = jest.fn(async () => new Response('down', { status: 503 }));
+    const res = await get('/repertoire');
+    expect(res.status).toBe(503);
+    expect(res.headers.get('cache-control')).toBeNull();
+  });
+});

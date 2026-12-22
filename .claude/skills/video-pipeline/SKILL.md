@@ -79,6 +79,21 @@ page name can spell an umlaut out ("Saemisch", "Gruenfeld"). Both hid whole
 prefixes from the titles naming them; `namesSpecificVariation` takes the page's
 family and `normalizeForMatch` folds the listed spellings.
 
+## Moving positions between families moves their videos
+
+**A family is a video shelf, not just a label.** A page with no videos of its
+own shows its family's best videos, pooled from every position in the family
+(`family-resource-service.js`). So moving positions into a family also pours
+their videos into its shelf: filing the Danish under `scotch` would have put
+five Danish and Latvian videos in the Scotch top 8. Families come from
+`data/family-overrides.json` by name prefix, **first match wins**. A bare
+`Nimzowitsch` rule above `Nimzowitsch-Larsen` takes the 1.b3 lines with it.
+After any rule change, run `node tools/family-taxonomy/build-family-index.js`
+and commit the rewritten ECO files: the deploy re-resolves anyway, so a skipped
+rebuild leaves dev and tests on the old taxonomy, and
+`family-taxonomy-data.test.js` fails on that drift. Runbook:
+`tools/family-taxonomy/README.md`.
+
 ## A video is an overview or a variation video, once
 
 `applyVideoLevels` sets `videos.level` per run: `variation` when the title names

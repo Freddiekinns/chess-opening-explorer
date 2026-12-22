@@ -93,6 +93,14 @@ Its puzzle lists are the level's first, then the other levels' (nearest first,
 harder before easier), one puzzle per solving move: the client tests on three
 and offers the rest to drill on. So it reads all four puzzle files (~2.6 MB).
 
+**Style tags come from `api/data/style-tags.json`, not `analysis_json`.** The
+old LLM fields (`style_tags`, `complexity`, `tactical_tags`…) are still in
+every ECO record and are wrong in ways that were measured (61% "Advanced",
+"defensive" on 99% of openings). Read tags through
+`services/style-tags-service.js`; pages receive them as `style_profile`.
+`tools/style-tags/export.js` writes the file, and a position it leaves out (a
+hub such as 1.e4, or a variation not yet classified) shows no tags.
+
 ## Coverage
 
 `npm run test:coverage` counts every file under `packages/api/` except the

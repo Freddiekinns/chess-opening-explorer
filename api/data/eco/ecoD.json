@@ -11624,7 +11624,7 @@
     "name": "Torre Attack: 3...e6 4.e3 c5",
     "scid": "D03i",
     "analysis_json": {
-      "description": "The Torre Attack is a solid, system-based opening where White develops methodically, aiming for a slight but persistent pressure, often culminating in a kingside attack. It leads to a strategically rich game that bypasses sharp, mainstream theory, making it ideal for positional players who enjoy building up their position and understanding key plans rather than memorizing complex variations.",
+      "description": "The Torre Attack is a solid, system-based opening where White develops methodically, aiming for a slight but persistent pressure, often culminating in a kingside attack. It leads to a strategically rich game that bypasses sharp, mainstream theory, making it ideal for positional players who enjoy building up their position and understanding key plans rather than memorising complex variations.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -11669,9 +11669,9 @@
       ],
       "common_plans": [
         "White: Prepare the e3-e4 pawn break, often preceded by c3 and Bd3, to challenge Black's central control.",
-        "White: Initiate a kingside attack with moves like h4, Ne5, and maneuvering the queen to the kingside.",
-        "Black: Challenge White's center with ...cxd4, opening the c-file for the rook and creating a potential minority attack on the queenside.",
-        "Black: Solve the problem of the light-squared bishop with a fianchetto (...b6 and ...Bb7) or by breaking in the center to create space."
+        "White: Initiate a kingside attack with moves like h4, Ne5, and manoeuvring the queen to the kingside.",
+        "Black: Challenge White's centre with ...cxd4, opening the c-file for the rook and creating a potential minority attack on the queenside.",
+        "Black: Solve the problem of the light-squared bishop with a fianchetto (...b6 and ...Bb7) or by breaking in the centre to create space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:01:50.604Z"
@@ -22487,7 +22487,7 @@
     "name": "Slav: Winawer Countergambit, 4.cxd5 cxd5 5.dxe5",
     "scid": "D10k",
     "analysis_json": {
-      "description": "The Winawer Countergambit is a sharp and ambitious response to the Slav, where Black immediately challenges White's central control with a pawn sacrifice. This opening steers the game into dynamic, tactical waters, creating an unbalanced position where Black seeks to use superior development and initiative as compensation for the pawn. It is ideal for aggressive players who are comfortable with risk and enjoy complex, double-edged battles from the outset.",
+      "description": "The Winawer Countergambit opens the centre on the third move. After 5.dxe5 Black plays 5...d4 to drive the c3-knight away, and following 6.Ne4 Qa5+ Black usually wins the e5-pawn back. The result is an open position with a black pawn on d4, which can be a strength or a weakness. It suits active players who like early piece play.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -22529,8 +22529,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "Black: Immediately attack the Nc3 with ...d4, develop pieces rapidly (Nf6, Bg4), and use the open lines to create threats against White's king and center to prove compensation for the pawn.",
-        "White: Consolidate the extra pawn, challenge Black's active pieces (e.g., with Ne4 or f3), complete development, and aim to trade pieces to transition into a favorable endgame where the material advantage will be decisive."
+        "Black: Attack the knight with 5...d4, then use ...Qa5+ and ...Qxe5 to regain the pawn. Support the d4-pawn with ...Nc6 and develop quickly.",
+        "White: Use the time Black spends on queen moves to develop with Nf3 and g3, and put pressure on the advanced d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:30:25.826Z"
@@ -134153,7 +134153,7 @@
       "icsbot": "Lilienthal Variation, Semi-Slav "
     },
     "analysis_json": {
-      "description": "The Botvinnik Variation of the Semi-Slav is one of the sharpest and most theoretically demanding openings in all of chess. White sacrifices a knight to shatter Black's kingside, launching a ferocious attack at the cost of material. This opening leads to wildly complex, double-edged positions where precise calculation is paramount, making it a perfect choice for aggressive, tactical players who are deeply prepared and thrive in chaos.",
+      "description": "The Botvinnik Variation is one of the sharpest openings in chess. White gave up a knight on g5 for two pawns, but the pinned f6-knight can't escape, so White wins the piece back with exf6. Black gets a queenside pawn majority, the b7-bishop's diagonal and queenside castling in return. It suits well-prepared players who enjoy complicated positions.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -134198,10 +134198,10 @@
         "Passed Pawn Power"
       ],
       "common_plans": [
-        "White aims to use the open h-file and active pieces to launch a decisive attack against the exposed Black king, often involving rook lifts and further pawn storms.",
-        "Black's primary plan is to survive the initial attack, consolidate the kingside, and then leverage the powerful passed c-pawn as a decisive weapon in the middlegame and endgame.",
-        "White seeks to restrain Black's queenside counterplay, particularly the c-pawn, while methodically building pressure on the kingside.",
-        "Black often tries to exchange pieces to relieve the pressure on the king and simplify into a favorable endgame where the extra material and passed pawn can shine."
+        "White aims to take on f6, where the pawn cramps Black, then play g3 and Bg2 to oppose Black's bishop on the long diagonal and castle kingside.",
+        "Black's primary plan is to develop with ...Bb7 and ...Qb6, castle queenside, and use the c- and b-pawns to attack on the queenside and in the centre.",
+        "White has a passed h-pawn and tries to undermine Black's queenside with a2-a4 before those pawns start to move.",
+        "Black often plays ...c5 to open the b7-bishop's diagonal and attack the d4-pawn, relying on activity rather than material."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:19:30.462Z"

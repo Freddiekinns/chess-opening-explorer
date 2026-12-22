@@ -13908,7 +13908,7 @@
     "name": "French: Tarrasch, Open, 4.exd5 exd5 5.Bb5+ Nc6",
     "scid": "C08b",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch leads to open, classical positions, a stark contrast to the typically closed nature of the French Defense. White's 5.Bb5+ aims to disrupt Black's coordination, while Black's solid 5...Nc6 challenges for central control, often leading to a symmetrical pawn structure. The game becomes a rich strategic and tactical struggle, frequently revolving around control of the d-file and the potential creation of an Isolated Queen's Pawn, making it ideal for players who appreciate clear plans and active piece play.",
+      "description": "This line of the French Tarrasch opens the centre early, unlike the closed positions the French is known for. The e-file is open, and White can take on c5 at any time to leave Black with an isolated d-pawn. White then blockades it on d4, while Black relies on free development and active pieces. It suits players who enjoy clear plans and active piece play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -13948,10 +13948,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Complete development, control the d4-square, and either pressure a symmetrical center or blockade and attack a potential Black Isolated Queen's Pawn.",
-        "Black: Develop harmoniously, challenge for the d-file, and use the dynamic potential of the open position, often embracing an IQP for active piece play.",
-        "White: Exchange on c5 (dxc5) to create an IQP for Black, then aim to control the d4 square and transition to a favorable endgame.",
-        "Black: After ...dxc5, use the active pieces and central space granted by the IQP to generate a middlegame attack against the White king."
+        "White: Develop with Ngf3 and O-O, take on c5, and use Nb3 to hit the c5-bishop and take control of the d4-square in front of the isolated pawn.",
+        "Black: Develop with ...Bd6, ...Nge7 and ...O-O, accept the isolated pawn if White takes on c5, and use the open e-file for the rooks.",
+        "White: Exchange minor pieces once Black has the isolated d-pawn, since it becomes harder to defend as the endgame approaches.",
+        "Black: After White takes on c5 and the f8-bishop recaptures, use the active bishops and the space the d5-pawn gives to create play against the white king before the pieces come off."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:47:51.594Z"
@@ -23073,7 +23073,7 @@
     "name": "French: Classical, Steinitz, 7...O-O",
     "scid": "C14j",
     "analysis_json": {
-      "description": "The Classical Steinitz is a highly strategic and robust system against the French Defense. White establishes a firm space advantage with the e5-f4 pawn setup, aiming for a long-term kingside attack, while Black creates a solid, resilient structure focused on the critical ...c5 counter-break. This opening leads to a complex, maneuvering game, ideal for strategic players who excel at long-term planning and understanding pawn structure dynamics.",
+      "description": "The Classical Steinitz is a highly strategic and robust system against the French Defence. White establishes a firm space advantage with the e5-f4 pawn setup, aiming for a long-term kingside attack, while Black creates a solid, resilient structure focused on the critical ...c5 counter-break. This opening leads to a complex, manoeuvring game, ideal for strategic players who excel at long-term planning and understanding pawn structure dynamics.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -23114,8 +23114,8 @@
       ],
       "common_plans": [
         "White: Develop with Nf3, Qd2, and prepare a kingside attack, often involving O-O-O and a pawn storm.",
-        "Black: Prepare and execute the ...c5 pawn break to undermine White's center and create queenside counterplay.",
-        "Black: Maneuver the knight from d7 to a more active square, often via b8 to c6.",
+        "Black: Prepare and execute the ...c5 pawn break to undermine White's centre and create queenside counterplay.",
+        "Black: Develop with ...Nc6 to add pressure on d4, and break with ...f6 to open the f-file and attack the front of White's pawn chain.",
         "White: Restrict Black's pieces and use the space advantage to slowly build pressure across the board."
       ],
       "version": "1.0",
@@ -26586,7 +26586,7 @@
     "name": "French: Winawer, Advance, 4...Ne7 5.Bd2",
     "scid": "C16k",
     "analysis_json": {
-      "description": "A less common but solid reply to the Winawer, 5.Bd2 aims to avoid the doubled pawns that characterize the main lines, steering the game into more positional and strategic channels. White maintains a space advantage and a sound pawn structure, while Black proceeds with the typical French plan of challenging the center via the ...c5 pawn break. This line is perfect for players who enjoy a complex maneuvering game where understanding pawn structures and long-term plans is more critical than sharp, immediate tactics.",
+      "description": "With 5.Bd2 White breaks the pin and makes sure that ...Bxc3 can be answered with Bxc3, keeping the queenside pawns intact. It also prepares Nb5, which offers a trade of dark-squared bishops and eyes the d6-square. Black plays the usual French break ...c5 against the d4-pawn. This line suits players who want a Winawer with less theory than the main lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -26628,8 +26628,8 @@
         "Restricting Black's light-squared bishop"
       ],
       "common_plans": [
-        "White: Support the d4 and e5 pawns, often with f4. Develop pieces to control key squares and prepare a kingside attack. Prevent or control Black's ...c5 break.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center. Maneuver the knight from e7 to f5 to pressure d4. Attack the base of White's pawn chain (d4)."
+        "White: Meet ...c5 with Nb5, trading dark-squared bishops and aiming a knight at the d6-square. Support the centre with Nf3 and Bd3, and look for chances on the kingside.",
+        "Black: Play ...c5 to attack the d4-pawn, the base of White's chain, then add pressure with ...Nbc6 and ...Nf5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:15:47.056Z"
@@ -27999,7 +27999,7 @@
     "name": "French: Winawer, Swiss, 6.b4",
     "scid": "C17n",
     "analysis_json": {
-      "description": "This is a highly aggressive and tactical variation of the Winawer French, often called the 'Swiss Gambit'. White's 6.b4 immediately challenges Black's setup, sacrificing a pawn to gain space and initiative on the queenside. The resulting positions are incredibly sharp and double-edged, suiting players who thrive on complex calculations and are not afraid to take risks to seize the initiative.",
+      "description": "White answers 5...Ba5 with 6.b4, offering a pawn to open lines and bring the knight to b5. Black's most common reply is 6...cxd4, when 7.Nb5 Bc7 leaves Black a pawn up in the centre while White has active pieces and dark-square chances. Taking with 6...cxb4 is also met by 7.Nb5, heading for d6. It suits players who enjoy sharp, well-analysed play.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -28041,8 +28041,8 @@
         "Fighting for Tempo"
       ],
       "common_plans": [
-        "White: After 6...cxb4, play Nb5 to attack d6. Develop quickly, aiming to exploit the space advantage and open lines on the queenside to fuel an attack.",
-        "Black: Accept the gambit with 6...cxb4. Develop pieces to counterattack White's overextended queenside, often targeting the weak c3-knight and the d4-pawn."
+        "White: Play Nb5 to eye the d6-square, support e5 with f4 or Nf3, and use quick development to make up for the pawn.",
+        "Black: Take with 6...cxd4 and meet the knight's jump to b5 with ...Bc7, attacking the e5-pawn. Then develop with ...Ne7 and ...Nbc6 and hold on to the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:22:26.359Z"
@@ -42775,7 +42775,7 @@
     "name": "Vienna: Smyslov, 3...Bc5 4.Bg2 O-O",
     "scid": "C26g",
     "analysis_json": {
-      "description": "The Smyslov Variation of the Vienna is a quiet and strategic system where White forgoes immediate confrontation in favor of a solid fianchetto setup. The game revolves around long-term positional maneuvering, with White's fianchettoed bishop aiming to control the long diagonal and the critical d5-square. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outplaying their opponents in a subtle, controlled manner.",
+      "description": "The Smyslov Variation of the Vienna is a quiet and strategic system where White forgoes immediate confrontation in favour of a solid fianchetto setup. The game revolves around long-term positional manoeuvring, with White's fianchettoed bishop aiming to control the long diagonal and the critical d5-square. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outplaying their opponents in a subtle, controlled manner.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -42815,8 +42815,8 @@
         "Solid Development"
       ],
       "common_plans": [
-        "White: Play d3, Nge2, and prepare a potential f4-break or simply improve piece placement.",
-        "Black: Solidify with ...d6, challenge for the center with a timely ...d5, and develop the queenside."
+        "White: Play d3 and Nge2, castle, and prepare the f2-f4 break. Na4 can also trade a knight for the bishop on c5.",
+        "Black: Support the e5-pawn with ...d6 and ...Nc6, and give the c5-bishop a retreat on a7 with ...a6. The more active choice is ...c6 followed by ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:31:55.121Z"
@@ -47399,10 +47399,10 @@
         "Bishop Pair Potential"
       ],
       "common_plans": [
-        "White: Solidify the e4-d4 center, complete development, and use the space advantage to launch a kingside attack or squeeze Black positionally.",
-        "Black: Undermine White's center (often with ...exd4 followed by challenging d4), complete development quickly, and exploit potential weaknesses around White's king created by the f4-pawn advance.",
-        "White: Control the d4 square, often placing a knight on c3 and a bishop on e3 to support the center.",
-        "Black: Maintain the active Bc5, pressure the e4 pawn, and seek counterplay on the queenside or in the center."
+        "White: Solidify the e4-d4 centre, complete development, and use the space advantage to launch a kingside attack or squeeze Black positionally.",
+        "Black: Undermine White's centre (often with ...exd4 followed by challenging d4), complete development quickly, and exploit potential weaknesses around White's king created by the f4-pawn advance.",
+        "White: Control the d4 square, often placing a knight on c3 and a bishop on e3 to support the centre.",
+        "Black: Exchange on d4 first, then drop the bishop back to b6, where it presses on the d4-pawn, or give a check on b4. White's e4-pawn also needs watching."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:55:51.891Z"
@@ -52777,7 +52777,7 @@
       "icsbot": "Bogoljubov; Jaenisch Variation, KGA "
     },
     "analysis_json": {
-      "description": "The Bogoljubow Defense is a solid and ambitious response to the Bishop's Gambit, aiming to seize the initiative by challenging White's central control. By preparing the ...d5 pawn break, Black steers the game away from pure tactical chaos and into a more strategic battle, focusing on pawn structure and piece activity. This opening is excellent for players who want to meet aggression with sound, principled counter-play rather than simply defending.",
+      "description": "The Bogoljubow Defence is a solid and ambitious response to the Bishop's Gambit, aiming to seize the initiative by challenging White's central control. By preparing the ...d5 pawn break, Black steers the game away from pure tactical chaos and into a more strategic battle, focusing on pawn structure and piece activity. This opening is excellent for players who want to meet aggression with sound, principled counter-play rather than simply defending.",
       "style_tags": [
         "Strategic",
         "Counter-attacking",
@@ -52817,10 +52817,10 @@
         "Neutralizing the Initiative"
       ],
       "common_plans": [
-        "For White: Play d4 to secure the center, complete development with Nf3 and O-O, and use the open f-file to generate a kingside attack.",
-        "For Black: Execute the ...d5 pawn break to challenge White's center, often leading to exchanges that ease the pressure.",
-        "For Black: Develop pieces harmoniously to support the center, neutralize White's bishop on c4, and create counter-chances.",
-        "For White: Prevent or undermine Black's ...d5 plan, for instance with d3 followed by a timely d4, while maintaining pressure on f7."
+        "For White: Play d4 to secure the centre, complete development with Nf3 and O-O, and use the open f-file to generate a kingside attack.",
+        "For Black: Execute the ...d5 pawn break to challenge White's centre, often leading to exchanges that ease the pressure.",
+        "For Black: After ...d5 and the exchange on d5, develop with ...Bd6, which protects the f4-pawn, or with ...Bb4, which pins the c3-knight once White has moved the d-pawn, and castle quickly.",
+        "For White: Retreat first with 5.Bb3, so that 5...d5 6.exd5 cxd5 can be met by 7.d4, planning to win back the f4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:22:41.533Z"
@@ -55907,8 +55907,8 @@
         "Opening Files"
       ],
       "common_plans": [
-        "White's Plan: Break open the kingside with hxg5, followed by Nc3 and O-O. Use the open h-file and active pieces (Qd2, Rg1) to create decisive threats against the black king.",
-        "Black's Plan: Solidify the kingside pawn chain, complete development with moves like ...Nf6 and ...c6, and prepare to counterattack. If White opens the h-file, Black will try to use it for their own rook.",
+        "White's Plan: Develop with Nc3 and Qd3, prepare to castle queenside, and open the h-file with hxg5 when the pieces are ready.",
+        "Black's Plan: Keep the kingside pawns together, develop with ...Nc6, and use ...g4 to drive the f3-knight away and weaken White's hold on d4.",
         "White's Plan: Prevent Black from consolidating by creating immediate tactical problems, often involving further sacrifices to expose the king.",
         "Black's Plan: Survive the initial onslaught, trade pieces to lessen the attacking pressure, and aim to convert the extra pawn in the endgame."
       ],
@@ -57919,7 +57919,7 @@
       "icsbot": "Ghulam-Kassim Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Ghulam-Kassim Gambit is a hyper-aggressive and speculative line in the King's Gambit where White sacrifices a knight to blast open the center and launch a ferocious attack. White obtains a massive lead in development and powerful open lines at the cost of a piece, leading to a chaotic, do-or-die battle. This opening is perfect for fearless, tactical players who revel in complications and enjoy playing for a swift checkmate, forcing Black to defend with extreme precision from the outset.",
+      "description": "The Ghulam-Kassim Gambit is a hyper-aggressive and speculative line in the King's Gambit where White sacrifices a knight to blast open the centre and launch a ferocious attack. White obtains a massive lead in development and powerful open lines at the cost of a piece, leading to a chaotic, do-or-die battle. This opening is perfect for fearless, tactical players who revel in complications and enjoy playing for a swift checkmate, forcing Black to defend with extreme precision from the outset.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -57965,10 +57965,10 @@
         "Consolidation"
       ],
       "common_plans": [
-        "White aims for rapid development (Nc3, Be3, 0-0-0) to fuel the attack on the f-file and against the exposed black king.",
+        "White aims to castle kingside and take on f4, so that the queen and the f1-rook attack f7 together with the c4-bishop.",
         "White seeks to prevent Black from consolidating by constantly creating tactical threats and maintaining the initiative.",
-        "Black's primary plan is to survive the initial onslaught by developing defensively (...Nf6, ...d5, ...Bg7), challenging the center, and protecting the king.",
-        "Black tries to simplify the position by trading pieces, especially the queens, to reach a favorable endgame where the material advantage will be decisive."
+        "Black's best resource is ...d5, giving back a pawn to block the c4-bishop and free the c8-bishop. Developing with ...Nc6 and ...Qe7 is also sound.",
+        "Black tries to simplify the position by trading pieces, especially the queens, to reach a favourable endgame where the material advantage will be decisive."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:13:59.038Z"
@@ -59972,7 +59972,7 @@
       "icsbot": "Mayet Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Mayet Gambit is a strategic and sophisticated approach to the King's Gambit Accepted. White builds a powerful pawn center with d4 and c3 to compensate for the gambited pawn, aiming for long-term pressure rather than an immediate, all-out attack. This opening leads to a complex, strategic battle where White's central control and initiative are pitted against Black's solid structure and extra pawn, appealing to players who enjoy dynamic positions with a strong positional foundation.",
+      "description": "The Mayet Gambit is a strategic and sophisticated approach to the King's Gambit Accepted. White builds a powerful pawn centre with d4 and c3 to compensate for the gambited pawn, aiming for long-term pressure rather than an immediate, all-out attack. This opening leads to a complex, strategic battle where White's central control and initiative are pitted against Black's solid structure and extra pawn, appealing to players who enjoy dynamic positions with a strong positional foundation.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -60013,10 +60013,10 @@
         "Controlling the f-file"
       ],
       "common_plans": [
-        "White aims to execute the d4-d5 pawn break to open the center and attack Black's king.",
+        "White castles and presses on f7 with Qb3 and the c4-bishop, aiming to break up Black's kingside pawns with g2-g3 and win back the f4-pawn.",
         "White often prepares a kingside attack with h2-h4 to challenge Black's g5-pawn.",
-        "Black seeks to consolidate, often with ...Nc6 and ...h6, neutralize White's initiative, and leverage the extra pawn in the middlegame or endgame.",
-        "Black uses the powerful g7-bishop to control key diagonals and counter-attack in the center."
+        "Black seeks to consolidate, often with ...Nc6 and ...h6, neutralise White's initiative, and leverage the extra pawn in the middlegame or endgame.",
+        "Black uses the powerful g7-bishop to control key diagonals and counter-attack in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:22:46.925Z"
@@ -61095,7 +61095,7 @@
       "icsbot": "Berlin Defense, KGA "
     },
     "analysis_json": {
-      "description": "The Kieseritzky Gambit's Berlin Defense is one of the most volatile and theoretically complex battlegrounds in chess, epitomizing a 'gloves-off' approach from both sides. This opening leads to a razor-sharp, double-edged tactical melee where both kings are often exposed, and the initiative is worth more than material. It is the perfect choice for fearless, calculating players who revel in chaos and are willing to walk a tightrope between victory and disaster.",
+      "description": "The Kieseritzky Gambit's Berlin Defence is one of the most volatile and theoretically complex battlegrounds in chess, epitomising a 'gloves-off' approach from both sides. This opening leads to a razor-sharp, double-edged tactical melee where both kings are often exposed, and the initiative is worth more than material. It is the perfect choice for fearless, calculating players who revel in chaos and are willing to walk a tightrope between victory and disaster.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -61139,9 +61139,9 @@
         "The Initiative"
       ],
       "common_plans": [
-        "White aims to play d4 to open the center, develop the light-squared bishop, and often castles queenside to launch a counterattack using the h-file.",
-        "Black focuses on rapid development, challenging the e5-knight, and launching a direct assault on the white king, often by playing ...d5 and developing the f8-bishop.",
-        "Both sides must calculate precisely to navigate the tactical storm, as a single misstep can be fatal.",
+        "White usually plays 6.Bc4 to attack f7, followed by d4 and Bxf4. The f-file can become a strong attacking route after castling kingside.",
+        "Black answers 6.Bc4 with ...d5, giving a pawn back to block the bishop, then develops with ...Bg7 or ...Bd6 and protects the f4-pawn with ...Nh5.",
+        "White can also regain a pawn with 6.Nxg4. After 6...Nxe4 Black is still a pawn ahead, but both kings are short of cover.",
         "White often tries to prove that Black's pawn advances have created permanent weaknesses to be exploited if the initial attack is weathered."
       ],
       "version": "1.0",
@@ -62742,7 +62742,7 @@
       "icsbot": "Wasp Variation "
     },
     "analysis_json": {
-      "description": "The Wasp Variation is a hyper-aggressive and speculative line within the Elephant Gambit, characterized by Black's audacious 4...Qg5. This move immediately creates threats against g2 and the e5-knight, aiming for a chaotic, double-edged battle. It is designed for tactical players who enjoy sharp complications and are willing to take immense risks, often sacrificing king safety and development for the initiative.",
+      "description": "The Wasp Variation is a hyper-aggressive and speculative line within the Elephant Gambit, characterised by Black's audacious 4...Qg5. This move immediately creates threats against g2 and the e5-knight, aiming for a chaotic, double-edged battle. It is designed for tactical players who enjoy sharp complications and are willing to take immense risks, often sacrificing king safety and development for the initiative.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -62786,7 +62786,7 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "White: Exploit Black's exposed queen and weak f7-pawn (often with Nxf7), complete development rapidly, and convert the material or positional advantage.",
+        "White: Play 5.d4, which protects the knight and uncovers the c1-bishop's attack on the queen. After 5...Qxg2 the check 6.Bxf7+ comes first, and then Rf1 leaves material level, but White has a lead in development and an exposed black king to attack.",
         "Black: Maintain constant threats against White's king and key pieces, disrupt White's coordination, and seek a quick knockout blow before their own structural weaknesses become fatal."
       ],
       "version": "1.0",
@@ -63706,7 +63706,7 @@
       "icsbot": "Bronstein Attack, Latvian "
     },
     "analysis_json": {
-      "description": "The Bronstein Attack is a solid and respected way for White to meet the aggressive Latvian Gambit. By calmly developing, White aims to neutralize Black's early initiative and exploit the long-term structural weaknesses created by the ...f5 push. The resulting positions are sharp and unbalanced, offering a rich tactical battle where Black's active queen is both a major threat and a potential target, making it ideal for players who enjoy navigating complex, double-edged scenarios.",
+      "description": "The Bronstein Attack is a solid and respected way for White to meet the aggressive Latvian Gambit. By calmly developing, White aims to neutralise Black's early initiative and exploit the long-term structural weaknesses created by the ...f5 push. The resulting positions are sharp and unbalanced, offering a rich tactical battle where Black's active queen is both a major threat and a potential target, making it ideal for players who enjoy navigating complex, double-edged scenarios.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -63747,10 +63747,10 @@
         "Central Pawn Struggle"
       ],
       "common_plans": [
-        "White: Complete development with Nc3 and O-O, then challenge Black's central pawn on e4 with the f2-f3 push. Aim to trade Black's active queen or prove it is a liability.",
-        "Black: Develop quickly with ...Nc6 and ...Be7 to support the e4-pawn and prepare castling. Use the active queen to create threats and prevent White from consolidating.",
-        "White: Maneuver the knight from c4 to e3 (via d1 or b2) to control key central squares and prepare an attack.",
-        "Black: Seek to open the f-file for the rook after castling, creating direct threats against White's king position."
+        "White: Castle and play Nc3, which attacks the e4-pawn and prepares Nd5 against the queen and the c7-pawn. Then open the position with f2-f3.",
+        "Black: Retreat the queen to d8 or f7 so that ...Nf6 can protect the e4-pawn, then play ...Be7 and castle.",
+        "White: Bring the knight from c4 to e3, where it controls d5 and f5 and helps to blockade the e4-pawn.",
+        "Black: Castle kingside and use the half-open f-file to press against the f2-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:49:13.569Z"
@@ -92964,7 +92964,7 @@
     "name": "Evans Gambit: Anderssen, 6.Qb3",
     "scid": "C51",
     "analysis_json": {
-      "description": "This variation of the Evans Gambit sees White immediately challenge Black's solid 5...Be7 retreat with the aggressive 6.Qb3. White aims to generate immediate, sharp threats against the f7-square, forcing Black to play with precision to neutralize the initiative. The game becomes a tense struggle where White's dynamic piece play and developmental lead are pitted against Black's extra pawn and more robust structure, suiting tactical players who enjoy fighting for the initiative from the outset.",
+      "description": "This variation of the Evans Gambit sees White immediately challenge Black's solid 5...Be7 retreat with the aggressive 6.Qb3. White aims to generate immediate, sharp threats against the f7-square, forcing Black to play with precision to neutralise the initiative. The game becomes a tense struggle where White's dynamic piece play and developmental lead are pitted against Black's extra pawn and more robust structure, suiting tactical players who enjoy fighting for the initiative from the outset.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -93005,10 +93005,10 @@
         "Central Dominance"
       ],
       "common_plans": [
-        "For White, the primary plan is to play d4, opening the center to unleash the power of the bishop pair and create direct threats against Black's king, especially on the f7-square.",
-        "For Black, the goal is to neutralize White's immediate threats (often with ...Nh6), complete development, and consolidate the extra pawn, aiming to return it at a favorable moment to equalize or gain an advantage.",
+        "For White, the primary plan is to play d4, opening the centre and the c1-bishop's diagonal while the queen and the c4-bishop attack f7.",
+        "For Black, the goal is to protect f7 with ...Nh6 and then play ...Na5, which attacks both the queen and the c4-bishop. Giving the pawn back for easy development is often fine.",
         "White often continues the attack by castling quickly and bringing rooks to the central files to support the pawn breaks and piece pressure.",
-        "Black seeks to challenge White's center with a timely ...d6 or ...d5 pawn push, aiming to trade pieces and transition into a favorable endgame with an extra pawn."
+        "Black seeks to challenge White's centre with a timely ...d6 or ...d5 pawn push, aiming to trade pieces and transition into a favourable endgame with an extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:15:15.845Z"
@@ -106288,7 +106288,7 @@
     "name": "Two Knights: Main Line, 11.d4",
     "scid": "C59j",
     "analysis_json": {
-      "description": "This is the main line of the Two Knights Defense, a sharp and deeply theoretical variation where Black sacrifices a pawn for long-term initiative and central control. White's 11.d4 directly challenges Black's ambitions, leading to a complex, dynamic struggle where Black's piece activity and space advantage are pitted against White's extra pawn. This opening is perfect for aggressive, well-prepared players who thrive on tactical complications and understanding compensation for material.",
+      "description": "This is the main line of the Two Knights Defence, a sharp and deeply theoretical variation where Black sacrifices a pawn for long-term initiative and central control. White's 11.d4 directly challenges Black's ambitions, leading to a complex, dynamic struggle where Black's piece activity and space advantage are pitted against White's extra pawn. This opening is perfect for aggressive, well-prepared players who thrive on tactical complications and understanding compensation for material.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -106331,9 +106331,9 @@
         "Restricting the Opponent"
       ],
       "common_plans": [
-        "White: Challenge and undermine Black's e4-pawn (often with f3), consolidate the extra pawn, complete development, and neutralize Black's initiative before it becomes a decisive attack.",
-        "Black: Use the e4-pawn to cramp White and as a launchpad for an attack, develop pieces rapidly (e.g., ...Qc7, ...O-O), and maintain pressure on White's position, especially targeting the e5-knight and the king.",
-        "White: Trade pieces to simplify the position and reach a favorable endgame where the extra pawn can be decisive.",
+        "White: Challenge and undermine Black's e4-pawn (often with f3), consolidate the extra pawn, complete development, and neutralise Black's initiative before it becomes a decisive attack.",
+        "Black: Either capture en passant with 11...exd3 to open the e-file for a rook, or keep the e4-pawn to cramp White and build up with ...Qc7 and ...O-O against the e5-knight.",
+        "White: Trade pieces to simplify the position and reach a favourable endgame where the extra pawn can be decisive.",
         "Black: Avoid premature exchanges, keep pieces on the board to fuel the attack, and exploit any inaccuracies in White's defensive setup."
       ],
       "version": "1.0",
@@ -158025,8 +158025,8 @@
       ],
       "common_plans": [
         "White: Aims to consolidate with Nc3 and d4, challenging Black's central control and hoping their pawn structure provides long-term advantages.",
-        "Black: Develops rapidly with moves like ...Nxd5, ...Bc5, and ...O-O, putting immediate pressure on White's center and weakened kingside.",
-        "White: May consider castling queenside to move the king away from the danger zone created by the f3-pawn.",
+        "Black: Develops rapidly with moves like ...Nxd5, ...Bc5, and ...O-O, putting immediate pressure on White's centre and weakened kingside.",
+        "White: Develop with Ne2 and d2-d3. While a black bishop on c5 covers the g1-square, White can't castle kingside, so driving it off with a queen's-knight move to a4 can be useful.",
         "Black: Seeks to open lines, especially the e-file and diagonals pointing at White's king, to launch a decisive attack."
       ],
       "version": "1.0",
@@ -171494,7 +171494,7 @@
       "icsbot": "Greco Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Philidor Gambit is a solid and strategic response to the main lines of the King's Gambit Accepted. Black creates a resilient pawn structure on the kingside, aiming to blunt White's initial attacking fury and consolidate the extra pawn for a long-term advantage. This opening leads to a complex strategic battle, contrasting White's quest for initiative against Black's patient defense, making it ideal for players who enjoy weathering a storm and then methodically converting an advantage.",
+      "description": "The Philidor Gambit is a solid and strategic response to the main lines of the King's Gambit Accepted. Black creates a resilient pawn structure on the kingside, aiming to blunt White's initial attacking fury and consolidate the extra pawn for a long-term advantage. This opening leads to a complex strategic battle, contrasting White's quest for initiative against Black's patient defence, making it ideal for players who enjoy weathering a storm and then methodically converting an advantage.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -171538,9 +171538,9 @@
       ],
       "common_plans": [
         "White: Open the f and h-files for a direct attack on the king, often by playing hxg5. Develop pieces rapidly towards the kingside and sometimes castle queenside to support the assault.",
-        "Black: Solidify the kingside, complete development (often with ...Nf6 and ...Nc6), and prepare to castle queenside to move the king to safety. Aim to neutralize White's initiative and then exploit the extra pawn in the middlegame or endgame.",
-        "White: Use the central pawn on d4 to control the center and restrict Black's pieces, aiming to prove compensation for the sacrificed f-pawn through superior activity.",
-        "Black: Challenge White's central control with a timely ...c5 pawn break, opening lines for the queenside pieces and creating counterplay."
+        "Black: Solidify the kingside, complete development (often with ...Nf6 and ...Nc6), and prepare to castle queenside to move the king to safety. Aim to neutralise White's initiative and then exploit the extra pawn in the middlegame or endgame.",
+        "White: Use the central pawn on d4 to control the centre and restrict Black's pieces, aiming to prove compensation for the sacrificed f-pawn through superior activity.",
+        "Black: Push ...g4 to drive the f3-knight away, so that the g7-bishop and a knight on c6 can attack the d4-pawn together."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:38:58.234Z"

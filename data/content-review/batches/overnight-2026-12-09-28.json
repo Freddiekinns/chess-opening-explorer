@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-09",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp3ppp/4pn2/2pp4/3P4/2PBPN2/PP3PPP/RNBQK2R b KQkq - 0 5",
+      "name": "Queen's Pawn Game: Colle System, Traditional Colle",
+      "eco": "D05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Plan 3's ...b5-b4 expansion isn't the standard answer to the Colle; now ...Nc6, ...Bd6, ...O-O with ...cxd4 or ...c4 hitting the d3-bishop. British spellings."
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppp1p/2n3p1/1Bp5/4P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 1 4",
+      "name": "Sicilian: Rossolimo, 3...g6 4.O-O",
+      "eco": "B31",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Plan 4 called the b-file open after Bxc6 (half-open, and only after ...bxc6); now both recaptures with their point. British spellings."
+    },
+    {
+      "fen": "rnbqkbnr/pp1ppppp/2p5/8/2P5/6P1/PP1PPP1P/RNBQKBNR b KQkq - 0 2",
+      "name": "English: Caro-Kann Defence",
+      "eco": "A11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "Castling written 0-0; British spellings; rest checked and kept."
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/8/2pP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Queen's Gambit Accepted: Normal Variation",
+      "eco": "D25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Plan 1 was generic; now Bxc4, O-O and either e3-e4 or an isolated d-pawn after ...c5 and ...cxd4. British spellings."
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PP1B2/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 6",
+      "name": "King's Indian: 4.Nf3 d6 5.Bf4 d6 6.e3",
+      "eco": "E61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "substantive",
+      "notes": "Overview called the f4-bishop light-squared; Plan 2's ...Qe7 replaced with the real ...Nbd7 and ...Nh5 ideas. British spellings."
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/8/2pp4/8/6P1/PPPPPPBP/RNBQK1NR w KQkq - 0 3",
+      "name": "Hungarian Opening: Reversed Modern Defense",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only; rest checked and kept."
+    },
+    {
+      "fen": "rnbqkbnr/pp1p1ppp/4p3/2p5/4P3/2N3P1/PPPP1P1P/R1BQKBNR b KQkq - 0 3",
+      "name": "Sicilian Defense: Closed",
+      "eco": "B23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only; rest checked and kept."
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/5np1/3p4/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 4 6",
+      "name": "Queen's Pawn: 3.g3 g6",
+      "eco": "D02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "British spellings only; rest checked and kept."
+    },
+    {
+      "fen": "rnbqkbnr/ppp1pp1p/3p2p1/8/2PPP3/8/PP3PPP/RNBQKBNR b KQkq - 0 3",
+      "name": "Neo-Old Indian: Modern, 3.e4",
+      "eco": "A41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "minor",
+      "notes": "Overview credited White with a central pawn majority it doesn't have (a broad centre instead); Plan 1's f4-g4 kingside attack replaced with Nc3, Nf3 or f4 against Black's ...e5 and ...c5. British spellings."
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/3B4/PPPP1PPP/RNBQK1NR b KQkq - 1 2",
+      "name": "King's Pawn Game: Tortoise Opening",
+      "eco": "C20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "severity": "format",
+      "notes": "Castling written 0-0; British spellings (outmanoeuvre); rest checked and kept."
+    }
+  ]
+}

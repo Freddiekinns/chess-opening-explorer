@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n5/2b1P3/2P3n1/4PN2/PP2BPPP/RNBQK2R b KQkq - 2 6",
+      "name": "Budapest: Adler, 4...Bc5 5.e3 Nc6 6.Be2",
+      "eco": "A52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's a3 'to prevent ...Bb4' (the bishop is on c5) and vague plans 3 and 4 (an 'extra pawn' Black usually regains); now b4 against the c5-bishop, ...a5 and the ...Ra6 lift, and White's kingside majority. Overview says Black usually regains the pawn. Spelling (prioritizes, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/5n2/8/2B1P3/5N2/PB3PPP/RN1QK2R b KQkq - 2 6",
+      "name": "Danish Gambit Accepted, Classical  Defence",
+      "eco": "C21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 now says Nc3 defends the e4-pawn the f6-knight attacks. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pp2pp1p/2n3p1/3p4/3P4/2PB4/PP3PPP/RNBQK1NR w KQkq - 0 6",
+      "name": "Caro-Kann: Exchange, 4.Bd3 Nc6 5.c3 g6",
+      "eco": "B13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview had ...g6 fianchettoing the light-squared bishop (it is the dark-squared one); plan 1 gave White the minority attack, which in this reversed Carlsbad is Black's. Now the g7-bishop, the e5 outpost and kingside play for White, and ...b5-b4 for Black.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp2ppbp/2n3p1/2p5/2BPP3/2P1B3/P3NPPP/R2QK2R w KQ - 2 10",
+      "name": "Gruenfeld: Classical Exchange, 8...c5 9.Be3 Nc6",
+      "eco": "D87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 promised Black a passed d-pawn (Black has no d-pawn; the asset is the a- and b-pawn majority); plan 3 had White steering for an endgame, which favours Black here. Now ...Bg4/...Na5 pressure, the queenside majority, and White keeping pieces on with d4-d5 or Bh6. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/1n6/2p1P3/2PP4/8/PP4PP/RNBQKBNR w KQkq - 0 7",
+      "name": "Alekhine: Four Pawns Attack, 6...c5",
+      "eco": "B03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 aimed to isolate a white d-pawn that ...cxd4 would remove; plan 2's ...b5 was off-line. Now 7.d5 e6 with ...c4 or ...Qh4+, and the e5-pawn as the target. Reviewer rejected a version with ...Bf5 attacking e5 (light-squared bishop, dark square); reworded and re-accepted. Spelling (Defense, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1pppbp/5np1/8/2Pn4/2N3P1/PP2PPBP/R1BQ1RK1 w - - 0 9",
+      "name": "English: Symmetrical, Main Line 7.d4, 8...Nxd4",
+      "eco": "A39",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview compared the structure to a Maróczy Bind (no e4-pawn); now 9.Qxd4, the half-open d-file and the c-pawn against the d-pawn; plan 1 made concrete (Qd3 or Qh4, Bg5 or Bd2, Rac1, b3). Spelling (maneuvering, center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/pp1pppbp/6p1/2P5/4P3/2N5/PPP2PPP/R1BQKBNR b KQkq - 0 4",
+      "name": "Pterodactyl Defense: Eastern, Rhamphorhynchus",
+      "eco": "B06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 now notes ...Qa5 pins the c3-knight (d2 is empty). Spelling (Defense, center, prioritizing).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/5N2/PPP1PPPP/RN1QKB1R w KQkq - 0 4",
+      "name": "Queen's Pawn Game: Torre Attack, Grünfeld Variation",
+      "eco": "D03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 called Bg5 a pin (the e7-pawn shields d8); plan 3 had Bxf6 opening the g-file (only ...exf6 is possible, and the g-pawn is on g6). Now ...Ne4 or ...Nbd7, and the doubled f-pawns, bishop pair and half-open e-file after the exchange. Spelling (maneuvering, center, neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pp1p/3p1np1/2p5/4P3/2P2N2/PP1PBPPP/RNBQK2R w KQkq - 0 5",
+      "name": "Sicilian: 2.Nf3 d6 3.c3 Nf6 4.Be2 g6",
+      "eco": "B50",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the positions closed; after d4 and the exchange there White gets a broad centre attacked by pieces. Plan 1 adds the Qa4+ trap against ...Nxe4; plan 2's ...b5 replaced with ...Nc6, ...Bg4 and ...d5. Spelling (center, maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppp1p/2n3p1/2p5/4P3/2N5/PPPPNPPP/R1BQKB1R w KQkq - 0 4",
+      "name": "Sicilian: Chameleon, 3...g6",
+      "eco": "B23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's ...d5 break replaced with ...d6 and ...e6 or ...e5 against a closed set-up, an Accelerated Dragon after d4, and ...Rb8/...b5. Spelling (memorizing, center).",
+      "severity": "minor"
+    }
+  ]
+}

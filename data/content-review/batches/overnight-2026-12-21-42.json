@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-21",
+  "pages": [
+    {
+      "fen": "r1bqk1nr/ppp2ppp/2np4/b3p3/2BPP3/2P2N2/P4PPP/RNBQ1RK1 b kq - 0 7",
+      "name": "Evans Gambit: 5...Ba5 6.O-O d6 7.d4",
+      "eco": "C52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called the b-file open (Black's b7-pawn remains; half-open). Spelling (centre, neutralise).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/1p2bppp/p2pbn2/4p3/4P3/1NN1B3/PPP1BPPP/R2Q1RK1 w - - 6 10",
+      "name": "Sicilian: Najdorf, 6.Be2 e5 7.Nb3 Be7 8.O-O O-O 9.Be3 Be6",
+      "eco": "B92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave the English Attack set-up (f3-g4-h4), which does not fit Be2 and O-O; now a4, Qd2, Rfd1 and Nd5, or f4. Plan 2 called ...b5-b4 a minority attack; now ...b5-b4 against the d5-controlling knight. Spelling (manoeuvring).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/p3pppp/2p5/1p1p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Caro-Kann Defense: Gurgenidze Counterattack",
+      "eco": "B15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defence, set-up, prioritising, centre); content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/5np1/3p2B1/3P4/2P2N2/PP2PPPP/RN1QKB1R w KQkq - 1 5",
+      "name": "Torre Attack: 3...g6",
+      "eco": "D03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 said ...Ne4 relieves a pin; with the e7-pawn in place the Bg5 pins nothing. Spelling (set-up, manoeuvring, neutralise, centre).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/pppp2pp/4pb2/8/3PN3/5N2/PPP2PPP/R2QKB1R b KQkq - 1 7",
+      "name": "Dutch: Staunton Gambit, 4.Bg5 e6 5.Nxe4",
+      "eco": "A83",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called the e-file open (Black's e6-pawn remains). Plan 3 suggested Qe2-g4 (the f3-knight blocks it); now Bd3, Qe2 and long castling against h7 and e6 (the reviewer rejected a first draft with Neg5, which drops a piece to ...Bxg5). Spelling (centre, neutralise).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/1p1b1ppp/p1nppn2/6B1/3NP3/2N5/PPPQ1PPP/2KR1B1R w kq - 2 9",
+      "name": "Sicilian Defense: Richter-Rauzer Variation, Neo-Modern Variation",
+      "eco": "B67",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (defence); content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2ppp/4pn2/3p4/2PP4/P1P2P2/4P1PP/R1BQKBNR w KQ - 0 7",
+      "name": "Nimzo-Indian: Saemisch, 5...O-O 6.f3 d5",
+      "eco": "E27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (centre); content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqk2r/pp2bppp/2n1pn2/3p4/2PP4/P1N2N2/1P3PPP/R1BQKB1R w KQkq - 1 8",
+      "name": "QGD: Semi-Tarrasch, 5.e3 Nc6 6.a3 cxd4 7.exd4 Be7",
+      "eco": "D40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans described a Carlsbad structure with a minority attack against c6, but Black has no c-pawn after ...cxd4; the line usually gives White an isolated d-pawn after ...dxc4 Bxc4. Rewritten. Spelling (manoeuvring, Manoeuvring, manoeuvres).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kb1r/1pqn1ppp/p2ppn2/6B1/3NPP2/2N2Q2/PPP3PP/R3KB1R w KQkq - 3 9",
+      "name": "Sicilian: Najdorf, 7.f4 Nbd7 8.Qf3 Qc7",
+      "eco": "B96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 called ...b5-b4 a minority attack; now ...b5, ...Bb7 against e4 and ...b4. Plan 1's f-file is blocked by White's own f4-pawn; now the f4-f5 and e4-e5 breaks. Spelling (centre).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/5np1/2pp4/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - - 0 7",
+      "name": "Neo-Gruenfeld, 6.O-O c5",
+      "eco": "D77",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 centred on an IQP, which is not typical here; now open, symmetrical positions after dxc5 or cxd5. Spelling (centre, favourable).",
+      "severity": "minor"
+    }
+  ]
+}

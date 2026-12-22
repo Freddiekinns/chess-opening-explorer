@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/P6P/8/1PPPPPP1/RNBQKBNR b KQkq - 0 2",
+      "name": "Ware Opening: Crab Variation",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 suggested b3 and g3 development behind the rook pawns; made concrete (e3, d4, Nf3, the Ra3/Rh3 lifts). Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qkbnr/pppn1ppp/2b1p3/8/3PN3/3B1N2/PPP2PPP/R1BQK2R w KQkq - 5 7",
+      "name": "French: Rubinstein, 4...Bd7 5.Nf3 Bc6 6.Bd3 Nd7",
+      "eco": "C10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White trading Bxc6 from d3, which is impossible, and plan 4 wrote Black castling as O-O without \"...\". Overview did not name the Fort Knox idea (...Bc6xe4). Overview and all plans rewritten; spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/ppppp1pp/8/5p2/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 2",
+      "name": "Zukertort Opening: Lisitsyn Gambit",
+      "eco": "A04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had d4 and the open e-file; made concrete (3.Ng5 hits e4, d3 opens lines, pressure on e6/f7/h7). Spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/2Bn4/2P5/PP1P1PPP/RNBQK2R w KQkq - 0 7",
+      "name": "Two Knights Defence:Fritz variation",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 and 2 were generic; now name ...Nxd5/...h6 against Ng5 and the main 7.Bf1 retreat. Spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/4P3/2N2NP1/PPPP1P1P/R1BQKB1R w KQkq - 1 5",
+      "name": "Four Knights: Glek, 4...Bc5",
+      "eco": "C47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had the c5-bishop \"exchange for a key white knight\" and missed the fork trick Nxe5 Nxe5 d4; rewritten (first rewrite rejected by the reviewer, the second accepted). Spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/4p3/2ppP3/3P2Q1/8/PPP2PPP/RNB1KBNR b KQkq - 1 4",
+      "name": "French Defense: Advance Variation, Nimzowitsch Attack",
+      "eco": "C02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said ...Nc6 challenges the queen on g4, which it does not; plans 1 and 2 rewritten around the 4...cxd4 5.Nf3 gambit. Spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/ppp1pppp/5n2/3p4/5Pb1/4PN2/PPPP2PP/RNBQKB1R w KQkq - 1 4",
+      "name": "Bird: Lasker, 3...Bg4",
+      "eco": "A03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 made concrete (b3/Bb2, Ne5 hitting g4). Spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/8/3pP3/4n3/2N2N2/PPPP2PP/R1BQKB1R b KQkq - 1 5",
+      "name": "Vienna Gambit: 5.Nf3",
+      "eco": "C29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White exchanging Nxe4 and recapturing with the d-pawn, which is muddled; now Qe2 and dxc3 after ...Nxc3. Spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pp3ppp/2p1pn2/3p1b2/2PP4/2N1PN2/PP2BPPP/R1BQK2R b KQkq - 1 6",
+      "name": "Slav: 4.e3 Bf5 5.Nc3 e6 6.Be2",
+      "eco": "D12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 wrote castling as 0-0; plan 3 was generic (\"both sides will manoeuvre\") and now gives ...h6 to keep the bishop against Nh4. Spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/8/2p5/2pP4/4P3/PP3PPP/RNBQKBNR w KQkq - 0 4",
+      "name": "QGA: 3.e3 c5",
+      "eco": "D20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 put the light-squared bishop on g7, a dark square; rewritten. Spellings (Utilize, center, favorable).",
+      "severity": "substantive"
+    }
+  ]
+}

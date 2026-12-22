@@ -40,6 +40,27 @@ export function truncateForMeta(text: string, limit = 155): string {
 }
 
 /**
+ * The <title> for an opening page.
+ *
+ * Same contract as `buildOpeningDescription`: the middleware writes it and the
+ * page re-renders it, and React 19 puts the page's <title> in <head> ahead of
+ * the middleware's, so the page's is the one Googlebot's rendered DOM reads.
+ * 2,071 pages share a name with another page; those name the line that reaches
+ * them, or two different positions carry one title.
+ */
+export function buildOpeningTitle(opening: {
+  name: string;
+  eco?: string;
+  moves?: string;
+  sharesName?: boolean;
+}): string {
+  const moves = opening.moves?.trim();
+  const disambiguator = opening.sharesName && moves ? `: ${moves}` : '';
+  const ecoLabel = opening.eco ? ` (${opening.eco})` : '';
+  return `${opening.name}${disambiguator}${ecoLabel} — ${SITE_NAME}`;
+}
+
+/**
  * The meta description for an opening page.
  *
  * `middleware.ts` writes this into the HTML Googlebot reads, and

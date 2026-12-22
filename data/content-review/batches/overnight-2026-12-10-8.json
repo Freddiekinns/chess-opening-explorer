@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-10",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/3P4/8/8/PP1PPPPP/RNBQKBNR w KQkq - 1 3",
+      "name": "English Opening: Anglo-Scandinavian Defense, Schulz Gambit",
+      "eco": "A10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White plan 'accept the gambit with 3.d4' was wrong (2.cxd5 already took the pawn, and 3.d4 Nxd5 regains it); rewritten as 3.e4, with 3...Nxe4? 4.Qa4+ and the 3...c6 gambit. Caught by the reviewer. American spellings.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/1p1ppppp/p7/2p5/4P3/2P2N2/PP1P1PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Sicilian Defense: O'Kelly Variation, Venice System",
+      "eco": "B28",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans made concrete: d4 recapturing with the c-pawn; Black's ...d5, ...e5 or ...Nf6 at once. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/3PP3/2PB1N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+      "name": "Pirc: 3.Bd3 g6 4.Nf3 Bg7 5.c3",
+      "eco": "B07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (Defense, characterized, favor, maneuvering, center, memorize, maneuver).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2pp1np1/8/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 1 7",
+      "name": "King's Indian: Fianchetto, 6...c6 7.O-O",
+      "eco": "E62",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan's '...d5 supported by ...Qa5 or ...Na6' replaced with ...d5 plus ...Qa5/...Qb6 and ...Bf5/...Bg4. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/8/2pp4/3P4/2N5/PP2PPPP/R1BQKBNR w KQkq - 0 5",
+      "name": "Queen's Gambit Declined: Tarrasch Defense",
+      "eco": "D32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "'Open c and e-files' (both are still blocked) reworded to once the central pawns are exchanged. American spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/3ppppp/P4n2/2pP4/8/8/PP2PPPP/RNBQKBNR b KQkq - 0 5",
+      "name": "Benko Gambit Accepted: Fully Accepted Variation",
+      "eco": "A58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans now start with the recapture on a6 and the 5...Bxa6 ... Bxf1 Kxf1 line; White's 'control the d-file, kingside attack' replaced with e4-e5. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1p1ppppp/p4n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5",
+      "name": "Sicilian: O'Kelly, 3.d4 cxd4 4.Nxd4 Nf6",
+      "eco": "B28",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's 'anti-Sicilian strategy' label removed (this is an Open Sicilian); plans start with defending e4 (Nc3 or Bd3). British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/5n2/3Pp1N1/2Bn4/2P5/PP1P1PPP/RNBQK2R b KQkq - 0 6",
+      "name": "Two Knights Defence:Fritz variation",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan's ...b5 and ...h6 replaced with the main line 6...b5 7.Bf1 Nxd5 8.cxd4 Qxg5. British spellings.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pp1p1ppp/2n2n2/4p3/4P3/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 1 6",
+      "name": "Sicilian Defense: Lasker-Pelikan Variation, Retreat Variation",
+      "eco": "B33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "American spellings only (setup, maneuvering, outmaneuver, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkbnr/ppp2ppp/2np4/1B6/3QP3/5N2/PPP2PPP/RNB1K2R b KQkq - 0 5",
+      "name": "Spanish: Old Steinitz, 4.d4 exd4 5.Qxd4",
+      "eco": "C62",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black plan said ...Bd7 'challenges the queen' and trades the bishop; in fact it breaks the pin so the c6-knight hits d4, forcing Bxc6. Plans rewritten around 5...Bd7 6.Bxc6 Bxc6 7.Nc3 Nf6 8.Bg5 Be7 9.O-O-O.",
+      "severity": "substantive"
+    }
+  ]
+}

@@ -13,6 +13,11 @@ import {
   mockVideoData,
 } from '../../test/fixtures/openingData';
 
+// These cover the old practice mode, which Practice opens while the
+// play-through's switch is off; pinned off so switching it on leaves them testing
+// the mode until it is retired.
+vi.mock('../../lib/playThroughSwitch', () => ({ PLAY_THROUGH_ON: false }));
+
 // Mock fetch API
 const mockFetch = vi.fn();
 global.fetch = mockFetch;
@@ -110,6 +115,37 @@ describe('Practice Mode', () => {
         // Both desktop and mobile Exit buttons are rendered; CSS handles visibility
         expect(screen.getAllByText('Exit').length).toBeGreaterThan(0);
       });
+    });
+  });
+
+  describe('Keyboard', () => {
+    // The board library makes every piece a focusable, unnamed "button" even
+    // when dragging is off: 32 dead tab stops before Practice.
+    const focusablePieces = () =>
+      Array.from(document.querySelectorAll('[aria-roledescription="draggable"]')).filter(
+        (piece) => !piece.closest('[inert]')
+      );
+
+    test('keeps the pieces out of the tab order until practice starts', async () => {
+      await act(async () => {
+        renderOpeningDetailPage(mockPracticeOpening.fen);
+      });
+
+      await waitFor(() => {
+        expect(screen.getByText('Italian Game')).toBeInTheDocument();
+      });
+
+      expect(
+        document.querySelectorAll('[aria-roledescription="draggable"]').length
+      ).toBeGreaterThan(0);
+      expect(focusablePieces()).toHaveLength(0);
+
+      fireEvent.click(screen.getByText('Practice'));
+
+      await waitFor(() => {
+        expect(screen.getByText('Playing as:')).toBeInTheDocument();
+      });
+      expect(focusablePieces().length).toBeGreaterThan(0);
     });
   });
 

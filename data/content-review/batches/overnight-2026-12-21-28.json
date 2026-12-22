@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-21",
+  "pages": [
+    {
+      "fen": "r1bqk1nr/pp1p1pbp/2n3p1/1Bp1p3/4P3/2P2N2/PP1P1PPP/RNBQ1RK1 w kq - 0 6",
+      "name": "Sicilian: Rossolimo, 3...g6 4.O-O Bg7 5.c3 e5",
+      "eco": "B31",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 moves written without the ... prefix; spelling (centre, manoeuvring, favourable).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppp1p/5np1/2pP4/8/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 4",
+      "name": "Old Benoni: 2.d5 Nf6 3.Nf3 g6",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 said g3 and Bg2 neutralise Black's dark-squared bishop (the g2-bishop is light-squared); now it supports d5 and the light squares. Spelling (prioritises, manoeuvring, centre).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/2p5/Q1pP4/5NP1/PP2PPBP/RNB2RK1 b kq - 3 7",
+      "name": "Catalan: Open, 5.Nf3 c5 6.O-O Nc6 7.Qa4",
+      "eco": "E04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's ...b5 comes only after Qxc4 (with the queen on a4 it hangs b5); now ...Bd7, Qxc4, ...b5 and ...Rc8, or ...cxd4. Spelling (centre).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n1pn2/8/1bPP4/2N5/PPQ1PPPP/R1B1KBNR w KQkq - 4 5",
+      "name": "Nimzo-Indian Defense: Classical Variation, Zurich Variation",
+      "eco": "E33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 gave Black ...d5 as the main idea; the Zurich is about ...d6 and ...e5 with the c6-knight. Plan 3's vague 'control e5 by developing the f1-bishop' replaced with Nf3/Bd2 or a3 and d5 against ...e5 (reviewer rejected a draft saying ...Bxc3 wins time; reworded and re-accepted).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pp2pp1p/2p2p2/8/3P2b1/5N2/PPP2PPP/R1BQKB1R w KQkq - 2 7",
+      "name": "Caro-Kann: Bronstein-Larsen, 6.Nf3 Bg4",
+      "eco": "B16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the g-file open (White's g-pawn is still on g2: half-open). Castling 0-0; spelling (Defence, centre).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kbnr/ppqp1ppp/2N1p3/8/4P3/2N5/PPP2PPP/R1BQKB1R b KQkq - 0 6",
+      "name": "Sicilian: Taimanov, 6.Nxc6",
+      "eco": "B47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's queenside castling and g4-g5 storm replaced with Bd3, O-O and the choice against ...d5; plan 3 credited Black with the bishop pair after 6...dxc6 (both sides have both bishops). Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2p1pn2/3p4/2PP4/1P3NP1/PB2PPBP/RN1Q1RK1 b - - 1 8",
+      "name": "Catalan: Closed, 6...Nbd7 7.b3",
+      "eco": "E07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 proposed a minority attack with the a-pawn; now Nbd2/Qc2 supporting e4 and Ne5 to free the g2-bishop. Overview said Bb2 'reinforces' the fianchettoed bishop (it is a second fianchetto). Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2np1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQK2R b KQkq - 1 7",
+      "name": "Sicilian Defense: Boleslavsky Variation",
+      "eco": "B59",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the Boleslavsky a response to the Sicilian (it is a Sicilian line); spelling (Defence).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/6p1/3n4/8/2N2N2/PP1PPPPP/R1BQKB1R w KQkq - 0 5",
+      "name": "English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation",
+      "eco": "A16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 said g3/Bg2 (called a double fianchetto) neutralises Black's g7-bishop; the g2-bishop is light-squared and presses on d5 and b7. Spelling (centre, Defence, neutralise, favourable).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2ppp/4p3/8/3Pp3/P1b5/1PP1NPPP/R1BQKB1R w KQkq - 0 6",
+      "name": "French Defense: Winawer Variation, Alekhine Gambit Accepted",
+      "eco": "C15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's f2-f4 does not attack the e4-pawn; now f2-f3 to open lines. Spelling (neutralise).",
+      "severity": "minor"
+    }
+  ]
+}

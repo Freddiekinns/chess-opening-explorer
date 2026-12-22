@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnb1kb1r/1pqp1ppp/p3pn2/8/3NP3/2NB4/PPP2PPP/R1BQK2R w KQkq - 4 7",
+      "name": "Sicilian: Kan, 5.Nc3 Qc7 6.Bd3 Nf6",
+      "eco": "B43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 gave the break as ...d6-d5 with the pawn still on d7; now ...d5, or a Scheveningen-style ...d6. Spelling (maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kbnr/1pqp1ppp/p1n1p3/8/3NP3/2N1B3/PPP1BPPP/R2QK2R b KQkq - 1 7",
+      "name": "Sicilian Defense: Taimanov Variation, Bastrikov Variation",
+      "eco": "B49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (characterized).",
+      "severity": "format"
+    },
+    {
+      "fen": "rn1qkb1r/pp2pppp/2p2n2/5b2/P1pP4/2N1PN2/1P3PPP/R1BQKB1R b KQkq - 0 6",
+      "name": "Slav Defense: Czech Variation, Classical System",
+      "eco": "D18",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 aimed for a ...b5 break, which a4 has already prevented; now ...e6, ...Bb4 using the weakened b4-square, ...Nbd7, ...O-O and ...c5 or ...e5. Spelling (defense, maneuvering, center, Maneuver).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/p1pp1ppp/1p2pn2/8/2PP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Queen's Indian Defense: Spassky System",
+      "eco": "E14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 routed the queen's knight via d2 to f1 and on to e3 or g3; now Nc3 supporting e4, with b3 and Bb2. Spelling (Defense, characterized, center, memorizing, Maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/p2ppppp/8/1ppP4/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 3",
+      "name": "Old Benoni: 2.d5 b5",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 told White to 'accept the gambit with 3.cxb5', but there is no c-pawn on c4; now e4 with Bxb5 when safe, or a4 to break up the pawns. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/4pn2/2pP4/8/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 4",
+      "name": "Old Benoni: 2.d5 Nf6 3.Nf3 e6",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 called ...a6 and ...b5 a minority attack, with no queenside minority; now ...exd5 then ...a6 and ...b5. Overview now says what 3...e6 does (...exd5, c4 transposing to a Modern Benoni); plan 4 now the recapture on d5 or c4. Spelling (setup, maneuvering, Utilize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1PP2/8/PPPP2PP/RNBQK1NR b KQkq - 0 3",
+      "name": "Bishop's Opening: Berlin Defense, Greco Gambit",
+      "eco": "C24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/8/2p1P3/2Pp4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 5",
+      "name": "Queen's Gambit Declined: Albin Countergambit, Tartakower Defense",
+      "eco": "D08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Moves for Black written without the ... prefix in plan 1. Spelling (Defense).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2ppp/4p3/3p4/3PP3/P1P5/2P2PPP/R1BQKBNR b KQkq - 0 5",
+      "name": "French: Winawer, 4.a3 Bxc3+",
+      "eco": "C15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bq1rk1/ppp2pbp/2np1np1/4p3/2P5/2NP1NP1/PP2PPBP/R1BQ1RK1 w - - 4 8",
+      "name": "English: Closed, 5.d3 d6 6.Nf3 Nf6 7.O-O O-O",
+      "eco": "A26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 gave ...Kh8 and ...Rg8 for Black's attack; now ...Nh5 or ...Ne8 with ...f5 and ...f4. Spelling (center, maneuvering).",
+      "severity": "minor"
+    }
+  ]
+}

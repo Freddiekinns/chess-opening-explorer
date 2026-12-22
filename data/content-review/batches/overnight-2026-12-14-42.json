@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbq1rk1/ppp1p1bp/3p1np1/5p2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - - 0 7",
+      "name": "Dutch: Leningrad, Main Line, 6...d6",
+      "eco": "A87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White stopping ...e5 with Nc3 and Qe2; now Nc3 with d5 against ...Qe8 or b3 and Bb2. First rewrite said d5 blunts the g7-bishop (it opens the diagonal); rejected, fixed and re-reviewed. Spelling (defense).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppppppp/8/4P3/8/2P5/PPP2PPP/R1BQKBNR b KQkq - 0 4",
+      "name": "Alekhine: Saemisch Attack, 3...Nxc3 4.dxc3",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were vague (Qe2 against f7, ...Be7 set-up); now Nf3 with Bf4 or Bc4, Bf4 with Qd2/Qe2 and long castling, and Black hitting e5 with ...d6 and ...Nc6. Spelling (Defense, center, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/6p1/3p2B1/2PPn3/2N2N2/PP2PPPP/R2QKB1R w KQkq - 4 6",
+      "name": "Gruenfeld: 5.Bg5 Ne4",
+      "eco": "D91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave an impossible line (6.cxd5 Nxe4 7.Bxe7) and plan 3 a pin that does not exist; now 6.Bh4 with ...Nxc3 bxc3 dxc4, or cxd5 with ...Nxg5 Nxg5. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/pbp1bppp/1p2pn2/3p4/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8",
+      "name": "Queen's Indian Defense: Classical Variation, Traditional Variation, Nimzowitsch Line",
+      "eco": "E18",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 said cxd5 gives Black an isolated queen pawn; the c7-pawn is still there. Now the d5-pawn after exd5 and the hanging pawns after ...c5, with Bf4, Rc1 and Ne5 against them. Spelling (defense, center, maneuvering).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N2NP1/PP3PBP/R1BQ1RK1 w - - 0 9",
+      "name": "King's Indian: Fianchetto, Classical, 8.e4 c6",
+      "eco": "E68",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had ...exd4 targeting the d4-pawn (it frees e4 as the target); plan 4 gave White a kingside attack once the centre is blocked (White plays on the queenside). Spelling (maneuvering, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2P5/2N2NP1/PP1PPP1P/R1BQKB1R w KQkq - 1 5",
+      "name": "English: Four Knights, 4.g3 Bc5",
+      "eco": "A29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PPP3/2N2NP1/PP3PBP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian Defense: Fianchetto Variation, Classical Variation",
+      "eco": "E68",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White exchanging on e5 after ...exd4, which cannot happen; now Nxd4 with h3, Re1 and Be3. Plan 2 prepared ...f5 with ...Re8 and ...Nf8; now the f6-knight to h5 or e8. Spelling (center, maneuvering).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp2pppp/2np4/8/3NP1n1/2N1B3/PPP2PPP/R2QKB1R w KQkq - 5 7",
+      "name": "Sicilian: Open, 2...d6, 5.Nc3 Nc6 6.Be3 Ng4",
+      "eco": "B56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "needs-research: plan 3 rewrite (Bg5 h6 Bh4 g5 Bg3, then Be2 with h4 or Nf5) rejected twice: with the knight on c6, after 9...Bg7 the d4-knight is attacked twice and 10.Be2 drops it to ...Nxd4, so the plan was restored. Accepted and kept: overview called Be3 the light-squared bishop (now dark-squared); plan 4 now ...Nxe3 for the bishop pair, or ...h6 and ...g5 then ...Bg7. Spelling (center)."
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/5np1/3p4/3P4/5NP1/PP2PPBP/RNBQ1RK1 w - - 0 8",
+      "name": "Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation",
+      "eco": "D79",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 offered a minority attack in a symmetrical structure; plans 3 and 4 were generic. Now Nc3, Ne5 or Bf4 and Rc1, and Black developing the c8-bishop before ...e6. Spelling (center, maneuvering, capitalizing).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp1p1ppp/8/2p1N3/4P3/8/PPPP1PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Sicilian Defense: Jalalabad Variation",
+      "eco": "B27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had Black regaining the e5-pawn with ...Qe7; that pawn is gone and ...Qe7 hits the knight, aiming to win back the pawn on e4. Spelling (center).",
+      "severity": "substantive"
+    }
+  ]
+}

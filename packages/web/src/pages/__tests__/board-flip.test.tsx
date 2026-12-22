@@ -4,13 +4,17 @@
  */
 
 import { render, screen, fireEvent, waitFor, act } from '@testing-library/react';
-import { MemoryRouter, Route, Routes } from 'react-router-dom';
+import { MemoryRouter, Route, Routes, useNavigate, type NavigateFunction } from 'react-router-dom';
 import { vi, describe, test, expect, beforeEach } from 'vitest';
 import OpeningDetailPage from '../OpeningDetailPage';
 import { trackEvent } from '../../lib/analytics';
 import { mockOpeningDataSimple } from '../../test/fixtures/openingData';
 
 vi.mock('../../lib/analytics', () => ({ trackEvent: vi.fn() }));
+
+// The old practice mode is what Practice opens with the play-through's switch
+// off; the play-through is opened here with its `?lab=` flag instead.
+vi.mock('../../lib/playThroughSwitch', () => ({ PLAY_THROUGH_ON: false }));
 
 vi.mock('react-chessboard', () => ({
   Chessboard: ({ options }: { options: { id?: string; boardOrientation?: string } }) => (
@@ -40,10 +44,17 @@ const respond = (data: unknown) =>
     arrayBuffer: () => Promise.resolve(new ArrayBuffer(8)),
   });
 
-async function openPage() {
+let navigate: NavigateFunction;
+const GrabNavigate = () => {
+  navigate = useNavigate();
+  return null;
+};
+
+async function openPage(search = '') {
   await act(async () => {
     render(
-      <MemoryRouter initialEntries={[`/opening/${encodeURIComponent(italian.fen)}`]}>
+      <MemoryRouter initialEntries={[`/opening/${encodeURIComponent(italian.fen)}${search}`]}>
+        <GrabNavigate />
         <Routes>
           <Route path="/opening/:fen" element={<OpeningDetailPage />} />
         </Routes>
@@ -116,5 +127,23 @@ describe('Flip board', () => {
     await waitFor(() => expect(screen.getByText('Playing as:')).toBeInTheDocument());
     fireEvent.click(screen.getAllByRole('button', { name: 'Black' })[0]);
     expect(board()).toHaveAttribute('data-orientation', 'black');
+  });
+
+  test('the play-through keeps its own side, and closing it restores the flip', async () => {
+    await openPage('?lab=playthrough');
+    fireEvent.click(flipButton());
+
+    fireEvent.click(screen.getByText('Practice'));
+    // The play-through is lazy: wait for its chunk.
+    await screen.findByRole('region', { name: /Practise Italian Game/ });
+    expect(screen.queryByRole('button', { name: 'Flip board' })).not.toBeInTheDocument();
+    expect(board()).toHaveAttribute('data-orientation', 'white');
+
+    await act(async () => {
+      navigate(-1);
+    });
+    expect(screen.queryByRole('region', { name: /Practise/ })).not.toBeInTheDocument();
+    expect(board()).toHaveAttribute('data-orientation', 'black');
+    expect(flipButton()).toHaveAttribute('aria-pressed', 'true');
   });
 });

@@ -311,7 +311,7 @@ and the most-played reply, all from the payload. Rests on: the data exists
 (93% of landed pages, tested) and the gist fits above the board without
 pushing the board out of the first screen (tested: fits at 375×667 with
 5 px to spare, spike 34). Kill: once a prototype is live, early leavers
-don't fall. Joins 26. Status: `promoted` to prototype, with 28 (spike 34:
+don't fall. Joins 26. Status: `promising`, the next prototype, with 28 (spike 34:
 under the board it is below the fold; above it, it fits).
 
 **28. Doors on the first screen (discoverability).** Same lander. A row of

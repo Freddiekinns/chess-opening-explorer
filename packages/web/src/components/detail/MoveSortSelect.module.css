@@ -1,0 +1,13 @@
+/* The filter bar's dropdown at the size of a list heading. The phone keeps the
+   full 44px touch target. */
+.sort {
+  flex: none;
+}
+
+@media (min-width: 768px) {
+  .sort > button {
+    min-height: 32px;
+    padding: var(--space-1) var(--space-2);
+    font-size: var(--text-xs);
+  }
+}

@@ -44,6 +44,7 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, buildOpeningTitle, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
+import type { MoveSort } from '../lib/moveSort';
 import { annotationColour, moveSquares } from '../lib/boardArrows';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
@@ -194,6 +195,8 @@ const OpeningDetailPage: React.FC = () => {
   const [gameHistory, setGameHistory] = useState<string[]>([]);
   const [fenCopied, setFenCopied] = useState(false);
   const [currentMoveIndex, setCurrentMoveIndex] = useState(0);
+  // How Next moves is ranked. Kept here so it holds from one opening to the next.
+  const [moveSort, setMoveSort] = useState<MoveSort>('popular');
   // The next move being pointed at. It carries its page's FEN because following
   // the link unmounts the row without a mouseleave to clear it.
   const [previewMove, setPreviewMove] = useState<{ fen: string; san: string } | null>(null);
@@ -1679,6 +1682,8 @@ const OpeningDetailPage: React.FC = () => {
                 explorer={explorerQuery}
                 parentExplorer={parentExplorer}
                 treeData={treeData}
+                sort={moveSort}
+                onSortChange={setMoveSort}
               />
             )}
 
@@ -1756,6 +1761,8 @@ const OpeningDetailPage: React.FC = () => {
                   parentExplorer={parentExplorer}
                   treeData={treeData}
                   treeLoading={treeLoading}
+                  sort={moveSort}
+                  onSortChange={setMoveSort}
                   onPreviewMove={(san) =>
                     setPreviewMove(san === null ? null : { fen: opening.fen, san })
                   }

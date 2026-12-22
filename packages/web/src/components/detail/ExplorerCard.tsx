@@ -6,6 +6,7 @@ import styles from './ExplorerCard.module.css';
 import type { ExplorerQuery } from '../../hooks/useExplorerResult';
 import type { TreeContext } from '../../hooks/useOpeningTree';
 import type { BandId, ExplorerResult } from '../../lib/lichessExplorer';
+import type { MoveSort } from '../../lib/moveSort';
 import { explorerSourceLine, type PopularityStats } from '../../lib/explorerStats';
 
 /**
@@ -34,6 +35,8 @@ interface ExplorerCardProps {
   treeData: TreeContext | null;
   treeLoading: boolean;
   onPreviewMove?: (san: string | null) => void;
+  sort?: MoveSort;
+  onSortChange?: (sort: MoveSort) => void;
 }
 
 export const ExplorerCard: React.FC<ExplorerCardProps> = ({
@@ -46,6 +49,8 @@ export const ExplorerCard: React.FC<ExplorerCardProps> = ({
   treeData,
   treeLoading,
   onPreviewMove,
+  sort,
+  onSortChange,
 }) => {
   const live = Boolean(band) && !explorer.failed;
   const hasStats = Boolean(popularityStats?.games_analyzed) || Boolean(band);
@@ -87,6 +92,8 @@ export const ExplorerCard: React.FC<ExplorerCardProps> = ({
             band={band}
             live={live && explorer.result !== null}
             onPreviewMove={onPreviewMove}
+            sort={sort}
+            onSortChange={onSortChange}
           />
         </div>
       )}

@@ -278,6 +278,15 @@
   margin-bottom: 2px;
 }
 
+/* The heading with its sort control at the other end of the line. */
+.bookHead {
+  display: flex;
+  margin-bottom: var(--space-1);
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
 .bookHeadingAlt {
   margin-top: var(--space-4);
 }

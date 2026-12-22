@@ -39,6 +39,14 @@
   line-height: 1;
 }
 
+/* The heading with its sort control at the other end of the line. */
+.sectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
 /* Popularity caption under each section label ("Most popular next moves" /
    "Most popular alternatives") — clarifies the rows are ordered by play. */
 .sectionSublabel {

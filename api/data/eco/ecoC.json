@@ -54505,7 +54505,7 @@
       "icsbot": "Gaga Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Gaga Gambit is an eccentric and rare sideline of the King's Gambit Accepted. By playing 3. g3, White sidesteps the sharpest theoretical lines and aims for a more positional battle, intending to recapture on f4 with the g-pawn to open the g-file and fianchetto the bishop. This opening is perfect for creative players who want to surprise their opponents and navigate unique, strategically complex positions where standard theory is less relevant.",
+      "description": "The Gaga Gambit is a rare sideline of the King's Gambit Accepted. With 3.g3 White offers another exchange: if Black takes on g3, White recaptures with the h-pawn and gets a half-open h-file. White hopes for quick development with Bg2 and Nf3, but stays a pawn down and has loosened the pawns around the king. It is a surprise weapon for creative players who don't mind a loose king.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -54544,8 +54544,8 @@
         "Effectiveness of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White's Plan: Recapture on f4 with the g-pawn, fianchetto the bishop to g2, and use the open g-file for a kingside attack, often involving Rg1 and piece pressure.",
-        "Black's Plan: Counter in the center with an early ...d5 to exploit White's slow development, or develop quickly to attack the weaknesses created by g3, often with moves like ...Nf6 and ...Bg4."
+        "White's Plan: If Black takes on g3, recapture with the h-pawn to open the h-file for the rook, then develop with Bg2 and Nf3.",
+        "Black's Plan: Take on g3 to keep the extra pawn, or counter in the centre with an early ...d5, making use of White's loosened king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:31:17.523Z"
@@ -130182,7 +130182,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Open Ruy Lopez is a sharp and theoretically rich defense where Black immediately challenges the center by capturing the e4 pawn. This leads to dynamic, open positions where piece activity and the fight for initiative take precedence over slow maneuvering. It is an excellent choice for ambitious players who are well-prepared, enjoy tactical complications, and are not afraid to enter concrete, double-edged variations.",
+      "description": "The Open Ruy Lopez is a sharp and theoretically rich defence where Black immediately challenges the centre by capturing the e4 pawn. This leads to dynamic, open positions where piece activity and the fight for initiative take precedence over slow manoeuvring. It is an excellent choice for ambitious players who are well-prepared, enjoy tactical complications, and are not afraid to enter concrete, double-edged variations.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -130223,10 +130223,10 @@
         "Queenside counterplay for Black"
       ],
       "common_plans": [
-        "White aims to consolidate the strong e5 pawn, often with Re1, and use it as a springboard for a kingside attack or to restrict Black's pieces.",
+        "White aims to challenge the e4-knight with Nbd2 and Bc2 while keeping the e5-pawn, which gives chances of a kingside attack.",
         "Black seeks to undermine White's central control, often with ...Bc5 to pressure f2, and uses active piece play to generate counter-threats against White's king.",
         "White often tries to trade Black's active bishop on c5 to relieve pressure and emphasize the strength of the e5-pawn.",
-        "Black completes development, often placing the queen on d7 or f6, and prepares to challenge White's central dominance and create weaknesses in the white camp."
+        "Black completes development with ...Be7 or ...Bc5 and castles, keeps the d5-pawn protected, and can challenge the e5-pawn with ...f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:17:50.205Z"
@@ -152417,7 +152417,7 @@
     "eco": "C60",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This is a sharp and ambitious response by White to Black's rare 3...Qf6. By immediately striking in the center with 4.d4, White aims to punish the early queen development, open lines, and seize a lasting initiative. The game often becomes a tactical skirmish where White's superior development and central control are pitted against Black's attempts to justify their unorthodox setup.",
+      "description": "This is a sharp and ambitious response by White to Black's rare 3...Qf6. By immediately striking in the centre with 4.d4, White aims to punish the early queen development, open lines, and seize a lasting initiative. The game often becomes a tactical skirmish where White's superior development and central control are pitted against Black's attempts to justify their unorthodox setup.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -152458,10 +152458,10 @@
         "Central Pawn Break"
       ],
       "common_plans": [
-        "White: Rapidly complete development (0-0, Nc3, Re1), use the open d-file, and create threats against Black's exposed queen and uncoordinated pieces.",
+        "White: Castle quickly and answer ...exd4 with Bg5, gaining time on the queen on f6. Once the c3-square is free, bring the b1-knight to d5 via c3, where it attacks the c7-pawn.",
         "Black: Try to trade pieces to relieve pressure, challenge White's central control with ...exd4, and find a safe square for the king.",
-        "White: Maintain pressure on the c6-knight and e5-pawn, often leading to favorable tactical sequences after an exchange on d4.",
-        "Black: Seek counterplay on the queenside or try to consolidate the position before White's initiative becomes overwhelming."
+        "White: Maintain pressure on the c6-knight and e5-pawn, often leading to favourable tactical sequences after an exchange on d4.",
+        "Black: Catch up in development with ...Nge7 and castle before White can open more lines."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:55:49.702Z"

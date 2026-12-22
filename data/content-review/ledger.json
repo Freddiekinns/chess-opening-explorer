@@ -48514,5 +48514,65 @@
     "verdict": "fixed",
     "contentHash": "b63d901541660e3a",
     "notes": "White gave up the dark-squared bishop, not the light-squared one; c3 and Nc3 clash; there is no f-file for the rooks. Spelling."
+  },
+  "r1b1kb1r/2qn1ppp/p2ppn2/1p4B1/3NPP2/2N2Q2/PPP3PP/2KR1B1R w kq - 0 10": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "e4e5c00322964398",
+    "notes": "Black hasn't castled, and White's real tries are e5 and the sacrifice on b5; the g-pawn can't reach g5 while the bishop is there. Spelling."
+  },
+  "rnbqkb1r/1p1ppppp/p4n2/2p5/4P3/2P2N2/PP1P1PPP/RNBQKB1R w KQkq - 1 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "0eff573c2ae2b60a",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbqkbnr/pppp1ppp/8/8/4Pp2/6P1/PPPP3P/RNBQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "fe8ebf0886ccdf4c",
+    "notes": "Ignored Black's main option ...fxg3, after which White recaptures with the h-pawn."
+  },
+  "rnbqk2r/pp3pbp/3p1np1/2pP4/4P3/2N2P2/PP4PP/R1BQKBNR w KQkq - 1 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "7b2419d2a354ed2b",
+    "notes": "Plan 4 rerouted the f6-knight to b8; it is the b8-knight that supports ...b5 or heads for e5. Spelling."
+  },
+  "rnbqkb1r/ppp2ppp/3p1n2/4p3/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "e124fb86af9eeeb1",
+    "notes": "After ...exd4 Qxd4 there is no d4-pawn to attack and no e4-d4 pawn duo. Spelling."
+  },
+  "r1b1kbnr/pppp1ppp/2n2q2/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "f7e1e3b63098173e",
+    "notes": "Plans 1 and 4 were vague; the ideas of Bg5 against the queen and a knight on d5 were missing. Spelling."
+  },
+  "r1bq1rk1/pp1nbppp/2p1pn2/3p4/2PP4/5NP1/PPQBPPBP/RN3RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "e4f2816a01aa219b",
+    "notes": "There is no minority attack for Black here and White has no bishop pair advantage: both sides have both bishops. Spelling."
+  },
+  "rnbqk2r/pp1p1pp1/4pn1p/2p5/1bPP3B/2N5/PP2PPPP/R2QKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "5ec12cababcceb62",
+    "notes": "There is no c-file for Black to use and no kingside attack against ...h6; the plans missed ...Bxc3+ with a dark-square blockade. Spelling."
+  },
+  "r2qkb1r/2p2ppp/p1n1b3/1p1pP3/4n3/1BP2N2/PP3PPP/RNBQ1RK1 b kq - 0 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "328bebfa11c73362",
+    "notes": "Plan 4 put the queen on f6, which the e5-pawn guards; plan 1 left out the challenge to the e4-knight. Spelling."
+  },
+  "r1bq1rk1/pp2ppbp/3p1np1/n1pP4/2P5/2N3P1/PP1NPPBP/R1BQ1RK1 b - - 2 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "985e30432fcadfd3",
+    "notes": "The a5-knight attacks c4, not d5; plan 4 was generic. Spelling."
   }
 }

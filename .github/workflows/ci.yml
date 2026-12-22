@@ -171,3 +171,55 @@ jobs:
           name: playwright-report
           path: playwright-report/
           retention-days: 7
+
+  # A report, not a gate: it is outside the ruleset on main, and a failed
+  # measurement shows as "not measured" in the summary, not as a red check.
+  phone-speed:
+    name: Phone Speed
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Web
+        run: npm run build:web
+
+      # Lighthouse is pinned here, not in package.json, so that the other jobs
+      # don't install it. The first run on a fresh runner scores 10-20 points
+      # low, so it is thrown away; the median of three then holds to a point.
+      - name: Measure
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          mkdir reports
+          npm install --prefix "$RUNNER_TEMP/lighthouse" lighthouse@13.9.1
+          npm run start:api > "$RUNNER_TEMP/api.log" 2>&1 &
+          npm run start:web > "$RUNNER_TEMP/web.log" 2>&1 &
+          curl --silent --show-error --fail --output /dev/null \
+            --retry 30 --retry-delay 1 --retry-all-errors \
+            http://localhost:4173/api/families
+          measure() {
+            "$RUNNER_TEMP/lighthouse/node_modules/.bin/lighthouse" "http://localhost:4173$1" \
+              --only-categories=performance --quiet --chrome-flags=--headless=new \
+              --output=json --output-path="$2"
+          }
+          sicilian='/opening/rnbqkbnr%2Fpp1ppppp%2F8%2F2p5%2F4P3%2F8%2FPPPP1PPP%2FRNBQKBNR%20w%20KQkq%20-%200%202'
+          measure "$sicilian" "$RUNNER_TEMP/warm-up.json"
+          for i in 1 2 3; do
+            measure / "reports/landing-$i.json"
+            measure "$sicilian" "reports/opening-$i.json"
+          done
+
+      - name: Report
+        run: node scripts/phone-speed-report.js reports

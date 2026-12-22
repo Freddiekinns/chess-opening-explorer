@@ -12058,7 +12058,7 @@
     "moves": "1. a4 e5 2. Ra3",
     "name": "Ware Opening: Meadow Hay Trap",
     "analysis_json": {
-      "description": "The Ware Opening: Meadow Hay Trap is a highly unorthodox and dubious system designed purely for psychological shock value. White's first two moves do nothing for central control and place the a-rook on an awkward, vulnerable square. The 'trap' is a bluff, hoping Black will capture on a3, which only marginally helps White by opening the b-file. This opening is for creative, tricky players who enjoy chaotic positions and want to immediately take their opponent out of their preparation, relying on confusion over sound chess principles.",
+      "description": "The Ware Opening: Meadow Hay Trap is a highly unorthodox and dubious system designed purely for psychological shock value. White's first two moves do nothing for central control and place the a-rook on an awkward, vulnerable square. The 'trap' is a bluff: Black can simply take the rook with ...Bxa3, giving up a bishop for it, and is then clearly better. All White gets in return is one developed knight and some surprise value. This opening is for creative, tricky players who enjoy chaotic positions and want to immediately take their opponent out of their preparation, relying on confusion over sound chess principles.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -12096,9 +12096,9 @@
         "Exploiting Poor Development"
       ],
       "common_plans": [
-        "White: Hope Black plays ...Bxa3, then use the open b-file with the h1-rook and try to create chaos.",
-        "Black: Ignore the provocation, seize the center with ...d5, and develop pieces rapidly to punish White's misplaced rook.",
-        "Black: Develop the kingside with ...Nf6 and ...Bc5, castle quickly, and exploit White's lag in development.",
+        "White: If Black takes the rook, recapture with the knight, build a centre with e3 and d4, and hope that Black grows careless with the extra material.",
+        "Black: Take the rook with ...Bxa3. It wins a rook for a bishop, and White has no real threats afterwards.",
+        "Black: Then occupy the centre with ...d5, develop with ...Nf6 and ...Nc6, castle quickly and use the extra material.",
         "White: Continue with unconventional development (e.g., g3, Bg2) to maintain the element of surprise and fight for key squares from the flank."
       ],
       "version": "1.0",
@@ -14430,7 +14430,7 @@
     "moves": "1. f4 b5",
     "name": "Bird Opening: Myers Defense",
     "analysis_json": {
-      "description": "The Myers Defense is a rare and provocative response to the Bird's Opening, immediately creating an imbalance by challenging White on the queenside. Black's plan is to disrupt White's setup and fight for space, often leading to sharp, unconventional positions where standard opening principles are less applicable. This opening is perfect for creative and audacious players who enjoy steering the game into uncharted territory and are comfortable with asymmetrical pawn structures.",
+      "description": "The Myers Defence is a rare and provocative response to the Bird's Opening, immediately creating an imbalance by challenging White on the queenside. Black's plan is to disrupt White's setup and fight for space, often leading to sharp, unconventional positions where standard opening principles are less applicable. This opening is perfect for creative and audacious players who enjoy steering the game into uncharted territory and are comfortable with asymmetrical pawn structures.",
       "style_tags": [
         "Unconventional",
         "Hypermodern",
@@ -14472,8 +14472,8 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "For White: Seize the center with an early e2-e4, challenge the b5-pawn with a2-a4, or adopt a fianchetto setup with g3 and Bg2 to control key diagonals.",
-        "For Black: Support the queenside advance with ...a6, develop the bishop to b7 to pressure White's center, and prepare a central break with ...d5 or ...e6 to challenge White's control."
+        "For White: Seize the centre with an early e2-e4, challenge the b5-pawn with a2-a4, or adopt a fianchetto setup with g3 and Bg2 to control key diagonals.",
+        "For Black: Support the queenside advance with ...a6, develop the bishop to b7 to pressure White's centre, and prepare a central break with ...d5 or ...e6 to challenge White's control."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:38:07.790Z"
@@ -53324,7 +53324,7 @@
     "name": "English: Closed, Troeger, 5.d3",
     "scid": "A25",
     "analysis_json": {
-      "description": "The Closed English, Troeger Variation with 5.d3 is a highly strategic and solid system. White establishes a fianchetto setup, and Black's characteristic 4...Be6 immediately challenges the c4 pawn, forcing White's hand. By playing 5.d3, White opts for a quiet, maneuvering game, reinforcing the center and preparing for a long-term positional battle. This opening is ideal for patient players who excel at understanding pawn structures, prophylaxis, and accumulating small, lasting advantages in a closed position.",
+      "description": "The Closed English, Troeger Variation with 5.d3 is a highly strategic and solid system. White establishes a fianchetto setup, and Black's characteristic 4...Be6 immediately challenges the c4 pawn, forcing White's hand. By playing 5.d3, White opts for a quiet, manoeuvring game, reinforcing the centre and preparing for a long-term positional battle. This opening is ideal for patient players who excel at understanding pawn structures, prophylaxis, and accumulating small, lasting advantages in a closed position.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -53369,7 +53369,7 @@
         "White aims for queenside expansion with Rb1 and b4, while maintaining firm control over the d5 square.",
         "White often completes development with Nf3, O-O, and looks to slowly improve their position.",
         "Black often prepares to challenge White's central grip with a timely ...f5 pawn break.",
-        "Black may develop with ...Qd7 and ...Nge7, keeping options open for either kingside or queenside castling to create imbalances."
+        "Black: Line up queen and bishop with ...Qd7 and play ...Bh3 to trade off the g2-bishop, then castle on either side."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:44:27.774Z"
@@ -163496,7 +163496,7 @@
     "moves": "1. Nc3 a6",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The St. George Defense against the Dunst Opening is a highly unorthodox and provocative choice, immediately steering the game into uncharted territory. Black's plan is to control the b5-square and prepare queenside expansion, often ceding the center to White in the early stages. This opening is best suited for creative and resilient players who enjoy surprising their opponents and are comfortable defending slightly passive positions while waiting for counter-attacking opportunities.",
+      "description": "The St. George Defence against the Dunst Opening is a highly unorthodox and provocative choice, immediately steering the game into uncharted territory. Black's plan is to control the b5-square and prepare queenside expansion, often ceding the centre to White in the early stages. This opening is best suited for creative and resilient players who enjoy surprising their opponents and are comfortable defending slightly passive positions while waiting for counter-attacking opportunities.",
       "style_tags": [
         "Unorthodox",
         "Positional",
@@ -163538,7 +163538,7 @@
       ],
       "common_plans": [
         "Black: Expand on the queenside with ...b5, often followed by fianchettoing a bishop to b7 to control the long diagonal.",
-        "White: Seize the center with d4 and e4, develop pieces quickly, and try to punish Black's passive setup.",
+        "White: Seize the centre with d4 and e4, develop pieces quickly, and try to punish Black's passive setup.",
         "Black: Maintain a solid, flexible structure and look for opportunities to undermine White's central space advantage.",
         "White: Restrict Black's queenside counterplay and use the space advantage to launch a decisive attack."
       ],

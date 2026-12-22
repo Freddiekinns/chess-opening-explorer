@@ -56959,7 +56959,7 @@
     "name": "QGD Tarrasch: 4.Nf3 cxd4 5.Nxd4 e5",
     "scid": "D32c",
     "analysis_json": {
-      "description": "This variation of the Tarrasch Defense is a sharp, ambitious, and dynamic response. By immediately striking out with 5...e5, Black challenges White's central control, aiming to seize the initiative and create an open, tactical game. This line is perfect for aggressive players who are comfortable with imbalanced positions and understand how to use piece activity to compensate for potential long-term structural weaknesses, such as an Isolated Queen's Pawn.",
+      "description": "Here Black meets the Tarrasch capture on d4 with 5...e5, attacking the knight instead of developing. The critical reply is 6.Ndb5, when 6...d4 7.Nd5 leaves two White knights deep in Black's position and a threat of Nbc7+. Black gets an advanced d-pawn supported by the e5-pawn, but has to survive the early pressure first. It suits players who are willing to take risks in sharp, concrete positions.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -56999,10 +56999,10 @@
         "Fight for the Initiative"
       ],
       "common_plans": [
-        "Black: Use the central space and active pieces to launch an attack, often on the kingside, preventing White from blockading the d-pawn.",
-        "White: Restrain Black's activity, blockade the d5-pawn, and aim to exchange pieces to exploit the static weakness in the endgame.",
-        "Black: Develop rapidly, often with moves like ...Nc6, ...Nf6, and ...Bg4, to put immediate pressure on White's position.",
-        "White: Complete development smoothly, control the d4 square, and challenge Black's control of the center."
+        "Black: After 6.Ndb5 d4 7.Nd5, play 7...Na6 to stop the knight fork on the king and rook, then develop quickly and challenge the knights.",
+        "White: Play 6.Ndb5 and, after 6...d4, 7.Nd5. Use the lead in activity before Black has time to castle.",
+        "Black: Keep the advanced d-pawn protected. If White's early activity runs out, it cramps White's position.",
+        "White: After 7.Nd5, undermine Black's advanced centre with e3 to open lines while Black's king is still on e8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:36:43.415Z"
@@ -82933,7 +82933,7 @@
     "moves": "1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 Bb4",
     "name": "Semi-Slav Defense: Romih Variation",
     "analysis_json": {
-      "description": "The Romih Variation is a subtle and strategic sideline in the Semi-Slav Defense, characterized by the move 6...Bb4. Black immediately challenges White's central setup by pinning the c3-knight, often intending to trade the bishop for the knight to create structural imbalances. This leads to a complex, strategic battle where Black aims to exploit White's potential doubled pawns, while White seeks to leverage the bishop pair and greater space. It's an excellent choice for players who enjoy nuanced positional struggles and are comfortable playing with less common structures.",
+      "description": "The Romih Variation is a subtle and strategic sideline in the Semi-Slav Defence, characterised by the move 6...Bb4. Black immediately challenges White's central setup by pinning the c3-knight, often intending to trade the bishop for the knight to create structural imbalances. This leads to a complex, strategic battle where Black aims to exploit White's potential doubled pawns, while White seeks to leverage the bishop pair and greater space. It's an excellent choice for players who enjoy nuanced positional struggles and are comfortable playing with less common structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -82973,7 +82973,7 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair, prepare the e3-e4 pawn break to open the center, and expand on the kingside.",
+        "White: Castle and prepare the e3-e4 break to open the centre. If Black has exchanged on c3, an open position also suits White's bishop pair.",
         "Black: Exchange on c3 (...Bxc3), blockade the doubled c-pawns, control the e4-square, and create counterplay on the queenside.",
         "White: Break the pin with a3, forcing Black's hand, and then continue with central development aiming for a space advantage.",
         "Black: Maintain the pin on c3 to restrict White's development and force concessions before deciding on the central pawn structure."
@@ -85226,7 +85226,7 @@
       "icsbot": "Romi Variation, QGD "
     },
     "analysis_json": {
-      "description": "The Romih Variation is a provocative and strategically complex line within the Semi-Slav Defense, immediately challenging White's setup with the Nimzo-Indian-style pin 6...Bb4. Black's primary idea is often to exchange on c3, accepting the bishop pair for White in exchange for long-term structural advantages in the form of doubled pawns. This opening leads to a rich, imbalanced struggle ideal for strategic players who enjoy creating early tension and are adept at exploiting positional weaknesses.",
+      "description": "The Romih Variation is a provocative and strategically complex line within the Semi-Slav Defence, immediately challenging White's setup with the Nimzo-Indian-style pin 6...Bb4. Black's primary idea is often to exchange on c3, accepting the bishop pair for White in exchange for long-term structural advantages in the form of doubled pawns. This opening leads to a rich, imbalanced struggle ideal for strategic players who enjoy creating early tension and are adept at exploiting positional weaknesses.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -85268,7 +85268,7 @@
       "common_plans": [
         "Black: Exchange on c3 (...Bxc3+) to create doubled pawns, then blockade and target the weak c4-pawn. Prepare the central ...e5 break. Develop pieces to control light squares.",
         "White: Use the bishop pair to create threats and control the board. Prepare the e3-e4 pawn break to open the position. Play a3 to force the bishop's decision and gain space on the queenside.",
-        "Black: Maintain the pin and pressure on c3, forcing White to react and potentially misplace pieces. Complete development and seek counterplay on the queenside or in the center.",
+        "Black: Maintain the pin and pressure on c3, forcing White to react and potentially misplace pieces. Complete development and seek counterplay on the queenside or in the centre.",
         "White: Develop harmoniously, often with Qc2, and decide whether to allow the doubled pawns or force the issue with a3. If the exchange occurs, White aims to prove the bishop pair is a superior long-term asset."
       ],
       "version": "1.0",
@@ -127304,7 +127304,7 @@
       "eco_js": "Gruenfeld Defense: Smyslov Defense"
     },
     "analysis_json": {
-      "description": "The Smyslov Defense is a solid and flexible hybrid, blending ideas from the Slav and Grünfeld defenses. Black establishes a firm central foothold with ...d5 and ...c6 before fianchettoing the king's bishop, aiming to control the long diagonal and exert pressure on White's center. The move ...Bg4 introduces a key pin, creating strategic complexity and challenging White's development. This system is perfect for strategic players who enjoy maneuvering and creating subtle, long-term pressure rather than engaging in immediate, sharp tactical battles.",
+      "description": "The Smyslov Defence is a solid and flexible hybrid, blending ideas from the Slav and Grünfeld defences. Black establishes a firm central foothold with ...d5 and ...c6 before fianchettoing the king's bishop, aiming to control the long diagonal and exert pressure on White's centre. The move ...Bg4 introduces a key pin, creating strategic complexity and challenging White's development. This system is perfect for strategic players who enjoy manoeuvring and creating subtle, long-term pressure rather than engaging in immediate, sharp tactical battles.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -127344,8 +127344,8 @@
         "Slav vs. Grünfeld structure"
       ],
       "common_plans": [
-        "Black: Trade the pinned knight on f3 (Bxf3) to disrupt White's pawn structure, play for the ...e5 or ...c5 pawn breaks, and utilize the fianchettoed bishop's power.",
-        "White: Break the pin with h3, develop the queen's bishop (often to e2 or f4), control the center, and potentially launch a queenside expansion with b4 or a central push with d5."
+        "Black: Trade on f3 to remove a defender of d4 and e5, then prepare ...e5 with ...Nbd7 to open the game for the g7-bishop.",
+        "White: Question the bishop with h3 and, after ...Bxf3 Qxf3, use the bishop pair. Qb3 against b7 and d5, or queenside expansion with b4, are the other main ideas."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:43:36.853Z"

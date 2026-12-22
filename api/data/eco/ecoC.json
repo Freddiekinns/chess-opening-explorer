@@ -13908,7 +13908,7 @@
     "name": "French: Tarrasch, Open, 4.exd5 exd5 5.Bb5+ Nc6",
     "scid": "C08b",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch leads to open, classical positions, a stark contrast to the typically closed nature of the French Defense. White's 5.Bb5+ aims to disrupt Black's coordination, while Black's solid 5...Nc6 challenges for central control, often leading to a symmetrical pawn structure. The game becomes a rich strategic and tactical struggle, frequently revolving around control of the d-file and the potential creation of an Isolated Queen's Pawn, making it ideal for players who appreciate clear plans and active piece play.",
+      "description": "This line of the French Tarrasch opens the centre early, unlike the closed positions the French is known for. The e-file is open, and White can take on c5 at any time to leave Black with an isolated d-pawn. White then blockades it on d4, while Black relies on free development and active pieces. It suits players who enjoy clear plans and active piece play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -13948,10 +13948,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Complete development, control the d4-square, and either pressure a symmetrical center or blockade and attack a potential Black Isolated Queen's Pawn.",
-        "Black: Develop harmoniously, challenge for the d-file, and use the dynamic potential of the open position, often embracing an IQP for active piece play.",
-        "White: Exchange on c5 (dxc5) to create an IQP for Black, then aim to control the d4 square and transition to a favorable endgame.",
-        "Black: After ...dxc5, use the active pieces and central space granted by the IQP to generate a middlegame attack against the White king."
+        "White: Develop with Ngf3 and O-O, take on c5, and use Nb3 to hit the c5-bishop and take control of the d4-square in front of the isolated pawn.",
+        "Black: Develop with ...Bd6, ...Nge7 and ...O-O, accept the isolated pawn if White takes on c5, and use the open e-file for the rooks.",
+        "White: Exchange minor pieces once Black has the isolated d-pawn, since it becomes harder to defend as the endgame approaches.",
+        "Black: After White takes on c5 and the f8-bishop recaptures, use the active bishops and the space the d5-pawn gives to create play against the white king before the pieces come off."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:47:51.594Z"
@@ -26586,7 +26586,7 @@
     "name": "French: Winawer, Advance, 4...Ne7 5.Bd2",
     "scid": "C16k",
     "analysis_json": {
-      "description": "A less common but solid reply to the Winawer, 5.Bd2 aims to avoid the doubled pawns that characterize the main lines, steering the game into more positional and strategic channels. White maintains a space advantage and a sound pawn structure, while Black proceeds with the typical French plan of challenging the center via the ...c5 pawn break. This line is perfect for players who enjoy a complex maneuvering game where understanding pawn structures and long-term plans is more critical than sharp, immediate tactics.",
+      "description": "With 5.Bd2 White breaks the pin and makes sure that ...Bxc3 can be answered with Bxc3, keeping the queenside pawns intact. It also prepares Nb5, which offers a trade of dark-squared bishops and eyes the d6-square. Black plays the usual French break ...c5 against the d4-pawn. This line suits players who want a Winawer with less theory than the main lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -26628,8 +26628,8 @@
         "Restricting Black's light-squared bishop"
       ],
       "common_plans": [
-        "White: Support the d4 and e5 pawns, often with f4. Develop pieces to control key squares and prepare a kingside attack. Prevent or control Black's ...c5 break.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center. Maneuver the knight from e7 to f5 to pressure d4. Attack the base of White's pawn chain (d4)."
+        "White: Meet ...c5 with Nb5, trading dark-squared bishops and aiming a knight at the d6-square. Support the centre with Nf3 and Bd3, and look for chances on the kingside.",
+        "Black: Play ...c5 to attack the d4-pawn, the base of White's chain, then add pressure with ...Nbc6 and ...Nf5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:15:47.056Z"
@@ -42775,7 +42775,7 @@
     "name": "Vienna: Smyslov, 3...Bc5 4.Bg2 O-O",
     "scid": "C26g",
     "analysis_json": {
-      "description": "The Smyslov Variation of the Vienna is a quiet and strategic system where White forgoes immediate confrontation in favor of a solid fianchetto setup. The game revolves around long-term positional maneuvering, with White's fianchettoed bishop aiming to control the long diagonal and the critical d5-square. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outplaying their opponents in a subtle, controlled manner.",
+      "description": "The Smyslov Variation of the Vienna is a quiet and strategic system where White forgoes immediate confrontation in favour of a solid fianchetto setup. The game revolves around long-term positional manoeuvring, with White's fianchettoed bishop aiming to control the long diagonal and the critical d5-square. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outplaying their opponents in a subtle, controlled manner.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -42815,8 +42815,8 @@
         "Solid Development"
       ],
       "common_plans": [
-        "White: Play d3, Nge2, and prepare a potential f4-break or simply improve piece placement.",
-        "Black: Solidify with ...d6, challenge for the center with a timely ...d5, and develop the queenside."
+        "White: Play d3 and Nge2, castle, and prepare the f2-f4 break. Na4 can also trade a knight for the bishop on c5.",
+        "Black: Support the e5-pawn with ...d6 and ...Nc6, and give the c5-bishop a retreat on a7 with ...a6. The more active choice is ...c6 followed by ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:31:55.121Z"
@@ -63706,7 +63706,7 @@
       "icsbot": "Bronstein Attack, Latvian "
     },
     "analysis_json": {
-      "description": "The Bronstein Attack is a solid and respected way for White to meet the aggressive Latvian Gambit. By calmly developing, White aims to neutralize Black's early initiative and exploit the long-term structural weaknesses created by the ...f5 push. The resulting positions are sharp and unbalanced, offering a rich tactical battle where Black's active queen is both a major threat and a potential target, making it ideal for players who enjoy navigating complex, double-edged scenarios.",
+      "description": "The Bronstein Attack is a solid and respected way for White to meet the aggressive Latvian Gambit. By calmly developing, White aims to neutralise Black's early initiative and exploit the long-term structural weaknesses created by the ...f5 push. The resulting positions are sharp and unbalanced, offering a rich tactical battle where Black's active queen is both a major threat and a potential target, making it ideal for players who enjoy navigating complex, double-edged scenarios.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -63747,10 +63747,10 @@
         "Central Pawn Struggle"
       ],
       "common_plans": [
-        "White: Complete development with Nc3 and O-O, then challenge Black's central pawn on e4 with the f2-f3 push. Aim to trade Black's active queen or prove it is a liability.",
-        "Black: Develop quickly with ...Nc6 and ...Be7 to support the e4-pawn and prepare castling. Use the active queen to create threats and prevent White from consolidating.",
-        "White: Maneuver the knight from c4 to e3 (via d1 or b2) to control key central squares and prepare an attack.",
-        "Black: Seek to open the f-file for the rook after castling, creating direct threats against White's king position."
+        "White: Castle and play Nc3, which attacks the e4-pawn and prepares Nd5 against the queen and the c7-pawn. Then open the position with f2-f3.",
+        "Black: Retreat the queen to d8 or f7 so that ...Nf6 can protect the e4-pawn, then play ...Be7 and castle.",
+        "White: Bring the knight from c4 to e3, where it controls d5 and f5 and helps to blockade the e4-pawn.",
+        "Black: Castle kingside and use the half-open f-file to press against the f2-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:49:13.569Z"

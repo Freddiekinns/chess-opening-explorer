@@ -1,7 +1,7 @@
 # Move explorer: play a move, and the page follows
 
-**Status:** draft for the owner, 2026-12-22, issue #304. Screens are not
-designed yet; the prototypes in step 1 settle them. **Evidence:**
+**Status:** draft for the owner, 2026-12-22, issue #304. Three clickable
+prototypes exist; the owner has not picked one yet. **Evidence:**
 `docs/reviews/2026-12-22-move-explorer-research.md`. **Builds on:**
 `docs/proposals/2026-08-16-board-search-prd.md`, whose position graph, URL and
 crawler rules still stand. This replaces its scope: that document left out
@@ -38,7 +38,8 @@ board with a table of percentages would be a copy.
 
 ## Not goals
 
-- No engine evaluation, no free piece placement, no drilling or courses.
+- No engine evaluation, no free piece placement, no courses, no scheduled
+  drilling. Practising the line on the board is in: see below.
 - No "you should have played X". Our opening names can't support that claim: a
   November test found about half the top "leaks" were gaps in our catalogue.
 - No new indexable pages. Google dropped thousands of thin pages here once.
@@ -54,6 +55,10 @@ still in a normal opening.
 - No live Lichess lookups as people move. Show what we have data for, let people
   go a little off book, then stop.
 - The visitor's own games can be a separate, later build.
+- Video, and practising a line until you can reach the position from memory, are
+  main parts of it. The aim is the opening pages' content in a moving form.
+- It must not look or feel vibe-coded. He likes WhyThisMove's idea and not its
+  finish.
 
 ## Approaches to the data
 
@@ -78,6 +83,19 @@ Our stats cover named openings only. Real games leave those quickly.
 off book". For the owner to confirm. Start with 16,000: it brings most of the
 gain, and the file size stays manageable.
 
+### What B costs
+
+Measured on 798 positions from today's stats files.
+
+|                                            | Per position | 16,000 more | 50,000 more |
+| ------------------------------------------ | ------------ | ----------- | ----------- |
+| Today's format                             | 1,898 bytes  | 30 MB       | 95 MB       |
+| Slim: one list of 8 moves, counts by level | 393 bytes    | 6 MB        | 20 MB       |
+| Slim, zipped                               | 147 bytes    | 2 MB        | 7 MB        |
+
+The served data is 101 MB today, so 16,000 positions in the slim format add
+about 6%. A visitor downloads one position at a time, well under 1 KB each.
+
 ## How it behaves
 
 Every position is in one of three states.
@@ -94,6 +112,45 @@ Every position is in one of three states.
   says where it can lead.
 - **Moves can be played on the board or tapped in the list.** Back undoes one
   move. The address holds the line, so a position can be shared.
+
+### Practising a line
+
+"Practise" sits beside the move list and works on the line just played, named or
+not. The pieces go back to the start and the visitor plays their own side from
+memory while the other side replies. A wrong move is refused; a second wrong try
+shows the right one. It ends with the moves to go over, "Go again" and "Back to
+exploring". It follows the owner's rules for the existing play-through: the
+board never moves or resizes, and it ends by leading back. Build it on that
+play-through, not beside it.
+
+### How it avoids looking generated
+
+- **One screen, one job.** The board and one panel. No cards inside cards, no
+  dashboard of tiles, no badges, icons or decoration that carry no information.
+- **Every sentence is true of this position.** Text is either written for the
+  opening or worked out from the counts. No filler where we know nothing.
+- **It says where its knowledge ends**, and keeps the last opening's content
+  labelled with the move it belongs to.
+- **The site's own look**: its board, type, colours and wording, with orange
+  only where the design rules allow it.
+- **The details hold up on a phone**: dragging and tapping both work, nothing
+  jumps, long names and long lines fit.
+- **A reviewer who did not build it** checks both sizes before the owner does.
+
+### The three prototypes
+
+A private page the owner can open on a phone. All three share the board, the
+practice and the content, and differ in how they present the moves.
+
+| Version   | Next moves are                                                     | Strong at                                | Weak at                                    |
+| --------- | ------------------------------------------------------------------ | ---------------------------------------- | ------------------------------------------ |
+| **Table** | One line each, your level beside experts; Moves, Learn, Watch tabs | Comparing levels at a glance             | Closest to what other sites do             |
+| **Page**  | Sentences with playable moves in them, then one page of content    | Reads like a book; least like a database | Slower to compare several moves            |
+| **Map**   | Blocks sized by popularity, tinted by results, two or three deep   | Seeing where a position leads            | Cramped on a phone, takes a moment to read |
+
+They hold 1,505 named openings with current figures and 1,380 unnamed positions
+counted from 400,000 games of August 2021. Those older figures are for the
+prototype only. Video pictures are missing because the private page blocks them.
 
 ### What leads and what folds away
 
@@ -149,9 +206,8 @@ prototypes, on a phone:
   download each. The cheapest route is to let the next monthly run count the
   longer list, label those positions as one month of data, and let the
   three-month window fill up behind it.
-- **Size.** The served data is 101 MB today, 25 MB of it per-position stats. Use
-  a slimmer record for unnamed positions, and check the deployed size before
-  committing the files.
+- **Size.** Use the slim record above for unnamed positions, and check the
+  deployed size before committing the files.
 - **One small response per position**, with every level in it, so changing level
   costs nothing. Overview and videos load when their panel opens. Cached like
   other `api/data/` routes.
@@ -162,8 +218,7 @@ prototypes, on a phone:
 
 ## Order of work
 
-1. **Prototypes.** Two or three clickable versions, phone and desktop, with real
-   data. The owner picks one on a real phone.
+1. **Prototypes.** Built 2026-12-22. The owner picks one on a real phone.
 2. **Data.** Position graph, longer position list, the new response.
 3. **The explorer**, with links from home, opening pages and Analyse.
 4. **Your games.**
@@ -201,9 +256,10 @@ The data work can start before the screens are settled. Launch waits for both.
 
 ## Open for the owner
 
-1. The name and place in the menu. "Explore" sits oddly beside "Discover", and
+1. Which prototype, or which parts of each.
+2. The name and place in the menu. "Explore" sits oddly beside "Discover", and
    the phone menu has three tabs on purpose.
-2. Whether 16,000 extra positions is the right start.
+3. Whether 16,000 extra positions is the right start.
 
 ## Left to the builder
 

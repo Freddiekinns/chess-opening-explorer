@@ -9486,9 +9486,9 @@
         "Targeting Weak Squares"
       ],
       "common_plans": [
-        "White aims to quickly complete development with Nf3 and O-O, then recapture on e4 with the knight, creating a strong central presence and attacking chances.",
-        "White often generates a kingside attack using the active Bc4, a knight on f3, and potentially a queen lift (e.g., Qe2).",
-        "Black's primary plan is to consolidate, complete development (with ...Nf6, ...e6, ...Be7), and neutralize White's initiative, hoping to make the extra pawn count in the long run.",
+        "White: Take on e4 if Black leaves the pawn unprotected. Otherwise play d3 to open more lines for the pieces in return for the pawn.",
+        "White: Once the e4-pawn no longer controls f3, develop with Nf3 and O-O and use the c4-bishop's pressure on f7.",
+        "Black's primary plan is to consolidate, complete development (with ...Nf6, ...e6, ...Be7), and neutralise White's initiative, hoping to make the extra pawn count in the long run.",
         "Black can challenge White's central control by preparing a ...c5 pawn break or by developing the queenside to create counterplay."
       ],
       "books": [
@@ -92664,7 +92664,7 @@
     "name": "Trompowsky: 2...c5 3.Bxf6 gxf6 4.d5",
     "scid": "A45q",
     "analysis_json": {
-      "description": "This sharp variation of the Trompowsky creates a highly unbalanced and strategically complex middlegame. White aims to exploit Black's compromised pawn structure and central space advantage, while Black seeks dynamic counterplay using the bishop pair and the open g-file. The resulting positions are rich and double-edged, appealing to players who enjoy navigating structural imbalances and fighting for the initiative from the very first moves.",
+      "description": "This sharp variation of the Trompowsky creates a highly unbalanced and strategically complex middlegame. White aims to exploit Black's compromised pawn structure and central space advantage, while Black seeks dynamic counterplay using the bishop pair and the half-open g-file. The resulting positions are rich and double-edged, appealing to players who enjoy navigating structural imbalances and fighting for the initiative from the very first moves.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -92706,9 +92706,9 @@
       ],
       "common_plans": [
         "White: Solidify the d5-pawn with c4 and Nc3, expand on the queenside, and aim to trade pieces to exploit Black's pawn weaknesses in the endgame.",
-        "Black: Pressure the d5-pawn with ...Qb6, use the open g-file for a kingside attack with ...Rg8, and activate the bishop pair to create counterplay.",
+        "Black: Play ...Qb6 to attack the b2-pawn, which White's bishop no longer guards. Use the half-open g-file with ...Rg8 and bring the dark-squared bishop out with ...Bh6, since White has no bishop to oppose it.",
         "White: Restrain Black's pieces, particularly the light-squared bishop, and prevent Black from achieving a successful pawn break with ...e6 or ...f5.",
-        "Black: Prepare the ...e6 pawn break to challenge White's center and free the c8-bishop, aiming to create a dynamic and open position where the bishops can thrive."
+        "Black: Prepare the ...e6 pawn break to challenge White's centre and free the c8-bishop, aiming to create a dynamic and open position where the bishops can thrive."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:32:02.346Z"
@@ -117687,7 +117687,7 @@
     "name": "Benko Gambit: Fianchetto Variation",
     "scid": "A58k",
     "analysis_json": {
-      "description": "The Fianchetto Variation is White's most solid and popular response to the Benko Gambit, aiming to neutralize Black's powerful dark-squared bishop. Black sacrifices a pawn for enduring pressure on the queenside via the open a- and b-files, creating a strategically complex game where dynamic compensation battles against a material advantage. This opening is perfect for patient, strategic players who enjoy wielding long-term initiative and understand how to convert pressure into tangible gains.",
+      "description": "The Fianchetto Variation is White's most solid and popular response to the Benko Gambit, aiming to support the d5-pawn from g2 and keep the king safe. Black sacrifices a pawn for enduring pressure on the queenside via the half-open a- and b-files, creating a strategically complex game where dynamic compensation battles against a material advantage. This opening is perfect for patient, strategic players who enjoy wielding long-term initiative and understand how to convert pressure into tangible gains.",
       "style_tags": [
         "Gambit",
         "Positional",
@@ -117728,10 +117728,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black: Place rooks on the a- and b-files (...Rb8, ...Ra7), exert pressure with the Bg7, and create weaknesses in White's queenside.",
-        "White: Complete development with Bg2 and O-O, neutralize Black's pressure, challenge control of the long diagonal, and consolidate the extra pawn.",
-        "Black: Maneuver the f6-knight (often to d7) to support the queenside and prepare a central break with ...e6.",
-        "White: Use the d5-pawn to cramp Black and seek a timely e2-e4 pawn break to seize the center and release the position."
+        "Black: Castle and put rooks on the a- and b-files, often with ...Qa5 or ...Qb6. Together with the g7-bishop they tie White to the defence of the a2- and b2-pawns.",
+        "White: Complete development with Bg2 and O-O, shore up the queenside with Rb1 and b3, and consolidate the extra pawn.",
+        "Black: Manoeuvre the f6-knight (often to d7) to support the queenside and prepare a central break with ...e6.",
+        "White: Use the d5-pawn to cramp Black and seek a timely e2-e4 pawn break to seize the centre and release the position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:26:47.328Z"

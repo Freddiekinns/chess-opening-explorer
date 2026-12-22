@@ -254,3 +254,7 @@ file, so a file with no test shows at 0% instead of vanishing from the total.
 - Respect `prefers-reduced-motion` for animations
 - Measure `scrollHeight` for expand/collapse animations rather than CSS
   `max-height`
+- A new third-party origin (script, fetch, image or iframe) goes in the CSP in
+  `vercel.json` too. It is report-only, so a missing one shows in the console
+  and breaks nothing yet. PostHog's hosts are in it although previews never load
+  PostHog: a clean preview console does not cover them.

@@ -92,6 +92,81 @@ describe('what cannot change within a deployment is cached for longer than a vis
   });
 });
 
+describe('every response carries the standard security headers', () => {
+  /**
+   * helmet() sits in server.js, which production never runs: Vercel serves the
+   * static build and the function wrappers, so until 2026-12-22 the live site
+   * sent HSTS and nothing else. vercel.json is where headers reach both.
+   *
+   * `/api/explorer` is left out because the guard above allows it no entry.
+   */
+  const vercel = JSON.parse(read('vercel.json'));
+  const headersFor = (pathname) =>
+    Object.fromEntries(
+      (vercel.headers || [])
+        .filter((h) => new RegExp(`^${h.source}$`).test(pathname))
+        .flatMap((h) => h.headers.map(({ key, value }) => [key, value]))
+    );
+
+  const paths = [
+    '/',
+    '/analyse',
+    '/opening/rnbqkbnr%2Fpppppppp%2F8%2F8%2F4P3%2F8%2FPPPP1PPP%2FRNBQKBNR%20b%20KQkq%20-%200%201',
+    '/api/openings/browse',
+    '/api/personal/games',
+    '/assets/index-abc123.js',
+    '/sitemap-index.xml',
+  ];
+
+  test.each(paths)('%s', (pathname) => {
+    expect(headersFor(pathname)).toMatchObject({
+      'X-Content-Type-Options': 'nosniff',
+      'Referrer-Policy': 'strict-origin-when-cross-origin',
+      'X-Frame-Options': 'DENY',
+      'Permissions-Policy': expect.stringContaining('camera=()'),
+      'Content-Security-Policy-Report-Only': expect.stringContaining("default-src 'self'"),
+    });
+  });
+
+  // Config headers override a function's own, so a TTL on the site-wide rule
+  // would flatten every route's caching at once.
+  test('they bring no Cache-Control with them', () => {
+    expect(headersFor('/')).not.toHaveProperty('Cache-Control');
+    expect(headersFor('/api/personal/games')).not.toHaveProperty('Cache-Control');
+  });
+
+  const policy = Object.fromEntries(
+    (headersFor('/')['Content-Security-Policy-Report-Only'] || '')
+      .split(';')
+      .map((d) => d.trim().split(/\s+/))
+      .map(([name, ...sources]) => [name, sources])
+  );
+
+  // Each origin is checked against the file that uses it, so moving a host in
+  // the code without the policy fails here, not in a visitor's console.
+  test.each([
+    ['frame-src', 'https://www.youtube-nocookie.com', 'components/detail/VideoGallery.tsx'],
+    ['connect-src', 'https://eu.i.posthog.com', 'lib/analytics.ts'],
+  ])('%s allows %s', (directive, origin, file) => {
+    expect(read(`packages/web/src/${file}`)).toContain(origin);
+    expect(policy[directive]).toContain(origin);
+  });
+
+  test('img-src allows the video thumbnails', () => {
+    expect(policy['img-src']).toContain('https://i.ytimg.com');
+  });
+
+  // posthog-js derives this host from api_host and loads its config from it.
+  test.each(['script-src', 'connect-src'])('%s allows the PostHog asset host', (directive) => {
+    expect(policy[directive]).toContain('https://eu-assets.i.posthog.com');
+  });
+
+  test('scripts are never allowed inline', () => {
+    expect(policy['script-src']).toBeDefined();
+    expect(policy['script-src']).not.toContain("'unsafe-inline'");
+  });
+});
+
 describe('the middleware matcher lets the static SEO files through', () => {
   /**
    * The matcher is a broad negative lookahead, so anything not named in it

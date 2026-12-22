@@ -360,7 +360,8 @@ export default async function middleware(request: Request): Promise<Response> {
       return new Response(swapRoutePreloads(await page.text(), pathname), {
         headers: {
           'content-type': 'text/html; charset=utf-8',
-          'cache-control': 's-maxage=86400, stale-while-revalidate=604800',
+          'cache-control':
+            page.headers.get('cache-control') ?? 'public, max-age=0, must-revalidate',
         },
       });
     }

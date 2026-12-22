@@ -184,6 +184,12 @@ scripts.
 
 ## Analytics
 
+**Page URLs can carry a player's name** (`?username=` on `/analyse` and its
+links to openings), so PostHog's `before_send` hook in `lib/analytics.ts` takes
+that parameter out of every property. It has to be there, not in `trackEvent`:
+the SDK adds `$session_entry_url`, `$referrer` and the whole of `$pageleave`
+itself. A new URL parameter holding anything personal must be added to it.
+
 **Page views are Vercel's, events are PostHog's.** Vercel Web Analytics is on
 (dashboard → Analytics) even though its API answers "Web Analytics not found" —
 a review once reported it disabled on that evidence. Custom events are Pro-only

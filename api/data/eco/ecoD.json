@@ -4501,8 +4501,8 @@
         "Surprise Weapon"
       ],
       "common_plans": [
-        "White: Sacrifice the e-pawn for rapid development (Nc3, Nf3, Bc4), control of the e-file, and a swift kingside attack.",
-        "Black: Accept the gambit (dxe4), consolidate the central pawn majority, and carefully defend against White's initiative, often returning the material to neutralize the pressure."
+        "White: After 3...dxe4, push the d-pawn one more step to gain space and hinder ...Nc6, then develop with Nc3 and open lines with f2-f3.",
+        "Black: Accept with 3...dxe4, develop with ...Nf6, and keep White's knight out of b5 with ...a6. Giving the e4-pawn back for easy development is often a good choice."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:20:54.076Z"
@@ -6536,10 +6536,10 @@
         "Struggle for the Center"
       ],
       "common_plans": [
-        "White aims to solidify the center, often with d5, and exploit Black's pawn weaknesses in the long run, sometimes expanding on the queenside.",
+        "White aims to open the centre with dxc5 before Black is developed, bringing out the pieces with Nc3 and Nf3 and castling queenside or kingside to suit. The doubled f-pawns are a long-term target.",
         "Black seeks dynamic counterplay using the bishop pair and the open g-file for a kingside attack, often with ...Rg8 and ...h5-h4.",
-        "White may play on the light squares, trying to restrict Black's active bishops and create a favorable endgame.",
-        "Black challenges White's central control immediately and tries to keep the position fluid to maximize piece activity and avoid a static position."
+        "White may play on the light squares, trying to restrict Black's active bishops and create a favourable endgame.",
+        "Black challenges White's central control immediately and tries to keep the position fluid to maximise piece activity and avoid a static position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:32:37.690Z"
@@ -38996,7 +38996,7 @@
     "name": "QGA: 3.Nf3 c5 4.d5 e6",
     "scid": "D21m",
     "analysis_json": {
-      "description": "This ambitious line against the Queen's Gambit Accepted immediately creates a tense, asymmetrical position reminiscent of the Benoni Defense. Black challenges White's central ambitions, leading to a complex strategic battle where White's space advantage is pitted against Black's potential for queenside counterplay. This opening is perfect for dynamic players who thrive on complex structures and are comfortable handling long-term strategic tension.",
+      "description": "This ambitious line against the Queen's Gambit Accepted immediately creates a tense, asymmetrical position reminiscent of the Benoni Defence. Black challenges White's central ambitions, leading to a complex strategic battle where White's space advantage is pitted against Black's potential for queenside counterplay. This opening is perfect for dynamic players who thrive on complex structures and are comfortable handling long-term strategic tension.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -39039,8 +39039,8 @@
         "Queenside Pawn Majority"
       ],
       "common_plans": [
-        "White: Solidify the d5-pawn, use space to prepare a kingside attack (often with f2-f4), and control key central squares.",
-        "Black: Undermine the d5-pawn (e.g., ...b5, ...Nbd7-b6), create queenside counterplay with the pawn majority, and solve the development of the light-squared bishop."
+        "White: Choose between 5.Nc3, when 5...exd5 6.Qxd5 leads towards a quiet queen exchange, and 5.e4, which keeps a pawn on d5 and more tension. The c4-pawn can be won back later.",
+        "Black: Exchange on d5 to open the c8-bishop's diagonal, then develop with ...Nf6 and ...Bd6. The extra c-pawn gives Black some queenside space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:01:11.370Z"
@@ -45352,7 +45352,7 @@
       "icsbot": "Smyslov Variation, QGA "
     },
     "analysis_json": {
-      "description": "The Smyslov Variation is a sophisticated and flexible response to the Queen's Gambit Accepted, characterized by Black's plan to fianchetto the dark-squared bishop with 4...g6. Instead of directly fighting for the center with pawns, Black aims to control it from the flank, creating a solid, Grünfeld-like setup. This opening leads to a strategically complex game, ideal for positional players who enjoy subtle maneuvering and long-term pressure against the opponent's central structure.",
+      "description": "The Smyslov Variation is a sophisticated and flexible response to the Queen's Gambit Accepted, characterised by Black's plan to fianchetto the dark-squared bishop with 4...g6. Instead of directly fighting for the centre with pawns, Black aims to control it from the flank, creating a solid, Grünfeld-like setup. This opening leads to a strategically complex game, ideal for positional players who enjoy subtle manoeuvring and long-term pressure against the opponent's central structure.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -45395,7 +45395,7 @@
       ],
       "common_plans": [
         "White's Plan: Recapture on c4, complete development, and use the central space advantage to control the game, often by preparing the e4 push or expanding on the queenside.",
-        "Black's Plan: Fianchetto the bishop to g7 to pressure White's center from the flank, followed by a timely ...c5 pawn break to undermine White's d4-pawn.",
+        "Black's Plan: Fianchetto the bishop to g7 to pressure White's centre from the flank, followed by a timely ...c5 pawn break to undermine White's d4-pawn.",
         "Strategic Battle: The game often revolves around White's attempt to consolidate their central control versus Black's long-term pressure on the long diagonal and d4-square."
       ],
       "version": "1.0",
@@ -72706,7 +72706,7 @@
     "name": "QGD: Semi-Tarrasch, 5.e3 a6 6.cxd5",
     "scid": "D40e",
     "analysis_json": {
-      "description": "This variation of the Semi-Tarrasch leads to a balanced and highly strategic game. By exchanging on d5, White clarifies the central pawn structure, avoiding the sharp positions associated with an Isolated Queen's Pawn. The resulting middlegames are often a slow burn, revolving around piece maneuvering, control of the d4-square, and long-term plans, making it ideal for patient, positional players who enjoy accumulating small advantages.",
+      "description": "By exchanging with 6.cxd5 White asks Black to choose a structure. After 6...exd5 White can take on c5 and leave Black with an isolated d-pawn, in return for active pieces. After 6...Nxd5 Black avoids that weakness but gives White a freer hand in the centre. It suits players who are comfortable with isolated-pawn positions from either side.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -72747,9 +72747,9 @@
         "Symmetrical Pawn Structures"
       ],
       "common_plans": [
-        "White: Develop with Be2, O-O, b3, and Bb2 to control the center and prepare a potential minority attack with b4-b5.",
-        "Black: Solidify the center, develop with ...Be7 and ...O-O, and solve the problem of the light-squared bishop, often via the ...b6-Bb7 fianchetto.",
-        "Both sides maneuver to improve piece placement and provoke weaknesses before committing to a decisive plan.",
+        "White: Develop with Bd3 or Be2 and O-O. If Black has recaptured with the pawn, take on c5 and place a knight on d4 in front of the isolated pawn.",
+        "Black: Recapture with ...exd5 for active piece play, with the option of ...c4 to gain queenside space, or choose ...Nxd5 to keep the structure sound.",
+        "Both sides manoeuvre to improve piece placement and provoke weaknesses before committing to a decisive plan.",
         "Black often prepares the ...b5 pawn break to gain space on the queenside and create counterplay."
       ],
       "version": "1.0",
@@ -83298,7 +83298,7 @@
     "name": "Semi-Slav: Bogoljubow, 7.O-O O-O 8.b3",
     "scid": "D46d",
     "analysis_json": {
-      "description": "This variation of the Semi-Slav is a quiet and highly strategic system, eschewing the sharp tactical battles of the Meran for a more patient game of maneuver. White's plan with 8.b3 is to complete development by fianchettoing the light-squared bishop to b2, where it will exert long-term pressure on the center and kingside. The resulting positions are often closed or semi-closed, demanding a deep understanding of pawn structures and piece placement, making it ideal for positional players who enjoy accumulating small advantages.",
+      "description": "This is a quiet, strategic line of the Semi-Slav that avoids the sharp Meran. With 8.b3 White protects the c4-pawn and prepares to develop the dark-squared bishop to b2, where it supports the e5-square. Both sides finish developing before opening the centre. It suits positional players who like to build up slowly.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -83338,9 +83338,9 @@
         "Fianchetto Bishop Pressure"
       ],
       "common_plans": [
-        "White: Complete development with Bb2, then prepare the central e3-e4 push, often supported by moves like Qe2 and Re1. Alternatively, White can launch a queenside minority attack with b4-b5.",
+        "White: Complete development with Bb2 and Qe2, bring the rooks to the centre, and prepare the e3-e4 push.",
         "Black: Prepare the liberating ...c5 pawn break to challenge White's d4-pawn and open lines for the pieces. Black will often play ...b6 and ...Bb7 to counter White's fianchetto and control the long diagonal.",
-        "Both sides maneuver to control the key e4-square, which is often the central pivot of the entire middlegame struggle."
+        "Both sides manoeuvre to control the key e4-square, which is often the central pivot of the entire middlegame struggle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:51:38.983Z"

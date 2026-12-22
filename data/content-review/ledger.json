@@ -46474,5 +46474,65 @@
     "verdict": "fixed",
     "contentHash": "b25eddefcabe4f63",
     "notes": "Plans gave f4 and 'piece lifts'; now the standard e5 push and queenside play. Spelling."
+  },
+  "rnbqkbnr/ppp3pp/8/3pN3/2B1p3/8/PPPP1PPP/RNBQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "a26373edc2d2fd2c",
+    "notes": "Plans now give the critical 5.Qh5+ g6 6.Nxg6. Spelling."
+  },
+  "r1bq1rk1/pp2ppbp/2n2np1/3p4/2PP4/2N2N2/PP2BPPP/R1BQ1RK1 w - - 3 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "108b5baf475a194e",
+    "notes": "Plan 3 was generic. Spelling."
+  },
+  "rnbqkb1r/pppp1ppp/8/4P3/2P1n3/P7/1P2PPPP/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "f23658a4b69fd782",
+    "notes": "Threatened White's d-pawn, which left the board on move 3, and did not say White is a pawn up. The ...Bb4 move is a check, not a pin."
+  },
+  "rnbq1rk1/pp3pbp/3ppnp1/2pP4/2P1P3/2NB4/PP2NPPP/R1BQ1RK1 b - - 1 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "094729cddf8beb6b",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r1bq1rk1/pppnppbp/3p1np1/6B1/2PPP3/2N5/PP2BPPP/R2QK1NR w KQ - 4 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "63b0104984ec2e3e",
+    "notes": "Plan 4 sent the d7-knight to f8, where the rook stands, instead of c5; plan 3 claimed a pin on f6 that the e7-pawn prevents. Spelling."
+  },
+  "rnbq1rk1/1p3pbp/p2p1np1/2pP4/P3P3/2NB1N1P/1P3PP1/R1BQK2R b KQ - 0 10": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "c3245dd410a88b6d",
+    "notes": "Relied on ...f5 for Black and on f4 for White with a knight on f3; now ...c4 with ...Nc5, and White's e5 break."
+  },
+  "rnbq1rk1/p1p1ppbp/1p1p1np1/8/2PPP3/2N1BP2/PP4PP/R2QKBNR w KQ - 0 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "274fdcc3439228f1",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r1bqkbnr/pp1n1ppp/2pp4/4p3/2BPP3/5N2/PPP2PPP/RNBQ1RK1 b kq - 1 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "d9c750e6bf725575",
+    "notes": "Plan 1 had White expanding with a3 and b4; the standard plan is Nc3, Re1 and a4. Black move-order point added. Spelling."
+  },
+  "r1bqnrk1/ppp1npbp/3p2p1/3Pp3/2P1P3/2N5/PP2BPPP/R1BQNRK1 w - - 3 10": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "8e22978d88e62fb3",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r1bqkb1r/pppp1ppp/2n5/3n4/3pP3/5N2/PPP2PPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "aedc0e658374bba7",
+    "notes": "Gave White a d5-pawn already and said Black 'recaptures'; White still has to retake on d5, and Black is a pawn up on d4 for now."
   }
 }

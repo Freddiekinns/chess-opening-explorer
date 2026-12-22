@@ -56,6 +56,28 @@ stay in sync** with `colors_and_type.css`. Update both in the same commit.
   muted-brick loss); loss is deliberately dimmer than win so bad results recede.
   Never substitute a generic chart palette for either.
 
+## The owner's decisions
+
+Settled calls. Check them before proposing a change, and don't reopen one in a
+review. Add a new one here when the owner makes it: auto-memory stays on one
+machine, so cloud runs never see it.
+
+- **Orange stays on the variation half of an opening title**
+  (`.titleVariation`). It separates the variation from the family name, and is
+  the exception to the bookmark-ribbon rule.
+- **Never normalise Defense/Defence.** Opening names come from Lichess and stay
+  as they are, even when both spellings share a screen.
+- **No "In White's plan" or "In Black's plan" tags** on Next moves rows, on any
+  layout.
+- **A review removes and corrects.** It should leave the page calmer. List any
+  additions separately, and build them only if asked.
+- **Plain labels.** Reuse the copy already on the site before inventing a label,
+  and avoid marketing phrases such as "Strategic Peak".
+- **Practice is judged on a real phone.** Desktop matches the phone layout's
+  calm. One typeface and one size per surface. Practice never moves or resizes
+  the board or scrolls the page, and it finishes by leading back to the opening
+  page, not on to the next line. Watch stays.
+
 ## Working practice
 
 For throwaway visuals (slides, mocks, prototypes), copy assets out and produce

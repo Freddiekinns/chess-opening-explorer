@@ -42,7 +42,7 @@ both bare `jest` and cover only the backend half. Type errors surface from
 That fourth row is not belt-and-braces: the sitemap `lastmod` bug passed its own
 unit tests and was only exposed by a real `build:vercel` run.
 
-Four habits, each of which has already cost this repo a regression or a wasted
+Five habits, each of which has already cost this repo a regression or a wasted
 session:
 
 - **Fix a bug by writing the failing test first.** Reproduce it, confirm it
@@ -55,6 +55,25 @@ session:
   refactor what isn't broken. Every changed line should trace to the request.
 - **Prefer the smallest thing that works.** No abstraction for a single caller,
   no configurability nobody asked for.
+- **Settle a new visual surface before building it.** Show the owner phone and
+  desktop mock-ups with real data and a short "done when" list, and build the
+  one they pick. Before they see the build, a reviewer that didn't write it
+  checks screenshots at both sizes and answers: what does the learner now know,
+  and where do they go next? #276 was dropped because nothing came after the
+  guess, which only showed once it was built. A small fix doesn't need this, and
+  the nightly experiment follows its charter's gates.
+
+### Long runs: keep the state outside the context
+
+A session runs as long as the work needs. What costs is bulk carried from turn
+to turn, and what goes wrong is a decision lost when the context compacts.
+
+- **Write down the plan, the decisions and what is left** as you go, where a
+  fresh context will find them: the PR description, the issue, or the plan file.
+  Re-read it after a compaction before carrying on.
+- **Commit each finished step**, so the branch says where the work has got to.
+- **Keep bulk out.** Send long output to a file and read the lines that matter.
+- **Start a fresh session for unrelated work**, not because one is long.
 
 ## Conventions
 

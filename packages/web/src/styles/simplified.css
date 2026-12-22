@@ -1408,7 +1408,7 @@ textarea {
 
 /* Complexity tag (generic class applied in VariationItem) aligns with badge palette */
 .complexity-tag {
-  font-family: var(--font-family-sans);
+  font-family: var(--font-family-primary);
   cursor: default;
   user-select: none;
   white-space: nowrap;
@@ -1959,12 +1959,12 @@ textarea {
   top: 100%;
   left: 0;
   right: 0;
-  background: var(--color-bg-secondary);
+  background: var(--surface-elevated);
   border: 1px solid var(--color-border);
   border-top: none;
   border-radius: 0 0 var(--border-radius-large) var(--border-radius-large);
   z-index: 100;
-  box-shadow: var(--shadow-large);
+  box-shadow: var(--shadow-lg);
 }
 
 /* Scrollbar styling for search suggestions */
@@ -2284,7 +2284,7 @@ textarea {
 .nav-logo h1 {
   margin: 0;
   color: var(--color-text-primary);
-  font-size: var(--font-size-h3);
+  font-size: var(--text-2xl);
   font-weight: var(--font-weight-bold);
 }
 
@@ -2683,7 +2683,7 @@ textarea {
   padding: var(--space-6);
   text-align: center;
   background: var(--color-bg-surface);
-  border-radius: var(--border-radius-lg);
+  border-radius: var(--border-radius-large);
   border: 1px solid var(--color-border);
 }
 

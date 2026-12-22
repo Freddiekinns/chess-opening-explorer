@@ -41,3 +41,22 @@ it('reads the popularity file once', () => {
 
   expect(read.mock.calls.filter(([f]) => /popularity_stats\.json$/.test(f))).toHaveLength(1);
 });
+
+it('answers one position from its block of the index exactly as the whole index does', async () => {
+  const VideoAccessService = require('../../packages/api/src/services/video-access-service');
+  const index = JSON.parse(
+    fs.readFileSync(require('path').join(__dirname, '../../api/data/video-index.json'), 'utf8')
+  );
+  const positions = Object.values(index.positions).filter((p) => p.opening?.id);
+  // Every 400th, plus the edges of the file, where a block search would slip.
+  const sample = [...positions.filter((_, i) => i % 400 === 0), positions.at(-1)];
+  const parse = jest.spyOn(JSON, 'parse');
+
+  const service = new VideoAccessService();
+  for (const { opening, videos } of sample) {
+    expect(await service.getVideosForPosition(opening.id)).toEqual(videos);
+  }
+
+  const largest = Math.max(...parse.mock.calls.map(([text]) => text.length));
+  expect(largest).toBeLessThan(1_000_000);
+});

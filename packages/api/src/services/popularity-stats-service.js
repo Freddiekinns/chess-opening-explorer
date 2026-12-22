@@ -17,29 +17,21 @@ function loadPopularityStats() {
       const realStatsPath = pathResolver.getPopularityStatsPath();
       const mockStatsPath = pathResolver.getAPIDataPath('mock_popularity_stats.json');
 
-      let statsPath = mockStatsPath; // Default to mock
-      let useRealStats = false;
-
       if (fs.existsSync(realStatsPath)) {
         const realStatsData = fs.readFileSync(realStatsPath, 'utf8');
         try {
           const realStats = JSON.parse(realStatsData);
           // Check if real stats has meaningful data (more than just empty object)
-          if (Object.keys(realStats).length > 0) {
-            statsPath = realStatsPath;
-            useRealStats = true;
-          }
+          if (Object.keys(realStats).length > 0) popularityStats = realStats;
         } catch {
           // Real stats file is invalid, fall back to mock
         }
       }
 
-      if (!useRealStats) {
+      if (popularityStats === null) {
         console.warn('Using mock popularity stats (real stats not available or empty)');
+        popularityStats = JSON.parse(fs.readFileSync(mockStatsPath, 'utf8'));
       }
-
-      const statsData = fs.readFileSync(statsPath, 'utf8');
-      popularityStats = JSON.parse(statsData);
     } catch (error) {
       console.error('Error loading popularity stats:', error);
       popularityStats = {};

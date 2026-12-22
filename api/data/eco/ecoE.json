@@ -369,7 +369,7 @@
     "name": "Catalan: 3...Bb4+ 4.Bd2 Bxd2+",
     "scid": "E00k",
     "analysis_json": {
-      "description": "This variation of the Catalan sees Black immediately resolve the 'problem' of the light-squared bishop by trading it off. The resulting positions are highly strategic, pitting White's long-term advantage of the bishop pair against Black's solid structure and lack of weaknesses. This opening is ideal for patient, strategic players who enjoy maneuvering and fighting for small, cumulative advantages rather than engaging in immediate tactical complications.",
+      "description": "Black answers the Catalan setup with a check and trades the dark-squared bishops at once. White recaptures on d2 and will fianchetto the remaining bishop on g2, with a little more space. Black has one fewer minor piece to find a square for and can put the central pawns on dark squares with ...d6 and ...e5, which suits the bishop left on c8. It is a good choice for patient players who want a sound position without much theory.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -409,8 +409,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to use the bishop pair, especially the g2 bishop, to create pressure on Black's queenside and center, often preparing an e2-e4 pawn break to open the position.",
-        "Black focuses on maintaining a solid pawn structure, controlling the e4-square to blunt the g2-bishop, and neutralizing White's initiative before transitioning to a favorable endgame."
+        "White: Recapture with Qxd2, then play Bg2 and Nc3 and prepare e4 to gain space, with the g2-bishop pressing on the long diagonal.",
+        "Black: Castle, then choose between ...d6 and ...e5, which gives the c8-bishop room, and ...d5 for a more typical Catalan structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:31:05.985Z"
@@ -44392,7 +44392,7 @@
     "name": "Nimzo-Indian: Classical, Noa, 5.a3 Bxc3+",
     "scid": "E36",
     "analysis_json": {
-      "description": "The Noa Variation of the Classical Nimzo-Indian is a deeply strategic battleground where Black immediately trades the 'Nimzo bishop' to inflict doubled pawns on White. This creates a fundamental imbalance: White gains the long-term advantage of the bishop pair, while Black secures a solid pawn structure and aims to control the crucial e4-square. The resulting middlegames are rich in positional nuance, ideal for players who enjoy long-term planning and exploiting structural weaknesses over sharp, tactical skirmishes.",
+      "description": "In the Noa Variation Black plays an early ...d5 and, when 5.a3 puts the question, gives up the bishop. White recaptures with 6.Qxc3, so the pawn structure stays healthy and White keeps the bishop pair. In return Black develops quickly and uses the e4-square, usually starting with 6...Ne4, which attacks the queen. It suits players who enjoy a clear trade-off between long-term assets and early activity.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -44433,10 +44433,10 @@
         "Light-square vs. Dark-square Control"
       ],
       "common_plans": [
-        "White: Prepare the e2-e4 pawn break to open the position for the bishop pair.",
-        "Black: Establish a firm blockade on the e4-square, often using the ...c5 pawn push and placing a knight on e4.",
-        "White: Utilize the semi-open b-file and the bishop pair to create long-term pressure on the queenside.",
-        "Black: Target White's doubled c-pawns and aim for a favorable endgame where this weakness is more pronounced."
+        "White: Recapture with Qxc3 and meet ...Ne4 with Qc2. Then develop steadily and open the position later, when the bishop pair will count.",
+        "Black: Play ...Ne4 to gain time on the queen, then strike at the centre with ...c5 or with ...Nc6 and ...e5.",
+        "White: Challenge the e4-knight with f3 once ...Qh4+ is no longer a problem, and use cxd5 to loosen its support.",
+        "Black: Make the lead in development count before White is organised. After cxd5 exd5, ...Bf5 supports the e4-knight and lines up against a queen on c2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:18:31.569Z"

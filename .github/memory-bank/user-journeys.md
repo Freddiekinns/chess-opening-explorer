@@ -42,7 +42,7 @@ The dedicated learning environment for mastering a specific position.
 ### Move Mastery
 
 - **Mainline Move Navigation**: Interactive chessboard with a list of historical
-  moves for quick navigation.
+  moves; Flip board turns it and the plans diagram (Practice's colour wins).
 - **Practice Mode (Move Trainer)**:
   - **Interactive Play**: Play through the opening sequence with real-time
     feedback (accepts correct moves, rejects others).
@@ -93,11 +93,11 @@ The dedicated learning environment for mastering a specific position.
   size), so they read as book-like commentary rather than competing data cards.
   (Desktop keeps its carded two-column layout; the container treatment adapts
   per breakpoint while the design language stays shared.)
-- **Compact board controls**: a control row (nav chevrons, Practice, and a "…"
-  button opening a Position bottom sheet with FEN/Copy/Analyse on Lichess) above
-  a full-width move row — a horizontal move carousel by default (auto-scrolled
-  to the current move) that expands to the whole line as a wrapped notation
-  grid, so long openings can be read at a glance.
+- **Compact board controls**: a control row (nav chevrons, Flip, Practice, "…"
+  opening a Position bottom sheet with FEN/Copy/Analyse on Lichess) above a
+  full-width move row — a horizontal move carousel by default (auto-scrolled to
+  the current move) that expands to the whole line as a wrapped notation grid,
+  so long openings can be read at a glance.
 - **Collapsed by default**: master games, videos and studies live in accordions
   with match-specificity subtitles; common plans group into White / Black /
   Both-sides sub-sections, each keyed by its rule colour, three plans each.

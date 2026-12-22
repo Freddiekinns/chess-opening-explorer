@@ -21671,7 +21671,7 @@
     "moves": "1. Nf3 c5 2. d4 cxd4 3. e3",
     "name": "Zukertort Opening: Speelsmet Gambit",
     "analysis_json": {
-      "description": "The Speelsmet Gambit is a rare and enterprising offshoot of the Zukertort Opening where White offers a pawn to accelerate development and seize central influence. This approach leads to dynamic, open positions where White's initiative and piece activity are compensation for the material deficit. It is an excellent choice for creative and aggressive players looking to surprise their opponents and dictate the early course of the game.",
+      "description": "The Speelsmet Gambit is a rare and enterprising offshoot of the Zukertort Opening where White offers a pawn to accelerate development and seize central influence. If Black takes on e3 White gets quick development and open lines, though not quite enough for the pawn; if Black declines, exd4 gives White an easy open game. It is an excellent choice for creative and aggressive players looking to surprise their opponents and dictate the early course of the game.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -21711,7 +21711,7 @@
         "Surprise Weapon"
       ],
       "common_plans": [
-        "White aims to recapture with the e-pawn, develop pieces rapidly (Bc4, Nc3), and use the open e-file to attack.",
+        "White: If Black declines, recapture with exd4, develop rapidly with Nc3 and Bb5, and use the e-file. After ...dxe3 Bxe3 castle quickly and make the lead in development count.",
         "Black seeks to accept the pawn, consolidate the position with ...e6 and ...d5, and use the semi-open c-file for counterplay."
       ],
       "version": "1.0",
@@ -120445,7 +120445,7 @@
     "name": "Benoni: Snake, 6.e4",
     "scid": "A60m",
     "analysis_json": {
-      "description": "The Snake Benoni is a sharp and provocative defense where Black's unusual 5...Bd6 immediately creates an unbalanced and complex struggle. White's direct 6.e4 response leads to a tactical battle where White leverages a significant space advantage against Black's dynamic counter-attacking potential. This opening is ideal for creative, aggressive players who thrive in non-standard positions and are willing to take calculated risks from the outset.",
+      "description": "The Snake Benoni is a sharp and provocative defence where Black's unusual 5...Bd6 immediately creates an unbalanced and complex struggle. White's direct 6.e4 response leads to a tactical battle where White leverages a significant space advantage against Black's dynamic counter-attacking potential. This opening is ideal for creative, aggressive players who thrive in non-standard positions and are willing to take calculated risks from the outset.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -120487,10 +120487,10 @@
         "King Safety in Unbalanced Positions"
       ],
       "common_plans": [
-        "White: Solidify the center with Nf3, Be2, 0-0, and prepare the f2-f4 push to launch a kingside attack.",
-        "Black: Castle quickly, challenge the e4-pawn with ...0-0 and ...Re8, and initiate queenside expansion with ...a6 and ...b5.",
+        "White: Develop with Bd3 and Nge2, castle, and then push f4 to threaten e5 and build a kingside attack.",
+        "Black: Castle quickly, challenge the e4-pawn with ...O-O and ...Re8, and initiate queenside expansion with ...a6 and ...b5.",
         "White: Exploit the potentially misplaced d6-bishop by challenging it or attacking the weak squares it leaves behind.",
-        "Black: Reposition the d6-bishop (e.g., to c7 or b8) to support the queenside attack or to prepare a strike against the e5 square."
+        "Black: Reposition the d6-bishop to c7 so that the d7-pawn can move to d6 and the queenside pieces can come out."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:43:06.488Z"
@@ -127913,7 +127913,7 @@
     "moves": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 7. d5 e6 8. Be2 exd5 9. cxd5 Re8",
     "name": "Benoni Defense: Four Pawns Attack, Main Line",
     "analysis_json": {
-      "description": "The Four Pawns Attack against the Benoni is one of the most aggressive and theoretically challenging systems in chess, leading to a sharp, double-edged struggle. White seizes a massive space advantage with a formidable pawn center, aiming for a decisive kingside attack. Black, in turn, embraces the challenge, seeking immediate counterplay against White's center and on the queenside. This opening is perfect for fearless, tactical players who thrive in complex, unbalanced positions and are willing to engage in a high-stakes battle from the very first moves.",
+      "description": "The Four Pawns Attack against the Benoni is one of the most aggressive and theoretically challenging systems in chess, leading to a sharp, double-edged struggle. White seizes a massive space advantage with a formidable pawn centre, aiming for a decisive kingside attack. Black, in turn, embraces the challenge, seeking immediate counterplay against White's centre and on the queenside. This opening is perfect for fearless, tactical players who thrive in complex, unbalanced positions and are willing to engage in a high-stakes battle from the very first moves.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -127955,8 +127955,8 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White aims to consolidate the center, often with Nd2, and launch a kingside attack with moves like g4-g5 and Qh5, using the space advantage to overwhelm Black.",
-        "Black focuses on undermining White's center, primarily targeting the e4 pawn with moves like ...Nbd7 and ...Qe7, while preparing the ...b5 pawn break to create queenside counterplay."
+        "White: Break with e5 at once. After 10.e5 dxe5 11.fxe5 Ng4 White continues 12.Bg5 or 12.e6 and attacks along the f-file. The calmer choice is Nd2, holding the e4-pawn.",
+        "Black: Press the e4-pawn with the rook on e8. If White breaks in the centre, trade pawns and jump in with ...Ng4; against slower play use ...c4 and ...b5 for queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:40:03.692Z"
@@ -128017,8 +128017,8 @@
         "Kingside Attack vs. Queenside Majority"
       ],
       "common_plans": [
-        "White: Solidify the center (often with Nd2), launch a kingside attack with moves like g4-g5, and use the space advantage to restrict Black's pieces.",
-        "Black: Undermine White's center by attacking the e4-pawn, create queenside counterplay with the ...b5 pawn break, and activate the powerful g7-bishop."
+        "White: The main plan is the e5 break: 10.e5 dxe5 11.fxe5 Ng4 and now 12.Bg5 or 12.e6, with an attack down the f-file. Nd2 is the quieter way, protecting e4 first.",
+        "Black: Undermine White's centre by attacking the e4-pawn, create queenside counterplay with the ...b5 pawn break, and activate the powerful g7-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:40:20.537Z"
@@ -139084,7 +139084,7 @@
     "name": "Dutch: Staunton Gambit, 4.f3 d5",
     "scid": "A82",
     "analysis_json": {
-      "description": "The Staunton Gambit with 4...d5 leads to a sharp, double-edged confrontation where both sides fight for the initiative. White sacrifices a pawn to open lines and launch a swift attack against Black's kingside, which is inherently weakened by the ...f5 push. Black's principled response stakes a claim in the center, aiming to blunt White's attack and consolidate the material advantage. This opening is perfect for tactical players who thrive in complex, high-stakes positions where precise calculation is key.",
+      "description": "The Staunton Gambit with 4...d5 leads to a sharp, double-edged confrontation where both sides fight for the initiative. White sacrifices a pawn to open lines and launch a swift attack against Black's kingside, which is inherently weakened by the ...f5 push. Black's principled response stakes a claim in the centre, aiming to blunt White's attack and consolidate the material advantage. This opening is perfect for tactical players who thrive in complex, high-stakes positions where precise calculation is key.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -139125,9 +139125,9 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White aims for rapid development with Bg5 and Qe2, often castling queenside to launch a direct kingside attack, seeking to exploit the open e-file and Black's weakened king position.",
-        "Black focuses on solidifying the center with ...e6, developing pieces to safe squares (...Be7, ...O-O), and preparing to challenge White's control with a ...c5 pawn break.",
-        "A key struggle revolves around the e5-square. White will try to occupy or control it to fuel the attack, while Black will seek to neutralize this pressure and establish their own central dominance.",
+        "White: Open lines with 5.fxe4 dxe4 6.Bg5 and develop fast, pressing the e4-pawn with Nge2-g3 and bringing the bishop to c4. The open f-file helps an attack on Black's kingside.",
+        "Black focuses on solidifying the centre with ...e6, developing pieces to safe squares (...Be7, ...O-O), and preparing to challenge White's control with a ...c5 pawn break.",
+        "A key struggle revolves around the e5-square. White will try to occupy or control it to fuel the attack, while Black will seek to neutralise this pressure and establish their own central dominance.",
         "Black must carefully navigate the early tactical threats to consolidate their extra pawn, after which they can aim to trade pieces and convert their material advantage in the endgame."
       ],
       "version": "1.0",

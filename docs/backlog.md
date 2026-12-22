@@ -108,8 +108,7 @@ and drill for it.
   check.
 - **Family hubs (3.4)** — read the `seo-crawl-graph` skill first; 28 new URLs
   compete with each family's root page.
-- **`/board`** — board-search PRD slices 2–3, if its "reached only via the
-  board" metric can be measured.
+- **`/board`**, now the move explorer → #304
 - **Shareable opening report card** — an acquisition experiment, gated on the
   Analyse statistics fix.
 - **Assess the May 2026 roadmap** —
@@ -216,8 +215,8 @@ Carried over from `progress.md` when it was retired (2026-12-22).
 ## Open decisions
 
 1. ~~Archive list~~ — **agreed 2026-09-24**, applied below.
-2. **Board search:** graph now and `/board` later (recommended), or the PRD's
-   own plan.
+2. ~~**Board search**~~ — **decided 2026-12-22**: a page of its own, built on
+   the position graph → #304.
 3. **Repertoire:** promote it (repertoire from your games) or fold it into
    Discover.
 4. **Position facts:** approve an offline Stockfish run and a sharded

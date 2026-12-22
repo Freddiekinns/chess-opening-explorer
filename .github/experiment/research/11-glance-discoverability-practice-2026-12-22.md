@@ -16,8 +16,12 @@ share of the page that was ever on screen.
 | 60–70%    | 12            | 12–15    | 2              | —        |
 | 80–100%   | 22            | 44–134   | 28             | 25–187   |
 
-- About **2 in 5 phone visitors leave within ~15 s having seen half the page or
-  less.** Desktop visitors who leave early still stay ~a minute.
+- Buckets above count a person once per bucket, so they overlap. Counted
+  once each (critic, re-run): **12 of 48 phone visitors left within 15 s
+  having seen half the page or less** (1 in 4); 18 of 48 ever left having
+  seen half or less. Leaving early may also mean satisfied: the board and
+  moves are on the first screen. Desktop visitors who leave early stay ~a
+  minute.
 - The Scotch (4.Nxd4) at 390×844 is 2.9 screens tall. The first screen holds
   the title, the style tags, the board, Practice and the move strip. Overview
   starts at 26% of the page, the explorer's stats at 34%, Common plans at 57%,
@@ -48,12 +52,16 @@ share of the page that was ever on screen.
 | 10-23 to 12-15      | 159                 | 36      | 19       |
 | 12-15 to 12-21      | 24                  | 9       | 5        |
 
-- No drop after the switch; one week is too short to call a rise.
-- Of 5 who finished a play-through, **2 opened another line** at the end.
+- No drop after the switch; one week is too short to call a rise. The two
+  periods count different events (`practice_start` stops on 12-15,
+  `playthrough_start` takes over).
+- Of 5 who finished a play-through, **2 opened another line** at the end
+  (`playthrough_next`); what the other 3 did next isn't checked.
   Abandons: 4 people in Watch, 3 in Memory.
 
 ## What the page could say at a glance, from real data
 
 On 199 pages Google visitors landed on (90 days), the page payload has: stats
 with games 197, style tags 189, a plan sentence for each side 199, videos
-199, a most-played reply 196. **All five: 186 of 199 (93%).**
+199, a most-played reply 196. **All five: 186 of 199 (93%).** Style tags aren't in the strip; the side
+the strip names isn't in the payload at all (spike 34 passed it by hand).

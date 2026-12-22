@@ -29,5 +29,15 @@ Plans, videos, studies).
   bar starts at 607, so the board and Practice still fit in the first
   screen, with 5 px to spare. At 390×844 there are 167 px left, room for a
   row of doors.
+- **Only with hand-written text.** The critic re-ran it with the real
+  payload sentence: Practice's bottom went to 620, under the tab bar (607),
+  and to 638 with the doors. It fits only if the idea is cut to about 8
+  words, an editorial job nobody has solved. The real text also read
+  "activity.. Most reply Nxd4."
 - On the smallest phone, the doors don't fit as well. They go under the move
   strip there, or replace the style-tag row.
+
+**Critic (Opus, high), night 11: fails the "so what" check as written.**
+Every fact in the strip is already on the page, a scroll lower; the data
+doesn't show that missing gist is why phone visitors leave. Behind a lab flag
+no real visitor sees it, so its kill test can't run. Not promoted.

@@ -309,10 +309,13 @@ the opening, how it scores, or its idea.
 the board, one or two lines: side, games, results, the idea for that side,
 and the most-played reply, all from the payload. Rests on: the data exists
 (93% of landed pages, tested) and the gist fits above the board without
-pushing the board out of the first screen (tested: fits at 375×667 with
-5 px to spare, spike 34). Kill: once a prototype is live, early leavers
-don't fall. Joins 26. Status: `promising`, the next prototype, with 28 (spike 34:
-under the board it is below the fold; above it, it fits).
+pushing the board out of the first screen (fits at 375×667 only with an
+idea cut to ~8 words, spike 34). Critic: it fails the "so what" check, the
+same facts a scroll sooner, and no evidence the missing gist is why people
+leave (12 of 48 phone visitors left within 15 s having seen half the page or
+less). To pass it needs something the page lacks, e.g. the reply you'll
+face most at your level with a door into practising it. Joins 26. Status:
+`testing`; not promoted.
 
 **28. Doors on the first screen (discoverability).** Same lander. A row of
 chips under the strip: Practise · Plans · N videos · N studies, each

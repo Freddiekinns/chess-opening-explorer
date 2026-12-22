@@ -47494,5 +47494,65 @@
     "verdict": "fixed",
     "contentHash": "08d616e2a1710ab0",
     "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r1bqr1k1/pppp1ppp/2n2n2/8/1bB1P3/2N1Q3/PPPB1PPP/2KR2NR b - - 10 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "60113f6c6897f155",
+    "notes": "Plan 3 now names the critical ...Bxc3 and ...Nxe4. Spelling."
+  },
+  "rnbqkbnr/pp1pp1pp/8/2p2p2/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "5af2f3a332d84c2b",
+    "notes": "The f-file is not open after exf5; Black's idea is ...Nf6 and ...d5 to regain the pawn. Spelling."
+  },
+  "rnbqkb1r/pp2pppp/5n2/2PP4/8/8/PP2PPPP/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "9cedd1ebbf7ef180",
+    "notes": "Overview and plans did not say that Black wins at least one of the two pawns straight back."
+  },
+  "rnbqk2r/4bppp/p2ppn2/1p6/3NP3/1BN5/PPP2PPP/R1BQ1RK1 w kq - 2 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
+    "contentHash": "5f80a4f8f15c0a57",
+    "notes": ""
+  },
+  "r1bq1rk1/pp2ppbp/2n2np1/2pp4/2P5/2NP1NP1/PP2PPBP/R1BQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "5a09149512a9b293",
+    "notes": "The c-file is only half-open after cxd5; c3-e2 to support e4 is not the plan. Named the exchange on d5."
+  },
+  "rnbq1rk1/1p2bppp/p2ppn2/8/3NPP2/2N1B3/PPP1B1PP/R2Q1RK1 b - - 2 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "390a93172083dd49",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r2qkb1r/pb1n1ppp/2p1pn2/1p6/3P4/2NBPN2/PP3PPP/R1BQK2R w KQkq - 2 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "df42df79d476299b",
+    "notes": "The b7-bishop is blocked by the c6-pawn until ...c5; plan 4 called a majority a minority attack; no knight reaches d5. Spelling."
+  },
+  "rnbqk1nr/pp3pbp/3p2p1/2pP4/4P3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 2 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "9df794ef8776c36e",
+    "notes": "A knight cannot go to c5 (Black's pawn is there) and none is on f6 yet; f2-f4 is blocked by the f3-knight. Spelling."
+  },
+  "rnbqkb1r/ppp1pppp/1n6/4P3/2BP4/8/PP3PPP/RNBQK1NR w KQkq - 1 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "48a5d2008bce8170",
+    "notes": "The knight has left d5 for b6, so plan 3 attacked an empty square; the b6-knight also blocks a ...b7 fianchetto."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/8/2P1P3/2N5/PPN1BPPP/R1BQ1RK1 b - - 3 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "c961b4a50001f393",
+    "notes": "Plan 2 left out ...Nd7-c5 and ...a5, Black's standard set-up here. Spelling."
   }
 }

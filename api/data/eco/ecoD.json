@@ -15030,7 +15030,7 @@
     "name": "QGD: Austrian, Rubinstein, 4.dxc5",
     "scid": "D06b",
     "analysis_json": {
-      "description": "This variation of the Austrian Defense leads to a sharp, dynamic, and highly tactical battle. By capturing on c5, White accepts a material advantage but concedes a significant lead in development and initiative to Black. The game's character is a classic struggle of material versus time, ideal for aggressive, tactical players who enjoy seizing the initiative and creating immediate threats against an undeveloped opponent.",
+      "description": "This variation of the Austrian Defence leads to a sharp, dynamic, and highly tactical battle. By capturing on c5, White is two pawns up for the moment, but Black regains at least one of them and develops quickly. The game's character is a classic struggle of material versus time, ideal for aggressive, tactical players who enjoy seizing the initiative and creating immediate threats against an undeveloped opponent.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -15072,8 +15072,8 @@
         "Consolidation"
       ],
       "common_plans": [
-        "Black's Plan: Rapidly develop pieces with moves like ...e6 and ...Bxc5, often followed by ...Qa5 or ...Qxd5, to create immediate threats and prevent White from consolidating. The goal is to use the development lead to launch a decisive attack before White can organize their forces.",
-        "White's Plan: Carefully consolidate the position, complete development with moves like Nc3, e3, and Nf3, and neutralize Black's initiative. The primary goal is to survive the early pressure, trade pieces to simplify the position, and convert the extra pawn in the middlegame or endgame."
+        "Black's Plan: Win back the d5-pawn with ...Qxd5 or ...Nxd5, then play ...e6 and ...Bxc5 to regain the second pawn with active development.",
+        "White's Plan: Gain time with e4 if a black knight lands on d5, complete development with moves like Nc3 and Nf3, and either hold the extra pawn or return it for an easier game."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:20:52.443Z"
@@ -36991,10 +36991,10 @@
         "Rapid Development and the Fight for Initiative"
       ],
       "common_plans": [
-        "White: Solidify the center with Nf3 and 0-0, prepare f2-f4 to support the e5-pawn, and use the space advantage to build a kingside attack.",
-        "Black: Challenge White's center with an early ...c5 pawn break, develop the queenside via ...a6 and ...b5, and use the Nb6 to pressure White's pieces.",
-        "White: Target the d5-knight with moves like Nc3, forcing Black to decide whether to trade it or defend it.",
-        "Black: Complete development by preparing ...e6 and getting the light-squared bishop into the game, often via fianchetto to b7."
+        "White: Keep the bishop with Bb3 or Bd3, develop with Nc3, Nf3 and O-O, and use the space advantage to build a kingside attack.",
+        "Black: Develop with ...Nc6 to put pressure on the d4-pawn, and use the d5-square as a blockading post for a knight.",
+        "White: Use the e4-square for the c3-knight, and keep the d4-pawn protected, since the e-pawn can no longer support it.",
+        "Black: If the white bishop retreats to b3, bring the light-squared bishop out to f5 before playing ...e6, then complete development with ...Be7 and ...O-O. If it goes to d3, where it guards f5, develop with ...Be6 instead."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:49:23.994Z"
@@ -85538,7 +85538,7 @@
       "icsbot": "Wade Variation, QGD "
     },
     "analysis_json": {
-      "description": "The Wade Variation is a dynamic and ambitious system within the Meran Semi-Slav where Black immediately develops the light-squared bishop to its most active square. This choice creates immediate pressure on the e4-square and the long diagonal, leading to a strategically complex game where piece activity and central control are paramount. It is ideal for strategic players who enjoy creating direct counterplay and are comfortable navigating dynamic, asymmetrical positions.",
+      "description": "The Wade Variation is a dynamic and ambitious system within the Meran Semi-Slav where Black immediately develops the light-squared bishop to b7. The bishop waits behind the c6-pawn for the ...c5 break, which opens the long diagonal and brings pressure on the e4-square, leading to a strategically complex game where piece activity and central control are paramount. It is ideal for strategic players who enjoy creating direct counterplay and are comfortable navigating dynamic, asymmetrical positions.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -85578,10 +85578,10 @@
         "Prophylaxis against White's central break"
       ],
       "common_plans": [
-        "Black: Complete development with ...O-O and ...a6, preparing the ...c5 pawn break to challenge White's center. The Bb7 is used to exert constant pressure on e4.",
-        "White: Push e4 to seize a space advantage in the center and challenge Black's setup. Develop pieces to support the center and often prepare for kingside activity.",
-        "White: Neutralize the powerful Bb7, either through exchange (e.g., with a knight on d5) or by blunting its influence.",
-        "Black: Use the queenside pawn majority (...b4, ...a5) to create a minority attack or gain space."
+        "Black: Complete development with ...O-O and ...a6, preparing the ...c5 pawn break to challenge White's centre. Once the c-pawn has moved, the b7-bishop presses on e4.",
+        "White: Push e4 to seize a space advantage in the centre and challenge Black's setup. Develop pieces to support the centre and often prepare for kingside activity.",
+        "White: Answer ...b4 with Na4 once the e-pawn is on e4, so that the knight helps to hold back ...c5 and keeps the b7-bishop shut in.",
+        "Black: Use the queenside pawn majority, with ...b4 to chase the c3-knight and ...c5 to open lines."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:04:01.383Z"

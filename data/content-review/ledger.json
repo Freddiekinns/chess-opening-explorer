@@ -49114,5 +49114,65 @@
     "verdict": "fixed",
     "contentHash": "8e6b343f2b5e87cd",
     "notes": "Plan 1 was muddled (the knight is already on d2); plan 2 named no way to support e4."
+  },
+  "r1bq1rk1/1pp1ppbp/p1np1np1/8/2PPP3/2N2NP1/PP3PBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "fbc79839fcf19074",
+    "notes": "Plan 1 put a pawn on f3, where the knight stands. Added ...Bg4 against d4."
+  },
+  "rn1qkbnr/pp2pppp/2p5/3p4/2P3b1/5NP1/PP1PPP1P/RNBQKB1R w KQkq - 1 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "eedb5e528cd9f894",
+    "notes": "Called the f3-knight pinned; the e2-pawn stands between it and the queen."
+  },
+  "r1bqk2r/1p2bppp/p1nppn2/6B1/3NP3/2N5/PPPQ1PPP/2KR1B1R w kq - 2 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
+    "contentHash": "8d1be4cfe7c2076e",
+    "notes": ""
+  },
+  "r1bq1rk1/pp1nbppp/2p1pn2/3p2B1/2PP4/P1N1PN2/1P3PPP/2RQKB1R b K - 0 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "2e6ddf9ff9d44728",
+    "notes": "Said 8.a3 prevents ...b5; its point is a retreat on a2 when ...dxc4 and ...b5 come."
+  },
+  "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/3P4/3B4/PPP2PPP/R1BQK1NR w KQkq - 0 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "fe8d62138b3e6d6d",
+    "notes": "Missed the Nxe6 sacrifice against an early ...h6, and called the g5-knight and d3-bishop a battery."
+  },
+  "rnbqkb1r/ppp2ppp/5n2/3Pp3/2B5/5P2/PPPP2PP/RNBQK1NR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "f1a031639bb327c6",
+    "notes": "Recommended queenside castling as a refuge; the real problem is that a bishop on c5 stops kingside castling."
+  },
+  "rnbqk1nr/pp3ppp/4p3/b1ppP3/1P1P4/P1N5/2P2PPP/R1BQKBNR b KQkq - 0 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "e5ac1421c09e4181",
+    "notes": "Black's main reply 6...cxd4 was missing, and plan 2 aimed at a c3-knight that leaves for b5."
+  },
+  "r1bqk1nr/ppppbppp/2n5/4p3/2B1P3/1QP2N2/P2P1PPP/RNB1K2R b KQkq - 2 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "eaae267e89c7ea75",
+    "notes": "Credited White with the bishop pair as an asset (both sides have it); named ...Nh6 and ...Na5."
+  },
+  "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N2N2/PPQ1PPPP/R3KB1R b KQ - 5 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "dbf6b7196bbb100b",
+    "notes": "Plan 3 called a3 and b4 a minority attack after ...dxc4; the point there is e2-e4."
+  },
+  "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N2N2/PPQ1PPPP/R3KB1R b KQ - 7 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "e6ea4939d1b2b691",
+    "notes": "Said 6.Qc2 connects the rooks (the king is on e1) and called Black's ...a6 and ...b5 a minority attack."
   }
 }

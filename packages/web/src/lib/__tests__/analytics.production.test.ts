@@ -1,5 +1,6 @@
 // @vitest-environment-options {"url": "https://openingbook.xyz/opening/abc"}
-import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import type { CaptureResult } from 'posthog-js/dist/module.slim';
 
 const init = vi.fn();
 const capture = vi.fn();
@@ -71,5 +72,96 @@ describe('trackEvent on openingbook.xyz', () => {
     const { trackEvent } = await loadAnalytics();
     expect(() => trackEvent('video_click', { rank: 1 })).not.toThrow();
     await flush();
+  });
+});
+
+// Links from the Analyse page carry the player's Lichess or Chess.com name. The
+// real SDK runs here, because it stamps URLs that never pass through
+// trackEvent: the session's entry URL, the referrer, and all of $pageleave.
+describe('player usernames in page URLs', () => {
+  const PERSONAL =
+    '/opening/abc?utm_source=newsletter&ref=personal&platform=lichess&username=Some%20Player';
+
+  beforeEach(() => {
+    localStorage.clear();
+    sessionStorage.clear();
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(() => Promise.resolve(new Response('{}')))
+    );
+    Object.defineProperty(document, 'referrer', {
+      configurable: true,
+      value: 'https://openingbook.xyz/analyse?username=Some%20Player&platform=lichess',
+    });
+  });
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    Reflect.deleteProperty(document, 'referrer');
+    init.mockReset();
+    capture.mockReset();
+    history.replaceState({}, '', '/opening/abc');
+  });
+
+  it('never reach PostHog, from trackEvent or from the SDK', async () => {
+    const { default: posthog } = await vi.importActual<
+      typeof import('posthog-js/dist/module.slim')
+    >('posthog-js/dist/module.slim');
+    const sent: CaptureResult[] = [];
+    init.mockImplementation((key, config) => {
+      posthog.init(key, config);
+      // Emitted with the finished event, just before it is queued to send.
+      posthog.on('eventCaptured', (event: CaptureResult) => sent.push(event));
+    });
+    capture.mockImplementation((event, properties) => posthog.capture(event, properties));
+
+    history.replaceState({}, '', PERSONAL);
+    const { trackEvent, getAnonId } = await loadAnalytics();
+    trackEvent('$pageview');
+    await flush();
+    window.dispatchEvent(new Event('pagehide'));
+
+    expect(sent.map(({ event }) => event)).toEqual(['$pageview', '$pageleave']);
+    const cleaned =
+      'https://openingbook.xyz/opening/abc?utm_source=newsletter&ref=personal&platform=lichess';
+    for (const { properties } of sent) {
+      expect(properties).toMatchObject({
+        $current_url: cleaned,
+        $session_entry_url: cleaned,
+        $referrer: 'https://openingbook.xyz/analyse?platform=lichess',
+        utm_source: 'newsletter',
+        // A visitor is still followed by the random id and the session.
+        distinct_id: getAnonId(),
+        $session_id: posthog.get_session_id(),
+      });
+    }
+    expect(posthog.get_session_id()).toBeTruthy();
+    expect(JSON.stringify(sent)).not.toMatch(/username|Some(%20| )Player/i);
+  });
+
+  it.each([
+    ['/analyse?username=a', '/analyse'],
+    ['/analyse?username=a#top', '/analyse#top'],
+    ['/analyse?username=a&username=b&ref=personal', '/analyse?ref=personal'],
+    ['/analyse?ref=personal&username=a&platform=lichess', '/analyse?ref=personal&platform=lichess'],
+    ['/browse?family=Sicilian%20Defense', '/browse?family=Sicilian%20Defense'],
+  ])('%s is sent as %s', async (from, to) => {
+    const { trackEvent } = await loadAnalytics();
+    trackEvent('analyse_run');
+    await flush();
+    const { before_send } = init.mock.calls[0][1];
+    const event = {
+      uuid: 'id',
+      event: 'x',
+      properties: { $current_url: `https://openingbook.xyz${from}` },
+      $set_once: { $initial_current_url: `https://openingbook.xyz${from}` },
+    };
+
+    expect(before_send(event)).toEqual({
+      uuid: 'id',
+      event: 'x',
+      properties: { $current_url: `https://openingbook.xyz${to}` },
+      $set_once: { $initial_current_url: `https://openingbook.xyz${to}` },
+    });
   });
 });

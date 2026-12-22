@@ -35654,8 +35654,8 @@
         "Rapid Piece Development"
       ],
       "common_plans": [
-        "White: Consolidate the center, complete development, use the open d-file, and potentially target Black's queenside weaknesses.",
-        "Black: Recapture on c5 (often via ...Na6), develop pieces to active squares, and create counterplay against White's central setup and exposed queen."
+        "White: Develop with Nf3 and Bg5 or Bf4, question the b4-bishop with a3, and use the half-open d-file and the d6-square.",
+        "Black: First deal with the attack on the b4-bishop, by protecting it with ...Nc6 or by taking on c5 with it. After 5...Nc6 6.Nf3 Black can castle, or play 6...Ne4 to attack the c5-pawn and the c3-knight together."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:30:06.872Z"
@@ -53668,7 +53668,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Gligoric System Exchange Variation is a classical and highly respected line in the Nimzo-Indian, leading to a strategically complex middlegame. The play often revolves around the central pawn structure, frequently resulting in an Isolated Queen's Pawn (IQP) for one side, which dictates the plans for both players. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn dynamics, and fighting for long-term positional advantages.",
+      "description": "This is a classical main line of the Nimzo-Indian. Black has just exchanged on c4 and can follow with ...cxd4, when exd4 leaves White with an isolated queen's pawn. White then gets active pieces and attacking chances, while Black aims to block the pawn and reach a good endgame. It suits players who want to learn isolated-pawn positions from either side.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -53709,10 +53709,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "For White: Utilize the space advantage and attacking potential of an Isolated Queen's Pawn (IQP) on d4, or blockade and pressure Black's IQP if the structure is reversed.",
+        "For White: If Black exchanges on d4, use the space and active pieces an isolated d-pawn gives, and look for the d4-d5 break.",
         "For Black: Establish a firm blockade of the d4-pawn (often with a Knight on d5), exchange pieces to simplify, and exploit the static weakness of the IQP in the endgame.",
         "Both sides fight for control of the critical d5-square, which often becomes the main strategic pivot of the position.",
-        "A queenside minority attack is a common plan for the side playing against the IQP, aiming to create further weaknesses."
+        "Black often develops with ...b6 and ...Bb7, so that the bishop helps to control d5 and e4. White can question the b4-bishop by advancing the a-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:09:18.421Z"
@@ -82626,7 +82626,7 @@
     "name": "King's Indian: Saemisch, 5...O-O 6.Bg5 c5",
     "scid": "E81h",
     "analysis_json": {
-      "description": "This variation represents a sharp and direct confrontation in the King's Indian Defense. By immediately striking at the center with 6...c5, Black challenges White's space-gaining Saemisch setup, leading to dynamic and unbalanced positions where central tension is the dominant theme. This opening is ideal for aggressive and tactical players who are comfortable navigating complex, double-edged middlegames and fighting for the initiative from the outset.",
+      "description": "This variation represents a sharp and direct confrontation in the King's Indian Defence. By immediately striking at the centre with 6...c5, Black challenges White's space-gaining Sämisch setup, leading to dynamic and unbalanced positions where central tension is the dominant theme. This opening is ideal for aggressive and tactical players who are comfortable navigating complex, double-edged middlegames and fighting for the initiative from the outset.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -82667,10 +82667,10 @@
         "Kingside Attack vs Queenside Pressure"
       ],
       "common_plans": [
-        "White: Push d5 to gain space, support the center with Be3-Qd2, and launch a kingside attack with g4-h4.",
-        "Black: Increase pressure on the d4-pawn, often with ...Na6 and ...Qa5, and prepare to break open the center or attack on the queenside if White overcommits.",
+        "White: Push d5 to gain space, develop with Qd2 and Nge2, and keep the g5-bishop in place to make ...e6 harder for Black.",
+        "Black: Increase the pressure on d4 with ...cxd4 or ...Nc6, and use ...Qa5 to pin the c3-knight against the king.",
         "Black: If White plays d5, Black blockades and attacks the base of the pawn chain (c4) with moves like ...a6 and ...b5.",
-        "White: Exchange on c5 (dxc5), aiming to exploit the d6-pawn as a long-term weakness."
+        "White: Taking with dxc5 leads to a queen exchange after ...dxc5, but gives Black active pieces and an open diagonal, so pushing the d-pawn is usually preferred."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:11:10.216Z"

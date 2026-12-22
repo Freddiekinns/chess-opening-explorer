@@ -30,6 +30,19 @@ function parseBoard(fen: string): Array<PieceCode | null> {
   return squares.slice(0, 64);
 }
 
+/** The 64 squares as one string: Discover shows twelve boards, and as
+ *  elements they were 768 more for React to create before its first card. Only
+ *  class names and compile-time SVG strings go in — no user input. */
+function boardHtml(fen: string): string {
+  return parseBoard(fen)
+    .map((piece, i) => {
+      const dark = (Math.floor(i / 8) + (i % 8)) % 2 === 1;
+      const square = dark ? styles.darkSquare : styles.lightSquare;
+      return `<div class="${square}">${(piece && PIECE_SVGS[piece]) || ''}</div>`;
+    })
+    .join('');
+}
+
 /**
  * Static position thumbnail. Renders plain squares + vendored piece SVGs — no
  * interactivity, no drag machinery — so landing/repertoire cards stay cheap.
@@ -40,30 +53,17 @@ function parseBoard(fen: string): Array<PieceCode | null> {
  * is hidden from assistive tech.
  */
 export const MiniBoard: React.FC<MiniBoardProps> = ({ fen, size = 120, className = '' }) => {
-  const squares = useMemo(() => {
-    const valid = fen && fen.includes('/') ? fen : STARTING_FEN;
-    return parseBoard(valid);
-  }, [fen]);
+  const html = useMemo(
+    () => ({ __html: boardHtml(fen && fen.includes('/') ? fen : STARTING_FEN) }),
+    [fen]
+  );
 
   return (
     <div
       className={`${styles.miniBoard} ${className}`}
       style={{ width: size, height: size }}
       aria-hidden="true"
-    >
-      {squares.map((piece, i) => {
-        const row = Math.floor(i / 8);
-        const col = i % 8;
-        const dark = (row + col) % 2 === 1;
-        return (
-          <div
-            key={i}
-            className={dark ? styles.darkSquare : styles.lightSquare}
-            // Static compile-time SVG strings (see pieceSvgs.ts) — no user input.
-            {...(piece ? { dangerouslySetInnerHTML: { __html: PIECE_SVGS[piece] } } : {})}
-          />
-        );
-      })}
-    </div>
+      dangerouslySetInnerHTML={html}
+    />
   );
 };

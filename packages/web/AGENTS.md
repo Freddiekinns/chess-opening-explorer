@@ -19,6 +19,34 @@ can mix global and module classes: ``className={`eco-pill ${styles.badge}`}``.
 When removing rules from `simplified.css`, watch for comma-separated selectors
 shared with other components — only remove the selectors you're migrating.
 
+## First load
+
+`vite-plugins/firstLoad.ts` and `middleware.ts` between them decide what a page
+downloads before React runs. The parts depend on each other:
+
+- **Each route's chunks and data are named in the HTML.** index.html carries the
+  landing page's links and a JSON block of every route's files; the middleware
+  swaps in the right ones (`lib/routePreloads.ts`), plus the API URL for an
+  opening. A new route needs an entry in `PAGES` in the plugin and in
+  `pages/index.ts`.
+- **The unfiltered Discover grid is a static file**, made at build time from
+  `BrowseService`, so a first visit never waits on a cold function. A filter, a
+  saved level or a later page asks the API. Dev and tests have no file and
+  always ask the API.
+- **The app's stylesheet does not block the first paint** and `main.tsx` turns
+  it on before rendering. Keep the link in `<head>`: Vite appends route
+  stylesheets there, and an app stylesheet after them wins ties it should lose.
+  That moved the opening page's right column 12px and no test noticed.
+- **Fonts load when the app starts.** The fallback faces in index.html are
+  scaled to them so the swap moves nothing. Changing a font means measuring
+  those again.
+- **Pages go through `pageComponent`, not `React.lazy`.** A lazy page suspends
+  even with its chunk loaded, and React then holds the spinner for 300ms.
+- **PostHog waits for the page to load and go idle.** Events queue until then.
+
+`vite dev` does none of this. Check a change with `npm run build:web` and
+`npm run start:web`.
+
 ## Search
 
 All three search surfaces — the landing hero (`SearchBar`), `TopBarSearch` and

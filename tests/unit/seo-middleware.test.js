@@ -572,3 +572,44 @@ describe('SEO middleware — internal links in the pre-render', () => {
     expect((body.match(/<a /g) || []).length).toBe((body.match(/<\/a>/g) || []).length);
   });
 });
+
+describe('SEO middleware — route preloads', () => {
+  const link = (href) => `<link rel="modulepreload" crossorigin href="${href}" data-route-preload>`;
+  const files = {
+    landing: ['/assets/L.js'],
+    analyse: ['/assets/A.js'],
+    repertoire: ['/assets/R.js'],
+    opening: ['/assets/O.js'],
+  };
+
+  // What vite-plugins/firstLoad.ts writes; the source index.html has neither.
+  beforeEach(() => {
+    indexHtml = indexHtml.replace(
+      '</head>',
+      `${link('/assets/L.js')}<script type="application/json" id="route-preloads">${JSON.stringify(files)}</script></head>`
+    );
+  });
+
+  it.each([
+    ['/analyse', '/assets/A.js'],
+    ['/repertoire', '/assets/R.js'],
+  ])('%s asks for its own files, not the landing page’s', async (pathname, file) => {
+    const html = await (await get(pathname)).text();
+    expect(html).toContain(link(file));
+    expect(html).not.toContain(link('/assets/L.js'));
+  });
+
+  it('asks for an opening’s data at the URL the page will fetch', async () => {
+    const html = await (await get(openingUrl(AMAR_FEN))).text();
+    expect(html).toContain(link('/assets/O.js'));
+    expect(html).toContain(
+      `<link rel="preload" as="fetch" crossorigin href="/api/openings/page/${encodeURIComponent(AMAR_FEN)}" data-route-preload>`
+    );
+  });
+
+  it('asks for no data on an opening that does not exist', async () => {
+    const res = await get(openingUrl('8/8/8/8/8/8/8/8 w - - 0 1'));
+    expect(res.status).toBe(404);
+    expect(await res.text()).not.toContain('/api/openings/page/');
+  });
+});

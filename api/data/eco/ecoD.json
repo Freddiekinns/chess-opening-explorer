@@ -71738,8 +71738,8 @@
         "Exploiting the Pin on f3"
       ],
       "common_plans": [
-        "Black: Create central tension with ...c5, accept an IQP for active piece play and initiative, and control the e4-square.",
-        "White: Resolve the central tension by capturing on d5, blockade the resulting IQP, exchange pieces to reach a favorable endgame, and target the weak d4-square."
+        "Black: Press on the pinned c3-knight with ...Qa5, often adding ...c4 or ...Ne4 once the d5-pawn is secure.",
+        "White: Exchange on d5, and when Black's d-pawn becomes isolated, blockade it with a knight on d4 and trade pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:53:01.983Z"
@@ -106650,7 +106650,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Goglidze Attack is a sharp and provocative response to White's ambitious 3.f3. Black immediately challenges the center with ...d5, leading to a dynamic and tactical battle where both sides fight for the initiative. This opening is perfect for aggressive players who thrive in complex, unbalanced positions and enjoy directly confronting their opponent's plans from the outset.",
+      "description": "The Goglidze Attack is a sharp and provocative response to White's ambitious 3.f3. Black immediately challenges the centre with ...d5, leading to a dynamic and tactical battle where both sides fight for the initiative. This opening is perfect for aggressive players who thrive in complex, unbalanced positions and enjoy directly confronting their opponent's plans from the outset.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -106690,10 +106690,10 @@
         "Fight for Initiative"
       ],
       "common_plans": [
-        "White: Establish a large pawn center with cxd5 and e4, then use the space advantage to launch a kingside attack.",
-        "Black: Challenge White's center with moves like ...c5, creating active piece play and pressuring the d4-pawn.",
+        "White: Establish a large pawn centre with cxd5 and e4, then use the space advantage to launch a kingside attack.",
+        "Black: Challenge White's centre with moves like ...c5, creating active piece play and pressuring the d4-pawn.",
         "White: Control the dark squares and restrict the power of Black's fianchettoed bishop.",
-        "Black: Exploit the weaknesses created by White's f3 move, particularly on the long diagonal and around the king."
+        "Black: If White exchanges on d5 and gains time on the knight, drop it back to b6, fianchetto the king's bishop and castle, then press on the d4-pawn with ...Nc6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:55:31.130Z"
@@ -135805,7 +135805,7 @@
     "moves": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. e3 Bg7 5. Nf3 O-O 6. Qb3",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Vienna Variation is a solid and strategic approach against the Grunfeld, where White aims to pressure the d5-pawn without entering the sharpest theoretical lines. By playing 6. Qb3, White forces Black to declare their intentions in the center, often leading to a complex middlegame where White enjoys a space advantage while Black relies on piece activity and counterplay. This opening is ideal for patient, strategic players who excel at maneuvering and accumulating small advantages in complex structures.",
+      "description": "The Vienna Variation is a solid and strategic approach against the Grunfeld, where White aims to pressure the d5-pawn without entering the sharpest theoretical lines. By playing 6.Qb3, White forces Black to declare their intentions in the centre, often leading to a complex middlegame where White enjoys a space advantage while Black relies on piece activity and counterplay. This opening is ideal for patient, strategic players who excel at manoeuvring and accumulating small advantages in complex structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -135846,9 +135846,9 @@
         "Undermining the center with pawn breaks"
       ],
       "common_plans": [
-        "White: Solidify the center after ...dxc4, develop the light-squared bishop, and use the space advantage to build an attack or squeeze Black.",
-        "Black: After ...dxc4, challenge White's center with ...c5, develop pieces actively (...Nc6, ...a6-b5), and use the g7-bishop to pressure White's d4-pawn and queenside.",
-        "White: Control the d-file and prepare to expand on the queenside or in the center depending on Black's setup.",
+        "White: If Black takes on c4, recapture with the bishop, which then joins the queen in aiming at f7, castle, and use the extra space in the centre.",
+        "Black: After ...dxc4, challenge White's centre with ...c5, develop pieces actively (...Nc6, ...a6-b5), and use the g7-bishop to pressure White's d4-pawn and queenside.",
+        "White: If Black keeps the d5-pawn protected, develop calmly and use the queen on b3 to keep pressure on both d5 and b7.",
         "Black: Trade pieces to alleviate White's space advantage and aim for an endgame where the activity of the remaining pieces can be decisive."
       ],
       "version": "1.0",

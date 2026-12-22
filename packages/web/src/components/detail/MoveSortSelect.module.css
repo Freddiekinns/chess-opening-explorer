@@ -26,3 +26,12 @@
 .sort > button[aria-expanded='true'] > :not(:first-child) {
   color: var(--color-text-primary);
 }
+
+.sort > button > :first-child::after {
+  content: ':';
+}
+
+/* The icon's own blank edge, so the arrow ends level with the rows below. */
+.sort > button > svg {
+  margin-right: -3px;
+}

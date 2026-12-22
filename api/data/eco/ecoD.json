@@ -27782,7 +27782,7 @@
     "name": "Slav: Exchange, 6.Bf4 e6 7.e3 Bd6 8.Bxd6 Qxd6",
     "scid": "D13t",
     "analysis_json": {
-      "description": "The Slav Exchange with 8.Bxd6 creates a highly symmetrical and strategic position, often leading to a quiet game of maneuver. By trading the light-squared bishops, White avoids the typical 'problem bishop' issues for Black, but in return, Black achieves a rock-solid setup. This opening is ideal for patient, positional players who excel at long-term planning, understanding pawn breaks like the minority attack, and converting small advantages in the middlegame and endgame.",
+      "description": "The Slav Exchange with 8.Bxd6 creates a highly symmetrical and strategic position, often leading to a quiet game of manoeuvre. By trading the dark-squared bishops, White leaves Black with the c8-bishop shut in behind the e6-pawn, but Black's setup is rock-solid. This opening is ideal for patient, positional players who excel at long-term planning, understanding control of the open c-file, and converting small advantages in the middlegame and endgame.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -27822,9 +27822,9 @@
         "Good Bishop vs. Bad Bishop"
       ],
       "common_plans": [
-        "White's Minority Attack: White often plays for a queenside pawn advance with b4-b5 to create weaknesses in Black's structure.",
-        "Black's Solid Defense: Black aims to neutralize White's queenside pressure, control the c-file, and seek opportunities for a central ...e5 break.",
-        "Endgame Play: Both sides often maneuver with the endgame in mind, as the symmetrical structure can lead to simplified positions where small advantages are decisive."
+        "White's Queenside Play: White often puts a rook on c1 and advances with b4-b5 to drive away the c6-knight and take control of the c-file.",
+        "Black's Solid Defence: Black aims to neutralise White's queenside pressure, control the c-file, and seek opportunities for a central ...e5 break.",
+        "Endgame Play: Both sides often manoeuvre with the endgame in mind, as the symmetrical structure can lead to simplified positions where small advantages are decisive."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:59:43.148Z"
@@ -69982,7 +69982,7 @@
       "ct": "Queen's Gambit Declined, Harrwitz Attack"
     },
     "analysis_json": {
-      "description": "The Harrwitz Attack is a dynamic and popular system against the Queen's Gambit Declined, where White develops the light-squared bishop to f4 before committing to e3. Black's standard response with ...c5 leads to a rich, complex middlegame, often revolving around central tension and the potential for an Isolated Queen's Pawn. This opening is perfect for strategic players who enjoy dynamic piece play and understand how to both play with and against specific pawn structures.",
+      "description": "The Harrwitz Attack is a dynamic and popular system against the Queen's Gambit Declined, where White develops the dark-squared bishop to f4 before committing to e3. Black's standard response with ...c5 leads to a rich, complex middlegame, often revolving around central tension and the potential for Black to have an Isolated Queen's Pawn on d5. This opening is perfect for strategic players who enjoy dynamic piece play and understand how to both play with and against specific pawn structures.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -70023,10 +70023,10 @@
         "Bishop Pair"
       ],
       "common_plans": [
-        "White: Create and attack with an Isolated Queen's Pawn (IQP) on d4, often leading to a kingside attack.",
-        "Black: Blockade, pressure, and exchange pieces to exploit the weakness of a potential IQP, aiming for a favorable endgame.",
-        "White: Use the active Bf4 and control of the center to build pressure before Black can consolidate.",
-        "Black: Use the semi-open c-file for counterplay against White's queenside and center."
+        "White: Put pressure on the d5-pawn with Qc2 and Rd1, and exchange with cxd5 to leave Black with an isolated pawn there after ...exd5.",
+        "Black: Develop actively with ...Nc6 and ...Qa5, and accept an isolated d-pawn if needed in return for open lines and piece play.",
+        "White: Use the active Bf4 and control of the centre to build pressure before Black can consolidate.",
+        "Black: Use the semi-open c-file for counterplay against White's queenside and centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:43:48.577Z"
@@ -98247,7 +98247,7 @@
     "name": "QGD: Tartakower, 8.cxd5 Nxd5 9.Bxe7 Qxe7",
     "scid": "D59d",
     "analysis_json": {
-      "description": "This variation of the Tartakower Defense leads to a simplified, yet strategically complex, middlegame. By exchanging a pair of minor pieces and clarifying the central pawn structure, the game often revolves around subtle maneuvering and the fight for control of the d-file. It's a favorite of players who enjoy a clear strategic battle where understanding pawn structures and endgame transitions is paramount.",
+      "description": "This variation of the Tartakower Defence leads to a simplified, yet strategically complex, middlegame. By exchanging a pair of minor pieces and clarifying the central pawn structure, the game often revolves around subtle manoeuvring and the fight over the c-file and Black's ...c5 break. It's a favourite of players who enjoy a clear strategic battle where understanding pawn structures and endgame transitions is paramount.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98287,10 +98287,10 @@
         "Favorable simplification"
       ],
       "common_plans": [
-        "White: Often plays Nxd5 followed by developing pieces to control the center and d-file, preparing to meet Black's queenside plans.",
-        "Black: Develops the light-squared bishop to b7, puts pressure on White's center, and often initiates a minority attack on the queenside with ...a6 and ...b5.",
-        "White: Aims to consolidate, perhaps with a timely e4 pawn break, and use the space advantage to create threats.",
-        "Black: Seeks to neutralize White's central control and trade pieces to reach a favorable, often slightly better, endgame."
+        "White: Often plays Nxd5, then Rc1 to press down the c-file against the c7-pawn before Black achieves ...c5.",
+        "Black: After a knight exchange on d5, recaptures with the e-pawn, develops the light-squared bishop to e6 or b7 and plays ...c5, often accepting hanging pawns on c5 and d5 for active play.",
+        "White: Aims to exchange on c5 and make Black's queenside and centre pawns into targets for the rooks.",
+        "Black: Seeks to neutralise White's central control and trade pieces to reach a favourable, often slightly better, endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:10:36.650Z"

@@ -1,7 +1,6 @@
 # Frontend rules
 
-React 19 + TypeScript, Vite, CSS Modules + design tokens, Vitest + React Testing
-Library. Tests go in `packages/web/src/**/__tests__/`.
+Tests go in `packages/web/src/**/__tests__/`.
 
 ## Styling
 
@@ -86,6 +85,21 @@ breaks the overnight content review, not the build. A word the parser can't
 place must return nothing (plain text), never `invalid`, or the routine's count
 of plans to fix jumps. Run `plan-check.js` before and after a parser change and
 compare; what it reads and its traps are in `tools/content-review/README.md`.
+
+## Data on the page
+
+**Missing stats are `null`, not `undefined` — guard with `!= null`.**
+`popularity_stats.json` carries an entry for all 12,377 positions, but 16 of
+them hold `"white_win_rate": null, "games_analyzed": 0`, and
+`BrowseService.toItem` passes those nulls through rather than omitting the keys.
+A `!== undefined` guard lets them past and `Math.round(null * 100)` is `0`, so
+`OpeningCard` drew "White 0% · Draw 0% · Black 0%" for openings with no data at
+all — the fabricated-data trap wearing a type coercion.
+
+Nothing large is fetched on mount. One small request does go out on load:
+practice's puzzles (`lib/playThroughTest.ts`, a few KB, CDN-cached per page and
+level), so its Puzzles step shows as it opens. With `PLAY_THROUGH_ON` on, that
+is one request per page view.
 
 ## Imports
 
@@ -219,8 +233,6 @@ file, so a file with no test shows at 0% instead of vanishing from the total.
 
 ## Conventions
 
-- Functional components only
-- Named exports for utilities, default export for page components
 - Respect `prefers-reduced-motion` for animations
 - Measure `scrollHeight` for expand/collapse animations rather than CSS
   `max-height`

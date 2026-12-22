@@ -19,7 +19,7 @@
 .hero {
   text-align: center;
   padding: 0 0 var(--space-6);
-  animation: sectionReveal 400ms ease-out;
+  animation: sectionReveal 200ms ease-out;
 }
 
 .heroTitle {
@@ -70,7 +70,7 @@
   padding: var(--space-2-5) var(--space-2-5) var(--space-2-5) var(--space-4);
   width: 100%;
   max-width: 760px;
-  animation: sectionReveal 400ms ease-out 100ms backwards;
+  animation: sectionReveal 200ms ease-out 40ms backwards;
 }
 
 .inputFields {

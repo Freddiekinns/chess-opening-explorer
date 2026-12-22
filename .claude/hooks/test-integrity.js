@@ -15,7 +15,8 @@
  *   - any tool: export ALLOW_TEST_SKIP=1 in the environment Claude Code runs
  *     in, before starting it — hooks inherit that process's environment, so
  *     there is no per-call route for Edit or Write
- *   - Bash only: prefix the command, e.g. ALLOW_TEST_SKIP=1 rm tests/x.test.js
+ *   - Bash: prefix the command, e.g. ALLOW_TEST_SKIP=1 rm tests/x.test.js
+ *   - PowerShell: set it first, e.g. $env:ALLOW_TEST_SKIP=1; del tests/x.test.js
  * Either way it belongs in the commit message.
  *
  * Contract: reads the tool call as JSON on stdin. Exit 0 allows, exit 2 blocks
@@ -63,8 +64,27 @@ function addedText(toolName, input) {
 
 const ESCAPE = 'ALLOW_TEST_SKIP=1';
 const HATCH =
-  `Deliberate exception: prefix the command with ${ESCAPE}, or export it before ` +
-  'starting Claude Code. Say so in the commit message.';
+  `Deliberate exception: prefix the command with ${ESCAPE} ($env:${ESCAPE}; in ` +
+  'PowerShell), or export it before starting Claude Code. Say so in the commit message.';
+
+const POWERSHELL_ESCAPE = /\$env:ALLOW_TEST_SKIP\s*=\s*['"]?1\b/i;
+
+// Only where a command can start, so "move" in a commit message is not a move.
+const POWERSHELL_REMOVAL =
+  /(^|[|({])\s*(git\s+(rm|mv)|Remove-Item|ri|rm|rmdir|rd|del|erase|Move-Item|mi|mv|move)(\s|$)/i;
+
+/**
+ * The parts of a command that remove or move something. A Bash part ends at a
+ * pipe; a PowerShell one runs through it, because `Get-ChildItem tests |
+ * Remove-Item` names its target before the verb.
+ */
+function removals(toolName, command) {
+  if (toolName === 'PowerShell')
+    return command.split(/[;\n]|&&|\|\|/).filter((part) => POWERSHELL_REMOVAL.test(part));
+  // Newlines end a fragment: `rm -rf dist` on one line has nothing to do
+  // with `npx jest tests/…` on the next.
+  return command.match(/\b(rm|git\s+rm|unlink|mv)\b[^&;|\n]*/g) || [];
+}
 
 let raw = '';
 process.stdin.on('data', (chunk) => (raw += chunk));
@@ -81,13 +101,16 @@ process.stdin.on('end', () => {
   const toolName = call.tool_name || '';
   const input = call.tool_input || {};
 
-  if (toolName === 'Bash') {
-    const command = input.command || '';
+  if (toolName === 'Bash' || toolName === 'PowerShell') {
+    let command = input.command || '';
     if (new RegExp(`(^|\\s)${ESCAPE}(\\s|$)`).test(command)) process.exit(0);
+    if (toolName === 'PowerShell') {
+      if (POWERSHELL_ESCAPE.test(command)) process.exit(0);
+      // TEST_TARGET expects forward slashes and bare paths.
+      command = command.replace(/\\/g, '/').replace(/['",]/g, ' ');
+    }
 
-    // Newlines end a fragment: `rm -rf dist` on one line has nothing to do
-    // with `npx jest tests/…` on the next.
-    for (const fragment of command.match(/\b(rm|git\s+rm|unlink|mv)\b[^&;|\n]*/g) || []) {
+    for (const fragment of removals(toolName, command)) {
       if (TEST_TARGET.test(fragment)) {
         block(
           `Blocked: this command removes a test path.\n\n  ${fragment.trim()}\n\n` +

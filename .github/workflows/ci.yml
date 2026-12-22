@@ -138,6 +138,9 @@ jobs:
         env:
           CI: true
 
+      - name: Check bundle size
+        run: npm run size
+
   # Every API call is answered by tests/e2e/utils/mockApi.ts, so only the web
   # dev server runs. A spec that needs a new endpoint needs a new mock there.
   test-e2e:

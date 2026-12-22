@@ -73,6 +73,13 @@ export function movesCaption(band: BandId | null, live: boolean): string {
   return band && live ? `Most popular at ${levelEcho(band)}` : 'Most popular next moves';
 }
 
+/** The same caption when a sort control beside it already names the order. */
+export function movesScope(band: BandId | null, live: boolean): string {
+  if (!band || !live) return 'All rated games';
+  const echo = levelEcho(band);
+  return echo.charAt(0).toUpperCase() + echo.slice(1);
+}
+
 /** Caption under "Instead of <move>". */
 export function alternativesCaption(band: BandId | null, live: boolean): string {
   return band && live

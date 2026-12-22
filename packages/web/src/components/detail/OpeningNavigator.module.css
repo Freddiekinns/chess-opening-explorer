@@ -39,6 +39,19 @@
   line-height: 1;
 }
 
+/* The heading with its sort control at the other end of the line. */
+.sectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-1);
+}
+
+.sectionHead > .sectionLabel {
+  margin-bottom: 0;
+}
+
 /* Popularity caption under each section label ("Most popular next moves" /
    "Most popular alternatives") — clarifies the rows are ordered by play. */
 .sectionSublabel {
@@ -492,8 +505,8 @@
 .rowKey {
   display: inline-flex;
   gap: var(--space-2-5);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-weight-semibold);
+  font-size: inherit;
+  font-weight: inherit;
   color: var(--color-text-muted);
   white-space: nowrap;
 }

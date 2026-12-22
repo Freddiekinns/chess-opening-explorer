@@ -6,6 +6,7 @@ import {
   levelEcho,
   liveStatsView,
   movesCaption,
+  movesScope,
   snapshotStatsView,
 } from '../explorerStats';
 import type { ExplorerResult } from '../lichessExplorer';
@@ -74,6 +75,15 @@ describe('labels', () => {
     expect(movesCaption('1400', false)).toBe('Most popular next moves');
     expect(alternativesCaption('all', true)).toBe('Most popular alternatives at all ratings');
     expect(alternativesCaption(null, false)).toBe('Most popular alternatives');
+  });
+});
+
+describe('movesScope', () => {
+  test('names whose games these are, without the order', () => {
+    expect(movesScope('1400', true)).toBe('1400–1800');
+    expect(movesScope('all', true)).toBe('All ratings');
+    expect(movesScope('masters', true)).toBe('Masters');
+    expect(movesScope('1400', false)).toBe('All rated games');
   });
 });
 

@@ -112,6 +112,7 @@ npm run test:frontend   # Vitest
 npm run test:e2e        # Playwright end-to-end
 npm run test:coverage   # backend coverage
 npm run build           # type errors surface here, not in the test suites
+npm run size            # after a build: page download size against its limit
 ```
 
 Jest collects from `tests/**` and `tools/**/tests/**`. `packages/*/tests/` is in

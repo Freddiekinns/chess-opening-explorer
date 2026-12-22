@@ -16444,7 +16444,7 @@
     "name": "QGD: Chigorin, 3.cxd5 Main Line, 7.Bxc3",
     "scid": "D07e",
     "analysis_json": {
-      "description": "The Chigorin Defense is a dynamic and unorthodox response to the Queen's Gambit, and this main line leads to a strategically rich and complex middlegame. By trading a bishop for a knight, Black inflicts doubled pawns on White, aiming to exploit this structural weakness. In return, White gains the powerful bishop pair and central influence, creating a classic strategic imbalance that defines the character of the game. This opening is perfect for creative and strategic players who enjoy navigating imbalanced positions and fighting for the initiative.",
+      "description": "In this main line of the Chigorin Black has given up a bishop for a knight to keep the queen active on d5. White has recaptured on c3 with the bishop, so the pawn structure stays intact and White owns the bishop pair. Black must act quickly in the centre before the bishops find open diagonals. It suits creative players who trust active pieces and fast development.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -16485,8 +16485,8 @@
         "Exploiting Structural Weaknesses"
       ],
       "common_plans": [
-        "White's Plan: Utilize the bishop pair to control the board, especially the light squares. Solidify the center, often with d4, and use the queenside pawn majority to create long-term pressure.",
-        "Black's Plan: Immediately challenge White's center with ...exd4. Develop pieces rapidly to active squares to pressure White's position before the bishop pair becomes dominant. Target the doubled c-pawns as a long-term weakness."
+        "White's Plan: Meet ...exd4 with Ne2, planning to recapture on d4 with the knight and keep both bishops. Then castle and open the position for them.",
+        "Black's Plan: Exchange with ...exd4, develop with ...Nge7 and ...O-O, and trade pieces on d4 to reduce the power of the bishop pair."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:27:47.572Z"
@@ -19958,7 +19958,7 @@
         "Development Race"
       ],
       "common_plans": [
-        "Black: Support the d4-pawn, often with ...Nge7 and ...f5, and generate a kingside attack. The bishop on e6 controls key squares and can reroute to g4 or f5.",
+        "Black: Play ...Qd7 and castle queenside to back up the d4-pawn with the rook, then trade White's fianchettoed bishop with ...Bh3 and push the h-pawn against the white king.",
         "White: Defend the c4-pawn (often with b3 or Nbd2), complete development with Bg2 and O-O, and work to undermine and eventually win Black's d4-pawn, which can become a long-term weakness."
       ],
       "version": "1.0",
@@ -41125,8 +41125,8 @@
       ],
       "common_plans": [
         "White's primary plan is to challenge Black's queenside with the a2-a4 pawn break, aiming to shatter the pawn structure and create weaknesses on the a- and b-files.",
-        "White will develop pieces to pressure the center and the weakened queenside, often targeting the b5-pawn.",
-        "Black aims to consolidate the queenside pawn structure, often with ...c6, and complete development with moves like ...e6, ...Nf6, and ...Bb7.",
+        "White can add b2-b3 to break up the c4- and b5-pawns completely, even at the cost of a pawn, and use the lead in development.",
+        "Black meets the advance of White's a-pawn with ...Bb7, so that the a8-rook is protected if the a-file opens, and then develops with ...e6 and ...Nf6.",
         "Black seeks to use the queenside space advantage to launch an attack or use the c4-pawn as a long-term asset, potentially creating a passed pawn."
       ],
       "version": "1.0",
@@ -108789,7 +108789,7 @@
     "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O c6",
     "scid": "D74",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 7...c6 is a solid and strategic system for Black, emphasizing structural integrity over immediate tactical confrontation. By bolstering the d5-knight and preparing queenside expansion with ...b5, Black aims for a slow-burn, positional game. This opening is perfect for patient, strategic players who enjoy maneuvering and fighting for long-term advantages based on superior pawn structure and piece coordination.",
+      "description": "With 7...c6 Black supports the d5-knight and blunts the g2-bishop, accepting a little less space for a very solid position. White usually builds a centre with e2-e4, and Black then puts pressure on the d4-pawn with the g7-bishop, ...Bg4 and ...e5. The play is slower than in the main Grünfeld lines. It suits patient players who like sound structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -108831,9 +108831,9 @@
       ],
       "common_plans": [
         "White: Play for the e2-e4 push to gain central space, control the d-file, and restrict Black's fianchettoed bishop.",
-        "Black: Prepare and execute the ...b5 pawn break to challenge White's queenside, open the c-file, and create counterplay.",
-        "White: Develop with Nc3, Re1, and Qc2 to consolidate the center and prepare to meet Black's queenside plans.",
-        "Black: Maneuver the d5-knight (e.g., to b6 or f4) and use the g7-bishop to pressure White's center and long diagonal."
+        "Black: Develop the light-squared bishop to g4, f5 or e6, and prepare the ...e5 break to challenge the d4-pawn.",
+        "White: Develop with Nc3, Re1, and Qc2 to consolidate the centre and prepare to meet Black's queenside plans.",
+        "Black: Drop the knight back to b6 when White's e-pawn attacks it. There it joins the g7-bishop in pressing on White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:06:40.217Z"

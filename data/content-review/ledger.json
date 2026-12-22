@@ -48934,5 +48934,65 @@
     "verdict": "fixed",
     "contentHash": "29fb63c1d7f83ba2",
     "notes": "The break is e2-e4, not e3-e4, and Nf3 was ambiguous; added a3."
+  },
+  "rn1qk2r/pb1pbppp/1p2pn2/2p5/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b kq - 0 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "fcff5d5ac0e7ca62",
+    "notes": "Gave White the f3, Be3 and Qd2 \"English Attack\", which is a Sicilian set-up and shuts in the g2-bishop."
+  },
+  "r2qkbnr/ppp2ppp/2n1b3/4P3/2Pp4/5NP1/PP2PP1P/RNBQKB1R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "3c7befccdc92884d",
+    "notes": "Black's real set-up (...Qd7, queenside castling, ...Bh3) was missing; ...f5 can be taken en passant."
+  },
+  "r1b1k1nr/ppp2ppp/2n5/3qp3/3P4/2B1P3/PP3PPP/R2QKBNR b KQkq - 0 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "c0b2b90cb88b0f30",
+    "notes": "Built on doubled white c-pawns; White recaptured with the bishop, so there are none."
+  },
+  "r1bq1rk1/pp1nbppp/2p1pn2/3p4/2PP4/2NQ1NP1/PP2PPBP/R1B2RK1 b - - 3 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "2c9282960848b2ab",
+    "notes": "Black's ...b5 works because it gains time on the queen after ...dxc4; plan 2 did not say so."
+  },
+  "r1bq1rk1/pp1nbppp/2p1pn2/3p4/2PP4/2NQ1NP1/PP2PPBP/R1B2RK1 b - - 1 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "08b5b9020ab77c97",
+    "notes": "The e-pawn is on e2, not e3, and moving the c3-knight to e2 takes support away from e4."
+  },
+  "rnbqkbnr/2p1pppp/p7/1p6/2pP4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "58f6001c55018ffb",
+    "notes": "White's second break, b2-b3, and Black's ...Bb7 answer to a4 were missing."
+  },
+  "rnbq1rk1/pp2ppbp/2p3p1/3n4/3P4/5NP1/PP2PPBP/RNBQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "21ff4883a027a1ac",
+    "notes": "Based on a ...b5 break that would leave c6 weak and a knight move to f4, where g3 takes it; the breaks are ...e5 and ...c5."
+  },
+  "rnbq1rk1/pp1p1ppp/4pn2/2p5/1bPP4/2NBP3/PP2NPPP/R1BQK2R b KQ - 1 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "f92f862783911ccd",
+    "notes": "White recaptures on c3, not d4, with the knight; exd4 is a pawn capture. The e3-e4 break cannot follow exd4."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/2p5/2PP4/1P3NP1/PB2PPBP/RN1Q1RK1 b - - 3 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "9d43243ff26a2acd",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbqkb1r/pppp1p1p/5n2/4N3/4PppP/8/PPPP2P1/RNBQKB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "6753e67477932f38",
+    "notes": "Had White castling queenside; missed 6.Bc4 d5, the main line, and the 6.Nxg4 option."
   }
 }

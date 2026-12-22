@@ -28655,7 +28655,7 @@
       "ct": "Reti Opening, Advance Variation"
     },
     "analysis_json": {
-      "description": "The Réti Opening, Michel Gambit is a sharp and ambitious response where Black sacrifices a pawn to cement the d4-strongpoint and seize the initiative. This line immediately leads to complex, unbalanced positions where tactical acuity and an understanding of compensation are paramount. It is an excellent choice for aggressive players who enjoy double-edged battles and are comfortable navigating the murky waters of early strategic conflict.",
+      "description": "White's 3.b4 tries to stop Black supporting the advanced d4-pawn, and Black answers 3...c5 anyway, offering a pawn to keep it. If White takes on c5, Black continues ...Nc6 and ...e5 and usually wins the pawn back with the f8-bishop. The play is unbalanced from the start, with Black holding space in the centre and White working from the flanks. It suits players who are happy to give a pawn for active development.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -28696,8 +28696,8 @@
         "Queenside vs. Center Conflict"
       ],
       "common_plans": [
-        "White's Plan: Accept the gambit with bxc5, followed by fianchettoing the light-squared bishop (g3, Bg2) to pressure the d4 pawn. White aims to exploit the open b and c-files and prove that Black's compensation is insufficient.",
-        "Black's Plan: After the sacrifice, Black solidifies the center with moves like ...e6, develops pieces rapidly (...Nf6, ...Be7), and uses the d4 pawn as a wedge to cramp White and launch an attack. Black fights for the initiative and aims to convert the central space advantage into a tangible threat."
+        "White: Take with bxc5, then play g3, Bg2 and d3 to press from the flank, and use the half-open b-file. The point is to undermine Black's d4-pawn, not to cling to the c5-pawn.",
+        "Black: After bxc5, play ...Nc6 and ...e5 to support d4, then regain the pawn with ...Bxc5. The d4-pawn cramps White and gives Black more space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:56:39.701Z"
@@ -58138,7 +58138,7 @@
     "name": "English: Symmetrical, 2.Nf3 b6 3.g3 Bb7 4.Bg2",
     "scid": "A30b",
     "analysis_json": {
-      "description": "The Symmetrical English with ...b6 is a highly strategic and flexible system where both sides adopt a hypermodern setup, fianchettoing their bishops to control the center from the flanks. The game's character is one of subtle maneuvering and long-term planning, often revolving around the control of the critical d5 square. This opening is perfect for patient, positional players who enjoy accumulating small advantages and outplaying their opponents in a seemingly quiet but complex struggle.",
+      "description": "The Symmetrical English with ...b6 is a highly strategic and flexible system where both sides adopt a hypermodern setup, fianchettoing their bishops to control the centre from the flanks. The game's character is one of subtle manoeuvring and long-term planning, often revolving around the control of the critical d5 square. This opening is perfect for patient, positional players who enjoy accumulating small advantages and outplaying their opponents in a seemingly quiet but complex struggle.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -58179,9 +58179,9 @@
       ],
       "common_plans": [
         "White: Prepare and play the d2-d4 pawn break to claim central space and challenge Black's setup.",
-        "Black: Prepare and execute the ...d7-d5 pawn break to equalize and fight for the initiative.",
-        "Both sides: Maneuver to control the key d5 square, often leading to a queenside space battle with moves like b4 or ...b5.",
-        "Both sides: Seek the right moment to break the symmetry, as playing a purely symmetrical game often favors White due to the extra tempo."
+        "Black: Prepare and execute the ...d7-d5 pawn break to equalise and fight for the initiative.",
+        "Both sides: Manoeuvre to control the key d5 square, often leading to a queenside space battle with moves like b4 or ...b5.",
+        "Both sides: Seek the right moment to break the symmetry, as playing a purely symmetrical game often favours White due to the extra tempo."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:32:38.674Z"
@@ -63627,9 +63627,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to complete the kingside fianchetto (Bg2), control the d5-square, and often prepares queenside expansion with a3 and b4.",
-        "Black's primary plan is to exert immediate pressure on White's center, typically with ...Qb6 (targeting d4 and b2) or ...Bb4 (pinning the c3 knight), seeking active counterplay.",
-        "Both sides maneuver to control key central squares, often leading to complex piece trades and transitions into nuanced middlegames.",
+        "White: Meet 6...Qb6 with Nb3 or Ndb5, then finish the fianchetto with Bg2 and O-O and press on the long diagonal and the d6-square.",
+        "Black's primary plan is to exert immediate pressure on White's centre, typically with ...Qb6 (targeting d4 and b2) or ...Bb4 (pinning the c3 knight), seeking active counterplay.",
+        "Black: After ...Qb6 and Nb3, play ...Ne5 to attack the c4-pawn, often with ...Bb4 to follow.",
         "Black may challenge White's fianchetto bishop by preparing a ...d5 pawn break later in the game."
       ],
       "version": "1.0",
@@ -100972,7 +100972,7 @@
     "name": "Neo-Queen's Indian",
     "scid": "A47",
     "analysis_json": {
-      "description": "The Neo-Queen's Indian is a flexible and solid response to 1.d4, characterized by Black's fianchetto of the queen's bishop to control the long diagonal and the critical e4-square. It leads to a highly strategic game where understanding pawn structures and long-term plans is more important than immediate tactical clashes. This opening is perfect for patient, positional players who enjoy maneuvering their pieces to create subtle, lasting advantages.",
+      "description": "The Neo-Queen's Indian is a flexible and solid response to 1.d4, characterised by Black's fianchetto of the queen's bishop to control the long diagonal and the critical e4-square. It leads to a highly strategic game where understanding pawn structures and long-term plans is more important than immediate tactical clashes. This opening is perfect for patient, positional players who enjoy manoeuvring their pieces to create subtle, lasting advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -101013,10 +101013,10 @@
         "Transpositional possibilities"
       ],
       "common_plans": [
-        "For White: Secure the center with c4 and Nc3, followed by preparing the e3-e4 pawn break to gain space and challenge Black's control.",
-        "For Black: Complete development with ...Be7 and ...O-O, then exert pressure on the center and queenside via the c-file and the long diagonal, often preparing a ...d5 push.",
-        "For White: Develop the queen to c2 or e2 to connect the rooks and prepare to challenge Black's control of the long diagonal.",
-        "For Black: If White plays passively, Black can consider a minority attack on the queenside with moves like ...a6 and ...b5."
+        "For White: Secure the centre with c4 and Nc3, followed by preparing the e3-e4 pawn break to gain space and challenge Black's control.",
+        "For Black: Complete development with ...Be7 and ...O-O, then exert pressure on the centre and queenside via the c-file and the long diagonal, often preparing a ...d5 push.",
+        "White: As an alternative to c4, develop with b3, Bb2 and Nbd2 and put a knight on e5, or play Qe2 to support e4.",
+        "Black: Trade on d4 when it suits. After ...cxd4 exd4, the half-open c-file and the b7-bishop give play against White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:19:23.362Z"

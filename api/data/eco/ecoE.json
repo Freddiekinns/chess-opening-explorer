@@ -30288,7 +30288,7 @@
     "name": "Queen's Indian: 7.Nc3 d5 8.cxd5",
     "scid": "E18e",
     "analysis_json": {
-      "description": "The Queen's Indian E18 variation, initiated by 7...d5 and 8.cxd5, steers the game into a classical and highly strategic channel. By creating a symmetrical pawn structure after 8...exd5, the focus shifts from sharp tactics to deep positional understanding, piece maneuvering, and the fight for key squares like e4. This opening is perfect for patient, strategic players who excel at accumulating small advantages and navigating complex, balanced middlegames.",
+      "description": "In this Queen's Indian line White takes on d5 at once. After the usual 8...exd5 the structure is unbalanced: White has the half-open c-file and pressure on d5, while Black has the half-open e-file and a firm hold on e4. Black's b7-bishop is shut in behind the d5-pawn for now, and the ...c5 break decides the character of the middlegame. It suits patient players who like classical pawn structures.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -30328,10 +30328,10 @@
         "Play on the open c- and d-files"
       ],
       "common_plans": [
-        "White: Control the e4-square, often preparing the e2-e4 pawn break, and exert pressure on the c-file.",
-        "Black: Neutralize White's central influence, contest the e4-square (often with ...Ne4), and prepare for queenside counterplay.",
-        "Both sides: Maneuver pieces to optimal squares, aiming to create small advantages in a symmetrical structure.",
-        "Both sides: Fight for control of the open c- and d-files and exploit any resulting weaknesses."
+        "White: Put a knight on e5, develop the bishop to f4 or g5 and a rook to c1, and press along the half-open c-file and against d5.",
+        "Black: Recapture with ...exd5, place a knight on e4, and choose the moment for ...c5, which gains space but can leave hanging pawns on c5 and d5.",
+        "White: If Black plays ...c5, exchange on c5 at the right moment and attack the hanging pawns.",
+        "Black: Use the half-open e-file with ...Re8 and the e4-square for active pieces to balance White's queenside pressure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:34:38.844Z"
@@ -31980,7 +31980,7 @@
     "name": "Queen's Indian: Old Main Line, 8.Qc2 Nxc3",
     "scid": "E18y",
     "analysis_json": {
-      "description": "The Old Main Line of the Queen's Indian is a classical and deeply strategic system where both sides engage in a sophisticated battle for central control. Black employs a hypermodern strategy, controlling the center with pieces, and the exchange on c3 cedes the bishop pair to White in exchange for a rock-solid pawn structure and influence over the critical e4-square. This opening is perfect for patient, strategic players who enjoy maneuvering, long-term planning, and exploiting subtle positional nuances.",
+      "description": "This is the Old Main Line of the Queen's Indian with one pair of knights exchanged. White normally recaptures with the queen, and Black's b7-bishop keeps watch over e4, the square White most wants for a pawn. White has a little more space, while Black has a sound position with few weaknesses and the ...c5 break to come. It suits patient players who enjoy manoeuvring and small positional advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -32021,8 +32021,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair, prepare the e2-e4 pawn push to gain space, and exert pressure on the long diagonal.",
-        "Black: Firmly control the e4-square, prepare the ...c5 or ...d5 pawn breaks to challenge White's center, and seek counterplay."
+        "White: Recapture with Qxc3, then gain space. Common moves are b3 and Bb2 with Rd1, while d5 is a sharper try to shut out the b7-bishop.",
+        "Black: Keep control of e4 with ...f5 or ...Be4, and challenge the centre with ...c5, often with ...Bf6 to press against d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:10:04.705Z"
@@ -52573,7 +52573,7 @@
     "name": "Nimzo-Indian: 4.e3 O-O 5.Nf3 d5 6.Be2",
     "scid": "E51",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a classical and strategically rich game. White opts for a solid, flexible development scheme, while Black immediately challenges the center with ...d5, creating a structure reminiscent of the Queen's Gambit Declined. The game revolves around central control, pawn structure nuances, and long-term maneuvering, making it ideal for patient, strategic players who enjoy accumulating small advantages.",
+      "description": "This variation of the Nimzo-Indian leads to a classical and strategically rich game. White opts for a solid, flexible development scheme, while Black immediately challenges the centre with ...d5, creating a structure reminiscent of the Queen's Gambit Declined. The game revolves around central control, pawn structure nuances, and long-term manoeuvring, making it ideal for patient, strategic players who enjoy accumulating small advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -52614,8 +52614,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Prepare the e3-e4 pawn break, play a3 to question the b4-bishop, and utilize the bishop pair if Black captures on c3.",
-        "Black: Control the e4-square, inflict doubled pawns with ...Bxc3, and prepare the ...c5 pawn break to challenge White's center."
+        "White: Prepare the e3-e4 pawn break, play a3 to question the b4-bishop, and use the bishop pair if Black captures on c3.",
+        "Black: Control the e4-square, inflict doubled pawns with ...Bxc3, and prepare the ...c5 pawn break to challenge White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:03:31.330Z"
@@ -66390,7 +66390,7 @@
     "name": "King's Indian: Fianchetto, Yugoslav Panno",
     "scid": "E66c",
     "analysis_json": {
-      "description": "The Yugoslav Panno variation is a sharp and strategically complex response to the King's Indian Fianchetto system. By placing the knight on the a5 outpost, Black immediately challenges White's queenside and central structure, leading to a dynamic struggle where long-term planning and precise maneuvering are paramount. This opening is perfect for ambitious players who enjoy creating imbalances and fighting for the initiative in intricate, double-edged positions.",
+      "description": "The Yugoslav Panno variation is a sharp and strategically complex response to the King's Indian Fianchetto system. By placing the knight on a5, Black attacks the c4-pawn and prepares queenside play, leading to a dynamic struggle where long-term planning and precise manoeuvring are paramount. This opening is perfect for ambitious players who enjoy creating imbalances and fighting for the initiative in intricate, double-edged positions.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -66431,10 +66431,10 @@
         "Pawn Breaks (...b5)"
       ],
       "common_plans": [
-        "White: Defend the c4-pawn (typically with 9. Nd2), control the center, and prepare to challenge the Na5 with moves like a3 and b4.",
-        "Black: Solidify the Na5 with ...a6, prepare the ...b5 pawn break to open lines on the queenside, and pressure White's d5-pawn.",
-        "White: Use the space advantage to maneuver pieces, often rerouting the f3-knight to support the center or prepare kingside activity.",
-        "Black: Utilize the powerful g7-bishop to control key diagonals and create long-term pressure on White's position."
+        "White: Defend the c4-pawn (typically with 9. Nd2), control the centre, and prepare to challenge the Na5 with moves like a3 and b4.",
+        "Black: Play ...a6, ...Rb8 and ...b5 to attack the c4-pawn and open lines on the queenside for the rook and the a5-knight.",
+        "White: Guard c4 with Nd2 first, then play Qc2, b3 and Bb2, and aim for e4 and play in the centre while the a5-knight is far from the action.",
+        "Black: Use the powerful g7-bishop to control key diagonals and create long-term pressure on White's position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:19:34.493Z"

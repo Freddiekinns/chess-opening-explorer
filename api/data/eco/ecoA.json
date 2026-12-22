@@ -6442,7 +6442,7 @@
       "icsbot": "Myers Variation, Polish "
     },
     "analysis_json": {
-      "description": "The Polish Opening: Myers Variation is an unconventional and strategic system where White immediately stakes a claim on the queenside. By playing 3. a4, White prevents Black's typical ...b5 counter-thrust, securing the long diagonal for the b2-bishop and preparing to expand further. This opening leads to a maneuvering game, ideal for creative and strategic players who enjoy fighting for the initiative on the flanks and steering the game into less-trodden territory.",
+      "description": "The Polish Opening: Myers Variation is an unconventional and strategic system where White immediately stakes a claim on the queenside. By playing 3.a4, White supports the advance b4-b5, which challenges the c6-pawn, while the b2-bishop works on the long diagonal. This opening leads to a manoeuvring game, ideal for creative and strategic players who enjoy fighting for the initiative on the flanks and steering the game into less-trodden territory.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -6483,8 +6483,8 @@
       ],
       "common_plans": [
         "For White: Expand on the queenside with a5, control the c5-square, and use the b2-bishop to exert long-range pressure. The rook can lift via a3 to join the action.",
-        "For Black: Establish central control with pawns and pieces, often aiming for an ...e5 break. Develop quickly and challenge White's flank control before it becomes overwhelming.",
-        "For White: Prevent Black's ...b5 counterplay and create a favorable queenside pawn structure.",
+        "For Black: Establish central control with ...Nf6 and ...e6, bringing the c8-bishop to f5 or g4 first. Prepare ...e5 only once it is well supported.",
+        "For White: Push b4-b5 to challenge the c6-pawn and loosen Black's support of d5.",
         "For Black: Target the b4 pawn as a potential weakness and exploit White's sometimes passive development."
       ],
       "books": [
@@ -8240,7 +8240,7 @@
     "name": "Polish: 2...Bxb4 3.Bxe5 Nf6 4.c4",
     "scid": "A00s",
     "analysis_json": {
-      "description": "This variation of the Polish Opening begins with a sharp exchange but quickly transitions into a complex strategic battle. By playing 4.c4, White aims to clamp down on the crucial d5 square, creating a structure reminiscent of a Maroczy Bind, and seeks a long-term spatial advantage. The game is ideal for flexible, strategic players who enjoy navigating unconventional positions and fighting for central control and initiative.",
+      "description": "This variation of the Polish Opening begins with a sharp exchange but quickly transitions into a complex strategic battle. By playing 4.c4, White aims to clamp down on the crucial d5 square, having exchanged the b-pawn for Black's e-pawn, and relies on an extra central pawn for the long term. The game is ideal for flexible, strategic players who enjoy navigating unconventional positions and fighting for central control and initiative.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -8282,8 +8282,8 @@
       "common_plans": [
         "White solidifies control of d5 with Nc3, often fianchettoing the king's bishop (g3, Bg2) to create a solid setup.",
         "Black challenges White's central grip with a timely ...d5 pawn break, aiming to liberate their pieces and create counterplay.",
-        "White often seeks to expand on the queenside, using the space advantage gained by the b4 and c4 pawns.",
-        "Black develops actively, often with ...O-O, ...Re8, and ...c6, preparing to fight for the center and exploit any overextension by White."
+        "White can use the half-open b-file with Qb3 or Rb1, pressing the b7-pawn, while the extra central pawn supports a later advance.",
+        "Black develops actively, often with ...O-O, ...Re8, and ...c6, preparing to fight for the centre and exploit any overextension by White."
       ],
       "books": [
         {
@@ -51042,7 +51042,7 @@
     "name": "English: Bremen, 3...g6",
     "scid": "A24",
     "analysis_json": {
-      "description": "The Bremen System with 5.e4 is a highly strategic and positional approach to the English Opening. White establishes a reversed Maroczy Bind structure, aiming to clamp down on the d5-square and slowly build a space advantage. The resulting game is a complex, maneuvering battle, ideal for patient players who excel at long-term planning, understanding pawn structures, and accumulating small, lasting advantages.",
+      "description": "The Bremen System with 5.e4 is a highly strategic and positional approach to the English Opening. White establishes the Botvinnik structure with pawns on c4 and e4, aiming to clamp down on the d5-square and slowly build a space advantage. The resulting game is a complex, manoeuvring battle, ideal for patient players who excel at long-term planning, understanding pawn structures, and accumulating small, lasting advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -51085,7 +51085,7 @@
       "common_plans": [
         "White often plays Nge2, O-O, and d4 to solidify central control, sometimes followed by f4 to challenge Black on the kingside.",
         "White may expand on the queenside with a3 and b4 to gain space and create targets.",
-        "Black typically plays ...d6 to prepare a challenge to White's center, either via a ...d5 break or by rerouting pieces.",
+        "Black typically plays ...d6 to prepare a challenge to White's centre, either via a ...d5 break or by rerouting pieces.",
         "Black often seeks counterplay with the ...f5 pawn break to undermine White's e4-pawn and open lines for their pieces."
       ],
       "version": "1.0",
@@ -105508,7 +105508,7 @@
     "name": "Budapest: Fajarowicz, 4.Nf3 Nc6",
     "scid": "A51j",
     "analysis_json": {
-      "description": "The Fajarowicz Gambit is a sharp and provocative defense where Black immediately challenges the center, sacrificing a pawn for rapid development and initiative. The knight on e4 is the heart of Black's strategy, aiming to disrupt White's coordination and create tactical threats, making this an ideal choice for aggressive players who thrive on complications and are willing to take calculated risks to seize control of the game.",
+      "description": "The Fajarowicz Gambit is a sharp and provocative defence where Black immediately challenges the centre, sacrificing a pawn for rapid development and initiative. The knight on e4 is the heart of Black's strategy, aiming to disrupt White's coordination and create tactical threats, making this an ideal choice for aggressive players who thrive on complications and are willing to take calculated risks to seize control of the game.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -105550,7 +105550,7 @@
       ],
       "common_plans": [
         "Black: Develop quickly with ...Bb4, prepare the ...d6 pawn break to open lines, and use the active Ne4 to create threats.",
-        "White: Consolidate the extra pawn, challenge the Ne4 with moves like a3 and Nbd2, and trade pieces to neutralize Black's initiative and reach a favorable endgame."
+        "White: Consolidate the extra pawn, challenge the Ne4 with moves like a3 and Nbd2, and trade pieces to neutralise Black's initiative and reach a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:44:37.184Z"
@@ -133665,7 +133665,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Tal Line is a fiercely aggressive and complex approach against the Classical Benoni, leading to exceptionally sharp, double-edged positions. White's key move 10.Nd2 prepares to bolster the center with f4 and launch a formidable kingside attack, while Black seeks dynamic counterplay with a queenside pawn majority and pressure against White's center. This opening is a battleground for brave, tactical players who thrive on chaos and are willing to take significant risks to seize the initiative.",
+      "description": "The Tal Line is a key test of the Classical Benoni, leading to complex, double-edged positions. White's 10.Nd2 supports the e4-pawn, frees the f-pawn and heads for c4, where the knight presses d6, while Black seeks dynamic counterplay with a queenside pawn majority and pressure against White's centre. This opening is a battleground for brave, tactical players who thrive on chaos and are willing to take significant risks to seize the initiative.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -133708,9 +133708,9 @@
         "The Fight for the Initiative"
       ],
       "common_plans": [
-        "White: Prepare and execute the f2-f4 pawn push, often followed by a kingside pawn storm (g4-g5) or a piece attack with Qe1-h4.",
+        "White: Bring the knight to c4 to press the d6-pawn, and hold back Black's queenside with a2-a4.",
         "Black: Execute the ...b7-b5 pawn break to create queenside counterplay, often supported by ...Na6 and ...Rb8.",
-        "White: Control the c4-square to prevent Black's ...b5 break and reroute the Nd2 knight to support the kingside or queenside.",
+        "White: Support e4 with f2-f3, or play f2-f4 and aim for the central break e4-e5.",
         "Black: Exert pressure on the e4-pawn and use the long diagonal for the g7-bishop to create threats."
       ],
       "version": "1.0",

@@ -86,7 +86,7 @@ const LandingPage: React.FC = () => {
   };
 
   return (
-    <main className="landing-page">
+    <div className="landing-page">
       <title>{seoTitle}</title>
       <meta name="description" content={seoDescription} />
       <link rel="canonical" href={canonicalUrl} />
@@ -159,7 +159,7 @@ const LandingPage: React.FC = () => {
       {/* The hero's search on mobile. Same component the top bar's magnifier
           opens, so there is one search surface per screen rather than two. */}
       <SearchOverlay open={mobileSearchOpen} onClose={() => setMobileSearchOpen(false)} />
-    </main>
+    </div>
   );
 };
 

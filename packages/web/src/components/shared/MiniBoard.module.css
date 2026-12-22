@@ -7,6 +7,10 @@
   pointer-events: none;
   flex-shrink: 0;
   line-height: 0;
+  /* Twelve boards are most of Discover's elements and most are below the fold:
+     no layout or paint until one is near the screen. The ratio holds its place. */
+  aspect-ratio: 1;
+  content-visibility: auto;
 }
 
 /* Square colours mirror react-chessboard's defaults so thumbnails match the

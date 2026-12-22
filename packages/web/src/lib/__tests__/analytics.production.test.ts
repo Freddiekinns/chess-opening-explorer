@@ -65,6 +65,21 @@ describe('trackEvent on openingbook.xyz', () => {
     history.pushState({}, '', '/opening/abc');
   });
 
+  // The SDK is the page's largest download after React; asked for on mount it
+  // delayed the first content on a phone.
+  it('waits for the page to load, then sends what happened meanwhile', async () => {
+    const state = vi.spyOn(document, 'readyState', 'get').mockReturnValue('interactive');
+    const { trackEvent } = await loadAnalytics();
+    trackEvent('$pageview');
+    await flush();
+    expect(init).not.toHaveBeenCalled();
+
+    state.mockRestore();
+    window.dispatchEvent(new Event('load'));
+    await flush();
+    expect(capture).toHaveBeenCalledWith('$pageview', expect.anything());
+  });
+
   it('swallows a PostHog failure', async () => {
     capture.mockImplementation(() => {
       throw new Error('blocked');

@@ -39,8 +39,11 @@ const chunkName = (file) => path.posix.basename(file).replace(/-[\w-]{8}(\.\w+)$
 function measurePage(dist, entries) {
   const manifest = JSON.parse(fs.readFileSync(path.join(dist, '.vite', 'manifest.json'), 'utf8'));
   const html = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
+  // The route preloads are the landing page's; the middleware swaps them for
+  // other routes. Each page's own files come from its entries instead.
+  const shared = html.replace(/<link [^>]*data-route-preload[^>]*>/g, '');
   const files = new Set(
-    [...html.matchAll(/(?:src|href)="\/([^"]+\.(?:js|css))"/g)].map((m) => m[1])
+    [...shared.matchAll(/(?:src|href)="\/([^"]+\.(?:js|css))"/g)].map((m) => m[1])
   );
 
   const seen = new Set();

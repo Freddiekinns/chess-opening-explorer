@@ -6,6 +6,7 @@ import {
   SITE_NAME,
   STATIC_ROUTES,
 } from './packages/web/src/lib/siteConfig';
+import { swapRoutePreloads } from './packages/web/src/lib/routePreloads';
 
 /**
  * [name, eco, moves, description, games, white, draw, black, canonicalFen,
@@ -62,12 +63,19 @@ const seoShardCache = new Map<number, SeoLookup>();
 type LookupResult =
   { status: 'found'; entry: SeoEntry } | { status: 'missing' } | { status: 'unavailable' };
 
-async function getSeoEntry(origin: string, fen: string): Promise<LookupResult> {
+/** One of this deployment's own files. The cookie goes with it because a preview
+ *  answers without one with Vercel's sign-in page, at 200. */
+function fetchOwn(request: Request, path: string): Promise<Response> {
+  const cookie = request.headers.get('cookie');
+  return fetch(new URL(path, request.url), cookie ? { headers: { cookie } } : undefined);
+}
+
+async function getSeoEntry(request: Request, fen: string): Promise<LookupResult> {
   const shard = shardForFen(fen);
   let lookup = seoShardCache.get(shard);
   if (!lookup) {
     try {
-      const res = await fetch(`${origin}/seo-lookup/${shard.toString(16)}.json`);
+      const res = await fetchOwn(request, `/seo-lookup/${shard.toString(16)}.json`);
       if (!res.ok) return { status: 'unavailable' };
       const parsed = await res.json();
       // Valid JSON that is not an object — `null`, an array, a truncated body
@@ -181,7 +189,7 @@ function buildOpeningBody(entry: SeoEntry, name: string, eco: string): string {
   const [, , moves, description, games, white, draw, black, , , ancestors, related, elided] = entry;
 
   const parts = [
-    `<h1 style="font-family:'Bricolage Grotesque',serif;font-size:2rem;margin:0 0 .5rem">${escapeHtml(name)}</h1>`,
+    `<h1 style="font-family:'Bricolage Grotesque','Bricolage Fallback',serif;font-size:2rem;margin:0 0 .5rem">${escapeHtml(name)}</h1>`,
   ];
 
   const meta = [eco && `ECO ${escapeHtml(eco)}`, moves && escapeHtml(moves)]
@@ -236,13 +244,13 @@ function buildOpeningJsonLd(name: string, description: string, canonical: string
 
 const NOT_FOUND_BODY =
   `<main style="max-width:44rem;margin:0 auto;padding:3rem 1.25rem">` +
-  `<h1 style="font-family:'Bricolage Grotesque',serif;font-size:2rem;margin:0 0 .5rem">Page not found</h1>` +
+  `<h1 style="font-family:'Bricolage Grotesque','Bricolage Fallback',serif;font-size:2rem;margin:0 0 .5rem">Page not found</h1>` +
   `<p style="color:var(--color-text-secondary)">We could not find that page. <a href="/" style="color:var(--color-brand-orange)">Search the openings</a>.</p>` +
   `</main>`;
 
-async function fetchIndexHtml(origin: string): Promise<string> {
+async function fetchIndexHtml(request: Request): Promise<string> {
   // Fetch index.html directly (not the original URL) to avoid a middleware loop.
-  const res = await fetch(new URL('/index.html', origin));
+  const res = await fetchOwn(request, '/index.html');
   return res.text();
 }
 
@@ -341,10 +349,23 @@ export default async function middleware(request: Request): Promise<Response> {
     // emits, but a 404 served over a real asset is a worse failure than the
     // soft 404 this branch exists to fix, so the extension check earns its
     // line.
-    if ((STATIC_ROUTES as readonly string[]).includes(pathname) || pathname.includes('.')) {
+    const isPage = (STATIC_ROUTES as readonly string[]).includes(pathname);
+    if (pathname === '/' || (!isPage && pathname.includes('.'))) {
       return fetch(request);
     }
-    return notFoundResponse(await fetchIndexHtml(url.origin));
+    if (isPage) {
+      // index.html as built names the landing page's files; this route has its own.
+      const page = await fetch(request);
+      if (page.status !== 200) return page;
+      return new Response(swapRoutePreloads(await page.text(), pathname), {
+        headers: {
+          'content-type': 'text/html; charset=utf-8',
+          'cache-control':
+            page.headers.get('cache-control') ?? 'public, max-age=0, must-revalidate',
+        },
+      });
+    }
+    return notFoundResponse(await fetchIndexHtml(request));
   }
 
   let title = `${SITE_NAME} — Discover, explore and learn chess openings`;
@@ -354,6 +375,8 @@ export default async function middleware(request: Request): Promise<Response> {
   let canonicalUrl = requestUrl;
   let body = '';
   let jsonLd: string | undefined;
+  // The request the page makes as soon as its script runs, at the same URL.
+  const preloadData: string[] = [];
   let status = 200;
   let degraded = false;
 
@@ -373,7 +396,7 @@ export default async function middleware(request: Request): Promise<Response> {
       // that both decode to this FEN, and echoing the path made the
       // slash-separated address a second self-canonical copy of every page.
       canonicalUrl = buildSiteUrl(`/opening/${encodeURIComponent(fen)}`);
-      result = await getSeoEntry(url.origin, fen);
+      result = await getSeoEntry(request, fen);
     } catch {
       // Malformed percent-encoding: no position can exist at this URL.
       result = { status: 'missing' };
@@ -401,6 +424,7 @@ export default async function middleware(request: Request): Promise<Response> {
       }
 
       body = buildOpeningBody(entry, name, eco);
+      preloadData.push(`/api/openings/page/${encodeURIComponent(fen)}`);
       jsonLd = buildOpeningJsonLd(name, description, canonicalUrl);
     } else if (result.status === 'missing') {
       // An unknown FEN used to return 200 with the landing page behind it —
@@ -410,7 +434,7 @@ export default async function middleware(request: Request): Promise<Response> {
       description = 'This chess opening could not be found.';
       body =
         `<main style="max-width:44rem;margin:0 auto;padding:3rem 1.25rem">` +
-        `<h1 style="font-family:'Bricolage Grotesque',serif;font-size:2rem;margin:0 0 .5rem">Opening not found</h1>` +
+        `<h1 style="font-family:'Bricolage Grotesque','Bricolage Fallback',serif;font-size:2rem;margin:0 0 .5rem">Opening not found</h1>` +
         `<p style="color:var(--color-text-secondary)">We could not find that position. <a href="/" style="color:var(--color-brand-orange)">Search the openings</a>.</p>` +
         `</main>`;
     } else {
@@ -425,7 +449,7 @@ export default async function middleware(request: Request): Promise<Response> {
     }
   }
 
-  const html = await fetchIndexHtml(url.origin);
+  const html = swapRoutePreloads(await fetchIndexHtml(request), pathname, preloadData);
 
   const metaTags = buildMetaTags({
     title,

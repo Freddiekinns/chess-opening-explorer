@@ -101,6 +101,12 @@ every ECO record and are wrong in ways that were measured (61% "Advanced",
 `tools/style-tags/export.js` writes the file, and a position it leaves out (a
 hub such as 1.e4, or a variation not yet classified) shows no tags.
 
+`video-index.json` is 31 MB, so `video-access-service.js` parses one position's
+block out of its text and reads the whole file only for a family shelf. It finds
+the block by the two-space indentation the file is written with; written any
+other way it still works, by parsing all of it. `tests/unit/cold-start.test.js`
+fails if that happens.
+
 ## Coverage
 
 `npm run test:coverage` counts every file under `packages/api/` except the

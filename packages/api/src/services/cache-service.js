@@ -38,7 +38,9 @@ class SimpleCacheService {
         timestamp: now
       });
 
-      console.log(`✅ Cached ${key} (size: ${JSON.stringify(freshData).length} bytes)`);
+      // No size here: measuring it meant serialising the whole value, up to 30 MB
+      // of it, on the request that was already the slowest.
+      console.log(`✅ Cached ${key}`);
       return freshData;
     } catch (error) {
       // If fetch fails and we have stale data, return it

@@ -7287,7 +7287,7 @@
         "Structural Imbalances"
       ],
       "common_plans": [
-        "Black: After White takes on d5, recapture with the queen, move it to a safe square such as the a5- or d6-square when it is attacked, and complete development with ...c6, ...Bf5 and ...Nf6, often castling long.",
+        "Black: After White takes on d5, recapture with the queen, move it to a safe square such as the a5- or d6-square when it is attacked, and complete development with ...c6, ...Bf5 and ...Nf6, castling on whichever side suits the position.",
         "White: Exploit Black's early queen moves by gaining tempo with Nc3 and developing quickly with d4, Nf3, and Bc4 to seize a space advantage and build an attack.",
         "Black: Aim for rapid piece activity and pressure on White's centre from a sound ...c6 and ...e6 structure, similar to the Caro-Kann.",
         "White: Hold the centre with the d4-pawn, complete development, and use the lead in development and extra space to create long-term pressure and restrict Black's pieces."
@@ -12809,7 +12809,7 @@
     "name": "Scandinavian: 2.exd5",
     "scid": "B01a",
     "analysis_json": {
-      "description": "The Scandinavian Defence is a direct and combative response to 1.e4, immediately challenging White's central control. By bringing the queen out early, Black dictates a unique path, leading to open games where rapid development and piece activity are paramount. This opening is perfect for pragmatic and counter-attacking players who enjoy seizing the initiative and are comfortable navigating positions where classical opening principles are tested.",
+      "description": "The Scandinavian Defence is a direct and combative response to 1.e4, immediately challenging White's central control. Black can recapture at once with 2...Qxd5, which costs a tempo when the queen is attacked, or play the more tactical 2...Nf6 and take back with the knight later. Both lead to open games where rapid development and piece activity are paramount. This opening is perfect for pragmatic and counter-attacking players who enjoy seizing the initiative and are comfortable navigating positions where classical opening principles are tested.",
       "style_tags": [
         "Solid",
         "Counter-attacking",
@@ -12851,7 +12851,7 @@
       ],
       "common_plans": [
         "White: Develop with tempo against the Black queen (e.g., Nc3), establish firm central control, and use the space advantage to build an attack.",
-        "Black: Recapture on d5, safely retreat the queen (usually to d8, a5, or d6), and complete development with moves like ...c6 and ...Nf6 to create a solid structure and seek counterplay on the queenside or in the centre."
+        "Black: Recapture on d5, safely retreat the queen (usually to a5, d6, or d8), and complete development with moves like ...c6 and ...Nf6 to create a solid structure and seek counterplay on the queenside or in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:43:00.975Z"
@@ -34600,7 +34600,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Caro-Kann Defense is a highly respected and solid response to 1.e4, renowned for its structural integrity and reliability. Black immediately stakes a claim in the center with ...c6, preparing to challenge White's e4-pawn with ...d5 without creating the structural weaknesses of the French Defense. This opening is perfect for the strategic player who enjoys building a resilient position, understanding pawn breaks, and is comfortable absorbing early pressure to counterattack effectively in the middlegame and excel in the endgame.",
+      "description": "The Caro-Kann Defense is a highly respected and solid response to 1.e4, renowned for its structural integrity and reliability. With 1...c6 Black prepares to challenge White's e4-pawn with ...d5 without shutting in the light-squared bishop, the main drawback of the French Defence. This opening is perfect for the strategic player who enjoys building a resilient position, understanding pawn breaks, and is comfortable absorbing early pressure to counterattack effectively in the middlegame and excel in the endgame.",
       "style_tags": [
         "Solid",
         "Positional",
@@ -34641,7 +34641,7 @@
         "Sound pawn structure for the endgame"
       ],
       "common_plans": [
-        "Black: Challenge the center with ...d5, develop the light-squared bishop to f5 or g4 before playing ...e6, create a queenside minority attack with ...b5-b4, and aim for a favorable endgame.",
+        "Black: Challenge the center with ...d5, develop the light-squared bishop to f5 or g4 before playing ...e6, launch a queenside minority attack with ...b5-b4 in the Exchange Variation, and aim for a favorable endgame.",
         "White: Seize a space advantage, control the center (e.g., with the Advance Variation's e5 pawn), develop quickly to punish Black's slower setup, and often launch a kingside attack to exploit Black's solid but sometimes passive structure."
       ],
       "version": "1.0",

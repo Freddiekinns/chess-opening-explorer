@@ -48094,5 +48094,65 @@
     "verdict": "fixed",
     "contentHash": "9d92377ad3ea8b9d",
     "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r3kbnr/pp1qpppp/2np4/2p5/4P3/5N2/PPPP1PPP/RNBQR1K1 b kq - 3 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "c5d34759efd3f097",
+    "notes": "Promised a Maróczy Bind after c3-d4, which has no pawn on c4; plan 3 blocked the c-pawn with Nc3; ...e5 fights for d4, not e4. Spelling."
+  },
+  "rn1qkbnr/pp2pppp/2p5/3pPb2/1P1P4/8/P1P2PPP/RNBQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "b6a5baecd6c4e351",
+    "notes": "4.b4 doesn't challenge the f5-bishop; its point is to hold back ...c5, and the overview and plans missed that b4 can be attacked at once."
+  },
+  "r1bqkb1r/p1p2ppp/8/1p1np1N1/3P4/8/PP1P1PPP/RNBQKB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "b87db1a6fe8b53fd",
+    "notes": "Overview and plans never mentioned that the g5-knight is hanging: 8...Qxg5 9.Bxb5+ Kd8 is the whole point of the line."
+  },
+  "rnbq1b1r/pppppk1p/6p1/7Q/4n3/8/PPPP1PPP/RNB1K1NR w KQ - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "b42d840f4c257ae9",
+    "notes": "White isn't a piece down for long: 5.Qd5+ forks king and e4-knight. The half-open f-file is Black's, not White's."
+  },
+  "r1bq1rk1/pppp1ppp/2B2n2/4p3/1b2P3/2N2N2/PPPP1PPP/R1BQ1RK1 b - - 0 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "ba56631e8e73ad3e",
+    "notes": "Recommended a minority attack that doesn't fit the structure, and ...d5 after the d-pawn has left for c6. Spelling."
+  },
+  "rnbqkb1r/pp1p1ppp/4pn2/8/2PN4/4P3/PP3PPP/RNBQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "805262d3870453d8",
+    "notes": "The f4 push has little point here; e4 is the natural central advance. Spelling."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/8/2PPp3/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "1a9c8f647a457b49",
+    "notes": "Plan 3 spoke of controlling d4, which White's own pawn occupies."
+  },
+  "rnbqk1nr/ppppbppp/8/3Np3/2P5/8/PP1PPPPP/R1BQKBNR w KQkq - 4 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "40c306cca1b47b42",
+    "notes": "Plan 3 sent the knight to b6, where a pawn takes it; plan 4 singled out the wrong bishop. Spelling."
+  },
+  "rnbqkbnr/ppp1p1pp/8/5p2/3Pp3/5P2/PPP3PP/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "bbb1b5ffa047b306",
+    "notes": "Plan 1 gave Nf3, but White's own pawn stands on f3; the overview gave White a development lead that doesn't exist yet and missed the weakened diagonals."
+  },
+  "rnbqkbnr/pp1ppppp/2p5/8/4P1P1/8/PPPP1P1P/RNBQKBNR b KQkq - 0 2": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "3d2cc49853170e9f",
+    "notes": "Spelling or castling notation only; content checked and sound."
   }
 }

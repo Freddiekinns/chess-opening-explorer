@@ -12,7 +12,13 @@ and linking it. Round 1's questions are in
 - **5. 2026-12-09 — learners' own words from a local session.** Reddit, the
   Lichess forum and Chess.com refuse the cloud (`research/08`). Ask: 10–20
   club-player threads saved into `research/`. Meanwhile: the Hacker News
-  quotes are weighed as thin.
+  quotes are weighed as thin. If there's no answer by Monday 2026-12-28,
+  I'll drop the ask and lean on PostHog and hands-on product tests instead.
+
+- **6. 2026-12-18 — #284, engine verdicts: data now, or with its first
+  feature?** It stays draft meanwhile. If there's no answer by Monday
+  2026-12-28, I'll keep it draft until a feature uses it, and close it if
+  none has by phase 2's end.
 
 ## Decided
 

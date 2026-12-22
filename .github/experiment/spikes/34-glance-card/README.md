@@ -21,3 +21,13 @@ Plans, videos, studies).
 - The "so what": it tells a lander nothing the page lacks. What's new is that
   a phone visitor gets it in the first screen, with doors to what is below.
   That is the claim a prototype must test.
+
+**Above the board (`strip.js`, `strip-375.png`)**
+
+- A two-line strip under the title (side, games, results, the idea, the
+  most-played reply) moves Practice from y=543 to 602 at 375×667. The tab
+  bar starts at 607, so the board and Practice still fit in the first
+  screen, with 5 px to spare. At 390×844 there are 167 px left, room for a
+  row of doors.
+- On the smallest phone, the doors don't fit as well. They go under the move
+  strip there, or replace the style-tag row.

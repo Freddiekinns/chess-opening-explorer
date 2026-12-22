@@ -48454,5 +48454,65 @@
     "verdict": "fixed",
     "contentHash": "c69150483941e492",
     "notes": "...Bxd2+ doesn't alter White's pawn structure; it removes a piece that controls e4. Spelling."
+  },
+  "rnbqkb1r/pp3ppp/4pn2/3p2B1/2PQ4/2N2N2/PP2PPPP/R3KB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "1f73e5e5ebcc0634",
+    "notes": "Plan 2 recommended ...Nc6 at once, which allows 7.Bxf6; overview and plans now cover that and the isolated d-pawn. Spelling."
+  },
+  "r1bq1rk1/pp1n1ppp/2p1pn2/3p4/1bPP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 5 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "f087f2b844142b9a",
+    "notes": "Plan 2 left out Black's main freeing idea, ...dxc4 and ...e5. Spelling."
+  },
+  "rn1qkbnr/pbpppppp/8/1B6/4P3/2N5/PPPP1PPP/R1BQK1NR b KQkq - 2 3": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "8b2fd21b1298bb59",
+    "notes": "Plans 3 and 4 gave slow flank pawn moves that have little to do with the position. Spelling."
+  },
+  "r1bqkb1r/pp3ppp/2nppn2/8/3NP3/1BN5/PPP2PPP/R1BQK2R b KQkq - 3 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "cf4adf6d28b9d156",
+    "notes": "Gave the wrong reason for 7.Bb3 and a vague way of dealing with the b3-bishop. Spelling."
+  },
+  "r1b1k1nr/pppp1ppp/2n3q1/2b5/3NP3/2P1B3/PP3PPP/RN1QKB1R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "66185910fef8f5ac",
+    "notes": "Plan 4 used a g-file that is closed; plan 2 left out the ...d5 break. Spelling."
+  },
+  "r1bqk2r/pp2bppp/2nppn2/8/3NP3/2N5/PPP1BPPP/R1BQ1RK1 w kq - 4 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "4f8a148352de80b6",
+    "notes": "Called f4-g4-h4 the Keres Attack, which is 6.g4 and not this line; d5 is not an outpost while the e6-pawn guards it. Spelling."
+  },
+  "r2qk2r/1bpp1ppp/p1n2n2/1pb1p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 w kq - 4 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "2dea6352a7df9be5",
+    "notes": "Plan 4 described a queenside majority and a minority attack that do not fit; plan 3 moved the wrong knight. Spelling."
+  },
+  "rnbqkb1r/ppp1pp1p/5np1/3P4/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "295e020851dcaef8",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r1bq1rk1/pp2bppp/2n1pn2/8/2BP4/P1N2N2/1P3PPP/R1BQ1RK1 w - - 1 11": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "580b3ea29f77ca0e",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnb1kb1r/pppp1pp1/4pq1p/8/3PP3/5N2/PPP2PPP/RN1QKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "b63d901541660e3a",
+    "notes": "White gave up the dark-squared bishop, not the light-squared one; c3 and Nc3 clash; there is no f-file for the rooks. Spelling."
   }
 }

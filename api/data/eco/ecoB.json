@@ -47632,7 +47632,7 @@
     "name": "Caro-Kann: Gurgenidze: 4.Nf3 Bg7 5.exd5",
     "scid": "B15k",
     "analysis_json": {
-      "description": "This line of the Gurgenidze System sees White immediately clarifying the central tension with 5.exd5. After the natural recapture 5...cxd5, the game typically transposes into a structure resembling an Isolated Queen's Pawn (IQP) position. The character of the game is highly strategic, revolving around White's attempt to use their space and initiative versus Black's plan to blockade the d-pawn and exploit its long-term weakness. It's an excellent choice for players who enjoy nuanced positional battles and understanding the specific plans associated with the IQP.",
+      "description": "This line of the Gurgenidze System sees White immediately clarifying the central tension with 5.exd5. After the natural recapture 5...cxd5, the d-pawns face each other, White has a half-open e-file and Black a half-open c-file, as in the Exchange Caro-Kann but with Black's bishop on g7. White relies on quicker development and the e5-square, while Black completes a solid set-up and plays on the queenside. It suits players who enjoy a calm positional battle.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47674,8 +47674,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Use the space advantage to build a kingside attack, advance the d-pawn to open lines, and control the d4 square.",
-        "Black: Blockade the isolated d-pawn (often on d5), exchange pieces to simplify into a favorable endgame, and use the g7-bishop to pressure White's position."
+        "White: Develop quickly with Bf4 and Bb5+, castle, and use the half-open e-file and the e5-square for the pieces.",
+        "Black: Recapture on d5 with the c-pawn, develop with ...Nf6 or ...Nh6, castle and play ...Nc6 to press on d4, then use the half-open c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:23:56.526Z"
@@ -100749,7 +100749,7 @@
     "name": "Sicilian: Taimanov, 6.Be3 a6 7.Bd3 Nf6 8.O-O",
     "scid": "B48n",
     "analysis_json": {
-      "description": "The Sicilian Taimanov with this classical setup is a sophisticated and double-edged battleground. White aims for a powerful kingside attack, often initiated by f2-f4, while Black seeks counterplay on the queenside with ...b5 and in the center with a timely ...d5 pawn break. This opening leads to strategically complex and often tactically sharp middlegames, rewarding players who can balance attacking ambitions with prophylactic thinking and precise calculation.",
+      "description": "The Sicilian Taimanov with this classical setup is a sophisticated and double-edged battleground. White aims for a powerful kingside attack, often initiated by f2-f4, while Black seeks counterplay on the queenside with ...b5 and in the centre with a timely ...d5 pawn break. This opening leads to strategically complex and often tactically sharp middlegames, rewarding players who can balance attacking ambitions with prophylactic thinking and precise calculation.",
       "style_tags": [
         "Strategic",
         "Tactical",
@@ -100789,9 +100789,9 @@
         "Asymmetric Pawn Structure"
       ],
       "common_plans": [
-        "White: Launch a kingside attack, often starting with f2-f4 and g2-g4, to open lines against the Black king.",
+        "White: Build a kingside attack with f4, Kh1 and Qe2 or Qf3, preparing the e5 push that drives away the f6-knight.",
         "White: Control the d5-square to restrain Black's pieces and prevent the liberating ...d5 pawn break.",
-        "Black: Create queenside counterplay with the ...b5-b4 pawn advance, targeting White's c3-knight and queenside pawns.",
+        "Black: Trade on d4 and play ...Bc5 to ease the pressure, or hop to e5 with the c6-knight to hit the d3-bishop, before expanding with ...b5.",
         "Black: Prepare and execute the central ...d5 break to challenge White's control and open the position for the bishops."
       ],
       "version": "1.0",
@@ -103122,7 +103122,7 @@
       "icsbot": "Kopec System, Sicilian "
     },
     "analysis_json": {
-      "description": "The Kopec System is a flexible and strategic anti-Sicilian setup designed to sidestep the dense theory of the Open Sicilians. By placing the bishop on d3, White aims for rapid development and solid control over the center, leading to a positional game where understanding plans is more important than memorizing variations. This opening is well-suited for strategic players who prefer a less-traveled path and enjoy building up a solid position before initiating action.",
+      "description": "The Kopec System is a flexible and strategic anti-Sicilian setup designed to sidestep the dense theory of the Open Sicilians. By placing the bishop on d3, White aims for rapid development and solid control over the centre, leading to a positional game where understanding plans is more important than memorising variations. This opening is well-suited for strategic players who prefer a less-traveled path and enjoy building up a solid position before initiating action.",
       "style_tags": [
         "System-based",
         "Positional",
@@ -103164,9 +103164,9 @@
         "Creating a solid central pawn structure"
       ],
       "common_plans": [
-        "White plans to castle quickly, often followed by c3 to bolster the d4-square, and then reroute the d3-bishop to c2 or b1 to support the center and prepare for future action.",
+        "White plans to castle quickly, often followed by c3 to bolster the d4-square, and then reroute the d3-bishop to c2 or b1 to support the centre and prepare for future action.",
         "Black aims to complete development, often with ...Nc6, ...e6, and ...Nf6, and then challenge White's central grip, typically by preparing the ...d5 pawn break or seeking counterplay on the queenside.",
-        "White may slowly build up a kingside attack after consolidating the center, using the f-pawn and pieces aimed at the black king.",
+        "White may slowly build up a kingside attack after consolidating the centre, using the f-pawn and pieces aimed at the black king.",
         "Black looks to exploit the slightly passive placement of White's d3-bishop by generating piece activity and creating weaknesses in White's camp."
       ],
       "version": "1.0",

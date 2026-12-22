@@ -79574,7 +79574,7 @@
       "chronos": "QGD semi-Slav: anti-Meran gambit"
     },
     "analysis_json": {
-      "description": "The Botvinnik Variation is one of the most volatile and theoretically dense openings in chess, leading to positions of extreme complexity and tactical violence. White sacrifices a piece to shatter Black's kingside and launch a ferocious attack, while Black grabs the material and attempts to weather the storm and consolidate. This opening is the ultimate test of calculation and nerve, perfectly suited for highly ambitious, tactical players who are deeply prepared and unafraid of walking a razor's edge.",
+      "description": "The Botvinnik Variation is one of the most volatile and theoretically dense openings in chess, leading to positions of extreme complexity and tactical violence. White gives up a knight for two pawns with 9.Nxg5, but after 9...hxg5 10.Bxg5 the f6-knight is pinned and will be won back. White gets a strong pawn on f6 and an exposed black king to aim at, while Black gets a mass of queenside pawns and open lines of their own. This opening is the ultimate test of calculation and nerve, perfectly suited for highly ambitious, tactical players who are deeply prepared and unafraid of walking a razor's edge.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -79616,10 +79616,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "For White: Utilize the open g-file and the e5 pawn to launch a decisive kingside attack, often sacrificing more material to expose the Black king.",
-        "For Black: Survive the initial attack, consolidate the extra material, and create counterplay against White's center or overextended position.",
-        "For White: Prevent Black from trading pieces, especially queens, to keep the attacking potential high.",
-        "For Black: Systematically exchange pieces to simplify the position and transition into a winning endgame with an extra piece."
+        "White: Win the piece back by retaking on g5 with the bishop and then capturing on f6, then use the f6-pawn and the open lines to keep Black's king in the centre under fire.",
+        "Black: Take on g5, play ...Nbd7 and ...Bb7, castle long, and break with ...c5 to open the long diagonal and hit the d4-pawn.",
+        "White: Fianchetto with g3 and Bg2 to meet Black's pressure on the long diagonal, and use a4 to break up the queenside pawns.",
+        "Black: Use the half-open g- and h-files against White's king, and push the queenside pawn majority when the pieces come off."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:32:02.928Z"
@@ -96239,7 +96239,7 @@
     "name": "QGD: Tartakower, 8.Bd3",
     "scid": "D58e",
     "analysis_json": {
-      "description": "The Tartakower Defense is a highly respected and flexible system within the Queen's Gambit Declined, where Black's ...b6 prepares to solve the age-old problem of the light-squared bishop. White's 8.Bd3 is a solid, classical developing move that maintains central tension and flexibility. The resulting positions are strategically complex, revolving around pawn breaks, piece maneuvering, and long-term plans, making it ideal for patient, positional players.",
+      "description": "The Tartakower Defence is a highly respected and flexible system within the Queen's Gambit Declined, where Black's ...b6 prepares to solve the age-old problem of the light-squared bishop. White's 8.Bd3 is a solid, classical developing move that maintains central tension and flexibility. The resulting positions are strategically complex, revolving around pawn breaks, piece manoeuvring, and long-term plans, making it ideal for patient, positional players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -96280,10 +96280,10 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Control the center, often with Rc1, and prepare the e3-e4 push while watching for kingside attacking chances.",
-        "Black: Complete development with ...Bb7 and ...Nbd7, then execute the ...c5 pawn break to challenge the center and create queenside play.",
-        "Both: Maneuver pieces to optimal squares before committing to a concrete plan, often leading to a slow-building strategic battle.",
-        "Transitioning to an endgame where Black's potential queenside pawn majority can become a significant asset."
+        "White: Control the centre, often with Rc1, and prepare the e3-e4 push while watching for kingside attacking chances.",
+        "Black: Complete development with ...Bb7 and ...Nbd7, then execute the ...c5 pawn break to challenge the centre and create queenside play.",
+        "Both: Manoeuvre pieces to optimal squares before committing to a concrete plan, often leading to a slow-building strategic battle.",
+        "Black: If the minor pieces and a pair of pawns come off on d5 and Black recaptures with the e-pawn, use the queenside pawn majority, usually starting with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:59:30.418Z"
@@ -104306,7 +104306,7 @@
     "name": "QGD: Orthodox, Main Line, 8...h6 9.Bh4",
     "scid": "D66",
     "analysis_json": {
-      "description": "The Queen's Gambit Declined: Orthodox Defense is a classical and robust system, leading to strategically rich games. The sequence with 8...h6 and 9.Bh4 is a major mainline where Black forces the issue with the pinned knight, asking White's bishop to declare its intentions. The resulting positions are deeply strategic, revolving around central control, pawn structure, and long-term maneuvering, making it ideal for patient players who excel at accumulating small advantages.",
+      "description": "The Queen's Gambit Declined: Orthodox Defence is a classical and robust system, leading to strategically rich games. The sequence with 8...h6 and 9.Bh4 is a major mainline where Black forces the issue with the pinned knight, asking White's bishop to declare its intentions. The resulting positions are deeply strategic, revolving around central control, pawn structure, and long-term manoeuvring, making it ideal for patient players who excel at accumulating small advantages.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -104348,8 +104348,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Initiate the minority attack with b4-b5 to create a weakness on c6.",
-        "Black: Achieve the liberating ...c5 or ...e5 pawn breaks to challenge White's center.",
+        "White: Castle and keep the centre under control, and recapture with the bishop if Black takes on c4. If White trades on d5 first and Black recaptures with the e-pawn, the minority attack with b4-b5 becomes the plan.",
+        "Black: Take with ...dxc4, then either trade pieces with ...Nd5 and break with ...e5, or gain space with ...b5 and follow with ...c5.",
         "White: Control the c-file and prepare the e3-e4 pawn push.",
         "Black: Solve the problem of the light-squared bishop, often via ...b6 and ...Ba6 or ...Bb7."
       ],
@@ -129701,7 +129701,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Russian Variation is one of the most ambitious and theoretically demanding systems against the Grünfeld Defense. White establishes a massive pawn center, aiming to cramp Black and launch a powerful attack, while Black's strategy revolves around undermining this center with flank pressure, primarily through the ...c5 pawn break and the active fianchettoed bishop. This creates a sharp, dynamic, and highly tactical struggle, ideal for well-prepared players who thrive on concrete calculation and fighting for the initiative.",
+      "description": "The Russian Variation is one of the most ambitious and theoretically demanding systems against the Grünfeld Defence. White establishes a massive pawn centre, aiming to cramp Black and launch a powerful attack, while Black's strategy revolves around undermining this centre with flank pressure, primarily through the ...c5 pawn break and the active fianchettoed bishop. This creates a sharp, dynamic, and highly tactical struggle, ideal for well-prepared players who thrive on concrete calculation and fighting for the initiative.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -129741,10 +129741,10 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 pawn center, often with Be3, and use this space advantage to launch a kingside attack.",
-        "Black: Immediately challenge the center with the ...c5 pawn break, aiming to liquidate the d4-pawn and activate the powerful g7-bishop.",
-        "White: Restrain Black's pieces, particularly the g7-bishop, and methodically improve the position before launching a final assault.",
-        "Black: Generate counterplay on the queenside and along the open c- and d-files, often targeting the white queen and weak pawns."
+        "White: Solidify the d4-e4 pawn centre, often with Be3, and use this space advantage to launch a kingside attack.",
+        "Black: Immediately challenge the centre with the ...c5 pawn break, aiming to liquidate the d4-pawn and activate the powerful g7-bishop.",
+        "White: Finish development with Be2 and castling before Black breaks the centre, and move the c4-queen to b3 when it is attacked.",
+        "Black: Gain time on the c4-queen, with ...a6 and ...b5 (the Hungarian system), or press the centre with ...Bg4 and ...Nfd7, or prepare ...c5 with ...Na6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:56:11.245Z"

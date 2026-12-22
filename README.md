@@ -128,7 +128,7 @@ Husky installs these on `npm install`:
 
 - **pre-commit**: Prettier formats staged files; ESLint checks staged files in
   `packages/` and blocks the commit on errors
-- **pre-push**: type-check, then the full backend and frontend suites
+- **pre-push**: type-check and the full backend and frontend suites, together
 
 ## Data Pipelines
 

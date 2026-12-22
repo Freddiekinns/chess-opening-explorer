@@ -241,6 +241,31 @@ breaks them on purpose — they had sat at 8 of 9 failing for months on exactly
 that before they were wired into CI. First run on a machine:
 `npx playwright install chromium`.
 
+CI retries a failed spec twice, so a flaky one still goes green. The run's
+summary page names any that did (`tests/e2e/utils/flakySummaryReporter.js`): fix
+it, or it will fail someone else's PR.
+
+## Page download size
+
+`npm run size`, after a build, adds up the gzipped JS and CSS that the landing
+page and an opening page fetch without a click, and CI's Build job fails when
+either is over its limit in `scripts/bundle-limits.json`. The failure names the
+chunks that grew. Load the new code on demand first; if the page is worth the
+extra download, `npm run size -- --update` records today's sizes plus 5 kB, and
+the PR says why. A page's own lazy chunks are listed in `PAGES` in
+`scripts/check-bundle-size.js`: add one there when it starts loading without a
+click.
+
+## Phone speed
+
+CI's **Phone Speed** job runs Lighthouse's simulated phone against the built
+site and the real API, for the landing page and the Sicilian's page, and puts
+the median of three runs on the run's summary page. It warns when a page shows
+its main content (largest contentful paint) more than 5% later than `REFERENCE`
+in `scripts/phone-speed-report.js`, and never blocks. It runs on localhost, so
+it leaves out PostHog, the edge middleware and Vercel's CDN: read it for change
+between commits, not as what a visitor gets.
+
 ## Coverage
 
 CI's Test Frontend job runs `npm run test:coverage` (here, not the root), which

@@ -116,7 +116,7 @@ describe('player usernames in page URLs', () => {
     capture.mockImplementation((event, properties) => posthog.capture(event, properties));
 
     history.replaceState({}, '', PERSONAL);
-    const { trackEvent } = await loadAnalytics();
+    const { trackEvent, getAnonId } = await loadAnalytics();
     trackEvent('$pageview');
     await flush();
     window.dispatchEvent(new Event('pagehide'));
@@ -130,8 +130,12 @@ describe('player usernames in page URLs', () => {
         $session_entry_url: cleaned,
         $referrer: 'https://openingbook.xyz/analyse?platform=lichess',
         utm_source: 'newsletter',
+        // A visitor is still followed by the random id and the session.
+        distinct_id: getAnonId(),
+        $session_id: posthog.get_session_id(),
       });
     }
+    expect(posthog.get_session_id()).toBeTruthy();
     expect(JSON.stringify(sent)).not.toMatch(/username|Some(%20| )Player/i);
   });
 

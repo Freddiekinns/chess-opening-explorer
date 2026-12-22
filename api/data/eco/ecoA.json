@@ -44485,9 +44485,9 @@
         "Tempo"
       ],
       "common_plans": [
-        "White's Plan: Challenge the Ne4 with moves like d4 or f3, exchange on e4 to open lines, and use the space advantage to build an attack.",
+        "White's Plan: Exchange with Nxe4, and once the d-pawn recaptures play Qg4, hitting both that pawn and g7. Then develop quickly, using the space given by the e5-pawn.",
         "Black's Plan: Use the active Ne4 to disrupt White's coordination, challenge the e5-pawn with ...f6, and develop quickly to generate counterplay.",
-        "Both sides must calculate precisely as the position can quickly become very sharp after exchanges in the center.",
+        "Both sides must calculate precisely as the position can quickly become very sharp after exchanges in the centre.",
         "Black often accepts a slightly compromised pawn structure in return for long-term piece activity and counter-attacking chances."
       ],
       "version": "1.0",
@@ -53983,7 +53983,7 @@
     "name": "English: Closed, 5.d3 d6 6.Nf3",
     "scid": "A26",
     "analysis_json": {
-      "description": "The Closed English with 6.Nf3 is a highly strategic and flexible system where both sides often adopt a double fianchetto setup. The game's character is one of slow maneuvering and long-term planning, frequently revolving around White's attempt to build a kingside attack while Black seeks central control and counterplay. This opening is perfect for patient, positional players who enjoy accumulating small advantages and understanding deep strategic plans rather than engaging in early tactical brawls.",
+      "description": "The Closed English with 6.Nf3 is a highly strategic and flexible system where both sides have fianchettoed the king's bishop. The game's character is one of slow manoeuvring and long-term planning, frequently revolving around White's queenside expansion, while Black seeks central control and kingside counterplay. This opening is perfect for patient, positional players who enjoy accumulating small advantages and understanding deep strategic plans rather than engaging in early tactical brawls.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -54024,10 +54024,10 @@
         "Fianchetto Battles"
       ],
       "common_plans": [
-        "White often prepares a kingside attack, frequently initiated by moves like Rb1 (preparing b4 to distract) and then an f2-f4 push to challenge Black's king position.",
-        "White can also focus on queenside expansion with a4 and b4-b5 to gain space and create weaknesses in Black's camp.",
-        "Black's primary goal is often to achieve the ...d5 pawn break, challenging White's center and opening lines for their pieces.",
-        "Black can counter on the queenside if White overcommits to the kingside, or prepare their own kingside play with ...f5, aiming to neutralize White's initiative."
+        "White often castles and prepares queenside expansion with Rb1 and b2-b4, supported by the g2-bishop on the long diagonal.",
+        "White can follow with b4-b5 to drive the c6-knight away, gaining space and pressure against Black's queenside pawns.",
+        "Black's primary goal is often to achieve the ...d5 pawn break, challenging White's centre and opening lines for their pieces.",
+        "Black can counter on the queenside if White overcommits to the kingside, or prepare their own kingside play with ...f5, aiming to neutralise White's initiative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:47:54.410Z"
@@ -111124,7 +111124,7 @@
     "name": "Old Indian: 5.e4 Be7 6.g3 c6 7.Bg2 O-O 8.O-O",
     "scid": "A55e",
     "analysis_json": {
-      "description": "The Old Indian Defense with this fianchetto setup by White leads to a highly strategic and closed game. White builds a powerful central pawn duo and a strong fianchettoed bishop, aiming to slowly squeeze Black with a space advantage. Black, in turn, creates a resilient and flexible structure, waiting for the right moment to counter-attack on the queenside or challenge the center with a pawn break. This opening is perfect for patient, positional players who enjoy long-term maneuvering and understanding subtle shifts in the pawn structure.",
+      "description": "The Old Indian Defence with this fianchetto setup by White leads to a highly strategic and closed game. White builds a powerful central pawn duo and a strong fianchettoed bishop, aiming to slowly squeeze Black with a space advantage. Black, in turn, creates a resilient and flexible structure, waiting for the right moment to counter-attack on the queenside or challenge the centre with a pawn break. This opening is perfect for patient, positional players who enjoy long-term manoeuvring and understanding subtle shifts in the pawn structure.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -111165,9 +111165,9 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White: Execute the f2-f4 pawn break to challenge Black's center and open the f-file.",
-        "Black: Prepare and execute the ...d5 pawn break to equalize, or expand on the queenside with ...a6 and ...b5.",
-        "White: Control the d5-square and use the g2-bishop to pressure Black's queenside.",
+        "White: Support the centre with Re1, h3 and Be3, and keep the tension on e5.",
+        "Black: Prepare and execute the ...d5 pawn break to equalise, or expand on the queenside with ...a6 and ...b5.",
+        "White: Gain space with d4-d5 when it is well timed, then expand on the queenside with b2-b4.",
         "Black: Reroute pieces (e.g., ...Re8, ...Nf8) to support central breaks or defend against White's pressure."
       ],
       "version": "1.0",
@@ -114946,7 +114946,7 @@
       "icsbot": "Sosonko Variation, Benko Gambit "
     },
     "analysis_json": {
-      "description": "White sidesteps the main Benko Gambit with the positional 4. a4, immediately challenging Black's queenside expansion. This leads to a strategic battle where the fight for control of the queenside files and key squares takes precedence over the sharp, sacrificial play of the accepted lines. The Sosonko Variation is ideal for positional players who prefer to neutralize their opponent's main idea and steer the game into a more controlled, maneuvering struggle.",
+      "description": "White sidesteps the main Benko Gambit with the positional 4.a4, immediately challenging Black's queenside expansion. This leads to a strategic battle where the fight for control of the queenside files and key squares takes precedence over the sharp, sacrificial play of the accepted lines. The Sosonko Variation is ideal for positional players who prefer to neutralise their opponent's main idea and steer the game into a more controlled, manoeuvring struggle.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -114987,8 +114987,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Control the a-file after ...bxa4, pressure the c5 pawn, restrain Black's queenside, and seek a central or kingside advantage.",
-        "Black: Challenge White's central d5-pawn (often with ...e6), complete development, and create counterplay based on the resulting pawn structure, either on the queenside or in the center."
+        "White: If Black closes the queenside with ...b4, build a broad centre with e2-e4, prepared by Nd2. If Black takes on c4, play Nc3 and e2-e4 and win the pawn back with the bishop.",
+        "Black: Close the queenside with ...b4, then set up with ...d6, ...g6 and ...Bg7, using ...e6 or ...e5 to contest White's space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:11:15.690Z"

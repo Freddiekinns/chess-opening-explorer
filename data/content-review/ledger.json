@@ -46714,5 +46714,65 @@
     "verdict": "fixed",
     "contentHash": "9cf9cefea4237b34",
     "notes": "Rerouted a b8-knight that already stands on d7; plan 1's f4 is blocked by the f3-knight. Spelling."
+  },
+  "rnbqkb1r/pp1p1ppp/4pn2/2pP4/8/2N2N2/PPP1PPPP/R1BQKB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "5a1afbd03839a236",
+    "notes": "Plans treated d5 as firmly supported; with no pawn on c4, White retakes there with the knight and the centre opens."
+  },
+  "rnbqkb1r/ppp1pp1p/5np1/3p4/2PP4/6P1/PP2PP1P/RNBQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "ed9f360f464a79f2",
+    "notes": "Plan 1 was generic; both plans now name the main choices. Spelling."
+  },
+  "rnbq1rk1/ppp1bppp/4pn2/3p4/2PP4/1PN1PN2/P4PPP/R1BQKB1R b KQ - 0 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "6d88537e92a37e5e",
+    "notes": "Called the b2-bishop light-squared (it is the dark-squared one) and planned a minority attack that does not fit the structure."
+  },
+  "rnbq1rk1/pp2ppbp/3p1np1/2pP4/4P3/2N2N2/PPP1BPPP/R1BQ1RK1 b - - 5 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "1b677c84b4cf6735",
+    "notes": "Plan 1 had a3 and b4; the standard plan is a4 and the knight route to c4. Spelling."
+  },
+  "rnbqkb1r/pp3pp1/2p1pn1p/8/2pP3B/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "3b544dd177fcaddd",
+    "notes": "Plans left out ...g5, Black's key move."
+  },
+  "rnbqkb1r/ppp1pppp/5n2/3p4/5P2/1P6/PBPPP1PP/RN1QKBNR b KQkq - 2 3": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "1bf0330c4431f211",
+    "notes": "Called the b2-bishop light-squared; it is the dark-squared one. Spelling."
+  },
+  "rnbq1rk1/pp2ppbp/1n1p2p1/8/2PP4/1PN1B3/P4PPP/2RQKBNR b K - 0 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "d0e65ffc98444876",
+    "notes": "Likened the structure to a Maróczy Bind (White has pawns on c4 and d4) and never explained Rc1 and b3. Spelling."
+  },
+  "r1bq1rk1/pp3ppp/2n2n2/2bp2B1/8/2N2NP1/PP2PPBP/R2Q1RK1 b - - 1 10": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "ee9d5dfd02778a10",
+    "notes": "Plan 3 said Bxf6 damages Black's kingside (Black retakes with the queen); plan 1's Na4-c3 ran backwards; 10...d4, Black's main reply, was not named. Spelling."
+  },
+  "r1bq1rk1/pp1nppbp/3p1np1/2p5/2PPP3/2N1BP2/PP1Q2PP/R3KBNR w KQ - 0 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "60ff9bedff502551",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r1b1k2r/1pqnbppp/p2ppn2/6B1/3NPP2/2NB1Q2/PPP3PP/2KR3R b kq - 6 10": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "e880fb7dae2e9f30",
+    "notes": "Plan 3 sent the d4-knight to f5 'via e3 or b3' and plan 4 traded Black's bishop for Black's own f6-knight."
   }
 }

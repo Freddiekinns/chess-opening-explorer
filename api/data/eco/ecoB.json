@@ -18355,7 +18355,7 @@
     "moves": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. exd6 cxd6 6. Nc3 g6 7. Be3 Bg7 8. Rc1 O-O 9. b3",
     "name": "Alekhine Defense: Exchange Variation, Voronezh Variation",
     "analysis_json": {
-      "description": "The Voronezh Variation sets the stage for a sophisticated strategic battle where White establishes a formidable space advantage with a Maroczy Bind-like structure, aiming to restrict Black's pieces and slowly squeeze the opponent. Black, in turn, adopts a flexible fianchetto setup, seeking to undermine White's center and generate counterplay on the long diagonal and against the d4-pawn. This opening is perfect for patient, strategic players who thrive on maneuvering and understanding subtle positional nuances.",
+      "description": "The Voronezh Variation is a careful set-up against the Exchange Alekhine. With Rc1 and b3 White takes the rook and the b-pawn off the g7-bishop's long diagonal and supports c4 before finishing development. That makes ...d5 less attractive, because White can answer with c5. White keeps a space advantage, and Black usually looks for counterplay with ...e5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -18395,10 +18395,10 @@
         "Fianchetto Defense"
       ],
       "common_plans": [
-        "White: Utilize the space advantage to restrict Black, often by expanding on the queenside with b4. Control the d5 square and prepare to meet Black's central challenges while using the Rc1 to pressure the c-file.",
-        "Black: Challenge White's center, typically with the ...e5 pawn break, sometimes prepared by ...Nc6. Use the fianchettoed bishop to pressure White's d4-pawn and the long diagonal.",
-        "White: Systematically improve pieces, often with h3 to prevent ...Bg4, and prepare for a favorable transition into the endgame where the space advantage can be decisive.",
-        "Black: Seek counterplay by maneuvering pieces to active squares (e.g., ...Bf5, ...Qc7) and preparing to open lines on the queenside or in the center."
+        "White: Finish development with Nf3, Be2 and O-O. If Black plays ...d5, gain space with c5 and chase the b6-knight.",
+        "Black: Hit back with ...e5, the most direct reply. Developing with ...Nc6 adds to the g7-bishop's pressure on d4.",
+        "White: Systematically improve pieces, often with h3 to prevent ...Bg4, and prepare for a favourable transition into the endgame where the space advantage can be decisive.",
+        "Black: Seek counterplay by manoeuvring pieces to active squares (e.g., ...Bf5, ...Qc7) and preparing to open lines on the queenside or in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:12:29.634Z"
@@ -152285,8 +152285,8 @@
       "common_plans": [
         "White's Plan: Initiate a kingside attack with g4-g5, often supported by h4. Use the bishop on d3 to control key squares and sacrifice material to open lines against the black king.",
         "Black's Plan: Launch a queenside counterattack with the ...b5-b4 pawn push to undermine White's knight on c3 and expose the white king. Create central tension with a timely ...e5 break.",
-        "White's Plan: Reposition the knight from d4 to f5 (via e3 or b3) to create a powerful attacking piece.",
-        "Black's Plan: Exchange the dark-squared bishop for the knight on f6 to weaken White's control over the dark squares, or use it defensively on e7."
+        "White's Plan: Centralise with Rhe1 and prepare the e5 break or a knight sacrifice on d5, which opens the e-file against the uncastled king.",
+        "Black's Plan: Put the bishop on b7 to press on e4 after ...b5, and use ...h6 to ask the g5-bishop where it is going."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:03:09.576Z"

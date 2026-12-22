@@ -61659,7 +61659,7 @@
     "name": "QGD Tarrasch: 9.dxc5 Bxc5 10.Bg5",
     "scid": "D34k",
     "analysis_json": {
-      "description": "This line of the Tarrasch Defense leads to a classic Isolated Queen's Pawn (IQP) position, one of the most strategically rich and theoretically important structures in chess. White's 10.Bg5 immediately puts pressure on the d5-pawn by pinning the f6-knight, aiming to exploit the pawn as a long-term weakness. Black, in return, accepts the isolated pawn to gain superior piece activity, central space, and dynamic attacking chances. This opening is perfect for strategic players who enjoy a dynamic fight where understanding the trade-off between a static weakness and dynamic compensation is key.",
+      "description": "This line of the Tarrasch Defence leads to a classic Isolated Queen's Pawn (IQP) position, one of the most strategically rich and theoretically important structures in chess. White's 10.Bg5 immediately puts pressure on the d5-pawn by pinning the f6-knight, aiming to exploit the pawn as a long-term weakness. Black, in return, accepts the isolated pawn to gain superior piece activity, central space, and dynamic attacking chances. This opening is perfect for strategic players who enjoy a dynamic fight where understanding the trade-off between a static weakness and dynamic compensation is key.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -61702,10 +61702,10 @@
         "Minor Piece Exchanges"
       ],
       "common_plans": [
-        "White: Blockade the d5-pawn, often by controlling the d4-square. Exchange minor pieces to simplify into a favorable endgame where the IQP is a clear weakness. Maneuver pieces (e.g., Na4-c3) to increase pressure on d5.",
-        "Black: Use the central space and active pieces to generate a middlegame attack, often on the kingside. Prepare the ...d5-d4 pawn push to open lines and dissolve the weakness. Avoid simplifying exchanges unless they lead to a clear advantage.",
-        "White: Exchange the g5-bishop for the f6-knight (Bxf6) to damage Black's kingside pawn structure and remove a key defender.",
-        "Black: Develop the queen's bishop to e6 to support the d5-pawn and prepare to challenge White's control of the center."
+        "White: If Black leaves the pawn on d5, control d4 and trade minor pieces, since the isolated pawn is weakest in an endgame. Na4 can chase the c5-bishop.",
+        "Black: Push ...d4 at once to gain time on the c3-knight and free the position. Otherwise keep pieces on the board and use them for a kingside attack.",
+        "White: Use the pin on the f6-knight. Taking it with Bxf6 draws the black queen away from d5, so Nxd5 becomes possible.",
+        "Black: Develop the queen's bishop to e6 to support the d5-pawn and prepare to challenge White's control of the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:00:50.185Z"
@@ -68841,7 +68841,7 @@
     "name": "QGD: 4.Nf3 Be7 5.e3 O-O 6.b3",
     "scid": "D37f",
     "analysis_json": {
-      "description": "The Petrosian Variation of the Queen's Gambit Declined, marked by 6.b3, is a subtle and highly strategic system. White forgoes immediate central confrontation in favor of long-term positional pressure, planning to fianchetto the light-squared bishop to b2 to influence the center and queenside. This opening leads to a complex, maneuvering game, ideal for patient players who excel at strategic planning, prophylaxis, and exploiting subtle inaccuracies.",
+      "description": "This quiet line of the Queen's Gambit Declined prepares to put White's dark-squared bishop on b2, where it supports d4 and looks towards e5. White keeps the tension in the centre and avoids the main theory. Black has a sound position and can equalise with an early ...c5. It suits patient players who like slow manoeuvring and are happy with a level game.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -68882,8 +68882,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Fianchetto the light-squared bishop to b2, control the e5-square, and often launch a queenside minority attack with Rb1 and b4-b5 to create weaknesses.",
-        "Black: Complete development, often with ...b6 and ...Bb7 to challenge White's long diagonal control, and prepare a central pawn break with ...c5 to liberate their position.",
+        "White: Play Bb2, Bd3 and O-O, then use the bishop and the f3-knight to control the e5-square. A knight on e5 can support a kingside attack.",
+        "Black: Play ...c5 to free the position, often together with ...b6 and ...Bb7 to give the light-squared bishop a good diagonal.",
         "White: Maintain a solid central pawn structure (d4, e3) and use the Bb2 to exert long-term pressure, avoiding premature tactical complications.",
         "Black: Solve the problem of the 'bad' light-squared bishop, typically by preparing to trade it or activating it after a timely pawn break."
       ],
@@ -78544,8 +78544,8 @@
         "Consolidation"
       ],
       "common_plans": [
-        "White: Play e4 to open the center, use the a-pawn to challenge Black's queenside (a4), and launch a swift attack against the uncastled king.",
-        "Black: Support the c4-pawn with ...b5, complete development while defending against threats, and aim to consolidate the extra pawn for an endgame advantage."
+        "White: Take the centre with e4 and answer ...g5 with Bg3. The lead in development, a4 against the queenside pawns and h4 against the loosened kingside make up for the pawn.",
+        "Black: Meet 7.e4 with 7...g5, which breaks the pin, and then hold c4 with ...b5. Develop with ...Bb7 and ...Nbd7 and aim for ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:26:34.567Z"
@@ -106717,7 +106717,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Neo-Grünfeld with g3 is a modern and highly flexible system where Black immediately challenges White's fianchetto setup. This leads to a strategically complex battle centered on control of the d4-pawn and the long diagonals, often transposing to Catalan-like structures. It is ideal for sophisticated players who appreciate nuanced positional struggles and are adept at creating counterplay from a solid foundation.",
+      "description": "The Neo-Grünfeld with g3 is a modern and highly flexible system where Black immediately challenges White's fianchetto setup. This leads to a strategically complex battle centred on control of the d4-pawn and the long diagonals, often transposing to Catalan-like structures. It is ideal for sophisticated players who appreciate nuanced positional struggles and are adept at creating counterplay from a solid foundation.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -106757,8 +106757,8 @@
         "Queenside vs Kingside play"
       ],
       "common_plans": [
-        "White: Solidify the center, use the g2-bishop for long-term pressure, and expand on the queenside.",
-        "Black: Exert constant pressure on the d4-pawn (often via ...c5), trade the d-pawn for the c-pawn to unbalance the position, and seek active piece play."
+        "White: Play Bg2 to put pressure on d5, or trade first with 4.cxd5 Nxd5 5.Bg2, when a later e4 gains time on the knight.",
+        "Black: Choose between the solid ...c6, which holds d5, and more active play with ...dxc4. After ...Bg7 and castling, ...c5 becomes a good break against d4, and the bishop adds pressure there once the f6-knight moves."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:56:08.246Z"

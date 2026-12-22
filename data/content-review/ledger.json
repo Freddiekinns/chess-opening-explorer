@@ -47614,5 +47614,65 @@
     "verdict": "fixed",
     "contentHash": "c2ad198c5e3518c1",
     "notes": "The b4-knight mainly attacks d5 (c2 is guarded by the queen); Bb5+ does nothing about it; plan 3 was vague. Spelling."
+  },
+  "rnbqkb1r/pp1ppppp/8/2pP4/2P1n3/8/PP2PPPP/RNBQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "244508f8f00bb452",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbq1rk1/pp3ppp/4pn2/8/1bBP4/2N2N2/PP3PPP/R1BQ1RK1 b - - 0 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "8885cb5218968af8",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r1bqkbnr/pp1p1ppp/2n5/2p1p3/4P3/2N5/PPPPNPPP/R1BQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "4a18f9103bf4a955",
+    "notes": "3...e5 with ...c5 is a clamp on d4, not a reversed King's Indian. Spelling."
+  },
+  "rnbqkb1r/ppppp1pp/5n2/5p2/4P3/3P1N2/PPP2PPP/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "61b5fd0c713dcfa0",
+    "notes": "The e-file is half-open, not open; plan 1 skipped the recapture on e4; plan 4 gave Black a kingside attack that does not exist. Spelling."
+  },
+  "r1bqk2r/pppnbppp/3p1n2/4p1B1/2PP4/2N2N2/PP2PPPP/R2QKB1R w KQkq - 4 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "7a06e1ed7c860162",
+    "notes": "Bxf6 does not damage Black's pawns: the d7-knight or e7-bishop recaptures."
+  },
+  "rnb1k1nr/pppq1ppp/4p3/3pP3/1b1P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "16e2d22d502896ba",
+    "notes": "Plans missed the point of 4...Qd7: ...b6 and ...Ba6 to trade the bad bishop, and ...f5 covering g7. Spelling."
+  },
+  "rnbq1rk1/pp1pppbp/5np1/2p3B1/2PP4/2N2N2/PP2PPPP/R2QKB1R w KQ - 0 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "b407bc2cb12b59ec",
+    "notes": "Bxf6 does not damage Black's structure (...Bxf6 recaptures); replaced with the dxc5 alternative. Spelling."
+  },
+  "rnbqkb1r/pppp1ppp/3n4/4p2Q/8/1BN5/PPPP1PPP/R1B1K1NR b KQkq - 3 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "8029ad9b6cd7068e",
+    "notes": "Plans were generic for a forcing line; they now name the main line."
+  },
+  "rnbqk2r/pp2ppbp/6p1/2p5/3PP3/2P2N2/P3BPPP/R1BQK2R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "6eef85817f8a3ff3",
+    "notes": "Rb1 does not defend d4; Be3 does. Rb1 steps off the long diagonal and presses b7. Spelling."
+  },
+  "rnbqkbnr/pp1p1ppp/2p5/8/2B1Pp2/8/PPPP2PP/RNBQK1NR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "60b35b58dd3a572c",
+    "notes": "Spelling or castling notation only; content checked and sound."
   }
 }

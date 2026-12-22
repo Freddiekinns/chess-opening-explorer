@@ -46,7 +46,9 @@ install — run `npm ci` before committing, or rely on CI, which runs lint and
 
 A GitHub ruleset on `main`, "CI must pass", requires seven `ci.yml` jobs by
 name: Lint, Security Audit, Type Check, Test Backend, Test Frontend, Build and
-Test E2E. Nobody bypasses it, and it stops direct pushes too.
+Test E2E. Nobody bypasses it, and it stops direct pushes too. Build also holds
+the page size limit; the eighth job, Phone Speed, only reports and stays out of
+the ruleset (both in `packages/web/AGENTS.md`).
 
 - **Rename or remove one of those jobs and every PR waits for a check that never
   reports.** Update the ruleset at the same time (repo Settings → Rules).

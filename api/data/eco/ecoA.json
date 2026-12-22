@@ -9065,7 +9065,7 @@
     "moves": "1. Nc3 e5 2. Nf3 Bc5",
     "name": "Van Geet Opening: Billockus-Johansen Gambit",
     "analysis_json": {
-      "description": "The Billockus-Johansen Gambit is a sharp and provocative response to the Van Geet Opening, where Black ignores the attack on the e5 pawn to develop the bishop to the aggressive c5 square. This leads to wild, tactical positions where Black sacrifices a pawn for a lasting initiative against the white king, which is often forced to move after ...Bxf2+. This opening is ideal for creative, aggressive players who thrive in chaos and are skilled at converting initiative into a direct attack.",
+      "description": "The Billockus-Johansen Gambit meets the Van Geet Opening by leaving the e5-pawn unprotected and developing the bishop to c5, where it eyes f2. If White takes with 3.Nxe5, Black can answer 3...Bxf2+ 4.Kxf2 Qh4+ and win the knight back with ...Qd4+ and ...Qxe5, leaving White's king in the open. White can also decline with a quiet developing move. It suits creative players who like surprising their opponents early.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -9105,8 +9105,8 @@
         "Exploiting an Exposed King"
       ],
       "common_plans": [
-        "White: Consolidate the king position, complete development, and use the extra pawn and central control to fend off Black's attack and transition to a better endgame.",
-        "Black: Maintain the initiative with threats against the white king, prevent White from castling by hand, and use active pieces to create decisive attacks before White can consolidate."
+        "White: Take the pawn with Nxe5. If Black gives up the bishop on f2 and checks on h4, block with g3; Black regains the knight, but White keeps the better centre with d4 and can shelter the king behind Bg2. For a calmer game, play e4 instead.",
+        "Black: If White takes on e5, use ...Bxf2+ and ...Qh4+ to drag the king out and regain the piece. Otherwise develop with ...Nc6 and ...Nf6 and defend e5."
       ],
       "books": [
         {
@@ -69899,7 +69899,7 @@
     "name": "English: Symmetrical, 5.Nf3 e5 6.O-O Nge7 7.d3",
     "scid": "A37y",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English leads to a highly strategic and nuanced game, often resembling a reversed Sicilian structure after Black's key move ...e5. The battle revolves around control of the critical d5 square, with both sides maneuvering patiently to create small advantages. It is an ideal choice for sophisticated, positional players who excel at long-term planning and understanding subtle pawn structures.",
+      "description": "This variation of the Symmetrical English leads to a highly strategic and nuanced game, often resembling a reversed Sicilian structure after Black's key move ...e5. The battle revolves around control of the critical d5 square, with both sides manoeuvring patiently to create small advantages. It is an ideal choice for sophisticated, positional players who excel at long-term planning and understanding subtle pawn structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -69942,9 +69942,9 @@
       ],
       "common_plans": [
         "White's primary plan involves queenside expansion with a3, Rb1, and the b4 pawn break to undermine Black's c5 pawn.",
-        "White often repositions the c3-knight (e.g., to e2) to prepare the d4 pawn push, challenging Black's central grip.",
-        "Black aims to solidify the center with ...d6, control the d5 square, and often prepares a counter-break with ...f5 to attack on the kingside.",
-        "Black will often try to achieve the ...d5 pawn break under favorable circumstances, equalizing or seizing the initiative."
+        "White often heads for the d5-square, sometimes with Nf3-e1-c2-e3, since Black's pawns on c5 and e5 give up control of it.",
+        "Black castles, plays ...d6, keeps a firm grip on d4 where a knight can settle, and often prepares ...f5 to attack on the kingside.",
+        "Black will often try to achieve the ...d5 pawn break under favourable circumstances, equalising or seizing the initiative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:05:26.957Z"

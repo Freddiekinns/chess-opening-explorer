@@ -631,6 +631,16 @@ describe('SEO middleware — its own requests to the origin', () => {
     }
   );
 
+  // `stale-while-revalidate` reaches the browser from here. An old copy names
+  // files the next deployment does not have.
+  it('keeps the origin’s caching rule on /repertoire', async () => {
+    const rule = 'public, max-age=0, must-revalidate';
+    global.fetch = jest.fn(
+      async () => new Response(indexHtml, { headers: { 'cache-control': rule } })
+    );
+    expect((await get('/repertoire')).headers.get('cache-control')).toBe(rule);
+  });
+
   it('hands on a failed page instead of serving it at 200', async () => {
     global.fetch = jest.fn(async () => new Response('down', { status: 503 }));
     const res = await get('/repertoire');

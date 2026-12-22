@@ -48814,5 +48814,65 @@
     "verdict": "fixed",
     "contentHash": "c0e84476d7b0c2cb",
     "notes": "Plan 2 pressed a d4-pawn that ...cxd4 has just removed; plan 1 was vague."
+  },
+  "rn1qkb1r/4pp1p/b2p1np1/2pP4/8/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "52faecfc0a391271",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbqkb1r/pp2pppp/2p5/3n4/P1pP4/2N2N2/1P2PPPP/R1BQKB1R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "fc6fe22ea3c7dfc7",
+    "notes": "Black's bishop plan ignored that e2-e4 takes f5 away; the plans missed White's big centre against the extra pawn."
+  },
+  "rnb1kb1r/pppp1pp1/4pq1p/8/3PP3/2N5/PPP2PPP/R2QKBNR b KQkq - 1 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "923a34581fefa327",
+    "notes": "Gave White the bishop pair, which Black has; plan 1 played c4 with a knight on c3."
+  },
+  "rnbqk1nr/ppp2pbp/3p4/6p1/2BPPp2/2P2N2/PP4PP/RNBQK2R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "fbb6f6f26663a581",
+    "notes": "Plan 1 relied on d4-d5, which closes the c4-bishop's diagonal to f7."
+  },
+  "rn1qkbnr/pp3ppp/4p1b1/2ppP3/3P2PP/2N5/PPP1NP2/R1BQKB1R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "273b83433262b3d5",
+    "notes": "Did not say that h5 hits the g6-bishop, which is the point of 7.h4."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQR1K1 b - - 3 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "0e299ff23629c30c",
+    "notes": "Described the closed-centre race; after 7...Nbd7 8.Re1 the centre is still open to ...exd4."
+  },
+  "rnbqkb1r/pp3ppp/2P2n2/4p3/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "c85fe1cd4c6c0a3a",
+    "notes": "White's simplest answer, 5.dxe5 with a queen exchange, was missing."
+  },
+  "rnbqkbnr/pppp1p1p/8/8/2BPPp2/5Q2/PPP3PP/RNB1K2R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "b29bc2277be47381",
+    "notes": "Had White castle queenside; the attack runs down the f-file with the rook on f1. Named ...d5."
+  },
+  "rnbqkb1r/p3pppp/2p2n2/8/PppP4/2N1PN2/1P3PPP/R1BQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "384050c07cb19b51",
+    "notes": "Did not mention that the c4-pawn falls to Bxc4 after ...b4; plans were generic."
+  },
+  "r2qkb1r/pp1bpppp/2np1n2/8/2BNP3/2N5/PPP2PPP/R1BQ1RK1 b kq - 6 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "796ba5911183a61a",
+    "notes": "Spelling or castling notation only; content checked and sound."
   }
 }

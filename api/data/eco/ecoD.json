@@ -29714,7 +29714,7 @@
       "icsbot": "Alekhine Variation, Slav "
     },
     "analysis_json": {
-      "description": "This is a sharp and highly ambitious line of the Accepted Slav where Black immediately challenges White on the queenside. By pushing ...b4, Black gains space and kicks the c3-knight, leading to an unbalanced and dynamic struggle. This opening is perfect for aggressive players who thrive in complex, tactical positions and are not afraid to create structural weaknesses in exchange for the initiative.",
+      "description": "By pushing 6...b4 Black drives the c3-knight away, but gives up the protection of the c4-pawn, which White can now win back with Bxc4. White usually plays 7.Na2 or 7.Nb1 first. Black has gained space on the queenside, while White has easy development and a chance to play e3-e4. It suits players who are happy to take on some structural risk for activity.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -29755,8 +29755,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Undermine the b4 pawn, control the c5-square, use central space to launch an attack.",
-        "Black: Solidify the queenside space advantage, develop quickly to support the advanced pawns, create counterplay in the center."
+        "White: Retreat with Na2 or Nb1, win the pawn back with Bxc4, castle, and prepare e3-e4 to gain space in the centre.",
+        "Black: Protect the b4-pawn with ...a5, develop with ...e6 and ...Bb7, and aim for ...c5 to challenge the centre and open the bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:09:46.152Z"
@@ -30894,7 +30894,7 @@
     "name": "Slav: 5.a4 Nd5",
     "scid": "D16b",
     "analysis_json": {
-      "description": "This is a sharp and provocative response to White's main line against the Slav. By immediately placing the knight on d5, Black challenges White's central control and dares them to create an imbalanced position, often by exchanging on c3. The resulting middlegames are dynamic and concrete, suiting players who enjoy tactical skirmishes and are comfortable navigating non-standard pawn structures.",
+      "description": "Instead of the usual 5...Bf5, Black plays 5...Nd5 and offers an exchange on c3, which would let ...b5 hold on to the extra c4-pawn. White can take the whole centre with 6.e4 or prepare to win the pawn back with 6.e3. The result is an unbalanced game: a strong centre and quick development against an extra pawn on the queenside. It suits players who enjoy concrete, tactical play.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -30935,10 +30935,10 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "Black: Exchange on c3 to disrupt White's pawns, followed by queenside expansion with ...b5.",
+        "Black: Exchange on c3, then play ...b5 to protect the c4-pawn and keep the extra pawn.",
         "White: Challenge the d5-knight with e2-e4, recapture on c4, and use the central pawn majority.",
-        "Black: Develop the light-squared bishop to f5 or g4 to pressure White's center.",
-        "White: Complete development and target potential weaknesses in Black's camp, such as the c6 pawn."
+        "Black: Develop with ...e6 and ...Bb7 behind the queenside pawns, or with ...Bf5 if White holds back the e-pawn.",
+        "White: Use the lead in development and moves such as Ne5 and Qf3 to attack f7 and c6 before Black has castled."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:16:19.968Z"

@@ -295,3 +295,47 @@ landings on opening pages left in under 5 seconds (90 days,
 `skills/analytics` landings). Kill: the under-5s share doesn't move. Status:
 `untested`.
 
+
+## Night 11 (2026-12-22): the owner's three directions
+
+Ways to diverge: the data (`research/11`) and outside chess: a reference
+page that gives the facts before the prose (an encyclopedia's infobox, a
+film site's rating-genre-runtime row, a recipe site's "jump to recipe").
+Starting fact: 2 in 5 phone visitors leave within ~15 s having seen half
+the page or less, and the phone's first screen says nothing about who plays
+the opening, how it scores, or its idea.
+
+**27. The glance strip (at a glance).** A phone lander, first screen. Above
+the board, one or two lines: side, games, results, the idea for that side,
+and the most-played reply, all from the payload. Rests on: the data exists
+(93% of landed pages, tested) and the gist fits above the board without
+pushing the board out of the first screen (untested). Kill: no layout fits
+both; or, once a prototype is live, early leavers don't fall. Joins 26.
+Status: `promising` (spike 34: under the board it is below the fold).
+
+**28. Doors on the first screen (discoverability).** Same lander. A row of
+chips under the strip: Practise · Plans · N videos · N studies, each
+scrolling to its section. Only 15 of 108 phone visitors ever had videos on
+screen. Kill: chips get no taps in the lab, or tapping them doesn't lead to
+video clicks or practice starts. Status: `promising`; build with 27.
+
+**29. A smaller board on arrival.** Looks wrong: shrink the board on a phone
+until the visitor touches it, so the gist and doors fit in the first screen.
+Kill: the board under ~280 px is hard to read on a 375 px screen. Status:
+`untested`; an alternative layout for 27.
+
+**30. The finish leads somewhere (practice).** A learner who has just
+finished a play-through. 2 of 5 finishers opened another line. The end
+offers the doors from 28 for this opening (its plans, its best video, the
+line one level deeper) as well as the next line. Overlaps 25. Kill:
+completions stay too few to measure (5 a week). Status: `untested`.
+
+**31. Plans you can practise (practice).** Common plans, half-way down the
+page, become a short play-through: the plan sentence and the moves that
+carry it out. Kill: plan sentences don't map onto concrete moves for most
+positions (check 20 by hand). Status: `untested`.
+
+**32. A one-page card to print or share (learner not served: a coach or a
+parent teaching a child).** The glance strip as a printable sheet: board,
+idea, the main line, the most common reply at each level. Kill: no share or
+print use (needs an event). Status: `untested`.

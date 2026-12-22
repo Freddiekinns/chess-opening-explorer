@@ -3,6 +3,7 @@ const {
   fenFromPath,
   dueReason,
   buildQueue,
+  buildSourcedQueue,
   recordReviews,
   checkMoves,
 } = require('../ledger');
@@ -114,6 +115,39 @@ describe('buildQueue', () => {
   });
 });
 
+describe('buildSourcedQueue', () => {
+  const records = { [E4]: rec('A', 'a'), [E4E5]: rec('B', 'b'), [START]: rec('C', 'c') };
+  const stats = {
+    [E4]: { games_analyzed: 5 },
+    [E4E5]: { games_analyzed: 9 },
+    [START]: { games_analyzed: 7 },
+  };
+  const entry = (fen, extra) => ({
+    reviewedAt: '2026-10-11',
+    contentHash: contentHash(records[fen]),
+    ...extra,
+  });
+  const names = (ledger, top = 3) =>
+    buildSourcedQueue({ stats, ledger, records, today: '2026-11-01', top }).map((q) => q.name);
+
+  it('ranks by games and keeps pages that only had a memory pass', () => {
+    expect(names({ [E4E5]: entry(E4E5) })).toEqual(['B', 'C', 'A']);
+  });
+
+  it('leaves out sourced pages until their text changes', () => {
+    expect(names({ [E4E5]: entry(E4E5, { pass: 'sourced' }) })).toEqual(['C', 'A']);
+    expect(names({ [E4E5]: entry(E4E5, { pass: 'sourced', contentHash: 'old' }) })).toEqual([
+      'B',
+      'C',
+      'A',
+    ]);
+  });
+
+  it('draws only from the most popular pages, so done pages are not replaced by rarer ones', () => {
+    expect(names({ [E4E5]: entry(E4E5, { pass: 'sourced' }) }, 2)).toEqual(['C']);
+  });
+});
+
 describe('recordReviews', () => {
   const records = { [E4]: rec("King's Pawn Game", 'e4 text') };
 
@@ -135,6 +169,14 @@ describe('recordReviews', () => {
         notes: '',
       },
     });
+  });
+
+  it('records a sourced pass, and leaves the field out for a memory one', () => {
+    const review = { fen: E4, verdict: 'ok' };
+    const sourced = recordReviews({}, [{ ...review, pass: 'sourced' }], records, 'd');
+    expect(sourced[E4].pass).toBe('sourced');
+    expect(recordReviews(sourced, [review], records, 'd')[E4]).not.toHaveProperty('pass');
+    expect(() => recordReviews({}, [{ ...review, pass: 'web' }], records, 'd')).toThrow(/pass/);
   });
 
   it('refuses an unknown verdict, a fix with no note, or a position with no record', () => {

@@ -45934,5 +45934,65 @@
     "verdict": "fixed",
     "contentHash": "245ff9dff87bc742",
     "notes": "Plan 1 put a knight on f3 and then pushed the f2-pawn through it; plan 4 missed that the bishop blocks the d-pawn. Spelling."
+  },
+  "r2q1rk1/pp1bppbp/2np1np1/8/2PNP3/2N1B3/PP1QBPPP/R4RK1 b - - 3 10": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "f47742305be6541a",
+    "notes": "Plan 3 rerouted a b1-knight that isn't there through two occupied squares. Spelling."
+  },
+  "rnbqkb1r/1p2pppp/p1p2n2/3p4/P1PP4/2N2N2/1P2PPPP/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "e32587bdb16e678b",
+    "notes": "Plans 1 and 2 now say how b6 is used (a5) and what a4 gives up. Spelling."
+  },
+  "r1bqkbnr/ppp1pppp/2n5/8/2pPP3/4B3/PP3PPP/RN1QKBNR b KQkq - 2 4": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "00ceb9694bf019ce",
+    "notes": "Overview never mentioned 4.Be3; plan 2 made concrete. Spelling."
+  },
+  "rnbqkb1r/p1pppppp/5n2/1p6/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "d4bf06a0fe90a946",
+    "notes": "Plan 4 spoke of an exposed black king that isn't exposed; plan 3 was generic. The critical 3.e4 was missing. Spelling."
+  },
+  "rnbqk2r/1p2bppp/p2ppn2/6B1/3NP3/2N2Q2/PPP2PPP/R3KB1R w KQkq - 2 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
+    "contentHash": "74b085fdf381c6b2",
+    "notes": ""
+  },
+  "rnbqk2r/ppp2ppp/4pn2/3p4/1bPP4/P1N5/1PQ1PPPP/R1B1KBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "68b85e4e586409d3",
+    "notes": "Said ...Bxc3 damages White's pawns; the queen recaptures and they stay intact. Spelling."
+  },
+  "rnbqkb1r/pppp1p1p/8/4P1p1/2P2Bn1/8/PP2PPPP/RN1QKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "1aaac03206a67cbf",
+    "notes": "Plan 1 used a g-file that Black's own g5-pawn blocks. Spelling."
+  },
+  "rn1qkb1r/p1pp1ppp/bp2pn2/8/2PP4/1P3NP1/P3PP1P/RNBQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "c02fa2aaf05ae430",
+    "notes": "Plan 2 left out the main idea, ...Bb4+ and ...Be7. Spelling."
+  },
+  "rnbq1rk1/p1p1Bpp1/1p2p2p/3n4/3P4/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "07d454c45b51afcc",
+    "notes": "Plans described a minority attack against c6 and control of d4, where White has a pawn; now the real Tartakower structure. Spelling."
+  },
+  "rnbqkb1r/pppppppp/8/8/3P2n1/8/PPP1PP1P/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "c55636be1b48403f",
+    "notes": "The g-file is only half-open: Black's g7-pawn is still there. Spelling."
   }
 }

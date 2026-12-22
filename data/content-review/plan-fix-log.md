@@ -782,3 +782,4 @@ independent reviewer before commit; notes per page are in
 | 2026-12-22 16:29 | 2      | 10    | 10 (8 / 1 / 1) / 0 / 0 | 25 / 5 (fixed, re-accepted) | none; both halves of `npm run test:all` passed after this batch (87 Jest suites, 1,313 tests; 80 Vitest files, 950 tests) (batch 2026-12-22-10) |
 | 2026-12-22 16:48 | 2      | 10    | 10 (5 / 3 / 2) / 0 / 0 | 17 / 0 | none (batch 2026-12-22-11) |
 | 2026-12-22 16:48 | 2      | 10    | 10 (3 / 5 / 2) / 0 / 0 | 12 / 0 | none (batch 2026-12-22-13) |
+| 2026-12-22 16:48 | 2      | 10    | 10 (6 / 3 / 1) / 0 / 0 | 20 / 0 | none (batch 2026-12-22-15) |

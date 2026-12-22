@@ -48874,5 +48874,65 @@
     "verdict": "fixed",
     "contentHash": "796ba5911183a61a",
     "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnb1kb1r/1p3ppp/p2ppn2/6B1/3NPP2/2N5/PqPQ2PP/R3KB1R w KQkq - 0 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "2c85ccab3da86681",
+    "notes": "Plan 1 did not name the main line or the pawn breaks."
+  },
+  "rnbqkb1r/ppp2ppp/3p1n2/6N1/2PPp3/2N5/PP2PPPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "a07ab0dbb0fd9489",
+    "notes": "Plan 1 attacked e4 with Bf4 and Qe2; the real means are Qc2, f3 and g4 against ...Bf5."
+  },
+  "rnbqk1nr/pp2ppbp/3p2p1/2p5/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "3565dea6d61db2d2",
+    "notes": "White's plan was generic; named d5 and the recapture on d4."
+  },
+  "rnbqk2r/ppp1ppbp/6p1/3P2n1/3P4/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "67c739c611fba63a",
+    "notes": "Ignored that White must recapture on g5 and that ...e6 then wins the d5-pawn back."
+  },
+  "rnbqk2r/pp2ppbp/6p1/2p5/3PP3/2P2N1P/P4PP1/R1BQKB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "af77848170ab5a2c",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "r1bq1rk1/pp1n1ppp/2pbpn2/8/2PPp3/2NB1N2/PP3PPP/R1BQ1RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "623d61fbacf1aa67",
+    "notes": "Claimed an isolated queen's pawn; White keeps a c-pawn next to d4. Black's ...e5 break was missing."
+  },
+  "rnbq1rk1/pppp1ppp/4pn2/8/2PP4/5N2/PP1QPPPP/RN2KB1R w KQ - 1 6": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "f861c4f26c64f609",
+    "notes": "Said the light-squared bishops were traded; they were the dark-squared ones."
+  },
+  "rnbq1rk1/ppp2ppp/4pn2/3P4/3P4/P1P2P2/4P1PP/R1BQKBNR b KQ - 0 7": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "706b9f6268a11ca3",
+    "notes": "Built on doubled c-pawns, which 7.cxd5 has just undoubled."
+  },
+  "rn1q1rk1/pbp1bpp1/1p2pn1p/3p4/2PP3B/2NBPN2/PP3PPP/R2Q1RK1 b - - 3 9": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "b29da076bc21ca1b",
+    "notes": "Plan 1 gave a minority attack, which needs the Exchange structure and does little against pawns on b6 and c7."
+  },
+  "rnbqk2r/ppp2ppp/4pn2/3p4/1bPP4/6P1/PP1NPPBP/R1BQK1NR b KQkq - 3 5": {
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "29fb63c1d7f83ba2",
+    "notes": "The break is e2-e4, not e3-e4, and Nf3 was ambiguous; added a3."
   }
 }

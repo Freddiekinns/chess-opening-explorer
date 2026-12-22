@@ -3,11 +3,6 @@
 Python 3.9+, used only in this directory: the Lichess popularity-stats pipeline.
 Everything else in `tools/` is Node.
 
-- Type hints on function signatures
-- `pathlib` for file operations, not `os.path`
-- Dataclasses for structured data
-- No bare `except:` — catch what you mean
-- Context managers for resources
 - `black` for formatting, `flake8` for linting, `pytest` for tests
 
 ## Domain caveat

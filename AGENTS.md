@@ -19,11 +19,6 @@ Scoped rules load automatically when you work in these directories:
 - `packages/api/AGENTS.md` — routes, caching, data paths, tests
 - `tools/analysis/AGENTS.md` — Python
 
-Two subsystems carry enough invariants to live in skills rather than here —
-`seo-crawl-graph` (middleware, shards, sitemaps, canonicals) and
-`search-ranking` (bands, scoring, query shapes). Read the skill before changing
-either. Deep pipeline documentation is in each `tools/*/README.md`.
-
 ## Working here
 
 `npm run test:all` is the check that matters — `test` and `test:backend` are
@@ -83,9 +78,6 @@ to turn, and what goes wrong is a decision lost when the context compacts.
   only fires when the PR merges into `main`, so retarget a stacked PR first.
   Merged work that never named its issue left #243 open after #245 shipped it.
 - British English in all user-facing copy (analyse, colour, practise as a verb)
-- Run `npm run format` before committing; Prettier owns formatting
-- Write code that reads like the surrounding code: match its comment density,
-  naming, and idiom
 
 ### Background wake-ups cost a full turn
 
@@ -125,10 +117,7 @@ search payloads) and the skills (pipelines, dependencies and tooling).
   `/api/openings/page/:fen` for the detail page. Crawlers index 12,000+ pages
   and will amplify any unbounded payload into a large origin-transfer bill. **Do
   not return raw service results from a search route** — see
-  `packages/api/AGENTS.md`. One small request does go out on load: practice's
-  puzzles (`lib/playThroughTest.ts`, a few KB, CDN-cached per page and level),
-  so its Puzzles step shows as it opens. With `PLAY_THROUGH_ON` on, that is one
-  request per page view.
+  `packages/api/AGENTS.md`.
 
 - **Never call Lichess from the client or bypass `/api/explorer`.** The explorer
   needs a token limited to 25 requests/min, so the proxy's CDN caching is
@@ -144,13 +133,9 @@ search payloads) and the skills (pipelines, dependencies and tooling).
 - **Popularity stats cover all rated Lichess players, not master games.** Label
   UI surfaces accordingly.
 
-- **Style tags come from `api/data/style-tags.json`, not `analysis_json`.** The
-  old LLM fields (`style_tags`, `complexity`, `tactical_tags`…) are still in
-  every ECO record and are wrong in ways that were measured (61% "Advanced",
-  "defensive" on 99% of openings). Read tags through
-  `services/style-tags-service.js`; pages receive them as `style_profile`.
-  `tools/style-tags/export.js` writes the file, and a position it leaves out (a
-  hub such as 1.e4, or a variation not yet classified) shows no tags.
+- **Style tags come from `api/data/style-tags.json`, not `analysis_json`**,
+  whose old LLM fields are still in every ECO record and are wrong. Detail in
+  `packages/api/AGENTS.md`.
 
 - **Analytics: page views are Vercel's, events are PostHog's**, sent only from
   the `openingbook.xyz` host, never with PII or search text. Read
@@ -162,26 +147,13 @@ search payloads) and the skills (pipelines, dependencies and tooling).
   real statistics. (`OpeningCard` once invented W/D/L percentages with
   `Math.random()`.)
 
-- **Missing stats are `null`, not `undefined` — guard with `!= null`.**
-  `popularity_stats.json` carries an entry for all 12,377 positions, but 16 of
-  them hold `"white_win_rate": null, "games_analyzed": 0`, and
-  `BrowseService.toItem` passes those nulls through rather than omitting the
-  keys. A `!== undefined` guard lets them past and `Math.round(null * 100)` is
-  `0`, so `OpeningCard` drew "White 0% · Draw 0% · Black 0%" for openings with
-  no data at all — the fabricated-data trap wearing a type coercion.
+- **Missing stats are `null`, not `undefined` — guard with `!= null`.** Detail
+  in `packages/web/AGENTS.md`.
 
-- **A family is a video shelf, not just a label.** A page with no videos of its
-  own shows its family's best videos, pooled from every position in the family
-  (`family-resource-service.js`). So moving positions into a family also pours
-  their videos into its shelf: filing the Danish under `scotch` would have put
-  five Danish and Latvian videos in the Scotch top 8. Families come from
-  `data/family-overrides.json` by name prefix, **first match wins**. A bare
-  `Nimzowitsch` rule above `Nimzowitsch-Larsen` takes the 1.b3 lines with it.
-  After any rule change, run `node tools/family-taxonomy/build-family-index.js`
-  and commit the rewritten ECO files: the deploy re-resolves anyway, so a
-  skipped rebuild leaves dev and tests on the old taxonomy, and
-  `family-taxonomy-data.test.js` fails on that drift. Runbook:
-  `tools/family-taxonomy/README.md`.
+- **A family is a video shelf, not just a label**, and its rules match
+  first-wins. Read the `video-pipeline` skill before changing
+  `data/families.json` or `data/family-overrides.json`, then rebuild the index
+  and commit the result.
 
 ### Deployment and SEO
 
@@ -232,11 +204,8 @@ session can trip:
 ### Design system
 
 - **`design-system/` is the canonical reference for the Warm Editorial Dark
-  brand**, and the `openingbook-design` skill is the way in. Tokens live in two
-  places that must stay in sync: `packages/web/src/styles/simplified.css` (what
-  production imports) and `design-system/project/colors_and_type.css`. Update
-  both in the same commit. New component or visual surface: add a preview card
-  under `design-system/project/preview/`.
+  brand.** Read the `openingbook-design` skill before any visual work: it holds
+  the two-file token rule, the preview cards and the owner's settled decisions.
 
 ## Keeping docs current
 

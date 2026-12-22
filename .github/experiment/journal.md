@@ -3,6 +3,18 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 11 — 2026-12-22 — (in progress)
+Tag: explore
+Plan: the owner's 12-21 decision (commit by Freddiekinns, `de43fb1d`) comes
+first: close #276; explore the three directions (at a glance,
+discoverability, better practice). No owner comment since night 10. Week of
+12-21, first run night. Ways to diverge: start from the data (PostHog
+scroll depth and feature reach) and look outside chess (how other
+reference sites give the gist first). #284's `main` merge waits for a
+deliver night.
+Would change my mind: if most landers already scroll through the page, the
+at-a-glance idea has no problem to solve.
+
 ## Night 10 — 2026-12-19 — flaky play-through test fixed (#285); #277 up to date and out of draft
 Tag: deliver
 Plan: no owner word since night 9 (#249, #276–#278, #284: only bots and

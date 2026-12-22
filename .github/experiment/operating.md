@@ -117,8 +117,9 @@ in the Cost line.
      code reviewer have passed it.
   5. **Switch PR,** a one-line change to the flag's default.
 - **The owner merges both PRs.** Never merge, push to `main` or force-push.
-- **Vercel previews:** every push to a branch, this one included, builds a
-  preview on the owner's free plan. Keep it to about two builds a night.
+- **Vercel previews:** every push to a `feat/exp-*` branch builds a preview on
+  the owner's free plan. Keep it to about two builds a night. This branch
+  builds none (`overnight/**` in `vercel.json`).
 
 ## Testing in the cloud
 

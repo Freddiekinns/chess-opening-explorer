@@ -3,17 +3,50 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
-## Night 11 — 2026-12-22 — (in progress)
+## Night 11 — 2026-12-22 — 1 in 4 phone visitors leave fast; a glance strip fits but says nothing new
 Tag: explore
 Plan: the owner's 12-21 decision (commit by Freddiekinns, `de43fb1d`) comes
 first: close #276; explore the three directions (at a glance,
 discoverability, better practice). No owner comment since night 10. Week of
 12-21, first run night. Ways to diverge: start from the data (PostHog
-scroll depth and feature reach) and look outside chess (how other
-reference sites give the gist first). #284's `main` merge waits for a
-deliver night.
+scroll depth and feature reach) and look outside chess (reference pages
+that give facts before prose). #284's `main` merge waits for a deliver night.
 Would change my mind: if most landers already scroll through the page, the
 at-a-glance idea has no problem to solve.
+Did:
+- **#276 closed** with a comment quoting the owner's reason.
+- **`research/11`:** 12 of 48 phone visitors left within 15 s having seen
+  half the page or less. The phone's first screen is title, board, Practice
+  and moves; overview at 26%, stats 34%, plans 57%, videos 82%. Only 15 of
+  108 phone visitors ever had the videos on screen. Practice is the most
+  used phone feature (25 of 108). Play-through week: 9 of 24 started,
+  5 finished, 2 opened a next line.
+- **Spike 34** (`spikes/34-glance-card`): a gist card under the board is
+  below the fold. A two-line strip above the board fits at 375×667, but
+  only with hand-cut text; the real plan sentence pushes Practice under the
+  tab bar. Data covers 186 of 199 landed pages, though "side" isn't in the
+  payload.
+- **Critic** (Opus, high): the strip fails the "so what" check, as the same
+  facts a scroll sooner, and the data doesn't show the missing gist is why
+  people leave. Also corrected my 21 of 55 (double-counted buckets) to
+  12 of 48. All six points taken.
+- Ideas 27–32 added (glance strip, first-screen doors, smaller board,
+  finish leads somewhere, practise a plan, printable card for a coach or
+  parent, the learner not served this week).
+- Asks: Q5 and #284 (now Q6) got deadlines (Monday 12-28) and defaults.
+Killed / promoted: 27 not promoted (`testing`); nothing killed.
+Decided: no message to the owner tonight. With the "so what" unanswered
+there was no decision to reverse; the findings go in Friday's report.
+Asked / told the owner: nothing (#276 close comment only).
+Next: deliver night: merge `main` into #284, leave draft when green. Explore:
+give the strip something the page lacks (idea 27's level-aware reply) or
+test idea 28 (doors) alone; idea 30, the finish.
+Stopped because: the explore loop closed (widen, test, narrow) and the rest
+is delivery, which waits on an explore night.
+Installed in the container: nothing committed (npm ci --ignore-scripts in
+`../ob-main`).
+Cost: 01:00–~02:05 UTC, main calls ~60; subagents 1 (~66 k tokens, Opus
+critic); builds 2 (state branch).
 
 ## Night 10 — 2026-12-19 — flaky play-through test fixed (#285); #277 up to date and out of draft
 Tag: deliver

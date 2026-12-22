@@ -155663,7 +155663,7 @@
       "scid": "Two Knights: Morphy, Kieseritsky Variation"
     },
     "analysis_json": {
-      "description": "The Morphy Variation is a sharp, highly theoretical, and respected response to White's aggressive foray with 4.Ng5. Black immediately challenges White's advanced knight, accepting a dynamic and complex struggle where piece activity and initiative are often valued over material or a perfect pawn structure. This opening is ideal for ambitious players who are well-prepared and enjoy tactical battles where they can fight for the initiative from the early middlegame.",
+      "description": "The Morphy Variation is White's 6.d3, which keeps the extra pawn instead of checking on b5. Black's 6...h6 tells the g5-knight to move, and after 7.Nf3 the push 7...e4 gains more time. Black is a pawn down but has the initiative and quick development in return. It suits players who are happy to give a pawn for activity, or to defend carefully to keep one.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -155704,10 +155704,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: After 7.Nf3, complete development, castle, and prepare the d3-d4 pawn break to open the center and challenge Black's setup.",
-        "Black: Resolve the situation with the Na5, often via ...Nxc4 or by preparing ...c6 to reroute it. Focus on rapid development and using the initiative to create threats before White can consolidate.",
-        "White: Maintain the strong bishop on the a2-g8 diagonal, often retreating to b3 to keep pressure on f7 and Black's kingside.",
-        "Black: Challenge White's central control with moves like ...c6 and ...Bd6, aiming to neutralize the powerful Bc4 and create counterplay."
+        "White: Retreat with 7.Nf3 and meet 7...e4 with 8.Qe2, which pins the e-pawn. Then move the f3-knight to safety, castle and hold on to the extra pawn.",
+        "Black: Meet 7.Nf3 with ...e4 to gain time on the knight. Then take the bishop with ...Nxc4 and develop with ...Bc5 and ...O-O.",
+        "White: If Black takes on c4, recapture with the d-pawn, which supports d5. The extra pawn is White's main asset, so trade pieces and head for an endgame.",
+        "Black: Use the initiative before White untangles. The pawn on e4 cramps White, and ...c6 or ...b5 can break up White's queenside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:13:44.163Z"
@@ -163157,8 +163157,8 @@
       ],
       "common_plans": [
         "For Black: Execute the forced checkmate with 7...Bxf2+ followed by 8. Ke2 Bg4#.",
-        "For Black: If White avoids the trap (e.g., with 7.dxe4 or 7.Be3), continue to use the open d-file and active pieces to attack the exposed White king.",
-        "For White: The move 7.Bxd8 is a fatal error. The correct plan is to decline the queen sacrifice with 7.dxe4 or 7.Be3, aiming to consolidate, neutralize Black's attack, and eventually capitalize on the material advantage."
+        "For Black: If White declines the queen, Black still wins material: 7.dxe4 Bxf2+ wins the white queen, and 7.Be3 Bxe3 8.fxe3 Qh4+ is also winning.",
+        "For White: The real mistake is 6.Bg5, because every reply to 6...Nxe4 loses material. Play 6.Be2 instead, and keep the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:53:13.293Z"

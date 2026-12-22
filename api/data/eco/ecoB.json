@@ -23597,7 +23597,7 @@
       "icsbot": "Fianchetto Gambit, Modern Defense "
     },
     "analysis_json": {
-      "description": "The Modern Defense: Fianchetto Gambit is a rare and highly provocative line where Black immediately challenges White's center with 2...f5. This creates a sharp, double-edged, and unbalanced game, sacrificing positional stability and king safety for dynamic counterplay along the f-file. This opening is ideal for aggressive, creative players who enjoy taking risks, thrive in chaotic positions, and want to immediately take their opponent out of standard preparation.",
+      "description": "The Fianchetto Gambit is a rare and risky line where Black attacks the centre with 2...f5 and gives up a pawn. After 3.exf5 Black cannot recapture, because 3...gxf5 4.Qh5# is mate, so Black plays on a pawn down with 3...Bg7 or 3...d5. There is some activity in return, but the king is exposed and White is clearly better. It suits players who want surprise value and accept the risk.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -23639,8 +23639,8 @@
         "King Safety vs. Attack"
       ],
       "common_plans": [
-        "Black: After exf5, recapture and use the open f-file for a rook attack, fianchetto the g7-bishop, and create kingside threats, often at the cost of king safety.",
-        "White: Accept the gambit with exf5 and target Black's weakened kingside with rapid development (e.g., Bc4, Qh5+), or decline the gambit to maintain a solid space advantage and treat Black's f5 as a long-term weakness."
+        "Black: After 3.exf5, avoid 3...gxf5 because of 4.Qh5#. Play ...d5 or ...Bg7 instead, and after fxg6 hxg6 use the half-open h-file and quick development.",
+        "White: Take with exf5 and then on g6, and put the bishop on d3, where it attacks the g6-pawn. Develop with Nf3 and keep the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:40:51.981Z"
@@ -53436,7 +53436,7 @@
     "moves": "1. e4 c5 2. g4",
     "name": "Sicilian Defense: Grob Variation",
     "analysis_json": {
-      "description": "The Grob Variation is a rare and highly aggressive sideline against the Sicilian Defense, aiming to immediately seize kingside space and disrupt Black's standard development. By playing 2.g4, White creates an unbalanced and double-edged game from the outset, often leading to sharp, tactical skirmishes where understanding the resulting pawn weaknesses is key. This opening is best suited for creative, surprise-oriented players who are comfortable navigating unusual and chaotic positions.",
+      "description": "The Grob Variation is a rare sideline in which White pushes the g-pawn on move two to claim kingside space and leave known Sicilian theory behind. The price is high: 2.g4 does nothing for development, loosens the kingside and gives Black a pawn on g4 to attack. Black is already slightly better, and 2...d5 is the simplest reply. It suits players who want a surprise in fast games rather than a sound opening.",
       "style_tags": [
         "Aggressive",
         "Unbalanced",
@@ -53479,9 +53479,9 @@
       ],
       "common_plans": [
         "White: Support the g4-pawn with h3, fianchetto the bishop to g2, and launch a kingside pawn storm, often while castling queenside.",
-        "Black: Immediately challenge the flank attack with a central break (...d5) to open the position and punish White's neglect of the center.",
+        "Black: Strike at once with 2...d5, which opens the c8-bishop's line to the g4-pawn. After 3.exd5 Qxd5 the queen also hits the h1-rook.",
         "Black: Undermine the g4-pawn with ...h5, aiming to open the h-file and attack White's weakened kingside.",
-        "White: Create an unbalanced position where tactical complications favor the player more familiar with the unusual structures."
+        "White: Create an unbalanced position where tactical complications favour the player more familiar with the unusual structures."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:54:26.329Z"

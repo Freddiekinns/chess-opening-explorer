@@ -15749,7 +15749,7 @@
       "icsbot": "Gusev Countergambit, QGD "
     },
     "analysis_json": {
-      "description": "The Gusev Countergambit is a sharp and ambitious response within the Austrian Defense, where Black sacrifices a pawn for rapid development and immediate pressure against White's center. This opening leads to dynamic, unbalanced positions, demanding precise and energetic play from both sides. It is best suited for tactical players who are comfortable with gambit play and enjoy fighting for the initiative from the very first moves.",
+      "description": "The Gusev Countergambit develops with 3...Nf6 instead of recapturing on d5 at once. Black usually wins the pawn back with ...Nxd5, so it is less a true gambit than a way to keep the queen at home. The centre opens early, and White can aim for a small edge with e4 or Nf3. It suits players who like open positions and want to avoid the main Queen's Gambit theory.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -15790,10 +15790,10 @@
         "Fighting for tempo"
       ],
       "common_plans": [
-        "Black aims to use their development lead to create threats against White's center and king, often with moves like ...e6, ...Bg4, and ...Nbd7, before White can consolidate.",
-        "White's primary goal is to neutralize Black's initiative, complete development safely (e.g., with Nc3, e3/e4, Nf3), and prove that the extra pawn is a decisive advantage.",
-        "Black may try to regain the pawn with ...Qxd5 or ...cxd4, but often prefers to maintain the tension and play for compensation.",
-        "A key struggle revolves around control of the d4 square and White's ability to achieve the e2-e4 pawn break to seize space and blunt Black's activity."
+        "Black: Regain the pawn with ...Nxd5, trade with ...cxd4 and develop quickly while the centre is open.",
+        "White: The most testing move is 4.e4, when 4...Nxe4 5.dxc5 leaves a strong pawn on d5. The calmer 4.Nf3 brings easy development.",
+        "Black: Meet 4.Nf3 with 4...cxd4, and after 5.Nxd4 take back with 5...Nxd5 to reach level material.",
+        "White: Use the e4 push to take more of the centre. It gains time as well when a black knight stands on d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:24:29.160Z"
@@ -106406,7 +106406,7 @@
     "name": "Neo-Gruenfeld: 4.Bg2 c6",
     "scid": "D70",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 4...c6 is a solid and strategic hybrid system, blending the fianchetto setup of the Gruenfeld with the resilient pawn structure of the Slav Defense. Black forgoes the immediate tactical complications of ...dxc4 to create a robust central foothold, leading to a game of subtle maneuvering and long-term planning. This opening is ideal for positional players who enjoy building pressure slowly and excel at understanding pawn structure nuances, rather than seeking immediate sharp confrontations.",
+      "description": "This line of the Neo-Gruenfeld supports d5 with 4...c6, giving Black a Slav-style pawn structure alongside the kingside fianchetto. Black gives up the quick ...c5 counterplay of other lines for a firm hold on d5, which blunts the g2-bishop. The game is usually slow, with White slightly better thanks to easier development. It suits positional players who value a solid centre over early complications.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -106447,10 +106447,10 @@
         "Breaking the central tension"
       ],
       "common_plans": [
-        "White: Exchange on d5 (cxd5) to open the c-file and challenge Black's central grip, followed by developing with Nc3 and Rb1 to prepare a queenside minority attack with b4.",
-        "Black: Maintain the central d5-strongpoint, complete development, and prepare a queenside counter-attack with ...b5 or a central break with ...e5.",
-        "White: Play for a space advantage and use the g2-bishop to exert long-term pressure on Black's position.",
-        "Black: Neutralize the g2-bishop, often by fianchettoing their own bishop to g7 and challenging for control of the key central squares."
+        "White: Trade with cxd5 to reach a symmetrical structure where the extra tempo counts. Develop with Nf3, O-O and Nc3, then look for Ne5 and pressure on the c-file.",
+        "Black: Hold d5 and finish development with ...Bg7 and ...O-O. Then look for ...Ne4, or prepare ...e5 with ...Nbd7.",
+        "White: Keep the tension by guarding c4 with b3 or Nbd2, castle, and prepare e4 to give the g2-bishop more scope.",
+        "Black: If White leaves c4 unprotected, ...dxc4 is a real option, as ...b5 can help hold the pawn. Otherwise bring the light-squared bishop to f5 or g4 before playing ...e6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:54:16.309Z"

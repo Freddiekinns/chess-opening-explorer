@@ -44,6 +44,7 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, buildOpeningTitle, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
+import { annotationColour, moveSquares } from '../lib/boardArrows';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
 
@@ -193,6 +194,9 @@ const OpeningDetailPage: React.FC = () => {
   const [gameHistory, setGameHistory] = useState<string[]>([]);
   const [fenCopied, setFenCopied] = useState(false);
   const [currentMoveIndex, setCurrentMoveIndex] = useState(0);
+  // The next move being pointed at. It carries its page's FEN because following
+  // the link unmounts the row without a mouseleave to clear it.
+  const [previewMove, setPreviewMove] = useState<{ fen: string; san: string } | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadFailure, setLoadFailure] = useState<'not-found' | 'failed' | null>(null);
   const [popularityStats, setPopularityStats] = useState<PopularityStats | null>(null);
@@ -987,6 +991,19 @@ const OpeningDetailPage: React.FC = () => {
     prevFenRef.current = fen;
   }, [fen, practiceMode, exitPractice]);
 
+  // Next moves are played from the line's last position, so that is what the
+  // board shows under the arrow, wherever the reader had stepped back to.
+  const preview = useMemo(() => {
+    if (!previewMove || previewMove.fen !== opening?.fen) return null;
+    const position = gameHistory[gameHistory.length - 1];
+    const squares = position && moveSquares(position, previewMove.san);
+    if (!squares) return null;
+    return {
+      position,
+      arrows: [{ startSquare: squares.from, endSquare: squares.to, color: annotationColour() }],
+    };
+  }, [previewMove, opening, gameHistory]);
+
   // Our own middleware's escaped HTML, from this same response.
   const prerendered = prerender && <div dangerouslySetInnerHTML={{ __html: prerender }} />;
 
@@ -1250,7 +1267,10 @@ const OpeningDetailPage: React.FC = () => {
               >
                 <Chessboard
                   options={{
-                    position: practiceMode ? practiceGame?.fen() : game.fen(),
+                    position: practiceMode
+                      ? practiceGame?.fen()
+                      : (preview?.position ?? game.fen()),
+                    arrows: practiceMode ? [] : (preview?.arrows ?? []),
                     boardOrientation: practiceMode ? practiceColor : studySide,
                     allowDragging: practiceMode && isUserTurn() && !isComplete,
                     dragActivationDistance: 5, // Lower threshold - library v5.2.2+ properly handles tap vs drag on mobile
@@ -1736,6 +1756,9 @@ const OpeningDetailPage: React.FC = () => {
                   parentExplorer={parentExplorer}
                   treeData={treeData}
                   treeLoading={treeLoading}
+                  onPreviewMove={(san) =>
+                    setPreviewMove(san === null ? null : { fen: opening.fen, san })
+                  }
                 />
 
                 <MasterGamesCard fen={opening.fen} />

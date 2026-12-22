@@ -33,6 +33,7 @@ interface ExplorerCardProps {
   parentExplorer: ExplorerResult | null;
   treeData: TreeContext | null;
   treeLoading: boolean;
+  onPreviewMove?: (san: string | null) => void;
 }
 
 export const ExplorerCard: React.FC<ExplorerCardProps> = ({
@@ -44,6 +45,7 @@ export const ExplorerCard: React.FC<ExplorerCardProps> = ({
   parentExplorer,
   treeData,
   treeLoading,
+  onPreviewMove,
 }) => {
   const live = Boolean(band) && !explorer.failed;
   const hasStats = Boolean(popularityStats?.games_analyzed) || Boolean(band);
@@ -84,6 +86,7 @@ export const ExplorerCard: React.FC<ExplorerCardProps> = ({
             parentExplorer={parentExplorer}
             band={band}
             live={live && explorer.result !== null}
+            onPreviewMove={onPreviewMove}
           />
         </div>
       )}

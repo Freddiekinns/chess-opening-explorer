@@ -39,6 +39,8 @@ interface OpeningNavigatorProps {
   band?: BandId | null;
   /** True when live explorer data drives the rows — gates the level echo. */
   live?: boolean;
+  /** The next move being pointed at (hover or keyboard focus), null on leaving it. */
+  onPreviewMove?: (san: string | null) => void;
 }
 
 function statsTitle(row: MergedMoveRow): string | undefined {
@@ -58,6 +60,7 @@ interface MoveRowsProps {
   /** True when explorer data drives this list — retires the orange popularity bar. */
   hasStats: boolean;
   alternatives?: boolean;
+  onPreview?: (san: string | null) => void;
 }
 
 /* The two figures on each row are coloured, not named, and their meaning
@@ -83,6 +86,7 @@ const MoveRows: React.FC<MoveRowsProps> = ({
   countLabel,
   hasStats,
   alternatives,
+  onPreview,
 }) => (
   <div className={styles.rows}>
     {rows.map((row, i) => {
@@ -145,6 +149,8 @@ const MoveRows: React.FC<MoveRowsProps> = ({
             className={`${styles.contRow} ${styles.offBookRow}`}
             style={{ animationDelay: `${i * 30}ms` }}
             title={statsTitle(row)}
+            onMouseEnter={() => onPreview?.(row.san)}
+            onMouseLeave={() => onPreview?.(null)}
           >
             {inner}
           </div>
@@ -157,6 +163,10 @@ const MoveRows: React.FC<MoveRowsProps> = ({
           to={`/opening/${encodeURIComponent(row.fen)}`}
           state={EXPLORER_STEP}
           onClick={() => trackEvent('opening_nav', { via: 'explorer' })}
+          onMouseEnter={() => onPreview?.(row.san)}
+          onMouseLeave={() => onPreview?.(null)}
+          onFocus={() => onPreview?.(row.san)}
+          onBlur={() => onPreview?.(null)}
           className={`${styles.contRow} ${alternatives ? styles.altRow : ''}`}
           style={{ animationDelay: `${i * 30}ms` }}
           title={statsTitle(row)}
@@ -184,6 +194,7 @@ export const OpeningNavigator: React.FC<OpeningNavigatorProps> = ({
   parentExplorer = null,
   band = null,
   live = false,
+  onPreviewMove,
 }) => {
   const [continuationsExpanded, setContinuationsExpanded] = useState(false);
   const [alternativesExpanded, setAlternativesExpanded] = useState(false);
@@ -332,6 +343,7 @@ export const OpeningNavigator: React.FC<OpeningNavigatorProps> = ({
                 maxCount={maxCount}
                 countLabel={countLabel}
                 hasStats={childRows.some((row) => row.stats !== null)}
+                onPreview={onPreviewMove}
               />
               {canCollapse && (
                 <button

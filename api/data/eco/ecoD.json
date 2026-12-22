@@ -14279,7 +14279,7 @@
     "moves": "1. d4 Nf6 2. Nf3 e6 3. e3 c5 4. Bd3 d5 5. b3 Nc6 6. O-O Be7 7. Bb2 O-O",
     "name": "Rubinstein Opening: Classical Defense",
     "analysis_json": {
-      "description": "The Rubinstein Opening is a solid and highly strategic system against the Queen's Pawn Game, characterized by its flexible and classical development. Both sides build a robust pawn center and complete their development before committing to a specific plan, leading to a rich, maneuvering middlegame. This opening is ideal for patient, strategic players who excel at understanding pawn structures, long-term planning, and accumulating small advantages rather than seeking immediate tactical complications.",
+      "description": "The Rubinstein Opening is a solid system for White in the Queen's Pawn Game. With Bd3, b3 and Bb2 White points both bishops towards the kingside before deciding what to do in the centre. Black develops classically and has a sound position with ...c5 and ...d5. It suits players who like a familiar set-up with clear attacking ideas rather than long forcing theory.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -14321,9 +14321,9 @@
       ],
       "common_plans": [
         "White: Prepare and execute the e3-e4 pawn break to gain central space and activate the light-squared bishop.",
-        "Black: Exchange on d4 (...cxd4) to open the c-file and create either an IQP or Hanging Pawns structure, which dictates the middlegame plan.",
+        "Black: Trade with ...cxd4 to half-open the c-file, then develop the c8-bishop and bring a rook to c8 to press on c2. The jump ...Nb4 can bother the d3-bishop if White has not ruled it out with the a-pawn.",
         "Black: Initiate a minority attack with ...a6 and ...b5-b4 to create weaknesses in White's queenside pawn structure.",
-        "White: Maneuver pieces to control key squares (like e4 and c4) and slowly build pressure on Black's position, often using the long diagonal."
+        "White: Put a knight on e5 and support it with f4. Together with the d3-bishop, it builds an attack on the black king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:16:52.526Z"
@@ -26606,7 +26606,7 @@
     "name": "Slav: 4.e3 Bf5 5.Qb3",
     "scid": "D12b",
     "analysis_json": {
-      "description": "This line represents one of the most critical tests of the Slav Defense. White's 5.Qb3 immediately challenges Black's setup by attacking the b7 pawn, forcing a concrete and often sharp response. The character of the game revolves around White's queenside pressure versus Black's attempt to consolidate and utilize the active light-squared bishop. This opening is ideal for players who enjoy theoretical debates and can navigate complex positions where a single tempo can be decisive.",
+      "description": "This line represents one of the most critical tests of the Slav Defence. White's 5.Qb3 immediately challenges Black's setup by attacking the b7 pawn, forcing a concrete and often sharp response. The character of the game revolves around White's queenside pressure versus Black's attempt to consolidate and use the active light-squared bishop. This opening is ideal for players who enjoy theoretical debates and can navigate complex positions where a single tempo can be decisive.",
       "style_tags": [
         "Strategic",
         "Tactical",
@@ -26646,8 +26646,8 @@
         "Activity of Black's Light-Squared Bishop"
       ],
       "common_plans": [
-        "White: Maintain pressure on the b-pawn with Nc3 and Rb1, control the center, and try to exchange or neutralize Black's active Bf5 bishop.",
-        "Black: Resolve the b7-pawn issue (via ...Qb6, ...Qc7, or ...b6), complete development with ...e6 and ...Nbd7, and seek counterplay in the center or on the queenside."
+        "White: Keep the queen's pressure on b7 and develop with Nc3. Then Nh4 chases the f5-bishop and can win the bishop pair.",
+        "Black: Cover the b7-pawn with ...Qb6 or ...Qc7, then complete development with ...e6 and ...Nbd7 and look for a later ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:53:30.119Z"

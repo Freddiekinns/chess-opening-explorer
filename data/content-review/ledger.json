@@ -68,16 +68,18 @@
     "pass": "sourced"
   },
   "rnbqkbnr/pppp1ppp/8/8/3pP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3": {
-    "reviewedAt": "2026-10-11",
-    "verdict": "ok",
-    "contentHash": "78e4bdb11c1cf2bf",
-    "notes": "Style brief audit (center-game-accepted, researched 2026-10-03): 7 claims, 0 wrong, 0 unverifiable."
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "4049954c380e660e",
+    "notes": "Plan 2 gave ...Bc5, which loses the bishop to the queen on e3; sources give ...Bb4 or ...Be7. Plan 1: White castles queenside, and the d-file is half-open, not open. Sources: https://en.wikipedia.org/wiki/Center_Game https://en.wikipedia.org/wiki/Danish_Gambit https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._d4/2...exd4",
+    "pass": "sourced"
   },
   "rnbqkbnr/pppp1ppp/8/4p3/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2": {
-    "reviewedAt": "2026-10-11",
-    "verdict": "ok",
-    "contentHash": "6a76563da8e484c9",
-    "notes": "Style brief audit (center-game, researched 2026-10-03): 7 claims, 0 wrong, 0 unverifiable."
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "0c559cc3fc64e329",
+    "notes": "Plan 1 gave Nf3 and Bc4; the main line develops with Nc3 and Bd2 and castles long. Sources: https://en.wikipedia.org/wiki/Center_Game https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._d4",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppppp1pp/8/5p2/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2": {
     "reviewedAt": "2026-10-11",
@@ -123,10 +125,11 @@
     "pass": "sourced"
   },
   "rnbqkbnr/pppp1ppp/8/4p3/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-12-22",
     "verdict": "fixed",
-    "contentHash": "cfd06c97ff2e2a3f",
-    "notes": "Style brief audit (englund-gambit, researched 2026-10-03): 8 claims, 1 wrong and fixed in #171, 1 unverifiable."
+    "contentHash": "0f173a70cdae203e",
+    "notes": "Plan 2 gave Nf3, e4, Be2 and an extra pawn to convert; in the main line White returns the pawn for a lead in development. Plan 3 (stopping White castling) had no source; replaced with the main-line trap. Sources: https://en.wikipedia.org/wiki/Englund_Gambit https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...e5",
+    "pass": "sourced"
   },
   "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 5 4": {
     "reviewedAt": "2026-10-11",
@@ -135,10 +138,11 @@
     "notes": "Style brief audit (four-knights-game-italian-variation, researched 2026-10-03): 8 claims, 2 wrong and fixed in #171, 0 unverifiable."
   },
   "r1bqkb1r/pppp1ppp/2n2n2/4p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 4 4": {
-    "reviewedAt": "2026-10-11",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "32319de1d46e6e3b",
-    "notes": "Style brief audit (four-knights-game, researched 2026-10-03): 7 claims, 1 wrong and fixed in #171, 1 unverifiable."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Four_Knights_Game",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3": {
     "reviewedAt": "2026-10-11",
@@ -153,10 +157,11 @@
     "notes": "Style brief audit (french-defense-exchange-variation, researched 2026-10-03): 8 claims, 1 wrong and fixed in #171, 0 unverifiable."
   },
   "rnbqkbnr/pppp1ppp/4p3/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2": {
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-22",
     "verdict": "fixed",
-    "contentHash": "212b2c319762eb2e",
-    "notes": "Plan 1 named exd5 before ...d5; plan 4 called queenside expansion a minority attack. Rewrote plans 1 and 4; British spelling in the overview."
+    "contentHash": "258095479452fc69",
+    "notes": "Plan 3 had Black aiming for symmetry, which only White can choose (by exchanging on d5); the second main option, ...c5, was missing. Plan 2 left d3 out of the King's Indian Attack. Sources: https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e6/2._Nf3 https://en.wikipedia.org/wiki/King's_Indian_Attack",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPPN1PPP/R1BQKBNR b KQkq - 1 3": {
     "reviewedAt": "2026-10-11",
@@ -172,10 +177,11 @@
     "pass": "sourced"
   },
   "rnbqkbnr/pppppppp/8/8/8/6P1/PPPPPP1P/RNBQKBNR b KQkq - 0 1": {
-    "reviewedAt": "2026-10-11",
-    "verdict": "ok",
-    "contentHash": "261a9b27d7debc19",
-    "notes": "Style brief audit (hungarian-opening, researched 2026-10-03): 8 claims, 0 wrong, 1 unverifiable."
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "322755093619d345",
+    "notes": "Plan 4 said ...c5 challenges the g2-bishop; it does not touch the long diagonal. Replaced with the ...d5, ...c6 and ...Bg4 set-up of the sample line. Sources: https://en.wikipedia.org/wiki/King's_Fianchetto_Opening https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._g3",
+    "pass": "sourced"
   },
   "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 3": {
     "reviewedAt": "2026-10-11",
@@ -196,16 +202,18 @@
     "notes": "Style brief audit (italian-game-giuoco-pianissimo, researched 2026-10-03): 8 claims, 0 wrong, 1 unverifiable."
   },
   "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4": {
-    "reviewedAt": "2026-10-11",
-    "verdict": "ok",
-    "contentHash": "8e398b5ed52e3415",
-    "notes": "Style brief audit (italian-game-giuoco-piano, researched 2026-10-03): 8 claims, 0 wrong, 1 unverifiable."
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "eb9393a10e862ceb",
+    "notes": "Plan 4 had Black gaining queenside space with ...a6 and ...b5; the source gives that space to White (b4 and a4). Sources: https://en.wikipedia.org/wiki/Giuoco_Piano https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bc4/3...Bc5",
+    "pass": "sourced"
   },
   "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4": {
-    "reviewedAt": "2026-11-22",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "eb601a00206ab2aa",
-    "notes": "Plan 2 named Ng5 in a Black plan; rewritten as 4.Ng5 d5 5.exd5 Na5. British spelling."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Two_Knights_Defense",
+    "pass": "sourced"
   },
   "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3": {
     "reviewedAt": "2026-12-22",
@@ -215,10 +223,11 @@
     "pass": "sourced"
   },
   "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq - 0 2": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "3d21b8c4c04bd80a",
-    "notes": "Style brief audit (kings-gambit, researched 2026-10-03): 6 claims, 0 wrong, 0 unverifiable."
+    "notes": "Sources: https://en.wikipedia.org/wiki/King's_Gambit",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp1pppp/8/3p4/8/5NP1/PPPPPP1P/RNBQKB1R b KQkq - 0 2": {
     "reviewedAt": "2026-10-11",
@@ -257,10 +266,11 @@
     "notes": "Plans claimed Black's reversed King's Indian set-up gains a move in hand (White has the extra tempo), called a d3 set-up a Colle and proposed an f4-f5 storm in the KIA. Rewritten."
   },
   "rnbqkbnr/pppppp1p/6p1/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2": {
-    "reviewedAt": "2026-10-11",
-    "verdict": "ok",
-    "contentHash": "aa089575cbca3b1d",
-    "notes": "Style brief audit (modern-defense, researched 2026-10-03): 7 claims, 0 wrong, 2 unverifiable."
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "b3451d52d72ca2d6",
+    "notes": "Plan 3 had Black \"directly challenge White's king\", which no source supports; the target is the pawn centre. Sources: https://en.wikipedia.org/wiki/Modern_Defense https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...g6",
+    "pass": "sourced"
   },
   "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N1P3/PP3PPP/R1BQKBNR b KQkq - 0 4": {
     "reviewedAt": "2026-10-11",
@@ -299,10 +309,11 @@
     "notes": "Plan 1 castled without ...Nf6; plan 4 developed Be2 with the e-pawn on e2. Rewrote plans 1 and 4; British spelling."
   },
   "rnbqkbnr/p1pppppp/1p6/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2": {
-    "reviewedAt": "2026-10-11",
-    "verdict": "ok",
-    "contentHash": "8c8a154dcdd16058",
-    "notes": "Style brief audit (owen-defense, researched 2026-10-03): 8 claims, 0 wrong, 2 unverifiable."
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "1cfb52a47cf05d66",
+    "notes": "Plan 1 gave only ...e6 and ...d5; the main break is ...c5. Sources: https://en.wikipedia.org/wiki/Owen's_Defence https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...b6",
+    "pass": "sourced"
   },
   "r1bqkb1r/pppp1ppp/2n2n2/4N3/4P3/8/PPPP1PPP/RNBQKB1R w KQkq - 1 4": {
     "reviewedAt": "2026-10-11",
@@ -311,10 +322,11 @@
     "notes": "Style brief audit (petrovs-defense-stafford-gambit, researched 2026-10-03): 7 claims, 0 wrong, 0 unverifiable."
   },
   "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "26043e4e4d1c2fd1",
-    "notes": "Style brief audit (petrovs-defense, researched 2026-10-03): 9 claims, 0 wrong, 1 unverifiable."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Petrov's_Defence",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp2ppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4": {
     "reviewedAt": "2026-10-11",
@@ -323,16 +335,18 @@
     "notes": "Style brief audit (philidor-defense-exchange-variation, researched 2026-10-03): 8 claims, 0 wrong, 3 unverifiable."
   },
   "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3": {
-    "reviewedAt": "2026-11-22",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "619a8ef857ee4b6f",
-    "notes": "Plan 2 had ...exd4 before White has played d4; rewrote it around the Hanham set-up and later freeing breaks. British spelling in the overview and plan 1."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Philidor_Defence",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp1pppp/3p4/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "fa21016b474bf0ea",
-    "notes": "Style brief audit (pirc-defense, researched 2026-10-03): 8 claims, 0 wrong, 0 unverifiable."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Pirc_Defence",
+    "pass": "sourced"
   },
   "rnbqkbnr/pppppppp/8/8/1P6/8/P1PPPPPP/RNBQKBNR b KQkq - 0 1": {
     "reviewedAt": "2026-10-11",
@@ -383,16 +397,18 @@
     "notes": "Style brief audit (queens-gambit-declined-three-knights-variation, researched 2026-10-03): 9 claims, 0 wrong, 1 unverifiable."
   },
   "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3": {
-    "reviewedAt": "2026-11-23",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "bafd42aa77ac22e5",
-    "notes": "Plan 1 ran a minority attack before any Carlsbad exchange; plan 3 played ...Ne4 with no knight on f6 and offered ...Bb4 as a fix for the light-squared bishop. Rewrote both; British spelling."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Queen's_Gambit_Declined",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp1pppp/8/3p4/3P4/2N5/PPP1PPPP/R1BQKBNR b KQkq - 1 2": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "0e16567a7d5865c7",
-    "notes": "Style brief audit (queens-pawn-game-chigorin-variation, researched 2026-10-03): 8 claims, 0 wrong, 1 unverifiable."
+    "notes": "Sources: https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...d5/2._Nc3 https://en.wikipedia.org/wiki/Richter–Veresov_Attack",
+    "pass": "sourced"
   },
   "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/4PN2/PPP2PPP/RNBQKB1R b KQkq - 0 3": {
     "reviewedAt": "2026-10-11",
@@ -449,10 +465,11 @@
     "notes": "Plan 4 had Black take on d4 before White has a d-pawn there; reworded. British spelling."
   },
   "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-12-22",
     "verdict": "fixed",
-    "contentHash": "e008fd0160881e22",
-    "notes": "Style brief audit (ruy-lopez, researched 2026-10-03): 7 claims, 1 wrong and fixed in #171, 1 unverifiable."
+    "contentHash": "b962d372848037ba",
+    "notes": "Plan 2 relieved a pin that does not exist (the d7-pawn shields the king); plan 3 had an h-pawn attack, but h3 is played to stop ...Bg4. Sources: https://en.wikipedia.org/wiki/Ruy_Lopez https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...Nc6/3._Bb5",
+    "pass": "sourced"
   },
   "rnb1kbnr/ppp1pppp/8/q7/8/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 4": {
     "reviewedAt": "2026-10-11",
@@ -461,10 +478,11 @@
     "notes": "Style brief audit (scandinavian-defense-main-line, researched 2026-10-03): 9 claims, 0 wrong, 4 unverifiable."
   },
   "rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3": {
-    "reviewedAt": "2026-11-15",
+    "reviewedAt": "2026-12-22",
     "verdict": "fixed",
-    "contentHash": "30db582314b090d9",
-    "notes": "Plan 2 wrote the bishop's squares ambiguously (Bf5/g4). Reworded plan 2; British spelling."
+    "contentHash": "887379e42a9afd4c",
+    "notes": "Plan 3 told Black to castle queenside; sources give both sides as options. Sources: https://en.wikipedia.org/wiki/Scandinavian_Defense https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...d5/2._exd5/2...Qxd5",
+    "pass": "sourced"
   },
   "rnbqkb1r/ppp1pppp/5n2/3P4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 1 3": {
     "reviewedAt": "2026-10-11",
@@ -486,10 +504,11 @@
     "pass": "sourced"
   },
   "r1bqkbnr/pppp1ppp/2n5/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-12-22",
     "verdict": "fixed",
-    "contentHash": "2daf5c991570898e",
-    "notes": "Style brief audit (scotch-game, researched 2026-10-03): 10 claims, 1 wrong and fixed in #171, 1 unverifiable."
+    "contentHash": "8edf016f108e4709",
+    "notes": "Plan 1 called the d-file open; Black still has the d7-pawn, so it is half-open. Sources: https://en.wikipedia.org/wiki/Scotch_Game",
+    "pass": "sourced"
   },
   "r1bqkbnr/pp1ppp1p/2n3p1/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 0 5": {
     "reviewedAt": "2026-11-16",
@@ -534,10 +553,11 @@
     "notes": "Style brief audit (sicilian-defense-mcdonnell-attack, researched 2026-10-03): 9 claims, 0 wrong, 1 unverifiable."
   },
   "rnbqkbnr/pp2pppp/3p4/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3": {
-    "reviewedAt": "2026-11-16",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "b10cbe6a9ce22234",
-    "notes": "Plan 1 pushed f4-f5 with the f3-knight blocking the f-pawn. Rewrote plan 1; British spelling in plan 3."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Sicilian_Defence",
+    "pass": "sourced"
   },
   "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6": {
     "reviewedAt": "2026-10-11",
@@ -546,10 +566,11 @@
     "notes": "Style brief audit (sicilian-defense-najdorf-variation, researched 2026-10-03): 8 claims, 1 wrong and fixed in #171, 0 unverifiable."
   },
   "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3": {
-    "reviewedAt": "2026-10-11",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "b93949fb76cd8086",
-    "notes": "Style brief audit (sicilian-defense-old-sicilian, researched 2026-10-03): 7 claims, 1 wrong and fixed in #171, 4 unverifiable."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Sicilian_Defence",
+    "pass": "sourced"
   },
   "r1bqkbnr/pp1ppppp/2n5/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3": {
     "reviewedAt": "2026-11-16",
@@ -595,10 +616,11 @@
     "notes": "Style brief audit (slav-defense, researched 2026-10-03): 8 claims, 2 wrong and fixed in #171, 0 unverifiable."
   },
   "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 3 3": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "250f1915e81aff05",
-    "notes": "Style brief audit (three-knights-opening, researched 2026-10-03): 7 claims, 0 wrong, 1 unverifiable."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Three_Knights_Game https://en.wikipedia.org/wiki/Four_Knights_Game",
+    "pass": "sourced"
   },
   "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq - 1 1": {
     "reviewedAt": "2026-10-11",
@@ -607,10 +629,11 @@
     "notes": "Style brief audit (van-geet-opening, researched 2026-10-03): 7 claims, 0 wrong, 1 unverifiable."
   },
   "rnbqkbnr/pppppppp/8/8/8/4P3/PPPP1PPP/RNBQKBNR b KQkq - 0 1": {
-    "reviewedAt": "2026-10-11",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "53cdffbac77e8b2d",
-    "notes": "Style brief audit (vant-kruijs-opening, researched 2026-10-03): 7 claims, 0 wrong, 2 unverifiable."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Van_'t_Kruijs_Opening https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e3",
+    "pass": "sourced"
   },
   "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3": {
     "reviewedAt": "2026-11-16",
@@ -625,10 +648,11 @@
     "notes": "Style brief audit (vienna-game-vienna-gambit, researched 2026-10-03): 7 claims, 0 wrong, 1 unverifiable."
   },
   "rnbqkbnr/pppp1ppp/8/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2": {
-    "reviewedAt": "2026-11-16",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "8bebae6e9da04fa3",
-    "notes": "Plan 4 named an early f4 in a Black plan. Reworded; British spelling in plan 2."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Vienna_Game",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp1pppp/8/3p4/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2": {
     "reviewedAt": "2026-10-11",
@@ -13875,16 +13899,18 @@
     "notes": "Overview said White sacrifices a pawn, though 7.fxe4 has just won it back and the gambit comes after 7...Nxc3 8.bxc3 Bxe4; plan 1 called the f-file open; plan 2 had a rook lift Rf3-h3 with White uncastled. Rewrote the overview and plans 1-3. British spelling."
   },
   "rnbqkbnr/ppp1pppp/8/3p4/3P4/4P3/PPP2PPP/RNBQKBNR b KQkq - 0 2": {
-    "reviewedAt": "2026-11-23",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "896cca829edc34c1",
-    "notes": "Plan 2 played Ne5 with the knight still on g1. Rewrote it as Nf3-e5 with f4 and Bd3. British spelling."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Colle_System https://en.wikipedia.org/wiki/Queen's_Pawn_Game",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp1pppp/8/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR b KQkq - 1 2": {
-    "reviewedAt": "2026-11-23",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "ddc41567954c6c57",
-    "notes": "Overview called the f4-bishop light-squared; plan 1 used a c3-d4-e3 route; plan 2 gave ...Nh5 with the knight on g8. Rewrote the overview and both plans. British spelling."
+    "notes": "Sources: https://en.wikipedia.org/wiki/London_System https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...d5/2._Bf4",
+    "pass": "sourced"
   },
   "rn1qkbnr/ppp1pppp/8/3p1b2/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq - 2 3": {
     "reviewedAt": "2026-11-23",
@@ -21166,16 +21192,18 @@
     "notes": "Plan 2 is correct (the d3-pawn covers c2 and e2); added to plan-fix-skips, parser cannot read squares a pawn covers. Spelling only (centre)."
   },
   "rnbqkbnr/ppp1pppp/8/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2": {
-    "reviewedAt": "2026-12-02",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "450aaea1838a2df4",
-    "notes": ""
+    "notes": "Sources: https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...d5/2._Nf3 https://en.wikipedia.org/wiki/Colle_System https://en.wikipedia.org/wiki/Queen's_Pawn_Game",
+    "pass": "sourced"
   },
   "rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2": {
-    "reviewedAt": "2026-12-02",
+    "reviewedAt": "2026-12-22",
     "verdict": "fixed",
-    "contentHash": "73ca08ca9f69e2c6",
-    "notes": "Plan 3 called ...b5-b4 a minority attack; queenside pawns are three against three."
+    "contentHash": "ec9dfbaf5ce091d4",
+    "notes": "Plan 3 gave a ...b5-b4 storm that no source supports; replaced with the sourced Classical plan of a timely ...c5. Sources: https://en.wikipedia.org/wiki/Caro–Kann_Defence https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...c6/2._d4",
+    "pass": "sourced"
   },
   "rnbqkbnr/pp2pppp/8/2ppP3/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 0 4": {
     "reviewedAt": "2026-12-02",
@@ -21268,10 +21296,11 @@
     "notes": "Whole page misread: after 3...Nc6 White mates with 4.Qxf7# (checked with chess.js), but the text had Black calmly defending."
   },
   "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3": {
-    "reviewedAt": "2026-12-02",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "8821a806be9843ce",
-    "notes": ""
+    "notes": "Sources: https://en.wikipedia.org/wiki/Caro–Kann_Defence https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...c6/2._d4/2...d5",
+    "pass": "sourced"
   },
   "rnbqkbnr/pp1ppppp/2p5/8/2P1P3/8/PP1P1PPP/RNBQKBNR b KQkq - 0 2": {
     "reviewedAt": "2026-12-02",
@@ -21371,10 +21400,11 @@
     "pass": "sourced"
   },
   "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "1738599ea2ca437e",
-    "notes": "Spelling only (Defence, centre)."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Indian_Defence",
+    "pass": "sourced"
   },
   "r1bqkb1r/pppp1ppp/2n5/8/2Bpn3/2N2N2/PPP2PPP/R1BQ1RK1 b kq - 1 6": {
     "reviewedAt": "2026-12-06",
@@ -21605,10 +21635,11 @@
     "notes": "Spelling only (centre, utilise, favourable)."
   },
   "r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4": {
-    "reviewedAt": "2026-12-06",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "e9aea08c9b451897",
-    "notes": "Plan 1 missed the main move 4.Nxd4 and had White supporting e4 with Be3 and c3; now 4.Nxd4, Nc3, Be3 or Bc4 and the half-open d-file. British spellings."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Scotch_Game",
+    "pass": "sourced"
   },
   "r1bqk1nr/pppp1ppp/2n5/2b5/2BpP3/5N2/PPP2PPP/RNBQK2R w KQkq - 2 5": {
     "reviewedAt": "2026-12-06",
@@ -21703,58 +21734,67 @@
     "pass": "sourced"
   },
   "rnbqkbnr/ppp1pppp/8/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 0 2": {
-    "reviewedAt": "2026-12-06",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "4253f9cddc1dbd42",
-    "notes": "Plan 1 labelled e3 and Bd3 as the London and g3/Bg2 with d4 as a King's Indian Attack; now Colle (e3, Bd3), London (Bf4, e3) and a Catalan-style g3/Bg2. British spellings."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Zukertort_Opening https://en.wikipedia.org/wiki/Queen's_Pawn_Game https://en.wikipedia.org/wiki/Colle_System",
+    "pass": "sourced"
   },
   "rnbqkbnr/pppp1ppp/4p3/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "be35fa527f5b5d5a",
-    "notes": "Spelling only (Defence, outmanoeuvre)."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Franco-Indian_Defence https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...e6",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "29fdcedffd6909c1",
-    "notes": "Spelling only (Defence, centre)."
+    "notes": "Sources: https://en.wikipedia.org/wiki/French_Defence",
+    "pass": "sourced"
   },
   "rnb1kbnr/ppp1pppp/8/3q4/8/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 3": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-22",
     "verdict": "fixed",
-    "contentHash": "b1786131767ce4a9",
-    "notes": "0-0 written for O-O; British spellings."
+    "contentHash": "cdd5ad39b4251fd1",
+    "notes": "Plan 2 said Black often fianchettoes with ...g6, a sideline (4...g6 is \"under a cloud\"); the usual set-up is ...Bf5 or ...Bg4 with ...e6. Sources: https://en.wikipedia.org/wiki/Scandinavian_Defense https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...d5/2._exd5/2...Qxd5/3._Nc3",
+    "pass": "sourced"
   },
   "rnbqkbnr/pppp1ppp/8/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 0 2": {
-    "reviewedAt": "2026-12-06",
-    "verdict": "fixed",
+    "reviewedAt": "2026-12-22",
+    "verdict": "ok",
     "contentHash": "6624245011cb8ddb",
-    "notes": "Plan 2 had White castling queenside to attack on the kingside; now 3.f4 (Vienna Gambit) or g3 and Bg2 against 2...Nf6. British spelling (analysed)."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Vienna_Game",
+    "pass": "sourced"
   },
   "rnbqkbnr/pp1ppppp/2p5/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "f7e43470caffbd60",
-    "notes": "Spelling only (centre, neutralise)."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Caro–Kann_Defence https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...c6/2._Nf3",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp1pppp/3p4/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "6851e8d09adcf357",
-    "notes": "Spelling only (Defence, centre)."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Pirc_Defence",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp2ppp/3p4/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 3": {
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-22",
     "verdict": "ok",
     "contentHash": "97ddf92dbce020f7",
-    "notes": "Spelling only (Defence, favourable, neutralise)."
+    "notes": "Sources: https://en.wikipedia.org/wiki/Philidor_Defence https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nf3/2...d6/3._Bc4",
+    "pass": "sourced"
   },
   "rnbqkbnr/ppp1pppp/8/3p4/8/5N2/PPPPPPPP/RNBQKB1R w KQkq - 0 2": {
-    "reviewedAt": "2026-12-06",
-    "verdict": "ok",
-    "contentHash": "192ef1c6bf1f5dd8",
-    "notes": "Spelling only (manoeuvring, centre)."
+    "reviewedAt": "2026-12-22",
+    "verdict": "fixed",
+    "contentHash": "6a322ada58942e29",
+    "notes": "Description and plan 1 made b3 and Bb2 the usual plan; sources give the Réti (c4) and the King's Indian Attack (g3) as the main independent lines, with b3 as one more. Sources: https://en.wikipedia.org/wiki/Zukertort_Opening https://en.wikipedia.org/wiki/Réti_Opening",
+    "pass": "sourced"
   },
   "r1b1kbnr/pp1ppppp/1qn5/1Bp5/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4": {
     "reviewedAt": "2026-12-06",

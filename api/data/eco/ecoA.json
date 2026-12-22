@@ -3447,7 +3447,7 @@
         "For White: Complete the kingside fianchetto with Bg2, control the long diagonal, and often transpose into a King's Indian Attack setup (Nf3, d3, 0-0) to prepare a central e4-push.",
         "For Black: Seize central space with pawns like ...d5 and ...e5, develop pieces classically, and challenge White's control of the long diagonal.",
         "For White: Delaying commitment of central pawns to react to Black's setup, potentially playing c4 to enter an English Opening or d4 to enter a Catalan.",
-        "For Black: Develop the queenside and challenge White's g2-bishop by preparing a ...c5 pawn break."
+        "For Black: Blunt the g2-bishop with pawns on d5 and c6, then develop with ...Nf6, ...Bg4 and ...Nbd7."
       ],
       "books": [
         {
@@ -24754,7 +24754,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Zukertort Opening is a highly flexible and strategic system that avoids immediate confrontation in the centre. By developing the knight first, White maintains maximum flexibility, often planning to fianchetto the queen's bishop (b3, Bb2) to exert long-range pressure. This opening is perfect for patient, strategic players who enjoy manoeuvring, understanding subtle positional nuances, and are comfortable transposing into a variety of different middlegame structures.",
+      "description": "The Zukertort Opening is a highly flexible and strategic system that avoids immediate confrontation in the centre. By developing the knight first, White maintains maximum flexibility, choosing between the Réti (c4), a King's Indian Attack (g3 and Bg2), a queenside fianchetto (b3 and Bb2) and a return to queen's pawn openings with d4. This opening is perfect for patient, strategic players who enjoy manoeuvring, understanding subtle positional nuances, and are comfortable transposing into a variety of different middlegame structures.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -24796,7 +24796,7 @@
         "Delayed Central Commitment"
       ],
       "common_plans": [
-        "White: Fianchetto the queen's bishop via b3 and Bb2 to control the long diagonal and pressure Black's centre.",
+        "White: Fianchetto a bishop to pressure the centre from the wing, with g3 and Bg2 (King's Indian Attack or Réti) or b3 and Bb2 (Nimzowitsch-Larsen).",
         "White: Maintain flexibility, often transposing into a Queen's Gambit, Catalan, or Réti setup depending on Black's moves.",
         "Black: Solidify the centre with pawns on d5 and often c5, developing pieces to challenge White's hypermodern setup.",
         "Black: Develop pieces harmoniously and seek to either neutralise White's long-range bishop or launch a queenside counter-attack."
@@ -73887,8 +73887,8 @@
       ],
       "common_plans": [
         "For Black, the plan is to sacrifice the e-pawn to accelerate development with ...Nc6 and ...Qe7, then hit the b2-pawn with ...Qb4+, setting traps and creating immediate threats against White's queenside.",
-        "For White, the primary plan is to accept the gambit, develop safely and logically (e.g., Nf3, e4, Be2), neutralize Black's early threats, and consolidate the extra pawn to convert the material advantage in the middlegame or endgame.",
-        "Black often aims to prevent White from castling safely and seeks to exploit any developmental delays to launch a decisive attack.",
+        "For White, the primary plan is to accept the gambit and develop quickly with Nf3, Bf4 and Nc3. In the main line White lets Black win the pawn back on b2 and relies on a lead in development.",
+        "Black hopes for the main-line trap: after 2.dxe5 Nc6 3.Nf3 Qe7 4.Bf4 Qb4+ 5.Bd2 Qxb2 6.Bc3 Bb4, Black is winning. White should play 6.Nc3 instead.",
         "White must focus on solidifying the center, completing development, and proving that Black's compensation for the pawn is insufficient."
       ],
       "version": "1.0",

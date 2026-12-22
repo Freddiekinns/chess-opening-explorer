@@ -111,10 +111,11 @@ page leaves the queue once sourced, and returns if its text changes or the
 review goes stale. `--top` is the scope, so finished pages are not replaced by
 rarer ones.
 
-Start from the style brief, which is already sourced. Fetch articles one at a
-time: Wikimedia's API answers 429 after a couple of dozen quick requests. The
-first batch's errors were mostly plans true of one variation and given for the
-whole opening (a minority attack in "many lines" of the Queen's Gambit).
+Start from the style brief, which is already sourced. Fetch articles in one
+request (`prop=revisions` takes up to 50 titles joined by `|`): Wikimedia's API
+answers 429 to a run of single requests. The first batch's errors were mostly
+plans true of one variation and given for the whole opening (a minority attack
+in "many lines" of the Queen's Gambit).
 
 ## Plan reference check
 
@@ -204,3 +205,4 @@ conflict. So:
 | 2026-11-02 | 2026-09-24  | 50    | 18    | 147 paths, 137 pages; 31 still due       |
 | 2026-12-02 | 2026-09-24  | 50    | 18    | 318 paths; 99 still due                  |
 | 2026-12-22 | sourced     | 20    | 7     | Top 20 by games; 180 of the top 200 left |
+| 2026-12-22 | sourced     | 40    | 14    | Next 40 by games; 140 left               |

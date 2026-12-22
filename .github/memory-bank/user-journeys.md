@@ -104,7 +104,9 @@ The dedicated learning environment for mastering a specific position.
 ### Navigation & Feedback
 
 - **Hierarchical "Teasers"**: Inline expandable explorer to see sub-variations
-  or navigate back to the Mainline.
+  or navigate back to the Mainline. On desktop, hovering or focusing a next move
+  draws it on the main board. Next moves sort by popularity (default) or either
+  side's win rate; moves under 100 games go last.
 - **External Deep Links**: Quick navigation to Lichess (Play/Analysis) or
   Chessable.
 - **Community Feedback**: Report errors in moves or AI content via the "Help

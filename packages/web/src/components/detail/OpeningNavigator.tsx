@@ -4,7 +4,9 @@ import { trackEvent } from '../../lib/analytics';
 import type { TreeContext } from '../../hooks/useOpeningTree';
 import type { ExplorerResult } from '../../lib/lichessExplorer';
 import { mergeExplorerMoves, type MergedMoveRow } from '../../lib/bookExplorerMerge';
-import { alternativesCaption, movesCaption } from '../../lib/explorerStats';
+import { alternativesCaption, movesCaption, movesScope } from '../../lib/explorerStats';
+import { canSortByWinRate, sortMoveRows, type MoveSort } from '../../lib/moveSort';
+import { MoveSortSelect } from './MoveSortSelect';
 import type { BandId } from '../../lib/lichessExplorer';
 import {
   alternativesToggleLabel,
@@ -39,6 +41,11 @@ interface OpeningNavigatorProps {
   band?: BandId | null;
   /** True when live explorer data drives the rows — gates the level echo. */
   live?: boolean;
+  /** The next move being pointed at (hover or keyboard focus), null on leaving it. */
+  onPreviewMove?: (san: string | null) => void;
+  /** How Next moves is ranked; the control shows only when a change can be reported. */
+  sort?: MoveSort;
+  onSortChange?: (sort: MoveSort) => void;
 }
 
 function statsTitle(row: MergedMoveRow): string | undefined {
@@ -58,6 +65,7 @@ interface MoveRowsProps {
   /** True when explorer data drives this list — retires the orange popularity bar. */
   hasStats: boolean;
   alternatives?: boolean;
+  onPreview?: (san: string | null) => void;
 }
 
 /* The two figures on each row are coloured, not named, and their meaning
@@ -83,6 +91,7 @@ const MoveRows: React.FC<MoveRowsProps> = ({
   countLabel,
   hasStats,
   alternatives,
+  onPreview,
 }) => (
   <div className={styles.rows}>
     {rows.map((row, i) => {
@@ -145,6 +154,8 @@ const MoveRows: React.FC<MoveRowsProps> = ({
             className={`${styles.contRow} ${styles.offBookRow}`}
             style={{ animationDelay: `${i * 30}ms` }}
             title={statsTitle(row)}
+            onMouseEnter={() => onPreview?.(row.san)}
+            onMouseLeave={() => onPreview?.(null)}
           >
             {inner}
           </div>
@@ -157,6 +168,10 @@ const MoveRows: React.FC<MoveRowsProps> = ({
           to={`/opening/${encodeURIComponent(row.fen)}`}
           state={EXPLORER_STEP}
           onClick={() => trackEvent('opening_nav', { via: 'explorer' })}
+          onMouseEnter={() => onPreview?.(row.san)}
+          onMouseLeave={() => onPreview?.(null)}
+          onFocus={() => onPreview?.(row.san)}
+          onBlur={() => onPreview?.(null)}
           className={`${styles.contRow} ${alternatives ? styles.altRow : ''}`}
           style={{ animationDelay: `${i * 30}ms` }}
           title={statsTitle(row)}
@@ -184,6 +199,9 @@ export const OpeningNavigator: React.FC<OpeningNavigatorProps> = ({
   parentExplorer = null,
   band = null,
   live = false,
+  onPreviewMove,
+  sort = 'popular',
+  onSortChange,
 }) => {
   const [continuationsExpanded, setContinuationsExpanded] = useState(false);
   const [alternativesExpanded, setAlternativesExpanded] = useState(false);
@@ -243,7 +261,7 @@ export const OpeningNavigator: React.FC<OpeningNavigatorProps> = ({
   const maxCount = Math.max(...allNodes.map(getCount), 1);
 
   // Merge live explorer data into the book lists (no-op passthrough without it)
-  const childRows = mergeExplorerMoves(
+  const popularChildRows = mergeExplorerMoves(
     sortedChildren.map((child) => ({
       san: stripMoveNumber(child.move),
       name: child.name,
@@ -253,6 +271,8 @@ export const OpeningNavigator: React.FC<OpeningNavigatorProps> = ({
     })),
     explorer?.moves ?? null
   );
+  const sortable = Boolean(onSortChange) && canSortByWinRate(popularChildRows);
+  const childRows = sortable ? sortMoveRows(popularChildRows, sort) : popularChildRows;
   const currentSan = stripMoveNumber(current.move || '');
   const siblingRows = mergeExplorerMoves(
     sortedSiblings.map((sibling) => ({
@@ -321,9 +341,12 @@ export const OpeningNavigator: React.FC<OpeningNavigatorProps> = ({
             <div
               className={`${styles.section} ${breadcrumbAncestors.length === 0 ? styles.sectionFirst : ''}`}
             >
-              <h3 className={styles.sectionLabel}>Next moves</h3>
+              <div className={styles.sectionHead}>
+                <h3 className={styles.sectionLabel}>Next moves</h3>
+                {sortable && onSortChange && <MoveSortSelect sort={sort} onChange={onSortChange} />}
+              </div>
               <div className={styles.sectionSublabel}>
-                <span>{movesCaption(band, live)}</span>
+                <span>{sortable ? movesScope(band, live) : movesCaption(band, live)}</span>
                 {keyOnNext && <RowKey />}
               </div>
               <MoveRows
@@ -332,6 +355,7 @@ export const OpeningNavigator: React.FC<OpeningNavigatorProps> = ({
                 maxCount={maxCount}
                 countLabel={countLabel}
                 hasStats={childRows.some((row) => row.stats !== null)}
+                onPreview={onPreviewMove}
               />
               {canCollapse && (
                 <button

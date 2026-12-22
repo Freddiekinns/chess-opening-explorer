@@ -2,6 +2,7 @@ import React, { useMemo } from 'react';
 import { Chessboard } from 'react-chessboard';
 import { positionCaption } from '../../lib/openingBook';
 import type { PlanReference } from '../../lib/planReferences';
+import { annotationColour } from '../../lib/boardArrows';
 import styles from './PlansDiagram.module.css';
 
 interface PlansDiagramProps {
@@ -24,17 +25,6 @@ interface PlansDiagramProps {
   /** The side at the bottom, following the main board's flip. */
   orientation?: 'white' | 'black';
   className?: string;
-}
-
-const ANNOTATION_FALLBACK = '#9bb26a';
-
-/** Arrows are SVG attributes, which can't read a CSS variable, so resolve it. */
-function annotationColour(): string {
-  if (typeof document === 'undefined') return ANNOTATION_FALLBACK;
-  const value = getComputedStyle(document.documentElement)
-    .getPropertyValue('--color-annotation')
-    .trim();
-  return value || ANNOTATION_FALLBACK;
 }
 
 /** The same colour, lighter, for the moves a reference follows. Half

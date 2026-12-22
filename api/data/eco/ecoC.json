@@ -68755,7 +68755,7 @@
       "icsbot": "Philidor Gambit "
     },
     "analysis_json": {
-      "description": "The Philidor Gambit is a rare and provocative line where Black immediately challenges White's central intentions. By playing 3...Bd7, Black prepares to sacrifice the e-pawn to displace the white king and gain developmental tempo, aiming for a dynamic and unbalanced middlegame. This opening is a risky, surprise weapon best suited for creative players who thrive on chaos and are comfortable playing with the initiative for material compensation.",
+      "description": "The Philidor Gambit is a rare and provocative line where Black immediately challenges White's central intentions. By playing 3...Bd7, Black leaves the e5-pawn to be won by 4.dxe5 dxe5 5.Nxe5, hoping that quick development makes up for it. The bishop on d7 blocks Black's own queen, so there is little concrete compensation. This opening is a risky, surprise weapon best suited for creative players who thrive on chaos and are comfortable playing with the initiative for material compensation.",
       "style_tags": [
         "Gambit",
         "Risky",
@@ -68798,9 +68798,9 @@
         "Gambit Play"
       ],
       "common_plans": [
-        "Black's Plan: After 4.dxe5 dxe5 5.Nxe5 Qxd1+ 6.Kxd1, Black plays ...Be6 to control d5, develops pieces quickly, and uses White's exposed king as a long-term target.",
-        "White's Plan: Accept the pawn and carefully consolidate the position, neutralizing Black's initiative and aiming to convert the material advantage in the endgame.",
-        "White's Alternative Plan: Decline the gambit with a move like 4.Nc3, treating the position as a standard Philidor where Black's bishop is awkwardly placed on d7, and build a stable central advantage."
+        "Black: If White wins the e5-pawn, play ...Qe7 to hit the e5-knight and eye the e4-pawn, because the natural ...Nf6 runs into a bishop on c4 with threats on f7. Then develop quickly.",
+        "White: Take the pawn with dxe5 and then Nxe5, which also eyes f7. Meet ...Nf6 with Bc4, but if a bishop on d6 attacks the knight, trade it for the d7-bishop. Then castle and aim to convert the extra pawn.",
+        "White: Alternatively, decline with Nc3 or Bc4 and keep the better centre, since the d7-bishop stands in the way of Black's queen and b8-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:12:44.275Z"
@@ -126065,7 +126065,7 @@
     "name": "Spanish: 5.O-O b5 6.Bb3 Bc5 7.Nxe5",
     "scid": "C78i",
     "analysis_json": {
-      "description": "This sharp variation, often leading to the Møller Attack, is a direct tactical challenge in the Ruy Lopez. White immediately sacrifices a knight with 7.Nxe5 to disrupt Black's coordination, open lines, and launch a dangerous initiative against the uncastled king. This opening is perfect for aggressive, tactical players who enjoy seizing the initiative and are comfortable navigating complex, forcing variations where precise calculation is paramount.",
+      "description": "This line is the most direct answer to 6...Bc5 in the Ruy Lopez. White takes on e5 because 7...Nxe5 8.d4 forks the bishop and the knight and wins the piece back at once. The usual sequence 8...Bxd4 9.Qxd4 d6 leaves White with the bishop pair and a strong centre, while Black has easy development and level material. It suits players who like clear, concrete play in the centre.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -126108,10 +126108,10 @@
         "Exploiting Pins"
       ],
       "common_plans": [
-        "White: Open the center with d4, exploit the e-file pin with Re1, develop with tempo, and launch a direct attack on the black king, often involving a queen lift to h5.",
-        "Black: Accept the challenge, carefully navigate the tactical complications, complete development, and use the extra piece to fend off the attack or launch a decisive counterattack.",
-        "Black: Return the sacrificed material at an opportune moment to neutralize White's initiative and transition into a favorable endgame.",
-        "White: Maintain pressure and prevent Black from consolidating their material advantage by creating constant threats."
+        "White: After Black takes on e5, play d4 to win the piece back, then use the bishop pair and advance with f4 to gain space.",
+        "Black: Recapture with ...Nxe5 and answer the fork by giving up the c5-bishop for the d-pawn, then play ...d6 to hold the e5-knight.",
+        "Black: Once the bishop has been traded, push the c-pawn, gaining time on the centralised queen and threatening to trap the b3-bishop by advancing again. Then castle and press on e4.",
+        "White: Keep the queen safe and the b3-bishop free, with c3 or a4 ready, before starting a kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T07:55:26.978Z"
@@ -159742,7 +159742,7 @@
     "eco": "C40",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Gunderam Gambit is a rare and provocative line where Black sacrifices the e-pawn with 2...c6 to disrupt White's standard development and fight for the initiative. After White's solid 4. d3, the game becomes a struggle over compensation; Black must use their quick development to create threats and justify the pawn deficit. This opening is suited for creative and aggressive players who enjoy surprising their opponents and navigating unbalanced, tactical positions.",
+      "description": "The Gunderam Gambit is a rare line where Black offers the e-pawn with 2...c6 and hopes to use the queen on the squares that move opens. Here White has gone wrong: after 4.d3 Black has 4...Qa5+, checking the king and attacking the e5-knight at the same time, and the knight is lost for a pawn. White should play 4.Nc3 instead, which blocks the check in advance and keeps an edge. It is a gambit for players who like setting early traps.",
       "style_tags": [
         "Gambit",
         "Offbeat",
@@ -159783,8 +159783,8 @@
         "Punishing Unsound Openings"
       ],
       "common_plans": [
-        "White: Consolidate the extra pawn, complete development with moves like Nc3 and Bc4/f4, control the center, and neutralize Black's initiative to reach a favorable endgame.",
-        "Black: Immediately challenge the center with ...d5, use the queen with ...Qa5+ to disrupt White's coordination, and leverage the development lead to create tactical threats and regain the pawn."
+        "White: Having missed the queen check, look for quick development with Nc3 and Be2 and try to make trouble for the black queen when it takes on e5.",
+        "Black: Play ...Qa5+ at once and pick up the e5-knight with the queen, then retreat it, develop with ...d5 and castle, a piece for a pawn ahead."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:35:04.102Z"

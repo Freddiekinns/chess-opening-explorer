@@ -574,7 +574,7 @@
       "icsbot": "Studier Attack, BDG "
     },
     "analysis_json": {
-      "description": "The Studier Attack is one of the most aggressive and direct attempts for White in the Blackmar-Diemer Gambit. By sacrificing a pawn for rapid development, White prepares a formidable kingside assault with the characteristic Qe1-h4 maneuver, aiming for a quick checkmate. This opening is perfect for aggressive, tactical players who enjoy seizing the initiative and are comfortable with high-stakes attacks, while Black must defend precisely to consolidate the extra pawn.",
+      "description": "The Studier Attack is one of the most aggressive and direct attempts for White in the Blackmar-Diemer Gambit. By sacrificing a pawn for rapid development, White prepares a formidable kingside assault with the characteristic Qe1-h4 manoeuvre, aiming for a quick checkmate. This opening is perfect for aggressive, tactical players who enjoy seizing the initiative and are comfortable with high-stakes attacks, while Black must defend precisely to consolidate the extra pawn.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -617,8 +617,8 @@
       ],
       "common_plans": [
         "White: Launch a direct kingside attack with the queen transfer (Qe1-h4/g3), supported by pieces and pawns, often involving sacrifices to open lines to the Black king.",
-        "Black: Solidify the kingside defense, challenge White's central control with a ...c5 or ...e5 pawn break, and aim to trade pieces to defuse the attack.",
-        "White: Use the development lead and active pieces to create immediate threats, preventing Black from consolidating their position.",
+        "Black: Develop with ...Nc6 and ...Bg4, aiming to remove the f3-knight that protects d4 and guards the g5- and h4-squares.",
+        "White: After Qh4, exchange the g7-bishop with Bh6 and bring the knight in with Ng5 against h7, using the half-open f-file for the f1-rook.",
         "Black: Use the fianchettoed bishop on g7 as a key defensive and counter-attacking piece, controlling the long diagonal and protecting the king."
       ],
       "version": "1.0",
@@ -42593,7 +42593,7 @@
     "name": "QGA: 4.Nc3 a6 5.a4 Nc6 5.e4",
     "scid": "D24j",
     "analysis_json": {
-      "description": "This is an ambitious and direct system for White against the Queen's Gambit Accepted. By establishing a full pawn center with 6.e4, White seizes a significant space advantage and aims for a dynamic, attacking game. Black's strategy revolves around undermining this powerful center, leading to a sharp, double-edged struggle where piece activity and precise calculation are paramount. This line suits players who enjoy fighting for the initiative and are comfortable navigating complex, open positions.",
+      "description": "This is an ambitious and direct system for White against the Queen's Gambit Accepted. By establishing a full pawn centre with 6.e4, White seizes a significant space advantage and aims for a dynamic, attacking game. Black's strategy revolves around undermining this powerful centre, leading to a sharp, double-edged struggle where piece activity and precise calculation are paramount. This line suits players who enjoy fighting for the initiative and are comfortable navigating complex, open positions.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -42635,9 +42635,9 @@
         "Initiative"
       ],
       "common_plans": [
-        "White: Consolidate the d4-e4 center, develop pieces to support it (e.g., Be2, 0-0, Be3), and use the space advantage to launch a kingside attack.",
-        "Black: Undermine White's center with moves like ...Bg4 (pinning the Nf3) or preparing a central pawn break with ...e6.",
-        "White: Control key squares to restrict Black's counterplay and convert the space advantage into a tangible attack or a superior endgame.",
+        "White: Regain the pawn with Bxc4, castle, and support the d4-e4 centre with Be3, then use the space advantage to build an initiative.",
+        "Black: Undermine White's centre with ...Bg4, pinning the f3-knight that protects d4, or prepare a central break with ...e5 or ...e6.",
+        "White: Look for the d4-d5 advance, which hits the c6-knight and gains more space.",
         "Black: Target the d4 pawn, which can become a weakness, and use superior piece activity to compensate for the lack of central space."
       ],
       "version": "1.0",
@@ -61836,7 +61836,7 @@
     "name": "QGD Tarrasch: 9.dxc5 Bxc5 10.Bg5 d4",
     "scid": "D34l",
     "analysis_json": {
-      "description": "This is a highly critical and sharp variation of the Tarrasch Defense where Black immediately challenges White's central strategy with the move 10...d4. The resulting middlegames are dynamic and double-edged, often revolving around the classic struggle between White's superior piece coordination and control of the d4-square versus Black's long-term potential of the bishop pair and central pawn mass. This line is perfect for ambitious players who thrive in complex, tactical positions and are willing to fight for the initiative right out of the opening.",
+      "description": "This is a critical variation of the Tarrasch Defence where Black pushes the isolated d-pawn at once with 10...d4, gaining time on the c3-knight. White usually replies 11.Bxf6 Qxf6 12.Nd5, taking the strong d5-square, while Black gets the bishop pair and pressure on the e2-pawn. The advanced d4-pawn cramps White but can also become a target. This line is perfect for ambitious players who like active pieces and clear long-term imbalances.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -61878,8 +61878,8 @@
         "Exploiting pins"
       ],
       "common_plans": [
-        "White: Control the d4-square, pressure the c-file, and neutralize the bishop pair.",
-        "Black: Utilize the bishop pair and central pawn majority, create kingside threats, and disrupt White's coordination with pawn advances."
+        "White: Exchange with Bxf6 and jump to d5 with tempo on the queen, then reroute the f3-knight with Nd2 to free the g2-bishop and surround the d4-pawn.",
+        "Black: Recapture on f6 with the queen, drop it back when it is attacked, and use ...Re8 to press the e2-pawn on the half-open e-file. The bishop pair and the cramping d4-pawn are the long-term assets."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:01:45.751Z"
@@ -114417,10 +114417,10 @@
         "Undermining the Center"
       ],
       "common_plans": [
-        "White: Establish a broad pawn center with e2-e4, develop pieces to support it, and use the space advantage to launch an attack.",
-        "Black: Complete development with ...Bg7 and ...O-O, challenge White's center with the ...c5 pawn break, and use the long diagonal for the g7-bishop to create threats.",
-        "White: Control the key d5-square and restrict Black's counterplay, often by exchanging on c5 and playing on the queenside.",
-        "Black: Trade White's central pawns to open lines for the pieces, aiming to transition into a favorable endgame where White's former center can become a weakness."
+        "White: Establish a broad pawn centre with e2-e4, develop pieces to support it, and use the space advantage to launch an attack.",
+        "Black: Complete development with ...Bg7 and ...O-O, then gain time on the c4-queen with ...a6 and ...b5, or challenge White's centre with the ...c5 pawn break.",
+        "White: Develop with Nf3 and Be2, castle, and be ready to answer Black's pressure by advancing d4-d5.",
+        "Black: Put pressure on the d4-pawn with the g7-bishop, ...Nc6 and ...Bg4, hoping that White's broad centre becomes a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:36:52.570Z"

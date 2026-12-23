@@ -52054,5 +52054,65 @@
     "verdict": "fixed",
     "contentHash": "4534645f09fe037a",
     "notes": "Black cannot put a knight on g6 because a pawn stands there; the ...h5-h4 idea against the g3-knight, the main drawback of 6.Ng3, was missing."
+  },
+  "rnbqkb1r/pp2pppp/8/2pn4/4P3/2N2N2/PP1P1PPP/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "3364fa13faccd2ac",
+    "notes": "The main reply 5...Nb4, eyeing the d3 hole, was missing; the page said the knight usually retreats to b6 and that White supports e4 with d3."
+  },
+  "rnbqkbnr/pp2pp1p/2p3p1/3p4/3PP3/2N1B3/PPP2PPP/R2QKBNR b KQkq - 1 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "59d037886f696e58",
+    "notes": "Plans were vague; Qd2, O-O-O and Bh6 for White and Black's blockade after e5 added."
+  },
+  "rnbq1bnr/pppp1k2/7p/8/2B1PppP/8/PPPP2P1/RNBQK2R b KQ - 1 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b3ec5a5af0bfee02",
+    "notes": "Black's key reply 7...d5 was missing, and the king route via f8 is blocked by Black's own bishop."
+  },
+  "rnbq1rk1/p1pp1ppp/1p2pn2/8/2PP4/P1Q5/1P2PPPP/R1B1KBNR w KQ - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "a3310b5c605694f1",
+    "notes": "A 'minority attack' with ...a5-a4 is not a Black idea here; replaced with ...Bb7, ...d6, ...Nbd7 and ...c5. White's Bg5 pin added."
+  },
+  "rnbq1rk1/ppp1ppbp/5np1/8/2BP4/2N2N2/PPP3PP/R1B1QRK1 b - - 5 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "a34ecb0183d6171f",
+    "notes": "Plans repeated each other; Qh4 with Bh6 and Ng5, and Black's ...Nc6 with ...Bg4 against d4 added."
+  },
+  "r1bqkb1r/1pp1pppp/p1n2n2/8/P1pPP3/2N2N2/1P3PPP/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "fed05a6d08c7d3ac",
+    "notes": "White should regain the c4-pawn with Bxc4 rather than play Be2; d4-d5 against the c6-knight and Black's ...e5 added."
+  },
+  "r1bq1rk1/pp3ppp/2n2n2/2b3B1/3p4/2N2NP1/PP2PPBP/R2Q1RK1 w - - 0 11": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "4ceb2a07b97e0396",
+    "notes": "Black does not have a central majority or the bishop pair yet; the d-pawn is isolated. The main line Bxf6, Nd5 and Nd2 and the pressure on e2 were missing."
+  },
+  "rnbqkb1r/ppp1pp1p/5np1/8/2QP4/2N5/PP2PPPP/R1B1KBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "22cfa90cab81249b",
+    "notes": "Plans made concrete: gaining time on the c4-queen with ...a6 and ...b5, and pressure on d4."
+  },
+  "r1bq1rk1/1pp1ppbp/p2p1np1/n2P4/2P5/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "e6a22edb17c0517d",
+    "notes": "Targeting d6 is not a real plan here; the ...c5 and ...Rb8 preparation for ...b5 and White's Nd2, b3 and Bb2 set-up added."
+  },
+  "r2q1rk1/5pbp/p1np4/1p1Npb2/8/2P5/PPN2PPP/R2QKB1R w KQ - 2 14": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "3b7ddfcb84f9c921",
+    "notes": "Black has castled, so ...Rg8 is not simply available, and the ...f5 pawn roller, Black's main plan, was missing."
   }
 }

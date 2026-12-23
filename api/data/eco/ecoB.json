@@ -26598,7 +26598,7 @@
       "ct": "Pterodactyl Defense, Eastern"
     },
     "analysis_json": {
-      "description": "The Pterodactyl Defense: Eastern, Pteranodon variation is a sharp and provocative system where Black immediately challenges the center and shatters White's queenside pawn structure at the cost of the fianchettoed bishop. Black's strategy revolves around creating immediate, concrete problems for White by targeting the newly created pawn weaknesses with an active queen. This opening is perfect for aggressive, tactical players who enjoy creating imbalances and fighting for the initiative from the very first moves.",
+      "description": "Black has given up the g7-bishop to leave White with a clump of pawns on the c-file, and now the queen attacks the ones on c3 and c5. The catch is that the long diagonal has lost its guard. White can play 6.Qd4, which protects both pawns and attacks the rook on h8 at the same time. Black usually blocks with ...Nf6 and then chases the queen. White has the two bishops and more space. Black has a clear target in the weak pawns, but needs to get developed first.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -26640,10 +26640,10 @@
         "Central Control vs. Flank Pressure"
       ],
       "common_plans": [
-        "Black: Continue pressure on the c3 and c5 pawns with the queen and knights (e.g., ...Na6-b4), develop the kingside, and exploit White's structural deficiencies.",
-        "White: Defend the weak pawns (often with Qd3 or Bd2), complete development quickly, and use the central space advantage and potential bishop pair to launch a counterattack.",
-        "Black: Prevent White from consolidating and seek to trade off White's active pieces while maintaining pressure on the queenside.",
-        "White: Aim to trade queens to relieve the pressure and transition into an endgame where the central space and better minor pieces might offer an advantage despite the pawn structure."
+        "Black: If White's queen comes to d4, block the long diagonal with ...Nf6, then gain time on the queen with ...Nc6 and win back a c-pawn.",
+        "White: Play Qd4 to hold the c-pawns and attack the h8-rook, then develop with Nf3 and Be2.",
+        "Black: Trade pieces, queens included, once the c-pawns are blocked, because they are much easier to attack in an endgame.",
+        "White: Keep the two bishops, and once the g8-knight has moved, aim the dark-squared one at h6 to make castling difficult for Black."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:56:39.327Z"
@@ -151685,7 +151685,7 @@
     "name": "Sicilian: Najdorf, Browne, 10.O-O-O Nbd7",
     "scid": "B98h",
     "analysis_json": {
-      "description": "The Sicilian Najdorf with 6.Bg5 leads to some of the sharpest and most theoretically complex positions in chess. This specific line, where White castles queenside, creates a double-edged battle where both sides race to attack the opposing king. It's a quintessential example of opposite-side castling dynamics, demanding precise calculation and a deep understanding of tactical and strategic themes. This opening is perfect for aggressive, well-prepared players who enjoy navigating tactical minefields and fighting for the initiative from the very first moves.",
+      "description": "This is a main line of the 6.Bg5 Najdorf. White has castled queenside and has a knight on d4 and a rook on d1 ready for action in the centre, while Black's king is still on e8 and often stays there for a while. Black has a hidden resource on the kingside: ...g5 breaks up White's pawns and can win the e5-square for a knight. On the other wing ...b5 is coming. White looks for a breakthrough in the centre, sometimes with a sacrifice, before all this is ready. Both players need a good memory and strong nerves.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -151727,10 +151727,10 @@
         "Kingside Pawn Storm vs. Queenside Counterplay"
       ],
       "common_plans": [
-        "White aims to launch a kingside pawn storm with g4-g5, often sacrificing material on e6 or f7 to open lines to the black king.",
+        "White: Back up the centre with Bd3 and a rook on e1, or push g4 at once, and look for sacrifices on e6, d5 or b5 while Black's king is uncastled.",
         "Black's primary plan is a queenside counterattack, starting with ...b5-b4 to disrupt White's king position and create threats on the c-file.",
-        "A central struggle revolves around Black's attempt to achieve the ...d5 pawn break, which would challenge White's central control and relieve pressure.",
-        "Both sides maneuver their pieces to support their respective attacks; White often uses the f-file for a rook, while Black's queen on c7 and rooks on the c and b-files are key attacking pieces."
+        "Black: Prepare ...g5 to break up White's pawns and win the e5-square for the d7-knight.",
+        "White: Drop the queen to g3 to eye the g7-pawn and stay out of the way of an attack from b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:00:42.129Z"

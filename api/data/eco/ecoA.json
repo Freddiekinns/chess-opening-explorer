@@ -137672,7 +137672,7 @@
       "icsbot": "Blackburne Variation, Dutch "
     },
     "analysis_json": {
-      "description": "The Blackburne Variation is a subtle and strategic sideline against the Dutch Defense, characterized by White's unusual 4.Nh3. Instead of the standard 4.Nf3, White opts for a slower development, aiming to reroute the knight to f2 to bolster control of the key e4-square and prepare for central expansion. This opening leads to a complex maneuvering game where understanding long-term plans and pawn structures is more critical than immediate tactical calculation, suiting players who enjoy a nuanced, strategic battle.",
+      "description": "White develops the knight to h3 instead of f3, planning to bring it to f4. From there it looks at e6 and d5, and it can later step back to d3 to watch the e5-square. The bishop on g2 also keeps a clear diagonal, and the f-pawn stays free. Black has to pick a set-up: ...d5 builds a Stonewall, against which the white knight is very well placed, while ...Be7 and ...d6 stays more flexible. The game is slow, and good squares for the knights matter most.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -137712,10 +137712,10 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "White: Control the e4-square, often by maneuvering the knight to f2 (Nh3-f2) and preparing a central pawn break with e2-e4.",
+        "White: Bring the knight to f4, where it looks at the e6- and d5-squares, and keep f3 available to prepare e4.",
         "Black: Establish a Stonewall pawn structure (...d5) to clamp down on the e4-square and prepare for a kingside attack.",
-        "White: Seek counterplay on the queenside with moves like b3 and c4 to undermine Black's structure.",
-        "Black: Solve the problem of the 'bad' light-squared bishop, often by trading it or activating it via the queenside."
+        "White: Challenge Black's centre with c4. Against a Stonewall, trade the dark-squared bishops with b3 and Ba3.",
+        "Black: Block the long diagonal with ...d5 first, then bring the light-squared bishop into play with ...b6 and ...Bb7. Playing ...b6 too early loses the a8-rook to the g2-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:33:42.673Z"
@@ -151549,7 +151549,7 @@
     "name": "Dutch: Stonewall, 7.Nc3 c6 8.b3",
     "scid": "A95",
     "analysis_json": {
-      "description": "The Stonewall Dutch with 8.b3 is a highly strategic and plan-oriented opening. Black establishes a rigid pawn structure to control the center, particularly the e4-square, aiming for a kingside attack. White's modern response with 8.b3 prepares to fianchetto the light-squared bishop to b2, the most effective way to challenge Black's setup by targeting the chronically weak e5-square. This opening leads to a slow, maneuvering game ideal for patient, strategic players who enjoy executing long-term plans based on structural advantages and weaknesses.",
+      "description": "Black has built the Stonewall, a wall of pawns on c6, d5, e6 and f5 that controls the e4-square. White's 8.b3 supports the c4-pawn and makes room for the bishop on b2. The weak spot in Black's wall is e5, where White wants a knight, and Black's light-squared bishop is stuck behind its own pawns. Black still has real chances on the kingside, since a knight on e4 and a queen on h5 can become dangerous.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -151591,8 +151591,8 @@
         "Fianchetto Bishop Power"
       ],
       "common_plans": [
-        "White: Develop the bishop to b2 to pressure e5, play on the queenside with a4-a5, and try to exchange Black's strong dark-squared bishop.",
-        "Black: Prepare a kingside attack with ...Qe8-h5, maneuver a knight to the e4 outpost, and find a useful role for the light-squared bishop, often via ...b6-Ba6."
+        "White: Develop with Bb2 and e3, put a knight on the e5-square, and gain space on the queenside with a4-a5.",
+        "Black: Prepare a kingside attack with ...Qe8-h5, manoeuvre a knight to the e4 outpost, and find a useful role for the light-squared bishop, often via ...b6-Ba6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:11:08.984Z"
@@ -157038,7 +157038,7 @@
     "eco": "A00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This variation of the Ware Opening is a highly provocative and unsound gambit, attempting to immediately challenge Black's central control at the cost of a pawn. White aims to create a chaotic, tactical game, hoping to surprise the opponent and seize the initiative against their more principled setup. This opening is suited for creative gamblers and surprise-weapon enthusiasts, while Black's task is to accept the challenge, develop logically, and punish White's strategic extravagance.",
+      "description": "White opens with 1.a4, which does little for the centre, and now offers the e-pawn as well. After 2...dxe4 3.Nc3 White attacks the pawn and can either win it back or offer it for good with f3, in the style of the Blackmar-Diemer Gambit. The trouble is that the move a4 doesn't help much in that kind of game. Black can simply take the pawn, develop, and enjoy a comfortable position. As an opening it is more of a surprise or a joke than a serious try for an advantage.",
       "style_tags": [
         "Unorthodox",
         "Gambit",
@@ -157079,10 +157079,10 @@
         "Flank vs. Center"
       ],
       "common_plans": [
-        "White aims to create chaos by sacrificing the e-pawn, hoping to disrupt Black's development and use the open e-file for a quick attack.",
-        "White may try to regain the pawn with tempo using Nc3, followed by developing pieces to attack Black's center.",
+        "White: After Black takes on e4, attack the pawn with Nc3, then win it back or offer it for good with f3.",
+        "White: Develop quickly with Bc4 and Nf3 or Nge2, hoping that active pieces make up for the lost time.",
         "Black's primary plan is to accept the gambit with ...dxe4, then focus on rapid and solid development (e.g., ...Nf6, ...e5, ...Be7).",
-        "Black should consolidate the material advantage, secure the king by castling, and exploit White's awkward piece placement and structural weaknesses."
+        "Black: Use the hole on b4 that White's first move left behind, for example by putting a bishop there against a knight on c3, then castle and keep any extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:43:58.470Z"

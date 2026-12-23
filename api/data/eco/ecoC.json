@@ -21788,7 +21788,7 @@
       "chronos": "French: classical, Anderssen-Richter variation"
     },
     "analysis_json": {
-      "description": "The Richter Attack is a highly aggressive and sharp line against the French Classical, where White immediately challenges Black's kingside. By exchanging the light-squared bishop and thrusting the queen to g4, White aims for a swift attack at the cost of giving up the bishop pair. This opening leads to a tense, double-edged battle ideal for tactical players who thrive on seizing the initiative and navigating complex, concrete variations.",
+      "description": "In the Richter Attack White gives up the dark-squared bishop for a knight, pushes the pawn to e5 and sends the queen to g4, where it attacks the g7-pawn. The moves are easy to understand: White wants a quick attack while Black's kingside pieces are few. Black usually just castles and then strikes at the centre with ...c5. If the attack is held, Black's two bishops become an asset once the position opens. Black is fine with accurate play, but the threats around g7 and h7 have to be taken seriously.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -21828,10 +21828,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Launch a swift kingside attack with pieces like the queen, knight (to g5), and h-pawn, often before completing development.",
-        "Black: Neutralize the immediate threats (via ...O-O or ...g6), then challenge White's center with the ...c5 pawn break to create counterplay.",
-        "White: Maintain the e5 pawn to cramp Black and restrict the light-squared bishop.",
-        "Black: Activate the bishop pair as the position opens, creating long-term strategic advantages."
+        "White: Develop with Nf3, Bd3 and O-O-O, aim the queen and bishop at g7 and h7, and use the h-pawn to open lines.",
+        "Black: Neutralise the immediate threats (via ...O-O or ...g6), then challenge White's centre with the ...c5 pawn break to create counterplay.",
+        "White: Support the e5-pawn with f4 or Nf3. If Black attacks d4 with the c-pawn, consider exchanging there so that a knight can use the d4-square.",
+        "Black: After castling, use ...f5 to push the queen back and shut the d3-bishop's path to h7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:52:18.053Z"
@@ -94507,7 +94507,7 @@
       "icsbot": "Morphy Attack, Evans "
     },
     "analysis_json": {
-      "description": "The Morphy Attack in the Evans Gambit is a quintessential Romantic-era opening, where White sacrifices a pawn for a powerful center and swift development. This line leads to sharp, open positions where White's primary goal is to launch a decisive attack by leveraging superior piece activity and central space. It's an ideal choice for aggressive players who thrive on initiative and are comfortable navigating complex tactical situations.",
+      "description": "White has given a pawn and in return has a broad centre on d4 and e4, a safe king and pieces ready to attack. Black is a pawn up, and the bishop on b6 keeps an eye on d4, but the kingside still has to be developed. With 9.Nc3 White simply brings out another piece. Black often replies 9...Na5, attacking the bishop on c4 that aims at f7. The Evans Gambit is linked with the great attacking players of the nineteenth century, Paul Morphy among them, and it is still a good school for learning to attack.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -94551,10 +94551,10 @@
         "Attack on the King"
       ],
       "common_plans": [
-        "White aims to build a massive center, use the open files for rooks, and launch a direct attack on the Black king, often targeting the f7 square.",
-        "White often continues with moves like Bg5 or h3 followed by Re1 to increase pressure and prepare for a decisive combination.",
-        "Black's plan is to complete development safely, challenge White's central control with moves like ...Nf6, and neutralize the attack through exchanges.",
-        "Black seeks to consolidate the material advantage and launch a counter-attack, often against White's slightly exposed king or queenside."
+        "White aims to build a massive centre, use the open files for rooks, and launch a direct attack on the Black king, often targeting the f7 square.",
+        "White: Develop with Bg5, which is awkward to meet because it attacks the queen, and put a rook on e1 behind the e-pawn.",
+        "Black: Play ...Na5 to chase the c4-bishop away from the f7-pawn, or develop with ...Nf6 and castle.",
+        "Black: Pin the f3-knight with ...Bg4 to add pressure on the d4-pawn, and trade pieces so that the extra pawn counts."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:22:29.680Z"
@@ -157220,7 +157220,7 @@
     "eco": "C80",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Riga Variation is a sharp and highly tactical branch of the Open Ruy Lopez, initiated by Black's provocative capture on e4. White's immediate 7.Re1 forces a concrete, almost sacrificial line where Black must play precisely to justify the material gain. This opening is perfect for audacious, well-prepared players who thrive in complex, double-edged positions where calculation trumps quiet maneuvering.",
+      "description": "In the Riga Variation Black takes a second pawn and lets White pin the knight on e4 to the king. Black props the knight up with the d-pawn and then gives up a bishop on h2 to draw White's king out. If the king takes it, Black's queen can force a draw by repeated checks. White can step into the corner with the king instead, when the queens usually come off and White has the better endgame. So a wild-looking line often ends quietly, provided both players know the way.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -157263,10 +157263,10 @@
         "Exploiting Pins"
       ],
       "common_plans": [
-        "For White, exploit the pin on the e-file, often with Nxd4 followed by c3 to undermine Black's central d5-pawn. Target Black's exposed king and aim to convert the developmental advantage into a decisive attack.",
-        "For Black, justify the pawn grab with active piece play, using the ...d5 push to create counter-threats. Complete development quickly, often with ...Bd6 and ...O-O, while navigating the tactical storm to consolidate the position.",
-        "White aims to use the open e-file and pressure on d5 to restrict Black's pieces, developing the queenside to challenge Black's control of key squares.",
-        "Black seeks to create counterplay against White's king, sometimes involving the f-pawn or sacrifices on the kingside, aiming to trade pieces to relieve pressure and reach a favorable endgame."
+        "White: After Black supports the knight with the d-pawn, play Nxd4, which adds pressure on the c6-knight and prepares f3 to win the pinned e4-knight.",
+        "Black: Support the e4-knight with ...d5, then play ...Bd6 at once, aiming at h2. Defending passively leaves the pinned knight in trouble.",
+        "White: If Black sacrifices a bishop on h2, step aside with the king to h1 rather than taking it. White then keeps the better endgame.",
+        "Black: Use a bishop sacrifice on h2 and the queen on h4 to force matters. If White's king takes the bishop, repeated checks save the draw."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:21:28.991Z"

@@ -19665,7 +19665,7 @@
     "name": "QGD: Albin, 5.g3 Bg4 6.Bg2 Qd7",
     "scid": "D09",
     "analysis_json": {
-      "description": "This variation of the Albin Countergambit leads to a sharp and complex struggle. Black's ambitious d4-pawn cramps White's position, while White's fianchetto setup aims to undermine this central wedge and exploit the long diagonal. The game is often a dynamic battle of ideas, suiting players who enjoy tactical complications and fighting for the initiative from the very beginning.",
+      "description": "Black has given up a pawn for the wedge on d4, which takes space and makes White's development awkward. With 6...Qd7 Black shows the plan: castle queenside and play ...Bh3 to swap off the bishop that guards White's king. White castles kingside and heads for the other king, often with a quick b4. With the kings on opposite sides, speed counts for more than the extra pawn, but White's bishop on g2 is a strong piece and White has the better chances with accurate play.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -19707,10 +19707,10 @@
         "Exploiting the pin on the f3-knight"
       ],
       "common_plans": [
-        "Black: Castle queenside and launch a pawn storm on the kingside (g5-g4).",
+        "Black: Castle with ...O-O-O to put a rook behind the d4-pawn, then attack on the kingside with ...h5-h4.",
         "White: Undermine the d4 pawn with moves like Nbd2, a3, and b4.",
-        "Black: Maintain the pin on f3 and create threats against the white king.",
-        "White: Complete development, castle kingside, and use the g2-bishop to pressure Black's center and queenside."
+        "Black: Play ...Bh3 to trade off the g2-bishop, the main defender of White's king.",
+        "White: Castle kingside and keep the e5-pawn as long as it costs nothing. When the f3-knight moves, the g2-bishop bears down on c6 and b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:15:43.742Z"
@@ -100447,7 +100447,7 @@
     "name": "QGD: Orthodox, Rubinstein, 7.Qc2 c6 8.a3",
     "scid": "D61",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined Orthodox Defense is a deep and strategic battleground. White's 7.Qc2 and 8.a3 setup is a flexible and prophylactic system, aiming to control the center and prepare for a queenside minority attack without allowing Black easy counterplay. The resulting positions are rich in long-term plans, focusing on pawn structure, piece maneuvering, and the accumulation of small advantages, making it ideal for patient, strategic players who enjoy a sophisticated struggle.",
+      "description": "White's 8.a3 is a useful waiting move. It keeps Black's pieces out of b4 and gives a bishop on c4 the option of dropping back to a2. White is in no hurry to move the f1-bishop, because if Black takes on c4 after Bd3, the bishop has to move twice. Black can wait as well, with moves such as ...Re8, ...a6 or ...h6. Sooner or later someone settles the centre, either with an exchange on d5 or with ...dxc4, and that decides what kind of game it becomes.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -100489,10 +100489,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute the minority attack with a4 and b4-b5 to create a weakness on c6. Alternatively, prepare the central e3-e4 pawn break.",
+        "White: Exchange with cxd5 and, after ...exd5, start the minority attack with b4-b5 to create a weakness on c6. The central e3-e4 break is the alternative.",
         "Black: Solidify the queenside, often with ...b6 and ...Bb7 to solve the light-squared bishop. Prepare for a central break with ...c5 or ...e5 at an opportune moment.",
         "White: Develop rooks to d1 and c1 to control the central files and pressure Black's d5-pawn.",
-        "Black: Seek counterplay on the kingside if White over-invests on the queenside, or challenge White's central control."
+        "Black: Wait until White's f1-bishop has moved, then play ...dxc4 and ...b5 to gain time on it and prepare ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:22:34.988Z"

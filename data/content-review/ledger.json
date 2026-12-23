@@ -51034,5 +51034,65 @@
     "verdict": "fixed",
     "contentHash": "50677f29af1b4e4b",
     "notes": "The e-file is only half-open, as Black has a pawn on e6. Spelling or castling notation."
+  },
+  "r1bqkb1r/pp1n1ppp/2n1p3/3pP3/3p1P2/2P2N2/PP4PP/R1BQKBNR w KQkq - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "2306f36616e42bf1",
+    "notes": "The c-pawns come off after 8.cxd4, so the chain is d4-e5-f4 and the c-file is open, not semi-open; ...Bb4+ was missing. Spelling or castling notation."
+  },
+  "rnbq1rk1/ppp1bppp/4pn2/4N3/2pP4/2N3P1/PP2PPBP/R1BQK2R b KQ - 5 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "802d69bbe99f5f95",
+    "notes": "...b5 drops material on the long diagonal; the main replies ...Nc6 and ...c5 were missing, and the point of 7.Ne5 was not explained."
+  },
+  "rn1qkbnr/pp3ppp/2p1p3/3p4/4P3/2N2QPP/PPPP1P2/R1B1KB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "35be3e382af3ce72",
+    "notes": "An early d4 drops the pawn to ...dxe4 and ...Qxd4; White supports e4 with d3 first. Spelling or castling notation."
+  },
+  "r1bq1rk1/1pp1ppbp/p1np1np1/3P4/2P5/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "26b319d0e469a399",
+    "notes": "Black's play is on the queenside too, so this is not a race on opposite wings; 9.Nd2 and ...c5 were missing. Spelling or castling notation."
+  },
+  "rnbqk1nr/pp2ppbp/2p3p1/8/3PN3/5N1P/PPP2PP1/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "3e204f7539e54a65",
+    "notes": "Spelling or castling notation only."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/8/2PpP3/2N1BN2/PP2BPPP/R2QK2R w KQ - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "a2d8b54288af4b90",
+    "notes": "The main break ...d5 was missing; queenside castling is not a standard plan here; e8 is needed for the rook. Spelling or castling notation."
+  },
+  "rn1qk2r/pbpp1pp1/1p2pn1p/8/1bPP3B/2N2N2/PP2PPPP/R2QKB1R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "4ddcb3d7cb047f48",
+    "notes": "f3 is not possible with a knight on f3, and White's usual move is e3, not a quick e4. Spelling or castling notation."
+  },
+  "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N1BN2/PP2BPPP/R2Q1RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "7560d2e98f7c2a14",
+    "notes": "The c6-pawn cannot recapture on d4; ...a5 does not prepare ...b5. Spelling or castling notation."
+  },
+  "rnbqkbnr/pp2pp1p/2p3p1/3p4/3PP3/5N2/PPPN1PPP/R1BQKB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "25509e8f43c2027a",
+    "notes": "Black's castling lacked its dots. Spelling or castling notation."
+  },
+  "r1bqkb1r/ppp2ppp/2n1pn2/8/Q1pP4/5NP1/PP2PPBP/RNB1K2R b KQkq - 3 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "1550e1484efa5dfd",
+    "notes": "Black's ways out of the pin made concrete. Spelling or castling notation."
   }
 }

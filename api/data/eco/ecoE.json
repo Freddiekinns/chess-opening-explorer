@@ -5566,8 +5566,8 @@
         "Pressure on the d-file and c-file"
       ],
       "common_plans": [
-        "White aims to recapture the c4 pawn, often with Qxc4, maintaining pressure on Black's queenside and center while leveraging the power of the g2 bishop.",
-        "Black seeks to neutralize White's pressure, often with ...Bb4, complete development, and create counterplay by challenging White's central control or targeting the exposed white queen."
+        "White aims to recapture the c4 pawn, often with Qxc4, maintaining pressure on Black's queenside and centre while leveraging the power of the g2 bishop.",
+        "Black breaks the pin on the c6-knight with ...Bd7, when 7.Qxc4 can be met by ...Na5, chasing the queen. The alternative is ...Bb4+, developing with check before dealing with the pin."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T17:07:35.653Z"
@@ -5886,7 +5886,7 @@
     "name": "Catalan: Open, Classical, 6.Nc3 O-O 7.Ne5",
     "scid": "E05d",
     "analysis_json": {
-      "description": "The 7.Ne5 variation of the Open Catalan is a sharp and ambitious approach for White, immediately challenging Black's central setup. By placing a knight on the dominant e5-square, White seeks to generate a quick initiative and exploit the temporary disharmony in Black's camp, often leading to complex, tactical middlegames. This opening is well-suited for players who enjoy strategic tension and are comfortable handling dynamic positions where piece activity and precise calculation are paramount.",
+      "description": "The 7.Ne5 variation of the Open Catalan unblocks the g2-bishop's diagonal and attacks the c4-pawn at once. By placing a knight on the dominant e5-square, White seeks to generate a quick initiative and exploit the temporary disharmony in Black's camp, often leading to complex, tactical middlegames. This opening is well-suited for players who enjoy strategic tension and are comfortable handling dynamic positions where piece activity and precise calculation are paramount.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -5928,7 +5928,7 @@
       ],
       "common_plans": [
         "White: Use the Ne5 knight to create threats and pressure. Recapture the c4 pawn to consolidate central control and leverage the powerful Bg2 bishop along the long diagonal.",
-        "Black: Neutralize or challenge the Ne5 knight, often with ...Nbd7. Complete development and seek counterplay by either holding the c4-pawn with ...b5 or challenging White's center with a ...c5 pawn break."
+        "Black: Challenge the knight with ...Nc6, accepting damaged queenside pawns if White captures there in return for quick development, or strike at the centre with ...c5. Holding the pawn with ...b5 fails to the g2-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T17:09:31.517Z"
@@ -19899,7 +19899,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Kasparov Variation is a sharp and dynamic hybrid of the Queen's Indian and Nimzo-Indian defenses, championed by the 13th World Champion himself. Black accepts a pin on the f6-knight to rapidly complete development and exert immense pressure on the e4-square with both bishops, leading to a complex, strategically rich middlegame. This opening is ideal for ambitious, creative players who thrive in flexible positions and enjoy navigating intricate tactical and positional battles.",
+      "description": "The Kasparov Variation is a sharp and dynamic hybrid of the Queen's Indian and Nimzo-Indian defences, championed by the 13th World Champion himself. Black accepts a pin on the f6-knight to rapidly complete development and exert immense pressure on the e4-square with both bishops, leading to a complex, strategically rich middlegame. This opening is ideal for ambitious, creative players who thrive in flexible positions and enjoy navigating intricate tactical and positional battles.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -19940,9 +19940,9 @@
         "Flexible pawn structures"
       ],
       "common_plans": [
-        "Black: Challenge the center with ...d5 or ...c5, often preparing to break the pin with ...g5 and ...Ne4 to seize the initiative.",
-        "White: Push e2-e4 to gain a space advantage, often after preparing with moves like f3 or Qd2.",
-        "Black: Utilize the bishop on b7 to pressure White's center and queenside, creating long-term strategic advantages.",
+        "Black: Challenge the centre with ...d5 or ...c5, often preparing to break the pin with ...g5 and ...Ne4 to seize the initiative.",
+        "White: Play e3, then fight for the e4-square with Qc2 or Nd2 and Bd3, instead of rushing the e-pawn forward.",
+        "Black: Utilise the bishop on b7 to pressure White's centre and queenside, creating long-term strategic advantages.",
         "White: Develop pieces to exploit the pin on f6 and potentially launch a kingside attack if Black weakens their king position with ...g5."
       ],
       "version": "1.0",
@@ -64972,7 +64972,7 @@
     "name": "King's Indian: Fianchetto, Panno, 8.d5",
     "scid": "E63l",
     "analysis_json": {
-      "description": "The Panno variation against the King's Indian Fianchetto, met by 8.d5, leads to a highly strategic and complex struggle. White seizes a space advantage in the center, aiming to consolidate and expand on the queenside, while Black typically repositions the knight to a5 to pressure c4 and prepares counterplay with the ...b5 pawn break. This opening is a classic example of a battle on opposite wings, ideal for strategic players who enjoy long-term planning and understanding the nuances of closed positions.",
+      "description": "The Panno variation against the King's Indian Fianchetto, met by 8.d5, leads to a highly strategic and complex struggle. White seizes a space advantage in the centre, aiming to consolidate and expand on the queenside, while Black typically repositions the knight to a5 to pressure c4 and prepares counterplay with the ...b5 pawn break. This opening is a classic example of a fight in which both sides concentrate on the queenside, ideal for strategic players who enjoy long-term planning and understanding the nuances of closed positions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -65013,8 +65013,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify the center, expand on the queenside with moves like a3 and b4, and restrain Black's kingside counterplay.",
-        "Black: After 8...Na5, pressure the c4-pawn, prepare the ...b5 pawn break to open the queenside, and simultaneously prepare the thematic ...f5 break to attack the king."
+        "White: Meet 8...Na5 with Nd2 to guard the c4-pawn, then use Qc2, Rb1 and b3 to hold the queenside against ...b5.",
+        "Black: After 8...Na5, pressure the c4-pawn, follow up with ...c5 and ...Rb8, and open the b-file with the ...b5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:12:12.023Z"
@@ -93882,10 +93882,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black: Play ...Re8 to pressure the e4-pawn, often followed by ...c6 and ...a6 to prepare queenside expansion with ...b5.",
-        "White: Solidify the center (e.g., with f3), complete development, and use the space advantage to restrict Black's pieces and prepare a central or kingside advance.",
-        "Black: Reroute the f6-knight (e.g., via d7 to c5 or e8) to challenge White's central control.",
-        "White: Castle queenside in some lines to create a sharp, opposite-side castling battle."
+        "Black: After 8.Nxd4, play ...Re8 to pressure the e4-pawn, and when White supports it with the f-pawn, prepare the freeing ...d5 break with ...c6.",
+        "White: Solidify the centre (e.g., with f3), complete development, and use the space advantage to restrict Black's pieces and prepare a central or kingside advance.",
+        "Black: Reroute the f6-knight via d7 to c5 or e5, which also opens the g7-bishop's diagonal.",
+        "White: Be ready for ...d5: castle kingside, exchange pawns on d5, and use the well-placed d4-knight against the pawns that remain."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:14:53.102Z"
@@ -96415,7 +96415,7 @@
     "name": "King's Indian: 7.O-O Nbd7 8.Be3 c6",
     "scid": "E94x",
     "analysis_json": {
-      "description": "This variation of the King's Indian Defense represents a sophisticated and strategic battleground. By playing ...c6, Black prepares to challenge White's central control, often aiming for a queenside expansion with ...b5 or preparing to recapture on d4 with the c-pawn. The resulting middlegames are complex and maneuvering, suiting patient, strategic players who enjoy long-term planning and understanding subtle pawn breaks over immediate tactical assaults.",
+      "description": "This variation of the King's Indian Defence represents a sophisticated and strategic battleground. By playing ...c6, Black prepares to challenge White's central control, taking the d5-square away from White's knight and preparing queenside expansion with ...b5. The resulting middlegames are complex and manoeuvring, suiting patient, strategic players who enjoy long-term planning and understanding subtle pawn breaks over immediate tactical assaults.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -96457,8 +96457,8 @@
       "common_plans": [
         "White: Push d5 to gain a space advantage, then expand on the queenside with a3-b4.",
         "White: Maintain central tension with moves like Qc2 and Rd1, forcing Black to declare their intentions.",
-        "Black: Prepare queenside counterplay with ...a5 and the ...b5 pawn break.",
-        "Black: Challenge the center with ...Re8 followed by ...exd4, aiming to open files and activate pieces."
+        "Black: Prepare queenside counterplay with ...a6 and the ...b5 pawn break, or play ...a5 to slow White's b4 and secure c5 for a knight.",
+        "Black: Challenge the centre with ...Re8 followed by ...exd4, aiming to open files and activate pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:28:43.779Z"

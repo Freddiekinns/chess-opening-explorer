@@ -1,11 +1,11 @@
 # Move explorer: play a move, and the page follows
 
-**Status:** draft for the owner, 2026-12-22, issue #304. Three clickable
-prototypes exist; the owner has not picked one yet. **Evidence:**
-`docs/reviews/2026-12-22-move-explorer-research.md`. **Builds on:**
-`docs/proposals/2026-08-16-board-search-prd.md`, whose position graph, URL and
-crawler rules still stand. This replaces its scope: that document left out
-results by level, videos and the visitor's own games.
+**Status:** draft for the owner, 2026-12-22, issue #304. A clickable prototype
+exists, chosen by playtest over three earlier ones. The owner has not approved
+it yet. **Evidence:** `docs/reviews/2026-12-22-move-explorer-research.md`.
+**Builds on:** `docs/proposals/2026-08-16-board-search-prd.md`, whose position
+graph, URL and crawler rules still stand. This replaces its scope: that document
+left out results by level, videos and the visitor's own games.
 
 ## Why
 
@@ -57,6 +57,9 @@ still in a normal opening.
 - The visitor's own games can be a separate, later build.
 - Video, and practising a line until you can reach the position from memory, are
   main parts of it. The aim is the opening pages' content in a moving form.
+- Every move shows how often it is played and how often it wins, side by side
+  and labelled. After a move, the page says in words what it means.
+- Comparing levels is there when asked for, never the default view.
 - It must not look or feel vibe-coded. He likes WhyThisMove's idea and not its
   finish.
 
@@ -137,52 +140,47 @@ play-through, not beside it.
   jumps, long names and long lines fit.
 - **A reviewer who did not build it** checks both sizes before the owner does.
 
-### The three prototypes
+### The page
 
-A private page the owner can open on a phone. All three share the board, the
-practice and the content, and differ in how they present the moves.
+One page, in one order at every size. The board stays in view throughout: on the
+left on a desktop, on top on a phone. Everything else is one column beside or
+under it. This came out of the playtest
+(`docs/reviews/2026-12-23-move-explorer-playtest.md`), which has the evidence.
 
-| Version   | Next moves are                                                     | Strong at                                | Weak at                                    |
-| --------- | ------------------------------------------------------------------ | ---------------------------------------- | ------------------------------------------ |
-| **Table** | One line each, your level beside experts; Moves, Learn, Watch tabs | Comparing levels at a glance             | Closest to what other sites do             |
-| **Page**  | Sentences with playable moves in them, then one page of content    | Reads like a book; least like a database | Slower to compare several moves            |
-| **Map**   | Blocks sized by popularity, tinted by results, two or three deep   | Seeing where a position leads            | Cramped on a phone, takes a moment to read |
+1. **Name and result.** What this is, who wins from here, and one sentence on
+   the move just played: how often it is played and how it does against the
+   average.
+2. **The map of next moves.** A branch per move, thicker the more it is played,
+   with the move and its opening name written beside it. Each move shows
+   **Played** (share and number of games) and **White wins** or **Black wins**,
+   and can be sorted by either. When the most played and the most winning moves
+   differ clearly, a line says so. On a desktop the likely replies branch off
+   again; on a phone they are a line of text under each move.
+3. **The idea**, then **Plans** for White and Black. Moves named in a plan are
+   underlined, and pointing at or tapping one draws it on the board. The site's
+   plan reader (`planReferences.ts`) already does the hard part: 1,493 of the
+   1,505 openings in the prototype have a plan it can draw.
+4. **Videos**, with pictures, playing on the page beside the board.
+5. **Where it can lead**: up to four named openings a few moves ahead, as small
+   boards. This is what gives a browsing visitor a reason to click again.
+6. **Who plays it**, where master games are available, and the full page link.
 
-They hold 1,505 named openings with current figures and 1,380 unnamed positions
-counted from 400,000 games of August 2021. Those older figures are for the
-prototype only. Video pictures are missing because the private page blocks them.
+- **Links to each part** stay in view, so plans and videos are one tap away.
+- **The start** offers well-known openings and a search, for people with no move
+  in mind. Choosing one plays it out on the board.
+- **All levels is the default.** The level can be changed, and the branches
+  swell or shrink. "Compare levels" swaps the map for a table of the four
+  levels.
+- **White sits at the bottom** unless the visitor turns the board. Practice
+  picks the side that named the opening, and turns the board back afterwards.
+- **Game counts matter.** No win rate under 100 games, and "wins most" needs at
+  least 3% of games and a lead of 1.5 points. The builder should test these
+  against real counts.
 
-### What leads and what folds away
-
-The biggest risk is showing everything at once. The starting point for the
-prototypes, on a phone:
-
-```
-┌──────────────────────────┐
-│          board           │  stays in view
-├──────────────────────────┤
-│ 1.e4 c6 2.d4 d5     ‹  › │
-│ Caro-Kann Defense        │
-│ One sentence on the idea │
-├────────┬────────┬────────┤
-│ Moves  │ Learn  │ Watch  │  one panel at a time
-├────────┴────────┴────────┤
-│ 3.e5    you 31%  exp 44% │
-│ 3.exd5  you 28%  exp 15% │
-└──────────────────────────┘
-```
-
-(Those percentages are placeholders. Prototypes use real ones.)
-
-- **Moves** opens first: one line per move with its result, at the visitor's
-  level beside experts (2200+). The expert column is our own data, so it is
-  instant. Rare moves collapse into one "Other" line.
-- **Learn** holds the overview, plans, style tags and the link to the full page.
-- **Watch** holds the matched videos. They are matched to an opening, not a
-  move, so they change when the opening changes.
-- **Who plays it** comes from the master games lookup. It loads only when asked
-  for, because that lookup shares a limit of 25 requests a minute.
-- On a desktop the board sits left and the panels right, with more open at once.
+The prototype holds 1,505 named openings with current figures and 1,380 unnamed
+positions counted from 400,000 games of August 2021. Those older figures are for
+the prototype only, and it runs out of moves sooner than the real page would.
+Video pictures are missing because the private page blocks them.
 
 ## Your games, as a second build
 
@@ -195,6 +193,12 @@ prototypes, on a phone:
 - Small samples say so. The least number of games is set from real accounts
   before it ships.
 - Analyse opens the explorer at a position. The explorer works fully without it.
+- **The other way round** (raised by the owner, kept as an option): ask for the
+  games first, then explore them on the board with your play and win rates
+  beside everyone else's. Most people's games thin out after a few moves, so the
+  general figures would carry most positions. For now the general explorer comes
+  first. Comparing levels and comparing with yourself use the same view, so
+  either order can be built without redesigning the page.
 
 ## Data and technical limits
 
@@ -218,7 +222,7 @@ prototypes, on a phone:
 
 ## Order of work
 
-1. **Prototypes.** Built 2026-12-22. The owner picks one on a real phone.
+1. **Prototype.** Built and playtested. The owner approves it on a real phone.
 2. **Data.** Position graph, longer position list, the new response.
 3. **The explorer**, with links from home, opening pages and Analyse.
 4. **Your games.**
@@ -256,7 +260,7 @@ The data work can start before the screens are settled. Launch waits for both.
 
 ## Open for the owner
 
-1. Which prototype, or which parts of each.
+1. Whether the playtested page is the one to build.
 2. The name and place in the menu. "Explore" sits oddly beside "Discover", and
    the phone menu has three tabs on purpose.
 3. Whether 16,000 extra positions is the right start.

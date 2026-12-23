@@ -51754,5 +51754,65 @@
     "verdict": "fixed",
     "contentHash": "4ae3368689245f9d",
     "notes": "Nf3 was suggested after ...dxe4, where the e4-pawn simply takes the knight; replaced with Qe2, O-O-O and the f3 break."
+  },
+  "r1bqrnk1/pp2bppp/2p2n2/3p2B1/3P4/2NBPP2/PPQ1N1PP/R4RK1 b - - 0 11": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "e3a65d5153ee021b",
+    "notes": "The f-file is not open yet, and White has no queenside pawn majority; Black's real counter is ...c5 against d4 with pressure on e3."
+  },
+  "rn1q1rk1/pbp1bpp1/1p2pn1p/3p4/2PP3B/2N1PN2/PP3PPP/2RQKB1R w K - 2 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "d71ebbe963e9caa3",
+    "notes": "cxd5 does not create an isolated pawn here, and Black's 'minority attack' was invented; replaced with Bxf6 and cxd5 shutting in the b7-bishop, and Black's hanging-pawn structure."
+  },
+  "rnbqkbnr/ppp3pp/3p4/5p2/2PPp3/2N5/PP1NPPPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "7956ea3fde4df8eb",
+    "notes": "The Lukin Variation is Black's set-up with ...f5 and ...e4, not White's reply; Black's plan made to fit (...c6 to cover d5)."
+  },
+  "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2NQ4/PP2PPPP/R1B1KBNR b KQkq - 3 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "027b7145f2cce0d9",
+    "notes": "Spelling or castling notation only."
+  },
+  "r1bqkbnr/pppp1p1p/2n5/6N1/4PppP/2N5/PPPP2P1/R1BQKB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "1e65782c0acd4d78",
+    "notes": "After ...h6 the knight has no retreat, so Nxf7 is forced rather than a trade; the usual follow-up is Bc4+ or d4, not Bd3, and Black's key ...d5 was missing."
+  },
+  "rnbqkb1r/ppp2ppp/3p4/4P3/2P1P1n1/8/PP3PPP/RNBQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "83d2deb0ea689060",
+    "notes": "Overview did not say that 4...d6 is a pawn sacrifice; plans missed 5.exd6 Bxd6, the ...f5 strike and the ...Nxf2 trick."
+  },
+  "r1b1kb1r/pp1n1ppp/2p1p3/q2n2B1/3P4/2N1PN2/PP3PPP/R2QKB1R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "6689e874722e467a",
+    "notes": "After ...Nxc3 bxc3 the b-file opens for White, not for Black; White's central plan with e4 was missing."
+  },
+  "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "448e2bc8c817bc61",
+    "notes": "Black's counterplay was aimed at a d4-pawn that disappears after ...cxd4 Nxd4; ...d5, ...Ne4 and the pressure on c4 added."
+  },
+  "rnb1kb1r/1pq2ppp/p2ppn2/8/3NP3/2N1B3/PPP1BPPP/R2Q1RK1 b kq - 3 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "161b8733fe7cb8c1",
+    "notes": "Plans made concrete for the kingside-castling Classical set-up."
+  },
+  "rnbqkbnr/pppp1p1p/6p1/4p3/2P1P3/8/PP1P1PPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "2db4b1088d97da6b",
+    "notes": "The weak square for White to use is d5, not d6; the hit on h8 after Qxd4 and Black's grip on d4 were missing."
   }
 }

@@ -44,6 +44,7 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, buildOpeningTitle, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
+import { branchKey } from '../lib/finishBranch';
 import type { MoveSort } from '../lib/moveSort';
 import { annotationColour, moveSquares } from '../lib/boardArrows';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
@@ -159,6 +160,11 @@ const OpeningDetailPage: React.FC = () => {
         .then((c) => setPlayThrough(() => c))
         .catch(() => setPlayThroughFailed(true));
   }, [labPlayThrough, PlayThrough, playThroughFailed]);
+  // A second door at the play-through's finish (experiment, idea 33): ?lab=branch,
+  // and on Vercel previews, where the owner tries it.
+  const labBranch =
+    new URLSearchParams(location.search).get('lab') === 'branch' ||
+    window.location.hostname.endsWith('.vercel.app');
   const locationState = useMemo(
     () => (location.state ?? {}) as Record<string, unknown>,
     [location.state]
@@ -604,6 +610,29 @@ const OpeningDetailPage: React.FC = () => {
         },
       }
     : null;
+
+  const branchDoor = useMemo(() => {
+    if (!labBranch) return null;
+    const seen = Array.isArray(locationState.playThroughSeen)
+      ? (locationState.playThroughSeen as string[])
+      : [];
+    return {
+      tree: treeData,
+      seen,
+      onGo: (side: 'white' | 'black', reply: TreeNode, from: TreeNode) => {
+        trackEvent('playthrough_branch');
+        navigate(`/opening/${encodeURIComponent(reply.fen)}${location.search}`, {
+          replace: true,
+          state: {
+            playThrough: true,
+            playThroughSide: side,
+            playThroughSeen: [...seen, branchKey(from.fen)],
+          },
+        });
+        openedPlayThrough.current = false;
+      },
+    };
+  }, [labBranch, locationState, treeData, navigate, location.search]);
 
   // Only once the chunk is in hand: until then the page keeps its content.
   const playingThrough = playThroughOpen && !!opening?.moves && !!PlayThrough;
@@ -1248,6 +1277,7 @@ const OpeningDetailPage: React.FC = () => {
               panelSlot={isMobile ? null : practiceSlot}
               onPlans={commonPlans.length > 0 ? readPlans : undefined}
               next={nextLine}
+              branch={branchDoor}
               initialSide={
                 locationState.playThroughSide === 'white' ||
                 locationState.playThroughSide === 'black'

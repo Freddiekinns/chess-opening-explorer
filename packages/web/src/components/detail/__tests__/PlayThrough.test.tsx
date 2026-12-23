@@ -1469,6 +1469,81 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(onGo).toHaveBeenCalledWith('black');
   });
 
+  // Idea 33: 98 of the 231 opening pages Google sends people to have no next line,
+  // so practice ended with nowhere to go.
+  describe('the branch door at the finish', () => {
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const nf3 = new Chess();
+    ['e4', 'c6', 'Nf3'].forEach((m) => nf3.move(m));
+    const node = (name: string, fen: string, gamesPlayed: number, hasChildren = true) => ({
+      name,
+      fen,
+      gamesPlayed,
+      hasChildren,
+      eco: 'B10',
+      move: '',
+      moves: '',
+      descendantCount: 0,
+    });
+    const from = node('Caro-Kann: 2.Nf3', nf3.fen(), 500);
+    const tree = {
+      current: node('Caro-Kann Defense: Main Line', '', 1),
+      ancestors: [{ ...node('Caro-Kann Defense', '', 1), siblings: [] }],
+      siblings: [from],
+      children: [],
+    };
+
+    async function finish(seen: string[] = []) {
+      const onGo = vi.fn();
+      const g = new Chess();
+      moves.forEach((m) => g.move(m));
+      await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, {
+        branch: { tree, seen, onGo },
+      });
+      const plain = global.fetch;
+      global.fetch = vi.fn((url: string) =>
+        url.includes('/tree/children')
+          ? Promise.resolve({
+              ok: true,
+              json: () =>
+                Promise.resolve({
+                  data: {
+                    children: [
+                      node('Rare reply', 'rare', 5),
+                      node('Caro-Kann: 2.Nf3 d5', 'popular', 400),
+                    ],
+                  },
+                }),
+            })
+          : plain(url)
+      ) as unknown as typeof fetch;
+      await watchToTheEnd();
+      fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
+      await tick(600);
+      drop('c7', 'c6');
+      await tick(600);
+      drop('d7', 'd5');
+      await tick(600);
+      fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+      return onGo;
+    }
+
+    it("offers the most played answer to a common move the line doesn't meet", async () => {
+      const onGo = await finish();
+      expect(screen.getByText(/2\.Nf3 instead of/).textContent).toContain(
+        '2.Nf3 instead of 2.d4? 35% of games at your level go that way.'
+      );
+      fireEvent.click(screen.getByRole('button', { name: 'Caro-Kann: 2.Nf3 d5 →' }));
+      expect(onGo).toHaveBeenCalledWith('black', expect.objectContaining({ fen: 'popular' }), from);
+    });
+
+    it("doesn't offer a branch already taken on the way here", async () => {
+      await finish([nf3.fen().split(' ').slice(0, 3).join(' ')]);
+      expect(screen.getByRole('button', { name: 'Back to the page' })).toBeInTheDocument();
+      expect(screen.queryByText(/instead of/)).toBeNull();
+    });
+  });
+
   // Owner, 2026-12-13, overruling critique F19: after the puzzles, the main
   // button took him into a new variation when he wanted the page back. Back to
   // the page leads; the next line and drilling follow.

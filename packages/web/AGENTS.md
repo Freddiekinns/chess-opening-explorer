@@ -240,10 +240,11 @@ play-through (what Practice opens, since `PLAY_THROUGH_ON` in
 a learner stopped even when the tab closed), `playthrough_complete`
 (`{ moves }`, after the test step, once a session), `playthrough_more` (`{ n }`,
 extra puzzles), `playthrough_abandon` (`{ stage, of }`, `of` the line's length
-in plies) and `playthrough_next`, so `practice_*` keeps meaning "played the line
-once". Testing it on production: PostHog can take ~5 minutes to show events, so
-a missing event is not yet a lost one — check the browser's requests to
-`eu.i.posthog.com` for a 200 first. Test traffic is excluded by the project's
+in plies), `playthrough_next` and `playthrough_branch` (the finish's two doors;
+the second is behind `?lab=branch`), so `practice_*` keeps meaning "played the
+line once". Testing it on production: PostHog can take ~5 minutes to show
+events, so a missing event is not yet a lost one — check the browser's requests
+to `eu.i.posthog.com` for a 200 first. Test traffic is excluded by the project's
 test-user filter, keyed on Device ID (= `openingbook:anon-id` in localStorage);
 add a new test browser's id there.
 

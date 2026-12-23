@@ -8,6 +8,8 @@ import { trackEvent } from '../../lib/analytics';
 import { peekTest, prefetchTest, testLevel } from '../../lib/playThroughTest';
 import { useAudio } from '../../hooks/useAudio';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
+import { finishBranch } from '../../lib/finishBranch';
+import type { TreeContext, TreeNode } from '../../hooks/useOpeningTree';
 import styles from './PlayThrough.module.css';
 import { defaultSide } from './blackFamilies';
 
@@ -68,6 +70,13 @@ interface Props {
   onClose: () => void;
   /** The most played named line from here, offered when the session ends. */
   next?: { name: string; move: string; onGo: (side: Side) => void } | null;
+  /** A common reply this line doesn't answer, offered after `next` (`?lab=branch`). */
+  branch?: {
+    tree: TreeContext | null;
+    /** Branches taken on the way here, not to be offered again. */
+    seen: string[];
+    onGo: (side: Side, reply: TreeNode, from: TreeNode) => void;
+  } | null;
   /** The side carried over from the previous line's session, if any. */
   initialSide?: Side;
   /** Told when the learner switches sides, so reopening keeps the choice. */
@@ -142,6 +151,7 @@ export default function PlayThrough({
   onBandChange,
   onClose,
   next,
+  branch: branchDoor,
   initialSide,
   onSideChange,
   panelSlot = null,
@@ -200,6 +210,39 @@ export default function PlayThrough({
   }, [bands, side, level, moves]);
 
   const [stage, setStage] = useState<Stage>('watch');
+  // The finish's second door (experiment, idea 33): the opponent's move this line
+  // doesn't answer, and the most played named line that does. Fetched once the
+  // learner is past Watch, so the finish doesn't grow under their finger.
+  const { tree: doorTree, seen: doorSeen } = branchDoor ?? {};
+  const offBook = useMemo(
+    () =>
+      doorTree && bands
+        ? finishBranch({ moves, fens, bands, side, level, tree: doorTree, seen: doorSeen })
+        : null,
+    [doorTree, doorSeen, bands, moves, fens, side, level]
+  );
+  const offBookFen = offBook?.node.fen;
+  const pastWatch = stage !== 'watch';
+  const [replyFor, setReplyFor] = useState<{ fen: string; reply: TreeNode | null } | null>(null);
+  useEffect(() => {
+    if (!offBookFen || !pastWatch) return;
+    let alive = true;
+    fetch(`/api/openings/fen/${encodeURIComponent(offBookFen)}/tree/children`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((body) => {
+        const children: TreeNode[] = body?.data?.children ?? [];
+        const reply = children.reduce<TreeNode | null>(
+          (a, b) => (a && a.gamesPlayed >= b.gamesPlayed ? a : b),
+          null
+        );
+        if (alive) setReplyFor({ fen: offBookFen, reply });
+      })
+      .catch(() => {}); // no door, rather than an error at the finish
+    return () => {
+      alive = false;
+    };
+  }, [offBookFen, pastWatch]);
+  const offBookReply = replyFor && replyFor.fen === offBookFen ? replyFor.reply : null;
   // Its own events: practice_complete means "played the line once", and a
   // play-through finishes only after the test (Gate C plan).
   // Each step reached, so the last one a learner sends is where they stopped: a
@@ -1273,6 +1316,22 @@ export default function PlayThrough({
                   ? next.name
                   : `${next.name} (${next.move})`}{' '}
                 →
+              </button>
+            </div>
+          )}
+          {branchDoor && offBook && offBookReply && (
+            <div className={styles.next}>
+              <p className={styles.muted}>
+                {moveLabel(offBook.ply, offBook.san)} instead of{' '}
+                {moveLabel(offBook.ply, moves[offBook.ply])}? {pct(offBook.share)} of games{' '}
+                {level === 'all' ? '' : 'at your level '}go that way. Be ready for it:
+              </p>
+              <button
+                type="button"
+                className={`${styles.ghost} ${styles.nextLine}`}
+                onClick={() => branchDoor.onGo(side, offBookReply, offBook.node)}
+              >
+                {offBookReply.name} →
               </button>
             </div>
           )}

@@ -27,7 +27,7 @@ async function walk(browser, W, H) {
   const page = await browser.newPage({ viewport: { width: W, height: H } });
   page.on('pageerror', (e) => issues.push(`page error: ${e.message}`));
   page.on('console', (m) => m.type() === 'error' && log('console error:', m.text()));
-  const url = `${BASE}/opening/${encodeURIComponent(fenArg)}?lab=playthrough`;
+  const url = `${BASE}/opening/${encodeURIComponent(fenArg)}?lab=${process.env.LAB || 'playthrough'}`;
   await page.goto(url, { waitUntil: 'networkidle' });
   const title = (await page.locator('h1').first().innerText()).trim();
   log('PAGE', title);
@@ -136,9 +136,21 @@ async function walk(browser, W, H) {
         await page.waitForTimeout(2000);
         log('BACK', decodeURIComponent(page.url()), 'practising:', await root.count());
       }
+      const door = panel.locator('p', { hasText: 'Be ready for it' }).locator('xpath=following-sibling::button');
+      if (process.env.BRANCH) {
+        if (!(await door.count())) log('BRANCH none');
+        else {
+          log('BRANCH', (await door.innerText()).trim());
+          await door.click();
+          await page.waitForTimeout(2500);
+          log('BRANCH opened', decodeURIComponent(page.url()), 'practising:', await root.count(), '|', (await panel.innerText()).replace(/\s+/g, ' ').slice(0, 120));
+          await snap('branch-open');
+        }
+      }
       break;
     }
-    if ((x = await btn(/Play the line/))) { await snap('watch-intro'); await x.click(); continue; }
+    if (process.env.FAST && (x = await btn(/^Know it already/))) { await snap('watch-intro'); await x.click(); continue; }
+    if ((x = await btn(/Watch the line$|Play the line/))) { await snap('watch-intro'); await x.click(); continue; }
     if ((x = await btn(/^Continue/))) { await snap('watch-pause'); await x.click(); continue; }
     if ((x = await btn(/Now you play it/))) { await snap('watch-end'); await x.click(); continue; }
     if ((x = await btn(/^Test yourself|^Finish|^Next|puzzles? →|surprises? →/))) {
@@ -217,9 +229,10 @@ async function walk(browser, W, H) {
 
 (async () => {
   const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
-  for (const [W, H] of SIZES) {
+  // Sizes side by side: a whole session is a minute or so each.
+  await Promise.all(SIZES.map(async ([W, H]) => {
     try { await walk(browser, W, H); } catch (e) { summary.push({ size: `${W}x${H}`, issues: [`walk crashed: ${e.message.split('\n')[0]}`] }); }
-  }
+  }));
   await browser.close();
   fs.writeFileSync(`${out}/summary.json`, JSON.stringify(summary, null, 2));
   for (const s of summary) console.log(s.size, s.screens ?? '-', 'screens;', s.issues.length ? s.issues.join(' / ') : 'no issues');

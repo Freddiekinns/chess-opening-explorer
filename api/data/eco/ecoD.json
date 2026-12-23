@@ -1330,7 +1330,7 @@
     "moves": "1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 exf3 5. Nxf3 Bg4 6. h3 Bxf3 7. Qxf3 c6 8. Qf2",
     "name": "Blackmar-Diemer Gambit Accepted: Teichmann Defense, Ciesielski Variation",
     "analysis_json": {
-      "description": "The Ciesielski Variation is a solid and strategic response to the Blackmar-Diemer Gambit. By trading the bishop for the knight on f3 and immediately shoring up the center with ...c6, Black aims to neutralize White's initial aggression and consolidate the extra pawn. The resulting game is a tense strategic battle where White must prove compensation for the pawn through superior development and initiative, while Black plays carefully to complete development and convert the material advantage in the long run.",
+      "description": "The Ciesielski Variation arises when White answers the solid Teichmann Defence with 8.Qf2. Black has traded the light-squared bishop for the f3-knight and shored up the centre with ...c6, and the queen retreat protects the d4-pawn while staying on the f-file. White has the bishop pair and a lead in development for the pawn, while Black has a sturdy position without weaknesses. The result is a tense struggle between initiative and material.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -1371,8 +1371,8 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "White aims to complete development rapidly (Be3, O-O-O), maintain pressure against the d5-pawn, and use the open f-file to generate an attack against the black king.",
-        "Black focuses on solidifying the position with moves like ...e6, developing the remaining pieces (...Be7, ...Nbd7), castling short, and gradually neutralizing White's initiative to leverage the extra pawn in the middlegame or endgame."
+        "White aims to complete development rapidly with Bd3 and O-O, bringing the rook to the half-open f-file. The bishop pair and a kingside advance with g4 are the main attacking tools.",
+        "Black focuses on solid moves like ...e6, ...Nbd7 and ...Be7, castling and exchanging pieces. Without weaknesses to attack, White's initiative tends to fade and the extra pawn begins to count."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:05:01.202Z"
@@ -4520,7 +4520,7 @@
       "icsbot": "Morris Counter-Gambit "
     },
     "analysis_json": {
-      "description": "The Morris Countergambit is a sharp and aggressive deviation from the typical London System, where White sacrifices a central pawn to immediately challenge Black's control and open lines for attack. This gambit leads to dynamic, unbalanced positions where initiative and tactical alertness are paramount. It is perfectly suited for aggressive, creative players who enjoy taking calculated risks to dictate the flow of the game from the very beginning.",
+      "description": "The Morris Countergambit is a sharp deviation from the typical London System, where White sacrifices the e-pawn to open the game. After 4.d5 the position is an Albin Countergambit with colours reversed, and White has the extra move Bf4. The d5-pawn cramps Black, and White hopes to regain the pawn or attack before Black is developed. It is perfectly suited for aggressive, creative players who enjoy taking calculated risks from the very beginning.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -4559,8 +4559,8 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White: After the main move 4. d5, White aims to cramp Black, control the center, and use the development lead to build an attack. Key plans involve rapid piece development (Nc3, Nf3), controlling the d-file, and preventing Black from untangling their position.",
-        "Black: The primary goal is to consolidate the extra pawn while neutralizing White's initiative. This involves careful development (e.g., ...Nf6, ...e6), challenging White's central pawn on d5, and being prepared to return the material to simplify into a better endgame."
+        "White: Push d5 to cramp Black, then develop with Nc3 to attack the e4-pawn. Queenside castling supports the d5-pawn, and f3 can open more lines if Black holds on to the pawn.",
+        "Black: Protect the extra pawn with ...Nf6, then challenge the d5-pawn with ...e6 or develop with ...g6 and ...Bg7. Be prepared to return the pawn for easy development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:21:15.974Z"
@@ -104423,7 +104423,7 @@
     "name": "QGD: Orthodox, Main Line, 8...h6 9.Bh4 dxc4 10.Bxc4",
     "scid": "D66",
     "analysis_json": {
-      "description": "This variation of the Orthodox QGD sees Black resolve the central tension with ...dxc4, aiming to free their position and prepare for a timely ...c5 or ...e5 pawn break. The resulting positions are strategically complex, often revolving around White's potential minority attack on the queenside (b4-b5) versus Black's central counterplay. It's a classic battle of long-term plans, ideal for players who appreciate deep strategic maneuvering and understanding pawn structures.",
+      "description": "This variation of the Orthodox QGD sees Black resolve the central tension with ...dxc4, waiting until White's bishop had already moved to d3 so that it needs a second move to recapture. Black then expands with ...b5 and ...a6 and prepares the freeing ...c5 break, or looks for exchanges with ...Nd5. White has more central space and aims for e3-e4. It's a classic battle of long-term plans, ideal for players who appreciate strategic manoeuvring.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -104463,10 +104463,10 @@
         "Activating the 'Bad' Bishop"
       ],
       "common_plans": [
-        "White: Execute the minority attack with a4 and b4-b5 to create a weakness on c6.",
-        "Black: Counter in the center with a timely ...c5 or ...e5 pawn break to seize the initiative.",
-        "White: Control the d4-square and restrict Black's pieces before launching an attack.",
-        "Black: Neutralize queenside pressure and seek activity for the light-squared bishop, often via ...b5 and ...Ba6."
+        "White: Castle and prepare the e3-e4 advance, using the extra central space and the rook on c1 to restrain ...c5.",
+        "Black: Gain time with ...b5, hitting the c4-bishop, then play ...a6 and ...c5 to free the position.",
+        "White: Meet ...b5 with Bd3 and undermine the queenside pawns with a4, before Black has coordinated.",
+        "Black: Exchange pieces with ...Nd5, or develop the light-squared bishop with ...b5 and ...Bb7, where it comes alive once ...c5 is played."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:43:41.996Z"

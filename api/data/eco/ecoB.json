@@ -45759,7 +45759,7 @@
     "name": "Caro-Kann: Panov-Botvinnik, 5...g6 6.Qb3 Bg7 7.cxd5",
     "scid": "B14f",
     "analysis_json": {
-      "description": "This variation of the Panov-Botvinnik Attack leads to a classic Isolated Queen's Pawn (IQP) position, creating a sharp and strategically rich battle. White accepts a long-term structural weakness (the d4 pawn) in exchange for a space advantage, open lines, and immediate initiative. This opening is perfect for dynamic players who enjoy seizing the initiative and launching attacks, while Black's side appeals to those who excel at strategic blockades and exploiting positional weaknesses.",
+      "description": "In this line of the Panov-Botvinnik Attack, White takes on d5 at once and is a pawn up for the moment. Black does not recapture straight away, but castles and brings a knight to b6 to surround the d5-pawn. If Black wins it back, White is left with an isolated d4-pawn; until then White uses the time to develop. It suits players who enjoy a long fight over one key square.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -45802,10 +45802,10 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White aims to use the space advantage to build a kingside attack, often preparing the d4-d5 pawn break to open lines for the pieces.",
-        "Black's primary plan is to blockade the isolated d4-pawn, exchange pieces to reduce White's attacking potential, and exploit the weak pawn in the endgame.",
-        "White often places a rook on c1 to control the open file and a knight on e5 to create threats.",
-        "Black uses the fianchettoed bishop on g7 to exert long-range pressure on White's center and queenside."
+        "White: Hold the d5-pawn for as long as possible, often with Be2-f3 and Nge2, so that Black has to spend time winning it back.",
+        "Black: Castle, then attack the d5-pawn with ...Nbd7-b6 and ...Bf5 to complete development, aiming to regain it.",
+        "White: Use the time Black spends on d5 to castle and put a rook on the open c-file or the half-open e-file.",
+        "Black: Once the d5-pawn falls, blockade the d5-square and press the isolated d4-pawn with the g7-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:35:21.479Z"
@@ -68105,7 +68105,7 @@
     "name": "Sicilian: Closed, 6.Be3 e5 7.Qd2",
     "scid": "B26e",
     "analysis_json": {
-      "description": "The Closed Sicilian with 6.Be3 and 7.Qd2 creates a tense, strategically complex battle where both sides pursue clear, opposing plans. White typically castles queenside and prepares a powerful kingside pawn storm, while Black counters with a queenside expansion, often targeting the white king. This opening is perfect for strategic players who enjoy long-term planning and executing powerful, direct attacks in a more controlled, less tactical environment than the Open Sicilian.",
+      "description": "The Closed Sicilian with 6.Be3 and 7.Qd2 creates a tense, strategically complex battle where both sides pursue clear, opposing plans. White usually castles kingside and prepares f4 and the bishop exchange Bh6, while Black expands on the queenside and keeps a firm grip on the d4-square. This opening is perfect for strategic players who enjoy long-term planning and executing powerful, direct attacks in a more controlled, less tactical environment than the Open Sicilian.",
       "style_tags": [
         "Strategic",
         "Attacking",
@@ -68146,10 +68146,10 @@
         "Race to Attack"
       ],
       "common_plans": [
-        "White: Castle queenside and launch a pawn storm with f2-f4, g3-g4, and h2-h4 to open lines against the black king.",
-        "Black: Counter on the queenside with moves like ...a6 and ...b5-b4 to undermine White's structure and attack the king.",
-        "White: Maneuver the queen and bishop (Qd2, Be3) to support the kingside attack and control central squares.",
-        "Black: Use the fianchettoed bishop on g7 for defense and to pressure White's center, often preparing a ...f5 pawn break."
+        "White: Develop with Nge2, castle kingside, and advance with f2-f4 to open lines against the black king.",
+        "Black: Counter on the queenside with ...Rb8 and ...b5-b4 to push back the c3-knight.",
+        "White: Use the queen and bishop on the c1-h6 diagonal to play Bh6 and exchange Black's king's bishop.",
+        "Black: Develop with ...Nge7, castle, put a knight on d4, and prepare the ...f5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T06:36:17.306Z"
@@ -135649,7 +135649,7 @@
     "name": "Sicilian: Scheveningen, Classical, 7.a4",
     "scid": "B84",
     "analysis_json": {
-      "description": "The Classical Scheveningen with 7.a4 is a highly strategic and nuanced system where White takes immediate prophylactic measures against Black's typical queenside expansion (...b5). This leads to a tense, positional battle where understanding pawn structures and long-term plans is paramount. The game is less about immediate tactical fireworks and more about maneuvering and the slow accumulation of advantages, making it ideal for patient, strategic players.",
+      "description": "The Classical Scheveningen with 7.a4 is a highly strategic and nuanced system where White takes immediate prophylactic measures against Black's typical queenside expansion (...b5). This leads to a tense, positional battle where understanding pawn structures and long-term plans is paramount. The game is less about immediate tactical fireworks and more about manoeuvring and the slow accumulation of advantages, making it ideal for patient, strategic players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -135692,9 +135692,9 @@
       ],
       "common_plans": [
         "White: Control the b5-square, prepare a kingside attack with f2-f4-f5, and exert pressure on Black's d6-pawn.",
-        "Black: Achieve the ...e5 or ...d5 pawn break to challenge White's center, develop pieces harmoniously (e.g., ...Be7, ...0-0, ...Qc7), and prepare a counterattack.",
-        "White: Solidify the center, often by rerouting the c3-knight, and slowly build up pressure on all sectors of the board.",
-        "Black: Neutralize White's space advantage and exploit any weaknesses created by White's expansion, particularly the d4-square and the b4-pawn if it advances."
+        "Black: Achieve the ...e5 or ...d5 pawn break to challenge White's centre, develop pieces harmoniously (e.g., ...Be7, ...O-O, ...Qc7), and prepare a counterattack.",
+        "White: Castle, tuck the king into the corner, and play Be3 and f4 before starting active operations.",
+        "Black: Use the b4-square that a4 weakens, often with ...Nc6-b4, and put pressure on e4 with ...b6 and ...Bb7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:38:49.105Z"

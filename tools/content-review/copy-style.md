@@ -163,13 +163,8 @@ Concrete ideas, explained the way a coach would.
 - **Fried Liver Attack.** White: After 7...Ke6, pile onto the pinned d5-knight
   with Nc3, open the centre with d4 and bring the remaining pieces in fast to
   attack the king stranded in the middle of the board.
-
-Sharpening a vague plan, keeping its idea:
-
-- **Fried Liver, before:** White: Prevent Black from consolidating, trading
+- **Fried Liver Attack.** White: Prevent Black from consolidating, trading
   queens, or finding a safe square for the king.
-- **After:** White: Keep the queens on. The attack is worth more than the
-  missing knight only while Black's king is in danger.
 
 ## How much to change
 

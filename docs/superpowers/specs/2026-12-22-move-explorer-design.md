@@ -60,6 +60,8 @@ still in a normal opening.
 - Every move shows how often it is played and how often it wins, side by side
   and labelled. After a move, the page says in words what it means.
 - Comparing levels is there when asked for, never the default view.
+- The one-page structure led by the map is the right direction (2026-12-23). The
+  map's columns, and one column against tabs, are still his to settle.
 - It must not look or feel vibe-coded. He likes WhyThisMove's idea and not its
   finish.
 
@@ -142,32 +144,70 @@ play-through, not beside it.
 
 ### The page
 
-One page, in one order at every size. The board stays in view throughout: on the
-left on a desktop, on top on a phone. Everything else is one column beside or
-under it. This came out of the playtest
-(`docs/reviews/2026-12-23-move-explorer-playtest.md`), which has the evidence.
+The board stays put and everything else moves beside it (computer) or under it
+(phone). `docs/reviews/2026-12-23-move-explorer-playtest.md` has the evidence,
+and `docs/prototypes/move-explorer/` the clickable version.
 
-1. **Name and result.** What this is, who wins from here, and one sentence on
-   the move just played: how often it is played and how it does against the
-   average.
-2. **The map of next moves.** A branch per move, thicker the more it is played,
-   with the move and its opening name written beside it. Each move shows
-   **Played** (share and number of games) and **White wins** or **Black wins**,
-   and can be sorted by either. When the most played and the most winning moves
-   differ clearly, a line says so. On a desktop the likely replies branch off
-   again; on a phone they are a line of text under each move.
-3. **The idea**, then **Plans** for White and Black. Moves named in a plan are
-   underlined, and pointing at or tapping one draws it on the board. The site's
-   plan reader (`planReferences.ts`) already does the hard part: 1,493 of the
-   1,505 openings in the prototype have a plan it can draw.
-4. **Videos**, with pictures, playing on the page beside the board.
-5. **Where it can lead**: up to four named openings a few moves ahead, as small
-   boards. This is what gives a browsing visitor a reason to click again.
-6. **Who plays it**, where master games are available, and the full page link.
+| Order | Part             | What it holds                                                              |
+| ----- | ---------------- | -------------------------------------------------------------------------- |
+| 1     | **Moves**        | The map: what is played next, how often, and how often it wins             |
+| 2     | **Overview**     | What the opening is, and who it suits                                      |
+| 3     | **Common plans** | White and Black side by side; a move named in a plan is drawn on the board |
+| 4     | **Videos**       | Pictures, playing on the page beside the board                             |
+| 5     | **Studies**      | Lichess studies that cover this position                                   |
+| 6     | **Master games** | Where we have them                                                         |
+| End   | Full page        | A link to the opening's own page                                           |
 
-- **Links to each part** stay in view, so plans and videos are one tap away.
-- **The start** offers well-known openings and a search, for people with no move
-  in mind. Choosing one plays it out on the board.
+The names match the opening page. A part with nothing in it is left out.
+
+**No "Leads to".** An earlier version ended with openings a few moves ahead. The
+map already does that, so it went. A next move without a name of its own now
+says where it usually ends up ("leads to Main Line").
+
+#### The map
+
+- **Reads left to right in the order people ask.** Branch, how often it is
+  played, the move and its name, how often it wins. "Played" sits against the
+  branch because the branch's thickness is that number. The win rate has a small
+  White, draw and Black bar under it and lines up down the right edge.
+- **Next move, then its replies (recommended for a computer).** One move is
+  always open, the most played at first, and shows up to five replies with their
+  names. Pointing at another move opens that one instead. Clicking a reply plays
+  both moves.
+- **Next move only (recommended for a phone).** Two columns leave no room for
+  names at 375px, and the names are what make the map readable.
+- **Not two replies to every move.** It puts 75 pieces of text on the first
+  screen against 64, shows only two replies for each move, and most of them have
+  no name.
+- **Not three steps.** A third column would leave about 150px each, too little
+  for names. One click moves the whole map along instead.
+- **The winner is never hidden.** If the move that wins most would fall under
+  "more moves", it takes the last row.
+
+#### Scrolling
+
+| Over the 60 most played openings     | Computer, 1366x820 | Phone, 375x660 |
+| ------------------------------------ | ------------------ | -------------- |
+| One column, in screens of the panel  | 2.6                | 9.4            |
+| How much of the panel one part fills | 25% to 63%         | 105% to 273%   |
+
+- **A computer gets one column.** A tab would leave a third to three quarters of
+  the panel empty. The links at the top show where you are and jump to a part.
+- **A phone gets one part at a time.** The same links become tabs, so nine
+  screens become one to three. The live opening page shows the risk of a long
+  scroll: only 15 of 108 phone visitors ever had its videos on screen (nightly
+  experiment, 2026-12-22).
+- **Your place is kept.** Play a move while reading plans and you are still at
+  the plans, now for the new position.
+- **The next moves follow you.** Once the map is out of sight, a line of the
+  most played moves sits above what you are reading.
+- **The result of the last move sits under the board** on a computer, in space
+  that was empty, so the map starts higher.
+
+#### The rest
+
+- **The start** offers six openings as small boards and a search, for people
+  with no move in mind. Choosing one plays it out on the board.
 - **All levels is the default.** The level can be changed, and the branches
   swell or shrink. "Compare levels" swaps the map for a table of the four
   levels.
@@ -222,13 +262,31 @@ Video pictures are missing because the private page blocks them.
 
 ## Order of work
 
-1. **Prototype.** Built and playtested. The owner approves it on a real phone.
-2. **Data.** Position graph, longer position list, the new response.
-3. **The explorer**, with links from home, opening pages and Analyse.
-4. **Your games.**
-5. **Decide about the home page**, once there is evidence people use it.
+An outline, not yet a plan: a detailed one follows once the owner approves this
+document. Each step is its own pull request and can be stopped after.
 
-The data work can start before the screens are settled. Launch waits for both.
+1. **Settle the page.** The owner tries the prototype on a real phone and picks
+   the map and the layout.
+2. **Choose the positions and count them.** A script picks the common positions
+   from a sample month, and `tools/analysis/` counts them in its monthly run.
+   This has the longest wait, so it should start first.
+3. **One small response per position**: name, results by level, next moves with
+   their names, and which opening the text comes from. A new API route over the
+   files from step 2, plus today's named openings. It never calls Lichess.
+4. **The page, without the extras.** Board, map, move list, address and the "our
+   numbers stop here" state, behind a switch and out of the menu.
+5. **The content.** Overview, plans, videos, studies and master games, reusing
+   `PlansWithDiagram`, `VideoGallery`, `StudiesGallery` and `MasterGamesCard`,
+   loaded when their part opens.
+6. **Practice**, taken from `PlayThrough.tsx`. That file is about 1,500 lines
+   and tied to the opening page, so expect to pull the shared part out first.
+7. **Open the doors.** The menu, home, opening pages and Analyse link in; search
+   engines are told what to leave alone; the measures below are switched on.
+8. **Your games.** Its own issue.
+9. **Decide about the home page**, once there is evidence people use it.
+
+Steps 2 and 4 can run side by side: the page can start on named openings alone.
+Launch waits for both.
 
 ## Done when (steps 1 to 3)
 
@@ -260,10 +318,13 @@ The data work can start before the screens are settled. Launch waits for both.
 
 ## Open for the owner
 
-1. Whether the playtested page is the one to build.
-2. The name and place in the menu. "Explore" sits oddly beside "Discover", and
+1. The map on a computer: next move and its replies (recommended), or next move
+   only.
+2. One column on a computer and tabs on a phone (recommended), or the same on
+   both.
+3. The name and place in the menu. "Explore" sits oddly beside "Discover", and
    the phone menu has three tabs on purpose.
-3. Whether 16,000 extra positions is the right start.
+4. Whether 16,000 extra positions is the right start.
 
 ## Left to the builder
 

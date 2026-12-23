@@ -66,3 +66,35 @@ plainly wrong, but it is a poor first choice.
 ## Not tested
 
 Real people, a real phone, and playing a video beside the board.
+
+## Second round: the map, and one column against tabs
+
+The owner liked the structure and asked about the map's spacing, how many steps
+it should show, whether "Leads to" repeats it, and whether the content should be
+one column or separate tabs. Every combination was run with the same players.
+One question was added: Kim reads the King's Indian plans while playing four
+more moves. Do the plans and the next moves both stay in view?
+
+| Reading plans while playing on    | Next move in view | Plans in view | Taps |
+| --------------------------------- | ----------------- | ------------- | ---- |
+| One column                        | 0 of 4            | 4 of 4        | 8    |
+| Tabs, next moves above each       | 4 of 4            | 4 of 4        | 4    |
+| One column, next moves follow you | 4 of 4            | 4 of 4        | 4    |
+
+| Map on a computer          | Text on the first screen | Replies shown           |
+| -------------------------- | ------------------------ | ----------------------- |
+| Next move only             | 52                       | none                    |
+| Next move, and its replies | 64                       | five for one move       |
+| Two replies to every move  | 75                       | two for each, few names |
+
+**Verdict:** next move and its replies in one column on a computer; next move
+only, in tabs, on a phone. The space figures behind that are in the spec.
+
+All 14 questions were answered on screen at both sizes, and 230 random positions
+had no faults.
+
+**Found and fixed:** the page named a winning move that was hidden under "more
+moves"; the wrong link lit up while reading plans.
+
+**Limits:** scripted players only. No second blind review, real phone or real
+person yet.

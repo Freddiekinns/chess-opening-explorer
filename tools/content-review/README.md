@@ -87,10 +87,10 @@ Monthly, or whenever enough new pages have been visited.
    the victim were winning.
 
 4. **Fix and record.** Edit the wrong field in `api/data/eco/` as a narrow,
-   one-line change, in British English. Set each page's `verdict` and `notes` in
-   the batch file, then run `node tools/content-review/record.js <batch>`. It
-   hashes the text as it stands, so run it after the fixes. Pages left with a
-   null verdict stay due.
+   one-line change, in British English, written as `copy-style.md` describes.
+   Set each page's `verdict` and `notes` in the batch file, then run
+   `node tools/content-review/record.js <batch>`. It hashes the text as it
+   stands, so run it after the fixes. Pages left with a null verdict stay due.
 
 5. **Commit the batch in one commit**: the views export, the batch file, the
    ledger and the ECO fixes together, with the owner approving the fixes first.

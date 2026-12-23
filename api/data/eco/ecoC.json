@@ -30592,10 +30592,10 @@
         "Utilizing White's space advantage"
       ],
       "common_plans": [
-        "White: Develop pieces to support a kingside attack, often involving Qg4, h4-h5, and piece transfers. Solidify the center and prepare to meet Black's pressure on d4.",
-        "Black: Increase pressure on the d4 pawn with moves like ...Qa5, ...b6, and ...Ba6. Prepare the ...c4 pawn break to undermine White's center and open queenside lines.",
-        "White: Use the open b-file for the rook to create counter-pressure, often after playing a move like a4.",
-        "Black: Maneuver the Ne7 to g6 or f5 to control key squares and support both defensive and offensive operations."
+        "White: Develop pieces to support a kingside attack, often involving Qg4, h4-h5, and piece transfers. Solidify the centre and prepare to meet Black's pressure on d4.",
+        "Black: Increase pressure on the centre with ...Qa5 and ...cxd4, use ...f6 to undermine the e5-pawn, or play ...b6 and ...Ba6 to exchange the problem light-squared bishop.",
+        "White: Play a4 to make room for Ba3, where the bishop eyes the c5-pawn, and use the half-open b-file for a rook.",
+        "Black: Manoeuvre the Ne7 to g6 or f5 to control key squares and support both defensive and offensive operations."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:34:38.669Z"
@@ -56701,7 +56701,7 @@
     "name": "KGA: Scandinavian, Modern, 5.Bb5+ c6",
     "scid": "C36",
     "analysis_json": {
-      "description": "A sharp and modern response to the King's Gambit where Black immediately challenges the center, prioritizing rapid development and initiative over material. By offering a pawn with ...d5 and ...Nf6, Black aims to seize control and exploit White's slightly exposed king position. This opening is ideal for dynamic, aggressive players who are comfortable playing with compensation and enjoy creating tactical problems for their opponent from the outset.",
+      "description": "A sharp and modern response to the King's Gambit where Black immediately challenges the centre, prioritising rapid development and initiative over material. By giving back the gambit pawn with ...d5 and developing with ...Nf6, Black aims to seize control and exploit White's slightly exposed king position. This opening is ideal for dynamic, aggressive players who are comfortable playing with compensation and enjoy creating tactical problems for their opponent from the outset.",
       "style_tags": [
         "Dynamic",
         "Gambit",
@@ -56742,9 +56742,9 @@
         "King Safety"
       ],
       "common_plans": [
-        "Black: After 6.dxc6 bxc6, Black uses the open b-file and active pieces to generate pressure, often targeting White's central pawns and underdeveloped position.",
-        "White: Consolidate the extra pawn, complete development (d4, Nc3, 0-0), control the f-file, and neutralize Black's initiative before the compensation becomes too great.",
-        "Black: Complete development quickly with ...Be7, ...0-0, and ...Rb8 to create threats and challenge White's control.",
+        "Black: After 6.dxc6 bxc6, Black uses the half-open b-file and active pieces to generate pressure, often targeting White's central pawns and underdeveloped position.",
+        "White: Complete development (d4, O-O, Nc3), use the half-open f-file against the advanced f4-pawn, and neutralise Black's initiative; material is level after the exchange on c6.",
+        "Black: Complete development quickly with ...Be7, ...O-O, and ...Rb8 to create threats and challenge White's control.",
         "White: After 6.dxc6 bxc6, White must choose a safe square for the bishop (Be2 or Bc4) and carefully navigate Black's early aggression to reach a better endgame."
       ],
       "version": "1.0",
@@ -106703,7 +106703,7 @@
     "name": "Two Knights: Morphy, Geller Variation",
     "scid": "C59f",
     "analysis_json": {
-      "description": "The Geller Variation is a sharp and highly theoretical line within the Two Knights Defense where Black sacrifices a pawn for a powerful initiative and a cramping central pawn on e4. The resulting positions are double-edged and dynamic, with Black's active pieces and space advantage pitted against White's extra material. This opening is perfect for aggressive, tactical players who enjoy seizing the initiative and are comfortable navigating complex, unbalanced positions.",
+      "description": "The Geller Variation is a sharp and highly theoretical line within the Two Knights Defence where Black sacrifices a pawn for a powerful initiative and a cramping central pawn on e4. The resulting positions are double-edged and dynamic, with Black's active pieces and space advantage pitted against White's extra material. This opening is perfect for aggressive, tactical players who enjoy seizing the initiative and are comfortable navigating complex, unbalanced positions.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -106745,8 +106745,8 @@
         "King Safety"
       ],
       "common_plans": [
-        "Black aims to use the active queen and e4-pawn to create threats, develop rapidly with ...Bd6 and ...O-O, and prevent White from consolidating.",
-        "White's plan is to neutralize Black's initiative, challenge the e4-pawn (often with f3), complete development, and aim to convert the extra pawn in the middlegame or endgame."
+        "Black aims to use the active queen and e4-pawn to create threats, develop rapidly with ...Bc5 and ...O-O, and prevent White from consolidating.",
+        "White's plan is to hold the attacked e5-knight with f4, guard f2 with Rf1 if Black plays ...Bc5, drive the queen away with c3, and aim to convert the extra pawn later."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:19:46.526Z"
@@ -116601,7 +116601,7 @@
       "eco_js": "Ruy Lopez: Open Berlin Defense: l'Hermet Variation"
     },
     "analysis_json": {
-      "description": "The l'Hermet Variation is a sharp and ambitious attempt against the Open Berlin, where White sacrifices a pawn with 6. dxe5 for a powerful and lasting initiative. This line leads to complex, strategically rich positions where White's space advantage and active pieces compensate for the material deficit. It is ideal for aggressive, strategic players who are comfortable playing with long-term compensation and enjoy posing difficult problems for their opponent from the early middlegame.",
+      "description": "The l'Hermet Variation sidesteps the Berlin endgame. White takes on e5 and lets Black capture the b5-bishop, because 6...Nxb5 7.a4 traps the knight and wins the piece back. Material ends level and queens stay on, with White's e5-pawn giving a space advantage. It is ideal for aggressive, strategic players who are comfortable playing with a space advantage and enjoy posing difficult problems for their opponent from the early middlegame.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -116642,8 +116642,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Use the advanced e-pawn (often on e6) to cramp Black and create weaknesses. Control the a-file after trapping and exchanging the knight on b5. Develop pieces to build pressure on Black's constrained position.",
-        "Black: Consolidate the position and neutralize White's initiative. Challenge White's central control, often with a ...c5 pawn break. Carefully untangle pieces and seek counterplay by exploiting White's potential overextension."
+        "White: After 6...Nxb5, play 7.a4 to win the piece back, then use the e5-pawn to cramp Black and bring the queen to an active central square.",
+        "Black: Take the bishop with ...Nxb5 and, once White attacks the knight with the a-pawn, return the piece by putting a knight on d4. Then challenge the e5-pawn with ...d5 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:08:14.877Z"

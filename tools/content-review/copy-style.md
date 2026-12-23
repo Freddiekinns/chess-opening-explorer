@@ -40,15 +40,18 @@ prompt covers chess accuracy.
   overview, but still explain the idea, not just list moves.
 - Fix a plan that is wrong, vague or generic. "Create counterplay against
   White's centre" says nothing; name the break or the target.
-- Leave a plan that is already concrete and correct. When you sharpen a vague
-  one, keep its idea and keep it short: make it specific, not different.
+- Leave a plan that is already concrete and correct. A plan that names specific
+  things to aim for or stop is concrete, even if it is short.
+- When you sharpen a vague plan, keep every idea it had and keep it short: make
+  it specific, not different. Never drop an idea to make room for a new one.
 
 ### Reviewer
 
 - Reject an overview that has lost the feel of the opening, become too technical
   for a newer player, or doesn't sound like a person wrote it.
-- Reject a plan that is still vague, and a plan rewritten when the original was
-  already concrete and correct.
+- Reject a plan that is still vague, a plan rewritten when the original was
+  already concrete and correct, and a rewrite that drops any of the original's
+  ideas.
 
 ## What good looks like
 
@@ -163,13 +166,11 @@ Concrete ideas, explained the way a coach would.
 - **Fried Liver Attack.** White: After 7...Ke6, pile onto the pinned d5-knight
   with Nc3, open the centre with d4 and bring the remaining pieces in fast to
   attack the king stranded in the middle of the board.
-
-Sharpening a vague plan, keeping its idea:
-
-- **Fried Liver, before:** White: Prevent Black from consolidating, trading
+- **Fried Liver Attack.** White: Prevent Black from consolidating, trading
   queens, or finding a safe square for the king.
-- **After:** White: Keep the queens on. The attack is worth more than the
-  missing knight only while Black's king is in danger.
+
+That last one is short, but it names three things to stop, so it is already
+concrete. Leave plans like it alone.
 
 ## How much to change
 

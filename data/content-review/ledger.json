@@ -51514,5 +51514,65 @@
     "verdict": "fixed",
     "contentHash": "7a15fcb83dbfb22c",
     "notes": "Not a Catalan structure with Black's double fianchetto; Black's usual breaks are ...c5 and ...d5. Spelling or castling notation."
+  },
+  "rnbqk2r/pp3ppp/4pn2/2pP4/3P4/P1P2P2/4P1PP/R1BQKBNR b KQkq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "3ac3dd6cf0f962a7",
+    "notes": "After cxd5 there is no c4-pawn to attack; the c3-pawn is the target, and ...Nxd5 was missing. Spelling or castling notation."
+  },
+  "r1b1kbnr/2qp1ppp/p1n1p3/1p6/3NP3/2NBB3/PPP2PPP/R2QK2R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "9db873776f9f7d89",
+    "notes": "Taking on b5 is a piece sacrifice, not an exchange, and not an established idea here; the real decision is Nxc6. Spelling or castling notation."
+  },
+  "r2qk2r/1p1bbppp/p1nppn2/6B1/3NPP2/2N5/PPPQ2PP/2KR1B1R w kq - 1 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "3fbd0334e748fd54",
+    "notes": "White's own bishop on g5 blocks g4-g5; the usual plan is Nf3 with e5 or Bxf6 and f5. Spelling or castling notation."
+  },
+  "rnbqkbnr/p2p1ppp/2p5/1B2p3/4P3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "23721ef75cc0c55c",
+    "notes": "Spelling or castling notation only."
+  },
+  "rnbqk1nr/pppp1ppp/8/b2Np3/2P5/8/PP1PPPPP/R1BQKBNR w KQkq - 4 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "d78ebe96f36818bd",
+    "notes": "The c3-knight was never pinned (White has a pawn on d2); Black's key reply ...c6 was missing. Spelling or castling notation."
+  },
+  "rn1qkbnr/ppp1pppp/3p4/8/2PP4/5b2/PP2PPPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "ccf5a63a628ea6b3",
+    "notes": "The g-file is half-open and only after gxf3. Spelling or castling notation."
+  },
+  "rnbqkbnr/pp2pppp/2p5/3p4/4P3/2N4P/PPPP1PP1/R1BQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "78af2c5e96d7b1ee",
+    "notes": "Spelling or castling notation only."
+  },
+  "rnbq1rk1/ppp2pp1/4pb1p/3p4/2PP4/2N1PN2/PP3PPP/2RQKB1R b K - 1 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "820777a89690058e",
+    "notes": "cxd5 and ...exd5 leaves Black with a c-pawn, so there is no isolated queen's pawn; the plan is the minority attack, and Black's ...dxc4 and ...e5 was missing. Spelling or castling notation."
+  },
+  "r1bq1rk1/pp1nbpp1/2p1pn1p/3p2B1/2PP4/2NBPN2/PP3PPP/2RQK2R w K - 0 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "dd939ed67245ade0",
+    "notes": "The g5-bishop is dark-squared; the minority attack needs cxd5 and ...exd5 first; Black's main ...dxc4 and ...b5 was missing. Spelling or castling notation."
+  },
+  "rnbqkb1r/pppp1ppp/4p3/8/2PPn3/5N2/PP2PPPP/RNBQKB1R w KQkq - 2 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "fb9aeac9d412265e",
+    "notes": "4.a3 stops the check on b4 rather than preparing b4. Spelling or castling notation."
   }
 }

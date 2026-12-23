@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1p3/8/3PP3/5N2/P4PPP/R1BQKB1R w KQkq - 1 9",
+      "name": "QGD: Semi-Tarrasch, 6.e4, 8.cxd4 Nc6",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "There is no isolated queen's pawn: White has pawns on d4 and e4 and Black has a queenside majority. ...Bb4+ does not control d5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "2rqkb1r/pp1bpppp/2np1n2/6B1/3NP3/2N5/PPPQ1PPP/R3KB1R w KQk - 7 8",
+      "name": "Sicilian: Richter-Rauzer, Larsen, 7.Qd2 Rc8",
+      "eco": "B61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans rewritten around ...Nxd4, ...Qa5 and the exchange sacrifice on c3; White's e5 break was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqr1k1/pp1nbpp1/2p2n1p/3p2B1/3P4/2NBPN2/PPQ2PPP/R4RK1 w - - 0 11",
+      "name": "QGD: Exchange, Main Line, 9.Nf3 Re8 10.O-O h6",
+      "eco": "D36",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The choice ...h6 puts to the g5-bishop was missing, and plan 4 did not say how the c8-bishop is freed.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2q1rk1/pp2ppbp/2n3p1/8/2BPP1b1/4B3/P3NPPP/R2Q1RK1 w - - 1 12",
+      "name": "Gruenfeld: Classical Exchange, Main Line, 11.cxd4 Bg4",
+      "eco": "D88",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The main line 12.f3 Na5 was missing; plan 3 was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2ppp/4pn2/3p4/2PP4/P1P1PP2/6PP/R1BQKBNR b KQ - 0 7",
+      "name": "Nimzo-Indian: Saemisch, 5...O-O 6.f3 d5 7.e3",
+      "eco": "E27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's ...d5 holds up e4, so White has to prepare it with cxd5, Bd3 and Ne2; that was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/pp3pbp/3p2p1/2pPp3/2P1P3/2NB4/PP3PPP/R1BQK1NR b KQkq - 3 6",
+      "name": "Old Benoni: Czech, 3.c4 d6 4.e4 g6 5.Nc3 Bg7 6.Bd3",
+      "eco": "A44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The locked centre and the job of the bishop on d3 were not explained; plan 1 recommended f4, which gives Black the e5-square, as the main idea.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1qrk1/ppp1p1bp/3p1np1/3P1p2/2P5/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 8",
+      "name": "Dutch: Leningrad, Main Line, 7.Nc3 Qe8 8.d5",
+      "eco": "A87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Why White plays 8.d5 (to meet ...e5 with dxe6) was not explained.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kb1r/pp1ppppp/1qn2n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 3 6",
+      "name": "Sicilian: Open, 2...Nc6, 5...Qb6",
+      "eco": "B33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "After 6.Nb3 the b2-pawn is shielded, so plan 3 made no sense; ...Bb4 and White's Be3 gaining time were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1kb1r/1pq2ppp/p2ppn2/6B1/3NPP2/2N2Q2/PPP3PP/R3KB1R b KQkq - 2 8",
+      "name": "Sicilian: Najdorf, 7.f4 Qc7 8.Qf3",
+      "eco": "B96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "g4-g5 needs Bxf6 first, as the bishop stands on g5; Black's ...Nbd7 and ...Bb7 set-up was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1p1p/2n3p1/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 4",
+      "name": "Spanish: Fianchetto, 4.d4",
+      "eco": "C60",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's usual ...exd4 and ...Bg7 were not explained; plans 1 and 2 were vague.",
+      "severity": "minor"
+    }
+  ]
+}

@@ -78887,7 +78887,7 @@
     "name": "Sicilian: Open, 2...Nc6, 5...Qb6",
     "scid": "B33b",
     "analysis_json": {
-      "description": "This variation of the Open Sicilian is a provocative and dynamic choice where Black immediately challenges White's central knight with 5...Qb6. The character of the game is sharp and concrete, as Black aims to disrupt White's standard development and fight for the initiative from the outset. This opening is well-suited for aggressive, tactical players who enjoy steering the game into less-trodden paths and are comfortable with early complications.",
+      "description": "With 5...Qb6 Black attacks the knight on d4 a second time and asks White what to do with it. The usual answer, 6.Nb3, steps back and also blocks the queen's view of the b2-pawn. Black has pushed the knight to a less active square, but the queen may have to move again when White plays Be3. Black goes on with ...e6 and then either ...Bb4, which puts pressure on White's centre, or a quieter set-up with ...d6. It is a handy way to avoid the most heavily studied Sicilians.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -78928,9 +78928,9 @@
         "Disrupting White's coordination"
       ],
       "common_plans": [
-        "Black: After White's knight moves (usually 6.Nb3), Black often plays ...e6 to prepare ...d5 and solidify the center, using the active queen to create queenside pressure.",
-        "White: Solidify the center, complete development (e.g., Be3, Be2, O-O), and try to exploit the slightly exposed position of Black's queen.",
-        "Black: Create threats against the b2-pawn and challenge White's control of the light squares.",
+        "Black: After White's knight moves (usually 6.Nb3), Black often plays ...e6 to prepare ...d5 and solidify the centre, using the active queen to create queenside pressure.",
+        "White: Step back with Nb3, play Be3 to gain time against the queen, then complete development with Bd3 and O-O.",
+        "Black: Play ...e6 and ...Bb4 to pin or exchange the c3-knight, which protects the e4-pawn.",
         "White: Prepare a central expansion with f2-f4 to challenge Black's setup and gain a space advantage."
       ],
       "version": "1.0",
@@ -115715,7 +115715,7 @@
     "name": "Sicilian: Richter-Rauzer, Larsen, 7.Qd2 Rc8",
     "scid": "B61d",
     "analysis_json": {
-      "description": "The Larsen Variation of the Richter-Rauzer is a sharp and theoretically rich system where both sides engage in a tense, double-edged struggle. White typically castles queenside and prepares a direct kingside attack, while Black's key move 7...Rc8 signals an intent to seize the c-file and launch a potent queenside counter-attack. This opening is perfect for combative players who thrive in complex, tactical positions where initiative and precise calculation are paramount.",
+      "description": "Instead of the usual ...e6, Black brings the bishop to d7 and the rook to c8 first, so that the rook will bear down on the knight on c3 once Black's own knight leaves c6. White nearly always castles queenside, which puts the king on the same file. Black often opens it by trading knights on d4, then swings the queen to a5. White has a small lead in development and tries to use it with f4 and e5 before Black's king finds shelter. Both sides play for the attack, so the game quickly becomes sharp.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -115756,8 +115756,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm (g4-h4-g5), exchange on f6 to damage Black's pawn structure, and attack the Black king.",
-        "Black: Control the c-file, launch a queenside counter-attack with ...b5-b4, challenge White's center, and create threats against the exposed White king."
+        "White: Castle queenside, then play f4 and e5 to open the centre while Black's king is still there. Bxf6 first can also damage Black's pawns.",
+        "Black: Trade knights with ...Nxd4, bring the queen to a5 and press down the c-file. Giving up a rook for the knight on c3 is a common way to break open White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:00:11.504Z"
@@ -147712,7 +147712,7 @@
     "name": "Sicilian: Najdorf, 7.f4 Qc7 8.Qf3",
     "scid": "B96g",
     "analysis_json": {
-      "description": "This line of the Sicilian Najdorf represents one of the most aggressive and theoretically challenging battlegrounds in chess. White's setup with 7.f4 and 8.Qf3 signals a direct intention to launch a kingside attack, often involving a pawn storm after castling long. Black's flexible 7...Qc7 prepares to fight for central control and generate queenside counterplay, leading to incredibly sharp, double-edged positions. This opening is perfect for fearless, tactical players who thrive on complexity and are willing to engage in a high-stakes fight for the initiative right from the start.",
+      "description": "This is one of the most aggressive lines in the whole Sicilian. White's queen on f3 supports both g4 and the e5 push, and White will castle queenside on the next move or two. Black leaves the king in the centre for now and plays ...Nbd7, so that a trade on f6 can be answered by the other knight, and then pushes ...b5. White often looks for a sacrifice before Black is ready. The theory is long, and it's risky for either side to play the line without knowing it.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -147755,10 +147755,10 @@
         "Exploiting the Pin on f6"
       ],
       "common_plans": [
-        "White: Castle long (0-0-0) and launch a kingside pawn storm with g4-g5, aiming to open lines against the black king.",
-        "Black: Develop on the queenside with ...b5-b4, creating counterplay against the white king or undermining White's center.",
-        "White: Look for tactical sacrifices, particularly on e6 or f6, to break through Black's defensive structure.",
-        "Black: Challenge White's central pawn on e4 and aim to neutralize the pressure from the Bg5."
+        "White: Castle queenside and play g4, then exchange with Bxf6 and push g5 to drive the recapturing knight away.",
+        "Black: Play ...b5 and ...Bb7 to attack the e4-pawn, with ...b4 to follow, chasing the c3-knight.",
+        "White: Look for sacrifices such as Nd5 or a bishop capture on e6 to open lines against the uncastled king.",
+        "Black: Back up the f6-knight with ...Nbd7 and develop with ...Be7 to take the sting out of the bishop on g5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:41:28.781Z"

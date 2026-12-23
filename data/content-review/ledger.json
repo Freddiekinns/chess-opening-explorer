@@ -52234,5 +52234,65 @@
     "verdict": "fixed",
     "contentHash": "86c54247b86e8c24",
     "notes": "The c5-square holds Black's own pawn, so a knight cannot go there; White's e4-e5 break, the point of 12.Re1, was missing."
+  },
+  "rnbqkb1r/1p3ppp/p2ppn2/8/2PNP3/3B4/PP3PPP/RNBQ1RK1 b kq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "e1f684e813cd5cf4",
+    "notes": "Black's Hedgehog set-up and the freeing ...d5 were missing, and plan 4 named ...e5 as the main break."
+  },
+  "rnbqk1nr/pp2ppbp/6p1/2pp4/8/3P1NP1/PPP1PPBP/RNBQ1RK1 b kq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b64d9c75d280de96",
+    "notes": "Called symmetrical although Black holds the centre with c5 and d5; plans 3 and 4 were generic."
+  },
+  "rn1qkb1r/pp2pppp/2p2n2/3p4/2P3b1/1P3N2/PB1PPPPP/RN1QKB1R w KQkq - 3 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "a7216c060aeb7321",
+    "notes": "The bishop on g4 does not pin the f3-knight (the e2-pawn stands between it and the queen); plans rewritten around ...e5 and Ne5."
+  },
+  "rn1qkb1r/pp2pppp/2p2n2/3p4/2P3b1/1P3N2/PB1PPPPP/RN1QKB1R w KQkq - 2 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "636a424a525ab0e9",
+    "notes": "No pin on f3 (e2-pawn in the way), and White must control e5, not e4, to stop Black's break."
+  },
+  "rnbqkb1r/ppp2ppp/3p4/3QP3/4n3/5N2/PPP2PPP/RNB1KB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "27163bf6fb5581b8",
+    "notes": "The point of 5.Qd5 (it attacks the e4-knight) and the main reply 5...Nc5 6.Bg5 were missing."
+  },
+  "rnb1k1nr/pp1ppp1p/6p1/q1pP4/2P5/2P5/P3PPPP/R1BQKBNR w KQkq - 1 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "ce09fa811c60d52d",
+    "notes": "Overview was padded and plan 2 suggested Qb1; the weak dark squares left by ...Bxc3+ were missing."
+  },
+  "rnbqkbnr/pp3ppp/4p3/2pP4/2p5/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b8e2909d2b361b21",
+    "notes": "Described as a sharp Benoni; the usual 5...exd5 6.Qxd5 leads to an early queen trade with a small White edge."
+  },
+  "r1bqk1nr/pp3pbp/2np2p1/2p1p3/4PP2/2NP2P1/PPP3BP/R1BQK1NR w KQkq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "831ee1657422f8a2",
+    "notes": "The hole on d5 and the grip on d4, the point of the Botvinnik set-up, were not explained; f5 added to White's plan."
+  },
+  "r1bqk1nr/pp1p1pbp/2n3p1/1Bp1p3/3PP3/2P2N2/PP3PPP/RNBQ1RK1 b kq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "96b12a89a7dbcd4d",
+    "notes": "White gives up the d-pawn; the page spoke of sacrificing structure and an isolated pawn."
+  },
+  "rnbqkbnr/p3pppp/8/1ppP4/2p1P3/8/PP3PPP/RNBQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "3ec10bbf26b56fe4",
+    "notes": "Black holds the c4-pawn with ...b5; plan 2 sent a knight to c4, where Black's own pawn stands."
   }
 }

@@ -27448,7 +27448,7 @@
     "name": "Reti: KIA, 2...c5 + 3...g6",
     "scid": "A08",
     "analysis_json": {
-      "description": "This opening features a symmetrical, double-fianchetto setup where both sides develop their king's bishop to control the long diagonal. It leads to a highly strategic and flexible game, characteristic of the King's Indian Attack, where understanding subtle piece placement and timing pawn breaks is paramount. This system is perfect for patient, positional players who enjoy maneuvering and building pressure slowly rather than engaging in early, sharp confrontations.",
+      "description": "This is a King's Indian Attack in which Black also puts a bishop on the long diagonal. White has let Black take the centre for now; with colours reversed it is a King's Indian Defence with an extra move for White. White prepares e4 to challenge the pawn on d5, while Black has more space and can build further with ...Nc6 and ...e5. The early moves are quiet, and the real fight starts when one side pushes a central pawn.",
       "style_tags": [
         "System-based",
         "Positional",
@@ -27491,8 +27491,8 @@
       "common_plans": [
         "White's Plan: Prepare and execute the e2-e4 pawn break to challenge Black's central control and open lines for the fianchettoed bishop.",
         "Black's Plan: Counter White's central ambitions, often with ...e5 or a ...d4 push, and seek queenside counterplay with ...b5.",
-        "Both sides maneuver to improve piece placement before committing to a central pawn break, aiming to break the symmetry favorably.",
-        "Utilize the long diagonals created by the fianchettoed bishops for long-range pressure."
+        "White: Back up the e4 advance with Nbd2 or Re1, and if Black builds a big centre with ...e5, be ready to strike at it with c4 as well.",
+        "Black: Develop with ...Nc6, ...Nf6 and ...O-O, then answer White's push to e4 either by exchanging pawns or by pushing past with ...d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:50:08.391Z"
@@ -35383,7 +35383,7 @@
       "chronos": "English: Capablanca's variation"
     },
     "analysis_json": {
-      "description": "The English: Capablanca variation is a strategically complex and flexible system where Black adopts a solid Slav setup and then actively challenges White with the move 4...Bg4. This pin on the f3-knight creates immediate tension, forcing White to address the threat and often leading to a rich middlegame where positional understanding and tactical alertness are both crucial. It suits players who enjoy a nuanced battle, blending solid structure with active piece play to disrupt the opponent's plans.",
+      "description": "Black answers White's quiet English set-up with Slav pawns on c6 and d5 and brings the bishop out to g4 before playing ...e6. That is the point of the line: the light-squared bishop, often a problem piece in these structures, is already outside the pawn chain. It eyes the knight on f3 and may be traded for it. White's bishop on b2 looks down the long diagonal, and the usual plan is to finish development before opening the centre. The game is slow and balanced.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -35424,10 +35424,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Play Ne5 to challenge the pinning bishop, forcing a decision. Complete development with g3 and Bg2 (a double fianchetto) to control the light squares. Prepare the e2-e4 pawn break to challenge Black's central control.",
-        "Black: Maintain the pin and pressure on f3. Develop pieces to support the d5-pawn (e.g., ...e6, ...Nbd7). Decide whether to exchange on f3 to damage White's pawn structure or retreat the bishop to maintain the tension.",
-        "White: Control the long diagonal with the Bb2, often rerouting the f3-knight (e.g., to d2 after an exchange) and preparing queenside expansion with a3 and Rb1.",
-        "Black: Create a solid pawn chain with ...e6, preparing to challenge White's fianchettoed bishop and develop the queenside pieces. Look for opportunities to open the c-file for the rook."
+        "White: Play Ne5 to ask the bishop where it is going, or allow the exchange on f3. Develop with g3 and Bg2, then d3 and Nbd2 to prepare e4.",
+        "Black: Support the d5-pawn with ...e6 and ...Nbd7, and decide whether to swap the bishop for the knight on f3 or drop it back to h5 when White plays h3.",
+        "White: Keep the b2-bishop's diagonal open to control d4 and e5, and prepare queenside expansion with a3 and b4.",
+        "Black: Once ...e6, ...Nbd7 and ...Bd6 are in, look for the ...e5 advance to gain space and blunt the b2-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:33:50.483Z"
@@ -36173,7 +36173,7 @@
       "eco_js": "Reti Opening: Anglo-Slav Variation, Capablanca Variation"
     },
     "analysis_json": {
-      "description": "The Anglo-Slav, Capablanca Variation is a highly strategic and nuanced system where Black meets White's hypermodern flank setup with a solid Slav pawn structure and the provocative pin ...Bg4. The game revolves around the central tension between White's long-range control, particularly from the fianchettoed bishop on b2, and Black's attempt to disrupt White's coordination with the pin on the f3-knight. This opening is perfect for patient, strategic players who enjoy a complex battle of ideas and maneuvering for subtle, long-term advantages.",
+      "description": "White holds back the d-pawn and lets the bishop on b2 watch the centre from a distance, while Black builds a Slav centre with pawns on c6 and d5. With 4...Bg4 Black develops the bishop before ...e6 would shut it in, and will often give it up for the knight on f3. In that case Black has a firm centre and easy development, and White has the pair of bishops as a small long-term plus. The play is more about manoeuvring than tactics, with both sides choosing their moment for a pawn break.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -36213,9 +36213,9 @@
         "Pawn Break Timing"
       ],
       "common_plans": [
-        "White: Break the pin with Ne5 or h3, complete development, and use the Bb2 to pressure Black's center, often preparing a timely d4 push.",
-        "Black: Maintain pressure with the pin, develop harmoniously with ...e6, ...Be7, and ...Nbd7, and prepare the central ...e5 pawn break to challenge White's setup.",
-        "White: Control the e4-square to prevent Black's freeing pawn break and reroute the knight from f3 if necessary.",
+        "White: Question the bishop with Ne5 or h3, then finish development with g3 and Bg2 or with e3 and Be2.",
+        "Black: Develop with ...e6, ...Nbd7 and ...Bd6, and prepare the ...e5 break to challenge White's set-up.",
+        "White: Keep a grip on the e5-square to hold back Black's ...e5 break, then play d3 and Nbd2 and look for e4.",
         "Black: Decide whether to exchange on f3 (doubling White's pawns but giving up the bishop pair) or retreat the bishop to maintain the tension."
       ],
       "version": "1.0",
@@ -76083,7 +76083,7 @@
       "ct": "Pterodactyl Defense, Fianchetto"
     },
     "analysis_json": {
-      "description": "The Queen Pteranodon is a sharp and strategically complex variation where Black immediately challenges White's structure. By trading the powerful fianchettoed bishop for a knight, Black inflicts doubled, weak pawns on White's queenside, creating long-term targets. This opening leads to highly unbalanced and dynamic positions, ideal for creative players who thrive on strategic imbalance and are comfortable fighting for the initiative from a position with unique structural features.",
+      "description": "In the Queen Pteranodon Black gives up the bishop from g7 to double White's c-pawns, then sends the queen to a5 to attack the one on c3. No other white pawn can protect c3 or c4, so both may become targets in a long game. White has the two bishops and more space, and with Black's dark-squared bishop gone, the squares around the black king are harder to defend. It is an offbeat, unbalanced line where the queen on a5 has to earn its keep.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -76124,8 +76124,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "Black: Exert pressure on the c4 and c3 pawns with the queen and other pieces, often playing ...f5 to challenge White's center, and developing the queenside knight to attack the weak pawns.",
-        "White: Solidify the center (often with e2-e4), utilize the long-term advantage of the bishop pair, neutralize the pressure on the c-pawn (e.g., with Qc2 or Qb1), and seek to punish Black's slightly exposed queen."
+        "Black: Attack c3 with the queen, play ...f5 to hold back White's e-pawn, and bring the queenside knight through d7 to b6 to hit the c4-pawn.",
+        "White: Cover c3 with Bd2 or Qc2, build the centre with e4, and use the dark-squared bishop against the weak squares around Black's king, such as the h6-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:39:13.596Z"

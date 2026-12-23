@@ -38317,7 +38317,7 @@
       "icsbot": "Yefimov Gambit, QGA "
     },
     "analysis_json": {
-      "description": "The Yefimov Gambit is a sharp and ambitious response within the Queen's Gambit Accepted, creating a highly unbalanced and dynamic struggle. Black immediately challenges White's central space with a queenside pawn gambit, aiming for active piece play and counter-attacking chances. This opening is perfect for aggressive, tactical players who thrive in complex positions and are comfortable playing with the initiative rather than for static equality.",
+      "description": "The Yefimov Gambit is a sharp line in which Black props up the pawn on c4 with ...b5 instead of letting White take it back. The pawns on b5, c4 and c5 take up a lot of room on the queenside, while White has a strong centre with pawns on d5 and e4. White normally hits the b5-pawn at once with a4, and Black then has to choose between pushing past with ...b4 and giving back material for activity. Neither side has developed a piece yet, but White's centre gives the easier game if it holds.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -38357,8 +38357,8 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Play a4 to undermine Black's queenside, consolidate the central d5-pawn, and use the space advantage to develop an attack.",
-        "Black: Secure the c4 square for a knight, generate queenside counterplay against White's extended structure, and challenge White's central control."
+        "White: Strike with a4 at once. If Black replies ...b4, take on c4 with the bishop, develop a knight to f3 and push e5 when the pieces are out.",
+        "Black: When White attacks b5 with the a-pawn, reply ...Nf6 to hit the e4-pawn, and use ...e6 to chip away at the d5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:57:26.368Z"
@@ -39112,7 +39112,7 @@
     "name": "QGA: 3.Nf3 c5 4.d5 e6 5.Nc3",
     "scid": "D21n",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted immediately leads to a sharp, dynamic struggle reminiscent of the Benoni Defense. White establishes a strong space advantage with the d5 pawn, while Black aims to undermine this central bastion and generate counterplay, often on the queenside. The game is characterized by a tense battle for control of key squares and the initiative, suiting players who are comfortable with complex, unbalanced positions.",
+      "description": "By pushing to d5 White has chosen space over regaining the c4-pawn at once, and Black's ...e6 challenges that pawn straight away. The structure hints at a Benoni, but the game often turns out simpler: after 5...exd5 6.Qxd5 the queens tend to come off, and White's quicker development counts for more than any attack. White will win back the pawn on c4 and has a small edge. Black has a sound position and a queenside pawn majority to use later.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -39154,8 +39154,8 @@
         "Central and kingside expansion (White)"
       ],
       "common_plans": [
-        "White: Support the d5 pawn, often with e4. Develop pieces to control the center and prepare a kingside attack. Restrict Black's queenside counterplay.",
-        "Black: Exchange on d5 (exd5) to open the e-file and challenge White's center. Develop the queenside with moves like ...a6 and ...b5. Target the d5 pawn and create weaknesses in White's camp."
+        "White: Meet 5...exd5 with 6.Qxd5 Qxd5 7.Nxd5, when the knight eyes the c7-square, then regain the c4-pawn with e4 and Bxc4.",
+        "Black: Exchange with 5...exd5, cover the c7-square with ...Bd6 after the queens come off, and develop with ...Ne7 or ...Be6 to challenge the knight on d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:01:45.535Z"

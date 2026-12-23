@@ -66621,7 +66621,7 @@
       "icsbot": "Botvinnik Defense, Sicilian Closed "
     },
     "analysis_json": {
-      "description": "The Botvinnik setup against the Closed Sicilian creates a complex and strategic battle where both sides often mirror each other's fianchetto. White's f4-pawn signals aggressive intentions on the kingside, while Black's characteristic ...e5 move directly challenges the center, leading to a tense, often locked pawn structure. This opening is ideal for patient, strategic players who excel at long-term planning, maneuvering for control of key squares like d5, and understanding subtle pawn breaks.",
+      "description": "The Botvinnik set-up gives Black a firm grip on the dark squares, with pawns on c5, d6 and e5 and the bishop behind them on g7. It makes d4 very hard for White to achieve, but it leaves a hole on d5 that Black's pawns can no longer guard. White's f4 points to a kingside attack, often with a later f5, and Black usually looks to the queenside with ...b5. Each side knows where to play, so the middlegame often becomes a race.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -66663,8 +66663,8 @@
         "Fianchetto Battles"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack with Nf3 followed by g4-g5, control the d5 outpost, and restrict Black's queenside play.",
-        "Black: Create queenside counterplay with ...a6 and ...b5, challenge White's center with a ...f5 pawn break, and utilize the long diagonal for the g7-bishop."
+        "White: Castle after Nf3 or Nh3, then play f5 to open lines against Black's kingside, backing it up with g4 if needed, and use the d5-square for the knight on c3.",
+        "Black: Create queenside counterplay with ...a6 and ...b5, challenge White's centre with a ...f5 pawn break, and utilise the long diagonal for the g7-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T05:21:26.970Z"
@@ -75277,7 +75277,7 @@
       "icsbot": "Gufeld Gambit, Sicilian "
     },
     "analysis_json": {
-      "description": "The Gufeld Gambit is a sharp and ambitious line within the Rossolimo Attack, where White immediately challenges Black's central grip with 6.d4. This gambit sacrifices pawn structure for rapid development, open lines, and a lasting initiative. The resulting positions are highly tactical and double-edged, appealing to aggressive players who thrive on dynamic piece play and are comfortable taking calculated risks for attacking chances.",
+      "description": "In the Gufeld Gambit White breaks open the centre before Black has castled. After 6...cxd4 7.cxd4 exd4 Black has won a pawn, but White's king is already safe and Black still has the kingside to develop. White often follows with Bf4, taking aim at the d6-square, which no black pawn can guard any more. The gambit asks Black to defend accurately for several moves; if Black gets castled and frees the queenside, the extra pawn starts to count.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -75319,8 +75319,8 @@
         "Fighting for the Center"
       ],
       "common_plans": [
-        "White aims to use the open e-file and superior piece activity to attack, often accepting an isolated pawn for dynamic compensation.",
-        "Black seeks to neutralize White's initiative, blockade the center, consolidate their position, and use the powerful g7-bishop for long-term counterplay."
+        "White: After 6...cxd4 7.cxd4 exd4, play Bf4 to eye the d6-square, then use e5 to cramp Black and bring a rook to the e-file.",
+        "Black: Take the pawn, develop with ...Nge7 and castle, then free the queenside by chasing the b5-bishop with the a- and b-pawns, or play ...d5 if White hasn't blocked the d-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:58:14.038Z"
@@ -91986,7 +91986,7 @@
     "name": "Sicilian: Kan, 5.Bd3 Nf6 6.O-O d6 7.c4",
     "scid": "B42j",
     "analysis_json": {
-      "description": "This variation of the Sicilian Kan leads to a highly strategic and positional battle. White establishes a Maroczy Bind-like structure with pawns on c4 and e4, aiming for a lasting space advantage and control over the critical d5 square. The game is less about immediate tactical fireworks and more about long-term maneuvering, making it ideal for patient, strategic players who excel at understanding pawn structures and accumulating small advantages.",
+      "description": "This is the Maroczy Bind version of the Sicilian Kan, and it leads to a slow, positional game. White's pawns on c4 and e4 cover the d5-square, so the freeing move ...d5 is hard for Black to achieve and White keeps more space. Black usually settles for a compact Hedgehog set-up, with pawns on a6, b6, d6 and e6, and waits for the right moment to hit back with ...b5 or ...d5. Small improvements in piece placement matter more here than early tactics.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -92027,10 +92027,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete development with Nc3, Be3, and often f4, solidifying control of the center and preparing to squeeze Black.",
+        "White: Complete development with Nc3, Be3, and often f4, solidifying control of the centre and preparing to squeeze Black.",
         "Black: Develop flexibly with ...Be7, ...O-O, and ...Nbd7, preparing to challenge White's structure with a timely ...b5 pawn break or by rerouting pieces to fight for central squares.",
         "White: Expand on the queenside with moves like a3 and b4 to restrict Black and create a new front.",
-        "Black: Seek counterplay on the c-file or by preparing a central break, often with ...e5, after careful preparation."
+        "Black: Settle into a Hedgehog with ...b6, ...Bb7 and ...Qc7, lean on the pawns on c4 and e4, and wait for the chance to play ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:30:13.733Z"

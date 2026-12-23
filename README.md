@@ -100,7 +100,7 @@ chess-opening-explorer/
 │   ├── sample-reports/   # Node: the Analyse page's sample reports
 │   └── video-pipeline/   # Node: YouTube video discovery and matching
 ├── tests/                # Backend tests (Jest) + Playwright e2e
-└── .github/memory-bank/  # Project context and current state
+└── .github/memory-bank/  # Architecture and user journeys
 ```
 
 ## Testing
@@ -112,6 +112,7 @@ npm run test:frontend   # Vitest
 npm run test:e2e        # Playwright end-to-end
 npm run test:coverage   # backend coverage
 npm run build           # type errors surface here, not in the test suites
+npm run size            # after a build: page download size against its limit
 ```
 
 Jest collects from `tests/**` and `tools/**/tests/**`. `packages/*/tests/` is in
@@ -128,7 +129,7 @@ Husky installs these on `npm install`:
 
 - **pre-commit**: Prettier formats staged files; ESLint checks staged files in
   `packages/` and blocks the commit on errors
-- **pre-push**: type-check, then the full backend and frontend suites
+- **pre-push**: type-check and the full backend and frontend suites, together
 
 ## Data Pipelines
 
@@ -224,10 +225,8 @@ the reference bundle, and the two are kept in sync.
   subsystems have skills in `.claude/skills/`.
 - **[REVIEW.md](REVIEW.md)**: what a code review here looks for.
 - **[.github/memory-bank/](.github/memory-bank/)**: architecture
-  ([context.md](.github/memory-bank/context.md)), user journeys
-  ([user-journeys.md](.github/memory-bank/user-journeys.md)), and current state
-  ([activeContext.md](.github/memory-bank/activeContext.md),
-  [progress.md](.github/memory-bank/progress.md)).
+  ([context.md](.github/memory-bank/context.md)) and user journeys
+  ([user-journeys.md](.github/memory-bank/user-journeys.md)).
 - **[docs/](docs/)**: proposals, reviews and the [backlog](docs/backlog.md).
 - **[design-system/](design-system/)**: brand tokens, prototypes and UI kit.
 

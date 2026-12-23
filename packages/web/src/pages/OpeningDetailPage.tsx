@@ -18,6 +18,7 @@ import styles from './OpeningDetailPage.module.css';
 import practiceStyles from '../components/detail/PracticeControls.module.css';
 import { VideoErrorBoundary } from '../components/shared/VideoErrorBoundary';
 import {
+  ArrowUpDown,
   ChevronsLeft,
   ChevronLeft,
   ChevronRight,
@@ -34,14 +35,17 @@ import { useExplorerQuery, useExplorerResult, type PageBands } from '../hooks/us
 import { useIsMobile } from '../hooks/useMediaQuery';
 import { useMyLevel } from '../hooks/useMyLevel';
 import { recordRecentOpening } from '../lib/recentOpenings';
+import { fetchOpeningPage } from '../lib/openingPage';
 import { prerenderFor } from '../lib/prerender';
 import type { BandId } from '../lib/lichessExplorer';
 import { StarButton } from '../components/shared/StarButton';
 import { StyleTags } from '../components/shared/StyleTags';
 import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
-import { buildOpeningDescription, SITE_NAME } from '../lib/siteConfig';
+import { buildOpeningDescription, buildOpeningTitle, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
+import type { MoveSort } from '../lib/moveSort';
+import { annotationColour, moveSquares } from '../lib/boardArrows';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
 
@@ -98,11 +102,9 @@ type Opening = ChessOpening & {
   black_win_rate?: number;
   draw_rate?: number;
   style_profile?: StyleProfile | null;
+  // Another page has this name; the title names the line (see buildOpeningTitle).
+  shares_name?: boolean;
 };
-
-// Aggregate endpoint: opening + stats + videos + courses + tree in one
-// serverless invocation (was a 5-call fan-out across 4 functions).
-const PAGE_BY_FEN = '/api/openings/page/';
 
 interface PopularityStats {
   games_analyzed?: number;
@@ -193,6 +195,11 @@ const OpeningDetailPage: React.FC = () => {
   const [gameHistory, setGameHistory] = useState<string[]>([]);
   const [fenCopied, setFenCopied] = useState(false);
   const [currentMoveIndex, setCurrentMoveIndex] = useState(0);
+  // How Next moves is ranked. Kept here so it holds from one opening to the next.
+  const [moveSort, setMoveSort] = useState<MoveSort>('popular');
+  // The next move being pointed at. It carries its page's FEN because following
+  // the link unmounts the row without a mouseleave to clear it.
+  const [previewMove, setPreviewMove] = useState<{ fen: string; san: string } | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadFailure, setLoadFailure] = useState<'not-found' | 'failed' | null>(null);
   const [popularityStats, setPopularityStats] = useState<PopularityStats | null>(null);
@@ -251,6 +258,13 @@ const OpeningDetailPage: React.FC = () => {
   // Practice mode state
   const [practiceMode, setPracticeMode] = useState(false);
   const [practiceColor, setPracticeColor] = useState<'white' | 'black'>('white');
+  // The study board's side (#232). Practice's "Playing as" wins while it runs.
+  const [flipped, setFlipped] = useState(false);
+  const studySide = flipped ? 'black' : 'white';
+  const toggleFlip = () => {
+    trackEvent('board_flipped', { to: flipped ? 'white' : 'black' });
+    setFlipped((f) => !f);
+  };
   const [practiceIndex, setPracticeIndex] = useState(0);
   const [practiceGame, setPracticeGame] = useState<Chess | null>(null);
   const [incorrectAttempts, setIncorrectAttempts] = useState(0);
@@ -319,7 +333,7 @@ const OpeningDetailPage: React.FC = () => {
         setTreeLoading(true);
         setLoadFailure(null);
 
-        const response = await fetch(`${PAGE_BY_FEN}${encodeURIComponent(fenString)}`);
+        const response = await fetchOpeningPage(fenString);
 
         // Only the API's own 404 means the position does not exist. A timeout,
         // a 5xx or a crawler's renderer declining the request is a failed load,
@@ -980,6 +994,19 @@ const OpeningDetailPage: React.FC = () => {
     prevFenRef.current = fen;
   }, [fen, practiceMode, exitPractice]);
 
+  // Next moves are played from the line's last position, so that is what the
+  // board shows under the arrow, wherever the reader had stepped back to.
+  const preview = useMemo(() => {
+    if (!previewMove || previewMove.fen !== opening?.fen) return null;
+    const position = gameHistory[gameHistory.length - 1];
+    const squares = position && moveSquares(position, previewMove.san);
+    if (!squares) return null;
+    return {
+      position,
+      arrows: [{ startSquare: squares.from, endSquare: squares.to, color: annotationColour() }],
+    };
+  }, [previewMove, opening, gameHistory]);
+
   // Our own middleware's escaped HTML, from this same response.
   const prerendered = prerender && <div dangerouslySetInnerHTML={{ __html: prerender }} />;
 
@@ -1026,7 +1053,12 @@ const OpeningDetailPage: React.FC = () => {
   }
 
   const seoTitle = opening
-    ? `${opening.name}${opening.eco ? ` (${opening.eco})` : ''} — ${SITE_NAME}`
+    ? buildOpeningTitle({
+        name: opening.name,
+        eco: opening.eco,
+        moves: opening.moves,
+        sharesName: opening.shares_name,
+      })
     : `Chess Opening — ${SITE_NAME}`;
   // Must match what middleware.ts already wrote into <head>: React 19 hoists
   // these tags beside the existing ones rather than replacing them, so a
@@ -1232,11 +1264,17 @@ const OpeningDetailPage: React.FC = () => {
               <div
                 className="chessboard-container"
                 style={practiceMode ? { touchAction: 'none' } : undefined}
+                // react-chessboard makes every piece a focusable "button" even
+                // when dragging is off; inert keeps them out of the tab order.
+                inert={!practiceMode}
               >
                 <Chessboard
                   options={{
-                    position: practiceMode ? practiceGame?.fen() : game.fen(),
-                    boardOrientation: practiceMode ? practiceColor : 'white',
+                    position: practiceMode
+                      ? practiceGame?.fen()
+                      : (preview?.position ?? game.fen()),
+                    arrows: practiceMode ? [] : (preview?.arrows ?? []),
+                    boardOrientation: practiceMode ? practiceColor : studySide,
                     allowDragging: practiceMode && isUserTurn() && !isComplete,
                     dragActivationDistance: 5, // Lower threshold - library v5.2.2+ properly handles tap vs drag on mobile
                     onPieceDrop: practiceMode ? validateAndHandleMove : undefined,
@@ -1455,6 +1493,15 @@ const OpeningDetailPage: React.FC = () => {
                       <ChevronRight size={18} />
                     </button>
                     <button
+                      onClick={toggleFlip}
+                      className={styles.mobileNavBtn}
+                      aria-label="Flip board"
+                      aria-pressed={flipped}
+                      title="Flip board"
+                    >
+                      <ArrowUpDown size={16} />
+                    </button>
+                    <button
                       className={styles.mobilePracticeBtn}
                       onClick={handlePracticeClick}
                       data-practice-button
@@ -1530,6 +1577,15 @@ const OpeningDetailPage: React.FC = () => {
                     title="Go to end"
                   >
                     <ChevronsRight size={20} />
+                  </button>
+                  <button
+                    onClick={toggleFlip}
+                    className="chessboard-nav-btn"
+                    aria-label="Flip board"
+                    aria-pressed={flipped}
+                    title="Flip board"
+                  >
+                    <ArrowUpDown size={18} />
                   </button>
                   <button
                     className="chessboard-nav-btn practice-toggle-btn"
@@ -1626,6 +1682,8 @@ const OpeningDetailPage: React.FC = () => {
                 explorer={explorerQuery}
                 parentExplorer={parentExplorer}
                 treeData={treeData}
+                sort={moveSort}
+                onSortChange={setMoveSort}
               />
             )}
 
@@ -1662,6 +1720,7 @@ const OpeningDetailPage: React.FC = () => {
                   plans={commonPlans}
                   variant="mobile"
                   interactive={!practiceMode}
+                  orientation={studySide}
                 />
               </div>
             )}
@@ -1702,6 +1761,11 @@ const OpeningDetailPage: React.FC = () => {
                   parentExplorer={parentExplorer}
                   treeData={treeData}
                   treeLoading={treeLoading}
+                  sort={moveSort}
+                  onSortChange={setMoveSort}
+                  onPreviewMove={(san) =>
+                    setPreviewMove(san === null ? null : { fen: opening.fen, san })
+                  }
                 />
 
                 <MasterGamesCard fen={opening.fen} />
@@ -1745,6 +1809,7 @@ const OpeningDetailPage: React.FC = () => {
                 plans={commonPlans}
                 variant="desktop"
                 interactive={!practiceMode}
+                orientation={studySide}
               />
             </div>
           )}

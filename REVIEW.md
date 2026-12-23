@@ -85,7 +85,8 @@ returns thirty style notes and one real bug has buried the bug.
 ## Do not report
 
 - **Anything CI already enforces.** Prettier formatting, ESLint, TypeScript
-  errors, and the invariants pinned in `tests/unit/repo-invariants.test.js`,
+  errors, page download size, and the invariants pinned in
+  `tests/unit/repo-invariants.test.js`,
   `tests/unit/search-route-projection.test.js`,
   `tests/unit/test-integrity-hook.test.js`, `local-server-parity.test.ts` and
   `seo-lookup-shards.test.js`. If one of those is wrong, the finding is about

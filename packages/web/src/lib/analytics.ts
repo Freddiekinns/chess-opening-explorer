@@ -15,7 +15,7 @@
  * fine.
  */
 
-import type { PostHog } from 'posthog-js/dist/module.slim';
+import type { CaptureResult, PostHog } from 'posthog-js/dist/module.slim';
 
 const ANON_ID_KEY = 'openingbook:anon-id';
 const PRODUCTION_HOST = 'openingbook.xyz';
@@ -46,6 +46,44 @@ export function getAnonId(): string {
   }
 }
 
+/** The SDK is nearly as large as React, and asked for on mount it shared a
+ *  phone's connection with the page's own first content. Events wait in the
+ *  promise until the page has loaded and gone quiet. */
+async function pageSettled(): Promise<void> {
+  if (document.readyState !== 'complete') {
+    await new Promise((resolve) => window.addEventListener('load', resolve, { once: true }));
+  }
+  // Safari has no requestIdleCallback.
+  if (typeof requestIdleCallback === 'function') {
+    await new Promise((resolve) => requestIdleCallback(resolve, { timeout: 2000 }));
+  }
+}
+
+// `?username=` on /analyse and on its links to openings is a player's Lichess or
+// Chess.com name. Only that parameter goes: the rest say where a visit came from.
+function withoutUsername(text: string): string {
+  return text.replace(/([?&])(?:username=[^&#]*(?:&|(?=#)|$))+/gi, '$1').replace(/[?&](?=#|$)/, '');
+}
+
+/**
+ * Runs on the finished event, after the SDK has added its own URLs (session
+ * entry, referrer, initial URL) and for events `trackEvent` never sees, such as
+ * `$pageleave`. If it throws, the SDK drops the event rather than sending it.
+ */
+function removeUsernames(event: CaptureResult | null): CaptureResult | null {
+  if (!event) return null;
+  const clean = <T>(value: T): T =>
+    JSON.parse(JSON.stringify(value), (_key, item) =>
+      typeof item === 'string' && /[?&]username=/i.test(item) ? withoutUsername(item) : item
+    );
+  return {
+    ...event,
+    properties: clean(event.properties),
+    ...(event.$set && { $set: clean(event.$set) }),
+    ...(event.$set_once && { $set_once: clean(event.$set_once) }),
+  };
+}
+
 let client: Promise<PostHog | null> | null = null;
 
 function loadPostHog(): Promise<PostHog | null> {
@@ -53,7 +91,8 @@ function loadPostHog(): Promise<PostHog | null> {
     client =
       typeof location === 'undefined' || location.hostname !== PRODUCTION_HOST
         ? Promise.resolve(null)
-        : import('posthog-js/dist/module.slim')
+        : pageSettled()
+            .then(() => import('posthog-js/dist/module.slim'))
             .then(({ default: posthog }) => {
               posthog.init(POSTHOG_KEY, {
                 api_host: POSTHOG_HOST,
@@ -66,6 +105,7 @@ function loadPostHog(): Promise<PostHog | null> {
                 // Defaults to following capture_pageview, which left visits
                 // with no end and so no duration.
                 capture_pageleave: true,
+                before_send: removeUsernames,
                 bootstrap: { distinctID: getAnonId() },
               });
               return posthog;

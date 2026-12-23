@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqk1nr/pppp1ppp/8/8/2B1P2b/5N2/PPPP3p/RNBQ1R1K b kq - 1 7",
+      "name": "King's Gambit Accepted: Cunningham Defense, Bertin Gambit",
+      "eco": "C35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 had Black's single 'extra pawn on h2'; Black is three pawns up and gives some back to develop. Plan 1's Qe1-h4 and 'open' f-file now Qe1 or Nxh4 against the bishop and the half-open f-file. Reviewer rejected 'open f-file' once; fixed and re-accepted. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/4P3/3P1N2/PPP2PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Sicilian: Nimzowitsch, 3.d3",
+      "eco": "B29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (outmaneuver, center). Plans checked: g3, Bg2 and d4; ...d5 with ...e6 or ...g6 are sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqk1nr/pp2ppbp/2np2p1/8/2PNP3/2N5/PP3PPP/R1BQKB1R w KQkq - 2 7",
+      "name": "Sicilian: Maroczy Bind, 5...d6 6.Nc3 Bg7",
+      "eco": "B36",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's a3-b4 expansion replaced with the standard Be3, Be2, O-O or f3 and Qd2 set-ups; plan 4's Hedgehog replaced with ...Nxd4 and ...Be6, ...a5 and the ...b5 or ...f5 breaks. Spelling (maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppppp/2n5/8/3N4/2N5/PPP1PPPP/R1BQKB1R b KQkq - 0 4",
+      "name": "Van Geet Opening: Sicilian Two Knights",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said the line already is an Open Sicilian, but White's e-pawn is still on e2; now e2-e4 transposes, and the c3-knight rules out a Maroczy. Plan 2 adds ...g6. Spelling (Defense, Utilize, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/pp1p1ppp/4pn2/2P5/1bP5/2N5/PPQ1PPPP/R1B1KBNR b KQkq - 0 5",
+      "name": "Nimzo-Indian: Classical, 4...c5 5.dxc5",
+      "eco": "E38",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White recapturing on c5 (often via Na4) when White has just taken there; now Black regains the pawn and White gains time with a3. Plan 4's open c-file is half-open. Spelling (center, Utilize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/pppp1ppp/8/4p3/2P5/2P3P1/P2PPP1P/R1BQKBNR b KQkq - 0 4",
+      "name": "English: Kramnik-Shirov, 3.g3 Bxc3 4.bxc3",
+      "eco": "A21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's 'open b-file' is half-open; plan 2's ...d6 then ...d5 replaced with fixing the doubled c-pawns (...d6, ...c5, ...Na5, ...b6). Spelling (center, maneuvering).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pppp/8/2pn4/8/2N3P1/PP1PPPBP/R1BQK1NR b KQkq - 1 5",
+      "name": "English: Symmetrical, 2...Nf6 3.g3",
+      "eco": "A34",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 said ...Nxc3 concedes the bishop pair (it does not); now bxc3 gives White a strong centre and the half-open b-file. Plan 2's ...Nc7 and ...e6 now ...Nc7, ...Nc6 and ...e5. Spelling (centered, maneuvering, center, maneuver).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pppp2pp/4p3/5P2/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3",
+      "name": "French Defense: Franco-Hiva Gambit Accepted",
+      "eco": "C00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's Bc4 and Qh5+ made concrete: Bd3, and Qh5+ after ...exf5 forcing ...g6. Spelling (center).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n5/3P4/2B1n3/2b2N2/PP3PPP/R1BQ1RK1 b kq - 0 9",
+      "name": "Italian Game: Classical Variation, Greco Gambit, Moeller-Therkatz Attack",
+      "eco": "C54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 aimed to open the f-file and play Qh5; the Moeller-Therkatz plan is 9...Bf6 10.Re1 and Rxe4 with Bg5 and Qe2 on the open e-file. Spelling (neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/1p1p1ppp/p3p3/8/3NP3/8/PPP1BPPP/RNBQK2R b KQkq - 1 5",
+      "name": "Sicilian: Kan, 5.Be2",
+      "eco": "B41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 now names c2-c4 (a Maroczy set-up) or f4 and Bf3; plan 2 listed ...b5 twice, now ...Qc7, the Hedgehog against c4 and the ...d5 break. Spelling (maneuvering, center).",
+      "severity": "minor"
+    }
+  ]
+}

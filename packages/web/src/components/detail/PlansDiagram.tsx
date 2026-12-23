@@ -2,6 +2,7 @@ import React, { useMemo } from 'react';
 import { Chessboard } from 'react-chessboard';
 import { positionCaption } from '../../lib/openingBook';
 import type { PlanReference } from '../../lib/planReferences';
+import { annotationColour } from '../../lib/boardArrows';
 import styles from './PlansDiagram.module.css';
 
 interface PlansDiagramProps {
@@ -21,18 +22,9 @@ interface PlansDiagramProps {
   /** Starts the caption with the reference's own words, for when they can
    *  scroll out of sight (under the phone's sticky board). */
   echo?: boolean;
+  /** The side at the bottom, following the main board's flip. */
+  orientation?: 'white' | 'black';
   className?: string;
-}
-
-const ANNOTATION_FALLBACK = '#9bb26a';
-
-/** Arrows are SVG attributes, which can't read a CSS variable, so resolve it. */
-function annotationColour(): string {
-  if (typeof document === 'undefined') return ANNOTATION_FALLBACK;
-  const value = getComputedStyle(document.documentElement)
-    .getPropertyValue('--color-annotation')
-    .trim();
-  return value || ANNOTATION_FALLBACK;
 }
 
 /** The same colour, lighter, for the moves a reference follows. Half
@@ -56,6 +48,7 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
   compact = false,
   onClear,
   echo = false,
+  orientation = 'white',
   className = '',
 }) => {
   const position = positionCaption(moves);
@@ -111,18 +104,22 @@ export const PlansDiagram: React.FC<PlansDiagramProps> = ({
       className={`${styles.diagram} ${onClear ? styles.withClear : ''} ${className}`}
       aria-label={position}
     >
-      <Chessboard
-        options={{
-          id: 'plans-diagram',
-          position: fen,
-          allowDragging: false,
-          allowDrawingArrows: false,
-          showNotation: true,
-          arrows,
-          squareStyles,
-          boardStyle: { borderRadius: '0' },
-        }}
-      />
+      {/* Every piece would otherwise be a focusable, unnamed "button". */}
+      <div inert>
+        <Chessboard
+          options={{
+            id: 'plans-diagram',
+            position: fen,
+            boardOrientation: orientation,
+            allowDragging: false,
+            allowDrawingArrows: false,
+            showNotation: true,
+            arrows,
+            squareStyles,
+            boardStyle: { borderRadius: '0' },
+          }}
+        />
+      </div>
       <figcaption className={styles.caption} aria-live="polite">
         {compact && reference ? (
           <>

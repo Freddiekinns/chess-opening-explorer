@@ -3,6 +3,8 @@ import { useSearchParams } from 'react-router-dom';
 import type { StyleProfile } from '../lib/styleProfile';
 import type { StatsWindow } from '../lib/statsWindow';
 import { rankingBand, type BandId } from '../lib/lichessExplorer';
+import { BROWSE_PAGE_SIZE } from '../lib/browsePage';
+import { firstBrowseIfLoaded, loadFirstBrowse } from '../lib/firstBrowse';
 import { useMyLevel } from './useMyLevel';
 
 /**
@@ -68,7 +70,7 @@ const FACET_KEYS: FacetKey[] = ['style', 'family', 'sort'];
  * boards on first paint is a real render cost for a landing screen. Twelve
  * fills the three-column grid four rows deep.
  */
-const PAGE_SIZE = 12;
+const PAGE_SIZE = BROWSE_PAGE_SIZE;
 
 const EMPTY_FACETS: BrowseFacets = { style: [], family: [] };
 
@@ -97,12 +99,16 @@ export function useBrowse() {
   const family = searchParams.get('family');
   const sort = searchParams.get('sort') || DEFAULT_SORT;
 
-  const [items, setItems] = useState<BrowseItem[]>([]);
-  const [facets, setFacets] = useState<BrowseFacets>(EMPTY_FACETS);
-  const [total, setTotal] = useState(0);
-  const [remaining, setRemaining] = useState(0);
-  const [statsWindow, setStatsWindow] = useState<StatsWindow | null>(null);
-  const [loading, setLoading] = useState(true);
+  const isDefaultView = !style && !family && !band && sort === DEFAULT_SORT;
+  const [seed] = useState(() => (isDefaultView ? firstBrowseIfLoaded() : null));
+  const seeded = useRef(seed !== null);
+
+  const [items, setItems] = useState<BrowseItem[]>(seed?.items ?? []);
+  const [facets, setFacets] = useState<BrowseFacets>(seed?.facets ?? EMPTY_FACETS);
+  const [total, setTotal] = useState<number>(seed?.total ?? 0);
+  const [remaining, setRemaining] = useState<number>(seed?.remaining ?? 0);
+  const [statsWindow, setStatsWindow] = useState<StatsWindow | null>(seed?.window ?? null);
+  const [loading, setLoading] = useState(seed === null);
   const [loadingMore, setLoadingMore] = useState(false);
   const [error, setError] = useState(false);
 
@@ -126,8 +132,9 @@ export function useBrowse() {
       params.set('pageSize', String(PAGE_SIZE));
 
       try {
-        const response = await fetch(`/api/openings/browse?${params}`);
-        const data = await response.json();
+        const file = page === 1 && isDefaultView ? loadFirstBrowse() : null;
+        const data =
+          (file && (await file)) || (await (await fetch(`/api/openings/browse?${params}`)).json());
         if (requestId !== requestRef.current) return;
 
         // `success` alone is not enough: a 410, a proxy error page or a
@@ -155,10 +162,15 @@ export function useBrowse() {
         }
       }
     },
-    [style, family, sort, band]
+    [style, family, sort, band, isDefaultView]
   );
 
   useEffect(() => {
+    // The first render already has its cards; any later change fetches.
+    if (seeded.current) {
+      seeded.current = false;
+      return;
+    }
     pageRef.current = 1;
     fetchPage(1, false);
   }, [fetchPage]);

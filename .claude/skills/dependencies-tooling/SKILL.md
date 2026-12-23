@@ -19,20 +19,21 @@ Every entry here broke CI, a deploy, or a gate once. Moved out of the root
   fix: reproduce it as a test, confirm it fails for the reason you expect,
   commit that test, then fix the code without touching it.
   `.claude/hooks/test-integrity.js` runs as a `PreToolUse` hook and blocks an
-  edit that adds `.skip` / `.only` / `xit` to a test file, and a shell command
-  that removes a test path or writes a disabled test into one. It is a fence,
-  not a wall — a shell is too expressive to police completely, and the wall is
-  the PR diff. Its patterns are anchored to the start of a line so a disabler
-  quoted inside a string is not mistaken for one being introduced.
+  edit that adds `.skip` / `.only` / `xit` to a test file, and a Bash or
+  PowerShell command that removes a test path or writes a disabled test into
+  one. It is a fence, not a wall — a shell is too expressive to police
+  completely, and the wall is the PR diff. Its patterns are anchored to the
+  start of a line so a disabler quoted inside a string is not mistaken for one
+  being introduced.
 
   The deliberate exception is `ALLOW_TEST_SKIP=1`, and using it belongs in the
   commit message. Hooks inherit the environment of the process Claude Code runs
   in, so for `Edit` and `Write` it has to be exported **before** starting Claude
   Code — there is no per-call environment. A `Bash` command can carry it inline,
-  as a prefix, which is also the way out of the fence's one real false positive:
-  a heredoc whose body quotes a command the fence would block. Writing about
-  this hook in a shell heredoc trips it, twice so far. Use `Edit` or `Write` for
-  those files.
+  as a prefix (PowerShell: `$env:ALLOW_TEST_SKIP=1;` first), which is also the
+  way out of the fence's one real false positive: a heredoc whose body quotes a
+  command the fence would block. Writing about this hook in a shell heredoc
+  trips it, twice so far. Use `Edit` or `Write` for those files.
 
 Git hooks are separate and bind later. The husky hooks (`pre-commit` runs
 prettier + eslint, `pre-push` runs type-check and `test:all`) only bind once
@@ -40,6 +41,22 @@ prettier + eslint, `pre-push` runs type-check and `test:all`) only bind once
 fresh remote session therefore commits with **no git hooks at all** until you
 install — run `npm ci` before committing, or rely on CI, which runs lint and
 `format:check` on every PR regardless.
+
+## Merge gate
+
+A GitHub ruleset on `main`, "CI must pass", requires seven `ci.yml` jobs by
+name: Lint, Security Audit, Type Check, Test Backend, Test Frontend, Build and
+Test E2E. Nobody bypasses it, and it stops direct pushes too. Build also holds
+the page size limit; the eighth job, Phone Speed, only reports and stays out of
+the ruleset (both in `packages/web/AGENTS.md`).
+
+- **Rename or remove one of those jobs and every PR waits for a check that never
+  reports.** Update the ruleset at the same time (repo Settings → Rules).
+- **The monthly video refresh PR starts with no checks.** The Actions bot opens
+  it, and the CI run that triggers fails without running a job (#154). Close and
+  reopen the PR by hand and CI runs properly (#217).
+- **Branches need not be up to date with `main`**, on purpose: requiring that
+  would mean a fresh CI run on every queued Dependabot PR after each merge.
 
 ## Lint
 

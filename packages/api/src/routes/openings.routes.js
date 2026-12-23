@@ -11,6 +11,7 @@ const positionStats = require('../services/position-stats-service');
 const engineVerdicts = require('../services/engine-verdicts-service');
 const playThrough = require('../services/play-through-service');
 const { nameQualifiers } = require('../services/name-qualifiers');
+const { sharedNameFens } = require('../services/shared-names');
 const {
   getStatsForFen,
   validatePopularityStats,
@@ -165,6 +166,20 @@ router.get('/fen/:fen/tree/children', (req, res) => {
   }
 });
 
+// The pages whose <title> carries their move list, as the middleware writes it.
+// Built once per instance from records ECOService already holds. Best-effort,
+// like the page's other secondary data: a title flag must never take the page
+// down, and a failed build is retried on the next request rather than cached.
+let sharedNames = null;
+const sharesName = (fen) => {
+  try {
+    if (!sharedNames) sharedNames = sharedNameFens(ecoService.getAllOpenings());
+    return sharedNames.has(fen);
+  } catch {
+    return false;
+  }
+};
+
 /**
  * @route GET /api/openings/page/:fen
  * @desc Aggregate payload for the opening detail page — opening, stats,
@@ -231,7 +246,11 @@ router.get('/page/:fen', async (req, res) => {
     res.json({
       success: true,
       data: {
-        opening: { ...opening, style_profile: styleTags.profileFor(decodedFen) },
+        opening: {
+          ...opening,
+          style_profile: styleTags.profileFor(decodedFen),
+          ...(sharesName(decodedFen) && { shares_name: true }),
+        },
         stats,
         videos: videoResult.videos,
         videoContext: { source: videoResult.source, family: videoResult.family },

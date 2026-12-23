@@ -1,7 +1,10 @@
 # Memory Bank Archive
 
-Historical session summaries preserved for reference. This file is **never
-loaded into context automatically** — read on demand only.
+Historical session summaries, frozen on 2026-12-22 — add nothing here. The two
+logs that fed it, `activeContext.md` and `progress.md`, were retired that day;
+their last text is in git
+(`git show 005523867:.github/memory-bank/progress.md`). Later work is recorded
+in its pull request.
 
 ---
 

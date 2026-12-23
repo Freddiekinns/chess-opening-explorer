@@ -1,9 +1,10 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import { firstLoad } from './vite-plugins/firstLoad';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), firstLoad()],
   server: {
     port: 3000,
     host: true,
@@ -17,6 +18,8 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
+    // dist/.vite/manifest.json, which `npm run size` reads.
+    manifest: true,
     sourcemap: true,
     rollupOptions: {
       output: {

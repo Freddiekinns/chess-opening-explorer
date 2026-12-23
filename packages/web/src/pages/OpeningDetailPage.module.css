@@ -303,14 +303,6 @@
   color: var(--color-text-primary);
 }
 
-.sectionBody {
-  color: var(--color-text-secondary);
-  font-size: var(--text-base);
-  line-height: 1.7;
-  margin: 0;
-  max-width: 72ch;
-}
-
 /* ============================
    LEARNING RESOURCES GRID
    ============================ */
@@ -469,6 +461,30 @@
 .mobileNavBtn:disabled {
   opacity: 0.3;
   cursor: default;
+}
+
+/* Flip board, while the board is turned to Black (#232) */
+.mobileNavBtn[aria-pressed='true'],
+.boardSectionCompact :global(.chessboard-nav-btn[aria-pressed='true']) {
+  background: var(--accent-a12);
+  color: var(--color-text-primary);
+}
+
+/* With Flip board the row needs ~355px; narrower phones tighten it rather
+   than drop a button. The ::before keeps each target 40px. */
+@media (max-width: 359px) {
+  .mobileControls {
+    gap: var(--space-0-5);
+  }
+
+  .mobileNavBtn {
+    width: 32px;
+  }
+
+  /* Doubled: the base rule comes later in this file. */
+  .mobileControls .mobilePracticeBtn {
+    padding-inline: var(--space-3);
+  }
 }
 
 .moveStripInline.moveStripInline {

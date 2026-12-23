@@ -25,7 +25,7 @@ guidance; advanced players for quick reference.
    matched to 4,500 positions by FEN and sorted by likes. Two-step pipeline:
    discover popular studies (500+ likes) → import chapters matched to the ECO
    database.
-6. **Practice Mode** - Interactive move trainer with feedback and hints
+6. **Play-through** - What Practice opens: watch a line, recall it, be tested
 7. **Personal Opening Explorer** - Analyse Chess.com/Lichess game history for
    opening strengths and weaknesses
 
@@ -127,6 +127,7 @@ chess-opening-explorer/
 │   ├── engine-verdicts/  # Node: offline Stockfish verdicts
 │   ├── family-taxonomy/  # Node: family index build
 │   ├── llm-enrichment/   # Node: AI content generation
+│   ├── play-through/     # Node: play-through puzzles and surprises
 │   ├── style-tags/       # Node: style taxonomy classification
 │   └── video-pipeline/   # Node: YouTube video discovery
 ├── tests/            # Backend tests (Jest)

@@ -1,7 +1,6 @@
 # Frontend rules
 
-React 19 + TypeScript, Vite, CSS Modules + design tokens, Vitest + React Testing
-Library. Tests go in `packages/web/src/**/__tests__/`.
+Tests go in `packages/web/src/**/__tests__/`.
 
 ## Styling
 
@@ -19,6 +18,34 @@ can mix global and module classes: ``className={`eco-pill ${styles.badge}`}``.
 
 When removing rules from `simplified.css`, watch for comma-separated selectors
 shared with other components — only remove the selectors you're migrating.
+
+## First load
+
+`vite-plugins/firstLoad.ts` and `middleware.ts` between them decide what a page
+downloads before React runs. The parts depend on each other:
+
+- **Each route's chunks and data are named in the HTML.** index.html carries the
+  landing page's links and a JSON block of every route's files; the middleware
+  swaps in the right ones (`lib/routePreloads.ts`), plus the API URL for an
+  opening. A new route needs an entry in `PAGES` in the plugin and in
+  `pages/index.ts`.
+- **The unfiltered Discover grid is a static file**, made at build time from
+  `BrowseService`, so a first visit never waits on a cold function. A filter, a
+  saved level or a later page asks the API. Dev and tests have no file and
+  always ask the API.
+- **The app's stylesheet does not block the first paint** and `main.tsx` turns
+  it on before rendering. Keep the link in `<head>`: Vite appends route
+  stylesheets there, and an app stylesheet after them wins ties it should lose.
+  That moved the opening page's right column 12px and no test noticed.
+- **Fonts load when the app starts.** The fallback faces in index.html are
+  scaled to them so the swap moves nothing. Changing a font means measuring
+  those again.
+- **Pages go through `pageComponent`, not `React.lazy`.** A lazy page suspends
+  even with its chunk loaded, and React then holds the spinner for 300ms.
+- **PostHog waits for the page to load and go idle.** Events queue until then.
+
+`vite dev` does none of this. Check a change with `npm run build:web` and
+`npm run start:web`.
 
 ## Search
 
@@ -86,6 +113,21 @@ breaks the overnight content review, not the build. A word the parser can't
 place must return nothing (plain text), never `invalid`, or the routine's count
 of plans to fix jumps. Run `plan-check.js` before and after a parser change and
 compare; what it reads and its traps are in `tools/content-review/README.md`.
+
+## Data on the page
+
+**Missing stats are `null`, not `undefined` — guard with `!= null`.**
+`popularity_stats.json` carries an entry for all 12,377 positions, but 16 of
+them hold `"white_win_rate": null, "games_analyzed": 0`, and
+`BrowseService.toItem` passes those nulls through rather than omitting the keys.
+A `!== undefined` guard lets them past and `Math.round(null * 100)` is `0`, so
+`OpeningCard` drew "White 0% · Draw 0% · Black 0%" for openings with no data at
+all — the fabricated-data trap wearing a type coercion.
+
+Nothing large is fetched on mount. One small request does go out on load:
+practice's puzzles (`lib/playThroughTest.ts`, a few KB, CDN-cached per page and
+level), so its Puzzles step shows as it opens. With `PLAY_THROUGH_ON` on, that
+is one request per page view.
 
 ## Imports
 
@@ -170,6 +212,12 @@ scripts.
 
 ## Analytics
 
+**Page URLs can carry a player's name** (`?username=` on `/analyse` and its
+links to openings), so PostHog's `before_send` hook in `lib/analytics.ts` takes
+that parameter out of every property. It has to be there, not in `trackEvent`:
+the SDK adds `$session_entry_url`, `$referrer` and the whole of `$pageleave`
+itself. A new URL parameter holding anything personal must be added to it.
+
 **Page views are Vercel's, events are PostHog's.** Vercel Web Analytics is on
 (dashboard → Analytics) even though its API answers "Web Analytics not found" —
 a review once reported it disabled on that evidence. Custom events are Pro-only
@@ -199,6 +247,24 @@ a missing event is not yet a lost one — check the browser's requests to
 test-user filter, keyed on Device ID (= `openingbook:anon-id` in localStorage);
 add a new test browser's id there.
 
+### Browser crashes
+
+`lib/errorReporting.ts` sends `client_error` through `trackEvent`: `error_name`,
+`message`, `route` (the pattern, `/opening/:fen`), and `source` — `boundary`
+(`AppErrorBoundary`, round the routes in `App.tsx`), `window` or `promise` (the
+listeners `main.tsx` installs before the first render). One report per distinct
+crash, five per page load. Aborts, extension errors and error events with no
+error object ("Script error.", ResizeObserver notices) are dropped.
+
+**Messages are scrubbed before sending**: URLs, query strings, emails and quoted
+text go, because a message can quote what a visitor typed. An error we throw
+ourselves must not put user text in its message unquoted. The event also
+replaces `$current_url` with one that has no query string, since `/analyse`
+takes a `?username=`.
+
+A crash in the top bar or footer is outside the boundary: it still blanks the
+page, but React hands it to `window`, so it is reported.
+
 ## E2E specs
 
 `tests/e2e/` (Playwright) runs in CI as **Test E2E**. Every `/api` call is
@@ -208,6 +274,31 @@ state. Specs select by role and accessible name, so a renamed button or heading
 breaks them on purpose — they had sat at 8 of 9 failing for months on exactly
 that before they were wired into CI. First run on a machine:
 `npx playwright install chromium`.
+
+CI retries a failed spec twice, so a flaky one still goes green. The run's
+summary page names any that did (`tests/e2e/utils/flakySummaryReporter.js`): fix
+it, or it will fail someone else's PR.
+
+## Page download size
+
+`npm run size`, after a build, adds up the gzipped JS and CSS that the landing
+page and an opening page fetch without a click, and CI's Build job fails when
+either is over its limit in `scripts/bundle-limits.json`. The failure names the
+chunks that grew. Load the new code on demand first; if the page is worth the
+extra download, `npm run size -- --update` records today's sizes plus 5 kB, and
+the PR says why. A page's own lazy chunks are listed in `PAGES` in
+`scripts/check-bundle-size.js`: add one there when it starts loading without a
+click.
+
+## Phone speed
+
+CI's **Phone Speed** job runs Lighthouse's simulated phone against the built
+site and the real API, for the landing page and the Sicilian's page, and puts
+the median of three runs on the run's summary page. It warns when a page shows
+its main content (largest contentful paint) more than 5% later than `REFERENCE`
+in `scripts/phone-speed-report.js`, and never blocks. It runs on localhost, so
+it leaves out PostHog, the edge middleware and Vercel's CDN: read it for change
+between commits, not as what a visitor gets.
 
 ## Coverage
 
@@ -219,8 +310,10 @@ file, so a file with no test shows at 0% instead of vanishing from the total.
 
 ## Conventions
 
-- Functional components only
-- Named exports for utilities, default export for page components
 - Respect `prefers-reduced-motion` for animations
 - Measure `scrollHeight` for expand/collapse animations rather than CSS
   `max-height`
+- A new third-party origin (script, fetch, image or iframe) goes in the CSP in
+  `vercel.json` too. It is report-only, so a missing one shows in the console
+  and breaks nothing yet. PostHog's hosts are in it although previews never load
+  PostHog: a clean preview console does not cover them.

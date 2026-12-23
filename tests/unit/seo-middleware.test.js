@@ -269,6 +269,19 @@ describe('SEO middleware — meta and canonicals', () => {
     expect(parsed.about.name).toBe('Amar Opening');
   });
 
+  // `%2F` and `/` are different paths, but the middleware decodes both to the
+  // same FEN and serves the same page. Echoing the request path into the
+  // canonical made every opening a second self-canonical page at the
+  // slash-separated address.
+  it('canonicalises a slash-separated FEN to the encoded URL the sitemap lists', async () => {
+    const res = await get(`/opening/${AMAR_FEN.replace(/ /g, '%20')}`);
+    const html = await res.text();
+    const canonical = html.match(/<link rel="canonical" href="([^"]*)"/)[1];
+
+    expect(res.status).toBe(200);
+    expect(canonical).toBe(`https://openingbook.xyz${openingUrl(AMAR_FEN)}`);
+  });
+
   it('keeps exactly one title, description and canonical', async () => {
     const html = await (await get(openingUrl(AMAR_FEN))).text();
     expect(html.match(/<title>/g)).toHaveLength(1);
@@ -331,6 +344,17 @@ describe('SEO middleware — shard failure must fail open', () => {
     expect(shardRequests).toBeGreaterThan(0);
     expect(res.status).toBe(200);
     expect(html).not.toContain('Opening not found');
+  });
+
+  // The FEN is known even when its shard is not: a degraded page must not
+  // become the slash-separated address's own canonical either.
+  it('canonicalises a slash-separated FEN to the encoded URL when the shard is down', async () => {
+    failShardWith(() => new Response('', { status: 500 }));
+    const html = await (await get(`/opening/${AMAR_FEN.replace(/ /g, '%20')}`)).text();
+    const canonical = html.match(/<link rel="canonical" href="([^"]*)"/)[1];
+
+    expect(shardRequests).toBeGreaterThan(0);
+    expect(canonical).toBe(`https://openingbook.xyz${openingUrl(AMAR_FEN)}`);
   });
 
   it('holds a degraded response for a minute, not a day', async () => {
@@ -546,5 +570,81 @@ describe('SEO middleware — internal links in the pre-render', () => {
     const body = html.slice(html.indexOf('<body>'), html.indexOf('</body>'));
     expect((body.match(/<div/g) || []).length).toBe((body.match(/<\/div>/g) || []).length);
     expect((body.match(/<a /g) || []).length).toBe((body.match(/<\/a>/g) || []).length);
+  });
+});
+
+describe('SEO middleware — route preloads', () => {
+  const link = (href) => `<link rel="modulepreload" crossorigin href="${href}" data-route-preload>`;
+  const files = {
+    landing: ['/assets/L.js'],
+    analyse: ['/assets/A.js'],
+    repertoire: ['/assets/R.js'],
+    opening: ['/assets/O.js'],
+  };
+
+  // What vite-plugins/firstLoad.ts writes; the source index.html has neither.
+  beforeEach(() => {
+    indexHtml = indexHtml.replace(
+      '</head>',
+      `${link('/assets/L.js')}<script type="application/json" id="route-preloads">${JSON.stringify(files)}</script></head>`
+    );
+  });
+
+  it.each([
+    ['/analyse', '/assets/A.js'],
+    ['/repertoire', '/assets/R.js'],
+  ])('%s asks for its own files, not the landing page’s', async (pathname, file) => {
+    const html = await (await get(pathname)).text();
+    expect(html).toContain(link(file));
+    expect(html).not.toContain(link('/assets/L.js'));
+  });
+
+  it('asks for an opening’s data at the URL the page will fetch', async () => {
+    const html = await (await get(openingUrl(AMAR_FEN))).text();
+    expect(html).toContain(link('/assets/O.js'));
+    expect(html).toContain(
+      `<link rel="preload" as="fetch" crossorigin href="/api/openings/page/${encodeURIComponent(AMAR_FEN)}" data-route-preload>`
+    );
+  });
+
+  it('asks for no data on an opening that does not exist', async () => {
+    const res = await get(openingUrl('8/8/8/8/8/8/8/8 w - - 0 1'));
+    expect(res.status).toBe(404);
+    expect(await res.text()).not.toContain('/api/openings/page/');
+  });
+});
+
+describe('SEO middleware — its own requests to the origin', () => {
+  // A preview deployment answers a request without the visitor's cookie with
+  // Vercel's sign-in page, at 200. Served as index.html that is a blank page.
+  it.each([['/repertoire'], ['/analyse'], [openingUrl(AMAR_FEN)], ['/some-random-page']])(
+    '%s sends the visitor’s cookie with each one',
+    async (pathname) => {
+      await middleware(
+        new Request(`https://openingbook.xyz${pathname}`, { headers: { cookie: 'a=1' } })
+      );
+      const calls = global.fetch.mock.calls;
+      expect(calls.length).toBeGreaterThan(0);
+      calls.forEach(([input, init]) =>
+        expect(new Request(input, init).headers.get('cookie')).toBe('a=1')
+      );
+    }
+  );
+
+  // `stale-while-revalidate` reaches the browser from here. An old copy names
+  // files the next deployment does not have.
+  it('keeps the origin’s caching rule on /repertoire', async () => {
+    const rule = 'public, max-age=0, must-revalidate';
+    global.fetch = jest.fn(
+      async () => new Response(indexHtml, { headers: { 'cache-control': rule } })
+    );
+    expect((await get('/repertoire')).headers.get('cache-control')).toBe(rule);
+  });
+
+  it('hands on a failed page instead of serving it at 200', async () => {
+    global.fetch = jest.fn(async () => new Response('down', { status: 503 }));
+    const res = await get('/repertoire');
+    expect(res.status).toBe(503);
+    expect(res.headers.get('cache-control')).toBeNull();
   });
 });

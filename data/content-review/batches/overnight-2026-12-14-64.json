@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pppp1ppp/8/4P3/3pn3/5N2/PPP2PPP/RNBQKB1R w KQkq - 1 5",
+      "name": "Russian Game: Modern Attack",
+      "eco": "C43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 had Black undermining 'White's d4-pawn', but the d4-pawn is Black's; now ...d5 to support the e4-knight and, after 5.Qxd4 d5 6.exd6 Nxd6, ...Nc6 with tempo. Reviewer rejected a first rewrite (holding the d4-pawn, which 5.Qxd4 wins back at once); fixed and re-accepted. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/pp2bppp/2p1pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w kq - 0 6",
+      "name": "English: Neo-Catalan Declined, 5...c6",
+      "eco": "A14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (defense, maneuvering, center, Maneuver).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnb1kbnQ/ppppq2p/6p1/8/4P3/8/PPPP1PPP/RNB1KB1R b KQq - 0 6",
+      "name": "King's Pawn Game: Damiano Defense, Damiano Gambit",
+      "eco": "C40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "After 6.Qxh8 Black is said to be strategically lost, but 6...Nf6 threatening to trap the queen on h8 (with ...Kf7) is a known resource and 6.Qxe7+ is the safe move; the overview and plans need a sourced pass. Spelling converted only (Defense)."
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/3P2P1/PPP2P1P/RNBQKBNR b KQkq - 0 3",
+      "name": "Sicilian: 2.d3 Nc6 3.g3",
+      "eco": "B20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, maneuvering, memorizing).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2p2np1/3p4/2PP4/2NBPN2/PP3PPP/R1BQK2R w KQ - 0 7",
+      "name": "Gruenfeld: 5.e3 O-O 6.Bd3 c6",
+      "eco": "D94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, outmaneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqk1nr/ppp2pbp/2np2p1/3Pp3/2P1P3/2N1B3/PP3PPP/R2QKBNR b KQkq - 0 6",
+      "name": "Modern: Averbakh, Kotov, 5.Be3 e5 6.d5",
+      "eco": "A42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, center, maneuvering).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/4p3/3n4/2B5/2N5/PPPP1PPP/R1BQK1NR w KQkq - 0 5",
+      "name": "Alekhine: Scandinavian, Exchange, 4.Bc4 e6",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, maneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/pp2p1bp/2pp1np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8",
+      "name": "Dutch Defense: Leningrad Variation, Warsaw Variation",
+      "eco": "A88",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppp1p/5np1/2p5/3P4/4PN2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+      "name": "Neo-King's Indian",
+      "eco": "A48",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center, Maneuver).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2p2np1/3p4/2PP4/2N1PN2/PP2BPPP/R1BQ1RK1 b - - 3 7",
+      "name": "Gruenfeld: Slav/Schlecter, 6.Be2 O-O 7.O-O",
+      "eco": "D94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White trading 'the light-squared bishops' with b3 and Ba3; the c1-bishop is dark-squared and Black's dark-squared bishop is on g7, so Ba3 trades nothing. Now b3 with Bb2 or Qb3, e4 or a4 and b4. Spelling (Gruenfeld kept; Defenses, maneuvering, center).",
+      "severity": "substantive"
+    }
+  ]
+}

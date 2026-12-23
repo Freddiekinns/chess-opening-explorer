@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-20",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/pppppp1p/8/6p1/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2",
+      "name": "English: 1...g5 2.d4",
+      "eco": "A10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans missed that 2.d4 opens the c1-bishop onto g5; now 2...Bg7 offering the pawn (3.Bxg5 c5) and Bxg5 for White. Reviewer rejected ...Qb6 offered as an alternative to ...c5 (the c7-pawn blocks it); reworded and re-accepted. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppppp/8/2p5/3PnB2/8/PPP1PPPP/RN1QKBNR w KQkq - 0 4",
+      "name": "Trompowsky: 2...Ne4 3.Bf4 c5",
+      "eco": "A45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 had Black trading the e4-knight for the f4-bishop, which it cannot do directly; now 4.f3 Qa5+ 5.c3 Nf6. Reviewer rejected an unconfirmed '...Qb6 main try'; removed and re-accepted. Spelling (center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/pppp1ppp/8/2b1p3/2B1PP2/8/PPPP2PP/RNBQK1NR b KQkq - 2 3",
+      "name": "KGD: Classical, 3.Bc4",
+      "eco": "C30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White castling at once (the c5-bishop covers g1) and d4 'activating the light-squared bishop'; plan 2's ...d5 'after ...d6' made no sense. Now Nf3/Nc3/d3 with Na4 or Be3 against the bishop, and ...d6, ...Nf6, ...Nc6 with ...Ng4 or ...exf4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/4P3/2N3P1/PPPP1P1P/R1BQKBNR w KQkq - 0 4",
+      "name": "Vienna: Smyslov, 3...d5",
+      "eco": "C26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (center).",
+      "severity": "format"
+    },
+    {
+      "fen": "rn1qkbnr/ppp1pppp/8/3p1b2/2PP4/1Q6/PP2PPPP/RNB1KBNR b KQkq - 2 3",
+      "name": "Queen's Gambit Declined: Baltic Defense, Queen Attack",
+      "eco": "D06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had ...e6 defending b7 (it doesn't); plan 1's Rb1 was off-line. Now ...Qc8 or ...b6, or 3...Nc6 4.Qxb7 Bd7, or ...e5. Spelling (Defense, center).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/5n2/8/2BpP3/2P5/PP3PPP/RNBQK1NR b KQkq - 0 4",
+      "name": "Bishop's Opening: Warsaw Gambit",
+      "eco": "C24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 developed Nc3 with White's own pawn on c3; now Nxc3 after ...dxc3. Spelling (center, neutralize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/1p1ppppp/p7/8/3QP3/5N2/PPP2PPP/RNB1KB1R b KQkq - 0 4",
+      "name": "Sicilian Defense: O'Kelly Variation, Normal System, Zagorovsky Line",
+      "eco": "B28",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 gave Black a queenside majority; after 3...cxd4 4.Qxd4 White has it and Black has the central majority. Spelling (centralizing).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/1p3ppp/p1npp3/8/3NP3/2N1B3/PPP2PPP/R2QKB1R w KQkq - 0 7",
+      "name": "Sicilian: Taimanov, 5...a6 6.Be3 d6",
+      "eco": "B46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (defense, maneuvering, center).",
+      "severity": "format"
+    },
+    {
+      "fen": "r2qkb1r/1p2pppp/p1n2n2/3p1b2/3P1B2/2N1PN2/PP3PPP/R2QKB1R w KQkq - 0 8",
+      "name": "Slav: Exchange, 6.Bf4 Bf5 7.e3 a6",
+      "eco": "D14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 proposed a minority attack in a symmetrical structure; now Rc1 on the open c-file, Ne5 and Qb3 against b7. Castling written 0-0. Spelling (maneuver, favorable).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/p1pppppp/1p3n2/8/3P4/5NP1/PPP1PP1P/RNBQKB1R b KQkq - 0 3",
+      "name": "Neo-Queen's Indian",
+      "eco": "A47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said e2-e4 activates the light-squared bishop (with g3 it would block it); plan 3 called the set-up a King's Indian Attack. Now Bg2, O-O and c4 or Nbd2 with e4. Spelling (maneuvering).",
+      "severity": "substantive"
+    }
+  ]
+}

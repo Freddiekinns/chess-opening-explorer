@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-21",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/pp3ppp/4p3/2p5/2pP4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+      "name": "QGA: 3.Nf3 e6 4.e3 c5",
+      "eco": "D21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were generic IQP advice; now says which side gets the IQP (White after ...cxd4 exd4), with Qe2, Nc3 and a d-file rook, and Black's ...a6, ...Nf6, ...b5, ...Bb7. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2ppp/4p3/3p4/1b1PP1Q1/2N5/PPP2PPP/R1B1KBNR b KQkq - 3 4",
+      "name": "French: Winawer, 4.Qg4",
+      "eco": "C15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 vague; now ...Nf6 hitting the queen and e4 (the c3-knight is pinned), ...Rg8 after Qxg7, and ...c5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp2ppbp/2np1np1/2pP4/2P5/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian Defense: Fianchetto Variation, Yugoslav Variation, Advance Line",
+      "eco": "E66",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans now name 8...Na5 against c4, White's Nd2, b3 and Qc2, and Black's ...a6, ...Rb8, ...b5. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/2n5/8/Q7/2N5/PPP1PPPP/R1B1KBNR b KQkq - 2 4",
+      "name": "Van Geet Opening: Reversed Scandinavian",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview claimed queenside pressure and plan 1 said the a4-queen supports an a-pawn advance; neither is a real idea. Now development with Nf3, Bf4 or Bg5 and e3, and Black's ...Nf6, ...d5, ...Be7 or ...Bc5. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppp2pp/2n5/4pP2/5P2/5N2/PPPP2PP/RNBQKB1R b KQkq - 0 4",
+      "name": "King's Gambit: Adelaide-Wahls, 4.exf5",
+      "eco": "C30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 1 had White attacking along an open f-file, but White's pawns stand on f4 and f5; plan 3 targeted an e5-pawn that 4...e4 removes. Now 4...e4 5.Ne5 with ...Nf6 and ...d5, d3 against e4, and ...Bxf5 later.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+      "name": "Blackmar-Diemer, Lemberger Countergambit",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 recommended 4.d5, impossible with a black pawn on d5; overview and plan 1 had Black sacrificing a pawn, but 4.dxe5 Nxe4 5.Nxe4 dxe4 is level. Now the 6.Qxd8+ Kxd8 queenless middlegame with Bg5+, long castling, Ne2-g3 against e4, and ...Bf5 and ...Nc6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/4p3/2pn4/3P4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 0 6",
+      "name": "Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation",
+      "eco": "D41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had Bd2 and Rc1 'challenging' the d5-knight; now Bd3 or Bc4 and O-O with White's IQP after ...cxd4 exd4, and Black's blockade with ...Be7-f6. Overview notes the IQP is usually White's. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppppp1p/5np1/8/2PP3P/8/PP2PPP1/RNBQKBNR b KQkq - 0 3",
+      "name": "Indian Defense: Anti-Grünfeld, Basman-Williams Attack",
+      "eco": "E60",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 vague ('cramp Black's kingside'); now h5 and hxg6 to open the h-file. Spelling (Defences, characterised).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/p1pppppp/8/1p6/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 0 2",
+      "name": "Nimzo-Larsen Attack: Polish Variation",
+      "eco": "A01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 called the b7-bishop dark-squared; it is the light-squared bishop. Spelling (manoeuvre, flavour).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2pp1np1/8/3PP3/2N2N2/PPP1BPPP/R1BQ1RK1 w - - 0 7",
+      "name": "Pirc Defense: Classical Variation, Quiet System, Czech Defense",
+      "eco": "B08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 3 gave ...d5 as Black's central break; in this structure it is ...e5, prepared with ...Nbd7 or ...Qc7. Plan 1's vague d5 push replaced. Spelling.",
+      "severity": "minor"
+    }
+  ]
+}

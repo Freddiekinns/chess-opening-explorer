@@ -23,9 +23,12 @@ import {
   gamesStatLabel,
   liveStatsView,
   movesCaption,
+  movesScope,
   snapshotStatsView,
   type PopularityStats,
 } from '../../../lib/explorerStats';
+import { MoveSortSelect } from '../MoveSortSelect';
+import { canSortByWinRate, sortMoveRows, type MoveSort } from '../../../lib/moveSort';
 import styles from './MobileDataSurface.module.css';
 
 /**
@@ -49,6 +52,8 @@ interface MobileDataSurfaceProps {
   /** Explorer stats for the parent position — powers the alternatives rows. */
   parentExplorer: ExplorerResult | null;
   treeData: TreeContext | null;
+  sort?: MoveSort;
+  onSortChange?: (sort: MoveSort) => void;
 }
 
 function rowStatsTitle(row: MergedMoveRow): string | undefined {
@@ -170,6 +175,8 @@ export const MobileDataSurface: React.FC<MobileDataSurfaceProps> = ({
   explorer,
   parentExplorer,
   treeData,
+  sort = 'popular',
+  onSortChange,
 }) => {
   const [crumbOpen, setCrumbOpen] = useState(false);
   const [alternativesOpen, setAlternativesOpen] = useState(false);
@@ -225,7 +232,7 @@ export const MobileDataSurface: React.FC<MobileDataSurfaceProps> = ({
     hasGamesData ? node.gamesPlayed || 0 : node.descendantCount || 0;
   const countLabel = hasGamesData ? 'games' : 'lines';
 
-  const childRows = mergeExplorerMoves(
+  const popularChildRows = mergeExplorerMoves(
     sortNodesByPopularity(children, getCount).map((child) => ({
       san: stripMoveNumber(child.move),
       name: child.name,
@@ -235,6 +242,8 @@ export const MobileDataSurface: React.FC<MobileDataSurfaceProps> = ({
     })),
     explorer.result?.moves ?? null
   );
+  const sortable = Boolean(onSortChange) && canSortByWinRate(popularChildRows);
+  const childRows = sortable ? sortMoveRows(popularChildRows, sort) : popularChildRows;
   const currentSan = current ? stripMoveNumber(current.move || '') : '';
   const siblingRows = mergeExplorerMoves(
     sortNodesByPopularity(siblings, getCount).map((sibling) => ({
@@ -415,9 +424,12 @@ export const MobileDataSurface: React.FC<MobileDataSurfaceProps> = ({
 
           {childRows.length > 0 && (
             <>
-              <h3 className={styles.bookHeading}>Next moves</h3>
+              <div className={styles.bookHead}>
+                <h3 className={styles.bookHeading}>Next moves</h3>
+                {sortable && onSortChange && <MoveSortSelect sort={sort} onChange={onSortChange} />}
+              </div>
               <div className={styles.bookSubheading}>
-                <span>{movesCaption(band, live)}</span>
+                <span>{sortable ? movesScope(band, live) : movesCaption(band, live)}</span>
                 {keyOnNext && <RowKey />}
               </div>
               <MoveRowList rows={childRows} ply={pliesPlayed} countLabel={countLabel} />

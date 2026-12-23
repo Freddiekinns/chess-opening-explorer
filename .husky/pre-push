@@ -1,2 +1,1 @@
-npm run type-check --workspace=packages/web
-npm run test:all
+npx concurrently --group --names types,backend,frontend "npm run type-check --workspace=packages/web" "npm run test:backend" "npm run test:frontend"

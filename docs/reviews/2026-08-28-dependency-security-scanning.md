@@ -275,7 +275,10 @@ reads it to pick the runtime for the deployed functions, so tightening it is a
 production change and belongs to whoever can see the Vercel project settings —
 not a side effect of a CI tidy-up.
 
-### 4. Secret scanning and push protection — outstanding, needs the maintainer
+### 4. Secret scanning and push protection — done 2026-12-22
+
+Turned on with Dependabot alerts and security updates, which were also off, so
+the ungrouped security PRs `dependabot.yml` describes could not have arrived.
 
 Repository settings, not a workflow, so it cannot be done from here. Free on
 public repos, one click, and it covers the `.env.production` class of problem

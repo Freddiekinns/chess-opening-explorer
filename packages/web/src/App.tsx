@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react';
+import { Suspense, useEffect } from 'react';
 import type { ReactElement } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { STATIC_ROUTES, type StaticRoute } from './lib/siteConfig';
@@ -7,16 +7,10 @@ import { SpeedInsights } from '@vercel/speed-insights/react';
 import TopBar from './components/layout/TopBar';
 import BottomTabBar from './components/layout/BottomTabBar';
 import { Footer } from './components/layout/Footer';
+import { AppErrorBoundary } from './components/shared/AppErrorBoundary';
 import { trackEvent } from './lib/analytics';
 import { isExplorerStep } from './lib/openingBook';
-
-// Route-level code splitting: each page loads on demand, so the landing
-// bundle no longer carries the Analyse page or the detail page's chess stack
-// (chess.js + react-chessboard live in their own chunk — see vite.config).
-const LandingPage = lazy(() => import('./pages/LandingPage'));
-const AnalyseGamesPage = lazy(() => import('./pages/AnalyseGamesPage'));
-const OpeningDetailPage = lazy(() => import('./pages/OpeningDetailPage'));
-const RepertoirePage = lazy(() => import('./pages/RepertoirePage'));
+import { AnalyseGamesPage, LandingPage, OpeningDetailPage, RepertoirePage } from './pages';
 
 /** SPA navigation keeps the previous page's scroll offset — reset to the top
  *  whenever the route changes so every page opens at its heading. */
@@ -47,7 +41,7 @@ const STATIC_ROUTE_ELEMENTS: Record<StaticRoute, ReactElement> = {
 
 function App() {
   // PostHog's slim build cannot see SPA navigation, so the router reports it.
-  const { pathname } = useLocation();
+  const { pathname, key } = useLocation();
   useEffect(() => {
     trackEvent('$pageview');
   }, [pathname]);
@@ -57,15 +51,17 @@ function App() {
       <ScrollToTop />
       <TopBar />
       <main className="app-content">
-        <Suspense fallback={<RouteFallback />}>
-          <Routes>
-            {STATIC_ROUTES.map((path) => (
-              <Route key={path} path={path} element={STATIC_ROUTE_ELEMENTS[path]} />
-            ))}
-            <Route path="/opening/:fen" element={<OpeningDetailPage />} />
-            <Route path="*" element={<LandingPage />} />
-          </Routes>
-        </Suspense>
+        <AppErrorBoundary resetKey={key}>
+          <Suspense fallback={<RouteFallback />}>
+            <Routes>
+              {STATIC_ROUTES.map((path) => (
+                <Route key={path} path={path} element={STATIC_ROUTE_ELEMENTS[path]} />
+              ))}
+              <Route path="/opening/:fen" element={<OpeningDetailPage />} />
+              <Route path="*" element={<LandingPage />} />
+            </Routes>
+          </Suspense>
+        </AppErrorBoundary>
       </main>
       <Footer />
       <BottomTabBar />

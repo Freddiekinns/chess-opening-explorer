@@ -42,17 +42,15 @@ The dedicated learning environment for mastering a specific position.
 ### Move Mastery
 
 - **Mainline Move Navigation**: Interactive chessboard with a list of historical
-  moves for quick navigation.
-- **Practice Mode (Move Trainer)**:
-  - **Interactive Play**: Play through the opening sequence with real-time
-    feedback (accepts correct moves, rejects others).
-  - **Perspective Flip**: Practice as either White or Black with board flip
-    support.
-  - **Dynamic Hint System**: Receive visual "amber" hints if stuck
-    (automatically triggers after 2 incorrect attempts).
-  - **Sensory Feedback**: Audio feedback for moves and completions, plus
-    Lichess-style visual move indicators.
-  - **Mobile-First UX**: Full "Tap-to-Move" support for mobile devices.
+  moves; Flip board turns it and the plans diagram (Practice's colour wins).
+- **Play-through** (the Practice button): takes over the page's board in place.
+  - **Watch**: the line plays itself, pausing where players at your level part.
+  - **From memory**: play your side in parts of two moves; a part with a miss
+    repeats until clean, then the whole line once. Can be started directly.
+  - **Test** (about 7% of pages, hidden on the rest): surprise replies common at
+    your level, then Lichess puzzles from games that began in this line.
+  - **Finish**: back to the page, or on to the line most players enter next.
+  - Either side at any step; Back, × and Escape close it.
 
 ### Strategic Content
 
@@ -93,11 +91,11 @@ The dedicated learning environment for mastering a specific position.
   size), so they read as book-like commentary rather than competing data cards.
   (Desktop keeps its carded two-column layout; the container treatment adapts
   per breakpoint while the design language stays shared.)
-- **Compact board controls**: a control row (nav chevrons, Practice, and a "…"
-  button opening a Position bottom sheet with FEN/Copy/Analyse on Lichess) above
-  a full-width move row — a horizontal move carousel by default (auto-scrolled
-  to the current move) that expands to the whole line as a wrapped notation
-  grid, so long openings can be read at a glance.
+- **Compact board controls**: a control row (nav chevrons, Flip, Practice, "…"
+  opening a Position bottom sheet with FEN/Copy/Analyse on Lichess) above a
+  full-width move row — a horizontal move carousel by default (auto-scrolled to
+  the current move) that expands to the whole line as a wrapped notation grid,
+  so long openings can be read at a glance.
 - **Collapsed by default**: master games, videos and studies live in accordions
   with match-specificity subtitles; common plans group into White / Black /
   Both-sides sub-sections, each keyed by its rule colour, three plans each.
@@ -106,7 +104,9 @@ The dedicated learning environment for mastering a specific position.
 ### Navigation & Feedback
 
 - **Hierarchical "Teasers"**: Inline expandable explorer to see sub-variations
-  or navigate back to the Mainline.
+  or navigate back to the Mainline. On desktop, hovering or focusing a next move
+  draws it on the main board. Next moves sort by popularity (default) or either
+  side's win rate; moves under 100 games go last.
 - **External Deep Links**: Quick navigation to Lichess (Play/Analysis) or
   Chessable.
 - **Community Feedback**: Report errors in moves or AI content via the "Help

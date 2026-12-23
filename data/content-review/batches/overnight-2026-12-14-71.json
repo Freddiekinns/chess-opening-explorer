@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-14",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/1p2pppp/p4n2/3p4/3P1B2/2N2N2/PP2PPPP/R2QKB1R b KQkq - 1 6",
+      "name": "Slav: Exchange, 5.Nc3 a6 6.Bf4",
+      "eco": "D13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called Bf4 the light-squared bishop; Plan 1 proposed a minority attack with no c-pawns on the board and castling written 0-0; Plan 4 traded the c8-bishop via ...b5 and ...Bb7 for the f3-knight. Now the dark-squared Bf4, the open c-file with Rc1 and Ne5, ...Ne4 trades, and ...Bf5 or ...Bg4 before ...e6. Spelling (maneuvering, equalize).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQkq - 2 6",
+      "name": "QGD: Semi-Tarrasch, 5.e3 Nc6 6.Bd3",
+      "eco": "D40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (maneuvering, favorably, maneuver, favorable).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1ppp1p/5np1/8/2PN4/2N5/PP2PPPP/R1BQKB1R b KQkq - 1 5",
+      "name": "English: Symmetrical, Two Knights, 4...g6",
+      "eco": "A31",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 called e4 a Maroczy Bind 'against a King's Indian or Grünfeld-type setup'; now the Accelerated Dragon-style Maroczy that stops ...d5. Spelling (maneuvering, center, neutralize, Maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3p4/2PB1N2/PP3PPP/RNBQ1RK1 b kq - 1 7",
+      "name": "French Defense: Advance Variation, Milner-Barry Gambit, Hector Variation",
+      "eco": "C02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's Ng5 and Qe2-g4 (the f3-knight blocks e2-g4) replaced by Qe2, Rd1, Be3 or Bf4 and a knight jump to b5 against d6 and c7; overview now says the c3-pawn is offered too. Spelling (neutralizing).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/pp2ppp1/2p2nbp/8/3P3P/5NN1/PPP2PP1/R1BQKB1R w KQkq - 2 8",
+      "name": "Caro-Kann: Classical, 7.Nf3 Nf6",
+      "eco": "B19",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's h5 'to open the h-file' replaced by the standard h4-h5 driving the bishop to h7, the Bd3 trade and long castling. Spelling (center, maneuvering, neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/4pn2/8/2Pp4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+      "name": "Neo-Indian: Blumenfeld/Benoni, 4.e3 cxd4",
+      "eco": "E10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 gave Black a 'minority attack' if White gets a queenside majority, which does not fit the structure; now blockading an isolated d4-pawn on d5 and trading towards an endgame. Spelling (center, centered, maneuvering, maneuver).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp1pppp1/7p/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3",
+      "name": "Sicilian Defense: Bücker Variation",
+      "eco": "B27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense, center, neutralize).",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/4pn2/2p5/2PP4/6P1/PP2PP1P/RNBQKBNR w KQkq - 0 4",
+      "name": "Catalan: 3...c5",
+      "eco": "E00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had the g2-bishop pressing the kingside; it works along the long diagonal. Spelling (center, maneuver, Neutralize).",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppp2pp/4pn2/5p2/2PP4/P1N5/1P2PPPP/R1BQKBNR b KQkq - 0 4",
+      "name": "Dutch: 2.c4 Nf6 3.Nc3 e6 4.a3",
+      "eco": "A85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling only (Defense). Plans checked: e2-e4, g3 and Bg2, ...d5 Stonewall, ...b6 and ...Bb7 are sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/2N1B3/PPP1BPPP/R2QK2R w KQkq - 2 8",
+      "name": "Sicilian: Taimanov, 6.Be3 a6 7.Be2 Nf6",
+      "eco": "B49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 developed the light-squared bishop 'to b7 or c8' (it stands on c8); Plan 1 offered an English Attack with Be2 already played. Now O-O, Kh1, f2-f4 and Qe1-g3, and Black's ...Bb4 pin with ...b5 and ...Bb7. Spelling (defense, center, Maneuver).",
+      "severity": "substantive"
+    }
+  ]
+}

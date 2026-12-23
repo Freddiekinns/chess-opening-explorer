@@ -21793,7 +21793,7 @@
     "name": "Alekhine: Modern, Main Line",
     "scid": "B05m",
     "analysis_json": {
-      "description": "The Main Line of the Modern Alekhine represents a classical and strategic approach from both sides. White establishes a formidable space advantage with the central pawn duo, aiming to consolidate and launch an attack. Black, in turn, adopts a solid, flexible setup, preparing to methodically challenge and undermine White's center. This opening leads to a complex, strategic battle where understanding pawn breaks and piece coordination is paramount, suiting players who enjoy maneuvering and long-term planning.",
+      "description": "This is the main position of the Modern Alekhine. White's c4 drives the knight from d5, usually to b6, and leaves White with a broad front of pawns on c4, d4 and e5. Black has let White take that space on purpose, hoping the pawns will need constant protection. The bishop on g4 helps by eyeing the knight on f3, which defends both d4 and e5. White is a little more comfortable, but Black's position is solid and has no real weaknesses.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -21833,10 +21833,10 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White aims to solidify the center (e.g., with Nc3), use the space advantage for a kingside attack or positional pressure, and control the critical d4-square.",
-        "Black's primary plan is to challenge White's center, typically by moving the knight from d5 to b6, followed by the ...c5 pawn break to liquidate White's central control.",
+        "White: Play Nc3 and Be3 to back up the d4-pawn, and use the extra space to restrict Black's pieces.",
+        "Black: Retreat with ...Nb6, which attacks the c4-pawn, and castle. Then challenge the centre with ...d5, or play ...Nc6 to press on the pawns on d4 and e5.",
         "A key decision for Black is managing the g4-bishop: either exchanging it on f3 to disrupt White's pawn structure or retreating it to maintain flexibility and pressure.",
-        "White often prepares to meet ...Nb6 with a3 and b4, gaining queenside space and restricting Black's pieces."
+        "White: The centre can also be clarified with exd6 cxd6, keeping the pawns on c4 and d4 as a space advantage and answering ...d5 with c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:30:19.141Z"
@@ -47748,7 +47748,7 @@
     "name": "Caro-Kann: Gurgenidze: 4.Nf3 Bg7 5.h3 dxe4",
     "scid": "B15m",
     "analysis_json": {
-      "description": "This variation of the Gurgenidze System leads to a dynamic and flexible game. By releasing the central tension with 5...dxe4, Black cedes a central post for White's knight but gains open lines for their pieces, particularly the fianchettoed bishop on g7. The resulting middlegames are a strategic struggle where Black aims to neutralize White's space advantage and exploit the long diagonal, while White seeks to use their central control to build an initiative. This opening suits players who enjoy a blend of solid structure and dynamic piece play.",
+      "description": "Black's set-up mixes the Caro-Kann pawn on c6 with a bishop on g7. By swapping on e4 Black gives up the pawn on d5, and after 6.Nxe4 White has more space and a knight in the middle of the board. In return the bishop on g7 looks straight at White's pawn on d4, and Black's position has few weaknesses. White's 5.h3 has already stopped ...Bg4, a natural way to add to the pressure. Black usually offers a knight trade and later challenges the centre with ...c5 or ...e5.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -47788,8 +47788,8 @@
         "Transition from a tense to an open center"
       ],
       "common_plans": [
-        "White: Use the central knight on e4 as a pivot for an attack, expand in the center, and restrict the g7 bishop.",
-        "Black: Challenge White's central knight with ...Nf6, complete development, and use the g7 bishop to create counterplay against White's center and kingside.",
+        "White: Recapture with Nxe4, play c3 to shore up the d4-pawn against the g7-bishop, and put a rook on e1 behind the knight.",
+        "Black: Challenge White's central knight with ...Nf6, complete development, and use the g7 bishop to create counterplay against White's centre and kingside.",
         "White: Develop pieces harmoniously (e.g., Be2, O-O, Be3) to support the central knight and prepare for a kingside initiative.",
         "Black: Often plays ...Nd7, ...Nf6, ...O-O, and looks for pawn breaks like ...e5 or ...c5 to challenge White's structure."
       ],
@@ -98698,7 +98698,7 @@
     "name": "Sicilian: Taimanov, 6.Be2 a6 7.O-O b5",
     "scid": "B47u",
     "analysis_json": {
-      "description": "The Taimanov with 7...b5 is a highly flexible and dynamic response to the Open Sicilian, immediately challenging White's central control with queenside expansion. It leads to a strategically complex game where Black aims to generate counterplay on the flank, while White seeks to consolidate the center and often launch a kingside attack. This opening is perfect for sophisticated players who enjoy creating imbalances and navigating intricate, double-edged middlegames.",
+      "description": "With 7...b5 Black gains space on the queenside before developing the kingside. The idea is to put a bishop on b7 and push ...b4, driving away the knight that protects White's pawn on e4. The risk is falling behind: Black's king is still in the middle and neither kingside piece has moved, so White often swaps knights on c6 and tries to open the game quickly. If Black gets through the next few moves safely, the queenside play is easy to handle.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -98739,8 +98739,8 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "Black: Continue queenside expansion with ...Bb7 and ...Rb8, aiming to play ...b4 to disrupt White's coordination. Control the c-file and exert pressure on the e4-pawn.",
-        "White: Solidify the center, often with f4, to support the e4-pawn and prepare a kingside attack. Challenge Black's queenside with a3. Exploit potential weaknesses in Black's camp, such as the d6-square."
+        "Black: Play ...Bb7 and ...b4 to chase the c3-knight and put pressure on the e4-pawn, then catch up with ...Nf6 and ...Be7.",
+        "White: Swap knights on c6. If Black recaptures with the pawn, play f4 and e5, or a4 to attack the b5-pawn. If the queen recaptures, Bf3 prepares e5, uncovering an attack on it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:49:56.791Z"

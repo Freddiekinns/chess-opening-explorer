@@ -52294,5 +52294,65 @@
     "verdict": "fixed",
     "contentHash": "3ec10bbf26b56fe4",
     "notes": "Black holds the c4-pawn with ...b5; plan 2 sent a knight to c4, where Black's own pawn stands."
+  },
+  "rnbqk2r/ppp1b1pp/4pn2/3p1p2/2PP4/5NP1/PP2PPBP/RNBQK2R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b2e3d494f7adbc7a",
+    "notes": "The bad c8-bishop and the weak e5-square were missing from the overview; Ba3 and the e4 break made concrete."
+  },
+  "r1bq1rk1/5ppp/p1pb4/1p1n4/8/1BPP4/PP3PPP/RNBQR1K1 b - - 2 13": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "ad8ce9394a6e180e",
+    "notes": "Black's main idea ...Bf5 against d3 was missing, and plan 2 sent the e1-rook to f1 or g1."
+  },
+  "rn1qk2r/ppp1bppp/3pp3/3nP3/2PP2b1/5N2/PP2BPPP/RNBQ1RK1 b kq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "c02c9bcbb6cc9df8",
+    "notes": "7.c4 attacks the d5-knight, which was not said; plan 1 spoke of controlling White's own d4-pawn's square."
+  },
+  "r1bq1rk1/pp2ppbp/2n2np1/2p5/2P5/2N1BNP1/PP2PPBP/R2Q1RK1 b - - 1 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b27b21057795257a",
+    "notes": "The symmetrical structure and the ...Be6 against c4 counter were missing."
+  },
+  "rnbqk2r/ppp2pbp/3p1np1/4p3/2PPP3/2N2P2/PP4PP/R1BQKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "6d3e163407396009",
+    "notes": "White's three choices against ...e5 were not explained; plan 2 mixed two different structures and plan 4 was vague."
+  },
+  "r1bq1rk1/pppn1pbp/3p2p1/4p3/2PPP1n1/2N1BN2/PP2BPPP/R2Q1RK1 w - - 4 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b243adb1fd5c7631",
+    "notes": "9.Bg5 hits the queen rather than repelling the knight, and White's queenside plan needs a closed centre."
+  },
+  "rnbqk1nr/pp2ppbp/2p3p1/8/3Pp3/2N2N1P/PPP2PP1/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "858334661a35f926",
+    "notes": "The purpose of 5.h3 and the recapture on e4 were not explained; plan 1 was vague."
+  },
+  "r1b1kbnr/2qp1ppp/p1n1p3/1p6/3NP3/2N5/PPP1BPPP/R1BQ1RK1 w kq - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b39d8767c39eb236",
+    "notes": "White's main reply Nxc6 was missing and ...Rb8 is not needed for ...b4."
+  },
+  "rnb1k2r/ppq1nppp/4p3/2ppP3/3P4/P1P2N2/2P2PPP/R1BQKB1R w KQkq - 3 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "8b0e68c7eab120d3",
+    "notes": "Plan 3 had the queen pressing c4, an empty square, instead of c3; Ba3 and ...Ba6 ideas added."
+  },
+  "rnbq1rk1/pp2ppbp/2p2np1/3p4/2PP1B2/2N1PN2/PP3PPP/2RQKB1R b K - 1 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "1ce8536d38981d12",
+    "notes": "The bishop on f4 is dark-squared, not light-squared; plan 4 was generic."
   }
 }

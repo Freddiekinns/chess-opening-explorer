@@ -31141,7 +31141,7 @@
     "name": "French: Winawer, 6...Ne7 7.Nf3 Qc7",
     "scid": "C19d",
     "analysis_json": {
-      "description": "This variation of the French Winawer leads to a strategically profound and complex struggle. Black accepts a cramped position and gives up the bishop pair in exchange for inflicting doubled pawns on White, aiming to systematically undermine White's central control. The game revolves around long-term plans, pawn structure nuances, and patient maneuvering, making it ideal for sophisticated players who excel at strategic planning and exploiting subtle weaknesses.",
+      "description": "Black has swapped a bishop for a knight to double White's c-pawns, and the whole game grows out of that trade. White has the bishop pair and more space on the kingside, where Black no longer has a dark-squared bishop to help defend. Black has clear targets: the queen on c7 looks down the c-file towards the doubled pawns, and the pawn on d4 can be attacked as well. The centre is mostly closed, so both sides have time to manoeuvre before the real fighting starts.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -31183,10 +31183,10 @@
         "Bishop pair vs. superior pawn structure"
       ],
       "common_plans": [
-        "Black's Plan: Systematically pressure the d4 pawn, maneuver the knight to f5, control the c-file, and eventually break with ...f6.",
-        "White's Plan: Solidify the center, develop pieces to active squares (e.g., Bd3, h4-h5), and launch a kingside attack using the space advantage.",
-        "Black's Plan: Use the queen on c7 to pressure c4 and prepare queenside counterplay with ...a5-a4.",
-        "White's Plan: Complete development, maintain the bishop pair, and aim to open the position at a favorable moment to activate them."
+        "Black's Plan: Systematically pressure the d4 pawn, manoeuvre the knight to f5, control the c-file, and eventually break with ...f6.",
+        "White's Plan: Solidify the centre, develop pieces to active squares (e.g., Bd3, h4-h5), and launch a kingside attack using the space advantage.",
+        "Black's Plan: Exchange the hemmed-in light-squared bishop with ...b6 and ...Ba6, and use the queen on c7 to press on c3 if the c-file opens.",
+        "White's Plan: Play a4 and Ba3 to put the dark-squared bishop on a diagonal that Black can no longer contest."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:37:47.693Z"
@@ -139414,7 +139414,7 @@
     "name": "Spanish: Marshall, 12.d3 Bd6 13.Re1",
     "scid": "C89i",
     "analysis_json": {
-      "description": "The Marshall Attack is a sharp and aggressive gambit where Black sacrifices a pawn for a dangerous, long-term initiative against the White king. This specific line with 12.d3 and 13.Re1 sees White adopting a more solid, flexible setup, aiming to weather the initial storm and convert the extra pawn later. The resulting positions are highly dynamic and tactical, ideal for players who enjoy seizing the initiative and orchestrating complex kingside attacks.",
+      "description": "In the Marshall Attack Black gives up the e5-pawn for quick development and an attack on White's king. Here White has chosen the modest 12.d3 instead of the older 12.d4. The pawn covers the e4-square, but it can also become a target, and Black often goes after it straight away with ...Bf5. White is a pawn up and needs time to bring out the queenside pieces. Black's active bishops and safe king give full compensation, and many well-played games end in a draw.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -139457,8 +139457,8 @@
         "Light-Square Control"
       ],
       "common_plans": [
-        "For Black: Develop a swift attack on the kingside with moves like ...Qh4, ...Bg4, and ...f5, targeting the weak light squares around White's king. The goal is to create overwhelming threats before White can consolidate.",
-        "For White: Defend carefully, consolidate the position, and challenge Black's active pieces. Plans often involve playing g3, rerouting the Re1 to f1 or g1 for defense, and eventually leveraging the extra pawn in the center or on the queenside."
+        "For Black: Play ...Bf5 to press on the d3-pawn, or ...Qh4 to provoke a pawn move that weakens the light squares around White's king. Then bring a rook to e8 to contest the e-file.",
+        "For White: Answer ...Bf5 with Qf3, hitting the bishop and guarding the d3-pawn, then catch up in development with Nd2 and trade pieces. Meet ...Qh4 with g3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:08:51.240Z"

@@ -51934,5 +51934,65 @@
     "verdict": "fixed",
     "contentHash": "6638c30c6e62061b",
     "notes": "Black's 'minority attack' does not exist in this structure; replaced with ...dxc4 with gain of time and ...Ne4. White's Bxf6, cxd5 and b4 plan completed."
+  },
+  "rnbqk1nr/pppp1ppp/8/4p3/P7/b7/1PPPPPPP/1NBQKBNR w Kkq - 0 3": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "5c12a717fa4f1124",
+    "notes": "White is down the exchange, not a whole rook, since the a3-bishop is recaptured; the b-file is not open yet; plans gave no moves."
+  },
+  "r1b1kbnr/1pp3pp/p4p2/2p5/4P3/1N6/PPP2PPP/RNBR2K1 b kq - 0 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "7967a6b9c65a6427",
+    "notes": "Plans made concrete: Nc3-d5 and Bf4 against c7, the e5 advance, ...Bg4 and ...b6 with ...Bb7."
+  },
+  "r1bqkb1r/pp1n1ppp/2pp1n2/4p3/2PP4/2N2NP1/PP2PPBP/R1BQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "0641681ba00d7227",
+    "notes": "e2-e4 closes the g2-bishop's diagonal rather than opening it; Black's development scheme added."
+  },
+  "r1bq1rk1/pp1nbppp/2p1pn2/3p2B1/2PP4/2N1PN2/PPQ2PPP/3RKB1R b K - 1 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "d9d8452dbd94715b",
+    "notes": "Black's standard freeing plan (...dxc4 and ...Nd5) was missing and the d-file is not open for White to control."
+  },
+  "rnb1kb1r/pp1p1ppp/2p2n2/q3N3/4P3/3P4/PPP2PPP/RNBQKB1R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "fb644140843ae44a",
+    "notes": "Misread the position: 4...Qa5+ forks the king and the e5-knight, so Black wins a knight for a pawn. The page said Black regains a pawn with equality."
+  },
+  "r1bqk2r/1pppbppp/p1n2n2/4P3/B2p4/5N2/PPP2PPP/RNBQ1RK1 b kq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "bd758e165d273113",
+    "notes": "The knight does not go to e8; it jumps to e4. The b4 plan and a d5 'outpost' did not fit; replaced with Nxd4, Nf5, ...O-O and ...d5."
+  },
+  "r1bqk1nr/pppn1pbp/3p2p1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQkq - 3 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "9ed2a7bc53755a43",
+    "notes": "d4-d5 closes the centre rather than opening it, and Black does not control d5 or press the queenside; King's Indian-style plans added."
+  },
+  "rnbqk2r/pppp1ppp/4pn2/8/1bP5/2N2N2/PPQPPPPP/R1B1KB1R b KQkq - 3 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "1a1f8323056f6139",
+    "notes": "Black's ...a5 and ...b5 plan is not typical; replaced with ...b6 and ...Bb7. White's a3 and Qxc3 idea added."
+  },
+  "rnbqk1nr/pp3pbp/3p2p1/2pPp3/2P1P3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 3 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "6e589e2ef3d8106f",
+    "notes": "White's f-pawn is blocked by the f3-knight, so f2-f4 is not the natural plan; the b4 break and Black's knight placement added."
+  },
+  "r3k2r/ppp2ppp/2nbb3/6Bq/3pN3/5N2/PPP2PPP/R2QR1K1 w kq - 3 11": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "71a580672a8be601",
+    "notes": "There is no knight on f6 and nothing pinned there; g4 loses a pawn to ...Qxg4+. Replaced with Nxd6+ and Bf4 against the weakened d-pawns."
   }
 }

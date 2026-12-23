@@ -50471,7 +50471,7 @@
     "name": "Diemer-Duhm Gambit (DDG): Main Line",
     "scid": "D30b",
     "analysis_json": {
-      "description": "The Diemer-Duhm Gambit is a sharp and aggressive system where White sacrifices a pawn to seize the initiative and launch a quick attack. Black's 5...Bb4 is a critical response, pinning the c3 knight and creating complex tactical possibilities. The resulting positions are double-edged and highly dynamic, suiting players who thrive on tactical calculation and are willing to take risks for attacking chances.",
+      "description": "In the Diemer-Duhm Gambit White offers the e-pawn for quick attacking chances. Black's 5...Bb4 pins the knight on c3 to the king, and that changes things: after 6.fxe4 Nxe4 the pinned knight can't take back. White therefore often plays 6.a3 first and accepts doubled c-pawns in return for the two bishops and open lines. If Black finishes development with the extra pawn still on the board, White's broken structure becomes a real burden.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -50515,9 +50515,9 @@
         "Development Race"
       ],
       "common_plans": [
-        "White aims to resolve the pin with a3, open the f-file with fxe4, and launch a swift kingside attack.",
-        "White seeks to use superior development and piece activity to compensate for the sacrificed pawn.",
-        "Black tries to consolidate the extra pawn, neutralize White's initiative, and challenge the center with moves like ...c5.",
+        "White: Break the pin with a3. After the exchange on c3, recapture with the b-pawn and rely on the two bishops and a broad centre.",
+        "White: Take on e4 once it is safe, then use the half-open f-file with Bd3 and Nf3 to aim at Black's king.",
+        "Black: Hold on to the extra pawn while castling, then hit the d4-pawn with ...c5 or ...e5.",
         "Black often exchanges the bishop on c3 to create doubled pawns, then aims to exploit White's structural weaknesses in the long run."
       ],
       "version": "1.0",
@@ -81752,7 +81752,7 @@
       "scid": "Semi-Slav: 6.Qc2 Bd6 7.b3"
     },
     "analysis_json": {
-      "description": "The Stoltz Variation is a quiet and strategic approach against the Semi-Slav, characterized by White's 7.b3. Instead of entering the sharp tactical battles of the main lines, White opts for a slower buildup, preparing to fianchetto the light-squared bishop to b2 to control the long diagonal and restrain Black's central ambitions. This opening leads to a complex positional struggle where understanding pawn structures and long-term plans is paramount, making it ideal for strategic players who enjoy accumulating small advantages.",
+      "description": "The Stoltz Variation is a calm way to meet the Semi-Slav. With 7.b3 White prepares to put the dark-squared bishop on b2, where it will come to life on the long diagonal if the centre opens. White usually follows with Be2 or Bd3 and castles. Black castles too, and then aims for ...e5 or finds another home for the c8-bishop with ...b6 and ...Bb7. Little happens by force, and the side that times its central break better tends to come out ahead.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -81792,10 +81792,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Develop the bishop to b2 to control the long diagonal and prevent ...e5, then prepare the central push e3-e4.",
+        "White: Develop with Bb2 and castle, then prepare the central push e3-e4 to give the pieces more room.",
         "Black: Achieve the central pawn break ...e5 to liberate the position, often prepared with ...O-O and ...Re8.",
-        "White: Solidify the queenside and slowly build pressure on the center and kingside.",
-        "Black: If the center is blocked, Black may seek counterplay on the queenside with a minority attack (...a6, ...b5)."
+        "White: Castle after Be2, then place the rooks on c1 and d1 so that they are ready when the centre opens.",
+        "Black: Solve the problem of the c8-bishop with ...b6 and ...Bb7, then break with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:42:49.997Z"
@@ -109210,7 +109210,7 @@
       "chronos": "Neo-Gruenfeld, 6.cd Nxd5, 7.O-O c5, 8.Nc3"
     },
     "analysis_json": {
-      "description": "The Neo-Grünfeld's Delayed Exchange Variation is a sophisticated and highly theoretical response to the Grünfeld setup. By fianchettoing their own bishop, White creates a more symmetrical and strategic battle compared to the sharper main lines, focusing on controlling the key d4-square. The game revolves around subtle positional maneuvering, pawn structure nuances, and the fight for the initiative, making it ideal for strategic players who appreciate dynamic tension and long-term planning.",
+      "description": "White's bishop on g2 stands opposite Black's on g7, so each side has a long diagonal to work on. Black has struck at once with ...c5, and the d4-pawn is now attacked by both the pawn and the g7-bishop. White isn't worried and has simply castled, ready to let exchanges open the position. After them, White's pressure on the b7-pawn often makes it hard for Black to bring out the queenside pieces. Black has no weaknesses, though, and many games simplify quickly.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -109252,8 +109252,8 @@
         "Queenside counterplay"
       ],
       "common_plans": [
-        "White's Plan: Solidify control of the d4-square, often with moves like Nxd5 or dxc5, and use the g2-bishop to exert long-term pressure. Plans often involve expanding on the queenside or neutralizing Black's active pieces.",
-        "Black's Plan: Maintain maximum pressure on the d4-pawn and White's center. Seek active piece play by exchanging on d4 (...cxd4) to open lines for the rook and queen, and use the g7-bishop to challenge White's setup."
+        "White's Plan: Allow the exchanges on c3 and d4, then use the g2-bishop and the half-open b-file to press on the b7-pawn.",
+        "Black's Plan: Exchange with ...cxd4 and ...Nxc3, put pressure on White's c-pawn, and develop the c8-bishop without losing the b7-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:08:56.249Z"
@@ -134932,7 +134932,7 @@
     "moves": "1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 Bf5 5. g4 Bg6 6. h4",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Gunderam Attack is a hyper-aggressive and highly speculative continuation of the Blackmar-Diemer Gambit, characterized by a frantic kingside pawn storm. White immediately sacrifices material and positional stability for a chaotic, all-out attack, aiming to overwhelm Black before they can consolidate. This opening is tailor-made for fearless, tactical players who thrive on initiative and are willing to embrace immense risk for the chance of a brilliant victory.",
+      "description": "White has gone all in here. After offering the e-pawn, White has chased Black's bishop to g6 with the g-pawn, and now h5 threatens to trap it. Black has to respond, usually with ...h5 or ...h6. White gains space and a few open lines, but only one white piece is developed and the kingside pawns leave holes behind them. In a fast game the attack can be dangerous. White can often win the pawn back, but if Black stays calm, White's loose king and weakened kingside can become the bigger problem.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -134973,8 +134973,8 @@
         "Exploiting Overextension"
       ],
       "common_plans": [
-        "White aims to continue the pawn storm with h5, open the h-file for the rook, and launch a decisive attack against the Black king.",
-        "Black seeks to survive the initial onslaught, often by playing ...h5, and then create counterplay against White's weakened center and exposed king, aiming to convert the extra pawn in an endgame."
+        "White: Threaten to trap the g6-bishop with h5. If Black stops that with ...h5, push g5 to drive the f6-knight away and then recapture on e4.",
+        "Black: Give the bishop an escape with ...h6 or ...h5, then open the centre with ...e5 or ...c5 while White's king is still in the middle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:23:17.007Z"

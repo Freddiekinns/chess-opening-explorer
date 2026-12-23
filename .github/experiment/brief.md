@@ -16,7 +16,7 @@ Worktrees: `git worktree add ../x origin/<branch>`, `npm ci --ignore-scripts`
 
 ## First move (next run: Thursday 01:00 UTC)
 
-1. Read the owner's answer on #305 and #306; check #306's CI (not seen green on
+1. Read the owner's answer on #305 and #306 (CI green on both,
    night 12).
 2. Suggested explore night (the week needs one more). Half of the 10 people who
    started a play-through in the last 9 days finished; 4 left in Watch, 3 in

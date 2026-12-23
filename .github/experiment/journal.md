@@ -29,8 +29,8 @@ Did:
 - `skills/learner-walk` was stale (the button is now "Watch the line"); fixed,
   sizes run side by side, `FAST=1`, `LAB=`, `BRANCH=1` added.
 - Not done: the critic hasn't re-read the last change. Backend tests and
-  `build:vercel` ran one commit before it, web tests on it. #306's CI wasn't
-  waited for.
+  `build:vercel` ran one commit before it, web tests on it. #306's CI
+  is green.
 Killed / promoted: #278 (idea 12) killed and closed; idea 33 prototype.
 Decided: door logic runs live from existing routes. A built data file would have
 been a data run, which `tools/play-through/README.md` keeps for the owner.

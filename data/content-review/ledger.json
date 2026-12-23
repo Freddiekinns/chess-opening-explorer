@@ -52354,5 +52354,65 @@
     "verdict": "fixed",
     "contentHash": "1ce8536d38981d12",
     "notes": "The bishop on f4 is dark-squared, not light-squared; plan 4 was generic."
+  },
+  "r1bq1rk1/p2nbppp/2p1pn2/1p4B1/2BP4/2N1PN2/PP3PPP/2RQK2R w K - 0 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "dc2d22eedef5a5b5",
+    "notes": "White's e4 break and the race against ...c5 were missing from the overview."
+  },
+  "rn1qkbnr/ppp2ppp/3p4/4p3/2PP2b1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b26312013db65536",
+    "notes": "Plans 3 and 4 were generic; the queen trade and the ...Bxf3 idea against d4 were not explained."
+  },
+  "rnbqkb1r/pp1ppppp/1n6/2p1P3/8/1B1P4/PPP2PPP/RNBQK1NR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "69cdbafd07c3880b",
+    "notes": "Overview was padded and plan 1 vague; the c3, Bc2 and d4 plan added."
+  },
+  "r1bqk2r/5pbp/p1np1p2/1p1Np3/4P3/N2B4/PPP2PPP/R2QK2R b KQkq - 3 11": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "77d4771e64a03290",
+    "notes": "The a3-knight cannot use c4, which Black's b5-pawn guards; it goes back through c2. The point of 11.Bd3 (guarding e4 against ...f5) was missing."
+  },
+  "rnbqkb1r/1p1p1ppp/p3pn2/8/3NP3/8/PPP1BPPP/RNBQK2R w KQkq - 2 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "34603b68d5599a2d",
+    "notes": "5...Nf6 attacks e4 and rules out an easy c4 bind; that was missing, and plans 2 and 4 were vague."
+  },
+  "rnbqk1nr/pppp2pp/5p2/4p3/1b2P3/8/PBPP1PPP/RN1QKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "5eb8a61bb70bf265",
+    "notes": "There is no f7-pawn to attack after ...f6, and the b2-bishop's diagonal is blocked by the pawns on e5 and f6, not open."
+  },
+  "rnbqkb1r/ppp1pp1p/6p1/3n4/8/2N2NP1/PP1PPP1P/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "baa81513c780d28d",
+    "notes": "The missing d4-pawn, which leaves the g7-bishop without a target, was not mentioned; plan 3 was generic."
+  },
+  "r1bqkbnr/ppp1pppp/8/3P4/1n1P4/8/PPP2PPP/RNBQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b7f65579b87f60e6",
+    "notes": "White's choice between keeping the pawn with c4 and letting Black recapture was not explained; three plans were generic."
+  },
+  "r1b2rk1/5ppp/p1pb4/1p1n4/3PR3/1BP3Pq/PP3P1P/RNBQ2K1 b - - 2 15": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "a25bd4efa0149c4d",
+    "notes": "...g5 is played to stop Rh4, not to open lines, and 16.Bxg5 Qf5 is its tactical point; the page missed both."
+  },
+  "rnbqkbnr/pp3ppp/2p1p3/8/2pP4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "a17a064cbe761a28",
+    "notes": "Overview was padded; how White fights for compensation (a4, b3, e4) made plain."
   }
 }

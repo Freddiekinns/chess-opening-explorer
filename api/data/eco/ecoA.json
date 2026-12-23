@@ -8450,7 +8450,7 @@
       "icsbot": "Schiffler-Sokolsky; Tartakower Gambit "
     },
     "analysis_json": {
-      "description": "The Tartakower Gambit is a sharp and aggressive line within the Polish Opening where White sacrifices a pawn to accelerate development and seize the initiative. By giving up the b-pawn, White opens the long diagonal for the powerful fianchettoed bishop and aims to launch a swift attack against Black's king, which can be vulnerable after the ...f6 move. This opening is perfect for creative, tactical players who enjoy dynamic, unbalanced positions and are comfortable playing for compensation rather than material.",
+      "description": "White gives up the b-pawn for quick development. Black's early ...f6 has weakened the diagonal that leads to g8, so White's light-squared bishop usually goes to c4, where it stops Black from castling kingside. White then plays f4 to open the centre and wake up the bishop on b2, which for the moment runs into the solid pawns on e5 and f6. Black is a pawn up, and a well-timed ...d5 can take the sting out of the attack.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -8491,10 +8491,10 @@
         "Exploiting Weakened Squares"
       ],
       "common_plans": [
-        "White: Develop rapidly with Nf3 and Bc4, putting immediate pressure on f7. Castle quickly and prepare to open more lines for an attack, often with f2-f4.",
-        "Black: Consolidate the position, challenge White's central control with ...d5, complete development, and neutralize White's initiative before the extra pawn can be converted.",
-        "White: Use the Bb2 to control key squares and create threats along the a1-h8 diagonal throughout the middlegame.",
-        "Black: Seek to trade pieces, especially White's active bishop on b2, to relieve pressure and transition into a favorable endgame."
+        "White: Put the bishop on c4 to stop Black from castling kingside, then play f4 and Nf3 to open lines before Black is organised.",
+        "Black: Develop with ...Ne7 and ...Nbc6, then play ...d5 to block the c4-bishop's diagonal and castle.",
+        "White: Use f4 to break up the pawns on e5 and f6, so that the b2-bishop's long diagonal opens towards the kingside.",
+        "Black: Seek to trade pieces, especially White's active bishop on b2, to relieve pressure and transition into a favourable endgame."
       ],
       "books": [
         {
@@ -41741,7 +41741,7 @@
     "name": "English: Anglo-Gruenfeld, 4.Nf3 g6 5.g3",
     "scid": "A16",
     "analysis_json": {
-      "description": "The Anglo-Gruenfeld is a flexible and strategic system where White combines the English Opening's flank control with a fianchetto setup against Black's Gruenfeld-like central challenge. Instead of a direct pawn confrontation, the game revolves around piece play, control of the long diagonals, and subtle maneuvering. This opening is perfect for positional players who enjoy creating pressure from the wings and outplaying their opponents in a complex, less-forced middlegame.",
+      "description": "This looks like a Grünfeld, but White has kept the d-pawn at home, so Black's bishop on g7 will have no pawn on d4 to attack. White plans Bg2 and castling, then puts pressure on the queenside with the bishop and a rook on the half-open c-file. Black has easy development and can gain space with ...c5 and ...Nc6. The knight on d5 may be traded on c3 or drop back to b6. Play is usually quiet, and small gains on the queenside matter most.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -41781,8 +41781,8 @@
       ],
       "common_plans": [
         "White: Complete the kingside fianchetto (Bg2, O-O), prepare b2-b4 to gain queenside space and challenge Black's d5-knight.",
-        "Black: Complete the fianchetto (Bg7, O-O), challenge the center with ...c5 or ...e5, and use the g7-bishop for active counterplay.",
-        "Both sides maneuver to control the long diagonals and the key d4 and d5 squares, often leading to a fight for the initiative."
+        "Black: Complete the fianchetto (Bg7, O-O), challenge the centre with ...c5 or ...e5, and use the g7-bishop for active counterplay.",
+        "White: If Black trades knights on c3, recapture with the b-pawn to open the b-file for a rook and support a later d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:17:12.343Z"
@@ -80396,7 +80396,7 @@
     "name": "Neo-Old Indian: Wade Defence, 3.c4 e5",
     "scid": "A41g",
     "analysis_json": {
-      "description": "The Wade Defence with 3...e5 is a sharp and provocative system against the Queen's Pawn Opening, immediately challenging White's central control. By striking out with ...e5, Black aims to create an imbalanced and dynamic game, often leading to tactical skirmishes where piece activity is prioritized over a perfect pawn structure. This opening is perfect for aggressive players who enjoy fighting for the initiative from the very first moves and are comfortable navigating complex, non-standard positions.",
+      "description": "The Wade Defence meets 1.d4 with ...d6 and ...Bg4, and here Black follows up by striking at the d4-pawn with ...e5. The bishop eyes the knight on f3, so Black can remove one of the pawn's defenders at any moment. White can take on e5 and trade queens, which costs Black the right to castle, or keep the tension and simply develop. Black gets an active game without much theory, often in exchange for giving White the two bishops.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -80438,10 +80438,10 @@
         "Central Counter-strike"
       ],
       "common_plans": [
-        "For Black: Trade the g4 bishop for the f3 knight to disrupt White's structure, then use open files for active piece play.",
-        "For White: Exchange on e5 (dxe5) to clarify the central tension, often aiming for a favorable endgame where Black's king is displaced after a queen trade on d8.",
-        "For Black: Develop pieces rapidly to challenge White's central space and create immediate threats.",
-        "For White: Consolidate the center, complete development, and try to exploit the potential structural weaknesses in Black's position."
+        "For Black: Trade the g4-bishop for the f3-knight, which weakens White's hold on d4 and can double the f-pawns, then develop with ...Nc6 to add pressure.",
+        "For White: Exchange on e5 (dxe5) to clarify the central tension, often aiming for a favourable endgame where Black's king is displaced after a queen trade on d8.",
+        "For Black: If White closes the centre with d5, switch to a King's Indian-style game with ...g6, ...Bg7 and a later ...f5.",
+        "For White: Keep the tension with Nc3, and if Black gives up the bishop on f3, use the two bishops and the extra space in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T16:45:28.537Z"

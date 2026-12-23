@@ -4161,7 +4161,7 @@
       "icsbot": "Aachen Gambit, Nimzovich Defense "
     },
     "analysis_json": {
-      "description": "The Aachen Gambit is a provocative and sharp response within the Nimzowitsch Defense, immediately creating an unbalanced game. By moving the knight to b4, Black gambits a tempo to disrupt White's central control and create immediate tactical threats against the d5 and c2 pawns. This opening is ideal for aggressive, creative players who enjoy surprising their opponents and thrive in complex, tactical positions where initiative is paramount.",
+      "description": "In the Aachen Gambit Black leaves the pawn on d5 alone for a moment and sends the knight to b4, where it attacks both d5 and c2. If White does nothing about it, Black takes back on d5 with the knight and keeps the queen at home. If White holds the pawn with c4, Black plays for quick development with ...e6. The knight has already moved twice and can be chased by a pawn, so White is better with sensible play, but the line is rare and can catch people out.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -4202,10 +4202,10 @@
         "Disrupting harmonious development"
       ],
       "common_plans": [
-        "Black: Harass the c2 and d5 pawns with the b4-knight, aiming to disrupt White's development and create tactical opportunities, often followed by ...e6 to challenge the center.",
-        "White: Solidify the center (e.g., with c4), challenge the b4-knight with a3, and exploit the tempo advantage to achieve a stable positional plus.",
-        "Black: Develop pieces to support the central tension, aiming to either recapture on d5 or create lasting weaknesses for White.",
-        "White: Complete development, control the center, and use the space advantage to build an attack."
+        "Black: If White protects d5 with the c-pawn, play ...e6 to offer a pawn for open lines and fast development.",
+        "White: Keep the extra pawn with c4 and Nc3, then drive the b4-knight away with a3.",
+        "Black: Take back on d5 with the knight if White allows it, then bring the bishop to f5 and play ...e6.",
+        "White: If the knight returns to d5, chase it with c4 and build a broad centre with Nc3 and Nf3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:49:51.682Z"
@@ -15666,7 +15666,7 @@
       "icsbot": "Kmoch Variation, Alekhine "
     },
     "analysis_json": {
-      "description": "The Kmoch Variation is a subtle and strategic approach against the Alekhine Defense. White develops the light-squared bishop to the active b3 square before solidifying the center with d3, aiming for a stable space advantage and harmonious development. The resulting positions are less chaotic than other Alekhine lines, leading to a maneuvering game where Black seeks to undermine White's central pawn on e5 and generate counterplay. This line is well-suited for strategic players who enjoy building up pressure slowly and understanding nuanced positional plans.",
+      "description": "The Kmoch Variation is a calm way to meet the Alekhine Defence. Instead of building a big pawn centre for Black to attack, White keeps a single advanced pawn on e5 and puts the bishop on b3, where it looks towards f7. Black usually challenges the e5-pawn with ...d6 or ...Nc6 and can gain time on the queenside by harassing the bishop. The game tends to be slower than the lines where White rushes forward with c4 and f4.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -15706,7 +15706,7 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White: Solidify the center with c3 and Nbd2, use the space advantage to restrict Black, and prepare for a central or kingside initiative.",
+        "White: Support the e5-pawn with Nf3 and castle, then play c3 to give the bishop a retreat on c2 and prepare d4.",
         "Black: Challenge the e5 pawn with ...d6, develop with ...Nc6 and ...g6 (or ...e6), and create queenside pressure, often with ...a5-a4 to harass the b3 bishop."
       ],
       "version": "1.0",
@@ -79776,7 +79776,7 @@
     "name": "Sicilian: Pelikan, Chelyabinsk, 9.Bxf6 gxf6 10.Nd5 Bg7 11.Bd3",
     "scid": "B33t",
     "analysis_json": {
-      "description": "The Chelyabinsk variation of the Sicilian Pelikan is a fiercely sharp and theoretically rich opening where Black accepts a damaged pawn structure in return for immense dynamic potential and central control. The game becomes a complex, double-edged struggle: White aims to exploit Black's static weaknesses, particularly the d6-pawn and the weakened kingside, while Black uses active pieces, the open g-file, and the powerful e5-pawn to generate a potent counterattack. This opening is ideal for ambitious, well-prepared players who thrive in tactical melees and enjoy fighting for the initiative from the very beginning.",
+      "description": "White has left Black with doubled f-pawns, a weak pawn on d6 and a hole on d5, where a knight already sits. In return Black has the two bishops and an obvious way to use them: ...f5, which hits the e4-pawn and lets the bishop on g7 into the game. White's 11.Bd3 gets ready for that by guarding e4 in advance. Black usually challenges the strong knight with ...Ne7, while White's other knight on a3 needs a few moves to rejoin the game. The play is sharp and heavily analysed.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -79820,8 +79820,8 @@
         "Pawn Structure Imbalances"
       ],
       "common_plans": [
-        "White: Control the d5-square with the Nd5 outpost, reroute the Na3 knight to a better square like c4, and target Black's structural weaknesses, often by launching a kingside attack with moves like Qh5.",
-        "Black: Generate counterplay using the bishop pair and the open g-file. Prepare the ...f5 pawn break to challenge White's center and open lines for attack. Neutralize White's pressure on the d6-pawn."
+        "White: Play c3 and bring the a3-knight back through c2 to e3, where it helps control d5, or castle and play c4 at once to break up Black's queenside pawns.",
+        "Black: Challenge the d5-knight with ...Ne7, castle, and play ...f5 to attack the e4-pawn and free the g7-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:22:23.623Z"
@@ -90856,7 +90856,7 @@
     "name": "Sicilian: Kan, 5.Be2 Nf6",
     "scid": "B41e",
     "analysis_json": {
-      "description": "The Kan Sicilian with 5.Be2 Nf6 is a highly flexible and strategic defense. Black avoids immediate confrontation, instead opting for a solid setup that often leads to a 'Hedgehog' formation, patiently waiting to counter-attack. This opening is perfect for players who enjoy a maneuvering game, understanding pawn structures, and creating chances from a resilient position rather than engaging in early tactical slugfests.",
+      "description": "Black's 5...Nf6 attacks the pawn on e4 and asks White how to protect it. The natural reply is 6.Nc3, but the knight then blocks the c-pawn, so White gives up the idea of a space-gaining bind with c4. Black can press on e4 again with ...Bb4, or play ...Qc7 and ...d6 with a compact set-up. The Kan leaves Black's choices open for a long time, while White usually castles kingside and gains space with f4.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -90897,10 +90897,10 @@
         "Pawn Breaks (...b5, ...d5)"
       ],
       "common_plans": [
-        "Black: Establish a solid pawn structure (often the Hedgehog), control the d5 square, and prepare a counter-attack via the ...b5 or ...d5 pawn breaks.",
-        "White: Complete development, control the center, and often prepare a kingside expansion with f2-f4. White aims to restrict Black's counterplay and exploit any positional weaknesses.",
+        "Black: Keep a compact set-up with ...Qc7 and ...d6, gain queenside space with ...b5, and watch for the chance to break with ...d5.",
+        "White: Protect e4 with Nc3, castle kingside, and play Be3 and f4 to gain space and prepare an attack.",
         "Black: Develop the light-squared bishop to b7 to pressure e4 and control the long diagonal.",
-        "White: Often castles kingside and uses the knight on d4 as a strong central anchor, looking to trade it favorably or use it to support an attack."
+        "White: Keep the strong knight on d4 by backing it up with Be3, and if Black trades it off, recapture with a well-placed piece in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:23:50.059Z"

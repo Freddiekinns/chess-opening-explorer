@@ -1,0 +1,298 @@
+/*
+ * Checks the prototype in a real browser, at computer and phone sizes, and saves
+ * pictures to shots/ (Git ignores them). Takes about 30 seconds.
+ *
+ *   node docs/prototypes/annotated-board/check.mjs           run the checks
+ *   node docs/prototypes/annotated-board/check.mjs --serve   just serve it, on port 8802
+ *
+ * It serves this folder itself and takes chess.js from node_modules, so it works
+ * in a cloud session with no other network access (fonts then fall back). If
+ * Chromium can't be downloaded, name an installed one in PLAYTEST_BROWSER.
+ * Exits with 1 if anything fails.
+ */
+import fs from 'node:fs';
+import http from 'node:http';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const SHOTS = path.join(HERE, 'shots');
+const TYPES = {
+  html: 'text/html',
+  js: 'text/javascript',
+  css: 'text/css',
+  json: 'application/json',
+};
+const serveOnly = process.argv.includes('--serve');
+
+const server = http.createServer((req, res) => {
+  const name = path.basename(req.url.split(/[?#]/)[0]) || 'index.html';
+  const type = TYPES[name.split('.').pop()];
+  const file = path.join(HERE, name);
+  if (!type || !fs.existsSync(file)) return res.writeHead(404).end();
+  res.writeHead(200, { 'content-type': `${type}; charset=utf-8` }).end(fs.readFileSync(file));
+});
+await new Promise((ok) => server.listen(serveOnly ? 8802 : 0, '127.0.0.1', ok));
+const URL_ = `http://127.0.0.1:${server.address().port}/`;
+if (serveOnly) console.log(`Open ${URL_}`);
+else await check();
+
+async function check() {
+  const { chromium } = await import('playwright');
+  const chess = fs.readFileSync(
+    path.join(
+      path.dirname(createRequire(import.meta.url).resolve('chess.js/package.json')),
+      'dist/esm/chess.js'
+    )
+  );
+  fs.mkdirSync(SHOTS, { recursive: true });
+  const browser = process.env.PLAYTEST_BROWSER
+    ? await chromium.launch({ executablePath: process.env.PLAYTEST_BROWSER })
+    : await chromium.launch().catch(() => chromium.launch({ channel: 'chrome' }));
+  let passed = 0;
+  const failures = [];
+  const expect = (what, ok, saw = '') => {
+    if (ok) passed++;
+    else failures.push(`${what}${saw ? ` (saw: ${saw})` : ''}`);
+  };
+
+  const open = async (name, width, height, at = '') => {
+    const phone = width < 600;
+    const context = await browser.newContext({
+      viewport: { width, height },
+      hasTouch: phone,
+      isMobile: phone,
+    });
+    await context.route(/cdn\.jsdelivr\.net/, (r) =>
+      r.fulfill({ contentType: 'text/javascript', body: chess })
+    );
+    const page = await context.newPage();
+    page.setDefaultTimeout(10000);
+    page.on('pageerror', (e) => failures.push(`${name}: page error: ${e.message}`));
+    await page.goto(`${URL_}#${at}`, { waitUntil: 'domcontentloaded' });
+    await page.waitForFunction(() => document.querySelector('#page h1, #home h1'));
+    await page.waitForTimeout(400);
+    return page;
+  };
+  const title = (p) => p.locator('h1:visible').first().textContent();
+  const line = async (p) => (await p.textContent('#line')).replace(/\s+/g, ' ').trim();
+  const boardTop = (p) =>
+    p.evaluate(() => document.querySelector('#board').getBoundingClientRect().top);
+  const shot = (p, name) => p.screenshot({ path: path.join(SHOTS, `${name}.png`) });
+  const square = async (p, sq, black = false) => {
+    const r = await p.locator('#board').boundingBox();
+    let x = sq.charCodeAt(0) - 97;
+    let y = 8 - sq[1];
+    if (black) [x, y] = [7 - x, 7 - y];
+    return [r.x + ((x + 0.5) * r.width) / 8, r.y + ((y + 0.5) * r.height) / 8];
+  };
+
+  /* each home page, at each size: filter, open, star, reset, paste a game */
+  const home = (name, width, height, option) => async () => {
+    const p = await open(name, width, height);
+    const root = option === 2 ? '#home' : '#page';
+    if (option === 2) await p.click('#ver [data-v="2"]');
+    await p.waitForTimeout(300);
+    await shot(p, `${name}-home`);
+    await p.selectOption(`${root} [data-f=style]`, 'character:solid');
+    await p.selectOption(`${root} [data-f=fam]`, 'french');
+    const first = await p.locator(`${root} .found .tile span`).first().textContent();
+    expect(
+      `${name}: solid French openings start with the French`,
+      first === 'French Defense',
+      first
+    );
+    await p.click(`${root} .found .tile`);
+    await p.waitForTimeout(1200);
+    expect(
+      `${name}: a tile opens its opening`,
+      (await title(p)) === 'French Defense',
+      await title(p)
+    );
+    await p.click('[data-star]');
+    await shot(p, `${name}-opening`);
+    await p.click('#reset');
+    await p.waitForTimeout(200);
+    expect(
+      `${name}: reset goes home`,
+      (await title(p)).startsWith('What kind of game'),
+      await title(p)
+    );
+    expect(
+      `${name}: a starred opening is listed`,
+      (await p.locator(`${root} .mine .tile`).count()) === 1
+    );
+    await p.click(`${root} [data-clear]`);
+    await p.click(`${root} .links [data-paste]`);
+    await p.fill('#pgn', 'hello');
+    await p.click('[data-read]');
+    expect(`${name}: a bad paste says so`, (await p.locator('.paste p').count()) === 1);
+    await p.fill(
+      '#pgn',
+      '[White "A"]\n\n1. e4 {hi} e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3 a6 1-0'
+    );
+    await p.click('[data-read]');
+    await p.waitForTimeout(300);
+    expect(
+      `${name}: a pasted game finds its opening`,
+      (await title(p)).startsWith('Italian Game'),
+      await title(p)
+    );
+    const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    expect(`${name}: nothing runs off the side`, wide <= 0, `${wide}px`);
+  };
+
+  const opening = async () => {
+    const p = await open('opening', 1440, 900, 'e4-c6-black');
+    for (const tab of ['plans', 'watch', 'study', 'moves']) {
+      await p.click(`[data-tab=${tab}]`);
+      expect(`the ${tab} tab has rows`, (await p.locator('#page .mvs .r').count()) > 0);
+      await shot(p, `tab-${tab}`);
+    }
+    await p.click('[data-sort="1"]');
+    const wins = await p.locator('.mvs button.r .n:last-child').allTextContents();
+    const nums = wins.map((w) => parseInt(w, 10)).filter((n) => !Number.isNaN(n));
+    expect(
+      'sorting by wins works',
+      nums.every((n, i) => !i || n <= nums[i - 1]),
+      nums.join(' ')
+    );
+    await p.selectOption('#lv', '0');
+    expect(
+      'player rating changes the count',
+      !(await p.textContent('.foot')).includes('9.1 million')
+    );
+    await p.click('button.r');
+    await p.waitForTimeout(300);
+    expect('clicking a move plays it', (await line(p)).includes('2.'), await line(p));
+  };
+
+  const outOfBook = async () => {
+    const p = await open('out of book', 1440, 900, 'e4-e5-h4-a5');
+    const text = await p.textContent('.out');
+    expect(
+      'out of book names the move',
+      text.includes('2.h4') && text.includes('alternatives'),
+      text
+    );
+    await p.click('button.r');
+    await p.waitForTimeout(200);
+    expect('an alternative replaces it', (await line(p)).endsWith('Nf3'), await line(p));
+  };
+
+  const board = async () => {
+    const p = await open('board', 1440, 900);
+    await p.mouse.move(...(await square(p, 'g1')));
+    await p.mouse.down();
+    await p.mouse.move(...(await square(p, 'f3')), { steps: 5 });
+    await p.mouse.up();
+    await p.waitForTimeout(300);
+    expect('dragging a piece plays it', (await line(p)).endsWith('Nf3'), await line(p));
+    await p.fill('#q', 'najdorf');
+    await p.press('#q', 'Enter');
+    await p.waitForTimeout(2600);
+    expect('search opens the opening', (await title(p)).includes('Najdorf'), await title(p));
+  };
+
+  const practice = async () => {
+    const p = await open('practice', 1440, 900, 'e4-c6-d4-d5-black');
+    await p.click('#prac');
+    for (const [from, to] of [
+      ['e7', 'e5'],
+      ['c7', 'c6'],
+      ['d7', 'd5'],
+    ]) {
+      await p.waitForTimeout(900);
+      await p.mouse.click(...(await square(p, from, true)));
+      await p.mouse.click(...(await square(p, to, true)));
+      if (to === 'e5')
+        expect(
+          'a wrong move is refused',
+          (await p.textContent('.say')).includes("isn't in this line")
+        );
+    }
+    await p.waitForTimeout(700);
+    expect('practice finishes', (await p.textContent('.say')).startsWith("That's the line"));
+    await p.click('[data-quit]');
+    expect(
+      'and leads back to the opening',
+      (await title(p)) === 'Caro-Kann Defense',
+      await title(p)
+    );
+  };
+
+  const phone = async () => {
+    const p = await open('phone', 390, 664);
+    await p.touchscreen.tap(...(await square(p, 'e4')));
+    await p.waitForTimeout(400);
+    expect('phone: tapping an arrow plays it', (await line(p)).includes('e4'), await line(p));
+    await p.click('#seek');
+    await p.fill('#q', 'caro');
+    await p.click('#hits button');
+    await p.waitForTimeout(1500);
+    expect('phone: search works', (await title(p)).startsWith('Caro-Kann'), await title(p));
+    await p.click('button.r');
+    await p.waitForTimeout(300);
+    const before = await boardTop(p);
+    await p.click('#prac');
+    await p.waitForTimeout(800);
+    expect(
+      'phone: practice does not move the board',
+      (await boardTop(p)) === before,
+      `${before} to ${await boardTop(p)}`
+    );
+    await shot(p, 'phone-practice');
+  };
+
+  /* play hundreds of random moves and look for broken text or layout */
+  const wander = (name, width, height) => async () => {
+    const p = await open(name, width, height, 'e4');
+    const bad = await p.evaluate(async () => {
+      const $ = (s) => document.querySelector(s);
+      const bad = [];
+      for (let game = 0; game < 40; game++) {
+        while (!$('#back').disabled) $('#back').click();
+        for (let ply = 0; ply < 9; ply++) {
+          const rows = [...document.querySelectorAll('#page button.r')].slice(0, 5);
+          if (!rows.length) break;
+          rows[Math.floor(Math.random() * rows.length)].click();
+          const page = $('#page');
+          if (/undefined|NaN|null/.test(page.textContent)) bad.push(`text ${location.hash}`);
+          if (!page.querySelector('h1').textContent) bad.push(`no name ${location.hash}`);
+          if (document.documentElement.scrollWidth > innerWidth)
+            bad.push(`too wide ${location.hash}`);
+          await new Promise((r) => setTimeout(r, 5));
+        }
+      }
+      return bad.slice(0, 5);
+    });
+    expect(`${name}: 40 random games show nothing broken`, !bad.length, bad.join(', '));
+  };
+
+  const jobs = {
+    'computer-1': home('computer-1', 1440, 900, 1),
+    'computer-2': home('computer-2', 1440, 900, 2),
+    'phone-1': home('phone-1', 390, 664, 1),
+    'phone-2': home('phone-2', 390, 664, 2),
+    opening,
+    'out of book': outOfBook,
+    board,
+    practice,
+    phone,
+    'wander-computer': wander('wander-computer', 1366, 768),
+    'wander-phone': wander('wander-phone', 360, 640),
+  };
+  await Promise.all(
+    Object.entries(jobs).map(([name, job]) =>
+      job().catch((e) => failures.push(`${name}: stopped early: ${e.message.split('\n')[0]}`))
+    )
+  );
+  await browser.close();
+  server.close();
+  console.log(
+    `${passed} passed, ${failures.length} failed. Pictures are in ${path.relative(process.cwd(), SHOTS)}`
+  );
+  failures.forEach((f) => console.log(`  FAILED ${f}`));
+  process.exitCode = failures.length ? 1 : 0;
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opening Book, annotated board</title>
+<meta name="claude:search" content="A playable chess opening explorer. The usual next moves are drawn on the board as arrows, thicker when more popular. Beside it are the opening's name, a short overview that opens up, results by player rating and what is played next, with links to the full opening pages. Dark and book-like, similar to an opening explorer or annotated chess book.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=DM+Sans:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Libre+Franklin:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&display=swap">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+<header>
+  <a class="brand" href="https://openingbook.xyz" target="_blank" rel="noopener"><svg viewBox="0 0 256 256" aria-hidden="true"><g transform="translate(0 -12)"><path fill="#e85d04" d="M141 84.16A27 27 0 1 0 115 84.16L115 90.16 97 90.16Q91 90.16 91 96.16 91 102.16 97 102.16L107 102.16C107 134.56 94.85 155.62 82.21 174.09Q78 180.16 85.55 182.7C108.05 188.71 147.95 188.71 170.45 182.7Q178 180.16 173.79 174.09C161.15 155.62 149 134.56 149 102.16L159 102.16Q165 102.16 165 96.16 165 90.16 159 90.16L141 90.16Z"/><path fill="currentColor" d="M122 206C96 190 58 184 24 189.4Q20 190.4 20 194L20 220Q20 224.4 24 223.8C58 218 96 224 122 240ZM134 206C160 190 198 184 232 189.4Q236 190.4 236 194L236 220Q236 224.4 232 223.8C198 218 160 224 134 240Z"/></g></svg><span>Opening Book</span></a>
+  <nav class="nav"><a href="https://openingbook.xyz/" data-home class="on">Discover</a><a href="https://openingbook.xyz/analyse" target="_blank" rel="noopener">Analyse</a></nav>
+  <div class="find"><input id="q" type="text" autocomplete="off" placeholder="Find an opening" aria-label="Find an opening"><div id="hits" hidden></div></div>
+  <button id="seek" aria-label="Find an opening"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+  <button id="unseek">Cancel</button>
+</header>
+<section id="home"></section>
+<main id="main">
+  <section class="left">
+    <div id="board" role="application" aria-label="Chess board"></div>
+    <div class="strip">
+      <button id="reset" class="off" aria-label="Start again" title="Start again"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4.6 10A8 8 0 1 1 4 14"/></svg><span>Reset</span></button>
+      <button id="back" aria-label="Back one move" title="Back one move"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button id="fwd" aria-label="Forward one move" title="Forward one move"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div id="line"></div>
+      <button id="prac" class="off" disabled>Practice</button>
+      <button id="arrows" aria-pressed="true" aria-label="Show popular moves on the board" title="Show popular moves on the board"><svg viewBox="0 0 24 24"><path d="M5 19L18 6M9 6h9v9"/></svg></button>
+      <button id="flip" aria-label="Turn the board round" title="Turn the board round"><svg viewBox="0 0 24 24"><path d="M8 20V4M8 4L4 8M8 4l4 4M16 4v16M16 20l-4-4M16 20l4-4"/></svg></button>
+    </div>
+  </section>
+  <article id="page" aria-live="polite"><p class="soft">Setting up the board…</p></article>
+</main>
+<nav class="site" aria-label="Site">
+  <a href="https://openingbook.xyz/" data-home class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16.2 7.8l-2.1 6.3-6.3 2.1 2.1-6.3z"/></svg>Discover</a>
+  <a href="https://openingbook.xyz/repertoire" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg>Repertoire</a>
+  <a href="https://openingbook.xyz/analyse" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M18 17V9M13 17V5M8 17v-3"/></svg>Analyse</a>
+</nav>
+</div>
+<div id="tools">
+  <div id="ver" class="seg" role="group" aria-label="Home page option"><button data-v="1" aria-pressed="true" title="The board is the home page"><span>Home </span>1</button><button data-v="2" aria-pressed="false" title="Browse first, then the board"><span>Home </span>2</button></div>
+  <div id="scr" class="seg" role="group" aria-label="Screen"><button data-s="desk" aria-pressed="true">Desktop</button><button data-s="phone" aria-pressed="false">Phone</button></div>
+  <details class="proto"><summary>Options</summary><div>
+    <label>Plans, Watch, Study <select id="tabs"><option value="on">In tabs</option><option value="off">On the full page</option></select></label>
+    <label>Font <select id="font"><option value="now">Bricolage</option><option value="franklin">Libre Franklin</option><option value="helvetica">Helvetica</option><option value="plex">IBM Plex Sans</option><option value="literata">Literata (serif)</option></select></label>
+    <label>Look <select id="look"><option value="lamp">Lamplight</option><option value="day">Daylight</option></select></label></div></details>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

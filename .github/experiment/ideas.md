@@ -250,6 +250,7 @@ the board. Status: `untested`.
 12-08). Status: `untested`.
 
 **5. The opening as a tree from CC0 games** (`round-1/spikes/22`, 26, 27).
+Largely covered by the owner's move explorer (#304), outside the experiment.
 Status: `untested`.
 
 **6. "How do I beat X".** Status: `untested`.

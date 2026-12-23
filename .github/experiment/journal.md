@@ -3,6 +3,21 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 12 — 2026-12-23 — (in progress)
+Tag: deliver
+Plan: owner's word since night 11: one `[local]` Decided entry (commit by
+Freddiekinns, `f4cbabd0`): the move explorer (#304) is under way outside the
+experiment; idea 5 is largely covered by it. No comments. Tonight:
+1. Merge `main` into #284 and check it. It stays draft: Q6's default says so,
+   and last night's brief ("leave draft once green") contradicted it.
+2. #278 (`?lab=depth`) is the only prototype and has never had the "so what"
+   check. Its door leads to another page, not to practice. Test whether it can
+   be joined to the play-through's finish: after the line, practise the branch
+   opponents at your level take instead (ideas 12 + 30, the owner's
+   practice direction). Then critic and cold tester: promote or kill.
+Would change my mind: the branch exists on too few of the pages Google sends
+people to, or it is nearly always the same page as today's "Next" door.
+
 ## Night 11 — 2026-12-22 — 1 in 4 phone visitors leave fast; a glance strip fits but says nothing new
 Tag: explore
 Plan: the owner's 12-21 decision (commit by Freddiekinns, `de43fb1d`) comes

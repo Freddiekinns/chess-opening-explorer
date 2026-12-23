@@ -51214,5 +51214,65 @@
     "verdict": "fixed",
     "contentHash": "48d2a4c501e3c304",
     "notes": "The light-squared bishop cannot reach c5. Spelling or castling notation."
+  },
+  "r1bqkbnr/1pp3pp/p4p2/2p5/4P3/1N6/PPP2PPP/RNBQ1RK1 b kq - 1 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "f1e59e3471dc1c50",
+    "notes": "Black's main plan (trading queens, then ...Bg4 and ...Be6) was missing. Spelling or castling notation."
+  },
+  "rnbqk1nr/pppp1pbp/8/6p1/2B1Pp1P/5N2/PPPP2P1/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "0c67c40fb41207b4",
+    "notes": "The f-file is blocked by Black's own pawns on f7 and f4; ...d5 is not the standard centre move. Spelling or castling notation."
+  },
+  "rnb2rk1/p1p1qpp1/1p2p2p/3N4/3P4/4PN2/PP3PPP/R2QKB1R b KQ - 0 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "db6b36e33c2b9f5e",
+    "notes": "The structure is not symmetrical, and Black's main plan of ...Be6 and ...c5 was missing. Spelling or castling notation."
+  },
+  "r1bq1rk1/ppp2pbp/2np1np1/4P3/2P1P3/2N2N2/PP2BPPP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "1cf80777ede32342",
+    "notes": "Black's key square d4 was missing, and White's Nd5 follow-up to the pin. Spelling or castling notation."
+  },
+  "r2qk2r/3nppbp/b2p1np1/2pP4/8/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 3 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "648a69e412499992",
+    "notes": "The a- and b-files are half-open, a rook already stands on a8, and ...e6 opens the e-file, not a line for the a6-bishop. Spelling or castling notation."
+  },
+  "rnb1kb1r/pp2pppp/1qp2n2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 4 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b262e4a0f371a001",
+    "notes": "White's most direct reply, c5 against the queen, was missing. Spelling or castling notation."
+  },
+  "rnbq1rk1/ppppbppp/4pn2/8/2PP4/P4N2/1P1NPPPP/R1BQKB1R w KQ - 1 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "48b805bca590148b",
+    "notes": "The e4 advance does not free the c1-bishop, which the d2-knight blocks. Spelling or castling notation."
+  },
+  "r1bqkb1r/ppp3pp/2np1n2/1B2p3/4P3/2N2N2/PPP2PPP/R1BQ1RK1 b kq - 1 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "0afe88706f4869c8",
+    "notes": "Re1 cannot press e5 through the e4-pawn, and f6 is occupied by a knight. Spelling or castling notation."
+  },
+  "rnbqkb1r/ppp1pp1p/6p1/3n4/3P4/2N3P1/PP2PP1P/R1BQKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "c296d922a70534b6",
+    "notes": "Black has no queenside minority; the real plan is to trade on c3 and press c3 and d4. Spelling or castling notation."
+  },
+  "rnbqkb1r/pppp1ppp/8/4n3/2P5/4P2N/PP3PPP/RNBQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b97c084761b84567",
+    "notes": "The knight on h3 is heading for f4, not f2 (where White has a pawn). Spelling or castling notation."
   }
 }

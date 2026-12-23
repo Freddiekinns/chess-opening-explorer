@@ -12406,7 +12406,7 @@
     "name": "Scandinavian: 2...Qxd5, Main Line, 8.Nd5",
     "scid": "B01p",
     "analysis_json": {
-      "description": "This is a highly tactical and critical test of the main line Scandinavian. White's 8.Nd5 is a powerful, energetic move that immediately questions Black's setup, forcing the queen to move again and creating immediate threats like the fork on c7. The game's character becomes sharp and concrete, demanding precise calculation and a good feel for the initiative, making it ideal for players who thrive in dynamic and double-edged positions.",
+      "description": "With 8.Nd5 White uncovers the bishop on d2, which now attacks the queen on a5. The knight can't be taken, since 8...cxd5 9.Bxa5 loses the queen. If the queen moves to a square where it no longer guards c7, a knight check there forks the king and rook. Black's answer is 8...Qd8, which gets the queen to safety and keeps c7 covered. White usually swaps knights on f6 next, and Black has to choose between taking back with the queen and with the g-pawn. White has the more active position, but Black's is hard to break down.",
       "style_tags": [
         "Tactical",
         "Sharp",
@@ -12448,8 +12448,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Capitalize on the powerful Nd5 knight, often by preparing to castle queenside (Qe2, O-O-O) to launch a direct attack. The main goal is to use the initiative to prevent Black from consolidating.",
-        "Black: Retreat the queen to d8 (8...Qd8). Neutralize the Nd5 knight, typically by preparing ...Nbd7. Complete development and seek counterplay by challenging White's central control or expanding on the queenside."
+        "White: Exchange with Nxf6+ once the queen has retreated, then play Qe2 and O-O-O to attack while Black's king is still in the centre.",
+        "Black: Retreat with 8...Qd8, take back on f6 with the queen or the g-pawn, then complete development with ...Nd7 and ...Bd6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:40:51.738Z"
@@ -68753,7 +68753,7 @@
     "name": "Sicilian: Closed, 6.Be3 Rb8",
     "scid": "B26g",
     "analysis_json": {
-      "description": "The Closed Sicilian with 6...Be3 Rb8 is a highly strategic and nuanced system where both sides engage in a long-term battle of plans. White typically builds up for a kingside attack with f2-f4, while Black's key move ...Rb8 prepares for queenside expansion with ...b5, creating a classic clash of wing attacks. This opening is perfect for patient, strategic players who enjoy maneuvering and executing long-range plans over immediate tactical fireworks.",
+      "description": "Both sides show their hand early in this Closed Sicilian. Black's 6...Rb8 takes the rook off the long diagonal, where the g2-bishop might bother it one day, and backs up the advance ...b5-b4. White's bishop on e3 and a later Qd2 point the other way, towards Black's kingside, with f4 often to follow. The bishop also eyes the c5-pawn, so White sometimes plays d4 instead, once a knight on e2 or f3 supports it. The centre stays closed for a while, and the side whose attack arrives first usually has the better of it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68794,9 +68794,9 @@
       ],
       "common_plans": [
         "White: Initiate a kingside attack with f2-f4, Nge2, and O-O, aiming to open lines against the Black king.",
-        "Black: Launch a queenside minority attack with ...b5-b4 to create weaknesses and generate counterplay.",
-        "White: Control the center and restrict Black's ...d5 pawn break.",
-        "Black: Repurpose the fianchettoed bishop to control the long diagonal and support queenside operations."
+        "Black: Advance ...b5-b4 to chase the c3-knight and open lines on the queenside for the rook on b8.",
+        "White: Aim for Qd2 and then, once Black has moved the king's knight, Bh6 to trade off the g7-bishop, which guards Black's king and supports the queenside attack. Before that, h3 stops the knight from jumping in to chase the e3-bishop.",
+        "Black: Develop with ...e6 and ...Nge7, then bring the c6-knight to the d4-square to interrupt White's build-up."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:22:19.510Z"
@@ -72744,7 +72744,7 @@
       "ct": "Sicilian Defense, Nimzowitsch  Variation"
     },
     "analysis_json": {
-      "description": "The Nimzowitsch Exchange Variation creates a strategically rich battleground defined by a clear structural imbalance. White gains a central space advantage and rapid development after 5.dxc3, aiming to use the open d-file and initiative to pressure Black. Black, in turn, obtains a solid, resilient pawn structure and long-term counterplay based on a queenside pawn majority and challenging White's central control. This opening is well-suited for strategic players who enjoy maneuvering and executing long-term plans based on pawn structure.",
+      "description": "Black has traded off the knight that White was chasing, and White must recapture on c3. The usual choice is 5.dxc3, which half-opens the d-file and frees the c1-bishop, so White's pieces come out very quickly. The price is a pair of doubled c-pawns. White's pawn on e5 takes space and makes it awkward for Black to free the d-pawn. Black needs a few careful moves to catch up, but has a sound structure and an extra pawn in the centre that can count later on.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -72784,8 +72784,8 @@
         "Controlling the d5-square"
       ],
       "common_plans": [
-        "White: Use space to develop quickly (Bc4, Qe2, Rd1), control the center, and restrict Black's pieces.",
-        "Black: Challenge the center with ...d6 or ...e6/...d5, develop solidly, and prepare queenside expansion with ...a6 and ...b5."
+        "White: Recapture with dxc3, then develop quickly with Bf4 or Bc4, Qe2 and O-O-O to put a rook on the half-open d-file.",
+        "Black: Challenge the e5-pawn early with ...d5, before playing ...e6, so that if White captures en passant the queen or the e-pawn can take back. Then develop with ...Nc6 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:44:12.979Z"
@@ -111477,7 +111477,7 @@
       "chronos": "Sicilian: Magnus Smith trap"
     },
     "analysis_json": {
-      "description": "The Magnus Smith Trap is a sharp and aggressive line against the Sicilian Classical Variation, characterized by White's early e5 pawn thrust. This move immediately creates central tension and initiates a tactical battle, where White aims to exploit the e5 pawn for a swift kingside attack. The opening is famous for a 'trap' where White can win the Black queen for a rook and knight, leading to a highly unbalanced and complex middlegame that suits players who thrive on calculation and initiative.",
+      "description": "The Magnus Smith Trap is a neat trick against a natural-looking Sicilian set-up. White has pushed the pawn to e5, inviting Black to take it. If Black does, 8...dxe5 9.Bxf7+ drags the king away from the queen, and after 9...Kxf7 10.Qxd8 White has won the queen for a bishop. Black doesn't have to fall for it: moving the attacked knight, for example to g4, keeps the game going. Black is then roughly level, though White's pieces come out a little faster.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -111520,8 +111520,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Maintain the e5 pawn to cramp Black, attack the f7-square, develop pieces rapidly to support the attack, and prevent Black from consolidating.",
-        "Black: Challenge the e5 pawn (e.g., with ...Ng4), accept the queen sacrifice line (...dxe5 9.Bxf7+) and play the resulting material imbalance, use the open b-file for counterplay, and secure the king's position."
+        "White: Punish ...dxe5 with Bxf7+, which draws the king away from the defence of the queen, and then play Qxd8.",
+        "Black: Leave the e5-pawn alone for now. Play ...Ng4 to attack it a second time, then finish with ...Bg7 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:37:29.222Z"

@@ -52754,7 +52754,7 @@
     "name": "Nimzo-Indian: Main Line, 6...b6 7.O-O Bb7",
     "scid": "E52",
     "analysis_json": {
-      "description": "The Nimzo-Indian Main Line with 6...b6 is a classical and highly strategic system where both sides vie for central control. Black fianchettoes the light-squared bishop to challenge White's central ambitions, particularly the key e4-square, leading to a complex and nuanced middlegame. This opening is perfect for sophisticated players who appreciate long-term strategic planning, understanding pawn structures, and subtle piece maneuvering over immediate tactical fireworks.",
+      "description": "Black fights for the e4-square in two ways here: the pawn on d5 covers it from close up, and the bishop on b7 stands behind it on the long diagonal. White has developed naturally and castled. The usual ideas now are to exchange on d5 and put a knight on e5, or to nudge the b4-bishop with a3. After an exchange on d5 Black's light-squared bishop loses some of its view, but the pawn keeps e4 well guarded. Black's main break is ...c5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -52795,10 +52795,10 @@
         "Space advantage vs. solid structure"
       ],
       "common_plans": [
-        "White: Resolve the central tension with cxd5, leading to IQP positions, or prepare the e3-e4 pawn break to gain space and initiative.",
-        "Black: Control the e4-square, undermine White's center with ...c5, and utilize the active bishop pair to create counterplay.",
-        "Both sides: Maneuver pieces to improve their position before committing to a pawn break, often leading to a 'cat and mouse' strategic battle.",
-        "Black: Exchange on d5 (e.g., ...dxc4 followed by ...cxd5) to create hanging pawns for White, which can be either a strength or a weakness."
+        "White: Exchange with cxd5, then play Ne5 and support the knight with f4 to build up a kingside attack.",
+        "Black: Keep the e4-square covered, challenge the centre with ...c5, and develop with ...Nbd7 to trade off a knight that settles on e5.",
+        "White: Play a3 to make the b4-bishop choose. If it takes on c3, White has the two bishops and can work towards e4.",
+        "Black: Play ...dxc4 to open the b7-bishop's diagonal, then ...c5. If White is left with an isolated d-pawn, put a knight in front of it on the d5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:04:26.734Z"
@@ -72575,7 +72575,7 @@
     "name": "King's Indian: Makagonov, 5...O-O 6.Bg5 c5",
     "scid": "E71m",
     "analysis_json": {
-      "description": "The Makagonov with 6...c5 is a strategically complex and dynamic battleground within the King's Indian Defense. White's prophylactic 5.h3 and 6.Bg5 aim for solid central control, while Black's immediate ...c5 challenge initiates a tense struggle, often transposing to Benoni-like structures. This opening is perfect for sophisticated players who thrive on intricate positional maneuvering, understanding pawn breaks, and fighting for the initiative.",
+      "description": "White's bishop on g5 makes the standard King's Indian break ...e5 awkward, so Black hits the d4-pawn from the other side with ...c5. The usual reply is 7.d5, which gives White space and turns the game into a kind of Benoni. Black then looks for ...b5 or ...e6 to open the position, while White tries to keep it under control. The little pawn move h3 matters here: it stops ...Bg4 and ...Ng4, two ways for Black to ease a cramped game.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -72616,10 +72616,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify the center with d5, control key squares, and prepare a kingside expansion with f4.",
+        "White: Gain space with d5, develop with Bd3 and Nf3, and use a4 to slow down Black's play on the queenside.",
         "Black: Create queenside counterplay with moves like ...a6 and ...Rb8 to prepare the ...b5 pawn break.",
-        "White: Maintain central tension with Nf3, develop pieces, and react to Black's plan.",
-        "Black: Undermine White's center, open the c-file, and activate the fianchettoed bishop."
+        "White: Another choice is Nf3. If Black then exchanges on d4, White takes back with the knight and has a Maroczy Bind, the pawns on c4 and e4 holding the d5-square.",
+        "Black: If White closes the centre, challenge the d5-pawn with ...e6 and open the e-file for a rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:56:58.303Z"
@@ -105431,7 +105431,7 @@
     "name": "Nimzo-Indian Defense: Normal Variation, Schlechter Defense",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The Schlechter Defense within the Nimzo-Indian is a highly respected and solid system, aiming for a robust central presence and harmonious piece development. Black challenges White's control of e4 and prepares to resolve the central tension favorably, leading to a strategically complex game where understanding pawn structures and long-term plans is paramount. This opening is perfect for patient, positional players who enjoy maneuvering and accumulating small, lasting advantages.",
+      "description": "The Schlechter Defence brings two Nimzo-Indian ideas together: the bishop on b4 leans on the c3-knight, and the bishop on b7 is posted on the long diagonal. With ...d5 Black also claims a share of the centre, though the pawn blocks that bishop for now. White has to choose whether to swap on d5. If so, Black gets a solid centre, but the b7-bishop is likely to stay shut in behind its own pawn. If not, Black may take on c4 and play ...c5, which often leaves White with an isolated pawn on d4. It is a dependable system in which plans matter more than exact moves.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -105473,9 +105473,9 @@
         "The Battle of the Light-Squared Bishops"
       ],
       "common_plans": [
-        "White: Resolve the central tension with cxd5, aiming to play against Black's resulting pawn structure (e.g., an Isolated Queen's Pawn or hanging pawns) by blockading and attacking the weaknesses.",
-        "Black: Accept a specific pawn structure (like an IQP via ...exd5) in return for active pieces, open lines, and attacking potential against the White king.",
-        "Both Sides: Maneuver pieces to control key squares (especially e4 and d5) before committing to a central pawn exchange, seeking a favorable version of the resulting middlegame.",
+        "White: Swap with cxd5 to shut in the b7-bishop behind its own pawn, then use the e5-square for a knight.",
+        "Black: Exchange with ...dxc4 and follow with ...c5. Against an isolated d-pawn, put a knight in front of it and trade minor pieces.",
+        "Both Sides: Fight for the e4-square. Black would like to put a knight there, while White covers it with Qc2 before advancing the e-pawn.",
         "White: Maintain central tension and prepare the e3-e4 pawn break to seize a space advantage and challenge Black's setup."
       ],
       "version": "1.0",

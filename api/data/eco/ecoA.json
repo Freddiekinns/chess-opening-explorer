@@ -20031,7 +20031,7 @@
     "name": "Reti: Lisitsin: 3.Ng5 d5",
     "scid": "A04",
     "analysis_json": {
-      "description": "The Lisitsin Gambit with 3.Ng5 is a sharp and aggressive system where White sacrifices a pawn to immediately attack Black's kingside. Black's solid 3...d5 response leads to a tense, tactical battle where White fights for initiative and compensation while Black aims to consolidate the material advantage and neutralize the threats. This opening is perfect for daring, tactical players who thrive in unbalanced positions and enjoy calculating complex variations from the outset.",
+      "description": "The Lisitsin Gambit with 3.Ng5 is a sharp and aggressive system where White sacrifices a pawn to immediately attack Black's kingside. Black's solid 3...d5 response leads to a tense, tactical battle where White fights for initiative and compensation while Black aims to consolidate the material advantage and neutralise the threats. This opening is perfect for daring, tactical players who thrive in unbalanced positions and enjoy calculating complex variations from the outset.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -20070,10 +20070,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White aims to continue the attack with d4 and f3, developing pieces to target Black's kingside.",
+        "White plays d3 to open lines: if Black takes on d3, the bishop recaptures and joins the g5-knight in aiming at h7.",
         "White seeks to prevent Black from consolidating the extra pawn and keep the position dynamically unbalanced.",
-        "Black focuses on solidifying the center with moves like ...e6 and ...Nf6, challenging White's control.",
-        "Black's goal is to neutralize White's initiative, trade pieces, and convert the material advantage in the endgame."
+        "Black holds the centre with the d5-pawn and is ready to give the extra pawn back to finish development, taking care over h7: after 4.d3 exd3 5.Bxd3, the natural 5...Nf6 runs into 6.Nxh7, when taking the knight allows 7.Bg6+ and leaves the king exposed.",
+        "Black's goal is to neutralise White's initiative, trade pieces, and convert the material advantage in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:08:20.508Z"
@@ -33974,7 +33974,7 @@
     "name": "English: Anglo-Dutch",
     "scid": "A10",
     "analysis_json": {
-      "description": "The Anglo-Dutch is a highly strategic and flexible opening where White's fianchetto system meets Black's solid Dutch setup. The game revolves around a subtle battle for central control, particularly the e4 and d5 squares, leading to a complex maneuvering struggle. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding long-term structural plans.",
+      "description": "The Anglo-Dutch is a highly strategic and flexible opening where White's fianchetto system meets Black's solid Dutch setup. The game revolves around a subtle battle for central control, particularly the e4 and d5 squares, leading to a complex manoeuvring struggle. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding long-term structural plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -34015,8 +34015,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Play d4 to challenge the center, or use a queenside plan with b3, Rb1, and b4 to create an initiative.",
-        "Black: Solidify the center with ...d5 (Stonewall), prepare a kingside attack, or maneuver to control the e4 square and restrict White's pieces."
+        "White: Play d4 to challenge the centre, or stay flexible with d3 and Nc3 and expand on the queenside with Rb1 and b4.",
+        "Black: Choose between the Stonewall with ...d5 and ...c6 to hold the e4-square, and the Classical plan of ...d6 and a later ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:25:42.198Z"
@@ -149531,7 +149531,7 @@
       "chronos": "Dutch: stonewall variation"
     },
     "analysis_json": {
-      "description": "The Dutch Stonewall is a robust, system-based defense characterized by Black's rigid pawn formation on f5-e6-d5. This setup aims to seize control of the light squares, particularly e4, and serves as a springboard for a potent kingside attack. It suits strategic players who enjoy closed positions and long-term planning, but they must be prepared to grapple with the inherent weakness of the e5 square and the problem of the 'bad' light-squared bishop.",
+      "description": "The Dutch Stonewall is a robust, system-based defence characterised by Black's rigid pawn formation on f5-e6-d5. This setup aims to seize control of the light squares, particularly e4, and serves as a springboard for a potent kingside attack. It suits strategic players who enjoy closed positions and long-term planning, but they must be prepared to grapple with the inherent weakness of the e5 square and the problem of the 'bad' light-squared bishop.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149586,7 +149586,7 @@
     "moves": "1. d4 e6 2. c4 f5 3. g3 Nf6 4. Bg2 Be7 5. Nf3 d5 6. O-O O-O",
     "name": "Dutch Defense: Stonewall Variation",
     "analysis_json": {
-      "description": "The Dutch Stonewall is a highly strategic and system-based defense characterized by Black's rigid pawn formation on d5, e6, and f5. This structure aims to clamp down on the center, particularly the e4-square, and serve as a springboard for a kingside attack. It leads to a complex, closed game where understanding pawn structures and long-term plans is paramount, making it ideal for patient, strategic players who enjoy maneuvering battles over open tactical skirmishes.",
+      "description": "The Dutch Stonewall is a highly strategic and system-based defence characterised by Black's rigid pawn formation on d5, e6, and f5. This structure aims to clamp down on the centre, particularly the e4-square, and serve as a springboard for a kingside attack. It leads to a complex, closed game where understanding pawn structures and long-term plans is paramount, making it ideal for patient, strategic players who enjoy manoeuvring battles over open tactical skirmishes.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149628,10 +149628,10 @@
         "Pawn Structure Dictates the Plan"
       ],
       "common_plans": [
-        "For Black: Initiate a kingside attack, often with moves like ...Qe8, ...g5, and knight maneuvers to support an assault on the white king.",
-        "For White: Control the critical e5-square, often by planting a knight there to paralyze Black's position and exploit the weak light squares.",
-        "For Black: Solve the problem of the 'bad' light-squared bishop, typically by playing ...b6 and ...Ba6 to trade it or activate it on the long diagonal.",
-        "For White: Prepare a central pawn break (e.g., with e3) to open the position and challenge Black's rigid structure."
+        "For Black: Initiate a kingside attack, often with moves like ...Qe8, ...g5, and knight manoeuvres to support an assault on the white king.",
+        "For White: Control the critical e5-square, often by planting a knight there, and exploit the dark squares that Black's light-square pawn wall leaves weak.",
+        "For Black: Solve the problem of the 'bad' light-squared bishop, typically by playing ...b6 and ...Ba6 to trade it or ...Bb7 to use it on the long diagonal.",
+        "For White: Prepare the central e4 break, usually by moving the f3-knight and supporting the advance with f3, to challenge Black's rigid structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:48:31.723Z"
@@ -149881,7 +149881,7 @@
     "name": "Dutch: 2.c4 Nf6 3.g3 e6 4.Bg2 Be7 5.Nf3 O-O 6.O-O c6",
     "scid": "A92",
     "analysis_json": {
-      "description": "This variation of the Dutch Defense leads to a classic Stonewall setup, a highly strategic and resilient system for Black. By playing ...c6, Black prepares to solidify the center with ...d5, creating a formidable pawn chain that clamps down on the e4-square. The game becomes a complex, strategic battle of ideas: White's pressure on the long diagonal versus Black's central control and potential for a kingside attack. This opening is ideal for patient, positional players who excel at long-term planning and maneuvering within closed structures.",
+      "description": "This variation of the Dutch Defence leads to a classic Stonewall setup, a highly strategic and resilient system for Black. By playing ...c6, Black prepares to solidify the centre with ...d5, creating a formidable pawn chain that clamps down on the e4-square. The game becomes a complex, strategic battle of ideas: White's pressure on the long diagonal versus Black's central control and potential for a kingside attack. This opening is ideal for patient, positional players who excel at long-term planning and manoeuvring within closed structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149922,7 +149922,7 @@
         "The 'Bad' Bishop Problem"
       ],
       "common_plans": [
-        "Black: Complete the Stonewall with ...d5, maneuver pieces to support a kingside attack (e.g., ...Qe8, ...g5), and find a role for the light-squared bishop, often via ...b6 and ...Ba6.",
+        "Black: Complete the Stonewall with ...d5, manoeuvre pieces to support a kingside attack (e.g., ...Qe8, ...g5), and find a role for the light-squared bishop, often via ...b6 and ...Ba6.",
         "White: Control the e5-square as a key outpost for a knight, prepare the e2-e4 pawn break to challenge Black's central grip, and expand on the queenside to create a second front."
       ],
       "version": "1.0",

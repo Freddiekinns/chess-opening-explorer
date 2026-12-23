@@ -288,7 +288,7 @@ document. Each step is its own pull request and can be stopped after.
 Steps 2 and 4 can run side by side: the page can start on named openings alone.
 Launch waits for both.
 
-## Done when (steps 1 to 3)
+## Done when (steps 1 to 7)
 
 - At 1400-1800, at least 70% of real games are still covered after three moves
   each, measured on games not used to choose the positions.

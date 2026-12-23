@@ -109809,7 +109809,7 @@
       "icsbot": "Center Gambit, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Center Gambit variation of the Steinitz Defense is a strategic gambit where White prioritizes rapid development and initiative over immediate material recovery. By castling instead of recapturing on d4, White challenges Black to solve the problem of their lagging development while under pressure. This opening leads to a strategically complex game, ideal for players who enjoy playing with the initiative and understand how to convert a lead in development into a tangible advantage.",
+      "description": "The Centre Gambit variation of the Steinitz Defence is a flexible try where White castles instead of recapturing on d4 at once. White can still take the pawn back with Nxd4, returning to normal Steinitz play, or offer it for good with c3 to speed up development. The b5-bishop pins the c6-knight, so Black needs to finish development with care. It is ideal for players who enjoy playing with the initiative and a lead in development.",
       "style_tags": [
         "Strategic",
         "Gambit",
@@ -109847,10 +109847,10 @@
         "Exploiting a Lead in Development"
       ],
       "common_plans": [
-        "White: Rapidly develop all pieces, using the open e-file and pressure against Black's center to justify the pawn sacrifice.",
-        "White: Prevent Black from safely castling and consolidating their position, aiming to convert the initiative into a direct attack.",
-        "Black: Prioritize solid development with moves like ...Bd7, ...Nf6, and ...Be7, aiming to neutralize White's initiative.",
-        "Black: Consolidate the position, and if possible, hold onto the extra pawn to convert it in the endgame, or return it at a favorable moment to fully equalize."
+        "White: Regain the pawn with Nxd4 and enjoy a small space advantage, or play c3 as a true gambit, when the queen's knight comes quickly to c3 after an exchange.",
+        "White: Use the pin on the c6-knight, bring a rook to e1, and look for e4-e5 while the black king is still in the centre.",
+        "Black: Break the pin with ...Bd7, then develop with ...Nf6 and ...Be7 and castle.",
+        "Black: Consolidate the position, and if possible, hold onto the extra pawn to convert it in the endgame, or return it at a favourable moment to fully equalise."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:35:21.950Z"
@@ -111407,7 +111407,7 @@
     "name": "Spanish: Schliemann, 4.Nc3 fxe4 5.Nxe4 d5 6.Nxe5",
     "scid": "C63s",
     "analysis_json": {
-      "description": "This is a hyper-sharp and sacrificial variation of the Schliemann Defense, leading to immediate, wild complications. White's stunning knight sacrifice on e5 aims to rip open the center and launch a direct attack against the black king, prioritizing initiative over material. This opening is for fearless, tactical players who are deeply prepared and thrive in chaotic, double-edged positions where precise calculation is paramount.",
+      "description": "This is the critical main line of the Schliemann Defence, leading to immediate, wild complications. White leaves the e4-knight to be taken, because after 6...dxe4 7.Nxc6 the knight on c6 regains the piece and White is a pawn up. Black relies on 7...Qg5, which attacks both the b5-bishop and the g2-pawn. This line is for well-prepared, tactical players who enjoy forcing play where precise calculation is paramount.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -111451,8 +111451,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Use the open e-file and active pieces (especially the knight on c6 after 7.Nxc6) to create immediate threats against Black's uncastled king. Prevent Black from consolidating and aim for a quick knockout.",
-        "Black: Survive the initial onslaught by finding precise defensive moves. Use the queen for active defense and counterplay (e.g., Qg5). Aim to consolidate, neutralize White's initiative, and convert the material advantage in the long run."
+        "White: Regain the piece with Nxc6 after Black takes the e4-knight, then answer ...Qg5 with Qe2, protecting the bishop and hitting Black's advanced e-pawn. Aim to finish development with an extra pawn.",
+        "Black: Take on e4 and play ...Qg5, attacking the b5-bishop and g2 together. Follow up with ...Nf6 and fast development, since activity has to make up for the missing pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:43:17.836Z"
@@ -114440,7 +114440,7 @@
       "ct": "Spanish Game, Defense"
     },
     "analysis_json": {
-      "description": "The Halloween Attack is a shocking and aggressive gambit where White sacrifices a knight on move four to seize the center and launch a ferocious attack. This opening creates a chaotic, tactical game where White bets everything on the initiative, aiming to overwhelm an unprepared opponent. It is a high-risk, high-reward surprise weapon best suited for daring players who revel in complications and direct assaults on the king.",
+      "description": "The Halloween Attack is a shocking and aggressive gambit where White sacrifices a knight on move four to seize the centre and launch a ferocious attack. This opening creates a chaotic, tactical game where White bets everything on the initiative, aiming to overwhelm an unprepared opponent. It is a high-risk, high-reward surprise weapon best suited for daring players who revel in complications and direct assaults on the king.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -114482,10 +114482,10 @@
         "Time vs. Material"
       ],
       "common_plans": [
-        "White aims to follow up with d4, building a massive pawn center to cramp Black and open lines for a swift kingside attack.",
-        "Black's primary plan is to accept the sacrifice, calmly defend against the initial threats, and return the material at an opportune moment to neutralize White's initiative and convert the advantage.",
+        "White: After ...Nxe5, play d4 and then e5, chasing both black knights and building a massive centre to cramp Black.",
+        "Black: Accept the sacrifice with ...Nxe5. When the knight is attacked, drop it back to g6 or hit the b5-bishop with ...c6, and be ready to return material to break White's centre.",
         "White seeks to prevent Black from consolidating by creating constant threats and keeping the position as complex as possible.",
-        "Black tries to simplify the position by trading pieces, which typically favors the side with a material advantage, and steer the game towards a winning endgame."
+        "Black tries to simplify the position by trading pieces, which typically favours the side with a material advantage, and steer the game towards a winning endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:58:28.698Z"

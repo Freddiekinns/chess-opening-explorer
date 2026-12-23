@@ -52114,5 +52114,65 @@
     "verdict": "fixed",
     "contentHash": "3b7ddfcb84f9c921",
     "notes": "Black has castled, so ...Rg8 is not simply available, and the ...f5 pawn roller, Black's main plan, was missing."
+  },
+  "r1bqkbnr/ppp2ppp/2np4/1B6/3pP3/5N2/PPP2PPP/RNBQ1RK1 b kq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "fdf2b79168290882",
+    "notes": "The e-file is not open while White has a pawn on e4; the pin on c6, the simple Nxd4 and the c3 gambit were missing."
+  },
+  "rnbqkbnr/pp2pppp/8/3p4/3p4/5NP1/PPP1PPBP/RNBQK2R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "f494967977e7878b",
+    "notes": "Black's most ambitious set-up (...Nc6 with ...e5) and White's concrete follow-ups added."
+  },
+  "r2qkbnr/pbpp1ppp/1pn1p3/8/2PPP3/3B4/PP3PPP/RNBQK1NR w KQkq - 3 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "aa801be85db5a835",
+    "notes": "The point of 4...Nc6, the hit on d4 with ...Nb4 against the d3-bishop, was missing; two plans repeated the same ...f5."
+  },
+  "r1bqkb1r/3n1ppp/p2ppn2/1p6/3NP3/2N1BP2/PPPQ2PP/R3KB1R w KQkq - 2 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "cb3d301a431cdecd",
+    "notes": "Black's development (...Bb7, ...Nb6) behind the breaks added; the c-file is not Black's target by itself."
+  },
+  "rnb2rk1/1pq1bppp/p2ppn2/8/3NPP2/2N1B3/PPP1B1PP/R2Q1RK1 w - - 3 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "7493ffaf6a901017",
+    "notes": "The Keres Attack is 6.g4, a different line; White's standard plan here (Qe1-g3, Kh1, f5 or e5) was missing."
+  },
+  "r1bqkbnr/ppp3pp/2n5/1B1pN3/4N3/8/PPPP1PPP/R1BQK2R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "54e1a7794c11e925",
+    "notes": "Called a piece sacrifice, but White regains the knight with 7.Nxc6 and is a pawn up; ...Qg5 with its double attack was not explained."
+  },
+  "r1b1kb1r/ppqp1ppp/2n1pn2/8/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 5 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "940e2f9f922532bb",
+    "notes": "A Maroczy Bind with c4 is impossible, as the c3-knight blocks the c-pawn; Ndb5 and Black's ...Bb4 added."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/1B2N3/4P3/8/PPPP1PPP/RNBQK2R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "40506306fec0ce25",
+    "notes": "Plans made concrete: e5 against the f6-knight, and Black's retreat to g6 or ...c6."
+  },
+  "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/1QN2N2/PP2PPPP/R1B1KB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "647410dad980ebc6",
+    "notes": "The Spielmann is White's 4.Qb3, not Black's reply; the isolated-pawn plan does not follow from this structure. Qxc3, ...Ne4 and ...Nxd4 play added."
+  },
+  "r2q1rk1/3nppbp/b2p1np1/2pP4/8/2N2NP1/PP2PPBP/1RBQ1RK1 b - - 6 11": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "d6de8acb7d01ae75",
+    "notes": "There is no c4-pawn to press, as it was exchanged in the gambit; the knight on b6 targets d5 and the c4-square. White's b3 and Bb2 set-up corrected."
   }
 }

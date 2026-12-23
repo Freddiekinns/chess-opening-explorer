@@ -52826,7 +52826,7 @@
     "name": "Caro-Kann: Classical, Spassky, Main Line, 13.Ne4",
     "scid": "B19r",
     "analysis_json": {
-      "description": "The Classical Caro-Kann with 13.Ne4 represents a pinnacle of opening theory, leading to a complex and strategically rich middlegame. White, having castled queenside, uses the h5-pawn as a major attacking asset against the Black king, while Black relies on a famously solid pawn structure and counter-attacking potential on the queenside and in the center. This line is perfect for players who enjoy blending deep strategic planning with sharp, concrete calculation, as both sides must carefully balance attack and defense in an opposite-side castling scenario.",
+      "description": "This is a main-line position of the Classical Caro-Kann. Black has a solid structure with no weak pawns, while White has more space and a pawn on h5 that cramps the kingside. With 13.Ne4 White brings the knight back to the centre and offers a trade. Black's king is still undecided: castling queenside keeps the game calmer, while castling kingside invites White to attack with g4 and g5. Black's usual freeing move is ...c5, which challenges the d4-pawn.",
       "style_tags": [
         "Strategic",
         "Tactical",
@@ -52867,10 +52867,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack with g2-g4-g5, aiming to open files against the Black king, often after the prophylactic Kb1.",
+        "White: If Black castles kingside, attack with g2-g4-g5 to open files against the king, often after the quiet Kb1.",
         "White: Trade on f6 (Nxf6+) to remove a key defender and prepare to swing pieces like the queen and rooks over for the assault.",
-        "Black: Launch a queenside counter-attack with ...a5-b5-c5 to undermine White's king position and create threats.",
-        "Black: Challenge White's central control, often by trading on e4, and use the solid pawn structure to defend the kingside while creating counterplay."
+        "Black: Exchange knights on e4, hit the queen with ...Nf6, and only then prepare ...c5 to challenge d4 and open lines towards White's king on the queenside.",
+        "Black: Choose the king's home with care. With ...O-O-O the game stays calm; after ...Be7 and ...O-O both sides attack on opposite wings."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:51:06.653Z"
@@ -69162,7 +69162,7 @@
     "moves": "1. e4 c5 2. Nf3 g6 3. d4 Bg7 4. dxc5 Qa5+ 5. Nc3 Bxc3+ 6. bxc3",
     "name": "Pterodactyl Defense: Sicilian, Pteranodon",
     "analysis_json": {
-      "description": "The Pteranodon variation is a sharp and provocative line where Black immediately challenges White's central setup, creating a significant structural imbalance. By trading the powerful fianchettoed bishop for doubled pawns, Black embraces a dynamic, double-edged struggle. This opening is perfect for creative and tactical players who enjoy unbalanced positions and are adept at exploiting long-term structural weaknesses.",
+      "description": "Black has swapped the g7-bishop for a knight and left White with a trio of pawns on the c-file. The queen on a5 attacks two of them, so Black will win one back. White's pawns will never look pretty, but the two bishops, easy development and the weak dark squares near Black's king give real chances to attack. It is an offbeat line where both sides have something to aim at: White should hurry, and Black would like to trade pieces.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -69202,10 +69202,10 @@
         "Structural Imbalance"
       ],
       "common_plans": [
-        "Black: After ...Qxc3, play ...Nf6 to pressure e4, followed by ...d6 and ...Nc6 to challenge the center and prepare to attack the weak c4-pawn.",
-        "White: Consolidate the center with Bd3 and O-O, then use the open b-file with Rb1. Aim to complete development and use the central space advantage to launch an attack.",
-        "Black: Target the c4-square, often blockading it with a knight, to permanently fix White's pawn structure as a weakness.",
-        "White: Prepare the c3-c4 pawn advance to undouble the pawns, challenge Black's control, and open lines for the pieces, even at the cost of a pawn."
+        "Black: Regain the pawn with ...Qxc5 or ...Qxc3+, then develop with ...Nf6, ...d6 and ...Nc6, putting pressure on the e4-pawn.",
+        "White: Develop quickly with Bd3 and O-O, put a rook on the half-open b-file with Rb1, and use the central space to launch an attack.",
+        "Black: Control the c4-square with ...d6 and ...Be6, so that White's c-pawns stay fixed and weak.",
+        "White: Push c4 at a good moment to cover the d5-square and open the long diagonal for a bishop on b2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:24:45.324Z"
@@ -146675,7 +146675,7 @@
       "icsbot": "Polugaevsky; Accelerated Najdorf "
     },
     "analysis_json": {
-      "description": "The Polugaevsky Variation is one of the sharpest and most ambitious responses to the English Attack in the Najdorf. Black's provocative 7...b5 immediately challenges White's central control by launching a queenside expansion, often at the cost of material or structural concessions. This opening leads to exceptionally complex, double-edged positions, suiting fearless, tactical players who revel in chaos and are willing to take significant risks to seize the initiative.",
+      "description": "The Polugaevsky Variation is one of the boldest lines in the Najdorf. With 7...b5 Black allows 8.e5, which attacks the knight on f6 while it is pinned to the queen. The point is 8...dxe5 9.fxe5 Qc7: the queen steps out of the pin and attacks the e5-pawn, and if White takes the knight, 10...Qe5+ wins back a piece. Black's king then stays in the middle for some time, and White gets a dangerous attack. Both players need to know the theory here.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -146718,9 +146718,9 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "Black's Plan: Rapidly expand on the queenside with ...b4 and ...a5-a4 to undermine White's knight on c3 and create threats, often sacrificing a pawn to disrupt White's coordination and generate a counterattack.",
-        "White's Plan: Respond to the flank attack with a central thrust, typically via e4-e5, to open lines towards the black king and exploit the weaknesses around the d6-pawn.",
-        "Both sides must calculate precisely as a single tempo can decide the game, often leading to a direct race to checkmate the opposing king."
+        "Black's Plan: After 8.e5 dxe5 9.fxe5 Qc7, attack the e5-pawn and use the check on e5 to win back the piece on g5. Later, ...Bb7 and ...b4 bring counterplay.",
+        "White's Plan: Push e5 at once, develop quickly with Qe2 and O-O-O, and look for sacrifices on b5 or e6 against the uncastled king.",
+        "Both sides: Count tempi closely. The d-file opens after 8.e5 dxe5, and Black's king often stays in the centre for many moves, so White hurries to bring a rook to d1 while Black tries to finish developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:36:04.953Z"
@@ -162369,7 +162369,7 @@
     "eco": "B06",
     "src": "ct",
     "analysis_json": {
-      "description": "The Pterodactyl Defense is a sharp and provocative line where Black immediately challenges the center and shatters White's pawn structure at the cost of the powerful fianchettoed bishop. This leads to a highly unbalanced and concrete game, where Black's pressure against the weak c-pawns is pitted against White's bishop pair and development advantage. It is an excellent choice for tactical players who enjoy creating immediate imbalances and are comfortable navigating double-edged positions.",
+      "description": "Black has handed over the bishop from g7 to wreck White's queenside pawns. There are now three white pawns on the c-file, and the queen on a5 attacks the ones on c3 and c5. White doesn't need to defend everything: after 6...Qxc3+ 7.Bd2 the queen has to move again while White develops. White has the two bishops, and the dark squares around Black's king have lost their best defender. Black hopes to survive the opening and make the weak pawns count later.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -162411,10 +162411,10 @@
         "Queen as an Attacker vs. Target"
       ],
       "common_plans": [
-        "White: Complete development (Bd3, O-O), use the bishop pair and central space to launch an attack, and use the open b-file with Rb1.",
-        "Black: Maintain pressure on the c3-pawn, develop quickly (...Nf6, ...d6), and seek to trade pieces to reach a favorable endgame where White's pawns are a chronic weakness.",
-        "White: Restrain Black's counterplay and consolidate the position, proving the bishop pair is stronger than Black's structural advantage.",
-        "Black: Create threats against the white king to distract from White's long-term plans."
+        "White: Complete development with Bd3 and O-O, use the bishop pair and central space to attack, and put a rook on the half-open b-file with Rb1.",
+        "Black: Maintain pressure on the c3-pawn, develop quickly (...Nf6, ...d6), and seek to trade pieces to reach a favourable endgame where White's pawns are a chronic weakness.",
+        "White: Let Black take on c3 if the queen wants to: Bd2 then gains time on it and builds a lead in development.",
+        "Black: Win back the pawn with ...Qxc5, then castle before White can use the dark squares around the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:58:03.249Z"

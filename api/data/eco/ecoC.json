@@ -29017,7 +29017,7 @@
     "name": "French: Winawer, 6...Ne7 7.Qg4 Nbc6",
     "scid": "C18k",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a razor-sharp, double-edged battle where both sides play for the initiative from the very beginning. White's aggressive 7.Qg4 puts immediate pressure on Black's kingside, often leading to a pawn sacrifice, while Black's 7...Nbc6 signals an intent to counter-attack fiercely in the center. The resulting positions are highly complex and tactical, ideal for courageous players who thrive on dynamic imbalances and are adept at both attack and defense.",
+      "description": "White sends the queen straight at the g7-pawn, which lost a natural defender when Black traded off the dark-squared bishop. With 7...Nbc6 Black lets White take it and develops instead. After 8.Qxg7 Rg8 9.Qxh7 White has won two pawns, but the queen has spent several moves doing it, and Black hits back in the centre with ...cxd4. It is one of the sharpest corners of the French. Players who prefer something calmer as White can leave the pawns alone and develop with Nf3.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -29060,9 +29060,9 @@
         "Battle for the Initiative"
       ],
       "common_plans": [
-        "White: Execute a swift kingside attack, often starting with Qxg7, aiming to exploit Black's exposed king. Support the attack by controlling the center and developing pieces to pressure the f6 and h7 squares.",
-        "Black: Counter-attack vigorously in the center against the d4 and e5 pawns. Develop queenside pieces rapidly (e.g., ...Qa5, ...c4) to create threats and undermine White's structure, often sacrificing the g7-pawn for the initiative.",
-        "Both Sides: Fight for the initiative at all costs, leading to sharp, unbalanced middlegames where king safety is a constant concern for both players."
+        "White: Win the g7- and h7-pawns with Qxg7 and Qxh7, bring the queen back in time to help the king, and later use the passed h-pawn.",
+        "Black: Counter-attack vigorously in the centre against the d4 and e5 pawns. Develop queenside pieces rapidly (e.g., ...Qa5, ...c4) to create threats and undermine White's structure, often sacrificing the g7-pawn for the initiative.",
+        "Both Sides: Once the pawns on g7 and h7 are gone, Black's rook has the g-file and White's king often stays in the centre, so every open line matters more than the pawn count."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:27:34.107Z"
@@ -158563,7 +158563,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Fritz Variation (4...Nd5) is a sharp and audacious counter-attack in the Two Knights Defence, directly challenging White's aggressive intentions. Black ignores the threat on f7 to strike back in the center, leading to wild, tactical positions where Black often sacrifices material for a powerful initiative. This opening is perfect for fearless, tactical players who thrive in complex, double-edged battles and are comfortable playing with a material deficit in exchange for attacking chances.",
+      "description": "In this Two Knights line White's 4.Ng5 attacks f7, and Black replies by moving the knight to d5. That uncovers the queen's attack on the g5-knight, but it is a mistake, because White now attacks both the d5-knight and the f7-pawn. White is much better after a calm move such as 5.d4 or 5.d3, which protects the g5-knight with the bishop and renews both threats. The move to play instead is 4...d5 with the pawn, blocking the bishop's path to f7.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -158606,10 +158606,10 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Accept the pawn sacrifice, try to consolidate the material advantage, neutralize Black's initiative, and launch a counter-attack against Black's potentially exposed king.",
-        "Black: Maintain the initiative at all costs, using superior development and piece activity to create threats against White's king. Avoid simplification and aim for a decisive attack before White can organize their defenses.",
-        "White: Challenge Black's central knight with d2-d4, aiming to open lines and prove the material advantage is decisive.",
-        "Black: Use pawns (e.g., ...h6, ...b5) to harass White's pieces and open more lines for the attack, often involving the queen joining the fray early."
+        "White: Play d4 or d3 at once. The c1-bishop then guards the g5-knight, and White threatens both exd5 and Nxf7.",
+        "Black: Limit the damage with ...Be7, attacking the g5-knight again, and try to get the king to safety even at the cost of the f7-pawn.",
+        "White: The direct 5.Nxf7 Kxf7 6.Bxd5+ is also strong. White wins a pawn, and Black's king has lost the right to castle.",
+        "Black: Hope for the hasty 5.exd5 Qxg5 6.dxc6 Qxg2, when Black is a piece down but the queen causes real trouble on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:28:49.812Z"

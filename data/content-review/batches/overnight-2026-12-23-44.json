@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "rnb1k1nr/pp1ppp1p/6p1/q1P5/4P3/2P2N2/P1P2PPP/R1BQKB1R b KQkq - 2 6",
+      "name": "Pterodactyl Defense, Sicilian",
+      "eco": "B06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "6...Qxc3+ 7.Bd2 gains time for White, which the plans missed; White's b-file is only half-open and plans 3 and 4 were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k1nr/pp1ppp1p/6p1/q1P5/4P3/2P2N2/P1P2PPP/R1BQKB1R b KQkq - 0 6",
+      "name": "Pterodactyl Defense: Sicilian, Pteranodon",
+      "eco": "B27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "There is no c4-pawn, c3-c4 does not undouble White's pawns and the b-file is only half-open.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/pp1n1ppp/2p1pn2/3p4/3P2b1/5NP1/PPPNPPBP/R1BQ1RK1 w kq - 0 7",
+      "name": "Queen's Pawn: 3.g3 c6 4.Bg2 Bg4",
+      "eco": "D02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The bishop on g4 does not pin the f3-knight (the e2-pawn is in the way), and this is a fianchetto system, not a Colle-Zukertort.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp3ppp/2n1pn2/2pp4/1bPP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 2 8",
+      "name": "Nimzo-Indian Defense: Normal Variation, Gligoric System, Bernstein Defense",
+      "eco": "E56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "All four plans were generic; a3, the bishop pair and Black's ...dxc4 and ...e5 plan added.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/5ppp/p2ppn2/1p4B1/3NPP2/2N5/PPP3PP/R2QKB1R w KQkq - 0 8",
+      "name": "Sicilian Defense: Najdorf Variation, Polugaevsky Variation",
+      "eco": "B96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called a reply to the English Attack; it answers 6.Bg5, and its point, 8.e5 dxe5 9.fxe5 Qc7, was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp2nppp/2n1p3/2ppP3/3P2Q1/P1P5/2P2PPP/R1B1KBNR w KQkq - 3 8",
+      "name": "French: Winawer, 6...Ne7 7.Qg4 Nbc6",
+      "eco": "C18",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "What White gains (g7, h7 and a passed h-pawn) and what Black gets for it was not explained; plan 3 was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1q1rk1/pbppbppp/1p3n2/3p4/2P5/5NP1/PP2PPBP/RNBQ1RK1 w - - 0 8",
+      "name": "Queen's Indian: Pomar, 7...exd5",
+      "eco": "E17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "7.d5 is a pawn sacrifice, not a space gain; the key moves Nh4 and Nd4, uncovering the g2-bishop and heading for f5, were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n5/3np1N1/2B1P3/8/PPPP1PPP/RNBQK2R w KQkq - 6 5",
+      "name": "Two Knights Defence",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The page described the Fritz Variation (4...d5 5.exd5 Nd4); here Black plays 4...Nd5, a mistake that leaves White much better after 5.d4, 5.d3 or 5.Nxf7.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r3kb1r/ppqn1pp1/2p1pn1p/7P/3PN3/3Q1N2/PPPB1PP1/2KR3R b kq - 3 13",
+      "name": "Caro-Kann: Classical, Spassky, Main Line, 13.Ne4",
+      "eco": "B19",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Both sides' play depends on where Black castles, which was not said; plan 3's ...a5-b5-c5 made concrete.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1q1rk1/pbp1bppp/1p2pn2/3p4/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 w - - 0 8",
+      "name": "Queen's Indian: Euwe, 7...d5",
+      "eco": "E17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Hanging pawns, the typical structure, were missing; plans 3 and 4 were generic.",
+      "severity": "minor"
+    }
+  ]
+}

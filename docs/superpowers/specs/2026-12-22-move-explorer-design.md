@@ -63,7 +63,9 @@ still in a normal opening.
   and labelled. After a move, the page says in words what it means.
 - Comparing levels is there when asked for, never the default view.
 - The one-page structure led by the map is the right direction (2026-12-23). The
-  layout on a computer is still his to settle, between the two options below.
+  board and explorer come first and the content goes underneath them (his
+  suggestion, 2026-12-23, after finding three columns too much and the board too
+  small). Scroll or tabs for that content is still open.
 - It must not look or feel vibe-coded. He likes WhyThisMove's idea and not its
   finish.
 
@@ -152,18 +154,26 @@ The board stays put and everything else moves beside it (computer) or under it
 `docs/reviews/2026-12-23-move-explorer-design-review.md` says why each part is
 as it is.
 
-**Side by side (recommended), from 1240px wide.** Board, then the next moves
-growing out of it as branches, then the reading: title, two sentences, plans,
-videos, studies, master games, link to the full page. Moves are how you steer,
-so they never scroll away.
+**On a computer the first screen is the board and the explorer.** The board is
+as large as the window allows, about 585px on a 1366x768 screen against about
+430px on today's opening page. Beside it: title, two sentences, the result bar
+and the next moves, with the replies to one of them where there is room (always
+from about 1300px).
 
-**One column, the alternative.** Board, then one page: title, two sentences, the
-next moves with the replies to one of them, then the reading. Computer windows
-under 1240px always get this.
+**The content goes underneath, across the full width:** plans, videos, studies,
+master games, link to the full page. A bar sits at the bottom of the first
+screen and sticks to the top once you scroll. It jumps between the parts, and
+then also holds the opening's name, back and forward, and "Back to the board",
+so you can step through a line while reading.
 
-**Phone, the same for both.** Board, move list, then four parts one at a time:
-Moves, Plans, Videos, Studies. They never change place, and an empty one is
-dimmed. Moves opens with one sentence saying what the opening is.
+- **One scroll (recommended)** or **tabs**. Tabs hide the videos behind a click,
+  and some parts fill only a third of a computer screen.
+- **Plans bring a smaller board**, because their arrows need one and the large
+  board has scrolled away.
+
+**On a phone:** board, move list, then four parts one at a time: Moves, Plans,
+Videos, Studies. They never change place, and an empty one is dimmed. Moves
+opens with one sentence saying what the opening is.
 
 #### The branches
 
@@ -319,12 +329,21 @@ Launch waits for both.
 
 ## Open for the owner
 
-1. The layout on a computer: side by side (recommended), or one column.
+1. The content under the board on a computer: one scroll with a jump bar
+   (recommended), or tabs.
 2. Whether to rewrite the opening text from the researched notes, as in the 32
    samples. It decides how good this page feels more than the layout does.
 3. The name and place in the menu. "Explore" sits oddly beside "Discover", and
    the phone menu has three tabs on purpose.
 4. Whether 16,000 extra positions is the right start.
+
+5. **What the explorer is to the opening pages.** Raised by the owner on
+   2026-12-23 and undecided: does it give snippets and lead people into the full
+   page, or replace it? Suggested for the first build: the useful part of
+   everything, with a link to the full page. The opening pages stay as they are,
+   because search engines index them and most visitors land there. How many
+   people click through to the full page is the evidence for deciding whether
+   the two should later become one design.
 
 ## Left to the builder
 

@@ -264,7 +264,8 @@ main {
   width: 100%;
   height: 100%;
 }
-#board .sq {
+#board .sq,
+.pboard .sq {
   background: rgba(155, 178, 106, 0.42);
 }
 #board .sel {
@@ -287,7 +288,8 @@ main {
 #board .no {
   background: rgba(165, 92, 81, 0.65);
 }
-#board svg.arrow {
+svg.arrow {
+  position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
@@ -1007,11 +1009,12 @@ section > h2 {
   }
 }
 
-/* computer */
+/* computer: the board and the explorer fill the first screen, the content goes under them */
 @media (min-width: 960px) {
   :root {
-    --bs: min(calc(100dvh - 60px - 24px - 48px - 84px), 44vw, 720px);
-    --bs: round(down, min(calc(100dvh - 60px - 24px - 48px - 84px), 44vw, 720px), 8px);
+    --side: max(24px, calc((100vw - 1640px) / 2));
+    --bs: min(calc(100dvh - 60px - 20px - 48px - 50px), 53vw, 900px);
+    --bs: round(down, min(calc(100dvh - 60px - 20px - 48px - 50px), 53vw, 900px), 8px);
   }
   header {
     height: 60px;
@@ -1066,17 +1069,20 @@ section > h2 {
     width: 100%;
   }
   main {
-    flex-direction: row;
-    padding: 24px 24px 0;
-    max-width: 1720px;
-    margin: 0 auto;
-    width: 100%;
+    display: grid;
+    grid-template-columns: var(--bs) minmax(0, 1fr);
+    align-content: start;
+    gap: 0 32px;
+    padding: 0 var(--side);
+    overflow: hidden auto;
+    position: relative;
+    scrollbar-width: thin;
+    scrollbar-color: #4a4641 transparent;
   }
   .top {
     grid-template-columns: auto minmax(0, 1fr);
-    grid-template-rows: auto 48px auto;
-    width: var(--bs);
-    align-content: start;
+    grid-template-rows: auto 48px;
+    align-self: start;
   }
   #board {
     grid-column: 1/-1;
@@ -1103,10 +1109,26 @@ section > h2 {
     padding: 0 0 0 10px;
     height: 48px;
   }
+
+  .top,
+  #panel {
+    padding-top: 20px;
+  }
+
+  /* beside the board */
+  #panel {
+    overflow: visible;
+  }
   #now {
     display: block;
-    grid-column: 1/-1;
-    margin-top: 6px;
+    margin-top: 16px;
+  }
+  .res.off,
+  .practising #now {
+    display: none;
+  }
+  #note:empty {
+    display: none;
   }
   .name {
     font-size: 30px;
@@ -1115,108 +1137,198 @@ section > h2 {
     display: block;
   }
   .past {
-    margin-top: 8px;
+    margin-top: 6px;
   }
   .rhead,
   .rbody {
     padding: 0;
   }
-  .jump {
-    order: 0;
-    padding: 0;
-    border-top: 0;
-    margin-top: 12px;
+  .lead {
+    font-size: 16.5px;
+    margin-top: 8px;
   }
-  .full {
-    margin-bottom: 80px;
+  #moves-part {
+    padding: 18px 0 8px;
   }
-
-  /* one column: title, moves, then reading */
-  [data-lay='column'] #panel {
-    margin-left: 32px;
-    padding-right: 24px;
-  }
-  [data-lay='column'] .rhead {
-    order: 0;
-  }
-  [data-lay='column'] .jump {
-    order: 1;
-  }
-  [data-lay='column'] #moves-part {
-    order: 2;
-    padding: 20px 0 8px;
-  }
-  [data-lay='column'] .rbody {
-    order: 3;
-  }
-  [data-lay='column'] #s-plans {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0 40px;
-  }
-  [data-lay='column'] .side + .side {
-    margin-top: 0;
-  }
-  [data-lay='column'] .side:only-child {
-    grid-column: 1 / -1;
-  }
-  [data-lay='column'] #s-index {
+  #head #s-index {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-    padding-bottom: 60px;
+    gap: 24px;
   }
-  [data-lay='column'] .rbody > .ix {
-    margin-top: 24px;
+  #head .ix {
+    margin-top: 18px;
   }
-  [data-lay='column'] .ix span {
+  #head .ix h2 {
+    font-size: 16px;
+    display: flex;
+    align-items: end;
+  }
+  #head .ix span {
     display: none;
   }
-  [data-lay='column'] .ix b {
+  #head .ix button {
+    min-height: 34px;
+    padding-block: 4px;
+  }
+  #head .ix b {
     flex: 1;
   }
-  /* at the start, the openings come before the first moves */
-  [data-lay='column'] #s-index {
-    order: 1;
-    padding-bottom: 12px;
-  }
 
-  /* side by side: board, branches, page */
-  [data-lay='side'] {
-    --bs: min(calc(100dvh - 60px - 24px - 48px - 84px), 37vw, 720px);
-    --bs: round(down, min(calc(100dvh - 60px - 24px - 48px - 84px), 37vw, 720px), 8px);
+  /* under it */
+  #read {
+    display: block;
+    grid-column: 1/-1;
+    position: relative;
   }
-  [data-lay='side'] #panel {
-    display: grid;
-    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  .jump {
+    height: 50px;
+    margin: 0 calc(-1 * var(--side));
+    padding: 0 var(--side);
+    gap: 28px;
+    align-items: stretch;
+    font-size: 16px;
+  }
+  .stay {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-left: auto;
+    visibility: hidden;
+    white-space: nowrap;
+  }
+  .stuck .stay {
+    visibility: visible;
+  }
+  /* until the bar sticks, it says there is more below */
+  .more-on {
+    position: absolute;
+    right: var(--side);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .stuck .more-on {
+    display: none;
+  }
+  .stay b {
+    font: 700 16px/1.2 var(--head);
+    color: var(--ink);
+    margin-right: 10px;
     overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 34vw;
   }
-  [data-lay='side'] #moves-part {
-    padding: 0 20px 24px 0;
-    overflow-y: auto;
-    scrollbar-width: none;
+  .stay b em {
+    font-style: normal;
+    color: var(--orange-text);
   }
-  [data-lay='side'] .th {
-    padding-left: 60px;
-    padding-right: 8px;
+  .stay span {
+    min-width: 52px;
+    text-align: center;
+    color: var(--ink);
   }
-  [data-lay='side'] .stop,
-  [data-lay='side'] .cmphd,
-  [data-lay='side'] .cmp,
-  [data-lay='side'] .fine {
-    margin-left: 60px;
-    width: calc(100% - 60px);
+  .stay svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
-  [data-lay='side'] #read {
+  .stay button {
+    display: grid;
+    place-items: center;
+    min-width: 36px;
+  }
+  .stay button:last-child {
+    margin-left: 16px;
+  }
+  section > h2 {
+    font-size: 22px;
+    margin-bottom: 14px;
+  }
+  #read .rbody > section,
+  #read .rbody > section:first-child {
+    margin-top: 0;
+    padding: 32px 0 40px;
+  }
+  #read .rbody > section + section {
+    border-top: 1px solid var(--line);
+  }
+  .tabbed #read .rbody > section + section {
+    border-top: 0;
+  }
+  #read .rbody {
+    min-height: calc(100dvh - 110px);
+  }
+  #s-plans {
+    display: grid;
+    grid-template-columns: clamp(280px, 25vw, 360px) minmax(0, 1fr);
+    gap: 48px;
+    align-items: start;
+  }
+  .pcols {
+    max-width: 640px;
+  }
+  .stop .side {
+    max-width: 560px;
+  }
+  .diagram {
     display: block;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    padding: 0 20px 0 24px;
-    border-left: 1px solid var(--line);
+    width: 100%;
   }
-  [data-lay='side'].practising #panel {
+  .diagram small {
     display: block;
-    padding-left: 48px;
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--mute);
+  }
+  .pboard {
+    display: block;
+    position: relative;
+    aspect-ratio: 1;
+    border-radius: 4px;
+    overflow: hidden;
+    background: conic-gradient(
+        var(--dark) 25%,
+        var(--light) 0 50%,
+        var(--dark) 0 75%,
+        var(--light) 0
+      )
+      0 0/25% 25%;
+  }
+  .pboard > div {
+    position: absolute;
+    width: 12.5%;
+    height: 12.5%;
+  }
+  #s-videos .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 28px 24px;
+  }
+  .video {
+    display: block;
+    padding: 0;
+  }
+  .video img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    margin-bottom: 10px;
+  }
+  #s-studies .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 8px 48px;
+  }
+  .gm {
+    max-width: 560px;
+  }
+  .full {
+    margin: 0;
+    padding: 8px 0 64px;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -1280,12 +1392,5 @@ section > h2 {
 @media (max-width: 959px) {
   .vers {
     display: none;
-  }
-}
-@media (min-width: 960px) and (max-width: 1239px) {
-  [data-lay='column'] .ix h2 {
-    display: flex;
-    align-items: end;
-    min-height: 2.5em;
   }
 }

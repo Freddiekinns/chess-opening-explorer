@@ -135,7 +135,7 @@ for (const file of fs.readdirSync(path.join(root, 'api/data/position-stats'))) {
         planParts(fen, plan)
       ),
       t: styleTags.profileFor(fen)?.words.map((word) => word.label) || [],
-      v: (videos[fen] || []).slice(0, 3).map((v) => [v.id, v.title, v.channel, v.duration]),
+      v: (videos[fen] || []).slice(0, 4).map((v) => [v.id, v.title, v.channel, v.duration]),
       c: (studies[fen] || [])
         .slice(0, 4)
         .map((s) => [plainTitle(s.study_title), s.chapter_url, s.author, s.likes]),

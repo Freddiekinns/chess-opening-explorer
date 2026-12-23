@@ -1,8 +1,8 @@
 # Move explorer: design review and the way forward
 
-**Date:** 2026-12-23. **Issue:** #304. **Outcome:** one recommended design, one
-alternative to compare it with, both clickable in
-`docs/prototypes/move-explorer/`. The owner has not chosen yet.
+**Date:** 2026-12-23. **Issue:** #304. **Outcome:** clickable in
+`docs/prototypes/move-explorer/`. The layout below was replaced the same day:
+see "After the owner tried it".
 
 ## Method
 
@@ -82,6 +82,30 @@ phone.
 
 Narrower computer windows (under 1240px) always get one column, and phones are
 the same in both.
+
+## After the owner tried it
+
+He found three columns too much content at once and the board too small, and
+suggested putting the content under the board and the explorer. That is better:
+
+- The board grows from about 505px to about 585px on a 1366x768 screen.
+- Side by side had put the reading in 400px. Now it has the full width.
+- It is the shape of the opening pages, which people already know.
+
+What it costs: the next moves are no longer in view while you read. The bar that
+sticks to the top carries the name, back and forward, and a way back to the
+board. Side by side and one column are both gone from the prototype. What is
+left to compare is one scroll against tabs for the content.
+
+A third reviewer, new to the page, would put this version in front of users
+after a few fixes, and preferred the scroll: each part is short, so tabs hide
+little and leave half a screen empty. The fixes are in. Two points were not
+taken as given:
+
+- **Shrink the board by 50px to hint at the content below.** The bar says "More
+  on the Caro-Kann" with an arrow instead, which costs no height.
+- **Link each master game and name the event.** The prototype's sample has
+  neither. The real page needs both.
 
 ## Suggested and turned down
 

@@ -39,9 +39,9 @@ the artifact should show the pictures instead.
 
 ## Comparing versions
 
-On a window at least 1240px wide, "Prototype" in the header switches between
-**Side by side** (the default) and **One column**. Adding `#layout=column` to
-the address does the same. Phones have one layout.
+On a computer, "Prototype" in the header switches the content under the board
+between **One scroll** (the default) and **Tabs**. Adding `#content=tabs` to the
+address does the same. Phones have one layout.
 
 The address also holds the position, for example `#line=e4_c5_Nf3&side=black`.
 

@@ -35,6 +35,7 @@ window.playtest = async (version, enter) => {
   const reset = async () => {
     $('.jump [data-to=moves]')?.click();
     $('#moves [data-go="0"]')?.click();
+    $('main').scrollTop = 0;
     await wait(80);
     if (enter) enter();
     await wait(80);
@@ -100,6 +101,10 @@ window.playtest = async (version, enter) => {
   ask('Kim', 'Which opening?', find(/^King's Indian/), r);
   await openTab('videos');
   ask('Kim', 'A video', $$('.vid,.video').find(vis));
+  if (!where($('#practise')).seen) {
+    await tap($('.jump [data-to=board]'));
+    await wait(700);
+  }
   ask('Kim', 'Practise it', $('#practise'));
   // Lee, opponent went off script
   await reset();
@@ -179,7 +184,11 @@ window.playtest = async (version, enter) => {
     version,
     size: innerWidth + 'x' + innerHeight,
     onScreen: words(),
-    pageLength: Math.max($('#panel').scrollHeight, document.documentElement.scrollHeight),
+    pageLength: Math.max(
+      $('main').scrollHeight,
+      $('#panel').scrollHeight,
+      document.documentElement.scrollHeight
+    ),
     sideways: document.documentElement.scrollWidth > innerWidth,
     out: out.map(
       (o) =>
@@ -208,17 +217,19 @@ window.fill = async (count = 60) => {
       if (e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 1)
         cut.add(e.textContent);
     }
-    const note = (k, e) => (got[k] ??= []).push(e.scrollHeight / e.clientHeight);
+    const page = document.querySelector('main').clientHeight,
+      note = (k, e) => (got[k] ??= []).push(e.scrollHeight / (phone ? e.clientHeight : page));
     if (phone)
       for (const t of ['moves', 'plans', 'videos', 'studies']) {
         if (!tab(t)) continue;
         tab(t).click();
         note(t, document.querySelector('#panel'));
       }
-    else if (layout() === 'side') {
-      note('moves', document.querySelector('#moves-part'));
-      note('reading', document.querySelector('#read'));
-    } else note('whole page', document.querySelector('#panel'));
+    else {
+      note('board and explorer', document.querySelector('#panel'));
+      const main = document.querySelector('main');
+      note('whole page', main);
+    }
   }
   const mid = (a) => [...a].sort((x, y) => x - y)[a.length >> 1];
   return {

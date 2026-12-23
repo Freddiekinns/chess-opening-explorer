@@ -50,7 +50,8 @@ const address = `http://127.0.0.1:${server.address().port}/index.html`;
 
 /** Random moves and tabs. Returns anything that looks broken. */
 function wander(games) {
-  const panel = document.querySelector('#panel');
+  // what scrolls: the page on a computer, the panel under the board on a phone
+  const panel = document.querySelector(innerWidth < 960 ? '#panel' : 'main');
   const faults = new Set();
   let views = 0;
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
@@ -103,8 +104,11 @@ await Promise.all(
     await page.addScriptTag({ path: path.join(here, 'playtest.js') });
     await page.screenshot({ path: path.join(shots, `${size}-start.png`) });
 
+    const clock = [Date.now()];
     const test = await page.evaluate((name) => window.playtest(name), size);
+    clock.push(Date.now());
     const space = await page.evaluate(() => window.fill());
+    clock.push(Date.now());
     const walk = await page.evaluate(wander, 20);
     for (const part of ['moves', 'plans']) {
       await page.evaluate((id) => {
@@ -116,12 +120,17 @@ await Promise.all(
       await page.screenshot({ path: path.join(shots, `${size}-${part}.png`) });
     }
 
+    clock.push(Date.now());
     const missed = test.out.filter((line) => !line.includes('on screen'));
     if (missed.length || walk.faults.length || errors.length) failed = true;
     console.log(
       [
         `\n${size} (${test.size})`,
         ...test.out.map((line) => `  ${line}`),
+        `  Seconds: visitors, space, wandering: ${clock
+          .slice(1)
+          .map((t, i) => Math.round((t - clock[i]) / 1000))
+          .join(', ')}`,
         `  ${space.names}`,
         ...Object.entries(space.parts).map(([id, text]) => `  ${id}: ${text}`),
         `  Wandered through ${walk.views} positions: ${walk.faults.length} faults, ${errors.length} errors`,

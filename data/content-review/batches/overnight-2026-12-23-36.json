@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "r1bqkb1r/pp1p1ppp/2n5/2ppP3/3P4/5N2/PPP2PPP/R1BQKB1R w KQkq - 1 7",
+      "name": "Sicilian Defense: Nimzowitsch Variation, Main Line",
+      "eco": "B29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The critical line, 7.dxc5 Bxc5 8.Qxd5 Qb6 with a pawn sacrifice, was missing entirely; plans such as queenside castling were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp1p1ppp/4pn2/2P5/1bP5/2N2N2/PPQ1PPPP/R1B1KB1R b KQ - 2 6",
+      "name": "Nimzo-Indian: Classical, Pirc, 6.Nf3",
+      "eco": "E39",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The d-file is not open for Black (the d7-pawn is still there, and it is White's half-open file); generic plans replaced with a3, Bf4 and ...b6, ...Ne4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k2r/pppnqppp/4p3/3pP3/3P4/2NB4/PPP2PPP/R2QK1NR b KQkq - 1 7",
+      "name": "French Defense: Classical Variation, Tarrasch Variation",
+      "eco": "C14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans made concrete: what 7.Bd3 is for, Qg4, and how White meets ...f6.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/pppn1ppp/4p3/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 2 4",
+      "name": "QGD: 3.Nf3 Nbd7 (Westphalia)",
+      "eco": "D30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The minority attack only exists after cxd5 exd5; White's e4 plan and Black's ...dxc4 with ...e5 added.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/2p1bppp/p1np1n2/1p2p3/3PP3/1B3N2/PPP2PPP/RNBQR1K1 b kq - 0 8",
+      "name": "Ruy Lopez: Closed, Rosen Attack",
+      "eco": "C88",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The central trap was missing: after 8...Nxd4 9.Nxd4 exd4, 10.Qxd4 c5 and ...c4 wins the b3-bishop. Overview and plans rewritten round it.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pbp2ppp/1p2pn2/3p4/2PP4/3BPN2/PP3PPP/RNBQK2R w KQkq - 0 6",
+      "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 d5",
+      "eco": "E14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "cxd5 exd5 does not give Black an isolated pawn; White's real set-up (O-O, b3, Bb2, Ne5) added.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b2rk1/pp2ppbp/2n3p1/q1p5/2BPP3/2P1B3/P3NPPP/R2Q1RK1 w - - 4 11",
+      "name": "Gruenfeld: Classical Exchange, 10.Be3 Qa5",
+      "eco": "D87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of 10...Qa5 (the attack on c3) was not named in any plan; both sides' moves around it added.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppnbppp/3p1n2/4p3/2PP4/2N2NP1/PP2PPBP/R1BQK2R b KQkq - 2 6",
+      "name": "Old Indian: 5.g3 Be7",
+      "eco": "A54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The g2-bishop's diagonal is h1-a8, not a1-h8, and e4 blocks that bishop rather than activating it.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2nppn2/8/3NPP2/2N1B3/PPP1B1PP/R2Q1RK1 b - - 2 9",
+      "name": "Sicilian Defense: Scheveningen Variation, Modern Variation",
+      "eco": "B83",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's main plan (Qe1-g3 and f5) and Black's ...Nxd4 and immediate ...e5 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2nppn2/8/3NPP2/2N1B3/PPP1B1PP/R2Q1RK1 b - - 0 9",
+      "name": "Sicilian: Scheveningen, Modern, 9.f4",
+      "eco": "B83",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "e5 is not a White outpost here, as Black's d6-pawn covers it; replaced with the f5 and e5 pawn breaks and Black's ...Nxd4 plan.",
+      "severity": "substantive"
+    }
+  ]
+}

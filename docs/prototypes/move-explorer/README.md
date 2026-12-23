@@ -5,7 +5,9 @@ should work. None of this code ships: the real page is built from the site's own
 components.
 
 - **Design:** `docs/superpowers/specs/2026-12-22-move-explorer-design.md`
-- **What the playtests showed:**
+- **Why it looks like this:**
+  `docs/reviews/2026-12-23-move-explorer-design-review.md`
+- **What the earlier playtests showed:**
   `docs/reviews/2026-12-23-move-explorer-playtest.md`
 
 ## Carry on from anywhere
@@ -37,15 +39,11 @@ the artifact should show the pictures instead.
 
 ## Comparing versions
 
-"Versions" in the header switches between the choices still open. They can also
-be set in the address:
+On a window at least 1240px wide, "Prototype" in the header switches between
+**Side by side** (the default) and **One column**. Adding `#layout=column` to
+the address does the same. Phones have one layout.
 
-- `#map=one`, `#map=focus` or `#map=two`: next moves only, replies to one move,
-  or two replies to every move
-- `&page=scroll` or `&page=tabs`: one column, or one part at a time
-
-With nothing set, a computer gets `focus` and `scroll`, and a phone gets `one`
-and `tabs`.
+The address also holds the position, for example `#line=e4_c5_Nf3&side=black`.
 
 ## Files
 
@@ -53,7 +51,8 @@ and `tabs`.
 | ----------------------- | ----------------------------------------------------------------------- |
 | `app.js`, `app.css`     | The mock-up                                                             |
 | `build-data.mjs`        | Makes the data from the site's own files                                |
+| `copy-samples.json`     | New writing for 32 positions, to show how the text could read           |
 | `common-positions.json` | Unnamed positions from 400,000 games of August 2021, for this only      |
 | `masters.json`          | A few master games, fetched once                                        |
 | `playtest.js`           | The six visitors and their questions, and how much space each part uses |
-| `run-playtest.mjs`      | Runs that at phone and computer size                                    |
+| `run-playtest.mjs`      | Runs that at one phone and three computer sizes                         |

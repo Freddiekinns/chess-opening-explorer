@@ -1,11 +1,13 @@
 # Move explorer: play a move, and the page follows
 
 **Status:** draft for the owner, 2026-12-22, issue #304. A clickable prototype
-exists, chosen by playtest over three earlier ones. The owner has not approved
-it yet. **Evidence:** `docs/reviews/2026-12-22-move-explorer-research.md`.
-**Builds on:** `docs/proposals/2026-08-16-board-search-prd.md`, whose position
-graph, URL and crawler rules still stand. This replaces its scope: that document
-left out results by level, videos and the visitor's own games.
+exists, redesigned on 2026-12-23 after a design review. The owner has not
+approved it yet. **Evidence:**
+`docs/reviews/2026-12-22-move-explorer-research.md` and
+`docs/reviews/2026-12-23-move-explorer-design-review.md`. **Builds on:**
+`docs/proposals/2026-08-16-board-search-prd.md`, whose position graph, URL and
+crawler rules still stand. This replaces its scope: that document left out
+results by level, videos and the visitor's own games.
 
 ## Why
 
@@ -61,7 +63,7 @@ still in a normal opening.
   and labelled. After a move, the page says in words what it means.
 - Comparing levels is there when asked for, never the default view.
 - The one-page structure led by the map is the right direction (2026-12-23). The
-  map's columns, and one column against tabs, are still his to settle.
+  layout on a computer is still his to settle, between the two options below.
 - It must not look or feel vibe-coded. He likes WhyThisMove's idea and not its
   finish.
 
@@ -105,11 +107,11 @@ about 6%. A visitor downloads one position at a time, well under 1 KB each.
 
 Every position is in one of three states.
 
-| State            | What the visitor sees                                                                                                                               |
-| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Named**        | The opening's name, a one-sentence summary, next moves, overview, plans, videos, who plays it, and a link to the full page                          |
-| **Common**       | Results and next moves for this exact position. The text and videos stay with the last named opening and say so: "From the Caro-Kann, one move ago" |
-| **Off our data** | The result of the move just played, if we have it, then "Our data stops here", with a way back and a link to Lichess                                |
+| State            | What the visitor sees                                                                                                                                          |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Named**        | The opening's name, two sentences on what it is, next moves, plans, videos, studies, master games, and a link to the full page                                 |
+| **Common**       | Results and next moves for this exact position. The text and videos stay with the last named opening and say so: "From 2...d6, the last move here with a name" |
+| **Off our data** | What was unusual ("3.h4 is rare here. Most players choose 3.d4."), the usual plans the side to move can still start, a way back and a link to Lichess          |
 
 - **The board never locks.** "Stop" means our content stops. Taking the pieces
   away punishes curiosity. _(My call.)_
@@ -120,10 +122,11 @@ Every position is in one of three states.
 
 ### Practising a line
 
-"Practise" sits beside the move list and works on the line just played, named or
-not. The pieces go back to the start and the visitor plays their own side from
-memory while the other side replies. A wrong move is refused; a second wrong try
-shows the right one. It ends with the moves to go over, "Go again" and "Back to
+"Practice" sits beside the move list from four half-moves on, named or not, and
+is left out once a line goes past our numbers: nobody should memorise 3.h4. The
+pieces go back to the start and the visitor plays their own side from memory
+while the other side replies. A wrong move is refused; a second wrong try shows
+the right one. It ends with the moves to go over, "Go again" and "Back to
 exploring". It follows the owner's rules for the existing play-through: the
 board never moves or resizes, and it ends by leading back. Build it on that
 play-through, not beside it.
@@ -145,77 +148,75 @@ play-through, not beside it.
 ### The page
 
 The board stays put and everything else moves beside it (computer) or under it
-(phone). `docs/reviews/2026-12-23-move-explorer-playtest.md` has the evidence,
-and `docs/prototypes/move-explorer/` the clickable version.
+(phone). `docs/prototypes/move-explorer/` is the clickable version, and
+`docs/reviews/2026-12-23-move-explorer-design-review.md` says why each part is
+as it is.
 
-| Order | Part             | What it holds                                                              |
-| ----- | ---------------- | -------------------------------------------------------------------------- |
-| 1     | **Moves**        | The map: what is played next, how often, and how often it wins             |
-| 2     | **Overview**     | What the opening is, and who it suits                                      |
-| 3     | **Common plans** | White and Black side by side; a move named in a plan is drawn on the board |
-| 4     | **Videos**       | Pictures, playing on the page beside the board                             |
-| 5     | **Studies**      | Lichess studies that cover this position                                   |
-| 6     | **Master games** | Where we have them                                                         |
-| End   | Full page        | A link to the opening's own page                                           |
+**Side by side (recommended), from 1240px wide.** Board, then the next moves
+growing out of it as branches, then the reading: title, two sentences, plans,
+videos, studies, master games, link to the full page. Moves are how you steer,
+so they never scroll away.
 
-The names match the opening page. A part with nothing in it is left out.
+**One column, the alternative.** Board, then one page: title, two sentences, the
+next moves with the replies to one of them, then the reading. Computer windows
+under 1240px always get this.
 
-**No "Leads to".** An earlier version ended with openings a few moves ahead. The
-map already does that, so it went. A next move without a name of its own now
-says where it usually ends up ("leads to Main Line").
+**Phone, the same for both.** Board, move list, then four parts one at a time:
+Moves, Plans, Videos, Studies. They never change place, and an empty one is
+dimmed. Moves opens with one sentence saying what the opening is.
 
-#### The map
+#### The branches
 
-- **Reads left to right in the order people ask.** Branch, how often it is
-  played, the move and its name, how often it wins. "Played" sits against the
-  branch because the branch's thickness is that number. The win rate has a small
-  White, draw and Black bar under it and lines up down the right edge.
-- **Next move, then its replies (recommended for a computer).** One move is
-  always open, the most played at first, and shows up to five replies with their
-  names. Pointing at another move opens that one instead. Clicking a reply plays
-  both moves.
-- **Next move only (recommended for a phone).** Two columns leave no room for
-  names at 375px, and the names are what make the map readable.
-- **Not two replies to every move.** It puts 75 pieces of text on the first
-  screen against 64, shows only two replies for each move, and most of them have
-  no name.
-- **Not three steps.** A third column would leave about 150px each, too little
-  for names. One click moves the whole map along instead.
-- **The winner is never hidden.** If the move that wins most would fall under
-  "more moves", it takes the last row.
+- **A branch is as thick as the move is popular**, all the way along, and a
+  popular move gets a taller row. The spare height holds the usual replies.
+- **Two numbers per move:** played, and wins for the side to move. Either
+  heading sorts the list. Bold marks a move that scores best outright and at
+  least 3 points above the most played one.
+- **"often ..."** names the opening a nameless move leads to, only when more
+  than half of games get there.
+- One line underneath says how many rated Lichess games it comes from. The level
+  menu gives the rating ranges, and holds "Compare levels".
+- No win rate under 100 games.
 
-#### Scrolling
+#### When a move is played
 
-| Over the 60 most played openings     | Computer, 1366x820 | Phone, 375x660 |
-| ------------------------------------ | ------------------ | -------------- |
-| One column, in screens of the panel  | 2.6                | 9.4            |
-| How much of the panel one part fills | 25% to 63%         | 105% to 273%   |
+- The chosen row goes back towards the board and its replies take its place.
+  Stepping back runs the other way. With reduced motion it simply changes.
+- The result bar under the board slides to its new value. A sentence appears
+  only when the move changed the result by 3 points or more.
+- The reading changes only when the opening does, and keeps your place in it.
+- Nothing reacts to a resting pointer until it moves.
+- The address holds the line and which side is at the bottom. It replaces the
+  last entry, so the browser's Back leaves the page and does not step through
+  every move.
 
-- **A computer gets one column.** A tab would leave a third to three quarters of
-  the panel empty. The links at the top show where you are and jump to a part.
-- **A phone gets one part at a time.** The same links become tabs, so nine
-  screens become one to three. The live opening page shows the risk of a long
-  scroll: only 15 of 108 phone visitors ever had its videos on screen (nightly
-  experiment, 2026-12-22).
-- **Your place is kept.** Play a move while reading plans and you are still at
-  the plans, now for the new position.
-- **The next moves follow you.** Once the map is out of sight, a line of the
-  most played moves sits above what you are reading.
-- **The result of the last move sits under the board** on a computer, in space
-  that was empty, so the map starts higher.
+#### Plans
 
-#### The rest
+- Your own side first. One sentence each, with moves you can see.
+- Pointing at or tapping a plan draws all its moves, the other side's fainter.
+  On a phone the board follows the plan being read.
 
-- **The start** offers six openings as small boards and a search, for people
-  with no move in mind. Choosing one plays it out on the board.
-- **All levels is the default.** The level can be changed, and the branches
-  swell or shrink. "Compare levels" swaps the map for a table of the four
-  levels.
-- **White sits at the bottom** unless the visitor turns the board. Practice
-  picks the side that named the opening, and turns the board back afterwards.
-- **Game counts matter.** No win rate under 100 games, and "wins most" needs at
-  least 3% of games and a lead of 1.5 points. The builder should test these
-  against real counts.
+#### The start
+
+Twelve openings as a plain list in the three groups a repertoire needs: as
+White, as Black against 1.e4, as Black against 1.d4. Choosing one plays it out,
+and the Black ones turn the board. Practice also picks the side that named the
+opening, and turns the board back afterwards.
+
+### The writing
+
+77% of today's 1,505 overviews say who the opening is perfect for, or something
+close to it. The page shows two or three sentences and no more, so each has to
+say what the move does and what kind of game follows. Rules for the text:
+
+- Nothing that would be equally true of another opening.
+- No "perfect for", "ideal for", "one of the most".
+- A plan is one sentence with a move in it.
+- British spelling in the prose, opening names as Lichess has them.
+- A strong player checks it before it ships.
+
+`copy-samples.json` holds 32 examples, written from the sourced notes in
+`tools/data/style-briefs/` (about 1,400 openings).
 
 The prototype holds 1,505 named openings with current figures and 1,380 unnamed
 positions counted from 400,000 games of August 2021. Those older figures are for
@@ -266,7 +267,7 @@ An outline, not yet a plan: a detailed one follows once the owner approves this
 document. Each step is its own pull request and can be stopped after.
 
 1. **Settle the page.** The owner tries the prototype on a real phone and picks
-   the map and the layout.
+   the layout.
 2. **Choose the positions and count them.** A script picks the common positions
    from a sample month, and `tools/analysis/` counts them in its monthly run.
    This has the longest wait, so it should start first.
@@ -275,7 +276,7 @@ document. Each step is its own pull request and can be stopped after.
    files from step 2, plus today's named openings. It never calls Lichess.
 4. **The page, without the extras.** Board, map, move list, address and the "our
    numbers stop here" state, behind a switch and out of the menu.
-5. **The content.** Overview, plans, videos, studies and master games, reusing
+5. **The content.** Summary, plans, videos, studies and master games, reusing
    `PlansWithDiagram`, `VideoGallery`, `StudiesGallery` and `MasterGamesCard`,
    loaded when their part opens.
 6. **Practice**, taken from `PlayThrough.tsx`. That file is about 1,500 lines
@@ -318,10 +319,9 @@ Launch waits for both.
 
 ## Open for the owner
 
-1. The map on a computer: next move and its replies (recommended), or next move
-   only.
-2. One column on a computer and tabs on a phone (recommended), or the same on
-   both.
+1. The layout on a computer: side by side (recommended), or one column.
+2. Whether to rewrite the opening text from the researched notes, as in the 32
+   samples. It decides how good this page feels more than the layout does.
 3. The name and place in the menu. "Explore" sits oddly beside "Discover", and
    the phone menu has three tabs on purpose.
 4. Whether 16,000 extra positions is the right start.

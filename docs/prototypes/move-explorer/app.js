@@ -8,29 +8,30 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]
     );
   const LV = ['Beginner', 'Intermediate', 'Advanced', 'Expert', 'All levels'];
+  const RATED = ['under 1400', '1400–1800', '1800–2200', '2200 and over'];
   const S = {
     line: [],
     i: 0,
     lv: 4,
     flip: false,
     sel: null,
-    pr: null,
+    pr: null, // practice in progress
     arrow: null,
-    all: false,
+    all: false, // 'more moves' opened
     sort: 'played',
-    cmp: false,
+    cmp: false, // the levels table instead of the branches
     met: 'played',
-    cols: null,
-    focus: null,
-    lay: null,
-    tab: 's-moves',
+    focus: null, // the move whose replies are open (one column only)
+    lay: null, // 'side' or 'column'; only a wide window offers the choice
+    tab: 'moves', // phone: which part is open
   };
   let POS = new Map(),
     PCS = {},
     MAS = new Map(),
     NAMES = [],
     busy = false,
-    ref = null;
+    pin = null,
+    quiet = true;
   const key = (f) => f.split(' ').slice(0, 4).join(' ');
   const game = (n) => {
     const g = new Chess();
@@ -168,7 +169,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
           ex = x2 + 0.5 - ux * 0.28,
           ey = y2 + 0.5 - uy * 0.28,
           w = 0.18;
-        return `<path d="M${X} ${Y}L${ex - ux * 0.2} ${ey - uy * 0.2}" stroke="#6f8a3e" stroke-width=".16" stroke-linecap="round" opacity=".92"/><path d="M${ex + ux * 0.12} ${ey + uy * 0.12}L${ex - ux * 0.25 - uy * w} ${ey - uy * 0.25 + ux * w}L${ex - ux * 0.25 + uy * w} ${ey - uy * 0.25 - ux * w}Z" fill="#6f8a3e"/>`;
+        return `<g opacity="${a.dim ? 0.45 : 1}"><path d="M${X} ${Y}L${ex - ux * 0.2} ${ey - uy * 0.2}" stroke="#6f8a3e" stroke-width=".16" stroke-linecap="round" opacity=".92"/><path d="M${ex + ux * 0.12} ${ey + uy * 0.12}L${ex - ux * 0.25 - uy * w} ${ey - uy * 0.25 + ux * w}L${ex - ux * 0.25 + uy * w} ${ey - uy * 0.25 - ux * w}Z" fill="#6f8a3e"/></g>`;
       }).join('')}</svg>`
     );
   }
@@ -258,20 +259,22 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     S.sel = null;
     S.arrow = null;
     S.all = false;
-    ref = null;
+    pin = null;
   };
   function play(sans, mv) {
     if (S.line.slice(S.i, S.i + sans.length).join() !== sans.join())
       S.line = [...S.line.slice(0, S.i), ...sans];
     S.i += sans.length;
     clear();
-    draw(mv, 'step');
+    draw(mv, 'on');
   }
   const go = (n) => {
+    const was = S.i;
     S.i = Math.max(0, Math.min(S.line.length, n));
     clear();
-    draw(null, 'step');
+    draw(null, S.i < was ? 'back' : 'on');
   };
+  const still = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
   async function jumpTo(line, flip) {
     // play an opening out, so you see how it is reached
     S.line = line.slice();
@@ -284,14 +287,19 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       S.i = i;
       board();
       strip();
-      await new Promise((r) =>
-        setTimeout(r, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 130)
-      );
+      await new Promise((r) => setTimeout(r, still() ? 0 : 130));
     }
     busy = false;
-    $('#panel').scrollTop = 0;
-    draw(null, 'step');
+    S.tab = 'moves';
+    draw(null, 'on');
+    scroller().scrollTop = 0;
   }
+
+  /* ---- which layout ---- */
+  const isBig = () => innerWidth >= 960;
+  const isWide = () => innerWidth >= 1240;
+  const layout = () => (!isBig() ? 'phone' : isWide() && S.lay !== 'column' ? 'side' : 'column');
+  const scroller = () => $(layout() === 'side' ? '#read' : '#panel');
 
   /* ---- what we know here ---- */
   function here() {
@@ -319,7 +327,6 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
           r = POS.get(key(c.fen())),
           h = c.history({ verbose: true })[0];
         return {
-          v,
           san: m[0],
           share: v[0] / s[0],
           n: v[0],
@@ -338,259 +345,246 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const i = n.indexOf(': ');
     return i < 0 ? esc(n) : esc(n.slice(0, i)) + ': <em>' + esc(n.slice(i + 2)) + '</em>';
   };
+  // only the part of a name that is new from here
   const short = (n, p) => {
-    if (!n || n === p || /\d\.\S/.test(n) || (p && n === p.split(': ')[0])) return '';
-    const i = n.indexOf(': ');
-    return p && i > 0 && n.slice(0, i) === p.split(': ')[0]
-      ? n.slice(i + 2).replace((p.split(': ')[1] || '\0') + ', ', '')
-      : n;
+    if (!n || n === p || /\d\.\S/.test(n)) return '';
+    if (!p) return n;
+    const [f, v] = n.split(': '),
+      [pf, pv] = p.split(': '),
+      root = (x) => x.replace(/ (Defense|Defence|Game|Opening|Attack)$/, '');
+    if (root(f) !== root(pf)) return n;
+    if (!v) return '';
+    const said = (pv || '').split(', ');
+    return v
+      .split(', ')
+      .filter((x) => !said.includes(x))
+      .join(', ');
   };
   const cell = (x) => (x == null ? '–' : x > 0 && x < 0.01 ? '<1%' : Math.round(100 * x) + '%');
+  const num0 = (i) => esc(num(i, S.line[i]));
 
-  /* ---- what the last move means ---- */
-  function meaning(h) {
-    if (!S.i) return '';
-    const ply = S.i - 1,
-      san = S.line[ply],
-      pr = recAt(ply),
-      m = pr?.m.find((m) => m[0] === san),
-      s = pr && at4(pr.s, S.lv),
-      v = m && at4(m.slice(1), S.lv),
-      me = sideOf(ply),
-      mv = `<b>${esc(num(ply, san))}</b>`,
-      big = innerWidth >= 960;
-    if (!v || !s) return h.rec ? `${mv} is rarely played here.` : '';
-    let t = `${mv} is played in ${cell(v[0] / s[0])} of games`;
-    if (v[0] < ENOUGH * 3) return t + '.';
-    const own = h.rec && at4(h.rec.s, S.lv);
-    if (h.rec?.x || !own) return t + '.';
-    const w = wins(own, ply),
-      a = wins(s, ply),
-      near = Math.abs(w - a) < 0.015;
-    if (!big) return `${t}. ${me} wins ${cell(w)}${near ? '' : ` (average ${cell(a)})`}.`;
-    return `${t}. ${me} wins ${cell(w)} after it, ${near ? 'about average for this point in the game' : `${w > a ? 'better' : 'worse'} than the ${cell(a)} average for all moves here`}.`;
-  }
+  /* ---- under the board: the result, and a word only when it is unusual ---- */
+  const GAP = 0.03;
   function result(h) {
-    const s = h.rec && at4(h.rec.s, S.lv);
-    if (!s || s[0] < ENOUGH) return '';
-    const w = pct(s[1], s[0]),
-      b = pct(s[0] - s[1] - s[2], s[0]);
-    return `<div class="res" role="img" aria-label="White wins ${w}%, Black wins ${b}%"><span style="flex:${s[1]}">White wins ${w}%</span><span style="flex:${s[2]}"></span><span style="flex:${s[0] - s[1] - s[2]}">Black wins ${b}%</span></div>`;
+    const s = h.rec && at4(h.rec.s, S.lv),
+      R = $('#res'),
+      ok = !!s && s[0] >= ENOUGH;
+    R.classList.toggle('off', !ok || !S.i || !!S.pr);
+    if (ok) {
+      const w = pct(s[1], s[0]),
+        b = pct(s[0] - s[1] - s[2], s[0]);
+      R.title = `White wins ${w}%, draws ${100 - w - b}%, Black wins ${b}%`;
+      R.setAttribute('aria-label', R.title);
+      R.innerHTML ||= '<span></span><span></span><span></span>';
+      [s[1], s[2], s[0] - s[1] - s[2]].forEach((x, i) => (R.children[i].style.flexGrow = x / s[0]));
+      R.children[0].textContent = `White wins ${w}%`;
+      R.children[2].textContent = `Black wins ${b}%`;
+    }
+    $('#note').innerHTML = S.pr ? '' : remark(h, s);
+  }
+  function remark(h, own) {
+    if (!S.i || !own || own[0] < ENOUGH * 3 || h.rec.x) return '';
+    const ply = S.i - 1,
+      was = recAt(ply),
+      s = was && at4(was.s, S.lv);
+    if (!s) return '';
+    const w = wins(own, ply),
+      a = wins(s, ply);
+    if (Math.abs(w - a) < GAP) return '';
+    return `${sideOf(ply)} wins ${cell(w)} after <b>${num0(ply)}</b>. The average here is ${cell(a)}.`;
   }
 
-  /* ---- the map ---- */
-  const level = () =>
-    `<span class="lv"><select id="lv" aria-label="Whose games">${[4, 0, 1, 2, 3].map((i) => `<option value="${i}"${i === S.lv ? ' selected' : ''}>${LV[i]}</option>`).join('')}</select><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></span>`;
-  let geo = null,
-    last = {};
-  const many = (n) =>
-    n >= 1e6
-      ? (n / 1e6).toFixed(n < 1e7 ? 1 : 0) + 'M'
-      : n >= 1e3
-        ? Math.round(n / 1e3) + 'k'
-        : n + '';
-  const isBig = () => innerWidth >= 960;
-  const lay = () => S.lay || (isBig() ? 'scroll' : 'tabs'); // a computer has room for one column; a phone gets one part at a time
-  const mode = () => S.cols || (isBig() ? 'focus' : 'one'); // 'one' next moves, 'focus' replies to one move, 'two' every reply
-  const wdl = (v) =>
-    `<i class="wdl">${[v[1], v[2], v[0] - v[1] - v[2]].map((x) => `<u style="flex:${x}"></u>`).join('')}</i>`;
-  const verdict = (h) => {
-    const R = rows(h.g, h.rec, S.lv, S.i),
-      T = R.filter((r) => r.share >= 0.03 && r.win != null).sort((a, b) => b.win - a.win)[0];
-    return !S.i || !T || T === R[0] || R[0].win == null || T.win - R[0].win < 0.015
-      ? ''
-      : `<p class="say vd">Most played: <b>${esc(num(S.i, R[0].san))}</b>. Wins most: <b>${esc(num(S.i, T.san))}</b>${T.share < 0.1 ? ', though few play it' : ''}.</p>`;
-  };
+  /* ---- the branches ---- */
+  const levels = () =>
+    `<span class="lv"><span>${S.cmp ? 'Compare levels' : LV[S.lv]}</span><svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg><select id="lv" aria-label="Whose games">${[4, 0, 1, 2, 3].map((i) => `<option value="${i}"${i === S.lv && !S.cmp ? ' selected' : ''}>${LV[i]}${RATED[i] ? `, ${RATED[i]}` : ''}</option>`).join('')}<option value="cmp"${S.cmp ? ' selected' : ''}>Compare levels</option></select></span>`;
   const dull = (n) => !n || /\d\.\s?\S/.test(n);
   const aheadOf = new Map();
   function ahead(r, cur) {
-    // a move with no name of its own: which named opening does it usually reach?
+    // a move with no name of its own: the opening it reaches often enough to mention
     const k = key(r.c.fen()) + S.lv + cur;
     if (aheadOf.has(k)) return aheadOf.get(k);
     let best = null;
     (function walk(g, p, d, ply) {
       for (const x of rows(g, POS.get(key(g.fen())), S.lv, ply).slice(0, 3)) {
         const q = p * x.share;
-        if (q < 0.12) continue;
-        if (!dull(x.name) && x.name !== cur && short(x.name, cur)) {
-          if (!best || q > best.q) best = { q, n: short(x.name, cur) };
+        if (q <= 0.5) continue;
+        const s = short(x.name, cur);
+        if (!dull(x.name) && s && !/^Main Line/.test(s)) {
+          if (!best || q > best.q) best = { q, n: s };
         } else if (d < 3) walk(x.c, q, d + 1, ply + 1);
       }
     })(r.c, 1, 1, S.i + 1);
     aheadOf.set(k, best?.n || '');
     return best?.n || '';
   }
-  function repliesTo(r, h, g) {
-    // the second column, opening out of one row
-    const Q = rows(r.c, POS.get(key(r.c.fen())), S.lv, S.i + 1),
-      n = g.m === 'two' ? 2 : Math.min(5, Q.length),
-      H = g.m === 'two' ? g.rh / 2 : Math.min(50, g.rh);
-    const L = Q.slice(0, n),
-      tall = L.length * H,
-      y0 =
-        g.m === 'two'
-          ? r.y - g.rh / 2 + (L.length === 1 ? g.rh / 4 : 0)
-          : Math.max(g.top, Math.min(r.y - tall / 2, Math.max(g.top, g.H - tall)));
-    let out = '',
-      flows = [];
-    L.forEach((q, j) => {
+  const replies = (r) => rows(r.c, POS.get(key(r.c.fen())), S.lv, S.i + 1);
+  const room = () => {
+    const e = $('#moves-part'),
+      c = getComputedStyle(e);
+    return e.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight);
+  };
+  let geo = null,
+    last = {};
+  function map(h) {
+    const kind = layout(),
+      cur = h.nm?.n || '',
+      me = sideOf(S.i),
+      W = room();
+    let R = rows(h.g, h.rec, S.lv, S.i);
+    // bold: scores best outright, and clearly better than the usual move
+    const [first, next] = R.filter((r) => r.share >= 0.03 && r.win != null).sort(
+        (a, b) => b.win - a.win
+      ),
+      usual = R.find((r) => r !== first && r.share >= 0.03),
+      best =
+        first && next && pct(first.win, 1) > pct(next.win, 1) && first.win - usual.win >= GAP
+          ? first
+          : null;
+    if (S.sort === 'wins') {
+      const common = R.filter((r) => r.share >= 0.02);
+      R = [
+        ...common.sort((a, b) => (b.win ?? -1) - (a.win ?? -1)),
+        ...R.filter((r) => r.share < 0.02),
+      ];
+    }
+    const cut = S.all || R.length <= 6 ? R.length : 5;
+    let V = R.slice(0, cut);
+    if (S.sort === 'played' && best && !V.includes(best)) V = [...V.slice(0, -1), best]; // never hide the move that scores best
+    const rest = R.filter((r) => !V.includes(r)),
+      other = rest.reduce((t, r) => t + r.share, 0),
+      n = V.length + (rest.length ? 1 : 0);
+    // A branch is as thick where it arrives as where it leaves, and a row grows with it.
+    const top = 30,
+      base = kind === 'phone' ? 44 : 46,
+      spare =
+        kind === 'phone'
+          ? 0
+          : Math.max(
+              0,
+              $('#panel').clientHeight - $('#moves-part').offsetTop - top - 76 - n * base
+            ),
+      K = kind === 'phone' ? 24 : Math.max(60, Math.min(230, spare)),
+      grow = kind === 'phone' ? 0 : K,
+      gut = kind === 'phone' ? 34 : kind === 'side' ? 52 : 64,
+      two = kind === 'column' && W >= 620,
+      c1 = two ? Math.round((W - gut) * 0.55) : W - gut,
+      x3 = gut + c1 + 44;
+    if (!V.some((r) => r.san === S.focus)) S.focus = V[0].san;
+    let y = top,
+      out = '';
+    const flows = [];
+    V.forEach((r) => {
+      const nm = short(r.name, cur),
+        to = !nm && S.i ? ahead(r, cur) : '',
+        long = (nm || 'often ' + to).length * 7.2 > c1 - (kind === 'phone' ? 120 : 134),
+        hgt = Math.max(long ? 68 : 0, Math.round(base + r.share * grow)),
+        then =
+          !two && hgt >= (long ? 104 : 88)
+            ? replies(r)
+                .slice(0, 3)
+                .map((q, i) => (i ? esc(q.san) : esc(num(S.i + 1, q.san))))
+                .join(', ')
+            : '';
+      r.y = y + hgt / 2;
+      out += `<button class="mrow${two && r.san === S.focus ? ' at' : ''}" data-play="${esc(r.san)}" data-a="${r.from}${r.to}" data-f="${esc(r.san)}" style="left:${gut}px;top:${y}px;width:${c1}px;height:${hgt}px" title="${r.n.toLocaleString('en-GB')} games" aria-label="${esc(num(S.i, r.san))} ${esc(nm)}, played in ${cell(r.share)} of games, ${me} wins ${cell(r.win)}"><span class="pl">${cell(r.share)}</span><span class="t"><b>${esc(num(S.i, r.san))}</b>${nm ? `<small>${esc(nm)}</small>` : to ? `<small>often ${esc(to)}</small>` : ''}${then ? `<small class="then">then ${then}</small>` : ''}</span><span class="wn${r === best ? ' hi' : ''}">${cell(r.win)}</span></button>`;
+      flows.push({ k: r.san, share: r.share, y: r.y });
+      y += hgt;
+    });
+    if (rest.length) {
+      const hgt = base;
+      out += `<button class="mrow more" id="all" style="left:${gut}px;top:${y}px;width:${c1}px;height:${hgt}px"><span class="pl">${cell(other)}</span><span class="t">${rest.length} more move${rest.length > 1 ? 's' : ''}</span><span></span></button>`;
+      flows.push({ k: '+', share: other, y: y + hgt / 2 });
+      y += hgt;
+    }
+    geo = { kind, gut, K, top, H: y, V, h, x2: gut + c1, x3, c2: W - x3, one: flows };
+    const second = two ? openReplies(V.find((r) => r.san === S.focus)) : '';
+    return `<div class="map ${kind}" style="height:${y}px"><svg class="flow" width="100%" height="${y}" aria-hidden="true"></svg>
+<div class="mhd" style="left:${gut + 8}px"><button data-sort="played" aria-pressed="${S.sort === 'played'}">Played${S.sort === 'played' ? DOWN : ''}</button></div>${kind === 'phone' ? `<div class="mhd" style="left:${gut + 88}px">${levels()}</div>` : ''}<div class="mhd rt" style="right:${W - gut - c1 + 8}px"><button data-sort="wins" aria-pressed="${S.sort === 'wins'}">${me} wins${S.sort === 'wins' ? DOWN : ''}</button></div>${two ? `<div class="mhd" style="left:${x3}px" id="replyhead">${replyHead()}</div>` : ''}${out}<div id="second">${second}</div></div>`;
+  }
+  const DOWN =
+    '<svg class="down" viewBox="0 0 10 12" aria-hidden="true"><path d="M5 1v10M1.5 7.5L5 11l3.5-3.5"/></svg>';
+  const replyHead = () => `${sideOf(S.i + 1)} replies to ${esc(num(S.i, S.focus))}`;
+  function openReplies(r) {
+    const Q = replies(r)
+        .filter((q, i) => !i || q.share >= 0.02)
+        .slice(0, 5),
+      H = 46,
+      { x3, c2, top, h } = geo;
+    geo.two = [];
+    if (!Q.length)
+      return `<p class="rep none" style="left:${x3}px;top:${r.y - 20}px;width:${c2}px">Too few games to show replies.</p>`;
+    const y0 = Math.max(
+      top,
+      Math.min(r.y - (Q.length * H) / 2, Math.max(top, geo.H - Q.length * H))
+    );
+    return Q.map((q, j) => {
       const y = y0 + j * H,
         nm = short(q.name, r.name || h.nm?.n);
-      out += `<button class="rep${g.m === 'focus' ? ' big' : ''}" data-path="${esc(r.san + ' ' + q.san)}" data-f="${esc(r.san + ' ' + q.san)}" style="left:${g.x3}px;top:${y}px;width:${g.c2}px;height:${H - 1}px"><i>${cell(q.share)}</i><span><b>${esc(num(S.i + 1, q.san))}</b>${nm ? `<small>${esc(nm)}</small>` : ''}</span></button>`;
-      flows.push({
-        k: r.san + ' ' + q.san,
-        two: 1,
-        share: q.share,
-        from: r.san,
-        y0: r.y,
-        y: y + H / 2,
-      });
-    });
-    if (!L.length && g.m === 'focus')
-      out = `<p class="rep none" style="left:${g.x3}px;top:${r.y - 20}px;width:${g.c2}px">Too few games to show replies.</p>`;
-    return { out, flows };
+      geo.two.push({ k: r.san + ' ' + q.san, share: q.share, y: y + H / 2, y0: r.y });
+      return `<button class="rep" data-path="${esc(r.san + ' ' + q.san)}" data-san="${esc(q.san)}" data-f="${esc(r.san + ' ' + q.san)}" style="left:${x3}px;top:${y}px;width:${c2}px;height:${H}px"><i>${cell(q.share)}</i><span><b>${esc(num(S.i + 1, q.san))}</b>${nm ? `<small>${esc(nm)}</small>` : ''}</span></button>`;
+    }).join('');
   }
-  function map(h, step) {
-    let R = rows(h.g, h.rec, S.lv, S.i);
-    if (!R.length) return stop(h);
-    const big = isBig(),
-      m = big ? mode() : mode() === 'one' ? 'one' : 'two',
-      W = $('#panel').clientWidth - 24,
-      rh = big ? 54 : 46,
-      top = 30,
-      r1 = big ? (m === 'one' ? 96 : 64) : 26,
-      me = sideOf(S.i),
-      you = sideOf(S.i + 1);
-    const c1 = !big || m === 'one' ? W - r1 : Math.round((W - r1) * 0.58),
-      r2 = 46,
-      x3 = r1 + c1 + r2,
-      c2 = W - x3;
-    const cut = S.all ? R.length : Math.min(R.length, R.length === 6 ? 6 : 5),
-      more = R.length - cut;
-    let V = R.slice(0, cut);
-    const T = R.filter((r) => r.share >= 0.03 && r.win != null).sort((a, b) => b.win - a.win)[0],
-      best = T && (T === R[0] || T.win - (R[0].win ?? 0) >= 0.015) ? T.win : -9;
-    if (best > 0 && S.i && !V.includes(T)) V = [...V.slice(0, -1), T]; // never name a winner that is hidden under 'more moves'
-    if (S.sort === 'wins')
-      V = [...R]
-        .filter((r) => r.share >= 0.02 || S.all)
-        .sort((a, b) => (b.win ?? -1) - (a.win ?? -1))
-        .slice(0, cut);
-    const n = V.length + (more > 0 ? 1 : 0),
-      H = top + n * rh;
-    let out = '',
-      flows = [];
-    geo = {
-      m,
-      big,
-      rh,
-      top,
-      r1,
-      x2: r1 + c1,
-      r2,
-      x3,
-      c2,
-      H,
-      T: Math.min(big ? 170 : 130, n * rh * 0.62),
-      mid: top + (n * rh) / 2,
-      V,
-      h,
-    };
-    if (!V.some((r) => r.san === S.focus)) S.focus = V[0].san;
-    V.forEach((r, i) => {
-      const y = top + i * rh;
-      r.y = y + rh / 2;
-      let nm = short(r.name, h.nm?.n),
-        to = '';
-      if (!nm && S.i) {
-        to = ahead(r, h.nm?.n || '');
-      }
-      const then =
-        !big && m === 'two'
-          ? rows(r.c, POS.get(key(r.c.fen())), S.lv, S.i + 1)
-              .slice(0, 2)
-              .map((q) => `${esc(q.san)} ${cell(q.share)}`)
-              .join(', ')
-          : '';
-      const sub = then ? `then ${then}` : nm ? esc(nm) : to ? `leads to ${esc(to)}` : '';
-      out += `<button class="mrow ${m}${m === 'focus' && r.san === S.focus ? ' at' : ''}" data-play="${esc(r.san)}" data-a="${r.from}${r.to}" data-f="${esc(r.san)}" style="left:${r1}px;top:${y}px;width:${c1}px;height:${rh}px" aria-label="${esc(num(S.i, r.san))} ${esc(nm)}, played in ${cell(r.share)}, ${many(r.n)} games, ${me} wins ${cell(r.win)}"><span class="pl">${cell(r.share)}<small>${many(r.n)}</small></span><span class="t"><b>${esc(num(S.i, r.san))}</b>${sub ? `<small>${sub}</small>` : ''}</span><span class="wn${r.win === best ? ' hi' : ''}">${r.win == null ? '–' : `<span>${cell(r.win)}</span>${wdl(r.v)}`}</span></button>`;
-      flows.push({ k: r.san, share: r.share, y: r.y });
-    });
-    if (more > 0) {
-      const o = R.filter((r) => !V.includes(r)).reduce((t, r) => t + r.share, 0),
-        y = top + V.length * rh;
-      out += `<button class="mrow ${m}" id="all" style="left:${r1}px;top:${y}px;width:${c1}px;height:${rh}px"><span class="pl">${cell(o)}</span><span class="t">${more} more move${more > 1 ? 's' : ''}</span><span></span></button>`;
-      flows.push({ k: '+', share: o, y: y + rh / 2 });
-    }
-    let second = '';
-    if (big && m !== 'one') {
-      for (const r of m === 'two' ? V : V.filter((r) => r.san === S.focus)) {
-        const q = repliesTo(r, h, geo);
-        second += q.out;
-        flows.push(...q.flows);
-      }
-    }
-    geo.flows = flows;
-    return `<div class="map ${m}${step ? ' step' : ''}" style="height:${H}px"><svg class="flow" width="100%" height="${H}"></svg>
- <div class="mhd" style="left:${r1 + 8}px"><button data-sort="played" aria-pressed="${S.sort === 'played'}">Played</button></div>${big ? '' : `<div class="mhd mid" style="left:${r1 + 58}px">${level()}</div>`}<div class="mhd rt" style="right:${W - r1 - c1}px"><button data-sort="wins" aria-pressed="${S.sort === 'wins'}">${me} wins</button></div>
- ${big && m !== 'one' ? `<div class="mhd" style="left:${x3}px" id="reply">${replyHead(you)}</div>` : ''}${out}<div id="second">${second}</div></div>`;
-  }
-  const replyHead = (you) =>
-    mode() === 'focus' ? `Then ${you}, after ${esc(num(S.i, S.focus))}` : `Then ${you}`;
   function point(san) {
     // open the replies to another move without redrawing the page
-    if (!geo || geo.m !== 'focus' || S.focus === san) return;
+    if (!geo || geo.kind !== 'column' || S.focus === san) return;
     const r = geo.V.find((r) => r.san === san);
     if (!r) return;
     S.focus = san;
-    const q = repliesTo(r, geo.h, geo);
-    $('#second').innerHTML = q.out;
-    geo.flows = [...geo.flows.filter((f) => !f.two), ...q.flows];
-    $('#reply').innerHTML = replyHead(sideOf(S.i + 1));
+    $('#second').innerHTML = openReplies(r);
+    $('#replyhead').innerHTML = replyHead();
     $$('.mrow').forEach((e) => e.classList.toggle('at', e.dataset.play === san));
     flow();
   }
+  // Sideways from the board on a computer; down from the board, like a river, on a phone.
   function flow(from) {
-    // draw the branches; when the level changes, let them swell or shrink
     const el = $('svg.flow');
     if (!el || !geo) return;
-    const { flows, r1, x2, x3, T, mid, m, rh } = geo,
-      now = Object.fromEntries(flows.map((f) => [f.k, f.share]));
+    const { kind, one, gut, K, x2, x3 } = geo;
     const paint = (t) => {
-      const sh = (f) =>
-        from && from[f.k] != null ? from[f.k] + (f.share - from[f.k]) * t : f.share;
-      const one = flows.filter((f) => !f.two),
-        tot = one.reduce((a, f) => a + Math.max(1.5, sh(f) * T), 0),
-        F = m === 'focus' ? rh - 10 : 18;
-      let y = mid - tot / 2;
-      const off = {};
-      el.innerHTML =
-        `<rect x="0" y="${mid - tot / 2}" width="4" height="${tot}" rx="2" fill="#b3ada4"/>` +
-        flows
-          .map((f) => {
-            let xa, xb, y0, w;
-            if (f.two) {
-              w = Math.max(1.2, sh(f) * F);
-              const b = (off[f.from] ??= f.y0 - F / 2);
-              y0 = b + w / 2;
-              off[f.from] = b + w;
-              xa = x2;
-              xb = x3 - 4;
-            } else {
-              w = Math.max(1.5, sh(f) * T);
-              y0 = y + w / 2;
-              y += w;
-              xa = 4;
-              xb = r1;
-            }
-            const e = Math.min(w, f.two ? (m === 'focus' ? 34 : 16) : rh - 12) / 2,
-              c = (xa + xb) / 2,
+      const sh = (f) => (from?.[f.k] != null ? from[f.k] + (f.share - from[f.k]) * t : f.share),
+        wide = (f, k, least = 1.5) => Math.max(least, sh(f) * k),
+        path = (f, d, c = '') =>
+          `<path class="${c}${geo.two && f.k === S.focus ? ' at' : ''}" data-f="${esc(f.k)}" d="${d}"/>`;
+      let o = '';
+      if (kind === 'phone') {
+        let x = gut - 6 - one.reduce((a, f) => a + wide(f, K), 0);
+        x = Math.max(0, x);
+        for (const f of [...one].reverse()) {
+          const w = wide(f, K),
+            r = Math.max(2, gut - x - w),
+            b = f.y + w / 2;
+          o += path(
+            f,
+            `M${x} 0H${x + w}V${b - w - r}Q${x + w} ${b - w} ${x + w + r} ${b - w}H${gut + 2}V${b}H${x + w + r}Q${x} ${b} ${x} ${b - w - r}Z`
+          );
+          x += w;
+        }
+      } else {
+        const tot = one.reduce((a, f) => a + wide(f, K), 0),
+          ribbon = (xa, xb, ya, yb, w) => {
+            const c = (xa + xb) / 2,
               q = w / 2;
-            return `<path class="${f.two ? 'two' : ''}${m === 'focus' && f.k === S.focus ? ' at' : ''}" data-f="${esc(f.k)}" d="M${xa} ${y0 - q}C${c} ${y0 - q} ${c} ${f.y - e} ${xb} ${f.y - e}L${xb} ${f.y + e}C${c} ${f.y + e} ${c} ${y0 + q} ${xa} ${y0 + q}Z"/>`;
-          })
-          .join('');
+            return `M${xa} ${ya - q}C${c} ${ya - q} ${c} ${yb - q} ${xb} ${yb - q}V${yb + q}C${c} ${yb + q} ${c} ${ya + q} ${xa} ${ya + q}Z`;
+          };
+        let y = Math.max(geo.top, (geo.top + geo.H) / 2 - tot / 2);
+        for (const f of one) {
+          const w = wide(f, K);
+          o += path(f, ribbon(0, gut, y + w / 2, f.y, w));
+          y += w;
+        }
+        if (geo.two?.length) {
+          const all = geo.two.reduce((a, f) => a + wide(f, 40, 1.2), 0);
+          let b = geo.two[0].y0 - all / 2;
+          for (const f of geo.two) {
+            const w = wide(f, 40, 1.2);
+            o += path(f, ribbon(x2, x3 - 4, b + w / 2, f.y, w), 'two');
+            b += w;
+          }
+        }
+      }
+      el.innerHTML = o;
     };
-    if (from && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
+    if (from && !still()) {
       const t0 = performance.now();
       const f = (n) => {
         if (!el.isConnected) return;
@@ -601,10 +595,10 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       paint(0);
       requestAnimationFrame(f);
     } else paint(1);
-    last = now;
+    last = Object.fromEntries(one.map((f) => [f.k, f.share]));
   }
   function compare(h) {
-    const R = rows(h.g, h.rec, 4, S.i).slice(0, 6),
+    const R = rows(h.g, h.rec, 4, S.i).slice(0, 7),
       me = sideOf(S.i),
       L = [0, 1, 2, 3].filter((i) => h.rec.s[i]?.[0] >= ENOUGH);
     const val = (san, i) => {
@@ -615,61 +609,187 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
           ? wins(v, S.i)
           : null;
     };
-    return `<div style="margin:6px 0"><span class="seg"><button data-met="played" aria-pressed="${S.met === 'played'}">Played</button><button data-met="wins" aria-pressed="${S.met === 'wins'}">${me} wins</button></span></div>
- <table class="cmp"><tr><th></th>${L.map((i) => `<th scope="col">${innerWidth < 480 ? LV[i].replace('Intermediate', 'Inter.').replace('Advanced', 'Adv.') : LV[i]}</th>`).join('')}</tr>${R.map(
-   (r) => {
-     const X = L.map((i) => val(r.san, i)),
-       mx = Math.max(...X.filter((x) => x != null));
-     return `<tr><td><button data-play="${esc(r.san)}" data-a="${r.from}${r.to}">${esc(num(S.i, r.san))}</button></td>${X.map((x) => `<td><div style="${S.met === 'played' ? `background:rgba(212,207,199,${Math.min(0.34, (x || 0) * 0.55).toFixed(3)})` : x === mx ? 'font-weight:700' : 'color:var(--soft)'}">${cell(x)}</div></td>`).join('')}</tr>`;
-   }
- ).join('')}</table>`;
+    const tight = room() < 460;
+    return `<div class="cmphd"><button data-met="played" aria-pressed="${S.met === 'played'}">Played</button><button data-met="wins" aria-pressed="${S.met === 'wins'}">${me} wins</button>${layout() === 'phone' ? levels() : ''}</div>
+<table class="cmp"><tr><th></th>${L.map((i) => `<th scope="col"${tight ? ` aria-label="${LV[i]}"` : ''}>${tight ? LV[i].replace('Intermediate', 'Inter.').replace('Advanced', 'Adv.') : LV[i]}</th>`).join('')}</tr>${R.map(
+      (r) =>
+        `<tr><th scope="row"><button data-play="${esc(r.san)}" data-a="${r.from}${r.to}">${esc(num(S.i, r.san))}</button></th>${L.map(
+          (i) => val(r.san, i)
+        )
+          .map(
+            (x) =>
+              `<td${S.met === 'played' ? ` style="background:rgba(212,207,199,${Math.min(0.32, (x || 0) * 0.5).toFixed(3)})"` : ''}>${cell(x)}</td>`
+          )
+          .join('')}</tr>`
+    ).join('')}</table>`;
+  }
+  // the usual plans of the side to move that start with a move they can play now
+  function stillOn(h) {
+    if (!h.nm?.q || (h.rec && rows(h.g, h.rec, S.lv, S.i).length)) return [];
+    const legal = new Set(h.g.moves({ verbose: true }).map((m) => m.from + m.to));
+    return h.nm.q
+      .map((q) => q)
+      .filter(([side, parts]) => {
+        const first = parts.find((x) => typeof x !== 'string');
+        return side === sideOf(S.i).toLowerCase() && first && legal.has(first[1]);
+      })
+      .slice(0, 3);
   }
   function stop(h) {
+    // off our numbers: say what was unusual and what most people do instead
     let j = S.i;
-    while (j > 0 && !(recAt(j) && at4(recAt(j).s, S.lv))) j--;
-    return `<div class="stop"><h2>Our numbers stop here</h2><p>Too few games reach this position to say what comes next. ${h.nm ? 'The plans below still apply to the opening you came from. ' : ''}Keep playing, or go back to where most games are.</p><div class="act"><button class="btn" data-go="${j}">Back to ${j ? esc(num(j - 1, S.line[j - 1])) : 'the start'}</button><a class="btn" target="_blank" rel="noopener" href="https://lichess.org/analysis/${esc(h.g.fen().replace(/ /g, '_'))}">Carry on at Lichess</a></div></div>`;
+    while (j > 0 && !(recAt(j) && rows(game(j), recAt(j), S.lv, j).length)) j--;
+    const top = rows(game(j), recAt(j), S.lv, j),
+      did = top.find((r) => r.san === S.line[j]),
+      usual = top.find((r) => r.san !== S.line[j]);
+    const say =
+      did && did.share >= 0.03
+        ? `Too few games go past <b>${num0(j)}</b> to say what comes next.`
+        : `<b>${num0(j)}</b> is rare here. Most players choose <b>${esc(num(j, usual.san))}</b>.`;
+    const on = stillOn(h);
+    return `<div class="stop"><h2>Our numbers stop here</h2><p>${say}</p>${on.length ? `<div class="side"><h2>${sideOf(S.i)}’s usual plans</h2>${on.map((q, i) => plan(q[1], 'on-' + q[0] + i)).join('')}</div>` : ''}<div class="act"><button class="btn" data-go="${j}">Back to ${j ? num0(j - 1) : 'the start'}</button><a class="btn" target="_blank" rel="noopener" href="https://lichess.org/analysis/${esc(h.g.fen().replace(/ /g, '_'))}">Analyse on Lichess</a></div></div>`;
+  }
+  function drawMoves(h, how, tap) {
+    const P = $('#moves-part'),
+      has = h.rec && rows(h.g, h.rec, S.lv, S.i).length;
+    const old = new Map(),
+      box = P.getBoundingClientRect();
+    if (how === 'on' && tap && !still())
+      for (const e of P.querySelectorAll('.rep[data-san]')) {
+        const r = e.getBoundingClientRect();
+        if (e.dataset.path.startsWith(tap + ' '))
+          old.set(e.dataset.san, [r.left - box.left, r.top - box.top]);
+      }
+    const chosen =
+      how === 'on' && tap && !still() && P.querySelector(`.mrow[data-play="${CSS.escape(tap)}"]`);
+    const ghost = chosen && layout() !== 'phone' ? chosen.cloneNode(true) : null;
+    const gist =
+      layout() === 'phone' &&
+      has &&
+      !S.cmp &&
+      h.ni === S.i &&
+      h.nm?.d?.match(/^.*?\.(?=\s+[A-Z]|$)/)?.[0];
+    const all = has && at4(h.rec.s, S.cmp ? 4 : S.lv)[0];
+    P.innerHTML = `${gist ? `<p class="gist">${esc(gist)}</p>` : ''}${layout() === 'phone' || !has ? '' : `<div class="th"><h2>${sideOf(S.i)} to play</h2>${has ? levels() : ''}</div>`}${!has ? stop(h) : S.cmp ? compare(h) : map(h)}${!has ? '' : `<p class="fine">${h.rec.x ? 'Prototype: these figures come from a small 2021 sample.' : `From ${big(all)} rated Lichess games.`}</p>`}`;
+    if (!has || S.cmp) return;
+    flow(how === 'level' ? last : null);
+    if (!how || how === 'level' || still()) return;
+    // The step: the move you chose goes back towards the board, and its replies take its place.
+    const M = P.querySelector('.map'),
+      ease = 'cubic-bezier(.2,.8,.2,1)',
+      dir = how === 'on' ? 1 : -1;
+    if (ghost) {
+      ghost.removeAttribute('data-play');
+      ghost.setAttribute('aria-hidden', 'true');
+      ghost.classList.add('ghost');
+      M.append(ghost);
+      ghost
+        .animate([{ opacity: 1 }, { opacity: 0, transform: `translateX(-${geo.gut + 40}px)` }], {
+          duration: 220,
+          fill: 'forwards',
+          easing: ease,
+        })
+        .finished.catch(() => {});
+      setTimeout(() => ghost.remove(), 240);
+    }
+    $('svg.flow').animate(
+      dir > 0
+        ? layout() === 'phone'
+          ? [{ clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0)' }]
+          : [{ clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0)' }]
+        : [{ opacity: 0 }, { opacity: 1 }],
+      { duration: 340, easing: ease }
+    );
+    M.querySelectorAll('.mrow:not(.ghost),.rep').forEach((e) => {
+      const was = e.classList.contains('mrow') && old.get(e.dataset.play),
+        r = e.getBoundingClientRect(),
+        b = P.getBoundingClientRect();
+      e.animate(
+        was
+          ? [
+              {
+                transform: `translate(${was[0] - (r.left - b.left)}px,${was[1] - (r.top - b.top)}px)`,
+              },
+              { transform: 'none' },
+            ]
+          : [
+              { opacity: 0, transform: `translateX(${dir * 20}px)` },
+              { opacity: 1, transform: 'none' },
+            ],
+        {
+          duration: was ? 340 : 280,
+          easing: ease,
+          delay: e.classList.contains('rep') ? 160 : 0, // after the moves have taken their place
+          fill: 'backwards',
+        }
+      );
+    });
   }
 
-  /* ---- reading ---- */
-  const from = (h) =>
-    h.ni < S.i ? `<small>from ${esc(num(h.ni - 1, S.line[h.ni - 1]))}</small>` : '';
-  function idea(h) {
-    if (!h.nm?.d) return '';
-    const p = h.nm.d.match(/^(.*?[^\d.\s][.!?])\s+(?=[A-Z'"])(.*)$/s);
-    return `<section id="s-overview"><h2>Overview${from(h)}</h2><p class="lead">${esc(p ? p[1] : h.nm.d)}</p>${p ? `<p class="rest">${esc(p[2])}</p>` : ''}</section>`;
+  /* ---- the page beside it ---- */
+  const INDEX = [
+    [
+      'As White',
+      [
+        ['Italian Game', 'e4 e5 Nf3 Nc6 Bc4'],
+        ['Ruy Lopez', 'e4 e5 Nf3 Nc6 Bb5'],
+        ['Queen’s Gambit', 'd4 d5 c4'],
+        ['London System', 'd4 d5 Bf4'],
+      ],
+    ],
+    [
+      'As Black against 1.e4',
+      [
+        ['Sicilian Defense', 'e4 c5'],
+        ['Caro-Kann Defense', 'e4 c6'],
+        ['French Defense', 'e4 e6'],
+        ['Scandinavian Defense', 'e4 d5'],
+      ],
+    ],
+    [
+      'As Black against 1.d4',
+      [
+        ['King’s Indian Defense', 'd4 Nf6 c4 g6 Nc3 Bg7'],
+        ['Nimzo-Indian Defense', 'd4 Nf6 c4 e6 Nc3 Bb4'],
+        ['Slav Defense', 'd4 d5 c4 c6'],
+        ['Queen’s Gambit Declined', 'd4 d5 c4 e6'],
+      ],
+    ],
+  ];
+  const lineText = (L) => L.map((s, j) => (j % 2 ? s : (j >> 1) + 1 + '.' + s)).join(' ');
+  const index = () =>
+    `<div class="rhead"><h1 class="name">Explore openings by playing them</h1><p class="lead">Move a piece, or choose an opening to see it played out.</p></div><div class="rbody" id="s-index">${INDEX.map(
+      ([t, L], i) =>
+        `<section class="ix"><h2>${t}</h2>${L.map(([n, l], j) => `<button data-ix="${i}-${j}"><b>${esc(n)}</b><span>${esc(lineText(l.split(' ')))}</span></button>`).join('')}</section>`
+    ).join('')}</div>`;
+  const SHOW =
+    '<svg class="show" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="1.5"/><path d="M2 2h6v6H2zM8 8h6v6H8z"/></svg>';
+  function plan(parts, id) {
+    const p = [...parts];
+    if (typeof p[0] === 'string') p[0] = p[0].replace(/^both sides:\s*/i, '');
+    if (p[0] === '') p.shift();
+    if (typeof p[0] === 'string') p[0] = p[0].charAt(0).toUpperCase() + p[0].slice(1);
+    const ar = p.flatMap((x) => (typeof x === 'string' ? [] : x.slice(1))),
+      text = p.map((x) => esc(typeof x === 'string' ? x : x[0])).join('');
+    return ar.length
+      ? `<button class="plan" data-pin="${id}" data-ar="${ar.join(' ')}" aria-pressed="false"><span>${text}</span>${SHOW}</button>`
+      : `<p class="plan"><span>${text}</span></p>`;
   }
   function plans(h) {
     const Q = h.nm?.q;
     if (!Q?.length) return '';
     const G = { white: [], black: [], general: [] };
-    Q.forEach((q, i) => G[q[0]].push([q[1], i]));
-    const seg = (s, i, j) => {
-      if (typeof s === 'string') return esc(s);
-      const a = s.slice(1),
-        ok = a.length && h.g.get(a[0].slice(0, 2));
-      return ok
-        ? `<button class="ref" data-r="${i}-${j}" data-ar="${a.join(' ')}" aria-pressed="${ref === i + '-' + j}">${esc(s[0])}</button>`
-        : esc(s[0]);
-    };
-    const cap = (S2) =>
-      typeof S2[0] === 'string' && (S2 = [S2[0].replace(/^both sides:\s*/i, ''), ...S2.slice(1)])[0]
-        ? [S2[0].charAt(0).toUpperCase() + S2[0].slice(1), ...S2.slice(1)]
-        : S2;
-    const col = (k, t, ic) =>
+    Q.forEach((q) => G[q[0]].push(q[1]));
+    if (stillOn(h).length) G[sideOf(S.i).toLowerCase()] = []; // already beside the board
+    const part = (k, t) =>
       G[k].length
-        ? `<div class="side"><h3>${ic ? PCS[ic] : ''}${t}</h3>${G[k]
-            .map(
-              ([s, i]) =>
-                `<p>${cap(s)
-                  .map((x, j) => seg(x, i, j))
-                  .join('')}</p>`
-            )
-            .join('')}</div>`
+        ? `<div class="side"><h2>${t}</h2>${G[k].map((p, i) => plan(p, k + i)).join('')}</div>`
         : '';
-    const c = [col('white', 'White', 'wK'), col('black', 'Black', 'bK')];
-    if (S.flip) c.reverse();
-    const n = c.filter(Boolean).length;
-    return `<section id="s-plans"><h2>Common plans${from(h)}</h2>${Q.some((q) => q[1].some((s) => s[1])) ? `<p class="sub" style="margin:-6px 0 12px">${matchMedia('(hover:hover)').matches ? 'Point at' : 'Tap'} an underlined move to see it on the board.</p>` : ''}<div class="sides${n < 2 ? ' one' : ''}">${c.join('')}</div>${G.general.length ? `<div style="margin-top:22px">${col('general', 'Both sides')}</div>` : ''}</section>`;
+    const c = [part('white', 'White’s plans'), part('black', 'Black’s plans')];
+    // your side first; off the usual path, the side that has to answer
+    const has = h.rec && rows(h.g, h.rec, S.lv, S.i).length;
+    if (has ? S.flip : S.i % 2) c.reverse();
+    return `<section id="s-plans">${c.join('')}${part('general', 'Plans for both sides')}</section>`;
   }
   const len = (s) =>
     s
@@ -677,111 +797,150 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       : '';
   const videos = (h) =>
     h.nm?.v?.length
-      ? `<section id="s-videos"><h2>Videos${from(h)}</h2><div class="vids">${h.nm.v.map((v) => `<a class="video" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${encodeURIComponent(v[0])}"><span class="pic"><svg class="pl" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg><i>${len(v[3])}</i></span><span><b>${esc(v[1])}</b><small>${esc(v[2])}</small></span></a>`).join('')}</div></section>`
+      ? `<section id="s-videos"><h2>Videos</h2>${h.nm.v.map((v) => `<a class="video" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${encodeURIComponent(v[0])}"><img alt="" src="https://i.ytimg.com/vi/${encodeURIComponent(v[0])}/mqdefault.jpg" width="128" height="72"><span><b>${esc(v[1])}</b><small>${esc(v[2])}, ${len(v[3])}</small></span></a>`).join('')}</section>`
       : '';
-  const mini = (f) => {
-    let o = '';
-    f.split(' ')[0]
-      .split('/')
-      .forEach((r, y) => {
-        let x = 0;
-        for (const c of r)
-          if (+c) x += +c;
-          else {
-            const X = S.flip ? 7 - x : x,
-              Y = S.flip ? 7 - y : y;
-            o += `<span class="pc" style="left:${X * 12.5}%;top:${Y * 12.5}%">${PCS[(c < 'a' ? 'w' : 'b') + c.toUpperCase()]}</span>`;
-            x++;
-          }
-      });
-    return `<div class="mini" aria-hidden="true">${o}</div>`;
-  };
+  const big = (n) =>
+    n >= 1e6
+      ? `${(n / 1e6).toFixed(n < 1e7 ? 1 : 0)} million`
+      : (n >= 1e4 ? Math.round(n / 1e3) * 1e3 : n).toLocaleString('en-GB');
+  const many = (n) => (n >= 1e3 ? Math.round(n / 1e3) + 'k' : n + '');
   const studies = (h) =>
     h.nm?.c?.length
-      ? `<section id="s-studies"><h2>Studies${from(h)}</h2><div class="studies">${h.nm.c.map((c) => `<a target="_blank" rel="noopener" href="${esc(c[1])}"><b>${esc(c[0])}</b><small>${esc(c[2])} on Lichess, ${many(c[3])} likes</small></a>`).join('')}</div></section>`
+      ? `<section id="s-studies"><h2>Studies</h2>${h.nm.c.map((c) => `<a class="study" target="_blank" rel="noopener" href="${esc(c[1])}"><b>${esc(c[0])}</b><small>${esc(c[2])} on Lichess, ${many(c[3])} likes</small></a>`).join('')}</section>`
       : '';
   function masters(h) {
     const m = MAS.get(key(h.g.fen()));
     if (!m?.length) return '';
     const N = (n) => esc(n.split(',')[0]);
-    return `<section id="s-who"><h2>Master games</h2>${m.map((g) => `<div class="gm">${N(g[0])} – ${N(g[1])}<span>${g[2] === 'white' ? '1–0' : g[2] === 'black' ? '0–1' : '½–½'}</span><span>${+g[3]}</span></div>`).join('')}</section>`;
+    return `<section id="s-who"><h2>Master games</h2>${m
+      .slice(0, 3)
+      .map(
+        (g) =>
+          `<div class="gm"><span>${N(g[0])} – ${N(g[1])}</span><span>${g[2] === 'white' ? '1–0' : g[2] === 'black' ? '0–1' : '½–½'}</span><span>${+g[3]}</span></div>`
+      )
+      .join('')}</section>`;
   }
+  const pageName = (n) => {
+    const [f, v] = n.split(': '),
+      l = (v || '').split(', ').at(-1);
+    return !l || /\d\.\s?\S/.test(l) || l.length < 6 ? f : l;
+  };
   const full = (h) =>
     h.nm?.f
-      ? `<p style="margin-top:34px"><a class="btn" target="_blank" rel="noopener" href="https://openingbook.xyz/opening/${encodeURIComponent(h.nm.f)}">Open the ${esc(h.nm.n.split(': ').at(-1))} page</a></p>`
+      ? `<p class="full"><a target="_blank" rel="noopener" href="https://openingbook.xyz/opening/${encodeURIComponent(h.nm.f)}">Open the full page for the ${esc(pageName(h.nm.n))}</a></p>`
       : '';
-  const STARTS = [
-    ['Italian Game', 'e4 e5 Nf3 Nc6 Bc4'],
-    ['Sicilian Najdorf', 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6', 1],
-    ['Caro-Kann', 'e4 c6', 1],
-    ['Queen’s Gambit', 'd4 d5 c4'],
-    ['King’s Indian', 'd4 Nf6 c4 g6 Nc3 Bg7', 1],
-    ['Ruy Lopez', 'e4 e5 Nf3 Nc6 Bb5'],
-    ['London System', 'd4 d5 Bf4'],
+  const PARTS = [
+    ['plans', 'Plans'],
+    ['videos', 'Videos'],
+    ['studies', 'Studies'],
   ];
-
-  const quick = (h) => {
-    const R = rows(h.g, h.rec, S.lv, S.i).slice(0, isBig() ? 5 : 4);
-    return R.length
-      ? `<div class="quick"><span>${sideOf(S.i)} plays</span>${R.map((r) => `<button data-play="${esc(r.san)}" data-a="${r.from}${r.to}"><b>${esc(r.san)}</b> ${cell(r.share)}</button>`).join('')}</div>`
-      : '';
-  };
-  function view(h, step) {
-    const has = h.rec && rows(h.g, h.rec, S.lv, S.i).length,
-      me = sideOf(S.i),
-      x = h.rec?.x;
-    const parts = [
-      ['s-overview', 'Overview', idea(h)],
-      ['s-plans', 'Plans', plans(h)],
-      ['s-videos', 'Videos', videos(h)],
-      ['s-studies', 'Studies', studies(h)],
-      ['s-who', 'Master games', masters(h)],
-    ].filter((p) => p[2]);
-    const jump =
-      S.i && parts.length
-        ? `<nav class="jump" aria-label="On this page"><button data-to="s-moves">Moves</button>${parts.map((p) => `<button data-to="${p[0]}">${p[1]}</button>`).join('')}</nav>${lay() === 'scroll' && isBig() ? `<div class="follow">${quick(h)}</div>` : ''}`
-        : '';
+  let shown = '';
+  function drawRead(h) {
+    const el = $('#read'),
+      phone = layout() === 'phone',
+      side = h.rec && rows(h.g, h.rec, S.lv, S.i).length ? S.flip : 'off' + (S.i % 2),
+      now = [
+        h.nm ? h.nm.k : S.i ? 'none' : 'start',
+        side,
+        layout(),
+        phone ? S.tab : '',
+        stillOn(h).length,
+        MAS.has(key(h.g.fen())) ? S.i : '',
+      ].join();
     const past = h.nm && h.ni < S.i;
-    const headg = !S.i
-      ? `<div class="home"><h1 class="name">Explore openings by playing them</h1><p class="say">Move a piece, or start from one of these.</p><div class="starts">${STARTS.slice(
-          0,
-          6
-        )
-          .map((s, i) => {
-            const g = new Chess();
-            s[1].split(' ').forEach((m) => g.move(m));
-            return `<button data-st="${i}">${mini(g.fen())}<b>${s[0]}</b></button>`;
-          })
-          .join('')}</div></div>`
-      : `<h1 class="name">${h.nm ? split(h.nm.n) : esc(num(S.i - 1, S.line[S.i - 1]))}</h1>`;
-    const note =
-      S.i && !isBig()
-        ? `${result(h)}<p class="say">${meaning(h)}${past ? ` Named up to ${esc(num(h.ni - 1, S.line[h.ni - 1]))}.` : ''}</p>`
-        : '';
-    const tabs = lay() === 'tabs' && S.i,
-      on = tabs ? (parts.some((p) => p[0] === S.tab) ? S.tab : 's-moves') : '';
-    if (tabs && on !== 's-moves')
-      return headg + jump + quick(h) + parts.find((p) => p[0] === on)[2] + full(h);
-    return (
-      headg +
-      jump +
-      `<div id="s-moves">${note}${has ? `<div class="th${innerWidth < 960 && !S.cmp ? ' phonehide' : ''}"><h2>${S.i ? `${me}’s next move` : 'How games begin'}</h2>${S.cmp || innerWidth < 960 ? '' : level()}</div>${S.cmp ? compare(h) : innerWidth >= 960 ? verdict(h) + map(h, step) : map(h, step) + verdict(h)}<div class="th" style="margin-top:4px"><button class="link" id="compare" aria-pressed="${S.cmp}">${S.cmp ? 'Back to the map' : 'Compare levels'}</button></div>` : stop(h)}${x && has ? '<p class="sub">Prototype note: figures here come from a small 2021 sample.</p>' : ''}</div>` +
-      (tabs ? '' : parts.map((p) => p[2]).join('')) +
-      full(h)
-    );
+    if (now !== shown) {
+      const B = { plans: plans(h), videos: videos(h), studies: studies(h) };
+      const tab = phone && S.i ? (S.tab === 'moves' || B[S.tab] ? S.tab : 'moves') : '';
+      const nav = S.i
+        ? `<nav class="jump" aria-label="${phone ? 'Parts of the page' : 'On this page'}">${layout() === 'side' ? '' : '<button data-to="moves">Moves</button>'}${PARTS.map(([k, t]) => `<button data-to="${k}"${B[k] ? '' : ' disabled'}>${t}</button>`).join('')}</nav>`
+        : phone
+          ? `<nav class="jump"><button data-to="moves">Moves</button><button data-to="index">Openings</button></nav>`
+          : '';
+      const headg = `<div class="rhead"><h1 class="name">${h.nm ? split(h.nm.n) : S.i ? num0(S.i - 1) : ''}</h1><p class="past"></p>${h.nm?.d ? `<p class="lead">${esc(h.nm.d)}</p>` : ''}</div>`;
+      const at = scroller().scrollTop,
+        spot = !phone && spy(),
+        spotTop = spot && spot !== 'moves' ? $('#s-' + spot)?.getBoundingClientRect().top : null;
+      if (!S.i) el.innerHTML = nav + index();
+      else if (phone) {
+        el.innerHTML =
+          nav +
+          (tab === 'moves'
+            ? ''
+            : tab === 'plans'
+              ? headg + `<div class="rbody">${B.plans}${masters(h)}${full(h)}</div>`
+              : `<div class="rbody">${B[tab]}${full(h)}</div>`);
+      } else
+        el.innerHTML =
+          headg +
+          nav +
+          `<div class="rbody">${B.plans}${B.videos}${B.studies}${masters(h)}${full(h)}</div>`;
+      el.querySelectorAll('.video img').forEach((i) => (i.onerror = () => i.remove()));
+      const same = spotTop != null && $('#s-' + spot);
+      scroller().scrollTop = same ? at + same.getBoundingClientRect().top - spotTop : 0;
+      if (shown && !still())
+        el.querySelectorAll('.rhead,.rbody').forEach((e) =>
+          e.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 })
+        );
+      shown = now;
+    }
+    const p = $('.past');
+    if (p)
+      p.innerHTML = past ? `From <b>${num0(h.ni - 1)}</b>, the last move here with a name.` : '';
+    $$('.plan[data-ar]').forEach((b) => b.classList.toggle('mute', !arrowsOf(b).length));
+    $('#moves-part').hidden = phone && S.tab !== 'moves';
+    if ($('#moves-part').hidden) $('#moves-part').innerHTML = '';
+  }
+  // a plan's arrows, without any whose piece has since moved
+  function arrowsOf(b) {
+    const g = game(S.i),
+      ends = new Set(),
+      side = new Map(),
+      out = [];
+    for (const a of b.dataset.ar.split(' ')) {
+      const from = a.slice(0, 2),
+        to = a.slice(2);
+      if (!g.get(from) && !ends.has(from)) continue;
+      ends.add(to);
+      side.set(to, g.get(from)?.color || side.get(from));
+      out.push({
+        from,
+        to,
+        dim:
+          /white|black/.test(b.dataset.pin) &&
+          !b.dataset.pin.includes(side.get(to) === 'w' ? 'white' : 'black'),
+      });
+    }
+    return out;
+  }
+  // phone: the board follows the plan you are reading
+  function follow() {
+    if (layout() !== 'phone' || S.tab !== 'plans' || !S.i || S.pr) return;
+    const P = $('#panel').getBoundingClientRect(),
+      L = $$('.plan[data-ar]:not(.mute)'),
+      eye = P.top + 40 + (P.height - 40) * 0.5;
+    let b = pin && L.find((e) => e.dataset.pin === pin);
+    b ||= L.filter(
+      (e) => e.getBoundingClientRect().top < eye && e.getBoundingClientRect().bottom > P.top + 44
+    ).at(-1);
+    if (!b && $('#panel').scrollTop < 30) b = L[0];
+    lit(b);
+  }
+  function lit(b) {
+    $$('.plan.lit').forEach((e) => e !== b && e.classList.remove('lit'));
+    b?.classList.add('lit');
+    S.arrow = b ? arrowsOf(b) : null;
+    arrow();
   }
 
   /* ---- practice ---- */
   const runs = {};
   function practise() {
-    if (!S.flip && !S.asked) {
+    // practise the side that named the opening, unless the board is already turned
+    if (S.wasFlip == null) {
       const h = here();
-      if (h.nm && h.ni % 2 === 0) {
-        S.flip = true;
-        S.back = true;
-      }
+      S.wasFlip = S.flip;
+      if (h.nm && h.ni % 2 === 0) S.flip = true;
     }
-    S.asked = true;
     const side = S.flip ? 1 : 0;
     if (S.i < 1 + side) return;
     S.pr = {
@@ -835,7 +994,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         const w = new Chess(p.g.fen()).move(want);
         S.arrow = { from: w.from, to: w.to };
         p.msg = `It was ${num(p.at, want)}. Play it to carry on.`;
-      } else p.msg = `${m.san} leaves this line. Try another.`;
+      } else p.msg = `${num(p.at, m.san)} leaves this line. Try another.`;
       draw();
     }
   }
@@ -853,86 +1012,132 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       mine = p.line.map((_, i) => i).filter((i) => i % 2 === p.side),
       miss = mine.filter((i) => p.marks[i] === 'miss'),
       n = miss.length;
-    const bars = `<div class="steps" aria-hidden="true">${mine.map((i) => `<i class="${p.marks[i] || ''}"></i>`).join('')}</div>`;
     if (p.done)
-      return `<h1 class="pname">${p.clean ? 'You remembered it all' : `${n === 1 ? 'One move' : n + ' moves'} to go over`}</h1>${bars}<p>${p.clean ? (p.runs > 1 ? `${p.runs} clean runs in a row.` : 'Play it again to make it stick.') : `You missed ${miss.map((i) => esc(num(i, p.line[i]))).join(', ')}.`}</p><div class="act"><button class="btn go" id="out">Back to exploring</button><button class="btn" id="again">Go again</button></div>`;
-    return `<h1 class="pname">Play it from memory</h1>${bars}<p>${p.msg ? esc(p.msg) : busy ? '&nbsp;' : p.at <= p.side ? `Play ${sideOf(p.side)}’s moves from memory. ${sideOf(p.side + 1)} replies for you.` : `What does ${sideOf(p.side)} play now?`}</p><div class="act"><button class="btn" id="out">Stop</button><button class="btn" id="swap">Play the other side</button></div>`;
+      return `<div class="prac"><h1 class="name">${p.clean ? 'That’s the line' : `${n === 1 ? 'One move' : n + ' moves'} to go over`}</h1><p>${p.clean ? (p.runs > 1 ? `${p.runs} clean runs in a row.` : 'No mistakes.') : `You missed ${miss.map((i) => esc(num(i, p.line[i]))).join(', ')}.`}</p><div class="act"><button class="btn go" id="out">Back to exploring</button><button class="btn" id="again">Go again</button></div></div>`;
+    return `<div class="prac"><h1 class="name">Play ${sideOf(p.side)}’s moves from memory</h1><p>${p.msg ? esc(p.msg) : p.at <= p.side ? `${sideOf(p.side + 1)} replies for you.` : `${(p.at >> 1) + 1}${p.side ? '...' : '.'} What does ${sideOf(p.side)} play?`}</p><div class="act"><button class="btn" id="out">Stop</button><button class="btn" id="swap">Play ${sideOf(p.side + 1)} instead</button></div></div>`;
   }
 
   /* ---- draw ---- */
   function strip() {
     const pr = S.pr,
       line = pr ? pr.line.slice(0, pr.at) : S.line,
-      cur = pr ? pr.at : S.i;
-    $('#moves').innerHTML = line.length
-      ? line
+      cur = pr ? pr.at : S.i,
+      M = $('#moves');
+    M.innerHTML = line.length
+      ? (pr ? '' : `<button data-go="0"${cur ? '' : ' aria-current="step"'}>Start</button>`) +
+        line
           .map(
             (s, i) =>
               (i % 2 ? '' : `<span>${(i >> 1) + 1}.</span>`) +
-              `<button data-go="${i + 1}"${i + 1 === cur ? ' aria-current="step"' : ''}>${esc(s)}</button>`
+              `<button data-go="${i + 1}"${pr?.marks[i] === 'miss' ? ' class="miss"' : ''}${i + 1 === cur ? ' aria-current="step"' : ''}>${esc(s)}</button>`
           )
           .join('')
-      : `<span style="padding:0">${pr ? '' : 'White to move'}</span>`;
-    const c = $('#moves [aria-current]');
-    if (c)
-      $('#moves').scrollLeft = c.offsetLeft - $('#moves').clientWidth / 2 - $('#moves').offsetLeft;
-    $('#practise').hidden = !!pr || S.i < 2;
+      : `<span class="turn">${pr ? '' : 'White to move'}</span>`;
+    $('#practise').hidden = !!pr || S.i < 4 || !recAt(S.i); // nothing to learn from a line nobody plays
+    const c = M.querySelector('[aria-current]');
+    if (c) M.scrollLeft = c.offsetLeft + c.offsetWidth / 2 - M.clientWidth / 2;
+    M.classList.toggle('cut', M.scrollLeft > 4);
     $('#back').disabled = !!pr || !S.i;
-    $('#start').disabled = !!pr || !S.i;
     $('#fwd').disabled = !!pr || S.i >= S.line.length;
     $('#flip').disabled = !!pr;
   }
   const spy = () => {
-    if (lay() === 'tabs') return S.i && $('#' + S.tab) ? S.tab : 's-moves';
-    const P = $('#panel'),
-      t = P.getBoundingClientRect().top + (isBig() ? 120 : 70);
-    if (S.at && $('#' + S.at)) return S.at;
-    let at = 's-moves';
-    for (const s of $$('#panel section[id]')) if (s.getBoundingClientRect().top <= t) at = s.id;
+    if (layout() === 'phone') return S.tab;
+    if (S.at && $('#s-' + S.at)) return S.at;
+    const P = scroller(),
+      t = P.getBoundingClientRect().top + 110;
+    let at = layout() === 'side' ? '' : 'moves';
+    for (const [k] of PARTS) {
+      const s = $('#s-' + k);
+      if (s && s.getBoundingClientRect().top <= t) at = k;
+    }
     if (P.scrollTop > 40 && P.scrollTop + P.clientHeight >= P.scrollHeight - 4)
-      at = $$('#panel section[id]').at(-1)?.id || at;
+      at = PARTS.filter(([k]) => $('#s-' + k)).at(-1)?.[0] || at;
     return at;
   };
+  let lastTop = 0,
+    settled = 0;
   const mark = () => {
-    const a = spy();
+    const a = spy() || (layout() === 'side' ? 'plans' : 'moves');
     $$('.jump button').forEach((b) =>
       b.dataset.to === a
         ? b.setAttribute('aria-current', 'true')
         : b.removeAttribute('aria-current')
     );
-    const f = $('.follow'),
-      m = $('.map') || $('.cmp');
-    if (f)
-      f.classList.toggle(
-        'on',
-        !!m && m.getBoundingClientRect().bottom < $('#panel').getBoundingClientRect().top + 110
-      );
+    // a phone gives the menu's space to whatever you are reading
+    const t = $('#panel').scrollTop;
+    if (layout() !== 'phone') $('#app').classList.remove('deep');
+    else if (t <= 30) $('#app').classList.remove('deep');
+    else if (Math.abs(t - lastTop) > 6 && performance.now() > settled) {
+      const deep = t > lastTop;
+      // hiding the menu makes the page taller, which can itself scroll it: don't answer that
+      if (deep !== $('#app').classList.contains('deep')) settled = performance.now() + 300;
+      $('#app').classList.toggle('deep', deep);
+    }
+    lastTop = t;
+    follow();
   };
   function draw(mv, how) {
+    const h = here(),
+      tap = how === 'on' ? S.line[S.i - 1] : null;
+    const reading =
+      layout() === 'phone' &&
+      S.tab === 'plans' &&
+      $('#s-plans')?.getBoundingClientRect().top < $('#panel').getBoundingClientRect().top + 90;
+    quiet = true;
     board(mv);
-    const P = $('#panel'),
-      h = here(),
-      was = how === 'step' ? spy() : null,
-      wasTop =
-        was && was !== 's-moves' ? document.getElementById(was).getBoundingClientRect().top : 0;
-    P.innerHTML = S.pr ? vPractise() : view(h, how === 'step');
-    if (how === 'step' && lay() === 'tabs') P.scrollTop = 0;
-    else if (how === 'step') {
-      const s = was !== 's-moves' && document.getElementById(was);
-      P.scrollTop = s ? P.scrollTop + s.getBoundingClientRect().top - wasTop : 0;
+    document.body.dataset.lay = layout();
+    document.body.classList.toggle('practising', !!S.pr);
+    if (S.pr) {
+      shown = '';
+      $('#read').innerHTML = '';
+      $('#moves-part').hidden = false;
+      $('#moves-part').innerHTML = vPractise();
+    } else {
+      if (S.i && S.tab === 'index') S.tab = 'moves';
+      drawRead(h);
+      if (!$('#moves-part').hidden) drawMoves(h, how, tap);
+      if (layout() === 'phone' && how && how !== 'level') {
+        const plans = reading && $('#s-plans');
+        $('#panel').scrollTop = plans ? plans.offsetTop - 50 : 0;
+      }
     }
-    $('#now').innerHTML =
-      S.i && isBig() && !S.pr
-        ? `${result(h)}<p class="say">${meaning(h)}${h.nm && h.ni < S.i ? ` Named up to ${esc(num(h.ni - 1, S.line[h.ni - 1]))}.` : ''}</p>`
-        : '';
-    $('#crumb').innerHTML = h.nm
-      ? split(h.nm.n)
-      : S.i
-        ? esc(num(S.i - 1, S.line[S.i - 1]))
-        : 'Explore';
-    if (!S.pr) flow(how === 'level' ? last : null);
+    result(h);
+    $('#crumb').innerHTML = h.nm ? split(h.nm.n) : S.i ? num0(S.i - 1) : 'Explore';
     strip();
+    if (pin && !S.pr) {
+      const b = $(`.plan[data-pin="${pin}"]`);
+      b?.setAttribute('aria-pressed', 'true');
+      if (!b) pin = null;
+      lit(b);
+    }
     mark();
+    address();
+  }
+  // refresh, or send the address to someone, and the position is still there
+  function address() {
+    if (S.pr) return;
+    const p = [];
+    if (S.lay === 'column') p.push('layout=column');
+    if (S.i) p.push('line=' + S.line.slice(0, S.i).map(encodeURIComponent).join('_'));
+    if (S.flip) p.push('side=black');
+    try {
+      history.replaceState(null, '', p.length ? '#' + p.join('&') : location.pathname);
+    } catch {
+      // a sandboxed page may not change its address
+    }
+  }
+  function fromAddress() {
+    const p = new URLSearchParams(location.hash.slice(1)),
+      g = new Chess();
+    if (p.get('layout') === 'column') S.lay = 'column';
+    S.flip = p.get('side') === 'black';
+    try {
+      for (const m of (p.get('line') || '').split('_').filter(Boolean)) S.line.push(g.move(m).san);
+    } catch {
+      // stop at the first move that isn't one
+    }
+    S.i = S.line.length;
   }
   const light = (k) =>
     $$('svg.flow path').forEach((p) =>
@@ -945,38 +1150,39 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     if (busy && b.id !== 'out') return;
     if (d.play) play([d.play]);
     else if (d.path) play(d.path.split(' '));
-    else if (d.st) jumpTo(STARTS[d.st][1].split(' '));
-    else if (d.hit) {
+    else if (d.ix) {
+      const [i, j] = d.ix.split('-');
+      jumpTo(INDEX[i][1][j][1].split(' '), i > 0);
+    } else if (d.hit) {
       const n = NAMES[d.hit];
       $('#q').value = '';
       hits();
       $('.find').classList.remove('open');
       jumpTo(n.line);
-    } else if (d.to && lay() === 'tabs') {
-      S.tab = d.to;
-      clear();
-      draw();
-      $('#panel').scrollTop = 0;
+    } else if (d.to) {
+      if (layout() === 'phone') {
+        S.tab = d.to;
+        clear();
+        draw();
+        $('#panel').scrollTop = 0;
+        $('#app').classList.remove('deep');
+      } else {
+        S.at = d.to;
+        if (d.to === 'moves') scroller().scrollTo({ top: 0 });
+        else
+          $('#s-' + d.to)?.scrollIntoView({
+            block: 'start',
+            behavior: still() ? 'auto' : 'smooth',
+          });
+        mark();
+      }
+    } else if (d.pin) {
+      pin = pin === d.pin ? null : d.pin;
+      $$('.plan[data-pin]').forEach((r) => r.setAttribute('aria-pressed', r.dataset.pin === pin));
+      lit(pin ? b : null);
     } else if (d.lay) {
       S.lay = d.lay;
-      S.tab = 's-moves';
-      draw();
-      $('#panel').scrollTop = 0;
-      opts();
-    } else if (d.to) {
-      S.at = d.to;
-      const s = document.getElementById(d.to);
-      d.to === 's-moves'
-        ? $('#panel').scrollTo({ top: 0, behavior: 'auto' })
-        : s?.scrollIntoView({ behavior: 'auto', block: 'start' });
-    } else if (d.ar) {
-      const on = ref !== d.r;
-      ref = on ? d.r : null;
-      S.arrow = on ? d.ar.split(' ').map((a) => ({ from: a.slice(0, 2), to: a.slice(2) })) : null;
-      arrow();
-      $$('.ref').forEach((r) => r.setAttribute('aria-pressed', r.dataset.r === ref));
-    } else if (d.cols) {
-      S.cols = d.cols;
+      shown = '';
       draw();
       opts();
     } else if (d.sort) {
@@ -994,11 +1200,6 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         case 'fwd':
           go(S.i + 1);
           break;
-        case 'start':
-          S.tab = 's-moves';
-          S.at = null;
-          go(0);
-          break;
         case 'flip':
           S.flip = !S.flip;
           S.sel = null;
@@ -1006,10 +1207,6 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
           break;
         case 'all':
           S.all = true;
-          draw();
-          break;
-        case 'compare':
-          S.cmp = !S.cmp;
           draw();
           break;
         case 'practise':
@@ -1024,11 +1221,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         case 'out':
           S.pr = null;
           busy = false;
-          S.asked = false;
-          if (S.back) {
-            S.flip = false;
-            S.back = false;
-          }
+          S.flip = S.wasFlip;
+          S.wasFlip = null;
           clear();
           draw();
           break;
@@ -1041,49 +1235,31 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       }
   });
   document.addEventListener('change', (e) => {
-    if (e.target.id === 'lv') {
-      S.lv = +e.target.value;
-      draw(null, 'level');
-      $('#lv')?.focus();
-    }
+    if (e.target.id !== 'lv') return;
+    S.cmp = e.target.value === 'cmp';
+    if (!S.cmp) S.lv = +e.target.value;
+    draw(null, 'level');
+    $('#lv')?.focus();
   });
-  // the prototype's own switches, not part of the design
+  // the prototype's own switch, not part of the design
   function opts(show) {
     const o = $('#opts');
     if (show !== undefined) {
       o.hidden = !show;
       $('#vers').setAttribute('aria-expanded', show);
     }
-    const seg = (k, L, v) =>
-      `<span class="seg">${L.map(([a, t]) => `<button data-${k}="${a}" aria-pressed="${v === a}">${t}</button>`).join('')}</span>`;
-    o.innerHTML = `<p>Map</p>${
-      isBig()
-        ? seg(
-            'cols',
-            [
-              ['one', 'Next move'],
-              ['focus', 'Its replies'],
-              ['two', 'All replies'],
-            ],
-            mode()
-          )
-        : seg(
-            'cols',
-            [
-              ['one', 'Next move'],
-              ['two', 'With replies'],
-            ],
-            mode() === 'one' ? 'one' : 'two'
-          )
-    }<p>Page</p>${seg(
-      'lay',
-      [
-        ['scroll', 'One column'],
-        ['tabs', 'Tabs'],
-      ],
-      lay()
-    )}`;
-    history.replaceState(null, '', '#map=' + mode() + '&page=' + lay());
+    o.innerHTML = `${
+      isWide()
+        ? `<p>Layout</p><span class="seg">${[
+            ['side', 'Side by side'],
+            ['column', 'One column'],
+          ]
+            .map(
+              ([a, t]) => `<button data-lay="${a}" aria-pressed="${layout() === a}">${t}</button>`
+            )
+            .join('')}</span>`
+        : ''
+    }<p>Text</p><span class="about">32 well-known positions have new sample writing. The rest is today’s text with the filler cut.</span>`;
   }
   function hits() {
     const q = $('#q').value.trim().toLowerCase().replace(/[’']/g, ''),
@@ -1103,7 +1279,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       L.slice(0, 6)
         .map(
           (i) =>
-            `<button data-hit="${i}">${esc(NAMES[i].n)}<small>${esc(NAMES[i].line.map((s, j) => (j % 2 ? '' : (j >> 1) + 1 + '.') + s).join(' '))}</small></button>`
+            `<button data-hit="${i}">${esc(NAMES[i].n)}<small>${esc(lineText(NAMES[i].line))}</small></button>`
         )
         .join('') || '<p>No opening by that name here.</p>';
     H.hidden = false;
@@ -1116,52 +1292,54 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     }
     if (!e.target.closest('.vers') && !$('#opts').hidden) opts(false);
   });
-  $('#panel').addEventListener('scroll', mark, { passive: true });
-  for (const t of ['wheel', 'touchmove'])
-    $('#panel').addEventListener(
-      t,
-      () => {
-        S.at = null;
-      },
-      { passive: true }
-    );
-  let aim,
-    px = 0,
-    py = 0;
+  for (const id of ['#panel', '#read']) {
+    $(id).addEventListener('scroll', mark, { passive: true });
+    for (const t of ['wheel', 'touchmove'])
+      $(id).addEventListener(t, () => (S.at = null), { passive: true });
+  }
   if (matchMedia('(hover:hover)').matches) {
+    // A page that changes under a resting pointer has not been pointed at. Wait for it to move.
+    let aim,
+      x0 = null,
+      y0 = 0,
+      px = 0,
+      py = 0;
+    const over = (el, dx = 0, dy = 1) => {
+      if (S.pr) return;
+      const row = el.closest('.mrow[data-play]'),
+        plan = el.closest('.plan[data-ar]'),
+        a = el.closest('[data-a]');
+      clearTimeout(aim);
+      // moving right, towards the replies, should not open the rows you cross
+      if (row) aim = setTimeout(() => point(row.dataset.play), dx > 2 && dx > dy * 0.5 ? 320 : 90);
+      light(el.closest('button[data-f]')?.dataset.f);
+      if (plan) lit(plan);
+      else if (a) {
+        lit(null);
+        S.arrow = { from: a.dataset.a.slice(0, 2), to: a.dataset.a.slice(2) };
+        arrow();
+      } else lit(pin ? $(`.plan[data-pin="${pin}"]`) : null);
+    };
+    $('#panel').addEventListener('pointermove', (e) => {
+      if (quiet) {
+        x0 ??= e.clientX + (y0 = e.clientY) * 0;
+        if (Math.hypot(e.clientX - x0, e.clientY - y0) < 5) return;
+        quiet = false;
+        x0 = null;
+        over(e.target);
+      }
+    });
     $('#panel').addEventListener('pointerover', (e) => {
-      const b = e.target.closest('.mrow[data-play]');
       const dx = e.clientX - px,
         dy = Math.abs(e.clientY - py);
       px = e.clientX;
       py = e.clientY;
-      clearTimeout(aim);
-      if (b) aim = setTimeout(() => point(b.dataset.play), dx > 2 && dx > dy * 0.5 ? 320 : 90);
-    });
-    $('#panel').addEventListener('pointermove', (e) => {
-      if (Math.abs(e.clientX - px) + Math.abs(e.clientY - py) > 24) {
-        px = e.clientX;
-        py = e.clientY;
-      }
-    });
-    $('#panel').addEventListener('pointerover', (e) => {
-      if (S.pr) return;
-      const r = e.target.closest('[data-ar]'),
-        a = e.target.closest('[data-a]'),
-        f = e.target.closest('button[data-f]');
-      light(f?.dataset.f);
-      if (r)
-        S.arrow = r.dataset.ar.split(' ').map((a) => ({ from: a.slice(0, 2), to: a.slice(2) }));
-      else if (a) S.arrow = { from: a.dataset.a.slice(0, 2), to: a.dataset.a.slice(2) };
-      else if (!ref) S.arrow = null;
-      arrow();
+      if (!quiet) over(e.target, dx, dy);
     });
     $('#panel').addEventListener('pointerleave', () => {
+      clearTimeout(aim);
       light();
-      if (!S.pr && !ref) {
-        S.arrow = null;
-        arrow();
-      }
+      if (!S.pr) lit(pin ? $(`.plan[data-pin="${pin}"]`) : null);
     });
   }
   document.addEventListener('keydown', (e) => {
@@ -1174,8 +1352,11 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     if (e.key === 'ArrowRight') go(S.i + 1);
   });
   $('#panel').addEventListener('focusin', (e) => {
-    const b = e.target.closest('.mrow[data-play]');
-    if (b && b.matches(':focus-visible')) point(b.dataset.play);
+    if (!e.target.matches(':focus-visible')) return;
+    const b = e.target.closest('.mrow[data-play]'),
+      p = e.target.closest('.plan[data-ar]');
+    if (b) point(b.dataset.play);
+    if (p) lit(p);
   });
   let rz;
   addEventListener('resize', () => {
@@ -1203,13 +1384,13 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       }
       for (const p of b) PCS[p.k] = p.v;
       for (const m of c) MAS.set(m.k, m.g);
-      const q = new URLSearchParams(location.hash.slice(1));
-      if (['one', 'focus', 'two'].includes(q.get('map'))) S.cols = q.get('map');
-      if (['tabs', 'scroll'].includes(q.get('page'))) S.lay = q.get('page');
+      fromAddress();
+      $('#load')?.remove();
       window.explorer = {
         S,
         NAMES,
         draw,
+        layout,
         jump: (n) => {
           S.line = n.line.slice();
           S.i = S.line.length;
@@ -1220,7 +1401,10 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       };
       draw();
     })
-    .catch(() => {
-      $('#load').textContent = "The board didn't load. Refresh to try again.";
+    .catch((e) => {
+      console.error(e);
+      $('#moves-part').innerHTML =
+        '<p class="load">The board didn\'t load. Refresh to try again.</p>';
+      $('#load')?.remove();
     });
 }

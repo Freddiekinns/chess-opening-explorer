@@ -1,38 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Move explorer prototype</title>
-<meta name="claude:search" content="Clickable prototype of a chess opening explorer. Play moves on a board and see where games go next as a branching map, with how often each move is played and how often it wins, plans drawn on the board, videos, and practice from memory. Dark, warm, book-like.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="app.css">
-</head>
-<body>
-<div id="app">
-<header>
-<a class="brand" href="https://openingbook.xyz" target="_blank" rel="noopener" aria-label="Opening Book"><svg viewBox="0 0 256 256" aria-hidden="true"><g transform="translate(0 -12)"><path fill="#e85d04" d="M141 84.16A27 27 0 1 0 115 84.16L115 90.16 97 90.16Q91 90.16 91 96.16 91 102.16 97 102.16L107 102.16C107 134.56 94.85 155.62 82.21 174.09Q78 180.16 85.55 182.7C108.05 188.71 147.95 188.71 170.45 182.7Q178 180.16 173.79 174.09C161.15 155.62 149 134.56 149 102.16L159 102.16Q165 102.16 165 96.16 165 90.16 159 90.16L141 90.16Z"/><path fill="#d4cfc7" d="M122 206C96 190 58 184 24 189.4Q20 190.4 20 194L20 220Q20 224.4 24 223.8C58 218 96 224 122 240ZM134 206C160 190 198 184 232 189.4Q236 190.4 236 194L236 220Q236 224.4 232 223.8C198 218 160 224 134 240Z"/></g></svg><span>Opening Book</span></a>
-<div id="crumb" aria-hidden="true"></div>
-<nav class="topnav"><a target="_blank" rel="noopener" href="https://openingbook.xyz">Discover</a><b aria-current="page">Explore</b><a target="_blank" rel="noopener" href="https://openingbook.xyz/analyse">Analyse</a></nav>
-<div class="vers"><button id="vers" aria-expanded="false">Versions</button><div id="opts" hidden></div></div>
-<div class="find"><button id="findbtn" aria-label="Find an opening"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button><input id="q" type="text" autocomplete="off" placeholder="Find an opening" aria-label="Find an opening"><div id="hits" hidden></div></div>
-</header>
-<main>
-<div class="top">
-<div class="boardrow"><div id="board" aria-label="Chess board"></div>
-<div class="rail">
-<button id="back" aria-label="Back one move"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-<button id="fwd" aria-label="Forward one move"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-<button id="start" aria-label="Back to the start"><svg viewBox="0 0 24 24"><path d="M18 5l-7 7 7 7M6 5v14"/></svg></button>
-<button id="flip" aria-label="Turn the board round"><svg viewBox="0 0 24 24"><path d="M8 20V4M8 4L4 8M8 4l4 4M16 4v16M16 20l-4-4M16 20l4-4"/></svg></button>
-</div></div>
-<div class="strip"><div id="moves"></div><button id="practise" hidden><svg viewBox="0 0 24 24"><path d="M7 5l11 7-11 7z"/></svg>Practice</button></div>
-<div id="now"></div>
-</div>
-<div id="panel"><p class="load" id="load">Setting up the board…</p></div>
-</main>
-<nav class="tabsbar" aria-label="Site"><a target="_blank" rel="noopener" href="https://openingbook.xyz">Discover</a><b aria-current="page">Explore</b><a target="_blank" rel="noopener" href="https://openingbook.xyz/repertoire">Repertoire</a><a target="_blank" rel="noopener" href="https://openingbook.xyz/analyse">Analyse</a></nav>
-</div>
-<script type="module" src="app.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Move explorer prototype</title>
+    <meta
+      name="claude:search"
+      content="Clickable prototype of a chess opening explorer. Play moves on a board and see where games go next as a branching map, with how often each move is played and how often it wins, plans drawn on the board, videos, and practice from memory. Dark, warm, book-like."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=DM+Sans:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <a
+          class="brand"
+          href="https://openingbook.xyz"
+          target="_blank"
+          rel="noopener"
+          aria-label="Opening Book"
+          ><svg viewBox="0 0 256 256" aria-hidden="true">
+            <g transform="translate(0 -12)">
+              <path
+                fill="#e85d04"
+                d="M141 84.16A27 27 0 1 0 115 84.16L115 90.16 97 90.16Q91 90.16 91 96.16 91 102.16 97 102.16L107 102.16C107 134.56 94.85 155.62 82.21 174.09Q78 180.16 85.55 182.7C108.05 188.71 147.95 188.71 170.45 182.7Q178 180.16 173.79 174.09C161.15 155.62 149 134.56 149 102.16L159 102.16Q165 102.16 165 96.16 165 90.16 159 90.16L141 90.16Z"
+              />
+              <path
+                fill="#d4cfc7"
+                d="M122 206C96 190 58 184 24 189.4Q20 190.4 20 194L20 220Q20 224.4 24 223.8C58 218 96 224 122 240ZM134 206C160 190 198 184 232 189.4Q236 190.4 236 194L236 220Q236 224.4 232 223.8C198 218 160 224 134 240Z"
+              />
+            </g></svg
+          ><span>Opening Book</span></a
+        >
+        <div id="crumb" aria-hidden="true"></div>
+        <nav class="topnav">
+          <a target="_blank" rel="noopener" href="https://openingbook.xyz">Discover</a
+          ><b aria-current="page">Explore</b
+          ><a target="_blank" rel="noopener" href="https://openingbook.xyz/analyse">Analyse</a>
+        </nav>
+        <div class="vers">
+          <button id="vers" aria-expanded="false">Prototype</button>
+          <div id="opts" hidden></div>
+        </div>
+        <div class="find">
+          <button id="findbtn" aria-label="Find an opening">
+            <svg viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M16.5 16.5L21 21" />
+            </svg></button
+          ><input
+            id="q"
+            type="text"
+            autocomplete="off"
+            placeholder="Find an opening"
+            aria-label="Find an opening"
+          />
+          <div id="hits" hidden></div>
+        </div>
+      </header>
+      <main>
+        <div class="top">
+          <div id="board" aria-label="Chess board"></div>
+          <div class="ctl">
+            <button id="flip" aria-label="Turn the board round">
+              <svg viewBox="0 0 24 24">
+                <path d="M8 20V4M8 4L4 8M8 4l4 4M16 4v16M16 20l-4-4M16 20l4-4" />
+              </svg>
+            </button>
+            <button id="back" aria-label="Back one move">
+              <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg>
+            </button>
+            <button id="fwd" aria-label="Forward one move">
+              <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+          <div class="strip">
+            <div id="moves"></div>
+            <button id="practise" hidden>Practice</button>
+          </div>
+          <div id="now">
+            <div id="res" class="res off" role="img"></div>
+            <p id="note"></p>
+          </div>
+        </div>
+        <div id="panel">
+          <p class="load" id="load">Setting up the board…</p>
+          <div id="moves-part"></div>
+          <div id="read"></div>
+        </div>
+      </main>
+      <nav class="tabsbar" aria-label="Site">
+        <a target="_blank" rel="noopener" href="https://openingbook.xyz">Discover</a
+        ><b aria-current="page">Explore</b
+        ><a target="_blank" rel="noopener" href="https://openingbook.xyz/repertoire">Repertoire</a
+        ><a target="_blank" rel="noopener" href="https://openingbook.xyz/analyse">Analyse</a>
+      </nav>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
 </html>

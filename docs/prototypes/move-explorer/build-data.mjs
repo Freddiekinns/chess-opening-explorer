@@ -68,6 +68,40 @@ function planParts(fen, plan) {
   return [parsed.side || classifyPlan(plan).side, parts];
 }
 
+/**
+ * Sample copy in the voice proposed for the page, written from the researched
+ * notes in tools/data/style-briefs/. Everything else keeps the site's own text
+ * with the filler cut by rule, so the two can be compared.
+ */
+const samples = new Map(
+  JSON.parse(fs.readFileSync(path.join(here, 'copy-samples.json'), 'utf8')).map((sample) => {
+    const game = new Chess();
+    sample.line.split(' ').forEach((san) => game.move(san));
+    return [key(game.fen()), sample];
+  })
+);
+const FILLER =
+  /\b(perfect|ideal|suitable|excellent|great|good|best suited|appeals?|suits?)\b[^.]*\b(for|to|choice)\b|\bone of the (most|oldest|many)|highly respected|renowned|ultimate weapon|testament|gateway|thrive|embrace/i;
+const BRITISH = [
+  [/\bcenter(s|ed)?\b/g, 'centre$1'],
+  [/\bCenter\b/g, 'Centre'],
+  [
+    /\b(neutrali|reali|capitali|minimi|maximi|mobili|utili|characteri|recogni|stabili|emphasi|organi|analy)z/g,
+    '$1s',
+  ],
+  [/\bmaneuver/g, 'manoeuvre'],
+  [/manoeuvreing/g, 'manoeuvring'],
+  [/\b(fav|behavi|col|end[e]av)or/g, '$1our'],
+  [/\bdefense\b/g, 'defence'],
+];
+const british = (text) => BRITISH.reduce((t, [from, to]) => t.replace(from, to), text);
+/** At most two sentences, leaving out the ones that say nothing about the moves. */
+function trim(text) {
+  const all = text.match(/.*?[^\d.\s][.!?](?=\s+[A-Z'"]|$)/gs)?.map((s) => s.trim()) || [];
+  const kept = all.filter((sentence) => !FILLER.test(sentence));
+  return british((kept.length ? kept : all.slice(0, 1)).slice(0, 2).join(' '));
+}
+
 const positions = [];
 const seen = new Set();
 const firstMoves = [];
@@ -89,13 +123,17 @@ for (const file of fs.readdirSync(path.join(root, 'api/data/position-stats'))) {
       }
     });
     const analysis = opening.analysis_json || {};
+    const sample = samples.get(key(fen));
     positions.push({
       k: key(fen),
       f: fen,
       n: opening.name,
       l: line,
-      d: analysis.description || '',
-      q: (analysis.common_plans || []).slice(0, 6).map((plan) => planParts(fen, plan)),
+      d: sample ? sample.d : trim(analysis.description || ''),
+      w: sample ? 1 : 0,
+      q: (sample?.plans || (analysis.common_plans || []).slice(0, 6).map(british)).map((plan) =>
+        planParts(fen, plan)
+      ),
       t: styleTags.profileFor(fen)?.words.map((word) => word.label) || [],
       v: (videos[fen] || []).slice(0, 3).map((v) => [v.id, v.title, v.channel, v.duration]),
       c: (studies[fen] || [])

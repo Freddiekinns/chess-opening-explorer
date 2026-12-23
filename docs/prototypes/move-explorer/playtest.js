@@ -19,7 +19,7 @@ window.playtest = async (version, enter) => {
     for (const m of line.split(' ')) {
       let b = $$(`[data-play="${CSS.escape(m)}"],[data-path="${CSS.escape(m)}"]`).find(vis);
       if (!b) {
-        const t = $('[data-to=s-moves]');
+        const t = $('.jump [data-to=moves]');
         if (vis(t)) await tap(t);
         b = $$(`[data-play="${CSS.escape(m)}"],[data-path="${CSS.escape(m)}"]`).find(vis);
       }
@@ -33,8 +33,8 @@ window.playtest = async (version, enter) => {
     return 'ok';
   };
   const reset = async () => {
-    $('[data-to=s-moves]')?.click();
-    $('#start').click();
+    $('.jump [data-to=moves]')?.click();
+    $('#moves [data-go="0"]')?.click();
     await wait(80);
     if (enter) enter();
     await wait(80);
@@ -69,42 +69,36 @@ window.playtest = async (version, enter) => {
   const out = [];
   const ask = (who, q, e, note) => out.push({ who, q, taps, ...where(e), note });
   const openTab = async (t) => {
-    const b = $(`[data-tab=${t}]`) || $(`[data-to=${t === 'learn' ? 's-plans' : 's-videos'}]`);
+    const b = $(`.jump [data-to=${t}]`);
     if (vis(b)) {
       await tap(b);
       await wait(700);
     }
   };
+  const PLANS = /^(White|Black)’s plans$/;
 
   // Sam, new, plays 1.e4 Nf3 Bc4 by habit
   await reset();
   let r = await moves('e4 e5 Nf3 Nc6 Bc4');
   ask('Sam', 'What is this called?', find(/^Italian Game/), r);
   ask('Sam', 'What will they play next?', find(/3\.\.\.\s?Bc5|^Bc5/));
-  await openTab('learn');
-  ask(
-    'Sam',
-    'What am I trying to do?',
-    find(/^(Plans(from .*)?$|What each side|White's plan|For White)/)
-  );
+  await openTab('plans');
+  ask('Sam', 'What am I trying to do?', find(PLANS));
   // Priya, 1500, meets the Caro-Kann a lot
   await reset();
   r = await moves('e4 c6 d4 d5');
   ask('Priya', 'What are my choices?', find(/3\.\s?exd5|^exd5/), r);
   ask('Priya', 'Which move wins most?', find(/^(White|Black) wins$/));
-  ask('Priya', 'How does it score?', find(/^(Results from here|White wins \d+%)/));
+  ask('Priya', 'How does each move score?', $$('.mrow .wn').find(vis));
   // Tom, browsing for something fun
   await reset();
-  ask(
-    'Tom',
-    'Somewhere to start without knowing a move',
-    find(/^(Move a piece, or start from|Try one|Start from|Well-known openings|Jump to)/)
-  );
+  if ($('.jump [data-to=index]')) await tap($('.jump [data-to=index]'));
+  ask('Tom', 'Somewhere to start without knowing a move', $$('.ix button').find(vis));
   // Fred-like: learn the King's Indian, watch, practise
   await reset();
   r = await moves('d4 Nf6 c4 g6 Nc3 Bg7');
   ask('Kim', 'Which opening?', find(/^King's Indian/), r);
-  await openTab('watch');
+  await openTab('videos');
   ask('Kim', 'A video', $$('.vid,.video').find(vis));
   ask('Kim', 'Practise it', $('#practise'));
   // Lee, opponent went off script
@@ -112,31 +106,35 @@ window.playtest = async (version, enter) => {
   r = await moves('e4 e5 Nf3 Nc6 Bc4 h6 d4');
   ask('Lee', 'Am I still in something?', find(/^Italian Game/), r);
   ask('Lee', 'What usually happens now?', find(/4\.\.\.\s?exd4|^exd4/));
+  // Lee again, and nobody plays this
+  await reset();
+  window.explorer.jump({ line: 'e4 c5 Nf3 d6 h4 Nf6'.split(' ') });
+  await wait(80);
+  ask('Lee', 'What was odd, and what is normal?', find(/is rare here\. Most players choose/));
   // Kim again, reading the plans while playing on: do both stay in view?
   await reset();
   await moves('d4 Nf6 c4 g6');
-  await openTab('learn');
+  await openTab('plans');
   taps = 0;
   let kept = 0,
     next = 0,
     steps = 0;
   for (const m of ['Nc3', 'Bg7', 'e4', 'd6']) {
-    const near = $$('.quick [data-play="' + m + '"],.mrow[data-play="' + m + '"]').find(
-      (e) => vis(e) && where(e).seen
-    );
+    const near = $$('.mrow[data-play="' + m + '"]').find((e) => vis(e) && where(e).seen);
     if (near) {
       next++;
       await tap(near);
     } else {
-      const b = $('[data-play="' + m + '"]');
-      if (b) {
-        b.click();
-        taps += 2;
-        await wait(60);
-      }
+      // play it on the board, which is always there: two taps
+      const e = window.explorer;
+      e.S.line = [...e.S.line.slice(0, e.S.i), m];
+      e.S.i++;
+      e.draw(null, 'on');
+      taps += 2;
+      await wait(60);
     }
     steps++;
-    if (where(find(/^(Common plans|Plans)( ?from .*)?$/)).seen) kept++;
+    if ($$('.plan,.lead').some((e) => vis(e) && where(e).seen)) kept++;
   }
   out.push({
     who: 'Kim',
@@ -155,12 +153,16 @@ window.playtest = async (version, enter) => {
   // Ana, strong, wants levels compared
   await reset();
   r = await moves('e4 c5 Nf3 d6');
-  const m = $('[data-to=s-moves]');
-  if (!$('#compare') && m) await tap(m);
-  const cmp = $('#compare');
-  if (vis(cmp)) await tap(cmp);
+  const level = async (value) => {
+    $('#lv').value = value;
+    $('#lv').dispatchEvent(new Event('change', { bubbles: true }));
+    taps += 2;
+    await wait(80);
+  };
+  if (!$('#lv')) await tap($('.jump [data-to=moves]'));
+  await level('cmp');
   ask('Ana', 'Beginner against expert', find(/^Expert/), r);
-  $('#compare')?.getAttribute('aria-pressed') === 'true' && $('#compare').click();
+  await level('4');
   const words = () =>
     $$('main *').filter(
       (e) =>
@@ -186,48 +188,46 @@ window.playtest = async (version, enter) => {
   };
 };
 
-// How much of the column each part fills, over the most played openings.
-// Tells you what a tab would look like: too long to fit, or mostly empty.
+// Over the most played openings: does each part fit, and is any name cut short?
 window.fill = async (count = 60) => {
-  const { NAMES, S, jump, draw } = window.explorer,
-    was = S.lay,
-    P = document.querySelector('#panel'),
-    got = {};
-  S.lay = 'scroll';
+  const { NAMES, jump, layout } = window.explorer,
+    tab = (to) => document.querySelector(`.jump [data-to=${to}]:not(:disabled)`),
+    phone = layout() === 'phone',
+    got = {},
+    cut = new Set();
   const top = [...NAMES]
     .filter((n) => n.line.length > 1)
     .sort((a, b) => b.g - a.g)
     .slice(0, count);
-  let whole = 0;
+  let rows = 0;
   for (const n of top) {
+    tab('moves')?.click();
     jump(n);
-    const room = P.clientHeight - (document.querySelector('.jump')?.offsetHeight || 0);
-    whole += P.scrollHeight / P.clientHeight;
-    for (const id of ['s-moves', 's-overview', 's-plans', 's-videos', 's-studies', 's-who']) {
-      const e = document.getElementById(id);
-      (got[id] ??= []).push(e ? e.offsetHeight / room : null);
+    for (const e of document.querySelectorAll('.mrow .t small:not(.then)')) {
+      rows++;
+      if (e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 1)
+        cut.add(e.textContent);
     }
+    const note = (k, e) => (got[k] ??= []).push(e.scrollHeight / e.clientHeight);
+    if (phone)
+      for (const t of ['moves', 'plans', 'videos', 'studies']) {
+        if (!tab(t)) continue;
+        tab(t).click();
+        note(t, document.querySelector('#panel'));
+      }
+    else if (layout() === 'side') {
+      note('moves', document.querySelector('#moves-part'));
+      note('reading', document.querySelector('#read'));
+    } else note('whole page', document.querySelector('#panel'));
   }
-  S.lay = was;
-  draw();
   const mid = (a) => [...a].sort((x, y) => x - y)[a.length >> 1];
   return {
-    screens: +(whole / top.length).toFixed(1),
+    names: `${cut.size} of ${rows} names cut short${cut.size ? ': ' + [...cut].slice(0, 4).join(' / ') : ''}`,
     parts: Object.fromEntries(
-      Object.entries(got).map(([k, v]) => {
-        const f = v.filter((x) => x != null);
-        return [
-          k,
-          f.length +
-            '/' +
-            v.length +
-            ' have it, typically fills ' +
-            Math.round(mid(f) * 100) +
-            '%, fits without scrolling in ' +
-            Math.round((f.filter((x) => x <= 1).length / f.length) * 100) +
-            '%',
-        ];
-      })
+      Object.entries(got).map(([k, v]) => [
+        k,
+        `typically ${mid(v).toFixed(1)} screens, longest ${Math.max(...v).toFixed(1)}`,
+      ])
     ),
   };
 };

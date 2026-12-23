@@ -1,5 +1,8 @@
 # Move explorer: playtest of the prototypes
 
+_The page was redesigned later the same day. See
+`2026-12-23-move-explorer-design-review.md` for what changed and why._
+
 **Question:** which way of exploring by moves works best, and for whom?
 **Answer:** a single page with a branching map of next moves at the top and the
 opening's content below it. It beat the Table, Page and Map versions. The design

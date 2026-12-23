@@ -1473,50 +1473,34 @@ describe('PlayThrough (experiment prototype)', () => {
   // so practice ended with nowhere to go.
   describe('the branch door at the finish', () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
-    const nf3 = new Chess();
-    ['e4', 'c6', 'Nf3'].forEach((m) => nf3.move(m));
-    const node = (name: string, fen: string, gamesPlayed: number, hasChildren = true) => ({
-      name,
-      fen,
-      gamesPlayed,
-      hasChildren,
-      eco: 'B10',
-      move: '',
-      moves: '',
-      descendantCount: 0,
-    });
-    const from = node('Caro-Kann: 2.Nf3', nf3.fen(), 500);
-    const tree = {
-      current: node('Caro-Kann Defense: Main Line', '', 1),
-      ancestors: [{ ...node('Caro-Kann Defense', '', 1), siblings: [] }],
-      siblings: [from],
-      children: [],
-    };
+    const LINE = ['e4', 'c6', 'Nf3', 'g6', 'd4', 'Bg7'];
+    const at = (n: number) => fensOf(LINE)[n];
 
-    async function finish(seen: string[] = []) {
+    async function finish(practised: string[][] = []) {
       const onGo = vi.fn();
-      const g = new Chess();
-      moves.forEach((m) => g.move(m));
-      await mount('Caro-Kann Defense: Main Line', g.fen(), moves, '1400', undefined, {
-        branch: { tree, seen, onGo },
+      await mount('Caro-Kann Defense: Main Line', fensOf(moves)[5], moves, '1400', undefined, {
+        branch: { practised, onGo },
       });
       const plain = global.fetch;
-      global.fetch = vi.fn((url: string) =>
-        url.includes('/tree/children')
-          ? Promise.resolve({
-              ok: true,
-              json: () =>
-                Promise.resolve({
-                  data: {
-                    children: [
-                      node('Rare reply', 'rare', 5),
-                      node('Caro-Kann: 2.Nf3 d5', 'popular', 400),
-                    ],
-                  },
-                }),
-            })
-          : plain(url)
-      ) as unknown as typeof fetch;
+      const answer = (data: unknown) =>
+        Promise.resolve({ ok: true, json: () => Promise.resolve({ data }) });
+      global.fetch = vi.fn((url: string) => {
+        if (url.includes('/lines-from'))
+          return answer(
+            new URL(url, 'http://x').searchParams
+              .get('moves')!
+              .split('|')
+              .map((p) =>
+                p === 'e4 c6 Nf3' ? [{ fen: at(6), name: 'Caro-Kann: 2.Nf3 g6', moves: LINE }] : []
+              )
+          );
+        if (url.includes('/line-bands'))
+          return answer([
+            { fen: at(3), bands: { 1400: band([['g6', 6000]]) } },
+            { fen: at(5), bands: { 1400: band([['Bg7', 6000]]) } },
+          ]);
+        return plain(url);
+      }) as unknown as typeof fetch;
       await watchToTheEnd();
       fireEvent.click(screen.getByRole('button', { name: /Now you play it/ }));
       await tick(600);
@@ -1528,19 +1512,22 @@ describe('PlayThrough (experiment prototype)', () => {
       return onGo;
     }
 
-    it("offers the most played answer to a common move the line doesn't meet", async () => {
+    it("offers a line that meets a common move this one doesn't", async () => {
       const onGo = await finish();
-      expect(screen.getByText(/2\.Nf3 instead of/).textContent).toContain(
-        '2.Nf3 instead of 2.d4? 35% of games at your level go that way.'
+      expect(screen.getByText(/From the same position/).textContent).toBe(
+        'From the same position, 35% of games at your level go 2.Nf3 instead of 2.d4. Practise meeting it with 2...g6:'
       );
-      fireEvent.click(screen.getByRole('button', { name: 'Caro-Kann: 2.Nf3 d5 →' }));
-      expect(onGo).toHaveBeenCalledWith('black', expect.objectContaining({ fen: 'popular' }), from);
+      fireEvent.click(screen.getByRole('button', { name: 'Caro-Kann: 2.Nf3 g6 →' }));
+      expect(onGo).toHaveBeenCalledWith('black', at(6));
     });
 
-    it("doesn't offer a branch already taken on the way here", async () => {
-      await finish([nf3.fen().split(' ').slice(0, 3).join(' ')]);
-      expect(screen.getByRole('button', { name: 'Back to the page' })).toBeInTheDocument();
-      expect(screen.queryByText(/instead of/)).toBeNull();
+    it('has no door without the flag', async () => {
+      await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+      fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+      await tick(600);
+      expect(
+        vi.mocked(global.fetch).mock.calls.some(([url]) => String(url).includes('/lines-from'))
+      ).toBe(false);
     });
   });
 

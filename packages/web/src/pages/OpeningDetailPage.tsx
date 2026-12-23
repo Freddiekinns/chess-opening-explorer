@@ -44,7 +44,6 @@ import { levelLabel, type StyleProfile } from '../lib/styleProfile';
 import type { TreeContext, TreeNode } from '../hooks/useOpeningTree';
 import { buildOpeningDescription, buildOpeningTitle, SITE_NAME } from '../lib/siteConfig';
 import { trackEvent } from '../lib/analytics';
-import { branchKey } from '../lib/finishBranch';
 import type { MoveSort } from '../lib/moveSort';
 import { annotationColour, moveSquares } from '../lib/boardArrows';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
@@ -589,6 +588,22 @@ const OpeningDetailPage: React.FC = () => {
   }, [practiceColor, practiceLine, getMovesList, playAudio]);
 
   // Only the Practice button counts as a start; restarts also call startPractice.
+  // The lines practised one after another to get here, this one last.
+  const practised = useMemo<string[][]>(() => {
+    const before = locationState.practised;
+    return [...(Array.isArray(before) ? (before as string[][]) : []), getMovesList()];
+  }, [locationState, getMovesList]);
+  const goPractise = useCallback(
+    (fen: string, side: 'white' | 'black') => {
+      navigate(`/opening/${encodeURIComponent(fen)}${location.search}`, {
+        // Replace, never push: Back from the next line should not reopen this one.
+        replace: true,
+        state: { playThrough: true, playThroughSide: side, practised },
+      });
+      openedPlayThrough.current = false;
+    },
+    [navigate, location.search, practised]
+  );
   // The play-through ends by offering the most played named line from here,
   // opened straight into its own play-through.
   const nextChild = treeData?.children?.length
@@ -601,38 +616,24 @@ const OpeningDetailPage: React.FC = () => {
         move: nextChild.move.replace(/\.\s+/, '.'),
         onGo: (side: 'white' | 'black') => {
           trackEvent('playthrough_next');
-          navigate(`/opening/${encodeURIComponent(nextChild.fen)}${location.search}`, {
-            // Replace, never push: Back from the next line should not reopen this one.
-            replace: true,
-            state: { playThrough: true, playThroughSide: side },
-          });
-          openedPlayThrough.current = false;
+          goPractise(nextChild.fen, side);
         },
       }
     : null;
 
-  const branchDoor = useMemo(() => {
-    if (!labBranch) return null;
-    const seen = Array.isArray(locationState.playThroughSeen)
-      ? (locationState.playThroughSeen as string[])
-      : [];
-    return {
-      tree: treeData,
-      seen,
-      onGo: (side: 'white' | 'black', reply: TreeNode, from: TreeNode) => {
-        trackEvent('playthrough_branch');
-        navigate(`/opening/${encodeURIComponent(reply.fen)}${location.search}`, {
-          replace: true,
-          state: {
-            playThrough: true,
-            playThroughSide: side,
-            playThroughSeen: [...seen, branchKey(from.fen)],
-          },
-        });
-        openedPlayThrough.current = false;
-      },
-    };
-  }, [labBranch, locationState, treeData, navigate, location.search]);
+  const branchDoor = useMemo(
+    () =>
+      labBranch
+        ? {
+            practised,
+            onGo: (side: 'white' | 'black', fen: string) => {
+              trackEvent('playthrough_branch');
+              goPractise(fen, side);
+            },
+          }
+        : null,
+    [labBranch, practised, goPractise]
+  );
 
   // Only once the chunk is in hand: until then the page keeps its content.
   const playingThrough = playThroughOpen && !!opening?.moves && !!PlayThrough;

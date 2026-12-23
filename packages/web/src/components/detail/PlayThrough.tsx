@@ -8,8 +8,7 @@ import { trackEvent } from '../../lib/analytics';
 import { peekTest, prefetchTest, testLevel } from '../../lib/playThroughTest';
 import { useAudio } from '../../hooks/useAudio';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
-import { finishBranch } from '../../lib/finishBranch';
-import type { TreeContext, TreeNode } from '../../hooks/useOpeningTree';
+import { findFinishBranch, type FinishBranch } from '../../lib/finishBranch';
 import styles from './PlayThrough.module.css';
 import { defaultSide } from './blackFamilies';
 
@@ -72,10 +71,9 @@ interface Props {
   next?: { name: string; move: string; onGo: (side: Side) => void } | null;
   /** A common reply this line doesn't answer, offered after `next` (`?lab=branch`). */
   branch?: {
-    tree: TreeContext | null;
-    /** Branches taken on the way here, not to be offered again. */
-    seen: string[];
-    onGo: (side: Side, reply: TreeNode, from: TreeNode) => void;
+    /** Lines practised on the way here, so their branches aren't offered again. */
+    practised: string[][];
+    onGo: (side: Side, fen: string) => void;
   } | null;
   /** The side carried over from the previous line's session, if any. */
   initialSide?: Side;
@@ -210,39 +208,23 @@ export default function PlayThrough({
   }, [bands, side, level, moves]);
 
   const [stage, setStage] = useState<Stage>('watch');
-  // The finish's second door (experiment, idea 33): the opponent's move this line
-  // doesn't answer, and the most played named line that does. Fetched once the
-  // learner is past Watch, so the finish doesn't grow under their finger.
-  const { tree: doorTree, seen: doorSeen } = branchDoor ?? {};
-  const offBook = useMemo(
-    () =>
-      doorTree && bands
-        ? finishBranch({ moves, fens, bands, side, level, tree: doorTree, seen: doorSeen })
-        : null,
-    [doorTree, doorSeen, bands, moves, fens, side, level]
-  );
-  const offBookFen = offBook?.node.fen;
+  // The finish's second door (experiment, idea 33). Looked up once the learner is
+  // past Watch, so it is there when they finish.
+  const doorOn = !!branchDoor;
+  const practised = branchDoor?.practised;
   const pastWatch = stage !== 'watch';
-  const [replyFor, setReplyFor] = useState<{ fen: string; reply: TreeNode | null } | null>(null);
+  const [offBook, setOffBook] = useState<FinishBranch | null>(null);
   useEffect(() => {
-    if (!offBookFen || !pastWatch) return;
+    setOffBook(null);
+    if (!doorOn || !pastWatch || !bands) return;
     let alive = true;
-    fetch(`/api/openings/fen/${encodeURIComponent(offBookFen)}/tree/children`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((body) => {
-        const children: TreeNode[] = body?.data?.children ?? [];
-        const reply = children.reduce<TreeNode | null>(
-          (a, b) => (a && a.gamesPlayed >= b.gamesPlayed ? a : b),
-          null
-        );
-        if (alive) setReplyFor({ fen: offBookFen, reply });
-      })
+    findFinishBranch({ moves, bands, side, level, practised })
+      .then((found) => alive && setOffBook(found))
       .catch(() => {}); // no door, rather than an error at the finish
     return () => {
       alive = false;
     };
-  }, [offBookFen, pastWatch]);
-  const offBookReply = replyFor && replyFor.fen === offBookFen ? replyFor.reply : null;
+  }, [doorOn, pastWatch, bands, moves, side, level, practised]);
   // Its own events: practice_complete means "played the line once", and a
   // play-through finishes only after the test (Gate C plan).
   // Each step reached, so the last one a learner sends is where they stopped: a
@@ -1319,19 +1301,20 @@ export default function PlayThrough({
               </button>
             </div>
           )}
-          {branchDoor && offBook && offBookReply && (
+          {branchDoor && offBook && (
             <div className={styles.next}>
               <p className={styles.muted}>
-                {moveLabel(offBook.ply, offBook.san)} instead of{' '}
-                {moveLabel(offBook.ply, moves[offBook.ply])}? {pct(offBook.share)} of games{' '}
-                {level === 'all' ? '' : 'at your level '}go that way. Be ready for it:
+                From the same position, {pct(offBook.share)} of games
+                {level === 'all' ? '' : ' at your level'} go {moveLabel(offBook.ply, offBook.san)}{' '}
+                instead of {moveLabel(offBook.ply, moves[offBook.ply])}. Practise meeting it with{' '}
+                {moveLabel(offBook.ply + 1, offBook.reply)}:
               </p>
               <button
                 type="button"
                 className={`${styles.ghost} ${styles.nextLine}`}
-                onClick={() => branchDoor.onGo(side, offBookReply, offBook.node)}
+                onClick={() => branchDoor.onGo(side, offBook.line.fen)}
               >
-                {offBookReply.name} →
+                {offBook.line.name} →
               </button>
             </div>
           )}

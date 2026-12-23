@@ -9,6 +9,7 @@ const styleTags = require('../services/style-tags-service');
 const bandStats = require('../services/band-stats-service');
 const positionStats = require('../services/position-stats-service');
 const playThrough = require('../services/play-through-service');
+const namedLines = require('../services/named-lines-service');
 const { nameQualifiers } = require('../services/name-qualifiers');
 const { sharedNameFens } = require('../services/shared-names');
 const {
@@ -296,6 +297,25 @@ router.get('/line-bands', (req, res) => {
   });
   res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
   res.json({ success: true, data });
+});
+
+/**
+ * @route GET /api/openings/lines-from?moves=<san san …>|<san san …>|…
+ * @desc For each run of moves, the named lines that start with it and go 3–6
+ * plies further, most played first. For the practice finish (`?lab=branch`).
+ */
+const LINES_FROM_MAX = 4;
+
+router.get('/lines-from', (req, res) => {
+  const prefixes = typeof req.query.moves === 'string' ? req.query.moves.split('|') : [];
+  if (prefixes.length > LINES_FROM_MAX || !prefixes[0] || prefixes.some((p) => p.length > 400)) {
+    return res
+      .status(400)
+      .json({ success: false, error: `Expected 1–${LINES_FROM_MAX} runs of moves separated by |` });
+  }
+  const eco = ecoService.loadECOData();
+  res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
+  res.json({ success: true, data: prefixes.map((p) => namedLines.linesFrom(eco, p)) });
 });
 
 /**

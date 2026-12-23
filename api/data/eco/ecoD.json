@@ -57076,7 +57076,7 @@
     "name": "QGD Tarrasch: 5.g3",
     "scid": "D32j",
     "analysis_json": {
-      "description": "This variation of the Tarrasch Defense leads to a classic Isolated Queen's Pawn (IQP) position, but with a unique strategic flavor due to White's fianchetto. White opts for long-term pressure against the d5-pawn with the g2-bishop, aiming to blockade and exploit it in the endgame. This opening is ideal for patient, strategic players who enjoy maneuvering, understanding pawn structures, and converting subtle positional advantages.",
+      "description": "With 5.g3 White heads for the main system against the Tarrasch Defence. The bishop on g2 will bear down on the d5-pawn, which becomes an Isolated Queen's Pawn once White plays dxc5 and Black recaptures. White looks for long-term pressure on that pawn, while Black counts on free development and active pieces. This opening is ideal for patient, strategic players who enjoy pawn structures and converting subtle positional advantages.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -57118,7 +57118,7 @@
         "Controlling the d4-square"
       ],
       "common_plans": [
-        "White: Complete the fianchetto, place a knight on the d4 blockading square, control the center, and trade pieces to exploit the weak d5-pawn in the endgame.",
+        "White: Complete the fianchetto with Bg2, play dxc5 at a good moment to isolate the d5-pawn, then place a knight on the d4 blockading square and trade pieces to expose the weakness.",
         "Black: Use the IQP to support active piece play and central space. Develop quickly, often with ...Nf6, ...Be7, and ...O-O, and prepare to use the d-pawn as a dynamic weapon via a ...d4 push or by creating kingside threats.",
         "White: Exert pressure on the d5 pawn with pieces like the Bg2, a rook on d1, and the knight on c3.",
         "Black: Avoid premature simplification and seek dynamic compensation for the long-term structural weakness, often by creating an attack on the kingside."
@@ -62144,7 +62144,7 @@
       "icsbot": "Advance Variation, Tarrasch "
     },
     "analysis_json": {
-      "description": "The Advance Variation (9...c4) transforms the Tarrasch into a sharp, double-edged struggle. Black seizes queenside space and creates a strong pawn chain at the cost of granting White a potential passed d-pawn. The resulting positions are highly dynamic and unbalanced, demanding precise calculation and a deep understanding of the structural trade-offs. This line is perfect for ambitious players who enjoy complex, strategic battles where both sides have clear, opposing plans.",
+      "description": "The Advance Variation (9...c4) transforms the Tarrasch: instead of accepting an Isolated Queen's Pawn, Black closes the c-file and gains space on the queenside. The price is that the pawn tension against d4 disappears and the d5-pawn can become a target. White will try to break up the pawns with b3 or e4, while Black hopes to use the extra space and the queenside majority. This line is perfect for ambitious players who enjoy strategic battles where both sides have clear, opposing plans.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -62187,8 +62187,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Prepare the b3 pawn break to undermine Black's queenside pawn chain and create weaknesses. Maneuver pieces to put pressure on the d5 pawn and control the c-file.",
-        "Black: Use the queenside space advantage to launch an attack, often with ...b5-b4. Control the d5 square, blockade the d-pawn, and develop counterplay against White's center."
+        "White: Play Ne5, which opens the g2-bishop's diagonal towards the d5-pawn, and undermine Black's pawns with the b3 pawn break or strike in the centre with e4.",
+        "Black: Support the d5-pawn with ...Be6, then use the queenside space with ...Bb4 or ...Qa5, and later advance the majority with ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:03:20.674Z"
@@ -122103,7 +122103,7 @@
     "name": "Gruenfeld: Classical Exchange, Main Line, 11.cxd4 Bg4 12.f3",
     "scid": "D88",
     "analysis_json": {
-      "description": "This is one of the most critical and theoretically dense lines of the Gruenfeld Defense. White establishes a powerful pawn center, while Black immediately challenges it with the provocative 11...Bg4, leading to exceptionally sharp and double-edged positions. The game becomes a dynamic struggle where White's central space advantage is pitted against Black's superior piece activity and counter-attacking potential, making it ideal for well-prepared, tactical players who thrive in complex, concrete situations.",
+      "description": "This is one of the most critical and theoretically dense lines of the Grünfeld Defence. White establishes a powerful pawn centre, while Black immediately challenges it with the provocative 11...Bg4, leading to exceptionally sharp and double-edged positions. The game becomes a dynamic struggle where White's central space advantage is pitted against Black's superior piece activity and counter-attacking potential, making it ideal for well-prepared, tactical players who thrive in complex, concrete situations.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -122145,8 +122145,8 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Solidify the center, use the space advantage to launch a kingside attack (often with f4-f5), and neutralize Black's active pieces.",
-        "Black: Exert maximum pressure on the d4-pawn, utilize the active g7-bishop, and create queenside counterplay, often with a minority attack (...b5)."
+        "White: Keep the centre intact and use it to attack, often with f4-f5. After ...Na5 White chooses between Bd3 and grabbing a pawn with Bxf7+.",
+        "Black: Play ...Na5 to hit the c4-bishop, retreat the g4-bishop to e6 or d7, and press the d4-pawn with the g7-bishop while the queenside pawn majority waits for the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:16:32.956Z"
@@ -125873,7 +125873,7 @@
     "name": "Gruenfeld: 5.Bf4 O-O 6.e3 c5 7.dxc5 Qa5",
     "scid": "D93",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Defense leads to a sharp and theoretically rich battle. Black immediately challenges White's central control with ...c5, and the subsequent ...Qa5 creates a critical pin, demanding precise play from White. The resulting positions are dynamic and unbalanced, ideal for players who thrive on tactical calculation and fighting for the initiative from the very beginning.",
+      "description": "This variation of the Grünfeld Defence leads to a sharp and theoretically rich battle. Black immediately challenges White's central control with ...c5, and the subsequent ...Qa5 creates a critical pin, demanding precise play from White. The resulting positions are dynamic and unbalanced, ideal for players who thrive on tactical calculation and fighting for the initiative from the very beginning.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -125912,8 +125912,8 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Consolidate the center with moves like Rc1 and Be2, neutralize the pin on c3, and use the space advantage to create threats.",
-        "Black: Recapture on c5, often via ...Bxc3+, to disrupt White's structure, maintain pressure on the center, and use the open files for active piece play."
+        "White: Play Rc1 to support the pinned c3-knight, then develop with Be2, or with a bishop capture on c4 after ...dxc4, and castle before Black's queenside pressure grows.",
+        "Black: Exploit the pin with ...Ne4 or play ...dxc4 to open the d-file, then regain the pawn with ...Qxc5 and rely on the g7-bishop's long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:36:05.873Z"

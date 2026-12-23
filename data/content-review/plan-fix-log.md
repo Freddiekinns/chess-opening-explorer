@@ -863,3 +863,4 @@ independent reviewer before commit; notes per page are in
 | 2026-12-23 01:19 | 2      | 10    | 10 (7 / 3 / 0) / 0 / 0 | 22 / 3 (fixed, re-accepted) | none (batch 2026-12-23-11) |
 | 2026-12-23 01:19 | 2      | 10    | 10 (5 / 3 / 2) / 0 / 0 | 21 / 3 (fixed, re-accepted) | none (batch 2026-12-23-12) |
 | 2026-12-23 01:20 | 2      | 10    | 10 (5 / 4 / 1) / 0 / 0 | 19 / 1 (fixed, re-accepted) | none (batch 2026-12-23-13) |
+| 2026-12-23 01:20 | 2      | 10    | 10 (4 / 4 / 2) / 0 / 0 | 14 / 4 (fixed, re-accepted) | none (batch 2026-12-23-14) |

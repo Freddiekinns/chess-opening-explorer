@@ -50614,5 +50614,65 @@
     "verdict": "fixed",
     "contentHash": "0bff70111535901d",
     "notes": "The Botvinnik setup is Black's, not both sides'; d4 is Black's strong point, so a d3-d4 break is not White's main plan. Spelling or castling notation."
+  },
+  "rnbqkbnr/pp3ppp/8/2pp4/3P4/2N3P1/PP2PP1P/R1BQKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "fbe24e8c99c0f2be",
+    "notes": "The d5-pawn is only isolated once dxc5 has been played; the text took it for granted. Spelling or castling notation."
+  },
+  "rnb2rk1/pp2ppbp/5np1/q1Pp4/2P2B2/2N1PN2/PP3PPP/R2QKB1R w KQ - 1 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "f4617a6c290144a1",
+    "notes": "...Bxc3+ is blocked by Black's own f6-knight; the way back is ...Qxc5, with ...Ne4 the threat. Spelling or castling notation."
+  },
+  "rnb1kb1r/1pqp1ppp/p3pn2/8/3NP3/3B4/PPP1QPPP/RNB2RK1 b kq - 5 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "ebd7ce3f94a8d10f",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbqkbnr/pp3p1p/3p2p1/2pPp3/2P1P3/8/PP3PPP/RNBQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "6935e81c993d4721",
+    "notes": "\"Control the d5 square\" names White's own pawn; White's queenside plan was missing. Spelling or castling notation."
+  },
+  "r2q1rk1/pp2ppbp/2n3p1/8/2BPP1b1/4BP2/P3N1PP/R2Q1RK1 b - - 0 12": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "3b66ab63ef5b29da",
+    "notes": "Missed 12...Na5, the main move; Black's a- and b-pawns are a majority, not a minority attack. Spelling or castling notation."
+  },
+  "rnbqkb1r/1ppppppp/p4n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "484f9334fd79c88c",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbq1rk1/ppp1bppp/4pn2/3p4/2PP4/P1N1P3/1P2NPPP/R1BQKB1R w KQ - 1 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "6f15c46c48d10940",
+    "notes": "Vague plans made concrete. Spelling or castling notation."
+  },
+  "rnbq1rk1/pp1pppbp/5np1/2p3B1/2PP4/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "26d04599c47a905d",
+    "notes": "Trading on f6 does not wreck Black's structure (the g7-bishop recaptures); ...d6 is not a break and ...b5 is not the main plan. Spelling or castling notation."
+  },
+  "r1bq1rk1/pp2bppp/2n2n2/3p2B1/2pP4/2N2NP1/PP2PPBP/R2Q1RK1 w - - 0 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b7b9cab553236b26",
+    "notes": "d5 is Black's own pawn, so Black cannot \"blockade\" there; White has no passed d-pawn in view. Spelling or castling notation."
+  },
+  "rnbqkbnr/ppp2ppp/8/4p3/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "f0ec6787c653c525",
+    "notes": "Did not explain the pawn offer (dxe5 Qxd1+ Kxd1) and plan 1 lacked black move notation; White's king is only displaced after the queen trade. Spelling or castling notation."
   }
 }

@@ -51574,5 +51574,65 @@
     "verdict": "fixed",
     "contentHash": "fb9aeac9d412265e",
     "notes": "4.a3 stops the check on b4 rather than preparing b4. Spelling or castling notation."
+  },
+  "rnbqkb1r/1p3ppp/p3pn2/2P5/2B5/4PN2/PP3PPP/RNBQ1RK1 b kq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "607c1f1f9322ebda",
+    "notes": "Plans were generic, and a queenside passed pawn is unlikely with level pawns there; the real set-ups for both sides added. Spelling or castling notation."
+  },
+  "rnbqkb1r/pp2pp1p/2p2np1/3p4/2PP1B2/5N2/PPQ1PPPP/RN2KB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "bfc1f874008d9a80",
+    "notes": "Black's most natural move, ...Bf5 with gain of time on the queen, was missing; the f4-bishop is dark-squared and does not fight for light squares. Spelling or castling notation."
+  },
+  "rnbqkb1r/pppp1ppp/8/4P3/2P1n3/8/PP1NPPPP/R1BQKBNR b KQkq - 2 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "6a1acf9ef155d0b9",
+    "notes": "White's plan was generic. Spelling or castling notation."
+  },
+  "r2q1rk1/1p2ppbp/2bp1np1/p7/2PBP3/2N2P2/PP1QB1PP/R4RK1 w - - 0 13": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "9b80bed5eab63afb",
+    "notes": "Black's main plan of ...Nd7-c5 was missing, c3 is occupied by a knight, and White's standard plan is on the queenside. Spelling or castling notation."
+  },
+  "rn1qkbnr/ppp2ppp/3p4/4p3/2P3b1/2N2N2/PP1PPPPP/R1BQKB1R w KQkq - 2 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "689c0ad92ceb03e5",
+    "notes": "The f3-knight is not pinned (the e2-pawn stands in the way), and the c3-knight does not belong on d4. Spelling or castling notation."
+  },
+  "r1bqkbnr/pp1p1ppp/2n1p3/1Bp5/4P3/1P3N2/P1PP1PPP/RNBQK2R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "ddaec57194809757",
+    "notes": "c3 would block the b2-bishop; Black's ...a6 was missing. Spelling or castling notation."
+  },
+  "rnb1kbnr/pp2pppp/2p5/3q4/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "830929ec949aeba1",
+    "notes": "White's main reply, Nc3 with an attack on the queen, was missing. Spelling or castling notation."
+  },
+  "r1bqkb1r/ppp2ppp/2n5/3pN3/3Pn3/3B4/PPP2PPP/RNBQK2R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "727044d4311e77e6",
+    "notes": "Spelling or castling notation only."
+  },
+  "rnbq1rk1/1p3pbp/p2p1np1/2pP4/P3P3/2N2N2/1P2BPPP/R1BQ1RK1 b - - 0 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "ad2069516b3a300e",
+    "notes": "White's Nd2-c4 against d6 and Black's ...Bg4 were missing. Spelling or castling notation."
+  },
+  "r1bqkb1r/ppppp1pp/2n2n2/3P2B1/4p3/2N5/PPP2PPP/R2QKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "f7397409d549f55e",
+    "notes": "White's follow-up Qd4 and Black's ...Nf7 added. Spelling or castling notation."
   }
 }

@@ -136,7 +136,7 @@ async function walk(browser, W, H) {
         await page.waitForTimeout(2000);
         log('BACK', decodeURIComponent(page.url()), 'practising:', await root.count());
       }
-      const door = panel.locator('p', { hasText: 'Be ready for it' }).locator('xpath=following-sibling::button');
+      const door = panel.locator('p', { hasText: 'against it:' }).locator('xpath=following-sibling::button');
       if (process.env.BRANCH) {
         if (!(await door.count())) log('BRANCH none');
         else {

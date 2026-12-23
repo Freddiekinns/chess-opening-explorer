@@ -3,20 +3,47 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
-## Night 12 — 2026-12-23 — (in progress)
+## Night 12 — 2026-12-23 — practice can end by offering the move your line doesn't answer (#306); a live finish bug fixed (#305)
 Tag: deliver
 Plan: owner's word since night 11: one `[local]` Decided entry (commit by
 Freddiekinns, `f4cbabd0`): the move explorer (#304) is under way outside the
-experiment; idea 5 is largely covered by it. No comments. Tonight:
-1. Merge `main` into #284 and check it. It stays draft: Q6's default says so,
-   and last night's brief ("leave draft once green") contradicted it.
-2. #278 (`?lab=depth`) is the only prototype and has never had the "so what"
-   check. Its door leads to another page, not to practice. Test whether it can
-   be joined to the play-through's finish: after the line, practise the branch
-   opponents at your level take instead (ideas 12 + 30, the owner's
-   practice direction). Then critic and cold tester: promote or kill.
-Would change my mind: the branch exists on too few of the pages Google sends
-people to, or it is nearly always the same page as today's "Next" door.
+experiment. No comments. (1) Merge `main` into #284; (2) give #278 its first
+"so what" check, and test whether its branch belongs at the play-through's
+finish (ideas 12 + 30). Would change my mind: too few landing pages have a
+branch, or it is the same page as today's "Next".
+Did:
+- **#284:** merged `main` (`658e9390`), CI green. Stays draft: Q6's default
+  says so, and night 11's brief ("leave draft once green") contradicted it.
+- **Spike 35:** 97 of 231 landed pages end practice with no next line.
+- **#306** (draft, `?lab=branch`, idea 33): the finish offers an opponent's
+  move the line doesn't answer. The first version took the most played named
+  reply. The critic failed it: 72 of 171 doors taught a move just played, 19
+  opened another move order, some replies were poor (4.Bb5 for 4.Nxe5). The
+  rebuild needs two new learner moves, each popular and scoring well, in the
+  same move order. Second read: passes "so what", with two asks (copy; keep
+  the learner's own move), both in. 61–68 of the 97 dead ends get a door,
+  131–151 of 231 pages in all.
+- **#305** (base `main`, CI green): the cold tester found that switching sides
+  in the test left "You played it from memory" on the finish. Live today.
+  Failing test first, one-line fix.
+- `skills/learner-walk` was stale (the button is now "Watch the line"); fixed,
+  sizes run side by side, `FAST=1`, `LAB=`, `BRANCH=1` added.
+- Not done: the critic hasn't re-read the last change. Backend tests and
+  `build:vercel` ran one commit before it, web tests on it. #306's CI wasn't
+  waited for.
+Killed / promoted: #278 (idea 12) killed and closed; idea 33 prototype.
+Decided: door logic runs live from existing routes. A built data file would have
+been a data run, which `tools/play-through/README.md` keeps for the owner.
+Asked / told the owner: [message](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7974861893): merge #305, phone test of #306 (Q7).
+Next: see `brief.md`.
+Stopped because: the prototype waits on the owner's phone test.
+Installed in the container: nothing committed (npm ci --ignore-scripts in
+`../ob-main`, `../ev`, `../depth`).
+Blocked: removing two stray log files a subagent left at the container's root
+was refused by a safety check; they go with the container.
+Cost: 01:00–01:24 UTC, main calls ~60; subagents 5 (~425 k tokens: Opus critic
+twice, Sonnet tester and reviewer, Haiku verifier twice); builds 3 (#284, #305,
+#306), one over the usual two, for the live bug.
 
 ## Night 11 — 2026-12-22 — 1 in 4 phone visitors leave fast; a glance strip fits but says nothing new
 Tag: explore

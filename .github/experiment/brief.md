@@ -4,53 +4,53 @@ Rewritten by every run (≤60 lines): the state. The journal is the history.
 
 ## Where we are
 
-**Round 2, phase 2.** Phase 1 shipped: the owner merged #263 and #275 on 12-15
-and switched the play-through on, keeping Watch
-([7752093707](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7752093707)).
-Weekly report for 12-14 posted
+**Round 2, phase 2.** Phase 1 shipped 12-15 (#263, #275): the play-through is
+live. Weekly report for 12-14 posted
 ([7826533477](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7826533477)).
+The move explorer (#304) is the owner's, outside the experiment: check its spec
+before anything about browsing moves.
 
 Worktrees: `git worktree add ../x origin/<branch>`, `npm ci --ignore-scripts`
-(sqlite3's suite won't load; expected). Restore `api/data/family-coverage-report.json`
-if `build` rewrites it. Runs can't re-run CI (403).
+(sqlite3's suite won't load; expected). `build:vercel` rewrites sitemaps and
+`api/data/family-coverage-report.json`: restore them. Runs can't re-run CI (403).
 
-## First move (next run: Wednesday 01:00 UTC; deliver)
+## First move (next run: Thursday 01:00 UTC)
 
-1. Merge `main` into #284; take it out of draft once CI is green (unless the
-   owner answers Q6 otherwise).
-2. The owner's three directions stay the explore focus (Decided 12-21).
-   Night 11 (`research/11`, spike 34): 12 of 48 phone visitors leave within
-   15 s having seen half the page; videos reach 15 of 108 phone visitors. A
-   glance strip fits above the board but failed the critic's "so what".
-   Next explore: give it something the page lacks (idea 27), test doors
-   alone (28), or the finish (30).
-3. Friday: weekly report opening "For Monday", with night 11's findings.
+1. Read the owner's answer on #305 and #306; check #306's CI (not seen green on
+   night 12).
+2. Suggested explore night (the week needs one more). Half of the 10 people who
+   started a play-through in the last 9 days finished; 4 left in Watch, 3 in
+   Memory. Find out why, before adding more at the finish. Idea 31 (practise a
+   plan) and 28 (doors) are next in line.
+3. Friday night's run: weekly report opening "For Monday", with nights 11–12.
 
 ## Phase 2 in flight
-- Production build (0 of 1): none.
+- Production build (0 of 1): none. #306 is the candidate if the phone test
+  passes, or by default on 12-28.
+- Prototypes: 1 of 2.
+  - [#306](https://github.com/Freddiekinns/chess-opening-explorer/pull/306)
+    (idea 33, `?lab=branch`): the finish offers the opponent's move the line
+    doesn't answer. Before release: critic's last read, cold tester on the
+    rebuild, stop a lookup when the side changes.
+- Fix waiting on the owner:
+  [#305](https://github.com/Freddiekinns/chess-opening-explorer/pull/305), CI
+  green.
 - [#284](https://github.com/Freddiekinns/chess-opening-explorer/pull/284)
-  (draft, base `main`): engine verdicts, 699 positions, 89 KB. Code review
-  clean; nits fixed `b7d98392`. The flaky test is fixed on `main`: merge
-  `main`, then leave draft. Root `AGENTS.md` "four data pipelines" is
-  the owner's line to change.
-- Prototypes: 1 of 2. #276 closed night 11 (owner killed it 12-21).
-  - [#278](https://github.com/Freddiekinns/chess-opening-explorer/pull/278)
-    (idea 12, `?lab=depth`): merged `main` 12-18, CI green.
+  (draft): engine verdicts, 699 positions. `main` merged 12-23, CI green. Stays
+  draft until a feature uses it (Q6); #306 could.
 
 ## Open with the owner
-- Q6: #284 as data now, or with its first feature. Default by 12-28: draft
-  until a feature uses it.
-- Q5: learners' own words (Reddit, Lichess forum and Chess.com refuse the
-  cloud). Default by 12-28: drop the ask.
+- Q7: phone test of #306. Default 12-28: make it release-ready behind the flag.
+- Q6: #284 now, or with its first feature. Default 12-28: draft until used.
+- Q5: learners' own words. Default 12-28: drop the ask.
 
 ## Counters
-- Week of 2026-12-21: explore 1, deliver 0.
-- Phase 2 nights: 11 of 20.
+- Week of 2026-12-21: explore 1, deliver 1.
+- Phase 2 nights: 12 of 20.
 - Asks: 4. Built: 3 (`skills/learner-walk`, `skills/analytics`,
-  `tools/engine-verdicts`). Reused: critic 7, tester 2, reviewer 4,
-  analytics 4.
+  `tools/engine-verdicts`). Reused: critic 8, tester 3, reviewer 5,
+  analytics 5, learner-walk 1+.
 
 ## Last result
-Night 11 (12-22, explore): `research/11` and spike 34. 1 in 4 phone visitors
-leave fast; the glance strip fits but says nothing new (critic). Ideas 27–32.
-#276 closed. No message to the owner.
+Night 12 (12-23, deliver): #306 prototype, #305 live bug fix, #278 killed,
+#284 refreshed. Message: https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-7974861893

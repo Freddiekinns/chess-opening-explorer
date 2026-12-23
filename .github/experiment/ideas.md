@@ -121,7 +121,7 @@ learn instead (the first branch point). One 1,000-rated learner won more
 with the colour they never studied (`research/08`). Looks wrong for an
 opening site. Round 1 measured a 9+ ply named line is reached in ~1.3% of
 low-rated games. Kill: it sends people away with nothing to do.
-Status: `prototype` ([#278](https://github.com/Freddiekinns/chess-opening-explorer/pull/278), `?lab=depth`).
+Status: `killed` 12-23 ([#278](https://github.com/Freddiekinns/chess-opening-explorer/pull/278), `?lab=depth`).
 Log: 12-10, spike 32 (`spikes/32-reach/`). Of u1400 opponents who enter the
 opening, a 9-ply named line is reached in a median 5.4%, 11-ply 2.6%,
 15-ply 0.8% (upper bounds: unnamed plies count as followed). 85% of the
@@ -139,6 +139,8 @@ Real pages at u1400: Ruy Lopez Closed 1 in 220 (most leave at 3…Nf6 →
 Berlin), Caro-Kann Advance Short 1 in 5, Najdorf English Attack 1 in 6; at
 2200, 3 in 10, 1 in 10, 6 in 10. Untested: whether learners follow the link
 (`depth_follow`).
+12-23, killed: the critic's first "so what" check. Practice already shows the
+shares; the link went to a page, not to practice. The useful half is idea 33.
 
 **13. A board a screen reader can use.** Blind and visually impaired
 players: screen readers don't say where the pieces are (ChessBase,
@@ -344,3 +346,17 @@ positions (check 20 by hand). Status: `untested`.
 parent teaching a child).** The glance strip as a printable sheet: board,
 idea, the main line, the most common reply at each level. Kill: no share or
 print use (needs an event). Status: `untested`.
+
+## Night 12 (2026-12-23)
+
+**33. The branch door: practise what your line doesn't answer.** A learner who
+has just finished a play-through. The finish names an opponent's move played
+in 10%+ of games at their level that leaves the line, and opens a named line
+that answers it. Joins 12 and 30. Rests on: the branch line teaching something
+new and sound. Kill: finishers don't press it (`playthrough_branch` against
+`playthrough_complete`, about 5 a week, so slow to read), or the owner sees no
+"so what". Status: `prototype`
+([#306](https://github.com/Freddiekinns/chess-opening-explorer/pull/306)).
+Log: 12-23, spike 35. The most played reply alone fails; with the strict rule,
+61–68 of 97 dead-end pages get a door. #284's verdicts could replace the score
+test where they exist.

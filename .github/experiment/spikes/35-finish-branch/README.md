@@ -21,3 +21,16 @@ share 26%. **98 of 231 pages (42%) end practice with nowhere to go, and the
 branch door fixes about two thirds of them.** Pages, not visits. The branch
 is the most-met one that has a page, so the screen never calls it "the most
 common". The reply is the most played named one, not a recommendation.
+
+## The rule that shipped in #306
+
+The table above counts any named reply. The critic failed that: many doors
+taught a move just played. `strict.js` tested a tighter rule offline;
+`measure.mjs` runs the shipped code against a running API:
+
+| Level | Pages | Dead ends | Doors | Dead ends with a door |
+| ----- | ----- | --------- | ----- | --------------------- |
+| u1400 | 231   | 97        | 131   | 61                    |
+| 1400  | 231   | 97        | 141   | 63                    |
+| 1800  | 231   | 97        | 151   | 68                    |
+| 2200  | 231   | 97        | 143   | 66                    |

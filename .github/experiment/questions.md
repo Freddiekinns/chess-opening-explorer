@@ -20,6 +20,11 @@ and linking it. Round 1's questions are in
   2026-12-28, I'll keep it draft until a feature uses it, and close it if
   none has by phase 2's end.
 
+- **7. 2026-12-23 — phone test of #306, the finish's branch door
+  (`?lab=branch`).** At the end of practice, do you want to press it? If
+  there's no answer by Monday 2026-12-28, I'll make it release-ready behind
+  its flag. Merging and switching on stay with the owner.
+
 ## Decided
 
 - **[local] 2026-12-23 — the move explorer is under way, outside the

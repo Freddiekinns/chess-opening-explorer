@@ -76,7 +76,7 @@ window.playtest = async (version, enter) => {
       await wait(700);
     }
   };
-  const PLANS = /^(White|Black)’s plans$/;
+  const PLANS = /^Common plans$/;
 
   // Sam, new, plays 1.e4 Nf3 Bc4 by habit
   await reset();
@@ -201,7 +201,7 @@ window.playtest = async (version, enter) => {
 window.fill = async (count = 60) => {
   const { NAMES, jump, layout } = window.explorer,
     tab = (to) => document.querySelector(`.jump [data-to=${to}]:not(:disabled)`),
-    phone = layout() === 'phone',
+    tabbed = layout() !== 'below',
     got = {},
     cut = new Set();
   const top = [...NAMES]
@@ -212,14 +212,14 @@ window.fill = async (count = 60) => {
   for (const n of top) {
     tab('moves')?.click();
     jump(n);
-    for (const e of document.querySelectorAll('.mrow .t small:not(.then)')) {
+    for (const e of document.querySelectorAll('.mrow .t small:not(.then),.rep small')) {
       rows++;
       if (e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 1)
         cut.add(e.textContent);
     }
     const page = document.querySelector('main').clientHeight,
-      note = (k, e) => (got[k] ??= []).push(e.scrollHeight / (phone ? e.clientHeight : page));
-    if (phone)
+      note = (k, e) => (got[k] ??= []).push(e.scrollHeight / (tabbed ? e.clientHeight : page));
+    if (tabbed)
       for (const t of ['moves', 'plans', 'videos', 'studies']) {
         if (!tab(t)) continue;
         tab(t).click();

@@ -39,9 +39,10 @@ the artifact should show the pictures instead.
 
 ## Comparing versions
 
-On a computer, "Prototype" in the header switches the content under the board
-between **One scroll** (the default) and **Tabs**. Adding `#content=tabs` to the
-address does the same. Phones have one layout.
+On a computer, "Prototype" in the header switches where plans, videos and
+studies go: **Tabs** beside the board (the default), or **Underneath** it in one
+scroll. Adding `#content=scroll` to the address does the same. Phones always use
+tabs.
 
 The address also holds the position, for example `#line=e4_c5_Nf3&side=black`.
 

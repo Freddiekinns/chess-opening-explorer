@@ -50,8 +50,8 @@ const address = `http://127.0.0.1:${server.address().port}/index.html`;
 
 /** Random moves and tabs. Returns anything that looks broken. */
 function wander(games) {
-  // what scrolls: the page on a computer, the panel under the board on a phone
-  const panel = document.querySelector(innerWidth < 960 ? '#panel' : 'main');
+  // what scrolls: the panel with the tabs, or the whole page when the content is underneath
+  const panel = document.querySelector(window.explorer.layout() === 'below' ? 'main' : '#panel');
   const faults = new Set();
   let views = 0;
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
@@ -81,6 +81,47 @@ function wander(games) {
   return { views, faults: [...faults] };
 }
 
+/** Point at a move, a reply, a plan and one move in it: is it drawn across the big board? */
+async function pointing(page, phone) {
+  const wrong = [];
+  const line = (to) =>
+    page.evaluate((id) => {
+      window.explorer.jump({ line: 'e4 c6 d4 d5'.split(' ') });
+      document.querySelector(`.jump [data-to="${id}"]`)?.click();
+    }, to);
+  const drawn = () =>
+    page.evaluate(() => {
+      const arrow = document.querySelector('#board svg.arrow'),
+        board = document.querySelector('#board');
+      return (
+        !!arrow?.querySelector('path') &&
+        Math.abs(arrow.getBoundingClientRect().width - board.getBoundingClientRect().width) < 2
+      );
+    });
+  for (const [tab, what] of [
+    ['moves', '.mrow[data-play="exd5"]'],
+    ['moves', '.rep'],
+    ['plans', '.plan[data-ar]'],
+    ['plans', '.ref'],
+  ]) {
+    if (phone && tab === 'moves') continue; // nothing to point with
+    await line(tab);
+    await page.waitForTimeout(700);
+    const target = page.locator(what).first();
+    if (!(await target.count())) continue;
+    if (phone) await target.tap();
+    else {
+      await page.mouse.move(5, 5);
+      await page.mouse.move(
+        ...(await target.boundingBox().then((b) => [b.x + 12, b.y + b.height / 2, { steps: 12 }]))
+      );
+    }
+    await page.waitForTimeout(400);
+    if (!(await drawn())) wrong.push(`no arrow across the board for ${what}`);
+  }
+  return wrong;
+}
+
 const browser = await chromium.launch({
   executablePath: process.env.PLAYTEST_BROWSER || undefined,
 });
@@ -90,16 +131,17 @@ const sizes = [
   ['short-computer', { viewport: { width: 1280, height: 640 } }],
   ['phone', { viewport: { width: 375, height: 660 }, hasTouch: true, isMobile: true }],
   ['computer', { viewport: { width: 1366, height: 820 } }],
+  ['underneath', { viewport: { width: 1366, height: 820 } }, '#content=scroll'],
 ];
 await Promise.all(
-  sizes.map(async ([size, options]) => {
+  sizes.map(async ([size, options, version = '']) => {
     const page = await (await browser.newContext(options)).newPage();
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
     await page.route('https://cdn.jsdelivr.net/npm/chess.js*/**', (route) =>
       route.fulfill({ path: chessModule, contentType: 'text/javascript' })
     );
-    await page.goto(address, { waitUntil: 'domcontentloaded' });
+    await page.goto(address + version, { waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => window.explorer);
     await page.addScriptTag({ path: path.join(here, 'playtest.js') });
     await page.screenshot({ path: path.join(shots, `${size}-start.png`) });
@@ -110,6 +152,7 @@ await Promise.all(
     const space = await page.evaluate(() => window.fill());
     clock.push(Date.now());
     const walk = await page.evaluate(wander, 20);
+    walk.faults.push(...(await pointing(page, size === 'phone')));
     for (const part of ['moves', 'plans']) {
       await page.evaluate((id) => {
         const { NAMES, jump } = window.explorer;

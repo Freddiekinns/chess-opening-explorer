@@ -22,9 +22,9 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     cmp: false, // the levels table instead of the branches
     met: 'played',
     focus: null, // the move whose replies are open (one column only)
-    tabs: false, // computer: the content below as tabs, or as one scroll
-    sec: 'plans', // computer: which tab is open
-    tab: 'moves', // phone: which part is open
+    tabs: true, // computer: tabs beside the board, or everything underneath it
+    tab: 'moves', // tabs: the part you chose
+    now: 'moves', // tabs: the part showing, when this position lacks the one you chose
   };
   let POS = new Map(),
     PCS = {},
@@ -156,6 +156,12 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const A = S.arrow ? [].concat(S.arrow) : [];
     if (!A.length) return;
     const art = `<svg class="arrow" viewBox="0 0 8 8" style="z-index:3">${A.map((a) => {
+      if (a.sq) {
+        const [x, y] = xy(a.sq);
+        return a.ring
+          ? `<circle cx="${x + 0.5}" cy="${y + 0.5}" r=".45" fill="none" stroke="#6f8a3e" stroke-width=".08"/>`
+          : `<rect x="${x}" y="${y}" width="1" height="1" fill="#6f8a3e" opacity=".6"/>`;
+      }
       const [x1, y1] = xy(a.from),
         [x2, y2] = xy(a.to),
         X = x1 + 0.5,
@@ -296,8 +302,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
 
   /* ---- which layout ---- */
   const isBig = () => innerWidth >= 960;
-  const layout = () => (isBig() ? 'below' : 'phone');
-  const scroller = () => $(isBig() ? 'main' : '#panel');
+  const layout = () => (!isBig() ? 'phone' : S.tabs ? 'beside' : 'below');
+  const scroller = () => $(layout() === 'below' ? 'main' : '#panel');
 
   /* ---- what we know here ---- */
   function here() {
@@ -462,7 +468,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       K = kind === 'phone' ? 24 : Math.max(60, Math.min(320, spare)),
       grow = kind === 'phone' ? 0 : K,
       gut = kind === 'phone' ? 34 : 60,
-      two = kind === 'below' && W >= 600,
+      two = kind !== 'phone' && W >= 560,
       c1 = two ? Math.round((W - gut) * 0.55) : W - gut,
       x3 = gut + c1 + 44;
     if (!V.some((r) => r.san === S.focus)) S.focus = V[0].san;
@@ -504,20 +510,25 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const Q = replies(r)
         .filter((q, i) => !i || q.share >= 0.02)
         .slice(0, 5),
-      H = 46,
-      { x3, c2, top, h } = geo;
+      { x3, c2, top, h } = geo,
+      named = (q) => short(q.name, r.name || h.nm?.n),
+      // a long name gets the lines it needs; if they can't all fit, show fewer
+      tall = (q) => 46 + 18 * Math.min(2, Math.floor((named(q).length * 8.4) / (c2 - 60))),
+      sum = () => Q.reduce((t, q) => t + tall(q), 0);
+    while (Q.length > 2 && sum() > geo.H - top + 20) Q.pop();
+    const all = sum();
     geo.two = [];
     if (!Q.length)
       return `<p class="rep none" style="left:${x3}px;top:${r.y - 20}px;width:${c2}px">Too few games to show replies.</p>`;
-    const y0 = Math.max(
-      top,
-      Math.min(r.y - (Q.length * H) / 2, Math.max(top, geo.H - Q.length * H))
-    );
-    return Q.map((q, j) => {
-      const y = y0 + j * H,
-        nm = short(q.name, r.name || h.nm?.n);
+    const y0 = Math.max(top, Math.min(r.y - all / 2, Math.max(top, geo.H - all)));
+    let next = y0;
+    return Q.map((q) => {
+      const y = next,
+        H = tall(q),
+        nm = named(q);
+      next += H;
       geo.two.push({ k: r.san + ' ' + q.san, share: q.share, y: y + H / 2, y0: r.y });
-      return `<button class="rep" data-path="${esc(r.san + ' ' + q.san)}" data-san="${esc(q.san)}" data-f="${esc(r.san + ' ' + q.san)}" style="left:${x3}px;top:${y}px;width:${c2}px;height:${H}px"><i>${cell(q.share)}</i><span><b>${esc(num(S.i + 1, q.san))}</b>${nm ? `<small>${esc(nm)}</small>` : ''}</span></button>`;
+      return `<button class="rep" data-a="${r.from}${r.to} ${q.from}${q.to}" data-path="${esc(r.san + ' ' + q.san)}" data-san="${esc(q.san)}" data-f="${esc(r.san + ' ' + q.san)}" style="left:${x3}px;top:${y}px;width:${c2}px;height:${H}px"><i>${cell(q.share)}</i><span><b>${esc(num(S.i + 1, q.san))}</b>${nm ? `<small>${esc(nm)}</small>` : ''}</span></button>`;
     }).join('');
   }
   function point(san) {
@@ -627,7 +638,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       .map((q) => q)
       .filter(([side, parts]) => {
         const first = parts.find((x) => typeof x !== 'string');
-        return side === sideOf(S.i).toLowerCase() && first && legal.has(first[1]);
+        return side === sideOf(S.i).toLowerCase() && first && legal.has(first.a[0]);
       })
       .slice(0, 3);
   }
@@ -643,7 +654,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         ? `Too few games go past <b>${num0(j)}</b> to say what comes next.`
         : `<b>${num0(j)}</b> is rare here. Most players choose <b>${esc(num(j, usual.san))}</b>.`;
     const on = stillOn(h);
-    return `<div class="stop"><h2>Our numbers stop here</h2><p>${say}</p>${on.length ? `<div class="side"><h2>${sideOf(S.i)}’s usual plans</h2>${on.map((q, i) => plan(q[1], 'on-' + q[0] + i)).join('')}</div>` : ''}<div class="act"><button class="btn" data-go="${j}">Back to ${j ? num0(j - 1) : 'the start'}</button><a class="btn" target="_blank" rel="noopener" href="https://lichess.org/analysis/${esc(h.g.fen().replace(/ /g, '_'))}">Analyse on Lichess</a></div></div>`;
+    return `<div class="stop"><h2>Our numbers stop here</h2><p>${say}</p>${on.length ? `<div class="side"><h2>Common plans for ${sideOf(S.i)}</h2>${on.map((q, i) => plan(q[1], 'on-' + q[0] + i)).join('')}</div>` : ''}<div class="act"><button class="btn" data-go="${j}">Back to ${j ? num0(j - 1) : 'the start'}</button><a class="btn" target="_blank" rel="noopener" href="https://lichess.org/analysis/${esc(h.g.fen().replace(/ /g, '_'))}">Analyse on Lichess</a></div></div>`;
   }
   function drawMoves(h, how, tap) {
     const P = $('#moves-part'),
@@ -759,35 +770,52 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         `<section class="ix"><h2>${t}</h2>${L.map(([n, l], j) => `<button data-ix="${i}-${j}"><b>${esc(n)}</b><span>${esc(lineText(l.split(' ')))}</span></button>`).join('')}</section>`
     ).join('')}</div>`;
   const SHOW =
-    '<svg class="show" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="1.5"/><path d="M2 2h6v6H2zM8 8h6v6H8z"/></svg>';
+    '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="1.5"/><path d="M2 2h6v6H2zM8 8h6v6H8z"/></svg>';
+  // what each plan, and each move or square named in it, draws
+  const REFS = new Map();
+  const pinned = () => pin && $(`.plan[data-pin="${pin}"],.ref[data-pin="${pin}"]`);
   function plan(parts, id) {
     const p = [...parts];
     if (typeof p[0] === 'string') p[0] = p[0].replace(/^both sides:\s*/i, '');
     if (p[0] === '') p.shift();
     if (typeof p[0] === 'string') p[0] = p[0].charAt(0).toUpperCase() + p[0].slice(1);
-    const ar = p.flatMap((x) => (typeof x === 'string' ? [] : x.slice(1))),
-      text = p.map((x) => esc(typeof x === 'string' ? x : x[0])).join('');
-    return ar.length
-      ? `<button class="plan" data-pin="${id}" data-ar="${ar.join(' ')}" aria-pressed="false"><span>${text}</span>${SHOW}</button>`
-      : `<p class="plan"><span>${text}</span></p>`;
+    const refs = p.filter((x) => typeof x !== 'string');
+    REFS.set(id, refs);
+    const text = p
+      .map((x, i) => {
+        if (typeof x === 'string') return esc(x);
+        REFS.set(id + '.' + i, [x]);
+        const how = x.k ? ' area' : /[a-z]{4,}/.test(x.t) ? ' words' : '';
+        return `<button class="ref${how}" data-pin="${id}.${i}" aria-pressed="false">${esc(x.t)}</button>`;
+      })
+      .join('');
+    return refs.length
+      ? `<div class="plan" data-pin="${id}" data-ar><p>${text}</p>${refs.length > 1 ? `<button class="show" data-pin="${id}" aria-pressed="false" aria-label="Show the whole plan on the board">${SHOW}</button>` : ''}</div>`
+      : `<div class="plan"><p>${text}</p></div>`;
   }
+  const HINT = () =>
+    matchMedia('(hover:hover)').matches
+      ? 'Point at a plan, or one underlined move, to see it on the board'
+      : 'Tap an underlined move to see it on the board';
   function plans(h) {
     const Q = h.nm?.q;
     if (!Q?.length) return '';
     const G = { white: [], black: [], general: [] };
     Q.forEach((q) => G[q[0]].push(q[1]));
-    const part = (k, t) =>
-      G[k].length
-        ? `<div class="side"><h2>${t}</h2>${G[k].map((p, i) => plan(p, k + i)).join('')}</div>`
-        : '';
-    const c = [part('white', 'White’s plans'), part('black', 'Black’s plans')];
-    // your side first; off the usual path, the side that has to answer
-    const has = h.rec && rows(h.g, h.rec, S.lv, S.i).length;
-    if (has ? S.flip : S.i % 2) c.reverse();
-    const all = c.join('') + part('general', 'Plans for both sides');
-    if (!all) return '';
-    // the big board has scrolled away by now, so the plans bring their own
-    return `<section id="s-plans">${isBig() ? `<button class="diagram" data-to="board" aria-label="Back to the board"><span class="pboard"></span><small></small></button><div class="pcols">${all}</div>` : all}</section>`;
+    const all = [
+      ['white', 'White'],
+      ['black', 'Black'],
+      ['general', 'Both sides'],
+    ]
+      .map(([k, t]) =>
+        G[k].length
+          ? `<div class="side ${k}"><h3>${t}</h3>${G[k].map((p, i) => plan(p, k + i)).join('')}</div>`
+          : ''
+      )
+      .join('');
+    const text = `<h2>Common plans</h2><p class="hint" aria-live="polite">${HINT()}</p>${all}`;
+    // underneath, the big board has scrolled away, so the plans bring their own
+    return `<section id="s-plans">${layout() === 'below' ? `<button class="diagram" data-to="board" aria-label="Back to the board"><span class="pboard"></span><small></small></button><div class="pcols">${text}</div>` : text}</section>`;
   }
   const len = (s) =>
     s
@@ -837,7 +865,6 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   const stuck = () =>
     !!$('.jump') &&
     $('.jump').getBoundingClientRect().top <= $('main').getBoundingClientRect().top + 1;
-  // tabs: only the chosen part, or the first one there is
   const ORDER = ['plans', 'videos', 'studies', 'who'];
   // that part, or the one before it when this position has none
   const nearest = (k) => {
@@ -847,17 +874,11 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   // enough room at the end for the last part to reach the bar
   function tail() {
     const body = $('#read .rbody'),
-      end = $$('#read section:not([hidden])').at(-1);
+      end = $$('#read section').at(-1);
     if (!body || !end) return;
     body.style.paddingBottom = '0px';
     const under = body.getBoundingClientRect().bottom - end.getBoundingClientRect().top;
     body.style.paddingBottom = Math.max(0, $('main').clientHeight - 50 - under) + 'px';
-  }
-  function open() {
-    const on = nearest(S.sec);
-    $$('#read section').forEach((e) => (e.hidden = S.tabs && e.id !== 's-' + on));
-    document.body.classList.toggle('tabbed', S.tabs);
-    return on;
   }
   function small(g) {
     const e = $('.pboard');
@@ -885,56 +906,52 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   function drawRead(h) {
     const el = $('#read'),
       phone = layout() === 'phone',
-      side = h.rec && rows(h.g, h.rec, S.lv, S.i).length ? S.flip : 'off' + (S.i % 2),
+      below = layout() === 'below',
       now = [
         h.nm ? h.nm.k : S.i ? 'none' : 'start',
-        side,
         layout(),
-        phone ? S.tab : S.tabs,
+        below ? '' : S.tab,
         stillOn(h).length,
         MAS.has(key(h.g.fen())) ? S.i : '',
       ].join();
     const past = h.nm && h.ni < S.i;
     if (now !== shown) {
       const B = { plans: plans(h), videos: videos(h), studies: studies(h), who: masters(h) };
-      const tab = phone && S.i ? (S.tab === 'moves' || B[S.tab] ? S.tab : 'moves') : '';
-      const parts = phone ? PARTS : [...PARTS, ...(B.who ? [['who', 'Master games']] : [])],
+      const tab = S.i && B[S.tab] ? S.tab : 'moves';
+      S.now = phone && !S.i && S.tab !== 'moves' ? 'index' : tab;
+      const parts = !below ? PARTS : [...PARTS, ...(B.who ? [['who', 'Master games']] : [])],
         items = parts
           .map(([k, t]) => `<button data-to="${k}"${B[k] ? '' : ' disabled'}>${t}</button>`)
           .join('');
       const nav = S.i
-        ? `<nav class="jump" aria-label="${phone ? 'Parts of the page' : 'On this page'}">${phone ? '<button data-to="moves">Moves</button>' : ''}${items}${phone ? '' : `${h.nm ? `<button class="more-on" data-to="${ORDER.find((k) => B[k]) || 'plans'}"><span></span>${DOWN}</button>` : ''}<span class="stay"></span>`}</nav>`
+        ? `<nav class="jump" aria-label="${below ? 'On this page' : 'Parts of the page'}">${below ? '' : '<button data-to="moves">Moves</button>'}${items}${!below ? '' : `${h.nm ? `<button class="more-on" data-to="${ORDER.find((k) => B[k]) || 'plans'}"><span></span>${DOWN}</button>` : ''}<span class="stay"></span>`}</nav>`
         : phone
           ? `<nav class="jump"><button data-to="moves">Moves</button><button data-to="index">Openings</button></nav>`
           : '';
       const headg = `<div class="rhead"><h1 class="name">${h.nm ? split(h.nm.n) : S.i ? num0(S.i - 1) : ''}</h1><p class="past"></p>${h.nm?.d ? `<p class="lead">${esc(h.nm.d)}</p>` : ''}</div>`;
-      const spot = !phone && spy(),
+      const spot = below && spy(),
         spotTop = spot ? $('#s-' + spot)?.getBoundingClientRect().top : null,
-        low = !phone && stuck();
+        low = below && stuck();
       $('#head').innerHTML = phone ? '' : S.i ? headg : index();
       if (!S.i) el.innerHTML = phone ? nav + index() : '';
-      else if (phone) {
+      else if (!below) {
         el.innerHTML =
           nav +
           (tab === 'moves'
             ? ''
             : tab === 'plans'
-              ? headg + `<div class="rbody">${B.plans}${B.who}${full(h)}</div>`
+              ? `${phone ? headg : ''}<div class="rbody">${B.plans}${B.who}${full(h)}</div>`
               : `<div class="rbody">${B[tab]}${full(h)}</div>`);
       } else
         el.innerHTML =
           nav + `<div class="rbody">${B.plans}${B.videos}${B.studies}${B.who}${full(h)}</div>`;
-      if (!phone) {
-        open();
-        tail();
-      }
+      if (below) tail();
       el.querySelectorAll('.video img').forEach((i) => (i.onerror = () => i.remove()));
       const near = spotTop != null && nearest(spot),
         same = near && $('#s-' + near);
       if (near !== spot) S.at = null;
-      if (phone) scroller().scrollTop = 0;
-      else if (same && !same.hidden)
-        scroller().scrollTop += same.getBoundingClientRect().top - spotTop;
+      if (!below) scroller().scrollTop = 0;
+      else if (same) scroller().scrollTop += same.getBoundingClientRect().top - spotTop;
       else if (low) scroller().scrollTop = el.offsetTop;
       if (shown && !still())
         $$('#head .rhead,#read .rhead,#read .rbody').forEach((e) =>
@@ -946,9 +963,11 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     if (p)
       p.innerHTML = past ? `From <b>${num0(h.ni - 1)}</b>, the last move here with a name.` : '';
     $$('#read .plan[data-ar]').forEach((b) => {
-      const spent = !arrowsOf(b).length;
+      const moves = REFS.get(b.dataset.pin).some((x) => x.a.length),
+        spent = moves && !arrowsOf(b).some((a) => a.to);
       b.classList.toggle('mute', spent);
       b.hidden = !!past && spent; // its moves have been played since the text was written
+      b.querySelectorAll('.ref').forEach((r) => (r.disabled = !arrowsOf(r).length));
     });
     // the bar keeps the position with you once the board has gone
     const stay = $('.stay');
@@ -958,28 +977,35 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     if (more) more.firstChild.textContent = `More on the ${pageName(h.nm.n)}`;
     small(h.g);
     if ($('.diagram')) $('.diagram small').textContent = `After ${num(S.i - 1, S.line[S.i - 1])}`;
-    $('#moves-part').hidden = phone && S.tab !== 'moves';
+    $('#moves-part').hidden = !below && S.now !== 'moves' && S.now !== '';
     if ($('#moves-part').hidden) $('#moves-part').innerHTML = '';
   }
   // a plan's arrows, without any whose piece has since moved
   function arrowsOf(b) {
     const g = game(S.i),
+      id = b.dataset.pin,
+      refs = REFS.get(id) || [],
+      one = b.classList.contains('ref'),
       ends = new Set(),
       side = new Map(),
-      out = [];
-    for (const a of b.dataset.ar.split(' ')) {
-      const from = a.slice(0, 2),
-        to = a.slice(2);
-      if (!g.get(from) && !ends.has(from)) continue;
-      ends.add(to);
-      side.set(to, g.get(from)?.color || side.get(from));
-      out.push({
-        from,
-        to,
-        dim:
-          /white|black/.test(b.dataset.pin) &&
-          !b.dataset.pin.includes(side.get(to) === 'w' ? 'white' : 'black'),
-      });
+      out = [],
+      add = (a, faint) => {
+        const from = a.slice(0, 2),
+          to = a.slice(2);
+        if (!g.get(from) && !ends.has(from)) return;
+        ends.add(to);
+        side.set(to, g.get(from)?.color || side.get(from));
+        if (out.some((o) => o.from === from && o.to === to)) return;
+        const theirs =
+          /white|black/.test(id) && !id.includes(side.get(to) === 'w' ? 'white' : 'black');
+        out.push({ from, to, dim: faint || (!one && theirs) });
+      };
+    for (const x of refs) {
+      // on its own, a move shows the ones it follows, fainter, as the opening page does
+      if (one) (x.b || []).forEach((a) => add(a, true));
+      x.a.forEach((a) => add(a, one && x.l && !x.b));
+      (x.h || []).forEach((q) => out.unshift({ sq: q }));
+      (x.r || []).forEach((q) => g.get(q) && out.push({ sq: q, ring: true }));
     }
     return out;
   }
@@ -989,7 +1015,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const P = $('#panel').getBoundingClientRect(),
       L = $$('.plan[data-ar]:not(.mute)'),
       eye = P.top + 40 + (P.height - 40) * 0.5;
-    let b = pin && L.find((e) => e.dataset.pin === pin);
+    let b = pinned();
     b ||= L.filter(
       (e) => e.getBoundingClientRect().top < eye && e.getBoundingClientRect().bottom > P.top + 44
     ).at(-1);
@@ -997,10 +1023,14 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     lit(b);
   }
   function lit(b) {
-    $$('.plan.lit').forEach((e) => e !== b && e.classList.remove('lit'));
+    $$('.plan.lit,.ref.lit').forEach((e) => e !== b && e.classList.remove('lit'));
     b?.classList.add('lit');
     S.arrow = b ? arrowsOf(b) : null;
     arrow();
+    const hint = $('.hint'),
+      ref = b?.classList.contains('ref') && REFS.get(b.dataset.pin)[0];
+    // the same sentence the opening page puts under its diagram
+    if (hint) hint.textContent = ref ? ref.d : HINT();
   }
 
   /* ---- practice ---- */
@@ -1117,9 +1147,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     $('#flip').disabled = !!pr;
   }
   const spy = () => {
-    if (layout() === 'phone') return S.tab;
+    if (layout() !== 'below') return S.now;
     if (S.at && $('#s-' + S.at)) return S.at;
-    if (S.tabs) return open();
     const P = scroller(),
       t = P.getBoundingClientRect().top + 130;
     let at = '';
@@ -1132,7 +1161,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     settled = 0;
   const mark = () => {
     const a = spy();
-    document.body.classList.toggle('stuck', isBig() && stuck());
+    document.body.classList.toggle('stuck', layout() === 'below' && stuck());
     $$('.jump button').forEach((b) =>
       b.dataset.to === a
         ? b.setAttribute('aria-current', 'true')
@@ -1161,8 +1190,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     quiet = true;
     board(mv);
     document.body.dataset.lay = layout();
-    // on a computer the content sits under the board and the explorer, not beside them
-    const home = $(isBig() ? 'main' : '#panel');
+    const home = scroller();
     if ($('#read').parentElement !== home) home.append($('#read'));
     document.body.classList.toggle('practising', !!S.pr);
     if (S.pr) {
@@ -1186,19 +1214,21 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     $('#crumb').innerHTML = h.nm ? split(h.nm.n) : S.i ? num0(S.i - 1) : 'Explore';
     strip();
     if (pin && !S.pr) {
-      const b = $(`.plan[data-pin="${pin}"]`);
-      b?.setAttribute('aria-pressed', 'true');
+      const b = pinned();
       if (!b) pin = null;
+      press();
       lit(b);
     }
     mark();
     address();
   }
+  const press = () =>
+    $$('button[data-pin]').forEach((r) => r.setAttribute('aria-pressed', r.dataset.pin === pin));
   // refresh, or send the address to someone, and the position is still there
   function address() {
     if (S.pr) return;
     const p = [];
-    if (S.tabs) p.push('content=tabs');
+    if (!S.tabs) p.push('content=scroll');
     if (S.i) p.push('line=' + S.line.slice(0, S.i).map(encodeURIComponent).join('_'));
     if (S.flip) p.push('side=black');
     try {
@@ -1210,7 +1240,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   function fromAddress() {
     const p = new URLSearchParams(location.hash.slice(1)),
       g = new Chess();
-    S.tabs = p.get('content') === 'tabs';
+    S.tabs = p.get('content') !== 'scroll';
     S.flip = p.get('side') === 'black';
     try {
       for (const m of (p.get('line') || '').split('_').filter(Boolean)) S.line.push(g.move(m).san);
@@ -1224,8 +1254,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       p.classList.toggle('on', !!k && (p.dataset.f === k || k.startsWith(p.dataset.f + ' ')))
     );
   document.addEventListener('click', (e) => {
-    const b = e.target.closest('button');
-    if (!b || !POS.size) return;
+    const b = e.target.closest('button,a,.plan[data-ar]');
+    if (!b || b.matches('a') || !POS.size) return;
     const d = b.dataset;
     if (busy && b.id !== 'out') return;
     if (d.play) play([d.play]);
@@ -1240,7 +1270,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       $('.find').classList.remove('open');
       jumpTo(n.line);
     } else if (d.to) {
-      if (layout() === 'phone') {
+      if (layout() !== 'below') {
         S.tab = d.to;
         clear();
         draw();
@@ -1251,11 +1281,6 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         if (d.to === 'board') {
           S.at = null;
           top(0);
-        } else if (S.tabs) {
-          S.sec = d.to;
-          open();
-          tail();
-          top($('#read').offsetTop);
         } else {
           S.at = d.to;
           top($('#read').offsetTop + $('#s-' + d.to).offsetTop - 50);
@@ -1264,10 +1289,11 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       }
     } else if (d.pin) {
       pin = pin === d.pin ? null : d.pin;
-      $$('.plan[data-pin]').forEach((r) => r.setAttribute('aria-pressed', r.dataset.pin === pin));
-      lit(pin ? b : null);
+      press();
+      lit(pinned());
     } else if (d.lay) {
       S.tabs = d.lay === 'tabs';
+      $('main').scrollTop = 0;
       shown = '';
       draw();
       opts();
@@ -1334,9 +1360,9 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       o.hidden = !show;
       $('#vers').setAttribute('aria-expanded', show);
     }
-    o.innerHTML = `<p>Content under the board</p><span class="seg">${[
-      ['scroll', 'One scroll'],
+    o.innerHTML = `<p>Plans, videos and studies</p><span class="seg">${[
       ['tabs', 'Tabs'],
+      ['scroll', 'Underneath'],
     ]
       .map(
         ([a, t]) =>
@@ -1394,18 +1420,21 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const over = (el, dx = 0, dy = 1) => {
       if (S.pr) return;
       const row = el.closest('.mrow[data-play]'),
-        plan = el.closest('.plan[data-ar]'),
+        plan = el.closest('.ref:enabled') || el.closest('.plan[data-ar]'),
         a = el.closest('[data-a]');
       clearTimeout(aim);
       // moving right, towards the replies, should not open the rows you cross
       if (row) aim = setTimeout(() => point(row.dataset.play), dx > 2 && dx > dy * 0.5 ? 320 : 90);
       light(el.closest('button[data-f]')?.dataset.f);
-      if (plan) lit(plan);
+      // as on the opening page, reading across the text doesn't flicker the board
+      if (plan) aim = setTimeout(() => lit(plan), 150);
       else if (a) {
         lit(null);
-        S.arrow = { from: a.dataset.a.slice(0, 2), to: a.dataset.a.slice(2) };
+        S.arrow = a.dataset.a
+          .split(' ')
+          .map((m, i, all) => ({ from: m.slice(0, 2), to: m.slice(2), dim: i < all.length - 1 }));
         arrow();
-      } else lit(pin ? $(`.plan[data-pin="${pin}"]`) : null);
+      } else lit(pinned());
     };
     $('main').addEventListener('pointermove', (e) => {
       if (quiet) {
@@ -1426,13 +1455,18 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     $('main').addEventListener('pointerleave', () => {
       clearTimeout(aim);
       light();
-      if (!S.pr) lit(pin ? $(`.plan[data-pin="${pin}"]`) : null);
+      if (!S.pr) lit(pinned());
     });
   }
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       $('#hits').hidden = true;
       $('.find').classList.remove('open');
+      if (pin) {
+        pin = null;
+        press();
+        lit(null);
+      }
     }
     if (S.pr || busy || /SELECT|INPUT/.test(e.target.tagName)) return;
     if (e.key === 'ArrowLeft') go(S.i - 1);
@@ -1441,7 +1475,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   $('main').addEventListener('focusin', (e) => {
     if (!e.target.matches(':focus-visible')) return;
     const b = e.target.closest('.mrow[data-play]'),
-      p = e.target.closest('.plan[data-ar]');
+      p = e.target.closest('.ref') || e.target.closest('.plan[data-ar]');
     if (b) point(b.dataset.play);
     if (p) lit(p);
   });

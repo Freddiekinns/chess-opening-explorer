@@ -288,7 +288,8 @@ main {
 #board .no {
   background: rgba(165, 92, 81, 0.65);
 }
-svg.arrow {
+#board svg.arrow,
+.pboard svg.arrow {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -665,9 +666,10 @@ section > h2 {
   display: block;
   color: var(--soft);
   font-size: 13.5px;
-  white-space: nowrap;
   overflow: hidden;
-  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
 }
 .rep.none {
   color: var(--mute);
@@ -720,6 +722,10 @@ section > h2 {
 .stop p {
   color: var(--soft);
   max-width: 44ch;
+}
+.stop .plan p {
+  color: var(--ink);
+  max-width: none;
 }
 .stop h2 {
   font: 700 18px/1.3 var(--head);
@@ -851,49 +857,127 @@ section {
 section > h2 {
   margin-bottom: 8px;
 }
+#s-plans h2 {
+  font: 700 18px/1.25 var(--head);
+  margin-bottom: 4px;
+}
+/* one line kept for the longest sentence a move gets, so nothing below it jumps */
+.hint {
+  min-height: 42px;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--soft);
+  margin-bottom: 6px;
+}
 .side + .side {
-  margin-top: 28px;
+  margin-top: 20px;
 }
 .side h2 {
   margin-bottom: 4px;
 }
+.side h3 {
+  margin: 0 0 2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 700 16px/1.4 var(--head);
+}
+.side h3::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--d);
+}
+.side.white h3::before {
+  background: var(--w);
+}
+.side.black h3::before {
+  background: var(--b);
+}
 .plan {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 16px;
-  gap: 14px;
+  grid-template-columns: minmax(0, 1fr) 32px;
+  gap: 8px;
   width: calc(100% + 16px);
   margin: 0 -8px;
-  padding: 9px 8px;
+  padding: 7px 0 7px 8px;
   border-radius: 6px;
-  line-height: 1.5;
-  color: var(--ink);
+  line-height: 1.6;
 }
-.plan .show path {
-  fill: var(--mute);
-  stroke: none;
-}
-.plan.lit .show path {
-  fill: var(--note);
+.plan[data-ar] {
+  cursor: pointer;
 }
 .plan .show {
+  width: 32px;
+  height: 32px;
+  margin: -4px 0;
+  display: grid;
+  place-items: center;
+}
+.show svg {
   width: 16px;
   height: 16px;
-  margin-top: 4px;
   fill: none;
   stroke: var(--mute);
   stroke-width: 1.25;
 }
+.show path {
+  fill: var(--mute);
+  stroke: none;
+}
 .plan.lit {
   background: rgba(155, 178, 106, 0.13);
 }
-.plan.lit .show {
+.plan.lit .show svg {
   stroke: var(--note);
+}
+.plan.lit .show path {
+  fill: var(--note);
+}
+/* a move, route or piece you can see on the board, as on the opening page */
+.ref {
+  position: relative;
+  padding: 0 2px;
+  border-radius: 4px;
+  font-family: ui-monospace, 'SF Mono', Consolas, monospace;
+  font-size: 0.95em;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--note) 80%, transparent);
+  text-underline-offset: 3px;
+}
+.ref::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+}
+.ref.area,
+.ref.words {
+  font-family: inherit;
+  font-size: inherit;
+}
+.ref.area {
+  text-decoration-style: dotted;
+}
+.ref:disabled {
+  text-decoration: none;
+}
+.ref[aria-pressed='true'] {
+  box-shadow: 0 0 0 1px var(--note);
+}
+.ref.lit {
+  background: var(--note);
+  color: var(--base);
+  text-decoration: none;
 }
 #read .side:not(:has(.plan:not([hidden]))) {
   display: none;
 }
 .plan.mute .show {
   visibility: hidden;
+}
+.plan.mute {
+  cursor: default;
 }
 .video {
   display: flex;
@@ -980,6 +1064,12 @@ section > h2 {
 
 /* phone: one part at a time */
 @media (max-width: 959px) {
+  .hint {
+    min-height: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
   #s-videos > h2,
   #s-studies > h2 {
     display: none;
@@ -1174,161 +1264,221 @@ section > h2 {
     flex: 1;
   }
 
-  /* under it */
-  #read {
-    display: block;
-    grid-column: 1/-1;
-    position: relative;
+  @media (min-width: 1200px) {
+    .hint {
+      min-height: 21px;
+    }
   }
-  .jump {
-    height: 50px;
-    margin: 0 calc(-1 * var(--side));
-    padding: 0 var(--side);
-    gap: 28px;
-    align-items: stretch;
-    font-size: 16px;
+  /* tabs beside the board: the board stays put, and only this side can scroll */
+  [data-lay='beside'] {
+    --bs: min(calc(100dvh - 60px - 20px - 48px - 12px), 53vw, 900px);
+    --bs: round(down, min(calc(100dvh - 60px - 20px - 48px - 12px), 53vw, 900px), 8px);
+    main {
+      grid-template-rows: minmax(0, 1fr);
+      align-content: stretch;
+      overflow: hidden;
+    }
+    #panel {
+      overflow: hidden auto;
+      scrollbar-gutter: stable;
+      padding-right: 8px;
+    }
+    #head,
+    #now {
+      flex: none;
+      order: -2;
+    }
+    .jump {
+      height: 46px;
+      margin-top: 14px;
+      padding: 0;
+      border-top: 0;
+      font-size: 16px;
+    }
+    #moves-part {
+      padding-top: 14px;
+    }
+    .rbody > section:first-child {
+      margin-top: 18px;
+    }
+    #s-videos > h2,
+    #s-studies > h2 {
+      display: none;
+    }
+    #s-videos .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .video {
+      display: block;
+      padding: 0;
+    }
+    .video img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16/9;
+      margin-bottom: 8px;
+    }
+    .full {
+      margin: 24px 0;
+    }
   }
-  .stay {
-    display: flex;
-    align-items: center;
-    gap: 2px;
-    margin-left: auto;
-    visibility: hidden;
-    white-space: nowrap;
-  }
-  .stuck .stay {
-    visibility: visible;
-  }
-  /* until the bar sticks, it says there is more below */
-  .more-on {
-    position: absolute;
-    right: var(--side);
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .stuck .more-on {
-    display: none;
-  }
-  .stay b {
-    font: 700 16px/1.2 var(--head);
-    color: var(--ink);
-    margin-right: 10px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    max-width: 34vw;
-  }
-  .stay b em {
-    font-style: normal;
-    color: var(--orange-text);
-  }
-  .stay span {
-    min-width: 52px;
-    text-align: center;
-    color: var(--ink);
-  }
-  .stay svg {
-    width: 18px;
-    height: 18px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.75;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-  .stay button {
-    display: grid;
-    place-items: center;
-    min-width: 36px;
-  }
-  .stay button:last-child {
-    margin-left: 16px;
-  }
-  section > h2 {
-    font-size: 22px;
-    margin-bottom: 14px;
-  }
-  #read .rbody > section,
-  #read .rbody > section:first-child {
-    margin-top: 0;
-    padding: 32px 0 40px;
-  }
-  #read .rbody > section + section {
-    border-top: 1px solid var(--line);
-  }
-  .tabbed #read .rbody > section + section {
-    border-top: 0;
-  }
-  #read .rbody {
-    min-height: calc(100dvh - 110px);
-  }
-  #s-plans {
-    display: grid;
-    grid-template-columns: clamp(280px, 25vw, 360px) minmax(0, 1fr);
-    gap: 48px;
-    align-items: start;
-  }
-  .pcols {
-    max-width: 640px;
-  }
-  .stop .side {
-    max-width: 560px;
-  }
-  .diagram {
-    display: block;
-    width: 100%;
-  }
-  .diagram small {
-    display: block;
-    margin-top: 8px;
-    font-size: 14px;
-    color: var(--mute);
-  }
-  .pboard {
-    display: block;
-    position: relative;
-    aspect-ratio: 1;
-    border-radius: 4px;
-    overflow: hidden;
-    background: conic-gradient(
-        var(--dark) 25%,
-        var(--light) 0 50%,
-        var(--dark) 0 75%,
-        var(--light) 0
-      )
-      0 0/25% 25%;
-  }
-  .pboard > div {
-    position: absolute;
-    width: 12.5%;
-    height: 12.5%;
-  }
-  #s-videos .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 28px 24px;
-  }
-  .video {
-    display: block;
-    padding: 0;
-  }
-  .video img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16/9;
-    margin-bottom: 10px;
-  }
-  #s-studies .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-    gap: 8px 48px;
-  }
-  .gm {
-    max-width: 560px;
-  }
-  .full {
-    margin: 0;
-    padding: 8px 0 64px;
+
+  /* underneath */
+  [data-lay='below'] {
+    #read {
+      display: block;
+      grid-column: 1/-1;
+      position: relative;
+    }
+    .jump {
+      height: 50px;
+      margin: 0 calc(-1 * var(--side));
+      padding: 0 var(--side);
+      gap: 28px;
+      align-items: stretch;
+      font-size: 16px;
+    }
+    .stay {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      margin-left: auto;
+      visibility: hidden;
+      white-space: nowrap;
+    }
+    &.stuck .stay {
+      visibility: visible;
+    }
+    /* until the bar sticks, it says there is more below */
+    .more-on {
+      position: absolute;
+      right: var(--side);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    &.stuck .more-on {
+      display: none;
+    }
+    .stay b {
+      font: 700 16px/1.2 var(--head);
+      color: var(--ink);
+      margin-right: 10px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 34vw;
+    }
+    .stay b em {
+      font-style: normal;
+      color: var(--orange-text);
+    }
+    .stay span {
+      min-width: 52px;
+      text-align: center;
+      color: var(--ink);
+    }
+    .stay svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .stay button {
+      display: grid;
+      place-items: center;
+      min-width: 36px;
+    }
+    .stay button:last-child {
+      margin-left: 16px;
+    }
+    section > h2 {
+      font-size: 22px;
+      margin-bottom: 14px;
+    }
+    #read .rbody > section,
+    #read .rbody > section:first-child {
+      margin-top: 0;
+      padding: 32px 0 40px;
+    }
+    #read .rbody > section + section {
+      border-top: 1px solid var(--line);
+    }
+    #read .rbody {
+      min-height: calc(100dvh - 110px);
+    }
+    #s-plans {
+      display: grid;
+      grid-template-columns: clamp(280px, 25vw, 360px) minmax(0, 1fr);
+      gap: 48px;
+      align-items: start;
+    }
+    .pcols {
+      max-width: 640px;
+    }
+    .stop .side {
+      max-width: 560px;
+    }
+    .diagram {
+      display: block;
+      width: 100%;
+    }
+    .diagram small {
+      display: block;
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--mute);
+    }
+    .pboard {
+      display: block;
+      position: relative;
+      aspect-ratio: 1;
+      border-radius: 4px;
+      overflow: hidden;
+      background: conic-gradient(
+          var(--dark) 25%,
+          var(--light) 0 50%,
+          var(--dark) 0 75%,
+          var(--light) 0
+        )
+        0 0/25% 25%;
+    }
+    .pboard > div {
+      position: absolute;
+      width: 12.5%;
+      height: 12.5%;
+    }
+    #s-videos .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 28px 24px;
+    }
+    .video {
+      display: block;
+      padding: 0;
+    }
+    .video img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16/9;
+      margin-bottom: 10px;
+    }
+    #s-studies .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 8px 48px;
+    }
+    .gm {
+      max-width: 560px;
+    }
+    .full {
+      margin: 0;
+      padding: 8px 0 64px;
+    }
   }
 }
 @media (prefers-reduced-motion: no-preference) {

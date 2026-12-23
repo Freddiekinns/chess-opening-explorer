@@ -107,6 +107,28 @@ taken as given:
 - **Link each master game and name the event.** The prototype's sample has
   neither. The real page needs both.
 
+## Second try: tabs beside the board
+
+The owner still wasn't sure about scrolling, asked why tabs were being argued
+against, wanted plan arrows on the actual board, and wanted plans to work as
+they do on the opening pages, with single moves shown as well as whole plans.
+
+The case against tabs had been about tabs underneath the board, which still make
+you scroll to reach them. Beside the board they don't, so the recommendation
+changed:
+
+- Every part is one click away on the first screen. On the opening page only 15
+  of 108 phone visitors ever had the videos on screen.
+- The large board is always there, so plans draw on it and need no second board.
+- There is no jump bar to make room for, so the board grows again.
+- Computer and phone now share one structure.
+
+What it costs: next moves and plans are not on screen together.
+
+It also turned up a fault from the round before. Arrows on the main board were
+drawn tiny in one corner, and no check caught it because none pointed at
+anything. The playtest now does.
+
 ## Suggested and turned down
 
 - **A bigger board on a phone.** It would push the next moves off the first

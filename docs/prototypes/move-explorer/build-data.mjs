@@ -50,7 +50,11 @@ const videos = Object.fromEntries(
 );
 const studies = read('api/data/courses.json');
 
-/** A plan as text and the moves in it: "Play ", ["...c5", "c7c5"], " early". */
+/**
+ * A plan as text and the references in it, as the opening page draws them:
+ * "Play ", { t: "...c5", a: ["c7c5"], d: "Black plays the pawn to c5" }, " early".
+ * b: moves it follows. h, r: squares and pieces to mark. k: a square, not a move.
+ */
 function planParts(fen, plan) {
   const parsed = parsePlan(fen, plan);
   const parts = [];
@@ -58,8 +62,20 @@ function planParts(fen, plan) {
     const part =
       typeof segment === 'string'
         ? segment
-        : segment.status !== 'invalid' && segment.arrows.length
-          ? [segment.text, ...segment.arrows.map((arrow) => arrow.from + arrow.to)]
+        : segment.status !== 'invalid' &&
+            segment.arrows.length + segment.highlight.length + segment.rings.length
+          ? {
+              t: segment.text,
+              a: segment.arrows.map((arrow) => arrow.from + arrow.to),
+              ...(segment.before?.length && {
+                b: segment.before.map((arrow) => arrow.from + arrow.to),
+              }),
+              ...(segment.highlight.length && { h: segment.highlight }),
+              ...(segment.rings.length && { r: segment.rings }),
+              ...(segment.kind === 'square' && { k: 1 }),
+              ...(segment.status === 'later' && { l: 1 }),
+              d: british(segment.description),
+            }
           : segment.text;
     if (typeof part === 'string' && typeof parts.at(-1) === 'string') {
       parts[parts.length - 1] += part;

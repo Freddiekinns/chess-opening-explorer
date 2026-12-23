@@ -62,10 +62,12 @@ still in a normal opening.
 - Every move shows how often it is played and how often it wins, side by side
   and labelled. After a move, the page says in words what it means.
 - Comparing levels is there when asked for, never the default view.
-- The one-page structure led by the map is the right direction (2026-12-23). The
-  board and explorer come first and the content goes underneath them (his
-  suggestion, 2026-12-23, after finding three columns too much and the board too
-  small). Scroll or tabs for that content is still open.
+- The one-page structure led by the map is the right direction (2026-12-23).
+  Three columns were too much and the board was too small: he wants a big board.
+- Changing tab must not scroll the page. He leans towards tabs over one scroll,
+  but has not made the final call.
+- Plans are drawn on the actual board, and look and work as Common plans does on
+  the opening pages, with single moves shown as well as the whole plan.
 - It must not look or feel vibe-coded. He likes WhyThisMove's idea and not its
   finish.
 
@@ -154,22 +156,27 @@ The board stays put and everything else moves beside it (computer) or under it
 `docs/reviews/2026-12-23-move-explorer-design-review.md` says why each part is
 as it is.
 
-**On a computer the first screen is the board and the explorer.** The board is
-as large as the window allows, about 585px on a 1366x768 screen against about
-430px on today's opening page. Beside it: title, two sentences, the result bar
-and the next moves, with the replies to one of them where there is room (always
-from about 1300px).
+**On a computer the board stays put and everything else is in tabs beside it:**
+Moves, Plans, Videos, Studies, the same four as on a phone. The title, two
+sentences and the result bar sit above the tabs and don't change with them. The
+board is as large as the window allows, about 625px on a 1366x768 screen against
+about 430px on today's opening page. Changing tab never scrolls the page. If a
+tab holds more than fits, only that side scrolls. The tab you chose stays open
+as you play, so you can play on with the plans in view.
 
-**The content goes underneath, across the full width:** plans, videos, studies,
-master games, link to the full page. A bar sits at the bottom of the first
-screen and sticks to the top once you scroll. It jumps between the parts, and
-then also holds the opening's name, back and forward, and "Back to the board",
-so you can step through a line while reading.
+The other version in the prototype puts plans, videos and studies underneath in
+one scroll, with a bar that sticks to the top and a second, smaller board beside
+the plans, because the large one has scrolled away.
 
-- **One scroll (recommended)** or **tabs**. Tabs hide the videos behind a click,
-  and some parts fill only a third of a computer screen.
-- **Plans bring a smaller board**, because their arrows need one and the large
-  board has scrolled away.
+**Plans work as they do on the opening pages:** "Common plans", then White,
+Black and Both sides, with each move, route, square or piece underlined.
+Pointing at an underlined move draws only that move on the main board, with any
+move it follows drawn fainter, and says it in words. Pointing at the rest of the
+line draws the whole plan. A click keeps it there and Escape clears it. The
+build should reuse `parsePlan` and the opening page's reference styles, not
+write new ones.
+
+**Pointing at a next move, or a reply to it, draws it on the main board.**
 
 **On a phone:** board, move list, then four parts one at a time: Moves, Plans,
 Videos, Studies. They never change place, and an empty one is dimmed. Moves
@@ -329,8 +336,8 @@ Launch waits for both.
 
 ## Open for the owner
 
-1. The content under the board on a computer: one scroll with a jump bar
-   (recommended), or tabs.
+1. Where plans, videos and studies go on a computer: tabs beside the board
+   (recommended, and where the owner is leaning), or underneath in one scroll.
 2. Whether to rewrite the opening text from the researched notes, as in the 32
    samples. It decides how good this page feels more than the layout does.
 3. The name and place in the menu. "Explore" sits oddly beside "Discover", and

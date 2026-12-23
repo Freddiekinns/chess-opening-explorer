@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "rn1q1rk1/pp3pbp/3p1np1/2pP4/4PPb1/2N2N2/PP2B1PP/R1BQ1RK1 b - - 6 10",
+      "name": "Benoni: Four Pawns, 9.Be2 Bg4 10.O-O",
+      "eco": "A68",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "...Bxf3 does not damage White's pawns, because the e2-bishop recaptures; the f3-knight's support of e5 is the point of the trade.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kb1r/pp2pppp/1qNp1n2/8/2B1P3/2N5/PPP2PPP/R1BQK2R b KQkq - 0 7",
+      "name": "Sicilian: Sozin, Benko, 7.Nxc6",
+      "eco": "B57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "After 7...bxc6 Black's c-pawn covers d5, so White does not control that square; the overview had it the wrong way round.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/p1p2ppp/1p2p3/3p4/3PP3/8/PPPN1PPP/R1BQKBNR w KQkq - 0 4",
+      "name": "French: Tarrasch, 3...b6",
+      "eco": "C03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "needs-research",
+      "notes": "needs-research: plan 2 keeps its old text (British spelling only). Rewrites adding the ...Ba6 bishop trade were rejected because, once White's c-pawn has moved and before Black castles, Bxa6 Nxa6 and Qa4+ wins the loose knight; when the trade is safe needs a sourced check. The overview and plan 3 (Bb5+ in place of c4) were rewritten and accepted."
+    },
+    {
+      "fen": "rnbqkb1r/ppp1p1pp/3p1n2/5p2/3P4/6P1/PPP1PPBP/RNBQK1NR w KQkq - 0 4",
+      "name": "Antoshin-Hort Variation, Dutch",
+      "eco": "A81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's break is ...e5, so controlling e4 does not stop it; plan 4 was vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "1rbqk1nr/pp2ppbp/2np2p1/2p5/4P3/2NPB1P1/PPPQ1PBP/R3K1NR b KQk - 3 7",
+      "name": "Sicilian: Closed, 6.Be3 Rb8 7.Qd2",
+      "eco": "B26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling queenside walks into Black's ...b5-b4 attack, so it is not the usual plan; the Bh6 trade was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/1p3ppp/p7/2pp4/3P4/5N2/PPPN1PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "French: Tarrasch, Open, 4.exd5 exd5 5.Ngf3 a6",
+      "eco": "C08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The structure only becomes an isolated pawn after an exchange on c5; what ...a6 costs was not said.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkbnr/pp1b1ppp/8/1Bpp4/3P4/8/PPPN1PPP/R1BQK1NR w KQkq - 2 6",
+      "name": "French: Tarrasch, Open, 4.exd5 exd5 5.Bb5+ Bd7",
+      "eco": "C08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's main try 6.Qe2+ and Black's piece play were missing; plans 2 and 3 were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 2",
+      "name": "Grob: 1...e5",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "2.f4 allows 2...Qh4 checkmate at once; the page called it an aggressive gambit and recommended 2...exf4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/3ppppp/5n2/1NpP4/1p2P3/8/PP3PPP/R1BQKBNR b KQkq - 1 7",
+      "name": "Benko Gambit: Zaitsev Variation, Nescafe Frappe Attack",
+      "eco": "A57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The trap behind 7.Nb5 (7...Nxe4 8.Qe2, threatening a smothered mate on d6) was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/3p1np1/2pP4/2P1P3/2N2P2/PP2N1PP/R1BQKB1R b KQ - 0 7",
+      "name": "King's Indian: Saemisch, 5...O-O 6.Nge2 c5 7.d5",
+      "eco": "E81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The knight on e2 shuts in the f1-bishop, which was not mentioned; plan 4 was vague.",
+      "severity": "minor"
+    }
+  ]
+}

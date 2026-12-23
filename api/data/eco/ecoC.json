@@ -8177,7 +8177,7 @@
     "name": "French: Tarrasch, 3...b6",
     "scid": "C03c",
     "analysis_json": {
-      "description": "The 3...b6 variation of the Tarrasch French is a rare and flexible sideline where Black immediately seeks to solve the problem of the 'bad' French bishop by preparing a fianchetto. This leads to a strategic, often quiet game where Black aims for a solid, if slightly passive, setup, putting long-term pressure on White's center. It suits players who enjoy unconventional positions and prefer to outmaneuver their opponents rather than engage in sharp, theoretical battles.",
+      "description": "In the French, Black's light-squared bishop is often stuck behind the pawn on e6. The rare 3...b6 deals with that at once: the bishop can go to b7, where it supports the d5-pawn and gets a long open diagonal if Black plays ...dxe4, or to a6, where it offers to trade itself for White's active bishop. The drawback is that it takes time. White builds a natural set-up with Ngf3, Bd3 and c3 and keeps more space. Black gets a solid, slightly passive position that opponents are unlikely to have studied.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -8216,9 +8216,9 @@
         "Space Advantage vs Solid Structure"
       ],
       "common_plans": [
-        "White: Solidify the center with c3, develop with Ngf3 and Bd3, and use the space advantage to build a kingside attack.",
-        "Black: Complete the fianchetto with ...Bb7, control the e4-square, and challenge White's center with ...c5 at an opportune moment.",
-        "White: Play c4 to immediately challenge Black's setup and fight for a central space advantage.",
+        "White: Solidify the centre with c3, develop with Ngf3 and Bd3, and use the space advantage to build a kingside attack.",
+        "Black: Complete the fianchetto with ...Bb7, control the e4-square, and challenge White's centre with ...c5 at an opportune moment.",
+        "White: Consider the check Bb5+ first. If Black blocks with ...c6, the c-pawn then needs an extra move to attack White's centre.",
         "Black: Develop the kingside with ...Nf6 and ...Be7, aiming for a solid setup before undertaking active operations."
       ],
       "version": "1.0",
@@ -13736,7 +13736,7 @@
     "name": "French: Tarrasch, Open, 4.exd5 exd5 5.Bb5+ Bd7",
     "scid": "C08d",
     "analysis_json": {
-      "description": "The Open Tarrasch is a dynamic and theoretically rich response to the French Defense, leading to positions centered around an Isolated Queen's Pawn (IQP). Unlike typical closed French structures, this opening creates an open game with active piece play and clear plans for both sides. It is ideal for strategic players who enjoy fighting for the initiative and understand the nuances of playing with or against an IQP.",
+      "description": "White checks on b5 and Black calmly blocks with the bishop, offering a trade. White often continues with 6.Qe2+, and after 6...Be7 7.dxc5 is a pawn up for the moment. Black castles soon and usually wins it back. The d5-pawn tends to end up isolated, which sets the theme of the game: White would like to trade pieces and attack the pawn in an endgame, while Black uses the open lines to stay active. It is one of the more open branches of the French.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -13776,8 +13776,8 @@
       ],
       "common_plans": [
         "White's Plan: Blockade the isolated d5-pawn (often with a knight on d4), exchange pieces to reduce Black's attacking potential, and exploit the weak pawn in the endgame.",
-        "Black's Plan: Use the d5-pawn as a springboard for piece activity and a kingside attack, avoid premature exchanges, and seek to create threats before the pawn becomes a long-term weakness.",
-        "Both sides fight for control of the key d4 and e5 squares, which dictates the flow of the middlegame."
+        "Black's Plan: Castle quickly, win back the c5-pawn, and use the open e-file and the e4-square, which the d5-pawn supports.",
+        "White's Plan: Play Qe2+ to make castling awkward for a moment, then take on c5 and hold the pawn for a while with Nb3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:46:54.227Z"
@@ -14084,7 +14084,7 @@
     "name": "French: Tarrasch, Open, 4.exd5 exd5 5.Ngf3 a6",
     "scid": "C08h",
     "analysis_json": {
-      "description": "This variation of the Open Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position, which dictates the strategic plans for both sides. Black accepts a potential long-term structural weakness (the d5 pawn) in exchange for active pieces, open lines, and dynamic attacking chances. The move 5...a6 is a subtle, modern refinement that prevents annoying knight jumps to b5 and prepares queenside expansion, suiting strategic players who enjoy navigating complex, double-edged positions.",
+      "description": "In this line of the French Black often ends up with an isolated pawn on d5, once White has exchanged on c5. It gives Black open lines and easy development, but it needs looking after for the rest of the game. The point of 5...a6 is to rule out the check on b5, which White often uses to develop with gain of time. It costs a move, but the pawn may also help Black to gain queenside space with ...b5. White's knights aim for d4, the square in front of the isolated pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -14128,7 +14128,7 @@
       ],
       "common_plans": [
         "Black's Plan: Develop pieces actively to support the d5 pawn, use the open e and c-files for pressure, and often launch a kingside attack before the IQP becomes a decisive weakness. Prepare ...b5 to gain queenside space.",
-        "White's Plan: Blockade the d5 pawn (often with a knight on d4), control the d4 square, exchange minor pieces to reduce Black's attacking potential, and aim to transition into a favorable endgame where the isolated pawn is a clear target."
+        "White's Plan: Blockade the d5 pawn (often with a knight on d4), control the d4 square, exchange minor pieces to reduce Black's attacking potential, and aim to transition into a favourable endgame where the isolated pawn is a clear target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:48:42.210Z"

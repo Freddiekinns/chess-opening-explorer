@@ -52774,5 +52774,65 @@
     "verdict": "fixed",
     "contentHash": "8843a18b5a7a68c8",
     "notes": "White gave up the dark-squared bishop, not the light-squared one; plans 3 and 4 were generic."
+  },
+  "rn1q1rk1/pp3pbp/3p1np1/2pP4/4PPb1/2N2N2/PP2B1PP/R1BQ1RK1 b - - 6 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "8a3a1fd7ee85ff87",
+    "notes": "...Bxf3 does not damage White's pawns, because the e2-bishop recaptures; the f3-knight's support of e5 is the point of the trade."
+  },
+  "r1b1kb1r/pp2pppp/1qNp1n2/8/2B1P3/2N5/PPP2PPP/R1BQK2R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "79fb994733cd2221",
+    "notes": "After 7...bxc6 Black's c-pawn covers d5, so White does not control that square; the overview had it the wrong way round."
+  },
+  "rnbqkbnr/p1p2ppp/1p2p3/3p4/3PP3/8/PPPN1PPP/R1BQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "needs-research",
+    "contentHash": "666089eece01d41a",
+    "notes": "needs-research: plan 2 keeps its old text (British spelling only). Rewrites adding the ...Ba6 bishop trade were rejected because, once White's c-pawn has moved and before Black castles, Bxa6 Nxa6 and Qa4+ wins the loose knight; when the trade is safe needs a sourced check. The overview and plan 3 (Bb5+ in place of c4) were rewritten and accepted."
+  },
+  "rnbqkb1r/ppp1p1pp/3p1n2/5p2/3P4/6P1/PPP1PPBP/RNBQK1NR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "8f70cbb1e898ec8d",
+    "notes": "Black's break is ...e5, so controlling e4 does not stop it; plan 4 was vague."
+  },
+  "1rbqk1nr/pp2ppbp/2np2p1/2p5/4P3/2NPB1P1/PPPQ1PBP/R3K1NR b KQk - 3 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "63f754b8402e6da6",
+    "notes": "Castling queenside walks into Black's ...b5-b4 attack, so it is not the usual plan; the Bh6 trade was missing."
+  },
+  "rnbqkbnr/1p3ppp/p7/2pp4/3P4/5N2/PPPN1PPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "8456a6cb48b9e930",
+    "notes": "The structure only becomes an isolated pawn after an exchange on c5; what ...a6 costs was not said."
+  },
+  "rn1qkbnr/pp1b1ppp/8/1Bpp4/3P4/8/PPPN1PPP/R1BQK1NR w KQkq - 2 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "91bbce593ff61f16",
+    "notes": "White's main try 6.Qe2+ and Black's piece play were missing; plans 2 and 3 were generic."
+  },
+  "rnbqkbnr/pppp1ppp/8/4p3/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 2": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "0a946904a09ede7e",
+    "notes": "2.f4 allows 2...Qh4 checkmate at once; the page called it an aggressive gambit and recommended 2...exf4."
+  },
+  "rnbqkb1r/3ppppp/5n2/1NpP4/1p2P3/8/PP3PPP/R1BQKBNR b KQkq - 1 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "1655c11984ac8db6",
+    "notes": "The trap behind 7.Nb5 (7...Nxe4 8.Qe2, threatening a smothered mate on d6) was missing."
+  },
+  "rnbq1rk1/pp2ppbp/3p1np1/2pP4/2P1P3/2N2P2/PP2N1PP/R1BQKB1R b KQ - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "87e6789223770906",
+    "notes": "The knight on e2 shuts in the f1-bishop, which was not mentioned; plan 4 was vague."
   }
 }

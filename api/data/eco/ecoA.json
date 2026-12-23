@@ -116077,7 +116077,7 @@
       "icsbot": "Nescafe Frappe Attack, Benko Gambit "
     },
     "analysis_json": {
-      "description": "The Nescafe Frappe Attack is a hyper-aggressive and venomous line against the Benko Gambit, where White immediately seeks a decisive initiative. Instead of consolidating the extra pawn, White uses the active knight on b5 and the e4-pawn to launch a direct assault, creating immediate tactical complications. This opening is perfect for audacious, tactical players who thrive in sharp, unbalanced positions and are willing to take calculated risks for a quick knockout.",
+      "description": "The Nescafe Frappe Attack sets a well-known trap against the Benko Gambit. White's e4-pawn looks free, but after 7...Nxe4 8.Qe2 the black knight is in trouble: if it simply moves away with 8...Nf6, then 9.Nd6 is checkmate, because the e7-pawn is pinned by the queen. Black does better to leave the pawn alone and play 7...d6, which blocks the knight's route to d6 and guards e5. After that the knight on b5 is less frightening, and Black has the usual Benko play on the queenside.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -116119,8 +116119,8 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "White aims to push e5, attack the weak d6 square, and use superior piece activity to overwhelm Black before the queenside pressure becomes a factor.",
-        "Black must play precisely to neutralize the dangerous Nb5, often with ...d6, and then use the open a- and b-files to generate counterplay against White's king and queenside."
+        "White: Play Bf4 to aim at the d6-square, develop with Nf3 and Bc4, and look for the e5 break before Black is settled.",
+        "Black: Leave the e4-pawn alone and play ...d6 first. Then develop with ...g6 and ...Bg7, or strike with ...g5 if White's bishop comes to f4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:17:47.449Z"
@@ -127620,7 +127620,7 @@
     "name": "Benoni: Four Pawns, 9.Be2 Bg4 10.O-O",
     "scid": "A68j",
     "analysis_json": {
-      "description": "The Four Pawns Attack against the Benoni is one of White's most ambitious and aggressive setups, seizing a massive space advantage in the center. Black's strategy is to counterattack this imposing pawn phalanx, using the pin from ...Bg4 to disrupt White's coordination and preparing the thematic ...b5 pawn break. The resulting positions are incredibly sharp and double-edged, suiting players who thrive on dynamic tension and are not afraid of complex, tactical battles.",
+      "description": "White's pawns on d5, e4 and f4 take up most of the centre, and the next step would be e5. Black's bishop on g4 is ready to take the knight on f3, one of the pieces White needs for that push. Once the knight has gone, Black finds it easier to hold White back with ...Nbd7 and ...Re8. White has more space and chances to attack, while Black has three pawns against two on the queenside to advance. It is a sharp position, but both sides' plans are clear.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -127662,10 +127662,10 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White: Solidify the massive pawn center and use the space advantage to launch a kingside attack, often with the f4-f5 pawn push.",
-        "Black: Undermine White's center with the thematic ...b5 pawn break, creating queenside counterplay and targeting the e4 pawn.",
-        "White: Break the pin on f3 with h3, preparing to either attack or consolidate the central grip.",
-        "Black: Exchange the bishop on g4 for the f3 knight to damage White's pawn structure and weaken control over the e5 square."
+        "White: Prepare the e5 break to open the centre, or use the f5 push to start a kingside attack.",
+        "Black: Undermine White's centre with the thematic ...b5 pawn break, creating queenside counterplay and targeting the e4 pawn.",
+        "White: Ask the g4-bishop what it wants with h3. After ...Bxf3 the e2-bishop recaptures and White keeps the two bishops.",
+        "Black: Exchange with ...Bxf3 to remove a supporter of White's e-pawn advance, then play ...Nbd7 and ...Re8 to keep that pawn under control."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:38:26.223Z"
@@ -156148,7 +156148,7 @@
     "eco": "A00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This variation of the Grob is an extremely aggressive and objectively unsound gambit. White immediately weakens their own kingside with g4 and f4, hoping to create chaos and catch Black off-guard in a wild, tactical melee. This opening is suited for highly creative and aggressive players who thrive on surprising their opponents and are comfortable navigating dubious, unbalanced positions, often playing for a swindle from a worse position.",
+      "description": "This is one of the shortest ways to lose a game of chess. The Grob, 1.g4, is already a risky opening, and after 1...e5 the move 2.f4 is a blunder that ends the game: 2...Qh4 is checkmate. White's two pawn moves have opened the diagonal from h4 to the king on e1, and nothing can block it. The pattern is known as Fool's Mate. White players who enjoy the Grob should develop with 2.Bg2 or play 2.h3 instead, and leave the f-pawn at home.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -156189,10 +156189,10 @@
         "Exploiting Exposed King"
       ],
       "common_plans": [
-        "White: Attempt a speculative kingside attack, often with Bg2 and Nh3, hoping to create tactical chaos before Black can consolidate.",
-        "Black: Accept the gambit with ...exf4, followed by ...Qh4+ to immediately exploit the exposed white king.",
-        "Black: Seize central control with ...d5, develop pieces rapidly, and launch a decisive counterattack against White's structural weaknesses.",
-        "White: Try to survive the initial onslaught and hope to swindle a win in a complicated, unbalanced middlegame."
+        "White: Avoid this position. After 1.g4 e5 the usual moves are Bg2 and h3, which protect the g-pawn and develop without exposing the king.",
+        "Black: Play ...Qh4#. The queen attacks the king along the open diagonal, and White has no piece to block it and no square to run to.",
+        "Black: Remember the pattern. Whenever White has moved both the f-pawn and the g-pawn, look for a queen check on h4.",
+        "White: Learn the general lesson: early moves with the f- and g-pawns weaken the king, so check the h4-e1 diagonal before making them."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:38:49.687Z"
@@ -162014,7 +162014,7 @@
     "moves": "1. d4 f5 2. g3 Nf6 3. Bg2 d6",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Antoshin-Hort Variation is a flexible and solid setup within the Dutch Defense, characterized by the early ...d6. Black aims to control the center and prepare the ...e5 pawn break, creating a strategically rich and complex struggle. This opening is well-suited for patient, strategic players who enjoy maneuvering and fighting for central control, often leading to a tense middlegame where understanding pawn structures is key.",
+      "description": "Black plays ...d6 early so that ...e5 can come before the other pieces are committed. The king's bishop may still go to g7, as in the Leningrad Dutch, or stay modestly on e7. White's bishop on g2 looks down the long diagonal, and White usually takes space with c4. The question is whether Black gets ...e5 in comfortably: if so, the position is active and healthy, and if not, Black can be left a little cramped. That makes the next few moves more important than they look.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -162054,10 +162054,10 @@
         "Kingside safety vs. central control"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...e5 pawn break, often supported by ...Qe8, to challenge White's center and open lines for their pieces.",
-        "White: Control the e4-square to prevent Black's central break, use the g2-bishop to exert long-term pressure, and often expand on the queenside with c4 and b4.",
+        "Black: Prepare and execute the ...e5 pawn break, often supported by ...Qe8, to challenge White's centre and open lines for their pieces.",
+        "White: Take space with c4 and Nc3, and be ready to answer Black's ...e5 break by exchanging pawns or pushing d5.",
         "Black: Develop pieces harmoniously, often with ...g6 and ...Bg7 to create a solid Leningrad-style structure, ready to counterattack.",
-        "White: Complete development, often with Nf3, O-O, and c4, maintaining a slight space advantage and waiting to exploit any weaknesses in Black's setup."
+        "White: Develop with Nf3 and O-O, then prepare e4 to open the centre, where Black's early ...f5 has left some weak squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:14:07.089Z"

@@ -41,8 +41,11 @@ and linking it. Round 1's questions are in
     and how often it wins; comparing levels is on request, not the default; the
     visitor's own games are a separate, later build. The one-page structure led
     by a map of next moves is the right direction.
-  - **Still open with the owner:** the map's columns, one column against tabs,
-    and the page's name and menu place.
+  - **Still open with the owner:** the layout on a computer (side by side or one
+    column), whether to rewrite the opening text from the style briefs, and the
+    page's name and menu place. The prototype was redesigned on 2026-12-23; the
+    reasons are in `docs/reviews/2026-12-23-move-explorer-design-review.md` on
+    that branch.
   - **Suggestions from the session, not owner decisions:** idea 5 (the opening
     as a tree) is largely covered by this, so check the spec before spending a
     night on it. Night 11's finding that 15 of 108 phone visitors ever had

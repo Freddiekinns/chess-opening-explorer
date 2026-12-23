@@ -587,7 +587,6 @@ const OpeningDetailPage: React.FC = () => {
     }
   }, [practiceColor, practiceLine, getMovesList, playAudio]);
 
-  // Only the Practice button counts as a start; restarts also call startPractice.
   // The lines practised one after another to get here, this one last.
   const practised = useMemo<string[][]>(() => {
     const before = locationState.practised;
@@ -669,6 +668,7 @@ const OpeningDetailPage: React.FC = () => {
     return () => cancelAnimationFrame(frame);
   }, [playingThrough]);
 
+  // Only the Practice button counts as a start; restarts also call startPractice.
   const handlePracticeClick = useCallback(() => {
     if (labPlayThrough && !playThroughFailed) {
       trackEvent('playthrough_start');

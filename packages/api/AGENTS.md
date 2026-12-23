@@ -93,6 +93,10 @@ Its puzzle lists are the level's first, then the other levels' (nearest first,
 harder before easier), one puzzle per solving move: the client tests on three
 and offers the rest to drill on. So it reads all four puzzle files (~2.6 MB).
 
+`/api/openings/lines-from?moves=` lists the named lines 3–6 plies past up to four
+runs of moves, for the practice finish's branch door (`?lab=branch`). The client
+checks the moves against `/line-bands`; no data file is involved.
+
 **Style tags come from `api/data/style-tags.json`, not `analysis_json`.** The
 old LLM fields (`style_tags`, `complexity`, `tactical_tags`…) are still in
 every ECO record and are wrong in ways that were measured (61% "Advanced",

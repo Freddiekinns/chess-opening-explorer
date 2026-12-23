@@ -127,6 +127,21 @@ describe('findFinishBranch', () => {
     expect(await findFinishBranch(ask)).toBeNull();
   });
 
+  // Critic, night 12: a London player was sent to the Colle against 2...d5.
+  it("keeps the learner's own next move when it holds up against the branch", async () => {
+    serve(
+      { [E5.join(' ')]: [FULL] },
+      {
+        ...SOUND,
+        [at(E5)]: [
+          ['c5', 7000],
+          ['Nf6', 2000],
+        ],
+      }
+    );
+    expect(await findFinishBranch(ask)).toBeNull();
+  });
+
   it('skips an answer too few games can vouch for', async () => {
     serve({ [E5.join(' ')]: [FULL] }, {});
     expect(await findFinishBranch(ask)).toBeNull();

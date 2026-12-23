@@ -9,7 +9,8 @@ import type { ExplorerResult } from './lichessExplorer';
  *
  * A door must teach something: the line it opens has at least two moves of the
  * learner's own that they haven't just played, and each is popular at their
- * level and scores close to the best popular move there.
+ * level and scores close to the best popular move there (a later one may have
+ * too few games to check).
  */
 export type NamedLine = { fen: string; name: string; moves: string[] };
 
@@ -131,7 +132,11 @@ export async function findFinishBranch({
     );
     if (!stats) return null;
     const byFen = new Map(stats.map((s) => [s.fen, s.bands?.[level]]));
-    const good = options.find(({ mine }) => {
+    const good = options.find(({ c, mine }) => {
+      // Keep the learner's own next move when it holds up here too: a London
+      // player meeting ...d5 gets 3.Bf4, not the Colle (critic, night 12).
+      const next = moves[c.ply + 1];
+      if (next && next !== mine[0].san && holdsUp(byFen.get(mine[0].fen), next, side)) return false;
       const checks = mine.map((m) => holdsUp(byFen.get(m.fen), m.san, side));
       // The answer itself must have the games to be checked; later moves may run thin.
       return checks[0] === true && !checks.includes(false);

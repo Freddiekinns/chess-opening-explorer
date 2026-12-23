@@ -1304,10 +1304,11 @@ export default function PlayThrough({
           {branchDoor && offBook && (
             <div className={styles.next}>
               <p className={styles.muted}>
-                From the same position, {pct(offBook.share)} of games
-                {level === 'all' ? '' : ' at your level'} go {moveLabel(offBook.ply, offBook.san)}{' '}
-                instead of {moveLabel(offBook.ply, moves[offBook.ply])}. Practise meeting it with{' '}
-                {moveLabel(offBook.ply + 1, offBook.reply)}:
+                After {moveLabel(offBook.ply - 1, moves[offBook.ply - 1])}, {pct(offBook.share)} of
+                games{level === 'all' ? '' : ' at your level'} go{' '}
+                {moveLabel(offBook.ply, offBook.san)}, not{' '}
+                {moveLabel(offBook.ply, moves[offBook.ply])}. Practise{' '}
+                {moveLabel(offBook.ply + 1, offBook.reply)} against it:
               </p>
               <button
                 type="button"

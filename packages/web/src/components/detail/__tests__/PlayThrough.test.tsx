@@ -1514,8 +1514,8 @@ describe('PlayThrough (experiment prototype)', () => {
 
     it("offers a line that meets a common move this one doesn't", async () => {
       const onGo = await finish();
-      expect(screen.getByText(/From the same position/).textContent).toBe(
-        'From the same position, 35% of games at your level go 2.Nf3 instead of 2.d4. Practise meeting it with 2...g6:'
+      expect(screen.getByText(/against it:/).textContent).toBe(
+        'After 1...c6, 35% of games at your level go 2.Nf3, not 2.d4. Practise 2...g6 against it:'
       );
       fireEvent.click(screen.getByRole('button', { name: 'Caro-Kann: 2.Nf3 g6 →' }));
       expect(onGo).toHaveBeenCalledWith('black', at(6));

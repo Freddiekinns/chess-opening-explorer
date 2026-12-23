@@ -25672,7 +25672,7 @@
       "chronos": "Reti: King's Indian attack, Pachman system"
     },
     "analysis_json": {
-      "description": "The King's Indian Attack: Pachman System is a highly flexible and strategic opening where both sides adopt a fianchetto setup. The game revolves around a subtle, maneuvering battle for central control, particularly the e4-square, rather than immediate tactical fireworks. This opening is perfect for patient, strategic players who enjoy building up their position slowly and understanding the long-term plans associated with fianchetto structures.",
+      "description": "In the Pachman System Black meets the King's Indian Attack by taking the centre with pawns on d5 and e5 and fianchettoing the king's bishop, with the g8-knight on e7 to leave that bishop's diagonal open. White has allowed this centre on purpose and will strike at it, usually with e2-e4. In effect it is a King's Indian Defence with colours reversed and an extra move for White. It suits patient, strategic players who enjoy fianchetto structures and long-term plans.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -25714,9 +25714,9 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White's primary plan is to achieve the e3-e4 pawn break, seizing central space and preparing a kingside attack, often involving an f2-f4 push.",
-        "Black aims to control the center, often with a ...c5 push to challenge White's d3 pawn and fight for the d4 square.",
-        "Both sides will maneuver their pieces to support their respective pawn breaks and improve the scope of their fianchettoed bishops.",
+        "White: Prepare the e2-e4 pawn break with Nbd2 to challenge the d5-pawn and open lines for the pieces behind the pawns.",
+        "Black: Support the centre with ...O-O and ...Nbc6, and gain more space with ...c5 or ...d4 when the moment is right.",
+        "Both sides will manoeuvre their pieces to support their respective pawn breaks and improve the scope of their fianchettoed bishops.",
         "Black often develops queenside counterplay with moves like ...a6 and ...b5 if White overcommits to a kingside attack."
       ],
       "version": "1.0",
@@ -44503,7 +44503,7 @@
     "name": "English: Mikenas, Flohr, 7.d4",
     "scid": "A18",
     "analysis_json": {
-      "description": "The Mikenas-Flohr variation of the English leads to a strategically rich and dynamic middlegame. White establishes a powerful pawn center with d4 and c3, gaining a space advantage, while Black gets active piece play, notably with the queen on f6, and aims to undermine White's central control. This opening is ideal for strategic players who enjoy a complex battle for the initiative, where understanding pawn structure and long-term plans is paramount.",
+      "description": "The Mikenas-Flohr variation of the English leads to a strategically rich and dynamic middlegame. White establishes a powerful pawn centre with d4 and c3, gaining a space advantage, while Black gets active piece play, notably with the queen on f6, and aims to undermine White's central control. This opening is ideal for strategic players who enjoy a complex battle for the initiative, where understanding pawn structure and long-term plans is paramount.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -44543,10 +44543,10 @@
         "The Fight for the d5-square"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn with Nf3, develop pieces (Be2, 0-0, Be3), and use the space advantage to either prepare a kingside attack or squeeze Black.",
-        "Black: Challenge White's center with the ...c5 pawn break, develop with ...Nc6, ...b6, and ...Bb7 to control d5 and pressure White's structure.",
-        "White: Look for opportunities to play f2-f4 to challenge Black's control and expand on the kingside.",
-        "Black: Use the active queen on f6 to create threats and coordinate with other pieces to attack White's potentially overextended center."
+        "White: Solidify the d4-pawn with Nf3, develop pieces (Be2, O-O, Be3), and use the space advantage to either prepare a kingside attack or squeeze Black.",
+        "Black: Challenge White's centre with the ...c5 or ...e5 pawn break, and develop with ...b6 and ...Bb7 to pressure the long diagonal.",
+        "White: Gain time against the f6-queen by playing Nf3 and then Bg5.",
+        "Black: Use the active queen on f6 to create threats and coordinate with other pieces to attack White's potentially overextended centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:31:41.122Z"
@@ -65200,7 +65200,7 @@
     "name": "English: Symmetrical, 3 Knights, 5.d4",
     "scid": "A34",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English is a direct and ambitious approach by White, immediately challenging Black's central control with the d4 push. The game typically opens up quickly, often transposing to structures seen in the Tarrasch Defense or Panov-Botvinnik Attack, where understanding central tension and piece activity is paramount. It is ideal for players who enjoy dynamic, strategic battles and are comfortable playing with or against an Isolated Queen's Pawn.",
+      "description": "By playing 5.d4 White turns a Symmetrical English into an open central fight. Exchanges on d4 or c3 usually follow, and the game often transposes to the Semi-Tarrasch Defence after ...e6 or to structures like the Panov-Botvinnik Attack. It is ideal for players who enjoy active piece play and are comfortable playing with or against an Isolated Queen's Pawn.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -65240,8 +65240,8 @@
         "Piece activity vs. structural soundness"
       ],
       "common_plans": [
-        "White: Use the open d-file and space advantage to build an attack, often targeting the kingside. If an IQP arises, use it as a dynamic strength to support active pieces.",
-        "Black: Neutralize White's central initiative, often by exchanging on d4. If facing an IQP, blockade it and aim to exchange pieces, transitioning to a favorable endgame where the pawn becomes a weakness.",
+        "White: Gain space with e4 when it is possible, or play e3 and accept an IQP after ...cxd4 and exd4, using it to support active pieces and kingside play.",
+        "Black: Neutralise White's central initiative, often by exchanging on d4. If facing an IQP, blockade it and aim to exchange pieces, transitioning to a favourable endgame where the pawn becomes a weakness.",
         "Both: Fight for control of the key d4 and d5 squares.",
         "Both: Develop pieces rapidly to active posts to influence the fluid central situation."
       ],
@@ -69486,7 +69486,7 @@
     "name": "English: Symmetrical, 5.Nf3 e5 6.d3 Nge7",
     "scid": "A37t",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English, often leading to a 'Botvinnik setup', is a highly strategic and nuanced opening. Both sides create a solid, flexible structure, leading to a complex maneuvering game centered around control of the key d4 and d5 squares. It is ideal for patient, positional players who enjoy accumulating small advantages and outmaneuvering their opponents in a slow-burning, strategic battle.",
+      "description": "Here Black breaks the symmetry with the Botvinnik setup, placing pawns on c5 and e5 and developing the g8-knight to e7. This gives Black a firm hold on the d4-square and a ready-made ...f5 advance, but leaves a hole on d5 for White's pieces. White usually plays on the queenside with a3, Rb1 and b4. It is ideal for patient, positional players who enjoy accumulating small advantages in a slow-burning, strategic battle.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -69528,8 +69528,8 @@
         "The power of the fianchettoed bishops"
       ],
       "common_plans": [
-        "For White: Prepare and execute the d4 pawn break, often after O-O, Re1, and maneuvering the c3 knight. Another key plan is queenside expansion with Rb1 followed by b4-b5.",
-        "For Black: Solidify the center with ...d6, then often prepare the ...f5 pawn break to challenge White's central grip and create kingside chances. Black also aims to control the d4 square and may seek counterplay with ...a6 and ...b5."
+        "White: Expand on the queenside with a3, Rb1 and b4, and use the d5-square for a knight. After castling, the f3-knight can also be rerouted towards e3 to add to that control.",
+        "Black: Support the centre with ...d6 and ...O-O, then prepare the ...f5 pawn break for kingside chances. Black also aims to use the d4-square and may seek counterplay with ...a6 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:03:18.467Z"
@@ -71627,7 +71627,7 @@
     "name": "English: Symmetrical, Main Line, 7.d3 d6 8.a3 a6",
     "scid": "A38r",
     "analysis_json": {
-      "description": "The Symmetrical English with 8.a3 a6 leads to a highly strategic and nuanced 'Hedgehog' style position. Both sides adopt a solid, flexible setup, patiently maneuvering and waiting for the right moment to break the symmetry. This opening is perfect for patient, positional players who excel at long-term planning, understanding pawn breaks, and accumulating small advantages in a complex, closed game.",
+      "description": "With 8.a3 a6 both sides have made the same moves, so the position is a true mirror image with White to play. Each side is preparing to expand on the queenside, White with Rb1 and b4 and Black with ...Rb8 and ...b5, and White's extra move gives a small head start. The game suits patient, positional players who excel at long-term planning and at judging when to break the symmetry.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -71669,8 +71669,8 @@
       ],
       "common_plans": [
         "White's plan often involves preparing queenside expansion with Rb1 followed by the b4 pawn push to gain space and challenge Black's c5-pawn.",
-        "Black maintains a solid, flexible structure, often preparing to counter White's queenside ambitions with ...b5 or to strike in the center with the ...d5 pawn break.",
-        "Both sides engage in a slow maneuvering game, improving piece placement and waiting for the opponent to create a weakness before committing to a decisive plan.",
+        "Black maintains a solid, flexible structure, often preparing to counter White's queenside ambitions with ...b5 or to strike in the centre with the ...d5 pawn break.",
+        "Both sides engage in a slow manoeuvring game, improving piece placement and waiting for the opponent to create a weakness before committing to a decisive plan.",
         "A key theme is the transformation of the pawn structure. The side that better times their pawn break (e.g., White's d3-d4 or Black's d6-d5) often seizes the initiative."
       ],
       "version": "1.0",
@@ -123546,7 +123546,7 @@
     "name": "Benoni: 6.e4 g6 7.Bd3 Bg7 8.Nge2 O-O 9.O-O a6",
     "scid": "A65j",
     "analysis_json": {
-      "description": "The Classical Benoni with 9...a6 is a sharp and ambitious defense, creating a highly imbalanced and dynamic struggle from the outset. Black concedes a central space advantage to White but aims for vigorous counterplay on the queenside, typically initiated by the ...b5 pawn break prepared by ...a6. This opening is perfect for aggressive, tactical players who thrive in complex positions and are adept at fighting for the initiative.",
+      "description": "This Modern Benoni line with 9...a6 is a sharp and ambitious defence, creating a highly unbalanced struggle from the outset. Black concedes a space advantage in the centre but aims for vigorous counterplay on the queenside, typically with the ...b5 pawn break that ...a6 prepares. White usually has to decide at once whether to stop it with a4. The opening is perfect for aggressive, tactical players who are adept at fighting for the initiative.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -123589,7 +123589,7 @@
       "common_plans": [
         "Black: Achieve the ...b5 pawn break to create queenside counterplay and challenge White's central control.",
         "White: Restrain Black's queenside expansion (e.g., with a4) while preparing a central push with f4 to launch a kingside attack.",
-        "Black: Utilize the power of the fianchettoed bishop on g7, which pressures White's queenside and controls key diagonals.",
+        "Black: Use the power of the fianchettoed bishop on g7, which pressures White's queenside and controls key diagonals.",
         "White: Control the critical e5 square and exploit the potential weakness of Black's d6 pawn in the long run."
       ],
       "version": "1.0",

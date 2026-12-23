@@ -14371,7 +14371,7 @@
       "ct": "Bird Opening, Mujannah Opening"
     },
     "analysis_json": {
-      "description": "The Bird Opening: Mujannah is a sophisticated and flexible system where White combines the flank move 1.f4 with 2.c4. Instead of a direct kingside assault, White aims for a complex strategic battle, challenging Black's central control from the queenside. This opening is ideal for positional players who enjoy creating queenside pressure, navigating non-standard structures, and steering the game into territory resembling a Reversed Benoni or English Opening.",
+      "description": "The Bird Opening: Mujannah is a sophisticated and flexible system where White combines the flank move 1.f4 with 2.c4. Instead of a direct kingside assault, White aims for a complex strategic battle, challenging Black's central control from the queenside. This opening is ideal for positional players who enjoy creating queenside pressure, navigating non-standard structures, and steering the game into territory resembling an English Opening or a reversed Dutch.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -14413,10 +14413,10 @@
         "Transpositional Play"
       ],
       "common_plans": [
-        "For White, a key plan is to fianchetto the king's bishop (g3, Bg2), play Nc3, and expand on the queenside with b4 to support the c4-pawn and gain space.",
+        "For White, a key plan is to fianchetto the king's bishop (g3, Bg2), play Nc3, and expand on the queenside with b4 to gain space.",
         "For Black, a common response is to challenge White's setup with a central break, typically ...d5, aiming to open lines and activate pieces.",
         "White often aims to maintain tension and control, slowly improving their position and waiting for Black to commit before defining the structure.",
-        "Black may adopt a queenside fianchetto with ...b6 and ...Bb7 to counter White's c4-pawn and fight for control of the long diagonal."
+        "Black may adopt a queenside fianchetto with ...b6 and ...Bb7 to contest the long light-square diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:37:48.359Z"
@@ -16563,7 +16563,7 @@
       "eco_js": "Bird Opening: Williams Gambit, 3. Nc3 Nf6 4. Qe2"
     },
     "analysis_json": {
-      "description": "The Williams Gambit is a sharp and aggressive line within the Bird's Opening where White immediately sacrifices a pawn to seize the initiative and create tactical complications. It leads to dynamic, unbalanced positions, ideal for players who enjoy attacking from the outset and are comfortable navigating sharp, concrete variations. The goal is to leverage a lead in development and pressure on the f-file to overwhelm an unprepared opponent.",
+      "description": "The Williams Gambit answers 1...d5 with 2.e4, offering a central pawn on the second move of a Bird. With 3.Nc3 and 4.Qe2 White attacks the e4-pawn twice, so the game turns on whether Black defends it or gives it back for easy development. It suits players who like sharp, little-studied positions, though the queen on e2 blocks White's own king's bishop.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -16602,8 +16602,8 @@
         "Control of the f-file"
       ],
       "common_plans": [
-        "White aims to recapture on e4, develop quickly (often with queenside castling), and use the open f-file for a kingside attack.",
-        "Black seeks to consolidate the extra pawn, complete development safely, and neutralize White's initiative before it becomes overwhelming."
+        "White: Win the pawn back with Nxe4, bring the king's bishop out with g3 and Bg2, and often castle queenside after d3 and Bd2.",
+        "Black: Defend the e4-pawn with ...Bf5, develop with ...e6 and ...Nc6, and look for ...Nd4, which hits both the e2-queen and the c2-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:49:21.609Z"
@@ -33856,7 +33856,7 @@
     "name": "English: Anglo-Dutch",
     "scid": "A10",
     "analysis_json": {
-      "description": "The Anglo-Dutch is a highly strategic and flexible opening where White's fianchetto system clashes with Black's Dutch setup. White aims to control the center from the flank, particularly the d5-square, while Black uses the f5-pawn to fight for the e4-square and often prepares a kingside attack. This opening leads to a complex, maneuvering game, ideal for patient, positional players who enjoy long-term planning and understanding structural nuances.",
+      "description": "The Anglo-Dutch is a highly strategic and flexible opening where White's fianchetto system clashes with Black's Dutch setup. White aims to control the centre from the flank, particularly the d5-square, while Black uses the f5-pawn to fight for the e4-square and often prepares a kingside attack. This opening leads to a complex, manoeuvring game, ideal for patient, positional players who enjoy long-term planning and understanding structural nuances.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -33899,7 +33899,7 @@
       ],
       "common_plans": [
         "White: Control the d5-square, expand on the queenside with Rb1 and b4, and use the g2-bishop's pressure on the long diagonal.",
-        "Black: Solidify the center with ...d5 (Stonewall setup) or ...g6 (Leningrad setup), prepare a kingside attack with piece transfers, and fight for control of the e4-square."
+        "Black: Choose a Stonewall with ...d5 and ...c6 or a Classical set-up with ...d6, castle, and fight for the e4-square. After castling, ...Qe8 often starts a kingside attack by heading for h5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:25:07.336Z"
@@ -98927,10 +98927,10 @@
         "The Bishop Pair"
       ],
       "common_plans": [
-        "White: Prepare the e4-break to open the center and attack the exposed king.",
-        "Black: Continue the kingside expansion with ...g4 and develop to support an attack.",
-        "White: Castle queenside and launch a pawn storm.",
-        "Black: Solidify the center with ...d5 and ...c5 to blunt White's initiative."
+        "White: Prepare the e4-break to open the centre and attack the exposed king.",
+        "Black: After 5.Bg3, jump in with ...Ne4 and often take on g3 to win the bishop pair, then develop with ...Bg7 and ...d6.",
+        "White: After 5.Bg3, strike at the g5-pawn with h2-h4 to open the h-file, often castling queenside.",
+        "Black: Solidify the centre with ...d5 and ...c5 to blunt White's initiative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:07:42.722Z"

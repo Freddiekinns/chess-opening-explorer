@@ -886,7 +886,11 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const p = $('.past');
     if (p)
       p.innerHTML = past ? `From <b>${num0(h.ni - 1)}</b>, the last move here with a name.` : '';
-    $$('.plan[data-ar]').forEach((b) => b.classList.toggle('mute', !arrowsOf(b).length));
+    $$('#read .plan[data-ar]').forEach((b) => {
+      const spent = !arrowsOf(b).length;
+      b.classList.toggle('mute', spent);
+      b.hidden = !!past && spent; // its moves have been played since the text was written
+    });
     $('#moves-part').hidden = phone && S.tab !== 'moves';
     if ($('#moves-part').hidden) $('#moves-part').innerHTML = '';
   }

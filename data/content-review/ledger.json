@@ -51274,5 +51274,65 @@
     "verdict": "fixed",
     "contentHash": "b97c084761b84567",
     "notes": "The knight on h3 is heading for f4, not f2 (where White has a pawn). Spelling or castling notation."
+  },
+  "r2qkb1r/3n1ppp/p2pbn2/1p2p3/4P3/1NN1BP2/PPPQ2PP/R3KB1R w KQkq - 0 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "729f17d0e761a9e2",
+    "notes": "The knight that goes to d5 is the c3-knight, not the b3-knight. Spelling or castling notation."
+  },
+  "r1b1kbnr/pppp1ppp/2n5/8/2B1Pp1q/8/PPPP2PP/RNBQ1KNR w kq - 4 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "25479238a959816d",
+    "notes": "White's king on f1 blocks a rook there and the f-file is not open while the f4-pawn stands. Spelling or castling notation."
+  },
+  "rnbqkbnr/ppp2ppp/8/3B4/4Pp2/8/PPPP2PP/RNBQK1NR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "3b598d10013a57b0",
+    "notes": "Material is level after 4.Bxd5, and the f-file is blocked by the f4-pawn. Spelling or castling notation."
+  },
+  "rnbqkb1r/ppppppp1/5n2/7p/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "a788b2d1b88598d5",
+    "notes": "White's most direct move, e5 against the f6-knight, was missing. Spelling or castling notation."
+  },
+  "rnbq1b1r/ppp2kpp/3p4/8/3Pn3/8/PPP2PPP/RNBQKB1R w KQ - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "6ee028d96c7dfa8f",
+    "notes": "5...Nxe4 is a mistake: 6.Qh5+ wins the knight back (or mates). The page described White as a piece down with speculative compensation."
+  },
+  "r1bq1rk1/ppp1npbp/3p2p1/3Pp2n/1PP1P3/2N2N2/P3BPPP/R1BQ1RK1 w - - 1 10": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "aa18dbc060b19ed5",
+    "notes": "...Ng8 is not a plan here; the critical response to ...f5 is Ng5 met by ...Nf6. Spelling or castling notation."
+  },
+  "rnbqkbnr/3p1ppp/p3p3/1p6/3NP3/2N3P1/PPP2P1P/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "2d6fd67d7806e719",
+    "notes": "Spelling or castling notation only."
+  },
+  "rnb1kbnr/pppp1ppp/6q1/4p3/2B1P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 5 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "bc3837942cc1c809",
+    "notes": "The page said the g2-pawn is offered, but ...Qxg2+ simply loses the queen to Kxg2; the gambit pawn is e4, and Bxf7+ is the point."
+  },
+  "rnbqkbnr/ppp2ppp/8/3P4/3N4/8/PPP2PPP/RNBQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "e4627c0282162533",
+    "notes": "The e-file is fully open. Spelling or castling notation."
+  },
+  "r2qkbnr/ppp2ppp/2n1b3/4P3/2Pp4/P4N2/1P2PPPP/RNBQKB1R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "0dfbf52cf12af58f",
+    "notes": "Black's set-up behind the d4-pawn made concrete, and White's e3 break added. Spelling or castling notation."
   }
 }

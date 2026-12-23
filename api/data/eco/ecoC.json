@@ -52056,7 +52056,7 @@
     "name": "KGA: Bishop's Gambit, Bledow, 4.Bxd5",
     "scid": "C33",
     "analysis_json": {
-      "description": "A sharp and dynamic variation of the Bishop's Gambit where Black immediately challenges White's central control with the modern counter-gambit 3...d5. By recapturing with 4.Bxd5, White accepts an open, tactical battle, banking on a lead in development and attacking chances to compensate for the gambited f-pawn. This line is perfect for players who enjoy complex, double-edged positions where initiative and precise calculation are paramount.",
+      "description": "A sharp and dynamic variation of the Bishop's Gambit where Black immediately challenges White's central control with the counter-gambit 3...d5. By capturing with 4.Bxd5, White levels the material and accepts an open, tactical battle in which quick development counts most. This line is perfect for players who enjoy complex, double-edged positions where initiative and precise calculation are paramount.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -52099,10 +52099,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Develop quickly with Nf3, O-O, and d4 to seize the center and build an attack on the kingside.",
+        "White: Develop quickly with Nf3, O-O, and d4 to seize the centre and build an attack on the kingside.",
         "Black: Play ...Nf6 to pressure e4, followed by ...c6 to challenge the bishop and prepare to develop the queenside.",
-        "White: Use the open f-file for the rook after castling to create threats against f7.",
-        "Black: Neutralize White's initiative, consolidate the position, and exploit White's weakened king position in the long run."
+        "White: After castling, win back the f4-pawn with d4 and the c1-bishop. With that pawn gone, the f1-rook can press towards f7 once the minor pieces leave the f-file.",
+        "Black: Neutralise White's initiative, consolidate the position, and exploit White's weakened king position in the long run."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:18:51.848Z"
@@ -52707,7 +52707,7 @@
       "icsbot": "Boden Variation, KGA "
     },
     "analysis_json": {
-      "description": "The Boden Variation is a sharp and double-edged line within the Bishop's Gambit where both sides play for the initiative. White sacrifices a pawn and the right to castle for rapid development and a dangerous attack along the open f-file. This opening leads to a complex, tactical battle where king safety is a paramount concern for both players, suiting aggressive tacticians who thrive in unbalanced positions and are comfortable with risk.",
+      "description": "The Boden Variation is a sharp and double-edged line within the Bishop's Gambit where both sides play for the initiative. White sacrifices a pawn and the right to castle for rapid development and a strong pawn centre, with the f4-pawn a target to win back. This opening leads to a complex, tactical battle where king safety is a paramount concern for both players, suiting aggressive tacticians who thrive in unbalanced positions and are comfortable with risk.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -52751,10 +52751,10 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "White's Plan: Rapidly develop with Nf3 and d4, use the open f-file to pressure f7, and create threats against Black's king, often by coordinating the rook on f1 and bishop on c4.",
+        "White's Plan: Play Nf3 with gain of time on the queen, build the centre with d4 and Nc3, and aim to win back the f4-pawn with the c1-bishop. The king can later step to g1.",
         "Black's Plan: Consolidate the extra pawn, complete development with moves like ...Nf6 and ...d5, challenge White's central control, and exploit the exposed position of the white king.",
         "White's Plan: Harass and trap the advanced black queen to gain time for development and coordinate an attack.",
-        "Black's Plan: Create counter-threats and exchange pieces to simplify the position and transition into a favorable endgame with an extra pawn."
+        "Black's Plan: Create counter-threats and exchange pieces to simplify the position and transition into a favourable endgame with an extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:22:24.252Z"
@@ -63378,7 +63378,7 @@
       "icsbot": "Labourdonnais Gambit "
     },
     "analysis_json": {
-      "description": "The La Bourdonnais Gambit is a sharp and aggressive response to Black's dubious early queen development (2...Qf6 and 3...Qg6). By sacrificing the g2-pawn with 4. O-O, White seizes a massive initiative, gains a significant lead in development, and launches a dangerous attack against the misplaced black queen. This opening is perfect for tactical players who enjoy punishing unorthodox play and converting a development advantage into a decisive attack.",
+      "description": "The La Bourdonnais Gambit is a sharp response to Black's dubious early queen development (2...Qf6 and 3...Qg6). By castling with 4.O-O, White leaves the e4-pawn for the queen to take. After 4...Qxe4 White has 5.Bxf7+, when 5...Kxf7 loses the queen to 6.Ng5+, so White regains the pawn and exposes the black king. This opening is perfect for tactical players who enjoy punishing unorthodox play and converting a development advantage into an attack.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -63422,10 +63422,10 @@
         "King Safety as an Attacking Weapon"
       ],
       "common_plans": [
-        "White's Plan: After 4...Qxg2, play 5.Rf1 to trap the queen, followed by d4 to open the center. Develop all pieces with tempo, targeting the queen and the uncastled black king.",
+        "White's Plan: After 4...Qxe4, strike with 5.Bxf7+. The bishop cannot be taken because of the fork on g5, and Re1 will gain more time against the queen.",
         "White's Plan: If Black declines the gambit (e.g. 4...d6), continue with natural development (d4, Nc3) to maintain a space and initiative advantage due to Black's awkward queen.",
-        "Black's Plan: Survive the initial onslaught after taking on g2. Try to untangle pieces, trade the queen if possible, and hope the extra pawn becomes a factor in the endgame.",
-        "Black's Plan: If declining the gambit, focus on completing development (d6, Nf6, Be7), getting the queen to a safer square, and neutralizing White's central pressure."
+        "Black's Plan: After taking on e4, answer 5.Bxf7+ with a king move to e7 or d8, not by capturing the bishop. Then bring the queen to safety and develop.",
+        "Black's Plan: If declining the gambit, protect the e5-pawn with ...d6, complete development with ...Nf6 and ...Be7, and castle before White opens the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:47:45.076Z"
@@ -68436,7 +68436,7 @@
       "icsbot": "Paulsen Attack, Philidor "
     },
     "analysis_json": {
-      "description": "The Paulsen Attack is an ambitious and active response within the Philidor Defense, where Black immediately challenges White's central control. By playing ...d5 and often recapturing with the queen, Black steers the game towards open, dynamic positions, seeking counterplay at the cost of early queen development. This opening is well-suited for players who enjoy a fight for the initiative and are comfortable navigating tactical skirmishes from the outset.",
+      "description": "The Paulsen Attack is an ambitious and active response within the Philidor Defence, where Black immediately challenges White's central control. By playing ...d5 and often recapturing with the queen, Black steers the game towards open, dynamic positions, seeking counterplay at the cost of early queen development. This opening is well-suited for players who enjoy a fight for the initiative and are comfortable navigating tactical skirmishes from the outset.",
       "style_tags": [
         "Dynamic",
         "Open Game",
@@ -68476,9 +68476,9 @@
         "Tempo vs. Activity"
       ],
       "common_plans": [
-        "White: Develop with tempo by attacking Black's queen (Nc3), control the center, and exploit Black's slightly exposed queen.",
-        "Black: Recapture on d5 with the queen, use the active queen to create threats, complete development quickly, and neutralize White's initiative.",
-        "White: Castle quickly and use the semi-open e-file for pressure against Black's position.",
+        "White: Develop with tempo by attacking Black's queen (Nc3), control the centre, and exploit Black's slightly exposed queen.",
+        "Black: Recapture on d5 with the queen, use the active queen to create threats, complete development quickly, and neutralise White's initiative.",
+        "White: Castle quickly and use the open e-file for pressure against Black's position.",
         "Black: Aim for equality by trading pieces and simplifying into a manageable endgame if White's pressure becomes too strong."
       ],
       "version": "1.0",
@@ -162876,7 +162876,7 @@
     "eco": "C42",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Cochrane Gambit is a wild and speculative attempt by White to rip open the Black king's position at the cost of a knight. This variation, where Black immediately recaptures the e4 pawn, leads to an incredibly sharp and unbalanced struggle. White's compensation is purely dynamic, relying on a sustained attack against the exposed king, while Black must navigate the tactical storm to consolidate and make the material advantage count. This opening is for daring, aggressive players who enjoy high-risk, tactical melees.",
+      "description": "The Cochrane Gambit is a speculative attempt by White to rip open the Black king's position at the cost of a knight. In this variation, though, Black's capture on e4 is a serious mistake. White has 6.Qh5+, and after 6...g6 7.Qd5+ the queen picks up the loose e4-knight, so White regains the piece and stays a pawn ahead with the safer king. It is a line for tactical players to know from both sides: White needs to find the two checks, and Black should leave the e4-pawn alone.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -162918,10 +162918,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "White aims for rapid development (Bd3, Nc3, 0-0) to build an attack against the exposed Black king, often using the e-file with Re1.",
-        "White seeks to maintain the initiative and prevent Black from trading pieces or consolidating the king's position.",
-        "Black's primary goal is to secure the king (e.g., ...Kg8), complete development, and challenge White's center with moves like ...c5.",
-        "Black will try to neutralize White's attack by exchanging pieces, aiming to simplify the position and convert the material advantage in the endgame."
+        "White plays 6.Qh5+ at once. After 6...g6 7.Qd5+ the queen checks and attacks the e4-knight, winning it back.",
+        "White then consolidates the extra pawn, develops with Nc3 and Bc4, and keeps up the pressure on the exposed king.",
+        "Black must not answer 6.Qh5+ with 6...Kg8, because 7.Qd5+ leads to mate. The better choice is 6...g6, giving the knight back and tucking the king on g7.",
+        "Black should then finish development quickly, using the time White's queen spends on moving to make the king safe and fight on a pawn down."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:51:31.653Z"

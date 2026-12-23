@@ -51994,5 +51994,65 @@
     "verdict": "fixed",
     "contentHash": "71a580672a8be601",
     "notes": "There is no knight on f6 and nothing pinned there; g4 loses a pawn to ...Qxg4+. Replaced with Nxd6+ and Bf4 against the weakened d-pawns."
+  },
+  "rnbqkb1r/1p3p1p/p2p1np1/2pP4/4P3/2N2N2/PP3PPP/R1BQKB1R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "f9dd5d35f2ca408d",
+    "notes": "Black has the queenside majority, so ...b5 is not a minority attack; White's a4 and Nd2-c4 against d6 were missing."
+  },
+  "r1bqkb1r/pp1npppp/3p1n2/2p5/4P3/2P2N2/PP1PBPPP/RNBQK2R w KQkq - 3 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b85cd86b34ed9619",
+    "notes": "e4 is now under attack, so an immediate d4 loses the pawn; an isolated queen's pawn is not the usual result. Plans rebuilt around d3 and a later d4."
+  },
+  "r1bq1rk1/pppnppbp/3p1np1/6B1/2PPP3/2N4P/PP3PP1/R2QKBNR w KQ - 3 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "9dc47480d9bcf20e",
+    "notes": "Plans tightened: Qd2 with Bh6, and Black's ...e5 option added."
+  },
+  "r1bq1rk1/pp1nbppp/2pp1n2/4p3/2PPP3/2N2N1P/PP2BPP1/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "e7bb7cf5043b5a38",
+    "notes": "8.h3 stops ...Ng4 and ...Bg4-style pins, not 'knight checks'; White's Be3 set-up added."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/1BN1B2P/PPP2PP1/R2QK2R b KQ - 0 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "486e92fb624f083d",
+    "notes": "Plans made concrete: castling and f4, and Black's usual ...Bd7, ...Nxd4 and ...Bc6."
+  },
+  "r1bqkbnr/1p3ppp/p1npp3/8/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "ae810472447b2860",
+    "notes": "Moving the c6-knight to e7 or g6 is not a normal plan; ordinary development and ...Nxd4 with ...b5 added."
+  },
+  "rnbqkb1r/p1p2ppp/1p2pn2/3p4/4P3/3P1N2/PPPN1PPP/R1BQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "c99e606f8cbb6444",
+    "notes": "Plan 4 had Black trading the c8-bishop for a knight; the usual ideas are ...Bb7 or ...Ba6. White's immediate e5 and Black's ...Nfd7 added."
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/2b1p1N1/2BPP3/8/PPP2PPP/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "12adff2ac6a8e374",
+    "notes": "The d-file is not open; the f7 fork, the hit on the c5-bishop and Black's strong reply 5...d5 were missing."
+  },
+  "rn1qk2r/pbppbppp/1p2pn2/8/2PP4/3BPN2/PP3PPP/RNBQ1RK1 b kq - 4 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "d34405f1dfd37d7c",
+    "notes": "Plan 3 was vague; b3, Bb2 and Ne5 added."
+  },
+  "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2N3N1/PP3PPP/R1BQKB1R w KQ - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "4534645f09fe037a",
+    "notes": "Black cannot put a knight on g6 because a pawn stands there; the ...h5-h4 idea against the g3-knight, the main drawback of 6.Ng3, was missing."
   }
 }

@@ -7937,7 +7937,7 @@
     "name": "Richter-Veresov: 3...Nbd7 4.Nf3 h6",
     "scid": "D01o",
     "analysis_json": {
-      "description": "This variation of the Richter-Veresov Attack is a solid and flexible system for Black. The move 4...h6 immediately questions White's light-squared bishop, forcing a decision and often steering the game into more strategic channels compared to sharper Veresov lines. This opening is ideal for players who prefer to neutralize early aggression and engage in a complex, maneuvering middlegame where understanding pawn structures and piece activity is paramount.",
+      "description": "This variation of the Richter-Veresov Attack is a solid and flexible system for Black. The move 4...h6 immediately questions White's dark-squared bishop, forcing a decision and often steering the game into more strategic channels compared to sharper Veresov lines. This opening is ideal for players who prefer to neutralise early aggression and engage in a complex, manoeuvring middlegame where understanding pawn structures and piece activity is paramount.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -7977,9 +7977,9 @@
         "Deciding the role of the Bg5 bishop"
       ],
       "common_plans": [
-        "White: Exchange on f6 (Bxf6) to damage Black's pawn structure at the cost of the bishop pair, then try to exploit the static weaknesses.",
-        "Black: Challenge White's center with a timely ...c5 or ...e6 pawn break.",
-        "White: Retreat the bishop (Bh4) to maintain the pin and prepare a kingside attack, often involving f4.",
+        "White: Exchange on f6, where the d7-knight recaptures and keeps Black's pawns intact, then develop with e3 and Bd3 and use the time gained.",
+        "Black: Develop with ...e6 and ...Be7, castle, and challenge White's centre with a timely ...c5 pawn break.",
+        "White: Retreat with Bh4 to keep up the pressure on f6, and prepare the e2-e4 break, often with Qd3.",
         "Black: Develop pieces harmoniously, often fianchettoing the light-squared bishop to b7 after playing ...b6 and ...c5 to control key diagonals."
       ],
       "version": "1.0",
@@ -102501,7 +102501,7 @@
       "icsbot": "Henneberger; Swiss Variation, QGD "
     },
     "analysis_json": {
-      "description": "The Henneberger Variation is a subtle and flexible system within the rock-solid Queen's Gambit Declined. By playing 7...a6, Black prepares the ...b5 pawn break to challenge White's queenside, often leading to a strategically complex game centered on the classic 'Minority Attack' theme. This opening is ideal for patient, strategic players who excel at long-term planning, piece maneuvering, and understanding deep pawn structure nuances.",
+      "description": "The Henneberger Variation is a subtle and flexible system within the rock-solid Queen's Gambit Declined. By playing 7...a6, Black prepares the ...b5 pawn break to challenge White's queenside, usually after ...dxc4, so that the pawns gain time on White's bishop. This opening is ideal for patient, strategic players who excel at long-term planning, piece manoeuvring, and understanding deep pawn structure nuances.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -102542,8 +102542,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Initiate a queenside minority attack with b4-b5 to create a weakness on c6, control the center, and exchange the light-squared bishop.",
-        "Black: Counter the minority attack, prepare the ...c5 pawn break to challenge the center, and use the a-pawn to support a ...b5 advance for counterplay."
+        "White: Exchange with cxd5 exd5, develop with Bd3 and castle, and later play b2-b4-b5 as a minority attack to weaken Black's queenside pawns.",
+        "Black: Play ...dxc4 and, once White's bishop recaptures, gain time with ...b5 and ...Bb7, then break with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:33:54.949Z"
@@ -103351,7 +103351,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Rubinstein Attack is a refined and popular system against the solid Orthodox Defense. White's 8. Qc2 is a flexible move that prepares the central e3-e4 pawn break while keeping pressure on the position, aiming for a small but lasting advantage. The resulting middlegames are deeply strategic, revolving around central tension, minority attacks, and precise piece maneuvering, making it ideal for patient players who enjoy accumulating small pluses.",
+      "description": "The Rubinstein Attack is a refined and popular system against the solid Orthodox Defence. White's 8. Qc2 is a flexible move that prepares the central e3-e4 pawn break while keeping pressure on the position, aiming for a small but lasting advantage. The resulting middlegames are deeply strategic, revolving around central tension, minority attacks, and precise piece manoeuvring, making it ideal for patient players who enjoy accumulating small pluses.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -103394,8 +103394,8 @@
       ],
       "common_plans": [
         "White: Prepare and execute the central e3-e4 pawn break, often preceded by moves like a3 and Bd3, to gain space and initiative.",
-        "Black: Solidify the position, then seek counterplay via the ...cxd4 exchange followed by a queenside minority attack (...b5-b4) or by preparing the liberating ...e5 pawn break.",
-        "Both sides maneuver carefully, trying to provoke weaknesses and control key squares before committing to a decisive plan."
+        "Black: Free the position by exchanging pieces, with ...Ne4 at once or with ...dxc4 followed by ...Nd5, and then prepare the ...e5 or ...c5 pawn break.",
+        "Both sides manoeuvre carefully, trying to provoke weaknesses and control key squares before committing to a decisive plan."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:38:15.928Z"
@@ -108905,7 +108905,7 @@
     "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nc6",
     "scid": "D74",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 7...Nc6 is a modern and highly respected defense that leads to a dynamic and strategically complex game. Black temporarily cedes the center to challenge it from the flanks, relying on the power of the fianchettoed bishop to exert long-term pressure on White's d4-pawn. This opening is perfect for sophisticated players who enjoy flexible positions, understand the interplay between space and piece activity, and excel at long-term strategic planning.",
+      "description": "The Neo-Gruenfeld with 7...Nc6 is a modern and highly respected defence that leads to a dynamic and strategically complex game. Black temporarily cedes the centre to challenge it from the flanks, relying on the power of the fianchettoed bishop to exert long-term pressure on White's d4-pawn. This opening is perfect for sophisticated players who enjoy flexible positions, understand the interplay between space and piece activity, and excel at long-term strategic planning.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -108946,8 +108946,8 @@
         "Prophylaxis and piece coordination"
       ],
       "common_plans": [
-        "White aims to solidify the center with Nc3 and e3, often preparing the e4 pawn break to seize a commanding space advantage.",
-        "Black's primary plan is to systematically increase pressure on the d4-pawn with moves like ...Nb6, and prepare the ...c5 or ...e5 pawn breaks to undermine White's central control.",
+        "White aims to solidify the centre with Nc3 and e3, often preparing the e4 pawn break to seize a commanding space advantage.",
+        "Black's primary plan is to increase pressure on the d4-pawn, stepping back with ...Nb6 when needed, and prepare the ...e5 pawn break to undermine White's central control.",
         "White often expands on the queenside with a3 and b4 to restrict Black's pieces and create their own play.",
         "Black frequently uses the g7-bishop and other pieces to create threats along the long diagonal and against White's central setup, aiming to provoke weaknesses."
       ],

@@ -51394,5 +51394,65 @@
     "verdict": "fixed",
     "contentHash": "186b6ea6c85e15da",
     "notes": "The c-file is half-open for Black, and e3 is occupied by White's bishop. Spelling or castling notation."
+  },
+  "rnbqk1nr/ppp1bppp/4p3/3p4/3PP3/3B4/PPPN1PPP/R1BQK1NR b KQkq - 3 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "42068be4e0d37ecf",
+    "notes": "f4 conflicts with a knight on f3; Black's ...c5 is possible at once. Spelling or castling notation."
+  },
+  "rnbq1rk1/pp1p1ppp/3b1n2/2pP4/4P3/2N2N2/PP3PPP/R1BQKB1R b KQ - 2 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "d80d03057fc8ac7c",
+    "notes": "f4 is blocked by the f3-knight; the natural plan is Nd2-c4 against the d6-bishop, and Black's ...Bc7 is needed to free the d-pawn. Spelling or castling notation."
+  },
+  "rnbq1rk1/pp3pbp/3p1np1/3pp3/2P1P3/2N1BP2/PP1Q2PP/R3KBNR w KQ - 0 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "bdd621c748195b19",
+    "notes": "White's recapture on d5 and Black's kingside break ...f5 were missing; the d5-pawn is not the main target."
+  },
+  "rnbqkb1r/1p3ppp/p2ppn2/8/3NP1P1/2N1B3/PPP2P1P/R2QKB1R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "9ac0820571953034",
+    "notes": "The Perenyi idea, 7...e5 8.Nf5 with a knight sacrifice, was missing. Spelling or castling notation."
+  },
+  "rnbqkb1r/1p3ppp/p2ppn2/8/3NP1P1/2N1B3/PPP2P1P/R2QKB1R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "b0992e54e3548aab",
+    "notes": "The critical 7...e5 8.Nf5 was missing, and ...h6 and ...h5 are not central counterplay."
+  },
+  "rnbqkbnr/ppp2ppp/8/4p2Q/3Pp3/2N5/PPP2PPP/R1B1KBNR b KQkq - 1 4": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "cb49cd3979fabae0",
+    "notes": "Plans did not name the point of 4.Qh5 (e5 and, after Bc4, f7) or Black's main answers. Spelling or castling notation."
+  },
+  "rnbq1rk1/ppp2ppp/4pn2/3p4/2PP4/2N2N2/PP1QPPPP/R3KB1R w KQ - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "37537064b3196cf7",
+    "notes": "The dark-squared bishops were traded, so White has no bishop pair, and Black's light-squared bishop is the one still to be solved. Spelling or castling notation."
+  },
+  "r1bqkb1r/pp3ppp/2n1pn2/8/Q1pp4/5NP1/PP2PPBP/RNB2RK1 w kq - 0 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "81ec1a4a6ba97ea9",
+    "notes": "The main line's forcing queen sacrifice after 8.Nxd4 was missing. Spelling or castling notation."
+  },
+  "rn1qkb1r/ppp2ppp/1n2p3/8/2PP2b1/5N2/PP2BPPP/RNBQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "56244fc6a452a1f4",
+    "notes": "With a bishop on e2 the f3-knight is not pinned, and ...Bxf3 is met by Bxf3 without damage. Spelling or castling notation."
+  },
+  "r2qkbnr/1pp3pp/p1p2p2/4p3/3PP1b1/5N2/PPP2PPP/RNBQ1RK1 w kq - 1 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "86a8cb140f9c29e9",
+    "notes": "White's main line dxe5 with a queen trade was missing; the 4-vs-3 majority only exists once the d-pawn has gone. Spelling or castling notation."
   }
 }

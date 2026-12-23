@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "rnbqk1nr/ppp1bppp/4p3/3p4/3PP3/3B4/PPPN1PPP/R1BQK1NR b KQkq - 3 4",
+      "name": "French: Tarrasch, 3...Be7 4.Bd3",
+      "eco": "C03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "f4 conflicts with a knight on f3; Black's ...c5 is possible at once. Spelling or castling notation.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp1p1ppp/3b1n2/2pP4/4P3/2N2N2/PP3PPP/R1BQKB1R b KQ - 2 7",
+      "name": "Benoni: Snake, 6.e4 O-O 7.Nf3",
+      "eco": "A60",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "f4 is blocked by the f3-knight; the natural plan is Nd2-c4 against the d6-bishop, and Black's ...Bc7 is needed to free the d-pawn. Spelling or castling notation.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp3pbp/3p1np1/3pp3/2P1P3/2N1BP2/PP1Q2PP/R3KBNR w KQ - 0 9",
+      "name": "King's Indian: Saemisch, Orthodox, 7.d5 c6 8.Qd2 cxd5",
+      "eco": "E88",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's recapture on d5 and Black's kingside break ...f5 were missing; the d5-pawn is not the main target.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p2ppn2/8/3NP1P1/2N1B3/PPP2P1P/R2QKB1R b KQkq - 1 7",
+      "name": "Sicilian: Scheveningen, Keres, Perenyi Attack",
+      "eco": "B81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The Perenyi idea, 7...e5 8.Nf5 with a knight sacrifice, was missing. Spelling or castling notation.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p2ppn2/8/3NP1P1/2N1B3/PPP2P1P/R2QKB1R b KQkq - 0 7",
+      "name": "Sicilian Defense: Scheveningen Variation, Delayed Keres Attack",
+      "eco": "B90",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The critical 7...e5 8.Nf5 was missing, and ...h6 and ...h5 are not central counterplay.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/ppp2ppp/8/4p2Q/3Pp3/2N5/PPP2PPP/R1B1KBNR b KQkq - 1 4",
+      "name": "Blackmar-Diemer Gambit: Lemberger Countergambit, Sneiders Attack",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans did not name the point of 4.Qh5 (e5 and, after Bc4, f7) or Black's main answers. Spelling or castling notation.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2ppp/4pn2/3p4/2PP4/2N2N2/PP1QPPPP/R3KB1R w KQ - 0 7",
+      "name": "Bogo-Indian: 4.Bd2 Bxd2+ 5.Qxd2 O-O 6.Nc3 d5",
+      "eco": "E11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The dark-squared bishops were traded, so White has no bishop pair, and Black's light-squared bishop is the one still to be solved. Spelling or castling notation.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/8/Q1pp4/5NP1/PP2PPBP/RNB2RK1 w kq - 0 8",
+      "name": "Catalan: Open, 5.Nf3 c5 6.O-O Nc6 7.Qa4 cxd4",
+      "eco": "E04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The main line's forcing queen sacrifice after 8.Nxd4 was missing. Spelling or castling notation.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/ppp2ppp/1n2p3/8/2PP2b1/5N2/PP2BPPP/RNBQK2R w KQkq - 0 7",
+      "name": "Scandinavian: Marshall, 4.c4 Nb6 5.Nf3 Bg4 6.Be2 e6",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "With a bishop on e2 the f3-knight is not pinned, and ...Bxf3 is met by Bxf3 without damage. Spelling or castling notation.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkbnr/1pp3pp/p1p2p2/4p3/3PP1b1/5N2/PPP2PPP/RNBQ1RK1 w kq - 1 7",
+      "name": "Spanish: Exchange, Gligoric, 6.d4 Bg4",
+      "eco": "C69",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's main line dxe5 with a queen trade was missing; the 4-vs-3 majority only exists once the d-pawn has gone. Spelling or castling notation.",
+      "severity": "substantive"
+    }
+  ]
+}

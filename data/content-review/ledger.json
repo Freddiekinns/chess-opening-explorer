@@ -51454,5 +51454,65 @@
     "verdict": "fixed",
     "contentHash": "86a8cb140f9c29e9",
     "notes": "White's main line dxe5 with a queen trade was missing; the 4-vs-3 majority only exists once the d-pawn has gone. Spelling or castling notation."
+  },
+  "rnbqk1nr/pppp1ppp/8/4p3/1b2P1Q1/2N5/PPPP1PPP/R1B1KBNR b KQkq - 3 3": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "870e8c1e16a9a893",
+    "notes": "The e4-pawn sacrifice was vague; the real trade is the g7-pawn against Black's development after ...Nf6. Spelling or castling notation."
+  },
+  "rnbqkb1r/p2p2pp/4pn2/1Pp5/8/5N2/PP2PPPP/RNBQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "1bb18228384fc246",
+    "notes": "The strong centre is built with ...d5 and ...Bd6, not ...d6 and ...Be7. Spelling or castling notation."
+  },
+  "rn1qk2r/1bpp1ppp/1p2pn2/p7/1bPP4/5NP1/PP1BPPBP/RN1QK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "7bcf5ebf1af303f7",
+    "notes": "Black's bishop trade lacked its dots. Spelling or castling notation."
+  },
+  "r3k2r/pp1q1ppp/2nbpn2/3p4/3P1B2/1QPB1N2/PP3PPP/R3K2R w KQkq - 1 11": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "09293d67e0dd390a",
+    "notes": "White has three queenside pawns to Black's two, so the minority attack is Black's, and the structure is not symmetrical. Spelling or castling notation."
+  },
+  "2rq1rk1/pp1bppbp/3p1np1/4n3/3NP3/1BN1BP2/PPPQ2PP/1K1R3R b - - 10 12": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "e60bd76af1ab53b2",
+    "notes": "Spelling or castling notation only."
+  },
+  "r1bqkb1r/3n1ppp/p1p1pn2/1p6/3P4/2NBPN2/PP3PPP/R1BQ1RK1 b kq - 1 9": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "f0d23d5f5de7a28a",
+    "notes": "A pawn majority cannot make a minority attack, and d4 is occupied by White's own pawn. Spelling or castling notation."
+  },
+  "rnbqkb1r/ppp1pp1p/6p1/3p4/2PPn2B/2N5/PP2PPPP/R2QKBNR b KQkq - 3 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "2cbbb90dc72647ab",
+    "notes": "The f6-knight has left, so there is no pin; h3 does not challenge the e4-knight; ...Nxc3 and ...dxc4 were missing. Spelling or castling notation."
+  },
+  "rnbqk2r/ppp1bppp/4pn2/3p4/3PP3/3B1N2/PPPN1PPP/R1BQK2R b KQkq - 5 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "6954c8d66c5a11ca",
+    "notes": "Spelling or castling notation only."
+  },
+  "rnbqkb1r/pppppppp/5n2/8/6P1/2N5/PPPPPP1P/R1BQKBNR b KQkq - 0 2": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "c036799100fbc73e",
+    "notes": "The immediate point, 3.e4 uncovering the queen against the g4-knight, was missing; the g-file is only half-open. Spelling or castling notation."
+  },
+  "rn1qkb1r/pbpppp1p/1p3np1/8/2P5/5NP1/PP1PPPBP/RNBQK2R w KQkq - 2 5": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "7a15fcb83dbfb22c",
+    "notes": "Not a Catalan structure with Black's double fianchetto; Black's usual breaks are ...c5 and ...d5. Spelling or castling notation."
   }
 }

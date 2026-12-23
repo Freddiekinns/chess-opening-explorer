@@ -41,8 +41,10 @@ and linking it. Round 1's questions are in
     and how often it wins; comparing levels is on request, not the default; the
     visitor's own games are a separate, later build. The one-page structure led
     by a map of next moves is the right direction.
-  - **Still open with the owner:** the layout on a computer (side by side or one
-    column), whether to rewrite the opening text from the style briefs, and the
+  - **Still open with the owner:** where plans, videos and studies go on a
+    computer (tabs beside a big fixed board, which the owner leans towards, or
+    underneath in one scroll), whether the explorer leads into the full opening
+    page or one day replaces it, whether to rewrite the opening text from the style briefs, and the
     page's name and menu place. The prototype was redesigned on 2026-12-23; the
     reasons are in `docs/reviews/2026-12-23-move-explorer-design-review.md` on
     that branch.

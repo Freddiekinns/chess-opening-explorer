@@ -22,6 +22,28 @@ and linking it. Round 1's questions are in
 
 ## Decided
 
+- **[local] 2026-12-23 — the move explorer is under way, outside the
+  experiment.** The owner asked for the experiment to be told about it. It is a
+  page of its own with a playable board, where the site's content follows the
+  position: issue
+  [#304](https://github.com/Freddiekinns/chess-opening-explorer/issues/304),
+  branch `docs/move-explorer`. The spec is
+  `docs/superpowers/specs/2026-12-22-move-explorer-design.md` there, and the
+  clickable prototype is in `docs/prototypes/move-explorer/`. It is at the
+  design stage: no product code yet.
+  - **Decided by the owner:** it is its own page and a main part of the site; no
+    live Lichess lookups as people move; every move shows how often it is played
+    and how often it wins; comparing levels is on request, not the default; the
+    visitor's own games are a separate, later build. The one-page structure led
+    by a map of next moves is the right direction.
+  - **Still open with the owner:** the map's columns, one column against tabs,
+    and the page's name and menu place.
+  - **Suggestions from the session, not owner decisions:** idea 5 (the opening
+    as a tree) is largely covered by this, so check the spec before spending a
+    night on it. Night 11's finding that 15 of 108 phone visitors ever had
+    videos on screen is used in the spec; more evidence like that is useful,
+    in the journal or `research/`.
+
 - **[local] 2026-12-21 — #276 doesn't pass the phone test; three directions
   to investigate.** The owner tried `?lab=guess` on the Scotch (4.Nxd4) at
   phone size in a local session.

@@ -50734,5 +50734,65 @@
     "verdict": "fixed",
     "contentHash": "2c272dde9af956f0",
     "notes": "Plan 3 named a \"resulting e-pawn\" that does not exist; White's d5-pawn is attacked at once, and ...Qxb6 is playable now. Spelling or castling notation."
+  },
+  "rnbqkb1r/1p1pnppp/p3p3/8/2B1P3/2N2N2/PP3PPP/R1BQK2R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "e3b82eb5cecdeb59",
+    "notes": "Rae1 is not the usual Morra setup (rooks go to d1 and c1); the e7-knight can also go to g6. Spelling or castling notation."
+  },
+  "r1bqkb1r/1pp2ppp/p1n1pn2/8/2pP4/5NP1/PP2PPBP/RNBQ1RK1 w kq - 2 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "2040a452c5fe59b8",
+    "notes": "...Nc6 does help Black hold c4 (with ...Rb8 and ...b5); the text said the opposite, and White's e3 and Qe2 were missing. Spelling or castling notation."
+  },
+  "rnbqk1nr/pp2ppb1/2p3p1/3pP2p/3P1P2/2N5/PPP3PP/R1BQKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "ab63aa352f677e79",
+    "notes": "White has three advanced pawns, not four; ...h5 is about blockading g4 and the light squares, and ...f6 is not the main plan. Spelling or castling notation."
+  },
+  "rnbqkb1r/ppp1pppp/1n6/4P3/3P4/1B6/PP3PPP/RNBQK1NR b KQkq - 2 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "87c4105514a5ea27",
+    "notes": "a3 against ...Bb4 is not a White plan here; Black's main setup (...Nc6, ...Bf5, ...e6) and the target on d4 were missing. Spelling or castling notation."
+  },
+  "r1bqk2r/1p1p1ppp/p1n1pn2/8/1bPNP3/2NB4/PP3PPP/R1BQK2R w KQkq - 5 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "54fcc3ded3af4626",
+    "notes": "Black, not White, recaptures on c6; missed that the d4-knight is undefended, which is the point of 7...Nc6. Spelling or castling notation."
+  },
+  "r1b1k2r/ppppnppp/2n2q2/2b5/3NP3/2P1B3/PP1Q1PPP/RN2KB1R b KQkq - 2 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "f8fed6743c4c5f27",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbq1rk1/pp1p1ppp/4pn2/2p5/2PP4/P1PBP3/5PPP/R1BQK1NR b KQ - 1 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "d0e313de77232cf7",
+    "notes": "Black's standard attack on c4 is ...b6, ...Ba6 and ...Na5; ...d5 and ...Qa5 are not it. Spelling or castling notation."
+  },
+  "r2qkb1r/pp3ppp/2n1pn2/3p1b2/3P1B2/1QN1PN2/PP3PPP/R3KB1R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "8e1f279899d1183c",
+    "notes": "Spelling or castling notation only; content checked and sound."
+  },
+  "rnbqk2r/pp2ppbp/2p2np1/3p4/2PP4/1QN2N2/PP2PPPP/R1B1KB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "c241973b6b4e56bd",
+    "notes": "cxd5 cxd5 leaves level pawns, not a central majority; ...b5 works after ...dxc4 when it hits the queen. Spelling or castling notation."
+  },
+  "rn1qk2r/pbpp1pp1/1p2pn1p/8/1bPP3B/2N2N2/PPQ1PPPP/R3KB1R b KQkq - 3 7": {
+    "reviewedAt": "2026-12-23",
+    "verdict": "fixed",
+    "contentHash": "699287f506bde87e",
+    "notes": "Added the main idea ...g5 and ...Ne4 against the h4-bishop. Spelling or castling notation."
   }
 }

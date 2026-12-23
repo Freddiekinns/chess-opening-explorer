@@ -23661,7 +23661,7 @@
       "icsbot": "Gurgenidze Defense, Modern Defense "
     },
     "analysis_json": {
-      "description": "The Gurgenidze Defense is a highly strategic and resilient system against White's aggressive four-pawn setup. By playing ...h5, Black immediately challenges White's kingside intentions, creating a complex, closed position where long-term maneuvering and understanding pawn structures are paramount. This opening is perfect for patient, strategic players who enjoy slowly outplaying their opponents by undermining a large enemy center.",
+      "description": "The Gurgenidze Defence is a resilient, blockading system against White's big centre. Black meets e5 with ...h5, which stops White gaining space with g4 and secures the f5-square for a knight or bishop. The centre is closed, so White's extra space is balanced by Black's grip on the kingside light squares. This opening is perfect for patient, strategic players who enjoy slowly outplaying their opponents in a locked position.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -23701,9 +23701,9 @@
         "Good Knight vs. Bad Bishop"
       ],
       "common_plans": [
-        "Black's Plan: Prepare and execute the ...f6 pawn break to challenge White's e5-pawn and open the f-file for the rook.",
-        "White's Plan: Use the space advantage to build a kingside attack, often with moves like g4 and h3, while preventing Black's counterplay.",
-        "Black's Plan: Create queenside counterplay with ...a6 and ...b5-b4 to attack White's d4-pawn and central support.",
+        "Black's Plan: Develop with ...Bg4 or ...Nh6-f5, supported by ...e6, to keep a blockade on the light squares and hold up White's kingside pawns.",
+        "White's Plan: Develop with Nf3 and Be3, play h3, and slowly prepare the g4 advance to challenge Black's hold on f5.",
+        "Black's Plan: Once development is complete, strike at the base of White's centre with ...c5, often backed up by ...Qb6 against d4.",
         "White's Plan: Restrain Black's pieces, particularly the fianchettoed bishop on g7, and slowly improve piece placement before launching an attack."
       ],
       "version": "1.0",
@@ -57150,7 +57150,7 @@
       "icsbot": "Taimanov Formation, Smith-Morra Accepted, Sicilian "
     },
     "analysis_json": {
-      "description": "This line of the Smith-Morra Gambit Accepted features a fascinating strategic clash. White pursues the classic gambit goals of rapid development and central initiative, while Black adopts a solid and flexible Taimanov setup with the nuanced 6...Ne7. The game becomes a tense battle where White must justify the sacrificed pawn with a lasting attack, against Black's plan to neutralize the pressure, consolidate, and convert the material advantage. It suits players who enjoy a complex, strategic fight where understanding positional subtleties is paramount.",
+      "description": "This line of the Smith-Morra Gambit Accepted features a fascinating strategic clash. White pursues the classic gambit goals of rapid development and central initiative, while Black adopts a solid and flexible Taimanov setup with the nuanced 6...Ne7. The game becomes a tense battle where White must justify the sacrificed pawn with a lasting attack, against Black's plan to neutralise the pressure, consolidate, and convert the material advantage. It suits players who enjoy a complex, strategic fight where understanding positional subtleties is paramount.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -57193,10 +57193,10 @@
         "Knight Maneuvering"
       ],
       "common_plans": [
-        "White: Maintain pressure on the d-file with rooks, target f7 and d6, and prevent Black from achieving the ...d5 pawn break. Often involves moves like Bg5, Qe2, and Rae1.",
-        "Black: Neutralize White's initiative, complete development, and prepare the ...d5 break to equalize. Plans often involve rerouting the knight (...Ne7-c6), challenging the Bc4 with ...b5, and eventually converting the extra pawn.",
+        "White: Castle, then use the d-file with Qe2 and Rd1, keeping pressure on e6 and making the ...d5 pawn break difficult for Black.",
+        "Black: Neutralise White's initiative by moving the e7-knight to g6 or c6, challenge the c4-bishop with ...b5, and convert the extra pawn once development is complete.",
         "White: Create a kingside attack if Black castles short, using the open lines and active pieces.",
-        "Black: Trade pieces to reduce White's attacking potential and simplify into a favorable endgame with an extra pawn."
+        "Black: Trade pieces to reduce White's attacking potential and simplify into a favourable endgame with an extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:14:01.494Z"
@@ -90542,7 +90542,7 @@
       "icsbot": "Bronstein Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Bronstein Variation is a sharp and theoretically rich method for Black to combat the Maróczy Bind. Instead of accepting a passive, cramped position, Black immediately challenges White's central control with ...Bb4, creating a pin and putting pressure on the e4-pawn. This leads to a complex, double-edged struggle where Black seeks dynamic counterplay and initiative, making it ideal for well-prepared, tactical players who thrive on creating imbalances.",
+      "description": "The Bronstein Variation is a sharp and theoretically rich way for Black to meet the Maróczy Bind. The bishop on b4 pins the c3-knight and so puts pressure on the e4-pawn, and 7...Nc6 attacks the d4-knight, which the queen no longer protects because White's bishop has gone to d3. White has to react to this before enjoying the space advantage. It is ideal for well-prepared players who want active counterplay instead of a passive, cramped position.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -90585,10 +90585,10 @@
         "Piece Activity vs. Space"
       ],
       "common_plans": [
-        "White: Consolidate the center (often with f3), break the pin, complete development, and use the space advantage to launch an attack or squeeze Black.",
-        "Black: Maintain pressure on the center, exchange pieces to relieve the space disadvantage (e.g., ...Bxc3), prepare the ...d5 pawn break, and create counterplay against White's king or weak pawns.",
-        "White: Maneuver the d4-knight to a better square, often via Nxc6 followed by recapturing with the b-pawn to open the b-file.",
-        "Black: Trade the knight on c6 for the d4 knight, forcing White to recapture and often creating structural targets for Black to attack."
+        "White: Consolidate the centre (often with f3), break the pin, complete development, and use the space advantage to launch an attack or squeeze Black.",
+        "Black: Maintain pressure on the centre, exchange pieces to relieve the space disadvantage (e.g., ...Bxc3), prepare the ...d5 pawn break, and create counterplay against White's king or weak pawns.",
+        "White: Deal with the attack on the d4-knight by playing Nxc6 or Nc2, then castle and use the extra space.",
+        "Black: If White exchanges on c6, recapture with the d-pawn and follow up with ...e5, stopping White's e-pawn from gaining space and freeing the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:22:07.832Z"

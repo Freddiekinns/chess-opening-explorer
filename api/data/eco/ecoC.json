@@ -36534,7 +36534,7 @@
       "icsbot": "Lopez Variation, Bishop "
     },
     "analysis_json": {
-      "description": "The Lopez Variation is a quiet and flexible system within the Bishop's Opening, characterized by the subtle move 3. Qe2. White sidesteps the sharp, theoretical main lines of the Italian Game, instead opting for a slow, strategic buildup where understanding positional concepts is more important than memorizing variations. This opening is ideal for patient, strategic players who enjoy maneuvering their pieces and building a long-term advantage in a less-forced manner.",
+      "description": "The Lopez Variation is a quiet and flexible system within the Bishop's Opening, characterised by the subtle move 3. Qe2. White sidesteps the sharp, theoretical main lines of the Italian Game, instead opting for a slow, strategic buildup where understanding positional concepts is more important than memorising variations. This opening is ideal for patient, strategic players who enjoy manoeuvring their pieces and building a long-term advantage in a less-forced manner.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -36574,9 +36574,9 @@
         "Prophylaxis against Black's central breaks"
       ],
       "common_plans": [
-        "White: Complete development with d3, Nf3, and 0-0, aiming for a solid setup before undertaking active operations.",
+        "White: Complete development with d3, Nf3, and O-O, aiming for a solid setup before undertaking active operations.",
         "White: Prepare and execute the f2-f4 pawn break to challenge Black's central control and open the f-file for the rook.",
-        "Black: Solidify the center with moves like ...Nf6 and ...d6, preparing the liberating ...d5 pawn break.",
+        "Black: Solidify the centre with moves like ...Nf6 and ...d6, preparing the liberating ...d5 pawn break.",
         "Black: Challenge White's active bishop on c4, either by forcing a trade or driving it to a less active square."
       ],
       "version": "1.0",
@@ -127068,7 +127068,7 @@
     "name": "Spanish: Moeller Defence, 6.Nxe5",
     "scid": "C78c",
     "analysis_json": {
-      "description": "The Moeller Defence with 6.Nxe5 is a sharp, tactical line where White immediately challenges Black's central control with a temporary piece sacrifice. This gambit leads to open lines and forces both players into concrete calculation from the early stages, suiting players who enjoy dynamic positions and are not afraid of tactical complications where initiative is paramount.",
+      "description": "The Moeller Defence with 6.Nxe5 is a sharp, tactical line where White immediately challenges Black's central control with a temporary piece sacrifice. After 6...Nxe5 7.d4 the fork wins the piece back, the centre opens and both players must calculate from the early stages, suiting players who enjoy dynamic positions and are not afraid of tactical complications where initiative is paramount.",
       "style_tags": [
         "Tactical",
         "Sharp",
@@ -127109,8 +127109,8 @@
         "King Hunt"
       ],
       "common_plans": [
-        "White: Recapture the piece with a better position using the d4 push, exploit the open e-file, and target f7.",
-        "Black: Survive the initial attack, complete development, and use the active Bc5 for counterplay against White's center and king."
+        "White: After 6...Nxe5, regain the piece with d4, which forks the c5-bishop and the e5-knight, then use the open e-file and the extra central space.",
+        "Black: Answer 7.d4 with ...Nxe4 so that material stays level, drop the bishop back to e7 when needed, and finish development by castling."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:00:59.272Z"
@@ -155421,7 +155421,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Fried Liver Attack is a hyper-aggressive and sacrificial variation of the Two Knights Defense, defined by White's knight sacrifice on f7. This opening immediately forces a wild, tactical battle where White's goal is to exploit the exposed Black king, while Black must defend precisely to consolidate their extra material. It is the perfect choice for fearless, calculating players who thrive in chaotic positions and enjoy launching all-out attacks from the very first moves.",
+      "description": "The Fried Liver Attack is a hyper-aggressive and sacrificial variation of the Two Knights Defence, defined by White's knight sacrifice on f7. This opening immediately forces a wild, tactical battle where White's goal is to exploit the exposed Black king, while Black must defend precisely to consolidate their extra material. It is the perfect choice for fearless, calculating players who thrive in chaotic positions and enjoy launching all-out attacks from the very first moves.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -155464,10 +155464,10 @@
         "Defense and Consolidation"
       ],
       "common_plans": [
-        "White's Plan: Maintain constant pressure on the Black king and the pinned knight on e5. Use rooks on the d and e-files to intensify the attack and prevent Black from untangling.",
-        "Black's Plan: Defend the king with all available resources, aiming to create a fortress around Ke6. Seek to exchange White's key attacking pieces (especially the queen) to neutralize the initiative and convert the material advantage in the endgame.",
-        "White's Plan: Challenge the Ncb4 knight with a3 and O-O, preparing to bring a rook to the e-file to attack the pinned knight.",
-        "Black's Plan: Use the extra piece to create counter-threats and force exchanges, relieving the pressure and simplifying into a winning endgame."
+        "White's Plan: Keep hitting the d5-knight, which the c4-bishop pins to the king. The c3-knight and f3-queen already attack it too; open the centre with d4 and bring a rook to the e-file.",
+        "Black's Plan: Deal with the attack on the b4-knight first, keep the king guarded on e6, and be ready to give material back to exchange queens.",
+        "White's Plan: The move 9.a3 attacks the b4-knight, a key defender of d5. If it takes on c2 with check, step aside with Kd1 and then capture on d5.",
+        "Black's Plan: Consider ...Nxc2+ and, after the king moves, bring the knight back to the centre with an attack on the f3-queen. If the attack is held, the extra piece wins the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:12:34.034Z"

@@ -77861,7 +77861,7 @@
     "name": "Semi-Slav: 5.Qb3 dxc4",
     "scid": "D43e",
     "analysis_json": {
-      "description": "The 5.Qb3 variation of the Semi-Slav is a dynamic and challenging system where White immediately puts pressure on Black's center. By capturing on c4, Black resolves the central tension and aims to gain time by harassing White's slightly exposed queen, often following up with a quick ...b5 to expand on the queenside. The resulting middlegames are strategically rich and double-edged, suiting players who enjoy fighting for the initiative and navigating complex, non-symmetrical positions.",
+      "description": "White has won the c4-pawn back at once, but with the queen, which now stands out in the open. Black gains time by attacking it with ...b5 and follows with ...Bb7, hoping to push ...c5 and open the long diagonal. White in return has a free hand in the centre and plans e4. It is calmer than the main lines of the Semi-Slav, since Black isn't trying to hang on to an extra pawn. Much depends on whether Black gets ...c5 in on time.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -77900,9 +77900,9 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Play for a central break with e4 and use the space advantage to develop an attack.",
+        "White: When Black attacks the queen, drop it back to d3 or b3, then build the centre with e4 and develop with Be2 and O-O.",
         "Black: Expand on the queenside with ...b5, develop the light-squared bishop to b7, and create counterplay by targeting the white queen and the d4 pawn.",
-        "Both sides fight for the initiative, leading to a dynamic struggle between White's central control and Black's flank pressure."
+        "Black: Prepare ...c5 with ...a6 and ...Nbd7. Until that push comes, a bishop on b7 stays shut in behind the c6-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:26:34.857Z"
@@ -81077,7 +81077,7 @@
       "icsbot": "Shabalov Attack, Semi-Slav "
     },
     "analysis_json": {
-      "description": "The Shabalov Attack is a fiercely aggressive and modern weapon against the solid Semi-Slav Defense. White's provocative 7.g4 immediately challenges Black's kingside and aims to seize the initiative, leading to sharp, double-edged positions. This opening is tailor-made for audacious, well-prepared players who enjoy tactical melees and are willing to take calculated risks to fight for an attack from the outset.",
+      "description": "White throws the g-pawn forward on move seven against one of the most solid defences to the Queen's Gambit. The pawn isn't really protected, but taking it has a price: after 7...Nxg4 8.Rg1 the rook attacks the knight and looks at the g7-pawn behind it. If Black leaves the pawn alone, g5 will push the f6-knight away and loosen Black's hold on the centre. White usually castles queenside later. Black's position is sound, but the calm game that most Semi-Slav players hope for is gone.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -81119,10 +81119,10 @@
         "Prophylaxis vs. Aggression"
       ],
       "common_plans": [
-        "White: Continue the kingside expansion with h4-h5, open the g-file for the rook, and target Black's king.",
-        "Black: Counter in the center with ...dxc4 followed by a quick ...b5 to create queenside play and undermine White's center.",
-        "White: Use the space advantage to restrict Black's pieces and build a slow but powerful attack.",
-        "Black: Accept the gambit with ...Nxg4, aiming to consolidate and exploit White's potentially overextended position and weakened king."
+        "White: Push g5 to drive the f6-knight away, or meet ...Nxg4 with Rg1 to attack along the g-file. Follow up with Bd2 and O-O-O.",
+        "Black: Counter in the centre with ...dxc4 followed by a quick ...b5 to create queenside play and undermine White's centre.",
+        "White: After g5 has moved the f6-knight, open the centre with e4 while Black's pieces are out of place.",
+        "Black: Accept with ...Nxg4 and be ready to give the g7-pawn back. If the g1-rook attacks the knight, ...Nxh2 and ...Qf6 are both playable."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:39:23.470Z"
@@ -81810,7 +81810,7 @@
     "name": "Semi-Slav: 6.Qc2 Bd6 7.b3 O-O",
     "scid": "D45p",
     "analysis_json": {
-      "description": "This variation of the Semi-Slav, often called the 'Slow Slav' or Anti-Meran, is a highly strategic and nuanced system. White's plan, initiated by 6.Qc2 and 7.b3, aims for solid central control and long-term pressure via a fianchettoed bishop on b2, deliberately avoiding the sharp tactical lines of the main Meran. This opening is perfect for patient, strategic players who enjoy maneuvering, understanding pawn structures, and gradually building an advantage.",
+      "description": "White's 6.Qc2 sidesteps the sharp Meran, and 7.b3 means that a capture on c4 can be answered by the b-pawn. Black has simply castled and keeps two pawn breaks in reserve, ...e5 and ...c5. White completes development with Be2, Bb2 and castling. A bishop on b2 will be shut in by its own pieces for a while, and so is Black's bishop on c8, so each side waits for the moment when opening the centre helps its own bishop more. It is a slow and healthy position for both.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -81852,9 +81852,9 @@
       ],
       "common_plans": [
         "White: Complete development with Be2 and Bb2, then prepare and execute the central e3-e4 pawn break to seize the initiative and activate the long-diagonal bishop.",
-        "White: Control the c-file after an eventual ...dxc4, putting pressure on Black's queenside and targeting the c6-pawn.",
-        "Black: Prepare and execute the liberating ...e6-e5 pawn break, often after preparatory moves like ...a6, to challenge White's center and free the light-squared bishop.",
-        "Black: Undermine White's center with the ...c6-c5 pawn break, aiming to create queenside counterplay and open lines for the rooks."
+        "White: If Black takes on c4, recapture with the b-pawn to build a broad centre and use the half-open b-file for a rook.",
+        "Black: Prepare the ...e5 break with ...Re8 to challenge White's centre and give the c8-bishop more room.",
+        "Black: Develop with ...b6 and ...Bb7, then use the ...c5 break to open the position for that bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:43:15.870Z"
@@ -92300,7 +92300,7 @@
       "chronos": "QGD: Cambridge Springs defence, Rubinstein variation"
     },
     "analysis_json": {
-      "description": "The Cambridge Springs Defense is a sharp and ambitious system against the Queen's Gambit Declined, where Black immediately creates counterplay with the queen sortie ...Qa5. The Rubinstein Variation with 7...dxc4 leads to a complex tactical and strategic battle where Black aims to exploit pins and piece activity against White's center. This opening is ideal for dynamic players who enjoy fighting for the initiative and are comfortable navigating sharp, theory-rich positions.",
+      "description": "The Cambridge Springs is a sly answer to the Queen's Gambit. The queen on a5 was pinning the knight on c3 until White's other knight stepped back to d2. By taking on c4 Black has now opened the fifth rank, so the queen now attacks White's bishop on g5. White normally replies 8.Bxf6 Nxf6 9.Nxc4, which wins the pawn back and hits the queen at the same time. After that the tricks die down: Black has the two bishops and a solid position, while White has more space and quicker development.",
       "style_tags": [
         "Dynamic",
         "Counter-attacking",
@@ -92341,8 +92341,8 @@
         "Development versus structure"
       ],
       "common_plans": [
-        "Black: Maintain pressure on the c3-knight, often with ...Bb4, complete development, and prepare the ...e5 pawn break to dissolve the center.",
-        "White: Recapture on c4 (usually with the bishop), consolidate the center, challenge Black's active queen, and use the semi-open c-file for pressure."
+        "Black: Once White has taken on f6 and c4, play ...Qc7, castle, and work towards ...c5 or ...e5 to open the game for the two bishops.",
+        "White: Play Bxf6 and then Nxc4, gaining time on the queen. Develop with Be2 and O-O and use the extra space to hold up Black's freeing pawn breaks."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:38:44.656Z"

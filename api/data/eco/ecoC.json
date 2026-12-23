@@ -25747,7 +25747,7 @@
     "name": "French: Winawer, Winkelmann-Reimer Gambit Accepted",
     "scid": "C15l",
     "analysis_json": {
-      "description": "The Winkelmann-Reimer Gambit is a sharp and aggressive line within the Winawer French, where White sacrifices a pawn to accelerate development and open lines for a direct attack. This opening leads to highly tactical and unbalanced positions, demanding precise calculation from both sides. It is ideal for daring, creative players who enjoy fighting for the initiative and are comfortable navigating complex, double-edged scenarios.",
+      "description": "The Winkelmann-Reimer Gambit is a sharp line in the Winawer French in which White gives up a pawn to speed up development and open lines. After Nxf3 White has the bishop pair, a half-open f-file and no opponent for the dark-squared bishop, while Black has an extra pawn and a sounder structure. It is ideal for daring, creative players who enjoy fighting for the initiative.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -25788,9 +25788,9 @@
         "Exploiting Structural Weaknesses"
       ],
       "common_plans": [
-        "White aims for rapid development (Nf3, Bc4, 0-0) and uses the open f-file for a kingside attack, often involving a rook lift.",
-        "White often pushes the e-pawn to e5 to break open the center and expose the Black king.",
-        "Black focuses on consolidation, challenging White's center with ...c5, and neutralizing the attack by trading pieces.",
+        "White: Recapture with Nxf3, develop with Bd3 and O-O, and use the half-open f-file for a kingside attack.",
+        "White: Use the dark-squared bishop, which has no opposite number, on g5 or on the a3-f8 diagonal after a3-a4.",
+        "Black focuses on consolidation, challenging White's centre with ...c5, and neutralising the attack by trading pieces.",
         "Black seeks long-term counterplay against White's weakened queenside pawn structure, particularly the doubled c-pawns."
       ],
       "version": "1.0",
@@ -42305,7 +42305,7 @@
     "name": "Vienna: 3.Bc4 Bc5 4.d3 d6 5.Na4",
     "scid": "C26t",
     "analysis_json": {
-      "description": "This variation of the Vienna Game is a subtle, strategic approach where White immediately challenges Black's influential light-squared bishop. The main plan is to trade the knight for the bishop, securing the long-term advantage of the bishop pair at the cost of some temporary awkwardness. This opening leads to a positional struggle, ideal for players who enjoy maneuvering, understanding pawn structures, and patiently converting a small, enduring edge.",
+      "description": "In this variation of the Vienna Game White goes straight after Black's active dark-squared bishop. The knight on a4 is offered in exchange for it, securing the bishop pair at the cost of a little time. This leads to a positional struggle, ideal for players who enjoy understanding pawn structures and patiently converting a small, enduring edge.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -42347,7 +42347,7 @@
       ],
       "common_plans": [
         "White: Exchange on c5 (Nxc5), consolidate, and prepare the f2-f4 pawn break to open the position for the two bishops.",
-        "Black: Retreat the bishop with ...Bb6, challenge White's knight on a4, and seek counterplay on the queenside with moves like ...a6 and ...b5.",
+        "Black: Allow the exchange on favourable terms, for example with ...Bb6, when recapturing with the a-pawn opens the a-file for the rook on a8, and then play for ...d5 in the centre.",
         "White: If the trade is avoided, reroute the a4-knight (e.g., via c3) and continue with normal development.",
         "Black: If the trade occurs, aim to keep the position closed to limit the scope of White's bishops and create strong outposts for the knights."
       ],
@@ -147880,7 +147880,7 @@
       "icsbot": "Spanish Benoni, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Chigorin Variation with 12.d5 leads to one of the most strategically complex and closed positions in the Ruy Lopez. White clamps down on the center, gaining a space advantage and aiming for a slow kingside buildup, often involving the classic Nbd2-f1-g3-f5 maneuver. This opening is perfect for patient, strategic players who enjoy long-term planning, maneuvering, and understanding the nuances of a locked pawn structure, where a kingside attack is pitted against queenside counterplay.",
+      "description": "The Chigorin Variation with 12.d5 leads to one of the most strategically complex and closed positions in the Ruy Lopez. White clamps down on the centre, gaining a space advantage and aiming for a slow kingside buildup, often involving the classic Nbd2-f1-g3-f5 manoeuvre. This opening is perfect for patient, strategic players who enjoy long-term planning, manoeuvring, and understanding the nuances of a locked pawn structure, where a kingside attack is pitted against queenside counterplay.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -147922,10 +147922,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Execute a kingside attack, often initiated by the knight maneuver Nbd2-f1-g3-f5, while restricting Black's counterplay.",
-        "Black: Generate queenside counterplay with moves like ...b4 and by activating the Na5, often rerouting it to c6 or b7.",
+        "White: Execute a kingside attack, often initiated by the knight manoeuvre Nbd2-f1-g3-f5, while restricting Black's counterplay.",
+        "Black: Generate queenside counterplay with ...c4 and ...Nb7-c5, using the space gained by the a- and b-pawns.",
         "Black: Prepare the ...f5 pawn break at the opportune moment to challenge White's central control and open lines for the pieces.",
-        "White: Maintain central tension, improve piece placement, and use prophylaxis against Black's queenside and central plans."
+        "White: Keep the queenside under control, often challenging Black's pawns with a4, and use the space won by the d5-pawn to bring pieces to the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:28:32.811Z"

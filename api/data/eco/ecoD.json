@@ -76110,7 +76110,7 @@
       "chronos": "QGD: Semi-Tarrasch, San Sebastian variation"
     },
     "analysis_json": {
-      "description": "The San Sebastian Variation is a sharp and provocative line within the Semi-Tarrasch Defense. Black immediately challenges White's central pawn mass with the active ...Bb4+ and ...Qa5, creating a pin and putting immediate pressure on White's position. This opening leads to a dynamic, tactical battle where concrete calculation and initiative are more important than long-term strategic maneuvering, making it ideal for players who thrive in complex, double-edged positions.",
+      "description": "The San Sebastian Variation is one of Black's simplifying tries in the Semi-Tarrasch. With ...Bb4+ and ...Qa5 Black pins the d2-bishop and prepares to trade bishops and often queens on d2, hoping that White's big pawn centre on d4 and e4 is easier to face with fewer pieces on the board. White usually keeps a space advantage and a well-placed king in the resulting endgames, so the line suits players who are happy to defend a slightly worse but simplified position rather than those looking for a tactical fight.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -76151,8 +76151,8 @@
         "Kingside Attack Potential for White"
       ],
       "common_plans": [
-        "White: Consolidate the center, often with Rb1 and a3, resolve the pin on d2, and use the space advantage to launch a kingside attack.",
-        "Black: Maintain pressure on the d4-pawn and the pinned d2-bishop, control the c-file, and blockade White's central pawns to exploit their potential weakness."
+        "White: Keep the d4 and e4 pawns together, answer the pin with Rb1 or a3, and use the space advantage in the endgame, where the king is well placed in the centre if the queens come off on d2.",
+        "Black: Trade pieces on d2 to ease the pressure, then develop with ...Nc6 and ...Bd7, bring a rook to the c-file, and make White defend the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:17:21.458Z"
@@ -97528,7 +97528,7 @@
     "name": "QGD: Tartakower, 8.cxd5 exd5 9.Bd3",
     "scid": "D58t",
     "analysis_json": {
-      "description": "The Tartakower Variation of the Queen's Gambit Declined is a highly respected and solid system for Black, characterized by the fianchetto of the light-squared bishop to b6-b7. This setup creates a flexible and resilient position, aiming to control the center and challenge White's plans without creating immediate weaknesses. The resulting middlegames are strategically complex, revolving around themes like control of the c-file and the critical e4-pawn break for White, making it ideal for patient, strategic players.",
+      "description": "The Tartakower Variation of the Queen's Gambit Declined is a highly respected and solid system for Black, built around fianchettoing the light-squared bishop on b7. By exchanging on d5 White fixes a pawn on that square, where it blocks the bishop's diagonal, and gains a half-open c-file to work with. The middlegames turn on whether White can press on the queenside or in the centre before Black frees the position with ...c5, making this an ideal line for patient, strategic players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97570,9 +97570,9 @@
       ],
       "common_plans": [
         "White: Prepare and execute the central pawn break e3-e4 to seize space and initiative.",
-        "White: Control the c-file and often prepare a queenside minority attack with b4-b5 to create weaknesses.",
-        "Black: Complete the fianchetto with ...Bb7, putting pressure on White's center and the long diagonal.",
-        "Black: Neutralize White's plans, often by rerouting the f6-knight, and seek counterplay on the c-file or against White's center."
+        "White: Use the half-open c-file with Rc1 and often prepare a queenside minority attack with b4-b5 to create weaknesses.",
+        "Black: Complete the fianchetto with ...Bb7, supporting d5 and the e4-square.",
+        "Black: Ease the position with ...Ne4, which offers a trade of bishops on the h4-e7 diagonal, and play ...c5 for a share of the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:06:49.582Z"
@@ -127551,7 +127551,7 @@
     "name": "Gruenfeld: 5.e3 O-O 6.Qb3 c6",
     "scid": "D95c",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Defense steers the game into more positional and strategic waters compared to the sharper main lines. By playing 6...c6, Black creates a solid, almost Slav-like pawn structure, blunting the pressure from White's queen on b3 and preparing for a long-term battle for central control. This opening is well-suited for players who enjoy complex strategic maneuvering and understanding pawn structure nuances, rather than engaging in immediate, wide-open tactical skirmishes.",
+      "description": "This variation of the Grünfeld Defence steers the game into more positional and strategic waters compared to the sharper main lines. By playing 6...c6, Black creates a solid, almost Slav-like pawn structure, blunting the pressure from White's queen on b3 and preparing for a long-term battle for central control. This opening is well-suited for players who enjoy complex strategic manoeuvring and understanding pawn structure nuances, rather than engaging in immediate, wide-open tactical skirmishes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -127592,10 +127592,10 @@
         "Pawn Break Timing"
       ],
       "common_plans": [
-        "White: Play cxd5 to clarify the central tension, often leading to an IQP or hanging pawns for Black. Develop with Be2, O-O, and place rooks on c1 and d1 to control the central files and support a queenside initiative.",
-        "Black: Solidify the center with ...Nbd7, preparing the ...e5 pawn break to challenge White's control. Alternatively, play ...dxc4 followed by ...b5 to gain queenside space and challenge the b3-queen.",
+        "White: Play cxd5 to clarify the central tension; after ...cxd5 the pawns are symmetrical and the c-file is open. Develop with Be2, O-O and Bd2, and bring a rook to c1.",
+        "Black: Solidify the centre with ...e6 and then ...Nbd7, or play ...dxc4 followed by ...b5, gaining time on a bishop that has recaptured on c4.",
         "White: Maintain the central tension, slowly improve piece placement (e.g., Rc1, a4), and provoke a weakness in Black's camp before committing to a central pawn exchange.",
-        "Black: Develop the queenside with ...a6 and ...b5 to create counterplay, aiming to neutralize White's pressure and activate the light-squared bishop."
+        "Black: Develop the queenside with ...a6 and ...b5 to create counterplay, aiming to neutralise White's pressure and activate the light-squared bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:44:53.291Z"
@@ -135925,7 +135925,7 @@
     "moves": "1. d4 Nf6 2. c4 Nc6 3. g3 d5",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "This opening, a dynamic variation of the Grünfeld Defense often reached via a Mexican Defense move order, immediately challenges White's central control. Black's active piece play, particularly the knight on c6, creates complex and imbalanced positions where initiative often outweighs static structural considerations. It is ideal for ambitious and creative players who thrive in sharp, strategic battles and enjoy steering the game into less common territory.",
+      "description": "This line begins as a Mexican Defence, with an early knight on c6, and after 3...d5 it takes on the character of a Chigorin Defence: Black blocks the c-pawn and relies on piece pressure against d4 instead of a solid pawn chain. White's 3.g3 prepares Bg2 to press on d5 and along the long diagonal, but it also leaves the c4-pawn to be taken. It suits players who enjoy active piece play in less explored territory.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -135966,9 +135966,9 @@
         "Fianchetto bishop vs. central pawn mass"
       ],
       "common_plans": [
-        "White: Solidify the center, complete development, and use the powerful g2-bishop to pressure Black's position, often preparing a queenside expansion with a4 and b4.",
-        "Black: Maintain constant pressure on the d4-pawn, develop pieces actively to challenge White's space advantage, and seek dynamic counterplay, even at the cost of structural concessions.",
-        "Both sides: Fight for control of the long light-square diagonal and key central squares like d4 and e5, leading to sharp middlegames."
+        "White: Play Bg2 and Nf3 to pressure d5 and support d4, exchanging with cxd5 when it helps to gain time or space in the centre.",
+        "Black: Put pressure on the d4-pawn, with ...dxc4 opening the d-file for the queen and ...Bg4 or ...e5 adding to it.",
+        "Both sides: Fight for the long light-square diagonal and the key central squares d4 and e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:28:28.735Z"

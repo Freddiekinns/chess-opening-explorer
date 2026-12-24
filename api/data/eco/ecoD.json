@@ -100227,7 +100227,7 @@
     "name": "QGD: Orthodox, Rubinstein, 7.Qc2 c5",
     "scid": "D61",
     "analysis_json": {
-      "description": "This is a major and theoretically rich branch of the Queen's Gambit Declined. Black's active 7...c5 immediately challenges the center, often leading to dynamic and strategically complex positions. The game frequently revolves around an Isolated Queen's Pawn (IQP) structure, demanding a deep understanding of piece play and pawn dynamics from both sides. This opening is ideal for strategic players who enjoy classical structures but are not afraid of sharp, concrete battles for the initiative.",
+      "description": "Black doesn't wait to be squeezed in this line of the Orthodox Queen's Gambit. The push of the c-pawn challenges White's centre while there are still plenty of pieces on the board. Several trades are possible, and many of them leave Black with a lone pawn on d5. That pawn gives Black open lines and active pieces, but it needs looking after for the rest of the game. White may even castle queenside and attack. It is sharper than most Orthodox lines, and the pawn structure can change several times in a few moves.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -100268,10 +100268,10 @@
         "Transition to favorable endgames"
       ],
       "common_plans": [
-        "White often aims to blockade and attack Black's isolated d-pawn, control the d5-square, and build a kingside attack.",
-        "Black seeks to use the active pieces and open lines afforded by the IQP to generate an attack and create threats before the pawn becomes a long-term weakness.",
-        "A key plan for both sides involves controlling the open c and d-files.",
-        "In lines without an IQP (e.g., after cxd5 exd5), the game becomes a more symmetrical battle for small advantages, often involving a minority attack on the queenside."
+        "White: Trade on d5 and c5 to leave Black with an isolated d-pawn, then put a knight on d4 in front of it and attack it with a rook on d1.",
+        "Black: With the isolated pawn, use the open lines for active pieces, for example ...Nc5 and a knight on e4, before the endgame arrives.",
+        "White: Castle queenside or play Rd1 to put a rook opposite Black's queen on d8.",
+        "Black: Trade pawns with ...cxd4 or ...dxc4 to free the cramped pieces and make room for the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:21:24.554Z"
@@ -124363,7 +124363,7 @@
     "name": "Gruenfeld: 5.Bg5 Ne4 6.Bh4 Nxc3 7.bxc3 dxc4",
     "scid": "D91g",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Defense leads to a sharp and highly unbalanced struggle. Black immediately challenges White's central control, creating a dynamic position where White's space advantage is pitted against Black's active pieces and flank pressure. The game is defined by a race for the initiative, suiting players who thrive in complex, tactical positions and are comfortable with asymmetrical pawn structures.",
+      "description": "Black has given up the centre and grabbed the pawn on c4, and White now has to decide how to win it back. The quickest way is a queen check on a4, which picks the pawn up but moves the queen early. The other choice is to build with the e-pawn and let Black try to hold the extra pawn with ...b5. White's pawns on c3 and d4 make a firm wall against the bishop on g7, so Black needs a pawn break to open it. The game is balanced, with White's space set against Black's quick play.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -124406,8 +124406,8 @@
         "Battle for the Initiative"
       ],
       "common_plans": [
-        "White: Solidify the center with e3, develop with Qa4+ and Be2, and use the space advantage to restrict Black's pieces, particularly the powerful Bg7.",
-        "Black: Immediately strike back at the center with ...c5, develop pieces to pressure the d4-pawn (e.g., ...Nc6), and use the open lines for the fianchettoed bishop to create threats."
+        "White: Check with 8.Qa4+ and take the c4-pawn with the queen, then build the centre with e4 or e3.",
+        "Black: Hold on to the c4-pawn with ...b5 if White is slow; otherwise strike at d4 with ...c5 and ...Nc6 to open the g7-bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:27:54.941Z"

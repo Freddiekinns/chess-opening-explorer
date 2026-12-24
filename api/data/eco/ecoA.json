@@ -54403,7 +54403,7 @@
     "name": "English: Closed, 5.d3 d6 6.Nf3 Nf6 7.O-O O-O 8.Rb1 a5 9.a3 h6",
     "scid": "A26",
     "analysis_json": {
-      "description": "This line of the Closed English represents a sophisticated and strategic battle of ideas. Both sides have adopted a solid, symmetrical fianchetto setup, leading to a game defined by long-term plans rather than immediate tactical clashes. The play is highly nuanced, focusing on queenside expansion for White versus central control and counterplay for Black. This opening is perfect for patient, strategic players who enjoy maneuvering their pieces, understanding subtle pawn structures, and slowly building an advantage.",
+      "description": "Both sides have developed in almost the same way, and White is ready to start the queenside push with b4. The rook on b1 and pawn on a3 are there to support it. Black's last move, ...h6, gets ready for play on the other side. It keeps White's pieces off g5 and lets a black bishop sit safely on e6. There is no hurry, but White's plan is easier to carry out, and Black should have an answer ready when the b-pawn reaches b5 and hits the knight on c6.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -54444,10 +54444,10 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White's primary plan is to achieve the b2-b4 pawn push, gaining space on the queenside and creating pressure. This is often followed by rerouting pieces to support this expansion.",
-        "Black's main counter-strategy involves controlling the b4-square with ...a5, and preparing to challenge White's center with a timely ...d5 pawn break.",
-        "Both sides will maneuver extensively, trying to improve their piece placement before committing to a concrete plan. The game often revolves around who can more effectively use their fianchettoed bishop.",
-        "A common theme for Black is to seek counterplay on the kingside with moves like ...g5, especially if White has overextended on the queenside."
+        "White: Play b4 and, after the pawns are traded on b4, push b5 to drive the knight from c6. Then move the f3-knight to d2 to open the long diagonal for the g2-bishop.",
+        "Black: Play ...Be6 and prepare ...d5, a central break that takes White's attention away from the queenside.",
+        "Black: Line up ...Be6 and ...Qd7, then play ...Bh3 to trade off White's g2-bishop.",
+        "Black: Move the f6-knight and push ...f5, with ...g5 to follow, to start an attack on White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:50:03.046Z"
@@ -63768,7 +63768,7 @@
     "name": "English: Symmetrical, Two Knights, 5.Nc3 Nc6 6.g3 Bc5",
     "scid": "A33n",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English is a sharp and dynamic battle where Black immediately challenges White's central setup with the active ...Bc5. The game's character is defined by the immediate tension surrounding the d4-knight, often leading to complex tactical and strategic middlegames. This opening is perfect for players who enjoy fighting for the initiative and are comfortable navigating concrete, theory-heavy lines where piece activity often trumps static positional factors.",
+      "description": "Black answers White's quiet fianchetto by developing the bishop to c5, where it hits the knight on d4. White nearly always has to react. Moving the knight to b3 is natural, since it attacks the bishop in turn, but then the bishop can go to b4 and pin the knight on c3. The main question is whether Black manages to push the d-pawn to d5 in comfort. If so, the game is about level and quite open. If White holds the push up, the bishop on g2 becomes a strong piece on the long diagonal.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -63809,10 +63809,10 @@
         "Structural transformations after Nxc6"
       ],
       "common_plans": [
-        "White: Resolve the central tension (Nb3, Nxc6, or Be3), complete the kingside fianchetto with Bg2, and use the long diagonal for pressure.",
-        "Black: Maintain pressure on d4, often with ...Qb6, fight for control of the d5-square, and seek active counterplay before White can consolidate.",
-        "White: Control the center and potentially expand on the queenside with a4-a5.",
-        "Black: Exploit any tempo gained from White's knight moves to complete development and challenge White's strategic ambitions."
+        "White: Play Nb3 to attack the c5-bishop, then continue with Bg2 and O-O.",
+        "Black: Drop the bishop to b4 to pin the c3-knight, then break in the centre with ...d5.",
+        "White: After the exchange on d5, press on Black's isolated d-pawn with the g2-bishop and a rook on d1.",
+        "Black: Use ...Qb6 to add pressure on d4 and tie White's pieces to its defence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T13:34:13.747Z"
@@ -111010,7 +111010,7 @@
     "name": "Old Indian: 5.e4 Be7 6.g3 c6 7.Bg2",
     "scid": "A55e",
     "analysis_json": {
-      "description": "The Old Indian Defense with White's fianchetto setup is a highly strategic and resilient system. Black establishes a solid, compact pawn structure, often waiting patiently to challenge White's central space advantage through queenside expansion or a central break. This opening is perfect for the strategic player who enjoys maneuvering, accumulating small advantages, and understands the subtleties of closed positions.",
+      "description": "The Old Indian is one of Black's more modest defences. Black holds the e5-pawn with a pawn on d6 and a knight on d7, and puts the bishop on the simple square e7. White has more space and has added a fianchetto, which makes the pawn on e4 very secure. Black's position is cramped, but there is nothing weak in it, and opponents often become impatient. Black usually castles, gains a little room on the queenside and waits to see whether White will push the d-pawn or keep the centre as it is.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -111052,10 +111052,10 @@
         "The Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Prepare the d4-d5 pawn break to open the position and exploit the space advantage.",
-        "Black: Initiate queenside counterplay with ...a6 followed by the ...b5 pawn break to challenge White's control.",
-        "White: Slowly improve pieces, control key squares, and prepare a kingside expansion with f2-f4.",
-        "Black: Reroute pieces to more active squares (e.g., ...Nf8-e6) and prepare the ...f5 break to undermine White's e4-pawn."
+        "White: Castle, support e4 with Re1, and keep the pawns on d4 and e4 side by side until there is a good moment for d5, which gains more space.",
+        "Black: Castle and play ...a6 and ...b5 to gain room on the queenside and attack the c4-pawn.",
+        "White: Answer Black's queenside play with a4, and keep h3 ready so that a black knight can't come to g4.",
+        "Black: Put a rook on e8 and the bishop on f8, then trade on d4 to press on the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:12:52.536Z"

@@ -25445,7 +25445,7 @@
     "name": "French: Winawer, Alekhine Gambit, Kan, 7.Bb5",
     "scid": "C15s",
     "analysis_json": {
-      "description": "This line is a sharp and dynamic offshoot of the French Winawer where White sacrifices a pawn for rapid development and central influence. The resulting positions are unbalanced and tactical, with White aiming to exploit piece activity and the pin on the c-file, while Black seeks to consolidate the extra pawn and generate counterplay against White's center. It suits players who enjoy complex, less-theoretical battles and are comfortable playing with the initiative.",
+      "description": "White offers a pawn on e4 to get away from the heavy theory of the Winawer. Black has taken it and also given up the dark-squared bishop, so White has two bishops and quick development in return. The bishop on b5 pins the knight on c6 to the king, which takes away one attacker of the pawn on d4. White would like to win the e4-pawn back without rushing. Black can keep it for a while, but pushing pawns to defend it weakens the dark squares, and this is where White hopes to profit.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -25490,10 +25490,10 @@
         "Pinning Pressure"
       ],
       "common_plans": [
-        "White: Exert pressure on the pinned c6-knight, often with O-O and Re1, to challenge Black's central setup and regain the pawn.",
-        "White: Develop quickly and use the initiative to create threats before Black can consolidate the extra material.",
+        "White: Take back on e4 with the knight while the c6-knight is still pinned to the king. Once Black has castled, that knight is free to capture on d4.",
+        "White: Develop the dark-squared bishop to g5 or e3, where it has no black bishop to oppose it.",
         "Black: Defend the e4-pawn with moves like ...Nge7 and ...f5, while looking to break the pin and create counterplay against d4.",
-        "Black: Complete development, neutralize White's initiative, and aim to convert the material advantage in the long run."
+        "Black: Develop with ...Nge7 and castle to get out of the pin, and answer a white bishop on g5 with ...f6 to push it back."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:10:15.728Z"
@@ -101764,7 +101764,7 @@
       "chronos": "two knights defence: Canal variation"
     },
     "analysis_json": {
-      "description": "The Canal Variation is an incredibly sharp and aggressive line within the Scotch Gambit, where White offers a piece sacrifice with 7.Nc3 to shatter Black's central control. This opening leads to a wild, tactical melee where White plays for a swift attack against the uncastled king, banking on superior development and initiative. It is perfect for daring, tactical players who thrive in complex, double-edged positions and are comfortable playing with the initiative in exchange for material.",
+      "description": "The Canal Variation is a trick worth knowing in the Scotch Gambit. White already attacks the knight on e4 with the rook and now puts another knight where a pawn can take it. The idea is to overload Black's pawn on d5, which attacks the bishop on c4 but also has to protect the knight on e4. White gets most of the material back quickly, so it's less of a wild sacrifice than it looks. Black's safest reply is to take the knight on c3 and allow the queens to come off. After that Black is a pawn up with a good position, though a player seeing it for the first time can easily go wrong.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -101808,10 +101808,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White aims to use the open e-file and active pieces (Re1, Bc4, Nc3) to create immediate threats against Black's king, often involving further sacrifices to maintain the attack.",
-        "Black must defend precisely, often by returning material (e.g., with ...dxc3 followed by ...Be6) to neutralize White's initiative, trade pieces, and consolidate their position.",
-        "The central struggle is paramount; White tries to keep lines open for the attack, while Black seeks to close the position, complete development, and secure the king.",
-        "A key plan for White involves recapturing on d4 with the knight, bringing another piece into the attack and targeting weak squares like f7."
+        "White: Answer 7...dxc4 with 8.Rxe4+, and 7...dxc3 with 8.Bxd5, winning back a piece on the e-file.",
+        "Black: Take with 7...dxc3, then develop with ...Be6 and trade queens to keep an extra pawn.",
+        "Black: Once the queens are off and White's bishop has reached b2, play ...f6 to protect g7 and shut out the bishop, then bring the king to f7.",
+        "White: After 7...dxc4 8.Rxe4+ Be7, take on d4 with the knight to bring another piece into play and pressure c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:56:22.858Z"
@@ -172910,7 +172910,7 @@
       "icsbot": "Horny Defense, KGA "
     },
     "analysis_json": {
-      "description": "The Cotter Gambit is a razor-sharp and highly committal line within the Kieseritzky Gambit, where White sacrifices a knight to permanently expose the Black king. This leads to a wild, unbalanced struggle where White's initiative and attacking chances are pitted against Black's extra piece. The game becomes a pure tactical slugfest, ideal for audacious players who excel at calculation and are comfortable navigating chaotic positions with the king in the open.",
+      "description": "White has given up a knight to drag Black's king out to f7, and has two pawns to show for it so far. The queen on f4 stands facing the king along the f-file, with only the knight on f6 in between. It's great fun to play in fast games. With calm defence, though, Black is clearly better, because White has no other pieces developed yet. Black can gain time by attacking the queen while bringing pieces out. White needs quick development and an opponent who gets nervous.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -172950,10 +172950,10 @@
         "Consolidation and Counterattack"
       ],
       "common_plans": [
-        "White aims for rapid development with moves like d4 and Nc3, using the active queen to create immediate threats against the displaced Black king.",
-        "White seeks to prevent Black from consolidating, often by keeping the position open and tactical to fuel the attack.",
-        "Black's primary goal is to secure the king (e.g., ...d5, ...Bd6, ...Kg8), complete development, and neutralize White's initiative.",
-        "Black will try to simplify the position by trading pieces, especially the queens, to reach a winning endgame with an extra piece."
+        "White: Develop at speed with d4, Nc3 and Bc4+, using the queen on f4 and the open f-file against the king on f7.",
+        "White: Castle quickly so that the rook on f1 joins the queen in pressing on the f6-knight.",
+        "Black: Gain time with ...Bd6, which attacks the queen on f4, and then develop with ...Nc6 and ...Re8.",
+        "Black: Offer to trade queens, since White's attack disappears and the extra knight remains."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:46:16.942Z"

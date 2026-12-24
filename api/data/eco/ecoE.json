@@ -1245,7 +1245,7 @@
     "name": "Catalan: 4.Nf3 dxc4 5.Qa4+ Nbd7",
     "scid": "E00v",
     "analysis_json": {
-      "description": "The Open Catalan with 5.Qa4+ is a highly theoretical and strategic main line. White immediately challenges Black's pawn capture, aiming to regain the pawn quickly and leverage the long-term pressure of the fianchettoed bishop for a slight but enduring advantage. This opening leads to a sophisticated, positional struggle where understanding pawn structures and piece activity is paramount, making it ideal for patient, strategic players who enjoy accumulating small advantages and navigating complex middlegames.",
+      "description": "White checks on a4 to win back the pawn on c4 at once, so this is a calmer choice than the gambit lines of the Open Catalan. There is a price. The queen will spend another move taking the pawn, and Black can chase it by advancing the queenside pawns. That usually gives Black time to put a bishop on b7, facing White's bishop along the long diagonal. The position is close to equal, and White relies on slightly smoother development and long-term pressure from g2.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -1286,10 +1286,10 @@
         "Central tension"
       ],
       "common_plans": [
-        "White's Plan: Recapture the c4 pawn, complete development with Bg2 and O-O, and use the powerful g2-bishop to exert lasting pressure on Black's center and queenside.",
+        "White: Win the pawn back with Qxc4, continue with Bg2 and O-O, and press on b7 along the long diagonal.",
         "Black's Plan: Solidify the position after returning the pawn, complete development with ...Be7 and ...O-O, and seek counterplay through a queenside expansion (...a6, ...b5) or a central break with ...c5.",
-        "White's Plan: Prepare and execute the e3-e4 pawn break to open the center and unleash the full power of the g2-bishop.",
-        "Black's Plan: Neutralize or trade White's fianchettoed bishop, which often resolves Black's main positional problems and leads to equality."
+        "White: Prepare the e2-e4 push with Nc3 and a rook on d1 to take the centre.",
+        "Black: Gain time on the queen with ...a6 and ...b5, then oppose the g2-bishop with ...Bb7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:36:03.997Z"
@@ -75631,7 +75631,7 @@
     "name": "King's Indian: Averbakh, 6...Nbd7 7.Qd2 e5 8.d5",
     "scid": "E73o",
     "analysis_json": {
-      "description": "The Averbakh Variation with 8.d5 transforms the King's Indian Defense into a highly strategic and positional struggle. By closing the center, White aims to clamp down on Black's activity and launch a queenside expansion, while Black prepares the characteristic ...f5 pawn break to generate a kingside attack. This opening is perfect for patient, strategic players who enjoy maneuvering in closed positions and executing long-term plans based on pawn breaks and wing control.",
+      "description": "White has closed the centre, so the game splits into two halves. White has more room on the queenside and can expand there, while Black dreams of the usual King's Indian push of the f-pawn. The bishop on g5 makes that harder than normal, because it pins the knight on f6 to the queen, and that knight has to move before the f-pawn can. Black's other knight has a fine square waiting on c5. White is somewhat better here, and Black needs to be patient and pick the right moment to break.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75673,9 +75673,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Expand on the queenside with a4 and b4, often after castling long. The goal is to create weaknesses in Black's camp and restrict Black's pieces.",
-        "Black: Prepare the central/kingside pawn break ...f5. This is often supported by maneuvering the queen to e8 and the knight from d7 to f8 to attack the white king.",
-        "Black: Play the prophylactic ...a5 to slow down White's queenside expansion and create space for their own pieces."
+        "White: Support e4 with f3, then gain queenside space with a3 and b4, which chases a black knight from c5.",
+        "Black: Once White has supported e4 with the f-pawn, hit the bishop with ...h6. If it drops back to e3, move the f6-knight to h5 and prepare the ...f5 push.",
+        "Black: Play ...Nc5 to attack e4, and back it up with ...a5 so that White's b-pawn can't easily drive the knight away."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:14:48.075Z"

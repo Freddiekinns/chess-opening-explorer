@@ -56614,5 +56614,65 @@
     "verdict": "fixed",
     "contentHash": "1b0bc957175d5598",
     "notes": "Plan 4's knight tour from c6 through a7 and c8 is not a normal plan here; ...Na5 and the ...d5 gambit are."
+  },
+  "rnbqk2r/ppp1ppbp/6p1/8/2pP3B/2P2N2/P3PPPP/R2QKB1R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d45528d2c752d3ae",
+    "notes": "Overview was generic and did not mention the c4-pawn; plans now cover ...b5 and Qa4+."
+  },
+  "r1bqk2r/pp1p1ppp/2n1pn2/2b5/2PN4/2N3P1/PP2PP1P/R1BQKB1R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "844d212aea9d5e16",
+    "notes": "Plan 3 (a4-a5) and plan 4 were not real ideas here; the ...Bb4 and ...d5 follow-up was missing."
+  },
+  "r1bq1rk1/pp1nbppp/4pn2/2pp2B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a12420265a51c120",
+    "notes": "Plan 1 had White controlling d5 as the blockade square of a pawn that stands there; the blockade square is d4."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/3Pp1B1/2P1P3/2N5/PP1QBPPP/R3K1NR b KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "7fc4ec836b063437",
+    "notes": "Plan 2 tried to attack with ...Qe8 and a knight on f8 without freeing the f-pawn; plan 1 mixed long castling with a queenside advance."
+  },
+  "r1bqkb1r/pppn1ppp/4pn2/8/Q1pP4/5NP1/PP2PP1P/RNB1KB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e6ba1fe2255375fb",
+    "notes": "Plan 3 pushed a pawn from e3, where White has none; plans 1 and 4 were vague."
+  },
+  "r1bq1rk1/1pp2pb1/2np1npp/p3p3/2P5/P1NP1NP1/1P2PPBP/1RBQ1RK1 w - - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "eb0a908e5d3645ac",
+    "notes": "Plan 3 was generic; plans now say what b4-b5 does and how Black attacks."
+  },
+  "r1bqk2r/pp1nbppp/2pp1n2/4p3/2PPP3/2N2NP1/PP3PBP/R1BQK2R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f64ca5b98cf357fb",
+    "notes": "Plan 1 said d5 opens the position (it closes it); plan 3's f4 was not a standard follow-up."
+  },
+  "r1bqkb1r/ppp2ppp/2n5/3p4/2Bpn3/2N2N2/PPP2PPP/R1BQR1K1 b kq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3b2ded4cdcef68c2",
+    "notes": "Overview had White attacking with full compensation; Black is better with 7...dxc3. Plan 3 was generic."
+  },
+  "rnbq1b1r/pppp1k2/5n1p/8/4PQ1P/8/PPPP2P1/RNB1KB1R b KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "bc211f4effe27d92",
+    "notes": "Overview did not say who is better; plans now use ...Bd6 to hit the queen."
+  },
+  "r1bqk1nr/ppp2ppp/2n1p3/1B6/3Pp3/P1N5/1PP2PPP/R1BQK2R b KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9bfda6069e8e6db2",
+    "notes": "Overview placed the pin on the c-file; the bishop on b5 pins the c6-knight along the diagonal. Plans 2 and 4 were generic."
   }
 }

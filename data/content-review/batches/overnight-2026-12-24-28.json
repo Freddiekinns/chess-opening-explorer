@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1bqkb1r/pp2pppp/2np4/1B6/3NP1n1/2N1B3/PPP2PPP/R2QK2R b KQkq - 6 7",
+      "name": "Sicilian: Open, 2...d6, 5.Nc3 Nc6 6.Be3 Ng4 7.Bb5",
+      "eco": "B56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "After ...Nxe3 fxe3 White has no f-pawn left to play f3 with, and the e-pawns are doubled; plans now use the half-open f-file and Black's ...Bd7, ...e6 and ...Be7.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/5np1/2pp2B1/3P4/3BPN2/PPPN1PPP/R2QK2R w KQ - 0 7",
+      "name": "Torre Attack: 3...g6 4.e3 Bg7 5.Nbd2 O-O 6.Bd3 c5",
+      "eco": "D03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The 'd2-b1-c3' knight route makes no sense; c3 with exd4, Ne5 with f4 and Black's ...Qb6 are the real ideas.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b2rk1/pp1nqppp/2p1p3/3n4/2BP4/2N1PN2/PP3PPP/2RQ1RK1 b - - 1 11",
+      "name": "Queen's Gambit Declined: Orthodox Defense, Main Line",
+      "eco": "D67",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans were general; the main line's ...Nxc3 followed by ...e5, which frees the c8-bishop, is now named.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/5np1/8/2QP4/2N5/PP2PPPP/R1B1KBNR w KQkq - 1 6",
+      "name": "Gruenfeld: Early Russian, 5...Bg7",
+      "eco": "D81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; the exposed queen on c4, which Black gains time against, was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp2npbp/2np2p1/2p1p3/4P3/2NPB1P1/PPPQ1PBP/R3K1NR w KQkq - 2 8",
+      "name": "Sicilian: Closed, 6.Be3 e5 7.Qd2 Nge7",
+      "eco": "B26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; plans 3 and 4 had no prefixes, and the d5 outpost and Black's ...Nd4 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/3p1n2/1B2p3/3NP3/5P2/PPP3PP/RNBQK2R b KQkq - 1 6",
+      "name": "Sicilian Defense: Prins Variation, Venice Attack",
+      "eco": "B55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of 6.Bb5+ (saving the attacked d4-knight and heading for f5) and Black's freeing ...d5 were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/ppp2ppp/4bp2/3p4/3P4/4P3/PPP2PPP/RN1QKBNR w KQkq - 1 5",
+      "name": "Trompowsky: 2...d5 3.Bxf6 exf6 4.e3 Be6",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black usually castles short here, not long, and the e-file is half-open; the plans now cover the f4-square, the e6-bishop and ...f5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2q1rk1/pbpnbpp1/1p2pn1p/3p4/2PP3B/2NBPN2/PP3PPP/2RQ1RK1 b - - 5 10",
+      "name": "QGD: Tartakower, 8.Bd3 Bb7 9.O-O Nbd7 10.Rc1",
+      "eco": "D58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "A knight can't go to e6, where Black has a pawn; ...Ne4 and the hanging pawns after ...c5 are the real themes.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/1n4p1/8/3P4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 3 8",
+      "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3",
+      "eco": "D76",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "This is a Fianchetto Gruenfeld, not the Exchange Variation; ...Nc6 with ...e5 and the reply d5 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/pp2ppbp/2p3p1/3p4/3PP3/2N4P/PPP2PP1/R1BQKBNR w KQkq - 1 5",
+      "name": "Caro-Kann: Gurgenidze: 4.h3",
+      "eco": "B15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The pin h3 prevents is ...Bg4, not ...Ng4, and an early ...Nf6 runs into e5; ...dxe4 with ...Nd7 is now given.",
+      "severity": "substantive"
+    }
+  ]
+}

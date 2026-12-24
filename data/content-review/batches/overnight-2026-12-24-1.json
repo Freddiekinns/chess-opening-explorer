@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnb1k1nr/pp1pppbp/6p1/q1p5/3PP3/2P2N2/PP3PPP/RNBQKB1R w KQkq - 1 5",
+      "name": "Pterodactyl Defense: Western, Pterodactyl",
+      "eco": "B27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of ...Qa5 (the pin on the c3-pawn) was missing; the plans were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/5n2/3pp3/4P3/1N3P2/PPP3PP/RNBQKB1R w KQkq - 0 7",
+      "name": "Sicilian: Prins (Moscow), 5...e5 6.Nb3 d5",
+      "eco": "B54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "There is no d6-pawn to target, and c4 no longer builds a bind once Black has played ...d5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/1pp2p1p/p1np1np1/4p3/B3P3/2PP1N2/PP3PPP/RNBQK2R w KQkq - 0 7",
+      "name": "Spanish: Anderssen, 5...d6 6.c3 g6",
+      "eco": "C77",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The knight route began from f3, where the king's knight stands; the manoeuvre belongs to the b1-knight.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/p1pp1ppp/1p2pn2/8/1bPP4/1QN2N2/PP2PPPP/R1B1KB1R b KQkq - 1 5",
+      "name": "Nimzo-Indian: Nimzo-Queen's Hybrid, 5.Qb3",
+      "eco": "E21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The queen does not pressure d5, and exchanging on d4 does not open the b-file; the real point of Qb3 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/1pp1ppbp/3p1np1/p7/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 7",
+      "name": "King's Indian: 6.Be2 a5",
+      "eco": "E91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The link between ...a5 and a knight on c5 was not explained, and the kingside/queenside plans were loosely described.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/ppp1ppbp/n2p1np1/8/3PPP2/2NB1N2/PPP3PP/R1BQK2R w KQ - 5 7",
+      "name": "Pirc: Austrian, 5...O-O 6.Bd3 Na6",
+      "eco": "B09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The f-file is closed until f5, which the plans did not say; g4 is not the usual support for e5; Black's follow-up to ...c5 was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/ppp2ppp/2n2n2/3p2B1/Qb1P4/2N2N2/PP2PPPP/R3KB1R b KQkq - 1 7",
+      "name": "QGD: Ragozin, 5.Qa4+ Nc6 6.cxd5 exd5 7.Bg5",
+      "eco": "D38",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The pawn structure is not symmetrical, and h3 adds no pressure to f6; the pin on the c3-knight and the blocked c-pawn were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qr1k1/1bpnbppp/p2p1n2/1p2p3/3PP3/2P2N1P/PPBN1PP1/R1BQR1K1 w - - 5 13",
+      "name": "Spanish: Closed, Breyer, Main Line",
+      "eco": "C95",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's key regrouping ...Bf8 was missing and Black's plan was vague.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/6p1/3nN3/3P4/8/PPP2PPP/RNBQKB1R w KQkq - 0 6",
+      "name": "Alekhine: Modern, Larsen, 5.Nxe5 g6",
+      "eco": "B04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview spoke of an extended White centre, though only the d4-pawn is left; c4 and Bc4 were given as one plan although they exclude each other.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kb1r/1pq2ppp/p2ppn2/8/3NP3/3B4/PPP1QPPP/RNB2RK1 w kq - 0 8",
+      "name": "Sicilian: Kan, 5.Bd3 Nf6 6.O-O Qc7 7.Qe2",
+      "eco": "B42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; it now says what the pawn structure does and what White chooses between. Plans were concrete and kept, spelling only.",
+      "severity": "minor"
+    }
+  ]
+}

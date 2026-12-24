@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "r1bqkbnr/ppp2ppp/2np4/1B6/3pP3/5N2/PPP2PPP/RNBQ1RK1 b kq - 1 5",
+      "name": "Ruy Lopez: Steinitz Defense, Center Gambit",
+      "eco": "C62",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The e-file is not open while White has a pawn on e4; the pin on c6, the simple Nxd4 and the c3 gambit were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/8/3p4/3p4/5NP1/PPP1PPBP/RNBQK2R b KQkq - 1 4",
+      "name": "Queen's Pawn Game: Chandler Gambit",
+      "eco": "D02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's most ambitious set-up (...Nc6 with ...e5) and White's concrete follow-ups added.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qkbnr/pbpp1ppp/1pn1p3/8/2PPP3/3B4/PP3PPP/RNBQK1NR w KQkq - 3 5",
+      "name": "English Defense: Perrin Variation",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of 4...Nc6, the hit on d4 with ...Nb4 against the d3-bishop, was missing; two plans repeated the same ...f5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/3n1ppp/p2ppn2/1p6/3NP3/2N1BP2/PPPQ2PP/R3KB1R w KQkq - 2 9",
+      "name": "Sicilian: Scheveningen, English, 7...b5 8.Qd2 Nbd7",
+      "eco": "B80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's development (...Bb7, ...Nb6) behind the breaks added; the c-file is not Black's target by itself.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb2rk1/1pq1bppp/p2ppn2/8/3NPP2/2N1B3/PPP1B1PP/R2Q1RK1 w - - 3 10",
+      "name": "Sicilian: Scheveningen, Classical, Main Line, 9...Qc7",
+      "eco": "B85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The Keres Attack is 6.g4, a different line; White's standard plan here (Qe1-g3, Kh1, f5 or e5) was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/ppp3pp/2n5/1B1pN3/4N3/8/PPPP1PPP/R1BQK2R b KQkq - 0 6",
+      "name": "Spanish: Schliemann, 4.Nc3 fxe4 5.Nxe4 d5 6.Nxe5",
+      "eco": "C63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called a piece sacrifice, but White regains the knight with 7.Nxc6 and is a pawn up; ...Qg5 with its double attack was not explained.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kb1r/ppqp1ppp/2n1pn2/8/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 5 7",
+      "name": "Sicilian: Taimanov, 6.Be2 Nf6",
+      "eco": "B47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "A Maroczy Bind with c4 is impossible, as the c3-knight blocks the c-pawn; Ndb5 and Black's ...Bb4 added.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/1B2N3/4P3/8/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+      "name": "Ruy Lopez: Halloween Attack",
+      "eco": "C65",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans made concrete: e5 against the f6-knight, and Black's retreat to g6 or ...c6.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/1QN2N2/PP2PPPP/R1B1KB1R b KQkq - 1 5",
+      "name": "Nimzo-Indian: Spielmann, 4...c5 5.Nf3",
+      "eco": "E22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The Spielmann is White's 4.Qb3, not Black's reply; the isolated-pawn plan does not follow from this structure. Qxc3, ...Ne4 and ...Nxd4 play added.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2q1rk1/3nppbp/b2p1np1/2pP4/8/2N2NP1/PP2PPBP/1RBQ1RK1 b - - 6 11",
+      "name": "Benko Gambit: Fianchetto, Main Line, 11.Rb1",
+      "eco": "A58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "There is no c4-pawn to press, as it was exchanged in the gambit; the knight on b6 targets d5 and the c4-square. White's b3 and Bb2 set-up corrected.",
+      "severity": "substantive"
+    }
+  ]
+}

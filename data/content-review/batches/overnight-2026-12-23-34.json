@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/ppppp2p/5p2/6B1/3P4/8/PPP1PPPP/RN1QKBNR w KQkq - 0 3",
+      "name": "Borg Gambit",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Text spoke of an open f-file and a loose king without the key point: once White moves the e-pawn, ...fxg5 allows Qh5 mate. The f-file is not open; the g-file is Black's half-open file.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/3ppppp/5n2/2pP4/1p2P3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 7",
+      "name": "Benko Gambit: Zaitsev, 5...axb5 6.e4 b4",
+      "eco": "A57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White was said to be a pawn up, but Black has already regained the gambit pawn on b5; the key 7.Nb5 and its Nd6 mate trick were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2nppn2/6B1/3NP3/2N5/PPPQ1PPP/2KR1B1R w - - 4 9",
+      "name": "Sicilian: Richter-Rauzer, 7.Qd2 Be7 8.O-O-O O-O",
+      "eco": "B63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The g5-bishop was called light-squared; it is dark-squared. The pressure on d6 and Black's ...Nxd4 simplification were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/1QN1P3/PP3PPP/R1B1KBNR b KQkq - 0 5",
+      "name": "Nimzo-Indian: Spielmann, 4...c5 5.e3",
+      "eco": "E22",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's queen was given a b-file role it does not have; Qxc3 and Black's ...Na5 idea added, and ...cxd4 only half-opens the c-file for Black.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/1pp2pbp/3p1np1/p2Pp3/2P1P3/2N2N1P/PP2BPP1/R1BQK2R b KQ - 0 8",
+      "name": "King's Indian: Petrosian, Stein, 8.h3",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's main break (...f5) was missing and White's c4-c5 was given without its preparation.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kb1r/pp1ppppp/5n2/q1pP4/8/2N5/PPP1PPPP/R1BQKBNR w KQkq - 3 4",
+      "name": "Benoni Defense: Woozle",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "a4 does not break the pin, and White cannot play e4 at once because the pinned knight does not protect it; the Bd2 and e4 order explained.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2b1pp/2p1pn2/3p1p2/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 w - - 0 8",
+      "name": "Dutch: Stonewall, Botvinnik, 7...c6",
+      "eco": "A93",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's knight route (f6 via e8 back to f6) made no sense; the real target is e4. White's Ne5 named.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qk2r/pbp1bppp/1p2pn2/3p4/2PP4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 0 7",
+      "name": "Queen's Indian: 6.Nc3 d5",
+      "eco": "E17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's 'minority attack' was invented and the main idea, Ne5 opening the g2-bishop's diagonal, was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/p1pp1ppp/1p2pn2/8/2P5/2N2NP1/PP1PPP1P/R1BQKB1R b KQkq - 0 4",
+      "name": "English: Anglo-Queen's Indian, 4.g3",
+      "eco": "A17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were vague or contradictory (b4 against a bishop already on b4); made concrete.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1q1rk1/pbp1bpp1/1p2pn1p/3p4/2PP3B/2N1PN2/PP2BPPP/R2QK2R w KQ - 2 9",
+      "name": "QGD: Tartakower, 8.Be2 Bb7",
+      "eco": "D58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's 'minority attack' does not exist in this structure; replaced with ...dxc4 with gain of time and ...Ne4. White's Bxf6, cxd5 and b4 plan completed.",
+      "severity": "substantive"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-22",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pppppppp/5n2/8/5P2/1P6/P1PPP1PP/RNBQKBNR b KQkq - 0 2",
+      "name": "Bird: 1..Nf6 2.b3",
+      "eco": "A02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 left out ...d6 and ...e5, Black's most direct way to meet f4 and b3.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/8/2pp4/3PPB2/8/PPP2PPP/RN1QKBNR b KQkq - 0 3",
+      "name": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit, Morris Countergambit",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed 4.d5, the point of the gambit, and spoke of control of an e-file blocked by Black's extra pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pp1p/5p2/2pp4/3P4/4P3/PPP2PPP/RN1QKBNR w KQkq - 0 5",
+      "name": "Trompowsky: 2...d5 3.Bxf6 gxf6 4.e3 c5",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed d5, where Black has a pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r3kb1r/pp1q1ppp/2n1pn2/3p4/3P1B2/1QPB1N2/PP3PPP/R3K2R b KQkq - 0 10",
+      "name": "Caro-Kann Exchange Variation, Rubinstein, 7.Qb3 Qd7",
+      "eco": "B13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Put a rook on an f-file that is closed; the half-open file is the e-file. White's bishop pair was not mentioned.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1k2r/2q1bppp/p2ppn2/1p6/3NPPP1/2N2Q2/PPP4P/2KR1B1R w kq - 0 12",
+      "name": "Sicilian: Najdorf, Main Line, 10.g4 b5 11.Bxf6 Nxf6",
+      "eco": "B99",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 did not name the follow-up f4-f5 or the squares of the usual sacrifices.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p3pn2/2pP4/3P4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 0 6",
+      "name": "QGD: Semi-Tarrasch, 5.e3 a6 6.cxd5",
+      "eco": "D40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Said White avoids isolated-pawn positions; after 6...exd5 White can create one with dxc5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2p1pn2/3p4/2PP4/1PNBPN2/P4PPP/R1BQ1RK1 b - - 0 8",
+      "name": "Semi-Slav: Bogoljubow, 7.O-O O-O 8.b3",
+      "eco": "D46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called the bishop going to b2 light-squared; the minority attack does not fit an open c4 and d5 tension.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/5np1/8/2pP4/4PN2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+      "name": "Queen's Gambit Accepted: Smyslov Variation",
+      "eco": "D25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling or castling notation only; content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/4p3/2pP4/2p5/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 5",
+      "name": "QGA: 3.Nf3 c5 4.d5 e6",
+      "eco": "D21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed f2-f4 with a knight on f3; the real choices are 5.Nc3 and 5.e4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/2p2n2/4p3/2P5/2N2NP1/PP1PPP1P/R1BQKB1R b KQkq - 1 4",
+      "name": "English: Bremen, Keres, 4.Nf3",
+      "eco": "A23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Named the main line 4...e4 5.Nd4 d5 and the d2-d3 break.",
+      "severity": "minor"
+    }
+  ]
+}

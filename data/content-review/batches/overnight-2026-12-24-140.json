@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/p1pp1ppp/5n2/1p2p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq - 0 4",
+      "name": "Bishop's Opening: Horwitz Gambit",
+      "eco": "C26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plans 1, 2 and 4 didn't name ...c6 and ...d5, the follow-up that justifies the pawn. Prefixes tidied.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/1ppp1ppp/p4n2/4p3/B2nP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 6",
+      "name": "Spanish: Centre Attack, 5...Nxd4",
+      "eco": "C77",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 recommended Nxd4 and Qxd4, which walks towards the Noah's Ark trap of the a4-bishop after ...c5 and ...b5; the e5 push was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1kb1r/p1pp1pp1/1p2pq1p/8/3PP3/5N2/PPP2PPP/RN1QKB1R w KQkq - 0 6",
+      "name": "Torre Attack: 3...h6 4.Bxf6 Qxf6 5.e4 b6",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 3 gave Black doubled f-pawns, but the queen recaptured on f6 and Black's pawns are intact.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k1nr/pppq1ppp/4p3/3pP3/1b1P4/2N5/PPPB1PPP/R2QKBNR b KQkq - 2 5",
+      "name": "French: Winawer, Petrosian, 5.Bd2",
+      "eco": "C16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy and didn't explain that ...Qd7 lets Black answer Qg4 with ...f5; plan 4 was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/3n1ppp/p3pn2/1pp1P3/3P4/2NB1N2/PP3PPP/R1BQK2R b KQkq - 0 10",
+      "name": "Semi-Slav Defense: Meran Variation, Old Variation",
+      "eco": "D48",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 attacked along an f-file that is closed; the main line ...cxd4, Nxb5 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/p1p2ppp/bp2pn2/3p4/2PP4/1P3NP1/P3PP1P/RNBQKB1R w KQkq - 0 6",
+      "name": "Queen's Indian: Nimzowitsch, 5.b3 d5",
+      "eco": "E15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 2 named no moves and plan 1 no squares.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pp1/4pb1p/3p4/2PP4/1QN1PN2/PP3PPP/R3KB1R b KQ - 1 8",
+      "name": "QGD: Neo-Orthodox, 7.Bxf6 Bxf6 8.Qb3",
+      "eco": "D55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said cxd5 leaves Black an isolated queen's pawn; after ...exd5 the c7-pawn still stands beside it. Overview was brochure copy.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/ppnppppp/2p5/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 3 4",
+      "name": "Caro-Kann Defense: De Bruycker Defense",
+      "eco": "B12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plans 3 and 4 were general. Prefixes tidied.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/1p1n1ppp/p2p1n2/4p3/4PP2/2NB1N2/PPP3PP/R1BQK2R b KQkq - 3 8",
+      "name": "Sicilian: Najdorf, 6.f4 e5 7.Nf3 Nbd7 8.Bd3",
+      "eco": "B93",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 combined g4-g5 with castling short; White's usual attack is Qe1-h4 and Nh4-f5. a4 against ...b5 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/1pp2ppp/p1n1pn2/3p4/1bPP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 0 8",
+      "name": "Nimzo-Indian: 4.e3 O-O 5.Nf3 d5 6.Bd3 Nc6 7.O-O a6",
+      "eco": "E51",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans missed Black's point: ...dxc4, ...Bd6 and ...e5, with a6 keeping a knight off b5. Plan 1's 'a4 followed by cxd5' wasn't a real plan.",
+      "severity": "substantive"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/1p3p1p/p2p1np1/2pP4/5B2/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 8",
+      "name": "Benoni: 6.Nf3 g6 7.Bf4 a6",
+      "eco": "A61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "A knight can't use b5 with Black's pawn on a6, ...Nbd7 isn't the f6-knight's move, and a3 doesn't restrain ...b5; a4 and Nd2-c4 are the real ideas.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qk2r/ppp1bppp/2n5/3p4/3Pn1b1/3B1N2/PPP2PPP/RNBQR1K1 w kq - 6 9",
+      "name": "Russian Game: Classical, Chigorin, 8...Bg4",
+      "eco": "C42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 was empty and Black's plan named no moves; they now give c3 with Qb3 and ...f5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1k2r/pppp1Npp/2n5/4p3/2B1n2q/4K1P1/PPPP3P/RNBQ3R b kq - 0 8",
+      "name": "Two Knights: Traxler, 5.Nxf7 & 6.Kxf2",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "All four plans were generic; they now name the queen check on d4 after ...Nxg3 and the captures White can use.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2q1rk1/2p1bppp/p2p1n2/np1Pp3/4P1b1/1BP2N2/PP3PPP/RNBQR1K1 w - - 1 11",
+      "name": "Spanish: Closed, Bogoljubow, 10.d5 Na5",
+      "eco": "C91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The usual break is ...c6 against d5, not ...c5, and ...Bxf3 doesn't damage the pawns because the queen recaptures.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/pp2ppb1/2p3p1/3pP2p/3P1P2/2N2N2/PPP3PP/R1BQKB1R b KQkq - 1 6",
+      "name": "Caro-Kann: Gurgenidze: 4.e5 Bg7 5.f4 h5 6.Nf3",
+      "eco": "B15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called the system a reply to the Caro-Kann when it is Black's own choice; the ...Bg4 trade was missing. Spelling in plans 2 and 3.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp2nppp/4p3/3pP3/3p2Q1/P1P5/2P2PPP/R1B1KBNR w KQkq - 0 8",
+      "name": "French: Winawer, 6...Ne7 7.Qg4 cxd4",
+      "eco": "C18",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's king goes to the queenside in this line, not to f8; White's plan missed the h-pawn and the usual Ne2.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "1rbq1rk1/1pp1ppbp/p1np1np1/8/2PPP3/2N1BP2/PP1QN1PP/R3KB1R w KQ - 2 9",
+      "name": "King's Indian Defense: Sämisch Variation, Panno Main Line",
+      "eco": "E84",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; Black's plan now names the ...e5 follow-up as well as ...b5. White's plan kept its old text.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N1BP2/PP1QN1PP/R3KB1R w KQ - 2 9",
+      "name": "King's Indian: Saemisch, Orthodox, 7.Nge2 c6 8.Qd2 Nbd7",
+      "eco": "E86",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 was only 'win by strangulation'; it now says what d5 does and what follows. Black's ...b5 plan gained its preparation.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kb1r/pp1p1ppp/1q2pn2/2p3B1/3P4/4PN2/PPP2PPP/RN1QKB1R w KQkq - 1 5",
+      "name": "Torre Attack: 3...c5 4.e3 Qb6",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "...b5 is impossible with the queen on b6 in front of the b-pawn, and 5.Nbd2 offers the b2-pawn, it doesn't defend it.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/1n4p1/8/3PP3/2N1BP2/PP4PP/R2QKBNR w KQ - 5 8",
+      "name": "Neo-Gruenfeld: Alekhine's, 7.Be3 O-O",
+      "eco": "D70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "...c5 simply loses a pawn here; Black's usual plan is ...Nc6 with ...e5. White's plan gained long castling and h4.",
+      "severity": "substantive"
+    }
+  ]
+}

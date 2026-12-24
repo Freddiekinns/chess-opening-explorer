@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqk2r/pp1n1ppp/4p3/2bpP3/5PQ1/2N5/PPP3PP/R1B1KBNR b KQkq - 1 7",
+      "name": "French Defense: Steinitz Variation, Bradford Attack Variation",
+      "eco": "C11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview exaggerated White's attack; Black can castle and is fine. Plans 2 and 4 were vague.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2ppp/4p3/8/1b1Pp1Q1/2N5/PPPB1PPP/R3KBNR b KQkq - 1 5",
+      "name": "French: Winawer, Mueller-Zhuravlev Gambit, 5.Qg4",
+      "eco": "C15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 put a knight on f3, where the e4-pawn captures it, and left out Qxg7; overview was brochure copy.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/3p1n2/4N3/3PP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Steinitz Variation, Petoff; C43",
+      "eco": "C43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White has left the knight on e5 to be taken by the d6-pawn: Black simply wins a piece. The old text said White was pressing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/pbpp1ppp/1p2pn2/6B1/2PP4/P1Q5/1P2PPPP/R3KBNR w KQ - 2 8",
+      "name": "Nimzo-Indian: Classical, 4...O-O 5.a3, 6...b6 7.Bg5 Bb7",
+      "eco": "E32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called e4 a dark square; plan 3 said Bxf6 damages the pawns, but the queen recaptures. Plan 4 was vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2ppp/3ppn2/8/2PP4/P1Q5/1P2PPPP/R1B1KBNR w KQ - 0 7",
+      "name": "Nimzo-Indian: Classical, 4...O-O 5.a3, 6...d6",
+      "eco": "E32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 called ...b6 and ...Bb7 a 'hedgehog', which is a different structure; overview was brochure copy.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/p2p1ppp/1p2pn2/2p5/2PP4/P4N2/1P2PPPP/RNBQKB1R w KQkq - 0 5",
+      "name": "Queen's Indian: Petrosian, 4...c5",
+      "eco": "E12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Treated ...d5 as a break even after White's own d5; plan 3's Hedgehog doesn't arise once White pushes d5. Prefixes missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/1p1bpppp/p1np1n2/2p5/B3P3/2P2N2/PP1P1PPP/RNBQR1K1 b kq - 1 7",
+      "name": "Sicilian: Moscow 3...Nc6 4.O-O Bd7 5.Re1 Nf6 6.c3 a6 7.Ba4",
+      "eco": "B51",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were vague; plans used 'White's Plan:' prefixes; overview was brochure copy.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pppnbppp/4pn2/8/2pPP3/2N2NP1/PP3PBP/R1BQ1RK1 b - - 0 8",
+      "name": "Catalan: Closed, 6...Nbd7 7.Nc3 dxc4",
+      "eco": "E07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's knight tour to b3 doesn't win back the c4-pawn; plan 2's ...a6 and ...b5 runs into e5 on the long diagonal; overview was brochure copy.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1ppp1ppp/p3pn2/8/2P5/5NP1/PP1PPP1P/RNBQKB1R w KQkq - 0 4",
+      "name": "English Opening: Anglo-Indian Defense, Romanishin Variation",
+      "eco": "A15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview used code marks around moves and stacked adjectives; plan 1 missed b3, the natural way to hold c4.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp3pbp/n2p1np1/2pP4/4P3/2NB1N1P/PP3PP1/R1BQK2R w KQ - 3 10",
+      "name": "Benoni: Classical, 8.h3 O-O 9.Bd3 Na6",
+      "eco": "A70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the position balanced, but White is clearly better; plan 1 sent a knight to e4, where White's own pawn stands.",
+      "severity": "substantive"
+    }
+  ]
+}

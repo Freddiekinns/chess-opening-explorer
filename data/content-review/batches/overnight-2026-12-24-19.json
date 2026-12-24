@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1b1k2r/ppppqppp/2n1pn2/8/2PP4/5NP1/PP1NPPBP/R2QK2R b KQkq - 0 7",
+      "name": "Bogo-Indian: Nimzowitsch, 5.g3 Nc6 6.Bg2 Bxd2+ 7.Nbxd2",
+      "eco": "E11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The text gave White the bishop pair, but one bishop each has been traded. The plans now follow ...d6 and ...e5 against White's e4 and d5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/6p1/3n4/4P3/2N2N2/PP1P1PPP/R1BQKB1R b KQkq - 0 5",
+      "name": "English: Anglo-Gruenfeld, Andersson-Boeoek Variation",
+      "eco": "A16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's choice between trading on c3 and retreating, and White's dxc3 with a queen trade, were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1bnr/2pppkpp/p7/1p6/4P3/8/PPPP1PPP/RNBQK1NR w KQ - 0 4",
+      "name": "St. George Defence",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White sacrificed the bishop; the text said Black shattered the kingside voluntarily, and it missed Qh5+ with Qd5+ hitting the a8-rook.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/ppp2ppp/2n5/2bnp3/8/2N2NP1/PP1PPPBP/R1BQK2R w KQkq - 2 7",
+      "name": "English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with Bc5",
+      "eco": "A29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The bishop on c5 was called light-squared; White's Nxe5 idea and the reveal on the g2 diagonal were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/p1pnbppp/1p2pn2/3p2B1/2PP4/2N1PN2/PP3PPP/2RQKB1R w K - 0 8",
+      "name": "QGD: Orthodox, 7.Rc1 b6",
+      "eco": "D63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 spoke of blockading an isolated d4-pawn; the usual result of ...c5 is hanging pawns for Black.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/3P1n2/8/8/8/PPPPP1PP/RNBQKBNR w KQkq - 1 4",
+      "name": "Bird Opening: From's Gambit, Langheld Gambit",
+      "eco": "A02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Both plans were general; they now name ...Bxd6 with castling and White's d4 and Nf3, and the overview explains the second pawn.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/6p1/8/3pP3/2P2N2/P3BPPP/1RBQK2R w K - 0 10",
+      "name": "Gruenfeld: Modern Exchange, 8.Rb1 O-O 9.Be2 cd",
+      "eco": "D85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The main point, 10...Qa5+ and the a2-pawn, was missing, and White's plan was generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1kb1r/pp1p1ppp/1q2pn2/2p3B1/3P4/2P2N2/PP2PPPP/RN1QKB1R w KQkq - 1 5",
+      "name": "Torre Attack: 3...c5 4.c3 Qb6",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "...b5 is impossible with the queen on b6 in front of the b-pawn; the queen trade on b3 and ...d5 are now covered.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2np1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 w - - 4 9",
+      "name": "Sicilian: Boleslavsky, 7.Nb3 Be7 8.O-O O-O",
+      "eco": "B59",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The text gave Black control of d5, which is the hole in Black's camp. Black's ...Be6 and ...a5-a4 were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/ppp1bp1p/3p4/8/4PpNP/8/PPPP2P1/RNBQKB1R w KQkq - 1 7",
+      "name": "King's Gambit Accepted: Kieseritzky Gambit, Kolisch Defense",
+      "eco": "C39",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed that the e7-bishop is about to take h4 with check, and suggested White castle short; castling was written 0-0.",
+      "severity": "substantive"
+    }
+  ]
+}

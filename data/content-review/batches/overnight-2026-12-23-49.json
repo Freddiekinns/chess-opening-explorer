@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pppp2pp/4pn2/5p2/3P4/6PN/PPP1PPBP/RNBQK2R b KQkq - 1 4",
+      "name": "Dutch Defense: Blackburne Variation",
+      "eco": "A81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The knight goes from h3 to f4, not to f2, where White's own pawn stands.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r3kbnr/pppq1ppp/2n5/4P3/2Pp2b1/5NP1/PP2PPBP/RNBQK2R w KQkq - 3 7",
+      "name": "QGD: Albin, 5.g3 Bg4 6.Bg2 Qd7",
+      "eco": "D09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The bishop on g4 blocks the ...g5-g4 storm and the f3-knight is not pinned; ...Bh3 is a main reason for 6...Qd7.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2p1pn2/3p2B1/2PP4/P1N1PN2/1PQ2PPP/R3KB1R b KQ - 0 8",
+      "name": "QGD: Orthodox, Rubinstein, 7.Qc2 c6 8.a3",
+      "eco": "D61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "A minority attack needs cxd5 first; what 8.a3 waits for and Black's ...dxc4 and ...b5 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppp1pppp/8/3p4/P3P3/8/1PPP1PPP/RNBQKBNR b KQkq - 0 2",
+      "name": "Ware Opening, 1...d5",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The e-file does not open after ...dxe4; plans 1 and 2 were vague and the b4 hole was not mentioned.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1k1nr/pp1ppp1p/6p1/q1P5/4P3/2P5/P1P2PPP/R1BQKBNR w KQkq - 1 6",
+      "name": "Pterodactyl Defense: Eastern, Pteranodon",
+      "eco": "B06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's best answer 6.Qd4, guarding both c-pawns and attacking the h8-rook, was missing; ...Na6-b4 runs into the c3-pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/ppp2ppp/1bnp4/8/2BPP3/2N2N2/P4PPP/R1BQ1RK1 b kq - 2 9",
+      "name": "Italian Game: Evans Gambit, Morphy Attack",
+      "eco": "C51",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's main reply 9...Na5 and its target were missing; plans 2 to 4 were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/1ppp1ppp/p1n5/8/B2pn3/5N2/PPP2PPP/RNBQR1K1 b kq - 1 7",
+      "name": "Ruy Lopez:Riga Variation",
+      "eco": "C80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's c3 is not the point; the main line 7...d5 8.Nxd4 Bd6 9.Nxc6 Bxh2+ with its perpetual and the 10.Kh1 endgame was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2b1pp/2p1pn2/3p1p2/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 b - - 0 8",
+      "name": "Dutch: Stonewall, 7.Nc3 c6 8.b3",
+      "eco": "A95",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The bishop that goes to b2 is dark-squared, not light-squared; Black's shut-in light-squared bishop is now explained.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1k2r/1pqnbpp1/p2ppn1p/8/3NPP1B/2N2Q2/PPP3PP/2KR1B1R w kq - 4 11",
+      "name": "Sicilian: Najdorf, Browne, 10.O-O-O Nbd7",
+      "eco": "B98",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's thematic ...g5, fighting for the e5-square, was missing; plan 4 was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp1bppp/4p3/3pP3/3P2Q1/2N5/PPP2PPP/R3KBNR b KQkq - 2 7",
+      "name": "French Defense: Classical Variation, Richter Attack",
+      "eco": "C13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White gave up the dark-squared bishop, not the light-squared one; plans 3 and 4 were generic.",
+      "severity": "substantive"
+    }
+  ]
+}

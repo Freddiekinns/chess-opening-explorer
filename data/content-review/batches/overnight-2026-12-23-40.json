@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/1p3p1p/p2p1np1/2pP4/4P3/2N2N2/PP3PPP/R1BQKB1R w KQkq - 0 8",
+      "name": "Benoni: Classical, 7...a6",
+      "eco": "A70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black has the queenside majority, so ...b5 is not a minority attack; White's a4 and Nd2-c4 against d6 were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp1npppp/3p1n2/2p5/4P3/2P2N2/PP1PBPPP/RNBQK2R w KQkq - 3 5",
+      "name": "Sicilian: 2.Nf3 d6 3.c3 Nf6 4.Be2 Nbd7",
+      "eco": "B50",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "e4 is now under attack, so an immediate d4 loses the pawn; an isolated queen's pawn is not the usual result. Plans rebuilt around d3 and a later d4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppnppbp/3p1np1/6B1/2PPP3/2N4P/PP3PP1/R2QKBNR w KQ - 3 7",
+      "name": "King's Indian: Makagonov, 5...O-O 6.Bg5 Nbd7",
+      "eco": "E71",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans tightened: Qd2 with Bh6, and Black's ...e5 option added.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2pp1n2/4p3/2PPP3/2N2N1P/PP2BPP1/R1BQ1RK1 b - - 0 8",
+      "name": "Old Indian: Main Line, 8.h3",
+      "eco": "A55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "8.h3 stops ...Ng4 and ...Bg4-style pins, not 'knight checks'; White's Be3 set-up added.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/1BN1B2P/PPP2PP1/R2QK2R b KQ - 0 9",
+      "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 O-O 8.Bb3 d6 9.h3",
+      "eco": "B35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans made concrete: castling and f4, and Black's usual ...Bd7, ...Nxd4 and ...Bc6.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/1p3ppp/p1npp3/8/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 0 7",
+      "name": "Sicilian: Taimanov, 5...a6 6.Be2 d6",
+      "eco": "B46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Moving the c6-knight to e7 or g6 is not a normal plan; ordinary development and ...Nxd4 with ...b5 added.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/p1p2ppp/1p2pn2/3p4/4P3/3P1N2/PPPN1PPP/R1BQKB1R w KQkq - 0 5",
+      "name": "French: KIA, Reversed Philidor, 4...b6",
+      "eco": "C00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 had Black trading the c8-bishop for a knight; the usual ideas are ...Bb7 or ...Ba6. White's immediate e5 and Black's ...Nfd7 added.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p1N1/2BPP3/8/PPP2PPP/RNBQK2R b KQkq - 0 5",
+      "name": "Two Knights: Traxler, 5.d4",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The d-file is not open; the f7 fork, the hit on the c5-bishop and Black's strong reply 5...d5 were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/pbppbppp/1p2pn2/8/2PP4/3BPN2/PP3PPP/RNBQ1RK1 b kq - 4 6",
+      "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 Be7 6.O-O",
+      "eco": "E14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 was vague; b3, Bb2 and Ne5 added.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2N3N1/PP3PPP/R1BQKB1R w KQ - 0 7",
+      "name": "King's Indian: Kramer, 5...O-O 6.Ng3 e5",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black cannot put a knight on g6 because a pawn stands there; the ...h5-h4 idea against the g3-knight, the main drawback of 6.Ng3, was missing.",
+      "severity": "substantive"
+    }
+  ]
+}

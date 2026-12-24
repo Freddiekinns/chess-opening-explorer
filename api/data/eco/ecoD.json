@@ -4020,7 +4020,7 @@
     "name": "Hodgson Attack: 2...h6 3.Bh4 c6 4.e3 Qb6",
     "scid": "D00h",
     "analysis_json": {
-      "description": "This variation of the Hodgson Attack is a sharp and provocative line where Black immediately challenges White's queenside. The move 4...Qb6 creates immediate tactical problems by targeting the b2 pawn, forcing White to react concretely and often leading to unbalanced positions. This opening is well-suited for players who enjoy seizing the initiative early and are comfortable with dynamic, tactical struggles rather than quiet strategic maneuvering.",
+      "description": "This Hodgson Attack line shows the drawback of bringing the bishop out on move two. With the bishop on h4, nobody guards b2, and Black's queen attacks it at once. There is a second point: if White answers ...e5 by taking the pawn, a queen check on b4 also hits the bishop on h4. White can defend calmly or offer the b-pawn for quick development. Either way White has to be careful from the start.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -4061,8 +4061,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Defend the b2 pawn (with 5.b3, 5.Qc1, or 5.Rb1), complete development, and try to punish Black's active queen.",
-        "Black: Maintain pressure on the queenside, complete development efficiently, and use the active queen to create further threats.",
+        "White: Protect the b2-pawn with Qc1 or b3, then play Nf3 to keep Black's ...e5 under control.",
+        "Black: Strike with ...e5 to open the centre; if White takes the pawn, ...Qb4+ wins the h4-bishop.",
         "White: Sacrifice the b2 pawn with 5.Nf3 Qxb2 6.Nbd2 to gain a significant lead in development and central initiative.",
         "Black: After White plays b3, Black may aim to undermine the light squares on the queenside with moves like ...a5-a4."
       ],
@@ -11686,7 +11686,7 @@
     "name": "Torre Attack: 3...e6 4.e3 c5",
     "scid": "D03j",
     "analysis_json": {
-      "description": "The Torre Attack, met by this solid setup, leads to a strategically rich game resembling a Queen's Gambit Declined. White aims for a gradual buildup, often preparing the central e3-e4 pawn break, while Black establishes a robust structure and seeks counterplay through the ...cxd4 exchange or queenside expansion. This opening is perfect for positional players who enjoy maneuvering and long-term planning over sharp, tactical complications.",
+      "description": "The Torre is a practical opening: White develops the bishop to g5 before closing the diagonal with e3, and then builds a firm pawn triangle on c3, d4 and e3. Black has answered with a sound set-up and equal space. White hopes to play e4 or to build a kingside attack with a knight on e5. Black looks to the queenside, where an exchange on d4 gives a half-open c-file to work with.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -11727,8 +11727,8 @@
         "The ...cxd4 pawn exchange"
       ],
       "common_plans": [
-        "White: Complete development (Bd3, 0-0) and prepare the central e3-e4 break, often rerouting the knight via f1-e3.",
-        "Black: Exchange on d4 (...cxd4) to open the c-file and create a pawn majority, or expand on the queenside with ...b6 and ...b5."
+        "White: Play Bd3 and castle, then prepare the e3-e4 break or put a knight on e5 and support it with f4.",
+        "Black: Castle and develop with ...b6 and ...Bb7, or exchange with ...cxd4 and advance the b-pawn against c3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:02:11.290Z"
@@ -70944,7 +70944,7 @@
     "name": "QGD: Ragozin, 5.Bg5 h6 6.Bxf6 Qxf6 7.e3 O-O 8.Rc1",
     "scid": "D38p",
     "analysis_json": {
-      "description": "This variation of the Ragozin Defense leads to a strategically complex and nuanced middlegame. White trades the light-squared bishop to create a solid pawn structure and aims to exert pressure on the c-file, while Black relies on the long-term potential of the bishop pair and the active placement of the queen on f6. The game is ideal for strategic players who enjoy maneuvering and fighting for subtle advantages based on pawn structure and piece activity.",
+      "description": "In this Ragozin White has given up the dark-squared bishop for the knight on f6 to save time and keep a firm centre. Black has the bishop pair and a well-placed queen, and White has a lead in development. The rook on c1 protects the knight, so an exchange on c3 won't hurt White's pawns. Black wants to open the position for the bishops, and White wants to keep them quiet.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -70984,10 +70984,10 @@
         "Queenside Play"
       ],
       "common_plans": [
-        "White aims to control the c-file, often after cxd5, to pressure Black's queenside.",
-        "Black seeks to utilize the bishop pair by opening the position with a timely ...c5 or ...e5 pawn break.",
-        "White often prepares a central advance with e4 to challenge Black's control and open lines for their own pieces.",
-        "Black focuses on completing development smoothly and creating counterplay against White's center."
+        "White: Exchange with cxd5 and use the c1-rook on the half-open c-file to press on c7.",
+        "Black: Play ...dxc4 and then ...c5 to open the position for the two bishops.",
+        "White: Develop with Bd3 and castle, then consider e4 to gain space and threaten e5 against the f6-queen.",
+        "Black: After an exchange on c4, play ...Nd7, ...b6 and ...Bb7 to give the light-squared bishop an open diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:48:51.567Z"

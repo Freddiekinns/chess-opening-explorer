@@ -12997,7 +12997,7 @@
       "icsbot": "Paschmann Gambit, Larsen "
     },
     "analysis_json": {
-      "description": "The Pachman Gambit is a sharp and unorthodox line within the Nimzo-Larsen Attack, designed to immediately challenge Black's central control. By sacrificing the f-pawn, White aims to open lines for an attack, seize the initiative, and create dynamic, unbalanced positions. This opening is perfect for aggressive, creative players who enjoy tactical skirmishes and are willing to take calculated risks to fight for an early advantage.",
+      "description": "This gambit tries to make the most of White's early bishop on b2. By offering the f-pawn, White wants to lure away the pawn on e5 that blocks the bishop's diagonal towards g7. If Black takes, White gets open lines but also a weakened king, and has to stop a queen check on h4 straight away. Black can also decline by protecting e5. It is a surprise weapon more than a sound gambit, and Black stands better after taking the pawn and developing calmly.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -13039,9 +13039,9 @@
         "King-side Attack"
       ],
       "common_plans": [
-        "White: Open the f-file for the rook, develop quickly, and use the Bb2 to pressure Black's center and kingside.",
-        "Black: Accept the gambit with ...exf4, then develop rapidly to exploit the weaknesses around White's king.",
-        "Black: Decline the gambit with ...d5, aiming for a solid central structure and treating White's f4-pawn as a potential weakness."
+        "White: After ...exf4, play Nf3 to rule out a queen check on h4, then offer e3 to open the f-file and develop quickly.",
+        "Black: Accept with ...exf4, then play ...d5 and ...Nf6 to develop and block the b2-bishop's diagonal.",
+        "Black: Decline with ...d6, which keeps the e5-pawn protected and the long diagonal closed."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:30:19.789Z"
@@ -57779,7 +57779,7 @@
       "icsbot": "Wing Variation, English "
     },
     "analysis_json": {
-      "description": "The English Wing Gambit is a sharp and provocative system where White immediately challenges Black's flank control by sacrificing the b-pawn. This gambit aims to seize the initiative, open lines for the pieces (especially the a-file for the rook), and gain a space advantage in the center, leading to a dynamic and tactical struggle. It's an excellent choice for aggressive players who enjoy surprising their opponents and fighting for compensation from the very beginning.",
+      "description": "The English Wing Gambit gives up the b-pawn on the second move to pull Black's c-pawn away from the centre. White then plays a3 to open the a-file or builds a centre with d4. There is some logic to it, but Black has no weaknesses and is a healthy pawn ahead. It works best in quick games against opponents who hang on to everything. Black can also give the pawn back and develop.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -57821,10 +57821,10 @@
         "Opening Lines"
       ],
       "common_plans": [
-        "White: After ...cxb4, play a3 and d4 to open the a-file and seize the center, developing pieces rapidly to attack.",
-        "Black: Accept the gambit, consolidate the extra pawn with solid development (...Nf6, ...e6), and prepare to counter in the center with ...d5.",
-        "White: Use the open a-file for the rook and the long diagonal for the light-squared bishop to create lasting pressure.",
-        "Black: Neutralize White's initiative by returning the pawn at an opportune moment to achieve an equal or better endgame."
+        "White: After ...cxb4, play a3 and d4 to open the a-file and seize the centre, developing pieces rapidly to attack.",
+        "Black: Accept the gambit, consolidate the extra pawn with solid development (...Nf6, ...e6), and prepare to counter in the centre with ...d5.",
+        "White: Put the c1-bishop on b2 to use the long diagonal, and gain central space with e4.",
+        "Black: If White offers more with the a-pawn, reply ...d5, letting White win the b4-pawn back while Black develops freely."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:17:15.025Z"
@@ -58676,7 +58676,7 @@
       "icsbot": "Double Fianchetto Defense, English "
     },
     "analysis_json": {
-      "description": "The Symmetrical English with a Double Fianchetto is a hypermodern and highly strategic system where both sides mirror each other's development. The game revolves around controlling the center from the flanks with powerful bishops, leading to a slow, maneuvering battle of ideas. This opening is perfect for patient, positional players who excel at long-term planning, understanding subtle pawn breaks, and outmaneuvering their opponents in complex, flexible structures.",
+      "description": "Both sides put bishops on the long diagonals in this version of the Symmetrical English, and the centre is still almost empty. White has castled and usually opens the game with d4, which gains space because Black has no pawn in the middle to match it. Black will finish the second fianchetto and castle. The structure is sound for both players, and Black's main task is to avoid being squeezed.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -58717,10 +58717,10 @@
         "Hypermodern Strategy"
       ],
       "common_plans": [
-        "For White, preparing the d2-d4 pawn break to seize central space or playing b2-b4 to challenge Black's queenside.",
-        "For Black, preparing the ...d7-d5 pawn break to equalize or challenge for the initiative.",
-        "Both sides maneuvering pieces to control key squares, particularly d5, before committing to a pawn break.",
-        "Trading a fianchettoed bishop to create weaknesses in the opponent's pawn structure around their king."
+        "White: Break with d2-d4 to gain central space, or prepare b4 with Nc3, a3 and Rb1.",
+        "Black: Finish with ...Bg7 and castling, then look for ...d5 to take an equal share of the centre.",
+        "White: Develop with Nc3 and d3 to prepare e4, building a firm grip on the d5-square.",
+        "Black: Exchange a pair of knights with ...Ne4 once White has played Nc3, which eases Black's lack of space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:35:18.924Z"
@@ -104005,7 +104005,7 @@
       "icsbot": "Medusa Gambit "
     },
     "analysis_json": {
-      "description": "The Medusa Gambit is a rare and highly provocative response to the Queen's Pawn Game, characterized by the immediate kingside thrust 2...g5. This move is a declaration of war, creating massive imbalances by weakening Black's own kingside in exchange for disrupting White's plans and aiming for a chaotic, tactical battle. It is designed for fearless, creative players who enjoy surprising their opponents and thrive in sharp, double-edged positions where calculation and initiative are paramount.",
+      "description": "The Medusa Gambit is a surprise weapon in the style of the Budapest, but a good deal riskier. Black offers the g-pawn to pull White's bishop away from the queenside and then attacks it with the knight. While the bishop moves again, Black goes for b2 and d4 with ...c5 and ...Qb6. White is simply a pawn up and should be better with sensible development. The gambit relies on opponents who don't know how to react.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -104048,10 +104048,10 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "For Black: Create chaos, fianchetto the bishop to g7 to pressure the long diagonal, and generate a swift attack before White can consolidate and exploit the kingside weaknesses.",
-        "For White: Punish Black's audacity by challenging the g5-pawn (e.g., with 3.h4), seize the center (e.g., with 3.e4), and systematically target the weakened dark squares around the Black king.",
-        "For Black: Use the g-pawn to control f4 and support a knight on that square, aiming to disrupt White's coordination.",
-        "For White: Develop rapidly, castle queenside in some lines, and launch a direct attack against Black's exposed king."
+        "Black: If White takes on g5, play ...Ne4 to attack the bishop, then ...c5 and ...Qb6 to target d4 and b2.",
+        "White: Take the pawn with Bxg5, meet ...Ne4 with Bf4, and protect d4 with e3.",
+        "Black: Develop with ...Bg7 to add to the pressure on d4 once the f6-knight has moved.",
+        "White: Develop with Nf3 and Nc3 and trade pieces, since Black's king has little shelter on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:37:05.889Z"

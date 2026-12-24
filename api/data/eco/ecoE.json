@@ -73910,7 +73910,7 @@
       "ct": "King's Indian Defense, Averbakh Variation"
     },
     "analysis_json": {
-      "description": "The Averbakh Variation with 6...Na6 is a modern and highly strategic approach to the King's Indian Defense. Black sidesteps the traditional kingside attack plans and instead initiates a complex positional battle centered around the ...c5 pawn break. This line is perfect for sophisticated players who thrive on intricate maneuvering and creating imbalances, turning the game into a rich, double-edged strategic struggle rather than a direct tactical assault.",
+      "description": "The bishop on g5 is there to make Black's favourite move, ...e5, awkward. If Black pushes too soon, White can trade pawns and queens and jump into d5 with a knight. That is why Black plays the odd-looking ...Na6 first. The knight guards c7, so the trick no longer works, and it can go to c5 once White closes the centre. White has more space and a small edge. Black gets a sound King's Indian with a clear job for every piece.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -73950,10 +73950,10 @@
         "Thematic Knight Rerouting"
       ],
       "common_plans": [
-        "Black's Plan: Execute the ...c5 pawn break to challenge d4, reroute the knight from a6 to c7 or b4, and create queenside pressure.",
-        "White's Plan: Maintain central control with moves like f3, develop with Qd2, and decide the fate of the g5-bishop (exchanging on f6 or retreating).",
-        "Black's Plan: If White plays d5, Black will attack the pawn chain from the queenside, often with ...b5.",
-        "White's Plan: Restrict Black's pieces, control the light squares, and slowly build pressure, potentially transitioning to an attack if Black is careless."
+        "Black's Plan: Play ...e5 and, once White closes the centre with d5, bring the a6-knight to c5 to attack the e4-pawn.",
+        "White's Plan: Play Qd2 to discourage ...h6 and keep Bh6 in reserve, which trades the bishop that defends Black's king.",
+        "Black's Plan: After ...e5, move the queen to e8 so that the f6-knight is no longer pinned, then use ...Nh5 to prepare ...f5.",
+        "White's Plan: Answer ...e5 with d5 and expand on the queenside, aiming for b4 to drive a black knight from c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:04:19.756Z"
@@ -102932,7 +102932,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Classical King's Indian is one of the most complex and theoretically rich battlegrounds in chess, epitomizing a clash of strategic ideas. Black willingly cedes a space advantage to White, aiming to launch a ferocious kingside attack, while White seeks to use their central control to organize a decisive queenside counter-offensive. This opening is perfect for aggressive, tactical players who thrive in sharp, double-edged positions and are not afraid to engage in a high-stakes race to checkmate the opposing king.",
+      "description": "This is the King's Indian that people fall in love with. The centre is locked, so each player attacks on a different side of the board. White goes for the queenside, where pushing the c-pawn to c5 can open a way in. Black goes for the king, rolling the kingside pawns forward with the pieces behind them. White usually breaks through first, but Black's attack is aimed at checkmate, so the stakes aren't the same. White has an edge on paper, and one slip can turn it around.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -102973,8 +102973,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's Plan: Methodically prepare and execute a queenside attack with moves like b4 and the c4-c5 pawn break, using the Ne1-d3 maneuver to support the advance and restrain Black's counterplay.",
-        "Black's Plan: Launch a direct kingside assault, typically starting with ...f4 to cramp White, followed by a transfer of all available forces (...Ng6, ...Nf6, ...Qh4) to attack the white king, often involving sacrifices to open lines."
+        "White's Plan: Methodically prepare and execute a queenside attack with moves like b4 and the c4-c5 pawn break, using the Ne1-d3 manoeuvre to support the advance and restrain Black's counterplay.",
+        "Black's Plan: Push ...f4, then ...g5 and ...g4 to prise open lines against White's king, with a knight on g6 and the other on f6 to support the attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:05:39.166Z"

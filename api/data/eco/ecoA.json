@@ -72638,7 +72638,7 @@
     "name": "English: Symmetrical, Main Line 7.d4, 8...Ng4",
     "scid": "A39h",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English is a sharp and dynamic battleground where Black immediately challenges White's central control. The provocative 8...Ng4 forces White to make critical decisions, leading to a complex and concrete struggle for the initiative. This opening suits players who enjoy creating immediate problems for their opponent and are comfortable navigating tactical and strategic complexities where piece activity often trumps pure structural considerations.",
+      "description": "Black's knight leaps to g4 and suddenly White's knight on d4 is in trouble. By moving, Black has opened the long diagonal for the bishop on g7, so two pieces attack d4 at once. The simplest answer is to support it with a pawn on e3. If White moves the knight instead, Black can take on c3 with the bishop and leave White with doubled pawns. White is somewhat better with careful play, and the knight on g4 will have to spend another move going back.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -72679,10 +72679,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify the center with e3, challenge the g4-knight with h3, and seek to control the d5-square.",
-        "Black: Maintain pressure on d4 and e3, often with ...Nge5, and create counterplay on the queenside or in the center.",
-        "White: Reposition the d4-knight (e.g., to c2 or b3) to neutralize Black's pressure and complete development.",
-        "Black: Exchange on d4 to simplify or on e3 to damage White's pawn structure, aiming to exploit the resulting weaknesses."
+        "White: Solidify the centre with e3, challenge the g4-knight with h3, and seek to control the d5-square.",
+        "Black: Move the g4-knight to e5 when it is attacked, where it eyes the c4-pawn.",
+        "White: Defend the d4-knight with e3 and leave it where it is, then finish developing with b3 and Bb2.",
+        "Black: If the d4-knight retreats, let the g7-bishop take the other knight to give White doubled c-pawns, at the cost of the bishop that guards the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:20:07.460Z"
@@ -86650,7 +86650,7 @@
     "name": "Old Benoni: Schmidt, 3.e4 g6",
     "scid": "A43t",
     "analysis_json": {
-      "description": "The Schmidt Variation of the Old Benoni is a solid and strategic system where Black fianchettoes the king's bishop to challenge White's central space from the flank. Unlike the sharper Modern Benoni, this line often leads to a more positional struggle, focusing on long-term plans and maneuvering. It's an excellent choice for strategic players who are comfortable fighting against a space disadvantage in exchange for dynamic counter-chances and pressure on the long diagonal.",
+      "description": "White's pawn on d5 cuts the board in two and gives White more space. Black accepts that and puts a bishop on g7, where it has an open view all the way to the queenside. This is an older, calmer relative of the Modern Benoni, because Black hasn't yet traded pawns on d5. White can still choose where the c-pawn belongs. If it stays at home, the c4-square makes a fine post for a knight. Black's counterplay comes from ...e6 or ...b5, and White is a little better.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -86691,10 +86691,10 @@
         "Prophylaxis against Black's plans"
       ],
       "common_plans": [
-        "White: Consolidate the center, complete development, and use the space advantage to launch a kingside attack (often with f2-f4) or expand on the queenside.",
+        "White: Castle, play Nc3 and Re1, and prepare e5 to open the centre while Black is still catching up.",
         "Black: Complete development (...Nf6, ...O-O), put pressure on the d5-pawn, and prepare pawn breaks like ...e6 or ...b5 to create counterplay and open lines for the fianchettoed bishop.",
-        "White: Restrict the Bg7 bishop with moves like c4 or by controlling key squares on the long diagonal.",
-        "Black: Maneuver the queen's knight (e.g., ...Na6-c7) to support the ...b5 break or to control key central squares."
+        "White: Keep the c-pawn back and move the f3-knight to d2 and then c4, where it presses on d6.",
+        "Black: Manoeuvre the queen's knight (e.g., ...Na6-c7) to support the ...b5 break or to control key central squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:47:50.099Z"
@@ -112126,7 +112126,7 @@
     "name": "Old Indian: Main Line, 8.Re1",
     "scid": "A55q",
     "analysis_json": {
-      "description": "The Old Indian Defense is a classical and highly resilient response to 1.d4, characterized by its solid pawn structure and strategic depth. Unlike its more aggressive cousin, the King's Indian, the Old Indian aims for a slower, more maneuvering game, where Black patiently prepares to challenge White's central space advantage. This opening is perfect for strategic players who enjoy accumulating small advantages, understanding subtle piece play, and patiently outmaneuvering their opponents in a closed to semi-closed game.",
+      "description": "Neither side is in a rush here. White has pawns on c4, d4 and e4, and the rook on e1 will support the last of them once the bishop on e2 steps back to f1. Black's pieces stand a little on top of one another behind the pawns on d6 and e5, which is the usual trade-off in the Old Indian. The position has no weak points, though, and White has to find a useful plan. Black often waits, improves a rook and a bishop, and only then trades pawns in the centre. White is somewhat better.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112167,9 +112167,9 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White's Plan: Utilize the central space advantage, often preparing queenside expansion with moves like Qc2 and b4, while keeping the e4-pawn well-defended.",
-        "Black's Plan: Prepare to challenge the center with the ...exd4 pawn exchange, aiming to open the e-file and create counterplay against the d4-pawn.",
-        "A key strategic battle revolves around Black's queenside counterplay, often initiated by ...a6 and ...b5, against White's central control and potential kingside ambitions."
+        "White's Plan: Utilise the central space advantage, often preparing queenside expansion with moves like Qc2 and b4, while keeping the e4-pawn well-defended.",
+        "Black's Plan: Play ...Re8 and ...Bf8, then trade on d4 and use the c5-square for a knight that attacks e4.",
+        "Black's Plan: Prepare ...b5 with ...a6 to gain room on the queenside and put a question to the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:18:39.117Z"

@@ -57094,5 +57094,65 @@
     "verdict": "fixed",
     "contentHash": "48ffc0e5840d67a5",
     "notes": "Plan 2 rerouted the knight to d7, where Black has a bishop, and plan 3 offered to trade that bishop for no reason."
+  },
+  "r1bqkbnr/1pp2ppp/p1np4/4p3/B1P1P3/5N2/PP1P1PPP/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "234927f0f1222b8f",
+    "notes": "Plan 4 was waiting-move filler; the overview did not say that 5.c4 stops ...b5."
+  },
+  "r2q1rk1/1ppbbppp/p1np1n2/4p3/B2PP3/2P2N2/PP1N1PPP/R1BQR1K1 b - - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6be2a93e5206f544",
+    "notes": "Plan 2 rerouted the light-squared bishop for no reason; plans 3 and 4 were generic."
+  },
+  "r1bq1rk1/pppnn1bp/3p2p1/3Ppp2/2P1P3/2N2P2/PP2B1PP/R1BQNRK1 w - - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ecb7fe364f5e49df",
+    "notes": "Plan 2 left out ...g5-g4, the main attacking idea; overview was brochure copy."
+  },
+  "r1bq1rk1/ppp1ppbp/n2p1np1/6B1/2PPP3/2N5/PP2BPPP/R2QK1NR w KQ - 4 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c22310a85e661bf8",
+    "notes": "Overview and plans were built on ...c5; the point of 6...Na6 is ...e5 with the knight heading to c5."
+  },
+  "r1bqkbnr/pp1nppp1/2p4p/6N1/3P4/8/PPP2PPP/R1BQKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b99a208f0fadd19b",
+    "notes": "Plan 2 told Black to accept the knight on e6, which allows Qh5+ and mate on g6; the overview called the line merely sharp."
+  },
+  "r1bq1rk1/pp1nbppp/2pp1n2/4p3/2PPP3/2N2N2/PP2BPPP/R1BQR1K1 b - - 3 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ef4ddc4fa6a9798c",
+    "notes": "Plan 2 talked of a d4-pawn that has gone after ...exd4; plan 3 was generic."
+  },
+  "r2qk2r/pppbbppp/2np1n2/1B2p1B1/3PP3/2N2N2/PPP2PPP/R2Q1RK1 b kq - 4 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0856415d9126e184",
+    "notes": "Plan 1 traded on d7 \"to control the d-file\", which does not follow; the overview called the f6-knight pinned with a bishop on e7 behind it."
+  },
+  "r2qk2r/1bp2ppp/pbnp1n2/1p2p3/3PP3/1BP2N2/PP3PPP/RNBQR1K1 w kq - 1 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "63551e7b86b49321",
+    "notes": "Plan 4 claimed a queenside majority that Black does not have; plan 3 was generic."
+  },
+  "r1bq1rk1/pp1pppbp/2n3p1/8/2PN2n1/2N3P1/PP2PPBP/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "88c5f2b33afc4c50",
+    "notes": "Plan 3 recommended retreating the d4-knight, which lets Black take on c3; plan 4 took on e3 where only a pawn would stand."
+  },
+  "rnbqk1nr/pp2ppbp/3p2p1/2pP4/4P3/5N2/PPP1BPPP/RNBQK2R b KQkq - 3 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "dd38daaa791402af",
+    "notes": "Plans 1 and 3 were generic; the e5 break and the knight route to c4 were missing."
   }
 }

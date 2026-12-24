@@ -115048,7 +115048,7 @@
       "icsbot": "Closed Bernstein Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Closed Bernstein Variation is a classical and strategically complex system within the Ruy Lopez Berlin Defense. White's 7.Bg5 applies immediate pressure, creating a pin on the f6-knight and challenging Black's central setup. This opening leads to a rich, maneuvering game where positional understanding and long-term planning are paramount, making it ideal for strategic players who enjoy accumulating small advantages and fighting for central control.",
+      "description": "White has developed every minor piece before turn eight, and most of them point at the centre. The bishop on b5 bears down on the knight on c6 and the other bishop leans on the knight on f6. Black's position is compact and safe, but the tension over e5 can't last for ever. Black normally releases it by taking on d4. White then has the freer pieces and a pawn on e4 that gives more room, while Black castles and waits for exchanges to ease the squeeze.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -115090,9 +115090,9 @@
         "Preparing a kingside initiative"
       ],
       "common_plans": [
-        "White: Exploit the pin on f6, often by exchanging on d7 (Bxd7) to control the d-file, and build a kingside attack.",
-        "Black: Neutralize the pin (e.g., with ...O-O and ...h6), complete development, and challenge White's center with ...exd4 or a ...c5 pawn break.",
-        "Both sides maneuver for control of key squares, particularly d5, often leading to a complex endgame where pawn structure is critical."
+        "White: Play Re1 and Qd3, bring the other rook to d1, and look for Nd5 when the f6-knight is tied down.",
+        "Black: Neutralise the pin (e.g., with ...O-O and ...h6), complete development, and challenge White's centre with ...exd4 or a ...c5 pawn break.",
+        "White: Retake on d4 with a knight, then trade on c6 to give Black doubled c-pawns, and play b3 so that a rook on b8 has nothing to attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:01:21.413Z"
@@ -121565,7 +121565,7 @@
       "icsbot": "Keres Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Modern Steinitz with 5.c4 is a highly strategic and ambitious system for White against the solid Ruy Lopez. Instead of the typical plan of preparing d4 with c3, White immediately challenges Black's central control and seeks a space advantage, often leading to a Maroczy Bind-like structure. This opening is perfect for patient, positional players who enjoy squeezing their opponents and navigating complex strategic battles centered around pawn structure and piece activity.",
+      "description": "White's c-pawn goes to c4 here, not the usual c3. That stops Black from chasing the bishop on a4 with ...b5, and it grabs space before White opens the centre with d4. Black has a solid position with pawns on d6 and e5 and simply develops. The price of White's move is a hole on d4, a square no white pawn can guard once the d-pawn is gone. White is slightly better, but the game tends to be slow and Black has time to get organised.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -121606,10 +121606,10 @@
         "Restricting Black's counterplay"
       ],
       "common_plans": [
-        "White aims to solidify the center with d2-d4, develop pieces to control key squares (Nc3, Be3, Qd2), and use the space advantage to slowly squeeze Black.",
-        "Black seeks to undermine White's center, often by preparing the ...f7-f5 pawn break or by creating queenside counterplay with ...b5 after trading on d4.",
+        "White aims to solidify the centre with d2-d4, develop pieces to control key squares (Nc3, Be3, Qd2), and use the space advantage to slowly squeeze Black.",
+        "Black seeks to undermine White's centre, often by preparing the ...f7-f5 pawn break or by creating queenside counterplay with ...b5 after trading on d4.",
         "A common plan for Black involves fianchettoing the king's bishop (...g6, ...Bg7) to control the long diagonal and challenge White's central pawn duo.",
-        "White often tries to prevent Black's freeing moves, maintaining a grip on the position and waiting for Black to create a weakness."
+        "White: After d4 and a trade there, keep the pawns on c4 and e4 so that Black struggles to free the game with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:32:55.455Z"
@@ -126790,7 +126790,7 @@
     "name": "Spanish: Archangelsk, Main Line",
     "scid": "C78u",
     "analysis_json": {
-      "description": "The Archangelsk Variation is a sharp and dynamic defense to the Ruy Lopez where Black prioritizes rapid piece development and counter-attacking chances. By fianchettoing the queen's bishop and quickly developing the king's bishop to the active c5 square, Black creates immediate pressure and embraces a complex, double-edged game. This opening is perfect for tactical players who are comfortable with imbalanced positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "Many defences to the Ruy Lopez put the bishops on modest squares, but the Archangelsk gives both of them long, open diagonals. One looks at e4 from b7. The other has settled on b6, where it stares at White's pawn on d4. White has the big centre that goes with playing c3 and d4, and has to keep it standing. Black hasn't castled yet, which gives White some chances to pin the knight on f6. It's an active way to play, with a small edge for White.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -126831,10 +126831,10 @@
         "Prophylaxis against White's Central Expansion"
       ],
       "common_plans": [
-        "White: Solidify the center, often with a4 to restrain Black's queenside, followed by developing with Nbd2-f1-g3 and Be3 to prepare for a central push or kingside action.",
-        "Black: Maintain pressure on White's e4-pawn, prepare the ...d5 pawn break to open the center, and utilize the long-range bishops to create threats against White's king and center.",
-        "White: Control the d5-square to prevent Black's main liberating break and reroute pieces to attack Black's slightly exposed kingside.",
-        "Black: Use the queenside pawn majority (...a5, ...c5) to create a second front and distract White from their central and kingside plans."
+        "White: Solidify the centre, often with a4 to restrain Black's queenside, followed by developing with Nbd2-f1-g3 and Be3 to prepare for a central push or kingside action.",
+        "Black: Maintain pressure on White's e4-pawn, prepare the ...d5 pawn break to open the centre, and utilise the long-range bishops to create threats against White's king and centre.",
+        "White: Play Be3 to offer a trade of the strong b6-bishop, or pin the f6-knight with Bg5 before Black has castled.",
+        "Black: If White closes the centre with d5, drop the knight to e7 and hit the pawn chain with ...c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T07:59:18.962Z"
@@ -136948,7 +136948,7 @@
     "name": "Spanish: Closed, Averbakh, 7.c3 O-O 8.d4 Bd7 9.Nbd2",
     "scid": "C87l",
     "analysis_json": {
-      "description": "The Averbakh Variation of the Closed Spanish is a deeply strategic and solid system where both sides engage in a patient maneuvering game. White builds a robust center with c3 and d4, preparing for a slow expansion, while Black adopts a flexible setup, waiting to challenge White's control. This opening is perfect for strategic players who enjoy accumulating small advantages and excel in understanding complex pawn structures and long-term plans, rather than seeking immediate tactical skirmishes.",
+      "description": "This is the slower side of the Ruy Lopez. White has built the centre that most players dream of, with pawns side by side on d4 and e4, and the knight on d2 defends one of them. Black hasn't pushed the bishop away with ...b5. The bishop on d7 supports the knight on c6 instead, which removes White's pressure on it. Black's set-up is a little passive but has no weaknesses. White holds a small edge in space and usually brings the d2-knight across to the kingside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -136990,10 +136990,10 @@
         "Black's Counterplay on the Queenside or Center"
       ],
       "common_plans": [
-        "White: Complete the knight maneuver Nbd2-f1-g3 to support the kingside and center, prepare a queenside expansion with a4 and b4, and maintain central pressure.",
-        "Black: Challenge White's center with ...exd4 followed by ...c5, or create queenside counterplay with the ...b5 pawn break. The light-squared bishop is often rerouted via c8 to support the queenside.",
-        "White: Maintain the central pawn duo on e4 and d4, using it as a base for operations on either flank.",
-        "Black: Solidify the position, improve piece coordination, and react to White's plans, aiming to exploit any overextensions."
+        "White: Complete the knight manoeuvre Nbd2-f1-g3 to support the kingside and centre, prepare a queenside expansion with a4 and b4, and maintain central pressure.",
+        "Black: Trade on d4 and play ...Nb4, which offers a swap of light-squared bishops and gives a cramped position more air.",
+        "White: Keep the pawns on d4 and e4 together, dropping the bishop back to c2 when e4 needs another defender.",
+        "Black: Play ...Re8 and ...Bf8 so that the rook backs up the e5-pawn, and keep that pawn in place until White commits."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:56:06.477Z"

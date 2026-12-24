@@ -18094,7 +18094,7 @@
       "icsbot": "Bradford Attack, French "
     },
     "analysis_json": {
-      "description": "The Bradford Attack is a sharp and aggressive system against the French Steinitz, where White's early queen sortie (7.Qg4) immediately challenges Black's kingside. This variation leads to a tactical, double-edged battle where White seeks a quick knockout attack, while Black must defend precisely and generate counterplay against White's extended position. It's an ideal choice for players who enjoy direct, confrontational chess and are not afraid of taking calculated risks.",
+      "description": "White brings the queen out early to attack the pawn on g7, hoping that Black will weaken the kingside to protect it. The simplest answer is to castle. White can then develop pieces towards the kingside, but Black's king has enough cover, and Black gets time to hit back in the centre. White has more space thanks to the pawn on e5. The drawback of the queen's early trip is that Black's f-pawn can later gain time by attacking it.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -18136,10 +18136,10 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "White: Launch a kingside attack, often with Bd3, Nf3, and h4-h5, targeting Black's king, especially after Black castles short.",
-        "White: Maintain pressure on the center, particularly the e6 pawn, and prevent Black from achieving the ...f6 pawn break.",
-        "Black: Secure the king (often with ...O-O) and then generate counterplay against White's center with moves like ...Nc6, ...f6, and ...Qb6.",
-        "Black: Challenge White's exposed queen and exploit the time White has spent on the attack to develop pieces and create threats on the queenside."
+        "White: Develop with Nf3 and Bd3 to aim at h7, and castle queenside so that the h-pawn can join in.",
+        "White: Keep the e5-pawn well supported by the f4-pawn and a knight on f3. It keeps Black's pieces away from f6.",
+        "Black: Castle with ...O-O and develop with ...Nc6, then play ...f5 to gain time on the queen and shut White's bishop out of h7. The smaller step to f6 is a mistake, because the queen takes the e6-pawn with check.",
+        "Black: Once a pawn on f5 has blocked White's attack on h7, bring the bishop back with ...Be7 and gain queenside space with ...a6 and ...b5, especially if White castles on that side."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:09:36.464Z"
@@ -25570,7 +25570,7 @@
     "name": "French: Winawer, Mueller-Zhuravlev Gambit, 5.Qg4",
     "scid": "C15i",
     "analysis_json": {
-      "description": "This is a highly aggressive and speculative gambit within the already sharp French Winawer. White sacrifices the e4-pawn with 5.Qg4 to launch an immediate attack against Black's kingside, prioritizing rapid development and initiative over material. The resulting positions are incredibly tactical and double-edged, suiting players who thrive in chaos and enjoy calculating complex, forcing variations.",
+      "description": "White lets the e-pawn go and brings the queen straight out to g4. She attacks two pawns at once, the one on g7 and the one on e4. Black usually gives up the g-pawn: the knight comes out to f6 with a threat, White's queen takes on g7, and a rook chases it from g8. White ends up with quick development and a queen near Black's king. Black has open lines and the d4-pawn to aim at. Objectively the chances are equal.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -25613,8 +25613,8 @@
         "Development vs. Material"
       ],
       "common_plans": [
-        "White: Develop pieces rapidly towards the kingside (Nf3, Bg5, O-O-O), open lines against the Black king, and use the queen on g4 to create threats. The main goal is to checkmate or win back material with a decisive attack.",
-        "Black: Defend the kingside (often with ...Nf6), complete development, and try to consolidate the extra pawn. Black will look to trade pieces to defuse the attack and exploit the material advantage in the endgame."
+        "White: If Black hits the queen with ...Nf6, take on g7 with the queen, retreat to h6 when the rook attacks it, and castle queenside.",
+        "Black: Develop with ...Nf6 and let the g7-pawn go. The rook then gets a half-open file with ...Rg8, and ...Nc6 puts pressure on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:10:47.269Z"
@@ -174604,7 +174604,7 @@
     "moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. d4",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Steinitz Variation is an ambitious and aggressive response to the Petroff Defense, where White prioritizes rapid development and central control over immediately regaining material. By playing 4.d4, White challenges Black to a sharp, open battle, aiming to leverage a space advantage and lasting initiative. This opening is perfect for dynamic, attacking players who are comfortable with tactical complexities and enjoy fighting for the initiative right from the start.",
+      "description": "Something has gone wrong for White here. Black's pawn on d6 is attacking the knight on e5, and White has played d4 instead of moving it. Black can take the knight with the pawn, and White gets only a pawn or two for it. The normal move is 4.Nf3, with d4 to follow. The real Steinitz Variation of the Petroff puts the d-pawn on d4 a move earlier, before White captures on e5. Mixing up the two move orders leads to this position.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -174643,10 +174643,10 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn with Bd3 and c4, complete development, and use the space advantage to launch an attack or squeeze Black.",
-        "Black: Recapture the e4 pawn, challenge White's center with moves like ...c5, and aim to neutralize White's initiative through timely exchanges and counterplay.",
-        "White: Maintain the initiative by creating threats and restricting Black's development, often targeting the f7 square.",
-        "Black: Develop pieces harmoniously to safe squares, castle quickly, and prepare to undermine White's extended pawn center."
+        "White: If Black misses the chance and plays ...Nxe4, bring the knight back with Nf3 and carry on with Bd3 and O-O, as in a normal Petroff.",
+        "Black: Take the knight with ...dxe5. If White's pawn recaptures, trade queens with ...Qxd1+ and move the f6-knight to safety.",
+        "White: Once a piece down, avoid trading queens. Quick development and threats against f7 are the only practical chance.",
+        "Black: With an extra piece, develop calmly, castle, and trade pieces whenever possible."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:55:45.033Z"

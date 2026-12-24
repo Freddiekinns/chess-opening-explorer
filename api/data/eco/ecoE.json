@@ -8745,7 +8745,7 @@
     "name": "Catalan: Closed, 6...Nbd7 7.Nc3 dxc4",
     "scid": "E07",
     "analysis_json": {
-      "description": "This is a critical and highly theoretical main line of the Catalan Opening. By capturing on c4, Black creates a dynamic imbalance, accepting a significant central space disadvantage for White in exchange for a temporary extra pawn. The resulting positions are sharp and double-edged, demanding precise play from both sides as White fights for initiative and Black seeks to consolidate and counter-attack. This opening is perfect for ambitious players who enjoy complex strategic battles where a deep understanding of pawn structures and piece activity is paramount.",
+      "description": "Black has taken the pawn on c4, and White has replied by building a big centre instead of winning it back at once. It is a real pawn sacrifice if Black decides to hold on with ...b5. White's bishop on g2 then becomes important, because once the e-pawn goes to e5 and the knight leaves f3, its long diagonal is open towards the rook on a8. Black has a solid position and no weaknesses. The chances are balanced, with White having more space and Black an extra pawn.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -8790,8 +8790,8 @@
         "Fight for the Initiative"
       ],
       "common_plans": [
-        "White: Use the e4-d4 pawn duo to control the center, regain the c4-pawn (often with Qa4 or Nd2-b3), and develop an attack based on superior space and the long-diagonal bishop.",
-        "Black: Try to hold the c4-pawn with ...a6 and ...b5, challenge White's center with a timely ...c5 pawn break, and neutralize White's pressure while creating counterplay against the d4-pawn."
+        "White: Play a4 to stop ...b5, then win the c4-pawn back with Qe2. The pawns on d4 and e4 keep Black short of space.",
+        "Black: Play ...c6 to blunt the g2-bishop and prepare ...b5. If White prevents that, hit the centre with ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:36:03.107Z"
@@ -18550,7 +18550,7 @@
     "name": "Queen's Indian: Petrosian, 4...c5",
     "scid": "E12e",
     "analysis_json": {
-      "description": "The Petrosian Variation with 4...c5 is a sharp and ambitious response to White's prophylactic 4.a3. Instead of a typical quiet Queen's Indian game, Black immediately challenges the center, leading to complex and unbalanced positions often resembling a Hedgehog or Benoni structure. This opening is perfect for dynamic players who enjoy creating immediate central tension and are comfortable navigating strategically rich and double-edged middlegames.",
+      "description": "White's small pawn move to a3 keeps Black's bishop out of b4. Black uses the free move to strike at the centre with ...c5, and the game takes on a Benoni character. White's best reply is to push past to d5, gaining space and getting in the way of Black's bishop on b7 before it even arrives. Black then trades on d5 and puts a bishop on g7 instead. White has the easier game, and Black has a clear plan and active pieces to aim for.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -18593,10 +18593,10 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White typically plays d5 to gain a space advantage, aiming to restrict Black's pieces and build an attack on the kingside.",
-        "White can also maintain the central tension, develop with g3 and Bg2, and slowly build pressure against Black's setup.",
-        "Black aims to complete development into a solid 'Hedgehog' structure (...d6, ...Bb7, ...Be7) and absorb White's pressure.",
-        "Black prepares for a timely pawn break, often ...b5 or ...d5, to liberate their position and create powerful counterplay."
+        "White: Push d5 to gain space. If Black trades pawns there, recapture with the c-pawn and follow with Nc3 and e4.",
+        "White: For a quieter game, support the d4-pawn with e3 and develop with Nc3 and Be2.",
+        "Black: If White's pawn advances to d5, trade it off, then play ...g6 and ...Bg7 so that the bishop has a long open diagonal.",
+        "Black: Castle quickly and put a rook on e8, where it holds back White's e-pawn, then work for ...b5 to use the queenside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:29:39.085Z"
@@ -41699,7 +41699,7 @@
     "name": "Nimzo-Indian: Classical, 4...O-O 5.a3, 6...b6 7.Bg5 Bb7",
     "scid": "E32p",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian Classical is a battleground of profound strategic ideas. Black concedes the bishop pair for a solid pawn structure and aims to control the dark squares, particularly the crucial e4-square. The game is ideal for patient, strategic players who enjoy maneuvering and fighting for long-term positional advantages, as White tries to leverage the two bishops while Black seeks to restrain them and create counterplay.",
+      "description": "White has got the bishop pair without any damage to the pawns, which is why the Classical is such a popular answer to the Nimzo-Indian. Black has the quicker development and a bishop on b7 that looks along the long diagonal. The argument is about the e4-square. If White can build a pawn centre there, the bishops will become strong. Black uses pieces to stop it and challenges the centre with pawns. White has a small edge at most.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -41741,10 +41741,10 @@
         "White's central expansion"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to open the center for the bishop pair, often preceded by f3.",
-        "Black: Restrain White's center, control the e4-square with pieces, and create counterplay on the queenside or by challenging White's central setup.",
-        "White: Exchange the g5-bishop for the f6-knight to damage Black's pawn structure and weaken kingside defenses.",
-        "Black: Use the b7-bishop to exert long-range pressure on White's center and kingside."
+        "White: Play f3 to cover e4 and shut the b7-bishop out, then prepare the e4 push that gives the bishop pair more room.",
+        "Black: Keep the f6-knight and b7-bishop trained on e4, develop with ...d6 and ...Nbd7, and play ...c5 to challenge the d4-pawn.",
+        "White: Develop quietly with e3, Nf3 and Bd3. The pin from g5 makes it harder for the f6-knight to jump to e4.",
+        "Black: Use ...h6 to question the g5-bishop. If it steps back to h4, a push of the g-pawn breaks the pin and frees the knight to land on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:03:24.786Z"
@@ -42111,7 +42111,7 @@
     "name": "Nimzo-Indian: Classical, 4...O-O 5.a3, 6...d6",
     "scid": "E32j",
     "analysis_json": {
-      "description": "This variation of the Classical Nimzo-Indian is a highly strategic and flexible system for Black. By trading the bishop for the knight on c3, Black concedes the bishop pair but gains time and aims for a rock-solid structure, typically focused on controlling the key e5-square. The game evolves into a nuanced battle of long-term plans, where White seeks to open the position for their bishops, while Black relies on superior pawn formation and piece coordination. This opening is ideal for patient, strategic players who excel at subtle maneuvering and understanding structural advantages.",
+      "description": "White has won the bishop pair and kept the pawns tidy, but it has cost some time: the queen has moved twice and the kingside is still at home. Black's modest pawn move to d6 prepares ...e5 or ...c5 and keeps the position fairly closed, which suits the knights. White wants to open it up so that the two bishops can show their strength. Black has easy, natural moves and is only slightly worse.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -42153,8 +42153,8 @@
         "Queenside vs. Central Play"
       ],
       "common_plans": [
-        "White: Prepare the f3-e4 pawn push to open the center and activate the bishop pair.",
-        "Black: Play ...b6 and ...Bb7 to control the e4-square and complete development, creating a solid 'hedgehog' setup.",
+        "White: Prepare the f3-e4 pawn push to open the centre and activate the bishop pair.",
+        "Black: Play ...b6 and ...Bb7 to control the e4-square and make it harder for White to push the e-pawn.",
         "White: Expand on the queenside with b4-b5 to create space and target Black's structure.",
         "Black: Prepare the central break ...e5 to challenge White's control and liberate their position."
       ],

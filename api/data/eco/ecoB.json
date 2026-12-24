@@ -33704,7 +33704,7 @@
     "name": "Pirc: Austrian, 5...c5 6.Bb5+ Bd7 7.e5 Ng4",
     "scid": "B09u",
     "analysis_json": {
-      "description": "This line of the Austrian Attack is a battleground for the tactically brave. Black's immediate counter-strike with 5...c5 and the subsequent 7...Ng4 signals a refusal to be passive, leading to a razor-sharp and complex struggle. The game becomes a double-edged fight for the initiative where precise calculation is paramount, suiting players who thrive in dynamic, confrontational positions.",
+      "description": "The Austrian Attack against the Pirc is meant to roll Black over with central pawns, and in this line Black hits back at once. White has pushed e5 to attack a knight, which has jumped forward to g4 instead of retreating. It eyes the e3-square, but it could also run out of squares. Pawns and pieces are in contact all over the board, so exact moves matter. White has slightly the better of it, but Black's counterplay is real.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -33745,10 +33745,10 @@
         "King safety in an open game"
       ],
       "common_plans": [
-        "White: Solidify the e5-pawn (often with h3), complete development, and launch a decisive kingside attack.",
-        "Black: Undermine White's center, particularly the e5-pawn, with moves like ...h5 or by attacking d4. The goal is to create counterplay before White's attack materializes.",
+        "White: Play h3 to drive the g4-knight away and take the sting out of Black's attack on the centre.",
+        "Black: Break up the centre with ...cxd4 and ...dxe5 so that the g7-bishop comes to life.",
         "White: Trade the light-squared bishop on d7 (Bxd7+) to disrupt Black's coordination and then try to exploit the central space advantage.",
-        "Black: Develop pieces to active squares, challenge White's control of key squares like d5, and create immediate threats against White's extended position."
+        "Black: Trade with ...Bxb5, then play ...Qa5+, which checks the king and attacks the knight on b5, so White has to respond at once."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:35:38.145Z"
@@ -111905,7 +111905,7 @@
     "name": "Sicilian: Sozin, Benko, 7.Nb3 e6 8.Be3",
     "scid": "B57k",
     "analysis_json": {
-      "description": "This variation of the Sozin Attack leads to a strategically rich and complex middlegame. White's setup with Bc4 and Be3 aims to control the critical d5 square and prepare a kingside attack, often involving an f4-f5 pawn push. Black's active queen on b6 (usually retreating to c7) challenges White's central setup, aiming to neutralize the pressure and generate counterplay on the queenside or through a central break with ...d5. The game is a tense, maneuvering battle ideal for players who enjoy balancing long-term strategic plans with dynamic possibilities.",
+      "description": "Black met White's Sozin bishop with an early queen move to b6, which pushed White's knight back to b3. Now White has attacked the queen in turn, so it has to go somewhere, normally back to c7. The two sides have each lost some time and the position has settled into a normal Sicilian. White has quick development and can attack on the kingside. Black has a sturdy pawn centre and play on the c-file. The bishop on c4 can become a target.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -111949,8 +111949,8 @@
       "common_plans": [
         "White: Castle kingside, play f2-f4-f5 to open the f-file for an attack, and maintain a clamp on the d5 square.",
         "Black: After ...Qc7, play ...a6 to prepare ...b5 for queenside expansion, develop the light-squared bishop, and prepare the liberating ...d5 pawn break.",
-        "White: Reroute the b3 knight (e.g., via d2) to support the center or join the kingside attack.",
-        "Black: Challenge White's bishop on c4 and create counterplay against White's extended central pawns."
+        "White: Move the bishop back to d3 before ...b5 or ...Na5 hits it. There it supports e4 and points at the kingside.",
+        "Black: Attack the c4-bishop with ...Na5 or ...Ne5. If White lets it be traded, the attack loses much of its force."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:39:40.878Z"
@@ -118528,7 +118528,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Richter-Rauzer Classical Variation is a quintessential example of opposite-side castling aggression in the Sicilian Defense. White aims for a direct kingside attack, often with a pawn storm, while Black seeks decisive counterplay against the white king on the queenside. The resulting positions are incredibly sharp and tactical, demanding precise calculation and a deep theoretical understanding, making it ideal for players who thrive in complex, double-edged battles.",
+      "description": "The Richter-Rauzer is one of the great attacking lines of the Sicilian. The kings are on opposite sides, so each player can throw pawns at the other without worrying about their own king's cover. White's queen is well placed in the centre now that a pair of knights has been exchanged. The swap also helps Black, who has more room and a free path for the bishop to come to d7 and c6. White is slightly better, and accuracy matters on both sides.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -118571,10 +118571,10 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with g4-g5, push e5 to break open the center, and coordinate pieces for a mating attack against the black king.",
+        "White: Launch a kingside pawn storm with g4-g5, push e5 to break open the centre, and coordinate pieces for a mating attack against the black king.",
         "Black: Initiate a queenside counterattack with moves like ...Qa5 and ...b5-b4 to open lines against the white king, while carefully defending against White's threats.",
-        "White: Control the center and use the queen on d4 as a powerful attacking piece, often rerouting it to the h-file.",
-        "Black: Challenge White's central control and use the semi-open c-file for the rook to create pressure."
+        "White: Answer ...h6 with Bh4 to keep up the pressure on the f6-knight, and bring the bishop to c4 to aim at e6.",
+        "Black: Develop with ...Bd7 and ...Bc6, where the bishop attacks the e4-pawn, and bring a rook to the c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:13:14.560Z"

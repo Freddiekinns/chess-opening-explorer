@@ -113818,7 +113818,7 @@
     "name": "Benoni: Czech, 5.e4 Be7 6.g3 O-O 7.Bg2",
     "scid": "A56s",
     "analysis_json": {
-      "description": "The Czech Benoni with the g3 fianchetto is a highly strategic and closed system. Unlike the sharp Modern Benoni, this variation leads to a game of slow maneuvering and long-term planning, revolving around control of the center and preparing key pawn breaks. This opening is perfect for patient, positional players who enjoy accumulating small advantages and understanding deep structural nuances.",
+      "description": "In the Czech Benoni, Black locks the centre completely with pawns on c5, d6 and e5. Nothing much can be captured, so both sides spend time arranging their pieces. White has more space and can play on either wing. Black is solid but cramped, and the bishop on e7 is stuck behind its own pawns. White's bishop on g2 supports e4, which makes the f-pawn's advance easier later. White has a clear edge, but breaking Black down takes patience.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -113860,10 +113860,10 @@
         "The f4 pawn break for White"
       ],
       "common_plans": [
-        "White's Plan: Control the center, prepare the f2-f4 pawn break to challenge Black's e5 pawn, and often expand on the queenside with moves like a3 and b4.",
-        "Black's Plan: Prepare the ...f7-f5 pawn break to create counterplay against White's center. Maneuver pieces (e.g., ...Na6, ...Ne8) to support this break and control key squares.",
-        "White's Fianchetto: Utilize the powerful Bg2 to control the long diagonal, pressure d5, and aid in both attack and defense.",
-        "Black's Counterplay: Seek opportunities on the kingside following the ...f5 break, or challenge White's queenside space advantage."
+        "White: Control the centre, prepare the f2-f4 pawn break to challenge Black's e5 pawn, and often expand on the queenside with moves like a3 and b4.",
+        "Black: Prepare the ...f7-f5 pawn break to create counterplay against White's centre. Manoeuvre pieces (e.g., ...Na6, ...Ne8) to support this break and control key squares.",
+        "White: Develop with Nge2, castle, and play h3 to keep Black's pieces off g4 before opening the f-file.",
+        "Black: Trade the bad bishop. Move the f6-knight with ...Ne8 so that ...Bg5 offers an exchange of dark-squared bishops."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:27:33.114Z"
@@ -122064,7 +122064,7 @@
     "moves": "1. d4 Nf6 2. c4 e6 3. g3 c5 4. d5 exd5 5. cxd5 d6 6. Nc3 g6 7. Bg2 Bg7 8. Nf3 O-O 9. O-O Nbd7",
     "name": "Benoni Defense: Fianchetto Variation, Hastings Defense",
     "analysis_json": {
-      "description": "The Hastings Defense is a solid and flexible approach within the Benoni's Fianchetto Variation, creating a strategically rich and imbalanced game. Black establishes a queenside pawn majority and seeks counterplay, while White leverages a central space advantage and the powerful fianchettoed bishop. This opening is ideal for patient, strategic players who thrive in complex positions where understanding long-term pawn structures and maneuvering is more critical than immediate tactical fireworks.",
+      "description": "White meets the Benoni with a bishop on g2, the most solid set-up available. It keeps the king safe, so Black can't count on a quick attack, and it backs up the pawn on d5 once the f3-knight moves. Black still has the usual Benoni assets: more pawns on the queenside, a strong bishop on g7 and a half-open e-file. By playing the knight to d7, Black keeps it flexible, with e5 and b6 both within reach. White has a little more space, and the game builds up slowly.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -122107,8 +122107,8 @@
       ],
       "common_plans": [
         "White: Control the e4-square, often with Re1 and Nd2, to prepare a central pawn break. Restrain Black's queenside with a4 and use the Bg2 to exert long-term pressure.",
-        "Black: Prepare and execute the ...b5 pawn break to activate the queenside majority. Maneuver the knight from d7 to b6 or f8 to support the plan and challenge White's center.",
-        "White: Reposition the f3 knight (e.g., to e1 or d2) to support the e4 push and control key squares.",
+        "Black: Put a rook on e8 to use the half-open file, and bring the d7-knight to e5 when White's f3-knight has moved.",
+        "White: Bring the f3-knight round with Nd2-c4, where it attacks the weak d6-pawn.",
         "Black: Use the ...a6 and ...Rb8 setup to support the ...b5 advance and create threats along the b-file."
       ],
       "version": "1.0",
@@ -122192,7 +122192,7 @@
       "icsbot": "Hastings Defense, Benoni "
     },
     "analysis_json": {
-      "description": "The Benoni Defense creates a strategically rich and imbalanced game where Black accepts a central space disadvantage in exchange for dynamic queenside counterplay. The Fianchetto Variation is White's most solid response, aiming to control the long diagonal and restrain Black's ambitions. This opening is perfect for ambitious, strategic players who enjoy asymmetrical positions and are comfortable navigating complex, long-term plans where understanding pawn breaks is paramount.",
+      "description": "The Benoni is about imbalance. White has a pawn on d5 that cramps Black, and Black has a three-against-two majority of pawns on the queenside. In the Fianchetto Variation White takes the sting out of Black's play first and looks for progress later. The first question is whether Black can get ...b5 in. White usually spends a move on a4 to hold it back. If the pawns do advance, Black's rooks and the bishop on g7 suddenly have plenty to do.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -122232,10 +122232,10 @@
         "Targeting the d6-pawn"
       ],
       "common_plans": [
-        "Black's Plan: Execute the ...a6 and ...b5 pawn break to open lines on the queenside and create threats against White's king and pawn structure.",
-        "White's Plan: Restrain Black's queenside play with moves like a4 and Nd2, while preparing the central e4-e5 pawn push to exploit the space advantage and launch a kingside attack.",
-        "Black's Plan: Reposition the knight from d7 (e.g., to b6) and the rook from f8 (to e8) to support the queenside expansion or prepare a central challenge.",
-        "White's Plan: Utilize the powerful fianchettoed bishop on g2 to control key diagonals and pressure Black's d6 pawn and queenside."
+        "Black: Prepare ...b5 with ...a6 and ...Rb8, then push the b- and c-pawns together to gain space and drive the c3-knight away.",
+        "White: Hold back ...b5 with a4, then play Nd2 and e4 to get ready for a push to e5.",
+        "Black: Play ...Re8 to make it harder for White to advance the e-pawn, and use ...Nb6 to attack the d5-pawn.",
+        "White: Develop with Bf4 to attack the d6-pawn, which only Black's pieces can protect."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:51:54.073Z"

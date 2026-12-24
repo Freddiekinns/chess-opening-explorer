@@ -118220,7 +118220,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Richter-Rauzer Attack is a cornerstone of chess theory, representing one of the sharpest and most complex battlegrounds in the Sicilian Defense. The classical line with 9.f4 initiates a fierce race where White launches a direct kingside attack, while Black seeks to weather the storm and mount a decisive queenside counterattack. This opening is perfect for aggressive, well-prepared players who revel in tactical melees and are not afraid of walking a tightrope where a single misstep can be fatal.",
+      "description": "In this main line of the Richter-Rauzer White has castled long and Black has castled short, so both sides know where to attack. White's last move takes space and prepares to open the centre with the e-pawn. Black usually swaps knights on d4 and brings the queen to a5, or chases the bishop on g5 with the h-pawn. Black's pawn on d6 is the one to watch, because White's queen and rook are lined up on that file. The position is rich and the chances are near enough equal.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -118263,10 +118263,10 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with g4-g5 to open lines against the Black king, often sacrificing material to maintain the attack.",
-        "Black: Survive the initial onslaught, often with moves like ...h6, and launch a queenside counterattack using the semi-open c-file and the ...a6-b5 pawn push.",
-        "White: Maintain pressure on the d6 pawn and control the critical d5 square to restrict Black's pieces.",
-        "Black: Prepare a central break with ...d5 to challenge White's control and relieve pressure."
+        "White: Prepare e5 to break open the centre, or gain space on the kingside with g4.",
+        "Black: Trade with ...Nxd4 Qxd4, then play ...Qa5 to bring the queen towards White's king.",
+        "White: Develop with Bc4 to aim at e6, and keep up the pressure on the d6-pawn along the d-file.",
+        "Black: Ask the g5-bishop to move with ...h6, then challenge the centre with ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:11:50.488Z"
@@ -152617,7 +152617,7 @@
     "name": "Sicilian: Najdorf, Main Line, 10.Bd3 h6 11.Bh4",
     "scid": "B99h",
     "analysis_json": {
-      "description": "This line of the Sicilian Najdorf represents one of the sharpest and most theoretically demanding battlegrounds in chess, defined by opposite-side castling and a frantic race to attack the enemy king. White aims to use the pin on the f6-knight and a kingside pawn storm to break through, while Black seeks dynamic counterplay on the queenside and in the center. This opening is tailor-made for fearless, well-prepared players who excel in calculating complex tactical sequences and fighting for the initiative in double-edged positions.",
+      "description": "White has almost every piece in play and castled long, while Black's king is still in the middle. That sounds one-sided, but this Najdorf main line has a trick in it. With the bishop on h4, Black can push the g-pawn and give it up to get a knight to the wonderful square e5. From there it blocks White's attack and hits the bishop on d3. If Black castles instead, White usually opens the centre. The theory is deep, and the result with best play is roughly level.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -152661,10 +152661,10 @@
         "Pawn Breaks (...g5, ...b5, f5)"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with g2-g4-g5 to open lines against the Black king, often sacrificing material on e6 to expose weaknesses.",
-        "Black: Create queenside counterplay with the ...b5-b4 pawn push to attack the White king and undermine White's central control.",
-        "White: Control the critical d5 square and use the f4-f5 pawn break to challenge Black's central setup.",
-        "Black: Challenge the pinning bishop with ...g5, often sacrificing the pawn to open the g-file for the rook and seize the initiative."
+        "White: Put the h1-rook on e1 and prepare e5 to open the centre.",
+        "Black: Once the king has castled or a knight has reached e5, play ...b5 and ...Bb7 to press on the e4-pawn, with ...b4 ready to kick the c3-knight.",
+        "White: Prepare f5 to attack the e6-pawn, or sacrifice a knight on e6 when Black's king is still in the centre.",
+        "Black: Strike with ...g5, so that after a trade there the d7-knight can jump to e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:05:06.115Z"

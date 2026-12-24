@@ -28556,7 +28556,7 @@
     "name": "Slav: Exchange, 8.Bd3 Bxd3 9.Qxd3 Bd6 10.Bxd6 Qxd6",
     "scid": "D14j",
     "analysis_json": {
-      "description": "The Exchange Slav leads to a highly symmetrical and simplified position, often considered one of the most drawish lines in chess. After a series of early minor piece trades, the game enters a quiet, strategic phase where deep positional understanding and endgame technique are paramount. This opening is perfect for solid, risk-averse players who enjoy outmaneuvering their opponents in seemingly equal positions and are confident in their ability to convert minuscule advantages in the endgame.",
+      "description": "The Exchange Slav has a drawish reputation, and this position shows why. Both pairs of bishops have been traded and the pawns mirror each other. The c-file is the only open file, so the rooks usually meet there and often come off as well. Neither side has a weakness to attack. White's only advantage is having the move. A small plus can still be built up by using the queenside pawns to gain space, and players who enjoy long endgames may find something to work with.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -28596,8 +28596,8 @@
         "Transition to a favorable endgame"
       ],
       "common_plans": [
-        "White's Plan: After castling, White typically places rooks on the c and d-files and often initiates a minority attack with b2-b4 to create a weakness on c6.",
-        "Black's Plan: Black aims to fully equalize by completing development, challenging control of the open files (e.g., ...Rc8), and carefully neutralizing White's queenside pressure."
+        "White: Castle, put a rook on c1, and gain queenside space with a3 and b4.",
+        "Black: Castle and contest the c-file with ...Rfc8, then use ...a6 to keep White's knight and pawns out of b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:03:40.980Z"
@@ -31015,7 +31015,7 @@
     "name": "Slav: Bronstein, 6.Ne5 Bh5",
     "scid": "D16n",
     "analysis_json": {
-      "description": "The Bronstein Variation (6...Bh5) is a sharp and provocative response to White's main line in the Slav. By challenging White's central knight immediately, Black steers the game into complex, double-edged territory where tactical alertness is paramount. This opening is perfect for dynamic players who thrive on initiative and are not afraid to enter a theoretical battle where both sides have chances to attack.",
+      "description": "Black's bishop has been chased to h5 by the knight on e5, and it's an awkward place to stand. White can win back the c4-pawn at leisure and also has a good way to build the centre. A small push of the f-pawn takes away the bishop's diagonal and supports a pawn on e4. Black needs to hit back before that centre is ready, usually by challenging the knight on e5. The Bronstein Variation avoids the more common ...Bf5 lines, but White comes out with a pleasant edge.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -31055,8 +31055,8 @@
         "Undermining the center"
       ],
       "common_plans": [
-        "White: Use the Ne5 to create threats, often preparing f3 and g4 to challenge the h5 bishop. Develop quickly to punish Black's provocative setup and recapture on c4.",
-        "Black: Undermine the Ne5 knight, typically with ...e6 followed by challenging it directly. Develop pieces to create counterplay against White's center and potentially the kingside."
+        "White: Play f3 to shut out the h5-bishop, then recapture with Nxc4 and build the centre with e4.",
+        "Black: Challenge the e5-knight with ...Nbd7, then develop with ...e6 and ...Bb4 to pin the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:16:55.521Z"
@@ -59277,7 +59277,7 @@
       "icsbot": "Von Hennig Gambit, QGD "
     },
     "analysis_json": {
-      "description": "The von Hennig Gambit is a sharp and ambitious line within the Tarrasch Defense where Black sacrifices a central pawn for a significant lead in development and lasting initiative. This opening leads to dynamic, open positions where Black's active pieces aim to overwhelm White before they can consolidate their material advantage. It is perfectly suited for aggressive, tactical players who are comfortable playing with the initiative and understand the concept of compensation for material.",
+      "description": "In the von Hennig Gambit Black lets a centre pawn go to get the pieces out fast. White's queen has just taken on d5 and is attacked by the bishop on e6, so it has to move again or be exchanged. White usually trades queens, which takes much of the danger away. Even then Black's rook lands on the open d-file and the knights come out with threats. White has a solid extra pawn and no real weaknesses. Black needs to act quickly, because the pawn will matter in a long game.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -59319,8 +59319,8 @@
         "Attacking an Undeveloped Opponent"
       ],
       "common_plans": [
-        "Black's Plan: Rapidly develop pieces (...Nf6, ...0-0), use the open files for rooks (...Rc8, ...Rd8), and leverage superior piece activity to create threats and prevent White from consolidating the extra pawn.",
-        "White's Plan: Carefully complete development (Nf3, e3, Be2), neutralize Black's threats, trade pieces to ease the pressure, and aim to convert the material advantage in the middlegame or endgame."
+        "Black: After the queen trade on d8, recapture with the rook and play ...Nb4 to eye the c2-square.",
+        "White: Trade queens with Qxd8+, then develop with e3, a3 and Nf3 to keep Black's knights out."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:48:17.890Z"

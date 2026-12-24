@@ -8995,7 +8995,7 @@
     "name": "French: Tarrasch, Guimard, Main Line, 6.Bb5",
     "scid": "C04e",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch is a strategically rich and complex battle. White's 6.Bb5 immediately creates a pin, aiming to disrupt Black's coordination and often leading to a trade on c6. The game typically revolves around a dynamic imbalance: White gains a space advantage and often the bishop pair, while Black secures a solid, resilient structure with long-term counter-attacking chances via the ...c5 pawn break. This opening is excellent for patient, strategic players who enjoy maneuvering in closed positions and understanding the nuances of structural imbalances.",
+      "description": "The Guimard is an unusual French because Black's knight goes to c6, in front of the c-pawn. The knight puts pressure on d4, but it also gets in the way of Black's most important pawn break. White's bishop on b5 makes things more awkward by threatening to take that knight. Black usually asks the bishop to decide with the a-pawn, or simply develops and castles. White has more space, while Black looks for a way to free the position with the c- or f-pawn. White is slightly better but the position is closed.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -9036,10 +9036,10 @@
         "Space Advantage vs. Solid Structure"
       ],
       "common_plans": [
-        "White: Support the d4-pawn with c3, develop the light-squared bishop, and use the space advantage to build pressure. Often, White will trade on c6 (Bxc6) to inflict a pawn weakness and gain the bishop pair.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center and open lines. Develop with ...a6, ...Be7, and often ...b6 followed by ...Bb7 to support the queenside counter-attack.",
-        "White: Maneuver the king's knight (Ngf3-e1-f3 or g2) to support the kingside or prepare for central action.",
-        "Black: Reroute the Nd7 knight to b6 or f8 to support the ...c5 break or bolster the kingside defense, respectively."
+        "White: Castle and support d4 with c3. If Black plays ...a6, consider Bxc6 to double Black's c-pawns, then c4 to challenge the centre.",
+        "Black: Play ...a6 to question the bishop, then move the c6-knight and break with ...c5.",
+        "White: Play Nb3 to add control of c5 and free the c1-bishop.",
+        "Black: Develop with ...Be7 and ...O-O, then challenge the e5-pawn with ...f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:11:58.299Z"
@@ -43252,7 +43252,7 @@
       "icsbot": "Lichtenhein Defense, Petroff "
     },
     "analysis_json": {
-      "description": "The Boden-Kieseritzky Gambit, met by the Lichtenhein Defense, ignites a fierce, tactical battle right from the fourth move. White sacrifices a pawn for rapid development and a strong initiative, while Black immediately counter-strikes in the center, leading to sharp, double-edged positions. This opening is perfect for aggressive, tactical players who thrive in complex situations and are comfortable navigating material imbalances for dynamic chances.",
+      "description": "The Boden-Kieseritzky Gambit usually costs White a pawn, but Black's push to d5 changes that. It protects the knight on e4 and hits the bishop on c4, yet White can take on d5 and get the pawn straight back. In return Black gets free development and an open game without any of the usual defensive headaches. White is slightly ahead in development and can castle at once. It's a sensible, practical way to meet a tricky opening. Black doesn't have to memorise much to reach a comfortable position.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -43293,10 +43293,10 @@
         "Counter-punching"
       ],
       "common_plans": [
-        "White aims to exploit the lead in development with moves like Bb3, O-O, and Re1 to pressure Black's center and king.",
-        "White seeks to open lines, especially the e-file, to generate a decisive attack.",
-        "Black's goal is to solidify the d5-pawn, complete development, and neutralize White's initiative.",
-        "Black will try to trade pieces to simplify the position and convert the material advantage in the endgame."
+        "White: Win the pawn back with Bxd5, then castle and put a rook on e1 against the e5-pawn.",
+        "White: Or take with Nxd5. If Black's knight drops back to d6 to attack the bishop, retreat with Bb3 and keep an eye on the e5-pawn.",
+        "Black: If White's bishop takes on d5, retreat with ...Nf6 to attack it, then develop with ...Bd6 and castle.",
+        "Black: If White trades knights on e4, take the bishop with ...dxc4, then protect the e5-pawn with ...Nc6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:34:18.600Z"

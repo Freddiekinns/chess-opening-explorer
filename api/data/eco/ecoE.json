@@ -46420,7 +46420,7 @@
     "name": "Nimzo-Indian: Classical, Pirc, 6.Nf3 Bxc5",
     "scid": "E39d",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a dynamic and strategically rich middlegame. By recapturing on c5, Black resolves the central tension early, accepting a position where White holds the long-term advantage of the bishop pair in exchange for rapid development and active piece play. The resulting open positions are ideal for players who enjoy a blend of strategic planning and tactical awareness, fighting for the initiative without immediate, do-or-die attacks.",
+      "description": "This is one of the calmer branches of the Classical Nimzo-Indian. Black has taken back the c-pawn with the bishop, so nobody has doubled pawns and both sides still have all their pieces. White has a little more space thanks to the pawn on c4 and the half-open d-file, where a rook can press against the d7-pawn. Black is already castled and develops easily, usually with a knight on c6 and the queen coming out to a5. It suits players who like a steady game with pieces on natural squares.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -46461,9 +46461,9 @@
         "Queenside Pawn Structure"
       ],
       "common_plans": [
-        "White's Plan: Leverage the bishop pair by keeping the position open, often aiming for the e2-e4 pawn break. Control the d-file and use the queenside pawn structure to create long-term pressure.",
-        "Black's Plan: Counter White's central influence with active piece play, often targeting the e4-square and using the d-file. A key idea is to challenge White's light-squared bishop with ...b6 and ...Ba6.",
-        "Both sides fight for the initiative. Black seeks to neutralize White's bishop pair advantage through exchanges or by keeping White's bishops restricted."
+        "White: Bring the dark-squared bishop out with Bf4 or Bg5 before playing e3, then put a rook on d1.",
+        "Black: Develop with ...Nc6 and ...Qa5, or with ...b6 and ...Bb7 to keep an eye on e4.",
+        "Black: Prepare ...d5 to swap off White's c-pawn and free the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:29:39.863Z"
@@ -95223,7 +95223,7 @@
     "name": "King's Indian: Petrosian, Main Line, 8.Bg5 h6 9.Bh4",
     "scid": "E93",
     "analysis_json": {
-      "description": "The Petrosian System against the King's Indian is a highly strategic and prophylactic approach, aiming to restrict Black's typical kingside counterplay. By placing the bishop on h4, White maintains a pin and clamps down on the crucial f5-square, leading to a complex maneuvering game. This opening is perfect for patient, strategic players who enjoy slowly building pressure and outmaneuvering their opponents in closed positions, rather than engaging in immediate tactical brawls.",
+      "description": "In the Petrosian System White closes the centre early and pins the knight on f6 to slow Black down. Black's standard plan in the King's Indian is to move that knight and push the f-pawn, and the pin gets in the way. Black can break it by chasing the bishop with the g-pawn, which loosens the kingside a little, or by stepping aside with the queen. Meanwhile White gets ready to advance on the queenside. The game tends to be slow and full of manoeuvring before the real fight starts.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -95263,8 +95263,8 @@
         "Pawn Break Preparation"
       ],
       "common_plans": [
-        "White: Solidify the center, often with h3 to give the bishop an escape square. Prepare queenside expansion with a3 and b4 to gain space. Maneuver pieces to control key squares and prevent Black's ...f5 break.",
-        "Black: Initiate queenside counterplay with ...a5-a4 and ...c6 to challenge White's space. Reroute the Nd7 to c5 or f8. Patiently prepare for the liberating ...f5 pawn break, or undermine White's center from the queenside."
+        "White: Drop the f3-knight back to d2, then expand on the queenside with b4 and c5.",
+        "Black: Play ...a6 to keep a knight out of b5, then unpin with ...Qe8 and ...Nh7 to prepare ...f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:21:50.979Z"

@@ -107263,7 +107263,7 @@
     "name": "Neo-Gruenfeld, 5.cxd5 Nxd5 6.Nc3 Nxc3 7.bxc3 c5",
     "scid": "D71",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 7...c5 represents a modern and highly strategic battleground. White establishes a formidable pawn center and a powerful fianchettoed bishop, aiming for long-term spatial dominance. Black immediately challenges this center, using their own fianchettoed bishop and active pieces to create dynamic counterplay. This opening is perfect for sophisticated players who enjoy complex, strategic struggles where understanding pawn levers and piece potential is paramount to success.",
+      "description": "Black hits the centre straight away with the c-pawn, a standard idea throughout the Grünfeld family. White has a broad pawn front and a bishop on g2 that looks towards b7, but the d4-pawn needs care because the g7-bishop is aimed at it. For that reason White usually supports it with a modest pawn move to e3 instead of rushing to e4. Black gets easy development and a clear target. White has a sturdy centre and hopes to make it count later.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -107306,10 +107306,10 @@
         "Undermining the d4-pawn"
       ],
       "common_plans": [
-        "White: Solidify the center with e4, develop with Nf3 and Be3, and use the space advantage to build a kingside attack or squeeze Black.",
-        "Black: Increase pressure on the d4-pawn with moves like ...Qa5 and ...Rb8, prepare the ...b5 pawn break for queenside counterplay, and utilize the Bg7 on the long diagonal.",
-        "White: Control the c-file and target Black's potential queenside weaknesses after an exchange on c5.",
-        "Black: Trade pieces to relieve spatial pressure and aim for an endgame where White's central pawns might become weak."
+        "White: Hold d4 with e3 and Ne2, castle, and advance e4 only once the centre is well protected.",
+        "Black: Increase the pressure on d4 with ...Nc6 and ...Qa5, which also attacks the c3-pawn.",
+        "White: Put a rook on b1 so that it works with the g2-bishop against the b7-pawn.",
+        "Black: Trade with ...cxd4 and develop with ...O-O and ...Be6, using the c-file and the c4-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:58:40.508Z"
@@ -116385,7 +116385,7 @@
     "name": "Gruenfeld: Exchange, 5.Bd2 Bg7 6.e4 Nb6 7.Be3",
     "scid": "D85c",
     "analysis_json": {
-      "description": "The Exchange Gruenfeld with 7.Be3 is a classical and highly theoretical main line where White establishes a formidable pawn center. The game's character is a dynamic and strategic clash: White aims to use their space advantage to nurture an attack, while Black's entire strategy revolves around undermining and destroying the white center. This opening is perfect for ambitious players who enjoy complex, double-edged positions and have a deep understanding of strategic principles and concrete theory.",
+      "description": "White has built a broad pawn centre in the Grünfeld, and Black means to attack it with pieces. White's bishop has taken two moves to reach e3, but in the meantime Black's knight has been pushed back to b6, where it does less. Black's usual push of the c-pawn is also harder to arrange, because White can take the pawn and attack that knight. So the pressure on d4 comes mainly from the bishop on g7 and the other knight. If White keeps the centre together, the extra space will count.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -116425,8 +116425,8 @@
         "The Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 center, often with f3, complete development, and use the space advantage to launch a kingside attack.",
-        "Black: Challenge White's center immediately with ...c5, develop pieces to pressure the d4-pawn, and use the powerful g7-bishop to create counterplay."
+        "White: Support the centre with f3 and Qd2, castle queenside, and consider h4-h5 against Black's king.",
+        "Black: Castle, then attack the d4-pawn with ...Nc6 and either ...e5 or ...Bg4 against a knight on f3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:46:43.017Z"

@@ -55234,5 +55234,65 @@
     "verdict": "fixed",
     "contentHash": "214dfa8804da9a3b",
     "notes": "Recommended supporting the knight with f2-f3, impossible with a knight on f3, and ...f5 after the trade, which weakens Black for nothing."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/4p3/3PP3/5N2/PPP1QPPP/RNB1KB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "290597f996b5180f",
+    "notes": "Overview was brochure text that never said what the queen on e2 does; plans named no pieces, and Black's simple knight capture on d4 was missing."
+  },
+  "rnbqk2r/ppp1ppbp/1n4p1/8/3PP3/2N1B3/PP3PPP/R2QKBNR b KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3f891793c0b978de",
+    "notes": "Told Black to play ...c5 at once, which simply loses a pawn to dxc5 hitting the b6-knight; the real pressure on d4 comes from ...Nc6, ...Bg4 or ...e5."
+  },
+  "rnb1k2r/pppnqppp/4p3/3pP3/3P4/2N5/PPPQ1PPP/R3KBNR b KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e893519061615cce",
+    "notes": "Gave Black the bishop pair twice, but 6.Bxe7 Qxe7 traded bishop for bishop and leaves Black only the hemmed-in c8-bishop."
+  },
+  "rnbqk2r/pp2ppbp/6p1/2p5/3P4/2P3P1/P3PPBP/R1BQK1NR w KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "af0c73b58304f45c",
+    "notes": "Main plan was e4, which drops the d4-pawn after ...cxd4 and ...Bxd4 (White's queen would be lost on the recapture); e3 and Ne2 is the normal set-up."
+  },
+  "rn1qkbnr/ppp2ppp/3p4/4P3/2P3b1/5N2/PP2PPPP/RNBQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "351678ac78a0a52d",
+    "notes": "Recommended 4...dxe5 5.Qxd8+ Kxd8, but 6.Nxe5 then wins a pawn and hits the bishop and f7. Black must trade on f3 first or gambit with 4...Nc6."
+  },
+  "rnbq1rk1/pp1p1ppp/4pn2/2b5/2P5/2N2N2/PPQ1PPPP/R1B1KB1R w KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "28243b01d1b1e45e",
+    "notes": "Said White already has the bishop pair; Black's bishop is on c5 and both sides have all their minor pieces. Black's d-pawn also blocks the d-file."
+  },
+  "r1b1kb1r/pp2pppp/2np1n2/q5B1/3NP3/2N5/PPP2PPP/R2QKB1R w KQkq - 5 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e922ed5de9a5503f",
+    "notes": "Invented a pin on the c-file; the queen pins the c3-knight on the a5-e1 diagonal and attacks the g5-bishop along the fifth rank."
+  },
+  "r1bqkb1r/1p1n1ppp/p2ppn2/6B1/3NP3/2N2Q2/PPP2PPP/R3KB1R w KQkq - 2 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9a41297bb1bfb74a",
+    "notes": "Overview was generic; it never said what 7.Qf3 is for. ...b4 hits the c3-knight, not White's pawn structure."
+  },
+  "r1bq1rk1/pppn1pb1/3p1npp/3Pp3/2P1P2B/2N2N2/PP2BPPP/R2QK2R b KQ - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3698739ef0c5188c",
+    "notes": "Said Bh4 clamps f5; the bishop pins the f6-knight, which is what holds up ...f5. Black's ways of breaking the pin were missing."
+  },
+  "r1bqkbnr/pppp1p1p/2n3p1/8/2PN4/2N5/PP2PPPP/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4a9b5e8e38087eeb",
+    "notes": "Overview was generic and White's plan was to 'maintain' a knight that ...Bg7 attacks at once; the choice White faces is now explained."
   }
 }

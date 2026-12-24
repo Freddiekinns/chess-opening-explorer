@@ -55171,7 +55171,7 @@
     "name": "English: Three Knights, 3...g6 4.d4 exd4 5.Nxd4",
     "scid": "A27",
     "analysis_json": {
-      "description": "This variation of the English leads to a dynamic and strategically rich middlegame. White seizes the initiative in the center with the d4 push, establishing a strong knight, while Black adopts a solid fianchetto setup, aiming to control the long diagonal and generate counterplay. The game is a tense struggle for central control, ideal for versatile players who enjoy blending positional understanding with tactical alertness and long-term planning.",
+      "description": "White opens the centre early and gets a knight to d4, so this English soon feels more like a King's Indian, or an open Sicilian in which Black has traded the e-pawn instead of the c-pawn. Black is about to put a bishop on g7, where it will look along the diagonal at that knight. White then has to choose: support it, trade it on c6, or move it back to c2. White has a bit more space, with the c-pawn keeping watch over d5. Black's position is sound and easy to develop.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -55210,10 +55210,10 @@
         "Prophylaxis against Black's ...d5 break"
       ],
       "common_plans": [
-        "White: Maintain the strong knight on d4, often supported by Be3, and expand on the queenside with a3 and b4.",
-        "Black: Challenge the d4-knight with ...Bg7, complete development, and prepare the central ...d5 pawn break to equalize and create counterplay.",
-        "White: Control the d5-square to prevent Black's main freeing maneuver.",
-        "Black: Develop the kingside knight to f6, castle, and exert pressure on White's center."
+        "White: Support the knight with Be3 or drop it back to c2, and only then play g3 and Bg2 to add to the grip on d5.",
+        "Black: Attack the d4-knight with ...Bg7, then develop with ...Nge7 and castle.",
+        "White: Trade with Nxc6, and if Black recaptures with the b-pawn, play g3 and Bg2 to press on the c6-pawn.",
+        "Black: As an alternative, develop with ...Nf6, castle, and put a rook on e8 to press along the half-open e-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T10:20:37.980Z"
@@ -80460,7 +80460,7 @@
     "name": "Neo-Old Indian: Wade Defence, 3.c4 e5 4.dxe5",
     "scid": "A41g",
     "analysis_json": {
-      "description": "The Wade Defence is a sharp and provocative response to the Neo-Old Indian, immediately challenging White's central control. By offering the e5-pawn, Black aims to create a highly dynamic and imbalanced game, sacrificing static positional factors for rapid development and initiative. This opening is perfect for aggressive, tactical players who enjoy seizing the initiative and are comfortable navigating complex, double-edged positions, often involving a pawn sacrifice for long-term attacking chances.",
+      "description": "White has taken on e5, and Black can't take back at once: after the queens come off, White's knight would capture the pawn and attack two more things. Black therefore has two sensible choices. One is to trade the bishop for the knight on f3 first, which removes the attacker and makes it safe to recapture. The other is to offer the pawn for good and develop a knight to c6. That gambit gives Black quick development, though White is a pawn up with no serious weakness.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -80501,10 +80501,10 @@
         "Provocative play"
       ],
       "common_plans": [
-        "For Black: Sacrifice a pawn with the main line 4...Nc6!? to accelerate development, open lines, and launch an attack against White's king.",
-        "For Black: Opt for a complex queenless middlegame with 4...dxe5 5.Qxd8+ Kxd8, relying on superior piece activity to compensate for the exposed king.",
-        "For White: Accept the gambit pawn, carefully consolidate the position, neutralize Black's initiative, and aim to convert the material advantage in the endgame.",
-        "For White: Develop rapidly, control key central squares, and punish any over-extensions in Black's aggressive setup."
+        "Black: Offer the pawn with 4...Nc6 5.exd6 Bxd6, then develop fast and castle queenside.",
+        "Black: Or play 4...Bxf3 first and only then ...dxe5, regaining the pawn in return for the bishop pair.",
+        "White: Against the gambit, take on d6, develop with Nc3 and Be2, and trade queens to blunt Black's activity.",
+        "White: After ...Bxf3, recapture with a pawn and open the game for the two bishops, starting with f4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T16:45:45.967Z"

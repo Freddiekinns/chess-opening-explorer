@@ -115070,7 +115070,7 @@
     "name": "Sicilian: Richter-Rauzer, 6...Qa5",
     "scid": "B60c",
     "analysis_json": {
-      "description": "The Richter-Rauzer with 6...Qa5 is a sharp and ambitious response, immediately challenging White's plans. Black's queen sortie creates immediate tension, forcing White to decide how to handle the threat to the d4-knight and the pin on the c-file. This opening leads to highly tactical and double-edged middlegames, often involving opposite-side castling and a race to attack the enemy king. It's perfect for dynamic players who are well-prepared theoretically and enjoy complex, concrete battles.",
+      "description": "Black brings the queen out early to ask White a direct question. From a5 it attacks the bishop on g5 and pins the knight on c3 against the king. White often answers by capturing on f6, which gives Black doubled f-pawns, and then retreats the knight from d4 to b3 to hit the queen. Black gets two bishops and a half-open g-file for the damage. White can also just drop the bishop back to d2 and carry on developing. It's a less common choice than 6...e6, and White tends to come out slightly better.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -115116,8 +115116,8 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White aims to castle queenside, launch a kingside pawn storm (g4-h4), and exploit Black's structural weaknesses, often created by an early Bxf6. Controlling the d5-square is a key objective.",
-        "Black seeks to generate rapid queenside counterplay, often with ...b5-b4, targeting the white king. If White plays Bxf6, Black will leverage the bishop pair and fight for the initiative, aiming for the central ...d5 break."
+        "White: Play 7.Bxf6 gxf6 8.Nb3 to double Black's pawns and gain time on the queen, then castle queenside.",
+        "Black: After the trade on f6, develop with ...Be6 and castle queenside, using the two bishops and the g-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:57:02.674Z"
@@ -146493,7 +146493,7 @@
     "name": "Sicilian: Najdorf, 6...e6 7.Qf3 Nbd7",
     "scid": "B95k",
     "analysis_json": {
-      "description": "This variation of the Sicilian Najdorf, characterized by 7.Qf3, leads to a tense, double-edged struggle where both sides have clear attacking plans. White's early queen development signals an aggressive setup, often involving queenside castling and a direct kingside assault. Black responds with a solid and flexible structure, aiming to weather the storm before launching a powerful queenside counterattack. This opening is perfect for dynamic, tactical players who are comfortable navigating complex, unbalanced positions and calculating sharp variations.",
+      "description": "White puts the queen on f3 instead of the more usual pawn on f4. It clears the way to castle long quickly, and the queen can slide across to g3, where it looks at the d6-pawn. Black's knight on d7 protects its partner on f6, so White can't double the f-pawns by taking there. After that it's a familiar Najdorf story: White's pawns run on the kingside and Black's run on the queenside. Black's position is flexible and holds up well with careful play.",
       "style_tags": [
         "Aggressive",
         "Counter-attacking",
@@ -146534,10 +146534,10 @@
         "Control of the d5 Square"
       ],
       "common_plans": [
-        "White: Castle queenside and launch a kingside pawn storm with g4-g5, aiming to open lines for an attack on the black king.",
-        "Black: Execute a queenside expansion with ...b5-b4 to undermine White's pawn structure and create counterplay against the white king.",
-        "White: Maintain control of the critical d5 square, often using the knight on c3 and queen on f3 to prevent Black's ...d5 break.",
-        "Black: Defend the kingside patiently while preparing a central break with ...d5 or ...e5 at the opportune moment."
+        "White: Castle queenside and push g4, gaining space and preparing to drive the f6-knight away.",
+        "Black: Play ...Qc7 and ...b5, then ...Bb7 to put pressure on the e4-pawn, with ...b4 ready to kick the c3-knight.",
+        "White: Swing the queen to g3, where it eyes d6, and once Black has castled play Bh6 to hit the g7-pawn.",
+        "Black: Finish development with ...Be7 before castling, and keep ...h6 ready to question the g5-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:35:10.639Z"

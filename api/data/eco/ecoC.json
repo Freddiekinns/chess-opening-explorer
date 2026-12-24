@@ -22650,7 +22650,7 @@
       "icsbot": "Rubinstein Variation, French "
     },
     "analysis_json": {
-      "description": "The Rubinstein Variation of the French Classical is a rich, strategic battleground. White exchanges a bishop for a knight to gain space and launch a kingside attack, often supported by queenside castling. Black obtains a solid, resilient structure and the long-term potential of the bishop pair, aiming to counter-attack on the queenside with the ...c5 pawn break. This opening is perfect for strategic players who enjoy executing clear, long-term plans and appreciate the nuances of positional imbalances.",
+      "description": "The dark-squared bishops have come off in this classical French, and the pawn chains decide the plans. White's pawn on e5 takes space and points towards the kingside, so White often castles long and attacks there. Black hits the base of the chain at d4 with the c-pawn and looks for play on the queenside. Black's remaining bishop is the problem piece, stuck behind its own pawns on d5 and e6. White's queen on d2 backs up the f-pawn's advance and makes room for the king to go to c1.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -22689,10 +22689,10 @@
         "Undermining the d4-pawn"
       ],
       "common_plans": [
-        "White: Castle queenside and launch a kingside attack with the f4-f5 pawn push.",
-        "Black: Undermine White's center with ...c5 and create counterplay on the queenside.",
-        "White: Restrict Black's pieces and use the space advantage to build pressure across the board.",
-        "Black: Neutralize White's attack and aim for an endgame where the bishop pair becomes a decisive advantage."
+        "White: Play f4, Nf3 and O-O-O, then prepare f5 to break open the kingside.",
+        "Black: Undermine White's centre with ...c5 and ...Nc6, attacking the d4-pawn that supports e5.",
+        "White: After ...c5, exchange pawns there and aim a knight at d4, where it blocks the d5-pawn and keeps the c8-bishop shut in.",
+        "Black: Free the game with ...f6, or play ...a6 and ...b5 to give the c8-bishop a square on b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:56:29.758Z"
@@ -73430,7 +73430,7 @@
       "icsbot": "Moody Gambit, Petroff "
     },
     "analysis_json": {
-      "description": "The Moody Gambit is a rare and aggressive sideline against the Petrov's Defense, aiming to seize the initiative by challenging Black's central setup immediately. By sacrificing the d-pawn, White opens lines for their pieces and seeks to create sharp, tactical complications, often leading to an open game where piece activity and attacking chances are paramount. This opening is well-suited for creative and aggressive players who enjoy surprising their opponents and navigating complex, unbalanced positions.",
+      "description": "The Moody Gambit is a rare try against the Petrov Defence. White defends the e-pawn with the queen, then pushes the d-pawn into the middle and lets Black take it. The hope is that Black captures with the pawn, because White can then advance the e-pawn and chase the knight on f6. The queen on e2 is a mixed blessing, since it shuts in White's own bishop on f1. Black has several good answers, so the gambit relies mostly on surprise.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -73471,10 +73471,10 @@
         "Exploiting Surprise Value"
       ],
       "common_plans": [
-        "For White: Sacrifice the d-pawn after 4...exd4 to open lines, often following up with e5 to harass Black's knights and create attacking chances.",
-        "For White: Develop pieces rapidly, sometimes preparing to castle queenside to support a kingside attack.",
-        "For Black: Accept the gambit pawn and try to consolidate, neutralizing White's initiative through careful defense and timely exchanges.",
-        "For Black: Challenge White's central control with a ...d5 pawn break to open the position on their own terms and launch a counterattack."
+        "White: After 4...exd4, push 5.e5 to chase the f6-knight, then win the d4-pawn back with the queen and knight.",
+        "White: Bring the f1-bishop out with g3 and Bg2, so that White can castle even with the queen on e2.",
+        "Black: Trade knights with 4...Nxd4 5.Nxd4 exd4, which removes one of White's few developed pieces.",
+        "Black: Strike back with 4...d5, opening the centre while White's king is still behind the queen on e2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:35:54.899Z"

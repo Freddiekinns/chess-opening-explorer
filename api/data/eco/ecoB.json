@@ -34240,7 +34240,7 @@
     "name": "Pirc: Austrian, 5...O-O 6.Bd3 Na6 7.O-O c5 8.d5",
     "scid": "B09m",
     "analysis_json": {
-      "description": "This variation of the Austrian Attack leads to a tense and strategically rich middlegame. By advancing d4-d5, White establishes a significant space advantage and clamps down on the center, aiming to launch a powerful kingside attack. Black, in turn, accepts the spatial deficit and focuses on hypermodern counterplay, primarily on the queenside with the ...b5 pawn break, fueled by the knight on a6. The resulting struggle is a classic clash of a central clamp and a kingside attack versus queenside expansion, making it ideal for strategic players who enjoy complex, double-edged positions.",
+      "description": "The Austrian Attack is White's most aggressive way to meet the Pirc, with a big row of pawns in the centre. White has just pushed the d-pawn to d5, which cramps Black and leaves the pawns on e4 and f4 ready to roll towards the king. Black's knight on a6 looks odd but has a job: it will go to c7 and help the b-pawn advance. White's attack is the more dangerous plan, so Black can't afford to drift. Trading a pair of pieces with ...Bg4 is one useful way to ease the pressure.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -34283,10 +34283,10 @@
         "Undermining the Center"
       ],
       "common_plans": [
-        "White's Plan: Use the space advantage to build a kingside attack, often with moves like Qe1-h4 and g2-g4, while preventing Black's ...b5 counterplay.",
-        "Black's Plan: Generate queenside counterplay with ...Rb8 followed by the ...b7-b5 pawn break to undermine White's center and create activity.",
-        "White's Plan: Solidify the center, restrict the g7-bishop, and methodically improve pieces for a decisive breakthrough.",
-        "Black's Plan: Reposition the a6-knight to c7 to support the queenside, or sometimes to b4 to challenge White's control."
+        "White: Use the space advantage to build a kingside attack, often with moves like Qe1-h4 and g2-g4, while preventing Black's ...b5 counterplay.",
+        "Black: Generate queenside counterplay with ...Rb8 followed by the ...b7-b5 pawn break to undermine White's centre and create activity.",
+        "White: Prepare the e5 push to open the centre and drive the knight from f6, or play f5 to go for the g6-pawn.",
+        "Black: Reposition the a6-knight to c7 to support the queenside, or sometimes to b4 to challenge White's control."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:38:50.476Z"
@@ -137039,7 +137039,7 @@
       "eco_js": "Sicilian Defense: Scheveningen, Classical Main Line"
     },
     "analysis_json": {
-      "description": "The Classical Scheveningen is a cornerstone of Sicilian theory, embodying a deep strategic struggle. Black establishes a flexible 'small center' with pawns on d6 and e6, preparing to counter-attack on the queenside and in the center, while White launches the formidable Keres Attack with f4 and Qe1-g3, aiming for a decisive kingside assault. This opening leads to exceptionally complex and double-edged middlegames, perfect for versatile players who thrive on balancing defensive solidity with sharp, counter-punching opportunities.",
+      "description": "The Classical Scheveningen is one of the great battlegrounds of the Sicilian. Black's pawns on d6 and e6 form a small but sturdy centre, and the pieces wait behind it for a chance to strike back. White has pushed the f-pawn and moved the queen to e1, from where it will swing to g3 and look straight at Black's king. White has more space and the easier attack to play. Black's position bends without breaking, and a well-timed break in the centre can turn things round.",
       "style_tags": [
         "Strategic",
         "Tactical",
@@ -137078,7 +137078,7 @@
       ],
       "common_plans": [
         "White: Launch a powerful kingside attack with the f4-f5 push, often supported by the queen lift Qe1-g3, aiming to break through to the black king.",
-        "White: Maintain strong central control, particularly over the d5 square, to restrict Black's counterplay.",
+        "White: Hold up ...b5 with a4, or allow it and answer with a3, so that the c3-knight stays in place to support e4 and restrain Black's centre.",
         "Black: Prepare and execute the central ...d5 pawn break to challenge White's space advantage and liberate the position.",
         "Black: Create queenside counterplay with the ...b5-b4 pawn advance, targeting the c3 knight and creating weaknesses in White's camp."
       ],
@@ -137862,7 +137862,7 @@
       "chronos": "Sicilian: Scheveningen, classical main line"
     },
     "analysis_json": {
-      "description": "The Classical Scheveningen is a strategically profound and complex system where both sides engage in a deep, long-term battle. White's setup with Qe1 prepares a powerful kingside attack, often involving a pawn storm, while Black maintains a flexible and resilient pawn structure, seeking counterplay in the center or on the queenside. This opening is ideal for well-rounded, patient players who thrive in intricate middlegames and appreciate the subtle interplay between attack and defense.",
+      "description": "This is a main line of the Classical Scheveningen, where both sides develop fully before the fighting starts. White's queen has left d1 for e1 so that it can go to g3 and join the attack on the king. Black has castled behind a compact row of pawns and placed the queen on c7, where it supports the d6-pawn and is ready to use the half-open c-file. White will usually make a safe move such as Kh1 or a3 before pushing on. Black uses that time to advance the b-pawn and get the light-squared bishop to b7.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -137906,9 +137906,9 @@
       ],
       "common_plans": [
         "White: Prepare and launch a kingside attack with moves like g4, Qg3, and the f4-f5 pawn push, aiming to open lines against the Black king.",
-        "Black: Create counterplay against White's center, typically with the ...d6-d5 pawn break, or expand on the queenside with ...b5-b4 to undermine White's knight on c3.",
-        "Both sides maneuver pieces to improve their positions, with White often trying to restrain Black's counterplay before committing to the attack.",
-        "Black carefully defends the kingside while developing queenside initiatives, aiming to exploit any overextension by White."
+        "Black: Create counterplay against White's centre, typically with the ...d6-d5 pawn break, or expand on the queenside with ...b5-b4 to undermine White's knight on c3.",
+        "White: Prepare the attack with Kh1, which steps off the g1-a7 diagonal, and a3, which stops ...b5-b4 from chasing the c3-knight.",
+        "Black: Trade with ...Nxd4 and follow with ...b5 and ...Bb7, so that the bishop attacks e4 and ties White's pieces to its defence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:51:10.068Z"

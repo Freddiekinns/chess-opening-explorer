@@ -60874,5 +60874,65 @@
     "verdict": "fixed",
     "contentHash": "7c43010377638035",
     "notes": "The whole page treated the position as balanced, but 6.c5 traps the bishop on b6 and wins a piece. Rewritten."
+  },
+  "r1bq1rk1/pp1p1ppp/2n1pn2/2p5/2PP4/P1PBPN2/5PPP/R1BQK2R b KQ - 3 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b2892843f7a61151",
+    "notes": "Plan 1 made d5 the central push instead of e4; plan 4's queenside 'minority attack' doesn't exist here; plan 3's knight route had no purpose."
+  },
+  "r1b2rk1/1pq1bppp/p1nppn2/8/3NPP2/2N1B3/PPP1B1PP/R3QRK1 w - - 2 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9d68cefa42ba7fe1",
+    "notes": "Overview called White's f4 and Qe1 set-up the Keres Attack, which is 6.g4; plan 2 was generic."
+  },
+  "r1b2rk1/1pq1bppp/p1nppn2/8/3NPP2/2N1B3/PPP1B1PP/R3QRK1 w - - 5 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f16b5b347cf57a9d",
+    "notes": "Overview was brochure copy; plans 3 and 4 were unassigned or generic."
+  },
+  "rnbqkb1r/5ppp/p3pn2/1pp5/3P4/1B2PN2/PP2QPPP/RNB2RK1 b kq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b09722303e8775ec",
+    "notes": "Plan 1 gave Black an isolated pawn on d5; in this structure any isolated d-pawn is White's on d4. Overview said Qe2 connects the rooks, but three minor pieces are still at home."
+  },
+  "rn1qk2r/pbp1bppp/1p2p3/8/3PP3/P1P2N2/2Q2PPP/R1B1KB1R b KQkq - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1cd4b4236aea40ed",
+    "notes": "Overview gave White doubled c-pawns, but there is only one; plan 1 wanted f4 with a knight on f3 and plan 4 sent a knight to e6, where a pawn stands."
+  },
+  "r1bqr1k1/pp1n1pbp/2pp1np1/8/2PpP3/2N1BNPP/PP3PB1/R2Q1RK1 w - - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0bf5611f55344543",
+    "notes": "Plan 1 had Black recapturing on d4, where Black has just captured; the overview spoke of a d4-pawn as a target. White recaptures with Nxd4."
+  },
+  "r1bq1rk1/pp2ppbp/n2p1np1/2pP4/4PP2/2NB1N2/PPP3PP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "2ff0424c1e1edb0b",
+    "notes": "Overview was brochure copy; plan 3 was generic and missed the e5 and f5 breaks. Prefixes tidied."
+  },
+  "r1bqkb1r/pp1n1ppp/2p1pn2/3pN3/2PP4/2N1P3/PP3PPP/R1BQKB1R b KQkq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "edbbfa983854acb1",
+    "notes": "Overview was brochure copy; plans 3 and 4 repeated the first two in general terms."
+  },
+  "rnbq1rk1/ppp1ppbp/1n4p1/8/3PP3/6P1/PP2NPBP/RNBQK2R w KQ - 3 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6725da55cb6e8321",
+    "notes": "Overview and both plans were general; the usual d5 advance and Black's ways to challenge it weren't named."
+  },
+  "r1bq1rk1/p2nbppp/1pp1pn2/3p4/2PP4/1P3NP1/P1QNPPBP/R1B2RK1 b - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8308a2a7558709e4",
+    "notes": "Overview was brochure copy; plan 3 was vague and plan 4's ...Nf8 doesn't challenge the g2-bishop."
   }
 }

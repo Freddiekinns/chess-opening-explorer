@@ -48333,7 +48333,7 @@
     "name": "QGA: Classical, 7.Qe2 b5 8.Bb3",
     "scid": "D28h",
     "analysis_json": {
-      "description": "The Classical QGA with 8.Bb3 represents a sophisticated and strategically rich battleground. White develops harmoniously, placing the queen on e2 to support the center and connect the rooks, while the bishop on b3 exerts long-term pressure. Black counters by expanding on the queenside, aiming to utilize their pawn majority and challenge White's central grip. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn structures, and fighting for the initiative in a complex middlegame.",
+      "description": "In the Classical Queen's Gambit Accepted, Black gives back the extra pawn and uses the time to gain space on the queenside. The pawns on a6 and b5 have pushed White's bishop back to b3, and Black's own bishop now has a good square on b7. White's queen on e2 supports the e-pawn, which wants to go to e4 and open the centre while Black's king is still on e8. White has slightly quicker development, and Black has active queenside pawns, so the timing of the central pawn moves matters a lot.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -48372,9 +48372,9 @@
         "Prophylaxis and Maneuvering"
       ],
       "common_plans": [
-        "White: Prepare the e3-e4 pawn break to seize central space. If Black gets an Isolated Queen's Pawn (IQP) on d5, White will blockade and attack it.",
-        "Black: Complete development with ...Bb7 and ...Nbd7, then challenge the center with ...cxd4. Utilize the queenside pawn majority for a long-term advantage.",
-        "Both: Fight for control of the d-file and c-file, which often become open and are key to controlling the position."
+        "White: Play Rd1 and push e4, aiming to open the centre before Black has castled. The d1-rook also makes d5 a threat.",
+        "Black: Develop with ...Bb7, ...Nbd7 and ...Be7. If White plays e4, the ...c4 push gains space and drives the b3-bishop back.",
+        "White: Attack the queenside pawns with a4. If Black pushes past with ...b4, a knight can come via d2 to c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:51:21.152Z"
@@ -80836,7 +80836,7 @@
       "icsbot": "Rubinstein; anti-Meran "
     },
     "analysis_json": {
-      "description": "The Rubinstein System is an ambitious and direct attempt by White to seize the initiative in the Semi-Slav. By immediately planting a knight on the e5-outpost, White challenges Black's setup, leading to sharp, concrete positions where control of the center is paramount. This opening suits players who enjoy forcing the action and creating immediate problems for their opponent, often leading to a complex tactical and strategic battle.",
+      "description": "The Rubinstein System is a direct try against the Semi-Slav. White jumps into e5 with the knight before finishing development, putting a strong piece in the middle and making room for the f-pawn to support it. Black can simply take the knight. White recaptures with the d-pawn, which gains space and pushes the knight away from f6, but that pawn then needs looking after. The line avoids a lot of Semi-Slav theory. Black should be fine with accurate play, though White often gets easy attacking chances.",
       "style_tags": [
         "Aggressive",
         "System-based",
@@ -80878,9 +80878,9 @@
       ],
       "common_plans": [
         "White: Support the e5-knight with f4, develop pieces to attack the kingside, and restrict Black's development.",
-        "Black: Exchange the e5-knight (e.g., ...Nxe5 dxe5 Nd7), challenge White's center with ...c5, and develop queenside counterplay.",
-        "White: Create a kingside attack, often involving a pawn storm with f4-f5.",
-        "Black: Complete development, neutralize White's central pressure, and transition into a favorable endgame if the attack is repelled."
+        "Black: Exchange the e5-knight (e.g., ...Nxe5 dxe5 Nd7), challenge White's centre with ...c5, and develop queenside counterplay.",
+        "White: After ...Nxe5 dxe5, the e5-pawn drives away the knight that protects Black's king, so a bishop on d3 and the queen can aim at h7.",
+        "Black: Once White has a pawn on e5, castle and hit it with ...f6 to open the f-file and loosen White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:38:02.848Z"
@@ -107628,7 +107628,7 @@
     "name": "Neo-Gruenfeld, 5.cxd5 Nxd5 6.e4 Nb6 7.Ne2 O-O",
     "scid": "D72",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 7...O-O leads to a rich, strategic battle where White establishes a powerful pawn center in exchange for Black's dynamic counter-attacking chances. Black's strategy revolves around undermining White's central control, primarily through the fianchettoed bishop on g7 and the ...c5 pawn break. This opening is perfect for sophisticated players who enjoy complex, dynamic positions and understand the long-term struggle between a space advantage and flank pressure.",
+      "description": "In this Neo-Grünfeld, White builds a broad centre with pawns on d4 and e4, and Black sets out to knock it down. The knight on e2 supports the d4-pawn and leaves the f-pawn free to advance later. Black has castled and will now attack d4 with the bishop on g7 and with help from ...Nc6, ...c5 or ...e5. White often answers by pushing the pawn to d5. That gains space, but it also opens the long diagonal for Black's bishop, so White has to back the pawns up with pieces.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -107668,8 +107668,8 @@
         "The Power of the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 center, complete development with O-O and Be3, and use the space advantage to launch a kingside attack or control the position.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center, develop pieces to pressure the d4-pawn, and utilize the g7-bishop on the long diagonal."
+        "White: Castle, develop with Nbc3 and meet the attack on d4 with d5, gaining space and restricting Black's queenside pieces.",
+        "Black: Attack the d4-pawn with ...Nc6, ...c5 or ...e5. If White pushes it forward, challenge it again with ...c6 or ...e6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:00:34.606Z"

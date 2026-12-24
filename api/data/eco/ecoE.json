@@ -33358,7 +33358,7 @@
       "icsbot": "Romanishin Variation, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The Romanishin Variation is a sophisticated and flexible response to the Nimzo-Indian, where White's fianchetto setup (g3, Bg2) meets Black's direct central challenge with ...c5. This leads to a highly strategic game centered on the control of the d5-square and the transformation of the central pawn structure. It is ideal for patient, strategic players who excel at maneuvering, understanding subtle positional nuances, and long-term planning.",
+      "description": "In the Romanishin Variation, White meets the Nimzo-Indian the way a Catalan player would, with a bishop on g2. From there it looks across the board towards b7. Black has the bishop pinning the knight on c3 and has already hit the centre with ...c5. The usual follow-up is to trade on d4 and push the d-pawn to d5, so things open up quickly. White may end up with doubled c-pawns, but the bishop on g2 can be very strong once the centre is clear.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -33399,10 +33399,10 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White: Complete development, control the long diagonal with Bg2, restrain Black's central ambitions, and often play for a small but lasting space or structural advantage.",
-        "Black: Challenge White's center with ...cxd4, opening the c-file and creating dynamic pawn structures (e.g., an IQP for White). Develop pieces to pressure the center and queenside, aiming to neutralize the fianchettoed bishop.",
-        "Both sides: Maneuver pieces to fight for control of the key d5-square, which often dictates the flow of the entire game.",
-        "Transposition: Be prepared for transpositions into Catalan or English Opening structures depending on the move order."
+        "White: Castle, retake on d4 with the knight if Black trades there, and use the open long diagonal to press on b7 with the g2-bishop.",
+        "Black: Take on d4 and follow with ...d5, opening the centre before White has castled.",
+        "White: Trade pawns when Black pushes ...d5, so that the g2-bishop bears down on whatever piece recaptures.",
+        "Black: Increase the pressure on the c3-knight with ...Ne4 or ...Qa5, and take it when that leaves White with weak doubled c-pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:17:43.428Z"
@@ -82050,7 +82050,7 @@
     "name": "King's Indian: Saemisch, 5...O-O 6.Be3 c5 7.Nge2 Nc6 8.d5",
     "scid": "E81p",
     "analysis_json": {
-      "description": "This variation of the Saemisch King's Indian leads to a sharp, strategically complex battle defined by White's massive pawn center. White aims to use their space advantage to launch a decisive kingside attack, while Black seeks to undermine the center and create a powerful queenside counterattack. The game becomes a tense, double-edged struggle, ideal for aggressive and tactical players who thrive in complex positions where long-term strategy and precise calculation are paramount.",
+      "description": "The Sämisch gives White a big centre, and here it has just grown bigger. The pawn on d5 attacks the knight on c6, which usually hops to e5. It looks proud there, but White hopes to chase it away later with the f-pawn. White has a small problem too: the knight on e2 blocks the bishop on f1 and has to move again. Black uses that time to start trouble on the wings, often with a pawn sacrifice on b5. White has more space, and Black has plenty to do.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -82091,10 +82091,10 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "White: Consolidate the center with Qd2, castle queenside, and launch a kingside pawn storm with h4-g4-g5.",
-        "Black: Create queenside counterplay with the ...a6 and ...b5 pawn break, aiming to open the b-file against White's king.",
-        "White: Restrain Black's queenside expansion and use the space advantage to improve piece coordination for the kingside assault.",
-        "Black: After 8...Ne5, reroute the knight from c6 (e.g., to e7) to support the queenside or prepare a central break with ...f5."
+        "White: Play Ng3 to let the f1-bishop out, then Be2 and f4 to chase the black knight from e5.",
+        "Black: Prepare ...b5 with ...a6 to open the b-file, where a rook can work together with the g7-bishop.",
+        "White: Once Ng3 and Be2 are in and the c4-pawn is protected, line up Qd2 and Bh6 to trade the g7-bishop, the best defender of Black's king.",
+        "Black: Put the knight on e5, where it attacks the c4-pawn, and use ...h5 and ...h4 to chase White's other knight when it steps forward."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:07:28.909Z"

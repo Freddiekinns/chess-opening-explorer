@@ -40760,7 +40760,7 @@
     "name": "Caro-Kann: Advance, 4.Nf3 e6 5.Be2 c5 6.O-O",
     "scid": "B12t",
     "analysis_json": {
-      "description": "This modern and flexible line of the Caro-Kann Advance sees Black immediately challenging White's central control with ...c5. The subtle knight move 6...Ne7 prepares to support the center and reroute the knight to more active squares, avoiding common pitfalls. The resulting positions are strategically complex, revolving around the central pawn tension and piece maneuvering, making it ideal for sophisticated players who enjoy a nuanced, long-term battle.",
+      "description": "Black has spent two moves getting the c-pawn to c5, but thinks it's worth it. The light-squared bishop is already outside the pawn chain on f5, which French Defence players can only dream of, and White's pawn on d4 is now under fire. The knight on e7 is only passing through. It can go to c6 next and let the other bishop out. White is a little ahead in development and has castled, so opening the game early is the most testing approach.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -40800,8 +40800,8 @@
         "Knight Maneuvering"
       ],
       "common_plans": [
-        "Black: Undermine d4 with ...cxd4 and ...Nc6, reroute the knight to f5, and complete development before creating queenside counterplay.",
-        "White: Solidify the center with c3, capture on c5 to open lines and create a queenside majority, or develop pieces harmoniously to prepare a kingside initiative."
+        "Black: Play ...Nec6 to press on d4 and free the f8-bishop, then ...Nd7 to attack the pawn on e5.",
+        "White: Open the game with c4 or dxc5 while Black's king is still in the centre, or hold the d4-pawn with c3 and play more slowly."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:15:44.397Z"
@@ -98883,7 +98883,7 @@
     "name": "Sicilian: Taimanov, 6.Be2 a6 7.O-O Nf6 8.Kh1",
     "scid": "B47w",
     "analysis_json": {
-      "description": "The Taimanov Sicilian with 8. Kh1 is a sophisticated and strategically rich system where both sides engage in a complex maneuvering game. White's prophylactic king move prepares for a central expansion with f2-f4, aiming to seize the initiative and launch a kingside attack. This opening is perfect for versatile players who enjoy blending positional understanding with sharp tactical possibilities, as the game can transition from quiet maneuvering to a decisive clash at any moment.",
+      "description": "White has castled and now tucks the king into the corner before starting anything on the kingside. The reason is the diagonal from c5 to g1. If the knights are traded on d4 and White's f-pawn moves, a black bishop on c5 would be pointing straight at a king on g1. With that settled, White is ready to push f4 and take space on the kingside. Black's Taimanov set-up is flexible, and the king can wait in the centre for a move or two. Black's play comes on the queenside, with a pawn on b5 and a bishop on b7.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98927,8 +98927,8 @@
       "common_plans": [
         "White: Prepare and execute the f2-f4-f5 pawn advance to create a kingside attack and challenge Black's central control.",
         "Black: Create queenside counterplay with the ...b7-b5 pawn break, often targeting the e4 pawn.",
-        "Black: Prepare the central ...d6-d5 pawn break to equalize and challenge White's space advantage.",
-        "White: Restrain Black's queenside play and build up pressure on the e6 pawn and d5 square."
+        "Black: Trade knights on d4, then play ...Bc5 to attack the queen that has recaptured there and develop with gain of time.",
+        "White: After the knights come off and ...Bc5 hits the queen, drop it back to d3, then play f4 and Bf3 to hold the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:51:11.807Z"
@@ -137624,7 +137624,7 @@
     "name": "Sicilian: Scheveningen, Classical, Main Line, 9...Nc6 10.Kh1",
     "scid": "B85",
     "analysis_json": {
-      "description": "The Classical Scheveningen is a cornerstone of Sicilian theory, leading to a rich and complex strategic battle. White's plan often revolves around a kingside attack, spearheaded by the f4-f5 pawn push, while Black maintains a solid, flexible pawn structure, preparing to counterattack on the queenside or in the center. This opening is perfect for sophisticated players who thrive in double-edged positions that demand a deep understanding of both long-term strategy and sharp tactical calculation.",
+      "description": "Black's pawns on d6 and e6 are the trademark of the Scheveningen. They don't reach far, but they guard the central squares and are hard to attack. White has more room and builds up on the kingside with the f-pawn and the queen. The king has stepped to h1, away from checks on the diagonal from a7 to g1. Black answers on the queenside with ...b5 and looks for a chance to break in the centre. World champions have played both sides of this position.",
       "style_tags": [
         "Strategic",
         "Tactical",
@@ -137667,9 +137667,9 @@
       ],
       "common_plans": [
         "White: Build up a kingside attack, often initiated by the f4-f5 pawn push, sometimes supported by g2-g4.",
-        "Black: Launch a queenside counterattack with ...b5-b4 to undermine White's center and create weaknesses.",
+        "Black: Launch a queenside counterattack with ...b5-b4 to undermine White's centre and create weaknesses.",
         "Black: Control the d5 square and, if possible, execute the liberating ...d5 pawn break.",
-        "White: Use prophylaxis (like 10.Kh1) to improve king safety and prepare for long-term attacking plans."
+        "White: Swing the queen to g3 by way of e1, where it points at g7 and supports an e5 push."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:49:40.491Z"

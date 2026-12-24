@@ -49113,7 +49113,7 @@
       "icsbot": "Accelerated Fianchetto, QGA "
     },
     "analysis_json": {
-      "description": "The Alekhine System is a dynamic and ambitious way for Black to handle the Queen's Gambit Accepted. By expanding on the queenside with ...a6 and ...b5, Black challenges White's central control and creates space for their pieces, aiming for active counterplay. This leads to a strategically rich and double-edged game, appealing to players who enjoy fighting for the initiative and navigating complex pawn structures.",
+      "description": "Black has let White have the centre and is gaining time on the queenside instead. The pawn on b5 attacks the bishop on c4, which has to retreat, and then Black's own bishop goes to b7 with a fine view of the centre. White's queen on e2 clears d1 for a rook. From there it supports the central pawns, and White hopes to break through with e4 or d5 before Black has castled. Black's queenside pawns are useful, but a push with a4 can loosen them.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -49153,8 +49153,8 @@
         "Hanging Pawns"
       ],
       "common_plans": [
-        "White: Attack the center with moves like a4 (to restrain ...b4) and d5. Prepare a kingside attack if the center becomes locked. Exploit potential weaknesses on the queenside.",
-        "Black: Complete development with ...Bb7, putting pressure on e4 and d4. Use the queenside pawn majority to create threats. Challenge White's center with ...cxd4 at an opportune moment."
+        "White: Retreat the bishop to b3 or d3, play Rd1 and aim for e4. Use a4 to provoke ...b4, which leaves the c4-square free for a knight.",
+        "Black: Develop with ...Bb7 and ...Nbd7 to watch the e4-square, then trade on d4 to give White an isolated pawn, or push the c-pawn on to gain space once White's bishop has moved."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:55:23.275Z"
@@ -97658,7 +97658,7 @@
     "name": "QGD: Tartakower, 8.Qc2",
     "scid": "D58c",
     "analysis_json": {
-      "description": "The Tartakower Defense is a highly respected and flexible system against the Queen's Gambit Declined, where Black's plan to fianchetto the c8-bishop to b7 aims to solve the age-old problem of the 'bad bishop'. White's 8.Qc2 is a solid and popular response that maintains central tension, prepares to control the e4-square, and keeps options open for various middlegame plans. This opening leads to a strategically rich and complex game, ideal for patient players who enjoy maneuvering and understanding subtle positional nuances.",
+      "description": "The Tartakower solves an old problem in the Queen's Gambit Declined, the bishop on c8 that never gets out. Black plays ...b6 and gives it a home on b7. With 8.Qc2 White supports a later e4 and makes room for a rook on d1. White can also swap on f6 and d5, so that a black pawn on d5 blocks the new bishop's view. Black is fine if the ...c5 push comes in time. The game is level and rewards good timing.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97700,8 +97700,8 @@
       ],
       "common_plans": [
         "White: Prepare and execute the e3-e4 pawn break to seize central space, often after playing Rd1. Control the c-file after an eventual pawn exchange.",
-        "Black: Complete development with ...Bb7, challenge White's center with the ...c5 pawn break, and create queenside counterplay, often by targeting the d4-pawn or initiating a minority attack.",
-        "White: Maintain the central tension and slowly improve the position, potentially rerouting the knight from f3 to e5 via d3.",
+        "Black: Develop with ...Bb7 and ...Nd7, then play ...c5 to challenge the d4-pawn.",
+        "White: Trade with Bxf6 and cxd5 so that a black pawn on d5 shuts in the b7-bishop, then develop with Rd1 and Bd3.",
         "Black: Exchange on c4 (...dxc4) followed by ...a6 and ...b5 to expand on the queenside and challenge White's structure."
       ],
       "version": "1.0",

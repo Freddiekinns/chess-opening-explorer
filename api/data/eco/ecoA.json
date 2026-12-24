@@ -20327,7 +20327,7 @@
     "moves": "1. Nf3 Nh6 2. d4 g6",
     "name": "Zukertort Defense: Kingside Variation",
     "analysis_json": {
-      "description": "The Zukertort Defense: Kingside Variation is a rare and provocative hypermodern system where Black immediately places the knight on the awkward h6-square. By ceding the center, Black aims to fianchetto the king's bishop and challenge White's structure from the flank, hoping to lure the opponent into unfamiliar territory. This opening is best suited for creative and unconventional players who thrive in unbalanced positions and are willing to accept a slight positional disadvantage in exchange for surprising their opponent.",
+      "description": "Here the knight goes to h6 on the very first move, and that's an odd place for it. It controls less of the centre than it would on f6 and can be hit by White's bishop from c1. Black's idea is to put a bishop on g7, castle and strike at the centre later. White can simply take the space on offer with pawns on d4 and e4. Black is worse from the start, though nothing is lost yet and few opponents will have met it.",
       "style_tags": [
         "Unconventional",
         "Hypermodern",
@@ -20367,10 +20367,10 @@
         "Provocation"
       ],
       "common_plans": [
-        "White: Consolidate the central space advantage with moves like c4 and e4, creating a 'big center'.",
-        "Black: Complete the kingside fianchetto (...Bg7), castle, and prepare to undermine White's center with pawn breaks like ...d5 or ...e5.",
-        "White: Challenge the fianchetto with an h4-h5 pawn push to attack the g6-pawn and h6-knight.",
-        "Black: Reposition the h6-knight to a more active square, typically f7, to support the center and prepare for future action."
+        "White: Consolidate the central space advantage with moves like c4 and e4, creating a 'big centre'.",
+        "Black: Complete the kingside fianchetto (...Bg7), castle, and prepare to undermine White's centre with pawn breaks like ...d5 or ...e5.",
+        "White: Push h4 and h5 to attack the g6-pawn and open the h-file against Black's kingside.",
+        "Black: Give the knight a future. After ...f6 or ...f5 it can go back to f7, where it supports a pawn on e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:09:59.795Z"
@@ -20384,7 +20384,7 @@
     "moves": "1. d4 g6 2. Nf3 Nh6",
     "name": "Zukertort Defense: Kingside Variation",
     "analysis_json": {
-      "description": "The Zukertort Defense with 2...Nh6 is a rare and provocative system that sidesteps mainstream theory from the very beginning. Black's plan is highly flexible, often involving moving the knight to f7 to support the kingside and prepare a challenge to White's central control, sometimes with an early ...f5. This opening is best suited for creative and strategic players who enjoy navigating unusual positions and are comfortable with a temporary space disadvantage in exchange for long-term counter-attacking chances.",
+      "description": "Black starts with ...g6 like a Modern Defence, then develops the knight to h6 instead of f6. The point is to keep the f-pawn free, so that ...f5 can challenge White's centre later. The cost is a knight on the edge that a bishop on f4 or e3 can bother, especially with a queen behind it on d2. White has a free hand in the middle and a clear advantage. It's a playable oddity if Black knows what the knight is for.",
       "style_tags": [
         "Hypermodern",
         "Provocative",
@@ -20424,10 +20424,10 @@
         "Flexible pawn structures"
       ],
       "common_plans": [
-        "Black: Complete the kingside fianchetto with ...Bg7, maneuver the knight from h6 to f7, and prepare a central break with ...c5 or ...e5.",
-        "White: Establish a strong pawn center with c4 and e4, develop pieces rapidly, and exploit the space advantage.",
-        "Black: Create counterplay on the kingside with a timely ...f5 push to undermine White's central control.",
-        "White: Control the key d5 and e5 squares to restrict Black's pieces and consolidate the central space advantage."
+        "Black: Play ...Bg7, ...d6 and castle, then move the f-pawn so that the h6-knight can return through f7.",
+        "White: Establish a strong pawn centre with c4 and e4, develop pieces rapidly, and exploit the space advantage.",
+        "Black: Use ...f5 to challenge the e4-pawn if White builds a broad centre.",
+        "White: Line up Bf4 and Qd2 against the h6-knight, which also makes it awkward for Black to castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:10:27.309Z"
@@ -121185,7 +121185,7 @@
     "name": "Benoni: 6.Nf3 g6 7.Bf4 Bg7 8.Qa4+",
     "scid": "A61",
     "analysis_json": {
-      "description": "This variation of the Modern Benoni is a sharp and challenging line where White immediately disrupts Black's development with the 8.Qa4+ check. The resulting positions are highly dynamic and complex, revolving around White's central space advantage versus Black's queenside counterplay. This opening is perfect for aggressive, tactical players who enjoy fighting for the initiative and navigating asymmetrical structures right from the start.",
+      "description": "White has the usual Benoni advantage of a strong pawn on d5, and starts with a check to make Black's development awkward. The most natural answer is to block with the bishop on d7. That bishop would often rather stay at home, because the pawn on b7 now has no protector and White's queen can turn towards it. The bishop on f4 also presses on the d6-pawn. Black still gets the normal Benoni counterplay on the queenside, with a small edge for White.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -121226,8 +121226,8 @@
         "Queenside Minority Attack"
       ],
       "common_plans": [
-        "White: Use the queen to disrupt Black's queenside, control the e4-square to prepare a central pawn push, and maintain pressure on the weak d6-pawn.",
-        "Black: Neutralize the queen check (typically with ...Bd7), execute the ...a6 and ...b5 pawn break to generate queenside counterplay, and utilize the fianchettoed bishop on the long diagonal."
+        "White: After ...Bd7, play Qb3 to attack the b7-pawn while the f4-bishop keeps watch on d6. Then build up with e4.",
+        "Black: Block with ...Bd7 and, when the queen turns to b7, guard it with ...Qc7. Then castle and prepare ...a6 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:46:45.095Z"

@@ -51783,7 +51783,7 @@
       "icsbot": "Capablanca Variation, QGD "
     },
     "analysis_json": {
-      "description": "The Capablanca Variation is a highly respected and solid system for Black in the Queen's Gambit Declined. Black's setup aims to neutralize White's pressure through simplification, centered around the 'freeing maneuver' of ...dxc4 followed by ...b5 and ...Bb7 to solve the classic problem of the light-squared bishop. This opening leads to a strategic, maneuvering game, ideal for patient players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "White avoids one of Black's favourite ideas here. With a knight on c3, Black could pin it by putting the queen on a5, which is the Cambridge Springs. By developing the knight to d2, White makes that pointless and keeps everything well protected. The knight is less active there, though, and puts less pressure on d5. Black has an easy, solid game and can look for a way to free the bishop on c8. White has only a slight pull.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -51824,8 +51824,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black's Plan: Execute the freeing maneuver with ...dxc4, ...b5, and ...Bb7 to activate the c8-bishop and create queenside counterplay. Seek favorable exchanges to ease White's pressure and equalize.",
-        "White's Plan: Maintain a space advantage and central control. Develop pieces to active squares (Bd3, Rc1) and prepare to challenge Black's queenside or break in the center. Exploit any weaknesses created by Black's expansion."
+        "Black: Play ...Be7 and castle, then break with ...c5. Another way to free the c8-bishop is ...dxc4 followed by ...b5 and ...Bb7.",
+        "White: Put the rook on c1 and the bishop on d3, castle, and prepare e4, which the d2-knight supports."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:09:28.483Z"
@@ -52925,7 +52925,7 @@
     "moves": "1. d4 Nf6 2. Nf3 e6 3. c4 d5 4. Bg5 c6 5. Nbd2 Nbd7 6. e3",
     "name": "Queen's Gambit Declined: Capablanca Variation",
     "analysis_json": {
-      "description": "The Capablanca Variation is a highly solid and strategic system within the Queen's Gambit Declined framework, often transposing from Semi-Slav move orders. Black creates a resilient pawn triangle and prepares to solve the classic problem of the light-squared bishop by capturing on c4 and expanding on the queenside with ...b5. This opening is perfect for patient, positional players who appreciate subtle maneuvering, long-term planning, and grinding out small advantages in a structurally sound position.",
+      "description": "This is a quiet corner of the Queen's Gambit Declined. Black has built a small wall of pawns on c6, d5 and e6, and White has put a knight on d2, where it is well protected and a pin does little harm. The one piece with a problem is Black's bishop on c8, which sits behind its own pawns. Most of Black's plans are about giving it some air. White is slightly more comfortable and can choose the moment to open the centre, but Black is very hard to break down.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -52967,10 +52967,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black's main plan is to play ...dxc4 at an opportune moment, followed by ...b5 to develop the light-squared bishop to b7 and challenge for queenside space.",
-        "White aims to maintain central control, often with moves like Rc1 and Bd3, and either prevent Black's ...b5 break or prove it is premature.",
-        "Both sides maneuver carefully, trying to provoke weaknesses and control key squares like e4 and c5.",
-        "The game often transitions into a complex middlegame where understanding pawn breaks and piece coordination is paramount."
+        "Black: Play ...dxc4 at an opportune moment, followed by ...b5 to develop the light-squared bishop to b7 and challenge for queenside space.",
+        "White: Play Rc1 so that opening the c-file helps White, and develop with Bd3 or Be2 before castling.",
+        "Black: Put the bishop on d6 instead of e7 and aim for ...e5, which frees the game in one go.",
+        "White: Answer ...h6 with Bh4 to keep the pin on the f6-knight, then prepare e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:15:41.430Z"
@@ -119858,7 +119858,7 @@
       "ct": "Gruenfeld Defense, Exchange Variation"
     },
     "analysis_json": {
-      "description": "This is a razor-sharp and highly theoretical line where Black immediately challenges White's central dominance by capturing the c3-pawn. The resulting positions are incredibly dynamic and unbalanced, pitting White's massive pawn center and space advantage against Black's active pieces and counter-attacking chances. This opening is for fearless, tactical players who are well-prepared and excel at navigating complex, concrete variations where the initiative is paramount.",
+      "description": "In this line of the Exchange Grünfeld, Black's bishop leaves g7 to grab the pawn on c3 with check. It's a real pawn, but it comes at a price. That bishop is the main defender of Black's king, and White will block the check by offering to trade it. Once it's gone, the dark squares around the king are bare, and White's centre pawns are ready to roll. White has good value for the pawn. Black needs to break up the centre before an attack arrives.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -119904,10 +119904,10 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "White: Consolidate the powerful pawn center, complete development (e.g., Bd2, O-O), and use the space advantage to launch a decisive attack, often on the kingside.",
-        "Black: Undermine White's center (e.g., with ...e6), generate counterplay against the d5-pawn, and use active pieces to prevent White from consolidating their advantage.",
-        "White: Exploit Black's slightly exposed king and potential developmental lag to create immediate threats.",
-        "Black: Trade pieces to relieve pressure and transition into an endgame where White's central pawns might become weaknesses."
+        "White: Block with Bd2. If the bishops come off there, recapture with the queen, which can then head for the dark squares around Black's king.",
+        "Black: Trade bishops when White blocks the check, then move the attacked c6-knight and hit White's centre with ...e6.",
+        "White: Advance the h-pawn to open the h-file while the dark squares around Black's king are undefended.",
+        "Black: Swap queens if possible. Without them White's attack fades, and Black's extra queenside pawn starts to count."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:04:50.852Z"

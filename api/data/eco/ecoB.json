@@ -67924,7 +67924,7 @@
     "name": "Sicilian: Closed, 6.f4 Rb8",
     "scid": "B25f",
     "analysis_json": {
-      "description": "The Closed Sicilian with 6.f4 signals White's aggressive intent for a kingside attack, often resembling a King's Indian Attack setup. Black's characteristic 6...Rb8 is a flexible and crucial response, preparing a queenside counter-attack with ...b5 to challenge White's ambitions. This opening leads to a tense, strategic battle where both sides fight on opposite wings, making it ideal for players who enjoy long-term planning and executing well-timed flank assaults.",
+      "description": "The Closed Sicilian avoids the heavily studied open lines and gives each side a clear plan. White keeps the centre shut with d3 and uses the f-pawn to build an attack on the kingside. Black's 6...Rb8 prepares play on the other wing: the rook supports ...b5, and the pawn will run on to b4 to push White's knight off c3. Neither side has much reason to open the centre early, so the question is usually whose attack gets going first.",
       "style_tags": [
         "Strategic",
         "Aggressive",
@@ -67968,8 +67968,8 @@
       "common_plans": [
         "White: Initiate a kingside attack with Nf3, O-O, and a pawn storm using g4-g5, aiming to open lines against the Black king.",
         "Black: Create queenside counterplay with the ...b5-b4 pawn push, undermining White's central control and creating threats.",
-        "White: Control the center and restrict Black's counterplay before launching the main attack.",
-        "Black: Use the powerful g7-bishop to control key diagonals and pressure White's center and queenside."
+        "White: Play a3 or a4 to slow down the b-pawn, and be ready to move the c3-knight to e2, from where it can join the kingside.",
+        "Black: Develop with ...e6 and ...Nge7, which keeps the g7-bishop's diagonal open to c3 and b2 as the b-pawn advances."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T05:45:07.444Z"
@@ -129688,7 +129688,7 @@
     "name": "Sicilian: Dragon, Yugoslav, Main Line, 12.h4 h5 13.Kb1",
     "scid": "B78k",
     "analysis_json": {
-      "description": "The Yugoslav Attack against the Dragon is the epitome of sharp, double-edged chess, leading to a ferocious race to checkmate on opposite sides of the board. The specific line with 12...h5 and 13.Kb1 introduces a critical strategic nuance: Black halts White's immediate pawn storm, forcing White to adopt a more refined attacking plan. This opening is perfect for deeply prepared, aggressive players who thrive on tactical complexity and are not afraid to live on the razor's edge.",
+      "description": "Few openings are as direct as this one: the players castle on opposite sides and attack each other's king. Black's 12...h5, known as the Soltis Variation, blocks White's h-pawn and slows the attack down. White replies with the quiet 13.Kb1, which takes the king off the c-file and protects a2 before the fighting starts. White still wants to open the kingside, usually with g4, while Black has the c-file to work with. One slow move can be costly here, so both sides need to know their theory.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -129732,10 +129732,10 @@
         "Pawn breaks (g4-g5)"
       ],
       "common_plans": [
-        "White: Prepare the g2-g4 pawn push to open the h-file, often after Bg5. Maneuver pieces for a decisive kingside assault, sometimes involving sacrifices on e6 or h7.",
-        "Black: Execute a queenside counterattack using the semi-open c-file. The thematic exchange sacrifice ...Rxc3 followed by ...Nxe4 is a primary goal to expose the white king.",
-        "White: Use the prophylactic Kb1 to prepare for Black's queenside pressure and regroup for a more calculated attack, rather than a brute-force pawn storm.",
-        "Black: Reposition the knight from e5 to c4 to intensify pressure on the queenside and control key squares."
+        "White: Prepare g4 to break open the kingside that ...h5 has blocked, giving up a pawn if needed so that the h-pawn can push on to h5.",
+        "Black: Press down the c-file, and look for a chance to give up a rook for the knight on c3 to break up the pawns in front of White's king.",
+        "White: Once the d4-knight has stepped back to e2, out of reach of a rook on c4, offer a trade of dark-squared bishops with Bh6 to weaken the cover around Black's king.",
+        "Black: Jump to c4 with the e5-knight, attacking the queen on d2, so that White usually has to give up the light-squared bishop for it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:09:34.027Z"

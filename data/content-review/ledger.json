@@ -60154,5 +60154,65 @@
     "verdict": "fixed",
     "contentHash": "0d2475d592a358e7",
     "notes": "Plan 2's c4 runs into ...dxc3 en passant and gives Black the pawn; the text didn't say Black is a pawn up. Plans lacked prefixes."
+  },
+  "r1bq1rk1/1p1n1pbp/2pp1np1/p3p3/2PPP3/2N2NPP/PP3PB1/R1BQ1RK1 w - - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e37f06a2cc02908d",
+    "notes": "Text read 9...a5 as preparing ...b5; its point is to secure c5 for a knight. Plan 1 'opened' the centre with d5, which closes it."
+  },
+  "rnbqkb1r/pp1ppppp/8/2P3B1/4n2P/8/PPP1PPP1/RN1QKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6260b95ab5763ef3",
+    "notes": "Overview was brochure copy; plan 1 tried to hold the c5-pawn, which can't be kept; plan 2 was vague after the recapture."
+  },
+  "r1bq1rk1/ppp1p1bp/3p1np1/n2P1p2/2P5/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "086999805fdb59ec",
+    "notes": "Plan 4 sent the a5-knight back to c6, which the d5-pawn covers; the main queenside plan ...c5, ...a6 and ...b5 was missing."
+  },
+  "1rbqk1nr/pp2ppbp/2np2p1/2p5/4PP2/2NP2P1/PPP3BP/R1BQK1NR w KQk - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "24282203efcc8eea",
+    "notes": "Overview was brochure copy; plans 3 and 4 were generic."
+  },
+  "r2qkbnr/pppb1ppp/2np4/1B2p3/2PPP3/5N2/PP3PPP/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ea3a8f97c16d7526",
+    "notes": "Overview was brochure copy; plans lacked prefixes and plan 1 was generic."
+  },
+  "r1bq1rk1/2p1bppp/p1n2n2/1p1pp3/4P3/1BP2N2/PP1PQPPP/RNB2RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "924c899be382e476",
+    "notes": "Overview and plans never mentioned that 8...d5 offers the e5-pawn, Marshall-style, or that 9.d3 declines it."
+  },
+  "rn1qkbnr/pp2pppp/2p5/3P4/Q2P4/8/PP2PPPP/1RB1KBNR b Kkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1e1d841829929631",
+    "notes": "Plan 3 called the b1-rook active behind its own b2-pawn; the text didn't mention that Black must still recapture on d5."
+  },
+  "2rq1rk1/pp1bppb1/3p1np1/4n2p/3NP2P/1BN1BP2/PPPQ2P1/1K1R3R b - - 1 13": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e008d278e87ea82a",
+    "notes": "Plan 1 mentioned sacrifices on h7, where there is no pawn; plan 2's ...Rxc3 and ...Nxe4 ignored the f3-pawn. Overview was brochure copy."
+  },
+  "r1bq1rk1/p1pnbppp/1p3n2/3p2B1/3P4/2NBPN2/PP3PPP/2RQK2R b K - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ebfcb7a292de53ba",
+    "notes": "The plans left out Pillsbury's own idea, Ne5 with f4 and a kingside attack, and aimed a minority attack at a c6-pawn that isn't there."
+  },
+  "r1bq1rk1/1p1nbppp/p1pp1n2/4p3/2PPP3/2N2NP1/PP3PBP/R1BQ1RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e81e5f001dbbaa06",
+    "notes": "Overview was brochure copy; plans 3 and 4 were generic. Spelling or prefixes converted in the kept fields."
   }
 }

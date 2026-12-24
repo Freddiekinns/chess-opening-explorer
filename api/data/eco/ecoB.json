@@ -10029,7 +10029,7 @@
       "icsbot": "Zilbermints Gambit, Center Counter "
     },
     "analysis_json": {
-      "description": "The Zilbermints Gambit is a rare and highly aggressive flank gambit against the Scandinavian Defense. White immediately offers the b-pawn to disrupt Black's central control and development, aiming to create a chaotic, unbalanced game from the very start. This opening is perfect for creative, tactical players who enjoy surprising their opponents and thriving in sharp, unconventional positions.",
+      "description": "The Zilbermints Gambit is a surprise weapon that offers pawns before anything is developed. White ignores the attack on e4 and pushes the b-pawn, hoping to put a bishop on b2 and win the e-pawn back with quick development. It doesn't really work. Black takes on e4 and can hit back in the centre, where the bishop on f8 also gets a view of the loose pawn on b4. Black is clearly better, though an unprepared opponent may take a while to prove it.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -10072,10 +10072,10 @@
         "Exploiting Surprise Value"
       ],
       "common_plans": [
-        "White aims to develop the light-squared bishop to b2, putting immense pressure on the long diagonal after Black captures on e4.",
-        "White focuses on rapid development and seizing the initiative, often ignoring material to create threats against Black's uncoordinated position.",
-        "Black's main plan is to accept the gambit with 2...dxe4, then try to consolidate the extra pawn while neutralizing White's pressure, often by developing quickly with moves like ...Nf6, ...e6, and ...c6.",
-        "Black may choose to return the pawn at a favorable moment to simplify into a better endgame or to blunt White's attack."
+        "White: After ...dxe4, attack the e4-pawn with Nc3 and put the dark-squared bishop on b2, aimed at Black's kingside.",
+        "White: Play for quick development with Nge2-g3, putting another piece on the e4-pawn, and castle before Black gets organised.",
+        "Black: Accept with ...dxe4 and support the pawn with ...Nf6. White has nothing concrete for it.",
+        "Black: Play ...e5 to open the f8-bishop's path to the b4-pawn and take over the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:19:41.848Z"
@@ -35097,7 +35097,7 @@
       "ct": "Caro-Kann Defense, Accelerated Panov Attack"
     },
     "analysis_json": {
-      "description": "The Van Weersel Attack is a sharp and aggressive sideline against the Caro-Kann, where White's early queen sortie (4. Qb3) immediately challenges Black's central control. This often leads to a gambit where White sacrifices a pawn for rapid development and lasting initiative. This opening is ideal for tactical players who enjoy creating immediate complications and steering the game into less theoretical, dynamic territory.",
+      "description": "Bringing the queen to b3 on move four is an unusual way to meet the Caro-Kann. It adds pressure on d5 and looks at the pawn on b7, but it leaves the pawn on e4 undefended. If Black takes it, White plays a gambit, hoping that quick development and pressure on f7 will make up for the pawn. Black can also support d5 and keep things simple. With sensible moves Black is at least equal, so this works best as a surprise.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -35138,9 +35138,9 @@
         "Fighting for Central Control"
       ],
       "common_plans": [
-        "White: After 4...dxe4, develop rapidly with Bc4, targeting f7 and weak dark squares, and use the active queen to create threats.",
-        "Black: Accept the gambit with 4...dxe4, then focus on solidifying, developing pieces (...Nf6, ...e6), and neutralizing White's initiative before the extra pawn becomes decisive.",
-        "Black: Decline the gambit with 4...Nf6, challenging White's queen and aiming for a more positional struggle over the center."
+        "White: After ...dxe4, play Bc4 so that bishop and queen both aim at f7. Then develop with Nc3, which also attacks the e4-pawn.",
+        "Black: Accept the gambit with ...dxe4, block the diagonal to f7 with ...e6, then play ...Nf6 and castle with an extra pawn.",
+        "Black: For a quieter game, play ...e6. After exd5 and ...exd5, the c8-bishop is free again and Black has easy development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:43:25.215Z"
@@ -147064,7 +147064,7 @@
     "name": "Sicilian: Najdorf, 7.f4 Nbd7 8.Qe2",
     "scid": "B96i",
     "analysis_json": {
-      "description": "This line of the Najdorf Sicilian initiates a fiercely sharp and double-edged struggle. White's setup with f4 and Qe2 signals clear aggressive intentions, typically preparing for queenside castling and a subsequent kingside pawn storm. This opening is perfect for tactical players who enjoy complex, high-stakes battles where precise calculation and a deep understanding of attacking and defensive ideas are paramount.",
+      "description": "White wants to castle queenside and attack, which is nothing unusual against the Najdorf, but the queen usually goes to f3 here. On e2 it supports a push of the e-pawn and leaves f3 free for the knight. The drawback is that it blocks the bishop on f1. Black has no weaknesses yet and knows where the counterplay lies, on the queenside with ...b5. With kings on opposite wings, both players attack, and speed matters more than material.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -147108,8 +147108,8 @@
         "Queenside expansion vs. Kingside attack"
       ],
       "common_plans": [
-        "White's Plan: Castle queenside (O-O-O), launch a kingside pawn storm with g4-g5 and h4, and create a direct attack against the black king.",
-        "Black's Plan: Develop queenside counterplay with ...Qc7 followed by ...b5-b4, attack the white king on the queenside, and challenge White's central control, often aiming for a ...d5 pawn break."
+        "White: Castle queenside (O-O-O), launch a kingside pawn storm with g4-g5 and h4, and create a direct attack against the black king.",
+        "Black: Develop queenside counterplay with ...Qc7 followed by ...b5-b4, attack the white king on the queenside, and challenge White's central control, often aiming for a ...d5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:37:52.281Z"

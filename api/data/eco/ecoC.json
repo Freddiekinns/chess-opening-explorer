@@ -26529,7 +26529,7 @@
     "name": "French: Winawer, Advance, 4...Ne7 5.a3 Bxc3+ 6.bxc3 b6 7.Qg4",
     "scid": "C16o",
     "analysis_json": {
-      "description": "This variation of the Winawer Advance is a sharp, double-edged battleground where both sides pursue concrete and opposing plans from the outset. White's aggressive 7.Qg4 immediately targets Black's kingside, forcing a critical decision regarding the g7-pawn, while Black's ...b6 setup aims to challenge White's center and develop counterplay on the queenside. The resulting positions are rich in tactical complexity and strategic tension, appealing to players who enjoy dynamic, unbalanced struggles where initiative is paramount.",
+      "description": "White's queen comes to g4 and attacks the pawn on g7, the weak spot in Black's Winawer set-up. Black has played ...b6 to swap off the light-squared bishop on a6, which is a good positional idea but a slow one. First the g-pawn needs attention, and every way of guarding it has a drawback: castling walks into an attack, and moving the king gives up castling. White has the bishop pair and more space. Black hopes the closed centre will buy enough time.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -26570,10 +26570,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Launch a direct kingside attack, often with h4-h5, targeting the g7 pawn and Black's king. Support the e5 space advantage and prepare to use the long-term advantage of the bishop pair.",
-        "Black: Counterattack against White's center, primarily the d4 pawn, using the ...c5 pawn break and the active bishop on b7. Decide on a king safety plan (...O-O or ...Kf8) and create queenside pressure.",
-        "Black: A common response is 7...O-O, sacrificing the g7 pawn for rapid development and counter-attacking chances against White's exposed king position.",
-        "White: After 7...O-O 8.Qxg7, White must consolidate, develop pieces with moves like Nf3 and Bd3, and weather Black's initiative before the bishop pair becomes a decisive factor."
+        "White: After ...Ng6, push h4 to threaten h5, which would drive away the knight that shields g7 from the queen.",
+        "Black: Swap the light-squared bishops with ...Ba6. It removes White's best attacker, and Black can then hit the centre with ...c5.",
+        "Black: Guard g7 with ...Ng6. If White's h-pawn advances, reply ...h5, which stops it and attacks the queen.",
+        "White: If Black castles, play Bd3 to aim at h7, then bring the knight to f3 and build up against the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:15:29.179Z"
@@ -31082,7 +31082,7 @@
     "name": "French: Winawer, 6...Ne7 7.Nf3 Qa5",
     "scid": "C19g",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a sharp and theoretically demanding line where Black immediately challenges White's queenside. By playing 7...Qa5, Black puts the c3 pawn under pressure and forces White to address the pin, leading to a complex and imbalanced middlegame. This opening is perfect for ambitious, well-prepared players who enjoy creating immediate problems and navigating strategically rich positions where both sides have clear, opposing plans.",
+      "description": "The Winawer French gives both players something to be proud of and something to worry about. White has the bishop pair and more space, but the queenside pawns are doubled and fixed. By bringing the queen to a5, Black attacks the pawn on c3, which can't move because White's king stands behind it. White has to spend a move guarding it. After that, White usually looks to the kingside, while Black works against the pawns on the other wing.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -31126,9 +31126,9 @@
       ],
       "common_plans": [
         "White: Solidify the queenside with Bd2, complete development, and use the bishop pair and central space to launch a kingside attack, often involving h4-h5.",
-        "Black: Maintain pressure on the c-file, challenge White's center with a timely ...f6 pawn break, and create counterplay against White's weakened queenside pawn structure.",
-        "White: Reposition the queen (e.g., to d1 or c2) to break the pin and connect the rooks, preparing to consolidate and leverage the long-term advantage of the two bishops.",
-        "Black: Seek to trade off White's dangerous light-squared bishop or restrict its scope, while the knight on e7 supports the center and can reroute to f5 or g6."
+        "Black: Maintain pressure on the c-file, challenge White's centre with a timely ...f6 pawn break, and create counterplay against White's weakened queenside pawn structure.",
+        "White: Guard c3 with Qd2 and then play a4, which stops Black's queen settling on a4 and gives the c1-bishop the a3-square.",
+        "Black: Trade off the light-squared bishops with ...b6 and ...Ba6. That removes White's best attacking piece and Black's worst one."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:37:30.521Z"
@@ -54774,7 +54774,7 @@
       "icsbot": "Paris Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Paris Gambit is a subtle and strategic approach to the King's Gambit Accepted, sidestepping the immediate tactical chaos of more popular lines. White aims to swiftly recapture the f4-pawn with the knight, establish central control with d4, and leverage the open f-file for a long-term initiative. This opening suits players who enjoy the strategic potential of the King's Gambit but prefer a more controlled and less risky path.",
+      "description": "The Paris Gambit brings the knight to e2, planning to take back the pawn on f4 with it. The trouble is that the knight usually belongs on f3, where it stops a queen check on h4. Now Black can give that check at once. White has to block with the g-pawn, and Black simply takes it, coming out ahead with White's king stuck in the open. If Black misses the check, White gets the pawn back with a reasonable game, but it's a big risk to take.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -54815,8 +54815,8 @@
         "Avoiding the ...Qh4+ check"
       ],
       "common_plans": [
-        "White: Recapture on f4, support the center with d4 and c3, and use the f-file for a kingside attack.",
-        "Black: Challenge White's center with an early ...d5, develop quickly (e.g., ...Nf6, ...Bc5), and target the weakened white kingside."
+        "White: If Black lets you, recapture with Nxf4 and build a centre with d4. After ...Qh4+, block with g3 and be ready to recapture there with the knight, since taking with the h-pawn loses the rook on h1.",
+        "Black: Check with ...Qh4+ and, when White blocks with the g-pawn, take it with the f-pawn. Then develop with ...Nc6 and ...Bd6 while White's king is short of cover."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:32:40.898Z"

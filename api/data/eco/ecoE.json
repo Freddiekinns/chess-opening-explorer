@@ -50102,7 +50102,7 @@
     "name": "Nimzo-Indian: Reshevsky, 6.a3 Be7 7.cxd5 exd5",
     "scid": "E46",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a highly strategic and symmetrical pawn structure, resembling the Carlsbad structure from the Queen's Gambit Declined. The game revolves around long-term plans, with White often aiming for a minority attack on the queenside (b4-b5) while Black seeks counterplay in the center or on the kingside. This opening is perfect for patient, strategic players who excel at subtle piece maneuvering and understanding the nuances of pawn play.",
+      "description": "White has avoided doubled pawns by developing the knight to e2, and Black has tucked the bishop back on e7. After the exchange on d5, the game looks like a Queen's Gambit Declined. White has an extra pawn in the centre and Black has one more on the queenside. That decides the plans: White pushes the b-pawn to give Black a weak pawn, and Black aims for ...c5 or activity near White's king. It's a slow game, close to level.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -50141,9 +50141,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's Minority Attack: White's main plan is to advance the b-pawn to b5, exchanging it to create a backward pawn weakness on c6 for Black.",
-        "Black's Central/Kingside Counterplay: Black meets the queenside pressure by either preparing a central break with ...c5 or launching a kingside attack, often involving ...f5 and piece transfers.",
-        "Piece Maneuvering: Both sides engage in slow maneuvering to improve their pieces, with White's knight often going to g3 (via f1) and Black's knight to d7."
+        "White: Advance the b-pawn with b4 and b5. Exchanging it on c6 leaves Black with a weak pawn there.",
+        "Black: Free the position with ...c5, or support d5 with ...c6 first and put a rook on e8.",
+        "White: Move the e2-knight so the f1-bishop can develop. From f4 the knight presses on d5; from g3 it supports a later e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:50:30.816Z"
@@ -53797,7 +53797,7 @@
     "name": "Nimzo-Indian: Main Line, 7...dxc4",
     "scid": "E54",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian is a classical and highly respected main line where Black resolves the central tension early. By capturing on c4, Black clarifies the pawn structure, often leading to open or semi-open positions that offer rich, dynamic play for both sides. The game becomes a sophisticated strategic battle centered on piece activity, control of key squares (like e4), and long-term structural plans, making it ideal for well-rounded players who appreciate a complex, balanced struggle.",
+      "description": "This is one of the main roads in the Nimzo-Indian. Black has just taken on c4, which makes White spend another move with the bishop and clears up the centre. White gets free development and a little more space. Black has a sound position and no bad pieces, as the bishop on c8 can come out to b7. In many games Black also exchanges on d4, leaving White with an isolated pawn that is both an attacking base and something to defend.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -53838,10 +53838,10 @@
         "The fight for the initiative"
       ],
       "common_plans": [
-        "White: Recapture on c4 and complete development, aiming to use a space advantage to create pressure. Plans often involve controlling the center and preparing a kingside attack.",
-        "Black: Complete development with ...b6 and ...Bb7 to challenge White's central control, particularly the e4 square. Black seeks active piece play and counter-chances on the queenside or in the center.",
-        "White: After a subsequent ...cxd4 exd4, White plays in a symmetrical structure, trying to prove their pieces are more actively placed.",
-        "Black: Neutralize White's pressure, exchange pieces to relieve space constraints, and aim for an equal or slightly better endgame."
+        "White: Recapture with Bxc4, then play a3 to make the b4-bishop choose between taking on c3 and retreating.",
+        "Black: Complete development with ...b6 and ...Bb7 to challenge White's central control, particularly the e4 square. Black seeks active piece play and counter-chances on the queenside or in the centre.",
+        "White: After ...cxd4, take back with exd4. The isolated pawn supports a knight on e5 and opens the way for the c1-bishop to join an attack.",
+        "Black: Against the isolated pawn, put a knight on d5 to block it and swap minor pieces, so that the pawn becomes a weakness."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:09:56.091Z"

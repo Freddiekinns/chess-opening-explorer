@@ -30612,7 +30612,7 @@
     "name": "French: Winawer, 6...Ne7 7.Nf3 Nbc6 8.a4",
     "scid": "C19m",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a highly strategic and complex battleground where long-term planning takes precedence over immediate tactical skirmishes. White's key move, 8.a4, aims to restrict Black's queenside counterplay and prepare the development of the light-squared bishop to the influential a3-square. The resulting positions are typically closed and imbalanced, appealing to sophisticated players who excel at understanding pawn structures, exploiting subtle weaknesses, and patiently building pressure.",
+      "description": "White's pawn move to a4 may look modest, but it has two uses. It stops Black from settling a piece on a4, and it clears a3 for the dark-squared bishop, which has no black counterpart to oppose it. The centre is locked, so this Winawer is more about manoeuvring than quick tactics. White has more space and chances on the kingside. Black aims at the doubled c-pawns and the pawn on a4, which can be hard to defend.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -30653,10 +30653,10 @@
         "The 'Bad' vs. 'Good' Bishop"
       ],
       "common_plans": [
-        "White: Develop the light-squared bishop to Ba3, control the center, and use the space advantage to prepare a kingside attack, often starting with h4-h5.",
-        "Black: Challenge White's center with ...cxd4 or the ...f6 pawn break. Create counterplay against White's weak queenside pawns with moves like ...Qa5 or ...Qb6.",
-        "White: Solidify the center, often with Bd3, and prepare to meet Black's ...f6 break with moves like g3.",
-        "Black: Maneuver the knight from e7 to f5 to pressure White's central pawns and create kingside attacking chances."
+        "White: Develop the dark-squared bishop to a3, where it attacks c5, and gain kingside space with h4-h5.",
+        "Black: Challenge White's centre with ...cxd4 or the ...f6 pawn break. Create counterplay against White's weak queenside pawns with moves like ...Qa5 or ...Qb6.",
+        "White: Put the light-squared bishop on e2 or d3 and castle. If Black breaks with ...f6, take the pawn and use the half-open e-file against e6.",
+        "Black: Manoeuvre the knight from e7 to f5 to pressure White's central pawns and create kingside attacking chances."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:34:56.962Z"
@@ -53857,7 +53857,7 @@
       "icsbot": "Classical Defense, KGA; Lopez Variation "
     },
     "analysis_json": {
-      "description": "The Lopez Variation is a hyper-aggressive and complex line within the Bishop's Gambit, where both sides throw caution to the wind. White accepts a displaced king in exchange for rapid development and attacking chances, while Black's ambitious g5-pawn grab aims to solidify the extra pawn and launch a counter-attack. This opening leads to wild, tactical battles and is perfect for audacious, creative players who thrive in chaotic positions and are comfortable calculating sharp variations.",
+      "description": "The Bishop's Gambit lets Black give an early check on h4, and White answers by moving the king to f1. White can no longer castle, but Black's queen will soon be chased around. In the Lopez Variation Black supports the extra pawn on f4 with the g-pawn. Now White wants to develop quickly and break up that pawn chain, while Black wants to hold it together and keep the white king uncomfortable. It's an old-fashioned, messy fight with chances for both sides.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -53899,10 +53899,10 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: Play d4 and Nc3 to challenge the center, develop rapidly, and attack the f7-pawn.",
+        "White: Play d4 and Nc3 to challenge the centre, develop rapidly, and attack the f7-pawn.",
         "White: Harass the Black queen with moves like Nf3 to gain tempi for development and consolidation.",
-        "Black: Solidify the f4-pawn and continue kingside expansion with ...Nf6, ...Bg7, and ...h5.",
-        "Black: Maintain pressure on the exposed White king, preventing it from finding safety, and develop the queenside to support the attack."
+        "Black: Hold the chain on f4 and g5 together with ...Bg7, ...d6 and ...h6 before trying anything else.",
+        "Black: Keep ...g4 in reserve. Once a white knight comes to f3, the push drives it away and gains more space near the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:27:32.246Z"
@@ -61306,7 +61306,7 @@
       "icsbot": "Campbell; Brentano; Morphy Var, KGA "
     },
     "analysis_json": {
-      "description": "The Brentano Defense is a highly aggressive and ambitious response to the Kieseritzky Gambit. By immediately striking back in the center with ...d5, Black challenges White's control and aims to seize the initiative, often at the cost of material. This leads to exceptionally sharp, tactical, and often chaotic positions where precise calculation and a cool head are paramount, making it ideal for daring players who thrive in complex, double-edged battles.",
+      "description": "The Kieseritzky is one of the oldest and wildest King's Gambit lines, and the Brentano Defence makes it wilder. Rather than guard the pawn on g4, Black strikes in the centre with ...d5. This attacks White's pawn on e4 and opens a path for the bishop on c8 to protect g4. Taking on d5 helps Black. White does better to push the d-pawn, which supports the knight on e5 and attacks f4. With both kings in the middle, one slow move can cost the game.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -61349,10 +61349,10 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "White: Capture on d5, play d4 to solidify the center, develop pieces rapidly (Nc3, Bc4), and attack Black's weakened kingside and f7-pawn.",
-        "Black: Recapture on d5, develop with tempo (...Nf6), challenge the Ne5 knight, and open lines (especially the e-file) to attack White's potentially exposed king.",
-        "Both: Fight for the initiative at all costs, often involving material sacrifices to accelerate development and create threats.",
-        "Both: Prioritize king safety, as both monarchs can quickly come under fire in the open positions that arise."
+        "White: Play d4 rather than taking on d5. It supports the e5-knight and lets the c1-bishop attack the f4-pawn.",
+        "Black: Play ...Nf6 to add an attacker against e4, then take with ...Nxe4 to open the centre.",
+        "White: Win the pawn back with Bxf4. If a black knight lands on e4, challenge it with Nd2.",
+        "Black: Develop the f8-bishop to g7 or d6 to question the knight on e5, then castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:28:12.694Z"

@@ -60754,5 +60754,65 @@
     "verdict": "fixed",
     "contentHash": "b617cb8fe73193c4",
     "notes": "Plan 4 said ...d5 opens lines for the g7-bishop, whose diagonal it doesn't touch; plan 3 was generic. Bh6 and ...Nd4 were missing."
+  },
+  "r1bqr1k1/pp1nbppp/2p1pn2/3p2B1/2PP4/2N1PN2/PPQ2PPP/2R1KB1R w K - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9df0a11a471bd337",
+    "notes": "Plan 2 sent the f6-knight to e8, where the rook stands. Plan 1's minority attack needs cxd5 exd5 first; the fight over the Bxc4 tempo was missing."
+  },
+  "r2q1rk1/pp1bbppp/2nppn2/8/3NPP2/2N1B3/PPP1B1PP/R2Q1RK1 w - - 1 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "350c33f593b27399",
+    "notes": "Overview called 9.f4 the Keres Attack, which is 6.g4. Plan 4 didn't name the ...Nxd4 and ...Bc6 regrouping that is the point of 9...Bd7."
+  },
+  "r1bqkb1r/1p3ppp/p1nppn2/8/2BNP3/2N1B3/PPP1QPPP/R3K2R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f285b99826c61792",
+    "notes": "Overview was generic; plan 1 named f4 as the main idea instead of Bb3 and g4-g5; plan 2 left out ...Na5. Prefixes added."
+  },
+  "rnbq1rk1/ppp2pbp/4pnp1/3p4/2PP4/1QN1PN2/PP3PPP/R1B1KB1R w KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c251c50828c07603",
+    "notes": "Plan 1's 'b4-a3' is impossible with the queen on b3 in front of the b-pawn; plan 2's f6-knight route to support ...c5 was wrong."
+  },
+  "rnbq1rk1/pp2ppbp/2p2np1/8/2QP1B2/2N2N2/PP2PPPP/R3KB1R w KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d80ea3cdaae70680",
+    "notes": "Plan 1 recommended e3, when taking the centre with e4 is the point of the Russian System; plan 3 missed ...Qa5 and ...b4."
+  },
+  "r1b2rk1/pp2bppp/3ppn2/q5B1/3QPP2/2N5/PPP3PP/2KR1B1R w - - 1 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d9042de10198e725",
+    "notes": "Plan 1's g4-g5 storm ignored White's own bishop on g5; the Bc4 and e5 plan was missing. Plans 3 and 4 were generic and unassigned."
+  },
+  "r1bqkb1r/pp3ppp/2nppn2/8/3NP1P1/2N5/PPP2P1P/R1BQKB1R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9d4ce53aa41051cf",
+    "notes": "Plan 4 relied on ...h5 against the g4-pawn, but White is to move and g5 comes first. Plan 3 was generic; overview was brochure copy."
+  },
+  "r3kbnr/pppq1ppp/2n1b3/4P3/2Pp4/5NP1/PP1NPPBP/R1BQK2R b KQkq - 4 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "fa2369b032030ecc",
+    "notes": "Plan 1 told White to complete the fianchetto that has just been played; plan 2's 'h5-g5' storm was garbled and missed ...Bh3."
+  },
+  "rnbqk2r/1pp1ppbp/p4np1/8/2QP4/2N2N2/PP2PPPP/R1B1KB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a00e153edea8b5a8",
+    "notes": "Overview was brochure copy; plan 1 was vague after e4."
+  },
+  "rnb1k2r/1p2bppp/pq1ppn2/6B1/4PP2/1NN5/PPP3PP/R2QKB1R w KQkq - 3 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "55ca9e8c7588e6ef",
+    "notes": "Overview had Black choosing not to take on b2; White's knight on b3 blocks the queen's path. Plan 2 sent a knight to b6, where the queen stands."
   }
 }

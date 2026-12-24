@@ -118712,7 +118712,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...Be7, 9.f4 Nxd4 10.Qxd4 Qa5",
     "scid": "B65c",
     "analysis_json": {
-      "description": "The Richter-Rauzer with 10...Qa5 is a battleground of immense theoretical depth and tactical complexity. This line initiates a classic opposite-side castling scenario where both players race to attack the enemy king, leading to exceptionally sharp, double-edged positions. It is perfectly suited for aggressive, well-prepared players who thrive on concrete calculation and are not afraid to navigate a razor's edge where a single misstep can be fatal.",
+      "description": "The Richter-Rauzer is a fierce Sicilian in which the players castle on opposite sides and go for each other's king. Here Black has traded a pair of knights and moved the queen to a5, where it looks at White's queenside and also along the rank towards the bishop on g5. White's queen stands proudly in the centre, and the d-file already presses on d6. White usually looks for the e5 push, which can drive away the knight that protects Black's king. Accurate preparation helps, because the play gets forcing very quickly.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -118753,10 +118753,10 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "White aims to launch a decisive kingside pawn storm with moves like g4-g5 and h4-h5, opening lines against the black king.",
-        "Black seeks to generate rapid counterplay on the queenside, often starting with ...b5, using the queen on a5 to pressure White's king position.",
-        "White often plays Kb1 to safeguard the king before launching the main attack, while Black must precisely coordinate defense and counterattack.",
-        "Both sides must be vigilant for tactical sacrifices designed to expose the opposing king and seize the initiative."
+        "White: Develop with Bc4 and prepare e5, opening the d-file and driving the f6-knight away from the king.",
+        "Black: Play ...Bd7 and ...Bc6 to press the e4-pawn, and use ...h6 to ask the g5-bishop where it is going.",
+        "White: Play Kb1 to step off the c1-h6 diagonal and protect a2, then support the bishop with h4 so that ...h6 can be ignored.",
+        "Black: Put a rook on d8 to back up the d6-pawn, then use ...b5 to open lines towards White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:14:02.388Z"
@@ -133179,7 +133179,7 @@
     "name": "Sicilian: Scheveningen, Keres, 6...Nc6",
     "scid": "B81q",
     "analysis_json": {
-      "description": "The Keres Attack (6.g4) is a direct and aggressive attempt by White to challenge the solid Scheveningen setup, aiming for a swift kingside attack. Black's reply, 6...Nc6, is a principled and combative response, immediately fighting for central control rather than making a defensive move like ...h6. This opening invariably leads to exceptionally sharp, double-edged positions where tactical calculation and the fight for the initiative take center stage, making it ideal for fearless players who excel in complex, dynamic warfare.",
+      "description": "The Keres Attack is White's most direct answer to the Scheveningen. The g-pawn runs up the board early, planning g5 to kick the knight away from f6 before Black is settled. Black could slow it down with ...h6, but here carries on developing and accepts that the knight will have to move. White then gets space on the kingside and can castle queenside behind the attack. Black looks for play in the centre and on the queenside, and shouldn't be in a hurry to castle into White's pawns.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -133225,9 +133225,9 @@
       ],
       "common_plans": [
         "White: Push the g-pawn to g5, develop with Be3-Qd2, and often castle long to launch a decisive kingside attack.",
-        "Black: Counter in the center with a timely ...d5 break or on the queenside with the ...b5-b4 advance.",
-        "White: Maintain control of the critical d5 square to stifle Black's counterplay and secure the knight on c3.",
-        "Black: Challenge the g4 pawn with ...h5 and exploit the potential weaknesses in White's extended pawn structure."
+        "Black: Counter in the centre with a timely ...d5 break or on the queenside with the ...b5-b4 advance.",
+        "White: Play g5 and back it up with h4. Once the knight has been driven away, Black has one piece fewer to support the ...d5 break.",
+        "Black: After g5, retreat with ...Nd7 and follow with ...a6 and ...b5, keeping the king in the centre until White's attack takes shape."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:26:23.671Z"
@@ -134925,7 +134925,7 @@
     "name": "Sicilian: Scheveningen, Modern, 9.f4 Bd7",
     "scid": "B83",
     "analysis_json": {
-      "description": "The Modern Scheveningen with 9.f4 represents a classic and strategically profound battle. White signals clear attacking intentions with the Keres Attack setup, aiming to use a space advantage to launch a decisive kingside assault. Black's flexible 9...Bd7 prepares to absorb this pressure, maintain a solid central structure, and generate counterplay on the queenside or in the center. This opening is ideal for resilient and strategic players who thrive in complex, double-edged positions and excel at balancing defense with counter-attack.",
+      "description": "The Scheveningen is a tough, flexible Sicilian. Black's pawns on d6 and e6 guard the central squares, and the pieces develop behind them. White has more space and has pushed the f-pawn, getting ready for a kingside attack with f5 or g4. Black's last move looks modest but has a clear idea: exchange knights on d4 and then put the bishop on c6, where it attacks the pawn on e4. White tries to build an attack before Black has finished regrouping and can hit back in the centre.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -134971,7 +134971,7 @@
         "White: Launch a kingside pawn storm with g4-g5 to attack the Black king.",
         "White: Execute the f4-f5 pawn break to open lines and challenge Black's e6-pawn.",
         "Black: Create queenside counterplay with the ...a6 and ...b5 pawn break.",
-        "Black: Challenge White's central control, often by rerouting the c6-knight and preparing a timely ...e5 break."
+        "Black: Trade with ...Nxd4 and play ...Bc6 to press the e4-pawn, then look for ...e5 to challenge White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:34:57.778Z"
@@ -139440,7 +139440,7 @@
     "name": "Sicilian: Velimirovic vs. 7...a6",
     "scid": "B89",
     "analysis_json": {
-      "description": "The Velimirovic Attack is one of the sharpest and most aggressive systems against the Sicilian Defense. White's plan is direct and uncompromising: castle queenside and launch a pawn storm against the Black king. This opening leads to incredibly complex, double-edged positions where tactical vision and a willingness to embrace risk are paramount, making it ideal for aggressive, attacking players.",
+      "description": "The Velimirovic Attack is one of White's most direct weapons against the Sicilian. White puts the queen on e2, castles queenside and throws the g-pawn at Black's king, often giving up a piece to break through. The bishop on c4 plays a big part, because it points at e6 and f7. Black has already played ...a6 and will push the b-pawn at White's king in return. With the kings on opposite sides, the game becomes a race, and Black can delay castling to give White less to aim at.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -139483,8 +139483,8 @@
         "Fight for the d5 square"
       ],
       "common_plans": [
-        "For White, the plan involves castling queenside, playing f2-f4, and launching a kingside pawn storm with g4-g5, often sacrificing material on e6 or f5 to expose the Black king.",
-        "For Black, the goal is to complete development, weather the initial storm, and launch a swift counterattack on the queenside with ...b5-b4 or strike back in the center with the ...d6-d5 pawn break."
+        "White: Castle queenside, tuck the bishop away on b3 and push g4-g5 to drive the knight from f6. Knight sacrifices on f5 or d5 are typical ways to open lines to the king.",
+        "Black: Play ...Qc7 and ...Na5 to go after the c4-bishop, then advance ...b5-b4 to push the c3-knight away from e4 and d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:58:58.559Z"
@@ -149863,7 +149863,7 @@
     "name": "Sicilian: Najdorf, Poisoned Pawn, 8.Nb3 Be7",
     "scid": "B97f",
     "analysis_json": {
-      "description": "This variation of the Najdorf represents a more strategic and solid approach compared to the main Poisoned Pawn lines. By playing 8...Be7, Black prioritizes development and king safety over immediately grabbing the b2-pawn, aiming to neutralize White's initiative before launching counterplay. The game evolves into a complex, dynamic struggle where positional understanding, particularly concerning the d5 square, is paramount. It's an excellent choice for sophisticated players who enjoy the rich strategic possibilities of the Najdorf but prefer to sidestep the most chaotic tactical complications.",
+      "description": "This is the calmer side of a famously wild Najdorf line. Black's queen came to b6 to eye the pawn on b2, the Poisoned Pawn, but White's knight has stepped back to b3 and blocked the way. The game then settles into a more normal Najdorf. White castles queenside and advances on the kingside, while Black develops, moves the queen to c7 and pushes the b-pawn. White's knight is less active on b3 than it was on d4, which gives Black a little more time to get organised.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -149906,8 +149906,8 @@
         "Prophylaxis against White's initiative"
       ],
       "common_plans": [
-        "White: Castle queenside, initiate a kingside pawn storm with g4-g5, maintain pressure on the d-file, and prevent Black's ...d5 break.",
-        "Black: Complete development, prepare queenside expansion with ...b5, challenge for the center (often via ...Nbd7-b6), and carefully defend against White's kingside threats."
+        "White: Play Qf3, castle queenside and push g4, then use g5 to drive the knight from f6 once the bishop has moved or been traded.",
+        "Black: Return the queen to c7, develop with ...Nbd7 and play ...b5, gaining space against a king on c1 and making room for the bishop on b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:51:49.323Z"

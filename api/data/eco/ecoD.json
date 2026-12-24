@@ -19490,7 +19490,7 @@
     "name": "QGD: Albin, 5.g3 Be6 6.Nbd2 Qd7 7.Bg2",
     "scid": "D09",
     "analysis_json": {
-      "description": "This line of the Albin Countergambit represents a fascinating clash of styles. Black sacrifices a pawn to establish a powerful central wedge with d4, aiming for dynamic piece play and a direct attack. White counters with a modern, positional fianchetto setup (g3, Bg2), intending to control the long diagonal, undermine the d4-pawn, and slowly realize the advantage of the extra pawn. The resulting game is a sharp, strategically complex battle ideal for players who enjoy dynamic imbalances and fighting for the initiative.",
+      "description": "The Albin Countergambit gives up a pawn for a thorn in White's side: the black pawn on d4, which cramps White's development. White's kingside fianchetto is the most respected answer. The bishop on g2 protects the king and looks down the long diagonal towards the side where Black wants to castle. Black has lined up the queen and bishop to play ...Bh3 and trade that bishop off. White is a pawn up and usually a little better, but Black gets easy attacking play if White is slow.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -19531,8 +19531,8 @@
         "Fianchetto Power"
       ],
       "common_plans": [
-        "White: Complete the fianchetto with Bg2, castle kingside, play b3 to solidify the c4-pawn, and challenge Black's central control. The long-term goal is to neutralize Black's initiative and convert the extra pawn in the endgame.",
-        "Black: Often castles queenside (O-O-O) to launch a kingside pawn storm (h5-g5). The d4-pawn is used as a springboard for an attack, and Black must maintain the initiative to justify the pawn deficit."
+        "White: Castle, then play a3 and b4 to push the c6-knight away with b5. That knight protects d4 and attacks e5, so moving it helps on both counts.",
+        "Black: Play ...Bh3 to trade White's g2-bishop, castle queenside and push the h-pawn to ...h5-h4 to open the file against White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:14:50.424Z"
@@ -102947,7 +102947,7 @@
     "name": "QGD: Orthodox, Rubinstein Attack, 8...Re8",
     "scid": "D64",
     "analysis_json": {
-      "description": "The QGD Orthodox with the Rubinstein Attack is a deeply strategic and classical opening. Black's 8...Re8 is a subtle, prophylactic move that prepares to support the center, sidesteps potential pins, and maintains flexibility for various middlegame plans. This line leads to a game of patient maneuvering and profound positional understanding, ideal for players who excel at long-term strategy and accumulating small advantages rather than seeking immediate tactical complications.",
+      "description": "The Rubinstein Attack is a patient way to meet the Orthodox Queen's Gambit. White has the queen on c2 and a rook on c1 but still hasn't moved the bishop from f1, and that's deliberate. If the bishop comes out first and Black then takes on c4, White has spent two moves on it instead of one. Black's rook move to e8 is also a useful waiting move, and it helps to support a later ...e5. Both sides make small improvements until one of them has to commit in the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -102988,8 +102988,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break, often after a move like a3. Initiate a queenside minority attack with a4 and b4-b5 to create a weakness on c6.",
-        "Black: Prepare the liberating ...e6-e5 pawn break, often preceded by maneuvering the knight from f6 to e8. Maintain a solid structure and counter in the center or on the queenside. Resolve the problem of the light-squared bishop."
+        "White: Wait with a3 or h3 so that ...dxc4 can be met by a single bishop move that takes the pawn back. After cxd5 exd5, the b4-b5 minority attack is a good plan against c6.",
+        "Black: Take on c4 once White's bishop has moved, then play ...Nd5 to trade pieces and prepare ...e5, which frees the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:35:57.693Z"
@@ -128108,7 +128108,7 @@
       "icsbot": "Botvinnik Variation, Grunfeld "
     },
     "analysis_json": {
-      "description": "The Botvinnik Variation is a highly solid and strategic approach against the Grünfeld, characterized by White's 5. e3 and Black's 6...e6. Instead of the typical sharp, open battles of the Grünfeld, this line leads to a more closed, maneuvering game where both sides fight for central control and prepare for key pawn breaks. It is perfect for patient, strategic players who excel at long-term planning and are comfortable absorbing initial pressure to launch a well-timed counter-attack.",
+      "description": "This is a solid answer to White's quiet set-up against the Grünfeld. White's queen on b3 leans on the d5-pawn, and Black simply protects it with the e-pawn instead of giving up the centre. The result looks more like a Queen's Gambit with Black's bishop on g7 than a typical open Grünfeld. The cost is that the bishop on c8 is now shut in, so Black usually finds it a home on b7. White develops calmly, and both sides wait for the right moment to open the centre.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -128149,8 +128149,8 @@
         "Queen-side Pressure"
       ],
       "common_plans": [
-        "White: Maintain central control, often with b4-a3 to gain queenside space and prevent Black's ...c5 break. Develop pieces and use the Qb3 to pressure d5 and b7.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center. Reroute the f6-knight to support the break. Activate the g7-bishop on the long diagonal."
+        "White: Develop with Be2, castle and bring a rook to d1, keeping the queen's pressure on d5. A later cxd5 exd5 gives a fixed target.",
+        "Black: Play ...b6 and ...Bb7 to solve the problem of the light-squared bishop, then ...Nbd7 to support the ...c5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:47:32.904Z"
@@ -128705,7 +128705,7 @@
     "name": "Gruenfeld: Russian, 6...O-O",
     "scid": "D96",
     "analysis_json": {
-      "description": "This is a modern and ambitious line in the Gruenfeld's Russian System, where Black's 6...a6 prepares queenside expansion with ...b5 while keeping castling options flexible. The game becomes a sharp, double-edged struggle: White aims to use a powerful pawn center to generate an attack, while Black counter-attacks on the flank and against the d4-pawn. This opening suits dynamic, counter-attacking players who thrive in complex, asymmetrical positions and are adept at calculating sharp variations.",
+      "description": "This is an ambitious way to meet the Russian System of the Grünfeld. White has spent time on the queen to win back the c4-pawn and now has a free hand to build a big centre with e4. Black's small pawn move prepares ...b5, which will attack the queen and give the bishop a good square on b7. Black hasn't castled yet, so there is some risk if White opens the centre quickly. If White's pawns can be stopped, though, they become targets for the bishop on g7 and a later ...c5.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -128747,8 +128747,8 @@
         "Undermining d4"
       ],
       "common_plans": [
-        "White: Establish a broad pawn center with e4, control space, and develop an attack. Prophylactically play a4 to stop ...b5.",
-        "Black: Challenge the white queen with ...b5, attack the center with ...c5 and ...Nc6, and utilize the g7-bishop on the long diagonal."
+        "White: Take the centre with e4, answer ...b5 with Qb3, and use the e5 push to chase the f6-knight. Playing a4 instead makes ...b5 harder.",
+        "Black: Challenge the white queen with ...b5, attack the centre with ...c5 and ...Nc6, and use the g7-bishop on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:50:52.878Z"
@@ -128822,7 +128822,7 @@
     "name": "Gruenfeld: Russian, 7.Bf4 c6",
     "scid": "D96",
     "analysis_json": {
-      "description": "The Russian System with 7...c6 is a modern and highly respected line in the Gruenfeld Defense. White aims for a solid space advantage and central control by developing the bishop to f4 before committing to e4, while Black opts for a flexible and robust setup. This opening leads to a complex strategic battle where understanding pawn breaks and long-term plans is more crucial than immediate tactical fireworks, making it ideal for sophisticated players who enjoy maneuvering and accumulating pressure.",
+      "description": "The Russian System is one of White's most ambitious ways to meet the Grünfeld. White has brought the queen out early to win back the c4-pawn, and is ready to fill the centre with a pawn on e4. Black's modest pawn move to c6 has a sharp point: it prepares ...b5, which gains time by attacking the queen. After that Black will try to chase the knight on c3 and undermine e4. White gets the space, and Black hopes to show that the queen came out too soon.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -128862,9 +128862,9 @@
         "Prophylaxis against White's central expansion"
       ],
       "common_plans": [
-        "White: Solidify the center with e3, complete development with Be2 and O-O, and use the space advantage to slowly build pressure.",
+        "White: Take the full centre with e4, and after ...b5 drop the queen back to b3, where it still eyes f7.",
         "Black: Prepare and execute the ...b5 pawn break to challenge White's queen and gain queenside space.",
-        "Black: Develop the queenside knight (often to a6) and challenge White's central control, sometimes with moves like ...Qb6.",
+        "Black: Follow ...b5 with ...Qa5, so that ...b4 can chase the c3-knight away from the defence of the e4-pawn.",
         "White: Reposition the queen from c4 if it comes under attack, often to b3 or d3, to maintain central influence."
       ],
       "version": "1.0",

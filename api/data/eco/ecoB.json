@@ -55115,7 +55115,7 @@
     "name": "Sicilian: 2.g3",
     "scid": "B20",
     "analysis_json": {
-      "description": "This variation of the Closed Sicilian, characterized by the early f4 push, is a strategic and system-based approach for White. It bypasses mainstream Sicilian theory in favor of building a solid pawn structure to control the center and prepare for a kingside attack. The game often becomes a tense, strategic battle revolving around control of the key e5-square, making it ideal for players who enjoy long-term planning and understanding structural nuances over memorizing sharp, tactical lines.",
+      "description": "This is a Closed Sicilian in which White plays f4 before developing a knight. The bishop goes to g2, the centre stays shut and White plans to attack on the kingside, so there is far less theory to learn than in the Open Sicilian. The early f-pawn move takes space and controls e5, but it does nothing for development. That gives Black a chance to strike at once with ...d5. Otherwise Black can take time to expand on the queenside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -55156,10 +55156,10 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White aims to complete development with Nc3, d3, and Nf3, solidifying control over e4 and preparing to challenge for the center.",
-        "White often prepares a kingside attack, using the f-pawn as a lever, sometimes supported by h2-h4-h5.",
-        "Black's primary plan is to achieve the ...d5 pawn break to challenge White's central grip and open lines for the g7-bishop.",
-        "Black will often develop with ...Nc6, ...d6, and ...Nf6, looking to counter-attack on the queenside or in the center if White overcommits on the kingside."
+        "White: Develop with Nf3, O-O and d3, keeping e4 protected, and then bring the queen's knight to c3.",
+        "White: Once developed, attack on the kingside with f5, supported by g4 where needed, to open lines towards Black's king.",
+        "Black: Play ...d5 at once to challenge e4 before White has finished developing.",
+        "Black: In a slower game, set up with ...Nc6, ...d6 and ...Rb8, and gain queenside space with ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:03:07.286Z"
@@ -159122,7 +159122,7 @@
     "eco": "B00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This aggressive variation of the St. George Defence is a highly speculative gambit where White sacrifices a bishop to immediately expose the Black king. The resulting positions are exceptionally sharp and tactical, revolving around White's direct attack versus Black's material advantage and awkward king position. This opening is perfect for audacious, creative players who thrive in chaotic, calculative battles and are willing to risk everything for the initiative.",
+      "description": "This looks like a wild bishop sacrifice, but it works because of Black's early queenside pawn moves. The queen's check on h5 leaves Black only three legal replies, and moving the king forward allows checkmate within two moves. Blocking with 4...g6 is the only way to play on, but then White checks on d5 and wins the rook in the corner, because ...b5 has opened the long diagonal to a8. White comes out ahead in material, though the queen needs care on the way back.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -159163,10 +159163,10 @@
         "Material vs. Attack"
       ],
       "common_plans": [
-        "White: Continue the attack with moves like Nf3 and d4 to open lines and prevent Black from consolidating their king position.",
-        "White: Use the active queen to create constant threats and restrict the Black king's movement.",
-        "Black: Survive the initial attack, often with ...g6, and aim to get the king to safety on g7 or h8.",
-        "Black: Develop pieces, trade queens if possible, and leverage the extra piece in the middlegame or endgame."
+        "White: Meet 4...g6 with Qd5+, which attacks the king and the rook on a8 at the same time, and then take the rook.",
+        "White: After taking the rook, develop with Nf3 and d4 and plan the queen's way home, since Black will try to shut it in with ...Nc6.",
+        "Black: Block with 4...g6, because stepping forward with the king to e6 or f6 runs into a queen check and quick mate.",
+        "Black: After losing the rook, use ...Nc6 to cut off White's queen, then develop with ...Nf6 and ...Bg7 to get some activity for the material."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:39:41.341Z"

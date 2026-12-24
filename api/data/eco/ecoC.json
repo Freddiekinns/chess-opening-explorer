@@ -83749,7 +83749,7 @@
     "name": "Scotch: Steinitz, 5.Nb5 Qxe4+",
     "scid": "C45g",
     "analysis_json": {
-      "description": "This is a sharp and highly tactical variation of the Scotch Game, initiated by Black's provocative queen sortie. White sacrifices a pawn to gain a significant lead in development and a powerful initiative against Black's exposed king. The resulting positions are chaotic and concrete, demanding precise calculation from both sides, making it a perfect choice for aggressive, tactical players who thrive in complex, unbalanced situations.",
+      "description": "Black has grabbed the pawn on e4 with check, but White's knight on b5 is attacking c7. After White blocks the check with a bishop, Black usually protects c7 by moving the king to d8, which gives up castling. The bargain is clear. Black has an extra pawn, and White has quicker development and a king in the middle to aim at. Black can defend, but it takes care, and many players find White's side much easier to play.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -83793,10 +83793,10 @@
         "Exploiting an Exposed Queen"
       ],
       "common_plans": [
-        "White: Rapidly complete development (Be2, 0-0, Nc3), target the weak c7 square, and launch a direct attack against Black's uncastled king.",
-        "Black: Survive the initial onslaught, carefully defend against White's threats, consolidate the extra pawn, and aim to trade queens to reach a favorable endgame.",
-        "White: Use the open e-file and active pieces to create multiple threats, preventing Black from organizing their position.",
-        "Black: Develop pieces to safe squares (e.g., ...Kd8, ...Be7, ...Nf6) while neutralizing White's most active pieces, particularly the knight on b5."
+        "White: Block the check with Be2, castle, and gain time on the queen with N1c3 and Re1.",
+        "Black: Guard c7 with ...Kd8, finish development, and aim for a queen trade so that the extra pawn counts.",
+        "White: Once N1c3 has chased the queen from e4, look to bring that knight to d5 to attack the c7-pawn a second time. If ...a6 comes first, drop the b5-knight back to d4.",
+        "Black: Drive the b5-knight back with ...a6, and develop with ...Nf6 and ...Be7 to cover the open e-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:34:10.336Z"
@@ -111529,7 +111529,7 @@
     "name": "Spanish: Schliemann, 4.Nc3 fxe4 5.Nxe4 Nf6 6.Qe2",
     "scid": "C63p",
     "analysis_json": {
-      "description": "This variation of the Schliemann Defense leads to a sharp and strategically complex struggle. By playing 6.Qe2, White sidesteps the most common tactical lines, aiming to maintain central tension and exploit the long-term structural weaknesses in Black's position, particularly around the king. The game becomes a tense duel where Black's dynamic potential and initiative are pitted against White's more controlled, strategic approach, making it ideal for players who enjoy navigating unbalanced and less-trodden paths.",
+      "description": "White puts the queen behind the knight on e4, with pressure down the e-file towards Black's pawn on e5 and the king behind it. Black usually replies ...d5 straight away, attacking the knight. White then trades knights on f6 and tries to open the centre before Black has castled. Black gets a broad pawn centre in return for a slightly shaky king. The position is sharp, and both sides need to know what they are doing.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -111570,8 +111570,8 @@
         "Unbalanced Positions"
       ],
       "common_plans": [
-        "White: Consolidate the center with d2-d4, often after trading on f6. Castle queenside and launch a kingside pawn storm. Exploit Black's weakened kingside and potential targets on the e-file.",
-        "Black: Challenge White's center with ...d5. Develop pieces rapidly to generate counterplay, often using the open f-file. Secure the king, sometimes by castling queenside or delaying castling altogether."
+        "White: Meet ...d5 with Nxf6+, which usually draws the g-pawn to f6, then play d4 to attack e5 and open the e-file.",
+        "Black: Play ...d5 to attack the e4-knight and take the centre, then get the king safe quickly with ...Bg7 and ...O-O once the g-pawn has recaptured on f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:43:57.569Z"
@@ -146366,7 +146366,7 @@
     "name": "Spanish: Closed, Breyer, Main Line, 13.Nf1 Bf8",
     "scid": "C95k",
     "analysis_json": {
-      "description": "The Breyer Defense is a highly sophisticated and strategic system within the Closed Ruy Lopez, epitomizing a game of deep maneuvering and long-term planning. Black creates an exceptionally solid and flexible position, temporarily ceding space to prepare a counter-strike against White's center, typically with the ...c5 pawn break. This opening is ideal for patient, strategic players who excel at prophylaxis, understanding subtle piece placement, and patiently building up counter-chances in a complex middlegame.",
+      "description": "The Breyer looks odd at first, because Black's knight went back to b8 only to come out again on d7. The trip is worth the time. On d7 the knight supports the pawn on e5 without blocking the c-pawn, and the bishop on b7 presses on e4. White has more space and is bringing a knight round towards the kingside. Both sides improve their pieces for many moves before anything breaks open. It's one of Black's most trusted answers to the Ruy Lopez.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -146409,10 +146409,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete the knight maneuver Nf1-g3, sometimes continuing to f5, to support the center and prepare a kingside attack. Restrain Black's queenside and prepare to open the center with d5 at an opportune moment.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center and create queenside counterplay. Reroute pieces to their optimal squares (e.g., ...Bf8-g7 after ...g6) and absorb White's pressure before striking back.",
-        "White: Exert pressure on the a-file if Black plays ...c5, often using the a-pawn to create weaknesses.",
-        "Black: Maintain flexibility and solidity, often waiting for White to overextend before launching a decisive counter-attack in the center or on the queenside."
+        "White: Complete the knight manoeuvre Nf1-g3, sometimes continuing to f5, to support the centre and prepare a kingside attack. Restrain Black's queenside and prepare to close the centre with d5 at an opportune moment.",
+        "Black: Prepare and execute the ...c5 pawn break to challenge White's centre and create queenside counterplay. Reroute pieces to their optimal squares (e.g., ...Bf8-g7 after ...g6) and absorb White's pressure before striking back.",
+        "White: Play a4 to attack the b5-pawn and give the a1-rook something to do on the a-file.",
+        "Black: Play ...g6 to keep White's knight off f5, and meet d5 with ...c6 to break up White's pawn chain."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:20:13.871Z"
@@ -164232,7 +164232,7 @@
     "eco": "C53",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This variation of the Italian Game is a sharp and dynamic line where White aggressively challenges Black's setup with the `b4` pawn thrust. By sacrificing a pawn, White aims to seize the initiative, gain a space advantage on the queenside, and disrupt Black's coordination. This opening leads to complex, tactical positions and is well-suited for players who enjoy fighting for the initiative and are comfortable with imbalanced, double-edged scenarios.",
+      "description": "White has played the usual Italian break with d4, but with a twist: before taking back on d4, the b-pawn has pushed forward to chase the bishop from c5. White is a pawn down for the moment and can push the e-pawn to attack the knight on f6. The advanced pawns give White plenty of space, but they also give Black targets. Taking back on d4 too soon, for example, leaves the b-pawn without protection. White hasn't castled yet either, so a quick ...d5 can turn the game around.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -164272,8 +164272,8 @@
         "Counterplay in the Center"
       ],
       "common_plans": [
-        "White: Establish a strong pawn center with cxd4, continue queenside expansion with a4-b5, and use the initiative to create threats against Black's king.",
-        "Black: Consolidate the position, complete development quickly with ...0-0 and ...d6, and prepare the ...d5 pawn break to challenge White's center and create counterplay."
+        "White: Push e5 first to chase the f6-knight, and look for b5 to drive the c6-knight away. Taking on d4 at once leaves the b4-pawn hanging.",
+        "Black: Hit back with ...d5, which attacks the c4-bishop and breaks up White's centre, then castle quickly."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:59:04.783Z"

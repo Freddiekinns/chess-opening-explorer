@@ -54574,5 +54574,65 @@
     "verdict": "fixed",
     "contentHash": "d165a8a30d1b8dc4",
     "notes": "Overview missed the d5 hole; the g7-bishop is blocked by the e5-pawn, so its queenside role was wrong. Plans now concrete."
+  },
+  "r1b1k2r/1pqpbppp/p1n1pn2/8/3NP3/P1N1B3/1PP1BPPP/R2Q1RK1 b kq - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6c48dfa9c9ea1a54",
+    "notes": "A knight can't go to c2 (White's pawn is there); the f4 and Qe1-g3 attack and Black's ...b5, ...Bb7 set-up were missing."
+  },
+  "rnbqkb1r/1p1p1ppp/p3pn2/8/2PN4/2N3P1/PP2PP1P/R1BQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9457410e4b087eff",
+    "notes": "The weak point of g3, the undefended c4-pawn, was missing; the plans now name ...Qc7 and ...d5."
+  },
+  "r1bqkb1r/pppp2pp/2n2n2/1B2p3/4N3/5N2/PPPPQPPP/R1B1K2R b KQkq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6fc67fe9b6dfa702",
+    "notes": "Overview didn't explain 6.Qe2 or the main reply ...d5; plans now follow the main line."
+  },
+  "rnbq1rk1/pp2ppbp/6p1/2p5/3PP3/2P1B3/P2Q1PPP/R3KBNR w KQ - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "cc313fdca3dc0c85",
+    "notes": "Overview was generic; the queen trade after ...Qa5 and the Bh6 idea were missing, and vague plans are now concrete."
+  },
+  "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/6P1/PPQ1PPBP/RNB1K1NR b KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8914781197b338b0",
+    "notes": "The shut-in c8-bishop was missing and plans 3 and 4 were generic."
+  },
+  "r2qrbk1/1bpn1ppp/p2p1n2/1p2p3/3PP3/2P2N1P/PPB2PP1/R1BQRNK1 w - - 7 14": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9ae38d1e7962b3f3",
+    "notes": "The point of the ...Nb8-d7 manoeuvre was missing; plans 3 and 4 were vague."
+  },
+  "r1bqk2r/ppppbppp/2n2n2/8/1PBpP3/2P2N2/P4PPP/RNBQK2R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b7f4866f437155f1",
+    "notes": "Overview didn't explain that White is a pawn down, that cxd4 leaves b4 loose or that ...d5 is Black's key reply; plans made concrete."
+  },
+  "r1bq1rk1/pppn1ppp/3bpn2/3p4/3P4/1P1BPN2/PBP2PPP/RN1Q1RK1 b - - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8ec9a0a4586d2ac4",
+    "notes": "The Ne5 and f4 plan, the main attacking idea of this set-up, was missing."
+  },
+  "r1b1kbnr/pppp1ppp/2n5/1N6/4q3/8/PPP2PPP/RNBQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6313c762c8cbf333",
+    "notes": "The threat to c7 and the usual ...Kd8 were not explained in the overview; plans made concrete."
+  },
+  "rnbqkbnr/pp3ppp/8/2pp4/3PP3/2N5/PP3PPP/R1BQKBNR b KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "dd12ad03afa0c656",
+    "notes": "The key follow-up 6.d5 was missing, and the plans had no White:/Black: prefixes and were vague."
   }
 }

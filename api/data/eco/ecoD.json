@@ -15948,7 +15948,7 @@
       "icsbot": "Baltic Defense, QGD "
     },
     "analysis_json": {
-      "description": "The Argentinian Gambit is a sharp and aggressive line within the Baltic Defense where Black sacrifices a pawn to disrupt White's development and seize the initiative. By trading the f5 bishop for the b1 knight, Black creates immediate imbalances and aims for rapid piece activity as compensation. This opening is perfect for tactical players who enjoy dynamic, unbalanced positions and are comfortable fighting for the initiative from the very beginning.",
+      "description": "The Argentinian Gambit is a short tactical sequence in the Baltic Defence. Black took the knight on b1, and White used a check on a4 to capture on c6 first, so White still has to take the bishop on b1. That leaves White a pawn ahead for the moment. Black's knight and queen both attack the pawn on d4, though, and it usually falls. The result is an open position with few pawns in the middle, where White keeps the two bishops and a small edge.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -15990,8 +15990,8 @@
         "Active Piece Play"
       ],
       "common_plans": [
-        "Black aims for rapid development with ...Nf6, ...e6, and ...Bd6, putting pressure on White's center and exploiting open lines before White can consolidate.",
-        "White's primary plan is to neutralize Black's initiative, complete development (Nf3, e3, Be2), activate the a1 rook with Rxb1, and convert the extra pawn in the middlegame or endgame."
+        "Black: After 6.Rxb1, win the pawn back with 6...Qxd4, offering a trade of queens, and develop quickly with ...e6 and ...Nf6.",
+        "White: Take the bishop with 6.Rxb1, trade queens if Black offers it on d4, chase the knight away with e3, and use the bishop pair in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:25:18.408Z"
@@ -102039,7 +102039,7 @@
     "name": "QGD: Orthodox, Swiss, 8.a3",
     "scid": "D63",
     "analysis_json": {
-      "description": "The Swiss Variation (8.a3) of the Orthodox Queen's Gambit Declined is a quiet, prophylactic approach by White. Instead of immediately clarifying the central tension, White spends a tempo to prevent Black's queenside counterplay, specifically the ...b5 pawn break. This leads to a highly strategic and maneuvering game where deep understanding of pawn structures and long-term plans is more important than tactical calculation. It suits patient players who enjoy slowly accumulating small advantages and outmaneuvering their opponents.",
+      "description": "White's 8.a3 is a useful waiting move. In the Queen's Gambit Declined neither side wants to commit first: White would like Black to take on c4 before the bishop on f1 has moved, because it can then recapture in one go. The pawn on a3 also gives that bishop a retreat square on a2. Black prepared ...b5 on the previous move, and can now take on c4 and expand, or strike with ...c5. The position is quiet and close to equal.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -102080,10 +102080,10 @@
         "Preparing a Central Break"
       ],
       "common_plans": [
-        "White: Play b4 to gain queenside space, control the c-file, and prepare the e3-e4 pawn break at an opportune moment.",
-        "Black: Prepare the liberating ...c5 or ...e5 pawn breaks, reroute the knight from d7 (often to f8 to support ...e5), and seek to trade the light-squared bishop.",
-        "White: Methodically improve piece placement, often waiting for Black to commit before resolving the central tension with cxd5.",
-        "Black: Create counterplay against White's center, often by targeting the d4 pawn after it has been fixed."
+        "White: Hold back Bd3 while there are useful moves such as Qc2, so that the bishop can recapture on c4 in one go.",
+        "Black: Take on c4, gain time on the bishop with ...b5, and follow with ...c5 and ...Bb7.",
+        "White: Or settle the centre with cxd5, then develop with Bd3, castle, and gain queenside space with b4.",
+        "Black: Break with ...c5 at once, so that the trades on d4 and d5 give the cramped pieces more room."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:31:21.463Z"

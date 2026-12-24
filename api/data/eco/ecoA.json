@@ -70611,7 +70611,7 @@
     "name": "English: Symmetrical, 5.Nf3 Nh6",
     "scid": "A37c",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English is characterized by Black's unusual and provocative 5...Nh6. Instead of the standard ...Nf6, Black places the knight on the rim to prepare ...Nf5, challenge White's fianchettoed bishop, and keep the f-pawn mobile for a potential ...f5 push. The resulting positions are often double-edged and less theoretical, appealing to creative players who enjoy navigating unconventional structures and fighting for the initiative from the outset.",
+      "description": "Black's fifth move looks odd, because knights usually avoid the edge of the board. This one is only passing through: from h6 it can go to f5, where it helps to control d4, and it leaves the g7-bishop's diagonal clear. The drawback is that White can act before it gets there, either by opening the centre with d4 or by pushing the h-pawn. Otherwise the game follows normal Symmetrical English lines, with both sides fighting over d4 and d5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -70652,9 +70652,9 @@
       ],
       "common_plans": [
         "White: Challenge the h6-knight with an early h2-h4, aiming to disrupt Black's setup and create weaknesses.",
-        "Black: Maneuver the h6-knight to f5 to pressure the center and challenge White's light-squared bishop.",
-        "White: Play for central control with d2-d4, aiming to seize space and transpose into favorable King's Indian Attack structures.",
-        "Black: Prepare a ...f7-f5 pawn break to challenge White's central control and initiate a kingside attack."
+        "Black: Bring the knight to f5, where it joins the c5-pawn, the c6-knight and the g7-bishop in controlling d4.",
+        "White: Play 6.d4, since after 6...cxd4 7.Nxd4 Nxd4 White has 8.Bxh6 and then recaptures on d4 with more space.",
+        "Black: Or castle and push ...f5 while the knight is still on h6, gaining space on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:09:16.135Z"
@@ -73535,7 +73535,7 @@
     "moves": "1. d4 b6 2. c4 Bb7 3. Nc3 e5",
     "name": "English Defense: Eastbourne Gambit",
     "analysis_json": {
-      "description": "The English Defense: Eastbourne Gambit is a sharp and provocative response where Black immediately challenges White's central control with 3...e5. This gambit aims to create an unbalanced, tactical battle by sacrificing a pawn for rapid development, open lines, and a powerful initiative. It is perfectly suited for aggressive, counter-attacking players who thrive in complex positions and enjoy fighting for the advantage from the very first moves.",
+      "description": "The English Defence is offbeat to begin with, and the Eastbourne Gambit makes it more so. Black offers the e-pawn to open lines for the queen and the dark-squared bishop, with the other bishop already on b7. If White takes, Black attacks the pawn on e5 with ...Nc6 and ...Qe7 and tries to win it back. White keeps the better chances with calm development, or can push d5 to close the b7-bishop's diagonal. The gambit works best as a surprise.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -73576,10 +73576,10 @@
         "Unbalanced Positions"
       ],
       "common_plans": [
-        "Black aims to generate lasting pressure on the e5-pawn with moves like ...Nc6 and ...Qe7, using the resulting initiative for an attack.",
-        "Black seeks to exploit open lines for the queen and bishops to prevent White from consolidating the extra pawn.",
-        "White's primary plan is to accept the gambit, solidify the e5-pawn with moves like Nf3 and f4, and neutralize Black's initiative.",
-        "White aims to trade pieces to simplify the position and convert the material advantage in the endgame."
+        "Black: After 4.dxe5, play ...Bb4, ...Nc6 and ...Qe7 to attack the e5-pawn and try to win it back.",
+        "Black: Use the b7-bishop's pressure on g2 and the ...Bb4 pin on the c3-knight to make White's development awkward.",
+        "White: Take with 4.dxe5, meet ...Bb4 with Qc2, and use a3 to gain the bishop pair, giving the pawn back if needed.",
+        "White: Or push 4.d5, which gains space and shuts the b7-bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:25:15.895Z"
@@ -107207,7 +107207,7 @@
       "icsbot": "Grinberg Gambit, Old Indian "
     },
     "analysis_json": {
-      "description": "The Grinberg Gambit is a sharp and aggressive response to the Janowski Variation of the Old Indian Defense. White immediately challenges Black's early bishop development by sacrificing a pawn with 4.e4, aiming to seize the initiative, accelerate development, and open lines for an attack. This opening leads to a tactical, double-edged battle, ideal for players who enjoy taking calculated risks and fighting for the initiative from the very beginning.",
+      "description": "The Grinberg Gambit meets Black's early bishop move head-on. White pushes e4 although two black pieces attack it, giving up a pawn for time and a big centre. If Black takes with the bishop, White trades it off and has the bishop pair as part of the return. If Black takes with the knight, Qf3 attacks the knight and the bishop on f5 together. The gambit is playable, but Black is fine after taking the pawn and developing with care.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -107247,8 +107247,8 @@
         "Exploiting Exposed Pieces"
       ],
       "common_plans": [
-        "For White: Sacrifice the e-pawn to gain a lead in development. Use open lines to build a quick attack against Black's king, often involving moves like f3, Nf3, and Bd3, targeting the f7-square.",
-        "For Black: Accept the gambit and carefully defend against White's initiative. Develop pieces to secure the kingside, aiming to trade pieces to blunt the attack and convert the extra pawn in the endgame."
+        "White: After 4...Bxe4 5.Nxe4 Nxe4, play Qb3 to attack b7, and use the bishop pair and quick development as the return for the pawn.",
+        "Black: Take on e4 with the bishop and recapture with the knight. If White's queen then attacks both that knight and the b7-pawn, defend with ...d5, then drop the knight back to f6 and set up solidly with ...e6 and ...c6, a pawn up."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:52:43.715Z"

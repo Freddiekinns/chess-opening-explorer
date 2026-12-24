@@ -43884,7 +43884,7 @@
     "name": "Caro-Kann: Panov-Botvinnik, 5...Nc6 6.Nf3 Bg4: 9.gxf3 Nb6",
     "scid": "B13t",
     "analysis_json": {
-      "description": "This variation of the Panov-Botvinnik Attack leads to a strategically complex and highly imbalanced position. White accepts a shattered kingside pawn structure in exchange for the long-term potential of the bishop pair and dynamic chances along the open g-file. This opening is perfect for aggressive, tactical players who are comfortable navigating sharp, double-edged positions and are willing to take on structural weaknesses for the initiative.",
+      "description": "White's kingside pawns have been damaged, but the pieces are quick to come out and the pawn on d4 is ready to advance. Black's last move puts the knight on b6, where it blocks the queen's attack on b7 and leaves the queen and the other knight both attacking d4. White can protect that pawn or push it to d5 with gain of time. Black hopes to survive the next few moves, because White's broken pawns will count later.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -43927,10 +43927,10 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White aims to use the open g-file and bishop pair to launch a kingside attack, often after castling queenside.",
-        "White seeks to solidify the d4-pawn and use it as a springboard for their pieces.",
-        "Black's primary plan is to blockade and attack the weak d4-pawn, often with moves like ...e6 and a knight maneuver to d6.",
-        "Black looks to exploit White's exposed king and structural weaknesses, aiming to trade pieces to reach a favorable endgame."
+        "White: Use the bishop pair and the half-open g-file, often after castling queenside, to keep Black from completing development.",
+        "White: Push d5 to attack the c6-knight and open lines while Black's king is in the centre, or protect d4 first with Be3.",
+        "Black: Play ...e6 to restrain the d-pawn and develop the kingside, then attack the isolated d4-pawn and settle a knight in front of it.",
+        "Black: Castle quickly and trade pieces, because White's split kingside pawns become weak in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:24:23.192Z"
@@ -109430,7 +109430,7 @@
     "name": "Sicilian: Prins (Moscow), 5...e5 6.Nb3 Be6",
     "scid": "B54n",
     "analysis_json": {
-      "description": "This variation of the Sicilian Defense leads to a highly strategic and complex struggle. By playing 5...e5, Black immediately challenges White's central intentions, leading to a battle centered around the critical d5 square. The resulting positions are often semi-closed and require deep positional understanding, as Black must balance the space gained in the center against the long-term weakness of the d6 pawn. This opening is perfect for patient, strategic players who enjoy maneuvering and fighting for control of key squares.",
+      "description": "White's quiet move with the f-pawn keeps the c-pawn free, and that is the point: White wants a pawn on c4 as well as e4, to take a firm grip on d5. Black has gained space with ...e5 and developed the bishop to e6, where it also has its eye on d5. If Black ever manages to push the d-pawn safely, the game is at least equal. White tries to prevent it, and Black's pawn on d6 stays a little weak.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -109473,9 +109473,9 @@
       ],
       "common_plans": [
         "White: Play c2-c4 to establish a Maroczy Bind, clamp down on the d5 square, and gain a space advantage.",
-        "Black: Fight for control of d5, often by preparing to challenge with ...d5 or by blockading with a knight.",
-        "White: Develop with Be3, Be2, and 0-0, aiming to slowly improve the position and squeeze Black.",
-        "Black: Create counterplay by developing pieces to active squares (...Nc6, ...Be7) and preparing to challenge White's central grip or expand on the kingside."
+        "Black: Aim for the ...d5 break, which would free the whole position. If White is slow to cover d5, it may be possible at once.",
+        "White: Develop with Nc3, Be3, Be2 and O-O, and use the d5-square and pressure on the d6-pawn to squeeze Black.",
+        "Black: Develop with ...Be7 and ...O-O, and push ...a5-a4 to drive the b3-knight away and loosen White's queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:26:31.568Z"
@@ -157581,7 +157581,7 @@
     "eco": "B00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This is a highly aggressive and speculative gambit where White sacrifices a bishop to permanently expose the Black king. The game immediately becomes a sharp, tactical battle where White's initiative is pitted against Black's extra piece. This line is perfect for daring, attacking players who enjoy chaotic positions and thrive on launching early king hunts.",
+      "description": "This looks like a hopeful sacrifice, but there's a real point behind it. Black's early push of the b-pawn has opened the long diagonal to the rook on a8. After the king takes the bishop, White checks on h5 and then on d5, and the second check also attacks that rook. White wins back more than was given up, although the queen can get into trouble in the corner. Black has to stay calm and use the time White spends on it.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -157624,8 +157624,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White aims for a swift attack by developing pieces quickly (Nf3, Qh5) to target the exposed king before Black can consolidate.",
-        "Black must survive the initial onslaught, carefully defend, and aim to use the extra piece to win once the attack subsides."
+        "White: After 3...Kxf7 play 4.Qh5+ g6 5.Qd5+, attacking the king and the a8-rook at the same time, then bring the queen out again safely.",
+        "Black: Let the rook go and, once the queen has taken it, play ...Nc6, which closes the diagonal behind the queen. Then use the queen and the c8-bishop to try to trap it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:31:23.535Z"

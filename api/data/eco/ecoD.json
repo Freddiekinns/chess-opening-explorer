@@ -39994,7 +39994,7 @@
       "icsbot": "Borisenko-Furman Variation, QGA "
     },
     "analysis_json": {
-      "description": "The Borisenko-Furman Variation is a sharp and ambitious response to the Alekhine Defense of the Queen's Gambit Accepted. By playing 4.e4, White immediately seizes the center, aiming to use this space advantage to launch a powerful attack. This leads to dynamic, open positions where tactical calculation and fighting for the initiative are paramount, suiting aggressive players who are comfortable handling complex, double-edged scenarios.",
+      "description": "With 4.e4 White takes the whole centre and leaves Black to decide what to do about the pawn on c4. Black's last move prepared ...b5, so Black can try to keep the extra pawn. White answers by attacking the queenside pawns straight away and usually wins the pawn back or gets a strong centre for it. The game opens up quickly. Black has to combine holding on to the pawn with getting the kingside developed.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -40035,8 +40035,8 @@
         "Undermining the Center"
       ],
       "common_plans": [
-        "White: Use the central pawn duo (e4, d4) to restrict Black, develop pieces to active squares, and launch a kingside or central attack.",
-        "Black: Undermine White's center with ...b5 and a later ...c5 pawn break, develop the queenside, and create counterplay against White's extended position."
+        "White: Meet ...b5 with a4 to break up Black's queenside pawns, and use the strong centre to develop faster. If Black doesn't protect c4, recapture with Bxc4.",
+        "Black: Play ...b5 to hold the c4-pawn and ...Bb7 to attack e4. Return the pawn if necessary to finish development and break with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:06:35.731Z"
@@ -107189,7 +107189,7 @@
     "name": "Neo-Gruenfeld, 5.cxd5 Nxd5 6.Nc3 Nxc3",
     "scid": "D71",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 6...Nxc3 leads to a strategically rich and dynamic struggle. White secures a formidable pawn center with 7.bxc3, aiming to leverage this static advantage for central control and a space advantage. Black, in turn, cedes the center to mount a vigorous counterattack against it, primarily targeting the d4-pawn. This opening is perfect for players who enjoy complex, unbalanced positions where long-term strategic planning and dynamic piece play are paramount.",
+      "description": "Black trades knights on c3 and lets White recapture with the b-pawn, which gives White a broad pawn centre. This is the Grünfeld way of thinking: Black allows the centre and then attacks it. White's bishop on g2 also points at the pawn on b7, which makes it harder for Black to develop the queenside. If White's centre stays firm, it gives a lasting space advantage. If it has to move under pressure, it leaves weaknesses behind.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -107230,10 +107230,10 @@
         "Imbalanced Pawn Structure"
       ],
       "common_plans": [
-        "White: Solidify the center with e2-e4, use the open b-file for the rook, and expand on the queenside or in the center.",
-        "Black: Undermine White's center with an immediate ...c5 pawn break, followed by developing pieces to pressure the d4-pawn.",
-        "Black: Use a ...Bg4 pin to disrupt White's coordination and increase pressure on the center.",
-        "White: Maneuver pieces to defend d4 and prepare to use the central space to launch an attack."
+        "White: Recapture with bxc3 and use the half-open b-file with Rb1, which joins the g2-bishop in attacking the b7-pawn.",
+        "Black: Strike at the centre with ...c5 straight away, then add ...Nc6 so that the knight, the c-pawn and the g7-bishop all press on d4.",
+        "Black: Use a ...Bg4 pin to disrupt White's coordination and increase pressure on the centre.",
+        "White: Hold the d4-pawn with e3 and Ne2, castle, and push e4 only when the centre is well supported."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:58:22.562Z"

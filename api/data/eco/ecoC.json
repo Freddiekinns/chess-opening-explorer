@@ -22099,7 +22099,7 @@
     "name": "French: Chatard-Alekhine, Breyer, 7.Bxe7",
     "scid": "C13q",
     "analysis_json": {
-      "description": "The Chatard-Alekhine Attack with 7.Bxe7 is a sharp and aggressive line against the French Defense. White's early h-pawn push signals immediate attacking intentions, and by forcing Black to recapture with the king (7...Kxe7), White creates a lasting positional imbalance. The resulting middlegames are highly dynamic and tactical, revolving around White's attempts to exploit the exposed Black king versus Black's central counterplay and active pieces. This opening is perfect for aggressive, tactical players who are not afraid of complexity and enjoy fighting for the initiative from the very beginning.",
+      "description": "Black met White's early h-pawn advance with a blow in the centre, and White now takes the bishop on e7. Black normally recaptures with the king, because taking with the queen lets White's knight jump to b5 and aim at c7. The king is a little uncomfortable, but it's behind a solid row of pawns. White tries to use the open position of the king, and Black works to break up the pawns on d4 and e5.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -22140,9 +22140,9 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Continue the kingside attack with moves like g4, Qg4, and Rh3-g3 to pressure Black's displaced king.",
-        "Black: Undermine White's center with the ...f6 pawn break to open lines and activate the light-squared bishop.",
-        "White: Control the center, restrict the Nfd7, and exploit the weak light squares around the Black king.",
+        "White: After 7...Kxe7 play Qg4 to attack the g7-pawn, and bring the h1-rook into play with Rh3.",
+        "Black: Undermine White's centre with the ...f6 pawn break to open lines and activate the light-squared bishop.",
+        "White: Support the e5-pawn with f4 and use the dark squares, which are weaker now that Black's dark-squared bishop has gone. A knight on d6 would be very strong.",
         "Black: Create queenside counterplay with ...b5-b4 to distract White from the kingside and challenge the c3-knight."
       ],
       "version": "1.0",
@@ -70589,7 +70589,7 @@
     "name": "Philidor: Philidor Countergambit, Steinitz Variation",
     "scid": "C41e",
     "analysis_json": {
-      "description": "The Philidor Countergambit, Steinitz Variation, is a fiercely sharp and tactical line where Black immediately challenges White's central dominance with 3...f5. This opening leads to unbalanced, double-edged positions that demand precise calculation and a high tolerance for risk. It is best suited for aggressive, tactical players who thrive in chaotic battles and are willing to sacrifice positional stability for dynamic counterplay and the initiative.",
+      "description": "Philidor's idea of hitting the centre with the f-pawn is brave, but it leaves Black's king short of cover. White's knight has landed on g5 and the pawn on e5 is ready to advance. With 6.Nc3 White also puts pressure on Black's two centre pawns and may even sacrifice a knight on e4. Black has a strong-looking centre and hopes to use it once the king is safe. White is better here, and Black has little room for error.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -70631,8 +70631,8 @@
         "King Safety vs. Activity"
       ],
       "common_plans": [
-        "White: Challenge the center with f4, target the weak e6/f7 squares, develop rapidly to punish Black's provocative play.",
-        "Black: Support the d5-pawn with ...c6, challenge the g5-knight with ...h6, seek counterplay on the queenside and in the center."
+        "White: Push e6 to take away the f7-square and cut Black's position in two, or, if Black plays ...c6, sacrifice the c3-knight on e4, trade queens on d8 and fork king and rook with the other knight on f7.",
+        "Black: Hold the centre with ...c6, develop the kingside quickly, and use ...Nh6 to cover the weak light squares near the king if White's e-pawn advances."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:21:48.674Z"
@@ -164641,7 +164641,7 @@
     "name": "Ruy Lopez: Schliemann, 4.Nc3 fxe4 5.Nxe4 d5 6.Nxe5 ",
     "scid": "C63s",
     "analysis_json": {
-      "description": "This line of the Schliemann Defense explodes into a tactical firestorm where White sacrifices a piece for a powerful initiative and a direct attack on the Black king. Black accepts the material challenge but must defend with extreme precision to survive the onslaught and consolidate the extra piece. This opening is perfect for fearless, tactical players who enjoy navigating complex, double-edged positions where calculation is paramount.",
+      "description": "The Schliemann, also called the Jaenisch Gambit, has led to a sharp position known deep into the middlegame. White's knight on c6 attacks the queen on d8, and Black can't comfortably take it because the bishop on b5 would recapture with check and win the rook in the corner. Black moves the queen instead, usually to g5, where it attacks both the bishop on b5 and the pawn on g2. White is a pawn up, and Black has active play.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -164680,8 +164680,8 @@
         "Defensive Resilience"
       ],
       "common_plans": [
-        "White's Plan: Utilize the powerful knight on c6 and open lines to launch a swift attack against the uncastled Black king, often with moves like Qe2 or Qh5, aiming for a quick checkmate or regaining the sacrificed material with interest.",
-        "Black's Plan: Use the queen for active defense (e.g., ...Qg5), neutralize White's immediate threats, trade pieces to simplify the position, and consolidate the extra material to win the resulting endgame."
+        "White: Meet ...Qg5 with Qe2, protecting the b5-bishop and attacking e4. Then use f4 and d4 to open lines while the c6-knight can still leave with a discovered check.",
+        "Black: Play ...Qg5 to attack the b5-bishop and the g2-pawn at once, then develop with ...Nf6 to hold the e4-pawn, which cramps White's position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:01:25.487Z"
@@ -173992,7 +173992,7 @@
     "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 d6 7. O-O Bb6",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Lasker Defense is a highly respected and solid method of meeting the aggressive Evans Gambit. Black aims to consolidate their position, neutralize White's early initiative, and often prepares to return the gambit pawn to achieve equality. This opening leads to a complex strategic battle where Black must defend accurately against White's developmental advantage, making it ideal for resilient players who are comfortable absorbing pressure and steering the game towards a more positional struggle.",
+      "description": "Lasker's idea took much of the fun out of the Evans Gambit for White. The bishop drops back to b6, where it is out of the way of White's pawns and watches the pawn on d4, and Black is ready to give back the extra pawn. If White wins it back by trading on e5 and swapping queens, Black gets a comfortable endgame, because White's queenside pawns are split. So White usually has to look for ways to keep the queens on and the attack going.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -174035,10 +174035,10 @@
         "Attack on the f7-square"
       ],
       "common_plans": [
-        "White: Use the open b-file with Rb1, build a large center with d4 and e5, and develop an attack against the f7-pawn and Black's king.",
-        "Black: Develop safely with ...Nf6, prepare to return the gambit pawn to neutralize White's pressure, and challenge White's center with a timely ...d5 pawn break.",
-        "White: Maneuver the queen to b3 or a4 to create threats on the queenside and against f7.",
-        "Black: Trade pieces to ease the defensive task and aim for a favorable endgame, potentially with an extra pawn."
+        "White: Keep the queens on and the centre together. Moves like a4 and Qb3 build threats against the b6-bishop and the f7-pawn.",
+        "Black: Return the pawn at the right moment. After dxe5 dxe5 and a queen trade, the a2- and c3-pawns are weak and Black has the easier endgame.",
+        "White: Manoeuvre the queen to b3 or a4 to create threats on the queenside and against f7.",
+        "Black: Develop with ...Nf6 or ...Nge7 and castle, holding the extra pawn unless White pays a price to win it back."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:52:43.347Z"

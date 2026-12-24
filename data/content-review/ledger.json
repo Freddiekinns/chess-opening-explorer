@@ -53974,5 +53974,65 @@
     "verdict": "fixed",
     "contentHash": "daabad0c797931e1",
     "notes": "...c5 simply loses a pawn here; Black's usual plan is ...Nc6 with ...e5. White's plan gained long castling and h4."
+  },
+  "rnbqk2r/ppp1ppbp/6p1/8/3P4/2n3P1/PP2PPBP/R1BQK1NR w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "7e5c72f505bddcbf",
+    "notes": "The b-file is half-open (Black has a pawn on b7); plan 4 was generic. The usual e3 and Ne2 set-up is now named."
+  },
+  "r1bqkbnr/ppp3pp/2N5/1B6/4p3/8/PPPP1PPP/R1BQK2R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "245be08a38f00839",
+    "notes": "White hasn't sacrificed a piece; material is level apart from White's extra pawn, and Black's queen is attacked by the c6-knight."
+  },
+  "r2qkb1r/pp2pppp/1nn5/8/3P4/1QN2P2/PP3P1P/R1B1KB1R w KQkq - 1 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1d5f011540a38c02",
+    "notes": "The d5 push, White's main idea against the c6-knight, was missing; the g-file is half-open, and d4 is attacked at once."
+  },
+  "rnbqk2r/pp1nBppp/4p3/2ppP3/3P3P/2N5/PPP2PP1/R2QKBNR b KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6da70180bb833e35",
+    "notes": "The weak squares after the bishop trade are dark, not light, and g4 with Qg4 can't both be played."
+  },
+  "r1bqk1nr/ppp2ppp/1bnp4/4p3/2BPP3/2P2N2/P4PPP/RNBQ1RK1 w kq - 2 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3fca36f99a6c40fd",
+    "notes": "The b6-bishop blocks the b-file, and Black's main point is the endgame after giving the pawn back, which wasn't mentioned."
+  },
+  "r1bq1rk1/1pp1ppbp/p1np1np1/8/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "7a2da5dd49cbc172",
+    "notes": "a3 doesn't restrain ...b5; White's plan now meets it with cxb5 and a rook on c1. Overview was generic."
+  },
+  "rn1qkb1r/pp3ppp/3pbn2/4p3/4P3/1N3P2/PPP3PP/RNBQKB1R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8f7e3c389f55df7d",
+    "notes": "Plan 2 talked of Black blockading d5, plan 3 wrote castling as 0-0, and plan 4 named no real target; ...a5 is now given."
+  },
+  "rnbqkbnr/ppp3pp/8/3pP1N1/4p3/2N5/PPP2PPP/R1BQKB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c4de6168be5cc284",
+    "notes": "The main ideas, the e6 push and the knight sacrifice on e4 that ends in a fork on f7, were missing; f4 is not White's idea here."
+  },
+  "rnbqkbnr/1pp1pppp/p7/8/2pPP3/5N2/PP3PPP/RNBQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6565731c3e590a4b",
+    "notes": "White's plan was generic; it now names a4 against ...b5 and Bxc4."
+  },
+  "rnbqkbnr/2pppBpp/p7/1p6/4P3/8/PPPP1PPP/RNBQK1NR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "86769c9234a50f0c",
+    "notes": "Missed the point of the sacrifice: Qh5+ and Qd5+ attack the king and the a8-rook together, because ...b5 has opened the diagonal."
   }
 }

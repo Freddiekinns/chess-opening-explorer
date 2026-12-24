@@ -87578,7 +87578,7 @@
     "name": "Sicilian: Maroczy Bind, 7.Nc3 O-O 8.Be2 d6 9.O-O Bd7 10.Qd2 Nxd4, 12.f3 a5 13.b3",
     "scid": "B38z",
     "analysis_json": {
-      "description": "The Maroczy Bind is a classic positional weapon against the Sicilian, aiming to clamp down on Black's central counterplay with the c4 and e4 pawns. This specific variation leads to a sophisticated strategic battle where White solidifies their space advantage with f3 and b3, while Black seeks to undermine White's structure, often by targeting the queenside. This opening is perfect for patient, strategic players who excel at maneuvering, understanding pawn breaks, and slowly building pressure.",
+      "description": "The Maroczy Bind is all about space. White's pawns on c4 and e4 stop Black from freeing the game with ...d5 and keep the black pieces a little short of room. Black has already traded a pair of knights to ease the squeeze and would like to trade the bishops on the long diagonal too. The pawn on a5 holds back White's queenside pawns and gives Black's knight a safe square on c5. White has the more comfortable game, but turning the extra space into something real takes time and care.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -87620,10 +87620,10 @@
         "The battle of the light-squared bishops"
       ],
       "common_plans": [
-        "White: Prepare queenside expansion with a3 and b4, reroute the c3 knight, and improve the position of the dark-squared bishop (e.g., Be2-f1-g2).",
-        "Black: Prepare the ...b5 pawn break to challenge White's queenside control, reroute the knight to d7, and create counterplay on the queenside using the a-file.",
-        "White: Exert long-term pressure on the d6 pawn and restrict Black's pieces.",
-        "Black: Exchange pieces to relieve the space disadvantage and aim for an endgame where White's pawn weaknesses (like b3) can be exploited."
+        "White: Meet ...Nd7 with Be3 to avoid the bishop trade, then prepare a3 and b4 to push a black knight from c5.",
+        "Black: Play ...Nd7 to offer the trade of dark-squared bishops, and settle the knight on c5.",
+        "White: Look for Nd5, because taking the knight gives White a pawn on d5 and pressure down the e-file towards e7.",
+        "Black: Push ...a4 when it's possible to break up White's queenside pawns and open the a-file for the rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:06:13.786Z"
@@ -89528,7 +89528,7 @@
       "icsbot": "Jaffe Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Jaffe Variation is a sharp and ambitious response within the Pin Variation of the Sicilian. By immediately striking at the center with 6...e5, Black aims to seize the initiative and create dynamic, unbalanced positions. This line leads to a complex tactical battle where Black's piece activity is pitted against White's potential to exploit the newly created weaknesses in Black's pawn structure, particularly the d6-square.",
+      "description": "The Pin Variation puts early pressure on White's knight on c3, and Jaffe's idea adds a push of the e-pawn that attacks the other knight as well. Black has moved the same pawn twice, which costs time and leaves the d5-square without a pawn to guard it from e6. White's knight can go to f5, b3 or back to e2, and White is slightly better after any of them. Black's best hope is to get the d-pawn to d5 quickly. If that works, the pieces come out freely and the lost time hardly matters.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -89570,8 +89570,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Challenge the e5-pawn, control the weakened d5-square, and target the backward d6-pawn. Develop quickly to exploit Black's structural weaknesses before their piece activity becomes overwhelming.",
-        "Black: Maintain the initiative by using active pieces to pressure White's center and kingside. Justify the e5-pawn push by creating immediate tactical problems and preventing White from consolidating."
+        "White: Move the attacked knight to e2 or f5, castle, and fight for the d5-square before Black can use it.",
+        "Black: If the knight goes to e2, play ...d5 at once to trade off White's e4-pawn and open the way for the c8-bishop. If it goes to f5, castle and take on c3 before playing ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:16:56.575Z"
@@ -134141,7 +134141,7 @@
     "name": "Sicilian: Scheveningen, 6.f4 Nc6 7.Be3 Be7",
     "scid": "B82",
     "analysis_json": {
-      "description": "The Sicilian Scheveningen with 6.f4 is a classic and sharp battleground where White's aggressive intentions are declared early. White aims to use the f-pawn to support a kingside attack, often with a pawn storm, while Black maintains a flexible and resilient central structure, preparing to counterattack on the queenside or strike back in the center with ...d5. This opening leads to highly complex and dynamic middlegames, rewarding players who thrive on tactical calculation and are adept at balancing attack and defense.",
+      "description": "White has pushed the f-pawn early against the Scheveningen, which makes an attack on the kingside the natural plan. The next step is often the queen move to f3, followed by castling on the queenside. Black's small pawn centre on d6 and e6 is hard to break through and covers the squares White would like to use. Behind it Black finishes developing and waits for a chance to hit back in the middle. If Black gets in ...d5 or ...e5 under good conditions, White's attack often runs out of steam.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -134181,10 +134181,10 @@
         "Prophylaxis and Defense"
       ],
       "common_plans": [
-        "White: Launch a kingside attack, often initiated by g4-g5, to open files against the Black king, while controlling the center and preventing the ...d5 break.",
+        "White: Push g4-g5 to drive the knight from f6 and open lines towards Black's king.",
         "Black: Maintain a solid defensive posture, prepare the central liberating break ...d6-d5, and create counterplay on the queenside using the c-file and the ...b5 pawn push.",
-        "White: Maneuver pieces like Qf3-g3 to build pressure and target weaknesses like the e6 and d6 pawns.",
-        "Black: Systematically challenge White's space advantage, trade key attacking pieces, and aim to transition into a favorable endgame if the attack is repelled."
+        "White: Play Qf3 and O-O-O, then move the queen to g3 to bear down on the g7-pawn.",
+        "Black: Trade knights with ...Nxd4 and follow with ...e5, which attacks the bishop on d4 and the f4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:30:52.729Z"

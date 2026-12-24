@@ -56674,5 +56674,65 @@
     "verdict": "fixed",
     "contentHash": "9bfda6069e8e6db2",
     "notes": "Overview placed the pin on the c-file; the bishop on b5 pins the c6-knight along the diagonal. Plans 2 and 4 were generic."
+  },
+  "rnbq1rk1/ppppp1bp/5np1/5p2/2PP4/2N3PN/PP2PPBP/R1BQK2R b KQ - 5 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "27b730d0eb82a644",
+    "notes": "Knight reaches f2 only after f3; the more common f4 post, eyeing e6, was missing."
+  },
+  "rnbqkb1r/ppp3pp/4pn2/3p1p2/2PP4/6PN/PP2PPBP/RNBQK2R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "15a76613bf2aeeb7",
+    "notes": "Plan 2 put a black knight on e5, White's outpost; the point of Nh3, trading bishops with Bf4, was missing."
+  },
+  "r2q1rk1/1p2ppbp/2bp1np1/p7/2PBP3/1PN2P2/P2QB1PP/R4RK1 b - - 0 13": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "514f41a1b9bf472d",
+    "notes": "Plan 1 called the e2-bishop dark-squared; trading on the dark squares and the a3-b4 plan are now explained."
+  },
+  "r1bq1rk1/ppp1p1bp/5np1/3Ppp2/2P1P3/2N3P1/PP3PBP/R1BQ1RK1 b - - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4724d1c0ed7fa42a",
+    "notes": "Plan 1 pressed a d6-pawn Black no longer has; ...f4 is possible at once."
+  },
+  "r1bq1rk1/pp1n1ppp/2pbpn2/8/2BPP3/2N2N2/PP3PPP/R1BQ1RK1 b - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a6b94876389d17b7",
+    "notes": "Plans did not say why ...e5 comes at once or how White meets it."
+  },
+  "rnbq1rk1/pp3pbp/3p1np1/2pp2B1/2P1P3/2N2N2/PP2BPPP/R2QK2R w KQ - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d0a58e2d60ff5e33",
+    "notes": "Plan 1 had White controlling a closed d-file; plan 3 did not name the c4-square; White's three recaptures were not mentioned."
+  },
+  "rnbqkb1r/ppp1pp1p/1n4p1/8/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "78f0aaf95411af5b",
+    "notes": "c-file is half-open, not open; plans 1, 3 and 4 were vague."
+  },
+  "r1bqk2r/pp2ppbp/2n2np1/2pp4/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ee1123eb09bbca75",
+    "notes": "Plan 2 listed ...d5, already played; overview and plans did not explain the play after the knight trade."
+  },
+  "r1bqk2r/pp2bppp/2nppn2/8/3NPP2/2N1B3/PPP3PP/R2QKB1R w KQkq - 3 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "16a270c446dbd0dc",
+    "notes": "Plans 3 and 4 were vague and the overview did not name ...e5 or White's queenside castling."
+  },
+  "rnbqk2r/pp1p1ppp/5n2/4p3/1b1NP3/2NB4/PPP2PPP/R1BQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a148133b404e027e",
+    "notes": "Plan 1 targeted a d6-pawn; Black's pawn is on d7 and heads for d5."
   }
 }

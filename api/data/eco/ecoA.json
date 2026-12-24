@@ -41195,7 +41195,7 @@
       "icsbot": "Czech Variation, English "
     },
     "analysis_json": {
-      "description": "The Anglo-Grünfeld Variation is a sophisticated and flexible system where White's hypermodern fianchetto setup clashes with Black's Grünfeld-inspired central challenge. The game revolves around a strategic battle for control of the long diagonals and the key d5 square, leading to complex maneuvering and long-term planning. This opening is perfect for patient, strategic players who excel at understanding subtle positional nuances and accumulating pressure over time.",
+      "description": "Black has borrowed an idea from the Grünfeld, but White hasn't put a pawn on d4, so there is no big centre to attack. That is the attraction of this English move order. The knight has already dropped back to b6, where it keeps an eye on c4 and avoids a trade. The bishop on g2 looks all the way down to b7, and White's half-open c-file adds to the pressure on that side. White can stay flexible with d3 or take the centre after all with d4. Black has a solid position and needs to develop without letting the queenside get tied down.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -41237,10 +41237,10 @@
         "Asymmetrical Pawn Structure"
       ],
       "common_plans": [
-        "White often plays d2-d4, transposing to a Grünfeld structure where the Bg2 exerts immense pressure on the long diagonal.",
-        "Black aims to complete development with ...Bg7 and ...O-O, followed by challenging White's central influence with a timely ...c5 pawn break.",
-        "White will frequently target Black's queenside, using the open c-file and moves like b4 to create weaknesses.",
-        "Black seeks counterplay by rerouting the Nb6 knight and using their active pieces to attack White's extended center."
+        "White: Take the centre with d4, or keep it quiet with d3, Nf3 and O-O and let the g2-bishop press on b7.",
+        "Black: Develop with ...Bg7, ...O-O and ...Nc6, then claim space with ...e5.",
+        "White: Put a rook on the half-open c-file and use Be3 and Na4 to fight for the c5-square.",
+        "Black: Hit a white pawn on d4 with the g7-bishop and ...Nc6, as in a normal Grünfeld."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:14:06.386Z"
@@ -71102,7 +71102,7 @@
     "name": "English: Symmetrical, Main Line, 6.O-O d5",
     "scid": "A38d",
     "analysis_json": {
-      "description": "The Symmetrical English with 6...d5 is a highly respected and theoretically rich system where Black immediately challenges White's central influence. This move breaks the symmetry and leads to a complex strategic battle, often revolving around control of the d5 square and the long diagonal. The resulting positions are ideal for players who appreciate nuanced maneuvering, understanding pawn structures, and fighting for the initiative in a balanced, yet dynamic, setting.",
+      "description": "After five moves of copying, Black is the first to break the symmetry. Pushing the d-pawn takes a share of the centre and usually leads to a round of trades on d5. White is a move ahead and has the bishop on g2 behind the knight on f3, so if the black queen lands on d5 it can be hit by a knight move. This gives White a slight initiative. Black's position is healthy and the open centre means pieces come out easily, so careful play should lead to a level game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -71143,8 +71143,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Exchange on d5 (cxd5) and challenge Black's resulting piece on that square. White often prepares the d2-d4 pawn break to open the center and activate the g2-bishop, while also eyeing pressure on the c-file.",
-        "Black: Break the symmetry with ...d5 to fight for central space and equality. After the exchange on d5, Black will aim to maintain a strong piece on that square, complete development smoothly, and neutralize White's pressure on the long diagonal and c-file."
+        "White: Play 7.cxd5 Nxd5 8.Nxd5 Qxd5 9.d3, then use Be3 and moves of the f3-knight to trouble the queen on d5. A sharper choice is 7.d4.",
+        "Black: Recapture on d5 with the knight, castle, and move the queen in good time before White's f3-knight uncovers the g2-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:11:35.704Z"
@@ -143035,7 +143035,7 @@
     "name": "Dutch: Leningrad, 4.Bg2 Bg7 5.Nc3 O-O 6.Nh3",
     "scid": "A86",
     "analysis_json": {
-      "description": "The Leningrad Dutch with 6.Nh3 is a sophisticated and flexible system for White, aiming to control the center and prepare the crucial e2-e4 pawn break. By placing the knight on h3, White intends to reroute it to f2, bolstering the center and keeping an eye on the g4 square, which sidesteps many of Black's typical aggressive ideas. This opening leads to a complex, strategically dense middlegame, ideal for players who enjoy maneuvering and fighting for long-term positional advantages in double-edged structures.",
+      "description": "White develops the knight to h3 so that the bishop on g2 keeps its view of the long diagonal and the f-pawn can still move. From there the knight can go to f4, where it looks at the soft e6-square in Black's camp. The Leningrad Dutch gives Black an active bishop on g7 and good chances on the kingside, but the pawn on f5 has left holes behind it, and White's knight is heading for one of them. White usually gains space with d5. Black tries to break with the e-pawn before that grip becomes uncomfortable.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -143075,10 +143075,10 @@
         "Fianchetto Bishop Duel"
       ],
       "common_plans": [
-        "White: Complete the Nh3-f2 maneuver, followed by O-O and preparing the central e2-e4 pawn break to challenge Black's setup.",
-        "Black: Prepare the ...e7-e5 counter-break, often preceded by ...d6, to fight for the center and activate the light-squared bishop.",
-        "White: Use the g2-bishop to control the long diagonal and pressure Black's queenside after the center opens.",
-        "Black: Seek kingside counterplay, sometimes with ...h6 and ...g5, to attack the white king, especially if White is slow to consolidate the center."
+        "White: Play Nf4 and d5 to put pressure on the e6-square, which Black's f-pawn can no longer cover.",
+        "Black: Play ...d6, which opens the c8-bishop's diagonal, and prepare ...e5 to challenge the centre.",
+        "White: Prepare e2-e4 with f3, and use f2 as another square for the h3-knight.",
+        "Black: Gain space with ...h6 and ...g5, taking the f4-square away from the h3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:10:54.315Z"
@@ -146350,7 +146350,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 Nc6 8.d5 Ne5 9.Nxe5 dxe5 10.e4",
     "scid": "A89",
     "analysis_json": {
-      "description": "This line of the Leningrad Dutch leads to a highly complex and strategically rich middlegame. White establishes a powerful pawn center with d5 and e4, aiming to restrict Black's pieces and exploit the potential weakness of the e5-pawn. Black, in turn, accepts a unique pawn structure to gain dark-square control and launch a potent kingside attack, often initiated by the ...f4 pawn break. This opening is perfect for ambitious, strategic players who thrive in unbalanced positions and enjoy long-term planning and sharp, double-edged struggles.",
+      "description": "Trading knights on e5 has given Black doubled e-pawns, but they aren't as bad as they look. The front pawn holds d4 and f4, and Black can push the f-pawn to f4 straight away to start an attack. White's trumps are on the other side. The pawns on c4 and d5 can roll forward with help from the b-pawn, and there is little to stop them. White is a shade better, though anyone sitting under a pawn on f4 will feel nervous. It is one of the most combative main lines of the Leningrad Dutch.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -146390,8 +146390,8 @@
         "Exploiting Pawn Weaknesses"
       ],
       "common_plans": [
-        "White: Expand on the queenside with b2-b4, challenge the e5-pawn with f2-f3, and control the d-file to pressure the weak d6-pawn.",
-        "Black: Prepare and execute the ...f4 pawn break to open the f-file for an attack on the white king, control the dark squares, and create counterplay against White's center."
+        "White: Push b4 and c5 on the queenside, where White has more pawns and Black has few defenders.",
+        "Black: Play ...f4 and support it with ...g5, opening lines towards White's king and shutting in the c1-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:29:14.674Z"
@@ -147359,7 +147359,7 @@
     "name": "Dutch: 2.c4 Nf6 3.g3 e6 4.Bg2 d5 5.Nh3",
     "scid": "A90",
     "analysis_json": {
-      "description": "The 5.Nh3 variation against the Dutch Stonewall is a modern and flexible system for White. Instead of the standard 5.Nf3, White keeps the f-pawn free to support a central break with f3 and e4, aiming to dismantle Black's rigid pawn structure and exploit the weak e5 square. This opening leads to a complex strategic battle, ideal for patient players who enjoy subtle maneuvering and long-term planning to outplay their opponents.",
+      "description": "Against the Stonewall, White puts the knight on h3 for a very practical reason. Black's best minor piece is the bishop that is about to come to d6, and White wants to trade it off by playing Bf4. If Black captures there, the knight takes back and lands on a fine square. Black's pawns on d5, e6 and f5 give a firm hold on e4 but leave a hole on e5. White has a small, lasting edge. Black looks for play on the kingside, and must find something useful for the bishop on c8, which is stuck behind its pawns.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -147399,8 +147399,8 @@
         "Knight Maneuvering"
       ],
       "common_plans": [
-        "White: Prepare and execute the e2-e4 pawn break, often supported by f2-f3. Control the e5-square and use it as an outpost. Exchange Black's strong dark-squared bishop.",
-        "Black: Solidify control over the e4-square, often placing a knight on it. Use the e5-square as an outpost for a knight. Prepare a kingside attack, sometimes with ...g5. Solve the problem of the 'bad' c8-bishop, often via ...b6 and ...Ba6."
+        "White: Offer a trade of dark-squared bishops with Bf4, then use a knight on e5 or f4 against the weakened dark squares.",
+        "Black: Complete the Stonewall with ...c6 and ...Bd6, put a knight on e4, and activate the c8-bishop with ...b6 and ...Ba6 or by bringing it round to the kingside behind the pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:35:08.154Z"

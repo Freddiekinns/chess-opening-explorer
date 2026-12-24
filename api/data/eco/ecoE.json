@@ -9998,7 +9998,7 @@
     "name": "Catalan: Closed, 7.Qc2 c6 8.Bf4 b6",
     "scid": "E08j",
     "analysis_json": {
-      "description": "This variation of the Closed Catalan represents a sophisticated and highly strategic battle. White develops the dark-squared bishop to the active f4-square, controlling the key e5-square, while Black responds with the solid ...b6, preparing to fianchetto their own light-squared bishop to challenge White's powerful Catalan bishop. The resulting game is a deep, maneuvering struggle focused on pawn structure, piece activity, and long-term plans, making it ideal for patient, strategic players who excel at accumulating small advantages.",
+      "description": "Black has set up a sturdy wall of pawns and is about to solve the usual Catalan problem, the bishop on c8. From b7 or a6 that bishop will finally have something to do. White's bishop has gone to f4, outside the pawn chain, where it helps control e5. White has more room and easier development, so Black needs to find a good moment to break with the c-pawn. If Black never manages it, the position stays cramped. If it works, the chances are about level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -10040,10 +10040,10 @@
         "Timing of central pawn breaks (e.g., e3-e4 for White)"
       ],
       "common_plans": [
-        "White: Complete development with Rd1, place a knight on e5, and prepare the central e3-e4 pawn break to open the position for the Bg2.",
-        "Black: Complete the fianchetto with ...Bb7, challenge White's central control with moves like ...Ne4, and seek counterplay on the c-file or through queenside expansion with ...a5-a4.",
-        "White: Reposition the f3-knight (e.g., to d2) to support the e4-break and control the c4-square.",
-        "Black: Neutralize White's Bf4 bishop via exchange or by challenging its scope, often preparing the freeing ...e5 pawn break."
+        "White: Play Rd1 and Nc3, then prepare e4 to open the position for the g2-bishop.",
+        "Black: Develop with ...Bb7 and ...Rc8, then break with ...c5 to open the c-file.",
+        "White: Put the f3-knight on e5, where the f4-bishop supports it.",
+        "Black: Chase the f4-bishop with ...Nh5, or play ...Ba6 to attack the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:42:56.361Z"
@@ -27246,7 +27246,7 @@
     "name": "Queen's Indian: Capablanca, 6...Bxd2+ 7.Qxd2 O-O",
     "scid": "E16q",
     "analysis_json": {
-      "description": "The Capablanca variation of the Queen's Indian is a testament to solid, strategic chess, aiming for equality and a quiet game. By immediately trading the light-squared bishop, Black creates a robust pawn structure and avoids sharp complications, focusing on long-term maneuvering. This opening is perfect for patient, positional players who excel at neutralizing their opponent's initiative and outplaying them in technically complex middlegames and endgames.",
+      "description": "The dark-squared bishops have been swapped, which takes some of the tension out of the game and gives Black a little more room. White recaptured with the queen so that the other knight can still go to c3. Black, for the moment, has kept the centre pawns at home and can choose between a set-up with ...d6 and one with ...d5. White has a small space advantage and would like to push the e-pawn. Black's bishop on b7 and knight on f6 both make that harder.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -27285,9 +27285,9 @@
         "Simplification strategy"
       ],
       "common_plans": [
-        "Black's plan: Solidify the center with ...d6 and ...Nbd7, followed by the ...c5 or ...e5 pawn breaks to challenge White's control.",
-        "White's plan: Complete development with Nc3 and O-O, then use the bishop pair and a potential e4 push to create central pressure.",
-        "Both sides often maneuver to control the open c-file after a potential ...c5xd4 exchange."
+        "Black: Set up with ...d6 and ...Nbd7, then break with ...e5 or ...c5.",
+        "White: Castle, play Nc3, and prepare e4 with Qc2.",
+        "Black: Play ...Ne4 to stop White's e-pawn and trade another pair of pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:17:23.864Z"
@@ -30814,7 +30814,7 @@
     "name": "Queen's Indian: 7.Nc3 Ne4 8.Bd2",
     "scid": "E18m",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian is a sophisticated and strategic battleground, epitomizing a game of high-level maneuvering. By challenging White's central knight with 7...Ne4, Black seeks to clarify the central tension and ease their position, while White's 8.Bd2 is a flexible and solid reply that avoids structural weaknesses. The resulting middlegames are rich in positional nuance, ideal for patient players who excel at long-term planning, understanding minor piece imbalances, and fighting for control of key squares.",
+      "description": "Black's knight jumps into e4 before White can push a pawn there, which is the whole point of the Queen's Indian. White's quiet bishop move means that if the knights come off on c3, the bishop recaptures and the pawns stay tidy. Black can support the knight with the f-pawn or the d-pawn, or bring the other bishop to f6 to look at d4. White has a little more space and hopes to drive the knight away. Neither king is in any danger yet, so it comes down to who controls that one central square.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -30857,10 +30857,10 @@
         "Minor piece exchanges"
       ],
       "common_plans": [
-        "White: Challenge Ne4 with Qc2, control the center, and prepare a queenside expansion or a central e4-break.",
-        "Black: Exchange on c3, solidify with ...f5 to control e4, or challenge the center with a ...c5 pawn break.",
-        "White: Recapture on c3 with the bishop to maintain structural integrity and develop the queenside.",
-        "Black: Reroute the light-squared bishop (e.g., to f6) to challenge White's central pawns and g2-bishop."
+        "White: Challenge the e4-knight with Qc2, and advance the e-pawn if Black gives up control of that square.",
+        "Black: Hold the e4-square with ...f5, or trade on c3 and break with ...c5.",
+        "White: Recapture on c3 with the bishop, which keeps the queenside pawns intact.",
+        "Black: Play ...Bf6 to put pressure on the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:37:44.096Z"

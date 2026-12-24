@@ -55354,5 +55354,65 @@
     "verdict": "fixed",
     "contentHash": "81b035b4d75a016b",
     "notes": "Called the pawn structure symmetrical and tied an IQP to cxd5, which doesn't give one here; Ne5 and the Bb2 set-up were missing."
+  },
+  "rnbqk1nr/pppp1ppp/8/2b1p3/1PB1P3/8/P1PP1PPP/RNBQK1NR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6ceff7e55adefbbf",
+    "notes": "Never said how the line differs from the Evans Gambit; Black's plans named no concrete way to meet c3 and d4."
+  },
+  "rn1q1rk1/pbppbppp/1p2p3/8/2PPn3/2N2NP1/PP1BPPBP/R2Q1RK1 b - - 8 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b8405d2d92ba9a58",
+    "notes": "Black plan 4 rerouted the light-squared bishop to f6, a square only the e7-bishop can reach; plan 1 offered a vague choice of ideas."
+  },
+  "r1bq1rk1/p2nbppp/1pp1pn2/3p4/2PP1B2/5NP1/PPQ1PPBP/RN3RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8e82e39ae1f61d0a",
+    "notes": "Overview was brochure text; plans had a sleepy 'e3-e4' and a vague way to deal with the f4-bishop. ...Nh5 and ...Ba6 were missing."
+  },
+  "rn1q1rk1/pbpp1ppp/1p2pn2/8/2PP4/5NP1/PP1QPPBP/RN2K2R w KQ - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "936d84fdfc83d39e",
+    "notes": "Said the light-squared bishop was traded and gave White the bishop pair; it was dark-squared bishop for dark-squared bishop, so nobody has the pair."
+  },
+  "r1bqkb1r/1p3ppp/p1nppn2/8/2P1P3/N1N5/PP3PPP/R1BQKB1R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "824bd9bbc9e863db",
+    "notes": "Overview left out the knight on a3, the cost of the bind; plans were general and Black's ...d5 pawn sacrifice wasn't mentioned."
+  },
+  "r1bqnrk1/pp2ppbp/2np2p1/2p5/2P1P3/2NP2P1/PP2NPBP/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0e82562c92c23ca3",
+    "notes": "Overview didn't explain the ...Ne8 retreat fully or White's hole on d4, which Black's knights head for."
+  },
+  "rnb1k2r/1pq1bppp/p2ppn2/8/3NPP2/2N5/PPP1B1PP/R1BQ1RK1 w kq - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b600ee5904b2c225",
+    "notes": "Suggested g4 as the Keres Attack, which is an early 6.g4 before castling; here White has castled short and the attack runs through Qe1-g3 and e5."
+  },
+  "r2qk2r/pppb1ppp/3b4/3p4/3Pn3/3B4/PPP2PPP/RNBQ1RK1 w kq - 2 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d85faf2d01bfde66",
+    "notes": "Talked of a semi-open d-file, but both d-pawns are on it and the open file is the e-file; the pawn Black offers on d5 and White's c4 were not explained."
+  },
+  "rnbqkb1r/3ppppp/5n2/1ppP4/8/5P2/PP2P1PP/RNBQKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "7cc4cfede457ab15",
+    "notes": "Treated Black as a pawn down, but ...axb5 has just won the pawn back; the race between e4 with Bxb5 and ...Qa5+ with ...b4 was missing."
+  },
+  "rnbqkbnr/p2ppppp/1p6/2p5/4P3/1P6/P1PP1PPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "5e46d0e7112860ad",
+    "notes": "The e5 'critical outpost' plan was filler, and nothing said that ...Bb7 attacks the e4-pawn, which White must then protect."
   }
 }

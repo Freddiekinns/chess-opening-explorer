@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/pp1n1pbp/2pp1np1/3Pp3/2P1P3/2N1BN2/PP2BPPP/R2Q1RK1 b - - 0 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.Be3 c6 9.d5",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The ...Ng4 jump against the e3-bishop, a main idea here, was missing; prefixes were in the wrong form.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1pppbp/2n3p1/8/3NP1n1/1BN1B3/PPP2PPP/R2QK2R w KQ - 8 9",
+      "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 O-O 8.Bb3 Ng4",
+      "eco": "B35",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Said White loses the d4-knight for the bishop pair, but skipped that the g4-knight is simply taken. White's Qh4 plan was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/8/1bBPP3/5N2/PP3PPP/RNBQ1K1R b kq - 2 7",
+      "name": "Italian Game: Giuoco Piano, Cracow Variation",
+      "eco": "C54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's Re1 is blocked by the king on f1, and 'the king supports the e-pawn' was wrong. Black's queenside castling plan was far-fetched.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k1nr/pp1pppbp/6p1/q1p5/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 2 5",
+      "name": "Modern Defense: Modern Pterodactyl",
+      "eco": "B06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plans bundled several loose ideas; Bd2's discovered attack and the ...Bxc3+ threat were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1k1nr/pp1pppbp/6p1/q1p5/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 3 5",
+      "name": "Modern Defense: Pterodactyl Variation",
+      "eco": "B27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plan to use f3 is impossible while the knight stands there; Black's ...a6 and ...b5 was vague.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/8/3n4/2pP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 4 5",
+      "name": "QGA: 4.Nc3 Nd5",
+      "eco": "D24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's follow-up ...b5 to hold the c4-pawn and White's a4 reply were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/4pp1p/3p1np1/2pP4/4P3/2N5/PP2NPPP/R1BQ1K1R b kq - 1 9",
+      "name": "Benko Gambit Accepted: Yugoslav",
+      "eco": "A59",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of 9.Nge2 and White's king walk weren't explained; both plans were single long lists.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r4rk1/ppq1ppbp/3pbnp1/8/3BP1P1/2N2P2/PPPQ3P/1K1R1B1R b - - 0 12",
+      "name": "Sicilian: Dragon, Yugoslav, 9.O-O-O Nxd4: 11.Kb1 Qc7 12.g4",
+      "eco": "B76",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's immediate ...b5 loses a pawn and needs preparation; the g5 and Nd5 plan and the attack on a2 were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1pp1/4pn1p/2p5/3P3B/2P2N2/PP2PPPP/RN1QKB1R b KQkq - 1 5",
+      "name": "Torre Attack: 3...c5 4.c3 h6 5.Bh4",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans had no prefixes, and ...Qb6 against b2, the drawback of Bh4, was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp1n1ppp/2pbpn2/8/2PPN3/3B1N2/PP3PPP/R1BQK2R b KQkq - 0 8",
+      "name": "Semi-Slav: Chigorin, 7.e4 dxe4 8.Nxe4",
+      "eco": "D46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Recommended supporting the knight with f2-f3, impossible with a knight on f3, and ...f5 after the trade, which weakens Black for nothing.",
+      "severity": "substantive"
+    }
+  ]
+}

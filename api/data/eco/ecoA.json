@@ -98369,7 +98369,7 @@
     "name": "Torre Attack: 3...c5 4.c3 h6 5.Bh4",
     "scid": "A46t",
     "analysis_json": {
-      "description": "The Torre Attack with 3...c5 and 5.Bh4 is a flexible and strategic system for White, aiming for solid development and long-term pressure. By maintaining the bishop on the h4-d8 diagonal, White keeps an eye on Black's kingside and central setup, while Black's moves challenge White's central control and question the bishop's placement. This opening leads to a nuanced, strategic battle where understanding pawn structures and piece placement is more critical than sharp, immediate tactics, making it ideal for players who enjoy building an advantage methodically.",
+      "description": "White follows the Torre recipe: develop the bishop early, support the centre with a small pawn triangle, and bring the pieces out behind it. Black has questioned the bishop, and it has stayed on the diagonal towards d8. That keeps the knight on f6 pinned for now, but it also leaves the pawn on b2 without its usual defender. Black has already challenged the centre with the c-pawn. White hopes for a small but steady initiative on the kingside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98409,10 +98409,10 @@
         "The role of the light-squared bishops"
       ],
       "common_plans": [
-        "White aims to complete development with e3, Nbd2, Bd3, and O-O, controlling the center and preparing a potential e4 push.",
-        "Black often plays ...b6 and ...Bb7 to fianchetto the light-squared bishop, followed by ...d5 to challenge White's central pawn on d4.",
-        "White may play a4 to prevent Black's queenside expansion with ...b5.",
-        "Black can consider the ...g5 push at an opportune moment to harass or trap White's bishop on h4."
+        "White: Complete development with e3, Nbd2, Bd3 and O-O, then prepare an e4 push.",
+        "Black: Attack the b2-pawn with ...Qb6, since White's dark-squared bishop no longer guards it.",
+        "Black: Chase the h4-bishop with ...g5, followed by ...Ne4 or ...Nh5 to trade it off.",
+        "Black: Develop with ...b6 and ...Bb7 to control the e4-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:04:30.463Z"
@@ -118600,7 +118600,7 @@
       "chronos": "Benko gambit: Ne2 variation"
     },
     "analysis_json": {
-      "description": "The Yugoslav Variation is a mainline response to the Benko Gambit where White accepts the pawn and builds a strong center. Black's compensation is purely positional, based on long-term pressure along the a- and b-files, a powerful fianchettoed bishop, and the disruption of White's pawn structure. This opening is perfect for strategic players who are comfortable playing with a material deficit in exchange for lasting initiative and control over key files and diagonals.",
+      "description": "White has lost the right to castle by taking back on f1 with the king, but that is less serious than it looks. The king will walk to g2 behind a pawn on g3, and the knight on e2 leaves the f-pawn free to advance. White is a pawn up with a strong centre. Black has what every Benko player wants: open files on the queenside, a bishop coming to g7 and easy moves. The pressure tends to last even after the queens come off.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -118640,8 +118640,10 @@
         "Compensation"
       ],
       "common_plans": [
-        "Black: Exert pressure on the a/b-files with rooks, activate the g7 bishop, and challenge White's center with a timely ...e6 pawn break.",
-        "White: Consolidate the extra pawn, complete development with g3 and Kg2, neutralize queenside pressure, and use the central space advantage to create counter-chances."
+        "White: Play g3 and Kg2 to finish 'castling by hand' and connect the rooks.",
+        "Black: Develop with ...Bg7, ...O-O and ...Nbd7, then line up the queen and rooks on the a- and b-files.",
+        "White: Blunt the queenside pressure with Rb1 and b3.",
+        "Black: Bring a knight to e5 by way of ...Ng4 or ...Nd7, aiming for the d3- and c4-squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:32:02.112Z"

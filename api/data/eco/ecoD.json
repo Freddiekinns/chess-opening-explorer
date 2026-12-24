@@ -43125,7 +43125,7 @@
     "name": "QGA: 4.Nc3 Nd5",
     "scid": "D24a",
     "analysis_json": {
-      "description": "The 4...Nd5 variation is a rare and provocative sideline in the Queen's Gambit Accepted, designed to immediately challenge White's central control and disrupt standard development. Black's knight sortie aims to create unbalanced, tactical positions, steering the game away from mainstream theory. This opening suits creative and tactical players who enjoy surprising their opponents and are comfortable navigating complex, double-edged situations, even if it means accepting a slight objective disadvantage for dynamic chances.",
+      "description": "Black moves the knight a second time to stop White from building a centre in comfort. It doesn't quite work, because White can push the e-pawn anyway and gain time by attacking the knight. After a trade on c3, White has a strong centre and a pawn on c3 to look after, and Black has an extra pawn on c4 for the moment. Black can try to keep it with the b-pawn, or give it back and develop. White has the more pleasant game.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -43167,10 +43167,10 @@
         "Provocation"
       ],
       "common_plans": [
-        "White: Play 5.e4 to seize the center, challenge the d5-knight, and exploit the resulting space and development advantages after an exchange on c3.",
-        "White: Develop smoothly, recapture the c4-pawn, and use the more harmonious piece setup to punish Black's unorthodox opening choice.",
-        "Black: Exchange the d5-knight for the c3-knight to disrupt White's pawn structure, then challenge White's center with moves like ...c5 or ...e5.",
-        "Black: Seek active counterplay by developing pieces quickly, aiming to undermine White's central pawns and create tactical threats."
+        "White: Play e4 to take the centre and attack the d5-knight.",
+        "Black: Trade with ...Nxc3, then hold the c4-pawn with ...b5.",
+        "White: Break up Black's queenside pawns with a4, or win the pawn back with Bxc4 if it's left unguarded.",
+        "Black: Challenge White's centre with ...e6 and ...c5 once the kingside is developed."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:22:46.365Z"
@@ -83488,7 +83488,7 @@
     "name": "Semi-Slav: Chigorin, 7.e4 dxe4 8.Nxe4",
     "scid": "D46e",
     "analysis_json": {
-      "description": "This variation of the Semi-Slav sees White immediately challenge Black's solid setup with the ambitious 7.e4, aiming to open the center and create a dynamic, tactical game. The resulting positions are sharp and double-edged, where initiative and precise calculation are more important than long-term strategic grinding. This opening is perfect for players who enjoy open, complex middlegames and are not afraid to engage in a direct, theoretical battle from the outset.",
+      "description": "White opens the centre as early as possible, and a round of trades on e4 follows. Black usually swaps knights straight away, which leaves White's bishop on e4 and gives Black more room. White has easier development and a bishop that can drop back to c2 to aim at h7. Black still has to free the bishop on c8, and pushing the e- or c-pawn is the way to do it. If Black manages that, the game is about even.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -83529,8 +83529,10 @@
         "Knight Outposts"
       ],
       "common_plans": [
-        "White: Use the central e4-knight as a pivot for an attack, often supporting it with f2-f3 and preparing a kingside expansion with g4. Pressure on the open e-file is a key theme.",
-        "Black: Challenge White's central control immediately with ...Nxe4 followed by ...f5. Seek counterplay by targeting the d4-pawn and developing pieces actively to neutralize White's initiative."
+        "Black: Trade with ...Nxe4, then castle and aim for the freeing ...e5.",
+        "White: Recapture on e4 with the bishop, castle, and line up Bc2 and Qd3 against h7.",
+        "Black: Alternatively, break with ...c5 to challenge the d4-pawn and give the c8-bishop a square on b7.",
+        "White: Put a rook on e1 to make ...e5 harder, and use the extra space in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:52:28.553Z"

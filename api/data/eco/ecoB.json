@@ -68990,7 +68990,7 @@
     "moves": "1. e4 c5 2. Nf3 g6 3. d4 Bg7 4. Nc3 Qa5",
     "name": "Modern Defense: Pterodactyl Variation",
     "analysis_json": {
-      "description": "The Pterodactyl Variation is a sharp and provocative hypermodern system where Black immediately challenges White's central control. By developing the queen to a5, Black creates immediate tactical problems, pinning the c3 knight and putting pressure on d4, leading to a complex and unbalanced game. This opening is perfect for creative and tactical players who enjoy fighting for the initiative and are comfortable navigating double-edged positions from the very beginning.",
+      "description": "This position usually comes from a Sicilian in which Black puts the bishop on g7 and the queen on a5. The c-pawn, the queen and the bishop all work against White's centre and the knight on c3, which is pinned to the king. White can push past with the d-pawn, trade on c5, or defend everything and develop. The queen's early trip costs Black some time, so White should come out slightly ahead. Black's aim is to make the position unfamiliar.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -69031,8 +69031,10 @@
         "Exploiting the Long Diagonal"
       ],
       "common_plans": [
-        "Black: Increase pressure on d4 with ...cxd4 and ...Nf6, develop the queenside with ...a6 and ...b5, and exploit the pin on the c3 knight.",
-        "White: Solidify the center (e.g., Be3, f3), challenge the Black queen, complete development, and use the space advantage to create threats."
+        "Black: Play ...cxd4 and, when the knight recaptures, develop with ...Nc6 or ...Nf6, keeping up the pressure on the centre.",
+        "White: Defend with Be3 and Qd2, breaking the pin and preparing to castle on either side.",
+        "White: Trade with dxc5. If Black takes on c3 to win the pawn back, use the two bishops on the open board.",
+        "Black: Develop with ...d6 and ...Bg4 to attack a defender of the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:23:43.076Z"
@@ -83055,7 +83057,7 @@
     "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 O-O 8.Bb3 Ng4",
     "scid": "B35j",
     "analysis_json": {
-      "description": "Black's provocative 8...Ng4 immediately challenges White's central setup, forcing a tactical sequence that defines the character of the game. This variation leads to sharp, double-edged positions where Black aims to exploit the removal of White's key d4-knight in exchange for giving White the bishop pair. It's an excellent choice for dynamic players who are comfortable with concrete calculations and fighting for the initiative right out of the opening.",
+      "description": "Black's knight jumps to g4 where the queen can take it. The idea is that White's knight on d4 then has only the bishop on e3 to defend it against two attackers, so Black gets the piece straight back. Material stays level, but White's queen has been drawn to the kingside. It can swing to h4 and join the attack, and a knight on d5 adds pressure on e7. Most players therefore prefer other eighth moves for Black, and White can keep a small edge with accurate play.",
       "style_tags": [
         "Tactical",
         "Sharp",
@@ -83095,8 +83097,10 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "Black: Eliminate the d4-knight, prepare the ...d5 pawn break, and create counterplay on the c-file.",
-        "White: Utilize the bishop pair, control the d5-square, and develop a kingside attack."
+        "White: Take the knight with Qxg4, and after ...Nxd4 play Qh4 to aim at e7 and the kingside.",
+        "Black: Recapture with ...Nxd4, then trade the knight for the b3-bishop to reduce White's attack.",
+        "White: Bring a knight to d5 to add pressure on the e7-pawn.",
+        "Black: Play ...Qa5 to bring the queen out, where it guards the fifth rank and puts pressure on the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:40:42.079Z"
@@ -128219,7 +128223,7 @@
     "name": "Sicilian: Dragon, Yugoslav, 9.O-O-O Nxd4: 11.Kb1 Qc7 12.g4",
     "scid": "B76n",
     "analysis_json": {
-      "description": "The Yugoslav Attack against the Sicilian Dragon is one of the sharpest and most theoretically demanding openings in chess, defined by opposite-side castling and a frantic race to checkmate. White's 12.g4 signals a direct pawn storm against the Black king, while Black must launch a vicious counterattack on the queenside. This opening is a pure tactical brawl, ideal for aggressive, well-prepared players who thrive on complex, double-edged positions and are unafraid of high-stakes calculation.",
+      "description": "The players have castled on opposite sides and the attack on both kings is under way. White's g-pawn has set off and the h-pawn will follow, trying to open a file against Black's king. Black has the queen on the half-open c-file and will bring a rook behind it. White's bishop on d4 is an important piece, because it stands up to the Dragon bishop on g7. With so little time to spare, one careless move from either player can lose the game.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -128261,9 +128265,9 @@
       ],
       "common_plans": [
         "White: Advance the kingside pawns with h4-h5 to open files against the Black king, often sacrificing material to accelerate the attack.",
-        "Black: Counterattack on the queenside with ...Rfc8 and ...b5, aiming to sacrifice the exchange on c3 (...Rxc3) to shatter White's pawn structure.",
-        "White: Use the bishop on d4 to control key squares and prevent Black's counterplay while supporting the kingside assault.",
-        "Black: Activate the g7 'Dragon' bishop along the long diagonal, which becomes a critical piece for both attack and defense."
+        "Black: Double on the c-file with ...Rfc8 to build pressure towards the knight on c3 and the c2-pawn behind it.",
+        "White: Push g5 to drive the f6-knight to h5, trade bishops on g7, and then jump in with Nd5.",
+        "Black: Once ...Rfc8 has been played, swing the queen to a5, where it joins the e6-bishop in attacking the a2-pawn. Going there at once allows Nd5, which wins the e7-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:01:48.236Z"
@@ -162151,7 +162155,7 @@
       "scid": "Modern: Nc3 Pterodactyl"
     },
     "analysis_json": {
-      "description": "The Modern Pterodactyl with 4...Qa5 is a sharp and provocative hypermodern system where Black immediately challenges White's central control. By developing the queen early to a5, Black creates immediate tactical threats, such as pinning the c3 knight, and aims for a dynamic, unbalanced game. This opening is perfect for creative and tactical players who are comfortable with early complications and enjoy fighting for the initiative from the very beginning.",
+      "description": "Black skips normal development and goes for quick pressure on White's centre. The queen on a5 pins the knight on c3, and the bishop on g7 looks at the same knight and the pawn on d4. White has a big centre and more pieces ready to come out. If White deals with the pin calmly, the queen on a5 can become a target. Black counts on opponents who don't know the position and let the pressure build up.",
       "style_tags": [
         "Hypermodern",
         "Aggressive",
@@ -162193,8 +162197,10 @@
         "Fighting for the initiative"
       ],
       "common_plans": [
-        "For Black, the plan is to maintain pressure on the c3-knight and d4-pawn, often by trading on d4 (...cxd4) to open the long diagonal for the Bg7. Development continues with ...Nf6 and ...d6, looking to create queenside counterplay.",
-        "For White, the primary goal is to neutralize the pin and challenge Black's active queen, often with moves like Be2, a3, or Be3. White aims to consolidate their central space advantage and use it to launch an attack, punishing Black for the early queen sortie."
+        "White: Unpin with Bd2, so that a later knight move from c3 uncovers an attack on the queen.",
+        "Black: Trade with ...cxd4 to open the g7-bishop's diagonal, then develop with ...Nf6 and ...Nc6.",
+        "Black: Take on c3 with the bishop if White pushes d5, damaging White's queenside pawns.",
+        "White: Support the centre with Be3 and castle quickly."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:56:36.270Z"

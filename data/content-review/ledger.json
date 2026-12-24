@@ -53674,5 +53674,65 @@
     "verdict": "fixed",
     "contentHash": "ad4f4162cbc0ae08",
     "notes": "Said Bxf6 leaves structural weaknesses, but Black simply recaptures with a piece; White's plan now names useful moves."
+  },
+  "rnbq1rk1/pp3pbp/3ppnp1/2pP2B1/2P1P3/2N2N2/PP2BPPP/R2QK2R b KQ - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "31ee20b99a8f9d41",
+    "notes": "White was told to control the c-file, but the c5-pawn blocks it, and the centre isn't locked; the plans now cover Nd2-c4, ...Re8 and ...b5."
+  },
+  "r1bq1rk1/1p1pppbp/p1n2np1/2p5/2P5/2NP1NP1/PP2PPBP/R1BQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "bcc1b22c1c2ec801",
+    "notes": "White's knight can't go to d3, where White has a pawn; the routes are now via e1 and e8 to c2 and c7. The isolated-pawn plan didn't fit."
+  },
+  "rnbqk1nr/5ppp/2p1p3/pp6/PbpP4/2N1PN2/1P1B1PPP/R2QKB1R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "99e0c4011ca93fe9",
+    "notes": "The passed pawns are Black's a- and b-pawns, not a c-pawn; the d2-bishop is dark-squared and can't contest light squares; the c3-knight isn't pinned."
+  },
+  "r1bqr1k1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N1BNPP/PP3PB1/R2Q1RK1 b - - 2 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ee4cc3ead977b604",
+    "notes": "Combined the ...exd4 trade with an ...f5 attack, two different plans, and Black pressed a d4-pawn that has gone after the trade."
+  },
+  "r1bqkbnr/2p2ppp/p1pp4/4p3/3PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1ad87c416cb8be7a",
+    "notes": "The text gave White the bishop pair; White gave a bishop for the c6-knight, so Black has it."
+  },
+  "r1bq1rk1/pp2ppbp/2n2np1/2p5/2P2B2/2N2NP1/PP2PPBP/R2Q1RK1 b - - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "17211840240877a0",
+    "notes": "Plans 3 and 4 were vague; they now name Ne5 and ...Nh5. Plan 1's bishop move to e3 follows ...Nh5."
+  },
+  "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2N2N2/PPQ1PPPP/R3KB1R w KQkq - 4 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6f565745365c1c7c",
+    "notes": "Plan 3 said only that both sides improve their pieces; it now covers White's castling choice. Overview trimmed."
+  },
+  "r1bq1rk1/ppp1ppbp/2np1np1/4P3/3P1P2/2NB1N2/PPP3PP/R1BQK2R b KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "76b8b446eeb59288",
+    "notes": "All four plans were generic; they now name ...dxe5, ...Nd5, c3, Be4 and ...f6."
+  },
+  "r1bq1rk1/1ppnbppp/p3pn2/3p2B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "83bb4968d3edd266",
+    "notes": "...Ba6 is impossible with Black's own pawn on a6; that plan now uses ...b5 or ...b6 with ...Bb7."
+  },
+  "rnbqkb1r/ppp1pp1p/5np1/3p4/2PP3P/2N5/PP2PPP1/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "dc9a4799c07a2de2",
+    "notes": "Didn't mention that h5 offers a pawn; plans 2 and 4 were vague and now cover ...Nxh5, cxd5 and e4."
   }
 }

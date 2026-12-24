@@ -54513,7 +54513,7 @@
       "icsbot": "Abrahams; Noteboom; Klaus Junge Var, QGD "
     },
     "analysis_json": {
-      "description": "The Abrahams Variation of the Semi-Slav is a sharp and ambitious system where Black immediately challenges White on the queenside after capturing the c4-pawn. By playing ...b5 and the characteristic ...a5, Black creates a complex, unbalanced position, aiming to leverage a queenside pawn majority against White's central space. This opening is ideal for dynamic, tactical players who are unafraid of sharp complications and enjoy fighting for the initiative from the very beginning.",
+      "description": "This is one of the sharpest lines of the Queen's Gambit, better known as the Noteboom or Abrahams Variation. Black takes the pawn on c4 and builds a wall of queenside pawns to keep it. White breaks that wall up and wins the pawn back, but Black comes out of it with two connected passed pawns on the a- and b-files. White gets a strong pawn centre in return. The game is a race between the centre and the queenside.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -54554,10 +54554,10 @@
         "The Pin on c3"
       ],
       "common_plans": [
-        "White: Challenge Black's queenside with the b2-b3 pawn break, complete development, and use the central space advantage to create threats.",
-        "Black: Solidify the queenside pawn structure, exchange the b4-bishop for the c3-knight to damage White's pawns, and create a passed c-pawn.",
-        "White: Maneuver the d2-bishop to challenge Black's control of the light squares and pressure the a5-pawn.",
-        "Black: Use the pin on the c3-knight to disrupt White's coordination and generate tactical opportunities in the center."
+        "White: Break up Black's queenside with axb5 and the b3 pawn break, winning back the c4-pawn and getting a strong centre.",
+        "Black: Trade the b4-bishop for the c3-knight, then use the a- and b-pawns as connected passed pawns that tie White's pieces down.",
+        "White: Build a pawn centre with e4 and use it to attack or to push d5 before Black's queenside pawns get far.",
+        "Black: When White wins back the c4-pawn, push ...b4 to keep the a- and b-pawns connected, then develop with ...Bb7, ...Nf6 and ...Nbd7 and castle, so that White's centre pawns can't advance freely."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:24:21.670Z"
@@ -66644,7 +66644,7 @@
     "name": "QGD: Exchange, 6.Qc2 Be7 7.Nf3 Nbd7",
     "scid": "D36c",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined Exchange Variation leads to a deeply strategic and positional battle. White typically aims for the classic 'minority attack' on the queenside (b4-b5) to create a weakness in Black's pawn structure, while Black seeks to generate counterplay in the center or on the kingside. The game is defined by long-term planning and a nuanced understanding of pawn structures, making it ideal for patient, strategic players who enjoy accumulating small advantages.",
+      "description": "This line of the Queen's Gambit Declined Exchange Variation is a model of planned, positional chess. The trade on d5 fixes the central pawns, and each side has a clear part of the board to work on. White typically aims for the 'minority attack', pushing the b-pawn against Black's queenside pawns to leave a weak one behind. Black looks to the centre and the kingside, where a knight on e4 can be the start of an attack.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -66687,8 +66687,8 @@
       ],
       "common_plans": [
         "White's Plan: Initiate the minority attack with moves like Rb1 and b4-b5 to weaken Black's c6-pawn. Control the c-file and prepare a potential central break with e3-e4.",
-        "Black's Plan: Neutralize the minority attack, often with ...a6 and ...b5. Create counterplay in the center with a timely ...Ne4 or launch an attack on the kingside.",
-        "Both sides maneuver to improve piece placement, aiming to exploit the structural imbalances created by the opening.",
+        "Black: Castle, play ...Re8 and ...Nf8 to defend the king and free the c8-bishop, then use ...Ne4 to trade pieces or start a kingside attack.",
+        "White: Develop with e3 and Bd3, then choose a side for the king. Castling short goes with the minority attack, and castling long goes with a kingside pawn advance.",
         "Transition into an endgame where White hopes to exploit the weak c6-pawn, while Black relies on superior piece activity or a passed d-pawn."
       ],
       "version": "1.0",
@@ -100153,7 +100153,7 @@
     "name": "QGD: Orthodox, Rubinstein, 7.Qc2 a6",
     "scid": "D61",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined is a battle of deep strategic ideas. By playing 7...a6, Black prepares queenside expansion with ...b5 and prevents annoying Nb5 ideas, adopting a flexible and resilient setup. The game typically evolves into a complex middlegame where White seeks to use their space advantage and central control, while Black aims for counterplay by challenging the c4-pawn and creating pressure on the queenside. This line is perfect for strategic players who appreciate subtle maneuvering and long-term planning.",
+      "description": "The small move 7...a6 has a clear purpose. Black wants to take on c4 and follow with ...b5, gaining time against White's bishop and winning space on the queenside. It also keeps White's knight out of b5. White can trade on d5 to rule the idea out, and then the game takes on the character of the Exchange Variation. Otherwise White keeps a little more room in the centre, and Black looks to free the position with ...c5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -100195,9 +100195,9 @@
       ],
       "common_plans": [
         "White: Execute the minority attack (cxd5, then b4-b5) to create a weakness on c6, or maintain central tension and prepare an e4-break.",
-        "Black: Prepare queenside expansion with ...dxc4 and ...b5 to free the position and challenge White's center.",
-        "Black: Challenge the center directly with the ...c5 pawn break, aiming to liquidate the d4-pawn.",
-        "Black: Solve the problem of the light-squared bishop, often via the ...b6-Ba6/Bb7 plan or by exchanging it."
+        "Black: Prepare queenside expansion with ...dxc4 and ...b5 to free the position and challenge White's centre.",
+        "Black: Challenge the centre directly with the ...c5 pawn break, aiming to liquidate the d4-pawn.",
+        "Black: Solve the problem of the light-squared bishop by developing it to b7, after either ...b5 or ...b6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:21:09.526Z"
@@ -114315,7 +114315,7 @@
       "icsbot": "Zaitsev Gambit, Grunfeld "
     },
     "analysis_json": {
-      "description": "The Zaitsev Gambit is a highly aggressive and provocative system against the Grünfeld Defense, characterized by White's early 4.h4 pawn thrust. This move immediately challenges Black's kingside intentions, aiming to create imbalances and steer the game into sharp, tactical waters from the outset. It is perfect for aggressive, creative players who enjoy seizing the initiative and are comfortable navigating complex, non-standard positions.",
+      "description": "White answers the Grünfeld with a surprise push of the h-pawn. The idea is to play h5 next and open the h-file against Black's kingside, even at the cost of a pawn. If Black's knight takes on h5, it leaves the centre, and White can take on d5 and build a big pawn centre. Black can also ignore the flank and hit back in the middle at once. The line is rare, and part of its value is that few Grünfeld players expect it.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -114358,9 +114358,9 @@
       ],
       "common_plans": [
         "White: Push h5 to attack the kingside, often followed by Bg5, Qd2, and long castling to create a direct assault.",
-        "White: Control the center and restrict Black's counterplay, using the h-pawn as a long-term cramping influence.",
-        "Black: Counter-attack in the center with an early ...c5 to undermine White's structure and create play for their pieces.",
-        "Black: Complete development quickly and exploit the weaknesses created by White's premature flank advance, particularly the g4-square."
+        "White: If the f6-knight captures on h5, play cxd5 and follow with e4, building a broad centre while the knight stands on the edge.",
+        "Black: Counter-attack in the centre with an early ...c5 to undermine White's structure and create play for their pieces.",
+        "Black: Develop with ...Bg7 and accept the pawn if White offers it with h5, then use ...c6 to challenge White's centre before the h-file attack gets going."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:36:36.502Z"

@@ -2354,7 +2354,7 @@
       "ct": "St. George Defense, New St. George"
     },
     "analysis_json": {
-      "description": "The St. George Defense is an unconventional and hypermodern system where Black challenges the center from the flank. By playing ...a6 and ...b5, Black creates a solid queenside structure and prepares to undermine White's central control, often leading to a strategic, maneuvering game. This opening is well-suited for creative and patient players who enjoy steering the game into less-traveled territory and outplaying opponents in complex, non-standard positions.",
+      "description": "The St George is an offbeat defence in which Black spends early moves on ...a6 and ...b5 to grab space on the queenside. Tony Miles famously beat world champion Anatoly Karpov with ...a6 on the first move in 1980. White has taken the centre and castled, so has the easier game to play. Black's hopes rest on the bishop on b7 and the knight on f6, which both attack the pawn on e4, and on the c5-pawn, which challenges d4. It's sound enough to surprise people, but Black has to get castled soon.",
       "style_tags": [
         "Hypermodern",
         "Strategic",
@@ -2395,8 +2395,8 @@
         "Undermining the e4-pawn"
       ],
       "common_plans": [
-        "Black: Undermine White's center via ...cxd4, followed by pressure on the c-file and the e4-pawn with the Bb7. Complete development with ...d6 and ...Be7, aiming for queenside counterplay.",
-        "White: Solidify the center with Re1, prepare the e4-e5 pawn break to gain space and attack. Develop pieces to natural squares and exploit Black's slightly passive setup to build a kingside initiative."
+        "Black: Undermine White's centre via ...cxd4, followed by pressure on the c-file and the e4-pawn with the Bb7. Complete development with ...d6 and ...Be7, aiming for queenside counterplay.",
+        "White: Support the e4-pawn with Re1 and Nbd2, then choose between e4-e5, driving the knight from f6, and a2-a4, hitting the b5-pawn before Black has finished developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:20:37.227Z"
@@ -52582,7 +52582,7 @@
       "icsbot": "Bledow Countergambit, KGA "
     },
     "analysis_json": {
-      "description": "The Bledow Countergambit is a sharp and ambitious response to the Bishop's Gambit, where Black immediately strikes back in the center with ...d5. Instead of passively defending, Black sacrifices a pawn to seize the initiative, accelerate development, and challenge White's entire setup. This opening leads to highly tactical and double-edged positions, ideal for dynamic players who thrive on complexity and enjoy fighting for the initiative from the earliest moves.",
+      "description": "The Bledow Countergambit is one of Black's most active answers to the Bishop's Gambit. Black hands back the gambit pawn with 3...d5, which frees the queen and the bishop on c8, and then attacks White's bishop with the knight. Material is level. White has the only centre pawns, but the king has lost the f-pawn that would normally shelter it, and Black's pawn on f4 still gets in White's way. Both sides can develop quickly, so the game tends to be open and lively.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -52624,10 +52624,10 @@
         "King Safety vs. Attack"
       ],
       "common_plans": [
-        "White aims to consolidate, complete development with moves like Nc3 and Nf3, and use the open f-file to attack Black's king.",
-        "Black seeks to justify the pawn sacrifice through rapid development, often preparing to recapture on d5 with the queen after ...c6.",
-        "White tries to prove that Black's compensation is insufficient by neutralizing the initiative and converting the extra pawn.",
-        "Black focuses on creating immediate threats against White's e4-pawn and potentially exposed king, aiming to overwhelm White before they can consolidate."
+        "White: Protect the d5-bishop with Nc3, then play Nf3 and castle, so that the rook attacks the f4-pawn as soon as the f3-knight moves.",
+        "Black: Once a White knight protects the bishop from c3, put pressure on that knight with ...Bb4 and look to trade the bishop off with ...Nxd5.",
+        "White: Push d4 to build a broad centre and uncover the c1-bishop's attack on the f4-pawn.",
+        "Black: Castle quickly and put a rook on e8, where it attacks the e4-pawn along the half-open e-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:21:45.530Z"
@@ -121060,7 +121060,7 @@
       "icsbot": "Jaenisch Gambit Deferred, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Schliemann Deferred is a sharp and aggressive gambit where Black immediately challenges White's central control at the cost of pawn structure and king safety. This opening leads to wild, tactical positions, suiting dynamic players who thrive on creating chaos and seizing the initiative early. It's a high-risk, high-reward system designed to sidestep the strategic complexities of the main line Ruy Lopez.",
+      "description": "This is a delayed version of the Schliemann, one of Black's boldest replies to the Ruy Lopez. Black first asks the bishop to step back with ...a6 and then throws the f-pawn forward to attack e4. White has taken it here, and Black usually pushes ...e4 to chase the knight from f3. The extra pawn on f5 is hard for White to keep. In return, Black's king has lost the pawn that covered the diagonal from h5 to e8, so one careless move can be punished quickly.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -121102,8 +121102,8 @@
         "Gambit Play"
       ],
       "common_plans": [
-        "Black: Rapidly develop pieces, challenge the center with ...d5 and ...e4, and use the open f-file to generate an attack against the white king.",
-        "White: Consolidate the extra f5-pawn, control the center with d4, exploit Black's weakened kingside (especially with Qh5+), and neutralize the initiative to win in the endgame."
+        "Black: Gain time on the f3-knight with ...e4, back the pawn up with ...d5, and win back the f5-pawn with the c8-bishop to open the f-file for an attack.",
+        "White: Meet ...e4 with Qe2, which pins the pawn to Black's king so the f3-knight isn't in danger yet; if ...Qe7 breaks the pin, trade the bishop for the c6-knight first, then put the knight on d4, and use d3 later to challenge the e-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:30:32.303Z"

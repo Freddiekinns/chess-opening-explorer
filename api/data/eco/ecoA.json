@@ -28043,7 +28043,7 @@
     "name": "Reti: KIA, French Variation",
     "scid": "A08",
     "analysis_json": {
-      "description": "The King's Indian Attack against a French-style setup is a flexible, system-based opening. White avoids early theoretical clashes, instead building a solid formation before challenging the center with the e4 push. This leads to a strategically rich middlegame where understanding long-term plans, pawn breaks, and piece maneuvering is more critical than memorizing sharp lines. It is perfect for strategic players who enjoy slowly building pressure and launching a controlled kingside attack.",
+      "description": "The King's Indian Attack is a set-up White can use against many defences, and here it meets a French-style centre with Black pawns on e6, d5 and c5. White has castled first and only now plays e4 to claim some of the middle. The usual follow-up is to push on to e5, which chases the knight from f6 and gives White room to attack on the kingside. Black has more space on the queenside and plays there. The first moves are easy to learn, so knowing the plans counts for more than memory.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -28086,7 +28086,7 @@
       "common_plans": [
         "White aims to execute the e4-e5 pawn break to cramp Black's position and open lines for a kingside attack, often involving a knight transfer like Nd2-f1-g3.",
         "White often plays Re1 to support the e4 pawn and prepare to use the e-file after an exchange.",
-        "Black seeks to neutralize White's central ambitions, often by exchanging on e4 (...dxe4) and then targeting the d3 pawn.",
+        "Black: Exchange with ...dxe4 to release the tension; if White recaptures with the d-pawn, ...Ba6 attacks the rook on f1 along the open diagonal.",
         "Black develops counterplay on the queenside, typically by fianchettoing the bishop to b7 and advancing the a- and b-pawns."
       ],
       "version": "1.0",
@@ -40388,7 +40388,7 @@
       "ct": "English Opening, Anglo-Indian Defense"
     },
     "analysis_json": {
-      "description": "The Anglo-Indian Defense with a Slav Formation is a highly flexible and strategic system where both sides prioritize structure and piece placement over immediate confrontation. Black combines the fianchetto idea of the King's Indian with the solid ...c6 move from the Slav, creating a resilient setup that prepares to challenge the center. This opening leads to a complex, maneuvering game, ideal for patient, strategic players who excel at understanding transpositions and long-term plans.",
+      "description": "This is a quiet, flexible opening in which neither side has shown much of its hand. White starts from the English move c4, and Black mixes two solid ideas: a bishop on g7, as in the King's Indian, and the pawn on c6 from the Slav. That c-pawn is there to support ...d5, so Black can meet White in the centre without being left with a weak pawn. If White later plays d4, the game usually becomes a calm form of the Grünfeld with a very sturdy Black centre.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -40431,8 +40431,8 @@
         "Queenside Pawn Play"
       ],
       "common_plans": [
-        "White: Complete the kingside fianchetto (Bg2), play d4 to enter Catalan/Slav structures, prepare the b4-b5 pawn break on the queenside.",
-        "Black: Solidify the center with ...d5, complete the fianchetto (...Bg7), develop pieces harmoniously, and seek counterplay against White's center or on the queenside."
+        "White: Complete the kingside fianchetto with Bg2, castle, and play d4 for a quiet Grünfeld structure, or gain queenside space with b4-b5.",
+        "Black: Play ...Bg7, castle, and strike with ...d5; if White takes, recapture with the c-pawn to keep a pawn on d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T12:00:16.192Z"
@@ -109417,7 +109417,7 @@
     "name": "Old Indian: 5.Bg5 Be7 6.e3 O-O",
     "scid": "A54",
     "analysis_json": {
-      "description": "The Old Indian Defense is a classical and highly solid response to 1.d4, characterized by its resilient pawn structure and focus on strategic maneuvering. Unlike its more aggressive cousin, the King's Indian, it avoids an early fianchetto, leading to a quieter game where long-term planning and understanding of pawn breaks are paramount. This opening is perfect for patient, strategic players who prefer to outmaneuver their opponents in a complex middlegame rather than engage in immediate tactical skirmishes.",
+      "description": "The Old Indian is a solid, slightly old-fashioned answer to 1.d4. Black builds with pawns on d6 and e5 like a King's Indian player, but puts the bishop on e7 instead of g7. In this line White develops the bishop to g5 and settles for the modest e3. That makes a calm game in which Black has a little less room but no real weaknesses. White looks for a good moment to push in the centre, while Black holds the e5-pawn and waits for a chance to free the pieces behind it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -109459,9 +109459,9 @@
       ],
       "common_plans": [
         "White: Complete development with Be2 and O-O, then prepare the e3-e4 pawn break to gain space, or expand on the queenside with moves like Rb1 and b4.",
-        "Black: Prepare the ...c7-c6 pawn break to challenge White's center, often followed by ...Re8 and maneuvering the queen to c7 or b8.",
-        "Black: Neutralize the pin with ...h6 Bh4, and if White plays Bxf6, recapture with the bishop to maintain a solid structure.",
-        "White: Create pressure on the d6-pawn and the d-file, often by placing a rook on d1 and maneuvering the queen."
+        "Black: Play ...c6 to guard d5 and give the queen a square on c7, then put a rook on e8 behind the e5-pawn.",
+        "Black: Neutralise the pin with ...h6 Bh4, and if White plays Bxf6, recapture with the bishop to maintain a solid structure.",
+        "White: Play Qc2 and Rd1, so that a pawn exchange on e5 opens the d-file with the rook already in place."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:04:12.571Z"
@@ -114114,7 +114114,7 @@
     "name": "Benoni: Czech, 5.e4 Be7 6.Nf3 O-O 7.h3",
     "scid": "A56w",
     "analysis_json": {
-      "description": "The Czech Benoni with 7.h3 is a highly strategic and closed system where both sides engage in a patient battle of plans. Unlike its more tactical cousins, this line leads to a maneuvering game where White leverages a space advantage, and Black aims for the critical ...f5 pawn break to challenge the center. This opening is perfect for strategic players who enjoy long-term planning, understanding pawn structures, and methodically improving their position before launching decisive action.",
+      "description": "The Czech Benoni locks the centre early, with Black's pawns on c5, d6 and e5 facing White's on c4, d5 and e4. White has more space and Black has a sturdy but cramped position, so both sides have time to rearrange their pieces behind the pawns. The small move 7.h3 keeps Black's bishop and knight off g4 and prepares g4, which makes Black's freeing push ...f5 harder to carry out. Expect a long, slow game in which the timing of one pawn move often matters most.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -114156,8 +114156,8 @@
         "Battle for Central Control"
       ],
       "common_plans": [
-        "White's Plan: Use the h3 move to prepare a kingside expansion with g2-g4, aiming to dislodge the f6-knight and attack the king. Alternatively, prepare the f2-f4 pawn break to challenge Black's central grip.",
-        "Black's Plan: Methodically prepare the liberating ...f7-f5 pawn break by maneuvering pieces (e.g., ...Ne8, ...Nbd7, ...Qe8) to challenge White's space advantage. A secondary plan involves creating queenside counterplay with ...a6 and ...b5."
+        "White: Use the h3 move to prepare a kingside expansion with g2-g4, aiming to dislodge the f6-knight and attack the king. Alternatively, prepare the f2-f4 pawn break to challenge Black's central grip.",
+        "Black: Prepare ...f5 with ...Ne8, ...g6 and ...Ng7, or look for queenside play with ...a6 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:28:55.852Z"

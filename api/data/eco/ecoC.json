@@ -51611,7 +51611,7 @@
       "chronos": "KGD: Falkbeer, Charousek gambit"
     },
     "analysis_json": {
-      "description": "The Charousek Gambit is a highly aggressive and tactical branch of the Falkbeer Countergambit. White's 6. Qe2 immediately creates a crisis by pinning the audacious black knight on e4, forcing a sharp, concrete battle. This opening leads to double-edged positions where initiative and precise calculation are paramount, appealing to players who thrive on complexity and are eager to engage in a tactical melee from the outset.",
+      "description": "Black's knight on e4 looked bold a move ago, and now it's in trouble. White's queen on e2 pins it to the king, so it can't move away. Black has to defend it, and the natural way is to take the pawn on d5 with the queen. White will then attack the knight again. It's a tense moment in a very old opening, with both kings still at home and White's f-pawn already advanced. White holds a small edge if the pieces come out quickly.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -51654,10 +51654,10 @@
         "King-side Attack"
       ],
       "common_plans": [
-        "White: Neutralize the e4-knight, often with Nf3, and challenge Black's central pawn. Complete development, castle, and try to exploit the open f-file or Black's potentially exposed king.",
-        "Black: Support the e4-knight, typically with ...f5. Create immediate threats against the white king, often starting with ...Qh4+, to disrupt White's coordination and maintain the initiative.",
-        "White: Trade pieces to relieve the pressure, especially the dangerous knight on e4, and steer the game towards a more manageable endgame where Black's pawn structure might be a liability.",
-        "Black: Maintain piece activity and pressure at all costs, even at the expense of material, to prevent White from consolidating their position."
+        "White: Attack the pinned e4-knight again with Nd2 if Black takes on d5 with the queen, or with Nc3 if Black plays ...Bf5.",
+        "Black: Defend the knight with ...Qxd5, and back it up with ...f5 when it is attacked again.",
+        "White: Trade off the e4-knight, then play Be3 and castle queenside to finish developing.",
+        "Black: Or leave the d5-pawn alone and play ...Bf5, aiming for fast development and queenside castling."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:16:56.315Z"
@@ -163952,7 +163952,7 @@
     "eco": "C63",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This variation of the Schliemann Defense leads to a sharp and theoretically rich battle. Black aggressively challenges the center with ...f5 and ...d5, aiming for a space advantage and attacking chances at the cost of a slightly exposed king. White's 6.Qe2 is a subtle and strong response, aiming to control the center and exploit Black's structural weaknesses, creating a dynamic and unbalanced game ideal for players who thrive in complex, tactical positions.",
+      "description": "The Schliemann, or Jaenisch Gambit, answers the calm Ruy Lopez with a slap. Black has already swapped the f-pawn for White's e-pawn and now attacks the knight on e4 with another pawn. White's queen on e2 isn't there by chance. It lines up with Black's king, and the pawn on e5 may turn out to be loose. Black gets a proud centre and a half-open f-file for a rook. The king isn't safe yet, though, so Black wants to castle before the e-file opens.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -163993,8 +163993,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Challenge Black's central pawn duo (often with Ng3 or d4), exploit the weakened black kingside, and use the development lead to create threats.",
-        "Black: Solidify the d5-e5 pawn center, develop pieces to support an attack, use the open f-file for the rook, and maintain the initiative to compensate for structural concessions."
+        "White: Take on f6 to damage Black's kingside pawns, or step back with Ng3 and attack the e5-pawn.",
+        "Black: If White retreats the knight to g3, play ...Bd6 and castle quickly, even at the cost of the e5-pawn, to use the rook on the half-open f-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:57:31.563Z"
@@ -170449,7 +170449,7 @@
     "name": "French Defense: Steinitz Variation",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The French Defense, Steinitz Variation with 6.Ne2, ushers in a highly strategic and closed game. White aims to solidify a powerful central pawn chain with moves like c3 and f4, creating a space advantage and preparing for a potential kingside attack. Black's strategy revolves around methodically undermining White's center, primarily through the ...c5 pawn break, which is ideal for patient, positional players who thrive on long-term planning and outmaneuvering their opponent.",
+      "description": "Black's early ...a6 gives this French an unusual look, but the pawn chain in the middle is a familiar one. White has space with pawns on d4 and e5. The knight has stepped back to e2 so that the c-pawn can support the centre, and from there it can swing over to the kingside. Black attacks the chain at its base with ...c5. The extra move with the a-pawn isn't wasted, because it helps Black gain room on the queenside. White is more comfortable for now.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -170489,10 +170489,10 @@
         "Space Advantage"
       ],
       "common_plans": [
-        "White's primary plan is to reinforce the d4-pawn with c3, followed by f4. The knight on e2 often repositions to g3 to support a kingside attack, aiming to use the space advantage to overwhelm Black.",
+        "White: Support d4 with c3, then move the e2-knight to f4 or g3 to join a kingside attack.",
         "Black's main counter-strategy is to prepare and execute the ...c5 pawn break. This attacks the base of White's pawn chain (d4) and opens lines for Black's pieces.",
         "Black will often develop on the queenside with moves like ...Qb6 and sometimes ...b5, increasing pressure on d4 and creating counterplay.",
-        "A key struggle revolves around Black's light-squared bishop; Black will try to trade it or activate it via ...b6 and ...Ba6, while White will try to keep it passive."
+        "Black: Once the king is safe, hit the front of the pawn chain with ...f6 as well."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:32:35.666Z"

@@ -20716,7 +20716,7 @@
     "name": "Alekhine: Modern, Larsen, 5.Nxe5 g6",
     "scid": "B04g",
     "analysis_json": {
-      "description": "This variation embodies a hypermodern approach, where Black willingly cedes central space to White in order to challenge it from the flanks. By preparing to fianchetto the dark-squared bishop with 5...g6, Black aims to exert long-term pressure on White's d4-pawn and the long diagonal. The resulting game is a dynamic and strategic struggle, ideal for players who enjoy complex maneuvering and counter-attacking against an extended center.",
+      "description": "This Alekhine line comes down to White's strong knight on e5. Black has exchanged a pair of pawns and now prepares to put a bishop on g7, where it looks at both the knight and the d4-pawn. White has more space and quicker development, with the queen and bishop able to join in against f7. Black's position is compact, and swapping off the e5-knight usually makes life easier.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -20756,8 +20756,8 @@
         "Space vs. Activity"
       ],
       "common_plans": [
-        "White: Solidify the center with c4, develop pieces to strong squares (e.g., Bc4), and use the space advantage to launch a kingside attack or squeeze Black.",
-        "Black: Complete the fianchetto with ...Bg7, castle, and challenge White's center with moves like ...c5 or ...Nc6 to create weaknesses."
+        "White: Chase the d5-knight with c4 to gain space, or play Bc4 to attack it and line up on f7 behind it.",
+        "Black: Play ...Bg7 and castle, then challenge the e5-knight with ...Nd7 and attack d4 with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:24:52.746Z"
@@ -34119,7 +34119,7 @@
     "name": "Pirc: Austrian, 5...O-O 6.Bd3 Na6",
     "scid": "B09l",
     "analysis_json": {
-      "description": "The Pirc Austrian with 6...Na6 is a sharp and theoretically complex variation where Black adopts a flexible counter-attacking stance against White's aggressive central expansion. Instead of a direct central confrontation, Black's ...Na6 prepares the crucial ...c5 pawn break to undermine White's space advantage from the flank. This opening leads to highly dynamic and unbalanced positions, ideal for creative and tactical players who are comfortable navigating sharp, double-edged struggles.",
+      "description": "The Austrian Attack is White's most aggressive set-up against the Pirc. The pawns on d4, e4 and f4 take over the centre and are ready to roll forward with e5. Black's knight looks odd on a6, but it supports ...c5 and can go on to c7 to help a queenside advance. If White gives up the bishop to take it, Black's a-pawns are doubled, but White loses a useful attacking piece. Expect a sharp game, with White looking towards the king and Black chipping away at the centre.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -34160,10 +34160,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Push e4-e5 to cramp Black and open lines for a kingside attack, often supported by g2-g4.",
-        "Black: Execute the ...c5 pawn break to challenge White's d4-pawn and open the c-file for counterplay.",
-        "White: Complete development with O-O, and use the f-file for attacking pressure.",
-        "Black: Reroute the knight from a6 to c7 to bolster the center or to b4 to harass White's pieces."
+        "White: Push e4-e5 to drive the f6-knight back and gain space, so that the other pieces can swing towards Black's king.",
+        "Black: Strike with ...c5, and if White pushes past with d5, follow up with ...Rb8, ...Nc7 and ...b5 on the queenside.",
+        "White: Castle, then use f4-f5 to attack g6 and open the f-file for the rook.",
+        "Black: Jump in with ...Nb4 to attack the bishop on d3, or pin the f3-knight with ...Bg4 to loosen White's hold on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:38:05.934Z"
@@ -69344,7 +69344,7 @@
       "ct": "Pterodactyl Defense, Western"
     },
     "analysis_json": {
-      "description": "The Pterodactyl Defense is a provocative and dynamic hypermodern system where Black immediately challenges White's central ambitions. The early queen sortie to a5 aims to disrupt White's development, create tactical threats, and steer the game into unconventional and sharp territory. This opening is well-suited for creative and tactical players who enjoy taking the initiative and posing immediate problems for their opponent, often at the cost of a less conventional pawn structure.",
+      "description": "The Pterodactyl is an offbeat cousin of the Modern Defence, mixing a kingside fianchetto with ...c5 and an early queen move. The queen on a5 lines up with White's king and pins the pawn on c3, so if Black swaps pawns on d4 now, that pawn can't take back. White has the bigger centre and freer development, and the queen may lose time once White's pieces start to chase it. Many players won't have met it before, which is a large part of its appeal.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -69386,10 +69386,10 @@
         "Creating Imbalances"
       ],
       "common_plans": [
-        "Black: Exchange on d4 (cxd4) to open the c-file, pressure the e4-pawn, and utilize the active queen and g7-bishop.",
-        "White: Solidify the center (e.g., with d5 or Bd2), complete development, and try to exploit the potentially exposed black queen.",
-        "Black: Maintain pressure on the a5-e1 diagonal and prepare to develop the queenside, often with ...b5.",
-        "White: Castle and seek to open lines for an attack, proving Black's setup is unsound."
+        "Black: Swap on d4 while the c3-pawn is pinned to the king, so that White has to recapture with a piece and doesn't get a broad pawn centre.",
+        "White: Break the pin with Bd2 or Nbd2, so that the c-pawn can recapture on d4 again, or gain space with d5.",
+        "Black: Develop with ...Nc6 and ...d6, aiming the c6-knight and the g7-bishop at d4, and drop the queen back to c7 if White gains time on it.",
+        "White: Play Be2 and castle, then chase the queen from a5 with Nb1-d2-b3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:25:38.369Z"
@@ -92221,7 +92221,7 @@
     "name": "Sicilian: Kan, 5.Bd3 Nf6 6.O-O Qc7 7.Qe2",
     "scid": "B42n",
     "analysis_json": {
-      "description": "The Sicilian Kan with 7...d6 is a flexible and strategically rich defense. Black adopts a solid, hedgehog-like setup, aiming to control key squares and prepare for a central break or queenside counterplay. This opening is ideal for patient, strategic players who enjoy maneuvering and are comfortable defending before launching a counterattack, leading to a complex and dynamic middlegame.",
+      "description": "Black's pawns on a6, d6 and e6 form a low, compact front that keeps White's knights out of b5 and d5. It gives up some space, but it is hard to break down, and Black can choose later where to hit back. White has easier development and two very different ways to play: clamp down with c4, or go for the king with f4. Black finishes developing first and then looks for ...b5 or ...d5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -92266,7 +92266,7 @@
       "common_plans": [
         "White: Often plays c4 to create a Maroczy Bind, restricting Black's position. Alternatively, White can prepare a kingside attack with f2-f4-f5, aiming to open lines against the black king.",
         "Black: Aims to complete development and prepare the liberating ...d6-d5 pawn break. Another key plan is to expand on the queenside with ...b7-b5 to create counterplay and challenge White's control.",
-        "White: Repositions the d4 knight (e.g., to c2 or f3) to support the center and prepare to meet Black's plans.",
+        "White: Repositions the d4 knight (e.g., to c2 or f3) to support the centre and prepare to meet Black's plans.",
         "Black: Develops the light-squared bishop to b7 (after ...b5) to pressure White's e4 pawn and control important diagonals."
       ],
       "version": "1.0",
@@ -109490,7 +109490,7 @@
     "name": "Sicilian: Prins (Moscow), 5...e5 6.Nb3 d5",
     "scid": "B54o",
     "analysis_json": {
-      "description": "This variation is a highly ambitious and direct response to White's solid 5.f3 setup. By immediately striking in the center with both ...e5 and ...d5, Black seeks to seize the initiative and create a dynamic, open game. This opening leads to sharp, tactical positions where central control and piece activity are paramount, appealing to players who enjoy complex, double-edged battles from the outset.",
+      "description": "White's quiet-looking 5.f3 protects the e4-pawn so that c4 can follow, giving White a firm grip on the centre. Black's answer is to break things open before that happens, first with ...e5 and now with ...d5. The pawns in the middle are likely to be exchanged, the queens may come off early, and Black gets free development for the pieces. White's f3-pawn is no longer much help in an open position, and it leaves the diagonal towards the king's home on g1 a little loose.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -109531,9 +109531,9 @@
         "Development vs. Structure"
       ],
       "common_plans": [
-        "Black's Plan: Immediately challenge the center to open lines for the pieces, aiming to use rapid development and piece activity to create threats before White can consolidate.",
-        "White's Plan: Respond to the central break with moves like exd5 or Bg5. Aim to neutralize Black's initiative, exploit the potentially weak d6-pawn, and consolidate control over the light squares.",
-        "White's Alternative: Establish a firm grip on the position with a move like c4, creating a Maroczy Bind-like structure to restrict Black's pieces and seek a long-term positional advantage."
+        "Black: Support the d5-pawn with ...Be6, develop quickly with ...Nc6 and ...Be7, and use the a7-g1 diagonal that f3 has weakened.",
+        "White: Play Bg5 to pin the f6-knight against the queen and add pressure to d5, or exchange with exd5 and develop quickly.",
+        "White: After exd5 and a recapture on d5, head for an endgame, where three queenside pawns against two can produce a passed pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:26:49.693Z"

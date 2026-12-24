@@ -52834,5 +52834,65 @@
     "verdict": "fixed",
     "contentHash": "87e6789223770906",
     "notes": "The knight on e2 shuts in the f1-bishop, which was not mentioned; plan 4 was vague."
+  },
+  "rnb1k1nr/pp1pppbp/6p1/q1p5/3PP3/2P2N2/PP3PPP/RNBQKB1R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c61ca315dae90f54",
+    "notes": "The point of ...Qa5 (the pin on the c3-pawn) was missing; the plans were generic."
+  },
+  "rnbqkb1r/pp3ppp/5n2/3pp3/4P3/1N3P2/PPP3PP/RNBQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "df1be2a751a2ac86",
+    "notes": "There is no d6-pawn to target, and c4 no longer builds a bind once Black has played ...d5."
+  },
+  "r1bqkb1r/1pp2p1p/p1np1np1/4p3/B3P3/2PP1N2/PP3PPP/RNBQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "539d9d1809e99470",
+    "notes": "The knight route began from f3, where the king's knight stands; the manoeuvre belongs to the b1-knight."
+  },
+  "rnbqk2r/p1pp1ppp/1p2pn2/8/1bPP4/1QN2N2/PP2PPPP/R1B1KB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8a5ae1c5aa55a661",
+    "notes": "The queen does not pressure d5, and exchanging on d4 does not open the b-file; the real point of Qb3 was missing."
+  },
+  "rnbq1rk1/1pp1ppbp/3p1np1/p7/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0a6f299860021db1",
+    "notes": "The link between ...a5 and a knight on c5 was not explained, and the kingside/queenside plans were loosely described."
+  },
+  "r1bq1rk1/ppp1ppbp/n2p1np1/8/3PPP2/2NB1N2/PPP3PP/R1BQK2R w KQ - 5 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d5b2893dd9a9fbdf",
+    "notes": "The f-file is closed until f5, which the plans did not say; g4 is not the usual support for e5; Black's follow-up to ...c5 was missing."
+  },
+  "r1bqk2r/ppp2ppp/2n2n2/3p2B1/Qb1P4/2N2N2/PP2PPPP/R3KB1R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "80889a974b1606c9",
+    "notes": "The pawn structure is not symmetrical, and h3 adds no pressure to f6; the pin on the c3-knight and the blocked c-pawn were missing."
+  },
+  "r2qr1k1/1bpnbppp/p2p1n2/1p2p3/3PP3/2P2N1P/PPBN1PP1/R1BQR1K1 w - - 5 13": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9fce05553a2586f6",
+    "notes": "Black's key regrouping ...Bf8 was missing and Black's plan was vague."
+  },
+  "rnbqkb1r/ppp1pp1p/6p1/3nN3/3P4/8/PPP2PPP/RNBQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1a492a798bb747de",
+    "notes": "The overview spoke of an extended White centre, though only the d4-pawn is left; c4 and Bc4 were given as one plan although they exclude each other."
+  },
+  "rnb1kb1r/1pq2ppp/p2ppn2/8/3NP3/3B4/PPP1QPPP/RNB2RK1 w kq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "054780d04130212d",
+    "notes": "Overview was generic; it now says what the pawn structure does and what White chooses between. Plans were concrete and kept, spelling only."
   }
 }

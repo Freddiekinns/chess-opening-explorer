@@ -35025,7 +35025,7 @@
     "name": "Nimzo-Indian: Nimzo-Queen's Hybrid, 5.Qb3",
     "scid": "E21",
     "analysis_json": {
-      "description": "This opening is a sharp and modern hybrid where White immediately challenges Black's flexible Nimzo/Queen's Indian setup. By playing 5.Qb3, White forces the issue with the b4 bishop, leading to dynamic and unbalanced positions where both sides must be alert to tactical possibilities. It suits players who enjoy steering the game into less theoretical waters and are comfortable with complex, strategic battles where piece activity is paramount.",
+      "description": "This line mixes ideas from the Nimzo-Indian and the Queen's Indian. White's queen comes to b3, where it attacks the bishop on b4 and protects the knight on c3, so an exchange there won't double White's pawns. The drawback is that the queen may have to move again while the kingside bishop is still at home and White hasn't castled. Black first decides how to look after the bishop, then usually puts the other one on b7 to fight for the e4-square.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -35069,10 +35069,10 @@
         "Doubled c-pawn structure"
       ],
       "common_plans": [
-        "White: Use the active queen to pressure b6/d5, play a3 to force a decision from the b4-bishop, and fight for central control, often with a fianchetto setup (g3, Bg2).",
-        "Black: Respond with ...c5 to immediately challenge the center, or ...a5 to restrict White's queenside and prepare to harass the white queen. A key decision is whether to exchange on c3, creating a structural imbalance.",
-        "White: Develop the kingside and prepare to use the potential open b-file if Black plays ...c5 and exchanges on d4.",
-        "Black: Complete development with ...Bb7 and ...d5, aiming to neutralize White's pressure and prove the queen on b3 is misplaced."
+        "White: Play a3 to make the b4-bishop decide, and answer ...Bxc3+ with the queen, keeping the bishop pair without doubled pawns.",
+        "Black: Protect the bishop with ...c5, which also attacks d4, or with ...a5, when ...a4 may follow to chase the queen.",
+        "White: Develop with Bg5 and e3, pinning the f6-knight so that Black finds it harder to control e4.",
+        "Black: Play ...Bb7 to control e4, castle, and challenge White's centre with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:26:46.132Z"
@@ -91534,7 +91534,7 @@
     "name": "King's Indian: 6.Be2 a5",
     "scid": "E91b",
     "analysis_json": {
-      "description": "The King's Indian with 6...a5 is a strategic and prophylactic sideline to the main Classical variation. Black's move prevents White's common queenside expansion with b2-b4, preparing to fight for space on that flank before committing to the traditional central break with ...e5. This opening is ideal for patient, strategic players who enjoy maneuvering and long-term planning within the dynamic King's Indian framework.",
+      "description": "This King's Indian sideline puts a little prevention first. Black's a-pawn stops White gaining space with b4 and makes c5 a safer home for a knight later on. The usual strike with ...e5 is still to come. The small price is the b5-square, since a pawn that has gone to a5 can't return to a6 to guard it. White has more space, and Black relies on a steady build-up before attacking on the kingside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -91574,8 +91574,8 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "Black's plan is to control the queenside with ...a5-a4, maneuver the knight to c5 via Na6, and then launch the typical ...e5 central break or an ...f5 kingside attack.",
-        "White's plan is to complete development, control the center, and often counter Black's kingside ambitions with a queenside attack (e.g., with a3 and b4) or a central pawn push (d4-d5)."
+        "Black: Play ...e5, and once White closes the centre with d5, settle a knight on c5 by way of a6, where the a5-pawn stops White's b-pawn from driving it away.",
+        "White: Castle and meet ...e5 with d5 or Be3, then prepare b4 slowly with b3 and a3 to gain queenside space and push a knight off c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:01:33.960Z"

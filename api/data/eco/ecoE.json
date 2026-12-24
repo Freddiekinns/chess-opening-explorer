@@ -8685,7 +8685,7 @@
     "name": "Catalan: Closed, 6...Nbd7 7.Nc3 dxc4",
     "scid": "E07",
     "analysis_json": {
-      "description": "This popular line of the Closed Catalan transitions from a quiet, strategic struggle into a more concrete and dynamic battle. By capturing on c4, Black challenges White to immediately prove compensation for the pawn, leading to a game where White's long-term pressure on the long diagonal is pitted against Black's solid structure and extra pawn. This opening suits versatile players who are comfortable navigating both subtle positional nuances and sharp, tactical skirmishes over regaining material.",
+      "description": "This is a popular way for Black to test the Closed Catalan. By taking on c4 Black asks White to prove that the open long diagonal is worth a pawn. White can win it back or play for a big centre with e4 and leave Black tied up. The bishop on g2 is the piece that matters most, since it makes it hard for Black to develop the queenside. Black needs either ...b5 or ...c5 to breathe.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -8728,8 +8728,8 @@
       ],
       "common_plans": [
         "White: Regain the c4 pawn with moves like Qa4, e4, or Ne5, exploiting open lines and pressure on the long diagonal to generate an initiative.",
-        "Black: Consolidate the extra pawn with ...a6 and ...b5, complete development, and neutralize White's pressure before using the material advantage.",
-        "White: Create weaknesses in Black's camp (e.g., on c6 or d5) by maneuvering pieces, often aiming for a favorable endgame even if the pawn isn't immediately recovered.",
+        "Black: Consolidate the extra pawn with ...a6 and ...b5, complete development, and neutralise White's pressure before using the material advantage.",
+        "White: Build a broad centre with e4, and use a4 to stop Black protecting the c4-pawn with ...b5.",
         "Black: Challenge White's central control with a timely ...c5 pawn break, aiming to liquidate the position or create counterplay."
       ],
       "version": "1.0",
@@ -20077,7 +20077,7 @@
     "name": "Queen's Indian: 5.Bg5 h6 6.Bh4 Bb4 7.e3 Bxc3+ 8.bxc3",
     "scid": "E13h",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian Defense creates a sharp, strategically complex middlegame. By exchanging the light-squared bishop for the knight, Black inflicts doubled pawns on White but cedes the bishop pair. The resulting struggle revolves around White's central space and two bishops versus Black's solid structure and long-term pressure on the weak c4-pawn. This line is perfect for sophisticated players who enjoy navigating intricate positional battles where a deep understanding of pawn structures and piece activity is paramount.",
+      "description": "This Queen's Indian turns into a contest between structure and bishops. Black gave up the dark-squared bishop to double White's c-pawns, and White has two bishops and a solid pawn mass in the centre. The key square is e4. If White can play f3 and e4, the centre becomes very strong, while Black would like to keep it closed and use the knights against the pawn on c4. The bishop on h4 still pins the knight on f6.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -20118,8 +20118,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Support the center with f3, followed by a kingside expansion with g4-h4 to create an attack. The light-squared bishop is developed to d3 to pressure Black's kingside and control key diagonals.",
-        "Black: Solidify the center with ...d5, followed by developing pieces to pressure the weak c4-pawn (e.g., ...Qe7, ...Nbd7, ...a5-a4, ...Rc8). Black aims to blockade White's center and exploit the long-term structural weakness."
+        "White: Move the f3-knight to d2, play f3 to take the e4-square away from Black, develop with Bd3 and then push e4.",
+        "Black: Set up with ...d6, ...Nbd7 and ...Qe7, break the pin with ...g5 when needed, and use ...c5 to fix the c4-pawn as a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:38:06.922Z"
@@ -83577,7 +83577,7 @@
     "name": "King's Indian: Saemisch, Fianchetto, 7.Bd3 Bb7",
     "scid": "E82f",
     "analysis_json": {
-      "description": "This variation of the Saemisch King's Indian is a highly strategic and nuanced battle. Black eschews the typical direct central breaks for a more flexible double-fianchetto setup, aiming to control the long diagonals and undermine White's formidable pawn center from the flanks. The game is less about immediate tactical fireworks and more about long-term maneuvering, making it ideal for patient, strategic players who excel at understanding pawn structures and fighting against a space disadvantage.",
+      "description": "White has set up the solid Saemisch centre, and Black replies with bishops on both long diagonals. It looks modest, but the plan is clear: play ...c5, make White decide what to do with the d-pawn, and then work on whatever centre is left. White has more space and can choose between a kingside pawn advance and quiet consolidation. White hasn't developed the king's knight yet, and it usually goes to e2.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -83618,9 +83618,9 @@
       ],
       "common_plans": [
         "White: Complete development with Nge2 and O-O, then launch a kingside pawn storm with g4-g5 to attack the Black king.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's central control, often rerouting the f6-knight to support this plan.",
-        "White: Solidify the center, restrict Black's pieces, and slowly build up pressure on all sectors of the board.",
-        "Black: Use the fianchettoed bishops to exert long-range pressure on White's center, particularly the e4-pawn, forcing White to be careful."
+        "Black: Strike at the d4-pawn with ...c5, and develop the b8-knight to c6 or d7 to support the pressure.",
+        "White: Meet ...c5 with d5 to gain space and close the b7-bishop's diagonal.",
+        "Black: If the centre is closed, undermine it with ...e6 and use the e5-square for a knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:16:48.922Z"

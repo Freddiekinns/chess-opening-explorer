@@ -25144,7 +25144,7 @@
     "name": "French: Winawer, Alekhine Gambit, 4...Nc6",
     "scid": "C15p",
     "analysis_json": {
-      "description": "A sharp and relatively unexplored sideline of the Winawer Variation where Black immediately creates a complex, unbalanced position. By sidestepping the main lines of the Alekhine Gambit (4...dxe4) with 4...Nc6, Black initiates a tactical battle where both sides must be alert to immediate threats. This opening is highly suitable for creative and aggressive players who enjoy navigating uncharted territory and fighting for the initiative from the outset.",
+      "description": "White's knight on e2 is there for a reason: if Black takes on c3, that knight recaptures and White's pawns stay intact. Black leaves the e4-pawn alone and develops a knight to c6, adding pressure to d4. It is a playable sideline that takes the game away from the well-known gambit lines. The knight does block Black's c-pawn, though, so the usual French break with ...c5 isn't available.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -25187,10 +25187,10 @@
         "Development vs. Central Control"
       ],
       "common_plans": [
-        "White aims to justify the Ne2 move by completing development rapidly, often with a3 and f4, to open lines and challenge Black's central grip.",
-        "White often tries to prove the b4-bishop is a target and seeks to gain a space advantage on the kingside.",
-        "Black focuses on maintaining pressure on the d4 pawn, completing development, and proving that White's setup is slightly awkward and lacks harmony.",
-        "Black may look to trade the b4-bishop for the knight on c3 to disrupt White's pawn structure, or retreat it to maintain the pin and pressure."
+        "White: Play a3 to put the question to the b4-bishop; after ...Bxc3+ Nxc3 White has the bishop pair and healthy pawns.",
+        "White: Push e4-e5 to gain kingside space, then bring the e2-knight to f4 or g3.",
+        "Black: Exchange with ...dxe4 and then play ...e5, using the c6-knight to help challenge the d4-pawn.",
+        "Black: If White closes the centre with e5, attack the pawn chain with ...f6, since the c-pawn is blocked."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:08:39.879Z"
@@ -29432,7 +29432,7 @@
     "name": "French: Winawer, 6...Qc7 7.Qg4 f5",
     "scid": "C18e",
     "analysis_json": {
-      "description": "The Winawer with 7...f5 is one of the sharpest and most theoretically demanding variations in all of chess. It leads to a ferocious, double-edged battle where White launches a direct kingside attack, while Black seeks to absorb the pressure and launch a potent counter-attack on the queenside and in the center. This opening is perfect for aggressive, tactical players who are well-prepared, enjoy complex calculations, and are not afraid to walk a tightrope between victory and defeat.",
+      "description": "This is one of the sharpest branches of the Winawer French. White's queen has gone after g7, and Black's queen on c7 protects that pawn along the seventh rank now that ...f5 has been played. White has two bishops and more space on the kingside. Black has the better pawns and will attack on the queenside, where White's c-pawns are doubled. The kings rarely find complete safety, so both players need to know what they're doing.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -29474,10 +29474,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with h4-h5 to open lines against the Black king, maintain a space advantage, and target the weak e6 pawn.",
-        "Black: Counter-attack on the queenside by targeting the weak c3/c4 pawns, use the semi-open b-file, and challenge White's central control with moves like ...fxe5 or ...c4.",
-        "White: Reposition the queen (e.g., to f3 or h3) to continue pressure while avoiding exchanges, and develop pieces to support the attack.",
-        "Black: Consolidate the kingside, often with ...Kf7 or ...Ne7-g6, and aim to trade pieces to relieve the pressure of White's attack."
+        "White: Step back from the f5-pawn's attack with Qg3, where the queen still keeps an eye on g7.",
+        "Black: Exchange with ...cxd4, so that the c7-queen attacks the c2-pawn along the half-open c-file.",
+        "White: Play a4 and Ba3 to use the dark squares, since Black no longer has a bishop to guard them.",
+        "Black: Develop with ...Ne7 and ...Nbc6 and castle, relying on the pawns on e6 and f5 to keep the kingside closed."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:29:24.772Z"
@@ -50419,7 +50419,7 @@
       "icsbot": "Morphy Defense, KGD "
     },
     "analysis_json": {
-      "description": "The Charousek Gambit with 6...e3 is a hyper-aggressive and tactical response within the Falkbeer Countergambit. Black audaciously sacrifices a pawn to wedge a permanent thorn into White's position, severely disrupting development and creating immediate attacking chances. This opening is perfect for audacious, tactical players who thrive on initiative and are comfortable playing with material imbalances from the very first moves.",
+      "description": "Black throws in another pawn to keep White's king in the middle. The pawn on e3 attacks the bishop on d2 and holds up White's development, and when White takes it the e-file opens. Black then castles and puts a rook on e8, straight at the bishop and the king behind it. White has two extra pawns to show for the trouble. If White gets castled, those pawns should tell, so Black has to act fast.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -50462,10 +50462,10 @@
         "Creating Permanent Weaknesses"
       ],
       "common_plans": [
-        "For Black, the main plan is to use the sacrificed e3-pawn to cripple White's development, open lines for attack (especially the f-file), and maintain a relentless initiative against the white king.",
-        "Black often develops rapidly, sometimes castling queenside, to support a direct assault on White's kingside.",
-        "For White, the primary goal is survival and consolidation. Plans involve neutralizing Black's immediate threats, completing development, and aiming to exchange pieces to simplify the position where the extra pawn will become a decisive advantage.",
-        "White must carefully navigate the tactical complications, often by returning the material to defuse the attack and reach a playable endgame."
+        "Black: If White takes on e3, castle at once and play ...Re8 to attack the e3-bishop and the king behind it.",
+        "Black: Exchange with ...Bxc3+ and take back a pawn with ...Nxd5, which attacks c3, e3 and f4 together.",
+        "White: Take the pawn with Bxe3, play Be2 to shield the king, and drop the bishop back to d2 when it is attacked, before Nf3 and castling.",
+        "White: Be ready to return a pawn to gain time for castling, because Black's pressure on the e-file is the main danger."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:11:27.843Z"
@@ -99368,7 +99368,7 @@
       "chronos": "Giuoco piano: Rosentreter variation"
     },
     "analysis_json": {
-      "description": "The Rosentreter Variation is an exceptionally sharp and double-edged line where both sides engage in immediate, risky combat. White's stunning 9.f4 pawn sacrifice aims to violently rip open Black's kingside, which has been voluntarily weakened by the ...g5 push. This opening leads to a wild, tactical melee where initiative and attacking prowess are far more important than material, suiting players who thrive in chaos and excel at calculation.",
+      "description": "The Rosentreter is a sharp gambit in which White offers piece after piece to get at Black's king. Black has a pawn more and a knight in the middle of the board, but the pushes ...h6 and ...g5 have opened up the kingside. White's f4 leaves the bishop on h4 to be taken and aims to open the f-file for the castled rook. Both captures on offer lead to wild positions, and a single inaccurate move can decide the game.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -99411,10 +99411,10 @@
         "Initiative vs. Material"
       ],
       "common_plans": [
-        "White aims to open the f-file and g-file to launch a decisive attack against the exposed black king, often involving further sacrifices.",
-        "White will use the Bh4 to control key light squares and pressure Black's weakened kingside.",
-        "Black must try to survive the initial storm, consolidate their position, and launch a counterattack, often against White's center or queenside.",
-        "Black seeks to trade pieces to relieve the pressure and exploit any overextension by White if the attack does not succeed."
+        "White: After ...gxh4, play fxe5 to attack the f6-knight and open the f-file for the f1-rook.",
+        "White: After ...gxf4, consider taking on f4 with the rook, because ...exf4 allows Qxd4 with strong pressure on the pinned f6-knight.",
+        "Black: Meet fxe5 with ...d5, attacking the c4-bishop and freeing the c8-bishop at the same time.",
+        "Black: Trade pieces where possible and keep the king away from the kingside, where the open files help White."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:45:10.690Z"
@@ -155599,7 +155599,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Fried Liver Attack is a hyper-aggressive and tactical gambit where White sacrifices a knight on f7 to permanently expose the Black king. This opening leads to a wild, chaotic battle where White's initiative and attacking chances are pitted against Black's extra material. It is ideal for fearless, calculating players who thrive on direct attacks and are comfortable navigating sharp, double-edged positions.",
+      "description": "Here Black has met the Fried Liver Attack with maximum greed. A black knight has eaten its way to the corner and taken the rook on a1, but it will play no further part for some time. Black's king stands on e6, facing White's queen, bishop and knight, which all aim at the pinned knight on d5. White is a long way behind on material and has to make the attack count. Black can hold with accurate defence, but one wrong step with the king usually loses.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -155642,10 +155642,10 @@
         "Development Speed"
       ],
       "common_plans": [
-        "White aims to coordinate all pieces for a decisive attack on the Black king, which is stuck in the center.",
-        "White often plays d4 to open lines and challenge Black's central control, particularly the key d5 square.",
-        "Black's primary goal is to survive the initial onslaught, consolidate the king's position, and eventually leverage the extra material in an endgame.",
-        "Black seeks to trade pieces, especially queens, to diffuse White's attack and simplify into a winning position."
+        "White: Take on d5 with Nxd5, bringing the knight to a strong square with discovered checks from the c4-bishop in the air.",
+        "White: Follow with d4 to open the centre and let the c1-bishop join the attack.",
+        "Black: If White takes on d5, hit the strong knight straight away with ...c6, or bring the queen into the game with ...Qh4.",
+        "Black: Offer a queen exchange and be ready to give back material, since the a1-knight can't help in defence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:13:24.816Z"

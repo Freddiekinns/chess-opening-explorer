@@ -13873,7 +13873,7 @@
     "name": "Scandinavian: Marshall, 4.c4 Nb6 5.Nf3 g6 6.h3",
     "scid": "B01z",
     "analysis_json": {
-      "description": "This variation of the Scandinavian Defense leads to a highly strategic and nuanced battle. White's setup with c4 and d4 secures a classical space advantage, and the prophylactic move 6.h3 prevents the annoying ...Bg4 pin, aiming for a quiet and controlled development. Black responds in a modern, hypermodern fashion, fianchettoing the dark-squared bishop to g7 to challenge White's center from the flank. The resulting game is a complex struggle of space versus counter-attack, ideal for patient, strategic players who enjoy maneuvering and long-term planning.",
+      "description": "This is a quieter branch of the Scandinavian in which Black takes back on d5 with the knight instead of the queen. White has chased that knight to b6 and gained space with pawns on c4 and d4. The small move 6.h3 keeps Black's light-squared bishop out of g4, where it would pin the knight on f3. Black puts the other bishop on g7 and aims at the d4-pawn. White has the freer position, so Black needs to attack the centre before White settles in.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -13913,10 +13913,10 @@
         "Fianchetto Defense"
       ],
       "common_plans": [
-        "White: Consolidate the center with Nc3, Be2, 0-0, and use the space advantage to expand on the queenside or prepare a central pawn break.",
-        "Black: Complete the kingside fianchetto with ...Bg7 and ...0-0, challenge White's center with a ...c5 pawn break, and create counterplay against the d4-pawn.",
-        "White: Restrict the influence of Black's g7-bishop and control the d5-square.",
-        "Black: Maneuver the b6-knight to a better square (e.g., d7) to support the center and prepare to challenge White's control."
+        "White: Develop with Nc3, Be2 and O-O, then use the extra space to push c5 or d5 and drive Black's knights back.",
+        "Black: Complete the kingside fianchetto with ...Bg7 and ...O-O, challenge White's centre with a ...c5 pawn break, and create counterplay against the d4-pawn.",
+        "White: Support the d4-pawn with Be3 and Qd2, which blunts the bishop on g7 and prepares to trade it with Bh6.",
+        "Black: Bring the b6-knight back to d7 when it has nothing to attack, so that it supports a ...c5 or ...e5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:48:50.211Z"
@@ -69048,7 +69048,7 @@
     "moves": "1. e4 c5 2. Nf3 g6 3. d4 Bg7 4. Nc3 Qa5 5. Be3",
     "name": "Pterodactyl Defense: Sicilian, Anhanguera",
     "analysis_json": {
-      "description": "The Pterodactyl Defense, Anhanguera variation, is a sharp and provocative response to White's central setup. By bringing the queen out to a5 so early, Black immediately creates tactical tension, pinning the c3-knight and challenging White's control of the center. This opening is ideal for creative and tactical players who enjoy unorthodox positions and are willing to take calculated risks to fight for the initiative from the very first moves.",
+      "description": "The Anhanguera is a rare Sicilian in which Black fianchettoes on g7 and sends the queen out to a5 very early. Together the queen and bishop put pressure on White's knight on c3 and pawn on d4. That sets a few traps, because the knight is pinned and White can't push past in the centre without care. If White develops sensibly, though, the extra space and faster development count for more. Black should aim to reach a normal Sicilian position before the early queen move starts to cost time.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -69089,9 +69089,9 @@
         "Fight for the Initiative"
       ],
       "common_plans": [
-        "White: Complete development with moves like Qd2 and O-O, challenge the a5-queen (e.g., with a3), and use the central space advantage to build an attack.",
-        "Black: Maintain pressure on the c3-knight and d4-pawn, develop the queenside with ...Nf6 and ...b5, and utilize the power of the g7-bishop on the long diagonal.",
-        "White: Solidify the center, often by exchanging on c5 or pushing d5 at an opportune moment to cramp Black's position.",
+        "White: Play Qd2 to break the pin on the c3-knight, then castle queenside and trade the g7-bishop with Bh6.",
+        "Black: Keep the pressure on c3 and d4 with ...Nf6 and ...Nc6, then castle before White can open the centre.",
+        "White: Play Qd2 first to make c3 safe, then take on c5 or push d5. Pushing d5 too early can cost a pawn, because the pinned c3-knight can't protect e4.",
         "Black: Look for a timely ...cxd4 to open the c-file and create direct threats against White's king if it castles queenside."
       ],
       "version": "1.0",
@@ -155135,7 +155135,7 @@
     "eco": "B02",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Krejcik Variation is a sharp and highly unorthodox response to the Alekhine Defence, where White immediately sacrifices a bishop to displace the Black king. This gambit leads to a wild, tactical game where White's queen becomes a major attacking piece, but also a potential target. It's an opening for adventurous players who thrive in chaotic positions and are skilled at calculating forcing lines, while Black must defend accurately to consolidate and leverage the long-term advantage of the bishop pair.",
+      "description": "The Krejcik Variation is a surprise weapon that sacrifices a bishop on f7 to drag the black king out. It looks wild, but White gets the piece back straight away: the queen checks on d5 and then takes the knight on e4. Black's king has lost the right to castle and the h8-rook is shut in for now. In exchange Black has two bishops and can build a big pawn centre while chasing the queen. Black is a little better if careful, so the opening works best as a surprise in quick games.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -155178,10 +155178,10 @@
         "Development vs. Attack"
       ],
       "common_plans": [
-        "White aims to continue the attack with the queen, supported by knights and pawns, to prevent Black from consolidating.",
-        "Black focuses on securing the king, developing pieces rapidly (often with ...d5), and aiming to use the long-term advantage of the bishop pair.",
-        "White seeks to create mating threats or regain the sacrificed material before Black's position stabilizes.",
-        "Black attempts to challenge and trade White's active queen to neutralize the attack and transition into a favorable middlegame."
+        "White: Play Qd5+ and take the knight on e4 next move to win back the piece. Anything slower leaves White simply a bishop down.",
+        "Black: Answer the check with ...e6, then gain time on the queen with ...d5 and build a pawn centre.",
+        "White: Develop quickly with Nf3 and O-O, and try to open the centre with d4 while the h8-rook is still shut in.",
+        "Black: Give the king room with ...h6 and ...Kh7, which also frees the h8-rook, and only then open the position for the two bishops."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:18:02.175Z"
@@ -162214,7 +162214,7 @@
     "eco": "B06",
     "src": "ct",
     "analysis_json": {
-      "description": "The Pterodactyl is a sharp and provocative hypermodern system where Black combines a fianchetto setup with an immediate challenge to the center. The early queen sortie to a5 creates immediate tension and imbalances, leading to a complex, double-edged game that is less about memorizing theory and more about understanding dynamic possibilities. This opening is perfect for creative and aggressive players who enjoy disrupting their opponent's plans and navigating tactical complications from the outset.",
+      "description": "The Pterodactyl is an offbeat relative of the Modern Defence and the Sicilian. Black puts a bishop on g7, strikes with ...c5 and brings the queen to a5, all before developing a single knight. The queen pins the knight on c3 to White's king, and the bishop on g7 looks down the long diagonal at the pawn on d4. White has simply developed, and has the better centre. The opening takes opponents out of familiar theory, but Black is behind in development and has to be careful.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -162256,9 +162256,9 @@
       ],
       "common_plans": [
         "Black: Maintain pressure on the c3-knight and d4-pawn, often with ...Nf6. Use the active queen to disrupt White's coordination while completing development. The long-term goal is to exploit the power of the g7-bishop on the long diagonal.",
-        "White: Neutralize the pin on the c3-knight and complete development efficiently. Challenge Black's exposed queen to gain tempo, for example with a3 or by developing pieces that attack it. Aim to consolidate the central space advantage and prove Black's setup is too ambitious.",
-        "Black: Exchange on d4 (cxd4) to open the c-file and create a classic Sicilian pawn structure. The queen on a5 often remains a nuisance, preventing White from castling queenside and controlling key squares.",
-        "White: After developing, seek to open the center with a pawn break like e5 to challenge the g7-bishop and expose potential weaknesses around Black's king."
+        "White: Break the pin with Qd2, which also prepares O-O-O and Bh6 to trade off the bishop on g7.",
+        "Black: Trade with ...cxd4 and follow with ...Nc6 to add another attacker against d4, reaching a Dragon-like position with the queen already out.",
+        "White: After Qd2, consider dxc5. Winning the pawn back costs Black more time, and White is already ahead in development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:56:58.321Z"

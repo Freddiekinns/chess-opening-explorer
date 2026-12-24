@@ -8,7 +8,7 @@ import TopBar from './components/layout/TopBar';
 import BottomTabBar from './components/layout/BottomTabBar';
 import { Footer } from './components/layout/Footer';
 import { AppErrorBoundary } from './components/shared/AppErrorBoundary';
-import { trackEvent } from './lib/analytics';
+import { trackEvent, withoutUsernameInUrl } from './lib/analytics';
 import { isExplorerStep } from './lib/openingBook';
 import { AnalyseGamesPage, LandingPage, OpeningDetailPage, RepertoirePage } from './pages';
 
@@ -65,8 +65,8 @@ function App() {
       </main>
       <Footer />
       <BottomTabBar />
-      <Analytics />
-      <SpeedInsights />
+      <Analytics beforeSend={withoutUsernameInUrl} />
+      <SpeedInsights beforeSend={withoutUsernameInUrl} />
     </div>
   );
 }

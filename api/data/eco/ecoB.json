@@ -68869,7 +68869,7 @@
     "name": "Sicilian: Closed, 6.Be3 Rb8 7.Qd2 b5",
     "scid": "B26i",
     "analysis_json": {
-      "description": "This variation of the Closed Sicilian leads to a sharp, double-edged strategic battle. White's setup with Be3 and Qd2 signals aggressive intentions on the kingside, often preparing an f2-f4-f5 pawn storm. Black's response is direct and ambitious, launching an immediate queenside counter-attack with ...Rb8 and ...b5. The resulting game is a tense race to see whose attack lands first, making it ideal for dynamic players who thrive in complex, unbalanced positions and enjoy fighting for the initiative.",
+      "description": "This line of the Closed Sicilian is a race on opposite wings. White's bishop on e3 and queen on d2 line up towards h6, ready to trade off the bishop on g7, and the f-pawn can advance to start a kingside attack. Black doesn't wait: the rook on b8 supports the b-pawn, which is about to push the knight away from c3. There is little contact in the centre at first, so each side has time to build before the attacks meet.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -68910,10 +68910,10 @@
         "Opposite-side castling potential"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack with f2-f4-f5, often supported by h2-h4, aiming to checkmate the Black king.",
-        "Black: Execute a queenside minority attack with ...b4 to open the b-file, pressure the c3-knight, and create weaknesses in White's camp.",
+        "White: Trade dark-squared bishops with Bh6 to weaken Black's kingside, or start the pawn storm with f4-f5, often supported by h3 and g4.",
+        "Black: Push ...b4 to drive the knight from c3, then follow with ...a5-a4 to gain space, open the b-file for the rook and create weaknesses in White's queenside.",
         "White: Use the move a2-a3 to restrain Black's queenside expansion before committing to the kingside attack.",
-        "Black: Utilize the long diagonal for the g7-bishop and prepare a central break with ...d5 if White overcommits on the flank."
+        "Black: Use the long diagonal of the g7-bishop and put a knight on d4, keeping the ...d5 break in reserve if White overcommits on the flank."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:23:05.743Z"
@@ -127677,7 +127677,7 @@
     "name": "Sicilian: Dragon, Yugoslav, 9.O-O-O d5 10.Qe1",
     "scid": "B76p",
     "analysis_json": {
-      "description": "This variation of the Yugoslav Attack is a battleground of immense theoretical depth and tactical complexity. Black's central thrust with 9...d5 directly challenges White's flank attack, leading to a razor-sharp struggle where one misstep can be fatal. White's 10.Qe1 is a subtle and flexible move, sidestepping immediate central exchanges to maintain tension and prepare for a complex middlegame. This opening is for fearless, well-prepared players who revel in navigating tactical minefields and fighting for the initiative from the very first moves.",
+      "description": "In this Dragon line Black breaks in the centre with 9...d5 instead of waiting for White's kingside attack. White answers by sliding the queen to e1, so that the rook on d1 now faces the black queen along the d-file and the pawn on d5 comes under more pressure. Black usually replies with ...e5 to push the knight away from d4. The fight is decided by pieces in the centre more than by the usual pawn storms, although the kings are still on opposite sides.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -127720,8 +127720,8 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with h4-h5, aiming to open the h-file for the rook. Reposition the queen to the kingside (e.g., Qh4) to support the attack. Prevent Black from generating decisive counterplay on the queenside or in the center.",
-        "Black: Use the central tension to create counterplay, often by playing ...e5 to lock the center and focus on attacking the white king. Activate the Dragon bishop on g7 and use the semi-open c-file for pressure. Trade pieces to defuse White's attack."
+        "White: Use the rook on d1 against the d5-pawn. After ...e5, the usual course is Nxc6 and exd5, followed by Bc4 to add pressure on d5 and Ne4 to centralise the knight. The h4-h5 advance is a later option rather than the first plan.",
+        "Black: Hit the d4-knight with ...e5. If White trades on c6, taking back with the b-pawn supports d5 and opens the b-file against White's king. Then ...Be6 holds the centre, and the g7-bishop waits for the long diagonal to open."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:59:09.393Z"

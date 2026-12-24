@@ -27882,7 +27882,7 @@
     "name": "French: Winawer, Bogoljubow, 5...Ne7 6.Nb5",
     "scid": "C17j",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a sharp, double-edged battle where White immediately challenges Black's setup by targeting the d6 square with 6.Nb5. The resulting positions are highly concrete and tactical, demanding precise calculation from both sides as White seeks to exploit light-square weaknesses while Black generates powerful counterplay against the white center and king. This line is perfect for aggressive, tactical players who thrive in complex, unbalanced positions and are not afraid of early confrontations.",
+      "description": "White's knight jumps to b5 and uncovers an attack from the bishop on d2 against Black's bishop on b4. The aim is to trade those bishops and put the knight on d6, a hole that Black's pawns can no longer cover. Black normally accepts the trade, castles, and then attacks White's pawn centre before the knight can settle. It's a less explored branch of the Winawer, and it avoids the doubled pawns White accepts in the main lines.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -27923,8 +27923,8 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Exchange on d6 to create weaknesses, control the light squares, and use the space advantage to attack.",
-        "Black: Recapture on d6 to open the c-file, undermine White's center with ...f6, and generate counterplay on the queenside or against the white king."
+        "White: Trade the dark-squared bishops, aim the knight at d6 with the e5-pawn supporting it, and hold the centre with c3 and f4.",
+        "Black: Trade with ...Bxd2+ and castle, then attack the centre with ...Nbc6 and ...f6. The moves ...b6 and ...Ba6 challenge the b5-knight and find work for the light-squared bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:21:51.104Z"
@@ -65618,7 +65618,7 @@
     "name": "Latvian Gambit: Poisoned Pawn Variation",
     "scid": "C40q",
     "analysis_json": {
-      "description": "The Latvian Gambit's Poisoned Pawn Variation is one of the sharpest and most double-edged lines in chess, leading to immediate, wild tactical complications. Black's audacious queen sortie attacks the knight and g2-pawn, daring White to navigate a minefield of threats in exchange for a powerful initiative. This opening is tailor-made for fearless, calculating players who thrive on chaos and are willing to risk everything for a swift attack.",
+      "description": "The Poisoned Pawn is one of the wildest lines of the Latvian Gambit. Black's queen comes out to attack both the knight on e5 and the pawn on g2, and if White allows it, the queen will take that pawn and then the rook in the corner. The trouble is that Black has no other pieces out and the king is badly exposed. With accurate play White lets the rook go and gets a winning attack. Black is relying on White not knowing the way through.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -65661,8 +65661,8 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White's primary plan is to survive the initial onslaught, consolidate, and exploit Black's exposed king and structural weaknesses. This often involves sacrificing material (like the g2 pawn or the h1 rook) to complete development and launch a decisive counterattack.",
-        "Black aims to overwhelm White with immediate threats against the e5-knight and g2-pawn, creating chaos and preventing White from consolidating. The goal is to leverage the initiative to win material or launch a mating attack before their own king's weaknesses become a factor."
+        "White: Play 5.d4, which protects the e5-knight and opens the c1-bishop's attack on the queen. After 5...Qxg2 6.Qh5+ g6 7.Bf7+ Kd8 8.Bxg6 White gives up the h1-rook to hunt the king.",
+        "Black: Take on g2 and then on h1, and make the extra material count. A quick ...c6 gives the king an escape square on c7, and returning some material may be needed to survive."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:58:07.236Z"

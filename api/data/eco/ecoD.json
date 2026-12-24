@@ -61067,7 +61067,7 @@
     "name": "QGD Tarrasch: 9.Bg5 cxd4",
     "scid": "D34r",
     "analysis_json": {
-      "description": "This mainline of the Tarrasch Defense leads to a classic Isolated Queen's Pawn (IQP) position. Black accepts a potential long-term structural weakness (the d5-pawn) in exchange for superior piece activity and open lines. The resulting middlegame is a dynamic and strategically rich struggle, ideal for players who enjoy classical chess and understand the interplay between static structure and dynamic potential.",
+      "description": "This is a main line of the Tarrasch Defence and a textbook example of the isolated queen's pawn. After White recaptures on d4, Black's pawn on d5 has no neighbours to protect it. In return Black's pieces come out easily and have open lines to work with. White tries to block the pawn, trade pieces and win it in the long run, and Black looks for activity before that can happen.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -61109,8 +61109,8 @@
         "Central Control"
       ],
       "common_plans": [
-        "White: After 10.Nxd4, White aims to restrain, blockade, and attack the isolated d5-pawn. Plans involve controlling the d-file, using the space advantage to build a kingside attack, and trading into an endgame where the d-pawn is a clear weakness.",
-        "Black: Black utilizes open lines and active pieces to compensate for the IQP. Common plans include creating counterplay against White's kingside, challenging for central control with moves like ...h6 and ...Bg4, and if possible, liquidating the center or trading pieces to ease the defensive burden."
+        "White: Recapture with 10.Nxd4 and keep a piece on d4 to block the isolated pawn. Then attack d5 with the g2-bishop, the c3-knight and Qb3, and trade pieces, since the pawn gets weaker as the endgame approaches.",
+        "Black: Use the active pieces to make up for the isolated pawn. Question the bishop with ...h6, put a rook on the half-open e-file with ...Re8, and play ...Bg4 to put pressure on the e2-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:57:39.184Z"
@@ -99670,7 +99670,7 @@
     "name": "QGD: Orthodox, Botvinnik, 8...c5",
     "scid": "D60",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined, characterized by Black's 8...c5, is a classic and strategically profound line. It directly challenges White's central space, often leading to positions with an Isolated Queen's Pawn (IQP) after a central exchange. This opening is perfect for strategic players who enjoy maneuvering and understanding the long-term plans associated with specific pawn structures, balancing piece activity against potential pawn weaknesses.",
+      "description": "Black strikes at White's centre with 8...c5 before White has castled. If the pawns are traded on d4 and White takes back with the e-pawn, White gets an isolated pawn on d4: it controls useful central squares and gives the pieces room, but no other pawn can defend it. White usually plays for activity and a kingside attack, while Black trades pieces and tries to show that the pawn is weak. It's a classical position that teaches both sides of isolated-pawn play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -99711,10 +99711,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Utilize the d5-square as an outpost, build a kingside attack using open lines, and maintain piece activity to exploit the dynamic potential of the IQP.",
-        "Black: Blockade the isolated pawn, exchange pieces to reduce White's attacking chances, and aim to exploit the pawn's weakness in the endgame.",
-        "Both: Fight for control of the open c and d-files, which become key arteries for attack and defense.",
-        "Black: Create counterplay on the queenside, often targeting White's c-pawn or using the c-file."
+        "White: Castle and accept the isolated pawn after ...cxd4 and exd4, then use the free piece play: Qe2, Rfd1 and Ne5, with d4-d5 as the break that opens the position.",
+        "Black: Blockade the isolated pawn with a knight on d5, trade minor pieces to blunt White's attack, and aim for an endgame where the d4-pawn needs constant defence.",
+        "Both: Fight for the c-file, and for the d-file if White captures on c5 instead of allowing the isolated pawn.",
+        "Black: Gain space on the queenside with ...a6 and ...b5, hitting the bishop on c4, and then develop the other bishop to b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:18:32.267Z"
@@ -111589,7 +111589,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c6 7.Nbd2 Nbd7",
     "scid": "D78l",
     "analysis_json": {
-      "description": "This variation of the Neo-Gruenfeld leads to a highly strategic and maneuvering game, diverging from the sharp, tactical battles of the main lines. Black adopts a very solid, almost Slav-like setup with ...c6 and ...Nbd7, reinforcing the d5-pawn and preparing for a long-term positional struggle. The game is ideal for patient, strategic players who excel at understanding subtle piece placement, pawn structures, and accumulating small, lasting advantages over immediate tactical skirmishes.",
+      "description": "This is the solid version of the Neo-Grünfeld. Black supports the pawn on d5 with ...c6 and develops the knight to d7, much as in a Slav Defence, instead of giving up the centre and attacking it later. White has a little more space and usually prepares to push the e-pawn, with the bishop on g2 ready for the long diagonal to open. Early tactics are rare, and the game tends to be decided by who times the central pawn breaks better.",
       "style_tags": [
         "Strategic",
         "Positional",

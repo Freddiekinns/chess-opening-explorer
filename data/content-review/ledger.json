@@ -53434,5 +53434,65 @@
     "verdict": "fixed",
     "contentHash": "94f21bb2aedd0a12",
     "notes": "White traded the dark-squared bishop, not the light-squared one."
+  },
+  "r1bq1rk1/pp1nbppp/4pn2/2p3B1/2BP4/2N1PN2/PP3PPP/R2QK2R w KQ - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3653739ac68a3340",
+    "notes": "d5 was called a White outpost and Black was told to attack a white c-pawn that has gone; the isolated-pawn plans now match the position after ...cxd4."
+  },
+  "rnbqkb1r/ppp1pppp/5n2/8/4pP2/2N5/PPPPN1PP/R1BQKB1R b KQkq - 3 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9e4dd8dc6cd338d0",
+    "notes": "White's own f4-pawn blocks the f-file, and Bg2 can't follow Ng3 with the g-pawn blocked; the vague initiative plans now name moves."
+  },
+  "1rbqk1nr/p3ppbp/2np2p1/1pp5/4P3/2NPB1P1/PPPQ1PBP/R3K1NR w KQk - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "5f81a68fc3b210db",
+    "notes": "The bishop trade on h6 that Be3 and Qd2 prepare was missing, as was the d4 outpost; overview trimmed."
+  },
+  "r1bq1rk1/pp2ppbp/2n2np1/3p4/3NP3/2N1BP2/PPP3PP/2KRQB1R b - - 1 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6682ff68910ee7d4",
+    "notes": "...e5 doesn't lock the centre, and a pawn storm isn't White's main idea after 9...d5; the plans now cover ...e5, the c6 trade and pressure on d5."
+  },
+  "r1bq1rk1/pp1nppbp/2p2np1/3p4/2PP4/5NP1/PP1NPPBP/R1BQ1RK1 w - - 2 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d985542bbd73f729",
+    "notes": "Overview was generic and in American spelling; plans were concrete and kept."
+  },
+  "rnbqk2r/p1pp1ppp/1p2pn2/8/1bPP4/5NP1/PP2PP1P/RNBQKB1R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "2c5dc5ada8b07bdb",
+    "notes": "Overview was generic; plan 3 spoke of trading the bishop for 'a knight or bishop' and now gives Black's three choices after 5.Bd2. Spelling in plans 1 and 2."
+  },
+  "rnbqk2r/pp2nppp/4p3/1NppP3/1b1P4/8/PPPB1PPP/R2QKBNR b KQkq - 3 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "736ed5c6512e9efb",
+    "notes": "The text had White exploiting light squares and trading on d6; the fight is over the dark squares and the d6 outpost, and Black's main reply ...Bxd2+ was missing."
+  },
+  "rnb1kbnr/pppp2pp/8/4N1q1/2B1p3/8/PPPP1PPP/RNBQK2R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "20251a654a00f1a5",
+    "notes": "The text had White surviving an onslaught; White is much better after 5.d4, and Black's king is the one in danger."
+  },
+  "r1bqk2r/pppp1ppp/2n1pn2/8/1bPP4/5N2/PP1BPPPP/RN1QKB1R w KQkq - 4 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "fbd5b0642ecaed0f",
+    "notes": "Overview didn't say what the knight does on c6; plan 4 was only 'deciding whether to trade'."
+  },
+  "r1bq1rk1/pp2bppp/2n2n2/3p2B1/3p4/2N2NP1/PP2PPBP/R2Q1RK1 w - - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "30169b7970ea9c29",
+    "notes": "Plan 1 claimed a White space advantage and kingside attack; it now names the d4 blockade and pressure on d5. Black's plan gained ...Re8 and the e2 target."
   }
 }

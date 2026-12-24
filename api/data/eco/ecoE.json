@@ -12842,7 +12842,7 @@
     "moves": "1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Bd2 Nc6",
     "name": "Bogo-Indian Defense: Haiti Variation",
     "analysis_json": {
-      "description": "The Haiti Variation is an uncommon and provocative line within the solid Bogo-Indian Defense. By developing the knight to c6, Black immediately challenges White's central d4-pawn and steers the game into less theoretical territory. This opening is suited for creative and resourceful players who are comfortable with slightly unorthodox positions and aim to create dynamic imbalances from the outset, rather than engaging in a quiet strategic battle.",
+      "description": "The Haiti Variation is an uncommon way to play the solid Bogo-Indian. The knight on c6 protects the bishop on b4 and puts pressure on White's pawn on d4, and it helps Black prepare ...e5. The drawback is that it stands in front of the c-pawn, so the usual ...c5 break isn't available. White can develop calmly and keep a small space advantage, while Black gets a sound position away from the main theory.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -12886,7 +12886,7 @@
         "White: Pushing d4-d5 to challenge the c6-knight and gain space.",
         "White: Developing with g3 and Bg2 (Catalan setup) to control the long diagonal.",
         "Black: Increasing pressure on d4 with moves like ...Qe7 or preparing a central break with ...e5.",
-        "Black: Deciding whether to trade the b4-bishop or retreat it to maintain tension."
+        "Black: Trade bishops with ...Bxd2+ and then place the pawns on dark squares with ...d6 and ...e5, so that the remaining light-squared bishop has room."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:57:27.601Z"
@@ -24551,7 +24551,7 @@
     "name": "Queen's Indian: 4.g3 Bb4+",
     "scid": "E15b",
     "analysis_json": {
-      "description": "The 4...Bb4+ check is a sophisticated and flexible system within the Queen's Indian Defense, immediately challenging White's setup. Black forces White to declare their intentions early, often leading to a strategic battle centered on control of the critical e4-square and the long diagonals. This opening is perfect for patient, strategic players who appreciate subtle maneuvering and understanding the nuances of piece placement over immediate tactical fireworks.",
+      "description": "Black gives an early bishop check before deciding where the other bishop belongs. White usually blocks with the bishop on d2, and Black can then trade, protect the bishop or simply retreat it. Retreating looks like a wasted move, but White's bishop isn't well placed on d2, where it gets in the way of the other pieces. After that the game follows normal Queen's Indian lines, with both sides fighting for control of the e4-square.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -24592,9 +24592,9 @@
         "Provocation and piece placement"
       ],
       "common_plans": [
-        "Black's Plan: Control the e4-square with the Bb7 bishop, complete development, and use the ...c5 or ...d5 pawn breaks to challenge White's center.",
+        "Black's Plan: Control the e4-square with the Bb7 bishop, complete development, and use the ...c5 or ...d5 pawn breaks to challenge White's centre.",
         "White's Plan: Complete the kingside fianchetto, challenge Black's control of e4 (often preparing the e2-e4 push), and use a space advantage to develop an initiative.",
-        "A key decision for Black is whether to exchange the b4-bishop for a knight or bishop (e.g., after 5.Bd2 Bxd2+), which significantly alters the resulting pawn structure and middlegame."
+        "A key decision for Black comes after 5.Bd2: trade bishops on d2 to simplify, support the bishop with ...a5, or retreat with ...Be7 and claim that White's bishop is misplaced on d2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T01:04:16.856Z"

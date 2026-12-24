@@ -54448,7 +54448,7 @@
       "icsbot": "Eisenberg Variation, KGA "
     },
     "analysis_json": {
-      "description": "The Eisenberg Variation is a rare and provocative sideline in the King's Gambit Accepted. By developing the knight to the less active h3-square, White aims to recapture the f4-pawn without allowing the typical ...g5-g4 harassment, but this comes at a high price. The opening often leads to a sharp, unbalanced struggle where Black can immediately challenge White's setup, frequently by exposing the white king with an early queen check, making it a choice for players who enjoy navigating unusual and risky positions.",
+      "description": "White wants the pawn on f4 back and puts the knight on h3 to attack it. Compared with the normal move to f3, the knight has a good answer if Black's g-pawn runs all the way to g4, because it can take the pawn on f4. But it does nothing to stop a queen check on h4. White can block that check with the same knight, so it isn't a disaster. Black can also strike in the centre straight away, which gives easy development. The Eisenberg Variation is playable for a surprise, though Black gets the better game.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -54489,10 +54489,10 @@
         "Surprise Weapon"
       ],
       "common_plans": [
-        "White: Survive the early queen check, consolidate the exposed king, and aim to use the open f-file for a counterattack.",
-        "Black: Immediately punish 3.Nh3 with ...Qh4+, forcing the white king to move and seizing a powerful initiative.",
-        "Black: Open the center with ...d5 to create attacking lanes against White's uncastled king.",
-        "White: Recapture on f4 with the knight, play d4 to control the center, and try to prove that Black's early queen activity is a weakness."
+        "White: Block the check ...Qh4+ with Nf2, then develop with Nc3 and castle once the f1-bishop is out.",
+        "Black: Check with ...Qh4+ to pull the h3-knight back to f2, where it no longer attacks f4.",
+        "Black: Open the centre with ...d5, which also uncovers the c8-bishop's attack on the h3-knight.",
+        "White: Recapture with Nxf4, then develop with Nc3 and Be2 and castle quickly."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:30:47.008Z"
@@ -105808,7 +105808,7 @@
     "name": "Two Knights: Morphy, Kieseritsky Variation, 6...h6 7.Nf3 e4 8.Qe2",
     "scid": "C58c",
     "analysis_json": {
-      "description": "This line of the Two Knights Defense initiates a fierce tactical battle where Black sacrifices a pawn for long-term initiative and piece activity. The thrust 7...e4 creates immediate central tension, and White's response 8.Qe2 introduces a critical pin, leading to exceptionally sharp and complex positions. This opening is perfect for players who enjoy navigating double-edged situations and thrive on precise calculation to seize the initiative.",
+      "description": "Black has given up a pawn and pushed another to e4, where it attacks the knight on f3. White's queen steps to e2 and pins that pawn against Black's king, so for now it can't take the knight. Black usually swaps the knight for the bishop on c4 and develops at top speed. White is a pawn ahead but has a loose position and an awkward knight. Lines like this have been played since the nineteenth century, and the chances are about even.",
       "style_tags": [
         "Tactical",
         "Sharp",
@@ -105850,8 +105850,8 @@
         "Development vs. Material"
       ],
       "common_plans": [
-        "White: Neutralize Black's initiative, consolidate the extra pawn, exploit the pin on the e-file, and complete development to target Black's slightly exposed king.",
-        "Black: Maintain the initiative with active piece play (e.g., ...Be6, ...Be7), challenge White's central control, and create threats against the White king before White can consolidate the material advantage."
+        "White: Retreat with Nfd2 when the knight is attacked, then finish development with Nc3 and castle.",
+        "Black: Trade with ...Nxc4, then develop with ...Bc5 and castle quickly."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:15:25.821Z"

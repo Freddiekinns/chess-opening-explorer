@@ -110405,7 +110405,7 @@
     "moves": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Bd3",
     "name": "Sicilian Defense: Yates Variation",
     "analysis_json": {
-      "description": "The Yates Variation is a quiet and solid system against the Classical Sicilian, characterized by the early development of the light-squared bishop to d3. Instead of seeking an immediate confrontation like in the Rauzer or English Attack, White opts for rapid, harmonious development, aiming for a strategic middlegame. This opening suits players who prefer to sidestep heavy theory and engage in a positional battle, focusing on piece coordination and long-term plans rather than sharp tactical skirmishes.",
+      "description": "The Yates Variation has a serious flaw. White's bishop looks natural on d3, but it stands between the queen on d1 and the knight on d4. That knight has lost its only defender, so Black can just take it and stay a piece ahead. White gets some activity in return, but nowhere near enough. If Black misses the capture, White castles and has a normal Open Sicilian with the bishop on a modest square. Playing Be2 or Bg5 on move six avoids the problem.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -110447,10 +110447,10 @@
         "Solid Development"
       ],
       "common_plans": [
-        "White: Complete development with O-O, Be3, and f4. Control the d5 square and prepare for a central or kingside expansion. The Bd3 may be rerouted to c2 or b1.",
-        "Black: Challenge White's setup with ...e5 or ...g6 followed by ...Bg7. Develop pieces actively and seek counterplay on the queenside or in the center.",
-        "White: Play a prophylactic game, preventing Black's counterplay (like ...b5) and slowly improving the position.",
-        "Black: Exploit the potentially passive placement of White's d3 bishop, for example by preparing ...e5 to attack it."
+        "White: If Black doesn't take on d4, protect the knight with Be3 and castle.",
+        "Black: Take the unprotected knight with 6...Nxd4, which wins a piece.",
+        "White: After losing the knight, castle and play Nd5 to create as many problems as possible.",
+        "Black: With the extra piece, bring the d4-knight back to safety on c6 and develop with ...e6 and ...Be7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:31:20.981Z"

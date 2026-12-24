@@ -55294,5 +55294,65 @@
     "verdict": "fixed",
     "contentHash": "4a9b5e8e38087eeb",
     "notes": "Overview was generic and White's plan was to 'maintain' a knight that ...Bg7 attacks at once; the choice White faces is now explained."
+  },
+  "rnbqkbnr/ppp3pp/4P3/3p2N1/4p3/8/PPP2PPP/RNBQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "dc6f4bf5154bbdac",
+    "notes": "Plan was to support e6 with f4, which does nothing for it; the threats of Nf7 and Qh5+ and the f3 and Nc3 attack on Black's centre were missing."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4490a4306dbab656",
+    "notes": "Overview was generic; ...e4 was said to free the g7-bishop, when ...exd4 is the move that opens its diagonal."
+  },
+  "rnbqkb1r/pp1p1ppp/2p2n2/8/2P1p3/2N2NP1/PP1PPP1P/R1BQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c41f50fbd1305562",
+    "notes": "Plan relied on 'the g2-bishop', which is still on f1, and never said that White's f3-knight is under attack or that d3 is the break."
+  },
+  "rnbq1rk1/p1pp1ppp/1p2pn2/8/1bPP4/2N1P3/PP2NPPP/R1BQKB1R w KQ - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f00f0e0b597c8929",
+    "notes": "Overview never explained 5.Ne2, the move that defines the line; a3 with Nxc3 was missing from White's plan."
+  },
+  "rnbqr1k1/pp3pbp/3p1np1/2pP4/4P3/2N2N2/PPQ1BPPP/R1B2RK1 b - - 7 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "bf01b0101703c4c4",
+    "notes": "Black's plan 'to create a queenside majority' is wrong, since the majority already exists; the overview was generic about both sides' play."
+  },
+  "rnb1kb1N/ppp1q1pp/5n2/3p4/2B1p3/8/PPPP1PPP/RNBQK2R w KQq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "cc70407cf2fee1b1",
+    "notes": "Overview made it sound promising for Black, who is a rook down with a clear disadvantage; ...Qe6 was a poor suggestion and the ...g6 and ...Bg7 plan for winning the h8-knight was missing."
+  },
+  "r1bqkbnr/ppp3pp/2np4/3Ppp2/4P3/2P2N2/PP3PPP/RNBQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "2abbfcfe0a09f069",
+    "notes": "Overview claimed clear attacking plans for both; didn't say the c6-knight is attacked or mention ...fxe4 and Ng5, the main line. ...f4 is not the usual plan."
+  },
+  "r1bqkbnr/pppp2pp/2n5/1B2pp2/4P3/5N2/PPPPQPPP/RNB1K2R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "53a1229f7b1c3072",
+    "notes": "White was said to castle queenside and aim at the f5-pawn; the point of 4.Qe2 is to recapture on e4 and threaten Bxc6 followed by taking e5."
+  },
+  "r1bq1rk1/pppnbpp1/4pn1p/3p2B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "cd9bf7a70ce57d20",
+    "notes": "Called White's g5-bishop light-squared, and gave a minority attack without the cxd5 exd5 trade that makes it possible."
+  },
+  "rn1qkb1r/pbp2ppp/1p2pn2/3p4/2PP4/3BPN2/PP3PPP/RNBQ1RK1 b kq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "81b035b4d75a016b",
+    "notes": "Called the pawn structure symmetrical and tied an IQP to cxd5, which doesn't give one here; Ne5 and the Bb2 set-up were missing."
   }
 }

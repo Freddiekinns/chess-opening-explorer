@@ -64842,7 +64842,7 @@
       "icsbot": "Corkscrew Counter-Gambit, Latvian "
     },
     "analysis_json": {
-      "description": "The Corkscrew Gambit is a ferociously sharp and double-edged line within the already aggressive Latvian Gambit, leading to a tactical firestorm. Black sacrifices the exchange for a powerful pawn center and a raging initiative against the white king, whose knight becomes trapped on h8. This opening is tailor-made for fearless, calculating players who revel in chaotic, unbalanced positions and are willing to take immense risks for attacking chances.",
+      "description": "This is one of the wildest corners of the Latvian Gambit. White's knight has taken the rook on h8 and will probably never get out, so the final bill for Black is likely to be a rook for a knight. In exchange Black has a strong pawn centre, a lead in development and an attack on the bishop at c4. It's great fun and easy to go wrong in, but White is clearly better with calm play. The simplest approach is to pull the bishop back, castle and open the centre.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -64887,10 +64887,10 @@
         "Central Dominance"
       ],
       "common_plans": [
-        "Black: Use the central pawn on d5 to cramp White, develop pieces rapidly towards the kingside, and launch a decisive attack before White can consolidate the material advantage.",
-        "White: Survive the initial attack, challenge Black's center with moves like d3 or c3, complete development, and aim to simplify the position to leverage the extra material in the endgame.",
-        "Black: Target the weak f2-square and the exposed white king, often with moves like ...Bg4, ...Nc6, and ...Qe6.",
-        "White: Attempt to extricate the knight from h8 or accept its loss while creating counter-threats on the queenside or against Black's own exposed king."
+        "Black: Develop quickly with ...Nc6, ...Be6 and ...O-O-O, using the pawns on d5 and e4 to cramp White.",
+        "White: Retreat with Be2, break up the centre with d4 or d3, and castle before Black's attack arrives.",
+        "Black: Collect the trapped knight with ...g6 and ...Bg7.",
+        "White: When Black's g-pawn steps forward to trap the h8-knight, take that pawn so the knight isn't lost for nothing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:54:20.328Z"
@@ -68635,7 +68635,7 @@
       "chronos": "Philidor: Philidor counter-gambit, del Rio attack"
     },
     "analysis_json": {
-      "description": "The del Rio Attack is a sharp and highly tactical response to the Philidor Countergambit, creating an immediate and unbalanced struggle. By planting a pawn on e6, White establishes a powerful thorn that cramps Black's position and serves as a launching pad for a kingside attack. This opening is perfect for aggressive, calculating players who enjoy navigating complex, double-edged positions where the initiative is paramount.",
+      "description": "White's pawn lands on e6, deep in Black's camp, and suddenly the knight on g5 has a strong square to jump to. From f7 it would attack the queen and the rook, and the queen check on h5 is in the air as well. Black has a proud pair of centre pawns but a draughty king and little development. One common answer is to give up the rook in the corner and use the time to win the e6-pawn and develop. White should come out ahead, though Black gets some activity.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -68677,8 +68677,8 @@
         "Development Problems"
       ],
       "common_plans": [
-        "White: Support the e6 pawn with f4, develop pieces to attack the weakened black king, and use the space advantage to build pressure.",
-        "Black: Undermine and eliminate the e6 pawn, complete development despite being cramped, and seek counterplay against White's center."
+        "White: Jump in with Nf7 to attack the queen and the h8-rook, supported by the pawn on e6.",
+        "Black: Develop with ...Nf6 and round up the e6-pawn with ...Qe7 and ...Bxe6, even at the cost of a rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:12:09.560Z"
@@ -77255,7 +77255,7 @@
       "icsbot": "Schmidt Attack, Ponziani "
     },
     "analysis_json": {
-      "description": "The Schmidt Attack is a sharp and ambitious line within the Ponziani Countergambit, where White immediately challenges Black's aggressive intentions. By pushing d5, White seizes a space advantage and dictates the central pawn structure, leading to a complex and double-edged middlegame. This opening is perfect for tactical players who thrive on initiative and are comfortable navigating unbalanced positions where both sides have clear attacking plans.",
+      "description": "White pushes the d-pawn to attack the knight on c6 while Black's f-pawn is already loosening the centre. Black can move the knight at once or take on e4 first, when White's knight goes to g5 and then usually wins the pawn back. In both cases White keeps more space. Once the f-pawn has been traded, Black's kingside is a little airy, but the half-open f-file and an active game make up for some of that. White is somewhat better, though there's plenty for both sides to think about.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -77296,8 +77296,8 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White aims to consolidate the central space advantage granted by the d5 pawn, develop pieces to active squares, and restrain Black's counterplay.",
-        "Black seeks to undermine White's center, often with moves like ...Nce7 followed by ...f4 or pressure on d5, while using the open f-file to generate a kingside attack."
+        "White: After 5...fxe4 6.Ng5, win the pawn back on e4 with the knight, giving the knight a strong post in the centre, then develop with Bd3.",
+        "Black: Play 5...fxe4 6.Ng5 Nb8, then challenge the knight on e4 with ...Nf6 and ...Bf5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:55:34.186Z"
@@ -111836,7 +111836,7 @@
     "name": "Spanish: Schliemann, 4.Qe2",
     "scid": "C63a",
     "analysis_json": {
-      "description": "The 4.Qe2 variation against the Schliemann Defense is a subtle and flexible response to Black's aggressive gambit. White aims to sidestep the sharpest theoretical battles, developing the queen to a safe square to support the e4-pawn and prepare for various plans. This approach leads to a complex, strategically rich game where White hopes to exploit the weaknesses in Black's kingside pawn structure, while Black seeks to maintain the initiative and create attacking chances.",
+      "description": "The Schliemann is Black's boldest reply to the Spanish, and 4.Qe2 is a down-to-earth way to meet it. The queen protects the e-pawn and will recapture on e4 if Black takes. There's a threat behind it too: once the knight on c6 is traded off, Black's own e-pawn loses its defender. Black often lets that pawn go in return for fast development and open lines. The drawback for White is that a queen in the middle of the board can be chased around.",
       "style_tags": [
         "Gambit",
         "Counter-attacking",
@@ -111876,9 +111876,9 @@
         "King safety vs. initiative"
       ],
       "common_plans": [
-        "White: Complete development, control the center, and target the f5-pawn and the weakened light squares around Black's king.",
-        "Black: Maintain the initiative with active piece play, challenge White's center with moves like ...d5, and create an attack against the white king.",
-        "White: Often prepares d2-d4 to open the center and challenge Black's setup, sometimes followed by queenside castling."
+        "White: Meet 4...fxe4 with 5.Qxe4, then use Bxc6 to remove the defender of the e5-pawn.",
+        "Black: Play 4...fxe4 5.Qxe4 Nf6, gaining time on the queen while developing.",
+        "White: Castle kingside quickly and put a rook on e1, where it lines up with the queen against e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:45:28.014Z"

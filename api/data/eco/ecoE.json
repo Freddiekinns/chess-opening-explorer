@@ -23374,7 +23374,7 @@
     "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 d5 6.O-O",
     "scid": "E14n",
     "analysis_json": {
-      "description": "The Queen's Indian with 4.e3 and 5...d5 leads to a classical and strategically rich middlegame. Black challenges White's central control immediately, creating a symmetrical pawn structure that often leads to a battle of subtle maneuvering and long-term planning. This opening is perfect for positional players who enjoy accumulating small advantages, understanding pawn breaks, and outplaying their opponents in a complex, yet not overly sharp, struggle.",
+      "description": "White has chosen a modest set-up and simply castled, leaving the central fight for later. Black has claimed a share of the centre with the d-pawn, and the bishop on b7 supports it from behind. Development on both sides is easy. The character of the game is set when somebody trades pawns: exchanges on d4 or c4 can leave White with hanging pawns or an isolated one, active but needing protection. Until then both sides finish developing and choose their moment.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -23415,10 +23415,10 @@
         "Transitioning to Favorable Pawn Structures (IQP, Hanging Pawns)"
       ],
       "common_plans": [
-        "White: Play `cxd5` to clarify the central structure, often leading to an IQP or symmetrical position, and then play against Black's setup.",
-        "White: Complete development with moves like `Qc2` and `Rfd1`, preparing the central pawn break `e4` to gain space and initiative.",
-        "Black: Develop with `...Nbd7` and `...O-O`, maintaining central tension and preparing the `...c5` pawn break to challenge White's d4-pawn.",
-        "Black: Utilize the long diagonal for the `Bb7`, putting pressure on White's center and kingside, and being ready to react to White's plans."
+        "White: Develop with b3, Bb2 and Nc3, then settle a knight on e5.",
+        "White: Complete development with moves like Qc2 and Rfd1, preparing the central pawn break e4 to gain space and initiative.",
+        "Black: Develop with ...Bd6, ...O-O and ...Nbd7, then prepare ...c5 to challenge the d4-pawn.",
+        "Black: Post a knight on e4, supported by the d5-pawn and the b7-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:57:44.553Z"
@@ -49816,7 +49816,7 @@
     "name": "Nimzo-Indian: Reshevsky Variation",
     "scid": "E46",
     "analysis_json": {
-      "description": "The Reshevsky Variation is a highly flexible and strategic system within the Nimzo-Indian Defense. Black's plan revolves around controlling the critical e4-square with pieces, primarily by fianchettoing the light-squared bishop with ...b6 and ...Bb7, leading to a complex positional struggle. This opening is perfect for patient, strategic players who enjoy maneuvering, understanding subtle positional nuances, and fighting for long-term advantages rather than seeking immediate tactical complications.",
+      "description": "White develops the knight to e2 instead of f3 so that it can back up the one on c3. If Black's bishop captures on c3, White takes back with a piece and keeps the pawns healthy. The drawback is that the knight on e2 blocks the bishop on f1 for the moment. Black uses that time to prepare a bishop on b7 or a6 and to keep control of the e4-square. Neither side is in a hurry, and White's main hope is to push the e-pawn later on.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -49857,7 +49857,7 @@
       ],
       "common_plans": [
         "Black: Fianchetto to b7, prepare the ...c5 pawn break, and control the e4-square.",
-        "White: Complete development, prepare and execute the e3-e4 pawn break, and reposition the Ne2 to g3."
+        "White: Question the bishop with a3, ready to meet ...Bxc3+ with Nxc3, or bring the e2-knight to g3 and prepare e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:48:53.351Z"
@@ -67227,7 +67227,7 @@
       "ct": "King's Indian Defense, Fianchetto Variation"
     },
     "analysis_json": {
-      "description": "The Double Fianchetto Attack is a highly positional and strategic response to the King's Indian Defense. White aims to control the long diagonals and slowly build pressure, avoiding the sharp, tactical battles of the main lines. This opening leads to a complex, maneuvering game where understanding pawn structures and long-term plans is paramount, making it ideal for patient, strategic players who enjoy a slow-burn fight for control.",
+      "description": "Both players have a bishop on the long diagonal here, and White is about to add a second one on b2. The idea is to support the centre and take some of the sting out of Black's bishop on g7. White isn't trying to win quickly; the plan is to hold a little extra space and leave Black without an easy target. Black usually trades pawns in the centre to wake up the g7-bishop, or keeps the tension and waits. It's one of the quieter ways to meet the King's Indian.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -67268,10 +67268,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Pressure the d6-pawn, often preparing the d4-d5 push to gain space and challenge Black's structure.",
-        "Black: Achieve the ...e5-e4 pawn break to liberate the g7-bishop and open lines against White's king.",
-        "White: Control the center and queenside, often using the b2-bishop to pressure Black's setup and preparing a queenside expansion with a4.",
-        "Black: Prepare a queenside counter-expansion, typically with ...Re8 followed by moves like ...c6 and ...b5 to challenge White's control."
+        "White: Play Bb2, Qc2 and a rook to d1, keeping the pressure on Black's e5- and d6-pawns.",
+        "Black: Play ...Re8 and threaten ...e4, which would drive the f3-knight away.",
+        "White: Trade with dxe5 and then play Ba3, using the open diagonal towards f8.",
+        "Black: Open the g7-bishop's diagonal with ...exd4, then put a knight on c5 and hold it there with ...a5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:24:02.815Z"

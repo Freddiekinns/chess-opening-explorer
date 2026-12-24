@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/ppp3pp/4P3/3p2N1/4p3/8/PPP2PPP/RNBQKB1R b KQkq - 0 6",
+      "name": "Philidor Defense: Philidor Countergambit, del Rio Attack",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan was to support e6 with f4, which does nothing for it; the threats of Nf7 and Qh5+ and the f3 and Nc3 attack on Black's centre were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppn1pbp/3p1np1/4p3/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian Defense: Fianchetto Variation, Double Fianchetto Attack",
+      "eco": "E67",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; ...e4 was said to free the g7-bishop, when ...exd4 is the move that opens its diagonal.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/2p2n2/8/2P1p3/2N2NP1/PP1PPP1P/R1BQKB1R w KQkq - 0 5",
+      "name": "English: Bremen, Keres, 4.Nf3 e4",
+      "eco": "A23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan relied on 'the g2-bishop', which is still on f1, and never said that White's f3-knight is under attack or that d3 is the break.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/p1pp1ppp/1p2pn2/8/1bPP4/2N1P3/PP2NPPP/R1BQKB1R w KQ - 0 6",
+      "name": "Nimzo-Indian: Reshevsky Variation",
+      "eco": "E46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview never explained 5.Ne2, the move that defines the line; a3 with Nxc3 was missing from White's plan.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqr1k1/pp3pbp/3p1np1/2pP4/4P3/2N2N2/PPQ1BPPP/R1B2RK1 b - - 7 10",
+      "name": "Benoni: Classical, Main Line, 10.Qc2",
+      "eco": "A76",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's plan 'to create a queenside majority' is wrong, since the majority already exists; the overview was generic about both sides' play.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kb1N/ppp1q1pp/5n2/3p4/2B1p3/8/PPPP1PPP/RNBQK2R w KQq - 0 7",
+      "name": "Latvian Gambit: Corkscrew Gambit",
+      "eco": "C40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview made it sound promising for Black, who is a rook down with a clear disadvantage; ...Qe6 was a poor suggestion and the ...g6 and ...Bg7 plan for winning the h8-knight was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/ppp3pp/2np4/3Ppp2/4P3/2P2N2/PP3PPP/RNBQKB1R b KQkq - 0 5",
+      "name": "Ponziani Opening: Ponziani Countergambit, Schmidt Attack",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview claimed clear attacking plans for both; didn't say the c6-knight is attacked or mention ...fxe4 and Ng5, the main line. ...f4 is not the usual plan.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pppp2pp/2n5/1B2pp2/4P3/5N2/PPPPQPPP/RNB1K2R b KQkq - 1 4",
+      "name": "Spanish: Schliemann, 4.Qe2",
+      "eco": "C63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White was said to castle queenside and aim at the f5-pawn; the point of 4.Qe2 is to recapture on e4 and threaten Bxc6 followed by taking e5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppnbpp1/4pn1p/3p2B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 8",
+      "name": "QGD: Orthodox, Rubinstein, 7.Qc2 h6",
+      "eco": "D61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called White's g5-bishop light-squared, and gave a minority attack without the cxd5 exd5 trade that makes it possible.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pbp2ppp/1p2pn2/3p4/2PP4/3BPN2/PP3PPP/RNBQ1RK1 b kq - 1 6",
+      "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 d5 6.O-O",
+      "eco": "E14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called the pawn structure symmetrical and tied an IQP to cxd5, which doesn't give one here; Ne5 and the Bb2 set-up were missing.",
+      "severity": "substantive"
+    }
+  ]
+}

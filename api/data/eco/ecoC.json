@@ -10299,7 +10299,7 @@
     "name": "French: Tarrasch, Closed, 5.f4 c5 6.c3 Nc6 7.Ndf3 Qb6 8.g3",
     "scid": "C05l",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch leads to a highly complex and strategic struggle where both sides engage in long-term maneuvering. White establishes a formidable space advantage with the e5-d4-f4 pawn chain, aiming to launch a decisive kingside attack, while Black focuses on undermining the white center, particularly the d4 pawn, and generating counterplay. The resulting closed positions are ideal for patient, strategic players who enjoy intricate planning and understanding the nuances of pawn structure.",
+      "description": "White has built a long wall of pawns in this French Tarrasch, running from d4 through e5 to f4. The wall takes space from Black, but it was built instead of developing, and White's king is still in the middle. Black's queen and knight are already looking at the pawn on d4, which holds the whole thing up. White needs a few quiet moves to get organised. Black tries to break the centre open before that happens, so the timing of ...f6 matters.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -10339,10 +10339,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Prepare a kingside attack, often involving the g4-g5 pawn push, after completing development with Bg2.",
-        "White: Overprotect the central d4-pawn and restrict Black's counterplay.",
-        "Black: Systematically increase pressure on the d4-pawn, which is the base of White's central chain.",
-        "Black: Prepare the ...f6 pawn break to challenge White's center and open lines for the pieces."
+        "White: Put the bishop on h3, where it presses the e6-pawn and makes ...f6 harder for Black to play.",
+        "White: Support the d4-pawn with Ne2, and if ...Bb4+ comes, walk the king to safety on g2 by way of f2.",
+        "Black: Gang up on the d4-pawn with the b6-queen and c6-knight, and use ...Bb4+ to disturb White's king.",
+        "Black: Play ...Be7, castle, and break with ...f6 to attack the e5-pawn and open lines while White's king is unsettled."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:18:36.433Z"
@@ -133465,7 +133465,7 @@
     "name": "Spanish: Closed, Centre Attack, 7.e5 Ne4 8.Nxd4",
     "scid": "C84i",
     "analysis_json": {
-      "description": "This line is a sharp and dynamic variation of the Closed Ruy Lopez where White immediately challenges the center with 6.d4 and 7.e5. The resulting positions are often open and tactical, revolving around the fight for central control and the fate of Black's advanced knight on e4. It suits players who enjoy complex, double-edged middlegames and are comfortable navigating tactical skirmishes to seize the initiative.",
+      "description": "White opens the centre early in this Ruy Lopez instead of building up slowly with c3. The pawn on e5 has chased Black's knight to e4, and White has just taken back on d4, so there are now knights in the middle on both sides. White has the more advanced pawn, but it can become a target. Black has no trouble developing and can challenge the centre with a pawn of its own. It's a good choice for players who want open lines without much theory, and it's about equal.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -133506,10 +133506,10 @@
         "Dynamic Equilibrium"
       ],
       "common_plans": [
-        "White: Challenge the Ne4 with moves like f3 or Re1, complete development with c3 and Nc2-e3, and use the space advantage to build an attack.",
-        "Black: Solidify the Ne4 with ...f5 or ...d5, challenge White's center, and develop pieces to active squares to generate counterplay.",
-        "White: Control the d-file and pressure Black's d-pawn if it advances to d5.",
-        "Black: Exchange the Ne4 for White's d4 knight to relieve pressure and simplify into a more manageable position."
+        "White: Jump in with Nf5, which attacks the e7-bishop and the g7-pawn and may win the bishop for a knight.",
+        "Black: Castle, and if White jumps to f5, play ...d5, which supports the e4-knight and opens the c8-bishop's diagonal onto the f5-knight.",
+        "White: Use Re1 to question the e4-knight and protect the e5-pawn, and be ready for ...Nc5, which attacks the a4-bishop.",
+        "Black: Simplify with ...Nxd4, then play ...Nc5, which gets the knight out of trouble and attacks the a4-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:35:56.901Z"

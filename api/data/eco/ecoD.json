@@ -35258,7 +35258,7 @@
     "name": "Slav: Dutch, 8...O-O 9.Qe2 Nbd7 10.e4",
     "scid": "D19i",
     "analysis_json": {
-      "description": "This is a highly theoretical and ambitious main line in the Slav Defense, initiated by White's powerful 10.e4 push. The game immediately enters a sharp, dynamic phase where White leverages a space advantage to build a central attack, while Black aims to undermine this center and create counterplay. This opening is perfect for well-prepared, tactical players who enjoy a complex, double-edged battle for the initiative right from the start.",
+      "description": "This is a main line of the Slav, and White has just played the move the whole set-up was building towards. The pawn on e4 attacks the bishop on f5 and gives White a broad centre. Black has to move the bishop, but the rest of Black's pieces are well placed. The usual idea is to pin the knight on f3 and so take away a defender of d4. White has more space and chances on the kingside, and Black aims to break up the centre with a pawn.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -35300,10 +35300,10 @@
         "Exploiting Space Advantage"
       ],
       "common_plans": [
-        "White: Support the e4-pawn (often with Rd1 or f3), expand on the kingside, and use the central space to launch an attack.",
-        "Black: Challenge White's center with the ...c5 pawn break, often after exchanging the b4-bishop for the c3-knight to weaken White's pawn structure.",
-        "Black: Reposition the light-squared bishop (typically ...Bg6) to a safer and still active square.",
-        "White: Control the d-file and pressure the d5-pawn, preventing Black from comfortably achieving their strategic goals."
+        "White: After the f5-bishop retreats, support e4 with Bd3, then look to push e5 and gain space for a kingside attack.",
+        "Black: Hit the centre with ...e5 or ...c5 once the f5-bishop is safe. Trading on c3 first removes a defender of e4.",
+        "Black: Retreat with ...Bg6, then use ...Bh5 to pin the f3-knight to White's queen and weaken d4.",
+        "White: Protect the e4-pawn with Bd3 first, then develop the c1-bishop to f4, where it supports a push to e5 and makes ...e5 harder for Black."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:40:01.742Z"
@@ -104086,7 +104086,7 @@
     "name": "QGD: Orthodox, Main Line, 8...a6",
     "scid": "D66",
     "analysis_json": {
-      "description": "A subtle and flexible variation within the Queen's Gambit Declined Orthodox Defense. Black's 8...a6 is a prophylactic waiting move, preparing the ...b5 pawn push to challenge White's central control and gain queenside space. This leads to a deeply strategic and nuanced game, ideal for patient players who excel at long-term planning, understanding pawn structures, and maneuvering pieces for incremental gains.",
+      "description": "This is the Orthodox Queen's Gambit with a small twist. By playing ...a6, Black prepares to take on c4 and follow with ...b5, gaining time on White's bishop and making room for the pieces behind. White has nearly finished developing and has more space in the centre. The choice for White is whether to trade on d5 and fix the pawns or push ahead with e4. Black's position is cramped but sturdy, and one good pawn break is usually enough to free it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -104128,10 +104128,10 @@
         "Activating Black's Light-Squared Bishop"
       ],
       "common_plans": [
-        "White: Initiate a minority attack with b4-b5 to create a weakness on c6, or play for central control and a potential kingside attack.",
-        "Black: Prepare and execute the ...b5 pawn push to gain queenside space and challenge White's center.",
+        "White: Trade with cxd5 and castle, then advance the b-pawn to b5 to weaken Black's queenside pawns.",
+        "Black: Play ...dxc4 and, when the bishop recaptures, ...b5 to win a tempo and make room for the c8-bishop on b7.",
         "Black: Aim for one of the two key central pawn breaks, ...c5 or ...e5, to liquidate the tension and free the position.",
-        "White: Exchange pieces to enter a slightly better endgame, often capitalizing on a superior pawn structure or more active king."
+        "White: Open the centre with e4 while Black's c8-bishop and a8-rook are still undeveloped."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:41:55.486Z"

@@ -7000,7 +7000,7 @@
     "name": "Catalan: Open, Classical, 8.Qxc4, 10.Bg5",
     "scid": "E05r",
     "analysis_json": {
-      "description": "This variation of the Open Catalan is a modern and ambitious main line where White immediately creates tension with 10.Bg5. The move puts pressure on the f6-knight, fights for control of the key e5-square, and often leads to a strategically complex and dynamic middlegame. This opening is ideal for well-prepared players who enjoy blending long-term positional plans with concrete tactical calculation and are comfortable navigating rich, theoretical positions.",
+      "description": "In this main line of the Open Catalan, Black has given back the c4-pawn and used the time to expand on the queenside. The bishop on b7 now stands opposite White's bishop on g2, so Black doesn't suffer along the long diagonal. The remaining problem is the pawn on c7, which wants to get to c5. White's bishop comes to g5 to trade off a knight that would help with that. If Black gets ...c5 in comfortably, the game is level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -7041,10 +7041,10 @@
         "Prophylaxis against Black's queenside play"
       ],
       "common_plans": [
-        "White: Exchange on f6 (Bxf6) to disrupt Black's structure and prepare the central e2-e4 push to seize the initiative.",
-        "White: Reposition the queen (e.g., to b1 or c1) to support queenside pressure and prepare for central action.",
-        "Black: Neutralize the pin with ...Nbd7, followed by preparing the ...c5 pawn break to counter in the center.",
-        "Black: Utilize the powerful b7-bishop to control the long diagonal and fight for the critical e4 square."
+        "White: After ...Nbd7, take on f6 so that fewer pieces support ...c5, then bring a knight to b3 to cover that square.",
+        "White: Once a knight on b3 is covering the c5-square, put a rook on c1 to add pressure to the c7-pawn.",
+        "Black: Support the f6-knight with ...Nbd7, then prepare ...c5 with ...Rc8 to get rid of the backward c-pawn.",
+        "Black: Use ...Be4 to attack White's queen and take a firmer hold of the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T22:47:59.713Z"
@@ -8627,7 +8627,7 @@
     "name": "Catalan: Closed, 6...Nbd7 7.Nc3 c6 8.Qb3",
     "scid": "E07",
     "analysis_json": {
-      "description": "The Closed Catalan with 8.Qb3 is a sophisticated and strategic system where White aims for long-term positional pressure. By placing the queen on b3, White intensifies the fight for the center, puts pressure on the b7 pawn, and prepares to control the long diagonal. This opening leads to a complex, maneuvering game, ideal for patient players who excel at accumulating small advantages and understanding subtle pawn structures.",
+      "description": "The Closed Catalan is a slow squeeze. White keeps the pawn on c4 protected with the queen and lets the bishop on g2 do its work along the long diagonal. Black has answered with a solid triangle of pawns on c6, d5 and e6, which holds the centre but leaves the bishop on c8 without a good square. White would like to open things up with e4. Black needs to find a home for that bishop first, and the game is usually decided by how well it goes.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -8669,8 +8669,8 @@
         "Queenside expansion"
       ],
       "common_plans": [
-        "White: Increase pressure on d5 with Rd1, prepare the e3-e4 pawn break, and control the queenside.",
-        "Black: Solidify the center, prepare the ...b5 pawn break to free the c8-bishop and create counterplay, and reroute pieces to challenge White's control."
+        "White: Put a rook on d1 and prepare e2-e4, which opens the centre for the g2-bishop.",
+        "Black: Solve the c8-bishop with ...b6 and ...Ba6 or ...Bb7, then break with ...c5 to free the position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:35:26.320Z"
@@ -15494,7 +15494,7 @@
     "name": "Bogo-Indian: Nimzowitsch, 5.g3 Nc6 Main Line",
     "scid": "E11v",
     "analysis_json": {
-      "description": "The Bogo-Indian's 5.g3 Nc6 Main Line is a highly strategic and solid system where both sides prioritize sound development and structural integrity. Black cedes the bishop pair early for a compact, flexible setup, aiming to control the center with pawns and prepare for the ...e5 break. This opening leads to a nuanced middlegame, ideal for patient, positional players who enjoy maneuvering and accumulating small advantages rather than engaging in early tactical fireworks.",
+      "description": "This Bogo-Indian is a tidy, sensible way to meet 1.d4. The dark-squared bishops have come off, so Black wants the central pawns on dark squares, with ...d6 now and ...e5 next. That claims a share of the centre and opens the way for the bishop on c8. White has a bit more space and a good bishop on g2. If White answers ...e5 with d5, the position closes and the players move to opposite wings: White on the queenside, Black on the kingside.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -15535,7 +15535,7 @@
       "common_plans": [
         "White: Prepare and execute the e2-e4 pawn break, often supported by Re1, to seize central control and activate the light-squared bishop.",
         "Black: Prepare the liberating ...e6-e5 pawn break, which is the central strategic goal to equalize and open lines for Black's pieces.",
-        "White: Utilize the long-term advantage of the bishop pair and often expand on the queenside with moves like a3 and b4.",
+        "White: If Black plays ...e5, close the centre with d5 and expand on the queenside with b4 and c5.",
         "Black: Maintain a solid, flexible pawn structure, control the key e4-square, and often play ...a5 to restrain White's queenside ambitions before proceeding with central plans."
       ],
       "version": "1.0",
@@ -37453,7 +37453,7 @@
       "icsbot": "O'Kelly Variation, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The O'Kelly Variation is a subtle and highly strategic response to the Sämisch Nimzo-Indian. Black immediately prepares to challenge White's control of the light squares and exploit the doubled c-pawns, leading to a complex positional battle. This opening is perfect for patient, strategic players who excel at long-term planning, maneuvering, and capitalizing on structural weaknesses.",
+      "description": "The O'Kelly is a patient reply to the Sämisch Nimzo-Indian. White has two bishops and a big centre, along with doubled pawns on the c-file. Black's modest move ...b6 gives the light-squared bishop a choice. It can go to b7 to guard e4, or to a6 to attack the pawn on c4. White tries to use the centre before that pressure starts to tell. Black hasn't castled yet, and may leave the king where it is for a while.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -37494,8 +37494,8 @@
         "Queenside pressure"
       ],
       "common_plans": [
-        "Black: Develop with ...Bb7 or ...Ba6 to pressure White's light squares and challenge the bishop pair. Control the c4-square and slowly build pressure on the queenside.",
-        "White: Solidify the center with moves like Bd3, Ne2, and f3. Aim to use the bishop pair and central space advantage, often preparing for a central pawn push with f4 or a kingside attack."
+        "Black: Choose ...Bb7 to slow White's central advance, or ...Ba6 with ...Nc6 and ...Na5 to pile up on the c4-pawn.",
+        "White: Build up with Bd3, Ne2 and f3 to prepare e4, which gives the two bishops room and prepares a kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:39:45.071Z"
@@ -104972,7 +104972,7 @@
     "name": "Nimzo-Indian Defense: St. Petersburg Variation",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The St. Petersburg Variation is a highly respected and flexible system within the Nimzo-Indian, where Black fianchettoes the queen's bishop to bolster control over the crucial e4-square. This leads to a sophisticated, strategic battle where both sides maneuver for central influence and long-term structural advantages. It's an ideal choice for players who appreciate deep positional understanding and subtle piece play over immediate tactical complications.",
+      "description": "In this Nimzo-Indian Black puts the queen's bishop on b7 before touching the d-pawn. The bishop looks down the long diagonal at e4, the square both players care about most, and the knight on f6 helps to guard it. White has developed naturally and would love to get a pawn to e4. Black has kept the choice of central pawn moves open and can still play either ...d5 or ...d6. The position is close to equal and rewards knowing the typical pawn structures.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -105013,10 +105013,10 @@
         "Prophylactic thinking"
       ],
       "common_plans": [
-        "White: Establish a pawn on e4, expand in the center with d5, and use the space advantage to build an attack.",
-        "Black: Maintain a blockade on e4, pressure the d4-pawn, and create counterplay on the queenside or against White's center.",
+        "White: Ask the bishop to decide with a3. If it takes the c3-knight, White recaptures with the b-pawn and has two bishops and a stronger centre to support e4 later.",
+        "Black: Keep White's pawn out of e4. The b7-bishop and f6-knight cover the square, and ...d5 tightens the grip. Prepare ...Ne4 with ...d5 or by trading on c3 first, because White can otherwise win the knight.",
         "Black: Trade on c3 or d4 at an opportune moment to alter the pawn structure, aiming for an Isolated Queen's Pawn or Hanging Pawns scenario for White.",
-        "White: Complete development smoothly and challenge Black's control of the long diagonal, often by preparing the f2-f3 push."
+        "White: Put the bishop on d2, so that it can recapture on c3 and the queenside pawns stay healthy."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:16:56.006Z"

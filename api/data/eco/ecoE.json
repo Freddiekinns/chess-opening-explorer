@@ -47391,7 +47391,7 @@
     "name": "Nimzo-Indian: 4.e3 c5 5.Bd3 Nc6 6.Nf3",
     "scid": "E41",
     "analysis_json": {
-      "description": "This classical line of the Nimzo-Indian, known as the Rubinstein System, leads to a rich and complex strategic battle. White establishes a solid pawn center with e3, preparing to develop harmoniously, while Black immediately challenges this setup with ...c5, creating tension and fighting for control of the key d5 and e4 squares. The game revolves around subtle maneuvering, pawn structure transformations, and the long-term struggle between White's space and Black's counter-attacking potential, making it ideal for patient, strategic players.",
+      "description": "Black hasn't castled and hasn't touched the d-pawn, and there is a reason for the delay. This is the way into the Hübner Variation, in which Black trades the bishop for the knight on c3 and then sets the pawns on d6 and e5. White gets two bishops but also doubled pawns, and the closed centre gives the bishops little to do. Black can choose the more open ...d5 instead. White wants to castle, build a centre and open the game. It's a line for players who enjoy closed positions and slow regrouping.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47433,10 +47433,10 @@
         "Bishop pair vs. solid structure"
       ],
       "common_plans": [
-        "White: Play a3, O-O, and prepare the e3-e4 pawn break to seize central space.",
-        "Black: Exchange on c3 (...Bxc3+) to create doubled pawns, then blockade and attack them, often combined with ...d5 or ...b6.",
-        "White: Control the center, complete development, and use the space advantage to launch a kingside attack or queenside pressure.",
-        "Black: Maintain flexibility, control the e4-square, and prepare a central break with ...d5 to equalize or gain the initiative."
+        "White: Castle and aim for e3-e4, looking for ways to open the centre so that the bishops have room.",
+        "Black: Play ...Bxc3+ to double White's pawns, then set up ...d6 and ...e5 to close the centre.",
+        "White: Answer the closed set-up by moving the f3-knight and pushing f4, which opens lines on the kingside.",
+        "Black: Choose the more open game with ...d5 and ...O-O, challenging c4 and d4 at once."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:35:04.129Z"
@@ -51969,7 +51969,7 @@
     "name": "Nimzo-Indian: 4.e3 O-O 5.Nf3 c5 6.Bd3 Nc6",
     "scid": "E50",
     "analysis_json": {
-      "description": "The Nimzo-Indian with 6...Nc6 is a classical and highly respected system, leading to a rich, strategic battle. Black immediately challenges White's central control, often resulting in complex middlegames centered around specific pawn structures like the Isolated Queen's Pawn (IQP) or hanging pawns. This opening is perfect for sophisticated players who enjoy maneuvering, long-term planning, and understanding the subtle interplay between piece activity and structural weaknesses.",
+      "description": "Many roads in the Nimzo-Indian lead to this position, and it is among the most respected. Both sides develop naturally and keep the pawns in the centre facing each other. Black will usually add a pawn on d5, and then someone has to decide which pawns to trade. White may end up with a lone pawn on d4 and free piece play around it, or with two bishops and doubled pawns if Black takes on c3. Black gets a sound game in either case, so understanding the structures helps more than learning long lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -52010,8 +52010,8 @@
         "Control of the e4-square"
       ],
       "common_plans": [
-        "White: Achieve the d4-d5 pawn break, utilize the open files and diagonals for an attack if holding an IQP, and control the center.",
-        "Black: Control the e4-square, blockade and attack White's d4-pawn (especially if it becomes isolated), and generate counterplay on the queenside or against White's center."
+        "White: Castle and, if an isolated d-pawn appears on d4, use the open lines for an attack and look for the d4-d5 push.",
+        "Black: Play ...d5, then either trade on c4 and d4 to give White an isolated pawn, or take on c3 and keep up the pressure on the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:00:26.421Z"
@@ -69934,7 +69934,7 @@
     "name": "King's Indian: Fianchetto, Classical, 9.h3 Re8 10.Be3 exd4 11.Nxd4",
     "scid": "E69r",
     "analysis_json": {
-      "description": "This variation of the King's Indian represents a modern and highly strategic battleground. By exchanging on d4, Black steers the game away from the typical closed-center kingside attacks and into a more open, maneuver-heavy middlegame. The struggle revolves around White's control of the d4 square versus Black's counter-pressure with pieces, often targeting the e4 pawn and preparing queenside expansion. This line is perfect for sophisticated players who enjoy a complex strategic fight where understanding piece placement and subtle plans is paramount.",
+      "description": "The trade on d4 opens the game up, and each side is left with one obvious target. Black's pieces look at the pawn on e4, helped by the rook on e8 and a knight that can go to c5. White's pieces look at the pawn on d6, which no longer has a neighbour on e5 or c7 to lean on. White has more space, but the bishop on g7 becomes very active whenever the knight on f6 moves out of its way. Black has to keep making small threats, because a quiet game would favour White.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -69974,8 +69974,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Solidify control of the d4-square, often with a4 to prevent Black's queenside expansion, and use the central space advantage to improve piece coordination.",
-        "Black: Challenge the white knight on d4 with ...Nc5, exert pressure on the e4-pawn, and create counterplay on the queenside with the ...a6 and ...b5 pawn push."
+        "White: Protect e4 with Qc2, then bring a rook to d1 to press on the backward d6-pawn.",
+        "Black: Play ...Nc5 to attack e4, and gain space with ...a5 and ...a4 to keep White busy on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:40:41.059Z"

@@ -56494,5 +56494,65 @@
     "verdict": "fixed",
     "contentHash": "138fdb6c9bc8cf66",
     "notes": "Plan 2 was a minority attack against a c4-pawn White does not have; the main freeing move ...e5 was missing."
+  },
+  "rn1qkb1r/ppp1pppp/1n6/2P5/3P2b1/5N2/PP3PPP/RNBQKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "623e3a84d1ca60a0",
+    "notes": "Plan 2 did not name ...b6; plan 4 did not say how d4 comes under pressure; overview was generic."
+  },
+  "r1bqk2r/pp1p1ppp/2n1pn2/2p5/1bPP4/2NBPN2/PP3PPP/R1BQK2R b KQkq - 3 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a5c96830ef5fb832",
+    "notes": "The Hübner set-up with ...d6 and ...e5, the main point of the move order, was missing."
+  },
+  "rnbqk2r/ppp1ppbp/1n1p2p1/4P1N1/3P4/1B6/PPP2PPP/RNBQK2R b KQkq - 5 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8ae489f02703b61c",
+    "notes": "Plan 1 supported the attack with Qe2; Qf3 is the move that adds pressure to f7. Overview was generic."
+  },
+  "rnbq1rk1/pp3ppp/4pn2/2bp4/2P2B2/2N1PN2/PPQ2PPP/R3KB1R b KQ - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a8c1d7121e9d392a",
+    "notes": "Plans 3 and 4 were generic and plan 2 did not name ...Qa5's job."
+  },
+  "r1bq1rk1/pp1p1ppp/2n1pn2/2p5/1bPP4/2NBPN2/PP3PPP/R1BQK2R w KQ - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4c06dd129f7fb364",
+    "notes": "Plans did not say how the isolated pawn arises or give the main ...Bxc3 and ...dxc4 idea."
+  },
+  "r1bqk1nr/ppp2ppp/1bnp4/3P4/2B1P3/5N2/P4PPP/RNBQ1RK1 b kq - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "2256abd06bd6f8c2",
+    "notes": "Plan 1 placed the pieces on Bg5 and Qb3 with the c4-bishop hanging to ...Na5; the main set-up is Bb2 and Bd3."
+  },
+  "rnb1kb1r/1p3ppp/p3pn2/2P5/2B5/4PN2/PP3PPP/RNBq1RK1 w kq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c6fc9d320af15cdf",
+    "notes": "Plan 1 gave White a minority attack in a symmetrical structure; plans 3 and 4 were generic."
+  },
+  "r1bq1rk1/pp2ppbp/6p1/n1p5/2BPP3/2P1B3/P3NPPP/R2Q1RK1 w - - 4 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1351c21fa018d4ba",
+    "notes": "Plan 4 aimed to swap knight for bishop, which White simply avoids; ...e5 and White's d5 were missing."
+  },
+  "rnb1kbnr/ppp1qppp/8/8/2Bp4/1Q2PN2/PP3PPP/RNB1K2R b KQkq - 3 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "22b338fdd4360365",
+    "notes": "Missed 6...Qb4+, which trades queens and ends the attack; plan 1 used Nc3 into the d4-pawn."
+  },
+  "r1bqr1k1/pp1n1pbp/2pp1np1/8/2PNP3/2N1B1PP/PP3PB1/R2Q1RK1 b - - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6aa178f160897463",
+    "notes": "Plan 1 used a4 instead of protecting e4 and pressing d6; plans now name ...a5-a4 and the f8 or e7 support for d6."
   }
 }

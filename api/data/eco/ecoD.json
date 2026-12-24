@@ -38572,7 +38572,7 @@
       "icsbot": "Christensen Gambit, QGA "
     },
     "analysis_json": {
-      "description": "The Christensen Gambit is a sharp and aggressive line within the Queen's Gambit Accepted where White prioritizes rapid development and initiative over material. By placing the queen on b3, White creates immediate threats, leading to a dynamic and tactical battle. This opening is perfect for attacking players who enjoy seizing the initiative and are comfortable playing with compensation for a pawn.",
+      "description": "White has won back the pawn on c4 and now offers another one in the centre. The queen and bishop line up against f7, and White hopes that quick development will count for more than the pawn on d4. It's an unusual gambit and it can work well against an unprepared opponent. Black has a good answer in the queen check on b4, which leads to a trade of queens and takes the danger away. If Black plays slowly instead, castling and opening the e-file gives White real chances.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -38611,8 +38611,8 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "White aims for rapid development (O-O, Nc3, Re1) to build an attack against Black's uncastled king, leveraging the lead in piece activity.",
-        "Black focuses on neutralizing White's threats, completing development (...Nc6, ...Nf6), and consolidating the position, aiming to use the potential extra pawn in the long run."
+        "White: Castle and take on d4 to open the e-file, then put a rook on e1 facing the queen on e7.",
+        "Black: Play 6...Qb4+ to trade queens, or develop with ...Nd7 and ...Nc5 to hit the queen on b3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:58:48.070Z"
@@ -47901,7 +47901,7 @@
     "name": "QGA: Classical, Spassky, 7...Qxd1",
     "scid": "D27m",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted leads to an immediate queen trade, steering the game into a queenless middlegame or early endgame. The character of the game becomes highly strategic and technical, focusing on piece activity, pawn structure, and control of the open d-file. It is an excellent choice for positional players who are confident in their endgame skills and prefer to outmaneuver their opponents through subtle, long-term advantages rather than sharp tactical battles.",
+      "description": "Black takes the queens off before recapturing the pawn on c5, and the game goes straight to an ending with many pieces still on the board. The pawns will be symmetrical. White's rook comes to d1 when it recaptures, which gains a move, and that small lead is all White has to work with. Black can keep the king in the centre, where it is useful in an endgame. A lot of these games are drawn. Players who enjoy a small, safe edge will like it more than those who want to attack.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -47942,10 +47942,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Control the d-file with Rxd1, complete development, and often prepare a queenside minority attack with b2-b4-b5 to create weaknesses.",
-        "Black: Challenge control of the d-file, develop pieces to active squares, and seek counterplay against White's center or on the kingside.",
-        "Both sides aim to activate their rooks and coordinate their minor pieces to exploit small inaccuracies in the opponent's setup.",
-        "The game often revolves around who can make better use of the symmetrical pawn structure and create a favorable endgame."
+        "White: Recapture with 8.Rxd1 and use the lead in development on the open d-file, bringing a knight to e5 or c4.",
+        "Black: Take back with ...Bxc5, develop with ...b6 and ...Bb7, and keep the king near the centre on e7.",
+        "White: Develop with b3 and Bb2, then double rooks on the d-file or bring one to c1.",
+        "Black: Challenge the d-file with a rook on d8, because trading rooks takes away most of White's pressure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:49:06.235Z"
@@ -69328,7 +69328,7 @@
     "name": "QGD: Classical, 5...O-O 6.e3 c5 7.dxc5 Bxc5 8.Qc2",
     "scid": "D37r",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined leads to a dynamic and strategically complex middlegame. White's 8.Qc2 is a flexible and ambitious move, preparing to connect the rooks and often signaling an intent to castle queenside for an attack. The game frequently revolves around the central tension and can lead to Isolated Queen's Pawn (IQP) structures, demanding precise play from both sides. This opening is excellent for players who enjoy a rich blend of strategic planning and sharp, tactical possibilities.",
+      "description": "In the 5.Bf4 line of the Queen's Gambit Declined, White often keeps the option of castling queenside, and 8.Qc2 is the move that prepares it. The queen leaves d1 free for a rook, which will look straight at Black's pawn on d5. Black has solved one problem by trading the c-pawn, but still has to develop the queenside. The usual way is to bring out the knight to c6 and the queen to a5, where it watches the c3-knight. If White does castle long, the kings are on opposite sides and the play becomes sharp.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -69370,10 +69370,10 @@
         "Development and Initiative"
       ],
       "common_plans": [
-        "White: Complete development, often with O-O-O, and launch a kingside pawn storm (g4-h4). Control the d-file and pressure Black's central pawns.",
-        "Black: Complete development with ...Nc6 and ...Qa5 to pressure White's queenside. Neutralize White's initiative, blockade any potential IQP, and create counterplay against the white king.",
-        "Both: Maneuver pieces to control the key d4-square and exploit the opponent's pawn structure weaknesses.",
-        "Black: Aim to trade pieces to reach a favorable endgame, especially if White is left with a structural weakness like an isolated pawn."
+        "White: Castle queenside or play Rd1 to press on d5, and if the king goes to c1 push the g-pawn at Black's king.",
+        "Black: Develop with ...Nc6 and ...Qa5, which pins the c3-knight to the king while White hasn't castled.",
+        "White: Play a3 to take the b4-square from Black's pieces, with b4 as a follow-up when the king is on the kingside.",
+        "Black: Trade on c4 at a good moment, so that the d5-pawn stops being a target and the pieces gain room."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:40:08.545Z"
@@ -121024,7 +121024,7 @@
     "name": "Gruenfeld: Classical Exchange, 10.Be3 Na5",
     "scid": "D87i",
     "analysis_json": {
-      "description": "The Classical Exchange Gruenfeld with 10...Na5 is a battleground of strategic opposites, pitting White's formidable pawn center against Black's dynamic flank counter-pressure. This opening leads to exceptionally sharp and complex middlegames where concrete calculation and theoretical knowledge are paramount. It is perfectly suited for ambitious, tactical players who thrive in double-edged positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "White has the big centre that the Exchange Grünfeld is known for, and Black has just attacked the bishop on c4 with a knight. The bishop usually goes back to d3, where it protects e4. That costs White a move, but Black's knight is now on the edge of the board, so neither side has gained much. White's hopes rest on the pawns, which can roll forwards in the centre or support an attack with the f-pawn. Black keeps nibbling at d4 with the c-pawn and the bishop on g7. Both sides need to know what they're doing.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -121066,10 +121066,10 @@
         "Queenside counterplay"
       ],
       "common_plans": [
-        "White: Advance the central pawns (e.g., with f4-f5) to launch a kingside attack, leveraging the space advantage.",
-        "Black: Undermine and attack the d4-pawn, utilize the long diagonal for the Bg7, and create queenside pressure with the a-pawn and Na5.",
-        "White: Reposition the light-squared bishop (usually to Bd3) to solidify the center and prepare to meet Black's flank pressure.",
-        "Black: Trade the Na5 for the Bc4 to gain the bishop pair or force concessions, then reroute the knight to a more active square."
+        "White: Push the f-pawn to f4 and f5 to attack Black's king, with the centre pawns holding everything together.",
+        "Black: Keep the pressure on d4 with the c5-pawn and the g7-bishop, and develop with ...b6 and ...Bb7 against e4.",
+        "White: Retreat with Bd3 to protect e4, and look for d5 when the a5-knight is too far away to help.",
+        "Black: Play ...b6 and then ...e5 to challenge d4 and block White's e-pawn, or return the knight to c6 to attack d4 again."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:10:34.638Z"

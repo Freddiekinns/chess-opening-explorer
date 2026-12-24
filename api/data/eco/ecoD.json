@@ -57794,7 +57794,7 @@
     "name": "QGD Tarrasch: 5.Nf3 Nc6 6.e3 Nf6 7.Be2 cxd4",
     "scid": "D32v",
     "analysis_json": {
-      "description": "This line of the Tarrasch Defense leads to one of the most classic and instructive pawn structures in chess: the Isolated Queen's Pawn (IQP). By playing 7...cxd4, Black concedes White an IQP on d4, creating a strategically double-edged game. White will use the pawn's control of central squares to build an attack, while Black will aim to blockade the pawn, exchange pieces, and exploit it as a long-term weakness in the endgame. This opening is ideal for strategic players who enjoy deep positional battles centered around a single structural theme.",
+      "description": "Black has just taken on d4, and how White takes back decides what kind of game follows. If the knight recaptures, Black is left with an isolated pawn on d5, the usual deal in the Tarrasch Defence. White then tries to block that pawn and win it later, and Black relies on active pieces. If White takes with the e-pawn instead, both sides have an isolated d-pawn and the position is nearly symmetrical. White's bishop on e2 is modestly placed, so Black should get a comfortable game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -57836,10 +57836,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Use the space advantage from the d4-pawn to build a kingside attack, often with pieces on e5 and g5. Avoid premature exchanges and seek a d4-d5 pawn break.",
-        "Black: Blockade the d4-pawn (ideally on d5), exchange minor pieces to ease the pressure, and aim to transition into a favorable endgame where the IQP becomes a liability.",
-        "White: Control the open c- and e-files, placing rooks to support the center and prepare for action on the wings.",
-        "Black: Exert pressure on the d4-pawn and challenge White's central control, often by developing the light-squared bishop to b7 or g6."
+        "White: Recapture with Nxd4, keep a piece in front of the isolated d5-pawn, and castle.",
+        "Black: Develop quickly with ...Bd6, ...O-O and ...Re8, using the open lines around the d5-pawn before White can settle down.",
+        "White: Add pressure on the d5-pawn with Bf3, and complete development with b3 and Bb2.",
+        "Black: Plant a knight on e4, where the d5-pawn supports it, and aim the pieces at White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:41:30.338Z"
@@ -88279,7 +88279,7 @@
     "name": "Semi-Slav: Meran, 8...a6 9.O-O c5",
     "scid": "D48c",
     "analysis_json": {
-      "description": "This variation of the Meran Semi-Slav is a highly ambitious and theoretically rich system for Black. By immediately challenging the center with ...c5, Black signals an intent to fight for the initiative, leading to dynamic and complex middlegames. This opening is perfect for well-prepared, tactical players who thrive in sharp, double-edged positions where understanding pawn breaks and piece activity is paramount.",
+      "description": "In the Meran, Black gives up the centre for a moment and takes space on the queenside. Now comes the follow-up: the c-pawn strikes at d4 and gives the bishop on c8 a future on b7. White has the easier development and wants to push in the centre before Black castles. Black's queenside pawns can be strong in an endgame, but they can also become targets. It's one of the most deeply studied parts of the Semi-Slav.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -88320,10 +88320,10 @@
         "The e5-pawn Break for Black"
       ],
       "common_plans": [
-        "White: Execute the d4-d5 or e3-e4 pawn breaks to open the center and create attacking chances, often accepting an isolated queen's pawn for piece activity.",
-        "Black: Resolve the central tension via ...cxd4, complete development with ...Be7 and ...O-O, and utilize the queenside pawn majority as a long-term strength.",
-        "White: Restrain Black's queenside expansion with moves like a2-a4 while improving piece coordination for a central or kingside attack.",
-        "Black: Maintain flexibility and prepare the liberating ...e5 pawn break to challenge White's central control and free the position."
+        "White: Play a4 to make the b5-pawn commit itself. After ...b4 the knight can go to e4.",
+        "Black: Develop with ...Bb7, ...Be7 and ...O-O before White can open the centre.",
+        "White: Prepare a central break with Qe2 and Rd1, looking for e4 or d5.",
+        "Black: Trade with ...cxd4, which usually leaves White with an isolated d-pawn, then use the d5-square in front of it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:18:28.464Z"
@@ -90957,7 +90957,7 @@
       "chronos": "QGD: Capablanca anti-Cambridge Springs variation"
     },
     "analysis_json": {
-      "description": "The Anti-Cambridge Springs is a quiet and strategic approach against a solid Black setup in the Queen's Gambit Declined. White's key move, 6. a3, is prophylactic, preventing Black's typical counterplay involving ...Bb4 or the tactical ideas of the Cambridge Springs Defense (...Qa5). The resulting game is one of subtle maneuvering, where White aims for a slight space advantage and queenside pressure, making it ideal for patient, positional players who excel at long-term planning.",
+      "description": "White spends a move on a3 to take the b4-square away from Black's bishop. That takes the sting out of the Cambridge Springs idea, where Black's queen comes to a5 and joins the bishop in attacking the knight on c3. The price is a little time, and Black can use it to develop in comfort. What follows is a quiet Queen's Gambit. White has slightly more space, and Black looks for a way to free the bishop on c8.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -90998,8 +90998,9 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White's Plan: Complete development with Nf3, Bd3, and O-O, then often initiate a minority attack on the queenside with b4-b5 to create a weakness on c6.",
-        "Black's Plan: Solidify the position with ...Be7 and ...O-O, solve the development of the light-squared bishop (often via ...b6 and ...Bb7), and seek counterplay through the ...c5 or ...e5 pawn breaks."
+        "White: Develop with Nf3, Bd3 and O-O. A trade on d5 can come first, to prepare a minority attack with b4-b5 against the c6-pawn.",
+        "Black: Develop with ...Be7 and ...O-O, solve the problem of the light-squared bishop (often with ...b6 and ...Bb7), and seek counterplay with the ...c5 or ...e5 pawn break.",
+        "Black: Once ...Be7 is played and White's bishop has moved to d3, take on c4 and follow with ...Nd5 to trade pieces and ease the cramped position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:31:42.693Z"
@@ -96179,7 +96180,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Lasker Defense is a highly respected and solid variation of the Queen's Gambit Declined, characterized by Black's simplifying maneuver 7...Ne4. This move immediately challenges White's control, eases the pin on the f6-knight, and aims to neutralize White's spatial advantage. The resulting positions are strategically complex, often revolving around White's c3-c4 pawn structure and Black's attempts to undermine it, making it ideal for patient, strategic players who excel in maneuvering and endgame technique.",
+      "description": "Lasker's idea is simple: when you have less space, trade pieces. The jump to e4 has already removed a pair of bishops and a pair of knights, and Black is about to take back on d5 with the e-pawn. That also opens the way for the bishop on c8, which is often a problem in the Queen's Gambit. White has an extra pawn in the centre and will usually push the c-pawn to put it to use. Black's position is sound, with few weaknesses to attack.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -96221,10 +96222,10 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White aims to use the central pawn duo (c3, d4) to control the center, often preparing the e3-e4 pawn break to open lines for an attack.",
-        "Black's primary plan is to exert pressure on White's queenside, specifically the c4-pawn, often using a minority attack with ...b5-b4.",
-        "Black often prepares to exchange pieces to transition into a slightly better endgame where White's c-pawn can become a chronic weakness.",
-        "White may try to generate a kingside attack to distract from the pressure on the queenside."
+        "Black: Recapture with ...exd5, which frees the c8-bishop, and support the pawn with ...Rd8 if White attacks it.",
+        "White: Attack the d5-pawn with Qb3, then play c4 to trade it off and gain more of the centre.",
+        "Black: If White pushes the c-pawn at d5, trade it off, then develop with ...Nc6 and put pressure on the d4-pawn.",
+        "White: Use the half-open b-file with Rb1 to tie Black to the b7-pawn while castling and preparing e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:59:11.026Z"

@@ -103210,7 +103210,7 @@
     "name": "Neo-King's Indian: Torre Attack",
     "scid": "A48x",
     "analysis_json": {
-      "description": "The Neo-King's Indian with the Torre Attack setup is a strategically rich opening where White's solid, system-based approach clashes with Black's dynamic counter-punch. After Black's fianchetto, White builds a classical pawn center, but Black's 6...c5 immediately challenges this structure, leading to a complex battle for central control and initiative. This opening is ideal for flexible players who enjoy maneuvering in closed positions but are ready to transition into sharp, tactical skirmishes based on pawn breaks.",
+      "description": "White uses a simple set-up with the bishop on g5 and builds a broad pawn centre. Black has let that happen, castled quickly, and now strikes at the centre with the c-pawn. White has a choice: keep the pawns side by side, push on to d5, or trade on c5 for a calmer game. The knight on d2 supports the e-pawn, but it also blocks the queen's protection of d4. The plans are easy to understand for both sides, which makes it a friendly way to play for a middlegame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -103252,10 +103252,10 @@
         "White's space advantage"
       ],
       "common_plans": [
-        "White: Solidify the center, often by playing d5 to gain space or dxc5 to open the position, followed by developing a kingside attack.",
-        "Black: Create counterplay against the d4-pawn, utilize the power of the fianchettoed bishop on the long diagonal, and challenge for control of the e5-square.",
-        "White: Trade the light-squared bishop for the f6-knight (Bxf6) to damage Black's kingside pawn structure before launching an attack.",
-        "Black: Complete development with ...Nbd7, and prepare to reroute the knight to e5 or c5 to increase pressure on White's center."
+        "White: Keep the centre with Be2 and O-O, or trade with dxc5 and look for a later e5 to gain space.",
+        "Black: Trade on d4, then attack the pawn that recaptures there with ...Nc6 and ...Qb6.",
+        "White: Push d5 to gain space, then bring the d2-knight to c4.",
+        "Black: Ask the bishop a question with ...h6, and expand with ...a6 and ...b5 if White closes the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:32:44.309Z"
@@ -109354,7 +109354,7 @@
     "name": "Old Indian: 5.Bg5 Be7 6.e3 c6",
     "scid": "A54",
     "analysis_json": {
-      "description": "The Old Indian with 5.Bg5 leads to a highly strategic and solid game, often transposing to structures reminiscent of the Queen's Gambit Declined. Black establishes a robust, if slightly passive, setup, aiming to challenge White's central control through slow maneuvering and timely pawn breaks. This opening is perfect for patient, positional players who enjoy accumulating small advantages and excel in understanding complex pawn structures and long-term plans.",
+      "description": "Black sets up behind a solid row of pawns and is happy to be a little cramped for a while. The pawn on e5 holds a share of the centre, and the knight on d7 supports it. White has more room and develops easily, with the bishop already outside the pawns on g5. Nothing is forced yet. White has to decide whether to keep the tension or push the d-pawn, and Black waits for a chance to trade pieces or expand on the queenside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -109395,10 +109395,10 @@
         "Central pawn breaks"
       ],
       "common_plans": [
-        "White typically develops with Qc2 and Bd3, preparing to control the center and potentially launch a kingside attack or execute the d4-d5 push.",
-        "Black aims to complete development with ...O-O, then prepare queenside expansion via ...a6 and ...b5, creating counterplay.",
-        "A key long-term plan for Black is to achieve the liberating ...e5-e4 pawn break, challenging White's central grip.",
-        "White may exchange the g5-bishop for the f6-knight (Bxf6) to create pawn weaknesses in Black's camp and fight for control of the light squares."
+        "White: Develop with Qc2 and Bd3, both aimed at h7, then castle and choose between keeping the tension and pushing d5.",
+        "Black: Castle, then prepare queenside expansion with ...a6 and ...b5.",
+        "Black: Ease the cramped position by offering a bishop trade with ...h6 and ...Nh5.",
+        "White: Put rooks on the d- and e-files, so that a trade on d4 or e5 opens lines for them."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:03:55.466Z"
@@ -142554,7 +142554,7 @@
     "name": "Dutch: 2.c4 Nf6 3.g3 d6",
     "scid": "A86",
     "analysis_json": {
-      "description": "This is a solid and flexible variation of the Dutch Defense, often transposing into a Leningrad-style setup. Black's primary goal is to control the critical e4-square and prepare the central pawn break ...e5, while White's fianchetto on g2 creates a powerful long-diagonal presence and a solid kingside. The resulting positions are strategically complex, suiting patient players who enjoy a deep, positional struggle and understand how to handle slightly cramped but resilient structures.",
+      "description": "Black plays the Dutch with the d-pawn on d6, keeping the choice of set-up open. Most often the king's bishop goes to g7, which gives a Leningrad Dutch. The main aim is to push the e-pawn to e5 and claim a share of the centre. White's bishop heads for g2, where it guards the king and looks down the long diagonal. The early f-pawn move gives Black space on the kingside, but it also leaves the e6-square a little soft.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -142594,10 +142594,10 @@
         "Kingside Attack vs. Queenside Play"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...e5 pawn break, often after fianchettoing the king's bishop (...g6, ...Bg7), to challenge White's central control.",
-        "White: Control the long diagonal with the fianchettoed bishop (Bg2), prevent or neutralize Black's ...e5 break, and often expand on the queenside with moves like Rb1 and b4.",
-        "Black: If the ...e5 break is difficult, Black may opt for a kingside attack, using the f-pawn as a hook and advancing other pawns like ...h6 and ...g5.",
-        "White: Complete development, centralize pieces, and patiently work to exploit the potential weaknesses in Black's structure, such as the e6-square or the exposed king."
+        "Black: Fianchetto with ...g6 and ...Bg7, castle, and prepare ...e5, often with ...Qe8.",
+        "White: Develop with Bg2, Nf3 and O-O, then push d5 to gain space and take aim at the e6-square.",
+        "White: Prepare the e4 push with Nc3, and put the king's rook behind the pawn after castling, to open the centre before Black is ready.",
+        "Black: Meet d5 with ...c6 or ...e5, so that White's pawn can't sit there unchallenged."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:08:05.267Z"

@@ -52894,5 +52894,65 @@
     "verdict": "fixed",
     "contentHash": "054780d04130212d",
     "notes": "Overview was generic; it now says what the pawn structure does and what White chooses between. Plans were concrete and kept, spelling only."
+  },
+  "r1b1k2r/1pq1bppp/p1nppn2/6B1/3NPP2/2N2Q2/PPP3PP/2KR1B1R w kq - 5 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "33af38938dcc5bf1",
+    "notes": "This is the 6.Bg5 main line, not the English Attack; g4-g5 was impossible with the bishop on g5; the Nxc6 and e5 reaction to 9...Nc6 was missing. Spelling in the unchanged plans converted to British."
+  },
+  "r2qkbnr/ppp1pppp/2P5/8/3P4/5b2/PP2PPPP/RNBQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f74480758f98b627",
+    "notes": "After ...Bxc6 White's pawns are undamaged and both sides have two bishops; gxf3 and an open g-file do not arise in the main line."
+  },
+  "r1bq1rk1/pp1nbpp1/2p1pn1p/8/2pP3B/2NBPN2/PP3PPP/2RQK2R w K - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3377e9a535d5c96e",
+    "notes": "The point of waiting for Bd3 was missing, and Black's plan was partly generic."
+  },
+  "r2q1rk1/pp2ppbp/6p1/n7/3PP1b1/3BBP2/P3N1PP/R2Q1RK1 b - - 2 13": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "dfb407be6286a4b6",
+    "notes": "The attacked g4-bishop and the thematic d5 exchange sacrifice were missing; Black already has the queenside majority."
+  },
+  "rnbq1rk1/pp2ppbp/3p1np1/2P5/2P1PP2/2N2N2/PP4PP/R1BQKB1R b KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9e9cf50f6f6068bf",
+    "notes": "The point of ...Qa5 and White's castling problem were missing; the plans were generic."
+  },
+  "r1bq1rk1/ppp2pbp/n2p1np1/3Pp3/2P1P3/2N2N1P/PP3PP1/R1BQKB1R w KQ - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0c61ff5a0ff84f63",
+    "notes": "This is the 6.h3 line, not the Petrosian System; the a6-knight could not go to c7 while a pawn stands there, and its main square is c5."
+  },
+  "r1bq1rk1/pppnbppp/4pn2/2Pp4/3P1B2/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "af460120f055cb92",
+    "notes": "The c-file is closed after c5, so it can't be controlled; the overview did not say what c5 gives up. Spelling in the unchanged plans converted to British."
+  },
+  "rnbqkbnr/pp3ppp/2p5/3Pp3/5P2/2N5/PPPP2PP/R1BQKBNR b KQkq - 1 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d3854bbfc4f329b6",
+    "notes": "The c- and d-files are not open, castling was written 0-0, and the hanging pawns on e5 and f4 that decide the line were not mentioned."
+  },
+  "rnbqkb1r/1p3ppp/p1p1pn2/3p4/P1PP4/2N2N2/1P2PPPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "08f227a3f43060bd",
+    "notes": "b4 is weakened by a4, so it is Black's outpost and not White's, and b4-b5 is not a minority attack here."
+  },
+  "r2qkb1r/pppb1ppp/8/3p4/3Pn3/3B4/PPP2PPP/RNBQ1RK1 b kq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b189576195571465",
+    "notes": "The e4-knight and the c4 break, the heart of the line, were missing, as was Black's queenside castling option."
   }
 }

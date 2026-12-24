@@ -16521,7 +16521,7 @@
       "icsbot": "Hedgehog Variation, QID "
     },
     "analysis_json": {
-      "description": "The Kasparov-Petrosian Variation with a Hedgehog setup is a highly sophisticated and strategic system. Black willingly cedes a space advantage to create an exceptionally solid and flexible pawn structure, coiled up and ready to spring a counter-attack. This opening is ideal for patient, resilient players who excel at absorbing pressure, understanding deep positional nuances, and waiting for the perfect moment to unleash their pieces with a decisive pawn break.",
+      "description": "This is an unusual cross between the Queen's Indian and the King's Indian. Black has a bishop on b7 and, with the g-pawn moved, plans to put the other one on g7. White's a3 has already ruled out a pin with ...Bb4, so Black looks for a different job for that bishop. White will take space in the centre with e4 or d5. Black has let go of some dark squares by playing both ...e6 and ...g6, and must hit back at White's centre before it settles. White is a little better but has to prove it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -16564,10 +16564,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to use their space advantage to build a slow-burning attack, often with moves like e4, f4, and Be3, while preventing Black's freeing breaks.",
-        "Black maintains their solid formation, improves their pieces behind the pawn chain, and prepares for the ...b5 or ...d5 pawn breaks to challenge White's center and activate their forces.",
-        "White often tries to provoke weaknesses in Black's camp before committing to a plan of attack.",
-        "Black seeks to trade pieces to alleviate spatial pressure and transition into a favorable endgame where White's extra space is less relevant."
+        "White: Play Qc2 and e4 to build a full centre before Black has castled.",
+        "Black: Finish with ...Bg7 and castle, then attack the centre with ...c5 or ...d5.",
+        "White: Push d5 to block the b7-bishop's diagonal and gain space.",
+        "Black: If the queen goes to c2 and leaves d4 less protected, ...Bxf3 can double White's f-pawns, with ...Nc6 to follow against the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:18:56.467Z"
@@ -44340,7 +44340,7 @@
     "name": "Nimzo-Indian: Classical, Noa, 5.a3 Be7",
     "scid": "E36",
     "analysis_json": {
-      "description": "The Noa Variation is a highly solid and flexible response to the Classical Nimzo-Indian, where Black sidesteps the main theoretical battles by simply retreating the bishop. This choice leads to a more strategic and less volatile game, often transposing into structures resembling a Queen's Gambit Declined. It's an excellent choice for positional players who enjoy subtle maneuvering and accumulating small advantages in a balanced, low-risk position.",
+      "description": "Here a Nimzo-Indian turns into something close to a Queen's Gambit Declined. White has asked the bishop on b4 what it wants, and Black has gone back to e7 instead of trading for the knight. That gives White the small extras of a pawn on a3 and a queen on c2, but Black keeps both bishops and a very solid position. White has a little more space and an easy game to play. Black will look to free things up with ...c5 at the right moment, so that the extra moves don't add up.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -44378,10 +44378,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Exchange on d5 (cxd5 exd5) and use the queenside pawn majority, while preparing a central push with e4.",
-        "Black: After cxd5 exd5, initiate a queenside minority attack with ...b5-b4 to create weaknesses.",
-        "Black: Maintain central tension, complete development, and control the e4-square to prevent White's expansion.",
-        "White: Develop harmoniously with Nf3, Bg5, and e3, keeping pressure on the center and preparing to expand."
+        "White: Exchange with cxd5 and, after ...exd5, prepare the b4-b5 minority attack to weaken Black's queenside pawns.",
+        "Black: Castle and hit the d4-pawn with ...c5, before White has finished developing.",
+        "Black: After cxd5 exd5, set up with ...c6 and ...Re8 and use the e4-square for a knight.",
+        "White: Develop harmoniously with Nf3, Bg5, and e3, keeping pressure on the centre and preparing to expand."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:18:08.355Z"
@@ -80892,7 +80892,7 @@
     "name": "King's Indian: Saemisch, 5...c6 6.Be3 a6 7.Bd3",
     "scid": "E80p",
     "analysis_json": {
-      "description": "The Saemisch Variation with 5...c6 and 6...a6 leads to a tense and strategically complex battle. White builds a formidable pawn center and often prepares a direct kingside assault, while Black counters with a methodical queenside expansion initiated by ...b5. This opening is perfect for players who enjoy double-edged positions where long-term strategic planning and a willingness to embrace imbalances are key to success.",
+      "description": "The Sämisch gives White the sturdiest centre in the King's Indian, with the pawn on f3 supporting e4. Black's two small pawn moves on the queenside have one purpose: to play ...b5 and start loosening that centre from the side. White has the bishops ready on d3 and e3 and can castle on either side. If White goes queenside and pushes the g- and h-pawns, the game becomes a race. Black should keep the option of delaying castling in mind, because White's kingside attack is easy to play.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -80935,9 +80935,9 @@
       ],
       "common_plans": [
         "White: Castle queenside and launch a kingside pawn storm with g4-h4-g5 to attack the Black king.",
-        "Black: Execute the ...b5 pawn break to open lines on the queenside and undermine White's center.",
-        "White: Maintain central control, restrict Black's pieces, and use the space advantage to maneuver for an attack.",
-        "Black: Use the fianchettoed bishop on g7 to pressure the long diagonal and create counterplay against White's extended position."
+        "Black: Execute the ...b5 pawn break to open lines on the queenside and undermine White's centre.",
+        "White: Develop with Nge2 and answer ...b5 with e5 when the f6-knight has no good square, using the extra space at once.",
+        "Black: After castling and ...Nbd7, strike at d4 with ...e5 or ...c5 so that the g7-bishop's diagonal opens."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:01:17.072Z"

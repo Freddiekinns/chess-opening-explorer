@@ -57586,7 +57586,7 @@
       "chronos": "Sicilian: Smith-Morra gambit, Chicago defence"
     },
     "analysis_json": {
-      "description": "The Chicago Defense is a solid and highly strategic response to the Smith-Morra Gambit, characterized by the unique rook lift 9...Ra7. Black accepts the gambit pawn and then builds a resilient defensive structure, using the rook for prophylaxis on the kingside or to challenge White's control of the open files. This opening leads to a complex struggle where White's initiative is pitted against Black's material advantage and long-term potential, making it ideal for resourceful, patient players who excel at defense and counter-attack.",
+      "description": "The Chicago Defence is a clever way to stay solid against the Smith-Morra. Black has accepted the pawn and has a familiar problem: White's rooks will come to c1 and d1, and the one on d1 will press on the d6-pawn. The rook on a7 is the answer. It will slide to d7, where it protects d6 and shields the queen, and the bishop can then go to b7. It looks strange but it works well. White has a lead in development and must use it, because with every quiet move the extra pawn counts for more.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -57629,10 +57629,10 @@
         "Prophylactic Defense"
       ],
       "common_plans": [
-        "White: Build a kingside attack with pieces on the open c and d-files, often aiming for an e4-e5 pawn break to open the position further.",
-        "Black: Use the a7-rook to defend the kingside (via f7 or g7) or challenge the c-file (via c7), complete development, neutralize White's pressure, and convert the extra pawn in the endgame.",
-        "White: Prevent Black from trading pieces and consolidating the position, maintaining dynamic pressure at all costs.",
-        "Black: Expand on the queenside with the b-pawn to challenge White's bishop and create counterplay."
+        "White: Play Be3 to hit the a7-rook, bring the rooks to c1 and d1, and look for e5 to open lines before Black castles.",
+        "Black: Swing the rook to d7 to protect d6, especially once a white bishop on e3 attacks it, then develop with ...Bb7, ...Nf6 and ...Be7.",
+        "White: Watch for a knight sacrifice on b5 or d5, which can tear open lines while Black's king is still on e8.",
+        "Black: Use ...b4 to push the c3-knight away once development allows, making the e4-pawn harder to defend."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:16:11.686Z"
@@ -132477,7 +132477,7 @@
     "name": "Sicilian: Scheveningen, Keres, 6...e5",
     "scid": "B81b",
     "analysis_json": {
-      "description": "The Keres Attack with 6...e5 is a fiercely sharp and double-edged response to the Scheveningen setup. White's 6.g4 aggressively challenges Black's kingside, but the immediate central thrust 6...e5 creates a highly complex and tactical battle. This opening is for fearless, dynamic players who are well-prepared theoretically and excel at navigating chaotic positions where the initiative is paramount.",
+      "description": "Black meets the Keres Attack head-on here. The e-pawn moves for a second time, attacks the knight on d4 and opens the way for the bishop on c8, so the g4-pawn is suddenly under attack from two pieces. If the knight simply retreats, White loses that pawn. White's best replies are active ones: jumping to f5, where the knight blocks the bishop, or first checking on b5. Black's idea also leaves a large hole on d5 that can never be guarded by a pawn again, and that usually gives White the better chances.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -132519,8 +132519,8 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Continue the kingside pawn storm with g5 and h4-h5, displace the f6-knight, and attack Black's king. Often involves moving the knight from d4 (e.g., to b3 or f3) to maintain central stability.",
-        "Black: Challenge White's central control, particularly the e4-pawn. Develop pieces rapidly to create counterplay against White's extended position, often using the c-file and targeting weak light squares."
+        "White: Play Nf5, or insert Bb5+ first, so that the g4-pawn isn't lost. Then use Bg5 to fight for the d5-square.",
+        "Black: If White's knight jumps to f5, drive it back with ...g6 or loosen the kingside with ...h5. Then develop with ...Nc6 and ...Be6 to fight for the d5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:22:45.851Z"

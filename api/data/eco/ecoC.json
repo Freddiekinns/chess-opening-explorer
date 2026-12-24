@@ -66936,7 +66936,7 @@
       "icsbot": "Sharp Variation, Philidor "
     },
     "analysis_json": {
-      "description": "The Hanham Variation is a solid and strategic approach to the Philidor Defense, but the Sharp Variation with 4...Nb6 immediately injects dynamism into the game. Black proactively challenges White's powerful light-squared bishop, forcing a decision and often leading to a complex battle centered on piece activity and tempo. This line is perfect for the resilient player who enjoys a solid foundation but is eager to seize the initiative and engage in a sharp, counter-attacking struggle.",
+      "description": "The Hanham is a compact way to play the Philidor, with a knight on d7 holding the pawn on e5. Here Black changes course at once and moves that knight again to attack White's bishop on c4. It gains a move against the bishop but costs one as well, and the knight on b6 no longer protects e5. White simply steps back and keeps a lead in development and more space. Black's position is playable but a little passive, so the first job is to finish developing the kingside safely.",
       "style_tags": [
         "Dynamic",
         "Counter-attacking",
@@ -66976,8 +66976,8 @@
         "Minor piece maneuvering"
       ],
       "common_plans": [
-        "White: Retreat the bishop (usually to Bb3), complete development, and use the central space to organize an attack, often involving the f-pawn.",
-        "Black: Solidify the center with ...c6, develop the kingside (...Be7, ...O-O), and create counterplay by harassing the b3-bishop with ...a5-a4 or preparing a central break with ...c5."
+        "White: Retreat with Bb3, where the bishop still aims at f7, castle, and use a4-a5 to chase the b6-knight.",
+        "Black: Trade with ...exd4 to settle the centre, since the knight no longer helps to protect e5, then develop with ...Nf6 and ...Be7 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:04:03.184Z"
@@ -67374,7 +67374,7 @@
       "ct": "Philidor Defense, Lion Variation"
     },
     "analysis_json": {
-      "description": "This aggressive line is a sharp, tactical battle initiated by White's bishop sacrifice on f7. The goal is to lodge a powerful knight on e6, trapping the Black queen and creating immediate, severe threats against the Black king. This opening is perfect for audacious, tactical players who enjoy forcing the action and navigating complex, unbalanced positions from the very beginning.",
+      "description": "This is the most forcing way to attack the Lion set-up. White has given up a bishop on f7 so that the knight could land on e6, where it attacks Black's queen. It looks crushing, but Black has a good answer: moving the queen to e8. White can then take on c7 and win the rook on a8, but the knight may never get out of the corner. White gets a rook and two pawns for two minor pieces if it falls, while Black has quick development. The result is unclear and very easy to misplay.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -67415,10 +67415,10 @@
         "Material Imbalance vs. Positional Advantage"
       ],
       "common_plans": [
-        "White: Continue the attack on the kingside, often with the queen and h-pawn, after capturing on f8 to win the exchange.",
-        "Black: Attempt to neutralize the e6-knight, create counterplay in the center, and prove that White's compensation for the sacrificed piece is insufficient.",
-        "White: Consolidate the position after winning material, preventing Black from untangling their cramped pieces.",
-        "Black: Defend tenaciously, aiming to survive the initial onslaught and exploit the material advantage in the endgame."
+        "White: After ...Qe8, play Nxc7 to attack the queen and the a8-rook, then take the rook.",
+        "Black: Play ...Qe8 at once, because other moves lose the queen for too little. If the knight then takes on c7, go back with ...Qd8.",
+        "White: Once the knight has taken on a8, castle quickly. If Black plays ...b6 to trap the knight, take that pawn before the knight is lost, to win a third pawn for the pieces, then support e4 with f3.",
+        "Black: Trap the knight on a8 with ...b6 and ...Bb7, and use ...exd4 to open the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:06:15.279Z"
@@ -85731,7 +85731,7 @@
       "icsbot": "Leonhardt Defense, Four Knights "
     },
     "analysis_json": {
-      "description": "The Krause Gambit is a sharp and tactical line in the Scotch Four Knights where White sacrifices a pawn to seize the initiative and create immediate threats. Black's Leonhardt Defense is a principled response, aiming to neutralize White's aggression, regain the material, and steer the game into a complex middlegame. This opening is perfect for dynamic, tactical players who thrive in unbalanced positions and are not afraid of concrete calculation from the very first moves.",
+      "description": "The Krause Gambit is a sharp turn in a usually sensible opening. White has taken the pawn on e5, and Black has pinned the knight on c3 and brought the queen to e7. That move attacks the knight on e5 and also looks through it at the pawn on e4. White can't hold everything, so the pawn will usually come back, and the question is who gets the better development from it. The position is roughly balanced, but there are tactics everywhere, and a careless move by either side can lose a piece.",
       "style_tags": [
         "Gambit",
         "Tactical",
@@ -85773,10 +85773,10 @@
         "Exploiting Pins"
       ],
       "common_plans": [
-        "White aims to use the development lead and open lines to launch an attack, often targeting the f7-square.",
-        "White tries to prevent Black from safely consolidating after recapturing the pawn.",
-        "Black seeks to neutralize White's initiative, often through timely exchanges, and then exploit the material advantage.",
-        "Black challenges White's central knight on e5 and aims to complete development safely."
+        "White: Play Qd3, which protects the e4-pawn and the c3-knight and clears the way to castle queenside.",
+        "White: After the knights are traded on e5 and Black's queen recaptures, use Bd2 to break the pin and then f4 to gain time on the queen.",
+        "Black: Win the pawn back with ...Nxe5 and ...Qxe5, which also brings the queen to a strong central square.",
+        "Black: Castle and play ...Re8 to pile up on the e4-pawn, using ...Bxc3 when it removes a key defender."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:44:13.903Z"

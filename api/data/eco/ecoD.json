@@ -55281,7 +55281,7 @@
     "moves": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. a4 Bb4 6. e3 Bxc3+ 7. bxc3 b5 8. axb5 cxb5",
     "name": "Semi-Slav Defense: Noteboom Variation, Abrahams Variation",
     "analysis_json": {
-      "description": "The Noteboom Variation is one of the sharpest and most complex responses to the Queen's Gambit, leading to a fascinating strategic imbalance. Black voluntarily creates a powerful queenside pawn majority at the cost of the bishop pair and a lag in development, while White gains central control and dynamic piece play. This opening is perfect for ambitious, tactical players who thrive in double-edged positions and enjoy calculating concrete variations to prove their strategic concept.",
+      "description": "In this version of the Noteboom, Black has already given up the dark-squared bishop and holds an extra pawn on the queenside. The a- and b-pawns have only one white pawn near them and may become very strong in an endgame. White has two bishops and a centre that is ready to advance. With no black bishop to oppose it, White's bishop can take over the dark squares, perhaps from a3 where it stops Black from castling. White needs to act quickly.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -55323,8 +55323,10 @@
         "Exploiting Imbalances"
       ],
       "common_plans": [
-        "White's Plan: Use the bishop pair and central space to generate an attack, often with an e3-e4 push. Restrain Black's queenside pawns and create threats before they become overwhelming.",
-        "Black's Plan: Consolidate the queenside pawn structure, typically with ...a6. Prepare to advance the b-pawn to create a passed pawn, while carefully defending against White's central and kingside pressure."
+        "White: Play Ba3 to control the f8-square and make it hard for Black to castle.",
+        "Black: Protect the queenside with ...a6 or ...Bd7, then develop with ...Nf6.",
+        "White: Attack the b5-pawn and the queenside with Qb1, and advance in the centre with e4.",
+        "Black: Push the a- and b-pawns once they're supported, aiming for a passed pawn in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:28:01.881Z"
@@ -106476,7 +106478,7 @@
     "name": "Neo-Gruenfeld: 4.cxd5",
     "scid": "D70",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 4.cxd5 is a modern and strategically rich system where White immediately challenges Black's central foothold. This leads to a dynamic struggle where White's central pawn majority is pitted against Black's active piece play and pressure on the d4-pawn. The opening is ideal for strategic players who enjoy complex middlegames revolving around dynamic imbalances and long-term plans rather than immediate tactical fireworks.",
+      "description": "White trades on d5 straight away, and Black's knight will take back there. That gives White more central pawns, and the e-pawn can later push the knight off its post. White's bishop is going to g2, where it supports that plan. Black follows the usual Grünfeld recipe of letting White have the centre and then attacking it. The bishop on g7, a knight on c6 and a pawn break against d4 all help with that. The positions are a little calmer than in the main Grünfeld lines.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -106517,10 +106519,10 @@
         "Dynamic Imbalances"
       ],
       "common_plans": [
-        "White aims to consolidate the center, support the d4-pawn, and use the space advantage to launch a queenside expansion with moves like Rb1 and b4.",
-        "Black exerts constant pressure on the d4-pawn, utilizes the long diagonal for the g7-bishop, and seeks counterplay on the queenside via the open c-file.",
-        "Both sides maneuver to control the long diagonals, with the fianchettoed bishops on g2 and g7 playing a decisive role in the middlegame.",
-        "Black often prepares a timely ...c5 pawn break to undermine White's central control and open lines for their pieces."
+        "Black: Recapture with ...Nxd5, then develop with ...Bg7 and ...O-O.",
+        "White: Develop with Bg2 and Nf3, castle, and push e4 to drive the d5-knight away.",
+        "Black: Attack the d4-pawn with ...Nc6 and the g7-bishop, or challenge it with ...c5 or ...e5.",
+        "White: Meet a knight on c6 with d5 to gain space, and use the half-open c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:54:34.454Z"

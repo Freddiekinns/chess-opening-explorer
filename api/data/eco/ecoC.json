@@ -13968,7 +13968,7 @@
     "name": "French: Tarrasch, Open, 4.exd5 exd5 5.Bb5+ Nc6 6.Qe2+",
     "scid": "C08c",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch is a sharp, theoretically demanding line that leads to an Isolated Queen's Pawn (IQP) position under immediate tactical pressure. White's early queen check forces the issue, aiming to seize the initiative and exploit developmental advantages. The resulting middlegames are a dynamic struggle, perfect for players who enjoy combining strategic planning around the IQP with concrete, tactical calculation.",
+      "description": "White gives a check with the queen to disturb Black's development. Black usually blocks with the bishop, and White can then take on c5 and make Black spend time winning the pawn back. The structure is a familiar one: Black will have an isolated pawn on d5, with White's knights ready to occupy the square in front of it. White's queen on e2 is less secure than it looks, because Black's rook may soon arrive on the e-file. Black's free development balances the weak pawn.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -14009,10 +14009,10 @@
         "Development Advantage"
       ],
       "common_plans": [
-        "White: Use superior development and space to build an attack against the king, often using the e5-square as an outpost. Put direct pressure on the d5-pawn to restrict Black's pieces.",
-        "Black: Neutralize White's early pressure, complete development, and establish a blockade on the d4-square. Aim to trade pieces to transition into a favorable endgame where the IQP becomes a chronic weakness.",
-        "White: Prevent piece trades and maintain tension to maximize the attacking potential of the position before Black can consolidate.",
-        "Black: Use the semi-open c- and e-files for counterplay against White's position, particularly targeting the d4-pawn."
+        "White: Take on c5, then play Nb3 and Be3 to hold on to the pawn for a while.",
+        "Black: Block with ...Be7, then develop with ...Nf6 and ...O-O before regaining the c5-pawn.",
+        "White: Place a knight on d4 to block the isolated d5-pawn, and trade pieces to make it weaker.",
+        "Black: Put a rook on e8 to use the open e-file against White's queen on e2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:48:09.285Z"
@@ -25328,7 +25328,7 @@
     "name": "French: Winawer, Alekhine Gambit, 5.a3 Be7 6.Nxe4 Nf6",
     "scid": "C15u",
     "analysis_json": {
-      "description": "This variation of the Alekhine Gambit leads to a strategically complex and dynamic struggle. White sacrifices a pawn for rapid development and central influence, while Black adopts a solid setup, immediately challenging White's key pieces to neutralize the initiative. The game often revolves around control of the center and piece activity, suiting players who enjoy navigating unbalanced positions where long-term strategic understanding is as important as tactical alertness.",
+      "description": "White allowed Black to take the pawn on e4 and has now won it back, so the gambit is over and material is level. White has a knight in the centre and a little more space. Black has lost some time with the bishop, which went to b4 and back to e7, but has no weaknesses. Black's knight on f6 now asks White's knight what it wants to do. If the knights are traded, Black's game becomes easier. Black should equalise by hitting the centre at the right moment.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -25369,10 +25369,10 @@
         "Neutralizing the Opponent's Best Piece"
       ],
       "common_plans": [
-        "White: Use the space advantage and development lead to create pressure, often involving f2-f4 to support the center and prepare a kingside expansion. Maneuver pieces to attack potential weaknesses in Black's camp.",
-        "Black: Neutralize White's central knight (e.g., via ...Nxe4 or by forcing it to move). Complete development smoothly (e.g., ...O-O, ...b6, ...Bb7) and use the solid structure to repel White's initiative.",
-        "White: Aim to keep the position open to maximize the scope of the bishop pair, should Black exchange on c3 at some point.",
-        "Black: Look for opportunities to simplify the position into a favorable endgame where the structural advantages or extra pawn can be decisive."
+        "White: Support the e4-knight with N2c3, keeping a strong piece in the centre.",
+        "Black: Develop with ...Nc6 to put pressure on the d4-pawn, castle, and prepare ...e5.",
+        "White: Develop with Qd3 and Bf4, then castle queenside for a more active game.",
+        "Black: Trade with ...Nxe4, or develop with ...b6 and ...Bb7 to put pressure on White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:09:30.363Z"
@@ -43873,7 +43873,7 @@
     "name": "Vienna: 3.Bc4 Nxe4 4.Qh5 Nd6 5.Bb3 Nc6",
     "scid": "C27h",
     "analysis_json": {
-      "description": "This variation of the Vienna Game is a fiercely sharp and tactical battle, initiated by White's aggressive queen and knight sortie. White aims to exploit the early pin on the e-pawn to launch a direct attack against the f7-square and Black's uncastled king. This opening is perfect for daring, tactical players who thrive on complications and enjoy fighting for the initiative right from the start.",
+      "description": "White threatens to win on the spot. The knight on b5 is ready to take on d6 with check, and once the d6-knight is gone the queen can give mate on f7. Black has to block with the g-pawn, and the queen and pawns then keep chasing each other for a few moves. In the main line Black lets White take the rook on a8 and gets a big centre and a lead in development for it. It's known as the Frankenstein-Dracula Variation, and it lives up to the name.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -43916,8 +43916,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Continue pressure on f7 and d6, often with d2-d4. Castle queenside to bring the h1-rook into the attack. Prevent Black from consolidating and castling.",
-        "Black: Defend precisely with ...g6. Challenge White's center with ...d5. Develop pieces to counterattack against White's exposed queen and overextended position. Aim to trade pieces to relieve the pressure."
+        "Black: Block with ...g6, the only good answer to the threat of taking on d6 and mating on f7.",
+        "White: Keep the threat alive by dropping back with the queen to f3, then to d5 after ...f5.",
+        "White: Win the rook in the corner by taking on c7 with check, then try to free the knight and castle.",
+        "Black: Accept the loss of the rook, then play ...b6 and ...Bb7 to win the trapped knight on a8 and use the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:37:26.876Z"
@@ -80914,7 +80916,7 @@
       "icsbot": "Fraser Attack, Scotch "
     },
     "analysis_json": {
-      "description": "The Fraser Variation is a less common but intriguing response to Black's provocative 4...Qh4 in the Scotch Game. By calmly retreating the knight with 5. Nf3, White sidesteps the sharpest theoretical lines and instead aims to gain a tempo on the misplaced black queen. This opening leads to a dynamic struggle where White tries to capitalize on a lead in development, while Black seeks to justify the early queen sortie by creating threats and disrupting coordination.",
+      "description": "Black's early queen move attacks the pawn on e4, and here White lets it go. The knight steps back to f3, attacking the queen, and Black can take on e4 with check. In return White develops quickly and gains more time by chasing the queen around the open board. It's an old gambit idea in the Scotch, less common than defending the pawn with the knight on c3 or putting a knight on b5. Black is a pawn up but has to spend a few moves getting the queen to safety and the king castled.",
       "style_tags": [
         "Dynamic",
         "Positional",
@@ -80953,10 +80955,10 @@
         "Provocation and Refutation"
       ],
       "common_plans": [
-        "White: Complete development rapidly (Be2, 0-0, c3), challenge Black's queen, and use the central space advantage.",
-        "Black: Justify the queen's position by creating threats, disrupt White's development, and aim for quick equality or an attack.",
-        "White: Prepare to open the center further to expose the black king if Black neglects development.",
-        "Black: After ...Qxe4+, develop pieces quickly (e.g., ...Nf6, ...d5) to catch up and neutralize White's initiative."
+        "White: After ...Qxe4+, block with Be2 and castle, giving up the pawn for quick development.",
+        "Black: Take the pawn with ...Qxe4+, then develop with ...Nf6 and ...Be7 and castle.",
+        "White: Gain time against the queen with Nc3, then castle and put the rook on e1. A later Nb5 attacks the c7-pawn.",
+        "Black: Return the queen to a safe square in good time, and support the centre with ...d6 or ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:14:27.663Z"

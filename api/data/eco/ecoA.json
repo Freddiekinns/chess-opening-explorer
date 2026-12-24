@@ -53392,7 +53392,7 @@
       "icsbot": "Botvinnik System, King's English "
     },
     "analysis_json": {
-      "description": "The Botvinnik System is a highly ambitious and strategically complex setup within the English Opening. White creates a solid central pawn triangle (c4-d3-e4) to control the key d5-square, often preparing for a powerful kingside pawn storm with f2-f4-f5. This opening is ideal for strategic players who enjoy methodically building up an attack and are comfortable navigating sharp, double-edged middlegames.",
+      "description": "The Botvinnik System is easy to recognise by its pawns on c4, d3 and e4. They clamp down on d5, and the king's knight goes to e2 so that the f-pawn stays free. White can then play on either wing, with the b-pawn on the queenside or the f-pawn on the kingside. The set-up has one obvious drawback, the hole on d4, and a black knight usually settles there. The same moves work against many replies, which makes it popular with club players.",
       "style_tags": [
         "Strategic",
         "Aggressive",
@@ -53433,10 +53433,10 @@
         "Reversed Dragon structure"
       ],
       "common_plans": [
-        "White's Plan: Execute a kingside attack with f2-f4-f5, often supported by Qd2, Nge2, and castling.",
-        "White's Plan: Solidify control of the center, particularly the d5 square, to restrict Black's pieces.",
-        "Black's Plan: Generate queenside counterplay with ...a6 and ...b5 to distract White from their kingside ambitions.",
-        "Black's Plan: Prepare a central break with ...f5 or ...d5 to challenge White's pawn structure and open lines."
+        "White: Develop with Nge2 and O-O, then push f4 to gain space on the kingside.",
+        "Black: Put a knight on d4, where no white pawn can chase it away.",
+        "White: Expand on the queenside with Rb1 and b4, or place a knight on d5.",
+        "Black: Develop with ...Nge7 and ...O-O, then break with ...f5 to challenge the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:45:06.258Z"
@@ -150903,7 +150903,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Stonewall Variation of the Dutch Defense creates a rigid and strategically complex battlefield. Black establishes a formidable pawn chain to control the center, particularly the e4-square, but at the cost of creating a permanent weakness on e5 and entombing the light-squared bishop. This specific line, featuring White's 8. Ba3, is a direct and modern attempt to challenge Black's setup by trading off the crucial dark-squared bishop, leading to a game centered on exploiting structural weaknesses and controlling key squares. It's an opening for strategic players who enjoy long-term maneuvering and understanding the nuances of pawn structures.",
+      "description": "The Stonewall Dutch puts Black's pawns on f5, e6, d5 and c6, a chain that holds e4 firmly and is hard to break. The weakness is on the dark squares, above all e5. White's bishop move to a3 goes straight for that by offering a trade of the bishop that guards them. Black can take, or let White capture on e7 and develop in the meantime. The game that follows is slow, with White playing around the pawn chain and Black looking for chances on the kingside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -150943,9 +150943,10 @@
         "Exploiting Structural Weaknesses"
       ],
       "common_plans": [
-        "White: Trade dark-squared bishops via Ba3, control the e5-square with a knight, and expand on the queenside.",
-        "Black: Launch a kingside attack using pieces (e.g., ...Qe8-h5, ...g5), prevent White from dominating the e5-square, and try to solve the problem of the 'bad' light-squared bishop.",
-        "Both: Fight for control of the dark squares after the trade of the key dark-squared bishops."
+        "White: Trade the bishops on e7, then bring a knight to e5.",
+        "Black: Trade with ...Bxa3 so that White's knight has to recapture on the edge of the board.",
+        "Black: Develop with ...b6 and ...Bb7, and connect the rooks before starting anything on the kingside.",
+        "White: Bring the queen's knight round to d3 to support e5, and play Rc1 on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:07:03.609Z"

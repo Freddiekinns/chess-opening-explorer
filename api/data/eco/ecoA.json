@@ -59338,7 +59338,7 @@
     "name": "English: Symmetrical, Hedgehog, 7.b3",
     "scid": "A30p",
     "analysis_json": {
-      "description": "The Symmetrical English Hedgehog is a sophisticated and highly strategic system where both sides adopt a patient, maneuvering style. White completes a double fianchetto, aiming to control the center from the flanks and slowly build pressure, while Black establishes a compact, resilient 'Hedgehog' pawn structure, waiting for the right moment to spring into action with counter-attacking pawn breaks. This opening is perfect for strategic players who enjoy subtle positional battles, understanding pawn dynamics, and patiently outplaying their opponents in a complex middlegame.",
+      "description": "The Symmetrical English can stay calm for a long time, and this is one of its slower forms. White has fianchettoed both bishops, while Black keeps a compact set-up with pawns on d6 and e6, similar to the Hedgehog. The difference is that Black's c-pawn is still on c5 and White hasn't opened the centre yet, so nobody has a real space advantage. Most games turn on when White plays d4. Black is comfortable and can answer it with a knight on e4 or the push ...d5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -59381,10 +59381,10 @@
         "Pawn Breaks (...b5, ...d5)"
       ],
       "common_plans": [
-        "White aims to use their space advantage to restrict Black, often preparing a central pawn push with d2-d4 after moves like Re1 and Qd2.",
-        "Black's primary plan is to achieve a liberating pawn break, typically ...b5 or ...d5, to activate their coiled pieces and challenge White's central control.",
-        "White often plays on the queenside, putting pressure on the c5 pawn and controlling the c-file.",
-        "Black maneuvers pieces to support their pawn breaks (e.g., ...Qc7, ...Rfd8, ...Rfe8) and seeks to trade pieces to alleviate their space disadvantage."
+        "White: Prepare d4 with e3, Qe2 and Rfd1, so that the centre opens while the bishops on b2 and g2 are well placed.",
+        "Black: Play ...Ne4 to trade a pair of knights, which eases the pressure and brings the b7-bishop into play.",
+        "White: After d4 and a trade of pawns there, use the half-open d-file to put pressure on the d6-pawn.",
+        "Black: Develop with ...Nbd7, ...a6 and ...Qc7, and wait for the right moment to free the game with ...d5 or ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:38:36.629Z"
@@ -119136,7 +119136,7 @@
     "name": "Benko Gambit: 7.e4, Main Line, 11...Nbd7 12.h3 Qa5",
     "scid": "A59q",
     "analysis_json": {
-      "description": "The Benko Gambit Accepted leads to a strategically complex battle where Black sacrifices a pawn for long-term positional pressure on the queenside. This specific line, with White's king on g2 and the prophylactic h3, represents a modern attempt to neutralize Black's initiative. The game revolves around Black's dynamic compensation via the open a- and b-files and the powerful fianchettoed bishop, against White's extra pawn and central space. This opening is ideal for dynamic, strategic players who are comfortable playing for the initiative and understand long-term compensation.",
+      "description": "The Benko Gambit costs Black a pawn but opens the a- and b-files for the rest of the game. White's king has walked to g2 and is safe there, and h3 keeps a black knight off g4. Black's queen comes to a5 to press on the queenside pawns and the knight on c3. Black isn't trying to win the pawn back at once and relies on pressure that often lasts into the endgame. White needs patience, because moving the queenside pawns too soon can create targets.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -119176,10 +119176,10 @@
         "Fianchetto Power"
       ],
       "common_plans": [
-        "Black's Plan: Double rooks on the a- and b-files, use the queen on a5 to pressure e4 and the queenside, and maneuver the knight from d7 to b6 or c5 to attack White's weak pawns.",
-        "White's Plan: Neutralize Black's pressure, consolidate the position, and slowly advance the passed a-pawn. White often aims to return the pawn at an opportune moment to kill Black's initiative and transition into a favorable endgame.",
-        "Black's Plan: Utilize the powerful g7-bishop to control the long diagonal, creating threats against White's king and queenside structure.",
-        "White's Plan: Complete development, use the central space advantage to create threats, and challenge Black's key pieces, for example by playing Re1-e2 and Be3."
+        "Black: Put rooks on the a- and b-files to press on a2 and b2, and bring the d7-knight to b6, from where it can jump to a4 or c4.",
+        "White: Play Bd2 and b3 to steady the queenside, and advance the extra a-pawn only once the pieces protect it.",
+        "Black: Move the f6-knight to e8 to open the g7-bishop's diagonal, which runs to the c3-knight and the b2-pawn, and bring it to c7.",
+        "White: Prepare the e5 break with Re1, opening the centre while Black's queen and rooks are busy on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:35:22.012Z"
@@ -136076,7 +136076,7 @@
       "icsbot": "Anti-Stonewall, Dutch "
     },
     "analysis_json": {
-      "description": "The Manhattan Gambit is a highly aggressive and unorthodox attempt to punish the Dutch Defense. By immediately challenging the f5-pawn with 3.g4, White aims to rip open the kingside and seize a powerful initiative, leading to a sharp, tactical battle from the very first moves. This opening is perfect for creative, attacking players who enjoy surprising their opponents and navigating complex, unbalanced positions where calculation and nerve are paramount.",
+      "description": "White throws the g-pawn forward on the third move to break up Black's Dutch before it can settle into a Stonewall. The queen on d3 already attacks the pawn on f5, and g4 adds a second attacker. If Black captures on g4, White hopes for open lines on the kingside. The gambit is more of a surprise than a real problem, because Black can take the pawn safely or hit back in the centre with ...e5. The g-pawn's advance also leaves White's own king with less shelter.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -136121,10 +136121,10 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "White: Open the g-file for a rook, develop pieces rapidly to target Black's weakened kingside, and fight for control of the e4-square.",
-        "Black: Accept the gambit with ...fxg4 and try to consolidate and use the extra pawn, or decline with ...g6 to maintain a solid structure.",
-        "Black: Secure the king, often by fianchettoing the king's bishop, and seek counterplay in the center or on the queenside.",
-        "White: Prevent Black from completing development and castling safely, keeping the position as tense and chaotic as possible."
+        "White: After 3...fxg4, develop quickly with Bg5, Nc3 and Bg2, and play h3 to open a file for the rook.",
+        "Black: Take with 3...fxg4, which opens the c8-bishop's diagonal, then play ...g6 so that ...Bf5 can gain time on the queen.",
+        "Black: Or strike back with 3...e5, opening the centre while White's king is still on e1 and the queen can be chased.",
+        "White: If Black protects f5 with 3...e6, capture on f5 to half-open the g-file, then use it with Nf3 and Rg1."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:24:30.870Z"
@@ -144753,7 +144753,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 Qe8 8.d5 Na6",
     "scid": "A87",
     "analysis_json": {
-      "description": "The Leningrad Dutch with 7...Qe8 and 8...Na6 is a sharp and strategically complex system where both sides commit to ambitious, often conflicting, plans. Black's setup is geared towards a kingside attack and controlling the crucial e4-square, while White's space-gaining d5-pawn aims to clamp down on the center and launch queenside operations. This opening leads to rich, double-edged middlegames and is perfect for dynamic players who thrive on complex strategic battles and are not afraid to take calculated risks.",
+      "description": "The 7...Qe8 line is one of Black's most flexible set-ups in the Leningrad Dutch, because the queen supports ...e5 and can later move to the kingside. White has pushed d5 to gain space and discourage that advance. Black replies by bringing the knight to a6, from where it heads for c5 or c7. White usually expands on the queenside with b4, while Black looks for play in the centre. The square e6 is worth watching: ...f5 left it weak, and White's knights would like to land there.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -144795,8 +144795,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black: Prepare the ...e7-e5 pawn break to challenge White's center, often supported by the queen on e8. Launch a kingside attack with moves like ...g5-g4. Maneuver the knight from a6 to c7 to support the center and prepare ...b5.",
-        "White: Solidify control of the center around the d5 pawn. Expand on the queenside with Rb1 and b2-b4. Restrain Black's kingside ambitions and challenge the powerful dark-squared bishop, often with Be3 or Bh3."
+        "Black: Prepare the ...e7-e5 pawn break to challenge White's centre, often supported by the queen on e8. Launch a kingside attack with moves like ...g5-g4. Manoeuvre the knight from a6 to c7 to support the centre and prepare ...b5.",
+        "White: Play Rb1 and b4 to take c5 away from the a6-knight and gain queenside space, then put a knight on d4, where it bears on Black's weakened light squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:20:15.935Z"
@@ -148414,7 +148414,7 @@
     "name": "Dutch: 2.c4 Nf6 3.g3 e6 4.Bg2 Be7 5.Nc3 d5",
     "scid": "A91",
     "analysis_json": {
-      "description": "This line leads to the classical Stonewall Dutch, a highly strategic and solid system where Black creates a fortress-like pawn structure to control the crucial e4 square. The game becomes a closed, maneuvering battle centered on long-term plans, weak squares (like e5 for White), and the 'good knight vs. bad bishop' theme. It is ideal for patient, strategic players who enjoy squeezing the opponent and launching methodical kingside attacks.",
+      "description": "The Stonewall is one of the easiest Dutch set-ups to understand. Black's pawns on d5, e6 and f5, usually joined by one on c6, make it hard for White to play e4 and give a knight a home on that square. The price is a weak square on e5 and a light-squared bishop stuck behind its own pawns. White develops calmly and tries to use e5, while Black hopes to attack on the kingside. The pawns don't move much, so knowing where the pieces belong matters more than memorising lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -148454,8 +148454,8 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "Black aims to control the e4 outpost with a knight, launch a kingside attack (often with ...g5-g4), and solve the problem of the 'bad' light-squared bishop.",
-        "White seeks to control the e5 square, exploit Black's queenside weaknesses with a pawn expansion (b4-b5), and exchange Black's strong dark-squared bishop."
+        "Black: Castle, play ...c6, and put a knight on e4, then bring the c8-bishop to life with ...b6 and ...Bb7, or take it round to the kingside.",
+        "White: Play Nf3 and aim to plant a knight on e5, with Bf4 to support it, then gain queenside space with Rb1 and b4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:40:55.950Z"

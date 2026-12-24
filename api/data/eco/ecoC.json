@@ -40238,7 +40238,7 @@
       "icsbot": "Philidor Countergambit, Vienna "
     },
     "analysis_json": {
-      "description": "The Philidor Countergambit is a rare and highly aggressive response to the Vienna Game, immediately challenging White's central control at the cost of weakening Black's own kingside. This gambit leads to exceptionally sharp, tactical positions where Black seeks to seize the initiative and create immediate threats. It is best suited for daring, creative players who thrive in complex, unbalanced situations and are comfortable with taking calculated risks.",
+      "description": "This countergambit tries to out-attack the Vienna, but it asks a lot of Black's king. With ...f5 Black hits the pawn on e4 while the pawn on e5 is itself under attack, so several captures are possible at once. Moving the f-pawn also opens the diagonal from h5 to e8, and White's queen can give an awkward check there. White is clearly better after taking on either f5 or e5. Black's chances rest on quick development and an opponent who hesitates.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -40280,9 +40280,9 @@
         "Dynamic Compensation"
       ],
       "common_plans": [
-        "White: Accept the gambit with dxe5, exploit Black's weakened kingside (e.g., with Qh5+), and consolidate the material or positional advantage.",
-        "Black: Seize the initiative with rapid development, use the open f-file for a kingside attack, and create tactical complications to compensate for structural weaknesses.",
-        "White: Decline the gambit with a move like exf5, aiming for a more positional advantage by controlling the e4 square and targeting Black's backward e-pawn."
+        "White: Play 4.exf5, when Qh5+ becomes a real threat, since ...g6 is no longer a safe way to block the check.",
+        "Black: Develop fast with ...Nf6 and with ...Bb4, which pins the c3-knight, and try to castle before White's extra pawn matters.",
+        "White: Alternatively, take with 4.dxe5, and after 4...fxe4 recapture with the c3-knight. Black can win the pawn back, but Qh5+ is then an awkward check with the f-pawn gone."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:19:01.571Z"
@@ -86492,7 +86492,7 @@
     "name": "Four Knights: Glek, Main Line",
     "scid": "C47h",
     "analysis_json": {
-      "description": "The Glek System is a quiet and strategic approach to the Four Knights Game, where White fianchettoes the king's bishop to exert long-term pressure. This opening bypasses early tactical complications in favor of a maneuvering game focused on subtle positional advantages and central control. It is ideal for patient, strategic players who excel in understanding pawn structures and accumulating small gains in a solid, flexible setup.",
+      "description": "The Glek System turns the Four Knights into a slower game. White puts the king's bishop on g2 and keeps the pawns on d3 and e4, so nothing is forced early on. Black has an active bishop on c5, and 6...a6 gives it a square to retreat to if White attacks it with Na4. White usually castles and looks for play on the kingside, while Black holds the centre and watches for a chance to play ...d5. The position is balanced.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -86533,8 +86533,8 @@
         "Maneuvering Warfare"
       ],
       "common_plans": [
-        "White aims for the d3-d4 pawn break, challenges the c5 bishop with Na4, and utilizes the long diagonal.",
-        "Black solidifies the center, often playing ...O-O and ...h6, and prepares queenside expansion with ...b5 or a central challenge with ...d5."
+        "White: Castle, play h3 to keep Black's pieces off g4, and then put a knight on h4 to prepare f4 or a jump to f5.",
+        "Black: Castle and tuck the bishop away on a7, where it still controls d4 and points at f2, then develop with ...Be6 and prepare ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:47:59.106Z"
@@ -149749,7 +149749,7 @@
     "name": "Spanish: Closed, Chigorin, 13...Nc6",
     "scid": "C99i",
     "analysis_json": {
-      "description": "The Chigorin variation of the Closed Ruy Lopez is a classical and deeply strategic battleground, representing one of the main lines of chess theory. It leads to a complex, maneuvering game where both sides fight for central control, particularly the critical d5 square. This opening is perfect for patient, strategic players who excel at long-term planning, understanding subtle positional nuances, and navigating intricate pawn structures.",
+      "description": "The Chigorin Variation is one of the oldest ways to handle the Closed Ruy Lopez. Black has traded pawns on d4, opening the c-file, and the knight that went to a5 to chase White's bishop returns to c6 to attack d4. White has a strong centre but must keep it protected, as Black's queen stands on the same file as the bishop on c2. White would like to attack on the kingside in the long run. Black has the c-file and quick queenside play in return.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149790,10 +149790,10 @@
         "The d5 Pawn Break"
       ],
       "common_plans": [
-        "White: Complete the Nbd2-f1-g3 maneuver to support the center and prepare a kingside attack, often involving f2-f4.",
-        "Black: Prepare and execute the liberating ...d5 pawn break, often preceded by maneuvering pieces to control the center.",
-        "White: Maintain the space advantage and restrict Black's pieces, slowly building pressure across the board.",
-        "Black: Create counterplay on the queenside using the b5-pawn and the a-file, challenging White's structure."
+        "White: Protect d4 with Nb3, which frees the c1-bishop to come to e3 and helps the a1-rook into play.",
+        "Black: Once White's knight has gone to b3, play ...a5, ready to push ...a4 and drive it back.",
+        "White: Push d5 to gain space and close the centre, then bring the d2-knight to f1 and g3 for play on the kingside.",
+        "Black: Play ...Bd7 and ...Rfc8 to line up on the open c-file against the bishop on c2, and look for a timely ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:39:39.646Z"

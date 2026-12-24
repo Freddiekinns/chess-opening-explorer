@@ -57634,5 +57634,65 @@
     "verdict": "fixed",
     "contentHash": "15fc4a43d7eecd35",
     "notes": "Plan 4 moved a knight from f6 to d7 \"via e8\", which is not a route, instead of using the e4-outpost."
+  },
+  "rnbq1rk1/ppp3bp/3p1pp1/4p3/2PPP1n1/2N2N2/PP2BPPP/R1BQK2R b KQ - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "864f693af92e0348",
+    "notes": "Plan 3 sent the c1-bishop from d2 to b2, which is not a diagonal move, and plan 4 had the f-pawn controlling e5 as an attacking plan; the standard ...f5 was missing."
+  },
+  "rnbq1rk1/pppp1ppp/4pn2/8/1bP5/2N2N2/PPQPPPPP/R1B1KB1R w KQ - 4 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "43bd76a33a5294de",
+    "notes": "Said Black can double the c-pawns, although Qc2 lets the queen recapture on c3, and called the c3-knight pinned with a pawn on d2."
+  },
+  "rn1qkb1r/pp3p1p/2p1pp2/5b2/3P4/2P2N2/PP3PPP/R1BQKB1R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f4bd0052b74ae5a8",
+    "notes": "Plan 2 wrote ...Nd7-Qc7 as if it were one route and plan 4 aimed ...a5-a4 at a queenside where Black usually castles; plan 3 offered the loosening g4."
+  },
+  "r2qk1nr/1p2bppp/p1npb3/4p3/2P1P3/N1N5/PP3PPP/R1BQKB1R w KQkq - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a5133231c698720a",
+    "notes": "Overview was brochure copy; plans 3 and 4 were generic and the ...Bg5 trade was missing. Kept plans: British spelling only."
+  },
+  "r1bqkb1r/pp2pp1p/2np1np1/8/4PP2/2N2N2/PPP3PP/R1BQKB1R b KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ea9c44abdafed7c7",
+    "notes": "Gave the Yugoslav-style queenside castling plan, which does not fit 7.Nf3, and missed Bd3 with Qe1-h4."
+  },
+  "rnbqkb1r/p4ppp/2p2n2/1B6/5p2/5N2/PPPP2PP/RNBQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "542e56011169e4e4",
+    "notes": "Credited White with a space advantage that is not there and ignored the attacked b5-bishop; plans named no concrete set-up."
+  },
+  "rnbqk2r/ppp1ppbp/1n4p1/8/3PP3/6P1/PP2NPBP/RNBQK2R b KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3c233bc6a1d7fef8",
+    "notes": "Plan 3 told White to control a d-file that is closed by the d4-pawn; plans 3 and 4 were generic. Kept plans: British spelling only."
+  },
+  "rnbqkb1r/p1pp1ppp/1p2pn2/8/2P1P3/2N2N2/PP1P1PPP/R1BQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "285490134cdf37c7",
+    "notes": "Plan 1 set up d3 and then d4, losing a move, and missed the standard Bd3-c2 idea. Kept plans: British spelling only."
+  },
+  "r1bq1rk1/pp2ppbp/3p1np1/6B1/2P1P3/2N5/PP1QBPPP/R3K2R b KQ - 4 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "7c24d5c0cb17f08f",
+    "notes": "Overview was brochure copy; plan 1 ended in a generic line about the cramped position. Kept plans: British spelling only."
+  },
+  "rnbqkb1r/pppppppp/5n2/8/2P3P1/8/PP1PPP1P/RNBQKBNR b KQkq - 0 2": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1945b05dc6d444f4",
+    "notes": "Did not say that the pawn sacrifice leaves White worse; plan 1 sent the attack down a g-file with no compensation shown; plans 3 and 4 were generic."
   }
 }

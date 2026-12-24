@@ -30483,7 +30483,7 @@
       "ct": "English Opening, UNNAMED Gambit"
     },
     "analysis_json": {
-      "description": "The English Opening with 2. g4 is a rare and highly aggressive gambit, immediately challenging Black's knight and fighting for the initiative. This provocative move weakens White's own kingside, leading to sharp, unbalanced positions where tactical calculation is paramount. It is best suited for creative and audacious players who enjoy surprising their opponents and thrive in chaotic, double-edged battles.",
+      "description": "Playing 2.g4 offers a pawn on the second move, and it's best treated as a surprise weapon for quick games. If Black takes with the knight, White gets the half-open g-file for a rook and can gain a little time by attacking the knight. That isn't really enough for a pawn, and White's own kingside is loose as well. If Black ignores the pawn, it can run on to g5 and chase the knight from f6. Black is better after the simple capture.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -30524,10 +30524,10 @@
         "Playing with structural weaknesses"
       ],
       "common_plans": [
-        "White: After ...Nxg4, play h3 and develop the kingside to attack along the newly opened g-file.",
-        "White: Use the bishop on g2 to control the long diagonal and create threats against Black's position.",
-        "Black: Accept the gambit with ...Nxg4, complete development, and prepare to exploit White's exposed king.",
-        "Black: Challenge White's flank play by striking in the center, often with a timely ...d5 pawn break."
+        "White: After ...Nxg4, build the centre with d4 and Nc3, chase the knight with h3 and use the half-open g-file for a rook.",
+        "White: Put the bishop on g2. If Black leaves the pawn alone, push g5 to drive the f6-knight away.",
+        "Black: Take with ...Nxg4, bring the knight back to f6 when it is attacked, and develop normally with an extra pawn.",
+        "Black: After winning the pawn, stake out the centre with ...d6 and ...e5, which leaves White with little to attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:07:15.844Z"
@@ -43598,7 +43598,7 @@
     "name": "English: Anglo-Queen's Indian, 4.e4",
     "scid": "A17",
     "analysis_json": {
-      "description": "The Anglo-Queen's Indian with 4.e4 is an ambitious and aggressive system where White immediately challenges for full central control. This approach steers the game away from typical quiet English waters into a sharp, dynamic struggle, where the fight for the e4 and d5 squares is paramount. It is ideal for players who enjoy seizing the initiative, creating a space advantage, and navigating complex strategic and tactical battles.",
+      "description": "White takes the centre at once in this line of the English, with pawns on c4 and e4 that both control d5. Black is about to put a bishop on b7, which will look straight at the e4-pawn. White has to defend that pawn without falling behind, and the usual move is the slightly clumsy Bd3, which blocks the d-pawn for a moment. If White gets organised and plays d4, the centre is impressive. Black therefore tries to provoke or undermine it early.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -43639,8 +43639,8 @@
         "Prophylaxis against Black's counterplay"
       ],
       "common_plans": [
-        "White: Solidify the center with d3, complete development, and use the space advantage to launch a kingside attack or squeeze Black positionally. A key plan is to achieve the d4 pawn push to establish a classical pawn center.",
-        "Black: Pressure the e4 pawn with ...Bb7, followed by undermining White's center with a timely ...d5 or ...c5 pawn break. Black aims to create counterplay against White's extended structure and exploit any resulting weaknesses."
+        "White: Guard e4 with Bd3, castle, then drop the bishop to c2 and play d4 to complete a broad pawn centre.",
+        "Black: Pressure the e4 pawn with ...Bb7, followed by undermining White's centre with a timely ...d5 or ...c5 pawn break. Black aims to create counterplay against White's extended structure and exploit any resulting weaknesses."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:27:03.745Z"
@@ -44008,7 +44008,7 @@
     "name": "English: Nimzo-English, 4.Qc2 O-O",
     "scid": "A17",
     "analysis_json": {
-      "description": "The Nimzo-English with 4.Qc2 is a highly respected and flexible system where White immediately addresses the pin on the c3-knight. This leads to a sophisticated, strategic battle where both sides vie for central control and piece activity. The opening is perfect for patient, positional players who enjoy maneuvering and accumulating small advantages, rather than engaging in immediate, sharp tactical complications.",
+      "description": "The Nimzo-English is a quiet cousin of the Nimzo-Indian, reached without White playing d4. Black's bishop on b4 is ready to take the knight on c3, and White's queen move means the queen can recapture and keep the pawns tidy. White then has two bishops, while Black has quicker development and a sound position. The first question is who controls e4. White would like to push a pawn there, and Black decides whether to stop it or let it happen and answer with a pawn on e5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -44049,9 +44049,9 @@
       ],
       "common_plans": [
         "White: Play a3 to force a decision from the b4-bishop, followed by preparing the central advance e2-e4, often supported by a fianchetto with g3 and Bg2.",
-        "Black: Control the e4-square with moves like ...d5 or ...b6 and ...Bb7, and decide whether to exchange on c3 to inflict doubled pawns or preserve the bishop.",
-        "White: Seize the bishop pair after ...Bxc3 and use this long-term advantage by opening the position at a favorable moment.",
-        "Black: Create counterplay against White's center, often targeting the c4-pawn, and exploit the time White spends repositioning the queen from c2."
+        "Black: Fight for the e4-square with ...d5 or with ...b6 and ...Bb7. If White plays a3, ...Bxc3 gives up a bishop but gains time for development.",
+        "White: If Black takes on c3, recapture with the queen, expand with the b-pawn and put the bishop on b2, where it bears down the long diagonal.",
+        "Black: If White builds a centre with the e-pawn, set up pawns with ...d6 and ...e5. The position then stays closed and White's bishops have less to do."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:29:14.830Z"

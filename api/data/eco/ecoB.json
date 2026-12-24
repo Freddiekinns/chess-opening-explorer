@@ -48457,7 +48457,7 @@
     "name": "Caro-Kann: Bronstein-Larsen, 6.c3 Bf5 7.Nf3 e6",
     "scid": "B16n",
     "analysis_json": {
-      "description": "The Bronstein-Larsen variation with 5...gxf6 is a fighting and strategically complex response to the Caro-Kann. Black accepts a compromised pawn structure in exchange for dynamic compensation, including the open g-file for the rook and active piece play. This opening leads to highly unbalanced positions where long-term strategic understanding is paramount, making it ideal for creative and resilient players who are comfortable navigating structural weaknesses to generate counter-attacking chances.",
+      "description": "The Bronstein-Larsen is the adventurous side of the Caro-Kann. Black has taken back on f6 with the g-pawn, which doubles the f-pawns and leaves the h-pawn on its own. In exchange, Black gets the half-open g-file for a rook, and the bishop on f5 is already active. Black often castles queenside and attacks down that file. White usually keeps calm, castles kingside and trusts that the healthier pawns will count later on.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -48500,10 +48500,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Complete development with Be2 and O-O, control the center, and aim to exploit Black's structural weaknesses (f6, f7 pawns) in the long run, often using moves like h3 and g3 to blunt Black's activity.",
-        "Black: Develop quickly with ...Nd7-Qc7, often castling queenside to use the h8-rook on the open g-file for a kingside attack. The f5-bishop is a key piece, controlling important squares and putting pressure on White's position.",
-        "White: Challenge Black's active bishop on f5, potentially with g4 or by preparing to exchange it, to neutralize Black's main source of counterplay.",
-        "Black: Create queenside counterplay with moves like ...c5 or ...a5-a4 to distract White from the kingside and fight for space."
+        "White: Develop calmly with g3, Bg2 and O-O. The bishop shields the king along the g-file, and Black's isolated h7-pawn remains a target.",
+        "Black: Play ...Nd7 and ...Qc7, castle queenside, and bring a rook to g8 to attack down the half-open g-file.",
+        "White: Offer a bishop trade with Bd3. Without the f5-bishop, Black's attacking chances shrink and the pawn weaknesses stay.",
+        "Black: Challenge the d4-pawn with ...c5 once the pieces are out, so that White can't simply sit on a better structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:28:36.387Z"
@@ -77877,7 +77877,7 @@
     "name": "Sicilian: Loewenthal, Kalashnikov, Main Line",
     "scid": "B32w",
     "analysis_json": {
-      "description": "The Kalashnikov is a strategically rich and dynamic response to the Open Sicilian, characterized by the early ...e5 push. Black accepts a potential weakness on the d5 square in exchange for rapid development and active counterplay, often revolving around the ...f5 pawn break. This opening suits players who enjoy complex, non-symmetrical positions and are comfortable fighting for the initiative from a structurally compromised but active setup.",
+      "description": "The Kalashnikov is a Sicilian in which Black plays ...e5 early and accepts a hole on d5. White has clamped down on that square with the pawn on c4, so ...d5 will be hard to arrange. The price is time: White's knight has been driven to a3, well away from the centre. Black develops quickly and usually looks to the f-pawn for activity. White tries to bring the a3-knight back into play and settle a piece on d5.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -77918,9 +77918,9 @@
       ],
       "common_plans": [
         "White: Control d5 with pieces (e.g., Nd5), reroute the Na3 knight (Na3-c2-e3), and prepare to meet ...f5.",
-        "Black: Prepare and execute the ...f5 pawn break, control d5 with pieces (Be6, Nf6), and create counterplay on the queenside or in the center.",
-        "White: Play on the queenside, exploiting the space advantage given by the c4 pawn.",
-        "Black: Develop pieces harmoniously, often with ...Nf6, ...O-O, and challenge White's central grip."
+        "Black: Prepare and execute the ...f5 pawn break, control d5 with pieces (Be6, Nf6), and create counterplay on the queenside or in the centre.",
+        "White: After Nc2, gain queenside space with b4 and aim for a c5 break against the d6-pawn.",
+        "Black: Play ...Bg5 to trade the dark-squared bishops. Black's e7-bishop is hemmed in by its own pawns, while White's guards important squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:12:11.024Z"
@@ -84606,7 +84606,7 @@
     "name": "Sicilian: Maroczy Bind, 5...Nf6 6.Nc3 d6 7.Be2 Nxd4 8.Qxd4 Bg7 9.Bg5 O-O 10.Qd2",
     "scid": "B36m",
     "analysis_json": {
-      "description": "The Maroczy Bind is a powerful positional system against the Sicilian Defense, characterized by White's c4 and e4 pawns clamping down on the critical d5 square. This setup leads to a highly strategic game where White aims to use a space advantage to slowly squeeze Black, while Black seeks counterplay through the ...b5 pawn break or by challenging White's central control. It is an ideal opening for patient, strategic players who excel at long-term planning and accumulating small, lasting advantages rather than seeking immediate tactical skirmishes.",
+      "description": "The Maroczy Bind is White's most restrictive set-up against the Accelerated Dragon. The pawns on c4 and e4 cover d5, so Black can't play the freeing ...d5 that Sicilian players rely on. Black has traded a pair of knights to ease the cramp, and White's queen has stepped back to d2 to avoid the bishop on g7. White tries to keep everything under control and squeeze slowly. Black's position is solid, though, and waits for the chance to play ...b5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -84648,8 +84648,8 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White: Play a3 and b4 to gain queenside space and prevent ...b5. Place rooks on c1 and d1 to control the open files. Maneuver pieces to increase pressure on Black's cramped position.",
-        "Black: Prepare the ...b5 pawn break with moves like ...a6 and ...Rb8 to challenge White's structure. Develop the queen to a5 or c7 to create counter-pressure. Seek favorable piece trades to relieve the space disadvantage."
+        "White: Place rooks on c1 and d1, support the centre with f3 and b3, and then consider Nd5 to increase the pressure on e7.",
+        "Black: Prepare the ...b5 pawn break with moves like ...a6 and ...Rb8 to challenge White's structure. Develop the queen to a5 or c7 to create counter-pressure. Seek favourable piece trades to relieve the space disadvantage."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:49:31.342Z"
@@ -124281,7 +124281,7 @@
     "name": "Sicilian: Dragon, Levenfish, 6...Nc6 7.Nf3",
     "scid": "B71",
     "analysis_json": {
-      "description": "The Levenfish Attack with 7.Nf3 is a nuanced and strategic approach against the Dragon, blending aggressive intent with positional play. White's f4 pawn signals a kingside attack, but retreating the knight to f3 avoids immediate tactical clashes, aiming for a more controlled buildup. This opening leads to a complex, double-edged game where White's kingside ambitions are pitted against Black's solid development and classic queenside counterplay, suiting players who enjoy sharp yet strategically rich positions.",
+      "description": "The Levenfish is a direct answer to the Dragon, based on an early f4 that prepares to push e5. Here Black has developed the knight to c6, which makes that push less dangerous, and White has stepped back to f3 instead of trading knights. The retreat keeps pieces on the board and leaves the knight ready to help an attack. White usually castles kingside and brings the queen across towards the black king. Black develops easily and has no real problems, so the game is balanced.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -124322,10 +124322,10 @@
         "Opposite-side castling"
       ],
       "common_plans": [
-        "White: Develop with Be3, Qd2, castle queenside, and launch a pawn storm on the kingside (g4-g5, h4-h5).",
+        "White: Play Bd3 and O-O, then bring the queen from e1 to h4 and push f5 to open lines against the castled king.",
         "Black: Complete development with Bg7 and O-O, exert pressure on the c-file, and create counterplay on the queenside with moves like ...a6 and ...b5.",
-        "White: Control the center and restrict Black's Dragon bishop by playing Be2 and castling kingside for a more positional battle.",
-        "Black: Challenge White's center with a timely ...d5 pawn break."
+        "White: Play h3 to stop ...Bg4, since the f3-knight is needed both to control e5 and to join the attack.",
+        "Black: Develop with ...Bg4 and trade the f3-knight, which weakens White's hold on d4 and e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:41:49.422Z"

@@ -58103,7 +58103,7 @@
     "name": "QGD Tarrasch: Marshall Gambit",
     "scid": "D32l",
     "analysis_json": {
-      "description": "The Marshall Gambit is a sharp and aggressive line in the Tarrasch Defense where White sacrifices a pawn to open the center and seize a powerful initiative. This gambit leads to dynamic, tactical battles, steering the game away from the typical positional struggles of the Tarrasch. It is ideal for attacking players who enjoy playing with a development advantage and are comfortable calculating complex variations to justify their material deficit.",
+      "description": "White gives up a pawn to open the game before Black has a single piece out. The usual follow-up is to push the d-pawn to d5, where it takes away c6 from Black's knight and splits the position in two. White then hopes to win back the pawn on e4 and attack quickly. Black has a sound position and can return the pawn if necessary. With good defence the chances are about equal.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -58148,10 +58148,10 @@
         "Exploiting Open Lines"
       ],
       "common_plans": [
-        "White aims to use the open e-file and development advantage to pressure the d5-pawn and attack the black king.",
-        "White often plays for a quick kingside attack, preventing Black from consolidating their position.",
-        "Black's goal is to neutralize White's initiative, complete development, and simplify the position to realize the material advantage in the endgame.",
-        "Black will often try to blockade the d5-pawn and exchange pieces to relieve the pressure."
+        "White: Push d5 to cramp Black and take the c6-square from the knight, then win back e4 with the knights.",
+        "White: Develop with Bb5+ or Bg5 and castle quickly, so that the open lines count before Black is organised.",
+        "Black: Play ...Nf6 to defend e4 and develop, then ...Bd6 and castle.",
+        "Black: Block the d5-pawn with a bishop on d6. Once it's stopped, it's a target rather than a threat."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:43:02.931Z"
@@ -96546,7 +96546,7 @@
     "name": "QGD: Tartakower, 8.Bd3 Bb7 9.O-O Nbd7 10.Qe2",
     "scid": "D58i",
     "analysis_json": {
-      "description": "The Tartakower Variation of the Queen's Gambit Declined is a highly respected and flexible system for both sides, leading to strategically complex middlegames. Black's setup with ...b6 and ...Bb7 aims to fianchetto the light-squared bishop, creating long-term pressure and preparing to challenge White's central control. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn breaks, and fighting for subtle positional advantages.",
+      "description": "The Tartakower is one of Black's most reliable answers to the Queen's Gambit. The bishop on b7 has found a useful diagonal, so the usual problem piece isn't a problem here. White has developed naturally and will bring the rooks to the centre. Black generally looks to trade a pair or two of minor pieces and then push the c-pawn. The resulting pawn structures give both players something clear to play for.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -96587,8 +96587,8 @@
         "Solving the 'Bad' Bishop"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to gain central space. Place rooks on c1 and d1 to control key files and pressure Black's position. Maneuver the queen from e2 to support the center or join a kingside attack.",
-        "Black: Challenge White's center with the ...c5 pawn break, often after exchanging on d4. Use the fianchettoed bishop on b7 to exert long-range pressure. Reroute the b8 knight to f8 or b8 to support the position and prepare for action on either flank."
+        "White: Put the rooks on c1 and d1 and trade pawns on d5. When Black plays ...c5, swap there too, then put pressure on the pawns left on c5 and d5.",
+        "Black: Play ...Ne4 to trade pieces, then ...c5 to claim a share of the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:01:09.000Z"

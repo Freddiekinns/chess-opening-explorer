@@ -10733,7 +10733,7 @@
     "moves": "1. Nc3 d5 2. d3 Nf6 3. g3",
     "name": "Van Geet Opening: Venezolana Variation",
     "analysis_json": {
-      "description": "The Van Geet Opening: Venezolana Variation is a flexible, system-based approach where White adopts a King's Indian Attack setup. By fianchettoing the king's bishop, White aims for long-term positional pressure on the center and often prepares for a future kingside attack. This opening is ideal for strategic players who prefer to understand plans and structures rather than memorizing sharp, theoretical lines, leading to a complex and patient middlegame battle.",
+      "description": "White plays a kind of King's Indian Attack, with a bishop heading for g2 and the d-pawn on d3, but with the knight already on c3. That detail matters. The knight blocks the c-pawn, and Black's d-pawn can chase it. White isn't in trouble, since the position is flexible and will be new to many opponents. Black does get an easy game and a free hand in the centre.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -10777,8 +10777,8 @@
         "Preparing a central pawn break"
       ],
       "common_plans": [
-        "For White: Complete development with Bg2, Nf3, and O-O, followed by pushing e4 to challenge the center and potentially launching a kingside attack with f4 or h4.",
-        "For Black: Solidify the center with moves like ...e5 or ...c5, develop pieces to challenge White's setup, and seek counterplay on the queenside or by neutralizing the g2 bishop."
+        "White: Play Bg2 and Nf3, castle, and then push e4 to challenge Black's pawn on d5.",
+        "Black: Take space with ...e5, or push ...d4 at once to chase the c3-knight and claim the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-14T19:26:32.454Z"
@@ -30855,7 +30855,7 @@
       "ct": "English Opening, Anglo-Dutch Variation"
     },
     "analysis_json": {
-      "description": "The Ferenc Gambit is a sharp and aggressive response to the Anglo-Dutch setup. White immediately challenges Black's control of the e4-square by sacrificing a pawn, aiming to open the center, develop rapidly, and seize a powerful initiative. This opening is perfect for tactical players who enjoy surprising their opponents and thrive in complex, dynamic positions where attacking chances are paramount.",
+      "description": "The Ferenc Gambit goes straight at the square the Dutch is meant to control. White offers the e-pawn, and after Black takes it White usually plays the d-pawn two squares, giving Black the option of taking a second time. If Black does, White's bishop comes to d3 with an open diagonal towards Black's kingside, which is a little loose now that the f-pawn has moved. The gambit is playable, and the chances are roughly even.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -30896,8 +30896,8 @@
         "Punishing an Early f-pawn Push"
       ],
       "common_plans": [
-        "White aims to open the center after ...fxe4, often with d4, and use the lead in development to launch a quick attack against Black's potentially weak kingside.",
-        "Black's plan is to accept the pawn, consolidate the position, neutralize White's initiative, and eventually leverage the material advantage in the middlegame or endgame."
+        "White: After ...fxe4, play d4. If Black takes en passant, recapture with the bishop, which then has a clear view of h7.",
+        "Black: Take on e4 and develop with ...e6 and ...Be7, then castle. Giving the pawn back is fine if it slows White down."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:09:08.531Z"
@@ -84679,7 +84679,7 @@
       "icsbot": "Snail Variation, Benoni "
     },
     "analysis_json": {
-      "description": "The Snail Variation is a highly unusual and provocative sideline against the Benoni setup, characterized by the slow development of the knight to the rim. Black's primary idea is to prepare a queenside expansion with ...b5, challenging White's space advantage from the flank rather than head-on. This opening is perfect for creative and patient players who enjoy taking their opponents into uncharted territory and are comfortable defending a slightly cramped position in exchange for long-term counter-attacking chances.",
+      "description": "The Snail Variation has a fitting name, as the knight takes the slow road around the edge of the board. From a6 it can go to c7, where it supports a push of the b-pawn. Meanwhile White has space and a free choice of set-up. The idea itself is a normal Benoni one, but Black has committed the knight before the more useful moves. White is clearly better and can simply develop.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -84720,10 +84720,10 @@
         "Provocative piece placement"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...b5 pawn break, often rerouting the Na6 to c7. The goal is to open the b-file and challenge White's central pawn on d5.",
-        "White: Solidify the central space advantage with moves like e4 and Nf3. Restrain Black's ...b5 plan and use the extra space to launch a kingside attack.",
-        "Black: After a successful ...b5, exert pressure on the queenside and target any weaknesses created in White's pawn structure.",
-        "White: Maintain piece coordination and prevent Black from generating sufficient counterplay, converting the space advantage into a tangible attack or a better endgame."
+        "Black: Bring the knight to c7, then play ...b5 to gain space and put pressure on White's queenside.",
+        "White: Build the centre with e4 and c4. The c4-pawn makes ...b5 much harder to arrange.",
+        "Black: Develop with ...g6, ...Bg7 and ...d6, so that the bishop on the long diagonal supports the queenside play.",
+        "White: Develop with Nf3 and Be2, castle, and push the e-pawn again to open the centre while Black is still behind."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:37:34.246Z"
@@ -88761,7 +88761,7 @@
     "name": "Old Benoni: Czech, 3.e4 d6 4.Bd3",
     "scid": "A44p",
     "analysis_json": {
-      "description": "The Czech Benoni with 4.Bd3 is a solid and strategic system for White, aiming to secure a lasting space advantage with the central pawn wedge. This setup leads to a closed, maneuvering game where long-term planning and understanding pawn structures are paramount. It's an excellent choice for positional players who prefer to slowly build pressure and restrict their opponent's counterplay, rather than engaging in immediate, sharp tactical complications.",
+      "description": "White has more space and a locked centre, and there is no rush. The c-pawn is still at home, which leaves the c4-square free for a knight, and from there it would press on the pawn at d6. Black's position is cramped but hard to break open. The usual plan for Black is to trade off the dark-squared bishop, which has little scope behind its own pawns. White is comfortably better, though it takes patience to show it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -88802,10 +88802,10 @@
         "Queenside Counterplay (Black)"
       ],
       "common_plans": [
-        "For White, a primary plan is to complete development (Nf3, 0-0, Nc3) and prepare the f2-f4 pawn break to challenge Black's central grip and open lines for an attack.",
-        "For Black, a common strategy is to create a solid fortress with moves like ...Ne7, ...g6, and ...Bg7, preparing to challenge White's center with a timely ...f5 pawn break.",
-        "Black often seeks counterplay on the queenside by preparing ...a6 and ...b5, aiming to undermine White's central control from the flank.",
-        "White can play prophylactically, using the space advantage to restrict Black's pieces and slowly improve the position, often rerouting the Bd3 to c2 to support the center."
+        "White: Play Nd2-c4 to attack the d6-pawn, and support the knight with a4.",
+        "Black: Create a solid fortress with ...Ne7, ...g6 and ...Bg7, preparing to challenge White's centre with a timely ...f5 pawn break.",
+        "Black: Seek counterplay on the queenside with ...a6 and ...b5, aiming to undermine White's central control from the flank.",
+        "White: Develop the g1-knight, castle, and later prepare f4 to open the kingside when Black can't answer it easily."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:10:55.408Z"
@@ -144694,7 +144694,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 Qe8 8.d5 a5",
     "scid": "A87",
     "analysis_json": {
-      "description": "The Leningrad Dutch with 8...a5 is a highly strategic and complex system where both sides fight for control of key squares and pawn breaks. Black's plan is to restrain White's queenside expansion with ...a5, preparing to maneuver a knight to the c5 outpost and ultimately achieve the thematic ...e5 pawn break. This opening leads to a rich, double-edged middlegame that is ideal for sophisticated players who enjoy long-term planning and understanding the nuances of pawn structures.",
+      "description": "Black's a-pawn has a simple purpose, which is to make b4 harder for White so that a knight can sit on c5. The queen on e8 supports the other half of the plan, pushing the e-pawn. White's pawn on d5 has gained space but also left some holes behind it. The square to watch is e6. If Black's e-pawn moves two squares, White can take it in passing and use the open lines in the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -144735,10 +144735,10 @@
         "Prophylaxis against pawn breaks"
       ],
       "common_plans": [
-        "Black's plan is to play ...Na6-c5 to pressure the center, followed by the central pawn break ...e7-e5 to liberate their position.",
-        "White aims to control the center with the d5 pawn, prevent Black's ...e5 break, and often seeks to expand on the queenside with moves like Rb1 and a3, preparing b4.",
-        "Black often uses the a-pawn to create queenside counterplay, sometimes advancing it further to a4 to cramp White's position.",
-        "White frequently repositions pieces to target the potentially weak e6 square and prepares to meet Black's central advance."
+        "Black: Play ...Na6-c5 to pressure the centre, followed by the central break ...e7-e5.",
+        "White: Prepare b4 with a3 and Rb1, so that Black's knight can't stay on c5.",
+        "Black: Use the a-pawn for queenside counterplay, sometimes advancing it further to a4 to cramp White's position.",
+        "White: Put a knight on d4, where it eyes the e6-square, and answer ...e5 by capturing en passant to open the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:19:58.254Z"

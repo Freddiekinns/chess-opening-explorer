@@ -47400,7 +47400,7 @@
     "name": "Caro-Kann: Gurgenidze: 4.h3",
     "scid": "B15e",
     "analysis_json": {
-      "description": "The Gurgenidze System is a modern and highly strategic response to the Caro-Kann, characterized by Black's fianchetto setup. White's 4.h3 is a useful prophylactic move, preventing the annoying ...Ng4 pin and preparing a solid central development. The resulting game is a complex, strategic battle where White's space advantage is pitted against the long-term pressure of Black's fianchettoed bishop, making it ideal for patient, positional players who enjoy maneuvering and subtle planning.",
+      "description": "Black mixes the solid pawns of the Caro-Kann with a bishop on g7 that aims at White's pawn on d4. White's h3 is a small but useful move. It stops Black's other bishop from coming to g4 and attacking the knight that will soon protect that pawn. White has more space and simple development. Black's position is sturdy but slightly passive, and Black needs to challenge the centre at some point to get a full share of the game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47441,8 +47441,8 @@
         "Restricting the Fianchetto Bishop"
       ],
       "common_plans": [
-        "White: Solidify the center with Nf3, Be2/Be3, and O-O, often looking to expand with f4 or on the queenside while neutralizing the Bg7.",
-        "Black: Complete development with ...Nf6 and ...O-O, then challenge White's center with a ...c5 pawn break, aiming to activate the Bg7 and create counterplay against the d4-pawn."
+        "White: Develop with Nf3 and Bd3, castle, and meet an early ...Nf6 with e5 to gain space.",
+        "Black: Trade with ...dxe4, develop with ...Nd7 and ...Ngf6, castle, and then hit the d4-pawn with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:22:44.537Z"
@@ -68164,7 +68164,7 @@
     "name": "Sicilian: Closed, 6.Be3 e5 7.Qd2 Nge7",
     "scid": "B26f",
     "analysis_json": {
-      "description": "The Closed Sicilian with 6...e5 creates a tense, strategic battleground, a stark contrast to the wild tactics of the Open Sicilian. By locking the center, both sides commit to a slower-paced game focused on long-term plans, often involving opposing flank attacks. This opening is perfect for strategic players who enjoy methodically building an attack and appreciate the nuances of pawn structure and piece maneuvering.",
+      "description": "White has lined up the queen and bishop towards h6, a sign that the kingside is where the action will be. Black has fixed the centre with ...e5, and put a knight on e7 so that the f-pawn stays free to move. The one weak spot in Black's set-up is d5, which no black pawn can protect. White tries to combine that square with a slow attack, and Black gains space on the queenside. Neither side needs to hurry.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68205,10 +68205,10 @@
         "Reversed King's Indian Structure"
       ],
       "common_plans": [
-        "White's Plan: Prepare and execute the f2-f4 pawn break to open the f-file for a kingside attack, often involving a battery with Qd2 and Be3 (sometimes leading to Bh6).",
-        "Black's Plan: Solidify the center, prepare queenside expansion with ...a6 and ...b5 to create counterplay, and look for a timely ...f5 break to challenge White's structure.",
-        "White may castle queenside to support a direct pawn storm against the black king.",
-        "Black develops pieces to defend the kingside while probing for weaknesses on the queenside, aiming to exploit White's extended position."
+        "White: Play Nge2, castle, and push f4 to open the f-file for the rook. Bh6 offers to trade off the g7-bishop.",
+        "Black: Put a knight on d4 with ...Nd4 and gain queenside space with ...Rb8 and ...b5.",
+        "White: Settle on the weak square with Nd5, then play c3 to keep Black's knight out of d4.",
+        "Black: Castle and be ready to answer an advance of White's f-pawn with ...f5, so that White's pawns can't roll forward."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:01:04.693Z"
@@ -109792,7 +109792,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Venice Attack is a sharp and provocative line within the Prins Variation, transforming a potentially quiet setup into an immediate tactical battle. By checking with the bishop, White aims to disrupt Black's development and seize the initiative, leading to complex and dynamic positions. This opening is well-suited for aggressive players who enjoy forcing the action and navigating tactical complications from the very beginning.",
+      "description": "Black's last move attacked the knight on d4, and White gives a check with the bishop before moving it. The check makes Black put a piece on d7, and the knight can then jump to f5 instead of retreating. The whole line is a fight over d5. If White controls that square, Black is left with a weak pawn on d6. If Black can play ...d5 in time, the position opens up and Black has no problems at all.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -109833,8 +109833,8 @@
         "King safety as a priority"
       ],
       "common_plans": [
-        "White aims to disrupt Black's coordination with the Bb5 check, often trading the bishop to create weaknesses or gain time. White will then focus on controlling the center and potentially launching a kingside attack, leveraging the f3 pawn.",
-        "Black's primary plan is to solve the problem of the Bb5 check (usually with ...Bd7), complete development, and generate counterplay on the c-file and against the e4 pawn. Black seeks to punish any over-extension by White."
+        "White: After Black blocks the check, use Nf5 to bring the knight towards e3, where it helps to control d5. The f3-pawn keeps e4 safe.",
+        "Black: Block with ...Bd7 or ...Nbd7, and play ...d5 as soon as possible, before White has a firm hold on that square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:28:24.037Z"
@@ -110942,7 +110942,7 @@
     "name": "Sicilian: Open, 2...d6, 5.Nc3 Nc6 6.Be3 Ng4 7.Bb5",
     "scid": "B56r",
     "analysis_json": {
-      "description": "This opening is a highly aggressive and tactical branch of the Classical Sicilian, initiated by Black's provocative 6...Ng4. The line immediately forces a sharp, concrete battle where precise calculation and theoretical knowledge are paramount. It is ideal for combative players who enjoy forcing the action and navigating complex, double-edged positions from the very beginning.",
+      "description": "Black's knight has jumped to g4 to trade itself for White's bishop on e3. White ignores the threat and pins the knight on c6 instead, putting pressure on it at once. After the trade on e3, White recaptures with the f-pawn. That leaves doubled e-pawns, but it also opens the f-file towards f7, the weakest point near Black's king. Black gets the two bishops and a solid structure, and needs a few careful moves to finish development.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -110985,10 +110985,10 @@
         "Provocation"
       ],
       "common_plans": [
-        "White: Resolve the pin on c6 favorably (often with Bxc6), consolidate the center, and punish Black's potential king exposure or misplaced g4-knight.",
-        "Black: Force the exchange of the g4-knight for the e3-bishop to create long-term dark-square weaknesses for White, using the resulting initiative to generate counterplay.",
-        "White: Complete development, often with f3 to support the center and prepare a kingside expansion if the position stabilizes.",
-        "Black: Challenge White's central control with moves like ...e5 after exchanging on e3, aiming to open lines for their pieces."
+        "White: Let Black take on e3, recapture with the f-pawn, and castle so that the rook attacks f7 down the half-open f-file.",
+        "Black: Trade with ...Nxe3 to win White's dark-squared bishop and leave White with doubled e-pawns.",
+        "White: Use Bxc6 at the right moment to give Black doubled c-pawns, and develop quickly before Black's king is safe.",
+        "Black: Break the pin with ...Bd7, then play ...e6 and ...Be7 so that Black can castle, when the rook helps to protect f7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:34:39.188Z"

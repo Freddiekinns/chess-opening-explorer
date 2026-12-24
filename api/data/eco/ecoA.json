@@ -55690,7 +55690,7 @@
       "icsbot": "Romanishin Variation, English "
     },
     "analysis_json": {
-      "description": "The Quiet Line of the English Four Knights leads to a highly strategic and nuanced middlegame. By trading the bishop for the knight on c3, Black creates a structural imbalance, giving White the bishop pair in exchange for a potentially weak doubled pawn structure. The game revolves around White's ability to leverage the two bishops and central control versus Black's efforts to exploit the pawn structure and create pressure on the queenside. This opening is perfect for positional players who enjoy long-term strategic planning and understanding structural subtleties.",
+      "description": "Black gives up a bishop for the knight on c3 without waiting to be asked. White normally takes back with the queen, which keeps the pawns tidy and puts pressure on the e5-pawn right away. White then has two bishops and a sound position. Black has gained time and can take a share of the centre with the d-pawn. The opening is fairly quiet, and the question for later is whether White's bishops find open lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -55732,10 +55732,10 @@
         "Central Pawn Break (d4)"
       ],
       "common_plans": [
-        "White: Play bxc3 followed by d4 to open the center for the bishop pair, using the open b-file for the rook.",
-        "Black: Challenge White's center with ...d5 and target the c4-pawn to exploit the structural weakness.",
-        "White: Slowly build up, restrict Black's pieces, and aim for an endgame where the two bishops become a decisive advantage.",
-        "Black: Keep the position relatively closed to limit the scope of White's bishops and create an outpost on d5."
+        "White: Recapture with Qxc3, keeping the pawns intact and attacking the e5-pawn.",
+        "Black: Protect e5 with ...Qe7, castle, and open the centre with ...d5.",
+        "White: Expand with a3 and b4, then put the bishop on b2 to bear down on e5.",
+        "Black: After trades on d5, use the knight there to gain time against White's queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T10:23:08.170Z"
@@ -69077,7 +69077,7 @@
     "name": "English: Symmetrical, 5.Nf3 a6",
     "scid": "A37b",
     "analysis_json": {
-      "description": "A highly strategic and nuanced variation of the Symmetrical English. Black's 5...a6 is a subtle, multi-purpose waiting move that prepares queenside expansion with ...b5 and prevents White's annoying Nb5 ideas. The game typically unfolds as a slow, maneuvering battle for control of key squares, particularly d5, suiting patient players who excel at long-term planning and understanding subtle positional shifts.",
+      "description": "A little pawn move changes the symmetry in this quiet English. Black wants to play on the queenside by pushing the b-pawn, and also keeps a white knight out of b5. White has to decide whether to stop that plan, race with a similar one, or open the centre while Black spends time on the side. Both bishops on the long diagonals will have more to do once pawns are traded. There's little immediate contact, so the first few plans matter a lot.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -69119,9 +69119,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute the d2-d4 pawn break to open the center and challenge Black's control. Alternatively, play a3 and b4 to clamp down on the queenside and restrict Black's ...b5 plan.",
-        "Black: Prepare and execute the ...b7-b5 pawn break to gain queenside space and challenge White's c4-pawn. Maneuver pieces to control the key d5-square and neutralize White's pressure.",
-        "Both sides often engage in a 'battle of the fianchettos', trying to prove their g-file bishop is superior or trade it off under favorable circumstances."
+        "White: Open the centre with e3 and d4 while Black is busy on the queenside.",
+        "Black: Prepare ...b5 with ...Rb8 to attack the c4-pawn.",
+        "White: Stop the plan with a4, or get in first with a3, Rb1 and b4.",
+        "Black: Develop with ...d6 and ...Nf6 and castle before the centre opens."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T14:13:08.976Z"

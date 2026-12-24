@@ -25018,7 +25018,7 @@
     "name": "Slav: Slav-Reti System",
     "scid": "D11p",
     "analysis_json": {
-      "description": "The Slav-Reti System is a modern and highly strategic setup where White combines the ideas of the Reti Opening (Nf3, g3) with a Queen's Gambit structure. By fianchettoing both bishops, White aims for long-term positional pressure rather than an immediate central confrontation, leading to a complex maneuvering game. This opening is perfect for patient, strategic players who enjoy subtle piece play and accumulating small advantages over the long haul.",
+      "description": "White mixes a Queen's Gambit centre with the slow development of the Réti. Black has reached an ideal Slav set-up: the bishop is outside the pawns on f5, and the h-pawn has made it a safe retreat on h7. The pawns on c6, d5 and e6 are hard to attack. White's bishops will press on the centre from both long diagonals, and the main ambition is to push the e-pawn. Until then the game is quiet and evenly matched.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -25060,8 +25060,10 @@
         "Queenside vs. Kingside Play"
       ],
       "common_plans": [
-        "White: Complete the double fianchetto with Bb2, play Nc3, and prepare the e2-e4 pawn break to challenge Black's central control. Maneuver pieces to build pressure on Black's d5 pawn and queenside.",
-        "Black: Solidify the center with ...Nbd7, ...Be7, and ...O-O. Prepare for a central break with ...c5 or seek counterplay on the queenside with moves like ...a6 and ...b5. The Bf5 often retreats to g6 or h7 to counter White's plans."
+        "White: Develop with Bb2 and Nbd2, then prepare e4 with Re1.",
+        "Black: Complete development with ...Nbd7, ...Be7 and ...O-O, then look for ...c5 to challenge White's d4-pawn.",
+        "White: Put a knight on e5 to gain space and make room for the f-pawn.",
+        "Black: Play ...a5 to put the b3-pawn under pressure with a later ...a4, and drop back with ...Bh7 when needed."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:44:18.331Z"
@@ -56608,7 +56610,7 @@
       "ct": "Semi-Slav Defense, Noteboom Variation"
     },
     "analysis_json": {
-      "description": "The Noteboom Variation is one of the sharpest and most theoretically demanding lines in all of chess, leading to a fascinating strategic imbalance. Black creates a powerful queenside pawn majority at the cost of the bishop pair, aiming to steamroll White on that side of the board. This opening is perfect for fearless, tactical players who thrive on concrete calculation and are willing to embrace double-edged positions right from the start.",
+      "description": "The Noteboom gives both players something to be excited about. Black is about to have two connected passed pawns on the a- and b-files, far from White's king and ready to run. White has two bishops and a strong centre that can roll forward. For the moment White is a pawn down but will win it back on c4. Whoever gets their pawns moving first usually sets the terms of the game, and the endgames often favour Black.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -56651,8 +56653,10 @@
         "Race to Attack"
       ],
       "common_plans": [
-        "White: Use the bishop pair and central space to generate a kingside attack, while restraining Black's queenside pawns.",
-        "Black: Push the a- and b-pawns to create passed pawns and use the semi-open c-file for counterplay."
+        "White: Win the pawn back with bxc4, then retreat the c3-bishop to b2 when ...b4 attacks it.",
+        "Black: Push ...b4 to gain time and create connected passed pawns on the a- and b-files.",
+        "White: Develop with Bd3 and O-O, then advance in the centre with e4.",
+        "Black: Develop with ...Nf6, ...Nbd7 and ...O-O, using the b7-bishop to hold back White's e-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:34:54.452Z"
@@ -95767,7 +95771,7 @@
     "name": "QGD: Lasker Defence, Main Line",
     "scid": "D57",
     "analysis_json": {
-      "description": "The Lasker Defence is a highly respected and solid variation of the Queen's Gambit Declined, aiming to simplify the position and relieve White's early pressure. By forcing an exchange of minor pieces with ...Ne4, Black steers the game towards a strategic middlegame where understanding pawn structures is paramount. This opening is perfect for patient, positional players who excel at long-term planning and exploiting subtle structural weaknesses.",
+      "description": "Lasker's defence is built on trading pieces to ease Black's cramped position. Black has just taken the knight on c3, and White will recapture with the b-pawn. When Black then takes back on d5, two pairs of minor pieces have left the board. White gets an extra centre pawn and a half-open b-file. Black gets freedom for the remaining pieces, especially the bishop on c8. World champions have relied on this defence for over a century, because it gives White so little to attack.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -95808,8 +95812,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Utilize the central pawn majority, often by preparing the e3-e4 pawn break. Control the semi-open c-file and target Black's d5-pawn.",
-        "Black: Exert pressure on White's d4-pawn and potentially weak doubled c-pawns. Prepare a queenside minority attack with ...b5-b4 to create weaknesses. Neutralize White's central space advantage and seek a favorable endgame."
+        "White: Recapture with bxc3, then use the c-pawn to challenge the d5-pawn with a later c4.",
+        "Black: Take back with ...exd5, opening the c8-bishop's diagonal, and support the pawn with ...Rd8.",
+        "White: Develop with Bd3 and O-O, and use the half-open b-file to press on the b7-pawn.",
+        "Black: Develop with ...Nd7 and prepare ...c5, supported by ...b6 if needed, to trade off White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:57:08.118Z"
@@ -116795,7 +116801,7 @@
     "name": "Gruenfeld: Exchange, 7.Ba3",
     "scid": "D85d",
     "analysis_json": {
-      "description": "The 7.Ba3 variation of the Exchange Gruenfeld is a sharp and ambitious attempt by White to seize the initiative and restrict Black's typical counterplay. By placing the bishop on a3, White directly challenges Black's fianchettoed bishop and makes the standard ...c5 pawn break more difficult to achieve, leading to a tense, concrete battle. This opening is perfect for aggressive, well-prepared players who enjoy dynamic positions and fighting for the initiative from the very first moves.",
+      "description": "White puts the bishop on a3 to make Black's favourite break harder. In the Exchange Grünfeld, Black nearly always wants to hit the centre with the c-pawn, and the bishop now watches c5. It also looks through to e7, which can be awkward once Black castles. The downside is that the bishop does nothing to help defend d4, the square Black is attacking. Black can take a little longer to prepare the same break, so the line isn't seen as a serious problem.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -116836,8 +116842,10 @@
         "Battle for the Long Diagonal"
       ],
       "common_plans": [
-        "White: Solidify the pawn center with Nf3 and Be2, prepare a kingside attack, and use the space advantage to restrict Black.",
-        "Black: Undermine White's center with moves like ...b6, ...Bb7, and prepare the ...c5 pawn break, creating counterplay against White's extended position."
+        "White: Develop with Nf3, Be2 and O-O to hold the d4-pawn before the centre opens.",
+        "Black: Prepare ...c5 with ...Nd7, so that the pawn is protected against the a3-bishop.",
+        "Black: Develop with ...b6 and ...Bb7 to put pressure on the e4-pawn as well.",
+        "White: Play Qb3 to aim at the f7-pawn, then bring a rook to the d-file to support the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:48:47.365Z"

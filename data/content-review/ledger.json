@@ -54994,5 +54994,65 @@
     "verdict": "fixed",
     "contentHash": "5f67a8c43e92d884",
     "notes": "The c8-bishop's development before ...e6, a main point of the Caro-Kann, was missing; plans were loose."
+  },
+  "r1bq1rk1/pp2bppp/2np1n2/4p3/4P3/1NN1B3/PPP1BPPP/R2Q1RK1 b - - 5 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1d863bdb2747dee0",
+    "notes": "The ...a5-a4 idea against the b3-knight was missing and one plan was filler for both sides."
+  },
+  "rnbq1rk1/pp3pbp/2pp1np1/4p3/2PPP3/2N1BP2/PP1QN1PP/R3KB1R b KQ - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4a7c24b96e8a2971",
+    "notes": "Plans had no prefixes and mixed both sides; ...exd4 followed by ...d5 is now spelled out."
+  },
+  "rnbqk1nr/pp2bppp/4p3/2pp4/3PP3/3B4/PPPN1PPP/R1BQK1NR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "47312296bbf6fc1f",
+    "notes": "Claimed White gets an isolated queen's pawn as the main structure; after exd5 and dxc5 it is Black who may have one."
+  },
+  "rnbqk2r/1pp1ppbp/p2p1np1/8/2PPP3/2N1BP2/PP4PP/R2QKBNR b KQkq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0408a7ad6f652eac",
+    "notes": "Prefixes were in the wrong form, two plans were generic and ...c6, which prepares ...b5, was missing."
+  },
+  "rn1qk1nr/1b3ppp/4p3/pp6/2pP4/1PB1PN2/5PPP/R2QKB1R w KQkq - 1 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "30467667cc6e4e56",
+    "notes": "The next moves bxc4 and ...b4, which create the passed pawns, weren't mentioned."
+  },
+  "rnb2rk1/ppp1qpp1/4p2p/3P4/3P4/2n1PN2/PP3PPP/R2QKB1R w KQ - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "04bbb90fa78e53bd",
+    "notes": "Didn't mention that White must recapture on c3; Black's minority attack plan was doubtful with White's b-pawn gone from the b-file."
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/4p3/2P5/2b1PN2/PPQP1PPP/R1B1KB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b3819512263dfe04",
+    "notes": "Assumed bxc3 and doubled pawns; the usual recapture is Qxc3, which attacks e5 and keeps the pawns intact."
+  },
+  "rnbqk2r/ppp1ppbp/6p1/8/3PP3/B1P5/P4PPP/R2QKBNR b KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4aa07b00ad0772a2",
+    "notes": "White's plan to 'prepare a kingside attack' was vague, and the bishop's effect on c5 and e7 wasn't explained."
+  },
+  "r1bqk1nr/1p1pppbp/p1n3p1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ee86089d981401ca",
+    "notes": "The filler plan for both sides was replaced; White's a4 reply and the b4 push are now separate, concrete plans."
+  },
+  "rn1qkb1r/pp3pp1/2p1pn1p/3p1b2/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 b kq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "cbff02aa817331a3",
+    "notes": "The plans were loosely worded; the ...a5 idea against b3 and the reason for ...h6 were missing."
   }
 }

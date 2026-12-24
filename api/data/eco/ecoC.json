@@ -107212,7 +107212,7 @@
       "icsbot": "Brentano Defense, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Brentano Gambit is a rare and highly aggressive response to the Ruy Lopez, immediately challenging White's plans with a flank pawn thrust. This opening creates a sharp, double-edged, and tactical battle where Black sacrifices structural soundness for immediate initiative and attacking chances on the kingside. It is best suited for audacious, creative players who thrive in chaotic positions and are not afraid to take significant risks to seize control of the game.",
+      "description": "In the Brentano Gambit, Black meets the Ruy Lopez with a wild lunge of the g-pawn. The hope is to kick the knight on f3 with ...g4 and then win the pawn on e4 or start an attack. The trouble is that it does nothing for Black's development and leaves the kingside full of holes. White should hit back in the centre right away. Black is clearly worse, so this is a gamble for blitz more than a serious defence.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -107254,10 +107254,10 @@
         "Dynamic Imbalance"
       ],
       "common_plans": [
-        "Black aims to continue the kingside expansion with ...h6 and ...g4, often castling queenside to launch a pawn storm.",
-        "White seeks to open the center with d4 to punish Black's flank play and exploit the weakened dark squares around the Black king.",
-        "Black develops pieces to support the attack, often targeting the e4 pawn and creating threats along the g-file.",
-        "White may accept the gambit with Bxc6 followed by d4, aiming to consolidate and exploit Black's structural weaknesses in the long run."
+        "Black: Push ...g4 to chase the f3-knight, and if White reacts slowly, take over the centre.",
+        "White: Open the centre at once with d4. Black has spent a move on the g-pawn and isn't ready for it.",
+        "Black: Develop with ...Bg7 and ...Nge7 and try to get castled. Until then the open centre is a real danger.",
+        "White: If Black meets your central push with ...g4, play Nxe5. After the knights come off and the d-pawn recaptures, White is a pawn up with the better centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:21:50.801Z"
@@ -117496,7 +117496,7 @@
     "name": "Spanish: Open Berlin, 5.d4 Nd6 Queenswap, 9.Nc3 Ke8 10.Rd1",
     "scid": "C67v",
     "analysis_json": {
-      "description": "This variation of the Open Berlin leads to a complex, queenless middlegame right out of the opening. White enjoys a space advantage and a superior pawn structure, while Black's position is incredibly solid, with the king on e8 acting as a useful defensive piece. The game is a deep, strategic battle of attrition, ideal for patient, technical players who excel in understanding subtle positional nuances and long-term plans.",
+      "description": "The Berlin endgame earned its nickname, the Berlin Wall, when Kramnik used it to beat Kasparov for the world title in 2000. Queens have gone and Black can't castle, but it's hard for White to exploit that. White has more pawns on the kingside and hopes to make a passed pawn there one day. Black has doubled c-pawns, the bishop pair and no real weaknesses. The king on e8 is quite comfortable. Both sides move their pieces around patiently, waiting for the right exchange.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -117538,10 +117538,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Expand on the kingside with h3 and g4, control the d-file, and maneuver the knight (e.g., Nc3-e2-g3) to create pressure.",
-        "Black: Solidify with ...h6, develop the light-squared bishop (often to e6), challenge the center with ...c5, and aim to trade pieces to simplify into a favorable endgame.",
-        "White: Restrain Black's pieces and slowly improve the position, aiming to exploit Black's slightly worse pawn structure in the long run.",
-        "Black: Use the king as an active piece to support the center and prepare for the endgame, while neutralizing White's initiative."
+        "White: Expand on the kingside with h3 and g4, control the d-file, and manoeuvre the knight (e.g., Nc3-e2-g3) to create pressure.",
+        "Black: Solidify with ...h6, develop the light-squared bishop (often to e6), challenge the centre with ...c5, and aim to trade pieces to simplify into a favourable endgame.",
+        "White: Aim to advance the e- and f-pawns together in the long run, using the kingside majority to make a passed pawn. Trading pieces brings that closer.",
+        "Black: Hold up the kingside pawns by playing ...h5 against g4 or putting a bishop on e6 to block the e5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:12:33.311Z"
@@ -133638,7 +133638,7 @@
     "name": "Spanish: Closed, Centre Attack, 7.Re1",
     "scid": "C84l",
     "analysis_json": {
-      "description": "The Centre Attack (6.d4) is a dynamic and ambitious approach against the solid Closed Ruy Lopez, aiming to seize the initiative by immediately challenging Black's central setup. White's follow-up 7.Re1 is a subtle and powerful move, preparing to exploit the open e-file and create long-term pressure rather than seeking immediate recapture. This opening leads to a strategically rich and tense middlegame, ideal for players who enjoy combining positional understanding with a sharp fight for the initiative.",
+      "description": "White breaks in the centre earlier than usual for a Closed Ruy Lopez and lets Black keep the pawn on d4 for a moment. The rook on e1 supports e5, which would push the knight on f6 away. Black is in good shape, though, with sensible development and nearly ready to castle. There's a well-known trap to know about: if White takes back on d4 carelessly after ...b5, the bishop on b3 can be caught by Black's queenside pawns.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -133679,10 +133679,10 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White: Push e5 to challenge the f6-knight and gain space, followed by developing pressure on the kingside or in the center.",
-        "White: Recapture on d4 with the knight or pawn at an opportune moment, aiming for a slight but lasting advantage.",
-        "Black: Solidify the position with ...b5, followed by a ...d5 pawn break to resolve the central tension and challenge White's control.",
-        "Black: Complete development, neutralize White's e-file pressure, and seek counterplay on the queenside or against White's center."
+        "White: After ...O-O, push e5 to chase the f6-knight, then take back the pawn on d4.",
+        "White: After ...b5, retreat with Bb3 and offer a pawn with c3 to develop quickly, rather than rushing to recapture on d4.",
+        "Black: Chase the bishop with ...b5, then play ...d6 to hold back White's e-pawn and open the c8-bishop's diagonal.",
+        "Black: Castle, and if White plays e5, step back with ...Ne8 and challenge the centre with a d-pawn push."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:37:01.803Z"

@@ -20407,7 +20407,7 @@
       "chronos": "French: MacCutcheon, Lasker variation, 8...g6"
     },
     "analysis_json": {
-      "description": "The Lasker Variation of the MacCutcheon is a sharp and theoretically dense line where Black immediately challenges White's central control. By playing ...g6, Black accepts permanent light-square weaknesses around the king in exchange for keeping the powerful Ne4 knight and preparing to dismantle White's center with ...c5. This opening leads to a complex, double-edged struggle, ideal for tactical players who are comfortable navigating imbalanced positions and are not afraid to defend against direct attacks while creating their own counterplay.",
+      "description": "In the MacCutcheon Black refuses to be pushed around and counterattacks from move four. Black has traded a bishop for White's knight on c3, and the knight from f6 has jumped to e4. White's queen came to g4 to attack the pawn on g7, and Lasker's 8...g6 steps the pawn out of danger. The king keeps its options, but the dark squares around it are weak, and Black no longer has a dark-squared bishop to cover them. White will go for the kingside, while Black aims for the centre with ...c5. Neither side gets an easy game.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -20449,9 +20449,9 @@
       ],
       "common_plans": [
         "White: Launch a kingside attack, often with h4-h5, to exploit the weaknesses created by ...g6.",
-        "Black: Undermine White's center with the ...c5 pawn break, creating counterplay against the d4-pawn and on the queenside.",
-        "White: Utilize the long-term advantage of the bishop pair and central space to restrict Black's forces.",
-        "Black: Use the strong Ne4 knight as a key piece for both attack and defense, often aiming to trade it for a key white piece."
+        "Black: Undermine White's centre with the ...c5 pawn break, creating counterplay against the d4-pawn and on the queenside.",
+        "White: Challenge the e4-knight with Bd3, and don't worry about ...Nxd2 Kxd2, since the closed centre keeps the king fairly safe.",
+        "Black: Take with ...Nxd2 at the right moment, which forces the king to recapture and removes the bishop that eyes the h6-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:46:02.244Z"
@@ -102499,7 +102499,7 @@
     "name": "Two Knights: Classical, Moller, 10.Bd2",
     "scid": "C56l",
     "analysis_json": {
-      "description": "The Moller Attack is a sharp and highly theoretical line in the Two Knights Defense where White sacrifices a pawn for a powerful initiative and a lasting attack. The resulting positions are incredibly dynamic and double-edged, demanding precise calculation from both sides. This opening is perfect for aggressive, tactical players who enjoy seizing the initiative early and are comfortable navigating complex, unbalanced positions.",
+      "description": "White has given up a pawn in this line of the Two Knights to open the e-file while Black's king is still in the middle. With 10.Bd2 White develops another piece and attacks the queen on a5 at the same time. Black can't afford to be careless, but the position is less frightening than it looks. The bishop on e6 shields the king, and Black is only one or two moves from castling long. If Black gets that far with everything protected, the extra pawn on d4 becomes a useful asset.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -102542,10 +102542,10 @@
         "Exploiting the Pin"
       ],
       "common_plans": [
-        "White aims to use the open e-file and superior development to attack the black king, often by targeting the Be6 and preventing Black from consolidating.",
-        "Black's primary goal is to neutralize White's initiative, often by exchanging pieces, completing development (frequently by castling queenside), and aiming to convert the extra pawn in an endgame.",
-        "White often continues development with moves like Bg5 (pinning the knight) or Ng3, preparing to transfer pieces towards the kingside for a decisive attack.",
-        "Black seeks counterplay by challenging White's central control and sometimes launching an attack against the white king, which can become exposed during the assault."
+        "White: Use the attack on the a5-queen to gain time, and keep the e1-rook on the open e-file against the uncastled king.",
+        "Black: Answer with ...Bb4, which shields the queen and offers to trade bishops.",
+        "White: Play Neg5 to attack the e6-bishop, the piece that shields Black's king on the e-file.",
+        "Black: Once the queen is safe, castle long so that the d8-rook supports the extra pawn on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:59:46.607Z"
@@ -124673,7 +124673,7 @@
     "name": "Spanish: Centre Attack, 5...Nxe4",
     "scid": "C77m",
     "analysis_json": {
-      "description": "The Centre Attack with 5...Nxe4 is a sharp and highly tactical response to the Ruy Lopez, immediately creating an unbalanced and dynamic struggle. Black accepts the challenge to the center, leading to open lines and forcing both sides to calculate precisely from the early stages. This opening is perfect for players who enjoy complex, double-edged positions and are not afraid to engage in immediate tactical combat to fight for the initiative.",
+      "description": "White breaks open the centre early in this Ruy Lopez, and Black answers in the boldest way by taking on e4. For a moment Black is a pawn up, but the knight on e4 and the pawn on e5 are both targets. White will usually castle and then attack the knight along the e-file. If Black replies with ...b5 and ...d5, the game turns into the well-known Open Spanish. Greed is more dangerous: grabbing a second pawn can leave Black's king stuck in the middle. A little knowledge goes a long way for both players.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -124716,10 +124716,10 @@
         "King Safety in Open Positions"
       ],
       "common_plans": [
-        "White: Recapture the e4 pawn under favorable circumstances, often with moves like 6. O-O or 6. Qe2, to exploit the pin on the c6-knight and create threats along the open e-file.",
-        "Black: Consolidate the position, complete development quickly with ...Be7 and ...O-O, and use the active knight on e4 to create counter-threats and disrupt White's coordination.",
-        "White: Develop rapidly, castle, and use the open d-file to pressure Black's position, often preparing Re1 to intensify the attack on the e4 knight.",
-        "Black: Neutralize White's initiative by returning the pawn at the right moment to achieve a balanced middlegame, often aiming for a timely ...d5 pawn break."
+        "White: Castle with O-O and then play Re1 to attack the e4-knight, or attack it at once with Qe2.",
+        "Black: Answer castling with ...b5 and ...d5, which supports the e4-knight and leads to the Open Spanish.",
+        "White: If Black grabs a second pawn with ...exd4, play Re1 to pin the e4-knight to the king.",
+        "Black: Develop with ...Be7 and castle early, and be willing to give a pawn back to get the king safe."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:47:56.081Z"

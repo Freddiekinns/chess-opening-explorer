@@ -48278,7 +48278,7 @@
       "icsbot": "Furman Variation, QGA "
     },
     "analysis_json": {
-      "description": "The Furman Variation is a solid and simplifying approach for White in the Queen's Gambit Accepted. By exchanging on c5, White clarifies the central tension early, leading to a symmetrical and often quiet middlegame. This line is perfect for strategic players who enjoy maneuvering in open positions and are confident in their ability to convert a small, persistent advantage in the endgame.",
+      "description": "The Furman Variation takes most of the tension out of the Queen's Gambit Accepted. White trades the d-pawn for Black's c-pawn, and the two sides are left with matching pawns and open c- and d-files. White can swap queens at once, which costs Black the right to castle, though the king is quite safe in the middle with so few attackers about. White hopes to carry a small lead into the endgame, but Black should hold with sensible development.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -48317,8 +48317,8 @@
         "Piece Activity"
       ],
       "common_plans": [
-        "White: Control the c-file, pressure Black's queenside, trade pieces to reach a slightly better endgame, and utilize the bishop pair if possible.",
-        "Black: Neutralize White's pressure on the c-file, complete development smoothly, challenge for the d-file, and seek full equality through timely exchanges."
+        "White: Trade queens with 8.Qxd8+ Kxd8, then develop with b3, Bb2 and Nbd2 and bring the rooks to the c- and d-files.",
+        "Black: After the queen trade, put the king on e7, play ...b6, ...Bb7 and ...Nbd7, and contest the open files with the rooks."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:50:57.486Z"
@@ -88000,7 +88000,7 @@
     "name": "Semi-Slav: Meran, 8...a6 9.O-O Bb7 10.e4",
     "scid": "D48f",
     "analysis_json": {
-      "description": "This variation of the Meran Semi-Slav is a sharp and theoretically critical battleground where both sides fight for the initiative. White's ambitious 10.e4 directly challenges Black's setup, aiming to seize central space and launch an attack, often with the e4-e5 pawn break. This opening leads to complex, double-edged positions and is ideal for well-prepared, dynamic players who thrive on tactical calculation and understanding competing strategic plans.",
+      "description": "The Meran is one of the richest lines of the Semi-Slav, and 10.e4 brings it to the boil. White takes the centre before Black has castled. Black has gained space with ...b5 and put a bishop on b7, but that bishop is shut in by the pawn on c6. This explains Black's main idea, which is to push the pawn to c5 and open the long diagonal towards e4. White then has to choose between advancing in the centre and letting it dissolve. It's a line where both players benefit from knowing the theory.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -88041,8 +88041,8 @@
         "Prophylaxis against Counterplay"
       ],
       "common_plans": [
-        "White: Prepare and execute the e4-e5 pawn push to open the center and attack the king. Develop with Qe2 and Re1 to support the central advance. Restrain Black's queenside counterplay.",
-        "Black: Challenge White's center with the ...c5 pawn break. Utilize the powerful Bb7 to pressure the e4 pawn and the long diagonal. Create queenside counterplay using the b5 and a6 pawns."
+        "White: After 10...c5, open the game with 11.d5 or gain space with 11.e5, which drives the knight from f6 while Black's king is in the centre.",
+        "Black: Play ...c5 to open the b7-bishop's diagonal, and use ...b4 to chase away the c3-knight that protects e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:16:47.230Z"
@@ -105160,7 +105160,7 @@
       "chronos": "QGD: Orthodox defence, Bd3 line"
     },
     "analysis_json": {
-      "description": "The Orthodox Defense with the ...Nd5 maneuver is a cornerstone of classical chess, representing one of Black's most solid and reliable systems against the Queen's Gambit. By exchanging a pair of minor pieces, Black eases the typical pressure and aims for a balanced, strategic middlegame. This line is perfect for players who appreciate deep positional understanding, subtle piece maneuvering, and the art of accumulating small advantages in a low-risk setting.",
+      "description": "This is Capablanca's way of handling the Orthodox Defence. Black's position is solid but a little cramped, so the knight move to d5 offers trades that give the other pieces more room. One pair of bishops has already gone, and the knights on c3 and d5 often go next. Black's remaining headache is the bishop on c8, which is stuck behind its own pawns. Black tries to free it by pushing the e-pawn to e5. White has more space and a little pressure, but Black is hard to crack.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -105201,10 +105201,10 @@
         "Control of the c-file"
       ],
       "common_plans": [
-        "White: Exert pressure on the c-file, prepare the e3-e4 pawn break to gain central space, and potentially launch a kingside attack starting with Ne5.",
-        "Black: Execute the minority attack with ...a6 and ...b5-b4 to weaken White's queenside pawn structure and create a target on c4.",
-        "Black: Solidify the position and prepare the ...c5 pawn break to challenge White's center and liberate the c8-bishop.",
-        "Both sides: Maneuver pieces to control key squares (especially e4 and c5) and seek favorable endgame transitions after further simplification."
+        "White: Castle, recapture with the rook after ...Nxc3, and use the extra space with e4 or pressure on the c-file.",
+        "Black: Trade knights with ...Nxc3 and follow with ...e5, which challenges d4 and lets the c8-bishop out once the d7-knight moves.",
+        "Black: If ...e5 isn't possible, prepare ...c5 with ...b6 and ...Bb7, so the bishop gets the long diagonal.",
+        "White: Avoid trading everything, because Black's cramped position gets easier to play with each exchange."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:47:23.702Z"
@@ -128409,7 +128409,7 @@
     "name": "Gruenfeld: Russian, 5...c6 6.cxd5 cxd5",
     "scid": "D96",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld steers the game away from the typical sharp, tactical lines into a more positional and strategic contest. By solidifying the center with ...c6 and the subsequent exchange, Black creates a robust, symmetrical pawn structure reminiscent of the Slav or Caro-Kann. The game revolves around maneuvering, control of key central squares, and exploiting the long-term potential of Black's fianchettoed bishop versus White's space advantage, making it ideal for players who prefer strategic depth over wild complications.",
+      "description": "Black has met the Russian System in a quieter way than usual. By supporting the d5-pawn with ...c6 and then trading pawns there, Black gets a structure like the Exchange Slav, with a bishop on g7 added. The pawns are balanced and the c-file is open, so nobody has an easy target. White's queen on b3 is the main source of pressure, as it attacks both d5 and b7. That ties the bishop on c8 to the defence of b7. White has a small pull, and patience usually counts for more than memory.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -128450,10 +128450,10 @@
         "Pressure on the d-file"
       ],
       "common_plans": [
-        "White: Play Bf4 to control e5 and pressure d5, followed by developing with e3, Be2, and O-O, often preparing the e4 pawn break.",
-        "Black: Solidify the center with ...e6, develop with ...Nc6, and use the g7-bishop to create long-term pressure, often challenging for the e4-square.",
-        "White: Use the queen on b3 to pressure b7 and d5, potentially rerouting it later in the middlegame.",
-        "Black: Seek counterplay by challenging White's central control or by preparing a minority attack on the queenside with ...a6 and ...b5."
+        "White: Develop with Bf4, e3, Be2 and O-O, then bring a rook to c1 to use the open c-file.",
+        "Black: Castle, support d5 with ...e6 and play ...Nc6, looking for a chance to put a knight on e4.",
+        "White: Keep the queen on b3 while it attacks b7, because the c8-bishop then can't leave easily.",
+        "Black: Expand with ...a6 and ...b5, and use ...Nc6 followed by a jump to the a-file to hit the queen on b3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:49:07.408Z"
@@ -131280,7 +131280,7 @@
     "eco": "D00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Queen's Bongcloud is a humorous and highly provocative opening, considered objectively poor by all theoretical standards. By moving the king to d2, White immediately violates core opening principles, obstructing the queen and c1-bishop while losing a tempo and compromising king safety. This opening is not played with strategic intent but rather as a psychological weapon to confuse, disrespect, or lure an opponent into an unfamiliar and chaotic game, suiting players who enjoy absurdity and mind games above all else.",
+      "description": "The Queen's Bongcloud is a joke opening, a cousin of the better-known 1.e4 e5 2.Ke2. White moves the king to d2 on the second turn, giving up castling and blocking both the queen and the bishop on c1. It's played for laughs, or to show off against a weaker opponent. Black is already a little better without doing anything special. Even so, White's position isn't lost, because Black has no quick way to reach the king, and careless attacks can backfire.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -131319,10 +131319,10 @@
         "Damage Control"
       ],
       "common_plans": [
-        "For White: Attempt to complete development and consolidate the position, often by moving the king again to c1 or e1 to free the other pieces. The primary goal is to survive the opening and hope to outplay the opponent in a chaotic middlegame.",
-        "For Black: Seize the initiative immediately by challenging the center with ...e5 or ...c5. Develop pieces rapidly, open lines, and target the exposed white king to punish White's provocative play.",
-        "For White: Create maximum chaos and unconventional problems, preventing Black from achieving a smooth and standard punishment of the opening.",
-        "For Black: Maintain a clear head, avoid overextending, and systematically exploit the fundamental weaknesses in White's position for a decisive advantage."
+        "White: Play e3, then step the king back to e1 to free the queen and the c1-bishop, and develop as if a couple of moves had been lost.",
+        "Black: Challenge the centre early with ...c5 or ...e5, because open lines are what make the king on d2 a problem.",
+        "White: Keep the centre closed and trade queens if possible, since the king is far less exposed without them.",
+        "Black: Develop quickly with ...Nf6, ...Nc6 and ...Bg4, castle, and only then look for ways to attack the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:04:26.630Z"

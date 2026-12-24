@@ -59860,7 +59860,7 @@
       "ct": "Sicilian Defense, Alapin Variation"
     },
     "analysis_json": {
-      "description": "The Milner-Barry Attack is a sharp and aggressive line within the Alapin Sicilian, leading to a dynamic and double-edged struggle. White often sacrifices the central d-pawn to accelerate development and launch a swift attack against Black's uncastled king. This opening is perfect for tactical players who thrive on the initiative and enjoy complex, sacrificial attacking chess where precise calculation is paramount.",
+      "description": "This branch of the Alapin turns a normally steady opening into a gambit. Black's pawn on e5 and bishop on b4 both add pressure to White's centre, and 8.Be2 simply lets Black take on d4. White's point is speed. After castling, the knight on c3 is no longer pinned to the king, so it attacks Black's queen on d5. White often wins the pawn back while Black is still catching up. With accurate play Black should be fine, but the king is still in the middle and mistakes are quickly punished.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -59903,8 +59903,8 @@
         "Exploiting Pins"
       ],
       "common_plans": [
-        "White: Sacrifice the d4-pawn to open lines, complete development with 0-0, and use the open e-file and active pieces (Nf3-g5, Be2-f3) to attack the Black king.",
-        "Black: Accept the pawn, carefully navigate White's initiative, neutralize threats, and aim to consolidate the material advantage. Exploit the pin on the c3-knight and seek counterplay against White's center."
+        "White: Answer 8...exd4 with 9.O-O, which unpins the c3-knight so that it attacks the queen on d5, then win the d4-pawn back with Nb5.",
+        "Black: After 8...exd4 9.O-O, deal with the attack on the queen first, by dropping it back to d8 or trading the b4-bishop for the c3-knight. Then play ...Nge7 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:43:45.305Z"
@@ -146378,7 +146378,7 @@
     "name": "Sicilian: Najdorf, 6...e6 7.Qf3 Be7 8.O-O-O Nbd7",
     "scid": "B95m",
     "analysis_json": {
-      "description": "This variation of the Najdorf leads to a tense and complex struggle, blending deep strategic ideas with sharp tactical possibilities. By adopting a Scheveningen-style pawn structure with ...e6, Black aims for a solid yet flexible setup, preparing to counter-attack on the queenside or in the center. White's aggressive development with Qf3 and O-O-O signals a direct assault on the Black king, making this opening ideal for versatile players who thrive in double-edged positions and can balance attack with defense.",
+      "description": "White has castled queenside in the Najdorf and Black's king is still in the middle, so both sides know a fight is coming. White has left the f-pawn at home for now, saving a move for a quick g4, which the queen on f3 supports. Black's last move brings a knight to d7, where it backs up the other knight on f6 and can later jump to e5 or c5. Black will usually answer on the queenside, pushing pawns towards the white king. One slow move can matter a great deal for either player.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -146416,10 +146416,10 @@
         "Fight for the d5 Square"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with g4-g5 and h4-h5, aiming to open files against the Black king. The queen often repositions to g3 to aid the attack.",
+        "White: Push g4, then clear the way for g5 by trading on f6 or moving the bishop back, so the pawns can advance on the kingside.",
         "Black: Execute a queenside counter-attack, typically starting with ...Qc7 and the ...b5-b4 pawn push to undermine White's castled position.",
-        "Black: Prepare and execute the central pawn break ...d5 to challenge White's central control and relieve pressure.",
-        "Both sides: Maneuver pieces to support their respective attacks while employing prophylactic moves to counter the opponent's threats."
+        "Black: Bring the d7-knight to e5, where it attacks the queen on f3, or to c5, where it presses on the e4-pawn.",
+        "Black: Look for the ...d5 break when White is busy on the kingside, since an open centre slows the attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:34:25.316Z"

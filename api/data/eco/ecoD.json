@@ -1209,7 +1209,7 @@
       "icsbot": "Schuttler Defense, BDG "
     },
     "analysis_json": {
-      "description": "The Schlutter Defense is a solid and reliable way to meet the Blackmar-Diemer Gambit. By playing 5...Nbd7, Black prioritizes safe development and prepares to challenge White's central ambitions, aiming to consolidate the extra pawn and neutralize White's initiative. This opening leads to a tense strategic battle where Black's material advantage is pitted against White's lead in development and attacking potential, suiting players who are comfortable defending accurately and converting an advantage in the long term.",
+      "description": "Black meets the Blackmar-Diemer in a sensible way, developing a knight and keeping the extra pawn. The knight on d7 supports its partner on f6, although it does block the bishop on c8 for a while. White has the usual rewards for the gambit, a half-open f-file and quick development, and has to use them soon. If Black gets castled without trouble, the extra pawn starts to count. Black is slightly better with careful play.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -1251,10 +1251,10 @@
         "Exploiting the Open f-file"
       ],
       "common_plans": [
-        "White: Develop rapidly with Bc4 and O-O, using the open f-file for a rook attack. Sacrifice more material if necessary to open lines to the Black king, often targeting the f7-square.",
-        "Black: Complete development with ...e6, ...Be7, and ...O-O. Challenge White's center with a timely ...c5 or ...e5, aiming to neutralize White's attack and trade down to a favorable endgame.",
-        "Black: Reroute the b8-knight to support the center, sometimes via f8 to g6, to bolster the kingside defense and control key squares.",
-        "White: Prevent Black from consolidating by maintaining pressure and creating constant tactical threats, avoiding the simplification that favors Black."
+        "White: Develop with Bc4 and castle, so that the bishop and the f1-rook both work against f7.",
+        "Black: Complete development with ...e6, ...Be7 and ...O-O, then challenge the centre with ...c5.",
+        "Black: Use ...Nb6 to hit a bishop on c4. The knight also gets a view of d5 and unblocks the c8-bishop.",
+        "White: If Black castles short, bring the queen to h4 by way of e1 and put the bishop on d3 to aim at h7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:04:25.776Z"
@@ -1701,7 +1701,7 @@
     "moves": "1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 a6",
     "name": "Blackmar-Diemer Gambit Declined: Gedult Defense",
     "analysis_json": {
-      "description": "The Gedult Defense is a rare and quiet method of declining the main lines of the Blackmar-Diemer Gambit. By playing the waiting move 4...a6, Black sidesteps immediate tactical complications, preparing queenside expansion with ...b5 while allowing White to achieve their typical attacking setup with fxe4. This opening leads to a strategic battle where White's central control and initiative are pitted against Black's solid, if slightly passive, structure and long-term counter-chances.",
+      "description": "Black doesn't take the second pawn and makes a small waiting move instead. White can simply recapture on e4, when the material is level and White has the pawn centre the gambit player wanted all along. The a-pawn move is useful only if Black follows it with the b-pawn. A better idea is to hit the centre immediately with the e-pawn, before White has developed. If Black delays, White gets a pleasant game.",
       "style_tags": [
         "Declined Gambit",
         "Unorthodox",
@@ -1741,10 +1741,10 @@
         "Initiative"
       ],
       "common_plans": [
-        "White: Recapture with fxe4, develop pieces rapidly (Nf3, Bc4, 0-0), and use the open f-file to build a kingside attack.",
-        "Black: Solidify the position with moves like ...e6 and ...Be7, execute the ...b5 pawn break to challenge White's center and create queenside counterplay.",
-        "White: Play a4 to prevent or hinder Black's ...b5 plan.",
-        "Black: Aim to trade pieces to neutralize White's attacking potential and steer the game towards a more favorable endgame."
+        "White: Take on e4, then develop with Nf3 and Bc4 and castle, with the f-file already half open.",
+        "Black: After fxe4, strike back with ...e5 at once. If White takes it, the queens come off and the attack is over.",
+        "White: Play a4 if Black prepares ...b5, which leaves the move ...a6 without a purpose.",
+        "Black: The quieter set-up is ...e6 followed by a quick ...c5, hitting the d4-pawn before White has finished developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:06:55.544Z"
@@ -95178,7 +95178,7 @@
     "name": "QGD: Lasker Defence, 9.Rc1",
     "scid": "D56",
     "analysis_json": {
-      "description": "The Lasker Defence is a classical and highly respected system against the Queen's Gambit Declined, aiming to simplify the position and ease Black's defensive task by exchanging two pairs of minor pieces early on. White's 9.Rc1 is a flexible and powerful developing move, preparing to control the c-file and maintaining pressure without committing to a specific plan. The resulting middlegames are typically strategic, revolving around control of the center and the c-file, making it ideal for players who appreciate subtle maneuvering and long-term planning over sharp, tactical complications.",
+      "description": "Lasker's idea is simple. Black is a little cramped, so Black trades pieces. One pair of bishops has gone, and the knight on e4 offers another trade on c3. White's rook on c1 is ready to recapture there and keep the pawns tidy. White has a small lead in development and more space, while Black has very few problems left to solve. The defence has a long record at world championship level because it holds up.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -95218,8 +95218,8 @@
         "Central pawn tension (d4 vs d5)"
       ],
       "common_plans": [
-        "White: Seize control of the c-file, often by exchanging on d5 (cxd5 exd5) and then pressuring the d5-pawn. A long-term plan involves a queenside minority attack with a3 and b4.",
-        "Black: Neutralize White's pressure by playing ...c6, challenging for the c-file with ...Rc8, and aiming for the ...c5 pawn break to equalize. Black seeks a solid, defensible position, often transitioning into a slightly better endgame."
+        "White: Recapture on c3 with the rook, develop with Bd3 and castle, and press along the c-file.",
+        "Black: Trade on c3, support d5 with ...c6, then play ...dxc4 and ...Nd7 to prepare the freeing move ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:54:09.152Z"
@@ -127630,7 +127630,7 @@
     "name": "Gruenfeld: 5.e3 O-O 6.Qb3 c6 7.Bd2",
     "scid": "D95d",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Exchange leads to a more strategic and positional battle than the sharp main lines. By playing 5.e3 and Black responding with 6...c6, the game takes on a character similar to a Semi-Slav Defense, focusing on a solid central pawn structure. The ensuing struggle revolves around subtle maneuvering, control of key squares like d4 and e5, and the timing of pawn breaks, making it ideal for patient players who excel in complex strategic positions.",
+      "description": "This looks more like a Slav than a Grünfeld. Black has supported d5 with the c-pawn instead of inviting White to take the centre. The bishop on g7 is quiet for now, with its own knight on f6 in the way and a solid white pawn on d4 beyond it. White's queen on b3 eyes the pawn on b7 and backs up the c4-pawn, which is attacking d5. Black's position is sturdy, but the bishop on c8 still needs a good square. The game develops slowly and is close to level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -127671,10 +127671,10 @@
         "The role of Black's fianchettoed bishop"
       ],
       "common_plans": [
-        "White aims to complete development, control the center, and often prepares the c4-c5 pawn push to undermine Black's d5-pawn.",
-        "Black seeks to solidify their position with moves like ...Nbd7 and ...a6, preparing either the liberating ...e7-e5 pawn break or queenside expansion with ...b5.",
-        "White may reroute the f3-knight to e1 and then to d3 or f3 to support the center and prepare for action on either flank.",
-        "Black often tries to create counterplay against White's d4-pawn and may reroute the g7-bishop if the long diagonal is blocked."
+        "White: Play Be2 and castle first, then put the f3-knight on e5 and support it with f4. That makes it hard for Black to free the position with a pawn on e5.",
+        "Black: Defend d5 with ...e6, then develop with ...b6 and ...Bb7.",
+        "White: Trade on d5 when it opens the c-file for a rook, and bring a rook to c1.",
+        "Black: Look for ...dxc4 followed by ...b5, which gains time on the c4-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:45:10.795Z"
@@ -129655,7 +129655,7 @@
     "name": "Gruenfeld: Russian, Szabo, 8.Be2",
     "scid": "D97c",
     "analysis_json": {
-      "description": "A modern and highly theoretical line in the Gruenfeld Defense where White establishes a powerful pawn center. Black, with the subtle 7...c6, prepares to undermine this center with dynamic piece play and queenside expansion, often involving ...b5. The resulting positions are strategically complex and double-edged, suiting players who enjoy navigating intricate middlegames where a battle between central control and flank counter-pressure takes center stage.",
+      "description": "White has the full Grünfeld centre and a queen that has already moved twice to keep it. Black's c-pawn move shows the next step, chasing that queen with the b-pawn. Every move the queen spends running gives Black time to attack the pawn on e4 or the knight that guards it. White has the better centre, Black has the quicker queenside, and the balance between them is close.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -129696,10 +129696,10 @@
         "Targeting the White Queen"
       ],
       "common_plans": [
-        "White: Consolidate the center, complete development with O-O, and use the space advantage to create threats.",
-        "Black: Play ...b5 to harass the white queen, followed by ...Na6-b4 or ...a5-a4 to create queenside counterplay.",
-        "White: Reposition the queen (e.g., to b3 or d3) to a safer square while maintaining central influence.",
-        "Black: Exert long-term pressure on the d4-pawn with the Bg7 and other pieces, aiming to provoke weaknesses."
+        "White: Move the queen to b3 when attacked, castle, and be ready to push e5 when the f6-knight has no good square.",
+        "Black: Play ...b5 to hit the queen, then ...Qa5 with the idea of ...b4, which drives off the knight that protects e4.",
+        "White: If Black's b-pawn attacks the c3-knight, put it on a4, where it eyes the c5-square.",
+        "Black: Develop with ...Bg4 and be ready to trade on f3, which removes one defender of the d4-pawn. Then ...Nbd7 and ...e5 can challenge the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:55:51.791Z"

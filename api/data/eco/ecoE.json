@@ -48235,7 +48235,7 @@
     "name": "Nimzo-Indian: 4.e3 c5 5.Ne2 d5",
     "scid": "E42",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian represents a direct and ambitious central confrontation. Black immediately challenges White's control with both ...c5 and ...d5, leading to a strategically rich game where the central pawn structure, often an Isolated Queen's Pawn (IQP), dictates the plans for both sides. This opening is perfect for strategic players who enjoy classical structures and understand the dynamic interplay between piece activity and long-term pawn weaknesses.",
+      "description": "Rubinstein's idea in the Nimzo-Indian was to put the knight on e2, so that White can take back on c3 with a piece and avoid doubled pawns. Black answers with pawns on both c5 and d5, and the centre is about to open. White nearly always asks the bishop on b4 what it wants to do. After a few trades White often has a single pawn on d4, but keeps two bishops to go with it. Black gets quick development and a clear target. White has a slight edge, and the play is more open than in most Nimzo lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -48276,10 +48276,10 @@
         "Space Advantage vs. Structural Weakness"
       ],
       "common_plans": [
-        "For White (often with an IQP): Use the space advantage and active pieces to launch a kingside attack. Avoid piece exchanges and try to use the d5-pawn break to open lines.",
-        "For Black (playing against an IQP): Blockade the isolated pawn (typically on d5), exchange pieces to neutralize White's attack, and target the weak pawn in the endgame.",
-        "Resolve the central tension: Both sides maneuver to force captures in the center that lead to a favorable pawn structure.",
-        "Control of the d5-square: This square is a critical outpost for Black if White has an IQP, or a key target for White if Black has an IQP."
+        "White: Play a3, and after ...Bxc3+ recapture with the knight to keep the pawns healthy and gain the bishop pair.",
+        "Black: Trade on d4 and c4 to leave White with an isolated d-pawn, then develop with ...Nc6 and ...O-O and aim at it.",
+        "White: With the isolated pawn, castle quickly and look to push the d-pawn to open lines for the two bishops.",
+        "Black: Put a piece on d5 to stop the d-pawn, and trade minor pieces so that it becomes weak."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:40:27.066Z"
@@ -74701,7 +74701,7 @@
     "name": "King's Indian: Averbakh, 6...c6 7.Qd2",
     "scid": "E73k",
     "analysis_json": {
-      "description": "The Averbakh Variation with 6...c6 is a strategically complex and double-edged system where both sides pursue clear, opposing plans. White typically prepares for a kingside assault, often involving queenside castling and a pawn storm, while Black methodically builds counterplay on the queenside with moves like ...a6 and ...b5. This opening suits patient, strategic players who enjoy long-term planning and executing attacks on opposite flanks.",
+      "description": "Black prepares queenside play with a small pawn move and hasn't yet touched the centre. The bishop on g5 is hard to chase away, because ...h6 simply loses a pawn: the bishop takes it, with the queen on d2 backing it up. White can castle on either side. Going queenside and pushing the h-pawn is the most aggressive choice, but it means the king is where Black's pawns are heading. A quieter set-up with the knight on f3 and kingside castling is just as good. White has more space, and Black is relying on getting the b-pawn moving in time.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -74742,10 +74742,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Castle queenside, initiate a kingside pawn storm with h2-h4-h5, and attack the Black king.",
-        "Black: Prepare queenside expansion with ...a6 followed by ...b5 to create counterplay against the White king.",
-        "White: Maintain central control and use the Bg5 pin to restrict Black's pieces.",
-        "Black: Carefully neutralize White's kingside threats while developing the queenside initiative."
+        "White: Push h4-h5 to open the h-file against Black's king, castling queenside if Black's pawns are slow to advance.",
+        "Black: Play ...a6 and ...b5 to attack the c4-pawn and open lines on the queenside.",
+        "White: Trade off the g7-bishop with Bh6, which weakens the dark squares around Black's king.",
+        "Black: Strike in the centre with ...d5 or ...e5 if White spends too long attacking on the wing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:09:23.901Z"
@@ -75575,7 +75575,7 @@
     "name": "King's Indian: Averbakh, 6...Nbd7 7.Qd2 e5",
     "scid": "E73o",
     "analysis_json": {
-      "description": "The Averbakh variation against the King's Indian Defense is a strategically complex and ambitious system for White, aiming to clamp down on Black's typical counterplay. Black's response with 6...Nbd7 followed by 7...e5 directly challenges White's central dominance, leading to a tense and double-edged middlegame. This opening is perfect for players who enjoy a deep strategic fight where understanding pawn structures and the right moment to initiate tactical operations is paramount.",
+      "description": "White hasn't brought out the kingside knight or castled yet, and Black uses the chance to challenge the centre with the e-pawn. White has a choice to make. Closing the position with d5 gains space and is the most testing move, because the bishop on g5 makes it hard for Black to get the usual push of the f-pawn. Trading on e5 leads to a much quieter game with an open d-file. Black hopes for a normal King's Indian attack and has a good square on c5 for the knight. White is slightly better, mostly thanks to the extra space.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75613,10 +75613,10 @@
         "White's Space Advantage vs. Black's Counterplay"
       ],
       "common_plans": [
-        "White: Close the center with d5 and launch a queenside attack (c4-c5), or exchange with dxe5 to play against the d6 pawn.",
-        "Black: After d5, launch a kingside attack with the ...f5 pawn break. After dxe5, fight for control of the d4-square and activate pieces.",
-        "White: Maintain central tension, often by castling queenside to support a kingside pawn storm (h4-g4).",
-        "Black: Undermine White's center, challenge the Bg5 with ...h6, and create counterplay on whichever side of the board White commits to."
+        "White: Close the centre with d5, support e4 with f3, and advance on the queenside with b4 and c5.",
+        "Black: After d5, bring the d7-knight to c5 to attack e4, and hold it there with ...a5.",
+        "White: Keep the g5-bishop pinning the f6-knight, and castle queenside if Black is slow, ready to push g4 and h4.",
+        "Black: Break the pin with ...h6, then move the f6-knight to prepare ...f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:14:23.118Z"

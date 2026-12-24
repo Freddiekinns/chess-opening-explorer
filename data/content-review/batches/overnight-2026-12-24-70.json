@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1r3k1/pp1bppbp/3p1np1/q3n3/3NP2P/1BN1BP2/PPPQ2P1/1K1R3R b - - 2 13",
+      "name": "Sicilian: Dragon, Yugoslav, Old Main Line, 12.h4 Ne5 13.Kb1",
+      "eco": "B79",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview did not explain what 13.Kb1 does; both plans were already concrete.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp3ppp/4pn2/2pp4/1bPP4/2N1P3/PP2NPPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Nimzo-Indian: 4.e3 c5 5.Ne2 d5",
+      "eco": "E42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were generic; 6.a3 and how the isolated pawn arises were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2pp1np1/6B1/2PPP3/2N5/PP1QBPPP/R3K1NR b KQ - 1 7",
+      "name": "King's Indian: Averbakh, 6...c6 7.Qd2",
+      "eco": "E73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 relied on a pin that is not there (e7 is occupied); plan 4 was generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1k2r/1pqnbpp1/p2ppn1p/6B1/3NPP2/2NB1Q2/PPP3PP/2KR3R w kq - 0 11",
+      "name": "Sicilian: Najdorf, Main Line, 10.Bd3 h6",
+      "eco": "B99",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed g5 through White's own bishop; the thematic 11.Bh4 g5 and 11.Qh3 were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1pnpbp/2n1p1p1/2p5/2P5/2NP1NP1/PP1BPPBP/R2Q1RK1 b - - 2 8",
+      "name": "English: Symmetrical, 5.Nf3 e6 6.O-O Nge7 7.d3 O-O 8.Bd2",
+      "eco": "A37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 4 called it a Hedgehog, which does not fit pawns on g6 and e6 with ...Nge7.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/1ppp2pp/p1n5/4pp2/B2PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 5",
+      "name": "Spanish: Schliemann Deferred, 5.d4",
+      "eco": "C70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were generic; the main 5...exd4 6.e5 and the capture on e4 are now covered.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1p1bp/3p1np1/3P1p2/2P5/5NP1/PP2PPBP/RNBQ1RK1 b - - 0 7",
+      "name": "Dutch: Leningrad, Main Line, 7.d5",
+      "eco": "A87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans did not name the Nd4 jump towards e6 or ...Nc5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/2ppbppp/p1n2n2/1p2p3/P3P3/1B3N2/1PPP1PPP/RNBQ1RK1 b kq - 0 7",
+      "name": "Ruy Lopez: Morphy Defense, Wing Attack",
+      "eco": "C78",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 said the b7-bishop supports b5; it guards the rook on a8, which is what matters after axb5. Plan 3 was vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2q1rk1/pb1nbpp1/1p2pn1p/2pp4/2PP3B/2NBPN2/PP3PPP/2RQ1RK1 w - - 0 11",
+      "name": "QGD: Tartakower, 8.Bd3 Bb7 9.O-O Nbd7 10.Rc1 c5",
+      "eco": "D58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 promised an isolated pawn; dxc5 usually gives hanging pawns after ...bxc5. The ...Ne4 trade was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pppn1pbp/3p1np1/4p1B1/2PPP3/2N5/PP1QBPPP/R3K1NR w KQ - 0 8",
+      "name": "King's Indian: Averbakh, 6...Nbd7 7.Qd2 e5",
+      "eco": "E73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 paired queenside castling with a vague pawn storm; the f3 and g4 set-up after d5 is the usual form.",
+      "severity": "minor"
+    }
+  ]
+}

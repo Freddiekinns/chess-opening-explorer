@@ -56974,5 +56974,65 @@
     "verdict": "fixed",
     "contentHash": "54d3c8c634c25b49",
     "notes": "Plans claimed pawn weaknesses and a g-file for Black after Bxf6, but the queen recaptures and the pawns stay intact."
+  },
+  "r1r3k1/pp1bppbp/3p1np1/q3n3/3NP2P/1BN1BP2/PPPQ2P1/1K1R3R b - - 2 13": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "27b66e19230c8b94",
+    "notes": "Overview did not explain what 13.Kb1 does; both plans were already concrete."
+  },
+  "rnbqk2r/pp3ppp/4pn2/2pp4/1bPP4/2N1P3/PP2NPPP/R1BQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8bc1729731a9ff2f",
+    "notes": "Plans 3 and 4 were generic; 6.a3 and how the isolated pawn arises were missing."
+  },
+  "rnbq1rk1/pp2ppbp/2pp1np1/6B1/2PPP3/2N5/PP1QBPPP/R3K1NR b KQ - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4471829d032bc7be",
+    "notes": "Plan 3 relied on a pin that is not there (e7 is occupied); plan 4 was generic."
+  },
+  "r1b1k2r/1pqnbpp1/p2ppn1p/6B1/3NPP2/2NB1Q2/PPP3PP/2KR3R w kq - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9b46a887875cbb82",
+    "notes": "Plan 1 pushed g5 through White's own bishop; the thematic 11.Bh4 g5 and 11.Qh3 were missing."
+  },
+  "r1bq1rk1/pp1pnpbp/2n1p1p1/2p5/2P5/2NP1NP1/PP1BPPBP/R2Q1RK1 b - - 2 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f1b36645ca335f74",
+    "notes": "Overview and plan 4 called it a Hedgehog, which does not fit pawns on g6 and e6 with ...Nge7."
+  },
+  "r1bqkbnr/1ppp2pp/p1n5/4pp2/B2PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "55d7a0d796c6f0f2",
+    "notes": "Plans were generic; the main 5...exd4 6.e5 and the capture on e4 are now covered."
+  },
+  "rnbq1rk1/ppp1p1bp/3p1np1/3P1p2/2P5/5NP1/PP2PPBP/RNBQ1RK1 b - - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a8f16d8b13d2caa0",
+    "notes": "Plans did not name the Nd4 jump towards e6 or ...Nc5."
+  },
+  "r1bqk2r/2ppbppp/p1n2n2/1p2p3/P3P3/1B3N2/1PPP1PPP/RNBQ1RK1 b kq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "12e54e3481d02b57",
+    "notes": "Plan 4 said the b7-bishop supports b5; it guards the rook on a8, which is what matters after axb5. Plan 3 was vague."
+  },
+  "r2q1rk1/pb1nbpp1/1p2pn1p/2pp4/2PP3B/2NBPN2/PP3PPP/2RQ1RK1 w - - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e44430d0627de2d0",
+    "notes": "Plan 1 promised an isolated pawn; dxc5 usually gives hanging pawns after ...bxc5. The ...Ne4 trade was missing."
+  },
+  "r1bq1rk1/pppn1pbp/3p1np1/4p1B1/2PPP3/2N5/PP1QBPPP/R3K1NR w KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "60c7545c238a2b15",
+    "notes": "Plan 3 paired queenside castling with a vague pawn storm; the f3 and g4 set-up after d5 is the usual form."
   }
 }

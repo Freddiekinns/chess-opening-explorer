@@ -913,6 +913,8 @@ export default function PlayThrough({
   const switchSide = () => {
     const other = side === 'white' ? 'black' : 'white';
     setSide(other);
+    // Only the old side's moves were played from memory.
+    setLearned(false);
     onSideChange?.(other);
     setSwitched((n) => n + 1);
   };

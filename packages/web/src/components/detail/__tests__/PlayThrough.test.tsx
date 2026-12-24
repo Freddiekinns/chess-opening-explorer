@@ -1321,6 +1321,32 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.queryByText(/played it from memory/)).toBeNull();
   });
 
+  // Cold tester, 2026-12-23: Black played from memory, then a switch to White in
+  // the test, and the finish said White's moves were played from memory too.
+  it('does not say the new side was played from memory after a switch in the test', async () => {
+    const puzzles = PUZZLES[CARO_FEN].white.slice(0, 3);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(1200);
+    fireEvent.click(screen.getByRole('button', { name: 'Test yourself →' }));
+    await tick(1200);
+    fireEvent.click(screen.getByRole('button', { name: 'Play as White instead' }));
+    for (const p of puzzles) {
+      await tick(900);
+      for (let j = 1; j < p.moves.length; j += 2) {
+        drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+        await tick(600);
+      }
+      fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
+    }
+    expect(screen.getByText('Test done.')).toBeTruthy();
+    expect(screen.queryByText(/played it from memory/)).toBeNull();
+  });
+
   // Owner, 2026-12-13: a greyed-out step for a line with no puzzles read as odd.
   it('leaves the Test step out for a line without puzzles', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];

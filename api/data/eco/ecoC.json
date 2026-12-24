@@ -19821,7 +19821,7 @@
       "icsbot": "Bernstein Variation, French "
     },
     "analysis_json": {
-      "description": "The Bernstein Variation of the MacCutcheon is a sharp and combative line where Black immediately challenges White's pinning bishop. This leads to a highly tactical and double-edged middlegame, often involving Black's ...g5 pawn thrust to break the pin at the cost of weakening the kingside. The opening is perfect for dynamic, tactical players who thrive in complex positions and are willing to take calculated risks to seize the initiative.",
+      "description": "The MacCutcheon is Black's most aggressive answer to the pin in the Classical French. Instead of breaking the pin quietly, Black pins a knight as well, and now attacks the bishop on g5. By retreating to h4 White keeps the pin for the moment, but Black can break it with ...g5. That wins time and frees the knight, at the cost of a loosened kingside where Black might have wanted to castle.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -19863,8 +19863,8 @@
         "Fighting for Initiative"
       ],
       "common_plans": [
-        "Black: Break the pin with ...g5, attack the d4-e5 pawn chain, and create kingside counterplay.",
-        "White: Exploit Black's kingside weaknesses, maintain the central space advantage, and develop an attack against the exposed Black king."
+        "Black: Break the pin with ...g5, then play ...Ne4 to attack the c3-knight and the bishop on g3.",
+        "White: After ...g5, play Bg3 and Nge2 to protect the c3-knight, then use h4 to attack Black's loosened kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:43:32.842Z"
@@ -66991,7 +66991,7 @@
       "icsbot": "Steiner Variation, Philidor "
     },
     "analysis_json": {
-      "description": "The Hanham Variation is a classical and robust setup within the Philidor Defense, characterized by its solid, if somewhat passive, pawn structure. Black aims for a resilient position, controlling the center and preparing to slowly unravel their pieces. The Steiner Variation (6. dxe5) clarifies the central tension early, leading to a strategic battle where White tries to exploit a space advantage and more active pieces, while Black relies on their structural integrity to neutralize threats and seek counterplay. This opening is ideal for patient, strategic players who are comfortable defending cramped positions and excel at maneuvering.",
+      "description": "The Hanham is the most solid form of the Philidor, but it needs care in the move order, and this is a good example. White opens the centre with a pawn exchange because Black's knight on d7 gets in the way of the c8-bishop, which would otherwise guard e6. After Black takes back with the pawn, White's knight can jump to g5 and hit f7 at once. Black can survive, though White usually emerges with the bishop pair.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -67033,8 +67033,8 @@
         "Controlling Key Squares"
       ],
       "common_plans": [
-        "White: Use the space advantage to develop pieces to active squares (Nc3, Qe2, Rd1), prepare a kingside attack, and prevent Black from freeing their position.",
-        "Black: Complete development (...Ngf6, O-O), challenge White's active bishop on c4 (often with ...b5), and reroute the d7-knight (e.g., to f8) to bolster the defense and prepare for simplification."
+        "White: After ...dxe5, play Ng5 to attack f7; if Black takes the knight, Qh5 threatens mate and wins the piece back.",
+        "Black: Recapture with ...dxe5, meet the mate threat with ...Qe7, and finish developing with ...Ngf6 and castling."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:04:20.176Z"
@@ -92792,7 +92792,7 @@
     "name": "Evans Gambit Declined: 4...Be7",
     "scid": "C51",
     "analysis_json": {
-      "description": "By playing 4...Be7, Black calmly declines the gambit, opting for a solid and strategic battle over the wild tactics of the accepted lines. This variation leads to a positional game where White uses the b4 pawn to gain queenside space and long-term attacking chances, while Black focuses on rapid development and challenging White's central ambitions. It's an ideal choice for players who prefer to outmaneuver their opponents by understanding subtle positional plans rather than engaging in immediate, sharp confrontations.",
+      "description": "Black turns down the Evans Gambit in the calmest way, dropping the bishop back to e7 instead of taking on b4. The game loses its usual fireworks. White has gained some room on the queenside and can play c3 and d4 to build a centre, but the pawn on b4 may later need looking after. Black is slightly passive for a while and gets a sound position with no weaknesses.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -92832,8 +92832,8 @@
         "Long-term Initiative"
       ],
       "common_plans": [
-        "White: Support the center with c3 and push d4 to open lines for the bishops. Use the queenside space advantage with a4-a5. Maneuver pieces for a kingside attack.",
-        "Black: Castle quickly to secure the king. Prepare the ...d6 and eventual ...d5 pawn break to challenge White's center. Develop the b8-knight, often to a5, to pressure the c4-bishop. Neutralize White's initiative and target the b4-pawn as a long-term weakness."
+        "White: Support the centre with c3 and push d4 to open lines for the bishops, and use a4 to gain more queenside space.",
+        "Black: Develop with ...Nf6 and ...d6 and castle, and if the b-pawn advances against the c6-knight, reply ...Na5 to attack the c4-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:14:23.051Z"
@@ -165293,7 +165293,7 @@
     "eco": "C56",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Nakhmanson Gambit is one of the sharpest and most sacrificial lines in modern chess, where White gives up two minor pieces to permanently expose the Black king. This opening leads to a chaotic, tactical battle where White's ferocious initiative is pitted against Black's extra material. It is the ultimate test of nerve and calculation, perfectly suited for aggressive players who enjoy high-risk, high-reward situations and excel in launching king hunts from the very first moves.",
+      "description": "The Nakhmanson is a wild gambit in which White gives up two pieces to drag Black's king into the open. With the king back on e8, everything happens on the e-file. White will pin the knight on e4 with a rook, win it back and carry on attacking. Black is still ahead on material and can defend, but one careless move loses quickly. It scores well in fast games for exactly that reason.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -165337,8 +165337,8 @@
         "Forcing Variations"
       ],
       "common_plans": [
-        "White aims to use the open e-file with Re1 to relentlessly pressure the exposed king on e8. White will continue to generate threats, prevent Black from consolidating, and seek a decisive mating attack.",
-        "Black's primary goal is survival. This involves carefully defending the king, trying to trade queens to diffuse the attack, and slowly untangling their pieces to bring their material advantage to bear in a potential endgame."
+        "White: Play Re1 to pin the e4-knight against the king, win it back with Rxe4, and bring the bishop to g5.",
+        "Black: Block the e-file with ...Be7, give back the e4-knight if necessary, and play ...d6 to free the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:04:41.072Z"

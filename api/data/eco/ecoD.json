@@ -2474,7 +2474,7 @@
       "icsbot": "Rasmussen Attack, BDG "
     },
     "analysis_json": {
-      "description": "The Rasmussen Attack is a sharp and complex line within the already volatile Lemberger Countergambit. By playing 4.Nge2, White opts for a flexible development, preparing to recapture on e4 while keeping the f-file open for future attacking possibilities. This opening leads to a wild, double-edged tactical battle where both sides fight fiercely for the initiative, making it ideal for aggressive, calculating players who are comfortable navigating chaotic positions.",
+      "description": "The Lemberger is an awkward reply for Blackmar-Diemer fans, because Black ignores the gambit and hits back in the centre. Both sides now have a pawn under attack: Black's on e4 and White's on d4. By bringing the knight to e2, White protects d4 and keeps the queens on the board, hoping to pick up the e4-pawn later. The drawback is that the knight blocks the bishop on f1. Black has no trouble developing and is at least equal, so White is relying on lively play and not on a real advantage.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -2518,10 +2518,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White aims to recapture on e4, often with the knight, complete development with moves like Ng3, Be2, and O-O, and use the open lines to launch a direct attack on the Black king.",
-        "Black seeks to resolve the central tension favorably (e.g., with ...exd4), develop pieces rapidly to counter White's initiative, and create threats against White's potentially overextended position.",
-        "White often prepares the f2-f3 pawn push to bolster the center and prepare a kingside pawn storm with g4.",
-        "Black may try to trade pieces to simplify the position, neutralize White's attack, and steer the game towards an endgame where the extra pawn can be decisive."
+        "White: Win back the pawn with Nxe4, and use Be3 to support d4 and get ready to castle queenside.",
+        "Black: Play ...Nc6 to add another attacker against the d4-pawn while developing.",
+        "White: Exchange with dxe5 first, then play Ng3 to attack the e4-pawn again and let the f1-bishop out. Until then, the knight is needed on e2 to protect d4.",
+        "Black: Take with ...exd4 and trade a pair of knights, which eases White's pressure while the e4-pawn is still on the board."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:10:47.015Z"
@@ -97956,7 +97956,7 @@
     "name": "QGD: Tartakower, 8.Rc1 Bb7 9.cxd5",
     "scid": "D58q",
     "analysis_json": {
-      "description": "This line of the Tartakower Defense is a classical and strategically profound system. White's 9.cxd5 forces Black to decide on the central pawn structure, typically leading to either the famous Carlsbad structure with ...exd5 or a more simplified, symmetrical game after ...Nxd5. The resulting middlegames are rich in positional nuance, focusing on long-term plans, pawn breaks, and piece maneuvering, making it ideal for patient, strategic players.",
+      "description": "The Tartakower is one of Black's most reliable answers to the Queen's Gambit. Black solves the usual problem of the light-squared bishop by putting it on b7. White has now exchanged on d5, which asks how Black wants to recapture. Taking with the pawn keeps more tension but leaves the bishop behind its own pawn for a while. Taking with the knight leads to several exchanges and an easier, more open game. Either way White's rook on c1 is well placed, because the c-file will matter.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97997,10 +97997,10 @@
         "Fianchetto vs. Classical Setup"
       ],
       "common_plans": [
-        "White: Initiate a minority attack on the queenside (b4-b5) to create a weakness on c6 if Black recaptures with the e-pawn. Control the center and prepare for potential kingside play.",
-        "Black: If facing the minority attack, defend the queenside and seek counterplay in the center (with ...e5) or on the kingside. Use the active fianchettoed bishop on b7 to pressure White's center.",
+        "White: After ...exd5, develop with Bd3 and Ne5. If Black pushes the c-pawn to c5, exchanging it can leave the c- and d-pawns needing protection.",
+        "Black: After ...exd5, play ...Nbd7 and ...c5 to gain space in the centre and give the queen's rook a file.",
         "Black: Recapture with the knight (...Nxd5) to simplify the position, aiming for equality while using the active bishop on b7 to pose problems.",
-        "White: After ...Nxd5, White aims to use superior space and piece coordination to build pressure, often targeting the d5 pawn or weak squares."
+        "White: After ...Nxd5, trade dark-squared bishops and a pair of knights, then use the c1-rook against the c7-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:09:05.674Z"
@@ -115337,7 +115337,7 @@
     "name": "Gruenfeld: Gruenfeld Gambit, Capablanca Variation",
     "scid": "D83",
     "analysis_json": {
-      "description": "The Gruenfeld Gambit is a sharp and ambitious response where Black immediately challenges White's central control. By playing ...c5, Black offers a pawn to seize the initiative, activate the powerful fianchettoed bishop, and create lasting pressure against White's d-pawn. This opening leads to dynamic, open positions and is ideal for aggressive players who thrive on tactical complications and fighting for the initiative from the outset.",
+      "description": "The Grünfeld Gambit fits the spirit of the Grünfeld: Black cares more about open lines than about a pawn. With 6...c5 Black strikes at d4 before finishing development, and the bishop on g7 is ready to use the long diagonal. White can take on c5, but then the pawn is hard to keep and Black's queen can come to a5 with pressure on c3. Declining with quiet moves lets Black open the centre comfortably. White's rook on c1 is useful in many of these lines because it protects the knight on c3.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -115379,10 +115379,10 @@
         "Battle for Central Control"
       ],
       "common_plans": [
-        "White aims to accept the gambit with dxc5, consolidate the center, and convert the extra pawn in the long run while neutralizing Black's active pieces.",
-        "Black seeks to maintain constant pressure on White's center, particularly the d4 pawn, using superior development and piece activity as compensation for the sacrificed material.",
-        "Black often develops the queen to a5 or b6 to add pressure and challenge White's control of key squares.",
-        "White may try to exchange pieces to reduce Black's attacking potential and simplify into a favorable endgame."
+        "White: Take with dxc5 and then exchange on d5, making Black prove that the pressure is worth a pawn.",
+        "Black: After dxc5, jump in with ...Ne4 to attack the c3-knight and uncover the g7-bishop.",
+        "Black: Bring the queen to a5, where it attacks the c3-knight and the a2-pawn, which the rook no longer guards.",
+        "White: Decline with Nf3 and Be2, and accept an isolated d-pawn if Black trades on both d4 and c4, in return for free development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:41:32.010Z"

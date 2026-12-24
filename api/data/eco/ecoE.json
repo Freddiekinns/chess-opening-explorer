@@ -5582,7 +5582,7 @@
     "name": "Catalan: Open, 5.Nf3 Nc6 6.Qa4 Bb4+ 7.Bd2 Nd5",
     "scid": "E04x",
     "analysis_json": {
-      "description": "This variation of the Open Catalan leads to a sharp, double-edged struggle where Black's bold knight jump to d5 creates immediate central tension. The game revolves around White's attempts to dislodge this powerful knight and exploit the long diagonal, while Black seeks to use the knight as a fulcrum for counterplay. This opening is ideal for well-prepared players who thrive in complex, concrete positions where both strategic understanding and tactical precision are paramount.",
+      "description": "In this Open Catalan, Black has taken the pawn on c4 and means to hold on to it for a while. The checks and counter-moves have brought White's queen to a4 and a knight to d5, where it protects the bishop on b4. White will probably exchange bishops and then concentrate on winning the pawn back. White's best piece is the bishop on g2, which puts lasting pressure on Black's queenside. Black is solid and uses the extra pawn to gain time with ...a6, ...Rb8 and ...b5.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -5623,10 +5623,10 @@
         "Queenside pressure vs. Central control"
       ],
       "common_plans": [
-        "White: Recapture the c4 pawn, challenge the Nd5 knight (e.g., with Bxb4 or by preparing e4), and utilize the long diagonal pressure from the Bg2.",
-        "Black: Solidify the Nd5 knight, complete development, create counterplay against White's queen on a4, and potentially launch a minority attack on the queenside with ...a6 and ...b5.",
-        "White: A key plan involves exchanging on d5 (Bxb4) and then targeting the c4 pawn, aiming to achieve a slight edge due to better structure and the bishop pair.",
-        "Black: After an exchange on d5, Black often prepares queenside expansion with ...Rb8, ...a6, and ...b5 to create threats and challenge White's control."
+        "White: Exchange with Bxb4, castle, and win back the c4-pawn while Black's queenside is still undeveloped.",
+        "Black: Play ...Rb8 and ...a6 to prepare ...b5, which protects the c4-pawn and pushes White's queen back.",
+        "White: After the bishops are exchanged, use Ne5 to open the g2-bishop's diagonal and attack both the c6-knight and the c4-pawn.",
+        "Black: If White delays the exchange, play ...Nb6 to attack the queen and guard the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T17:07:53.428Z"
@@ -19429,7 +19429,7 @@
     "name": "Queen's Indian: Petrosian, Kasparov, 7...Be7",
     "scid": "E12t",
     "analysis_json": {
-      "description": "This is a solid and highly respected response to the Petrosian System against the Queen's Indian. Black immediately challenges the center with ...d5, leading to a strategically complex game where control of the d5 and e4 squares is paramount. The resulting positions are often balanced and require deep positional understanding, suiting players who enjoy maneuvering and accumulating small advantages rather than engaging in early tactical fireworks.",
+      "description": "In this Queen's Indian, White used an early a3 to keep Black's bishop off b4, and Black has answered by putting a piece in the centre. The knight on d5 and the bishop on b7 both help to hold back White's e-pawn, and that is what the opening is about. If White gets e4 in under good conditions, the extra space is worth having. Black isn't trying to stop it forever. The plan is to castle, swap a pair of knights and then attack White's centre with the c-pawn. The chances are close to even.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -19470,10 +19470,10 @@
         "Queenside pawn structures"
       ],
       "common_plans": [
-        "White aims to achieve the e2-e4 pawn break, control the c-file, and utilize their space advantage.",
-        "Black focuses on controlling the e4-square, completing development smoothly, and generating counterplay against White's center or on the queenside.",
-        "Both sides maneuver carefully, often leading to a battle over a key file or a specific weakness in the opponent's camp.",
-        "A common theme is the transformation of the pawn structure, for example, after a ...Nxc3 exchange, leading to doubled pawns for White but an open b-file for Black."
+        "White: Prepare e4 with Bd2, so that after a knight trade on c3 the bishop can recapture and the pawns stay healthy.",
+        "Black: Castle, trade knights on c3 when White plays e4, and then hit the d4-pawn with ...c5.",
+        "White: Trade with Nxd5 if a quieter game appeals. If the queen takes back, e3 and Bc4 gain time on it.",
+        "Black: If White recaptures on c3 with the b-pawn, put pressure on the centre with ...c5 and ...Nd7, since the pawns on c3 and d4 can become targets."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:34:27.961Z"
@@ -103345,7 +103345,7 @@
     "name": "King's Indian: Mar del Plata, 10.f3 f5 11.Nd3 f4",
     "scid": "E99",
     "analysis_json": {
-      "description": "The Mar del Plata variation of the King's Indian Defense is a battleground for ambitious and aggressive players, representing one of the sharpest and most theoretically demanding openings. Black's committal 11...f4 locks the center and signals an all-out kingside assault, aiming to checkmate the white king. White must counter with a swift and decisive queenside attack, creating a thrilling, double-edged race where calculation and nerve are paramount.",
+      "description": "This is the King's Indian at its most direct. Black has pushed the f-pawn to f4, which shuts the centre completely and points the whole army at White's king. The next steps are well known: the g- and h-pawns come up the board and the pieces follow. White has no time to sit still and plays on the other wing, aiming for the c5 push and a way in along the c-file. White's attack usually arrives first, but Black's ends in mate if it works, so both sides have to count moves carefully.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -103387,8 +103387,8 @@
         "Locked Center Dynamics"
       ],
       "common_plans": [
-        "Black's Plan: Initiate a kingside pawn storm with ...g5-g4, transfer pieces like the queen and knights to the kingside, and seek a decisive attack against the white king, often involving sacrifices.",
-        "White's Plan: Launch a queenside counterattack centered around the c4-c5 pawn break, aiming to open the c-file, pressure the d6 pawn, and create threats against Black's queen and king."
+        "Black: Initiate a kingside pawn storm with ...g5-g4, transfer pieces like the queen and knights to the kingside, and seek a decisive attack against the white king, often involving sacrifices.",
+        "White: Launch a queenside counterattack centred around the c4-c5 pawn break, aiming to open the c-file, pressure the d6 pawn, and create threats against Black's queen and king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:08:04.231Z"

@@ -111599,7 +111599,7 @@
     "name": "Spanish: Schliemann, 4.Nc3 Nd4",
     "scid": "C63j",
     "analysis_json": {
-      "description": "The 4...Nd4 variation of the Schliemann is a hyper-aggressive and provocative line that doubles down on the gambit's chaotic nature. Black immediately creates tactical complications, challenging White's key pieces and daring them to enter a tactical melee. This opening is designed for audacious, calculating players who thrive on sharp, unbalanced positions and are willing to take significant risks to seize the initiative from the very first moves.",
+      "description": "Black answers White's knight move by jumping a knight to d4, where it attacks the bishop on b5. It's a cheeky idea, because the same move stops protecting the e5-pawn and White can simply take it. Black hopes that open lines and quick development will make up for the pawn. They shouldn't: White keeps a clear advantage with sensible moves. The position is messy enough, though, for either side to go wrong.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -111640,10 +111640,10 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "Black aims to create immediate chaos with the Nd4 knight, often sacrificing material to maintain the initiative and attack White's king.",
-        "White seeks to weather the early storm, neutralize Black's active pieces, and exploit the long-term structural weaknesses in Black's position, particularly the exposed king.",
-        "The central struggle revolves around the d4 and e5 squares, with both sides fighting for control and piece activity.",
-        "White often tries to simplify into a favorable endgame where Black's structural defects become a decisive liability."
+        "Black: Develop fast with ...Nf6 and ...Bc5, castle, and use the knight on d4 and the half-open f-file to put pressure on White's king.",
+        "White: Win a pawn with Nxe5 or exf5, castle, and then challenge the d4-knight, Black's best-placed piece.",
+        "Black: Play ...Nf6 early. It stops White's queen from checking on h5, on the diagonal that ...f5 opened up.",
+        "White: Once a pawn up, welcome exchanges. Black needs active pieces to justify the pawn, and every trade takes one away."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:44:14.669Z"
@@ -141612,7 +141612,7 @@
     "name": "Spanish: Closed, Pilnik, 12.Nf1",
     "scid": "C90k",
     "analysis_json": {
-      "description": "The Closed Spanish with 12.Nf1 is a hallmark of classical, strategic chess, epitomizing the deep maneuvering battles of the Ruy Lopez. White continues the famous knight tour (Nbd2-f1-g3) to bolster the kingside and prepare for central action, while Black solidifies their position and prepares for queenside expansion. This opening leads to a complex, slow-burning game where understanding long-term plans, pawn structures, and subtle piece placement is paramount, making it ideal for patient, strategic players who enjoy accumulating small advantages.",
+      "description": "White plays the Spanish the slow way, with the pawn on d3 instead of pushing straight to d4. That leaves time for the well-known knight tour from d2 to f1 and on to g3 or e3, closer to the kingside. Black has already gained queenside space with ...b5 and ...c5. The knight on a5 has done its job of chasing the bishop and usually comes back to c6. Both sides spend several moves improving their pieces, and White may still play d4 once it is better prepared.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -141654,10 +141654,10 @@
         "Pawn Break Timing"
       ],
       "common_plans": [
-        "White: Complete the knight transfer with Ng3, prepare the central d3-d4 pawn break, control key squares, and potentially build a kingside attack.",
-        "Black: Expand on the queenside with ...b4, challenge the center with a timely ...d5 pawn break, improve the position of the Na5, and maintain a solid defensive setup.",
-        "White: Use the rook on e1 to support the e4 pawn and prepare for opening the e-file.",
-        "Black: Use the rook on e8 to prepare for the ...d5 break and overprotect the e5 pawn."
+        "White: Complete the knight transfer with Ng3 or Ne3, add h3 to stop ...Bg4, and prepare the d3-d4 pawn break.",
+        "Black: Bring the a5-knight back with ...Nc6, then challenge the centre with a well-prepared ...d5 or gain more space with ...b4.",
+        "White: Keep the rook on e1 behind the e4-pawn. If Black plays ...d5 and the pawns are exchanged, it will press on the e5-pawn.",
+        "Black: Tuck the bishop away with ...Bf8 so that the rook on e8 protects the e5-pawn, which makes the ...d5 break easier to play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T15:22:23.828Z"
@@ -165252,7 +165252,7 @@
     "eco": "C63",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This line of the Schliemann Defense leads to a fiercely unbalanced and dynamic struggle. Black accepts a permanently damaged pawn structure in exchange for central control with the d5 pawn and tremendous activity, particularly along the newly opened g-file. The game becomes a fascinating battle of static advantages (White's sound structure) versus dynamic potential (Black's active pieces), making it ideal for aggressive, tactical players who are comfortable navigating sharp, double-edged positions.",
+      "description": "Black has recaptured on f6 with the g-pawn. That leaves a proud pawn centre on d5 and e5, but no safe home on the kingside for the king. White wants to hit the centre quickly with d4. If Black pushes past with ...e4, the knight goes to h4 and the queen is ready to check on h5. Black wants to finish developing and use the open g-file against White's king. Material is level and White stands a little better.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -165294,8 +165294,8 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Challenge Black's central d5-pawn with moves like d4, exploit the weak f-pawns in the long run, and often castle queenside to launch a counter-attack.",
-        "Black: Utilize the open g-file for a kingside attack with ...Rg8, maintain the strongpoint on d5, and develop pieces rapidly to create immediate threats before White can consolidate."
+        "White: Strike with d4. If Black replies ...e4, play Nh4 to clear the way for Qh5+ while Black's king is still in the middle.",
+        "Black: Meet d4 with ...e4, develop with ...Be6 and ...Qd7, castle queenside, and then use the open g-file with ...Rg8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:04:26.141Z"

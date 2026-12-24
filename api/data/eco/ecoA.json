@@ -45213,7 +45213,7 @@
     "name": "English: Mikenas, Nei Gambit",
     "scid": "A19",
     "analysis_json": {
-      "description": "The Mikenas-Nei Gambit is a sharp and ambitious system against a common English setup, where White immediately seizes central space with e4-e5. By forcing Black's knight back to its starting square, White aims for a lasting initiative and attacking chances at the cost of potential overextension. This opening leads to highly dynamic and unbalanced positions, ideal for aggressive players who thrive on tactical complications and playing for the initiative.",
+      "description": "This is a space-grabbing line of the English. White's e-pawn has chased the black knight from f6 back to its starting square, and now the d-pawn joins in. Despite the gambit name, White can win the pawn straight back: if Black takes on d4, the queen recaptures. She will soon be chased by a knight on c6, which helps Black catch up. White has more space and quicker development, but the pawn on e5 is far from home and Black will go after it with ...d6.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -45256,10 +45256,10 @@
         "Undermining an Overextended Center"
       ],
       "common_plans": [
-        "White: Use the space advantage to launch a kingside attack, often with f2-f4, and restrict Black's pieces.",
-        "Black: Undermine White's center with ...cxd4 followed by ...d6, develop quickly, and reroute the g8-knight.",
-        "White: Maintain central tension and convert the space advantage into a direct attack on the king.",
-        "Black: Create counterplay on the queenside or against White's advanced e5-pawn."
+        "White: After 5...cxd4 6.Qxd4 Nc6, put the queen on e4 or f4, where it guards the e5-pawn, and follow with Nf3.",
+        "Black: Undermine White's centre with ...cxd4 followed by ...d6, develop quickly, and reroute the g8-knight.",
+        "White: Keep a pawn on e5 for as long as possible. It takes away the g8-knight's best square, where it would defend the kingside.",
+        "Black: Once ...d6 has got rid of the e5-pawn, bring the knight to f6 and castle. White's extra space then matters much less."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:35:14.106Z"
@@ -111366,7 +111366,7 @@
     "name": "Old Indian: 5.e4 Be7 6.g3 c6 7.Bg2 O-O 8.O-O Re8",
     "scid": "A55f",
     "analysis_json": {
-      "description": "The Old Indian Defense is a solid and resilient system against 1.d4, characterized by a closed center and strategic maneuvering. This particular line leads to a tense, strategic battle where Black aims to undermine White's central space advantage, often through a timely ...exd4 pawn exchange followed by queenside expansion. It suits patient, strategic players who enjoy accumulating small advantages and understanding subtle positional nuances rather than engaging in early tactical fireworks.",
+      "description": "The Old Indian is a solid, slightly cramped defence. Black props up the pawn on e5 and waits, much as in the King's Indian but with the bishop on e7 instead of g7. White has more room, and the bishop on g2 gives the e4-pawn steady support. Black often tucks the bishop back on f8, so that the rook on e8 looks down the e-file at White's e4-pawn once the centre opens. White is a little better, but Black's position has no real holes and takes patience to break down.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -111408,10 +111408,10 @@
         "Prophylactic Moves"
       ],
       "common_plans": [
-        "White: Maintain central control, use the space advantage to restrict Black, and prepare a kingside attack (e.g., with h3, Kh2, f4).",
-        "Black: Challenge the center with ...exd4, followed by queenside expansion with ...a6 and ...b5.",
-        "Black: Reroute pieces to optimal squares, such as the knight from f6, to prepare for pawn breaks or defend key points.",
-        "White: After ...exd4 Nxd4, White will try to exploit the d5 square and pressure Black's position."
+        "White: Complete the set-up with h3, Be3 and Qc2, keep the tension in the centre, and be ready to gain more space with d5.",
+        "Black: Prepare queenside play with ...a6 and ...b5, which hits the c4-pawn.",
+        "Black: Play ...Bf8 to clear the e-file for the rook, then swap with ...exd4 and put a knight on c5 to press on e4.",
+        "White: Guard the e4-pawn with Re1. If Black swaps pawns on d4, recapture with the knight and aim at the d6-pawn, which no other pawn can then protect."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:14:41.897Z"

@@ -77461,7 +77461,7 @@
     "name": "King's Indian: Averbakh, 7.d5 e6 8.Qd2",
     "scid": "E75f",
     "analysis_json": {
-      "description": "The Averbakh Variation with 8.Qd2 leads to a tense and highly strategic battle, resembling a Benoni pawn structure. White secures a significant space advantage and often prepares a kingside pawn storm, while Black aims to undermine the center and generate counterplay on the queenside. This opening is ideal for patient, strategic players who excel at long-term planning, maneuvering within closed positions, and understanding the clash between a kingside attack and queenside counter-pressure.",
+      "description": "White claims a big share of the centre with pawns on c4, d5 and e4, while the bishop on g5 is a nuisance for Black's kingside. The queen on d2 backs up the bishop, so Black can't chase it away with ...h6 without losing a pawn. Black has already hit back with ...c5 and ...e6 and will usually swap pawns on d5. White can then recapture with the e-pawn for a steadier game, or with the c-pawn for something closer to a Benoni. White has more space, so Black needs active pieces.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -77502,10 +77502,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's Plan: Castle queenside, launch a kingside pawn storm with h4-h5, and use the space advantage to restrict Black's pieces.",
-        "Black's Plan: Undermine White's center with the ...exd5 pawn break, followed by pressure on the e4-pawn. Create queenside counterplay with ...a6 and ...b5.",
-        "White's Plan: Maintain central control, often meeting ...exd5 with exd5 to keep the position closed and the g7-bishop restricted.",
-        "Black's Plan: Reposition pieces to support the queenside and central plans, such as moving the f6-knight to d7 or h7."
+        "White: Keep the bishop on g5, where it pins the f6-knight to the queen. With the queen on d2 behind it, ...h6 just loses a pawn.",
+        "Black: Open the centre with ...exd5, put the rook on e8, and prepare queenside play with ...a6 and ...b5.",
+        "White: Meet ...exd5 with exd5 to give Black little to attack, then finish developing with Nf3 and O-O.",
+        "Black: Once White's knight comes out to f3, play ...Bg4 and be ready to swap the bishop for it. Trading a minor piece or two helps, because Black is short of space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:24:53.853Z"
@@ -91296,7 +91296,7 @@
     "name": "King's Indian: Larsen, 6...e5, Queenswap",
     "scid": "E90j",
     "analysis_json": {
-      "description": "This variation of the King's Indian Defense immediately liquidates into a queenless middlegame, or more accurately, an early endgame. By trading queens, White sidesteps the typical sharp, attacking lines and steers the game into a technical and strategic battle. The character of the game revolves around White's slight space advantage versus the long-term potential of Black's fianchettoed bishop. This opening is ideal for patient, strategic players who excel in maneuvering, understanding pawn structures, and grinding out small advantages in the endgame.",
+      "description": "White trades queens on move eight and heads straight for an endgame, which many King's Indian players would rather avoid. Black recaptures with the rook, and White can then jump to d5 with a knight, attacking the knight on f6 and the pawn on c7. The pawns on e4 and e5 fix the centre, so most of the play is about the open d-file and the d5-square. Black's bishop on g7 is shut in behind the e5-pawn for now, but the position is close to equal and Black has nothing weak to defend.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -91337,10 +91337,10 @@
         "Queenless Middlegame"
       ],
       "common_plans": [
-        "White: Control the d-file with the rook (after 8...Rxd8), use the e4-pawn to restrict Black's pieces, and slowly build pressure on the queenside with moves like b4.",
-        "Black: Challenge White's central space with ...c6, maneuver the knight via ...Na6-c7-b5 to control key squares, and activate the powerful g7 bishop.",
-        "Both: Fight for control of the critical d5 square, which White wants to occupy and Black wants to neutralize.",
-        "Black: Create counterplay by targeting White's e4 pawn or expanding on the queenside with ...a5-a4."
+        "White: After 8...Rxd8, play Nd5 to attack c7 and f6 before Black has time for ...c6.",
+        "Black: Recapture with ...Rxd8, and if a knight lands on d5, cover c7 with ...Rd7 or trade the knight off. Then use ...c6 to challenge White's hold on d5.",
+        "Both: Fight for control of the critical d5 square, which White wants to occupy and Black wants to neutralise.",
+        "Black: Play ...a5 to hold back White's b-pawn, so that a knight can settle on c5 by way of a6 or d7 and press on the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:00:18.528Z"

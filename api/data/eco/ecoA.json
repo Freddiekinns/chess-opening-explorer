@@ -53867,7 +53867,7 @@
     "name": "English: Botvinnik System, 6...Nge7 7.Nge2",
     "scid": "A26",
     "analysis_json": {
-      "description": "The Botvinnik System is a highly strategic and flexible setup for White within the English Opening. By creating a solid pawn structure with e4 and d3, White prepares for a methodical kingside attack, often spearheaded by the f2-f4-f5 pawn advance. This opening is ideal for patient, strategic players who enjoy building up pressure slowly and excel at executing long-term plans rather than engaging in immediate tactical skirmishes.",
+      "description": "The Botvinnik System is easy to recognise by its pawns on c4, d3 and e4. They clamp down on d5 and leave a hole on d4, a trade White is happy to make. The knight goes to e2 so that the f-pawn can advance. White can then play on either wing, with f4 on the kingside or b4 on the queenside. Black has copied much of the set-up and can answer with an f-pawn push of the same kind. The game is about equal, and knowing where the pieces belong is worth more than remembering moves.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -53907,10 +53907,10 @@
         "The f4-f5 pawn break"
       ],
       "common_plans": [
-        "White's primary plan is to launch a kingside attack with f2-f4-f5, opening lines against the Black king.",
-        "White aims to maintain firm control over the central d5 square, restricting Black's pieces.",
-        "Black often responds by challenging White's center, typically with the ...f5 pawn break or by preparing ...d5.",
-        "Black can also seek counterplay on the queenside with moves like ...a6 and ...b5 to undermine White's structure."
+        "White: Castle and prepare f4, which opens the f-file or gains space if Black lets the pawn go on to f5.",
+        "White: Put a knight on d5, and expand on the queenside with Rb1 and b4.",
+        "Black: Castle and play ...f5 to challenge e4 before White gets f4 in.",
+        "Black: Use the hole on d4 for a knight, supported by the e5-pawn. If White takes it, recapturing with that pawn opens the diagonal for the g7-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:47:18.580Z"
@@ -82326,7 +82326,7 @@
     "name": "Modern: Averbakh, 4...e5 5.dxe5 dxe5",
     "scid": "A42v",
     "analysis_json": {
-      "description": "This variation of the Averbakh System leads to a highly strategic and often quiet game. The central pawn exchange frequently results in an early trade of queens (after 6.Qxd8+), transposing into a complex queenless middlegame or endgame. This opening is perfect for patient, positional players who enjoy subtle maneuvering, understanding pawn structures, and leveraging the unique situation of Black's king becoming an active piece early in the game.",
+      "description": "Trading pawns on e5 lets White swap the queens and stop Black from castling. That sounds alarming, but with the queens gone the king is quite safe, and it often finds a good home on c7. White has a little more space and develops faster. Black has a long-term trump, because White's pawn on c4 has left a hole on d4 that a knight can use. The result is an endgame with most pieces still on the board. It suits those who would rather outplay someone slowly than attack.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -82368,10 +82368,10 @@
         "Space Advantage vs. Solidity"
       ],
       "common_plans": [
-        "White aims to use their space advantage and quicker development to pressure Black, often by controlling the d-file and targeting potential weaknesses.",
-        "Black seeks to neutralize White's initiative, solidify their position (often with ...c6), and use their active king and powerful g7-bishop to outmaneuver White in the resulting endgame.",
-        "Both sides fight for control of the open d-file, which often becomes the main theater of operations for the rooks.",
-        "Black often repositions the king to c7 or e7 to improve its safety and connect the rooks, treating the position like a pure endgame from the start."
+        "White: Play 6.Qxd8+ Kxd8, then develop fast with Nf3 and Be3 and castle queenside with check on the d-file.",
+        "Black: Play ...c6 to keep White's pieces out of d5 and b5, and put the king on c7.",
+        "White: Use f4 to attack the e5-pawn and open lines while Black's king is still in the middle.",
+        "Black: Bring a knight to d4, the square White's c-pawn can no longer cover, or to c5 to hit e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:25:17.041Z"
@@ -129192,7 +129192,7 @@
     "name": "Benoni: Classical, 7...a6 8.a4 Bg4 9.Be2",
     "scid": "A70c",
     "analysis_json": {
-      "description": "This line of the Classical Benoni leads to a strategically rich and complex struggle. Black immediately challenges White's central control by pinning the f3-knight, aiming to disrupt White's development and create counterplay. The game revolves around the classic Benoni theme of White's central space advantage versus Black's queenside pawn majority, making it ideal for dynamic, strategic players who thrive in imbalanced positions and enjoy long-term planning.",
+      "description": "Black brings the bishop out to g4 to face the knight on f3 before finishing development, and there is a sound reason for it. The bishop on c8 is often a problem piece in the Benoni, and trading it for a knight gives Black's other pieces more room. White's pawn on a4 has already slowed down the push of Black's b-pawn. White has a strong centre and will keep the bishop pair if Black trades. That should be worth a small advantage. Black still has the usual Benoni chances, with a bishop coming to g7 and an extra pawn on the queenside.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -129232,10 +129232,10 @@
         "Prophylaxis against pawn breaks"
       ],
       "common_plans": [
-        "White: Castle, play h3 to break the pin, and prepare a central or kingside expansion, often with f4, while restraining Black's ...b5 break.",
-        "Black: Complete development with ...Nbd7 and ...O-O, decide whether to exchange on f3 (Bxf3), and meticulously prepare the ...b5 pawn break to activate the queenside.",
-        "White: Target the potentially weak d6 pawn and use the space advantage to launch a kingside attack.",
-        "Black: Use the fianchettoed bishop on g7 and the pressure from the pin to generate counterplay against White's center."
+        "White: Castle and play Nd2, which offers a bishop trade and sends the knight towards c4 to attack d6.",
+        "Black: Take on f3 to be rid of the c8-bishop's problems, then finish with ...Bg7, ...O-O and ...Nbd7.",
+        "White: If Black takes on f3, use the bishop pair and prepare f4 and e5 to open the position.",
+        "Black: Prepare ...b5 with ...Rb8 and put a rook on e8 to press on the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:46:18.733Z"

@@ -56854,5 +56854,65 @@
     "verdict": "fixed",
     "contentHash": "0d126bcb870371f2",
     "notes": "Plan 3's g3 fianchetto ignores the c4-pawn; the main lines 6...e6 and 6...Bc8 are now in the plans."
+  },
+  "r1bqk1nr/pp1pppbp/2n3p1/8/2P1P3/1N6/PP3PPP/RNBQKB1R b KQkq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "87cd1ff15d3c2c71",
+    "notes": "Plan 1 pushed b4 through White's own knight on b3; plan 3's c5 is covered once Black plays ...d6. Plans rewritten around ...a5."
+  },
+  "rnb1k2r/pp2ppbp/6p1/q1p5/3PP3/2P1B3/P2Q1PPP/R3KBNR w KQkq - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "da88aa4a576b5a55",
+    "notes": "Plan 1 was not specific to 8...Qa5; the queen trade after ...cxd4 and the d5 push were missing."
+  },
+  "rnbqk1nr/ppp2pbp/6p1/4p3/2P1P3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "760fc43407fa0f97",
+    "notes": "Plans were vague and repeated each other; the c4-pawn's hole on d4 and White's f4 were missing."
+  },
+  "r1b1kbnr/ppp3pp/2N5/1B4q1/4p3/8/PPPP1PPP/R1BQK2R w KQkq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "516758336358a9b8",
+    "notes": "Plan 3 had White castling after Qe2; the main point is 8.Qe2 Nf6 9.f4 returning nothing and hitting the queen. Plan 4 was generic."
+  },
+  "r2qk2r/pp3ppp/2n1pn2/3p1b2/1b1P1B2/1QN1PN2/PP3PPP/R3KB1R w KQkq - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "eeb6079efc395a79",
+    "notes": "Plan 1's a3 only invites a trade; the normal 9.Bb5 and 9.Ne5 against c6 were missing. Plan 2's ...a4 is not simple with the queen on b3."
+  },
+  "1rbq1rk1/1p2ppbp/p2p1np1/n1pP4/2P5/2N3P1/PPQNPPBP/R1B2RK1 w - - 2 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e4f6b0c704824490",
+    "notes": "Both plans were partly right; the usual b3 and Bb2 against ...b5 and Black's ...Bh6 and ...e5 were missing."
+  },
+  "r1bqk2r/ppp1npbp/2np2p1/4p3/2P1P3/2NP2P1/PP2NPBP/R1BQK2R b KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "64b881a2f5471910",
+    "notes": "Plan 1 made f5 the whole plan; White's queenside b4 and Black's ...Nd4 were missing."
+  },
+  "r1bqkb1r/5p1p/p1np4/1B1Npp2/4P3/N7/PPP2PPP/R2QK2R b KQkq - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a15cc843a7ea4da1",
+    "notes": "Overview placed the sacrifice on the kingside; it breaks the queenside to reach c7. Plan 3 was empty."
+  },
+  "rn1qkb1r/pbp2ppp/1p2p3/3n4/3P4/P1N2N2/1PQ1PPPP/R1B1KB1R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "7c644ad33b2083d0",
+    "notes": "Plan 3 had the queen recapturing on d5 (it is c3)."
+  },
+  "rn1qkb1r/1p3p1p/p2p1np1/2pP4/P3P1b1/2N2N2/1P2BPPP/R1BQK2R b KQkq - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8869bc711ab82411",
+    "notes": "Plans 2 and 4 treated the bishop as already on g7; the ...Bxf3 trade and Nd2-c4 were missing."
   }
 }

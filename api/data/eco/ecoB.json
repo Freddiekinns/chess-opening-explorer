@@ -78766,7 +78766,7 @@
       "ct": "Sicilian Defense, Lasker-Pelikan Variation"
     },
     "analysis_json": {
-      "description": "The Peresypkin's Sacrifice is a hyper-aggressive and speculative piece sacrifice by White, aiming to rip open the Black kingside after ...gxf6. The game immediately becomes a razor-sharp, tactical melee where White attacks the weakened Black king, while Black uses their central pawn mass and rapid development to generate a powerful counterattack. This opening is for fearless, tactical players who thrive in chaotic, unbalanced positions and are comfortable with high-risk, high-reward scenarios.",
+      "description": "In the main Sveshnikov Black pushes ...b5 to keep White's knight out of play on a3. Peresypkin's answer is to give up a bishop for that pawn. After Black takes back, the knight from a3 jumps to b5, and with the other knight on d5 it is ready to give a nasty check on c7. White gets two pawns and a strong attack for the piece, because Black's king can't easily castle. Black isn't lost by any means, but every defensive move has to be the right one. It's a dangerous weapon against someone who hasn't studied it.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -78812,10 +78812,10 @@
         "Attack on the King"
       ],
       "common_plans": [
-        "White: Develop a swift attack against the exposed Black king, using the Nd5 as a key anchor and targeting the weak light squares.",
-        "Black: Survive the initial attack, complete development, and use the central pawn majority and open g-file to launch a decisive counterattack.",
-        "White: Prevent Black from consolidating and coordinating their pieces, aiming to keep the position chaotic to press the attack.",
-        "Black: Trade pieces to diffuse White's initiative and aim for an endgame where the extra piece will be decisive."
+        "White: After 11...axb5, play 12.Nxb5 to threaten a knight check on c7, which hits the king and rook.",
+        "Black: Take the bishop, then meet the threat to c7 with an active rook move such as ...Ra4 rather than passive defence.",
+        "White: Bring the queen to h5 to attack f7 and f5 while Black's king is stuck in the centre.",
+        "Black: Once the king has stepped to d7, play ...Ne7 to trade off the d5-knight, since the attack depends on both white knights. Played too early, it allows mate on f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:16:21.734Z"
@@ -84913,7 +84913,7 @@
     "name": "Sicilian: Maroczy Bind, 6.Nb3",
     "scid": "B37b",
     "analysis_json": {
-      "description": "The Maroczy Bind is a positional system against the Sicilian Dragon setup, characterized by White's c4 and e4 pawns clamping down on the d5 square. This structure leads to a strategic, maneuvering game where White aims to use a space advantage to slowly squeeze Black, while Black seeks to undermine White's center and create counterplay on the queenside. The 6.Nb3 variation is a modern and flexible approach, making it ideal for patient players who enjoy strategic battles and accumulating small advantages.",
+      "description": "White has the Maroczy Bind, with pawns on c4 and e4 that make it hard for Black to free the game with ...d5. By moving the knight from d4 to b3, White avoids a trade that would help Black, who has less room. The knight isn't at its best there, though, and it can be chased by the a-pawn. Black gets easy development and can aim at the queenside squares that White's pawns have left behind. White's edge is small, and the game usually turns on whether White can put the extra space to use.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -84955,10 +84955,10 @@
         "The 'Hedgehog' formation for Black"
       ],
       "common_plans": [
-        "White: Expand on the queenside with a3 and b4, control the center, and prepare for a potential kingside attack.",
-        "Black: Prepare the ...b5 pawn break to challenge White's c4 pawn and create queenside counterplay.",
-        "White: Maneuver the b3 knight to c5 or a5 to increase pressure on Black's position.",
-        "Black: Complete development with ...Nf6, ...O-O, and ...d6, adopting a solid 'Hedgehog' setup to wait for an opportunity to strike back."
+        "White: Develop with Nc3, Be2 and O-O, then play f3 and Be3 to make the centre secure.",
+        "Black: Play ...a5 and threaten to push again with ...a4, which drives the b3-knight away or makes White answer with a4.",
+        "White: If Black plays ...a5, stop the pawn with a4 and use the b5-square for a knight.",
+        "Black: Develop with ...Nf6, ...d6 and ...O-O, then bring a knight to b4 or c5 to press on White's light squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:51:10.705Z"

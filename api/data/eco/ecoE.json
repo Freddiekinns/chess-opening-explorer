@@ -8870,7 +8870,7 @@
       "chronos": "Catalan: closed, Qc2 & b3"
     },
     "analysis_json": {
-      "description": "The Closed Catalan is a sophisticated and highly strategic system where White exerts long-term pressure with the fianchettoed bishop against Black's solid central fortress. The game revolves around subtle maneuvering and the timing of key pawn breaks, rather than immediate tactical fireworks. This opening is perfect for patient, positional players who excel at accumulating small advantages and understanding deep strategic concepts.",
+      "description": "In this quiet Closed Catalan White protects the pawn on c4 with 8.b3, so Black can no longer take it and hold on to it. White can finish developing in peace, with the bishops on b2 and g2 looking across the board. Black's position is compact and has no weaknesses, but the pieces have little room. Most games turn on whether White gets e4 in under good conditions, or Black frees the position with ...c5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -8911,8 +8911,8 @@
         "Queenside expansion"
       ],
       "common_plans": [
-        "White aims to prove the strength of the Bg2, often by preparing the e4 pawn break or by applying queenside pressure with moves like a4-a5.",
-        "Black seeks to neutralize White's bishop, complete development, and achieve a liberating pawn break with either ...c5 or ...e5 to challenge White's central control."
+        "White: Finish development with Bb2, Nc3 and Rd1, then play e4 to open the centre for the g2-bishop.",
+        "Black: Play ...b6 and develop the bishop to b7 or a6, put a rook on c8, and free the position with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:36:36.548Z"
@@ -52638,7 +52638,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Schlechter Defense within the Nimzo-Indian is a highly respected and solid system, leading to a strategically complex game. Black's key idea is to fianchetto the light-squared bishop with ...b6 and ...Bb7, controlling the crucial e4-square and the long diagonal. This opening is perfect for patient, positional players who enjoy maneuvering, understanding subtle pawn structures, and accumulating small, long-term advantages rather than seeking immediate tactical confrontations.",
+      "description": "Black prepares to develop the bishop to b7, from where it helps control the important e4-square. It's a solid set-up in which every black piece has a natural place. White has a slightly freer position and the bishop on d3 looking at Black's king. The early middlegame is often about whether White can use the e5-square for a knight and start an attack before Black strikes at the centre with ...c5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -52679,10 +52679,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black: Complete the fianchetto with ...Bb7, challenge the center with a timely ...c5, and maintain a solid structure while preparing for potential queenside counterplay.",
-        "White: Resolve the central tension (e.g., with cxd5 exd5), complete development, and use the space advantage to either prepare a kingside attack or expand on the queenside.",
-        "Black: Neutralize White's central control and bishop pair potential, aiming for a favorable endgame where the solid structure shines.",
-        "White: Often plays a3 to question the b4-bishop, followed by developing the queen to c2 to support the center and connect the rooks."
+        "Black: Complete the fianchetto with ...Bb7, develop with ...Nbd7, and challenge the centre with a timely ...c5.",
+        "White: Trade with cxd5 and, after ...exd5, castle and settle a knight on e5. Support it with f4 and use the d3-bishop for a kingside attack.",
+        "Black: Play ...Ba6 instead of ...Bb7 when a trade of light-squared bishops is useful, as it removes White's best attacking piece.",
+        "White: Play a3 to question the b4-bishop. If Black takes on c3, White gets the bishop pair and can prepare e4 with Qc2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:03:47.863Z"
@@ -68002,7 +68002,7 @@
       "ct": "King's Indian Defense, Fianchetto Variation"
     },
     "analysis_json": {
-      "description": "The Long Variation of the King's Indian Fianchetto is a sophisticated and highly strategic battleground. Unlike more aggressive KID lines, this variation leads to a complex maneuvering game where both sides fight for subtle advantages. Black's key move 11...a5 aims to restrict White's queenside expansion and create long-term counter-chances, making this opening ideal for patient, strategic players who excel in understanding deep positional nuances and long-term planning.",
+      "description": "This is a classic position from the Fianchetto King's Indian. Black has given up the centre by trading on d4, and in return the pieces are active: the rook on e8 and the knight on c5 both press on White's pawn on e4. With 11...a5 Black secures the knight, because White can't easily chase it away with b4. White has more space and a potential target on d6. White tries to keep everything protected while slowly pushing Black back.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68045,7 +68045,7 @@
       ],
       "common_plans": [
         "White aims to consolidate their space advantage, often with moves like b3 and a3 to prepare the b4 pawn break, while improving their piece coordination and targeting the d6 pawn.",
-        "Black seeks to create queenside counterplay using the a-pawn as a wedge (...a4), puts pressure on the e4-pawn with the knight on c5 and rook on e8, and may reroute the f6-knight to support the position."
+        "Black: Use the a-pawn as a wedge with ...a4, keep the pressure on e4 with the c5-knight and the e8-rook, and move the f6-knight to d7 to open the g7-bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:28:46.797Z"
@@ -74639,7 +74639,7 @@
     "name": "King's Indian: Averbakh, 6...c6",
     "scid": "E73j",
     "analysis_json": {
-      "description": "The Averbakh with 6...c6 is a highly strategic and solid variation of the King's Indian Defense. Black adopts a patient and flexible setup, preparing to challenge White's central control with either a queenside expansion (...b5) or a direct pawn break (...d5). This opening leads to a complex, slow-burning positional battle, ideal for players who excel at long-term planning, maneuvering, and understanding subtle shifts in pawn structure.",
+      "description": "Black meets the Averbakh with a flexible pawn move. The pawn on c6 doesn't attack anything yet, but it supports two advances, ...b5 on the queenside and ...d5 in the centre. White has the bigger centre and a bishop on g5 that discourages Black from the usual kingside attack. Black waits to see where White puts the pieces before choosing a break. The game tends to build slowly.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -74679,8 +74679,8 @@
         "Dark-Square Control"
       ],
       "common_plans": [
-        "For Black: Prepare and execute the ...b5 pawn break to gain queenside space and pressure c4. Maneuver the queen's knight via ...Na6-c7 to support the queenside. Prepare a central challenge with ...d5, often preceded by ...Qb6 or ...Qc7.",
-        "For White: Solidify the center, often with Qd2 and f3. Decide on the timing of Bxf6, which concedes the bishop pair but creates structural weaknesses for Black. Counter Black's queenside play with a3 and b4, or seek a central breakthrough with d5."
+        "Black: Prepare ...b5 to gain queenside space and put pressure on c4, either with ...a6 or by bringing the b8-knight to c7 via a6, where it also supports ...d5.",
+        "White: Play Qd2 to support the g5-bishop and prepare Bh6, develop with Nf3 and castle. Meet ...b5 with a3 to keep the c3-knight secure, and look for a central advance with e5 or d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:09:00.880Z"

@@ -20811,7 +20811,7 @@
       "ct": "Zukertort Defense, Drunken Cavalry Variation"
     },
     "analysis_json": {
-      "description": "The Zukertort Opening: Drunken Cavalry Variation is a highly eccentric and provocative system where Black immediately places both knights on the rim of the board. This approach completely cedes the center and the initiative to White in exchange for steering the game into bizarre, uncharted territory. It is an opening for audacious, creative players who thrive on chaos and psychological warfare, willing to accept a positionally dubious setup to completely baffle their opponent.",
+      "description": "The Drunken Cavalry is more of a joke than a serious opening. Black puts both knights on the edge of the board, where they control few squares, and leaves the whole centre to White. Nothing is lost at once, but White gets more space and easy development without having to do anything clever. Black's hope is that the odd position tempts White into overreaching, or simply that it's fun to play.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -20850,10 +20850,10 @@
         "Fighting for Initiative"
       ],
       "common_plans": [
-        "White: Seize the full center with d2-d4, develop rapidly, and punish Black's awkward piece placement.",
-        "Black: Attempt to undermine White's center from the flanks, often with fianchettos (...g6, ...b6) and hope to create tactical chaos.",
-        "White: Use the massive space advantage to launch a decisive attack before Black can consolidate.",
-        "Black: Re-route the poorly placed knights to more active squares and seek counter-play against a potentially overextended White position."
+        "White: Seize the full centre with d2-d4, which also attacks the h6-knight with the c1-bishop, then develop normally with Nc3 and castle.",
+        "Black: Attempt to undermine White's centre from the flanks, usually with ...g6 and ...Bg7 followed by ...c5 or ...d6.",
+        "White: Look for Bxa6 or Bxh6 when Black has to recapture with a pawn, since the doubled pawns on the edge are a lasting weakness.",
+        "Black: Bring the knights back into play, the a6-knight to c7 once the c-pawn has moved, and the h6-knight to f7 after ...f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:13:00.732Z"
@@ -30298,7 +30298,7 @@
     "name": "Reti: Advance, Anglo-Polish, 3...g6",
     "scid": "A09c",
     "analysis_json": {
-      "description": "This variation of the Reti is a sharp, hypermodern battleground where White immediately challenges Black's central pawn from the flank. Black's fianchetto setup aims to solidify their space advantage, leading to a strategically complex game focused on pawn structure and long-term plans rather than immediate tactical fireworks. This opening is ideal for sophisticated, strategic players who enjoy dynamic imbalances and fighting for the initiative from non-standard positions.",
+      "description": "Black has pushed the d-pawn to d4 to gain space, and White attacks it from the side instead of head-on. The pawn on b4 stops Black from supporting d4 easily with ...c5 and leaves b2 free for a bishop aimed straight at the d4-pawn. Black answers by preparing a bishop on g7 to protect it. The question for the next few moves is whether that pawn is a strong point or a target.",
       "style_tags": [
         "Hypermodern",
         "Strategic",
@@ -30340,8 +30340,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Play Bb2 to pressure d4, prepare the e3 pawn break, and control key central squares.",
-        "Black: Solidify the d4-pawn, complete the kingside fianchetto with ...Bg7, and use the space advantage to develop an initiative."
+        "White: Play Bb2 to put pressure on d4, then prepare the e3 pawn break to trade off or win the d4-pawn.",
+        "Black: Defend the d4-pawn with ...Bg7, and hit the b4-pawn with ...a5 so that White's queenside has to commit itself."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:06:21.058Z"
@@ -154101,7 +154101,7 @@
       "scid": "Dutch: 2.g3"
     },
     "analysis_json": {
-      "description": "The Dutch Leningrad is a sharp and ambitious defense where Black immediately challenges the center with 1...f5 and prepares to fianchetto the king's bishop. This system leads to highly complex, imbalanced positions, often resulting in a race where White attacks on the queenside while Black launches a direct assault on the kingside. It is an ideal choice for aggressive, creative players who are comfortable with double-edged positions and are not afraid to take calculated risks to fight for the initiative from the very beginning.",
+      "description": "The Leningrad is the liveliest version of the Dutch Defence. Black uses the f-pawn to control e4 and adds a bishop on g7, much as in a King's Indian. The f-pawn gives Black space and attacking chances on the kingside, but moving it also loosens the king's cover and weakens some light squares. White usually develops the bishop to g2 and plays in the centre and on the queenside. The positions are unbalanced, and both sides get chances.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -154144,8 +154144,8 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "Black: Prepare a kingside attack with moves like ...Nf6, ...Bg7, ...0-0, and often ...Qe8 followed by a pawn storm (...g5) or a central break (...e5).",
-        "White: Control the center with c4 and the e4 pawn break. Exploit Black's potential weaknesses on the light squares and the e6-pawn. Often develops an attack on the queenside to counter Black's kingside ambitions."
+        "Black: Develop with ...Nf6, ...Bg7, ...d6 and ...O-O, then play ...Qe8 to support the ...e5 break and bring the queen closer to the kingside.",
+        "White: Develop with Bg2, c4 and Nc3, and use a pawn on d5 to hold back ...e5 and make the e6-square weak. Then expand on the queenside with b4, or prepare the e4 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:25:31.958Z"

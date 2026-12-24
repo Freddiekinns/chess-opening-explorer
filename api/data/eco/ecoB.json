@@ -19934,7 +19934,7 @@
     "name": "Alekhine: Four Pawns Attack, Fahrni Variation",
     "scid": "B03l",
     "analysis_json": {
-      "description": "The Four Pawns Attack against the Alekhine Defense is one of White's most ambitious and aggressive responses, creating a massive pawn center. Black's strategy revolves around immediately challenging and undermining this center, as seen with the active development of both bishops to f5 and b4. The resulting positions are typically sharp, double-edged, and tactical, where White's space advantage is pitted against Black's active pieces and counter-attacking potential. This opening is perfect for players who thrive in complex, dynamic battles and enjoy fighting for the initiative from the very beginning.",
+      "description": "White pushed four pawns up the board against the Alekhine and still has three of them, on c4, d4 and e5, giving a big share of the space. Black has developed both bishops actively and wants to hit that centre before White is ready. White's last move offers a trade of bishops and prepares to castle, after which the space really tells. Black is under some pressure here and can't afford slow moves. The attack on d4 has to come soon.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -19975,8 +19975,8 @@
         "Exploiting Overextension"
       ],
       "common_plans": [
-        "White: Solidify the center (e.g., Be3, a3), complete development, and use the space advantage to launch a kingside attack.",
-        "Black: Increase pressure on the d4/e5 pawns, often with ...Nc6, exploit the pin on c3, and prepare a central pawn break like ...c5 to dismantle White's structure."
+        "White: Castle quickly, and if the bishops are traded on d3, recapture with the queen. Once Black has played ...c5, no pawn guards the d6-square, so the c3-knight can head there through the e4-square.",
+        "Black: Hit the centre at once with ...c5, while White is still uncastled. Slower moves let White settle and use the extra space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:20:42.314Z"
@@ -129809,7 +129809,7 @@
     "name": "Sicilian: Dragon, Yugoslav, Main Line, 12.h4 Nc4: 14.g4",
     "scid": "B78h",
     "analysis_json": {
-      "description": "This line represents the pinnacle of the Yugoslav Attack, one of the sharpest and most theoretically debated openings in chess. White initiates a direct pawn storm against the Black king with g4, committing to a no-holds-barred attack. This opening is a pure race between White's kingside assault and Black's queenside counterplay, making it ideal for fearless, tactical players who excel in calculating complex, double-edged positions.",
+      "description": "This is the Yugoslav Attack against the Dragon, with the kings castled on opposite sides and both attacks under way. White has given up a bishop to remove the knight that landed on c4, and now pushes the g-pawn to support the h-pawn. Black's rook has recaptured on c4 and points down the c-file at the white king. From here it's a straight race. White wants an open h-file, Black wants to tear away the pawns in front of the king on c1, and a slow move by either side is usually punished.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -129854,10 +129854,10 @@
         "The Exchange Sacrifice"
       ],
       "common_plans": [
-        "White: Continue the pawn storm with h5 and g5 to rip open the h- and g-files, aiming for a decisive mating attack against the Black king.",
-        "Black: Generate powerful counterplay on the queenside, often centered around the classic exchange sacrifice ...Rxc3 to destroy White's pawn cover and expose the king.",
-        "White: Maneuver the queen to h2 or g2 to support the attack and prevent Black's counter-sacrifices.",
-        "Black: Use the powerful Dragon bishop on g7 to control key diagonals and pressure White's queenside."
+        "White: Push h5 and trade pawns there or on g6 to open the h-file, then bring the queen to h2 to join the rook. Don't rush Bh6, because the bishop on e3 guards the d4-knight.",
+        "Black: Bring the queen to a5 and the other rook to c8, and look for the exchange sacrifice ...Rxc3 to break up White's king position.",
+        "White: If Black's queen comes to a5, chase it with Nb3, and put the king on b1 to guard the a2-pawn before Black can sacrifice on c3.",
+        "Black: Push ...b5-b4 to chase the c3-knight, or play ...h5 to slow White's attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:10:06.156Z"
@@ -137154,7 +137154,7 @@
       "eco_js": "Sicilian Defense: Scheveningen Variation, Classical Variation, Paulsen Variation, 8. Be3 d6 9. f4"
     },
     "analysis_json": {
-      "description": "The Classical Scheveningen is a battleground of profound strategic depth, epitomizing the classic Sicilian struggle of White's central space and kingside attacking chances against Black's solid 'small center' and queenside counterplay. It leads to a tense, complex middlegame where understanding pawn structures and long-term plans is paramount. This opening is perfect for versatile, strategic players who are comfortable navigating both quiet maneuvering and sharp, double-edged positions.",
+      "description": "This is the classical way to meet the Scheveningen, with White's bishop on e2, the king castled short and the pawn already on f4. Black's pawns on d6 and e6 look modest, but they keep White's pieces out of d5 and f5. White usually swings the queen over to g3 and builds up against the king. Black isn't in a hurry and will castle, finish developing and then use the half-open c-file. Neither side has to rush, yet one careless pawn move can change everything.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -137195,8 +137195,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack with f4-f5 and sometimes g4-g5, control the center, and restrain Black's queenside expansion.",
-        "Black: Prepare and execute the ...b5 pawn break to gain queenside space and challenge White's center, control the d5 square, and create counterplay."
+        "White: Bring the queen to g3 by way of e1, tuck the king on h1, and then choose between e5 and f5 to open lines against the king.",
+        "Black: Develop with ...Be7, ...O-O and ...Bd7, then play ...b5. Trading knights on d4 first often makes the push easier."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:46:54.282Z"
@@ -162682,7 +162682,7 @@
       "chronos": "Sicilian: Scheveningen, classical"
     },
     "analysis_json": {
-      "description": "The Sicilian Scheveningen is a strategically rich and flexible defense characterized by Black's 'small center' with pawns on d6 and e6. This setup provides a solid, resilient structure while preparing for counterplay on the queenside or in the center. The game often becomes a dynamic struggle between White's kingside attack, fueled by a space advantage, and Black's patient, multi-faceted counter-punching strategy. It is ideal for sophisticated players who enjoy complex, double-edged positions and excel at long-term strategic planning.",
+      "description": "The Scheveningen is built on Black's small centre, the pawns side by side on d6 and e6. They give up space but leave White with nothing easy to attack. White has the more active pieces and a pawn on f4 ready to go further, so the first threats usually come on the kingside. Black plays on the other wing, where the c-file is half open and the b-pawn can run at the knight on c3. It takes patience to play well with either colour.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -162724,8 +162724,8 @@
         "Pawn Breaks (...d5, e5)"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack with g4-g5 to pressure Black's king, while using the space advantage to restrict Black's pieces.",
-        "Black: Launch a queenside minority attack with ...b5-b4 to undermine White's central control and create weaknesses.",
+        "White: Attack on the kingside, either with the queen on g3 or with the g-pawn, where g4-g5 chases the knight from f6.",
+        "Black: Play ...b5-b4 to drive away the c3-knight, which guards the e4-pawn.",
         "White: Prepare the e4-e5 pawn break to challenge Black's central pawn duo and open lines towards the king.",
         "Black: Prepare the ...d6-d5 central thrust to liquidate White's central dominance and free the position."
       ],

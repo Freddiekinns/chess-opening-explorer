@@ -49022,7 +49022,7 @@
       "scid": "Nimzo-Indian: Nimzowitsch, 5.Ne2 Ne4"
     },
     "analysis_json": {
-      "description": "The American Variation is a sharp and provocative line against the solid 4.e3, 5.Ne2 setup in the Nimzo-Indian. Black's early 5...Ne4 immediately creates tactical tension, challenging White's central control and leading to complex, double-edged positions. This opening is ideal for dynamic players who are comfortable with concrete calculation and fighting for the initiative from the outset, rather than engaging in slow strategic maneuvering.",
+      "description": "Black leaps into e4 with the knight, adding a second attacker to the white knight on c3. White has prepared for this, because the knight on e2 can recapture on c3 and keep the pawns healthy. The struggle is over the e4-square. If Black can hold it with a bishop on b7 and perhaps a pawn on f5, the game is comfortable. If White chases the knight away or trades it on good terms, White keeps more space and often the two bishops.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -49063,10 +49063,10 @@
         "Fight for the initiative"
       ],
       "common_plans": [
-        "White: Challenge and remove the Ne4 (often with Qc2 and f3), consolidate the center, and exploit any positional concessions made by Black.",
-        "Black: Solidify the Ne4, complete the fianchetto with ...Bb7 to pressure e4, and create counterplay by disrupting White's coordination.",
-        "Black: Trade the Ne4 for the Nc3 knight to damage White's pawn structure, creating long-term weaknesses.",
-        "White: After driving away the Ne4, use the central pawn majority to launch an attack or gain a lasting space advantage."
+        "White: Attack the e4-knight with Qc2, then play a3 to make the b4-bishop choose. After trades on c3 White has the bishop pair.",
+        "Black: Back up the knight with ...Bb7 and ...f5, castle, and keep White's pawns from taking over the e4-square.",
+        "Black: Trade on c3 before the knight is driven back, then set up with ...d6 and ...Nd7, giving up the bishop pair for quick development.",
+        "White: Once the e4-knight has gone, use f3 to support a broad pawn centre with pawns on d4 and e4 together."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:44:38.643Z"
@@ -65326,7 +65326,7 @@
     "name": "King's Indian: Fianchetto, Panno, 8.h3 Rb8 9.e4",
     "scid": "E63k",
     "analysis_json": {
-      "description": "This variation of the King's Indian Fianchetto system leads to a highly complex and dynamic struggle. White's central push with 9.e4 directly challenges Black's Panno setup, creating a tense situation where strategic plans clash. The game revolves around White's central control versus Black's queenside expansion, making it ideal for sophisticated players who thrive in strategically rich positions with sharp tactical undercurrents.",
+      "description": "White has taken the centre with pawns on c4, d4 and e4, and the little move h3 keeps Black's bishop off g4. Black's rook has gone to b8 for one reason, to push the b-pawn and attack the c4-pawn, which holds White's centre together on that side. White is happy to let it happen, because extra space means the pieces have better squares. Most games are decided by who gets more from the opened queenside, or by a well-timed push of White's e- or d-pawn.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -65367,10 +65367,10 @@
         "Control of the Long Diagonal"
       ],
       "common_plans": [
-        "White aims to consolidate central control, often with moves like Be3 and Qd2, and restrain Black's queenside counterplay before considering kingside action.",
-        "Black's primary plan is to execute the ...b5 pawn break to open lines on the queenside and undermine White's center.",
-        "A key decision for Black is whether to challenge the center directly with ...e5, which fundamentally changes the pawn structure and nature of the game.",
-        "White often prepares to meet ...b5 with a4, clamping down on the queenside, or allows it and seeks to exploit the resulting weaknesses."
+        "White: Support the centre with Be3 and Re1, then use the space with e5 or d5, which drives a black knight away.",
+        "Black: Play ...b5 straight away to attack c4. After the trade on b5 the a-pawn recaptures, and ...b4 can chase the c3-knight.",
+        "Black: The other choice is ...e5. If White closes the centre with d5, the c6-knight goes to e7 and Black prepares ...f5.",
+        "White: Answer ...b5 by trading pawns there and then play Re1, so that the c3-knight can go to d5 or e2 when Black's b-pawn attacks it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:14:20.753Z"
@@ -95588,7 +95588,7 @@
       "icsbot": "Donner Variation, KID "
     },
     "analysis_json": {
-      "description": "The Donner Defense is a solid and flexible system within the King's Indian Orthodox Variation, characterized by the waiting move 7...c6. Instead of immediately challenging the center with ...Nc6, Black bolsters the d5-square and prepares for queenside expansion, leading to a strategically complex game. This opening is perfect for patient, strategic players who enjoy maneuvering and understanding deep positional concepts, often sidestepping the sharpest theoretical lines for a more nuanced battle.",
+      "description": "Black waits with a small pawn move instead of developing the queen's knight to c6. The pawn on c6 covers d5 and leaves White to decide what to do in the centre. If White pushes the d-pawn past, the game closes up and Black will nibble at the pawn chain. If White waits, Black can trade on d4 and put pressure on the pawn on e4. It's less common than the famous kingside attacks in the King's Indian, and rather more flexible.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -95628,8 +95628,8 @@
         "Pawn Structure Transformation"
       ],
       "common_plans": [
-        "Black: Prepare queenside counterplay with ...a6 and ...b5, often after an ...exd4 exchange. Alternatively, keep the center tense and prepare the traditional ...f5 kingside attack.",
-        "White: Either close the center with d5 and expand on the queenside with c5, or maintain central flexibility with 8. Re1, aiming to control the d-file and restrict Black's breaks."
+        "Black: If White keeps the centre open, play ...exd4 and ...Re8 to attack e4, and look for a chance to push ...d5.",
+        "White: Gain space with d5, or play Re1 to protect e4 and keep the centre flexible. If Black trades on d4, recapture with the knight and add Bf3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:23:41.000Z"

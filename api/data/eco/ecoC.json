@@ -49025,7 +49025,7 @@
       "ct": "King's Gambit, Panteldakis Countergambit"
     },
     "analysis_json": {
-      "description": "The Shirazi Line is a wildly unconventional and aggressive response to the King's Gambit, where Black voluntarily moves the king to e7. This audacious move creates a chaotic, double-edged battle, immediately steering the game into uncharted tactical territory. It is designed for fearless, creative players who thrive on initiative and are comfortable navigating bizarre and unbalanced positions where king safety is a secondary concern to active counterplay.",
+      "description": "The king steps up to e7 to get out of the check, and nobody would call that a comfortable square. It blocks the bishop and the queen, and castling is gone. Black's idea is to gain time by attacking White's queen with the knight and then play in the centre. White has only to develop with threats for the king to feel the draught. This is a joke line, and White is close to winning.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -49067,10 +49067,10 @@
         "Unbalanced Positions"
       ],
       "common_plans": [
-        "For White, the plan is to exploit Black's exposed king by developing quickly with Nf3 and d4, seizing the center and creating immediate threats.",
-        "For Black, the goal is to use the active king to support a central push with ...d5, challenge White's queen with ...Nf6, and generate rapid counterplay before White can consolidate.",
-        "White often aims to prevent Black's development, particularly the ...d5 break, to keep the black king permanently vulnerable.",
-        "Black seeks to complete development, often tucking the king away to f7 or g8, and use the open f-file for a counterattack."
+        "White: Play d4 to open the c1-bishop and take the centre, with the f4-pawn as an early target.",
+        "Black: Play ...Nf6 to chase the queen with gain of time, then ...d5 to open the way for the c8-bishop.",
+        "White: Develop with Nf3 and Nc3 and castle, keeping the queens on while Black's king is exposed.",
+        "Black: Walk the king to f7 when there's time, so that the f8-bishop and the queen can move."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:04:42.441Z"
@@ -165721,7 +165721,7 @@
     "eco": "C63",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This variation of the Schliemann is one of the sharpest and most tactical lines in chess, where White immediately sacrifices a knight for a powerful initiative. The game becomes a chaotic, concrete battle where White's attack clashes with Black's extra material and counter-attacking potential. This opening is perfect for aggressive, calculating players who enjoy high-stakes, tactical melees from the very first moves.",
+      "description": "It looks as if pieces are hanging everywhere, and they are. Each side has captured a knight, and White has an extra pawn. The queen on g5 attacks the bishop on b5 and the pawn on g2, while White's knight on c6 is also under attack. The queen on e2 holds the bishop and looks at Black's e-pawn, right in front of the king. Black's best reply is to protect that pawn with the knight and keep the threats alive.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -165764,8 +165764,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White aims to castle queenside, use the open e-file to attack the exposed black king, and coordinate pieces for a decisive assault before Black can consolidate.",
-        "Black must defend precisely, develop pieces quickly to challenge White's control, create counter-threats (often against White's king), and aim to convert the material advantage if the initial attack is neutralized."
+        "White: After ...Nf6, offer a pawn with f4 to draw the queen away from g5. If it takes, move the c6-knight to e5, which uncovers a check from the b5-bishop, and then play d4, which attacks the queen with the c1-bishop.",
+        "Black: Play ...Nf6 to protect the e4-pawn. If White then pushes the f-pawn to f4, take it with the queen and follow up with a check on h4 to disturb White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:06:45.968Z"

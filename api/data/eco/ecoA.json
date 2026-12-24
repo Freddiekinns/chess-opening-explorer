@@ -14194,7 +14194,7 @@
     "moves": "1. f4 h6 2. Nf3 g5",
     "name": "Bird Opening: Hobbs-Zilbermints Gambit",
     "analysis_json": {
-      "description": "The Hobbs-Zilbermints Gambit is a rare and highly aggressive system against the Bird's Opening, characterized by Black's immediate kingside pawn thrust. By sacrificing the g-pawn, Black aims to shatter the kingside, challenge White's control of the e5-square, and provoke a chaotic, tactical battle from the very first moves. This opening is suited for audacious, creative players who thrive in sharp, unbalanced positions and enjoy taking their opponents into uncharted territory.",
+      "description": "Black uses the h-pawn and then the g-pawn to attack the f4-pawn from the side. It looks crude, but there is a point. If White takes on g5 and then takes again with the knight, Black pushes the e-pawn and the queen attacks the knight. White does better to ignore the offer and take the centre. After that Black's kingside pawns are more of a worry for Black than for White.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -14236,10 +14236,10 @@
         "Fighting for Open Files"
       ],
       "common_plans": [
-        "For White: Accept the gambit with fxg5, try to consolidate the material advantage, and launch a counterattack against Black's exposed king.",
-        "For Black: After fxg5 hxg5, use the open h-file for the rook to attack. Develop pieces rapidly to maintain the initiative and prevent White from consolidating.",
-        "For White: Decline the gambit with a move like d4 or g3, aiming for a more positional game where Black's g5-pawn becomes a long-term weakness.",
-        "For Black: Create maximum chaos on the kingside, often sacrificing more material to keep the attack going and exploit the slightly weakened position of White's king after 1.f4."
+        "White: Play d4 or e4 to take the centre. If the g-pawn attacks the knight, it goes to e5.",
+        "Black: If White takes twice on g5, play ...e5. The queen then attacks the g5-knight and Black gains time in the centre.",
+        "White: Meet ...g4 with Ne5, and when Black's d-pawn attacks the knight, drop it back to d3 and finish developing behind the centre pawns.",
+        "Black: Push ...g4 to chase the f3-knight, protect the pawn with ...h5, then develop with ...d6 and ...Bg7 before White's centre gets going."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:36:50.420Z"
@@ -99124,7 +99124,7 @@
     "name": "Torre Attack: 3...h6 4.Bxf6 Qxf6 5.e4 c5",
     "scid": "A46y",
     "analysis_json": {
-      "description": "This variation of the Torre Attack leads to a dynamic and strategically rich middlegame. By trading the bishop for the knight, White seizes central space with the e4-pawn, but Black gains an active queen and immediately counter-attacks with ...c5, creating an unbalanced position. The game revolves around the struggle for central control and is well-suited for players who enjoy dynamic positions where both sides have clear, opposing plans.",
+      "description": "White has given up a bishop for a knight in order to take the centre in one go. Black doesn't let it stand and hits d4 with the c-pawn, helped by the queen on f6. That queen is active, but it can also be chased. If White pushes the e-pawn at it, Black must choose a square carefully. Otherwise White can simply support d4 and develop. Black's two bishops will count later if the game opens up.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -99165,8 +99165,8 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "White: Solidify the center with c3, develop with Nc3 and Be2, and use the space advantage for a kingside attack or a central d5 push.",
-        "Black: Increase pressure on the d4-pawn with ...Nc6. Prepare to challenge the center further with ...d6 or ...d5, and aim to open the position to activate the long-term advantage of the bishop pair."
+        "White: Push e5 to chase the queen. If it goes back to d8, d5 follows with a strong grip on the centre.",
+        "Black: Attack d4 with ...cxd4 or ...Nc6, and be ready to add ...d5 if White supports the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:09:06.528Z"
@@ -99238,7 +99238,7 @@
     "name": "Torre Attack: 3...h6 4.Bxf6 Qxf6 5.e4 d6 6.Nc3",
     "scid": "A46z",
     "analysis_json": {
-      "description": "This line of the Torre Attack leads to a strategically rich and complex middlegame where White voluntarily cedes the bishop pair in exchange for a strong pawn center and a space advantage. White's goal is to use this central control to build an attack, often on the kingside, before Black can untangle and exploit the long-term power of the two bishops. This opening is excellent for strategic players who enjoy building pressure and fighting for central dominance over engaging in immediate, sharp tactical battles.",
+      "description": "White has the centre and quicker development, while Black has the two bishops and no weaknesses. The queen on f6 has done its job by recapturing and will soon have to move out of the way of the e-pawn. White can castle on either side, and going long leads to the sharper game. Black sets up solidly and waits to open the position at a good moment. Objectively the chances are equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -99278,10 +99278,10 @@
         "White's Kingside Attack"
       ],
       "common_plans": [
-        "White: Solidify the center with c3, develop the queen (often to d2), and prepare a kingside attack, sometimes involving castling long or a timely f2-f4 push.",
-        "White: Use the space advantage to restrict Black's pieces and prevent Black from activating the bishop pair by keeping the position relatively closed.",
-        "Black: Complete development with ...Nd7, ...Be7, and ...O-O, then challenge White's center with a ...c5 pawn break.",
-        "Black: Seek to open lines for the two bishops at an opportune moment, and if possible, create queenside counterplay with moves like ...a6 and ...b5."
+        "White: Play Qd2 and castle long, then use the space to push the kingside pawns.",
+        "White: Keep e5 ready, since it gains time on the f6-queen and opens lines before Black has castled.",
+        "Black: Move the queen back to d8 or e7, then develop with ...g6 and ...Bg7 so the bishop bears down on d4.",
+        "Black: Develop with ...Nd7 and ...a6, then play ...c5 or ...b5 according to where White castles."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:09:56.326Z"
@@ -122957,7 +122957,7 @@
     "name": "Benoni: Fianchetto, 11...Re8 12.Nc4",
     "scid": "A64",
     "analysis_json": {
-      "description": "The Fianchetto Variation of the Benoni is a strategically complex and dynamic battle where White's central space advantage clashes with Black's queenside counterplay. This line, featuring the knight maneuver Nd2-c4, puts immediate pressure on Black's d6 pawn and aims to restrain Black's activity. The opening is ideal for sophisticated players who thrive in imbalanced positions and enjoy executing long-term plans based on deep positional understanding.",
+      "description": "White's knight has reached c4, the best square a knight can have against the Benoni. From there it attacks the pawn at d6 and makes Black's queenside pawns harder to advance. Black has to do something about it at once, and the usual way is to offer a trade from e5 or b6. The rook on e8 and the bishop on g7 give Black real activity. If Black deals with the knight in time the game is about level, but a slow move simply loses the d6-pawn.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -122998,10 +122998,10 @@
         "Control of Key Squares (e5, c4)"
       ],
       "common_plans": [
-        "White: Pressure the d6 pawn, prevent Black's ...b5 pawn break, control the e5-square, and use the space advantage to develop an attack.",
-        "Black: Prepare and execute the ...b5 pawn break to create queenside counterplay, challenge White's central control, and activate the queenside pawn majority.",
-        "White: Maneuver to exchange Black's powerful dark-squared bishop on g7.",
-        "Black: Reposition the f6-knight (often to e8) to support the center and prepare for future pawn breaks like ...f5."
+        "White: Keep the pressure on d6 with Bf4, hold back ...b5 with the a4-pawn, and prepare e4.",
+        "Black: Challenge the c4-knight with ...Ne5 or ...Nb6. Once it's gone, ...b5 is much easier.",
+        "White: If Black trades knights on c4 or e5, use the extra space in the centre and push e4 with support.",
+        "Black: Once ...Ne5 has dealt with the threat to d6, put a rook on b8 to support ...b5, which gets the extra queenside pawn moving."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:56:21.601Z"
@@ -154871,7 +154871,7 @@
       "icsbot": "Wing Gambit, Ware Opening "
     },
     "analysis_json": {
-      "description": "This is a hyper-aggressive and unorthodox response to the already eccentric Ware Opening. By immediately offering the b-pawn, Black aims to seize the initiative, open lines for their pieces (especially the c8-bishop and a8-rook), and create a dynamic, unbalanced game. This opening is suited for creative, tactical players who enjoy sharp complications and are not afraid to take calculated risks from the very first move.",
+      "description": "White's first move already looks odd, and Black answers by offering a pawn. After White takes it, Black puts a bishop on b7 and hopes that quick development and the half-open b-file will be worth something. They aren't quite. White has an extra pawn and no real weaknesses, and only has to develop normally. It's harmless fun for a fast game, but White is clearly better if the pawn is taken.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -154914,10 +154914,10 @@
         "Exploiting Unorthodox Play"
       ],
       "common_plans": [
-        "White: Accept the gambit with 2. axb5, consolidate the extra pawn, and try to neutralize Black's initiative by developing towards the center (e.g., with d4 and e4).",
-        "Black: If the gambit is accepted, develop quickly with ...a6, ...Bb7, and ...e6 to put pressure on White's queenside and center. Fight for control of the open a- and b-files.",
-        "White: Decline the gambit with a move like 2. d4 or 2. e4, aiming for central control and treating Black's ...b5 as a potential long-term weakness.",
-        "Black: If the gambit is declined, use the b5-pawn to control the c4 square and continue with a flexible queenside-focused development, often fianchettoing the light-squared bishop to b7."
+        "White: Take the pawn with axb5, then play d4 and e3 and develop, keeping the extra pawn.",
+        "Black: After axb5, develop with ...Bb7 and offer another trade with ...a6 to open lines for the a8-rook.",
+        "White: Declining with e4 is also possible, since it attacks the b5-pawn with the f1-bishop.",
+        "Black: If White declines, push ...b4 to gain space, and put a bishop on b7 to watch the e4-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:29:53.898Z"

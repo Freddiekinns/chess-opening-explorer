@@ -47095,7 +47095,7 @@
       "chronos": "Nimzo-Indian: e3, Huebner variation"
     },
     "analysis_json": {
-      "description": "The Hübner Variation is a profound and strategic interpretation of the Nimzo-Indian, where Black voluntarily cedes the bishop pair to inflict a permanent structural weakness on White's queenside. The resulting game is a slow, maneuvering battle of ideas: White's bishop pair and space advantage versus Black's solid structure, dark-square control, and long-term pressure on the c4-pawn. This opening is perfect for patient, strategic players who enjoy the art of blockade, prophylaxis, and exploiting subtle positional imbalances.",
+      "description": "Black has taken on c3 of their own accord, without waiting to be asked, and this is the point of the Hübner. White gets the two bishops and doubled pawns, and Black sets up pawns on dark squares to keep the position closed. The bishops then have little to look at. White has more space and will try to open the game, usually by way of the kingside. Black defends patiently and plays around the immobile pawn on c4.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47138,10 +47138,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "Black's Plan: Control the d5 and e5 squares, often with moves like ...Qe7 and ...f5, to keep the position closed and restrict White's bishops. The primary long-term goal is to target and pressure White's weak c4-pawn.",
-        "White's Plan: Prepare and execute the central pawn break e3-e4 to open lines for the powerful bishop pair. Alternatively, White may expand on the kingside with f2-f4 to create attacking chances.",
-        "Black's Plan: Systematically improve piece placement, often adopting a 'hedgehog' formation, while waiting for the right moment to challenge White's central control or transition into a favorable endgame where the c4-pawn is a chronic liability.",
-        "White's Plan: Use the space advantage to maneuver pieces, restrict Black's counterplay, and if the e4-break is prevented, aim to consolidate and prove that the bishop pair outweighs the structural defect."
+        "Black: Play ...e5 to fix the centre on dark squares. If White closes it with d5, the c6-knight goes to e7 and g6.",
+        "White: Push e4 to meet ...e5, then prepare f4 as the way to open lines for the bishops.",
+        "Black: Hold up the f4 break with ...h6 and a knight on g6, and only then think about castling.",
+        "White: Move the f3-knight to h4 once the centre is closed, which clears the f-pawn and looks at the f5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:33:27.442Z"
@@ -84428,7 +84428,7 @@
     "name": "King's Indian: Saemisch, 6...Nc6 7.Qd2 a6 8.O-O-O",
     "scid": "E83c",
     "analysis_json": {
-      "description": "The Saemisch Variation with 8.O-O-O is one of the most aggressive and uncompromising ways to meet the King's Indian Defense. White signals a direct kingside attack, while Black prepares a swift counter-assault on the queenside, leading to a thrilling race to checkmate. This opening is perfect for aggressive, tactical players who thrive in complex, double-edged positions where calculation and initiative are paramount.",
+      "description": "White castles long and lets everyone know that a kingside attack is coming. The pawn on f3 supports it by holding the centre and backing up a push of the g-pawn. Black has prepared for exactly this with the Panno set-up. The a-pawn's early move means the b-pawn can go forward at once, straight at White's king. The two attacks run at about the same speed, so knowing which moves are urgent matters more than any general rule.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -84466,10 +84466,10 @@
         "Race to Mate"
       ],
       "common_plans": [
-        "White: Launch a decisive kingside pawn storm with g4 and h4-h5, aiming to open files and checkmate the Black king.",
-        "Black: Counterattack on the queenside with an immediate ...b5, aiming to open lines against the White king before White's attack breaks through.",
-        "Black: Prepare the central pawn break ...e5 to undermine White's central control and create new fronts.",
-        "White: Maintain central control to restrict Black's pieces and provide a stable base for the kingside attack."
+        "White: Advance with h4-h5 to open the h-file, and trade the g7-bishop with Bh6 so that Black's king loses its best defender.",
+        "Black: Play ...b5 at once. If White takes it, the a- and b-files open towards the white king.",
+        "Black: Add ...e5 when the centre needs attention. If White pushes past, the c6-knight can jump to d4, or to a5 if ...b5 has already been played.",
+        "White: Tuck the king away on b1 before the queenside opens. When Black's pawn comes to b5, leave it alone, since taking it opens the a-file for Black's rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:22:06.825Z"

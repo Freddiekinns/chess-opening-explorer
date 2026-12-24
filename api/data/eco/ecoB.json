@@ -83465,7 +83465,7 @@
     "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 Qa5 8.O-O O-O 9.Bb3 d6 10.h3 Bd7 11.f4",
     "scid": "B35e",
     "analysis_json": {
-      "description": "This line of the Accelerated Dragon leads to an exceptionally sharp and theoretically dense middlegame. White adopts an aggressive setup with f4, signaling a direct kingside attack, while Black's queen on a5 and solid development create immediate counter-pressure in the center and on the queenside. The resulting positions are double-edged and tactical, suiting players who thrive on complex calculations and are prepared to fight for the initiative from the very beginning.",
+      "description": "This is a main line of the Accelerated Dragon, and it differs from the Yugoslav Attack in one big way: both kings are on the kingside. White has pushed the f-pawn and wants to attack with f5 or e5. That advance also leaves the e4-pawn with less support, and Black will aim at it. The usual way is to swap knights on d4 and bring the bishop to c6. Black's queen on a5 is active there and watches the fifth rank. White has a little more space, and Black has few weaknesses.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -83506,10 +83506,10 @@
         "Prophylaxis (h3)"
       ],
       "common_plans": [
-        "White aims to build a kingside attack with moves like f5 and g4, opening lines towards the black king.",
-        "White seeks to maintain central tension and use the bishop on b3 to pressure Black's position.",
-        "Black's primary plan is to generate queenside counterplay with ...b5-b4, undermining White's center.",
-        "Black often challenges White's central control by exchanging on d4 and preparing a timely ...e5 pawn break."
+        "White: Build a kingside attack with f5 and g4, opening lines towards Black's king.",
+        "White: Keep the b3-bishop aimed at f7 and prepare e5, which opens the f-file and drives the f6-knight away.",
+        "Black: Play ...b5-b4 to chase the c3-knight and leave the e4-pawn short of defenders.",
+        "Black: Trade with ...Nxd4 and, after Bxd4, play ...Bc6 to press the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:42:57.862Z"
@@ -129567,7 +129567,7 @@
     "name": "Sicilian: Dragon, Yugoslav, Main Line, 12.h4 h5 13.Bh6",
     "scid": "B78l",
     "analysis_json": {
-      "description": "This line of the Yugoslav Attack represents one of the most critical and theoretically dense battlegrounds in chess. White's 13.Bh6 directly challenges Black's key defensive piece, the Dragon bishop, aiming to shatter the kingside and launch a decisive attack. The resulting positions are exceptionally sharp and double-edged, suiting aggressive, tactical players who thrive on complex calculations and are not afraid to sacrifice material for the initiative.",
+      "description": "This is one of the sharpest corners of the Dragon. Black has put a pawn on h5 to slow White's attack, and White offers to trade off the bishop on g7, the piece that holds Black's position together. The h-file is still blocked, so White usually needs the g4 push to open it. Black doesn't wait for that. A rook sacrifice on c3 is a standard idea here, because it breaks up the pawns around White's king. Both kings are in danger, and one inaccurate move is often enough to lose.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -129609,10 +129609,10 @@
         "Race for the initiative"
       ],
       "common_plans": [
-        "White: Trade the dark-squared bishop (Bh6xg7), open the h-file for a rook lift, and launch a direct assault on the Black king, often involving sacrifices.",
-        "Black: Counterattack on the queenside with the signature exchange sacrifice (...Rxc3), open the c-file, and use the active pieces to pressure White's king.",
-        "White: Control the d5-square to restrict Black's pieces and prepare a central breakthrough.",
-        "Black: Maintain the Ne5 as a key piece, which both defends the kingside and supports the queenside counter-play."
+        "White: Trade bishops on g7, then push g4 to open the h-file and bring the queen and rook against the king.",
+        "Black: After ...Bxh6 Qxh6, sacrifice with ...Rxc3. When White takes back, the c-pawns are broken and the king on c1 is exposed.",
+        "White: Play Nd5 at the right moment to trade off the f6-knight, which guards both h5 and g4.",
+        "Black: Keep the knight on e5, where it helps to hold up White's g-pawn and can jump to c4 to attack the queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:08:59.044Z"

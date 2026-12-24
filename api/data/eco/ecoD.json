@@ -32238,7 +32238,7 @@
       "icsbot": "Sharp Line, Wiesbaden Variation, Slav "
     },
     "analysis_json": {
-      "description": "The Wiesbaden Variation's Sharp Line is a hyper-aggressive and incredibly complex gambit where White sacrifices a pawn with 8.e4 to seize a massive central space advantage and launch a ferocious attack. This opening leads to wild, double-edged positions that demand precise calculation and a love for tactical chaos. It is the perfect choice for daring, aggressive players who are willing to take significant risks to fight for the initiative from the very beginning.",
+      "description": "This is the most forcing line of the Slav's Wiesbaden Variation. White has built a big centre with the e-pawn, attacking the bishop on f5, and Black answers by giving that bishop up. Taking on e4 wins several pawns for the piece and leaves White's king short of shelter in the middle of the board. The moves that follow are well known, and White's king often has to walk to the queenside to find cover. White then has an extra piece and Black has a crowd of pawns. It's a hard position to judge and a popular one to prepare at home.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -32282,10 +32282,10 @@
         "Attack on the King"
       ],
       "common_plans": [
-        "White: Use the space advantage to launch a kingside attack, often with g4-h4 pawn pushes, and exploit the open f-file.",
-        "Black: Accept the gambit, challenge White's center with ...Bxe4, and create counterplay against White's overextended position and potentially exposed king.",
-        "White: Develop rapidly, often castling queenside, to create immediate threats against Black's king.",
-        "Black: Defend precisely, consolidate the material advantage, and aim to transition into a favorable endgame."
+        "White: After the exchanges on e4, play Bd2 to break the pin on the c3-knight.",
+        "Black: Sacrifice with ...Bxe4 and, after fxe4, continue with ...Nxe4 to pile up on the pinned c3-knight and threaten a queen check on h4.",
+        "White: Win the c4-pawn back with Nxc4 and finish developing, because the extra piece counts for more as the game goes on.",
+        "Black: Once both sides have captured on e4, use ...Qxd4 to collect another pawn and keep White's king from finding safety."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:23:08.864Z"
@@ -34967,7 +34967,7 @@
     "name": "Slav: Dutch, 8...O-O 9.Qe2 Bg6 10.Ne5 Nbd7, 12.Rd1",
     "scid": "D19e",
     "analysis_json": {
-      "description": "This mainline of the Slav Defense leads to a rich, strategic battle centered around the critical e5 square. White establishes a powerful knight outpost, while Black aims to challenge this piece and complete development, often leading to a tense middlegame. This opening is perfect for players who appreciate classical principles, deep strategic planning, and the subtle maneuvering of pieces to gain long-term advantages.",
+      "description": "This is a classical main line of the Slav. Black has solved the usual problem of the light-squared bishop, which came out to f5 before the e-pawn moved. White now has the knight on e5 and can trade it for that bishop on g6. The bigger goal is to push the e-pawn to e4 and take over the centre. Black has given up the centre for the moment but has a firm grip on b4, a square White's a-pawn can no longer cover. Black is solid and waits to strike with ...e5 or ...c5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -35008,10 +35008,10 @@
         "Pawn structure transformation"
       ],
       "common_plans": [
-        "White: Maintain the Ne5 outpost, often with f4, and expand in the center or on the kingside.",
-        "Black: Challenge the Ne5 knight via ...Nxe5, control the d5-square, and seek counterplay on the queenside.",
-        "White: Develop pieces harmoniously with moves like Rd1 and h3 to prepare for the middlegame struggle.",
-        "Black: Complete development with ...Qe7, ...Rfd8, and prepare to neutralize White's central pressure."
+        "White: Trade the knight with Nxg6 to gain the bishop pair, then build the centre with Rd1 and e4.",
+        "Black: Trade with ...Nxe5 and, once White's d-pawn has taken back, play ...Nd7 to attack the advanced pawn.",
+        "White: Put a rook on d1 to support d4 and make Black's freeing breaks with the c- and e-pawns harder to carry out.",
+        "Black: Complete development with ...Qe7, ...Rfd8, and prepare to neutralise White's central pressure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:38:27.886Z"
@@ -75389,7 +75389,7 @@
     "name": "QGD: Semi-Tarrasch, 6.g3, Main Line, 9.Nxd5",
     "scid": "D41h",
     "analysis_json": {
-      "description": "This variation of the Semi-Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position after 9...exd5. The game's character is defined by this central pawn: White aims to blockade and attack the d5-pawn, hoping to exploit its weakness in the endgame, while Black uses the pawn to support active piece play, central control, and potential kingside attacks. This opening is perfect for strategic players who enjoy dynamic, yet positionally complex, middlegames and understand the nuances of playing with or against an IQP.",
+      "description": "This Semi-Tarrasch usually leads to a classic isolated-pawn position. White has exchanged knights on d5, and after Black takes back with the e-pawn and White takes on c5, Black is left with a pawn on d5 that no other pawn can protect. White's bishop on g2 is lined up against it and will attack it as soon as the knight on f3 moves. In return Black's pieces come out easily and use the open lines around the pawn. White has the safer position in the long run, and Black needs to stay active to balance that.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75428,7 +75428,7 @@
         "Dynamic vs. Static Advantage"
       ],
       "common_plans": [
-        "White: Blockade the d5-pawn (often with Nd4), exchange pieces to reach a favorable endgame, and exert pressure along the c and d-files.",
+        "White: Blockade the d5-pawn (often with Nd4), exchange pieces to reach a favourable endgame, and exert pressure along the c and d-files.",
         "Black: Use the IQP to support active pieces and a kingside attack, avoid simplifying exchanges, and prepare the ...d4 pawn break to open the position."
       ],
       "version": "1.0",

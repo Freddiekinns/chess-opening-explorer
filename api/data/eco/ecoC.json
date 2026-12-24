@@ -31318,7 +31318,7 @@
     "name": "French: Winawer, Smyslov, 7...Qa5",
     "scid": "C19b",
     "analysis_json": {
-      "description": "The Smyslov Variation of the Winawer French is a sharp and strategically complex system where Black immediately challenges White's queenside. By playing 7...Qa5, Black puts pressure on the doubled c-pawns and prepares to fight for the initiative, accepting an imbalanced position where White's space advantage and bishop pair are pitted against Black's solid structure and counter-attacking potential. This opening is excellent for dynamic players who are comfortable navigating complex middlegames and exploiting structural weaknesses.",
+      "description": "The Winawer turns on one trade-off: White gets extra space and both bishops, and Black gets broken pawns to attack. White has doubled c-pawns and an isolated a-pawn, and Black's queen on a5 goes straight for the pawn on c3. In return, White's dark-squared bishop has no opponent, because Black traded its counterpart for a knight. If it finds a good diagonal, such as a3 to f8, Black can suffer. The centre is mostly blocked, so knights do well, and both sides usually have time to regroup before the real fight begins.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -31358,9 +31358,9 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Defend the c3-pawn with Qd2, develop the light-squared bishop, and often launch a kingside attack using the f- and g-pawns to leverage the central space advantage.",
-        "Black: Continue pressure on the c4-pawn and White's queenside, often with ...Qc7 and ...b6. Black aims to exploit White's structural weaknesses and use the knight on e7 for defense or to challenge for central squares like f5.",
-        "White: Solidify the queenside with moves like Rb1, aiming to neutralize Black's pressure and eventually use the queenside pawn majority.",
+        "White: Protect c3 with Bd2 or Qd2, develop with Nf3 and Be2, and castle before attacking on the kingside.",
+        "Black: Keep the pressure on the c3-pawn, develop with ...Nbc6 and ...Bd7, and go after the a4-pawn when White is busy elsewhere.",
+        "White: After Bd2, watch for c4, which uncovers the bishop's attack on the a5-queen.",
         "Black: Challenge White's central control with a timely ...f6 pawn break, aiming to dismantle the e5-pawn and open lines for Black's pieces."
       ],
       "version": "1.0",
@@ -172970,7 +172970,7 @@
       "icsbot": "Frankenstein-Dracula Var, Vienna "
     },
     "analysis_json": {
-      "description": "This variation of the Vienna Game is one of the sharpest and most theoretically demanding lines in chess. White's early queen sortie with 4.Qh5 initiates a wild, tactical melee where both sides walk a tightrope. The game is characterized by a fierce battle for the initiative and direct attacks on the king, making it ideal for audacious, well-prepared players who excel in complex, double-edged positions and precise calculation.",
+      "description": "This is the famous Frankenstein-Dracula Variation, one of the wildest lines after 1.e4 e5. White's queen has threatened mate again and again, and Black has found a defence each time. Now White's knight can take on c7 with check and win the rook on a8. Black is ready for that. In return Black gets a big pawn centre and quick development, and the knight on a8 often never escapes. White is well ahead in material, but Black's attack is real. Few players reach this position without having studied it.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -173015,10 +173015,10 @@
         "Development vs. Attack"
       ],
       "common_plans": [
-        "White aims to exploit Black's weakened kingside and development issues, often with the plan of Nxc7+ followed by an attack on the uncastled king.",
-        "White seeks to open the center with d2-d4 to further expose the black king.",
-        "Black's primary goal is to survive the initial storm, consolidate the position, and then launch a counterattack against White's exposed queen and king.",
-        "Black will try to complete development, often by challenging White's queen and preparing to trade pieces to relieve the pressure."
+        "White: Play Nxc7+ and, after ...Kd8, take the rook on a8.",
+        "White: After winning the rook, bring the queen back to f3 and develop with d3. When a black knight on d4 attacks the queen, move it to h3, away from Black's knights and pawns.",
+        "Black: After losing the rook, play ...b6 and ...Bb7 to go after the knight on a8 and put the bishop on the long diagonal.",
+        "Black: Use ...Nd4 to attack the queen and the b3-bishop, and roll the e- and f-pawns forward to keep White from developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:46:39.667Z"

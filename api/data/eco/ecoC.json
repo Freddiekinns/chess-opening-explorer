@@ -26113,7 +26113,7 @@
     "name": "French: Winawer, 4.e5 b6 5.a3",
     "scid": "C16e",
     "analysis_json": {
-      "description": "This is a strategic and less-traveled sideline of the Winawer, where Black immediately prepares to challenge White's center from the flank. By playing 4...b6, Black signals an intention to fianchetto the light-squared bishop to b7 or a6, avoiding the typical doubled c-pawns of the main lines. The game becomes a complex, positional struggle ideal for strategic players who enjoy nuanced maneuvering and fighting against a space disadvantage.",
+      "description": "In most French positions Black's biggest worry is the bishop on c8, shut in behind its own pawns. Here Black deals with it early by moving the b-pawn, planning to bring the bishop to a6 and trade it off. White has just asked the other bishop what it wants to do: it can take the knight on c3 or drop back. White has more space on the kingside and the easier attack. Black's position is slower but solid, and the centre stays closed for a while.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -26154,10 +26154,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify the center with f4, launch a kingside attack (often with Qg4), and use the space advantage to restrict Black's pieces.",
-        "Black: Challenge the d4-pawn via ...Ba6 or a ...c5 pawn break, create queenside counterplay, and neutralize White's attacking ambitions.",
-        "White: After an eventual ...Bxc3 bxc3, use the open b-file for the rook and pressure Black's queenside.",
-        "Black: Trade the fianchettoed bishop for a key defender or use it to control important central and queenside squares."
+        "White: Use the space on the kingside with Qg4, attacking the g7-pawn, which Black's dark-squared bishop has left unguarded.",
+        "Black: Trade the light-squared bishops with ...Ba6, getting rid of the piece that is blocked by the e6-pawn.",
+        "Black: Play ...Qd7 so that ...f5 is possible if White's queen comes to g4. The queen on d7 then guards g7.",
+        "White: After a trade on c3, push the a-pawn with a4-a5 to attack the b6-pawn and open the a-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:13:19.236Z"
@@ -43811,7 +43811,7 @@
     "name": "Vienna: 3.Bc4 Nxe4 4.Qh5 Nd6 5.Bb3 Nc6",
     "scid": "C27h",
     "analysis_json": {
-      "description": "This variation, often dubbed the Frankenstein-Dracula, is one of the sharpest and most tactical lines in the Vienna Game. White's early queen sortie with 4.Qh5 aims for a swift attack, but Black's active piece play creates a double-edged position where precise calculation is paramount. This opening is perfect for aggressive, tactical players who thrive in complex, chaotic battles and enjoy fighting for the initiative from the very first moves.",
+      "description": "This is the wild Frankenstein-Dracula Variation, one of the strangest lines in chess. White's knight is about to jump to b5, where it threatens to take on d6 and remove the defender of f7, with mate to follow. Black usually stops the mate with pawn moves that loosen the kingside. White then usually wins the rook in the corner, but the knight that takes it may never get out. In return for the rook Black gets a strong pawn centre and fast development.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -43855,10 +43855,10 @@
         "Fighting for Initiative"
       ],
       "common_plans": [
-        "White: Continue pressure with Nb5, aiming to exchange on d6 and then open the center with d4 to attack Black's king.",
-        "Black: Counter in the center with ...d5, challenging White's queen and developing pieces to seize the initiative.",
-        "White: In some lines, castle queenside to connect the rooks and launch a pawn storm against the Black king.",
-        "Black: Solidify the position, trade White's dangerous bishop, and exploit the exposed position of the white queen."
+        "White: Play Nb5, threatening to take on d6 and then mate with the queen on f7.",
+        "Black: Meet Nb5 with ...g6 to block the queen, and if it drops back to the f-file, shut it out with ...f5.",
+        "White: Once the first threat is blocked, bring the queen to d5 to threaten mate on f7 again. When Black's queen moves up to stop it, take the c7-pawn with check and then the rook in the corner.",
+        "Black: Give up the a8-rook, then play ...b6 and ...Bb7 to win the knight trapped in the corner and take over the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:37:11.125Z"
@@ -76263,7 +76263,7 @@
       "chronos": "Tayler opening"
     },
     "analysis_json": {
-      "description": "The Tayler Opening is a dynamic and ambitious attempt to seize the initiative early in the game. By following the quiet developing move 3. Be2 with the aggressive central thrust 4. d4, White aims to surprise the opponent and create a sharp, tactical battle. This opening is well-suited for players who enjoy taking calculated risks to fight for central control and dictate the flow of the game from the outset.",
+      "description": "White starts with a modest bishop move to e2 and then opens the centre straight away. It's rare compared with the Spanish or the Italian, so opponents may be on their own early. Black has two pawns to take, on d4 and e4, and both captures are playable. White hopes to gain time by pushing a pawn at one of Black's knights in reply. The bishop on e2 puts little pressure on Black, so with sensible play Black has nothing to fear.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -76304,8 +76304,10 @@
         "Surprise Value"
       ],
       "common_plans": [
-        "White's plan is to open the center with d4 to create active play for the pieces, often at the cost of a pawn or a slightly inferior pawn structure. After ...exd4, White will often push e5 to harass Black's knight and gain space.",
-        "Black's plan is to neutralize White's early initiative, complete development soundly, and challenge White's control of the center. Black often aims to prove that White's d4-push was premature, seeking to exploit any resulting weaknesses."
+        "White: After ...exd4, push e5 to chase the f6-knight, then win the d4-pawn back.",
+        "Black: Take on d4, answer e5 with ...Ne4 and support the knight with ...d5.",
+        "White: If Black takes on e4, push d5 to drive the c6-knight away, then recapture with Nxe5.",
+        "Black: After the pawn trades in the centre, develop with ...Be7 and castle quickly, before White can use the open lines."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:50:24.844Z"

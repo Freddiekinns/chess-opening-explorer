@@ -116807,7 +116807,7 @@
     "name": "Benko Gambit: Accepted, 6.g3",
     "scid": "A58c",
     "analysis_json": {
-      "description": "The Benko Gambit is a dynamic and strategic response to the Benoni setup, where Black sacrifices a pawn for long-term queenside pressure. The 6.g3 variation is White's most solid and popular reply, aiming to fianchetto the light-squared bishop to control the long diagonal and neutralize Black's initiative. The resulting positions are rich and complex, revolving around Black's pressure on the a- and b-files versus White's extra pawn and solid structure, suiting players who enjoy fighting for the initiative and understand long-term positional compensation.",
+      "description": "Black has given up a pawn to open the a- and b-files, and the pressure there tends to last well into the endgame. White's 6.g3 prepares to put the bishop on g2. From there it supports the d5-pawn, and White can castle normally instead of losing the right to do so when bishops are traded on f1. Black's bishop on a6 then keeps a clear view down its diagonal. White has the extra pawn and Black has the easier moves, a balance that has kept the Benko popular for decades.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -116849,10 +116849,10 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "Black: Place rooks on the a- and b-files, use the Ba6 to pressure White's queenside, and maintain the initiative.",
-        "White: Complete development with Bg2 and Nf3, neutralize Black's pressure by challenging the open files (e.g., Rb1), and consolidate the extra pawn.",
-        "Black: Maneuver the queen to a5 or b6 to add to the queenside pressure.",
-        "White: Prepare a central pawn break (e.g., e4) to distract Black and open lines for their own pieces."
+        "Black: Play ...g6 and ...Bg7, castle, and put the rooks on the a- and b-files to press on the a2- and b2-pawns.",
+        "White: Complete development with Bg2, Nf3 and O-O, then use Rb1 and b3 to steady the queenside and keep the extra pawn.",
+        "Black: Manoeuvre the queen to a5 or b6 to add to the queenside pressure.",
+        "White: Prepare e4 and a later e5 to turn the extra space in the centre into threats."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:21:25.101Z"
@@ -122119,7 +122119,7 @@
     "name": "Benoni: Fianchetto, 9...a6 10.a4 Nbd7",
     "scid": "A63",
     "analysis_json": {
-      "description": "This variation of the Modern Benoni leads to a strategically complex and imbalanced struggle. Black aims for queenside counterplay based on the ...b5 pawn break, while White, with the fianchetto setup, plays positionally to restrain Black and leverage a central space advantage. The game is a tense, dynamic affair ideal for players who enjoy navigating intricate positions where long-term strategic plans are just as important as tactical alertness.",
+      "description": "White has chosen a calm way to play against the Modern Benoni. The bishop on g2 protects the d5-pawn and keeps the king safe, and the a-pawn has already gone to a4 to slow Black down. Black still wants to push the b-pawn, since the extra queenside pawn is the main source of counterplay. White's knight on f3 is heading for c4, where it attacks the d6-pawn. Much of the game turns on whether Black can get the b-pawn moving in time.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -122163,8 +122163,10 @@
         "Battle of the Fianchetto Bishops"
       ],
       "common_plans": [
-        "White: Control the b5-square, prepare the e4-e5 pawn break, put pressure on the d6-pawn, and potentially launch a kingside attack with f4.",
-        "Black: Prepare and execute the ...b5 pawn break to activate the queenside pawn majority, control the e5-square, and use the g7-bishop to pressure White's position."
+        "White: Bring the knight to c4 with Nd2-c4, where it attacks the d6-pawn and helps to stop ...b5.",
+        "Black: Prepare ...b5 with ...Rb8, and put a rook on e8 to make it harder for White to advance the e-pawn.",
+        "White: Build up with h3, e4 and Bf4, aiming for a central e5 push.",
+        "Black: Challenge a knight on c4 with ...Ne5 or ...Nb6 to take the pressure off the d6-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:51:35.020Z"

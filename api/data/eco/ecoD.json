@@ -40833,7 +40833,7 @@
     "name": "QGA: Alekhine, 4.e3 e6 5.Bxc4 c5",
     "scid": "D22e",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted leads to a classical and strategic battle. Black's early ...a6 prepares queenside expansion while the subsequent ...c5 immediately challenges White's central control, often leading to positions with an Isolated Queen's Pawn (IQP). The game is well-suited for players who enjoy maneuvering and understanding the nuances of pawn structures rather than engaging in immediate, sharp tactical complications.",
+      "description": "Black has given back the gambit pawn and now hits White's centre with the c-pawn. The early move of the a-pawn helps too, because the b-pawn can push forward and gain time by attacking the bishop on c4. White is a little ahead in development and will usually castle next. If the pawns are traded on d4, White may be left with an isolated pawn there. That pawn gives the pieces room to attack, but it can become a burden once pieces come off.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -40875,8 +40875,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: If an Isolated Queen's Pawn (IQP) arises on d4, use the open lines for piece activity and a potential kingside attack. Control the d5 square to blockade the pawn and develop harmoniously.",
-        "Black: Challenge White's center with ...c5, often aiming to create or play against an IQP. If White has the IQP, blockade it and trade pieces to exploit it as a weakness in the endgame. Otherwise, complete development and prepare a minority attack on the queenside with ...b5-b4."
+        "White: Castle, then play Qe2 and Rd1 to support a central push with e4 or d5.",
+        "Black: Gain time with ...b5 against the c4-bishop, then develop with ...Bb7 on the long diagonal.",
+        "White: Stop ...b5 with a4, accepting a weaker b4-square in return.",
+        "Black: Trade on d4. If White takes back with the e-pawn, put a knight on d5 in front of the isolated pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:11:10.986Z"
@@ -65030,7 +65032,7 @@
       "icsbot": "Saemisch Variation, QGD "
     },
     "analysis_json": {
-      "description": "The QGD Exchange with 6.Bf4 is a highly strategic and popular system for White. By developing the light-squared bishop outside the pawn chain before playing e3, White aims for a lasting positional advantage based on superior piece activity and the classic minority attack plan. This opening is perfect for patient, strategic players who enjoy slowly building pressure and exploiting subtle positional nuances.",
+      "description": "The pawn trade on d5 has given this Queen's Gambit a clear shape, and White now develops the bishop before playing e3 shuts it in. From f4 it looks down at c7, so Black has to watch out for a knight jump to b5. White's usual long-term plan is to push the b-pawn and create a weak pawn in Black's queenside. Black has a sound position and easy squares for most pieces. The knight on d7 blocks the bishop on c8, and freeing that bishop is a small task to solve.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -65070,10 +65072,10 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "White: Execute the minority attack with b4-b5 to create a weakness on c6.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge the center.",
-        "White: Control the c-file and use the active Bf4 to pressure Black's position.",
-        "Black: Neutralize White's queenside pressure and find a good square for the light-squared bishop."
+        "White: Develop with e3 and Bd3, and once Black has played ...c6, start a minority attack with Rb1 and b4-b5.",
+        "Black: Play ...c6 to keep White's knight out of b5 and support the d5-pawn.",
+        "White: Use the half-open c-file and the active f4-bishop, which together bear down on c7.",
+        "Black: Once ...c6 has protected d5, chase the bishop with ...Nh5 to trade it for a knight, or develop calmly with ...Be7 and ...O-O."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:17:43.554Z"
@@ -65520,7 +65522,7 @@
       "eco_js": "Queen's Gambit Declined: Exchange Variation, Saemisch Variation"
     },
     "analysis_json": {
-      "description": "The Sämisch Variation of the QGD Exchange is a direct and ambitious system for White. By developing the light-squared bishop to f4 early, White immediately puts pressure on Black's position and prepares for a classic minority attack on the queenside. This opening leads to a strategically deep game centered on pawn structure and long-term plans, ideal for positional players who enjoy methodically building an advantage.",
+      "description": "White has fixed the centre early by trading on d5, then put the bishop on f4 where it controls the e5-square. That leaves both sides with clear jobs. White plays on the queenside, where there's a half-open c-file and a pawn advance to prepare. Black has the half-open e-file and can aim pieces at the kingside. The bishop on f4 is active but can be attacked by a knight, so White often makes a retreat square for it with h3.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -65560,10 +65562,10 @@
         "Queenside vs. Kingside Play"
       ],
       "common_plans": [
-        "White: Execute the minority attack with Rb1, b4-b5 to create a weakness on c6. Control the e4-square and use the open c-file.",
-        "Black: Prevent or neutralize the minority attack, often by playing ...a6 and ...b5. Prepare a central break with ...c5 or a kingside attack.",
-        "White: Reposition the knight from f3, often to e5 via d3, to increase central pressure.",
-        "Black: Develop the 'problem' light-squared bishop, often via ...b6 and ...Ba6 or ...Bb7, to challenge White's control."
+        "White: Prepare b4-b5 with Rb1, so that a trade of pawns leaves Black with a weak pawn on the c-file.",
+        "Black: Regroup with ...Be7, ...O-O and ...Re8, then bring the d7-knight to f8 to free the c8-bishop.",
+        "White: Put a knight on e5, supported by the f4-bishop, and develop the king's bishop to d3.",
+        "Black: Use the half-open e-file and place a knight on e4, with the d5-pawn behind it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:20:11.888Z"

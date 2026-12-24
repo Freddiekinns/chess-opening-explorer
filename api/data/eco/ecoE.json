@@ -17617,7 +17617,7 @@
     "name": "Queen's Indian: Botvinnik Variation",
     "scid": "E12y",
     "analysis_json": {
-      "description": "The Botvinnik Variation is a sharp and highly ambitious response to the 5.Bg5 Queen's Indian, immediately challenging White's plans. By thrusting the g-pawn forward, Black accepts a weakened kingside pawn structure in exchange for space, piece activity, and direct attacking chances. This opening is perfect for aggressive, tactical players who thrive in complex, double-edged positions and are not afraid to take calculated risks to seize the initiative.",
+      "description": "Black chases the bishop off the pin with pawns, all the way from g5 to g3. That wins space and time, but the kingside pawns have moved and Black's king will rarely be comfortable there. The knight on f6 is free again and can go to h5 to trade itself for White's bishop. White usually keeps calm, develops, and later attacks the advanced pawns with the h-pawn. Black tends to keep the king in the centre for a while or castle queenside.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -17658,8 +17658,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Attack the weakened black kingside, often with an h2-h4 pawn break to open the h-file. Target the light-square weaknesses around the black king.",
-        "Black: Use the advanced g-pawn to cramp White and launch an attack (...g4). Develop quickly to support the kingside expansion and create counterplay in the center."
+        "White: Drop back with Bg3, develop with e3 and Bd3, then use h4 to attack the g5-pawn and open the h-file.",
+        "Black: Play ...Nh5 to trade the knight for White's bishop on g3.",
+        "Black: Pin the c3-knight with ...Bb4 and fight for the light squares with ...Ne4.",
+        "White: Challenge for e4 with Qc2 and Bd3, so that Black's b7-bishop and knight can't take over that square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:24:25.089Z"
@@ -80421,7 +80423,7 @@
     "name": "King's Indian: Saemisch, 5...a6",
     "scid": "E80j",
     "analysis_json": {
-      "description": "This is a sharp and modern response to the aggressive Saemisch Variation. By playing 5...a6, Black immediately signals an intention to fight for queenside space with ...b5, aiming to undermine White's massive pawn center before a decisive kingside attack can be launched. The resulting games are typically double-edged and highly complex, often featuring opposite-side castling and a race to attack the enemy king, suiting dynamic players who excel in unbalanced positions.",
+      "description": "Black meets the Sämisch with a small pawn move on the queenside instead of castling. The idea is to follow with the b-pawn and start play on that wing before White has decided where the king is going. White has a broad centre, and the f-pawn makes it hard to attack directly. White usually castles queenside, which is just where Black is expanding. By keeping the king in the middle for now, Black gives White no fixed target for a pawn storm.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -80463,10 +80465,10 @@
         "Undermining a large pawn center"
       ],
       "common_plans": [
-        "White's plan is to castle queenside, launch a pawn storm with g4-h4-g5, and deliver checkmate on the kingside.",
-        "Black's plan is to expand on the queenside with ...b5 and ...c5, opening lines against the White king and creating counterplay.",
-        "Black often delays castling to see where White commits their king, maintaining flexibility.",
-        "White aims to keep the center closed to facilitate the flank attack, while Black seeks to break it open to neutralize White's initiative."
+        "White: Set up with Be3 and Qd2, castle queenside, and push the h-pawn with h4-h5 to open lines on the kingside.",
+        "Black: Expand on the queenside with ...c6 and ...b5, attacking the c4-pawn.",
+        "Black: Delay castling until White has committed the king, and use the time for ...Nbd7.",
+        "White: Trade off Black's fianchettoed bishop with Bh6 to weaken the dark squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:58:48.628Z"

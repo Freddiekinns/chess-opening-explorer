@@ -49317,7 +49317,7 @@
       "ct": "Caro-Kann Defense, Karpov Variation"
     },
     "analysis_json": {
-      "description": "The Karpov Variation is a highly strategic and solid system against the Caro-Kann, embodying a sophisticated battle of ideas. White applies immediate pressure with the Ng5-Qe2 setup, targeting Black's kingside, while Black responds with a flexible and resilient structure aimed at neutralizing threats and generating queenside counterplay. This opening is perfect for patient, strategic players who enjoy maneuvering, understanding subtle positional nuances, and accumulating small advantages over a long game.",
+      "description": "White's knight on g5, bishop on b3 and queen on e2 all point at e6 and f7, so Black has to be careful from the very start. That isn't what many people expect from the Caro-Kann. Once Black has chased the knight away with the h-pawn, things calm down. White has more space and easy development. Black has no real weaknesses and gets ready to attack the pawn on d4 with ...c5. One hasty move in the next few turns can still lose quickly.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -49358,8 +49358,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Often castles queenside, supports a kingside pawn storm with h4-h5, and maintains central control, restricting Black's development.",
-        "Black: Prepares the ...c5 pawn break to challenge White's center, creates queenside counterplay, and seeks to solve the problem of the light-squared bishop, often via ...h6 to challenge the g5 knight."
+        "White: When ...h6 comes, drop back with N5f3, develop the other knight and the c1-bishop, castle queenside, and bring a knight to the strong central square on e5.",
+        "Black: Chase the g5-knight with ...h6, then play ...c5 to attack d4 and give the pieces more room."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:32:49.912Z"
@@ -84359,7 +84359,7 @@
     "name": "Sicilian: Maroczy Bind, 5...Nf6 6.Nc3 d6 7.Be2 Nxd4 8.Qxd4 Bg7 9.Be3 O-O 10.Qd2 Be6",
     "scid": "B36p",
     "analysis_json": {
-      "description": "The Maroczy Bind is a highly strategic system against the Sicilian Defense, where White's pawns on c4 and e4 clamp down on Black's central counterplay. This specific line leads to a rich, positional struggle where White enjoys a space advantage, while Black adopts a solid, resilient 'Hedgehog' formation, waiting patiently to break out with ...b5 or ...d5. This opening is perfect for strategic players who appreciate long-term maneuvering, understanding pawn structures, and building pressure slowly over time.",
+      "description": "White's pawns on c4 and e4 form the Maroczy Bind, which makes it very hard for Black to play ...d5. Black has traded a pair of knights to get some breathing space, and the bishop on e6 now attacks the pawn on c4. White has more room and can take time over every move. Black isn't in danger straight away, but has to find play before being squeezed. The usual hope is ...b5, prepared by the queen and rooks.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -84400,8 +84400,8 @@
         "Liberating Pawn Breaks (...b5, ...d5)"
       ],
       "common_plans": [
-        "White: Use the space advantage to restrict Black, prepare a kingside attack with f2-f4-f5, prevent Black's pawn breaks, and sometimes exchange on e6 to target the d6-pawn.",
-        "Black: Maintain a solid setup, prepare the ...b5 pawn break to challenge the c4-pawn and open files, seek the ideal moment for the ...d5 break, and utilize the g7-bishop's long-range power."
+        "White: Castle, protect c4 with b3, and put a knight on d5 with Nd5. If Black trades it, recapture with the e-pawn to put pressure on e7 down the half-open e-file.",
+        "Black: Play ...Qa5 and ...Rfc8 to press on c4 and c3, then prepare ...b5 with ...a6 to break up the bind."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:48:05.938Z"

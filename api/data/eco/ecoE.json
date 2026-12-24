@@ -6713,7 +6713,7 @@
     "name": "Catalan: Open, Classical, 8.Qxc4, 10.Bd2",
     "scid": "E05s",
     "analysis_json": {
-      "description": "This variation of the Open Catalan is a sophisticated and highly strategic battle. White's subtle 10.Bd2 is a flexible developing move that prepares to challenge Black on the queenside and supports the center without committing the bishop prematurely. The game revolves around deep positional maneuvering, the fight for central control (especially the e4 square), and the long-term strategic duel between the two fianchettoed bishops. This line is ideal for patient, strategic players who excel at accumulating small advantages and navigating complex positional landscapes.",
+      "description": "White has won back the pawn, and the fight is now about one move: can Black play ...c5? If so, Black frees the position and stands well. White's bishop has gone to d2 because its best square is a5, where it attacks the pawn on c7 and makes that advance harder. The two light-squared bishops face each other on the long diagonal. White has slightly the easier game, but Black is solid and only one good pawn push away from equality.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -6755,8 +6755,8 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White: Prepare the central e3-e4 push. Play a3 to control b4 and prepare a queenside expansion. Develop the b1-knight to d2 to support the center and prepare Rc1. Maneuver the queen to different squares (e.g., b1, d3) to support various plans.",
-        "Black: Complete development with ...Nbd7. Prepare the ...c5 pawn break to challenge White's center and free the position. Use the b7-bishop to pressure White's center and long diagonal. Place a rook on c8 or b8 to contest the open files."
+        "White: Play Ba5 to attack the c7-pawn and hold up ...c5, and bring the f1-rook to c1 to add to the pressure on the c-file.",
+        "Black: Gain time on White's queen with ...Be4, develop the b8-knight, and free the position with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T22:44:22.181Z"
@@ -90591,7 +90591,7 @@
     "name": "King's Indian: 5.Nf3 O-O 6.h3 e5 7.d5 Na6 8.Be3",
     "scid": "E90s",
     "analysis_json": {
-      "description": "This line of the King's Indian Defense leads to a classic strategic battle defined by a locked center. White aims to use their space advantage to expand on the queenside, while Black prepares a powerful counterattack against the white king on the kingside. The game is a complex and double-edged race, ideal for strategic players who enjoy long-term planning, maneuvering, and executing decisive pawn breaks.",
+      "description": "The centre is locked, so both sides turn to the wings. White has more space on the queenside and will push pawns there. Black wants to attack on the kingside with ...f5. White's early h3 makes a difference, because it supports a g4 push that can slow Black's attack down before it starts. Black's knight on a6 isn't out of play either, as it can come to c5 and attack the pawn on e4. It's a slow, tense game that can suddenly turn sharp.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -90632,10 +90632,10 @@
         "Race to the initiative"
       ],
       "common_plans": [
-        "White: Expand on the queenside with moves like Bg5, Be2, O-O, Rb1, and the b2-b4 pawn push. Control the f5-square to hinder Black's main plan.",
-        "Black: Prepare and execute the ...f7-f5 pawn break to open lines for an attack on the kingside. The Na6 often goes to c7 to support a ...b5 break or challenge White's queenside.",
-        "White: Reposition the c3-knight (e.g., to e2) to support the queenside and prepare for Black's kingside advance.",
-        "Black: Use piece maneuvers like ...Nh5 and pawn storms with ...g5-g4 to fuel the kingside attack, often involving sacrifices."
+        "White: Gain queenside space with a3 and b4, which also takes the c5-square away from Black's knight.",
+        "Black: Move the f6-knight out of the way with ...Nh5, then play ...f5 to start the kingside attack.",
+        "White: Use g4 to discourage ...f5, and reroute a knight with Nd2 to give e4 extra support.",
+        "Black: Play ...Nc5 to attack the e4-pawn, supported by ...a5 to slow down White's b-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:56:14.101Z"

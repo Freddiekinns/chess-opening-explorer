@@ -114180,7 +114180,7 @@
       "icsbot": "Mortimer Trap, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Mortimer Trap is a sharp and provocative line within the Berlin Defense, designed to ensnare an unwary opponent. Black's unusual knight retreat (4...Ne7) tempts White into capturing the e5-pawn, setting up a tactical fork with ...c6 and ...Qa5+ to win the material back with interest. This opening is ideal for tricky, tactical players who enjoy setting problems and capitalizing on their opponent's greed, but it is positionally risky if White knows the correct refutation.",
+      "description": "The Mortimer Trap has just been sprung. Black let White take the pawn on e5, and the small move ...c6 now attacks the bishop on b5. If the bishop simply retreats, a queen check on a5 also attacks the knight, and Black wins it. White's trickiest try is to move the knight to c4 and leave the bishop to be taken, because capturing it allows checkmate on d6. A calm reply from Black stops the mate, though, and Black still comes out a piece ahead.",
       "style_tags": [
         "Tricky",
         "Tactical",
@@ -114222,9 +114222,9 @@
         "Tactical Traps"
       ],
       "common_plans": [
-        "Black's Plan: Lure White into 5.Nxe5, then play 6...Qa5+ after White moves the bishop, forking the king and knight to regain the material with a good position.",
-        "White's Refutation: After 5...c6, play the critical 6.Nc4! This move protects the bishop, threatens Nd6#, and refutes Black's entire idea, leading to a significant advantage for White.",
-        "White's Alternative: If White avoids the trap (e.g., with 5.O-O or 5.Nc3), the plan is to exploit the time lost by Black's ...Ne7 maneuver to build a lasting spatial and developmental advantage."
+        "Black: If the bishop retreats, play ...Qa5+ to attack the king and the e5-knight together and win the knight.",
+        "White: Set a trap in return with Nc4. If Black takes the b5-bishop, Nd6 is checkmate, because the e7-knight blocks in its own king and bishop.",
+        "White: If Black stops the mate with ...Ng6, collect pawns for the lost piece. Retreat with Ba4, and when the b-pawn forks bishop and knight, move the bishop to b3 so that it can recapture on c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:57:26.412Z"

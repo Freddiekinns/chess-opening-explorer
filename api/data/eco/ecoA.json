@@ -110353,7 +110353,7 @@
     "name": "Old Indian: 5.g3 g6",
     "scid": "A54",
     "analysis_json": {
-      "description": "The Old Indian with 5.g3 is a solid and strategic system where both sides adopt a flexible fianchetto setup. The game eschews immediate confrontation for a more nuanced, maneuvering battle centered on control of the long diagonals and key central squares like e4 and d5. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding the subtleties of pawn structures and piece placement in closed positions.",
+      "description": "The move order began as an Old Indian, but with ...g6 and ...Bg7 this is really a King's Indian against White's kingside fianchetto. White's bishop on g2 keeps the king very safe, so Black's usual kingside attack has less to aim at. Instead, the game is about the centre. White wants to play e4 and keep a space advantage. Black usually trades on d4 at some point, which gives the bishop on g7 an open diagonal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -110394,10 +110394,10 @@
         "White's queenside expansion"
       ],
       "common_plans": [
-        "Black's Plan: Prepare and execute the ...c5 pawn break to challenge White's d4-pawn and open the position. Alternatively, Black can play ...exd4, followed by maneuvering to control the newly opened lines and squares.",
-        "White's Plan: Solidify control of the center, often with moves like O-O and Re1, to prepare a timely e2-e4 push. Another common plan is to expand on the queenside with Rb1 and b2-b4 to create space and pressure.",
-        "Strategic Exchange: White often aims to exchange the dark-squared bishops (Bxg7), which can neutralize Black's main attacking piece and highlight weaknesses on the dark squares around Black's king.",
-        "Prophylaxis: Both sides must carefully watch for the opponent's pawn breaks and reposition pieces to prevent them or minimize their impact."
+        "Black: Castle, trade with ...exd4 to open the g7-bishop's diagonal, and use ...Nc5 and ...Re8 to put pressure on the e4-square.",
+        "White: Castle and play e4 to build a broad centre, with h3 to keep Black's pieces off g4.",
+        "White: If Black trades on d4, put the queen on c2 and a rook on d1 to press on the d6-pawn.",
+        "Black: Keep the tension with ...c6, which guards d5, and gain queenside space with ...a5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:09:17.619Z"
@@ -114818,7 +114818,7 @@
       "icsbot": "Pseudo-Saemisch, Benko Gambit "
     },
     "analysis_json": {
-      "description": "The Pseudo-Sämisch is an ambitious and strategically complex way to decline the Benko Gambit. White's 4.f3 prepares to build a massive pawn center with e2-e4, aiming to seize a significant space advantage and launch a kingside attack. This opening leads to a sharp, double-edged struggle where White's central dominance is pitted against Black's counter-attacking potential on the queenside and against the extended white center. It suits players who enjoy fighting for space and initiative from the very beginning.",
+      "description": "White turns down the gambit pawn and gets on with building a big centre. The pawn on f3 supports e4, much as it does in the Saemisch King's Indian. That choice costs time and takes the best square from the king's knight, so Black isn't without chances. Black can trade on c4, develop the bishop to g7, and use the b-file later. White has more space, and Black tries to show that the centre needs a lot of looking after.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -114859,9 +114859,9 @@
         "Space advantage vs. Counterplay"
       ],
       "common_plans": [
-        "White's Plan: Establish a large pawn center with e4, develop pieces to support it (Nge2, Be3), and use the space advantage to launch a kingside attack.",
-        "Black's Plan: Undermine White's ambitious center with moves like ...bxc4 and a prepared ...e6 pawn break, while developing with ...g6 and ...Bg7 to pressure White's central pawns.",
-        "A key struggle revolves around Black's ability to create counterplay on the queenside or against the center before White's kingside attack becomes overwhelming."
+        "White: Establish a large pawn centre with e4, develop pieces to support it (Nge2, Be3), and use the space advantage to launch a kingside attack.",
+        "Black: Undermine White's centre with moves like ...bxc4 and a prepared ...e6 pawn break, while developing with ...g6 and ...Bg7 to pressure White's central pawns.",
+        "Black: After ...bxc4, bring a rook to b8 to press on the b2-pawn down the half-open b-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:10:40.341Z"
@@ -139650,7 +139650,7 @@
       "icsbot": "Chigorin Variation, Dutch "
     },
     "analysis_json": {
-      "description": "The Staunton Gambit is a sharp and aggressive attempt to punish the Dutch Defense from the outset. By sacrificing a pawn, White aims to seize the initiative, open lines for attack, and exploit the potential weaknesses in Black's kingside. The Chigorin Variation with 4...c6 is a subtle and resilient response, preparing to challenge White's central control with ...d5 while keeping options open, leading to a complex and dynamic middlegame ideal for tactical players who enjoy fighting for the initiative.",
+      "description": "White has given up a pawn to open the game against the Dutch, and the bishop on g5 is ready to trade off the knight that protects e4. Black's small move ...c6 does two jobs. It prepares to hold the centre with ...d5, and it lets the queen out to a5 or b6. White can win the pawn back by trading on f6, or leave it and develop quickly. Black's king is slightly exposed, so careless development can be punished.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -139691,10 +139691,10 @@
         "Exploiting the Open e-file"
       ],
       "common_plans": [
-        "White: Recapture the e4 pawn, often with Nxe4, and use the open e-file and development lead to attack Black's king.",
-        "White: Castle queenside in some lines to launch a direct pawn storm on the kingside.",
-        "Black: Solidify the center with ...d5, challenging White's control and creating space for pieces.",
-        "Black: Neutralize White's initiative, complete development, and aim to consolidate the extra pawn for a favorable endgame."
+        "White: Win the pawn back with Bxf6 and then Nxe4, and develop quickly while Black's pawns are damaged.",
+        "White: Or play it as a real gambit with f3, followed by Qd2 and castling queenside.",
+        "Black: Solidify the centre with ...d5, challenging White's control and creating space for pieces.",
+        "Black: Use the open path for the queen with ...Qb6 to attack b2, or ...Qa5 to line up against the g5-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:51:58.159Z"
@@ -160652,7 +160652,7 @@
     "src": "eco_wikip.g",
     "eco": "A57",
     "analysis_json": {
-      "description": "The Nescafe Frappe Attack is a hyper-aggressive and exceptionally sharp response to the Benko Gambit, where White immediately challenges Black's strategic aims. By thrusting the knight to b5, White creates immediate, concrete threats against the d6 square, aiming to overwhelm Black with a swift attack before the typical queenside compensation can materialize. This opening is tailored for fearless, tactical players who enjoy seizing the initiative and navigating complex, double-edged positions from the very first moves.",
+      "description": "The silly name hides a serious idea. White gives up the usual extra pawn of the Benko Gambit, so material is level, and in return gets a knight on b5 that Black can't easily remove. White hopes to break open the centre with e5 before Black has castled. Black has a pawn on b4 that keeps White's pieces off c3, and good play down the a-file. If Black survives the early threats, the knight on b5 can start to look stranded.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -160694,10 +160694,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Support the b5 knight with a4, develop with Bf4 to pressure d6, and seek a rapid attack before Black can consolidate queenside pressure.",
-        "Black: Neutralize the b5 knight (e.g., with ...Nbd7-b6), complete development (...g6, ...Bg7), and activate rooks on the a- and b-files to generate counterplay.",
-        "White: Aim to trade pieces to dilute Black's compensation, especially the dark-squared bishop, and consolidate the extra pawn.",
-        "Black: Use the b4-pawn as a wedge to disrupt White's queenside and create weaknesses, while challenging White's central control."
+        "White: Play Bf4 to press on d6 and prepare the e5 push while Black's king is still in the centre.",
+        "Black: Stop e5 with ...Nbd7, then finish development with ...g6, ...Bg7 and castling.",
+        "White: Support the b5-knight with Bc4 and Qe2, develop with Nf3, and castle before Black can surround it.",
+        "Black: Press on the a2-pawn with the a8-rook, and use the b4-pawn to deny White the c3-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:05:40.533Z"

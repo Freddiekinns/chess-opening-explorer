@@ -53254,5 +53254,65 @@
     "verdict": "fixed",
     "contentHash": "ca54cf2e10f3a089",
     "notes": "a3 alone does not attack the queen; Black's ...Bg4 was missing."
+  },
+  "r1bq1rk1/2p1bppp/p1n2n2/1p1P4/4p3/1BP2N2/PP1P1PPP/RNBQR1K1 w - - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e28a3c873aed97e4",
+    "notes": "The plans were generic; White's key reply d4 and Black's development were missing."
+  },
+  "3q1rk1/pp1bppbp/3p1np1/8/2rNP3/2N1BP2/PPPQ2PP/1K1R3R w - - 0 14": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "56c2c727599fbd51",
+    "notes": "The last two plans were vague; the overview did not explain Kb1 or the point of the c4-rook."
+  },
+  "rn1qkbnr/ppp1pppp/8/3P4/Q2P4/8/PP2PPPP/RbB1KBNR b KQkq - 1 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "85088970df8f9ce6",
+    "notes": "Three of the four plans were generic; the two real replies to the check are now explained."
+  },
+  "rnbqkb1r/pp4pp/2p1pn2/3p1p2/2PP4/5NP1/PPQ1PPBP/RNB1K2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3f30923c62c5078c",
+    "notes": "The overview was generic and did not explain the e5 hole or the c8-bishop. Plans were concrete and kept, spelling only."
+  },
+  "r1bqkb1r/5p1p/p1np4/1p1Npp2/4P3/N1P5/PP3PPP/R2QKB1R b KQkq - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e492cda885265861",
+    "notes": "White plays c3 to bring the a3-knight back, so c4 is not the way to hold d5 here."
+  },
+  "rnbqkb1r/ppp2ppp/5P2/3p4/2B5/8/PB3PPP/RN1QK1NR b KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "7e2dce69813b3ae1",
+    "notes": "The position is about to become a queenless endgame after ...dxc4 and Qxd8+; the text described a kingside attack with queens on."
+  },
+  "r1bqk1nr/pppp2pp/2n5/1Bb1pp2/4P3/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0934b466e1df58a6",
+    "notes": "The plans did not say how the centre is contested; the f-file is only half-open."
+  },
+  "rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP1BPPPP/R2QKB1R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "07d521edd9ca0367",
+    "notes": "The overview did not explain what Bd2 changes or that White can choose e4. Plans were concrete and kept, spelling only."
+  },
+  "rnbqkbnr/ppp2ppp/8/3pp3/8/5P2/PPPPPNPP/RNBQKB1R b KQkq - 1 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f8158749d8c9157d",
+    "notes": "A bishop on g2 would be blocked by the f3-pawn, and Black's plans were generic. Spelling in the unchanged plans converted to British."
+  },
+  "rn1q1rk1/pbp1bppp/1p2pn2/3p4/2P5/1P2PNP1/PB1P1PBP/RN1Q1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "36a55a3a09b174dc",
+    "notes": "The route Nbd2-f1-e3 was impossible, with White's own rook on f1 and pawn on e3."
   }
 }

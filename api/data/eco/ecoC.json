@@ -112269,7 +112269,7 @@
       "icsbot": "Cordel Gambit, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Cordel Gambit is a sharp and ambitious response to the Classical Ruy Lopez, where Black immediately challenges White's central intentions with ...f5. This aggressive approach leads to double-edged, tactical positions, sacrificing pawn structure and king safety for rapid development and attacking chances. It is best suited for daring, creative players who thrive in chaos and are comfortable taking calculated risks to seize the initiative.",
+      "description": "The Cordel Gambit is a bold answer to the Classical Ruy Lopez. White has played c3 to prepare d4, and Black hits back at the e4-pawn before that can happen. If Black's f-pawn is exchanged for White's e-pawn, Black gets a half-open f-file and quick play. The cost is a weaker kingside with the king still in the centre. White's most testing reply is to go ahead with d4 anyway.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -112311,8 +112311,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Accept the gambit with exf5 and target Black's weakened kingside, or play d4 to seize the center and treat f5 as a positional weakness.",
-        "Black: Use the open f-file to generate a quick attack, prevent White from consolidating, and use piece activity to compensate for structural defects."
+        "White: Strike with d4 to gain time on the c5-bishop, or take with exf5 and open lines towards Black's king.",
+        "Black: Play ...fxe4 to attack the f3-knight, then develop with ...Nf6 and castle to use the half-open f-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:47:36.197Z"
@@ -139180,7 +139180,7 @@
       "icsbot": "Steiner Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Steiner Variation is a hyper-aggressive and tactical deviation within the Marshall Attack, where Black's 9...e4 immediately sacrifices a pawn to create chaos and disrupt White's coordination. This line bypasses the typical strategic compensation of the main Marshall in favor of a direct, concrete fight for the initiative. It is an opening for bold, calculating players who enjoy sharp, unbalanced positions and are comfortable navigating tactical minefields.",
+      "description": "The Steiner is a sideline of the Marshall Attack that aims for chaos straight away. Black ignores the chance to recapture on d5 and pushes the e-pawn at White's knight. White usually takes the knight on c6, Black takes the one on f3, and White comes out a pawn ahead with a slightly draughty king. The main Marshall gives Black longer-lasting pressure, so this version relies more on surprise and quick threats.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -139221,10 +139221,10 @@
         "Exploiting Open Lines"
       ],
       "common_plans": [
-        "For White: Consolidate the extra pawn after 10. dxc6 exf3, secure the king, and aim to neutralize Black's initiative before the material advantage becomes decisive.",
-        "For Black: Maintain relentless pressure against White's king and central pawns, using active pieces and open lines to prevent White from organizing their position.",
-        "For White: Develop rapidly, challenge Black's control of key squares, and look for opportunities to trade pieces to simplify into a winning endgame.",
-        "For Black: Develop the queenside pieces (especially the queen's bishop) to join the attack and create threats on both sides of the board."
+        "White: After 10.dxc6 exf3, play d4 to free the c1-bishop, and only then bring the queen to f3.",
+        "Black: After ...exf3, use the damage to White's kingside with quick moves such as ...Bg4 and ...Re8.",
+        "White: Develop with d4, Bf4 and Nd2 and trade pieces when possible, since the extra pawn counts for more in an endgame.",
+        "Black: If the c8-bishop hasn't gone to g4, put it on e6 to challenge the b3-bishop, which points at f7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:07:41.587Z"
@@ -163992,7 +163992,7 @@
     "eco": "C21",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Danish Gambit Accepted leads to one of the sharpest and most tactical battles in chess. White sacrifices two pawns for a tremendous lead in development and two powerful bishops aiming at the black kingside. This line is the epitome of romantic, attacking chess, ideal for aggressive players who thrive on initiative and are willing to risk everything for a swift knockout blow.",
+      "description": "The Danish Gambit is one of the great romantic openings: White gives up pawns so that two bishops can rake the board. Black has chosen the most sensible answer, returning material with ...d5 to blunt the attack. White has just taken a knight, and Black can take the bishop on c4 in reply. The queens usually come off next, and the wild gambit becomes a tricky endgame with chances for both sides.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -164036,10 +164036,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White aims for a rapid attack by developing with Nc3, Qb3, and O-O, using the open lines and powerful bishops to create overwhelming threats against Black's king.",
-        "Black's primary goal is to survive the initial onslaught, consolidate the position, and complete development. Plans involve challenging White's center, trading pieces to relieve pressure, and eventually converting the material advantage in the endgame.",
-        "White often seeks to prevent Black from castling, keeping the king in the center as a permanent target.",
-        "Black must find a way to untangle their pieces and create counterplay, often by challenging White's attacking pieces or creating threats on the queenside."
+        "White: After ...dxc4, exchange with Qxd8+ and play fxg7, when the pawn attacks the h8-rook.",
+        "Black: Take the bishop with ...dxc4, and after the queen exchange play ...Bb4+ to gain time before dealing with a pawn on g7.",
+        "White: Develop quickly with Nc3 and castle queenside if possible, while Black's king is exposed on the open d-file.",
+        "Black: Use the queenside pawns in the endgame, where they outnumber White's lone a-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:57:47.745Z"

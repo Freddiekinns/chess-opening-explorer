@@ -39242,7 +39242,7 @@
     "name": "English: Neo-Catalan Declined, 5...O-O 6.b3 b6 7.Bb2 Bb7 8.e3",
     "scid": "A14",
     "analysis_json": {
-      "description": "This variation of the English Opening leads to a Neo-Catalan structure, characterized by its quiet, strategic, and highly symmetrical nature. Both sides opt for a solid setup, fianchettoing their bishops and preparing for a prolonged maneuvering battle. The game revolves around subtle positional concepts like control of the long diagonals and the timing of central pawn breaks, making it ideal for patient players who excel at accumulating small advantages and long-term planning.",
+      "description": "This Neo-Catalan is a quiet opening in which both sides put bishops on the long diagonals and keep the pawn tension in the middle. White has held back the d-pawn, so it can go to d3 or d4 depending on what Black does. Black has easy development and usually plays ...c5 to take an equal share of the centre. Not much happens at first, but an exchange on d5 or c4 can suddenly wake the bishops up.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -39284,10 +39284,10 @@
         "Symmetrical Structures"
       ],
       "common_plans": [
-        "White: Prepare and execute the d2-d4 pawn push to gain central space, often followed by maneuvering the knights (e.g., Nbd2-f1-e3) to support the center and prepare for kingside or queenside action.",
-        "Black: Challenge White's central ambitions with the ...c7-c5 pawn break, aiming to open lines for their pieces and create counterplay on the queenside.",
-        "Both sides will often maneuver to improve the scope of their fianchettoed bishops, which are the key strategic pieces in the position.",
-        "Trading pieces to simplify into a favorable endgame is a common goal, especially for Black if they can neutralize White's spatial pressure."
+        "White: Play Qe2 and Nc3, then open the centre with cxd5 and d4 while the pieces are ready for it.",
+        "Black: Take an equal share of the centre with ...c5, and develop the b8-knight to d7 or c6.",
+        "White: Put a knight on e5, where the b2-bishop supports it, to press on Black's centre.",
+        "Black: Exchange with ...dxc4 to open the b7-bishop's diagonal; after bxc4 White's c-pawn can become a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:54:23.536Z"
@@ -147818,7 +147818,7 @@
     "name": "Dutch: 2.c4 Nf6 3.g3 e6 5.Nf3 d5 6.Qc2",
     "scid": "A90",
     "analysis_json": {
-      "description": "This line of the Stonewall Dutch leads to a complex and strategically dense middlegame. Black establishes a rigid pawn structure to control the center, particularly the e4-square, aiming for a kingside attack. White's fianchetto setup combined with the flexible 6.Qc2 seeks to challenge Black's central grip, exploit the weak e5-square, and prove that Black's structure is more of a weakness than a strength. The game is ideal for patient, strategic players who enjoy maneuvering and long-term planning over immediate tactical clashes.",
+      "description": "In the Stonewall Dutch Black builds a wall of pawns on c6, d5, e6 and f5. It gives a firm grip on the e4-square and a base for a kingside attack. The price is a hole on e5, which no black pawn can guard, and a bishop on c8 that is stuck behind its own pawns. White's queen comes to c2 to look at e4. White has time to manoeuvre, but Black's plans are easy to understand.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -147860,7 +147860,7 @@
         "The problem of Black's light-squared bishop"
       ],
       "common_plans": [
-        "White: Prepare the e2-e4 pawn break, maneuver a knight to the e5 outpost, and expand on the queenside to undermine Black's pawn chain.",
+        "White: Prepare the e2-e4 pawn break, manoeuvre a knight to the e5 outpost, and expand on the queenside to undermine Black's pawn chain.",
         "Black: Solidify control of e4 with ...Bd6 and ...Ne4, launch a kingside attack often starting with ...g5, and find a useful role for the light-squared bishop, perhaps via ...b6-Ba6."
       ],
       "version": "1.0",
@@ -163903,7 +163903,7 @@
     "moves": "1. Nh3 e5 2. f3 d5 3. Nf2",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Krazy Kat is a highly eccentric and provocative opening system where White deliberately cedes the center and loses tempo with the bizarre Nh3-f2 maneuver. The core idea is to create a psychologically complex and unbalanced game, luring Black into a false sense of security or overextension. This opening is perfect for creative, unconventional players who thrive in chaos and enjoy steering the game into uncharted territory, relying on surprise value over classical principles.",
+      "description": "The Krazy Kat is a joke opening with a grain of logic. White has moved a knight twice to reach f2, where it supports a later e4 and keeps out of the way of Black's pawns. Black has taken the centre for free and stands comfortably better. White hopes to finish developing behind the lines and then challenge that centre, against an opponent who may be tempted to push too far.",
       "style_tags": [
         "Unconventional",
         "Provocative",
@@ -163945,10 +163945,10 @@
         "Tempo Sacrifice"
       ],
       "common_plans": [
-        "White aims to challenge Black's large center with moves like c4 and d3, followed by a potential e4 break.",
-        "White often fianchettos one or both bishops (b3/Bb2, g3/Bg2) to control the long diagonals and pressure Black's pawn chain.",
-        "Black seeks to capitalize on their space advantage and lead in development by playing actively in the center and preparing an attack.",
-        "Black can exploit White's slow setup by opening lines quickly to target the potentially vulnerable white king."
+        "White aims to challenge Black's large centre with moves like c4 and d3, followed by a potential e4 break.",
+        "White: Fianchetto the queen's bishop with b3 and Bb2 to put pressure on the e5-pawn.",
+        "Black: Develop naturally with ...Nf6, ...Nc6 and ...Be6 to support the pawns on d5 and e5, and castle early.",
+        "Black: Develop quickly, and when White's pawn comes to e4, exchange it to open the centre while White's king is still on e1."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:26:17.823Z"

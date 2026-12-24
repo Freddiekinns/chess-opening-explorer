@@ -18540,7 +18540,7 @@
     "moves": "1. Nf3 c5 2. e3 g6 3. d4 Bg7 4. dxc5 Qa5+",
     "name": "Colle System: Rhamphorhynchus Variation",
     "analysis_json": {
-      "description": "The Rhamphorhynchus Variation is a sharp and provocative line against a Colle-like setup. By capturing on c5, White steers the game away from quiet, strategic waters into a more concrete, tactical battle. Black's immediate queen check with 4...Qa5+ aims to reclaim the pawn and seize the initiative, leading to a dynamic struggle where Black's active pieces fight against White's central presence. This opening is well-suited for tactical players who enjoy unbalanced positions and fighting for the initiative from the very beginning.",
+      "description": "Being named after a flying reptile is the wildest thing about this line. White takes the pawn on c5, and Black gets it back at once by checking on a5 with the queen. After that the position looks like a Sicilian in which White's pawn went to e3 first. Black's bishop on g7 already has a fine open diagonal. The queen will have to move again when White's pieces attack it, so Black shouldn't leave it in the middle for too long. Neither side has anything to fear.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -18581,10 +18581,10 @@
         "Rapid development"
       ],
       "common_plans": [
-        "White: Consolidate after the check (often with Nbd2), complete development, and leverage the central d-pawn to control key squares and launch an attack.",
-        "Black: Regain the c5-pawn, use the active queen to disrupt White's coordination, and utilize the powerful g7-bishop to pressure White's center and kingside.",
-        "White: Try to trade Black's active queen to neutralize the counterplay and transition into a better endgame or middlegame with a space advantage.",
-        "Black: Develop quickly with ...Nf6 and ...d6, aiming to open lines for the pieces and maintain pressure on White's position."
+        "White: Meet the check with Bd2, and when Black's queen takes on c5, play Nc3 and e4 with a healthy centre.",
+        "Black: Win the pawn back with ...Qxc5, then castle and let the g7-bishop press on b2.",
+        "White: Attack the queen on c5 with the bishop from e3 once the e-pawn has moved on, and finish developing.",
+        "Black: Develop with ...Nf6, ...d6 and ...Nc6, and use the half-open c-file for a rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:00:38.324Z"
@@ -65319,7 +65319,7 @@
     "name": "English: Symmetrical, 3 Knights, 5.d4 Nxc3",
     "scid": "A34",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English leads to a strategically rich and complex middlegame. By capturing on c3, Black voluntarily cedes the bishop pair to inflict a doubled pawn on White, creating a fundamental imbalance. The game revolves around White's attempt to use their strong pawn center and space advantage, while Black aims to undermine this center and exploit the long-term structural weaknesses. This opening is perfect for strategic players who enjoy maneuvering and understanding the nuances of pawn structure.",
+      "description": "Black takes the knight on c3 without waiting, and White will take back with the b-pawn. That gives White an extra pawn to support the centre, and pushing the e-pawn to e4 comes next. The position then looks a lot like the Exchange Grünfeld. Black's usual answer is the same too: put a bishop on g7 and aim at d4. White's pawns look impressive, but they have to be looked after. If they hold, White's pieces enjoy more room on both sides of the board.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -65361,8 +65361,8 @@
         "Exploiting Weak Pawns"
       ],
       "common_plans": [
-        "White: After 6.bxc3, White aims to consolidate the center, often with e3, and use the semi-open b-file for the rook. A key plan is to achieve the e3-e4 pawn break to seize more space and activate the pieces.",
-        "Black: Black typically fianchettoes the king's bishop with ...g6 and ...Bg7 to exert pressure on White's d4-pawn and the long diagonal. Black will maneuver to control the c4-square and often prepares a central break with ...e5 to challenge White's control."
+        "White: Recapture with bxc3, play e4 to build a broad centre, and put a rook on b1 to press on b7.",
+        "Black: Play ...g6 and ...Bg7, then attack the d4-pawn with ...cxd4 and ...Nc6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T13:42:53.312Z"
@@ -86175,7 +86175,7 @@
     "name": "Old Benoni: Clarendon Court, 3.Nc3",
     "scid": "A43j",
     "analysis_json": {
-      "description": "The Clarendon Court is a sharp and provocative variation of the Old Benoni, characterized by Black's early ...f5. This move, reminiscent of the Dutch Defense, immediately creates an unbalanced and double-edged struggle, challenging White's central control at the cost of weakening Black's own kingside. The opening is perfect for aggressive and creative players who thrive in complex, non-standard positions and are willing to take calculated risks for the initiative.",
+      "description": "Two black pawns have rushed forward before a single piece has moved. The Clarendon Court mixes the Benoni with the Dutch, and it aims to stop White from supporting the pawn on d5 with another on e4. White can play e4 all the same. If Black takes it, lines open towards a king that has lost its f-pawn, and White's pieces come out with threats. That makes this a risky choice for Black, who hopes that White won't know how to punish it.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -86217,9 +86217,9 @@
         "Unbalanced pawn structures"
       ],
       "common_plans": [
-        "White aims to achieve the e2-e4 pawn break to open the center and exploit Black's structural weaknesses, often developing to target the vulnerable kingside.",
-        "Black seeks to control the e4-square, solidify the center with moves like ...Nf6 and ...e6, and generate counterplay against White's extended d5-pawn.",
-        "White often develops the light-squared bishop to g5 or f4 to pressure Black's setup.",
+        "White: Push e4 straight away, even as a gambit, to open lines before Black's kingside pieces are out.",
+        "Black seeks to control the e4-square, solidify the centre with moves like ...Nf6 and ...e6, and generate counterplay against White's extended d5-pawn.",
+        "White: Develop the dark-squared bishop to g5 or f4, and bring a knight to g5 if Black has taken on e4.",
         "Black may fianchetto the queen's bishop (...b6, ...Bb7) to challenge White's central control from the flank."
       ],
       "version": "1.0",
@@ -135884,7 +135884,7 @@
       "icsbot": "Anti-Classical Line, Dutch "
     },
     "analysis_json": {
-      "description": "The Manhattan Gambit is a rare and highly aggressive attempt to punish the Dutch Defense. By playing the early Qd3 and g4, White immediately challenges Black's kingside pawn structure, offering a pawn to rip open lines for a direct attack. This opening leads to exceptionally sharp, tactical, and double-edged positions, ideal for creative and aggressive players who thrive on seizing the initiative and are comfortable with calculated risks.",
+      "description": "White puts the queen on d3 and the g-pawn on g4, all to attack one pawn on f5. If Black takes on g4, the queen suddenly looks down the diagonal at h7, and the pawn can be difficult to keep. That is the fun of the Manhattan Gambit. Black isn't forced to accept, and with ...e6 already played it's easy to leave the pawn where it is and develop. White's kingside is a bit loose from now on, so the attack has to lead somewhere.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -135929,8 +135929,8 @@
       "common_plans": [
         "White aims to open the g-file for the rook, use the queen on the h7-b1 diagonal, and launch a swift attack against the exposed Black king.",
         "White often follows up with moves like h3 (to support g4) and Bg2 to increase pressure on the kingside.",
-        "Black must decide whether to accept the gambit with ...fxg4, trying to consolidate and use the extra pawn, or decline and counter in the center with moves like ...d5.",
-        "Black's key plan is to survive the initial onslaught, secure the king, and then exploit White's over-extended position and potentially weakened king."
+        "Black must decide whether to accept the gambit with ...fxg4, trying to consolidate and use the extra pawn, or decline and counter in the centre with moves like ...d5.",
+        "Black: Decline with ...d5 or ...Nf6, and meet a capture on f5 with ...exf5, which opens the way for the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:23:34.283Z"
@@ -150360,7 +150360,7 @@
     "name": "Dutch: Stonewall, 7.Qc2 c6",
     "scid": "A92",
     "analysis_json": {
-      "description": "The Stonewall Dutch is a robust, system-based defense characterized by Black's rigid pawn formation on f5, e6, d5, and c6. It aims for supreme control over the light squares, particularly e4, often leading to a strategic, closed game where understanding pawn structures and piece maneuvering is paramount. This opening suits patient, strategic players who enjoy building up a kingside attack from a solid foundation, but they must be prepared to deal with the chronically passive light-squared bishop.",
+      "description": "Black's pawns on c6, d5, e6 and f5 make up the famous Stonewall. It's easy to learn, because the wall hardly changes and the plans follow from it. Black owns the e4-square and can put a knight there, then bring pieces over towards White's king. The price is a hole on e5, and a bishop on c8 that is stuck behind its own pawns. White will happily place a knight on e5 and play on the queenside. Players who like a clear plan tend to enjoy it.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -150401,10 +150401,10 @@
         "Prophylaxis against opponent's plans"
       ],
       "common_plans": [
-        "Black: Maneuver the queen to the kingside (...Qe8-h5), prepare a kingside pawn storm (...g5), and try to activate the c8-bishop via ...b6-Ba6.",
+        "Black: Manoeuvre the queen to the kingside (...Qe8-h5), prepare a kingside pawn storm (...g5), and try to activate the c8-bishop via ...b6-Ba6.",
         "White: Occupy the e5-square with a knight, exchange Black's good dark-squared bishop with Ba3, and expand on the queenside with b4.",
         "White: Prepare the e2-e4 pawn break to challenge Black's central grip.",
-        "Black: Reposition the knight from f6 to d7 via e8 to support the center and prepare ...e5."
+        "Black: Put a knight on e4, where the pawns on d5 and f5 support it and White can't easily chase it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:03:51.981Z"

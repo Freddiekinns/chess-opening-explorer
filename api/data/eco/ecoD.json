@@ -30583,7 +30583,7 @@
     "name": "Slav: Geller Gambit, Spassky Variation",
     "scid": "D15u",
     "analysis_json": {
-      "description": "The Geller Gambit is a sharp and ambitious attempt by White to seize the initiative against the solid Slav Defense. By sacrificing the c-pawn with 5.e4, White gains a strong center and rapid development, aiming for a direct attack. The Spassky Variation with 6.Qc2 is a flexible and tricky continuation, preparing to support the center and create threats without committing the e-pawn immediately, leading to a complex and dynamic struggle where tactical alertness is paramount. This opening is perfect for aggressive players who enjoy fighting for the initiative and navigating sharp, unbalanced positions.",
+      "description": "White gives up the c-pawn and gets a broad pawn centre in return. In the main line White pushes on with e5 at once. Here the queen steps to c2 instead, protecting the e-pawn first and keeping the push for later. That's solid, but it's also slower, and Black gets time to finish developing while still a pawn ahead. White needs the space in the centre to turn into an attack before then.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -30624,10 +30624,10 @@
         "Development vs. Material"
       ],
       "common_plans": [
-        "White: Push e5 to challenge Black's knight, develop the light-squared bishop, castle, and launch an attack against Black's king or exploit queenside weaknesses.",
-        "Black: Solidify the queenside with ...a6, complete development (...e6, ...Be7), challenge White's central control, and neutralize the initiative before the extra pawn tells.",
-        "White: Control the d-file and prepare to open lines against the Black king, often using the f-pawn to attack.",
-        "Black: Seek counterplay on the c-file and aim to trade pieces to ease the pressure and transition into a favorable endgame."
+        "White: Develop with Be2, castle, and then push e5 to drive the f6-knight away from the kingside.",
+        "Black: Play ...e6, ...Bb7 and ...Be7 and castle, holding on to the extra pawn on c4.",
+        "White: Chip at Black's queenside pawns with b3 or a4, which opens lines and may win the pawn back.",
+        "Black: Save ...b4 for when White plays a4 or b3. It then chases the c3-knight and weakens White's hold on e4 and d5. Played too early, it just gives back the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:14:40.621Z"
@@ -31970,7 +31970,7 @@
       "ct": "Slav Defense, Czech Variation"
     },
     "analysis_json": {
-      "description": "The Morozevich Variation is a hyper-aggressive and exceptionally sharp response to the main line of the Slav. Black's provocative 11...g5 immediately throws the game into a tactical melee, challenging White's central control at the cost of creating significant kingside weaknesses. This opening is designed for fearless, creative players who thrive in chaotic, unbalanced positions and excel at calculating complex variations to seize the initiative.",
+      "description": "The Morozevich Variation looks reckless, but it's sounder than it looks. Black's g-pawn attacks the bishop on f4, which is pinning the knight on e5 to the queen. White usually leaves the bishop there and moves the knight from c4 to e3, hitting back at the bishop on f5. Each side then takes a bishop. Black is left with loose kingside pawns and White gets a strong knight on f5, but Black's pieces are active. Black normally castles long, so both players have chances.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -32014,10 +32014,10 @@
         "Exploiting the Pin on the f-file"
       ],
       "common_plans": [
-        "Black aims to use the g-pawn to disrupt White's coordination, often following up with ...f6 and ...Be7, preparing to fight for the center and create kingside threats.",
-        "White seeks to punish Black's audacity by exploiting the newly created weaknesses on f5 and around the Black king, often by completing development and sometimes castling queenside to launch a direct attack.",
-        "The central battle revolves around the pin on the f7 knight. Black tries to break it, while White aims to intensify the pressure.",
-        "Black may sacrifice a pawn or accept a compromised structure to maintain the initiative and keep White on the defensive."
+        "Black: Take the bishop on f4 when White allows it, castle long, and use the d-file and the e5-knight.",
+        "White: Play Ne3 to attack the f5-bishop. After ...gxf4 the knight takes on f5 and stands well there.",
+        "White: Trading on e5 is the other way. Bxe5 removes the strong knight, and Black recaptures with the d7-knight.",
+        "Black: If the bishop takes on e5, recapture with the d7-knight and support it with ...f6. If the c4-knight takes on e5 instead, reply with ...gxf4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:22:02.735Z"
@@ -81941,7 +81941,7 @@
     "name": "Semi-Slav: 6.Qc2 Bd6 7.b3 O-O 8.Be2",
     "scid": "D45r",
     "analysis_json": {
-      "description": "This variation of the Semi-Slav, often called the 'Anti-Meran', is a highly strategic and flexible system for White. By playing 7.b3 and 8.Be2, White opts for a solid, patient setup, aiming to complete development before committing to a central plan, typically the e3-e4 pawn break. The game is a sophisticated battle of ideas, ideal for strategic players who enjoy maneuvering and understanding subtle positional nuances rather than immediate tactical clashes.",
+      "description": "The queen on c2 sidesteps the heavily analysed Meran lines, and White follows it with a quiet set-up. The pawn on b3 holds c4, the bishop will go to b2, and the pawn push to e4 can wait. Black's position is healthy but has one slow piece, the bishop on c8 behind its own pawns. Finding it a job is the main task, either by putting it on b7 or by opening the centre. The first few moves tend to be calm, and the real fight starts when someone pushes the e-pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -81983,8 +81983,8 @@
         "Queenside expansion vs. Central control"
       ],
       "common_plans": [
-        "White's Plan: Complete development with Bb2, then carefully prepare and execute the e3-e4 pawn break to seize central space and initiative. An alternative is to maintain central tension and slowly improve the pieces, waiting for Black to commit.",
-        "Black's Plan: Prepare and achieve the liberating ...e5 pawn break, which challenges White's central setup and opens lines for Black's pieces. If White prevents this, Black often reroutes the b8-knight (via f8-e6) or prepares queenside counterplay with ...a6 and ...b5."
+        "White: Castle, play Bb2 and a rook to d1, and then push e4 to open the centre for the better-placed pieces.",
+        "Black: Develop with ...b6 and ...Bb7 and prepare ...c5, or go for ...e5 straight away to free the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:44:01.968Z"

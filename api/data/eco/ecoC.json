@@ -69838,7 +69838,7 @@
     "name": "Philidor: Improved Hanham, 7.Qe2",
     "scid": "C41w",
     "analysis_json": {
-      "description": "The Improved Hanham is a highly solid and resilient response to White's classical setup, leading to a strategically complex game. White's 7.Qe2 is a flexible, multi-purpose move that prepares to connect the rooks and bolster the center, aiming to build a gradual space advantage. This opening is perfect for patient, strategic players who enjoy maneuvering, understanding pawn structures, and slowly outplaying their opponent in a long-term struggle.",
+      "description": "Black's set-up in the Philidor is modest and tough. The pawn on e5 holds a share of the centre, the pieces stand close together behind it, and there is little for White to attack straight away. White has more space and a bishop pointing at f7, and the queen on e2 clears d1 for a rook. The first real decision belongs to Black, who can keep the tension or trade on d4 and play against the pawn on e4.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -69879,10 +69879,10 @@
         "Piece Maneuvering"
       ],
       "common_plans": [
-        "White's Plan: Connect the rooks via Re1 and Rad1 to increase pressure on the center, particularly the e5 pawn, and prepare for a d4-d5 pawn break.",
-        "Black's Plan: Solidify the position with ...c6, preparing to either challenge the center with ...d5 or expand on the queenside with ...b5.",
-        "White's Plan: Improve the position of the light-squared bishop, often retreating to b3 to avoid exchanges and maintain pressure on the f7-pawn.",
-        "Black's Plan: Neutralize White's pressure through timely piece trades and reroute the f6-knight (e.g., via ...Ne8) to challenge for key squares like f5."
+        "White: Put a rook on d1 opposite Black's queen, and play a4 to stop the queenside pawns from advancing.",
+        "Black: Solidify the position with ...c6, preparing to either challenge the centre with ...d5 or expand on the queenside with ...b5.",
+        "White: Improve the position of the light-squared bishop, often retreating to b3 to avoid exchanges and maintain pressure on the f7-pawn.",
+        "Black: The other plan is ...c6 first, then ...exd4, ...Re8 and ...Bf8 to put direct pressure on the e4-pawn. Moving the rook too early allows White a strong bishop sacrifice on f7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:17:52.172Z"
@@ -113624,7 +113624,7 @@
     "name": "Spanish: Classical, Cordel Gambit, 5.d4",
     "scid": "C64g",
     "analysis_json": {
-      "description": "The Cordel Gambit is a sharp and aggressive response to the Classical Spanish, where Black immediately challenges White's central ambitions with the provocative ...f5 thrust. White's most principled reply, 5.d4, accepts the challenge, leading to a wide-open, tactical battle where control of the center and rapid development are paramount. This opening is perfect for players who thrive in complex, double-edged positions and are not afraid to calculate forcing variations from the very beginning.",
+      "description": "Black answers the Spanish with an early lunge of the f-pawn, and White hits back in the centre at once. The pawn on d4 attacks the bishop on c5, and Black's bishop and f-pawn can't both be looked after calmly. Black's best chance is to take on e4 and attack the knight in turn. Several pieces come off, or change hands, in the next few moves. White usually comes out with quicker development and a slightly safer king.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -113666,8 +113666,8 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Seize the center, exploit Black's weakened kingside, and punish the gambit with rapid development.",
-        "Black: Justify the gambit by creating immediate threats, disrupting White's setup, and fighting for the initiative at all costs."
+        "White: After ...fxe4, take the bishop with dxc5. Black takes on f3, the queen recaptures, and White is ahead in development.",
+        "Black: Take on e4 rather than on d4, then play ...Nf6 and castle quickly so the f-file helps the rook on f8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:54:40.136Z"

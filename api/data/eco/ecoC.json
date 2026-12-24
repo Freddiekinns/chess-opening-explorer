@@ -29617,7 +29617,7 @@
     "name": "French: Winawer, Poisoned Pawn, 10.Qd3",
     "scid": "C18r",
     "analysis_json": {
-      "description": "The 10.Qd3 variation of the Winawer Poisoned Pawn is a ferociously sharp and complex line where both sides walk a tactical tightrope. White's queen retreats to a safer, more central square after grabbing the g7-pawn, aiming to consolidate while retaining attacking chances. This opening leads to wild, double-edged positions demanding immense calculation and a love for chaotic, tactical battles where king safety is a constant concern for both players.",
+      "description": "The Poisoned Pawn is the wildest part of the Winawer French. White's queen has eaten the pawns on g7 and h7, and now steps back to d3 before it gets into trouble. Black has used the time to open the centre, and can win back a pawn at once by taking on e5 with check. White's long-term trump is the h-pawn, which no black pawn can stop. Black has faster development and open lines towards a king that hasn't castled.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -29661,10 +29661,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Consolidate the position by moving the king to safety (Kd1), challenge Black's central control, and eventually use the passed h-pawn as a decisive weapon.",
-        "Black: Maintain the initiative by attacking White's weak d4-pawn and exposed king, utilize the open g-file for the rook, and develop queenside pieces rapidly to create threats.",
-        "White: Neutralize Black's counterplay, complete development, and transition into an endgame where the extra pawn(s) can be converted.",
-        "Black: Prevent White from consolidating by creating constant tactical problems, often involving sacrifices to keep the attack going."
+        "White: Meet 10...Qxe5+ with Ne2, offer a trade of queens when Black takes on c3, and then run with the passed h-pawn.",
+        "Black: Take on e5 with check, play ...dxc3 before the d4-pawn is lost, then develop fast with ...Nbc6 and ...Bd7 while White's king is still in the centre.",
+        "White: After 10...dxc3, protect the e5-pawn with Nf3 and start pushing the h-pawn with h4.",
+        "Black: Bring the king to safety with ...Bd7 and ...O-O-O, so that both rooks join in before White's h-pawn gets far."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:30:19.865Z"
@@ -72497,7 +72497,7 @@
     "name": "Russian Game: Classical, Chigorin, 8...Bg4 9.c3",
     "scid": "C42x",
     "analysis_json": {
-      "description": "This variation of the Russian Game is a sharp and theoretically significant battleground where Black's active piece play, highlighted by the pin 8...Bg4, clashes with White's solid central strategy. White's 9.c3 aims to neutralize the pin and consolidate, leading to a complex middlegame where precise calculation and strategic understanding are paramount. This line is perfect for well-rounded players who enjoy a rich, double-edged struggle and are not afraid to navigate intricate tactical and positional challenges.",
+      "description": "This is one of the main lines of the Petrov, or Russian Game, and a livelier one than the opening's reputation suggests. Black has a knight planted on e4 and a bishop on g4 that pins White's knight to the queen. White's 9.c3 gives the pawn on d4 extra support and prepares Nbd2 to challenge the knight on e4. Black often backs that knight up with ...f5 and looks towards White's king. White hopes that once the active pieces are pushed back, ...f5 will have left weaknesses behind.",
       "style_tags": [
         "Strategic",
         "Tactical",
@@ -72536,8 +72536,8 @@
         "Undermining the d4-pawn"
       ],
       "common_plans": [
-        "White: Consolidate the center with the c3-d4 pawn duo, challenge Black's active pieces (e.g., with h3), and use the solid structure as a foundation for a long-term advantage.",
-        "Black: Maintain pressure on the center with the pin on f3, often preparing the dynamic pawn thrust ...f5 to undermine White's control and create attacking chances.",
+        "White: Challenge the e4-knight with Nbd2, so that Black must trade it or support it, and use h3 to question the bishop on g4.",
+        "Black: Maintain pressure on the centre with the pin on f3, often preparing the dynamic pawn thrust ...f5 to undermine White's control and create attacking chances.",
         "White: Develop the queenside, often with Qb3 or by preparing c4, to add pressure on Black's d5 pawn and control key squares.",
         "Black: Be prepared to exchange the g4-bishop for the f3-knight (...Bxf3) to create structural weaknesses in White's kingside, or retreat the bishop to h5 to maintain the pin."
       ],
@@ -126550,7 +126550,7 @@
     "name": "Spanish: Archangelsk, 7.d4",
     "scid": "C78o",
     "analysis_json": {
-      "description": "The Archangelsk Variation is a sharp and dynamic response to the Ruy Lopez, where Black prioritizes rapid development and queenside expansion. White's 7.d4 is a direct central challenge, leading to an open, tactical game where both sides fight for the initiative. This opening is perfect for players who enjoy complex, double-edged positions and are comfortable with concrete calculation from the early stages.",
+      "description": "The Archangelsk Variation puts Black's light-squared bishop on b7 straight away, where it looks towards the pawn on e4. White's 7.d4 is a direct reply that opens the centre before Black has castled. The bishop on b3 already points at f7, so tactics come quickly. After 7...Nxd4, for example, White can give up the bishop on f7 and win the piece back with a knight check. The position stays balanced if Black replies accurately, but both sides need to calculate from the start.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -126591,10 +126591,10 @@
         "Queenside Pressure vs. Central Control"
       ],
       "common_plans": [
-        "White: Resolve the central tension with moves like dxe5 or d5, develop the queenside with c3 and Nc3, and target the e5 pawn.",
-        "Black: Maintain pressure on e4 with the Bb7, complete development, and use the b-file for queenside counterplay.",
-        "White: Use the open e and d-files to create threats and control key squares.",
-        "Black: Challenge White's center with a timely ...d5 pawn break."
+        "White: Meet 7...Nxd4 with 8.Bxf7+ Kxf7 9.Nxe5+, and then recapture the knight on d4 with the queen.",
+        "Black: Take on d4 with the knight, since 7...exd4 lets White gain time and space with e5.",
+        "White: After 7...exd4, push e5 to chase the f6-knight while Black's king is still in the centre.",
+        "Black: In the 8.Bxf7+ line, step back with the king to g8 and play ...c5 to chase White's queen from d4, with the b7-bishop aimed at e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T07:57:59.885Z"
@@ -141789,7 +141789,7 @@
     "name": "Spanish: Closed, Pilnik, 12.Nf1 Nc6",
     "scid": "C90l",
     "analysis_json": {
-      "description": "The Pilnik Variation of the Closed Spanish is a battleground for deep strategic minds. White continues the classic plan of rerouting the knight via Nf1 to g3 to support the center and prepare for kingside action. Black's subtle 12...Nc6 is a flexible and solid response, re-challenging the d4-square and keeping options open. The resulting positions are complex and slow-burning, revolving around long-term maneuvering, pawn structure nuances, and the fight for central control, making it ideal for patient, strategic players who excel in accumulating small advantages.",
+      "description": "The Pilnik is a patient way to play the Closed Ruy Lopez: White keeps the pawn on d3 instead of rushing to d4. The knight has just gone to f1 on its way to g3 or e3, from where it can reach f5 or d5. Black's knight returns from a5 to c6 after driving White's bishop to c2, and it helps to guard the centre again. Nothing is forced, so both sides can improve their pieces for several moves. The main question is who gets a good central push in first, White with d4 or Black with ...d5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -141830,8 +141830,8 @@
         "Prophylactic Moves"
       ],
       "common_plans": [
-        "White: Complete the Ng3 maneuver, prepare the d3-d4 pawn break, and potentially build a kingside attack with h3 and g4.",
-        "Black: Control the d4-square, prepare the liberating ...d5 pawn break, seek queenside counterplay, and maintain a solid, flexible structure."
+        "White: Complete the Ng3 manoeuvre, prepare the d3-d4 pawn break, and potentially build a kingside attack with h3 and g4.",
+        "Black: Play ...h6 and ...Bf8 to steady the kingside, keep the c6-knight ready for a push by White's d-pawn, and play ...d5 once it is well supported."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T15:23:19.329Z"

@@ -51877,7 +51877,7 @@
       "icsbot": "Old Line, Falkbeer Countergambit, KGD "
     },
     "analysis_json": {
-      "description": "This is a sharp and highly theoretical line within the Falkbeer Countergambit where White immediately challenges Black's advanced e4-pawn. The move 5. Qe2 creates a pin and forces a concrete, tactical battle, steering the game away from quiet strategic play. This opening is for players who thrive on complex, double-edged positions and are well-prepared to fight for the initiative from the very first moves.",
+      "description": "In the Falkbeer Black lets White have a pawn and drives a wedge into the position with the pawn on e4. White's queen move goes straight for that wedge. With the queen on e2, the pawn is pinned to Black's king, and White threatens to take it and come out a pawn or two ahead. It does block the bishop on f1, which slows White's development. Black has to respond with energy, usually by regaining the pawn on d5 or by getting castled quickly to use the open lines.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -51919,9 +51919,9 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Resolve the central tension by trading on f6 (dxe4 is often met by ...Qxd5), complete development with Nc3 and Be3, and try to exploit the potential overextension of Black's position.",
-        "Black: Maintain the strong e4-pawn, often by playing ...Be7 to unpin. Develop pieces to support the center and create threats against White's king, leveraging the slightly awkward placement of the white queen.",
-        "Both: The game's character is defined by the struggle over the e4-pawn. If Black maintains it, they have a strong central foothold; if White eliminates it favorably, they often achieve a comfortable advantage."
+        "White: Win the e4-pawn with dxe4, relying on the pin along the e-file to make a knight recapture risky.",
+        "Black: Regain a pawn with ...Qxd5, or play ...Be7 to shield the king and castle quickly.",
+        "White: Play Nc3 to put more pressure on the e4-pawn, then Bd2 and long castling to complete development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:18:01.469Z"
@@ -112470,7 +112470,7 @@
       "icsbot": "Spanish Wing Gambit, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Spanish Wing Gambit is an aggressive and speculative attempt by White to seize the initiative in the Classical Ruy Lopez. By sacrificing the b-pawn, White aims to deflect the active Black bishop, gain queenside space, and accelerate development with moves like c3 and d4. This opening is perfect for tactical players who enjoy taking calculated risks to create sharp, dynamic positions where quick thinking and attacking prowess are paramount.",
+      "description": "This is the Evans Gambit idea carried over to the Ruy Lopez. White offers the b-pawn to lure Black's bishop away, and then hopes to gain time with c3 and build a centre with d4. The difference is that White's bishop stands on b5 instead of c4, so it doesn't attack f7, and the gambit has less bite than its famous cousin. Black can take the pawn without much fear or simply retreat. It's rare in serious play, but a fair way to take a Ruy Lopez expert out of familiar territory.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -112510,9 +112510,9 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Play c3 and d4 to build a strong center, open the b-file for the rook, and launch an attack.",
-        "Black (Accepting): Retreat the bishop after ...Bxb4 c3, consolidate the position, and try to weather the storm while holding the extra material.",
-        "Black (Declining): Play ...Bb6, maintaining tension and challenging White's queenside ambitions while developing solidly."
+        "White: Play c3 and d4 to build a strong centre, open the b-file for the rook, and launch an attack.",
+        "Black: Accept with ...Bxb4, retreat to e7 or a5 when the bishop is attacked, and then castle quickly to keep the extra pawn.",
+        "Black: Decline with ...Bb6, where the bishop stays active on the diagonal towards d4 and f2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:48:27.768Z"
@@ -162950,7 +162950,7 @@
     "eco": "C42",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Cochrane Gambit is a sharp and aggressive attempt by White to punish the Petrov Defense by sacrificing a knight to permanently expose the Black king. The Center Variation with 5. d4 followed by Black's 5...c5 leads to a wild, double-edged battle where White plays for a swift attack based on the initiative, while Black, with an extra piece, seeks to consolidate and launch a decisive counterattack. This opening is for fearless, tactical players who enjoy high-risk, high-reward situations and are comfortable navigating chaotic positions.",
+      "description": "The Cochrane Gambit gives up a knight for two pawns so that Black's king can't castle. White gets a mobile centre and easy development, which is good fun to play in fast games. Black's 5...c5 is a sensible reaction. It attacks the pawn on d4 before White can settle down and tries to break up the pawns that make the gambit work. Objectively the extra piece should count in the long run, but Black still has to find a safe square for the king with White's pieces pouring out.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -162994,9 +162994,9 @@
       ],
       "common_plans": [
         "White aims for rapid development (Nc3, Bc4, Qe2) to fuel a direct attack against the exposed Black king, using the central pawns to control space and open lines.",
-        "Black seeks to challenge White's center with the c-pawn, trade pieces to defuse the attack, and find a safe haven for the king (e.g., ...Kg8).",
-        "White must prevent Black from consolidating, as Black's extra piece will be decisive in a quiet position or an endgame.",
-        "Black's goal is to survive the initial onslaught and then convert the material advantage by creating counter-threats."
+        "Black seeks to challenge White's centre with the c-pawn, trade pieces to defuse the attack, and find a safe haven for the king (e.g., ...Kg8).",
+        "White: Consider dxc5, since ...dxc5 would allow Qxd8.",
+        "Black: Trade with ...cxd4 Qxd4, and then gain time on the queen with ...Nc6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:51:51.927Z"

@@ -25915,7 +25915,7 @@
       "icsbot": "Rotterdam Variation, Slav "
     },
     "analysis_json": {
-      "description": "This is a highly theoretical and precise line in the Slav Defense where White immediately challenges Black's setup. With 6.Qb3, White puts direct pressure on the b7 pawn, forcing Black to make a critical decision early on. The resulting game is a rich strategic battle, revolving around queenside pressure, piece activity, and subtle positional nuances, making it ideal for players who enjoy clear plans and technical positions.",
+      "description": "Black has solved one Slav problem by bringing the bishop out to f5, and White immediately points to the cost. With that bishop gone from c8, nothing guards the pawn on b7, and the queen on b3 attacks it while also looking at d5. Black has to respond, usually with the queen, and sometimes even by putting the bishop back on c8. White has a small lead in development as a result. The pawn structure is symmetrical and the c-file is open, so quick, accurate development matters most.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -25955,10 +25955,10 @@
         "Controlling key squares"
       ],
       "common_plans": [
-        "White: Continue pressure on the queenside with Nc3, a3, and Rb1, aiming to exploit any weakness created by Black's defense of b7.",
-        "Black: Respond to the b7 threat with ...Qc7 or ...Qb6, complete development with ...e6 and ...Be7, and seek counterplay in the center.",
-        "White: Develop the light-squared bishop to d2 or b2 (after a3, b4) to support the center and queenside.",
-        "Black: Challenge White's queen and central control, potentially trading queens to enter a slightly better endgame due to White's exposed queen position."
+        "White: Keep up the pressure on b7 and d5 with Nc3, and follow with Bb5+ to make the most of the lead in development.",
+        "Black: Respond to the b7 threat with ...Qc7 or ...Qb6, complete development with ...e6 and ...Be7, and seek counterplay in the centre.",
+        "White: Put the dark-squared bishop on d2 and a rook on c1 to take control of the open c-file.",
+        "Black: Offer a queen trade with ...Qb6; if White trades, Black's doubled b-pawns are balanced by the half-open a-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:49:18.435Z"
@@ -30064,7 +30064,7 @@
     "name": "Slav: Chameleon, 5.c5 Nbd7",
     "scid": "D15k",
     "analysis_json": {
-      "description": "The Chameleon Slav with 5.c5 is a highly strategic and positional battle. White seizes space on the queenside, creating a fixed pawn structure, but in doing so, releases central tension and gives Black a clear target on d4. The game revolves around Black's efforts to achieve the central ...e5 pawn break versus White's attempts to consolidate their space advantage and restrain Black's counterplay. This opening is perfect for patient, strategic players who excel at maneuvering and long-term planning within complex pawn structures.",
+      "description": "White answers the Chameleon Slav by pushing past with c5, and the whole queenside becomes fixed. The pawn on c5 takes away b6 and d6 from Black's pieces and gives White a lasting space advantage. It also relieves the pressure on d5, so Black is free to concentrate on one thing: getting in ...e5. The knight on d7 is there to support it. White will do a lot to prevent that push, usually by putting a bishop on f4. Most of the early moves make sense once you see that struggle.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -30106,10 +30106,10 @@
         "Controlling Key Squares"
       ],
       "common_plans": [
-        "White: Solidify the center with Bf4 and e3, prevent Black's ...e5 break, and use the queenside space advantage.",
-        "Black: Prepare and execute the central ...e5 pawn break, often supported by ...e6 and ...Bf5.",
+        "White: Solidify the centre with Bf4 and e3, prevent Black's ...e5 break, and use the queenside space advantage.",
+        "Black: Prepare ...e5 with ...g6 and ...Bg7, and use ...Nh5 to chase White's bishop if it comes to f4.",
         "Black: Challenge White's queenside control with a timely ...b6 pawn break to undermine the c5 pawn.",
-        "White: Reroute the b1-knight to d2 to bolster the center and prepare to meet Black's plans."
+        "White: Play b2-b4 to support the c5-pawn and gain more room on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:11:36.247Z"
@@ -58464,7 +58464,7 @@
     "name": "QGD Tarrasch: von Hennig-Schara Gambit, 7.Qxd5 Nc6",
     "scid": "D32f",
     "analysis_json": {
-      "description": "The von Hennig-Schara Gambit is a sharp and aggressive response within the Tarrasch Defense, where Black sacrifices a central pawn for a significant lead in development and lasting initiative. This opening leads to dynamic, open positions where Black's active pieces aim to overwhelm White's defenses before the material advantage can be consolidated. It is perfect for tactical players who thrive on creating threats and are comfortable playing with dynamic compensation for a pawn.",
+      "description": "Black sacrifices a centre pawn in this gambit to get the pieces out fast. White's queen has been lured into the open and has already moved three times, and it will have to move again when a knight comes to f6. Black's bishops and rooks soon find open lines, often with the king castled long. White has an extra pawn and no real weaknesses, so good defence should be rewarded. Still, it takes a few careful moves to reach safety, and that makes the gambit a practical weapon at club level.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -58505,8 +58505,8 @@
         "Exploiting the Exposed Queen"
       ],
       "common_plans": [
-        "Black's Plan: Rapidly develop with ...Nf6, ...Bg4, and ...O-O, creating threats against White's center and underdeveloped kingside to maintain the initiative.",
-        "White's Plan: Consolidate the extra pawn, neutralize Black's pressure by completing development (e.g., Nf3, e3, Be2), and aim to trade pieces to reach a favorable endgame."
+        "Black: Attack the queen with ...Nf6, develop with ...Bc5 and ...Qe7, and castle long to bring a rook to the open d-file.",
+        "White: Consolidate the extra pawn by dropping the queen back to d1 when it is attacked, complete development with e3, Nf3 and Be2, and aim to trade pieces to reach a favourable endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:44:47.561Z"
@@ -105227,7 +105227,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Capablanca System is a classical and highly respected method for Black to handle the Queen's Gambit Declined. By playing ...dxc4 followed by the simplifying maneuver ...Nd5, Black aims to trade the light-squared bishops, thus solving the age-old problem of the 'bad' c8-bishop. This leads to a strategically clear and solid position, often transitioning into a balanced endgame where technical skill and patience are paramount. It is perfect for the positional player who is confident in their ability to neutralize White's initiative and outplay the opponent in a quieter, more technical game.",
+      "description": "Capablanca liked clear positions, and this system shows why. Black takes on c4 and then puts a knight on d5, offering to trade the dark-squared bishops and probably a pair of knights as well. With fewer pieces on the board, Black's slightly cramped position becomes easier to handle. One problem remains, the bishop on c8 behind its own pawns, and Black hopes to free it by pushing ...e5. White keeps a small edge in space, but it takes real skill to turn it into anything more.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -105268,10 +105268,10 @@
         "Controlling the center"
       ],
       "common_plans": [
-        "White's Plan: Initiate a minority attack on the queenside with the b4-b5 pawn push to create a weakness on c6.",
-        "Black's Plan: Neutralize White's queenside pressure, complete development, and seek counterplay with a central pawn break (...e5) or kingside activity.",
-        "White's Plan: Maintain a slight space advantage and piece activity, aiming to convert the pressure into a tangible advantage in the endgame.",
-        "Black's Plan: Steer the game towards a simplified, equal endgame where White's opening advantage has dissipated."
+        "White: Trade with Bxe7 Qxe7, castle, and recapture on c3 with the rook if Black exchanges knights there.",
+        "Black: Once the bishops are traded on e7, exchange knights with ...Nxc3 and push ...e5 to open the way for the c8-bishop.",
+        "White: After the bishop trade, keep more tension with Ne4, a move Alekhine used to avoid the exchange of knights.",
+        "Black: Once ...e5 has been played, bring out the c8-bishop and head for a level ending."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:47:40.269Z"

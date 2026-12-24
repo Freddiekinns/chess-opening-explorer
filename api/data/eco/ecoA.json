@@ -59044,7 +59044,7 @@
     "name": "English: Symmetrical, Hedgehog, 6...d6",
     "scid": "A30j",
     "analysis_json": {
-      "description": "The Hedgehog is a strategically complex and resilient system where Black adopts a solid, compact pawn structure. The game is a battle of potential energy versus space; Black patiently absorbs White's pressure, waiting for the perfect moment to unleash a counter-attack with a ...b5 or ...d5 pawn break. This opening is ideal for patient, strategic players who excel at maneuvering and understanding long-term plans.",
+      "description": "Black is building a Hedgehog, a compact line of pawns along the third rank that waits for White to come closer. White hasn't pushed d4 yet, but that's the normal next step, and it leads to an exchange that half-opens the c-file for Black. White will then have much more room. Black accepts this because the pawns on d6 and e6 guard the central squares, and although d6 can come under pressure, it is usually well defended. The danger for White is overdoing it, as Black's pieces can spring out with surprising force.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -59085,10 +59085,10 @@
         "Maneuvering"
       ],
       "common_plans": [
-        "White's Plan: Use the space advantage to build pressure, often preparing the d2-d4 push to open the center. Maneuver pieces to optimal squares (e.g., Re1, Qd2) while preventing Black's liberating pawn breaks.",
-        "Black's Plan: Maintain structural integrity and complete development. Prepare for a timely counter-strike with ...b5 or ...d5 to challenge White's control and activate pieces.",
-        "White's Plan: Systematically probe for weaknesses on the queenside or in the center, aiming to provoke a concession before Black can organize a counter-attack.",
-        "Black's Plan: Trade pieces to relieve the spatial cramp and aim for an endgame where the 'weak' pawns on e6 and d6 are less of a liability."
+        "White: Play d4, recapture with the queen if the c-pawn takes, and put a rook on d1 to press on the d6-pawn.",
+        "Black: Complete the set-up with ...Be7, ...O-O, ...a6 and ...Nbd7, then wait for the right moment to play ...b5 or ...d5.",
+        "White: Play Re1 and e4 to gain more space and make the ...d5 break harder.",
+        "Black: After the exchange on d4, put a rook on c8 to press on the c4-pawn along the half-open c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:37:07.088Z"
@@ -116262,7 +116262,7 @@
     "name": "Benko Gambit: Zaitsev, 5...Qa5",
     "scid": "A57r",
     "analysis_json": {
-      "description": "The Zaitsev Variation (5...Qa5) is a sharp and provocative line within the Benko Gambit, immediately creating tactical tension by pinning the c3 knight. Instead of the standard recapture, Black fights for the initiative, aiming to disrupt White's development and combine the classic Benko queenside pressure with direct threats. This opening is perfect for aggressive, tactical players who enjoy dynamic, unbalanced positions and are not afraid to enter concrete, theoretical battles from the outset.",
+      "description": "Most Benko Gambit players take back on b5 or wait for White to capture on a6. Zaitsev's idea is to bring the queen to a5 first. It pins the knight on c3 to White's king, so White can't safely play e4 yet, and it supports the capture on b5. White normally breaks the pin by putting the bishop on d2, after which the knight may move and uncover an attack on the queen. That makes this version sharper than the usual Benko, where Black presses quietly for a long time.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -116303,8 +116303,8 @@
         "Compensation for Material"
       ],
       "common_plans": [
-        "Black's Plan: Develop the fianchettoed bishop to g7, place rooks on the open a- and b-files to pressure White's queenside, and use the active queen to create tactical problems and hinder White's coordination.",
-        "White's Plan: Solidify the center, often with e4, complete development, and either try to hold the extra pawn or return it at a favorable moment to neutralize Black's pressure and exploit the central space advantage."
+        "Black: Use the pin on the c3-knight to hold up White's e-pawn, then recapture with ...axb5 and develop with ...g6 and ...Bg7.",
+        "White: Break the pin with Bd2, then play e4 to build the centre, with a knight move ready to uncover an attack on the a5-queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:18:37.402Z"

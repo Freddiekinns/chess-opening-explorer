@@ -35853,7 +35853,7 @@
     "name": "English: Torre Defence",
     "scid": "A12",
     "analysis_json": {
-      "description": "The English Torre Defence is a flexible, hypermodern system where White meets Black's solid Slav-like setup with a double fianchetto. The game takes on a highly strategic character, focusing on long-term pressure along the diagonals and the fight for central squares, particularly e4. This opening is perfect for positional players who enjoy maneuvering, understanding deep plans, and accumulating small advantages rather than engaging in early, sharp tactical complications.",
+      "description": "White develops both bishops on long diagonals and lets Black have a pawn in the centre. Black's set-up is easy to play: the pawns on c6, d5 and e6 form a solid triangle, and the light-squared bishop has already come out to g4 instead of being shut in behind them. White takes time to prepare a push in the centre. The game is level, and there is plenty of play left for both sides.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -35895,10 +35895,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to complete development (O-O, Qe2) and prepare the central e2-e4 pawn break to seize the initiative.",
-        "Black focuses on solidifying the center with ...Nbd7 and ...Be7, often trading the Bg4 for Nf3 to disrupt White's structure and ease the defense.",
-        "White often expands on the queenside with moves like a3 and Rb1, preparing to create a minority attack or gain space.",
-        "Black seeks counterplay by challenging White's control of the center and preparing a well-timed ...c5 or ...e5 pawn break."
+        "White: Castle, support the centre with d3 and Nbd2, and prepare the e2-e4 pawn break.",
+        "Black: Develop with ...Nbd7 and ...Bd6, then castle. The pieces come out smoothly behind the solid pawns.",
+        "White: Use h3 to ask the g4-bishop a question. If Black trades it for the f3-knight, White gets the bishop pair.",
+        "Black: Once castled, put a rook on e8 and aim for the ...e5 pawn break to take more of the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:36:08.736Z"
@@ -161502,7 +161502,7 @@
     "moves": "1. c4 c6 2. Nf3 d5 3. b3 Nf6 4. g3 g6",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Bled Variation of the English is a hypermodern and highly strategic system where both sides opt for a fianchetto setup. The resulting positions are characterized by a slow, maneuvering game focused on long-term plans and control of the long diagonals. This opening is perfect for patient, positional players who enjoy accumulating small advantages and outmaneuvering their opponents in complex, subtle structures.",
+      "description": "This is a slow, flexible version of the English in which both players aim a bishop down a long diagonal. White has started on both wings and may develop two bishops that way. Black has a firm pawn on d5, backed up by c6, and a simple plan of development. Not much happens at first, and move orders matter less than good squares for the pieces. The big question is who gets to push in the centre: White with d4, or Black with ...e5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -161545,10 +161545,10 @@
         "Queenside vs Kingside Play"
       ],
       "common_plans": [
-        "White aims to complete the double fianchetto (Bb2, Bg2), control the center from the flanks, and often prepares queenside expansion with a3 and Rb1, followed by a b4-b5 pawn push.",
-        "Black solidifies the center with the d5/c6 structure, completes the kingside fianchetto with Bg7, and challenges White's control, often preparing a central break with ...e5 or developing the light-squared bishop to f5.",
-        "Both sides maneuver their pieces to improve their positions, often leading to a 'battle of the bishops' where the player who better utilizes their fianchettoed bishop gains an advantage.",
-        "The game frequently transitions into a technical endgame where pawn structure and minor piece quality are the deciding factors."
+        "White: Complete the double fianchetto with Bg2 and Bb2, then castle. The bishop on b2 watches the e5-square, and the one on g2 bears down on d5 once the f3-knight moves.",
+        "Black: Finish development with ...Bg7 and ...O-O, put a rook on e8, and prepare the ...e5 break.",
+        "White: Play d4 to make ...e5 much harder, and then use the e5-square for a knight.",
+        "Black: Develop the c8-bishop to f5 or g4 before moving the e-pawn to e6, so that it isn't shut in."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:10:53.411Z"

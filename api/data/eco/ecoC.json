@@ -14625,7 +14625,7 @@
     "name": "French: Tarrasch, Open, 5.Ngf3 Nc6 6.Bb5 cxd4",
     "scid": "C09c",
     "analysis_json": {
-      "description": "This line of the Tarrasch French leads to one of the most classic and instructive positions in chess: the Isolated Queen's Pawn (IQP). White accepts a long-term structural weakness (the isolated d-pawn) in exchange for a space advantage, greater piece activity, and attacking chances. The resulting middlegame is a dynamic and strategic battle, ideal for players who enjoy balancing initiative and attack against long-term positional considerations.",
+      "description": "This line of the Tarrasch leads to a famous kind of position. Once White takes back on d4 with a knight, Black has an isolated pawn on d5. No other pawn can protect it, and White has the square in front of it for a knight. In return Black's pieces come out quickly and find good squares. White's bishop on b5 also pins the knight on c6. White has a small, lasting edge, while Black has an active game and needs to keep it that way.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -14668,10 +14668,10 @@
         "Piece Activity"
       ],
       "common_plans": [
-        "White aims to use the active pieces and central control to build a kingside attack, often involving a knight on e5 and pushing the f-pawn.",
-        "Black's primary plan is to blockade the isolated d-pawn (ideally with a knight on d5), exchange pieces to reduce White's attacking potential, and exploit the weak pawn in the endgame.",
-        "White seeks to avoid simplification and maintain the initiative, while Black looks to neutralize White's pressure and transition into a favorable endgame where the d-pawn is a clear liability.",
-        "Black often generates counterplay along the c-file and targets the d4-pawn directly."
+        "White: Recapture with Nxd4. A knight on d4 blocks the isolated d5-pawn and adds to the pressure on c6. The other knight can come to f3 to support it.",
+        "Black: Unpin with ...Bd7, develop with ...Nf6 and ...Be7, and castle.",
+        "White: Trade minor pieces when there's a fair chance. The fewer pieces Black has, the harder it is to defend the d5-pawn.",
+        "Black: Put a rook on the open e-file and use the half-open c-file for the other. Active pieces give Black play that makes up for the weak d5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:51:46.203Z"
@@ -35110,7 +35110,7 @@
       "scid": "Centre Game: Charousek Variation"
     },
     "analysis_json": {
-      "description": "The Charousek Variation is a solid and strategic approach to the Center Game. By provoking c3, Black ensures a robust pawn structure and straightforward development, while White aims to leverage a slight space advantage and the unique placement of the queen on e3. This opening leads to a positional struggle where understanding piece placement and long-term plans is more critical than sharp tactics, making it ideal for players who enjoy a strategic, maneuvering game.",
+      "description": "The Center Game brings White's queen out early, and Black makes use of it. The check on b4 made White play c3, which takes away the best square from the b1-knight. Now the bishop has dropped back to e7, its job done. Black will develop with ...Nf6 and break with ...d5, often gaining time on the queen along the way. White has a sound position, but the usual advantage of the first move has gone.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -35151,10 +35151,10 @@
         "Kingside Fianchetto for White"
       ],
       "common_plans": [
-        "White often continues with a kingside fianchetto (Nf3, g3, Bg2, 0-0) to create a solid setup and control the center.",
-        "Black aims to complete development with ...Nf6 and ...0-0, followed by the central pawn break ...d5 to challenge White's control.",
-        "White may use their space advantage to prepare a kingside expansion with f2-f4.",
-        "Black looks to neutralize White's central pressure and create counterplay by maneuvering pieces to optimal squares."
+        "White: Develop with Nf3 and Bc4 or Be2, and castle before the centre opens up.",
+        "Black: Develop with ...Nf6 and ...O-O, then open the centre with the ...d5 pawn break.",
+        "White: When Black breaks with ...d5, trade pawns and be ready to swap queens as well. With queens off, the loss of time matters less.",
+        "Black: Look to jump from f6 to g4 with the knight when White leaves that square unguarded. It chases the queen from e3 and gains more time."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T00:02:02.381Z"

@@ -43185,7 +43185,7 @@
     "name": "QGA: Bogoljubow, 7.a4",
     "scid": "D24l",
     "analysis_json": {
-      "description": "This is a highly aggressive and tactical line against the Queen's Gambit Accepted. White immediately challenges Black's queenside expansion with 7.a4, aiming to undermine the c4 pawn and create weaknesses. The resulting positions are sharp and double-edged, demanding precise calculation and a good feel for the initiative. This opening is perfect for players who enjoy complex, dynamic battles where both sides have clear attacking chances.",
+      "description": "Black has taken the c4-pawn and built a chain of pawns to hold it. White is a pawn down but has a broad centre, and now hits the chain with a4. Black can't simply let White take on b5, since taking back with the a-pawn would lose the rook on a8. The knights face each other on c3 and d5, and trading them is a common choice for Black. It's a sharp, well-studied line in which both sides have real chances.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -43226,10 +43226,10 @@
         "Fight for the Initiative"
       ],
       "common_plans": [
-        "White: Open the a-file with axb5, attack the d5 knight, and use the central space advantage to develop an attack.",
-        "Black: Solidify the queenside with ...c6 or ...e6, challenge White's center, and use the active d5 knight to create counterplay.",
-        "White: Develop pieces quickly to target Black's potential weaknesses on the queenside and in the center.",
-        "Black: Complete development, often with ...Bb7 and ...e6, aiming to neutralize White's pressure and exploit the long-term potential of the queenside pawns."
+        "White: Threaten axb5. As things stand, Black can't take back with the a-pawn without losing the rook on a8.",
+        "Black: Trade knights with ...Nxc3 and follow with ...Qd5, which protects b5 and puts the queen on a commanding square.",
+        "White: Fianchetto with g3 and Bg2 to challenge Black on the long diagonal, then offer a bishop trade with Ba3. If the bishops come off on f8, Black loses the right to castle.",
+        "Black: Complete development, often with ...Bb7 and ...e6, aiming to neutralise White's pressure and exploit the long-term potential of the queenside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:23:03.085Z"
@@ -47669,7 +47669,7 @@
     "name": "QGA: Classical, Rubinstein, 8.Qe2 cxd4, 11.Nc3",
     "scid": "D27v",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Accepted leads to one of the most classic and instructive structures in chess: the Isolated Queen's Pawn (IQP). White accepts a long-term structural weakness (the d4-pawn) in exchange for a space advantage and dynamic piece play, aiming for a middlegame attack. Black, in turn, seeks to blockade the pawn, exchange pieces to neutralize White's initiative, and exploit the weak pawn in the endgame. This opening is perfect for strategic players who enjoy a deep, plan-based struggle centered on a single, critical pawn structure.",
+      "description": "This is one of the best positions for learning about the isolated queen's pawn. White's pawn on d4 has no pawns beside it, so it must be guarded by pieces. In return it gives White space, control of e5 and freedom to attack. Black wants to put a knight in front of it on d5, trade a few pieces and win the pawn in an endgame. The push d5 is the move both players watch for, because it can open the whole board at once.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47712,10 +47712,10 @@
         "Converting a dynamic advantage"
       ],
       "common_plans": [
-        "White: Utilize the central space to build a kingside attack, often involving Bg5 and Ne5. Prepare the d4-d5 pawn break to open lines for the major pieces. Control the open d-file and c-file.",
-        "Black: Blockade the d4-pawn, typically with a knight on d5. Exchange minor pieces to reduce White's attacking potential. Exert pressure on the isolated pawn and aim for a favorable endgame where the pawn becomes a clear weakness.",
-        "White: Maneuver the queen's knight to e4 (via d2) to support the attack and control key squares.",
-        "Black: Develop counterplay on the queenside, particularly along the c-file, targeting White's b-pawn or creating a minority attack."
+        "White: Build up against the kingside with Bg5 and Ne5, and prepare d5, which opens lines for the rook on d1 and the bishop on c4.",
+        "Black: Blockade the d4-pawn, typically with a knight on d5. Exchange minor pieces to reduce White's attacking potential. Exert pressure on the isolated pawn and aim for a favourable endgame where the pawn becomes a clear weakness.",
+        "White: Drop the bishop back with Ba2 and Bb1, so that with the queen on d3 or e4 it aims straight at h7.",
+        "Black: Put a knight on b4, a square White gave up by playing a4. From there it helps to control d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:47:52.429Z"

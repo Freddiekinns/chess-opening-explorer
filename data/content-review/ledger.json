@@ -59734,5 +59734,65 @@
     "verdict": "fixed",
     "contentHash": "5a2108223afc3b2f",
     "notes": "Overview called the position balanced, but White is clearly better; plan 1 sent a knight to e4, where White's own pawn stands."
+  },
+  "r1bqk1nr/ppppbppp/2n5/8/4P3/2P1Q3/PP3PPP/RNB1KBNR w KQkq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "150398dafcab919e",
+    "notes": "Gave White a space advantage and pressure; Black is already comfortable, and the queen on e3 is a target. Plans lacked prefixes."
+  },
+  "r1bq1rk1/1p2bppp/p1n1pn2/8/P1BP4/2N2N2/1P2QPPP/R1BR2K1 b - - 2 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a16b4e1f0cd3cd2b",
+    "notes": "Plan 1 called the d-file open though White has a pawn on d4; plan 3 sent the c3-knight to e4 via d2; plan 4 missed the b4-square that a4 gave up."
+  },
+  "rnbq1rk1/pp3ppp/4pn2/2pP4/1b1P4/2NBP3/PP2NPPP/R1BQK2R b KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6d21a615f71772fb",
+    "notes": "Called ...cxd4 a recapture and assumed an isolated d4-pawn; Black's main reply is ...exd5, which gives a different structure."
+  },
+  "1rbq1rk1/1p2ppbp/p2p1np1/n1pP4/2P5/1PN3P1/P1QNPPBP/R1B2RK1 b - - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d174abf578406f05",
+    "notes": "Plan 1 was generic and suggested a3 where Bb2 and e4 are the real set-up; overview was brochure copy."
+  },
+  "rnbqkb1r/pp2pp1p/2p2np1/3p4/2P5/1P3NP1/P2PPP1P/RNBQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "dc305d8e57d80ec9",
+    "notes": "Plans 3 and 4 were generic and no plan had a side prefix; overview was brochure copy."
+  },
+  "r1bqkb1r/pp3pp1/2nppn1p/8/3NP1PP/2N5/PPP2P2/R1BQKB1R w KQkq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8c545d8c43ce8176",
+    "notes": "Plan 1 followed g5 by opening the h-file, but recapturing on g5 with the h-pawn loses the rook on h1; plan 2 listed aims."
+  },
+  "r1bqkbnr/pp3ppp/2n5/1B1p4/3p4/5N2/PPPN1PPP/R1BQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "05d39e7ffdc9167e",
+    "notes": "All four plans gave White the isolated d-pawn; it is Black's, on d5, once White recaptures on d4."
+  },
+  "rnbqkb1r/2p1pppp/p7/1p1nP3/P1pP4/2N2N2/1P3PPP/R1BQKB1R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "cd3afbe702d12abe",
+    "notes": "Plan 2 left out the main reply ...Nxc3 and ...Qd5; plan 3 was generic; overview didn't say White is a pawn down."
+  },
+  "rn1qkb1r/pp3ppp/2p1pn2/3p4/2P3b1/1P3NP1/PB1PPPBP/RN1QK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "80464433632137b4",
+    "notes": "Plans lacked prefixes; plan 1 left out the d3 and Nbd2 support that e4 needs; plan 3 was generic."
+  },
+  "r1bqkb1r/pp1n1ppp/3p1n2/1B2p3/3NP3/5P2/PPP3PP/RNBQK2R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "aae04096304e895c",
+    "notes": "Plan 1 retreated 'the checking knight' to f3, where White has a pawn, and never said the d4-knight is attacked; plans lacked prefixes."
   }
 }

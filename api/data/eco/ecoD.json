@@ -93608,7 +93608,7 @@
     "name": "QGD: 4.Bg5 Be7 5.Nf3 O-O 6.Qc2 Nbd7",
     "scid": "D53n",
     "analysis_json": {
-      "description": "The Orthodox Variation with 6.Qc2 is a subtle and strategically rich system in the Queen's Gambit Declined. White's queen move prepares to support the e4-pawn break, avoids early simplifications, and maintains flexibility for the light-squared bishop. This opening leads to a deep, positional struggle where understanding pawn structures and long-term plans is more important than immediate tactical skirmishes, making it ideal for patient, strategic players.",
+      "description": "White has put the queen on c2 before moving the e-pawn. From there it supports e4, makes room for a rook on d1, and waits to see what Black does. Black's position is the classic Queen's Gambit one, safe and slightly cramped, with the bishop on c8 still shut in. The c-pawn's advance is the usual way out. Black can play it early here, since White hasn't castled yet.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93649,10 +93649,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn push to gain central space and open lines for the pieces.",
-        "Black: Achieve the liberating ...c7-c5 pawn break to challenge White's center and create counterplay.",
-        "White: Develop the c1-bishop (often to d2), complete development, and slowly build pressure.",
-        "Black: Solve the problem of the 'bad' light-squared bishop, often via ...b6 and ...Bb7 or by trading it off."
+        "White: Play Rd1 and e3 so that the d-file is ready when Black opens the centre.",
+        "Black: Achieve the liberating ...c7-c5 pawn break to challenge White's centre and create counterplay.",
+        "White: Trade on d5 to fix the pawns, then develop with e3 and Bd3 so that queen and bishop both aim at h7.",
+        "Black: Free the c8-bishop with ...b6 and ...Bb7, or trade on c4 at a moment when White has to lose time recapturing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:45:34.371Z"
@@ -95234,7 +95234,7 @@
     "name": "QGD: Lasker Defence, 9.Rc1 c6",
     "scid": "D56",
     "analysis_json": {
-      "description": "The Lasker Defence is a highly respected and solid system against the Queen's Gambit, characterized by the simplifying maneuver 7...Ne4. By forcing an early exchange of pieces, Black relieves central pressure and steers the game towards a more strategic and positional battle. This line, with 9...c6, reinforces the d5-pawn and maintains flexibility, appealing to patient players who excel at subtle maneuvering, understanding pawn structures, and outplaying opponents in the long run.",
+      "description": "One pair of bishops has gone, and a pair of knights will soon follow. Black's small pawn move supports d5 and prepares the freeing plan that makes the Lasker so reliable. Black will take on c4 at a good moment, develop the knight and then push the e-pawn, which finally lets the bishop on c8 out. White has a slight lead in development and tries to use it in the meantime. The game tends towards equality with careful play.",
       "style_tags": [
         "Solid",
         "Positional",
@@ -95274,10 +95274,10 @@
         "Control of the c-file"
       ],
       "common_plans": [
-        "White: Execute a minority attack with a3 and b4-b5 to weaken Black's queenside pawn structure after a ...dxc4 capture.",
-        "Black: Maintain a solid center with the c6-d5 pawn duo, complete development, and prepare the ...c5 pawn break to challenge White's control.",
-        "White: Control the open c-file with the rook and queen, building pressure on Black's position.",
-        "Black: Neutralize White's initiative through careful piece exchanges and aim for an equal or slightly favorable endgame."
+        "White: Develop with Bd3 and castle, recapturing on c3 with the rook to keep the pawns sound.",
+        "Black: Trade on c3, then play ...dxc4 and ...Nd7, so that ...e5 frees the c8-bishop.",
+        "White: After ...dxc4, use the half-open c-file with the rook and queen to press against the c6-pawn.",
+        "Black: Aim for trades in the centre. With the e-pawn advanced and the c8-bishop out, Black has no weaknesses left."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:54:31.774Z"
@@ -119189,7 +119189,7 @@
     "name": "Gruenfeld: Modern Exchange, 8.Rb1 O-O 9.Be2 cd 10.cd Qa5+ 11.Bd2",
     "scid": "D85r",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Exchange is a sharp and theoretically rich battleground where White's massive pawn center is pitted against Black's dynamic counterplay. Black's plan, culminating in ...Qa5+, aims to immediately disrupt White's coordination and attack the d4-pawn, leading to complex, tactical positions. This opening is perfect for ambitious players who are well-prepared, enjoy fighting for the initiative, and are comfortable navigating double-edged situations where piece activity often trumps static factors.",
+      "description": "White's bishop has blocked the check, and Black's queen can now take the pawn on a2. That's the main line, and it's a serious offer. While the queen is away, White castles and has a powerful pair of centre pawns, with a rook already on the b-file. Black gets a passed a-pawn that could decide an endgame. White has to make the centre count before it comes to that, and strong players have argued about who is right for decades.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -119229,8 +119229,8 @@
         "The role of the active Black Queen"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn, use the space advantage to build a kingside attack, and restrict Black's active pieces.",
-        "Black: Maintain constant pressure on the d4-pawn, utilize the power of the fianchettoed bishop, and create counterplay with the active queen."
+        "White: Let the a2-pawn go and castle. Then push d5 to gain space while Black's queen is far from the centre.",
+        "Black: Take on a2, then attack d4 with ...Bg4 and ...Nc6 before White's centre starts moving."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:01:15.910Z"

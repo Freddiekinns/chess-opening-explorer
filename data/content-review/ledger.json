@@ -59314,5 +59314,65 @@
     "verdict": "fixed",
     "contentHash": "1e89b999c663e033",
     "notes": "Plan 3 used ...Bh6 to trade a light-squared bishop; plan 4 recommended c4 with a knight on c3 in the way of the plan."
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/b3p3/2BPP3/2P2N2/P4PPP/RNBQK2R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "26205603dbdcc4c9",
+    "notes": "Plan 3 gave an illegal line and overview called the defence solid; 7.dxe5 is close to winning for White."
+  },
+  "r1bq1rk1/pppnbppp/4pn2/3p2B1/2PP4/2N2N2/PPQ1PPPP/R3KB1R w KQ - 8 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8d25dc22a11d3c01",
+    "notes": "Plan 3 developed the c1-bishop to d2, but it's already on g5; plan 1's e3-e4 was given with the pawn on e2."
+  },
+  "rnb1kbnr/pppp2pp/8/4pP2/5P1q/8/PPPP2PP/RNBQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "da04ad7dc12a5185",
+    "notes": "Plans treated Black's queen sortie as an attack; it only helps White develop. Overview was brochure copy."
+  },
+  "rnb2rk1/pp2ppbp/6p1/q7/3PP3/5N2/P2BBPPP/1R1QK2R b K - 2 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3b37f4f15587395e",
+    "notes": "Neither plan mentioned the pawn on a2, which Black usually takes."
+  },
+  "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N1BP2/PP1QN1PP/2KR1B1R b - - 3 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "428a1100519c02dd",
+    "notes": "Plans 3 and 4 were vague; overview was brochure copy."
+  },
+  "r1bqk1nr/ppp1npbp/3p2p1/3Pp3/2P1P1P1/2N1B3/PP3P1P/R2QKBNR b KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a92017413cc7063c",
+    "notes": "Plan 1 rerouted a knight to g4, where White has a pawn; plan 3 was generic."
+  },
+  "rnbqkb1r/ppp1pp1p/1n4p1/8/2PP4/5N2/PP2BPPP/RNBQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9410d936357290f9",
+    "notes": "Plans 3 and 4 were vague; overview was brochure copy."
+  },
+  "rnbqkb1r/p2ppppp/8/1ppP2B1/4n3/5N2/PPP1PPPP/RN1QKB1R w KQkq - 2 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1871c1243c37ffc1",
+    "notes": "Plan 1 used h3 against a knight on e4; plans 3 and 4 were generic."
+  },
+  "rnbqkb1r/5ppp/p2ppn2/1p2P1B1/3N1P2/2N5/PPP3PP/R2QKB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "5ea6c6285aca6318",
+    "notes": "Plans 1 and 3 put h4-h5 and an f6 target first and missed ...Qc7, the tactical point."
+  },
+  "rnb2rk1/pp2qpp1/2p1p2p/3p4/2PPn3/2N1PN2/PP3PPP/2RQKB1R w K - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e27eb41972b19f03",
+    "notes": "Plan 1's minority attack came after ...dxc4, when it makes little sense; plan 2 missed ...e5."
   }
 }

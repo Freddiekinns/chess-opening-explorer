@@ -48836,7 +48836,7 @@
       "ct": "King's Gambit, Panteldakis Countergambit"
     },
     "analysis_json": {
-      "description": "The Greco Variation of the Panteldakis Countergambit is a fiercely aggressive and provocative response to the King's Gambit. By checking with the queen on move three, Black immediately forces the issue, disrupting White's development and creating a chaotic, tactical battle. This opening is perfect for audacious, attacking players who thrive on seizing the initiative and are comfortable navigating sharp, double-edged positions where king safety is a paramount concern for both sides.",
+      "description": "Black hurries the queen out to give a check, hoping to upset White's development. White blocks with the g-pawn and attacks the queen at the same time, so Black has to spend another move on it. By then White has an extra pawn and easier development. The queen on its own can't do much damage, and Black's kingside is loose after the f-pawn's early advance. White is clearly better, provided the check is met calmly.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -48880,10 +48880,10 @@
         "Punishing Premature Attacks"
       ],
       "common_plans": [
-        "For Black: Continue to harass the white king, prevent White from consolidating, use the open f-file for the rook, and create a decisive attack before the queen gets trapped.",
-        "For White: After 4.g3, develop pieces rapidly (Nf3, Bg2), challenge Black's active queen, control the center, and exploit the weaknesses in Black's own king position.",
-        "For Black: Develop pieces to support the advanced queen, often involving ...d5 to open lines and challenge White's central control.",
-        "For White: Aim to trap or trade the adventurous black queen, transitioning into a more favorable endgame where Black's structural weaknesses become more apparent."
+        "White: Answer with g3, which blocks the check and hits the queen. The king shouldn't go to e2.",
+        "Black: Once the check is blocked, retreat with ...Qe7, keeping an eye on the e-file so that White has to watch the king.",
+        "White: Take on e5 next. If the queen recaptures with check, block with Be2 and develop.",
+        "Black: Regain the f5-pawn with the queen, then play ...Nf6 and ...Be7 and castle short quickly, because White's rook will soon use the open f-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:03:35.944Z"
@@ -95888,7 +95888,7 @@
       "ct": "Italian Game, Evans Gambit"
     },
     "analysis_json": {
-      "description": "The Laroche Variation is a solid and counter-attacking response to the Evans Gambit. While White pursues the typical gambit goals of rapid development and central dominance, Black's 6...Nf6 develops a piece and challenges the e4-pawn without immediately releasing the central tension. This leads to a sharp, double-edged game where White's initiative is pitted against Black's solid structure and extra pawn, suiting dynamic players who are comfortable navigating complex tactical situations.",
+      "description": "Black brings out a natural-looking knight, and it runs into trouble. White takes on e5 and attacks it at once. If the knight takes on e4, White's queen comes to d5, where it threatens the knight and also mate on f7. If it goes to g4 instead, White still gets a strong centre and a fast attack for very little. Black has better sixth moves against the Evans, and White is clearly on top here.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -95930,10 +95930,10 @@
         "Tempo"
       ],
       "common_plans": [
-        "White: Continue development with O-O, play Qb3 to pressure f7 and b7, and use the open lines created by the d-pawn to launch an attack against the Black king.",
-        "Black: Solidify the position with ...d6, complete development with ...O-O, neutralize White's initiative, and aim to consolidate the extra pawn for an endgame advantage.",
-        "White: Often continues with 7.dxe5 Nxe5 8.Nxe5 dxe5, aiming to exploit the isolated e-pawn and open d-file.",
-        "Black: Challenge White's center with a timely ...d5 pawn break, aiming to open the position on their own terms and activate the light-squared bishop."
+        "White: Play dxe5 straight away. If the knight takes on e4, Qd5 attacks it and threatens mate on f7.",
+        "Black: After dxe5, choose ...Ng4 rather than taking on e4. If White's c1-bishop then attacks the queen from g5, block with ...f6. If White castles, castle too.",
+        "White: Castling instead is weaker, because Black gets time to castle too and keeps the extra pawn.",
+        "Black: If White castles instead of taking on e5, castle too. If White takes on e5 after that, ...Nxe4 keeps the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:28:47.819Z"

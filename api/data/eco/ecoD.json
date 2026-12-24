@@ -123081,7 +123081,7 @@
       "eco_js": "Gruenfeld Defense: Exchange Variation, Spassky Variation, 12. Bd3 cxd4 13. cxd4 Be6"
     },
     "analysis_json": {
-      "description": "The Spassky Variation is a highly theoretical and dynamic battleground within the Grünfeld Defense. White establishes a formidable pawn center, gaining a space advantage and attacking chances, while Black's strategy is to systematically undermine this center, particularly the d4-pawn, to generate powerful counterplay. This opening leads to sharp, concrete positions that reward deep preparation and precise calculation, making it ideal for ambitious players who enjoy complex, double-edged struggles.",
+      "description": "White has the ideal pawn centre, and Black has spent the last few moves poking at it. The bishop on e6 now attacks the pawn on a2 and is ready to go to c4. White has two famous answers, and both give something up. One is to push d5 and let Black's g7-bishop take the rook on a1. The other is to let the pawn on a2 go. In either case White gets a strong attack or a lasting initiative, and Black needs to defend well.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -123124,10 +123124,10 @@
         "The Power of the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Advance the e-pawn (e4-e5) to cramp Black and launch a kingside attack, often supported by Ne2-g3 and f3-f4.",
-        "Black: Exert maximum pressure on the d4-pawn with moves like ...Rc8 and ...Qa5, aiming to force weaknesses or win the pawn.",
-        "White: Control the c-file with Rc1 and use the queen (e.g., Qd2, Qe1) to connect the rooks and prepare for central action.",
-        "Black: Trade the Be6 for White's powerful Bd3 to relieve pressure and weaken White's control over the light squares."
+        "White: Sacrifice the exchange with d5. If Black's bishop takes the a1-rook and the queen recaptures, Black's king has lost its best defender, and White's queen takes over the long diagonal.",
+        "Black: Put a rook on c8 to take the open c-file, bring the a5-knight to c4 or back to c6 to press on White's centre, and take on a2 if White allows it at a fair price.",
+        "White: Play Rc1 to control the c-file and let the a2-pawn go, using the time to push d5 or bring the queen into the attack.",
+        "Black: Play ...Bc4 to trade bishops with White's strong d3-bishop, which eases the pressure and weakens the light squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:21:40.077Z"
@@ -133086,7 +133086,7 @@
     "moves": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 Bd6 5. O-O O-O 6. b3 Nbd7 7. Bb2 c6",
     "src": "eco_tsv",
     "analysis_json": {
-      "description": "The Rubinstein Opening against the Semi-Slav is a quiet, system-based approach for White, often transposing to a Colle-Zukertort setup. The game is highly strategic, focusing on central control, piece maneuvering, and the preparation of key pawn breaks like e3-e4 for White or ...c5/...e5 for Black. This opening is perfect for patient, positional players who enjoy slowly building an advantage and understanding subtle long-term plans.",
+      "description": "White uses the Colle-Zukertort set-up, which has the bishops on b2 and d3 both aimed at Black's kingside. It's easy to learn, because the same moves work against most defences. Black has a sturdy pawn triangle and has developed the bishop to an active square on d6. The e5-square is the one to watch: White would like a knight there, and Black would like to push a pawn there. Whoever gets their way usually has the better game.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -133126,10 +133126,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break, often rerouting the f3-knight (e.g., Ne1-d3) to support it.",
-        "Black: Challenge White's center with a timely ...c5 or ...e5 pawn break, often preceded by moves like ...Qe7.",
-        "White: Use the fianchettoed bishop on b2 to exert long-term pressure on Black's kingside and the e5-square.",
-        "Black: Complete development, neutralize the b2-bishop's influence, and seek counterplay on the queenside or in the center."
+        "White: Play Ne5 and support it with f4, which gives a strong base for an attack with the d3-bishop and the queen.",
+        "Black: Challenge White's centre with a timely ...c5 or ...e5 pawn break, often preceded by moves like ...Qe7.",
+        "White: Develop with Nbd2 and prepare c4 or e4 to open the centre, which brings the b2-bishop's long diagonal to life.",
+        "Black: Play ...Qe7 and then ...Ba3 to trade off the b2-bishop, which takes away much of White's attacking potential."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:14:16.994Z"

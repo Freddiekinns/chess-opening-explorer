@@ -52592,7 +52592,7 @@
     "name": "Caro-Kann: Classical, Spassky, 10.Qxd3 Qc7 11.Bd2",
     "scid": "B19n",
     "analysis_json": {
-      "description": "This line of the Classical Caro-Kann represents a major strategic battleground. White's advanced h-pawn cramps Black's kingside and serves as a hook for an attack, usually after castling queenside, while Black relies on a famously solid structure to absorb the pressure and generate counterplay in the center or on the queenside. The game is ideal for strategic players who enjoy long-term planning and understand the dynamic interplay between attack and defense.",
+      "description": "This is a main line of the Classical Caro-Kann. White's h-pawn has gone all the way to h5, where it takes space and makes it harder for Black to move the kingside pawns. White will castle queenside and look for an attack. Black has already traded the light-squared bishop, usually the problem piece in similar set-ups, and has a sound position with no weaknesses. Black waits for the attack to slow down and then hits back in the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -52632,8 +52632,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Castle queenside (0-0-0), prepare a kingside attack with g2-g4, and use the h-file to pressure Black's king.",
-        "Black: Complete development with ...e6 and ...Nf6, castle kingside, and create counterplay with the ...c5 pawn break or by targeting White's king on the queenside."
+        "White: Castle queenside, move the g3-knight to e4 to offer a trade and clear the way for the g-pawn, then advance that pawn to open lines on the kingside.",
+        "Black: Develop with ...e6 and ...Ngf6, castle, and break with ...c5 to trade White's d4-pawn and open lines towards White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:49:42.171Z"
@@ -98815,7 +98815,7 @@
     "name": "Sicilian: Taimanov, 6.Be2 a6 7.O-O Nf6 8.a3",
     "scid": "B47v",
     "analysis_json": {
-      "description": "This variation of the Taimanov Sicilian represents a more positional and strategic approach from White. By playing 8.a3, White preemptively stops Black's ...b5 expansion, aiming to secure a small but stable space advantage and control over the d5 square. The resulting middlegames are often complex and maneuvering, revolving around pawn breaks and piece activity, making it ideal for strategic players who appreciate subtle positional nuances over immediate tactical fireworks.",
+      "description": "White's 8.a3 is a quiet but useful move. It stops Black's bishop from coming to b4, where it would attack the knight on c3 and put pressure on the pawn on e4. White can then develop without worrying about that idea. Black has a flexible Taimanov set-up with a small pawn centre, and can develop calmly or trade knights on d4. White usually follows up with a kingside attack, so it's a slower start and not a peaceful line.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -98855,10 +98855,10 @@
         "Flexible Development"
       ],
       "common_plans": [
-        "White: Control the d5 square and expand on the queenside with b4, restricting Black's counterplay.",
-        "Black: Complete development, challenge for central control with the ...d5 pawn break, and create counterplay on the c-file.",
-        "White: Prepare the f2-f4 push to challenge Black's e6-pawn and control of the center.",
-        "Black: Maintain a flexible pawn structure, waiting to react to White's plan before committing to a specific break."
+        "White: Play Be3 and f4 to gain space, then bring the queen over to the kingside to attack.",
+        "Black: Trade with ...Nxd4 and, once White's queen has recaptured, gain time with ...Bc5. The trade eases Black's position and speeds up development.",
+        "White: Tuck the king away with Kh1 before pushing the f-pawn, so that checks from c5 don't interfere with the attack.",
+        "Black: Expand with ...b5 and ...Bb7 to put pressure on the e4-pawn, develop with ...Be7, and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:50:47.377Z"

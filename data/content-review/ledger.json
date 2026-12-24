@@ -53854,5 +53854,65 @@
     "verdict": "fixed",
     "contentHash": "ecdbbe3dae59ee9b",
     "notes": "Missed that the e7-bishop is about to take h4 with check, and suggested White castle short; castling was written 0-0."
+  },
+  "r3kbnr/ppqnppp1/2p4p/7P/3P4/3Q1NN1/PPPB1PP1/R3K2R b KQkq - 2 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c7166bee0553f6d1",
+    "notes": "Castling was written 0-0-0, and g4 needs the g3-knight to move first; Ne4 is now named."
+  },
+  "r1bqk2r/pp2bppp/2n1p3/2pn4/8/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 4 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1dde6459dbf3110d",
+    "notes": "Named a black pawn on d5 where there is a knight, and ...Bh3 with the bishop shut in by e6."
+  },
+  "r1bqk2r/pp2bppp/2n1p3/2pn4/8/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 2 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e47fc074bd612506",
+    "notes": "The isolated d5-pawn only appears after Nxd5 exd5 and dxc5; the c-file isn't open; plans 3 and 4 named nothing."
+  },
+  "r1bqk2r/pp2bppp/2n1p3/2pn4/8/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b0b18f1bcd1e3009",
+    "notes": "The c-file isn't open and plans 3 and 4 were general; the plans now cover d4, ...Nxc3 and ...b6."
+  },
+  "r2q1rk1/ppp1ppbp/2np1np1/3P4/2P3b1/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0fd7e8071b13a1a0",
+    "notes": "The knight can't return to c6 with a white pawn on d5; the plans now give Nd2 for White and ...c5 with ...b5 for Black."
+  },
+  "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/P1N5/1PP1BPPP/R1BQ1RK1 b kq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f2bc0bdf7fe5962c",
+    "notes": "a3 stops ...Bb4, not ...b5, which Black can still play; plans 3 and 4 were vague."
+  },
+  "rn1qk2r/pbpp1ppp/1p2pn2/8/1bPP4/3BPN2/PP3PPP/RNBQK2R w KQkq - 3 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "647a24faed0fee27",
+    "notes": "The check can lead to a trade of dark-squared bishops, not light-squared ones; plan 4 was vague."
+  },
+  "rnbq1rk1/pp2p1bp/2pp1np1/5p2/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6935f104a4281a99",
+    "notes": "Plan 3 was only 'restrict Black's plans'; it now gives Ba3 against d6 and e5. Overview was generic."
+  },
+  "r1bq1rk1/pp1n1ppp/2pbpn2/3p4/3P4/1P1BPN2/PBP2PPP/RN1Q1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b4e83f0b3d2ed1b8",
+    "notes": "Ne1-d3 is impossible with White's own bishop on d3; plan 4 was empty and now gives the ...Ba3 trade."
+  },
+  "r2q1rk1/pp2ppbp/4b1p1/n7/3PP3/3BBP2/P3N1PP/R2Q1RK1 w - - 1 14": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ad7e2df0b791496e",
+    "notes": "Missed that Black's bishop attacks a2 and White's two main answers, the d5 exchange sacrifice and Rc1 giving up the pawn."
   }
 }

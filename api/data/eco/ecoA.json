@@ -38643,7 +38643,7 @@
     "moves": "1. c4 c5 2. Nf3 Nf6 3. Nc3 e6 4. g3 d5 5. cxd5 Nxd5 6. Bg2 Nc6 7. O-O Be7",
     "name": "English Opening: Agincourt Defense, Keres Defense",
     "analysis_json": {
-      "description": "The English Opening, Keres Defense, is a classical and highly respected system where both sides adopt a symmetrical and flexible setup. The game revolves around a strategic battle for central control, with White's fianchettoed bishop on g2 exerting long-term pressure against Black's solid d5-pawn. This opening is perfect for patient, strategic players who excel at subtle maneuvering, understanding pawn structures, and accumulating small advantages in a complex middlegame.",
+      "description": "Black has answered the English with quick central play and has a knight on d5. White has castled, and the bishop on g2 will press on the centre once the knight on f3 moves out of its way. The key moment comes with d4. It usually leads to trades, and depending on how they go, one side may be left with an isolated pawn in the middle. The position is well balanced, and Black only needs to castle to be fully developed on the kingside.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -38684,10 +38684,10 @@
         "Transitioning to favorable pawn structures (e.g., IQP)"
       ],
       "common_plans": [
-        "For White: Pushing d2-d4 to challenge the center, sometimes accepting an Isolated Queen's Pawn for piece activity and attacking chances.",
-        "For White: Utilizing the Bg2 to pressure Black's center and queenside, often combined with queenside expansion (e.g., Rb1, b4).",
-        "For Black: Maintaining central stability, neutralizing the dangerous Bg2 (e.g., with ...Bh3), and seeking counterplay on the queenside or in the center.",
-        "For Black: Completing development smoothly and aiming to prove that White's fianchetto setup lacks a clear target, leading to a balanced and strategically rich endgame."
+        "White: Push d4 to open the centre. If Black trades there, the f3-knight recaptures on d4 and the g2-bishop attacks d5.",
+        "White: Prepare b4 with a3 and Rb1 to gain queenside space and open the b-file, where the rook and the g2-bishop both press on b7.",
+        "Black: Castle first. When White opens the centre, trade knights with ...Nxc3 and a pair of pawns as well, which leaves fewer pieces for White to attack with.",
+        "Black: Use ...Bf6 to press on d4 and find a square for the c8-bishop on d7 or b7, aiming for a level game."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:51:11.635Z"
@@ -68828,7 +68828,7 @@
     "name": "English: Symmetrical, Keres-Parma, Main Line Exchange",
     "scid": "A36d",
     "analysis_json": {
-      "description": "The Keres-Parma variation of the Symmetrical English leads to a classical and strategically rich middlegame. By challenging the center with ...e6 and ...d5, Black creates a balanced position where the struggle revolves around control of the key d5-square. This opening is perfect for strategic players who enjoy maneuvering, understanding subtle pawn structure nuances, and accumulating small advantages rather than seeking immediate tactical fireworks.",
+      "description": "In the Keres-Parma Black meets the English with ...e6 and ...d5, and after the trade on d5 has a well-placed knight in the centre. The c-pawn also controls d4, the square White most wants to use. White has castled a move earlier and will usually open the centre before Black has done the same. The pawn structure is still flexible, so the character of the game depends on the trades in the next few moves.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68869,10 +68869,10 @@
         "Minority attack potential"
       ],
       "common_plans": [
-        "White's primary plan is to challenge the central knight on d5 with the d2-d4 pawn push, often leading to a favorable pawn structure after an exchange on c3.",
-        "Black aims to maintain the strong d5-knight as a central outpost, complete development smoothly, and neutralize White's pressure to achieve full equality.",
-        "Both sides will maneuver to control the open c-file and probe for weaknesses, often leading to a long, strategic battle that can extend deep into the endgame.",
-        "White often uses the g2-bishop to exert long-term pressure on Black's queenside, while Black seeks counterplay by challenging White's central control."
+        "White: Challenge the centre with the d2-d4 pawn push. If Black trades knights on c3, recapturing with the b-pawn gives White an extra centre pawn.",
+        "Black: Castle and keep the d5-knight in the centre until White challenges it with the d- and e-pawns, then trade it on c3 so that it isn't pushed back.",
+        "White: After the pawns are traded on d4, use open lines for the rooks on c1 and d1 and the g2-bishop's pressure on b7.",
+        "Black: Develop the last minor piece with ...b6 and ...Bb7 to face the g2-bishop, once tactics on the long diagonal have been checked."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T14:01:55.008Z"
@@ -145042,7 +145042,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 c6 8.b3",
     "scid": "A88",
     "analysis_json": {
-      "description": "This variation of the Leningrad Dutch is a sophisticated and strategic battleground. White's 8.b3 signals a positional approach, aiming to control the long diagonals and the center, while Black's solid 7...c6 prepares the crucial ...e5 pawn break to unleash their pieces. The resulting game is a complex, double-edged struggle where understanding long-term plans and pawn structures is paramount, suiting players who enjoy a rich strategic fight over early tactical chaos.",
+      "description": "In the main line of the Leningrad Dutch Black has played ...c6 to make the centre more solid and give the queen some squares. Everything points towards ...e5, the move that frees Black's game. White's 8.b3 protects the pawn on c4 and lets the bishop develop to b2 or a3, where it can fight against that push. White's position is a little easier to play, but Black gets good activity if ...e5 comes in under fair conditions.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -145085,8 +145085,8 @@
       ],
       "common_plans": [
         "White: Develop the queen's bishop to b2, control the e4-square, and prepare the e2-e4 pawn push to challenge Black's central setup.",
-        "Black: Prepare and execute the liberating ...e7-e5 pawn break, often preceded by maneuvering the queen to e8.",
-        "White: Restrict Black's plans by controlling the e5-square and putting pressure on the d6-pawn and the queenside.",
+        "Black: Prepare and execute the liberating ...e7-e5 pawn break, often preceded by manoeuvring the queen to e8.",
+        "White: Use Ba3 to put pressure on the d6-pawn and make ...e5 awkward for Black, and put a rook on d1, ready for the d-file to open if pawns are traded on e5.",
         "Black: If the ...e5 break is difficult, seek counterplay on the kingside with a pawn storm (...h6, ...g5) or on the queenside with ...a5-a4."
       ],
       "version": "1.0",
@@ -159663,7 +159663,7 @@
       "icsbot": "Keres Defense, English "
     },
     "analysis_json": {
-      "description": "The Keres Defense within the English Opening is a highly respected and flexible system, leading to a strategically rich game. It often transposes to positions resembling a Queen's Gambit Declined, but with White's bishop fianchettoed on g2, creating unique long-term pressure. The game typically revolves around central control and the handling of the d5-pawn, frequently leading to Isolated Queen's Pawn (IQP) structures, making it ideal for players who excel at positional maneuvering and long-term planning.",
+      "description": "The Keres Defence reaches a position close to a Tarrasch Defence, a well-known way of playing the Queen's Gambit. Black has free development and a knight in the centre, and White has a castled king and a bishop on the long diagonal. White nearly always opens the game with d4. If knights and pawns are then traded on d5 and c5, Black ends up with an isolated pawn but active pieces. If not, the game stays level and rather quiet.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -159704,10 +159704,10 @@
         "Symmetrical Structures"
       ],
       "common_plans": [
-        "White: Play d4 to create and blockade an IQP on d5, use the Bg2 to exert pressure, and control the open c-file.",
-        "Black: Complete development smoothly, either accept an IQP for dynamic chances or maintain a solid structure, and neutralize White's fianchettoed bishop.",
-        "Both sides: Maneuver pieces to control key squares (d4, e5, c4) and prepare for a favorable pawn break.",
-        "Transitioning to an endgame where the weakness or strength of the d-pawn becomes the decisive factor."
+        "White: Play d4, then trade with Nxd5 and dxc5 to leave Black with an isolated pawn in the centre. The g2-bishop attacks it, and a knight on d4 blocks it.",
+        "Black: Accept the isolated pawn if it comes, castle, and use the free pieces: ...Be6 or ...Bg4 and a rook on e8.",
+        "White: The more ambitious choice is d4 followed by e4, pushing the d5-knight away and taking the whole centre.",
+        "Black: If White builds a big centre, trade knights on c3 and pawns on d4 and put pressure on the d4-pawn with ...Bf6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:59:40.198Z"

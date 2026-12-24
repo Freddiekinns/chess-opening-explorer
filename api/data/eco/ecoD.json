@@ -25078,7 +25078,7 @@
     "name": "Slav: Slav-Reti with b3",
     "scid": "D11n",
     "analysis_json": {
-      "description": "The Slav-Reti with b3 is a sophisticated and strategic system where White combines the fianchetto of the g3-bishop with a queenside fianchetto setup. Instead of directly occupying the center, White aims to control it from the flanks, creating long-term pressure on Black's solid Slav structure. This opening leads to a nuanced, positional game, ideal for patient players who excel at maneuvering and understanding the interplay between pawn structures and piece activity.",
+      "description": "This is a quiet meeting of two solid systems. White puts the bishop on g2 and the b-pawn on b3, protecting c4 and making room for the other bishop on b2. Black has the sturdy Slav triangle of pawns and has already brought the light-squared bishop out in front of it, which is often the hardest piece to develop in these positions. There are no weaknesses on either side yet. White hopes to open the centre with e4 at some point, and Black is comfortable enough to wait and strike back with ...c5 or ...e5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -25119,9 +25119,9 @@
       ],
       "common_plans": [
         "White: Complete the double fianchetto with Bb2, followed by Nc3, and prepare the central e2-e4 push to challenge Black's d5-pawn.",
-        "Black: Complete development with ...Be7 and ...O-O, then prepare the ...c5 pawn break to undermine White's center and create counterplay.",
-        "White: Exert queenside pressure with moves like Rb1 and a4, aiming to create weaknesses in Black's camp.",
-        "Black: Trade the g4-bishop for the f3-knight (...Bxf3) to create doubled pawns and fight for control of the light squares."
+        "Black: Complete development with ...Be7 and ...O-O, then prepare the ...c5 pawn break to undermine White's centre and create counterplay.",
+        "White: Ask the g4-bishop where it is going with h3, or play Ne5 to challenge the d7-knight and open the g2-bishop's diagonal.",
+        "Black: Keep the bishop with ...Bh5 when it is attacked, or trade it on f3 to remove a piece that White could use to jump to e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:44:38.704Z"
@@ -101748,7 +101748,7 @@
     "name": "QGD: Orthodox, 7.Rc1 dxc4",
     "scid": "D63",
     "analysis_json": {
-      "description": "This is a major crossroads in the Queen's Gambit Declined Orthodox Defense. White's 7.Rc1 is a flexible and powerful move, preparing to recapture on c4 with the bishop while controlling the c-file. Black's reply, 7...dxc4, is the most common, releasing the central tension to free the position, particularly the light-squared bishop. The resulting middlegames are deeply strategic and often revolve around classic pawn structures like the Isolated Queen's Pawn (IQP) for White, making it perfect for players who enjoy long-term planning and subtle maneuvering.",
+      "description": "In the Orthodox Queen's Gambit, Black has given up the centre pawn on d5 to loosen things up. White recaptures on c4 with the bishop, which gets that piece into play in a single move, and the rook on c1 is already on a useful file. Black's plan is to gain time by attacking the bishop with ...a6 and ...b5, then challenge White's centre with ...c5. White has a little more space and easier development. If Black completes the plan without trouble, the position should be about level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -101789,8 +101789,8 @@
         "Development of Black's Light-Squared Bishop"
       ],
       "common_plans": [
-        "White: Recapture on c4 with the bishop, often leading to an IQP. Use the active pieces and central space to build a kingside attack. Control the c-file and blockade Black's queenside counterplay.",
-        "Black: Complete development and challenge White's central control. If White gets an IQP, blockade the d4-pawn and trade pieces to reach a favorable endgame. Initiate a minority attack with ...b5-b4 to create weaknesses in White's queenside pawn structure."
+        "White: Play Bxc4 and castle, then prepare e4. If Black exchanges on d4, taking back with the e-pawn gives open lines for an attack.",
+        "Black: Once White's bishop has recaptured on c4, play ...a6 and ...b5 to chase it and make room for ...Bb7, then break with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:29:43.176Z"
@@ -102329,7 +102329,7 @@
     "name": "QGD: Orthodox, Swiss, Karlsbad, 9.Bd3 c6",
     "scid": "D63",
     "analysis_json": {
-      "description": "This line leads to the famous Karlsbad pawn structure, a hallmark of deep strategic chess. White's primary plan is the 'minority attack' on the queenside (with b4-b5) to create weaknesses, while Black maintains a rock-solid defensive setup, aiming to counter on the kingside or in the center. This opening is perfect for positional players who enjoy long-term maneuvering, understanding pawn structures, and patiently executing strategic plans.",
+      "description": "This position has the Karlsbad structure, one of the most studied pawn formations in chess. White has a half-open c-file and usually advances the b-pawn to b5 to break up Black's queenside. That's called a minority attack, because two pawns go up against three. Black's pawn on a6 makes the advance a bit slower. Black has a sound position and looks to the kingside, where the half-open e-file and the e4-square offer chances. Both plans take time, so knowing where the pieces belong matters more than memorising moves.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -102371,8 +102371,8 @@
         "The 'Bad' Bishop"
       ],
       "common_plans": [
-        "White: Execute the minority attack with the b-pawn (b4-b5) to create a weakness on c6. Prepare a central break with e3-e4. Maneuver pieces for a potential kingside attack.",
-        "Black: Neutralize the minority attack, often with ...b5. Create counterplay on the kingside or in the center. Improve the light-squared bishop, typically via ...b6 and ...Bb7."
+        "White: Castle and prepare the b-pawn's advance with b4 and a4. Once pawns are exchanged on the queenside, the c6-pawn becomes a target on the half-open c-file.",
+        "Black: Put a rook on e8, bring the d7-knight to f8 and use ...Ne4 to trade pieces and aim at the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:32:58.201Z"
@@ -109464,7 +109464,7 @@
     "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.d5",
     "scid": "D76i",
     "analysis_json": {
-      "description": "This is a main line of the Neo-Gruenfeld, where White's 9.d5 poses the most critical test of Black's setup. The resulting positions are sharp, dynamic, and theoretically rich, revolving around the central tension. White aims to use their space advantage and powerful d-pawn, while Black seeks to undermine the center with active piece play, creating a complex strategic battle that suits well-prepared and tactical players.",
+      "description": "In this main line of the Neo-Grünfeld, White has just pushed the d-pawn to d5 and attacked the knight on c6. Black's most natural reply is to put that knight on a5, where it looks towards c4 together with the one on b6. White will add a pawn on e4 and enjoy the space. The question is whether that centre is strong or overstretched. Black attacks it at once with ...c6, helped by the bishop on g7, and White must be ready to support it with pieces.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -109508,10 +109508,10 @@
         "Converting a Space Advantage"
       ],
       "common_plans": [
-        "White: Support the d5 pawn with Be3, control the c-file, and use the central space to organize an attack or create a passed pawn.",
-        "Black: Immediately challenge the center with ...Na5 followed by a ...c5 pawn break to dissolve White's central control.",
-        "White: Reroute the b1-knight (e.g., via d2) to bolster the center and prepare to challenge Black's active pieces.",
-        "Black: Use the long diagonal to pressure White's queenside and trade pieces to alleviate spatial pressure, aiming for an endgame where White's d-pawn is a weakness."
+        "White: Follow up with e4 to support the d5-pawn, then develop with Bf4 or Bg5 and bring the rooks to the centre.",
+        "Black: Move the attacked knight with ...Na5 and break with ...c6, so that White has to exchange or defend the d5-pawn.",
+        "White: Once e4 is in, back it up with Re1 and meet ...Bg4 with h3. Avoid an early push of the b-pawn against the knights, because the g7-bishop can then take the unprotected c3-knight.",
+        "Black: Play ...Bg4 to trade off the f3-knight, which leaves White fewer pieces to hold the centre together."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:10:11.698Z"

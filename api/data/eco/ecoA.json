@@ -62994,7 +62994,7 @@
       "icsbot": "Geller Variation, Symmetrical English "
     },
     "analysis_json": {
-      "description": "The Geller Variation is a sharp and ambitious response to White's fianchetto setup in the Symmetrical English. By immediately challenging the central knight with 6...Qb6, Black forces the game into dynamic and often tactical channels, aiming to disrupt White's plans and seize the initiative. This opening is perfect for players who enjoy complex, double-edged positions and are not afraid to engage in a concrete theoretical battle from the early stages.",
+      "description": "The Geller Variation is Black's most active answer to this set-up in the Symmetrical English. White wants to put the bishop on g2 and enjoy a quiet space advantage, but Black's queen comes to b6 at once and attacks the knight on d4. White has to spend a move on it. If the knight goes back to b3, Black gains time to attack the pawn on c4, which is harder to protect now that the bishop is heading for g2. White keeps more space, and Black gets quick, purposeful development.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -63036,8 +63036,8 @@
         "Fight for the initiative"
       ],
       "common_plans": [
-        "White: Complete the kingside fianchetto (Bg2, O-O), control the d5-square, and exploit Black's potentially overextended queen, often by retreating the knight with 7.Nb3 followed by a3 and b4.",
-        "Black: Maintain pressure on the d4-knight, develop pieces quickly to support the active queen (e.g., ...Bb4), challenge White's central control, and create counterplay against White's structure."
+        "White: Move the knight with Nb3, which also blocks the b6-queen's path to b2, or try Ndb5 to aim at d6.",
+        "Black: If the knight goes to b3, play ...Ne5 to attack the c4-pawn, and add ...Bb4 to pin the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T13:30:01.061Z"
@@ -80578,7 +80578,7 @@
     "name": "Neo-Old Indian: Wade Defence, 3.c4 e5 4.Nc3",
     "scid": "A41g",
     "analysis_json": {
-      "description": "The Wade Defence is a sharp and provocative system against the Queen's Pawn Opening, characterized by Black's immediate challenge to White's central control. By playing ...Bg4 and ...e5, Black aims to create an unbalanced and dynamic game, prioritizing piece activity and initiative over a quiet pawn structure. This opening is perfect for aggressive players who enjoy tactical complications and are willing to take calculated risks to disrupt their opponent's plans from the outset.",
+      "description": "The Wade Defence is a flexible, slightly cheeky way to avoid main lines. Black brings the bishop out to g4 before any other piece, where it can take the knight on f3, one of the defenders of White's pawn on d4. The e-pawn then attacks that pawn directly. White has answered by developing and keeping the tension. Black may give up the bishop for the knight to damage White's pawns, or simply protect e5 with a knight on d7. White has more space and somewhat the better chances, but the positions are unusual and take some thought.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -80619,10 +80619,10 @@
         "Rapid Development vs. Space"
       ],
       "common_plans": [
-        "White: Resolve the central tension with dxe5, aiming for a space advantage and pressure on the d-file.",
-        "Black: Maintain the pin on f3 to disrupt White's coordination and complete development to support the active pieces.",
-        "White: Develop quickly and challenge Black's active but potentially overextended pieces.",
-        "Black: Create threats against White's center and kingside, accepting potential structural weaknesses for dynamic compensation."
+        "White: If Black plays ...Nf6 before ...Nd7, exchange with dxe5. Then ...dxe5 allows Qxd8+, when Black's king has to recapture and lose the right to castle, and Nxe5 wins a pawn.",
+        "Black: Support e5 with ...Nd7 and develop with ...Be7 and ...Ngf6, keeping the g4-bishop ready to take on f3 or drop back to h5 if White plays h3.",
+        "White: Play h3 to make the g4-bishop decide, which wins the bishop pair if it takes on f3.",
+        "Black: Take with ...Bxf3 to remove a defender of d4 and give White doubled f-pawns, then follow with ...exd4 to open the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T16:46:20.050Z"

@@ -20532,7 +20532,7 @@
     "name": "French: MacCutcheon, 5.exd5 Qxd5",
     "scid": "C12c",
     "analysis_json": {
-      "description": "The MacCutcheon with 5...Qxd5 is a sharp and ambitious response to the Classical French, immediately challenging White's central setup. This variation leads to highly unbalanced and dynamic positions where Black accepts a compromised pawn structure (after the common 6.Bxf6 gxf6) in exchange for the bishop pair and active piece play. It is an excellent choice for aggressive, tactical players who are comfortable with complex, double-edged middlegames and enjoy fighting for the initiative.",
+      "description": "Black meets the pin on one knight with a pin on the other in the MacCutcheon French. White has exchanged pawns in the centre, and Black has taken back with the queen. That is only possible because the knight on c3 is pinned by the bishop on b4 and can't capture it. White will usually take on f6, which leaves Black with doubled f-pawns but opens the g-file. The queen on d5 is strong in the centre and hard to chase away. The game is open and lively, with roughly equal chances.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -20573,10 +20573,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "Black: Utilize the bishop pair and the open g-file for a kingside attack, often involving ...Rg8 and advancing the h-pawn.",
-        "White: Exploit Black's structural weaknesses, particularly the doubled f-pawns and weak king position, by controlling the light squares and creating queenside pressure.",
-        "Black: Maintain active pieces to compensate for structural deficits, often keeping the queen active to create threats.",
-        "White: Trade pieces, especially one of Black's bishops, to simplify into an endgame where Black's pawn weaknesses become more pronounced."
+        "Black: If White takes on f6, recapture with the g-pawn and put a rook on g8 to press g2 along the half-open file, with the d5-queen aiming at the same pawn.",
+        "White: Take on f6 to double Black's f-pawns, then play Qd2 to protect the pinned c3-knight. If Black trades on c3, recapture with the b-pawn and chase the queen with c4.",
+        "Black: Hit the d4-pawn with ...c5 while the queen stands on d5, opening lines for the other pieces.",
+        "White: Trade queens when possible, since the doubled f-pawns and the lone h7-pawn matter more in an endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:46:38.081Z"
@@ -29494,7 +29494,7 @@
     "name": "French: Winawer, 6...Qc7 7.Qg4 f6",
     "scid": "C18d",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a razor-sharp and highly theoretical battleground. Black's provocative 7...f6 directly challenges White's central control at the cost of weakening their own kingside, leading to incredibly complex and double-edged positions. This opening is perfect for fearless, tactical players who thrive on chaos, calculation, and fighting for the initiative from the very first moves.",
+      "description": "This is a sharp branch of the Winawer French. White's queen has come to g4 to attack the pawn on g7, but Black's queen protects it along the seventh rank. Black has also pushed the f-pawn to attack White's centre straight away. That loosens the position while both kings are still in the middle, and White is usually a step ahead in development. White has the bishop pair as well, against broken pawns on the queenside. Black often pushes the c-pawn to c4 to keep those bishops quiet.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -29536,8 +29536,8 @@
         "Fight for Initiative"
       ],
       "common_plans": [
-        "White: Maintain kingside pressure with Qg4 and h4-h5, support the e5 pawn, and try to exploit Black's weakened king position.",
-        "Black: Undermine White's center with ...fxe5, create queenside counterplay against the doubled c-pawns, and use the f-file for the rook."
+        "White: Use Bb5+ and Nf3 to develop with gain of time and castle, keeping the queen on g4 so that g7 and e6 stay under pressure.",
+        "Black: Use ...c4 to shut out the f1-bishop, then play ...Nc6 and keep ...Qf7 ready, so that a queen check on h5 can be met by offering a trade."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:29:43.513Z"

@@ -1002,3 +1002,4 @@ independent reviewer before commit; notes per page are in
 | 2026-12-24 11:28 | 2      | 10    | 10 (9 / 1 / 0) / 0 / 0 | 38 / 3 (fixed, re-accepted; 1 plan took the reviewer's own wording after a second rejection) | none (batch 2026-12-24-92) |
 | 2026-12-24 12:24 | 2      | 10    | 10 (6 / 4 / 0) / 0 / 0 | 33 / 5 (fixed, re-accepted) | none (batch 2026-12-24-101) |
 | 2026-12-24 12:24 | 2      | 10    | 10 (8 / 2 / 0) / 0 / 0 | 33 / 11 (9 fixed, re-accepted; 2 plans kept their old text) | none (batch 2026-12-24-102) |
+| 2026-12-24 12:24 | 2      | 10    | 10 (7 / 3 / 0) / 0 / 0 | 29 / 6 (fixed, re-accepted) | none (batch 2026-12-24-103) |

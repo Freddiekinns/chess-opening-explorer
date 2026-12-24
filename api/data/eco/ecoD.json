@@ -22547,7 +22547,7 @@
     "name": "Slav: Winawer Countergambit, 4.cxd5 cxd5 5.Nf3",
     "scid": "D10l",
     "analysis_json": {
-      "description": "The Winawer Countergambit is a sharp and ambitious reply to the Slav, where Black immediately challenges White's central control. This specific line, after 4.cxd5 cxd5, leads to an open and dynamic game where both sides fight for the initiative around a symmetrical central pawn structure. It is well-suited for aggressive players who thrive in complex, tactical positions and are not afraid to seize the initiative early on.",
+      "description": "Black has pushed both centre pawns early, which is unusual for a Slav. White has traded on d5 and now attacks the e-pawn with the knight. Black normally pushes it past to e4, and the knight jumps forward to e5 rather than retreating. After that White has the more active pieces, and Black has a strong pawn and plans to chase the knight away. If Black takes on d4 instead, the pawn on d5 is left isolated.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -22588,8 +22588,8 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Pressure the d5-pawn, challenge Black's advanced e-pawn (often after ...e4), and use the development advantage to create threats.",
-        "Black: Justify the early ...e5 push by creating active piece play, solidifying the central pawn structure, and generating counterplay against White's d4-pawn or on the queenside."
+        "White: Meet ...e4 with Ne5, and if Black attacks the knight with ...f6, check on a4 with the queen before deciding where it goes.",
+        "Black: Push ...e4 to gain space, then use ...f6 to challenge the knight that lands on e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:30:43.016Z"
@@ -41432,7 +41432,7 @@
     "name": "QGA: Mannheim, 4...c6, 5.Qxc4 Bf5 6.g3 e6",
     "scid": "D23m",
     "analysis_json": {
-      "description": "The Mannheim Variation is a quiet and solid system against the Queen's Gambit Accepted. By recapturing immediately with the queen, White sidesteps the sharper main lines, aiming for a strategic game. Black's setup is robust, developing the light-squared bishop outside the pawn chain before playing ...e6, thus avoiding the classic 'bad bishop' problem. The game typically revolves around positional maneuvering, central control, and long-term plans, making it ideal for strategic players who prefer to accumulate small advantages in a low-risk setting.",
+      "description": "Black gets a rather comfortable version of a Slav here. The bishop has come out to f5 before the e-pawn moved, so it won't be stuck behind its own pawns. White has regained the pawn with the queen and will put a bishop on g2. The key square is e4. If White can push a pawn there, Black's bishop is hit and White has a real centre. As long as Black prevents it, the game stays about level.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -41472,9 +41472,9 @@
         "Good Bishop vs Bad Bishop"
       ],
       "common_plans": [
-        "White: Complete the kingside fianchetto (Bg2, O-O), control the center, and prepare queenside expansion with Rb1 and b4.",
-        "Black: Solidify the position with ...Nbd7, ...Be7, and ...O-O, and prepare the ...c5 pawn break to challenge the center.",
-        "Both: Maneuver pieces to optimal squares and fight for control of the d-file after the queens are potentially exchanged."
+        "White: Play Bg2, castle and develop with Nc3, then prepare e4, which would gain time on the f5-bishop.",
+        "Black: Solidify the position with ...Nbd7, ...Be7 and ...O-O, and prepare the ...c5 pawn break to challenge the centre.",
+        "Black: Keep a grip on e4 with the f5-bishop and the f6-knight, and trade a pair of minor pieces there when possible."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:14:15.794Z"

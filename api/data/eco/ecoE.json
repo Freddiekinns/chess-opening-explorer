@@ -3255,7 +3255,7 @@
     "name": "Catalan: Open, 5.Qa4+ Nbd7 6.Qxc4 a6 7.Nf3",
     "scid": "E03",
     "analysis_json": {
-      "description": "The Open Catalan with 5.Qa4+ is a highly strategic and sophisticated system where White aims to leverage the long-term pressure of the fianchettoed g2-bishop. By recapturing on c4 with the queen, White maintains central influence while Black prepares for queenside expansion with ...a6 and ...b5. This opening leads to a complex positional battle, ideal for patient players who excel at understanding subtle pawn breaks, piece maneuvering, and accumulating small, lasting advantages.",
+      "description": "White has spent a few queen moves winning back the pawn on c4 and is left with a normal Catalan set-up, a bishop on g2 and a pawn on d4. Black has used that time well. The a-pawn is ready to support a push of the b-pawn, which will hit the queen and make room for the bishop on b7. If Black gets that bishop out and then plays the c-pawn forward, the position is level. White hopes the g2-bishop makes that harder than it sounds.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -3297,8 +3297,8 @@
         "Control of the e5-square"
       ],
       "common_plans": [
-        "White: Complete development, control the center often with a timely e2-e4 push, and use the g2-bishop's pressure to restrict Black's position.",
-        "Black: Execute the ...b5 push to gain space and harass the white queen, develop the c8-bishop to b7, and challenge White's central control with a ...c5 pawn break."
+        "White: Meet ...b5 with Qc6, which attacks the rook on a8 and puts pressure on c7. Then play Bf4 to add to that pressure, and castle.",
+        "Black: Play ...b5 to gain time on the queen, follow with ...Bb7 to face the g2-bishop, and then free the game with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:55:21.178Z"
@@ -9470,7 +9470,7 @@
     "name": "Catalan: Closed, 7.Qc2 c6 8.b3 b6 9.Rd1",
     "scid": "E08n",
     "analysis_json": {
-      "description": "The Closed Catalan with 9.Rd1 is a sophisticated and highly strategic system for White, epitomizing positional chess. The game revolves around White's long-term pressure exerted by the fianchettoed bishop on g2, which squeezes Black's solid but slightly passive setup. This opening is perfect for patient, strategic players who enjoy maneuvering, accumulating small advantages, and understanding deep positional nuances rather than engaging in early tactical brawls.",
+      "description": "This is the slow, classical Catalan. White has put the rook on d1 behind the d-pawn and keeps the centre closed until the pieces are ready. Black's pawns on c6, d5 and e6 are very solid, though they leave the bishop on c8 with little to do for now. It'll go to b7 and wait for the pawns in front of it to clear. White is slightly more comfortable, but breaking Black down takes time.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -9512,8 +9512,8 @@
         "The 'problem' light-squared bishop for Black"
       ],
       "common_plans": [
-        "White: Prepare the e3-e4 pawn break to open the position for the Catalan bishop, apply pressure on the d-file, and complete development with Bb2 and Rac1.",
-        "Black: Develop with ...Bb7 to challenge the long diagonal, prepare the ...c6-c5 or ...e6-e5 pawn break to liberate the position, and neutralize White's central pressure."
+        "White: Prepare the e2-e4 break to open the position for the g2-bishop, and complete development with Bb2 and Nc3.",
+        "Black: Develop with ...Bb7 and ...Rc8, then play ...c5 to challenge d4. If Black later trades the d-pawn on c4, the b7-bishop's diagonal opens too."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:39:49.365Z"
@@ -27302,7 +27302,7 @@
     "name": "Queen's Indian: Capablanca, 6...Bxd2+ 7.Qxd2 O-O 8.Nc3",
     "scid": "E16r",
     "analysis_json": {
-      "description": "The Capablanca Variation of the Queen's Indian is a highly strategic and solid system where Black immediately resolves the tension by trading the light-squared bishop. This leads to a quiet, maneuvering game where Black aims for a rock-solid pawn structure and control over the light squares, particularly e4, in exchange for conceding the bishop pair. This opening is perfect for patient, positional players who excel at prophylaxis, long-term planning, and accumulating small advantages in a low-risk environment.",
+      "description": "The dark-squared bishops have been traded early, which suits Black, who has a little less space and fewer pieces to place. Each side is left with a light-squared bishop, and they face each other on the long diagonal. White would like to push the e-pawn to e4 and claim the centre. Black's bishop on b7 and knight on f6 are there to stop it. The game is usually calm, with small advantages counting more than direct attacks.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -27344,10 +27344,10 @@
         "Maneuvering Warfare"
       ],
       "common_plans": [
-        "Black's Plan: Solidify the center with ...d5, control the e4-square with ...Ne4, and slowly neutralize White's bishop pair.",
-        "White's Plan: Utilize the space advantage and bishop pair by preparing the central e2-e4 pawn break to open the position.",
-        "Both sides maneuver for control of key files and squares, often leading to a slow-burning strategic battle.",
-        "Black often prepares a queenside expansion with ...c5 or ...a6 followed by ...b5 to create counterplay."
+        "Black: Claim the centre with ...d5, or first jump into e4 with the knight and trade a pair of pieces.",
+        "White: Play Qc2 to prepare e4. If it works, White has a broad centre and the b7-bishop is shut out.",
+        "White: Consider d5 early, blocking the b7-bishop with a pawn before Black has played ...d5.",
+        "Black: The other set-up is ...d6 and ...Nbd7, followed by ...c5 or ...e5 to challenge d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:17:41.908Z"
@@ -85788,7 +85788,7 @@
     "name": "King's Indian: Saemisch, Orthodox, 7.dxe5",
     "scid": "E85b",
     "analysis_json": {
-      "description": "This line transforms the typically sharp Saemisch into a more positional and strategic battle. By exchanging in the center and often trading queens early (after 7...dxe5 8.Qxd8 Rxd8), White aims to leverage a space advantage and a solid pawn structure, steering the game into a complex middlegame or endgame. This variation is perfect for players who enjoy squeezing opponents positionally and appreciate the nuances of queenless middlegames, rather than the wild tactical melees common to other King's Indian lines.",
+      "description": "White skips the usual Sämisch pawn storm and trades in the centre. After Black recaptures, the queens normally come off too, and an opening known for attacks turns into an endgame-like position. White has a little more space, and the pawn on f3 supports e4 firmly. The same pawn takes the natural square from the knight on g1, though, and Black has a tempting hole to aim at on d4. Objectively it's about equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -85829,8 +85829,8 @@
         "Exploiting Space Advantage"
       ],
       "common_plans": [
-        "White: Control the d-file with rooks, place a knight on the d5 outpost, restrict the Bg7, and expand on the queenside with b4.",
-        "Black: Challenge for the d-file, reroute the f6-knight (often via d7 to c5 or e6) to pressure the center, prepare the ...c6 pawn break, and activate the light-squared bishop."
+        "White: After the queens are traded, play Nd5 to hit c7 before Black is ready, or develop with Bg5 and put a rook on the d-file.",
+        "Black: Play ...c6 to keep White's knight out of d5, then aim a knight at the hole on d4, often by way of a6, c7 and the e6-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:29:35.412Z"
@@ -102262,7 +102262,7 @@
     "name": "King's Indian: Mar del Plata, 9.Ne1 Nd7 10.Nd3 f5 11.Bd2",
     "scid": "E98n",
     "analysis_json": {
-      "description": "This is the heart of the Mar del Plata, one of the most complex and theoretically rich variations in chess. The position is defined by a race of opposing wing attacks: White uses their central space advantage to launch a powerful queenside offensive, typically with the c5 pawn break, while Black initiates a ferocious kingside assault against the white king, fueled by the ...f5 pawn advance. This opening is perfect for aggressive, calculating players who enjoy sharp, double-edged positions and are not afraid to burn their bridges in pursuit of the initiative.",
+      "description": "This is the classic King's Indian race. The centre is locked, so both sides attack where their pawns point, White on the queenside and Black on the kingside. The bishop on d2 clears c1 for a rook, and the knight on d3 helps the c-pawn go forward. Black will roll the f- and g-pawns towards White's king. White's attack usually arrives first, but Black's is aimed at the king, so a single mistake there costs far more.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -102303,8 +102303,8 @@
         "Pawn Breaks (c5 vs. f4/g5)"
       ],
       "common_plans": [
-        "White: Execute the c4-c5 pawn break to open the c-file and create a passed pawn. Expand on the queenside with a4 and b4. Use the f3 pawn break to challenge Black's control and blunt the attack. Maneuver the d3-knight to support the queenside or control central squares.",
-        "Black: Launch a kingside pawn storm with ...g5-g4 and ...h5-h4. Transfer pieces (e.g., ...Nf6, ...Rg8, ...Qh4) to the kingside for a direct mating attack. Use the f4-square as a critical outpost for a knight or pawn. Prevent or delay White's c5 break."
+        "White: Push c5 and open the c-file with a rook on c1. Play f3 to hold e4 when Black attacks it.",
+        "Black: Play ...Nf6 to attack e4. Once White has defended it, close the kingside with ...f4, then push ...g5 and bring the e7-knight to g6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:01:58.972Z"

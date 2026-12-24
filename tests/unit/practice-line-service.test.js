@@ -39,14 +39,15 @@ describe('practice-line-service', () => {
     expect(from(E4, { e4: { e5: 1000 } })).toBeNull();
   });
 
-  test('from an end with nothing named after it, the finish goes back to the last fork', () => {
-    const line = from(E4, { e4: { e5: 600, c5: 400 }, 'e4 e5': { Nf3: 1000 } });
+  test('the finish goes back to the last fork before one move further', () => {
+    const map = { ...E4, 'e4 e5 Nf3': [node('e4 e5 Nf3 h5', 'Rare')] };
+    const line = from(map, { e4: { e5: 600, c5: 400 }, 'e4 e5': { Nf3: 1000 } });
     expect(line.next).toMatchObject({ name: 'Sicilian Defense', branch: true });
   });
 
-  test('a rare named move after the end still beats going back', () => {
+  test('with no fork on the way, it goes one named move further', () => {
     const map = { ...E4, 'e4 e5 Nf3': [node('e4 e5 Nf3 h5', 'Rare')] };
-    const line = from(map, { e4: { e5: 600, c5: 400 }, 'e4 e5': { Nf3: 1000 } });
+    const line = from(map, { e4: { e5: 1000 }, 'e4 e5': { Nf3: 1000 } });
     expect(line.next).toMatchObject({ name: 'Rare', branch: false });
   });
 

@@ -44,8 +44,17 @@ function nextNamed(tree, stats, fen, level, not) {
   return best;
 }
 
-/** Where to go once the line is played: on from its end, or back to its last fork. */
+/**
+ * Where to go once the line is played. First its last fork: another popular move
+ * is something new to learn, where one move on from the end is often only the
+ * opponent's. Then a popular move from the end, then any named one.
+ */
 function afterLine(tree, stats, fens, level) {
+  const offer = (n, branch) => ({ fen: n.fen, name: n.name, move: n.move, branch });
+  for (let i = fens.length - 2; i >= 0; i--) {
+    const fork = nextNamed(tree, stats, fens[i], level, fens[i + 1]);
+    if (fork) return offer(fork, true);
+  }
   const end = fens.at(-1);
   const on =
     nextNamed(tree, stats, end, level) ??
@@ -53,12 +62,7 @@ function afterLine(tree, stats, fens, level) {
       (a, b) => (a && a.gamesPlayed >= (b.gamesPlayed ?? 0) ? a : b),
       null
     );
-  if (on) return { fen: on.fen, name: on.name, move: on.move, branch: false };
-  for (let i = fens.length - 2; i >= 0; i--) {
-    const fork = nextNamed(tree, stats, fens[i], level, fens[i + 1]);
-    if (fork) return { fen: fork.fen, name: fork.name, move: fork.move, branch: true };
-  }
-  return null;
+  return on && offer(on, false);
 }
 
 /**

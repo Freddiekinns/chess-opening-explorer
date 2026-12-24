@@ -28895,7 +28895,7 @@
     "name": "French: Winawer, 6...Ne7 7.Qg4 cxd4",
     "scid": "C18m",
     "analysis_json": {
-      "description": "This variation, often leading to the 'Poisoned Pawn' lines, is one of the sharpest and most theoretically demanding battles in chess. Black ignores the immediate threat on the kingside (g7) to launch a vigorous counter-attack against White's center, resulting in a breathtakingly complex and double-edged game. This opening is tailor-made for fearless, well-prepared tactical players who thrive on calculating long, forcing variations and are not afraid to walk a tightrope.",
+      "description": "This is the road to the Poisoned Pawn, one of the sharpest lines in the French Defence. White's queen attacks the pawn on g7, and Black lets it go in order to break up White's centre. If White takes on g7 and then h7, the h-pawn becomes a passed pawn with a clear path ahead. Black gets quick development and play against a king stuck in the middle. Both players need to know the lines well before trying this.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -28937,10 +28937,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Execute a swift kingside attack, often by capturing on g7, while trying to consolidate the center and fend off Black's queenside pressure.",
-        "Black: Counter-attack against White's center (d4) and weak queenside pawns (c3), often ignoring the kingside threats to create decisive counterplay.",
-        "Black: Defend the kingside resourcefully, often involving the rook lift ...Rg8 and moving the king to safety via ...Kf8.",
-        "White: Develop pieces rapidly to support the attack (Nf3, Bd3) and prevent Black from consolidating their central grip."
+        "White: Take on g7 and then h7, and later advance the passed h-pawn. Support the centre with Ne2 and f4 so that the e5-pawn holds.",
+        "Black: Hit the centre with ...Qc7 and ...Nbc6, both aimed at e5, and use ...dxc3 to open White's queenside while the queen is away.",
+        "Black: If White takes on g7, play ...Rg8 to gain time on the queen, then ...Bd7 and castle queenside, where the king is safer.",
+        "White: Those who don't want the complications can play Bd3 instead of taking on g7, keeping the attack and developing first."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:26:58.343Z"
@@ -72433,7 +72433,7 @@
     "name": "Russian Game: Classical, Chigorin, 8...Bg4",
     "scid": "C42w",
     "analysis_json": {
-      "description": "The Chigorin Variation with 8...Bg4 is one of the most ambitious and principled responses in the Classical Russian Game. Black immediately challenges White's central control by pinning the f3-knight, leading to sharp, concrete variations where tactical accuracy is paramount. This line is perfect for dynamic players who are not afraid of complex, double-edged positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "Black has a proud knight on e4 and now pins White's knight with 8...Bg4. The bishop and the knight on c6 both work against White's pawn on d4. White has castled and has a rook on the e-file, so Black must make sure the e4-knight stays supported. For a Petroff, an opening with a drawish name, this is an active line, and one slow move by either side can hand over the initiative.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -72472,9 +72472,9 @@
         "Fighting for the initiative"
       ],
       "common_plans": [
-        "White: Challenge the e4-knight with the c2-c4 pawn push, develop pieces to control the center, and seek to break the pin on the f3-knight.",
-        "Black: Maintain pressure on the center, particularly the d4-pawn, complete development, and use the pin to create tactical opportunities and disrupt White's coordination.",
-        "Both sides: Fight for control of the key central squares and the initiative, often leading to sharp tactical exchanges and open files."
+        "White: Challenge the e4-knight with the c2-c4 pawn push, develop pieces to control the centre, and seek to break the pin on the f3-knight.",
+        "Black: Keep up the pressure on d4 with the pin and the c6-knight, support the e4-knight with ...f5, and castle to bring a rook behind the f-pawn.",
+        "White: The quieter course is c3 to protect d4, followed by Qb3, which attacks the pawns on b7 and d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:30:36.130Z"
@@ -142436,7 +142436,7 @@
     "name": "Spanish: Closed, Bogoljubow, 10.d5 Na5",
     "scid": "C91f",
     "analysis_json": {
-      "description": "The Bogoljubow Variation of the Closed Spanish is a deeply strategic and complex system where White seizes central space with d5. Black immediately challenges this structure from the flank with Na5, aiming to create queenside counterplay and exploit the pin from the Bg4. This opening leads to a tense maneuvering game, ideal for patient, strategic players who enjoy long-term planning and understanding subtle positional nuances.",
+      "description": "White has closed the centre with 10.d5, driving the knight from c6 to a5, where it attacks the bishop on b3. White has more space, but the pawn on d5 is also something for Black to hit. Black usually challenges it at once with ...c6, which can half-open the c-file for Black and brings the pieces back to life. White tucks the bishop away on c2 and brings the queenside knight over to the kingside. The rest is a contest between space and activity.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -142476,10 +142476,10 @@
         "The Bg4 Pin"
       ],
       "common_plans": [
-        "White: Play Bc2 and Nbd2-f1-g3 to support the center and prepare kingside action.",
-        "Black: Prepare the ...c5 pawn break to dismantle White's central control.",
-        "White: Use the space advantage to restrict Black's pieces and slowly build an attack.",
-        "Black: Exploit the pin on f3, sometimes exchanging the bishop to damage White's kingside pawn structure."
+        "White: Play Bc2 and Nbd2-f1-g3 to support the centre and prepare kingside action.",
+        "Black: Challenge the d5-pawn with ...c6. If White takes, the a5-knight returns to c6, and the queen can use c7 on the c-file.",
+        "White: Play h3 to make the g4-bishop decide between a trade on f3 and a retreat, and use the d5-pawn to keep Black's pieces short of room.",
+        "Black: Keep the g4-bishop pinning the f3-knight while preparing ...c6. If White's h-pawn attacks it, drop it back to c8 or trade it on f3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T15:26:35.036Z"
@@ -163172,7 +163172,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Traxler Counterattack is one of the sharpest and most dangerous lines in chess, where Black sacrifices a piece to launch a ferocious attack against the White king. This variation leads to a tactical melee where king safety is paramount and precise calculation is required from both sides. It's an opening for fearless, attacking players who thrive in chaos and are willing to risk everything for the initiative.",
+      "description": "This is the Traxler at its wildest. White's king has been dragged out to e3 in the opening's first moves, and Black's queen and knight are already closing in. White is a piece up for a pawn, and the knight on f7 attacks the rook on h8 too, but the king has almost no cover. With 8.g3 White attacks the queen and asks Black to prove the attack works. Few positions punish a single wrong move so quickly.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -163217,10 +163217,10 @@
         "Exploiting an Exposed King"
       ],
       "common_plans": [
-        "White aims to consolidate the exposed king, neutralize Black's threats, and convert the material advantage.",
-        "Black must maintain the initiative at all costs, creating mating threats and preventing White from organizing their pieces.",
-        "White often needs to return some material to defuse the pressure and reach a favorable endgame.",
-        "Black seeks to keep the position complex and prevent simplification, as a quiet position favors White's extra material."
+        "White: Walk the king back towards the kingside when the checks allow, and bring the h1-rook into the defence along the fourth rank once the h-file opens.",
+        "Black: Continue with 8...Nxg3, when 9.hxg3 allows 9...Qd4+ and the queen keeps checking the king in the open.",
+        "White: Be ready to give some material back for time, because a trade of queens would leave Black with too little for the sacrificed pieces.",
+        "Black: Open more lines with ...d5, which attacks the c4-bishop and lets the c8-bishop join in, instead of stopping to win back material."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:53:30.882Z"

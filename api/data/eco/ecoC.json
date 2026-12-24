@@ -26230,7 +26230,7 @@
     "name": "French: Winawer, 4.e5 b6 5.Qg4",
     "scid": "C16c",
     "analysis_json": {
-      "description": "This is a sharp and provocative sideline where White's early queen sortie with 5.Qg4 immediately challenges Black's kingside. Black's plan with 4...b6 is to counter in the center, creating a tense, double-edged battle from the outset. This opening is perfect for aggressive, tactical players who enjoy navigating complex positions and fighting for the initiative.",
+      "description": "Black's plan with ...b6 in the Winawer is simple: trade the light-squared bishops on a6, because Black's is hemmed in by its own pawns. White doesn't wait for that and sends the queen to g4, attacking the pawn on g7. The usual answer is to bring the bishop all the way home to f8. It costs time, but the centre is closed, so Black can get away with it. White has more space and an edge, and Black has a tough position without weaknesses.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -26271,8 +26271,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Continue kingside pressure with h4-h5, prevent Black's central consolidation, and justify the queen's position.",
-        "Black: Address the threat to g7 (often with ...Bf8), complete development, and use the fianchettoed bishop to attack White's center."
+        "White: Gain kingside space with h4-h5 and develop with Nf3, keeping the queen on g4 to tie Black to g7.",
+        "Black: Guard g7 with ...Bf8, then play ...Ba6 to trade the light-squared bishops and follow up with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:13:53.947Z"
@@ -27941,7 +27941,7 @@
     "name": "French: Winawer, Russian, 6.dxc5",
     "scid": "C17d",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a sharp and provocative line where White immediately challenges Black's central control by capturing on c5. By releasing the tension, White aims to open lines for the queen and other pieces, initiating a dynamic and tactical battle. This opening is well-suited for aggressive players who enjoy complex, unbalanced positions and are comfortable fighting for the initiative from the very first moves.",
+      "description": "White's queen has come to g4 to attack the pawn on g7, and now White also takes the pawn on c5. White doesn't really expect to keep it. The point is to open the position and free the d4-square while Black's kingside is under fire. In exchange, White's own centre has lost its support, and the pawn on e5 can become weak. Black develops quickly and wins the c-pawn back in most lines. The chances are balanced, and neither side has much time to waste.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -27983,10 +27983,10 @@
         "The role of the advanced e5-pawn"
       ],
       "common_plans": [
-        "White: Develop pieces (Nf3, Bd3) to support a kingside attack, utilizing the active queen on g4 and open d-file.",
-        "Black: Consolidate the position, often with ...Nbc6, recapture on c5, and prepare to challenge White's center with a timely ...f6 break.",
-        "White: Prevent Black from untangling and aim to exploit any tactical opportunities before Black's development is complete.",
-        "Black: Neutralize White's immediate threats, reroute the Ne7 to g6 to defend the king, and generate counterplay on the queenside."
+        "White: Develop with Bd2, Nf3 and Bd3 so that the pieces protect e5 and point at Black's kingside.",
+        "Black: Consolidate the position, often with ...Nbc6, recapture on c5, and prepare to challenge White's centre with a timely ...f6 break.",
+        "White: Play a3 to make the b4-bishop decide. If it takes on c3, the dark squares around Black's king lose their guard.",
+        "Black: Push ...d4 to attack the pinned c3-knight before White has time to break the pin."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:22:09.654Z"
@@ -94321,7 +94321,7 @@
       "chronos": "Evans gambit: Mayet defence"
     },
     "analysis_json": {
-      "description": "The Mayet Defense is a rare and passive response to the Evans Gambit, where Black accepts the pawn and immediately retreats the bishop to f8. This creates a sharp, unbalanced game: White gains a massive lead in development and a powerful center, while Black aims to consolidate a solid, if cramped, position and leverage the extra pawn in the long run. This opening is for players who enjoy a clear clash of styles—dynamic initiative versus tenacious defense and material advantage.",
+      "description": "The Evans Gambit usually drags Black's bishop around the board while White builds a centre. In the Mayet Defence, Black takes the pawn and then puts the bishop straight back on f8, where it can't be chased any more. The price is time: White has several moves in hand and can take over the centre at once. Black is cramped but has no weaknesses and an extra pawn. White has enough for the pawn, though Black's position is harder to crack than it looks.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -94362,10 +94362,10 @@
         "Consolidation"
       ],
       "common_plans": [
-        "White: Play d4 to seize the center, develop rapidly, and launch an attack against Black's king.",
-        "Black: Play ...d6 to solidify the center, develop cautiously, and aim to neutralize White's initiative before the extra pawn tells.",
-        "White: Use the open a and b-files for rooks to pressure the queenside.",
-        "Black: Seek piece trades to relieve pressure and simplify into a favorable endgame."
+        "White: Push d4 at once and castle, using the lead in development before Black gets organised.",
+        "Black: Hold e5 with ...d6 and develop calmly. Giving back the pawn is fine if it eases the pressure.",
+        "White: Play Qb3 to join the c4-bishop against f7, Black's weakest point while the king is on e8.",
+        "Black: Play ...Na5 to chase or trade the c4-bishop, White's most dangerous attacking piece."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:21:39.351Z"
@@ -141552,7 +141552,7 @@
     "name": "Spanish: Closed, Pilnik, 11.Nbd2 Re8",
     "scid": "C90k",
     "analysis_json": {
-      "description": "The Closed Ruy Lopez with 11...Re8 is a cornerstone of classical chess, epitomizing a deep, strategic struggle. Both sides engage in a patient game of maneuver, where understanding long-term plans is paramount. White methodically prepares the famous knight tour (Nbd2-f1-g3) to bolster the center and eye the kingside, while Black creates a resilient, flexible structure, preparing to challenge for central control and launch queenside counterplay. This opening is perfect for the sophisticated, strategic player who enjoys accumulating small advantages and outmaneuvering their opponent in a complex, closed position.",
+      "description": "White has kept the centre closed in this Ruy Lopez by playing d3, so there's time for a long manoeuvre. The knight on d2 is on its way to f1 and then g3, where it looks at f5 and Black's king. Black has gained space on the queenside with pawns on b5 and c5 and has a solid centre. White can still play d4 later, once everything is in place. The position is about equal, and knowing where the pieces belong matters more than sharp tactics.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -141594,9 +141594,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete the knight transfer via Nf1-g3 to support the center and prepare a kingside expansion, often with h3.",
+        "White: Complete the knight transfer via Nf1-g3 to support the centre and prepare a kingside expansion, often with h3.",
         "Black: Prepare the central break ...d5, often preceded by ...Bf8 to redeploy the bishop and control key squares.",
-        "White: Restrain Black's queenside by controlling the c-file and preventing the ...b4 pawn push.",
+        "White: Keep d4 in reserve. Prepare it with h3, which stops Black's bishop from pinning the f3-knight.",
         "Black: Create queenside counterplay by rerouting the Na5 (to c6 or b7) and challenging White's control of space."
       ],
       "version": "1.0",

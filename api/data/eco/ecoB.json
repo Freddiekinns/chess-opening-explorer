@@ -920,7 +920,7 @@
       "eco_js": "Hippopotamus Defense, 2. d4 g6 3. c4 f6"
     },
     "analysis_json": {
-      "description": "The Hippopotamus Defense is a highly unconventional, system-based opening where Black deliberately cedes the center to build a compact and resilient pawn structure. It is designed for patient and creative players who are comfortable absorbing pressure, defending a passive position, and waiting for the perfect moment to launch a decisive counter-attack. The game revolves around White's attempt to use a massive space advantage to break through versus Black's strategy of provoking overextension and striking back from the flanks.",
+      "description": "This is one of the odder ways to meet 1.e4. Black puts the knight on the edge of the board, hands White the whole centre, and plans to regroup behind a low wall of pawns. The move ...f6 looks strange, but it clears f7 for the knight and helps to guard e5. White has far more space and easy development, and should stand clearly better. Black is hoping that White will rush forward carelessly and leave something to attack.",
       "style_tags": [
         "System-based",
         "Positional",
@@ -963,10 +963,10 @@
         "Space advantage vs structural soundness"
       ],
       "common_plans": [
-        "Black: Complete the double fianchetto setup (...b6, ...Bb7, ...d6, ...e6) and wait for White to commit before launching counter-attacking pawn breaks like ...b5 or ...d5.",
-        "White: Utilize the massive space advantage to develop freely, restrict Black's pieces, and prepare a central breakthrough (e.g., e5) or a direct kingside attack.",
-        "Black: Reroute pieces to more active squares (e.g., Nh6-f7) to prepare to challenge White's central pawns and create counterplay.",
-        "White: Systematically improve the position, prevent all of Black's counterplay, and slowly squeeze the opponent who is cramped for space."
+        "Black: Set up with ...Bg7, ...d6, ...b6 and ...Bb7, and wait for White to commit before breaking with ...c5 or ...e5.",
+        "White: Develop freely with Nc3, Nf3 and Bd3 behind the broad centre, then open the kingside with h4-h5 against the g6-pawn.",
+        "Black: Reroute the knight with ...Nh6-f7, where it no longer gets hit by White's bishop and supports ...e5.",
+        "White: Play Be3 and Qd2 to attack the h6-knight and gain time before Black is organised."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:31:34.536Z"
@@ -39059,7 +39059,7 @@
       "chronos": "Caro-Kann: advance, Short variation"
     },
     "analysis_json": {
-      "description": "The Short Variation is a quiet and strategic approach against the Caro-Kann Advance. White builds a solid pawn structure, modestly developing with 5. Be2, aiming to control space and prepare for a long-term battle. This opening leads to a closed, maneuvering game where understanding pawn breaks (like ...c5 for Black and f4 for White) and piece placement is paramount, making it ideal for patient, strategic players who enjoy accumulating small advantages.",
+      "description": "White takes space with the pawn on e5 and then develops quietly, holding d4 with a pawn before Black attacks it. Black has already brought the light-squared bishop outside the pawn chain, which solves the main problem of similar French positions. The centre is closed, so neither side is in a hurry. White tries to use the extra room on the kingside. Black prepares ...c5 to chip away at the pawns that support e5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -39099,8 +39099,8 @@
         "Battle of the light-squared bishops"
       ],
       "common_plans": [
-        "White: Support the d4-pawn, prepare the f2-f4 pawn break to challenge Black's central control, and restrict Black's counterplay.",
-        "Black: Prepare and execute the ...c5 pawn break to undermine White's center, develop the queenside (e.g., ...Nd7, ...Qb6), and challenge for control of key squares."
+        "White: Develop with Nf3 and O-O. Once Black has played ...Ne7, use Nh4 to chase the f5-bishop, then gain kingside space with f4.",
+        "Black: Prepare and execute the ...c5 pawn break to undermine White's centre, develop the queenside (e.g., ...Nd7, ...Qb6), and challenge for control of key squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:05:50.744Z"
@@ -138886,7 +138886,7 @@
     "name": "Sicilian: Sozin-Scheveningen, 7.Bb3",
     "scid": "B88",
     "analysis_json": {
-      "description": "The Sozin-Scheveningen variation is a highly aggressive and sharp system where White directly challenges Black's kingside. By placing the bishop on the a2-g8 diagonal, White puts immediate pressure on the f7-pawn and prepares for a direct assault, often involving opposite-side castling. This opening leads to complex, double-edged tactical battles and is perfectly suited for players who thrive on initiative, attacking play, and are not afraid to navigate sharp complications.",
+      "description": "The bishop on b3 is the heart of White's set-up. It points at e6 and, behind it, at f7, close to where Black's king will live. White now has two ways to continue. One is to castle short and push the f-pawn. The other, the Velimirovic Attack, is to castle long and charge with the g-pawn. Black's position is solid, but one careless move can allow a sacrifice on e6. Black's counterplay comes quickly on the queenside.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -138927,8 +138927,8 @@
         "Exploiting the f7-pawn"
       ],
       "common_plans": [
-        "White's Plan: Castle queenside, launch a pawn storm with f2-f4-f5 and g2-g4, and sacrifice material on e6 or f7 to open the Black king's position.",
-        "Black's Plan: Complete development, castle kingside, and generate counterplay on the queenside with the ...a6 and ...b5 pawn push, or challenge White's center with a timely ...d5 break."
+        "White: Play Qe2 and O-O-O, then push the g-pawn to chase the f6-knight. With short castling instead, f4-f5 attacks the e6-pawn that blocks the b3-bishop.",
+        "Black: Castle, then play ...a6 and ...b5 to gain queenside space, and use ...Na5 to trade off the dangerous b3-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:56:19.825Z"

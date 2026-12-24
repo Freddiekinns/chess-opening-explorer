@@ -31905,7 +31905,7 @@
       "icsbot": "Carlsbad Variation, Slav "
     },
     "analysis_json": {
-      "description": "The Carlsbad Variation of the Czech Slav is a sharp and highly theoretical line where Black immediately challenges White's central control with the 8...e5 pawn break. This move transforms the game from a typical strategic Slav into a dynamic, open battle where tactical precision and initiative are paramount. It is best suited for well-prepared, aggressive players who thrive in complex positions and are not afraid to fight for the initiative from the earliest stages of the game.",
+      "description": "Black breaks open the centre at once instead of waiting behind a solid wall. White normally trades on e5, and then comes the point of the whole line. White's bishop goes to f4 and pins the knight on e5 against Black's queen, so Black has to defend it with care. If the pin comes to nothing, Black has free development and an active position. White has a lasting pull and the bishop on g2 to come. The theory is long, so both sides need some preparation.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -31946,10 +31946,10 @@
         "Exploiting weak squares"
       ],
       "common_plans": [
-        "White: Exchange on e5 (dxe5), complete the fianchetto with Bg2, and exert pressure on Black's central pawns and the long diagonal.",
-        "Black: Recapture on e5, complete development rapidly, and use active pieces to generate threats and maintain the initiative, often targeting the e4-square.",
-        "White: Consolidate the center, often with moves like Qe2, and use the space advantage to launch a kingside attack or pressure Black's queenside.",
-        "Black: Challenge White's fianchettoed bishop, often with ...Be4, and seek counterplay along the newly opened files and diagonals."
+        "White: Take with dxe5, and when the knight recaptures, put the bishop on f4 to pin it against the queen on c7.",
+        "Black: Recapture on e5 with the d7-knight. If White's bishop pins it from f4, bring the other knight to d7 so that the first one is properly supported.",
+        "White: Complete the fianchetto with Bg2, castle, and push a4-a5 to gain space on the queenside.",
+        "Black: Support the e5-knight with ...f6, bring a rook to d8, and use ...Be6 to challenge White's knight on c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:21:43.977Z"
@@ -32296,7 +32296,7 @@
     "name": "Slav: Central, 6.Ne5 e6 7.f3",
     "scid": "D17k",
     "analysis_json": {
-      "description": "This is one of the sharpest and most theoretically demanding lines of the Slav Defense. White's ambitious 7.f3 signals a direct fight for the center, preparing a powerful e2-e4 pawn push to seize space and challenge Black's active Bf5 bishop. The resulting positions are highly complex and tactical, demanding precise calculation and a deep understanding of dynamic factors from both sides. This opening is perfect for aggressive players who enjoy a double-edged battle for the initiative right from the start.",
+      "description": "White plays f3 to build a big centre with e4 and shut Black's bishop on f5 out of the game. Black has a dramatic answer. After ...Bb4 and e4, Black can give up the bishop on e4 for a handful of pawns and an attack on White's uncastled king. That sacrifice has been tested at the highest level. White ends up with an extra piece but a draughty position, so this is a line where home preparation counts for a lot.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -32336,9 +32336,9 @@
         "The fate of the Bf5 bishop"
       ],
       "common_plans": [
-        "White: Execute the e2-e4 pawn push to build a massive center, challenge the Bf5 bishop, and launch an attack based on a space advantage.",
-        "Black: Counter with the ...c5 pawn break to undermine White's center, often combined with ...Bb4 to pin the c3-knight and create immediate counterplay.",
-        "Both sides engage in a fierce battle for the initiative, where dynamic piece play and precise calculation often take precedence over static positional considerations."
+        "White: Execute the e2-e4 pawn push to build a massive centre, challenge the Bf5 bishop, and launch an attack based on a space advantage.",
+        "Black: Counter with the ...c5 pawn break to undermine White's centre, often combined with ...Bb4 to pin the c3-knight and create immediate counterplay.",
+        "Black: After ...Bb4, if White pushes the e-pawn, give up the bishop for it and recapture with the knight, getting several pawns and an attack on White's king for the piece."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:23:30.385Z"

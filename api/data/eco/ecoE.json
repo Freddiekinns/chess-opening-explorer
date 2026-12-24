@@ -39438,7 +39438,7 @@
     "name": "Nimzo-Indian: Leningrad, 4...c5 5.d5 exd5",
     "scid": "E30",
     "analysis_json": {
-      "description": "The Leningrad variation of the Nimzo-Indian with 5...exd5 is a sharp and theoretically demanding line that leads to highly unbalanced and dynamic positions. White establishes a strong pawn on d5, gaining a space advantage and cramping Black, but this pawn can also become a long-term target. This opening is perfect for aggressive and tactical players who are well-prepared and enjoy navigating complex, concrete middlegames where initiative is paramount.",
+      "description": "Each side has a bishop holding down an enemy knight: White's on g5 and Black's on b4. White is about to recapture on d5, where the pawn will take space and make it harder for Black to develop comfortably. Black tries to make White pay for the early bishop move, usually by chasing that bishop and by taking the knight on c3 to leave White with a weak pawn there. The play is less common than in other Nimzo-Indian lines, and quite sharp.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -39480,10 +39480,10 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: After 6.cxd5, White aims to support the d5-pawn, complete development, and use the space advantage to launch an attack or restrict Black's pieces.",
-        "Black: Black typically plays ...d6, challenges the Bg5 with ...h6, and prepares the ...b5 pawn break to undermine White's center and create queenside counterplay.",
-        "White: Often plays a3 to prevent Black's ...b5 plan and prepares to reroute pieces to support the center or the kingside.",
-        "Black: Aims to trade off White's dangerous light-squared bishop or render it ineffective, while activating their own pieces to attack the d5-pawn."
+        "White: Recapture with cxd5, then develop with e3 and Bd3 and use the space the d5-pawn gives.",
+        "Black: Play ...d6 and ...Nbd7 to support the f6-knight, and question the g5-bishop with ...h6.",
+        "White: Meet ...h6 with Bh4 to keep the pin, and build a bigger centre with f3 and e4 when it is safe.",
+        "Black: Take the c3-knight to leave White with a weak pawn on that square, then attack it with ...Qa5 once ...Nbd7 protects the f6-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:50:59.966Z"
@@ -72227,7 +72227,7 @@
     "name": "King's Indian: Makagonov, 5...c5",
     "scid": "E71b",
     "analysis_json": {
-      "description": "The Makagonov variation with 5...c5 is a highly strategic and ambitious response to White's quiet setup. By immediately challenging the center with ...c5, Black steers the game away from typical King's Indian themes and into complex, Benoni-like structures. This opening is perfect for players who enjoy creating imbalances and fighting for the initiative, thriving in strategically dense positions where understanding pawn structures and long-term plans is paramount.",
+      "description": "White's quiet h3 keeps Black's pieces off g4 and can support a later g4. Black responds by changing the plan and hitting d4 straight away with the c-pawn. White usually pushes past to d5, and the game turns into a kind of Benoni. White has more space, and Black tries to open lines for the pieces, especially for the bishop on g7. If White captures on c5 instead, Black brings the queen to a5 and wins the pawn back with active play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -72267,10 +72267,10 @@
         "Prophylaxis vs Initiative"
       ],
       "common_plans": [
-        "White: Solidify the center with d5, creating a Benoni-like structure where White has a space advantage and can play against Black's d6-pawn.",
-        "Black: Create queenside counterplay with moves like ...a6 and ...b5, pressure White's center, and utilize the long diagonal for the fianchettoed bishop.",
-        "White: Develop calmly with Nf3, Be2, 0-0, and use the h3 pawn to prevent ...Bg4 and prepare a potential g4 push to clamp down on the kingside.",
-        "Black: Undermine White's central control and create dynamic imbalances, often accepting a slight structural weakness in exchange for active piece play."
+        "White: Solidify the centre with d5, creating a Benoni-like structure where White has a space advantage and can play against Black's d6-pawn.",
+        "Black: After d5, open the e-file with ...e6 and a trade on d5, or gain queenside space with ...a6 and ...b5.",
+        "White: Develop calmly with Nf3, Be2 and O-O, using the h3-pawn to prevent ...Bg4 and to prepare a g4 push that clamps down on the kingside.",
+        "Black: Meet dxc5 with ...Qa5, which pins the c3-knight and puts pressure on e4, then recapture on c5 with the queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:55:04.939Z"

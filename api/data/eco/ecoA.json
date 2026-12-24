@@ -92723,7 +92723,7 @@
     "name": "Trompowsky: 2...c5 3.Bxf6 gxf6 4.d5 Qb6",
     "scid": "A45r",
     "analysis_json": {
-      "description": "This line creates a highly unbalanced and sharp struggle right from the opening. White inflicts long-term structural weaknesses on Black's kingside at the cost of the bishop pair, aiming to use the d5-pawn to cramp the opponent. In return, Black gains dynamic counterplay, immediately pressuring the b2-pawn and planning to use the open g-file for an attack. This opening is perfect for aggressive, tactical players who thrive in complex, double-edged positions and enjoy fighting for the initiative.",
+      "description": "White has given up a bishop for the knight on f6 to double Black's pawns, and has then taken space with the pawn on d5. Black's queen goes straight for b2, which White's missing bishop would normally protect. White has to deal with that before anything else. Black's pawns are a little ragged, but the two bishops and the half-open g-file make up for it. The game leaves known theory early, which is why many people play the Trompowsky.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -92763,8 +92763,8 @@
         "Central Control vs. Flank Pressure"
       ],
       "common_plans": [
-        "White: Defend b2 (e.g., with Qc1 or Rb1), complete development with Nc3 and e4, and launch a kingside attack, often using the h-pawn.",
-        "Black: Challenge the d5-pawn with ...e6, develop pieces to active squares (e.g., ...Bd7, ...Rg8), and use the bishop pair and open g-file to create counterplay."
+        "White: Protect b2 with Qc1, back up the d5-pawn with c4, and develop with e3 and Nc3, aiming to make Black's doubled pawns count.",
+        "Black: Play ...f5 to control the e4-square and open the long diagonal, then ...Bg7 to join the queen in attacking b2. Later, ...e6 challenges the d5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:32:21.076Z"
@@ -151667,7 +151667,7 @@
     "name": "Dutch: Stonewall, 7.Nc3 c6 8.Bf4",
     "scid": "A95",
     "analysis_json": {
-      "description": "The Stonewall Dutch is a robust, system-based opening that creates a fortress-like pawn structure, leading to a complex strategic battle. White's setup with 8.Bf4 directly challenges Black's core idea by fighting for control of the critical e5 square and highlighting the passivity of Black's light-squared bishop. This opening is perfect for patient, strategic players who enjoy maneuvering, understanding pawn structures, and fighting for long-term positional advantages over quick tactical wins.",
+      "description": "Black has built the Stonewall, a chain of pawns from c6 to f5 that keeps White out of e4. The price is the e5-square, which no black pawn can guard any more, and the bishop on f4 watches it closely. White would like a knight there and has a small, steady advantage in space. Black isn't passive, though. The pawn on f5 supports a kingside attack, and the bishop on f4 can become a target if Black advances the g-pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -151708,7 +151708,7 @@
         "Pawn breaks"
       ],
       "common_plans": [
-        "White: Occupy the e5 square with a knight, trade off Black's good dark-squared bishop, and exploit Black's structural weaknesses.",
+        "White: If Black's bishop comes to d6 to offer a trade, accept it, since that bishop guards the dark squares. Then settle a knight on e5.",
         "Black: Prepare a kingside attack with moves like ...Qe8 and ...g5, control the e4 square, and find a way to activate the c8 bishop (e.g., via ...b6 and ...Ba6)."
       ],
       "version": "1.0",

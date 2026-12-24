@@ -55474,5 +55474,65 @@
     "verdict": "fixed",
     "contentHash": "ecf154004245c21d",
     "notes": "Told Black to play ...Nf8, but the rook is still on that square; White's ways to use the d6-pawn were vague."
+  },
+  "r1b1k2r/pppp1Npp/2n5/4p3/2B4q/4K1n1/PPPP3P/RNBQ3R w kq - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d5c137a2bea62731",
+    "notes": "Plans suggested king shelter on d2 or f2 and developing with the rook; White has one good move, 9.hxg3, and every other choice loses. Now stated."
+  },
+  "r1bq1rk1/pppnbpp1/4pn1p/3p2B1/2PP4/2N1PN2/PP3PPP/2RQKB1R w K - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "204327508f1b61cd",
+    "notes": "Overview was brochure text; the minority attack was given without the cxd5 exd5 trade it depends on, and Black's plans had no prefixes and no details of how to free the c8-bishop."
+  },
+  "rnbq1rk1/pp2nppp/4p3/2ppP3/3P2Q1/P1PB4/2P2PPP/R1B1K1NR b KQ - 4 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ab76b886ba38937c",
+    "notes": "Overview never said what 8.Bd3 threatens; the mate threat with Qh5 and the ways to block the diagonal are now explained."
+  },
+  "r2qk2r/pp1n1ppp/2p1pn2/5b2/PbBP4/2N1PN2/1P2QPPP/R1B2RK1 b kq - 4 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3833e350531cbf2e",
+    "notes": "Suggested h3 against the b4-bishop, which it doesn't touch, and ...Bg6 without the reason; White's pawn offer with e4 was missing."
+  },
+  "rn1qkb1r/pb1p1ppp/1p2pn2/2p5/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "198e88008f385298",
+    "notes": "Said ...cxd4 alone gives White an isolated pawn; it needs the c-pawns to go too. Plans now give the usual development and the d5 break."
+  },
+  "rnbqkb1r/ppppppnp/6p1/4P3/3P2P1/8/PPP2P1P/RNBQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e42cd12c15933f6d",
+    "notes": "Sent the g7-knight to f5, which the g4-pawn covers, and missed ...h5, the direct challenge to g4."
+  },
+  "rnbq1rk1/pp3ppp/4pn2/2pp4/2PP4/P1PBP3/5PPP/R1BQK1NR w KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "7b30ef5220711924",
+    "notes": "Called the half-open b-file open; the central plan of Ne2, f3 and e4 and Black's bishop trade on a6 were missing."
+  },
+  "rnb1kb1r/ppp2ppp/8/3NP2q/8/3P1Nn1/PPP4P/R1BQKB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "91ca267f87cd17c2",
+    "notes": "Told White to ignore the h1-rook without saying why it works, and gave Black a light-squared fianchetto; the Nxc7+ fork, Nf4 and the bishop trap are now explained."
+  },
+  "r2qr1k1/1bp1bppp/p1np1n2/1p2p3/3PP3/1BP2N1P/PP1N1PP1/R1BQR1K1 b - - 2 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "2acbfb24a7f3ca09",
+    "notes": "Claimed ...Bf8 unpins the f6-knight, which isn't pinned; the move opens the e8-rook's line to e4. Plans split and made concrete."
+  },
+  "rnb1kbnr/ppppqp1p/8/4N3/4PppP/8/PPPP2P1/RNBQKB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "5d9a9a622e39ab29",
+    "notes": "Called the f-file open with a black pawn on f4, and advised ...d5; the real line is d4 d6 Nxg4 Qxe4+ with a queen trade."
   }
 }

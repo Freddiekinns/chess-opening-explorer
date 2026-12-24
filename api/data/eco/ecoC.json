@@ -29141,7 +29141,7 @@
     "name": "French: Winawer, 6...Ne7 7.Qg4 O-O 8.Bd3",
     "scid": "C18o",
     "analysis_json": {
-      "description": "This line of the Winawer French is one of the sharpest and most theoretically demanding in all of chess. White immediately launches a direct, often sacrificial, attack against the Black king, while Black accepts the challenge, banking on central counterplay and White's own structural weaknesses. The resulting positions are incredibly complex and double-edged, suiting aggressive, tactical players who are well-prepared and thrive under pressure.",
+      "description": "In this Winawer line Black castles straight into White's attack, trusting that it can be held. The bishop on d3 and the queen on g4 both look towards the king, and moving the queen to h5 would threaten mate on h7. Black has time to block the bishop's diagonal or hit back in the centre, where White's pawns are under strain. White's queenside pawns are doubled and Black's dark-squared bishop is gone. Both sides are taking real risks, and it pays to know the theory.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -29183,10 +29183,10 @@
         "Bishop Pair vs. Damaged Structure"
       ],
       "common_plans": [
-        "White: Execute a kingside attack, often involving a sacrifice on h7 (Bxh7+), followed by bringing more pieces like the knight to f3 and rook to g1 or h1.",
-        "Black: Undermine White's center with the ...f6 pawn break, attack the d4 pawn, and create counterplay against White's king while defending precisely.",
-        "White: Maintain the e5 pawn to cramp Black's position and use it as a springboard for the attack.",
-        "Black: Challenge White's queen with moves like ...Nf5, forcing an exchange or retreat to blunt the attack."
+        "White: Play Qh5 to threaten mate on h7, then bring in Nf3 and Bg5.",
+        "Black: Attack the d4-pawn with ...Nbc6 and ...Qa5, which also looks at c3.",
+        "White: Keep the pawn on e5, because it stops a black knight from defending the king from f6.",
+        "Black: Block the d3-bishop's diagonal with ...Nf5 or ...f5, or shut it out with ...c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:28:04.225Z"
@@ -46898,7 +46898,7 @@
       "chronos": "Vienna gambit, Wurzburger trap"
     },
     "analysis_json": {
-      "description": "The Wurzburger Trap is one of the sharpest and most complex variations in the Vienna Gambit, leading to a tactical firestorm where both sides must calculate with extreme precision. White sacrifices material, often a pawn and then the h1-rook, to gain a tremendous initiative and a powerful attack against Black's exposed king. This opening is perfect for fearless, tactical players who enjoy high-risk, high-reward situations and excel in chaotic, double-edged positions.",
+      "description": "The Würzburger Trap grows out of the Vienna Gambit, and almost every piece seems to be under attack. Black's knight on g3 is hitting the rook on h1. White has calmly taken on d5, and that knight now threatens a fork on c7. It can also drop back to f4, hitting Black's queen. The trap itself catches a black bishop that grabs too much on White's queenside. White has a slight edge if both sides find the best moves, though it's easy to go wrong over the board.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -46942,10 +46942,10 @@
         "Punishing Greed"
       ],
       "common_plans": [
-        "White: Use the powerful knight on d5 and open files to launch a swift attack on the c7 pawn and Black's king. Prioritize rapid development and initiative over material, often ignoring the capture on h1.",
-        "Black: Accept the material sacrifice and attempt to consolidate the position while weathering White's storm. The main goal is to neutralize the attack, trade pieces, and convert the material advantage in the endgame.",
-        "White: Develop the light-squared bishop to g2 to control key diagonals and prepare to castle, connecting the rooks for the attack.",
-        "Black: Focus on king safety, which is paramount. This may involve fianchettoing the light-squared bishop and seeking to castle queenside or simply keeping the king in the center behind a wall of pieces."
+        "White: Fork the king and rook with Nxc7+ if Black takes on h1.",
+        "Black: Take the rook with ...Nxh1, and after losing the a8-rook develop quickly with ...Nc6 and ...Bg4.",
+        "White: Play Bg2 to pick up a black knight that has gone to h1.",
+        "Black: Pin the f3-knight with ...Bg4, but don't let that bishop wander to c2, where White can trap it with the b-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:53:32.319Z"
@@ -61978,7 +61978,7 @@
       "icsbot": "Rosenthal; Stockwhip Var, KGA "
     },
     "analysis_json": {
-      "description": "The Rosenthal Defense is a sharp and ambitious counter to the Kieseritzky Gambit, immediately challenging White's advanced knight on e5. This line leads to a wild, tactical melee where Black aims to undermine White's central control and exploit the exposed position of the white king. It's an opening for fearless, tactical players who are comfortable navigating complex, double-edged positions and are not afraid to seize the initiative with counter-attacking play.",
+      "description": "The Kieseritzky is one of the great old attacking lines of the King's Gambit, and Black meets it with a practical queen move. From e7 the queen attacks the knight on e5 and has its eye on the e-pawn behind it. White normally defends the knight with the d-pawn, then takes on g4 when Black pushes it away. Black grabs the e-pawn with check, and the queens often come off soon after. For such a fierce opening, the result can be a surprisingly calm and even game.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -62020,9 +62020,9 @@
         "Exploiting Weak King Position"
       ],
       "common_plans": [
-        "White: Play d4 to support the e5-knight, develop quickly for a kingside attack, and use the open f-file to pressure f7.",
-        "Black: Challenge the center with ...d5, eliminate the dangerous e5-knight, and launch a counter-attack against White's exposed king.",
-        "Black: Develop the queenside and often castle long to get the king to safety and use the advanced g-pawn as an attacking hook."
+        "White: Support the e5-knight with d4, and after ...d6 take the pawn with Nxg4.",
+        "Black: Chase the e5-knight with ...d6, then take on e4 with check.",
+        "White: Recover the f4-pawn with Bxf4 and use the lead in development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:41:06.047Z"
@@ -143554,7 +143554,7 @@
     "name": "Spanish: Closed, Zaitsev, 11.Nbd2",
     "scid": "C92m",
     "analysis_json": {
-      "description": "The Zaitsev Variation of the Closed Spanish is a deeply strategic and highly respected defense, famously championed by Anatoly Karpov. Black's plan, initiated by ...Bb7 and ...Re8, prepares to untangle with ...Bf8, creating a flexible and resilient pawn structure. This opening leads to a complex, maneuvering game where long-term strategic understanding, patience, and precise piece placement are far more critical than immediate tactical skirmishes. It is perfectly suited for the sophisticated positional player who enjoys accumulating small advantages and outplaying their opponent in a long, strategic battle.",
+      "description": "The Zaitsev is one of Black's most active set-ups in the Closed Spanish, and it was a favourite of Anatoly Karpov. The bishop on b7 and the rook on e8 both lean on White's e-pawn. Black will next move the other bishop back to f8, so the rook can see further down the file. White protects the e-pawn with the knight on d2, although that knight would rather travel on to the kingside. White can keep the tension, close the centre, or prod the queenside with the a-pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -143595,8 +143595,8 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White: Complete the knight maneuver Nbd2-f1-g3, prepare the central pawn break d4-d5, and potentially build a kingside attack. Another key plan is to restrain Black's queenside with a2-a4.",
-        "Black: Reposition the bishop with ...Bf8 to unpin the f6-knight and bolster the kingside. Prepare queenside counterplay with a future ...c5 pawn break, and challenge White's control of the center."
+        "White: Close the centre with d5 to shut in the b7-bishop, or play a4 to put pressure on b5. The d2-knight aims for the kingside when the e4-pawn is safe.",
+        "Black: Play ...Bf8 to open the e-file for the rook, then trade with ...exd4 and play ...Nb4, which clears the way for ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T15:31:51.583Z"
@@ -164126,7 +164126,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Traxler Counterattack is one of the most volatile and dangerous openings in chess, characterized by Black's audacious bishop sacrifice to expose the white king. This line leads to a tactical firestorm where Black launches a ferocious, all-or-nothing attack, while White, a piece up, must navigate a minefield to survive and consolidate. It is the epitome of a double-edged sword, ideal for fearless, creative players who thrive in chaos and excel at sharp calculation.",
+      "description": "This is the Traxler Counterattack at its wildest. Black has given up a bishop to drag White's king up the board and has now thrown a knight into g3 as well. White has exactly one good move, which is to take that knight with the h-pawn. It also opens the rook's file onto Black's queen, so the queen has to move with a check. From there the king runs back towards f3 while Black hurries more pieces into the attack. White is a little better with exact play, and one slip can lose the game.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -164170,10 +164170,10 @@
         "Time is a Weapon"
       ],
       "common_plans": [
-        "For Black: Continue the assault on the exposed white king at all costs, using the queen and remaining pieces to create immediate mating threats. Prevent White from coordinating their pieces or creating an escape square for the king.",
-        "For White: Survive the initial attack by defending precisely and finding shelter for the king (e.g., moving to d2 or f2). Consolidate the material advantage and trade pieces to defuse Black's initiative, aiming to win in the resulting endgame.",
-        "For Black: Keep the position as complex and open as possible, avoiding exchanges of key attacking pieces like the queen.",
-        "For White: Develop pieces rapidly to aid in the defense, such as bringing the rook to f1 or the queen to e1 to challenge Black's queen."
+        "Black: After 9.hxg3, check with 9...Qd4+, which also attacks the bishop on c4, and open lines with ...d5.",
+        "White: Play 9.hxg3 at once, since it's the only good move, and answer 9...Qd4+ with 10.Kf3.",
+        "Black: Bring the rook to f8, opposite White's king, and keep the queens on.",
+        "White: Bring the h1-rook into the game along the h-file and give back some material to reach a safer king position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:58:27.750Z"

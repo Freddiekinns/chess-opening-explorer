@@ -22326,7 +22326,7 @@
     "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 c5 6.Nc3",
     "scid": "E14q",
     "analysis_json": {
-      "description": "This is a classical and flexible setup in the Queen's Indian Defense where both sides opt for solid, harmonious development. White's e3 and Bd3 create a robust central presence, while Black's ...c5 immediately challenges it, leading to a rich, strategic battle. The game often revolves around the central tension and can transpose into various pawn structures, most notably Isolated Queen's Pawn (IQP) positions, making it ideal for players who enjoy nuanced positional struggles.",
+      "description": "Both sides have developed sensibly and the pawns are about to meet in the centre. If Black trades on d4 and later on c4 or d5, White is left with a lone pawn on d4. That is the main strategic question here. The pawn gives White open lines and good squares for the pieces, but it can become a burden once pieces come off. Black's bishop on b7 has an excellent view of the centre. White will castle and usually aims for active play before any endgame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -22367,10 +22367,10 @@
         "Control of the e4-square"
       ],
       "common_plans": [
-        "White: Complete development, achieve the e3-e4 pawn break to gain space, and use the central control to launch an attack or squeeze Black.",
-        "Black: Resolve the central tension via ...cxd4 to create an IQP for White, which Black will then blockade and attack.",
-        "White: If an IQP position arises, use the open files and diagonals for piece activity and prepare a kingside attack.",
-        "Black: Maintain central tension with moves like ...d5, complete development, and use the active Bb7 to pressure White's position."
+        "White: Castle, play Qe2 and Rd1, and prepare e4 or d5 to open the centre.",
+        "Black: Play ...cxd4 and ...d5, aiming to leave White with an isolated d-pawn that can be blocked and attacked.",
+        "White: If the d4-pawn becomes isolated, place a knight on e5 and aim the pieces at Black's king.",
+        "Black: Develop with ...Be7 and ...O-O, keeping the b7-bishop's diagonal open."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:50:44.536Z"
@@ -51307,7 +51307,7 @@
     "name": "Nimzo-Indian: Botvinnik, 7...c5",
     "scid": "E49",
     "analysis_json": {
-      "description": "The Botvinnik Variation of the Nimzo-Indian is a highly respected and strategically complex system where Black immediately challenges White's center after conceding the bishop pair. By playing ...Bxc3+ followed by ...c5, Black damages White's pawn structure and fights for the initiative, leading to a dynamic struggle. This opening is perfect for ambitious players who enjoy navigating complex middlegames where understanding pawn structure and long-term plans is paramount.",
+      "description": "Black gives up a bishop to damage White's queenside pawns, then strikes at the centre before White can settle. White has two bishops and a strong clump of central pawns, and the long-term dream is to push the e-pawn and open the game for them. Black would like to swap White's good bishop on d3 and keep things under control. If White trades on d5, the doubled pawns are partly repaired and the fight shifts to e4. It takes a while to build up, but White's attack can become dangerous.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -51349,10 +51349,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Use the bishop pair, control the center with d4, and prepare a kingside attack or pressure on the queenside via the open b-file.",
-        "Black: Pressure White's center (especially the d4 pawn), blockade and attack the weak c-pawns, and create counterplay on the dark squares.",
-        "White: Resolve the central tension with cxd5, aiming to open the position for the bishops.",
-        "Black: Maintain a solid structure, often creating a 'hanging pawns' scenario for White after ...dxc4 and ...cxd4, which can be a source of strength or weakness."
+        "White: Develop with Ne2 and O-O, then prepare e4 with f3.",
+        "Black: Play ...b6 and ...Ba6 to trade off the d3-bishop, White's best attacking piece.",
+        "White: Play cxd5 to get rid of the weak c4-pawn, and open the position for the bishops later.",
+        "Black: Put pressure on d4 with ...Nc6, and use a rook on e8 to make White's e-pawn hard to advance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:56:49.414Z"

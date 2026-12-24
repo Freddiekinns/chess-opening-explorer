@@ -24974,7 +24974,7 @@
     "name": "French: Winawer, 4.Qd3 dxe4",
     "scid": "C15d",
     "analysis_json": {
-      "description": "This variation of the Winawer French sidesteps the main theoretical battles, offering a more strategic and less-traveled path. By playing 4.Qd3, White aims to maintain central tension and recapture on e4 with the queen, avoiding the doubled pawns of the main lines. The resulting game is often a dynamic struggle for the initiative, where Black seeks to exploit the early queen development while White tries to leverage it for central control and a smooth attack. This opening suits players who enjoy strategic complexity and want to pose unfamiliar problems to their opponents.",
+      "description": "This is a rare way to meet the Winawer, useful for White players who would rather avoid its long main lines. The queen protects e4 from d3, and when Black takes the pawn it can recapture. White gets free development and some space in the centre. The catch is that a queen in the middle of the board is easy to chase, so Black's knight comes to f6 with gain of time. White often answers by swinging the queen to h4 and hoping to attack on the kingside.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -25014,7 +25014,7 @@
         "Central Control vs. Quick Development"
       ],
       "common_plans": [
-        "White: Use the queen on e4 to support a kingside attack, often involving f4-f5. Complete development and consolidate control of the center.",
+        "White: Recapture with Qxe4, meet ...Nf6 with Qh4, and follow up with Bd2, Bd3 and long castling to aim at Black's kingside.",
         "Black: Harass the white queen with ...Nf6 to gain time. Challenge White's central control with moves like ...c5 and develop pieces quickly to seek counterplay."
       ],
       "version": "1.0",
@@ -57659,7 +57659,7 @@
       "icsbot": "Bello Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Double Muzio Gambit is one of the most audacious and sacrificial lines in all of chess, where White gives up a full knight for a ferocious attack. White's compensation lies in a massive lead in development, open lines against the Black king, and a powerful initiative. This opening is the epitome of a sharp, tactical battle, suited for fearless attackers who thrive on chaos and are willing to risk everything for a checkmating attack.",
+      "description": "The Muzio is one of the wildest gambits in chess: White gives up a whole knight on the fifth move to get castled and attack along the f-file. In the Double Muzio White goes on to sacrifice a bishop as well. In the Bello Gambit White brings out the other knight instead, ready to jump to d5 and attack Black's queen. That leaves the bishop on c4 loose, and Black can win it with a queen check on d4. White then relies entirely on the attack. Accurate defence should favour Black, but it is not easy to find at the board.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -57704,9 +57704,9 @@
         "Attack on the f-file"
       ],
       "common_plans": [
-        "White aims to open the center with d4, bring the rook to e1, and use the open f-file to build an overwhelming attack against the exposed Black king.",
-        "White often maneuvers the c3-knight to d5 or e4 to harass the f6-queen and create new threats.",
-        "Black's primary goal is to survive the initial onslaught by developing pieces to defend the king (e.g., ...Ne7, ...d6), challenge White's center, and trade pieces to reach a winning endgame with the extra material.",
+        "White: Play d3 and take back the f4-pawn, which opens the f-file for the rook and queen against Black's king.",
+        "White: Jump in with Nd5, attacking the queen on f6 and the pawn on c7 at the same time.",
+        "Black's primary goal is to survive the initial onslaught by developing pieces to defend the king (e.g., ...Ne7, ...d6), challenge White's centre, and trade pieces to reach a winning endgame with the extra material.",
         "Black may try to create counterplay with ...c6 and ...d5 to blunt the power of White's c4-bishop and fight for central control."
       ],
       "version": "1.0",
@@ -112642,7 +112642,7 @@
     "name": "Spanish: Classical, 4.c3 Nf6 5.d4 Bb6",
     "scid": "C64j",
     "analysis_json": {
-      "description": "This variation of the Ruy Lopez Classical Defense (3...Bc5) leads to a rich, strategic battle. White's standard c3-d4 push aims to build a powerful pawn center and seize the initiative, while Black's solid 5...Bb6 retreat maintains flexibility, keeping the bishop active on the long diagonal. The game typically evolves into a complex maneuvering struggle where understanding pawn structures and long-term plans is more crucial than immediate tactical calculation, making it ideal for positional players.",
+      "description": "The Classical Defence is one of the oldest answers to the Ruy Lopez. Black puts the bishop on an active square instead of behind the pawns, and White replies with c3 and d4 to build a centre and push it back. From b6 the bishop still looks at the pawn on d4. The tension in the middle is the heart of the game: White's d-pawn and knight both attack e5, while Black's knight on f6 attacks e4. An exchange there can turn a quiet position sharp very quickly.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112683,8 +112683,8 @@
         "Timing of Pawn Breaks"
       ],
       "common_plans": [
-        "White aims to consolidate the center, often with moves like O-O, Re1, and Nbd2, using the space advantage to prepare a kingside attack or pressure on the d-file.",
-        "Black typically plays ...d6 to solidify the center, develops with ...O-O and ...Be6, and seeks counterplay by challenging White's center, often preparing the ...d5 break or maneuvering pieces for queenside pressure."
+        "White: Castle and support the centre with Re1, or go for the sharp Nxe5 Nxe5 dxe5 Nxe4 Qg4, when the queen attacks both e4 and g7.",
+        "Black: Castle, support the e5-pawn with ...d6, and use ...Bg4 to pin the f3-knight, which helps to guard the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:49:29.417Z"

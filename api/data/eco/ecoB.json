@@ -105447,7 +105447,7 @@
     "name": "Sicilian: Moscow 3...Nc6 4.O-O Bd7 5.Re1 Nf6 6.c3 a6 7.Bf1",
     "scid": "B51t",
     "analysis_json": {
-      "description": "This variation of the Moscow Sicilian is a highly strategic and subtle system for White, aiming to sidestep the sharp tactical battles of the Open Sicilians. By retreating the bishop to f1, White maintains positional flexibility, prepares to build a strong center with d4, and keeps the bishop safe from exchanges. The resulting games are often slow-burning, maneuvering contests where understanding pawn structures and long-term plans is paramount, making it ideal for patient, strategic players.",
+      "description": "White has tucked the bishop away on f1 and is ready for the move that c3 was meant to support: d4, with a full pawn centre. Black has developed smoothly and has one move to do something about it. A common choice is to bring the bishop to g4, pinning the knight that helps to support d4. There is less theory here than in the Open Sicilian. Many games become a slow struggle over the centre, a little like a Ruy Lopez.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -105489,10 +105489,10 @@
         "The battle for the d5 square"
       ],
       "common_plans": [
-        "White aims to complete the d2-d4 push, establish central control, and use the space advantage to slowly build pressure.",
-        "Black seeks to neutralize White's central ambitions, often by preparing the ...d6-d5 pawn break.",
-        "Black will often create counterplay on the queenside by advancing the b-pawn to b5.",
-        "White may reroute the f1-bishop to g2 or h3 to support a kingside attack or control key diagonals."
+        "White: Play d4 and recapture with the c-pawn, using h3 first if a bishop on g4 would be annoying.",
+        "Black: Pin the f3-knight with ...Bg4 to make White's central push harder, then develop with ...e6 and challenge the centre with ...d5.",
+        "Black: Gain queenside space with ...b5 and put a rook on c8, where it will be useful if the c-file opens.",
+        "White: After d4, support the e4-pawn with Nbd2 and leave the bishop on f1, where it stays safe and watches the b5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:05:12.869Z"
@@ -163148,7 +163148,7 @@
     "moves": "1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 g6",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "This is a solid and strategic method of meeting the aggressive Smith-Morra Gambit. By combining the fianchetto setup (...g6) with the solidifying ...e6, Black aims to blunt White's initiative, control the long diagonal, and create a robust defensive structure. The game becomes a complex struggle where White's lead in development and open lines are pitted against Black's extra pawn and long-term positional soundness, suiting players who enjoy precise defense and converting material advantages.",
+      "description": "White has given up a pawn for fast development and open lines, as always in the Smith-Morra. Black's set-up with both ...e6 and ...g6 is unusual. The bishop will stand well on g7, but once it leaves f8 the d6-square is hard to defend, and White can aim a knight straight at it. If Black gets the pieces out safely, the extra pawn will count in the long run. White therefore needs to act quickly.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -163190,10 +163190,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Develop rapidly with Bc4 and 0-0, place rooks on the c and d-files, and build an attack against Black's king before the defensive setup is complete.",
-        "Black: Complete the fianchetto with ...Bg7, castle, and develop the queenside pieces. The primary goal is to neutralize White's pressure, prepare the liberating ...d5 pawn break, and simplify into a favorable endgame with an extra pawn.",
-        "White: Prevent Black's ...d5 break by controlling the square, often using a knight on f3 and a bishop on e3.",
-        "Black: Use the fianchettoed bishop to pressure White's center and queenside, often rerouting the knight from f6 to e8 to d6 to support the ...d5 push."
+        "White: Develop quickly with Bc4, O-O and Qe2, then put a rook on d1 to press down the open d-file against the d7-pawn.",
+        "Black: Finish development with ...Bg7, ...Ne7 and ...O-O, then free the position with ...d5.",
+        "White: Aim at the weak d6-square with Nb5 and Bf4. A knight landing there with check can stop Black from castling.",
+        "Black: Use ...a6 to keep White's knight off b5, and play ...Nc6 so that the knight and the g7-bishop both control e5 and d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:03:29.960Z"

@@ -6166,7 +6166,7 @@
       "icsbot": "Frenkel Gambit, French "
     },
     "analysis_json": {
-      "description": "The Frenkel Gambit is a sharp and speculative attempt by White to disrupt Black's standard plans in the French Advance. By sacrificing the b-pawn, White aims to seize the initiative, open lines on the queenside, and create immediate tactical complications. This opening is perfect for aggressive, creative players who enjoy taking calculated risks and steering the game into uncharted territory from the outset.",
+      "description": "The Frenkel Gambit offers a wing pawn to pull Black's c-pawn away from the centre. If Black takes on b4, the usual pressure on d4 is much weaker, and White can build up behind the pawn on e5. White often follows with a3 to open lines on the queenside. It's a surprise weapon more than a sound gambit. Black gets a solid position with an extra pawn, and White has to make the space and quick development count.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -6206,8 +6206,8 @@
         "Fighting for Tempo"
       ],
       "common_plans": [
-        "White's Plan: After 4...cxb4, White plays a4 to fix the b4-pawn as a target. White develops quickly with moves like Nf3, Bb2, and O-O, aiming to use the open b-file and pressure on Black's position to compensate for the pawn.",
-        "Black's Plan: Black accepts the gambit with 4...cxb4 and aims to consolidate. Plans involve developing pieces (Nf6, Nc6), challenging White's central control, and carefully navigating the tactical complications to hold onto the material advantage."
+        "White: After ...cxb4, play a3 to open lines for the a1-rook, then develop with Nf3 and Bd3 and use the e5-pawn's space for a kingside attack.",
+        "Black: Take with ...cxb4, develop with ...Nc6 and ...Ne7 (the e5-pawn covers f6), and add ...Qb6 to press on the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:56:24.823Z"
@@ -39208,7 +39208,7 @@
       "ct": "Vienna Game, Vienna Gambit"
     },
     "analysis_json": {
-      "description": "The Steinitz Gambit is a wildly unorthodox and aggressive line where White voluntarily places the king on e2 in response to a check. This gambit sacrifices traditional king safety and castling rights for a powerful pawn center and a fight for the initiative. The resulting positions are exceptionally sharp and double-edged, suiting fearless, creative players who excel in tactical chaos and are comfortable defending with an exposed king.",
+      "description": "White allows the queen check on h4 and simply steps forward with the king. Steinitz, the first world champion, believed that the king could look after itself and that a strong pawn centre was worth more than castling. There is some logic to it, because White's knight will come to f3 and chase the queen away. But White is a pawn down with a king in the middle of the board. If Black opens the centre quickly, White can be in real danger.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -39251,10 +39251,10 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White aims to consolidate the powerful pawn center (e4, d4), develop pieces rapidly, and use the king on e2 as a surprisingly useful defender to launch a central or kingside attack.",
-        "Black's primary plan is to undermine White's center, typically with the ...d5 pawn break, and exploit the exposed white king by opening lines for an attack.",
-        "White often plays to restrict the black queen, proving it is a target rather than an attacker, while developing pieces like Nf3, Be3, and preparing to connect the rooks.",
-        "Black seeks to complete development quickly, often fianchettoing the light-squared bishop (...g6, ...Bg7) to pressure White's d4 pawn and keep an eye on the weak light squares around the white king."
+        "White: Play Nf3 to chase the queen from h4, then win back the f4-pawn with Bxf4 and lean on the centre pawns.",
+        "Black: Open lines at once with ...d5, giving up a pawn so that ...Bg4+ comes with check and ...O-O-O puts a rook on the d-file.",
+        "White: Jump in with Nd5 to attack the c7-pawn, which the queen on h4 no longer protects.",
+        "Black: Play the calmer ...d6 and when White's knight comes to f3, pin it against the king with ...Bg4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:14:05.728Z"
@@ -170491,7 +170491,7 @@
     "name": "French Defense: Classical Variation",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "This variation of the French Classical leads to a strategically dense and complex middlegame. White leverages a central space advantage to build a kingside initiative, while Black aims to undermine the center with the ...c5 pawn break and create counterplay on the queenside. The specific move 6. Bg5 introduces immediate tactical tension, making it a sharp and challenging line for players who appreciate deep strategic planning combined with concrete calculation.",
+      "description": "Black's early ...a6 gives this French an unusual flavour. It keeps White's pieces off b5 and prepares to gain space on the queenside, but it also costs a move. White has closed the centre with e5, and the bishop on g5 now attacks the queen. If Black blocks with a bishop on e7, White can trade the dark-squared bishops, leaving Black with the one on c8 that is shut in by its own pawns. Black's counterplay comes from attacking the d4-pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -170532,8 +170532,8 @@
         "Exploiting a Space Advantage"
       ],
       "common_plans": [
-        "White: Solidify the central space advantage, often with f2-f4, and use it as a springboard for a kingside attack. This involves developing pieces like the bishop to d3 and the queen to g4 to pressure Black's king.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center, open the c-file, and free the position. A secondary plan involves queenside expansion with ...b5, creating space and attacking targets."
+        "White: If Black offers a bishop on e7, trade it off, as it is Black's better bishop, then develop with Bd3 and Qd2 and use the extra space for a kingside attack.",
+        "Black: Attack d4 with ...c5 and ...Nc6, and gain queenside space with ...b5, supported by the a6-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:33:04.696Z"

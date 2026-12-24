@@ -2892,7 +2892,7 @@
     "name": "Catalan: Open, 5.Qa4+ Nbd7 6.Nf3",
     "scid": "E02",
     "analysis_json": {
-      "description": "The 5.Qa4+ variation of the Open Catalan is a sophisticated and highly strategic system where White prioritizes disrupting Black's coordination over immediate pawn recapture. By forcing the knight to d7, White hinders Black's natural development and creates long-term pressure along the long diagonal. This opening leads to a subtle, maneuvering game, ideal for patient players who excel at exploiting small positional advantages and understanding long-term strategic themes.",
+      "description": "In this version of the Open Catalan, White uses a queen check to make sure of winning back the pawn on c4. Black has blocked with the knight, and White has calmly developed instead of taking at once. The price is that White's queen comes out early, so Black will try to gain time by chasing it with the b-pawn. White's trump is the bishop on g2, which looks down the long diagonal towards b7 and makes it harder for Black to finish developing the queenside. The game is usually quiet, with small advantages at stake.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -2935,8 +2935,8 @@
         "Central tension"
       ],
       "common_plans": [
-        "White's plan is to recapture the c4 pawn, often with Qxc4, maintain central control, and use the g2-bishop to exert lasting pressure on Black's position, sometimes preparing a central e3-e4 break.",
-        "Black aims to consolidate, often with ...a6 and ...b5 to secure the c4 pawn and gain queenside space. Black will then seek to complete development, neutralize the Catalan bishop, and use the temporary pawn advantage to create counterplay, often via a ...c5 break."
+        "White: Recapture with Qxc4, castle and prepare e2-e4, keeping the g2-bishop's pressure on b7 so that the c8-bishop is hard to develop.",
+        "Black: Prepare ...b5 with ...a6 and ...Rb8, so that it gains time on the queen, then play ...Bb7 to face the g2-bishop and break with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:53:06.537Z"
@@ -103461,7 +103461,7 @@
     "name": "King's Indian: Mar del Plata, 10.f3 f5 11.Nd3 Nf6 12.Bd2",
     "scid": "E99",
     "analysis_json": {
-      "description": "The Mar del Plata variation of the King's Indian Defense is a battleground for ambitious and aggressive players, representing one of the sharpest and most theoretically demanding openings. White methodically prepares a queenside expansion with c5, aiming to break through and attack Black's base, while Black launches a ferocious, all-out kingside attack against the white king. This opening is perfect for dynamic, tactical players who thrive in complex, double-edged positions and are willing to memorize significant theory to fight for the initiative.",
+      "description": "This is one of the most famous races in chess. The centre is locked, so each side attacks where its pawns point: White on the queenside, Black on the kingside. With the knight on d3 and the bishop on d2, White is nearly ready for the c5 push, which opens lines towards Black's d6-pawn. Black answers by playing ...f4 and rolling the g- and h-pawns at White's king. White's play often lands first, but Black's attack is aimed at the king, so one slow move on either side can cost the game.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -103502,10 +103502,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute the c4-c5 pawn break to open the queenside, often rerouting the Nd3 to c1 to support the advance and defend the kingside.",
+        "White: Push c5, which the d3-knight already supports, then trade on d6 and use the c-file to get at Black's queenside.",
         "Black: Launch a massive kingside pawn storm with ...f4, ...g5, and ...h5, transferring pieces to the kingside to create a decisive attack against the white king.",
-        "White: Use prophylactic moves like Bd2-c1 and Kh1 to bolster the kingside defense against Black's impending assault.",
-        "Black: Control key central squares and use the knights on f6 and e7 as flexible pieces for both attack and defense, often rerouting to g6 or h5 to join the assault."
+        "White: Drop the d3-knight back to f2 when needed, so that together with the f3-pawn it holds up Black's g-pawn.",
+        "Black: Bring the e7-knight to g6 and play ...Rf7, so that the rook can switch to g7 and the bishop can go to f8 to guard d6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:08:46.921Z"

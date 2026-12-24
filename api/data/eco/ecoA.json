@@ -77409,7 +77409,7 @@
     "name": "Queen's Pawn: English Defence, Hartlaub Gambit",
     "scid": "A40g",
     "analysis_json": {
-      "description": "The Hartlaub Gambit is a sharp and unorthodox response within the English Defence, where Black immediately challenges White's broad pawn center with an aggressive flank gambit. This opening creates a highly tactical and double-edged battle, sacrificing a pawn and compromising king safety for dynamic counterplay and attacking chances on the f-file. It is best suited for creative, aggressive players who enjoy taking risks and navigating complex, unbalanced positions from the outset.",
+      "description": "The Hartlaub Gambit is a sharp, risky try in the English Defence. White has taken the whole centre, and Black hits it at once with the f-pawn, hoping the bishop on b7 will come alive if the e4-pawn disappears. If White captures on f5, taking back is Black's soundest reply; leaving the pawn and rushing the pieces out is a much bigger gamble. The drawback is Black's king: with the f-pawn gone from f7, a queen check on h5 is always in the air. White stands better with careful play, but the position is awkward to handle without preparation.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -77451,10 +77451,10 @@
         "Exploiting Imbalances"
       ],
       "common_plans": [
-        "White: Accept the gambit with exf5, consolidate the central space advantage, and target Black's exposed king and developmental lag.",
-        "Black: Generate counterplay using the open f-file for the rook, pressure White's center with the fianchettoed bishop, and create tactical complications before White can consolidate.",
-        "White: Decline the gambit (e.g., with d5), aiming for a long-term spatial advantage in a more positional struggle.",
-        "Black: Develop pieces rapidly to justify the pawn sacrifice, aiming to disrupt White's coordination and seize the initiative."
+        "White: Take with exf5 and use the check on h5 to loosen Black's kingside before developing.",
+        "Black: Aim the b7-bishop at g2, pin the c3-knight with ...Bb4 and bring out the king's knight, so that White has no quiet moment to complete development.",
+        "White: Decline with e5, which gains space and keeps the g8-knight off its natural square, or hold the centre with f3.",
+        "Black: After exf5 exf5, castle quickly, because the open e-file and the h5-e8 diagonal both lead to the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:46:54.362Z"
@@ -116319,7 +116319,7 @@
     "name": "Benko Gambit: Zaitsev, 8.Bf4",
     "scid": "A57v",
     "analysis_json": {
-      "description": "The Zaitsev Variation with 8.Bf4 is one of White's most aggressive and challenging responses to the Benko Gambit. By developing the bishop to f4, White immediately puts pressure on the critical d6 pawn, preventing Black's natural ...e6 break and creating complex tactical problems. This line leads to a sharp, dynamic struggle where White's initiative and central control clash with Black's long-term queenside pressure, making it ideal for tactical players who enjoy fighting for an early advantage.",
+      "description": "This is a sharp side road of the Benko Gambit. Black has pushed the b-pawn past White's knight, which has settled on b5, and the pawns are level rather than Black being a pawn down. White's bishop on f4 joins the knight in looking at d6 and hints at the e5 push. The trouble is that White's e4-pawn has lost its defender, because the knight has left c3. Black can exploit that right away, either by taking on e4 or by first pushing ...g5 to drag the bishop away, and White has to be careful.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -116360,8 +116360,8 @@
         "Asymmetrical Pawn Structure"
       ],
       "common_plans": [
-        "White: Develop quickly with Nf3, Be2, and O-O, maintain pressure on d6, and use the active Nb5 to create threats before Black can consolidate queenside compensation.",
-        "Black: Play ...g6 and ...Bg7 to challenge White's center and control the long diagonal, neutralize the Nb5 knight, and generate counterplay using the open a and b-files with the rooks."
+        "White: Cover the loose e4-pawn with Bd3, then develop with Nf3 and castle, keeping the knight on b5 so that it ties Black to the defence of d6.",
+        "Black: Hit back with ...g5. If the bishop takes that pawn, ...Nxe4 wins a pawn back in the centre, and ...Bg7 then gives the bishop the long diagonal towards b2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:18:54.632Z"

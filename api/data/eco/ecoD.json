@@ -43777,7 +43777,7 @@
       "icsbot": "Prianishenmo Gambit, QGA "
     },
     "analysis_json": {
-      "description": "The Prianishenmo Gambit is a sharp and aggressive response within the Queen's Gambit Accepted, where White sacrifices a pawn with 7.e5 to seize a powerful initiative and a commanding space advantage. This opening leads to highly tactical and double-edged positions, demanding precise calculation from both sides. It is perfectly suited for dynamic players who thrive on creating complications and are comfortable playing with long-term compensation for material.",
+      "description": "The Prianishenmo Gambit is a sharp line of the Queen's Gambit Accepted. White is behind in pawns but, instead of recapturing on d5, pushes the e-pawn and attacks the knight on f6. Black has to decide straight away where that knight goes. White expects to win back at least one of the pawns on d5 and c4 and to develop quickly while Black's king is still in the middle. It's risky for both sides, but Black has reasonable answers, including jumping to e4 with the knight.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -43821,10 +43821,10 @@
         "Counterplay against the Center"
       ],
       "common_plans": [
-        "White: Rapid development to attack, using the central space to cramp Black, and preventing consolidation.",
-        "Black: Challenging White's center, completing development to secure the king, and aiming to convert the extra pawn in an endgame.",
-        "White: Often involves Bg5 to pin the f6-knight and increase pressure on the center.",
-        "Black: Queenside expansion with ...b5-b4 to undermine White's central control and create counterplay."
+        "White: Take back on d5 with the queen or the c3-knight, then play Bxc4 to aim at f7 before Black has castled.",
+        "Black: Move the knight at once. After ...Ne4, White's queen usually takes on d5, and ...Nxc3 then leads to a queen exchange that takes the sting out of the attack.",
+        "White: If the knight retreats with ...Nfd7, play Bg5 to attack the queen and gain time for development.",
+        "Black: Finish development with ...Nc6 and ...Be7 before trying to keep the extra pawn on c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:26:36.480Z"
@@ -99744,7 +99744,7 @@
     "name": "QGD: Orthodox, Botvinnik, 8...c5 9.O-O a6",
     "scid": "D60",
     "analysis_json": {
-      "description": "The Queen's Gambit Declined Orthodox is a bastion of classical chess, leading to strategically complex middlegames. This specific line, featuring 8...c5 and 9...a6, shows Black immediately challenging White's central control while preparing queenside expansion with ...b5. The game often revolves around subtle maneuvering, pawn structure transformations (like the Isolated Queen's Pawn), and a long-term fight for the initiative, making it ideal for patient, strategic players.",
+      "description": "This is a classical Queen's Gambit in which Black doesn't stay passive for long. Having taken on c4, Black hits the centre with the c-pawn, and now 9...a6 prepares ...b5, which would attack the bishop on c4 and make room for Black's own bishop on b7. White usually has to decide how to answer that. Playing a4 holds the b-pawn back but leaves a hole on b4. If the pawns are exchanged on d4, White often ends up with an isolated d-pawn, which gives active pieces now and a possible weakness later.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -99788,8 +99788,8 @@
       "common_plans": [
         "White: Play a4 to restrict ...b5, control the d5-square, and potentially attack a future IQP.",
         "Black: Prepare and execute the ...b5 pawn break to gain space and challenge White's c4-bishop.",
-        "White: Complete development and seek a kingside attack if the center becomes static.",
-        "Black: Neutralize White's central pressure and aim for favorable piece trades, especially if saddled with a structural weakness."
+        "White: After ...cxd4 exd4, use the open lines around the isolated d-pawn: put a rook on e1, keep the bishop aimed at e6 and look for Ne5 or the d5 push.",
+        "Black: Take on d4 to give White an isolated pawn, then play ...Nb6 to hit the c4-bishop and cover the square in front of that pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:18:51.309Z"
@@ -136065,7 +136065,7 @@
     "src": "icsbot",
     "eco": "D67",
     "analysis_json": {
-      "description": "The Capablanca freeing maneuver (...Nd5 followed by ...Nxc3) is a cornerstone of the Queen's Gambit Declined. By exchanging a knight and bishop, Black relieves their slightly cramped position and clarifies the pawn structure, leading to a strategically profound middlegame. The game typically revolves around White's 'minority attack' on the queenside versus Black's solid central control and potential kingside counterplay. This line is perfect for strategic players who enjoy long-term planning and understanding the nuances of pawn structure.",
+      "description": "Capablanca's freeing manoeuvre is a classic way to loosen a cramped Queen's Gambit. Black has used ...Nd5 to swap the dark-squared bishops and then a pair of knights, and with fewer pieces on the board the lack of space matters much less. The problem left to solve is the bishop on c8, which is still shut in behind the pawn on e6. Black therefore usually plays ...e5 next. White has the more active pieces and a rook ready to swing along the third rank, so Black has to finish developing carefully before the game is level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -136104,8 +136104,8 @@
         "Prophylactic Defense"
       ],
       "common_plans": [
-        "White's Plan: Execute the minority attack with moves like b4-b5 to create a weakness on c6. Control the c-file with the rooks and maneuver the knight to the strong e5 square.",
-        "Black's Plan: Neutralize White's queenside pressure, often by playing ...a6 and ...b5. Prepare for the central break with ...e5 to gain space and create counterplay. Reposition pieces for defense and potential kingside activity."
+        "White: Meet the ...e5 break by trading everything on that square, then push f4 to chase the queen and gain space on the kingside. Qc2 or Bb3 keeps the tension instead.",
+        "Black: Play ...e5 to open the c8-bishop's diagonal. If White lets the pawn stand, ...e4 drives the knight from f3; after an exchange on e5, develop the bishop to f5 or g4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:29:02.480Z"

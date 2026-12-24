@@ -21853,7 +21853,7 @@
     "name": "Alekhine: Modern, Main Line, 8.exd6",
     "scid": "B05q",
     "analysis_json": {
-      "description": "This variation of the Alekhine Defense leads to a highly strategic and nuanced battle. By playing 8.exd6, White clarifies the central tension, aiming to use a lasting space advantage and freer development. Black, in turn, obtains a solid and resilient pawn structure, planning to neutralize White's pressure and generate counterplay against the d4-pawn. The resulting positions are ideal for patient, strategic players who excel at maneuvering and understanding long-term pawn structure dynamics.",
+      "description": "This is one of the main lines of the Alekhine Defence, and a calmer one than the opening's reputation suggests. White swaps the advanced e-pawn for Black's d-pawn and keeps a space advantage with pawns on c4 and d4. Black should take back with the c-pawn: capturing with the bishop or queen allows White to push c5, forking that piece and the knight on b6. After that Black is a little cramped but has no real weaknesses, and can work against the d4-pawn while White tries to make the extra space count.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -21894,10 +21894,10 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Solidify the center with Nc3, challenge the pin with h3, and use the space advantage to build an attack or pressure Black's d6-pawn.",
-        "Black: Recapture with ...cxd6, complete development, and challenge White's center by controlling d5 and seeking queenside counterplay, often starting with ...a5-a4.",
-        "White: Develop the queen to c2 or d2 to support the d4-pawn and prepare to connect the rooks, controlling the open c-file.",
-        "Black: Decide whether to trade the g4-bishop for the f3-knight to damage White's pawn structure or retreat it to maintain pressure."
+        "White: Solidify the centre with Nc3, challenge the pin with h3, and use the space advantage to build an attack or pressure Black's d6-pawn.",
+        "Black: Recapture with ...cxd6, complete development, and challenge White's centre by controlling d5 and seeking queenside counterplay, often starting with ...a5-a4.",
+        "White: Support d4 with Be3, then choose between b3, which guards the c4-pawn, and c5, which pushes the b6-knight away.",
+        "Black: Trade the g4-bishop for the f3-knight when it helps, since that knight guards d4, then add pressure with ...Nc6 and ...Bf6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:30:37.258Z"
@@ -48338,7 +48338,7 @@
     "name": "Caro-Kann: Bronstein-Larsen, 6.c3 Bf5 7.Ne2",
     "scid": "B16k",
     "analysis_json": {
-      "description": "The Bronstein-Larsen variation of the Caro-Kann is a strategically rich and complex system defined by Black's recapture with the g-pawn. This creates a fundamental imbalance: Black accepts a weakened kingside pawn structure in exchange for dynamic compensation in the form of the open g-file and often the bishop pair. The resulting positions are double-edged and suit players who enjoy navigating complex strategic battles and are not afraid of accepting structural weaknesses for active counterplay.",
+      "description": "The Bronstein-Larsen is the fighting way to play the Caro-Kann. Black has recaptured with the g-pawn, which leaves the kingside pawns broken but opens the g-file for a rook. Black often castles queenside, so the damaged side matters less than it first appears. White has chosen a careful set-up with c3 and now Ne2, planning to bring the knight to g3 and chase the bishop on f5. White has the healthier pawns, while Black gets open lines and a game that is far less quiet than most Caro-Kanns.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -48379,10 +48379,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Maneuver the knight to g3 (via Ne2) to challenge the Bf5, often followed by queenside castling and a kingside pawn storm with h4-h5.",
-        "Black: Develop quickly with ...e6 and ...Nd7, utilize the open g-file with ...Rg8, and often castle queenside to secure the king and connect the rooks.",
-        "White: Control the center, restrict Black's pieces, and target the weak f-pawns and the e6-square.",
-        "Black: Use the bishop pair to control key diagonals and create long-term pressure, aiming to prove that dynamic compensation outweighs the static weaknesses."
+        "White: Play Ng3 to hit the f5-bishop, then push h4 to gain more time when it drops back to g6.",
+        "Black: Develop quickly with ...e6 and ...Nd7, use the open g-file with ...Rg8, and often castle queenside to secure the king and connect the rooks.",
+        "White: Once the knight has gone to g3, offer a trade of light-squared bishops with Bd3, since Black's f5-square and the lone h7-pawn are harder to guard without that bishop.",
+        "Black: After ...Nd7 and ...Qc7, castle queenside and break with ...e5 or ...c5 to challenge the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:27:55.940Z"
@@ -68582,7 +68582,7 @@
     "name": "Sicilian: Closed, 6.Be3 e6 7.Qd2 Rb8 8.Nge2",
     "scid": "B26q",
     "analysis_json": {
-      "description": "This variation of the Closed Sicilian leads to a complex strategic battle where both sides slowly build their positions. White typically prepares for a kingside attack, often initiated by the f2-f4 pawn push, while Black seeks counterplay on the queenside with ...b5 or challenges the center with ...d5. The game is less about immediate tactical fireworks and more about long-term planning, making it ideal for patient, strategic players who enjoy maneuvering and understanding subtle positional nuances.",
+      "description": "The Closed Sicilian is a slow-building opening in which the players mostly work on opposite wings. White lines up the queen and bishop towards h6 and plans to castle, push the f-pawn and go for Black's king. Black has put the rook on b8 to back up the advance of the b-pawn, which will chase the knight on c3. The centre stays closed for now, so there is time to manoeuvre. What counts is whether White's attack arrives before Black's queenside pawns become a nuisance.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68624,8 +68624,8 @@
       "common_plans": [
         "White: Initiate a kingside attack with f2-f4-f5, using the Qd2-Be3 battery to target Black's king.",
         "Black: Create queenside counterplay with the ...b7-b5-b4 pawn push, aiming to disrupt White's structure.",
-        "White: Maintain central tension and restrict Black's liberating ...d5 pawn break.",
-        "Black: Prepare and execute the central ...d6-d5 break to open lines for the g7 bishop and challenge White's control."
+        "White: Offer a bishop trade with Bh6, because the g7-bishop is both a key defender of the king and the main support for Black's queenside play.",
+        "Black: Settle a knight on d4 with ...Nd4, develop the other with ...Ne7, and castle before deciding on ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:21:19.093Z"

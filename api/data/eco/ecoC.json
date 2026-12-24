@@ -57516,7 +57516,7 @@
       "icsbot": "Double Muzio Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Double Muzio Gambit is one of the most violent and sacrificial openings in all of chess, representing the pinnacle of the Romantic, attacking style. White gives up a knight and a bishop in the first eight moves to launch a ferocious, all-or-nothing assault on the exposed Black king. This opening is exclusively for fearless, tactical players who revel in chaos and are willing to burn all their bridges in pursuit of a brilliant checkmate.",
+      "description": "The Double Muzio is one of the wildest gambits in chess, a survivor from the Romantic era of the nineteenth century. White has already given up a knight and now offers a bishop as well. If Black takes it, the king lands on the f-file, facing White's queen and rook with only the pawn on f4 in between. White's other pieces then come out quickly while most of Black's are still at home. Black will be two pieces ahead, but one careless move can lose on the spot.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -57561,10 +57561,10 @@
         "Time is More Valuable than Material"
       ],
       "common_plans": [
-        "White's Plan: Use the open f-file and the powerful queen on f3 to create immediate mating threats. Develop remaining pieces (Nc3, d4, Re1) with maximum speed to fuel the attack before Black can consolidate.",
-        "Black's Plan: Survive the initial storm by defending precisely, often with moves like ...d5 or ...Be7. Aim to return some material to defuse the attack, trade queens, and reach a winning endgame with a material advantage.",
-        "White's Plan: Prevent Black from castling or developing their queenside at all costs, keeping the king trapped in the center.",
-        "Black's Plan: Create counter-threats against White's own king or undefended pieces to distract from the attack and gain crucial defensive tempos."
+        "White: After ...Kxf7, open the centre with d4. If Black's queen takes that pawn with check, the c1-bishop blocks on e3 and gains time on the queen, then captures the f4-pawn that shields Black's king.",
+        "Black: Take the bishop with ...Kxf7 and be ready to give back a piece if it forces a queen trade, since the extra material should win an endgame.",
+        "White: Bring out Nc3 quickly, clear the back rank and put the a1-rook on e1 to keep Black's king trapped in the middle.",
+        "Black: Use the queen as a defender by bringing it back to f6, and develop the g8-knight and f8-bishop so that the h8-rook can help the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:12:28.332Z"
@@ -140137,7 +140137,7 @@
     "name": "Spanish: Marshall, Main Line, 15.Be3 Bg4",
     "scid": "C89p",
     "analysis_json": {
-      "description": "The Marshall Attack is one of the most aggressive and theoretically demanding responses to the Ruy Lopez, where Black sacrifices a pawn for a lasting initiative and a direct attack on the white king. This specific line, with 15...Bg4, immediately pins the f3-knight, creating immense tactical complications and putting White's defensive skills to the ultimate test. It's an opening for daring, well-prepared players who thrive in sharp, double-edged positions where every move is critical.",
+      "description": "The Marshall Attack is one of the most famous gambits in the Ruy Lopez: Black gives up the e5-pawn and gets a lasting attack on White's king. Black's queen is already on h3. The bishop on g4 attacks White's queen and would like to reach f3, where it would threaten mate on g2. White has no knight near the king to help, so the queen has to join the defence. The theory runs very deep, and well-prepared players often reach a draw.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -140179,10 +140179,10 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "Black: Intensify the kingside attack with moves like ...f5 and rook lifts (...Rf6-g6), preventing White from consolidating the extra pawn.",
-        "White: Defend the kingside, neutralize the pin on f3 (often with Qd3), and aim to trade queens to transition into a favorable endgame.",
-        "Black: Maintain the initiative at all costs, using active pieces to create constant threats against the white king.",
-        "White: Seek counterplay by challenging Black's central pawn on c6 and preparing to use the extra pawn's advantage in the long run."
+        "Black: Bring the rooks into the attack with ...Rae8 and ...Re6, ready to swing to h6 against the h2-pawn, and push ...f5-f4 to break open White's kingside.",
+        "White: Play Qd3 so that ...Bf3 can be met by Qf1, finish development with Nd2, and aim for a queen trade, since the extra pawn counts in an endgame.",
+        "Black: Avoid an early queen trade. If White's queen returns to guard the king and offers one, drop back with ...Qh5 and keep the pressure on the light squares around White's king.",
+        "White: Open a second front with a4 against the b5-pawn, which brings the a1-rook into play and distracts Black from the attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T15:14:55.624Z"

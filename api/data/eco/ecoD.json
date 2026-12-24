@@ -29775,7 +29775,7 @@
     "name": "Slav: Accepted, Alekhine: 5...b5 6.a4 b4 7.Nb1",
     "scid": "D15s",
     "analysis_json": {
-      "description": "This variation of the Accepted Slav leads to a complex and profound strategic battle. White's unusual knight retreat to b1 is a deep positional concept, aiming to regroup and challenge Black's ambitious queenside pawn expansion. The game revolves around maneuvering and long-term plans concerning the pawn structure, making it ideal for patient players who enjoy deep strategic struggles.",
+      "description": "Black has taken the pawn on c4 in this Slav and tried to keep it with ...b5, and White has attacked the pawn chain straight away with a4. Black pushed on to b4, so White's knight goes all the way home to b1. It looks like a loss of time, but the pawn on c4 has lost its protector and White is about to collect it. White then has the better centre. Black has free development, and the pawn on b4 takes c3 away from White's knight.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -29815,10 +29815,10 @@
         "Knight Redeployment"
       ],
       "common_plans": [
-        "White: Reroute the knight via Nb1-d2 to challenge the center and queenside, often preparing the e3-e4 push to gain central space.",
-        "White: Undermine Black's queenside pawn chain, often with a timely b3 pawn break.",
-        "Black: Solidify the queenside with ...a5, followed by development like ...e6 and ...Ba6 to trade White's dangerous light-squared bishop.",
-        "Black: Use the space advantage on the queenside to restrict White's pieces and create long-term pressure on the b-file."
+        "White: Reroute the knight via Nb1-d2 to challenge the centre and queenside, often preparing the e3-e4 push to gain central space.",
+        "White: Win the pawn back with Bxc4 and castle. If ...Ba6 comes first, Nbd2 adds a second attacker to c4.",
+        "Black: Play ...Ba6 to defend the c4-pawn for a moment and trade off White's light-squared bishop.",
+        "Black: Let the c4-pawn go and develop with ...e6 and ...c5, challenging d4 before White's centre gets moving."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:10:12.537Z"
@@ -46797,7 +46797,7 @@
     "name": "QGA: Classical, 6...a6 7.b3",
     "scid": "D27b",
     "analysis_json": {
-      "description": "The 7.b3 variation of the Classical QGA is a quiet and strategic system where White forgoes immediate confrontation for long-term positional pressure. By preparing to fianchetto the light-squared bishop to b2, White aims to control the center and the long diagonal, leading to a sophisticated maneuvering game. This opening is perfect for patient, strategic players who excel at understanding subtle piece placement and accumulating small, lasting advantages.",
+      "description": "Here White plays the Queen's Gambit Accepted without hurry. The c4-pawn has been won back, the king is castled, and the queen's bishop now gets ready to go to b2. There it supports the centre, and it will bear down on Black's kingside if the long diagonal opens. Black has a free position too: ...b5 gains time on White's bishop at c4, and Black's own queen's bishop belongs on b7. Chances are close to equal, and both sides can develop without having to remember much theory.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -46837,7 +46837,7 @@
         "Queenside Play"
       ],
       "common_plans": [
-        "White: Develop with Bb2, Nbd2, Rc1 to control the center and pressure the queenside. Often aims to exploit the d5-square or a potential IQP.",
+        "White: Play Bb2 and Nbd2, and meet ...b5 with Be2. A rook on c1 then takes over the c-file if it opens.",
         "Black: Complete development with ...b5, ...Bb7, ...Nbd7. Challenge for central control, often via the ...cxd4 pawn exchange, and seek counterplay on the c-file."
       ],
       "version": "1.0",

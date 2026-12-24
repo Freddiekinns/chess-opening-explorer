@@ -52889,7 +52889,7 @@
     "name": "Caro-Kann: Classical, Spassky, Main Line, 13.Ne4 O-O-O",
     "scid": "B19s",
     "analysis_json": {
-      "description": "This variation of the Caro-Kann Classical is one of the sharpest and most theoretically demanding lines. Both sides castle queenside, immediately setting the stage for a tense, double-edged battle where the primary plan is a direct attack on the opposing king. This opening is perfect for aggressive, tactical players who are well-prepared and thrive in complex positions where the initiative is paramount.",
+      "description": "This is a main line of the Classical Caro-Kann in which both kings have gone to the queenside. That makes for a calmer game than the variations with opposite castling, because neither player can easily storm the enemy king. White has a bit more space, helped by the pawn on h5, which holds back Black's kingside. Black's position has no real weaknesses. The knights are about to come off on e4 or f6, and after that Black usually looks for ...c5.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -52931,9 +52931,9 @@
         "Exploiting King Position"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack, often with a g2-g4 pawn storm, using the h5-pawn as a hook to open lines against Black's king. Maneuver pieces to support the attack and look for sacrifices to break through.",
-        "Black: Launch a counterattack on the queenside with ...b5-b4 to disrupt White's king position. Control the center to blunt White's attack and seek timely exchanges to relieve pressure.",
-        "Both: Carefully time the exchange of the central knights on e4, as this can drastically alter the character of the position and the attacking chances for each side."
+        "White: Trade on f6, bring the queen to e2, and aim for Ne5 to use the extra space.",
+        "Black: Trade the e4-knight, develop the f8-bishop and break with ...c5 to challenge the d4-pawn.",
+        "White: Play g3 so that the bishop can go to f4, where it attacks Black's queen on c7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:51:25.877Z"
@@ -68347,7 +68347,7 @@
     "name": "Sicilian: Closed, 6.Be3 e6 7.Qd2 Nd4",
     "scid": "B26n",
     "analysis_json": {
-      "description": "The Closed Sicilian with 7...Nd4 is a complex and strategically rich system where both sides engage in a tense maneuvering battle. White aims for a slow-building kingside attack, often involving the f4-f5 pawn break, while Black's signature Nd4 knight acts as a major disruptive force, challenging central control and creating immediate problems. This opening is perfect for strategic players who enjoy accumulating small advantages and navigating intricate positional struggles rather than wide-open tactical melees.",
+      "description": "The Closed Sicilian gives White a slow kingside build-up instead of an early fight in the centre. Black has taken over d4 with a knight, a square White no longer guards easily because the c-pawn is blocked. The knight also keeps an eye on c2 and f3, so it gets in the way of normal development. White has to decide how to shift it before pushing on the kingside. Black's position is comfortable, and the queenside is where Black usually plays.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68387,10 +68387,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Neutralize the Nd4 (often with Nxd4), then prepare a kingside attack with f2-f4-f5. Sometimes White castles queenside to support a pawn storm with h4-h5.",
-        "Black: Maintain the strong knight on d4 to cramp White's position. Seek counterplay on the queenside with ...a6 and ...b5-b4, or challenge the center with a timely ...d5 break.",
-        "White: Reposition the queen (e.g., to f2) to support the kingside and prepare to challenge Black's central setup.",
-        "Black: Use the long diagonal for the Bg7 to pressure White's queenside and center, often targeting the b2 pawn after a ...b5-b4 push."
+        "White: Drop the knight back with Nd1, then play c3 to drive the d4-knight away and gain a hold on the centre.",
+        "Black: Maintain the strong knight on d4 to cramp White's position. Seek counterplay on the queenside with ...a6 and ...b5-b4, or challenge the centre with a timely ...d5 break.",
+        "White: After the d4-knight has gone, play f4 and Nf3, castle kingside and aim for f5.",
+        "Black: Develop with ...Ne7 and ...O-O, keeping the f-pawn free so that ...f5 can meet White's kingside advance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:19:52.784Z"
@@ -112566,7 +112566,7 @@
       "icsbot": "Louma Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Louma Variation is a strategic and nuanced approach against the Boleslavsky Sicilian, initiated by White's 7.Nxc6. This exchange transforms the central pawn structure, granting Black a central majority and an open b-file, while White aims to exploit the potentially weak d6-pawn and leverage a queenside pawn majority. The resulting middlegames are less about immediate tactical fireworks and more about long-term strategic maneuvering, making it ideal for players who appreciate deep positional understanding and the subtleties of pawn play.",
+      "description": "White trades knights on c6 in this line instead of retreating, which leads to a simpler game than most Boleslavsky positions. When Black recaptures with the b-pawn, the pawn on c6 helps to cover d5, the square White usually wants in these structures. Black also gets the half-open b-file for a rook. White can hope to put pressure on the pawn on d6, but Black should be able to push ...d5 before long. The position is about equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112607,9 +112607,9 @@
         "Black's b-file Counterplay"
       ],
       "common_plans": [
-        "White: Exert pressure on the d6-pawn, control the key d5-square, and use the queenside pawn majority, often initiating a minority attack with b2-b4.",
-        "Black: Utilize the open b-file for counterplay with ...Rb8, prepare the liberating ...d5 pawn break, and challenge White's control of the center.",
-        "Both: Maneuver pieces to support their respective pawn structures, with the game often revolving around the long-term potential of White's queenside versus Black's central pawns."
+        "White: Castle and play f4 to challenge the e5-pawn and give the f1-rook something to do.",
+        "Black: Use the half-open b-file for counterplay with ...Rb8, prepare the liberating ...d5 pawn break, and challenge White's control of the centre.",
+        "White: Play Bg5 to pin the f6-knight. Trading it weakens Black's control of d5 and makes the freeing ...d5 harder."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:43:08.124Z"

@@ -32508,7 +32508,7 @@
       "icsbot": "Philidor Gambit, Pirc "
     },
     "analysis_json": {
-      "description": "The Philidor Gambit is a rare and provocative response, sidestepping the main lines of the Philidor Defense. Black offers a pawn to accelerate development and create immediate imbalances, aiming for a dynamic game where piece activity and initiative compensate for structural concessions. This opening suits creative and unorthodox players who enjoy taking their opponents into uncharted territory from the very beginning.",
+      "description": "This gambit is a rarity even among Philidor players. Instead of taking back on e5, Black calmly develops the bishop to d7 and leaves White a pawn up. If White takes on d6, Black recaptures with the other bishop and has two pieces ready to go, with open lines for more. That isn't really enough for a pawn. White has no weaknesses, and simple development keeps a clear advantage. Black is relying on surprise and on White playing too slowly, so it makes sense in blitz more than in serious games.",
       "style_tags": [
         "Gambit",
         "Offbeat",
@@ -32546,8 +32546,8 @@
         "Unbalanced Positions"
       ],
       "common_plans": [
-        "For Black: Recapture on d6, develop pieces rapidly (Nf6, 0-0), and use the resulting activity to create threats against White's center.",
-        "For White: Consolidate the center (Nc3, Nf3), neutralize Black's initiative, and aim to prove that Black's compensation is insufficient, often by simplifying into a better endgame."
+        "Black: After exd6, recapture with the bishop, then play ...Nc6 and ...Qe7 and castle queenside to put a rook on the d-file.",
+        "White: Take on d6, develop with Nf3, Nc3 and Bd3, castle quickly and trade pieces to make the extra pawn count."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:50:01.663Z"
@@ -95389,7 +95389,7 @@
       "chronos": "Evans gambit: Alapin-Steinitz variation"
     },
     "analysis_json": {
-      "description": "The Alapin-Steinitz Variation is a sharp and combative response to the Evans Gambit, characterized by Black's active developing move 7...Bg4. While White builds a powerful pawn center and seeks a rapid attack based on a lead in development, Black immediately creates counter-pressure by pinning the f3-knight. This leads to a complex, double-edged struggle where White's initiative is pitted against Black's solid structure and the tactical possibilities arising from the pin, making it ideal for players who thrive in tactical and dynamic positions.",
+      "description": "Black meets the Evans Gambit by developing the bishop to g4, where it pins the knight on f3 to the queen. That knight helps to hold White's centre together, so the pin is irritating. Black still has the extra pawn from move four. White usually turns to the knight on c6. Moving the bishop to b5 or the queen to a4 pins it, since Black's king is still on e8 behind it. The position is about level if both sides know what they are doing. White has open lines and a big centre, and Black has the pawn.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -95431,8 +95431,8 @@
         "Attack on the King"
       ],
       "common_plans": [
-        "White: Use the central pawn majority to open lines for an attack, often with moves like dxe5 or Qb3. Maneuver to break the Bg4 pin and exploit the lead in development against Black's king.",
-        "Black: Maintain the pin on the f3-knight to disrupt White's coordination. Complete development with ...Nf6 and ...O-O, and challenge White's center. Aim to neutralize the initiative and convert the extra pawn in the long run."
+        "White: Play Bb5 to pin the c6-knight, then take on e5 or trade on c6 to break up Black's pawns.",
+        "Black: Develop with ...Ne7 to support c6 and castle, and use ...Bxf3 when it damages White's kingside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:26:35.852Z"
@@ -149163,7 +149163,7 @@
       "chessGraph": "C99"
     },
     "analysis_json": {
-      "description": "The Chigorin Variation with 12...cxd4 is a classical and highly strategic battleground within the Ruy Lopez. By releasing the central tension, Black aims for queenside counterplay and a solid structure, while White leverages a central space advantage to prepare a methodical kingside attack. This opening is perfect for patient, strategic players who excel at long-term planning, piece maneuvering, and understanding the subtle nuances of pawn structures.",
+      "description": "Black opens the c-file in this branch of the Chigorin, and Black's queen on c7 is already standing on it. White takes back on d4 and has a fine pair of pawns in the centre, but now they need looking after. The bishop on c2 is also on the open file and feels a little exposed. White's usual plan is still to send a knight over to the kingside and build an attack there. Black will use the queenside and keep asking questions of the d4-pawn. This is a battle that Ruy Lopez players have been fighting for more than a century.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149204,8 +149204,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Execute the knight maneuver Nbd2-f1-g3 to support a kingside attack, often combined with expanding on that wing with f2-f4. Control the center and use the Bc2 to pressure Black's kingside.",
-        "Black: Generate queenside counterplay, often starting with ...b4, to distract White from their kingside plans. Reposition the Na5 to c6 or b7 to challenge White's central control. Maintain a solid defensive setup to neutralize White's attack."
+        "White: Recapture with 13.cxd4, then play Nf1 and bring the knight to e3 or g3, from where it can jump closer to Black's king and support a kingside attack.",
+        "Black: Bring the a5-knight back to c6 to press on d4, develop with ...Bd7 and put a rook on c8 to use the open file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:36:01.566Z"

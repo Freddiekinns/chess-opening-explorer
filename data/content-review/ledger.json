@@ -56914,5 +56914,65 @@
     "verdict": "fixed",
     "contentHash": "8869bc711ab82411",
     "notes": "Plans 2 and 4 treated the bishop as already on g7; the ...Bxf3 trade and Nd2-c4 were missing."
+  },
+  "r3kbnr/pp1qpppp/2np4/2p5/2P1P3/5N2/PP1P1PPP/RNBQ1RK1 b kq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "36d48f87ccd87850",
+    "notes": "Overview did not mention the bishop trade; plans now name the squares."
+  },
+  "rnb1kb1r/1pq1pppp/p2p1n2/8/3NPP2/2N5/PPP3PP/R1BQKB1R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "506a1f057c9c21d4",
+    "notes": "Plan 1 castled queenside behind a g-pawn storm, not the normal treatment of 6.f4; White castles short."
+  },
+  "rn1q1rk1/pb1pbppp/1p2pn2/2p5/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 4 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8a4d3fd3286342df",
+    "notes": "Plan 4 called ...b5 a minority attack with a pawn already on b6; ...d5 and White's immediate d5 idea were missing."
+  },
+  "rn1q1rk1/pbppb1pp/1p2p3/5p2/2PP4/2Q2NP1/PP2PPBP/R1B2RK1 w - - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a6cf17142335a95c",
+    "notes": "Plan 2 pushed from e3, where White has no pawn; plan 3 was generic. Black's ...Bf6 was missing."
+  },
+  "rn1qkbnr/pppb1ppp/3p4/4P3/4P3/8/PPP2PPP/RNBQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "472588a845422145",
+    "notes": "Overview did not say what Black gets for the pawn or who is better."
+  },
+  "r1b2rk1/2q1bppp/p2p1n2/np2p3/3pP3/2P2N1P/PPBN1PP1/R1BQR1K1 w - - 0 13": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b40a38e2a9adf164",
+    "notes": "Plan 1's f4 and plan 2's ...b4 are secondary; the c-file and the attack on c2 and d4 were missing."
+  },
+  "rnbqkbnr/pppp1ppp/8/4p3/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f92c19de20b15db6",
+    "notes": "Overview did not explain that Black has lost a move compared with the Englund; plan 1 promised a kingside attack."
+  },
+  "r2qk1nr/ppp2ppp/2np4/b3p3/2BPP1b1/2P2N2/P4PPP/RNBQ1RK1 w kq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e352c9e1159a9008",
+    "notes": "Plan 1 recommended Qb3, which allows ...Bxf3 with a good game for Black; Bb5 is the usual move."
+  },
+  "rnbq1rk1/ppp1ppbp/6p1/3n4/3PP3/5NP1/PP3PBP/RNBQK2R b KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "339960a3b8935896",
+    "notes": "Plans were close; the pin with ...Bg4 and the main ...Nb6 are now explained."
+  },
+  "rnbqkb1r/pp1p1pp1/4pn1p/2p3B1/3P4/2P2N2/PP2PPPP/RN1QKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "54d3c8c634c25b49",
+    "notes": "Plans claimed pawn weaknesses and a g-file for Black after Bxf6, but the queen recaptures and the pawns stay intact."
   }
 }

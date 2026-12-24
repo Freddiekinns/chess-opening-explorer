@@ -23143,7 +23143,7 @@
     "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 c5 6.O-O Be7 7.Nc3 O-O",
     "scid": "E14x",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian Defense leads to a highly strategic and flexible middlegame. Both sides adopt a solid, classical development scheme, leading to a game rich in positional nuance rather than immediate tactical fireworks. The central tension created by the c5 and d4 pawns is the core theme, and the game's character is often decided by when and how this tension is resolved. This opening is perfect for patient, strategic players who enjoy maneuvering their pieces to create subtle advantages and understand the long-term implications of pawn structures.",
+      "description": "Both sides have castled and developed without any fireworks, and the pawns on c5 and d4 are the only point of contact. That tension is what the game is about. White can push to d5, which looks impossible at first because Black has several defenders, but there are tactics against h7 that make it work. White can also develop quietly with b3. Black will often answer with a pawn on d5, and then someone ends up with loose pawns in the centre and active pieces to go with them. It's a normal, healthy game for both.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -23185,10 +23185,10 @@
         "Fianchetto Bishop Power"
       ],
       "common_plans": [
-        "White: Push d5 to gain space and cramp Black, often leading to Benoni-type structures.",
-        "Black: Exchange on d4 (...cxd4 exd4) to open the position for the Bb7 and create play against White's center.",
-        "White: Play b3 and Bb2 to bolster the center and prepare for queenside expansion.",
-        "Black: Maintain central tension, complete development, and prepare a minority attack on the queenside with ...a6 and ...b5."
+        "White: Push d5 to gain space, using the d3-bishop's attack on h7 if Black takes the pawn.",
+        "Black: Trade on d4 and play ...d5, aiming to leave White with an isolated pawn on d4 or a pair of hanging pawns on c4 and d4.",
+        "White: Develop with b3, Bb2 and Qe2, then bring the rooks to the c- and d-files before opening the centre.",
+        "Black: Play ...d5 straight away to stop White's d5 push and claim an equal share of the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:56:14.546Z"
@@ -32866,7 +32866,7 @@
     "name": "Queen's Indian: Old Main Line, 9.Qxc3 f5",
     "scid": "E19f",
     "analysis_json": {
-      "description": "The Old Main Line with 9...f5 is a classic and ambitious response in the Queen's Indian, creating a rich, strategic battle. By playing ...f5, Black stakes a claim for the e4-square and prepares for kingside activity, adopting a structure reminiscent of the Stonewall Dutch. This opening is perfect for strategic players who enjoy complex middlegames where understanding pawn structures and long-term plans is paramount to success.",
+      "description": "One pair of knights has been traded, and Black grabs hold of the e4-square with a pawn on f5. It's a mixture of the Queen's Indian and the Dutch. Together with the bishop on b7, the pawn makes it hard for White to play e4, which would otherwise give White a lovely centre. Black's other bishop will go to f6 and press on d4. White has more space and can expand on the queenside or push the d-pawn to shut out the bishop on b7. The position is solid for Black and only a little better for White.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -32906,9 +32906,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black's Plan: Solidify control over the e4-square, often using it as an outpost, and prepare a kingside attack, sometimes involving ...g5-g4.",
-        "White's Plan: Challenge Black's central structure with a timely e3-e4 pawn break, or expand on the queenside with moves like b4-b5.",
-        "Both sides maneuver to control key squares and exploit the opponent's structural weaknesses, such as Black's e6-pawn or White's d4-pawn."
+        "Black: Play ...Bf6 to put the bishop on the long diagonal facing the queen on c3, then ...d6 and ...Nd7.",
+        "White: Play b4 to gain space on the queenside, or bring the f3-knight to e1 and d3 and prepare e2-e4 with f3.",
+        "White: Push d5 to block the b7-bishop's diagonal and make the e6-pawn a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:15:07.367Z"

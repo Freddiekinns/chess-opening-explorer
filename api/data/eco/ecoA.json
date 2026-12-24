@@ -13944,7 +13944,7 @@
       "ct": "Bird Opening, From Gambit"
     },
     "analysis_json": {
-      "description": "The Langheld Gambit is a hyper-aggressive and sharp variation of the From's Gambit where Black sacrifices a second pawn to accelerate development and seize a powerful initiative. By delaying the recapture on d6 with ...Nf6, Black aims to create immediate threats and exploit the weaknesses around White's king. This opening is perfect for daring, tactical players who enjoy unbalanced positions and are comfortable playing for an attack with a material deficit.",
+      "description": "The From's Gambit already gives up one pawn, and the Langheld offers another. Instead of taking back on d6 at once, Black develops a knight. White can take on c7 as well, but that helps Black's queen come out. Black is relying on fast development and on White's loosened kingside, where the f-pawn no longer covers the king. White has the extra material and should be fine with careful moves.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -13984,8 +13984,8 @@
         "Attacking the King"
       ],
       "common_plans": [
-        "Black aims to recapture on d6 with the bishop, castle quickly, and use open lines to launch a swift attack against White's underdeveloped position.",
-        "White's goal is to consolidate the two-pawn advantage, neutralize Black's initiative through careful defense and piece exchanges, and convert the material edge in the endgame."
+        "Black: Recapture with ...Bxd6, castle quickly, and use the diagonal towards h2 and the half-open e-file against White's king.",
+        "White: Develop with Nf3 and d4 before looking for more material, give back a pawn if it slows the attack, and castle early."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:35:33.658Z"
@@ -41917,7 +41917,7 @@
     "name": "English: Anglo-Gruenfeld, Andersson-Boeoek Variation",
     "scid": "A16",
     "analysis_json": {
-      "description": "The Andersson-Boeoek Variation is a sharp and ambitious way for White to meet the Anglo-Gruenfeld setup. By playing the early 5. e4, White immediately challenges Black's central knight and seizes a space advantage, leading to dynamic and often double-edged positions. The game revolves around White's attempt to consolidate a strong center versus Black's counter-pressure, particularly from the fianchettoed bishop on g7, making it ideal for players who enjoy strategic complexity and fighting for the initiative.",
+      "description": "White takes the centre straight away with 5.e4 and asks the knight on d5 to declare itself. If Black trades on c3 and White recaptures with the b-pawn, the game heads for the main lines of the Grünfeld. White also has an independent option: recapturing with the d-pawn, which allows an early queen trade and gives White a small lead in development. That second path is the main reason to choose this move order.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -41959,8 +41959,8 @@
         "Prophylaxis against counterplay"
       ],
       "common_plans": [
-        "White: Consolidate the center with d4, use the space advantage to develop an attack, and neutralize Black's active bishop on g7.",
-        "Black: Undermine White's center with a ...c5 pawn break, use the g7 bishop to create threats against White's center and queenside, and exploit any weaknesses created by White's pawn advances."
+        "White: If Black trades knights on c3, recapture with the b-pawn and build a broad centre with d4, or take with the d-pawn for a queenless game with quick development.",
+        "Black: Trade with ...Nxc3 and develop with ...Bg7, then attack White's centre with ...c5. If White recaptures with the d-pawn, trade queens and complete development carefully."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:18:07.293Z"
@@ -98423,7 +98423,7 @@
     "name": "Torre Attack: 3...c5 4.c3 Qb6",
     "scid": "A46t",
     "analysis_json": {
-      "description": "This line represents one of Black's most direct and ambitious responses to the Torre Attack. By playing ...c5 and ...Qb6, Black immediately challenges White's central control and creates concrete problems on the queenside, forcing White to address the threat to the b2 pawn. The resulting positions are strategically rich, often revolving around White's attempt to consolidate the center versus Black's active counterplay and pressure. This opening is well-suited for players who enjoy fighting for the initiative and creating imbalances against system-based setups.",
+      "description": "White supports the centre with c3, as in many Torre games, but that also takes the best square away from the queen's knight. Black goes straight for the pawn on b2, which lost its defender when the bishop went to g5. White usually protects it with the queen, and an offer to trade queens on b3 is a common way to do so. Black has comfortable development and has avoided the slow attack the Torre is known for.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98464,8 +98464,8 @@
         "Prophylaxis against threats (e.g., to b2)"
       ],
       "common_plans": [
-        "White: Defend the b2 pawn (via Qb3, Qc2, or b3), complete development with e3 and Nbd2, and aim to use the central space, potentially preparing an e4-break.",
-        "Black: Maintain pressure on the queenside, develop pieces to support the center (e.g., ...Nc6, ...Be7), and resolve the central tension favorably with ...cxd4 or expand with ...b5."
+        "White: Defend b2 with Qb3 or Qc2, develop with e3 and Nbd2, and prepare e4 when the centre is ready for it.",
+        "Black: Develop with ...Nc6 and ...Be7, take a share of the centre with ...d5, and choose the right moment for ...cxd4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:04:50.226Z"
@@ -160186,7 +160186,7 @@
     "name": "English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with Bc5",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "This dynamic line of the English Four Knights leads to an open and strategically complex middlegame. Black immediately challenges the center with ...d5 and develops the light-squared bishop to the active c5 square, creating immediate pressure. The resulting positions are rich in tactical possibilities, revolving around White's long-term pressure from the fianchettoed bishop versus Black's active piece play and central influence. This opening is ideal for players who enjoy a blend of strategic planning and sharp, tactical calculation.",
+      "description": "This is like an Open Sicilian with colours reversed, with White a move ahead. Black has a knight on d5 and the bishop on c5, an active square that also looks towards White's king. White's bishop on g2 is hidden behind the knight on f3 for now, but whenever that knight moves it attacks d5. The pawn on e5 also needs watching. Black has easy development, and White tries to make the extra move and the long diagonal count.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -160226,10 +160226,10 @@
         "Black's active piece play"
       ],
       "common_plans": [
-        "White: Castle, then prepare the d2-d4 pawn break to open the position for the fianchettoed bishop and challenge Black's central knight.",
-        "Black: Solidify the center with ...Be6, castle, and use the active Bc5 and Nd5 to create threats and restrict White's plans.",
-        "White: Trade on d5 (Nxd5) followed by d4 to simplify the center and exploit the power of the Bg2 on the open long diagonal.",
-        "Black: Maintain central tension and look for opportunities to attack the f2-pawn, often forcing White to play cautiously."
+        "White: Castle, then watch for Nxe5. If Black recaptures with the c6-knight, d4 attacks that knight and the c5-bishop together.",
+        "Black: Castle and support the d5-knight with ...Be6, or drop it back to b6 so that the g2-bishop has less to attack.",
+        "White: Trade knights with Nxd5 and, once Black's queen has recaptured, play d3. Any move by the f3-knight then attacks the queen along the long diagonal.",
+        "Black: Protect the e5-pawn with ...Re8 after castling, and keep the c5-bishop on its diagonal towards f2 to make the d-pawn's advance harder for White."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:02:57.264Z"

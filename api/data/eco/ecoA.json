@@ -81418,7 +81418,7 @@
       "ct": "English Rat, Pounds Gambit"
     },
     "analysis_json": {
-      "description": "The Pounds Gambit is a sharp and provocative line within the Rat Defense where Black sacrifices a central pawn for rapid development and immediate pressure. By playing 3...Be6, Black challenges White's c4-pawn and aims to seize the initiative, leading to an imbalanced and tactical struggle. This opening is perfect for aggressive, creative players who enjoy surprise weapons and are comfortable playing with dynamic compensation for material.",
+      "description": "The Pounds Gambit offers a pawn for quick development. Black ignores the pawn on e5 and brings the bishop to e6, where it attacks the pawn on c4. White can answer calmly. Taking on d6 wins a pawn, and when Black's bishop recaptures, Black does have two bishops out and easy castling on the queenside. That gives some real chances, but not full value for the pawn. White should develop, guard c4 and castle before trying to do anything more.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -81459,8 +81459,8 @@
         "Imbalanced Position"
       ],
       "common_plans": [
-        "For Black: Rapidly develop pieces (...Nf6, ...Nc6) to attack the c4 and e5 pawns, use open files for a kingside attack, and maintain the initiative.",
-        "For White: Choose between holding the pawn (e.g., with b3 or f4) or returning it for a stable advantage, complete development, and neutralize Black's threats before exploiting the material or positional pluses."
+        "Black: If White takes on d6, recapture with the f8-bishop, then play ...Nc6 and ...Qe7 and castle queenside to use the lead in development.",
+        "White: Take with exd6, then develop with Nc3 and Nf3 and protect the c4-pawn with e3 or e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T16:51:16.091Z"
@@ -108589,7 +108589,7 @@
       "chronos": "Old Indian: Dus-Khotimirsky variation"
     },
     "analysis_json": {
-      "description": "The Duz-Khotimirsky Variation of the Old Indian Defense is a highly solid and strategic system for Black. By challenging the center with ...e5 and reinforcing it with ...d6 and ...Nbd7, Black creates a resilient, if somewhat passive, structure. The game typically evolves into a slow, maneuvering battle where understanding pawn breaks and long-term plans is more crucial than sharp tactics. This opening is perfect for patient, positional players who enjoy grinding out advantages from a secure foundation.",
+      "description": "White chooses a restrained set-up against the Old Indian, with the pawn on e3 and the bishop on d3 instead of taking more space with e4. The centre stays flexible, and the pawn on d4 is well supported. Black has a solid position and hasn't settled the f8-bishop yet. It can go to e7 in classical style or to g7 after ...g6, which makes the game more like a King's Indian. White has a small space advantage, and there is little contact between the pieces so far.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -108631,10 +108631,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "For Black: Solidify the position with ...Be7, ...O-O, and ...c6, preparing for a queenside expansion with ...b5 to create counterplay.",
-        "For Black: Maneuver pieces to support a potential ...f5 pawn break, aiming to challenge White's central grip and open the f-file.",
-        "For White: Complete development with Nf3 and O-O, maintain a space advantage, and slowly build pressure on Black's setup.",
-        "For White: Initiate a queenside minority attack with moves like Rb1 and b4 to create weaknesses in Black's pawn structure, particularly the c6-pawn."
+        "Black: Choose a home for the f8-bishop. ...g6 and ...Bg7 supports the e5-pawn, while ...Be7 is quicker and leads to a compact position with ...c6.",
+        "Black: After ...g6 and ...O-O, move the f6-knight and play ...f5 to gain space on the kingside.",
+        "White: Play Nge2 and O-O, leaving the f-pawn free, and then use f3 to prepare e4.",
+        "White: If the centre closes with d5, gain queenside space with b4 and prepare the c5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:59:59.534Z"

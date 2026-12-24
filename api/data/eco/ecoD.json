@@ -66535,7 +66535,7 @@
     "name": "QGD: Exchange, 6.Qc2 Be7 7.Nf3 g6",
     "scid": "D36d",
     "analysis_json": {
-      "description": "A subtle and highly strategic variation of the Queen's Gambit Declined Exchange. Black's move 7...g6 is a flexible and modern approach, aiming to solve the problem of the 'bad' light-squared bishop by preparing ...Bf5 or a fianchetto. The game becomes a deep, positional struggle centered on White's minority attack on the queenside versus Black's central control and counterplay, making it ideal for patient, strategic players.",
+      "description": "Black's small move ...g6 has one clear purpose in this Exchange Queen's Gambit: to play the bishop to f5 without White's queen stopping it. That bishop is usually Black's problem piece in this structure, and trading it for White's light-squared bishop solves the problem. The cost is a few weakened dark squares near the king. White still has the usual plan of pushing the b-pawn to attack c6. The position is very close to equal and quite comfortable for Black.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -66576,10 +66576,10 @@
         "Queenside pressure vs. Central stability"
       ],
       "common_plans": [
-        "White's minority attack: White plays Rb1, b4, and b5 to create a weakness on c6 and open the b-file.",
-        "Black's central control: Black aims to prevent White's e4-push, often by playing ...Bf5 to trade the light-squared bishop and control the center.",
-        "Black's queenside defense: Black prepares to meet the minority attack with moves like ...a6, ...Rb8, and sometimes ...b5.",
-        "White's central break: If the minority attack is stalled, White may regroup to prepare a central push with e3-e4."
+        "White: Launch the minority attack with Rb1, b4 and b5 to create a weakness on c6 and open the b-file.",
+        "Black: Play ...Bf5 to trade the light-squared bishops and tighten the hold on the e4-square.",
+        "Black's queenside defence: Black prepares to meet the minority attack with moves like ...a6, ...Rb8, and sometimes ...b5.",
+        "White: If the queenside play stalls, castle, put a rook on e1 and prepare e3-e4 to open the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:25:34.745Z"
@@ -86788,7 +86788,7 @@
     "name": "Semi-Slav: Meran, Wade, 9.e4",
     "scid": "D47q",
     "analysis_json": {
-      "description": "The Wade Variation with 9.e4 is a highly aggressive and ambitious approach against the Meran Semi-Slav, directly challenging Black's queenside expansion with a central pawn thrust. This leads to exceptionally sharp, double-edged positions where White fights for a space advantage and a central attack, while Black relies on counter-pressure against the d4-pawn and along the long diagonal. It is a line for well-prepared, tactical players who thrive in complex and dynamic struggles where the initiative is paramount.",
+      "description": "White claims the centre with e4 in this Meran, and Black has to react before it rolls forward. The bishop on b7 is well placed but shut in behind the pawn on c6, so Black wants to play ...c5. Pushing the b-pawn first chases the knight from c3 and makes that possible. White usually answers by driving a pawn to e5. The play becomes concrete very quickly, with both kings still in the centre, and chances are close to even if Black knows the way.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -86829,10 +86829,10 @@
         "Pawn Break Timing"
       ],
       "common_plans": [
-        "White: Push e5 to cramp Black, support the center with pieces (Qe2, Rd1), and generate a kingside attack.",
-        "Black: Undermine White's center with ...b4 and an eventual ...c5 break, utilize the Bb7 on the long diagonal, and create queenside counterplay.",
-        "White: Control the c5-square to prevent Black's main pawn break and reroute the c3-knight to a better square.",
-        "Black: Complete development efficiently (...Be7, ...O-O) and prepare to meet White's central aggression with a timely counterattack."
+        "White: Push e5 to cramp Black, support the centre with pieces (Qe2, Rd1), and generate a kingside attack.",
+        "Black: Undermine White's centre with ...b4 and an eventual ...c5 break, use the Bb7 on the long diagonal, and create queenside counterplay.",
+        "White: When ...b4 comes, play Na4. The knight joins the d4-pawn in making Black's freeing ...c5 harder.",
+        "Black: If White pushes e5, put the f6-knight on d5, where no white pawn can chase it, and then break with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:10:39.437Z"
@@ -87446,7 +87446,7 @@
       "chronos": "QGD semi-Slav: Meran"
     },
     "analysis_json": {
-      "description": "The Meran Variation with 9...c5 is one of the most ambitious and theoretically challenging lines in the Semi-Slav Defense. Black immediately counter-attacks White's center, leading to a sharp, dynamic struggle where tactical precision and initiative are paramount. This opening is perfect for aggressive, well-prepared players who thrive in complex, double-edged positions and are not afraid of a theoretical duel.",
+      "description": "This is the classical main line of the Meran, and it has been played by world champions for a century. White has built a centre with pawns on d4 and e4, and Black hits it straight away with ...c5. White can't simply hold the tension for long. The two critical choices are to push past with d5 or to advance e5 and accept a tactical fight. Black gets active pieces and a useful queenside majority. The position is balanced but demands good preparation from both players.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -87491,9 +87491,9 @@
       ],
       "common_plans": [
         "White: Push d5 to cramp Black and create a passed pawn, often leading to a kingside attack.",
-        "Black: Undermine White's center, create queenside counterplay with the b-pawn, and challenge for the initiative.",
-        "White: Consolidate the center, complete development, and use the space advantage to launch an attack.",
-        "Black: Target the d4-pawn and use active piece play to compensate for any structural weaknesses."
+        "Black: If White pushes the d-pawn, answer with ...c4, which chases the d3-bishop and gives the d7-knight the c5-square.",
+        "White: Choose e5 for a sharper game. It attacks the f6-knight, and after ...cxd4 White can take on b5 with the c3-knight.",
+        "Black: Once White's d-pawn has advanced, consider ...e5 to keep the centre closed, then put the bishop on d6 as a firm blocker."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:14:02.816Z"
@@ -124776,7 +124776,7 @@
     "name": "Gruenfeld: 5.Bg5 Ne4 6.cxd5 Nxg5 7.Nxg5 e6 8.Nf3 exd5 9.e3 O-O",
     "scid": "D91q",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld leads to a more positional and strategic battle compared to the sharper main lines. The resulting symmetrical pawn structure resembles a Queen's Gambit Declined, but Black's fianchettoed bishop on g7 provides a dynamic imbalance. The game revolves around White's attempt to gain a queenside space advantage versus Black's central counterplay and pressure along the long diagonal, making it ideal for strategic players who enjoy long-term planning and understanding structural nuances.",
+      "description": "White chose the line with Bg5 to avoid the big Grünfeld battles, and the result is a position much like a Queen's Gambit Exchange. Black has won the bishop pair in return for a little time and has castled comfortably. The bishop on g7 is firmly blocked by the pawn on d4 for now, and Black would like to wake it up with ...c5. White plays on the queenside by pushing the b-pawn. If anything Black is slightly better, because the two bishops will like an open game.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -124818,8 +124818,8 @@
       ],
       "common_plans": [
         "White: Expand on the queenside with Rb1 and b4-b5 to create pressure and a potential passed pawn.",
-        "White: Control the open c-file and restrict Black's counterplay.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center and activate the fianchettoed bishop.",
+        "White: Develop with Bd3 and O-O, put a rook on c1, and keep the centre closed so that Black's two bishops have less scope.",
+        "Black: Prepare and execute the ...c5 pawn break to challenge White's centre and activate the fianchettoed bishop.",
         "Black: Use moves like ...a5 and ...b6 to control the queenside and prepare for White's expansion."
       ],
       "version": "1.0",

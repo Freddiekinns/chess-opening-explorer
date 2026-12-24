@@ -21736,7 +21736,7 @@
     "name": "Alekhine: Modern, Flohr, 6.O-O",
     "scid": "B05j",
     "analysis_json": {
-      "description": "The Flohr Variation is a solid and strategic approach against the Alekhine Defense, where White prioritizes safe development and central consolidation over immediate confrontation. Black aims to challenge White's space advantage by creating pressure on the center, often leading to a complex maneuvering game focused on pawn structure and piece activity. This opening is well-suited for patient, strategic players who enjoy accumulating small advantages and understanding the nuances of central control.",
+      "description": "The Flohr Variation is one of the more solid ways to play the Alekhine. Black supports the knight on d5 with ...c6 and uses the bishop on g4 to put pressure on White's knight on f3, which is one of the main guards of the centre. White has castled and has a space advantage thanks to the pawn on e5. Black's position is compact but a little passive. The usual plan is to trade the bishop for the knight and then swap pawns on e5. White gets the two bishops and slightly the better game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -21777,10 +21777,10 @@
         "Queenside vs. Kingside play"
       ],
       "common_plans": [
-        "White: Play c2-c4 to challenge the d5-knight, solidify the center, and use the space advantage to build an attack.",
-        "Black: Exchange the bishop for the knight on f3 (...Bxf3) to disrupt White's pawn structure, followed by challenging the center with moves like ...dxe5 and ...c5.",
-        "White: Complete development with moves like Nc3 and Bg5/f4, maintaining central tension and preparing to expand.",
-        "Black: Maintain the pin on f3 and develop with ...e6, ...Nbd7, and ...Be7, aiming to neutralize White's initiative and create counterplay."
+        "White: Chase the d5-knight with c4, then protect that pawn with Nbd2 and use the extra space to develop comfortably.",
+        "Black: Trade with ...Bxf3, then play ...dxe5 and ...e6 for a compact position with few weaknesses.",
+        "White: Play h3 to make the g4-bishop decide. If it takes on f3, White has two bishops and more space.",
+        "Black: Keep up the pressure on the f3-knight and develop with ...e6, ...Nd7 and ...Be7, aiming for a solid position that White's initiative can't break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:29:59.141Z"
@@ -121592,7 +121592,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...a6, 9.f4 Be7 10.Nf3",
     "scid": "B68",
     "analysis_json": {
-      "description": "The Richter-Rauzer with 10.Nf3 is a classic and theoretically dense battleground where both sides engage in a race to attack. White's setup with queenside castling and f4 signals a direct kingside assault, while Black's solid development prepares for a swift queenside counter-attack. This opening leads to exceptionally sharp, double-edged positions demanding precise calculation and deep theoretical knowledge, making it ideal for aggressive, well-prepared players who thrive in tactical chaos.",
+      "description": "White steps back with the knight to f3 in this Richter-Rauzer to save it from being traded and to prepare e5. The rook on d1 and queen on d2 are already lined up against the pawn on d6, so that push is a real threat. Black hasn't castled and often leaves the king in the centre, starting queenside play with ...b5 instead. Both sides have clear targets, and an exchange on f6 can change the whole structure. White has slightly the easier game.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -121635,10 +121635,10 @@
         "Control of the d-file"
       ],
       "common_plans": [
-        "White aims to launch a pawn storm on the kingside with g4-g5 to open lines against the Black king, often sacrificing material to accelerate the attack.",
-        "Black seeks to create a powerful queenside counter-attack with ...b5-b4, undermining White's king position and distracting from the kingside threats.",
-        "A key plan for Black involves exchanging the dark-squared bishop for the knight on f3 (after it moves from f6) to weaken White's defensive structure.",
-        "Both sides fight for control of the central files, particularly the d-file, which can be used as an avenue for attack."
+        "White: Aim for e5. The d1-rook and d2-queen press the d6-pawn, so opening the centre is dangerous for the king on e8.",
+        "Black: Start queenside play with ...b5-b4, chasing the c3-knight away from the defence of White's king.",
+        "Black: If White takes the f6-knight, recapture with the g-pawn. It keeps the e7-bishop guarding d6 and covers e5.",
+        "White: Trade on f6 at a moment when Black must take with the g-pawn, then push f5 to attack the e6-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:27:39.180Z"

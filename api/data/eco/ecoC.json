@@ -28059,7 +28059,7 @@
     "name": "French: Winawer, Swiss, 6.b4 cxd4 7.Nb5",
     "scid": "C17q",
     "analysis_json": {
-      "description": "The Swiss Gambit (6.b4) is a sharp and aggressive attempt to punish Black's 5...Ba5 in the Winawer French. White sacrifices a pawn to seize the initiative, create queenside space, and target Black's weak squares, leading to highly tactical and unbalanced positions. This opening is perfect for audacious players who enjoy complex, concrete battles and are willing to take risks for a powerful attack.",
+      "description": "White has thrown the b-pawn forward to gain space, and Black has taken the pawn on d4 in reply. The knight on b5 now eyes the d6- and c7-squares, and the bishop on a5 is attacked by the b-pawn. Black usually drops the bishop back to c7, where it guards d6 and puts pressure on e5. White is a pawn down for the moment but has more space and quick play against a cramped kingside. Both sides need to know what they're doing.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -28104,10 +28104,10 @@
         "Piece Activity vs. Pawn Structure"
       ],
       "common_plans": [
-        "White: Use the Nb5 to pressure d6 and c7, often followed by Qg4 to attack g7. Develop quickly and open lines against the Black king.",
-        "Black: Defend against immediate threats (e.g., with ...Bc7), consolidate the extra pawn, and neutralize White's initiative.",
-        "White: Recapture on d4 with the Queen (Qxd4) to centralize it and maintain pressure.",
-        "Black: Counterattack in the center or against White's king once the initial storm has been weathered."
+        "Black: Retreat with ...Bc7, guarding the d6-square and attacking the e5-pawn.",
+        "White: Support the centre with f4 or Nf3, or trade the b5-knight for Black's bishop when it goes to c7.",
+        "White: Once f4 has protected the e5-pawn, play Qg4 against the g7-pawn, which is hard to defend with Black's dark-squared bishop on the queenside.",
+        "Black: Develop with ...Nc6 and ...Nge7, holding on to the d4-pawn for as long as possible."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:22:42.454Z"
@@ -125149,7 +125149,7 @@
       "icsbot": "Central Countergambit, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Central Countergambit is a sharp and ambitious response to the Ruy Lopez, where Black immediately challenges White's central control with the move 5...d5. This often leads to a pawn sacrifice, creating dynamic, open positions where Black seeks to seize the initiative through rapid development and active piece play. It's an excellent choice for aggressive, tactical players who are comfortable with complex, unbalanced situations and enjoy fighting for a win from the early stages.",
+      "description": "Black opens the centre at once instead of defending the e-pawn quietly. It's an unusual idea in the Ruy Lopez, because the bishop on a4 still pins the knight on c6 to the king. That means the knight isn't really protecting the pawn on e5. White has castled already and can open lines while Black's king is in the middle. Black hopes that quick development will make up for a lost pawn, but objectively White stands better.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -125191,10 +125191,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "For Black: Develop pieces rapidly to target White's e4-pawn and king position, using open files to maintain the initiative, even at the cost of a pawn.",
-        "For White: Accept the gambit and consolidate the extra pawn while neutralizing Black's initiative, or decline the gambit to exploit Black's slightly exposed position in a more positional manner.",
-        "For Black: After an exchange on d5, use the active knight and open lines to create constant problems for White, preventing them from consolidating.",
-        "For White: Complete development, secure the king, and aim to trade pieces to simplify into a favorable endgame where an extra pawn or better structure is decisive."
+        "White: Trade with exd5, then take on e5, since the pinned c6-knight can't recapture.",
+        "Black: If White trades on d5, recapture with the knight. If White then takes the e5-pawn, bring that knight back to e7 to protect the other knight before developing further.",
+        "White: Use Re1 and d4 to open the e-file against Black's uncastled king.",
+        "Black: Break the pin with ...b5, so that the c6-knight can take part again."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T07:50:20.342Z"
@@ -173430,7 +173430,7 @@
     "moves": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d5 9. d4",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The 9.d4 variation is a principled and strategic method for White to decline the main Marshall Gambit. Instead of entering the wild tactical lines, White immediately challenges Black's central break, leading to a tense, complex game where positional understanding and control of the center are paramount. This opening is ideal for strategic players who prefer to outmaneuver their opponents in complex structures rather than engage in a tactical slugfest.",
+      "description": "Black has offered the Marshall Gambit, and White declines it by pushing the d-pawn. The result is an unusual sight: four pawns facing each other in the centre, with captures possible in every direction. If Black takes on d4, White can push the e-pawn and gain space, but Black's knight gets a fine square on e4. Black generally has no trouble reaching a good game here. That's why most White players either accept the gambit or avoid it a move earlier.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -173471,10 +173471,10 @@
         "Initiative vs. Solid Structure"
       ],
       "common_plans": [
-        "White: Solidify central control with the c3-d4-e4 pawn formation, restrict Black's pieces, and resolve the central tension on favorable terms.",
-        "Black: Justify the d5-break by creating active piece play, challenging White's center, and using the semi-open files for counter-pressure.",
-        "White: Complete development, often with Nbd2-f1-g3, and use the central space advantage to launch an attack or squeeze Black.",
-        "Black: Complete development quickly, often trading in the center with ...dxe4 or ...exd4 to open lines and equalize."
+        "Black: Trade with ...exd4 and answer e5 with ...Ne4, putting the knight on a strong central square.",
+        "White: After ...exd4, push e5 to gain space, then recapture on d4 with the c-pawn.",
+        "White: Challenge a knight on e4 with Nbd2 or Nc3, once c3 is free.",
+        "Black: Develop with ...Bg4 to pin the f3-knight and increase the pressure on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:49:35.508Z"

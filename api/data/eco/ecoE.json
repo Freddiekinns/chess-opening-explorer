@@ -65210,7 +65210,7 @@
       "icsbot": "Panno Variation "
     },
     "analysis_json": {
-      "description": "The Panno variation of the King's Indian Fianchetto is a sophisticated and strategically complex system. Black forgoes immediate kingside aggression in favor of queenside counterplay, centered around the ...a6 and ...Rb8 plan to prepare the ...b5 pawn break. This opening leads to a tense maneuvering game where understanding pawn structures and long-term plans is paramount, suiting patient, strategic players who excel in subtle positional battles.",
+      "description": "In the Panno, Black plays on the queenside from an early stage. The rook on b8 and the a-pawn both support a push of the b-pawn, which would attack White's pawn on c4. White has more space in the centre and has used a move to keep Black's bishop out of g4. Usually White lets the b-pawn come and pushes in the centre instead. That leads to lively play where both sides are attacking something.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -65250,10 +65250,10 @@
         "Restraint"
       ],
       "common_plans": [
-        "Black: Achieve the ...b5 pawn break to open queenside lines and challenge the c4-pawn.",
-        "White: Restrain Black's queenside expansion (e.g., with a4) and prepare the central e2-e4 push.",
-        "Black: Reposition pieces to control the e4-square and prepare a potential ...e5 break.",
-        "White: Exploit the space advantage and target the d6-pawn if Black is passive."
+        "Black: Push ...b5 to attack the c4-pawn and open lines for the b8-rook.",
+        "White: Build the centre with e4, and meet ...b5 with e5 to drive the f6-knight away.",
+        "White: Play Be3 to give the d4-pawn extra support against the c6-knight and the g7-bishop.",
+        "Black: Play ...Na5 to add to the attack on c4, or ...Bd7 to finish development first."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:13:40.695Z"
@@ -65686,7 +65686,7 @@
     "name": "King's Indian: Fianchetto, Yugoslav, Early Exchange",
     "scid": "E64b",
     "analysis_json": {
-      "description": "By capturing on c5, White immediately clarifies the central tension, steering the game away from the typical sharp King's Indian attacks. The resulting positions are open and strategic, revolving around the fight for the d-file and the critical d4-square. This opening is ideal for positional players who enjoy accumulating small advantages and neutralizing the opponent's counterplay in a clear, logical manner.",
+      "description": "White trades on c5 and steers clear of the closed centres that King's Indian players enjoy. After Black takes back with the d-pawn, the pawn structure is symmetrical and the d-file is open. Queens may come off early. White has the move and hopes to use it on the open file or against the pawn on c5. Black has no weaknesses to speak of and should be able to equalise. It's a practical choice for White players who want a quiet game.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -65724,8 +65724,10 @@
         "Neutralizing Black's counterplay"
       ],
       "common_plans": [
-        "White: Control the d4-square with pieces (Be3, Qd2, Rd1), build pressure on the c5-pawn, and prevent Black's queenside counterplay.",
-        "Black: Challenge for the d-file and d4-square with ...Be6, ...Nc6, and ...Qa5, prepare the ...b5 pawn break, and seek simplification into an equal endgame."
+        "White: Attack the c5-pawn with Be3, or play Bf4 to control the b8-h2 diagonal.",
+        "Black: Recapture with ...dxc5, then develop with ...Nc6 and ...Be6 to put pressure on the c4-pawn.",
+        "White: Place a rook on d1 and play Ne5 or Ng5 to open the g2-bishop's diagonal.",
+        "Black: Use ...Qa5 to press on the c3-knight, and put a rook on d8 to contest the open file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:16:07.713Z"
@@ -68361,7 +68363,7 @@
     "name": "King's Indian: Fianchetto, Classical, 8.e4 exd4 9.Nxd4 Nc5",
     "scid": "E68d",
     "analysis_json": {
-      "description": "This variation of the King's Indian Fianchetto leads to a highly strategic and complex middlegame. By exchanging on d4 early, Black releases the central tension to challenge White's control, particularly targeting the e4-pawn with the active ...Nc5. The game becomes a sophisticated maneuvering battle, suiting patient, strategic players who excel at long-term planning and understanding subtle positional nuances, rather than those seeking immediate tactical fireworks.",
+      "description": "Black has opened the centre and brought a knight to c5, where it attacks the pawn on e4. White holds a space advantage and a strong knight on d4. The e4-pawn is well guarded for now, but it ties some of White's pieces to its defence. White would like to chase the knight on c5 with the b-pawn, and Black's a-pawn is there to stop that. It's a typical King's Indian trade-off, less space in return for active pieces.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68402,8 +68404,8 @@
         "The battle of the fianchettoed bishops"
       ],
       "common_plans": [
-        "White: Solidify the center with h3 and Be3, control the d-file with Rd1, and expand on the queenside with a3-b4 to challenge the c5-knight.",
-        "Black: Increase pressure on the center with ...Re8, challenge on the queenside with ...a5-a4, and maneuver the c5-knight to create threats or improve its position."
+        "White: Solidify the centre with h3 and Be3, control the d-file with Rd1, and expand on the queenside with a3-b4 to challenge the c5-knight.",
+        "Black: Put pressure on the e4-pawn with ...Re8, and secure the c5-knight with ...a5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:31:02.102Z"
@@ -100568,7 +100570,7 @@
     "name": "King's Indian: Mar del Plata, Bayonet Attack, 9...a5 10.Ba3 axb4",
     "scid": "E97k",
     "analysis_json": {
-      "description": "The Bayonet Attack is one of the sharpest and most theoretically demanding lines against the King's Indian Defense. By playing 9.b4, White immediately challenges Black's queenside, aiming to create a passed pawn and attack before Black can launch the traditional kingside assault. This variation leads to an incredibly complex and double-edged struggle where both sides race to execute their plans, making it ideal for aggressive, tactical players who are deeply prepared and thrive in chaotic positions.",
+      "description": "In this line of the Bayonet Attack, Black hits back at the b-pawn before turning to the kingside. White has let the pawn be taken and will recapture with the bishop. That leaves the bishop on b4 looking at d6, right where White wants to break through with the c-pawn. Black gets a half-open a-file for the rook and a target in the pawn on a2. White is quicker on the queenside, and Black still has the usual kingside attack in reserve.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -100610,10 +100612,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to advance the c-pawn to c5, breaking open the queenside and creating pressure on Black's structure, often targeting the b7 pawn.",
-        "Black seeks to achieve the ...f5 pawn break, opening lines for a decisive attack against the white king, often rerouting the Ne7 to support the assault.",
-        "White uses the bishop on b4 to control key squares, pressure the d6 pawn, and restrict Black's pieces.",
-        "Black utilizes the newly opened a-file for the rook to generate queenside counterplay and challenge White's control."
+        "White: Recapture with Bxb4, then prepare c5 to open lines against the d6-pawn.",
+        "Black: Slow White down with ...b6, which guards the c5-square.",
+        "White: Advance the a-pawn, starting with a4, so that it stops being a target and helps to break up Black's queenside.",
+        "Black: Move the f6-knight and play ...f5 to start the kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:53:21.363Z"

@@ -6068,7 +6068,7 @@
       "icsbot": "Wind Gambit, Owen Defense "
     },
     "analysis_json": {
-      "description": "The Wind Gambit is a rare and provocative line within the Owen Defense, where Black immediately challenges White's solid center at the cost of a pawn. By playing 3...e5, Black aims to exploit the slight weaknesses created by White's 3.f3, often leading to sharp, tactical positions where initiative is more important than material. This opening is perfect for creative and aggressive players who enjoy surprising their opponents and navigating complex, unbalanced middlegames.",
+      "description": "The Wind Gambit is a surprise weapon. White's pawn on f3 holds e4 firmly, but it also opens a diagonal towards the king and takes the knight's best square. Black strikes with ...e5 to make use of that and offers a pawn: if White takes it, Black's queen can check on h4. The check is annoying rather than deadly, and Black doesn't get full value for the pawn against careful play. In a fast game it's easier for White to slip up.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -6111,9 +6111,9 @@
         "King-side Attack"
       ],
       "common_plans": [
-        "For Black: After 4.dxe5, play ...Qh4+ to disrupt White's coordination and attack the weakened kingside. Develop pieces rapidly to target the e5-pawn and maintain pressure.",
-        "For White: Accept the gambit with 4.dxe5 and try to consolidate the extra pawn while carefully defending against Black's threats. Use the central space advantage to develop and neutralize Black's initiative.",
-        "For White (alternative): Decline the gambit with 4.d5, closing the center to gain a space advantage and aiming for a more positional struggle where the b7 bishop is restricted."
+        "Black: After 4.dxe5, develop with ...Nc6 to attack the e5-pawn, and use ...Qh4+ to make White loosen the kingside pawns.",
+        "White: Take with 4.dxe5, develop with Nc3 and Nge2, and answer ...Qh4+ calmly with g3.",
+        "White: To avoid the complications, play 4.d5. It gains space and leaves the b7-bishop staring at a blocked diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:00:06.309Z"
@@ -31650,7 +31650,7 @@
     "name": "Pirc: Classical, 5.a4 c6",
     "scid": "B08f",
     "analysis_json": {
-      "description": "This variation of the Pirc Defense is a highly strategic and nuanced battle. White's 5.a4 is a prophylactic move designed to clamp down on Black's queenside expansion (specifically ...b5), leading to a game of maneuvering and long-term planning. Black's solid 5...c6 prepares to challenge the center with ...d5, creating a flexible and resilient setup. This opening is ideal for patient, strategic players who enjoy accumulating small advantages and understanding the subtleties of pawn structure.",
+      "description": "White's last a-pawn move looks modest, but it takes away one of Black's favourite ideas in the Pirc, gaining space with ...b5. Black replies with a small pawn move of their own, which covers the d5-square and lets the queen out to c7. White has the bigger centre and develops calmly behind it. Black castles, gets the pieces out and then strikes at the centre, usually with ...e5. White is slightly better, but Black's position is flexible and hard to rush.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -31691,10 +31691,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Use the a4-pawn to restrict Black, solidify the center with Be3/Qd2, and prepare for a timely e5 push.",
-        "Black: Prepare and execute the ...d5 pawn break to challenge White's center, often preceded by ...a6 and ...Nbd7.",
-        "White: Often castles queenside to support the center and prepare a kingside pawn storm.",
-        "Black: Create counterplay against White's center, reroute pieces to optimal squares, and exploit any overextension by White."
+        "White: Let the a4-pawn hold back ...b5, develop with Be2, O-O and h3, and keep the pawns on d4 and e4 well protected.",
+        "Black: Castle, prepare with ...Nbd7 and ...Qc7, and strike at the d4-pawn with ...e5.",
+        "White: Put the bishop on e3, use h3 to keep Black's pieces off g4, and look for a5 to take more space on the queenside.",
+        "Black: Stop White's a-pawn with ...a5, then bring the b8-knight to b4 by way of a6, a square the a-pawn can no longer guard."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:24:38.553Z"
@@ -75347,7 +75347,7 @@
       "icsbot": "Lutikov Gambit, Sicilian "
     },
     "analysis_json": {
-      "description": "The Lutikov Gambit is a sharp and aggressive attempt by White to seize the initiative in the otherwise positional Rossolimo Attack. By sacrificing the d-pawn, White aims to blast open the center, gain a space advantage, and develop a rapid attack against the uncastled Black king. This opening is perfect for dynamic, tactical players who thrive on creating complications and fighting for the initiative from the earliest moves.",
+      "description": "White speeds up the Rossolimo by pushing d4 before protecting the pawn on e4, so that is the pawn on offer. If Black's knight takes it, White can push on to d5 and hit the other knight on c6, with Black's king still in the middle. Black can also swap pawns on d4 first, or play ...a6 to ask the bishop what it's doing. With accurate play Black is fine, but White develops quickly and has the easier game to play.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -75388,9 +75388,9 @@
         "Attacking an Uncastled King"
       ],
       "common_plans": [
-        "White aims to use the open center and rapid development to create threats, often with moves like Re1 and Qb3, to justify the pawn sacrifice.",
-        "Black's main plan is to accept the gambit with cxd4, carefully consolidate the extra material, neutralize White's initiative, and eventually exploit the material advantage.",
-        "Black may also counter-punch in the center with a timely ...d5 push to challenge White's control and open lines for their own pieces."
+        "White: If Black takes with ...Nxe4, push d5 to chase the c6-knight. Drop the bishop back to d3 if a knight attacks it, then use Re1 to press down the half-open e-file.",
+        "Black: Accept with ...Nxe4 and, after d5, play ...Nd6 to hit the b5-bishop and step out of a rook's way on the e-file.",
+        "Black: For a calmer game, trade with ...cxd4. If White recaptures with cxd4, reply ...d5 to stop the centre from rolling forward."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:58:32.986Z"

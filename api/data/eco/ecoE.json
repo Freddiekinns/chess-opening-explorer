@@ -15199,7 +15199,7 @@
     "name": "Bogo-Indian: Nimzowitsch, 5.g3 Nc6 6.Nc3",
     "scid": "E11r",
     "analysis_json": {
-      "description": "This variation of the Bogo-Indian Defense leads to a sophisticated and strategically complex game. White adopts a solid fianchetto setup, aiming for long-term pressure on the long diagonal, while Black develops actively to challenge White's central control. The resulting positions are rich in positional ideas, revolving around the fight for the e4-square and the potential exchange of Black's light-squared bishop for the c3-knight. It is an ideal choice for patient, strategic players who enjoy maneuvering and accumulating small advantages.",
+      "description": "The Bogo-Indian is a sensible, low-theory defence to 1.d4. Black's bishop checked on b4, and the queen on e7 now protects it and supports a later push of the e-pawn. White is putting the other bishop on g2 to watch the long diagonal and the centre. Black often trades on c3, but White takes back with the bishop, so the pawns stay healthy and White keeps both bishops. Black gets quick development in return and usually sets up with pawns on d6 and e5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -15241,8 +15241,8 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White: Complete the kingside fianchetto, control the center with a potential e2-e4 push, and utilize the long diagonal.",
-        "Black: Challenge the center with ...d5, decide on the ...Bxc3 capture to create pawn weaknesses, and neutralize White's g2-bishop."
+        "White: Play Bg2 and castle. After ...Bxc3 Bxc3, keep the bishop pair and use d5 to gain space by attacking the c6-knight.",
+        "Black: Trade with ...Bxc3 and, after Bxc3, play ...Ne4 to go after the c3-bishop. Then ...d6 and ...e5 give Black a share of the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:11:59.355Z"
@@ -27772,7 +27772,7 @@
     "name": "Queen's Indian: Capablanca, Nimzowitsch, 7.O-O Bxd2 8.Qxd2",
     "scid": "E16i",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian Defense is a hallmark of strategic, positional chess. By exchanging the light-squared bishop early, Black creates an exceptionally solid and resilient structure, often aiming for a 'hedgehog' setup. The resulting middlegames are a slow burn, focusing on piece maneuvering, control of key squares (especially e4 for White and e5 for Black), and the long-term potential of White's bishop pair versus Black's compact, flexible position. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outmaneuvering their opponents in a complex, subtle struggle.",
+      "description": "This is a calm, sensible line of the Queen's Indian. Black has traded the dark-squared bishops, which eases a slightly cramped position and leaves a sound set of pawns. The bishops on b7 and g2 face each other along the long diagonal, with White's knight on f3 in between, and the two sides compete for the e4-square. White has a bit more space and will try to play e4 or d5 to make it count. Black castles, puts the pawns on dark squares with ...d6, and waits for a good moment to hit the centre.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -27811,10 +27811,10 @@
         "Central Pawn Breaks (...d5, ...c5)"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair and space advantage, often preparing an e4 push to open the center.",
-        "Black: Adopt a solid 'hedgehog' setup, control e5, and prepare a central counter-thrust with ...d5 or ...c5.",
+        "White: Play Nc3 and Qc2 to prepare e4, taking the centre and shutting the b7-bishop out.",
+        "Black: Once White develops the queen's knight, answer with ...Ne4 when possible, trading another pair of pieces and slowing White's play in the centre.",
         "White: Expand on the queenside with moves like a3 and b4 to gain space and restrict Black's pieces.",
-        "Black: Complete development with ...O-O, ...d6, and ...Nbd7, aiming for harmonious piece coordination before committing to a central break."
+        "Black: Castle, play ...d6 and ...Nbd7, then strike at the d4-pawn with ...c5 or ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:20:35.768Z"
@@ -104156,7 +104156,7 @@
     "eco": "E24",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Sämisch Variation against the Nimzo-Indian is a sharp and ambitious system where White immediately challenges the pinning bishop to seize a significant space advantage on the queenside. This often leads to a complex strategic battle where White's space is pitted against Black's solid structure and counter-attacking chances against White's extended center. This opening is well-suited for aggressive and strategic players who enjoy fighting for the initiative and navigating complex, unbalanced positions.",
+      "description": "White's 4.a3 asks the Nimzo-Indian bishop to declare itself, and the usual answer is to take the knight on c3. Here Black retreats instead, and that is a mistake. After White's b-pawn chases the bishop to b6, the c-pawn can step forward to c5 and the bishop is trapped, because its own pawns on a7 and c7 block the way out. Black gets a pawn or two at most in return. The position is close to winning for White, so it's worth knowing for both sides.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -104197,10 +104197,10 @@
         "Restricting Piece Activity"
       ],
       "common_plans": [
-        "White: Solidify the queenside and center, often with f3, to prepare the e2-e4 pawn advance and claim full central control.",
-        "Black: Undermine White's space advantage with the ...c5 pawn break, attacking the base of White's pawn chain at d4.",
-        "White: Use the space advantage to develop pieces harmoniously (e.g., Nge2, Be3, Qd2) and launch a central or kingside attack.",
-        "Black: Keep the b6 bishop as a key long-term asset, pressuring White's center and kingside, and prepare to challenge White's control of key squares."
+        "White: Play 6.c5 at once. The bishop on b6 has no safe square, so White wins a piece for a pawn or two.",
+        "Black: Look for the most awkward replies, such as ...a5, which attacks the b4-pawn while White is busy taking the bishop.",
+        "White: After 6.c5 a5 7.cxb6 axb4, play 8.bxc7 before anything else. When the queen takes back, Nb5 attacks it.",
+        "Black: Avoid the problem a move earlier with 4...Bxc3+, which gives White doubled c-pawns and saves the bishop from being chased."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:12:42.299Z"

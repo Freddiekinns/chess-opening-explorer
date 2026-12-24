@@ -5,7 +5,7 @@ import { testLevel } from './playThroughTest';
  * Practice on a short named line goes on past the name, with the moves the
  * learner's level plays most (`/api/openings/practice-line`). "King's Pawn Game"
  * is one move, and practice was over once it was played. Off, it needs
- * `?lab=longer`; switching it on is a one-line PR the owner merges.
+ * `?lab=longer` or a `*.vercel.app` preview; switching it on is a one-line PR the owner merges.
  */
 export const LONGER_LINES_ON = false;
 

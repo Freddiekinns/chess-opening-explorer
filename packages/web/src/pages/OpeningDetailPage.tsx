@@ -584,7 +584,9 @@ const OpeningDetailPage: React.FC = () => {
   // A short line plays on past its name; the next line then goes on from where it ended.
   const longer = useLongerLine(
     labPlayThrough &&
-      (LONGER_LINES_ON || new URLSearchParams(location.search).get('lab') === 'longer'),
+      (LONGER_LINES_ON ||
+        new URLSearchParams(location.search).get('lab') === 'longer' ||
+        window.location.hostname.endsWith('.vercel.app')),
     opening?.fen,
     getMovesList().length,
     myLevel,

@@ -50045,7 +50045,7 @@
     "name": "Nimzo-Indian: Reshevsky, 6.a3 Be7 7.cxd5",
     "scid": "E46",
     "analysis_json": {
-      "description": "The Reshevsky variation with 7.cxd5 is a highly strategic and solid approach to the Nimzo-Indian. By exchanging on d5, White clarifies the central tension early, leading to a symmetrical pawn structure and a game of subtle maneuvering rather than sharp tactical clashes. This opening is perfect for patient, positional players who excel at long-term planning, understanding pawn structures, and accumulating small advantages in a quiet, controlled setting.",
+      "description": "White's knight goes to e2 in the Reshevsky so that c3 is protected and the c-pawns can't be doubled. After a3 Black has dropped the bishop back to e7, and White has just traded pawns on d5. If Black takes back with the e-pawn, the game turns into a kind of Queen's Gambit Exchange, with White playing on the queenside and Black towards the king. Black can also recapture with the knight and aim for ...c5. Either way the position is balanced and fairly calm.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -50086,7 +50086,7 @@
         "Knight Maneuvers (e.g., Ne2-g3)"
       ],
       "common_plans": [
-        "White: Maneuver the knight from e2 to g3 to control f5 and prepare kingside influence. Prepare and execute a queenside minority attack with b2-b4. Control the open c-file.",
+        "White: Bring the e2-knight to g3 to keep an eye on f5 and e4. If Black recaptures with the e-pawn, the b-pawn can later go to b5 against Black's queenside.",
         "Black: Challenge White's central d4-pawn with the ...c5 pawn break. Develop the light-squared bishop to b7 or a6. Solidify control over the e4-square to restrict White's pieces."
       ],
       "version": "1.0",
@@ -79130,7 +79130,7 @@
     "name": "King's Indian: Four Pawns Attack, Exchange",
     "scid": "E76b",
     "analysis_json": {
-      "description": "The Exchange variation of the Four Pawns Attack transforms the game from a space-grabbing crush into a sharp, open battle. By exchanging on c5, White releases the central tension for immediate piece play, while Black gains active counterplay on the open d-file and the long diagonal. This opening is ideal for dynamic, tactical players who thrive in complex, unbalanced positions where initiative and precise calculation are paramount.",
+      "description": "White changes the character of the Four Pawns Attack by taking on c5. Usually the pawns charge forward, but here one of them is traded, and Black can win the pawn back with a queen move to a5 that also pins the knight on c3. When the queen lands on c5 it stares at g1, so White can't castle straight away. White still has a big share of the centre. Black has easy development and active pieces, and the chances are roughly equal.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -79173,10 +79173,10 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White: Solidify the e4-pawn, complete development (Nf3, Be3, Be2), and use the space advantage to organize an attack.",
-        "Black: Immediately pressure the center with ...Qa5, control the d-file, and use the active Bg7 to create threats against White's queenside and center.",
-        "White: Restrain Black's counterplay and seek to trade pieces to transition into a favorable endgame where the space advantage tells.",
-        "Black: Provoke weaknesses in White's extended pawn structure and maintain the initiative, even at the cost of material."
+        "White: Protect e4 with Bd3 and develop with Nf3, then play Qe2 and Be3 to challenge a black queen on c5.",
+        "Black: Play ...Qa5 to pin the c3-knight and threaten e4, then take back the c5-pawn with the queen.",
+        "White: Once castled, look to push f5 or e5. The centre pawns are the main thing White has to show for Black's activity.",
+        "Black: Add pressure on d4 with ...Nc6 and ...Bg4, and trade the f3-knight that guards the square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:33:57.364Z"

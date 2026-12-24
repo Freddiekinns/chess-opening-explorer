@@ -21494,7 +21494,7 @@
     "name": "Slav: 3.Nc3 Nf6 4.e3 a6 5.Bd3",
     "scid": "D10w",
     "analysis_json": {
-      "description": "This variation of the Slav Defense, often leading to the Chebanenko or Chameleon system, is a modern and highly flexible setup. White chooses a solid, classical development with e3 and Bd3, aiming for central stability and a slight space advantage. Black's key move, 4...a6, is a subtle, multi-purpose waiting move that prevents Nb5 and prepares queenside expansion with ...b5. The resulting game is deeply strategic, revolving around pawn structure, piece maneuvering, and long-term plans, making it ideal for patient players who enjoy outwitting their opponents in a complex positional battle.",
+      "description": "This is a flexible line of the Slav in which Black plays the small move ...a6 before deciding on anything else. It prepares ...b5, which gains space and asks what White will do with the pawn on c4. White has developed the bishop to d3, a natural square but one that gives Black a chance to gain time. If Black takes on c4 now, the bishop has to move again. White has slightly more space, and Black's position has no weaknesses.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -21535,10 +21535,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify the center, often with Nf3 and O-O, and decide whether to prevent Black's ...b5 plan with a4 or allow it and play against it.",
+        "White: Develop with Nf3 and O-O, and decide how to meet ...b5: hold it back with a4, or close the queenside with c5.",
         "Black: Execute the ...b5 pawn break to challenge White's c4-pawn, gain queenside space, and create active posts for the pieces.",
         "White: After castling, White may prepare a central break with e4 or build up an attack on the kingside if Black focuses too heavily on the queenside.",
-        "Black: Resolve the central tension with ...dxc4 at an opportune moment, often followed by developing the light-squared bishop to b7 or g4."
+        "Black: Take with ...dxc4 now that the bishop has moved. Recapturing costs the bishop a second move, and ...b5 then gains more time."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:25:11.535Z"
@@ -32535,7 +32535,7 @@
     "name": "Slav: Central, 7.f3 Bb4",
     "scid": "D17m",
     "analysis_json": {
-      "description": "This variation of the Slav Defense is one of the sharpest and most theoretically demanding battlegrounds in modern chess. White's ambitious 7.f3 prepares a massive pawn center with e2-e4, while Black's immediate 7...Bb4 pin challenges this plan directly, leading to a tense, double-edged struggle. The game becomes highly concrete and tactical, suiting players who are well-prepared, love complications, and excel at precise calculation.",
+      "description": "White wants everything in this line of the Slav: the pawn on c4 back, and a big centre with e4. Black's bishop has come to b4 to pin the knight on c3, which makes that pawn push much more complicated. If White plays e4 straight away, Black can take it with the bishop and give up a piece for pawns and an exposed white king. That line has been analysed deeply. White can also stay calmer and simply regain the pawn on c4, with a roughly balanced game.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -32576,10 +32576,10 @@
         "Exploiting Weakened King Position"
       ],
       "common_plans": [
-        "White: Achieve the e2-e4 pawn push, often after Nxc6. Use the central space to develop pieces and launch an attack, while carefully navigating the tactical threats from the pin.",
-        "Black: Maintain pressure on the c3-knight to disrupt White's central plans. Prepare to challenge the center with ...c5 or ...Nbd7, and exploit the weaknesses around White's king created by the f3-pawn move.",
-        "White: Break the pin with a move like Kf2 or by forcing a trade on c3 under favorable circumstances, then consolidate the central advantage.",
-        "Black: Often trades the b4-bishop for the c3-knight to damage White's pawn structure, aiming to create long-term weaknesses to play against."
+        "White: Push e4 to gain the centre only if you know what follows when Black gives up the f5-bishop for it. The calmer way is Nxc4 first.",
+        "Black: If White rushes the e-pawn forward, take it with the f5-bishop and then with the knight, getting pawns and threats against White's king for the piece.",
+        "White: Break the pin with a move like Kf2 or by forcing a trade on c3 under favourable circumstances, then consolidate the central advantage.",
+        "Black: If White regains the c4-pawn first, castle and hit back with ...c5, while the b4-bishop keeps up the pin on the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:25:04.203Z"
@@ -73310,7 +73310,7 @@
     "name": "QGD: Semi-Tarrasch, 5.e3 Nc6 6.a3 a6 7.dxc5 Bxc5 8.b4 Ba7",
     "scid": "D40r",
     "analysis_json": {
-      "description": "This line of the Semi-Tarrasch leads to a highly strategic and nuanced middlegame. White seizes space on the queenside with the b4 advance, intending to develop the light-squared bishop to b2, while Black establishes a solid, flexible pawn structure and a powerful bishop on a7. The game revolves around White's attempt to use their space advantage versus Black's central counterplay and long-term structural soundness, making it ideal for patient, strategic players.",
+      "description": "White takes back a little time in this Semi-Tarrasch by trading on c5 and chasing the bishop with b4. The bishop has settled on a7, where it still looks through the centre towards White's king. White will put a bishop on b2 and has extra space on the queenside. Black's natural move is ...d4, which would open lines for the a7-bishop, so White has to watch for it. The game is close to equal, and both sides have simple development.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -73351,10 +73351,10 @@
         "Prophylactic Moves"
       ],
       "common_plans": [
-        "White: Complete development with Bb2, Be2, and 0-0, followed by exerting pressure with the c4-c5 pawn push to cramp Black's position and solidify the queenside space advantage.",
-        "Black: Develop harmoniously with ...0-0, ...b6, and ...Bb7 to challenge White's center. Prepare pawn breaks like ...d4 or target White's e3-pawn to generate counterplay.",
-        "White: Maneuver pieces to control key central squares (like e4) and prevent Black's freeing pawn breaks.",
-        "Black: Use the bishop on a7 to create long-term pressure against White's center and kingside, often in conjunction with play on the c-file."
+        "White: Develop with Bb2, Be2 and O-O. Then c5 is worth considering, since it blocks the a7-bishop, though it lets Black answer ...e5.",
+        "Black: Castle and prepare ...d4, which opens the a7-bishop's diagonal while White is still finishing development.",
+        "White: Be ready for ...d4. Once Bb2 and Be2 are played, take the pawn when it arrives, trade knights on d4 and castle, so that the centre opens when White's pieces are already developed.",
+        "Black: Bring the queen to e7 and a rook to d8, so that both ...d4 and ...e5 have support."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:01:28.249Z"

@@ -7934,7 +7934,7 @@
       "icsbot": "Gruenfeld Variation, Center Counter "
     },
     "analysis_json": {
-      "description": "The Scandinavian with 7. g4 is a sharp, aggressive, and double-edged variation where White immediately challenges Black's setup. By thrusting the g-pawn forward, White aims to seize a space advantage and launch a kingside attack at the cost of creating potential weaknesses around their own king. This opening leads to a complex tactical battle, ideal for audacious players who thrive on initiative and are comfortable navigating risky, unbalanced positions.",
+      "description": "White goes on the attack at once in this Scandinavian. The knight on e5 covers g6, and the pawn on g4 hits the bishop on f5, so Black has to decide quickly where that bishop belongs. Going back to g6 invites White's h-pawn forward with gain of time. Tucking it on e6 looks awkward because it blocks the e-pawn, but it's the most reliable choice. White gets space and quick play, and in return the kingside pawns are loose for the rest of the game.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -7975,10 +7975,10 @@
         "Space Advantage vs. Structural Weakness"
       ],
       "common_plans": [
-        "White: Continue the kingside expansion with h2-h4-h5 to open files for an attack, often fianchettoing the light-squared bishop to g2 to support the advance and control key diagonals.",
-        "Black: Retreat the bishop (to Be4 or Bg6), challenge White's central knight on e5, and create counterplay on the queenside with ...b5 or in the center with a timely ...e6 followed by ...c5.",
-        "White: Control the center, restrict Black's pieces, and use the space advantage to build up pressure before Black can consolidate and create counterplay.",
-        "Black: Weather the initial storm, exploit the weaknesses created by White's g4-pawn push (like the f4 square), and aim to transition into a favorable endgame where White's king position might be a long-term liability."
+        "White: If the bishop retreats to g6, push h4 to threaten h5 and gain time for a kingside attack.",
+        "Black: Choose ...Be6. The bishop is safe there, keeps an eye on c4 and g4, and leaves ...Nbd7 to challenge the e5-knight.",
+        "White: Play Bd2 and Qe2 and castle queenside, which breaks the a5-queen's pin on the c3-knight and brings a rook to d1.",
+        "Black: Trade the e5-knight with ...Nbd7 and castle queenside. The loose g4-pawn is then a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:08:55.068Z"
@@ -39504,7 +39504,7 @@
       "icsbot": "Massachussets Defense, Caro-Kann "
     },
     "analysis_json": {
-      "description": "The Massachusetts Defense is a rare and highly provocative gambit within the Caro-Kann framework. By playing 2...f5, Black immediately abandons the traditional solidity of the opening, aiming for a sharp, imbalanced game at the cost of significant positional concessions, most notably a permanently weakened kingside. This opening is suited for aggressive, risk-taking players who want to surprise their opponent and thrive in chaotic, tactical positions from the very beginning.",
+      "description": "The Massachusetts Defence tries to turn the solid Caro-Kann into a brawl by offering the f-pawn on move two. It's hard to recommend. White can simply take the pawn, and although Black can win it back with a queen check on a5, the queen then stands in the open and gets chased around. Moving the f-pawn has also exposed Black's king along the diagonal from h5 to e8. White is close to winning with sensible moves, so the opening depends entirely on surprise.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -39547,10 +39547,10 @@
         "Surprise Value"
       ],
       "common_plans": [
-        "For Black: Attempt to generate a quick kingside attack using the open f-file, often after recapturing on f5, and create tactical complications to distract from structural weaknesses.",
-        "For White: Accept the gambit with 3.exf5, develop rapidly to exploit the weakened Black kingside (especially the e8-h5 diagonal), and aim to consolidate the extra pawn for a winning endgame.",
-        "For Black: Challenge White's center with ...d5 and develop pieces to fight for control of key squares, hoping White misplays the unusual position.",
-        "For White: Ignore the gambit with a developing move like 3.Nc3, maintaining a solid central presence and leaving Black with a misplaced f-pawn."
+        "Black: After exf5, check with ...Qa5+ and then take the f5-pawn. Material is level, but Black has to catch up in development.",
+        "White: Take with exf5. When the queen comes round to f5, gain time on it with Bd3, then play Nf3 and castle quickly.",
+        "Black: Get the pieces out with ...Nf6 and ...d5 and castle as soon as possible, since the open e8-h5 diagonal is dangerous.",
+        "White: If you prefer to keep things simple, play Nc3 and let Black open the position while undeveloped."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:08:28.387Z"
@@ -149560,7 +149560,7 @@
     "name": "Sicilian: Najdorf, Poisoned Pawn, 10.f5",
     "scid": "B97q",
     "analysis_json": {
-      "description": "This variation represents one of the most critical and theoretically dense battlegrounds in chess, where Black's daring queen sortie is met by White's ferocious central and kingside assault. The resulting positions are exceptionally sharp and double-edged, demanding precise calculation and nerves of steel from both sides. It is the ultimate test for players who revel in complex, tactical melees and are willing to live on the razor's edge for the initiative.",
+      "description": "The Poisoned Pawn is one of the most heavily analysed lines in chess. Black's queen has taken the pawn on b2 and now sits deep in White's position on a3, a pawn up but far from home. White answers with f5, which attacks the pawn on e6 and tries to open the centre while Black's king is still on e8. White is well ahead in development. Black has an extra pawn and no obvious weakness, so exact defence usually holds the balance. Neither player can get far here on general principles alone.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -149604,10 +149604,10 @@
         "Exploiting a Misplaced Queen"
       ],
       "common_plans": [
-        "White: Use the f-file and central space to launch a decisive attack against the black king, often involving sacrifices on e6 or f6 to open lines.",
-        "Black: Survive the kingside storm by developing rapidly on the queenside (...Nc6, ...b5), challenging White's center, and using the queen on a3 to create counter-pressure.",
-        "White: Harass and trap the black queen, forcing it into passivity or winning it outright, thereby neutralizing Black's counterplay.",
-        "Black: Seek timely piece exchanges to relieve the pressure on the king and transition into a more manageable endgame where the extra pawn might tell."
+        "White: Open lines with fxe6 and push e5, even as a pawn sacrifice, to get at the king before Black can castle.",
+        "Black: Survive the kingside storm by developing rapidly on the queenside (...Nc6, ...b5), challenging White's centre, and using the queen on a3 to create counter-pressure.",
+        "White: Gain time on the a3-queen with Rb3 when it has few squares, and use those moves to bring in the f1-bishop.",
+        "Black: Trade knights with ...Nc6 and keep the queen active. Each exchange blunts the attack and makes the extra pawn count for more."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:50:24.711Z"

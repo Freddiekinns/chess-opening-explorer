@@ -61877,7 +61877,7 @@
     "name": "English: Symmetrical, Two Knights, 5.g3 a6",
     "scid": "A32",
     "analysis_json": {
-      "description": "This opening is a sophisticated and flexible system within the Symmetrical English, often transposing to a Hedgehog or Queen's Indian setup for Black. The game is highly strategic, revolving around subtle maneuvering, control of the d5 square, and long-term plans rather than immediate tactical clashes. It suits patient, strategic players who enjoy accumulating small advantages and understanding complex pawn structures.",
+      "description": "This English line often leads to a Hedgehog, where Black keeps a compact row of pawns and waits for the right moment to break out. Black's 5...a6 keeps White's knight out of b5 and may prepare ...b5. White has more space, and the bishop on g2 looks all the way down the long diagonal to b7, which makes it harder for Black to develop the queenside. On the other hand, with the bishop on g2 the pawn on c4 has no defender, and Black can try to use that.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -61919,8 +61919,8 @@
         "Fianchetto Pressure"
       ],
       "common_plans": [
-        "White aims to control the center, exert pressure with the g2 bishop, and restrain Black's queenside expansion, often preparing an f2-f4 push.",
-        "Black aims to complete development, prepare the ...b5 pawn break to gain queenside space, control the d5-square, and counterattack from a solid base."
+        "White: Castle, protect the c4-pawn with b3, and keep the g2-bishop's pressure on b7 to slow down Black's queenside.",
+        "Black: Play ...Qc7 to attack the c4-pawn, then challenge White's centre with ...d5, or settle for ...d6 and ...Be7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T13:24:15.239Z"
@@ -99861,7 +99861,7 @@
       "icsbot": "Marienbad Variation "
     },
     "analysis_json": {
-      "description": "The Marienbad System is a sharp and ambitious variation of the Queen's Indian Defense, characterized by Black's immediate challenge to the center with 4...c5. This setup creates a dynamic and strategically complex game where both sides fight for control of the central squares, often leading to asymmetrical pawn structures. It is well-suited for flexible, strategic players who enjoy creating early tension and are comfortable navigating positions that blend positional maneuvering with tactical possibilities.",
+      "description": "The Marienbad System takes its name from the spa town where a famous tournament was held in 1925. Black develops the bishop to b7 to face White's on g2, then strikes at d4 with ...c5 before White has played c4. The two bishops look straight at each other along the long diagonal, with only White's knight on f3 between them. That makes the next few moves less innocent than they appear. If White is careful, a calm game follows in which Black has traded a wing pawn for a centre pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -99902,9 +99902,9 @@
         "Asymmetrical Pawn Structures"
       ],
       "common_plans": [
-        "Black: Pressure the center by capturing on d4 or maintaining tension, activate the fianchettoed bishop on b7, and often prepare queenside expansion with ...a6 and ...b5.",
-        "White: Resolve the central tension via d5 (gaining space) or dxc5 (clarifying the structure), complete development, and use the g2-bishop's influence on the long diagonal.",
-        "Both sides: Fight for control of the key d4 and e5 squares, which can lead to structures like an Isolated Queen's Pawn (IQP) or hanging pawns."
+        "Black: Trade with ...cxd4 to swap a wing pawn for a centre pawn, then develop with ...e6 and ...Be7 and use the half-open c-file.",
+        "White: Castle before recapturing on d4 with the knight, because until then moving it off the diagonal leaves the g2-bishop open to capture.",
+        "White: Gain space with c4 and Nc3, and if Black trades on d4 first, recapture with the queen to keep the long diagonal closed."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:13:09.365Z"
@@ -114692,7 +114692,7 @@
       "ct": "Benko Gambit, Declined"
     },
     "analysis_json": {
-      "description": "The Hjørring Countergambit is a rare and highly aggressive way for White to decline the Benko Gambit. Instead of dealing with the b5-pawn, White immediately counter-strikes in the center with 4.e4, sacrificing a pawn to seize the initiative and create a sharp, tactical battle. This opening is ideal for creative and aggressive players who thrive in complex, unbalanced positions and enjoy sacrificing material for dynamic compensation and attacking chances.",
+      "description": "Most players decline the Benko by leaving the b-pawn alone or defending quietly. The Hjørring Countergambit does something much bolder: White ignores the attack on c4 and pushes e4, offering a pawn in the middle of the board. Black can simply take it with the knight. White then hopes to gain time by chasing that knight while bringing out the pieces. Objectively Black should be fine with a healthy extra pawn, but the surprise value is real, since Benko players usually expect to be the ones giving a pawn away.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -114735,10 +114735,10 @@
         "King Hunt"
       ],
       "common_plans": [
-        "White aims to justify the pawn sacrifice by developing rapidly (Bd3, Nf3, 0-0), opening the e-file, and launching a swift attack against Black's king.",
-        "Black's primary goal is to accept the pawn (4...Nxe4), consolidate the position, neutralize White's initiative through timely exchanges, and convert the material advantage in the long run.",
-        "The struggle often revolves around White's control of the center and open lines versus Black's extra pawn and attempts to complete development safely.",
-        "White may use the f-pawn (f3) to harass Black's pieces and support a central or kingside attack."
+        "White: Develop quickly with Nf3 and O-O, and put a rook on e1 to use the half-open e-file against Black's uncastled king.",
+        "Black: Accept with ...Nxe4, and when the knight is chased, drop it back to f6, where it attacks the d5-pawn.",
+        "Black: Play ...e6 to challenge the d5-pawn and open a path for the f8-bishop, then castle to keep the extra pawn safely.",
+        "White: After ...Nxe4, chase the knight with Bd3 to develop with gain of time, or with f3 to take control of e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:09:48.506Z"

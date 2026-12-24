@@ -50195,7 +50195,7 @@
     "name": "Caro-Kann: Steinitz, 5.Ng5 Ngf6 6.Bd3 e6 7.N1f3 Bd6 8.Qe2",
     "scid": "B17l",
     "analysis_json": {
-      "description": "This aggressive line against the Caro-Kann represents a direct attempt by White to launch a swift kingside attack. By placing the knight on g5 and developing the queen to e2, White immediately targets Black's potential weaknesses on f7 and h7, often preparing for sacrifices to open the king's position. This opening leads to sharp, tactical battles and is ideal for aggressive players who enjoy seizing the initiative and calculating complex variations.",
+      "description": "White's knight on g5 is there to provoke Black. Together with the queen on e2 it aims at e6, and a careless move can allow a sacrifice there. Black's usual answer is to push the h-pawn and make the knight decide, after which it goes back to e4 and knights are traded. That leaves White with a strong queen in the centre and a little more space. Black has the solid pawns the Caro-Kann is known for, and needs to bring out the bishop on c8 and push the c-pawn.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -50237,10 +50237,10 @@
         "Initiative"
       ],
       "common_plans": [
-        "White aims for a kingside attack, often involving castling queenside and a pawn storm, or a direct piece sacrifice like Bxh7+.",
-        "Black's primary plan is to neutralize White's immediate threats (e.g., with ...h6), complete development, and launch a counterattack in the center with ...c5.",
-        "White seeks to maintain pressure and control of the e5-square to support the attack.",
-        "Black tries to trade pieces to relieve the pressure and steer the game towards a more favorable endgame."
+        "Black: Play ...h6 to make the g5-knight move, and trade knights when it goes to e4.",
+        "White: Answer ...h6 with Ne4, recapture on e4 with the queen and keep the centre under control.",
+        "White: Develop with Bd2, castle queenside and push the g-pawn against Black's kingside.",
+        "Black: Free the position with ...Qc7, ...b6 and ...Bb7, then push ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:37:20.507Z"
@@ -57087,7 +57087,7 @@
       "icsbot": "Sozin Formation, Smith-Morra Accepted, Sicilian "
     },
     "analysis_json": {
-      "description": "This line represents a critical test of the Smith-Morra Gambit, where the game's character is defined by the clash between White's initiative and Black's extra pawn. White leverages a lead in development and the aggressive Sozin bishop on c4 to generate a powerful attack, making this ideal for players who thrive on pressure and tactical complications. Black adopts a resilient, hedgehog-like structure, aiming to absorb the pressure, neutralize White's threats, and methodically convert the material advantage in the long run.",
+      "description": "White has given up a pawn for quick development, and the result shows on the board. White has castled and every minor piece but one is out, and Black's king is still in the middle. The last pawn move attacks the bishop on c4, which will step back to b3 and keep its eye on e6. White wants to open the centre before Black can castle. If Black gets the kingside developed safely, the extra pawn starts to count.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -57130,10 +57130,10 @@
         "Attacking the King"
       ],
       "common_plans": [
-        "White: Push e5 to break open the center, place a rook on d1 to pressure the d-file, and create threats against the f7 and e6 squares.",
-        "Black: Complete development with ...Be7, ...Nf6, and ...O-O, then use the queenside pawn majority (...b4) to create counterplay.",
-        "White: Maneuver the c3 knight (e.g., to a4 or e4) to attack weaknesses or support the central advance.",
-        "Black: Trade pieces to relieve pressure and simplify into a favorable endgame where the extra pawn is decisive."
+        "White: Retreat with Bb3, put a rook on d1 and look for e5 to open the d-file.",
+        "Black: Complete development with ...Nf6, ...Be7 and ...O-O before White can break through.",
+        "White: Watch for the Nd5 sacrifice. If Black takes with the e-pawn, White recaptures with the pawn and the queen gives check along the e-file.",
+        "Black: Use ...Na5 to trade off the b3-bishop, or ...b4 to drive the c3-knight away from the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:13:40.076Z"

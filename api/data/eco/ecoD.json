@@ -1075,7 +1075,7 @@
       "icsbot": "Ritter Defense, BDG "
     },
     "analysis_json": {
-      "description": "The Ritter Defense is a solid and reliable way to meet the Blackmar-Diemer Gambit. Black fianchettoes the queen's bishop with ...b6 and ...Bb7, aiming to control the long diagonal, neutralize White's initiative, and consolidate the extra pawn. This leads to a less chaotic game than typical BDG lines, suiting players who prefer to counter-punch and convert a material advantage strategically rather than engage in a tactical brawl.",
+      "description": "Black takes the gambit pawn and heads for a quiet set-up with the bishop on b7. It's less popular than the main defences to the Blackmar-Diemer, because the b-pawn move does nothing to slow White's attack. White has quick development and a half-open f-file for the pawn. The usual attacking square is f7, which a bishop on c4 and a knight on e5 can hit together. If Black manages to castle safely, the extra pawn should tell in the end.",
       "style_tags": [
         "Gambit",
         "Counter-attacking",
@@ -1118,8 +1118,10 @@
         "Converting a Material Advantage"
       ],
       "common_plans": [
-        "White: Develop rapidly with Bc4 and O-O, build pressure on the f-file with a rook on f1, and seek a kingside attack, often targeting the f7 square.",
-        "Black: Complete the fianchetto with ...Bb7, play ...e6 to solidify the center, develop the kingside with ...Be7 and ...O-O, and aim to trade pieces to simplify into a winning endgame with the extra pawn."
+        "White: Attack f7 with Bc4 and Ne5, then castle so that the rook joins in on the f-file.",
+        "Black: Play ...e6 early to block the c4-bishop's diagonal, followed by ...Be7 and ...O-O.",
+        "White: Check with Bb5+ at a moment when ...c6 would block the diagonal of a bishop on b7.",
+        "Black: Challenge a knight on e5 with ...Nbd7 and trade pieces, since the extra pawn matters more in an endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:03:47.267Z"

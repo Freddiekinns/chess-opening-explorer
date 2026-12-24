@@ -104373,7 +104373,7 @@
     "name": "Two Knights: Fritz, 8.Nxf7",
     "scid": "C57j",
     "analysis_json": {
-      "description": "The Fritz Variation with 8.Nxf7 is a highly aggressive and speculative knight sacrifice that throws the game into immediate, chaotic complications. White aims to exploit the exposed Black king after 8...Kxf7, hoping their lead in development and attacking potential will outweigh the sacrificed piece. This opening is perfect for fearless, tactical players who thrive in complex, unbalanced positions and are comfortable calculating long, forcing variations.",
+      "description": "White's knight takes on f7 and looks lost, but there's a point behind it. When Black's king captures, White's c-pawn takes the knight on d4, so White gets the piece straight back. Black's king has been pulled out and can't castle. On the other hand, White has no pieces developed at all, and the open centre helps the side that gets its pieces out first. That is why the line is risky for White as well, and Black is fully in the game.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -104416,8 +104416,10 @@
         "Consolidation and Counterattack"
       ],
       "common_plans": [
-        "White: After 8...Kxf7, play cxd4 to open lines for the queen and rooks. Develop rapidly with moves like Qf3+ or Qh5+, Nc3, and use the open e and f-files to attack the vulnerable Black king.",
-        "Black: Survive the initial onslaught by finding a safe haven for the king. Develop pieces to defend critical squares and prepare a counterattack. Aim to trade pieces to simplify the position and convert the material advantage in the endgame."
+        "White: After ...Kxf7, win the piece back with cxd4, then give a check with Qf3+ that also attacks the d5-knight.",
+        "Black: Recapture on d4 with the e-pawn, and meet a queen check on f3 by bringing the knight back to f6.",
+        "White: Take on b5 with the bishop to develop and prepare to castle.",
+        "Black: Even if the a8-rook is under attack, go for quick play with ...Bc5 and a rook check on the e-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:08:13.850Z"
@@ -139479,7 +139481,7 @@
     "name": "Spanish: Marshall, 12.d3 Bd6 13.Re1 Qh4",
     "scid": "C89j",
     "analysis_json": {
-      "description": "This sharp line of the Marshall Attack is a fierce, tactical battle where Black sacrifices a pawn for a direct and lasting assault on the White king. Black's move 13...Qh4 immediately forces White into a defensive posture, often creating permanent weaknesses on the kingside. This opening is ideal for aggressive, calculating players who thrive on initiative and are comfortable navigating complex, double-edged positions.",
+      "description": "In the Marshall Attack Black gives up a central pawn for a direct attack on the king. The queen has just landed on h4, where it joins the bishop on d6 and threatens to take on h2. White has to weaken the kingside with the g-pawn to stop it. By choosing the modest d3, White keeps the e4-square available for the rook, which can swing across to chase the queen. White has the extra pawn and Black has the pressure. Many games end in a draw after very accurate play from both sides.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -139521,10 +139523,10 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "Black: Continue the kingside attack with moves like ...Bg4, ...f5, and rook lifts (...Rf6-h6) to create mating threats against the weakened White king.",
-        "White: Survive the initial onslaught (often with g3 and Kh1), challenge Black's active pieces, and aim to trade queens to transition into a favorable endgame with an extra pawn.",
-        "Black: Prevent White from consolidating by maintaining constant pressure, keeping pieces active, and targeting weaknesses like the g3-pawn and the h-file.",
-        "White: Complete development (e.g., Nd2-f1-g3), control the center with the c3/d3 pawn duo, and neutralize Black's bishop pair."
+        "White: Block the attack on h2 with g3, then use Re4 to challenge Black's queen when it goes to h3.",
+        "Black: Go to h3 with the queen if White blocks with the g-pawn. If White's rook then stays off the fourth rank, bring more pieces into the attack with ...Bg4 and ...Rae8.",
+        "White: Catch up in development with Nd2, which also supports a rook on e4.",
+        "Black: If White's rook heads for the h-file to chase the queen, drop it back from h3 to f5, keeping the queens on and the bishops active."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:09:17.383Z"
@@ -163827,7 +163829,7 @@
     "eco": "C63",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Schliemann Defense is a sharp and ambitious counter-gambit to the Ruy Lopez, immediately challenging White's central control. This particular line, where Black recaptures with the queen, leads to a dynamic and unbalanced middlegame. Black aims to leverage an active queen and the open f-file for counterplay, while White seeks to exploit Black's slightly compromised pawn structure and potential kingside weaknesses. This opening suits players who enjoy taking calculated risks and fighting for the initiative from the very beginning.",
+      "description": "Black meets the Ruy Lopez with an early push of the f-pawn, and here the first round of trades is over. Black's queen has come out to f6 and the half-open f-file is ready for a rook. The e5-pawn is the weak point. White can attack it with the queen, trade the bishop for the knight that guards it, and often win it. Black then relies on two bishops and quick development to make up for the pawn. White's position is a little safer, but the play is lively.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -163865,9 +163867,10 @@
         "Exploiting Structural Imbalances"
       ],
       "common_plans": [
-        "White: Play d2-d4 to control the center, develop pieces to pressure the e5-pawn, and exploit Black's weakened kingside, sometimes by castling queenside.",
-        "Black: Use the active queen and open f-file to generate counterplay, often preparing a ...d5 pawn break to challenge White's center.",
-        "Black: Frequently castles queenside to secure the king and engage in a mutual attacking race."
+        "White: Put pressure on the e5-pawn with Qe2, then trade on c6 to remove its defender.",
+        "Black: Develop quickly with ...Be7 and ...O-O, so that the queen and rook work together on the f-file.",
+        "Black: If White wins the e5-pawn after a trade on c6, use the two bishops and play ...Bf5 to gain activity.",
+        "White: Castle early and open the centre with d4 while Black's king is still on e8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:56:56.370Z"

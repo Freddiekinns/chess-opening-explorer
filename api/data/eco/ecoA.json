@@ -55113,7 +55113,7 @@
     "name": "English: Three Knights, 3...g6 4.d4 exd4",
     "scid": "A27",
     "analysis_json": {
-      "description": "This variation of the English leads to a dynamic and strategically rich middlegame. White immediately challenges the center with d4, aiming for a space advantage and active piece play. Black's fianchetto setup with ...g6 creates a flexible and solid structure, looking to control the long diagonal and challenge White's central dominance. The game often revolves around the critical d4-square, making it an excellent choice for players who enjoy complex, non-symmetrical positions where strategic understanding trumps rote memorization.",
+      "description": "White opens the centre early instead of keeping the English closed, and Black accepts the trade on d4. White can simply take back with the knight, which gives more space and easy development. There's also a trickier choice: leave the pawn for a moment and jump into d5 with the other knight. Black's plan is straightforward, with the bishop going to g7 to press on the dark squares and the king castling behind it. White holds a small space advantage, and Black has no real weaknesses.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -55153,8 +55153,10 @@
         "Exploiting the long diagonal"
       ],
       "common_plans": [
-        "White: Solidify control of the center, often with Be3, and use the space advantage to develop an initiative on the kingside, sometimes involving an f4 push.",
-        "Black: Complete the fianchetto with ...Bg7, challenge White's central knight on d4, and seek counterplay by expanding on the queenside with moves like ...a6 and ...b5."
+        "White: Recapture with Nxd4 and, after ...Bg7, trade knights on c6 to double Black's c-pawns. Then develop with g3 and Bg2 on the long diagonal.",
+        "Black: Develop with ...Bg7 and ...Nge7 or ...Nf6, and castle.",
+        "White: Delay the recapture with Nd5, planning Bg5 to bother Black's queen on d8.",
+        "Black: Trade knights on d4 to ease the pressure from White's extra space, then play ...d6 and develop the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T10:20:19.856Z"
@@ -139718,7 +139720,7 @@
       "icsbot": "Lasker Variation, Dutch "
     },
     "analysis_json": {
-      "description": "The Staunton Gambit, Lasker Variation is a fiercely aggressive and double-edged response to the Dutch Defense. White sacrifices one or even two pawns to rip open the center and launch a direct assault on the Black king, whose position is inherently weakened by the ...f5 advance. This opening is perfect for tactical players who thrive on chaos, initiative, and attacking from the very first moves, forcing Black to navigate a minefield to consolidate their material advantage.",
+      "description": "White has offered a pawn to open lines against the Dutch, and now offers to make it permanent. If Black takes on f3, White's knight recaptures and White has a lead in development with open lines on the kingside. Black has already moved the f- and g-pawns, so the king will need care. Black's bishop belongs on g7, where it shelters the king and presses on d4. If White's attack runs out of steam, Black is simply a pawn ahead.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -139761,10 +139763,10 @@
         "Attacking on the f-file"
       ],
       "common_plans": [
-        "White's Plan: Sacrifice the f3-pawn (fxe4), develop rapidly with moves like Qd2 and O-O-O, and use the open e and f-files to launch a decisive attack against the Black king.",
-        "Black's Plan: Accept the gambit(s) with ...exf3, complete the kingside fianchetto with ...Bg7, and try to survive the initial onslaught before consolidating the extra material for a winning endgame.",
-        "White's Plan: Exploit the pin on the f6-knight and the weakened light squares around Black's king.",
-        "Black's Plan: Challenge White's center with a timely ...d5 pawn break to create space and fight back for the initiative."
+        "White: If Black takes on f3, recapture with the knight and develop fast with Bd3 and Qd2, keeping the option of castling long.",
+        "Black: Accept with ...exf3, then play ...Bg7 and ...O-O before White's attack gets going.",
+        "White: Push h4-h5 to open the h-file, even at the cost of another pawn.",
+        "Black: Strike back with ...d5 to gain space and support a piece on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:52:15.339Z"

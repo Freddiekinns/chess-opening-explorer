@@ -11025,7 +11025,7 @@
       "scid": "Catalan: Closed, Main Line, 9.e4 Bb7"
     },
     "analysis_json": {
-      "description": "The Catalan Closed, Main Line is a sophisticated and strategically dense opening where White exerts long-term pressure with the fianchettoed bishop on g2. Black responds with a solid, resilient setup, aiming to neutralize White's initiative and create counter-chances. The resulting middlegames are rich in complex maneuvering and deep planning, making this opening ideal for patient, strategic players who excel at understanding pawn structures and accumulating small, lasting advantages.",
+      "description": "White has built a full pawn centre in the Closed Catalan, with the c-, d- and e-pawns side by side. Black has a solid wall of pawns and has put the bishop on b7, opposite White's bishop on g2. For now Black's own pawns on c6 and d5 block that bishop. Black's main task is therefore to push the c-pawn one square further and open the position. White wants to use the extra space before that happens, either by pushing the e-pawn or by lining up the rooks behind the pawns.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -11066,8 +11066,10 @@
         "Queenside pressure"
       ],
       "common_plans": [
-        "White aims to build pressure on the center and queenside, often preparing the e4-e5 pawn push to break open the position for the g2-bishop. Maneuvering the b1-knight to a more active square is also a key idea.",
-        "Black seeks to consolidate, neutralize the g2-bishop, and achieve the liberating ...c6-c5 pawn break. Black's play is often focused on solidifying the position and waiting for the right moment to counterattack."
+        "White: Play e5 to drive the f6-knight away and gain space on the kingside.",
+        "Black: Prepare the freeing ...c5 with ...Rc8, which also puts the rook opposite White's queen.",
+        "White: Finish development with b3, Bb2 and rooks on the d- and e-files, ready for the centre to open.",
+        "Black: Take on e4 with the d-pawn, then play ...c5 while White's knight stands on e4, so that the b7-bishop has an open diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:48:13.888Z"
@@ -99138,7 +99140,7 @@
       "icsbot": "Sokolov's Line, KID "
     },
     "analysis_json": {
-      "description": "The Sokolov Line of the Bayonet Attack is a modern and highly sophisticated approach against the King's Indian Defense. White's 10. Re1 is a subtle, prophylactic move that prepares to meet Black's kingside ambitions while continuing the primary plan of queenside expansion with c4-c5. This creates an incredibly sharp, double-edged struggle where both sides race to execute their attacks on opposite flanks, demanding deep theoretical knowledge and precise calculation from both players.",
+      "description": "The Bayonet Attack begins with White's b-pawn rushing forward on the queenside, and here White adds a quiet rook move. It leaves f1 free for the bishop, so a black knight landing on f4 no longer wins the bishop pair so easily. It also puts the rook behind the e-pawn, ready for when the centre opens. White wants to push the c-pawn and break in on the queenside. Black still looks to the kingside, starting with the f-pawn, but has to act before White's play arrives.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -99179,10 +99181,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Execute the c4-c5 pawn break to open the c-file and attack on the queenside, while using the rook on e1 for defensive flexibility (e.g., Re1-f1).",
-        "Black: Prepare and execute the ...f7-f5 pawn break to launch a decisive attack on the kingside, often involving piece transfers and sacrifices.",
-        "White: Control the center and restrict Black's pieces, particularly the knight on e7.",
-        "Black: Use the knight on h5 to support the ...f5 break and participate in the kingside attack."
+        "White: Push c5 to attack the d6-pawn and open the queenside.",
+        "Black: Break with ...f5, and drop the h5-knight back to f6 if White's knight jumps to g5.",
+        "White: Meet ...f5 with Ng5, aiming for the e6-square, which Black's f-pawn no longer guards.",
+        "Black: Play ...Nf4 to attack the e2-bishop, or ...a5 to break up White's queenside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:45:06.367Z"

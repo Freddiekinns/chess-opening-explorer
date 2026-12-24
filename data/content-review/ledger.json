@@ -53194,5 +53194,65 @@
     "verdict": "fixed",
     "contentHash": "6f61ccb06cff342f",
     "notes": "Qb3 is impossible with White's own pawn on b3; the plans missed the e4 break."
+  },
+  "rnbqkb1r/pp3ppp/4pn2/3p4/2PN4/6P1/PP2PP1P/RNBQKB1R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9bcbfb2adc2f30b1",
+    "notes": "The main reply ...e5 and ...d4 was missing, and the plans were generic."
+  },
+  "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/3n4/8/PPPP1PPP/RNBQKB1R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4aa5c848568257eb",
+    "notes": "The light-squared bishop can't go to c5, and the key idea ...Nxd5 with an attack on the g5-knight was missing."
+  },
+  "rn1qkb1r/ppp1pppp/5n2/1B1P1b2/3P4/5P2/PPP3PP/RNBQK1NR b KQkq - 2 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "980be4a355a7bd4a",
+    "notes": "Black's target is the extra d5-pawn, not d4; the pawn sacrifice was not mentioned."
+  },
+  "r1bqkb1r/pp2pp1p/2Np1np1/8/4PP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d1fd1eecfacb271d",
+    "notes": "White's point is the immediate e5, not queenside castling and a g- and h-pawn storm."
+  },
+  "r1bqk1nr/pp3ppp/2nb4/1Bpp4/3P4/5N2/PPPN1PPP/R1BQK2R w KQkq - 4 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f7f6e3d52ee81b39",
+    "notes": "How the isolated pawn arises and how White reaches d4 were missing."
+  },
+  "rnbqkb1r/1p3ppp/p2ppn2/8/3NPP2/2N5/PPP1B1PP/R1BQK2R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1e96fc3d387446c6",
+    "notes": "The overview was brochure-like and claimed that White tries to refute the set-up. Plans were concrete and kept, spelling only."
+  },
+  "rn2kb1r/pp3ppp/2p1pn2/q4b2/2BP4/2N2N2/PPPBQPPP/R3K2R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ffe28443cb66d689",
+    "notes": "The discovered attack behind Nd5, the point of the whole set-up, was missing, as was Black's main reply ...Bb4."
+  },
+  "rnbqkb1r/pp2pp1p/2p2np1/3p4/2P5/1P3N2/PB1PPPPP/RN1QKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4830fa23ce3a53ae",
+    "notes": "Black's plan mixed ...e6 with ...e5; the development of the c8-bishop was missing. Spelling in the unchanged plans converted to British."
+  },
+  "r1bq1rk1/4bppp/p1p5/1p1nR3/8/1BPP4/PP3PPP/RNBQ2K1 b - - 0 12": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "357c7cc770ded6b7",
+    "notes": "The queenside pawn majority is White's, not Black's; the point of d3 (the rook on e4) was missing."
+  },
+  "rnb2rk1/pp2ppbp/2pp1np1/q7/2PPP3/2N2NP1/PP3PBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ca54cf2e10f3a089",
+    "notes": "a3 alone does not attack the queen; Black's ...Bg4 was missing."
   }
 }

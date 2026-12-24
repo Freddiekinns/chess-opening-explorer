@@ -12464,7 +12464,7 @@
     "name": "Scandinavian: 2...Qxd5, Main Line, 8.Qe2",
     "scid": "B01q",
     "analysis_json": {
-      "description": "This mainline of the Scandinavian Defense leads to a rich, strategic battle. White leverages a natural space advantage and active piece development, with 8.Qe2 often signaling intent to castle queenside and launch an attack. Black relies on a famously solid pawn structure and the active light-squared bishop to neutralize White's initiative and create counter-chances. This opening is perfect for strategic players who enjoy maneuvering and long-term planning over immediate tactical fireworks.",
+      "description": "This main line of the Scandinavian looks peaceful but contains a trap. White's bishop on d2 faces Black's queen on a5 with only the knight on c3 in between, so a jump to d5 would uncover an attack on the queen. White's queen on e2 supports the threat and clears the way to castle queenside. Black's structure is very sound, with the bishop already outside the pawns, and needs only a careful move or two.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -12506,8 +12506,8 @@
         "The role of Black's light-squared bishop"
       ],
       "common_plans": [
-        "White: Castle queenside, initiate a kingside pawn storm (g4-h4), play Nd5 to pressure the center, and target the e6 pawn.",
-        "Black: Complete development with ...Nbd7 and ...O-O, create queenside counterplay with ...b5, challenge White's center, and potentially trade the Bf5 bishop for the Nf3 knight."
+        "White: Threaten Nd5, which uncovers the d2-bishop's attack on the a5-queen, then castle queenside and prepare g4 with h3 to gain time on the f5-bishop.",
+        "Black: Play ...Bb4 to take the sting out of Nd5, then develop with ...Nbd7 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:41:12.018Z"
@@ -14739,7 +14739,7 @@
     "name": "Scandinavian: Portuguese, 4.f3 Bf5 5.Bb5+",
     "scid": "B01v",
     "analysis_json": {
-      "description": "The Portuguese Scandinavian with 4.f3 and 5.Bb5+ leads to a sharp, complex, and highly tactical struggle. Black's provocative 3...Bg4 forces White to make an early commitment with f3, creating both central strength and potential kingside weaknesses. This opening is perfect for dynamic players who thrive on initiative, are comfortable with concrete calculation, and enjoy creating immediate, unbalanced complications.",
+      "description": "The Portuguese is one of the liveliest lines of the Scandinavian. Black hasn't taken back the pawn on d5 and has let White gain time with f3, trusting that White's king and light squares will suffer for it. White's bishop check asks how Black wants to block. Developing the knight to d7 keeps the gambit going, while ...c6 offers to open the centre at once. White is a pawn up and has to develop carefully.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -14780,8 +14780,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Use the Bb5 check to disrupt Black's development, solidify the center with c4, and try to exploit the space advantage. The knight often develops to e2, and White aims to prove Black's setup is overextended.",
-        "Black: Respond to the check with ...Nbd7 or ...c6, complete development, and immediately challenge White's center. Black's plans often revolve around undermining the d4-pawn and exploiting the weaknesses created by White's f3-pawn."
+        "White: Protect the d5-pawn with c4, and play Ne2, ready to go on to the g3-square and gain time on the f5-bishop.",
+        "Black: Block with ...Nbd7 or ...c6, then open the centre with ...e6 to attack White's d5-pawn and speed up development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:53:32.239Z"
@@ -124327,7 +124327,7 @@
     "name": "Sicilian: Dragon, Levenfish, 6...Nc6 7.Nxc6",
     "scid": "B71",
     "analysis_json": {
-      "description": "The Levenfish Attack with 7.Nxc6 creates a strategically rich and double-edged battle. White immediately clarifies the central tension to pursue a direct kingside attack, often involving queenside castling and a pawn storm. In return, Black obtains a solid central pawn structure and long-term counter-chances on the queenside using the newly opened b-file. This opening is perfect for aggressive and strategic players who thrive in complex positions where long-term planning and sharp tactical calculation are equally vital.",
+      "description": "In the Levenfish White plays f4 early to threaten a quick e5, one of the few ways to take the Dragon off its usual tracks. Black's ...Nc6 takes some of the force out of that push, and White has exchanged knights to try it anyway. Once Black recaptures with the b-pawn, White usually advances at once. The pawns in the centre are soon broken up, and Black gets a half-open b-file in return for a looser structure.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -124368,8 +124368,8 @@
         "The power of the Dragon Bishop"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm (g4-h4-h5), and control the d5-square.",
-        "Black: After 7...bxc6, use the semi-open b-file for queenside counterplay (...Rb8, ...b5), solidify the center, and utilize the g7 bishop."
+        "White: After 7...bxc6, push e4-e5 at once to hit the f6-knight and break up Black's centre before Black has castled.",
+        "Black: Meet e5 with ...Nd7, recapture on d6 with the e-pawn, and use ...Rb8 to press on b2 along the half-open b-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:42:07.140Z"
@@ -135770,7 +135770,7 @@
     "name": "Sicilian: Scheveningen, Classical, 7.f4",
     "scid": "B84",
     "analysis_json": {
-      "description": "The Classical Scheveningen with 7.f4 is one of White's most ambitious and aggressive attempts to refute Black's solid setup. White immediately stakes a claim on the kingside and center, preparing a direct attack, often with a pawn storm. This opening leads to exceptionally sharp, double-edged positions where White's kingside initiative clashes with Black's central resilience and queenside counter-attack, making it ideal for aggressive, tactical players who are well-prepared and enjoy complex battles.",
+      "description": "The Scheveningen gives Black a small but sturdy centre, with pawns on d6 and e6 covering the key squares. White's f4 takes more space and prepares e5, and the bishop on e2 keeps everything flexible: White can castle quietly or push the g-pawn. Black castles, develops the queenside and looks for ...b5 or ...d5. It's a rich fight in which White has the freer hand and Black has very few weaknesses.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -135813,9 +135813,9 @@
       ],
       "common_plans": [
         "White: Launch a kingside pawn storm with g4-g5 to attack the black king.",
-        "White: Control the center and prepare the e4-e5 pawn break to open lines.",
+        "White: Control the centre and prepare the e4-e5 pawn break to open lines.",
         "Black: Create queenside counterplay with the ...b5-b4 pawn push to distract White.",
-        "Black: Solidify the center, control the d5-square, and prepare the ...d5 pawn break."
+        "Black: Solidify the centre, control the d5-square, and prepare the ...d5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:39:25.377Z"

@@ -14566,7 +14566,7 @@
     "name": "French: Tarrasch, Open, 5.Ngf3 Nc6 6.Bb5 Bd6",
     "scid": "C09d",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch leads to a dynamic and open game, often revolving around an Isolated Queen's Pawn (IQP) for Black. White aims to blockade and attack the isolated pawn, while Black uses the open lines and central space to generate piece activity and a kingside attack. This opening is perfect for versatile players who enjoy strategically complex positions that offer rich tactical possibilities for both sides.",
+      "description": "This open French gives both sides natural development and a clear subject to argue about. White can take on c5 at any moment and leave Black with an isolated pawn on d5. That pawn is a target, but it also gives Black good central squares, open lines and active pieces. White wants to put a knight in front of it on d4 and trade pieces. Black wants to keep them on and make threats.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -14606,8 +14606,8 @@
         "Space Advantage"
       ],
       "common_plans": [
-        "White: Blockade the d5-pawn (often with Nd4), exchange pieces to reach a favorable endgame, and pressure the weakness.",
-        "Black: Use the central space and open files for active piece play, often launching a kingside attack to compensate for the static pawn weakness.",
+        "White: Take with dxc5 to isolate the d5-pawn, castle, and play Nb3 to gain time on a bishop on c5 and prepare to occupy d4.",
+        "Black: Develop with ...Nge7 and castle, then use ...Bg4 to pin the f3-knight and the open e-file for active play.",
         "Black: Prepare and execute the ...d4 pawn break to dissolve the isolated pawn and open the position further."
       ],
       "version": "1.0",
@@ -139353,7 +139353,7 @@
     "name": "Spanish: Marshall, 12.d3",
     "scid": "C89i",
     "analysis_json": {
-      "description": "The Marshall Attack is a sharp gambit where Black sacrifices a pawn for a dangerous, long-lasting initiative against the White king. The 12.d3 variation is a more positional and solid approach for White compared to the main line 12.d4, aiming to blunt Black's attack and consolidate the extra pawn. This opening leads to a tense, strategic battle where Black's dynamic piece play is pitted against White's material advantage, suiting players who enjoy complex, double-edged positions.",
+      "description": "The Marshall is the most famous gambit in the Ruy Lopez: Black gives up the e-pawn for a lasting attack on White's king. White's modest d3 is a respected way to meet it. It frees the bishop on c1 and, unlike d4, protects the e4-square, so White's rook can use it for defence. Black still gets dangerous pressure, but White's position is hard to break and the extra pawn remains.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -139396,10 +139396,10 @@
         "Converting an Advantage"
       ],
       "common_plans": [
-        "White: Consolidate the kingside with h3, develop the queenside knight via d2, neutralize Black's active pieces, and aim to trade into a winning endgame with the extra pawn.",
-        "Black: Continue the attack with moves like ...Bd6, ...Qh4, and ...f5. Use active pieces to create constant threats against the white king and prevent White from consolidating.",
-        "Black: If the attack subsides, use the queenside pawn majority as a long-term strategic asset.",
-        "White: Challenge Black's control of the center and look for opportunities to simplify the position to their advantage."
+        "White: Meet ...Bd6 with Re1 and ...Qh4 with g3, then use the e4-square, guarded by the d3-pawn, for the rook.",
+        "Black: Gain time on the rook with ...Bd6, bring the queen over with ...Qh4, and add the c8-bishop and the a8-rook to the attack.",
+        "Black: If the attack slows down, press on the d3-pawn along the half-open d-file.",
+        "White: Once the rook is on e4 and has driven the queen back from h3, bring the b1-knight round with Nb1-d2-f3 to protect the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:08:34.048Z"
@@ -159443,7 +159443,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Fritz Variation is a sharp and ambitious response to White's aggressive 4.Ng5 attack in the Two Knights Defence. By sacrificing a pawn with 5...b5 and immediately planting a knight on d4, Black seizes the initiative and creates significant tactical complications. This opening is perfect for dynamic, counter-attacking players who are comfortable with material imbalances and enjoy fighting for compensation through superior piece activity.",
+      "description": "The Fritz Variation is one of Black's most inventive ways to meet the knight's raid on g5. Black gives up a pawn, and the knight jumps to d4. White's bishop has gone all the way home to f1, where it protects g2 and keeps an eye on b5. There is a neat trick behind Black's play: when the f6-knight takes on d5, Black's queen suddenly attacks the knight on g5. White has the extra material, and Black has the activity.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -159486,8 +159486,8 @@
         "Central Domination"
       ],
       "common_plans": [
-        "Black's Plan: Support the powerful Nd4 knight, often with ...c6. Develop the light-squared bishop to b7 or c5, castle, and use the initiative to attack White's king.",
-        "White's Plan: Neutralize the Nd4 knight, typically with c3. Complete development, castle, and aim to consolidate the material advantage for a favorable endgame."
+        "Black: Answer an attack from the c-pawn with ...Nxd5, uncovering the queen's attack on the g5-knight, so that a capture on d4 can be met by ...Qxg5.",
+        "White: Chase the d4-knight with c3, bring the g5-knight back with Ne4, and develop before trying to use the extra material."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:33:34.084Z"

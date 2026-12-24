@@ -43081,7 +43081,7 @@
       "ct": "Nimzo-Indian Defense, Classical Variation"
     },
     "analysis_json": {
-      "description": "The Noa Variation is a sharp and dynamic response to the Classical Nimzo-Indian, characterized by Black's early queen development with 5...Qxd5. This move creates immediate central tension and challenges White's plans, leading to a concrete, tactical game where piece activity often takes precedence over static structural considerations. It is well-suited for ambitious players who are comfortable with early complications and enjoy fighting for the initiative from the outset.",
+      "description": "In the Noa Black takes back on d5 with the queen, which looks like bad manners in the opening. The point is that White can't easily punish it: the knight on c3 is pinned by the bishop on b4 and can't take part in chasing the queen. White will break the pin with a bishop on d2 or with a3, and then the queen has to think about moving. Black's pieces come out quickly in the meantime. White has a small edge, mostly because of the bishop pair to come.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -43122,10 +43122,10 @@
         "Control of the e4-square"
       ],
       "common_plans": [
-        "White: Develop with Nf3 to challenge the Black queen. Aim to control the e4-square, often with e3 and Be2, and exploit the queen's early exposure to gain developmental tempo.",
-        "Black: Maintain central pressure with the queen on d5. Complete development quickly with ...Nc6 and prepare ...e5 or ...c5 to challenge White's center and open lines.",
-        "White: Castle kingside and complete development, preparing to challenge Black's central setup. A timely a3 can be used to force a decision from the b4-bishop.",
-        "Black: Use the active queen to disrupt White's coordination and create threats. Be prepared to trade the queen if it leads to a favorable structural or material advantage."
+        "White: Develop with e3 and Bd2 to unpin the c3-knight, so that it threatens the queen on d5.",
+        "Black: Maintain central pressure with the queen on d5. Complete development quickly with ...Nc6 and prepare ...e5 or ...c5 to challenge White's centre and open lines.",
+        "White: Use a3 to make the b4-bishop decide. If it takes on c3, White recaptures with the queen and has both bishops.",
+        "Black: Consider ...Qf5, offering a queen trade. Without queens, White's lead in space is less of a problem."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:11:20.315Z"
@@ -66859,7 +66859,7 @@
     "name": "King's Indian: Fianchetto, Yugoslav Panno, Main Line",
     "scid": "E66k",
     "analysis_json": {
-      "description": "The Yugoslav Panno is a highly ambitious and theoretically dense line against the King's Indian Fianchetto. Black immediately challenges White's central grip with ...c5 and launches a massive queenside pawn storm, creating a complex, double-edged game. This opening is a strategic race: Black seeks to overwhelm the queenside while White aims to consolidate a central space advantage and prove the knight on a5 is a liability. It suits well-prepared, dynamic players who enjoy intricate strategic battles where initiative is paramount.",
+      "description": "Black has got the push in: with ...b5 the queenside opens, just where Black's knight and rook have been waiting. The target is the pawn on c4, which White has protected with the b-pawn and the knight on d2. White is not worried. The pawn on d5 gives more space, and the knight on a5 has only one job. If c4 holds, that knight can look silly for a long time. White is slightly better, and patience matters more than quick tactics.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -66902,10 +66902,10 @@
         "Fight for the Initiative"
       ],
       "common_plans": [
-        "Black's primary plan is to execute the queenside pawn storm with ...b4, opening files for the rooks and creating weaknesses in White's camp.",
-        "Black often repositions the Na5 back into the game (e.g., to c6) after it has provoked weaknesses or served its purpose.",
-        "White aims to restrain Black's queenside play, often with moves like a3 and Bb2, while consolidating their central control.",
-        "White will seek to exploit their space advantage by preparing a central break with e2-e4 or by launching a kingside attack if Black overcommits to the queenside."
+        "Black: Trade with ...bxc4 to open the b-file for the b8-rook, and keep the a5-knight aimed at c4.",
+        "Black: Use ...Bh6 to trouble the d2-knight, one of the defenders of c4.",
+        "White: Play Bb2 to blunt the g7-bishop. If ...Bh6 comes, block it with f4 first, then bring a rook to b1 to meet Black on the b-file.",
+        "White: Prepare e4 and f4 to gain space in the centre, while Black's a5-knight is a long way from the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:22:07.513Z"
@@ -102862,7 +102862,7 @@
       "icsbot": "Benko Variation, KID "
     },
     "analysis_json": {
-      "description": "The Benko Attack (11.g4) is one of the sharpest and most aggressive attempts to counter Black's standard kingside expansion in the Classical King's Indian. White directly challenges Black's ...f5-f4 plan, aiming to rip open the kingside for a direct assault on the king. This leads to incredibly complex, double-edged positions where both sides race to execute their respective flank attacks, making it a perfect choice for fearless, tactical players who excel in chaotic and calculation-intensive battles.",
+      "description": "In this King's Indian Black normally rolls the kingside pawns at White's king. The Benko Attack tries to stop that before it starts. White plays g4 first, not to attack but to jam the kingside. If Black pushes past with ...f4, White replies h4, and it becomes very hard for Black to open anything there. White can then turn to the queenside, where the extra space counts. White stands somewhat better, but Black's pawn on f5 keeps the game tense.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102908,9 +102908,9 @@
         "King Hunt"
       ],
       "common_plans": [
-        "White's Plan: Expand on the queenside with c5 and b4, open the g-file with gxf5 to attack the black king, and restrain Black's counterplay.",
-        "Black's Plan: Continue with the kingside attack via ...f4, often ignoring White's queenside play. Alternatively, Black can challenge White's g4-pawn with ...h5 or ...fxg4, leading to different types of tactical struggles.",
-        "White's Plan: Maneuver the knight from e1 to d3 or f4 to bolster the kingside or control central squares.",
+        "White: If Black closes the kingside with ...f4, play h4 to stop ...g5. Then expand on the queenside with b4 and c5.",
+        "Black: Keep the pawn on f5 for a while and build up slowly, with ...h6 and ...a5 as useful waiting moves. Pushing ...f4 too soon blocks Black's own attack.",
+        "White: Move the king to h1 or g2 and bring the e1-knight to d3 or g2, so that the kingside is firmly covered.",
         "Black's Plan: Launch a counter-attack on the queenside with the ...c6 pawn break, aiming to undermine White's central control."
       ],
       "version": "1.0",

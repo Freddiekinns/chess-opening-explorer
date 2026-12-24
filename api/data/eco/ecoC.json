@@ -27079,7 +27079,7 @@
       "chronos": "French: Winawer, advance, Rauzer variation"
     },
     "analysis_json": {
-      "description": "The Winawer Advance is a sharp and theoretically dense battleground where White seizes a significant space advantage with e5 at the cost of a weakened queenside pawn structure. The game becomes a highly unbalanced and tactical affair, with White often aiming for a kingside attack while Black generates immediate counterplay against White's center and queenside. This opening is ideal for dynamic, well-prepared players who thrive in complex, concrete positions and enjoy fighting for the initiative.",
+      "description": "This is an old side road of the Winawer. A pair of minor pieces has gone already: Black's bishop on b4 has been captured, and Black has taken the knight on c3 in return. White hasn't stopped to recapture and develops a knight instead. The pawn on e5 gives White space on the kingside, and the dark-squared bishop has no opponent any more, which matters because Black's dark squares are thin. Black can win a pawn on b2, but White gets good play for it.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -27122,10 +27122,10 @@
         "Blockade and Pawn Breaks"
       ],
       "common_plans": [
-        "White: Solidify the center with moves like bxc3 and Bd3, prepare a kingside attack (often with Qg4), and use the open a-file for pressure.",
-        "Black: Immediately challenge White's center with moves like ...Qc7 and the ...f6 pawn break, attack the weak c3 pawn, and create counterplay on the queenside.",
-        "White: Restrain Black's counterplay, complete development, and carefully navigate the tactical complications before launching a decisive attack.",
-        "Black: Exploit White's overextended position and potential king safety issues by opening lines and activating pieces quickly."
+        "White: Recapture with bxc3, develop with Bd3 and castle. If Black takes on b2 first, the c1-bishop gets a fine square there.",
+        "Black: Develop with ...Ne7 and ...Nd7, then use ...Qc7 to put pressure on the e5-pawn, the heart of White's position.",
+        "White: Push h4 and h5 to weaken the dark squares around Black's king, now that Black's dark-squared bishop has gone.",
+        "Black: Once ...Nd7 and ...Qc7 both attack the e5-pawn and only the f3-knight guards it, take it with the knight and trade knights. The fewer pieces White has left, the weaker the attack on the dark squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:17:59.915Z"
@@ -49351,7 +49351,7 @@
       "icsbot": "Soller-Zilbermints Gambit, KGD "
     },
     "analysis_json": {
-      "description": "The Soller-Zilbermints Gambit is a rare and highly speculative response to the King's Gambit, where Black sacrifices a pawn to create immediate complications and fight for the initiative. By developing a piece instead of recapturing, Black aims to disrupt White's plans and steer the game into chaotic, tactical waters. This opening is best suited for creative, aggressive players who thrive on surprise value and are comfortable navigating sharp, unbalanced positions from a slightly dubious foundation.",
+      "description": "Black meets the King's Gambit with a strange little push of the f-pawn and then lets White take on e5. The pawn can be won back, so it isn't much of a gambit. The real cost is the king: with the f-pawn gone from f7, the diagonal from c4 to g8 is wide open and castling becomes a problem. White simply develops and stands clearly better. As a surprise it may work once, but it asks a lot of Black's king.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -49394,10 +49394,10 @@
         "Surprise Value"
       ],
       "common_plans": [
-        "White: Complete development with Nf3 and d4, control the center, and use the open f-file to attack Black's weakened kingside.",
-        "Black: Recapture on e5 with the knight, challenge White's center with a quick ...d5, and use rapid piece development to generate counterplay.",
-        "White: Solidify the extra pawn, neutralize Black's initiative, and convert the material advantage in the long run.",
-        "Black: Create chaos and tactical problems to prevent White from consolidating, often targeting the e4-pawn and the f1-h3 diagonal."
+        "White: Develop with Nf3 and Bc4. The bishop points down the open diagonal at g8 and makes it hard for Black to castle.",
+        "Black: Recapture with ...fxe5 and develop with ...Nf6. Taking with the knight instead is a mistake once White has a knight on f3: White swaps knights and then has a crushing check from the queen on h5.",
+        "White: Open the centre with d4 before Black's king has found shelter.",
+        "Black: Once the pawn is back and White opens the centre with the d-pawn, trade it off with the e-pawn. If White then attacks the f6-knight with a push to e5, jump to g4 and go after that pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:06:25.242Z"
@@ -173665,7 +173665,7 @@
     "moves": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 bxc6 5. Nc3 f6 6. d3",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Romanovsky Variation is a solid and strategic approach for Black in the Ruy Lopez Exchange. By playing 5...f6, Black shores up the central e5-pawn but accepts a slightly passive position and a potential long-term kingside weakness. The game revolves around the classic strategic battle of Black's bishop pair versus White's superior pawn structure, making it ideal for patient, positional players who enjoy accumulating small advantages and navigating complex endgames.",
+      "description": "White has given up a bishop to double Black's c-pawns, the standard Exchange idea. Black has taken back with the b-pawn, which keeps more pawns in the centre, and has backed up e5 with the f-pawn. The centre is solid as a result, but the diagonal from h5 to e8 is now open and Black is behind in development. White can prod at the kingside at once. If Black gets through that, the two bishops give a good game. White has a small edge at most.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -173706,8 +173706,8 @@
         "Kingside Pawn Majority"
       ],
       "common_plans": [
-        "White aims to use the kingside pawn majority, control the center with a timely d4, and exploit the weaknesses around Black's king created by the ...f6 move.",
-        "Black seeks to consolidate, develop the bishop pair to active squares (like Bb7 and Be6), create counterplay on the b-file, and steer the game towards an endgame where the two bishops can dominate."
+        "White: Open the centre with d4 while Black is behind in development. Another idea is Nh4, which prepares Qh5+ to make Black weaken the kingside.",
+        "Black: Support the centre with ...d6, develop with ...Ne7 and ...Be6, and later use the half-open b-file for a rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:50:54.643Z"

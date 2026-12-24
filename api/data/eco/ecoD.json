@@ -62674,7 +62674,7 @@
       "icsbot": "Reti Variation, QGD "
     },
     "analysis_json": {
-      "description": "The Réti Variation of the Tarrasch Defense leads to a classic strategic battle centered around Black's Isolated Queen's Pawn (IQP). White aims to restrain Black's pieces, blockade the d5-pawn, and exploit it as a long-term weakness, while Black uses the pawn as a source of strength to fuel dynamic piece play and a central or kingside attack. This opening is perfect for strategic players who enjoy a rich, double-edged game where understanding the trade-off between static structure and dynamic potential is key.",
+      "description": "The Tarrasch Defence gives Black free piece play in return for one weakness, the lone pawn on d5 with no neighbours to protect it. In the Réti Variation White goes straight for the squares in front of that pawn. The knight goes to a4 to attack the bishop on c5, and once the bishop retreats White can take firm hold of d4 and c5. Black mustn't sit still. With active pieces and a well-timed push of the d-pawn, Black gets a lively game, but in a quiet ending the pawn tends to be a burden.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -62715,8 +62715,8 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White: Blockade the d5 pawn with a piece on d4, exchange pieces to reach a favorable endgame, and use the Na4-c3 maneuver to increase pressure on the center.",
-        "Black: Use the IQP to support active piece play and a kingside attack. Avoid simplifying exchanges, maintain the initiative, and prepare the d5-d4 pawn break to open lines."
+        "White: Once the c5-bishop has moved, play Be3 and Nd4 to blockade the d5-pawn, and then settle a piece on the c5-square.",
+        "Black: Drop the bishop back to e7, develop with ...Bg4 and ...Re8, and push ...d4 when it opens lines for the active pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:05:32.405Z"
@@ -81153,7 +81153,7 @@
       "icsbot": "Stonewall Defense, Semi-Slav "
     },
     "analysis_json": {
-      "description": "The Semi-Slav Stonewall is a highly strategic and resilient defense where Black establishes a formidable pawn wall with f5, d5, e6, and c6. This setup leads to a complex, maneuvering game focused on controlling key squares, particularly e4 and e5, rather than immediate tactical exchanges. It is ideal for patient, strategic players who enjoy closed positions and excel at long-term planning and executing plans based on structural imbalances.",
+      "description": "In the Stonewall, Black sets up a wall of pawns on c6, d5, e6 and f5 and plants a knight on e4 in front of it. The wall is hard to break, and it gives Black a clear plan of attacking on the kingside. It also has two well-known drawbacks. The square e5 can no longer be guarded by a pawn, so it makes a fine home for a White knight, and the bishop on c8 is stuck behind its own pawns. Games are usually closed and slow to open up.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -81194,8 +81194,8 @@
         "Structural Imbalances"
       ],
       "common_plans": [
-        "Black aims to solidify control of the e5 outpost, often preparing a kingside attack with ...g5-g4, and must find a way to solve the problem of the light-squared bishop.",
-        "White seeks to challenge Black's central grip, often by exchanging on e4 and playing f3, while trying to exploit the weakness of Black's light squares and the passivity of the c8-bishop, sometimes with a queenside expansion."
+        "Black: Castle, put the bishop on d6, and build a kingside attack by lifting a rook along the sixth rank while the knight on e4 holds the centre.",
+        "White: Castle, put a knight on e5, where no Black pawn can attack it, and then push f2-f3 to drive the e4-knight away."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:39:40.016Z"
@@ -84015,7 +84015,7 @@
     "name": "Semi-Slav: Chigorin, 7.Qc2 dxc4",
     "scid": "D46g",
     "analysis_json": {
-      "description": "This variation of the Semi-Slav leads to a strategically rich and dynamic struggle. White aims to leverage a central space advantage, typically by achieving the e3-e4 pawn break, while Black seeks immediate queenside counterplay with the ...b5 push. The resulting middlegames are complex and double-edged, making this opening ideal for versatile players who are comfortable navigating both strategic planning and sharp tactical sequences.",
+      "description": "The Chigorin set-up with ...Bd6 leads to one of the main battlegrounds of the Semi-Slav. Black has just taken on c4, letting go of the d5-square so that White's bishop has to spend another move recapturing. That bishop is now a target for ...b5, and Black gains queenside space as it retreats. White has a freer position and wants to push the pawn from e3 to e4. Black, in turn, needs to break with ...c5 or ...e5 before long, or the bishop on c8 will stay shut in.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -84058,8 +84058,8 @@
       "common_plans": [
         "White: Achieve the e3-e4 pawn break to seize central control and open lines for an attack.",
         "Black: Play ...b5 to challenge White's c4-bishop, gain queenside space, and create counterplay.",
-        "White: Castle short and prepare a kingside attack, often using the f-pawn.",
-        "Black: Complete development, control the c-file, and neutralize White's central pressure before launching an attack."
+        "White: Castle short, drop the bishop back to d3 or e2 when it is attacked, and bring the f1-rook to d1 behind the d4-pawn.",
+        "Black: Castle, put the light-squared bishop on b7, and free the position with ...c5 or ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:55:21.590Z"
@@ -119929,7 +119929,7 @@
       "icsbot": "Nadanian Attack "
     },
     "analysis_json": {
-      "description": "The Nadanian Attack is a rare and provocative sideline against the Grünfeld Exchange, characterized by the surprising 5. Na4. White immediately challenges Black's typical plans by controlling the c5 square and aiming for an unusual, unbalanced middlegame. This opening is perfect for creative players who enjoy steering the game into uncharted territory and posing unique strategic problems, avoiding the heavy theory of the main lines.",
+      "description": "The Nadanian Attack is named after the Armenian player Ashot Nadanian, who made it known in the 1990s. Putting a knight on the edge of the board looks odd, but there's a clear idea behind it. In the normal Exchange Variation Black takes the knight on c3 when White plays e4. Here there is nothing on c3 to take, so e4 will simply push Black's knight away. The knight on a4 also makes ...c5 harder to play. Black, for the moment, is slightly ahead in development and can try to use that.",
       "style_tags": [
         "Offbeat",
         "Strategic",
@@ -119969,10 +119969,10 @@
         "Avoiding main lines"
       ],
       "common_plans": [
-        "White: Reroute the a4-knight (e.g., to c3 via b2), control the c5-square, support the d4-pawn, and exploit any awkwardness in Black's setup.",
-        "Black: Continue with standard Grünfeld development (...Bg7, ...0-0), challenge White's central pawn with ...c5, and try to prove that the Na4 is misplaced.",
-        "Black: Play an early ...e5 to directly challenge the center and question White's setup.",
-        "White: Develop with e3, Be2, and Nf3, aiming for a solid structure while the Na4 exerts its unique influence."
+        "White: Play e4 to gain time on the d5-knight and build a big centre, while the a4-knight discourages ...c5.",
+        "Black: Develop with ...Bg7 and ...O-O, use ...Nb6 to offer a trade for the a4-knight, and aim for ...c5.",
+        "Black: Offer a pawn with an early ...e5; if White takes it, ...Bb4+ gains time while White is behind in development.",
+        "White: Choose the quieter e3, Nf3 and Be2 to keep the d4-pawn solid while the a4-knight holds back ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:05:06.020Z"

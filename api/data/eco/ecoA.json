@@ -72812,7 +72812,7 @@
     "name": "English: Symmetrical, Main Line 7.d4, 8...Qa5",
     "scid": "A39d",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English breaks the mirror-image setup with the active and provocative 8...Qa5. Black immediately challenges White's central knight and prepares counterplay, leading to a dynamic and strategically complex middlegame. The game revolves around whether Black's queen becomes a powerful attacking piece or a vulnerable target, making it ideal for players who enjoy fighting for the initiative and navigating intricate positions.",
+      "description": "The Symmetrical English often stays quiet for a long time, but 8...Qa5 ends the copying. Black's queen comes out early to put pressure on White's queenside and may later cross to the kingside. White has more space after the exchange of pawns, and the pawn on c4 makes it hard for Black to push ...d5. The question is whether the queen is active or simply in the way. White can chase it at once with the knight, while Black hopes to swing it over to h5 and trade bishops near the king.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -72853,10 +72853,10 @@
         "Queen Activity vs. Vulnerability"
       ],
       "common_plans": [
-        "White: Consolidate the center with moves like e3, challenge the black queen with Nb3, and use the space advantage to develop an attack.",
-        "Black: Maintain pressure on the c3-knight, challenge White's central control with a timely ...e5 pawn break, and develop the queenside to create counterplay.",
-        "White: Reposition the d4-knight (e.g., to b3 or f5) to improve its scope and challenge Black's setup.",
-        "Black: Use the fianchettoed bishop on g7 to control key diagonals and pressure White's center and queenside."
+        "White: Play Nb3 to attack the queen, then develop with Bd2 and Rc1 while the c4-pawn keeps a grip on d5.",
+        "Black: Swing the queen to h5 when it is attacked, then play ...d6 and ...Bh3 to trade off White's fianchettoed bishop.",
+        "White: After Nb3 has pushed the queen away, gain space with e4 and look for a chance to put a knight on d5.",
+        "Black: Move the f6-knight at the right moment to uncover the g7-bishop, which then attacks d4 and presses on the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:21:03.651Z"
@@ -87522,7 +87522,7 @@
     "name": "Old Benoni: Schmidt, 6.Be2 O-O 7.O-O e6",
     "scid": "A43x",
     "analysis_json": {
-      "description": "The Schmidt Variation of the Old Benoni is a solid and strategic approach for Black, aiming to challenge White's central space advantage without the immediate structural commitments of the Modern Benoni. By playing ...e6, Black prepares to either liquidate the center with ...exd5 or build pressure through patient maneuvering, leading to a complex strategic battle. This opening is well-suited for positional players who enjoy undermining the opponent's core structure and excel in games defined by pawn breaks and long-term plans.",
+      "description": "The Schmidt Variation looks very much like a Modern Benoni, with one important difference: White has never played c4. That leaves the c4-square free for a knight, which can press on Black's pawn on d6. White also has a strong pawn on d5 that gives more space. Black's last move, ...e6, challenges that pawn and offers to open the centre for the rooks. After the exchange, Black usually relies on the bishop on g7 and a queenside pawn advance to make up for having less room.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -87564,8 +87564,8 @@
         "Controlling the d6-square"
       ],
       "common_plans": [
-        "White: Maintain the space advantage, often with Re1 and h3. Prepare a kingside expansion with f4 or play on the queenside to restrict Black's counterplay. Control the d6-square to prevent Black's freeing maneuvers.",
-        "Black: Exchange on d5 (exd5) to open the e-file and challenge White's center, often followed by ...Re8 and targeting the e4 pawn. Prepare the ...b5 pawn break to create queenside counterplay. Maneuver the knight from f6, sometimes via e8 to c7, to support the queenside and control d5."
+        "White: Reroute the f3-knight with Nd2-c4 to press on the d6-pawn, and use a4 to slow down Black's queenside expansion.",
+        "Black: Exchange with ...exd5, put a rook on e8 to use the open e-file, and prepare ...b5 with ...a6 or by bringing a knight round to c7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:52:06.387Z"
@@ -144928,7 +144928,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 Qe8 8.Re1",
     "scid": "A87",
     "analysis_json": {
-      "description": "The Leningrad Dutch is a sharp and ambitious system where Black combines the thematic f5-pawn with a King's Indian fianchetto. This particular line leads to a tense, strategic battle centered around the e4 and e5 squares, often resulting in double-edged positions with chances for both sides. It is perfect for creative and aggressive players who thrive in complex, dynamic struggles and are not afraid to launch bold kingside attacks.",
+      "description": "The Leningrad Dutch combines the Dutch pawn on f5 with a King's Indian bishop on g7, and it appeals to players who want winning chances with Black. The move 7...Qe8 steps off the d-file and helps prepare ...e5. White's 8.Re1 gets in first by preparing e4, so the two sides are racing to push their e-pawns. Whoever manages it under good conditions usually has the freer game. Black's set-up leaves some holes around the king, but it also promises active play on the kingside.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -144970,9 +144970,9 @@
       ],
       "common_plans": [
         "White: Achieve the e2-e4 pawn break to seize central space and challenge Black's setup, often followed by queenside expansion.",
-        "Black: Prepare and execute the ...e7-e5 pawn break, often followed by transferring the queen to the h-file (...Qh5) to launch a direct kingside attack.",
-        "White: Restrain Black's plans and exert long-term pressure on the d6-pawn and other potential weaknesses in Black's camp.",
-        "Black: Reposition the knight from f6 (e.g., to h5) to support a ...g5-g4 pawn storm, opening lines against the white king."
+        "Black: Play ...Qf7 to attack the c4-pawn, or go for ...e5 while the queen supports it from e8.",
+        "White: If Black does get in ...e5, exchange pawns there and then push e4 to challenge the f5-pawn.",
+        "Black: Gain kingside space with ...h6 and ...g5, after which the queen can come to g6 or h5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:21:21.479Z"

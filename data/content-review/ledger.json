@@ -55954,5 +55954,65 @@
     "verdict": "fixed",
     "contentHash": "4a9729f5e27d022f",
     "notes": "Said Black is defending with extra material to convert, but the f6-knight is pinned and White regains the piece; the h-file is only half-open, for Black's rook."
+  },
+  "rnbq1rk1/pp3pbp/3ppnp1/2pP4/4P3/2N2N2/PPP1BPPP/R1BQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "aaf20123e3bcdc95",
+    "notes": "White was told to control d6, and Black to attack an e4-pawn that leaves the board after ...exd5 exd5; missed that White's empty c4-square is the main difference from a Modern Benoni."
+  },
+  "r1bq1rk1/pp3ppp/2n2n2/2bp4/N7/5NP1/PP2PPBP/R1BQ1RK1 b - - 1 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ed0043e28b4ff65b",
+    "notes": "White's plan sent the a4-knight back to c3, undoing the move; the point of 10.Na4 (hitting the c5-bishop and fighting for the dark squares) was missing."
+  },
+  "rnbqkb1r/pp4pp/2p1p3/3p1p2/2PPn3/2NBPN2/PP3PPP/R1BQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a38b7a22e1774119",
+    "notes": "Gave Black an outpost on e5, which is the hole in Black's own structure (the outpost is e4), and called Black's light squares weak instead of the dark ones."
+  },
+  "r1bqk2r/pp1n1ppp/2pbpn2/8/2BP4/2N1PN2/PPQ2PPP/R1B1K2R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "2a713d7c181d2b15",
+    "notes": "Plans 3 and 4 were generic: an f-pawn attack with the knight still on f3, and 'control the c-file', which isn't open."
+  },
+  "r1bqk2r/pp2bppp/2nppn2/6B1/3NP3/2N5/PPP1BPPP/R2QK2R w KQkq - 2 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4ed4f15491d4fe88",
+    "notes": "Plan 3 called the g5-bishop light-squared; the way to damage Black's pawns here is Ndb5 followed by Bxf6."
+  },
+  "rnbqkb1r/ppp1pp1p/6p1/3n4/N2P4/8/PP2PPPP/R1BQKBNR b KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6ff68135de86135a",
+    "notes": "Plan 1 routed the a4-knight to c3 via b2, where White's own pawn stands, and missed the point of 5.Na4: after e4 Black has no knight on c3 to take. Castling written 0-0."
+  },
+  "rnbqkb1r/p1p2ppp/4pn2/1p6/2pP4/5NP1/PP2PPBP/RNBQK2R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "564144190dce422c",
+    "notes": "Recommended ...a6 against a4, though axb5 then works because the a6-pawn is pinned to the rook on a8, and Qa4 as a developing move; the long-diagonal tactic was only hinted at."
+  },
+  "rn1qkb1r/pb1p1ppp/1p2pn2/2p5/2PP4/3BPN2/PP3PPP/RNBQK2R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "410e2734fbaa7b46",
+    "notes": "Plan 3 was a vague note for both sides; overview was brochure text. American spelling."
+  },
+  "r1b2rk1/pp1pppbp/2n2np1/q7/2PN4/2N3P1/PP2PPBP/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "442b7dfd2ede95e8",
+    "notes": "Plan 3 put a knight on f5, where Black's g6-pawn takes it; Black's standard queen swing to h5 was missing."
+  },
+  "rnb1qrk1/ppp1p1bp/3p1np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQR1K1 b - - 3 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1f0bf5d851875dbe",
+    "notes": "Sent the queen from e8 to h5 through Black's own g6-pawn, and plan 3 was generic; ...Qf7, the usual reply to 8.Re1, was missing."
   }
 }

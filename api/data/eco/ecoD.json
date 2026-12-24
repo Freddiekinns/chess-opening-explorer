@@ -30470,7 +30470,7 @@
     "name": "Slav: Geller Gambit, 6.e5 Nd5 7.a4 e6",
     "scid": "D15y",
     "analysis_json": {
-      "description": "The Geller Gambit is a sharp and ambitious line where White sacrifices a pawn to seize a powerful central space advantage with the e5-pawn. This creates a highly dynamic and double-edged struggle, with White playing for the initiative and a kingside attack, while Black aims to consolidate, neutralize the pressure, and exploit the long-term potential of the queenside pawn majority. It's an opening for bold, calculating players who thrive in complex, tactical positions.",
+      "description": "The Geller Gambit is for White players who would rather attack than win back a pawn. White has let Black keep the pawn on c4 and in return has a big centre and a space-gaining pawn on e5 that takes f6 away from Black's pieces. With 7.a4 White starts to pick at Black's queenside, and 7...e6 gives the knight on d5 solid support. White then often turns to the kingside. If the attack fades, Black's extra pawn and queenside majority become more and more important.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -30510,8 +30510,8 @@
         "Initiative vs. Consolidation"
       ],
       "common_plans": [
-        "White: Attack the d5-knight, undermine the queenside with axb5, and build a kingside attack, often using the f-pawn.",
-        "Black: Solidify the d5-knight, complete development, and counterattack against White's center (d4 and e5 pawns) while advancing the queenside pawn majority."
+        "White: Exchange with axb5, then bring the f3-knight to g5 and the queen to the kingside to attack f7 and h7.",
+        "Black: Trade with ...Nxc3 bxc3, put the bishop on b7, and use the b- and c-pawns to make a passed pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:14:03.324Z"
@@ -39174,7 +39174,7 @@
     "name": "QGA: 3.Nf3 c5 4.d5 e6 5.Nc3 exd5",
     "scid": "D21o",
     "analysis_json": {
-      "description": "This line is a modern and dynamic way to handle the Queen's Gambit Accepted, leading to a sharp, strategic struggle. By challenging White's center immediately with `...c5`, Black steers the game towards structures resembling a Benoni or an IQP position. The game revolves around White's space advantage and potential attack versus Black's counterplay against the central d5-pawn, making it ideal for players who enjoy dynamic, unbalanced positions and understanding central pawn structures.",
+      "description": "This branch of the Queen's Gambit Accepted looks wild for a moment and then often calms down. White pushed the pawn to d5, and Black has traded it off, so Black is two pawns ahead for now. They won't both last. White usually takes on d5 with the queen, and after the queens are exchanged White's knight stands beautifully in the centre. The pawn on c4 is also likely to fall. White has quicker development and active pieces, while Black has a healthy group of queenside pawns to play with later.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -39217,10 +39217,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "For White: Utilize the space advantage to build a kingside attack, support the d5-pawn, and use it to cramp Black's position.",
-        "For Black: Blockade and attack the d5-pawn, treating it as a long-term weakness.",
-        "For Black: Exchange pieces to relieve the space disadvantage and simplify into a favorable endgame.",
-        "For White: Develop pieces quickly to seize the initiative before Black can consolidate."
+        "White: Play Qxd5 Qxd5 Nxd5, when the knight threatens to fork Black's king and rook from c7.",
+        "Black: After the queen trade, develop with ...Bd6, which guards the c7-square.",
+        "Black: Challenge the strong centralised knight with ...Ne7, and later advance the extra queenside pawns.",
+        "White: Push e4 to support the centre and open the f1-bishop's line to the c4-pawn, winning it back with active pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:02:01.780Z"
@@ -115660,7 +115660,7 @@
     "name": "Gruenfeld: Gruenfeld Gambit Accepted",
     "scid": "D84",
     "analysis_json": {
-      "description": "The Gruenfeld Gambit Accepted is a sharp and dynamic line where White challenges Black's central setup immediately. By accepting the gambit with 6.cxd5, White aims to build a strong pawn center and use it as a base for an attack, while Black seeks rapid counterplay, pressuring the d4-pawn and leveraging the power of the fianchettoed bishop. This opening leads to complex, tactical middlegames and is ideal for players who thrive on initiative and are comfortable with double-edged positions.",
+      "description": "In the Grünfeld Gambit Black castles without worrying about the pawn on c7. White can accept by exchanging everything on d5 and then taking on c7 with the bishop, which is what this move prepares. White is then a pawn up, but the king is still in the middle and none of the kingside pieces have moved. Black gets fast development and strong pressure from the centralised queen and the bishop on g7. In practice Black's activity is usually considered worth the pawn, and careful White players often decline it.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -115701,8 +115701,8 @@
         "Control of the Long Diagonal"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn, complete development (Ne2, Be2, O-O), and use the central space to launch an attack or restrict Black's pieces.",
-        "Black: Recapture on d5 and immediately challenge White's center with moves like ...c5, using the active queen and fianchettoed bishop to create threats and undermine White's pawn on d4."
+        "White: After ...Nxd5 Nxd5 Qxd5, take the c7-pawn with Bxc7, then bring out the g1-knight and castle before Black's pressure grows.",
+        "Black: Recapture with ...Nxd5, and if White takes the c7-pawn, develop quickly with ...Nc6 and ...Bf5 to attack the uncastled king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:42:53.666Z"

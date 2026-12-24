@@ -24236,7 +24236,7 @@
       "icsbot": "Nimzovich Attack, QID "
     },
     "analysis_json": {
-      "description": "The Nimzowitsch Attack (5. Qa4) is a sharp and provocative response to Black's popular 4...Ba6. White immediately challenges Black's main idea, developing the queen to an active but potentially exposed square to create immediate tactical problems. This line leads to concrete, tactical struggles where precise calculation is paramount, suiting players who enjoy seizing the initiative and are comfortable with early, non-standard complications.",
+      "description": "Black's bishop has gone to a6 to attack the pawn on c4, and White has to decide how to protect it. The usual answer is b3. Here White uses the queen instead, which keeps the queenside pawns where they are. From a4 the queen also looks along the diagonal to Black's king, so the pawn on d7 can't move for the moment. The queen isn't in serious danger there, but it may have to move again. Black normally puts the bishop back on b7 and plays ...c5 to open the centre.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -24274,9 +24274,9 @@
         "Fight for the Initiative"
       ],
       "common_plans": [
-        "White: Use the active queen to disrupt Black's development, control the queenside, and prepare a central push with e4. The main goal is to justify the queen's early excursion by creating immediate problems.",
-        "Black: Challenge the exposed white queen to gain tempo, complete the fianchetto with ...Bb7, and strike in the center with ...c5 to undermine White's setup.",
-        "Both: Fight for control of the long light-square diagonal and the initiative, often leading to sharp tactical sequences."
+        "White: Let the queen guard the c4-pawn while you play Bg2 and O-O, then develop with Nc3 and a rook on d1.",
+        "Black: Return the bishop to b7 to contest the long diagonal, and strike in the centre with ...c5 to undermine the d4-pawn.",
+        "White: If Black plays ...c5, consider trading pawns there to open the d-file for a rook against the d7-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T01:02:39.221Z"
@@ -34299,7 +34299,7 @@
     "name": "Nimzo-Indian: Romanishin, 6.Nxd4",
     "scid": "E20",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a dynamic and flexible struggle for central control. White's fianchettoed bishop on g2 and knight on d4 are key pieces, while Black seeks to undermine White's central presence and create counterplay, often with moves like ...Ne4 or ...d5. The resulting positions are often open and require precise, active play from both sides, suiting players who enjoy a blend of strategic planning and tactical alertness.",
+      "description": "The Romanishin Variation, also used by Garry Kasparov against Anatoly Karpov, mixes the Nimzo-Indian with ideas from the Catalan. White wants the bishop on g2, where it looks down the long diagonal at Black's queenside. An exchange of pawns has put White's knight on d4 and left the centre open. Black still has the pin on c3 and can add to it right away. White often accepts doubled c-pawns in return for active bishops, so both sides should know how to handle that kind of position.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -34342,10 +34342,10 @@
         "Transitioning to favorable middlegames"
       ],
       "common_plans": [
-        "White: Solidify control of the center, complete development (Bg2, O-O), use the g2-bishop to pressure Black's position, and potentially expand on the queenside.",
-        "Black: Challenge the Nd4 with ...Ne4, play ...d5 to open the center, develop pieces actively (e.g., ...O-O, ...b6, ...Bb7), and create weaknesses in White's camp.",
-        "Both sides often vie for control of the e4-square, which can become a key outpost.",
-        "Black may aim to trade off White's fianchettoed bishop or neutralize its influence."
+        "White: Play Bg2 and castle, and be ready to accept doubled c-pawns in return for the bishop pair and pressure on the long diagonal.",
+        "Black: Increase the pressure with ...Ne4, which attacks the pinned c3-knight a second time.",
+        "White: Meet ...Ne4 with Qd3, defending the c3-knight and attacking the knight on e4 at the same time.",
+        "Black: Castle and break with ...d5; after an exchange there, the f6-knight recaptures and attacks c3 again."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:22:54.368Z"

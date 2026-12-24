@@ -40230,7 +40230,7 @@
     "name": "Caro-Kann: Advance, 4.Nc3 h5",
     "scid": "B12v",
     "analysis_json": {
-      "description": "The 4...h5 variation of the Advance Caro-Kann is a modern and provocative system designed to immediately challenge White's standard plan of attacking the f5-bishop with g4. This move leads to a sharp, double-edged game where Black secures the bishop's future at the cost of creating a potential kingside hook. The resulting positions are often concrete and tactical, appealing to players who enjoy navigating complex, less-theoretical territory and fighting for the initiative from the outset.",
+      "description": "In the Advance Caro-Kann Black gets the bishop out to f5 before closing the pawn chain with ...e6. White's 4.Nc3 prepares to chase it with g4, and 4...h5 is the most direct way to stop that. The h-pawn gives the bishop some peace, but it also leaves a mark: Black can no longer use a pawn on h6 to keep pieces off g5. White has extra space in the centre and usually tries to develop quickly. Black aims to finish development and then hit back with ...c5.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -40273,10 +40273,10 @@
         "Controlling light squares"
       ],
       "common_plans": [
-        "White: Challenge Black's kingside with h4, develop pieces to control the center (e.g., Be3, Nf3), and exploit the potential weakness of the h5-pawn.",
-        "Black: Solidify the Bf5 bishop, prepare a central counter-strike with ...e6 and ...c5, and use the h-pawn to gain space or as a launching pad for an attack.",
-        "White: Develop quickly and seek to open lines, often targeting the d5 pawn and the weakened light squares around Black's king.",
-        "Black: Maintain a solid structure, complete development, and challenge White's space advantage in the center before White can consolidate."
+        "White: Use the g5-square, which Black's advanced h-pawn can no longer guard, by playing Bg5 and following with Nf3.",
+        "Black: Play ...e6, develop with ...Nd7 and ...Be7, and then strike at the d4-pawn with ...c5.",
+        "White: Offer a bishop trade with Bd3, since the f5-bishop is Black's most active piece and guards the light squares.",
+        "Black: Rely on the h5-pawn to hold back White's g-pawn, and bring the g8-knight round to f5 once the bishops have been traded."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:12:27.885Z"
@@ -84546,7 +84546,7 @@
     "name": "Sicilian: Maroczy Bind, 5...Nf6 6.Nc3 d6 7.Be2 Nxd4 8.Qxd4 Bg7 9.Bg5 O-O",
     "scid": "B36l",
     "analysis_json": {
-      "description": "The Maroczy Bind is a strategically complex system where White seizes control of the crucial d5 square with pawns on c4 and e4. This creates a space advantage and leads to a positional game focused on long-term plans and maneuvering. This opening is perfect for patient, strategic players who excel at understanding pawn structures, restricting their opponent's counterplay, and slowly building pressure.",
+      "description": "The Maróczy Bind is one of the most respected ways to play against the Sicilian. White's pawns on c4 and e4 take away the d5-square and make Black's freeing pushes very hard to arrange. Black has already swapped one pair of knights, which helps when space is short. White's queen now sits on d4, on the same diagonal as Black's bishop on g7, so it usually moves again soon. The play is slow. White tries to keep the squeeze, while Black looks for the right moment to break it with ...b5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -84588,10 +84588,10 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White: Solidify the center with f3, complete development with Qd2 and O-O, and slowly build pressure, often by expanding on the queenside or preparing a kingside attack.",
+        "White: Solidify the centre with f3 and complete development with Qd2 and O-O, which also takes the queen out of the g7-bishop's line.",
         "Black: Prepare the ...b5 pawn break, typically with ...a6 and ...Rb8, to challenge White's c4-pawn and create counterplay.",
-        "White: Exchange the light-squared bishop for the f6-knight (Bxg7) to weaken Black's kingside and gain control over the light squares.",
-        "Black: Maneuver pieces with ...Be6, ...Qc7, and ...Rfc8 to challenge White's central grip and seek favorable piece trades to ease the space disadvantage."
+        "White: Once the queen is on d2, consider Bh6 to trade off the g7-bishop, the main defender of Black's king.",
+        "Black: Manoeuvre pieces with ...Be6, ...Qc7, and ...Rfc8 to challenge White's central grip and seek favourable piece trades to ease the space disadvantage."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:49:10.934Z"
@@ -132418,7 +132418,7 @@
     "name": "Sicilian: Scheveningen, Keres, 6...a6",
     "scid": "B81c",
     "analysis_json": {
-      "description": "The Keres Attack against the Scheveningen Sicilian is one of the sharpest and most aggressive lines in all of chess. White's 6.g4 is a direct attempt to storm the kingside and punish Black's solid setup, leading to a violent, double-edged battle. This opening is perfect for fearless, tactical players who enjoy a race between White's kingside attack and Black's queenside counterplay, where precise calculation and a feel for the initiative are paramount.",
+      "description": "Paul Keres's 6.g4 is among the most direct ways to attack a Sicilian. White hasn't castled or finished developing, but the pawn is already on its way to g5 to chase the knight from f6. The Scheveningen allows this because Black's pawn on e6 blocks the c8-bishop's view of g4. Black's 6...a6 doesn't try to stop it, and prepares ...b5 instead. The kingside is no longer a safe place for Black's king, so many players leave it in the middle for a while and look for activity.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -132460,9 +132460,9 @@
       ],
       "common_plans": [
         "White: Advance the g-pawn to g5, followed by h4-h5 to open lines against the Black king, often after castling queenside.",
-        "Black: Launch a queenside counterattack with ...b5-b4, challenge White's central control, and carefully manage king safety.",
-        "White: Control the center and use the space advantage on the kingside to coordinate an attack with pieces like Bg2, Qe2, and the rooks.",
-        "Black: Undermine White's pawn on e4 and seek to trade pieces to relieve the pressure, aiming to exploit White's potentially overextended position."
+        "Black: Push ...b5-b4 to drive away the c3-knight, which protects the e4-pawn, and delay castling until the king's best home is clear.",
+        "White: Guard the e4-pawn with Bg2, and place Be3 and Qe2 behind the pawns so that the kingside advance has support.",
+        "Black: When g5 comes, retreat with ...Nfd7, and bring out the other knight with ...Nc6 to challenge the one on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:22:30.661Z"

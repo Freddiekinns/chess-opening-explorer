@@ -29865,7 +29865,7 @@
     "name": "Queen's Indian: Pomar, Polugaevsky, 8...c6 9.cxd5 Nxd5",
     "scid": "E17x",
     "analysis_json": {
-      "description": "This variation transforms the typically strategic Queen's Indian into a sharp, dynamic confrontation. White's early d5 thrust and the unusual Nh4 maneuver aim to seize the initiative and create immediate tactical complexities. Black responds by challenging the center directly, leading to an open game where piece activity and precise calculation are paramount, suiting players who enjoy navigating unbalanced positions.",
+      "description": "The Queen's Indian is usually quiet, but this line isn't. White has given up a pawn, and in return the knight on h4 is about to land on f5, close to Black's king. Black's pieces on the queenside are still at home, and the bishop on b7 is shut in behind its own pawn on c6. White's attack grows bit by bit, without a quick knockout. Black has to defend patiently and give up space for a while. The extra pawn will matter if the attack runs dry.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -29907,10 +29907,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Use the Nh4 to create threats (e.g., Nf5) or redeploy it, control the center, and target weaknesses in Black's camp.",
-        "Black: Utilize the powerful Bb7 on the long diagonal, challenge White's central control, and put pressure on the e4-square.",
-        "White: Complete development and seek to prove the knight on h4 is an asset, not a liability.",
-        "Black: Develop quickly to counter White's initiative and potentially target the knight on h4."
+        "White: Play Nf5 to put the knight near g7, then e4 to gain time on the d5-knight.",
+        "Black: Move the d5-knight to c7 or f6 and push ...d5 to claim a share of the centre.",
+        "White: Follow e4 with Nc3, and if Black's knight has gone to c7, where it no longer guards g4, bring the queen to g4 to point at g7.",
+        "Black: After ...Nf6 and ...d5, bring the e7-bishop to c5, where it looks at f2 and avoids being traded for a knight on f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:32:11.956Z"
@@ -34240,7 +34240,7 @@
     "name": "Nimzo-Indian: Romanishin, 4...c5 5.Nf3 O-O",
     "scid": "E20",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian is a modern and highly dynamic system where Black immediately challenges White's fianchetto setup with ...c5. The resulting positions are strategically complex, often revolving around the fight for central squares and the influence of White's powerful g2-bishop. This opening is perfect for sophisticated players who enjoy navigating fluid pawn structures and creating counterplay, rather than relying on rote memorization of sharp tactical lines.",
+      "description": "White combines two openings here, meeting the Nimzo-Indian with the bishop set-up of a Catalan. It hasn't reached g2 yet, and Black tries to use that. The pawn on c5 attacks White's centre while the bishop on b4 pins the knight on c3. If the pawns on d4 come off, Black can push the d-pawn and open the game before White has castled. White's reward for getting through this stage is a bishop on g2 with a long, clear view of Black's queenside.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -34281,10 +34281,10 @@
         "Queenside pressure"
       ],
       "common_plans": [
-        "White: Complete development with Bg2 and O-O, control the center, and use the g2-bishop to pressure Black's queenside and d5-pawn.",
-        "Black: Exchange on d4 (cxd4) and follow up with ...d5 to challenge for the center, often leading to an Isolated Queen's Pawn structure.",
+        "White: Play Bg2 and castle, and recapture on d4 with the knight so that the bishop's diagonal is open.",
+        "Black: Exchange on d4 (cxd4) and follow up with ...d5 to challenge for the centre, often leading to an Isolated Queen's Pawn structure.",
         "Black: Develop the queenside with ...b6 and ...Bb7 to contest the long diagonal and create counter-pressure.",
-        "White: Maneuver to restrict Black's pieces and slowly build an advantage based on superior space or piece coordination."
+        "White: Break the pin with Bd2, which avoids doubled c-pawns if Black takes on c3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:22:37.020Z"
@@ -103982,7 +103982,7 @@
     "eco": "E24",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The 4...Ba5 variation of the Sämisch is a subtle and strategic way for Black to sidestep the main lines, maintaining the critical pin on the c3 knight. White typically gains space on the queenside with b4, leading to a complex struggle where White's spatial advantage is pitted against Black's active pieces and potential counterplay. This line is excellent for strategic players who enjoy maneuvering and creating imbalances without the immediate structural commitments of the main Sämisch.",
+      "description": "Black's retreat to a5 keeps the pin on the c3-knight for one more move, but it's a mistake. White pushes the b-pawn to b4 and the bishop has to go to b6. Then the c-pawn steps to c5, and the bishop has nowhere left to run. White wins a piece for a pawn or two. It's a trap worth knowing for both sides, since the normal choices are to take on c3 at once or to drop the bishop back to e7.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -104022,10 +104022,10 @@
         "Space vs. Time"
       ],
       "common_plans": [
-        "White: Execute the b2-b4 push to gain queenside space and force the bishop, then support the expanded flank and prepare a central push with f3 and e4.",
-        "Black: Maintain the pin to restrain White's development, then strike back in the center with ...c5 or ...d5 to undermine White's control.",
-        "White: Use the space advantage to restrict Black's pieces and create a long-term positional bind on the queenside.",
-        "Black: Develop pieces actively to exploit the time White spends on queenside expansion, often targeting the potentially overextended white pawns."
+        "White: Play b4, and after ...Bb6 trap the bishop with c5.",
+        "Black: Get something for the bishop with ...c5, picking up a pawn or two while White spends time winning it.",
+        "White: Once a piece ahead, finish developing with e3 and Nf3 and castle, giving Black no targets.",
+        "Black: If White misses the chance, play ...Bxc3+ at once to double White's c-pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:11:40.993Z"

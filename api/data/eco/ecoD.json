@@ -110315,7 +110315,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c5 7.dxc5 dxc4",
     "scid": "D77c",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld leads to a sharp and dynamic struggle where Black sacrifices central control for rapid piece development and initiative. The resulting positions are open and tactical, revolving around Black's pressure against White's structure and White's attempts to consolidate and exploit any material or positional pluses. It suits players who are comfortable with concrete, tactical variations and enjoy playing for the initiative, even at the cost of a pawn.",
+      "description": "Instead of settling the centre, each player has grabbed a pawn, so White has one on c5 and Black has one on c4. Neither is easy to keep. White wants to pick up the c4-pawn without letting Black's pieces flood out, and Black hopes to get c5 back at leisure. The queens face each other on the open d-file and may come off early. Material is level, and small details decide who gets the more active pieces.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -110357,8 +110357,8 @@
         "Central Liquidation"
       ],
       "common_plans": [
-        "White: Consolidate with Na3-c2, develop the queen to c2 or a4, and try to neutralize Black's initiative.",
-        "Black: Develop rapidly with ...Na6 and ...Qa5, pressure White's queenside, and use the active Bg7 to create threats."
+        "White: Attack the c4-pawn with Na3, and answer ...c3 with Nb5.",
+        "Black: Once White's knight has gone to a3 and no longer covers c3, push ...c3 to split the queenside pawns, and win back c5 with ...Na6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:15:25.108Z"
@@ -135126,7 +135126,7 @@
     "moves": "1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 exf3 5. Nxf3 g6 6. Bf4",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Diemer Attack is a sharp variation of the Blackmar-Diemer Gambit where White sacrifices a pawn for rapid development and a fierce attack. Black's fianchetto setup with `...g6` is a modern and resilient response, aiming to neutralize White's initiative and leverage the extra pawn in the long run. The resulting positions are highly tactical and dynamic, demanding precise calculation from both sides as White's attack clashes with Black's solid defense.",
+      "description": "The Blackmar-Diemer Gambit costs White a pawn and buys open lines. Black's ...g6 is a calm way to meet it, because a bishop on g7 will guard the king and hit back at d4. In the Diemer Attack, White puts a bishop on f4, plans to castle queenside, and then heads for Black's king. It's fun to play and easy to understand. Black has a sound pawn more, though, and with sensible defence should come out ahead. Club players on both sides still get plenty of chances.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -135168,10 +135168,10 @@
         "Fianchetto Defense"
       ],
       "common_plans": [
-        "White: Rapid development, often with Bc4 and Qe2, followed by a kingside attack, sometimes involving O-O-O and a pawn storm.",
-        "Black: Complete the fianchetto with ...Bg7, secure the king with ...O-O, and challenge White's center with ...c5 to neutralize the initiative.",
-        "White: Maintain pressure and seek tactical opportunities before Black can consolidate.",
-        "Black: Survive the initial onslaught and aim to convert the extra pawn in the middlegame or endgame."
+        "White: Play Qd2 and O-O-O, then Bh6 to trade the bishop that guards Black's king, and push the h-pawn.",
+        "Black: Complete the fianchetto with ...Bg7, secure the king with ...O-O, and challenge White's centre with ...c5 to neutralise the initiative.",
+        "White: Aim at f7 with Bc4 and Ne5 before Black has finished developing.",
+        "Black: Use ...Bg4 to trade off the f3-knight, since each swap makes the extra pawn count for more."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:24:15.183Z"

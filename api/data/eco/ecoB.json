@@ -47865,7 +47865,7 @@
     "name": "Caro-Kann: Gurgenidze: 4.Nf3 Bg7 5.h3 Nf6",
     "scid": "B15n",
     "analysis_json": {
-      "description": "The Gurgenidze System is a flexible and strategic response to the Caro-Kann, where Black combines the solid c6-d5 pawn structure with a fianchetto of the dark-squared bishop. This hybrid approach leads to less-traveled paths, creating a game rich in positional maneuvering and long-term plans rather than immediate tactical clashes. It is well-suited for players who enjoy creating subtle pressure and outplaying their opponents in complex, non-standard middlegames.",
+      "description": "The Gurgenidze mixes the Caro-Kann with a Modern: Black has the firm pawns on c6 and d5, but also puts the dark-squared bishop on g7, where it looks at White's centre. White has more space and can gain more at once by pushing e5, which hits the knight on f6. Black usually jumps forward to e4 with it. That leaves a slightly unusual position where White has a small edge and Black tries to chip away at the pawns on d4 and e5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47905,8 +47905,8 @@
         "Flexible development schemes"
       ],
       "common_plans": [
-        "White: Advance with e5 to challenge Black's setup, use the space advantage to develop an attack, and control the d4 square.",
-        "Black: Challenge White's center with a ...c5 or ...e6 pawn break, utilize the g7 bishop to pressure White's center and queenside, and seek counterplay on the dark squares."
+        "White: Push e5 to chase the f6-knight and block the g7-bishop's diagonal. If the knight lands on e4, challenge it with Bd3.",
+        "Black: Meet a pawn on e5 with ...Ne4, then use the ...c5 pawn break to attack the base of White's centre on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:25:09.128Z"
@@ -145663,7 +145663,7 @@
     "name": "Sicilian: Najdorf, 6.Bg5 Nbd7 7.f4 b5",
     "scid": "B94f",
     "analysis_json": {
-      "description": "This variation of the Najdorf is a fiercely sharp and double-edged battleground, initiated by Black's provocative queenside expansion with 7...b5. The game immediately takes on a concrete, tactical character where White often pursues a direct kingside attack, while Black generates rapid counterplay on the queenside. This line is perfect for audacious, well-prepared players who thrive in complex, unbalanced positions and are not afraid to walk a tactical tightrope.",
+      "description": "Black goes for queenside play at full speed, but the kingside is still asleep. The king is on e8, the bishop is on f8, and nothing has been done to get castled. White's best chance is to act at once: trade on f6 and push e5, before Black can catch up. If Black survives the next few moves, the pawns on a6 and b5 and a bishop on b7 give good counterplay. White has a clear initiative, so Black needs to know what is coming.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -145704,10 +145704,10 @@
         "Provocative Play"
       ],
       "common_plans": [
-        "White: Castle queenside and launch a kingside pawn storm with g4-g5, often combined with an f5 push to attack the king.",
-        "White: Break in the center with e4-e5 to dislodge the f6-knight and attack the weak d6-pawn.",
-        "Black: Generate rapid queenside counterplay with ...b4 and ...a5-a4, undermining White's structure and targeting the king.",
-        "Black: Control the critical d5 square, often by rerouting the b8-knight, and challenge White's central dominance."
+        "White: Strike at once with Bxf6 and, after ...Nxf6, e5. When the centre opens, Qf3 can hit both the a8-rook and the f7-pawn.",
+        "White: For a slower build-up, play Qe2 and castle queenside, so that a rook backs up the later e4-e5 push.",
+        "Black: Get ...Qc7 and ...e6 in first, then use ...b4 to chase the c3-knight. Before playing it, check whether White can sacrifice the knight on d5.",
+        "Black: Catch up in development with ...Qc7, ...e6 and ...Be7. The queen on c7 helps to hold back e5, and the king needs a safe place before anything else."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:30:52.712Z"
@@ -152739,7 +152739,7 @@
     "name": "Sicilian: Najdorf, Main Line, 10.Bd3 h6 11.Bh4 g5 12.fxg5",
     "scid": "B99i",
     "analysis_json": {
-      "description": "This line represents one of the sharpest and most theoretically demanding battlegrounds in the entire Sicilian Najdorf. Black's provocative 11...g5 is a declaration of war, shattering their own kingside pawn cover to challenge White's control and initiate a chaotic, double-edged struggle. The game immediately becomes a tactical slugfest where precise calculation and deep preparation are paramount, making it ideal for aggressive, fearless players who thrive on complications and are willing to burn their bridges for the initiative.",
+      "description": "Black has thrown the g-pawn at White's bishop to win the e5-square for a knight. White has taken it, and now Black should not hurry to take back: the knight goes to e5 first, hitting the queen and the bishop on d3. It will be very hard to shift from there, because White no longer has a pawn on f4. White is a pawn up for the moment and has the half-open f-file. Black's king has little shelter, but the knight holds the position together.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -152782,10 +152782,10 @@
         "King Hunt"
       ],
       "common_plans": [
-        "White aims to use the newly opened f-file for a rook lift and a direct assault on the Black king, often involving moves like g4 and h4 to rip open more lines.",
-        "Black's main plan is to counterattack fiercely on the queenside with ...b5-b4, aiming to expose the White king before White's kingside attack becomes decisive.",
-        "After 12...hxg5, Black often plays ...Ng4 to harass White's pieces and fight for key squares, while trying to consolidate the kingside just enough to survive.",
-        "Both sides must carefully balance their attacking ambitions with the defensive needs of their exposed kings, making every tempo critical."
+        "White: Move the queen to e2 when the knight hits it, then put a rook on the half-open f-file to press against the f7-pawn.",
+        "Black: Play ...Ne5 at once to attack the queen on f3 and the bishop on d3. The g5-pawn can be recaptured later.",
+        "White: Use Nf3 to challenge the knight on e5. It is Black's best piece, and trading it takes away much of the compensation.",
+        "Black: Develop with ...Bd7, keep the king in the centre or castle queenside, and use ...b5 to stir up play against White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:06:01.405Z"
@@ -159408,7 +159408,7 @@
     "name": "Polugaevsky Variation",
     "scid": "B96n",
     "analysis_json": {
-      "description": "The Polugaevsky Variation is one of the sharpest and most theoretically demanding lines in the Sicilian Najdorf, representing a high-stakes gamble for both sides. Black immediately challenges White's central ambitions with a flank pawn thrust, leading to wild, tactical positions where concrete calculation is paramount. This opening is for fearless, well-prepared players who thrive on navigating a razor's edge and are willing to engage in a complex battle for the initiative from the very first moves.",
+      "description": "The Polugaevsky looks like a blunder at first sight. White is about to recapture on e5 with the f-pawn, attacking the pinned knight on f6, and Black seems to be losing a piece. The answer is a queen move to c7: if White takes the knight, Black checks on e5 and picks up the bishop on g5. Lev Polugaevsky spent years analysing the complications that follow. White has the lead in development and Black has the healthier pawns. Both players need to know this line well.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -159453,10 +159453,10 @@
         "Race to attack"
       ],
       "common_plans": [
-        "White: Sacrifice the e5-pawn to open the f-file and diagonals for a direct assault on the black king, aiming for a quick knockout before Black can consolidate.",
-        "Black: Accept the material, defend with precision against White's onslaught, and use the queenside pawn majority and active pieces to generate decisive counterplay.",
-        "White: Develop rapidly, often with moves like Qe2, Qf3, or O-O-O, to maximize pressure and exploit Black's temporarily exposed king.",
-        "Black: Aim to trade pieces to relieve the pressure, neutralize White's initiative, and steer the game towards an endgame where their material or positional advantages can be converted."
+        "White: Recapture with fxe5 to attack the pinned f6-knight and open the f-file.",
+        "Black: Defend with ...Qc7, not by moving the knight. If White takes on f6, ...Qe5+ wins back the piece by hitting the g5-bishop.",
+        "White: Protect the pawn on e5 with Qe2 and castle queenside, which brings a rook to the d-file against Black's uncastled king.",
+        "Black: Play ...Nfd7 to go after the e5-pawn, put the light-squared bishop on b7, and trade pieces to take the sting out of the attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:41:17.594Z"

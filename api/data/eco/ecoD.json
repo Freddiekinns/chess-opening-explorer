@@ -58579,7 +58579,7 @@
     "name": "QGD Tarrasch: von Hennig-Schara Gambit, 7.Qxd5 Nc6 8.Nf3",
     "scid": "D32h",
     "analysis_json": {
-      "description": "The von Hennig-Schara Gambit is a sharp and aggressive response to the Tarrasch Defense, where Black sacrifices a pawn for a significant lead in development and lasting initiative. This opening leads to a tactical, open game where Black's active pieces challenge White's attempt to consolidate the extra material. It is perfectly suited for dynamic players who enjoy taking calculated risks and fighting for the attack from the earliest moves.",
+      "description": "Black gives up a pawn to get the pieces out quickly. White's queen has taken on d5 and stands in the middle of the board, where it will be chased as soon as Black develops the next knight. Black usually follows with an active bishop, moves the queen to e7 and castles queenside, putting a rook on the d-file. It's a dangerous gambit in practice. With careful defence, though, White finishes development and is simply a pawn up.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -58622,8 +58622,8 @@
         "Rapid Piece Mobilization"
       ],
       "common_plans": [
-        "Black's Plan: Complete development rapidly with ...Nf6, ...Be7, and ...O-O. Use the open d-file and active pieces to generate threats against White's king and uncoordinated pieces, aiming to prove that the developmental lead outweighs the pawn deficit.",
-        "White's Plan: Carefully complete development with moves like e3, Be2, and O-O. Neutralize Black's initiative, seek piece exchanges to simplify the position, and aim to consolidate the extra pawn to convert it into a winning endgame advantage."
+        "Black: Gain time with ...Nf6 against the queen, then play ...Bc5, ...Qe7 and ...O-O-O to bring a rook to the d-file.",
+        "White: When the queen is attacked, bring it back to b3 or d1, then complete development with e3, Be2 and O-O. After that the extra pawn counts."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:45:21.356Z"
@@ -93133,7 +93133,7 @@
     "name": "QGD: 4.Bg5 Be7 5.Nf3 h6 6.Bh4 O-O 7.Qc2",
     "scid": "D53j",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined, characterized by 7.Qc2, is a flexible and solid system for White. It prepares to complete development while keeping options open regarding the central pawn structure and the placement of the rooks. The resulting middlegames are typically strategic and complex, revolving around themes of central control, the minority attack, and the battle for the initiative, making it ideal for players who appreciate deep positional understanding and long-term planning.",
+      "description": "White's queen comes to c2 before the usual e3. From there it supports a later push to e4 and keeps the option of castling queenside open. The drawback is that White is still a few moves away from castling kingside. Black can use that by striking at once with ...c5, or can develop quietly with ...b6. The position is close to equal and leads to the same kinds of plans as other Queen's Gambit Declined lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93174,9 +93174,9 @@
       ],
       "common_plans": [
         "White: Execute the minority attack (a4, b4-b5) to create a weakness on c6, or prepare the central break e3-e4.",
-        "Black: Counter in the center with the ...c5 pawn break, or play ...dxc4 to clarify the structure and free the c8-bishop.",
+        "Black: Strike at the centre with ...c5 while White's king is still there, or play ...dxc4 followed by ...b6 and ...Bb7 to give the c8-bishop an open diagonal.",
         "Black: Solve the problem of the light-squared bishop, often via ...b6 and ...Ba6/Bb7, or by preparing a timely ...e5.",
-        "White: Complete development with e3, Bd3, Rac1, and use prophylaxis to restrict Black's counterplay."
+        "White: Develop with e3 and Bd3, so that the queen and bishop both aim at h7, and put a rook on d1 or c1."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:43:23.255Z"
@@ -128352,7 +128352,7 @@
     "name": "Gruenfeld: Russian, 5...c6 6.Bf4",
     "scid": "D96",
     "analysis_json": {
-      "description": "This variation of the Russian Gruenfeld sees White develop the light-squared bishop to an active post, aiming to control the center and restrict Black's options. By playing ...c6, Black opts for a solid, Slav-like setup, leading to a more strategic and maneuvering game compared to the sharper main lines of the Gruenfeld. The resulting positions are complex, requiring a deep understanding of central tension and piece placement, suiting players who enjoy a strategic fight for control.",
+      "description": "White combines two ideas against the Grünfeld: the queen on b3 presses on d5, and the dark-squared bishop comes out to f4 before e3 shuts it in. Black has chosen the solid ...c6 to hold d5, so the game is quieter than the main lines. The queen on b3 is also a target. Black can take on c4 and then use ...b5 to chase it, gaining time and space. With good play the position is about equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -128392,10 +128392,10 @@
         "Black's queenside counterplay"
       ],
       "common_plans": [
-        "White aims to solidify the center with e3, complete development, and use the space advantage to slowly build pressure. A key plan is to control the light squares and restrict Black's fianchettoed bishop.",
-        "Black seeks to complete development with ...O-O, ...e6, and ...Nbd7, creating a solid defensive structure. A primary plan is to prepare queenside expansion with ...a6 and ...b5 to challenge White's central grip.",
-        "White may try to provoke weaknesses in Black's camp by maneuvering the queen and bishop, sometimes preparing a timely e3-e4 pawn break.",
-        "Black often looks to neutralize White's active Bf4, either by challenging it or preparing to trade it, and then create counterplay against the d4-pawn."
+        "White: Finish development with e3, Be2 and O-O, and use h3 to give the f4-bishop a retreat square.",
+        "Black: Take with ...dxc4, and when the queen recaptures chase it with ...b5 to gain time and queenside space.",
+        "White: If ...Nh5 attacks the f4-bishop, reply Be5. Driving it away with ...f6 then weakens Black's own kingside.",
+        "Black: Go after the f4-bishop with ...Nh5. Trading a knight for it gives Black the bishop pair."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:48:48.670Z"

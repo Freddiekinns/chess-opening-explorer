@@ -47879,7 +47879,7 @@
       "ct": "Nimzo-Indian Defense, Huebner Variation"
     },
     "analysis_json": {
-      "description": "The Rubinstein Variation of the Nimzo-Indian leads to a strategically rich and complex middlegame, often revolving around an Isolated Queen's Pawn (IQP) for White. White accepts this structural feature in exchange for a space advantage and active piece play, aiming to build a kingside attack. Black, in turn, seeks to blockade the d4-pawn, control the d5-square, and exploit the pawn's inherent weakness in the long run. This opening is perfect for strategic players who enjoy maneuvering and understanding the nuances of pawn structures.",
+      "description": "White has pawns side by side on c4 and d4 and has just asked the bishop on b4 what it wants to do. Black can take on c3 or step back to e7. The next few moves are about the d5-square. If White can push the d-pawn there quickly, it gains space and cramps Black. If Black gets in ...d5 first, a trade of pawns there usually leaves White's d4-pawn isolated, and it can become a long-term target. White has a slight edge.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47919,10 +47919,10 @@
         "Space Advantage vs. Structural Weakness"
       ],
       "common_plans": [
-        "White: Utilize the central space and active pieces to build a kingside attack, often aiming to place a knight on the e5 outpost and prepare the d4-d5 pawn break.",
-        "Black: Blockade the isolated d4-pawn, control the key d5-square, and exchange pieces to transition into a favorable endgame where the pawn becomes a chronic weakness.",
-        "White: Develop rapidly, using the open e-file and central pawn to generate initiative before Black can consolidate and organize pressure.",
-        "Black: Exert pressure on the d4-pawn and the c-file, often rerouting a knight via d7 to b6 to target the pawn."
+        "White: If the bishop retreats, push d5 before Black can block the pawn. It gains space and opens the game for White's pieces.",
+        "Black: Retreat with ...Be7 and play ...d5 when possible. If White trades pawns there, d4 is left isolated and Black can put a knight in front of it on d5.",
+        "White: Move the e2-knight to f4. That lets the f1-bishop out and adds to the control of d5.",
+        "Black: If White's pawn reaches d5, trade it off and give the bishop an active square on c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:37:32.018Z"
@@ -52937,7 +52937,7 @@
     "name": "Nimzo-Indian: Main Line, 6...b6 7.O-O Bb7 8.cxd5",
     "scid": "E52",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a strategically complex and balanced game. By exchanging on d5, White clarifies the central pawn structure, creating a symmetrical d4-d5 setup and shifting the focus to a sophisticated maneuvering battle. The game revolves around the critical e4-square, with both sides vying for control, making it ideal for patient, strategic players who excel at piece placement and long-term planning.",
+      "description": "White trades pawns on d5, and Black almost always takes back with the e-pawn. That leaves a pawn on d4 facing a pawn on d5 and gives both sides an outpost: White looks at e5, Black at e4. Black's bishop on b7 is solid but a little shut in behind its own pawn. White usually asks the other bishop, on b4, where it is going. The game is balanced and calm, and White is only slightly more comfortable.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -52978,10 +52978,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Play a3 to force the bishop, followed by Qc2 to prepare the e3-e4 pawn break, seizing central space.",
-        "Black: Control the e4-square with pieces (...Nbd7, ...Qe7), complete development, and challenge White's central ambitions.",
-        "White: Develop pieces harmoniously and seek a small, lasting advantage through superior piece coordination.",
-        "Black: Reroute the f6-knight to support the center or prepare queenside counterplay, often targeting the c-file."
+        "White: After ...exd5, play a3 to question the b4-bishop. If it retreats, gain queenside space with the b-pawn.",
+        "Black: Recapture with ...exd5, develop with ...Nbd7 and ...Re8, and put a knight on e4.",
+        "White: Put a knight on e5 and support it with f4, so that together with the d3-bishop it points at Black's king.",
+        "Black: Prepare ...c5 to challenge the d4-pawn. If Black then trades pawns on d4, the c-file opens for the rooks."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:05:23.231Z"

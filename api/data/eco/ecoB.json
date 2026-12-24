@@ -22259,7 +22259,7 @@
     "name": "Alekhine: Modern, Main Line, 8.Nc3",
     "scid": "B05r",
     "analysis_json": {
-      "description": "This main line of the Alekhine Defense leads to a strategically rich and dynamic middlegame. White leverages a significant space advantage granted by the e5 and d4 pawns, aiming for central domination and a kingside attack. Black, in turn, accepts a more cramped position with the goal of methodically undermining White's pawn center, creating weaknesses to exploit. The opening is perfect for players who enjoy a complex strategic fight where understanding pawn breaks and piece coordination is paramount.",
+      "description": "Alekhine's Defence dares White to build a big centre, and White has done exactly that. The pawns on c4, d4 and e5 push Black's pieces back and leave the knight on b6 with little to do. Black's hope is that such a wide centre is hard to hold. The bishop on g4 pesters one of its defenders, the knight on f3, and the pawn on d6 already nibbles at e5. White has a real space advantage. If Black can swap a few pieces, though, the pawns can turn into targets.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -22299,10 +22299,10 @@
         "Control of Key Squares"
       ],
       "common_plans": [
-        "White: Solidify the center with moves like Be3, use the space advantage to organize an attack, and play h3 to challenge the g4 bishop.",
+        "White: Solidify the centre with moves like Be3, use the space advantage to organise an attack, and play h3 to challenge the g4 bishop.",
         "Black: Prepare the ...c5 pawn break, often after exchanging on e5 (...dxe5), to challenge White's central control.",
-        "White: Control the d5 square and prevent Black's counterplay, aiming to convert the space advantage into a tangible attack or a favorable endgame.",
-        "Black: Complete development, castle, and seek to trade pieces to relieve the cramped position and neutralize White's initiative."
+        "White: Release the tension with exd6 at a good moment, then play b3 to hold c4 and keep the b6-knight out of play.",
+        "Black: Castle and play ...Nc6 to attack d4 and e5, with ...Bxf3 ready to remove a defender."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:32:46.982Z"
@@ -27519,7 +27519,7 @@
     "moves": "1. e4 d6 2. d4 Nf6 3. Nc3 Nbd7 4. g4",
     "name": "Lion Defense: Bayonet Attack",
     "analysis_json": {
-      "description": "The Bayonet Attack is a highly aggressive and direct attempt by White to seize a kingside space advantage and challenge Black's solid setup. The characteristic 4.g4 thrust immediately creates a sharp, tactical game where White aims for a quick attack, while Black must respond precisely to counter-attack or neutralize the pressure. This opening is ideal for fearless, tactical players who enjoy taking the initiative and navigating complex, unbalanced positions from the very start.",
+      "description": "The Lion is a slow, coiled set-up, and White tries to poke it before it's ready. The pawn on g4 isn't there for show. White wants to push it again and drive the knight away from f6, which would leave Black tangled up. Black does best to deal with that at once, usually by playing ...h6, and only then turn to the centre. White gets extra space on the kingside but has fewer pawns at home to shelter a king. White has the easier game.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -27560,10 +27560,10 @@
         "Provocation"
       ],
       "common_plans": [
-        "White: Continue the kingside pawn storm with h4-h5 to open lines against the Black king.",
+        "White: Push g5 to drive the f6-knight away, then gain more space with h4.",
         "White: Develop pieces to support the attack, often with Bg2, Qe2, and sometimes castling long.",
-        "Black: Immediately challenge the g4-pawn with a move like ...h5, or prepare a central break with ...e5.",
-        "Black: Develop quickly to defend the kingside and exploit the weaknesses created by White's pawn advance."
+        "Black: Play ...h6 to hold up g5, so that the knight can stay on f6.",
+        "Black: With the kingside under control, strike in the centre with ...e5 and support it with ...c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:01:59.228Z"
@@ -45944,7 +45944,7 @@
     "name": "Caro-Kann: Panov-Botvinnik, 5...g6, Main Line, 8.Be2 Nbd7",
     "scid": "B14h",
     "analysis_json": {
-      "description": "This line of the Panov-Botvinnik Attack leads to a theoretically rich and dynamically unbalanced struggle. White accepts an Isolated Queen's Pawn (IQP) on d5 in exchange for a space advantage and active piece play, while Black fianchettoes the king's bishop to exert long-term pressure on the center. The resulting middlegames are sharp and double-edged, ideal for players who enjoy complex strategic battles where understanding the trade-off between dynamic potential and static weaknesses is paramount.",
+      "description": "White has grabbed a pawn on d5, and the next few moves are about whether it can be kept. Black isn't worried. White's two pawns on the d-file are doubled, and Black's knights are lining up to attack the front one. The knight on d7 is on its way to b6 for this reason. White usually puts a bishop on f3 to defend. If White holds on, the pawn takes away good squares from Black's pieces. If not, Black gets an easy game against the pawn left on d4.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -45986,10 +45986,10 @@
         "Fianchetto Pressure"
       ],
       "common_plans": [
-        "White's Plan: Use the space advantage to build a kingside attack, often with pieces on f3, g4, and h4, while maintaining control of the d4 square.",
-        "Black's Plan: Blockade the d5 pawn (often with ...Nb6), pressure it with the g7-bishop, and aim to exchange pieces to reach a favorable endgame.",
-        "White's Plan: Prevent Black from achieving a successful blockade and exploit open files for the rooks.",
-        "Black's Plan: Create counterplay against White's extended position, often on the queenside or by directly challenging White's central control."
+        "White's Plan: Defend the extra pawn with Bf3 and bring the king's knight to e2, then castle.",
+        "Black's Plan: Play ...Nb6 so that two knights and the queen attack d5, then trade off a defender with ...Bg4.",
+        "White's Plan: Meet ...Nb6 with a4, planning to push the pawn on to a5 and drive the knight away.",
+        "Black's Plan: Once the d5-pawn has been won back, keep a knight on that square to block the isolated pawn on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:36:14.935Z"
@@ -55864,7 +55864,7 @@
     "moves": "1. e4 c5 2. d4 cxd4 3. Qxd4 Nc6 4. Qd1 Nf6 5. Bc4",
     "name": "Sicilian Defense: Coles Sicilian Gambit",
     "analysis_json": {
-      "description": "The Coles Sicilian Gambit is a rare and highly speculative offshoot of the Sicilian Defense. White offers a central pawn with 5. Bc4, aiming to lure Black into tactical complications after 5...Nxe4 6. Bxf7+ Kxf7 7. Qd5+. This opening is a pure surprise weapon, leading to a sharp, unbalanced game where White hopes to exploit the exposed Black king in exchange for the pawn and a slight developmental lag. It is best suited for aggressive, tactical players who enjoy chaotic positions and are willing to play objectively dubious lines for practical chances.",
+      "description": "The Coles Gambit sets a small trap. White leaves the pawn on e4 undefended and hopes Black will take it with the knight. White then gives up the bishop on f7, checks on d5 with the queen and picks up the knight on e4. Nobody has lost anything, but Black's king can no longer castle. It looks promising for White. In fact Black's strong pawns in the centre matter more than the king's awkward spot, and Black stands slightly better. It's best kept for quick games.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -55905,10 +55905,10 @@
         "Punishing Premature Attacks"
       ],
       "common_plans": [
-        "For White, the main plan is to sacrifice the e-pawn to expose the Black king with the Bxf7+ and Qd5+ sequence, followed by a rapid attack.",
-        "White aims to maintain the initiative at all costs, preventing Black from consolidating their extra pawn and central advantage.",
-        "For Black, the primary goal is to accept the gambit with 5...Nxe4, carefully navigate the tactical threats, and then use the extra pawn and better structure to win.",
-        "Black should aim to complete development, secure their king, and trade pieces to neutralize White's attack, transitioning into a favorable middlegame or endgame."
+        "White: If Black plays ...Nxe4, win the knight back with Bxf7+ and Qd5+, leaving Black's king unable to castle.",
+        "White: If Black declines, protect the e4-pawn with Nc3, develop the other knight and castle.",
+        "Black: Take on e4 and, when White's queen recaptures there, hit it with ...d5 to build a broad pawn centre.",
+        "Black: Or decline with ...e6 and ...d5, which opens the centre and gains time on the c4-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:07:06.439Z"
@@ -82648,7 +82648,7 @@
     "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 O-O 8.Bb3 a5 9.a4",
     "scid": "B35m",
     "analysis_json": {
-      "description": "This variation of the Accelerated Dragon leads to a strategically complex and double-edged game. White's classical setup with the bishop on b3 aims for central control and kingside pressure, while Black's fianchetto and the ...a5 push seek queenside space and counterplay. The resulting positions are rich in plans for both sides, suiting players who enjoy a dynamic blend of long-term strategy and sharp tactical possibilities.",
+      "description": "Black's pawn went to a5 to threaten the bishop on b3, and White stopped it with a pawn on a4. Both moves leave something behind. White can now plant a knight on b5, and no black pawn will easily chase it. Black gets the same on b4. The rest looks like a normal Accelerated Dragon, with Black's bishop strong on the long diagonal and White holding more space. There is also a trick with ...Ng4, so White has to be careful before playing on autopilot. White is a little better.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -82690,9 +82690,9 @@
       ],
       "common_plans": [
         "White: Initiate a kingside attack with f2-f4-f5, control the d5-square, and use the space advantage.",
-        "Black: Prepare the ...d6-d5 pawn break, create queenside counterplay against the a4-pawn, and utilize the b4-square as an outpost for a knight.",
-        "White: Reposition the d4 knight (e.g., to c2 or e2) to support the center and prepare for future action.",
-        "Black: Use the g7-bishop to exert long-range pressure on White's center and queenside."
+        "Black: Play ...d6, then put a knight on b4, where White's pawns can hardly chase it, and prepare ...d5.",
+        "White: Play Ndb5, where the a4-pawn supports the knight and no black pawn can easily drive it away.",
+        "Black: Try ...Ng4 to swap pieces: if White's queen takes the knight, ...Nxd4 wins a piece back and attacks the b3-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:38:23.801Z"

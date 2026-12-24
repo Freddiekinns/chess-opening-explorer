@@ -28663,7 +28663,7 @@
     "name": "French: Winawer, 6...Ne7 7.h4 Nbc6",
     "scid": "C18i",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a battleground for aggressive and theoretically well-prepared players. White's 7.h4 signals a direct and ambitious kingside attack, aiming to rip open lines towards the black king. Black's setup with ...Ne7 and ...Nbc6 is a flexible and resilient response, preparing to challenge White's center and launch counterplay on the queenside. The resulting positions are exceptionally sharp and double-edged, suiting players who thrive in complex, tactical struggles where the initiative is paramount.",
+      "description": "White has the bishop pair and more space in this Winawer, and the h-pawn is on its way up the board. The aim is to push it to h5 or even h6 and loosen the pawns in front of Black's king. Black hasn't castled yet and may not want to go kingside at all. Black's own play comes against the centre and the doubled c-pawns, which White can't easily protect while attacking. Each side is strong on a different wing.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -28705,9 +28705,9 @@
       ],
       "common_plans": [
         "White: Execute a kingside pawn storm with h4-h5-h6, often supported by Qg4, to expose the black king.",
-        "White: Use the bishop pair and central space advantage to restrict Black's pieces and build pressure.",
-        "Black: Undermine White's center with moves like ...c4 or a timely ...f6 pawn break.",
-        "Black: Launch a queenside counterattack with ...Qb6, targeting White's weak pawns on c3 and d4."
+        "White: Develop with Nf3 and Bd3. The knight protects d4 and the bishop points at Black's kingside.",
+        "Black: Attack the c3-pawn with ...Qa5, then play ...Bd7 and castle queenside, away from White's h-pawn.",
+        "Black: Trade with ...cxd4 to press down the c-file on the c2-pawn, and prepare ...f6 to challenge the pawn on e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:25:43.343Z"
@@ -155861,7 +155861,7 @@
     "name": "Two Knights Defence:Morphy Variation",
     "scid": "C58c",
     "analysis_json": {
-      "description": "The Morphy Variation is the main line and most respected response to White's aggressive 4. Ng5, leading to a sharp and highly theoretical battle. Black sacrifices a pawn to displace White's pieces and seize the initiative, resulting in complex, unbalanced positions where precise calculation is paramount. This opening is perfect for dynamic players who are well-prepared and thrive in tactical complications where both sides have clear chances.",
+      "description": "In this Two Knights line White holds on to the extra pawn with d3, and Black gets a strong pawn on e4 in return. That pawn attacks the knight on f3, although for the moment it's pinned by White's queen against the king on e8. Black has just taken the bishop on c4, and White will recapture. Black then has the bishop pair and quick development, while White has an extra but rather clumsy pawn. Black's active pieces give full value for the pawn.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -155904,10 +155904,10 @@
         "Exploiting Pins"
       ],
       "common_plans": [
-        "White: After 9. dxc4, White aims to consolidate the strong pawn center, develop pieces (Be3, O-O), and use the open d-file to pressure Black's position.",
-        "Black: Black's primary plan is to resolve the pin on the e-file with ...Be7, castle kingside, and challenge White's central control. The knight on a5 is often rerouted back into the game via c6 or b7.",
-        "White: A key idea is to restrain Black's counterplay, neutralize the active black pieces, and convert the central space advantage into a lasting edge.",
-        "Black: Generate counterplay against White's king, often by challenging the f2 pawn and creating threats along the f-file after castling."
+        "White: Recapture with dxc4, then play h3 to keep Black's bishop off g4 before finding a new square for the f3-knight.",
+        "Black: Develop with ...Bc5 and castle. Once the king leaves the e-file, the e4-pawn really does threaten the f3-knight.",
+        "White: Move the f3-knight to h2, castle, and offer Be3 to trade off Black's active bishop on c5.",
+        "Black: After castling, put a rook behind the e4-pawn, and use ...b5 or ...c6 to break up White's queenside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:14:38.133Z"

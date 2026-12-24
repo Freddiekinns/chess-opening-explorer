@@ -51709,7 +51709,7 @@
       "icsbot": "Bremen-Hort Variation, English "
     },
     "analysis_json": {
-      "description": "The Bremen-Hort Variation is a dynamic and challenging line within the Symmetrical English. By playing 6...Be6, Black immediately puts pressure on the c4 pawn and contests the critical d5 square, steering the game away from quieter, purely strategic channels. This opening leads to a complex, maneuvering game where both sides fight for central control and the initiative, suiting players who appreciate subtle positional battles and are comfortable with flexible pawn structures.",
+      "description": "In this English, White has put the bishop on g2, the pawn on e3 and a knight on e2, a compact set-up that is ready for d4. Black has a pawn on e5 and a bishop on g7, much as White would in a Closed Sicilian. The bishop on e6 attacks the pawn on c4 and can also help to swap off White's strong bishop. White usually plays in the centre and on the queenside. Black often looks to the kingside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -51750,7 +51750,7 @@
       ],
       "common_plans": [
         "White: Prepare and execute the d2-d4 pawn break, often after b3. Occupy the d5 square with a knight (Nd5). Expand on the queenside with a3 and b4.",
-        "Black: Maintain pressure on c4 to provoke weaknesses. Prepare the ...d6-d5 pawn break. Reposition the bishop from e6 to f5 to increase central influence. Challenge White's queenside with ...a5-a4."
+        "Black: Play ...Qd7 and ...Bh3 to trade off the g2-bishop, which weakens the light squares round White's king. Then ...f5 gains kingside space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:09:23.686Z"
@@ -136138,7 +136138,7 @@
     "moves": "1. d4 f5 2. Nf3 e5",
     "name": "Dutch Defense: Omega-Isis Gambit",
     "analysis_json": {
-      "description": "The Omega-Isis Gambit is a rare and highly aggressive offshoot of the Dutch Defense, where Black immediately sacrifices a pawn to challenge White's central control. This opening leads to a sharp, tactical, and unbalanced game, designed to seize the initiative and disrupt standard development. It is a surprise weapon best suited for audacious players who enjoy taking risks and are comfortable navigating complex, double-edged positions.",
+      "description": "The Omega-Isis Gambit adds a second pawn thrust to the Dutch and gives a pawn away straight off. It copies the Englund Gambit's idea of tempting White's d-pawn to e5, but here Black has already loosened the king's cover with ...f5. After White takes, Black has no quick threats and the pawn on e5 gets in the way of normal development. White is close to winning with straightforward moves. It's a surprise weapon for fast games and not much more.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -136180,8 +136180,8 @@
         "Rapid Development vs. Material Deficit"
       ],
       "common_plans": [
-        "For Black, the main plan is to use the open e-file and rapid development (...Nc6, ...d6) to generate immediate pressure against White's center, particularly the e5-pawn if White accepts the gambit.",
-        "For White, the goal is to accept the gambit with 3.dxe5, consolidate the central pawn advantage, and carefully neutralize Black's initiative while exploiting the inherent weaknesses in Black's kingside structure."
+        "Black: Attack the pawn on e5 with ...Nc6 and offer to trade it off with ...d6, hoping for quick development in return.",
+        "White: Take with dxe5, then develop with Bf4 and e3. The bishop protects the extra pawn, and Black's king has few defenders."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:24:44.706Z"
@@ -152700,7 +152700,7 @@
       "chronos": "Dutch: Ilyin-Genevsky, Winter variation"
     },
     "analysis_json": {
-      "description": "The Winter Variation is a sharp and direct attempt by White to challenge Black's central ambitions in the Ilyin-Zhenevsky Dutch. By preparing the e2-e4 pawn break with 8. Re1, White aims to seize the initiative and open the center, often leading to complex, tactical middlegames. This opening is for players who enjoy a tense, double-edged struggle where a deep understanding of central pawn structures and dynamic piece play is crucial.",
+      "description": "In this Classical Dutch, Black has moved the queen to e8, planning to swing it to h5 and attack. White replies in the centre. The rook on e1 supports a push of the e-pawn, which would open the position where Black's pawns are weakest. Black has to decide quickly whether to stop that push or carry on with the attack. White has the better chances if the centre opens, while Black's attack can be dangerous if White is slow.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -152739,10 +152739,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Execute the e2-e4 pawn break under favorable conditions, often after preparing with moves like Qc2. If e4 is difficult, White may expand on the queenside with b4.",
-        "Black: Prepare and execute the ...e6-e5 pawn push to solidify central control. Launch a kingside attack with moves like ...g5-g4, ...Qh5, and bringing rooks into the attack.",
-        "White: Reposition the f3-knight (e.g., to e1) to support the center and prepare for Black's kingside expansion.",
-        "Black: Control the e4-square to prevent White's main break, often by challenging White's control with moves like ...Nc6 or ...Qh5."
+        "White: Execute the e2-e4 pawn break under favourable conditions, often after preparing with moves like Qc2. If e4 is difficult, White may expand on the queenside with b4.",
+        "Black: Play ...Ne4 to stop White's e-pawn in its tracks. If the knight is taken, the f-pawn recaptures and gives the f8-rook a half-open file.",
+        "White: Once White's e-pawn has been exchanged for Black's f-pawn, use the e1-rook against the backward pawn on e6.",
+        "Black: Bring the queen over with ...Qh5 and add ...Nc6, so that White has kingside threats to watch while preparing to advance the e-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:17:31.499Z"

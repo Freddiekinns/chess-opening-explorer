@@ -90,7 +90,7 @@ describe('Practice on a short line', () => {
     await openPractice('?lab=longer');
     await screen.findByRole('region', { name: /Practise King's Pawn Game/ });
     expect(document.body).toHaveTextContent(
-      "It goes on into the King's Knight Opening: Normal Variation, with the moves played most at Intermediate level."
+      "It goes on into the King's Knight Opening: Normal Variation, with popular moves at Intermediate level."
     );
     expect(pliesPractised()).toBe(4);
     // The test is the longer line's, not the one-move page's, which has none.
@@ -124,7 +124,7 @@ describe('Practice on a short line', () => {
     await screen.findByRole('region', { name: /Practise King's Pawn Game/ });
     await act(async () => setMyLevel('2200'));
     expect(calls('/practice-line/')).toHaveLength(1);
-    expect(document.body).toHaveTextContent('with the moves played most at Intermediate level');
+    expect(document.body).toHaveTextContent('with popular moves at Intermediate level');
   });
 
   test('pressing Practice while the line is on its way waits for it, and asks once', async () => {
@@ -139,5 +139,25 @@ describe('Practice on a short line', () => {
     await screen.findByRole('region', { name: /Practise King's Pawn Game/ });
     expect(pliesPractised()).toBe(4);
     expect(calls('/practice-line/')).toHaveLength(1);
+  });
+
+  // Critic, night 13: a new level's line landed under an open practice, whose
+  // surprises belonged to the old one, and the page crashed on an illegal move.
+  test('a line that arrives after practice opens does not replace the one in hand', async () => {
+    await openPractice('?lab=longer');
+    await screen.findByRole('region', { name: /Practise King's Pawn Game/ });
+    await act(async () => screen.getByRole('button', { name: 'Close practice' }).click());
+    let arrive = () => {};
+    practiceLine = () =>
+      new Promise((resolve) => {
+        const data = { ...LINE, moves: ['c5', 'Nf3'], end: { fen: 'g', name: 'Sicilian Defense' } };
+        arrive = () => resolve({ ok: true, json: async () => ({ success: true, data }) });
+      });
+    await act(async () => setMyLevel('2200'));
+    const [button] = await screen.findAllByRole('button', { name: /Practice/ });
+    await act(async () => button.click());
+    await act(async () => arrive());
+    expect(document.body).not.toHaveTextContent('Sicilian Defense');
+    expect(document.body).toHaveTextContent('Intermediate level');
   });
 });

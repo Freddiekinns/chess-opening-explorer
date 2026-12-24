@@ -49,10 +49,12 @@ function forPage(fen, level) {
   };
 }
 
-/** Whether a page has anything to test at a level. */
-function hasTest(fen, level) {
+/** The sides a page has something to test at a level: a surprise is for one side. */
+function testSides(fen, level) {
   const { puzzles, surprises } = forPage(fen, level);
-  return puzzles.white.length + puzzles.black.length > 0 || !!surprises?.items?.length;
+  return ['white', 'black'].filter(
+    (side) => puzzles[side].length > 0 || (surprises?.side === side && surprises.items.length > 0)
+  );
 }
 
 /**
@@ -100,4 +102,4 @@ function solvingMove(p) {
   return p.moves[1];
 }
 
-module.exports = { LEVELS, forPage, hasTest, reset };
+module.exports = { LEVELS, forPage, testSides, reset };

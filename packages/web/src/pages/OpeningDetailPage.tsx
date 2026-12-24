@@ -605,6 +605,7 @@ const OpeningDetailPage: React.FC = () => {
   const nextLine = nextChild
     ? {
         name: nextChild.name,
+        branch: longer?.next?.branch,
         // Tree labels come as both "4...Nf6" and "6. cxd4".
         move: nextChild.move.replace(/\.\s+/, '.'),
         onGo: (side: 'white' | 'black') => {
@@ -1262,7 +1263,20 @@ const OpeningDetailPage: React.FC = () => {
               onBandChange={(next) => saveMyLevel(next, 'detail')}
               onClose={closePlayThrough}
               panelSlot={isMobile ? null : practiceSlot}
-              onPlans={commonPlans.length > 0 ? readPlans : undefined}
+              onPlans={
+                longer
+                  ? () => {
+                      // Replaces practice's own entry, so Back returns to this page.
+                      openedPlayThrough.current = false;
+                      navigate(`/opening/${encodeURIComponent(longer.end.fen)}${location.search}`, {
+                        replace: true,
+                        state: {},
+                      });
+                    }
+                  : commonPlans.length > 0
+                    ? readPlans
+                    : undefined
+              }
               next={nextLine}
               initialSide={
                 locationState.playThroughSide === 'white' ||

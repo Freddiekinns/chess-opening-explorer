@@ -33,18 +33,34 @@ describe('practice-line-service', () => {
     const line = from(E4, { e4: { e5: 600, c5: 400 }, 'e4 e5': { Nf3: 1000 } });
     expect(line.moves).toEqual(['e5', 'Nf3']);
     expect(line.end).toEqual({ fen: at('e4 e5 Nf3'), name: "King's Knight Opening" });
-    expect(line.next).toBeNull();
+  });
+
+  test('one move more is no longer a line: only one side would have it to play', () => {
+    expect(from(E4, { e4: { e5: 1000 } })).toBeNull();
+  });
+
+  test('from an end with nothing named after it, the finish goes back to the last fork', () => {
+    const line = from(E4, { e4: { e5: 600, c5: 400 }, 'e4 e5': { Nf3: 1000 } });
+    expect(line.next).toMatchObject({ name: 'Sicilian Defense', branch: true });
+  });
+
+  test('a rare named move after the end still beats going back', () => {
+    const map = { ...E4, 'e4 e5 Nf3': [node('e4 e5 Nf3 h5', 'Rare')] };
+    const line = from(map, { e4: { e5: 600, c5: 400 }, 'e4 e5': { Nf3: 1000 } });
+    expect(line.next).toMatchObject({ name: 'Rare', branch: false });
   });
 
   test('goes by the level, not by the order of the tree', () => {
-    const line = from(E4, { e4: { e5: 400, c5: 600 } });
-    expect(line.moves).toEqual(['c5']);
-    expect(line.end.name).toBe('Sicilian Defense');
+    const map = { ...E4, 'e4 c5': [node('e4 c5 Nf3', 'Open Sicilian')] };
+    const line = from(map, { e4: { e5: 400, c5: 600 }, 'e4 c5': { Nf3: 1000 } });
+    expect(line.moves).toEqual(['c5', 'Nf3']);
+    expect(line.end.name).toBe('Open Sicilian');
   });
 
   test('stops where the named moves are rare, or there are too few games to say', () => {
-    const rare = { e4: { e5: 900, c5: 100 }, 'e4 e5': { Nc3: 900, Nf3: 100 } };
-    expect(from(E4, rare).moves).toEqual(['e5']);
+    const map = { ...E4, 'e4 e5 Nf3': [node('e4 e5 Nf3 h5')] };
+    const rare = { e4: { e5: 1000 }, 'e4 e5': { Nf3: 1000 }, 'e4 e5 Nf3': { Nc6: 900, h5: 100 } };
+    expect(from(map, rare).moves).toEqual(['e5', 'Nf3']);
     expect(from(E4, { e4: { e5: 300, c5: 100 } })).toBeNull();
   });
 
@@ -58,7 +74,7 @@ describe('practice-line-service', () => {
     }
     const line = from(map, games, 'a3');
     expect(line.moves).toEqual(['a6', 'b3', 'b6', 'c3', 'c6', 'd3']);
-    expect(line.next.fen).toBe(at(sans.slice(0, 8).join(' ')));
+    expect(line.next).toMatchObject({ fen: at(sans.slice(0, 8).join(' ')), branch: false });
   });
 
   test('a name several moves on is not a next move, even when its last move is legal now', () => {

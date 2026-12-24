@@ -20,8 +20,8 @@ export interface LongerLine {
   moves: string[];
   /** The named position they reach. */
   end: { fen: string; name: string };
-  /** The most played named move from there, for the finish. */
-  next: { fen: string; name: string; move: string } | null;
+  /** For the finish: a named move on from there, or (`branch`) one off the line before it. */
+  next: { fen: string; name: string; move: string; branch: boolean } | null;
   /** The position whose test fits: the end's, or the page's when the end has none. */
   testFen: string;
   /** The level whose moves these are. */
@@ -47,19 +47,30 @@ export function useLongerLine(
   // The request in flight or answered, so pressing Practice while one runs
   // neither drops it nor sends another.
   const asked = useRef<string | null>(null);
+  const held = useRef(false);
+  held.current = hold && got?.fen === fen;
   useEffect(() => {
     if (!wanted || !fen) return;
     const key = `${level} ${fen}`;
-    if (asked.current === key || (hold && asked.current?.endsWith(` ${fen}`))) return;
+    if (asked.current === key || held.current) return;
     asked.current = key;
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), WAIT_MS);
     fetch(`/api/openings/practice-line/${encodeURIComponent(fen)}?level=${level}`, {
-      signal: AbortSignal.timeout(WAIT_MS),
+      signal: abort.signal,
     })
       .then((r) => (r.ok ? r.json() : null))
       .then((body: { data?: Omit<LongerLine, 'level'> | null } | null) => body?.data ?? null)
       .catch(() => null)
       .then((data) => {
+        clearTimeout(timer);
         if (asked.current !== key) return;
+        // Practice opened on the line in hand while this one was on its way: its
+        // moves must not change now. Asked for again once practice closes.
+        if (held.current) {
+          asked.current = null;
+          return;
+        }
         setGot({ fen, line: data?.moves?.length ? { ...data, level } : null });
       });
   }, [wanted, fen, level, hold]);

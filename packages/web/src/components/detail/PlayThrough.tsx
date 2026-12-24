@@ -69,14 +69,14 @@ interface Props {
   /** Set when `moves` goes past the page's own line: where to, and whose moves. */
   longer?: { end: { fen: string; name: string }; level: string } | null;
   /** The most played named line from here, offered when the session ends. */
-  next?: { name: string; move: string; onGo: (side: Side) => void } | null;
+  next?: { name: string; move: string; branch?: boolean; onGo: (side: Side) => void } | null;
   /** The side carried over from the previous line's session, if any. */
   initialSide?: Side;
   /** Told when the learner switches sides, so reopening keeps the choice. */
   onSideChange?: (side: Side) => void;
   /** Where the steps go instead of under the board: the page's right column on desktop. */
   panelSlot?: HTMLElement | null;
-  /** Back to the page's plans for the line, from the finish. */
+  /** Back to the page's plans for the line, from the finish; or to the longer line's page. */
   onPlans?: () => void;
 }
 
@@ -1030,13 +1030,6 @@ export default function PlayThrough({
             <>
               <p>
                 Watch the line as <strong>{sideName(side)}</strong>.
-                {longer && (
-                  <>
-                    {' '}
-                    It goes on into the {longer.end.name}, with the moves played most at{' '}
-                    {BANDS.find((b) => b.id === longer.level)?.label} level.
-                  </>
-                )}
               </p>
               <div className={styles.row}>
                 <button type="button" className={styles.primary} onClick={restartWatch}>
@@ -1047,6 +1040,12 @@ export default function PlayThrough({
               <button type="button" className={styles.skip} onClick={startMemory}>
                 Know it already? Skip to playing it from memory
               </button>
+              {longer && (
+                <p className={styles.muted}>
+                  It goes on{longer.end.name !== name && ` into the ${longer.end.name}`}, with
+                  popular moves at {BANDS.find((b) => b.id === longer.level)?.label} level.
+                </p>
+              )}
             </>
           )}
           {(playing || held) && (
@@ -1205,7 +1204,7 @@ export default function PlayThrough({
           <p className={styles.meta}>
             Puzzle {pIndex + 1} of {puzzles.length} · rated {puzzle.rating} · move{' '}
             {puzzle.fen.split(' ')[5]} of a Lichess game in the{' '}
-            {variationOf(longer?.end.fen === fen ? longer.end.name : name)}
+            {longer?.end.fen === fen ? longer.end.name.split(',')[0] : variationOf(name)}
           </p>
           {/* Each prompt keeps two lines' room, so the box holds its height
               from one to the next (owner, 2026-12-13). */}
@@ -1271,7 +1270,7 @@ export default function PlayThrough({
             </strong>{' '}
             {doneSummary}.
           </p>
-          {branches.length + puzzles.length === 0 && (
+          {!longer && branches.length + puzzles.length === 0 && (
             <p className={styles.muted}>We don&apos;t have puzzles for this line yet.</p>
           )}
           {/* The way back leads (owner, 2026-12-13, over critique F19: the main
@@ -1283,7 +1282,13 @@ export default function PlayThrough({
           </div>
           {next && (
             <div className={styles.next}>
-              <p className={styles.muted}>Next, the line most players go into from here:</p>
+              <p className={styles.muted}>
+                {!longer
+                  ? 'Next, the line most players go into from here:'
+                  : next.branch
+                    ? 'Next, another popular way to play it:'
+                    : 'Next, one move further:'}
+              </p>
               <button
                 type="button"
                 className={`${styles.ghost} ${styles.nextLine}`}
@@ -1326,7 +1331,7 @@ export default function PlayThrough({
                   onPlans();
                 }}
               >
-                Read the plans for this line
+                {longer ? `Read about the ${longer.end.name}` : 'Read the plans for this line'}
               </button>
             )}
           </div>

@@ -332,8 +332,10 @@ router.get('/practice-line/:fen', (req, res) => {
   res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
   const { fen } = req.params;
   const line = playOn(treeService, positionStats, fen, level);
-  // The test for where the line ends, unless only the page has one.
-  const testFen = line && playThrough.hasTest(line.end.fen, level) ? line.end.fen : fen;
+  // The test for where the line ends, unless a side would lose the page's by it.
+  const ends = line ? playThrough.testSides(line.end.fen, level) : [];
+  const covers = playThrough.testSides(fen, level).every((side) => ends.includes(side));
+  const testFen = ends.length > 0 && covers ? line.end.fen : fen;
   res.json({ success: true, data: line && { ...line, testFen } });
 });
 

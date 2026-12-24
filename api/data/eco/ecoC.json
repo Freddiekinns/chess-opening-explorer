@@ -27767,7 +27767,7 @@
     "name": "French: Winawer, Bogoljubow, 5...Ne7 6.a3",
     "scid": "C17h",
     "analysis_json": {
-      "description": "The Winawer with 5.Bd2 followed by 6.a3 is a highly strategic and complex system. White sidesteps immediate sharp lines to create a rich positional battle where they gain the bishop pair and a strong center in exchange for a doubled, potentially weak pawn structure. The game becomes a long-term struggle over pawn breaks and the activity of the minor pieces, suiting players who enjoy deep strategic planning and navigating imbalanced positions.",
+      "description": "White's quiet bishop move on the last turn pays off here. In the main Winawer, White ends up with doubled c-pawns when Black takes on c3. In this version the bishop can take back, so the pawns stay healthy. Black in turn has an easier life, because White's bishop isn't very active behind its own pawns. Black now has to decide between trading on c3 and stepping back with the bishop. The centre is tense, and Black's queenside play against d4 comes quickly.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -27809,8 +27809,8 @@
         "Kingside Attack vs. Queenside Pressure"
       ],
       "common_plans": [
-        "White: After ...Bxc3 bxc3, use the bishop pair and space to build a kingside attack, often supported by f2-f4. Solidify the d4-pawn and use the b-file for queenside pressure.",
-        "Black: Undermine White's center with the ...f6 pawn break. Attack White's doubled c-pawns and blockade the position. Maneuver pieces to strong outposts like c5 or f5 to create counterplay."
+        "White: Recapture on c3 with the bishop to avoid doubled pawns, then develop with Nf3 and Bd3.",
+        "Black: Trade on c3, then play ...b6 and ...Ba6 to swap off the light-squared bishops."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:21:09.362Z"
@@ -161114,7 +161114,7 @@
     "eco": "C80",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Riga Variation is an exceptionally sharp and tactical branch of the Open Ruy Lopez, leading to immediate, concrete complications. Black aggressively challenges White's central control at the cost of creating potential weaknesses, resulting in a double-edged battle where precise calculation is paramount. This opening is perfect for fearless, tactical players who enjoy seizing the initiative and navigating complex, forcing lines from the very beginning.",
+      "description": "The Riga Variation grabs a pawn in the Open Ruy Lopez and dares White to punish it. Both of Black's knights are now in trouble, one pinned on the e-file and the other pinned by the bishop on a4. Black's best answer is to ignore this and point a bishop at White's king. If White takes the knight on c6, a bishop sacrifice on h2 leads by force to an unusual endgame, which most players consider better for White. It's a good surprise weapon, but Black has to know the moves.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -161157,10 +161157,10 @@
         "King in the Center"
       ],
       "common_plans": [
-        "White aims to exploit the pin on the d-file, increase pressure on d5 with moves like Nc3 and Bg5, and target Black's slightly exposed king.",
-        "Black seeks to resolve the central tension favorably, often with ...Bd6, while using superior piece activity to generate counterplay against White's king, particularly on the f2-square.",
-        "Both sides must calculate forcing variations accurately, as the position is volatile and a single tempo can decide the game.",
-        "White often tries to trade pieces to simplify into a better endgame, while Black strives to keep the position complex and maintain attacking chances."
+        "White: Win the pinned e4-knight with f3 if Black plays slowly, or increase the pressure with Nxc6.",
+        "Black: Play 8...Bd6, aiming at h2, and meet 9.Nxc6 with 9...Bxh2+.",
+        "White: After 9.Nxc6 Bxh2+, step to h1 with 10.Kh1 and head for the better endgame.",
+        "Black: After 9.Nxc6 Bxh2+ 10.Kh1, play 10...Qh4, because the bishop on h2 can then move away with a dangerous discovered check."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:41:42.509Z"

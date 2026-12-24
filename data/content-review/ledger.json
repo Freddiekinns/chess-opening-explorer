@@ -55414,5 +55414,65 @@
     "verdict": "fixed",
     "contentHash": "5e46d0e7112860ad",
     "notes": "The e5 'critical outpost' plan was filler, and nothing said that ...Bb7 attacks the e4-pawn, which White must then protect."
+  },
+  "r1bqr1k1/pppn1pbp/3p1np1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQR1K1 w - - 4 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f5bb74254ab01766",
+    "notes": "Called c5 and b4 a 'minority attack' and told Black to play ...f5 without noting the rook has just left f8, which the push needs."
+  },
+  "r1bq1rk1/pppnbppp/4pn2/3p4/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 b - - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f355da639791d5da",
+    "notes": "Overview was generic and didn't say what 7.b3 does; plans were general ('e3-e4')."
+  },
+  "rn1qk2r/ppp1bppp/1n1pp3/4P2b/2PP4/5N1P/PP2BPP1/RNBQ1RK1 w kq - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "84d7912670282146",
+    "notes": "Overview was generic; plans didn't mention that the b6-knight already attacks c4, or Black's ...Bxf3 and ...d5 idea."
+  },
+  "rnb1kb1r/1pq2ppp/p2ppn2/8/2PNP3/3B4/PP2QPPP/RNB2RK1 b kq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b9adac1973528f0b",
+    "notes": "Sent Black's light-squared bishop to e7, a square of the other colour, and White's knight on a needless trip; the b1-knight was not mentioned."
+  },
+  "rnbqk2r/pp2nppp/4p3/2ppP3/1b1P4/P1N5/1PPB1PPP/R2QKBNR b KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "98b4fadb4de420a3",
+    "notes": "Said White accepts doubled c-pawns; the point of 5.Bd2 is that Bxc3 can recapture and avoid them."
+  },
+  "r1bqk1nr/pp2bppp/2n5/2pp2B1/3P4/2N2N2/PP2PPPP/R2QKB1R w KQkq - 4 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "66d61b9613d420d6",
+    "notes": "Described an isolated pawn as already on the board, but the c5-pawn is still beside it; it only appears after dxc5."
+  },
+  "rnbqkb1r/pppppp1p/5np1/8/1P6/5NP1/P1PPPP1P/RNBQKB1R b KQkq - 0 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6d0d5b787dfc07a0",
+    "notes": "Overview was generic; ...c5 isn't stopped by b4 so much as answered by it, and Black's ...e5 plan was missing."
+  },
+  "r1bqkb1r/1pp2ppp/p1n5/3p4/B2Nn3/8/PPP2PPP/RNBQR1K1 b kq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "55833e94cef2da64",
+    "notes": "Overview called it double-edged and invented a d-file pin; the pins are on the e4- and c6-knights, and the main line with ...Bd6 and Nxc6 was missing."
+  },
+  "1rbq1rk1/1pp1ppbp/p1np1np1/8/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "473157fa214c794e",
+    "notes": "Told Black to move the c6-knight to e7 to support ...e5, which blocks nothing useful and isn't the plan; the loose c3-knight and Bb2 were not explained."
+  },
+  "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N2N2/PP2BPPP/R1BQR1K1 w - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ecf154004245c21d",
+    "notes": "Told Black to play ...Nf8, but the rook is still on that square; White's ways to use the d6-pawn were vague."
   }
 }

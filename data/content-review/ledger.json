@@ -53494,5 +53494,65 @@
     "verdict": "fixed",
     "contentHash": "30169b7970ea9c29",
     "notes": "Plan 1 claimed a White space advantage and kingside attack; it now names the d4 blockade and pressure on d5. Black's plan gained ...Re8 and the e2 target."
+  },
+  "rnbq1rk1/ppp2ppp/4pn2/8/2pP4/P1PBP3/5PPP/R1BQK1NR w KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "881e495e0f7d3e52",
+    "notes": "The plans attacked a weak c4-pawn, but after 7...dxc4 8.Bxc4 White has no pawn there; White's doubled pawns are gone."
+  },
+  "rn1qkbnr/pbppp1pp/1p6/5P2/3P4/3B4/PPP2PPP/RNBQK1NR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "2e93470cada0984e",
+    "notes": "The text treated the gambit as dangerous for White; it is close to losing for Black, and the known mating trap was missing."
+  },
+  "r1bqkb1r/pppp1ppp/5n2/4p3/3nP3/2N2N2/PPPPBPPP/R1BQK2R b KQkq - 7 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "40b89d922a82bae5",
+    "notes": "c3 was given as a way to hit the d4-knight, but White's own knight stands on c3; Black's usual trade on f3 was missing."
+  },
+  "r1bq1rk1/4bppp/p1p5/1p1BR3/8/2P5/PP1P1PPP/RNBQ2K1 b - - 0 12": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "11876663caf8d5b9",
+    "notes": "Overview's 'central pawn mass' doesn't exist (Black has one centre pawn); White's plan now names the usual moves."
+  },
+  "r1bq1rk1/p2nbppp/1pp1pn2/3p4/2PP4/5NP1/PPQ1PPBP/RNBR2K1 w - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c98ce0d7d49f3654",
+    "notes": "'Maneuver pieces to optimal squares' and 'seek counter-attacking chances' were empty; the plans now name the set-ups."
+  },
+  "r1bq1rk1/1p1n1pbp/p2p1np1/2pP4/P3P3/2NB1N1P/1P3PP1/R1BQK2R w KQ - 1 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9c6bd75c8f89ba91",
+    "notes": "Black's d7-knight was routed back through f8 or b8, and White's f3-knight to g3; the standard squares are e5, c5 and c4."
+  },
+  "r1bq1rk1/pp2bppp/2n2n2/2pp4/3P4/1PN2NP1/P3PPBP/R1BQ1RK1 b - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "5ffee33201669290",
+    "notes": "The text spoke of an isolated pawn that doesn't exist yet and of blockading d5; the isolated pawn comes from dxc5 and the blockade square is d4."
+  },
+  "rnb1kb1r/ppp2ppp/4pq2/8/2P5/2P2N2/P2P1PPP/R1BQKB1R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "66c4ed45a4fda21c",
+    "notes": "The b-file is half-open, not open (Black has a pawn on b7); White's plan was generic and Black's ...e5 was missing."
+  },
+  "r1bq1rk1/pp1nbppp/2p1pn2/6B1/2BP4/2N1PN2/PPQ2PPP/R3K2R b KQ - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "31ff7dc0d9d63900",
+    "notes": "Black was given a minority attack that this structure doesn't have; the main freeing idea ...Nd5 was missing."
+  },
+  "rn1qkb1r/pp2pppp/2p2n2/8/3P2P1/2N2Q1P/PPP5/R1B1KB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9c3448d5f6ff3565",
+    "notes": "Overview now says that 8.g4 leaves the d4-pawn hanging; plans 2 to 4 were generic."
   }
 }

@@ -90193,7 +90193,7 @@
       "icsbot": "Arafat Gambit "
     },
     "analysis_json": {
-      "description": "The Omega/Arafat Gambit is a highly speculative and aggressive system where White sacrifices the e-pawn on move two for rapid development and immense surprise value. The resulting positions are sharp, unorthodox, and tactical, as White aims to create immediate complications and attack before Black can consolidate the extra material. This opening is ideal for creative, risk-taking players who thrive in chaotic positions and enjoy playing for the initiative right from the start.",
+      "description": "White gives up the e-pawn on move two and carries on as if nothing had happened. In return the bishops come out quickly and Black's knight has spent several moves getting back to where it started. There's no direct threat, though. The knight on f6 is covered by two pawns, so taking it only hands Black the two bishops. Black has a healthy extra pawn and should be better after normal moves. It works best as a surprise in fast games.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -90234,10 +90234,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "White aims to generate a swift kingside attack with moves like f2-f4, Qe2, and Nc3, preventing Black from consolidating.",
-        "White seeks to exploit the pin on the f6-knight and create threats against the f7-pawn.",
-        "Black's primary plan is to solidify the center with ...d5 and/or ...e6, complete development, and neutralize White's initiative.",
-        "Black will often look to trade pieces to simplify the position and convert the material advantage in the endgame."
+        "White: Develop with Nf3, O-O and Re1, using the half-open e-file to slow Black's development.",
+        "White: Bring a knight to e5 and the queen to f3 to build threats on the kingside.",
+        "Black: Take a share of the centre with ...d5, then develop with ...e6 and ...Be7.",
+        "Black: Strike at the d4-pawn with ...c5, and trade pieces to make the extra pawn count."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:18:32.615Z"
@@ -109595,7 +109595,7 @@
     "name": "Old Indian: 5.Bg5 c6",
     "scid": "A54",
     "analysis_json": {
-      "description": "The Old Indian with 5.Bg5 c6 is a robust and strategic defense where Black establishes a resilient central foothold. The game's character revolves around White's attempt to exploit the pin on the f6-knight, while Black methodically prepares to neutralize this pressure and launch queenside counterplay. This opening is excellent for patient, strategic players who enjoy maneuvering and understanding the long-term implications of pawn structures.",
+      "description": "The Old Indian is a compact, no-frills defence. Black props up the centre with pawns on d6 and e5 and adds a pawn on c6, which guards d5 and frees the queen to come out. White's bishop on g5 pins the knight on f6, but Black can deal with that easily by putting a bishop on e7. White has more space and a choice of plans. Black's pieces are a little cramped, and the usual cure is to swap some of them or gain room on the queenside.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -109634,10 +109634,10 @@
         "Pressure on the d-file"
       ],
       "common_plans": [
-        "White: Solidify with e3, trade on e5 (dxe5) to open the d-file, and prepare a central push with e4.",
-        "Black: Break the pin with ...Be7, prepare queenside counterplay with ...a6 and ...b5, and challenge White's central control.",
-        "White: Maintain tension, complete development, and look for a favorable moment to resolve the central pawn structure.",
-        "Black: Reposition the queen to c7 or b6 to support the queenside and eye White's center."
+        "White: Develop with e3, Bd3 and O-O, and put the queen on c2 to prepare e4.",
+        "Black: Break the pin with ...Be7, castle, and ask the g5-bishop to decide with ...h6.",
+        "White: Trade with dxe5 and, if Black takes back with the d-pawn, put a rook on d1 to use the open d-file.",
+        "Black: Develop the queen to a5 or c7, then prepare ...a6 and ...b5 to gain queenside space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:05:12.368Z"
@@ -125218,7 +125218,7 @@
       "icsbot": "Mikenas V, Benoni "
     },
     "analysis_json": {
-      "description": "The Mikenas Variation is one of the sharpest and most aggressive lines against the Benoni Defense, where White immediately challenges Black's setup with an e4-e5 pawn thrust. This opening leads to a wild, double-edged tactical battle where White leverages a massive space advantage for a direct attack, while Black seeks to undermine the overextended center and launch a swift counterattack. It is perfectly suited for fearless, tactical players who are comfortable with high-risk, high-reward positions and complex calculations.",
+      "description": "White doesn't wait to castle or develop. The e-pawn charges to e5 on move eight and attacks the knight on f6 in the Mikenas Variation of the Benoni. Black has to react at once, either by taking the pawn or by retreating the knight to d7. White's pieces are still at home, so this is a gamble as well as an attack. The danger for Black is that a white knight or pawn gets deep into the position before Black can castle. With accurate defence Black should be fine.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -125260,8 +125260,8 @@
         "Space vs. Counterplay"
       ],
       "common_plans": [
-        "White aims to blow open the center, often with a sacrifice, to launch a decisive attack on the Black king, utilizing the f-file and the powerful pawn on e6.",
-        "Black must respond precisely with a counter-thrust like ...dxe5 followed by ...Nfd7, aiming to dismantle White's pawn center and create counterplay against White's own exposed king position."
+        "White: Meet ...Nfd7 with Nb5, heading for d6, or push e6 to break open the lines to Black's king.",
+        "Black: Respond precisely with ...dxe5 followed by ...Nfd7, aiming to dismantle White's pawn centre and create counterplay against White's exposed king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T10:09:50.873Z"
@@ -143151,7 +143151,7 @@
     "name": "Dutch: Leningrad, 4.Bg2 d6",
     "scid": "A86",
     "analysis_json": {
-      "description": "The Leningrad Dutch with 4...d6 is a highly ambitious and complex system where Black combines the flank control of the Dutch with a King's Indian fianchetto. By playing ...d6, Black solidifies the center and prepares the crucial ...e5 pawn break, aiming to challenge White's central dominance. This opening leads to rich, double-edged middlegames, ideal for strategic players who thrive in imbalanced positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "The Leningrad mixes the Dutch with the King's Indian: Black's bishop goes to g7, and the pawn on d6 prepares a push in the centre. If Black gets the e-pawn to e5, the kingside pawns can roll forward together and the game becomes lively. White tries to prevent that or make it cost something. Black's early f-pawn move leaves the e6-square soft, and White often steers a pawn or knight in that direction. The position is unbalanced from the start.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -143191,10 +143191,10 @@
         "Kingside Attack vs. Central Control"
       ],
       "common_plans": [
-        "Black: Achieve the ...e7-e5 pawn break to challenge White's center, often preparing with ...Qe8.",
-        "White: Control the crucial e5-square, often with Nc3 and Nf3, and prepare to expand on the queenside with b4 or strike in the center with e4.",
-        "Black: Initiate a kingside attack, using the open f-file and the g7 bishop to pressure White's king position.",
-        "White: Exploit potential weaknesses in Black's structure, particularly the d6-pawn and the light squares, while using the g2 bishop to control the long diagonal."
+        "Black: Achieve the ...e7-e5 pawn break to challenge White's centre, often preparing with ...Qe8.",
+        "White: Control the crucial e5-square, often with Nc3 and Nf3, and prepare to expand on the queenside with b4 or strike in the centre with e4.",
+        "Black: Play ...Bg7 and ...O-O, then expand on the kingside with ...h6 and ...g5.",
+        "White: Play d5 to clamp down on the weak e6-square, and aim a knight at it from d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:11:37.198Z"

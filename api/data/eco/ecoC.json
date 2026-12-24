@@ -43578,7 +43578,7 @@
       "icsbot": "Monster Variation, Vienna "
     },
     "analysis_json": {
-      "description": "The Stanley Variation, Monster Declined, is a sharp and tactical line in the Vienna Game where White's early queen sortie (4.Qh5) poses immediate questions. Black's response is solid and principled, aiming to neutralize the threats, complete development, and challenge White's premature aggression. This opening leads to a dynamic struggle where White fights for a lasting initiative while Black seeks to consolidate and exploit the exposed white queen, making it ideal for players who enjoy complex, concrete battles.",
+      "description": "White gave up the e-pawn for a quick attack, and threatened mate on f7 along the way. Black has stopped the mate and now calmly plays 5...Be7, preparing to castle instead of defending e5 with the knight. That avoids the 'Monster', the wild line where White wins a rook in the corner. White normally wins the pawn back. The position that follows is open and fairly level, with Black's king safe.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -43619,8 +43619,8 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Push f2-f4 to open the f-file for an attack, develop the kingside to support the queen, and maintain pressure on Black's position.",
-        "Black: Castle quickly to secure the king, challenge White's central pawn with ...d5, and aim to neutralize or trade the active white queen to gain a developmental advantage."
+        "White: Develop with Nf3, win back the pawn on e5, and castle. The b3-bishop keeps up the pressure on f7.",
+        "Black: Castle, develop with ...Nc6, and chase the queen with ...g6 when it helps. Moving the d6-knight, for example to f5, lets the d-pawn advance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:35:39.025Z"
@@ -77049,7 +77049,7 @@
       "icsbot": "Leonhardt Variation, Ponziani "
     },
     "analysis_json": {
-      "description": "The Leonhardt Variation is a sharp and ambitious response to the Ponziani, immediately challenging White's central control. By developing the knight with 4...Nf6, Black ignores the threat to the c6 knight and opts for active counterplay, often leading to tactical skirmishes and open positions. This line is perfect for dynamic players who are comfortable with concrete calculation and fighting for the initiative from the very beginning.",
+      "description": "White's queen on a4 pins the knight on c6, which means the pawn on e5 is no longer properly defended. Black doesn't mind. With 4...Nf6 Black offers that pawn in return for quick development and open lines. If White takes it, Black's bishops come out easily and White has to be careful with the king still in the centre. If White declines, Black has an easy game. It's an active answer to the tricky Ponziani.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -77091,10 +77091,10 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "White: Capture on e5 with the knight (Nxe5) to win a pawn, then consolidate and neutralize Black's resulting initiative.",
-        "Black: Sacrifice the e5 pawn for a lead in development and active pieces, targeting White's exposed queen and central weaknesses.",
-        "White: Complete development with d4 and Nc3, aiming to convert the material advantage in the middlegame.",
-        "Black: Use active pieces (e.g., ...Bd7, ...Be6) to challenge White's central control and create lasting pressure."
+        "White: Take the pawn with Nxe5, trade on c6 if needed, and then consolidate before Black's lead in development tells.",
+        "Black: Let the e5-pawn go and develop with ...Bd6 and ...O-O, attacking White's e4-pawn before White has castled.",
+        "White: After winning the pawn, play d3 to hold the centre, then Be2 and castle. An extra pawn only counts once the king is safe.",
+        "Black: Put a rook on e8 and open the e-file with ...dxe4 when White's king is still in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:54:31.328Z"
@@ -104847,7 +104847,7 @@
     "name": "Two Knights: Traxler, 5.Nxf7 & 6.Kf1, Beyer's 8...Bg4",
     "scid": "C57c",
     "analysis_json": {
-      "description": "This line of the Traxler Counterattack is one of the sharpest and most chaotic in all of chess, epitomizing a 'material be damned' approach. Black sacrifices a bishop and a rook to rip open the white kingside, banking on a decisive attack against the exposed king. This opening is tailor-made for fearless, creative attackers who excel in calculating complex tactical sequences and maintaining the initiative at all costs.",
+      "description": "In this Traxler line Black has let White take a whole rook in the corner. White's knight on h8 is stuck, the king on f1 can't castle, and now 8...Bg4 attacks White's queen. Black's other pieces can join quickly, while most of White's haven't moved. White does have a large material lead and, with accurate defence, should come out ahead. Over the board it's far easier to attack here than to defend.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -104889,10 +104889,10 @@
         "Exposed King"
       ],
       "common_plans": [
-        "Black aims to continue the attack at all costs, often with moves like ...Nd4 to trap the white queen and bring more pieces to bear on the exposed king.",
-        "White's primary plan is to survive the initial onslaught, consolidate their position, and carefully untangle their pieces to realize their massive material advantage.",
-        "Black seeks to prevent White from trading pieces, as each trade alleviates the pressure and brings White closer to a winning endgame.",
-        "White must find a safe haven for the king (often via g1) and try to bring the stranded knight on h8 back into the game."
+        "Black: Keep the threats coming. A trade on e2 followed by ...Nd4 brings the c6-knight in with check or an attack on White's queen.",
+        "White: Block the attack on the queen with 9.Be2, and take the f2-bishop as soon as the king can do it safely.",
+        "Black: Castle queenside, which brings the last rook into play and puts it on course to pick up the h8-knight.",
+        "White: Finish development quickly with d3 and Nc3 once the first threats are met. The h8-knight will usually be lost, but the extra material is enough without it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:10:23.635Z"
@@ -107836,7 +107836,7 @@
       "ct": "Spanish Game, Retreat Variation"
     },
     "analysis_json": {
-      "description": "The Ruy Lopez Retreat Variation is a rare and provocative defense where Black immediately cedes time and space to White. By moving the knight back to its starting square, Black aims to sidestep all main-line theory and challenge White to prove their advantage, hoping to outplay them in a less-trodden middlegame. This opening is suited for resilient, creative players who are comfortable defending slightly worse positions and thrive on surprising their opponents.",
+      "description": "In the Retreat Variation Black simply puts the knight back where it came from. The bishop on b5 now has nothing to attack, but Black has spent two moves achieving that, and the pawn on e5 has lost its defender. White has a large lead in development and several good continuations. Black's only real gain is surprise. It's playable against an unprepared opponent, although White is clearly better.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -107875,10 +107875,10 @@
         "Provocation and Psychology"
       ],
       "common_plans": [
-        "White: Seize the center with d4 and use the significant development lead to create threats.",
-        "Black: Consolidate the position, redeploy the b8-knight (usually to d7), and challenge for central control later.",
-        "White: Use the space advantage to restrict Black's pieces and build a lasting positional squeeze.",
-        "Black: Absorb White's initiative and aim to outplay the opponent in a complex, non-theoretical middlegame once the initial pressure has subsided."
+        "White: Take the loose pawn with 4.Nxe5. Black can win it back with ...Qe7 and a capture on e4, but the queen will be chased while White develops.",
+        "Black: Use ...c6 to push the b5-bishop away and prepare ...d5, taking a share of the centre.",
+        "White: The simple alternative is 4.d4, opening the centre while Black has nothing developed.",
+        "Black: Develop with ...Nf6, ...Be7 and castle as soon as possible, since the king in the centre is the main danger."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:25:29.512Z"
@@ -165880,7 +165880,7 @@
     "eco": "C56",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Nakhmanson Gambit is one of the sharpest and most sacrificial lines in modern chess, where White gives up a full piece for a ferocious attack against the exposed Black king. This opening leads to an incredibly complex and tactical battle where White's compensation is purely dynamic, relying on superior development and a direct assault. It is designed for fearless, calculating players who revel in chaos and are comfortable playing for initiative over material.",
+      "description": "The Nakhmanson Gambit is a sacrificial line in which White gives up two pieces in the opening to drag Black's king into the open. With 9.Re1 White is about to win one of them back, because the knight on e4 is pinned to the king. White will still be a piece down, and the attack has to be worth it. Black has enough material to win if the king survives, but natural-looking moves lose quickly here.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -165923,8 +165923,8 @@
         "Compensation for a Sacrifice"
       ],
       "common_plans": [
-        "White: Continue the attack by developing pieces with tempo (e.g., Be3), using the open e-file to create threats, and preventing Black from consolidating or trading queens. The primary goal is a swift checkmate or winning back material with interest.",
-        "Black: Survive the initial onslaught by carefully defending the king (e.g., with ...Be6, ...Qe7). Aim to consolidate, untangle the pieces, and trade off White's key attacking units (especially the queen) to reach an endgame where the extra material will be decisive."
+        "White: Win back the piece with Rxe4, then bring in the rest of the army with Bg5 and the other rook on e1 before Black can untangle.",
+        "Black: Shield the king with ...Be7, then play ...d6 to give the c8-bishop a way out. Trade pieces, especially the queens, to reach an endgame a piece ahead."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:07:43.612Z"

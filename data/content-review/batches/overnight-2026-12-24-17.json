@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqk2r/pp1p1ppp/4pn2/8/1bPP4/2N5/PP2NPPP/R1BQKB1R b KQkq - 0 6",
+      "name": "Nimzo-Indian: 4.e3 c5 5.Ne2 cxd4 6.exd4",
+      "eco": "E42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The d4-pawn isn't isolated yet (White still has c4); it becomes so after ...d5 and cxd5. The c5 advance was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r3k2N/ppp1q1pp/2n2n2/3Pp3/2B3b1/8/PPPP1bPP/RNBQ1K1R w q - 1 9",
+      "name": "Two Knights: Traxler, 5.Nxf7 & 6.Kf1, Beyer's 8...Bg4",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The white queen is already attacked by the g4-bishop, not trapped by ...Nd4; White's reply Be2 and Black's queenside castling were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/Q3P3/2P2N2/PP1P1PPP/RNB1KB1R w KQkq - 2 5",
+      "name": "Ponziani Opening: Leonhardt Variation",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Nc3 was suggested with White's own pawn on c3, and Black's plans named no real set-up; ...Bd6 and castling are the usual follow-up.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/2RQKBNR b K - 2 6",
+      "name": "Queen's Gambit Declined: Neo-Orthodox Variation",
+      "eco": "D54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 was only 'build pressure and wait'; plans now name ...h6, ...b6, ...c5 and the waiting game over c4.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1q1rk1/pbppbppp/1p2pn2/8/2PP4/2N2NP1/PP1BPPBP/R2Q1RK1 b - - 8 8",
+      "name": "Queen's Indian: Capablanca, Riumin, 7.Nc3 O-O 8.O-O",
+      "eco": "E16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "e4 doesn't activate the g2-bishop, it shuts its diagonal; the plans now name Qc2, Rfd1, ...Ne4 and ...Na6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppppbppp/3n4/4p2Q/8/1BN5/PPPP1PPP/R1B1K1NR w KQkq - 4 6",
+      "name": "Vienna Game: Stanley Variation, Monster Declined",
+      "eco": "C27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black was told to hit a white central pawn with ...d5, but White has no pawn there and Black's own knight blocks d6; Nf3 with a capture on e5 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pppp2pp/2n5/3Q4/4n3/2p2N2/PPP2PPP/R1B1R1K1 b - - 3 9",
+      "name": "Scotch Gambit: Nakhmanson Gambit, Ke8 Defence",
+      "eco": "C56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "...Be6 is blocked by the d7-pawn and Be3 gains no time; the text now covers Rxe4, Bg5 and Black's ...Be7 with ...d6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/p4pbp/3p1np1/1BpP4/4P3/2N2N1P/PP3PP1/R1BQK2R b KQ - 0 10",
+      "name": "Benoni: Classical, 8.h3 O-O 9.Bd3 b5 10.Bxb5",
+      "eco": "A70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's main point, 10...Nxe4 followed by the check on a5 winning the bishop on b5, was missing; both plans were general.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pppn1pbp/3p2p1/3Pp3/2P1P3/2N5/PP3PPP/R1BQKBNR w KQkq - 1 6",
+      "name": "Modern: Averbakh, 4...e5 5.d5 Nd7",
+      "eco": "A42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Supporting ...f5 with ...f6 made no sense; the plan now gives ...Ne7 and castling, and the d7-knight goes to c5. Spelling in plans 2 and 4.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+      "name": "Ruy Lopez: Retreat Variation",
+      "eco": "C60",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Didn't mention that the retreat leaves the e5-pawn undefended; plans 3 and 4 were generic.",
+      "severity": "minor"
+    }
+  ]
+}

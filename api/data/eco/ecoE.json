@@ -27940,7 +27940,7 @@
     "name": "Queen's Indian: Capablanca, Riumin, 7.Nc3 O-O 8.O-O",
     "scid": "E16m",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian Defense is a sophisticated and strategically rich system, characterized by Black's subtle bishop maneuver ...Bb4+-Be7. The resulting positions are typically quiet and positional, focusing on control of the central e4-square and long-term maneuvering rather than immediate tactical clashes. It is an excellent choice for patient, strategic players who appreciate accumulating small advantages and understanding deep positional concepts.",
+      "description": "Black checked on b4 and then retreated to e7, and the point is that White's bishop has been drawn to d2. There it does little and blocks the queen's view of the pawn on d4. Everything else follows the normal Queen's Indian pattern. Both sides have castled, and the e4-square is what they are fighting over. White has a little more space, and Black has a solid position with several ways to challenge the centre.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -27981,10 +27981,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White's primary plan is to achieve the central e2-e4 pawn push, securing a space advantage and activating the light-squared bishop.",
-        "Black's main counter-plan involves preparing and executing the ...d7-d5 pawn break, challenging White's control of e4 and freeing the position.",
-        "Both sides engage in subtle maneuvering to improve piece placement, with Black often rerouting the f6-knight (e.g., to d7) to support the center.",
-        "Another key plan for Black is to use the ...c7-c5 break to put pressure on White's d4-pawn and fight for queenside space."
+        "White: Bring the queen to c2 to support e4, and put a rook on d1. The e4 advance gains space and limits Black's b7-bishop.",
+        "Black: Play ...d5 to stop White's e-pawn and claim a share of the centre. If White trades there, recapture with the pawn or the knight depending on where the b7-bishop is needed.",
+        "Black: Occupy e4 at once with ...Ne4, offering to trade knights and ease the slightly cramped position.",
+        "Black: Develop the knight with ...Na6 and break with ...c5, putting pressure on the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:21:37.221Z"
@@ -47994,7 +47994,7 @@
     "name": "Nimzo-Indian: 4.e3 c5 5.Ne2 cxd4 6.exd4",
     "scid": "E42",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a classic Isolated Queen's Pawn (IQP) position, defining the strategic battle for both sides. White leverages the IQP for a space advantage and attacking potential, aiming for a dynamic middlegame initiative. Black, in turn, seeks to blockade the d4-pawn, exchange pieces to neutralize White's attack, and exploit the pawn as a long-term weakness. This opening is perfect for strategic players who enjoy clear plans and understanding the nuances of a single, critical pawn structure.",
+      "description": "White avoided doubled pawns by putting the knight on e2, and the early trade on d4 has half-opened the e-file for White. Black's natural reply is ...d5, hitting the pawn on c4. White then has a choice that shapes the whole game: trade on d5 and accept an isolated queen's pawn, or push past with c5 and take space on the queenside. The first gives active pieces, and the second gives a chain of pawns for Black to attack.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -48036,10 +48036,10 @@
         "Piece Activity"
       ],
       "common_plans": [
-        "White: Utilize the central space and piece activity granted by the IQP to launch a kingside attack, often involving the d4-d5 pawn break.",
-        "White: Prevent piece exchanges to maintain dynamic potential and pressure Black's position.",
-        "Black: Blockade the isolated d4-pawn (often with ...d5 and a knight on d5) and aim to control the d5-square.",
-        "Black: Exchange pieces to simplify into a favorable endgame where the d4-pawn becomes a chronic weakness."
+        "White: If Black plays ...d5, one option is to trade pawns there, accepting an isolated d4-pawn for free piece play and chances against Black's king.",
+        "White: The other option is to answer ...d5 with c5, gaining queenside space, and then a3 to ask the b4-bishop what it wants to do.",
+        "Black: Play ...d5 to stop White's pawns from advancing together. If White trades there, put a knight on d5 to block the isolated d4-pawn.",
+        "Black: Against the c5 advance, break up the pawn chain with ...b6 or ...e5. Against an isolated pawn, trade pieces and head for an endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:38:38.390Z"

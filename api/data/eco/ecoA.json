@@ -82206,7 +82206,7 @@
     "name": "Modern: Averbakh, 4...e5 5.d5 Nd7",
     "scid": "A42u",
     "analysis_json": {
-      "description": "This variation of the Modern Defense leads to a complex, strategic battle reminiscent of the King's Indian Defense. The locked center dictates the plans: Black methodically prepares the ...f5 pawn break to launch a kingside attack, while White uses their space advantage to expand on the queenside. This opening is perfect for patient, strategic players who enjoy long-term maneuvering and understanding the nuances of closed positions.",
+      "description": "White has closed the centre with d5, and the position now looks much like a King's Indian. The difference is that Black's kingside knight is still at home. It can go to e7, which leaves the f-pawn free to advance straight away. White has more space and will usually advance on the queenside, and Black looks to the kingside. The blocked centre means that neither side has to hurry.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -82247,10 +82247,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "For Black: Prepare and execute the ...f5 pawn break, often supported by ...f6 and piece maneuvering, to open lines for a kingside attack.",
-        "For White: Utilize the central space advantage to expand on the queenside with moves like b4 and c5, creating a second front.",
-        "For Black: Maneuver the d7-knight to f8 to support the kingside or to b6 to pressure the c4-pawn and influence the queenside.",
-        "For White: Solidify the center and restrain Black's kingside ambitions with moves like Be3, h3, and f3, preparing to meet the ...f5 break."
+        "Black: Develop with ...Ne7 and castle, then play ...f5 to open lines for a kingside attack.",
+        "White: Use the central space advantage to expand on the queenside with moves like b4 and c5, creating a second front.",
+        "Black: Play ...a5 and bring the d7-knight to c5, where it presses on e4 and slows the advance of White's b-pawn.",
+        "White: Solidify the centre and restrain Black's kingside ambitions with moves like Be3, h3, and f3, preparing to meet the ...f5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:24:43.149Z"
@@ -130079,7 +130079,7 @@
     "name": "Benoni: Classical, 8.h3 O-O 9.Bd3 b5 10.Bxb5",
     "scid": "A70v",
     "analysis_json": {
-      "description": "This line represents one of the sharpest and most theoretical battlegrounds in the Classical Benoni. Black sacrifices a pawn with ...b5 to seize the initiative, open lines for the pieces, and create dynamic, unbalanced play. The resulting positions are a tense struggle between White's material advantage and central control versus Black's active pieces and long-term pressure. This opening is ideal for ambitious, tactical players who thrive in complex, double-edged situations and are comfortable playing with the initiative.",
+      "description": "Black has offered the b-pawn, and White has taken it with the bishop. There is a tactical point: Black can take on e4 with the knight, and after White recaptures, a queen check on a5 wins the bishop on b5. The material comes out about level, and Black gets the active play that Benoni players want. White often ends up with an extra pawn for a while, but the kingside takes longer to develop. Knowing the next few moves helps a lot here.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -130123,8 +130123,8 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Consolidate the extra pawn, neutralize Black's initiative, trade pieces to simplify into a winning endgame, and use the central space advantage to create threats.",
-        "Black: Exploit the open b-file with the rook, activate the g7-bishop on the long diagonal, reroute the knight via ...Nbd7 to support the queenside, and maintain constant pressure to prove compensation for the pawn."
+        "White: After 10...Nxe4 11.Nxe4 Qa5+ block with 12.Nfd2. When Black takes on b5, 13.Nxd6 keeps an extra pawn and a passed d-pawn.",
+        "Black: Play 10...Nxe4 to regain the piece with the queen check. Then use the g7-bishop, the b-file and White's uncastled king to make up for the pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:50:55.333Z"

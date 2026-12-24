@@ -23798,7 +23798,7 @@
     "moves": "1. Nf3 d5 2. b3 c5 3. e4",
     "name": "Nimzo-Larsen Attack: Norfolk Gambit",
     "analysis_json": {
-      "description": "The Norfolk Gambit is a sharp and aggressive offshoot of the Nimzo-Larsen Attack where White immediately challenges the center with a pawn sacrifice. By offering the e-pawn, White aims to open lines for their pieces, accelerate development, and seize a lasting initiative. This opening is perfect for creative and tactical players who thrive in dynamic, unbalanced positions and are not afraid to take calculated risks from the very first moves.",
+      "description": "The Norfolk Gambit is a cheeky way to spice up a quiet flank opening. White has only just started a fianchetto and suddenly offers the e-pawn. If Black takes it, the knight on f3 is attacked and jumps to e5, where it works well with a bishop on b2 and eyes the f7-pawn. White gets easy development and some awkward questions to ask. Objectively the pawn is worth more than that, and Black is slightly better with sensible moves. It's best kept for faster games, where surprise counts.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -23840,8 +23840,8 @@
         "Exploiting Open Lines"
       ],
       "common_plans": [
-        "For White: Sacrifice the e-pawn to open the e-file and the a1-h8 diagonal, then rapidly develop with Bb2 and Nc3 to build an attack before Black can consolidate.",
-        "For Black: Accept the gambit with ...dxe4, then prioritize solid development and king safety (...Nf6, ...e6, ...Be7) to neutralize White's initiative, aiming to return the pawn later for a positional advantage."
+        "White: After 3...dxe4, play 4.Ne5, then Bb2 and Bb5+ to build pressure before Black has castled.",
+        "Black: Take the pawn, develop with ...Nf6 and ...Nbd7 to challenge the knight on e5, and castle before trying to keep the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:29:35.948Z"
@@ -122665,7 +122665,7 @@
     "name": "Benoni: Fianchetto, 11...Re8 12.h3",
     "scid": "A64",
     "analysis_json": {
-      "description": "This is a sophisticated and highly strategic variation of the Fianchetto Benoni, where White's 12.h3 is a key prophylactic and preparatory move. It prevents Black's typical ...Ng4 harassment and prepares for a potential kingside expansion with g4, solidifying White's control. The game evolves into a complex, maneuvering struggle where White's central space advantage is pitted against Black's dynamic queenside counterplay, making it ideal for patient, strategic players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "White's last move, a small step with the h-pawn, takes g4 away from Black's pieces. It matters because Black would like a knight on e5, and White can now chase one with f4 without allowing an annoying jump to g4. White's pawn on d5 gives more space, and the knight on d2 is heading for c4 to attack d6. Black's counterplay is on the queenside, where a rook goes to b8 and the b-pawn gets ready to advance. This is a patient version of the Benoni, but Black must not wait too long.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -122706,10 +122706,10 @@
         "Control of Key Squares (e4, c4)"
       ],
       "common_plans": [
-        "White: Prepare and execute the e2-e4 pawn break to challenge Black's central setup and open lines for the pieces.",
-        "Black: Achieve the ...b7-b5 pawn break to initiate a queenside minority attack and create counterplay.",
-        "White: Maneuver the knight from d2 to c4 or e4, while preparing a kingside expansion with f4.",
-        "Black: Reposition the knight from d7 to f8, often heading to e6 to control d4 and f4, or to g6 to eye the kingside."
+        "White: Play e2-e4 to support the d5-pawn and take more of the centre.",
+        "Black: Play ...Rb8 and ...b5 to get the queenside pawn majority moving.",
+        "White: Bring the knight to c4 to attack d6, and use f4 to keep Black's knight out of e5.",
+        "Black: Put a knight on e5 to fight for c4, with the rook on e8 supporting it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:54:25.858Z"
@@ -139594,7 +139594,7 @@
       "chronos": "Dutch: Staunton gambit, Alekhine variation"
     },
     "analysis_json": {
-      "description": "The Staunton Gambit, Alekhine Variation is a fiercely aggressive and tactical line where White sacrifices a pawn to launch a direct assault on the Black kingside. The move 5.h4 signals a no-holds-barred attack, aiming to rip open files and exploit the weaknesses created by Black's ...g6. This opening is tailor-made for daring, tactical players who thrive on the initiative and enjoy sharp, double-edged battles from the very first moves.",
+      "description": "In the Staunton Gambit White gives up the e-pawn to attack the Dutch, and Alekhine's treatment adds the h-pawn to the mix. Black has just played ...g6, so there is something for the pawn to hit. White wants to push it to h5, trade on g6 and open the file for the rook. Black has an extra pawn, but the kingside is loose and nothing is developed there except one knight. The best defence is to fight back in the centre at once. A player who does that has a perfectly good game.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -139636,10 +139636,10 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: Continue the kingside assault with h5-h6, develop rapidly with moves like Qd2 and O-O-O, and prevent Black from consolidating.",
-        "Black: Complete development with ...Bg7 and ...O-O, challenge White's center with ...d5, and try to neutralize the attack to convert the extra pawn in the endgame.",
-        "White: Open the h-file for the rook and create mating threats against the Black king.",
-        "Black: Weather the initial storm and launch a counterattack, often against White's center or exposed king if White castles queenside."
+        "White: Push h4-h5 and trade on g6 to open the h-file for the rook on h1.",
+        "Black: Play ...d5 straight away to protect the e4-pawn and let the c8-bishop develop to f5.",
+        "White: Trade on f6 to remove the main defender of the light squares, then attack the pawns on e4 and g6.",
+        "Black: Keep the king in the centre or castle queenside if the h-file opens, and hold on to the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:51:36.642Z"

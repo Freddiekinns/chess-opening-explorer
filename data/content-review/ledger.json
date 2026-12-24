@@ -55594,5 +55594,65 @@
     "verdict": "fixed",
     "contentHash": "140ff1d036c7a1da",
     "notes": "Overview was generic; plans didn't give Black's 11...O-O-O or White's g4 hit on the queen that guards e6."
+  },
+  "rnbqkbnr/2pp1ppp/4p3/1p6/3PP3/8/PP3PPP/RNBQKBNR w KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "973e62a2ea30fbbb",
+    "notes": "Suggested ...Ra2, where the a1-rook simply takes the rook, and called the c-file open; White's simple Bxb5 was missing."
+  },
+  "rn1q1rk1/pb1pbppp/1pp2n2/3p4/2P4N/6P1/PP2PPBP/RNBQ1RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "25d7c72a55409c9d",
+    "notes": "Treated 9.cxd5 cxd5 as the main road and missed that White is a pawn down for Nf5 activity; Black's main reply is ...Nxd5."
+  },
+  "rnb1k2r/1pq1bpp1/p2ppn1p/8/3NPP1B/2N2Q2/PPP3PP/R3KB1R w KQkq - 2 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "62f2fae3fc6c16ea",
+    "notes": "Overview was brochure text and didn't explain why ...h6 and Bh4 matter: they make the ...g5 idea possible, which wins the e5-square."
+  },
+  "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/5N2/PPPNPPPP/R2QKB1R b KQkq - 1 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "78a32e7d6476e5eb",
+    "notes": "Overview was generic; plans didn't say which moves prepare e4 or that ...Ne4 can challenge the g5-bishop."
+  },
+  "rnbq1rk1/p4ppp/1p2pn2/8/1bBP4/2N2N2/PP3PPP/R1BQ1RK1 w - - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b10213dfba26877c",
+    "notes": "Overview didn't say what ...b6 does; plan 3 was generic, and the ...Bxc3 idea that gives White hanging pawns was missing."
+  },
+  "rn1qkbnr/p1ppp2p/1p4P1/7Q/3P4/3B4/PPP2PbP/RNB1K1NR b KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "565ca1443d8f01c2",
+    "notes": "Recommended ...Nf6, which allows gxh7+ and Bg6 mate, and talked of dark-square weakness; Black's only good move is ...Bg7. Black's extra rook isn't won yet."
+  },
+  "r1bq1rk1/4bppp/p1np1n2/1pp1p3/4P3/2PP1N1P/PPB2PP1/RNBQR1K1 w - - 1 12": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d5a8caae3a71548d",
+    "notes": "Overview was generic and didn't mention that ...Nc6 brings the offside a5-knight back; plan 1 had filler about restricting counterplay."
+  },
+  "r1bq1rk1/1p2ppbp/p2p1np1/8/2P5/2NQ2P1/PP2PPBP/R1B2RK1 w - - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b177732c6dbfe8b1",
+    "notes": "Called the c1-bishop light-squared when sending it to e3; plans 3 and 4 were general remarks. ...Bf5 against the queen was missing."
+  },
+  "r1bq1rk1/ppp2ppp/2np1n2/1B2p1B1/4P3/2bP1N2/PPP2PPP/R2Q1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "586ba92788f9c124",
+    "notes": "Overview was brochure text; plans didn't mention the pin on f6 or Black's ...Qe7 and ...Nd8-e6 method of breaking it."
+  },
+  "rnbq1rk1/p4pbp/3p1np1/1ppP4/4PP2/2N2N2/PP2B1PP/R1BQK2R w KQ - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "814667296dbe76a3",
+    "notes": "Listed ...a6 as preparation for a push already played; the tactical point (Bxb5 Nxe4 and ...Qa5+) and White's e5 were missing."
   }
 }

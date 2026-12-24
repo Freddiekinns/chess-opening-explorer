@@ -151148,7 +151148,7 @@
       "icsbot": "Browne Variation, Najdorf Sicilian "
     },
     "analysis_json": {
-      "description": "The Browne Variation is a highly combative and theoretically dense line within the Najdorf Sicilian, characterized by mutual attacks and immense complexity. Black's setup with ...Qc7 prepares a swift queenside counter-attack (...b5-b4) against White's plan of queenside castling and a kingside pawn storm. This opening is perfect for fearless, well-prepared players who thrive in sharp, tactical melees where the initiative is paramount.",
+      "description": "Black pokes the bishop back to h4 before playing the usual queen move, and that small detail is the point of the Browne Variation. With the bishop on h4, Black has a later push of the g-pawn that breaks up White's kingside pawns. If White captures, a black knight gets a superb square on e5. White castles long and has more space and quicker development. Black holds back from castling for a while, because the king is often safer in the middle. It's a tense line with plenty of theory behind it.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -151189,9 +151189,9 @@
         "Pawn breaks (g4-g5 vs. b5-b4)"
       ],
       "common_plans": [
-        "White: Castle queenside (O-O-O), launch a kingside pawn storm with g4-g5, attack the black king, and control the d5 square.",
+        "White: Castle queenside, then develop with Bd3 or Be2 and prepare g4.",
         "Black: Castle kingside (O-O), launch a queenside counter-attack with ...b5-b4, pressure the c3-knight and the white king, and create threats along the c-file.",
-        "Black: Challenge White's kingside setup with a timely ...g5 pawn break, disrupting coordination and attacking the e4 pawn."
+        "Black: Play ...Nbd7 and then ...g5, so that after a trade on g5 a knight can settle on e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:58:13.011Z"
@@ -159762,7 +159762,7 @@
     "eco": "B00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Matovinsky Gambit Accepted is a hyper-sharp and speculative variation of the Owen Defense, leading to a tactical firestorm from the very first moves. Black gambles everything on a quick counter-attack against White's kingside, but in doing so, critically exposes their own king to a ferocious assault. This opening is for audacious, risk-loving players who thrive in chaotic positions where calculation and nerve are paramount.",
+      "description": "This is a famous trap line, and it's far more dangerous for Black than it looks. Black's bishop on g2 is about to eat the rook on h1, but White's queen and pawn are already at the door of the black king. White threatens to take on h7 with an immediate checkmate. Attacking the queen with the knight loses to the same capture followed by a bishop mate on g6. Moving the bishop from f8 to g7 gives the king a way out, and even then White is clearly better.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -159806,10 +159806,10 @@
         "Punishing Greed"
       ],
       "common_plans": [
-        "White's Plan: Continue the kingside attack with moves like Nf3 and Bg5, aiming to exploit the open g-file and weak dark squares around the Black king for a quick checkmate.",
-        "White's Plan: Develop pieces rapidly to support the attack, often sacrificing more material for a decisive initiative before Black can consolidate.",
-        "Black's Plan: Attempt to survive the initial onslaught with precise defensive moves like ...Nf6 and ...Bg7, aiming to consolidate the king position.",
-        "Black's Plan: Create desperate counterplay by challenging White's center or queenside if the initial attack can be parried, hoping to use the extra rook in the long run."
+        "White: Threaten mate with gxh7, which opens the h5-queen's line to the king on e8.",
+        "White: After ...Bg7, play gxh7+ and then Nf3, developing with more threats while the black king is stuck on f8.",
+        "Black: Play ...Bg7 at once to give the king the f8-square.",
+        "Black: Avoid ...Nf6, because White checks with gxh7+, and if the knight takes the queen, the d3-bishop gives checkmate on g6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:43:12.591Z"

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/2pp1ppp/4p3/1p6/3PP3/8/PP3PPP/RNBQKBNR w KQkq - 0 5",
+      "name": "French Defense: St. George Defense, St. George Gambit",
+      "eco": "C00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Suggested ...Ra2, where the a1-rook simply takes the rook, and called the c-file open; White's simple Bxb5 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/pb1pbppp/1pp2n2/3p4/2P4N/6P1/PP2PPBP/RNBQ1RK1 w - - 0 9",
+      "name": "Queen's Indian: Pomar, Polugaevsky, 8...c6",
+      "eco": "E17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Treated 9.cxd5 cxd5 as the main road and missed that White is a pawn down for Nf5 activity; Black's main reply is ...Nxd5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k2r/1pq1bpp1/p2ppn1p/8/3NPP1B/2N2Q2/PPP3PP/R3KB1R w KQkq - 2 10",
+      "name": "Sicilian Defense: Najdorf Variation, Browne Variation",
+      "eco": "B98",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure text and didn't explain why ...h6 and Bh4 matter: they make the ...g5 idea possible, which wins the e5-square.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/5N2/PPPNPPPP/R2QKB1R b KQkq - 1 4",
+      "name": "Torre Attack: 3...g6",
+      "eco": "D03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; plans didn't say which moves prepare e4 or that ...Ne4 can challenge the g5-bishop.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/p4ppp/1p2pn2/8/1bBP4/2N2N2/PP3PPP/R1BQ1RK1 w - - 0 10",
+      "name": "Nimzo-Indian: Main Line, Karpov Variation",
+      "eco": "E54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview didn't say what ...b6 does; plan 3 was generic, and the ...Bxc3 idea that gives White hanging pawns was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkbnr/p1ppp2p/1p4P1/7Q/3P4/3B4/PPP2PbP/RNB1K1NR b KQkq - 0 6",
+      "name": "Owen Defense: Matovinsky Gambit Accepted",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Recommended ...Nf6, which allows gxh7+ and Bg6 mate, and talked of dark-square weakness; Black's only good move is ...Bg7. Black's extra rook isn't won yet.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/4bppp/p1np1n2/1pp1p3/4P3/2PP1N1P/PPB2PP1/RNBQR1K1 w - - 1 12",
+      "name": "Spanish: Closed, Chigorin, 11.d3 Nc6",
+      "eco": "C96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic and didn't mention that ...Nc6 brings the offside a5-knight back; plan 1 had filler about restricting counterplay.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/1p2ppbp/p2p1np1/8/2P5/2NQ2P1/PP2PPBP/R1B2RK1 w - - 0 11",
+      "name": "English: Symmetrical, Main Line 7.d4, 10.Qd3 a6",
+      "eco": "A39",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called the c1-bishop light-squared when sending it to e3; plans 3 and 4 were general remarks. ...Bf5 against the queen was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/ppp2ppp/2np1n2/1B2p1B1/4P3/2bP1N2/PPP2PPP/R2Q1RK1 w - - 0 8",
+      "name": "Four Knights: Symmetrical, 7.Bg5 Bxc3",
+      "eco": "C49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure text; plans didn't mention the pin on f6 or Black's ...Qe7 and ...Nd8-e6 method of breaking it.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/p4pbp/3p1np1/1ppP4/4PP2/2N2N2/PP2B1PP/R1BQK2R w KQ - 0 10",
+      "name": "Benoni: Four Pawns, 9.Be2 b5",
+      "eco": "A68",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Listed ...a6 as preparation for a push already played; the tactical point (Bxb5 Nxe4 and ...Qa5+) and White's e5 were missing.",
+      "severity": "substantive"
+    }
+  ]
+}

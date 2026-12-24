@@ -72171,7 +72171,7 @@
     "name": "English: Symmetrical, Main Line 7.d4, 10.Qd3 a6",
     "scid": "A39p",
     "analysis_json": {
-      "description": "The Symmetrical English with 10...a6 is a sophisticated and highly strategic opening where both sides vie for subtle advantages. White's central push with d4 creates tension, but Black's setup is extremely solid, with 10...a6 preparing queenside expansion via ...b5. This opening leads to a complex maneuvering game, ideal for patient, strategic players who excel at long-term planning and understanding pawn structures.",
+      "description": "White has traded a pair of knights and has more space, with a pawn on c4 that controls d5. The queen has dropped back to d3 so that Black's bishop on g7 can't bother it. Black's little pawn move prepares to push the b-pawn, which would break White's hold and open lines on the queenside. White's bishop on g2 already looks towards b7, so that push needs some care. The middlegame is quiet, but both sides have a clear job: White tries to stop the break, and Black tries to achieve it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -72213,10 +72213,10 @@
         "Struggle for the c-file"
       ],
       "common_plans": [
-        "White's plan often involves playing b4 to restrict Black's queenside and secure the c5-square, followed by developing the light-squared bishop to e3 and controlling the c-file.",
-        "Black aims to achieve the ...b5 pawn break to challenge White's queenside control, often preceded by ...Rb8. This creates counterplay and fights for the initiative.",
-        "Both sides will maneuver their pieces to improve their positions, often targeting weak squares or preparing for a favorable pawn break in the center or on the flank.",
-        "A key struggle revolves around the activity of the fianchettoed bishops on g2 and g7, with each side trying to limit the scope of the opponent's key piece."
+        "White: Develop with Bd2 or Be3 and bring a rook to c1, making ...b5 harder to play.",
+        "Black: Aim for the ...b5 pawn break, often prepared by ...Rb8, to challenge White's control of the queenside.",
+        "Black: Gain time on the d3-queen with ...Bf5, tempting White to push the e-pawn and block the g2-bishop.",
+        "White: Place a knight on d5, and recapture with the c-pawn if Black trades there."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:17:43.011Z"
@@ -127274,7 +127274,7 @@
     "name": "Benoni: Four Pawns, 9.Be2 b5",
     "scid": "A68d",
     "analysis_json": {
-      "description": "The Benoni Four Pawns with 9...b5 is a razor-sharp and highly ambitious response to White's imposing central setup. Black immediately challenges White's space advantage with a flank pawn thrust, often leading to a pawn sacrifice in exchange for dynamic counterplay and the initiative. This opening creates wildly complex and unbalanced positions, making it ideal for aggressive, tactical players who are unafraid of risk and excel at navigating double-edged middlegames.",
+      "description": "Black lashes out with the b-pawn in one of the sharpest Benoni lines. The pawn looks free, but if White's bishop takes it, Black can take on e4 with the knight and then win the bishop back with a queen check. Leaving it alone lets Black push on and drive White's knight away from the centre. For that reason White usually ignores the pawn and charges ahead with the e-pawn. White's centre is huge, Black's pieces are ready to pounce on it, and the two sides are about even.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -127317,10 +127317,10 @@
         "Asymmetrical Pawn Structure"
       ],
       "common_plans": [
-        "White: Push e4-e5 to break open the center and launch a kingside attack, often using the f-pawn as a battering ram.",
-        "Black: Create queenside counterplay with the ...a6 and ...b5 pawn breaks, aiming to undermine White's d5-pawn and activate the fianchettoed bishop on g7.",
-        "White: Consolidate the center, restrict Black's pieces, and slowly build up pressure on all sectors of the board.",
-        "Black: Trade pieces to alleviate the space disadvantage and transition into an endgame where the queenside pawn majority can become a decisive advantage."
+        "White: Push e5 at once to open the centre before Black's queenside pawns get going.",
+        "Black: Meet 10.Bxb5 with 10...Nxe4 11.Nxe4 Qa5+, winning the bishop back.",
+        "White: If Black trades on e5, recapture with the f-pawn and castle, using the f-file and the passed d-pawn.",
+        "Black: Push ...b4 to chase the c3-knight away from the centre, then attack the e4-pawn with ...Re8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:36:27.906Z"

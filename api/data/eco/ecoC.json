@@ -2226,7 +2226,7 @@
       "icsbot": "St George's Gambit "
     },
     "analysis_json": {
-      "description": "The St. George Gambit is a rare and provocative response within the French Defense setup, where Black immediately challenges White's central control with a flank pawn gambit. By sacrificing the b-pawn, Black aims to open the a-file for the rook and generate rapid queenside counterplay, leading to sharp, imbalanced, and highly unconventional positions. This opening is best suited for creative, aggressive players who enjoy taking calculated risks and are comfortable navigating complex, double-edged middlegames.",
+      "description": "Black answers the French move order with pushes on the a- and b-files, offering a wing pawn to pull White's c-pawn out of the centre. After the trade on b5, White can simply take the pawn there with the bishop. In return Black gets the half-open a-file for the rook and a long diagonal for the bishop on c8, which will aim at the pawn on e4. That's some activity, though not quite a pawn's worth. White has a strong centre and easy development, and should be a little better.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -2268,10 +2268,10 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "Black: Develop the light-squared bishop to b7 to pressure e4, utilize the open a-file with the rook (often aiming for ...Ra2), and create queenside distractions.",
-        "White: Solidify the center, complete development quickly to exploit the space advantage, and use the open c-file to challenge Black's queenside ambitions.",
-        "Black: Undermine White's center with moves like ...d5 or ...f6 after suitable preparation.",
-        "White: Restrain Black's active pieces and seek to trade down into a favorable endgame where the extra pawn can be decisive."
+        "Black: Play ...Bb7 to attack the e4-pawn, and add pressure with ...Nf6 and ...Bb4+.",
+        "White: Take the pawn with Bxb5, then support the centre with Nc3 and f3 or Bd3.",
+        "Black: Undermine White's centre with ...c5 once the pieces are developed.",
+        "White: Castle early, complete development with Nf3, and use the extra a- and b-pawns in a later endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:19:58.999Z"
@@ -90421,7 +90421,7 @@
     "name": "Four Knights: Symmetrical, 7.Bg5 Bxc3",
     "scid": "C49l",
     "analysis_json": {
-      "description": "This variation of the Four Knights Game creates a profound strategic imbalance. Black voluntarily cedes the bishop pair with 7...Bxc3 to inflict doubled pawns on White, setting the stage for a complex middlegame. The game's character revolves around White's attempt to leverage the two bishops and open the position, versus Black's plan to restrain White's pieces and exploit the static weakness of the c-pawns. This opening is perfect for patient, strategic players who enjoy maneuvering and understanding long-term structural advantages.",
+      "description": "The Four Knights has a reputation for being peaceful, but this position has some bite. Black has just swapped a bishop for the knight on c3, and White will take back with the b-pawn. That leaves White with doubled pawns and two bishops, one of which pins the knight on f6 to the queen. Black's first job is to shake off that pin, and there's a neat knight manoeuvre for it. White's extra centre pawn supports a push to d4. The chances are about equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -90463,8 +90463,8 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair, prepare the d3-d4 pawn break to open the center, and create kingside pressure.",
-        "Black: Restrain White's bishops, apply pressure to the e4-pawn, and exploit the doubled c-pawns as a long-term weakness."
+        "White: Recapture with bxc3, then prepare d4 with Re1 to open the game for the two bishops.",
+        "Black: Play ...Qe7 and bring the c6-knight round with ...Nd8 and ...Ne6 to attack the g5-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:02:30.751Z"
@@ -147356,7 +147356,7 @@
     "name": "Spanish: Closed, Chigorin, 11.d3 Nc6",
     "scid": "C96h",
     "analysis_json": {
-      "description": "The Chigorin variation with 11.d3 is a quieter, more strategic approach for White in the Closed Ruy Lopez. Instead of immediately challenging the center with d4, White opts for a solid setup, planning to complete development with Nbd2-f1-g3 before deciding on a central break. This opening leads to a complex, maneuvering game where deep positional understanding and long-term planning are more important than immediate tactical skirmishes, making it ideal for patient, strategic players.",
+      "description": "White has chosen the modest version of the Closed Spanish, with the d-pawn going one square instead of two. The centre stays closed, so there's time to manoeuvre. Black's knight went to a5 to chase White's bishop, and now it comes back to c6, where it has more influence. White's other knight sets off on its usual trip to the kingside. Black has gained space on the queenside and can think about pushing the d-pawn. The position is close to level, and patience is useful.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -147397,8 +147397,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete the Nbd2-f1-g3 maneuver to bolster the kingside and prepare for a central advance with d4. Slowly build pressure and restrict Black's counterplay.",
-        "Black: Prepare the ...d5 pawn break to challenge White's central control. Improve piece coordination with moves like ...Re8 and ...Bf8. Seek counterplay against White's center or on the queenside."
+        "White: Bring the b1-knight round with Nbd2 and Nf1 to g3, closer to Black's king, and keep d4 in reserve.",
+        "Black: Prepare ...d5 with ...Re8 and ...Bf8, or strike at once with ...d5 when the e5-pawn is safe."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:25:28.819Z"

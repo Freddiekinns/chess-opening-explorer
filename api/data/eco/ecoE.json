@@ -29807,7 +29807,7 @@
     "name": "Queen's Indian: Pomar, Polugaevsky, 8...c6",
     "scid": "E17w",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian is a sharp and theoretically demanding line where White immediately challenges Black's solid setup with the 7.d5 thrust. The resulting positions are highly dynamic and complex, revolving around the critical d5-square. This opening is perfect for well-prepared, strategic players who enjoy navigating intricate central tensions and are comfortable with non-standard structures where precise calculation is key.",
+      "description": "This is a pawn sacrifice in the Queen's Indian. White has pushed the d-pawn to block the bishop on b7, and the knight has gone to h4 so that it can hop into f5. Black supports the extra pawn with ...c6. White takes on d5, and if Black recaptures with the knight White usually lets the pawn go and builds up pressure on the kingside. Black's queenside pieces need time to get out. The extra pawn is worth having, but White gets a lasting initiative for it.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -29849,8 +29849,8 @@
         "Restraint vs. Counter-play"
       ],
       "common_plans": [
-        "White: Recapture on d5 (usually via 9.cxd5 cxd5 10.Nc3), pressure the d5-pawn, and use the space advantage to develop an initiative.",
-        "Black: Solidify the center, often with ...Na6-c7 to support d5, challenge White's control, and use the long diagonal for the Bb7 to create counter-play."
+        "White: Take on d5, then plant the h4-knight on f5 and develop with Nc3 to keep up the pressure.",
+        "Black: Recapture on d5 with the knight, bring it back to c7 or f6, and then free the position with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:31:53.742Z"
@@ -54151,7 +54151,7 @@
     "name": "Nimzo-Indian: Main Line, Karpov Variation",
     "scid": "E54",
     "analysis_json": {
-      "description": "The Karpov Variation of the Nimzo-Indian leads to a classic Isolated Queen's Pawn (IQP) position, one of the most instructive structures in chess. White accepts the isolated d-pawn in exchange for superior piece activity, central space, and attacking potential, particularly on the kingside. Black, in turn, aims to blockade the pawn, control the key d5-square, and exchange pieces to exploit the pawn's static weakness in the endgame. This opening is perfect for strategic players who enjoy a rich, complex middlegame where long-term plans and positional understanding are paramount.",
+      "description": "White has an isolated pawn on d4, and the whole game grows out of it. It gives White space, open files for the rooks and good squares for the knights. It also needs guarding, because no other pawn can do the job. Black's last move prepares to put the bishop on b7, where it looks across the board at White's kingside. In the Karpov Variation Black keeps the bishop on b4 too, ready to swap it for the knight on c3. White should play actively, since quiet trades usually help Black.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -54193,10 +54193,10 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White: Utilize the central space and open lines to build an attack, often involving Ne5, Qg4, and a rook lift. Push d5 at the right moment to break open the position.",
-        "Black: Blockade the d4-pawn, typically with a knight on d5. Fianchetto the queen's bishop to b7 to pressure White's center. Seek piece exchanges to simplify into a favorable endgame.",
-        "White: Control the c- and e-files with major pieces to support the center and create threats.",
-        "Black: Systematically target the d4-pawn, forcing White's pieces into defensive roles and aiming to win it in the long run."
+        "White: Build an attack with Bg5, Ne5 and a rook lift, and push d5 when it opens lines.",
+        "Black: Blockade the d4-pawn, typically with a knight on d5. Fianchetto the queen's bishop to b7 to pressure White's centre. Seek piece exchanges to simplify into a favourable endgame.",
+        "White: Put the rooks on e1 and c1, where they support the centre and the d5 break.",
+        "Black: Trade with ...Bxc3 to change the target, then press on White's c- and d-pawns with ...Qc7 and ...Rc8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:11:50.315Z"

@@ -36,6 +36,12 @@ async function walk(browser, W, H) {
   const opening = await api(`/api/openings/page/${encodeURIComponent(fenArg)}`);
   const o = opening.data?.opening || opening.data || opening;
   const sans = o.moves.replace(/\d+\.(\.\.)?/g, ' ').trim().split(/\s+/);
+  let testFen = fenArg;
+  // ?lab=longer: a short line plays on past its name (night 13).
+  if (process.env.LAB === 'longer' && sans.length < 8) {
+    const on = (await api(`/api/openings/practice-line/${encodeURIComponent(fenArg)}?level=${LEVEL}`)).data;
+    if (on) { sans.push(...on.moves); testFen = on.testFen; }
+  }
   const g = new Chess();
   const fens = [g.fen()];
   const ucis = [];
@@ -44,7 +50,7 @@ async function walk(browser, W, H) {
     ucis.push(m.from + m.to);
     fens.push(g.fen());
   }
-  const test = (await api(`/api/openings/play-through/${encodeURIComponent(fenArg)}?level=${LEVEL}`)).data;
+  const test = (await api(`/api/openings/play-through/${encodeURIComponent(testFen)}?level=${LEVEL}`)).data;
 
   await page.locator('button', { hasText: /^Practi[cs]e/ }).first().click();
   const root = page.locator('[role=region][aria-label^="Practise"]');

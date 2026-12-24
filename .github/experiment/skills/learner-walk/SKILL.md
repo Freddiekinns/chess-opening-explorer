@@ -21,7 +21,7 @@ real bug (a puzzle's answer given away after one miss on its second move).
    `NODE_PATH` finds the container's preinstalled Playwright; nothing is
    installed. `CHESS=` points at `chess.js` if the worktree isn't `/home/user/pt`.
 
-`LAB=` picks the flag (default `playthrough`). `FAST=1` skips Watch. `BRANCH=1`
+`LAB=` picks the flag (default `playthrough`; `longer` plays a short line on). `FAST=1` skips Watch. `BRANCH=1`
 takes the finish's branch door (#306). Sizes run side by side; give each run
 about 85 s, and no more than four sizes at once.
 

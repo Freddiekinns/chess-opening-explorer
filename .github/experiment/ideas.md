@@ -360,3 +360,32 @@ new and sound. Kill: finishers don't press it (`playthrough_branch` against
 Log: 12-23, spike 35. The most played reply alone fails; with the strict rule,
 61–68 of 97 dead-end pages get a door. #284's verdicts could replace the score
 test where they exist.
+
+## Night 13 (2026-12-24): why people stop
+
+Ways to diverge: the data (`spikes/36-short-lines`), outside chess (a music
+teacher sets a phrase, never one note), and an idea that looks wrong (37).
+
+**34. A short line plays on.** Anyone who opens a main opening (King's Pawn,
+Sicilian, Caro-Kann) and presses Practice, today over in one or two moves. It
+goes on with the moves their level plays most, up to six, and tests that line.
+Rests on: the added moves being sound and named. Kill: more than a few lose a
+pawn (1 of 382 does), or finishers of longer lines fall away
+(`playthrough_played` against `playthrough_start`). Status: `prototype`,
+`?lab=longer`.
+
+**35. A ladder up one opening.** The finish's next line starts where this one
+ended, so "next" three times is a repertoire line learned in phrases. Rests on
+34's `next`. Kill: nobody presses next twice in a visit. Status: `untested`.
+
+**36. Pick your reply first.** On 1.e4 as Black, ask "which defence do you want
+to learn?" (three, with shares) and practise that one. 34 picks for them. Kill:
+the choice stops people before they start. Status: `untested`.
+
+**37. Skip Watch.** Looks wrong: start in memory, with the first miss showing
+the move. 4 of 12 short sessions ended in Watch. Kill: beginners miss every move
+and leave sooner. Status: `untested`.
+
+**38. "Got it" counts.** Playing the line from memory ends practice; the test is
+an extra, offered. Kill: `playthrough_played` shows people do go on to the test.
+Needs two weeks of the new event. Status: `untested`.

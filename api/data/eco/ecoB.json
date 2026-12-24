@@ -115370,7 +115370,7 @@
     "name": "Sicilian: Richter-Rauzer, Larsen, 7.Bxf6",
     "scid": "B60h",
     "analysis_json": {
-      "description": "This variation of the Richter-Rauzer leads to a strategically profound and complex struggle. By trading the light-squared bishop for the knight, White inflicts a permanent structural weakness on Black's pawn formation in exchange for the bishop pair. The resulting game is a classic battle of static advantages (White's better structure) versus dynamic potential (Black's bishop pair and open files), ideal for patient, strategic players who enjoy navigating long-term imbalances.",
+      "description": "The Larsen Variation meets the Richter-Rauzer with the quiet 6...Bd7, and here White takes on f6 straight away. Black recaptures with the g-pawn, which doubles the f-pawns and leaves the king without a natural home on the kingside. In return Black has both bishops and a half-open g-file for a rook. White has the healthier pawns and good squares for a knight on d5 and f5. Black's position looks ragged, but the pawns in the middle keep it well protected.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -115409,8 +115409,8 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Castle queenside, target Black's weakened kingside (especially after ...gxf6), control the light squares, and aim to trade pieces to reach a favorable endgame.",
-        "Black: Utilize the bishop pair for long-range threats, use the open g-file for counterplay, challenge White's center, and create queenside play to distract from the kingside weaknesses."
+        "White: After 7...gxf6, put a knight on f5 or d5, castle queenside behind Qd2, and play against the doubled f-pawns and the isolated h7-pawn.",
+        "Black: Recapture with ...gxf6, use ...Qa5 and ...O-O-O to bring the king to safety, and put a rook on g8 to press on g2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:58:29.409Z"
@@ -161920,7 +161920,7 @@
       "icsbot": "Buntin Gambit, Alekhine "
     },
     "analysis_json": {
-      "description": "The Buntin Gambit is a rare and highly aggressive offshoot of the Alekhine's Defense, where White immediately sacrifices a pawn to disrupt Black's development and open the position. This gambit is designed to create immediate chaos and seize the initiative, leading to a sharp, tactical battle from the very first moves. It is best suited for creative and aggressive players who enjoy surprising their opponents and are comfortable navigating wild, unbalanced positions.",
+      "description": "The Buntin Gambit is a rare and aggressive sideline against the Alekhine Defence. Instead of backing up the pawn on e5, White pushes it to e6 on the third move and gives it away. The hope is that Black captures with the f-pawn, which weakens the cover around the king. Black does better to take with the d-pawn, keeping the kingside whole and staying a pawn up. That makes it a surprise weapon for fast games rather than a sound gambit.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -161961,10 +161961,10 @@
         "Development Lead vs. Material"
       ],
       "common_plans": [
-        "White: Rapidly develop pieces (Nf3, Bc4), castle, and use the open f-file to attack Black's exposed king before Black can consolidate the extra pawn.",
-        "Black: Accept the pawn with ...fxe6, prioritize solidifying the position, complete development, and neutralize White's initiative to leverage the material advantage.",
-        "White: Create immediate threats against the f7 and e6 squares, often involving a quick queen sortie or rook lift.",
-        "Black: Challenge White's position with counter-thrusts like ...d6 and ...c5, aiming to trade pieces and simplify into a favorable endgame."
+        "White: If Black plays 3...fxe6, build a centre with d4 and c4 and develop with Bd3 before Nf3, which keeps the queen's path to h5 open for a possible check.",
+        "Black: Take with 3...dxe6, which keeps the kingside pawns whole, then develop with ...g6, ...Bg7 and ...O-O and stay a pawn up.",
+        "White: After 3...dxe6, play d4 and chase the d5-knight with c4, taking space in the centre as some return for the pawn.",
+        "Black: Once castled, strike at White's centre with ...c5 and trade pieces, since each exchange makes the extra pawn count for more."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:55:19.969Z"

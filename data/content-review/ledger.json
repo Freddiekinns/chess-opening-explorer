@@ -60094,5 +60094,65 @@
     "verdict": "fixed",
     "contentHash": "d675b513835043e4",
     "notes": "Plan 3 sent the d2-knight to f1; its classic square is c4, attacking d6."
+  },
+  "rnbqkb1r/pppppppp/4P3/3n4/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ce81d775fc5449d1",
+    "notes": "Plan 1 gave White an open f-file (White's own pawn is on f2) and the text took compensation for granted; Black is simply a pawn up after 3...dxe6. Plans 2-4 were generic."
+  },
+  "rn1qk2r/p3bppp/bpp1pn2/3p4/2PP4/1P3NP1/P2BPPBP/RN1Q1RK1 w kq - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "39ac91c324ff21d9",
+    "notes": "Overview was brochure copy and left out what the check on b4 achieves; the plans were generic."
+  },
+  "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N2N2/PPQ1BPPP/R1B2RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "df097e2c2e33d688",
+    "notes": "Overview was brochure copy; plan 1 prepared c5 with the centre still open, now tied to d5 and b4. Spelling or prefixes converted in the kept fields."
+  },
+  "r1bqk2r/pp1p1ppp/2n1pn2/2b5/2PN4/P1N5/1P2PPPP/R1BQKB1R w KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c68f1f3493b1ab5f",
+    "notes": "Plan 1 offered Ndb5, which doesn't solve the attack on d4; plan 2 combined ...d6 with an early ...d5. Overview said little about the position."
+  },
+  "r2qkb1r/pp1bpppp/2np1B2/8/3NP3/2N5/PPP2PPP/R2QKB1R b KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "49505fcb7f774866",
+    "notes": "Overview called the captured-with bishop light-squared and gave White the bishop pair; it is the dark-squared bishop and the pair is Black's. Plans were vague."
+  },
+  "r1bqk2r/p4pp1/2pb1n1p/n3N3/4pP2/8/PPPPB1PP/RNBQK2R b KQkq f3 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9fa41f4dc9cba47d",
+    "notes": "Text missed 11...exf3 en passant, Black's main reply; plan 3 was generic 'both sides' text."
+  },
+  "rnbq1rk1/pp2ppbp/2pp1np1/6B1/2PPP3/2N4P/PP3PP1/R2QKBNR w KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e3d6db1610a51cc0",
+    "notes": "Plan 4 claimed a pin on f6, but the e7-pawn stands behind the knight; plan 1 developed the bishop to e3 by a route that ignored it is already on g5. Spelling or prefixes converted in the kept fields."
+  },
+  "r1bqk2r/pp1nbppp/2pp1n2/4p3/2PPP3/2N2NP1/PP3P1P/R1BQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "25a436a221e3ae54",
+    "notes": "Overview was brochure copy; plans 1, 3 and 4 were generic. Spelling or prefixes converted in the kept fields."
+  },
+  "rnbqr1k1/pp3pbp/3p1np1/2pP4/4PP2/2N5/PP1NB1PP/R1BQK2R b KQ - 6 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "71903ce0c2e4cc5d",
+    "notes": "Overview was brochure copy and never explained 10.Nd2; plan 4 was vague. Spelling or prefixes converted in the kept fields."
+  },
+  "rnbqk1nr/ppb2ppp/4p3/1N1pP3/1P1p1P2/P7/2P3PP/R1BQKBNR b KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0d2475d592a358e7",
+    "notes": "Plan 2's c4 runs into ...dxc3 en passant and gives Black the pawn; the text didn't say Black is a pawn up. Plans lacked prefixes."
   }
 }

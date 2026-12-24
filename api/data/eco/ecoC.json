@@ -28122,7 +28122,7 @@
     "name": "French: Winawer, Swiss, 6.b4 cxd4 7.Nb5 Bc7 8.f4",
     "scid": "C17r",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a sharp, aggressive gambit where White immediately challenges Black's setup with 6.b4. The resulting positions are highly complex and double-edged, with White fighting for a powerful space advantage and initiative at the cost of a potentially overextended structure. This opening is ideal for tactical players who enjoy chaotic battles and are comfortable navigating sharp, theoretical lines where precise calculation is paramount.",
+      "description": "This is a sharp branch of the Winawer French in which White gives up a pawn to hunt Black's bishop. The push b4 attacked it on a5, and after Black took on d4 the knight jumped to b5 and chased it to c7. White can now capture that bishop, which would leave Black's dark squares short of a defender. The move f4 props up the pawn on e5 and keeps Black cramped. Black has an extra pawn on d4, so White has to make the space count.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -28163,10 +28163,10 @@
         "The power of the b5 knight"
       ],
       "common_plans": [
-        "White aims to solidify the center, often with Nf3, and use the space advantage to launch an attack, sometimes involving Qg4 to pressure g7.",
-        "White may continue queenside expansion with c4, further cramping Black's position.",
-        "Black seeks to consolidate with moves like ...Ne7, ...a6, and ...Bd7, preparing to challenge White's extended pawns.",
-        "Black's counterplay often involves undermining White's center with a timely ...f6 break or targeting the weak b4-pawn."
+        "White: Take on c7 to remove Black's dark-squared bishop, then develop with Nf3 and Bd3 and work to win back the d4-pawn.",
+        "White: Bring the queen to g4 to attack g7, since the e5-pawn stops Black from defending the kingside with a knight on f6.",
+        "Black: Develop with ...Bd7 and ...Ne7, challenge the b5-knight with ...a6, and hold on to the extra d4-pawn for as long as possible.",
+        "Black: Castle before breaking with ...f6 against the e5-pawn, or play ...a5 to hit the b4-pawn and, if White pushes b5, bring a knight round to c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:23:00.255Z"
@@ -106599,7 +106599,7 @@
     "name": "Two Knights: Main Line, 11.f4",
     "scid": "C59h",
     "analysis_json": {
-      "description": "The main line of the Two Knights with 11.f4 leads to one of the most theoretically complex and sharpest battles in chess. Black has sacrificed a pawn for a powerful central pawn on e4 and a significant lead in development, creating lasting initiative. This opening is a true test of nerve and calculation, ideal for aggressive, tactical players who thrive on dynamic imbalances and are comfortable playing with or against the initiative.",
+      "description": "This is a main line of the Two Knights Defence, in which Black has given up a pawn for quick development and a grip on the centre. White's knight stands well on e5, and 11.f4 is meant to keep it there. The drawback is that Black can capture en passant with 11...exf3, which draws the knight back and opens lines towards White's king. White still has the extra pawn, but needs to castle and bring out the queenside pieces before Black's activity turns into an attack.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -106641,9 +106641,9 @@
         "Development Advantage"
       ],
       "common_plans": [
-        "White: Challenge the e4-pawn with d3, complete development, neutralize Black's pressure, and aim to realize the extra pawn in the endgame.",
-        "Black: Maintain the initiative with active piece play, use the e4-pawn to cramp White, develop an attack against the white king, and prevent White from consolidating.",
-        "Both sides: Fight for control of the e-file and key central squares. King safety is a paramount concern throughout the middlegame."
+        "White: After 11...exf3 12.Nxf3, castle, push d4 to claim the centre, and develop the queenside so that the extra pawn begins to tell.",
+        "Black: Take with 11...exf3, castle, and put a rook on e8, aiming the d6-bishop at White's kingside while the queenside pieces are still at home.",
+        "Black: After the trade on f3, play ...c5 to challenge White's centre and give the a5-knight a way back through c6, with ...Bb7 to attack the f3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:19:17.553Z"

@@ -63911,7 +63911,7 @@
     "name": "King's Indian: Fianchetto, 6...Nc6 7.O-O Rb8",
     "scid": "E62o",
     "analysis_json": {
-      "description": "This modern and flexible variation of the King's Indian Fianchetto sees Black adopt a waiting and preparatory stance with 7...Rb8. Instead of an immediate central break or kingside attack, Black prepares queenside expansion with ...b5, creating a complex, double-edged strategic battle. This opening is perfect for sophisticated players who enjoy creating imbalances and fighting for the initiative across the entire board, often leading to non-standard positions.",
+      "description": "Fianchetto lines give White's king a safe home, so Black looks for play on the other side of the board. The rook move to b8 is a preparation. Black wants to push the b-pawn to b5, supported by a pawn on a6, and attack the pawn on c4. Moving the rook off a8 also takes it out of range of White's bishop on g2. White can gain space with d5, which hits the knight on c6, or simply finish developing. The struggle is slow at first and gets sharper once the b-file opens.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -63953,10 +63953,10 @@
         "Pawn Breaks (...e5, ...b5)"
       ],
       "common_plans": [
-        "Black's Plan: Prepare and execute the ...b5 pawn break to challenge White's c4 pawn and gain queenside space, often followed by pressure on the b-file.",
-        "White's Plan: Control the center, restrict Black's ...e5 break, and often play a4 to clamp down on Black's queenside ambitions.",
-        "Black's Plan: Maneuver pieces to support a central ...e5 push, challenging White's d4-pawn and opening lines for the Bg7.",
-        "White's Plan: Complete development harmoniously (e.g., Re1, Qc2, b3) and maintain the strength of the g2-bishop, which exerts long-term pressure."
+        "Black: Play ...a6 and ...b5 to attack the c4-pawn, with the b8-rook ready for the b-file to open.",
+        "White: Gain space with d5, and after ...Na5 protect the c4-pawn with b3 or Nd2.",
+        "Black: If White leaves the centre alone, play ...e5 to challenge d4 and give the g7-bishop more scope.",
+        "White: Develop with Re1 and Bf4 before pushing in the centre, and use a4 to slow down ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:06:15.844Z"
@@ -95046,7 +95046,7 @@
     "name": "King's Indian: Petrosian, Main Line, 8.Be3 Ng4",
     "scid": "E93",
     "analysis_json": {
-      "description": "This variation of the Petrosian System is a sharp and theoretically rich battleground. Black's provocative 8...Ng4 immediately challenges White's setup, forcing the game into complex and dynamic channels where initiative is paramount. The resulting middlegames are a tense clash of styles: White aims for a strategic queenside clamp, while Black seeks active counterplay and a direct kingside attack. This opening is perfect for ambitious, well-prepared players who thrive in double-edged positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "The Petrosian System closes the centre early, and Black replies here by sending a knight to g4 to attack White's bishop. The bishop normally goes to g5, Black kicks it with the f-pawn, and White decides where it belongs. None of this wins anything, but it shapes the middlegame, because Black's knight and pawns end up on slightly unusual squares. After that the plans are the classic King's Indian ones. White has more room on the queenside, and Black wants to break with the f-pawn on the other wing.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -95087,8 +95087,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Execute a queenside expansion with c5 and the b2-b4 pawn push to create a passed pawn or attack Black's base.",
-        "White: Reposition the light-squared bishop (Bg5-h4) to control key squares and sidestep Black's threats.",
+        "White: Expand on the queenside with b4 and c5 to open lines against the d6-pawn.",
+        "White: Answer 8...Ng4 with 9.Bg5, then drop the dark-squared bishop back to h4, d2 or c1 once ...f6 comes.",
         "Black: Create immediate complications with the Ng4-knight, often forcing the sequence 9.Bg5 f6 10.Bh4.",
         "Black: Launch a kingside pawn storm with ...f5, often supported by ...g5 and ...h5, to attack the white king."
       ],

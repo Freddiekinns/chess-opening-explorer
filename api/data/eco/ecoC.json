@@ -3529,7 +3529,7 @@
     "name": "French: KIA, Reversed Philidor, 4...Nc6 5.c3",
     "scid": "C00v",
     "analysis_json": {
-      "description": "This opening represents a flexible and system-based approach for White, resembling a King's Indian Attack against a French setup. By building a solid pawn pyramid with c3-d3-e4, White opts for a slow, strategic battle, aiming to control the center before launching a future kingside attack. This line is ideal for players who prefer understanding long-term plans and piece maneuvering over memorizing sharp, tactical variations.",
+      "description": "White has set up a King's Indian Attack against the French, and the pawns on c3, d3 and e4 look like Black's in a Philidor. It's a modest arrangement that is easy to learn. Black's knight on c6 is a sign of ambition, as it prepares to push the e-pawn to e5 and take a full share of the centre. White can still build up calmly behind the pawns. The position is about equal, and what happens next depends on whether White manages to push d4 or start something on the kingside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -3570,10 +3570,10 @@
         "Prophylactic play against Black's plans"
       ],
       "common_plans": [
-        "White: Complete the KIA setup with g3, Bg2, and O-O, often followed by preparing a kingside attack with moves like h4 or f4.",
-        "Black: Challenge White's center with a timely ...dxe4 or prepare the ...e5 break. Seek counterplay on the queenside, often starting with ...a5-a4.",
-        "White: Solidify the center and prepare the d4 pawn push to gain more space and challenge Black's control.",
-        "Black: Develop the light-squared bishop, typically via ...b6 and ...Bb7, to control key diagonals and pressure White's center."
+        "White: Develop with g3, Bg2 and O-O, or the simpler Be2, and then support e4 with a rook on e1.",
+        "Black: Play ...e5 to share the centre, then ...Bd6 and ...O-O with comfortable development.",
+        "White: Prepare the d4 push, which c3 already supports, to challenge a black pawn on e5.",
+        "Black: If the pawn stays on e6, develop the light-squared bishop with ...b6 and ...Bb7. Trade with ...dxe4, and later move the c6-knight so that the bishop bears down on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:42:35.584Z"
@@ -135286,7 +135286,7 @@
       "chronos": "Ruy Lopez: Worrall attack, sharp line"
     },
     "analysis_json": {
-      "description": "The Worrall Attack is a subtle and flexible system within the Closed Ruy Lopez, characterized by White's 6. Qe2. Instead of the standard Re1, White prepares to place the rook on d1, aiming for long-term pressure on the d-file after the eventual c3-d4 pawn break. This opening leads to a deep, strategic game of maneuvering, ideal for patient players who excel at understanding complex pawn structures and executing long-term plans.",
+      "description": "In the Worrall Attack White puts the queen on e2 instead of the usual rook on e1. The queen protects e4 and leaves d1 free for a rook, which will be useful once White pushes the d-pawn. Everything else looks like a normal Closed Ruy Lopez, with White building the centre behind a pawn on c3. Black has castled and is free to choose between a quiet set-up and an immediate push in the centre. The line has less theory than the main lines, which is a large part of its appeal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -135327,10 +135327,10 @@
         "Prophylactic maneuvering"
       ],
       "common_plans": [
-        "White's primary plan involves playing c3 followed by Rd1 and d4, opening the center under favorable conditions to exert pressure on the d-file.",
-        "White often reroutes the b3-bishop via c2 to support the center and prepare for kingside possibilities.",
-        "Black aims to complete development and create counterplay, often through a timely ...d5 break or by expanding on the queenside with moves like ...c5.",
-        "Black will often maneuver the knight from c6 to a7 to c8 to b6 or d7 to support the queenside and prepare to challenge the center."
+        "White: Play c3, bring the rook to d1 and push d4, so that the rook stands behind the pawn when the d-file opens.",
+        "White: Tuck the b3-bishop back to c2, where it supports e4 and points towards Black's king.",
+        "Black: Hit back in the centre with ...d5, sometimes offering the e5-pawn, to open the game before White has finished developing.",
+        "Black: In the quieter lines, play ...d6 and then ...Na5, which attacks the b3-bishop and makes room for ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:46:24.243Z"

@@ -56554,5 +56554,65 @@
     "verdict": "fixed",
     "contentHash": "6aa178f160897463",
     "notes": "Plan 1 used a4 instead of protecting e4 and pressing d6; plans now name ...a5-a4 and the f8 or e7 support for d6."
+  },
+  "r1bq1rk1/pppn1pbp/3p2p1/3Pp3/2P1P1n1/2N1BN2/PP2BPPP/R2QK2R w KQ - 3 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a70d410a9daf6e7b",
+    "notes": "Plan 2 called the g5-bishop light-squared; plan 1 and the overview were generic."
+  },
+  "rnbqkbnr/pppp1ppp/8/8/4p2N/6P1/PPPPPP1P/RNBQKB1R b KQkq - 1 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9249d3e5efe58b52",
+    "notes": "Overview was generic; the knight can go back to g2, so ...g5 only traps it if White has filled that square."
+  },
+  "1rbq1rk1/ppp1ppbp/2np1np1/8/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 5 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b20cb0857814ed26",
+    "notes": "Plans were generic; White's main replies d5 and the resulting ...Na5 were missing."
+  },
+  "rnbq1rk1/ppp1ppbp/5np1/3p4/2PP1B2/2N2N2/PP2PPPP/2RQKB1R b K - 5 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "aca6c1fef9055964",
+    "notes": "Overview called the f4-bishop light-squared; plans now give the ...Be6 and ...c5 lines."
+  },
+  "r1bqkb1r/1p1n1ppp/p2p1n2/4p3/4PP2/2N2N2/PPP3PP/R1BQKB1R w KQkq - 2 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "da5e17e0719f5d41",
+    "notes": "Plans put the bishop and queen on squares that do not help the kingside attack; ...exf4 and the e5-outpost were missing."
+  },
+  "rnbqkb1r/pp3ppp/4pn2/3P2B1/3p4/2N5/PP2PPPP/R2QKBNR w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0544f10b3dfe2f45",
+    "notes": "Overview did not say that c3 is attacked or what Black gives up; plans were generic."
+  },
+  "r1bqkb1r/ppp2ppp/2n1pn2/3p4/4P3/2PP1N2/PP1N1PPP/R1BQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e253918913008a11",
+    "notes": "Plans gave Black no central play with ...e5, the point of 4...Nc6."
+  },
+  "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/4PN2/PPPN1PPP/R2QKB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "324377328c2b440f",
+    "notes": "Plan 3 sent the knight to e3, where White has a pawn."
+  },
+  "rn1q1rk1/pp3ppp/2p1pn2/5b2/PbBP4/1QN1PN2/1P3PPP/R1B2RK1 b - - 4 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8e787424c6e728ff",
+    "notes": "Plans 3 and 4 were vague; 9...a5, Nh4 and the direct threat to b4 were not explained."
+  },
+  "r1bq1rk1/2ppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPPQPPP/RNB2RK1 w - - 2 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1b0bc957175d5598",
+    "notes": "Plan 4's knight tour from c6 through a7 and c8 is not a normal plan here; ...Na5 and the ...d5 gambit are."
   }
 }

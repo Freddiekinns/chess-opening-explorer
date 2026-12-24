@@ -11567,7 +11567,7 @@
     "name": "Torre Attack: 3...e6 4.e3 c5",
     "scid": "D03h",
     "analysis_json": {
-      "description": "The Torre Attack with this setup leads to a quiet, strategic game reminiscent of the Queen's Gambit Declined. White adopts a solid, system-based approach, aiming for controlled development before preparing the central e3-e4 pawn break. This opening is ideal for patient, positional players who enjoy maneuvering their pieces, understanding pawn structures, and accumulating small, lasting advantages rather than engaging in immediate tactical fireworks.",
+      "description": "The Torre Attack is popular with players who want a reliable set-up without learning much theory. White has put the bishop on g5 before playing e3, so it isn't shut in behind the pawns. From here White tends to support d4 with the c-pawn, bring the other bishop to d3 and castle. The usual goal is to push the e-pawn to e4 and open the game. Black has a sound position and more say in the centre than White might like, thanks to the pawn on c5. The early play is calm, though White's attack can come quickly.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -11609,8 +11609,8 @@
       ],
       "common_plans": [
         "White's Plan: Complete development with c3, Bd3, and O-O, then prepare and execute the central e4 pawn break to open lines for the pieces.",
-        "Black's Plan: Challenge White's center with ...cxd4 to open the c-file. Develop the light-squared bishop, often to b7 after ...b6, and create queenside counterplay.",
-        "White's Alternative: If the e4 break is difficult, White may reroute the knight from d2 to f1 to e3 to support the center and prepare a kingside attack.",
+        "Black: Trade with ...cxd4 to open the c-file for a rook, and develop the light-squared bishop with ...b6 and ...Bb7.",
+        "White: If e4 doesn't work, put a knight on e5 and support it with f4 to build a kingside attack.",
         "Black's Alternative: Maintain central tension and complete development with ...Be7 and ...O-O, waiting to see how White commits before choosing a plan."
       ],
       "version": "1.0",
@@ -34536,7 +34536,7 @@
     "name": "Slav: Dutch, 8...O-O 9.Qb3",
     "scid": "D18o",
     "analysis_json": {
-      "description": "This main line of the Slav Defense is a theoretically rich and strategically nuanced battle, ideal for players who enjoy deep preparation and positional maneuvering. White's key move, 9.Qb3, immediately poses a question to Black's bishop on b4, creating tension and steering the game towards a complex middlegame. The play revolves around central control, piece activity, and exploiting subtle weaknesses, making it a perfect choice for strategic players who appreciate a sophisticated fight.",
+      "description": "In this main line of the Slav, White's queen move carries a simple threat, to take the bishop on b4, and if the bishop just retreats, the queen can take the pawn on b7 instead. Black has several good answers. White hopes to build a broad centre with e4, which would shut out the bishop on f5. Black's position is sound and the bishops are already active, so White's edge is small. The question for Black is when to free the game with a pawn push such as ...c5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -34577,10 +34577,10 @@
         "Preparing the ...c5 pawn break"
       ],
       "common_plans": [
-        "White: Put pressure on the b4-bishop and the b7-pawn, often forcing a decision like ...Bxc3 or ...a5. Plans often involve controlling the center and preparing a timely e3-e4 push.",
-        "Black: Respond to the Qb3 threat, most commonly with ...Qe7 to defend the bishop. The primary goal is to achieve the ...c5 pawn break to challenge White's center and equalize.",
-        "White: Use the space advantage and better development to create threats, sometimes rerouting the c3-knight after a ...Bxc3 exchange.",
-        "Black: If White overextends on the queenside, Black can generate counterplay in the center or against the White king."
+        "White: Threaten the b4-bishop with the queen, and prepare e3-e4 to take the centre and shut out the bishop on f5.",
+        "Black: Protect the bishop with ...Qe7 or play the immediate ...c5, which guards it and challenges d4 at the same time.",
+        "White: Play Nh4 to attack the f5-bishop and trade it for a knight.",
+        "Black: Secure the b4-bishop with ...a5, which also stops White gaining more space with a5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:36:19.329Z"
@@ -89983,7 +89983,7 @@
     "name": "QGD: Dutch-Peruvian, Prins Variation",
     "scid": "D50",
     "analysis_json": {
-      "description": "The Dutch-Peruvian, Prins Variation is a sharp and highly ambitious response to the Queen's Gambit Declined, characterized by Black's immediate central counter-thrust 5...cxd4. This move steers the game into complex, tactical waters, often involving sacrifices and a race for the initiative. It is perfectly suited for dynamic, aggressive players who thrive on calculation and are willing to embrace unbalanced positions to fight for a win.",
+      "description": "The Dutch-Peruvian is a surprise weapon in the Queen's Gambit. Black ignores the pawn on d5 for a moment and takes on d4 instead, attacking White's knight on c3. White's good answer is to recapture with the queen. Black then hopes to gain time by attacking that queen, and in the sharpest lines gives up a piece to catch White's king in the middle. White should come out a little better with calm development, but someone who hasn't seen it before can easily drift into trouble.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -90025,10 +90025,10 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Complete development, neutralize Black's initiative, and exploit Black's potential pawn structure weaknesses (especially the d5 pawn if it becomes isolated).",
-        "White: Use the open c-file and pressure on d5 to create long-term advantages.",
-        "Black: Maintain the initiative with active piece play, often targeting White's king or weak points created during development.",
-        "Black: Justify the early complications by creating concrete threats and preventing White from consolidating their central control."
+        "White: Recapture with 6.Qxd4, which saves the c3-knight and keeps the extra central pawn for now.",
+        "White: Develop calmly with e3 and Bb5+, castle, and then play against the isolated d5-pawn that ...exd5 leaves.",
+        "Black: Play ...Be7 to break the pin on the f6-knight, then ...Nc6 to gain time on the queen on d4.",
+        "Black: Recapture with ...exd5 to open the c8-bishop's diagonal, and use the extra activity before White castles."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:26:57.347Z"
@@ -125539,7 +125539,7 @@
     "name": "Gruenfeld: 5.Bf4 O-O 6.Rc1",
     "scid": "D92",
     "analysis_json": {
-      "description": "This is a modern and highly respected way to combat the Gruenfeld. White develops the light-squared bishop actively to f4, putting immediate pressure on Black's central d5-pawn, and follows up with the flexible Rc1 to prepare for action on the c-file. The resulting positions are strategically complex and dynamic, revolving around the central tension and Black's counter-attacking potential against White's space advantage. It suits players who enjoy a rich, theoretical battle where understanding strategic nuances is paramount.",
+      "description": "White puts the bishop on f4 and the rook on c1, and both moves point at the same place, the pawn on c7 and the file it stands on. If the c-pawns disappear, that pressure becomes real. Black can't sit still, because White is about to support the centre with e3 and enjoy a comfortable game. The usual answers are to take on c4 and try to make White work to regain the pawn, or to hit the centre at once with the c-pawn. Either way Black accepts some risk for active pieces, as is normal in the Grünfeld.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -125581,8 +125581,8 @@
         "The fianchettoed bishop's power"
       ],
       "common_plans": [
-        "White: Solidify the center with e3, recapture on c4, control the c-file, and use the space advantage to build pressure.",
-        "Black: Challenge the center with ...dxc4 and ...c5, develop pieces to attack White's center, and utilize the g7-bishop for long-range threats."
+        "White: Play e3 to support d4 and open the way for the f1-bishop to recapture on c4, then press down the c-file towards c7.",
+        "Black: Take on c4 and defend the pawn with ...Be6, or strike at d4 with ...c5, so that the g7-bishop comes to life."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:34:19.779Z"

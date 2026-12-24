@@ -62751,7 +62751,7 @@
     "name": "English: Symmetrical, Two Knights, 5.Nc3 Bb4 6.Bd2 Nc6",
     "scid": "A32",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English leads to a strategically complex and nuanced game, often resembling structures from the Nimzo-Indian Defense. Black aims to exert immediate pressure on White's center with the ...Bb4 pin, while White responds solidly with Bd2 to maintain structural integrity and fight for central control. The resulting positions are ideal for positional players who enjoy maneuvering, understanding subtle piece placement, and fighting for the initiative without immediate tactical fireworks.",
+      "description": "This began as an English but feels much more like a Nimzo-Indian. Black's bishop on b4 pins the knight on c3, or did until White put a bishop on d2 to break the pin. There are no weaknesses on either side yet. White has a pawn on c4 and a bit more space. Black has quick development and is ready to challenge in the centre with ...d5. The position is level and suits players who like to outplay an opponent slowly.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -62792,9 +62792,9 @@
         "Open c-file"
       ],
       "common_plans": [
-        "For White: Complete development, challenge Black's bishop with a3, control the e4-square, and use the open c-file for pressure.",
-        "For Black: Maintain pressure on c3, often trading the bishop for the knight to create structural imbalances, control the d5-square, and develop pieces to challenge White's central setup.",
-        "Both sides will maneuver to control the center, particularly the d5 and e4 squares. A common plan for Black is to play ...d5, while White often seeks to expand on the queenside or prepare the e2-e4 push under favorable circumstances."
+        "White: Ask the bishop a question with a3. If it takes on c3, recapture with the d2-bishop and keep the bishop pair.",
+        "Black: Castle and play ...d5, which challenges the c4-pawn and frees the c8-bishop.",
+        "White: Develop with e3 and Be2, castle, and take on c6 only if it leaves Black with a weak pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T13:28:47.624Z"
@@ -127335,7 +127335,7 @@
     "name": "Benoni: Four Pawns, 9.Be2 b5 10.e5",
     "scid": "A68e",
     "analysis_json": {
-      "description": "This line represents one of the most critical tests of the Benoni Defense. White's ambitious central pawn push with 10.e5 aims to shatter Black's structure and launch a decisive attack, while Black relies on dynamic counterplay on the queenside and the long diagonal. The resulting positions are incredibly sharp and tactical, demanding precise calculation and a strong nerve from both sides, making it ideal for players who thrive in chaotic, double-edged situations.",
+      "description": "The Four Pawns Attack is already the boldest way to meet the Benoni, and with e5 White goes all in. The pawns charge up the middle before White has castled, ignoring the pawn on b5. Black can't afford to wait. Usually the pawns are exchanged on e5 and Black's knight jumps to g4 to attack the one that's left. White's central pawns can become very strong, but if they fall, White's king is left in the open. Both players need to know this one well.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -127378,8 +127378,8 @@
       ],
       "common_plans": [
         "White: Push the e-pawn to e6, open lines for a kingside attack, and use the space advantage to restrict Black's pieces.",
-        "Black: Undermine White's center, create queenside counterplay with ...a6 and ...b4, and utilize the long diagonal for the fianchettoed bishop.",
-        "White: Consolidate the center, trade pieces to neutralize Black's counterplay, and exploit the d6-pawn weakness in the long run.",
+        "Black: Once the pawns are traded on e5 and the knight has gone to g4, look for ...b4 to chase the c3-knight, or let White take on b5 and use the open lines.",
+        "White: After ...dxe5 and ...Ng4, play Bg5 to attack the queen and gain time before supporting the e5-pawn.",
         "Black: After 10...dxe5 11.fxe5 Ng4, Black puts immediate pressure on the e5 pawn to disrupt White's plans."
       ],
       "version": "1.0",
@@ -145525,7 +145525,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 c6 8.d5 e5 9.dxe6 Bxe6 10.b3",
     "scid": "A88",
     "analysis_json": {
-      "description": "The Leningrad Dutch with 8.d5 e5 leads to a strategically rich and complex middlegame. White's central break aims to challenge Black's setup directly, resulting in a dynamic pawn structure where White often plays against the e6-pawn and seeks queenside space, while Black leverages their active pieces for a kingside attack. This opening is perfect for strategic players who enjoy double-edged positions and long-term planning over immediate tactical fireworks.",
+      "description": "White pushed the pawn to d5, Black answered with ...e5, and the capture on e6 has opened up this Leningrad Dutch. Black's bishop on e6 is active for now, and the bishop on g7 will have a long diagonal to work on once the f6-knight moves. The drawback is the pawn on d6, which no other pawn can protect, and it stands on a half-open file. White aims at that pawn, and Black uses active pieces to keep White busy. White has a small edge, but the game is far from dull.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -145566,10 +145566,10 @@
         "Dueling Fianchettoed Bishops"
       ],
       "common_plans": [
-        "White: Develop the queen's bishop to b2 to control the long diagonal, pressure Black's structure, and prepare queenside expansion with a4.",
+        "White: Play Ng5 to attack the e6-bishop, then Bb2 to oppose the bishop on g7.",
         "Black: Prepare a kingside attack with moves like ...Qe7, ...h6, and ...g5, using the active bishop on e6 to control key squares.",
-        "White: Control the center, particularly the e5 square, and challenge Black's d6-pawn.",
-        "Black: Maneuver the knight from f6 (e.g., ...Ne8-g7) to support a kingside assault or bolster central control."
+        "White: Put a rook on d1 and the queen on c2 or d2 to build pressure on the d6-pawn.",
+        "Black: Develop with ...Na6-c5, where the knight supports a jump to e4 and is hard to dislodge."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:24:48.420Z"

@@ -9376,7 +9376,7 @@
     "moves": "1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. Bb5+ Nbd7 5. Be2",
     "name": "Scandinavian Defense: Portuguese Gambit, Lusophobe Variation",
     "analysis_json": {
-      "description": "The Lusophobe Variation is a solid and strategic response to the aggressive Portuguese Gambit. By offering a bishop trade with 5. Be2, White aims to neutralize Black's early initiative and steer the game away from sharp, tactical complications. This approach leads to a more positional struggle where White leverages a space advantage against Black's solid, if slightly passive, setup, making it ideal for players who prefer to defuse threats and outmaneuver their opponents.",
+      "description": "The Portuguese Gambit is meant to give Black fast development for a pawn. Here White declines to be drawn in. After a check on b5 that lured a knight to d7, the bishop drops back to e2 and offers a trade. The knight on d7 now blocks Black's queen from the d-file, but once the bishops come off Black can still win the d5-pawn back. White ends up with a little more space and easy development. It's a sensible choice for players who'd rather not test Black's preparation.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -9414,10 +9414,10 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Complete development with Nf3 and 0-0, then play c4 to challenge the center and solidify the space advantage.",
-        "White: Use the solid pawn structure to slowly build pressure and restrict Black's pieces, aiming for a favorable endgame.",
-        "Black: After trading on e2 (Bxe2), play ...e6, ...Be7, and ...0-0, followed by a ...c5 pawn break to challenge White's center.",
-        "Black: Maintain piece activity and seek counterplay on the queenside or in the center, preventing White from consolidating their spatial plus."
+        "White: Complete development with Nf3 and O-O, then play c4 to challenge the centre and solidify the space advantage.",
+        "White: After ...Nxd5, hit the knight with c4 to gain time, then develop with Nc3.",
+        "Black: After trading on e2 (Bxe2), play ...e6, ...Be7, and ...O-O, followed by a ...c5 pawn break to challenge White's centre.",
+        "Black: Trade with ...Bxe2, win back the pawn with ...Nxd5, and drop that knight back to f6 or b6 when it's attacked."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:15:59.693Z"
@@ -131995,7 +131995,7 @@
     "name": "Sicilian: Scheveningen, Fianchetto Variation",
     "scid": "B80r",
     "analysis_json": {
-      "description": "The Fianchetto Variation against the Sicilian Scheveningen is a positional and strategic approach, sidestepping the razor-sharp tactical battles of lines like the Keres Attack. White develops the kingside bishop to g2, aiming to control the long diagonal and exert long-term pressure on Black's solid d6-e6 pawn center. This opening leads to a complex, maneuvering game, ideal for strategic players who enjoy building small advantages and understanding subtle positional nuances.",
+      "description": "This is White's quiet answer to the Scheveningen. The bishop goes to g2, White castles kingside, and there's no pawn storm. Quiet doesn't mean harmless, though. The bishop faces down the long diagonal towards the knight on c6 and the rook on a8, and a push of the e-pawn would open its path. Black has the flexible Scheveningen centre with pawns on d6 and e6, and should protect the knight on c6 before starting anything on the queenside.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -132036,10 +132036,10 @@
         "The central pawn break (...d5)"
       ],
       "common_plans": [
-        "White: Exerting long-term pressure on the d6 pawn with the Bg2 and controlling the d5 square.",
-        "White: Preparing a central expansion with f4-f5 or a timely e5 pawn push.",
-        "Black: Executing the ...b5-b4 queenside expansion to create counterplay.",
-        "Black: Carefully preparing the central ...d5 pawn break to challenge White's control."
+        "White: Look for Nxc6 followed by e5, which opens the g2-bishop's diagonal towards c6 and a8.",
+        "White: Hold back Black's queenside with a4 and put a rook on e1 to support the e-pawn.",
+        "Black: Protect the c6-knight with ...Bd7 or ...Qc7 first, then expand with ...b5-b4.",
+        "Black: Develop with ...Be7 and castle, then prepare the freeing break ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:20:34.467Z"
@@ -153954,7 +153954,7 @@
     "name": "Sicilian: Najdorf, Modern Main Line 13.f5 Bxg5+",
     "scid": "B99t",
     "analysis_json": {
-      "description": "This line represents the pinnacle of sharp, double-edged chess, epitomizing the Najdorf Sicilian's spirit. Both sides engage in a frantic race, with White launching a ferocious pawn storm against the Black king while Black initiates a potent counter-attack on the queenside. This opening is perfect for fearless, tactical players who thrive on complex calculations, embrace risk, and enjoy playing for a direct knockout.",
+      "description": "This is one of the sharpest main lines of the Najdorf. Black's bishop has just taken the pawn on g5 with check, so White has given up a pawn on purpose. In exchange White gets the half-open g-file, and the bishop has strayed from the defence of d6 and the king. White's pawn on f5 attacks e6 at the same time. Black has a good square for a knight on e5 and an extra pawn. Both kings can come under fire, so preparation counts.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -153998,8 +153998,8 @@
         "Racing attacks"
       ],
       "common_plans": [
-        "White aims to rip open the f-file and g-file to attack the Black king, often sacrificing material to maintain the initiative and prevent Black from consolidating.",
-        "Black's primary plan is to survive the initial onslaught, secure the king (often by castling queenside later), and launch a decisive counter-attack against the White king using the open b-file and queenside pawns."
+        "White: Step out of the check with Kb1 and take on e6 if Black castles. Then use Rg1 and h4 to chase the g5-bishop and attack along the g-file.",
+        "Black: Once White's king has stepped out of the check, play ...Ne5 at once to hit the queen on f3, then castle and push ...b4 to start play against White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:11:45.292Z"

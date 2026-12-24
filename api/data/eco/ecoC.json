@@ -20708,7 +20708,7 @@
     "name": "French: MacCutcheon, 8.Qg4 g6 9.Bd3",
     "scid": "C12o",
     "analysis_json": {
-      "description": "This variation of the French MacCutcheon leads to a sharp, double-edged struggle where both sides accept structural and positional concessions for dynamic chances. White's aggressive 8.Qg4 forces Black to weaken their kingside with 8...g6, setting the stage for a fierce battle. The game is defined by White's bishop pair and attacking potential versus Black's solid structure and central counterplay, making it ideal for tactical players who thrive in complex, unbalanced positions.",
+      "description": "In the MacCutcheon, Black has given up the dark-squared bishop to put a knight on e4, and White's queen has gone to g4 to exploit it. Black's reply ...g6 guards g7 but leaves the dark squares on the kingside weak. The bishop on d3 now questions the knight. When Black takes on d2, White's king recaptures and stands surprisingly well there, because the centre is closed. White has more space and kingside chances. Black gets the usual French counterplay with ...c5.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -20750,10 +20750,10 @@
         "Central Counterplay"
       ],
       "common_plans": [
-        "White: After the typical 9...Nxd2 10.Kxd2, White uses the bishop pair and plans a kingside attack, often starting with h4-h5 to open lines against the Black king.",
-        "Black: Black seeks to undermine White's center with the ...c5 pawn break, activating the queenside and creating counterplay against White's exposed king on d2.",
-        "White: Maneuver the king to a safer square (e.g., c2 or c1) while preparing to use the open b-file for the rook.",
-        "Black: Consolidate the kingside and use the strong pawn on e5 as a shield while rerouting pieces to challenge White's central control."
+        "White: After ...Nxd2, recapture with the king and advance h4-h5 to open the h-file.",
+        "Black: Trade with ...Nxd2, then hit the centre with ...c5 while White's king is in the middle.",
+        "White: Develop with Nf3 and put a rook on b1, where it uses the half-open b-file and ties Black to b7.",
+        "Black: Play ...b6 and ...Ba6 to trade the c8-bishop, Black's worst piece, for White's strong one on d3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:47:31.638Z"
@@ -62105,7 +62105,7 @@
       "chronos": "KGA: Kieseritsky, Polerio defence"
     },
     "analysis_json": {
-      "description": "The Polerio Defense is a sharp and highly respected response to the Kieseritzky Gambit, creating a complex, double-edged battle. Black's 5...Be7 is a flexible move that prepares to challenge White's advanced knight on e5 while keeping development options open, leading to a tactical game where king safety and initiative are paramount. This opening is perfect for audacious players who thrive in chaotic positions and are not afraid to engage in hand-to-hand combat from the very first moves.",
+      "description": "The Kieseritzky is one of the main battlegrounds of the King's Gambit. White's knight has jumped into e5, and Black develops the bishop to e7, where it attacks the pawn on h4. If Black takes that pawn it comes with check, and White's king has to move. So White needs a threat of equal value and finds it by aiming a bishop at f7, which the knight already attacks. The game is very sharp, and slow moves from White lose the thread at once.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -62149,10 +62149,10 @@
         "Control of Key Squares (e5, f6)"
       ],
       "common_plans": [
-        "White: Play d4 to open the center, attack the g4 pawn, and develop the c1-bishop. Maneuver the Ne5 to create threats against f7.",
-        "Black: Challenge the Ne5 with ...Nf6, complete development with ...d5 and ...0-0, and use the g-pawn as an attacking or defensive asset.",
-        "White: Recapture on f4 and use the open f-file for the rook to attack Black's king.",
-        "Black: Create counterplay in the center or on the queenside if White overcommits to the kingside attack."
+        "White: Play Bc4 so that bishop and knight both attack f7, and Black has to spend time defending it.",
+        "Black: Take with ...Bxh4+ when it's safe to do so. White's king must move and can no longer castle.",
+        "White: Follow with d4 to support the e5-knight and open the c1-bishop's view of the f4-pawn.",
+        "Black: Defend f7 with ...Nh6, which also protects the g4-pawn, then push the e5-knight away with ...d6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:41:37.217Z"

@@ -58354,5 +58354,65 @@
     "verdict": "fixed",
     "contentHash": "00e911007d4efafe",
     "notes": "Plan 1 gave an impossible knight route, Ng3-f1; plans 3 and 4 were vague."
+  },
+  "r1bqkb1r/1p3ppp/p1nppn2/8/3NP3/2N3P1/PPP2PBP/R1BQ1RK1 b kq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "80a1284d792bd978",
+    "notes": "Plan 1 had the g2-bishop pressing the d6-pawn, which is not on its diagonal; plan 2's f4-f5 is loosening here and it missed Nxc6 with e5."
+  },
+  "rnbqk2r/ppp2p2/4p1pp/3pP3/3Pn1Q1/2PB4/P1PB1PPP/R3K1NR b KQkq - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f81c0da5136a7c14",
+    "notes": "Overview and plan 1 gave White a bishop pair that does not exist; plan 3 sent the king to c2, where White has a pawn; plan 4 called White's e5-pawn Black's."
+  },
+  "rnbqk1nr/ppppbp1p/8/4N3/4PppP/8/PPPP2P1/RNBQKB1R w KQkq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "7ad571896be75f4e",
+    "notes": "Plan 1 gave 6.d4, which leaves Black much better; Bc4 is the move. Plan 3 claimed an open f-file with pawns still on it; plan 4 was generic."
+  },
+  "r2qkb1r/pppnpppp/5n2/3P4/3P2b1/8/PPP1BPPP/RNBQK1NR b KQkq - 4 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f515633acd6c7557",
+    "notes": "Overview credited 5.Be2 with a space advantage only and missed that Black regains the pawn; plans 2 and 4 were generic. Kept text: British spelling and prefixes only."
+  },
+  "r1b1k2r/2qn1ppp/p2pp3/1p3Pb1/3NP3/2N2Q2/PPP4P/2KR1B1R w kq - 0 14": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f0fc74a72b711f13",
+    "notes": "Overview missed that Black has just won a pawn with check and that White gets the g-file; plan 2 called the b-file open."
+  },
+  "rn1q1rk1/pp4bp/2ppbnp1/5p2/2P5/1PN2NP1/P3PPBP/R1BQ1RK1 b - - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8a09ae971fc2e010",
+    "notes": "Overview spoke of an e6-pawn, where Black has a bishop; plan 4 sent the knight to g7, where Black has a bishop."
+  },
+  "r1bqk2r/pp1p1ppp/2n1pn2/8/1bPN4/2N5/PP1BPPPP/R2QKB1R w KQkq - 4 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c1628077b720185c",
+    "notes": "Plan 1 gave White an open c-file with White's own pawn on c4; plan 3 covered both sides; plan 2 was vague."
+  },
+  "rnbq1rk1/ppp1ppbp/5np1/8/3P4/N1p2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "855476b000d6994f",
+    "notes": "Overview and plan 2 promised Black a passed a-pawn that cannot arise; plan 2 also put a black rook on a b-file Black's own pawn closes; plans 3 and 4 were vague."
+  },
+  "rnbq1rk1/pp3pb1/3ppnpp/2pP4/2P1P3/2N1B3/PP2BPPP/R2QK1NR w KQ - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d683906803baaeab",
+    "notes": "Plans 1 and 4 were vague and missed Qd2 with gain of time on h6; plan 2 based Black's play on ...f5, but the usual play is ...exd5 and queenside or e-file activity."
+  },
+  "rnbq1rk1/p4pbp/3p1np1/1ppPP3/5P2/2N2N2/PP2B1PP/R1BQK2R b KQ - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "80bd16e57e74cd0e",
+    "notes": "Plan 2 pushed ...a6 and ...b4 together without purpose; plan 3 aimed at a d6-pawn that disappears after 10...dxe5."
   }
 }

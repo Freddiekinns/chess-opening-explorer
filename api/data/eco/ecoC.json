@@ -39796,7 +39796,7 @@
       "icsbot": "Hamppe-Muzio Gambit, Vienna "
     },
     "analysis_json": {
-      "description": "The Hamppe-Muzio Gambit is one of the sharpest and most aggressive lines in chess, where White sacrifices a full knight for a blistering attack. By castling directly into the fire, White opens the f-file for the rook, develops a piece, and aims for a swift checkmate against Black's exposed king. This opening is the epitome of romantic, do-or-die chess, ideal for fearless attackers who revel in tactical chaos and prioritize initiative above all else.",
+      "description": "White castles and simply leaves the knight on f3 to be taken. It's a gambit from the romantic age of chess, when giving up a piece for an attack was a matter of style. Once Black takes, the queen recaptures, and the queen, rook and bishop on c4 all point towards f7. The knight on c3 can jump to d5 and join in. Black is a full piece ahead and may well survive with accurate defence, but one slip is usually fatal.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -39840,8 +39840,10 @@
         "Opening the f-file"
       ],
       "common_plans": [
-        "White's Plan: After Black plays ...gxf3, White attacks relentlessly along the open f-file with the rook and queen (often via Qe1-h4). The goal is to overwhelm Black's defenses, targeting the weak f7 square before Black can consolidate the extra material.",
-        "Black's Plan: Survive the initial onslaught by defending the f7-pawn (often with ...Qf6). Black must try to complete development, challenge White's control of the center with a move like ...d5, and trade pieces to simplify the position and reach an endgame with an extra knight."
+        "White: After ...gxf3, recapture with the queen and aim everything at f7 along the f-file and the c4-bishop's diagonal.",
+        "Black: Accept with ...gxf3, then play ...Ne5 to attack both the queen on f3 and the bishop on c4.",
+        "White: Open more lines with d4, even at the cost of another pawn, and bring the c3-knight to d5.",
+        "Black: Defend f7 with ...Qf6 and trade queens if possible, since the extra piece decides an endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:16:40.716Z"

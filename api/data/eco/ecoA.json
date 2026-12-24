@@ -36238,7 +36238,7 @@
       "chronos": "English: London defensive system"
     },
     "analysis_json": {
-      "description": "The Réti's Anglo-Slav Variation with the London Defensive System is a highly strategic and flexible opening. White adopts a hypermodern approach, controlling the center from the flanks, while Black establishes a solid, classical pawn structure reminiscent of the Slav Defense, crucially developing the light-squared bishop to f5 before closing the pawn chain. This leads to a nuanced, positional game focused on maneuvering and long-term plans, ideal for patient players who excel at understanding subtle positional advantages and pawn structure dynamics.",
+      "description": "Black borrows a set-up that White often uses in the London System, with the bishop outside the pawns and a firm triangle to follow. White plays the Réti way and leaves the centre to Black for now. The bishops will come to g2 and b2 and press on the centre from a distance. White usually plays d3 before trying the e-pawn, partly to limit Black's bishop on f5. Black's position is easy to handle and hard to break down.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -36280,10 +36280,10 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "White: Complete the fianchetto with Bg2, play d2-d4 to challenge the center, and prepare queenside expansion with Rb1 and a b4-b5 pawn push.",
-        "Black: Solidify the center with ...e6, complete development with ...Nbd7 and ...Be7, and prepare for a central pawn break (...e5) or queenside counterplay.",
-        "White: Maneuver to exchange Black's active Bf5, leaving Black with a potentially passive 'bad' bishop on c8 if Black plays ...e6.",
-        "Black: Maintain the solid d5/c6 pawn duo, reroute the knight to support the center, and avoid creating weaknesses in the pawn structure."
+        "White: Develop with Bg2, O-O and Bb2, then play d3 and Nbd2 to prepare the e4 advance.",
+        "Black: Build the triangle with ...e6, then develop with ...Nbd7, ...Be7 and ...O-O.",
+        "Black: Play ...h6 so that the f5-bishop can drop back to h7 if it's attacked.",
+        "Black: Push the a-pawn with ...a5-a4 to put pressure on White's b3-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:38:23.064Z"
@@ -53025,7 +53025,7 @@
     "name": "English: Closed, 5.d3 Nge7",
     "scid": "A25",
     "analysis_json": {
-      "description": "The Closed English with 5...Nge7 is a highly strategic and maneuvering system where both sides adopt a solid, fianchetto-based structure. The game eschews early tactical contact in favor of a 'slow burn' battle of plans, focusing on controlling key squares and preparing for decisive pawn breaks. This opening is perfect for patient, positional players who excel at long-term strategy and accumulating small advantages in a complex, closed setting.",
+      "description": "White and Black both put a bishop on a long diagonal, and neither side is in a hurry to make contact. White's bishop on g2 and pawn on c4 both watch the d5-square, so the queenside is the natural place for White to expand. Black's knight has gone to e7 instead of f6, which keeps the f-pawn free to advance. That usually means Black will look for play on the kingside. The two plans unfold slowly, and timing matters.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -53067,10 +53067,10 @@
         "Battle of the fianchettoed bishops"
       ],
       "common_plans": [
-        "White: Prepare and execute the e2-e4 pawn push to gain central space, or expand on the queenside with Rb1 and b4.",
-        "Black: Prepare a central challenge with ...d5, or launch a kingside attack starting with ...f5.",
-        "Both sides: Maneuver pieces to improve their position before committing to a concrete plan.",
-        "Both sides: Fight for control of the key d5-square, either by occupation or by influence."
+        "White: Expand on the queenside with Rb1 and b4-b5, driving the c6-knight away.",
+        "Black: Castle, support the centre with ...d6 and start a kingside advance with ...f5.",
+        "White: Place a knight on d5, where the c4-pawn and g2-bishop support it.",
+        "Black: Prepare to challenge that grip with ...Be6 and ...Qd7, or break with ...d5 when it can be supported."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:43:03.754Z"
@@ -56985,7 +56985,7 @@
     "name": "English: Four Knights, 4.g3 d5 5.cxd5 Nxd5 6.Bg2 Nb6 7.O-O Be7 8.a3",
     "scid": "A29",
     "analysis_json": {
-      "description": "The English Four Knights with 8.a3 is a sophisticated and strategically rich system where White's fianchettoed bishop exerts long-term pressure. The game revolves around a complex struggle for central control and the initiative, with White typically planning queenside expansion while Black seeks counterplay. This opening is ideal for patient, strategic players who excel at maneuvering, understanding pawn structures, and accumulating small advantages in complex positions.",
+      "description": "This is a Sicilian Dragon with the colours reversed and an extra move for White. Black has the space in the centre, with a pawn on e5, and White works from the side with the bishop on g2. The little move a3 prepares to push the b-pawn. If it gets to b5, it drives away the knight that defends the e5-pawn. Black usually castles and builds a solid centre, and has to decide whether to stop the b-pawn or let it come.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -57027,10 +57027,10 @@
         "Prophylaxis (e.g., a3 vs ...b5, ...a5 vs b4)"
       ],
       "common_plans": [
-        "White: Play on the queenside with a3, Rb1, and b4 to gain space and create pressure. Control the d4-square and restrict Black's pieces.",
-        "Black: Restrain White's queenside play, often with ...a5. Solidify the center and seek counterplay with a timely ...f5 pawn break or by targeting White's d-pawn.",
-        "White: Reposition the f3-knight (e.g., to d2) to support the queenside or prepare d4. Exchange on b6 to create a weakness on c6.",
-        "Black: Maneuver the b6-knight to d7 or c8 to support the position or challenge White's control. Develop a kingside initiative if White overcommits on the queenside."
+        "White: Expand with b4 and, if allowed, b5 to chase the c6-knight away from the defence of e5.",
+        "Black: Castle, then support the centre with ...Be6 and ...f6.",
+        "White: Play d3 and Be3, and use the c5-square for a knight coming through e4.",
+        "Black: Stop the advance with ...a5, accepting a slightly weaker b5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T11:27:16.938Z"
@@ -125023,7 +125023,7 @@
     "name": "Benoni: Saemisch, 8.Bg5 O-O 9.Qd2",
     "scid": "A65p",
     "analysis_json": {
-      "description": "The Saemisch Variation against the Benoni is a sharp and aggressive system where White aims to launch a decisive kingside attack, often supported by queenside castling. By playing f3, Bg5, and Qd2, White solidifies the center and prepares a pawn storm, creating a tense, unbalanced struggle. This opening is perfect for aggressive players who enjoy a race between White's kingside assault and Black's typical Benoni counterplay on the queenside.",
+      "description": "White supports the centre with the f-pawn and lines up the queen and bishop towards h6. It looks like the start of a kingside attack, and White can castle on either side. Black gets the usual Benoni play in return: an extra queenside pawn, a strong bishop on g7 and pressure along the e-file. White's king's knight has no easy square, because the f-pawn has taken f3. Black often tries to use that delay before White is fully developed.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -125066,8 +125066,10 @@
         "Race to the initiative"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm with h4-g4-g5, and attack the Black king.",
-        "Black: Prepare the ...b5 pawn break to create queenside counterplay, activate the g7 bishop, and attack White's extended center."
+        "Black: Play ...h6 at once. If White's bishop takes the pawn, Black can take on e4 with the knight, because a queen check on h4 then wins the bishop back.",
+        "White: Develop with Nge2 or Bd3, and slow Black's queenside play with a4.",
+        "Black: Prepare ...b5 with ...a6, and put a rook on e8 to press against the e4-pawn.",
+        "White: Castle queenside for a sharper game and push h4-h5 against Black's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T10:08:54.828Z"

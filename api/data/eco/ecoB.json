@@ -32232,7 +32232,7 @@
     "name": "Pirc: Classical, 5.Be2 O-O 6.O-O c6 7.a4",
     "scid": "B08r",
     "analysis_json": {
-      "description": "The Pirc Classical with 7.a4 is a highly strategic and nuanced system where White aims to restrict Black's typical queenside expansion. By playing a4, White prevents the ...b5 counter-thrust, forcing the game into a slower, more positional struggle for central control and piece activity. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn structures, and patiently building up an advantage.",
+      "description": "Black's ...c6 was preparing to push the b-pawn, and White has simply stopped it with a4. The game now moves more slowly. White has the bigger centre and easy development, and is in no hurry to attack. Black has to find play elsewhere, usually by striking at the centre with ...e5. White's a-pawn also leaves a small hole on b4, and a black knight can sometimes make use of it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -32273,9 +32273,9 @@
       ],
       "common_plans": [
         "White: Use the a4-pawn to clamp down on the queenside, often followed by moves like Re1 and h3, preparing to meet Black's central plans.",
-        "Black: Prepare a central break, typically with ...e5 or ...d5, often preceded by moves like ...Qc7 or ...a5 to challenge White's a4-pawn.",
-        "White: Slowly improve piece placement, aiming to exploit the space advantage and control key squares like d5.",
-        "Black: Seek counterplay by rerouting pieces, such as the queen to a5 or the knight via d7 to f8, to challenge White's central grip."
+        "Black: Prepare ...e5 with ...Qc7 and ...Nbd7 to challenge White's centre.",
+        "White: Push a4-a5 if Black allows it, to cramp the queenside, and support the centre with Be3.",
+        "Black: Stop a further advance with ...a5, then bring the knight to the hole on b4 with ...Na6-b4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:28:00.906Z"
@@ -97568,7 +97568,7 @@
     "name": "Sicilian: Taimanov, 5...a6 6.Be2 Nge7 7.Be3",
     "scid": "B46q",
     "analysis_json": {
-      "description": "The Taimanov with 6...Nge7 and 7.Be3 is a sophisticated and flexible system for Black, leading to strategically rich and often sharp middlegames. Black's setup is subtle, aiming to challenge White's central control, particularly the d4-knight, while keeping options open for development. This line is perfect for versatile players who appreciate deep strategic battles but are also prepared to navigate the sharp, double-edged positions that frequently arise, especially when White castles queenside.",
+      "description": "The knight on e7 looks modest and even blocks the bishop on f8, but there is a clear idea behind it. Black wants to trade knights on d4 and then bring the second knight to c6, where it attacks White's queen or bishop on d4. That gives Black easy development without the usual long theory. White can allow it, or step away from the trade and leave Black's knight looking clumsy. White has more space, and Black is solid.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -97609,10 +97609,10 @@
         "Flexibility of Black's piece setup"
       ],
       "common_plans": [
-        "White: Castle queenside (O-O-O), initiate a kingside pawn storm with g4-g5, and maintain a firm grip on the center.",
-        "Black: Challenge the center with ...Nxd4 followed by a ...d5 pawn break, or prepare ...d5 directly.",
+        "White: Castle queenside (O-O-O), initiate a kingside pawn storm with g4-g5, and maintain a firm grip on the centre.",
+        "Black: Trade with ...Nxd4, and after the recapture bring the other knight to c6 with gain of time. A later ...d5 can free the position.",
         "Black: Develop queenside counterplay with ...b5-b4, especially if White castles long.",
-        "White: Use the f4 square for a knight or bishop to increase pressure on Black's position."
+        "White: Avoid the trade with Nb3, which leaves the e7-knight in the way of Black's own bishop, then gain space with f4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:43:02.494Z"

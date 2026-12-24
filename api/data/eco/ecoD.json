@@ -90205,7 +90205,7 @@
     "name": "QGD: Semi-Tarrasch, Pillsbury, 6.Nxd4 e5",
     "scid": "D50",
     "analysis_json": {
-      "description": "This variation of the Semi-Tarrasch is a sharp and ambitious response, immediately challenging White's central control. By playing ...e5, Black voluntarily accepts a potential long-term structural weakness (an Isolated Queen's Pawn) in exchange for dynamic piece play, central space, and the initiative. This opening leads to a complex, unbalanced struggle ideal for tactical players who thrive on creating threats and are comfortable playing with dynamic compensation for a static weakness.",
+      "description": "Black kicks the knight on d4 with the e-pawn and grabs a share of the centre. It's an ambitious idea, because the pawn on d5 loses its natural protector and White already has several pieces aimed at it. The bishop on g5 adds to the pressure by pinning the knight that defends it. If Black gets time to push the d-pawn further, the centre becomes a strength. If not, White wins the pawn or takes over the d5-square.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -90246,8 +90246,8 @@
         "King Attack"
       ],
       "common_plans": [
-        "For Black: Use active pieces and central space to launch an attack, often against the white king. Support the d5-pawn and use it as a springboard for piece activity. Prevent White from establishing a blockade on the d4-square.",
-        "For White: Aim to blockade the isolated d5-pawn, particularly with a knight on d4. Exchange pieces to simplify into a favorable endgame where the d5-pawn becomes a decisive weakness. Neutralize Black's initiative and exploit the weak squares around the pawn."
+        "Black: If White's knight goes back to f3, advance the d-pawn to attack the c3-knight and gain space, then develop quickly.",
+        "White: Play Nf3, and if Black pushes the d-pawn past, use Nd5 or Bxf6 to take over the d5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:28:09.585Z"
@@ -127783,7 +127783,7 @@
     "name": "Gruenfeld: 5.e3 O-O 6.Qb3 dxc4",
     "scid": "D95i",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Defense leads to a strategically rich and complex struggle. White opts for a solid setup with 5.e3 and 6.Qb3, aiming to build a strong pawn center and control space, while Black, in typical Gruenfeld fashion, cedes the center temporarily to attack it later with pieces. The resulting positions are dynamic yet require precise positional understanding, making it ideal for strategic players who enjoy fighting for the initiative and appreciate the long-term power of active pieces against a static center.",
+      "description": "White has developed solidly and used the queen to press on d5, so Black gives up the centre pawn and gets ready to attack White's centre with pieces instead. After White's bishop takes on c4, the queen and bishop line up towards f7. That looks threatening, but Black can also gain time by chasing them. White has the more comfortable centre. Black's hopes rest on the bishop on g7 and a timely ...c5. It's a calmer game than most Gruenfelds.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -127825,10 +127825,10 @@
         "The Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Solidify the d4-e3 center, complete development, use the space advantage to restrict Black, and potentially launch a kingside attack.",
-        "Black: Challenge White's center with the ...c5 pawn break, activate the g7 bishop along the long diagonal, and create counterplay against the d4-pawn.",
-        "White: Control the c-file after recapturing on c4, often playing a3 to prevent Black's queenside expansion with ...b5.",
-        "Black: Develop the queenside with ...Nc6, ...a6, and sometimes ...b6 to support the ...c5 break and fight for queenside space."
+        "White: Recapture with Bxc4, castle, and prepare e4 to take over the centre.",
+        "Black: Challenge White's centre with the ...c5 pawn break, activate the g7 bishop along the long diagonal, and create counterplay against the d4-pawn.",
+        "White: After castling, bring a rook to d1 to support d4, and use a4 to hold back ...b5.",
+        "Black: Once White's bishop has recaptured on c4, play ...Nc6 and ...Na5 to attack the b3-queen and the c4-bishop together and win the bishop for a knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:46:02.675Z"

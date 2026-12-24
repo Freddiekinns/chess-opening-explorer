@@ -36053,7 +36053,7 @@
       "chronos": "English: Caro-Kann defensive system, Bogolyubov variation"
     },
     "analysis_json": {
-      "description": "The Bogoljubow Variation is a provocative and strategically complex response to the Réti Opening. Black immediately challenges White's hypermodern setup by pinning the f3 knight, aiming to disrupt control of the center and create imbalances. The resulting positions are a rich blend of strategic maneuvering and tactical possibilities, appealing to players who enjoy creating early problems for their opponent while maintaining a solid structural foundation.",
+      "description": "Black brings the bishop out to g4 before playing ...e6, so that it doesn't get shut in behind the pawns. It attacks the knight on f3, and Black may trade it off to double White's pawns. White isn't worried about that, because the bishop pair and a half-open file for a rook are good compensation. The opening is flexible, and both sides can still choose between a quiet game and a fight in the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -36092,9 +36092,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Develop with Bb2 and e3, often playing Ne5 to challenge the pin. If Black exchanges on f3, White will use the bishop pair and open g-file for a kingside attack.",
-        "Black: Maintain the pin to disrupt White's coordination, complete development with ...e6 and ...Nf6, and decide whether to exchange on f3 to damage White's pawn structure.",
-        "Both sides fight for control of the key e4 and e5 squares, leading to a complex strategic battle where piece activity often trumps static pawn structure."
+        "White: Develop with Bb2 and e3, and use Ne5 to attack the g4-bishop. If Black takes on f3, recapture with the g-pawn and use the half-open g-file.",
+        "Black: Develop with ...Nf6, ...e6 and ...Nbd7, and decide whether ...Bxf3 is worth it to double White's pawns.",
+        "White: Play Be2 to support the f3-knight, castle, and use d3 to keep a black knight out of e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:37:17.969Z"
@@ -98709,7 +98709,7 @@
     "name": "Torre Attack: 3...c5 4.e3 h6 5.Bh4",
     "scid": "A46w",
     "analysis_json": {
-      "description": "The Torre Attack with 5.Bh4 is a flexible and strategic system where White aims for solid development and enduring pressure. By preserving the light-squared bishop, White maintains a long-term pin and potential attacking ideas on the kingside, while Black's ...c5 and ...h6 create immediate counter-play and challenge White's setup. This opening leads to a nuanced middlegame, suiting players who enjoy maneuvering and building up an attack from a sound positional foundation.",
+      "description": "The Torre is a simple way for White to develop: the bishop comes out to g5 before the e-pawn moves, so it's never shut in. Here Black has asked it a question with ...h6, and White keeps it on h4, still pinning the knight on f6. White will build a small, solid centre and can often attack on the kingside later. Black's main chance is that the bishop no longer protects b2, so an early queen move to b6 can be annoying.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98751,9 +98751,9 @@
       ],
       "common_plans": [
         "White: Develop with c3-Nbd2-Bd3, aim for the Ne5 outpost, and build a kingside attack.",
-        "White: Maintain central tension and restrict Black's development, especially the c8-bishop.",
-        "Black: Challenge the center with ...cxd4, followed by developing the light-squared bishop via ...b6 and ...Bb7.",
-        "Black: Neutralize the pin on f6, often by development (...Be7) or preparing ...g5, and seek counterplay on the queenside."
+        "White: Support d4 with c3 and answer a trade there with exd4, which gives White the half-open e-file.",
+        "Black: Challenge the centre with ...cxd4, followed by developing the light-squared bishop via ...b6 and ...Bb7.",
+        "Black: Break the pin with ...Be7, and use ...Qb6 to attack the b2-pawn, which the bishop left behind."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:06:27.420Z"
@@ -110117,7 +110117,7 @@
     "name": "Old Indian: 5.g3 c6",
     "scid": "A54",
     "analysis_json": {
-      "description": "The Old Indian with 5...c6 is a highly resilient and strategic defense, creating a fortress-like setup for Black. Unlike its more aggressive cousin, the King's Indian, this line prioritizes solidity and long-term counterplay over immediate confrontation. It's an excellent choice for patient, strategic players who are comfortable defending a slightly passive position before methodically creating chances, often on the queenside.",
+      "description": "The Old Indian is the King's Indian's quieter cousin. Black puts pawns on d6 and e5 but develops the bishop to e7 instead of g7. With ...c6, Black takes the d5-square away from White's knight and gives the queen a home on c7. White has more space and an easy set-up with the bishop on g2. Black's position is a little cramped but hard to break, and it suits people who don't mind waiting for their chance.",
       "style_tags": [
         "Solid",
         "Strategic",
@@ -110159,10 +110159,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black aims for the ...b5 pawn break to gain queenside space and challenge the center.",
-        "White seeks to use their space advantage to prepare the e4 pawn break, opening lines for the powerful g2-bishop.",
-        "Black often develops with ...Be7, ...O-O, and ...Qc7, maintaining flexibility before committing to a plan.",
-        "White will complete development with Bg2 and O-O, then maneuver to improve piece placement for a central or kingside initiative."
+        "Black: Prepare ...b5 with ...a6 to gain queenside space and challenge the c4-pawn.",
+        "White: Play Bg2 and O-O, then e4 to build a broad centre that keeps Black cramped.",
+        "Black: Develop with ...Be7, ...O-O and ...Qc7, keeping the e5-pawn well protected.",
+        "White: Put the queen on c2 and a rook on d1, so that a trade on d4 leaves Black's d6-pawn weak on the half-open file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:08:08.757Z"
@@ -149469,7 +149469,7 @@
       "chronos": "Dutch: stonewall with Nc3"
     },
     "analysis_json": {
-      "description": "The Dutch Stonewall is a highly strategic and system-based defense characterized by Black's rigid c6-d5-e6-f5 pawn formation. This setup creates a formidable barrier, clamps down on the e4 square, and often serves as a springboard for a kingside attack. However, it also concedes control of the critical e5 square and entombs the light-squared bishop, making it a double-edged choice for players who enjoy complex strategic battles and are comfortable playing with long-term structural weaknesses in exchange for clear attacking plans.",
+      "description": "In the Stonewall, Black locks the centre with pawns on d5, e6 and f5, and usually adds one on c6. The wall keeps White out of e4 and gives Black a base for a kingside attack. It also has a permanent hole on e5, and the bishop on c8 is stuck behind its own pawns. Both players know their jobs from the start: White tries to use the hole, and Black tries to reach White's king.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149510,9 +149510,9 @@
       ],
       "common_plans": [
         "Black: Launch a kingside attack, often starting with ...Qe8 followed by ...g5-g4, transferring pieces to the kingside to assault the white king.",
-        "White: Establish a knight on the e5 outpost, exploit Black's light-square weaknesses with the Bg2, and expand on the queenside with b4 and the c5 pawn break.",
-        "Black: Improve the 'bad' light-squared bishop, typically by fianchettoing it with ...b6 and ...Ba6 to trade it off or pressure White's center.",
-        "White: Prepare the central e3-e4 pawn break to dismantle Black's pawn wall and open lines for the pieces."
+        "White: Settle a knight on the e5-square, trade off Black's dark-squared bishop, and gain queenside space with b4 and c5.",
+        "Black: Improve the 'bad' light-squared bishop, typically by fianchettoing it with ...b6 and ...Ba6 to trade it off or pressure White's centre.",
+        "White: Prepare to break open the wall with f3 and e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:47:53.716Z"
@@ -159784,7 +159784,7 @@
     "name": "English Opening: Anglo-Indian Defense",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The English Opening: Anglo-Indian Defense with 5.e3 e6 leads to a highly flexible and strategic game. Both sides build a solid central presence, often transposing into structures resembling the Queen's Gambit Declined, particularly Tarrasch or Semi-Tarrasch variations. The game's character revolves around subtle maneuvering and deep positional understanding, especially concerning the potential creation of an Isolated Queen's Pawn (IQP) for White. This opening is perfect for patient, strategic players who excel at long-term planning and exploiting structural nuances.",
+      "description": "The game began as an English, but it's heading for a Queen's Gambit type of position. White will usually push the d-pawn to d4 next, and the big decision is what happens after the trades there. If Black exchanges and White recaptures with the e-pawn, White has a lone pawn on d4. That pawn gives White's pieces room and open lines, but it needs looking after. The arguments about who that favours have gone on for a century.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -159826,9 +159826,9 @@
       ],
       "common_plans": [
         "White: Push d2-d4, often accepting an IQP for active pieces and attacking chances against the Black king.",
-        "Black: Challenge White's center, often isolating the d-pawn and then blockading and attacking it.",
-        "White: Complete development with Be2, 0-0, and prepare to use the open e and c-files if an IQP arises.",
-        "Black: Develop harmoniously with ...Be7, ...0-0, ...Nc6 and prepare to neutralize White's initiative."
+        "Black: If White pushes the d-pawn to d4, trade there so that White is left with an isolated pawn, then use the d5-square in front of it for a knight.",
+        "White: Develop with Bd3 and O-O, then bring a rook to e1. With an isolated d-pawn, White should aim the pieces at Black's king.",
+        "Black: Complete development with ...Be7, ...O-O and ...Nc6, and trade minor pieces to take the sting out of White's attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:00:17.510Z"

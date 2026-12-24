@@ -142312,7 +142312,7 @@
     "name": "Sicilian: Najdorf, 6.g3 Nc6",
     "scid": "B91d",
     "analysis_json": {
-      "description": "The 6.g3 variation against the Najdorf is a positional and strategic approach, sidestepping the razor-sharp tactical battles of the main lines. White opts for a fianchetto setup, aiming for long-term pressure on the long diagonal and control over the key d5 square. This opening leads to a complex, maneuvering game where understanding pawn structures and subtle piece placement is paramount, appealing to strategic players who enjoy accumulating small advantages over launching immediate attacks.",
+      "description": "With 6.g3 White takes a quieter road against the Najdorf. The bishop is going to g2, where it protects the e4-pawn, which in turn guards d5. Black has answered with ...Nc6, inviting White to decide what to do with the knight on d4. Trading on c6 strengthens Black's centre, but White can then push e5 to open the diagonal for the bishop. There is no race of attacks here, and the usual Sicilian themes apply: White has more space, and Black has the half-open c-file.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -142354,7 +142354,7 @@
         "Transpositional Possibilities"
       ],
       "common_plans": [
-        "White: Complete the kingside fianchetto (Bg2), control the d5-square (often with N-b3), and slowly build pressure. White may play f4 to challenge Black's center or prepare a kingside expansion.",
+        "White: Play Bg2 and O-O to support the e4-pawn and keep watch over the d5-square, then gain kingside space with h3 and g4 or with f4.",
         "Black: Challenge White's central control, often by preparing the ...e5 pawn break. Develop pieces harmoniously and prepare the ...b5 push to gain queenside space and create counterplay."
       ],
       "version": "1.0",
@@ -147003,7 +147003,7 @@
     "name": "Sicilian: Najdorf, 7.f4 Nbd7 8.Bc4",
     "scid": "B96i",
     "analysis_json": {
-      "description": "This sharp line of the Najdorf Sicilian, characterized by 8.Bc4, signals White's aggressive intentions for a direct kingside attack. White puts immediate pressure on the f7-square and prepares to blast open the position with an f5-push. Black's strategy is to weather the initial storm, solidify the center, and launch a potent queenside counterattack, typically starting with ...b5. The resulting positions are incredibly complex, double-edged, and tactical, making this opening ideal for fearless players who excel at calculation and navigating unbalanced middlegames.",
+      "description": "White points everything at Black's king in this very sharp Najdorf. The bishop on c4 bears down on e6 and f7, and the one on g5 pins the knight on f6 to the queen. White will usually castle queenside and is ready to sacrifice on e6 if Black gives the chance. Black's position is sturdy and can hit back quickly, since the bishop on c4 and the knight on d4 both make targets. A single careless move can lose for either side.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -147046,10 +147046,10 @@
         "Race for the Initiative"
       ],
       "common_plans": [
-        "White: Castle queenside (via Qe2 and 0-0-0) and launch a pawn storm with g4-g5, often combined with an f4-f5 pawn break to attack the Black king.",
-        "Black: Launch a queenside counterattack with the ...b5-b4 pawn push, developing the light-squared bishop to b7 to pressure White's center.",
+        "White: Castle queenside (via Qe2 and O-O-O) and launch a pawn storm with g4-g5, often combined with an f4-f5 pawn break to attack the Black king.",
+        "Black: Launch a queenside counterattack with the ...b5-b4 pawn push, developing the light-squared bishop to b7 to pressure White's centre.",
         "White: Focus on controlling the d5 square and exploiting the weakness of the d6 pawn, often through piece pressure and sacrifices on e6.",
-        "Black: Prepare the central ...d5 pawn break to challenge White's control and liberate the position, while carefully navigating threats to the king."
+        "Black: Consider ...Qb6 at once, which attacks the d4-knight and the b2-pawn, followed by ...Nc5 to hit e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:37:37.630Z"
@@ -157537,7 +157537,7 @@
     "eco": "B27",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Jalalabad Variation is an extremely rare and dubious sideline where Black meets a standard King's Pawn opening with a Sicilian-like ...c5 on move two. This provocative approach immediately leads to a sharp, tactical game after White captures the central pawn. Black's subsequent ...f6 is a desperate attempt to create chaos, but it severely weakens the kingside, making this opening suitable only for audacious players who thrive on unorthodox, high-risk positions and are comfortable defending against a strong initiative.",
+      "description": "The Jalalabad is a joke-like opening that is already losing. Black left the e5-pawn undefended, and attacking the knight with ...f6 only makes matters worse. White can ignore the threat and check with the queen on h5, because the black king has no good squares. Blocking with the g-pawn loses that pawn and then a rook. If White misses the check and simply retreats, Black is just a pawn down with a loosened kingside.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -157579,10 +157579,10 @@
         "Fighting for the initiative"
       ],
       "common_plans": [
-        "White's primary plan is to retreat the knight (e.g., to f3), complete development rapidly, and launch a decisive attack against Black's exposed king, often by opening the e-file and central lines.",
-        "White aims to consolidate the extra pawn or return it for a lasting positional advantage based on Black's structural weaknesses.",
-        "Black's goal is to survive the initial onslaught and create maximum complications, hoping to muddy the waters and generate a counterattack against White's center, even at the cost of material.",
-        "Black may try to control the d4 square and use the open f-file for their own rook, embracing the chaotic and unbalanced nature of the position."
+        "White: Play Qh5+ at once. If Black blocks with ...g6, the knight takes the g-pawn, and recapturing it costs Black the rook on h8.",
+        "White: If you prefer a quiet game, retreat with Nf3 or Nc4, develop, and use the extra pawn.",
+        "Black: If White retreats to f3, bring the knights to c6 and e7 and aim for ...d5 to open lines for the bishops. If the knight goes to c4 instead, avoid ...Ne7, because White has a knight mate on d6.",
+        "Black: If White goes after the h8-rook, develop with ...Ne7 and ...Nc6 and gain what time you can by chasing the queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:31:06.572Z"

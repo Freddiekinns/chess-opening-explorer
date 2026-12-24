@@ -58166,7 +58166,7 @@
     "name": "QGD Tarrasch: Marshall Gambit, 6.d5",
     "scid": "D32l",
     "analysis_json": {
-      "description": "The Marshall Gambit is a sharp and ambitious line against the Tarrasch Defense where White sacrifices a pawn to seize a significant space advantage with the d5-pawn. The resulting positions are highly dynamic and unbalanced, suiting players who enjoy fighting for the initiative and navigating complex, tactical middlegames. It's a tense battle between White's space and development versus Black's extra pawn and long-term potential.",
+      "description": "White gives up the e4-pawn in this line of the Tarrasch Defence so as to push the d-pawn to d5. From there it takes c6 away from Black's knight and gets in the way of normal development. White hopes to win back the pawn on e4 later or use the extra space for quick play. Black doesn't have to panic: developing with ...Nf6 defends the e4-pawn and attacks the one on d5. With sensible moves Black is at least equal.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -58207,10 +58207,10 @@
         "Restricting Opponent's Development"
       ],
       "common_plans": [
-        "White: Use the d5-pawn to cramp Black and launch a kingside attack, often with f4-f5 pushes, while maintaining the initiative.",
-        "Black: Challenge White's central control with moves like ...f6, complete development, and aim to prove the d5-pawn is a long-term weakness.",
-        "White: Develop quickly (Nf3, Bg5, Be2) to support the center and prevent Black from untangling their pieces.",
-        "Black: Create counterplay by undermining White's center or expanding on the queenside once development is complete."
+        "White: Win the e4-pawn back. If Black plays ...Nf6, take on e4 with the knight. If Black recaptures, Qa4+ checks the king and attacks the knight on e4, so White regains the piece.",
+        "Black: Play ...Nf6 to guard e4 and attack d5, then ...Be7 and ...O-O to get the king safe.",
+        "White: Use Bb5+ and Nge2 to develop quickly, so that the d5-pawn has support before Black gets organised.",
+        "Black: Return the e4-pawn if it buys time, and put a piece on d6 to stop the passed d5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:43:19.291Z"
@@ -81882,7 +81882,7 @@
       "scid": "Semi-Slav: 6.Qc2 Bd6 7.b3 O-O 8.Bb2"
     },
     "analysis_json": {
-      "description": "The Stoltz Variation is a quiet and highly strategic approach against the Semi-Slav, characterized by White's solid development with b3 and Bb2. Instead of seeking immediate confrontation, White aims for long-term central control, particularly over the crucial e4 square, leading to a complex maneuvering game. This opening is perfect for patient, strategic players who enjoy building pressure slowly and outplaying their opponents in a battle of ideas and subtle piece placement.",
+      "description": "The Stoltz is a slow, patient answer to the Semi-Slav. White develops the bishop to b2 instead of leaving it shut in on c1 and keeps the centre pawns where they are. The bishop looks through d4 towards e5, the square Black most wants to use. Black has castled quickly and is ready to play ...e5, which frees the whole position. White hasn't castled yet, so that break comes at a good moment, and Black has no trouble holding the balance.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -81925,7 +81925,7 @@
         "Struggle for the center"
       ],
       "common_plans": [
-        "White's Plan: Solidify the center, complete development with Be2 and O-O, and prepare the e3-e4 pawn push to gain a space advantage and challenge Black's setup. The Bb2 exerts long-term pressure on the e5-square.",
+        "White's Plan: Solidify the centre, complete development with Be2 and O-O, and prepare the e3-e4 pawn push to gain a space advantage and challenge Black's setup. The Bb2 exerts long-term pressure on the e5-square.",
         "Black's Plan: Prepare and execute the liberating ...e6-e5 pawn break, which is the primary method to equalize and fight for the initiative. Alternatively, Black can play on the queenside with moves like ...b5 or prepare the ...c6-c5 break to undermine White's d4-pawn."
       ],
       "version": "1.0",

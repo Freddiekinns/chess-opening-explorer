@@ -12444,7 +12444,7 @@
     "name": "Torre Attack: 3...g6 4.e3 Bg7 5.Nbd2 O-O 6.Bd3 c5 7.c3 Nbd7",
     "scid": "D03u",
     "analysis_json": {
-      "description": "The Torre Attack against a fianchetto setup is a highly strategic and solid system for White. It leads to a positional game where both sides carefully build their pawn structures and maneuver their pieces for long-term advantages. White aims to create a solid central bastion and prepare the key e3-e4 pawn break, while Black relies on the power of the fianchettoed bishop and central counter-pressure to challenge White's plans. This opening is perfect for patient, strategic players who enjoy a battle of ideas over immediate tactical fireworks.",
+      "description": "The Torre is a set-up that White can play almost by heart: bishop to g5, pawns on c3, d4 and e3, and the knights to f3 and d2. Black answers with a bishop on g7 and builds pressure on White's centre with ...c5. Neither side has given anything away. The game turns on two pawn breaks: White wants to play e4, and Black wants to play ...e5. Whoever gets theirs in under good conditions has the freer game. For now it's equal.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -12485,8 +12485,8 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Complete development with O-O and Re1, then prepare and execute the e3-e4 pawn break to open the center.",
-        "Black: Exert pressure on the d4-pawn with moves like ...b6 and ...Qb6, utilize the g7-bishop, and seek queenside expansion with ...a6 and ...b5."
+        "White: Complete development with O-O and Re1, then prepare and execute the e3-e4 pawn break to open the centre.",
+        "Black: Put a rook on e8 and aim for the ...e5 pawn break, which opens the centre and the g7-bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:06:50.826Z"
@@ -71826,7 +71826,7 @@
     "name": "QGD: Ragozin, Vienna, 6.e4 c5",
     "scid": "D39d",
     "analysis_json": {
-      "description": "This variation represents one of the sharpest and most theoretical battlegrounds in the Ragozin Defense. White's ambitious 6.e4 seizes the center, leading to a complex, double-edged struggle where Black immediately counter-attacks with 6...c5. The resulting positions are rich in tactical possibilities and demand precise calculation from both sides, making it ideal for aggressive, well-prepared players who enjoy a direct fight for the initiative.",
+      "description": "The Vienna Variation starts a fight in the centre by move six. White has let the c4-pawn go for the moment and built a pawn centre with e4. Black hits it at once with ...c5, and both sides have a bishop pinning the other's knight. White usually takes back the pawn on c4, and the position opens up before either king has castled. White has a small edge, but the lines are forcing, and both players need to know them well.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -71870,10 +71870,10 @@
         "Exploiting Pins"
       ],
       "common_plans": [
-        "White aims to consolidate the central pawn on e4, complete development with Bxc4 and 0-0, and launch an attack based on their space advantage.",
-        "White often tries to prove Black's setup is positionally suspect by targeting potential weaknesses created by the ...dxc4 and ...c5 pawn pushes.",
-        "Black seeks to undermine White's center immediately, often via ...cxd4 followed by moves like ...b5 and ...Qb6 to pressure White's d-pawn and queenside.",
-        "Black focuses on rapid piece development to challenge White's control, aiming to create counterplay against White's king or overextended center."
+        "White: Recapture with Bxc4 and castle quickly. Once the king is safe, White's lead in development counts.",
+        "White: For the sharpest play, push e5 to attack the f6-knight, which is pinned to the queen.",
+        "Black: Trade with ...cxd4, then play ...Qa5 to attack the g5-bishop and add to the pressure on the pinned c3-knight.",
+        "Black: Be ready to give check with ...Bxc3+, which leaves White with weak pawns on the queenside, and then castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:53:34.978Z"
@@ -80159,7 +80159,7 @@
     "name": "Semi-Slav: Botvinnik, 9.exf6",
     "scid": "D44f",
     "analysis_json": {
-      "description": "The Botvinnik System with 9.exf6 is one of the most volatile and theoretically demanding openings in chess. White sacrifices a piece to shatter Black's kingside and launch a ferocious attack, relying on superior development and the powerful f6-pawn. This opening leads to incredibly sharp, unbalanced positions where concrete calculation and theoretical knowledge are paramount, suiting fearless tactical players who thrive in chaos and are willing to risk everything for the initiative.",
+      "description": "The usual Botvinnik line has White sacrificing a knight on g5 at this point. Taking on f6 instead is simpler, but not better. Black captures the bishop on h4, so each side has lost a minor piece, and White is left with a pawn on f6 that Black will soon collect. White then tries to make use of the airy black kingside with a knight on e5. Black has extra pawns and a shaky king, and that is a good bargain for Black.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -80202,8 +80202,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White aims for a swift attack against the exposed Black king, using the open f-file and the f6-pawn as a wedge. Key is to prevent Black from consolidating their material advantage.",
-        "Black's primary goal is to survive the initial storm, complete development, and secure the king. If successful, Black will try to simplify the position and convert the extra piece in the endgame."
+        "White: After ...gxh4, play Ne5 to aim at f7 and c6, and develop fast before Black gets organised.",
+        "Black: Take the bishop with ...gxh4, then remove the f6-pawn with the queen and develop with ...Bb7 and ...Nd7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:34:40.778Z"

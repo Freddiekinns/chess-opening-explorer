@@ -59974,5 +59974,65 @@
     "verdict": "fixed",
     "contentHash": "846667ef1d631703",
     "notes": "Plan 1 spoke of exchanging on f6, which no white piece can do; missed 10.Nxc6 bxc6 11.e5."
+  },
+  "rnbqk2r/pp3ppp/4pn2/2p3B1/1bpPP3/2N2N2/PP3PPP/R2QKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0bc9c51cf662d0cd",
+    "notes": "Plans lacked prefixes; plans 2 and 4 were generic, and the pin and ...Qa5 were not mentioned."
+  },
+  "r1bq1rk1/pp3ppp/2n1pn2/2p5/1bBP4/P1N1PN2/1P3PPP/R1BQ1RK1 b - - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6816df16bc4b238e",
+    "notes": "Overview and plans assumed an isolated d4-pawn, but White still has a pawn on e3; it only arises if Black trades on d4."
+  },
+  "r1bq1rk1/pp1nppbp/5np1/2pp2B1/3P4/2PBPN2/PP1N1PPP/R2QK2R w KQ - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a22d875ca8290625",
+    "notes": "Plan 2 put a pawn on b6 and the queen on the same square; the ...e5 break was missing."
+  },
+  "r1bqkb1r/2pn1ppp/p3pn2/1p6/2QP4/5NP1/PP2PPBP/RNB1K2R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "90bfdd259b8d5b73",
+    "notes": "Overview was brochure copy and did not say Black is already comfortable; plan 1 ignored that the queen is attacked."
+  },
+  "r1bq1rk1/ppp1ppbp/n2p1np1/6B1/2PPP3/2N2N2/PP2BPPP/R2QK2R b KQ - 5 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8240a07856e44a6d",
+    "notes": "Plans 1 and 3 were vague, and plan 4 sent the knight to e6; its natural square after d5 is c5."
+  },
+  "r1b1kb1r/1pqp1pp1/p1n1pn2/7p/3NP3/2NBB3/PPP2PPP/R2Q1RK1 w kq - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "30c714fda442d379",
+    "notes": "Plan 1 harassed an f3-knight that isn't there; missed the threat of ...Ng4 against h2 and e3."
+  },
+  "r1bq1rk1/pp2bppp/3ppn2/6B1/3QP3/2N5/PPP2PPP/2KR1B1R w - - 1 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c86fad0f318dceaf",
+    "notes": "Plans used 'White's Plan:' prefixes and listed several aims each; overview ignored the queen on d4 and the d6-pawn."
+  },
+  "r1bqkb1r/ppp2ppp/2n1pn2/3p4/4P3/3P1N2/PPPNBPPP/R1BQK2R b KQkq - 5 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4a101fd4a982d0c9",
+    "notes": "Plan 2 recommended ...c5, impossible with Black's knight on c6; Black's break is ...e5."
+  },
+  "rnbqkb1r/p4p2/2p1pP1p/1p4p1/2pP3B/2N2N2/PP3PPP/R2QKB1R b KQkq - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0f3e7ae442992f1b",
+    "notes": "Said White has sacrificed a piece; Black simply takes the h4-bishop and the pieces are level, with White two pawns short. The f-file isn't open."
+  },
+  "rnbq1rk1/pp3pbp/3ppnp1/2pP2B1/2P1P3/2N4P/PP3PP1/R2QKBNR w KQ - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3567f46c9d7a6f09",
+    "notes": "Plans 1, 3 and 4 were vague; overview was brochure copy."
   }
 }

@@ -85089,7 +85089,7 @@
     "name": "Sicilian: Maroczy Bind, 6.Nc2 d6 7.Be2",
     "scid": "B37e",
     "analysis_json": {
-      "description": "The Maroczy Bind is a powerful positional system against the Sicilian Dragon setup, characterized by White's pawns on c4 and e4. This structure aims to clamp down on Black's central counterplay, particularly the ...d5 break, leading to a strategic game of maneuvering and long-term pressure. This opening is perfect for patient, strategic players who enjoy controlling space and methodically building an advantage, while Black seeks to undermine White's grip through pawn breaks and piece activity.",
+      "description": "White has set up the Maróczy Bind, and the pawns on c4 and e4 take away Black's freeing move in the centre. The knight has stepped back to c2 to avoid a trade, since Black's cramped position would welcome one. Black's knight on g8 hasn't moved yet, which leaves an extra option open. The f-pawn can still be used to attack e4. White has more space and a small advantage, though not a dangerous one.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -85131,10 +85131,10 @@
         "Queenside vs. Kingside Play"
       ],
       "common_plans": [
-        "White: Control the d5 square, complete development, and use the space advantage to slowly build pressure, often preparing for a kingside attack.",
-        "Black: Adopt a 'Hedgehog' setup, prepare the ...b5 pawn break to create queenside counterplay, and challenge White's control of the center.",
-        "White: Reroute the c2 knight (e.g., to e3) to bolster the center and prepare for future action.",
-        "Black: Exchange pieces to relieve spatial pressure and aim to exploit any overextension by White."
+        "White: Castle, play Nc3 and Be3, and keep pieces on the board so that Black stays short of room.",
+        "Black: Develop with ...Nf6 and castle, then attack the c4-pawn with ...Be6, or play ...Nd7 and ...Nc5 to put pressure on e4.",
+        "White: Put the c2-knight on e3, where it guards c4 and covers the d5-square.",
+        "Black: The more active choice is ...f5, hitting e4 before White has finished developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:52:14.353Z"
@@ -99703,7 +99703,7 @@
     "name": "Sicilian: Taimanov, 6.g3 a6 7.Bg2 d6 8.O-O",
     "scid": "B47i",
     "analysis_json": {
-      "description": "The Taimanov with 6.g3 represents a modern and positional approach against the Sicilian. White opts for a fianchetto setup, aiming for long-term pressure on the long diagonal rather than an immediate central confrontation. Black's flexible structure provides a solid foundation for counterplay, often involving challenging White's control of the d5-square or expanding on the queenside. This opening leads to a strategically complex game, ideal for players who appreciate nuance and maneuvering over sharp, tactical slugfests.",
+      "description": "White's bishop on g2 protects e4 and makes Black think twice about opening the long diagonal. Black has replied with a flexible small centre and hasn't shown yet where the pieces will go. The knight on d4 and the knight on c6 face each other, and a trade there can suit either side. Black needs a few quiet moves to castle, and White can use that time to take space. The position is close to equal, with a little more freedom for White.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -99743,10 +99743,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Control the d5-square, prepare the f4-f5 pawn break, and utilize the long diagonal pressure from the Bg2.",
-        "Black: Develop flexibly with ...Bd7, ...Nf6, and ...Be7, preparing either the ...d5 pawn break or queenside expansion with ...b5.",
-        "Black: Challenge White's fianchettoed bishop, often via a ...Bh6 maneuver to trade it off.",
-        "White: Consider playing c4 to enter a Maroczy Bind structure, clamping down on Black's central breaks."
+        "White: Play Re1 to support e4. If Black replies with ...Nf6 and ...Bd7, trade knights on c6. If the bishop recaptures, jump to d5 with the knight, since taking it opens the e-file against Black's king. If the b-pawn recaptures, play Na4 and push the c-pawn to c5 instead.",
+        "Black: Develop with ...Nf6, ...Bd7 and ...Be7 and castle, preparing either the ...d5 break or queenside expansion with ...b5.",
+        "Black: Trade knights on d4 when it helps, since it eases the cramp and lets the c8-bishop come to the long diagonal.",
+        "White: Use a4 to hold back the b-pawn, or prepare g4 with h3 to gain kingside space once Black's knight is on f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:56:04.648Z"
@@ -102637,7 +102637,7 @@
     "name": "Sicilian: Taimanov, 6.Be3 a6 7.Be2 Nf6 8.O-O Bb4 9.Nxc6",
     "scid": "B49i",
     "analysis_json": {
-      "description": "This variation of the Taimanov Sicilian leads to a strategically rich and complex middlegame. By exchanging on c6, White concedes the bishop pair but aims to exploit Black's resulting pawn structure, particularly the backward d6 pawn. The game revolves around White's central space and pressure versus Black's counterplay based on their central pawn majority and open files. This opening is perfect for strategic players who enjoy maneuvering and understanding deep positional nuances rather than immediate tactical fireworks.",
+      "description": "White trades knights on c6, and Black usually recaptures with the b-pawn to gain a little more presence in the centre. The bishop on b4 attacks the knight on c3, which protects White's e-pawn, so White has to respond to that. The common answer is to put the knight on a4, away from the bishop, where it looks at the weak square on b6. White can then gain space with the c-pawn and has a small edge. Black has a solid centre and a half-open b-file to work with.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -102677,8 +102677,8 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Play f4 to support the center, maneuver pieces to pressure the d6 pawn, and fight for control of the critical d5-square.",
-        "Black: Recapture with ...bxc6, use the central pawn majority to prepare the ...d5 break, and generate queenside counterplay using the semi-open b-file and ...a5-a4 pawn push."
+        "White: After ...bxc6, play Na4 to aim at the b6-square, where the knight would trouble the a8-rook.",
+        "Black: Recapture with ...bxc6, put a rook on b8, castle, and prepare ...d5 to use the extra centre pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T11:49:51.815Z"
@@ -119249,7 +119249,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...a6 8.O-O-O h6",
     "scid": "B66f",
     "analysis_json": {
-      "description": "The Richter-Rauzer with 8...h6 is one of the most theoretically demanding and sharpest lines in the entire Sicilian Defense. Both sides commit to opposite-side castling, leading to a ferocious race where White attacks on the kingside and Black counterattacks on the queenside. This opening is perfect for ambitious, well-prepared players who thrive in complex, double-edged positions and are not afraid of a tactical brawl.",
+      "description": "White has castled long, ready for a race, and Black starts by asking the bishop on g5 to make up its mind. It usually drops back to e3 or f4, where it still helps in the centre. Black then develops the queenside before deciding where the king belongs. It doesn't always go short, since the pawn on h6 gives White something to aim at there. Both sides will attack, though Black often waits a few moves before showing how.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -119291,9 +119291,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Execute a kingside pawn storm (g4-g5) to open lines against the Black king, while controlling the crucial d5-square.",
-        "Black: Launch a queenside counterattack (...b5-b4) against the White king, while using the ...h6-g5 pawn lever to disrupt White's kingside coordination.",
-        "Both sides: Fight for the initiative, often involving material sacrifices to open lines for their major pieces and expose the enemy king."
+        "White: Move the bishop to e3 and build the attack with f3 and g4, using the h6-pawn as a target.",
+        "Black: Play ...Bd7 and then ...b5, often after trading knights on d4, to attack White's castled king.",
+        "White: Bf4 is the other retreat. It aims at the d6-pawn, which only the queen and the f8-bishop defend."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:16:49.088Z"
@@ -141839,7 +141839,7 @@
     "name": "Sicilian: Najdorf, 6.g3 e5 7.Nb3 Be7",
     "scid": "B91h",
     "analysis_json": {
-      "description": "This variation of the Najdorf sees White opt for a positional fianchetto setup with 6.g3, sidestepping the razor-sharp tactical battles of the main lines. The resulting game is highly strategic, revolving around White's long-term pressure on the long diagonal and control of the d5-square, versus Black's solid central presence and queenside expansion plans. This opening is perfect for patient, strategic players who enjoy maneuvering and accumulating small advantages in a complex, nuanced struggle.",
+      "description": "White meets the Najdorf calmly, with a bishop heading for g2 and no intention of starting a pawn storm. Black has taken the usual share of the centre with the pawn on e5. That leaves a hole on d5, and both sides will keep counting how many pieces look at it. If White gets a knight there for good, Black will suffer. If Black covers it and pushes on with the b-pawn, the game is level.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -141881,8 +141881,8 @@
         "Maroczy Bind concepts"
       ],
       "common_plans": [
-        "White: Complete the fianchetto with Bg2 and O-O, control the d5 square, often play a4 to restrict Black's queenside, and slowly build pressure on Black's central pawns.",
-        "Black: Solidify the center, prepare queenside expansion with ...b5, challenge White's control of d4, and maneuver pieces to create counterplay against White's setup."
+        "White: Play Bg2 and castle, use a4 to slow down ...b5, and use Bg5 to trade off the f6-knight, which guards the d5-square.",
+        "Black: Castle, then play ...Be6 and ...Nbd7 to guard d5, and expand with ...b5 when White allows it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:09:53.535Z"
@@ -161858,7 +161858,7 @@
     "moves": "1.e4 Nf6 2.e5 Nd5 3.c4 Nb6 4.d4 d6 5.Nf3 Bg4 6.Be2 dxe5 7.Nxe5",
     "src": "eco_wikip.g",
     "analysis_json": {
-      "description": "The Alekhine Gambit is a sharp and ambitious line where White sacrifices a central pawn to accelerate development and seize a powerful initiative. The resulting play is highly tactical and dynamic, focusing on White's superior piece activity and central control against Black's material advantage. This opening is perfect for aggressive players who thrive in complex, unbalanced positions and enjoy fighting for the initiative from the outset.",
+      "description": "White lets the d-pawn go in return for quick development. Black can trade bishops and take on d4 with the queen, and White then castles with an open centre and Black's king still at home. There is a small trap in it. If the queen also takes the knight on e5, White's queen takes it back, because the line from e2 is open. With sensible play Black is fine, and the game is about level.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -161899,10 +161899,10 @@
         "Exploiting Exposed Pieces"
       ],
       "common_plans": [
-        "White aims to complete development rapidly (O-O, Nc3, Bd3), using the open lines and active pieces to generate threats against Black's king and prevent consolidation.",
-        "Black's primary goal is to survive the initial onslaught, consolidate the extra pawn, and trade pieces to simplify into a winning endgame.",
-        "White often targets Black's queen if it captures on d4, using it as a hook to gain more time and coordinate an attack.",
-        "Black seeks to neutralize White's central pressure with moves like ...e6 and ...c5, challenging White's space advantage and creating counterplay."
+        "White: After ...Bxe2, recapture with the queen and castle at once, letting Black take on d4.",
+        "Black: Trade on e2 and take on d4, then offer to trade the strong e5-knight with ...N8d7.",
+        "White: Use the d-file with a rook on d1 to gain time on a queen that has taken on d4.",
+        "Black: Don't take the e5-knight with the queen, since White's queen protects it. Develop with ...e6 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:55:00.815Z"

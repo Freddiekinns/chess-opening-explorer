@@ -121359,7 +121359,7 @@
     "name": "Benoni: Nimzowitsch, 7...Bg7 8.Nc4 O-O 9.Bf4",
     "scid": "A61",
     "analysis_json": {
-      "description": "This variation of the Benoni is a sharp, strategically complex battle defined by White's direct assault on the d6 pawn. White aims to exploit this central weakness for a lasting positional advantage, while Black must play dynamically, using active piece play and queenside counter-attacks to offset the pressure. This opening is perfect for tactical players who thrive in imbalanced positions and are comfortable navigating concrete, double-edged struggles.",
+      "description": "White aims everything at one pawn. The knight on c4 and the bishop on f4 both attack d6, and Black has to decide whether to defend it or let it go. Defending it with the knight on e8 is solid but a little passive. Letting it go for quick activity is an old and respectable idea, because the bishop on g7 becomes very strong. White has a small edge, and needs to finish developing before grabbing anything.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -121400,8 +121400,8 @@
         "Prophylaxis against pawn breaks"
       ],
       "common_plans": [
-        "White: Increase pressure on d6 with pieces (e.g., Rad1), play a3 to prevent ...b5, and consolidate the central space advantage, often preparing an e2-e4 push.",
-        "Black: Defend the d6 pawn (e.g., ...Ne8, ...Na6-c7), prepare the ...a6 and ...b5 pawn break to create queenside counterplay, and use the active Bg7 to generate threats."
+        "White: Add pressure on d6 with Qd2, then develop with e3 and Be2. Use a4 to keep the c4-knight secure.",
+        "Black: Defend d6 with ...Ne8, then play ...b6 and ...Ba6 to trade off the c4-knight's support or the knight itself."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:47:36.525Z"
@@ -131938,7 +131938,7 @@
     "name": "Benoni: Classical, 9.O-O Na6 10.Nd2",
     "scid": "A73",
     "analysis_json": {
-      "description": "The Classical Benoni with 10.Nd2 is a modern and highly strategic battleground. Black accepts a spatial disadvantage and a potential weakness on d6 in exchange for dynamic counterplay, primarily targeting the queenside with the ...b5 pawn break. White's flexible Nd2 maneuver prepares the central f2-f4 push, aiming to exploit the space advantage and launch a kingside attack, leading to rich, unbalanced positions ideal for ambitious players who thrive on strategic complexity.",
+      "description": "The knight on f3 has gone back to d2 on its way to c4, where it will attack the pawn on d6. From d2 it also protects e4, so White's centre is well held. Black's knight on a6 has a similar journey in mind and will go to c7 to help the b-pawn forward. Both sides are fighting over the same few squares on the queenside. White has more space and is a little better.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -131978,10 +131978,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare the f2-f4 pawn push to gain central space and launch a kingside attack, often rerouting the Nd2 to f1 for support.",
-        "Black: Achieve the ...b7-b5 pawn break, maneuvering the Na6 to c7 to support this advance and create queenside counterplay.",
+        "White: Stop ...b5 with a4 and support the e4-pawn with f3, then play Nc4 to attack d6.",
+        "Black: Play ...Nc7 to support the ...b5 break. If White's a-pawn holds it back, use ...b6 and ...Ba6 to challenge the knight when it reaches c4.",
         "White: Restrain Black's queenside expansion with a timely a2-a4 and consolidate the central space advantage.",
-        "Black: Target the e4 pawn and seek to exchange White's strong light-squared bishop to alleviate defensive pressure."
+        "Black: Put a rook on b8 behind the b-pawn and push ...b5 as soon as White's hold on it slips."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:01:27.639Z"

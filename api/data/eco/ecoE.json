@@ -19311,7 +19311,7 @@
     "name": "Queen's Indian: Petrosian, 6.cxd5 Nxd5 7.e3 Be7",
     "scid": "E12s",
     "analysis_json": {
-      "description": "The Petrosian System against the Queen's Indian is a highly strategic and flexible setup. By playing 4.a3, White prevents the annoying ...Bb4 pin and prepares for a subtle battle for central control, leading to a game rich in positional maneuvering and long-term planning. This opening is perfect for patient, strategic players who excel at prophylaxis, understanding pawn structures, and accumulating small advantages rather than seeking immediate tactical fireworks.",
+      "description": "White's small move with the a-pawn, early on, kept Black's bishop out of b4. White has since traded a pair of pawns in the centre, and Black recaptured with the knight, so there is a knight on d5 instead of a pawn. That gives Black easy development and gives White the chance of a full centre. The e-pawn needs preparation before it can go to e4. White has a slight edge if it gets there safely, and Black has good piece play if it doesn't.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -19352,10 +19352,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to complete development with Bd3 and O-O, often followed by Qc2 to pressure the d5-knight and prepare the central e3-e4 push.",
-        "White may challenge the d5-knight with Nxd5, aiming to clarify the central structure and exploit a space advantage.",
-        "Black will complete development with ...O-O and prepare the ...c5 pawn break to challenge White's center and create queenside counterplay.",
-        "Black utilizes the fianchettoed bishop on b7 to exert long-term pressure on White's center, particularly the e4-square."
+        "White: Play Bd3 and castle, then prepare e4 with Qc2 to drive the knight from d5.",
+        "White: Another way is Nxd5 first. If the queen recaptures, Bd3 and e4 gain time against it.",
+        "Black: Castle and play ...c5 to attack d4 before White has pushed the e-pawn.",
+        "Black: Keep the b7-bishop and the d5-knight working together against the e4-square, and trade on c3 if White insists."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:33:53.378Z"
@@ -79703,7 +79703,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Four Pawns Attack is one of White's most aggressive responses to the King's Indian Defense, aiming to seize a massive space advantage. The 'Fluid Attack' with 7. Be2 deviates from the main line (7. d5), keeping the central tension and often leading to more open, dynamic positions after Black's typical ...cxd4 break. This opening creates a sharp, double-edged struggle where White's spatial control is pitted against Black's potent counter-attacking chances, suiting players who thrive in complex, tactical battles.",
+      "description": "White has four pawns abreast and has just played a quiet developing move instead of closing the centre. That gives Black a choice. Taking on d4 opens the c-file and the long diagonal, and the game starts to look like a Sicilian in which White has pushed the f-pawn early. The white centre is still impressive, but there are holes behind it. Black has equal chances if the pieces come out quickly.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -79744,10 +79744,10 @@
         "Exploiting the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Recapture on d4 with the knight after ...cxd4, leading to an open game where White leverages superior space and development.",
-        "Black: Execute the ...cxd4 pawn break to open the c-file and the long diagonal for the fianchettoed bishop, creating counterplay against White's center.",
-        "White: If the center remains stable, complete development and prepare a kingside pawn storm (g4-g5) to attack the Black king.",
-        "Black: Develop queenside pressure with moves like ...Na6, ...b5, and ...Rb8 to distract White from their kingside ambitions."
+        "White: Recapture on d4 with the knight after ...cxd4, then support it with Be3 and castle.",
+        "Black: Play ...cxd4 and then ...Nc6 or ...Qb6, bringing quick pressure against the d4-knight.",
+        "White: If Black waits, d5 gains space and leads back to the main lines of the Four Pawns Attack.",
+        "Black: Another set-up is to trade on d4 first and then play ...Na6, heading for c5, where the knight attacks the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:36:56.488Z"

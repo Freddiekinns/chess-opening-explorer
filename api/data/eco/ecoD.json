@@ -35375,7 +35375,7 @@
     "name": "Slav: Dutch, 8...O-O 9.Qe2 Nbd7 10.e4 Bg6",
     "scid": "D19j",
     "analysis_json": {
-      "description": "This is a highly theoretical and dynamic main line of the Slav Defense, representing a critical battle for central control. White's ambitious e4 push grabs space, leading to sharp and complex middlegames where Black aims to undermine the white center. This opening is perfect for well-prepared, strategic players who enjoy navigating intricate positions and fighting for the initiative.",
+      "description": "This is one of the most heavily played positions in the Slav. White has achieved the central push e4 and has clear extra space. Black has let it happen because the pieces are well placed: the bishop came out before the pawn chain closed, and the one on b4 can't be chased by a pawn, since White's a-pawn has already gone past. White often follows up with e5 to push the knight from f6. Black is a little cramped but has no weak pawns, and will look for the right moment to hit the centre.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -35414,10 +35414,10 @@
         "The ...e5 pawn break"
       ],
       "common_plans": [
-        "White: Solidify the center with Bd3, place rooks on d1 and e1, and use the space advantage to launch a kingside attack or squeeze Black.",
+        "White: Solidify the centre with Bd3, place rooks on d1 and e1, and use the space advantage to launch a kingside attack or squeeze Black.",
         "Black: Prepare and execute the ...e5 pawn break to challenge White's central control, often preceded by ...Qe7.",
-        "Black: Increase pressure on the d4-pawn, forcing White to be passive, and develop queenside counterplay with ...a6 and ...b5.",
-        "White: Trade pieces to alleviate central pressure and try to exploit Black's slightly less active light-squared bishop in the endgame."
+        "Black: Play ...Bh5 to pin the f3-knight, which weakens White's hold on d4, and look for ...c5 as a second break.",
+        "White: Push e5 to drive the f6-knight away, then offer a bishop trade with Bd3, since the g6-bishop guards Black's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:40:39.882Z"
@@ -37184,7 +37184,7 @@
     "name": "QGA: 3.e4 Nf6 4.e5 Nd5 5.Bxc4 Nb6 6.Bd3",
     "scid": "D20p",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted is a sharp, dynamic battle for central control. White seizes a significant space advantage with the e5 pawn, aiming for a powerful kingside attack, while Black seeks to undermine the white center and generate counterplay with active pieces. The resulting positions are often unbalanced and tactical, appealing to players who enjoy fighting for the initiative and navigating complex, double-edged middlegames.",
+      "description": "In this Queen's Gambit Accepted, White has a big centre but has already moved the bishop twice, first to win back the pawn on c4 and then to step away from Black's knight. That knight has spent time too, going from f6 to d5 to b6. The game is about White's pair of pawns on d4 and e5. White wants to develop behind them and use the space to attack. Black will put pressure on them, starting with ...Nc6, and use the d5-square, which no white pawn can attack any more.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -37226,10 +37226,10 @@
         "Undermining the White Pawn Center"
       ],
       "common_plans": [
-        "White: Solidify the center with Nc3 and f4, prepare a kingside attack with moves like Nf3-g5 or Qh5, and use the Bd3 to pressure Black's kingside.",
-        "Black: Challenge White's center with ...c5, develop the queenside with ...a6 and ...b5, and fight for control of the light squares, especially d4 and c5.",
-        "Black: Reroute the Nb6 knight, often to d7 to support the center or sometimes to c4 to establish a strong outpost.",
-        "White: Prevent Black's ...c5 break or ensure it happens on favorable terms, maintaining the integrity of the d4-e5 pawn duo."
+        "White: Develop with Ne2 and Nbc3, which protects d4 without allowing a pin on the f3-square, and castle.",
+        "Black: Attack the d4-pawn with ...Nc6 and ...Bg4, or place the bishop on e6 to control d5.",
+        "Black: Settle a piece on d5, where White's pawns can't chase it, and use ...g6 and ...Bg7 to put more pressure on the e5-pawn.",
+        "White: Use Be4 or a4-a5 to disturb Black's queenside pieces, and keep the e5-pawn protected."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:50:57.536Z"
@@ -65716,7 +65716,7 @@
     "name": "QGD: Exchange, 5.Bg5 c6 6.Qc2 g6",
     "scid": "D36a",
     "analysis_json": {
-      "description": "A modern and ambitious response to the Queen's Gambit Declined Exchange Variation. By playing 6...g6, Black signals an intent to fianchetto the light-squared bishop to g7, creating a more dynamic and double-edged struggle than is typical for the Carlsbad structure. This opening is ideal for strategic players who enjoy fighting for the initiative and creating complex, non-standard positions rather than defending passively.",
+      "description": "In the Exchange Queen's Gambit, Black's light-squared bishop often has trouble finding a good square. White's queen on c2 is there partly to stop it from coming to f5. Black's last move deals with that directly: with a pawn on g6, ...Bf5 becomes possible and attacks the queen. The cost is a slight weakening of the dark squares around the king, where White's bishop on g5 is already active. White can allow the bishop trade and play calmly, or take extra care to prevent it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -65756,8 +65756,8 @@
         "Breaking the Pin"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break, control the center, and develop the kingside (Nf3, Bd3, 0-0).",
-        "Black: Complete the fianchetto with ...Bg7, challenge White's center with pressure on d4, and use moves like ...h6 to question the g5-bishop before generating counterplay."
+        "White: Play e3 and Bd3 to contest the f5-square, then develop with Nge2 or Nf3. A later f3 and e4 can open the centre.",
+        "Black: Play ...Bf5 to trade the light-squared bishops, then develop with ...Be7 or ...Bg7 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:21:09.276Z"

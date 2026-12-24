@@ -17,7 +17,7 @@ its browser here; read CI's. Runs can't re-run CI (403).
 
 ## First move (next run: Friday 01:00 UTC, then Saturday 01:00 UTC)
 
-1. Read the owner's answers on #305, #306 and #309, and #309's CI.
+1. Read the owner's answers on #305, #306 and #309 (CI green).
 2. Deliver night, small live fixes the cold tester found (one PR, failing tests
    first): "Watch the line" below the screen at 768 wide; "solved 0 of 3 puzzles"
    after "Solved, with the hint"; a rejected typed move stays in the box.

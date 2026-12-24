@@ -26,7 +26,8 @@ Did:
 - Live faults it found that aren't this feature's, not fixed: at 768 wide "Watch
   the line" is below the screen; "solved 0 of 3" after three "Solved, with the
   hint"; an illegal typed move stays in the box and the next one joins it.
-- Not run here: `test:e2e` (browser version mismatch). CI runs it.
+- `test:e2e` could not launch here (browser version mismatch); CI ran it. #309 is
+  green.
 Killed / promoted: idea 34 to prototype; ideas 35–38 added.
 Decided: a prototype behind a flag, though it repairs a regression, because the rule
 for choosing moves is new. Prototypes are now 2 of 2.

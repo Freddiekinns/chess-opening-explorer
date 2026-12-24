@@ -9948,7 +9948,7 @@
       "icsbot": "Anti-Pirc Variation, Dunst "
     },
     "analysis_json": {
-      "description": "The Van Geet Opening: Myers Attack is a rare and highly aggressive system designed to immediately challenge Black's kingside setup. By thrusting the h-pawn forward, White aims to disrupt Black's fianchetto plans and provoke a sharp, tactical battle from the very first moves. This opening is perfect for creative and aggressive players who enjoy surprising their opponents and navigating unconventional, unbalanced positions.",
+      "description": "White pushes the h-pawn on the second move because Black's ...g6 has given it something to attack. If the pawn reaches h5 and is traded on g6, the rook on h1 gets an open file without having moved. It's a surprise weapon more than a serious try for an advantage. White has done nothing about the centre, and Black can take it over at once. Black can also just stop the h-pawn and carry on developing.",
       "style_tags": [
         "Aggressive",
         "Unorthodox",
@@ -9986,9 +9986,9 @@
         "Creating Imbalances"
       ],
       "common_plans": [
-        "White: Continue the kingside attack with h5-h6, aiming to open lines against the Black king.",
-        "White: Develop pieces rapidly to support the attack, often with moves like Qh5 and Rg1.",
-        "Black: Counter in the center with ...d5 to punish White for neglecting central control.",
+        "White: Push h5 to attack the g6-pawn and open the h-file for the rook on h1.",
+        "White: Back the attack up with e4 and d4, so that Black can't simply take over the centre.",
+        "Black: Counter in the centre with ...d5 to punish White for neglecting central control.",
         "Black: Solidify the kingside with ...h5 and complete development, aiming to prove White's attack is unsound."
       ],
       "books": [],
@@ -30731,7 +30731,7 @@
       "icsbot": "Hickmann Gambit, English "
     },
     "analysis_json": {
-      "description": "The Hickmann Gambit is a sharp and aggressive attempt to punish the Dutch Defense setup within the English Opening. By immediately sacrificing the e-pawn, White aims to rip open the center, seize the initiative, and exploit the inherent weaknesses around the Black king created by the ...f5 advance. This opening leads to dynamic, unbalanced positions and is perfect for tactical players who enjoy taking calculated risks to fight for an early attack.",
+      "description": "White offers the e-pawn to open lines while Black's king is a little exposed. The advance of the f-pawn has opened the diagonal from h5 to e8, so a queen check there is always in the air once Black takes. White attacks the pawn on e4 with the knight and often adds a second pawn to the gambit, or simply wins the first one back. Black has a sound extra pawn if development goes smoothly. It's a rare line that relies on surprise.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -30774,10 +30774,10 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White plans to regain the gambit pawn with Nc3 and d4, opening lines and developing with tempo to attack Black's weakened kingside.",
-        "Black aims to accept the gambit with ...fxe4, solidify the center with ...Nf6 and ...d5, and weather the early storm to convert the extra pawn.",
-        "White often continues with f3 to undermine Black's central e4-pawn, creating further tactical complications.",
-        "Black seeks to complete development, secure their king, and use their central pawn mass to launch a counterattack."
+        "White: After ...fxe4, attack the pawn with Nc3 and then offer d3, which opens lines for the bishops if Black takes.",
+        "Black: Take with ...fxe4, protect the pawn with ...Nf6, and prepare ...d5 with ...e6.",
+        "White: Alternatively, once Nc3 has been met by ...Nf6, leave the pawn on e4 alone and play d4 to take space and develop quickly.",
+        "Black: Meet a queen check on h5 with ...g6, then play ...Bg7 and castle to close the weak diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:08:36.977Z"
@@ -45336,7 +45336,7 @@
       "icsbot": "Drill Variation, English "
     },
     "analysis_json": {
-      "description": "The Drill Variation is a highly aggressive and provocative response to the English Opening, characterized by Black's early ...h5 pawn thrust. This move immediately challenges White's standard kingside fianchetto setup, aiming to disrupt development and launch a premature attack against the White king. The resulting positions are sharp, double-edged, and unbalanced, suiting creative and tactical players who enjoy taking the initiative and are comfortable with risky, complex middlegames.",
+      "description": "White's g3 prepares to put a bishop on g2, and Black immediately goes after that pawn by advancing on the edge of the board. The threat is to push again to h4 and open the h-file for the rook. White has to decide whether to stop the pawn or ignore it and play in the centre. Black's idea is more respectable than it looks, but it uses up time and leaves the kingside loose. The game is unusual from the start.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -45379,9 +45379,9 @@
       ],
       "common_plans": [
         "Black: Continue the kingside pawn storm with ...h4 to attack White's g3-pawn, develop pieces to support the attack, and fight for central control with ...d5.",
-        "White: Challenge Black's flank attack by striking in the center with d4, complete development (Bg2, Nc3), and exploit the weaknesses created by Black's pawn advances.",
-        "White: Neutralize the h-pawn by playing h4, securing the kingside before continuing with central and queenside plans.",
-        "Black: Delay castling to keep the king safe from White's potential counterplay while continuing the kingside assault."
+        "White: Challenge Black's flank attack by striking in the centre with d4, complete development (Bg2, Nc3), and exploit the weaknesses created by Black's pawn advances.",
+        "White: Stop the h-pawn by playing h4, securing the kingside before continuing with central and queenside plans.",
+        "Black: If White blocks with h4, use the g4-square, which White's pawns can now hardly guard, for a knight or bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:35:46.933Z"
@@ -49202,7 +49202,7 @@
       "icsbot": "Mazedonisch Variation, English "
     },
     "analysis_json": {
-      "description": "The Mazedonisch Variation is a sharp and aggressive gambit against the King's English, immediately challenging Black's central e5-pawn with 3.f4. This approach, reminiscent of the King's Gambit, aims to seize the initiative, disrupt Black's development, and steer the game into tactical, often unbalanced, territory. It is an excellent choice for aggressive, creative players who enjoy taking calculated risks and are comfortable navigating complex, non-standard positions.",
+      "description": "White treats the English like a King's Gambit, offering the f-pawn to pull Black's pawn away from e5. If Black accepts, White wants to build a centre with d4 and win the pawn back with the bishop. The pawn on c4 gives White a firm hold on d5, but it also takes a square from the bishop on f1, and moving the f-pawn leaves the king a little open. Black can take the pawn, or push past it and keep the centre closed.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -49242,10 +49242,10 @@
         "Control of the f-file"
       ],
       "common_plans": [
-        "White: Recapture on f4, open the f-file for a rook, and build a kingside attack.",
-        "White: Control the d5-square and use superior development to pressure Black.",
-        "Black: Accept the gambit with ...exf4 and then strike back in the center with ...d5.",
-        "Black: Develop rapidly and exploit the weaknesses around White's king created by the f4-pawn push."
+        "White: After ...exf4, play Nf3 and d4, then win the pawn back with the c1-bishop.",
+        "White: Keep hold of the d5-square with the c4-pawn and c3-knight, and later castle so that the rook on f1 can use the f-file.",
+        "Black: Accept the gambit with ...exf4 and then strike back in the centre with ...d5.",
+        "Black: Or decline with ...e4, which gains space and leaves White's f4-pawn blocking the c1-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:56:16.920Z"

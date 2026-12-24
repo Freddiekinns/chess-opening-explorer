@@ -123788,7 +123788,7 @@
     "name": "Sicilian: Dragon, 6.g3 Nc6 7.Bg2",
     "scid": "B70c",
     "analysis_json": {
-      "description": "This variation of the Sicilian Dragon, often called the Fianchetto Variation, sees White adopt a more positional and flexible setup with 6.g3. Instead of the direct kingside assault typical of the Yugoslav Attack, White aims to control the long diagonal and neutralize Black's powerful Dragon bishop. The resulting game is a complex strategic battle, where understanding piece placement and long-term plans is often more crucial than immediate tactical calculation, making it ideal for players who enjoy a nuanced fight for control.",
+      "description": "By putting a bishop on g2, White avoids the famous all-out attacks against the Dragon and plays for control instead. The bishop protects e4 and supports a knight on d5, and White can castle kingside in safety. Black completes the usual Dragon set-up with a bishop on g7 and pressure along the c-file. The kings end up on the same side, so the game is calmer, and space and piece placement count for more than speed.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -123829,10 +123829,10 @@
         "Maroczy Bind Transformation"
       ],
       "common_plans": [
-        "White: Trading on c6 (Nxc6) to damage Black's pawn structure and control d5.",
-        "Black: Generating counterplay on the c-file and using the g7 bishop to pressure White's position.",
-        "White: Establishing a Maroczy Bind with c4 to restrict Black's activity.",
-        "Black: Preparing and executing the ...d5 pawn break to challenge White's central control."
+        "White: Step back with Nde2 to avoid exchanges, castle, and prepare Nd5.",
+        "Black: Play ...Bg7 and castle, then put a rook on c8 to press down the half-open c-file.",
+        "White: With the king safe, gain kingside space with h3 and f4.",
+        "Black: Exchange with ...Nxd4 to ease the position, then gain queenside space with ...a6 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:39:40.396Z"
@@ -136134,7 +136134,7 @@
     "name": "Sicilian: Scheveningen, Classical, 7.O-O Be7 8.f4 Qc7 9.Be3",
     "scid": "B84",
     "analysis_json": {
-      "description": "The Classical Scheveningen is a strategically profound and highly respected Sicilian defense, embodying a classic struggle between central control and wing attacks. Black establishes a flexible 'small center' with pawns on d6 and e6, aiming for queenside counterplay, while White leverages a space advantage to build a formidable kingside attack. This opening is perfect for versatile, strategic players who appreciate complex maneuvering and are prepared to navigate the sharp tactical possibilities that can arise from the clash of opposing plans.",
+      "description": "This is a classical Scheveningen, with both sides developed in the most natural way. Black's pawns on d6 and e6 guard the central squares without staking much of a claim, and the queen watches the c-file. White has more space and a ready-made attack: f4 is in, and the queen can swing across to the kingside. Black waits for the moment to hit back, usually with ...b5 or with a central break once White has committed.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -136179,7 +136179,7 @@
         "White: Initiate a kingside attack, often with g4-g5, to open lines against the Black king and exploit the space advantage.",
         "Black: Launch a queenside minority attack with ...b5-b4 to create weaknesses and generate counterplay on the c-file.",
         "White: Prepare the f4-f5 pawn break to challenge Black's central setup and open the f-file for the rook.",
-        "Black: Solidify control of the center, often preparing the ...d6-d5 pawn break to equalize or seize the initiative."
+        "Black: Solidify control of the centre, often preparing the ...d6-d5 pawn break to equalise or seize the initiative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:41:10.213Z"
@@ -143570,7 +143570,7 @@
     "name": "Sicilian: Najdorf, 6.Be2 Nbd7",
     "scid": "B92b",
     "analysis_json": {
-      "description": "The 6.Be2 Nbd7 variation of the Najdorf Sicilian represents a sophisticated and strategically rich battleground. White opts for a classical setup, aiming for central control and harmonious development, while Black's flexible response prepares to challenge the center or expand on the queenside. This opening leads to complex, maneuvering games where deep positional understanding is paramount, appealing to strategic players who can navigate subtle shifts in the position.",
+      "description": "White's calm bishop move to e2 keeps the Najdorf away from its wildest lines, and Black answers in a flexible way. The knight on d7 can go to c5 to attack the e4-pawn, and Black hasn't yet said whether the e-pawn will go to e6 or e5. White castles and usually gains space with f4. Black's plans are mostly on the queenside, where ...b5 and a bishop on b7 make life harder for White's e-pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -143610,10 +143610,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete development with O-O, play f2-f4 to support the center, and often launch a kingside attack with moves like g4.",
+        "White: Complete development with O-O, play f2-f4 to support the centre, and often launch a kingside attack with moves like g4.",
         "Black: Prepare and execute the central pawn break ...e7-e5 to challenge White's control and liberate the position.",
-        "Black: Initiate a queenside minority attack with ...b7-b5-b4 to undermine White's central pawn on e4.",
-        "White: Control the critical d5-square, often by rerouting the c3-knight, to stifle Black's counterplay."
+        "Black: Play ...b5 and ...Bb7 and bring the d7-knight to c5, so that several pieces attack the e4-pawn.",
+        "White: Hold back Black's queenside with a4, and if Black plays ...e5, aim the c3-knight at the d5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:19:13.324Z"

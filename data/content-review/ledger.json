@@ -53134,5 +53134,65 @@
     "verdict": "fixed",
     "contentHash": "0a53074e913415c1",
     "notes": "White's main move Nf3 was missing, and the c-file is only half-open after the exchange."
+  },
+  "r1bqkb1r/1p1npppp/p2p1n2/8/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "af7671f93a5c1826",
+    "notes": "The c3-knight already covers d5, so rerouting it made no sense; ...b5-b4 was called a minority attack on e4. Spelling in the unchanged plans converted to British."
+  },
+  "rnb1k2r/1pq1bppp/p2ppn2/8/3NPP2/2N1B3/PPP1B1PP/R2Q1RK1 b kq - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "5d4087eda8c8f57a",
+    "notes": "The overview was brochure-like and vague. Plans were concrete and kept, spelling only."
+  },
+  "r1bqkb1r/pp2pp1p/2np1np1/8/3NP3/2N3P1/PPP2PBP/R1BQK2R b KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "53030e6069c56499",
+    "notes": "A Maroczy Bind with c4 is impossible with a knight on c3, and ...d5 is hard to achieve against the g2-bishop."
+  },
+  "rnbqkb1r/p5pp/4pn2/1Ppp4/8/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "79e1825e6dbe9551",
+    "notes": "The plans were partly generic; the f-file is half-open, and the overview did not say how Black's compensation works."
+  },
+  "r1bqkb1r/ppp2ppp/2n2n2/3p2B1/3P4/2N5/PPP2PPP/R2QKBNR w KQkq - 4 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3178f1428193d6fc",
+    "notes": "...c5 is not available with the knight on c6 in front of the pawn."
+  },
+  "rnbqk2r/pp2ppbp/2p3p1/1B6/3PP3/2P5/P4PPP/R1BQK1NR w KQkq - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b1c892513a2e98d4",
+    "notes": "The point of the check on b5 was missing, and White's plans were generic."
+  },
+  "rn1qk2r/pbppbppp/1p2pn2/8/2PP4/3BPN2/PP3PPP/RNBQK2R w KQkq - 3 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e541d79d8064b461",
+    "notes": "With the bishop on d3 the knight can't be rerouted there; ...a6 and ...b5 is not a minority attack."
+  },
+  "rnbq1rk1/pp2bppp/3p1n2/2pPp3/2P1P3/2N2N2/PP2BPPP/R1BQK2R b KQ - 4 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8a3e0df3c7632c27",
+    "notes": "The knight reaches g7 only after ...g6; White's last plan was generic, and the bad e7-bishop was not mentioned. Spelling in the unchanged plans converted to British."
+  },
+  "r1b1kb1r/pp1n1pp1/2p1pq1p/3p4/2PP4/2N1PN2/PP3PPP/R2QKB1R w KQkq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1cece1595f1d2649",
+    "notes": "The overview did not explain what the bishop pair needs, and Black's plan was loosely put. Spelling in the unchanged plans converted to British."
+  },
+  "rn1qkb1r/pp3ppp/2p1pn2/3p1b2/2P5/1P3NP1/P2PPPBP/RNBQK2R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6f61ccb06cff342f",
+    "notes": "Qb3 is impossible with White's own pawn on b3; the plans missed the e4 break."
   }
 }

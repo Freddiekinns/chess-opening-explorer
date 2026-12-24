@@ -24101,7 +24101,7 @@
       "ct": "Modern Defense, Norwegian Defense"
     },
     "analysis_json": {
-      "description": "The Norwegian Gambit is a sharp and provocative line within the Modern Defense, characterized by Black's unusual knight maneuver to h5. Black deliberately invites tactical complications, often sacrificing a pawn or accepting a damaged pawn structure in exchange for rapid development and direct attacking chances against the white king. This opening is ideal for audacious, tactical players who thrive in chaotic, unbalanced positions and enjoy seizing the initiative through concrete calculation.",
+      "description": "Black puts a knight on the edge of the board and lets White attack it with the bishop. Instead of saving the pawn structure, Black hits White's centre with the d-pawn. If White takes on h5, Black gets broken kingside pawns and has lost a pawn. In return Black has the two bishops, a half-open g-file and a chance to open the centre while White's queen is far from home. It's a risky, offbeat gambit, and White should be better with calm play.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -24143,8 +24143,8 @@
         "Exploiting Imbalances"
       ],
       "common_plans": [
-        "For Black, the main plan is to generate a swift kingside attack, often utilizing the open g-file after an exchange on h5. Black aims to keep the position dynamic and prevent White from consolidating.",
-        "For White, the goal is to weather the initial storm, consolidate the material or positional advantage, and exploit Black's structural weaknesses (like the h-pawn). A central counter-punch or queenside expansion are common long-term strategies."
+        "Black: If White takes on h5, recapture with the g-pawn, open the centre with ...dxe5, and use the two bishops and the half-open g-file against White's kingside.",
+        "White: Keep the centre together with f4, or develop with Nf3. If White does take on h5 and win the pawn there, it's important to recapture on e5 before developing anything else."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:43:39.477Z"
@@ -114513,7 +114513,7 @@
     "name": "Sicilian: Boleslavsky, 7.Nb3 Be7 8.O-O O-O 9.Be3 Be6",
     "scid": "B59l",
     "analysis_json": {
-      "description": "The Boleslavsky Variation of the Sicilian is a strategically rich and complex system, characterized by Black's solid pawn structure and control over the d5 square. Unlike more aggressive Sicilians, this line leads to a maneuvering game where both sides carefully prepare their pawn breaks—White often with f2-f4 and Black with ...b5. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding the long-term implications of pawn structures.",
+      "description": "Black's ...e5 chased a knight from the centre and gained space, but it left a hole on d5 that no black pawn can cover. The Boleslavsky is built on the idea that this doesn't matter much, as long as Black's pieces keep watch over the square. The bishop on e6 and the knight on f6 are doing exactly that. If Black gets to push the d-pawn to d5, all the problems disappear. White tries to stop that push and put a knight there instead.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -114555,8 +114555,8 @@
       "common_plans": [
         "White: Prepare and execute the f2-f4 pawn break to challenge Black's central grip and potentially launch a kingside attack.",
         "Black: Initiate queenside counterplay with ...a6 followed by ...b5-b4 to create weaknesses in White's camp and gain space.",
-        "White: Systematically improve piece placement, control the d5-square, and apply pressure on Black's backward d6-pawn.",
-        "Black: Solidify the position, exchange pieces to ease White's pressure, and aim for an endgame where the queenside pawn majority can become decisive."
+        "White: Play Bf3 and Nd5 to take over the d5-square, and put pressure on the backward d6-pawn.",
+        "Black: Aim for the freeing ...d5 break, and use ...Na5 to bring a knight towards c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:54:01.801Z"
@@ -138525,7 +138525,7 @@
     "name": "Sicilian: Sozin-Najdorf, 7.Bb3 b5 8.O-O Be7 9.f4",
     "scid": "B87",
     "analysis_json": {
-      "description": "This variation of the Sicilian Defense, the Sozin-Najdorf, leads to exceptionally sharp and double-edged positions. White's setup with Bc4 and f4 signals a direct and aggressive kingside attack, while Black's characteristic ...a6 and ...b5 creates immediate counterplay on the queenside. The resulting game is a tense race, suiting tactical players who thrive in complex, dynamic situations and are adept at both launching attacks and defending against them.",
+      "description": "Everything in White's set-up points at e6. The bishop on b3 looks at it down the diagonal, and the f-pawn is ready to attack it from f5. If that pawn gives way, Black's king can be in trouble even after castling. Black has been just as direct on the other side, gaining space with the b-pawn and preparing to push it at the knight on c3. The pawn on e4 depends on that knight, so both sides have threats from very early on.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -138567,7 +138567,7 @@
       ],
       "common_plans": [
         "White: Push f5 to open lines against the Black king, often followed by Qf3-g3/h3. A key plan involves sacrificing a piece on e6 to shatter Black's pawn structure. Control the d5 square to stifle Black's counterplay.",
-        "Black: Launch a queenside minority attack with ...b4 and ...a5-a4 to create weaknesses. Prepare the ...d5 pawn break to challenge White's center. Reposition pieces to defend the kingside while generating threats on the opposite flank."
+        "Black: Push ...b4 to drive the c3-knight away from the defence of e4, put a bishop on b7, and bring a knight to c5 to challenge the b3-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:54:28.947Z"

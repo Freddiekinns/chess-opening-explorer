@@ -20145,7 +20145,7 @@
       "ct": "French Defense, MacCutcheon Variation"
     },
     "analysis_json": {
-      "description": "The Exchange Variation of the MacCutcheon is a sharp and dynamic line where White immediately challenges Black's aggressive intentions. By opening the center with 5.exd5, White aims to exploit Black's early queen development after ...Qxd5, leading to a tactical battle for the initiative. This opening is perfect for players who enjoy open, unbalanced positions and are comfortable navigating complex, tactical skirmishes from the outset.",
+      "description": "White trades in the centre straight away and avoids the sharp main lines of the MacCutcheon. If Black recaptures with the queen, it attacks the bishop on g5, so White usually takes the knight on f6. Black then has the two bishops, but also damaged pawns on the kingside. The game is open, and both sides develop quickly. Black will often castle queenside, away from the broken pawns, and use the half-open g-file against White's king if it goes short.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -20186,10 +20186,10 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Develop quickly (Nf3, Be2, 0-0), challenge Black's active queen, and use the open e-file and d4-square to build an attack.",
-        "Black: Recapture with ...Qxd5, challenge the center with ...c5, and use active piece play to create counter-threats, often castling queenside to intensify the fight.",
-        "White: Control the center and prepare a kingside expansion with moves like f4 to challenge Black's setup.",
-        "Black: Complete development rapidly, aiming to prove that the activity of the Black pieces compensates for any structural concessions."
+        "White: Meet ...Qxd5 with Bxf6, which damages Black's kingside pawns, then develop with Nge2 so that the c3-knight stays protected.",
+        "Black: Recapture with ...Qxd5 to attack the g5-bishop, and after the trade on f6 use the half-open g-file.",
+        "White: Ask the b4-bishop to decide with a3, and develop with Qd2 ready to castle on either side.",
+        "Black: Develop with ...Nc6 and ...Bd7, castle queenside, and put pressure on the d4-pawn down the d-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:44:50.151Z"
@@ -55033,7 +55033,7 @@
       "icsbot": "Leonardo (Stamma) Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Stamma Gambit is a rare and provocative sideline of the King's Gambit Accepted, characterized by the move 3. h4. White's idea is to prevent the standard ...Qh4+ check, but this comes at the cost of development and creates a long-term weakness on the kingside. This opening leads to unbalanced and often strange positions, suiting players who enjoy surprising their opponents and navigating unconventional, double-edged struggles, even from a theoretically dubious starting point.",
+      "description": "White spends the third move on the h-pawn to stop Black's queen from giving check on h4. It does that job, but at a price. White has developed nothing, the squares on the g-file are weaker, and Black has an extra pawn. Black can reply with ...d5 and open the centre before White is ready. The Stamma Gambit is very rare for good reason, though an opponent who has never seen it may waste time trying to punish it.",
       "style_tags": [
         "Gambit",
         "Offbeat",
@@ -55071,8 +55071,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "For White, the plan is to justify the h-pawn push by launching a kingside attack, often with g3, Nf3, and trying to control the center with d4.",
-        "For Black, the goal is to exploit White's slow development and the weakness of the h4-pawn. A quick ...d5 strike in the center is common, followed by rapid piece development to punish White's unorthodox play."
+        "White: Develop with Nf3 and d4, then win back the f4-pawn with the c1-bishop.",
+        "Black: Attack the h4-pawn with ...Be7, strike in the centre with ...d5, and develop quickly while White is still behind."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:34:01.980Z"
@@ -117543,7 +117543,7 @@
     "name": "Spanish: Open Berlin, 5.Qe2",
     "scid": "C67b",
     "analysis_json": {
-      "description": "The 5.Qe2 variation of the Open Berlin is a subtle and strategic approach, sidestepping the most complex theoretical battles of the main lines. White develops the queen to a useful square, preparing to challenge Black's central knight and often aiming for a slightly better endgame after an early queen trade. This opening is perfect for technical, strategic players who enjoy squeezing small advantages from seemingly equal positions and have excellent endgame technique.",
+      "description": "White attacks the knight on e4 with the queen instead of playing the usual d4. Black's knight goes back to d6, where it attacks the bishop on b5, and White normally trades that bishop on c6 before taking back the pawn on e5. The queens often come off early. White then has the healthier pawns, and Black has the two bishops. It's a quiet way to meet the Berlin, and Black has a comfortable game with accurate play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -117584,10 +117584,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "For White: Trade queens to enter a favorable endgame, utilize the bishop pair and queenside pawn majority, and restrict Black's pieces.",
-        "For Black: Neutralize White's bishop pair, use the solid pawn structure to create a fortress, and activate the king in the endgame.",
-        "For White: Maintain pressure with the Re1 pin against a potential ...d5 push, controlling the center.",
-        "For Black: Challenge White's control by preparing a ...c5 pawn break to free the position and create counterplay."
+        "White: Meet ...Nd6 with Bxc6, then win back the e5-pawn with check from the queen.",
+        "Black: Retreat with ...Nd6 to attack the b5-bishop, and after the trade on c6 rely on the two bishops.",
+        "White: After the queens come off, develop with d3, Nc3 and Re1, keeping d3 first so that a black bishop on f5 can't attack c2. Black's doubled c-pawns make it hard for Black to create a passed pawn.",
+        "Black: Answer the queen's check on the e-file with ...Qe7 to offer a queen trade, then develop the c8-bishop and castle queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:12:50.915Z"

@@ -59632,7 +59632,7 @@
     "name": "English: Symmetrical, Hedgehog, 8.Qxd4 d6",
     "scid": "A30u",
     "analysis_json": {
-      "description": "This is a classic Hedgehog setup, a highly strategic and resilient system for Black. Black creates a compact, flexible pawn structure, ceding a space advantage to White in exchange for a position free of weaknesses and full of latent energy. The game revolves around White's attempts to use their extra space to build an attack, while Black patiently waits for the right moment to 'uncoil' with liberating pawn breaks like ...b5 or ...d5. This opening is perfect for patient, strategic players who are comfortable defending and excel at counter-attack.",
+      "description": "The Hedgehog takes its name from the row of small pawns that Black keeps on the third rank, short of space but prickly to approach. White's queen stands in the centre and has more room, and the pawn on d6 needs watching from the start, because a rook on d1 will attack it. Black finishes development, keeps everything protected and waits. When White takes a wrong step, ...b5 or ...d5 can turn the game around. Objectively White is only a touch better.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -59674,8 +59674,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White's Plan: Utilize the space advantage to restrict Black. Often involves playing b4 to prevent ...b5, placing a rook on d1 to pressure the d6-pawn, and preparing a slow buildup on the kingside or in the center.",
-        "Black's Plan: Complete development with moves like ...a6 and ...Nbd7, maintain solidity, and patiently prepare for the key pawn breaks ...b5 or ...d5. The goal is to challenge White's control and activate Black's pieces at the opportune moment."
+        "White: Put a rook on d1 to attack the d6-pawn, and play Bg5 to trade off the f6-knight that protects the centre.",
+        "Black: Complete development with moves like ...a6 and ...Nbd7, maintain solidity, and patiently prepare for the key pawn breaks ...b5 or ...d5. The goal is to challenge White's control and activate Black's pieces at the opportune moment."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:40:10.054Z"
@@ -107957,7 +107957,7 @@
     "name": "Old Indian: 3.Nf3 Bg4 4.Qb3",
     "scid": "A53",
     "analysis_json": {
-      "description": "This variation of the Old Indian Defense is a sharp and provocative line where both sides show their intentions early. Black's 3...Bg4 immediately challenges White's central control by pinning the f3-knight, while White's 4.Qb3 directly attacks the b7-pawn, forcing an immediate crisis. The resulting positions are often tactical and dynamic, suiting players who enjoy concrete calculation and are willing to engage in a complex battle from the very first moves.",
+      "description": "Black develops the bishop to g4 straight away, and White reacts by moving the queen to b3. That attacks the pawn on b7, which the bishop left unprotected when it came out. Black can guard the pawn, or let White take it and hope to gain time against the queen. If Black takes the knight on f3, White gets the bishop pair, and recapturing with the g-pawn also gives a half-open g-file at the cost of doubled pawns. White is slightly better, with more space and easier development.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -107998,8 +107998,8 @@
         "Queen activity and harassment"
       ],
       "common_plans": [
-        "White: Pressure the b7-pawn, control the center with the d4/c4 pawn duo, and use the active queen to create threats. If Black plays ...Bxf3, White will use the open g-file for a kingside attack.",
-        "Black: Resolve the threat to b7 (often with ...Qc8 or ...b6) and challenge White's center with moves like ...c5 or ...e5. In lines with ...Bxf3, Black aims to use the bishop pair and quick development to compensate for White's structural pluses."
+        "White: Develop with Nc3 and take on b7 if Black leaves the pawn unprotected. If Black guards it with ...Qc8, build the centre with e4.",
+        "Black: Guard b7 with ...Qc8, or play ...Nbd7 and ...e5 to claim the centre while White's queen is on the side."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:56:44.338Z"
@@ -133796,7 +133796,7 @@
     "name": "Benoni: Classical, Main Line, 10.Nd2 Nbd7",
     "scid": "A77",
     "analysis_json": {
-      "description": "The Classical Benoni is a sharp and ambitious defense where Black deliberately creates an imbalanced pawn structure, ceding a space advantage to White in exchange for dynamic counterplay. This main line with 10...Nbd7 is a critical juncture, where Black prepares to challenge White's central control and launch queenside operations, typically with ...b5. The resulting middlegames are complex and double-edged, suiting aggressive players who are comfortable with risk and excel in tactical calculation and long-term strategic planning.",
+      "description": "This is a main line of the Classical Benoni. White has more space and an extra pawn in the centre, while Black has more pawns on the queenside, a half-open e-file and a powerful bishop on g7. White's knight has gone to d2 to protect e4 and is ready to come to c4, where it hits d6. Black's knight on d7 can jump to e5 to stop that. White has the easier game, but Black's pieces can become very active if White is careless.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -133841,7 +133841,7 @@
       ],
       "common_plans": [
         "White: Prepare the f2-f4 pawn break to open the f-file for a kingside attack, often preceded by h3. Restrain Black's queenside with a2-a4. Target the weak d6-pawn.",
-        "Black: Prepare the ...a6 and ...b5 pawn break to create a queenside pawn majority and counterplay. Reroute the knight from d7 to b6 or f8. Exert pressure on White's e4 and d5 pawns."
+        "Black: Play ...Ne5 to cover c4, and use ...g5 to stop White's f-pawn before it can chase the knight. On the queenside, prepare ...b5 with ...a6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:11:49.054Z"

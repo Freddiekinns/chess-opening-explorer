@@ -54381,7 +54381,7 @@
       "icsbot": "Dodo Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Dodo Variation is a rare and provocative sideline in the King's Gambit Accepted, characterized by the immediate and unusual queen sortie to g4. White aims to quickly recapture the f4 pawn and create immediate threats against g7, but at the cost of exposing the queen to early attack. This opening leads to sharp, unorthodox positions and is best suited for creative, surprise-oriented players who thrive in tactical chaos and are willing to take significant risks from the outset.",
+      "description": "White brings the queen out on move three to win the pawn on f4 back. It breaks the usual advice about early queen moves, and for good reason: Black can develop while attacking the queen. The knight goes to f6, and the d-pawn's advance uncovers the bishop on c8, which also looks at g4. White gets the pawn back but loses time. The Dodo has some surprise value, but Black should be at least comfortable with natural moves.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -54423,8 +54423,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Recapture on f4, exert pressure on g7, and attempt a swift kingside attack before Black can consolidate and exploit the exposed white queen.",
-        "Black: Develop pieces with tempo by attacking the white queen (e.g., ...Nf6), control the center with ...d5, and launch a counterattack against White's weakened king position."
+        "White: Recapture with Qxf4, then develop with Nc3 and Nf3 before Black can use the extra time.",
+        "Black: Gain time with ...Nf6, which attacks both the queen and the e4-pawn.",
+        "Black: Strike with ...d5 to open the c8-bishop's diagonal onto the g4-queen.",
+        "White: Keep the queen out of danger and castle quickly, so that the half-open f-file becomes useful for the rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:30:18.848Z"
@@ -69659,7 +69661,7 @@
     "name": "Philidor: Improved Hanham, 6.Ng5",
     "scid": "C41s",
     "analysis_json": {
-      "description": "The 6.Ng5 variation against the Improved Hanham is a direct and aggressive attempt by White to immediately challenge Black's solid setup. By targeting the f7-square, White forces a sharp, tactical battle from the very beginning, prioritizing attack over quiet development. This opening is perfect for players who enjoy seizing the initiative and creating immediate, concrete problems for their opponent, demanding precise defensive play from Black.",
+      "description": "White jumps out with the knight and joins the bishop in attacking f7, much as in the Italian Game. Black has a solid but slightly passive set-up, and the knight on d7 is in the way of the other pieces. There's really one good answer: castle. White can then give up the bishop on f7 to win the rook in the corner, but the knight that takes it is hard to get back out. Black tends to come out of it well. Quieter moves for White leave the knight on g5 looking a little out of place.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -69701,10 +69703,10 @@
         "Defensive Precision"
       ],
       "common_plans": [
-        "White: Sacrifice on f7 (Nxf7) to expose the black king, followed by bringing more pieces like the queen to the attack.",
-        "White: Maintain central tension and use the active pieces (Bc4, Ng5) to restrict Black's development.",
-        "Black: Castle immediately (6...O-O) to remove the f7-weakness and challenge the Ng5 knight.",
-        "Black: Neutralize White's initiative and then counter-attack in the center, often with a ...c5 pawn break to undermine White's d4-pawn."
+        "Black: Castle at once, since the f7-pawn is attacked twice and only the king defends it.",
+        "White: The sharp try after castling is Bxf7+ followed by Ne6, chasing the queen and heading for c7 and the a8-rook.",
+        "Black: If a white knight takes the rook on a8, trap it there and use the lead in minor pieces.",
+        "White: The calmer option is to castle and drop the knight back to f3 when ...h6 attacks it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:17:00.591Z"
@@ -88521,7 +88523,7 @@
     "name": "Four Knights: Rubinstein, 5.Ba4 c6",
     "scid": "C48o",
     "analysis_json": {
-      "description": "This is a solid and strategic response within the Rubinstein Variation of the Four Knights. Black's move 5...c6 prepares to challenge White's central influence with a timely ...d5 pawn break, aiming for a robust and flexible pawn structure. The resulting positions are typically complex and maneuvering, suiting players who enjoy a deep strategic battle where long-term planning and piece coordination take precedence over immediate tactical skirmishes.",
+      "description": "Black's knight has jumped to d4, and the c-pawn has moved up to c6 to prepare ...b5. With the knight gone from c6, the pawn on e5 has no defender, so Black is offering it. If White takes, Black gains time by attacking the knight with the d-pawn, then pins it when it goes back to f3. The knight on d4 becomes a real nuisance. White can also ignore the pawn and just develop. The bishop on a4 can be chased as well, now that Black's b-pawn has support.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -88560,9 +88562,10 @@
         "Prophylactic play"
       ],
       "common_plans": [
-        "Black aims to execute the ...d5 pawn break, often followed by developing the light-squared bishop and gaining queenside space with ...b5.",
-        "White seeks to control the d5-square, often with d2-d3, and develop harmoniously while looking to exploit any weaknesses in Black's camp.",
-        "Both sides maneuver their minor pieces to fight for key central squares and the initiative."
+        "White: Take the pawn with Nxe5 and return with Nf3 when it's attacked, aiming to castle and keep the extra pawn.",
+        "Black: After losing the e5-pawn, gain time with ...d6 and ...Bg4, pinning a knight on f3.",
+        "White: Alternatively, castle and trade knights on d4 to remove Black's most active piece.",
+        "Black: Push ...b5 to drive the a4-bishop back, then support the centre with ...d6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T18:52:59.009Z"

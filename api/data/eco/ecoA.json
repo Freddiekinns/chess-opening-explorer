@@ -109889,7 +109889,7 @@
     "name": "Old Indian: 5.g3 Be7",
     "scid": "A54",
     "analysis_json": {
-      "description": "The Old Indian with 5.g3 is a highly strategic and solid defense, leading to a closed game where deep maneuvering is paramount. Black establishes a resilient pawn structure and challenges the center, while White's fianchetto setup aims for long-term pressure and control. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding subtle positional nuances rather than engaging in early tactical brawls.",
+      "description": "The Old Indian is a close relative of the King's Indian, with Black's bishop on e7 instead of g7. It makes for a compact position that's hard to attack, though the bishop has less scope. White has put a bishop on g2 and is ready to castle, with more space and easy play in the centre. Black keeps the pawn on e5 as an anchor. Nothing much happens in the first few moves, and patience pays off for both players.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -109928,9 +109928,10 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White's Plan: Complete development with O-O and Re1, before launching a queenside expansion with b4 to control space and leverage the g2-bishop.",
-        "Black's Plan: Solidify the position with ...c6 and prepare the ...b5 pawn break to gain queenside space and challenge White's control.",
-        "Black's Alternative Plan: Maneuver pieces to optimal squares and potentially prepare a central break with ...f5 to challenge White's d4-pawn."
+        "White: Castle, then play e4 and h3 to build a broad centre and keep Black's pieces out of g4.",
+        "Black: Support the centre with ...c6 and ...Re8, then bring the bishop back to f8.",
+        "White: Expand on the queenside with b4 and Rb1.",
+        "Black: Prepare ...b5 with ...a6, or trade on d4 and use c5 for a knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:06:48.627Z"
@@ -151017,7 +151018,7 @@
     "name": "Dutch: Stonewall, Botvinnik, 8.Ba3 Bxa3",
     "scid": "A94",
     "analysis_json": {
-      "description": "The Botvinnik System against the Stonewall Dutch is a highly strategic and positional battle. White's key idea with 8.Ba3 is to trade off Black's 'good' dark-squared bishop, aiming to exploit the resulting weaknesses on the dark squares, particularly the e5 outpost. This opening leads to a tense, slow-burning game where understanding pawn structures and long-term plans is more critical than immediate tactics, making it ideal for patient, strategic players who enjoy maneuvering and accumulating small advantages.",
+      "description": "White has offered a trade of dark-squared bishops, and Black has accepted. In a Stonewall Black's pawns sit on light squares, so the missing bishop would have been useful for guarding the dark ones. The e5-square in particular becomes a natural home for a white knight. There's a small price: White has to recapture on a3 with the other knight, which then stands far from the centre and needs a few moves to return. Black still has a firm grip on e4 and chances on the kingside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -151059,8 +151060,10 @@
         "The 'Bad' Bishop Problem"
       ],
       "common_plans": [
-        "White: Establish a knight on the e5 outpost, prepare the e2-e4 pawn break, and use the open a-file for pressure after Nxa3.",
-        "Black: Solidify control over the e4 square (e.g., with ...Qe8 and ...Ne4), prepare a potential kingside attack, and find a way to activate the 'bad' light-squared bishop."
+        "White: Recapture with Nxa3, then bring that knight back towards the centre by way of c2 and e1 to d3.",
+        "Black: Play ...Qe7 to hit the a3-knight, and develop with ...b6 and ...Bb7.",
+        "White: Settle a knight on e5, where no black pawn can chase it away.",
+        "Black: Place a knight on e4, or bring the c8-bishop round by ...Bd7-e8 to h5 instead of putting it on b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:07:43.564Z"
@@ -151978,7 +151981,7 @@
       "ct": "Dutch Defense, Classical Variation"
     },
     "analysis_json": {
-      "description": "The Buenos Aires Variation is a sophisticated and strategic response within the Classical Dutch, characterized by the move 7...a5. This prophylactic move aims to restrain White's queenside expansion (b2-b4) and prepares Black's own counterplay, often involving ...b6 and ...Ba6. The resulting positions are complex and double-edged, requiring a deep understanding of pawn structures and long-term planning, making it ideal for patient, strategic players who enjoy a rich, maneuvering game.",
+      "description": "The a-pawn's two-step gives this line of the Classical Dutch its character. It stops White from pushing the b-pawn easily, and it gives Black a firm hold on the b4-square. In exchange, the b5-square can no longer be guarded by the a-pawn. The main battle is still in the centre, where both players want to move their e-pawns. White's push would open the game for the bishop on g2. Black's would free the bishop on c8 and give the pieces more room.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -152019,8 +152022,10 @@
         "Dark-square strategy"
       ],
       "common_plans": [
-        "Black: Control the e4 square, often preparing an ...e5 pawn break. Use the a-pawn to restrain White's queenside and create counterplay with ...b6 and ...Ba6, targeting the c4 pawn. Prepare a slow kingside buildup, often involving ...Qe8.",
-        "White: Challenge Black's control of the center with a timely e2-e4 push. Exploit the potential weakness of the d6-pawn and the dark squares around Black's king. Use the powerful g2-bishop to pressure Black's position and seek an advantage on the queenside if Black neglects it."
+        "White: Prepare e4 with Re1 or Qc2 to open the centre.",
+        "Black: Fight for the e4-square with ...Ne4, or prepare ...e5 with ...Nc6.",
+        "White: Develop with b3 and Bb2 to make ...e5 harder, and keep Nb5 in mind.",
+        "Black: Bring the queen to h5 with ...Qe8-h5 to build up on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:13:34.721Z"
@@ -152097,7 +152102,7 @@
     "name": "Dutch: Classical, 7.b3",
     "scid": "A96",
     "analysis_json": {
-      "description": "The Classical Dutch with 7.b3 is a highly strategic and positional system for White. Instead of directly challenging Black's setup, White opts for a double-fianchetto, aiming to control the long diagonals and slowly squeeze Black's position. The game becomes a complex maneuvering battle, ideal for patient players who enjoy long-term planning and subtle positional nuances over sharp, tactical exchanges.",
+      "description": "White prepares to put bishops on both long diagonals and watch the centre from a distance. Black has the usual Classical Dutch set-up, with pawns on e6 and d6 and hopes of pushing the e-pawn. White's bishop on b2 will make that push harder, because it looks straight at the e5-square. If the centre stays quiet, Black often swings the queen over to the kingside and tries for an attack there. White wants to open the centre first.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -152138,10 +152143,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete the double fianchetto with Bb2, control the critical e5 square, and slowly build pressure on Black's structure, often preparing a central e2-e4 break.",
-        "Black: Prepare a kingside attack, typically starting with ...Qe8 (preparing ...e5 and freeing the f8 square) followed by ...g5-g4 and a piece swarm towards the white king.",
-        "White: Use the long-diagonal bishops to restrict Black's pieces and neutralize their plans, particularly the kingside attack, before it gets dangerous.",
-        "Black: Challenge White's queenside space with ...a5-a4 to undermine the b3 pawn and create counterplay, or prepare the central ...e6-e5 pawn break to fight for the initiative."
+        "White: Play Bb2 to add control of e5, then develop with Nc3 and prepare e4 with Re1.",
+        "Black: Swing the queen across with ...Qe8 and ...Qh5 to build threats against White's king.",
+        "Black: Undermine the b3-pawn with ...a5-a4.",
+        "White: Meet a later ...e5 by trading pawns there, which opens the long diagonal for the b2-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:14:13.928Z"

@@ -142248,7 +142248,7 @@
     "name": "Sicilian: Najdorf, 6.g3 g6",
     "scid": "B91c",
     "analysis_json": {
-      "description": "The 6.g3 variation against the Najdorf is a positional and strategic approach, sidestepping the razor-sharp tactical battles of the main lines. White fianchettoes the light-squared bishop to g2, aiming for long-term pressure on the long diagonal and solid central control. This opening leads to a complex, maneuvering game, ideal for strategic players who enjoy accumulating small advantages and understanding deep positional concepts rather than engaging in immediate, all-out attacks.",
+      "description": "Here a Najdorf turns into something closer to a Dragon, with both kingside bishops heading for the long diagonals. White's 6.g3 is one of the calmer answers to the Najdorf, and Black replies in kind. White will usually castle short, so there's no race between attacks on opposite wings. The fight is about the d5-square, which White would like to use for a knight, and about Black's space on the queenside. Black's early pawn move on that side is already a useful step.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -142290,8 +142290,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to complete the kingside fianchetto (Bg2), control the center, and often prepares a slow queenside expansion with a3 and b4 or a central push with f2-f4.",
-        "Black typically fianchettoes the dark-squared bishop (...Bg7), controls key central squares, and seeks counterplay through a queenside pawn storm (...b5) or a central pawn break like ...e5."
+        "White: Develop with Bg2 and O-O, then place a knight on d5 to put pressure on the e7-pawn.",
+        "Black: Play ...Bg7 and ...O-O, then expand with ...b5 and ...Bb7 against the e4-pawn.",
+        "White: Hold up Black's queenside play with a4.",
+        "Black: Develop the knight to c6 or d7 and put a rook on c8, on the half-open c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:12:14.406Z"
@@ -158174,7 +158176,7 @@
     "name": "Matovinsky Gambit Accepted",
     "scid": "B00g",
     "analysis_json": {
-      "description": "The Matovinsky Gambit Accepted is a hyper-aggressive and speculative line where Black sacrifices king safety for material by capturing the g2 pawn. This creates an incredibly sharp, double-edged battle where White gets a massive attack in exchange for the h1 rook. This opening is perfect for fearless, tactical players who thrive in chaotic positions and are adept at both attack and defense under extreme pressure.",
+      "description": "Black has let White build a centre just to grab the pawn on g2, and the rook on h1 is next. The catch is that Black's king has no cover. White can check with the queen on h5 straight away. Black's only reply is to block with the g-pawn, and after White takes that pawn Black has to be very careful. One natural developing move by the knight even allows checkmate, with White giving up the queen to do it. Black can avoid the quick mate and may win the rook on h1, but even with the best defence White's attack should win.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -158218,10 +158220,10 @@
         "The Initiative"
       ],
       "common_plans": [
-        "White: Launch a decisive attack with 5. Qh5+ g6 6. fxg6, aiming to open lines to the Black king and deliver a quick checkmate.",
-        "White: Rapidly develop all pieces towards the kingside to overwhelm Black's underdeveloped position.",
-        "Black: Survive the initial onslaught, consolidate the position, and try to use the extra material (the exchange) in the long run.",
-        "Black: Create counter-threats and complications to distract White from the primary attack on the king."
+        "White: Check with 5.Qh5+, and when Black blocks with ...g6, take that pawn to open lines straight to Black's king.",
+        "Black: After White's pawn takes on g6, avoid ...Nf6, which allows a discovered check on h7 and then mate by the d3-bishop on g6.",
+        "Black: Play ...Bg7 instead to give the king the f8-square, and take the h1-rook only when it's safe.",
+        "White: Bring the remaining pieces out with gain of time, since the h1-rook is likely to be lost."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:34:36.590Z"

@@ -67053,7 +67053,7 @@
       "chronos": "Philidor: Hanham, Kmoch variation"
     },
     "analysis_json": {
-      "description": "The Kmoch Variation is a sharp and aggressive attempt by White to directly challenge Black's solid Hanham setup. By playing 5.Ng5, White immediately targets the vulnerable f7-square, forcing a tactical battle where precise defense is paramount for Black. This opening is ideal for aggressive players who enjoy seizing the initiative and posing immediate problems, while Black must be a resourceful defender ready to weather an early storm.",
+      "description": "White jumps to g5 at once to attack the weak point on f7, which only Black's king is guarding. Black's usual answer is to bring the knight to h6. It looks odd on the edge of the board, but it holds f7, and White's knight on g5 will soon have to move again. White keeps more space and quicker development. Black's Hanham set-up is cramped but sturdy, and it's hard to break if the first few moves are accurate.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -67094,8 +67094,8 @@
         "King in the Center"
       ],
       "common_plans": [
-        "White: Create threats against f7, often involving a sacrifice (Nxf7 or Bxf7+), castle quickly, and use the open center to fuel the attack.",
-        "Black: Defend f7 with the crucial 5...Nh6, complete development with ...Be7 and ...O-O, and seek counterplay by challenging White's center, often after ...exd4."
+        "White: Keep the pressure on f7, castle quickly, and play f4 to open the f-file. A pawn on a4 holds back Black's ...b5.",
+        "Black: Defend f7 with the crucial 5...Nh6, complete development with ...Be7 and ...O-O, and seek counterplay by challenging White's centre, often after ...exd4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:04:34.632Z"
@@ -73360,7 +73360,7 @@
     "name": "Russian Game: Milner-Barry Variation",
     "scid": "C42n",
     "analysis_json": {
-      "description": "The Milner-Barry Variation is a highly strategic and solid line within the Russian Game, often leading to quiet, maneuvering middlegames and endgames. White's primary plan is to exchange the light-squared bishop for the f6-knight, creating a long-term structural weakness in Black's pawn formation. This opening is ideal for patient, positional players who excel at accumulating small advantages and converting them in the endgame, rather than those seeking immediate tactical complications.",
+      "description": "The Milner-Barry Variation is one of the quietest corners of the Petroff. The queens face each other on the open e-file and will often be traded within a few moves. Black's knight on d7 supports the one on f6, so if White captures there Black can recapture with a knight and keep the pawns intact. White has slightly easier development. With so much symmetry, the position is close to equal, and small details decide the endgame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -73400,10 +73400,10 @@
         "Transition to the endgame"
       ],
       "common_plans": [
-        "White: Exchange on f6 (Bxf6) to inflict doubled pawns, then slowly build pressure against Black's structure, often aiming for a favorable endgame.",
-        "Black: Neutralize White's pressure, complete development, and demonstrate that the potential pawn structure weaknesses are not significant, aiming for simplification and equality.",
-        "White: Castle queenside in some lines to maintain tension and create attacking possibilities against the Black king.",
-        "Black: Challenge White's central space with moves like ...c5 and seek counterplay by activating pieces."
+        "White: Develop with Nc3 and castle queenside, so that a rook reaches the centre quickly and the small lead in development counts.",
+        "Black: Trade with ...Qxe2+, then ask the bishop to decide with ...h6 and develop with ...g6 and ...Bg7.",
+        "White: After the queens come off, contest the open e-file with the king's rook and use the lead in development before Black has castled.",
+        "Black: Castle and challenge for the open e-file with a rook, where further trades lead towards a level endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:35:36.717Z"
@@ -137627,7 +137627,7 @@
       "icsbot": "Trajkovic Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Trajkovic Counterattack is a sharp and ambitious response to the Closed Ruy Lopez. By developing the bishop to b7, Black immediately challenges White's central e4-pawn, steering the game into more dynamic and tactical waters compared to the traditional main lines. This opening is well-suited for players who enjoy seizing the initiative and creating counter-attacking chances, often at the cost of a slightly less solid pawn structure.",
+      "description": "Black develops the bishop to b7 before castling, keeping open a sharp idea. If White plays the routine 8.c3, Black can sacrifice a pawn with ...d5, much as in the Marshall Attack, and the bishop on b7 comes to life on the long diagonal. White can sidestep that by opening the centre first. The line is less common than the main Closed Ruy Lopez, and it can catch White out of preparation.",
       "style_tags": [
         "Dynamic",
         "Counter-attacking",
@@ -137670,8 +137670,8 @@
         "The role of the active Bb7"
       ],
       "common_plans": [
-        "White: Secure the center with c3 and d4, challenge Black's queenside with a4, neutralize the active Bb7, and develop a kingside attack.",
-        "Black: Maintain pressure on e4, use the queenside pawn majority for an attack or to create a passed pawn, complete development with ...O-O and ...d5 or ...d6, and seek counterplay against White's center."
+        "White: Strike with d4 at once, while Black's king is still in the centre, or play the quieter d3 and use a4 to put pressure on the b5-pawn.",
+        "Black: Meet 8.c3 with 8...d5, giving up the e5-pawn for quick development and open lines. If White prevents that, castle and play ...d6 for a normal Closed Ruy Lopez set-up."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:59:32.049Z"
@@ -154045,7 +154045,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Traxler Counterattack with 5. Bxf7+ is one of the sharpest and most dangerous variations in chess, leading to a tactical firestorm. Black deliberately sacrifices a pawn and exposes their own king to launch a ferocious counterattack against White's monarch, utilizing the open f-file and active pieces. This opening is tailor-made for fearless, calculating players who revel in chaotic positions and believe that the best defense is a relentless offense.",
+      "description": "The Traxler is one of the wildest replies to 4.Ng5. Black ignored the attack on f7, and White has taken the pawn there with the bishop, the safer capture. Black's king has lost the right to castle, but the rook has come to the half-open f-file and the bishop on c5 is aimed at f2. White is a pawn up and objectively better. Even so, Black's pieces come out quickly, and one careless move by White can be costly.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -154089,8 +154089,8 @@
         "Exploiting Exposed King"
       ],
       "common_plans": [
-        "Black's Plan: Use the open f-file with the rook to pressure f2, coordinate the c5-bishop and knights for a direct assault on the white king, and be prepared for further sacrifices to maintain the initiative.",
-        "White's Plan: Consolidate the position, neutralize Black's immediate threats (often with moves like d4 and c3), complete development, and try to weather the storm to exploit the permanently weakened black king in the long run."
+        "Black: Bring the queen to e8 and then to g6 or h5, play ...d6 and ...Bg4 to develop with threats, and use the f8-rook and the c5-bishop against f2.",
+        "White: Castle or play d3 to finish development, bring the g5-knight back to f3 when ...h6 attacks it, and keep the extra pawn. Black's king on e7 becomes a target once White's pieces are out."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:05:17.286Z"

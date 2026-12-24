@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1b1kb1r/pppnqppp/3p1n2/6B1/8/3P1N2/PPP1QPPP/RN2KB1R w KQkq - 3 8",
+      "name": "Russian Game: Milner-Barry Variation",
+      "eco": "C42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The g5-bishop was called light-squared, and Bxf6 doesn't double the pawns because the d7-knight recaptures.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/3p1np1/4p3/2PPP3/2N3P1/PP2NPBP/R1BQK2R b KQ - 1 7",
+      "name": "King's Indian Defense: Pomar System",
+      "eco": "E72",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "...exd4 doesn't give a Benoni structure; Black's plan now names the pressure on e4 and the ...f5 plan. Spelling in plan 1.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1q1rk1/1bpp1ppp/1p2pn2/p7/1bPP4/5NP1/PP1BPPBP/RN1Q1RK1 w - - 2 8",
+      "name": "Queen's Indian: Capablanca, Yates, 7.O-O O-O",
+      "eco": "E16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; the note about trading a 'bad' bishop became the real choice over the d2 and b4 bishops.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1r2/ppppk1pp/2n2n2/2bBp1N1/4P3/8/PPPP1PPP/RNBQK2R w KQ - 3 7",
+      "name": "Two Knights Defence, Traxler Counterattack",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview now says White is objectively better; both plans named no concrete follow-up.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qk2r/1bppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 w kq - 2 8",
+      "name": "Ruy Lopez: Closed, Trajkovic Counterattack",
+      "eco": "C88",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black has no queenside pawn majority, and 7...Bb7 doesn't damage the structure; the ...d5 pawn sacrifice and White's 8.d4 were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/ppp2p1p/3p2p1/4p3/2P5/2N2N2/PP1PPPPP/R1BQKB1R w KQkq - 0 4",
+      "name": "English: King's, 2.Nc3 d6 3.Nf3 g6",
+      "eco": "A21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "...c5 would leave a hole on d5, and Black's own e5-pawn blocks the g7-bishop; plans 2 to 4 now fit the position.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r4rk1/pp1bppbp/2np1np1/q7/2BNP3/2N1BP2/PPPQ2PP/2KR3R w - - 7 11",
+      "name": "Sicilian: Dragon, Yugoslav, Old Main Line",
+      "eco": "B78",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview didn't mention 10...Qa5; ...Rc8 was ambiguous between two rooks and is now the f-rook's move.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pppnppbp/3p2p1/4P3/3P1P1P/2N2N2/PPP3P1/R1BQKB1R b KQ - 0 7",
+      "name": "Pirc Defense: Austrian Attack, Unzicker Attack, Bronstein Variation",
+      "eco": "B09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "h5-h6 would close the h-file rather than open it; plans 3 and 4 were vague and now give Bc4, Ng5 and the attack on e5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp1n1ppp/2pp4/4p1N1/2BPP3/8/PPP2PPP/RNBQK2R b KQkq - 1 5",
+      "name": "Philidor Defense: Hanham, Kmoch Variation",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The centre isn't open yet; White's plan now names f4 and a4. Overview made plainer.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2p1pn2/3p2B1/2PP4/1QN1PN2/PP3PPP/R3KB1R w KQ - 0 8",
+      "name": "QGD: Orthodox, Rauzer Variation",
+      "eco": "D60",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "b4 is blocked by White's own queen on b3, and cxd5 doesn't isolate the d-pawn; Black's ...dxc4 and ...b5 was missing.",
+      "severity": "substantive"
+    }
+  ]
+}

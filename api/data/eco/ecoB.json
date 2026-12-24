@@ -33335,7 +33335,7 @@
       "ct": "Pirc Defense, Austrian Attack"
     },
     "analysis_json": {
-      "description": "The Bronstein Variation is one of the sharpest and most uncompromising lines in the entire Pirc Defense. White's 7. h4 is a direct and brutal attempt to storm the Black kingside, aiming for a swift checkmate at the cost of their own development and king safety. This opening leads to incredibly complex, double-edged tactical battles, ideal for aggressive, calculating players who thrive in chaos and are not afraid to take significant risks for the initiative.",
+      "description": "White has pushed the knight away from f6, and now sends the h-pawn at Black's king with 7.h4. It's one of the most direct attacking tries against the Pirc. The h-pawn will open a file for the rook, and White hasn't spent time on castling. Black can't afford to wait and hits back in the centre with ...c5. If that breaks up White's pawns, White's own king is the one in danger, so both sides need to calculate well.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -33378,10 +33378,10 @@
         "Sacrifice for Initiative"
       ],
       "common_plans": [
-        "White's Plan: Execute a full-scale kingside attack with h5-h6, often sacrificing pawns or even pieces to open lines (especially the h-file) against the Black king.",
-        "Black's Plan: Immediately counter-attack in the center with the ...c5 pawn break to undermine White's pawn structure and create play against White's exposed king.",
-        "White's Plan: Develop pieces to support the attack (e.g., Qh5, Ng5) and prevent Black from consolidating or creating overwhelming counterplay.",
-        "Black's Plan: Defend the kingside tenaciously while using the active g7-bishop and other pieces to exploit the weaknesses in White's camp created by the aggressive pawn pushes."
+        "White: Push h5 and take on g6 to open the h-file for the rook, accepting pawn or piece sacrifices to get at the black king.",
+        "Black's Plan: Immediately counter-attack in the centre with the ...c5 pawn break to undermine White's pawn structure and create play against White's exposed king.",
+        "White: Bring more pieces to the attack with Bc4 and Ng5, both aimed at f7, before Black can open the centre fully.",
+        "Black: Follow ...c5 with ...cxd4 and captures on e5, which open the g7-bishop's diagonal and leave White's king exposed in the middle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:33:37.039Z"
@@ -130159,7 +130159,7 @@
       "chessGraph": "B79"
     },
     "analysis_json": {
-      "description": "The Yugoslav Attack against the Sicilian Dragon is one of the most thrilling and theoretically dense openings in chess, epitomizing the concept of a double-edged sword. It leads to a ferocious battle with opposite-side castling, where both players launch direct pawn storms against the enemy king in a race to deliver checkmate. This opening is perfect for fearless, tactical players who thrive on complex calculations, memorized theory, and high-stakes attacking chess.",
+      "description": "This is the older main line of the Yugoslav Attack, where White castles queenside and both players attack at full speed. With 10...Qa5 Black brings the queen towards White's king and makes room for the rooks to come to the c-file. White advances the h-pawn and tries to trade off the bishop on g7, Black's best defender. Later theory has tended to prefer other tenth moves for Black, but the attack here is just as fierce.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -130202,7 +130202,7 @@
       ],
       "common_plans": [
         "White: Launch a kingside pawn storm with h4-h5, exchange the Dragon bishop via Bh6, and sacrifice material to open lines to the black king.",
-        "Black: Counterattack on the queenside with ...Rc8 and ...b5-b4, execute the classic exchange sacrifice on c3, and utilize the power of the g7 bishop along the long diagonal."
+        "Black: Counterattack on the queenside with ...Rfc8 and ...Ne5, aim for the classic exchange sacrifice on c3, and use the g7-bishop along the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:11:56.517Z"

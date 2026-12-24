@@ -60274,5 +60274,65 @@
     "verdict": "fixed",
     "contentHash": "528505974c8999be",
     "notes": "Overview was brochure copy and called ...a6 a pawn break."
+  },
+  "rnbq1rk1/pp3pb1/3p1npp/2pP4/4P3/2N1BP2/PP1Q2PP/R3KBNR b KQ - 3 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6614e9a308c1ba88",
+    "notes": "Plan 1 attacked on the f-file, which White's own f3-pawn blocks; plan 3 moved the king to h7 to get off the h-file. Plan 4 was generic."
+  },
+  "rnbqk2r/ppp1p1bp/3p1np1/5p2/2PP4/2N3PN/PP2PPBP/R1BQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "47d495046e566583",
+    "notes": "Plan 3 had the g2-bishop pressing after d5, when White's own pawn blocks its diagonal; plan 4 was generic. Spelling or prefixes converted in the kept fields."
+  },
+  "r1bqkb1r/pppp1ppp/2n5/4p3/3PB3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "643064f90819a87d",
+    "notes": "Overview and plans missed that Black has left a piece to be taken and regains it with 5...d5; the claimed bishop pair and ...c5 break don't fit the position."
+  },
+  "r1b2rk1/2q1bppp/p2p1n2/np1Pp3/2p1P3/2P2N1P/PPB2PP1/RNBQR1K1 w - - 0 13": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a25d08843cd962ce",
+    "notes": "Overview was brochure copy; plan 1 sent the knight to h5, where Black's f6-knight takes it; plan 2 left the knight on b7 without its goal, c5."
+  },
+  "rnbq1rk1/pp3pbp/2pp1np1/3Pp3/2P1P3/2N1BP2/PP2N1PP/R2QKB1R b KQ - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4f1565bf9037ca98",
+    "notes": "Overview named this the Panno Variation, which is a different line (6...Nc6); plan 4 routed the f6-knight to d7 via e8. Plan 1 was generic."
+  },
+  "1rbq1rk1/pp2npbp/2npp1p1/2p5/4PP2/2NPBNP1/PPP3BP/R2Q1RK1 w - - 6 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d87fafbe7f3334fc",
+    "notes": "Overview was brochure copy; plan 4 was vague and missed the d4-square. Spelling or prefixes converted in the kept fields."
+  },
+  "rnbq1rk1/ppp1bpp1/4pn1p/3p4/2PP3B/2N1P3/PP3PPP/2RQKBNR b K - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d3cc489083bd98a1",
+    "notes": "Overview claimed a pin on the f6-knight, but Black's own bishop stands behind it on e7; plans 3 and 4 were generic."
+  },
+  "2rq1rk1/pb1nbppp/1pp1pn2/3p4/2PPP3/1PN2NP1/P1Q2PBP/R1BR2K1 b - - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "2e8fd9e13fc423a8",
+    "notes": "Overview said e4 unleashes the g2-bishop, whose diagonal is blocked by the f3-knight; plans 2-4 were vague."
+  },
+  "r1bq1rk1/pp1n1pbp/2pp1np1/3Pp3/2P1P3/2N1BP2/PP1QN1PP/R3KB1R b KQ - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "2e31f51321f17f67",
+    "notes": "Plan 3 called the e2-knight the queen's knight and sent it to f4, which the e5-pawn covers; plan 4 sent a knight to f8, where a rook stands."
+  },
+  "rnbqk2r/ppp2p1p/3b1n2/3PN3/2B2ppP/8/PPPP2P1/RNBQK2R w KQkq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "515cfa9d91e18014",
+    "notes": "Plan 3 had White castling queenside, where three pieces still stand; the standard move is O-O. Plans 2 and 4 missed ...Nh5 and the f4-pawn."
   }
 }

@@ -9820,7 +9820,7 @@
     "name": "Catalan: Closed, 7.Qc2 c6 8.b3 b6 9.Rd1 Bb7 10.Nc3 Rc8 11.e4",
     "scid": "E08q",
     "analysis_json": {
-      "description": "This variation of the Closed Catalan represents a critical turning point where a slow, strategic buildup culminates in a direct central confrontation with 11.e4. White aims to shatter Black's solid structure and unleash the power of the fianchettoed bishop, transforming the game into a dynamic and complex struggle. This opening is perfect for versatile players who enjoy accumulating positional pressure before launching a decisive, calculated strike in the middlegame.",
+      "description": "The Catalan often builds slowly, and this is the moment when the waiting ends. White has prepared e4 with the queen and the knight on c3, and now plays it to challenge Black's pawn on d5. If the centre opens, the bishop on g2 comes to life as soon as the knight steps off f3. Black has kept everything solid, with the bishop on b7 and the rook on c8 waiting for ...c5. White has more space, and Black needs that break to get a fair share of the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -9862,10 +9862,10 @@
         "Fight for the initiative"
       ],
       "common_plans": [
-        "White: Push e4-e5 to cramp Black and attack the f6-knight, open the center for the Bg2, and use the d-file for pressure.",
-        "Black: Respond to e4 with ...dxe4, challenging White's central control and opening lines for counterplay.",
-        "Black: Create queenside pressure along the c-file with the Rc8 and potentially a ...c5 pawn break.",
-        "White: Reposition the knight from f3 (e.g., to e1 or d2) to support the center and prepare further advances."
+        "White: Push e5 to chase the f6-knight, then gain space on the kingside with h4 and Bf4.",
+        "Black: Take on e4, then play ...c5 to attack the d4-pawn and open the b7-bishop's diagonal.",
+        "Black: If White recaptures on e4 with the queen after a knight trade, play ...Ba8 before ...c5, because opening the diagonal at once leaves the b7-bishop hanging.",
+        "White: After ...dxe4, take back with the c3-knight and use the rook on d1 to keep the d-file under pressure when Black plays ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:41:56.792Z"
@@ -86616,7 +86616,7 @@
     "name": "King's Indian: Saemisch, Orthodox, 7.Nge2 c6 8.Qd2 Nbd7 9.d5",
     "scid": "E86f",
     "analysis_json": {
-      "description": "This variation of the Saemisch King's Indian leads to a tense, strategic battle defined by White's central clamp with 9.d5. The game's character becomes a classic race: White aims to consolidate the center and launch a decisive kingside attack, while Black seeks to generate counterplay on the queenside by undermining White's pawn structure. This opening is perfect for strategic players who enjoy executing long-term plans and navigating complex, double-edged positions.",
+      "description": "White closes the centre with d5 now that Black's knight has gone to d7, and both sides turn to the wings. In this Sämisch line the pawn on f3 protects e4 and lets White castle queenside and advance the g- and h-pawns. Black hits back at d5 with a pawn trade that opens the c-file. A knight on c5 and the push ...b5 then give Black counterplay. White has more space, so Black has to be quick.",
       "style_tags": [
         "Strategic",
         "Aggressive",
@@ -86659,8 +86659,8 @@
       "common_plans": [
         "White: Castle queenside, initiate a kingside pawn storm with g4 and h4-h5, and use the central space advantage to support the attack.",
         "Black: Respond to d5 with ...cxd5, followed by queenside expansion with ...a6 and ...b5 to create counterplay against the White king and the d5-pawn.",
-        "White: Maneuver the queen's knight (from e2) to g3 or f4 to support the kingside attack.",
-        "Black: Reroute the b8-knight from d7 to f8 to bolster the defense of the kingside against White's impending storm."
+        "White: Bring the e2-knight to g3 to support the kingside, or take it round to b3 to challenge a black knight on c5.",
+        "Black: Trade on d5 and put the d7-knight on c5, where it presses on e4, and answer White's g-pawn advance with ...h5 to slow the pawn storm."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:34:05.618Z"
@@ -106542,7 +106542,7 @@
     "moves": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. d5 c6 8. Nge2",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Sämisch Panno Variation of the King's Indian Defense is a deeply strategic and complex system where both sides engage in a long-term battle over the center and wings. White establishes a formidable pawn center with f3, aiming for a space advantage and a potential kingside attack, while Black's key idea is to undermine this structure with the ...c6 push, preparing queenside counterplay. This opening leads to a tense, maneuvering game where understanding pawn structures and long-term plans is paramount, making it ideal for strategic players who enjoy a complex fight.",
+      "description": "The Sämisch is one of White's sturdiest answers to the King's Indian. The pawn on f3 keeps e4 secure and supports g4, so White often castles queenside and attacks on the kingside. White has just closed the centre with d5, and Black's ...c6 chips away at that pawn. A trade there opens the c-file and gives Black queenside play with ...a6 and ...b5. Both sides have time to prepare in a closed position, but Black can't afford to wait too long.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -106582,10 +106582,10 @@
         "Pawn Structure Transformation"
       ],
       "common_plans": [
-        "White: Solidify the center, prepare a kingside pawn storm with g4-h4, and attack the Black king.",
+        "White: Play Qd2 and castle queenside, then push g4 and h4 against Black's king while the centre is closed.",
         "Black: Undermine the d5-pawn with ...cxd5, followed by queenside expansion with ...a6 and ...b5 to create counterplay.",
         "White: After ...cxd5, play on the newly opened c-file and restrain Black's queenside play.",
-        "Black: Reposition the knight from f6 (e.g., to d7 via e8) to support the queenside and prepare for central breaks."
+        "Black: Answer White's g-pawn advance with ...h5 to slow the pawn storm, and play ...Na6-c5 to give the b8-knight an active square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:25:52.432Z"

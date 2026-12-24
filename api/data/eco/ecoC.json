@@ -60967,7 +60967,7 @@
       "icsbot": "Anderssen Defense, Kieseritsky Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Anderssen Defense to the Kieseritzky Gambit is a sharp, double-edged battle for the initiative. Black immediately challenges White's aggressive setup by developing pieces and striking in the center with ...d5, putting the question to the advanced knight on e5. This opening leads to wildly tactical and complex positions where precise calculation is paramount, suiting dynamic players who are unafraid of risk and excel in chaotic, attacking chess.",
+      "description": "The Kieseritzky is the King's Gambit at its wildest, and the Anderssen Defence meets it with quick development. Black gives back a pawn with ...d5 and puts the bishop on d6, where it attacks the knight on e5 and will guard the pawn on f4 if that knight moves. That pawn and the one on g4 cramp White's kingside. White has a strong knight, but the pawn on d5 now blocks the bishop's line to f7. Black has slightly the better chances, so White needs to develop fast and castle.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -61010,10 +61010,10 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White: Play d4 to secure the center, develop the queenside, and continue the attack against Black's weakened kingside, often targeting the f7-pawn.",
-        "Black: Harass and eliminate the e5-knight, complete development rapidly (especially castling), and use the active pieces to launch a counterattack in the center or on the kingside.",
-        "White: Often castles queenside to connect the rooks and use the h-pawn in a kingside attack.",
-        "Black: Aims to consolidate the central pawn structure after the d5-break and exploit White's exposed king position."
+        "White: Play d4 to support the e5-knight and open the c1-bishop's line to f4, then castle kingside to bring the rook to the f-file.",
+        "Black: Play ...Nh5 to protect f4, eye g3 and open the queen's path to h4, then castle and take the h4-pawn with the queen when it is safe.",
+        "White: After castling, put the rook to work against the f4-pawn, even taking it with Rxf4 to open the way to Black's king.",
+        "Black: Keep the f4-pawn as a wedge near White's king and support g4 with ...f5, while White's h4-pawn is hard to protect."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:26:44.195Z"
@@ -74860,7 +74860,7 @@
     "name": "Russian Game: Modern Attack, 3...Nxe4 4.Bd3 Nc6 5.Bxe4",
     "scid": "C43h",
     "analysis_json": {
-      "description": "This line of the Russian Game leads to a strategically complex position where White gains a central space advantage and the long-term asset of the bishop pair. In return, Black obtains a very solid pawn structure and aims to neutralize White's initiative before generating counterplay. The game is less about immediate tactical fireworks and more about maneuvering and understanding structural imbalances, making it ideal for strategic players who enjoy fighting for central control and converting long-term advantages.",
+      "description": "The Modern Attack against the Petrov takes a surprising turn with 4...Nc6. Black leaves the knight on e4 to be captured, because 5...d5 wins the piece back. If the bishop retreats to d3, the pawn goes on to e4 and attacks both the bishop and the knight on f3. Material soon comes back level, and the open position gives both sides easy development. For Black it is an active alternative to the usual lines after 3.d4, and White has not found a clear way to an advantage.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -74901,8 +74901,8 @@
         "Restricting opponent's pieces"
       ],
       "common_plans": [
-        "White: Use the space advantage and bishop pair to build pressure, often preparing a central pawn push with f2-f4. Castle kingside and coordinate pieces for a central or kingside attack.",
-        "Black: Solidify the position with ...d6, ...Be7, and ...O-O. Prepare a ...c5 pawn break to challenge White's center or seek queenside counterplay with moves like ...a5 and ...b5."
+        "White: After 5...d5, give the piece back in good order, for example with 6.Bd3 e4 7.Be2 exf3 8.Bxf3, then castle and aim the f3-bishop at d5.",
+        "Black: Reply 5...d5 at once to attack the bishop. If it steps back along its diagonal, push the e5-pawn to e4 to hit both the bishop and the knight, then after winning the piece back develop with ...Be6 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:42:58.124Z"
@@ -147955,7 +147955,7 @@
     "name": "Spanish: Closed, Chigorin, 11.d4 Qc7 12.d5 c4",
     "scid": "C97c",
     "analysis_json": {
-      "description": "This variation of the Closed Ruy Lopez leads to a highly complex and strategic battle. By advancing d5, White seizes a significant space advantage in the center, but Black's counter-thrust ...c4 clamps down on the queenside, creating a tense, closed position. The game typically revolves around a race: White aims to organize a powerful kingside attack, while Black seeks counterplay through queenside expansion. This opening is perfect for patient, strategic players who excel at long-term planning, prophylaxis, and maneuvering in complex, closed structures.",
+      "description": "In the Chigorin Variation of the Closed Ruy Lopez, the centre often decides what kind of game follows, and here it is locked. White's d5 gains space, and Black's ...c4 claims the queenside and clears c5 for a knight. With no quick pawn breaks in the middle, White usually brings pieces across for a kingside attack while Black pushes the queenside pawns. White has more room, and the knight on a5 still needs a better square. Expect a long game with plenty of regrouping.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -147996,8 +147996,8 @@
         "Long-term Maneuvering"
       ],
       "common_plans": [
-        "White: Execute the classic knight maneuver Nbd2-f1-g3-h5 to build a kingside attack. Prepare the f2-f4 pawn break to challenge Black's central control. Restrain Black's queenside ambitions.",
-        "Black: Expand on the queenside with ...b4, often supported by ...Nb7 and ...Bd7. Create pressure on White's queenside structure. Defend vigilantly against White's kingside attack, often using moves like ...g6."
+        "White: Play Nbd2-f1-g3 to bring a knight towards Black's king, with Nh2 and f4 to follow, since the closed centre gives time for a kingside attack.",
+        "Black: Play ...Nb7-c5 to press on e4 with the knight, and open the queenside with ...a5 and ...b4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:28:52.776Z"

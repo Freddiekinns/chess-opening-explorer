@@ -14867,7 +14867,7 @@
     "name": "French: Tarrasch, Open, Main Line, 9.c3",
     "scid": "C09g",
     "analysis_json": {
-      "description": "The Open Tarrasch leads to one of the most classic and instructive pawn structures in chess: the Isolated Queen's Pawn (IQP). White accepts a potential long-term structural weakness in exchange for superior piece activity, central control, and attacking chances in the middlegame. This opening is perfect for strategic players who enjoy executing clear plans based on a central structural theme, balancing dynamic potential against static factors.",
+      "description": "Black has an isolated pawn on d5, and the whole game turns on it. No other pawn can protect it, so White would like to put a knight in front of it on d4 and trade pieces. In return Black gets free development and active squares for the bishops and rooks. White's last move supports that knight on d4 before it arrives. It's a good structure to learn, because the plans for both sides are so clear.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -14909,10 +14909,10 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White aims to use their space and active pieces to build an attack, often by placing a knight on the e5 outpost and using the open e-file.",
-        "Black's primary goal is to neutralize White's initiative by blockading the d5 pawn (often with ...Nd5), exchanging pieces, and transitioning to an endgame where the IQP becomes a clear weakness.",
-        "White often prepares the f2-f4 pawn push to challenge Black's central control and open more lines for attack.",
-        "Black can create counterplay by challenging White's control of the center or by launching a minority attack on the queenside."
+        "White: Play Nb3 to attack the c5-bishop, then put a knight on d4 to block the isolated pawn.",
+        "Black: Castle, drop the bishop back to d6 when it's attacked, and pin the f3-knight with ...Bg4.",
+        "White: Trade minor pieces when possible. The fewer there are, the harder it is for Black to defend d5.",
+        "Black: Use the open e-file with a rook on e8 and aim the pieces at White's king while they are still active."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:53:14.952Z"
@@ -93683,7 +93683,7 @@
       "chronos": "Evans gambit declined, Showalter variation"
     },
     "analysis_json": {
-      "description": "The Showalter Variation is a strategic and nuanced way of declining the Evans Gambit. By sidestepping the main tactical complications, Black aims for a solid setup, while White continues to press for a queenside space advantage and central influence. The resulting positions are less about immediate attacks and more about long-term maneuvering, making it suitable for players who enjoy a complex strategic fight where pawn structure is key.",
+      "description": "Black says no to the Evans Gambit and keeps the bishop on its good diagonal. White has gained space with the a- and b-pawns, and the knight on c3 is ready to hop to d5 and bother that bishop. The queenside pawns are a mixed blessing, because they take space but can also become targets. There is no gambit any more, so play is calmer than usual for this opening. The chances are close to equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93724,8 +93724,8 @@
         "Long-term structural considerations"
       ],
       "common_plans": [
-        "For White, common plans include advancing the b-pawn to b5 to cramp Black's queenside, controlling the center with a d2-d4 push, and maneuvering the c3-knight to the powerful d5 outpost.",
-        "For Black, typical plans involve solid development with ...Nf6 and ...d6, preparing the ...d5 pawn break to challenge White's center, and seeking counterplay against White's extended queenside."
+        "White: Play Nd5 to attack the b6-bishop and trade it, then develop with d3 and castle.",
+        "Black: Develop with ...Nf6 and ...d6 and castle. If a knight lands on d5, trading it off keeps things simple."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:18:30.776Z"

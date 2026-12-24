@@ -210,6 +210,14 @@ unimportable from Node ESM — import `dist/utils/<module>.js` directly. Vite
 rewrites the extensions for the web build, which is why this only bites in
 scripts.
 
+## Practice on a short line
+
+A named line under eight half-moves plays on past its name
+(`lib/longerLine.ts`), behind `?lab=longer` until `LONGER_LINES_ON` is switched
+on. The line is fetched with the page and held while practice is open, so a
+level picked there doesn't change it. The old practice mode, now only the
+fallback, has its own extension in `OpeningDetailPage`.
+
 ## Analytics
 
 **Page URLs can carry a player's name** (`?username=` on `/analyse` and its
@@ -240,12 +248,14 @@ play-through (what Practice opens, since `PLAY_THROUGH_ON` in
 a learner stopped even when the tab closed), `playthrough_complete`
 (`{ moves }`, after the test step, once a session), `playthrough_more` (`{ n }`,
 extra puzzles), `playthrough_abandon` (`{ stage, of }`, `of` the line's length
-in plies) and `playthrough_next`, so `practice_*` keeps meaning "played the line
-once". Testing it on production: PostHog can take ~5 minutes to show events, so
-a missing event is not yet a lost one — check the browser's requests to
-`eu.i.posthog.com` for a 200 first. Test traffic is excluded by the project's
-test-user filter, keyed on Device ID (= `openingbook:anon-id` in localStorage);
-add a new test browser's id there.
+in plies), `playthrough_played` (`{ moves }`, the line played through from
+memory, once a session: an abandon in `memory` after it is a learner who got
+what they came for) and `playthrough_next`, so `practice_*` keeps meaning
+"played the line once". Testing it on production: PostHog can take ~5 minutes to
+show events, so a missing event is not yet a lost one — check the browser's
+requests to `eu.i.posthog.com` for a 200 first. Test traffic is excluded by the
+project's test-user filter, keyed on Device ID (= `openingbook:anon-id` in
+localStorage); add a new test browser's id there.
 
 ### Browser crashes
 

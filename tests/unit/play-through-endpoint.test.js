@@ -146,4 +146,14 @@ describe('GET /api/openings/play-through/:fen', () => {
     const res = await get(FRENCH, '1400');
     expect(res.headers['cache-control']).toMatch(/(^|[ ,])max-age=3600/);
   });
+
+  test('says whether a page has a test at a level', () => {
+    expect(playThrough.hasTest(FRENCH, '1400')).toBe(true);
+    expect(playThrough.hasTest('nowhere', '1400')).toBe(false);
+  });
+
+  test('the practice line refuses a level it has no moves for', async () => {
+    const res = await request(app).get('/api/openings/practice-line/x?level=masters');
+    expect(res.status).toBe(400);
+  });
 });

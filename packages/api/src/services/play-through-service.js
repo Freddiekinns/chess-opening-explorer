@@ -49,6 +49,12 @@ function forPage(fen, level) {
   };
 }
 
+/** Whether a page has anything to test at a level. */
+function hasTest(fen, level) {
+  const { puzzles, surprises } = forPage(fen, level);
+  return puzzles.white.length + puzzles.black.length > 0 || !!surprises?.items?.length;
+}
+
 /**
  * The level's puzzles first, then the other levels' as more to drill on: the
  * nearest level first, harder before easier. A level's three often share their
@@ -94,4 +100,4 @@ function solvingMove(p) {
   return p.moves[1];
 }
 
-module.exports = { LEVELS, forPage, reset };
+module.exports = { LEVELS, forPage, hasTest, reset };

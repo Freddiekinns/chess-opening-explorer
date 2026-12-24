@@ -9,6 +9,7 @@ const styleTags = require('../services/style-tags-service');
 const bandStats = require('../services/band-stats-service');
 const positionStats = require('../services/position-stats-service');
 const playThrough = require('../services/play-through-service');
+const { playOn } = require('../services/practice-line-service');
 const { nameQualifiers } = require('../services/name-qualifiers');
 const { sharedNameFens } = require('../services/shared-names');
 const {
@@ -313,6 +314,27 @@ router.get('/play-through/:fen', (req, res) => {
   }
   res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
   res.json({ success: true, data: playThrough.forPage(req.params.fen, level) });
+});
+
+/**
+ * @route GET /api/openings/practice-line/:fen?level=1400
+ * @desc Where practice goes on from a short named line: the moves the level
+ * plays most, while they still have a name (behind `?lab=longer`). Null when
+ * there is nowhere to go.
+ */
+router.get('/practice-line/:fen', (req, res) => {
+  const level = req.query.level || '1400';
+  if (!playThrough.LEVELS.includes(level)) {
+    return res
+      .status(400)
+      .json({ success: false, error: `level must be one of ${playThrough.LEVELS.join(', ')}` });
+  }
+  res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
+  const { fen } = req.params;
+  const line = playOn(treeService, positionStats, fen, level);
+  // The test for where the line ends, unless only the page has one.
+  const testFen = line && playThrough.hasTest(line.end.fen, level) ? line.end.fen : fen;
+  res.json({ success: true, data: line && { ...line, testFen } });
 });
 
 /**

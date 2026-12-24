@@ -920,6 +920,29 @@ describe('PlayThrough (experiment prototype)', () => {
     }
   });
 
+  // Round 2, night 13: an abandon in 'memory' was the same whether the learner
+  // gave up or played the line and left, so finishing it is its own event.
+  it('records the line played from memory, once, and not before it is played', async () => {
+    const played = () =>
+      vi.mocked(trackEvent).mock.calls.filter(([e]) => e === 'playthrough_played');
+    vi.mocked(trackEvent).mockClear();
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    expect(played()).toHaveLength(0);
+    drop('d7', 'd5');
+    await tick(600);
+    fireEvent.click(screen.getByRole('button', { name: 'Play it again' }));
+    await tick(600);
+    drop('c7', 'c6');
+    await tick(600);
+    drop('d7', 'd5');
+    await tick(600);
+    expect(played()).toEqual([['playthrough_played', { moves: CARO.length }]]);
+  });
+
   // Design pass (round 2, night 1): a right move got no acknowledgement and a
   // wrong one snapped back silently. Each now tints its square for a moment.
   it('tints the square a move lands on: green when right, red when wrong', async () => {

@@ -48,6 +48,7 @@ import type { MoveSort } from '../lib/moveSort';
 import { annotationColour, moveSquares } from '../lib/boardArrows';
 import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
+import { LONGER_LINES_ON, useLongerLine } from '../lib/longerLine';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that
 // never practises doesn't pay for it; with the flag on, the page fetches it
@@ -220,12 +221,7 @@ const OpeningDetailPage: React.FC = () => {
   // without waiting for an explicit level choice.
   const [myLevel, saveMyLevel] = useMyLevel();
   const band: BandId = myLevel ?? 'all';
-  // Practice's puzzles, fetched with the page so its Puzzles step shows as it
-  // opens (owner, 2026-12-13). Small and CDN-cached; only while practice is on.
   const openingFen = opening?.fen;
-  useEffect(() => {
-    if (labPlayThrough && openingFen) prefetchTest(openingFen, testLevel(myLevel));
-  }, [labPlayThrough, openingFen, myLevel]);
   const setBand = useCallback(
     (next: BandId | null) => {
       if (next) saveMyLevel(next, 'detail');
@@ -585,9 +581,27 @@ const OpeningDetailPage: React.FC = () => {
   // Only the Practice button counts as a start; restarts also call startPractice.
   // The play-through ends by offering the most played named line from here,
   // opened straight into its own play-through.
-  const nextChild = treeData?.children?.length
-    ? treeData.children.reduce((a, b) => (b.gamesPlayed > a.gamesPlayed ? b : a))
-    : null;
+  // A short line plays on past its name; the next line then goes on from where it ended.
+  const longer = useLongerLine(
+    labPlayThrough &&
+      (LONGER_LINES_ON || new URLSearchParams(location.search).get('lab') === 'longer'),
+    opening?.fen,
+    getMovesList().length,
+    myLevel,
+    playThroughOpen
+  );
+  // Practice's puzzles, fetched with the page so its Puzzles step shows as it
+  // opens (owner, 2026-12-13). Small and CDN-cached; only while practice is on.
+  // They belong to the line practised, so a short page's wait for its longer line.
+  const testFen = longer ? longer.testFen : longer === null ? openingFen : undefined;
+  useEffect(() => {
+    if (labPlayThrough && testFen) prefetchTest(testFen, testLevel(myLevel));
+  }, [labPlayThrough, testFen, myLevel]);
+  const nextChild = longer
+    ? longer.next
+    : treeData?.children?.length
+      ? treeData.children.reduce((a, b) => (b.gamesPlayed > a.gamesPlayed ? b : a))
+      : null;
   const nextLine = nextChild
     ? {
         name: nextChild.name,
@@ -605,8 +619,9 @@ const OpeningDetailPage: React.FC = () => {
       }
     : null;
 
-  // Only once the chunk is in hand: until then the page keeps its content.
-  const playingThrough = playThroughOpen && !!opening?.moves && !!PlayThrough;
+  // Only once the chunk and the line are in hand: until then the page keeps its content.
+  const playingThrough =
+    playThroughOpen && !!opening?.moves && !!PlayThrough && longer !== undefined;
   // Closing gives keyboard focus back to the Practice button that opened it,
   // whichever layout's is showing (cold tester, round 2 night 1).
   const wasPlayingThrough = useRef(false);
@@ -1240,8 +1255,9 @@ const OpeningDetailPage: React.FC = () => {
               key={opening.fen}
               name={opening.name}
               family={opening.family_id}
-              fen={opening.fen}
-              moves={getMovesList()}
+              fen={testFen ?? opening.fen}
+              moves={longer ? [...getMovesList(), ...longer.moves] : getMovesList()}
+              longer={longer}
               band={myLevel}
               onBandChange={(next) => saveMyLevel(next, 'detail')}
               onClose={closePlayThrough}

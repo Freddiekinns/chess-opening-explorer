@@ -66,6 +66,8 @@ interface Props {
   band: BandId | null;
   onBandChange?: (band: BandId) => void;
   onClose: () => void;
+  /** Set when `moves` goes past the page's own line: where to, and whose moves. */
+  longer?: { end: { fen: string; name: string }; level: string } | null;
   /** The most played named line from here, offered when the session ends. */
   next?: { name: string; move: string; onGo: (side: Side) => void } | null;
   /** The side carried over from the previous line's session, if any. */
@@ -141,6 +143,7 @@ export default function PlayThrough({
   band,
   onBandChange,
   onClose,
+  longer,
   next,
   initialSide,
   onSideChange,
@@ -220,6 +223,9 @@ export default function PlayThrough({
     completed.current = true;
     trackEvent('playthrough_complete', { moves: moves.length });
   }, [stage, moves.length]);
+  // The line played through from memory, once a session: most who stop there have
+  // done what they came for, and an abandon in 'memory' can't say so.
+  const lineSent = useRef(false);
   // Abandon is sent when the dialog goes away before the end, however it goes:
   // ×, Escape, or the phone's Back button (which unmounts it without close()).
   const stageRef = useRef(stage);
@@ -353,6 +359,13 @@ export default function PlayThrough({
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stage, memPly, side, moves.length, rewindTo]);
+
+  const linePlayed = stage === 'memory' && rewindTo === null && memPly >= moves.length;
+  useEffect(() => {
+    if (!linePlayed || lineSent.current) return;
+    lineSent.current = true;
+    trackEvent('playthrough_played', { moves: moves.length });
+  }, [linePlayed, moves.length]);
 
   const startMemory = () => {
     setLearned(false);
@@ -897,7 +910,7 @@ export default function PlayThrough({
   const endRows = bands ? rowsAt(moves.length) : [];
 
   const doneParts = [
-    learned && 'you played it from memory',
+    learned && `you played ${longer ? `the ${longer.end.name}` : 'it'} from memory`,
     branches.length > 0 &&
       `answered ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
     puzzles.length > 0 && `solved ${solved} of ${puzzles.length} puzzles`,
@@ -1017,6 +1030,13 @@ export default function PlayThrough({
             <>
               <p>
                 Watch the line as <strong>{sideName(side)}</strong>.
+                {longer && (
+                  <>
+                    {' '}
+                    It goes on into the {longer.end.name}, with the moves played most at{' '}
+                    {BANDS.find((b) => b.id === longer.level)?.label} level.
+                  </>
+                )}
               </p>
               <div className={styles.row}>
                 <button type="button" className={styles.primary} onClick={restartWatch}>
@@ -1184,7 +1204,8 @@ export default function PlayThrough({
         <>
           <p className={styles.meta}>
             Puzzle {pIndex + 1} of {puzzles.length} · rated {puzzle.rating} · move{' '}
-            {puzzle.fen.split(' ')[5]} of a Lichess game in the {variationOf(name)}
+            {puzzle.fen.split(' ')[5]} of a Lichess game in the{' '}
+            {variationOf(longer?.end.fen === fen ? longer.end.name : name)}
           </p>
           {/* Each prompt keeps two lines' room, so the box holds its height
               from one to the next (owner, 2026-12-13). */}

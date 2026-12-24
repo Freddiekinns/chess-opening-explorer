@@ -79068,7 +79068,7 @@
     "name": "Sicilian: Open, 2...Nc6, 5...Qb6 6.Nb3 e6 7.Bd3",
     "scid": "B33c",
     "analysis_json": {
-      "description": "This variation of the Open Sicilian sees Black immediately challenge White's central knight with 5...Qb6, a provocative but solid approach. The game typically transitions into a strategic battle where Black aims to leverage the active queen for queenside pressure, while White seeks to use their space advantage and development lead to control the center and build an attack. This line is well-suited for players who enjoy complex maneuvering and understanding the nuances of piece placement rather than engaging in immediate, sharp tactical complications.",
+      "description": "Black's early queen move had one purpose, to push White's knight from the centre back to b3. The queen will probably lose a move in return, since White can attack it with the bishop from e3, and it usually settles on c7. What follows is a flexible Open Sicilian. White has more space and quicker development, and often attacks on the kingside, while Black keeps a compact centre and looks for play with the d-pawn or on the queenside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -79109,8 +79109,8 @@
         "Preparing the ...d5 pawn break"
       ],
       "common_plans": [
-        "White: Consolidate the center with Be3, castle, and often prepare a kingside expansion with f4-f5 while controlling the critical d5 square.",
-        "Black: Complete development with ...Be7, ...a6, and ...0-0, aiming to prepare the central ...d5 pawn break to equalize or create queenside counterplay with ...b5."
+        "White: Play Be3 to gain time on the queen, then f4, Qf3 and castling. With the pieces behind them, advance the pawns with g4-g5 to chase the knight from f6 and attack on the kingside.",
+        "Black: After White plays Be3 to attack the queen, drop it back with ...Qc7. Then complete development with ...Be7, ...a6 and ...O-O, and prepare the central ...d5 break or queenside play with ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:17:59.798Z"
@@ -123334,7 +123334,7 @@
     "name": "Sicilian: Dragon, 6.Be2 Bg7 7.O-O O-O 8.Re1 Nc6",
     "scid": "B70p",
     "analysis_json": {
-      "description": "This variation of the Sicilian Dragon represents a more classical and strategic approach from White, sidestepping the razor-sharp Yugoslav Attack. White opts for solid development, aiming to control the center and slowly build pressure, often preparing the Nb3 maneuver to challenge Black's structure. The game becomes a complex positional battle, where Black relies on the power of the 'Dragon' bishop on g7 and counterplay on the c-file to fight for the initiative. This opening is perfect for strategic players who enjoy the dynamic tension of the Sicilian but prefer maneuvering and long-term planning over immediate, all-out attacks.",
+      "description": "This is a quieter way to meet the Dragon than the Yugoslav Attack. White castles kingside, keeps the bishop on e2 and puts a rook on e1 behind the e-pawn, so the two kings sit on the same side and nobody is racing to give mate. Black has the usual Dragon trumps: a strong bishop on g7 and a half-open c-file for a rook. Much of the game turns on whether Black can free the position by pushing the d-pawn to d5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -123377,8 +123377,8 @@
         "Prophylactic maneuvering"
       ],
       "common_plans": [
-        "White: Play Nb3, often followed by a4, to control c5 and pressure the queenside. Prepare a central expansion with f4. Restrain Black's activity and prevent the ...d5 break.",
-        "Black: Prepare and execute the liberating ...d5 pawn break. Generate counterplay on the c-file with ...Rc8. Utilize the g7 bishop to pressure White's center and queenside. Exchange pieces to relieve pressure, particularly the knight on d4."
+        "White: Retreat with Nb3 to avoid a trade on d4, then play Bg5 and Bf1 so that the e1-rook looks down the e-file. A knight on d5 is then hard to remove, because a trade there lets White recapture with the e-pawn and open the file against the e7-pawn.",
+        "Black: Aim for ...d5, often after ...Be6 once White's knight has gone back to b3. If the knight stays on d4, trade it with ...Nxd4, then play ...Be6 and ...Rc8 to press on the c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:37:07.624Z"

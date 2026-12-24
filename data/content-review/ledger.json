@@ -59434,5 +59434,65 @@
     "verdict": "fixed",
     "contentHash": "a97630bb46938d0b",
     "notes": "Missed the trap: after 8.a3 the b2-pawn is poisoned because Na4 wins the queen. Overview named a stop to ...Nb4, which isn't the point."
+  },
+  "r2q1rk1/pp2ppbp/4b1p1/n2P4/4P3/3BBP2/P3N1PP/R2Q1RK1 b - - 0 14": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6fc02e22158a136a",
+    "notes": "Plan 1 used an \"open f-file\" although White has a pawn on f3; overview was brochure copy."
+  },
+  "r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/2N5/PPP1BPPP/R1BQR1K1 w - - 6 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d05d10694b152f12",
+    "notes": "Both plans were lists of generic aims; overview was brochure copy."
+  },
+  "r1bqkb1r/1pp1nppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b268e64908d32cf5",
+    "notes": "Overview never said why e5 isn't hanging; plans lacked the reason for the endgame edge."
+  },
+  "rn1qkb1r/pb3ppp/1p1ppn2/2p5/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b kq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "0a353a13ee6b6cab",
+    "notes": "Overview and plans didn't say why Black should take on d4 at once; plan 1 was vague."
+  },
+  "r1b1kb1r/pp1p1ppp/1qn1pn2/8/4P3/1NNB4/PPP2PPP/R1BQK2R b KQkq - 1 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "079492a6475da700",
+    "notes": "Plan 1 omitted the tempo on the queen; castling written 0-0; overview generic."
+  },
+  "rn1qkbnr/1pp1pppp/p7/8/2pP2b1/4PN2/PP3PPP/RNBQKB1R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "71fc323bd9fc4173",
+    "notes": "Plan 4 developed the c8-bishop to b7, but it is already on g4; plan 1 gave its moves out of order."
+  },
+  "rn1qkb1r/pppb1ppp/4pn2/8/Q1pP4/6P1/PP2PPBP/RNB1K1NR w KQkq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "775843941b3ddf51",
+    "notes": "Overview gave Black a half-open c-file that doesn't exist; plan 2 said ...Bc6 challenges the queen."
+  },
+  "rnbqkb1r/ppppppp1/5n2/7p/2P5/6P1/PP1PPP1P/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "53335d0fc1b459e0",
+    "notes": "Plan 4 put a piece on g4 after ...h4, when the pawn no longer supports it; the plans never mentioned Nf3."
+  },
+  "rnbqk2r/ppppp1bp/5np1/5p2/2PP4/6PN/PP2PPBP/RNBQK2R b KQkq - 3 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "70d541c1b835904c",
+    "notes": "Overview claimed 5.Nh3 keeps the f-file open; the knight's main square, f4, was missing."
+  },
+  "rnb2rk1/pp2ppbp/2pp1np1/q7/2PP4/2N2NPP/PP2PPB1/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d15958172eabf046",
+    "notes": "Plans 1, 3 and 4 were vague and suggested a3, which doesn't trouble the queen on a5."
   }
 }

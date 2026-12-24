@@ -59161,7 +59161,7 @@
     "name": "English: Symmetrical, Hedgehog, 6...d6 7.d4",
     "scid": "A30l",
     "analysis_json": {
-      "description": "This variation sees White directly challenge Black's solid Hedgehog setup by playing d4, transforming the game from a typical maneuvering English into a more open, dynamic struggle. White aims to use a space advantage to press, while Black relies on the resilience and latent energy of the Hedgehog to absorb pressure and launch counter-attacks. The opening is ideal for sophisticated strategic players who excel at understanding pawn breaks, piece coordination, and long-term planning in complex positions.",
+      "description": "Black is building a Hedgehog, a compact set-up with the pawns held back on the third rank, and White opens the centre with 7.d4 before it is finished. Black normally trades pawns straight away. Waiting would let White push on to d5 and shut the bishop on b7 out of the game. After the trade White has more space, and Black sits tight, develops behind the pawns and waits for the right moment to hit back.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -59202,8 +59202,8 @@
         "Fianchetto Bishop Power"
       ],
       "common_plans": [
-        "White: Control the d5-square, often with a knight, and use the space advantage to build an attack or squeeze Black. The plan often involves preparing the e2-e4 push to open the center further.",
-        "Black: Maintain a solid, flexible structure, complete development, and prepare the characteristic Hedgehog pawn breaks ...b5 or ...d5 to liberate their position and create counterplay."
+        "White: After 7...cxd4, recapture with the queen to keep more pieces on, or with the knight to offer a trade of the light-squared bishops. Then play Rd1 and e4 to hold the d5-square and press on the d6-pawn.",
+        "Black: Play ...cxd4 before White can push d5, then complete the Hedgehog with ...a6, ...Be7 and ...O-O. Keep the pieces behind the pawns until ...b5 or ...d5 can be played safely."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:37:39.456Z"
@@ -143093,7 +143093,7 @@
     "name": "Dutch: Leningrad, 4.Bg2 Bg7 5.Nh3",
     "scid": "A86",
     "analysis_json": {
-      "description": "The 5.Nh3 variation of the Leningrad Dutch is a modern and highly flexible system for White, aiming to sidestep some of Black's traditional plans. By developing the knight to h3 instead of f3, White keeps the f-file open, prepares to support the center from f2, and avoids an early ...Bg4 pin. This opening leads to a strategically complex and nuanced battle where both sides maneuver for control of the crucial e4-square, making it ideal for sophisticated players who enjoy subtle positional struggles and long-term planning.",
+      "description": "Putting the knight on h3 looks odd, but it makes good sense against the Leningrad Dutch. From there it can go to f4, where it watches the d5-square and the e6-square, which Black's f-pawn no longer covers, and the bishop on g2 keeps a clear view of the centre. Black carries on with the usual plan of castling and preparing the ...e5 break. White tends to take space with d5 and then aim at the weak light squares.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -143133,10 +143133,10 @@
         "Exploiting structural weaknesses"
       ],
       "common_plans": [
-        "White's primary plan is to complete development with O-O and Nc3, maneuver the knight from h3 to f2, and prepare the central e2-e4 pawn break.",
-        "Black's main goal is to play ...d6 and prepare their own central thrust with ...e5, often supported by ...Qe8, to challenge White's control.",
-        "White often looks to control the light squares, particularly e4 and d5, using the power of the fianchettoed bishop on g2.",
-        "Black will complete development with ...O-O and ...c6, creating a solid base before launching active operations, sometimes involving a kingside attack."
+        "White: Castle, play Nc3 and bring the h3-knight to f4, where it eyes the e6-square and supports the d5 push. The other route is f3 and Nf2 to prepare the e4 break.",
+        "Black: Play ...O-O, ...d6 and ...c6, then break with ...e5. The pawn on c6 blunts the g2-bishop, so if White has pushed the d-pawn and takes en passant, the c8-bishop can recapture on e6 without leaving the b7-pawn hanging.",
+        "White: Push d5 to stop Black building a pawn centre, then use the f4-knight and the g2-bishop to work on the light squares, especially the e6-square.",
+        "Black: Once White has played d5, bring the queenside knight out with ...Na6-c5, where it keeps an eye on e4 and e6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:11:13.018Z"
@@ -161793,7 +161793,7 @@
     "moves": "1. c4 Nf6 2. g3 h5",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Shirazi Shove is a highly provocative and aggressive response to the English Opening's fianchetto setup. By immediately thrusting the h-pawn, Black aims to disrupt White's kingside development, seize the initiative, and create a sharp, unbalanced game from the outset. This opening is ideal for creative and combative players who enjoy taking calculated risks and steering the game into chaotic, tactical waters, avoiding the typical strategic paths of the English.",
+      "description": "The Shirazi Shove is a provocative answer to the English. Black pushes the h-pawn two squares on the second move, hoping to disturb White's kingside before the bishop has even reached g2. It makes a surprise in a fast game, but it does nothing for Black's development. White can simply stop the pawn, build a centre and enjoy a comfortable edge. Black does best to follow up with normal central moves rather than bet everything on the attack.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -161836,10 +161836,10 @@
         "Creating Imbalances"
       ],
       "common_plans": [
-        "For Black: Continue the kingside pawn advance with ...h4 to open lines against the white king, develop pieces to support the attack, and exploit the disharmony in White's position.",
-        "For White: Respond with an early h4 to halt the pawn, complete development, and then challenge Black's overextended position, often by striking back in the center with d4.",
-        "For White: Ignore the threat, complete the fianchetto with Bg2, and aim to prove that Black's flank attack is premature and has created long-term weaknesses.",
-        "For Black: After ...h4, use the g4 square for a knight or bishop to put further pressure on White's kingside."
+        "Black: If White allows it, push ...h4 and trade on g3 to open the h-file for the rook. Back this up with ...c6 and ...d5, because an attack with the h-pawn alone comes to nothing.",
+        "White: Stop the pawn with Nf3, which covers h4, or with h4 itself. Then build a centre with d4 and Nc3 while Black is still undeveloped.",
+        "White: Carry on with Bg2 and meet ...h4 calmly. After ...hxg3 hxg3 the rooks can come off, and White is left with a sound position and easy development.",
+        "Black: Keep the pawn on h5 to support a knight or bishop on g4, where it annoys White's kingside. If White attacks the piece with the h-pawn, move it away rather than leaving it to be taken, because White's rook on h1 is ready to use an open h-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:12:31.467Z"

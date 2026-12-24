@@ -2715,7 +2715,7 @@
     "name": "Catalan: Open, 5.Qa4+ Bd7",
     "scid": "E02",
     "analysis_json": {
-      "description": "The Open Catalan with 5.Qa4+ is a highly respected and strategic system for White. Instead of immediately fighting to regain the c4-pawn with Nf3, White uses a queen check to provoke a response, planning to recapture the pawn next move with a well-placed queen. This leads to a sophisticated positional battle where White leverages the long-term pressure of the g2-bishop, while Black aims to consolidate and use the semi-open c-file for counterplay. This opening is perfect for patient, strategic players who excel at accumulating small advantages and navigating complex, nuanced positions.",
+      "description": "This is a calm line of the Open Catalan. White gives a queen check so that the queen can take back the pawn on c4 at once, rather than leaving Black time to defend it. Black blocks with the bishop, which gains something too: it can go on to c6 and face White's strong bishop along the long diagonal. White usually keeps a slight edge in space, but Black develops easily and has few weaknesses.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -2758,7 +2758,7 @@
       ],
       "common_plans": [
         "White: Recapture on c4 with the queen, complete development with Nf3 and O-O, use the g2-bishop to pressure Black's position, and often prepare a queenside expansion with a3 and b4.",
-        "Black: Challenge White's queen with ...Bc6, complete development, seek counterplay on the c-file, and prepare the ...c5 pawn break to contest the center and free the position."
+        "Black: Once White has recaptured on c4, play ...Bc6 to oppose the g2-bishop on the long diagonal, with ...Bd5 as a way to gain time on the queen. Finish development with ...Nbd7 and ...Be7, then free the position with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:52:14.906Z"
@@ -64088,7 +64088,7 @@
     "name": "King's Indian: Fianchetto, Kavalek/Bronstein, 8.h3",
     "scid": "E62i",
     "analysis_json": {
-      "description": "This variation is a sophisticated and strategically dense battleground within the King's Indian Fianchetto. Black's early queen sortie with 7...Qa5 creates immediate tension, challenging White's central control and preparing queenside counterplay, while White's prophylactic 8.h3 aims to neutralize Black's tactical threats and continue a plan of steady central expansion. The resulting positions are complex and double-edged, suiting players who enjoy maneuvering and fighting for the initiative in a less-forced, more strategic manner than in mainline KID attacks.",
+      "description": "Black meets White's kingside fianchetto by putting the queen on a5 early, away from the crowded back rank, and hopes to stir up play against the pawn on c4. White's 8.h3 is a useful waiting move: it keeps Black's bishop and knight out of g4 before White expands in the centre with e4. White has more space, and Black relies on piece pressure to stop White from using it in peace.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -64128,10 +64128,10 @@
         "Fight for the e4-square"
       ],
       "common_plans": [
-        "White: Establish central control with e2-e4, challenge Black's queen with moves like Rb1 or a3, and use the space advantage to develop an initiative.",
-        "Black: Prepare the ...b7-b5 pawn break to undermine White's queenside and c4-pawn, while using the queen on a5 to restrain White's development.",
-        "White: Neutralize Black's fianchettoed bishop by controlling the long diagonal and potentially preparing to trade it off.",
-        "Black: Keep the position flexible, often delaying the central ...e5 break in favor of queenside pressure, and be ready to reroute the queen if it comes under attack."
+        "White: Play e4 and Be3 for a broad, well-protected centre, then use Nd2-b3 to drive the queen from a5 and win time.",
+        "Black: Go after the c4-pawn with ...Be6 and ...Qa6, and look for the ...b5 break to loosen White's hold on the centre.",
+        "White: Meet ...Be6 by pushing d5, which gains time by attacking the bishop and blocks its line to the c4-pawn. If Black exchanges pawns there, Nd4 attacks the bishop again and opens the g2-bishop's diagonal.",
+        "Black: Keep ...e5 ready for when White has played e4, and develop the last knight with ...Nbd7. If the queen is attacked on a5, it can go back to c7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:07:16.553Z"

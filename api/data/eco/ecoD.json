@@ -40429,7 +40429,7 @@
       "icsbot": "Alekhine Variation, QGA "
     },
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted is a dynamic and provocative system for Black. By immediately pinning the f3-knight with 4...Bg4, Black challenges White's central control and seeks to create immediate tactical complications. The resulting positions are strategically complex, revolving around White's attempts to break the pin and Black's efforts to exploit it, making it ideal for players who enjoy fighting for the initiative from the outset.",
+      "description": "Black has taken the pawn on c4 but doesn't try very hard to keep it. Instead the bishop comes out to g4, pinning White's knight to the queen before ...e6 can shut the bishop in. White wins the pawn back with the bishop and has a small lead in development and more pawns in the centre. Black's position is sound, but the b7-pawn has lost its defender, and White can often go after it with the queen.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -40470,10 +40470,10 @@
         "Developmental race"
       ],
       "common_plans": [
-        "White: Break the pin with 5.Bxc4 e6 6.h3, recapture the c4-pawn, and use the central space advantage to develop.",
-        "Black: Maintain pressure on the f3-knight, complete development with ...e6 and ...Nf6, and prepare the ...c5 pawn break to challenge White's center.",
-        "White: Develop the queenside with Nc3 and a3, preparing to challenge Black's queenside pawn structure if Black plays ...b5.",
-        "Black: Solidify the queenside with ...b5, followed by developing the c8-bishop, often to b7, to control key diagonals."
+        "White: Win the pawn back with Bxc4, then play h3 to ask the g4-bishop where it is going. If it keeps the pin with ...Bh5, Qb3 attacks the b7-pawn that the bishop used to protect.",
+        "Black: Maintain pressure on the f3-knight, complete development with ...e6 and ...Nf6, and prepare the ...c5 pawn break to challenge White's centre.",
+        "White: Castle, play Nc3 and work towards e4, which takes space in the centre and opens the way for the c1-bishop.",
+        "Black: If White plays h3, keep the pin with ...Bh5. If White then chases it with the g-pawn, the bishop drops back to g6 and White's kingside pawns are loosened."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:08:47.604Z"
@@ -123037,7 +123037,7 @@
       "icsbot": "Sokolsky Variation, Grunfeld "
     },
     "analysis_json": {
-      "description": "The Sokolsky Variation is one of the most aggressive and theoretically challenging ways for White to meet the Grünfeld. By sacrificing the exchange with 14. d5, White secures a massive pawn center and launches a dangerous kingside attack, aiming for a quick knockout. This opening leads to a razor-sharp, tactical battle where Black must defend precisely to neutralize the initiative and convert the material advantage, making it ideal for players who thrive on dynamic imbalances and calculated risks.",
+      "description": "The Sokolsky Variation is one of the most aggressive ways for White to meet the Grünfeld. With 14.d5 White offers a rook: Black's bishop on g7 can take the one on a1, and White recaptures the bishop with the queen. White is then the exchange down, but Black has lost the bishop that guarded the dark squares around the king, and White's centre pawns push the other pieces back. Black has to defend carefully for a while before the extra material starts to count.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -123082,8 +123082,8 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Launch a decisive kingside attack using the open f-file, the queen on a1, and the powerful pawn center. Push the e-pawn to e5 to break open Black's kingside defenses. Prevent Black from consolidating and coordinating their pieces.",
-        "Black: Capture the exchange with ...Bxa1 and survive the initial onslaught. Neutralize White's attack by exchanging key attacking pieces. Use the extra material to win the endgame. Create counterplay against White's center and king."
+        "White: After 14...Bxa1 15.Qxa1, meet ...f6 with Bh6 to attack the f8-rook and use the dark squares that the g7-bishop used to guard. Bring the f1-rook to b1 or c1 and keep the d5- and e4-pawns together to cramp Black.",
+        "Black: Take the exchange with 14...Bxa1, then close the long diagonal with ...f6 and drop the e6-bishop back to d7. Look for a queen trade, for example with ...Qb6+, because the extra exchange counts for most in an endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:21:23.335Z"

@@ -8432,7 +8432,7 @@
       "icsbot": "Euwe Variation, Queen Pawn Game "
     },
     "analysis_json": {
-      "description": "The Euwe Variation, Modern Line is a sharp and provocative response to the Levitsky Attack. Black immediately challenges White's early bishop development with a direct counter-attack on the b2 pawn, steering the game into tactical and double-edged territory. This opening is perfect for dynamic players who enjoy seizing the initiative and creating concrete problems for their opponent from the very beginning.",
+      "description": "White has brought the bishop out to g5 early, which is easy to learn and avoids the big theoretical openings. The drawback is that the bishop no longer protects the queenside, and Black goes straight for that weak spot. After ...h6 pushes the bishop back to h4, the queen comes to b6 and attacks the pawn on b2. White has to spend a move guarding it or offer it as a gambit. Black's structure is sound, so this is a comfortable way to meet the line.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -8471,8 +8471,8 @@
         "Provoking Weaknesses"
       ],
       "common_plans": [
-        "White: Defend the b2 pawn (e.g., with b3 or Qc1), complete development, and use the h4-bishop to create kingside pressure.",
-        "Black: Maintain queenside pressure with the queen, develop pieces (Nf6, Bf5), and challenge White's central setup, aiming to prove the h4-bishop is misplaced."
+        "White: Guard the b2-pawn with b3 or Qc1, then develop with e3, Bd3 and O-O.",
+        "Black: Keep the queen's pressure on the b2-pawn, develop with ...Bf5, ...e6 and ...Nd7, and later challenge the centre with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:43:21.547Z"
@@ -29653,7 +29653,7 @@
     "name": "Slav: Accepted, 5.Ne5",
     "scid": "D15p",
     "analysis_json": {
-      "description": "The 5.Ne5 variation of the Accepted Slav is a sharp and ambitious system where White immediately challenges Black's central setup. By placing a knight aggressively on e5, White aims to seize the initiative, often leading to dynamic and tactical middlegames. This opening is perfect for players who enjoy complex, double-edged positions and are not afraid to engage in a theoretical battle right from the start.",
+      "description": "In the main line of the Slav Accepted White stops ...b5 with a4 and only later thinks about winning the pawn back. Here White skips that and jumps to e5 with the knight at once. From there it attacks the pawn on c4 and clears the way for f3 and e4. The risk is that Black gets to play ...b5 and hang on to the extra pawn. White then has to show that the active knight and bigger centre are worth it. It's a less common choice, but a lively one.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -29696,10 +29696,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Push for a quick e2-e4 to dominate the center, often after playing a4 to restrain Black's ...b5.",
+        "White: Push for a quick e2-e4 to dominate the centre, often after playing a4 to restrain Black's ...b5.",
         "Black: Challenge the e5-knight with ...Nbd7 or hold the c4-pawn with the sharp ...b5, leading to a queenside space advantage.",
-        "White: Recapture on c4 with the bishop (after e3) and use the active pieces to pressure Black's position.",
-        "Black: Complete development, often fianchettoing the light-squared bishop after ...b5 and ...Bb7, and seek counterplay against White's center."
+        "White: Win back the c4-pawn with the knight, or with the bishop after e3, before Black can support it.",
+        "Black: After ...b5, develop with ...e6 and ...Bb7, and prepare ...c5 to open the bishop's diagonal and attack the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:09:29.201Z"

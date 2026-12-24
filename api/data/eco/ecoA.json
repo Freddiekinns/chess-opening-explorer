@@ -89109,7 +89109,7 @@
     "name": "Old Benoni: Czech, 3.e4 d6 4.Nc3 Be7 5.Nf3",
     "scid": "A44x",
     "analysis_json": {
-      "description": "The Czech Benoni is a highly strategic and solid defense where Black creates a locked central pawn structure, ceding a space advantage to White. Unlike its more aggressive cousin, the Modern Benoni, this opening leads to a slower, maneuvering game focused on long-term plans and pawn breaks. It's an excellent choice for patient, strategic players who are comfortable defending a slightly cramped but resilient position and waiting for the right moment to counter-attack, often with the ...f5 pawn break.",
+      "description": "The Czech Benoni locks the centre completely. Black's pawns on c5, d6 and e5 form a solid wall, and in return White gets more space. Because nothing can be captured in the middle, there's time to move pieces to better squares, and the game is about who prepares a pawn break first. White hasn't played c4 in this version, which leaves that square free for a knight. Black's position is cramped, but it's hard to attack.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -89151,10 +89151,10 @@
         "Queenside Expansion (White)"
       ],
       "common_plans": [
-        "White: Queenside expansion with a3-b4 to gain space and create targets.",
-        "White: Preparing the f2-f4 pawn break to challenge Black's e5-pawn and open the f-file.",
-        "Black: The counter-thrust ...f7-f5 to challenge White's center and create kingside chances.",
-        "Black: Solidifying the kingside with ...Nf6, ...0-0 and maneuvering pieces for a potential attack."
+        "White: Reroute the knight with Nf3-d2-c4 to press on the d6-pawn, and use a4 to keep Black from chasing it with ...b5.",
+        "White: Open the queenside with a3 and b4, attacking the c5-pawn at the front of Black's chain.",
+        "Black: The counter-thrust ...f7-f5 to challenge White's centre and create kingside chances.",
+        "Black: Develop with ...Nf6 and ...O-O, then regroup with ...Ne8, ...g6 and ...Ng7 to get ready for ...f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:13:09.535Z"
@@ -138964,7 +138964,7 @@
     "name": "Dutch: Staunton Gambit, 3.Nc3 g6",
     "scid": "A82",
     "analysis_json": {
-      "description": "A modern and flexible response to the Staunton Gambit where Black prepares a fianchetto instead of immediately developing the knight. By playing 3...g6, Black aims to control the long diagonal with the bishop on g7, creating a dynamically unbalanced game. White will fight for the initiative and central control, while Black seeks to consolidate and use the power of the fianchettoed bishop for long-term counterplay. This opening is ideal for strategic players who are comfortable navigating sharp, complex positions with subtle imbalances.",
+      "description": "White offers a pawn to open the centre against the Dutch, and Black declines to hang on to it. Instead Black prepares to put the bishop on g7, where it will press on White's pawn on d4. White normally takes back on e4 and has easy development and a little more space. Black's king is slightly less secure without the f-pawn, and the pawn on g6 gives White something to attack. It's a calmer reply than trying to keep the extra pawn.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -139007,8 +139007,8 @@
         "Kingside Weaknesses"
       ],
       "common_plans": [
-        "White: Recapture on e4 (usually with Nxe4), complete development, use the open e-file for pressure, and try to exploit the potential weaknesses around Black's king.",
-        "Black: Complete the fianchetto with ...Bg7, challenge White's center with moves like ...d5 or ...c5, neutralize White's initiative, and use the g7-bishop for long-range pressure and counter-attacks."
+        "White: Recapture with Nxe4, develop with Nf3 and Bd3, and use h4-h5 to attack the g6-pawn.",
+        "Black: Play ...Bg7 to press on d4, gain time on a knight on e4 with ...d5, and castle quickly."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:48:13.058Z"
@@ -144392,7 +144392,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 e6",
     "scid": "A87",
     "analysis_json": {
-      "description": "The Leningrad Dutch with 7...e6 is a highly strategic and flexible system where Black combines the characteristic Dutch f5-pawn with a King's Indian fianchetto. This variation creates a solid, if slightly passive, central structure, preparing to challenge for the e5-square and often launching a long-term kingside attack. It's an ideal choice for sophisticated players who thrive in complex, closed positions and enjoy executing deep strategic plans over quick tactical skirmishes.",
+      "description": "Black combines the Dutch pawn on f5 with a King's Indian bishop on g7. The small move ...e6 is a quiet choice here. It keeps White's pieces out of d5 and leaves Black free to decide later whether to push on to e5. The drawback is that the e-pawn can become weak if the centre opens. White has more space and will usually aim for e4. Black hopes to finish development first and then play on the kingside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -144433,9 +144433,9 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "Black: Prepare the ...e5 pawn break, often supported by ...Qe8, to challenge White's center and liberate the Bg7.",
-        "White: Control the center, particularly the e4-square, and prepare the e2-e4 push to open the position.",
-        "Black: Initiate a kingside attack with moves like ...h6 and ...g5, using the f-pawn as a hook.",
+        "Black: Prepare the ...e5 pawn break, often supported by ...Qe8, to challenge White's centre and liberate the Bg7.",
+        "White: Prepare e4 with Re1 or Qc2, open the centre, and then put pressure on the e6-pawn.",
+        "Black: Gain kingside space with ...h6 and ...g5, then bring the queen over with ...Qe8-g6.",
         "White: Expand on the queenside with moves like b4 and Rb1 to create a second front and exploit Black's slightly cramped position."
       ],
       "version": "1.0",

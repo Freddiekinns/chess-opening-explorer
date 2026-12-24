@@ -54094,5 +54094,65 @@
     "verdict": "fixed",
     "contentHash": "2a06a9359426650b",
     "notes": "White's e-pawn is on e2, and the main point of 10.Bd2, Ba5 against c7, was missing, as was Black's ...Be4."
+  },
+  "rnbqkbnr/ppp1ppp1/8/3p3p/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "bfcdf656a1b75f62",
+    "notes": "...h5 doesn't prevent Bg5; it makes it easier, because ...h6 is no longer possible."
+  },
+  "rnbq1rk1/ppp3bp/3ppnp1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "77b2a4a99f4aec1e",
+    "notes": "The drawback of 7...e6 (a slow, slightly weak e-pawn) was missing; plan 3's f-pawn 'hook' was wrong."
+  },
+  "rn1qkb1r/p1pp1ppp/bp2pn2/8/2PP4/P4N2/1P2PPPP/RNBQKB1R w KQkq - 1 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "dbaad288b8f6e45b",
+    "notes": "Overview was generic; the point of ...Ba6 (making White commit to a defence of c4) and the follow-up ...Bb7 with ...c5 are now explained."
+  },
+  "rnbqk1nr/pp2bppp/3p4/2pPp3/4P3/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 3 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "43c8fbf1f309b799",
+    "notes": "f2-f4 is blocked by the f3-knight, and the text missed that with no pawn on c4, White's knight can use that square against d6."
+  },
+  "rn1qkb1r/pp2pp1p/2p2p2/5b2/3P4/2P2N2/PP3PPP/R1BQKB1R b KQkq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1e145a852c6e22c2",
+    "notes": "Plan 2 developed a bishop that is already on f5; the g-file is half-open, not open. Plans 1 and 4 made concrete."
+  },
+  "rnbq1rk1/pp2ppbp/3p1np1/2p5/2PPP3/2N1BN2/PP3PPP/R2QKB1R w KQ - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b4db26f23d208319",
+    "notes": "Overview was generic; it now explains the pawn offer after 7.dxc5. Plan 2 spelling only."
+  },
+  "r1bq1rk1/pp2ppbp/n2p1np1/2p5/2PPP3/2N2N2/PP2BPPP/R1BQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4a99c77510b61e65",
+    "notes": "After dxc5 the a6-knight recaptures and becomes active, so it isn't White's way to exploit it; plans now give the knight's two routes."
+  },
+  "rnbq1rk1/p3bppp/1pp1pn2/3pN3/2PP4/2N3P1/PP2PPBP/R1BQ1RK1 b - - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e7c6c7fc8a897249",
+    "notes": "The g2-bishop doesn't target b6; it presses on d5 and c6. Plan 4's exchange 'for White's c4-pawn' was wrong. Spelling in plan 2."
+  },
+  "r1bqk1nr/ppp2ppp/2n5/1Bbpp3/4P3/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "4c56ba6b2b4afb7e",
+    "notes": "The text never said how White wins the pawn: Nxe5 works because the c6-knight is pinned. Black's ...Qg5 and White's reply O-O are now given."
+  },
+  "rnbqkbnr/ppppp2p/6p1/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c38f3f29465c10b5",
+    "notes": "Overview was generic; it now says that the pawn normally goes back. Plans name Nxe4, h4-h5 and ...d5."
   }
 }

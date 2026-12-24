@@ -7728,7 +7728,7 @@
     "name": "Catalan: Closed, 6.O-O c6 7.Nc3 b6 8.Ne5",
     "scid": "E06",
     "analysis_json": {
-      "description": "This variation of the Closed Catalan is a modern and ambitious approach for White, defined by the provocative 8.Ne5. By placing a knight on this powerful central outpost, White immediately creates tension and challenges Black's solid setup, aiming to cramp the opponent and seize the initiative. The resulting game is a complex strategic battle, ideal for sophisticated players who enjoy maneuvering, understanding subtle positional nuances, and fighting for long-term advantages.",
+      "description": "White plants a knight on e5 before Black's queenside is ready. From there it attacks the pawn on c6, and it also clears the way for the bishop on g2 to look at d5. Black has to be careful for a move or two, because the long diagonal runs all the way to the rook in the corner. If Black gets the bishop out and trades or chases the knight, the position settles down. White usually keeps a little more space.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -7770,9 +7770,9 @@
       ],
       "common_plans": [
         "White: Support the Ne5 knight with f2-f4, preparing a kingside expansion and restricting Black's pieces.",
-        "Black: Neutralize the Ne5 knight, typically via ...Nfd7, and prepare the ...c6-c5 pawn break to challenge White's center.",
-        "White: Use the g2-bishop to exert long-term pressure on Black's queenside, often targeting the b6 pawn.",
-        "Black: Develop the light-squared bishop to b7 to fight for the long diagonal or to a6 to exchange for White's c4-pawn."
+        "Black: Neutralise the Ne5 knight, typically via ...Nfd7, and prepare the ...c6-c5 pawn break to challenge White's centre.",
+        "White: Prepare e4 to open the long diagonal, so that the g2-bishop puts pressure on d5 and c6.",
+        "Black: Develop the light-squared bishop to b7 to support the centre, or to a6 to attack the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T22:58:46.511Z"
@@ -18080,7 +18080,7 @@
     "name": "Queen's Indian: Petrosian, 4...Ba6",
     "scid": "E12g",
     "analysis_json": {
-      "description": "The Petrosian Variation with 4...Ba6 is a modern and highly respected response within the Queen's Indian Defense. Black immediately challenges White's central pawn on c4, leading to a strategically complex game where piece activity and precise move orders are paramount. This opening is ideal for sophisticated players who enjoy fighting for the initiative and understanding the nuances of hypermodern defenses.",
+      "description": "White's a3 was meant to keep Black's bishop off b4 and prepare a big centre. Black answers by attacking the pawn on c4, which White now has to protect. Every way of doing it has a small drawback. The queen can go to c2, for example, but then it no longer protects d4. Once White has committed, Black often drops the bishop back to b7 and fights for the centre with ...c5. It's a popular line with plenty of life in it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -18119,8 +18119,8 @@
         "Prophylaxis vs. Initiative"
       ],
       "common_plans": [
-        "Black's Plan: Exert immediate pressure on the c4-pawn, often forcing concessions. Prepare a central break with ...c5 or ...d5 to challenge White's space advantage and activate the rest of the pieces.",
-        "White's Plan: Defend the c4-pawn (e.g., with 5. Qc2 or 5. b3), complete development, and aim to control the key e4-square. White seeks to prove that Black's bishop on a6 is a long-term liability rather than a strength."
+        "Black: Keep attacking the c4-pawn. If White's queen goes to c2 to protect it, return with ...Bb7 and hit d4 with ...c5, since the queen no longer defends that pawn.",
+        "White: Defend c4 with Qc2 to support a quick e4, or with b3 for a quieter game, and follow up with Nc3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:27:07.952Z"
@@ -91173,7 +91173,7 @@
     "name": "King's Indian: Larsen, 6...c5",
     "scid": "E90h",
     "analysis_json": {
-      "description": "The Larsen variation with 6...c5 is a sharp and ambitious way for Black to challenge White's classical setup in the King's Indian Defense. Instead of preparing the traditional ...e5 break, Black immediately strikes at the center, aiming to create dynamic, unbalanced positions. This line often leads to open, tactical battles or transposes into Benoni-like structures, making it ideal for aggressive players who thrive on initiative and are comfortable with complex, double-edged middlegames.",
+      "description": "Black attacks d4 with the c-pawn instead of preparing the usual ...e5. It looks as if the pawn on c5 can simply be taken, and it can: after trades on c5 and d8, White's bishop picks up a pawn. Black gets active pieces and easy development for it, and that has proved to be decent value. White can also decline by pushing the d-pawn to d5, which gives a Benoni type of game with more space for White.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -91216,7 +91216,7 @@
       ],
       "common_plans": [
         "Black: Immediately challenge the d4-pawn, often sacrificing a pawn after 7.dxc5 dxc5 8.Qxd8 Rxd8 9.Bxc5 for rapid development and long-term pressure. If White plays 7.d5, Black proceeds with Benoni plans involving a queenside pawn expansion (...a6, ...b5).",
-        "White: Either accept the challenge with 7.dxc5, aiming to consolidate the extra pawn and neutralize Black's activity, or play 7.d5 to transpose into a favorable Benoni where the Be3 supports the center and prepares for a kingside attack."
+        "White: Either accept the challenge with 7.dxc5, aiming to consolidate the extra pawn and neutralise Black's activity, or play 7.d5 to transpose into a favourable Benoni where the Be3 supports the centre and prepares for a kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:59:45.643Z"
@@ -93049,7 +93049,7 @@
     "name": "King's Indian: Kazakh Variation, 7.O-O c5",
     "scid": "E91m",
     "analysis_json": {
-      "description": "The Kazakh Variation is a modern and flexible approach to the King's Indian Defense, characterized by the unusual knight maneuver 6...Na6. Instead of preparing a direct kingside assault, Black focuses on challenging White's center with ...c5, creating a complex strategic battle. This opening is perfect for sophisticated players who enjoy outmaneuvering opponents in less-trodden theoretical paths and thrive in positions where understanding pawn structures and piece coordination is paramount.",
+      "description": "The knight on a6 looks misplaced, but it has two good jobs. If White closes the centre with d5, the knight goes to c7 and helps Black push the b-pawn. If White takes on c5 instead, the knight can recapture and land on a fine square. Black has given up the usual kingside attack for play in the centre and on the queenside. White has more space and will normally push the d-pawn and try to keep Black's pieces tied up.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93092,9 +93092,9 @@
         "Control of Key Squares (b4, c5)"
       ],
       "common_plans": [
-        "Black's Plan: Reroute the knight via ...Nc7 to support the center and prepare a queenside expansion with ...a6 and ...b5. Alternatively, Black can play for the ...e5 pawn break to liquidate the center.",
-        "White's Plan: Push d5 to gain a space advantage and create a classic KID central bind, aiming for a queenside attack. Alternatively, White can play dxc5, aiming to pressure the d6-pawn and exploit Black's slightly passive knight on a6.",
-        "Both sides fight for control of the center. The resolution of the tension (e.g., d5, dxc5, or ...cxd4) dictates the nature of the entire middlegame."
+        "Black: After d5, bring the knight round with ...Nc7 to support ...b5, and challenge the d5-pawn with ...e6.",
+        "White: Push d5 to gain space, use a4 to hold back ...b5, and prepare the e5 push in the centre.",
+        "Black: If White takes on c5, recapture with the a6-knight, which then attacks the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:10:49.439Z"

@@ -24,8 +24,8 @@ prototype adds `playthrough_played`.
 
 The old practice mode played short lines on ("the 'Move 1 of 1' problem", up to
 six plies). The play-through was given the page's named moves only, so the
-extension went when it was switched on, 12-15. No review caught it: every walk
-used a long line.
+extension went when it was switched on, 12-15. The reviews missed it: the
+walks named in the journal used longer lines.
 
 Over 90 days, 210 of 365 opening pages viewed are under 8 plies, with 54 of the
 74 practice starts counted by person and page.
@@ -43,8 +43,11 @@ Noa Gambit; the level's rule goes to the Italian at 1400 and the Ruy Lopez at
 2200. The level's rule was picked because it is what the learner will meet.
 94 of 209 pages stay as they are: nothing named and common follows.
 
-With the longer line's own test step, pages with a test go from 58 to 89 of 209
-at 1400 (57→79, 56→80 and 53→77 at the other levels).
+The table is before the critic's fixes. The prototype also needs two added moves,
+so either side has one to play: 88 of the 209 pages get a longer line at 1400
+(78, 95 and 97 at the other levels). Pages with a test go from 58 to 86 at 1400
+(57 to 76, 56 to 77, 53 to 75), and no side loses one. The rest stay as they
+are: nothing named and common follows. The Bishop's Opening is one of them.
 
 `extend.mjs` counts the old rule; both take the page list from the analytics
 skill, which isn't committed.

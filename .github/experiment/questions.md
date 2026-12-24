@@ -25,6 +25,12 @@ and linking it. Round 1's questions are in
   there's no answer by Monday 2026-12-28, I'll make it release-ready behind
   its flag. Merging and switching on stay with the owner.
 
+- **8. 2026-12-24 — phone test of #309, longer practice lines
+  (`?lab=longer`).** On a main opening, is the line it picks one you'd want to
+  practise? If there's no answer by Monday 2026-12-28, I'll make it
+  release-ready behind its flag, ahead of #306. Merging and switching on stay
+  with the owner.
+
 ## Decided
 
 - **[local] 2026-12-23 — the move explorer is under way, outside the

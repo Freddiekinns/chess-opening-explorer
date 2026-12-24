@@ -371,12 +371,15 @@ Sicilian, Caro-Kann) and presses Practice, today over in one or two moves. It
 goes on with the moves their level plays most, up to six, and tests that line.
 Rests on: the added moves being sound and named. Kill: more than a few lose a
 pawn (1 of 382 does), or finishers of longer lines fall away
-(`playthrough_played` against `playthrough_start`). Status: `prototype`,
-`?lab=longer`.
+(`playthrough_played` against `playthrough_start`). Status: `prototype`
+([#309](https://github.com/Freddiekinns/chess-opening-explorer/pull/309), `?lab=longer`).
+Open: when the top named move dead-ends after one, try the next (Bishop's
+Opening, critic).
 
 **35. A ladder up one opening.** The finish's next line starts where this one
-ended, so "next" three times is a repertoire line learned in phrases. Rests on
-34's `next`. Kill: nobody presses next twice in a visit. Status: `untested`.
+ended, so "next" three times is a repertoire line learned in phrases. 34 offers
+the fork first instead, as one move on is often only the opponent's; a ladder
+would need whole phrases. Kill: nobody presses next twice in a visit. Status: `untested`.
 
 **36. Pick your reply first.** On 1.e4 as Black, ask "which defence do you want
 to learn?" (three, with shares) and practise that one. 34 picks for them. Kill:

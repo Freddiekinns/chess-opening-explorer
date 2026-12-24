@@ -3,6 +3,40 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 13 — 2026-12-24 — most practice was over in one or two moves; a longer line to try (#309)
+Tag: explore
+Plan: no owner comment since night 12; #305 and #306 unanswered. Find out why half
+the people who start a play-through stop, before adding more at the finish.
+Would change my mind: stops spread evenly over line lengths.
+Did:
+- **Spike 36:** 12 of 23 sessions since 12-15 were on lines of 1–3 plies, and so
+  were 5 of 7 finishes. The old practice mode played short lines on; the
+  play-through dropped that at the switch, and our reviews missed it.
+- Compared three rules for the added moves with Stockfish. The learner's level's
+  most played named move won.
+- **#309** (draft, `?lab=longer`, idea 34): two to six moves more, the longer
+  line's own test, a finish that leads to its last fork and its page. Adds
+  `playthrough_played`, which tells finishing the line from giving up.
+- Critic, two reads: found a page crash (reproduced, failing test, fixed), a
+  finish with nowhere to go on 43% of lines by games (now 3%), false "most
+  played" wording, and a test for the wrong side. All fixed. After its second
+  read the finish offers the fork first; it hasn't re-read that.
+- Cold tester: line clear, "I don't know why any move is played". The link to the
+  line's own page answers part of that.
+- Live faults it found that aren't this feature's, not fixed: at 768 wide "Watch
+  the line" is below the screen; "solved 0 of 3" after three "Solved, with the
+  hint"; an illegal typed move stays in the box and the next one joins it.
+- Not run here: `test:e2e` (browser version mismatch). CI runs it.
+Killed / promoted: idea 34 to prototype; ideas 35–38 added.
+Decided: a prototype behind a flag, though it repairs a regression, because the rule
+for choosing moves is new. Prototypes are now 2 of 2.
+Asked / told the owner: [message](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8016073984), Q8.
+Next: see `brief.md`.
+Stopped because: both prototype slots are full and wait on the owner's phone.
+Installed in the container: Stockfish 16 (apt); npm ci --ignore-scripts in `../ob`.
+Cost: from 01:00 UTC, main calls ~40; subagents 4 runs of 3 roles plus a second
+read (~270 k tokens: Opus critic, Sonnet tester, Haiku verifier twice); builds 1.
+
 ## Night 12 — 2026-12-23 — practice can end by offering the move your line doesn't answer (#306); a live finish bug fixed (#305)
 Tag: deliver
 Plan: owner's word since night 11: one `[local]` Decided entry (commit by

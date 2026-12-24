@@ -26879,7 +26879,7 @@
     "name": "French: Winawer, Petrosian, 5.Bd2",
     "scid": "C16g",
     "analysis_json": {
-      "description": "A subtle and highly strategic interpretation of the Winawer, championed by World Champion Tigran Petrosian. Black's unusual 4...Qd7 is a deep, prophylactic move designed to solve the long-term problem of the light-squared bishop (via ...b6 and ...Ba6) and challenge White's central clamp without incurring typical structural weaknesses. The resulting game is a complex, maneuvering battle, ideal for patient, strategic players who enjoy outwitting their opponents through deep planning and understanding of pawn structures.",
+      "description": "This is a stubborn, closed version of the Winawer French that Tigran Petrosian liked to play. Black's queen move looks clumsy because it blocks the bishop on c8, but it has a point. If White's queen comes to g4 to attack g7, Black can answer with the f-pawn and the queen on d7 guards g7 along the rank. The bishop on c8 will come out the other way, through a6. White has more space and no weaknesses. Black accepts a cramped but solid position and plays for the long game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -26920,10 +26920,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black: Prepare the ...b6 and ...Ba6 maneuver to trade the problematic light-squared bishop.",
+        "Black: Prepare the ...b6 and ...Ba6 manoeuvre to trade the problematic light-squared bishop.",
         "White: Solidify the central space advantage, often playing Qg4 to pressure Black's kingside.",
         "Black: Execute the ...c5 pawn break to undermine White's d4-e5 pawn chain.",
-        "White: Develop harmoniously and prepare a potential kingside attack while restricting Black's counterplay."
+        "White: Gain space on the kingside with Nf3 and h4-h5, because Black's pieces are slow to reach that side of the board."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:17:14.547Z"
@@ -41326,7 +41326,7 @@
       "icsbot": "Horwitz Gambit, Bishop "
     },
     "analysis_json": {
-      "description": "The Horwitz Gambit is a rare and aggressive pawn sacrifice in the Bishop's Opening, designed to disrupt White's smooth development and seize the initiative. Black immediately challenges White's control of the center, aiming for rapid piece activity and long-diagonal pressure, often with a follow-up of ...Bb7. This opening leads to sharp, unbalanced positions and is perfect for creative, tactical players who enjoy fighting for dynamic compensation from the very first moves.",
+      "description": "The Horwitz Gambit is a rare idea with a clear purpose. Black offers the b-pawn to drag White's bishop or knight away from the centre, and then plans to play ...c6 and ...d5 with gain of time. It's a cousin of the Evans Gambit, with colours reversed. The trouble is that the pawn is a real one and White can keep it without great danger. If White declines by retreating the bishop, Black pushes the b-pawn again and gets a comfortable game, so taking is the better test.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -41369,10 +41369,10 @@
         "Fighting for Central Squares"
       ],
       "common_plans": [
-        "For Black: Develop the light-squared bishop to b7 to pressure White's e4-pawn and kingside, using the open files for counterplay.",
-        "For White: Accept the gambit with Bxb5 and try to consolidate the material advantage while neutralizing Black's initiative.",
-        "For White: Decline with Bb3, maintaining a solid structure and continuing with normal development.",
-        "For Black: Castle quickly and use active pieces to create immediate threats against White's position before they can organize."
+        "Black: If White captures on b5, play ...c6 to hit the capturing piece and then ...d5 to seize the centre.",
+        "White: Accept with Bxb5, drop the bishop back when it is attacked, and castle early so that an open centre isn't dangerous.",
+        "White: Declining with Bb3 is safe, but expect ...b4, which pushes the c3-knight away from the defence of e4.",
+        "Black: Once ...d5 is in, guard the e5-pawn with ...Bd6 and castle, then push the e-pawn on to chase a white knight from f3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:24:30.578Z"
@@ -124616,7 +124616,7 @@
     "name": "Spanish: Centre Attack, 5...Nxd4",
     "scid": "C77l",
     "analysis_json": {
-      "description": "The Centre Attack with 5...Nxd4 is a sharp and less-traveled sideline in the Ruy Lopez where Black immediately challenges White's central ambitions. By trading knights, Black aims to disrupt White's plans and create a dynamic, unbalanced game. This opening leads to concrete, tactical positions where White's central queen can be either a powerful asset or a vulnerable target, making it ideal for players who enjoy tactical skirmishes and getting their opponents out of their main preparation.",
+      "description": "White has opened the centre early in the Ruy Lopez, and Black has taken on d4 with the knight instead of the pawn, which is the less common choice. After White recaptures, Black's e-pawn lands on d4 and the f6-knight can be hit by e5. That gives White the easier game. There is a trap to know, though. If White's queen takes on d4 too soon, Black can chase it with the c-pawn and then use the queenside pawns to shut in the bishop on a4.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -124657,8 +124657,8 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: After Nxd4 and Qxd4, use the central queen to control key squares, complete development with O-O and Re1, and prepare to use the space advantage to build an attack.",
-        "Black: Challenge White's central control and queen with moves like ...b5, ...Bb7, and ...c5. Aim for rapid development and create counterplay against the e4-pawn and the exposed white queen."
+        "White: Play Nxd4 and, once Black's e-pawn has taken back, push your own e-pawn to e5 to drive the f6-knight away before regaining the pawn.",
+        "Black: After the knights are traded, if White's queen takes the pawn on d4, hit it with ...c5 and follow with ...b5 and ...c4 to trap the bishop on a4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:47:41.619Z"

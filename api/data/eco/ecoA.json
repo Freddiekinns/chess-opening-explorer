@@ -70021,7 +70021,7 @@
     "name": "English: Symmetrical, 5.Nf3 e5 6.O-O Nge7 7.d3 O-O 8.a3",
     "scid": "A37y",
     "analysis_json": {
-      "description": "The Symmetrical English with ...e5 leads to a sophisticated and strategic battle, often resembling a mirror image in the early stages. The game's character revolves around the subtle fight for control of the central d5 square, with both sides maneuvering patiently to gain small advantages. This opening is perfect for strategic players who enjoy complex positional struggles and long-term planning over immediate tactical fireworks.",
+      "description": "Black has broken the mirror of the Symmetrical English with a pawn on e5. It takes space in the centre, but no black pawn can guard the d5-square from e6 any more, so White's knights would love to settle there. White's last move shows another idea, which is to push the b-pawn to b4 and chip away at c5. Black can slow that down with a pawn on a5, or look to the kingside. It's an unhurried game where knights are often worth more than bishops.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -70064,9 +70064,9 @@
       ],
       "common_plans": [
         "White's primary plan involves preparing and executing the b2-b4 pawn break to challenge Black's c5-pawn and gain queenside space, often preceded by Rb1.",
-        "Black aims to consolidate control over the d5 square, typically with ...d6, and prepare to meet White's queenside ambitions with moves like ...a6 or ...Rb8.",
-        "Both sides maneuver their pieces to optimal squares, with White often rerouting the knight via Ne1-d3 to influence the center, while Black's Nge7 is flexible for kingside (...f5) or queenside support.",
-        "A long-term battle ensues where the player who better understands the subtle shifts in the pawn structure and piece placement will gain a lasting edge."
+        "Black: Play ...d6 and ...Be6 to cover d5, with ...a5 to hold up White's b-pawn.",
+        "White: Play Ne1 and Nc2, where the knight supports b4 and can go on to e3 to watch the centre.",
+        "Black: Push ...f5 to gain space on the kingside, which the knight on e7 leaves free to advance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:06:05.354Z"
@@ -148243,7 +148243,7 @@
       "ct": "Dutch Defense, Classical Variation"
     },
     "analysis_json": {
-      "description": "The Blackburne Attack is a subtle and strategic approach against the Classical Dutch. White's 5.Nh3 is a nuanced move that prepares to control the key f4-square and support a central e4-break, all while keeping the long diagonal open for the powerful fianchettoed bishop. This opening leads to a complex, maneuvering game where understanding pawn structures and long-term plans is paramount, suiting players who appreciate subtle positional battles over immediate tactical fireworks.",
+      "description": "Most players put the king's knight on f3 without thinking. In the Blackburne Attack it goes to h3, because from there it can hop to f4 and look at the pawn on e6. The bishop on g2 also keeps a clear view down the long diagonal. Black has the usual Classical Dutch position, with a pawn on f5 guarding the e4-square and castling next. White would like to break with e4 at some point, and much of the early play is about whether that can be arranged.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -148284,9 +148284,9 @@
         "Fianchetto Bishop Power"
       ],
       "common_plans": [
-        "White: Maneuver the knight to f4, prepare and execute the e2-e4 pawn break, and exert pressure on the long diagonal with Bg2.",
+        "White: Manoeuvre the knight to f4, prepare and execute the e2-e4 pawn break, and exert pressure on the long diagonal with Bg2.",
         "Black: Solidify the kingside with ...O-O, control the e4-square to prevent White's central advance, and prepare a potential kingside attack with moves like ...g5.",
-        "White: Exploit Black's potential kingside weaknesses and the e6-square, often by rerouting pieces to attack that flank.",
+        "White: Use the knight on f4 to attack the e6-pawn, and push d5 to add to the pressure if Black has set up with ...d6.",
         "Black: Complete development with moves like ...d6 or ...d5, and sometimes fianchetto the light-squared bishop with ...b6 and ...Bb7 to counter White's Bg2."
       ],
       "version": "1.0",
@@ -148301,7 +148301,7 @@
     "moves": "1. d4 e6 2. c4 f5 3. g3 Nf6 4. Bg2 Be7 5. Nh3",
     "name": "Dutch Defense: Classical Variation, Blackburne Attack",
     "analysis_json": {
-      "description": "The Blackburne Attack is a subtle and strategic treatment of the Classical Dutch. White's characteristic 5. Nh3 is a flexible move that prepares to support the center from f2 (often for an e4 push) without obstructing the f-pawn. This opening leads to a complex, positional game where long-term planning and understanding pawn structures are paramount, suiting patient players who enjoy maneuvering and accumulating small advantages.",
+      "description": "White's knight looks odd on h3, but it has a good square waiting on f4. From there it attacks the pawn on e6 and keeps out of the way of the bishop on g2. That is the idea behind the Blackburne Attack against the Classical Dutch. Black has to choose a pawn formation: a small centre with ...d6, or the Stonewall with ...d5 and ...c6. The Stonewall is solid but leaves a hole on e5, and White's knight can travel there by way of f4 and d3.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -148340,9 +148340,9 @@
         "Battle of the Bishops"
       ],
       "common_plans": [
-        "White: Maneuver the knight from h3 to f2 to support a central e3-e4 push, control the long diagonal with Bg2, and potentially expand on the queenside.",
+        "White: Play Nf4 to attack the e6-pawn, or continue with Nd3 to control e5 if Black sets up a Stonewall.",
         "Black: Solidify control over the e4-square, often with ...d6 and ...Qe8, and prepare for a potential kingside attack with moves like ...g5.",
-        "Black: Adopt a Stonewall setup with ...d5 and ...c6 to clamp down on the center, restricting White's light-squared bishop.",
+        "Black: Adopt a Stonewall setup with ...d5 and ...c6 to clamp down on the centre, restricting White's light-squared bishop.",
         "White: If Black plays a Stonewall, White often seeks a queenside advantage with moves like b4-b5 to undermine Black's structure."
       ],
       "version": "1.0",
@@ -162981,7 +162981,7 @@
     "moves": "1. d4 Nf6 2. g3 e5",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Ueberlinger Gambit is a rare and aggressive response to White's quiet 2.g3 fianchetto setup. Black immediately challenges the center by sacrificing the e-pawn, aiming to disrupt White's plans, seize the initiative, and create immediate tactical complications. This opening is perfect for dynamic players who enjoy surprise weapons and are comfortable playing with compensation for material in sharp, unbalanced positions.",
+      "description": "The Ueberlinger Gambit is a cheeky answer to a quiet move. White has only prepared to put a bishop on g2, and Black already offers the e-pawn. If White takes it, Black's knight jumps to g4 and goes after the pawn on e5, so the material often comes straight back. The real aim is to drag White out of a comfortable set-up and into a fight. White does a little better with careful play, but anyone hoping for a slow game will be annoyed.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -163023,8 +163023,8 @@
         "Gambit Play"
       ],
       "common_plans": [
-        "Black aims to exploit White's lagging development after 3.dxe5 by playing ...Ng4 or ...Ne4, putting pressure on the e-pawn and central squares. This is often followed by rapid development of the queenside pieces to attack White's vulnerable kingside.",
-        "White's main plan is to accept the gambit, complete the kingside fianchetto with Bg2 and Nf3, and carefully neutralize Black's initiative. The goal is to consolidate the extra pawn and convert the material advantage in the middlegame or endgame."
+        "Black: After 3.dxe5, play ...Ng4 to attack the pawn on e5, and bring the other knight to c6 if White defends it.",
+        "White: Take on e5 and meet ...Ng4 with Nf3. If Black adds ...Bc5 against f2, play e3 before finishing the fianchetto with Bg2 and castling."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T17:41:40.195Z"

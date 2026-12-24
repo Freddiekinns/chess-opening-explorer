@@ -20774,7 +20774,7 @@
     "name": "Alekhine: Modern, Larsen, 5.Nxe5 g6 6.Bc4",
     "scid": "B04h",
     "analysis_json": {
-      "description": "This variation is a sharp and direct attempt by White to punish Black's fianchetto setup in the Alekhine Defense. By placing the bishop on the aggressive c4-square, White immediately creates threats against f7 and d5, aiming for a quick initiative and a tactical battle. This opening suits players who enjoy seizing the initiative and are comfortable navigating sharp, concrete variations where piece activity is paramount.",
+      "description": "White's knight on e5 and bishop on c4 both look at f7, the weakest point near Black's king. The bishop also attacks the knight on d5. Black has started to fianchetto and has to be careful, because finishing it straight away lets White take on f7 with the knight and follow with a queen check on f3. The calm answer is ...c6, which props up the knight and shuts out most of the danger. White then keeps a small lead in space and an active knight.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -20815,8 +20815,8 @@
         "Initiative vs. Counterplay"
       ],
       "common_plans": [
-        "White: Castle short, support the center with c3, and build a kingside attack, often using the queen on e2 and the h-pawn. Maintain pressure on the d5-knight and the f7-pawn.",
-        "Black: Solidify the d5-knight with ...c6, complete the fianchetto with ...Bg7, and challenge White's center. Develop counterplay on the queenside with ...b5 and ...Bb7 or neutralize the c4-bishop with ...Be6."
+        "White: Castle and play Re1, keep the knight on e5 to join the c4-bishop against f7, and look for Qf3 when f7 or the black knight is short of a defender.",
+        "Black: Solidify the d5-knight with ...c6, complete the fianchetto with ...Bg7, and challenge White's centre. Develop counterplay on the queenside with ...b5 and ...Bb7 or neutralise the c4-bishop with ...Be6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:25:12.841Z"
@@ -68932,7 +68932,7 @@
     "name": "Sicilian: Closed, 6.Be3 Rb8 7.Qd2 b5 8.Nge2",
     "scid": "B26j",
     "analysis_json": {
-      "description": "This variation of the Closed Sicilian leads to a strategically complex and double-edged game. White pursues a classic plan of a slow buildup leading to a kingside attack, often involving the f2-f4 pawn push, while Black immediately counters with a queenside expansion initiated by ...Rb8 and ...b5. The resulting middlegame is a tense race, suiting players who enjoy long-term strategic battles where understanding the timing of attack and defense is paramount.",
+      "description": "The Closed Sicilian is a race in slow motion. White leaves the centre shut, lines up the queen and bishop towards h6, and means to push the f-pawn on the kingside. Black is quicker on the other wing. The rook on b8 and the pawn on b5 are ready to kick the knight on c3 with the next push. White's king belongs on the kingside, away from those pawns. Black is very comfortable here, so White has to make the kingside play count.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68973,10 +68973,10 @@
         "Control of the Center"
       ],
       "common_plans": [
-        "White: Prepare and execute a kingside attack with f2-f4-f5, often supported by h4 and piece redeployment (e.g., Nge2-g1-h3).",
-        "Black: Expand on the queenside with ...b4, ...a5-a4 to undermine White's structure and create a passed pawn.",
-        "White: Castle queenside to support the kingside pawn storm and remove the king from the center.",
-        "Black: Utilize the g7-bishop to exert pressure on the long diagonal and aid in the defense of the kingside."
+        "White: Castle kingside and push f4, with f5 to follow, so that the attack rolls while the centre stays closed.",
+        "Black: Push ...b4 to drive the c3-knight back, then follow with ...a5 and ...a4 to open lines on the queenside.",
+        "White: Once Black's g8-knight has moved, play Bh6 to trade the g7-bishop, which guards Black's king and presses on the queenside.",
+        "Black: Put a knight on d4, where the c5-pawn and g7-bishop support it and White's pieces have to work around it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:23:24.376Z"
@@ -82999,7 +82999,7 @@
     "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 O-O 8.Bb3 d6 9.h3 Bd7",
     "scid": "B35p",
     "analysis_json": {
-      "description": "This variation of the Accelerated Dragon leads to a rich and complex strategic battle. By playing 9...Bd7, Black adopts a flexible and patient approach, preparing to challenge White's central control and launch queenside counterplay. The game often revolves around White's attempts to build a kingside attack versus Black's pressure on the d4-knight and the long diagonal, making it ideal for sophisticated players who enjoy maneuvering and long-term planning.",
+      "description": "Both sides have finished most of their development in this Accelerated Dragon, and now they pick their targets. White's bishop on b3 points at f7, and the little move h3 stops a black knight from landing on g4 and bothering the bishop on e3. Black's bishop on d7 is modest but useful. Once Black has traded the c6-knight on d4, the bishop can step to c6 to attack the pawn on e4, or stay put and support a pawn push to b5. White is a touch better, though Black's plan is easy to play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -83040,9 +83040,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Build up a kingside attack, often starting with f2-f4, while maintaining central control. The goal is to open lines towards the Black king.",
-        "Black: Initiate queenside counterplay with ...a6 and ...b5 to attack the e4 pawn. Reroute the c6-knight (often to d7) to challenge the d5-square and prepare for central breaks.",
-        "Black: Utilize the powerful g7-bishop to pressure White's center and queenside, often looking to trade the d7-bishop for one of White's active bishops."
+        "White: Castle kingside and play f4, with f5 next to open lines against Black's king while the b3-bishop aims at f7.",
+        "Black: Expand with ...a6 and ...b5, threatening ...b4 to chase away the c3-knight that defends e4.",
+        "Black: Trade knights on d4 and move the bishop to c6, so that it joins the f6-knight in attacking e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:40:17.866Z"

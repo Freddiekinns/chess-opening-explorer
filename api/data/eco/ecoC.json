@@ -33726,7 +33726,7 @@
       "icsbot": "Crocodile Variation, Center Game "
     },
     "analysis_json": {
-      "description": "The Halasz-McDonnell Gambit is a sharp and aggressive offshoot of the Center Game, where White sacrifices central control for rapid development and attacking chances, reminiscent of the King's Gambit. The Crocodile Variation (5.c3) doubles down on this central ambition, aiming to establish a powerful pawn duo. This opening leads to unbalanced, tactical battles and is perfect for aggressive players who thrive on initiative and are not afraid to take calculated risks.",
+      "description": "White throws the pawns forward here in the spirit of the King's Gambit, and 5.c3 offers a second look at the centre. The idea is to recapture on d4 with a pawn and roll forward. The weak point is the king: with the f-pawn gone from f2, the bishop on c5 eyes g1 and makes castling awkward. Black is already a pawn up and gets the better game with the simple 5...d5. The gambit relies mainly on surprise.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -33768,9 +33768,9 @@
         "Space Advantage"
       ],
       "common_plans": [
-        "White aims to solidify the center with cxd4, use the f-file for a kingside attack, and leverage a space advantage.",
-        "Black seeks to undermine White's center (often with ...d5), exploit the weakened white kingside, and develop rapidly for counterplay against White's exposed king.",
-        "The struggle often revolves around White's ability to consolidate the center before Black's counterattack becomes decisive."
+        "White: If Black plays slowly, take on d4 with the c-pawn, gaining a broad centre and time against the c5-bishop.",
+        "Black: Strike with 5...d5 to break up White's centre before it forms, and answer an advance by the e-pawn with ...Bg4.",
+        "White: Meet 5...d5 with e5 to keep some space, then develop with Be2 and look for a chance to castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:55:44.206Z"
@@ -93365,7 +93365,7 @@
       "chronos": "Evans gambit declined, Cordel variation"
     },
     "analysis_json": {
-      "description": "The Cordel Variation is a solid and strategic way to decline the Evans Gambit. By retreating the bishop to b6, Black sidesteps the wild tactical complications of accepting the pawn, aiming for a more positional game. White still seeks to justify the b4 push by fighting for the initiative and central control, leading to a dynamic struggle where White's activity is pitted against Black's structural soundness.",
+      "description": "The Evans Gambit offers a pawn on b4, and Black turns it down by dropping the bishop back to b6. In the Cordel Variation White follows up by putting the other bishop on b2, where it lines up against the pawn on e5. White has gained some space on the queenside, though the pawn on b4 can also become a target. Black keeps a solid centre and a bishop that points at f2. The game is calmer than the accepted Evans, and Black has no trouble keeping the balance.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -93406,10 +93406,10 @@
         "Long Diagonal Pressure"
       ],
       "common_plans": [
-        "White: Push d2-d4 to open the center, develop pieces rapidly, and create attacking chances against the Black king.",
-        "Black: Play ...d6 to solidify the e5 pawn, challenge White's central control, and develop pieces to safe squares.",
+        "White: Castle and play a4, then push d4 so that the pawn and the f3-knight both attack e5. A trade on e5 then opens the b2-bishop's diagonal.",
+        "Black: Protect e5 with ...d6, then develop with ...Nf6 and castle.",
         "White: Use the a-pawn (a2-a4) to harass the b6 bishop and gain more queenside space.",
-        "Black: Neutralize White's initiative and seek counterplay by exploiting any overextension, often targeting the weakened White queenside."
+        "Black: Meet an advance by White's a-pawn with ...a6, so that the b6-bishop can drop back to a7 and keep its diagonal towards f2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:17:08.710Z"
@@ -100751,7 +100751,7 @@
     "name": "Two Knights: 4.d3 Be7 5.Bb3 O-O",
     "scid": "C55e",
     "analysis_json": {
-      "description": "This variation of the Two Knights Defense leads to a quiet, strategic game characteristic of the Giuoco Pianissimo. By playing 4.d3 and 5.Bb3, White opts for a solid structure, avoiding early tactical skirmishes and aiming to build a lasting positional advantage. This opening is perfect for patient, strategic players who enjoy maneuvering their pieces, understanding subtle pawn structures, and gradually outplaying their opponent in a long-term battle.",
+      "description": "This is a quiet form of the Two Knights Defence that has a lot in common with the slow Italian. With 4.d3 White protects e4 and skips the sharp lines after 4.Ng5. The bishop steps back to b3 early, so that a later ...d5 won't gain time by attacking it, and it still looks at f7. Black has developed sensibly and castled, and can choose between an active ...d5 and a slower ...d6. White usually builds up with c3 and a later d4, so small improvements matter more than quick attacks.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -100792,8 +100792,8 @@
         "Controlling the center"
       ],
       "common_plans": [
-        "White: The classic 'Italian' plan of c3 followed by the d4 pawn break to seize full control of the center.",
-        "Black: Preparing and executing the liberating ...d5 pawn break to challenge White's central grip and equalize.",
+        "White: The classic 'Italian' plan of c3 followed by the d4 pawn break to seize full control of the centre.",
+        "Black: Preparing and executing the liberating ...d5 pawn break to challenge White's central grip and equalise.",
         "White: A slow buildup with moves like Re1, h3, and Nbd2-f1-g3, improving pieces before committing to a central break.",
         "Black: Queenside expansion with ...a5-a4 to disrupt White's b3-bishop and create counterplay."
       ],

@@ -14854,7 +14854,7 @@
     "name": "Bogo-Indian: Gruenfeld Variation",
     "scid": "E11f",
     "analysis_json": {
-      "description": "The Bogo-Indian's Gruenfeld Variation is a dynamic and theoretically significant response where Black immediately challenges White's classical pawn center. By playing ...d5, Black creates immediate central tension, leading to a complex strategic battle that can transpose into structures resembling the Queen's Gambit Declined or the French Defense. This opening is perfect for flexible players who enjoy navigating central pawn breaks and are adept at transitioning between positional maneuvering and sharp, tactical sequences.",
+      "description": "Black's bishop has gone to b4 and back to e7, and White has used the time to build a full pawn centre. Black challenges it straight away with ...d5, so White has to choose between pushing e5, trading pawns and keeping the tension. After e5 the position looks like a French Defence, with White gaining space and Black attacking the pawn chain with ...c5. The knight on d2 is a little passive because it blocks the bishop on c1. That helps to give Black reasonable counterplay.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -14897,9 +14897,9 @@
         "Queenside vs. Kingside Play"
       ],
       "common_plans": [
-        "White's Plan: Solidify the central space advantage, often by pushing e5 to create a French-like structure, and then prepare a kingside attack with f2-f4.",
-        "Black's Plan: Challenge and dissolve White's center via the ...d5 push, often followed by ...c5. If the center closes, seek counterplay on the queenside.",
-        "In positions after exd5 exd5, both sides fight for control of the open e-file and the key d4-square, leading to more tactical piece play."
+        "White: Push e5 to chase the f6-knight and reach a French-style centre, then develop with Bd3 and castle.",
+        "Black: After e5, retreat with ...Nfd7 and attack the pawn chain with ...c5 and ...Nc6.",
+        "White: Or trade with cxd5 first, and after ...exd5 push e5, which leaves the c-file half-open for a rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:09:56.086Z"
@@ -49382,7 +49382,7 @@
     "name": "Nimzo-Indian: Nimzowitsch, 5.Ne2 Ba6 6.a3 Bxc3+",
     "scid": "E45",
     "analysis_json": {
-      "description": "The 5...Ba6 variation of the Nimzo-Indian is a sharp and provocative system where Black immediately challenges White's central setup. By giving up the bishop pair with ...Bxc3+, Black aims to disrupt White's coordination and create structural imbalances, leading to a dynamic and double-edged middlegame. This opening is perfect for ambitious players who thrive on initiative, tactical skirmishes, and creating concrete problems for the opponent from the very beginning.",
+      "description": "In this Nimzo-Indian line White developed a knight to e2 so that a trade on c3 wouldn't spoil the pawns. Black has just made that trade, and White should take back with the knight. Black's other bishop on a6 attacks the pawn on c4, and ...d5 will add to the pressure there. White has the bishop pair and a flexible centre, but the bishop on f1 is tied to protecting c4 for now. The next few moves are mostly about whether White can solve that problem smoothly.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -49425,8 +49425,8 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "Black: Play ...d5 to challenge the center, develop the queenside with ...c5, and use the open files to attack White's potential pawn weaknesses.",
-        "White: Utilize the bishop pair, consolidate control of the center (especially the e4 square), and prove that Black's structural concessions are more significant than their temporary initiative."
+        "Black: Castle and play ...d5 to attack c4, the pawn that the a6-bishop already has in its sights.",
+        "White: Recapture with Nxc3 to keep the pawns healthy, support c4 with b3, and then use the bishop pair as the position opens."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:46:35.764Z"
@@ -77520,7 +77520,7 @@
     "name": "King's Indian: Averbakh, 7.d5 e6 8.Qd2 exd5",
     "scid": "E75g",
     "analysis_json": {
-      "description": "The Averbakh variation with 8...exd5 transforms the game from a typical King's Indian into a Benoni-like structure. White secures a significant space advantage with the d5 pawn, aiming for central control and a potential kingside attack. Black, in turn, accepts a cramped position to generate dynamic counterplay on the queenside, typically revolving around the ...b5 pawn break. This opening leads to a strategically deep and complex struggle, ideal for patient players who excel at maneuvering in closed positions and understanding long-term pawn structure dynamics.",
+      "description": "This Averbakh line moves from the King's Indian into Benoni territory. Black has challenged the pawn on d5 with ...e6 and captured it, so White now has to choose how to take back. Using the c-pawn keeps the game unbalanced, with extra white pawns in the centre and extra black pawns on the queenside. Using the e-pawn leads to a calmer game. White has more space, and the bishop on g5 pins the knight on f6 to the queen, while Black has a strong bishop on g7.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -77562,8 +77562,8 @@
         "Prophylaxis against ...b5"
       ],
       "common_plans": [
-        "White: Solidify the center (often with 9.cxd5), restrain Black's queenside expansion with a4, and slowly build up an attack or exploit the space advantage.",
-        "Black: Prepare and execute the ...b5 pawn break to open lines on the queenside, reroute the f6-knight (e.g., via d7) to support the queenside, and create pressure against White's extended center."
+        "White: Solidify the centre (often with 9.cxd5), restrain Black's queenside expansion with a4, and slowly build up an attack or exploit the space advantage.",
+        "Black: Prepare and execute the ...b5 pawn break to open lines on the queenside, reroute the f6-knight (e.g., via d7) to support the queenside, and create pressure against White's extended centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:25:12.816Z"

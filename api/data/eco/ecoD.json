@@ -33781,7 +33781,7 @@
     "name": "Slav: Dutch, 8...Nbd7 9.Qb3",
     "scid": "D18i",
     "analysis_json": {
-      "description": "This variation of the Slav Defense is a highly theoretical and strategically rich battleground. White's 9.Qb3 immediately poses questions to Black's setup, creating tension by targeting both the b4-bishop and the b7-pawn. The resulting middlegames are complex and nuanced, revolving around central control, pawn structure, and piece activity, making it ideal for well-prepared, strategic players who thrive on deep calculation and long-term planning.",
+      "description": "White's 9.Qb3 asks a direct question in this solid Slav line, because the queen attacks the bishop on b4. The usual answer is 9...a5, which protects the bishop and lets it go on shielding the pawn on b7. Black has developed smoothly, with the light-squared bishop outside the pawn chain. White has more space in the centre and hopes to play e4 one day, or to win the bishop pair by chasing the bishop on f5 with Nh4. The position is close to level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -33821,8 +33821,8 @@
         "Structural imbalances"
       ],
       "common_plans": [
-        "White: Use the queen on b3 to create lasting pressure, prepare the e3-e4 pawn break to seize central space, and resolve the pin on the c3-knight.",
-        "Black: Solidify the queenside (often with ...a5), complete development with ...O-O and ...Qe7, and prepare the counter-thrust ...e5 to challenge White's center."
+        "White: Use Nh4 to trade a knight for the f5-bishop, which gains the bishop pair and removes a piece that controls e4.",
+        "Black: Solidify the queenside (often with ...a5), complete development with ...O-O and ...Qe7, and prepare the counter-thrust ...e5 to challenge White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:31:50.311Z"
@@ -75562,7 +75562,7 @@
     "name": "QGD: Semi-Tarrasch, 7.Bc4 Main Line",
     "scid": "D41t",
     "analysis_json": {
-      "description": "This main line of the Semi-Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position. The game becomes a dynamic and strategic struggle where White uses the IQP as a base for a central and kingside attack, while Black aims to blockade the pawn, exchange pieces, and exploit it as a long-term weakness. This opening is perfect for strategic players who enjoy complex middlegames with clear, opposing plans and an appreciation for the dynamic tension between piece activity and pawn structure.",
+      "description": "This is a main line of the Semi-Tarrasch, and the trade on c3 has changed the pawn structure. White's d-pawn is no longer isolated, because the pawn on c3 supports it. White gets open lines for the rooks and bishops, and good chances against Black's king, which has few defenders near it. Black's position is sound, and ...b6 and ...Bb7 will bring the last bishop into play. The c3- and d4-pawns can become targets in an endgame, so White usually wants to act in the middlegame.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -75605,10 +75605,10 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White's Plan: Use the d4-pawn to support a kingside attack, often involving Qe2, a rook on the e-file, and piece transfers towards the king. The move a4 is often played to restrict Black's queenside counterplay.",
-        "Black's Plan: Blockade the d4-pawn (e.g., with a knight on d5), exchange pieces to reduce White's attacking potential, and aim for a favorable endgame where the isolated pawn becomes a decisive weakness.",
-        "White's Plan: Maintain the initiative and piece activity, preventing simplification. A timely d4-d5 pawn push can open lines and create tactical possibilities.",
-        "Black's Plan: Create counterplay on the queenside, targeting White's c3-pawn and using the semi-open c-file. Control the d5-square to neutralize White's central control."
+        "White: Put the bishop on d3, then play h4 and Ng5 to attack h7, with the queen ready to join in on g4 or h5.",
+        "Black: Play ...b6 and ...Bb7, put a rook on c8, and press on the c3- and d4-pawns.",
+        "White: Once the pieces are ready, use c4 and d5 to open the centre while they are more active than Black's.",
+        "Black: Once ...b6 and ...Bb7 are in, use ...Na5 to control c4 and hold back the c3-pawn, and trade pieces to take the force out of White's attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:14:12.179Z"
@@ -107860,7 +107860,7 @@
     "name": "Neo-Gruenfeld, 5.Nf3 c5",
     "scid": "D73",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 5...c5 is a direct and ambitious response, immediately challenging White's central control. This variation typically leads to open, dynamic positions where piece activity and concrete calculation take precedence over slow maneuvering. It is well-suited for players who enjoy sharp, double-edged battles and are comfortable navigating symmetrical or isolated pawn structures.",
+      "description": "Black wastes no time in this Neo-Grünfeld and hits the centre with both ...d5 and ...c5. Four pawns face each other in the middle, so trades are likely to come soon and the position opens up. Each side has a bishop on a long diagonal, which makes the squares d4 and d5 especially important. White is to move and has a small pull. Black develops easily, though, so the play tends to stay close to equal.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -107901,9 +107901,9 @@
         "Piece Activity over Structure"
       ],
       "common_plans": [
-        "White: Establish control of the d4 square, often accepting an Isolated Queen's Pawn for active pieces and attacking chances. Develop quickly and use the open files to pressure Black's position.",
-        "Black: Challenge White's central control immediately, aiming for active piece play and counter-attacking opportunities. Neutralize White's initiative and exploit any weaknesses around the isolated d-pawn if it arises.",
-        "Both: Fight for the initiative on the open c- and d-files. Maneuver pieces to optimal squares to support central pawns or attack the opponent's."
+        "White: Castle, trade on d5 and recapture on d4 with the knight, which opens the g2-bishop's diagonal towards d5 and b7.",
+        "Black: Recapture on d5 with the knight, castle, and develop with ...Nc6 so that the knight and the g7-bishop both bear on d4.",
+        "White: Or play dxc5, when Black has to spend time winning the pawn back, usually with ...Qa5+."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:01:52.777Z"

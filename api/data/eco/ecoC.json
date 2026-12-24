@@ -23430,7 +23430,7 @@
       "icsbot": "Wolf Gambit, French "
     },
     "analysis_json": {
-      "description": "The Wolf Gambit is a sharp and aggressive line within the MacCutcheon Variation where White sacrifices a central pawn to seize the initiative and accelerate development. This opening leads to highly tactical, double-edged positions where White's activity and attacking potential are pitted against Black's extra material. It is perfectly suited for dynamic players who thrive on complications and enjoy fighting for the initiative right from the start.",
+      "description": "The Wolf Gambit steers the French away from its usual blocked positions. White leaves the pawn on e4 under attack and develops instead, pinning the knight on f6. Black can win a pawn by taking on e4, but White's knights are well placed to win it back, and Black's pieces have to be careful in the meantime. If both sides play accurately, the pawn usually returns and the game settles down.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -23473,10 +23473,10 @@
         "Exploiting Pins"
       ],
       "common_plans": [
-        "White aims to use the development lead to launch a quick attack, often involving moves like a3, f4, and Bd3 to open lines against the Black king before Black can consolidate.",
-        "Black's primary plan is to accept the gambit with 5...dxe4, carefully defend against White's initiative, and aim to consolidate the extra pawn for an endgame advantage.",
-        "White seeks to maintain the pin on the f6-knight and exploit the weakened light squares around the Black king.",
-        "Black often tries to challenge White's control by breaking in the center or on the queenside once the initial storm has been weathered."
+        "White: Play a3 to make the b4-bishop declare itself; if Black has taken on e4 and retreats, exchange with Bxf6 before winning the pawn back with a knight.",
+        "Black: Accept with 5...dxe4, and if White attacks the b4-bishop, drop it back with ...Be7, which also breaks the pin on the f6-knight.",
+        "White: Exchange with Bxf6 at the right moment, because a recapture with the g-pawn loosens Black's kingside.",
+        "Black: Attack the g5-bishop with ...h6, or strike at White's centre with ...c5 once development allows."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:00:37.475Z"
@@ -56255,7 +56255,7 @@
     "moves": "1. e4 e5 2. f4 exf4 3. Nf3 h5",
     "name": "King's Gambit Accepted: Wagenbach Defense",
     "analysis_json": {
-      "description": "The Wagenbach Defense is a rare and provocative response to the King's Gambit, characterized by the move 3...h5. Black's primary idea is to prevent White's knight from jumping to g5, but this comes at the cost of a tempo and creates long-term weaknesses on the kingside. This opening leads to sharp, unbalanced positions where White typically seizes a strong initiative and a central space advantage, making it ideal for aggressive players who enjoy punishing unorthodox play.",
+      "description": "The Wagenbach is a rare answer to the King's Gambit that tries to hold on to the extra pawn in an unusual way. Black wants to play ...h4 and then ...g5, when the pawn on f4 is protected and White can no longer attack the chain with an h-pawn advance. The trouble is that all this takes time. White can stop it straight away with 4.h4, or simply take the centre and develop while Black is moving pawns.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -56297,10 +56297,10 @@
         "Punishing Provocative Play"
       ],
       "common_plans": [
-        "For White: Seize the center with d2-d4, develop rapidly with Bc4 and Nc3, and launch a kingside attack targeting the f7 and h5 pawns.",
-        "For White: Castle quickly to secure the king, connect the rooks, and prepare to use the open f-file for an attack.",
-        "For Black: Attempt to consolidate the kingside, often with ...g6 and ...Bg7, while seeking counterplay on the queenside or in the center if White overextends.",
-        "For Black: Challenge White's center with a timely ...d5 break, even at the cost of a pawn, to relieve pressure and activate pieces."
+        "White: Play h4 at once to stop Black's h-pawn and make ...g5 hard to arrange, then win back the f4-pawn with d4 and Bxf4.",
+        "White: Take the centre with d4, develop with Nc3 and Bc4, and castle so that the rook stands on the half-open f-file.",
+        "Black: If allowed, push ...h4 and then ...g5 to protect the f4-pawn, and follow with ...Bg7 to put pressure on White's centre.",
+        "Black: Challenge White's centre with a timely ...d5 break, even at the cost of a pawn, to relieve pressure and activate the pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:39:52.941Z"

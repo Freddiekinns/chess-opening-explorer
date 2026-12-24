@@ -44243,7 +44243,7 @@
     "name": "Caro-Kann: Panov-Botvinnik, 5...Nc6, Normal Variation, 8.c5 O-O 9.Bb5",
     "scid": "B13z",
     "analysis_json": {
-      "description": "This variation of the Panov-Botvinnik Attack steers the game into highly strategic and complex territory. White's ambitious 8.c5 grabs queenside space and clamps down on the d6-square, shifting the focus from a typical Isolated Queen's Pawn battle to a sophisticated maneuvering game. This opening is ideal for patient, strategic players who excel at understanding pawn structures, long-term planning, and fighting for positional advantages.",
+      "description": "By pushing the pawn to c5, White turns a Panov Attack into a space battle on the queenside. The pawn takes d6 away from Black's pieces, and the bishop on b5 attacks the knight that watches over the e5-square. If White can land a knight there, Black will be cramped for a long time. Black has a sound position and needs to act soon, first by exchanging pieces with a knight jump to e4, and later by hitting the c5-pawn with ...b6.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -44285,8 +44285,8 @@
         "Controlling Key Squares (d6, d5)"
       ],
       "common_plans": [
-        "White aims to solidify the queenside space advantage with a4 and b4, often trying to exchange the light-squared bishop for the c6 knight to weaken Black's control of the center.",
-        "Black seeks to undermine White's pawn on c5 with the ...b6 pawn break, reroute pieces to challenge White's central control (e.g., ...Ne8-d6), and create counterplay against White's extended position."
+        "White: Castle, exchange with Bxc6 at the right moment to give the f3-knight the e5-square, and support c5 with a3 and b4.",
+        "Black: Play ...Ne4 to exchange pieces and ease the cramped position, and undermine the c5-pawn with ...b6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:26:15.355Z"
@@ -70032,7 +70032,7 @@
       "ct": "Sicilian Defense, Hyperaccelerated Pterodactyl"
     },
     "analysis_json": {
-      "description": "This is a sharp and provocative line where Black immediately parts with the fianchettoed bishop to inflict lasting structural damage on White's queenside. The game takes on a highly unbalanced character, pitting White's bishop pair and central presence against Black's long-term pressure on the weak c-pawns. It's an excellent choice for tactical players who thrive on concrete calculation and aren't afraid to create early imbalances.",
+      "description": "Black grabs a pawn here at the price of a good bishop. The fianchettoed bishop has taken on c3, and the queen follows with check, picking up the pawn there. White's c-pawns are split and weak, but Black's dark squares have lost their guardian and the queen is far from home. White must first deal with the check. After that it's a straight choice of values: Black's better pawns against White's bishops and faster development.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -70071,10 +70071,10 @@
         "Early Queen Activity"
       ],
       "common_plans": [
-        "White: Complete development, utilize the bishop pair, and try to open the center with an e4-e5 push to create attacking chances.",
-        "Black: Develop pieces to support an attack on White's weak c-pawns, control the open b-file with a rook, and use the active queen to create constant problems.",
-        "White: Seek a favorable queen trade to transition into an endgame where the bishop pair can be a decisive advantage.",
-        "Black: Prevent White from consolidating and keep the position complex, aiming to win one of the weak c-pawns."
+        "White: Block the check with Bd2, then develop quickly with Bd3 and castling, using the bishop pair and the weak dark squares around Black's kingside.",
+        "Black: Take on c5 with ...Qxc5 after White's block to go a pawn up, and keep the c3-square covered so that the d2-bishop can't settle there.",
+        "White: Put a rook on b1 to press on b7 along the half-open b-file while Black's queenside is undeveloped.",
+        "Black: Develop with ...Nc6 and ...d6, trade queens if possible, and play against the c2-pawn along the half-open c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T07:29:03.580Z"

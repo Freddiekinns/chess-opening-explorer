@@ -52954,5 +52954,65 @@
     "verdict": "fixed",
     "contentHash": "b189576195571465",
     "notes": "The e4-knight and the c4 break, the heart of the line, were missing, as was Black's queenside castling option."
+  },
+  "r1bq1rk1/pppnn1bp/3p2p1/3Ppp2/2P1P3/2NN4/PP2BPPP/R1BQ1RK1 w - - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "093f61d3287369b0",
+    "notes": "The ...Rg8 plan did not fit with the king on g8; the usual route is ...Rf7-g7 after ...Bf8. White's plans were vague."
+  },
+  "rnbqkbnr/pppp1pp1/8/7p/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq - 0 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1b2e50a5481a8509",
+    "notes": "3...h5 is not about Ng5, which the queen covers; its idea is ...h4 and ...g5 to hold the f4-pawn."
+  },
+  "rnbq1rk1/pp2ppbp/2p2np1/8/2QP4/5NP1/PP2PPBP/RNB2RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b24e72511d16b598",
+    "notes": "Neither text mentioned that the c4-queen can be attacked with tempo, which is Black's main compensation for the centre."
+  },
+  "rnbqk2r/ppp2ppp/4pn2/3p2B1/1b1PP3/2N5/PPP1NPPP/R2QKB1R b KQkq - 5 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9637319f7ffc8e77",
+    "notes": "The plans did not explain how White regains the pawn or how Black meets a3; f4 is not part of this line."
+  },
+  "rn1q1rk1/pbp1ppbp/1p1p1np1/8/2PPP3/2NBBP2/PP2N1PP/R2QK2R b KQ - 3 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6a32ef3188b39ffa",
+    "notes": "The f6-knight route by e8 to d7 made no sense, since the b8-knight belongs on d7."
+  },
+  "r1bq1rk1/pp2bppp/2n1pn2/1BPp2B1/3P4/2N2N2/PP3PPP/R2QK2R b KQ - 2 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "b83bbf877fd794ba",
+    "notes": "A knight on d6 would simply be taken by the c5-pawn; the freeing ...Ne4 and the e5-square were missing."
+  },
+  "r1bq1rk1/1pp1ppbp/p1np1np1/8/2PP4/2N2NPP/PP2PPB1/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3f96257d66f981cc",
+    "notes": "The purpose of ...Rb8, ...b5 and ...Na5 against c4 was missing, and White's plan was vague."
+  },
+  "rnb1k1nr/pp1ppp1p/6p1/2P5/4P3/2q2N2/P1P2PPP/R1BQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "a40796581feff71d",
+    "notes": "The b-file is half-open for White, not Black, whose b7-pawn is still there; the check White faces was not mentioned."
+  },
+  "r1b2rk1/ppq1ppbp/2n3p1/2p5/2BPP3/2P1B3/P3NPPP/R2Q1RK1 w - - 4 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "366cfec8ce10a029",
+    "notes": "Overview was generic and did not say what ...Qc7 is for. Plans were concrete and kept, spelling only."
+  },
+  "rn1qkb1r/pp2pppp/2p2n2/3p1b2/2P5/1P3NP1/P2PPPBP/RNBQK2R b KQkq - 2 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "edd7b42551cc9d25",
+    "notes": "White's main break e4 was missing, and Black's last plan contradicted itself about the long diagonal. Spelling in the unchanged plans converted to British."
   }
 }

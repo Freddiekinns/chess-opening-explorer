@@ -65143,7 +65143,7 @@
     "name": "King's Indian: Fianchetto, Panno, 8.h3",
     "scid": "E63h",
     "analysis_json": {
-      "description": "The Panno variation against the Fianchetto King's Indian is a strategically complex and highly respected system. White's 8.h3 is a subtle, prophylactic move, preventing Black's ...Ng4 while preparing to solidify the kingside. The resulting game is a sophisticated battle of plans: Black aims for queenside counterplay with the ...b5 pawn break, while White seeks to control the center and slowly build pressure. This opening is perfect for patient, strategic players who enjoy maneuvering and understanding the nuances of pawn structure and long-term plans.",
+      "description": "The Panno is Black's way of taking on the solid fianchetto lines of the King's Indian. The knight on c6 and the pawn on a6 prepare ...b5, an attack on the c4-pawn that White's g2-bishop no longer protects. White's little h3 stops Black's pieces from using g4 and makes it safer to build a centre with e4 and Be3. White has more space, and Black gets clear targets to aim at.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -65184,10 +65184,10 @@
         "Pawn Break Timing"
       ],
       "common_plans": [
-        "White: Restrain Black's queenside with a4, control the center, and slowly build an attack or space advantage on the kingside, often preparing g4.",
-        "Black: Prepare and execute the ...b5 pawn break to open lines on the queenside, challenge White's c4-pawn, and create counterplay.",
-        "White: Play for the d5 push to cramp Black's position and restrict the Bg7.",
-        "Black: Reposition the c6-knight (e.g., to e7) to support a central ...e5 break or to aid in queenside operations."
+        "White: Build the centre with e4 and Be3, where h3 keeps Black's knight and bishop from coming to g4.",
+        "Black: Play ...Rb8 and then the ...b5 break to attack the c4-pawn and open lines on the queenside.",
+        "White: Push d5 to gain space and hit the c6-knight, then protect the c4-pawn with Nd2 if the knight goes to a5.",
+        "Black: Answer d5 with ...Na5 to attack the c4-pawn, or play ...e5 to claim a share of the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:13:18.576Z"
@@ -83635,7 +83635,7 @@
     "name": "King's Indian: Saemisch, Fianchetto, 7.Bd3 Bb7 8.Nge2",
     "scid": "E82g",
     "analysis_json": {
-      "description": "The Saemisch Fianchetto variation is a complex and strategically rich battleground within the King's Indian Defense. White establishes a massive pawn center, aiming to cramp Black and launch a powerful kingside attack, while Black adopts a hypermodern double-fianchetto setup to undermine White's center from the flanks. This opening leads to a tense, maneuvering game ideal for strategic players who enjoy long-term planning and the intricate fight between a space advantage and long-range piece pressure.",
+      "description": "In the Saemisch White builds a big, solid centre with a pawn on f3 behind it. Black answers with a bishop on each long diagonal and prepares to hit that centre with ...c5. White has more space and can use it to attack on the kingside. Black's bishops are half asleep while the centre stays closed, so the timing of the pawn breaks matters more than quick threats.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -83675,10 +83675,10 @@
         "Double Fianchetto"
       ],
       "common_plans": [
-        "White: Complete development with O-O, support the center, and often launch a kingside attack with g4-g5 or use the central space to create threats.",
-        "Black: Challenge White's center with the ...c5 pawn break, reroute the f6-knight (e.g., via e8 to d7) to support the break, and use the two powerful bishops to pressure White's structure.",
+        "White: Castle, play Qd2 and Bh6 to trade off the g7-bishop, and meet ...c5 with d5 to gain more space.",
+        "Black: Challenge White's centre with the ...c5 break, backed by ...Nbd7 or ...Nc6.",
         "White: Solidify the queenside with a3 and prepare a slow expansion with b4 to gain space and restrict Black's counterplay.",
-        "Black: Exert pressure on the d4-pawn, which is a potential long-term weakness in White's setup."
+        "Black: If White closes the centre with d5, undermine it with ...e6, and move the f6-knight to open the g7-bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:17:30.874Z"
@@ -102196,7 +102196,7 @@
     "name": "King's Indian: Mar del Plata, 9.Ne1 Nd7 10.Nd3 f5",
     "scid": "E98m",
     "analysis_json": {
-      "description": "The Mar del Plata variation of the King's Indian Defense is a battleground for the brave, epitomizing a clash of strategic wills. Black boldly launches a direct assault on the kingside with the ...f5 pawn break, aiming for checkmate, while White counters with a methodical queenside expansion. This opening is perfect for aggressive, tactical players who thrive in complex, double-edged positions and are willing to take calculated risks to play for a win.",
+      "description": "The Mar del Plata is the most famous race in the King's Indian. The centre is locked, so each side pushes pawns where it has more room: White on the queenside and Black on the kingside, straight at White's king. Black's last move starts that attack. White's knight on d3 helps to prepare c5 and also keeps an eye on f4. White often breaks through first, but Black's threats are against the king, so one slow move can decide the game.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102239,9 +102239,9 @@
       ],
       "common_plans": [
         "Black: Launch a kingside pawn storm with ...f4, ...g5, and ...h5 to open lines against the white king.",
-        "White: Expand on the queenside with the c4-c5 pawn break, creating pressure and a potential passed pawn.",
-        "Black: Maneuver pieces (...Nf6, ...Rg8, ...Qh4) to support the kingside attack, often involving sacrifices.",
-        "White: Control the center, restrain Black's play with pieces like the Nd3 knight, and prepare to exploit any weaknesses created by Black's attack."
+        "White: Push c4-c5 with the support of the d3-knight, then exchange on d6 to open the c-file and break in on c7.",
+        "Black: Once ...f4 is in, play ...Nf6 and ...g5, then regroup with ...Rf7, ...Bf8 and ...Rg7 to put a rook behind the g-pawn.",
+        "White: Hold the kingside with f3 and Bd2, and bring a rook to c1 ready for the opening of the c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:01:37.249Z"

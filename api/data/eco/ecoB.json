@@ -490,7 +490,7 @@
       "icsbot": "Zilbermints Gambit, Carr Defense "
     },
     "analysis_json": {
-      "description": "The Zilbermints Gambit is a rare and highly provocative response to White's central dominance, immediately challenging the e4-pawn. Black sacrifices a pawn to open lines, accelerate development, and seize the initiative, aiming for a sharp, tactical battle. This opening is perfect for creative and aggressive players who enjoy surprising their opponents and navigating complex, unbalanced positions from the very beginning.",
+      "description": "This is a bold gambit from an unusual start. Black has spent a move on ...h6 and now offers the e-pawn, attacking White's pawn on d4 in the hope of an open, unfamiliar game. White can simply take it. Black will then try to win the pawn back with pieces, but ...h6 does little for development, so White should come out ahead with normal moves. Its best chance is surprise.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -533,8 +533,8 @@
         "Provocation"
       ],
       "common_plans": [
-        "For Black: Recapture the e5-pawn, use the open e-file for pressure, develop pieces rapidly to attack, and potentially use the h-pawn to support a kingside expansion.",
-        "For White: Accept the gambit, consolidate the extra pawn, develop soundly to control the center, and exploit Black's structural weaknesses and potential king exposure."
+        "Black: After dxe5, attack the pawn with ...Nc6 and ...Qe7 to try to win it back while bringing the pieces out.",
+        "White: Accept with dxe5, protect the pawn with Nf3 and Bf4, and develop quickly, since ...h6 has cost Black a move."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:29:13.542Z"
@@ -14801,7 +14801,7 @@
       "icsbot": "Portuguese Gambit, Center Counter "
     },
     "analysis_json": {
-      "description": "The Portuguese variation of the Scandinavian is a sharp and provocative defense, leading to a complex and dynamic struggle. By playing 4.f3, White accepts the challenge, aiming for a massive pawn center at the cost of weakening the kingside. Black, in turn, seeks to undermine this center and exploit the resulting weaknesses, making this opening ideal for aggressive, counter-attacking players who thrive in tactical and unbalanced positions.",
+      "description": "The Portuguese is a cheeky version of the Scandinavian in which Black leaves the d5-pawn alone and develops quickly instead. White has gained time on the bishop with f3 and is a pawn up, but f3 also takes the best square from the king's knight and loosens the king's position. White will try to keep the extra pawn with c4. Black wants to open the centre before White's pieces are out.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -14842,10 +14842,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Establish a large pawn center with c4 and d5, aiming to restrict Black's pieces and launch a kingside attack.",
-        "Black: Undermine White's center with moves like ...c6 and ...e6, while developing pieces to attack the light-square weaknesses around White's king.",
-        "White: Often castles queenside to use the kingside pawns for an attack, creating a double-edged game.",
-        "Black: Seeks to maintain the initiative and create tactical problems before White can consolidate the central space advantage."
+        "White: Hold the extra d5-pawn with c4 and develop with Nc3, leaving Black short of central space.",
+        "Black: Open lines with ...e6, offering a pawn for quick development, and ask the b5-bishop to declare itself with ...a6.",
+        "White: Develop with Ne2, which shields the king from trouble on the e-file, before castling.",
+        "Black: After White takes on e6, play ...Qe7, castle queenside and attack the d4-pawn along the d-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:53:50.752Z"
@@ -101984,7 +101984,7 @@
     "name": "Sicilian: Taimanov, 6.Be3 a6 7.Be2 Nf6 8.a3 Be7",
     "scid": "B49e",
     "analysis_json": {
-      "description": "This variation of the Sicilian Taimanov represents a classical and strategic approach from both sides. White's setup with Be3, Be2, and a3 is solid, aiming to control the center and slowly build pressure, often preparing for a kingside expansion. Black responds with a flexible and resilient structure, keeping options open for counterplay on the queenside with ...b5 or in the center with a timely ...d5 break. The resulting middlegames are complex and strategically deep, appealing to players who enjoy maneuvering and long-term planning over immediate tactical fireworks.",
+      "description": "The Taimanov is a flexible Sicilian in which Black keeps the centre pawns back and the queen on c7. White's a3 rules out any piece or pawn coming to b4, so the knight on c3 can't easily be disturbed. Both sides are ready to castle kingside. White then has the space to build an attack with f4, and Black looks to the queenside or waits for a good moment to play ...d5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -102024,10 +102024,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Prepare a kingside attack, often initiated by f2-f4, while maintaining central control.",
-        "Black: Create queenside counterplay with the ...b5 pawn push to undermine White's center and create an attack.",
-        "Black: Prepare and execute the central ...d5 pawn break to equalize and open lines for their pieces.",
-        "White: Use the space advantage to restrict Black's pieces and slowly build pressure across the board."
+        "White: Castle, then play f4 to gain kingside space and prepare e5 or f5.",
+        "Black: Exchange knights with ...Nxd4, then play ...b5 and ...Bb7 to put pressure on the e4-pawn.",
+        "Black: Prepare and execute the central ...d5 pawn break to equalise and open lines for their pieces.",
+        "White: After castling and f4, play Qe1 and swing the queen across to g3 so that it joins the attack on Black's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T11:46:05.607Z"
@@ -114220,7 +114220,7 @@
     "name": "Sicilian: Boleslavsky, 7.Nb3 Be7 8.O-O",
     "scid": "B59f",
     "analysis_json": {
-      "description": "The Boleslavsky Variation is a strategically rich and classical response to the Open Sicilian, characterized by Black's central pawn push ...e5. This creates a complex middlegame where White aims to control and exploit the 'Boleslavsky hole' on d5, while Black seeks counterplay using the semi-open c-file and challenging for central influence. This opening is perfect for versatile players who appreciate deep strategic planning combined with the potential for sharp tactical sequences.",
+      "description": "The Boleslavsky is a classical way to meet the Open Sicilian. Black gains space with ...e5 and chases White's knight away from the centre, but in return the d6-pawn is left behind and the d5-square loses its pawn cover. White would like to settle a piece there. Black has quick, natural development and pressure down the c-file, and hopes to play ...d5 one day and remove the weakness altogether.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -114261,10 +114261,10 @@
         "Prophylaxis against pawn breaks"
       ],
       "common_plans": [
-        "White: Play Bg5 to pin the Nf6, followed by f4 to challenge Black's central grip and prepare a kingside attack. The main goal is to control and occupy the d5 square.",
-        "Black: After castling, play ...a6 to prepare queenside expansion with ...b5, gaining space and creating counterplay against White's center.",
-        "Black: Utilize the semi-open c-file for rook pressure and aim to control the d5 square, eventually preparing the ...d5 pawn break to liquidate the central weakness.",
-        "White: Systematically improve piece placement, often with moves like Kh1 and rerouting the b3 knight, to build pressure before committing to a central or kingside break."
+        "White: Play Be3 and f4 to open the f-file, keeping the c3-knight ready to land on d5.",
+        "Black: After castling, play ...a6 to prepare queenside expansion with ...b5, gaining space and creating counterplay against White's centre.",
+        "Black: Put the bishop on e6 and a rook on c8, and aim for the ...d5 break, which gets rid of the backward d6-pawn.",
+        "White: Hold back ...b5 with a4, and bring the b3-knight round with Nb3-d2-c4 to press on d6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:52:18.648Z"

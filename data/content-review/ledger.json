@@ -53014,5 +53014,65 @@
     "verdict": "fixed",
     "contentHash": "edd7b42551cc9d25",
     "notes": "White's main break e4 was missing, and Black's last plan contradicted itself about the long diagonal. Spelling in the unchanged plans converted to British."
+  },
+  "rnbq1rk1/pp2p1bp/2pp1np1/5p2/2PP4/2N2NP1/PPQ1PPBP/R1B2RK1 b - - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "ddeda9688361f1b7",
+    "notes": "8.Qc2 is played to support e4, which the plans left out; ...Qa5 or ...Qb6 has nothing to do with a kingside attack."
+  },
+  "r2qkb1r/pppnpppp/5n2/1B1P1b2/3P4/5P2/PPP3PP/RNBQK1NR w KQkq - 3 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1bcf881cefa21e5c",
+    "notes": "White's pawn is already on d5, White is a pawn up, and castling queenside is not White's usual plan."
+  },
+  "rnbqkbnr/pppp1pp1/7p/4p3/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "74a20c3a577cfde2",
+    "notes": "2...e5 challenges d4, not e4, and the e-file is not open after dxe5."
+  },
+  "r1bqk2r/pp2bppp/2np1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 b kq - 3 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9200a95d1a60b8b8",
+    "notes": "Bg5 is not the usual set-up after castling and invites simplification; the overview and the plans for the d6-pawn were vague. Spelling in the unchanged plans converted to British."
+  },
+  "r1b1k2r/1pqpbppp/p1n1pn2/8/3NP3/P1N1B3/1PP1BPPP/R2QK2R w KQkq - 1 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "5f285f20ed127031",
+    "notes": "The purpose of a3 was missing, and two plans were generic. Spelling in the unchanged plans converted to British."
+  },
+  "r1bqk2r/pp3pbp/2n1pnp1/2pp4/4P3/3P1NP1/PPPN1PBP/R1BQ1RK1 w kq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d526a90eac6dac7d",
+    "notes": "The knight cannot go to g3, where White has a pawn; the structure is not symmetrical, and e5 rather than f4 is White's main advance."
+  },
+  "rnbqk2r/ppp2pbp/3p1np1/3Pp3/2P1P3/2N2P2/PP4PP/R1BQKBNR b KQkq - 0 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6e741e1e3df1897d",
+    "notes": "Black's standard ...Nh5 and ...f5 was missing."
+  },
+  "r1bq1rk1/pp1nbpp1/2p2n1p/3p2B1/3P4/2NBP3/PPQ1NPPP/R3K2R w KQ - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "c73ce6d1954069f7",
+    "notes": "The overview missed what the knight on e2 is for (f3 and e4); the c8-bishop is freed by ...Nf8, and ...b6 is not the usual way to develop the bishop."
+  },
+  "r1bqk2r/pp1nbppp/2pp1n2/4p3/3PP3/2N2N2/PPP1BPPP/R1BQ1RK1 w kq - 2 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "02b54ba8ddc26a14",
+    "notes": "f4 is blocked by the f3-knight and the d-file is closed, so those plans did not fit; the overview was generic. Spelling in the unchanged plans converted to British."
+  },
+  "r1bqk2r/pp1nbppp/2pp1n2/4p3/3PP3/2N2N2/PPP1BPPP/R1BQ1RK1 w kq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "9e3096fe5fab6243",
+    "notes": "The queen on c7 does not connect the rooks, as the c8-bishop is still at home; the last plan was empty. Spelling in the unchanged plans converted to British."
   }
 }

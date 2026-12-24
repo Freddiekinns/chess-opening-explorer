@@ -44280,7 +44280,7 @@
       "chronos": "Nimzo-Indian: classical, Noa variation, main line"
     },
     "analysis_json": {
-      "description": "The Noa Variation is a sharp and strategically complex response to the Classical Nimzo-Indian, defined by Black's immediate challenge with 6...Ne4. This move creates a significant imbalance: White gains the long-term advantage of the bishop pair, while Black secures a powerful, centralized knight that cramps White's position and creates immediate threats. The resulting middlegames are a dynamic struggle, suiting players who are comfortable with unbalanced positions and understand how to fight for the initiative.",
+      "description": "The Noa Variation is Black's most direct answer to 4.Qc2 in the Nimzo-Indian. White has won the bishop pair, but Black's knight has landed on e4 with an attack on the queen. White has to spend another move on the queen, and Black uses that time to hit the centre. If the position calms down, the two bishops should help White. Black therefore looks for action early, often before White's king has castled.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -44322,10 +44322,10 @@
         "Restraint"
       ],
       "common_plans": [
-        "White: Use the bishop pair, challenge the Ne4 (often with f3), and expand in the center to create a favorable endgame.",
-        "Black: Maintain the strong Ne4 knight, challenge the center with the ...c5 pawn break, and create threats against White's king.",
-        "White: Neutralize Black's active pieces, consolidate the position, and slowly grind down Black with the two bishops.",
-        "Black: Keep the position complex and dynamic, preventing White from untangling and realizing the bishop pair advantage."
+        "White: Step back with Qc2, which keeps an eye on the e4-knight, then develop with e3, Nf3 and Bd3 to challenge it.",
+        "Black: Hit d4 with ...c5. If White takes, ...Nc6 and ...Qa5+ bring the pieces out quickly.",
+        "White: Once the queen is safe and the kingside is developed, remove the e4-knight, by exchanging it or with f3, then open the position so that the two bishops gain scope.",
+        "Black: When the queen steps back, consider ...Nc6 and ...e5, opening the centre while White's king is still on e1."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:17:46.894Z"
@@ -51908,7 +51908,7 @@
     "name": "Nimzo-Indian: 4.e3 O-O 5.Nf3 c5 6.Bd3",
     "scid": "E50",
     "analysis_json": {
-      "description": "This variation, featuring the quiet 6.Be2, is a hallmark of the Rubinstein System in the Nimzo-Indian. White prioritizes solid, flexible development over immediate confrontation, aiming for a slight, enduring edge in a strategic middlegame. Black's challenge with ...c5 creates a complex battle for central control where understanding pawn structures and long-term plans is key. This line is perfect for patient, positional players who excel at maneuvering and accumulating small advantages.",
+      "description": "Here White meets the Nimzo-Indian with the modest move 6.Be2, getting ready to castle instead of putting the bishop on the more ambitious d3-square. Black has struck at d4 with the c-pawn and still has the choice of when to trade on d4 or c3. Neither side has committed to a pawn structure yet, and that is most of the interest. White may end up with an isolated d-pawn and active pieces, or with doubled c-pawns and two bishops. Each needs a different plan.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -51951,10 +51951,10 @@
         "Resolving central tension"
       ],
       "common_plans": [
-        "White: Complete development with O-O, then decide how to handle the center. Often aims to control e4 and slowly build pressure without creating weaknesses.",
+        "White: Castle. If Black plays ...Bxc3, recapture with the b-pawn to strengthen d4 and use the two bishops.",
         "Black: Exchange on d4 (...cxd4) to clarify the central structure, often leading to positions with hanging pawns or an Isolated Queen's Pawn.",
         "White: After ...cxd4 exd4, use the d4-pawn as a strength to support piece activity and potential kingside play.",
-        "Black: Maintain the bishop on b4 to keep pressure on c3, often playing ...b6 and ...Ba6 to challenge White's control of the long diagonal and the d4-pawn."
+        "Black: Play ...b6 and ...Ba6 to attack the c4-pawn, which the e2-bishop then has to guard."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:00:12.420Z"
@@ -92649,7 +92649,7 @@
     "name": "King's Indian: 6.Be2 Nbd7 7.e5",
     "scid": "E91r",
     "analysis_json": {
-      "description": "This variation of the King's Indian Defense is a sharp and direct confrontation initiated by White's ambitious 7.e5 push. White aims to seize a significant space advantage and cramp Black's position, leading to a tense, strategically complex middlegame. This line is perfect for players who enjoy imbalanced positions and thrive on fighting for the initiative, where understanding pawn structure and timing is paramount.",
+      "description": "White pushes e5 early in this King's Indian line, before finishing development, and tries to chase the knight from f6. It's a direct idea, but Black has enough pieces covering e5 to cope. The simplest reply is to trade pawns on e5 and then attack the one that is left. If Black just retreats, White can push on to e6 and damage the pawns in front of the king. With accurate play the game should be about level.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -92691,8 +92691,8 @@
         "Prophylaxis against Pawn Breaks"
       ],
       "common_plans": [
-        "White: Solidify the center with f2-f4, restrict Black's counterplay, and use the space advantage to launch a kingside attack.",
-        "Black: Retreat the knight with ...Ne8, prepare the ...c5 or ...f6 pawn breaks to undermine White's center, and create counterplay against the d4-pawn."
+        "White: Look for e6. If Black attacks the e5-pawn with ...Ng4 or retreats with ...Ne8, pushing it breaks up Black's kingside pawns.",
+        "Black: Play ...dxe5, and after dxe5 answer with ...Ng4, so that both knights and the g7-bishop attack the e5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:08:27.051Z"

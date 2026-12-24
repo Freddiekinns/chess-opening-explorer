@@ -41489,7 +41489,7 @@
     "name": "QGA: Mannheim, 4...c6, 5.Qxc4 Bf5 6.g3 e6 7.Bg2",
     "scid": "D23m",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted, characterized by White's 4.Qa4+ and subsequent fianchetto, leads to a quiet and strategic game. Black establishes a solid 'London-style' setup, developing the light-squared bishop before closing the pawn chain, while White aims for long-term pressure with the fianchettoed bishop. This opening is perfect for positional players who enjoy maneuvering and accumulating small advantages in a stable pawn structure.",
+      "description": "This is a calm way to meet the Queen's Gambit Accepted. White used a queen check on a4 to win back the pawn on c4, and is now ready to castle behind the bishop on g2. Black has a sturdy position with pawns on c6 and e6, and brought the light-squared bishop out to f5 first so that it isn't stuck behind them. That bishop also makes it hard for White to play e4. White has a little more central space, and Black has very few weaknesses.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -91881,7 +91881,7 @@
     "name": "QGD: Cambridge Springs, Yugoslav, 8.Qd2",
     "scid": "D52f",
     "analysis_json": {
-      "description": "The Yugoslav Variation against the Cambridge Springs, marked by 7.cxd5, leads to a strategically complex middlegame. White's 8.Qd2 is a solid and flexible response, aiming to neutralize Black's pressure on the c3-knight while preparing to complete development. The resulting positions are rich in positional maneuvering and long-term planning, suiting players who enjoy a sophisticated strategic battle with subtle tactical undercurrents.",
+      "description": "The Cambridge Springs is a Queen's Gambit defence with a sting, because the black queen on a5 joins the attack on the knight at c3. White has traded pawns on d5 here, and now covers that knight with the queen. Black can add more pressure with a bishop on b4 or a3. White is happy to defend for a few moves, since the centre pawns are ready to roll once development is complete. Tactics on c3 are never far away.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -91922,10 +91922,10 @@
         "Development vs. Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete development with Be2, O-O, and Rac1, challenge Black's queen, and use central space to create threats.",
-        "Black: Maintain pressure on c3, often with ...Bb4, complete development, and seek counterplay on the queenside with ...b5.",
-        "White: Prepare to meet ...Bb4 with a3, or allow the pin and play around it, aiming to prove the bishop is misplaced.",
-        "Black: If White's pressure becomes too great, seek simplifying exchanges to transition into a tenable endgame."
+        "White: Guard the c3-knight with Rc1, develop with Bd3 and O-O, and then push e4 to chase the d5-knight.",
+        "Black: Add to the pressure on c3 with ...Bb4, then free the c8-bishop with a ...c5 or ...e5 break.",
+        "White: If Black takes on c3, recapture with the b-pawn, which supports d4 and opens the b-file.",
+        "Black: Trade with ...Nxc3, and once White has recaptured, play ...Ba3 to stop a white rook from settling on c1."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:36:25.726Z"
@@ -108625,7 +108625,7 @@
     "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O c5 8.e4",
     "scid": "D74",
     "analysis_json": {
-      "description": "This variation of the Neo-Gruenfeld quickly transitions from a quiet, positional opening into a sharp and highly theoretical battle. White's ambitious 8.e4 stakes a claim for a large center, leading to a dynamic and double-edged game where tactical precision is paramount. This opening is ideal for aggressive and well-prepared players who thrive in complex, open positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "White drops the quiet approach here and grabs the centre with 8.e4, attacking the knight on d5. In this Neo-Grünfeld Black has already played ...c5, so White's centre is under fire while it's still being built. Black has to decide where the knight goes. Retreating to b6 lets White push d5 with a useful space advantage, so f6 is the sterner test. After that the central pawns come forward and trades follow quickly, so the details matter.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -108665,8 +108665,8 @@
         "Battle of the Fianchetto Bishops"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 pawn center, develop pieces to support it (Nc3, Be3), and use the space advantage to launch an attack or restrict Black's pieces.",
-        "Black: Undermine White's center with moves like ...Nb6 and ...Nc6, exert pressure on the d4-pawn, and use active pieces to create tactical threats and exploit White's potential overextension."
+        "White: Gain time on the knight. If it goes to b6, advance the d-pawn to take space, and if it goes to f6, push e5 to hit it again.",
+        "Black: Play ...Nf6, and after e5 return with ...Nd5. The knight then stands well in front of White's pawns, and ...Nc6 adds pressure on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:05:42.508Z"

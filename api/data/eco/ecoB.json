@@ -22029,7 +22029,7 @@
     "name": "Alekhine: Modern, Main Line, 8.h3 Bh5 9.Nc3",
     "scid": "B05o",
     "analysis_json": {
-      "description": "This main line of the Alekhine Defense leads to a strategically rich and dynamic struggle. White enjoys a significant space advantage thanks to the central pawns, while Black aims to undermine this structure through timely counterplay. The game is a tense battle between White's central control and Black's active, well-coordinated pieces, making it ideal for players who appreciate complex strategic fights with underlying tactical possibilities.",
+      "description": "The Alekhine invites White to build a big centre, and this main line tests whether it holds. White's pawns on c4, d4 and e5 take space and have chased the knight to b6. Black brought the light-squared bishop out before playing ...e6, and it now keeps an eye on the knight on f3. Black wants to attack the pawns on d4 and e5 until something gives, while White hopes to finish developing and use the space. White is a little better, but has a lot to look after.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -22069,8 +22069,8 @@
         "Controlling the d5-square"
       ],
       "common_plans": [
-        "White: Solidify the center, often with exd6, and use the space advantage to launch a kingside initiative or play d5 to further cramp Black.",
-        "Black: Undermine the center with ...dxe5 followed by a ...c5 pawn break, reroute the b6-knight to d7, and challenge White's advanced e5-pawn."
+        "White: Support the centre with Be3 and b3, trade on d6 when it helps, and look to gain more space with d5.",
+        "Black: Castle, then challenge the centre with ...Nc6 or ...d5, ready to trade the h5-bishop for the f3-knight, which guards d4 and e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:31:36.983Z"
@@ -67401,7 +67401,7 @@
     "name": "Sicilian: Closed, 6.f4 e6: 9.Be3 b6",
     "scid": "B25s",
     "analysis_json": {
-      "description": "This variation of the Closed Sicilian leads to a complex, strategic battle where long-term planning is paramount. White adopts a King's Indian Attack setup, aiming for a slow but powerful kingside assault, while Black creates a solid, flexible structure, preparing counterplay on the queenside or in the center. The game is ideal for patient, strategic players who enjoy maneuvering and understanding the subtle dynamics of opposing wing attacks.",
+      "description": "Black's 9...b6 looks modest, but it does a useful job in this Closed Sicilian. It protects the pawn on c5, which the bishop on e3 was eyeing, and so takes much of the force out of White's d4. White's pieces are set up for a kingside attack with f5 or g4. Black has a compact position, a natural post for a knight on d4, and the diagonal from b7 for the other bishop. With the centre still closed, both sides have time to arrange their pieces.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -67443,9 +67443,9 @@
       ],
       "common_plans": [
         "White: Build up on the kingside with Qe1-Qh4 followed by a g4-g5 pawn storm to attack the Black king.",
-        "Black: Create queenside counterplay with ...a6 and the ...b5-b4 pawn push to harass White's c3 knight and undermine the center.",
-        "White: Prevent Black's central ...d5 break by controlling the square and rerouting pieces (e.g., Qd2, Rae1).",
-        "Black: Prepare and execute a timely ...d5 pawn break to open the center and activate the g7 bishop."
+        "Black: Put a knight on d4, where the c5-pawn protects it, and follow with ...Bb7 to watch the long diagonal.",
+        "White: Play Qd2 and Rae1, so that the pieces are well placed if Black opens the centre with ...d5.",
+        "Black: Prepare and execute a timely ...d5 pawn break to open the centre and activate the g7 bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T05:25:34.476Z"
@@ -100994,7 +100994,7 @@
     "name": "Sicilian: Taimanov, 6.Be3 a6 7.Bd3 Nf6 8.O-O Ne5",
     "scid": "B48s",
     "analysis_json": {
-      "description": "This line of the Taimanov Sicilian is a modern and highly strategic battleground. Black's characteristic 8...Ne5 move immediately challenges White's setup, aiming to trade off a key white bishop or force it to a less active square. The resulting positions are complex and nuanced, revolving around control of the d5-square and the long-term potential of each side's minor pieces. This opening is perfect for strategic players who enjoy dynamic positions and appreciate the subtle interplay between tactical possibilities and long-term positional goals.",
+      "description": "Black's knight jump has a clear purpose in this Taimanov line. From e5 it goes after the bishop on d3, and with a knight jump to g4 Black can also trouble the bishop on e3. That is why White often plays h3 here. White is ahead in development and would like to gain time on the knight with f4. Black's pawns are flexible and have no weak points, and ...b5 followed by ...Bb7 is the natural way to finish the queenside.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -101034,10 +101034,10 @@
         "Prophylaxis against White's kingside attack"
       ],
       "common_plans": [
-        "White: Play h3 to prevent ...Ng4, prepare the f2-f4 pawn push to challenge the center, and maneuver the knight from d4 to support a kingside attack.",
+        "White: Play h3 to prevent ...Ng4, prepare the f2-f4 pawn push to challenge the centre, and manoeuvre the knight from d4 to support a kingside attack.",
         "Black: Exchange the knight on e5 for the d3-bishop, complete development with ...Be7 and ...O-O, and initiate a queenside counter-attack with ...b5-b4.",
-        "Black: Prepare and execute the ...d5 pawn break to equalize in the center and open lines for their pieces.",
-        "White: Maintain the bishop pair and use it to create threats on both sides of the board, often targeting Black's king after castling."
+        "Black: Prepare and execute the ...d5 pawn break to equalise in the centre and open lines for their pieces.",
+        "White: Answer ...Nxd3 by recapturing with the c-pawn, which strengthens the centre and opens the c-file towards Black's queen on c7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T11:03:34.704Z"
@@ -130541,7 +130541,7 @@
     "name": "Sicilian: Dragon, Yugoslav, Old Main Line, 12.h4 Ne5",
     "scid": "B79b",
     "analysis_json": {
-      "description": "The Yugoslav Attack against the Sicilian Dragon is one of the sharpest and most theoretically demanding openings in chess. This line epitomizes a do-or-die struggle where both sides launch ferocious attacks against the enemy king, castled on opposite wings. It's a pure, tactical battleground ideal for aggressive, well-prepared players who thrive on calculating complex variations and fighting for the initiative from the very first moves.",
+      "description": "In this old main line of the Yugoslav Attack, Black puts the queen on a5 and a rook on c8 so that the pieces point at White's king. The knight on e5 is ready to jump to c4, where it attacks the queen and the bishop on e3. White has castled on the opposite side and aims the h-pawn at the king on g8. Both attacks are fast, and a sacrifice is never far away. The line needs thorough preparation, because the first slip often decides the game.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -130583,8 +130583,8 @@
         "The Exchange Sacrifice"
       ],
       "common_plans": [
-        "White aims to storm the kingside with h4-h5, often followed by g4-g5, to open files and diagonals against the Black king. Key plans involve sacrificing material on g6 or h7 to create a decisive mating attack.",
-        "Black's strategy revolves around a swift queenside counterattack. This often involves the classic exchange sacrifice ...Rxc3 to shatter White's pawn structure, combined with pressure from the Qa5 and the powerful g7 bishop along the long diagonal."
+        "White: Tuck the king away with Kb1 and meet a knight landing on c4 with Bxc4. That frees b3, so Nb3 can chase the a5-queen and Bd4 can blunt the g7-bishop, before g4 and h5 open the h-file.",
+        "Black: Jump in with ...Nc4, double rooks on the c-file, and look to give up a rook for the knight on c3 to open up White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:13:34.361Z"
@@ -159470,7 +159470,7 @@
     "eco": "B00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This is a highly aggressive and speculative gambit by White, sacrificing a bishop to permanently expose the Black king. The resulting positions are incredibly sharp and tactical, revolving around White's immediate attack versus Black's desperate defense and long-term material advantage. This line is for players who thrive on chaos, initiative, and direct king hunts, while Black must be a resourceful and cool-headed defender to survive the storm.",
+      "description": "White's bishop sacrifice on f7 looks reckless, but this position shows the point of it. Black's ...b5 opened the diagonal from d5 to a8, and the king on f7 stands on another diagonal from the same square. White plays 5.Qd5+ and wins the rook, because Black has to deal with the check first. After that White is ahead in material, and the main task is getting the queen back out of the corner. Any other fifth move leaves White a piece down with too little to show for it.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -159514,10 +159514,10 @@
         "Long-term Compensation"
       ],
       "common_plans": [
-        "White: Continue the attack with moves like d4 and Nf3 to open lines and bring more pieces to bear on the exposed Black king.",
-        "White: Prevent Black from consolidating, trading queens, or developing pieces harmoniously.",
-        "Black: Survive the initial onslaught by developing pieces to defend the king (e.g., ...Nf6, ...d5).",
-        "Black: Aim to trade queens to neutralize White's attack and realize the long-term material advantage."
+        "White: Play 5.Qd5+, which attacks the king on f7 and the rook on a8 together, and then take the rook.",
+        "White: After taking the rook, develop with Nf3, O-O and d4, and be ready to trade queens if Black tries to trap White's in the corner.",
+        "Black: Meet the check with 5...e6, then shut the queen in with ...Nc6 and develop with ...Bg7 and ...Nge7.",
+        "Black: Develop quickly and go after White's queen while it is out of play, since time is the only real return for the lost material."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:41:35.227Z"

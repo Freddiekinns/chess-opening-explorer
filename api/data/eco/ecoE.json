@@ -42720,7 +42720,7 @@
     "name": "Nimzo-Indian: Classical, Milner-Barry (Zurich), 6.a3 Bxc3+ 7.Qxc3",
     "scid": "E33",
     "analysis_json": {
-      "description": "The Milner-Barry variation of the Classical Nimzo-Indian is a strategically complex and nuanced system. Black voluntarily cedes the bishop pair to create a solid, hedgehog-like pawn structure, aiming to control the crucial e4-square and patiently build a counter-attack. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn structures, and frustrating an opponent's attempts to use their space advantage and bishop pair.",
+      "description": "The Zurich Variation, also named after Milner-Barry, takes a different path from most Nimzo-Indians. Black has traded the dark-squared bishop for a knight and puts pawns on dark squares, with ...d6 already played and ...e5 to come. That way the pawns control squares that the missing bishop can't. White has the two bishops and more space, and would like to open the game. Black prefers a closed centre in which the knights can hold their own.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -42761,10 +42761,10 @@
         "Pawn Break Timing"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to open the position for the bishop pair and gain a central space advantage.",
-        "Black: Solidify control over the e4-square, often with a fianchetto (...b6, ...Bb7) or by preparing a kingside expansion with ...f5.",
-        "White: Use the bishop pair to create threats on both wings and probe for weaknesses in Black's solid structure.",
-        "Black: Patiently maneuver and seek counterplay, often by targeting the c4-pawn or initiating a minority attack on the queenside."
+        "White: Gain space with b4 and play Bb2, lining the bishop up behind the queen so that both become strong on the long diagonal if the d4-pawn is traded or advances.",
+        "Black: Castle, put a rook on e8 and push ...e5, setting up the pawns on dark squares now that the bishop has gone.",
+        "White: Play b4 to threaten b5 against the c6-knight, and if Black's e-pawn advances first, take it with the d-pawn to open the long diagonal for a bishop on b2.",
+        "Black: Use ...a5 to hold back White's b-pawn and keep the queenside closed, since blocked positions suit the knights."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:09:17.481Z"
@@ -74876,7 +74876,7 @@
     "name": "King's Indian: Averbakh, 6...h6 7.Be3 c5",
     "scid": "E73x",
     "analysis_json": {
-      "description": "This variation of the Averbakh System leads to a highly dynamic and strategically complex middlegame. By immediately challenging White's center with ...c5, Black creates an imbalanced position reminiscent of the Benoni Defense, aiming for queenside counterplay against White's space advantage. This opening is perfect for ambitious players who enjoy sharp, double-edged struggles and are comfortable navigating complex pawn structures while fighting for the initiative.",
+      "description": "The Averbakh Variation uses the bishop on g5 to make Black's usual ...e5 difficult, so Black has nudged it back with ...h6 and plays ...c5 instead. If White pushes d5, the game takes on the character of a Benoni. White has more space in the centre, while Black attacks from the sides with ...e6 or ...b5. The bishop on g7 also gets a long open diagonal. The move ...h6 has a cost, though, because the pawn can be attacked by Qd2.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -74916,10 +74916,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify the center with 8.d5, control the queenside with a4, and prepare a kingside attack, often involving the f2-f4 pawn push.",
+        "White: Solidify the centre with 8.d5, control the queenside with a4, and prepare a kingside attack, often involving the f2-f4 pawn push.",
         "Black: Prepare queenside expansion with ...a6 and the ...b5 pawn break to undermine White's central control and open lines for the pieces.",
-        "Black: Maneuver pieces (e.g., ...Na6-c7, ...Rb8) to pressure the d5-pawn and create threats on the queenside.",
-        "White: Restrain Black's counterplay and slowly build up pressure, aiming to use the space advantage to launch a decisive attack or win an endgame."
+        "Black: Manoeuvre pieces (e.g., ...Na6-c7, ...Rb8) to pressure the d5-pawn and create threats on the queenside.",
+        "White: Play Qd2, which develops and attacks the h6-pawn, so that Black usually has to spend a move on ...Kh7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:10:23.936Z"

@@ -67460,7 +67460,7 @@
     "name": "Sicilian: Closed, 6.f4 e6: 9.Be3 Nd4",
     "scid": "B25t",
     "analysis_json": {
-      "description": "This variation of the Closed Sicilian leads to a highly strategic and complex struggle. White builds up slowly, aiming for a classic kingside attack, while Black's key move 9...Nd4 establishes a powerful central outpost, seeking counterplay on the queenside and in the center. The game is a tense, maneuvering battle ideal for patient, strategic players who excel at long-term planning and understanding the interplay between opposing wing attacks.",
+      "description": "Black drops a knight into the hole on d4, and it's cheekier than it looks. If White takes it with the other knight, Black's pawn recaptures and forks a bishop and a knight. So White usually moves the bishop back to f2 first, or strikes in the centre. After that the usual Closed Sicilian plans return: White looks to the kingside and Black gains space on the queenside. Black's pieces are well placed and the bishop on g7 is strong, so Black has no problems here.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -67502,8 +67502,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Prepare a kingside pawn storm with g4-g5, often preceded by Kh1. Neutralize the Nd4, typically with Qd2 and Bxd4. Control the center and prevent Black's ...d5 break.",
-        "Black: Solidify the Nd4 outpost. Expand on the queenside with ...a6 and ...b5. Prepare the central ...d5 pawn break to challenge White's structure. Use the g7-bishop to pressure White's position."
+        "White: Play Bf2 to take the bishop out of the pawn fork, and only then trade with Nxd4.",
+        "Black: Support the d4-knight with ...Nec6, then gain queenside space with ...Rb8 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T05:42:04.349Z"
@@ -83115,7 +83115,7 @@
     "name": "Sicilian: Accelerated Fianchetto, Modern, 7.Bc4 O-O 8.Bb3 Qa5",
     "scid": "B35k",
     "analysis_json": {
-      "description": "This variation of the Accelerated Dragon is a sharp and theoretically demanding line where Black immediately challenges White's central control. The move 8...Qa5 creates a tense, dynamic struggle by pinning the c3 knight and putting pressure on the e4 pawn, forcing White to play with precision. This opening is perfect for tactical players who are well-prepared and enjoy complex, double-edged positions where the initiative is paramount.",
+      "description": "The queen's trip to a5 pins the knight on c3 and adds pressure to the pawn on e4. White has put the bishop on b3, out of harm's way, where it stares at f7. White can now castle kingside and play a quieter game than the wild Dragon lines with castling on opposite sides. Black finishes development with the d-pawn moving one square and the last bishop coming out. The queen is active on a5 but can sometimes be chased by White's pieces. White is a little better.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -83157,10 +83157,10 @@
         "White's kingside attack potential"
       ],
       "common_plans": [
-        "White: Solidify the center with f3, complete development, and often launch a kingside attack with an f4-f5 push.",
-        "Black: Maintain pressure on e4, prepare the ...d6-d5 pawn break, and utilize the long diagonal for the g7-bishop.",
-        "White: Reposition the knight from d4 to challenge Black's active pieces and control key squares.",
-        "Black: Create queenside play with ...a6 and ...b5 to undermine White's structure and create a second front."
+        "White: Castle kingside, play h3 to stop ...Ng4, then gain space with f4.",
+        "Black: Play ...d6 and ...Bd7, then put a rook on c8 to use the half-open c-file.",
+        "White: Once Black has played ...Bd7, trade with Nxc6 and, when the bishop takes back, play Nd5 to put a knight in the centre.",
+        "Black: After ...d6 and ...Bd7, trade knights with ...Nxd4 and play ...Bc6 to press on the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:40:59.900Z"
@@ -100817,7 +100817,7 @@
     "name": "Sicilian: Taimanov, 6.Be3 a6 7.Bd3 Nf6 8.O-O b5",
     "scid": "B48q",
     "analysis_json": {
-      "description": "This line of the Taimanov Sicilian is a dynamic and ambitious system for Black, characterized by rapid queenside expansion with ...b5. It creates a complex, double-edged struggle where Black challenges White's central control with a flank initiative, leading to strategically rich and often tactical middlegames. This opening is perfect for flexible players who enjoy creating counter-attacking chances and are comfortable navigating imbalanced positions.",
+      "description": "Black pushes the b-pawn early in this Taimanov, before finishing kingside development. It gains space and makes room for a bishop on b7. It also gives White a target, because the pawns on a6 and b5 can be attacked. White is already castled and has every reason to act quickly, usually by swapping knights on c6 or pushing the a-pawn. Black's queen on c7 watches the diagonal down to h2, which can become useful later. The position is balanced and full of possibilities.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -100859,8 +100859,8 @@
         "Creating Imbalances"
       ],
       "common_plans": [
-        "White's Plan: Often involves playing a3 to restrain Black's queenside, followed by centralizing pieces and preparing a kingside attack, frequently initiated by f2-f4. Another key idea is exchanging on c6 (Nxc6) to create a long-term pawn weakness.",
-        "Black's Plan: Continue queenside expansion with ...Bb7 and ...Rb8, preparing to push the b-pawn to b4 to disrupt White's coordination. Black aims to generate pressure on the c-file and against the e4 pawn, creating counterplay against White's center."
+        "White: Trade with Nxc6, then challenge the queenside pawns with a4 or prepare f4 and e5.",
+        "Black: Play ...Bb7 to press on e4, and keep ...b4 ready to chase the c3-knight away from its defence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T11:02:35.720Z"
@@ -115903,7 +115903,7 @@
     "name": "Sicilian: Richter-Rauzer, Larsen, Main Line",
     "scid": "B61g",
     "analysis_json": {
-      "description": "The Richter-Rauzer Attack is one of the most aggressive and theoretically challenging systems against the Sicilian Defense. This line leads to a razor-sharp, double-edged battle where both sides castle on opposite wings and launch furious attacks. It is the quintessential opening for tactical players who enjoy complex calculations and are not afraid to race for checkmate.",
+      "description": "In the Larsen Variation Black trades knights early and gets active before worrying about the king. White's queen has been drawn to d4, Black's rook is already on the c-file and the queen on a5 attacks the bishop on g5. That gives Black quick pressure against White's castled king. White has more space and a strong queen in the middle of the board. Black's kingside is still undeveloped, so there's a real danger of falling behind. White has a small edge.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -115947,10 +115947,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with g4-h4-g5 to attack the black king.",
-        "Black: Counterattack on the queenside using the open c-file and the ...b5-b4 pawn break.",
-        "White: Maintain central control and use the active queen on d4 to coordinate pieces.",
-        "Black: Challenge White's dark-squared bishop and create threats against the e4 pawn."
+        "White: Play Bd2, setting up threats against the a5-queen when the c3-knight moves.",
+        "Black: Look for the exchange sacrifice ...Rxc3, which breaks up White's king position and weakens e4.",
+        "White: Gain space with f4 and prepare e5 while Black's king is still in the centre.",
+        "Black: Offer a queen trade with ...Qc5, then finish development with ...a6, ...e6 and ...Be7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:01:00.032Z"

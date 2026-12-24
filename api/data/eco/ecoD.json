@@ -73972,7 +73972,7 @@
       "chronos": "QGD: Semi-Tarrasch, symmetrical variation"
     },
     "analysis_json": {
-      "description": "The Symmetrical Variation of the Semi-Tarrasch is a highly classical and strategic battleground where both sides develop logically and symmetrically. The game's character is often defined by the potential creation of an Isolated Queen's Pawn (IQP) after an exchange on d4, leading to a rich middlegame where one side seeks to attack and the other aims to blockade and exploit the pawn's weakness. This opening is perfect for patient, strategic players who appreciate nuanced positional play and long-term planning.",
+      "description": "Both sides have put their pieces on the same squares, and four central pawns are staring at each other. It's White's move, which is the only difference between the two camps. The question is who trades first and what is left behind. Taking on both d5 and c5 can leave Black with an isolated pawn on d5. If Black trades on d4 instead, White may be the one with the lone pawn. An isolated pawn gives its owner active pieces, but it needs looking after in an endgame.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -74012,10 +74012,10 @@
         "Piece-trading strategy"
       ],
       "common_plans": [
-        "For White: Create an Isolated Queen's Pawn for Black (or accept one for White) and use the open e and c-files and the e5-square for a kingside attack.",
-        "For Black: Blockade the IQP (often with ...Nd5), exchange pieces to simplify into a favorable endgame, and pressure the d4-pawn.",
-        "Both sides maneuver to control the center, with key pawn breaks like ...cxd4 or dxc5 defining the subsequent middlegame structure.",
-        "White often seeks to prevent simplification to maintain attacking chances, while Black welcomes it to highlight the static weakness of the IQP."
+        "White: Trade with cxd5 exd5 and then dxc5 Bxc5 to leave Black with an isolated d5-pawn.",
+        "Black: Trade with ...cxd4 and ...dxc4 to give White the isolated pawn, then block it with a knight on d5.",
+        "White: Keep the tension with b3 and Bb2, aiming both bishops towards Black's king.",
+        "Black: Play ...b6 and ...Bb7 to bring out the last minor piece and keep up the balance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:04:55.064Z"
@@ -132519,7 +132519,7 @@
     "name": "Slav Defense: Modern Line",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The Slav Defense: Modern Line is a highly strategic and flexible system where both sides opt for a fianchetto development. By playing ...g6, Black challenges White's Catalan-style setup directly, leading to a complex battle for control of the long diagonals and the center. This opening is perfect for sophisticated, positional players who enjoy maneuvering, understanding long-term compensation, and fighting in structurally rich, double-edged positions.",
+      "description": "Black has taken the pawn on c4 and isn't in a rush to give it back. White has a Catalan-style bishop on g2 and trusts that quick development will be worth a pawn for a while. Black copies the set-up with a bishop heading for g7, which is unusual in a Slav but perfectly playable. White can normally win the pawn back by bringing a knight round to a3 and stopping Black's b-pawn. The game is balanced, with White holding a bit more of the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -132561,8 +132561,8 @@
         "Queenside Play"
       ],
       "common_plans": [
-        "White aims to regain the c4-pawn (often via Na3 or Qc2), exploit the long h1-a8 diagonal, and control the center, sometimes preparing the e2-e4 push.",
-        "Black's plan involves solidifying the queenside with ...b5, developing the g7-bishop to neutralize White's light-squared bishop, and creating counterplay against White's center."
+        "White: Castle, stop ...b5 with a4, and regain the c4-pawn with Na3 and Nxc4.",
+        "Black: Play ...Bg7 and ...O-O, then develop with ...Be6 to hold on to the c4-pawn a little longer."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:11:05.835Z"

@@ -75533,7 +75533,7 @@
       "icsbot": "Pozarek Gambit "
     },
     "analysis_json": {
-      "description": "The Pozarek Gambit is a sharp and provocative line where Black accepts a pawn at the cost of ceding the center. This leads to highly dynamic and unbalanced positions where White's development lead and space advantage clash with Black's material edge. It is an opening for daring, tactical players who thrive on navigating complex, double-edged situations and are skilled in counter-attack.",
+      "description": "Black has grabbed the c4-pawn with a knight that has now moved three times, and nothing else is developed. That's the whole story of the Pozarek Gambit: White gives a pawn and gets time and space in return. White plays e4 next, which builds a centre and attacks the knight with the bishop from f1. Black's position has no weaknesses, so if the pieces come out safely the extra pawn is worth having. For now, White has enough play for it.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -75575,8 +75575,8 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Play e4 to build a strong center, develop rapidly, and use the initiative to attack Black's king.",
-        "Black: Consolidate the position, complete development, and use the extra pawn as a long-term advantage while looking for counter-play."
+        "White: Play e4 to attack the c4-knight with the f1-bishop, then develop with Nf3 and Be3 and use the lead in time.",
+        "Black: Step back with ...Nb6 when the knight is attacked, then play ...d6 and ...Nf6 and castle before opening the game."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:36:07.934Z"
@@ -108414,7 +108414,7 @@
     "name": "Old Indian: Ukrainian, Queenswap, 6.Nf3 Nfd7",
     "scid": "A53",
     "analysis_json": {
-      "description": "The Ukrainian Queenswap variation of the Old Indian leads to an immediate queenless middlegame, creating a unique strategic battle. Black accepts a slightly awkward king position on d8 in exchange for a solid, resilient pawn structure, aiming to slowly untangle and neutralize White's initial space and development advantage. This opening is perfect for patient, strategic players who excel in understanding subtle positional nuances and endgame principles right from the start.",
+      "description": "The queens come off on move five in this Old Indian, and Black's king has to recapture and stay in the centre. That matters less than it seems, because with the queens gone there is little danger of a quick mate. Black's knight has dropped back to d7 to protect the pawn on e5. White is ahead in development and can castle queenside once the bishop has moved, which pins the d7-knight to the king. Black aims for a solid set-up with ...c6 and ...f6, and White keeps only a small edge.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -108455,10 +108455,10 @@
         "Space Advantage vs Solid Structure"
       ],
       "common_plans": [
-        "For White: Develop quickly with Bg5, g3, Bg2, and O-O to exploit the lead in development and space, often trying to restrict Black's queenside expansion.",
-        "For Black: Solidify the position with ...c6, prepare the ...b5 pawn break to gain queenside space, and challenge White's control of e5 with ...f6.",
-        "For White: Use the space advantage to maneuver pieces and create small, lasting weaknesses in Black's camp.",
-        "For Black: Use the king actively by moving it to c7 or c8 to support the queenside and prepare to connect the rooks, aiming to neutralize White's initiative and equalize."
+        "White: Develop with Be3 and castle queenside, so that the rook takes the d-file and pins the d7-knight to the king before Black gets organised.",
+        "Black: Support the e5-pawn with ...f6, and play ...c6 to keep White's knight out of the d5-square.",
+        "White: Gain kingside space with g4, which holds back ...f5 and gives the f1-bishop the g2-square.",
+        "Black: Walk the king to c7 after ...c6, where it is out of the way and lets the rooks connect."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:59:07.535Z"
@@ -148996,7 +148996,7 @@
     "name": "Dutch: 2.c4 Nf6 3.g3 e6 4.Bg2 Be7 5.Nh3 O-O 6.O-O d6 7.Nc3",
     "scid": "A91",
     "analysis_json": {
-      "description": "This variation of the Dutch Defense represents a sophisticated strategic battle. White's fianchetto and the unusual Nh3 development aim to control the long diagonal and prepare for central play without allowing typical structural damage. Black responds with a solid, flexible setup, often aiming for the thematic ...e5 pawn break to challenge White's central control, leading to a complex, maneuvering game ideal for strategic players.",
+      "description": "White develops the knight to h3 in this Dutch instead of f3, so that the bishop on g2 has a clear view and the knight can go to f4 or, after f3, to f2. Black has chosen the flexible set-up with a pawn on d6 rather than the Stonewall. That leaves ...e5 as the main break, and it is ready almost at once. The knight on h3 does little to stop it. White's space on the queenside still gives a small edge, while Black hopes for kingside play later.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149036,10 +149036,10 @@
         "Knight Maneuvering"
       ],
       "common_plans": [
-        "White: Prepare and execute the e2-e4 pawn break, often supported by the Nh3-f2 maneuver, to seize central space and activate the powerful fianchettoed bishop.",
+        "White: Play f3, bring the h3-knight to f2, and push e4 to challenge the f5-pawn and open the centre.",
         "Black: Prepare the thematic ...e5 pawn break, often with ...Qe8, to challenge White's central control and liberate their position.",
-        "White: If the center becomes blocked, expand on the queenside with moves like Rb1 and b4 to create a second front.",
-        "Black: Use the f5-pawn as a hook for a potential kingside attack or reroute pieces (e.g., ...Ne8-d6) to challenge White's pawn structure."
+        "White: If the centre becomes blocked, expand on the queenside with moves like Rb1 and b4 to create a second front.",
+        "Black: After ...e5, swing the queen out with ...Qe8-h5 and use the f5-pawn to build a kingside attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:45:01.506Z"

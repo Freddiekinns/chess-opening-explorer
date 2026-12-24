@@ -45883,7 +45883,7 @@
     "name": "QGA: Classical, 6.O-O Nc6 7.Qe2",
     "scid": "D26t",
     "analysis_json": {
-      "description": "This is a cornerstone of classical Queen's Gambit theory, where both sides develop logically to fight for central control. White's 7.Qe2 is a flexible and powerful move, preparing to connect the rooks and support the thematic e3-e4 pawn break. The resulting middlegames are strategically rich, often revolving around pawn structure (especially the Isolated Queen's Pawn) and subtle maneuvering, making it ideal for players who appreciate long-term planning and classical principles.",
+      "description": "This is one of the natural main lines of the Queen's Gambit Accepted. White has won back the pawn on c4 and castled, and the queen steps to e2 so that a rook can come to d1 and the e-pawn can go forward. Black has already attacked d4 with a pawn and a knight. If Black takes there, White often recaptures with the e-pawn and plays with an isolated pawn and active pieces. White has a slight lead in development, while Black's structure is sound.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -45924,8 +45924,8 @@
       ],
       "common_plans": [
         "White: Execute the e3-e4 pawn break to seize central space and open lines.",
-        "Black: Neutralize White's central pressure, often by exchanging on d4 to create an IQP structure.",
-        "White: Place rooks on c1 and d1 to pressure Black's queenside and center.",
+        "Black: Neutralise White's central pressure, often by exchanging on d4 to create an IQP structure.",
+        "White: Place rooks on c1 and d1 to pressure Black's queenside and centre.",
         "Black: Complete development with ...a6, ...b5, and ...Bb7 to challenge White's control."
       ],
       "version": "1.0",
@@ -82117,7 +82117,7 @@
     "name": "Semi-Slav: 6.Qc2 Bd6 7.Bd2",
     "scid": "D45u",
     "analysis_json": {
-      "description": "This modern and flexible system in the Semi-Slav allows White to steer the game into strategic channels, avoiding the razor-sharp lines of the Meran. White's plan revolves around solid development, controlling the center, and patiently preparing the crucial e3-e4 pawn break. It's an excellent choice for strategic players who appreciate subtle maneuvering and accumulating small advantages in a complex middlegame.",
+      "description": "This is a quiet corner of the Semi-Slav. White keeps the queen on c2 and the bishop on d2 and may castle on either side, while avoiding the long forcing lines of the Meran. The bishop on d2 isn't very ambitious, though, and Black can look for ...e5 almost as soon as the king is castled. Both players are aiming for the same thing, a central break with the e-pawn. Whoever manages it in good conditions gets the more active game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -82159,8 +82159,8 @@
       "common_plans": [
         "White: Complete development with O-O and Re1, then prepare and execute the central e3-e4 pawn break to gain space.",
         "Black: Solidify the position with ...O-O and ...a6, then create queenside counterplay with the ...b7-b5 advance.",
-        "White: Develop the f1-bishop, often to d3 or sometimes b2 after b3, to control key diagonals and support the center.",
-        "Black: Challenge for the center with a timely ...e6-e5 break, or reroute the b8-knight to b6 to support the queenside."
+        "White: Develop the f1-bishop to d3, where it supports e4 and lines up with the c2-queen against h7.",
+        "Black: Castle, put a rook on e8 and break with ...e5, which frees the c8-bishop once the pawns are traded."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:45:06.895Z"
@@ -110130,7 +110130,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Neo-Grünfeld's Delayed Exchange Variation is a highly strategic and flexible system where both sides fianchetto their king's bishop. Unlike the sharp, tactical main lines of the Grünfeld Exchange, this variation leads to a more nuanced positional struggle, focusing on long-term plans and structural understanding. It's an ideal battleground for strategic players who enjoy maneuvering and fighting for control over key squares and pawn breaks, rather than engaging in immediate, chaotic skirmishes.",
+      "description": "Both sides have fianchettoed in this Neo-Grünfeld, and Black's knight has gone to b6 before it could be chased. There it no longer blocks the d-file, so Black's queen already puts some pressure on the pawn on d4. Black usually adds a knight on c6 and thinks about ...e5. White has to choose between supporting d4 quietly with e3 and pushing forward. White has a small space advantage, and Black's pieces have clear targets.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -110172,10 +110172,10 @@
         "The power of the fianchettoed bishops"
       ],
       "common_plans": [
-        "Black: Challenge the center with the ...c5 pawn break, often aiming to isolate or weaken the d4-pawn.",
-        "White: Solidify the center with Nc3, preparing a timely e2-e4 push to claim a space advantage.",
-        "Black: Use the b6-knight to control c4 and prepare a queenside minority attack with ...a5 and ...b5.",
-        "White: Expand on the queenside with Rb1 and b4 to restrict Black's counterplay and create their own pressure."
+        "Black: Challenge the centre with the ...c5 pawn break, often aiming to isolate or weaken the d4-pawn.",
+        "White: Solidify the centre with Nc3, preparing a timely e2-e4 push to claim a space advantage.",
+        "Black: Attack the d4-pawn with ...Nc6. If White pushes d5, the knight goes to a5 and looks at c4.",
+        "White: Support the d4-pawn with e3, then put the queen on e2 and a rook on d1 before opening the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:14:15.198Z"
@@ -121881,7 +121881,7 @@
       "chronos": "Gruenfeld: exchange, Seville variation"
     },
     "analysis_json": {
-      "description": "The Seville Variation is one of the sharpest and most forcing lines in the entire Grünfeld Defense, initiated by White's stunning bishop sacrifice on f7. This gambit rips open the Black kingside, leading to a wild, tactical battle where White's central pawn mass and attacking potential clash with Black's piece activity and counter-attacking chances. It is the ultimate test of calculation and nerve, suiting aggressive players who are unafraid to enter chaotic, double-edged positions from the very beginning.",
+      "description": "The Seville Variation became famous when Karpov used it against Kasparov in their 1987 world championship match in Seville. The bishop takes on f7 with check, but it isn't really a sacrifice: after the rook recaptures, White's f-pawn takes the bishop on g4. White comes out a pawn ahead, though the extra pawn is doubled on the g-file and the king loses its shelter. Black gets good squares for the pieces, especially on the light squares, and the game is close to level.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -121924,10 +121924,10 @@
         "Central Dominance"
       ],
       "common_plans": [
-        "White: Use the open f-file and central pawns (e5, d5) to launch a decisive attack against the exposed Black king.",
-        "Black: Survive the initial onslaught, use the active rook on f7 for defense, and generate counterplay against White's center and queenside.",
-        "White: Coordinate the queen and knight (via Ng3) to target the weak kingside squares around the Black king.",
-        "Black: Attempt to trade pieces to diffuse the attack and exploit the weaknesses in White's own position created by the aggressive setup."
+        "White: After ...Rxf7, take the bishop with fxg4. Trade rooks on f1 if Black offers, and hold on to the extra pawn.",
+        "Black: Recapture with ...Rxf7 and, once White has taken on g4, trade rooks on f1 to pull the white king out.",
+        "White: Push the pawns to e5 and g5 to shut the g7-bishop out of the game.",
+        "Black: Use the light squares, which White's missing bishop no longer covers. ...Nc4 attacks the e3-bishop, and the queen can come to d6 or d7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:15:09.384Z"

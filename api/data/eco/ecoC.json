@@ -46574,7 +46574,7 @@
       "icsbot": "Kaufmann Variation, Vienna "
     },
     "analysis_json": {
-      "description": "The Kaufmann Variation (6. Qe2) is a sharp and ambitious response to Black's setup in the Vienna Gambit. White immediately breaks the pin on the f3-knight and challenges Black's central outpost on e4, leading to a highly tactical and concrete battle. This opening is perfect for aggressive players who thrive on initiative, are well-versed in theory, and enjoy navigating complex, double-edged positions from the very beginning.",
+      "description": "The Vienna Gambit leads to open, active play, and the Kaufmann Variation puts the question to Black's knight on e4 straight away. With 6.Qe2 White attacks it a second time and clears the way for castling queenside. The downside is that the queen blocks the bishop on f1 for now. Black often trades knights on c3, which helps White's queenside pieces come out but leaves Black with a solid pawn on d5. The chances are about equal, with White hoping for an attack after castling.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -46618,10 +46618,10 @@
         "King Safety vs. Attack"
       ],
       "common_plans": [
-        "White: Challenge and eliminate the e4-knight (often with d4), use the open f-file for a kingside attack, and often castle queenside to support the assault.",
-        "Black: Maintain the strong knight on e4, exchange on f3 to disrupt White's pawn structure, and generate counterplay against White's king position.",
-        "White: Develop rapidly, control the center with a d2-d4 push, and create threats before Black can consolidate.",
-        "Black: Complete development quickly, often keeping the king in the center temporarily, and exploit any tactical oversights by White."
+        "White: After 6...Nxc3, recapture with the d-pawn to open the c1-bishop's diagonal, then play Bf4 and castle queenside.",
+        "Black: Trade with 6...Nxc3, then support d5 with ...c6 and finish developing with ...Nd7.",
+        "White: If the knight retreats to c5, push d4 to gain time on it and take over the centre.",
+        "Black: Keep the g4-bishop's pin on the f3-knight, and take on f3 when it breaks up White's kingside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:51:33.227Z"
@@ -68312,7 +68312,7 @@
       "chronos": "Philidor: Nimzovich, Larobok variation"
     },
     "analysis_json": {
-      "description": "The Larobok Variation is a sharp, sacrificial line where White immediately gives up a bishop on f7 to shatter Black's kingside pawn structure. This leads to a tactical firestorm where White plays for a direct attack, banking on the initiative and Black's exposed king as compensation for the material. This opening is perfect for aggressive, calculating players who thrive in unbalanced positions and enjoy launching decisive attacks from the very beginning.",
+      "description": "The capture on f7 looks like a wild sacrifice, but it starts a forced sequence. After Black takes back with the rook, the knight jumps to e6 and attacks the queen, then takes on c7 and finally wins the rook in the corner. The knight rarely gets out of a8 again, so White ends up with a rook and two pawns for a bishop and a knight. That is roughly level, and Black's active pieces make up for the pawns. Both sides need to know the moves.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -68353,10 +68353,10 @@
         "Dynamic Compensation"
       ],
       "common_plans": [
-        "White aims to continue the attack with moves like Ne6 and Qh5, seeking to overwhelm Black's defenses before they can consolidate.",
-        "White often tries to open more lines towards the king, for example, by preparing a pawn break with f2-f4.",
-        "Black must defend precisely, challenge White's attacking pieces, and aim to trade down into a winning endgame with an extra piece.",
-        "Black will try to use the newly opened f-file for their rook to create counterplay and relieve pressure on the kingside."
+        "White: After 7...Rxf7, play 8.Ne6 to attack the queen, then 9.Nxc7 and take the rook on a8.",
+        "White: Accept that the knight will be lost in the corner, castle, and use the time Black spends on it to get the other pieces out.",
+        "Black: Take with 7...Rxf7, since 7...Kh8 loses the queen to 8.Ne6.",
+        "Black: After giving up the rook, trap the knight in the corner with ...b5 and win it with the c8-bishop, then use the two extra minor pieces in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:10:52.026Z"

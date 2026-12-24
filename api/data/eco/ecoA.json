@@ -39726,7 +39726,7 @@
     "moves": "1. g3 d5 2. Nf3 g6 3. c4 Nf6",
     "name": "English Opening: Anglo-Indian Defense, Gruenfeld Formation",
     "analysis_json": {
-      "description": "The Anglo-Indian Defense with a Gruenfeld Formation is a sophisticated and highly flexible system where both sides adopt a hypermodern approach. White fianchettos the king's bishop and challenges the center with c4, while Black mirrors the fianchetto and establishes a foothold with d5. The game becomes a subtle, strategic battle for control of the key d4-square, often transposing to a Gruenfeld, Catalan, or Reti setup. This opening is perfect for strategic players who enjoy complex, non-standard positions and excel at long-term planning and understanding transpositions.",
+      "description": "White has started with quiet flank moves, and Black answers with the pawn formation of the Grünfeld. The difference is that White hasn't put a pawn on d4 yet. That gives White a choice. Pushing it leads to a real Grünfeld, and holding it back keeps things less familiar. The pawns on c4 and d5 are already in contact, so Black's knight will often land on d5 after a trade. Then White can decide how quickly to chase it. It suits players who'd rather understand a set-up than learn long lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -39767,10 +39767,10 @@
         "Transpositional Play"
       ],
       "common_plans": [
-        "For White: Play d4 to transpose into a main-line Gruenfeld or Catalan, or maintain flexibility with b3 and Bg2, controlling the center from the flank.",
-        "For Black: Complete the kingside fianchetto, castle, and either challenge the center with ...c5 or capture on c4 (...dxc4) to create dynamic imbalances.",
-        "Both sides will maneuver to maximize the influence of their fianchettoed bishop and fight for control over the long diagonal and central squares.",
-        "White often aims to create a favorable pawn structure after an eventual cxd5, while Black seeks active counterplay against White's setup."
+        "For White: Play d4 to transpose into a main-line Gruenfeld or Catalan, or maintain flexibility with b3 and Bg2, controlling the centre from the flank.",
+        "For Black: Complete the kingside fianchetto, castle, and either challenge the centre with ...c5 or capture on c4 (...dxc4) to create dynamic imbalances.",
+        "White: Trade on d5 so that a black knight lands there, then challenge it with Nc3 or gain space with d4.",
+        "Black: Support the d5-pawn with ...c6 to keep a foothold in the centre instead of trading it off."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:56:55.690Z"
@@ -39787,7 +39787,7 @@
       "ct": "English Opening, Anglo-Indian Defense"
     },
     "analysis_json": {
-      "description": "The Anglo-Indian Defense with a Grünfeld Formation is a dynamic and ambitious response to the English Opening. By immediately challenging White's flank control with the central thrust ...d5, Black steers the game towards open, strategically complex positions reminiscent of the Grünfeld Defense. This opening is perfect for players who enjoy fighting for the initiative, are comfortable with fluid pawn structures, and excel in dynamic, tactical middlegames.",
+      "description": "Black doesn't let the English stay quiet. The pawn on d5 challenges c4 at once, and Black is happy to take back with the knight if White captures. That is how the Grünfeld works too: let White have the centre first, then attack it with pieces. Both kings will soon be castled behind a bishop on the long diagonal. White can reach a true Grünfeld by playing d4, or leave the d-pawn at home and aim at the queenside. White has a small, comfortable edge.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -39829,9 +39829,9 @@
         "Queenside Pressure vs. Central Activity"
       ],
       "common_plans": [
-        "White's Plan: Capture on d5, complete the kingside fianchetto, and exert pressure on the center and queenside, often with moves like d4, Rb1, and b4.",
-        "Black's Plan: Recapture on d5 with the knight, develop the fianchettoed bishop to g7, and use active piece play to challenge White's central control and create counter-chances.",
-        "Transposition: White can play d4 at an early stage, transposing the game into a main line Grünfeld Defense.",
+        "White's Plan: Capture on d5, complete the kingside fianchetto, and exert pressure on the centre and queenside, often with moves like d4, Rb1, and b4.",
+        "Black's Plan: Recapture on d5 with the knight, play ...Bg7 and castle, then bring the other knight to c6 to press on White's centre.",
+        "Transposition: White can play d4 at an early stage, transposing the game into a main line Grünfeld Defence.",
         "Pawn Breaks: Black often prepares the ...c5 pawn break to undermine White's central pawn on d4 (if it appears) or to open lines for their pieces."
       ],
       "version": "1.0",
@@ -63647,7 +63647,7 @@
     "name": "English: Symmetrical, Two Knights, 5.Nc3 Nc6 6.g3 a6",
     "scid": "A33l",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English is a sophisticated and strategically rich battleground. Black's subtle 6...a6 is a key prophylactic and preparatory move, preventing an annoying Nb5 and preparing queenside expansion with ...b5. The game revolves around a nuanced fight for central control, particularly the d5 square, and the long-term strategic plans initiated by both sides. This opening is ideal for patient, strategic players who excel at understanding pawn structures, piece maneuvering, and accumulating small advantages.",
+      "description": "The small move ...a6 stops a white knight from jumping to b5, where it would eye the weak square on d6. It also gets ready for ...b5. The drawback is time. White is about to put a bishop on g2 and castle, and Black still has to move the kingside pieces. White can also trade knights on c6. If Black takes back with the d-pawn, the queens come off too, and White has an endgame with the easier development. White has a pleasant edge, but Black's position is sound and only needs a few quiet moves.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -63690,7 +63690,7 @@
       ],
       "common_plans": [
         "White aims to complete the kingside fianchetto (Bg2), control the d5 square, and often plays a4 to restrain Black's ...b5 push, seeking a small but lasting space advantage.",
-        "Black's primary plan is to prepare and execute the ...b5 pawn break to gain queenside space and challenge White's control. Other plans involve developing pieces to contest the center (e.g., ...Be7, ...d5) and sometimes putting pressure on White's center with ...Qb6."
+        "Black's primary plan is to prepare and execute the ...b5 pawn break to gain queenside space and challenge White's control. Other plans involve developing pieces to contest the centre (e.g., ...Be7, ...d5) and sometimes putting pressure on White's centre with ...Qb6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T13:33:41.481Z"
@@ -72463,7 +72463,7 @@
     "name": "English: Symmetrical, Main Line 7.d4, 10.Qd3 Rb8",
     "scid": "A39o",
     "analysis_json": {
-      "description": "The Symmetrical English with 10...Rb8 is a sophisticated and strategically dense opening. It leads to a nuanced positional battle where both sides maneuver for subtle advantages, with the game's character defined by the struggle between White's central space and Black's queenside counterplay. This line is perfect for patient, strategic players who excel at long-term planning, understanding pawn structures, and exploiting minor inaccuracies.",
+      "description": "A pair of knights has gone, and White's queen has stepped back to d3, out of the way of Black's bishop. White has more space thanks to the pawn on c4. Black wants to undo that with ...b5, and the rook has moved to b8 to support it. There is a catch, because the rook was also protecting the pawn on a7, and a white bishop on e3 will attack it. White is a little better. If Black does get ...b5 in safely, the game is about level.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -72505,8 +72505,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to consolidate central control, often with e2-e4, and use the space advantage to build pressure. Key moves include Be3, Rd1, and sometimes a3 to prevent ...b5.",
-        "Black's primary plan is to generate queenside counterplay with the ...b5 pawn break, which is prepared by 10...Rb8. Black will also challenge White's center with moves like ...Be6 and ...Qc7."
+        "White: Play Be3 to attack the a7-pawn, which the rook has stopped defending, then put the rooks on c1 and d1.",
+        "Black's primary plan is to generate queenside counterplay with the ...b5 pawn break, which is prepared by 10...Rb8. Black will also challenge White's centre with moves like ...Be6 and ...Qc7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:19:14.590Z"

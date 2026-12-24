@@ -19253,7 +19253,7 @@
     "name": "QGD: Albin, 5.g3 Be6 6.b3",
     "scid": "D09",
     "analysis_json": {
-      "description": "This line is a modern and strategic way for White to meet the Albin Countergambit. By fianchettoing the light-squared bishop with 5.g3 and preparing to support the center with 6.b3, White aims to neutralize Black's aggressive intentions and challenge the d4-pawn from the flank. The resulting positions are complex and double-edged, blending positional maneuvering with the potential for sharp tactical clashes, suiting players who enjoy a rich strategic fight.",
+      "description": "In the Albin Countergambit Black gives up a pawn to plant another on d4, where it annoys White for a long time. White's most trusted reply is to fianchetto with g3, and here White also protects the c4-pawn with b3 because the bishop on e6 was attacking it. White is a pawn ahead for now, but Black has free development and a clear plan. Black usually castles long and plays on the kingside, while White tries to surround the d4-pawn and open lines on the other wing.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -19296,9 +19296,9 @@
       ],
       "common_plans": [
         "White: Complete the double fianchetto (Bg2, Bb2), put pressure on d4, control the long diagonals, and slowly squeeze Black's position.",
-        "Black: Support the d4 pawn, often with ...f5 or ...f6. Develop pieces to active squares (e.g., ...Qd7, ...Nge7) and prepare a kingside attack.",
-        "White: Use the a1-h8 diagonal to create threats after Black castles kingside.",
-        "Black: Exploit White's slightly weakened queenside pawn structure (b3, c4) if the opportunity arises."
+        "Black: Play ...Qd7 and castle long so that the rook supports the d4-pawn, then use ...Bh3 to trade off White's g2-bishop.",
+        "White: If Black castles long, advance with a3 and b4 to open lines against the king.",
+        "Black: Win back the e5-pawn by bringing the g8-knight round to g6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:13:17.193Z"
@@ -54897,7 +54897,7 @@
       "icsbot": "Gunderam Gambit, Semi-Slav "
     },
     "analysis_json": {
-      "description": "The Gunderam Gambit is a rare and highly aggressive attempt against the Semi-Slav, where White sacrifices a pawn with 5.f3 to tear open the center and the f-file. This line leads to a sharp, tactical battle where White plays for rapid development and a direct attack, while Black must defend accurately to consolidate the extra material. It is best suited for daring, creative players who thrive on initiative and are comfortable with unbalanced positions.",
+      "description": "White offers a pawn very early in this line and isn't shy about it. Black has taken on e4, and instead of winning the pawn back White plays f3 to open lines. If Black takes again, White's knight comes to f3 with quick development, a pawn duo on c4 and d4, and a half-open f-file to attack along. It's similar in spirit to the Blackmar-Diemer Gambit. Black is a pawn up with a solid position, so careful development should give the better chances, but White gets the kind of game gambit players enjoy.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -54939,9 +54939,9 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "White aims for rapid development (Nxe4, Nf3, Bc4) and uses the open f-file for a kingside attack, seeking compensation for the pawn.",
-        "Black typically accepts the gambit (...exf3), then focuses on solidifying the position, neutralizing White's initiative, and eventually converting the material advantage.",
-        "Black can also decline the gambit with moves like ...Bb4, aiming for a more positional struggle and challenging White's central setup."
+        "White: After ...exf3 Nxf3, develop with Bd3 and O-O, and use the half-open f-file to build an attack on the kingside.",
+        "Black: Accept with ...exf3, then develop with ...Nf6, ...Be7 and ...O-O before thinking about using the extra pawn.",
+        "Black: Decline with ...Bb4, pinning the c3-knight so that it can't recapture on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:26:10.494Z"
@@ -87764,7 +87764,7 @@
     "name": "Semi-Slav: Meran, 8...a6 9.e4",
     "scid": "D48h",
     "analysis_json": {
-      "description": "The 9.e4 variation of the Meran Semi-Slav is one of the most critical and theoretically demanding lines, leading to sharp, double-edged positions. White aggressively challenges Black's queenside expansion by seizing the center, aiming to launch a swift attack. This opening is perfect for ambitious, tactical players who are well-prepared and enjoy navigating complex, dynamic middlegames where the initiative is paramount.",
+      "description": "The Meran is one of the most deeply studied lines in the Semi-Slav, and 9.e4 brings it to the boil. White has the ideal pair of pawns on d4 and e4. Black has gained space on the queenside with ...b5 and is ready to hit that centre with ...c5. Neither king has castled, so the position can open up while both are still in the middle. Black's bishop on c8 looks shut in for now, but it will be very strong on b7 if the long diagonal clears.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -87805,9 +87805,9 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 center, prevent or neutralize Black's ...c5 break, and use the space advantage to launch a kingside attack.",
-        "Black: Prepare and execute the liberating ...c5 pawn break to undermine White's center and create queenside counterplay.",
-        "Both sides: Fight for the initiative through precise, energetic play, often involving tactical skirmishes and sacrifices to open lines."
+        "White: Meet ...c5 with e4-e5 or d4-d5, opening the centre before Black has castled.",
+        "Black: Prepare and execute the liberating ...c5 pawn break to undermine White's centre and create queenside counterplay.",
+        "Black: Play ...Bb7 to aim at the e4-pawn once ...c5 clears the diagonal, and use ...b4 to drive away the c3-knight that guards it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:15:29.739Z"
@@ -111316,7 +111316,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c6 7.b3 Bf5",
     "scid": "D78p",
     "analysis_json": {
-      "description": "This variation of the Neo-Gruenfeld is a solid and highly strategic system for Black. By playing ...c6 and developing the bishop to f5, Black avoids the sharp tactical complications of the main Gruenfeld lines, opting instead for a flexible and maneuvering game. The opening leads to a complex positional struggle where both sides vie for central control and piece activity, making it ideal for patient, strategic players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "By supporting d5 with ...c6, Black turns the Grünfeld into something much closer to a Slav. There's no big White centre to attack here. Black simply keeps a firm pawn on d5 and develops the bishop to f5 before ...e6 can shut it in. White has a little more space and will usually put the second bishop on b2. The set-up is easy to play for both sides and hard to break down, so games tend to be decided by patient manoeuvring instead of an early attack.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -111358,7 +111358,7 @@
       ],
       "common_plans": [
         "White: Complete the double fianchetto with Bb2, put pressure on the d5 pawn, prepare a central push with e2-e4, and potentially expand on the queenside with a2-a4.",
-        "Black: Solidify the center with ...e6, complete development with ...Nbd7, and seek counterplay by challenging White's center, often targeting the d4 pawn or expanding on the queenside with ...a5."
+        "Black: Develop with ...Nbd7, use ...Ne4 to trade a pair of knights and open the g7-bishop's diagonal, and gain queenside space with ...a5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:20:49.163Z"

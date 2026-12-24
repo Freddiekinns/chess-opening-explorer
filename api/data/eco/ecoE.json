@@ -11317,7 +11317,7 @@
     "name": "Catalan: Closed, Main Line, 9.e4 Bb7 10.e5",
     "scid": "E09m",
     "analysis_json": {
-      "description": "This variation of the Closed Catalan is a sharp and ambitious attempt by White to seize a significant space advantage with the 10.e5 push. The game transforms into a complex, dynamic struggle where White aims to convert this space into a decisive kingside attack, while Black works to undermine the advanced e5-pawn and create counterplay against White's center. This opening is perfect for strategic players who enjoy tense, double-edged positions and are comfortable navigating complex middlegames where one move can shift the balance.",
+      "description": "White pushes the e-pawn to e5 and slams the centre shut. The knight on f6 has to move, usually back to e8, and Black's pieces have even less room than before. The closed centre has a drawback for White as well, because the bishop on g2 is now blunted by a solid black pawn on d5. Black's task is to break White's pawn chain, and the push ...c5 is the usual way to start. Until that happens, White can improve the pieces without hurry.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -11361,8 +11361,8 @@
         "The Power of the Catalan Bishop"
       ],
       "common_plans": [
-        "White: Support the e5 pawn with f2-f4, reroute knights (e.g., Ne1-g2) to prepare a kingside attack, and use the space advantage to restrict Black's pieces.",
-        "Black: Prepare the ...f6 pawn break to challenge the e5 pawn, reroute the f6-knight (usually to e8) to bolster the defense and prepare counter-pressure, and target the d4 pawn."
+        "White: Support the d4-pawn with b3 and Bb2, put a rook on d1, and keep the e5-pawn as a wedge against Black's kingside.",
+        "Black: Move the f6-knight to e8, then hit d4 with ...c5 and keep ...f6 in reserve against e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:49:48.126Z"
@@ -64324,7 +64324,7 @@
     "name": "King's Indian: Fianchetto, Spassky, 8.d5",
     "scid": "E62q",
     "analysis_json": {
-      "description": "This variation of the Fianchetto King's Indian leads to a complex and strategically dense middlegame. White's space-gaining 8.d5 forces Black to react, typically with ...Na5, initiating a fight over the c4 square and the long-term stability of White's center. The game is less about the typical KID kingside attack and more about sophisticated maneuvering and undermining White's positional assets, making it ideal for strategic players who enjoy complex, non-standard positions.",
+      "description": "White pushes the d-pawn at the knight on c6 and asks it to go somewhere. It usually lands on a5, at the edge of the board, where it attacks the pawn on c4. That gives Black something to play for, but the knight can also end up out of the game. White answers by defending c4 and preparing e4, which gains time on the bishop on f5. So the opening becomes a fight over the queenside, quite unlike the all-out kingside attacks the King's Indian is known for.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -64364,8 +64364,8 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "White: Solidify the d5 pawn, control the c4 square (often with b3), develop the queenside, and use the space advantage to restrict Black's pieces.",
-        "Black: Attack the d5 pawn (often via ...e6), pressure the c4 square with the ...Na5, and create counterplay on the queenside or by challenging White's central grip."
+        "White: Meet ...Na5 with Nd2, which guards c4, and then play e4 to gain time on the f5-bishop.",
+        "Black: Play ...Na5 to attack c4 and support the knight with ...c5, then look for ...b5 to open the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:08:28.957Z"
@@ -70225,7 +70225,7 @@
     "name": "King's Indian: Fianchetto, Classical, 9.h3 Re8 10.Re1 exd4",
     "scid": "E69v",
     "analysis_json": {
-      "description": "This variation of the King's Indian Fianchetto represents a deep and strategic battle. By exchanging on d4, Black releases the central tension early, steering the game away from the typical wild kingside attacks and into a more positional struggle. The resulting middlegame is a complex maneuvering contest where White leverages a space advantage and a strong knight on d4, while Black seeks counterplay on the queenside and against the white center. This opening is perfect for the sophisticated, patient player who thrives on understanding subtle positional nuances and long-term strategic planning.",
+      "description": "Black has traded on d4, which opens the e-file for the rook and the long diagonal for the bishop on g7. In return White has a well-placed knight on d4 and more space. Black's pawn on d6 needs watching, and White's on e4 does too, so each side has something to defend and something to attack. Black often brings the d7-knight to c5 and pushes the a-pawn. White tries to hold the centre together first, because the extra space only counts if nothing drops off.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -70266,8 +70266,8 @@
         "Struggle for the e-file"
       ],
       "common_plans": [
-        "White: Solidify the center, use the space advantage to restrict Black's pieces, and prepare a queenside expansion with a3 and b4.",
-        "Black: Challenge the white knight on d4 (e.g., with ...Nc5), create queenside pressure with ...a5 and ...Qb6, and undermine White's central pawn structure."
+        "White: Guard the e4-pawn with Qc2 first, then play Be3, bring a rook to d1 and press on the d6-pawn.",
+        "Black: Put a knight on c5 to join the e8-rook against e4, and support it with ...a5 so that White's pawns can't easily chase it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:42:16.650Z"

@@ -57394,5 +57394,65 @@
     "verdict": "fixed",
     "contentHash": "7c06242d1b844c4a",
     "notes": "Plans 1, 3 and 4 were general; the queen trade on d2 was missing."
+  },
+  "r2q1rk1/pb1nbppp/1pp1pn2/3pP3/2PP4/5NP1/PPQN1PBP/R1B2RK1 b - - 0 10": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "f57bef58760d1d5e",
+    "notes": "Plan 1 routed a knight to g2, where White has a bishop; the ...c5 break was missing."
+  },
+  "r2q1rk1/ppp1ppbp/2np1np1/3P1b2/2P5/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "e2f9670dabb03a34",
+    "notes": "Plan 1 defended c4 with b3, which loses material to ...Ne4 on the long diagonal; Nd2 is the standard answer to ...Na5."
+  },
+  "r1bqr1k1/pp1n1pbp/2pp1np1/8/2PNP3/2N3PP/PP3PB1/R1BQR1K1 b - - 0 11": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "84142a6d770f342a",
+    "notes": "Plan 2 said ...Nc5 challenges the d4-knight, when it attacks e4; plan 1 was generic."
+  },
+  "r1bqkb1r/1ppn1ppp/p3pn2/8/2Q5/5NP1/PP1PPPBP/RNB1K2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "d0407b19cb402dc3",
+    "notes": "Plan 4 was vague about why the queen moves; overview was brochure copy."
+  },
+  "r1bqk2r/pp1nbp1p/2n1p3/2ppP1p1/3P4/2PB1N2/PP1N1PPP/R1BQ1RK1 w kq - 0 9": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "6fa2a0320b4f3196",
+    "notes": "Plan 2 was vague and spoke of light-square weaknesses; the d4-square freed by dxc5 was missing."
+  },
+  "rnbqk2r/ppp2pbp/4p1p1/3P2N1/3P4/2N5/PP1QPPPP/R3KB1R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "8c42b56a1e3adfbb",
+    "notes": "All four plans were generic, with f3 and queenside castling; the point of 8.Qd2, the check on e3, was missing."
+  },
+  "r1bqkb1r/pppp1p1p/2n2np1/4p3/2P5/2N2NP1/PP1PPP1P/R1BQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "3f2bff39d2d1f690",
+    "notes": "Plans 3 and 4 were generic filler; overview was brochure copy."
+  },
+  "r1bqkb1r/pppp1ppp/2nn4/4p3/B2P4/5N2/PPP2PPP/RNBQ1RK1 b kq - 2 6": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "570ecd474d153dad",
+    "notes": "Plan 3 was generic and had no side; ...e4 and ...b5 were missing."
+  },
+  "r1bqkbnr/p2ppppp/1pn5/2P5/4P3/8/PPP2PPP/RNBQKBNR w KQkq - 1 4": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "1cc9571a91e29dc3",
+    "notes": "Plan 1 recaptured on c5 with a knight that cannot get there; plan 2 relied on an open d-file."
+  },
+  "r1br2k1/ppq1ppbp/2n3p1/2p5/2BPP3/2P1B3/P3NPPP/2RQ1RK1 w - - 6 12": {
+    "reviewedAt": "2026-12-24",
+    "verdict": "fixed",
+    "contentHash": "84fb45df2af3f45a",
+    "notes": "Plans were general; Bf4 against the c7-queen and the ...Na5, ...b6, ...Bb7 set-up were missing."
   }
 }

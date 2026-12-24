@@ -97960,7 +97960,7 @@
       "icsbot": "Breyer Variation, QP "
     },
     "analysis_json": {
-      "description": "The Torre Attack, Breyer Variation arises after Black's proactive 5...Qb6, immediately challenging White's quiet, system-based setup. This move creates immediate queenside pressure on the b2 pawn, forcing White to react and often steering the game away from typical Torre Attack plans. The resulting struggle is highly strategic, revolving around Black's queenside initiative versus White's central solidity and potential kingside play, making it ideal for players who enjoy creating concrete problems and fighting for the initiative early on.",
+      "description": "The Torre Attack is meant to be easy to play: White puts the bishop on g5, builds a small pawn triangle and castles. Black's queen move to b6 disturbs that calm. With the bishop gone from c1, nothing guards the pawn on b2, so White has to deal with the threat straight away. The usual answers are to protect the pawn or to offer a trade of queens. Neither side has anything to fear, and the game is about equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98000,10 +98000,10 @@
         "Development vs. Initiative"
       ],
       "common_plans": [
-        "White: Defend the b2-pawn (via Qc2, Qb1, or b3), complete development with Nbd2-Be2-O-O, and aim for a central break with e4 or kingside expansion.",
+        "White: Guard the b2-pawn with Qc2 or offer a queen trade with Qb3, then develop with Nbd2, Be2 and O-O and look for the e4 break.",
         "Black: Maintain pressure on the queenside, develop with ...Nc6 and ...Be7, and prepare the ...cxd4 pawn break to open the c-file and activate the rook.",
-        "White: Sometimes White sacrifices the b2-pawn for a lead in development and lasting pressure in the center.",
-        "Black: Use the active queen to create problems, but be wary of it becoming a target for White's developing pieces."
+        "White: Some players leave the b2-pawn to its fate with Nbd2, hoping to gain time while Black's queen goes pawn hunting. It isn't fully sound.",
+        "Black: Don't fear doubled pawns if White takes the f6-knight and Black's g-pawn recaptures. They cover e5, and Black gets the bishop pair and a half-open g-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:02:18.472Z"
@@ -127395,7 +127395,7 @@
     "name": "Benoni: Four Pawns, 9.Be2 b5 10.e5 dxe5",
     "scid": "A68f",
     "analysis_json": {
-      "description": "This variation of the Four Pawns Attack is one of the most critical and sharpest lines in the entire Benoni Defense. White's ambitious central push is met by Black's immediate queenside counter-attack, leading to a volatile and unbalanced position where tactical precision is paramount. This opening is perfect for dynamic, fearless players who thrive in complex, double-edged battles and are willing to take calculated risks for the initiative.",
+      "description": "This is about as direct as the Benoni gets. White has pushed the e-pawn to blow open the centre, while Black has thrown the b-pawn forward to chase the knight on c3. White usually takes back on e5 with the f-pawn, and Black's attacked knight hops to g4 to go after the e5-pawn. White's trumps are the passed pawn on d5 and the open f-file. Black has active pieces and a strong bishop on g7. White is slightly better, but one slip can decide it.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -127437,8 +127437,8 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: After 11.fxe5, White aims to use the space advantage to launch a kingside attack, often involving moves like Ng5 and Bd3. Controlling the center and pressuring Black's d6-pawn are key objectives.",
-        "Black: Black seeks to create queenside counterplay with moves like ...a6 and ...b4, aiming to create a passed pawn. The fianchettoed bishop on g7 becomes a crucial piece, and Black will often challenge White's control of the e5-square with moves like ...Nfd7 and ...Re8."
+        "White: Recapture with 11.fxe5. After ...Ng4, castle and let the e5-pawn go if necessary, relying on the open f-file and the passed d5-pawn.",
+        "Black: Answer 11.fxe5 with ...Ng4 to attack the e5-pawn, and keep ...b4 ready to chase the c3-knight away from the defence of d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:37:06.486Z"

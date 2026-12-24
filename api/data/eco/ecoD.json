@@ -31366,7 +31366,7 @@
     "name": "Slav: Murey Variation",
     "scid": "D16d",
     "analysis_json": {
-      "description": "The Murey Variation is a provocative and strategic response within the Slav Defense, characterized by the move 5...a5. Instead of typical development, Black immediately challenges White's queenside expansion, fighting for control of the key b4 square. This leads to a complex and less-trodden path where understanding queenside pawn structures and piece maneuvering is paramount, suiting players who enjoy creating early imbalances and outplaying opponents in unique strategic battles.",
+      "description": "In the Slav, White plays a4 to stop Black from protecting the c4-pawn with ...b5. The Murey answers with a matching pawn move, ...a5. It gives up on holding the pawn and claims the b4-square instead, where a bishop or knight can sit safely because no white pawn can chase it away. The cost is time. White can take the whole centre with e4 and win the pawn back a move or two later, and stands better.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -31406,10 +31406,10 @@
         "Restricting opponent's pieces"
       ],
       "common_plans": [
-        "White: Develop with e3, Bd3, and O-O, then try to exploit the b5 square with Nb5 or by preparing a b2-b4 push. Aim to control the center and prove Black's a5-pawn is a long-term weakness.",
-        "Black: Develop the light-squared bishop (often to f5 or g4), control the b4 square, and prepare to challenge White's center with ...e6 and a later ...e5 break. Use the a5-pawn to restrict White's queenside play.",
-        "White: Recapture on c4 with the bishop (Bxc4) and seek to create pressure on Black's queenside, often targeting the b6 square if Black plays ...b6.",
-        "Black: Complete development with ...e6, ...Be7, and ...O-O, maintaining a solid structure while looking for opportunities to create counterplay on the queenside or in the center."
+        "White: Take the centre with e4 and then win back the c4-pawn with Bxc4.",
+        "Black: Develop the c8-bishop to g4 or f5 before playing ...e6, so that it isn't shut in, and put the other bishop on b4.",
+        "White: For a calmer game, play e3 and Bxc4, castle, and push the e-pawn again once the pieces are out.",
+        "Black: After ...e6 and ...Bb4, castle and bring the b8-knight to d7. The bishop puts pressure on the c3-knight, and no white pawn can drive it away."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:18:56.766Z"
@@ -80039,7 +80039,7 @@
     "name": "Semi-Slav: Botvinnik, 7.a4",
     "scid": "D44d",
     "analysis_json": {
-      "description": "The Botvinnik Variation is one of the sharpest and most theoretically complex openings in chess, leading to wildly tactical and double-edged positions. White sacrifices a pawn to build a powerful center, while Black accepts the challenge, aiming to consolidate the extra material and weather the storm. This opening is a true test of calculation and theoretical preparation, ideal for fearless, aggressive players who revel in chaos and seek a decisive battle from the very first moves.",
+      "description": "The Botvinnik is famous for long, wild variations, but 7.a4 takes a side road. Instead of the usual 7.e5, White attacks the pawn on b5, which holds Black's extra pawn on c4 in place. White has the big centre and a pin on the f6-knight. Black has a pawn more and a string of queenside pawns that could be strong later. Black can push past with ...b4 or move the queen to b6 to defend, and has nothing to fear with careful play.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -80084,8 +80084,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Use the central pawn mass to launch a kingside attack, open files towards the black king, and prevent Black from consolidating the extra pawn.",
-        "Black: Solidify the queenside pawn structure, complete development (often with ...g6 and ...Bg7), and use the material advantage to win a long-term endgame or launch a decisive counterattack."
+        "White: Break up Black's queenside pawns with axb5, and keep e5 in hand while the f6-knight is pinned to the queen.",
+        "Black: Push ...b4 to chase the c3-knight, then use ...Ba6 to protect the extra pawn on c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:34:05.395Z"
@@ -104614,7 +104614,7 @@
     "name": "QGD: Orthodox, Main Line, Fianchetto Variation",
     "scid": "D66",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined Orthodox Defense is a battleground of deep strategic ideas. Black allows White a comfortable development in exchange for time to launch a queenside expansion with ...b5 and ...a6, preparing to challenge the center with ...c5 and develop the light-squared bishop to the active b7 square. The resulting middlegames are complex and maneuvering, revolving around Black's queenside counterplay versus White's central control and potential kingside pressure. This opening is perfect for patient, strategic players who enjoy long-term planning and understanding subtle positional nuances.",
+      "description": "Black has traded on c4 and then used ...b5 to chase White's bishop and gain space. The little move ...a6 supports the b5-pawn, so the c-pawn is now free to move. Everything points to one push: if Black gets in ...c5, the centre opens and the bishop on c8 finds a fine diagonal from b7. White is slightly ahead in development and tries to make that push as awkward as possible, for example by planting a knight on e4.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -104655,10 +104655,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to open the center, control the c-file, and use the space advantage to build an attack.",
-        "Black: Complete development with ...Bb7, prepare the liberating ...c5 pawn break to challenge White's d4-pawn, and create a queenside pawn majority.",
-        "White: Maneuver pieces to optimal squares (e.g., Ne5) and restrict Black's counterplay, often by controlling the key e4 and c5 squares.",
-        "Black: Reroute the b8-knight (e.g., via f8 to e6) to bolster the center and prepare to challenge White's control."
+        "White: Play Ne4 to cover the c5-square, so that the freeing push ...c5 costs Black a pawn or a lot of time.",
+        "Black: Develop with ...Bb7 and aim for ...c5. It opens the bishop's diagonal and challenges White's d4-pawn.",
+        "White: After Ne4, trade with Bxf6 and castle. When the d7-knight recaptures on f6 it stops guarding the c5-square, so Black finds ...c5 even harder to play.",
+        "Black: Once the bishop is on b7, use the f6-knight to capture a knight that lands on e4. Black is a little short of space, so each trade helps, and ...c5 can follow later."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:44:37.862Z"
@@ -128469,7 +128469,7 @@
     "name": "Gruenfeld: Russian, 5...c6 6.cxd5 Nxd5",
     "scid": "D96",
     "analysis_json": {
-      "description": "This variation of the Russian System in the Gruenfeld is a solid and strategically rich choice for Black. By playing 5...c6, Black reinforces the d5-pawn, leading to a tense central struggle rather than immediately ceding the center. The game revolves around White's space advantage versus Black's active pieces and persistent pressure on the d4-pawn, making it ideal for strategic players who enjoy dynamic counterplay and maneuvering.",
+      "description": "Black has played the Grünfeld in a quieter way, with ...c6 to back up the centre. After the trade on d5 Black recaptured with the knight rather than the c-pawn, and that gives the game its Grünfeld flavour again: White can build a big pawn centre with e4, and Black will try to knock it down. The queen on b3 already watches d5 and b7. White has more space and a small edge, while Black has the g7-bishop aimed at d4.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -128511,10 +128511,10 @@
         "The ...c5 pawn break"
       ],
       "common_plans": [
-        "White: Solidify the center with e2-e4, challenge the d5-knight, and use the space advantage to develop an attack or restrict Black's pieces.",
-        "Black: Increase pressure on the d4-pawn, prepare the ...c5 pawn break to undermine White's center, and utilize the g7-bishop on the long diagonal.",
-        "White: Often plays Nxd5 followed by e4 to establish a strong pawn center and challenge Black's setup.",
-        "Black: Aims to trade White's central pawns to free the position for their active pieces, particularly the fianchettoed bishop."
+        "White: Play e4. If Black trades with ...Nxc3, take back with the b-pawn for a strong pawn centre.",
+        "Black: Once White has built the centre, trade knights with ...Nxc3, castle, and strike at the d4-pawn with ...c5.",
+        "White: For a quieter game, choose e3, Be2 and O-O. The d4-pawn is then very solid, and White still has a little more space.",
+        "Black: Keep the g7-bishop's diagonal open and aim pieces at d4. If that pawn has to be exchanged, White's space advantage shrinks."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:49:27.482Z"

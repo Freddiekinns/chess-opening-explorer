@@ -34063,7 +34063,7 @@
     "name": "Nimzo-Indian: Romanishin, 4...c5 5.Nf3 cxd4",
     "scid": "E20",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian, characterized by Black's immediate central challenge with 4...c5, leads to a dynamic and strategically complex middlegame. By exchanging on d4, Black clarifies the central structure, often conceding the bishop pair for active piece play and a solid pawn formation. The game becomes a tense, double-edged affair, ideal for strategic players who enjoy asymmetrical positions and are adept at blending long-term planning with sharp, tactical calculation.",
+      "description": "White wants a bishop on g2, where it looks along the long diagonal at Black's queenside. Black has used the time to trade the c-pawn for White's d-pawn, and White will normally take back on d4 with the knight. Meanwhile Black's bishop on b4 pins the knight on c3, and doubled c-pawns are always a possibility. The usual next step is for Black to castle and play ...d5. The game opens up quickly, with White's bishop on g2 as the main trump.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -34104,8 +34104,8 @@
         "Queenside pawn structure"
       ],
       "common_plans": [
-        "White: Utilize the long-term advantage of the bishop pair, especially the g2-bishop on the long diagonal. Plans often revolve around controlling the center, preparing the e4-pawn break, and probing Black's structure for weaknesses.",
-        "Black: Create immediate counterplay to offset White's bishop-pair potential. This involves active piece play (especially with the knights), challenging White's central pawns, and often playing against White's potentially weak queenside pawn structure after an eventual ...Bxc3."
+        "White: Recapture with Nxd4, then play Bg2 and O-O so that the bishop bears down on b7.",
+        "Black: Castle and strike with ...d5 while the b4-bishop pins the c3-knight. Taking on c3 later can leave White with weak doubled pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:21:33.942Z"
@@ -95397,7 +95397,7 @@
     "name": "King's Indian: Petrosian, Main Line, 8.Bg5 h6 9.Bh4 g5",
     "scid": "E93",
     "analysis_json": {
-      "description": "This line represents one of the sharpest and most theoretically demanding battlegrounds in the King's Indian Defense. By pushing the g-pawn, Black commits to a full-scale kingside assault at the cost of creating permanent weaknesses around their own king. The resulting positions are incredibly dynamic and double-edged, suiting aggressive, tactical players who thrive on complexity and are willing to take calculated risks for the initiative.",
+      "description": "Black has chased White's bishop twice, first with ...h6 and now with ...g5, to escape the pin on the f6-knight. It works, but there's a price: the pawns in front of Black's king have moved forward and left some light squares weak, f5 above all. White drops the bishop back to g3 and often hits the pawns with h4. Black answers by jumping to h5 with the knight. The centre is closed, so both sides have time to manoeuvre, and chances are about equal.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -95441,8 +95441,8 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Play 10. Bg3 followed by h2-h4 to break open the h-file and attack the weakened Black king. Reroute the f3-knight (e.g., to h2) to support the attack and control key squares. Expand on the queenside with a4-a5.",
-        "Black: Continue the kingside expansion with ...f7-f5, often supported by ...Nf8. Use the g-pawn to cramp White's kingside and launch a direct attack. Must play with great energy to justify the created weaknesses."
+        "White: Play Bg3 and then h4 to challenge the g5-pawn. The f3-knight can go to h2 or d2, and the f5-square is the long-term target.",
+        "Black: Play ...Nh5 to go after the bishop once it drops back to g3 and to clear the way for ...f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:22:54.178Z"

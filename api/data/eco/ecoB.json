@@ -52179,7 +52179,7 @@
     "name": "Caro-Kann: Classical, 7.Nf3 Nf6 8.Ne5 Bh7 9.Bd3",
     "scid": "B19f",
     "analysis_json": {
-      "description": "The Classical Caro-Kann with 9.Bd3 is a sophisticated and strategic battleground. White's primary goal is to exchange Black's well-placed light-squared bishop, aiming to secure a small but lasting positional advantage based on superior space and development. This opening leads to a rich, maneuvering game, ideal for patient, strategic players who excel at understanding subtle imbalances and long-term planning rather than immediate tactical fireworks.",
+      "description": "In the Classical Caro-Kann Black gets the light-squared bishop out early, and White now offers to trade it. The pawn on h4 has already made Black spend a move on ...h6, and the knight on e5 sits proudly in the middle. White has more space and freer pieces. Black has no weaknesses, and once the bishops are gone it's easier to finish developing. White often castles queenside and attacks with the pawns, but a quieter game is just as possible. Black's solid structure is why so many players trust this line.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -52220,10 +52220,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Exchange on d5 (Bxd3), castle kingside, play c3 to solidify the center, and slowly build pressure, often by expanding on the queenside or preparing a central advance.",
-        "Black: Recapture on d5, play ...e6 to solidify the pawn chain, complete development with ...Be7 and ...O-O, and seek counterplay with the ...c5 pawn break to challenge White's center.",
-        "White: Maneuver the knight from g3 to f1 and then to e3 or h2 to support the center and prepare for kingside action.",
-        "Black: Create queenside counterplay with moves like ...a5 and ...b5 after achieving the ...c5 break."
+        "White: After the trade on d3, recapture with the queen, develop with Bd2 and castle queenside.",
+        "Black: Trade with ...Bxd3, play ...e6 and ...Nbd7 to challenge the e5-knight, then ...Be7 and ...O-O.",
+        "White: Support the knight on e5 with f4, so that a trade there gives White a strong pawn on e5.",
+        "Black: Break with ...c5 to attack d4 and open lines against a white king on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:47:17.284Z"
@@ -135471,7 +135471,7 @@
       "chronos": "Sicilian: Scheveningen, classical, Nd7 system"
     },
     "analysis_json": {
-      "description": "This variation blends the flexibility of the Najdorf with the solid central structure of the Scheveningen. Black creates a resilient \"small center\" with pawns on d6 and e6, aiming for queenside counterplay while White typically seeks a kingside attack, often initiated by the f2-f4 pawn push. It's a strategically deep and complex battle, suiting players who enjoy maneuvering and launching well-prepared counter-attacks.",
+      "description": "Black has set up the Scheveningen pawns on d6 and e6 and keeps the pieces behind them. White's bishop on e2 is a calmer choice than the wild attacking lines, and White has already castled on the kingside. Even so, White usually ends up attacking there, starting with the f-pawn. Black looks to the queenside, with the b-pawn ready to advance and the c-file already half open. The knight on d7 can go to c5 to bother the pawn on e4. Nothing forced happens for a while, and good timing decides who gets there first.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -135512,9 +135512,9 @@
       ],
       "common_plans": [
         "White: Initiate a kingside attack with f4-f5, sometimes supported by g4-g5, to break open the position around the black king.",
-        "Black: Launch a queenside minority attack with ...b5-b4 to create weaknesses in White's pawn structure.",
-        "White: Control the center and the d5 square, restricting Black's pieces and preparing a central breakthrough.",
-        "Black: Prepare the central ...d5 pawn break to challenge White's control and liberate the position."
+        "Black: Play ...b5 and later ...b4 to chase away the c3-knight, which protects the pawn on e4.",
+        "White: Play a4 to stop ...b5 and keep Black's queenside quiet before starting on the kingside.",
+        "Black: Bring the d7-knight to c5 to attack e4, and break with ...d5 when White's pieces have left the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:37:54.729Z"

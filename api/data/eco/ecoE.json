@@ -23024,7 +23024,7 @@
     "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 c5 6.O-O Be7 7.Nc3 cxd4 8.exd4",
     "scid": "E14y",
     "analysis_json": {
-      "description": "This line of the Queen's Indian Defense transitions into a classic Isolated Queen's Pawn (IQP) position. The game becomes highly dynamic and strategically rich, where White leverages a space advantage and active pieces for an attack, while Black aims to blockade the d4-pawn and exploit it as a long-term weakness. This opening is perfect for players who enjoy a clear strategic battle with well-defined plans and appreciate the dynamic tension between attack and defense.",
+      "description": "White has pawns side by side on c4 and d4 and pieces ready to attack. Black normally castles and plays ...d5. White's c-pawn is then usually swapped for Black's d-pawn, and White is left with a single pawn on d4 with no neighbours to protect it. That pawn gives White's pieces room and good support for a knight on e5, but it can be a burden in an endgame. So White wants to attack while the pieces are on the board, and Black is happy to trade them.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -23067,8 +23067,8 @@
         "Piece Activity vs. Structural Weakness"
       ],
       "common_plans": [
-        "White: Use the central space to build a kingside attack, often involving Ne5 and Qg4. Prepare the d4-d5 pawn break to open lines. Control the open e-file and semi-open c-file.",
-        "Black: Blockade the d4 pawn, ideally with a knight on d5. Exchange pieces to reduce White's attacking potential and transition into a favorable endgame. Pressure the d4 pawn and use the c-file for counterplay."
+        "White: Put a knight on e5 and a rook on e1, and bring the queen to g4 to aim at Black's kingside. Keep the d5 push in mind if Black delays ...d5.",
+        "Black: Castle and play ...d5. Once White's c-pawn is gone, put a knight on d5 in front of the isolated pawn and trade pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:55:13.500Z"
@@ -36216,7 +36216,7 @@
     "name": "Nimzo-Indian: Spielmann, 4...c5 5.dxc5 Nc6 6.Nf3",
     "scid": "E23",
     "analysis_json": {
-      "description": "The Spielmann Variation with 4...c5 is a sharp and dynamic response to the Nimzo-Indian, leading to open positions where piece activity and initiative are paramount. Black temporarily sacrifices the c-pawn to accelerate development and challenge White's early queen sortie. This opening is ideal for aggressive players who are comfortable with tactical skirmishes and enjoy fighting for the initiative from the very beginning.",
+      "description": "White has taken the pawn on c5, but Black is in no hurry, because White can't hold on to it for long. The queen came out early to b3 to question the bishop on b4 and avoid doubled pawns. Black uses the time to develop and plans to jump to e4 with the knight, putting pressure on both c3 and c5. Once the pawn comes back the game is roughly level, with open lines and active pieces for both sides.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -36257,9 +36257,9 @@
         "Exploiting the Exposed Queen"
       ],
       "common_plans": [
-        "Black's Plan: Quickly develop with ...O-O and the key move ...Ne4, aiming to recapture the c5 pawn while generating threats against White's center and king.",
-        "White's Plan: Consolidate the extra pawn by playing a3, developing the kingside, and neutralizing Black's initiative before it becomes overwhelming.",
-        "Key Struggle: The battle revolves around the e4-square and whether Black's superior piece activity and development are sufficient compensation for the pawn."
+        "Black: Play ...Ne4 to attack the c5-pawn a second time and add pressure on c3, then recapture on c5 with a knight or the bishop.",
+        "White: Don't cling to the c5-pawn. When a knight lands on e4, play Bd2, and be glad to have the bishop pair if Black spends the knight on taking that bishop. If Black castles first, Bg5 is a good alternative.",
+        "Both: Fight for the e4-square. A knight there gives Black the initiative, so White tries to trade it off or drive it away."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:33:23.631Z"

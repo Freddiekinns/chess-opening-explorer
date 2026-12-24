@@ -21016,7 +21016,7 @@
     "name": "French: MacCutcheon, Main Line",
     "scid": "C12p",
     "analysis_json": {
-      "description": "The MacCutcheon Variation is a sharp and combative response to the Classical French, immediately creating an unbalanced and strategically complex middlegame. Black gives up the bishop pair to disrupt White's pawn structure and expose the white king, leading to a dynamic struggle where tactical precision is paramount. This opening is perfect for aggressive, resourceful players who thrive in double-edged positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "The MacCutcheon is one of the sharpest lines in the French. White's king has had to recapture on d2 and will stay in the middle for a while, with doubled pawns on the c-file beside it. Black has problems too. The moves ...h6 and ...g6 have weakened the dark squares around the king, and the bishop that used to guard them is gone. Black hits the centre straight away with ...c5, while White usually starts pushing the h-pawn.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -21058,8 +21058,8 @@
         "Control of Key Squares"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair and central space advantage to launch a kingside attack, often starting with h2-h4-h5. Plans also involve solidifying the center and trying to neutralize Black's queenside pressure.",
-        "Black: Exploit White's exposed king and weak c-pawns, typically by advancing on the queenside with ...b5 and ...a5. Another key plan is to generate pressure along the c-file and challenge White's central control."
+        "White: Push h4, then choose between h5, to attack Black's kingside pawns, and Qf4, to aim at the weak f6-square and the f7-pawn. Don't do both carelessly, because ...g5 would hit a queen on f4.",
+        "Black: Develop with ...Nc6 and ...Bd7, then use ...Qa5 to put pressure on the c3-pawn. If White's h-pawn reaches h5 first, reply ...g5 straight away to keep the kingside closed. Pushing ...c4 is a quieter choice that gains time on the d3-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:48:58.269Z"
@@ -36732,7 +36732,7 @@
       "icsbot": "Labourdonnais-Denker Gambit, Bishop "
     },
     "analysis_json": {
-      "description": "The McDonnell Gambit is a romantic and aggressive line in the Bishop's Opening where White sacrifices a pawn to seize the initiative and build a powerful center. By playing 3.b4 and 4.c3, White aims to accelerate development and launch a quick attack, making it ideal for dynamic, tactical players who thrive on creating complications and fighting for tempo right from the start.",
+      "description": "White gives up a pawn for quick development, much as in the Evans Gambit but before the knights are out. The bishop that took on b4 is now attacked by the c-pawn, so White gains time to follow with d4 and a broad centre. It's a fun way to play, but Black has no need to panic. The bishop can step back to e7, c5 or a5, and a quick ...d5 breaks up the centre before it becomes dangerous. With good play the game is about level.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -36772,8 +36772,8 @@
         "Attacking the King"
       ],
       "common_plans": [
-        "For White, the primary plan is to follow up with d2-d4, establishing a strong pawn center and opening lines for attack. White will focus on rapid piece development, often targeting the f7 square and using the open b-file.",
-        "For Black, the main goal is to survive the initial storm, consolidate the extra pawn, and complete development. After neutralizing White's initiative, Black can aim to use the material advantage in the middlegame and endgame."
+        "White: Follow with d4 to build a strong centre, develop with Nf3 and O-O, and bring the queen to b3 to join the c4-bishop in attacking f7.",
+        "Black: Retreat with ...Be7, and once White has two pawns in the centre strike with ...d5. That gives the pawn back but breaks up White's centre and frees Black's pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:02:01.979Z"
@@ -78518,7 +78518,7 @@
       "chronos": "Scotch gambit: Cochrane-Shumov defence"
     },
     "analysis_json": {
-      "description": "The Cochrane-Shumov Defense is a wild and highly tactical variation of the Scotch Game where White sacrifices a piece to permanently expose the Black king. The resulting positions are incredibly sharp and double-edged, with White's active queen and attack balanced against Black's extra material and central counterplay. This opening is perfect for audacious, tactical players who thrive in chaotic positions and are skilled at both attacking and defending in complex situations.",
+      "description": "It looks as if White has sacrificed a piece, but White has already won it back. After the knight and bishop disappear on f7, the queen's check on h5 picks up the loose bishop on c5, and material is level. Black's king has been pulled out to f7 and can no longer castle. In return Black has two pawns side by side in the centre and White's queenside pieces are still at home. The exposed king matters less than it seems, and the game is about equal.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -78564,8 +78564,8 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "White: Continue the attack against the exposed Black king, prevent Black from consolidating, use the active queen to create threats, and try to win back material or force a checkmate.",
-        "Black: Neutralize White's immediate threats, secure the king, complete development, and leverage the long-term advantage of the extra piece. Use the central pawns to create counterplay and open lines."
+        "White: Castle at once, because the e-file is about to open, then use c3 to break up Black's centre and bring out the queenside pieces.",
+        "Black: Take on e4 with ...dxe4, bring a rook to e8 to support the pawn, and tuck the king away on g7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:02:48.090Z"
@@ -90538,7 +90538,7 @@
     "name": "Four Knights: Symmetrical, 7.Bg5 Bxc3 8.bxc3 h6",
     "scid": "C49m",
     "analysis_json": {
-      "description": "This variation of the Four Knights Game leads to a rich, strategic battle defined by a classic imbalance: White's bishop pair versus Black's superior pawn structure. After Black trades a bishop for a knight, White is left with doubled c-pawns, which can be a long-term weakness. The game revolves around White's attempts to use the two bishops to generate an attack, often on the kingside, while Black aims to restrain them, exploit the weak pawns, and create counterplay. This opening is perfect for patient, strategic players who enjoy maneuvering and long-term planning over immediate tactical clashes.",
+      "description": "The Four Knights has a quiet name, but this version gets lively. Black has given up a bishop for the knight on c3, which doubles White's c-pawns and leaves White with both bishops. Now ...h6 asks the bishop on g5 what it's going to do. If it steps back to h4, the f6-knight stays pinned to the queen, and Black can break the pin with ...g5 only by loosening the king's shelter. Chances are about equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -90580,8 +90580,8 @@
         "Exploiting Structural Weaknesses"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair for a kingside attack, often preparing the d3-d4 pawn break to open the position. Maneuver pieces to support the center and restrict Black's counterplay.",
-        "Black: Restrain White's bishops, challenge for central control (often with ...Qe7 followed by a timely ...d5), and target the doubled c-pawns. Create queenside counterplay using the semi-open b-file."
+        "White: Retreat with Bh4 to keep the pin, and prepare d4, which opens the game for the two bishops.",
+        "Black: Play ...Qe7 and bring the c6-knight round by ...Nd8 and ...Ne6, where it eyes the f4-square. The doubled c-pawns are a target for later."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:03:02.604Z"
@@ -109517,7 +109517,7 @@
     "name": "Spanish: Bird's, 5.O-O Bc5 6.d3 c6 7.Bc4 d5",
     "scid": "C61m",
     "analysis_json": {
-      "description": "This line of the Bird's Defense is an ambitious and dynamic way for Black to challenge White's central control. By immediately striking with 7...d5, Black opens the position and seeks to seize the initiative, leading to a sharp, tactical game. This opening is well-suited for players who enjoy complex, unbalanced positions and are not afraid to fight for the initiative from the very beginning.",
+      "description": "In Bird's Defence Black's knight jumps to d4 and gets traded, leaving a black pawn there that cramps White's queenside. Now ...d5 gains time against the bishop on c4. White often swaps pawns on d5 and then gives a check on b5 to trade bishops as well. Black has space and active pieces. White has the sounder pawns and a small edge, because the pawn on d4 can be cut off from its friends and become a target.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -109558,10 +109558,10 @@
         "Piece Activity vs. Structural Soundness"
       ],
       "common_plans": [
-        "White: Undermine or blockade the d4-pawn, often with c3, control the open e-file, and develop pieces to pressure Black's center.",
-        "Black: Solidify the d-pawn, complete development rapidly, use the active Bc5 to create threats, and fight for control of the center and open files.",
-        "White: Exchange on d5 (exd5), leading to an isolated queen's pawn for Black, and then try to exploit this potential weakness.",
-        "Black: Maintain the central tension, develop the queenside with ...b5-b4, and use the d-pawn as a wedge to cramp White's position."
+        "White: Undermine the d4-pawn with c3, and put a rook on e1 to use the e-file once it opens.",
+        "Black: Develop with ...Ne7 and castle quickly. The d4-pawn takes away the best square from White's b1-knight, so White needs extra time to get the queenside out.",
+        "White: Trade with exd5. After ...cxd5 Black has two isolated pawns on the d-file, and Bb5+ swaps pieces, which makes them easier to attack.",
+        "Black: Keep the d5-pawn protected. If the light-squared bishops are swapped, a knight on e7 and the queen on d7 guard it; if they aren't, ...Be6 does the job. Then castle and contest the e-file with a rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:33:59.525Z"
@@ -148135,7 +148135,7 @@
     "name": "Spanish: Closed, Chigorin, 12...Bd7",
     "scid": "C97h",
     "analysis_json": {
-      "description": "The Chigorin Variation with 12...Bd7 is a cornerstone of classical chess theory, representing one of Black's most solid and reliable systems against the Ruy Lopez. The game revolves around a deep, strategic struggle for central control and the initiative, with both sides maneuvering their pieces for subtle advantages. This opening is perfect for patient, strategic players who enjoy complex positional battles and long-term planning over sharp, tactical skirmishes.",
+      "description": "The Chigorin is one of the great classical lines of the Ruy Lopez. Black's queen on c7 and pawns on c5 and e5 put White's centre under pressure, and White has to decide whether to keep the tension or close things with d5. Black's bishop move to d7 is quiet but useful: it connects the rooks and gets one more piece out. White usually brings the d2-knight across to f1 and on towards the kingside. The game is slow, and good piece placement counts for more than quick tactics.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -148177,10 +148177,10 @@
         "Pawn Breaks (d5, ...c4)"
       ],
       "common_plans": [
-        "White: Complete the knight maneuver Nbd2-f1-g3 to support the center and prepare for a kingside attack, while aiming for the d4-d5 pawn break.",
-        "Black: Challenge White's center, often by playing ...cxd4 followed by rerouting the Na5 to c6, and create queenside counterplay with moves like ...b4.",
-        "White: Maintain central space and pressure, restricting Black's pieces and looking to exploit any positional inaccuracies.",
-        "Black: Solidify the position, connect the rooks, and prepare for a long strategic fight, often aiming to neutralize White's initiative before creating their own."
+        "White: Complete the knight manoeuvre Nbd2-f1-g3 to support the centre and prepare for a kingside attack, while aiming for the d4-d5 pawn break.",
+        "Black: Challenge White's centre, often by playing ...cxd4 followed by rerouting the Na5 to c6, and create queenside counterplay with moves like ...b4.",
+        "White: Consider closing the centre with d5. The a5-knight can then be left short of good squares while White builds up on the kingside.",
+        "Black: Play ...Rfe8 and ...Bf8 to put pressure on the e4-pawn, or swap pawns on d4 and use the open c-file with ...Rac8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:30:01.971Z"

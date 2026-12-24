@@ -13316,7 +13316,7 @@
     "name": "French: Tarrasch, Open, 4.exd5 Qxd5, Main Line, 10.Qxd4 Qxd4",
     "scid": "C07p",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch leads directly into a queenless middlegame or an early endgame. By exchanging queens on move 10, the game's character shifts from sharp tactical battles to a deep strategic and technical struggle. The position is ideal for patient, technical players who excel at maneuvering, understanding subtle positional nuances, and converting small advantages in the endgame.",
+      "description": "The queens are coming off early, and what's left is a quiet game with an open centre. White will take back with the knight, which then stands well on d4. White is slightly ahead in development and has three queenside pawns against two, which may one day produce a passed pawn. Black has the extra pawn on the kingside and no weaknesses. With good play Black should hold the balance, but it takes some patience.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -13356,8 +13356,10 @@
         "Exploiting small advantages"
       ],
       "common_plans": [
-        "For White: Use the lead in development to create pressure. Control the d-file and aim to establish a knight on the e5 outpost. Systematically improve piece placement for a favorable endgame.",
-        "For Black: Neutralize White's initiative by completing development and challenging central control. Trade off White's active pieces, particularly the bishop on c4. Seek equality and aim to outplay the opponent in a technical endgame."
+        "White: Recapture with Nxd4 and bring the rooks to the d- and e-files while Black is still developing.",
+        "Black: Develop with ...Bc5, attacking the knight on d4, or ...Bd7 and ...Rc8.",
+        "White: Use the queenside majority, with c4 or c3 and b4, to work towards a passed pawn.",
+        "Black: Keep the king near the centre with ...Ke7, where it's useful in an endgame, and trade rooks on the open file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:44:18.474Z"
@@ -122973,7 +122975,7 @@
     "name": "Spanish: Modern Steinitz, 5.c3 Bd7 6.d4 Nf6",
     "scid": "C75",
     "analysis_json": {
-      "description": "The Modern Steinitz is a classical and highly resilient defense to the Ruy Lopez, embodying a strategic and patient approach. Black creates a solid fortress, challenging White's central ambitions while maintaining flexibility. This opening leads to a rich, maneuvering game where understanding pawn structures and long-term plans is more important than sharp, immediate tactics, making it ideal for positional players who enjoy a deep strategic fight.",
+      "description": "In this patient defence to the Ruy Lopez, Black holds the e5-pawn with the d-pawn and doesn't rush to counterattack. The bishop on d7 has already dealt with the pin on the knight. White has the bigger centre and a little more space, and can take time to arrange the pieces. Black's position is somewhat cramped but has no real weaknesses. The big question is what White does with the d-pawn: keep it on d4 or push it to d5.",
       "style_tags": [
         "Strategic",
         "Solid",
@@ -123014,8 +123016,10 @@
         "Maneuvering Warfare"
       ],
       "common_plans": [
-        "White: Use the space advantage to build pressure, often via the knight maneuver Nbd2-f1-g3. Maintain central tension or push d5 at an opportune moment.",
-        "Black: Challenge the center with ...exd4 to open lines for the pieces. Prepare the equalizing ...d5 pawn break. Complete development and seek counterplay on the queenside with ...b5-b4."
+        "White: Castle, support the e4-pawn with Re1, and bring the knight round with Nbd2-f1-g3.",
+        "Black: Develop with ...Be7 and ...O-O, keeping the e5-pawn firmly protected.",
+        "Black: Put the bishop on g7 with ...g6 as a second way to support e5.",
+        "White: Gain space with d5 when the c6-knight has no good square to go to."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:39:21.026Z"

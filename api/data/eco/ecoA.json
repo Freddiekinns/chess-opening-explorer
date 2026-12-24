@@ -4519,7 +4519,7 @@
     "moves": "1. g3 h5 2. Nf3 h4",
     "name": "Hungarian Opening: Van Kuijk Gambit",
     "analysis_json": {
-      "description": "The Van Kuijk Gambit is a sharp and highly provocative response to the Hungarian Opening, designed for aggressive, risk-taking players. Black immediately sacrifices a pawn with 2...h4 to rip open the h-file, aiming for a swift and direct attack against White's kingside before the fianchetto structure is even complete. This opening leads to wild, unbalanced positions where tactical awareness and fighting for the initiative are paramount.",
+      "description": "The Van Kuijk Gambit throws the h-pawn at White's kingside from the first moves. Black offers it on h4, hoping that White takes and opens the h-file for the rook. It's an amusing surprise weapon, but there isn't much behind it. None of Black's other pieces are out, and White can take the pawn with the knight and simply develop. Black gets a bit of activity, though not a full pawn's worth.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -4562,8 +4562,8 @@
         "Disrupting the Fianchetto"
       ],
       "common_plans": [
-        "For Black: Open the h-file for the rook, develop pieces to support a kingside attack, and create immediate threats against the white king.",
-        "For White: Accept the gambit and try to consolidate the extra pawn while defending the kingside, or decline the gambit to focus on central control and exploit Black's structural weaknesses."
+        "Black: If White takes the pawn on h4, play ...e5. This claims the centre and opens the queen's diagonal, so queen and rook both look at the h4-knight.",
+        "White: Take with Nxh4, then play d4 and Bg2. If you'd rather avoid complications, d4 at once also gives a comfortable game."
       ],
       "books": [],
       "version": "1.0",
@@ -137325,7 +137325,7 @@
     "name": "Dutch: 2.Nf3 e6 3.d5",
     "scid": "A80s",
     "analysis_json": {
-      "description": "This is an ambitious and provocative system against the Dutch Defense where White immediately challenges Black's setup by thrusting the d-pawn to d5. The game revolves around the central tension created by this pawn, leading to a strategically complex and often sharp struggle. This line is well-suited for players who enjoy creating immediate imbalances and fighting for the initiative, steering the game into less-traveled territory where positional understanding of space and pawn structures is paramount.",
+      "description": "Instead of building up behind the pawn on d4, White pushes it straight to d5, where it attacks the pawn on e6. The idea is to disturb Black's usual Dutch set-up before it takes shape. If the pawn can stay, it gives White space and makes it harder for Black to develop the queenside. If Black takes it, White's queen comes out early to win it back. The push also gives Black's bishop a good diagonal to c5, so the position is roughly balanced.",
       "style_tags": [
         "Strategic",
         "Aggressive",
@@ -137365,10 +137365,10 @@
         "Restriction"
       ],
       "common_plans": [
-        "White's Plan: Solidify control of the center by supporting the d5-pawn (e.g., with c4, Nc3), restrict Black's pieces, and use the space advantage to launch an attack or squeeze the opponent.",
-        "Black's Plan: Undermine and attack the d5-pawn, often with moves like ...c6 or ...b6 followed by ...Ba6. Black aims to prove the d5-pawn is an overextended weakness and will counter-attack in the center.",
-        "Open Positions: If Black plays ...exd5, the game opens up. Both sides will fight for control of the open c and d-files and the critical d4-square.",
-        "Piece Trades: Black often seeks to trade pieces to alleviate the pressure from White's space advantage, while White may avoid trades to maintain the cramp."
+        "White: If Black leaves the d5-pawn alone, support it with c4 and Nc3, then develop the light-squared bishop with g3 and Bg2.",
+        "Black: Develop with ...Bc5 and ...Nf6. The bishop is strong on the diagonal that White's d-pawn has just left.",
+        "White: After ...exd5, recapture with the queen. If Black plays ...Nf6 at once, take the f5-pawn; if Black prepares it with ...d6, drop the queen back to b3, where it makes castling awkward.",
+        "Black: Take with ...exd5, then play ...d6 and gain time on the queen with ...Nf6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:31:53.978Z"

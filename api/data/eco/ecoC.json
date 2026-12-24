@@ -43011,7 +43011,7 @@
     "name": "Vienna: Smyslov, 3...d5, 5...Nxc3 6.bxc3 Bd6",
     "scid": "C26k",
     "analysis_json": {
-      "description": "This variation of the Vienna Game leads to a strategically complex middlegame defined by a key structural imbalance. White accepts doubled c-pawns in exchange for the powerful fianchettoed bishop on g2 and an open b-file, while Black enjoys a solid structure and easy development. The game revolves around long-term plans, making it ideal for patient, positional players who excel at maneuvering and understanding pawn dynamics.",
+      "description": "White's game here rests on one bishop and one half-open file. The bishop on g2 looks all the way down the long diagonal, and the exchange on c3 has opened the b-file for a rook, so both can aim at the pawn on b7. The price is a pair of doubled c-pawns. Black has a pawn in the centre, easy development and nothing to fear straight away. The position is about level, and it's a good one for players who like steady pressure more than a quick attack.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -43051,8 +43051,8 @@
         "Pressure on doubled pawns"
       ],
       "common_plans": [
-        "White: Prepare the d2-d4 pawn break, use the b-file with Rb1, and utilize the Bg2 bishop.",
-        "Black: Solidify the center with ...c5, complete development, and create counterplay against White's pawn structure."
+        "White: Put a rook on b1 so that it joins the g2-bishop against the b7-pawn. Then play Nf3, castle and push d4.",
+        "Black: Castle, play ...Nc6 and ...Bf5, and guard b7 with ...Rb8. With that covered, White's doubled c-pawns become the long-term target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:33:06.791Z"
@@ -93106,7 +93106,7 @@
       "chronos": "Evans gambit"
     },
     "analysis_json": {
-      "description": "This variation of the Evans Gambit leads to a fiercely sharp and double-edged battle. White has sacrificed a pawn to build a powerful center and accelerate development, aiming for a swift attack. Black's active 9...Bg4 immediately challenges White's setup by pinning the key f3-knight, creating immense tactical complexity. This opening is perfect for daring, tactical players who thrive on initiative and are comfortable navigating chaotic, calculative positions.",
+      "description": "The Evans Gambit gives up a pawn for a broad centre and quick development, and this is one of its classic positions. White has pawns on d4 and e4, a castled king and open lines for the bishops. Black has an extra pawn, but the king is still on e8. The bishop on g4 pins the knight on f3 to the queen, which weakens White's hold on d4. White has to act before Black gets castled, because an extra pawn matters more as the game slows down.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -93150,10 +93150,10 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Use the central space advantage to launch a kingside attack, often starting with h3 to challenge the bishop. Develop with Be3 and Qd2/Qb3 to increase pressure and prepare to open more lines.",
-        "Black: Exploit the pin on the f3-knight to undermine White's center, often with ...Nh6-f5. Aim to neutralize White's initiative by exchanging pieces and steer the game towards an endgame where the extra pawn is decisive.",
-        "White: Control the center with the e4-d4 pawn duo and use open files for the rooks (e.g., Re1) to support the attack.",
-        "Black: Complete development and challenge White's central control with a timely ...d5 pawn break."
+        "White: Play Bb5 to pin the c6-knight against the king. The knight is then stuck, so pushing d5 becomes a real threat.",
+        "Black: Use the pin on the f3-knight to press against d4, and take with ...Bxf3 when it damages White's kingside pawns.",
+        "White: Control the centre with the e4-d4 pawn duo and use open files for the rooks (e.g., Re1) to support the attack.",
+        "Black: Castle as soon as it's safe and trade pieces where possible, since the extra pawn counts for more in an endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:15:55.407Z"
@@ -162718,7 +162718,7 @@
     "eco": "C40",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Gunderam Gambit is a sharp and tactical line where Black immediately challenges White's central pawn grab. By temporarily sacrificing the e-pawn, Black creates a tactical fork with ...Qa5+ to regain the material, leading to open and dynamic positions. This opening is ideal for players who enjoy early complications and using an active queen to fight for the initiative.",
+      "description": "The Gunderam Gambit sets a simple trap, and here White has fallen into it. Black's queen came to a5 with check and attacked the knight on e5 at the same time. White has blocked the check with the other knight, but nothing could save the one on e5, so Black just takes it with the queen. White can gain a little time by chasing the queen with the d-pawn, but that isn't enough for a whole piece. The mistake came a move earlier, when White should have moved the attacked knight or protected it with the d-pawn.",
       "style_tags": [
         "Gambit",
         "Tactical",
@@ -162757,8 +162757,8 @@
         "Rapid development"
       ],
       "common_plans": [
-        "White: Develop quickly (Bd2, Be2, 0-0), challenge Black's active queen, and prepare d4 to open the center.",
-        "Black: Use the active queen to create threats, complete development (...d6, ...Nc6, ...Be7), and maintain the initiative."
+        "White: After ...Qxe5, play d4 to hit the queen, then Bd3 and castle. The lead in development is the only compensation for the lost knight.",
+        "Black: Take the knight with ...Qxe5. If White's d-pawn attacks the queen, drop back with ...Qe7, then play ...d5 and catch up in development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:50:40.864Z"

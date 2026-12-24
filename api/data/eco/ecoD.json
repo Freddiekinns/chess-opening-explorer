@@ -48980,7 +48980,7 @@
     "name": "QGA: Classical, 7.Qe2 Nc6",
     "scid": "D28c",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Accepted represents a classical and strategically rich battle for the center. Black develops actively with ...c5 and ...Nc6, directly challenging White's control and aiming for an equal middlegame with dynamic possibilities. The resulting positions are often balanced, requiring precise maneuvering and a deep understanding of pawn structures, making it ideal for players who enjoy a blend of positional play and tactical awareness.",
+      "description": "Black took the pawn on c4, gave it back, and now plays against White's centre with ...c5 and ...Nc6. White has castled and put the queen on e2, which leaves d1 free for a rook. Much depends on the pawn on d4. If it's exchanged and White takes back with the e-pawn, White gets open lines and active pieces but has an isolated pawn to look after. If things stay quiet, Black gains space with ...b5 and should be comfortable.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -49021,8 +49021,8 @@
         "Queenside expansion"
       ],
       "common_plans": [
-        "White: Solidify the center with Rd1, often aiming to create an Isolated Queen's Pawn (IQP) with dxc5 to gain piece activity and attacking chances.",
-        "Black: Complete development, neutralize White's central pressure, and prepare the ...b5 pawn break to gain queenside space or blockade and attack an IQP if one arises."
+        "White: Put a rook on d1 behind the d-pawn. After ...cxd4, recapturing with exd4 leaves an isolated pawn but frees the c1-bishop and half-opens the e-file for a rook.",
+        "Black: Play ...b5 to push the c4-bishop back, then ...Bb7 to use the long diagonal, and castle once the f8-bishop has moved."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:54:46.546Z"
@@ -82175,7 +82175,7 @@
     "name": "Semi-Slav: 6.Qc2 Bd6 7.Be2",
     "scid": "D45v",
     "analysis_json": {
-      "description": "This variation of the Semi-Slav is a quiet and deeply strategic battle, eschewing immediate confrontation for long-term maneuvering. White adopts a flexible setup, aiming to complete development and prepare the central e3-e4 pawn break, while Black establishes a solid pawn triangle and seeks to counter-punch with liberating breaks like ...c5 or ...e5. The opening is ideal for patient, strategic players who enjoy accumulating small advantages and understanding complex pawn structures.",
+      "description": "This is one of the calmer ways to play the Semi-Slav. White puts the queen on c2, where it supports a push of the e-pawn, and tucks the bishop away on e2. Black's pawns on c6, d5 and e6 make a solid wall, though they shut in the bishop on c8. Both players usually castle before anything happens. After that, each tries to open the centre on good terms: White with e4, Black with ...e5 or ...c5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -82217,9 +82217,9 @@
       ],
       "common_plans": [
         "White: Prepare and execute the e4 pawn break to gain central space and open lines for the pieces.",
-        "Black: Complete development, castle, and prepare the ...c5 or ...e5 pawn breaks to challenge the center.",
-        "White: Restrict Black's position and slowly build a kingside attack.",
-        "Black: Create queenside counterplay, often involving the ...b5 advance."
+        "Black: Complete development, castle, and prepare the ...c5 or ...e5 pawn breaks to challenge the centre.",
+        "White: Castle, play b3 and Bb2, and bring the rooks to d1 and e1 before opening the centre.",
+        "Black: Free the c8-bishop by playing ...dxc4, then ...b5 and ...Bb7, and follow up with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:45:28.273Z"
@@ -83836,7 +83836,7 @@
     "name": "Semi-Slav: Chigorin, 7.O-O O-O 8.e4 dxc4 9.Bxc4 e5",
     "scid": "D46p",
     "analysis_json": {
-      "description": "This line of the Semi-Slav leads to a classic and fundamentally important strategic battle. White's central push with e4 is immediately challenged by Black's ...e5, often resulting in an Isolated Queen's Pawn (IQP) for White. The game becomes a double-edged struggle where White uses the IQP for a space advantage and attacking chances, while Black aims to blockade the pawn and exploit its potential weakness. This opening is perfect for players who enjoy a rich blend of long-term strategic planning and sharp tactical possibilities.",
+      "description": "Both sides have struck in the centre, and the pawns on d4 and e5 now face each other. White has pushed e4 for space, and Black's reply with ...e5 finally opens a path for the bishop on c8. Usually Black swaps on d4 at some point. White then has a pawn on e4 and freer pieces, while Black gets good squares for the knights and pressure on that pawn. White's extra space is worth a small edge, but Black has solved most of the opening problems.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -83879,10 +83879,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Utilize the space advantage from the IQP to build a kingside attack, often using the d5-square as an outpost.",
-        "Black: Blockade the d4-pawn, typically with a piece on d5, exchange pieces to simplify the position, and target the pawn in the endgame.",
-        "White: Avoid premature exchanges and maintain piece activity to compensate for the static weakness of the d-pawn.",
-        "Black: Develop pressure against White's center and prepare to exploit the open files that arise."
+        "White: Play h3 to keep Black's pieces off g4, and develop with Be3 before deciding what to do in the centre.",
+        "Black: Trade with ...exd4, then play ...Ne5 to hit the c4-bishop or ...Nc5 to attack the e4-pawn.",
+        "White: After the exchange on d4, use the extra central pawn. Prepare f4 and e5 to push Black's pieces back.",
+        "Black: Put a rook on e8 and aim it at the e4-pawn, so White is tied to defending it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:54:25.479Z"

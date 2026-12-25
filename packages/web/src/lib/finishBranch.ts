@@ -2,8 +2,8 @@ import { Chess } from 'chess.js';
 import type { ExplorerResult } from './lichessExplorer';
 
 /**
- * The practice finish's second door (experiment, idea 33): an opponent's move
- * this line doesn't meet, and a named line that carries on from it. Of the 231
+ * A way on from the end of a practice line (experiment, idea 33): an opponent's
+ * move this line doesn't meet, and a named line that carries on from it. Of the 231
  * opening pages Google sends people to, 98 have no named line further on, so
  * practice ended with nowhere to go.
  *

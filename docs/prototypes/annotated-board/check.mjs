@@ -89,12 +89,11 @@ async function check() {
     return [r.x + ((x + 0.5) * r.width) / 8, r.y + ((y + 0.5) * r.height) / 8];
   };
 
-  /* each home page, at each size: filter, open, star, reset, paste a game */
+  /* each home page on a computer: filter, open, star, reset, paste a game */
   const home = (name, width, height, option) => async () => {
     const p = await open(name, width, height);
     const root = option === 2 ? '#home' : '#page';
-    if (width < 600) await p.click('.proto summary');
-    if (width < 600 || option > 1) await p.click(`#ver [data-v="${option}"]`);
+    if (option > 1) await p.click(`#ver [data-v="${option}"]`);
     await p.waitForTimeout(300);
     await shot(p, `${name}-home`);
     await p.selectOption(`${root} [data-f=style]`, 'character:solid');
@@ -148,8 +147,8 @@ async function check() {
   const opening = async () => {
     const p = await open('opening', 1440, 900, 'e4-c6-black');
     expect(
-      'two tabs, and a way to the opening page',
-      (await p.locator('[data-tab]').count()) === 2 && (await p.locator('.door').isVisible())
+      'three tabs, and a way to the opening page',
+      (await p.locator('[data-tab]').count()) === 3 && (await p.locator('.door').isVisible())
     );
     await p.click('[data-tab=plans]');
     expect('the way on is there under the plans too', await p.locator('.door').isVisible());
@@ -296,17 +295,17 @@ async function check() {
     expect('ways on: Stop leads to that line', (await title(p)) === name, await title(p));
   };
 
-  /* home 3: search is a box in sight, and its list can be filtered without typing */
+  /* phones: search is a box in sight, and its list can be filtered without typing */
   const browse = async () => {
     const p = await open('find', 390, 664);
     expect('find: the box says what it is', await p.locator('#seek span').isVisible());
     expect('find: beside the name of the site', await p.locator('.brand span').isVisible());
-    await shot(p, 'phone-3-home');
+    await shot(p, 'phone-home');
     await p.click('[data-browse]');
     expect('find: See all lists openings', (await p.locator('.hit').count()) > 10);
     const typing = await p.evaluate(() => document.activeElement.id === 'q');
     expect('find: and leaves the keyboard down', !typing);
-    await shot(p, 'phone-3-find');
+    await shot(p, 'phone-find');
     await p.selectOption('#hits [data-f=style]', 'character:solid');
     await p.selectOption('#hits [data-f=fam]', 'french');
     const first = await p.locator('.hit span').first().textContent();
@@ -327,41 +326,85 @@ async function check() {
     await p.waitForTimeout(300);
     expect('find: a pasted game opens', (await title(p)) === 'Italian Game', await title(p));
     await p.click('#reset');
-    await p.locator('.chips + .shelf [data-style]').click();
+    await p.locator('.kinds [data-style]').first().click();
     const style = await p.locator('#hits [data-f=style]').inputValue();
     expect("find: a kind's See all filters the list", style === 'character:sharp', style);
     const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     expect('find: nothing runs off the side', wide <= 0, `${wide}px`);
   };
 
-  /* home 3: whole openings show under the board without scrolling */
-  const inSight = async () => {
-    for (const [w, h] of [
-      [390, 664],
-      [375, 553],
-      [360, 640],
-    ]) {
-      const name = `home 3 at ${w}x${h}`;
-      const p = await open(name, w, h);
-      await p.click('[data-kind="2"]');
-      await p.waitForTimeout(300);
-      const [first, bottom, nav] = await p.evaluate(() => {
-        const t = document.querySelector('.chips + .shelf .tile');
-        return [
-          t.textContent,
-          t.querySelector('svg').getBoundingClientRect().bottom,
-          document.querySelector('.site').getBoundingClientRect().top,
-        ];
-      });
-      expect(`${name}: the chosen kind's openings show`, first.startsWith('Italian Game'), first);
-      expect(`${name}: a whole tile is in sight`, bottom <= nav, `${bottom} of ${nav}`);
-      await shot(p, `phone-3-${w}`);
-      await p.click('.chips + .shelf .tile');
-      await p.waitForTimeout(1500);
-      expect(`${name}: a tile opens`, (await title(p)) === 'Italian Game', await title(p));
-      await p.locator('.others .tile').first().scrollIntoViewIfNeeded();
-      if (w === 390) await shot(p, 'phone-3-others');
-    }
+  /* phones: the bar and board stay put, and what matters shows between them and the site's own bar */
+  const held = async () => {
+    await Promise.all(
+      [
+        [390, 664],
+        [375, 553],
+        [360, 640],
+        [412, 780],
+      ].map(async ([w, h]) => {
+        const name = `phone ${w}x${h}`;
+        const p = await open(name, w, h);
+        const seen = (sel, part = 1) =>
+          p.evaluate(
+            ([sel, part]) => {
+              const r = document.querySelector(sel).getBoundingClientRect(),
+                top = document.querySelector('.left').getBoundingClientRect().bottom,
+                end = document.querySelector('.site').getBoundingClientRect().top;
+              return r.top >= top - 1 && r.top + r.height * part <= end + 1
+                ? ''
+                : `${Math.round(r.top)} to ${Math.round(r.bottom)}, room from ${Math.round(top)} to ${Math.round(end)}`;
+            },
+            [sel, part]
+          );
+        const inView = async (what, sel, part) => {
+          const off = await seen(sel, part);
+          expect(`${name}: ${what}`, !off, off);
+        };
+        const tops = () =>
+          p.evaluate(() =>
+            ['header', '#board']
+              .map((s) => Math.round(document.querySelector(s).getBoundingClientRect().top))
+              .join()
+          );
+        await inView('Surprise me shows', '[data-lucky]');
+        const gap = await p.evaluate(
+          () =>
+            document.querySelector('#seek').getBoundingClientRect().left -
+            document.querySelector('.brand span').getBoundingClientRect().right
+        );
+        expect(`${name}: search stands clear of the site's name`, gap >= 8, `${gap}px`);
+        await inView('the first openings peep in', '.kinds .tile svg', 0.3);
+        await shot(p, `phone-home-${w}`);
+        await p.click('.kinds .tile');
+        await p.waitForTimeout(1800);
+        await inView('the name shows', '#page h1');
+        await inView('so does the overview', '.about p');
+        await shot(p, `phone-opening-${w}`);
+        const tabs = (await p.locator('[data-tab]').allTextContents()).join();
+        expect(`${name}: three tabs`, tabs === 'Next moves,Plans,Videos', tabs);
+        const before = await tops();
+        for (const [tab, row] of [
+          ['plans', '.plan'],
+          ['watch', '.mvs a.r'],
+          ['moves', '.res'],
+        ]) {
+          await p.click(`[data-tab=${tab}]`);
+          await p.waitForTimeout(100);
+          /* a plan can run to four lines: half of one shows the tab has opened */
+          await inView(`${tab} show when chosen`, row, tab === 'plans' ? 0.5 : 1);
+          await shot(p, `phone-${tab}-${w}`);
+        }
+        await p.evaluate(() => scrollBy(0, 300));
+        await p.waitForTimeout(100);
+        expect(`${name}: bar and board stay put`, (await tops()) === before, await tops());
+        expect(`${name}: at the top`, before === '0,48', before);
+        await p.locator('.others .tile').first().click();
+        await p.waitForTimeout(1500);
+        await inView('another opening starts from its name', '#page h1');
+        const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+        expect(`${name}: nothing runs off the side`, wide <= 0, `${wide}px`);
+      })
+    );
   };
 
   /* play hundreds of random moves and look for broken text or layout */
@@ -392,9 +435,7 @@ async function check() {
   const jobs = {
     'computer-1': home('computer-1', 1440, 900, 1),
     'computer-2': home('computer-2', 1440, 900, 2),
-    'phone-1': home('phone-1', 390, 664, 1),
-    'phone-2': home('phone-2', 390, 664, 2),
-    'openings in sight': inSight,
+    'held in place': held,
     'find without typing': browse,
     opening,
     'out of book': outOfBook,

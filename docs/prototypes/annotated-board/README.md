@@ -58,6 +58,14 @@ If the session can't update the artifact, send the owner the pictures. Leave the
 - "Opening Book" stays in sight on every screen, and the home page asks about
   openings, not games (2026-12-25).
 - Search on a phone is a box, not a magnifying glass (2026-12-25).
+- The phone (2026-12-25): the board first, with openings by kind under it. Home
+  3, a smaller board with openings to swipe through, was tried and dropped. The
+  bar and board stay at the top; an opening's name and a few lines come straight
+  under them, on every size of phone, and the rest scrolls. On the home page the
+  board scrolls away, so there is room to browse. "Surprise me" shows without
+  scrolling.
+- Plans and videos are tabs beside the board. Studies go on the opening's own
+  page, behind a button; Options has the other arrangements.
 - The home rows by kind of game ("Attack from the start", "Keep it solid"...)
   stay. The King's Gambit is too wild for "Attack from the start", so it is
   under "Risk a pawn".
@@ -65,24 +73,14 @@ If the session can't update the artifact, send the owner the pictures. Leave the
 
 ### Waiting for the owner
 
-- [ ] **Which home page.** Home 1: the board is the home page, with openings
-      beside it. Home 2: browse first, and the board opens when you choose. Home
-      3, phones only (2026-12-25): a smaller board with the kinds of game and
-      their openings to swipe through under it, and the same row again under an
-      opening's moves. It answers the owner: on a phone the board works well but
-      the other openings are hard to find. Search there is a box in the header,
-      not an icon, and See all lists every opening with the filters, so nobody
-      has to type. Suggested: Home 1 on computers and Home 3 on phones, which
-      are now the defaults.
-- [ ] **Where plans, videos and studies go.** The owner is not sure. On trial
-      since 2026-12-25: what uses the board stays beside it (next moves and
-      plans); what takes you off to watch or read (videos and studies) goes on
-      the opening's own page, behind a button. Options has the other two ways.
+- [ ] **Which home page on a computer.** Home 1: the board is the home page,
+      with openings beside it. Home 2: browse first, and the board opens when
+      you choose. Suggested: Home 1, to match the phone.
 - [ ] **The copy**, rewritten 2026-12-25 to sound like a club coach.
 - [ ] **The phone layout on a real phone.** First look 2026-12-25: the filters
       and the missing Practice button, both changed since. Look again.
-- [ ] **Video pictures in Watch.** Shown by default; Options hides them to
-      compare. Suggested: keep them, in Watch only.
+- [ ] **Video pictures.** Shown by default; Options hides them to compare.
+      Suggested: keep them.
 - [ ] **The end of a practice line** (2026-12-25, the idea in PR #311). It says
       the line has ended and offers up to three named lines: popular moves from
       here, as arrows too, and one move they might have played instead. Choosing

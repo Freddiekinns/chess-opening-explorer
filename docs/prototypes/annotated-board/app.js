@@ -64,12 +64,18 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   function fit() {
     root.classList.toggle('phone', small.matches || frame);
     root.classList.toggle('frame', frame && !small.matches);
-    /* a real phone has no room for the prototype's own switches: they go in its menu */
-    (small.matches ? $('.proto>div') : $('#tools')).prepend($('#ver'));
   }
+  /* on a phone the bar and board never move. After a move the page goes back to the name, or stays by the tabs
+     if that is where the reader was */
+  const toTabs = () => {
+    const t = $('#page .tabs');
+    return t
+      ? sc().scrollTop + t.getBoundingClientRect().top - $('.left').getBoundingClientRect().bottom
+      : 0;
+  };
   const hold = () => {
-    if (!big()) sc().scrollTop = Math.min(sc().scrollTop, 48);
-  }; /* never move the board */
+    if (!big()) sc().scrollTop = Math.min(sc().scrollTop, toTabs());
+  };
   fit();
   const side = (p) => (p % 2 ? 'Black' : 'White');
   const count = (n) =>
@@ -436,13 +442,10 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   }
 
   /* ---------- the page ---------- */
-  /* option 3, phones only: a smaller board with the openings to swipe through under it */
-  const both = () => S.home === 3 && !big();
   const atHome = () => S.home === 2 && !S.line.length && !S.free;
   function show(m) {
     root.classList.remove('drill', 'ended');
     root.classList.toggle('blank', !S.i);
-    root.classList.toggle('both', both());
     root.classList.toggle('gallery', atHome());
     $('#seek').before($('.find'));
     $('#reset').classList.toggle('off', !S.line.length && !S.free);
@@ -538,7 +541,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     } else {
       const w = pc(s[1], s[0]),
         b = pc(s[0] - s[1] - s[2], s[0]);
-      h += `<div class="res"><div class="bar" role="img" aria-label="White wins ${w}%, draws ${100 - w - b}%, Black wins ${b}%"><span style="flex:${w} 0 0;background:var(--w)">White wins ${w}%</span><span style="flex:${100 - w - b} 0 0;background:var(--d);padding:0"></span><span style="flex:${b} 0 0;background:var(--b)">Black wins ${b}%</span></div></div>`;
+      h += `<!--r--><div class="res"><div class="bar" role="img" aria-label="White wins ${w}%, draws ${100 - w - b}%, Black wins ${b}%"><span style="flex:${w} 0 0;background:var(--w)">White wins ${w}%</span><span style="flex:${100 - w - b} 0 0;background:var(--d);padding:0"></span><span style="flex:${b} 0 0;background:var(--b)">Black wins ${b}%</span></div></div>`;
       if (!S.extra) h += moves(s);
     }
     const kinds = [
@@ -570,9 +573,9 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       tabs = [
         ['moves', 'Next moves', known],
         ['plans', 'Plans', plans.length],
-        ['watch', 'Watch', n.v?.length],
+        ['watch', 'Videos', n.v?.length],
         ['study', 'Study', n.c?.length],
-      ].filter((t) => S.extra === 'on' || t[0] === 'moves' || t[0] === 'plans'),
+      ].filter((t) => S.extra === 'on' || t[0] !== 'study'),
       tab = tabs.find((t) => t[0] === S.tab)?.[2]
         ? S.tab
         : known
@@ -583,18 +586,18 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const top = (t, a, b) =>
       `<div class="top lk"><h2>${esc(t)}</h2><span>${a}</span><span>${b}</span></div>`;
     const bar = `<div class="tabs" role="tablist">${tabs.map(([k, t, ok]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}" ${ok ? '' : 'disabled'}>${t}</button>`).join('')}</div>`;
-    /* on a phone the tabs come first, and only Next moves carries the overview and results */
-    h = big() ? h + bar : bar + (tab === 'moves' ? h : h.slice(0, h.indexOf('<!--t-->')));
-    const more1 = [n.v?.length && 'videos', n.c?.length && 'Lichess studies'].filter(Boolean),
-      door =
-        S.extra === 'some' && f
-          ? `<a class="btn door" target="_blank" rel="noopener" href="https://openingbook.xyz/opening/${encodeURIComponent(f)}">Study the ${esc(vari || fam)}<small>${more1.length ? `Its own page, with ${more1.join(' and ')}` : 'Its own page'}</small></a>`
-          : '';
+    /* on a phone the name and overview stay above every tab, and the results go with the moves */
+    const [intro, res] = h.split('<!--r-->');
+    h = big() ? h + bar : intro + bar + (tab === 'moves' ? res : '');
+    const door =
+      S.extra === 'some' && f
+        ? `<a class="btn door" target="_blank" rel="noopener" href="https://openingbook.xyz/opening/${encodeURIComponent(f)}">Study the ${esc(vari || fam)}<small>Its own page${n.c?.length ? ', with Lichess studies' : ''}</small></a>`
+        : '';
     if (tab === 'moves')
       h +=
         moves(s) +
         door +
-        (both() ? `<section class="others"><h2>Other openings</h2>${swipe()}</section>` : '');
+        (!big() ? `<section class="others"><h2>Other openings</h2>${swipe()}</section>` : '');
     if (tab === 'plans')
       h += `<section class="part mvs"><div class="top pl"><h2>What each side is aiming for</h2><span>${big() ? 'Point at' : 'Tap'} a plan to draw it</span></div>${plans.map(([sd, t], i) => `<div class="r plan ${plans[i - 1]?.[0] === sd ? 'same' : ''}" data-plan='${esc(JSON.stringify(t.filter((x) => x.t)))}'><b>${sd === 'both' ? 'Both' : cap(sd)}</b><p>${t.map((x) => (typeof x === 'string' ? esc(x) : `<u tabindex="0" data-art='${esc(JSON.stringify(x))}'>${esc(x.t)}</u>`)).join('')}</p></div>`).join('')}</section>`;
     if (tab === 'watch')
@@ -615,7 +618,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         .slice(0, 5)
         .map((c) => link(c[1], c[0], c[2], (c[3] || 0).toLocaleString('en-GB')))
         .join('')}</section>`;
-    if (tab === 'plans') h += door;
+    if (tab === 'plans' || tab === 'watch') h += door;
     return h + (door ? '' : full);
   }
   /* the pictures come in sheets of 4 by 6, made by build-thumbs.py; a video without one keeps the space */
@@ -818,8 +821,9 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     S.paste
       ? `<div class="paste"><textarea id="pgn" rows="4" aria-label="Paste a game" placeholder="1. e4 e5 2. Nf3 Nc6 3. Bc4"></textarea>${S.paste === 'bad' ? '<p>Those moves could not be read. Paste them like this: 1. e4 e5 2. Nf3.</p>' : ''}<div><button class="btn" data-read>Find the opening</button><button data-paste>Cancel</button></div></div>`
       : '';
+  const lucky = '<button data-lucky>Surprise me</button>';
   const links = (x = '') =>
-    `<div class="links">${x}<button data-lucky>Surprise me</button><button data-paste>Paste a game</button></div>${paste()}`;
+    `<div class="links">${x}<button data-paste>Paste a game</button></div>${paste()}`;
   const shelf = () => {
     const [, , g, ...c] = KINDS[S.kind];
     return `<div class="tiles">${c.flatMap((o, i) => o.filter(([, l]) => l !== S.line.join(' ')).map((x) => tile(...x, i, SIDES[i + 1][1]))).join('')}${seeAll(g)}</div>`;
@@ -832,17 +836,20 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     if (x) x.parentNode.scrollLeft = x.offsetLeft - 16;
   };
   /* option 1: the board is the home page, and this sits beside it */
+  const kinds = () =>
+    `<div class="kinds"><span class="hd hd0"></span><span class="hd">As White</span><span class="hd">Against 1.e4</span><span class="hd">Against 1.d4</span>${KINDS.map(([t, d, g, ...c]) => `<div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div>${c.map((o, i) => tile(...o[0], i, big() ? '' : SIDES[i + 1][1])).join('')}`).join('')}</div>`;
   function start() {
     const first = `${big() ? `<div class="ways"><span></span>${rating()}</div>` : ''}${moves(lv(rec(0).s) || [0])}`;
     if (S.home === 2)
       return `<h1>Play your own moves</h1><p>Move a piece, or start with one of these.</p>${first}<p class="full"><button data-reset>Back to all openings</button></p>`;
-    if (both())
-      return `<div class="ask"><h1>Which opening shall we learn?</h1><button data-browse>See all</button></div>${swipe()}${starred()}${links()}${first}`;
-    return `<h1>Which opening shall we learn?</h1><p>Make a move and see where it leads, or pick an opening that suits you.</p>${links()}${starred()}${filters()}${busy() ? results() : `<div class="kinds"><span class="hd hd0"></span><span class="hd">As White</span><span class="hd">Against 1.e4</span><span class="hd">Against 1.d4</span>${KINDS.map(([t, d, g, ...c]) => `<div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div>${c.map((o, i) => tile(...o[0], i)).join('')}`).join('')}</div>${first}`}`;
+    /* on a phone, the filters are in the search screen */
+    if (!big())
+      return `<div class="ask"><h1>Which opening shall we learn?</h1>${lucky}</div>${starred()}${kinds()}<button class="btn" data-browse>See all openings</button>${links()}${first}`;
+    return `<h1>Which opening shall we learn?</h1><p>Make a move and see where it leads, or pick an opening that suits you.</p>${links(lucky)}${starred()}${filters()}${busy() ? results() : `${kinds()}${first}`}`;
   }
   /* option 2: browse first, and the board opens when you choose something */
   function gallery() {
-    return `<div class="wrap"><div class="hero"><h1>Which opening shall we learn?</h1><p>Pick one that suits you and we'll play it through.</p><div class="slot">${big() ? '' : '<button class="field" data-seek>Find an opening</button>'}</div>${links('<button data-free>Play on the board</button>')}</div>${starred()}${filters()}${
+    return `<div class="wrap"><div class="hero"><h1>Which opening shall we learn?</h1><p>Pick one that suits you and we'll play it through.</p><div class="slot"></div>${links(`<button data-free>Play on the board</button>${lucky}`)}</div>${starred()}${filters()}${
       busy()
         ? results()
         : `<div class="cols"><span></span><div><span>As White</span><span>Against 1.e4</span><span>Against 1.d4</span></div></div>${KINDS.map(([t, d, g, ...c]) => `<section class="shelf"><div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div><div class="tiles">${c.flatMap((o, i) => o.map((x) => tile(...x, i, SIDES[i + 1][1]))).join('')}</div></section>`).join('')}`
@@ -1040,7 +1047,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       S.tab = x.dataset.tab;
       art = held = null;
       show(0);
-      if (!big()) sc().scrollTop = 48;
+      if (!big()) sc().scrollTop = toTabs();
     } else if ((x = t('button.r'))) {
       const r = rows.find((r) => r.san === x.dataset.san);
       move(r.from, r.to);
@@ -1054,7 +1061,6 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       S.sort = +x.dataset.sort;
       show(0);
     } else if (t('[data-reset]')) reset();
-    else if (t('[data-seek]')) find(true);
     else if (t('[data-free]')) {
       S.free = true;
       show();
@@ -1094,7 +1100,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     } else if (t('[data-browse]')) find(true, false);
     else if ((x = t('[data-style]'))) {
       S.f = { side: '', style: x.dataset.style, fam: '', n: 12 };
-      if (both()) return find(true, false);
+      if (!big()) return find(true, false);
       show(0);
       toFilters();
     } else if (t('[data-clear]')) {
@@ -1240,7 +1246,6 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     S.home = n;
     $$('#ver button').forEach((x) => x.setAttribute('aria-pressed', +x.dataset.v === n));
   };
-  if (!big()) setHome(3);
   $('#ver').onclick = (e) => {
     const b = e.target.closest('button');
     if (!b) return;
@@ -1260,6 +1265,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   const redo = () => {
     find(false);
     fit();
+    if (!big()) setHome(1);
     if (S.pr) {
       page();
       board();
@@ -1270,7 +1276,6 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const b = e.target.closest('button');
     if (!b) return;
     frame = b.dataset.s === 'phone';
-    setHome(frame ? 3 : 1);
     $$('#scr button').forEach((x) => x.setAttribute('aria-pressed', x === b));
     redo();
   };
@@ -1315,28 +1320,21 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
           .normalize('NFD')
           .replace(/[\u0300-\u036f]/g, '');
     const f = flat(q);
-    if (both() && root.classList.contains('finding')) return browse(q.length < 2 ? '' : f, flat);
-    const idea = q.length < 2 && root.classList.contains('finding');
-    found = idea
-      ? KINDS.flatMap(([, , , ...c]) => c.map(([[n, l]]) => ({ n, l: l.split(' ') })))
-      : q.length < 2
+    if (root.classList.contains('finding')) return browse(q.length < 2 ? '' : f, flat);
+    found =
+      q.length < 2
         ? []
         : NAMES.filter((r) => flat(r.n).includes(f))
             .sort((a, b) => flat(b.n).startsWith(f) - flat(a.n).startsWith(f) || b.t - a.t)
             .slice(0, 7);
-    hits.hidden = q.length < 2 && !idea;
-    hits.innerHTML =
-      (idea ? '<p class="soft">Openings to try</p>' : '') +
-      (found.length
-        ? found
-            .map(
-              (r, i) =>
-                `<button data-i="${i}" class="${i || idea ? '' : 'on'}">${esc(r.n)}</button>`
-            )
-            .join('')
-        : '<p class="soft">No opening with that name.</p>');
+    hits.hidden = q.length < 2;
+    hits.innerHTML = found.length
+      ? found
+          .map((r, i) => `<button data-i="${i}" class="${i ? '' : 'on'}">${esc(r.n)}</button>`)
+          .join('')
+      : '<p class="soft">No opening with that name.</p>';
   };
-  /* Home 3: every opening, most played first, to filter or to type into. Neither needs the other */
+  /* phones: every opening, most played first, to filter or to type into. Neither needs the other */
   function browse(f, flat) {
     const all = (busy() || !f ? found$() : NAMES)
       .filter((r) => !f || flat(r.n).includes(f))

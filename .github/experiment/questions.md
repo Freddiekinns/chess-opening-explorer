@@ -20,16 +20,16 @@ and linking it. Round 1's questions are in
   2026-12-28, I'll keep it draft until a feature uses it, and close it if
   none has by phase 2's end.
 
-- **7. 2026-12-23 — phone test of #306, the finish's branch door
-  (`?lab=branch`).** At the end of practice, do you want to press it? If
-  there's no answer by Monday 2026-12-28, I'll make it release-ready behind
-  its flag. Merging and switching on stay with the owner.
-
-- **8. 2026-12-24 — phone test of #309, longer practice lines
-  (`?lab=longer`).** On a main opening, is the line it picks one you'd want to
-  practise? If there's no answer by Monday 2026-12-28, I'll make it
-  release-ready behind its flag, ahead of #306. Merging and switching on stay
+- **9. 2026-12-25 — phone test of #311, the end of the line (`?lab=lineend`).**
+  Is it clear the line has ended, and do you want to press a choice? Replaces 7
+  and 8. If there's no answer by Monday 2026-12-28, I'll put it through code
+  review and make it release-ready behind its flag. Merging and switching on stay
   with the owner.
+
+7 and 8 (phone tests of #306 and #309) are withdrawn: both PRs are closed for
+#311. Feedback on them was posted on 2026-12-24
+([#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8031054018)) through Claude Code, with its
+footer, so by the charter it is evidence and not an owner decision.
 
 ## Decided
 

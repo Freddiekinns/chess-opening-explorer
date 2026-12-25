@@ -3,6 +3,41 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 14 — 2026-12-25 — practice stops at the end of the line and asks where next (#311)
+Tag: deliver
+Plan: #305 merged by the owner. Feedback on #306 and #309 came on 12-24 through
+Claude Code (its footer is on every comment), so it is evidence, not an owner
+decision. It fits what the pages do: #309 carries on unnoticed, #306's offer sits
+behind the puzzles. Build one end-of-line screen that replaces both; fix the live
+faults from night 13. Would change my mind: people not finding practice at all.
+Did:
+- **`research/12`:** 29 of 104 people on opening pages pressed Practice in 28
+  days; 24 of them practised one opening only. Going on is the gap.
+- **#311** (draft, `?lab=lineend`, idea 39): the line stops, says so, and offers up
+  to three named ways on with their moves and shares, "what if they play this?",
+  the puzzles or the page. A choice opens that line's page and Watch resumes there.
+- **#310** (base `main`, CI green): hinted puzzles counted honestly, a rejected typed move
+  clears. Failing tests first.
+- Critic: found a losing move on offer (4.Nxe5 in the Blackburne-Kostić), the
+  London ending nowhere, a wrong share at "All", hidden moves. All fixed; it hasn't
+  re-read. Over 1,270 short pages, every line offered reaches its position.
+- Cold tester, four sizes: end and choices clear. Keyboard focus fixed. It saw
+  one jump back to Watch, probably the dev server reloading as I edited; not
+  reproduced in 8 runs, not proven.
+- `skills/learner-walk`: `WAY=n` takes a way on.
+- Not fixed: "Watch the line" below the screen at 768 wide. It needs a smaller page
+  board; 11 visitors in 28 days, no practice starts.
+Killed / promoted: #306 and #309 closed (33 and 34 merged into 39); 40–42 added.
+Decided: Q7 and Q8's defaults (release-ready on 12-28) dropped with their PRs. The
+flag sits in `lib/waysOn.ts`, as tests mock `playThroughSwitch`.
+Lesson: don't edit under a dev server a tester is walking; give them a built copy.
+Asked / told the owner: [message](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8052297788), Q9.
+Next: see `brief.md`.
+Stopped because: #311 waits on the phone test, and code review follows it.
+Installed in the container: nothing committed (npm ci --ignore-scripts in `../ob`).
+Cost: from 01:00 UTC, main calls ~60; subagents 3 (~225 k tokens: Opus critic,
+Sonnet tester, Haiku verifier); builds 2 (#310, #311).
+
 ## Night 13 — 2026-12-24 — most practice was over in one or two moves; a longer line to try (#309)
 Tag: explore
 Plan: no owner comment since night 12; #305 and #306 unanswered. Find out why half

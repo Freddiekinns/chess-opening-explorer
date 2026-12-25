@@ -355,8 +355,8 @@ in 10%+ of games at their level that leaves the line, and opens a named line
 that answers it. Joins 12 and 30. Rests on: the branch line teaching something
 new and sound. Kill: finishers don't press it (`playthrough_branch` against
 `playthrough_complete`, about 5 a week, so slow to read), or the owner sees no
-"so what". Status: `prototype`
-([#306](https://github.com/Freddiekinns/chess-opening-explorer/pull/306)).
+"so what". Status: `merged into 39`
+([#306](https://github.com/Freddiekinns/chess-opening-explorer/pull/306), closed).
 Log: 12-23, spike 35. The most played reply alone fails; with the strict rule,
 61–68 of 97 dead-end pages get a door. #284's verdicts could replace the score
 test where they exist.
@@ -371,8 +371,8 @@ Sicilian, Caro-Kann) and presses Practice, today over in one or two moves. It
 goes on with the moves their level plays most, up to six, and tests that line.
 Rests on: the added moves being sound and named. Kill: more than a few lose a
 pawn (1 of 382 does), or finishers of longer lines fall away
-(`playthrough_played` against `playthrough_start`). Status: `prototype`
-([#309](https://github.com/Freddiekinns/chess-opening-explorer/pull/309), `?lab=longer`).
+(`playthrough_played` against `playthrough_start`). Status: `merged into 39`
+([#309](https://github.com/Freddiekinns/chess-opening-explorer/pull/309), closed).
 Open: when the top named move dead-ends after one, try the next (Bishop's
 Opening, critic).
 
@@ -392,3 +392,25 @@ and leave sooner. Status: `untested`.
 **38. "Got it" counts.** Playing the line from memory ends practice; the test is
 an extra, offered. Kill: `playthrough_played` shows people do go on to the test.
 Needs two weeks of the new event. Status: `untested`.
+
+## Night 14 (2026-12-25): the end of the line
+
+**39. The end of the line asks where next.** Practice stops at the end of the
+page's own line and offers named lines that go on, a common move it doesn't
+answer, the puzzles, or the page. Joins 33, 34 and 36. Rests on: learners wanting
+a second line (24 of 29 practised one opening only, `research/12`). Kill:
+`playthrough_next` stays rare against `playthrough_played` two to four weeks after
+switch-on, or the owner doesn't want to press a choice. Status: `prototype`
+([#311](https://github.com/Freddiekinns/chess-opening-explorer/pull/311), `?lab=lineend`).
+
+**40. Say why, at the stop.** Both cold testers this week: "nothing explains why
+any move is played". One sentence from the page's plans at a Watch stop. Kill:
+the plans don't map to single moves. Status: `untested`.
+
+**41. Play the chain back.** After two or three ways on, replay the whole route
+from move 1, or offer it on the next visit. Rests on people reaching a second
+line first (39). Status: `untested`.
+
+**42. A one-move page skips the ceremony.** On 1.e4, watching and recalling one
+move is pointless (cold tester); open on "where next?" instead. Kill: it hides
+what practice is. Status: `untested`.

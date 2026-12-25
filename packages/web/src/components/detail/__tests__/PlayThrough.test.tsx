@@ -1645,4 +1645,162 @@ describe('PlayThrough (experiment prototype)', () => {
     ).mock.calls.filter((c) => c[0].includes('line-bands'));
     expect(bandCalls).toHaveLength(1);
   });
+
+  // Owner's phone test of #309 and #306 (2026-12-24): a line that carried on by
+  // itself read as one line, and a way on behind the puzzles was never seen.
+  describe('the end of the line (?lab=lineend)', () => {
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const OFF = ['e4', 'c6', 'Nf3', 'g6', 'd4', 'Bg7'];
+    const WAYS = [
+      { fen: 'way-1', name: 'Caro-Kann: Classical', moves: ['dxe4', 'Nxe4', 'Bf5'], share: 0.62 },
+      { fen: 'way-2', name: 'Caro-Kann: Gurgenidze', moves: ['g6'], share: 0.2 },
+    ];
+
+    async function toTheEnd({
+      ways = WAYS as unknown[],
+      off = false,
+      line = moves,
+      extra = {} as Partial<React.ComponentProps<typeof PlayThrough>>,
+    } = {}) {
+      const onGo = vi.fn();
+      mockFetch(line);
+      const plain = global.fetch;
+      const answer = (data: unknown) =>
+        Promise.resolve({ ok: true, json: () => Promise.resolve({ data }) });
+      global.fetch = vi.fn((url: string) => {
+        if (url.includes('/practice-ways/')) return answer(ways);
+        if (url.includes('/lines-from'))
+          return answer(
+            new URL(url, 'http://x').searchParams
+              .get('moves')!
+              .split('|')
+              .map((p) =>
+                off && p === 'e4 c6 Nf3'
+                  ? [{ fen: fensOf(OFF)[6], name: 'Caro-Kann: 2.Nf3 g6', moves: OFF }]
+                  : []
+              )
+          );
+        if (url.includes('/line-bands') && !url.includes(encodeURIComponent(fensOf(line)[0])))
+          return answer([
+            { fen: fensOf(OFF)[3], bands: { 1400: band([['g6', 6000]]) } },
+            { fen: fensOf(OFF)[5], bands: { 1400: band([['Bg7', 6000]]) } },
+          ]);
+        return plain(url);
+      }) as unknown as typeof fetch;
+      let view: ReturnType<typeof render> | undefined;
+      await act(async () => {
+        view = render(
+          <PlayThrough
+            name="Caro-Kann Defense: Main Line"
+            fen={fensOf(line)[line.length]}
+            moves={line}
+            band="1400"
+            onClose={vi.fn()}
+            onward={{ practised: [line], onGo }}
+            {...extra}
+          />
+        );
+      });
+      fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+      await tick(600);
+      if ((extra.initialSide ?? 'black') === 'black') {
+        drop('c7', 'c6');
+        await tick(600);
+        if (line.length > 3) drop('d7', 'd5');
+        await tick(600);
+      }
+      return { onGo, view: view! };
+    }
+
+    it('stops, says the line is over and offers where it goes, by the move', async () => {
+      const { onGo } = await toTheEnd();
+      expect(screen.getByText(/That's the end of the line/)).toBeTruthy();
+      const way = screen.getByRole('button', { name: /Caro-Kann: Classical/ });
+      expect(way.textContent).toContain('You play 3...dxe4 · 62% of games at your level');
+      fireEvent.click(way);
+      fireEvent.click(way);
+      expect(onGo).toHaveBeenCalledTimes(1);
+      expect(onGo).toHaveBeenCalledWith({
+        fen: 'way-1',
+        from: 5,
+        kind: 'on',
+        rank: 1,
+        side: 'black',
+      });
+    });
+
+    it("leaves out a way on that is only the opponent's move", async () => {
+      await toTheEnd({ extra: { initialSide: 'white' } });
+      // As White, the moves are played on the board, so end the line by hand.
+      drop('e2', 'e4');
+      await tick(600);
+      drop('d2', 'd4');
+      await tick(600);
+      drop('b1', 'c3');
+      await tick(600);
+      expect(screen.getByRole('button', { name: /Classical/ }).textContent).toContain(
+        'If Black plays 3...dxe4'
+      );
+      expect(screen.queryByRole('button', { name: /Gurgenidze/ })).toBeNull();
+    });
+
+    it("offers a common move the line doesn't answer, without the puzzles first", async () => {
+      const { onGo } = await toTheEnd({ ways: [], off: true });
+      const way = screen.getByRole('button', { name: /Caro-Kann: 2\.Nf3 g6/ });
+      expect(way.textContent).toContain(
+        'What if White plays 2.Nf3, not 2.d4? · 35% of games at your level'
+      );
+      fireEvent.click(way);
+      expect(onGo).toHaveBeenCalledWith(
+        expect.objectContaining({ fen: fensOf(OFF)[6], from: 2, kind: 'branch', rank: 1 })
+      );
+    });
+
+    it('writes the moves out when the way on has the same name', async () => {
+      await toTheEnd({
+        ways: [{ ...WAYS[0], name: 'Caro-Kann Defense: Main Line' }],
+      });
+      expect(screen.getByRole('button', { name: /3\.\.\.dxe4 4\.Nxe4 Bf5/ })).toBeTruthy();
+    });
+
+    it('leads back to the page when there is nowhere to go on to', async () => {
+      await toTheEnd({ ways: [] });
+      expect(screen.queryByText('Go on from here?')).toBeNull();
+      expect(screen.getByRole('button', { name: 'Back to the page' })).toBeTruthy();
+    });
+
+    it('counts the line as played, and leaving from its end as no abandon', async () => {
+      vi.mocked(trackEvent).mockClear();
+      const { view } = await toTheEnd();
+      expect(trackEvent).toHaveBeenCalledWith('playthrough_played', { moves: 5 });
+      view.unmount();
+      expect(vi.mocked(trackEvent).mock.calls.map(([e]) => e)).not.toContain('playthrough_abandon');
+    });
+
+    it('goes on from the move the learner left, saying into what', async () => {
+      mockFetch(moves);
+      await act(async () => {
+        render(
+          <PlayThrough
+            name="Caro-Kann: Classical"
+            fen={fensOf(moves)[5]}
+            moves={moves}
+            band="1400"
+            onClose={vi.fn()}
+            from={3}
+          />
+        );
+      });
+      expect(position).toBe(fensOf(moves)[3]);
+      expect(screen.getByText(/Going on into the/).textContent).toContain('Caro-Kann: Classical');
+      await tick(1200);
+      expect(position).toBe(fensOf(moves)[4]);
+    });
+
+    it('asks for no ways on without the flag', async () => {
+      await mount('Caro-Kann Defense: Main Line', fensOf(moves)[5], moves);
+      const urls = vi.mocked(global.fetch).mock.calls.map(([url]) => String(url));
+      expect(urls.some((u) => u.includes('/practice-ways/'))).toBe(false);
+    });
+  });
 });

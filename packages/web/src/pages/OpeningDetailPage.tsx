@@ -46,7 +46,7 @@ import { buildOpeningDescription, buildOpeningTitle, SITE_NAME } from '../lib/si
 import { trackEvent } from '../lib/analytics';
 import type { MoveSort } from '../lib/moveSort';
 import { annotationColour, moveSquares } from '../lib/boardArrows';
-import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
+import { LINE_END_ON, PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that
@@ -164,6 +164,12 @@ const OpeningDetailPage: React.FC = () => {
     [location.state]
   );
   const playThroughOpen = labPlayThrough && locationState.playThrough === true;
+  // The line's end offers the ways on (experiment): ?lab=lineend, and on Vercel
+  // previews, where the owner tries it.
+  const labLineEnd =
+    LINE_END_ON ||
+    new URLSearchParams(location.search).get('lab') === 'lineend' ||
+    window.location.hostname.endsWith('.vercel.app');
   // The side the learner switched to on this page, so reopening after Back
   // keeps it (cold tester, round 2 night 1).
   const [pickedSide, setPickedSide] = useState<{ fen: string; side: 'white' | 'black' } | null>(
@@ -174,7 +180,8 @@ const OpeningDetailPage: React.FC = () => {
   const openPlayThrough = useCallback(() => {
     openedPlayThrough.current = true;
     navigate(location.pathname + location.search, {
-      state: { ...locationState, playThrough: true },
+      // Opened from the button, practice starts at the first move.
+      state: { ...locationState, playThrough: true, playThroughFrom: undefined },
     });
   }, [navigate, location.pathname, location.search, locationState]);
   const closePlayThrough = useCallback(() => {
@@ -604,6 +611,37 @@ const OpeningDetailPage: React.FC = () => {
         },
       }
     : null;
+
+  // The end of a line opens the way on the learner picked in its own practice.
+  const onward = useMemo(() => {
+    if (!labLineEnd) return null;
+    // The lines practised one after another to get here, this one last.
+    const before = locationState.practised;
+    const practised = [...(Array.isArray(before) ? (before as string[][]) : []), getMovesList()];
+    return {
+      practised,
+      onGo: (way: {
+        fen: string;
+        side: 'white' | 'black';
+        from: number;
+        kind: 'on' | 'branch';
+        rank: number;
+      }) => {
+        trackEvent('playthrough_next', { kind: way.kind, rank: way.rank });
+        navigate(`/opening/${encodeURIComponent(way.fen)}${location.search}`, {
+          // Replace, never push: Back from the next line should not reopen this one.
+          replace: true,
+          state: {
+            playThrough: true,
+            playThroughSide: way.side,
+            playThroughFrom: way.from,
+            practised,
+          },
+        });
+        openedPlayThrough.current = false;
+      },
+    };
+  }, [labLineEnd, locationState, getMovesList, navigate, location.search]);
 
   // Only once the chunk is in hand: until then the page keeps its content.
   const playingThrough = playThroughOpen && !!opening?.moves && !!PlayThrough;
@@ -1248,6 +1286,12 @@ const OpeningDetailPage: React.FC = () => {
               panelSlot={isMobile ? null : practiceSlot}
               onPlans={commonPlans.length > 0 ? readPlans : undefined}
               next={nextLine}
+              onward={onward}
+              from={
+                typeof locationState.playThroughFrom === 'number'
+                  ? locationState.playThroughFrom
+                  : undefined
+              }
               initialSide={
                 locationState.playThroughSide === 'white' ||
                 locationState.playThroughSide === 'black'

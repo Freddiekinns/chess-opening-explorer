@@ -1,0 +1,34 @@
+import { useEffect, useState } from 'react';
+
+/** A named line that practice can go on into (`/api/openings/practice-ways`). */
+export interface WayOn {
+  fen: string;
+  name: string;
+  /** The moves after the line just practised. */
+  moves: string[];
+  /** The first move's share of the level's games, 0–1; null when it isn't a popular one. */
+  share: number | null;
+}
+
+/**
+ * The ways on from the end of a line, asked for as practice opens so they are
+ * there when the line ends. Undefined until they arrive; empty when there are
+ * none or the request failed.
+ */
+export function useWaysOn(on: boolean, fen: string, level: string): WayOn[] | undefined {
+  const [got, setGot] = useState<{ key: string; ways: WayOn[] } | null>(null);
+  const key = `${level} ${fen}`;
+  useEffect(() => {
+    if (!on) return;
+    let alive = true;
+    fetch(`/api/openings/practice-ways/${encodeURIComponent(fen)}?level=${level}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((body: { data?: WayOn[] } | null) => (Array.isArray(body?.data) ? body.data : []))
+      .catch(() => [])
+      .then((ways) => alive && setGot({ key, ways }));
+    return () => {
+      alive = false;
+    };
+  }, [on, fen, level, key]);
+  return on && got?.key === key ? got.ways : undefined;
+}

@@ -979,6 +979,8 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(
       screen.getByText(/Ke2 isn't a legal move here\. Try again, for example N[acfh]6\./)
     ).toBeTruthy();
+    // Cleared, so the next move typed doesn't join the rejected one (cold tester, night 13).
+    expect((box as HTMLInputElement).value).toBe('');
     fireEvent.change(box, { target: { value: 'c6' } });
     fireEvent.submit(box);
     await tick(600);
@@ -1612,7 +1614,9 @@ describe('PlayThrough (experiment prototype)', () => {
       }
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(screen.getByText(/answered 0 of 1 surprise, solved 0 of 3 puzzles/)).toBeTruthy();
+    expect(
+      screen.getByText(/answered 0 of 1 surprise, solved 0 of 3 puzzles without the hint/)
+    ).toBeTruthy();
     expect(screen.queryByText('Nice work.')).toBeNull();
     expect(screen.getByText('Done.')).toBeTruthy();
   });

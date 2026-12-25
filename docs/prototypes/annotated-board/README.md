@@ -64,6 +64,11 @@ If the session can't update the artifact, send the owner the pictures. Leave the
   under them, on every size of phone, and the rest scrolls. On the home page the
   board scrolls away, so there is room to browse. "Surprise me" shows without
   scrolling.
+- After a critique (2026-12-25, the owner left the calls to Claude): with an
+  opening up, the site's bottom bar hides and the opening's name is pinned, so
+  the replies always show under it. Results come after the moves on a phone.
+  "Surprise me" picks from the openings on the home page. Practice always ends
+  with a way on.
 - Plans and videos are tabs beside the board. Studies go on the opening's own
   page, behind a button; Options has the other arrangements.
 - The home rows by kind of game ("Attack from the start", "Keep it solid"...)

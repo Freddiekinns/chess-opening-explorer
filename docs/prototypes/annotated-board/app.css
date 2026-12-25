@@ -105,30 +105,32 @@ section.part{margin-top:22px}
 
 .site,.lk em{display:none}.lk em{font-style:normal}
 /* ---------- the phone: bar, board and its controls stay put, the rest scrolls under them. One 16px margin throughout. ---------- */
-.phone{--vw:100vw;--vh:100svh;--bs:clamp(232px,var(--vh) - 300px,var(--vw) - 32px)}
+.phone{--vw:100vw;--vh:100svh;--bs:clamp(232px,var(--vh) - 305px,var(--vw) - 32px)}
 .phone:not(.frame),.phone:not(.frame) body{height:auto;overflow:visible}
 .phone #app{height:auto;min-height:var(--vh)}.phone #page :is(button,a,u,select){scroll-margin:calc(var(--bs) + 100px) 0 64px}
 .phone header{position:sticky;top:0;z-index:30;background:var(--bg);height:48px;padding:0 6px 0 16px;gap:0;border:0}.phone .find{display:none}
 .phone #seek{display:grid;place-items:center;width:44px;height:44px}#seek svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .phone main{display:block;padding:0;flex:1 0 auto}
 .phone .left{position:sticky;top:48px;z-index:20;background:var(--bg);border-bottom:1px solid var(--rule)}.phone #board{margin:0 auto}.phone .co{font-size:9px;padding:2px}
-.phone .strip{width:100%;height:46px;padding:0 6px;gap:0}.phone .strip>button{width:38px;height:44px}.phone .strip>#prac{width:auto;height:32px;padding:0 11px;margin:0 4px;font-size:14px;display:block}.phone .strip>#prac.off{display:none}
+.phone .strip{width:100%;height:46px;padding:0 6px;gap:0}.phone .strip>button{width:38px;height:44px}.phone .strip>#prac{width:auto;height:44px;padding:0 11px;margin:0 4px;font-size:14px;display:block;border:0;position:relative}.phone #prac::before,.phone #seek::before{content:'';position:absolute;z-index:-1;inset:5px 0;border:1px solid var(--rule2);border-radius:6px}.phone #prac,.phone #seek{isolation:isolate}.phone .strip>#prac.off{display:none}
 .phone #line{padding:0 4px;font-size:15px}.phone #line b{color:var(--soft);font-weight:500;padding:0 4px}.phone #line b.on{color:var(--ink);font-weight:700}.phone #line i{display:inline-block;width:24px;height:2px;margin:0 4px;vertical-align:-3px;background:var(--rule2)}
 .phone.drill .strip>#back,.phone.drill .strip>#fwd,.phone.drill .strip>#arrows{display:none}.phone.drill #line{padding-left:10px}
-.phone #page{overflow:visible;margin:0;padding:10px 16px 24px}
+.phone #page{overflow:visible;margin:0;padding:10px 16px calc(24px + env(safe-area-inset-bottom))}
+/* with an opening up, the site's own bar gives its room to the page, which is always long enough to rest at its tabs */
+.phone:not(.blank) .site{display:none}.phone:not(.blank) #page.mem{padding-top:12px}.phone:not(.blank) #page:not(.mem){padding-top:0;min-height:calc(var(--vh) - var(--bs) + 30px)}
 .phone h1{font-size:22px}.phone .about{position:relative;margin-top:6px;padding-right:36px;font-size:15px}.phone .about p{line-height:1.45}.phone .about:not(.open) p:first-child{-webkit-line-clamp:3;min-height:4.35em}
 .phone .ways{display:contents}.phone .ways [data-more]{position:absolute;right:-14px;top:0;width:44px;height:44px;font-size:0}.phone .ways [data-more]::after{content:'';position:absolute;left:17px;top:14px;width:9px;height:9px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(45deg)}.phone .about.open [data-more]::after{top:19px;transform:rotate(225deg)}
-.phone .res{margin-top:12px}.phone .bar{height:22px}.phone .res~.part.mvs{margin-top:12px}.phone section.part{margin-top:12px}
-.phone .top{grid-template-columns:1fr 70px 60px}.phone .top .long{display:none}.phone .short{display:inline}.phone .top button{padding:10px 0}
-.phone .mvs button.r{grid-template-columns:66px 1fr 44px 60px;min-height:46px;align-items:center;padding:6px 0}
+.phone .res{margin-top:14px}.phone .bar{height:22px}.phone .res~.part.mvs{margin-top:12px}.phone section.part{margin-top:12px}
+.phone .top{grid-template-columns:1fr 70px 60px}.phone .top .long{display:none}.phone .short{display:inline}.phone .top button{padding:9px 0}.phone .top{padding-block:0;align-items:center}.phone .top h2{font-size:14px;font-weight:500;color:var(--mute)}
+.phone .mvs button.r{grid-template-columns:66px 1fr 44px 60px;min-height:44px;align-items:center;padding:4px 0}.phone .rate select{height:44px}
 .phone .foot{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:center;padding-top:0}.phone .foot button{order:-1;grid-column:1/-1;height:46px;text-align:center}
-.phone .tabs{gap:0;justify-content:space-between;margin:2px 0 12px}.phone .tabs button{padding:10px 0 9px;min-width:44px;font-size:15px}.phone .tabs:not(:has(:nth-child(3))){gap:28px;justify-content:flex-start}
-.phone .top.lk,.phone .top.pl h2{display:none}.phone .top.pl{display:block;border:0;padding:0}.phone .top.pl span{font-size:14px}.phone .tabs+.part.mvs{margin-top:4px}
+.phone .tabs{gap:0;justify-content:space-between;margin:0}.phone .tabs button{height:44px;padding:0;min-width:44px;font-size:15px}.phone .tabs:not(:has(:nth-child(3))){gap:28px;justify-content:flex-start}
+.phone .top.lk,.phone .top.pl h2{display:none}.phone .top.pl{display:block;border:0;padding:0}.phone .top.pl span{font-size:14px}.phone .tabs+.part.mvs{margin-top:0}
 .phone .mvs a.r{display:block;padding:11px 0}.phone .mvs a.r span{padding:0;font-size:14px;color:var(--mute)}.phone .mvs a.r span:first-of-type{display:block;font-size:16px;color:var(--ink)}.phone .mvs a.r span:nth-of-type(2)::after{content:', '}.phone .lk em{display:inline}
 .phone .mvs a.has{display:grid;grid-template:1fr auto auto 1fr/120px 1fr auto;gap:2px 12px}.phone .mvs a.has .pic{margin:0;grid-row:1/-1;align-self:center}.phone .mvs a.has span:first-of-type{grid-area:2/2/auto/-1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.35}.phone .mvs a.has span:nth-of-type(2){grid-area:3/2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.phone .mvs a.has span:nth-of-type(2)::after{content:none}.phone .mvs a.has .n{grid-area:3/3}
 .phone .mvs div.r{display:block;padding:9px 0 11px}.phone .mvs div.r b{display:block;font-size:14px;margin-bottom:1px}.phone .mvs div.r.same b{display:none}.phone .mvs div.r.same{padding-top:11px}
 .phone .full{margin-top:20px;padding-top:0;border:0}
-.phone .kinds{grid-template-columns:repeat(3,1fr);gap:8px 12px;margin-top:8px;--mini:none}.phone .kinds .hd{display:none}.phone .kinds .kind{grid-column:1/-1;margin-top:18px;display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:baseline}.phone .kinds .hd+.kind{margin-top:0}.phone .kind p{grid-column:1/-1;grid-row:2;margin:0}.phone .kind button{min-height:0}.phone [data-browse]{display:block;width:100%;margin-top:22px;text-align:center}
+.phone .kinds{grid-template-columns:repeat(3,1fr);gap:8px 12px;margin-top:8px;--mini:none}.phone .kinds .hd{display:none}.phone .kinds .kind{grid-column:1/-1;margin-top:18px;display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:baseline}.phone .kinds .hd+.kind{margin-top:0}.phone .kind p{grid-column:1/-1;grid-row:2;margin:0}.phone .kind button{min-height:44px;margin:-11px 0}.phone [data-browse]{display:block;width:100%;margin-top:22px;text-align:center}
 .phone .mem{display:flex;flex-direction:column}.phone .mem .sheet,.phone .mem .soft{display:none}.phone .mem .say{margin-top:6px;font-size:16px;min-height:1.5em}.phone .mem .go{margin-top:6px;padding-top:0;border:0}.phone .mem .go button{min-height:44px}
 .phone .site{position:sticky;bottom:0;z-index:25;height:calc(56px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);display:flex;background:var(--lift);border-top:1px solid var(--rule)}.site a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11px;line-height:1;font-weight:500;color:var(--soft);text-decoration:none}.site a.on{color:var(--var)}.site svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .phone.ended .left{position:static}.phone .mem .ways-on{margin-top:8px}.phone.ended .mem .go{margin-top:10px}
@@ -140,10 +142,10 @@ section.part{margin-top:22px}
 .phone .nav{display:none}
 .phone .strip>#arrows{display:none}.phone .strip>#reset{width:38px;padding:0;display:grid;order:9}.phone .strip>#reset.off,.phone.drill .strip>#reset{display:none}#reset span{font-size:14px}.phone #reset span{display:none}.phone .strip>#reset svg{width:19px;height:19px}
 .phone.blank .left{position:static}.phone.blank .strip>#back,.phone.blank .strip>#fwd{display:none}.phone.blank #line{padding-left:10px}
-.phone .links button{min-height:40px}/* the site's own filter button: a box, with an orange edge once it is set */
+.phone .links button{min-height:44px}.phone #seek::before{inset:4px 0;border-radius:8px;background:var(--lift)}/* the site's own filter button: a box, with an orange edge once it is set */
 .phone .filters{display:grid;grid-template-columns:1fr 1fr 1.12fr;gap:8px;margin-top:12px}.phone .filters select{width:100%;max-width:none;height:44px;padding:0 24px 0 10px;font-size:16px;font-weight:500;background-color:var(--lift);background-position:right 9px center;border:1px solid var(--rule);border-radius:8px}.phone .filters select.set{font-weight:500;border-color:rgba(232,93,4,.5)}.phone .filters button{justify-self:start;min-height:44px}
 .phone .tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}
-.phone .ttl{gap:4px}.phone .ttl button{width:44px;height:44px;margin:-9px -4px -9px 0}.phone .about{margin-top:5px}
+.phone .ttl{gap:4px;position:sticky;top:calc(var(--bs) + 95px);z-index:10;margin:0 -16px;padding:7px 16px 4px;background:var(--bg)}.phone .ttl h1{font-size:20px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.phone .ttl button{width:44px;height:44px;margin:-9px -4px -9px 0}.phone .about{margin-top:0}
 .phone .shelf{display:block}.phone .shelf .tiles{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:10px -16px 0;padding:0 16px;scroll-padding:16px;scroll-snap-type:x proximity}.phone .shelf .tile{flex:0 0 98px;scroll-snap-align:start}.phone .shelf .tile small{display:block}
 .finding #home{display:none!important}
 .phone #ver{display:none}.phone .start h1{font-size:clamp(15px,var(--vw)*.042,17px)}
@@ -151,7 +153,7 @@ section.part{margin-top:22px}
 .phone .shelf [data-style]{flex:none;align-self:flex-start;height:98px;padding:0 14px;font-size:15px;font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule2)}
 /* search is a box you can see, not an icon to work out */
 #seek span{display:none}.phone .brand{margin-right:12px;gap:6px;white-space:nowrap}
-.phone #seek{display:flex;align-items:center;gap:7px;flex:1;height:36px;margin-right:42px;padding:0 9px;border:1px solid var(--rule2);border-radius:8px;background:var(--lift);color:var(--soft);font-size:14px;white-space:nowrap;overflow:hidden}.phone #seek span{display:block;overflow:hidden;text-overflow:ellipsis}.phone #seek svg{flex:none;width:17px;height:17px}
+.phone #seek{display:flex;align-items:center;gap:7px;flex:1;position:relative;height:44px;margin-right:42px;padding:0 9px;color:var(--soft);font-size:14px;white-space:nowrap;overflow:hidden}.phone #seek span{display:block;overflow:hidden;text-overflow:ellipsis}.phone #seek svg{flex:none;width:17px;height:17px}
 .phone:not(.frame) #tools{position:fixed;right:0;gap:0}
 .phone:not(.frame) .proto summary{width:44px;height:48px;display:grid;place-items:center}.phone:not(.frame) .proto summary span{display:none}.phone:not(.frame) .proto summary::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--mute);box-shadow:0 -7px var(--mute),0 7px var(--mute)}.phone:not(.frame) .proto>div{right:8px}
 .frame #seek{margin-right:0}
@@ -160,7 +162,7 @@ section.part{margin-top:22px}
 .phone.finding #hits .hit{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;padding:8px 0}.hit svg{width:56px;height:56px;border-radius:2px}.hit span{line-height:1.3;font-weight:500}.hit small{display:block;margin-top:2px;font-size:13px;font-weight:400;color:var(--mute)}
 .phone.finding #hits [data-clear]{width:auto;padding:0;border:0;text-decoration:underline;text-underline-offset:4px}.phone.finding #hits .btn{width:100%;margin-top:14px;border:1px solid var(--rule2);border-radius:6px;text-align:center}
 .door{display:block;margin-top:22px;padding:12px 40px 12px 16px;text-decoration:none;font-weight:700;position:relative}.door small{display:block;margin-top:2px;font-size:14px;font-weight:400;color:var(--soft)}.door::after{content:'';position:absolute;right:18px;top:calc(50% - 5px);width:8px;height:8px;border:solid var(--soft);border-width:2px 2px 0 0;transform:rotate(45deg)}
-.phone .links{margin-top:8px}.others{margin-top:28px}
+.phone .links{margin-top:8px}.others{margin-top:28px}:root:not(.phone) .others .shelf{display:block;margin-top:14px}:root:not(.phone) .others .chips{margin-inline:0;padding:0;flex-wrap:wrap;gap:0 18px}.others .shelf [data-style]{align-self:start;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule2)}
 /* the same phone, shown on a computer */
 .frame{--vw:390px;--vh:min(780px,100dvh - 40px)}.frame body{display:grid;place-items:center;background:var(--over)}
 .frame #app{width:390px;height:var(--vh);min-height:0;display:block;overflow-y:auto;scrollbar-width:none;background:var(--bg);border-radius:26px;box-shadow:0 0 0 1px var(--rule2),0 16px 50px rgba(0,0,0,.4)}

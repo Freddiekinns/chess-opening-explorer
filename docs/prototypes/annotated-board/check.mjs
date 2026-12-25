@@ -295,6 +295,26 @@ async function check() {
     expect('ways on: Stop leads to that line', (await title(p)) === name, await title(p));
   };
 
+  /* a line nothing goes on from still leads somewhere */
+  const lastStop = async () => {
+    const p = await open('last stop', 390, 664, 'd4-d5-Nc3-Nf6-Bf4');
+    await p.click('#prac');
+    for (const [a, b] of [
+      ['d2', 'd4'],
+      ['b1', 'c3'],
+      ['c1', 'f4'],
+    ]) {
+      await p.touchscreen.tap(...(await square(p, a)));
+      await p.touchscreen.tap(...(await square(p, b)));
+      await p.waitForTimeout(900);
+    }
+    expect('last stop: the line ends', (await title(p)) === 'End of the line', await title(p));
+    await shot(p, 'phone-last-stop');
+    await p.click('[data-reset]');
+    await p.waitForTimeout(200);
+    expect('last stop: and another opening can be picked', await p.locator('.kinds').isVisible());
+  };
+
   /* phones: search is a box in sight, and its list can be filtered without typing */
   const browse = async () => {
     const p = await open('find', 390, 664);
@@ -348,8 +368,9 @@ async function check() {
           p.evaluate(
             ([sel, part]) => {
               const r = document.querySelector(sel).getBoundingClientRect(),
-                top = document.querySelector('.left').getBoundingClientRect().bottom,
-                end = document.querySelector('.site').getBoundingClientRect().top;
+                ttl = sel.includes('h1') ? null : document.querySelector('.ttl'),
+                top = (ttl || document.querySelector('.left')).getBoundingClientRect().bottom,
+                end = document.querySelector('.site').getBoundingClientRect().top || innerHeight;
               return r.top >= top - 1 && r.top + r.height * part <= end + 1
                 ? ''
                 : `${Math.round(r.top)} to ${Math.round(r.bottom)}, room from ${Math.round(top)} to ${Math.round(end)}`;
@@ -386,7 +407,7 @@ async function check() {
         for (const [tab, row] of [
           ['plans', '.plan'],
           ['watch', '.mvs a.r'],
-          ['moves', '.res'],
+          ['moves', 'button.r:nth-of-type(2)'],
         ]) {
           await p.click(`[data-tab=${tab}]`);
           await p.waitForTimeout(100);
@@ -394,6 +415,18 @@ async function check() {
           await inView(`${tab} show when chosen`, row, tab === 'plans' ? 0.5 : 1);
           await shot(p, `phone-${tab}-${w}`);
         }
+        await p.locator('button.r').nth(1).click();
+        await p.waitForTimeout(300);
+        await inView('after a move the name still shows', '#page h1');
+        await inView('and so do the replies', 'button.r');
+        await shot(p, `phone-replies-${w}`);
+        const small = await p.evaluate(() =>
+          ['#seek', '#prac', '[data-tab]', '#lv', '[data-star]', 'button.r']
+            .map((s) => [s, Math.round(document.querySelector(s).getBoundingClientRect().height)])
+            .filter(([, n]) => n < 44)
+            .join(' ')
+        );
+        expect(`${name}: buttons are big enough to tap`, !small, small);
         await p.evaluate(() => scrollBy(0, 300));
         await p.waitForTimeout(100);
         expect(`${name}: bar and board stay put`, (await tops()) === before, await tops());
@@ -401,6 +434,10 @@ async function check() {
         await p.locator('.others .tile').first().click();
         await p.waitForTimeout(1500);
         await inView('another opening starts from its name', '#page h1');
+        await p.click('.brand');
+        await p.waitForTimeout(200);
+        expect(`${name}: the logo goes home`, await p.locator('.kinds').isVisible());
+        expect(`${name}: with the site's own bar`, await p.locator('.site').isVisible());
         const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
         expect(`${name}: nothing runs off the side`, wide <= 0, `${wide}px`);
       })
@@ -436,6 +473,7 @@ async function check() {
     'computer-1': home('computer-1', 1440, 900, 1),
     'computer-2': home('computer-2', 1440, 900, 2),
     'held in place': held,
+    'last stop': lastStop,
     'find without typing': browse,
     opening,
     'out of book': outOfBook,

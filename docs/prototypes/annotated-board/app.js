@@ -65,16 +65,21 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     root.classList.toggle('phone', small.matches || frame);
     root.classList.toggle('frame', frame && !small.matches);
   }
-  /* on a phone the bar and board never move. After a move the page goes back to the name, or stays by the tabs
-     if that is where the reader was */
+  /* on a phone the bar, board and opening's name never move. The rest rests in one of two places after a move:
+     at the top, or at the tabs if the reader had got that far */
   const toTabs = () => {
     const t = $('#page .tabs');
     return t
-      ? sc().scrollTop + t.getBoundingClientRect().top - $('.left').getBoundingClientRect().bottom
+      ? sc().scrollTop +
+          t.getBoundingClientRect().top -
+          $('.left').getBoundingClientRect().bottom -
+          $('.ttl').offsetHeight
       : 0;
   };
   const hold = () => {
-    if (!big()) sc().scrollTop = Math.min(sc().scrollTop, toTabs());
+    if (big()) return;
+    const t = toTabs();
+    sc().scrollTop = sc().scrollTop > t / 2 ? t : 0;
   };
   fit();
   const side = (p) => (p % 2 ? 'Black' : 'White');
@@ -510,7 +515,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
                 `${p % 2 ? '' : `<span>${(p >> 1) + 1}.</span>`}<button data-go="${p + 1}" class="${p + 1 === S.i ? 'on' : p >= S.i ? 'next' : ''}">${esc(s)}</button> `
             )
             .join('')
-        : `${big() ? 'Make a move, or click an arrow' : 'Make a move, or tap an arrow'}`;
+        : `${big() ? 'Make a move, or click an arrow (% of games)' : 'Make a move, or tap an arrow (% of games)'}`;
     const on = $('#line .on');
     if (on) {
       const L = $('#line'),
@@ -586,9 +591,9 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const top = (t, a, b) =>
       `<div class="top lk"><h2>${esc(t)}</h2><span>${a}</span><span>${b}</span></div>`;
     const bar = `<div class="tabs" role="tablist">${tabs.map(([k, t, ok]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}" ${ok ? '' : 'disabled'}>${t}</button>`).join('')}</div>`;
-    /* on a phone the name and overview stay above every tab, and the results go with the moves */
+    /* on a phone the name and overview stay above every tab, and the results come after the moves */
     const [intro, res] = h.split('<!--r-->');
-    h = big() ? h + bar : intro + bar + (tab === 'moves' ? res : '');
+    h = big() ? h + bar : intro + bar;
     const door =
       S.extra === 'some' && f
         ? `<a class="btn door" target="_blank" rel="noopener" href="https://openingbook.xyz/opening/${encodeURIComponent(f)}">Study the ${esc(vari || fam)}<small>Its own page${n.c?.length ? ', with Lichess studies' : ''}</small></a>`
@@ -596,8 +601,9 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     if (tab === 'moves')
       h +=
         moves(s) +
+        (big() ? '' : res) +
         door +
-        (!big() ? `<section class="others"><h2>Other openings</h2>${swipe()}</section>` : '');
+        `<section class="others"><h2>Other openings</h2>${swipe()}</section>`;
     if (tab === 'plans')
       h += `<section class="part mvs"><div class="top pl"><h2>What each side is aiming for</h2><span>${big() ? 'Point at' : 'Tap'} a plan to draw it</span></div>${plans.map(([sd, t], i) => `<div class="r plan ${plans[i - 1]?.[0] === sd ? 'same' : ''}" data-plan='${esc(JSON.stringify(t.filter((x) => x.t)))}'><b>${sd === 'both' ? 'Both' : cap(sd)}</b><p>${t.map((x) => (typeof x === 'string' ? esc(x) : `<u tabindex="0" data-art='${esc(JSON.stringify(x))}'>${esc(x.t)}</u>`)).join('')}</p></div>`).join('')}</section>`;
     if (tab === 'watch')
@@ -666,7 +672,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       "Go for the king early. Yours won't be safe either.",
       'character:sharp',
       [
-        ['Jobava System', 'd4 d5 Nc3 Nf6 Bf4'],
+        ['Rapport-Jobava System', 'd4 d5 Nc3 Nf6 Bf4'],
         ['Italian Game: Knight Attack', 'e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5'],
       ],
       [
@@ -889,7 +895,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     $('#page').innerHTML = P.learn
       ? `<h1>${name}</h1>${say}${sheet}<div class="go">${P.n < P.was ? '' : '<button class="btn" data-practise>Now you try</button><button data-again>Show me again</button>'}</div>`
       : P.done
-        ? `<h1>End of the line${P.ways.length ? '. Where next?' : ''}</h1>${say}${P.ways.length ? `<div class="ways-on">${P.ways.map(wayOn).join('')}</div>` : '<p>That’s as far as this one goes. Go again, or pick another opening.</p>'}${sheet}<div class="go"><button data-quit>Back to the opening</button><button data-practise>Go again</button></div>`
+        ? `<h1>End of the line${P.ways.length ? '. Where next?' : ''}</h1>${say}${P.ways.length ? `<div class="ways-on">${P.ways.map(wayOn).join('')}</div>` : ''}${sheet}<div class="go">${P.ways.length ? '' : '<button class="btn" data-reset>Pick another opening</button>'}<button data-practise>Go again</button><button data-quit>Back to the opening</button></div>`
         : `<h1>From memory</h1><p class="soft">${name}</p>${sheet}${say}<div class="go"><button data-tell>Show me the move</button></div>`;
     hold();
   }
@@ -1065,9 +1071,12 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       S.free = true;
       show();
     } else if (t('[data-lucky]')) {
-      const N = BR.slice(0, 250),
+      /* one of the openings we'd recommend, never the one already up */
+      const N = KINDS.flatMap(([, , , ...c]) =>
+          c.flatMap((o, i) => o.map(([, l]) => [l.split(' '), i > 0]))
+        ).filter(([l]) => l.join(' ') !== S.line.join(' ')),
         b = N[Math.floor(Math.random() * N.length)];
-      open(b.l.split(' '), b.s === 'e' || b.s === 'd');
+      open(...b);
     } else if (t('[data-paste]')) {
       S.paste = S.paste ? '' : 'on';
       show(0);

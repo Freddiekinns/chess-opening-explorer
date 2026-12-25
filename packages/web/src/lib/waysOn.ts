@@ -1,5 +1,12 @@
 import { useEffect, useState } from 'react';
 
+/**
+ * The end of a practice line stops, says so and offers the ways on. Off, it
+ * needs `?lab=lineend` or a `*.vercel.app` preview; switching it on is a
+ * one-line PR the owner merges.
+ */
+export const LINE_END_ON = false;
+
 /** A named line that practice can go on into (`/api/openings/practice-ways`). */
 export interface WayOn {
   fen: string;

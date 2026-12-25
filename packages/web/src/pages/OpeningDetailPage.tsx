@@ -46,7 +46,8 @@ import { buildOpeningDescription, buildOpeningTitle, SITE_NAME } from '../lib/si
 import { trackEvent } from '../lib/analytics';
 import type { MoveSort } from '../lib/moveSort';
 import { annotationColour, moveSquares } from '../lib/boardArrows';
-import { LINE_END_ON, PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
+import { PLAY_THROUGH_ON } from '../lib/playThroughSwitch';
+import { LINE_END_ON } from '../lib/waysOn';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
 
 // The play-through is its own chunk (about 7 KB gzipped), so a page view that

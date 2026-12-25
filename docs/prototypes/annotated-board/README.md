@@ -4,14 +4,18 @@ A clickable mock-up of the move explorer (#304), and the owner's favourite of
 the two so far. It is for deciding how the page should look and work. None of
 this code ships: the real page is built from the site's own components.
 
+**The build plan (2026-12-25) is on issue #304:**
+https://github.com/Freddiekinns/chess-opening-explorer/issues/304#issuecomment-8079233607
+
 It started as a fresh look at the earlier prototype in `../move-explorer/`,
 which has the research, the design document and the playtests behind it. Where
 the two disagree, this one is newer.
 
 ## Carry on from anywhere
 
-Everything is on the branch `docs/annotated-board`. In a cloud session, pick
-this repository and that branch, then:
+The newest version is on the branch `claude/funny-tesla-ldltap`;
+`docs/annotated-board` is older. In a cloud session, pick this repository and
+that branch, then:
 
 ```bash
 npm ci

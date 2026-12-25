@@ -74,9 +74,11 @@ If the session can't update the artifact, send the owner the pictures. Leave the
       not an icon, and See all lists every opening with the filters, so nobody
       has to type. Suggested: Home 1 on computers and Home 3 on phones, which
       are now the defaults.
-- [ ] **Tabs for plans, videos and studies.** They are leaning towards tabs but
-      not sure. The other choice leaves them to the opening's full page. Options
-      in the header switches between them.
+- [ ] **Where plans, videos and studies go.** The owner is not sure. On trial
+      since 2026-12-25: what uses the board stays beside it (next moves and
+      plans); what takes you off to watch or read (videos and studies) goes on
+      the opening's own page, behind a button. Options has the other two ways.
+- [ ] **The copy**, rewritten 2026-12-25 to sound like a club coach.
 - [ ] **The phone layout on a real phone.** First look 2026-12-25: the filters
       and the missing Practice button, both changed since. Look again.
 - [ ] **Video pictures in Watch.** Shown by default; Options hides them to

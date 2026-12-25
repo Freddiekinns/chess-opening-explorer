@@ -118,7 +118,7 @@ async function check() {
     await p.waitForTimeout(200);
     expect(
       `${name}: reset goes home`,
-      (await title(p)).startsWith('What kind of opening'),
+      (await title(p)).startsWith('Which opening shall we'),
       await title(p)
     );
     expect(
@@ -147,6 +147,17 @@ async function check() {
 
   const opening = async () => {
     const p = await open('opening', 1440, 900, 'e4-c6-black');
+    expect(
+      'two tabs, and a way to the opening page',
+      (await p.locator('[data-tab]').count()) === 2 && (await p.locator('.door').isVisible())
+    );
+    await p.click('[data-tab=plans]');
+    expect('the way on is there under the plans too', await p.locator('.door').isVisible());
+    await p.evaluate(() => {
+      const s = document.querySelector('#tabs');
+      s.value = 'on';
+      s.dispatchEvent(new Event('change'));
+    });
     for (const tab of ['plans', 'watch', 'study', 'moves']) {
       await p.click(`[data-tab=${tab}]`);
       expect(`the ${tab} tab has rows`, (await p.locator('#page .mvs .r').count()) > 0);
@@ -237,6 +248,11 @@ async function check() {
     await p.waitForTimeout(1500);
     expect('phone: search works', (await title(p)).startsWith('Caro-Kann'), await title(p));
     expect('phone: a two-move opening can be practised', await p.locator('#prac').isVisible());
+    await p.evaluate(() => {
+      const s = document.querySelector('#tabs');
+      s.value = 'on';
+      s.dispatchEvent(new Event('change'));
+    });
     await p.click('[data-tab=watch]');
     await p.waitForTimeout(400);
     await shot(p, 'phone-watch');

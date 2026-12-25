@@ -16,7 +16,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     sort: 0,
     all: false,
     more: false,
-    extra: true,
+    extra: 'some',
     pics: true,
     tab: 'moves',
     home: 1,
@@ -507,7 +507,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
                 `${p % 2 ? '' : `<span>${(p >> 1) + 1}.</span>`}<button data-go="${p + 1}" class="${p + 1 === S.i ? 'on' : p >= S.i ? 'next' : ''}">${esc(s)}</button> `
             )
             .join('')
-        : `${big() ? 'Play a move, or click an arrow' : 'Tap an arrow to play it'}`;
+        : `${big() ? 'Make a move, or click an arrow' : 'Make a move, or tap an arrow'}`;
     const on = $('#line .on');
     if (on) {
       const L = $('#line'),
@@ -530,7 +530,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       let o = 1;
       while (o < S.i && lv(rec(o)?.s || [])?.[0] >= 100) o++;
       const off = num(o - 1, S.line[o - 1]);
-      h += `<section class="part out"><h2>Out of book</h2><p>${esc(off)} leaves the moves we have numbers for. Keep playing if you like, or try one of the alternatives.</p></section>${moves(
+      h += `<section class="part out"><h2>Out of book</h2><p>We've no numbers after ${esc(off)}. Carry on if you like, or try one of the alternatives.</p></section>${moves(
         lv(rec(o - 1)?.s || []) || [0],
         nextMoves(rec(o - 1), o - 1).filter((x) => x.san !== S.line[o - 1]),
         o - 1
@@ -572,8 +572,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         ['plans', 'Plans', plans.length],
         ['watch', 'Watch', n.v?.length],
         ['study', 'Study', n.c?.length],
-      ],
-      tab = tabs.find((t) => t[0] === S.tab)[2]
+      ].filter((t) => S.extra === 'on' || t[0] === 'moves' || t[0] === 'plans'),
+      tab = tabs.find((t) => t[0] === S.tab)?.[2]
         ? S.tab
         : known
           ? 'moves'
@@ -585,9 +585,15 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const bar = `<div class="tabs" role="tablist">${tabs.map(([k, t, ok]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}" ${ok ? '' : 'disabled'}>${t}</button>`).join('')}</div>`;
     /* on a phone the tabs come first, and only Next moves carries the overview and results */
     h = big() ? h + bar : bar + (tab === 'moves' ? h : h.slice(0, h.indexOf('<!--t-->')));
+    const more1 = [n.v?.length && 'videos', n.c?.length && 'Lichess studies'].filter(Boolean),
+      door =
+        S.extra === 'some' && f
+          ? `<a class="btn door" target="_blank" rel="noopener" href="https://openingbook.xyz/opening/${encodeURIComponent(f)}">Study the ${esc(vari || fam)}<small>${more1.length ? `Its own page, with ${more1.join(' and ')}` : 'Its own page'}</small></a>`
+          : '';
     if (tab === 'moves')
       h +=
         moves(s) +
+        door +
         (both() ? `<section class="others"><h2>Other openings</h2>${swipe()}</section>` : '');
     if (tab === 'plans')
       h += `<section class="part mvs"><div class="top pl"><h2>What each side is aiming for</h2><span>${big() ? 'Point at' : 'Tap'} a plan to draw it</span></div>${plans.map(([sd, t], i) => `<div class="r plan ${plans[i - 1]?.[0] === sd ? 'same' : ''}" data-plan='${esc(JSON.stringify(t.filter((x) => x.t)))}'><b>${sd === 'both' ? 'Both' : cap(sd)}</b><p>${t.map((x) => (typeof x === 'string' ? esc(x) : `<u tabindex="0" data-art='${esc(JSON.stringify(x))}'>${esc(x.t)}</u>`)).join('')}</p></div>`).join('')}</section>`;
@@ -609,7 +615,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         .slice(0, 5)
         .map((c) => link(c[1], c[0], c[2], (c[3] || 0).toLocaleString('en-GB')))
         .join('')}</section>`;
-    return h + full;
+    if (tab === 'plans') h += door;
+    return h + (door ? '' : full);
   }
   /* the pictures come in sheets of 4 by 6, made by build-thumbs.py; a video without one keeps the space */
   const thumb = (id) => {
@@ -653,7 +660,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   const KINDS = [
     [
       'Attack from the start',
-      'Forcing play, and danger for both kings.',
+      "Go for the king early. Yours won't be safe either.",
       'character:sharp',
       [
         ['Jobava System', 'd4 d5 Nc3 Nf6 Bf4'],
@@ -670,7 +677,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     ],
     [
       'Keep it solid',
-      'Hard to break down, few early surprises.',
+      'Hard to crack, and fewer nasty surprises.',
       'character:solid',
       [
         ['London System', 'd4 d5 Bf4'],
@@ -687,7 +694,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     ],
     [
       'Play the classics',
-      'Pieces out, castle, share the centre.',
+      'Get your pieces out, castle and fight for the centre.',
       '',
       [
         ['Italian Game', 'e4 e5 Nf3 Nc6 Bc4'],
@@ -704,7 +711,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     ],
     [
       'Let them build, then hit back',
-      'Give up the centre now to attack it later.',
+      'Give them the centre, then go after it.',
       '',
       [
         ['Réti Opening', 'Nf3 d5 c4'],
@@ -721,7 +728,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     ],
     [
       'Risk a pawn',
-      'Gambits: a pawn for time and activity.',
+      'Give up a pawn to get your pieces out fast.',
       'gambit',
       [
         ["King's Gambit", 'e4 e5 f4'],
@@ -830,12 +837,12 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     if (S.home === 2)
       return `<h1>Play your own moves</h1><p>Move a piece, or start with one of these.</p>${first}<p class="full"><button data-reset>Back to all openings</button></p>`;
     if (both())
-      return `<div class="ask"><h1>What kind of opening do you want?</h1><button data-browse>See all</button></div>${swipe()}${starred()}${links()}${first}`;
-    return `<h1>What kind of opening do you want to explore?</h1><p>Play a move on the board, or pick an opening to see it played.</p>${links()}${starred()}${filters()}${busy() ? results() : `<div class="kinds"><span class="hd hd0"></span><span class="hd">As White</span><span class="hd">Against 1.e4</span><span class="hd">Against 1.d4</span>${KINDS.map(([t, d, g, ...c]) => `<div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div>${c.map((o, i) => tile(...o[0], i)).join('')}`).join('')}</div>${first}`}`;
+      return `<div class="ask"><h1>Which opening shall we learn?</h1><button data-browse>See all</button></div>${swipe()}${starred()}${links()}${first}`;
+    return `<h1>Which opening shall we learn?</h1><p>Make a move and see where it leads, or pick an opening that suits you.</p>${links()}${starred()}${filters()}${busy() ? results() : `<div class="kinds"><span class="hd hd0"></span><span class="hd">As White</span><span class="hd">Against 1.e4</span><span class="hd">Against 1.d4</span>${KINDS.map(([t, d, g, ...c]) => `<div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div>${c.map((o, i) => tile(...o[0], i)).join('')}`).join('')}</div>${first}`}`;
   }
   /* option 2: browse first, and the board opens when you choose something */
   function gallery() {
-    return `<div class="wrap"><div class="hero"><h1>What kind of opening do you want to explore?</h1><p>Pick an opening to see it played, or find one by name.</p><div class="slot">${big() ? '' : '<button class="field" data-seek>Find an opening</button>'}</div>${links('<button data-free>Play on the board</button>')}</div>${starred()}${filters()}${
+    return `<div class="wrap"><div class="hero"><h1>Which opening shall we learn?</h1><p>Pick one that suits you and we'll play it through.</p><div class="slot">${big() ? '' : '<button class="field" data-seek>Find an opening</button>'}</div>${links('<button data-free>Play on the board</button>')}</div>${starred()}${filters()}${
       busy()
         ? results()
         : `<div class="cols"><span></span><div><span>As White</span><span>Against 1.e4</span><span>Against 1.d4</span></div></div>${KINDS.map(([t, d, g, ...c]) => `<section class="shelf"><div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div><div class="tiles">${c.flatMap((o, i) => o.map((x) => tile(...x, i, SIDES[i + 1][1]))).join('')}</div></section>`).join('')}`
@@ -873,9 +880,9 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       name = esc(titleAt(P.was));
     root.classList.toggle('ended', !!P.done);
     $('#page').innerHTML = P.learn
-      ? `<h1>${name}</h1>${say}${sheet}<div class="go">${P.n < P.was ? '' : '<button class="btn" data-practise>Play it from memory</button><button data-again>Watch again</button>'}</div>`
+      ? `<h1>${name}</h1>${say}${sheet}<div class="go">${P.n < P.was ? '' : '<button class="btn" data-practise>Now you try</button><button data-again>Show me again</button>'}</div>`
       : P.done
-        ? `<h1>End of the line${P.ways.length ? '. Where next?' : ''}</h1>${say}${P.ways.length ? `<div class="ways-on">${P.ways.map(wayOn).join('')}</div>` : '<p>No popular named line goes on from here.</p>'}${sheet}<div class="go"><button data-quit>Back to the opening</button><button data-practise>Go again</button></div>`
+        ? `<h1>End of the line${P.ways.length ? '. Where next?' : ''}</h1>${say}${P.ways.length ? `<div class="ways-on">${P.ways.map(wayOn).join('')}</div>` : '<p>That’s as far as this one goes. Go again, or pick another opening.</p>'}${sheet}<div class="go"><button data-quit>Back to the opening</button><button data-practise>Go again</button></div>`
         : `<h1>From memory</h1><p class="soft">${name}</p>${sheet}${say}<div class="go"><button data-tell>Show me the move</button></div>`;
     hold();
   }
@@ -884,7 +891,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const P = S.pr;
     if (P.n >= P.was) {
       P.done = true;
-      P.msg = `${titleAt(P.was)}, ${P.slip.length ? `from memory. Worth another look: ${P.slip.join(', ')}` : 'with nothing missed'}.`;
+      P.msg = `${titleAt(P.was)}${P.slip.length ? `. Have another look at ${P.slip.join(' and ')}` : ', and you didn’t miss a move'}.`;
       P.ways = waysOn();
       rows = P.ways.filter((w) => w.to);
       page();
@@ -922,7 +929,9 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const n = num(P.n, want);
     if (!P.slip.includes(n)) P.slip.push(n);
     P.msg =
-      P.miss > 1 ? `It's ${n}. Play it on the board.` : `${m.san} isn't in this line. Try again.`;
+      P.miss > 1
+        ? `It's ${n}. Play it on the board.`
+        : `${m.san} isn't in this line. Have another go.`;
     if (P.miss > 1) tell();
     page();
     board();
@@ -1004,7 +1013,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       .slice(w.from0)
       .map((s, i) => (i && (w.from0 + i) % 2 ? s : num(w.from0 + i, s)))
       .join(' ');
-    P.msg = `New moves: ${text}.`;
+    P.msg = `Here's how it goes on: ${text}.`;
     page();
     board();
     const step = () => {
@@ -1241,7 +1250,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     reset();
   };
   $('#tabs').onchange = (e) => {
-    S.extra = e.target.value === 'on';
+    S.extra = e.target.value === 'off' ? '' : e.target.value;
     S.pr || show(0);
   };
   $('#pics').onchange = (e) => {
@@ -1336,7 +1345,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       .slice(0, S.f.n + 12)
       .map((r) => ({ ...r, l: typeof r.l === 'string' ? r.l.split(' ') : r.l }));
     hits.hidden = false;
-    hits.innerHTML = `${filters()}<p class="soft">${all.length ? `${all.length} opening${all.length > 1 ? 's' : ''}, most played first` : 'Nothing matches. Try clearing a filter or a shorter name.'}</p>${found
+    hits.innerHTML = `${filters()}<p class="soft">${all.length ? `${all.length} opening${all.length > 1 ? 's' : ''}, most played first` : 'Nothing by that name. Try fewer letters, or clear a filter.'}</p>${found
       .map(
         (r, i) =>
           `<button class="hit" data-i="${i}">${mini(r.l.join(' '), blacks(r))}<span>${esc(r.n)}<small>${count(r.t)} games</small></span></button>`

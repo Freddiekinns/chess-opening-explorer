@@ -1614,7 +1614,9 @@ describe('PlayThrough (experiment prototype)', () => {
       }
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(screen.getByText(/answered 0 of 1 surprise, solved 0 of 3 puzzles without the hint/)).toBeTruthy();
+    expect(
+      screen.getByText(/answered 0 of 1 surprise, solved 0 of 3 puzzles without the hint/)
+    ).toBeTruthy();
     expect(screen.queryByText('Nice work.')).toBeNull();
     expect(screen.getByText('Done.')).toBeTruthy();
   });

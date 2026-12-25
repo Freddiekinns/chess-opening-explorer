@@ -5,7 +5,7 @@
 //      each surprise and each puzzle), MORE=1 (drill the extra puzzles), NEXT=1
 //      (open the next line at the end), CHESS (path to chess.js)
 const { chromium } = require('playwright');
-const { Chess } = require(process.env.CHESS || '/home/user/pt/node_modules/chess.js');
+const { Chess } = require(process.env.CHESS || '/home/user/ob/node_modules/chess.js');
 const fs = require('fs');
 
 const [fenArg, out, ...sizeArgs] = process.argv.slice(2);
@@ -33,24 +33,29 @@ async function walk(browser, W, H) {
   log('PAGE', title);
 
   const api = (path) => page.evaluate((p) => fetch(p).then((r) => r.json()), path);
-  const opening = await api(`/api/openings/page/${encodeURIComponent(fenArg)}`);
-  const o = opening.data?.opening || opening.data || opening;
-  const sans = o.moves.replace(/\d+\.(\.\.)?/g, ' ').trim().split(/\s+/);
-  let testFen = fenArg;
-  // ?lab=longer: a short line plays on past its name (night 13).
-  if (process.env.LAB === 'longer' && sans.length < 8) {
-    const on = (await api(`/api/openings/practice-line/${encodeURIComponent(fenArg)}?level=${LEVEL}`)).data;
-    if (on) { sans.push(...on.moves); testFen = on.testFen; }
-  }
-  const g = new Chess();
-  const fens = [g.fen()];
-  const ucis = [];
-  for (const s of sans) {
-    const m = g.move(s);
-    ucis.push(m.from + m.to);
-    fens.push(g.fen());
-  }
-  const test = (await api(`/api/openings/play-through/${encodeURIComponent(testFen)}?level=${LEVEL}`)).data;
+  // The line under practice; loaded again when a way on opens another page.
+  let sans, fens, ucis, test;
+  const load = async (fen) => {
+    const opening = await api(`/api/openings/page/${encodeURIComponent(fen)}`);
+    const o = opening.data?.opening || opening.data || opening;
+    sans = o.moves.replace(/\d+\.(\.\.)?/g, ' ').trim().split(/\s+/);
+    let testFen = fen;
+    // ?lab=longer: a short line plays on past its name (night 13).
+    if (process.env.LAB === 'longer' && sans.length < 8) {
+      const on = (await api(`/api/openings/practice-line/${encodeURIComponent(fen)}?level=${LEVEL}`)).data;
+      if (on) { sans.push(...on.moves); testFen = on.testFen; }
+    }
+    const g = new Chess();
+    fens = [g.fen()];
+    ucis = [];
+    for (const s of sans) {
+      const m = g.move(s);
+      ucis.push(m.from + m.to);
+      fens.push(g.fen());
+    }
+    test = (await api(`/api/openings/play-through/${encodeURIComponent(testFen)}?level=${LEVEL}`)).data;
+  };
+  await load(fenArg);
 
   await page.locator('button', { hasText: /^Practi[cs]e/ }).first().click();
   const root = page.locator('[role=region][aria-label^="Practise"]');
@@ -122,11 +127,33 @@ async function walk(browser, W, H) {
   let memMoves = 0;
   let steps = 0;
   let drilled = false;
+  let wayTaken = false;
   let x;
   while (steps++ < 400) {
     await page.waitForTimeout(450);
     const text = (await panel.innerText()).replace(/\s+/g, ' ');
     if (text !== last) { log('PANEL', text); last = text; }
+    // ?lab=lineend: the line's end offers the ways on (night 14). WAY=n takes the
+    // nth, once; then the test, if there is one, or the walk ends here.
+    if (/end of the line/.test(text)) {
+      await page.waitForTimeout(1500); // the ways on and the puzzles arrive
+      await snap(wayTaken ? 'line-end-2' : 'line-end');
+      const ways = panel.locator('li button');
+      log('WAYS', (await ways.allInnerTexts()).join(' || ').replace(/\n/g, ' / ') || 'none');
+      const n = Number(process.env.WAY || 0);
+      if (n && !wayTaken && (await ways.count()) >= n) {
+        wayTaken = true;
+        await ways.nth(n - 1).click();
+        await page.waitForTimeout(600);
+        await snap('going-on');
+        const fen = decodeURIComponent(new URL(page.url()).pathname.split('/opening/')[1]);
+        log('WENT ON', fen, (await page.locator('h1').first().innerText()).trim());
+        await load(fen);
+        continue;
+      }
+      if ((x = await btn(/^Test yourself|^Try /)) && (await x.isEnabled())) { await x.click(); continue; }
+      break;
+    }
     if ((x = await btn(/more puzzles? →/)) && process.env.MORE && !drilled) {
       drilled = true; await snap('done-more'); await x.click(); continue;
     }

@@ -17,6 +17,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     all: false,
     more: false,
     extra: true,
+    pics: true,
     tab: 'moves',
     home: 1,
     free: false,
@@ -36,7 +37,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     rows = [],
     hot = null,
     art = null,
-    held = null;
+    held = null,
+    THUMBS = new Map();
   const LEVELS = ['Under 1400', '1400 to 1800', '1800 to 2200', '2200 and over', 'All ratings'];
   const key = (f) => f.split(' ').slice(0, 4).join(' ');
   const at = (n, line = S.line) => {
@@ -472,7 +474,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   function strip() {
     const P = $('#prac');
     P.textContent = S.pr ? 'Stop' : 'Practice';
-    P.classList.toggle('off', S.pr ? S.pr.done : S.i < 3 || !rows.length);
+    P.classList.toggle('off', S.pr ? S.pr.done : S.i < 2 || !rec(S.i));
     P.disabled = P.classList.contains('off');
     $('#back').disabled = S.pr ? true : !S.i;
     $('#fwd').disabled = S.pr ? true : S.i >= S.line.length;
@@ -564,8 +566,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         : known
           ? 'moves'
           : tabs.find((t) => t[2])?.[0];
-    const link = (u, a, b, c) =>
-      `<a class="r lk" target="_blank" rel="noopener" href="${esc(u)}"><span>${esc(a)}</span><span>${esc(b)}</span><span class="n">${esc(c)}${u.includes('youtube') ? '' : '<em> likes</em>'}</span></a>`;
+    const link = (u, a, b, c, pic = '') =>
+      `<a class="r lk ${pic && 'has'}" target="_blank" rel="noopener" href="${esc(u)}">${pic}<span>${esc(a)}</span><span>${esc(b)}</span><span class="n">${esc(c)}${u.includes('youtube') ? '' : '<em> likes</em>'}</span></a>`;
     const top = (t, a, b) =>
       `<div class="top lk"><h2>${esc(t)}</h2><span>${a}</span><span>${b}</span></div>`;
     const bar = `<div class="tabs" role="tablist">${tabs.map(([k, t, ok]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}" ${ok ? '' : 'disabled'}>${t}</button>`).join('')}</div>`;
@@ -582,7 +584,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
             'https://www.youtube.com/watch?v=' + v[0],
             v[1].replace(/\s*[\u23b8|].*$/, ''),
             v[2],
-            Math.round(v[3] / 60) + ' min'
+            Math.round(v[3] / 60) + ' min',
+            thumb(v[0])
           )
         )
         .join('')}</section>`;
@@ -593,6 +596,13 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         .join('')}</section>`;
     return h + full;
   }
+  /* the pictures come in sheets of 4 by 6, made by build-thumbs.py; a video without one keeps the space */
+  const thumb = (id) => {
+    if (!S.pics || !THUMBS.size) return '';
+    const n = THUMBS.get(id),
+      c = n % 24;
+    return `<i class="pic" ${n == null ? '' : `style="background-image:url(thumbs-${(n / 24) | 0}.jpg);background-position:${((c % 4) * 100) / 3}% ${(c >> 2) * 20}%"`}></i>`;
+  };
   const rating = () =>
     `<label class="rate">Player rating <select id="lv">${LEVELS.map((l, i) => `<option value="${i}" ${i === S.lv ? 'selected' : ''}>${l}</option>`).join('')}</select></label>`;
   const chev = (on) =>
@@ -1099,6 +1109,10 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     S.extra = e.target.value === 'on';
     S.pr || show(0);
   };
+  $('#pics').onchange = (e) => {
+    S.pics = e.target.value === 'on';
+    S.pr || show(0);
+  };
   const redo = () => {
     find(false);
     fit();
@@ -1195,6 +1209,13 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
 
   document.fonts?.addEventListener('loadingdone', () => strip());
   /* ---------- load ---------- */
+  fetch('thumbs.json')
+    .then((r) => r.json())
+    .then((ids) => {
+      ids.forEach((id, n) => THUMBS.set(id, n));
+      if (S.tab === 'watch' && !S.pr && POS.size) show(0);
+    })
+    .catch(() => {}); /* not built: the list goes without pictures */
   try {
     const [P, W, C, B] = await Promise.all(
       ['positions.json', 'words.json', 'pieces.json', 'browse.json'].map((f) =>

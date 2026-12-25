@@ -16,6 +16,7 @@ this repository and that branch, then:
 ```bash
 npm ci
 npx playwright install chromium                      # only if it is missing
+python docs/prototypes/annotated-board/build-thumbs.py  # video pictures, needs Pillow
 node docs/prototypes/annotated-board/check.mjs       # under a minute
 ```
 
@@ -31,7 +32,8 @@ called "Opening Book, annotated board". After a change:
 1. Find it by title in the artifact list and read its current version.
 2. Update that same artifact, naming the version you read. It holds
    `index.html`, `app.css`, `app.js`, `positions.json`, `words.json`,
-   `pieces.json` and `browse.json`; send only the files you changed.
+   `pieces.json` and `browse.json`, plus `thumbs.json` and its `thumbs-*.jpg`
+   sheets, which Git ignores; send only the files you changed.
 3. Commit the same change here, so this folder and the artifact never differ.
 
 If the session can't update the artifact, send the owner the pictures. Leave the
@@ -51,6 +53,9 @@ If the session can't update the artifact, send the owner the pictures. Leave the
 - Say **"most popular moves"** and **"alternatives"**, never "usual moves" or
   "rare". A move we have no numbers for is "Out of book".
 - A reset button.
+- **On a phone (2026-12-25):** the filters are boxes like the site's own, not
+  underlined words, and Practice shows from the second move, so two-move
+  openings such as the French have it too.
 - Search on a phone is a magnifying glass.
 - The home rows by kind of game ("Attack from the start", "Keep it solid"...)
   stay. The King's Gambit is too wild for "Attack from the start", so it is
@@ -66,7 +71,10 @@ If the session can't update the artifact, send the owner the pictures. Leave the
 - [ ] **Tabs for plans, videos and studies.** They are leaning towards tabs but
       not sure. The other choice leaves them to the opening's full page. Options
       in the header switches between them.
-- [ ] **The phone layout on a real phone.** Only simulated phones so far.
+- [ ] **The phone layout on a real phone.** First look 2026-12-25: the filters
+      and the missing Practice button, both changed since. Look again.
+- [ ] **Video pictures in Watch.** Shown by default; Options hides them to
+      compare. Suggested: keep them, in Watch only.
 - [ ] Whether this replaces the current home page. They raised it and like it;
       #304 had left that for later, once people use the explorer.
 
@@ -104,6 +112,7 @@ If the session can't update the artifact, send the owner the pictures. Leave the
 | `positions.json`    | 2,886 positions: moves, results by rating, plans, videos, studies       |
 | `browse.json`       | Family, style tags and side for the filters. Made by `build-browse.py`  |
 | `words.json`        | Overviews and plans written for 26 main openings; others use the site's |
+| `build-thumbs.py`   | Fetches the video pictures. YouTube's can't load inside an artifact     |
 | `pieces.json`       | The pieces                                                              |
 | `check.mjs`         | The checks, and `--serve`                                               |
 

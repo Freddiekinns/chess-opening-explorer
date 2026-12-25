@@ -23,6 +23,7 @@ const TYPES = {
   js: 'text/javascript',
   css: 'text/css',
   json: 'application/json',
+  jpg: 'image/jpeg',
 };
 const serveOnly = process.argv.includes('--serve');
 
@@ -232,6 +233,13 @@ async function check() {
     await p.click('#hits button');
     await p.waitForTimeout(1500);
     expect('phone: search works', (await title(p)).startsWith('Caro-Kann'), await title(p));
+    expect('phone: a two-move opening can be practised', await p.locator('#prac').isVisible());
+    await p.click('[data-tab=watch]');
+    await p.waitForTimeout(400);
+    await shot(p, 'phone-watch');
+    if (fs.existsSync(path.join(HERE, 'thumbs.json')))
+      expect('phone: videos have pictures', (await p.locator('.pic[style]').count()) > 0);
+    await p.click('[data-tab=moves]');
     await p.click('button.r');
     await p.waitForTimeout(300);
     const before = await boardTop(p);

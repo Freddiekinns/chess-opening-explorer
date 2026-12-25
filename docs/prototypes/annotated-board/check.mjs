@@ -93,7 +93,7 @@ async function check() {
   const home = (name, width, height, option) => async () => {
     const p = await open(name, width, height);
     const root = option === 2 ? '#home' : '#page';
-    if (option === 2) await p.click('#ver [data-v="2"]');
+    if (width < 600 || option > 1) await p.click(`#ver [data-v="${option}"]`);
     await p.waitForTimeout(300);
     await shot(p, `${name}-home`);
     await p.selectOption(`${root} [data-f=style]`, 'character:solid');
@@ -279,6 +279,36 @@ async function check() {
     expect('ways on: Stop leads to that line', (await title(p)) === name, await title(p));
   };
 
+  /* home 3: whole openings show under the board without scrolling */
+  const inSight = async () => {
+    for (const [w, h] of [
+      [390, 664],
+      [375, 553],
+      [360, 640],
+    ]) {
+      const name = `home 3 at ${w}x${h}`;
+      const p = await open(name, w, h);
+      await p.click('[data-kind="2"]');
+      await p.waitForTimeout(300);
+      const [first, bottom, nav] = await p.evaluate(() => {
+        const t = document.querySelector('.chips + .shelf .tile');
+        return [
+          t.textContent,
+          t.querySelector('svg').getBoundingClientRect().bottom,
+          document.querySelector('.site').getBoundingClientRect().top,
+        ];
+      });
+      expect(`${name}: the chosen kind's openings show`, first.startsWith('Italian Game'), first);
+      expect(`${name}: a whole tile is in sight`, bottom <= nav, `${bottom} of ${nav}`);
+      await shot(p, `phone-3-${w}`);
+      await p.click('.chips + .shelf .tile');
+      await p.waitForTimeout(1500);
+      expect(`${name}: a tile opens`, (await title(p)) === 'Italian Game', await title(p));
+      await p.locator('.others .tile').first().scrollIntoViewIfNeeded();
+      if (w === 390) await shot(p, 'phone-3-others');
+    }
+  };
+
   /* play hundreds of random moves and look for broken text or layout */
   const wander = (name, width, height) => async () => {
     const p = await open(name, width, height, 'e4');
@@ -309,6 +339,8 @@ async function check() {
     'computer-2': home('computer-2', 1440, 900, 2),
     'phone-1': home('phone-1', 390, 664, 1),
     'phone-2': home('phone-2', 390, 664, 2),
+    'phone-3': home('phone-3', 390, 664, 3),
+    'openings in sight': inSight,
     opening,
     'out of book': outOfBook,
     board,

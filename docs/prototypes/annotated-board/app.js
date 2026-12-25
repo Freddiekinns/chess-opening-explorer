@@ -20,6 +20,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     pics: true,
     tab: 'moves',
     home: 1,
+    kind: 0,
     free: false,
     paste: '',
     stars: new Map(),
@@ -433,10 +434,13 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   }
 
   /* ---------- the page ---------- */
+  /* option 3, phones only: a smaller board with the openings to swipe through under it */
+  const both = () => S.home === 3 && !big();
   const atHome = () => S.home === 2 && !S.line.length && !S.free;
   function show(m) {
     root.classList.remove('drill', 'ended');
     root.classList.toggle('blank', !S.i);
+    root.classList.toggle('both', both());
     root.classList.toggle('gallery', atHome());
     $('#seek').before($('.find'));
     $('#reset').classList.toggle('off', !S.line.length && !S.free);
@@ -459,6 +463,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     strip();
     $('#page').innerHTML = S.i ? opening(r) : start();
     $('#page').className = S.i ? '' : 'start';
+    chip();
     const more = $('[data-more]'),
       lead = $('.about p');
     if (more && !S.more && !$('.about .rest') && lead.scrollHeight <= lead.clientHeight + 2)
@@ -578,7 +583,10 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const bar = `<div class="tabs" role="tablist">${tabs.map(([k, t, ok]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}" ${ok ? '' : 'disabled'}>${t}</button>`).join('')}</div>`;
     /* on a phone the tabs come first, and only Next moves carries the overview and results */
     h = big() ? h + bar : bar + (tab === 'moves' ? h : h.slice(0, h.indexOf('<!--t-->')));
-    if (tab === 'moves') h += moves(s);
+    if (tab === 'moves')
+      h +=
+        moves(s) +
+        (both() ? `<section class="others"><h2>Other openings</h2>${swipe()}</section>` : '');
     if (tab === 'plans')
       h += `<section class="part mvs"><div class="top pl"><h2>What each side is aiming for</h2><span>${big() ? 'Point at' : 'Tap'} a plan to draw it</span></div>${plans.map(([sd, t], i) => `<div class="r plan ${plans[i - 1]?.[0] === sd ? 'same' : ''}" data-plan='${esc(JSON.stringify(t.filter((x) => x.t)))}'><b>${sd === 'both' ? 'Both' : cap(sd)}</b><p>${t.map((x) => (typeof x === 'string' ? esc(x) : `<u tabindex="0" data-art='${esc(JSON.stringify(x))}'>${esc(x.t)}</u>`)).join('')}</p></div>`).join('')}</section>`;
     if (tab === 'watch')
@@ -803,11 +811,24 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       : '';
   const links = (x = '') =>
     `<div class="links">${x}<button data-lucky>Surprise me</button><button data-paste>Paste a game</button></div>${paste()}`;
+  const shelf = () => {
+    const [, , g, ...c] = KINDS[S.kind];
+    return `<div class="tiles">${c.flatMap((o, i) => o.filter(([, l]) => l !== S.line.join(' ')).map((x) => tile(...x, i, SIDES[i + 1][1]))).join('')}${seeAll(g)}</div>`;
+  };
+  const swipe = () =>
+    `<div class="chips" role="group" aria-label="Kind of game">${KINDS.map(([t], i) => `<button data-kind="${i}" aria-pressed="${i === S.kind}">${t}</button>`).join('')}</div><section class="shelf">${shelf()}</section>`;
+  /* bring the chosen kind into view without moving the page */
+  const chip = () => {
+    const x = $('.chips [aria-pressed=true]');
+    if (x) x.parentNode.scrollLeft = x.offsetLeft - 16;
+  };
   /* option 1: the board is the home page, and this sits beside it */
   function start() {
     const first = `${big() ? `<div class="ways"><span></span>${rating()}</div>` : ''}${moves(lv(rec(0).s) || [0])}`;
     if (S.home === 2)
       return `<h1>Play your own moves</h1><p>Move a piece, or start with one of these.</p>${first}<p class="full"><button data-reset>Back to all openings</button></p>`;
+    if (both())
+      return `<h1>What kind of game do you want?</h1>${busy() ? '' : swipe()}${starred()}${links()}${filters()}${busy() ? results() : first}`;
     return `<h1>What kind of game do you want?</h1><p>Play a move on the board, or pick an opening to see it played.</p>${links()}${starred()}${filters()}${busy() ? results() : `<div class="kinds"><span class="hd hd0"></span><span class="hd">As White</span><span class="hd">Against 1.e4</span><span class="hd">Against 1.d4</span>${KINDS.map(([t, d, g, ...c]) => `<div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div>${c.map((o, i) => tile(...o[0], i)).join('')}`).join('')}</div>${first}`}`;
   }
   /* option 2: browse first, and the board opens when you choose something */
@@ -1070,7 +1091,12 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       S.f.n += 24;
       show(0);
     } else if ((x = t('.tile'))) open(x.dataset.line.split(' '), x.dataset.flip);
-    else if ((x = t('[data-way]'))) learn(S.pr.ways[x.dataset.way]);
+    else if ((x = t('[data-kind]'))) {
+      S.kind = +x.dataset.kind;
+      $$('.chips button').forEach((b) => b.setAttribute('aria-pressed', b === x));
+      $('.chips + .shelf').innerHTML = shelf();
+      chip();
+    } else if ((x = t('[data-way]'))) learn(S.pr.ways[x.dataset.way]);
     else if (t('[data-again]')) learn(S.pr.learn);
     else if (t('[data-practise]')) practise();
     else if (t('[data-quit]')) {
@@ -1197,11 +1223,15 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     $('#arrows').setAttribute('aria-pressed', S.arrows);
     draw();
   };
+  const setHome = (n) => {
+    S.home = n;
+    $$('#ver button').forEach((x) => x.setAttribute('aria-pressed', +x.dataset.v === n));
+  };
+  if (!big()) setHome(3);
   $('#ver').onclick = (e) => {
     const b = e.target.closest('button');
     if (!b) return;
-    S.home = +b.dataset.v;
-    $$('#ver button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+    setHome(+b.dataset.v);
     find(false);
     reset();
   };
@@ -1226,6 +1256,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const b = e.target.closest('button');
     if (!b) return;
     frame = b.dataset.s === 'phone';
+    setHome(frame ? 3 : 1);
     $$('#scr button').forEach((x) => x.setAttribute('aria-pressed', x === b));
     redo();
   };

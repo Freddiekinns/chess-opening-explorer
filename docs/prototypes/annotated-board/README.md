@@ -64,9 +64,12 @@ If the session can't update the artifact, send the owner the pictures. Leave the
 ### Waiting for the owner
 
 - [ ] **Which home page.** Home 1: the board is the home page, with openings
-      beside it. Home 2: browse first, and the board opens when you choose.
-      Suggested: Home 1 on computers and Home 2 on phones, because on a phone
-      the board pushes every opening off the screen.
+      beside it. Home 2: browse first, and the board opens when you choose. Home
+      3, phones only (2026-12-25): a smaller board with the kinds of game and
+      their openings to swipe through under it, and the same row again under an
+      opening's moves. It answers the owner: on a phone the board works well but
+      the other openings are hard to find. Suggested: Home 1 on computers and
+      Home 3 on phones, which are now the defaults.
 - [ ] **Tabs for plans, videos and studies.** They are leaning towards tabs but
       not sure. The other choice leaves them to the opening's full page. Options
       in the header switches between them.

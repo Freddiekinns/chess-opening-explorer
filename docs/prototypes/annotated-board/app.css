@@ -150,6 +150,15 @@ section.part{margin-top:22px}
 .phone .shelf .tiles{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:10px -16px 0;padding:0 16px;scroll-padding:16px;scroll-snap-type:x proximity}.phone .shelf .tile{flex:0 0 124px;scroll-snap-align:start}.phone .shelf .tile small{display:block}
 .phone .seg button span{display:none}.frame .seg button span{display:inline}
 .finding #home{display:none!important}
+/* home option 3: a smaller board, and the openings to swipe through in sight under it. The board grows once one is playing */
+:root:not(.phone) #ver [data-v="3"]{display:none}.phone .seg button{padding:0 10px}
+.both #board{transition:width .25s,height .25s}.phone.both.blank{--bs:round(down,clamp(248px,var(--vh) - 372px,var(--vw) - 32px),8px)}
+.both .start h1{font-size:18px}.phone.both #page.start{padding-top:10px}
+.chips{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;position:relative;margin:4px -16px 0;padding:0 16px}.chips button{flex:none;height:44px;color:var(--mute);font-size:15px;font-weight:500;white-space:nowrap;border-bottom:2px solid transparent}.chips button[aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--ink)}
+.phone.both .chips+.shelf{margin-top:0}.phone.both .shelf .tile{flex-basis:98px}.phone.both .shelf [data-style]{flex:none;align-self:flex-start;height:98px;padding:0 14px;font-size:15px;font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule2)}
+/* a short phone (iPhone SE): the kinds of game speak for themselves, so the heading is only read aloud */
+@media(max-height:600px){.phone.both.blank .start h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.phone.both.blank .strip{height:40px}.phone.both #page.start{padding-top:2px}}
+.both .links{margin-top:14px}.others{margin-top:28px}
 /* the same phone, shown on a computer */
 .frame{--vw:390px;--vh:min(780px,100dvh - 40px)}.frame body{display:grid;place-items:center;background:var(--over)}
 .frame #app{width:390px;height:var(--vh);min-height:0;display:block;overflow-y:auto;scrollbar-width:none;background:var(--bg);border-radius:26px;box-shadow:0 0 0 1px var(--rule2),0 16px 50px rgba(0,0,0,.4)}

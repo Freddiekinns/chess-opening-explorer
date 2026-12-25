@@ -94,9 +94,11 @@ harder before easier), one puzzle per solving move: the client tests on three
 and offers the rest to drill on. So it reads all four puzzle files (~2.6 MB).
 
 Two routes feed the end of a practice line (`?lab=lineend`), from the tree and
-the position shards, with nothing precomputed. `/api/openings/practice-ways/:fen?level=`
-answers up to three named lines that go on from it, by what the level plays
-(15%+ of 500+ games). `/api/openings/lines-from?moves=` lists the named lines 3–6
+the position shards, with nothing precomputed. `/api/openings/practice-ways/:fen?side=&level=` answers up to three named lines
+that go on from it, by what the level plays (15%+ of 500+ games). It never offers
+the learner a popular move scoring 10+ points under the best one (4.Nxe5 in the
+Blackburne-Kostić), and `sameOrder: false` marks a line whose page writes the
+moves in another order. `/api/openings/lines-from?moves=` lists the named lines 3–6
 plies past up to four runs of moves, for a common move the line doesn't answer;
 the client checks those against `/line-bands`.
 

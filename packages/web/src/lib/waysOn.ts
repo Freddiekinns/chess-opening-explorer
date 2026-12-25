@@ -15,27 +15,35 @@ export interface WayOn {
   moves: string[];
   /** The first move's share of the level's games, 0–1; null when it isn't a popular one. */
   share: number | null;
+  /** False when its page writes the moves in another order, so it starts from move 1. */
+  sameOrder: boolean;
 }
 
 /**
  * The ways on from the end of a line, asked for as practice opens so they are
  * there when the line ends. Undefined until they arrive; empty when there are
- * none or the request failed.
+ * none or the request failed. A new level keeps the last ones up until its own
+ * arrive, so the choices don't blink out under the learner.
  */
-export function useWaysOn(on: boolean, fen: string, level: string): WayOn[] | undefined {
-  const [got, setGot] = useState<{ key: string; ways: WayOn[] } | null>(null);
-  const key = `${level} ${fen}`;
+export function useWaysOn(
+  on: boolean,
+  fen: string,
+  side: 'white' | 'black',
+  level: string
+): WayOn[] | undefined {
+  const line = `${side} ${fen}`;
+  const [got, setGot] = useState<{ line: string; ways: WayOn[] } | null>(null);
   useEffect(() => {
     if (!on) return;
     let alive = true;
-    fetch(`/api/openings/practice-ways/${encodeURIComponent(fen)}?level=${level}`)
+    fetch(`/api/openings/practice-ways/${encodeURIComponent(fen)}?side=${side}&level=${level}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((body: { data?: WayOn[] } | null) => (Array.isArray(body?.data) ? body.data : []))
       .catch(() => [])
-      .then((ways) => alive && setGot({ key, ways }));
+      .then((ways) => alive && setGot({ line, ways }));
     return () => {
       alive = false;
     };
-  }, [on, fen, level, key]);
-  return on && got?.key === key ? got.ways : undefined;
+  }, [on, fen, side, level, line]);
+  return on && got?.line === line ? got.ways : undefined;
 }

@@ -4,12 +4,13 @@ import styles from './WaysOn.module.css';
 
 interface Props {
   /** The line just practised. */
-  name: string;
   moves: string[];
   side: 'white' | 'black';
   ways: WayOn[];
   branch: FinishBranch | null;
-  /** The shares are the learner's own level's, so they can be called that. */
+  /** The opponent's most played move from here, said when no way on starts with it. */
+  usual: { san: string; share: number } | null;
+  /** The shares are the learner's own level's, not all levels'. */
   ownLevel: boolean;
   onGo: (way: { fen: string; from: number; kind: 'on' | 'branch'; rank: number }) => void;
 }
@@ -28,57 +29,82 @@ const written = (from: number, sans: string[]) =>
  * (experiment, `?lab=lineend`). The owner, trying a version that simply carried
  * on, didn't notice that it had.
  */
-export default function WaysOn({ name, moves, side, ways, branch, ownLevel, onGo }: Props) {
-  if (ways.length === 0 && !branch) return null;
+export default function WaysOn({ moves, side, ways, branch, usual, ownLevel, onGo }: Props) {
   const end = moves.length;
   const mover = end % 2 === 0 ? 'white' : 'black';
   const opp = side === 'white' ? 'Black' : 'White';
-  const games = (share: number) => ` · ${pct(share)}${ownLevel ? ' at your level' : ' of games'}`;
+  const games = (share: number) => `${pct(share)}${ownLevel ? ' at your level' : ' of games'}`;
+  const note =
+    usual && !ways.some((w) => w.moves[0] === usual.san)
+      ? `${opp}'s most common move here, ${label(end, usual.san)} (${games(usual.share)}), has no named line to practise yet.`
+      : ways.length === 0 && !branch
+        ? 'No named line goes on from here yet.'
+        : null;
   return (
-    <ul className={styles.list}>
-      {ways.map((way, i) => (
-        <li key={way.fen}>
-          <button
-            type="button"
-            className={styles.way}
-            onClick={() => onGo({ fen: way.fen, from: end, kind: 'on', rank: i + 1 })}
-          >
-            <span className={styles.move}>
-              {mover === side ? 'You play' : `If ${opp} plays`}{' '}
-              <strong>{label(end, way.moves[0])}</strong>
-              {way.share !== null && games(way.share)}
-            </span>
-            <span className={styles.name}>
-              {way.name === name ? written(end, way.moves) : way.name}{' '}
-              <span aria-hidden="true">→</span>
-            </span>
-          </button>
-        </li>
-      ))}
-      {branch && (
-        <li>
-          <button
-            type="button"
-            className={styles.way}
-            onClick={() =>
-              onGo({
-                fen: branch.line.fen,
-                from: branch.ply,
-                kind: 'branch',
-                rank: ways.length + 1,
-              })
-            }
-          >
-            <span className={styles.move}>
-              What if {opp} plays <strong>{label(branch.ply, branch.san)}</strong>, not{' '}
-              {label(branch.ply, moves[branch.ply])}?{games(branch.share)}
-            </span>
-            <span className={styles.name}>
-              {branch.line.name} <span aria-hidden="true">→</span>
-            </span>
-          </button>
-        </li>
+    <>
+      {(ways.length > 0 || branch) && (
+        <ul className={styles.list}>
+          {ways.map((way, i) => (
+            <li key={way.fen}>
+              <button
+                type="button"
+                className={styles.way}
+                onClick={() =>
+                  onGo({
+                    fen: way.fen,
+                    from: way.sameOrder ? end : 0,
+                    kind: 'on',
+                    rank: i + 1,
+                  })
+                }
+              >
+                <span className={styles.move}>
+                  {mover === side ? 'You play' : `If ${opp} plays`}{' '}
+                  <strong>{label(end, way.moves[0])}</strong>
+                  {way.share !== null && ` · ${games(way.share)}`}
+                </span>
+                <span className={styles.name}>
+                  {way.name} <span aria-hidden="true">→</span>
+                </span>
+                {way.moves.length > 1 && (
+                  <span className={styles.move}>
+                    then {written(end + 1, way.moves.slice(1))}
+                    {!way.sameOrder && ', from move 1 in another order'}
+                  </span>
+                )}
+              </button>
+            </li>
+          ))}
+          {branch && (
+            <li>
+              <button
+                type="button"
+                className={styles.way}
+                onClick={() =>
+                  onGo({
+                    fen: branch.line.fen,
+                    from: branch.ply,
+                    kind: 'branch',
+                    rank: ways.length + 1,
+                  })
+                }
+              >
+                <span className={styles.move}>
+                  What if {opp} plays <strong>{label(branch.ply, branch.san)}</strong>, not{' '}
+                  {label(branch.ply, moves[branch.ply])}? · {games(branch.share)}
+                </span>
+                <span className={styles.name}>
+                  {branch.line.name} <span aria-hidden="true">→</span>
+                </span>
+                <span className={styles.move}>
+                  then {written(branch.ply + 1, branch.line.moves.slice(branch.ply + 1))}
+                </span>
+              </button>
+            </li>
+          )}
+        </ul>
       )}
-    </ul>
+      {note && <p className={styles.note}>{note}</p>}
+    </>
   );
 }

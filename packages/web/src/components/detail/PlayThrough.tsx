@@ -222,10 +222,8 @@ export default function PlayThrough({
   const [stage, setStage] = useState<Stage>('watch');
   // ── The end of the line (experiment, `?lab=lineend`) ──
   const lineEnd = !!onward;
-  const allWays = useWaysOn(lineEnd, fen, fileLevel);
-  // One move more, and the opponent's: the learner would have nothing new to play.
-  const teaches = moverAt(moves.length) === side;
-  const ways = (allWays ?? []).filter((w) => teaches || w.moves.length > 1);
+  const foundWays = useWaysOn(lineEnd, fen, side, level);
+  const ways = foundWays ?? [];
   // Looked up once the learner is past Watch, so it is there when the line ends.
   const practised = onward?.practised;
   const pastWatch = stage !== 'watch';
@@ -1061,14 +1059,17 @@ export default function PlayThrough({
     ) : null;
 
   const hasWays = ways.length > 0 || !!offBook;
-  const waysOn = lineEnd && (
+  // The opponent's usual move from the end, in case no way on starts with it.
+  const usual = moverAt(moves.length) !== side ? endRows[0] : undefined;
+  // Not before the ways are in: until then nothing can be said to be missing.
+  const waysOn = lineEnd && foundWays && (
     <WaysOn
-      name={name}
       moves={moves}
       side={side}
       ways={ways}
       branch={offBook}
-      ownLevel={level === fileLevel}
+      usual={usual ?? null}
+      ownLevel={level !== 'all'}
       onGo={(way) => {
         if (closing.current) return;
         closing.current = true;
@@ -1107,16 +1108,19 @@ export default function PlayThrough({
               <p className={playing && from === 0 ? styles.muted : undefined}>
                 {from > 0 && ply >= from && (
                   <>
-                    Going on into the <strong>{name}</strong>:{' '}
+                    Going on into the <strong>{name}</strong>
+                    {(ply > from || !playing) && ': '}
                   </>
                 )}
-                {playing
-                  ? ply > 0
-                    ? moveLabel(ply - 1, moves[ply - 1])
-                    : 'Starting…'
-                  : ply > 0
-                    ? `Paused after ${moveLabel(ply - 1, moves[ply - 1])}.`
-                    : 'Paused.'}
+                {playing && from > 0 && ply === from
+                  ? null
+                  : playing
+                    ? ply > 0
+                      ? moveLabel(ply - 1, moves[ply - 1])
+                      : 'Starting…'
+                    : ply > 0
+                      ? `Paused after ${moveLabel(ply - 1, moves[ply - 1])}.`
+                      : 'Paused.'}
               </p>
               <div className={styles.row}>
                 <button
@@ -1204,6 +1208,7 @@ export default function PlayThrough({
                 <button type="button" className={styles.ghost} onClick={startMemory}>
                   Play it again
                 </button>
+                {sideSwitch}
               </div>
               {(hasTest || ways.length > 0) && levelPicker(true)}
             </>

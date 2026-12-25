@@ -337,21 +337,27 @@ router.get('/play-through/:fen', (req, res) => {
 });
 
 /**
- * @route GET /api/openings/practice-ways/:fen?level=1400
- * @desc Where practice can go on from the end of a named line: up to three
- * named lines, by what the level plays (`?lab=lineend`). Empty when none has a name.
+ * @route GET /api/openings/practice-ways/:fen?side=white&level=1400
+ * @desc Where a learner's practice can go on from the end of a named line: up to
+ * three named lines, by what the level plays (`?lab=lineend`). Empty when none has a name.
  */
+const WAYS_LEVELS = [...playThrough.LEVELS, 'all'];
+
 router.get('/practice-ways/:fen', (req, res) => {
-  const level = req.query.level || '1400';
-  if (!playThrough.LEVELS.includes(level)) {
-    return res
-      .status(400)
-      .json({ success: false, error: `level must be one of ${playThrough.LEVELS.join(', ')}` });
+  const { side = 'white', level = '1400' } = req.query;
+  if (!WAYS_LEVELS.includes(level) || !['white', 'black'].includes(side)) {
+    return res.status(400).json({
+      success: false,
+      error: `level must be one of ${WAYS_LEVELS.join(', ')}, and side white or black`,
+    });
   }
-  const { fen } = req.params;
-  const moves = ecoService.loadECOData()[fen]?.moves;
+  const sources = {
+    tree: treeService,
+    stats: positionStats,
+    ecoData: ecoService.loadECOData(),
+  };
   res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
-  res.json({ success: true, data: waysOn(treeService, positionStats, fen, moves, level) });
+  res.json({ success: true, data: waysOn(sources, req.params.fen, side, level) });
 });
 
 /**

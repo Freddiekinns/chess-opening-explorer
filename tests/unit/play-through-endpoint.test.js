@@ -146,4 +146,13 @@ describe('GET /api/openings/play-through/:fen', () => {
     const res = await get(FRENCH, '1400');
     expect(res.headers['cache-control']).toMatch(/(^|[ ,])max-age=3600/);
   });
+
+  test('practice-ways takes a side and a level, and is empty for an unknown page', async () => {
+    const url = `/api/openings/practice-ways/${encodeURIComponent(FRENCH)}`;
+    const ok = await request(app).get(`${url}?side=black&level=all`);
+    expect(ok.status).toBe(200);
+    expect(ok.body.data).toEqual([]);
+    expect((await request(app).get(`${url}?side=red`)).status).toBe(400);
+    expect((await request(app).get(`${url}?level=masters`)).status).toBe(400);
+  });
 });

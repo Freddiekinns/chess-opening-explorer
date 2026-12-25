@@ -1652,8 +1652,14 @@ describe('PlayThrough (experiment prototype)', () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const OFF = ['e4', 'c6', 'Nf3', 'g6', 'd4', 'Bg7'];
     const WAYS = [
-      { fen: 'way-1', name: 'Caro-Kann: Classical', moves: ['dxe4', 'Nxe4', 'Bf5'], share: 0.62 },
-      { fen: 'way-2', name: 'Caro-Kann: Gurgenidze', moves: ['g6'], share: 0.2 },
+      {
+        fen: 'way-1',
+        name: 'Caro-Kann: Classical',
+        moves: ['dxe4', 'Nxe4', 'Bf5'],
+        share: 0.62,
+        sameOrder: true,
+      },
+      { fen: 'way-2', name: 'Caro-Kann: Gurgenidze', moves: ['g6'], share: 0.2, sameOrder: false },
     ];
 
     async function toTheEnd({
@@ -1729,19 +1735,32 @@ describe('PlayThrough (experiment prototype)', () => {
       });
     });
 
-    it("leaves out a way on that is only the opponent's move", async () => {
+    it('shows the moves each way goes through, and starts another order from move 1', async () => {
+      const { onGo } = await toTheEnd();
+      expect(screen.getByRole('button', { name: /Classical/ }).textContent).toContain(
+        'then 4.Nxe4 Bf5'
+      );
+      fireEvent.click(screen.getByRole('button', { name: /Gurgenidze/ }));
+      expect(onGo).toHaveBeenCalledWith(expect.objectContaining({ fen: 'way-2', from: 0 }));
+    });
+
+    it("asks for the learner's side, and says when the usual reply has no line", async () => {
       await toTheEnd({ extra: { initialSide: 'white' } });
-      // As White, the moves are played on the board, so end the line by hand.
       drop('e2', 'e4');
       await tick(600);
       drop('d2', 'd4');
       await tick(600);
       drop('b1', 'c3');
       await tick(600);
+      const urls = vi.mocked(global.fetch).mock.calls.map(([url]) => String(url));
+      expect(urls.some((u) => /practice-ways.*side=white/.test(u))).toBe(true);
       expect(screen.getByRole('button', { name: /Classical/ }).textContent).toContain(
         'If Black plays 3...dxe4'
       );
-      expect(screen.queryByRole('button', { name: /Gurgenidze/ })).toBeNull();
+      // The stats here have 3...Bf5 as the usual move.
+      expect(
+        screen.getByText(/Black's most common move here, 3\.\.\.Bf5 \(80% at your level\)/)
+      ).toBeTruthy();
     });
 
     it("offers a common move the line doesn't answer, without the puzzles first", async () => {
@@ -1754,16 +1773,10 @@ describe('PlayThrough (experiment prototype)', () => {
       );
     });
 
-    it('writes the moves out when the way on has the same name', async () => {
-      await toTheEnd({
-        ways: [{ ...WAYS[0], name: 'Caro-Kann Defense: Main Line' }],
-      });
-      expect(screen.getByRole('button', { name: /3\.\.\.dxe4 4\.Nxe4 Bf5/ })).toBeTruthy();
-    });
-
     it('leads back to the page when there is nowhere to go on to', async () => {
       await toTheEnd({ ways: [] });
       expect(screen.queryByText(/Where next/)).toBeNull();
+      expect(screen.getByText('No named line goes on from here yet.')).toBeTruthy();
       expect(screen.getByRole('button', { name: 'Back to the page' })).toBeTruthy();
     });
 

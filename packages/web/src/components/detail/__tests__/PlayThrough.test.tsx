@@ -1780,6 +1780,21 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(screen.getByRole('button', { name: 'Back to the page' })).toBeTruthy();
     });
 
+    // Cold tester, 2026-12-25: focus stayed in the move field below the choices,
+    // five Shift+Tabs away from them.
+    it('puts the keyboard at the choices when the last move was typed', async () => {
+      await toTheEnd({ line: ['e4', 'c6'], extra: { initialSide: 'black' } });
+      fireEvent.click(screen.getByRole('button', { name: 'Play it again' }));
+      await tick(600);
+      const box = screen.getByLabelText('Type your move');
+      act(() => box.focus());
+      fireEvent.change(box, { target: { value: 'c6' } });
+      fireEvent.submit(box);
+      expect(screen.getByText(/That's the end of the line/)).toBeTruthy();
+      expect(screen.queryByLabelText('Type your move')).toBeNull();
+      expect(document.activeElement?.tagName).toBe('SECTION');
+    });
+
     it('counts the line as played, and leaving from its end as no abandon', async () => {
       vi.mocked(trackEvent).mockClear();
       const { view } = await toTheEnd();

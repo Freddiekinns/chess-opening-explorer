@@ -1435,7 +1435,8 @@ export default function PlayThrough({
           </div>
         </>
       )}
-      {typedForm}
+      {/* Gone at the line's end, so focus goes to the panel and Tab to the choices. */}
+      {!atLineEnd.current && typedForm}
     </section>
   );
 

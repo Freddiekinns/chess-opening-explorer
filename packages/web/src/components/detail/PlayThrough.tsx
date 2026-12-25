@@ -1104,12 +1104,12 @@ export default function PlayThrough({
           )}
           {(playing || held) && (
             <>
-              {from > 0 && ply >= from && (
-                <p>
-                  Going on into the <strong className={styles.lead}>{name}</strong>
-                </p>
-              )}
-              <p className={playing ? styles.muted : undefined}>
+              <p className={playing && from === 0 ? styles.muted : undefined}>
+                {from > 0 && ply >= from && (
+                  <>
+                    Going on into the <strong>{name}</strong>:{' '}
+                  </>
+                )}
                 {playing
                   ? ply > 0
                     ? moveLabel(ply - 1, moves[ply - 1])
@@ -1171,13 +1171,10 @@ export default function PlayThrough({
             // The line stops here and says so; the puzzles are one choice among
             // the ways on, not a step before them.
             <>
-              <strong className={styles.lead}>
-                {mine.length === 0
-                  ? "That's the end of the line."
-                  : repeats === 0
-                    ? "That's the end of the line. You played it from memory, first go."
-                    : "That's the end of the line. You've played it all from memory."}
-              </strong>
+              <p>
+                <strong>That&apos;s the end of the line.</strong>
+                {hasWays && ' Where next?'}
+              </p>
               {waysOn}
               <div className={styles.row}>
                 {!noPuzzles && (

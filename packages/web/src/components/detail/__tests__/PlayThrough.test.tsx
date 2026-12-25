@@ -1716,7 +1716,7 @@ describe('PlayThrough (experiment prototype)', () => {
       const { onGo } = await toTheEnd();
       expect(screen.getByText(/That's the end of the line/)).toBeTruthy();
       const way = screen.getByRole('button', { name: /Caro-Kann: Classical/ });
-      expect(way.textContent).toContain('You play 3...dxe4 · 62% of games at your level');
+      expect(way.textContent).toContain('You play 3...dxe4 · 62% at your level');
       fireEvent.click(way);
       fireEvent.click(way);
       expect(onGo).toHaveBeenCalledTimes(1);
@@ -1747,9 +1747,7 @@ describe('PlayThrough (experiment prototype)', () => {
     it("offers a common move the line doesn't answer, without the puzzles first", async () => {
       const { onGo } = await toTheEnd({ ways: [], off: true });
       const way = screen.getByRole('button', { name: /Caro-Kann: 2\.Nf3 g6/ });
-      expect(way.textContent).toContain(
-        'What if White plays 2.Nf3, not 2.d4? · 35% of games at your level'
-      );
+      expect(way.textContent).toContain('What if White plays 2.Nf3, not 2.d4? · 35% at your level');
       fireEvent.click(way);
       expect(onGo).toHaveBeenCalledWith(
         expect.objectContaining({ fen: fensOf(OFF)[6], from: 2, kind: 'branch', rank: 1 })
@@ -1765,7 +1763,7 @@ describe('PlayThrough (experiment prototype)', () => {
 
     it('leads back to the page when there is nowhere to go on to', async () => {
       await toTheEnd({ ways: [] });
-      expect(screen.queryByText('Go on from here?')).toBeNull();
+      expect(screen.queryByText(/Where next/)).toBeNull();
       expect(screen.getByRole('button', { name: 'Back to the page' })).toBeTruthy();
     });
 

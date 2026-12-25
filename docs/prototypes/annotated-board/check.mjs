@@ -93,6 +93,7 @@ async function check() {
   const home = (name, width, height, option) => async () => {
     const p = await open(name, width, height);
     const root = option === 2 ? '#home' : '#page';
+    if (width < 600) await p.click('.proto summary');
     if (width < 600 || option > 1) await p.click(`#ver [data-v="${option}"]`);
     await p.waitForTimeout(300);
     await shot(p, `${name}-home`);
@@ -117,7 +118,7 @@ async function check() {
     await p.waitForTimeout(200);
     expect(
       `${name}: reset goes home`,
-      (await title(p)).startsWith('What kind of game'),
+      (await title(p)).startsWith('What kind of opening'),
       await title(p)
     );
     expect(
@@ -279,6 +280,44 @@ async function check() {
     expect('ways on: Stop leads to that line', (await title(p)) === name, await title(p));
   };
 
+  /* home 3: search is a box in sight, and its list can be filtered without typing */
+  const browse = async () => {
+    const p = await open('find', 390, 664);
+    expect('find: the box says what it is', await p.locator('#seek span').isVisible());
+    expect('find: beside the name of the site', await p.locator('.brand span').isVisible());
+    await shot(p, 'phone-3-home');
+    await p.click('[data-browse]');
+    expect('find: See all lists openings', (await p.locator('.hit').count()) > 10);
+    const typing = await p.evaluate(() => document.activeElement.id === 'q');
+    expect('find: and leaves the keyboard down', !typing);
+    await shot(p, 'phone-3-find');
+    await p.selectOption('#hits [data-f=style]', 'character:solid');
+    await p.selectOption('#hits [data-f=fam]', 'french');
+    const first = await p.locator('.hit span').first().textContent();
+    expect('find: solid French openings', first.startsWith('French Defense'), first);
+    await p.click('#hits [data-clear]');
+    await p.fill('#q', 'najdorf');
+    const named = await p.locator('.hit span').first().textContent();
+    expect('find: typing narrows the list', named.includes('Najdorf'), named);
+    await p.click('.hit');
+    await p.waitForTimeout(2600);
+    expect('find: a result opens', (await title(p)).includes('Najdorf'), await title(p));
+    await p.click('[data-star]');
+    await p.click('#reset');
+    expect('find: a starred opening is listed', (await p.locator('.mine .tile').count()) === 1);
+    await p.click('.links [data-paste]');
+    await p.fill('#pgn', '1. e4 e5 2. Nf3 Nc6 3. Bc4');
+    await p.click('[data-read]');
+    await p.waitForTimeout(300);
+    expect('find: a pasted game opens', (await title(p)) === 'Italian Game', await title(p));
+    await p.click('#reset');
+    await p.locator('.chips + .shelf [data-style]').click();
+    const style = await p.locator('#hits [data-f=style]').inputValue();
+    expect("find: a kind's See all filters the list", style === 'character:sharp', style);
+    const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    expect('find: nothing runs off the side', wide <= 0, `${wide}px`);
+  };
+
   /* home 3: whole openings show under the board without scrolling */
   const inSight = async () => {
     for (const [w, h] of [
@@ -339,8 +378,8 @@ async function check() {
     'computer-2': home('computer-2', 1440, 900, 2),
     'phone-1': home('phone-1', 390, 664, 1),
     'phone-2': home('phone-2', 390, 664, 2),
-    'phone-3': home('phone-3', 390, 664, 3),
     'openings in sight': inSight,
+    'find without typing': browse,
     opening,
     'out of book': outOfBook,
     board,

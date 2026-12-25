@@ -55,7 +55,9 @@ If the session can't update the artifact, send the owner the pictures. Leave the
 - A reset button.
 - **On a phone (2026-12-25):** the filters are boxes like the site's own, not
   underlined words, and Practice shows as soon as there is a move to remember.
-- Search on a phone is a magnifying glass.
+- "Opening Book" stays in sight on every screen, and the home page asks about
+  openings, not games (2026-12-25).
+- Search on a phone is a box, not a magnifying glass (2026-12-25).
 - The home rows by kind of game ("Attack from the start", "Keep it solid"...)
   stay. The King's Gambit is too wild for "Attack from the start", so it is
   under "Risk a pawn".
@@ -68,8 +70,10 @@ If the session can't update the artifact, send the owner the pictures. Leave the
       3, phones only (2026-12-25): a smaller board with the kinds of game and
       their openings to swipe through under it, and the same row again under an
       opening's moves. It answers the owner: on a phone the board works well but
-      the other openings are hard to find. Suggested: Home 1 on computers and
-      Home 3 on phones, which are now the defaults.
+      the other openings are hard to find. Search there is a box in the header,
+      not an icon, and See all lists every opening with the filters, so nobody
+      has to type. Suggested: Home 1 on computers and Home 3 on phones, which
+      are now the defaults.
 - [ ] **Tabs for plans, videos and studies.** They are leaning towards tabs but
       not sure. The other choice leaves them to the opening's full page. Options
       in the header switches between them.

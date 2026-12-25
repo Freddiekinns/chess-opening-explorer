@@ -153,11 +153,21 @@ section.part{margin-top:22px}
 /* home option 3: a smaller board, and the openings to swipe through in sight under it. The board grows once one is playing */
 :root:not(.phone) #ver [data-v="3"]{display:none}.phone .seg button{padding:0 10px}
 .both #board{transition:width .25s,height .25s}.phone.both.blank{--bs:round(down,clamp(248px,var(--vh) - 372px,var(--vw) - 32px),8px)}
-.both .start h1{font-size:18px}.phone.both #page.start{padding-top:10px}
+.both .start h1{font-size:clamp(15px,var(--vw)*.042,17px)}.phone.both #page.start{padding-top:10px}
 .chips{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;position:relative;margin:4px -16px 0;padding:0 16px}.chips button{flex:none;height:44px;color:var(--mute);font-size:15px;font-weight:500;white-space:nowrap;border-bottom:2px solid transparent}.chips button[aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--ink)}
 .phone.both .chips+.shelf{margin-top:0}.phone.both .shelf .tile{flex-basis:98px}.phone.both .shelf [data-style]{flex:none;align-self:flex-start;height:98px;padding:0 14px;font-size:15px;font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule2)}
+/* search is a box you can see, not an icon to work out */
+#seek span{display:none}.phone.both .brand{margin-right:12px;gap:6px;white-space:nowrap}
+.phone.both #seek{display:flex;align-items:center;gap:7px;flex:1;height:36px;margin-right:42px;padding:0 9px;border:1px solid var(--rule2);border-radius:8px;background:var(--lift);color:var(--soft);font-size:14px;white-space:nowrap;overflow:hidden}.phone.both #seek span{display:block;overflow:hidden;text-overflow:ellipsis}.phone.both #seek svg{flex:none;width:17px;height:17px}
+.phone:not(.frame) #tools{right:0;gap:0}.phone:not(.frame):not(.both) #seek{margin-right:38px}
+.phone:not(.frame) .proto summary{width:44px;height:48px;display:grid;place-items:center}.phone:not(.frame) .proto summary span{display:none}.phone:not(.frame) .proto summary::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--mute);box-shadow:0 -7px var(--mute),0 7px var(--mute)}.phone:not(.frame) .proto>div{right:8px}.phone:not(.frame) .proto #ver{justify-self:start}.phone:not(.frame) .proto #ver button span{display:inline}
+.frame.both #seek{margin-right:0}
+.ask{display:flex;align-items:center;justify-content:space-between;gap:12px}.ask button{flex:none;height:44px;margin:-10px 0;font-size:15px;color:var(--soft);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule2)}
+.both.finding #hits{padding:4px 16px 24px}.both.finding #hits .filters{margin:4px 0 8px}.both.finding #hits p{padding:4px 0 8px;font-size:14px}
+.both.finding #hits .hit{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;padding:8px 0}.hit svg{width:56px;height:56px;border-radius:2px}.hit span{line-height:1.3;font-weight:500}.hit small{display:block;margin-top:2px;font-size:13px;font-weight:400;color:var(--mute)}
+.both.finding #hits [data-clear]{width:auto;padding:0;border:0;text-decoration:underline;text-underline-offset:4px}.both.finding #hits .btn{width:100%;margin-top:14px;border:1px solid var(--rule2);border-radius:6px;text-align:center}
 /* a short phone (iPhone SE): the kinds of game speak for themselves, so the heading is only read aloud */
-@media(max-height:600px){.phone.both.blank .start h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.phone.both.blank .strip{height:40px}.phone.both #page.start{padding-top:2px}}
+@media(max-height:600px){.phone.both.blank .ask{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.phone.both.blank .strip{height:40px}.phone.both #page.start{padding-top:2px}}
 .both .links{margin-top:14px}.others{margin-top:28px}
 /* the same phone, shown on a computer */
 .frame{--vw:390px;--vh:min(780px,100dvh - 40px)}.frame body{display:grid;place-items:center;background:var(--over)}

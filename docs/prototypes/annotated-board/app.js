@@ -64,6 +64,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   function fit() {
     root.classList.toggle('phone', small.matches || frame);
     root.classList.toggle('frame', frame && !small.matches);
+    /* a real phone has no room for the prototype's own switches: they go in its menu */
+    (small.matches ? $('.proto>div') : $('#tools')).prepend($('#ver'));
   }
   const hold = () => {
     if (!big()) sc().scrollTop = Math.min(sc().scrollTop, 48);
@@ -816,7 +818,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     return `<div class="tiles">${c.flatMap((o, i) => o.filter(([, l]) => l !== S.line.join(' ')).map((x) => tile(...x, i, SIDES[i + 1][1]))).join('')}${seeAll(g)}</div>`;
   };
   const swipe = () =>
-    `<div class="chips" role="group" aria-label="Kind of game">${KINDS.map(([t], i) => `<button data-kind="${i}" aria-pressed="${i === S.kind}">${t}</button>`).join('')}</div><section class="shelf">${shelf()}</section>`;
+    `<div class="chips" role="group" aria-label="Kind of opening">${KINDS.map(([t], i) => `<button data-kind="${i}" aria-pressed="${i === S.kind}">${t}</button>`).join('')}</div><section class="shelf">${shelf()}</section>`;
   /* bring the chosen kind into view without moving the page */
   const chip = () => {
     const x = $('.chips [aria-pressed=true]');
@@ -828,12 +830,12 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     if (S.home === 2)
       return `<h1>Play your own moves</h1><p>Move a piece, or start with one of these.</p>${first}<p class="full"><button data-reset>Back to all openings</button></p>`;
     if (both())
-      return `<h1>What kind of game do you want?</h1>${busy() ? '' : swipe()}${starred()}${links()}${filters()}${busy() ? results() : first}`;
-    return `<h1>What kind of game do you want?</h1><p>Play a move on the board, or pick an opening to see it played.</p>${links()}${starred()}${filters()}${busy() ? results() : `<div class="kinds"><span class="hd hd0"></span><span class="hd">As White</span><span class="hd">Against 1.e4</span><span class="hd">Against 1.d4</span>${KINDS.map(([t, d, g, ...c]) => `<div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div>${c.map((o, i) => tile(...o[0], i)).join('')}`).join('')}</div>${first}`}`;
+      return `<div class="ask"><h1>What kind of opening do you want?</h1><button data-browse>See all</button></div>${swipe()}${starred()}${links()}${first}`;
+    return `<h1>What kind of opening do you want to explore?</h1><p>Play a move on the board, or pick an opening to see it played.</p>${links()}${starred()}${filters()}${busy() ? results() : `<div class="kinds"><span class="hd hd0"></span><span class="hd">As White</span><span class="hd">Against 1.e4</span><span class="hd">Against 1.d4</span>${KINDS.map(([t, d, g, ...c]) => `<div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div>${c.map((o, i) => tile(...o[0], i)).join('')}`).join('')}</div>${first}`}`;
   }
   /* option 2: browse first, and the board opens when you choose something */
   function gallery() {
-    return `<div class="wrap"><div class="hero"><h1>What kind of game do you want?</h1><p>Pick an opening to see it played, or find one by name.</p><div class="slot">${big() ? '' : '<button class="field" data-seek>Find an opening</button>'}</div>${links('<button data-free>Play on the board</button>')}</div>${starred()}${filters()}${
+    return `<div class="wrap"><div class="hero"><h1>What kind of opening do you want to explore?</h1><p>Pick an opening to see it played, or find one by name.</p><div class="slot">${big() ? '' : '<button class="field" data-seek>Find an opening</button>'}</div>${links('<button data-free>Play on the board</button>')}</div>${starred()}${filters()}${
       busy()
         ? results()
         : `<div class="cols"><span></span><div><span>As White</span><span>Against 1.e4</span><span>Against 1.d4</span></div></div>${KINDS.map(([t, d, g, ...c]) => `<section class="shelf"><div class="kind"><h2>${t}</h2><p>${d}</p>${seeAll(g)}</div><div class="tiles">${c.flatMap((o, i) => o.map((x) => tile(...x, i, SIDES[i + 1][1]))).join('')}</div></section>`).join('')}`
@@ -1080,8 +1082,10 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         k = S.line.slice(0, n).join(' ');
       S.stars.has(k) ? S.stars.delete(k) : S.stars.set(k, [titleAt(n), S.flip]);
       show(0);
-    } else if ((x = t('[data-style]'))) {
+    } else if (t('[data-browse]')) find(true, false);
+    else if ((x = t('[data-style]'))) {
       S.f = { side: '', style: x.dataset.style, fam: '', n: 12 };
+      if (both()) return find(true, false);
       show(0);
       toFilters();
     } else if (t('[data-clear]')) {
@@ -1232,6 +1236,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const b = e.target.closest('button');
     if (!b) return;
     setHome(+b.dataset.v);
+    $('.proto').open = false;
     find(false);
     reset();
   };
@@ -1278,13 +1283,14 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   });
   const hits = $('#hits');
   let found = [];
-  function find(on) {
+  /* typing: someone tapped the box to write in it, so bring the keyboard up. Browsing leaves it down */
+  function find(on, typing = true) {
     root.classList.toggle('finding', on);
     $('#q').value = '';
     hits.hidden = true;
     if (on) {
       sc().scrollTop = 0;
-      $('#q').focus();
+      if (typing) $('#q').focus();
       $('#q').oninput({ target: $('#q') });
     }
   }
@@ -1300,6 +1306,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
           .normalize('NFD')
           .replace(/[\u0300-\u036f]/g, '');
     const f = flat(q);
+    if (both() && root.classList.contains('finding')) return browse(q.length < 2 ? '' : f, flat);
     const idea = q.length < 2 && root.classList.contains('finding');
     found = idea
       ? KINDS.flatMap(([, , , ...c]) => c.map(([[n, l]]) => ({ n, l: l.split(' ') })))
@@ -1320,16 +1327,46 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
             .join('')
         : '<p class="soft">No opening with that name.</p>');
   };
+  /* Home 3: every opening, most played first, to filter or to type into. Neither needs the other */
+  function browse(f, flat) {
+    const all = (busy() || !f ? found$() : NAMES)
+      .filter((r) => !f || flat(r.n).includes(f))
+      .sort((a, b) => (f ? flat(b.n).startsWith(f) - flat(a.n).startsWith(f) : 0) || b.t - a.t);
+    found = all
+      .slice(0, S.f.n + 12)
+      .map((r) => ({ ...r, l: typeof r.l === 'string' ? r.l.split(' ') : r.l }));
+    hits.hidden = false;
+    hits.innerHTML = `${filters()}<p class="soft">${all.length ? `${all.length} opening${all.length > 1 ? 's' : ''}, most played first` : 'Nothing matches. Try clearing a filter or a shorter name.'}</p>${found
+      .map(
+        (r, i) =>
+          `<button class="hit" data-i="${i}">${mini(r.l.join(' '), blacks(r))}<span>${esc(r.n)}<small>${count(r.t)} games</small></span></button>`
+      )
+      .join(
+        ''
+      )}${all.length > found.length ? '<button class="btn" data-morefound>Show more</button>' : ''}`;
+  }
+  const again = () => $('#q').oninput({ target: $('#q') });
+  hits.addEventListener('change', (e) => {
+    S.f = { ...S.f, [e.target.dataset.f]: e.target.value, n: 12 };
+    again();
+  });
+  /* whose side the board is seen from */
+  const blacks = (r) =>
+    r.s === 'e' || r.s === 'd'
+      ? true
+      : /defen[sc]e|sicilian/i.test(split(r.n)[0]) || (r.l.length % 2 === 0 && r.l.length < 3);
   const pick = (r) => {
     if (!r) return;
     find(false);
     $('#q').blur();
-    open(
-      r.l,
-      /defen[sc]e|sicilian/i.test(split(r.n)[0]) || (r.l.length % 2 === 0 && r.l.length < 3)
-    );
+    open(r.l, blacks(r));
   };
-  hits.onclick = (e) => pick(found[e.target.closest('button')?.dataset.i]);
+  hits.onclick = (e) => {
+    if (e.target.closest('[data-clear]')) S.f = { side: '', style: '', fam: '', n: 12 };
+    else if (e.target.closest('[data-morefound]')) S.f.n += 24;
+    else return pick(found[e.target.closest('button')?.dataset.i]);
+    again();
+  };
   $('#q').onkeydown = (e) => {
     if (e.key === 'Enter' && e.target.value.trim().length > 1) pick(found[0]);
     if (e.key === 'Escape') find(false);

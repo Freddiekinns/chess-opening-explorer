@@ -54,8 +54,7 @@ If the session can't update the artifact, send the owner the pictures. Leave the
   "rare". A move we have no numbers for is "Out of book".
 - A reset button.
 - **On a phone (2026-12-25):** the filters are boxes like the site's own, not
-  underlined words, and Practice shows from the second move, so two-move
-  openings such as the French have it too.
+  underlined words, and Practice shows as soon as there is a move to remember.
 - Search on a phone is a magnifying glass.
 - The home rows by kind of game ("Attack from the start", "Keep it solid"...)
   stay. The King's Gambit is too wild for "Attack from the start", so it is
@@ -75,6 +74,12 @@ If the session can't update the artifact, send the owner the pictures. Leave the
       and the missing Practice button, both changed since. Look again.
 - [ ] **Video pictures in Watch.** Shown by default; Options hides them to
       compare. Suggested: keep them, in Watch only.
+- [ ] **The end of a practice line** (2026-12-25, the idea in PR #311). It says
+      the line has ended and offers up to three named lines: popular moves from
+      here, as arrows too, and one move they might have played instead. Choosing
+      one plays its new moves, then asks for the whole line from memory. No
+      puzzles here: the owner asked for practice to be separate from them in
+      some way.
 - [ ] Whether this replaces the current home page. They raised it and like it;
       #304 had left that for later, once people use the explorer.
 

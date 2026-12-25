@@ -98,6 +98,9 @@ section.part{margin-top:22px}
 /* practice: a score sheet you fill back in */
 .sheet{display:grid;grid-template-columns:44px 1fr 1fr;max-width:380px;margin-top:18px;border-top:1px solid var(--rule)}.sheet>*{padding:7px 0;border-bottom:1px solid var(--rule);min-height:39px}.sheet>span{color:var(--mute);font-size:14px}.sheet .gap::after{content:'';display:block;width:56px;height:2px;margin-top:17px;background:var(--rule2)}
 .say{margin-top:18px;font-size:17px;min-height:2.9em}
+.ways-on{margin-top:8px;border-top:1px solid var(--rule);max-width:560px}.ways-on button{position:relative;display:block;width:100%;min-height:60px;padding:9px 28px 9px 0;border-bottom:1px solid var(--rule)}.ways-on button:hover{background:var(--lift);box-shadow:-10px 0 var(--lift),10px 0 var(--lift)}
+.ways-on span{display:block;font-size:14px;color:var(--soft)}.ways-on b{color:var(--ink)}.ways-on i{font-style:normal;color:var(--mute);white-space:nowrap}.ways-on strong{display:block;line-height:1.35}.ways-on button::after{content:'';position:absolute;right:6px;top:calc(50% - 5px);width:8px;height:8px;border:solid var(--soft);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.ended .say{min-height:0;margin-top:8px}
 .pin{grid-column:1/-1}
 
 .site,.lk em{display:none}.lk em{font-style:normal}
@@ -128,6 +131,7 @@ section.part{margin-top:22px}
 .phone .kinds{grid-template-columns:repeat(3,1fr);gap:8px 12px;--mini:none}.phone .kinds .hd0{display:none}.phone .kinds .kind{grid-column:1/-1;margin-top:18px}
 .phone .mem{display:flex;flex-direction:column}.phone .mem .sheet,.phone .mem .soft{display:none}.phone .mem .say{margin-top:6px;font-size:16px;min-height:1.5em}.phone .mem .go{margin-top:6px;padding-top:0;border:0}.phone .mem .go button{min-height:44px}
 .phone .site{position:sticky;bottom:0;z-index:25;height:calc(56px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);display:flex;background:var(--lift);border-top:1px solid var(--rule)}.site a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11px;line-height:1;font-weight:500;color:var(--soft);text-decoration:none}.site a.on{color:var(--var)}.site svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.phone.ended .left{position:static}.phone .mem .ways-on{margin-top:8px}.phone.ended .mem .go{margin-top:10px}
 .phone.drill .site{display:none}
 .phone #tools{height:48px;right:52px;gap:12px}.phone:not(.frame) #scr{display:none}.phone .seg button{height:30px}
 .finding header .brand,.finding #seek,.finding main,.finding .site,.finding:not(.frame) #tools{display:none!important}

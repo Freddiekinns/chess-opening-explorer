@@ -178,7 +178,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         const [x, y] = xy(q);
         over += `<circle cx="${x + 0.5}" cy="${y + 0.5}" r=".45" fill="none" stroke="#5f7a2e" stroke-width=".07"/>`;
       });
-    } else if (S.arrows && !S.pr && !S.peek && !S.sel) {
+    } else if (S.arrows && (!S.pr || S.pr.done) && !S.peek && !S.sel) {
       const on = {};
       let list = rows.filter((r) => r.p >= 3).slice(0, 5);
       const h = rows.find((r) => r.san === hot);
@@ -220,7 +220,12 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   };
   let drag = null;
   $('#board').onpointerdown = (e) => {
-    if (S.pr?.wait || S.pr?.done) return;
+    if (S.pr?.done) {
+      const w = S.pr.ways.filter((w) => w.to === point(e));
+      if (w.length === 1) learn(w[0]);
+      return;
+    }
+    if (S.pr?.wait) return;
     S.peek = null;
     const q = point(e),
       g = shown();
@@ -430,7 +435,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   /* ---------- the page ---------- */
   const atHome = () => S.home === 2 && !S.line.length && !S.free;
   function show(m) {
-    root.classList.remove('drill');
+    root.classList.remove('drill', 'ended');
     root.classList.toggle('blank', !S.i);
     root.classList.toggle('gallery', atHome());
     $('#seek').before($('.find'));
@@ -474,7 +479,7 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   function strip() {
     const P = $('#prac');
     P.textContent = S.pr ? 'Stop' : 'Practice';
-    P.classList.toggle('off', S.pr ? S.pr.done : S.i < 2 || !rec(S.i));
+    P.classList.toggle('off', S.pr ? !!S.pr.done : S.i < (S.flip ? 2 : 1) || !rec(S.i));
     P.disabled = P.classList.contains('off');
     $('#back').disabled = S.pr ? true : !S.i;
     $('#fwd').disabled = S.pr ? true : S.i >= S.line.length;
@@ -840,8 +845,15 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
         : p < P.n
           ? `<b>${esc(S.line[p])}</b>`
           : '<span class="gap"></span>';
-    $('#page').innerHTML =
-      `<h1>From memory</h1><p class="soft">${esc(titleAt(P.was))}</p><div class="sheet"><span></span><span>White</span><span>Black</span>${Array.from({ length: Math.ceil(P.was / 2) }, (_, k) => `<span>${k + 1}</span>${cell(2 * k)}${cell(2 * k + 1)}`).join('')}</div><p class="say" aria-live="polite">${esc(P.msg)}</p><div class="go">${P.done ? '<button class="btn" data-quit>Back to the opening</button><button data-practise>Go again</button>' : '<button data-tell>Show me the move</button>'}</div>`;
+    const sheet = `<div class="sheet"><span></span><span>White</span><span>Black</span>${Array.from({ length: Math.ceil(P.was / 2) }, (_, k) => `<span>${k + 1}</span>${cell(2 * k)}${cell(2 * k + 1)}`).join('')}</div>`,
+      say = `<p class="say" aria-live="polite">${esc(P.msg)}</p>`,
+      name = esc(titleAt(P.was));
+    root.classList.toggle('ended', !!P.done);
+    $('#page').innerHTML = P.learn
+      ? `<h1>${name}</h1>${say}${sheet}<div class="go">${P.n < P.was ? '' : '<button class="btn" data-practise>Play it from memory</button><button data-again>Watch again</button>'}</div>`
+      : P.done
+        ? `<h1>End of the line${P.ways.length ? '. Where next?' : ''}</h1>${say}${P.ways.length ? `<div class="ways-on">${P.ways.map(wayOn).join('')}</div>` : '<p>No popular named line goes on from here.</p>'}${sheet}<div class="go"><button data-quit>Back to the opening</button><button data-practise>Go again</button></div>`
+        : `<h1>From memory</h1><p class="soft">${name}</p>${sheet}${say}<div class="go"><button data-tell>Show me the move</button></div>`;
     hold();
   }
   const mine = () => S.pr.n % 2 === (S.flip ? 1 : 0);
@@ -849,10 +861,11 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
     const P = S.pr;
     if (P.n >= P.was) {
       P.done = true;
-      P.msg = P.slip.length
-        ? `That's the line. Worth another look: ${P.slip.join(', ')}.`
-        : "That's the line, with nothing missed.";
+      P.msg = `${titleAt(P.was)}, ${P.slip.length ? `from memory. Worth another look: ${P.slip.join(', ')}` : 'with nothing missed'}.`;
+      P.ways = waysOn();
+      rows = P.ways.filter((w) => w.to);
       page();
+      draw();
       return;
     }
     if (mine()) return;
@@ -894,6 +907,91 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
   function tell() {
     const m = new Chess(S.pr.g.fen()).move(S.line[S.pr.n]);
     art = { a: [m.from + m.to] };
+  }
+
+  /* ---------- the end of a line: named lines that go on from it (#311) ---------- */
+  const ours = (p) => p % 2 === (S.flip ? 1 : 0);
+  const known = (line) => POS.get(key(at(99, line).fen()));
+  /* the popular moves from here that lead to a named position. Ours must also score within 10 points of the best */
+  function popular(line, least) {
+    const r = known(line),
+      s = r && lv(r.s);
+    if (!s || s[0] < 500) return [];
+    const L = r.m
+      .map(([san, ...a]) => {
+        const v = lv(a);
+        if (!v) return null;
+        const won = line.length % 2 ? v[0] - v[1] - v[2] : v[1];
+        return { san, share: v[0] / s[0], score: (won + v[2] / 2) / v[0] };
+      })
+      .filter((m) => m && m.share >= least);
+    const best = Math.max(...L.map((m) => m.score));
+    return L.filter(
+      (m) => (!ours(line.length) || best - m.score <= 0.1) && known([...line, m.san])?.n
+    ).sort((a, b) => b.share - a.share);
+  }
+  /* play the most popular named moves until the line is worth practising: two to six more */
+  function carry(from, m) {
+    let line = [...from, m.san];
+    while (line.length < from.length + 6) {
+      if (line.length >= Math.max(8, from.length + 2)) break;
+      const next = popular(line, 0.15)[0];
+      if (!next) break;
+      line = [...line, next.san];
+    }
+    let name = '';
+    for (let n = line.length; n && !name; n--) name = good(known(line.slice(0, n))?.n);
+    const fresh = line.filter((_, p) => p > from.length - 1 && ours(p)).length;
+    return { ...m, from0: from.length, line, name, fresh };
+  }
+  function waysOn() {
+    const now = S.line.slice(0, S.pr.was),
+      g = at(now.length);
+    let what = null;
+    /* and one move they might have played instead, the latest first */
+    for (let p = now.length - 1; p > 1 && !what; p--)
+      if (!ours(p))
+        what = popular(now.slice(0, p), 0.1)
+          .filter((m) => m.san !== now[p])
+          .map((m) => ({ ...carry(now.slice(0, p), m), not: now[p] }))
+          .find((w) => w.fresh > 1);
+    const on = popular(now, 0.15)
+      .map((m) => carry(now, m))
+      .filter((w) => w.fresh)
+      .slice(0, what ? 2 : 3)
+      .map((w) => {
+        const d = new Chess(g.fen()).move(w.san);
+        return { ...w, from: d.from, to: d.to, p: Math.round(w.share * 100) };
+      });
+    return what ? [...on, what] : on;
+  }
+  const wayOn = (w, i) => {
+    const them = S.flip ? 'White' : 'Black',
+      m = `<b>${esc(num(w.from0, w.san))}</b>`;
+    return `<button data-way="${i}"><span>${w.not ? `What if ${them} plays ${m}, not ${esc(num(w.from0, w.not))}?` : ours(w.from0) ? `You play ${m}` : `If ${them} plays ${m}`} <i>${Math.round(w.share * 100)}%${S.lv < 4 ? ' at your level' : ' of games'}</i></span><strong>${w.name === titleAt(S.pr.was) ? 'Further into the ' : ''}${esc(w.name)}</strong></button>`;
+  };
+  /* a line can't be remembered before it has been seen: play the new moves, then ask for all of it */
+  function learn(w) {
+    run++;
+    clear();
+    S.line = w.line;
+    S.i = w.line.length;
+    const P = (S.pr = { learn: w, n: w.from0, g: at(w.from0), was: S.i, wait: true, slip: [] });
+    const text = w.line
+      .slice(w.from0)
+      .map((s, i) => (i && (w.from0 + i) % 2 ? s : num(w.from0 + i, s)))
+      .join(' ');
+    P.msg = `New moves: ${text}.`;
+    page();
+    board();
+    const step = () => {
+      if (S.pr !== P) return;
+      const m = P.g.move(S.line[P.n++]);
+      page();
+      board(m);
+      if (P.n < P.was) setTimeout(step, 900);
+    };
+    setTimeout(step, 900);
   }
 
   /* ---------- pointing, clicking, keys ---------- */
@@ -972,6 +1070,8 @@ import { Chess } from 'https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/esm/ches
       S.f.n += 24;
       show(0);
     } else if ((x = t('.tile'))) open(x.dataset.line.split(' '), x.dataset.flip);
+    else if ((x = t('[data-way]'))) learn(S.pr.ways[x.dataset.way]);
+    else if (t('[data-again]')) learn(S.pr.learn);
     else if (t('[data-practise]')) practise();
     else if (t('[data-quit]')) {
       S.pr = null;

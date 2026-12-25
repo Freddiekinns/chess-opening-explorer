@@ -214,7 +214,9 @@ async function check() {
         );
     }
     await p.waitForTimeout(700);
-    expect('practice finishes', (await p.textContent('.say')).startsWith("That's the line"));
+    expect('practice says the line has ended', (await title(p)).startsWith('End of the line'));
+    expect('and offers ways on', (await p.locator('[data-way]').count()) > 0);
+    await shot(p, 'practice-end');
     await p.click('[data-quit]');
     expect(
       'and leads back to the opening',
@@ -253,6 +255,30 @@ async function check() {
     await shot(p, 'phone-practice');
   };
 
+  /* 1.e4 is one move: practise it, take a way on, watch the new moves, start again from memory */
+  const waysOn = async () => {
+    const p = await open('ways on', 390, 664, 'e4');
+    const tap = async (sq) => p.touchscreen.tap(...(await square(p, sq)));
+    await p.click('#prac');
+    await tap('e2');
+    await tap('e4');
+    await p.waitForTimeout(300);
+    const ways = await p.locator('[data-way]').allTextContents();
+    expect('ways on: 1.e4 offers 1...e5 first', ways[0]?.includes('1...e5'), ways[0]);
+    await shot(p, 'phone-end');
+    await tap('e5');
+    await p.waitForTimeout(400);
+    const name = await title(p);
+    expect('ways on: tapping an arrow opens a longer line', ways[0].endsWith(name), name);
+    await shot(p, 'phone-learn');
+    await p.click('[data-practise]', { timeout: 9000 });
+    await p.waitForTimeout(300);
+    expect('ways on: then all of it from memory', (await title(p)) === 'From memory');
+    await p.click('#prac');
+    await p.waitForTimeout(200);
+    expect('ways on: Stop leads to that line', (await title(p)) === name, await title(p));
+  };
+
   /* play hundreds of random moves and look for broken text or layout */
   const wander = (name, width, height) => async () => {
     const p = await open(name, width, height, 'e4');
@@ -287,6 +313,7 @@ async function check() {
     'out of book': outOfBook,
     board,
     practice,
+    'ways on': waysOn,
     phone,
     'wander-computer': wander('wander-computer', 1366, 768),
     'wander-phone': wander('wander-phone', 360, 640),

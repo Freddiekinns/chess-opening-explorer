@@ -35,9 +35,8 @@ interface OpeningPanelProps {
   position: BoardPosition | null;
   /** The opening's name when the last position already gave it. */
   expectedName?: string;
-  /** For a suggested opening: two sentences to show before its overview, and the
-   *  name on its tile, where that isn't the site's. */
-  suggested?: { idea: string; label?: string };
+  /** The name on a suggested opening's tile, where that isn't the site's. */
+  label?: string;
   failed: boolean;
   onRetry: () => void;
   /** Moves played to get here. */
@@ -357,7 +356,7 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
     <div className={styles.panel} data-testid="opening-panel">
       <div className={styles.head}>
         <h2 className={styles.name} tabIndex={-1}>
-          <Title name={props.suggested?.label ?? opening.name} />
+          <Title name={props.label ?? opening.name} />
         </h2>
         <button
           type="button"
@@ -373,10 +372,7 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
 
       {opening.description && (
         <div className={styles.overview}>
-          <p className={open ? undefined : styles.clamped}>
-            {props.suggested?.idea ?? opening.description}
-          </p>
-          {open && props.suggested && <p>{opening.description}</p>}
+          <p className={open ? undefined : styles.clamped}>{opening.description}</p>
           {open && <StyleTags profile={opening.style_profile} showPlans size="sm" />}
           <button
             type="button"

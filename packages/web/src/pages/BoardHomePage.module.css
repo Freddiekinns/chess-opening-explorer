@@ -151,29 +151,36 @@
   font-size: var(--text-md);
 }
 
-.links {
+.ways {
   display: flex;
-  gap: var(--space-5);
-  margin-top: var(--space-1);
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
 }
 
-.links button,
-.rowHead a {
-  min-height: 44px;
-  padding: 0;
-  border: 0;
+.ways > * {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 40px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
   background: none;
   color: var(--color-text-primary);
-  font-size: var(--text-md);
-  text-decoration: underline;
-  text-decoration-color: var(--border-strong);
-  text-underline-offset: 4px;
+  font: inherit;
+  font-size: var(--text-base);
+  text-decoration: none;
+  white-space: nowrap;
   cursor: pointer;
 }
 
-.links button:hover,
-.rowHead a:hover {
-  text-decoration-color: currentColor;
+.ways > *:hover {
+  border-color: var(--border-strong);
+}
+
+.ways svg {
+  color: var(--color-text-secondary);
 }
 
 .repertoire {
@@ -195,8 +202,16 @@
 
 .rowHead a {
   min-height: 36px;
+  color: var(--color-text-primary);
   font-size: var(--text-base);
   line-height: 36px;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 4px;
+}
+
+.rowHead a:hover {
+  text-decoration-color: currentColor;
 }
 
 .saved {
@@ -263,11 +278,12 @@
 @media (max-width: 767px) {
   .page {
     /* The bar, the controls, the tabs and the heading keep their room. */
-    --board: min(calc(100vw - 2 * var(--space-4)), max(232px, calc(100svh - 350px)));
+    --board: min(calc(100vw - 2 * var(--space-4)), max(208px, calc(100svh - 385px)));
   }
 
+  /* The navigation bar stays, so the board gives up its height. */
   .up {
-    --board: clamp(232px, calc(100svh - 350px), calc(100vw - 2 * var(--space-4)));
+    --board: clamp(208px, calc(100svh - 400px), calc(100vw - 2 * var(--space-4)));
   }
 
   .top {
@@ -321,12 +337,7 @@
     padding: 0 var(--space-3);
   }
 
-  /* The heading and Surprise me share a line, so both show without scrolling. */
   .intro {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    column-gap: var(--space-3);
     margin-bottom: var(--space-4);
   }
 
@@ -339,14 +350,23 @@
     display: none;
   }
 
-  .intro .links {
-    display: contents;
+  /* All three on one line, down to 360px. */
+  .ways {
+    flex-wrap: nowrap;
+    gap: 6px;
+    margin-top: var(--space-2);
   }
 
-  .intro .links button {
-    grid-column: 2;
-    grid-row: 1;
-    font-size: var(--text-base);
+  .ways > * {
+    flex: 1 1 auto;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 var(--space-1);
+    font-size: 13px;
+  }
+
+  .ways svg {
+    display: none;
   }
 
   .saved {

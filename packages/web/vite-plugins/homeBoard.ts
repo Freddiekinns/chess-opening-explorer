@@ -32,14 +32,14 @@ export function readHomeBoard() {
 
   const picks: Pick[] = PICK_KINDS.flatMap((kind) =>
     PICK_COLUMNS.flatMap(({ id: column }) =>
-      kind.lines[column].map(([line, idea, label]) => {
+      kind.lines[column].map(([line, label]) => {
         const chess = new Chess();
         const sans = line.split(' ');
         sans.forEach((san) => chess.move(san));
         const { opening } = positions.lookup(chess.fen());
         if (!opening) throw new Error(`homePicks.ts: "${line}" has no opening page`);
         const { fen, name, eco } = opening;
-        return { kind: kind.id, column, sans, fen, name, eco, idea, label };
+        return { kind: kind.id, column, sans, fen, name, eco, label };
       })
     )
   );

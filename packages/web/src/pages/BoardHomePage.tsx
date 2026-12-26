@@ -9,7 +9,16 @@ import React, {
   useState,
 } from 'react';
 import { Link, useLocation, useNavigate, useNavigationType } from 'react-router-dom';
-import { ArrowUpDown, ChevronLeft, ChevronRight, MoveUpRight, RotateCcw } from 'lucide-react';
+import {
+  ArrowUpDown,
+  BarChart3,
+  ChevronLeft,
+  ChevronRight,
+  ClipboardPaste,
+  MoveUpRight,
+  RotateCcw,
+  Shuffle,
+} from 'lucide-react';
 import homeBoard from 'virtual:home-board';
 import type { Chess as ChessClass } from 'chess.js';
 import { ExplorerBoard, type MoveArrow } from '../components/home/ExplorerBoard';
@@ -352,15 +361,6 @@ const BoardHomePage: React.FC = () => {
     target?.focus({ preventScroll: true });
   }, [up, nameShown, openingFen]);
 
-  // The bottom tab bar gives its height to the board while an opening is up.
-  useEffect(() => {
-    if (!up) return;
-    document.body.dataset.boardOpening = '';
-    return () => {
-      delete document.body.dataset.boardOpening;
-    };
-  }, [up]);
-
   useEffect(() => {
     if (practising) return;
     const onKey = (e: KeyboardEvent) => {
@@ -409,12 +409,6 @@ const BoardHomePage: React.FC = () => {
     'Explore 12,000+ chess openings with videos, studies, win rates, and practice tools. Find the perfect opening for your style.';
 
   const savedShown = phone ? 3 : 4;
-  // On a phone it goes below the picks, so the first of them show on arrival.
-  const pasteAGame = (
-    <button type="button" onClick={() => setPasting(true)}>
-      Paste a game
-    </button>
-  );
   const lastMove = ply > 0 ? replayed?.squares[ply - 1] : null;
 
   return (
@@ -589,7 +583,7 @@ const BoardHomePage: React.FC = () => {
               <OpeningPanel
                 position={position}
                 expectedName={key ? nameAt(key) : undefined}
-                suggested={homeBoard.picks.find((p) => p.fen === opening?.fen)}
+                label={homeBoard.picks.find((p) => p.fen === opening?.fen)?.label}
                 failed={failed}
                 onRetry={retry}
                 ply={ply}
@@ -625,12 +619,20 @@ const BoardHomePage: React.FC = () => {
           <div hidden={up} onFocus={keepHomeFocus}>
             <div className={styles.intro}>
               <h1>Pick an opening to learn</h1>
-              <p>Play a move on the board, or start with one of these.</p>
-              <div className={styles.links}>
+              <p>Play a move on the board, search by name, or start with one of these.</p>
+              <div className={styles.ways}>
                 <button type="button" onClick={surprise}>
+                  <Shuffle size={16} aria-hidden="true" />
                   Surprise me
                 </button>
-                {!phone && pasteAGame}
+                <button type="button" onClick={() => setPasting(true)}>
+                  <ClipboardPaste size={16} aria-hidden="true" />
+                  Paste a game
+                </button>
+                <Link to="/analyse">
+                  <BarChart3 size={16} aria-hidden="true" />
+                  Analyse your games
+                </Link>
               </div>
             </div>
             {repertoire.length > 0 && (
@@ -657,7 +659,6 @@ const BoardHomePage: React.FC = () => {
               </section>
             )}
             <HomePicks onPick={(p) => pick(p, 'pick')} onSeeAll={seeAll} />
-            {phone && <div className={styles.links}>{pasteAGame}</div>}
           </div>
         </div>
       </div>

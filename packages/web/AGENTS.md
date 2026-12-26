@@ -69,8 +69,10 @@ is about 22 kB heavier), and it cannot be tried in production first.
   players over 2200 do. The opening's own page still practises its bare line.
 - **Anything that opens an opening uses `useOpenOpening`**, which plays it on
   the board on `/` and goes to its page elsewhere.
-- **The picks and their two sentences are written by hand** in
-  `lib/homePicks.ts`. A line with no opening page fails the build.
+- **The picks are chosen by hand** in `lib/homePicks.ts`; their text is the
+  opening's own overview. A line with no opening page fails the build.
+- **The bottom tab bar stays with an opening up.** It was hidden once to give
+  the board its height, and that cut a phone off from Repertoire and Analyse.
 
 ## Search
 

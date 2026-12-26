@@ -3,6 +3,39 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 15 — 2026-12-26 — #311 reviewed: a false line fixed, three losing moves out; weekly report
+Tag: deliver
+Plan: no owner comment since 12-25. Code review and the critic's re-read of #311,
+walk a built copy, `build:vercel`, the weekly report. Would change my mind: the
+review finding the design wrong, not only its details.
+Did:
+- **Code review** (no crash, race or production regression) and **critic** both found
+  the note "has no named line to practise yet" often untrue (18 of 37 showings on the
+  top 300 pages). Reworded. Going on now says into what before any stop; a one-move
+  way says when its page starts in another order. Failing tests first; when I settled
+  the note's final wording I updated its test to match.
+- **Spike 37:** Stockfish judged all 908 learner moves offered from the top 300 pages.
+  113 lose 0.3 of a pawn or more, 3 lose a whole one (the Stafford, 1.e4 Nf6 2.e5 Ne4,
+  5.Bxf7+ in the Two Knights). Those three are left out by name.
+- `build:vercel`, web and backend suites pass, except the sqlite3 suite. Walks of the
+  built copy: 1280 clean; phones reach every step by scrolling; 768 still has buttons
+  below the screen. King's Pawn at four sizes, Caro-Kann at two.
+- The jump back to Watch (night 14): the reviewer found nothing in the code that does
+  it. A reload does, as practice reopens at Watch.
+- `skills/learner-walk` hung at wide sizes on Watch's stops; fixed.
+Not done: the London still ends after one step (its next moves have no page). Kept two
+things the critic would drop, one-move ways and repeated names: dropping them makes
+more dead ends, and the first move tells them apart. No cold tester on the final build.
+Opening page is at its size limit exactly (255.1 kB).
+Killed / promoted: nothing.
+Decided: #311 stays draft and a prototype until Q9's deadline.
+Asked / told the owner: [weekly report](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8081005148).
+Next: see `brief.md`.
+Stopped because: #311's next step waits on the phone test or Monday's default.
+Installed in the container: Stockfish 16 (apt); npm ci --ignore-scripts in `../ob`.
+Cost: from 01:00 UTC, main calls ~40; subagents 3 (~315 k tokens: Opus reviewer, Opus
+critic, Haiku verifier); builds 1 (#311).
+
 ## Night 14 — 2026-12-25 — practice stops at the end of the line and asks where next (#311)
 Tag: deliver
 Plan: #305 merged by the owner. Feedback on #306 and #309 came on 12-24 through

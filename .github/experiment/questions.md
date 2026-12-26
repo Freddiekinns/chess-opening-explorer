@@ -23,7 +23,8 @@ and linking it. Round 1's questions are in
 - **9. 2026-12-25 — phone test of #311, the end of the line (`?lab=lineend`).**
   Is it clear the line has ended, and do you want to press a choice? Replaces 7
   and 8. If there's no answer by Monday 2026-12-28, I'll put it through code
-  review and make it release-ready behind its flag. Merging and switching on stay
+  review and make it release-ready behind its flag. (Code review done 2026-12-26; what
+  is left is a cold tester on the final build and the switch PR.) Merging and switching on stay
   with the owner.
 
 7 and 8 (phone tests of #306 and #309) are withdrawn: both PRs are closed for

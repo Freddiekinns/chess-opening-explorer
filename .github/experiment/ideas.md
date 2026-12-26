@@ -398,7 +398,9 @@ Needs two weeks of the new event. Status: `untested`.
 **39. The end of the line asks where next.** Practice stops at the end of the
 page's own line and offers named lines that go on, a common move it doesn't
 answer, the puzzles, or the page. Joins 33, 34 and 36. Rests on: learners wanting
-a second line (24 of 29 practised one opening only, `research/12`). Kill:
+a second line (24 of 29 practised one opening only, `research/12`). Log: 12-26, code review and
+spike 37 (3 of 908 learner moves lost a pawn; removed). Open: the London ends after one
+step. Kill:
 `playthrough_next` stays rare against `playthrough_played` two to four weeks after
 switch-on, or the owner doesn't want to press a choice. Status: `prototype`
 ([#311](https://github.com/Freddiekinns/chess-opening-explorer/pull/311), `?lab=lineend`).

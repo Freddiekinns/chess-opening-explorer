@@ -124,6 +124,7 @@ chess-opening-explorer/
 ├── tools/
 │   ├── analysis/         # Python: Lichess stats pipeline
 │   ├── course-discovery/ # Node: Lichess study import pipeline
+│   ├── engine-verdicts/  # Node: offline Stockfish verdicts
 │   ├── family-taxonomy/  # Node: family index build
 │   ├── llm-enrichment/   # Node: AI content generation
 │   ├── play-through/     # Node: play-through puzzles and surprises

@@ -68,6 +68,12 @@ Since #204 the detail page asks it for **Masters only**. The Lichess levels
 `services/position-stats-service.js`: the same 3-month window Discover ranks
 by, already in the client's `ExplorerResult` shape.
 
+`/page/:fen` also carries `engine`: Stockfish's best move and each listed
+move's centipawn loss, from `api/data/engine-verdicts.json` via
+`services/engine-verdicts-service.js`. It is `null` on all but about 700
+pages; a page with `null` makes no engine claim. The file is built offline by
+`tools/engine-verdicts/build.js`; rerun it after position-stats change.
+
 ## Search responses are projected
 
 Search responses are projected down to the fields a row draws by

@@ -22,12 +22,12 @@ guidance; advanced players for quick reference.
    parser (`lib/planReferences.ts`)
 4. **Video Integration** - Curated YouTube videos matched to openings
 5. **Curated Studies** - 17,079 study chapters from 444 curated Lichess studies,
-   matched to 4,500 positions by FEN and sorted by likes. Two-step pipeline:
-   discover popular studies (500+ likes) → import chapters matched to the ECO
-   database.
+   matched to 4,500 positions by FEN and sorted by likes
 6. **Play-through** - What Practice opens: watch a line, recall it, be tested
 7. **Personal Opening Explorer** - Analyse Chess.com/Lichess game history for
    opening strengths and weaknesses
+8. **Board home page** - Play or pick an opening on `/` itself. Off in
+   production until `HOME_BOARD_ON` (`lib/homeSwitch.ts`) is true
 
 ## Technology Stack
 

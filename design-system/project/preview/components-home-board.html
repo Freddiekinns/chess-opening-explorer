@@ -1,0 +1,117 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../colors_and_type.css" />
+    <style>
+      body {
+        padding: 24px;
+        background: var(--surface-base);
+        font-family: var(--font-family-primary);
+        color: var(--color-text-primary);
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 320px minmax(0, 380px);
+        gap: 32px;
+      }
+      .board {
+        position: relative;
+        aspect-ratio: 1;
+        border-radius: var(--radius-sm);
+        overflow: hidden;
+        background: conic-gradient(#b58863 25%, #f0d9b5 0 50%, #b58863 0 75%, #f0d9b5 0) 0 0 / 25%
+          25%;
+      }
+      .board svg {
+        position: absolute;
+        inset: 0;
+      }
+      .tag {
+        position: absolute;
+        transform: translate(-50%, -50%);
+        padding: 2px 5px;
+        border-radius: var(--radius-sm);
+        background: var(--surface-base);
+        font-size: 12px;
+        font-weight: 700;
+      }
+      h2 {
+        margin: 0;
+        font: var(--heading-page);
+      }
+      h2 span {
+        color: var(--color-brand-orange);
+      }
+      p {
+        margin: 8px 0 20px;
+        font-size: 16px;
+        line-height: 1.5;
+      }
+      .tabs {
+        display: flex;
+        gap: 24px;
+        border-bottom: 1px solid var(--border-default);
+        color: var(--color-text-secondary);
+      }
+      .tabs b,
+      .tabs span {
+        padding: 10px 0;
+        font-weight: 400;
+      }
+      .tabs b {
+        color: var(--color-text-primary);
+        box-shadow: inset 0 -2px 0 var(--color-text-primary);
+      }
+      .move {
+        display: flex;
+        gap: 16px;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--border-subtle);
+        font-size: 14px;
+      }
+      .move b {
+        width: 56px;
+      }
+      .move span {
+        flex: 1;
+        color: var(--color-text-secondary);
+      }
+      .note {
+        margin-top: 20px;
+        max-width: 730px;
+        font-size: 12px;
+        line-height: 1.5;
+        color: var(--color-text-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="row">
+      <div class="board">
+        <svg viewBox="0 0 8 8" fill="#1a1917" fill-opacity="0.55">
+          <path d="M4.36 6.4V4.75H4.1L4.5 4.2l.4.55h-.26V6.4z" />
+          <path d="M3.42 6.4V4.75H3.2L3.5 4.3l.3.45h-.22V6.4z" />
+        </svg>
+        <span class="tag" style="left: 56.25%; top: 54%">62%</span>
+        <span class="tag" style="left: 43.75%; top: 54%">25%</span>
+      </div>
+      <div>
+        <h2>Sicilian Defense: <span>Najdorf Variation</span></h2>
+        <p>Two sentences on what each side is trying to do.</p>
+        <div class="tabs">
+          <b>Next moves</b><span>Plans</span><span>Videos</span><span>Studies</span>
+        </div>
+        <div class="move"><b>6.Bg5</b><span>Main Line</span>28%</div>
+        <div class="move"><b>6.Be3</b><span>English Attack</span>22%</div>
+      </div>
+    </div>
+    <div class="note">
+      The board home page. Arrows are the most played moves: thicker is more played, and the tag is
+      the share of games. They are dark, never orange. A plan draws in the annotation green in their
+      place. The panel has no card: the board is the only object. Tabs sit beside the board on a
+      computer and tablet; on a phone the top bar, board and controls stay put and the panel scrolls
+      under them. Practice, in the controls, is the page's one orange button.
+    </div>
+  </body>
+</html>

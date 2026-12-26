@@ -1,8 +1,6 @@
 # User Journeys and Core Functionality
 
-This document outlines the main user journeys and functionality within the Chess
-Opening Explorer. Use this as a reference for feature completeness, E2E test
-planning, and product roadmap.
+The main journeys, for judging completeness and planning E2E tests.
 
 ## 1. Discover Openings (Landing Page)
 
@@ -10,9 +8,8 @@ The entry point for finding new openings and managing personal repertoire.
 
 ### Search & Discovery
 
-- **Natural Language & Semantic Search**: Find openings by descriptive themes
-  (e.g., "aggressive gambit for white") via server-side
-  `/api/openings/semantic-search`.
+- **Natural Language Search**: Find openings by theme ("aggressive gambit for
+  white") via `/api/openings/semantic-search`.
 - **Global Header Search**: Instant, debounced fuzzy search for specific opening
   names using a lightweight search index.
 - **Mobile Search Overlay**: On ≤767px the header search opens a full-screen
@@ -21,17 +18,22 @@ The entry point for finding new openings and managing personal repertoire.
   once two characters are typed.
 - **PGN Identification**: Paste complete PGN move sequences to identify the
   deepest matching opening in the database.
-- **"Surprise Me"**: Navigate to a random, high-quality opening from the
-  database.
+- **"Surprise Me"**: Open a random, well-played opening.
 - **Popularity Showcase**: View the "Most played" openings, ranked by games in
   the Lichess rated-games database (all rated players, not masters).
 
 ### Repertoire Management
 
-- **Personal Repertoire**: Star openings to save them to a local "Starred" list
-  (stored in LocalStorage).
-- **Manage Saved Openings**: View, navigate to, or remove openings from your
-  repertoire directly from the landing page.
+- **Personal Repertoire**: Star openings to save them in this browser.
+- **Manage Saved Openings**: View, open or remove them from the landing page.
+
+### Board home page (switched off in production)
+
+- **Home**: a board with the most played moves as arrows, your repertoire, 30
+  picks by kind and colour, then every opening with today's filters.
+- **An opening, in place**: a move, pick, card, search or pasted game opens it
+  on the board: idea, next moves, plans drawn on the board, videos, studies,
+  Practice, save. The line is in the address, so Back and sharing work.
 
 ---
 
@@ -75,10 +77,8 @@ The dedicated learning environment for mastering a specific position.
   caption says it, with any earlier moves it needs drawn faintly first. On
   mobile one 240px board sits above the plans, sticky on tall screens; a tap
   redraws it. Failing ones stay text (`plan-check.js`). Off in Practice.
-- **Studies Gallery**: Curated Lichess study chapters matched by FEN position
-  (6,100+ chapters).
-- **Video Gallery**: Hand-picked YouTube videos from top educators matched to
-  the exact position.
+- **Studies Gallery**: Curated Lichess study chapters matched by position.
+- **Video Gallery**: YouTube videos matched to the exact position.
 
 ### Mobile Experience (≤767px, design 2a "one data surface")
 

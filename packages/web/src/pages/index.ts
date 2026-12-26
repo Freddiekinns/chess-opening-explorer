@@ -8,7 +8,8 @@ import { routeFor, type PreloadRoute } from '../lib/routePreloads';
 // bundle no longer carries the Analyse page or the detail page's chess stack
 // (chess.js + react-chessboard live in their own chunk — see vite.config).
 export const LandingPage = pageComponent(() =>
-  homeBoard ? import('./BoardHomePage') : import('./LandingPage')
+  // The constant first: a build without the page drops its import.
+  __HOME_BOARD__ && homeBoard ? import('./BoardHomePage') : import('./LandingPage')
 );
 export const AnalyseGamesPage = pageComponent(() => import('./AnalyseGamesPage'));
 export const OpeningDetailPage = pageComponent(() => import('./OpeningDetailPage'));

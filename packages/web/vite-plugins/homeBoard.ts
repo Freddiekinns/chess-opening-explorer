@@ -1,8 +1,12 @@
 import { createRequire } from 'node:module';
 import type { Plugin } from 'vite';
 import { PICK_COLUMNS, PICK_KINDS, type Pick } from '../src/lib/homePicks';
+import { HOME_BOARD_ON } from '../src/lib/homeSwitch';
 
 const HOME_BOARD = 'virtual:home-board';
+
+/** Whether a build's `/` is the board: everyone's once it is on, and previews. */
+export const homeBoardOn = () => HOME_BOARD_ON || process.env.VERCEL_ENV === 'preview';
 
 /** Replies kept for the starting position: more than the board draws. */
 const START_MOVES = 8;

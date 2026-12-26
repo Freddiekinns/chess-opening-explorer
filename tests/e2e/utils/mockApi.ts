@@ -1,4 +1,18 @@
+import { createRequire } from 'node:module';
 import type { Page, Route } from '@playwright/test';
+
+// The home board can reach any position, so its answers come from the real
+// service over the real data. Loaded on the first request: most specs make none.
+const requireFromHere = createRequire(__filename);
+let positions: { lookup: (key: string) => unknown } | null = null;
+function lookupPosition(key: string) {
+  if (!positions) {
+    const EcoService = requireFromHere('../../../packages/api/src/services/eco-service');
+    const PositionService = requireFromHere('../../../packages/api/src/services/position-service');
+    positions = new PositionService(new EcoService());
+  }
+  return positions!.lookup(key);
+}
 
 export type TestOpening = {
   fen: string;
@@ -265,6 +279,11 @@ export async function mockApiRoutes(page: Page, options: MockOptions = {}) {
 
     if (path === '/api/openings/browse') {
       return fulfillJson(route, buildBrowse(url.searchParams.get('family')));
+    }
+
+    if (path.startsWith('/api/openings/position/')) {
+      const key = decodeURIComponent(path.replace('/api/openings/position/', ''));
+      return fulfillJson(route, { success: true, data: lookupPosition(key) });
     }
 
     if (path === '/api/openings/random') {

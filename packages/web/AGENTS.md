@@ -47,6 +47,27 @@ downloads before React runs. The parts depend on each other:
 `vite dev` does none of this. Check a change with `npm run build:web` and
 `npm run start:web`.
 
+## The board home page
+
+`pages/BoardHomePage.tsx` replaces `LandingPage` when `lib/homeSwitch.ts` says
+so: on previews, in dev with `?lab=home`, and for everyone once `HOME_BOARD_ON`
+is true. Until then a production build leaves it out (`__HOME_BOARD__`). Turning
+it on means pointing "landing page" in `scripts/check-bundle-size.js` at it (it
+is about 22 kB heavier), and it cannot be tried in production first.
+
+- **The line lives in the URL's hash** (`lib/boardLine.ts`), not in state, so
+  Back, sharing and reload work. The path and canonical stay `/`. Analytics
+  strips it: a line can come from someone's pasted game.
+- **One position is one small request**, `/api/openings/position/:key`, through
+  `usePosition`. Videos and studies wait for their tab. The first screen asks
+  for nothing: `virtual:home-board` holds the start position and the picks.
+- **`chess.js` loads on idle or first touch**, and `react-chessboard` only with
+  Practice. `ExplorerBoard` is its own board for that reason.
+- **Anything that opens an opening uses `useOpenOpening`**, which plays it on
+  the board on `/` and goes to its page elsewhere.
+- **The picks and their two sentences are written by hand** in
+  `lib/homePicks.ts`. A line with no opening page fails the build.
+
 ## Search
 
 All three search surfaces — the landing hero (`SearchBar`), `TopBarSearch` and

@@ -36,9 +36,9 @@ describe('the line in the address', () => {
 
 it('replays a line to its positions and squares', () => {
   const { sans, fens, squares } = replayLine(Chess, ['e4', 'e5', 'Nf3', 'Nc6', 'Bb5', 'a6', 'O-O']);
-  expect(sans.at(-1)).toBe('O-O');
+  expect(sans[6]).toBe('O-O');
   expect(fens).toHaveLength(8);
-  expect(squares.at(-1)).toEqual({ from: 'e1', to: 'g1' });
+  expect(squares[6]).toEqual({ from: 'e1', to: 'g1' });
 });
 
 it.each([

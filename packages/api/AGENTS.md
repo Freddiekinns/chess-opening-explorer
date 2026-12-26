@@ -68,6 +68,13 @@ Since #204 the detail page asks it for **Masters only**. The Lichess levels
 `services/position-stats-service.js`: the same 3-month window Discover ranks
 by, already in the client's `ExplorerResult` shape.
 
+## One position for the home board
+
+`/api/openings/position/:key` answers any board, named or not: the opening if it
+has one, every level's stats, and the named positions one move on. The key is
+the first four FEN fields, since a board reached in another order has other move
+counters. About 4 KB; a position with no stats has `bands: null`, never zeros.
+
 ## Search responses are projected
 
 Search responses are projected down to the fields a row draws by

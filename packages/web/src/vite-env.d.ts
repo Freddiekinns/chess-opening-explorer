@@ -1,5 +1,8 @@
 /// <reference types="vite/client" />
 
+/** Whether this build has the board home page (homeSwitch.ts). */
+declare const __HOME_BOARD__: boolean;
+
 /** The static first Discover page; null outside a build (vite-plugins/firstLoad.ts). */
 declare module 'virtual:first-browse' {
   const url: string | null;

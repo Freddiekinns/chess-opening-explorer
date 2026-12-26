@@ -121,12 +121,20 @@ describe('arriving', () => {
 });
 
 describe('ways in', () => {
+  it('offers your own games beside the picks', async () => {
+    const router = visit();
+    expect(screen.getByRole('button', { name: 'Surprise me' })).toBeVisible();
+    expect(screen.getByRole('button', { name: 'Paste a game' })).toBeVisible();
+    fireEvent.click(screen.getByRole('link', { name: 'Analyse your games' }));
+    await waitFor(() => expect(router.state.location.pathname).toBe('/analyse'));
+  });
+
   it('plays a pick on the board, and Back is home', async () => {
     const router = visit('/?utm=x');
     fireEvent.click(screen.getByRole('link', { name: /Slav Defense/ }));
     await heading('Slav Defense');
     expect(router.state.location).toMatchObject({ search: '?utm=x', hash: '#d4-d5-c4-c6-black' });
-    expect(within(await panel()).getByText(/Black supports d5 with the c-pawn/)).toBeVisible();
+    expect(within(await panel()).getByText(/^The Slav Defense is one of Black/)).toBeVisible();
     await router.navigate(-1);
     await waitFor(() => expect(screen.queryByTestId('opening-panel')).toBeNull());
     expect(screen.getByRole('heading', { level: 1 })).toBeVisible();

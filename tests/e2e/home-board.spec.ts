@@ -84,13 +84,19 @@ test.describe('phone', () => {
       .toBeLessThan(3);
   });
 
-  test("the first picks, and an opening's first moves, show without scrolling", async ({
-    page,
-  }) => {
+  test('the navigation stays, with the picks and the tabs clear of it', async ({ page }) => {
     await page.goto(HOME);
-    await expect(page.getByRole('link', { name: /Italian Game/ })).toBeInViewport();
+    const nav = page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
+    const clear = async (y: number) => expect(y).toBeLessThan((await nav.boundingBox())!.y);
+    await expect(nav).toBeInViewport({ ratio: 1 });
+    await clear((await page.getByRole('heading', { name: 'Classical' }).boundingBox())!.y);
     await page.goto(`${HOME}#e4-e6-black`);
-    await expect(page.getByRole('button', { name: /^2\.d4/ })).toBeInViewport();
+    await expect(opening(page, 'French Defense')).toBeVisible();
+    await expect(nav).toBeInViewport({ ratio: 1 });
+    const tabs = (await page.getByRole('tablist').boundingBox())!;
+    await clear(tabs.y + tabs.height - 1);
+    await nav.getByRole('link', { name: 'Analyse' }).tap();
+    await expect(page).toHaveURL(/\/analyse$/);
   });
 
   test('a swipe that starts on a piece scrolls the home page', async ({ page }) => {

@@ -44,12 +44,11 @@ it('never calls a played move 0%, nor rates one under 100 games', () => {
 });
 
 describe('what the build puts in the page', () => {
-  it('has every pick, each with a page and two sentences', () => {
+  it('has every pick, each with a page', () => {
     expect(homeBoard.picks).toHaveLength(PICK_KINDS.length * PICK_COLUMNS.length * 2);
     expect(new Set(homeBoard.picks.map((p) => p.fen)).size).toBe(homeBoard.picks.length);
     for (const pick of homeBoard.picks) {
       expect(pick.name).toBeTruthy();
-      expect(pick.idea).toMatch(/^[A-Z].{60,230}\.$/);
     }
   });
   it('counts what See all will list', () => {

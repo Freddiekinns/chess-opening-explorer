@@ -18,6 +18,14 @@ const MIN_GAMES = 500;
 // A move for the learner may score this many points under the best popular one,
 // no more: 22% of a level falls for 4.Nxe5 in the Blackburne-Kostić.
 const MAX_LOSS = 10;
+// Moves that score well at club level and still lose a pawn or more. Stockfish 16
+// (depth 14) judged all 908 learner moves offered from the 300 most played pages,
+// 2026-12-26, and these were the only three.
+const UNSOUND = new Set([
+  'e4 e5 Nf3 Nf6 Nxe5 Nc6',
+  'e4 Nf6 e5 Ne4',
+  'e4 e5 Nf3 Nc6 Bc4 Nf6 Nc3 Nxe4 Bxf7+',
+]);
 
 const plies = (moves) =>
   (moves || '')
@@ -80,13 +88,18 @@ function waysOn({ tree, stats, ecoData }, fen, side, level) {
       .filter((c) => c.sans.length === at.sans.length + 1 && c.sans.slice(0, -1).join(' ') === here);
   };
 
+  const loses = (at, san) =>
+    moverAt(at.sans.length) === side && UNSOUND.has([...at.sans, san].join(' '));
+
   /** The level's popular moves from a position, and a check on the learner's. */
   const played = (at) => {
     const here = stats.bandsFor(at.fen)?.[level];
     if (!here || here.totalGames < MIN_GAMES) return null;
     const mover = moverAt(at.sans.length);
     const score = (m) => (mover === 'white' ? m.whitePct : m.blackPct) + m.drawPct / 2;
-    const popular = here.moves.filter((m) => m.games / here.totalGames >= MIN_SHARE);
+    const popular = here.moves.filter(
+      (m) => m.games / here.totalGames >= MIN_SHARE && !loses(at, m.san)
+    );
     const best = Math.max(...popular.map(score));
     const sound = (m) => mover !== side || best - score(m) <= MAX_LOSS;
     return {
@@ -147,7 +160,7 @@ function waysOn({ tree, stats, ecoData }, fen, side, level) {
   const unsound = played(page)?.unsound ?? [];
   return childrenOf(page)
     .map((c) => ({ ...c, san: c.sans.at(-1), sameOrder: true }))
-    .filter((c) => !unsound.includes(c.san))
+    .filter((c) => !unsound.includes(c.san) && !loses(page, c.san))
     .sort((a, b) => b.gamesPlayed - a.gamesPlayed)
     .map((c) => way(c, null))
     .filter(teaches)

@@ -1740,7 +1740,10 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(screen.getByRole('button', { name: /Classical/ }).textContent).toContain(
         'then 4.Nxe4 Bf5'
       );
-      fireEvent.click(screen.getByRole('button', { name: /Gurgenidze/ }));
+      // One move on, but its page writes the line in another order (critic, 2026-12-26).
+      const other = screen.getByRole('button', { name: /Gurgenidze/ });
+      expect(other.textContent).toContain('from move 1 in another order');
+      fireEvent.click(other);
       expect(onGo).toHaveBeenCalledWith(expect.objectContaining({ fen: 'way-2', from: 0 }));
     });
 

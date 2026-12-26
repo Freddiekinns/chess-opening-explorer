@@ -9,6 +9,8 @@ const styleTags = require('../services/style-tags-service');
 const bandStats = require('../services/band-stats-service');
 const positionStats = require('../services/position-stats-service');
 const playThrough = require('../services/play-through-service');
+const namedLines = require('../services/named-lines-service');
+const { waysOn } = require('../services/practice-ways-service');
 const { nameQualifiers } = require('../services/name-qualifiers');
 const { sharedNameFens } = require('../services/shared-names');
 const {
@@ -299,6 +301,25 @@ router.get('/line-bands', (req, res) => {
 });
 
 /**
+ * @route GET /api/openings/lines-from?moves=<san san …>|<san san …>|…
+ * @desc For each run of moves, the named lines that start with it and go 3–6
+ * plies further, most played first. For the end of a practice line (`?lab=lineend`).
+ */
+const LINES_FROM_MAX = 4;
+
+router.get('/lines-from', (req, res) => {
+  const prefixes = typeof req.query.moves === 'string' ? req.query.moves.split('|') : [];
+  if (prefixes.length > LINES_FROM_MAX || !prefixes[0] || prefixes.some((p) => p.length > 400)) {
+    return res
+      .status(400)
+      .json({ success: false, error: `Expected 1–${LINES_FROM_MAX} runs of moves separated by |` });
+  }
+  const eco = ecoService.loadECOData();
+  res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
+  res.json({ success: true, data: prefixes.map((p) => namedLines.linesFrom(eco, p)) });
+});
+
+/**
  * @route GET /api/openings/play-through/:fen?level=1400
  * @desc The play-through's test step for one page at one level: puzzles near
  * the line and surprises off it. A lookup in api/data/play-through/, so the
@@ -313,6 +334,30 @@ router.get('/play-through/:fen', (req, res) => {
   }
   res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
   res.json({ success: true, data: playThrough.forPage(req.params.fen, level) });
+});
+
+/**
+ * @route GET /api/openings/practice-ways/:fen?side=white&level=1400
+ * @desc Where a learner's practice can go on from the end of a named line: up to
+ * three named lines, by what the level plays (`?lab=lineend`). Empty when none has a name.
+ */
+const WAYS_LEVELS = [...playThrough.LEVELS, 'all'];
+
+router.get('/practice-ways/:fen', (req, res) => {
+  const { side = 'white', level = '1400' } = req.query;
+  if (!WAYS_LEVELS.includes(level) || !['white', 'black'].includes(side)) {
+    return res.status(400).json({
+      success: false,
+      error: `level must be one of ${WAYS_LEVELS.join(', ')}, and side white or black`,
+    });
+  }
+  const sources = {
+    tree: treeService,
+    stats: positionStats,
+    ecoData: ecoService.loadECOData(),
+  };
+  res.set('Cache-Control', 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
+  res.json({ success: true, data: waysOn(sources, req.params.fen, side, level) });
 });
 
 /**

@@ -159,4 +159,22 @@ describe('Practice and the play-through flag', () => {
       delete (opening as { common_plans?: string[] }).common_plans;
     }
   });
+
+  // Going on into the next line starts Watch where the last one ended; pressing
+  // Practice again on that page starts from the first move.
+  test('practice opened from the button starts at the first move, whatever came before', async () => {
+    await renderPage('?lab=lineend');
+    await act(async () => {
+      navigate(`/opening/${encodeURIComponent(opening.fen)}?lab=lineend`, {
+        replace: true,
+        state: { playThrough: true, playThroughFrom: 2 },
+      });
+    });
+    expect(await screen.findByText(/Going on into the/)).toBeInTheDocument();
+    await act(async () => {
+      screen.getByRole('button', { name: 'Close practice' }).click();
+    });
+    await pressPractice();
+    expect(await screen.findByRole('button', { name: 'Watch the line' })).toBeInTheDocument();
+  });
 });

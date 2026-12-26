@@ -1645,4 +1645,217 @@ describe('PlayThrough (experiment prototype)', () => {
     ).mock.calls.filter((c) => c[0].includes('line-bands'));
     expect(bandCalls).toHaveLength(1);
   });
+
+  // Owner's phone test of #309 and #306 (2026-12-24): a line that carried on by
+  // itself read as one line, and a way on behind the puzzles was never seen.
+  describe('the end of the line (?lab=lineend)', () => {
+    const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
+    const OFF = ['e4', 'c6', 'Nf3', 'g6', 'd4', 'Bg7'];
+    const WAYS = [
+      {
+        fen: 'way-1',
+        name: 'Caro-Kann: Classical',
+        moves: ['dxe4', 'Nxe4', 'Bf5'],
+        share: 0.62,
+        sameOrder: true,
+      },
+      { fen: 'way-2', name: 'Caro-Kann: Gurgenidze', moves: ['g6'], share: 0.2, sameOrder: false },
+    ];
+
+    async function toTheEnd({
+      ways = WAYS as unknown[],
+      off = false,
+      line = moves,
+      extra = {} as Partial<React.ComponentProps<typeof PlayThrough>>,
+    } = {}) {
+      const onGo = vi.fn();
+      mockFetch(line);
+      const plain = global.fetch;
+      const answer = (data: unknown) =>
+        Promise.resolve({ ok: true, json: () => Promise.resolve({ data }) });
+      global.fetch = vi.fn((url: string) => {
+        if (url.includes('/practice-ways/')) return answer(ways);
+        if (url.includes('/lines-from'))
+          return answer(
+            new URL(url, 'http://x').searchParams
+              .get('moves')!
+              .split('|')
+              .map((p) =>
+                off && p === 'e4 c6 Nf3'
+                  ? [{ fen: fensOf(OFF)[6], name: 'Caro-Kann: 2.Nf3 g6', moves: OFF }]
+                  : []
+              )
+          );
+        if (url.includes('/line-bands') && !url.includes(encodeURIComponent(fensOf(line)[0])))
+          return answer([
+            { fen: fensOf(OFF)[3], bands: { 1400: band([['g6', 6000]]) } },
+            { fen: fensOf(OFF)[5], bands: { 1400: band([['Bg7', 6000]]) } },
+          ]);
+        return plain(url);
+      }) as unknown as typeof fetch;
+      let view: ReturnType<typeof render> | undefined;
+      await act(async () => {
+        view = render(
+          <PlayThrough
+            name="Caro-Kann Defense: Main Line"
+            fen={fensOf(line)[line.length]}
+            moves={line}
+            band="1400"
+            onClose={vi.fn()}
+            onward={{ practised: [line], onGo }}
+            {...extra}
+          />
+        );
+      });
+      fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
+      await tick(600);
+      if ((extra.initialSide ?? 'black') === 'black') {
+        drop('c7', 'c6');
+        await tick(600);
+        if (line.length > 3) drop('d7', 'd5');
+        await tick(600);
+      }
+      return { onGo, view: view! };
+    }
+
+    it('stops, says the line is over and offers where it goes, by the move', async () => {
+      const { onGo } = await toTheEnd();
+      expect(screen.getByText(/That's the end of the line/)).toBeTruthy();
+      const way = screen.getByRole('button', { name: /Caro-Kann: Classical/ });
+      expect(way.textContent).toContain('You play 3...dxe4 · 62% at your level');
+      fireEvent.click(way);
+      fireEvent.click(way);
+      expect(onGo).toHaveBeenCalledTimes(1);
+      expect(onGo).toHaveBeenCalledWith({
+        fen: 'way-1',
+        from: 5,
+        kind: 'on',
+        rank: 1,
+        side: 'black',
+      });
+    });
+
+    it('shows the moves each way goes through, and starts another order from move 1', async () => {
+      const { onGo } = await toTheEnd();
+      expect(screen.getByRole('button', { name: /Classical/ }).textContent).toContain(
+        'then 4.Nxe4 Bf5'
+      );
+      // One move on, but its page writes the line in another order (critic, 2026-12-26).
+      const other = screen.getByRole('button', { name: /Gurgenidze/ });
+      expect(other.textContent).toContain('from move 1 in another order');
+      fireEvent.click(other);
+      expect(onGo).toHaveBeenCalledWith(expect.objectContaining({ fen: 'way-2', from: 0 }));
+    });
+
+    it("asks for the learner's side, and says when the usual reply has no line", async () => {
+      await toTheEnd({ extra: { initialSide: 'white' } });
+      drop('e2', 'e4');
+      await tick(600);
+      drop('d2', 'd4');
+      await tick(600);
+      drop('b1', 'c3');
+      await tick(600);
+      const urls = vi.mocked(global.fetch).mock.calls.map(([url]) => String(url));
+      expect(urls.some((u) => /practice-ways.*side=white/.test(u))).toBe(true);
+      expect(screen.getByRole('button', { name: /Classical/ }).textContent).toContain(
+        'If Black plays 3...dxe4'
+      );
+      // The stats here have 3...Bf5 as the usual move.
+      expect(
+        screen.getByText(/Black's most common move here is 3\.\.\.Bf5 \(80% at your level\)/)
+      ).toBeTruthy();
+      // Code review, 2026-12-26: a way can be missing because it is short or rare,
+      // so the note must not say that no named line exists.
+      expect(screen.queryByText(/no named line/i)).toBeNull();
+    });
+
+    it("offers a common move the line doesn't answer, without the puzzles first", async () => {
+      const { onGo } = await toTheEnd({ ways: [], off: true });
+      const way = screen.getByRole('button', { name: /Caro-Kann: 2\.Nf3 g6/ });
+      expect(way.textContent).toContain('What if White plays 2.Nf3, not 2.d4? · 35% at your level');
+      fireEvent.click(way);
+      expect(onGo).toHaveBeenCalledWith(
+        expect.objectContaining({ fen: fensOf(OFF)[6], from: 2, kind: 'branch', rank: 1 })
+      );
+    });
+
+    it('leads back to the page when there is nowhere to go on to', async () => {
+      await toTheEnd({ ways: [] });
+      expect(screen.queryByText(/Where next/)).toBeNull();
+      expect(screen.getByText("That's as far as practice goes from here.")).toBeTruthy();
+      expect(screen.getByRole('button', { name: 'Back to the page' })).toBeTruthy();
+    });
+
+    // Cold tester, 2026-12-25: focus stayed in the move field below the choices,
+    // five Shift+Tabs away from them.
+    it('puts the keyboard at the choices when the last move was typed', async () => {
+      await toTheEnd({ line: ['e4', 'c6'], extra: { initialSide: 'black' } });
+      fireEvent.click(screen.getByRole('button', { name: 'Play it again' }));
+      await tick(600);
+      const box = screen.getByLabelText('Type your move');
+      act(() => box.focus());
+      fireEvent.change(box, { target: { value: 'c6' } });
+      fireEvent.submit(box);
+      expect(screen.getByText(/That's the end of the line/)).toBeTruthy();
+      expect(screen.queryByLabelText('Type your move')).toBeNull();
+      expect(document.activeElement?.tagName).toBe('SECTION');
+    });
+
+    it('counts the line as played, and leaving from its end as no abandon', async () => {
+      vi.mocked(trackEvent).mockClear();
+      const { view } = await toTheEnd();
+      expect(trackEvent).toHaveBeenCalledWith('playthrough_played', { moves: 5 });
+      view.unmount();
+      expect(vi.mocked(trackEvent).mock.calls.map(([e]) => e)).not.toContain('playthrough_abandon');
+    });
+
+    it('goes on from the move the learner left, saying into what', async () => {
+      mockFetch(moves);
+      await act(async () => {
+        render(
+          <PlayThrough
+            name="Caro-Kann: Classical"
+            fen={fensOf(moves)[5]}
+            moves={moves}
+            band="1400"
+            onClose={vi.fn()}
+            from={3}
+          />
+        );
+      });
+      expect(position).toBe(fensOf(moves)[3]);
+      expect(screen.getByText(/Going on into the/).textContent).toContain('Caro-Kann: Classical');
+      await tick(1200);
+      expect(position).toBe(fensOf(moves)[4]);
+    });
+
+    // Code review, 2026-12-26: the move left at was often a stop itself, so the
+    // learner who had just picked a reply was shown the replies again.
+    it('says where it is going before any stop, even from a move where Watch stops', async () => {
+      mockFetch(moves);
+      await act(async () => {
+        render(
+          <PlayThrough
+            name="Caro-Kann: Classical"
+            fen={fensOf(moves)[5]}
+            moves={moves}
+            band="1400"
+            initialSide="black"
+            onClose={vi.fn()}
+            from={2}
+          />
+        );
+      });
+      expect(screen.getByText(/Going on into the/)).toBeTruthy();
+      expect(screen.queryByRole('button', { name: 'Continue' })).toBeNull();
+      await tick(1200);
+      expect(position).toBe(fensOf(moves)[3]);
+    });
+
+    it('asks for no ways on without the flag', async () => {
+      await mount('Caro-Kann Defense: Main Line', fensOf(moves)[5], moves);
+      const urls = vi.mocked(global.fetch).mock.calls.map(([url]) => String(url));
+      expect(urls.some((u) => u.includes('/practice-ways/'))).toBe(false);
+    });
+  });
 });

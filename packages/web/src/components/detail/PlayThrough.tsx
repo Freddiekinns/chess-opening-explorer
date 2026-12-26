@@ -8,7 +8,10 @@ import { trackEvent } from '../../lib/analytics';
 import { peekTest, prefetchTest, testLevel } from '../../lib/playThroughTest';
 import { useAudio } from '../../hooks/useAudio';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
+import { findFinishBranch, type FinishBranch } from '../../lib/finishBranch';
+import { useWaysOn } from '../../lib/waysOn';
 import styles from './PlayThrough.module.css';
+import WaysOn from './WaysOn';
 import { defaultSide } from './blackFamilies';
 
 /**
@@ -68,6 +71,21 @@ interface Props {
   onClose: () => void;
   /** The most played named line from here, offered when the session ends. */
   next?: { name: string; move: string; onGo: (side: Side) => void } | null;
+  /** The end of the line stops and offers the ways on, instead of `next` (`?lab=lineend`). */
+  onward?: {
+    /** Lines practised on the way here, so their branches aren't offered again. */
+    practised: string[][];
+    onGo: (way: {
+      fen: string;
+      side: Side;
+      /** The ply the new line goes on from: Watch starts there. */
+      from: number;
+      kind: 'on' | 'branch';
+      rank: number;
+    }) => void;
+  } | null;
+  /** Watch starts here, playing: the learner has just practised the moves before it. */
+  from?: number;
   /** The side carried over from the previous line's session, if any. */
   initialSide?: Side;
   /** Told when the learner switches sides, so reopening keeps the choice. */
@@ -142,6 +160,8 @@ export default function PlayThrough({
   onBandChange,
   onClose,
   next,
+  onward,
+  from = 0,
   initialSide,
   onSideChange,
   panelSlot = null,
@@ -200,6 +220,25 @@ export default function PlayThrough({
   }, [bands, side, level, moves]);
 
   const [stage, setStage] = useState<Stage>('watch');
+  // ── The end of the line (experiment, `?lab=lineend`) ──
+  const lineEnd = !!onward;
+  const foundWays = useWaysOn(lineEnd, fen, side, level);
+  const ways = foundWays ?? [];
+  // Looked up once the learner is past Watch, so it is there when the line ends.
+  const practised = onward?.practised;
+  const pastWatch = stage !== 'watch';
+  const [offBook, setOffBook] = useState<FinishBranch | null>(null);
+  useEffect(() => {
+    setOffBook(null);
+    if (!lineEnd || !pastWatch || !bands) return;
+    let alive = true;
+    findFinishBranch({ moves, bands, side, level, practised })
+      .then((found) => alive && setOffBook(found))
+      .catch(() => {}); // one way on fewer, rather than an error
+    return () => {
+      alive = false;
+    };
+  }, [lineEnd, pastWatch, bands, moves, side, level, practised]);
   // Its own events: practice_complete means "played the line once", and a
   // play-through finishes only after the test (Gate C plan).
   // Each step reached, so the last one a learner sends is where they stopped: a
@@ -222,6 +261,7 @@ export default function PlayThrough({
   }, [stage, moves.length]);
   // Abandon is sent when the dialog goes away before the end, however it goes:
   // ×, Escape, or the phone's Back button (which unmounts it without close()).
+  const atLineEnd = useRef(false);
   const stageRef = useRef(stage);
   stageRef.current = stage;
   const closing = useRef(false);
@@ -256,7 +296,8 @@ export default function PlayThrough({
     return () => {
       document.removeEventListener('keydown', onKey);
       document.body.removeAttribute('data-practising');
-      if (!completed.current) {
+      // Leaving at the end of the line is not giving up: that is where it ends.
+      if (!completed.current && !atLineEnd.current) {
         trackEvent('playthrough_abandon', { stage: stageRef.current, of: moves.length });
       }
     };
@@ -264,9 +305,10 @@ export default function PlayThrough({
   }, []);
 
   // ── Watch ──
-  const [ply, setPly] = useState(0);
-  const [playing, setPlaying] = useState(false);
-  const [paused, setPaused] = useState<number | null>(null);
+  const [ply, setPly] = useState(from);
+  const [playing, setPlaying] = useState(from > 0);
+  // Going on, the first stop counts as seen: the learner has just picked that reply.
+  const [paused, setPaused] = useState<number | null>(from > 0 ? from : null);
   const [held, setHeld] = useState(false);
   useEffect(() => {
     // The button shows at once; the playback waits for the shares, which say
@@ -353,6 +395,17 @@ export default function PlayThrough({
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stage, memPly, side, moves.length, rewindTo]);
+
+  // The line played through from memory, once a session: a learner who stops
+  // there has done what they came for, which an abandon in 'memory' can't say.
+  const linePlayed = stage === 'memory' && rewindTo === null && memPly >= moves.length;
+  const lineSent = useRef(false);
+  atLineEnd.current = lineEnd && linePlayed;
+  useEffect(() => {
+    if (!linePlayed || lineSent.current || mine.length === 0) return;
+    lineSent.current = true;
+    trackEvent('playthrough_played', { moves: moves.length });
+  }, [linePlayed, mine.length, moves.length]);
 
   const startMemory = () => {
     setLearned(false);
@@ -1006,6 +1059,26 @@ export default function PlayThrough({
       </>
     ) : null;
 
+  const hasWays = ways.length > 0 || !!offBook;
+  // The opponent's usual move from the end, in case no way on starts with it.
+  const usual = moverAt(moves.length) !== side ? endRows[0] : undefined;
+  // Not before the ways are in: until then nothing can be said to be missing.
+  const waysOn = lineEnd && foundWays && (
+    <WaysOn
+      moves={moves}
+      side={side}
+      ways={ways}
+      branch={offBook}
+      usual={usual ?? null}
+      ownLevel={level !== 'all'}
+      onGo={(way) => {
+        if (closing.current) return;
+        closing.current = true;
+        onward?.onGo({ ...way, side });
+      }}
+    />
+  );
+
   const panel = (
     <section
       ref={panelRef}
@@ -1033,14 +1106,22 @@ export default function PlayThrough({
           )}
           {(playing || held) && (
             <>
-              <p className={playing ? styles.muted : undefined}>
-                {playing
-                  ? ply > 0
-                    ? moveLabel(ply - 1, moves[ply - 1])
-                    : 'Starting…'
-                  : ply > 0
-                    ? `Paused after ${moveLabel(ply - 1, moves[ply - 1])}.`
-                    : 'Paused.'}
+              <p className={playing && from === 0 ? styles.muted : undefined}>
+                {from > 0 && ply >= from && (
+                  <>
+                    Going on into the <strong>{name}</strong>
+                    {(ply > from || !playing) && ': '}
+                  </>
+                )}
+                {playing && from > 0 && ply === from
+                  ? null
+                  : playing
+                    ? ply > 0
+                      ? moveLabel(ply - 1, moves[ply - 1])
+                      : 'Starting…'
+                    : ply > 0
+                      ? `Paused after ${moveLabel(ply - 1, moves[ply - 1])}.`
+                      : 'Paused.'}
               </p>
               <div className={styles.row}>
                 <button
@@ -1091,6 +1172,47 @@ export default function PlayThrough({
                     : ' Tap or drag a piece, or press Tab to type the move.')}
               </span>
             </p>
+          ) : lineEnd ? (
+            // The line stops here and says so; the puzzles are one choice among
+            // the ways on, not a step before them.
+            <>
+              <p>
+                <strong>That&apos;s the end of the line.</strong>
+                {hasWays && ' Where next?'}
+              </p>
+              {waysOn}
+              <div className={styles.row}>
+                {!noPuzzles && (
+                  <button
+                    type="button"
+                    className={hasWays ? styles.ghost : styles.primary}
+                    onClick={() => {
+                      setLearned(mine.length > 0);
+                      startTest();
+                    }}
+                    disabled={!puzzlesReady}
+                  >
+                    {!puzzlesReady
+                      ? 'Loading puzzles…'
+                      : branches.length > 0
+                        ? 'Test yourself'
+                        : `Try ${puzzles.length} ${puzzles.length === 1 ? 'puzzle' : 'puzzles'} from this line`}
+                  </button>
+                )}
+                <button
+                  type="button"
+                  className={noPuzzles && !hasWays ? styles.primary : styles.ghost}
+                  onClick={close}
+                >
+                  Back to the page
+                </button>
+                <button type="button" className={styles.ghost} onClick={startMemory}>
+                  Play it again
+                </button>
+                {sideSwitch}
+              </div>
+              {(hasTest || ways.length > 0) && levelPicker(true)}
+            </>
           ) : (
             // The way on beside the lead, as Watch's, so a short phone sees it
             // under the board; the level and the other ways after (review, 2026-12-13).
@@ -1262,7 +1384,8 @@ export default function PlayThrough({
               Back to the page
             </button>
           </div>
-          {next && (
+          {waysOn}
+          {!lineEnd && next && (
             <div className={styles.next}>
               <p className={styles.muted}>Next, the line most players go into from here:</p>
               <button
@@ -1313,7 +1436,8 @@ export default function PlayThrough({
           </div>
         </>
       )}
-      {typedForm}
+      {/* Gone at the line's end, so focus goes to the panel and Tab to the choices. */}
+      {!atLineEnd.current && typedForm}
     </section>
   );
 

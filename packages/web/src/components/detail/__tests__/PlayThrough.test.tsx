@@ -1761,6 +1761,9 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(
         screen.getByText(/Black's most common move here, 3\.\.\.Bf5 \(80% at your level\)/)
       ).toBeTruthy();
+      // Code review, 2026-12-26: a way can be missing because it is short or rare,
+      // so the note must not say that no named line exists.
+      expect(screen.queryByText(/no named line/i)).toBeNull();
     });
 
     it("offers a common move the line doesn't answer, without the puzzles first", async () => {
@@ -1776,7 +1779,7 @@ describe('PlayThrough (experiment prototype)', () => {
     it('leads back to the page when there is nowhere to go on to', async () => {
       await toTheEnd({ ways: [] });
       expect(screen.queryByText(/Where next/)).toBeNull();
-      expect(screen.getByText('No named line goes on from here yet.')).toBeTruthy();
+      expect(screen.getByText("That's as far as practice goes from here.")).toBeTruthy();
       expect(screen.getByRole('button', { name: 'Back to the page' })).toBeTruthy();
     });
 
@@ -1821,6 +1824,29 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(screen.getByText(/Going on into the/).textContent).toContain('Caro-Kann: Classical');
       await tick(1200);
       expect(position).toBe(fensOf(moves)[4]);
+    });
+
+    // Code review, 2026-12-26: the move left at was often a stop itself, so the
+    // learner who had just picked a reply was shown the replies again.
+    it('says where it is going before any stop, even from a move where Watch stops', async () => {
+      mockFetch(moves);
+      await act(async () => {
+        render(
+          <PlayThrough
+            name="Caro-Kann: Classical"
+            fen={fensOf(moves)[5]}
+            moves={moves}
+            band="1400"
+            initialSide="black"
+            onClose={vi.fn()}
+            from={2}
+          />
+        );
+      });
+      expect(screen.getByText(/Going on into the/)).toBeTruthy();
+      expect(screen.queryByRole('button', { name: 'Continue' })).toBeNull();
+      await tick(1200);
+      expect(position).toBe(fensOf(moves)[3]);
     });
 
     it('asks for no ways on without the flag', async () => {

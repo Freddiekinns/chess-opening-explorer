@@ -84,6 +84,27 @@ test.describe('phone', () => {
       .toBeLessThan(3);
   });
 
+  test("the first picks, and an opening's first moves, show without scrolling", async ({
+    page,
+  }) => {
+    await page.goto(HOME);
+    await expect(page.getByRole('link', { name: /Italian Game/ })).toBeInViewport();
+    await page.goto(`${HOME}#e4-e6-black`);
+    await expect(page.getByRole('button', { name: /^2\.d4/ })).toBeInViewport();
+  });
+
+  test('a swipe that starts on a piece scrolls the home page', async ({ page }) => {
+    await page.goto(HOME);
+    const box = (await board(page).boundingBox())!;
+    const client = await page.context().newCDPSession(page);
+    await client.send('Input.synthesizeScrollGesture', {
+      x: box.x + (3.5 * box.width) / 8,
+      y: box.y + (7.5 * box.height) / 8,
+      yDistance: -200,
+    });
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(100);
+  });
+
   test('the board stays in view while the moves scroll under it', async ({ page }) => {
     await page.goto(`${HOME}#e4-c5-black`);
     await expect(page.getByRole('button', { name: /^2\.Nf3/ })).toBeVisible();

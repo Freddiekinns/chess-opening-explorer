@@ -17,6 +17,11 @@
   text-wrap: balance;
 }
 
+/* Focused by the page when an opening is picked, never by Tab. */
+.name:focus {
+  outline: none;
+}
+
 /* The one orange exception for text, as on the opening's own page. */
 .variation {
   color: var(--color-brand-orange);
@@ -326,6 +331,19 @@
 }
 
 @media (max-width: 767px) {
+  /* Tight, so the first of the next moves shows on arrival. */
+  .overview .clamped {
+    -webkit-line-clamp: 2;
+  }
+
+  .tabs {
+    margin-top: var(--space-1);
+  }
+
+  .body {
+    padding-top: var(--space-1);
+  }
+
   .name {
     font-size: var(--text-2xl);
   }

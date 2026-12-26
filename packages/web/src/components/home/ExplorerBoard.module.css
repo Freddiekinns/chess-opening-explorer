@@ -57,6 +57,12 @@
   transition: transform 180ms ease;
 }
 
+/* On the first screen, only once it's picked up (see `home`). */
+.scrolls {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
 /* A finger on a piece drags it; anywhere else on the board scrolls the page. */
 .movable {
   cursor: grab;

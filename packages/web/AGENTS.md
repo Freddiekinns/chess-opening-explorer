@@ -63,6 +63,10 @@ is about 22 kB heavier), and it cannot be tried in production first.
   for nothing: `virtual:home-board` holds the start position and the picks.
 - **`chess.js` loads on idle or first touch**, and `react-chessboard` only with
   Practice. `ExplorerBoard` is its own board for that reason.
+- **Practice carries a short opening on to the learner's fourth move**
+  (`lib/practiceLine.ts`): many openings are one move for their side. Opponents
+  play what is most played at the learner's level, the learner's side what
+  players over 2200 do. The opening's own page still practises its bare line.
 - **Anything that opens an opening uses `useOpenOpening`**, which plays it on
   the board on `/` and goes to its page elsewhere.
 - **The picks and their two sentences are written by hand** in

@@ -29,9 +29,10 @@ interface ExplorerBoardProps {
   onMove: (from: string, to: string) => void;
   /** Drawn instead of the arrows while a plan is being read. */
   plan?: PlanReference | null;
-  /** On the first screen the arrows are the way in, so Tab reaches them. Beside
-   *  an opening's list of moves they'd only say everything twice. */
-  arrowsInTabOrder?: boolean;
+  /** The first screen: the arrows are the way in, so Tab reaches them (beside an
+   *  opening's list of moves they'd say everything twice), and the page scrolls
+   *  past the board, so a swipe that starts on a piece scrolls too. */
+  home?: boolean;
   /** The first touch: the page loads the rules of chess if it hasn't yet. */
   onTouched?: () => void;
 }
@@ -124,7 +125,7 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
   legal,
   onMove,
   plan,
-  arrowsInTabOrder = false,
+  home = false,
   onTouched,
 }) => {
   const [shown, setShown] = useState(() => ({ fen, pieces: movePieces([], fen) }));
@@ -243,7 +244,13 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
   const tags = arrows.map((arrow) => {
     const row = stack.get(arrow.to) ?? 0;
     stack.set(arrow.to, row + 1);
-    return { ...arrow, row, many: arrows.filter((a) => a.to === arrow.to).length };
+    return {
+      ...arrow,
+      row,
+      many: arrows.filter((a) => a.to === arrow.to).length,
+      // On a capture the tag sits on the square's edge, clear of the piece.
+      lift: !pieceOn(arrow.to) ? 0 : place(arrow.to, side)[1] === 0 ? 4.6 : -4.6,
+    };
   });
 
   const planArrow = (arrow: PlanArrow, key: string, faint: boolean) => (
@@ -268,6 +275,7 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
       onPointerMove={onPointerMove}
       onPointerUp={onPointerUp}
       onPointerCancel={() => {
+        if (press.current && !press.current.wasSelected) setSelected(null);
         press.current = null;
         setDrag(null);
       }}
@@ -314,7 +322,13 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
         return (
           <div
             key={id}
-            className={`${styles.piece} ${code[0] === mover ? styles.movable : ''} ${held ? styles.held : ''}`}
+            className={`${styles.piece} ${
+              code[0] === mover
+                ? home && selected !== square
+                  ? styles.scrolls
+                  : styles.movable
+                : ''
+            } ${held ? styles.held : ''}`}
             style={{
               transform: held
                 ? `translate(${(drag.x - 0.5) * 100}%, ${(drag.y - 0.5) * 100}%)`
@@ -358,14 +372,14 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
         !selected &&
         tags.map((a) => {
           const [col, row] = place(a.to, side);
-          const shift = (a.row - (a.many - 1) / 2) * 3.9;
+          const shift = (a.row - (a.many - 1) / 2) * 3.9 + a.lift;
           return (
             <button
               key={a.san}
               type="button"
               className={styles.tag}
               style={{ left: `${col * 12.5 + 6.25}%`, top: `${row * 12.5 + 6.25 + shift}%` }}
-              tabIndex={arrowsInTabOrder ? 0 : -1}
+              tabIndex={home ? 0 : -1}
               aria-label={`Play ${a.san}, ${a.tag} of games`}
               onPointerDown={(e) => e.stopPropagation()}
               onPointerUp={(e) => e.stopPropagation()}

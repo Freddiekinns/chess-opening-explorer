@@ -241,16 +241,33 @@
   .top {
     gap: var(--space-6);
   }
+
+  /* No room for the line beside the buttons, so it has its own row. */
+  .controls {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: var(--space-1);
+  }
+
+  .controls .moves,
+  .controls .hint {
+    flex-basis: 100%;
+    order: -1;
+  }
+
+  .practise {
+    margin-left: auto;
+  }
 }
 
 @media (max-width: 767px) {
   .page {
     /* The bar, the controls, the tabs and the heading keep their room. */
-    --board: min(calc(100vw - 2 * var(--space-4)), max(232px, calc(100svh - 225px)));
+    --board: min(calc(100vw - 2 * var(--space-4)), max(232px, calc(100svh - 350px)));
   }
 
   .up {
-    --board: clamp(232px, calc(100svh - 305px), calc(100vw - 2 * var(--space-4)));
+    --board: clamp(232px, calc(100svh - 350px), calc(100vw - 2 * var(--space-4)));
   }
 
   .top {
@@ -288,7 +305,7 @@
   }
 
   .side {
-    padding-top: var(--space-3);
+    padding-top: var(--space-2);
   }
 
   .controls {
@@ -317,28 +334,18 @@
     font-size: var(--text-xl);
   }
 
+  /* The line under the board has just said it. */
   .intro p {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    margin: 0;
-    font-size: var(--text-base);
+    display: none;
   }
 
-  .links {
+  .intro .links {
     display: contents;
   }
 
-  .links button:nth-child(1) {
+  .intro .links button {
     grid-column: 2;
     grid-row: 1;
-    font-size: var(--text-base);
-  }
-
-  .links button:nth-child(2) {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    justify-self: start;
-    min-height: 40px;
     font-size: var(--text-base);
   }
 

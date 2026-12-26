@@ -32,7 +32,7 @@ export const PICK_KINDS: PickKind[] = [
   {
     id: 'classical',
     title: 'Classical',
-    blurb: 'Pawns in the centre, pieces out, castle. A good place to start.',
+    blurb: 'Take the centre, get your pieces out. Start here.',
     lines: {
       white: [
         [
@@ -48,6 +48,7 @@ export const PICK_KINDS: PickKind[] = [
         [
           'e4 e5',
           'Black takes an equal share of the centre and lets the queen and bishop out. Expect the Italian, the Ruy Lopez and the Scotch.',
+          'Open Game, 1...e5',
         ],
         [
           'e4 e5 Nf3 Nf6',
@@ -108,7 +109,7 @@ export const PICK_KINDS: PickKind[] = [
   {
     id: 'sharp',
     title: 'Sharp',
-    blurb: "Both kings come under fire. You'll need to know some moves by heart.",
+    blurb: "Both kings can be attacked. You'll need to know some moves by heart.",
     style: 'sharp',
     lines: {
       white: [

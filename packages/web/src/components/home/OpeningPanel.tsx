@@ -1,4 +1,4 @@
-import React, { lazy, Suspense, useRef, useState } from 'react';
+import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpDown, ChevronDown, ChevronRight, Star } from 'lucide-react';
 import { ResultBar } from '../shared/ResultBar';
@@ -35,13 +35,15 @@ interface OpeningPanelProps {
   position: BoardPosition | null;
   /** The opening's name when the last position already gave it. */
   expectedName?: string;
-  /** Two sentences written for a suggested opening, shown before its overview. */
-  idea?: string;
+  /** For a suggested opening: two sentences to show before its overview, and the
+   *  name on its tile, where that isn't the site's. */
+  suggested?: { idea: string; label?: string };
   failed: boolean;
   onRetry: () => void;
   /** Moves played to get here. */
   ply: number;
-  lastSan?: string;
+  /** Every move of the line, including any ahead of this position. */
+  line: string[];
   view: MovesView | null;
   /** The last named opening on the way, for a position with no name. */
   lastNamed: { ply: number; position: BoardPosition; view: MovesView | null } | null;
@@ -88,7 +90,15 @@ const NextMoves: React.FC<{
   view: MovesView | null;
   ply: number;
   onPlay: (san: string) => void;
-}> = ({ position, view, ply, onPlay }) => {
+  /** Set when a row was pressed with the keyboard, whose focus goes with it. */
+  byKeyboard: React.RefObject<boolean>;
+}> = ({ position, view, ply, onPlay, byKeyboard }) => {
+  const first = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!byKeyboard.current) return;
+    byKeyboard.current = false;
+    first.current?.focus();
+  }, [byKeyboard]);
   const [sort, setSort] = useState<'played' | 'wins'>('played');
   const [all, setAll] = useState(false);
   const side = ply % 2 === 0 ? 'white' : 'black';
@@ -132,7 +142,7 @@ const NextMoves: React.FC<{
   return (
     <>
       <div className={styles.moveHead}>
-        <h3 className={styles.moveTitle}>What {mover(ply)} plays next</h3>
+        <h3 className={styles.moveTitle}>{mover(ply)} to move</h3>
         {counted.length > 0 && (
           <>
             {sorter('played', 'Played')}
@@ -141,14 +151,22 @@ const NextMoves: React.FC<{
         )}
       </div>
       <ul className={styles.moves}>
-        {shown.map(({ san, share, wins }) => {
+        {shown.map(({ san, share, wins }, i) => {
           const child = position.named[san];
           const name = child && replyName(parent, child.name);
           // Some lines are named after their move: "Elephant Gambit: 3.exd5".
           const label = name === numbered(ply, san) ? null : name;
           return (
             <li key={san}>
-              <button type="button" className={styles.move} onClick={() => onPlay(san)}>
+              <button
+                ref={i === 0 ? first : undefined}
+                type="button"
+                className={styles.move}
+                onClick={(e) => {
+                  byKeyboard.current = e.detail === 0;
+                  onPlay(san);
+                }}
+              >
                 <span className={styles.san}>{numbered(ply, san)}</span>
                 <span className={styles.moveName}>{label}</span>
                 <span className={styles.share}>{share ?? 'Rare'}</span>
@@ -169,27 +187,30 @@ const NextMoves: React.FC<{
 
 /** What to say, and where to go, when the position has no name. */
 const OutOfBook: React.FC<
-  Pick<OpeningPanelProps, 'position' | 'ply' | 'lastSan' | 'lastNamed' | 'onPlay' | 'onBackTo'>
-> = ({ position, ply, lastSan, lastNamed, onPlay, onBackTo }) => {
+  Pick<OpeningPanelProps, 'position' | 'ply' | 'line' | 'lastNamed' | 'onPlay' | 'onBackTo'>
+> = ({ position, ply, line, lastNamed, onPlay, onBackTo }) => {
   const ways = Object.entries(position?.named ?? {});
   const from = lastNamed?.position;
   const leftAt = lastNamed ? lastNamed.ply : 0;
+  // The move that left, which can be some way before the last one.
+  const left = line[leftAt] && numbered(leftAt, line[leftAt]);
   const instead = (lastNamed?.view?.result.moves ?? []).slice(0, 3);
   return (
     <>
-      <h2 className={styles.name}>Out of book</h2>
+      <h2 className={styles.name} tabIndex={-1}>
+        Out of book
+      </h2>
       <p className={styles.lead}>
-        {lastSan && <>{numbered(ply - 1, lastSan)} leads to a position we have no name for</>}
-        {from?.opening ? (
+        {lastNamed && left ? `${left} took you out of the book.` : 'This position has no name.'}
+        {from?.opening && (
           <>
-            . You were in the{' '}
+            {' '}
+            Before that you were in the{' '}
             <button type="button" className={styles.inlineButton} onClick={() => onBackTo(leftAt)}>
               {from.opening.name}
             </button>
             .
           </>
-        ) : (
-          '.'
         )}{' '}
         You can keep playing on the board.
       </p>
@@ -211,7 +232,7 @@ const OutOfBook: React.FC<
       {instead.length > 0 && (
         <>
           <h3 className={styles.moveTitle}>
-            {leftAt === 0 ? 'Most popular first moves' : 'Most popular alternatives'}
+            {leftAt === 0 ? 'Most popular first moves' : `Most popular alternatives to ${left}`}
           </h3>
           <ul className={styles.moves}>
             {instead.map((move) => (
@@ -250,6 +271,7 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
   const [open, setOpen] = useState(false);
   const tabsRef = useRef<HTMLDivElement>(null);
   const opening = position?.opening ?? null;
+  const byKeyboard = useRef(false);
 
   if (position && !opening) {
     return (
@@ -264,7 +286,7 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
     return (
       <div className={styles.panel} data-testid="opening-panel">
         {name && (
-          <h2 className={styles.name}>
+          <h2 className={styles.name} tabIndex={-1}>
             <Title name={name} />
           </h2>
         )}
@@ -334,8 +356,8 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
   return (
     <div className={styles.panel} data-testid="opening-panel">
       <div className={styles.head}>
-        <h2 className={styles.name}>
-          <Title name={opening.name} />
+        <h2 className={styles.name} tabIndex={-1}>
+          <Title name={props.suggested?.label ?? opening.name} />
         </h2>
         <button
           type="button"
@@ -351,8 +373,10 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
 
       {opening.description && (
         <div className={styles.overview}>
-          <p className={open ? undefined : styles.clamped}>{props.idea ?? opening.description}</p>
-          {open && props.idea && <p>{opening.description}</p>}
+          <p className={open ? undefined : styles.clamped}>
+            {props.suggested?.idea ?? opening.description}
+          </p>
+          {open && props.suggested && <p>{opening.description}</p>}
           {open && <StyleTags profile={opening.style_profile} showPlans size="sm" />}
           <button
             type="button"
@@ -402,6 +426,7 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
                 view={view}
                 ply={ply}
                 onPlay={props.onPlay}
+                byKeyboard={byKeyboard}
               />
               {phone && results}
             </>

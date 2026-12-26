@@ -44,6 +44,7 @@ import {
 import { sideOf, type Pick } from '../lib/homePicks';
 import { rankingBand } from '../lib/lichessExplorer';
 import type { PlanReference } from '../lib/planReferences';
+import { practiceLine, type PracticeLine } from '../lib/practiceLine';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
 import { levelLabel } from '../lib/styleProfile';
 import { loadFullSearchIndex } from '../lib/searchIndex';
@@ -250,8 +251,8 @@ const BoardHomePage: React.FC = () => {
   const openedPractice = useRef(false);
   const openingFen = opening?.fen;
   useEffect(() => {
-    if (canPractise && openingFen) prefetchTest(openingFen, testLevel(myLevel));
-  }, [canPractise, openingFen, myLevel]);
+    if (canPractise && openingFen) prefetchTest(openingFen, testLevel(band));
+  }, [canPractise, openingFen, band]);
   const practise = () => {
     trackEvent('playthrough_start');
     // Scrolled down a phone's panel, the board would go with it: nothing is
@@ -274,27 +275,40 @@ const BoardHomePage: React.FC = () => {
     wasPractising.current = practising;
   }, [practising]);
 
-  /** The most played reply with a name: where practice leads on to. */
-  const nextLine = useMemo(() => {
-    const move = view?.result.moves.find((m) => position?.named[m.san]);
-    if (!move || !position) return null;
-    return {
-      name: position.named[move.san].name,
-      move: numbered(ply, move.san),
-      onGo: (practiceSide: Side) => {
-        trackEvent('playthrough_next');
-        openedPractice.current = false;
-        navigate(
-          {
-            pathname: '/',
-            search: location.search,
-            hash: encodeLine({ sans: [...line.slice(0, ply), move.san], side: practiceSide }),
-          },
-          { replace: true, state: { practising: true, practiceSide } as LineState }
-        );
-      },
+  // The line practice plays, worked out when it opens. Not again when the level
+  // is changed inside it: that would swap the line under the learner.
+  const practiceSide = state.practiceSide ?? side;
+  const [drill, setDrill] = useState<(PracticeLine & { from: string }) | null>(null);
+  const drillFrom = `${openingFen} ${practiceSide}`;
+  const drillBand = useRef(band);
+  drillBand.current = band;
+  const openingMoves = opening?.moves;
+  useEffect(() => {
+    if (!practising || !Chess || !openingMoves) return;
+    let live = true;
+    void practiceLine(Chess, sansFromMoves(openingMoves), practiceSide, drillBand.current).then(
+      (found) => live && setDrill({ ...found, from: drillFrom })
+    );
+    return () => {
+      live = false;
     };
-  }, [view, position, ply, line, navigate, location.search]);
+  }, [practising, Chess, openingMoves, practiceSide, drillFrom]);
+  const drillNext = drill?.next && {
+    name: drill.next.name,
+    move: numbered(drill.moves.length, drill.next.san),
+    onGo: (chosen: Side) => {
+      trackEvent('playthrough_next');
+      openedPractice.current = false;
+      navigate(
+        {
+          pathname: '/',
+          search: location.search,
+          hash: encodeLine({ sans: [...drill.moves, drill.next!.san], side: chosen }),
+        },
+        { replace: true, state: { practising: true, practiceSide: chosen } as LineState }
+      );
+    },
+  };
 
   // --- Scrolling. The home content stays mounted under an opening, so Back
   // finds its filters and its place.
@@ -318,6 +332,25 @@ const BoardHomePage: React.FC = () => {
     const frame = requestAnimationFrame(() => window.scrollTo(0, top));
     return () => cancelAnimationFrame(frame);
   }, [up, state.chosen, navigationType, location.key]);
+
+  // The tile or link pressed is hidden once its opening is up, and a hidden
+  // element drops focus to the top of the page. So it moves to the opening's
+  // name, and Back returns it to the tile.
+  const panelRef = useRef<HTMLDivElement>(null);
+  const homeFocus = useRef<HTMLElement | null>(null);
+  const keepHomeFocus = (e: React.FocusEvent<HTMLElement>) => {
+    homeFocus.current = e.target;
+  };
+  const nameShown = position !== null || failed;
+  useEffect(() => {
+    // The browser may not have dropped it yet, so a hidden one counts as lost.
+    const active = document.activeElement;
+    if (active && active !== document.body && !active.closest('[hidden]')) return;
+    const target = up ? panelRef.current?.querySelector('h2') : homeFocus.current;
+    if (!up) homeFocus.current = null;
+    if (up && !nameShown) return;
+    target?.focus({ preventScroll: true });
+  }, [up, nameShown, openingFen]);
 
   // The bottom tab bar gives its height to the board while an opening is up.
   useEffect(() => {
@@ -375,7 +408,13 @@ const BoardHomePage: React.FC = () => {
   const seoDescription =
     'Explore 12,000+ chess openings with videos, studies, win rates, and practice tools. Find the perfect opening for your style.';
 
-  const tap = phone ? 'tap' : 'click';
+  const savedShown = phone ? 3 : 4;
+  // On a phone it goes below the picks, so the first of them show on arrival.
+  const pasteAGame = (
+    <button type="button" onClick={() => setPasting(true)}>
+      Paste a game
+    </button>
+  );
   const lastMove = ply > 0 ? replayed?.squares[ply - 1] : null;
 
   return (
@@ -394,20 +433,30 @@ const BoardHomePage: React.FC = () => {
 
       <div className={`${styles.top} ${practising ? styles.practising : ''}`}>
         <div className={styles.boardColumn}>
-          {practising && opening ? (
-            <Suspense fallback={<p role="status">Loading practice…</p>}>
+          {practising && opening && drill?.from !== drillFrom ? (
+            <p className={styles.hint} role="status">
+              Loading practice…
+            </p>
+          ) : practising && opening && drill ? (
+            <Suspense
+              fallback={
+                <p className={styles.hint} role="status">
+                  Loading practice…
+                </p>
+              }
+            >
               <PlayThrough
                 key={opening.fen}
                 name={opening.name}
                 family={opening.family_id ?? undefined}
                 fen={opening.fen}
-                moves={sansFromMoves(opening.moves)}
-                band={myLevel}
+                moves={drill.moves}
+                band={band}
                 onBandChange={(next) => saveMyLevel(next, 'landing')}
                 onClose={closePractice}
                 panelSlot={phone ? null : practiceSlot}
-                next={nextLine}
-                initialSide={state.practiceSide ?? side}
+                next={drillNext}
+                initialSide={practiceSide}
                 onPlans={
                   opening.common_plans.length > 0
                     ? () => {
@@ -428,7 +477,7 @@ const BoardHomePage: React.FC = () => {
                 legal={legal}
                 onMove={onMove}
                 plan={plan}
-                arrowsInTabOrder={!up}
+                home={!up}
                 onTouched={Chess ? undefined : loadChess}
               />
               <div className={styles.controls}>
@@ -478,7 +527,9 @@ const BoardHomePage: React.FC = () => {
                   <p className={styles.hint}>
                     {up
                       ? ''
-                      : `Make a move, or ${tap} an arrow. ${phone ? '' : 'The number is how often it’s played.'}`}
+                      : phone
+                        ? 'Tap an arrow or play a move. % is how often it’s played.'
+                        : 'Click an arrow or play a move. The number is how often it’s played.'}
                   </p>
                 )}
                 {canPractise && (
@@ -521,7 +572,7 @@ const BoardHomePage: React.FC = () => {
                     className={styles.icon}
                     aria-label="Back to the start"
                     title="Back to the start"
-                    onClick={() => go([], { side: 'white' })}
+                    onClick={() => go([], { side: 'white', push: true })}
                   >
                     <RotateCcw size={18} />
                   </button>
@@ -534,15 +585,15 @@ const BoardHomePage: React.FC = () => {
         <div className={styles.side}>
           <div ref={setPracticeSlot} hidden={!practising} />
           {!practising && up && (
-            <>
+            <div ref={panelRef}>
               <OpeningPanel
                 position={position}
                 expectedName={key ? nameAt(key) : undefined}
-                idea={homeBoard.picks.find((p) => p.fen === opening?.fen)?.idea}
+                suggested={homeBoard.picks.find((p) => p.fen === opening?.fen)}
                 failed={failed}
                 onRetry={retry}
                 ply={ply}
-                lastSan={line[ply - 1]}
+                line={line}
                 view={view}
                 lastNamed={
                   lastNamed && {
@@ -569,9 +620,9 @@ const BoardHomePage: React.FC = () => {
                 onKind={setKind}
                 onPick={(p) => pick(p, 'other')}
               />
-            </>
+            </div>
           )}
-          <div hidden={up}>
+          <div hidden={up} onFocus={keepHomeFocus}>
             <div className={styles.intro}>
               <h1>Pick an opening to learn</h1>
               <p>Play a move on the board, or start with one of these.</p>
@@ -579,19 +630,19 @@ const BoardHomePage: React.FC = () => {
                 <button type="button" onClick={surprise}>
                   Surprise me
                 </button>
-                <button type="button" onClick={() => setPasting(true)}>
-                  Paste a game
-                </button>
+                {!phone && pasteAGame}
               </div>
             </div>
             {repertoire.length > 0 && (
               <section className={styles.repertoire} aria-labelledby="your-repertoire">
                 <div className={styles.rowHead}>
                   <h2 id="your-repertoire">Your repertoire</h2>
-                  <Link to="/repertoire">See all {repertoire.length}</Link>
+                  {repertoire.length > savedShown && (
+                    <Link to="/repertoire">See all {repertoire.length}</Link>
+                  )}
                 </div>
                 <div className={styles.saved}>
-                  {repertoire.slice(0, phone ? 3 : 4).map((entry) => {
+                  {repertoire.slice(0, savedShown).map((entry) => {
                     const from = sideFor(entry.name);
                     return (
                       <Tile
@@ -606,11 +657,12 @@ const BoardHomePage: React.FC = () => {
               </section>
             )}
             <HomePicks onPick={(p) => pick(p, 'pick')} onSeeAll={seeAll} />
+            {phone && <div className={styles.links}>{pasteAGame}</div>}
           </div>
         </div>
       </div>
 
-      <section ref={allRef} className={styles.all} hidden={up}>
+      <section ref={allRef} className={styles.all} hidden={up} onFocus={keepHomeFocus}>
         <PopularOpeningsGrid
           className="main-grid"
           title="All openings"

@@ -249,7 +249,9 @@ memory, once a session) and `playthrough_next` (`{ kind, rank }` when it comes
 from the line's end), so `practice_*` keeps meaning "played the line once".
 Behind `LINE_END_ON` (`?lab=lineend`), practice stops at the end of the line and
 offers the ways on, with the test as one of them: leaving from there sends no
-abandon, and most sessions end without a `playthrough_complete`. Testing it on
+abandon, and most sessions end without a `playthrough_complete`. Leaving later,
+from the puzzles or a second go, still sends one: an abandon counts as giving up
+on the line only when the session has no `playthrough_played`. Testing it on
 production: PostHog can take ~5 minutes to show events, so a missing event is
 not yet a lost one — check the browser's requests to `eu.i.posthog.com` for a
 200 first. Test traffic is excluded by the project's test-user filter, keyed on

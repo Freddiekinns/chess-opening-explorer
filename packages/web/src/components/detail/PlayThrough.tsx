@@ -307,7 +307,8 @@ export default function PlayThrough({
   // ── Watch ──
   const [ply, setPly] = useState(from);
   const [playing, setPlaying] = useState(from > 0);
-  const [paused, setPaused] = useState<number | null>(null);
+  // Going on, the first stop counts as seen: the learner has just picked that reply.
+  const [paused, setPaused] = useState<number | null>(from > 0 ? from : null);
   const [held, setHeld] = useState(false);
   useEffect(() => {
     // The button shows at once; the playback waits for the shares, which say

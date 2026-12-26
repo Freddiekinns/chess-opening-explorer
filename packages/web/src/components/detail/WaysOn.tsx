@@ -34,11 +34,13 @@ export default function WaysOn({ moves, side, ways, branch, usual, ownLevel, onG
   const mover = end % 2 === 0 ? 'white' : 'black';
   const opp = side === 'white' ? 'Black' : 'White';
   const games = (share: number) => `${pct(share)}${ownLevel ? ' at your level' : ' of games'}`;
+  // A way can be missing because it is short, rare or never arrived, so this says
+  // where practice stops and never that no named line exists.
   const note =
     usual && !ways.some((w) => w.moves[0] === usual.san)
-      ? `${opp}'s most common move here, ${label(end, usual.san)} (${games(usual.share)}), has no named line to practise yet.`
+      ? `${opp}'s most common move here is ${label(end, usual.san)} (${games(usual.share)}). Practice stops before it.`
       : ways.length === 0 && !branch
-        ? 'No named line goes on from here yet.'
+        ? "That's as far as practice goes from here."
         : null;
   return (
     <>

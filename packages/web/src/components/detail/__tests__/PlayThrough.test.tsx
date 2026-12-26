@@ -1759,7 +1759,7 @@ describe('PlayThrough (experiment prototype)', () => {
       );
       // The stats here have 3...Bf5 as the usual move.
       expect(
-        screen.getByText(/Black's most common move here, 3\.\.\.Bf5 \(80% at your level\)/)
+        screen.getByText(/Black's most common move here is 3\.\.\.Bf5 \(80% at your level\)/)
       ).toBeTruthy();
       // Code review, 2026-12-26: a way can be missing because it is short or rare,
       // so the note must not say that no named line exists.

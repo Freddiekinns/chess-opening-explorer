@@ -2,7 +2,7 @@
  * The board home page against the real position service: what a visitor reaches
  * by each way in, and that Back undoes it.
  */
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { createRequire } from 'node:module';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -193,28 +193,75 @@ describe('an opening on the board', () => {
     expect(pages()).toBe(1);
   });
 
-  it("practises the opening's own line, and offers the next named one", async () => {
+  it('practises enough moves to be worth practising, at the rating shown', async () => {
     visit('/#e4-e6-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Practice' }));
     await screen.findByRole('button', { name: 'Close practice' });
-    expect(practice.mock.lastCall![0]).toMatchObject({
-      name: 'French Defense',
-      moves: ['e4', 'e6'],
-      initialSide: 'black',
-      next: { move: '2.d4', name: 'French Defense: Normal Variation' },
-    });
+    const props = practice.mock.lastCall![0];
+    expect(props).toMatchObject({ name: 'French Defense', initialSide: 'black', band: 'all' });
+    // The French is one move for Black: the main line follows, to Black's fourth.
+    expect(props.moves.slice(0, 4)).toEqual(['e4', 'e6', 'd4', 'd5']);
+    expect(props.moves).toHaveLength(8);
     fireEvent.click(screen.getByRole('button', { name: 'Close practice' }));
     await heading('French Defense');
     await waitFor(() => expect(screen.getByRole('button', { name: 'Practice' })).toHaveFocus());
   });
+
+  it('leads on from practice to a line with a new move for the learner', async () => {
+    visit('/#e4-e6-black');
+    fireEvent.click(await screen.findByRole('button', { name: 'Practice' }));
+    await screen.findByRole('button', { name: 'Close practice' });
+    const first = practice.mock.lastCall![0];
+    act(() => first.next.onGo('black'));
+    await waitFor(() => expect(practice.mock.lastCall![0].moves.length).toBeGreaterThan(8));
+    const second = practice.mock.lastCall![0].moves;
+    expect(second).toHaveLength(10);
+  });
+
+  it('goes back to an opening after a reset', async () => {
+    const router = visit('/#e4-c5-black');
+    await heading('Sicilian Defense');
+    fireEvent.click(screen.getByRole('button', { name: 'Back to the start' }));
+    await waitFor(() => expect(router.state.location.hash).toBe(''));
+    await router.navigate(-1);
+    await heading('Sicilian Defense');
+  });
+});
+
+describe('with the keyboard', () => {
+  it('moves to the opening, and back to the tile it came from', async () => {
+    const router = visit();
+    const tile = screen.getByRole('link', { name: /Slav Defense/ });
+    tile.focus();
+    fireEvent.click(tile);
+    tile.blur(); // What a browser does when the tile is hidden; jsdom keeps it.
+    await waitFor(async () => expect(await heading('Slav Defense')).toHaveFocus());
+    await router.navigate(-1);
+    await waitFor(() => expect(tile).toHaveFocus());
+  });
+
+  it('stays in the list of moves when a move is played from it', async () => {
+    visit('/#e4-white');
+    const row = await screen.findByRole('button', { name: /^1\.\.\.c5/ });
+    fireEvent.click(row, { detail: 0 });
+    await heading('Sicilian Defense');
+    await waitFor(() => expect(screen.getByRole('button', { name: /^2\.Nf3/ })).toHaveFocus());
+  });
 });
 
 describe('off the beaten track', () => {
+  it('names the move that left the book, not the last one', async () => {
+    visit('/#e4-c5-Nf3-h5-h4-white');
+    await heading('Out of book');
+    expect(await screen.findByText(/^2\.\.\.h5 took you out of the book/)).toBeVisible();
+    expect(screen.getByText('Most popular alternatives to 2...h5')).toBeVisible();
+  });
+
   it('says a position has no name, and gives ways back', async () => {
     const router = visit('/#d4-d5-e3-c5-white');
     await heading('Out of book');
     const back = await screen.findByRole('button', { name: /^3\.Nf3\s*Queen's Pawn: Krause/ });
-    expect(await screen.findByText('Most popular alternatives')).toBeVisible();
+    expect(await screen.findByText('Most popular alternatives to 2...c5')).toBeVisible();
     fireEvent.click(back);
     await heading(/Krause/);
     expect(router.state.location.hash).toBe('#d4-d5-e3-c5-Nf3-white');

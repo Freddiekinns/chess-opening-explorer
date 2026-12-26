@@ -59,5 +59,7 @@ already give them, and where can they go next?
 - Playwright can't show a phone's collapsing address bar, so `dvh` vs `svh`
   is invisible to it. Probe that by resizing the viewport height.
 - Selectors: the practice root is `[role=region][aria-label^="Practise"]`, the
-  panel `section[aria-live]`, squares `[data-square]`. A markup change there
+  panel `section[aria-live]` (plus
+  `[class*="_stop_"]` in the card at wide sizes, where Watch's stops show; without
+  it the walk hung there until night 15), squares `[data-square]`. A markup change there
   breaks the walk before it breaks the feature.

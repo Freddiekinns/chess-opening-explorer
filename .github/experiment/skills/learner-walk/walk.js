@@ -60,7 +60,9 @@ async function walk(browser, W, H) {
   await page.locator('button', { hasText: /^Practi[cs]e/ }).first().click();
   const root = page.locator('[role=region][aria-label^="Practise"]');
   await root.waitFor();
-  const panel = page.locator('section[aria-live]').first();
+  // Wide sizes put Watch's stops in the card under the move list, not in the section.
+  const panel = page.locator('section[aria-live], [class*="_stop_"]');
+  const panelText = async () => (await panel.allInnerTexts()).join(' ').replace(/\s+/g, ' ');
 
   const placement = () =>
     root.evaluate((r) => {
@@ -95,8 +97,7 @@ async function walk(browser, W, H) {
         if (cs.position === 'fixed' && cs.display !== 'none' && cs.visibility !== 'hidden' && b.height > 0 && b.bottom >= innerHeight - 2 && b.top > innerHeight / 2)
           fold = Math.min(fold, b.top);
       }
-      const sec = document.querySelector('section[aria-live]');
-      const btns = sec ? [...sec.querySelectorAll('button, select')] : [];
+      const btns = [...document.querySelectorAll('section[aria-live], [class*="_stop_"]')].flatMap((e) => [...e.querySelectorAll('button, select')]);
       return {
         fold,
         low: btns.filter((b) => b.getBoundingClientRect().bottom > fold).map((b) => (b.textContent || b.getAttribute('aria-label') || '').trim().slice(0, 40)),
@@ -131,7 +132,7 @@ async function walk(browser, W, H) {
   let x;
   while (steps++ < 400) {
     await page.waitForTimeout(450);
-    const text = (await panel.innerText()).replace(/\s+/g, ' ');
+    const text = (await panelText());
     if (text !== last) { log('PANEL', text); last = text; }
     // ?lab=lineend: the line's end offers the ways on (night 14). WAY=n takes the
     // nth, once; then the test, if there is one, or the walk ends here.
@@ -176,7 +177,7 @@ async function walk(browser, W, H) {
           log('BRANCH', (await door.innerText()).trim());
           await door.click();
           await page.waitForTimeout(2500);
-          log('BRANCH opened', decodeURIComponent(page.url()), 'practising:', await root.count(), '|', (await panel.innerText()).replace(/\s+/g, ' ').slice(0, 120));
+          log('BRANCH opened', decodeURIComponent(page.url()), 'practising:', await root.count(), '|', (await panelText()).slice(0, 120));
           await snap('branch-open');
         }
       }

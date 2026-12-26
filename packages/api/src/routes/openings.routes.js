@@ -9,6 +9,7 @@ const styleTags = require('../services/style-tags-service');
 const bandStats = require('../services/band-stats-service');
 const positionStats = require('../services/position-stats-service');
 const playThrough = require('../services/play-through-service');
+const PositionService = require('../services/position-service');
 const { nameQualifiers } = require('../services/name-qualifiers');
 const { sharedNameFens } = require('../services/shared-names');
 const {
@@ -24,6 +25,7 @@ const treeService = new TreeService();
 const videoAccessService = new VideoAccessService();
 const courseService = new CourseService();
 const browseService = new BrowseService();
+const positionService = new PositionService(ecoService);
 const familyResourceService = new FamilyResourceService({
   ecoService,
   videoAccessService,
@@ -264,6 +266,25 @@ router.get('/page/:fen', async (req, res) => {
       success: false,
       error: error.message,
     });
+  }
+});
+
+/**
+ * @route GET /api/openings/position/:key
+ * @desc What the home page's board shows at a position: the opening if it has a
+ * name, its results by level, and the named openings one move away. The key is
+ * a FEN's first four fields; counters are ignored. An unnamed position is a
+ * normal answer (`opening: null`), not a 404 — the board can reach any of them.
+ */
+router.get('/position/:key', (req, res) => {
+  try {
+    const data = positionService.lookup(req.params.key);
+    if (!data) {
+      return res.status(400).json({ success: false, error: 'Not a chess position' });
+    }
+    res.json({ success: true, data });
+  } catch (error) {
+    res.status(500).json({ success: false, error: error.message });
   }
 });
 

@@ -78,6 +78,15 @@
       ]
     },
     {
+      "source": "/api/openings/position/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "s-maxage=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
       "source": "/api/openings/page/(.*)",
       "headers": [
         {

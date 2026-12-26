@@ -75,6 +75,7 @@ describe('what cannot change within a deployment is cached for longer than a vis
     '/api/openings/browse',
     '/api/openings/semantic-search',
     '/api/openings/page/(.*)',
+    '/api/openings/position/(.*)',
     '/api/openings/fen/(.*)',
     '/api/families',
   ];

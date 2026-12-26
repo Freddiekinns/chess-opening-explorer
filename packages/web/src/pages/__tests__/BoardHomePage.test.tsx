@@ -1,0 +1,231 @@
+/**
+ * The board home page against the real position service: what a visitor reaches
+ * by each way in, and that Back undoes it.
+ */
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { createRequire } from 'node:module';
+import { createMemoryRouter, RouterProvider } from 'react-router-dom';
+import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
+
+vi.mock('../../lib/homeSwitch', () => ({ HOME_BOARD_ON: true, homeBoard: true }));
+const practice = vi.fn();
+vi.mock('../../components/detail/PlayThrough', () => ({
+  default: (props: Record<string, unknown>) => {
+    practice(props);
+    return (
+      <button type="button" onClick={props.onClose as () => void}>
+        Close practice
+      </button>
+    );
+  },
+}));
+
+import BoardHomePage from '../BoardHomePage';
+
+const require = createRequire(import.meta.url);
+const ECOService = require('../../../../api/src/services/eco-service.js');
+const PositionService = require('../../../../api/src/services/position-service.js');
+const positions = new PositionService(new ECOService());
+const asked: string[] = [];
+let down = false;
+
+const json = (body: unknown, ok = true) => ({ ok, json: async () => body });
+const card = {
+  fen: 'rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2',
+  name: 'Scandinavian Defense',
+  eco: 'B01',
+  moves: '1. e4 d5',
+  family_id: 'scandinavian',
+  games_analyzed: 10,
+  white_win_rate: null,
+  draw_rate: null,
+  black_win_rate: null,
+};
+
+beforeAll(async () => {
+  // The tabs load on demand; compiling one can outlast a findBy on a busy machine.
+  await Promise.all([
+    import('../../components/home/PlansTab'),
+    import('../../components/home/ResourcesTab'),
+  ]);
+  window.scrollTo = vi.fn();
+  Element.prototype.scrollIntoView = vi.fn();
+  vi.stubGlobal('fetch', async (url: string) => {
+    asked.push(url);
+    if (url.includes('/position/')) {
+      if (down) return json({ success: false }, false);
+      const key = decodeURIComponent(url.split('/position/')[1]);
+      return json({ success: true, data: positions.lookup(key) });
+    }
+    if (url.includes('/browse')) {
+      return json({
+        success: true,
+        items: [card],
+        total: 1,
+        remaining: 0,
+        facets: { style: [], family: [] },
+      });
+    }
+    if (url.includes('/page/')) {
+      return json({
+        success: true,
+        data: {
+          videos: [],
+          videoContext: { source: 'none', family: null },
+          courses: { courses: [], source: 'none', family: null, searchLinks: null },
+        },
+      });
+    }
+    return json({ success: true, data: null });
+  });
+});
+
+beforeEach(() => {
+  localStorage.clear();
+  practice.mockClear();
+  asked.length = 0;
+  down = false;
+});
+
+function visit(address = '/') {
+  const router = createMemoryRouter(
+    [
+      { path: '/', element: <BoardHomePage /> },
+      { path: '*', element: <p>Another page</p> },
+    ],
+    { initialEntries: [address] }
+  );
+  render(<RouterProvider router={router} />);
+  return router;
+}
+const panel = () => screen.findByTestId('opening-panel');
+const heading = (name: string | RegExp) => screen.findByRole('heading', { level: 2, name });
+
+describe('arriving', () => {
+  it('shows the first moves and the picks without asking for a position', () => {
+    visit();
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Pick an opening to learn');
+    expect(screen.getByRole('button', { name: /^Play e4, \d+% of games$/ })).toBeVisible();
+    expect(screen.getByRole('link', { name: /London System/ })).toHaveAttribute(
+      'href',
+      expect.stringMatching(/^\/opening\//)
+    );
+    expect(asked.some((url) => url.includes('/position/'))).toBe(false);
+  });
+
+  it('opens a shared address where it points', async () => {
+    visit('/?utm=x#e4-e6-black');
+    await heading('French Defense');
+    expect(screen.getByTestId('explorer-board')).toHaveAttribute('data-side', 'black');
+  });
+});
+
+describe('ways in', () => {
+  it('plays a pick on the board, and Back is home', async () => {
+    const router = visit('/?utm=x');
+    fireEvent.click(screen.getByRole('link', { name: /Slav Defense/ }));
+    await heading('Slav Defense');
+    expect(router.state.location).toMatchObject({ search: '?utm=x', hash: '#d4-d5-c4-c6-black' });
+    expect(within(await panel()).getByText(/Black supports d5 with the c-pawn/)).toBeVisible();
+    await router.navigate(-1);
+    await waitFor(() => expect(screen.queryByTestId('opening-panel')).toBeNull());
+    expect(screen.getByRole('heading', { level: 1 })).toBeVisible();
+  });
+
+  it('plays a card from the full list, and leaves a new-tab click alone', async () => {
+    const router = visit();
+    const link = await screen.findByRole('link', { name: 'Scandinavian Defense' });
+    fireEvent.click(link, { ctrlKey: true });
+    expect(router.state.location.hash).toBe('');
+    fireEvent.click(link);
+    await heading('Scandinavian Defense');
+    expect(router.state.location.hash).toBe('#e4-d5-black');
+  });
+
+  it('plays an arrow, then a listed reply, as one step back', async () => {
+    const router = visit();
+    fireEvent.click(screen.getByRole('button', { name: /^Play e4,/ }));
+    await heading("King's Pawn Game");
+    fireEvent.click(await screen.findByRole('button', { name: /^1\.\.\.c5/ }));
+    await heading('Sicilian Defense');
+    fireEvent.click(screen.getByRole('button', { name: 'Previous move' }));
+    await heading("King's Pawn Game");
+    fireEvent.click(screen.getByRole('button', { name: 'Next move' }));
+    await heading('Sicilian Defense');
+    await router.navigate(-1);
+    await waitFor(() => expect(router.state.location.hash).toBe(''));
+  });
+
+  it('lists the style See all names', async () => {
+    const router = visit();
+    fireEvent.click(screen.getAllByRole('button', { name: /^See all/ })[0]);
+    await waitFor(() => expect(router.state.location.search).toBe('?style=solid'));
+  });
+});
+
+describe('an opening on the board', () => {
+  it('saves to the repertoire, which then heads the home page', async () => {
+    visit('/#e4-c5-black');
+    fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
+    expect(screen.getByRole('button', { name: 'Remove from repertoire' })).toBeVisible();
+    fireEvent.click(screen.getByRole('button', { name: 'Back to the start' }));
+    expect(await screen.findByRole('heading', { name: 'Your repertoire' })).toBeVisible();
+  });
+
+  it('draws a plan on the board and says it', async () => {
+    visit('/#e4-e5-Nf3-Nc6-Bc4-white');
+    fireEvent.click(await screen.findByRole('tab', { name: 'Plans' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'd2-d4' }));
+    expect(await screen.findByText('Pawn from d2 to d4')).toBeVisible();
+    fireEvent.click(screen.getByRole('tab', { name: 'Next moves' }));
+    await waitFor(() => expect(screen.queryByText('Pawn from d2 to d4')).toBeNull());
+  });
+
+  it('asks for videos and studies only when their tab opens, once for both', async () => {
+    visit('/#d4-f5-black');
+    const pages = () => asked.filter((url) => url.includes('/page/')).length;
+    const videos = await screen.findByRole('tab', { name: 'Videos' });
+    expect(pages()).toBe(0);
+    fireEvent.click(videos);
+    await screen.findByText('No videos for this opening yet.');
+    fireEvent.click(screen.getByRole('tab', { name: 'Studies' }));
+    await screen.findByText('No studies for this opening yet.');
+    expect(pages()).toBe(1);
+  });
+
+  it("practises the opening's own line, and offers the next named one", async () => {
+    visit('/#e4-e6-black');
+    fireEvent.click(await screen.findByRole('button', { name: 'Practice' }));
+    await screen.findByRole('button', { name: 'Close practice' });
+    expect(practice.mock.lastCall![0]).toMatchObject({
+      name: 'French Defense',
+      moves: ['e4', 'e6'],
+      initialSide: 'black',
+      next: { move: '2.d4', name: 'French Defense: Normal Variation' },
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Close practice' }));
+    await heading('French Defense');
+    await waitFor(() => expect(screen.getByRole('button', { name: 'Practice' })).toHaveFocus());
+  });
+});
+
+describe('off the beaten track', () => {
+  it('says a position has no name, and gives ways back', async () => {
+    const router = visit('/#d4-d5-e3-c5-white');
+    await heading('Out of book');
+    const back = await screen.findByRole('button', { name: /^3\.Nf3\s*Queen's Pawn: Krause/ });
+    expect(await screen.findByText('Most popular alternatives')).toBeVisible();
+    fireEvent.click(back);
+    await heading(/Krause/);
+    expect(router.state.location.hash).toBe('#d4-d5-e3-c5-Nf3-white');
+  });
+
+  it('says when a position fails to load, and tries again', async () => {
+    down = true;
+    visit('/#b4-white');
+    const retry = await screen.findByRole('button', { name: 'Try again' });
+    down = false;
+    fireEvent.click(retry);
+    await heading(/Polish|Orangutan|Sokolsky/);
+  });
+});

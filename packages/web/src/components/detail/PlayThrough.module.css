@@ -138,8 +138,10 @@
 /* The page board's size, so practice never resizes it: the column's width
    below 1024 px (owner, 2026-12-12: a cap from the phone's height shrank it
    from 340 to 284 px at 390x664, a real phone with its browser bars). */
+/* The home page sets --practice-board to its own board's size. */
 .board {
   width: 100%;
+  max-width: var(--practice-board, none);
   margin: 0 auto;
 }
 
@@ -147,8 +149,8 @@
    the dynamic unit follows a phone's address bar and resized it on scroll. */
 @media (min-width: 1024px) {
   .board {
-    max-width: calc(100vh - 340px);
-    max-width: calc(100svh - 340px);
+    max-width: var(--practice-board, calc(100vh - 340px));
+    max-width: var(--practice-board, calc(100svh - 340px));
   }
 }
 

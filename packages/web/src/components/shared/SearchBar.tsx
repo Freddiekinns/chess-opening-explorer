@@ -187,7 +187,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           // on the input keeps the row alive to receive it.
           <div className="search-hub-dropdown" onMouseDown={(e) => e.preventDefault()}>
             <SearchHub
-              onSelect={(fen) => {
+              onSelect={({ fen }) => {
                 setIsFocused(false);
                 setDismissed(true);
                 // Hub rows come from history and the repertoire, so the

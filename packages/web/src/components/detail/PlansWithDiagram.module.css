@@ -19,6 +19,11 @@
   color: var(--color-text-secondary);
 }
 
+/* On the home page, where the plans draw on the page's own board. */
+.hintAbove {
+  margin-bottom: var(--space-3);
+}
+
 /* Common plans beside their diagram (#230). The diagram sticks at the same
    offset as the main board's column, so it stays in view through the plans.
    The plans reach the page's right edge, like the cards above them. */

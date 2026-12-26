@@ -16,6 +16,9 @@ interface PlansWithDiagramProps {
   heading?: React.ReactNode;
   /** The side at the bottom, following the main board's flip. */
   orientation?: 'white' | 'black';
+  /** The page has a board of its own to draw on: it's told which reference is
+   *  being read, and no diagram is drawn here. */
+  onReference?: (reference: PlanReference | null) => void;
 }
 
 /** Hovering waits this long, so reading across the text doesn't flicker the board. */
@@ -43,6 +46,7 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
   interactive = true,
   heading,
   orientation = 'white',
+  onReference,
 }) => {
   const parsed = useMemo(() => {
     const byRaw = new Map<string, ParsedPlan>();
@@ -81,6 +85,11 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
   const tapOnly = mobile && interactive && references.size > 0;
   const active = interactive ? (tapOnly ? pinned : (preview ?? pinned)) : null;
   const activeRef = active ? (references.get(active) ?? null) : null;
+
+  useEffect(() => {
+    onReference?.(activeRef);
+  }, [activeRef, onReference]);
+  useEffect(() => () => onReference?.(null), [onReference]);
 
   const renderPlanText = useCallback(
     (raw: string, text: string): React.ReactNode => {
@@ -153,6 +162,19 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
     setPreview(null);
     setPinned(null);
   };
+
+  if (onReference) {
+    return (
+      <div onKeyDown={onKeyDown}>
+        {references.size > 0 && (
+          <p className={`${styles.hint} ${styles.hintAbove}`}>
+            {mobile ? 'Tap' : 'Click'} an underlined move or square to see it on the board.
+          </p>
+        )}
+        <CommonPlans plans={plans} layout="byColour" hideTitle renderPlanText={renderPlanText} />
+      </div>
+    );
+  }
 
   if (mobile) {
     return (

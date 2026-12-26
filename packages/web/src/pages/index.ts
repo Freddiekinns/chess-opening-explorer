@@ -1,4 +1,5 @@
 import { loadFirstBrowse } from '../lib/firstBrowse';
+import { homeBoard } from '../lib/homeSwitch';
 import { pageComponent } from '../lib/pageComponent';
 import { prefetchOpeningPage } from '../lib/openingPage';
 import { routeFor, type PreloadRoute } from '../lib/routePreloads';
@@ -6,7 +7,9 @@ import { routeFor, type PreloadRoute } from '../lib/routePreloads';
 // Route-level code splitting: each page loads on demand, so the landing
 // bundle no longer carries the Analyse page or the detail page's chess stack
 // (chess.js + react-chessboard live in their own chunk — see vite.config).
-export const LandingPage = pageComponent(() => import('./LandingPage'));
+export const LandingPage = pageComponent(() =>
+  homeBoard ? import('./BoardHomePage') : import('./LandingPage')
+);
 export const AnalyseGamesPage = pageComponent(() => import('./AnalyseGamesPage'));
 export const OpeningDetailPage = pageComponent(() => import('./OpeningDetailPage'));
 export const RepertoirePage = pageComponent(() => import('./RepertoirePage'));

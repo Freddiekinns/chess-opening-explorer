@@ -1,10 +1,11 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { firstLoad } from './vite-plugins/firstLoad';
+import { homeBoard } from './vite-plugins/homeBoard';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react(), firstLoad()],
+  plugins: [react(), firstLoad(), homeBoard()],
   server: {
     port: 3000,
     host: true,

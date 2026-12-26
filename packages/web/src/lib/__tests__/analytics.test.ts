@@ -49,3 +49,12 @@ describe('trackEvent off the production host', () => {
     expect(() => trackEvent('analyse_run')).not.toThrow();
   });
 });
+
+describe('the board line in the address', () => {
+  it('stays out of the page URL Vercel is sent', async () => {
+    const { withoutUsernameInUrl } = await loadAnalytics();
+    expect(
+      withoutUsernameInUrl({ url: 'https://openingbook.xyz/?style=sharp#e4-c5-black' }).url
+    ).toBe('https://openingbook.xyz/?style=sharp');
+  });
+});

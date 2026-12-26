@@ -1,0 +1,413 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.name {
+  margin: 0;
+  font: var(--heading-page);
+  letter-spacing: var(--letter-spacing-tight);
+  text-wrap: balance;
+}
+
+/* The one orange exception for text, as on the opening's own page. */
+.variation {
+  color: var(--color-brand-orange);
+}
+
+.save {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+  min-height: 40px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-text-primary);
+  font-size: var(--text-base);
+  cursor: pointer;
+}
+
+.save:hover {
+  border-color: var(--border-strong);
+}
+
+.starOn {
+  color: var(--color-brand-orange);
+  fill: var(--color-brand-orange);
+}
+
+.overview {
+  margin-top: var(--space-2);
+}
+
+.overview p,
+.lead {
+  margin: 0;
+  font-size: var(--text-md);
+  line-height: var(--line-height-normal);
+}
+
+.lead {
+  margin: var(--space-2) 0 var(--space-6);
+}
+
+.overview p + p {
+  margin-top: var(--space-3);
+}
+
+.overview .clamped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+.overview [data-testid='style-tags'] {
+  margin-top: var(--space-3);
+}
+
+.textButton,
+.inlineButton {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.textButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 36px;
+  font-size: var(--text-base);
+}
+
+.inlineButton {
+  display: inline;
+  color: var(--color-text-primary);
+}
+
+.textButton:hover,
+.inlineButton:hover {
+  color: var(--color-text-primary);
+  text-decoration-color: currentColor;
+}
+
+.up {
+  transform: rotate(180deg);
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.resultsHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  flex-wrap: wrap;
+}
+
+.source,
+.level,
+.small,
+.note {
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+}
+
+.small {
+  margin: 0;
+  font-size: var(--text-sm);
+}
+
+.note {
+  margin: var(--space-4) 0;
+}
+
+.note a {
+  color: var(--color-text-primary);
+  text-underline-offset: 3px;
+}
+
+.level {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.level select {
+  min-height: 36px;
+  max-width: 190px;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  color: var(--color-text-primary);
+  font-size: var(--text-base);
+}
+
+.tabs {
+  display: flex;
+  gap: var(--space-6);
+  margin-top: var(--space-5);
+  border-bottom: 1px solid var(--border-default);
+}
+
+.tab {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-secondary);
+  font-size: var(--text-md);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tab:hover {
+  color: var(--color-text-primary);
+}
+
+.tabOn {
+  color: var(--color-text-primary);
+  box-shadow: inset 0 -2px 0 var(--color-text-primary);
+}
+
+.body {
+  padding: var(--space-3) 0 var(--space-6);
+}
+
+/* The two number columns are as wide as their headings, so the heads and the
+   rows are one table without being laid out as one. */
+.moveHead,
+.move {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.moveTitle {
+  flex: 1;
+  margin: 0;
+  font-size: var(--text-md);
+  font-weight: var(--font-weight-bold);
+}
+
+.moves + .moveTitle {
+  margin-top: var(--space-4);
+}
+
+.sorter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-1);
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.sorter:nth-of-type(1) {
+  width: 64px;
+}
+
+.sorter:nth-of-type(2) {
+  width: 92px;
+}
+
+.sorted {
+  color: var(--color-text-primary);
+}
+
+.moves {
+  margin: 0 0 var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.moves li {
+  border-top: 1px solid var(--border-default);
+}
+
+.move {
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-1) 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-primary);
+  font-size: var(--text-md);
+  text-align: left;
+  cursor: pointer;
+}
+
+.move:hover {
+  background: var(--color-overlay-light);
+}
+
+.san {
+  flex: 0 0 74px;
+  font-weight: var(--font-weight-semibold);
+}
+
+.moveName {
+  flex: 1;
+  min-width: 0;
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-snug);
+}
+
+.share,
+.wins {
+  flex: 0 0 64px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.share {
+  font-weight: var(--font-weight-semibold);
+}
+
+.wins {
+  flex-basis: 92px;
+  color: var(--color-text-secondary);
+}
+
+.fullPage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+
+.fullPage:hover {
+  border-color: var(--border-strong);
+}
+
+.fullPage strong {
+  display: block;
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.fullPage span span {
+  font-size: var(--text-base);
+}
+
+@media (max-width: 767px) {
+  .name {
+    font-size: var(--text-2xl);
+  }
+
+  .save {
+    width: 44px;
+    min-height: 44px;
+    margin: -8px -12px -8px 0;
+    justify-content: center;
+    border: 0;
+  }
+
+  /* Read more is a chevron beside the text: a line of its own pushed the tabs
+     off a small screen. */
+  .overview {
+    position: relative;
+    margin-top: var(--space-1);
+    padding-right: 44px;
+  }
+
+  .more {
+    position: absolute;
+    top: 0;
+    right: -12px;
+    width: 44px;
+    height: 48px;
+    justify-content: center;
+  }
+
+  .more span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .more svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .tabs {
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-top: 0;
+  }
+
+  .results {
+    margin-top: var(--space-5);
+  }
+
+  .sorter:nth-of-type(2),
+  .wins {
+    width: 84px;
+    flex-basis: 84px;
+  }
+
+  .san {
+    flex-basis: 68px;
+  }
+}
+
+/* The narrow column beside a tablet's board. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .tabs {
+    gap: var(--space-4);
+  }
+
+  .san {
+    flex-basis: 60px;
+  }
+
+  .sorter:nth-of-type(1),
+  .share {
+    width: 52px;
+    flex-basis: 52px;
+  }
+
+  .sorter:nth-of-type(2),
+  .wins {
+    width: 80px;
+    flex-basis: 80px;
+  }
+}

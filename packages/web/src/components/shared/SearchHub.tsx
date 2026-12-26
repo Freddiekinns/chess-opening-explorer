@@ -5,8 +5,8 @@ import { SearchRow, SurpriseRow, type SearchRowOpening } from './SearchRow';
 import styles from './SearchHub.module.css';
 
 export interface SearchHubProps {
-  /** Called with the chosen opening's FEN; the caller navigates and closes. */
-  onSelect: (fen: string) => void;
+  /** Called with the chosen opening; the caller navigates and closes. */
+  onSelect: (opening: SearchRowOpening) => void;
   /** Called when Surprise me is chosen; the caller fetches and navigates. */
   onSurprise: () => void;
   recentsLimit?: number;
@@ -42,7 +42,7 @@ export const SearchHub: React.FC<SearchHubProps> = ({
   // list puts it — the drift this component exists to remove.
   const renderRow = (entry: SearchRowOpening) => (
     <li key={entry.fen}>
-      <SearchRow opening={entry} onSelect={(opening) => onSelect(opening.fen)} />
+      <SearchRow opening={entry} onSelect={onSelect} />
     </li>
   );
 

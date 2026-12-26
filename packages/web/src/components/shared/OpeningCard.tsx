@@ -4,6 +4,7 @@ import { StarButton } from './StarButton';
 import { MiniBoard } from './MiniBoard';
 import { ResultBar } from './ResultBar';
 import { StyleTags } from './StyleTags';
+import { plainClick } from '../../lib/plainClick';
 import type { StyleProfile } from '../../lib/styleProfile';
 
 interface Opening {
@@ -47,6 +48,8 @@ interface OpeningCardProps {
   showStar?: boolean;
   isStarred?: boolean;
   onStarClick?: (opening: Opening) => void;
+  /** Takes a plain click on the name's link; a new tab still gets the page. */
+  onOpen?: () => void;
 }
 
 export const OpeningCard: React.FC<OpeningCardProps> = ({
@@ -58,6 +61,7 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
   showStar = false,
   isStarred = false,
   onStarClick,
+  onOpen,
 }) => {
   // A real link (not div role="button"): Space/middle-click/new-tab work and
   // every card grid contributes crawlable internal links (design review #2).
@@ -143,7 +147,15 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
         {/* 1. Name — dominant, full width */}
         <div className="card-header" data-testid="card-header">
           <h3 className="title-subsection">
-            <Link to={openingHref} className="stretched-link">
+            <Link
+              to={openingHref}
+              className="stretched-link"
+              onClick={(e) => {
+                if (!onOpen || !plainClick(e)) return;
+                e.preventDefault();
+                onOpen();
+              }}
+            >
               <span className="card-title-name">{opening.name}</span>
               {qualifier && <span className="name-qualifier">{qualifier}</span>}
             </Link>

@@ -21,7 +21,9 @@
   }
   /* Practising on an opening page (PlayThrough): the steps' buttons sit at the
      bottom of a short phone, where this bar would cover them. */
-  :global(body[data-practising]) .bottomTabBar {
+  :global(body[data-practising]) .bottomTabBar,
+  /* An opening on the home page's board: the pinned board needs the height. */
+  :global(body[data-board-opening]) .bottomTabBar {
     display: none;
   }
 

@@ -4,7 +4,7 @@ import { levelLabel } from '../../lib/styleProfile';
 import { FilterBar } from '../filters/FilterBar';
 import { FilterSheet } from '../filters/FilterSheet';
 import { Toast } from '../shared/Toast';
-import { useBrowse } from '../../hooks/useBrowse';
+import { useBrowse, type BrowseItem } from '../../hooks/useBrowse';
 import { useIsMobile } from '../../hooks/useMediaQuery';
 import { useRepertoireToast } from '../../hooks/useRepertoireToast';
 import { formatWindow } from '../../lib/statsWindow';
@@ -13,6 +13,11 @@ import { levelEcho } from '../../lib/explorerStats';
 
 interface PopularOpeningsGridProps {
   className?: string;
+  /** The heading and its line; today's page keeps the ones below. */
+  title?: string;
+  subtitle?: string;
+  /** Takes a plain click on a card; without it the card goes to its page. */
+  onOpen?: (opening: BrowseItem) => void;
 }
 
 /**
@@ -24,7 +29,12 @@ interface PopularOpeningsGridProps {
  * The heading stays "Popular openings": the default sort is most played, so
  * the unfiltered view is exactly that.
  */
-export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({ className = '' }) => {
+export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
+  className = '',
+  title = 'Popular openings',
+  subtitle = 'The most popular openings for every style of play, from classic variations to hypermodern',
+  onOpen,
+}) => {
   const {
     items,
     facets,
@@ -69,10 +79,8 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({ classN
   return (
     <section className={`popular-openings-section ${className}`}>
       <div className="section-header">
-        <h2>{band ? `Popular with ${levelPlayers(band)}` : 'Popular openings'}</h2>
-        <p className="section-subtitle">
-          The most popular openings for every style of play, from classic variations to hypermodern
-        </p>
+        <h2>{band ? `Popular with ${levelPlayers(band)}` : title}</h2>
+        <p className="section-subtitle">{subtitle}</p>
       </div>
 
       <div className="filters-container">
@@ -107,6 +115,7 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({ classN
                   })
                 }
                 className="opening-grid-item"
+                onOpen={onOpen && (() => onOpen(opening))}
               />
             ))}
           </div>

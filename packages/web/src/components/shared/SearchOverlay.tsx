@@ -1,11 +1,12 @@
 import React, { useCallback, useEffect, useRef } from 'react';
-import { useLocation, useNavigate } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import { SearchHub } from './SearchHub';
 import { SearchRow, SurpriseRow } from './SearchRow';
 import { SearchNoResults } from './SearchNoResults';
 import { SearchScope } from './SearchScope';
 import { useOpeningSearch } from '../../hooks/useOpeningSearch';
+import { useOpenOpening, type OpenableOpening } from '../../hooks/useOpenOpening';
 import { fetchRandomOpening } from '../../lib/randomOpening';
 import { trackEvent } from '../../lib/analytics';
 import { queryShape } from '../../lib/searchQuery';
@@ -27,7 +28,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
   const { query, setQuery, results, searching, noResults, hasQuery, reset, setBand, scope } =
     useOpeningSearch('overlay');
   const inputRef = useRef<HTMLInputElement>(null);
-  const navigate = useNavigate();
+  const openOpening = useOpenOpening();
   const { pathname } = useLocation();
 
   const close = useCallback(() => {
@@ -61,14 +62,14 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
     if (open) close();
   }, [pathname, open, close]);
 
-  const select = (opening: { fen: string }) => {
+  const select = (opening: OpenableOpening, from: 'search' | 'surprise' = 'search') => {
     close();
-    navigate(`/opening/${encodeURIComponent(opening.fen)}`);
+    openOpening(opening, from);
   };
 
   const surpriseMe = async () => {
     const opening = await fetchRandomOpening();
-    if (opening) select(opening);
+    if (opening) select(opening, 'surprise');
   };
 
   if (!open) return null;
@@ -95,15 +96,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
       </div>
 
       <div className={styles.body}>
-        {!hasQuery && (
-          <SearchHub
-            onSelect={(fen) => {
-              close();
-              navigate(`/opening/${encodeURIComponent(fen)}`);
-            }}
-            onSurprise={surpriseMe}
-          />
-        )}
+        {!hasQuery && <SearchHub onSelect={(opening) => select(opening)} onSurprise={surpriseMe} />}
 
         {hasQuery && searching && results.length === 0 && (
           <div className={styles.searchingNote} role="status">

@@ -4,6 +4,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import type { Plugin } from 'vite';
 import { BROWSE_PAGE_SIZE } from '../src/lib/browsePage';
+import { HOME_BOARD_ON } from '../src/lib/homeSwitch';
 import {
   preloadBlock,
   preloadLink,
@@ -15,7 +16,11 @@ import {
 const FIRST_BROWSE = 'virtual:first-browse';
 
 const PAGES: Record<PreloadRoute, string> = {
-  landing: 'src/pages/LandingPage.tsx',
+  // Whichever page `/` shows here (homeSwitch.ts): previews always show the board.
+  landing:
+    HOME_BOARD_ON || process.env.VERCEL_ENV === 'preview'
+      ? 'src/pages/BoardHomePage.tsx'
+      : 'src/pages/LandingPage.tsx',
   analyse: 'src/pages/AnalyseGamesPage.tsx',
   repertoire: 'src/pages/RepertoirePage.tsx',
   opening: 'src/pages/OpeningDetailPage.tsx',

@@ -68,10 +68,14 @@ export default function WaysOn({ moves, side, ways, branch, usual, ownLevel, onG
                 <span className={styles.name}>
                   {way.name} <span aria-hidden="true">→</span>
                 </span>
-                {way.moves.length > 1 && (
+                {(way.moves.length > 1 || !way.sameOrder) && (
                   <span className={styles.move}>
-                    then {written(end + 1, way.moves.slice(1))}
-                    {!way.sameOrder && ', from move 1 in another order'}
+                    {[
+                      way.moves.length > 1 && `then ${written(end + 1, way.moves.slice(1))}`,
+                      !way.sameOrder && 'from move 1 in another order',
+                    ]
+                      .filter(Boolean)
+                      .join(', ')}
                   </span>
                 )}
               </button>

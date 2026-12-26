@@ -102,6 +102,16 @@ describe('practice-ways-service', () => {
     expect(from(map, games, line, 'black').map((w) => w.moves[0])).toEqual(['Nxd4', 'Nxe5']);
   });
 
+  // Critic, 2026-12-26: the Stafford scores well at club level and loses a pawn.
+  test('never asks the learner for a move the engine puts a pawn down, however well it scores', () => {
+    const line = 'e4 e5 Nf3 Nf6 Nxe5';
+    const map = { [line]: [node(`${line} Nc6`, 'Stafford'), node(`${line} d6`, 'Classical')] };
+    const games = { [line]: { Nc6: [600, 45], d6: [400, 50] } };
+    expect(from(map, games, line, 'black').map((w) => w.name)).toEqual(['Classical']);
+    // Nor by the way that shows no share, when too few games say what is popular.
+    expect(from(map, {}, line, 'black').map((w) => w.name)).toEqual(['Classical']);
+  });
+
   test('carries on past no losing move of the learner’s either', () => {
     const map = { e4: [node('e4 e5')], 'e4 e5': [node('e4 e5 Qh5')] };
     const games = { e4: { e5: 1000 }, 'e4 e5': { Qh5: [300, 30], Nf3: [700, 55] } };

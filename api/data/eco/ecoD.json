@@ -54829,7 +54829,7 @@
       "icsbot": "Portisch Gambit, Semi-Slav "
     },
     "analysis_json": {
-      "description": "The Portisch Gambit is a sharp and aggressive attempt by White to immediately challenge Black's Stonewall setup. By thrusting the g-pawn forward, White aims to rip open the kingside, undermine Black's control of the e4-square, and launch a direct attack, often at the cost of a pawn. This opening leads to a complex, double-edged tactical battle where initiative is paramount, making it ideal for aggressive players who enjoy navigating chaotic positions and fighting for the attack.",
+      "description": "Black has set up a Stonewall, a wall of pawns that clamps down on the e4-square, and White tries to knock it down at once with 5.g4. It looks like a gambit, but if Black takes on g4, White's queen takes back and puts pressure on the g7-pawn. The real aim is to open the g-file and remove the f5-pawn that holds the centre together. Black does best to keep developing, and White has the easier attacking play if Black is slow.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -54874,10 +54874,10 @@
         "Exploiting weak color complexes"
       ],
       "common_plans": [
-        "White aims to open the f and g-files for their rooks, develop pieces rapidly towards the kingside, and prove that the compensation for the gambit pawn is decisive.",
-        "White often follows up with h2-h4 to further dismantle Black's kingside pawn cover.",
-        "Black seeks to accept the gambit with fxg4, consolidate the extra pawn, and use the newly opened f-file for counterplay against White's king.",
-        "Black must prioritize king safety, often by fianchettoing the king's bishop or preparing to castle queenside, while trying to neutralize White's initiative."
+        "White: Trade on f5 to open the g-file for a rook, then develop with Bd3 and Nf3 and aim at Black's kingside.",
+        "White: If Black takes on g4, recapture with the queen to put pressure on g7, and later push e3-e4 now that the f5-pawn has gone.",
+        "Black: Develop with ...Nf6 to guard the g4-square, or ...Nh6 to guard both f5 and g4, and keep the Stonewall in place.",
+        "Black: After a trade on f5, use the opened diagonal for the c8-bishop, play ...Bd6, and castle queenside if the g-file becomes dangerous."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:25:51.852Z"
@@ -101394,7 +101394,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Flohr Line of the Rubinstein Variation is a classical and highly strategic approach within the Queen's Gambit Declined. By exchanging on d5, White clarifies the central tension, often leading to positions with an Isolated Queen's Pawn (IQP) for Black after the common recapture ...exd5. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn structures, and fighting for control of key squares, particularly the d4 and d5 squares.",
+      "description": "This is a classical line of the Queen's Gambit Declined in which White clears the centre. After the trade on d5, Black has to choose between keeping pieces on and swapping them. In many lines White then takes on c5 and Black is left with an isolated pawn on d5. The pawn gives Black's pieces good squares, but it needs looking after for the rest of the game. White has a small, safe advantage and few risks.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -101435,10 +101435,10 @@
         "Symmetrical Pawn Structure"
       ],
       "common_plans": [
-        "White: Blockade the isolated d5-pawn, exchange pieces to exploit it in the endgame, and control the d4-square.",
-        "White: If Black avoids the IQP with ...Nxd5, play for control of the c-file and pressure in a symmetrical structure.",
-        "Black: Use the isolated d5-pawn to generate piece activity and a kingside attack, avoiding premature piece exchanges.",
-        "Black: Prepare the ...d5-d4 pawn break at the right moment to dissolve the weakness and open lines for the pieces."
+        "White: Take on c5 to isolate Black's d5-pawn, put a knight on d4 in front of it, and trade pieces so that it becomes weak in the endgame.",
+        "White: If Black plays ...Nxd5, trade on e7 and d5 before taking on c5, which reaches the same isolated pawn with fewer pieces on the board.",
+        "Black: Recapture with ...exd5 and use the open e-file and a knight on e4 to play actively before White settles down.",
+        "Black: With an isolated pawn, prepare the ...d5-d4 pawn break at the right moment to dissolve the weakness and open lines for the pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:27:50.874Z"
@@ -107147,7 +107147,7 @@
     "name": "Neo-Gruenfeld, 5.cxd5 Nxd5 6.Nc3 Nb6",
     "scid": "D71",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 6...Nb6 is a modern and highly strategic system where Black immediately addresses the central tension. By retreating the knight, Black avoids exchanges and prepares to challenge White's d4-pawn from the flank, often setting up a ...c5 pawn break. This opening leads to a complex positional struggle, ideal for players who enjoy dynamic piece play and long-term strategic planning over immediate tactical brawls.",
+      "description": "Black tucks the knight away on b6 instead of trading it for White's knight on c3, which would have strengthened White's centre. From there it watches the c4- and d5-squares and stays out of the way of the bishop on g7. White has more space and smooth development, with the pawn on d4 as the centrepiece. Black will put pressure on that pawn quickly, usually with ...Nc6, and then try to break with ...e5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -107188,8 +107188,8 @@
         "Central space vs. flank pressure"
       ],
       "common_plans": [
-        "White: Solidify the center with Nf3 and e4, use the space advantage to restrict Black's pieces, and potentially expand on the kingside.",
-        "Black: Prepare and execute the ...c5 pawn break to undermine White's center, develop the queenside knight to c6 to increase pressure on d4, and utilize the g7-bishop's power on the long diagonal."
+        "White: Develop with Nf3, e2-e3 and O-O to keep the d4-pawn firmly protected, and push d4-d5 when it gains time on a knight.",
+        "Black: Attack the d4-pawn with ...Nc6 and castle, then open the centre with ...e5 so that the g7-bishop gets a clear diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:58:05.694Z"
@@ -112118,7 +112118,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c6 7.Qb3 Qb6",
     "scid": "D78h",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 7...Qb6 is a solid and highly strategic system where Black immediately challenges White's early queen development. By offering a queen trade, Black aims to neutralize White's initiative, ease the pressure on the queenside, and steer the game towards a more positional struggle, often leading to a favorable endgame. This opening is perfect for patient, strategic players who excel at subtle maneuvering and have a deep understanding of endgame principles, preferring to accumulate small advantages over engaging in sharp, tactical combat.",
+      "description": "Black meets White's queen on b3 by putting another queen right in front of it. It is an offer to trade, and it also protects the b7-pawn. The c6- and d5-pawns give Black a very solid centre, and in many lines the queens come off early. If White takes on b6, Black recaptures with the a-pawn and gets an open file for the rook. White has slightly more space and can choose the moment, so the game is calm but not empty.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112159,8 +112159,8 @@
         "Transition to Endgame"
       ],
       "common_plans": [
-        "White: Maintain the tension by avoiding the queen trade (e.g., with Nc3 or Qe3), exert long-term pressure on the long diagonal, and prepare a central expansion with e2-e4.",
-        "Black: Force a favorable queen exchange to enter a comfortable endgame, complete development with ...Nbd7, and challenge for central control with a timely ...e5 pawn break."
+        "White: Keep the tension with Nc3, and later gain space with c4-c5, when a trade of queens on b3 opens the a-file for White's rook.",
+        "Black: Develop with ...Bf5 and ...Na6, let White trade on b6 so that the a-file opens for the rook, and put a knight on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:25:01.584Z"

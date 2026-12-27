@@ -136015,7 +136015,7 @@
       "icsbot": "Anti-Modern, Dutch "
     },
     "analysis_json": {
-      "description": "The Manhattan Gambit is a rare and highly aggressive line against the Dutch Defense, characterized by White's immediate attempt to rip open the kingside with 3.g4. White gambits a pawn to seize a powerful initiative, open lines for attack, and punish Black's flank opening. This variation is perfect for audacious, tactical players who enjoy forcing the game into sharp, chaotic territory from the outset.",
+      "description": "The Manhattan Gambit meets the Dutch with an early queen move to d3, where it looks at the pawn on f5. Now White throws in g4 to put more pressure on that pawn and open the kingside. If Black takes, White can offer more with h3 and use the open lines for the rook and queen. It's direct and rarely seen, and Black needs to respond with care. The simplest approach is to develop quickly and open the centre with ...e5.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -136056,8 +136056,8 @@
         "Provocation"
       ],
       "common_plans": [
-        "White aims to open the h-file for a rook attack, often with h2-h3, and use the active queen to create threats against Black's king.",
-        "Black seeks to consolidate the extra pawn, neutralize White's initiative with rapid development (...Nf6, ...e6), and launch a counterattack in the center or on the queenside."
+        "White: After ...fxg4, play h3 to open the h-file, then develop with Nc3 and Bg5 and castle queenside.",
+        "Black: Take the pawn and develop with ...Nf6 and ...Nc6, or answer in the centre with ...e5 while White's queen is exposed on d3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:24:15.800Z"
@@ -163797,7 +163797,7 @@
     "moves": "1. Nf3 d5 2. b3 c5 3. e4 dxe4 4. Ne5",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Bloodgood Gambit is a rare and aggressive line within the Reti Opening, designed to immediately seize the initiative and create tactical complications. By sacrificing the e-pawn, White opens lines for their pieces and places a powerful knight on e5, aiming for a swift attack at the cost of material. This opening is perfect for creative and aggressive players who enjoy sharp, unbalanced positions and thrive on surprising their opponents with offbeat ideas.",
+      "description": "The Bloodgood Gambit gives up the e-pawn so that White's knight can jump to e5 early. The bishop will come to b2 to support it, and a check on b5 can be awkward for Black. It has surprise on its side, but not much else. Black's extra pawn on e4 takes away good squares, and there are no real weaknesses to attack. If Black develops normally and swaps off the knight on e5, White is simply a pawn down for a little activity.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -163839,10 +163839,10 @@
         "Exploiting Tempo"
       ],
       "common_plans": [
-        "White aims for rapid development with Bb2, Nc3, and castling, using the Ne5 to pressure f7 and c6 and often preparing an f2-f4 push to open the f-file.",
-        "Black's goal is to neutralize White's initiative by challenging the Ne5 knight (with ...Nf6 or ...Nd7), solidifying their pawn structure, and completing development to consolidate the extra pawn.",
-        "White seeks to keep the position dynamic and prevent piece trades, while Black tries to simplify the position to transition into a favorable endgame.",
-        "A key battle revolves around control of the d4 and f4 squares, which White often uses to build an attack and Black tries to control to shut it down."
+        "White: Support the e5-knight with Bb2, develop with Nc3 and Qe2 to go after the e4-pawn, and castle queenside.",
+        "Black: Develop with ...Nf6, which protects e4, and challenge the e5-knight with ...Nbd7.",
+        "White: Use Bb5+ to provoke a clumsy block, and open lines with d3 or f3 before Black has castled.",
+        "Black: Play ...e6 and ...Bd6 to finish developing, and trade minor pieces, because the extra pawn counts for more as pieces come off."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:25:41.880Z"

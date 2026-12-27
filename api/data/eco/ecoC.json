@@ -43515,7 +43515,7 @@
       "chronos": "Vienna: `Frankenstein-Dracula' variation"
     },
     "analysis_json": {
-      "description": "The Frankenstein-Dracula Variation is one of the sharpest and most chaotic lines in chess, embodying a true 'do or die' struggle. Black sacrifices the exchange for a massive lead in development and a ferocious attack, aiming to checkmate White before they can consolidate their material advantage. This opening is perfect for fearless, tactical players who thrive on calculation, initiative, and navigating wildly unbalanced positions.",
+      "description": "The name comes from a remark that this would be a fitting game between Dracula and Frankenstein's monster. White has won a rook in the corner, but the knight that took it has no safe way out. Black's last move makes room for the bishop on b7, where it lines up with White's queen behind the c6-knight and can then collect the knight in the corner. Black ends up having given a rook for a knight, and in return gets a big pawn centre, active pieces and a lead in development. White is a little better on paper, but it's very hard to defend.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -43559,8 +43559,8 @@
         "Trapping a Piece"
       ],
       "common_plans": [
-        "Black's Plan: Trap the Na8, develop rapidly with ...Bb7, and launch a decisive kingside attack before White can consolidate.",
-        "White's Plan: Survive the initial onslaught, consolidate the position, trade pieces to defuse the attack, and convert the material advantage in the endgame."
+        "Black: Play ...Bb7 so that a jump by the c6-knight to d4 uncovers an attack on White's queen, pick up the a8-knight, then roll the kingside pawns forward with ...f4 and ...g5.",
+        "White: Step out of the centre with Qf3, play d3 and c3, and bring out the c1-bishop to finish developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:35:23.114Z"
@@ -55103,7 +55103,7 @@
       "icsbot": "Lesser Bishop; Tartakower "
     },
     "analysis_json": {
-      "description": "The Tartakower Gambit is a subtle and strategic approach to the King's Gambit, sidestepping the wild tactical complications of main lines like 3.Nf3. By developing the bishop to e2, White prioritizes rapid kingside castling and a more controlled fight for the initiative, often based on pressure along the f-file. This opening is perfect for the strategic player who enjoys gambit play but prefers to outmaneuver their opponent with sound development and long-term pressure rather than engaging in a chaotic, tactical brawl.",
+      "description": "Most King's Gambits put the bishop on c4. Tartakower preferred the modest square e2, which looks timid but has a point. If Black checks with the queen on h4, White's king steps to f1, and the bishop isn't exposed to an attack from ...d5. White wants to develop, castle if possible and win back the pawn on f4 later. Black gets a comfortable game by playing ...d5 straight away. It's an unusual choice that avoids most of the theory.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -55143,10 +55143,10 @@
         "Quick castling to secure the king"
       ],
       "common_plans": [
-        "White's plan is to castle quickly, play d4 to establish a strong center, and use the rook on f1 to pressure Black's kingside.",
-        "White aims to regain the f4 pawn under favorable circumstances, often after developing with Nf3.",
-        "Black's most common response is to strike back in the center with ...d5, challenging White's setup and opening lines for their pieces.",
-        "Black often develops with ...Nf6 and ...Bc5, aiming to create counterplay against White's slightly exposed king position before it's fully consolidated."
+        "White: Play Nf3 to stop the queen check on h4, castle, and use the f1-rook against the f4-pawn.",
+        "White: Build a centre with d4, which also opens the c1-bishop's attack on f4, and win the pawn back when it's convenient.",
+        "Black: Strike with ...d5 at once; if White takes, develop with ...Nf6 and leave White to worry about the d5-pawn.",
+        "Black: Or check with ...Qh4+ to make White's king move to f1 and lose the right to castle, then play ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:34:17.252Z"

@@ -165,7 +165,8 @@ describe('ways in', () => {
   it('offers your own games beside the picks', async () => {
     const router = visit();
     expect(screen.getByRole('button', { name: 'Surprise me' })).toBeVisible();
-    expect(screen.getByRole('button', { name: 'Paste a game' })).toBeVisible();
+    expect(screen.getByRole('button', { name: 'Browse all' })).toBeVisible();
+    expect(screen.queryByRole('button', { name: 'Paste a game' })).toBeNull();
     fireEvent.click(screen.getByRole('link', { name: 'Analyse your games' }));
     await waitFor(() => expect(router.state.location.pathname).toBe('/analyse'));
   });

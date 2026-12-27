@@ -108,7 +108,7 @@ test.describe('phone', () => {
     const nav = page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
     const clear = async (y: number) => expect(y).toBeLessThan((await nav.boundingBox())!.y);
     await expect(nav).toBeInViewport({ ratio: 1 });
-    await clear((await page.getByRole('heading', { name: 'Classical' }).boundingBox())!.y);
+    await clear((await page.getByRole('button', { name: 'Classical' }).boundingBox())!.y);
     await page.goto(`${HOME}#e4-e6-black`);
     await expect(opening(page, 'French Defense')).toBeVisible();
     await expect(nav).toBeInViewport({ ratio: 1 });
@@ -127,6 +127,22 @@ test.describe('phone', () => {
     await page.goto(`${HOME}#e4-e6-black`);
     await page.getByRole('button', { name: 'Share this position' }).tap();
     await expect(page).toHaveTitle(/French Defense.*#e4-e6-black"/);
+  });
+
+  test('the filters are near: one kind of pick at a time, and a way straight there', async ({
+    page,
+  }) => {
+    await page.goto(HOME);
+    const filters = page.getByRole('button', { name: 'Filters' });
+    expect((await filters.boundingBox())!.y).toBeLessThan(2 * 667);
+    await expect(page.getByRole('link', { name: /Italian Game/ })).toBeVisible();
+    await page.getByRole('button', { name: 'Gambits' }).tap();
+    await expect(page.getByRole('link', { name: /King's Gambit/ })).toBeVisible();
+    await expect(page.getByRole('link', { name: /Italian Game/ })).toBeHidden();
+    // Hidden, not gone: a crawler renders the phone page and follows these.
+    expect(await page.locator('a[href^="/opening/"]').count()).toBeGreaterThanOrEqual(15);
+    await page.getByRole('button', { name: 'Browse all' }).tap();
+    await expect(filters).toBeInViewport();
   });
 
   test('a swipe that starts on a piece scrolls the home page', async ({ page }) => {

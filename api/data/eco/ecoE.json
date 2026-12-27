@@ -4833,7 +4833,7 @@
     "name": "Catalan: Open, 5.Nf3 c5 6.O-O Nc6 7.Ne5 Bd7 8.Na3",
     "scid": "E04n",
     "analysis_json": {
-      "description": "This variation of the Open Catalan is a sharp, highly theoretical battle where White sacrifices a pawn for a significant lead in development and initiative. The position becomes incredibly dynamic and concrete, demanding precise calculation from both sides. This line is perfect for aggressive, well-prepared players who thrive in complex, tactical positions and enjoy fighting for the initiative from the very first moves.",
+      "description": "White has let Black take the c4-pawn and uses the time to place pieces on active squares. The knight on e5 and the bishop on g2 both bear down on c6, and the knight on a3 is ready to win the pawn back on c4. Black usually takes on d4 first, staying a pawn ahead for the moment and hurrying to finish developing. White's pressure on the queenside is lasting, though, and it can carry on into the endgame.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -4874,10 +4874,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Recapture the c4 pawn via Na3-c4, exploit the powerful g2-bishop, and use the development lead to create threats against Black's king and center.",
-        "Black: Consolidate the position, neutralize White's initiative, complete development, and try to simplify into a favorable endgame with an extra pawn.",
-        "White: Exert pressure on the d5-pawn and Black's queenside structure, often creating weaknesses to target later in the game.",
-        "Black: Challenge White's central control with moves like ...cxd4, aiming to create an isolated queen's pawn for White which can become a long-term target."
+        "White: Win the pawn back with Naxc4, then add Qb3 and Bf4 to press on b7 and control d6.",
+        "Black: Take on d4, then develop with ...Bc5, ...O-O and ...Rc8, so that the bishop guards the extra pawn while the other pieces come out.",
+        "White: Keep the g2-bishop and the e5-knight trained on c6, and swap there when it leaves Black's queenside pawns weak.",
+        "Black: Ease the pressure by trading the active knight with ...Nxe5, and be ready to give the d4-pawn back to finish developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T17:03:38.678Z"
@@ -69177,7 +69177,7 @@
     "name": "King's Indian: Fianchetto, Classical, 9.h3 Qb6",
     "scid": "E69i",
     "analysis_json": {
-      "description": "This variation of the King's Indian Defense is a highly strategic and complex battleground where both sides pursue distinct plans. Black's provocative 9...Qb6 immediately challenges White's central control, putting pressure on the d4 pawn and preparing queenside activity. This opening is perfect for ambitious players who enjoy maneuvering, creating imbalances, and fighting for the initiative in a tense, double-edged middlegame.",
+      "description": "Black's queen comes to b6 to press on the d4-pawn, which the pawn on e5 already attacks. White has more space, so Black wants to provoke a decision in the centre before being squeezed. The sharpest answer is the surprising push c5, which offers a pawn to break up Black's centre. Calmer players choose Re1 and keep everything protected. Compared with the usual King's Indian there is less of a kingside attack here and more of a fight over the dark squares in the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -69218,8 +69218,8 @@
         "Imbalance"
       ],
       "common_plans": [
-        "White: Solidify the center, often with the d4-d5 push, to gain space and restrict Black's pieces. Alternatively, maintain central tension with moves like Re1 and b3.",
-        "Black: Increase pressure on the d4-pawn and the queenside, often with ...a5-a4. Prepare to open the center with ...exd4 or challenge White's pawn chain with ...b5 if White plays d5."
+        "White: Strike with 10.c5, so that after 10...dxc5 11.dxe5 the e-pawn drives the f6-knight away; or hold the centre with Re1 and wait.",
+        "Black: Trade with ...exd4 and use ...Qb4 to attack the c4-pawn, backed up by ...Re8 and a knight on c5 or e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:35:55.613Z"

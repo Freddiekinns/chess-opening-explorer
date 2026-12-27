@@ -71334,7 +71334,7 @@
       "icsbot": "Browne Attack, Petroff "
     },
     "analysis_json": {
-      "description": "The Browne Attack is a sharp and ambitious attempt by White to seize the initiative against the solid Chigorin Variation of the Petrov's Defense. By challenging Black's central setup and accepting tactical complications, White aims for an unbalanced position where piece activity and concrete calculation take precedence over quiet maneuvering. This line is ideal for well-prepared players who thrive in sharp, double-edged positions and enjoy fighting for the initiative from the opening.",
+      "description": "The Browne Attack is a sharp try against an opening known for being solid. White takes on d5, and Black's best answer is to swap the knight on b4 for the bishop on d3, then win the pawn back with the queen. Black ends up with the two bishops. White gets quicker development, with open lines in the centre and Black's king still on e8. The knight on e4 is the piece to watch: White attacks it and Black tries to hold it there.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -71373,10 +71373,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White aims to use a lead in development and central space to pressure Black's d5-pawn and king.",
-        "Black accepts potential structural weaknesses to eliminate White's key d3-bishop and generate active counterplay.",
-        "White seeks to control the open c-file and exploit any weaknesses in Black's pawn structure.",
-        "Black focuses on neutralizing White's initiative and creating dynamic chances with active piece play, often targeting the d4-pawn."
+        "White: After 9...Nxd3 10.Qxd3 Qxd5, attack the e4-knight with Re1 and Nc3, which also gains time on Black's queen.",
+        "Black: Trade the b4-knight for White's bishop with ...Nxd3, win the pawn back with ...Qxd5 and support the e4-knight with ...Bf5.",
+        "White: Use the open c-file against the c7-pawn and the e-file against the king, before Black has time to castle.",
+        "Black: Castle quickly, keep the two bishops and aim at the isolated d4-pawn with ...Bf6 and a rook on d8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:25:16.354Z"
@@ -88580,7 +88580,7 @@
     "name": "Four Knights: Rubinstein, 5.Ba4 c6 6.Nxe5",
     "scid": "C48p",
     "analysis_json": {
-      "description": "This is a sharp and highly tactical gambit line within the Rubinstein Four Knights. White's 6.Nxe5 grabs a central pawn but cedes a significant lead in development and initiative to Black. The resulting positions are concrete and double-edged, revolving around whether Black's activity can overwhelm White's material advantage, making it a perfect choice for dynamic players who thrive on calculation and seizing the initiative.",
+      "description": "This is a sharp sideline of the Rubinstein Four Knights. Black's knight has jumped to d4, leaving the pawn on e5 undefended, and White has taken it. The pawn isn't free, though. White's knight on e5 and bishop on a4 can both be chased, the king is still in the middle, and Black's pieces come out with threats. White has an extra pawn to hold on to, but Black has full value for it and is, if anything, the more comfortable side.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -88621,10 +88621,10 @@
         "Consolidation"
       ],
       "common_plans": [
-        "Black aims for rapid development with ...d5, opening the center to attack White's uncastled king.",
-        "White's primary plan is to survive the initial onslaught, complete development, and consolidate the extra pawn for an endgame advantage.",
-        "Black often uses the active knight on d4 to disrupt White's coordination and create threats against the king and weak pawns.",
-        "White seeks to trade pieces to relieve the pressure and simplify into a technically winning position."
+        "Black: Play ...d6 to push the e5-knight back to f3, then pin it with ...Bg4, so that the bishop and the d4-knight attack it together.",
+        "White: After ...d6, go back with Nf3, then play d3 and Be3 to challenge the d4-knight before worrying about the extra pawn.",
+        "Black: Open the centre with ...d5 while White's king is still on e1, either straight away or after ...d6 and ...Bg4 have pinned the f3-knight.",
+        "White: Use Be3 to get the strong d4-knight traded off. If Black takes on f3, recapture with the g-pawn and put the bishop on d4, since every exchange makes the extra pawn count for more."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T18:53:13.442Z"
@@ -146616,7 +146616,7 @@
     "name": "Spanish: Closed, Breyer, Main Line, 14.Ng3 g6 15.a4",
     "scid": "C95m",
     "analysis_json": {
-      "description": "The Breyer Defense is a sophisticated and highly strategic system within the Ruy Lopez, characterized by deep maneuvering and long-term planning. Black's setup is incredibly resilient, aiming to absorb White's central pressure before launching counter-strikes. White's 15.a4 directly challenges Black's queenside pawn structure, initiating a complex battle where understanding pawn breaks and piece placement is paramount. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and navigating complex middlegames.",
+      "description": "The Breyer is one of Black's most patient answers to the Ruy Lopez. The knight went all the way back to b8 so that it could come out again on d7, where it supports the e5-pawn without blocking the c-pawn or the bishop on b7. With 15.a4 White presses on b5 and brings the rook on a1 into the game. Black usually replies by pushing the c-pawn, White closes the centre with d5, and a long manoeuvring game follows.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -146658,8 +146658,8 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White: Play a4-a5 to create a weakness on b5, open the a-file with axb5, prepare a central advance with d5, and maneuver the Ng3 to attack the kingside.",
-        "Black: Maintain a solid center, prepare the ...c5 pawn break to challenge White's d4-pawn, reroute pieces to optimal squares, and create counterplay against White's center or queenside expansion."
+        "White: Keep the a4-pawn pressing on b5 so that axb5 can open the a-file at a good moment, answer ...c5 with d5, and build up on the kingside with Be3 and Qd2.",
+        "Black: Break with ...c5, and after d5 push on with ...c4 so that the d7-knight can settle on c5; then develop the f8-bishop to g7 to help guard the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:21:24.221Z"

@@ -10530,7 +10530,7 @@
     "moves": "1. Nc3 d5 2. e3 e5 3. d4 Bb4",
     "name": "Van Geet Opening: Sleipnir Gambit",
     "analysis_json": {
-      "description": "The Sleipnir Gambit is a sharp and provocative line where Black immediately creates tactical tension by pinning the c3 knight. This steers the game into complex, unbalanced territory, demanding accurate calculation from both sides. It's an ideal choice for players who thrive on early conflict and fighting for the initiative, rather than engaging in a slow, strategic buildup.",
+      "description": "The Sleipnir Gambit answers White's unusual first move with a classical pawn centre and a pin. The bishop on b4 holds the knight on c3 in place, but nothing defends the pawn on e5, so White can take it. Black hopes that quick development will make up for the pawn. It doesn't quite, and the tempting push ...d4 only makes matters worse. As a surprise in a fast game it can work, but White is better with sensible moves.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -10570,8 +10570,8 @@
         "Rapid development"
       ],
       "common_plans": [
-        "White: Break the pin with a3 or Bd2, challenge Black's central pawns, and complete development.",
-        "Black: Maintain pressure on the c3-knight, inflict pawn structure damage with ...Bxc3+, and fight for central space."
+        "White: Take the pawn with dxe5, then break the pin with Bd2 and ask the bishop to decide with a3.",
+        "Black: After 4.dxe5, play ...Ne7, castle and bring the other knight to c6 to attack e5. Avoid 4...d4, which loses a second pawn to 5.exd4."
       ],
       "books": [
         {
@@ -13124,7 +13124,7 @@
       "scid": "Nimzowitsch-Larsen: Ringelbach Gambit"
     },
     "analysis_json": {
-      "description": "The Ringelbach Gambit is a sharp and aggressive line within the Nimzo-Larsen Attack, where White immediately challenges Black's Dutch setup with a central pawn sacrifice. By playing 3.e4, White aims to rip open the center, seize the initiative, and launch a quick attack, often targeting the kingside. This opening is perfect for creative, tactical players who thrive in complex, unbalanced positions and are not afraid to play with fire from the very first moves.",
+      "description": "The Ringelbach Gambit offers a pawn on move three to disrupt Black's Dutch-style set-up, and there is a trap behind it. If Black takes, White checks with the queen on h5. Blocking with the g-pawn looks natural but loses material, because the queen and the bishop on b2 then work together along the long diagonal against the rook on h8. Black has to move the king instead, which gives White attacking chances for the pawn. Black can also leave the pawn alone and simply develop.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -13168,10 +13168,10 @@
         "Exploiting Open Lines"
       ],
       "common_plans": [
-        "White's Plan: After ...fxe4, develop rapidly with moves like Nc3 and Qh5+, aiming to exploit open lines and diagonals to attack the Black king before they can consolidate.",
-        "White's Plan: Control the center with a subsequent d4 push, restricting Black's pieces and reinforcing the powerful Bb2.",
-        "Black's Plan: Accept the gambit, then focus on rapid, solid development (e.g., ...Nf6, ...d5) to neutralize White's initiative and secure the king.",
-        "Black's Plan: Consolidate the extra pawn and, once White's initial attack is parried, use the material advantage to transition into a favorable middlegame or endgame."
+        "White: Meet 3...fxe4 with 4.Qh5+. After 4...g6 5.Qe5 attacks the h8-rook, and 5...Nf6 loses a piece to 6.Qxf6, because the b2-bishop recaptures on f6.",
+        "White: If the king goes to e7, develop with Nc3 and castle queenside, so that every piece can join the attack on a king that can't castle.",
+        "Black: Answer 4.Qh5+ with ...Ke7, not ...g6, then build a centre with ...d5 to give the pieces room.",
+        "Black: Or decline with 3...Nc6. If White then takes on f5, ...Nf6 and ...d5 give quick development and a strong centre for the pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:30:55.166Z"
@@ -119310,7 +119310,7 @@
     "name": "Benko Gambit: 7.e4, Main Line, 11...Nbd7 12.h3 Qb6 13.Re1",
     "scid": "A59p",
     "analysis_json": {
-      "description": "This mainline of the Benko Gambit leads to a strategically complex and dynamic struggle. White has secured a central space advantage and seeks to consolidate, while Black relies on long-term positional pressure on the queenside, utilizing the open a- and b-files. The game is ideal for players who appreciate dynamic compensation for a pawn and excel at maintaining the initiative in strategically rich positions.",
+      "description": "This is one of the main positions of the Benko Gambit. Black gave up a queenside pawn early on and in return has the half-open a- and b-files, a healthy pawn structure and a strong bishop on g7. White had to give up castling, but the king has walked to safety on g2 and the rook on e1 supports the e-pawn. White is a pawn up, yet has to defend the queenside for a long time, and Black's pressure often lasts even after the queens come off.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -119351,8 +119351,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Consolidate the center, use the space advantage, neutralize queenside pressure with moves like a4 or Rb1, and eventually convert the extra pawn in an endgame.",
-        "Black: Exert maximum pressure on the a- and b-files, often with ...Rfb8 and ...Ra7-a8. Use the queen and knights to target weak pawns and squares. Maintain the initiative to prevent White from consolidating."
+        "White: Play a4 and Qc2, keeping the rook on a1 behind the a-pawn while the queen guards b2, then prepare the e5 break, the main way to make the extra space in the centre count.",
+        "Black: Play ...Rfb8 so that both rooks press on a2 and b2, then reroute with ...Nf6-e8-c7, which opens the g7-bishop's diagonal and brings the knight towards the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:36:39.309Z"
@@ -131167,7 +131167,7 @@
     "name": "Benoni: Classical, 8.Be2 O-O 9.Bf4",
     "scid": "A72",
     "analysis_json": {
-      "description": "This variation of the Classical Benoni sees White adopt a direct and challenging setup with 9.Bf4, immediately pressuring Black's central d6-pawn. The resulting positions are typically sharp and double-edged, revolving around White's central space advantage versus Black's queenside counterplay and pressure against the e4-pawn. This line is perfect for players who thrive in complex, imbalanced middlegames and are not afraid to engage in a tense strategic and tactical fight from the early stages.",
+      "description": "White's bishop goes straight to f4, where it looks at the weakest point in Black's position, the pawn on d6. White has more space and hopes to break through with e5. Black has three pawns against two on the queenside and wants to get them moving, helped by a strong bishop on g7. One drawback of 9.Bf4 is that White hasn't castled yet, so Black can try pushing the b-pawn at once and rely on a queen check to win back a piece.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -131207,8 +131207,8 @@
         "Undermining White's e4-pawn"
       ],
       "common_plans": [
-        "White aims to solidify the center, often with O-O and f3, and use the space advantage to launch a kingside attack or put pressure on Black's d6 weakness.",
-        "Black seeks to generate counterplay on the queenside with the ...a6 and ...b5 pawn break, while simultaneously undermining White's center by targeting the e4-pawn with pieces like ...Re8 and ...Nbd7-f8."
+        "White: Castle, then bring the f3-knight round with Nd2-c4 so that it joins the f4-bishop in attacking d6, and look for the e5 break.",
+        "Black: Try 9...b5 at once, since 10.Bxb5 Nxe4 11.Nxe4 Qa5+ wins the piece back; or play ...a6 and ...Bg4 to trade off the f3-knight, which supports e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:57:07.067Z"

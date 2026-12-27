@@ -86356,7 +86356,7 @@
     "name": "Old Benoni: Neo-Benko, 4.Bg5 d6",
     "scid": "A43p",
     "analysis_json": {
-      "description": "The Neo-Benko with 4.Bg5 is a sharp and modern system where Black immediately challenges on the queenside, aiming for dynamic counterplay. White's aggressive pin on the f6-knight creates immediate tension, leading to a complex and unbalanced middlegame where both sides fight for the initiative. This opening is perfect for players who enjoy double-edged positions and are comfortable navigating tactical and strategic complexities.",
+      "description": "Black borrows the Benko idea of an early ...b5, but here White hasn't played c4, so there is no pawn to undermine and the b-pawn itself can become a target. White's bishop on g5 has come out quickly and is ready to take the knight on f6, which would leave Black with doubled f-pawns in return for the two bishops. White has more space and an easy game. Black has queenside room and an unusual position to play for a win.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -86397,10 +86397,10 @@
         "Fight for the initiative"
       ],
       "common_plans": [
-        "White: Exchanging on f6 (Bxf6) to weaken Black's kingside and control the e5-square, followed by central expansion with e4.",
-        "White: Restraining Black's queenside with a4 and consolidating central control.",
-        "Black: Breaking the pin with ...Nbd7, followed by queenside expansion with ...a6 and ...Rb8 to create counterplay.",
-        "Black: Preparing a central break with ...e6 or fianchettoing the king's bishop (...g6, ...Bg7) to pressure the d5-pawn."
+        "White: Take on f6 to double Black's pawns, then play e2-e4 to build a broad centre and attack the b5-pawn with the f1-bishop.",
+        "White: Play a2-a4 to make Black decide what to do with the b5-pawn, and settle a knight on c4 if it advances.",
+        "Black: Support the queenside with ...a6 and ...Nbd7, so that a trade on f6 can be met by recapturing with the knight.",
+        "Black: Recapture on f6 with the g-pawn, then play ...a6, ...Bg7 and later ...f5 to open the bishop's diagonal towards White's b2-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:46:21.396Z"
@@ -118838,7 +118838,7 @@
     "name": "Benko Gambit: 7.e4 Line, 9.Nf3 Bg7 10.h3",
     "scid": "A59e",
     "analysis_json": {
-      "description": "This line of the Benko Gambit leads to a complex and strategically rich middlegame. Black sacrifices a pawn for long-term queenside pressure and disrupts White's king safety by forcing it to f1, while White aims to consolidate the central space advantage and eventually convert the extra pawn. The move 10.h3 is a key prophylactic measure, preparing to shelter the king on g2 and preventing annoying knight checks, setting the stage for a protracted struggle where understanding positional compensation is paramount.",
+      "description": "In this Benko Gambit line Black has traded bishops on f1 and dragged White's king with it, so White can no longer castle. White's 10.h3 solves the problem neatly. The king will walk to g1 and h2, where it is safe and out of the way of the rook, and Black's knight is kept out of g4. White is a pawn up. In return Black gets half-open a- and b-files and a strong bishop on g7, and that pressure lasts well into the endgame.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -118878,8 +118878,8 @@
         "Fianchetto Battle"
       ],
       "common_plans": [
-        "Black's Plan: Develop the fianchettoed bishop to g7, place rooks on the a- and b-files to exert pressure, and maneuver the queen to the queenside (e.g., ...Qa5, ...Qc7) to support the attack. The goal is to win back the pawn or create decisive weaknesses in White's position.",
-        "White's Plan: Secure the king by playing g3 and Kg2. Use the central pawn majority (d5, e4) to control space and restrict Black's pieces. Develop methodically, neutralize Black's queenside pressure, and aim to consolidate and eventually push the passed a-pawn in the endgame."
+        "Black: Castle, develop with ...Nbd7, and put the queen and a rook on the a- and b-files to press the a2- and b2-pawns.",
+        "White: Tuck the king away with Kg1 and Kh2 to free the h1-rook, then put it on e1 and prepare e4-e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:33:29.717Z"
@@ -122780,7 +122780,7 @@
     "name": "Benoni: Fianchetto, 11...Re8 12.h3 Rb8 13.Nc4",
     "scid": "A64",
     "analysis_json": {
-      "description": "This variation of the Fianchetto Benoni represents a sophisticated strategic duel. White employs a patient, multi-faceted plan with the Nd2-c4 maneuver to pressure the d6-pawn and restrain Black's queenside, aiming for a positional squeeze. Black, in turn, prepares the characteristic ...b5 pawn break, seeking dynamic counterplay and embracing the structural imbalances. This opening is perfect for advanced players who enjoy complex, tense middlegames where deep strategic understanding and precise calculation are paramount.",
+      "description": "White's knight has reached c4, its ideal square in the Fianchetto Benoni. From there it attacks the pawn on d6, and together with the pawn on a4 it makes Black's ...b5 harder. Black has put a rook on b8 and a pawn on a6 to push ...b5 anyway. Everything turns on that one move. White has more space and a target on d6, while Black's pieces are active and will become dangerous if the queenside opens at the right time.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -122822,8 +122822,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Continue to build pressure on d6, often with moves like Bf4. Prepare to meet ...b5 with a5, creating a passed a-pawn or opening the a-file. Maneuver the knight from c4 to e3 to support the center and prepare f4.",
-        "Black: Achieve the ...b5 pawn break to create queenside counterplay. Reposition the knight from d7 (e.g., to f8) to support the kingside or prepare ...Ne5. Challenge White's control of the e-file."
+        "White: Press the d6-pawn with Bf4, and play a4-a5 to clamp down on the queenside so that ...b5 can be met by taking en passant.",
+        "Black: Challenge the c4-knight with ...Ne5 or ...Nb6, and once it has gone or been traded, push ...b5 for queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:55:06.582Z"
@@ -132054,7 +132054,7 @@
     "name": "Benoni: Classical, 9.O-O Nbd7",
     "scid": "A73",
     "analysis_json": {
-      "description": "The Classical Benoni with 9...Nbd7 creates a tense and strategically complex middlegame. Black concedes a central space advantage to White but aims for dynamic counterplay, primarily through a queenside pawn majority advance (...a6, ...b5). This opening is perfect for ambitious and resilient players who thrive in imbalanced positions and are adept at generating counter-attacking chances against a strong center.",
+      "description": "This is one of the less common lines of the Classical Benoni. White has the centre and more space, and Black has a queenside pawn majority and a bishop on g7 that sees a long way. The knight on d7 can go to e5, and it helps to hold back White's e4-e5 push. White normally plays quietly at first, restraining the queenside with a4 and bringing a knight to c4. Black must stay active, because a slow game suits the side with more room.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -132095,10 +132095,10 @@
         "White's Kingside Attack potential"
       ],
       "common_plans": [
-        "White: Restrain Black's queenside with a4, then prepare a central/kingside attack, often with f2-f4.",
-        "White: Methodically improve pieces, control the center, and put pressure on the weak d6 pawn.",
-        "Black: Execute the ...a6 and ...b5 pawn break to create a queenside majority and counterplay.",
-        "Black: Undermine White's center, particularly the e4 pawn, with moves like ...Re8 and ...Nh5."
+        "White: Restrain Black's queenside with a4, and bring the f3-knight to c4 by Nd2-c4, where it attacks the d6-pawn.",
+        "White: Support the e4-pawn with Re1 and Qc2, put a bishop on f4 to press d6, and prepare the e4-e5 break.",
+        "Black: Prepare ...b5 with ...a6 and ...Rb8 to set the queenside majority in motion.",
+        "Black: Put a rook on e8 to press the e4-pawn, and use ...Ne5 or ...Nh5 to get the pieces active before White is organised."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:02:14.217Z"

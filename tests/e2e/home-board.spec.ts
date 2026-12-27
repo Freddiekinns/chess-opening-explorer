@@ -56,6 +56,17 @@ test.describe('desktop', () => {
     await expect(opening(page, 'Italian Game')).toBeVisible();
   });
 
+  test('saved openings are in the search box, not in the bar beside it', async ({ page }) => {
+    await page.goto(`${HOME}#e4-e6-black`);
+    await expect(opening(page, 'French Defense')).toBeVisible();
+    const bar = page.getByRole('banner');
+    await expect(bar.getByRole('navigation').getByRole('link')).toHaveText(['Discover', 'Analyse']);
+    await page.getByRole('button', { name: 'Save to repertoire' }).click();
+    await bar.getByPlaceholder('Search openings...').click();
+    await expect(bar.getByRole('heading', { name: 'Your repertoire' })).toBeVisible();
+    await expect(bar.getByText('French Defense').first()).toBeVisible();
+  });
+
   test('a shared link opens what was on screen', async ({ page, context }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
     await page.goto(`${HOME}#e4-e6-d4-black`);

@@ -16,8 +16,6 @@ import styles from './TopBar.module.css';
 
 const navItems = [
   { to: '/', label: 'Discover' },
-  // Phones have it in the tab bar; a computer could only reach it from a toast.
-  ...(homeBoard ? [{ to: '/repertoire', label: 'Repertoire' }] : []),
   { to: '/analyse', label: 'Analyse' },
 ];
 

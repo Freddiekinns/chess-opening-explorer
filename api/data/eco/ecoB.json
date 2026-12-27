@@ -49616,7 +49616,7 @@
     "name": "Caro-Kann: Steinitz, 5.Bc4 Ngf6 6.Ng5, 8.Bd3",
     "scid": "B17t",
     "analysis_json": {
-      "description": "This line represents one of White's most aggressive and direct attempts to punish the solid Caro-Kann. By thrusting the knight to g5, White immediately creates sharp tactical threats against the f7-square, forcing Black into a defensive setup at the cost of entombing the light-squared bishop. The resulting positions are highly dynamic and complex, often leading to a race where White's kingside initiative is pitted against Black's resilience and queenside counter-attacking chances. This opening is perfect for tactical players who enjoy seizing the initiative and forcing the opponent to solve concrete problems from the outset.",
+      "description": "White's knight jump to g5 tests Black's care. Together with the queen on e2 it aims at f7 and e6, and a careless reply can lose quickly. Black has guarded the weak points, but the pawn on e6 now shuts in the bishop on c8. White has just moved the bishop back to d3, out of reach of the knight on b6 and pointing at the kingside. Black's position is sound. Once the g5-knight is pushed away, the thing to aim for is ...c5.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -49657,8 +49657,8 @@
         "Opposite-Side Castling"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm with h4-h5, maintain pressure on the e6 and f7 weak points, and seek a decisive attack.",
-        "Black: Play ...h6 to challenge the g5-knight, consolidate the position, seek counterplay on the queenside with ...a6, ...b5, and try to trade pieces to relieve the pressure."
+        "White: Meet ...h6 with N5f3, settle a knight on e5, then play Bd2 and castle queenside, ready to push the g-pawn.",
+        "Black: Push the knight back with ...h6 and break with ...c5 to trade off White's d4-pawn. Then castle, challenge a knight on e5 with ...Nbd7, and develop the c8-bishop with ...b6 and ...Bb7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:34:14.928Z"
@@ -54646,7 +54646,7 @@
       "icsbot": "Santasiere Wing Gambit, Sicilian "
     },
     "analysis_json": {
-      "description": "The Santasiere Variation of the Wing Gambit is a rare and provocative system designed to immediately challenge Black's central control and disrupt typical Sicilian plans. By sacrificing a pawn and then playing c4, White aims for a significant space advantage and rapid development, leading to sharp, unbalanced positions. This opening is perfect for creative and aggressive players who enjoy taking risks to seize the initiative and steer the game into uncharted territory.",
+      "description": "The Santasiere is a rare version of the Wing Gambit. White gives up the b-pawn to lure Black's c-pawn away from the centre, then plays c4 to take a firm hold of d5. Black may capture en passant, but that helps White's knight into play. It's better to leave the pawns alone and stop White from building a big centre. White gets space and easy development, though not quite enough for the pawn.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -54688,10 +54688,10 @@
         "Queenside Control"
       ],
       "common_plans": [
-        "White: Push d4 to establish a strong pawn center, supported by the c4 pawn.",
-        "White: Develop pieces quickly to attack Black's potentially uncoordinated position.",
-        "Black: Challenge White's center with moves like ...e6 and ...d5.",
-        "Black: Exploit the open c-file and White's potential queenside weaknesses."
+        "White: Follow up with d4 to build a broad pawn front on c4, d4 and e4, then put the bishop on b2.",
+        "White: If Black captures en passant on c3, take back with the knight and develop quickly with Nf3 and d4, putting a rook on b1 to press on b7.",
+        "Black: Take control of d4 straight away with ...e5 and ...Nc6, keeping the extra pawn on b4.",
+        "Black: Use the d4-square, which White's pawns can no longer guard, by aiming a bishop at it from c5 and a knight from c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:00:41.134Z"
@@ -146086,7 +146086,7 @@
     "name": "Sicilian: Najdorf, 6...e6 7.Qd3",
     "scid": "B95h",
     "analysis_json": {
-      "description": "The 7.Qd3 variation against the Najdorf is a modern and flexible system for White, preparing to castle queenside and launch a kingside attack. It sidesteps some of the most heavily analyzed main lines while still leading to a sharp, dynamic game characterized by opposite-side castling. This opening is perfect for aggressive players who enjoy complex strategic battles where White's kingside pawn storm races against Black's queenside counter-offensive.",
+      "description": "White's usual move here is f4, so 7.Qd3 steps off the best-known paths of a very heavily studied line. The queen protects both knights and clears the way for queenside castling, and it can later swing across the third rank towards the kingside. There is a drawback: a black knight can gain time by attacking the queen from c5 or e5. The kings usually end up on opposite sides, with White's pawns racing against Black's play on the queenside.",
       "style_tags": [
         "Dynamic",
         "Sharp",

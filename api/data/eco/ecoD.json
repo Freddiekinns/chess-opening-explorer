@@ -49991,7 +49991,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Alekhine System is a highly respected and dynamic way to handle the Queen's Gambit Accepted. Black quickly challenges the center with ...c5 and expands on the queenside, creating a strategically complex middlegame. The resulting positions are rich in plans for both sides, often revolving around White's central control versus Black's queenside pawn majority and active pieces. This opening is perfect for players who enjoy dynamic, strategic battles where understanding pawn breaks and piece activity is paramount.",
+      "description": "This is one of the main roads of the Queen's Gambit Accepted. Black has given the extra pawn back and used the time to push forward on the queenside, chasing White's bishop and clearing the long diagonal for the bishop on b7. White has castled and is ahead in development, so it makes sense to open the centre while Black's king is still on e8. Black's queenside pawns look healthy, but they can be attacked with a4. The chances are about even.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -50032,8 +50032,8 @@
         "Battle of the Long Diagonals"
       ],
       "common_plans": [
-        "White: Execute the d4-d5 pawn break to open the center, place rooks on c1 and d1 to pressure Black's position, and use the Bb3 to target f7 and the queenside.",
-        "Black: Challenge the center with ...cxd4 to create an Isolated Queen's Pawn for White, utilize the queenside pawn majority for a long-term advantage, and develop pieces to pressure the d4-pawn."
+        "White: Put a rook on d1 opposite Black's queen, develop with Nc3 and push e4, or challenge the queenside pawns at once with a4.",
+        "Black: Finish developing with ...Nbd7 and ...Be7, use the b7-bishop to hold back White's e-pawn, and choose between ...cxd4, which leaves White with an isolated d-pawn, and ...c4, which chases the b3-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:00:25.829Z"
@@ -105707,7 +105707,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "This is a cornerstone of classical chess, representing a deep and strategic battleground. Black's plan, culminating in the ...e5 pawn break, aims to challenge White's central control and fully equalize, often leading to positions with an Isolated Queen's Pawn (IQP) for White. The game becomes a sophisticated struggle centered on pawn structure, where White tries to use the IQP for an attack while Black aims to blockade it and exploit it as a long-term weakness. This opening is perfect for the patient, strategic player who enjoys nuanced maneuvering and long-term planning.",
+      "description": "The Orthodox Defence follows a simple idea: Black is short of space, so pieces are traded until there is room to breathe. The plan ends with the push ...e5, just played, which challenges White's centre and will give the bishop on c8 a way out once the knight on d7 moves. White has a small lead in development, helped by the rook already standing on c3. That gives a slight pull, but Black is close to equality and has no weaknesses.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -105748,8 +105748,8 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Create an attack using the IQP as a springboard, control the d5-square, and use the active rook on c3 to support central or queenside operations.",
-        "Black: Blockade the isolated d-pawn, exchange pieces to simplify into a favorable endgame, and exert pressure on the d4-pawn and the c-file."
+        "White: Take on e5, and once the knights come off chase Black's queen with f4, then follow with e4 to set the kingside pawns rolling.",
+        "Black: Trade with ...exd4; if White recaptures with the e-pawn, block the isolated d-pawn with ...Nd7-b6-d5 and bring out the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:50:18.568Z"
@@ -129986,7 +129986,7 @@
       "icsbot": "Prins Variation, Grunfeld "
     },
     "analysis_json": {
-      "description": "The Prins Variation is a sharp and ambitious line within the Grünfeld Defense, where Black immediately challenges White's large pawn center. The characteristic move 7...Na6 prepares the ...c5 pawn break, aiming to undermine White's central control and create dynamic, unbalanced positions. This opening is perfect for well-prepared, tactical players who enjoy complex, double-edged battles and are comfortable generating counterplay from a position with less space.",
+      "description": "The Prins Variation puts the knight on a6, an odd-looking square with a clear purpose: it supports the push ...c5. White has built the big pawn centre that the Grünfeld invites, and Black attacks it at once instead of waiting. White usually answers ...c5 by pushing past with d5, which often leads to a passed pawn there. Black counts on active pieces and the open diagonal of the bishop on g7. It's a sharp line for both sides.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -130028,10 +130028,10 @@
         "Knight on the Rim"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 center, develop pieces (e.g., Be3, f4), and use the space advantage to launch a kingside attack.",
-        "Black: Execute the ...c5 pawn break to challenge d4, often followed by developing pressure on the queenside with ...b5 and ...Rb8.",
-        "White: Prevent Black's ...c5 break or meet it favorably, aiming to keep the center closed to render the Bg7 less effective.",
-        "Black: Activate the light-squared bishop on g7, which becomes a monster if White's center is dismantled, and trade pieces to relieve the space disadvantage."
+        "White: Develop with Be2 and O-O, and answer ...c5 with d5 to gain space in the centre.",
+        "Black: Play ...c5, and once White replies d5, break up the centre with ...e6 and an exchange on d5, then develop the bishop to f5.",
+        "White: When the exchanges leave a passed pawn on d5, support it with Rd1 and use it to tie Black's pieces down.",
+        "Black: Keep watch on the d-pawn with ...Nb4 or ...Nc7, and use the g7-bishop's long diagonal to press on b2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:57:17.297Z"

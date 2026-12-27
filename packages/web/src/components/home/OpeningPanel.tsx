@@ -1,12 +1,12 @@
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowDown, ArrowUpDown, ChevronDown, ChevronRight, Star } from 'lucide-react';
+import { ArrowDown, ArrowUpDown, ChevronDown, ChevronRight, Share2, Star } from 'lucide-react';
 import { ResultBar } from '../shared/ResultBar';
 import { StyleTags } from '../shared/StyleTags';
 import { levelEcho } from '../../lib/explorerStats';
 import { LEVEL_OPTIONS, type BandId } from '../../lib/lichessExplorer';
 import type { PlanReference } from '../../lib/planReferences';
-import { numbered, replyName } from '../../lib/boardLine';
+import { numbered, replyName, type PanelTab } from '../../lib/boardLine';
 import {
   shareText,
   winRate,
@@ -19,7 +19,6 @@ import styles from './OpeningPanel.module.css';
 const PlansTab = lazy(() => import('./PlansTab'));
 const ResourcesTab = lazy(() => import('./ResourcesTab'));
 
-export type PanelTab = 'moves' | 'plans' | 'videos' | 'studies';
 const TABS: { id: PanelTab; label: string }[] = [
   { id: 'moves', label: 'Next moves' },
   { id: 'plans', label: 'Plans' },
@@ -57,6 +56,7 @@ interface OpeningPanelProps {
   onPlan: (reference: PlanReference | null) => void;
   saved: boolean;
   onSave: (opening: BoardOpening) => void;
+  onShare: () => void;
   onFullPage: () => void;
 }
 
@@ -185,9 +185,24 @@ const NextMoves: React.FC<{
 };
 
 /** What to say, and where to go, when the position has no name. */
+const ShareButton: React.FC<{ phone: boolean; onShare: () => void }> = ({ phone, onShare }) => (
+  <button
+    type="button"
+    className={styles.save}
+    aria-label="Share this position"
+    title="Share this position"
+    onClick={onShare}
+  >
+    <Share2 size={phone ? 20 : 18} aria-hidden="true" />
+  </button>
+);
+
 const OutOfBook: React.FC<
-  Pick<OpeningPanelProps, 'position' | 'ply' | 'line' | 'lastNamed' | 'onPlay' | 'onBackTo'>
-> = ({ position, ply, line, lastNamed, onPlay, onBackTo }) => {
+  Pick<
+    OpeningPanelProps,
+    'phone' | 'onShare' | 'position' | 'ply' | 'line' | 'lastNamed' | 'onPlay' | 'onBackTo'
+  >
+> = ({ position, ply, line, lastNamed, onPlay, onBackTo, phone, onShare }) => {
   const ways = Object.entries(position?.named ?? {});
   const from = lastNamed?.position;
   const leftAt = lastNamed ? lastNamed.ply : 0;
@@ -196,9 +211,14 @@ const OutOfBook: React.FC<
   const instead = (lastNamed?.view?.result.moves ?? []).slice(0, 3);
   return (
     <>
-      <h2 className={styles.name} tabIndex={-1}>
-        Out of book
-      </h2>
+      <div className={styles.head}>
+        <h2 className={styles.name} tabIndex={-1}>
+          Out of book
+        </h2>
+        <div className={styles.actions}>
+          <ShareButton phone={phone} onShare={onShare} />
+        </div>
+      </div>
       <p className={styles.lead}>
         {lastNamed && left ? `${left} took you out of the book.` : 'This position has no name.'}
         {from?.opening && (
@@ -358,16 +378,19 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
         <h2 className={styles.name} tabIndex={-1}>
           <Title name={props.label ?? opening.name} />
         </h2>
-        <button
-          type="button"
-          className={styles.save}
-          aria-pressed={props.saved}
-          aria-label={props.saved ? 'Remove from repertoire' : 'Save to repertoire'}
-          onClick={() => props.onSave(opening)}
-        >
-          <Star size={20} className={props.saved ? styles.starOn : ''} aria-hidden="true" />
-          {!phone && <span>{props.saved ? 'Saved' : 'Save'}</span>}
-        </button>
+        <div className={styles.actions}>
+          <ShareButton phone={phone} onShare={props.onShare} />
+          <button
+            type="button"
+            className={styles.save}
+            aria-pressed={props.saved}
+            aria-label={props.saved ? 'Remove from repertoire' : 'Save to repertoire'}
+            onClick={() => props.onSave(opening)}
+          >
+            <Star size={20} className={props.saved ? styles.starOn : ''} aria-hidden="true" />
+            {!phone && <span>{props.saved ? 'Saved' : 'Save'}</span>}
+          </button>
+        </div>
       </div>
 
       {opening.description && (

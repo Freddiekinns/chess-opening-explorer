@@ -4,21 +4,27 @@ import { defaultSide } from '../components/detail/blackFamilies';
 /**
  * The home page's board, as an address: `/#e4-c5-black` is 1.e4 c5 seen from
  * Black's side. The line is the whole state, so Back, a refresh and a shared
- * link all work. Castling has no hyphen ("OO"), because the hyphen is the joiner.
+ * link all work. A shared link adds the open tab: `/#e4-c5-black-videos`. Castling has no hyphen ("OO"), because the hyphen is the joiner.
  */
 export type Side = 'white' | 'black';
+
+export type PanelTab = 'moves' | 'plans' | 'videos' | 'studies';
 
 export interface BoardLine {
   sans: string[];
   side: Side;
+  /** Only in a shared link, and only when it isn't Next moves. */
+  tab?: PanelTab;
 }
 
 const isSide = (token: string): token is Side => token === 'white' || token === 'black';
+const isTab = (token: string): token is PanelTab =>
+  token === 'plans' || token === 'videos' || token === 'studies';
 
-export function encodeLine({ sans, side }: BoardLine): string {
+export function encodeLine({ sans, side, tab }: BoardLine): string {
   if (sans.length === 0) return side === 'black' ? '#black' : '';
   const moves = sans.map((san) => san.replace(/[+#]/g, '').replace(/-/g, ''));
-  return `#${[...moves, side].join('-')}`;
+  return `#${[...moves, side, ...(tab && isTab(tab) ? [tab] : [])].join('-')}`;
 }
 
 export function decodeLine(hash: string): BoardLine {
@@ -28,13 +34,15 @@ export function decodeLine(hash: string): BoardLine {
   } catch {
     // Not ours, or broken: an unreadable move is dropped by replayLine.
   }
-  const tokens = text.split('-').filter(Boolean);
+  const all = text.split('-').filter(Boolean);
+  const tab = all.find(isTab);
+  const tokens = all.filter((token) => !isTab(token));
   const last = tokens[tokens.length - 1];
   const side = last && isSide(last) ? last : 'white';
   const sans = tokens
     .filter((token) => !isSide(token))
     .map((token) => (token === 'OO' ? 'O-O' : token === 'OOO' ? 'O-O-O' : token));
-  return { sans, side };
+  return { sans, side, ...(tab && { tab }) };
 }
 
 /** "1. e4 c5 2. Nf3" → ["e4", "c5", "Nf3"]. */

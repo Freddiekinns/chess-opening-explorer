@@ -27,6 +27,12 @@
   color: var(--color-brand-orange);
 }
 
+.actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--space-2);
+}
+
 .save {
   display: inline-flex;
   align-items: center;
@@ -348,10 +354,15 @@
     font-size: var(--text-2xl);
   }
 
+  .actions {
+    gap: 0;
+    margin: -8px -12px -8px 0;
+  }
+
   .save {
     width: 44px;
     min-height: 44px;
-    margin: -8px -12px -8px 0;
+    padding: 0;
     justify-content: center;
     border: 0;
   }

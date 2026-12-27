@@ -56,8 +56,10 @@ it on means pointing "landing page" in `scripts/check-bundle-size.js` at it (it
 is about 22 kB heavier), and it cannot be tried in production first.
 
 - **The line lives in the URL's hash** (`lib/boardLine.ts`), not in state, so
-  Back, sharing and reload work. The path and canonical stay `/`. Analytics
-  strips it: a line can come from someone's pasted game.
+  Back, sharing and reload work. Share adds the open tab to it
+  (`hooks/useShareLink.ts`): a phone gets its share sheet, a computer a copy.
+  The path and canonical stay `/`. Analytics strips it: a line can come from
+  someone's pasted game.
 - **One position is one small request**, `/api/openings/position/:key`, through
   `usePosition`. Videos and studies wait for their tab. The first screen asks
   for nothing: `virtual:home-board` holds the start position and the picks.

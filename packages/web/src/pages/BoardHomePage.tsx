@@ -23,7 +23,7 @@ import homeBoard from 'virtual:home-board';
 import type { Chess as ChessClass } from 'chess.js';
 import { ExplorerBoard, type MoveArrow } from '../components/home/ExplorerBoard';
 import { HomePicks, OtherOpenings, Tile } from '../components/home/HomePicks';
-import { OpeningPanel, type PanelTab } from '../components/home/OpeningPanel';
+import { OpeningPanel } from '../components/home/OpeningPanel';
 import { PopularOpeningsGrid } from '../components/landing/PopularOpeningsGrid';
 import { Toast } from '../components/shared/Toast';
 import { useIsMobile } from '../hooks/useMediaQuery';
@@ -32,9 +32,12 @@ import { useOpenOpening } from '../hooks/useOpenOpening';
 import { useRepertoire } from '../hooks/useRepertoire';
 import { useRepertoireToast } from '../hooks/useRepertoireToast';
 import { trackEvent } from '../lib/analytics';
+import { HOME_BOARD_ON } from '../lib/homeSwitch';
+import { useShareLink } from '../hooks/useShareLink';
 import {
   decodeLine,
   encodeLine,
+  type PanelTab,
   numbered,
   positionKey,
   replayLine,
@@ -111,7 +114,11 @@ const BoardHomePage: React.FC = () => {
   const loadChess = useCallback(() => {
     void import('chess.js').then((m) => setChess(() => m.Chess)).catch(() => {});
   }, []);
-  const { sans: asked, side } = useMemo(() => decodeLine(location.hash), [location.hash]);
+  const {
+    sans: asked,
+    side,
+    tab: askedTab,
+  } = useMemo(() => decodeLine(location.hash), [location.hash]);
   const up = asked.length > 0;
   useEffect(() => {
     if (Chess) return;
@@ -224,7 +231,11 @@ const BoardHomePage: React.FC = () => {
   );
 
   // --- The panel.
-  const [tab, setTab] = useState<PanelTab>('moves');
+  const [tab, setTab] = useState<PanelTab>(askedTab ?? 'moves');
+  // A shared link pasted over this page is a new address, not a new page.
+  useEffect(() => {
+    if (askedTab) setTab(askedTab);
+  }, [askedTab]);
   const [plan, setPlan] = useState<PlanReference | null>(null);
   const changeTab = (next: PanelTab) => {
     if (next !== tab) trackEvent('board_tab', { tab: next });
@@ -242,6 +253,13 @@ const BoardHomePage: React.FC = () => {
   const surprise = () => {
     const others = homeBoard.picks.filter((p) => p.fen !== opening?.fen);
     pick(others[Math.floor(Math.random() * others.length)], 'surprise');
+  };
+  const { share, message: shareMessage } = useShareLink(phone);
+  const sharePosition = () => {
+    // The address as it is now, less whatever a campaign or another site added.
+    const url = new URL(HOME_BOARD_ON ? '/' : `/${location.search}`, window.location.origin);
+    url.hash = encodeLine({ sans: line.slice(0, ply), side, tab: opening ? tab : undefined });
+    void share(url.href, opening ? `${opening.name} on ${SITE_NAME}` : SITE_NAME);
   };
   const save = (chosen: BoardOpening) =>
     toggleWithToast({
@@ -606,6 +624,7 @@ const BoardHomePage: React.FC = () => {
                 onPlan={setPlan}
                 saved={!!opening && isSaved(opening.fen)}
                 onSave={save}
+                onShare={sharePosition}
                 onFullPage={() => trackEvent('board_full_page')}
               />
               <OtherOpenings
@@ -672,7 +691,11 @@ const BoardHomePage: React.FC = () => {
         />
       </section>
 
-      {toast && <Toast message={toast.message} onUndo={toast.onUndo} />}
+      {shareMessage ? (
+        <Toast message={shareMessage} showStar={false} />
+      ) : (
+        toast && <Toast message={toast.message} onUndo={toast.onUndo} />
+      )}
       {pasting && (
         <Suspense fallback={null}>
           <PGNInputModal

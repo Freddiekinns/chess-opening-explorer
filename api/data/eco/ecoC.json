@@ -49417,7 +49417,7 @@
       "icsbot": "Zilbermints Double Countergambit; KGD "
     },
     "analysis_json": {
-      "description": "The Zilbermints Double Countergambit is a hyper-aggressive and rare response to the King's Gambit, immediately challenging White's flank attack with one of its own. By thrusting the g-pawn forward, Black aims to seize the initiative, create chaos, and steer the game into sharp, tactical, and unorthodox territory from the second move. This opening is tailor-made for audacious, creative players who enjoy high-risk, high-reward situations and are not afraid to weaken their own king's position for the sake of a blistering attack.",
+      "description": "This is an extravagant answer to the King's Gambit, and it doesn't really work. Black leaves both the e- and g-pawns to be taken and hopes for confusion. It also blocks Black's own queen, because the usual check on h4 is no longer possible with a pawn on g5. White can simply take on e5 and stand a pawn up with a strong centre. Black gets some open lines and surprise value, which may be enough in a blitz game.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -49460,10 +49460,10 @@
         "Rapid Development and Attack"
       ],
       "common_plans": [
-        "For Black: Recapture on g5 with the queen (after fxg5), challenge the center with ...d5, and develop pieces rapidly to attack White's king, justifying the early pawn weaknesses.",
-        "For White: Accept the gambit with 3.fxg5, open the f-file, and target Black's severely weakened kingside, particularly the h5 square and the light squares around the king.",
-        "For White: Decline the counter-gambit with 3.d4 or 3.Nc3, aiming to solidify the center and prove Black's g5 push is positionally unsound.",
-        "For Black: Create immediate threats and complications to prevent White from consolidating their position and exploiting the structural weaknesses."
+        "Black: If White takes on g5, take back with the queen to attack the g2-pawn, then develop quickly with ...Nc6 and ...d6.",
+        "White: Take with 3.fxe5, when ...Qh4+ is blocked by the g5-pawn, and support the extra pawn with d2-d4 and then Nf3.",
+        "White: Or play 3.fxg5, and when Black's queen takes back, gain time on it with Nf3, followed by Nc3 and d2-d4.",
+        "Black: After 3.fxe5, attack the pawn with ...Nc6 and ...Bg7, or give it up with ...d6 to open lines for the bishops."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:06:45.458Z"
@@ -144082,7 +144082,7 @@
     "name": "Spanish: Closed, Zaitsev, 12.Bc2",
     "scid": "C92o",
     "analysis_json": {
-      "description": "The Zaitsev Variation with 12.Bc2 represents one of the most profound and strategically rich battlegrounds in the Ruy Lopez. White's move is a subtle, multi-purpose waiting move that reinforces the d4-pawn and prepares to redeploy the bishop, maintaining central tension. This opening leads to a deep, maneuvering game of attrition, ideal for patient, strategic players who excel at long-term planning, prophylaxis, and accumulating small advantages rather than seeking immediate tactical fireworks.",
+      "description": "The Zaitsev is one of the great main lines of the Ruy Lopez. Black's rook on e8 and bishop on b7 both bear down on White's e4-pawn, and White's 12.Bc2 calmly gives that pawn more protection. Now the knight on d2 is free to travel to f1 and g3. White has a strong centre and hopes to build up on the kingside, while Black keeps e5 firmly guarded and looks for the right moment to strike on the queenside or in the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -144123,9 +144123,9 @@
         "Fight for the d5 square"
       ],
       "common_plans": [
-        "White: Solidify the center, reroute the knight (Nbd2-f1-g3) to prepare for kingside pressure, and slowly build an attack or squeeze Black with a space advantage.",
-        "Black: Maintain the e5-pawn, prepare the ...c7-c5 pawn break to challenge White's center, and generate queenside counterplay with moves like ...Nb8-d7-c5.",
-        "Both: Engage in a deep maneuvering battle to improve piece placement before committing to a decisive plan. The game often transitions into a complex endgame where pawn structure is critical."
+        "White: Reroute the knight with Nbd2-f1-g3 to support e4 and eye the f5-square, keeping the pawn centre intact.",
+        "Black: Play ...g6 and ...Bg7 to add pressure on White's centre, or reroute with ...Nb8-d7 and follow with ...c7-c5.",
+        "White: Close the centre with d4-d5 when it gains time on the c6-knight, and then play on the queenside with b2-b3 and c3-c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T15:34:58.671Z"

@@ -9880,7 +9880,7 @@
     "name": "Catalan: Closed, 7.Qc2 c6 8.b3 b6 9.Rd1 Bb7 10.Nc3 Rc8 11.e4 dxe4",
     "scid": "E08r",
     "analysis_json": {
-      "description": "This variation of the Closed Catalan represents a critical turning point where a quiet, strategic buildup erupts into a dynamic and open middlegame. After a phase of careful maneuvering, White's central thrust with 11.e4 forces a clarification, leading to a rich struggle where piece activity and tactical precision become paramount. This line is perfect for versatile players who enjoy building long-term pressure but are also sharp enough to navigate the complex tactical sequences that follow the opening of the center.",
+      "description": "The Closed Catalan starts slowly, but the centre has just burst open. White has pushed e4 and Black has taken, and once White takes back with a knight the board is full of tactics. The two bishops on the long light-squared diagonal look at each other through the knights and the c6-pawn, so one move can suddenly open the line between them. White has more space. Black wants to free the position with ...c5 straight away.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -9921,8 +9921,8 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White: After 12.Nxe4, White aims to use the open e-file and the powerful g2-bishop to exert pressure. Plans often involve controlling the d4-square, preparing a kingside expansion with f4, and restricting Black's pieces.",
-        "Black: Black seeks to neutralize the Catalan bishop and generate counterplay on the queenside, particularly along the c-file. A common plan is to challenge White's central control with a timely ...c5 pawn break, aiming to liquidate the center or create weaknesses in White's camp."
+        "White: Recapture with Nxe4, and when Black plays ...c5, look for a trade on f6 followed by Ng5, which hits h7 and uncovers the g2-bishop.",
+        "Black: Once White's knight has recaptured, play a quick ...c5, which opens the b7-bishop's diagonal, prepares to open the c8-rook's file and challenges the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:42:14.304Z"
@@ -37688,7 +37688,7 @@
     "name": "Nimzo-Indian: Saemisch, 5...c5 6.e3 Qa5",
     "scid": "E26",
     "analysis_json": {
-      "description": "This variation of the Saemisch Nimzo-Indian initiates a strategically complex and dynamic struggle. Black immediately challenges White's center with ...c5 and follows up with the provocative ...Qa5, putting pressure on White's damaged pawn structure and aiming for quick counterplay. This opening is ideal for sophisticated players who enjoy navigating imbalanced positions, understanding the long-term trade-off between the bishop pair and structural weaknesses.",
+      "description": "In the Sämisch White pays for the bishop pair with doubled c-pawns, and Black goes after them right away. The queen on a5 attacks the pawn on c3, so White has to spend a move on protecting it. White has a broad centre and two bishops that will like an open position. Black tries to keep things under control, make the weak pawns the main topic and use the e4-square before White can cover it.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -37729,8 +37729,8 @@
         "Provocative Queen"
       ],
       "common_plans": [
-        "Black's Plan: Exert pressure on the c4 and c3 pawns, control the e4-square, and use the active queen to disrupt White's coordination.",
-        "White's Plan: Consolidate the center, develop pieces harmoniously (often with Ne2-g3), utilize the bishop pair for a long-term advantage, and potentially prepare a central break or kingside expansion."
+        "Black: Add a second attacker to the c3-pawn with ...Ne4, or develop with ...Nc6 and ...b6 and aim ...Ba6 at the c4-pawn.",
+        "White: Protect c3 with Bd2, develop with Bd3 and Ne2, and prepare f2-f3 and e3-e4 to give the two bishops more room."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:40:54.755Z"
@@ -47691,7 +47691,7 @@
     "name": "Nimzo-Indian: Huebner, 8.O-O e5",
     "scid": "E41",
     "analysis_json": {
-      "description": "The Huebner Variation of the Nimzo-Indian is a deeply strategic and closed system where Black creates a powerful central pawn chain with ...d6 and ...e5. By trading the bishop for the knight on c3, Black accepts a structurally superior position, aiming to blockade the center and target White's doubled c-pawns. This opening leads to a slow, maneuvering game of high tension, ideal for patient, strategic players who excel at long-term planning and understanding pawn structures over immediate tactical skirmishes.",
+      "description": "The Hübner Variation is one of the soundest ideas in the Nimzo-Indian. Black gives up a bishop to double White's c-pawns and then puts pawns on d6 and e5, on dark squares, where they get in the way of White's bishops. If the centre closes, the knights have good squares and the pawn on c4 needs constant care. White has the two bishops and more space, and needs to open the position to make them count.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47733,8 +47733,8 @@
         "Pawn Breaks (f4 for White, f5 for Black)"
       ],
       "common_plans": [
-        "White: Prepare the f2-f4 pawn break to challenge Black's central grip, maneuver the light-squared bishop to an active square (e.g., a3), and try to prove the bishop pair's superiority.",
-        "Black: Solidify control of the e4-square, increase pressure on the weak c4-pawn (e.g., with ...Qe7, ...a5-a4), and often prepare a kingside expansion with ...f5 or ...g5."
+        "White: Play Nd2 to guard e4, close the centre with d4-d5, and prepare the f2-f4 break with Qc2, or play e3-e4 at once to take space.",
+        "Black: If White closes the centre by pushing the d-pawn, bring the c6-knight to e7 and g6, and hold back White's f-pawn with ...h6 and later ...g5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:36:34.659Z"
@@ -76170,7 +76170,7 @@
     "name": "King's Indian: Averbakh, 6...c5 7.d5 b5",
     "scid": "E74f",
     "analysis_json": {
-      "description": "This is a sharp and aggressive gambit line within the Averbakh variation of the King's Indian Defense. Black immediately challenges White's space advantage by sacrificing a queenside pawn with 7...b5, aiming for dynamic compensation and rapid counterplay. The resulting positions are highly unbalanced and tactical, suiting players who thrive on initiative, embrace complexity, and are comfortable playing for long-term compensation in double-edged scenarios.",
+      "description": "This is the Averbakh with a Benko Gambit twist. Black gives up the b-pawn on move seven to open the queenside, where the rooks and the bishop on g7 will have targets. White's pawn on d5 takes a lot of space, and Black wants play against White's queenside before that space starts to matter. White can take the pawn and keep a safe advantage with careful development. Black gets easy moves and long-lasting pressure, which is awkward to face over the board.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -76213,8 +76213,8 @@
         "Undermining a Space Advantage"
       ],
       "common_plans": [
-        "Black's plan is to gain rapid development and open lines on the queenside (a- and b-files) after ...a6. The main goal is to undermine White's central d5-pawn, often by preparing the ...e6 pawn break, and create lasting pressure in exchange for the sacrificed pawn.",
-        "White aims to accept the gambit, consolidate the extra pawn, and use the resulting space advantage. Key plans involve controlling the center, neutralizing Black's queenside pressure (often with a4), completing development, and eventually converting the material advantage."
+        "Black: Follow cxb5 with ...a6 to open the a- and b-files, use ...Qa5 and ...Nbd7 to build pressure there, and hit the d5-pawn with ...e6 when possible.",
+        "White: Take with cxb5 and hold the b5-pawn with a2-a4, then develop with Nf3 and O-O before Black's queenside pressure grows."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:17:35.000Z"
@@ -76463,7 +76463,7 @@
     "name": "King's Indian: Averbakh, 6...c5 7.d5 h6 8.Be3 e6 9.Qd2",
     "scid": "E74m",
     "analysis_json": {
-      "description": "The Averbakh Variation of the King's Indian Defense is a highly strategic and complex system where White aims for a space advantage and a firm grip on the center. By locking the position with 7.d5, White seeks to restrict Black's typical kingside ambitions, leading to a game focused on queenside play and central tension. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn breaks, and fighting for control in a closed, tense environment.",
+      "description": "In this Averbakh line Black attacks White's advanced d5-pawn while White lines up queen and bishop against the pawn on h6. That small threat matters, because Black has to spend a move on defending it. When the pawns are traded on d5, White can take back with the c-pawn for a sharper Benoni-type game or with the e-pawn for a calmer one with an open e-file. White has more space, and Black relies on active pieces.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -76503,10 +76503,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify the d5-pawn after ...exd5 cxd5, control the center, and use the space advantage to restrict Black, often meeting ...b5 with a4.",
-        "Black: Undermine White's center with the ...exd5 pawn exchange, followed by queenside expansion via ...a6 and ...b5 to create counterplay.",
-        "Black: Reposition pieces (e.g., ...Nf6-e8, ...Re8) to support the queenside pawn breaks and pressure White's central pawns.",
-        "White: Develop harmoniously, connect the rooks, and prepare for a long strategic battle, sometimes rerouting the knight from c3 to support the queenside."
+        "White: Recapture on d5 with a pawn to keep the space advantage, develop with Nf3 and O-O, and meet ...b5 with a4.",
+        "Black: Protect the h6-pawn with ...Kh7, trade with ...exd5, and then expand on the queenside with ...a6 and ...b5.",
+        "Black: Once the e-pawns have been traded, put a rook on e8 and a bishop on f5 or g4 to use the e-file and slow down White's kingside development.",
+        "White: Play h2-h3 to take the g4-square from Black's knight and bishop, so that the e3-bishop can stay where it eyes h6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:19:21.733Z"

@@ -93837,7 +93837,7 @@
     "name": "Trompowsky: 2...e6 3.e4 h6 4.Bxf6 Qxf6 5.Nc3 d6 6.Qd2",
     "scid": "A45o",
     "analysis_json": {
-      "description": "This variation of the Trompowsky leads to a strategically complex and dynamic struggle. White gives up the bishop pair to inflict doubled f-pawns on Black, aiming to use a development lead and an aggressive setup (often involving queenside castling) to launch a kingside attack. This opening is ideal for strategic players who enjoy creating imbalances and executing long-term attacking plans, while Black's side suits patient players who can weather an early storm to capitalize on the long-term advantage of the bishop pair.",
+      "description": "White has given up the bishop for a knight in return for quick development and a big centre. Black's queen took back on f6, so the pawns are intact, but the queen isn't well placed there and usually has to move again. White prepares to castle queenside and take space with f4. Black has no weaknesses and owns the two bishops, so if the first wave of pressure passes, the long game should be comfortable.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -93880,10 +93880,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm with g4-g5, and use the open g-file for an attack.",
-        "White: Control the d5-square, restrict Black's light-squared bishop, and build pressure on the kingside.",
-        "Black: Complete development with ...g6, ...Bg7, and ...c5 to challenge White's center and create queenside counterplay.",
-        "Black: Neutralize White's initiative, open the position for the two bishops, and exploit White's potentially exposed king in the long run."
+        "White: Castle queenside, play f2-f4 and Nf3, and use the lead in development to push e4-e5 or start a kingside pawn storm.",
+        "White: After O-O-O, f2-f4 and Nf3, push d4-d5 to gain space and put pressure on the e6-pawn.",
+        "Black: Step back with ...Qd8, play ...a6 to keep a white knight out of b5, then expand with ...b5 and develop with ...Be7 before hitting the centre with ...c5.",
+        "Black: Develop with ...Be7 and ...O-O or fianchetto with ...g6 and ...Bg7, then open the position for the two bishops."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:38:58.916Z"
@@ -161212,7 +161212,7 @@
     "moves": "1. b3 e5 2. Bb2 f5 3. e4",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Ringelbach Gambit is a sharp and aggressive response to Black's provocative ...f5 against Larsen's Opening. White immediately challenges Black's setup with 3.e4, sacrificing a pawn to open lines and exploit the severe weaknesses created around the black king. This opening leads to a wild, tactical battle where White aims for a swift attack, making it ideal for creative, aggressive players who thrive on seizing the initiative and punishing risky play.",
+      "description": "Black has answered Larsen's 1.b3 with a big, slightly loose pawn front on e5 and f5, and White tries to punish it at once with 3.e4. The pawn is bait. If Black takes it, White's queen checks on h5, and after the block with the g-pawn it captures on e5 with another check and picks up the rook in the corner. Black does better to ignore the pawn and develop, when the game is roughly level but still sharp.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -161253,10 +161253,10 @@
         "Punishing Provocative Play"
       ],
       "common_plans": [
-        "For White: Exploit the weak e8-h5 diagonal, often starting with Qh5+ after ...fxe4, to launch a direct attack on the king.",
-        "For White: Develop pieces rapidly towards the center and kingside to overwhelm Black before they can consolidate.",
-        "For Black: Attempt to survive the initial onslaught, consolidate the kingside, and use the open f-file for a counterattack.",
-        "For Black: Complete development, potentially castling queenside, and challenge White's central control."
+        "White: If Black grabs the e4-pawn, play Qh5+ and, after ...g6, capture on e5 with check to win the rook on h8.",
+        "White: If Black declines, take on f5 and develop with Nf3 and Bb5 or Bc4, adding pressure on the e5-pawn with the b2-bishop.",
+        "Black: Leave the e4-pawn alone and develop with ...Nf6 first, then ...Nc6, so that a queen check on h5 no longer wins anything.",
+        "Black: Support the centre with ...d6, use the c8-bishop to win back a pawn lost on f5, and castle once the kingside is safe."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:08:47.592Z"

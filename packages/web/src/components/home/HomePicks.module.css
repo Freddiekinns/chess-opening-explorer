@@ -100,6 +100,11 @@
   margin: var(--space-1) 0 var(--space-3);
 }
 
+/* Wide enough, every kind is on show. */
+.home > .chips {
+  display: none;
+}
+
 .chip {
   min-height: 40px;
   padding: 0;
@@ -141,6 +146,22 @@
     gap: var(--space-2) var(--space-3);
   }
 
+  .home > .chips {
+    display: flex;
+    justify-content: space-between;
+    gap: 0 var(--space-3);
+    margin: 0 0 var(--space-2);
+  }
+
+  .home .chip {
+    min-height: 44px;
+  }
+
+  .kind:not(.kindOn),
+  .home .about h2 {
+    display: none;
+  }
+
   .about {
     grid-column: 1 / -1;
     display: grid;
@@ -150,8 +171,6 @@
   }
 
   .about p {
-    grid-column: 1 / -1;
-    grid-row: 2;
     margin: 0;
   }
 

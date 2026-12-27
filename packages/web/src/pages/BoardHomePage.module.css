@@ -338,7 +338,7 @@
   }
 
   .intro {
-    margin-bottom: var(--space-4);
+    margin-bottom: var(--space-1);
   }
 
   .intro h1 {
@@ -366,6 +366,11 @@
   }
 
   .ways svg {
+    display: none;
+  }
+
+  /* Browse all lands on the filters, not on a line about them. */
+  .all :global(.section-subtitle) {
     display: none;
   }
 

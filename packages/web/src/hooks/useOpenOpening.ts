@@ -14,8 +14,7 @@ export interface OpenableOpening {
 }
 
 /** Where an opening was chosen; reported, with nothing about which. */
-export type OpenedFrom =
-  'pick' | 'other' | 'card' | 'search' | 'surprise' | 'repertoire' | 'pasted-game';
+export type OpenedFrom = 'pick' | 'other' | 'card' | 'search' | 'surprise' | 'repertoire';
 
 /**
  * Opens an opening the way the current page does: the board home page plays it

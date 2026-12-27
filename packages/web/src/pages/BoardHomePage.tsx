@@ -14,10 +14,10 @@ import {
   BarChart3,
   ChevronLeft,
   ChevronRight,
-  ClipboardPaste,
   MoveUpRight,
   RotateCcw,
   Shuffle,
+  SlidersHorizontal,
 } from 'lucide-react';
 import homeBoard from 'virtual:home-board';
 import type { Chess as ChessClass } from 'chess.js';
@@ -59,14 +59,10 @@ import type { PlanReference } from '../lib/planReferences';
 import { practiceLine, type PracticeLine } from '../lib/practiceLine';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
 import { levelLabel } from '../lib/styleProfile';
-import { loadFullSearchIndex } from '../lib/searchIndex';
 import { buildSiteUrl, SITE_NAME } from '../lib/siteConfig';
 import styles from './BoardHomePage.module.css';
 
-// Both parse games, so both need chess.js; neither is wanted on arrival.
-const PGNInputModal = lazy(() =>
-  import('../components/shared/PGNInputModal').then((m) => ({ default: m.PGNInputModal }))
-);
+// It needs chess.js, which isn't wanted on arrival.
 const PlayThrough = lazy(() => import('../components/detail/PlayThrough'));
 
 const START_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
@@ -400,25 +396,14 @@ const BoardHomePage: React.FC = () => {
     if (move && list) list.scrollLeft = move.offsetLeft - list.clientWidth + move.offsetWidth + 24;
   }, [ply, line, canPractise, plan]);
 
-  // --- Paste a game.
-  const [pasting, setPasting] = useState(false);
-  const [index, setIndex] = useState<Awaited<ReturnType<typeof loadFullSearchIndex>>>([]);
-  useEffect(() => {
-    if (!pasting || index.length > 0) return;
-    let live = true;
-    void loadFullSearchIndex().then((openings) => live && setIndex(openings));
-    return () => {
-      live = false;
-    };
-  }, [pasting, index.length]);
-
   const allRef = useRef<HTMLElement>(null);
+  const toAll = () => allRef.current?.scrollIntoView({ block: 'start' });
   const seeAll = (style: string) => {
     const params = new URLSearchParams(location.search);
     params.delete('family');
     params.set('style', style);
     navigate({ pathname: '/', search: `?${params}` }, { replace: true });
-    allRef.current?.scrollIntoView({ block: 'start' });
+    toAll();
   };
 
   const canonicalUrl = buildSiteUrl('/');
@@ -644,9 +629,9 @@ const BoardHomePage: React.FC = () => {
                   <Shuffle size={16} aria-hidden="true" />
                   Surprise me
                 </button>
-                <button type="button" onClick={() => setPasting(true)}>
-                  <ClipboardPaste size={16} aria-hidden="true" />
-                  Paste a game
+                <button type="button" onClick={toAll}>
+                  <SlidersHorizontal size={16} aria-hidden="true" />
+                  Browse all
                 </button>
                 <Link to="/analyse">
                   <BarChart3 size={16} aria-hidden="true" />
@@ -677,7 +662,12 @@ const BoardHomePage: React.FC = () => {
                 </div>
               </section>
             )}
-            <HomePicks onPick={(p) => pick(p, 'pick')} onSeeAll={seeAll} />
+            <HomePicks
+              kind={kind}
+              onKind={setKind}
+              onPick={(p) => pick(p, 'pick')}
+              onSeeAll={seeAll}
+            />
           </div>
         </div>
       </div>
@@ -695,18 +685,6 @@ const BoardHomePage: React.FC = () => {
         <Toast message={shareMessage} showStar={false} />
       ) : (
         toast && <Toast message={toast.message} onUndo={toast.onUndo} />
-      )}
-      {pasting && (
-        <Suspense fallback={null}>
-          <PGNInputModal
-            isOpen={pasting}
-            onClose={() => setPasting(false)}
-            onOpeningFound={(found) =>
-              openOpening(index.find((o) => o.fen === found) ?? { fen: found }, 'pasted-game')
-            }
-            openingsData={index}
-          />
-        </Suspense>
       )}
     </div>
   );

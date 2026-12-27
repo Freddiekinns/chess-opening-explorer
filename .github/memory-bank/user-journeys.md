@@ -31,9 +31,9 @@ The entry point for finding new openings and managing personal repertoire.
 
 - **Home**: a board with the most played moves as arrows, your repertoire, 30
   picks by kind and colour, then every opening with today's filters.
-- **An opening, in place**: a move, pick, card, search or pasted game opens it
-  on the board: idea, next moves, plans drawn on the board, videos, studies,
-  Practice, save. The line is in the address, so Back and sharing work.
+- **An opening, in place**: a move, pick, card or search opens it on the board:
+  idea, next moves, plans drawn on the board, videos, studies, Practice, save,
+  share. The line is in the address, so Back and sharing work.
 
 ---
 

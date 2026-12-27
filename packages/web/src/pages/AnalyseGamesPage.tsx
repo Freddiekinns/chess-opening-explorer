@@ -1,9 +1,13 @@
-import React, { useCallback, useEffect, useRef } from 'react';
+import React, { lazy, Suspense, useCallback, useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 import { PersonalOpeningStats } from '../components/personal/PersonalOpeningStats';
 import type { OpeningForLookup } from '../../../shared/src';
 import pageStyles from './AnalyseGamesPage.module.css';
+import { homeBoard } from '../lib/homeSwitch';
 import { buildSiteUrl, SITE_NAME } from '../lib/siteConfig';
+
+// Today's home page has its own; the board home page leaves it to this one.
+const PasteAGame = homeBoard ? lazy(() => import('../components/personal/PasteAGame')) : null;
 
 const AnalyseGamesPage: React.FC = () => {
   const location = useLocation();
@@ -57,6 +61,11 @@ const AnalyseGamesPage: React.FC = () => {
       <meta name="twitter:description" content={seoDescription} />
 
       <PersonalOpeningStats getOpeningsData={getOpeningsData} prefillUsername={prefillUsername} />
+      {PasteAGame && (
+        <Suspense fallback={null}>
+          <PasteAGame />
+        </Suspense>
+      )}
     </div>
   );
 };

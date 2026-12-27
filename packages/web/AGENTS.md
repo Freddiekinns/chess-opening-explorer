@@ -71,6 +71,10 @@ is about 22 kB heavier), and it cannot be tried in production first.
   players over 2200 do. The opening's own page still practises its bare line.
 - **Anything that opens an opening uses `useOpenOpening`**, which plays it on
   the board on `/` and goes to its page elsewhere.
+- **A narrow column shows one kind of pick at a time**, by CSS so the others'
+  links stay in the page. All five put the filters three screens down a phone.
+- **Paste a game is on `/analyse`** (`PasteAGame`), not on the board: three
+  visits had used it in ten weeks.
 - **The picks are chosen by hand** in `lib/homePicks.ts`; their text is the
   opening's own overview. A line with no opening page fails the build.
 - **The bottom tab bar stays with an opening up.** It was hidden once to give

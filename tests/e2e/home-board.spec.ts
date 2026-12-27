@@ -56,6 +56,25 @@ test.describe('desktop', () => {
     await expect(opening(page, 'Italian Game')).toBeVisible();
   });
 
+  test('a shared link opens what was on screen', async ({ page, context }) => {
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.goto(`${HOME}#e4-e6-d4-black`);
+    await page.getByRole('tab', { name: 'Plans' }).click();
+    await page.getByRole('button', { name: 'Share this position' }).click();
+    await expect(page.getByText('Link copied')).toBeVisible();
+    const link = await page.evaluate(() => navigator.clipboard.readText());
+
+    const friend = await context.newPage();
+    await mockApiRoutes(friend);
+    await friend.goto(link);
+    await expect(opening(friend, 'French Defense: Normal Variation')).toBeVisible();
+    await expect(friend.getByRole('tab', { name: 'Plans' })).toHaveAttribute(
+      'aria-selected',
+      'true'
+    );
+    await expect(friend.locator('[aria-current=step]')).toHaveText('2. d4');
+  });
+
   test('search opens an opening on the board', async ({ page }) => {
     await page.goto(HOME);
     await page.getByPlaceholder('Search openings...').first().fill('french');
@@ -97,6 +116,17 @@ test.describe('phone', () => {
     await clear(tabs.y + tabs.height - 1);
     await nav.getByRole('link', { name: 'Analyse' }).tap();
     await expect(page).toHaveURL(/\/analyse$/);
+  });
+
+  test("Share opens the phone's share sheet with the opening and its link", async ({ page }) => {
+    await page.addInitScript(() => {
+      navigator.share = async (data) => {
+        document.title = JSON.stringify(data);
+      };
+    });
+    await page.goto(`${HOME}#e4-e6-black`);
+    await page.getByRole('button', { name: 'Share this position' }).tap();
+    await expect(page).toHaveTitle(/French Defense.*#e4-e6-black"/);
   });
 
   test('a swipe that starts on a piece scrolls the home page', async ({ page }) => {

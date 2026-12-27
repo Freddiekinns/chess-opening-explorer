@@ -28,6 +28,13 @@ describe('the line in the address', () => {
     expect(decodeLine('#black')).toEqual({ sans: [], side: 'black' });
   });
 
+  it('carries the open tab, and leaves out the one that opens anyway', () => {
+    const line = { sans: ['e4', 'c5'], side: 'black' as const };
+    expect(encodeLine({ ...line, tab: 'videos' })).toBe('#e4-c5-black-videos');
+    expect(decodeLine('#e4-c5-black-videos')).toEqual({ ...line, tab: 'videos' });
+    expect(encodeLine({ ...line, tab: 'moves' })).toBe('#e4-c5-black');
+  });
+
   it('survives a broken address', () => {
     expect(decodeLine('#%E0%A4%A').side).toBe('white');
     expect(replayLine(Chess, decodeLine('#e4-nonsense-e5-white').sans).sans).toEqual(['e4']);

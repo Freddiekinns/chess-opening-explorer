@@ -120,6 +120,47 @@ describe('arriving', () => {
   });
 });
 
+describe('sharing', () => {
+  const writeText = vi.fn();
+  beforeEach(() => {
+    writeText.mockReset().mockResolvedValue(undefined);
+    vi.stubGlobal('navigator', { ...window.navigator, clipboard: { writeText } });
+  });
+  const share = async () =>
+    fireEvent.click(within(await panel()).getByRole('button', { name: 'Share this position' }));
+
+  it('copies a link to the move, side and tab on screen', async () => {
+    visit('/?utm_source=x#e4-e6-black');
+    await heading('French Defense');
+    fireEvent.click(screen.getByRole('tab', { name: 'Plans' }));
+    await share();
+    expect(await screen.findByText('Link copied')).toBeVisible();
+    expect(writeText).toHaveBeenCalledWith(`${window.location.origin}/#e4-e6-black-plans`);
+  });
+
+  it('opens a shared link on its tab, which then stays with the visitor', async () => {
+    visit('/#e4-e6-black-plans');
+    await heading('French Defense');
+    expect(screen.getByRole('tab', { name: 'Plans' })).toHaveAttribute('aria-selected', 'true');
+    fireEvent.click(screen.getByRole('tab', { name: 'Next moves' }));
+    fireEvent.click(await screen.findByRole('button', { name: /^2\.d4/ }));
+    await heading(/Normal Variation/);
+    expect(screen.getByRole('tab', { name: 'Next moves' })).toHaveAttribute(
+      'aria-selected',
+      'true'
+    );
+  });
+
+  it('shares a position with no name, and says when it could not copy', async () => {
+    writeText.mockRejectedValue(new Error('denied'));
+    visit('/#e4-c5-Nf3-h5-h4-white');
+    await heading('Out of book');
+    await share();
+    expect(writeText).toHaveBeenCalledWith(`${window.location.origin}/#e4-c5-Nf3-h5-h4-white`);
+    expect(await screen.findByText(/^Couldn.t copy the link/)).toBeVisible();
+  });
+});
+
 describe('ways in', () => {
   it('offers your own games beside the picks', async () => {
     const router = visit();

@@ -85483,7 +85483,7 @@
       "icsbot": "Lundin; Neo-Meran "
     },
     "analysis_json": {
-      "description": "The Lundin Variation is a sharp and ambitious line within the Meran Semi-Slav where Black immediately challenges White's queenside setup. By pushing ...b4, Black forces the c3-knight to move, aiming to seize the initiative and create dynamic, unbalanced positions. This opening is perfect for well-prepared, aggressive players who thrive in complex, tactical struggles and are not afraid to play for a win with the Black pieces.",
+      "description": "In the Lundin Variation Black skips the usual ...a6 and pushes the b-pawn at once, driving the knight from c3. The knight normally jumps to e4, where it offers a trade. Black's b-pawn has run ahead and left the c-pawn behind on c6, so Black needs to get ...c5 in to avoid a passive game. White is slightly better because developing is easier. Still, Black's position is sound, and there is less to learn than in the main lines of the Meran.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -85525,10 +85525,10 @@
         "Piece activity over structure"
       ],
       "common_plans": [
-        "Black: Support the b4-pawn with ...a5, develop the light-squared bishop to b7, and exert pressure on White's queenside and center.",
-        "White: Reposition the knight (typically to e4), prepare the central e3-e4 pawn break, and challenge Black's control of the queenside by targeting the b4-pawn.",
-        "Black: Complete development and seek counterplay against White's center, often involving moves like ...Bb7 and ...Rc8.",
-        "White: Consolidate central control, complete development, and potentially launch a kingside attack if Black neglects king safety."
+        "Black: Free the game with ...c5, supported by the d7-knight, and put the light-squared bishop on b7.",
+        "White: Play Ne4, and after a trade recapture with the bishop to attack the c6-pawn; later use a3 to break up Black's b4-pawn.",
+        "Black: If White's knight comes to e4, swap it off, guard c6 with ...Bb7, then play ...Nf6 to chase the bishop away.",
+        "White: Hold back ...c5 by developing with b3 and Bb2 and putting a rook on c1, so that the c6-pawn stays a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:03:44.280Z"
@@ -96603,7 +96603,7 @@
     "name": "QGD: Tartakower, 8.Bd3 Bb7 9.O-O Nbd7 10.Qe2 c5",
     "scid": "D58j",
     "analysis_json": {
-      "description": "The Tartakower Variation is a premier, highly respected line in the Queen's Gambit Declined. Black's setup with ...b6 and ...Bb7 aims to solve the classic problem of the light-squared bishop, leading to a flexible and strategically profound game. The immediate central challenge with 10...c5 creates a rich and complex middlegame where understanding pawn structures—such as the isolated queen's pawn, hanging pawns, or the minority attack—is paramount. This opening is perfect for the sophisticated, strategic player who enjoys accumulating small advantages and outmaneuvering their opponent in a long-term battle.",
+      "description": "The Tartakower is one of the most trusted answers to the Queen's Gambit. With ...b6 and ...Bb7 Black finds a good diagonal for the bishop that is so often a problem, and 10...c5 completes the set-up. The c- and d-pawns now all face each other, and the big question is who exchanges and when. Depending on the trades, White may be left with an isolated pawn on d4, or Black with a pair of pawns side by side on c5 and d5. The chances are about level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -96644,8 +96644,8 @@
         "Pawn Structure Transformation"
       ],
       "common_plans": [
-        "White: Resolve the central tension favorably (e.g., with cxd5), often aiming for a minority attack on the queenside with b4-b5 to create a weakness on c6. Alternatively, maintain central control and prepare a kingside expansion.",
-        "Black: Use the active bishop on b7 to pressure White's center and kingside. Create counterplay against White's center, often by accepting an Isolated Queen's Pawn for active piece play. Carefully navigate the pawn structure transitions to neutralize White's plans and create winning chances."
+        "White: Exchange on d5 and c5 to leave Black with hanging pawns on c5 and d5, then put rooks on c1 and d1 to attack them.",
+        "Black: Trade with ...cxd4 and ...dxc4 to give White an isolated d-pawn, or keep the tension and offer exchanges with ...Ne4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:01:26.759Z"
@@ -129593,7 +129593,7 @@
     "name": "Gruenfeld: Russian, Simagin, 8.Be2",
     "scid": "D97l",
     "analysis_json": {
-      "description": "The Russian System with 8.Be2 is a classical and highly respected approach against the Gruenfeld Defense. White establishes a formidable pawn center and aims for a space advantage, while Black seeks to undermine this center with active piece play, typified by the powerful fianchettoed bishop. This variation leads to theoretically rich and dynamic middlegames, demanding precise calculation and a deep understanding of strategic imbalances from both players.",
+      "description": "Black's knight comes to c6, blocking the c-pawn, which is unusual in the Grünfeld. The aim is to hit White's centre with pieces and the e-pawn instead of ...c5. White has the big pawn centre and calmly develops the bishop to e2, which also softens a pin on the f3-knight. Black needs to act before White castles and settles down. If the centre holds, White is better. If it cracks, Black's bishop on g7 comes to life.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -129637,10 +129637,10 @@
         "Role of the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Consolidate the center, complete development with O-O, and use the space advantage to launch a kingside attack or squeeze Black positionally.",
-        "Black: Attack the d4-pawn with moves like ...Bg4, ...e5, or ...Nd7-b6, aiming to dissolve White's center and activate the g7 bishop.",
+        "White: Castle, support d4 with Be3, and push d5 when it gains time on the c6-knight.",
+        "Black: Attack the d4-pawn with moves like ...Bg4, ...e5, or ...Nd7-b6, aiming to dissolve White's centre and activate the g7 bishop.",
         "White: Often plays h3 to prevent the ...Bg4 pin, or prepares queenside expansion with Rb1 and b4.",
-        "Black: Develop counterplay against White's queen on c4 and create pressure on the queenside, often involving knight maneuvers and pawn advances."
+        "Black: If White's d-pawn attacks the c6-knight, play ...Na5, which attacks the queen on c4, then chip away at the centre with ...c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:55:36.682Z"

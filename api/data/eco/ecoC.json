@@ -31203,7 +31203,7 @@
     "name": "French: Winawer, 6...Ne7 7.Nf3 Qc7 8.a4",
     "scid": "C19e",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a deep and strategic battleground where long-term plans take precedence over immediate tactics. White's space advantage and bishop pair are pitted against Black's solid structure and the long-term target of White's doubled c-pawns. The game revolves around subtle maneuvering and a profound understanding of pawn structures, making it ideal for patient, strategic players who enjoy complex, closed positions.",
+      "description": "Black has given up the dark-squared bishop to double White's c-pawns, and the whole game turns on that bargain. White has the two bishops, more space and chances on the kingside, where Black misses that bishop in defence. With 8.a4 White clears a3 for a bishop and keeps Black's pieces off a4. Black's position is closed and solid, with long-term targets on a4 and c3. The play is slow at first, but it can turn into a direct attack quickly.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -31244,8 +31244,8 @@
         "Struggle for the Center"
       ],
       "common_plans": [
-        "White: Use the bishop pair to create a kingside attack, often initiated with h4-h5. Develop the light-squared bishop to a3 to pressure Black's structure. Prevent Black's ...f6 pawn break.",
-        "Black: Attack White's weak pawns on c4 and c3. Prepare the ...c4 pawn break to open lines on the queenside. Maneuver the knight from e7 to f5 to challenge White's central control. Create a dark-squared blockade."
+        "White: Gain space with h4-h5, put the light-squared bishop on d3, and play Ba3 to lean on c5 once the c3-pawn is safe.",
+        "Black: Play ...b6 to support c5 and prepare ...Ba6, which trades off Black's worst piece, or go after the a4-pawn with ...Bd7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:38:04.101Z"
@@ -164767,7 +164767,7 @@
     "eco": "C21",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Danish Gambit Accepted leads to one of the sharpest and most tactical battles in the open games. White sacrifices two pawns for a tremendous lead in development and a powerful bishop pair, aiming for a swift and decisive attack. This specific line, featuring Black's critical counter-thrusts `...d5` and `...Bb4+`, creates a double-edged struggle where Black seeks to neutralize the initiative and consolidate the material advantage. This opening is perfect for audacious, tactical players who thrive in complex, high-stakes positions and are comfortable calculating sharp variations.",
+      "description": "Black has met the Danish Gambit in the best-known way, giving back material with ...d5 to catch up in development. White has captured the knight on f6, but Black's bishop gives check on b4, and meanwhile the pawn on d5 attacks the bishop on c4. Once White has dealt with the check, Black wins the piece back. The attack White was hoping for usually fizzles out, and Black comes away with at least an equal game and often an extra pawn.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -164809,10 +164809,10 @@
         "Counter-attack"
       ],
       "common_plans": [
-        "White aims to prevent Black from castling and consolidating by developing rapidly with moves like Nc3 and Qe2, focusing all forces on the vulnerable Black king.",
-        "White seeks to maintain the initiative at all costs, using the powerful bishop pair to create constant threats and exploit Black's lack of development.",
-        "Black's primary plan is to survive the initial onslaught, using the check on b4 to disrupt White's coordination and gain time for development.",
-        "Black tries to trade pieces to defuse White's attack, aiming to reach a simplified middlegame or endgame where the extra two pawns will be decisive."
+        "White: Answer the check with Bc3, and if Black trades bishops there, recapture with the knight to bring it into play.",
+        "White: When Black takes the c4-bishop, play fxg7 to drag the rook to g8 and spoil Black's kingside before Black can castle there.",
+        "Black: After 8.Nc3, win the piece back with ...Qxf6, because the queen and the b4-bishop then both attack the c3-knight.",
+        "Black: After 8.Bc3, trade on c3 first and then take the c4-bishop with ...dxc4. Taking on f6 at once lets White win the b4-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:02:03.274Z"

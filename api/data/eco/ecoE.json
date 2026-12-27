@@ -46847,7 +46847,7 @@
     "name": "Nimzo-Indian: Taimanov, 5.Bd3",
     "scid": "E40",
     "analysis_json": {
-      "description": "The Taimanov variation with 5.Bd3 is a solid and strategic approach against the Nimzo-Indian. White opts for a flexible developing move, preparing to control the center and complete development harmoniously. Black's 4...Nc6 setup is equally flexible, preparing to challenge White's central ambitions with ...d5 or ...e5. This opening leads to a complex, strategic middlegame where understanding piece coordination and central pawn structures is paramount, making it ideal for thoughtful, positional players.",
+      "description": "In the Taimanov Variation Black brings the knight to c6, in front of the c-pawn. That shows a plan to fight for the centre with ...e5 or ...d5 rather than the more common ...c5. White's bishop on d3 and a knight coming to e2 make a sensible set-up, aimed at castling soon and later pushing e4. There is less theory here than in the main lines of the Nimzo-Indian. White has a little more space, and Black has a sound, active position.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -46888,9 +46888,9 @@
       ],
       "common_plans": [
         "White: Develop with Nge2, castle, and prepare a central pawn push with f3 and e4.",
-        "Black: Challenge the center with an early ...d5 or ...e5 pawn break.",
-        "White: Use the bishop on d3 to control key diagonals and support the center.",
-        "Black: Complete development and create counterplay against White's center or on the queenside."
+        "Black: Challenge the centre with an early ...d5 or ...e5 pawn break.",
+        "White: Play a3 to ask the b4-bishop what it wants; with a knight on e2, White can take back on c3 without doubling the pawns.",
+        "Black: Play ...e5. If White's knight goes to f3, trade on c3 and push ...e4 to attack the knight and the d3-bishop together; if it goes to e2, exchange with ...exd4 and follow up with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:32:06.284Z"
@@ -46964,7 +46964,7 @@
     "name": "Nimzo-Indian: Taimanov, 5.Ne2 d5",
     "scid": "E40",
     "analysis_json": {
-      "description": "The Nimzo-Indian Taimanov with 5...d5 represents a direct and ambitious central challenge by Black. Instead of quiet development, Black immediately contests the center, leading to a dynamic and strategically complex game where pawn structure and piece activity are paramount. This opening is well-suited for versatile players who are comfortable navigating sharp, double-edged positions and understand how to blend strategic planning with tactical execution.",
+      "description": "Black's knight on c6 blocks the c-pawn, a deliberate choice in the Taimanov Variation, and now Black claims the centre with ...d5. White put the king's knight on e2 instead of f3 so that it can recapture if Black takes on c3, keeping the pawns in good shape. White usually plays a3 to make the bishop decide, then trades on d5. The game is balanced and fairly quiet, with White hoping for some pressure on Black's d-pawn.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -47003,10 +47003,10 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White: Resolve the central tension with a3 and cxd5, complete development, and exert pressure on Black's potential pawn weaknesses (like an IQP).",
-        "Black: Maintain central influence, often capturing on c4 and supporting the pawn with ...b5 to gain queenside space and develop the light-squared bishop.",
-        "White: Use the Ne2-g3 maneuver to control key squares and prepare a kingside initiative.",
-        "Black: Decide the fate of the b4-bishop, either trading on c3 to inflict doubled pawns (if White plays a3 first) or preserving it to maintain the pin."
+        "White: Play a3, and if the bishop steps back, exchange on d5 and put the knight on f4, where it attacks the d5-pawn.",
+        "Black: After an exchange on d5, use the open diagonal of the c8-bishop to develop it, castle, and bring a rook to e8 to press along the e-file.",
+        "White: Move the e2-knight to f4 or g3 to let the f1-bishop out, then castle kingside.",
+        "Black: When White's a-pawn attacks the bishop, keep the bishop with ...Be7. Taking on c3 gives up a good bishop without damaging White's pawns, because the e2-knight can recapture."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:32:47.055Z"
@@ -99510,7 +99510,7 @@
     "name": "King's Indian: Mar del Plata, 8.Be3 Ng4",
     "scid": "E97c",
     "analysis_json": {
-      "description": "This variation of the Mar del Plata is a fiercely sharp and double-edged battle, epitomizing the spirit of the King's Indian Defense. Black immediately challenges White's setup, initiating a complex tactical struggle where both sides pursue attacks on opposite flanks. The resulting positions are dynamic and concrete, demanding precise calculation and a high tolerance for risk. This line is perfect for aggressive, tactical players who enjoy seizing the initiative and navigating the complexities of a full-scale race to checkmate.",
+      "description": "White's bishop has gone to e3, then g5, and back home to c1. It looks like wasted time, but there is a point: it has tempted Black's pawn to f6, where it shuts in the bishop on g7. Black's knight on g4 doesn't have a secure square either. It's Black's move, though, and the pawn can go on to f5. The centre hasn't been closed yet, so both sides have to weigh up exchanges there before the usual King's Indian attacks begin.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -99551,10 +99551,10 @@
         "Space Control"
       ],
       "common_plans": [
-        "For Black: Initiate a kingside pawn storm with ...f5-f4, ...g5, and ...h5, transferring pieces like the queen and knight to attack the white king.",
-        "For White: Counter on the queenside by advancing the c-pawn (c5) and b-pawn (b4) to create threats and open lines. The Bc1 often plays a key role, controlling the long diagonal and aiding in both attack and defense.",
-        "For Black: Keep the center closed to facilitate the kingside attack, often aiming to sacrifice material to break through to White's king.",
-        "For White: Seek to open the center with a timely d5 push to undermine Black's structure and expose the black king."
+        "Black: Push on with ...f5 to free the g7-bishop, often after ...Kh8 to avoid checks along the a2-g8 diagonal.",
+        "White: Gain space with d5, which sends the c6-knight to e7, then play h3 to drive off the g4-knight and prepare c5.",
+        "Black: Trade with ...exd4 and ...Nxd4; once White's queen recaptures on d4, ...f5 opens the g7-bishop's line to it.",
+        "White: If Black trades on d4 and plays ...f5, step out of the bishop's line with Qd5+, then open the e-file by taking on f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:46:58.823Z"
@@ -102379,7 +102379,7 @@
     "name": "King's Indian: Mar del Plata, 9.Ne1 Nd7 10.Nd3 f5 11.Bd2 Nf6",
     "scid": "E98q",
     "analysis_json": {
-      "description": "The Mar del Plata variation of the King's Indian Defense is one of the sharpest and most theoretically complex battlegrounds in chess. It leads to a double-edged struggle where White seeks to expand on the queenside with the c4-c5 pawn break, while Black launches a ferocious, all-out attack against the white king on the kingside. This opening is perfect for aggressive, tactical players who thrive in complex positions and are prepared to engage in a high-stakes race to execute their plan first.",
+      "description": "White has closed the centre with d5, and that decides what each side does next. White looks to the queenside, where the knight on d3 helps to prepare c5. Black looks to the kingside, where the pawn on f5 has already started the attack. Black's knight has just come back to f6 to put pressure on e4, so White nearly always replies f3. After that the two attacks run side by side, and neither player can afford a wasted move.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -102422,10 +102422,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Execute the c4-c5 pawn break to open the queenside, often supported by the Nd3 knight. Play f3 to blunt Black's kingside pawn storm and create a defensive fortress.",
-        "Black: Launch a pawn storm on the kingside with ...f4, ...g5, and ...h5. Maneuver pieces, especially knights, to the kingside to attack the white king. The 'bad' bishop on g7 becomes a key attacking piece.",
-        "White: Reposition the Ne1 to d3 to control key squares, support the c5-break, and aid in kingside defense. The move 11.Bd2 prepares to meet ...f4 with f3 and develops the bishop.",
-        "Black: Use the f-pawn as a battering ram. Often, Black is willing to sacrifice material (like an exchange on f4) to open lines towards the enemy king."
+        "White: Defend e4 with f3, then play c5 with the d3-knight's support, exchange on d6 and use the open c-file.",
+        "Black: Once White has defended e4, gain space with ...f4, then bring up the g- and h-pawns with ...g5 and ...h5 and a knight on g6, aiming for ...g4.",
+        "White: Once Black's pawn reaches f4, drop the d2-bishop back to e1, where it covers g3 and h4.",
+        "Black: Hold the queenside with few pieces, using ...Rf7 and ...Bf8 to cover c7 and d6, and later swing the rook to g7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:02:40.898Z"

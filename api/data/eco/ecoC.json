@@ -30908,7 +30908,7 @@
     "name": "French: Winawer, 6...Ne7 7.Nf3 Nbc6 8.a4 Qa5+ 9.Bd2",
     "scid": "C19p",
     "analysis_json": {
-      "description": "This line of the Winawer French is a deep and strategically complex battleground. White accepts a compromised pawn structure in exchange for a powerful space advantage and long-term attacking chances on the kingside, while Black aims to blockade the center, exploit White's structural weaknesses, and generate counterplay on the queenside. The game is less about immediate tactical fireworks and more about sophisticated maneuvering, making it ideal for patient, strategic players who enjoy wrestling with complex positional problems.",
+      "description": "This Winawer line gives a blocked, strategic game. White has the two bishops and more space, but the queenside pawns are broken and the pawn on a4 has no other pawn to protect it. Black's queen on a5 keeps an eye on both weak spots, and White's last move, Bd2, guards the c3-pawn. It also sets up a small trap, since a push of that pawn would uncover the bishop's attack on the queen. The centre stays blocked for a while, so there is time to manoeuvre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -30949,8 +30949,8 @@
         "Struggle for the Dark Squares"
       ],
       "common_plans": [
-        "White: Launch a kingside attack, often initiated by Qg4, and use the space advantage to restrict Black's pieces. White may also try to prove the doubled c-pawns are a strength by controlling the d4 square.",
-        "Black: Solidify the queenside and blockade the center, often with the move ...c4. Black will then exert pressure on White's weak pawns (c4, d4) and prepare for a well-timed ...f6 pawn break to challenge White's central control."
+        "White: Develop with Bb5 or Be2 and castle, then look for c3-c4, which opens the centre and uncovers the d2-bishop's attack on Black's queen.",
+        "Black: Close the queenside with ...c4, develop with ...Bd7, and then challenge White's e5-pawn with ...f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:36:34.871Z"
@@ -173032,7 +173032,7 @@
     "moves": "1. e4 e5 2. Nf3 d6 3. d4 Nf6 4. Ng5 h6 5. Nxf7",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Locock Variation is a highly aggressive and speculative gambit where White sacrifices a knight on f7 to permanently expose the Black king. This opening leads to an immediate, razor-sharp tactical battle where White aims to exploit the vulnerable king before Black can consolidate and use the extra piece. It is best suited for daring, creative players who thrive on chaos and initiative, and are willing to risk everything for a direct attack.",
+      "description": "The Locock Variation is a wild idea against the Philidor. White gives up a knight on f7, and because it forks Black's queen and rook, Black has to take it with the king. In return White gets a pawn, a lead in development and a king that can no longer castle. It isn't quite enough with careful defence, but the position is much harder to play for Black than for White, which makes it a dangerous surprise in fast games.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -173073,10 +173073,10 @@
         "Defensive Consolidation"
       ],
       "common_plans": [
-        "White: Launch a swift attack with moves like Qh5+, Bc4, and Nc3, aiming to checkmate the exposed Black king before Black can consolidate.",
-        "Black: After ...Kxf7, carefully maneuver the king to a safer square (e.g., via ...Ke8-d7) while developing pieces to defend.",
-        "Black: Aim to trade pieces, especially the queens, to neutralize White's initiative and convert the material advantage in the endgame.",
-        "White: Often castles queenside to bring the h1-rook into the attack and keep pressure on the center and kingside."
+        "White: After ...Kxf7, play dxe5 to drive the f6-knight away, then Bc4+ and quick castling to keep Black's king in the open.",
+        "Black: After ...Kxf7, carefully manoeuvre the king to a safer square (e.g., via ...Ke8-d7) while developing pieces to defend.",
+        "Black: Trade pieces, especially the queens, to blunt White's initiative and make the extra piece count in the endgame.",
+        "White: Castle kingside, tuck the bishop back to b3 if a knight attacks it, and only then use f2-f4 to gain time and prepare to open the f-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:47:21.448Z"

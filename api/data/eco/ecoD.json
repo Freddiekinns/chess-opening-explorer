@@ -60899,7 +60899,7 @@
     "name": "QGD Tarrasch: 9.Be3",
     "scid": "D34g",
     "analysis_json": {
-      "description": "The Tarrasch Defense is a dynamic response to the Queen's Gambit, where Black accepts an Isolated Queen's Pawn (IQP) for active piece play. The 9.Be3 variation is a classical and principled approach by White, directly challenging Black's central pawn and preparing to increase the pressure. This leads to a strategically rich and complex middlegame, where the battle revolves around Black's dynamic potential versus the long-term static weakness of the d5 pawn, making it ideal for players who enjoy deep strategic planning.",
+      "description": "In the Tarrasch Black takes an active, slightly loose centre in return for easy development. White's 9.Be3 adds pressure on the c5-pawn and asks Black to decide what to do with it. The bishop is a little exposed there, though. Black can push the pawn to c4 to gain space, trade it and accept an isolated pawn on d5, or go after the bishop with a knight. White is happy with a slow game in which the d5-pawn becomes a target.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -60942,8 +60942,8 @@
         "Attack vs. Defense"
       ],
       "common_plans": [
-        "White: Blockade the d5 pawn, control the d4 square, exchange pieces to exploit the weak pawn in the endgame, and exert pressure with moves like Rc1.",
-        "Black: Use active pieces and open lines to generate a kingside attack, avoid premature piece exchanges, and use the d5 pawn as a springboard for central breaks or piece outposts like Ne4."
+        "White: Take on c5 to leave Black with an isolated pawn on d5, then blockade it with a piece on d4 and bring a rook to c1.",
+        "Black: Gain space with ...c4 and answer Ne5 by developing with ...Be6 or ...Re8, or hit the bishop with ...Ng4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:56:46.439Z"
@@ -98837,7 +98837,7 @@
     "name": "QGD: Tartakower, Main Line, 11.Rc1",
     "scid": "D59k",
     "analysis_json": {
-      "description": "The Tartakower Defense is a highly respected and solid system within the Queen's Gambit Declined, leading to strategically complex positions. After the central exchanges, the game revolves around the resulting pawn structure, often 'hanging pawns' for Black on c5 and d5. This opening is perfect for patient, strategic players who enjoy maneuvering, long-term planning, and exploiting subtle positional nuances rather than engaging in immediate tactical brawls.",
+      "description": "The Tartakower is one of Black's most reliable ways to meet the Queen's Gambit. Two pairs of minor pieces have come off, so Black has plenty of room, and White's rook on c1 now looks down the half-open file at the pawn on c7. Black wants to play ...c5 to get rid of that problem. Then the pawns on c5 and d5 can stand side by side, controlling space but needing protection. Whether they are strong or weak is what the game is about.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -98878,10 +98878,10 @@
         "The Bishop Pair"
       ],
       "common_plans": [
-        "White: Apply pressure on the c-file with Rc1, blockade the d5 pawn, and try to provoke weaknesses in Black's pawn structure. A key plan is to control the d4 square and prepare to attack the d5 and c5 pawns if Black advances.",
-        "Black: Solidify the center with ...Be6, often followed by ...Rd8. A crucial decision is the timing of the ...c7-c5 pawn break to create dynamic hanging pawns, aiming to use them for a central or kingside attack.",
-        "White: Develop the remaining pieces harmoniously, often with Bd3, and prepare to challenge Black's control of the center. The long-term goal is to transition into a favorable endgame where Black's pawns become static weaknesses.",
-        "Black: Use the fianchettoed bishop on b7 to control key central and queenside squares. Seek counterplay by challenging White's control of the c-file or by creating threats against the white king."
+        "White: Bring the queen to a4 and a3 so that ...c5 can be met by pinning the c5-pawn against the queen on e7.",
+        "Black: Develop with ...Be6, then play ...c7-c5 and ...Rc8 to get active hanging pawns on c5 and d5.",
+        "White: Develop with Bd3 and O-O, take on c5 when Black must recapture with the b-pawn, and then attack the pawns on c5 and d5.",
+        "Black: Finish with ...Nd7 and ...a5, use the half-open b-file after a trade on c5, and look to push the d5-pawn to open the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:13:55.291Z"
@@ -107684,7 +107684,7 @@
     "name": "Neo-Gruenfeld, 5.cxd5 Nxd5 6.e4 Nb6 7.Ne2 O-O 8.O-O",
     "scid": "D72",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 7.Ne2 is a modern and highly strategic system where White establishes a powerful pawn center. Black, in true Gruenfeld spirit, aims to challenge this center from the flanks, primarily using the potent fianchettoed bishop on g7. The resulting positions are dynamic and double-edged, requiring a deep understanding of central control versus flank pressure, making it ideal for sophisticated players who enjoy complex, long-term strategic battles.",
+      "description": "White has built a proud pawn centre on d4 and e4, and Black has let it happen on purpose. That is the Grünfeld idea: the centre is something to attack. Black's bishop on g7 already looks at the d4-pawn, and more pressure will follow. White has put the knight on e2 so that ...Bg4 can be met by f3 and the f-pawn stays free. If the centre holds, White has a lasting space advantage. If it cracks, Black's pieces come to life.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -107723,10 +107723,10 @@
         "The Power of the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Solidify the center with moves like Be3, Rc1, and Qd2, preparing to use the space advantage to launch an attack or transition to a favorable endgame.",
-        "Black: Undermine White's center with the ...c5 pawn break, often prepared with moves like ...Nc6 and ...e6.",
-        "Black: Develop queenside counterplay with moves like ...a5 and ...b5, while the g7-bishop pressures the long diagonal.",
-        "White: Prepare a kingside expansion with f2-f4-f5 to challenge Black's control and attack the king."
+        "White: Support the centre with Be3 and Nbc3, and push d4-d5 when Black's knight comes to c6, gaining space and time.",
+        "Black: Strike with ...c5. If White pushes past with the d-pawn, the g7-bishop's diagonal opens and ...e6 challenges the d5-pawn.",
+        "Black: Press the d4-pawn with ...Nc6 and ...e5, or gain space on the queenside with ...a5-a4.",
+        "White: Once the centre is secure, expand on the kingside with f2-f4-f5 to open lines towards Black's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:00:56.374Z"

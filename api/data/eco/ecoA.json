@@ -48878,7 +48878,7 @@
       "icsbot": "Bellon Gambit, English "
     },
     "analysis_json": {
-      "description": "The Bellon Gambit is a sharp and provocative response within the King's English, where Black sacrifices a queenside pawn to deflect White's pieces and seize the initiative. This creates highly tactical and unbalanced positions, often leading to a chaotic, double-edged battle. It is an excellent choice for aggressive, creative players who thrive on complexity, are comfortable with material imbalances, and enjoy fighting for the initiative from the very first moves.",
+      "description": "White's knight has jumped to g5 to attack the pawn on e4, and Black replies with a surprise: a pawn thrust to b5. The idea is to lure White's pawn or knight away from the centre. Black then plays ...d5 with a strong pawn centre and easy development, and the knight on g5 may be left looking silly. White can take the pawn on b5, take the one on e4 or simply challenge the centre with d3. The last is the most reliable. It's a fun line, and sounder than it looks.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -48922,9 +48922,9 @@
         "Fighting for Tempo"
       ],
       "common_plans": [
-        "For Black: After White captures on b5, play ...a6 to undermine White's queenside, develop pieces quickly (e.g., ...Bb7), and use open lines to generate an attack against White's center.",
-        "For White: Accept the gambit (cxb5 or Nxb5), consolidate the material advantage, neutralize Black's initiative, and aim to convert the extra pawn in the endgame.",
-        "For White: Decline the gambit with a move like 5.d4, aiming to maintain central control and steer the game into more positional channels while challenging Black's e4-pawn."
+        "Black: After cxb5, build a strong centre with ...d5, then drive the g5-knight away with ...h6.",
+        "White: Take the e4-pawn with Ngxe4. Black wins a pawn back on c4, and White then challenges the centre with e3 and b3.",
+        "White: Decline with d3, which challenges the e4-pawn at once and opens the c1-bishop's diagonal, so that the bishop protects the knight on g5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:54:41.580Z"
@@ -110241,7 +110241,7 @@
     "name": "Old Indian: 5.g3 g6",
     "scid": "A54",
     "analysis_json": {
-      "description": "The Old Indian with 5.g3 g6 is a highly strategic and resilient defense. Black immediately challenges the center with ...e5, and both sides opt for a fianchetto setup, leading to a complex maneuvering game. This opening is ideal for patient, positional players who enjoy a slow-burning battle for control, focusing on pawn structure, piece placement, and long-term plans rather than immediate tactical complications.",
+      "description": "Black began with an Old Indian and now adds ...g6, so the game turns into a King's Indian where both sides have a bishop on the long diagonal. It's a sturdy way to play. Black has a pawn on e5 and will finish developing before deciding what to do with it. White has a little more space and can build the centre with e4. Direct attacks are rare here. The game usually turns on whether Black trades on d4 or White closes the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -110283,8 +110283,8 @@
         "Queenside vs. Kingside play"
       ],
       "common_plans": [
-        "White: Complete the kingside fianchetto (Bg2, O-O), control the center, and often prepare the d4-d5 pawn break to gain space. White may also seek a queenside space advantage with moves like Rb1 and b4.",
-        "Black: Complete the fianchetto (Bg7, O-O), support the center with ...c6, and seek counterplay against White's d4-pawn. Black's plans are flexible, often involving piece maneuvering to prepare for action on either flank."
+        "White: Play Bg2, O-O and e4 to build the centre, then gain space with d5 or advance on the queenside with Rb1 and b4.",
+        "Black: Play ...Bg7, ...O-O and ...Re8, then trade with ...exd4 so that the rook and the f6-knight press on the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:08:42.804Z"

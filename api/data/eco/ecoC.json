@@ -24083,7 +24083,7 @@
       "ct": "French Defense, Winawer Variation"
     },
     "analysis_json": {
-      "description": "The Fingerslip Variation is a razor-sharp and highly tactical line within the Winawer French where White immediately challenges Black's setup by grabbing the g7-pawn. This leads to a wildly unbalanced game where White has an extra pawn, but their queen is exposed and Black gains tremendous counter-attacking chances along the open g-file. This opening is perfect for audacious, tactical players who are comfortable navigating complex, double-edged positions and fighting for the initiative from the first few moves.",
+      "description": "The Fingerslip got its name because the bishop move to d2 looked like a slip of the hand. White gives up the pawn on e4, and the queen goes to g4 and takes the one on g7, so material is level again. White's queen has wandered far and Black's rook has a half-open g-file. The pawn on d4 can also be taken by Black's queen. White gets quick development and usually castles queenside. The game is sharp, but the chances are about even.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -24124,10 +24124,10 @@
         "Development vs. Material"
       ],
       "common_plans": [
-        "White aims to consolidate the queen's position, complete development (often with Nf3, Be2, and castling), and neutralize Black's g-file pressure to later capitalize on the extra pawn.",
-        "Black seeks to exploit the open g-file for a direct attack on the white king, using pieces like the rook on g8 and bishop on f8 (to g7).",
-        "Black often plays ...c5 to challenge White's central control and open more lines for attack.",
-        "White must carefully manage their king's safety, as castling kingside can be extremely dangerous due to the open g-file."
+        "White: Castle queenside at the first chance. The rook lands on the d-file opposite Black's queen, and the king stays well away from Black's rook on the half-open g-file.",
+        "Black: Take the pawn with ...Qxd4, or develop first with ...Nc6, which attacks it as well.",
+        "Black: Bother White's queen with ...Rg6, gaining time to finish developing.",
+        "White: Develop with Nge2, which covers d4 and heads for the kingside, and win back the e4-pawn when possible."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:03:35.642Z"
@@ -50021,7 +50021,7 @@
     "name": "KGD: Falkbeer, Marshall/Nimzowitsch, 4.Qe2",
     "scid": "C31",
     "analysis_json": {
-      "description": "A sharp and highly tactical variation where White's 4.Qe2 immediately challenges Black's gambit play by pinning the e5 pawn. This line steers the game into complex, unbalanced territory where Black's lead in development and initiative clashes with White's extra material. It is an opening for players who thrive on concrete calculation and are comfortable navigating tactical minefields from the very beginning.",
+      "description": "Black has answered the King's Gambit with the Falkbeer idea of ignoring the pawn on f4 and striking in the centre. White's queen move to e2 looks along the e-file at the pawn on e5 and threatens to win it. The cost is that the queen blocks White's own bishop on f1, so developing the kingside takes longer. Black can take back on d5 and give up the e-pawn for quick development. The game is lively and about level.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -50065,10 +50065,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Consolidate the extra pawn, complete development with Nf3 and d4, neutralize Black's initiative, and exploit long-term structural advantages.",
-        "Black: Develop rapidly with ...Nc6, ...Nf6, and ...Bc5, aiming to prevent White from castling safely and launching a quick attack.",
-        "White: Challenge Black's central control and try to open the f-file for the rook.",
-        "Black: Use piece activity to create immediate threats against f2 and White's uncastled king, often sacrificing more material to maintain the attack."
+        "White: Take on e5 and defend the extra pawn there with Nf3, then play Nc3 to attack d5. Hold back d4 while a bishop on g4 pins the knight, because Black can win that pawn.",
+        "Black: Recapture with ...cxd5, and if White takes on e5, develop fast with ...Nc6, which attacks that pawn.",
+        "White: Move the queen again when necessary, for example to f2, to let the f1-bishop out and castle.",
+        "Black: When White's knight comes to f3, pin it with ...Bg4, and develop the other bishop to c5 while White's king is still in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:09:45.444Z"

@@ -26539,7 +26539,7 @@
       "ct": "Pterodactyl Defense, Eastern"
     },
     "analysis_json": {
-      "description": "The Pterodactyl Defense is a sharp, hypermodern system where Black immediately challenges White's central control. By developing the queen to a5 early, Black creates immediate tactical problems, pinning the c3 knight and preparing to undermine White's pawn structure. This opening leads to highly unbalanced and dynamic positions, ideal for creative and aggressive players who thrive on tactical complexity and fighting for the initiative from the very first moves.",
+      "description": "This version of the Pterodactyl brings Black's queen to a5 as early as move four, where it pins the knight on c3 to the king. White has already gained space by pushing the d-pawn past Black's c-pawn. The pin is easy to break, and the queen has little else to do on a5, so White gets a comfortable advantage. What Black gets is an unusual position, a strong bishop on g7 and a clear plan of breaking up the centre with ...e6 or ...b5.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -26580,10 +26580,10 @@
         "Exploiting structural imbalances"
       ],
       "common_plans": [
-        "Black aims to increase pressure on the d5 pawn, often preparing the ...b5 pawn break to undermine White's queenside.",
-        "Black will use the active queen and fianchettoed bishop to create threats and disrupt White's coordination.",
-        "White seeks to consolidate the center, often with Bd2 to break the pin, and use their space advantage to develop an attack.",
-        "White will try to prove that Black's queen is misplaced and trap it or force it to a less active square."
+        "Black: Play ...d6 and ...Nf6 to press on the e4-pawn, then undermine White's centre with ...e6.",
+        "Black: Or prepare ...b5 with ...a6, gaining space and planning ...b4 to push the c3-knight away. If a white bishop stands on d2, move the queen to c7 first, because a knight capture on b5 would uncover an attack on it.",
+        "White: Break the pin with Bd2, develop with Nf3 and Be2, and castle, ready to advance in the centre.",
+        "White: Play a4 to hold up ...b5, then use the knight or the d2-bishop to make Black's queen lose time retreating."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:56:16.339Z"
@@ -149622,7 +149622,7 @@
     "name": "Sicilian: Najdorf, Poisoned Pawn, 10.f5 Nc6",
     "scid": "B97q",
     "analysis_json": {
-      "description": "The Poisoned Pawn variation of the Najdorf is one of the most legendary and complex battlegrounds in chess, representing a high-stakes gamble. Black captures the b2-pawn, accepting a perilous position and a major deficit in development in exchange for material. This opening is the epitome of a sharp, double-edged tactical fight, suited for fearless, calculating players who are deeply prepared and thrive in chaotic positions where the initiative is everything.",
+      "description": "The Poisoned Pawn is the sharpest line of the Najdorf. Black's queen has taken the pawn on b2 and wandered to a3, and White has a big lead in development to show for it. With f5 White tries to break open the squares around Black's king, and Black answers by challenging the strong knight on d4. The theory here is long and very exact, and with best play it often ends in a draw. Over the board, without that preparation, either side can be lost in a move or two.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -149666,10 +149666,10 @@
         "Queen Hunt"
       ],
       "common_plans": [
-        "White: Use the open b-file and superior development to launch a decisive attack on the black king, often involving sacrifices on e6 or f6 to break through.",
-        "Black: Survive the initial storm by creating counter-threats, often with the ...Nc6-d4-e2 maneuver. The goal is to neutralize White's initiative, consolidate, and convert the extra pawn in an endgame.",
-        "White: Prevent Black from consolidating by keeping the position as complex and open as possible, targeting the wandering black queen.",
-        "Black: Challenge White's central control, often preparing a ...d5 pawn break or sacrificing a knight on c3 to disrupt White's coordination."
+        "White: Open lines with fxe6, trade knights on c6, and then push e5 to tear open the centre in front of Black's king.",
+        "Black: Answer fxe6 with ...fxe6, and after a trade on c6 recapture with the b-pawn, which gives Black more pawns in the centre to cover d5.",
+        "White: Once the pawn has gone to e5, put the c3-knight on e4. There it aims at d6 and joins the g5-bishop in attacking f6, while Black's queen is far away on a3.",
+        "Black: Develop with ...Be7 and castle when it's safe, or trade queens, because the extra pawn counts once the attack is over."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:50:39.275Z"
@@ -162984,7 +162984,7 @@
       "icsbot": "Larsen Defense, Smith-Morra Accepted, Sicilian "
     },
     "analysis_json": {
-      "description": "The Smith-Morra Gambit is a sharp, aggressive opening where White sacrifices a pawn for rapid development and attacking chances. This specific line sees Black adopt a very solid and challenging defense with 8...Bd6, aiming to neutralize White's initiative and trade off key attacking pieces. The resulting positions are dynamic and double-edged, suiting players who enjoy a tactical fight where White's compensation is pitted against Black's extra pawn and solid structure.",
+      "description": "In the Smith-Morra Gambit White gives a pawn for quick development and open lines. Here Black picks an unusual set-up, with the bishop in front of the d-pawn on d6. It looks awkward, but together with the queen on c7 it aims at h2 and controls e5. The drawback is that the d-pawn is stuck, so the bishop on c8 takes time to come out. White has good activity for the pawn, and the chances are about even.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -163027,10 +163027,10 @@
         "Consolidation and Counterattack"
       ],
       "common_plans": [
-        "White aims to use the open d-file with Rd1, attack the kingside with moves like Bg5 and Qg4, and create a decisive attack before Black consolidates.",
-        "Black seeks to neutralize White's initiative by trading the dangerous Bc4, completing development with ...Nge7 and ...O-O, and preparing the ...d5 pawn break.",
-        "White leverages the development lead to create threats against the f7 pawn and the Black king, often involving piece sacrifices on e6 or f7.",
-        "Black's long-term plan is to survive the middlegame onslaught and convert the material advantage in the endgame, often via a queenside pawn majority."
+        "White: Put a rook on d1 to press on the d6-bishop and the d7-pawn behind it, then bring the c1-bishop to e3 or g5.",
+        "Black: Develop with ...Nge7 and castle, then free the c8-bishop with ...b5 and ...Bb7.",
+        "White: Bring the other rook to c1, opposite Black's queen on c7, so that moves by the c3-knight carry a threat. Don't rush the jump to d5: played at once, it just loses a piece.",
+        "Black: After ...Nge7, look to use the e5-square with ...Ne5, which attacks the c4-bishop and offers to trade White's active pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:02:10.909Z"

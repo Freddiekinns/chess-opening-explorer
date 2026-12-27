@@ -25195,7 +25195,7 @@
     "name": "Slav: Slav-Reti with b3",
     "scid": "D11n",
     "analysis_json": {
-      "description": "This variation of the Slav Defense features a Reti-style setup by White, characterized by the double fianchetto of the bishops. The game takes on a highly strategic and nuanced character, focusing on long-term pressure and control of key diagonals rather than immediate tactical clashes. This opening is perfect for patient, positional players who excel at maneuvering, understanding subtle pawn structures, and gradually building an advantage.",
+      "description": "White has put both bishops on the long diagonals and watches the centre from a distance, in the style of the Réti Opening. Black has the kind of position Slav players want: solid pawns on c6, d5 and e6, and a light-squared bishop that came out before the pawns closed behind it. That bishop attacks the knight on f3 and can take it at any time, but otherwise there is little tension beyond the c- and d-pawns. The game is balanced, and it comes down to who gets the better version of a central pawn push.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -25236,9 +25236,9 @@
         "Pawn Breaks (e4 vs c5/e5)"
       ],
       "common_plans": [
-        "White aims to complete the double fianchetto, control the center from the flanks, and eventually prepare the e2-e4 pawn break to challenge Black's central stronghold.",
-        "White often places the queen on c2 to support the center, connect the rooks, and add pressure along the c-file.",
-        "Black seeks to maintain a solid central presence, often challenging White's setup with ...Bxf3 to disrupt the kingside pawn structure and fight for control of e4.",
+        "White: Develop the b1-knight to d2, bring a rook to e1 and prepare e4 to open the long diagonals.",
+        "White often places the queen on c2 to support the centre, connect the rooks, and add pressure along the c-file.",
+        "Black: Castle, then decide on the g4-bishop: trade it on f3 to ease control of e5, or keep it by dropping back to f5 or h5.",
         "Black's primary pawn breaks are ...c5 or ...e5, aiming to open lines for their pieces and create counterplay against White's extended setup."
       ],
       "version": "1.0",
@@ -97836,7 +97836,7 @@
     "name": "QGD: Tartakower, 8.Rc1 Bb7 9.Bxf6",
     "scid": "D58r",
     "analysis_json": {
-      "description": "This variation of the Tartakower Defense sees White immediately trading the light-squared bishop for the knight on f6. This cedes the bishop pair to Black but clarifies the central structure, aiming to exploit potential light-square weaknesses and pressure on the c-file. The resulting positions are highly strategic, revolving around Black's use of the two bishops versus White's superior pawn structure and central control, making it a sophisticated choice for players who enjoy subtle positional battles.",
+      "description": "White gives up a bishop for the knight on f6 to remove a defender of the d5-pawn. Next comes an exchange on d5, after which Black's own pawn there blocks the bishop on b7. That is White's whole idea: Black has the two bishops, but it takes time to open the position for them. Black's structure is solid, and the bishop that recaptures on f6 stands well. It's a quiet, respected way to play against the Tartakower, with chances about even.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97878,10 +97878,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Play cxd5 to create a central pawn majority and open the c-file for the rook. Maneuver the knight to e5 and target potential light-square weaknesses.",
-        "Black: Utilize the bishop pair to control key diagonals and create threats. Prepare the ...c5 pawn break to challenge White's center and activate the light-squared bishop.",
-        "White: Exert pressure on the d5 pawn and use the semi-open c-file to penetrate Black's position.",
-        "Black: Maintain a solid structure, neutralize White's pressure, and aim to transition into an endgame where the two bishops become a decisive advantage."
+        "White: Exchange with cxd5 so that Black's pawn on d5 shuts in the b7-bishop, then gain space on the queenside with b4.",
+        "Black: Recapture with ...Bxf6, then prepare ...c5 to open the position for the two bishops.",
+        "White: Develop with Bd3 and O-O, and use the c1-rook to press on the c7-pawn once the c-file is half-open.",
+        "Black: After the exchange on d5, support that pawn with ...c6 and keep both bishops for a time when the position opens up."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:08:21.031Z"
@@ -134776,7 +134776,7 @@
     "moves": "1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 Bf5 5. d5",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Sperling Attack is a sharp and aggressive sideline within the Blackmar-Diemer Gambit. By thrusting the d-pawn to d5, White immediately challenges Black's central setup, aiming to cramp the opponent and generate a fierce initiative at the cost of a pawn. This opening leads to highly tactical and unbalanced positions, ideal for daring players who thrive on complications and enjoy launching early attacks.",
+      "description": "The Sperling Attack comes from the Blackmar-Diemer Gambit, where White gives up the e-pawn for quick development. Black has replied by bringing the bishop to f5 to hold on to the pawn, and White pushes the d-pawn to d5 to take squares from Black's pieces. It's an awkward position for an unprepared opponent, but the advanced pawn is hard to support. If Black attacks it straight away, White is a pawn down without enough to show for it.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -134817,8 +134817,8 @@
         "Attack vs Consolidation"
       ],
       "common_plans": [
-        "White aims to gain space, disrupt Black's development, and launch an attack, often by developing quickly with Bg5 and Qe2, sometimes castling queenside.",
-        "Black seeks to challenge White's advanced d-pawn with ...c6, complete development safely, and consolidate the extra material to convert the advantage in the middlegame or endgame."
+        "White: Chase the f5-bishop with g4 and develop quickly with Bg5, hoping to castle queenside before Black is organised.",
+        "Black: Attack the d5-pawn at once with ...c6 or ...e6, open the centre while ahead in material, and trade pieces when possible."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:22:15.918Z"

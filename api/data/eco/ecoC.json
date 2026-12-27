@@ -65369,7 +65369,7 @@
       "icsbot": "Poisoned Pawn Variation, Latvian "
     },
     "analysis_json": {
-      "description": "The Poisoned Pawn Variation is one of the sharpest and most dangerous lines in all of chess, embodying the Latvian Gambit's chaotic spirit. Black throws caution to the wind, sending the queen on a pawn-grabbing raid deep into White's position at the cost of development and king safety. This opening is for fearless, tactical players who revel in high-risk, double-edged positions and are willing to live on the edge of a knife from the very first moves.",
+      "description": "This is the Latvian Gambit at its wildest. Black's queen has taken the pawn on g2 and attacks the rook in the corner, while White's knight and bishop already point at f7. White doesn't have time to save everything, so the best answer is to attack. A queen check on h5 starts a sequence that drags Black's king to d8, and White gives up the rook to keep going. White is better with exact play, but a single slow move can turn the game around.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -65412,8 +65412,8 @@
         "Punishing Greed"
       ],
       "common_plans": [
-        "White aims for rapid development with moves like Rf1 and Qh5 to trap the black queen and launch a decisive attack on the exposed king.",
-        "Black seeks to survive the initial onslaught, create maximum chaos with the active queen, and consolidate the material advantage if possible."
+        "White: Attack at once with 6.Qh5+ g6 7.Bf7+ Kd8 8.Bxg6, giving up the h1-rook to keep Black's king in trouble.",
+        "Black: Take the rook with ...Qxh1+ when it's on offer, use the queen to take the bishop on c1 as well, and try to walk the king out of the checks that follow."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:56:52.600Z"
@@ -123219,7 +123219,7 @@
     "moves": "1. e4 e5 2. Nf3 Nc6 3. Bb5 g6 4. c3 a6 5. Ba4 d6 6. d4 Bd7",
     "name": "Ruy Lopez: Morphy Defense, Modern Steinitz Defense, Fianchetto Variation",
     "analysis_json": {
-      "description": "The Modern Steinitz Fianchetto Variation is a solid and strategic defense to the Ruy Lopez, sidestepping the heavily-trodden main lines. Black combines the fianchetto of the kingside bishop with a robust central setup, aiming for a resilient but potentially passive position. This opening leads to a complex, maneuvering game where understanding pawn structures and long-term plans is more important than immediate tactical fireworks, making it ideal for patient, strategic players.",
+      "description": "This is a sturdy way to meet the Ruy Lopez. Black protects the pawn on e5 with the d-pawn, puts a bishop on d7 to support the knight on c6, and will develop the other one to g7. Nothing is under serious pressure, but Black has a little less room and few early targets. White has a strong centre and can choose between keeping it open and closing it with d5. It suits players who would rather reach a normal middlegame than learn the long main lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -123262,10 +123262,10 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Seize central space with d4-d5, develop pieces to support the center, and potentially exploit light-square weaknesses around Black's king.",
-        "Black: Complete the fianchetto with ...Bg7, challenge White's center (e.g., with ...exd4 or ...b5), and use the long-diagonal pressure of the bishop to create counterplay.",
-        "White: Maneuver the knight from f3 (e.g., Nf3-d2-f1-g3) to prepare a kingside attack or bolster the center.",
-        "Black: Seek to trade White's powerful light-squared bishop, often via ...Na5 or by maneuvering the ...Bd7 bishop."
+        "White: Castle and support the centre with Re1, or gain space with d5, which makes the c6-knight move.",
+        "Black: Complete the fianchetto with ...Bg7, challenge White's centre (e.g., with ...exd4 or ...b5), and use the long-diagonal pressure of the bishop to create counterplay.",
+        "White: After castling, bring the b1-knight round with Nb1-d2-f1-g3 to support the centre and the kingside.",
+        "Black: Once White's d-pawn has closed the centre, play ...Nce7, which uncovers the d7-bishop's attack on a4 and offers a trade of light-squared bishops."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:40:32.574Z"

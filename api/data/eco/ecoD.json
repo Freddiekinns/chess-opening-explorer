@@ -48739,7 +48739,7 @@
     "name": "QGA: Classical, 7.Qe2 b5 8.Bd3",
     "scid": "D28e",
     "analysis_json": {
-      "description": "The Classical QGA with 8.Bd3 is a highly strategic and nuanced system where White often voluntarily heads for an Isolated Queen's Pawn (IQP) position after the typical ...cxd4. This opening leads to a rich middlegame where White leverages the IQP for a space advantage and attacking chances, while Black aims to blockade the pawn and exploit its inherent weakness. It's an excellent choice for positional players who enjoy maneuvering and understanding the dynamic potential of different pawn structures.",
+      "description": "White's bishop steps back to d3 instead of the more common b3, and keeps pointing at Black's kingside. Black has gained space on the queenside and only needs a few moves to finish developing. The main question is what happens in the centre. If Black trades on d4 and White takes back with the e-pawn, White gets an isolated pawn, but also open lines and active pieces. The game is about level and there is plenty to play for.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -48782,10 +48782,10 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White: Use the central control from the d4-pawn to build a kingside attack, often preparing the d4-d5 pawn push to open lines.",
-        "Black: Blockade the isolated d4-pawn (often with ...Nd5), exchange pieces to simplify into a favorable endgame, and use the queenside pawn majority.",
-        "White: Develop pieces to their most active squares (e.g., Rd1, Bg5) to maximize pressure and support the center.",
-        "Black: Challenge White's central control and create counterplay on the queenside with moves like ...c4 or by targeting the d4-pawn."
+        "White: Challenge Black's queenside at once with a4, since ...b4 leaves the c4-square to White's pieces.",
+        "Black: Play ...cxd4, and if White recaptures with the e-pawn, block the isolated d-pawn with a knight on d5 and trade pieces.",
+        "White: With an isolated pawn on d4, develop with Nc3, Bg5 and Rd1, and push the pawn to d5 when it opens lines.",
+        "Black: Develop with ...Bb7 and ...Be7, or play ...Nc6-b4 to attack the d3-bishop and often trade it off."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:53:33.083Z"
@@ -86260,7 +86260,7 @@
     "name": "Semi-Slav: Meran, Capablanca, 8...Bb7 9.O-O a6",
     "scid": "D47g",
     "analysis_json": {
-      "description": "The Capablanca Variation of the Meran is a sophisticated and highly strategic system where Black calmly prepares the vital ...c5 pawn break. Unlike sharper Meran lines, White's 8.Be2 retreat leads to a deeper positional struggle, with Black aiming for queenside expansion and central counter-pressure via the long diagonal. This opening is perfect for strategic players who enjoy complex, dynamic middlegames and appreciate the subtle interplay between pawn structure and piece activity.",
+      "description": "White has put the bishop back on e2 rather than the more active d3, a modest choice that keeps it safely out of the way. Black has developed the problem bishop to b7, but the pawn on c6 still blocks its view, so everything points to the freeing push ...c5. Black's last move, ...a6, protects b5 to make that possible. White usually grabs the centre with e4 first, and then the game opens up quickly with chances for both sides.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -86300,10 +86300,10 @@
         "The battle on the long a8-h1 diagonal"
       ],
       "common_plans": [
-        "Black's primary plan is to achieve the ...c5 pawn break, challenging White's center and activating the light-squared bishop on b7.",
-        "White aims to consolidate in the center, often preparing the e3-e4 push to gain space and restrict Black's pieces.",
-        "Black will often continue with queenside expansion using the a-pawn (...a6-a5) to support the b-pawn and create threats.",
-        "White may seek to neutralize Black's queenside pressure and, if the opportunity arises, launch an attack on the kingside."
+        "Black's primary plan is to achieve the ...c5 pawn break, challenging White's centre and activating the light-squared bishop on b7.",
+        "White: Push e4 at once and meet ...c5 with d5, opening the centre before Black has castled.",
+        "Black: If White answers ...c5 by pushing the d-pawn past, take on d5 and meet the e-pawn's advance with ...Ne4. If White then plays a4, reply ...c4 to gain space on the queenside.",
+        "White: Test Black's queenside pawns with a4, which asks the b5-pawn to advance or be exchanged."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:07:51.362Z"
@@ -87822,7 +87822,7 @@
     "name": "Semi-Slav: Meran, 8...a6 9.e4 Bb7",
     "scid": "D48i",
     "analysis_json": {
-      "description": "This variation of the Meran Semi-Slav is a sharp, double-edged battleground where White's central expansion with 9.e4 clashes directly with Black's queenside ambitions. The resulting positions are incredibly dynamic and tactical, demanding precise calculation and deep theoretical knowledge from both sides. It is perfectly suited for aggressive players who thrive in complex situations and enjoy fighting for the initiative from the very first moves.",
+      "description": "In this version of the Meran, White has taken the centre with e4 and Black has replied by developing the bishop to b7. It looks natural, but the usual move is the immediate ...c5, and the delay matters. White can push the e-pawn again, drive the knight away from f6 and build an attack on the kingside before Black has any counterplay. If White lets the chance go by, Black gets ...c5 in and has a normal, lively Meran position.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -87863,8 +87863,8 @@
         "Queenside Pawn Majority"
       ],
       "common_plans": [
-        "White's Plan: Solidify the center, often by pushing e5 to cramp Black, and launch a kingside attack. Key moves include O-O, Re1, and sometimes a prophylactic a3.",
-        "Black's Plan: Prepare and execute the ...c5 pawn break to undermine White's center. Develop the queenside with ...Rc8 and use the b-pawn to create threats and long-term advantages."
+        "White: Push e5 to drive the f6-knight away, then aim the d3-bishop, the queen and a knight on g5 at Black's kingside.",
+        "Black: Play ...c5 as soon as possible to attack d4 and open the b7-bishop's diagonal. If White's e-pawn advances first, put the f6-knight on d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:15:49.299Z"

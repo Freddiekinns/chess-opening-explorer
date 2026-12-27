@@ -26820,7 +26820,7 @@
     "name": "French: Winawer, Petrosian, 5.a3 Bxc3+ 6.bxc3 b6 7.Qg4",
     "scid": "C16i",
     "analysis_json": {
-      "description": "This variation of the Winawer is a sharp, double-edged battle where White immediately challenges Black's kingside with 7.Qg4. Black's plan, initiated by ...Qd7 and ...b6, is to counter-attack on the queenside and challenge White's light-square control, often by trading off bishops with ...Ba6. The game becomes a tense struggle between White's kingside attack and space advantage versus Black's solid structure and long-term pressure on White's doubled pawns, suiting players who thrive in complex, strategic fights.",
+      "description": "Black's early queen move to d7 looks clumsy but has a purpose. When White's queen comes to g4 to attack g7, Black can push the f-pawn, and the queen then guards g7 along the rank. The other idea is ...b6 and ...Ba6, which trades off the bishop that usually causes Black trouble in the French. White has more space and the two bishops, at the cost of doubled c-pawns. Black's position is closed and hard to break into, though a little slow.",
       "style_tags": [
         "Sharp",
         "Strategic",
@@ -26861,10 +26861,10 @@
         "Exploiting Structural Weaknesses"
       ],
       "common_plans": [
-        "White: Develop kingside pieces (Nf3, Bd3), castle, and launch a direct attack on the Black king, often involving h4-h5.",
-        "Black: Play ...f5 or ...g6 to blunt the Qg4, fianchetto the light-squared bishop via ...Ba6 to trade off White's strong bishop, and attack the weak c4 pawn.",
-        "White: Use the space advantage to restrict Black's pieces and prepare a central pawn break with f4.",
-        "Black: Consolidate the kingside and methodically apply pressure to White's weak c-pawns and d4-pawn."
+        "White: Meet ...f5 with Qg3, then gain space on both wings with a4 and h4 while Black is still undeveloped.",
+        "Black: Answer the threat to g7 with ...f5 or ...g6, then trade off the light-squared bishops with ...Ba6.",
+        "White: Develop the g1-knight to e2 and on to f4, where it presses on e6 and can join a kingside attack.",
+        "Black: Bring a knight to the queenside with ...Nc6-a5-c4, reaching a square where no white pawn can chase the knight away."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:16:58.471Z"
@@ -60704,7 +60704,7 @@
       "chronos": "KGA: Allgaier, Horny defence"
     },
     "analysis_json": {
-      "description": "The Allgaier Gambit is one of the sharpest and most violent lines in chess, where White sacrifices a knight on f7 to rip open the Black king's position. This opening leads to a chaotic, tactical slugfest where White's attack clashes with Black's extra piece and counter-attacking potential. It is tailor-made for fearless, aggressive players who excel at calculation and maintaining the initiative in the face of extreme risk.",
+      "description": "The Allgaier Gambit is about as wild as chess gets. White has given up a knight on f7 to drag Black's king into the open, and the queen has picked up pawns on g4 and f4. Now the bishop on d6 attacks the queen, so White has to spend another move. Black's king looks shaky, but there is an extra piece to defend with and Black is clearly better with accurate play. In a fast game, though, finding every move isn't easy.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -60748,10 +60748,10 @@
         "King as a Fighting Piece"
       ],
       "common_plans": [
-        "White aims to sustain the attack by opening the center with d4, developing the light-squared bishop to c4 or b3, and using the rooks to target the exposed king.",
-        "Black's primary plan is to survive the initial onslaught, consolidate the king's position (often via ...Ke8), and develop pieces rapidly to create counter-threats.",
+        "White: Move the queen to f2, protect the e4-pawn with Nc3, and only then prepare d4 to open the centre and bring the c1-bishop into the attack.",
+        "Black: Tuck the king away on g7, then bring the rook to f8 to challenge White along the f-file.",
         "Black often seeks to challenge White's central control with a ...d5 pawn break, aiming to open lines for their own pieces and blunt White's attack.",
-        "White must prevent Black from trading pieces, as simplification heavily favors Black due to the material advantage."
+        "White: Keep the queens on the board and bring the h1-rook into the attack with Rh3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:25:34.280Z"
@@ -160822,7 +160822,7 @@
     "eco": "C42",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Stafford Gambit is a hyper-aggressive and popular online weapon, where Black sacrifices a pawn for a massive lead in development and immediate attacking chances. After the critical test 6. f3, Black must play with precision to justify the gambit, often aiming for a swift kingside assault by exploiting White's slightly weakened king position. This opening is perfect for daring, tactical players who thrive on chaos and initiative, but it requires a good memory for sharp, forcing lines.",
+      "description": "This position is a trap that catches a lot of people. In the Stafford Gambit Black gives up a pawn for quick development, and here White has attacked the knight on e4 with the f-pawn. It looks natural but it's a serious mistake. Black checks with the queen on h4, and when the g-pawn blocks, the knight takes it and the rook on h1 falls. The gambit itself isn't sound: had White played d4 instead, Black would have little to show for the pawn.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -160865,10 +160865,10 @@
         "Exploiting an Exposed King"
       ],
       "common_plans": [
-        "Black: Launch a swift kingside attack, often initiated with ...Qh4+, followed by developing the light-squared bishop to c5 or b4 and using the open d-file.",
-        "White: Survive the initial onslaught, consolidate with moves like d3 and Be2, trade pieces to defuse the attack, and aim to convert the extra pawn in the endgame.",
-        "Black: Prevent White from castling and keep the white king stuck in the center as a long-term target.",
-        "White: Complete development, connect the rooks, and exploit Black's structural weaknesses, particularly the doubled c-pawns."
+        "Black: Play 6...Qh4+ 7.g3 Nxg3, and after 8.hxg3 take the rook with 8...Qxh1 rather than the g3-pawn.",
+        "White: Once the h1-rook has gone, develop as fast as possible with Qe2, d4 and Nc3, and try to make trouble for Black's far-away queen.",
+        "Black: The bishop move 6...Bc5 is also strong, since 7.fxe4 Qh4+ 8.g3 Qxe4+ wins the h1-rook as well.",
+        "White: Avoid this position by choosing d4 on move six, which supports e5, opens the c1-bishop's diagonal and keeps the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:40:20.681Z"

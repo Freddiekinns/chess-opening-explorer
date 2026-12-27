@@ -61954,5 +61954,65 @@
     "verdict": "fixed",
     "contentHash": "189363705028b284",
     "notes": "Plan 1 told White to accept with 5.Bxb5, which loses a piece to 5...Qa5+ (the check wins the b5-bishop). Overview missed the trap."
+  },
+  "r1bqr1k1/pppn1pbp/3p1np1/4p3/2PPP3/2N2N2/PPQ1BPPP/R1B2RK1 w - - 4 9": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "fa325c70fa1cf1cd",
+    "notes": "Plan 2 moved a knight to f6 to support ...f5, where one already stands and blocks the pawn. Overview brochure copy; plans 1, 3 and 4 made concrete."
+  },
+  "r1bqnrk1/ppp1npbp/3p2p1/3Pp3/2P1P3/2N5/PP1NBPPP/R1BQ1RK1 w - - 3 10": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "e86087bfa3a34c1d",
+    "notes": "Overview had 9.Nd2 blunting ...f5 and plan 1 sent the knight to f1; it goes to c4 to back up c4-c5. Plan 2's ...Qh4 and ...Rf6-h6 replaced by the standard ...f4, ...g5, ...h5."
+  },
+  "r1bqkb1r/pp2pppp/3p1n2/8/3nP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "8dc9571b720e13d1",
+    "notes": "Overview was brochure copy; plans were vague. Plan 3 praised an 'active' queen on d4 without the ...g6 and ...Bg7 problem it faces. Spelling fixed in plan 4."
+  },
+  "r1bqkb1r/ppp4p/2n2p2/1B1pp3/3P4/5N2/PPP1QPPP/R1B1K2R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "04df4036c2e77ccf",
+    "notes": "Overview was brochure copy about the opening in general; plans were vague and didn't address 8.d4 and the e5-pawn on the queen's file."
+  },
+  "rnbqkb1r/pp2pppp/5n2/2pp4/2PP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "4689df12babeb41a",
+    "notes": "Overview missed that ...c6-c5 loses a move and praised the initiative Black doesn't have. Both plans were built on an isolated pawn neither side need get."
+  },
+  "rnbq1rk1/pp2ppbp/5np1/2pp4/2PP1B2/2N2N2/PP2PPPP/2RQKB1R w K - 0 7": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "da60a6718d55e748",
+    "notes": "Overview was brochure copy; plans were vague ('solidify the centre after dxc5') and now say how Black regains the pawn."
+  },
+  "rn1qk2r/pp1bnppp/4p3/2ppP3/3P4/P1P2N2/2P2PPP/R1BQKB1R w KQkq - 3 8": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "8faa90eea9e22a7e",
+    "notes": "Plan 3 sent the bishop to a6 via c8 against a c4-pawn that isn't there; the point of 7...Bd7 is ...Ba4. Plan 1's a-pawn answer added; plan 4 was vague."
+  },
+  "r1bq1rk1/ppp1bppp/8/3p4/1nPPn3/5N2/PP2BPPP/RNBQ1RK1 w - - 3 10": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "afa5ca36137813a5",
+    "notes": "Plan 2 traded the b4-knight for a d3-bishop that has already gone back to e2. Plans 3 and 4 were vague and unprefixed; rewritten."
+  },
+  "r1bq1rk1/p2n1ppp/2pbpn2/1p6/3P4/2NBPN2/PPQ2PPP/R1B2RK1 b - - 5 10": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "c749408ffcfdc7da",
+    "notes": "Plan 4 called Black's queenside play a minority attack; Black has the majority there. Plan 3 was vague; overview was brochure copy."
+  },
+  "rn1qk2r/pbppbppp/1p2pn2/8/2PP1B2/4PN1P/PP3PP1/RN1QKB1R b KQkq - 0 6": {
+    "reviewedAt": "2026-12-27",
+    "verdict": "fixed",
+    "contentHash": "9ac55bb56fc807d8",
+    "notes": "Overview said developing to f4 avoids a passive light-squared bishop; it is the dark-squared one. Plan 4 was unclear (exchanges 'on e4' to challenge the f4-bishop); other plans only given their prefix."
   }
 }

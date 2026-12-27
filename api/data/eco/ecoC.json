@@ -30431,7 +30431,7 @@
     "name": "French: Winawer, 6...Ne7 7.Nf3 Bd7",
     "scid": "C19j",
     "analysis_json": {
-      "description": "This variation of the Winawer French is a sophisticated and strategically dense battleground. Black accepts a cramped position and cedes the bishop pair in exchange for a superior pawn structure, planning to undermine White's center and attack the weak c-pawns. White, in turn, uses the bishop pair and a space advantage to launch a kingside attack or control the board. This opening is ideal for patient, strategic players who thrive in complex positions where long-term planning and structural understanding are paramount.",
+      "description": "In the Winawer Black gives up a bishop to damage White's queenside pawns, and the two sides then play on opposite wings. Here 7...Bd7 has a clear point: the bishop can come round to a4, where it attacks the c2-pawn and gets outside Black's own pawn chain. White has the two bishops and more space on the kingside. Black has the healthier pawns and long-term targets on the c-file. White often answers with a4 to keep the bishop out.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -30473,10 +30473,10 @@
         "Exploiting Weak Pawns"
       ],
       "common_plans": [
-        "White: Develop pieces to support a kingside attack, often with Qg4 and an h-pawn push (h4-h5). Use the bishop pair to control key diagonals and restrict Black's pieces.",
-        "Black: Prepare the ...f6 pawn break to challenge White's central control. Expand on the queenside with ...a5 and ...b5-b4 to attack White's weak pawns.",
-        "Black: Reroute the d7-bishop, often to a6 via c8, to pressure the c4-pawn and control the light squares.",
-        "White: Solidify the center and prepare to meet Black's queenside expansion, sometimes by playing on the d-file."
+        "White: Play a3-a4 to keep Black's bishop out of a4, then develop with Bd3 and O-O and use the kingside space with h4-h5 or Ng5.",
+        "Black: Prepare the ...f6 pawn break to challenge White's central control, and tie White to the queenside with ...Qa5, which attacks the c3-pawn.",
+        "Black: Bring the d7-bishop to a4, where it attacks c2 and stops White's a-pawn from advancing.",
+        "White: Consider dxc5 to open the d4-square for the knight, and answer ...Qa5 with Bd2 to protect the c3-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:34:05.452Z"
@@ -72611,7 +72611,7 @@
     "name": "Russian Game: Classical, Jaenisch, Main Line",
     "scid": "C42u",
     "analysis_json": {
-      "description": "The main line of the Classical Russian Game is a robust and highly respected defense, leading to a strategically complex and nuanced battle. The position is characterized by a symmetrical pawn structure, but Black's active knight on b4 creates immediate tension, challenging White's central control. This opening is perfect for patient, strategic players who excel at maneuvering, understanding pawn breaks, and fighting for the initiative in seemingly quiet positions.",
+      "description": "This is a main line of the Russian Game, or Petroff, one of Black's most trusted answers to 1.e4. The pawns look calm, but Black's knights have come a long way: the one on b4 has already chased White's bishop back to e2, and the other holds a strong post on e4. White will try to push them back and use the space gained by the pawns on c4 and d4. Black is close to equal and hopes that the active pieces will matter more than White's space.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -72652,10 +72652,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Play a3 to challenge the b4-knight, followed by Nc3 to solidify the center. Aim to use the slight space advantage to build pressure, often on the queenside.",
-        "Black: Exchange the b4-knight for the d3-bishop to create structural imbalances, or retreat it to a6. Continue to pressure the d4-pawn and seek counterplay, often with a ...c5 pawn break.",
-        "Both sides maneuver carefully, trying to provoke weaknesses and seize the initiative. The game often transitions into a complex endgame where small advantages are decisive.",
-        "White may try to resolve the central tension with cxd5, while Black aims to keep the tension and use the active pieces to challenge White's setup."
+        "White: Challenge the e4-knight with Nc3 and play a3 to push the b4-knight back, then use the c4- and d4-pawns to gain space.",
+        "Black: Develop with ...Bf5, trade on c3, and drop the b4-knight back to c6, where it presses the d4-pawn.",
+        "White: If Black trades knights on c3, recapture with the b-pawn, use the half-open b-file against the b7-pawn and put a rook on e1.",
+        "Black: Take on c4, or recapture on d5 with the queen, to open lines for the pieces, then press the d4-pawn with ...Bf6 and put a rook on e8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:31:39.395Z"
@@ -165839,7 +165839,7 @@
     "eco": "C63",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Schliemann Defense is a combative and aggressive reply to the Ruy Lopez, immediately creating an unbalanced and sharp game. By accepting a compromised kingside pawn structure with ...gxf6, Black gains a powerful pawn center and open lines for dynamic counterplay, particularly on the g-file. This opening is perfect for daring, tactical players who enjoy double-edged positions and are comfortable calculating complex variations to fight for the initiative from the very beginning.",
+      "description": "The Schliemann is Black's boldest answer to the Ruy Lopez, throwing the f-pawn forward on move three. Here the first wave of trades is over. Black has a broad pawn centre on d5 and e5, but the kingside pawns are broken and the king has no safe home yet. White strikes at once with d4, before Black can tidy up. The e5-pawn is hard to hold because White's queen is lined up with Black's king behind it, so Black often gives up a pawn to castle quickly.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -165879,10 +165879,10 @@
         "Dynamic Potential"
       ],
       "common_plans": [
-        "White: Challenge Black's center, exploit the weakened Black kingside (especially the f6-pawn), and aim to trade pieces to reach a favorable endgame.",
-        "Black: Solidify the e5-d5 pawn duo, use the open g-file for a rook to create counterplay (...Rg8), and maintain piece activity to compensate for structural defects.",
-        "White: Often castles queenside to remove the king from the center and prepare a pawn storm on the kingside.",
-        "Black: Must play energetically to create threats before White can consolidate the long-term structural advantages."
+        "White: Take on e5 to open the e-file while Black's king is still on e8, and use the bishop on b5 to remove the knight that defends the centre.",
+        "Black: Play ...Bg7 and castle even at the cost of a pawn, then put a rook on e8 and use the half-open g-file for active play.",
+        "White: Answer ...e4 with Nh4, which clears the way for a queen check on h5, then castle and play f2-f3 to break up Black's centre.",
+        "Black: Push ...e4 to gain time on the f3-knight, then finish developing and castle queenside if the kingside is too open."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:07:28.155Z"

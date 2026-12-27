@@ -125597,7 +125597,7 @@
     "name": "Gruenfeld: 5.Bf4 O-O 6.Rc1 c5",
     "scid": "D92",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Defense is a sharp and principled battle for central control. Black's immediate 6...c5 challenges White's solid setup, leading to an open, dynamic game where piece activity and tactical precision are paramount. It's an excellent choice for ambitious players who thrive in complex, double-edged positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "Black meets White's quiet set-up with 6...c5, hitting the centre straight away. This is the Grünfeld way of playing: Black leaves the centre to White's pawns and then attacks it from a distance, with the bishop on g7 looking down the long diagonal. White's rook on c1 is already placed for the c-file if it opens. White can take on c5 and try to keep the extra pawn, but Black usually wins it back with quick, natural moves.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -125635,8 +125635,8 @@
         "Space Advantage vs. Piece Activity"
       ],
       "common_plans": [
-        "White: Solidify the center after dxc5, use the c-file for pressure, and try to neutralize Black's active fianchettoed bishop.",
-        "Black: Exert maximum pressure on the d4-pawn, utilize the long diagonal for the Bg7, and fight for the initiative with active piece play."
+        "White: Take on c5 and make Black spend time winning the pawn back, while developing with e3 and Be2 and keeping the rook ready on the c-file.",
+        "Black: Recover the c5-pawn with ...dxc4 and ...Qa5 or ...Be6 and ...Nc6, and open the long diagonal for the g7-bishop by moving the f6-knight, for example to e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:34:40.507Z"
@@ -132755,7 +132755,7 @@
     "name": "Semi-Slav Defense: Chigorin Defense",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The Semi-Slav with 10. Qc2 is a modern and highly strategic battleground where both sides pursue clear, opposing plans. White aims to achieve the central e3-e4 pawn break to seize the initiative and unleash their pieces, while Black focuses on queenside expansion (...a6, ...c5) and controlling the critical e4-square. This opening leads to a complex, dynamic struggle ideal for well-prepared players who enjoy blending deep strategic planning with tactical precision.",
+      "description": "White has given up the c-pawn for Black's d-pawn and now builds for the push e3-e4. The queen on c2 and the bishop on d3 back it up, and both look towards the h7-pawn. Black has gained time on the queenside with ...b5 and plans to finish with ...Bb7 and the freeing move ...c5. It is a race to break first. If White gets e4 and then e5, the pawn attacks a bishop and a knight at once, so Black needs to be ready.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -132797,10 +132797,10 @@
         "Asymmetrical pawn structures"
       ],
       "common_plans": [
-        "White: Execute the e3-e4 pawn break to open the center, often supported by a rook on e1, to activate the d3-bishop and create attacking chances.",
+        "White: Execute the e3-e4 pawn break to open the centre, often supported by a rook on e1, to activate the d3-bishop and create attacking chances.",
         "Black: Develop the light-squared bishop to b7, prepare the ...c5 pawn break (often via ...a6), and use pieces to blockade and control the e4-square.",
-        "White: Reposition the d3-bishop (e.g., to c2) to support the center and prepare for kingside play if the center remains closed.",
-        "Black: Create a queenside minority attack to undermine White's pawn structure and generate long-term pressure."
+        "White: Play a3 to stop ...b4 from chasing the c3-knight, and follow with b2-b4 to hold back Black's ...c5.",
+        "Black: Push ...b4 at the right moment to drive the knight from c3, which weakens White's hold on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:12:27.357Z"
@@ -133817,7 +133817,7 @@
     "moves": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 c5",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "This variation, often called the Slav Counter-Attack, is a sharp and ambitious response where Black immediately challenges White's central control. It steers the game away from the typical solid Slav structures into dynamic, open, and highly tactical battles. This line is perfect for aggressive players who are willing to accept potential structural weaknesses in exchange for active piece play and the chance to seize the initiative from the outset.",
+      "description": "Black starts with the solid Slav and then changes course, pushing the c-pawn again to hit White's centre at once. The trouble is that the pawn has taken two moves to reach c5, so White is effectively a move ahead of similar lines where it goes there directly. The position opens quickly and both sides get active pieces. White should keep a pleasant advantage with simple moves in the centre, but an opponent expecting a quiet Slav may be caught off guard.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -133858,8 +133858,8 @@
         "Rapid Piece Development"
       ],
       "common_plans": [
-        "For White: Aim to neutralize Black's initiative, often by exchanging pieces. If Black gets an Isolated Queen's Pawn (IQP), blockade it and target it as a long-term weakness in the endgame.",
-        "For Black: Use the resulting open lines and active pieces to generate threats and maintain the initiative. If playing with an IQP, use it to support an attack and avoid simplifying exchanges that favor White."
+        "White: Use the extra move by playing cxd5, and once Black's knight recaptures push e2-e4 to chase it and build a big pawn centre.",
+        "Black: Trade knights on c3 and pawns on d4, then develop with ...g6 and ...Bg7 to put White's centre under pressure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:17:43.349Z"

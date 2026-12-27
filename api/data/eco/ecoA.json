@@ -75907,7 +75907,7 @@
       "ct": "Pterodactyl Defense, Central"
     },
     "analysis_json": {
-      "description": "The Pterodactyl Defense: Central, Benoni Beefeater Pterodactyl is a sharp and provocative system where Black immediately shatters White's queenside pawn structure at the cost of the powerful fianchettoed bishop. By playing ...Bxc3+ and ...Qa5, Black creates immediate tactical pressure and aims to exploit White's structural weaknesses. This opening leads to highly unbalanced and dynamic positions, ideal for aggressive and creative players who enjoy fighting for the initiative from the very first moves.",
+      "description": "Black has given up the bishop from g7 to double White's c-pawns, and the queen now attacks the weak one on c3. The idea is to keep the position closed, where knights can hold their own against bishops. White has the two bishops and far more space, and Black's king will miss the bishop that has gone. White is clearly better, but the position is unusual and the c-pawns have to be looked after.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -75950,8 +75950,8 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "Black's Plan: Exert constant pressure on the weak c4 and c3 pawns with the queen and knights (via ...Na6-b4). Undermine White's queenside further with ...a6 and ...b5. Keep the position complex and tactical.",
-        "White's Plan: Solidify the center with moves like Qc2 and Bd3. Use the bishop pair and space advantage to launch a kingside attack, exploiting the absence of Black's dark-squared bishop. Aim to trade queens to transition into a favorable endgame."
+        "Black: Keep the queen's pressure on c3 and attack White's pawn chain with ...f5, before bringing the g8-knight to f6, where it adds to the pressure on e4.",
+        "White: Guard c3 with Bd2, develop with Bd3 and Nf3, castle, and then open the kingside, where Black's dark squares are weak."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:38:15.233Z"
@@ -127691,7 +127691,7 @@
     "name": "Benoni: Four Pawns, 9.Be2 Bg4 10.O-O Nbd7",
     "scid": "A68k",
     "analysis_json": {
-      "description": "This line of the Four Pawns Attack creates a tense and strategically unbalanced battle. White establishes a massive pawn center, aiming for a decisive kingside attack, while Black seeks to undermine this structure and generate powerful counterplay on the queenside. The position is exceptionally sharp and double-edged, suiting dynamic and tactical players who are comfortable navigating complex, high-stakes middlegames.",
+      "description": "White's pawns have swept across the centre, and everything depends on whether they keep moving. Black's bishop on g4 and knight on d7 have one main job: to stop the push e5, or to make White regret it. Black is happy to swap the bishop for the knight on f3, because that knight supports the push. If White gets e5 in at a good moment, Black can be overrun. If not, the pawn on e4 becomes a target.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -127732,10 +127732,10 @@
         "Pawn Breaks (...b5, f5)"
       ],
       "common_plans": [
-        "White aims to prepare and execute the f4-f5 pawn break to open the f-file and attack the black king, often after moves like Re1 and Kh1.",
-        "Black's primary plan is to undermine White's center, often by trading the g4-bishop for the f3-knight to weaken control of e4.",
+        "White: Support the centre with Re1, use h3 to make the g4-bishop decide, and aim for the e5 break.",
+        "Black: Trade with ...Bxf3 when the bishop is attacked, then put a rook on e8 to press on e4 and hold back White's e-pawn.",
         "Black seeks to create queenside counterplay with the ...a6 and ...b5 pawn advance, creating a passed pawn and distracting White from the kingside.",
-        "White often plays a4 to restrain Black's queenside expansion and may reroute the c3-knight to support the center or kingside."
+        "White often plays a4 to restrain Black's queenside expansion and may reroute the c3-knight to support the centre or kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:38:46.428Z"
@@ -140274,7 +140274,7 @@
     "name": "Dutch: Staunton Gambit, 4.Bg5 Nc6 5.f3",
     "scid": "A83k",
     "analysis_json": {
-      "description": "The Staunton Gambit with 4.Bg5 and 5.f3 is a highly aggressive and tactical approach against the Dutch Defense. White sacrifices a pawn (or two) to shatter Black's central control, open lines for attack, and seize a powerful initiative. This opening leads to sharp, double-edged positions where precise calculation is paramount, making it ideal for dynamic players who thrive on tactical complications and enjoy fighting for the attack from move one.",
+      "description": "The Staunton Gambit gives up the e-pawn on move two to open up the Dutch. With 5.f3 White invites Black to take again. If Black does, the knight recaptures and White gets quick development and an open f-file for the pawn. Black usually does better to turn the offer down and hit back in the centre with ...d5 or ...e5. Black then has a good game, so the gambit works best against an opponent who grabs everything.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -140317,10 +140317,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Recapture on e4, open the f-file for the rook, and launch a swift attack against Black's king, often involving long castling.",
-        "Black: Consolidate the position, complete development, and use the extra pawn as a long-term advantage while weathering White's initial storm.",
-        "Black: Counter-attack in the center with moves like ...d5 to challenge White's control and create counterplay.",
-        "White: Prevent Black from castling safely and exploit any developmental delays with direct threats."
+        "White: If Black captures on f3, recapture with the knight, then develop the f1-bishop and castle kingside to use the open f-file.",
+        "Black: Protect the e4-pawn with ...d5, which also opens the way for the c8-bishop.",
+        "Black: Or strike with ...e5 at once; if White's d-pawn then attacks the c6-knight, it jumps to d4.",
+        "White: If Black has captured on f3 and the knight has taken back, another set-up is Qd2 and queenside castling, which puts a rook behind the d4-pawn before Black has finished developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:55:19.159Z"

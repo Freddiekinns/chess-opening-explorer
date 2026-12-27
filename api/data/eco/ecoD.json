@@ -49401,7 +49401,7 @@
     "name": "QGA: Classical, 8...Bb7 9.Nc3",
     "scid": "D29b",
     "analysis_json": {
-      "description": "The Classical QGA with 8...Bb7 is a strategically profound and highly respected system. White aims to complete development and achieve the central e3-e4 pawn break, while Black establishes a solid queenside presence and uses the long diagonal to restrain White's ambitions. This opening leads to a complex, maneuvering game, ideal for strategic players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "White's knight comes to c3 to support the push e4, the move White's position is built around. Black's queenside pawns and the bishop on b7 are a good counterweight. The bishop watches e4 along the long diagonal, and the pawns can push White's pieces back. Black's king is still in the middle, so finishing development comes first. It's an even game where both sides have a clear idea of what they want.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -49441,8 +49441,8 @@
         "IQP Structures"
       ],
       "common_plans": [
-        "White: Achieve the e3-e4 pawn break, control the d-file, and use central space.",
-        "Black: Control the long diagonal, pressure the d4-pawn, and use the queenside pawn majority."
+        "White: Play Rd1 and push e4, then go on to e5 if Black allows it, chasing the f6-knight from the defence of the kingside.",
+        "Black: Develop with ...Nbd7 and ...Be7, keep the b7-bishop trained on e4, and use ...b4 or ...c4 to push White's pieces back."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:56:59.323Z"
@@ -84310,7 +84310,7 @@
     "name": "Semi-Slav: Chigorin, 7.Qc2 Main Line, 9...b5",
     "scid": "D46l",
     "analysis_json": {
-      "description": "This sharp and ambitious line of the Semi-Slav sees Black immediately challenge White's control by launching a queenside pawn storm with 9...b5. The resulting positions are highly dynamic and double-edged, revolving around Black's queenside space advantage versus White's central potential, particularly the e3-e4 pawn break. This opening is perfect for enterprising players who thrive in complex, tactical struggles and are not afraid to fight for the initiative from the early middlegame.",
+      "description": "Black has just pushed the b-pawn at White's bishop, a typical way of gaining time once White has recaptured on c4. The bishop has to step back. After that both sides prepare their main pawn move: White wants to play e4, and Black wants ...c5 or ...e5 to open lines for the bishop on c8. The pawn on c6 is a little weak, with White's queen on the same file. White has slightly the easier game, but Black's position is active.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -84350,10 +84350,10 @@
         "Seizing the Initiative"
       ],
       "common_plans": [
-        "Black's main plan is to expand on the queenside with ...a6 and ...c5, gaining space and creating pressure. The light-squared bishop is often developed to b7 to control the long diagonal.",
-        "White's primary goal is to achieve the central e3-e4 pawn break, which would challenge Black's structure and open lines for White's pieces.",
-        "A key struggle revolves around the c-file for Black and White's control of the d-file and the critical e4-square.",
-        "White must decide where to retreat the bishop after ...b5, with Bd3 and Be2 being the main options, each leading to different types of middlegames."
+        "Black: Develop with ...Bb7 and ...Qc7, taking the queen off the d-file, then prepare ...c5 with ...a6 to open the long diagonal for the bishop.",
+        "White: Support the centre with Rd1 and play e4, with the threat of pushing on to e5 and attacking the d6-bishop and the f6-knight together.",
+        "Black: If White's e-pawn advances two squares, strike back with ...e5 before it can go on to attack two pieces.",
+        "White: Retreat the c4-bishop to e2, safe from Black's pawns, or to d3, where it aims at h7 together with the queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:57:13.122Z"
@@ -84540,7 +84540,7 @@
     "name": "Semi-Slav: Chigorin, 7.Qc2 Main Line, 9...e5",
     "scid": "D46i",
     "analysis_json": {
-      "description": "This variation of the Semi-Slav is a battleground of classical chess principles, where Black immediately challenges White's central control with the ...e5 pawn break. The game typically revolves around the dynamic and double-edged positions arising from an Isolated Queen's Pawn (IQP) for White. This opening is perfect for well-prepared players who enjoy complex, strategic struggles where understanding pawn structures and piece activity is paramount.",
+      "description": "Black gave up the centre by taking on c4, only to challenge it again with ...e5. White now has to decide what to do with the pawns facing each other. If Black exchanges on d4 and White takes back with the e-pawn, White gets an isolated pawn with open lines for the pieces. Taking with the knight avoids that. The bishop on c8 is waiting for the d7-knight to move out of its way. Black is solid and close to equality.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -84583,8 +84583,8 @@
         "Blockade vs. Attack"
       ],
       "common_plans": [
-        "White: Utilize the space advantage from the IQP to launch a kingside attack. Control the d5 square to blockade the pawn and restrict Black's pieces. Aim to trade pieces to reach a favorable endgame where the IQP is a weakness.",
-        "Black: Blockade the IQP on d4, making it a target. Use the open c- and e-files to generate counterplay. Trade minor pieces to ease any space disadvantage and emphasize the weakness of the d4-pawn. Create pressure against White's queenside or king."
+        "White: Keep the tension with a3, which gives the c4-bishop a safe square on a2, or with Rd1 to back up the d4-pawn.",
+        "Black: Trade with ...exd4. If White's knight recaptures, bring the d7-knight to e5 to chase the c4-bishop; if the e-pawn does, block the isolated d-pawn with a knight on d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:58:26.461Z"

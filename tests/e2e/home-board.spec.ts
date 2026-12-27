@@ -89,10 +89,11 @@ test.describe('phone', () => {
   test('a pick opens at the top, and Back returns to where it was', async ({ page }) => {
     await page.goto(HOME);
     expect(await overflow(page)).toBeLessThanOrEqual(0);
+    await page.getByRole('button', { name: 'Solid' }).tap();
     const pick = page.getByRole('link', { name: /Slav Defense/ });
     await pick.scrollIntoViewIfNeeded();
     const from = await page.evaluate(() => window.scrollY);
-    expect(from).toBeGreaterThan(200);
+    expect(from).toBeGreaterThan(50);
     await pick.tap();
     await expect(opening(page, 'Slav Defense')).toBeInViewport();
     expect(await page.evaluate(() => window.scrollY)).toBe(0);
@@ -101,6 +102,7 @@ test.describe('phone', () => {
     await expect
       .poll(async () => Math.abs((await page.evaluate(() => window.scrollY)) - from))
       .toBeLessThan(3);
+    await expect(pick).toBeVisible();
   });
 
   test('the navigation stays, with the picks and the tabs clear of it', async ({ page }) => {

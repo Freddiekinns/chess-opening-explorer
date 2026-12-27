@@ -7,7 +7,8 @@ import { homeBoard } from '../lib/homeSwitch';
 import { buildSiteUrl, SITE_NAME } from '../lib/siteConfig';
 
 // Today's home page has its own; the board home page leaves it to this one.
-const PasteAGame = homeBoard ? lazy(() => import('../components/personal/PasteAGame')) : null;
+const PasteAGame =
+  __HOME_BOARD__ && homeBoard ? lazy(() => import('../components/personal/PasteAGame')) : null;
 
 const AnalyseGamesPage: React.FC = () => {
   const location = useLocation();

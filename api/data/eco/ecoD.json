@@ -41546,7 +41546,7 @@
     "name": "QGA: Mannheim, 4...c6, 5.Qxc4 Bf5 6.g3 e6 7.Bg2 Nbd7",
     "scid": "D23n",
     "analysis_json": {
-      "description": "The Mannheim Variation of the Queen's Gambit Accepted is a quiet and strategic system where White recaptures the pawn with the queen and fianchettoes the king's bishop. This setup aims for solid central control and long-term pressure, while Black achieves comfortable development, having solved the problem of the light-squared bishop with an early ...Bf5. This opening leads to a subtle maneuvering game, ideal for positional players who appreciate long-term strategy and understanding pawn structures.",
+      "description": "White wins the pawn back with the queen and builds a set-up much like a Catalan, with the bishop on g2 looking down the long diagonal. Black has no complaints: the light-squared bishop, often a problem in queen's pawn openings, is already out on f5 in front of the pawns. White has a little more space in the centre and would like to play e4. Black is solid and waits for the right moment to challenge the centre. It's a calm game with a small pull for White.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -41587,10 +41587,10 @@
         "The 'good' vs. 'bad' bishop"
       ],
       "common_plans": [
-        "White: Complete the fianchetto setup with O-O, play Nc3, and use the Bg2 to exert pressure on the long diagonal. Plans often involve controlling the c-file and preventing Black's ...c5 break.",
+        "White: Castle, develop with Nc3 and prepare e4, which would gain space and time by attacking the f5-bishop.",
         "Black: Complete development with ...Be7 and ...O-O, then challenge White's central control with a timely ...c5 pawn break to liberate the position.",
-        "White: Slowly build pressure on the queenside with moves like Rb1, looking to create weaknesses in Black's camp.",
-        "Black: Reroute the b8-knight, often via d7 to b6 or f8, to challenge White's key pieces or prepare to support central or queenside activity."
+        "White: Move the queen to b3, where it attacks b7 and avoids being chased, then develop the b1-knight to d2 and c4.",
+        "Black: Gain time on the c4-queen with ...Nb6, or hold up White's e-pawn by keeping a firm grip on the e4-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:14:57.131Z"
@@ -98434,7 +98434,7 @@
     "name": "QGD: Tartakower, 8.cxd5 Nxd5 9.Bxe7 Qxe7 10.Rc1 Bb7",
     "scid": "D59e",
     "analysis_json": {
-      "description": "This line of the Tartakower Defense leads to a strategically rich and nuanced middlegame. By exchanging on d5 and e7, White simplifies the central tension, but Black's position remains exceptionally solid and resilient. The game revolves around subtle maneuvering, the fight for control of the c-file, and the long-term influence of Black's fianchettoed bishop, making it ideal for patient, strategic players who excel at accumulating small advantages.",
+      "description": "This is one of the main roads of the Tartakower, a defence trusted at every level. White has traded a pair of pawns and the dark-squared bishops to clear the position, and the rook has taken its place on the c-file. Black's bishop on b7 has the long diagonal it was meant for. The one thing still to solve is the pawn on c7, which can become a target. If Black gets ...c5 in safely, the game is about level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98475,8 +98475,8 @@
         "Queenside pressure"
       ],
       "common_plans": [
-        "White: Control the c-file with rooks, often followed by a minority attack with b4-b5 to create a weakness on c6. Maneuver the knight to e5 to challenge Black's central setup.",
-        "Black: Utilize the Bb7 to pressure White's center and the e4 square. Contest the c-file with ...Rfc8 and maintain a solid structure, ready to neutralize White's queenside plans and seek counterplay."
+        "White: Swap knights with Nxd5. If Black's e-pawn recaptures, press on the c7-pawn along the c-file; if the bishop does, challenge it with Bc4.",
+        "Black: Take back on d5 with the bishop when you can, to keep the long diagonal open, and play ...c5 to get rid of the weak c-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:11:34.146Z"
@@ -119245,7 +119245,7 @@
     "name": "Gruenfeld: Modern Exchange, 8.Rb1 O-O 9.Be2 cd 10.cd Qa5+ 11.Qd2",
     "scid": "D85q",
     "analysis_json": {
-      "description": "This variation of the Exchange Gruenfeld leads to a highly strategic and technical battle. White aims to leverage a powerful pawn center and space advantage, often steering the game towards a favorable endgame after the queen trade. Black, in turn, relies on dynamic piece play, targeting White's central pawns and creating counterplay to neutralize White's static pluses. This line is perfect for players who enjoy deep strategic planning and have a fine understanding of endgame principles.",
+      "description": "This line of the Grünfeld heads for an early endgame. White blocks the queen check by offering a trade of queens, and Black usually accepts. White keeps the big pawn centre and a rook that already presses on b7. Black has a sound structure, a strong bishop on g7 and two queenside pawns against one, which can matter later. White has a small edge, but the middlegame attack that Black sometimes has to fear in these lines is gone.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -119284,8 +119284,8 @@
         "Favorable Endgame Transition"
       ],
       "common_plans": [
-        "White: Consolidate the center, trade queens to enter a favorable endgame, and use the space advantage to restrict Black's pieces. A key plan is to eventually push e4-e5 to challenge Black's control.",
-        "Black: Challenge White's center immediately, often trading queens to relieve pressure. Plans involve targeting the d4-pawn with pieces, using the g7-bishop's power, and creating queenside counterplay, often with ...b6 and ...Ba6."
+        "White: Let the queens come off, castle, and push d5 to gain space, keeping the b1-rook's pressure on b7.",
+        "Black: Trade with ...Qxd2+, then play ...b6 and ...Bb7 to attack the e4-pawn, or use ...e6 to break up White's centre when the d-pawn advances."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:01:48.714Z"

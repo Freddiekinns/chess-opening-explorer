@@ -16752,7 +16752,7 @@
       "chronos": "Alekhine's defence: two pawns' attack, Mikenas variation"
     },
     "analysis_json": {
-      "description": "The Mikenas Variation is a sharp and provocative response to White's aggressive space-grabbing Two Pawns Attack. By immediately challenging White's center with ...d6, Black aims to liquidate the central tension and create dynamic, unbalanced positions. This opening is perfect for combative players who thrive in complex tactical situations and enjoy seizing the initiative through counter-attack, even at the cost of a slightly compromised pawn structure.",
+      "description": "White has chased the knight back and forth, and in return has pawns far up the board on c5 and e5. They look impressive, but they can't protect each other, and Black's ...d6 attacks both at once. The critical answer is to trade knights on d5 and take the pawn there with the bishop, which wins a pawn for the moment. If White simply exchanges on d6 instead, Black develops easily and the game is level.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -16793,9 +16793,9 @@
         "Provocation"
       ],
       "common_plans": [
-        "White: Maintain the space advantage, exchange on d6 to open lines for attack, and target Black's structural weaknesses.",
-        "Black: Liquidate the center with moves like ...cxd6 or ...exd6, develop pieces to active squares, and target the overextended white e5-pawn.",
-        "Both sides fight for the initiative, often leading to sharp tactical sequences involving the d5-knight and control of the d-file."
+        "White: Win a pawn by trading knights with Nxd5 and capturing again with the bishop. If Black then attacks the bishop with ...c6, take on f7 with check and follow with cxd6, which gives three pawns for the bishop and leaves Black's king exposed.",
+        "Black: Trade off the advanced pawns with ...dxe5, or meet an exchange on d6 with ...cxd6, then develop freely with ...Nc6 and ...Be7.",
+        "Both: The d5-knight is the key piece. If White trades it, Black's e-pawn recaptures and opens the c8-bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:03:45.313Z"
@@ -116024,7 +116024,7 @@
     "name": "Sicilian: Richter-Rauzer, Larsen, Main Line, 10.f4",
     "scid": "B61i",
     "analysis_json": {
-      "description": "The Richter-Rauzer with 10.f4 is one of the sharpest and most theoretically demanding lines in the entire Sicilian Defense. It leads to a ferocious, double-edged battle where both sides launch attacks against the enemy king following opposite-side castling. This opening is perfect for aggressive, tactical players who thrive on complexity, are well-prepared, and enjoy a high-stakes race to deliver checkmate.",
+      "description": "Black's queen on a5 and rook on c8 both point at White's castled king, while White's queen stands powerfully in the centre. With f4 White prepares to open the d-file with e5, when Black's own king on e8 could be in trouble. Black has a typical Sicilian answer: give up a rook for the knight on c3, damage the pawns in front of White's king and pick up the pawn on e4. It's a sharp position in which both kings need watching.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -116067,8 +116067,8 @@
         "Race to Mate"
       ],
       "common_plans": [
-        "White's Plan: Initiate a kingside pawn storm with g4-g5 and h4-h5, aiming to open lines against the Black king. Use the f4-pawn to control the center and support the attack. Maneuver pieces to the kingside for a decisive assault.",
-        "Black's Plan: Generate strong counterplay on the queenside using the open c-file, targeting the c3-knight and the white king. Pressure the a2-pawn with the queen. Prepare a central break with ...e5 to undermine White's central control."
+        "White: Push e5 when possible to open the d-file towards Black's king; the d1-rook and the queen on d4 are already lined up there.",
+        "Black: Play 10...Rxc3 11.bxc3 e5, which attacks White's queen, and then take the e4-pawn with ...Nxe4 for good play in return for the rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:01:32.292Z"
@@ -159997,7 +159997,7 @@
     "eco": "B00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Matovinsky Gambit is a hyper-aggressive and tactical variation where both sides immediately launch attacks against the opposing king. Black sacrifices material to disrupt White's setup and create chaos, leading to a wild, unbalanced position where concrete calculation is paramount. This opening is a perfect choice for players who thrive in sharp, double-edged situations and are not afraid to walk a tactical tightrope from the very first moves.",
+      "description": "This is one of the oldest traps in chess, found in games recorded by Greco in the 17th century. Black has taken the pawn on g2 and attacks the rook in the corner, while White has brought out the queen. The natural knight move to f6 attacks that queen, but it loses at once. White takes on h7 with check, Black has to capture the queen, and the bishop gives checkmate on g6. Black should have moved the bishop to g7 instead, to make room for the king.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -160041,8 +160041,8 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "White aims to continue the direct assault on the Black king, often with moves like gxh7+ followed by bringing the h1-Rook into the attack. The primary goal is to checkmate or win decisive material before Black can consolidate.",
-        "Black's plan revolves around using the knight on f6 to harass the white queen and create counter-threats. The goal is to survive the initial onslaught and launch a counterattack against White's own exposed king, utilizing the active Bb7 and open lines."
+        "White: Play 7.gxh7+ and let the queen go. After 7...Nxh5, which is forced, 8.Bg6 is checkmate.",
+        "Black: There is no defence here if White sees the mate. The way to avoid it was ...Bg7 on move six, which gives the king the f8-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:44:36.263Z"

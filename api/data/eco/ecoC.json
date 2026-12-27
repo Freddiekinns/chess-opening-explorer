@@ -75088,7 +75088,7 @@
     "name": "Russian Game: Modern Attack, 3...Nxe4, Main Line, 7...Bd6 8.c4",
     "scid": "C43u",
     "analysis_json": {
-      "description": "This line of the Russian Game represents a sharp, theoretical battle for central control and the initiative. White's 8.c4 immediately challenges Black's d5-pawn, leading to a dynamic and open middlegame where precise calculation and piece activity are paramount. This opening is ideal for well-prepared, tactical players who enjoy navigating complex, double-edged positions and fighting for an advantage from the very beginning.",
+      "description": "This line of the Petrov is much livelier than the opening's quiet reputation. Black has a knight in the middle and both bishops developed, all looking towards White's king. White's c4 challenges the pawn on d5, but taking it isn't simple. Black can castle and let the pawn go, because the queen then comes to h4 with threats against h2. White can also push past with c5 to chase the bishop. Black's activity is enough to keep the balance.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -75129,8 +75129,8 @@
         "Isolated Queen's Pawn (IQP) structures"
       ],
       "common_plans": [
-        "White: Increase pressure on the d5-pawn with Nc3, often leading to an exchange on d5. Control the c-file and use a space advantage to develop a queenside initiative.",
-        "Black: Solidify the center with ...c6, complete development, and use the active bishop on d6 to generate kingside counterplay. If an IQP arises, use the resulting open files for active piece play."
+        "White: Push c5 to move the d6-bishop off its attacking diagonal, or take on d5 and then challenge the e4-knight with Nc3.",
+        "Black: Castle and let White take on d5, since ...Qh4 then threatens mate on h2; or keep the centre solid with ...c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:44:21.946Z"
@@ -123400,7 +123400,7 @@
     "name": "Spanish: Modern Steinitz, Bronstein, 7.O-O Bg7 8.d5",
     "scid": "C76",
     "analysis_json": {
-      "description": "This variation of the Modern Steinitz leads to a strategically complex, semi-closed game. White's advance d4-d5 secures a space advantage and cramps Black, but also creates a long-term target. Black aims to undermine White's central control and utilize the power of the fianchettoed bishop, leading to a tense battle of maneuvering and long-term planning. This opening is ideal for patient, strategic players who enjoy fighting for space and understanding subtle positional nuances.",
+      "description": "With d5 White closes the centre and makes Black's knight move again. The result feels a lot like a King's Indian: White has more space and plays on the queenside, and Black gets ready for ...f5 to attack the pawn on e4. The bishop on g7 is shut in behind the e5-pawn for now, so Black needs that break to get some activity. White's bishop on a4 can also be traded for the one on d7. White is a little better, but the game is slow.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -123441,10 +123441,10 @@
         "The Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Expand on the queenside with a4 and b4, support the d5-pawn, and prepare for a potential kingside attack.",
-        "Black: Reroute the knight from c6 (usually to e7), challenge the center with ...f5, and create counterplay against White's d5 pawn.",
-        "White: Control the c-file after a queenside pawn exchange and pressure Black's backward d6-pawn.",
-        "Black: Activate the fianchettoed bishop by challenging White's central pawns and creating open diagonals."
+        "White: Swap the light-squared bishops with Bxd7+, which removes a useful attacker, then gain space on the queenside with c4 and a4.",
+        "Black: Reroute the c6-knight to e7, where it supports ...f5, the pawn break that attacks White's centre.",
+        "White: Later advance the b- and c-pawns against d6, and once pawns are traded there, use the c-file to get into Black's position.",
+        "Black: Prepare ...f5 with ...h6, which keeps a white knight out of g5, then add ...Nf6 to attack the e4-pawn a second time, and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:41:28.491Z"

@@ -55231,7 +55231,7 @@
       "icsbot": "Drunken King, KGA "
     },
     "analysis_json": {
-      "description": "The Tumbleweed is a highly eccentric and objectively weak sideline of the King's Gambit. By moving the king to f2, White immediately forfeits castling rights and places the monarch on a vulnerable square, aiming for a chaotic and unpredictable game where normal strategic principles are thrown out the window. This opening is for the truly adventurous player who wants to completely sidestep established theory and thrives in bizarre, unbalanced positions.",
+      "description": "The Tumbleweed is a joke opening, and a bad one. White has given up a pawn and then walks the king out to f2, which loses the right to castle and leaves the king exposed to checks. Black can check on h4 straight away or simply bring out the knights and open the centre, and either way White is in serious trouble. People play it in fast games for fun and surprise value, hoping the opponent gets careless.",
       "style_tags": [
         "Unorthodox",
         "Gambit",
@@ -55271,8 +55271,8 @@
         "Exploiting Awkward Development"
       ],
       "common_plans": [
-        "White: Consolidate the king, complete development (Nf3, d4), and use the open f-file for the rook.",
-        "Black: Immediately challenge White's king with ...Qh4+, develop rapidly (...Nf6, ...d5), and prevent White from stabilizing."
+        "White: If Black allows it, play Nf3 to cover the h4-square, then d4 to hit the f4-pawn and give the pieces some room.",
+        "Black: Check with ...Qh4+, when blocking with the g-pawn loses more material, or play ...Nf6 to threaten ...Nxe4+, and open the centre with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:34:49.442Z"
@@ -116041,7 +116041,7 @@
       "icsbot": "Minckwitz Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Minckwitz Variation is a strategic and less-traveled path in the Berlin Defense, sidestepping the famous queenless middlegame of the main line. By playing 6.dxe5, White creates an open, asymmetrical position where the focus shifts to a complex middlegame battle for central control and the initiative. This opening is well-suited for strategic players who prefer maneuvering and long-term planning over the technical demands of the 'Berlin Wall' endgame.",
+      "description": "Black meets the Berlin's usual pawn push with 5...Be7, a quieter move that keeps the queens on and gets ready to castle. White has won the pawn back on e5, where it takes the f6-square away from Black's knight. The other knight, on e4, is active but has few good squares to fall back on. White has a bit more space and easy development. Black wants to castle and break with ...d5 before White starts chasing the knight.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -116082,10 +116082,10 @@
         "Exploiting space advantage"
       ],
       "common_plans": [
-        "White: Develop with Qe2 and Re1 to challenge the e4-knight, control the open d-file, and use the space advantage to build an attack.",
-        "Black: Solidify the position with ...O-O, prepare the central ...d5 pawn break to equalize, and use the active knight on e4 to create counterplay.",
-        "White: Maneuver pieces to target Black's slightly weakened pawn structure after the exchange on e5.",
-        "Black: Complete development smoothly and aim to neutralize White's pressure before transitioning to a balanced endgame."
+        "White: Play Qe2 to chase the knight from e4, then put a rook on d1 on the half-open d-file, opposite the d7-pawn and Black's queen.",
+        "Black: Castle and play ...d5, supporting the knight on e4 and freeing the light-squared bishop.",
+        "White: Challenge the e4-knight with Nbd2, and keep the e5-pawn as a wedge that holds Black's kingside back.",
+        "Black: If the knight is attacked, drop it back to c5 and then to e6, where it blocks the e5-pawn and watches the d4- and f4-squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:05:46.695Z"

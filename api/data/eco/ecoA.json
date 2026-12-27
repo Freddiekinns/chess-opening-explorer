@@ -61935,7 +61935,7 @@
     "name": "English: Symmetrical, Two Knights, 5.g3 Bb4+",
     "scid": "A32",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English is a dynamic and highly respected system where Black immediately challenges White's fianchetto plans. The early check on b4 forces White to declare their intentions, leading to a strategically rich and flexible game. The opening is ideal for players who enjoy a sophisticated blend of positional maneuvering and sharp tactical possibilities, fighting for the initiative and control over key central squares.",
+      "description": "This line of the English opens up early. White has traded a pawn in the centre and prepares to put the bishop on g2, but Black interrupts with a check on b4. White has to pick a way to block it. Putting the knight on c3 develops a piece but allows Black to double the pawns, while the bishop on d2 invites a trade. Black gets quick, easy development and is almost ready to castle and play ...d5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -61975,10 +61975,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to complete the kingside fianchetto, control the d5-square, and use the long diagonal pressure to create an advantage.",
-        "Black seeks to disrupt White's setup, often by trading the b4-bishop to create a favorable pawn structure or by retreating to maintain tension.",
-        "A key struggle revolves around the d5-square; Black will often try to occupy or control it with a pawn or pieces.",
-        "Both sides maneuver to create favorable pawn breaks (like ...d5 for Black or e4 for White) to open lines for their pieces."
+        "White: Block with Nc3 and continue with Bg2, accepting doubled c-pawns if Black takes, in return for the bishop pair and pressure on the long diagonal.",
+        "Black: Meet Bd2 with ...Qb6, which protects the b4-bishop and attacks the knight on d4.",
+        "Black: Castle and play ...d5 quickly, before White has finished putting the bishop on g2 and castling.",
+        "White: Keep an eye on d5 with the c4-pawn and the g2-bishop, castle, and then take space with e2-e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T13:24:35.407Z"
@@ -84289,7 +84289,7 @@
       "icsbot": "Habichd; Hawk Variation, Benoni "
     },
     "analysis_json": {
-      "description": "The Hawk Variation is a rare and provocative sideline of the Benoni Defense, characterized by the surprising move 3...c4. Black immediately challenges White's central d5-pawn from the flank, aiming to create an unbalanced and complex struggle from the very beginning. This opening is perfect for creative and audacious players who enjoy steering the game into uncharted territory and posing unique problems for their opponents.",
+      "description": "In the Hawk Variation Black pushes the c-pawn past White's d-pawn to c4. The idea is to stop White from supporting the centre with a pawn on c4 and to take some space on the queenside. The drawback is that the pawn is hard to defend and lets go of the d4-square, while White is free to play e4. White has the better game with sensible moves, but the position is unusual and Black can hope to steer play away from what White knows.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -84332,9 +84332,9 @@
         "Creating Imbalances"
       ],
       "common_plans": [
-        "Black's Plan: Undermine the d5-pawn with moves like ...b5, ...Qa5, and ...e6, while developing pieces to pressure White's center and queenside.",
-        "White's Plan: Solidify the center, often with Nc3 and e4, challenging Black's setup directly.",
-        "White's Plan: Target the c4-pawn as a weakness, for example with Qd4 or by preparing b3, while using the central space advantage to control the game."
+        "Black: Undermine the d5-pawn with ...e6, or answer a knight on c3 by pinning it with ...Qa5, and support the c4-pawn with ...b5.",
+        "White: Build a big centre with Nc3 and e4, then win the c4-pawn with the bishop if Black doesn't defend it.",
+        "White: Attack the c4-pawn, for example with Qd4, while using the central space advantage to control the game."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:35:16.480Z"
@@ -144580,7 +144580,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 Qe8 8.b3",
     "scid": "A87",
     "analysis_json": {
-      "description": "The Leningrad Dutch with 7...Qe8 is a sharp and strategically complex system where Black aims to challenge White's central control with an eventual ...e5 push and launch a kingside attack. White's 8.b3 is a flexible and solid response, preparing to develop the light-squared bishop to b2 to fight for the long diagonal and restrain Black's ambitions. This opening leads to a rich, double-edged struggle, ideal for players who enjoy dynamic positions and long-term strategic battles.",
+      "description": "The Leningrad Dutch is an ambitious defence that mixes the King's Indian bishop on g7 with a pawn on f5. Black's queen on e8 supports the push ...e5 and can swing over to the kingside later. White's 8.b3 lets the queen's bishop out on b2, where it opposes its rival on the long diagonal, or on a3, where it can bother the rook on f8 once the centre opens. White has solid control, and Black gets active play and chances to attack.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -144620,10 +144620,10 @@
         "Asymmetrical Pawn Structure"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...e5 pawn break to challenge the center and liberate the position.",
+        "Black: Play ...e5, and if White trades on e5, use the pawns on e5 and f5 to gain space with ...e4.",
         "Black: Initiate a kingside attack with a pawn storm (...h6, ...g5) and piece transfers towards the king.",
         "White: Complete the queenside fianchetto with Bb2 to control the long diagonal and the critical e5-square.",
-        "White: Expand on the queenside with a3 and b4, creating space and a second front to distract Black."
+        "White: Meet ...e5 by trading pawns there and playing e2-e4 to stop Black's pawns from rolling forward, and use Ba3 to bother the rook on f8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:19:17.661Z"

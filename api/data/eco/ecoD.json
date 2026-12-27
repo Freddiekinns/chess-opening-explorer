@@ -21553,7 +21553,7 @@
     "name": "Slav: 3.Nc3 Nf6 4.e3 a6 5.Qc2",
     "scid": "D10x",
     "analysis_json": {
-      "description": "This variation of the Slav Defense is a modern and highly strategic battleground. White's 5.Qc2 is a flexible move that prepares the central advance e3-e4 while keeping pressure on the c-file, steering the game away from the main lines of the Semi-Slav. Black's ...a6 setup, characteristic of the Chebanenko Slav, aims to control the c4-square and launch queenside counterplay with ...b5, leading to a complex game where understanding pawn structures and long-term plans is paramount. This opening suits players who enjoy a nuanced, strategic fight with chances for both sides.",
+      "description": "This is the Chebanenko Slav, where Black's little move ...a6 prepares ...b5 to challenge the c4-pawn. White answers calmly with the queen on c2, which supports e3-e4 and stops Black's bishop from settling comfortably on f5. Neither side is in a hurry to fix the centre. The game is about timing: White would like to open it with e4, and Black wants to gain space on the queenside first.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -21594,8 +21594,8 @@
       "common_plans": [
         "White: Prepare and execute the e3-e4 central pawn break, often after developing with Nf3 and Bd3, to seize a space advantage.",
         "Black: Counter on the queenside with the ...b5 advance, challenging White's control of the c4-square and preparing to develop the light-squared bishop to b7.",
-        "White: Control the c-file, often recapturing on c4 with the queen, and use central dominance to create attacking chances.",
-        "Black: Maintain a solid pawn structure, complete development, and neutralize White's central pressure before seeking counterplay."
+        "White: After ...dxc4, recapture with the bishop, bring it back to d3 if ...b5 hits it, and use the free centre to play e3-e4.",
+        "Black: Play ...g6 to offer a trade of bishops on f5, or keep the solid chain with ...e6 and aim for the ...c5 break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:25:36.006Z"
@@ -56673,7 +56673,7 @@
     "name": "Semi-Slav: Noteboom, Abrahams, Main Line, 14.O-O O-O",
     "scid": "D31v",
     "analysis_json": {
-      "description": "The Noteboom Variation is a razor-sharp and highly theoretical line of the Semi-Slav, leading to a strategically complex and unbalanced middlegame. Black aggressively creates a queenside pawn majority with the b4 pawn, accepting a lag in development and ceding central space to White. This opening is perfect for ambitious, well-prepared players who enjoy double-edged positions where long-term strategic plans are interwoven with concrete tactical possibilities.",
+      "description": "The Noteboom creates one of the strangest pawn structures in chess. Black has two connected passed pawns on a5 and b4, with nothing in front of them but pieces, and White has a big centre with pawns on c4, d4 and e3. Everything depends on who gets moving first. White wants to roll the centre pawns forward and attack while the bishops point at Black's king. Black needs to hold the centre back, because in an endgame the queenside pawns can be worth a piece.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -56716,8 +56716,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute the d4-d5 pawn break to open the center, utilize the passed d-pawn, and create pressure on the b-file against Black's queenside.",
-        "Black: Consolidate the queenside, support the b4 passed pawn, complete development, and seek counterplay against White's center, often preparing the ...e6-e5 break."
+        "White: Bring the knight to d2 to prepare e3-e4, then push the centre pawns with d4-d5 or c4-c5 to open lines for the bishops.",
+        "Black: Hold the centre with ...Qc7 and ...e5, trade pieces with ...Bxf3 where it helps, and advance the a- and b-pawns once it is safe."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:35:10.843Z"
@@ -57984,7 +57984,7 @@
     "name": "QGD Tarrasch: 5.Nf3 Nc6 6.e3 Nf6 7.Be2 cxd4 8.Nxd4 Bd6 9.O-O O-O",
     "scid": "D32w",
     "analysis_json": {
-      "description": "This line of the Tarrasch Defense leads to a classic Isolated Queen's Pawn (IQP) position, one of the most strategically rich and important structures in chess. Black accepts a potential long-term pawn weakness in exchange for a central space advantage, enhanced piece activity, and attacking chances. The game becomes a dynamic struggle where Black must use the initiative to create threats, while White aims to blockade the pawn, exchange pieces, and exploit the weakness in the endgame. This opening is perfect for strategic players who enjoy dynamic positions and understand the interplay between static weaknesses and dynamic compensation.",
+      "description": "This line of the Tarrasch gives a textbook isolated pawn position. Black's pawn on d5 has no neighbours to protect it, but it takes space, and Black's pieces come out quickly and point towards White's king. White has a rock-solid position and a fine square for a knight on d4, right in front of the pawn. If pieces come off, the pawn becomes a real weakness, so White is happy to trade and Black would rather keep the tension.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -58027,10 +58027,10 @@
         "Transition to Endgame"
       ],
       "common_plans": [
-        "White: Blockade the d5-pawn (often with a knight on d4), exchange minor pieces to reduce Black's attacking potential, and steer the game towards a favorable endgame where the IQP is a clear weakness.",
-        "Black: Use the central space and active pieces (e.g., Bd6, Ne4) to launch a kingside attack. Avoid simplifying exchanges and strive to maintain the initiative to compensate for the static pawn weakness.",
-        "White: Sometimes a queenside minority attack with b4-b5 can be used to create a second weakness in Black's camp.",
-        "Black: Create threats against the white king, often involving sacrifices on h7 or f2, to justify the structural concession."
+        "White: Blockade the d5-pawn (often with a knight on d4), exchange minor pieces to reduce Black's attacking potential, and steer the game towards a favourable endgame where the IQP is a clear weakness.",
+        "Black: Put the rook on e8 and the bishop on c7 with the queen in front on d6, aiming at the h2-pawn, and avoid trades that leave only the weak d5-pawn.",
+        "White: Develop the queen's bishop with b3 and Bb2, where it supports d4 and looks towards Black's kingside once the c3-knight moves.",
+        "Black: Bring a knight to e5 or e4 to support an attack on White's king, and be ready for a bishop sacrifice on h2 if the defenders leave."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:42:23.482Z"
@@ -67896,7 +67896,7 @@
     "name": "QGD: Exchange, Main Line, 9.Nf3 Re8 10.O-O-O h6",
     "scid": "D36r",
     "analysis_json": {
-      "description": "This aggressive line of the QGD Exchange Variation is defined by White's ambitious queenside castling, creating a sharp, double-edged battle. The game becomes a race, with White launching a pawn storm against Black's king while Black must generate swift counterplay on the queenside. This opening is perfect for tactical, attacking players who thrive in complex positions where initiative is paramount.",
+      "description": "By castling queenside White turns the usually patient Exchange Variation into a race. The kings are on opposite sides, so both players can push pawns at the enemy king without exposing their own. Black's move ...h6 has given White something to aim at, since a pawn on g5 will force lines open. Black attacks White's king with the queenside pawns, can use the e4-square for a knight, and is at least equal if both sides play quickly.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -67937,8 +67937,8 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "White's Plan: Initiate a kingside pawn storm with g4-g5 to open lines against the Black king, often sacrificing material to accelerate the attack.",
-        "Black's Plan: Generate rapid queenside counterplay with moves like ...a6 and ...b5-b4 to attack White's king, while carefully defending the kingside."
+        "White: Push g2-g4, even as a pawn sacrifice, to open the g-file for the rooks and attack the h6-pawn.",
+        "Black: Advance on the queenside with ...b5 and ...a5 towards White's king, and use ...Ne4 to trade pieces and slow the attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:32:41.942Z"

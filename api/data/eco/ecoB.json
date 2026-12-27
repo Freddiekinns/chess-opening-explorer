@@ -95997,7 +95997,7 @@
     "name": "Sicilian: Taimanov, 5.Nc3 d6 6.g4",
     "scid": "B45c",
     "analysis_json": {
-      "description": "The 6.g4 variation against the Taimanov Sicilian is a highly aggressive and direct attempt by White to seize the initiative and space on the kingside. This flank attack forces an immediate, sharp confrontation, leading to unbalanced and tactically complex positions. It is perfect for aggressive players who enjoy forcing the issue early and are comfortable navigating chaotic, double-edged battles.",
+      "description": "White copies the Keres Attack, pushing the g-pawn before Black's knight has even reached f6. The idea is to gain space and make life awkward for that knight. The drawback is timing: with nothing on f6 to chase, the push is less of a threat, and it loosens White's kingside. Black can stop the pawn with ...h6 and then develop normally. White gets attacking chances, and Black gets clear targets if the attack slows down.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -96039,10 +96039,10 @@
         "Prophylaxis against Counterplay"
       ],
       "common_plans": [
-        "White: Pursue a kingside attack with g4-g5, aiming to open the g-file and pressure Black's king.",
-        "Black: Respond with a central counter-attack (e.g., ...h6 followed by ...d5) or a queenside expansion (...a6, ...b5) to create counterplay.",
-        "White: Control the center, often with Bg2 and f4, to support the flank attack and restrict Black's pieces.",
-        "Black: Exploit the weaknesses in White's kingside pawn structure, particularly the f4-square, and target the e4 pawn."
+        "White: Protect the g4-pawn with f2-f3, develop with Be3, Qd2 and O-O-O, and then use h2-h4 and g4-g5 to open lines on the kingside.",
+        "Black: Play ...h6 to hold back the g-pawn, then ...Nf6 and a central counter-attack with ...d5.",
+        "White: Control the centre, often with h3, Bg2 and f4, to support the flank attack and restrict Black's pieces.",
+        "Black: Develop with ...a6 and ...Nge7, trade knights on d4, and use the c6-square for the other knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:22:58.030Z"
@@ -107114,7 +107114,7 @@
     "name": "Sicilian: 3.Bb5+, Sokolsky, 5...Nc6 6.O-O Nf6",
     "scid": "B52j",
     "analysis_json": {
-      "description": "This variation of the Sokolsky (or Moscow) Attack leads to a highly strategic and positional game. By exchanging the light-squared bishop early, White sidesteps sharp Sicilian theory and aims to establish a Maroczy Bind-like structure with the c4 and e4 pawns, seeking a lasting space advantage. The game is ideal for patient, strategic players who enjoy maneuvering, controlling key squares (like d5), and slowly building pressure rather than engaging in immediate tactical brawls.",
+      "description": "White has traded a pair of bishops early to steer clear of the sharpest Sicilian theory, and then put a pawn on c4. Together with the e4-pawn it covers the d5-square, a set-up known as the Maróczy Bind. White's remaining bishop runs on dark squares, so it isn't blocked by its own pawns, and that is part of the appeal. Black has no weaknesses and good squares for the knights. It is usually a slow game about space.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -107154,9 +107154,9 @@
       ],
       "common_plans": [
         "White: Complete the central grip with Nc3 and d4, restricting Black's position and playing on the space advantage.",
-        "Black: Prepare and execute the ...d5 pawn break to challenge White's center and free the position.",
-        "White: Systematically develop, control the d5 square, and slowly improve the position, often looking for a favorable endgame.",
-        "Black: Develop the kingside with ...g6 and ...Bg7 to create counterplay against White's e4 pawn and central setup."
+        "Black: Prepare the ...d5 pawn break with ...e6 to challenge White's centre and free the position.",
+        "White: Put a knight on d5 once the centre has opened, and if Black trades it, recapture with a pawn to gain more space.",
+        "Black: Develop the kingside with ...g6 and ...Bg7 so that the bishop controls d4 and the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:14:03.491Z"

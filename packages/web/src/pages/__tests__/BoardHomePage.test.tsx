@@ -2,7 +2,7 @@
  * The board home page against the real position service: what a visitor reaches
  * by each way in, and that Back undoes it.
  */
-import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { act, configure, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { createRequire } from 'node:module';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -41,6 +41,10 @@ const card = {
   draw_rate: null,
   black_win_rate: null,
 };
+
+// Every miss while a findBy waits would print the whole page into its error. At
+// 5,800 elements that used up the wait, and the page had no time to change.
+configure({ getElementError: (message) => new Error(message ?? undefined) });
 
 beforeAll(async () => {
   // The tabs load on demand; compiling one can outlast a findBy on a busy machine.

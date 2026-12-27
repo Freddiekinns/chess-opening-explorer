@@ -33823,7 +33823,7 @@
     "name": "Pirc: Austrian, 5...c5 6.Bb5+ Bd7 7.e5 Ng4 8.e6",
     "scid": "B09w",
     "analysis_json": {
-      "description": "This is a hyper-aggressive and razor-sharp variation of the Austrian Attack where White gambits the e-pawn with 8.e6. The goal is to shatter Black's kingside pawn cover, expose the king, and launch a decisive attack at all costs. This opening leads to wild, tactical complications and is perfect for fearless attackers who thrive on chaos and initiative.",
+      "description": "This is one of the wildest lines of the Pirc. White has already chased Black's knight to g4 and now throws the e-pawn at e6, attacking the bishop on d7 and the pawn on f7 in one go. Black has two very different answers: take the pawn, or trade bishops on b5 and let White capture on f7 with check. Either way, Black's king usually stays in the centre. The position is roughly balanced with best play, but one slip can end the game.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -33866,9 +33866,9 @@
         "Material vs. Development"
       ],
       "common_plans": [
-        "White: After 8...fxe6, develop a swift attack with moves like Ng5, h4, and Qe2, aiming to use the open f-file to checkmate the black king.",
-        "Black: Accept the sacrifice with 8...fxe6, defend precisely against White's immediate threats, and aim to consolidate the extra material for a winning endgame.",
-        "Black: Create counterplay against White's center or queenside to distract the attacker and relieve pressure on the kingside."
+        "White: If Black takes with 8...fxe6, play Ng5 to attack the e6-pawn and use the open lines before Black can castle.",
+        "Black: Take on b5, and after exf7+ step to d7 with the king, when ...Qa5+ will hit White's knight that recaptures on b5.",
+        "Black: Once the bishops are traded and a queen check from a5 has driven White's knight back, take on d4 to open the g7-bishop's diagonal, and use the g4-knight to make threats around White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:36:18.827Z"
@@ -118594,7 +118594,7 @@
       "chronos": "Sicilian: Richter-Rauzer, Rauzer attack, 7...Be7 defence, 9...Nxd4"
     },
     "analysis_json": {
-      "description": "The Richter-Rauzer Attack is one of the most aggressive and theoretically challenging systems against the Sicilian Defense. White castles queenside and initiates a direct kingside attack with the f4 pawn push, leading to razor-sharp, double-edged positions. This opening is perfect for tactical players who are well-prepared, thrive in complex situations, and enjoy launching fierce attacks in positions with opposite-side castling.",
+      "description": "The Rauzer Attack is one of White's most dangerous weapons against the Sicilian. White castles queenside, Black castles kingside, and both sides start pushing towards the enemy king. Here Black trades knights on d4 to ease the pressure, and often follows up by bringing the queen to a5. White's queen recaptures and stands proudly in the centre, with the d6-pawn as a target. White has more space and the freer game, while Black relies on quick play against White's king.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -118635,10 +118635,10 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White's Plan: Launch a kingside pawn storm with g4-g5, aiming to open lines against the Black king. White will often sacrifice material on e6 to break through.",
-        "Black's Plan: Generate a swift counterattack on the queenside with moves like ...a6, ...b5, and ...Qa5, putting pressure on White's exposed king.",
-        "White's Plan: Control the d-file and use the queen on d4 to coordinate the attack and pressure Black's central weaknesses.",
-        "Black's Plan: Challenge White's control of the center, blockade the attacking pawns, and exchange pieces to diffuse the attack and reach a favorable endgame."
+        "White: Recapture with Qxd4, develop with Bc4 or Be2, and prepare e4-e5 to open lines while Black's queenside is still asleep.",
+        "Black: Play ...Qa5 to eye the a2-pawn and offer a queen trade later, and continue with ...Bd7-c6 to press the e4-pawn.",
+        "White: Use the d1-rook and the queen to tie Black to the d6-pawn, and add f4-f5 to attack the e6-pawn.",
+        "Black: Ask the g5-bishop with ...h6 to decide between a trade and a retreat, and put a rook on the c-file against White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:13:30.943Z"
@@ -130230,7 +130230,7 @@
     "name": "Sicilian: Dragon, Yugoslav, Old Main Line, 11.Bb3 Rac8",
     "scid": "B78s",
     "analysis_json": {
-      "description": "The Yugoslav Attack is the ultimate test of fire in the Sicilian Dragon, leading to ferocious, double-edged positions. With opposite-side castling, the game becomes a thrilling race to deliver checkmate, where both sides must attack relentlessly. This opening is perfect for fearless, tactical players who thrive on complex calculations and are willing to memorize extensive theory to navigate the razor-sharp lines.",
+      "description": "The Yugoslav Attack is the critical test of the Sicilian Dragon, and it leads to a race. White has castled queenside and will push the h-pawn at Black's king. Black has put the queen on a5 and a rook on c8, so the pieces are lined up against White's king, with the bishop on g7 supporting them from far away. Neither side has much time to spare. Games in this line are often settled by a sacrifice.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -130275,8 +130275,8 @@
       "common_plans": [
         "White: Launch a kingside pawn storm with h4-h5 and g4, aiming to open the h-file for a decisive attack against the Black king.",
         "Black: Counterattack on the queenside via the c-file, often involving the classic exchange sacrifice ...Rxc3 to shatter White's pawn structure and expose the king.",
-        "White: Reposition the queen to e1 or h2 to support the attack and avoid exchanges on the d-file.",
-        "Black: Utilize the power of the g7 'Dragon' bishop along the long diagonal for both attack and defense."
+        "White: Tuck the king away with Kb1, which sets up Nd5: if the queens then come off on d2, the knight takes on e7 with check unless Black has guarded that pawn.",
+        "Black: Bring a knight to c4 with ...Ne5-c4 to attack the queen and the e3-bishop, so that White must give up the b3-bishop for it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:12:13.308Z"

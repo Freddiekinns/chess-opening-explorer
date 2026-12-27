@@ -4419,7 +4419,7 @@
       "icsbot": "Brandics Gambit, Nimzovich Defense "
     },
     "analysis_json": {
-      "description": "The Brandics Gambit is a rare and provocative sideline within the Nimzowitsch Defense, characterized by the subtle waiting move 3...a6. Black preemptively controls the b5 square, preparing queenside expansion with ...b5, often at the cost of ceding central space and initiative to White. This opening is designed for creative and unconventional players who thrive in unique, strategically complex positions and enjoy posing unfamiliar problems to their opponents from the very beginning.",
+      "description": "The Brandics Gambit is a curious idea. With the pawns facing each other in the centre, Black plays the quiet ...a6 and lets White choose what to do. If White takes on d5, the attacked knight jumps to b4 and Black tries to win the pawn back. The small a-pawn move also keeps White's pieces off b5. It costs time, though, and White is comfortably better after taking the pawn and developing quickly. It works best as a surprise.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -4459,8 +4459,8 @@
         "Long-term Compensation"
       ],
       "common_plans": [
-        "White: Seize a central space advantage with the e4-d4 pawn duo, develop rapidly, and attempt to punish Black's slow third move before counterplay can be organized.",
-        "Black: Prepare queenside expansion with ...b5 to undermine White's center, often fianchettoing the light-squared bishop to b7, and create counterplay against White's central pawns."
+        "White: Take with exd5 and, after ...Nb4, protect the pawn with Bc4 and develop fast with Nf3 and O-O.",
+        "Black: After exd5, play ...Nb4 and ...Nf6 to win the d5-pawn back; if White leaves the centre alone, take with ...dxe4 and develop the bishop to f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:51:09.912Z"
@@ -32292,7 +32292,7 @@
     "name": "Pirc: Classical, 5.Be2 O-O 6.O-O c6 7.a4 Nbd7",
     "scid": "B08s",
     "analysis_json": {
-      "description": "This variation of the Pirc Defense is a highly solid and strategic system for Black. By delaying the central confrontation, Black creates a flexible, resilient structure, aiming to absorb White's initial space advantage and launch a counter-attack later. This opening is ideal for patient, strategic players who excel at understanding pawn breaks and maneuvering in slightly cramped but dynamic positions.",
+      "description": "This is a quiet and sturdy form of the Pirc Defence. Black has let White build a centre with pawns on d4 and e4 and is now ready to challenge it with ...e5. White's a4 was played to stop Black from gaining space with ...b5. White has more room, but Black has no weaknesses. The game usually turns on how White handles that e-pawn: swap pawns when it arrives, keep the tension, or push to e5 first and stop it altogether.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -32333,10 +32333,10 @@
         "Prophylaxis against White's space"
       ],
       "common_plans": [
-        "White: Expand on the queenside with b4, maintain central control, and prepare for a potential kingside attack.",
-        "Black: Prepare and execute the liberating ...e5 pawn break to challenge the center.",
-        "Black: Initiate queenside counterplay with moves like ...a5, ...b5, and ...Qa5.",
-        "White: Restrain Black's plans by controlling the e5-square and developing pieces to optimal squares."
+        "White: Develop with h3, which keeps Black's pieces off g4, and Be3. When Black's e-pawn challenges the centre, swap pawns there and bring a rook to d1 to work on the d-file.",
+        "Black: Prepare and execute the liberating ...e5 pawn break to challenge the centre.",
+        "Black: Back up the e-pawn with ...Qc7 and ...Re8, so that exchanges in the centre help Black's pieces into the game.",
+        "White: Alternatively, gain space at once with e5, driving the f6-knight away before Black has freed the position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:28:15.898Z"

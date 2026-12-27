@@ -31623,7 +31623,7 @@
       "icsbot": "Wade Gambit, English "
     },
     "analysis_json": {
-      "description": "The Wade Gambit is a rare and highly aggressive flank attack against the Dutch Defense. White immediately sacrifices a pawn with 2.g4 to rip open the kingside, challenge Black's setup, and create sharp, tactical complications. This opening is ideal for creative, risk-taking players who thrive on initiative and enjoy launching early attacks to surprise their opponents.",
+      "description": "The Wade Gambit throws the g-pawn forward on move two. If Black takes it, White hopes to open the h-file for the rook with h3 and to put a bishop on g2, where it has a long open diagonal. White does get some activity for the pawn, but the push also loosens White's own kingside. Black can accept it safely or decline by building a centre with ...d5. It's rarely seen, and its main strength is surprise.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -31665,8 +31665,8 @@
         "King Hunt"
       ],
       "common_plans": [
-        "White: After ...fxg4, play h3 to open the h-file for the rook, develop pieces rapidly towards the kingside, and launch a direct attack on the Black king.",
-        "Black: Accept the gambit and try to consolidate the extra pawn. Develop pieces to defend the kingside while seeking counterplay in the center with moves like ...d5 or ...e5 to undermine White's attack."
+        "White: After ...fxg4, play h3 to open the h-file for the rook, then develop with Bg2 and Nc3 to aim at d5.",
+        "Black: Take with ...fxg4, and if White offers more with the h-pawn, push ...g3 to keep the h-file closed or build a strong centre with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:13:06.365Z"
@@ -37235,7 +37235,7 @@
       "icsbot": "Romanishin Gambit, English "
     },
     "analysis_json": {
-      "description": "The Romanishin Gambit is a dynamic and ambitious response to the English Opening, where Black immediately challenges White's queenside control. By offering a pawn with ...b5, Black aims to seize the initiative, open lines for their pieces, and create long-term structural imbalances. This opening is perfect for creative and aggressive players who enjoy complex, double-edged positions and are not afraid to take calculated risks to fight for a win.",
+      "description": "This gambit is named after the Ukrainian grandmaster Oleg Romanishin. Black offers a queenside pawn to take White out of the usual quiet English. White can capture on b5 and then attack the pawn that takes back by moving the knight to d4. That wins a pawn but costs time, and Black gets an open a-file and a strong centre. Many players prefer to protect c4 with b3 instead, when Black puts a bishop on b7, opposite White's on g2.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -37279,10 +37279,10 @@
         "Creating Imbalances"
       ],
       "common_plans": [
-        "For Black: After cxb5 axb5, use the open a-file for the Rook, pressure White's queenside, and fight for control of the d5 square to generate compensation.",
-        "For White: Accept the gambit with cxb5 and try to consolidate the extra pawn while neutralizing Black's initiative, or decline with b3 or d4 to maintain a solid structure.",
-        "For Black: Develop pieces rapidly to exploit open lines and create immediate threats against White's setup.",
-        "For White: Complete development, control the center, and look to exploit the potential weaknesses in Black's pawn structure in the long run."
+        "Black: After cxb5 axb5, let White's knight spend time winning the b5-pawn, and build a centre with ...d5 and ...c5 while the a8-rook works on the open a-file.",
+        "White: Accept with cxb5, then play Nd4, which attacks b5 and opens the g2-bishop's diagonal towards the a8-rook; or decline with b3 and stay solid.",
+        "Black: If White declines, oppose the g2-bishop with ...Bb7, castle and challenge the centre with ...c5.",
+        "White: After declining with b3, take space with d4, castle and test the b5-pawn with a4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:43:33.205Z"
@@ -75968,7 +75968,7 @@
       "ct": "Pterodactyl Defense, Central"
     },
     "analysis_json": {
-      "description": "The Benoni Pterodactyl is a sharp and provocative hypermodern defense where Black immediately challenges White's classical center. The signature move 4...Qa5+ aims to disrupt White's development and create immediate dynamic imbalances, leading to a complex and double-edged struggle. This opening is perfect for creative and aggressive players who thrive in unconventional positions and enjoy fighting against a space advantage with active counterplay.",
+      "description": "The Benoni Pterodactyl is an offbeat answer to the queen's pawn. Black prepares to work along the long diagonal with the bishop on g7, strikes with the c-pawn, and once White has pushed past with d5, gives check with the queen on a5. The check is meant to disturb White's development, but White can block with the bishop and carry on. White has much more space and the better game. Black's hope is that the unusual positions cause problems over the board.",
       "style_tags": [
         "Dynamic",
         "Aggressive",
@@ -76010,8 +76010,8 @@
         "Space vs. Initiative"
       ],
       "common_plans": [
-        "For Black: Prepare the ...b5 pawn break to undermine White's queenside, pressure the d5-pawn, and activate the g7-bishop.",
-        "For White: Solidify the central space advantage, restrain Black's ...b5 break, and often launch a kingside attack with moves like f2-f4."
+        "Black: If a bishop blocks the check, drop the queen back to b6 to eye b2, but don't take it once White has a knight on c3, because a rook on the b-file then traps the queen. Then play ...d6 and ...Nf6 and challenge the d5-pawn with ...e6.",
+        "White: Block with Bd2, develop with Nc3, Nf3 and Be2, and castle; then use the extra space to push on the kingside with the e- and f-pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:38:33.809Z"
@@ -90001,7 +90001,7 @@
       "icsbot": "Lazard Gambit; Maddigan Gambit "
     },
     "analysis_json": {
-      "description": "The Lazard Gambit is a sharp and provocative response to White's flexible 2.Nd2 setup. Black immediately challenges the center by sacrificing the e-pawn to seize the initiative, disrupt White's coordination, and create a dynamic, unbalanced game. This opening is perfect for aggressive players who enjoy taking calculated risks to dictate the flow of the game from the outset.",
+      "description": "The Lazard Gambit offers a pawn on move two, taking advantage of the slightly clumsy knight on d2. If White takes on e5, Black's knight goes to g4 to win the pawn back. There is a famous trap here. If White tries to chase the knight with the h-pawn, it jumps to e3 and attacks the queen, and capturing it allows mate on g3. White does fine by developing calmly and letting the pawn go.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -90042,8 +90042,8 @@
         "Exploiting Tempo"
       ],
       "common_plans": [
-        "Black's Plan: After 3.dxe5 Ng4, Black aims to regain the pawn, develop pieces rapidly to active squares like c5 and f5, and launch an attack against White's position before it can consolidate.",
-        "White's Plan: White accepts the gambit, defends the e5 pawn (often with Nf3 and Be2), completes development, and seeks to neutralize Black's initiative to convert the material advantage in the middlegame or endgame."
+        "Black: After 3.dxe5 Ng4, win the pawn back with ...Nc6 and ...Ngxe5, then develop the f8-bishop and castle.",
+        "White: After 3.dxe5 Ng4, play 4.Ngf3 and finish developing with g3 and Bg2. Avoid 4.h3, which loses to 4...Ne3, because 5.fxe3 Qh4+ leads to mate."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:17:38.731Z"

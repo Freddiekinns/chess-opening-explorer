@@ -22218,7 +22218,7 @@
     "name": "French: Chatard-Alekhine, Maroczy, 7.Qg4 Bxg5",
     "scid": "C13o",
     "analysis_json": {
-      "description": "This is a highly aggressive and double-edged line where White initiates a fierce kingside attack by opening the h-file. Black accepts the challenge, ceding the bishop pair to defuse immediate threats, aiming to launch a decisive counter-attack on the queenside. The resulting middlegames are sharp, tactical, and a race to see whose attack lands first, making it ideal for combative players who excel in complex, unbalanced positions.",
+      "description": "This is one of the sharpest ways to meet the French. Black has just taken the bishop on g5, and White's h-pawn will take back, opening the h-file for the rook on h1. With White's queen already on g4, Black's king will struggle to find a safe place on the kingside. Black needs to break up White's centre with ...c5 before the attack arrives. White is better with accurate play, but Black's position is tougher than it looks.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -22259,10 +22259,10 @@
         "Opposite-Side Castling"
       ],
       "common_plans": [
-        "White: Castle queenside, use the h-file for a rook lift (e.g., Rh3-g3), and coordinate pieces for a direct assault on the black king.",
-        "Black: Undermine White's center with ...c5, develop queenside pieces, create counterplay on the c-file, and defend the kingside tenaciously.",
-        "White: Prevent or control Black's ...c5 pawn break to maintain central stability.",
-        "Black: Often keeps the king in the center or prepares to flee to the queenside if the kingside pressure becomes too intense."
+        "White: Recapture with hxg5, then push g6 to open more lines, with the h1-rook bearing down on h7.",
+        "Black: Hit the centre with ...c5, and when White's g-pawn advances, reply ...f5 to gain time on the queen and keep the kingside from opening up.",
+        "White: Develop with Nf3 and castle queenside, keeping d4 protected so that the centre holds when Black attacks it.",
+        "Black: Leave the king in the centre for now and bring the d7-knight back to f8, where it guards h7 and e6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:54:32.993Z"
@@ -82646,7 +82646,7 @@
     "name": "Scotch: 4.Nxd4 Bc5 5.Nb3 Bb6 6.a4 a6",
     "scid": "C45q",
     "analysis_json": {
-      "description": "This variation of the Scotch Game is a modern and strategically rich battleground. White's 6.a4 aims to gain space on the queenside and challenge Black's active bishop, while Black's solid 6...a6 response secures the bishop and prepares for a fight for central control. The resulting positions are typically open and dynamic, offering chances for both sides and rewarding players who can blend strategic planning with tactical alertness.",
+      "description": "White's knight has chased the bishop from c5 to b6, and the push a4 threatened to chase it again and trap it. Black's ...a6 gives the bishop a safe square on a7, so nothing is lost. White has the only pawn in the centre and a little more space. Black has easy development and a bishop aimed at f2. Both sides can choose where to castle, and White quite often goes to the queenside, which makes the game livelier.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -82687,9 +82687,9 @@
         "The role of the light-squared bishops"
       ],
       "common_plans": [
-        "White: Develop with Nc3 and Be3, followed by playing a5 to challenge the b6-bishop. White aims to use a space advantage to control the center and launch an attack.",
-        "Black: Develop with ...Nf6 and ...O-O, putting pressure on White's e4-pawn. Black will use the b6-bishop to control key diagonals and seek counterplay against White's center.",
-        "Both sides often maneuver to control the critical d5-square, which can dictate the flow of the middlegame."
+        "White: Develop with Nc3 and Qe2, then offer a trade of bishops with Be3 and castle queenside.",
+        "Black: Develop with ...Nf6, ...d6 and ...O-O, then press on the e4-pawn with ...Re8. If White's a-pawn advances again, tuck the bishop away on a7.",
+        "Both: Watch the d5-square. White would like a knight there to bother the b6-bishop, and Black can cover it with ...d6 and ...Be6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:23:40.272Z"
@@ -94258,7 +94258,7 @@
       "icsbot": "Hein Countergambit, Evans "
     },
     "analysis_json": {
-      "description": "The Hein Countergambit is a bold and ambitious reply to the romantic Evans Gambit, immediately challenging White's central intentions. Instead of accepting the pawn, Black strikes back with ...d5, leading to a sharp, tactical melee where the initiative is paramount. This opening is perfect for aggressive, creative players who are comfortable navigating complex, double-edged positions and are willing to fight fire with fire.",
+      "description": "The Hein Countergambit answers one gambit with another. Instead of taking the pawn on b4, Black hits back in the centre with ...d5 and attacks the bishop on c4. White's best reply is to take on d5 with the pawn, which attacks the knight on c6, and then to castle quickly. Grabbing the bishop on c5 is tempting, but Black simply takes the one on c4 in return and stands well. With good play White keeps a small edge.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -94301,8 +94301,8 @@
         "Exploiting an Exposed King"
       ],
       "common_plans": [
-        "White: Accept the central challenge with exd5, aiming to exploit the open e-file, pressure the e5-pawn, and punish Black for neglecting development.",
-        "Black: Recapture on d5, maintain the initiative with active piece play, and prevent White from consolidating their position, often by creating threats against the f2-pawn or the uncastled white king."
+        "White: Take with exd5, meet ...Nxb4 with O-O, and then go after the e5-pawn, which is hard for Black to defend.",
+        "Black: After exd5, play ...Nxb4 and win back the d5-pawn by adding ...Nf6, then castle before White's lead in development counts."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:21:20.349Z"

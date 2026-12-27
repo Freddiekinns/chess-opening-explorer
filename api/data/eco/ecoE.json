@@ -27477,7 +27477,7 @@
     "name": "Queen's Indian: Capablanca, 6.Bd2 c5",
     "scid": "E16e",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian is a direct and ambitious challenge to White's central control. By playing 6...c5, Black immediately creates tension and is often willing to accept an Isolated Queen's Pawn in exchange for dynamic piece play and initiative. The resulting positions are strategically rich and complex, revolving around the themes of central control, pawn structure, and the activity of the fianchettoed bishops. It suits players who enjoy dynamic, strategic battles and have a good understanding of IQP positions.",
+      "description": "Black meets the Queen's Indian fianchetto with a check on b4 and then supports the bishop with ...c5 instead of trading it at once. If White takes the bishop, Black recaptures with the c-pawn and gets a pawn on b4 that takes the c3-square away from White's knight. That pawn cramps White a little, but it can also become a target. White has more of the centre and a small edge, and Black has easy development and a strong bishop on b7.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -27518,10 +27518,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "For Black: Embrace an Isolated Queen's Pawn after ...bxc5, using the pawn to support active pieces and generate an attack. The open b-file for the rook is also a key asset.",
-        "For White: After 7.dxc5, aim to blockade Black's isolated d-pawn, control the weak d5 square, and methodically convert the long-term structural advantage.",
-        "For Black: Exchange on d2 with 7...Bxd2+ to trade off a key piece, followed by recapturing on c5 to fight for the center with a more balanced pawn structure.",
-        "For White: Maintain the central tension with 7.O-O, complete development, and prepare to challenge Black's control of the e4-square and the long diagonal."
+        "Black: After 7.Bxb4 cxb4, support the advanced pawn with ...a5, since it keeps White's queenside knight off its best square, and set up the centre with ...d6 and ...e5.",
+        "White: Take on b4, develop with Nbd2 and O-O, and then play a3 to challenge the advanced pawn and open the a-file.",
+        "Black: If White castles instead, trade with ...Bxd2 and ...cxd4 to swap pieces and reach a comfortable position with ...O-O and ...d6.",
+        "White: Keep the tension with 7.O-O, and use the pawns on c4 and d4 to hold more space while the g2-bishop opposes its rival on b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:18:50.442Z"
@@ -77578,7 +77578,7 @@
     "name": "King's Indian: Averbakh, 7.d5 e6 8.Qd2 exd5 9.exd5",
     "scid": "E75g",
     "analysis_json": {
-      "description": "The Averbakh Variation with 9.exd5 leads to a highly strategic and complex middlegame. White secures a significant space advantage with the d5 pawn, aiming to slowly squeeze Black and restrict their pieces. Black, in turn, must play precisely to generate counterplay, typically by challenging White's center or expanding on the queenside. This opening is perfect for patient, strategic players who enjoy maneuvering in semi-closed positions and understanding the long-term implications of pawn structures.",
+      "description": "The Averbakh Variation with 9.exd5 gives a quieter kind of Benoni. Both sides have swapped their e-pawns, so the e-file is open and the pawns face each other almost symmetrically. White's pawn on d5 takes space and leaves Black's pieces a little short of room, while Black hopes that exchanges and an active rook on e8 will make up for it. White still has to bring out the king's knight and castle, so Black should use the next few moves to get active.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -77619,10 +77619,10 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White aims to consolidate the center, often with Nf3 and O-O, and then use the space advantage to launch a queenside attack with a3 and b4 to prevent Black's counterplay.",
-        "Black's main plan is to create counterplay against White's extended center. This is often achieved by playing ...Re8 to pressure the e-pawn, followed by preparing the ...a6 and ...b5 pawn break to open lines on the queenside.",
-        "White often plays h3 to prevent ...Ng4, securing the g5 bishop and maintaining control over key squares.",
-        "Black frequently repositions pieces to challenge White's structure, such as maneuvering the knight from d7 to b6 to attack the d5 pawn."
+        "White: Finish developing with Nf3 and O-O, contest the open e-file with Rfe1, and then use the extra space to play a3 and b4 against the c5-pawn.",
+        "Black: Take the open e-file with ...Re8 and swap a pair of minor pieces, for example with ...Bg4 once White's king's knight is developed, since Black has less room to move.",
+        "White: Play h3 to keep Black's bishop and knight out of g4, so that the bishop on g5 can drop back to e3 without being chased.",
+        "Black: Develop with ...Nbd7 and prepare ...a6 and ...b5 to chip at the c4-pawn that holds up White's d5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:25:28.899Z"

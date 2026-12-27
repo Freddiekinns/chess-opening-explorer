@@ -33976,7 +33976,7 @@
       "chronos": "Centre game, Kieseritsky variation"
     },
     "analysis_json": {
-      "description": "The Kieseritzky Variation is a sharp and provocative counter-gambit where Black immediately challenges White's aggressively placed bishop. This line steers the game into highly tactical and concrete territory, with Black sacrificing a pawn to disrupt White's plans and fight for the initiative. It is an opening for daring, creative players who thrive in complex, imbalanced positions and enjoy seizing the attack from the get-go.",
+      "description": "Black has held on to the extra pawn on d4 with ...c5 and now lashes out with ...b5, attacking the bishop on c4. The move offers a pawn, but it is really a trap: if White grabs it with the bishop, Black's queen checks on a5 and wins the bishop. White does much better to step forward to d5, where the bishop attacks the rook on a8 and looks at f7. Black is badly behind in development, so White stands clearly better with accurate play.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -34017,8 +34017,8 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "White: Accept the gambit with 5.Bxb5, aiming to consolidate the material advantage while navigating Black's tactical threats like ...Qa5+. Focus on rapid development and exploiting Black's structural weaknesses.",
-        "Black: Generate immediate counterplay for the sacrificed pawn, often with ...Qa5+ to regain the piece or disrupt White. Use open lines for rapid piece development (...Nc6, ...Nf6) to create lasting pressure against White's position."
+        "White: Avoid 5.Bxb5, which loses a piece to ...Qa5+. Play 5.Bd5 instead, hitting the a8-rook, then castle and open the centre with c2-c3.",
+        "Black: Hope for 5.Bxb5 Qa5+. Otherwise cover the rook with ...Nc6 and catch up in development with ...Nf6, challenging the bishop on d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:56:55.155Z"
@@ -63262,7 +63262,7 @@
       "icsbot": "Gunderam Gambit "
     },
     "analysis_json": {
-      "description": "The Gunderam Gambit is a rare and highly aggressive response, characterized by Black's audacious 3...f5 thrust. This move immediately challenges White's central control and seeks to create tactical chaos, but it comes at the cost of severely weakening Black's own king position and falling behind in development. This opening is best suited for creative, tactical players who thrive on surprising their opponents and are comfortable navigating sharp, double-edged positions.",
+      "description": "The Gunderam Gambit is a rare and risky try. Black has already put the queen on e7 to protect the e5-pawn, even though it blocks the king's bishop there, and now throws the f-pawn forward as well. White's bishop on c4 looks straight down the opened diagonal towards g8, so Black will struggle to castle kingside. If White develops sensibly, Black does not get enough for the weaknesses. It works best as a surprise in fast games.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -63305,9 +63305,9 @@
       ],
       "common_plans": [
         "White: Accept the gambit with 4. exf5, then focus on rapid development (d4, Nc3, O-O) to exploit Black's exposed king and structural weaknesses.",
-        "White: Decline the gambit with 4. d4, seizing the center and highlighting Black's awkward queen on e7 and weakened f-pawn.",
-        "Black: Create immediate chaos by opening the f-file for the rook and challenging White's central pawn on e4.",
-        "Black: After 4. exf5, strike back in the center with ...d5 to open lines and prevent White from easily consolidating."
+        "White: Strike in the centre with 4. d4, hitting the e5-pawn and showing up Black's awkward queen on e7.",
+        "Black: If White castles at once, take on e4 to hit the knight on f3 and open the f-file for a rook, then develop with ...Nf6 and prepare ...d5 with ...c6.",
+        "Black: After 4. exf5, strike back in the centre with ...d5 to open lines and prevent White from easily consolidating."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:47:10.318Z"

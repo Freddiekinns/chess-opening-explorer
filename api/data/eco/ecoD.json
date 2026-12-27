@@ -510,7 +510,7 @@
       "icsbot": "Nimzovich Attack, BDG "
     },
     "analysis_json": {
-      "description": "The Nimzowitsch Attack is a highly aggressive and sharp line within the Blackmar-Diemer Gambit. White immediately escalates the pressure with 7.Ne5, targeting the f7-square and challenging Black's fianchetto setup, aiming for a swift kingside assault. This opening leads to a tactical melee where White plays for a quick knockout, making it ideal for daring, attacking players who thrive on initiative and are comfortable with sacrificial play.",
+      "description": "In the Blackmar-Diemer White gives up a pawn for fast development and an open line for the rook on the f-file. Here Black has chosen the solid set-up with the bishop on g7, and White jumps in with a knight to e5, joining the bishop on c4 in looking at f7. The threat is real, so Black should castle at once. After that White has activity but no clear breakthrough, and the extra pawn gives Black the better chances.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -551,10 +551,10 @@
         "Targeting Weak Squares"
       ],
       "common_plans": [
-        "White plans to castle kingside, play Qe2 to prepare an attack on the h-file or support a sacrifice on f7, and use the open f-file for the rook. The primary goal is a direct mating attack.",
-        "Black's main plan is to survive the initial onslaught by castling (7...O-O is the main move), challenging the Ne5, and completing development. Black aims to neutralize White's initiative, consolidate the position, and convert the extra pawn in the endgame.",
-        "White often continues the attack with moves like O-O, and sometimes a further sacrifice with Bxf7+ followed by Ng6+ to rip open the Black kingside.",
-        "Black may seek counterplay by challenging White's center with ...c5 or developing the queenside knight to c6 to control key squares."
+        "White: Castle to put the rook on the half-open f-file, and trade knights if Black plays ...Nc6. Against ...c6 or ...Nbd7, drop the c4-bishop back to b3, where it still aims at f7, and prepare Bh6 with Bg5 and Qd2.",
+        "Black: Castle at once to cover the f7-pawn, then challenge the e5-knight with ...Nbd7 and trade pieces.",
+        "White: After ...Nbd7, put pressure on the f6-knight with Bg5, since it is the main defender of Black's king, and keep the light-squared bishop on the a2-g8 diagonal.",
+        "Black: Block the c4-bishop with ...c6 and a knight on d5, or hit the d4-pawn with ...c5 once the king is safe."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:00:49.497Z"
@@ -28322,7 +28322,7 @@
     "name": "Slav: Exchange, 8.Bb5 Nd7",
     "scid": "D14p",
     "analysis_json": {
-      "description": "This variation of the Exchange Slav moves away from the typically tranquil and drawish character of the main lines. White's 8.Bb5 introduces immediate positional tension, challenging Black's setup and fighting for control of the critical e5-square. The resulting game is a highly strategic and nuanced affair, revolving around subtle piece maneuvering, prophylaxis, and long-term planning. It is ideal for patient, strategic players who excel at understanding deep positional concepts and accumulating small advantages.",
+      "description": "The Exchange Slav has a sleepy reputation, but 8.Bb5 puts a real question. The bishop attacks the knight on c6, and Black's other knight has gone to d7 to back it up and to keep White's knight out of e5. The pawns are perfectly balanced and there is one open file, the c-file. Small things decide such games: who gets a rook to c1 or c8 first, and whose knight finds the better square on the queenside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -28363,10 +28363,10 @@
         "Prophylactic thinking"
       ],
       "common_plans": [
-        "White aims to complete development with O-O and place pressure on Black's structure, often with moves like Qa4 and Rc1, looking to exploit the pin on the d7-knight.",
-        "Black seeks to break the pin with ...a6, reroute the d7-knight (often to b6), and complete development with ...Be7 and ...O-O, aiming for full equality and control of the c-file.",
-        "Both sides maneuver to control the open c-file and key central squares, often leading to a complex endgame where small advantages can be decisive.",
-        "A long-term plan for either side can involve a queenside minority attack to create a passed pawn or structural weaknesses."
+        "White: Castle, put a rook on c1, and trade on c6 if Black has to take back with the pawn, which leaves a weak c-pawn on the open file.",
+        "Black: Play ...Rc8 so that a trade on c6 can be met by the rook, ask the bishop with ...a6, and complete development with ...Be7 and ...O-O.",
+        "White: Drop the bishop back to d3 to trade off Black's f5-bishop, and recapture there with the queen to connect the rooks.",
+        "Black: Once White's bishop has stepped back, reroute the d7-knight to b6 and c4, where it attacks the b2-pawn and blocks the c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:02:30.728Z"

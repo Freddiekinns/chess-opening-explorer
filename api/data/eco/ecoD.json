@@ -53113,7 +53113,7 @@
       "chronos": "QGD: Stonewall variation"
     },
     "analysis_json": {
-      "description": "The Stonewall Variation is a highly strategic and rigid system where Black establishes a formidable pawn barrier on the light squares (c6-d5-e6-f5). This setup aims to seize central control, restrict White's pieces, and often serves as a launchpad for a kingside attack. It's a double-edged opening that suits patient, strategic players who enjoy maneuvering battles and understand the long-term consequences of pawn structures.",
+      "description": "In the Stonewall, Black's pawns on c6, d5, e6 and f5 form a solid wall and give the knight on e4 a strong post. The set-up is easy to learn and hard to break, and Black can often turn it into a kingside attack. It has two well-known drawbacks: the e5-square can no longer be guarded by a pawn, and the bishop on c8 sits behind its own wall. White usually plays round these weaknesses and tries to chase the knight from e4.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -53155,8 +53155,8 @@
         "The problem of the 'bad' bishop"
       ],
       "common_plans": [
-        "Black's Plan: Solidify the center, prepare a kingside attack often involving ...g5-g4, and try to solve the problem of the light-squared bishop, often via ...b6 and ...Ba6.",
-        "White's Plan: Control and occupy the weak e5 square with a knight, challenge Black's pawn chain with moves like b3 and c5, and seek to exchange pieces to exploit Black's structural weaknesses in the endgame."
+        "Black: Develop with ...Bd6 and ...O-O, then bring the queen or a rook over to the kingside. Free the c8-bishop with ...b6 and ...Bb7 or ...Ba6.",
+        "White: Castle first, then put a knight on e5 and play f3 to drive Black's knight away. Prepare Ba3 with b3 and a4, so that the a1-rook protects the bishop, and exchange the dark-squared bishops."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:17:06.897Z"
@@ -102098,7 +102098,7 @@
     "name": "QGD: Orthodox, Swiss, 8.c5",
     "scid": "D63",
     "analysis_json": {
-      "description": "The Swiss Variation with 8.c5 is a strategic and space-grabbing approach against the Queen's Gambit Declined. White immediately clamps down on the queenside, aiming to restrict Black's development and create a long-term structural advantage. The game becomes a tense, maneuvering battle where Black must find creative ways to generate counterplay, often by challenging the advanced c5-pawn. This opening is ideal for patient, strategic players who enjoy accumulating small advantages and fighting over positional themes.",
+      "description": "White's push to c5 changes the character of this Queen's Gambit. Instead of keeping the tension in the centre, White gains space on the queenside and gives Black's pieces less room. The price is that White's c-pawn no longer attacks d5, so Black is freer to act in the centre. Black's most natural tries are to nibble at the c5-pawn with ...b6 or to prepare ...e5. The struggle is slow at first, but it can change quickly once one of those breaks arrives.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -102138,10 +102138,10 @@
         "Restricting Counterplay"
       ],
       "common_plans": [
-        "White: Solidify the queenside with b4, control the b6 square, and use the space advantage to restrict Black's pieces. The plan often involves slow maneuvering to improve piece placement before deciding on a central or kingside action.",
-        "Black: Challenge White's c5-pawn, typically with the ...b6 pawn break. Reroute pieces (e.g., ...Ne8) to prepare for central breaks like ...e5 or to create kingside counterplay with ...f5.",
-        "White: If Black focuses on the queenside, White can use their better-coordinated pieces to build up an attack on the kingside.",
-        "Black: Aim to solve the problem of the 'bad' light-squared bishop, either by trading it or finding an active role for it after achieving a pawn break."
+        "White: Support the c5-pawn with b4, then finish with Bd3 and O-O so that the kingside is ready before Black opens the centre.",
+        "Black: Play ...c6 to steady the centre, then challenge the chain with ...b6 or strike with ...e5.",
+        "White: Meet ...b6 by exchanging pawns there. If Black recaptures with the c-pawn, the rook on c1 gets to the open c-file first.",
+        "Black: Solve the problem of the c8-bishop with ...b6 and ...Bb7, or use the ...e5 break to open its diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:31:43.883Z"

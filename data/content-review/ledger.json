@@ -65974,5 +65974,65 @@
     "verdict": "fixed",
     "contentHash": "edb22d6fe64899c5",
     "notes": "Plan 1 aimed at f7 and d6 without a line and neither plan named ...Nxe4 or Bd3."
+  },
+  "rnbqkb1r/ppp2ppp/3p4/4P3/4n3/5N2/PPPN1PPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "b169f063ab3fd506",
+    "notes": "Plans 3 and 4 were generic, castling was written 0-0 and prefixes were missing."
+  },
+  "r4rk1/2qbbppp/p2p1n2/np2p3/3PP3/5N1P/PPBN1PP1/R1BQR1K1 w - - 1 14": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "2c46964c89101d3f",
+    "notes": "Plan 1 suggested f2-f4, which White's f3-knight blocks, and plan 4 was generic; the pressure on the c2-bishop was missing."
+  },
+  "r1bq1rk1/1ppnbppp/p3pn2/2Pp2B1/3P4/2N1PN2/PP3PPP/2RQKB1R b K - 0 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "4c47750ba547a02a",
+    "notes": "Plan 2 used ...f5 with a knight reroute that does not fit the position and plan 3 was generic; ...c6, ...e5 and the open c-file were missing."
+  },
+  "r2qk2r/1b1nbppp/pp1ppn2/8/2PQ4/1PN2NP1/P3PPBP/R1BR2K1 w kq - 1 11": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "944e27f11b0193fc",
+    "notes": "Plans were long lists of general advice; Ba3 against d6 and ...Nc5 against e4 were missing."
+  },
+  "rn1qk2r/pb2bppp/1p2pn2/2pp4/2P5/2N2NP1/PP1PPPBP/R1BQR1K1 w kq - 0 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "49205d6093cfc78e",
+    "notes": "Plans 1 and 2 assumed one structure only; 8...Nxd5 9.e4, the point of 7.Re1, was missing."
+  },
+  "rn1qkb1r/3ppp1p/b4np1/2pP4/5P2/2N5/PP2P1PP/R1BQKBNR b KQkq - 0 7": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "5e5447fa1f5f7d4b",
+    "notes": "Plans 1 to 3 were generic, and the overview left out that e4 allows ...Bxf1 and costs White castling."
+  },
+  "rnbq1rk1/1p3pb1/p2p1npp/2pP4/P3P3/2N1BP2/1P1Q2PP/R3KBNR b KQ - 0 11": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "690eecd99f30d6b1",
+    "notes": "Plan 3 spoke of attacking down the f-file, which White's own f3-pawn blocks; the attack on h6 was missing and plan 4 was vague."
+  },
+  "r1bq1rk1/4bppp/ppnppn2/8/2P1P3/N1N1B3/PP2BPPP/R2Q1RK1 b - - 1 11": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "7aa40a9301485fb0",
+    "notes": "Plan 1 recommended a loosely timed f4 and plan 4 was generic; the overview was brochure copy."
+  },
+  "r1bq1rk1/pp2nppp/2n1p3/2ppP3/3P2Q1/P1P2N2/2P2PPP/R1B1KB1R w KQ - 5 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "b86b46ad31ee49c3",
+    "notes": "The overview and plans 1 and 3 assumed Black had lost the g7-pawn; Black has castled and nothing has been taken."
+  },
+  "rnbqkb1r/pp4pp/2p1p3/3p1p2/2PPn3/3BPN2/PP1N1PPP/R1BQK2R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "a78121d43d696797",
+    "notes": "Plan 1 relied on a g-pawn storm, plan 2 mixed several ideas, and f3 against the e4-knight was missing."
   }
 }

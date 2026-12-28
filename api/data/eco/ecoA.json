@@ -57720,7 +57720,7 @@
       "chronos": "English: symmetrical, hedgehog, flexible formation"
     },
     "analysis_json": {
-      "description": "The Hedgehog is a highly strategic and resilient system where Black adopts a compact, flexible pawn structure on the third rank (a6, b6, d6, e6). This opening leads to a complex battle of patience and potential, where White enjoys a space advantage and tries to build pressure, while Black absorbs the pressure and waits for the perfect moment to counter-attack with a liberating pawn break. It is ideal for sophisticated, strategic players who are comfortable maneuvering in a slightly cramped space and excel at long-term planning.",
+      "description": "Black's pawns on a6, b6, d6 and e6 give the Hedgehog its name, and they make a small, prickly wall that is awkward to attack. White has more space and an active queen in the centre, and will usually add a pawn on e4 to tighten the grip. The one real target is the pawn on d6. Black, who still has to castle, is happy to wait behind the wall and look for a good moment to push the b-pawn or the d-pawn and release the pieces.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -57760,10 +57760,10 @@
         "The 'Hedgehog' Squeeze"
       ],
       "common_plans": [
-        "White: Utilize the space advantage to build pressure, often with the e2-e4 push. Complete the double fianchetto with Bb2 to control key diagonals and restrict Black's counterplay. Systematically improve piece placement to provoke a weakness in Black's solid setup.",
-        "Black: Maintain structural integrity and patiently improve piece coordination with moves like ...Qc7 and ...Rc8. Prepare and execute a timely pawn break, usually ...b5 or ...d5, to unleash the stored energy of the pieces and seize the initiative.",
-        "White: Control the d-file with the rook on d1, putting constant pressure on the d6 pawn. Maneuver the queen from d4 to a more secure and useful square once it has served its purpose.",
-        "Black: Overprotect the d6-pawn and prepare to challenge White's central control. The fianchettoed bishop on b7 is a key piece, controlling important squares and ready to become a monster after a central pawn break."
+        "White: Play e4 to take a firm grip on d5, then step back with Qe3 so the queen is less exposed.",
+        "Black: Castle, then place the pieces behind the wall with ...Qc7 and a rook on c8, waiting for the right moment for ...b5 or ...d5.",
+        "White: Aim at the d6-pawn with Ba3 and the rook on d1, which ties Black's pieces to its defence.",
+        "Black: Once White has a pawn on e4, attack it with ...Nc5 and the b7-bishop, making White defend it and give up some activity."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:16:19.817Z"
@@ -59514,7 +59514,7 @@
     "name": "English: Symmetrical, Hedgehog, 7.Re1 d5",
     "scid": "A30o",
     "analysis_json": {
-      "description": "This variation represents a major theoretical crossroads in the Symmetrical English. Black's active 7...d5 directly challenges White's central intentions, often leading to positions with an Isolated Queen's Pawn (IQP) for Black after 8.cxd5 exd5 9.d4. The resulting middlegame is a strategically rich and double-edged affair, where Black's dynamic potential and central space are pitted against the long-term static weakness of the d5-pawn. This opening is perfect for sophisticated players who enjoy navigating complex pawn structures and understanding the balance between dynamic and static advantages.",
+      "description": "White's rook move to e1 shows that a big e4 push is on the way, and Black stops waiting and claims the centre with ...d5. White normally exchanges on d5, and Black has to choose how to take back. With the pawn, Black gets space and active pieces but may end up with a d-pawn that needs looking after. With the knight, Black avoids that worry, but White's e4 comes with an attack on it. Both choices lead to a full game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -59555,10 +59555,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Isolate and blockade Black's d-pawn (often with Nd4), control the d-file, and aim to trade pieces to exploit the weak pawn in the endgame.",
-        "Black: Use the IQP to support active piece play and a potential kingside attack. Avoid premature exchanges and strive to use the central space advantage to create threats before the endgame arrives.",
-        "White: Utilize the power of the fianchettoed bishop on g2, which exerts long-term pressure on Black's central and queenside structure.",
-        "Black: Complete development quickly, challenge White's control of the d4-square, and prepare the ...d4 pawn advance to dissolve the weakness and open lines."
+        "White: Exchange on d5. If Black takes back with the pawn, play d4 and aim the g2-bishop and a knight at the d5-pawn.",
+        "Black: Recapture with ...exd5 for active play, then castle and use the e4-square for a knight with a rook behind it on e8.",
+        "White: If Black recaptures with the knight, push e4 at once to drive it away, then follow with d4 to open the centre.",
+        "Black: Look for ...d4 to gain space with an attack on the c3-knight, before White has blockaded the pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:39:34.859Z"
@@ -116502,7 +116502,7 @@
       "ct": "Benko Gambit, Accepted"
     },
     "analysis_json": {
-      "description": "The Central Storming Variation is White's most ambitious and aggressive attempt to refute the Benko Gambit. By playing f4, White aims to build a massive pawn center with e4, seizing space and cramping Black's position at the cost of potential king safety risks. This opening leads to a sharp, double-edged battle where White's central dominance clashes with Black's long-term queenside pressure, making it ideal for tactical players who thrive in complex, high-stakes situations.",
+      "description": "Most players who accept the Benko Gambit try to defend quietly. This line does the opposite. White backs up the extra pawn by pushing f4, planning e4 and a wall of pawns across the centre. It is ambitious, but there are gaps behind those pawns, and playing e4 lets Black swap bishops on f1, which often costs White the right to castle. Black gets the usual Benko play on the open a- and b-files, along with a centre to shoot at.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -116544,10 +116544,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Establish a powerful pawn center with e2-e4 to restrict Black's pieces and launch an attack.",
-        "Black: Use the open a- and b-files for heavy pieces to create decisive queenside pressure.",
-        "White: Consolidate the extra pawn and use the central space to neutralize Black's initiative.",
-        "Black: Undermine White's center with moves like ...d6 and ...e6, aiming to activate the g7 bishop."
+        "White: Play Nf3 and e4, accepting that after ...Bxf1 the king may have to walk to safety, either to g1 by way of f2 or to g2 after g3.",
+        "Black: Develop with ...Bg7 and ...O-O, then use the open a- and b-files with ...Qa5 and a rook on b8 against the a2- and b2-pawns.",
+        "White: Push the e-pawn on to the fifth rank once the king is safe, to drive the f6-knight back before Black's queenside pressure grows.",
+        "Black: Undermine the d5-pawn with ...d6 and ...e6, opening the centre while White's king is still unsettled."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:19:48.822Z"
@@ -124558,7 +124558,7 @@
     "name": "Benoni: Saemisch, 8.Bg5 h6 9.Be3 O-O 10.Qd2 a6 11.a4",
     "scid": "A65v",
     "analysis_json": {
-      "description": "This line of the Saemisch Benoni leads to a tense, strategic struggle where White leverages a significant space advantage for a potential kingside attack. White's 11.a4 is a key prophylactic move, clamping down on Black's typical queenside counterplay, forcing the game into a more maneuvering and complex battle. This opening is perfect for patient, strategic players who enjoy slowly building pressure and understanding the long-term consequences of pawn structures.",
+      "description": "White plays the Benoni in Saemisch style, with a pawn on f3 holding the centre together. The last move, a4, stops Black's thematic ...b5 for now, though it leaves the b4-square without a pawn to guard it. White's queen and bishop also line up against the pawn on h6, which Black has to keep in mind. White has more space and can choose where to play, while Black looks for activity on the e-file and with the knights.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -124599,10 +124599,10 @@
         "Undermining the Center"
       ],
       "common_plans": [
-        "White: Prepare and launch a kingside pawn storm with g4-g5, using the space advantage to build an attack while maintaining a firm grip on the center.",
-        "Black: Seek counterplay by challenging White's center, often with moves like ...Re8 and ...Nbd7, and rerouting pieces (...Kh7, ...Ng8-h7) to defend the kingside and prepare to undermine White's structure.",
-        "White: Systematically improve pieces, often with moves like Bd3, Nge2, and preparing to use the f-file for an attack.",
-        "Black: Create pressure on the queenside despite the a4-pawn, often by targeting the b2 pawn or preparing a ...b6 break if possible."
+        "White: Develop with Nge2 and prepare g4 to gain space on the kingside, using the pressure on h6 to tie Black down.",
+        "Black: Answer the pressure on h6 with ...h5 or ...Kh7, then activate the pieces with ...Re8 and ...Nbd7-e5.",
+        "White: Play Bd3 and castle short, keeping e4 well protected, and only then decide between play in the centre and on the kingside.",
+        "Black: Keep ...b5 in the air by moving the b8-knight to d7 and then playing ...Rb8, so that White has to keep guarding the b5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T10:06:07.193Z"

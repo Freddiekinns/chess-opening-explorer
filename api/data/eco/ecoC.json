@@ -29317,7 +29317,7 @@
     "name": "French: Winawer, 6...Ne7 7.Qg4 O-O 8.Nf3 Nbc6",
     "scid": "C18q",
     "analysis_json": {
-      "description": "This sharp and double-edged line of the Winawer sees Black boldly castle into White's attack, often sacrificing the g7-pawn. In return for the material deficit and exposed king, Black aims for rapid development and fierce counterplay against White's center and queenside. The resulting positions are highly tactical and complex, suiting players who are comfortable with dynamic imbalances and are not afraid to defend against direct threats while creating their own.",
+      "description": "Black castles right into the line of fire in this Winawer. White's queen on g4 already points at the king, and the bishop on f1 is ready to join in from d3. Black is betting that White's kingside attack can be held, because White has doubled pawns on the c-file and a king that has not moved yet. The material is level, but the balance is delicate. Black generally needs to push the f-pawn soon to give the king some room.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -29357,10 +29357,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Launch a direct kingside attack, often starting with Bd3 and h4-h5, aiming to exploit Black's exposed king after capturing on g7.",
-        "Black: Counterattack against White's center, primarily targeting the d4 pawn with moves like ...f6 and piece coordination.",
-        "White: Consolidate the center, defend the d4-pawn, and try to trade pieces to simplify into a winning endgame with an extra pawn.",
-        "Black: Use the open f-file and active pieces to create threats, forcing White to divert resources from the attack."
+        "White: Bring the bishop to d3 to aim at h7, then add Bg5 or h4 to build the attack before Black can free the kingside.",
+        "Black: Once the bishop is on d3, play ...f5 to attack the queen and block the d3-h7 diagonal. If White takes en passant, the f8-rook joins the defence.",
+        "White: Support the d4-pawn and keep the e5-pawn in place, since it takes the f6-square away from Black's knights.",
+        "Black: Once ...f5 has blocked the d3-h7 diagonal, hit back on the queenside with ...Qa5 against the c3-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:28:54.382Z"
@@ -68251,7 +68251,7 @@
       "icsbot": "Sokolsky Variation, Philidor "
     },
     "analysis_json": {
-      "description": "The Sokolsky Variation is a solid and positional approach against the Nimzowitsch Philidor, aiming to neutralize Black's active knight on e4. White seeks a small but lasting advantage through superior development and central control, leading to a strategic middlegame. This line is well-suited for players who enjoy maneuvering and exploiting subtle positional nuances rather than engaging in sharp, tactical complications.",
+      "description": "Black's knight has captured on e4, and White immediately challenges it with a knight of their own. That is the whole idea of the Sokolsky Variation: no fireworks, just a request for Black to exchange or move the knight again. Either way White gains a move for development, and that is where the small advantage comes from. The centre opens early and pieces tend to come off, so this is a practical choice for White without much theory to learn.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -68290,10 +68290,10 @@
         "Transitioning to a favorable endgame"
       ],
       "common_plans": [
-        "White aims to complete development (Bc4, 0-0, Re1), putting pressure on the center and preparing to use a slight space advantage.",
-        "Black's main decision is how to treat the challenged e4-knight, typically with ...Nxd2, ...Nc5, or ...Bf5, each leading to different pawn structures.",
-        "White often plays to restrict Black's pieces and slowly build pressure, while Black seeks to neutralize White's initiative and achieve full equality.",
-        "The game frequently simplifies into a technical middlegame or endgame where small advantages and precise play become critical."
+        "White: If Black exchanges on d2, recapture with the bishop and develop quickly with Bc4 or Bd3, using the lead in development.",
+        "Black: Exchange with ...Nxd2, or keep more pieces on with ...Nc5, then finish with ...Be7 and ...O-O before White can use the e-file.",
+        "White: After an exchange on d2, consider Qe2 and castling queenside, which puts a rook on the d-file and leaves the h1-rook free for kingside action.",
+        "Black: After exchanging knights on d2, look for ...dxe5. White recaptures with the knight, and the symmetrical pawns that result help Black to equalise."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:10:37.915Z"
@@ -149572,7 +149572,7 @@
     "name": "Spanish: Closed, Chigorin, 13...Bd7",
     "scid": "C99c",
     "analysis_json": {
-      "description": "The Chigorin Variation of the Closed Ruy Lopez is a cornerstone of classical chess, leading to a profound strategic struggle. Black challenges White's central control with the ...c5 push, aiming for queenside counterplay and solid development, while White executes the classic plan of piece maneuvering (Nbd2-f1-g3) to build up pressure. This opening is perfect for patient, strategic players who excel at long-term planning, understanding subtle positional nuances, and navigating complex middlegames.",
+      "description": "The Chigorin is one of the great old main lines of the Ruy Lopez. The c-file has just opened, and Black's queen on c7 already looks down it at White's bishop on c2. Black has a compact position with a firm pawn on e5, though the knight on a5 needs to find its way back into play. White has more space in the centre and can bring the queenside knight round towards the king. It is a slow, rich type of game in which both sides do a lot of regrouping.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149613,10 +149613,10 @@
         "Control of the c-file"
       ],
       "common_plans": [
-        "White: Complete the standard knight maneuver Nbd2-f1-g3 to support the center and prepare for kingside action. Prepare a central expansion or a kingside attack, often involving the f2-f4 pawn push.",
-        "Black: Prepare the central ...d5 pawn break to liquidate White's central control. Generate queenside counterplay using the b-pawn and rooks on the c-file.",
-        "Black: Reposition the Na5, often to c6 or b7, to rejoin the central fight and support the queenside.",
-        "White: Restrict Black's counterplay on the queenside and slowly build pressure across the board, aiming to exploit small, long-term advantages."
+        "White: Route the knight with Nf1-e3, where it eyes the d5- and f5-squares and protects the c2-bishop.",
+        "Black: Put a rook on c8 to use the open c-file, gaining time because the queen and rook then both bear down on the c2-bishop.",
+        "Black: Bring the a5-knight back with ...Nc6 to attack the d4-pawn. If White answers with d5, it can go to b4 and hit the c2-bishop.",
+        "White: Once a knight on e3 protects the c2-bishop, be ready to close the centre with d5 when the a5-knight returns to c6, then answer a knight jump to b4 with Bb1."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:38:29.374Z"

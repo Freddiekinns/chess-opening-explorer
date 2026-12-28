@@ -51482,7 +51482,7 @@
     "name": "KGD: Falkbeer, Main Line, 7...Bf5 8.Nc3",
     "scid": "C32",
     "analysis_json": {
-      "description": "This is a highly tactical and sharp variation of the Falkbeer Countergambit where both sides fight for the initiative from the very first moves. The position after 8.Nc3 is a critical crossroads, creating immense tension around the pinned knight on e4 and leading to a complex, double-edged middlegame. This opening is perfect for players who thrive in chaotic, tactical positions and are not afraid to calculate forcing variations.",
+      "description": "The Falkbeer Countergambit has reached a critical moment. Black's knight on e4 stands on the same file as both White's queen and Black's king, so it is pinned and White now attacks it a second time. Black has given up a pawn for active pieces, and the bishop on c5 stops White from castling kingside. If White gets through the next few moves, the extra pawn on d5 should count. Black has to answer the threat to the knight straight away, and most lines lead to an early trade of queens.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -51526,8 +51526,8 @@
         "Initiative"
       ],
       "common_plans": [
-        "White: Resolve the central tension, often via Be3 or g4, and seek to exploit the exposed black king. Castling queenside is a common plan to connect the rooks and launch a kingside pawn storm.",
-        "Black: Maintain the pin on the e-file with ...Qe7, complete development, and create threats against White's king, which is often stuck in the center or castled into an attack."
+        "White: Offer a trade of bishops with Be3, which blocks the c5-bishop's diagonal and prepares to castle queenside.",
+        "Black: Defend the knight with ...Qe7, so that a trade on e4 can be answered with the bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:16:17.125Z"
@@ -54905,7 +54905,7 @@
       "icsbot": "Schurig Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Schurig Gambit is a sharp and unorthodox sideline in the King's Gambit Accepted where White prioritizes rapid development and pressure with 3.Bb5. This move often provokes 3...Qh4+, forcing the white king to f1 and creating a highly unbalanced and tactical game. This opening is perfect for aggressive players who enjoy steering the game into less-traveled, complex territory and are comfortable playing with an exposed king in exchange for the initiative.",
+      "description": "The Schurig Gambit is a rare and rather dubious version of the King's Gambit. White brings the bishop to b5 instead of the usual c4 or a knight to f3. From there it doesn't attack anything, and Black can gain time by hitting it with the c-pawn. Black can also give a check with the queen on h4, which forces White's king to move and lose the right to castle. White hopes for quick development and a strong centre, but with sensible play Black keeps the extra pawn and stands better.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -54947,10 +54947,10 @@
         "Exploiting an Exposed Queen"
       ],
       "common_plans": [
-        "White: After the likely ...Qh4+ Kf1, White aims for rapid development with d4, Nc3, and Nf3, preparing to use the open f-file and challenge Black's control of the center.",
-        "White: Create threats against Black's early-developed queen, forcing it to move and gaining valuable time.",
-        "Black: Exploit White's exposed king by developing pieces quickly towards the kingside and creating threats.",
-        "Black: Solidify the extra pawn's advantage by challenging White's center with moves like ...c6 and ...d5, aiming to neutralize White's initiative."
+        "White: Take the centre with d4, develop with Nf3 and Nc3, and win back the f4-pawn with the c1-bishop.",
+        "White: If Black checks on h4, step aside with Kf1 and use Nf3 to gain time against the queen.",
+        "Black: Check with ...Qh4+ to stop White castling, then develop quickly while the king is in the way of the h1-rook.",
+        "Black: Gain time with ...c6 and then ...d5, opening the centre before White is ready for it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:33:21.316Z"

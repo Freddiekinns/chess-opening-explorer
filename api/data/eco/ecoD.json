@@ -12616,7 +12616,7 @@
     "name": "Torre Attack: 3...g6 4.e3 Bg7 5.Nbd2 O-O 6.c3 Nbd7 7.Be2",
     "scid": "D03r",
     "analysis_json": {
-      "description": "The Torre Attack with this setup is a solid, system-based approach for White, emphasizing robust development and central control over immediate aggression. It leads to a strategically rich game where both sides build a solid foundation, making it ideal for positional players who enjoy maneuvering and long-term planning. The character of the game is one of accumulating small advantages and patiently waiting for the right moment to initiate a central pawn break or queenside expansion.",
+      "description": "The Torre Attack is a sensible system for players who like to know where their pieces belong. White's bishop comes out to g5 before the e-pawn moves, and the pawns on c3, d4 and e3 form a sturdy triangle. That triangle also blunts Black's bishop on g7. Black has developed freely and can choose how to challenge the centre. There are few early tactics, and both sides have time to finish development. The plot thickens when one player makes a pawn break in the centre.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -12657,10 +12657,10 @@
         "Restricting the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Prepare and execute the central e3-e4 pawn break to open the position favorably.",
-        "Black: Challenge White's center with a timely ...c7-c5 or ...e7-e5 pawn push.",
-        "White: Expand on the queenside with a b2-b4 push, often initiating a minority attack.",
-        "Black: Utilize the g7-bishop on the long diagonal and seek counterplay, often on the queenside or by rerouting the b8-knight."
+        "White: Castle and prepare e4, opening the centre once the pieces are ready to use it.",
+        "Black: Prepare ...e5 with ...Re8, or play ...c5 to challenge the d4-pawn from the side.",
+        "White: Gain queenside space with b4 and a4, making it harder for Black to get in ...c5.",
+        "Black: Develop the c8-bishop with ...b6 and ...Bb7, and question the g5-bishop with ...h6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:07:48.408Z"
@@ -93191,7 +93191,7 @@
     "name": "QGD: 4.Bg5 Be7 5.Nf3 h6 6.Bh4 O-O 7.Rc1",
     "scid": "D53k",
     "analysis_json": {
-      "description": "This is a highly refined and strategic variation of the Queen's Gambit Declined, favored by positional masters. White's 7.Rc1 is a subtle and flexible move, preparing to control the c-file and putting long-term pressure on Black's center. The resulting games are rich in deep strategic themes, focusing on pawn structure, piece maneuvering, and prophylaxis, making it ideal for patient players who excel at accumulating small, lasting advantages.",
+      "description": "This is a classical position from the Queen's Gambit Declined. Black has nudged the bishop back to h4 and castled, and White puts a rook on the c-file before playing the e-pawn. The rook will be useful if the file opens, and it makes White's pressure on d5 a little more annoying. The delay also has a drawback, because the pawn on c4 is not yet protected by the bishop on f1. Black can use the moment to strike at the centre with the c-pawn or take on c4 and try to gain space.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93232,10 +93232,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Solidify the center with e3, control the c-file with the rook, and prepare for a central break with e4 or a queenside expansion.",
-        "Black: Relieve central tension with ...dxc4, followed by ...b5 to challenge for space and prepare the ...c5 break.",
-        "Black: Maintain the central tension and maneuver pieces to prepare for the liberating ...c5 or ...e5 pawn breaks.",
-        "White: Exert pressure on Black's d5-pawn and restrict the activity of Black's pieces, particularly the c8-bishop."
+        "White: Play e3 to protect c4 and develop with Bd3, then castle and trade on d5 when the c-file will be useful.",
+        "Black: Take on c4 and follow with ...c5, trading White's centre pawn and freeing the queenside pieces.",
+        "Black: Strike at once with ...c5, using the fact that White's king is still two moves from castling.",
+        "White: Aim for a grip on c5 and the c-file, so that the c7-pawn and the c8-bishop stay hard to free."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:43:40.902Z"
@@ -93921,7 +93921,7 @@
     "name": "QGD: Anti-Neo-Orthodox, 7.Bh4 b6",
     "scid": "D54c",
     "analysis_json": {
-      "description": "This is a cornerstone of classical chess, representing a highly solid and strategic approach for Black against the Queen's Gambit. By preparing to fianchetto the light-squared bishop with ...b6, Black aims to solve the traditional problem piece of the QGD, creating a flexible and resilient pawn structure. The resulting middlegames are rich in positional maneuvering, focusing on long-term plans, pawn breaks, and the fight for central control, making it ideal for patient, strategic players.",
+      "description": "This is a sturdy way to defend the Queen's Gambit. Black's oldest problem in this opening is the bishop on c8, which is shut in by the pawn on e6. Here Black solves it by making room on b7. White has kept the king's knight at home for flexibility and has a rook ready on the c-file. The most testing idea is to trade on d5, so that Black's own pawn ends up blocking the new diagonal. Black's position is hard to break down, and the usual goal is to push the c-pawn and gain some freedom.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93962,8 +93962,8 @@
         "Central pawn tension"
       ],
       "common_plans": [
-        "Black: Fianchetto the bishop to b7, complete development, and prepare the ...c5 pawn break to challenge White's center. A queenside minority attack with ...a6 and ...b5 is also a key idea.",
-        "White: Often plays cxd5 to clarify the central structure. White will try to exploit the central pawn majority, control the c-file, and potentially launch a kingside attack."
+        "Black: Play ...Bb7 and ...Nbd7, then push ...c5 to challenge the d4-pawn and give the pieces more room.",
+        "White: Trade on d5 so that a pawn there blocks the b7-bishop, then press on c7 along the c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:46:57.371Z"

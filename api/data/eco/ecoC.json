@@ -122244,7 +122244,7 @@
       "icsbot": "Alapin Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Modern Steinitz Defense is a highly resilient and strategic system against the Ruy Lopez. Black accepts a weakened queenside pawn structure in return for the bishop pair and a solid, if somewhat passive, central setup fortified by ...f6. The game typically evolves into a long-term strategic struggle where White tries to exploit their space advantage and better structure, while Black aims to neutralize the pressure and unleash the power of their bishops in the middlegame and endgame. This opening is perfect for patient, tough-minded players who excel in strategic maneuvering and defensive play.",
+      "description": "Black props up the e5-pawn with ...f6 and refuses to give up the centre. The result is solid but cramped. White has given up a bishop for a knight to double Black's c-pawns, and now has more space and faster development. Black has two bishops that aren't doing much yet, although they'll be strong if the position opens later on. White shouldn't rush. A slow build-up in the centre and on the queenside is more dangerous to Black than an early attack.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -122284,10 +122284,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Exploit the space advantage and better pawn structure, often by playing c4-d5 to clamp down on the center and target Black's weak c-pawns.",
-        "Black: Solidify the center (e.g., with ...g6, ...Bg7), neutralize White's pressure, and aim to open the position for the bishop pair, often via a timely ...exd4 or ...c5 pawn break.",
-        "White: Maneuver pieces to strong central squares like d5 to restrict Black's development and build an attack.",
-        "Black: Aim for a favorable endgame where the long-range power of the two bishops can overcome the structural defects."
+        "White: Gain space with c4 and Nc3, then use the threat of d5 to put pressure on Black's doubled c-pawns.",
+        "Black: Develop with ...Ne7 and ...Ng6, then ...Be7 and ...O-O, and keep the pawn on e5 for as long as possible.",
+        "White: Develop with Be3, Nc3 and Qd2 to keep d4 protected, then put rooks on d1 and e1 ready for the centre to open.",
+        "Black: Trade with ...exd4 when the pieces are ready, then use ...c5 and the two bishops on the open lines."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:35:54.707Z"
@@ -145119,7 +145119,7 @@
       "ct": "Spanish Game, Morphy Defense"
     },
     "analysis_json": {
-      "description": "The Breyer Defense is a profound and strategically complex system within the Ruy Lopez, characterized by Black's subtle knight maneuver 9...Nb8. This move temporarily undevelops the knight to reposition it on d7, where it bolsters the e5-pawn, prepares the ...c5 break, and frees the c-pawn. The Quiet Variation (10. d3) from White sidesteps immediate confrontation, leading to a slow, maneuvering game where both sides patiently build their positions. This opening is ideal for sophisticated, strategic players who excel at long-term planning, prophylaxis, and accumulating small advantages in a closed, intricate struggle.",
+      "description": "Moving a developed knight back to its starting square looks like a joke, but the Breyer is one of Black's most respected defences to the Ruy Lopez. The knight is going to d7, where it protects e5 without blocking the c-pawn, and the bishop can then go to b7. White has chosen the quiet 10.d3 instead of pushing d4 at once. That keeps the centre stable and gives White time to bring the queenside knight across to the kingside. Expect a long game, with most of the pieces on the board.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -145162,8 +145162,8 @@
         "Queenside Counterplay vs. Kingside Pressure"
       ],
       "common_plans": [
-        "White: Complete development with Nbd2-f1-g3, control the center, and slowly build pressure on the kingside, preparing an eventual d4 push.",
-        "Black: Complete the ...Nb8-d7 maneuver, prepare the ...c5 pawn break to challenge the center and gain queenside space, and maintain a solid, flexible defensive structure."
+        "White: Complete development with Nbd2-f1-g3, control the centre, and slowly build pressure on the kingside, preparing an eventual d4 push.",
+        "Black: Complete the ...Nb8-d7 manoeuvre, prepare the ...c5 pawn break to challenge the centre and gain queenside space, and maintain a solid, flexible defensive structure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:13:01.159Z"
@@ -165484,7 +165484,7 @@
     "eco": "C56",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Nakhmanson Gambit is a hyper-aggressive and speculative line where White sacrifices a piece to lure the Black king into the open. The resulting positions are incredibly sharp and chaotic, revolving around White's relentless attack versus Black's desperate defense and material advantage. This opening is tailor-made for fearless, tactical players who thrive on initiative and are comfortable navigating complex, unbalanced positions where calculation is paramount.",
+      "description": "This is one of the craziest lines in the Scotch Gambit. White has given up two pieces to drag Black's king out to f6, and will get one of them back, because the queen is attacking the knight on e4. Then the question is simple: can White reach the king before it finds shelter? There aren't many pieces around to protect it, and one careless move can cost Black the queen. With accurate defence Black should be better, since every trade makes the extra piece count for more.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -165528,10 +165528,10 @@
         "King in the Center"
       ],
       "common_plans": [
-        "White aims to use the Re1+ check to further harass the king, followed by bxc3 to open lines and develop pieces rapidly for a decisive attack.",
-        "White focuses on preventing Black from consolidating, keeping the king exposed and under constant pressure.",
-        "Black's primary goal is to find a safe haven for the king (e.g., moving to g7 or g6), while trying to develop pieces to defend.",
-        "Black seeks to neutralize White's initiative, trade pieces to simplify the position, and convert the material advantage in the endgame."
+        "White: Play Re1 to attack the e4-knight a second time and bring the rook into the attack along the e-file.",
+        "White: Win a piece back with Qxe4, which also threatens Bg5+, a check that wins the queen on d8 behind the king.",
+        "Black: Put a piece on e7 to blunt a bishop check from g5 (the bishop if White's queen has taken on e4, the knight if White's rook has come to the e-file), then step back with the king. Avoid ...cxb2, because White's bishop recaptures there with check.",
+        "Black: Return material if necessary to trade queens, and open a line for the c8-bishop with ...d6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:05:36.056Z"

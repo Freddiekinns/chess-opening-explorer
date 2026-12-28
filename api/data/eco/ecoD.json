@@ -73661,7 +73661,7 @@
     "name": "QGD: Semi-Tarrasch, 5.e3 Nc6 6.a3 Ne4",
     "scid": "D40j",
     "analysis_json": {
-      "description": "This variation of the Semi-Tarrasch is a dynamic and provocative system where Black immediately challenges White's central control with the knight sortie 6...Ne4. Instead of a slow, maneuvering game, Black forces immediate complications, aiming to disrupt White's coordination and seize the initiative. This line is perfect for ambitious players who enjoy creating imbalances and navigating complex, non-standard positions from a solid classical foundation.",
+      "description": "White has just spent a move on 6.a3, and Black uses the time to jump into e4. In a symmetrical-looking position like this, being the first to do something active can be worth a lot. The knight attacks c3 and gets in the way of White's bishop, which would like to settle on d3. It isn't permanently safe there, however, and White can challenge it at once. The four pawns facing each other in the centre can be traded in several ways, so both players should know which structures they like.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -73702,8 +73702,8 @@
         "Prophylaxis vs Initiative"
       ],
       "common_plans": [
-        "White: Neutralize the Ne4 knight (often via Nxe4 or Qc2), complete development, and prepare a queenside expansion with b4 to create a minority attack or gain space.",
-        "Black: Use the Ne4 knight to create weaknesses and disrupt White's setup. Plans often involve exchanging on d4 or c4 at the right moment to open lines and activate the pieces, particularly the light-squared bishop."
+        "White: Play Bd3 or Qc2 to challenge the knight on e4, and use the a3-pawn to gain space with dxc5 and b4.",
+        "Black: Trade with ...Nxc3 to leave White with a c-pawn to look after, then develop with ...Be7 and ...O-O and take on d4 or c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:03:15.049Z"
@@ -101982,7 +101982,7 @@
     "name": "QGD: Orthodox, 7.Rc1 Re8",
     "scid": "D63",
     "analysis_json": {
-      "description": "The Orthodox Defense of the Queen's Gambit Declined is a classical and robust system, leading to strategically rich games. White's 7.Rc1 is a standard, useful move preparing to control the c-file, while Black's 7...Re8 is a subtle and flexible response, preparing to support the center and freeing the f8-rook. This opening is ideal for patient, strategic players who excel at maneuvering, understanding pawn structures, and accumulating small, lasting advantages.",
+      "description": "The Orthodox Defence is about as classical as chess gets, and world championship matches have been built around it. White has a little more space and an active bishop on g5. Black has no weaknesses, but the bishop on c8 is shut in behind the pawn on e6, and freeing it is the main task. White's rook on c1 makes ...c5 harder. Black's rook on e8 waits behind the e-pawn in case ...e5 becomes possible. The play is slow and logical, which makes it a good opening to learn from.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -102023,8 +102023,8 @@
         "Control of the c-file"
       ],
       "common_plans": [
-        "White: Exchange on d5 (cxd5 exd5) and play against the queenside with a minority attack (b4-b5). Prepare the central e3-e4 pawn break. Control the c-file.",
-        "Black: Achieve the liberating ...c7-c5 pawn break to challenge White's center and activate the light-squared bishop. Prepare the ...e6-e5 break. Neutralize White's queenside pressure and seek counterplay."
+        "White: Trade with cxd5 and, after Black recaptures with the pawn, play Bd3, Qc2 and later b4 and b5 to create a weakness on c6.",
+        "Black: Take on c4 once White's bishop has gone to d3, then play ...Nd5 to trade pieces and prepare ...c5 or ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:31:00.881Z"
@@ -109526,7 +109526,7 @@
     "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.d5 Na5",
     "scid": "D76j",
     "analysis_json": {
-      "description": "The Neo-Gruenfeld with 9...Na5 is a modern and highly dynamic interpretation of a classic defense. Black embraces a hypermodern strategy, ceding the center temporarily to attack it from the flanks with the powerful g7-bishop and the unorthodox knight on a5. This opening leads to complex, strategic battles where understanding pawn breaks and piece activity is paramount, making it ideal for ambitious players who enjoy fighting for the initiative and are comfortable with unconventional positions.",
+      "description": "White has pushed the d-pawn to chase Black's knight, and the knight has gone to a5 instead of retreating. It's a typical Grünfeld bargain. White gets a pawn on d5 and more space, while Black gets piece activity and something to attack. Both black knights are eyeing the c4-square, and the bishop on g7 puts pressure on the knight on c3. If White can hold the pawn on d5 with e4, Black may be short of room. Black therefore strikes at it right away.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -109569,10 +109569,10 @@
         "Undermining the d5-pawn"
       ],
       "common_plans": [
-        "White: Solidify the center with e3, restrict the g7-bishop, develop the queenside, and try to prove the Na5 is misplaced.",
-        "Black: Prepare the ...c5 pawn break to dismantle White's center, use the Na5 to control the c4-square, and activate the g7-bishop.",
-        "White: Prepare a timely e4 pawn push to seize space and challenge Black's setup.",
-        "Black: Reroute the Nb6 to d7 to support the queenside and prepare for central action."
+        "White: Support d5 with e4, taking a broad centre, and bring the c1-bishop to g5 or f4.",
+        "Black: Attack the d5-pawn with ...c6, opening the c-file for a rook if White takes.",
+        "White: Make the a5-knight look out of place by taking away the c4-square with Qe2 or b3 when the long diagonal is safe.",
+        "Black: Bring a knight to c4 to attack the b2-pawn, and develop with ...Bg4 to put pressure on White's kingside pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:10:32.822Z"

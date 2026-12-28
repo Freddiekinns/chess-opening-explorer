@@ -3543,7 +3543,7 @@
     "name": "Catalan: Open, 5.Qa4+ Nbd7 6.Qxc4 c5 7.Nf3",
     "scid": "E03",
     "analysis_json": {
-      "description": "This is a main line of the Open Catalan, where Black immediately challenges White's central ambitions. The resulting game is a dynamic and strategically complex battle, pitting White's long-term positional pressure, spearheaded by the powerful g2-bishop, against Black's active piece play and central counter-strike with ...c5. This opening is perfect for versatile players who appreciate a rich blend of deep strategy and concrete tactical calculation.",
+      "description": "In the Open Catalan Black takes on c4 and lets White win the pawn back with the queen. That gives Black time to push the c-pawn and challenge the centre before White has castled. White's trump is the bishop on g2, which rakes the long diagonal towards b7 and makes it awkward to develop Black's bishop from c8. If Black solves that problem, the game is equal. If not, White can press for a long time with little risk, which is why so many strong players like this opening.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -3584,8 +3584,8 @@
         "Pressure on the d-file"
       ],
       "common_plans": [
-        "White: Castle, play Rd1 to pressure the d-pawn, complete development, and leverage the g2-bishop's power on the long diagonal to create long-term advantages.",
-        "Black: Complete development, neutralize the g2-bishop, and use the open c- and d-files for active piece play. Black often aims to either liquidate the center or create queenside counterplay with moves like ...a6 and ...b5."
+        "White: Castle and put a rook on d1 opposite the black queen, keeping the pressure on b7 so that the bishop on c8 stays tied down.",
+        "Black: Prepare ...b5 with ...a6 to hit the queen and make room for ...Bb7. Another way is ...Nb6, which chases the queen at once and frees the bishop on c8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T16:56:52.725Z"
@@ -18611,7 +18611,7 @@
     "name": "Queen's Indian: Petrosian, 4...c5 5.d5",
     "scid": "E12e",
     "analysis_json": {
-      "description": "The Petrosian Variation with 4...c5 and 5.d5 transforms the Queen's Indian into a tense, Benoni-like structure. White stakes a claim to a significant space advantage, aiming to restrict Black's pieces, while Black seeks to undermine White's central control and generate counterplay on the queenside. This opening leads to a strategically complex and imbalanced middlegame, ideal for players who thrive on understanding pawn structures and fighting for the initiative.",
+      "description": "Black answers the quiet a-pawn move by striking at White's centre with the c-pawn, and White pushes past. The result looks more like a Benoni than a Queen's Indian. White has more space, thanks to the pawn on d5, and will usually bring the e-pawn up beside it. Black gets the usual Benoni trumps: a half-open e-file once pawns are traded, and a long diagonal for a bishop on g7. White is a little better, but the play is unbalanced and Black isn't short of active ideas.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -18651,10 +18651,10 @@
         "Control of Key Squares (d6, e5)"
       ],
       "common_plans": [
-        "White: Use the space advantage to prepare a central pawn break (e4) or a kingside attack, while restricting Black's counterplay.",
-        "Black: Challenge White's center with ...exd5, followed by attacking the d5 pawn, and create queenside counterplay with the ...a6 and ...b5 pawn push.",
-        "Black: Develop the queen's bishop to a6 to exchange off White's powerful light-squared bishop and pressure the c4 pawn.",
-        "White: Control the e4 square and prepare to meet Black's queenside expansion."
+        "White: Support d5 with Nc3 and then play e4, building the full centre. A later push to e5 is the main attacking idea.",
+        "Black: Trade with ...exd5, then play ...d6, ...g6 and ...Bg7 to put the bishop on the long diagonal, followed by castling.",
+        "Black: Play ...Ba6 early, before White's e-pawn has moved, to attack the c4-pawn. If the e-pawn advances later, trading bishops on f1 stops White castling kingside.",
+        "White: Hold back Black's queenside with a4 if ...a6 is played, and use c4 for a knight once the pawn has left it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:29:59.717Z"
@@ -56914,7 +56914,7 @@
     "name": "Nimzo-Indian: Main Line, 9.bxc3 dxc4",
     "scid": "E59",
     "analysis_json": {
-      "description": "This is a major tabiya of the Nimzo-Indian, leading to a profound strategic struggle. White accepts doubled c-pawns in return for the bishop pair and a powerful center, while Black obtains a solid pawn structure and aims to blockade and exploit White's static weaknesses. The resulting middlegames are complex and nuanced, ideal for sophisticated players who excel at long-term planning and understanding the dynamic tension between the bishop pair and structural advantages.",
+      "description": "This is one of the great main lines of the Nimzo-Indian. Black has given up a bishop for the knight on c3, and now takes on c4, which undoubles White's pawns but draws the bishop from d3. The contest is easy to describe: White has two bishops and wants open lines for them, while Black wants to play ...e5 and stop White's centre pawns from rolling. The pawn on c3 can become a target, but it also supports the centre. The position has been tested for decades and is about equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -56956,10 +56956,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to open the position for the bishops and seize the initiative.",
-        "Black: Play ...Qc7 to control e5 and pressure the c-pawn, followed by blockading the center and targeting White's pawn weaknesses.",
-        "White: Use the central space advantage to build a kingside attack, often involving moves like Qe2, f4, and g4.",
-        "Black: Create counterplay on the queenside by targeting the c4-pawn and using the a-file."
+        "White: Recapture with Bxc4 and work towards e4, which opens the diagonal for the bishop on c1. The queen helps from c2.",
+        "Black: Play ...Qc7 to prepare ...e5, which frees the bishop on c8 and challenges the pawn on d4.",
+        "White: Take back on c4, then drop the bishop to d3 or a2, away from Black's knights, and keep both bishops for the moment the centre opens.",
+        "Black: After ...e5, support the pawn with ...Re8 and then threaten ...e4, which drives the knight from f3 and limits the bishop on the b1-h7 diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:27:04.155Z"

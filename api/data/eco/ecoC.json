@@ -130326,7 +130326,7 @@
       "ct": "Spanish Game, Open Variations"
     },
     "analysis_json": {
-      "description": "The Dilworth Variation is a fiercely sharp and tactical line within the Open Ruy Lopez, defined by Black's audacious knight sacrifice on f2. This gambit aims to shatter White's kingside, expose the king, and seize a powerful, lasting initiative. It's an opening for bold, calculating players who thrive in complex, unbalanced positions where attack and defense are paramount.",
+      "description": "In the Dilworth, Black gives up a knight on f2 in the Open Spanish, and White has to take it with the rook, or Black simply keeps the extra pawn and a strong attack. Black usually takes the rook a move or two later, so the final account is a rook and a pawn or two for two minor pieces. In return Black gets the open f-file and active pieces while White's queenside is still asleep. The line has been analysed very deeply, and with best play it is roughly balanced.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -130366,8 +130366,8 @@
         "Opening the Position"
       ],
       "common_plans": [
-        "Black: Open the f-file with ...f6, activate the queen and rooks for a direct assault, and maintain the initiative to compensate for the sacrificed piece.",
-        "White: Consolidate the king's position, neutralize Black's threats by exchanging pieces, complete development, and aim to convert the extra material in the endgame."
+        "Black: After White takes on f2, open the f-file with ...f6. Once pawns are traded, take the rook on f2 and bring queen and rooks against the knight on f3.",
+        "White: Take with Rxf2, then free the pieces with Nf1 and Be3. Trading queens or a pair of knights takes the sting out of Black's play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:18:28.278Z"
@@ -163546,7 +163546,7 @@
     "eco": "C80",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Riga Variation is an exceptionally sharp and tactical line where White sacrifices a knight to shatter Black's kingside and expose the king. This leads to a wild, double-edged battle demanding precise calculation and a love for chaos. It is the quintessential opening for aggressive, tactical players who are willing to risk it all for a decisive attack.",
+      "description": "The Riga Variation is an old attacking try in the Open Spanish, and here it reaches its critical moment. White's knight has taken on c6 and attacks the black queen, but Black has no intention of saving it quietly. The bishop on d6 takes the h2-pawn with check instead. If White accepts carelessly, Black gives perpetual check with the queen. If White steps into the corner, queens are soon traded and White gets two minor pieces for a rook and some pawns. Theory considers that ending good for White.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -163588,8 +163588,8 @@
         "Forced Variations"
       ],
       "common_plans": [
-        "White's Plan: After 9...bxc6, continue the attack with moves like 10.Bxc6+ and 11.Bxd5, targeting the f7-pawn and bringing the queen into the assault (e.g., Qh5) for a direct mating attack.",
-        "Black's Plan: Survive the initial storm by defending precisely (e.g., ...f5, ...Kf8), consolidate the extra piece, and use the strong d5-pawn and active pieces to launch a decisive counterattack."
+        "White: Answer 9...Bxh2+ with 10.Kh1. After 10...Qh4 11.Rxe4+ dxe4 12.Qd8+ Qxd8 13.Nxd8+ Kxd8 14.Kxh2, two pieces should outweigh the rook and pawns.",
+        "Black: Play ...Bxh2+ at once, because retaking on c6 allows a deadly check there. If White takes the bishop, ...Qh4+ and ...Qxf2+ give perpetual check. In the ending, use the kingside pawn majority."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:55:20.431Z"

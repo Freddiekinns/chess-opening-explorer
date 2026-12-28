@@ -37244,7 +37244,7 @@
     "name": "QGA: 3.e4 Nf6 4.e5 Nd5 5.Bxc4 Nb6 6.Bd3",
     "scid": "D20p",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted leads to a sharp and dynamic confrontation. White seizes a significant space advantage with the e4-e5 pawn push, but Black generates immediate counterplay against the d4-pawn, creating a complex, double-edged middlegame. The opening is perfect for tactical players who thrive on initiative and are comfortable navigating concrete, calculated lines where piece activity often trumps static positional factors.",
+      "description": "White has chased the black knight around the board and in return has a big pawn centre on d4 and e5. That is the bargain in this line of the Queen's Gambit Accepted. The bishop has gone back to d3, where it points at the kingside, but it also blocks the queen's protection of the d4-pawn. Black's knight on c6 attacks that pawn at once. White is slightly better if the centre stays firm, while Black has quick development and a fine square on d5 in front of the pawns.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -37285,8 +37285,8 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Bolster the center with Ne2 and Be3, complete development, and use the space advantage to launch a kingside attack.",
-        "Black: Increase pressure on d4 with ...Be6, complete development with ...e6 and ...Be7, and seek to undermine White's central pawns."
+        "White: Protect d4 with Ne2, meet a bishop on g4 with f3, and develop with Nbc3 and Be3 behind the pawns.",
+        "Black: Add to the pressure with ...Bg4 or ...Be6, and settle a knight in front of White's pawns with ...Nd5. The other knight can go to b4 to chase the bishop from d3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:51:16.815Z"
@@ -95002,7 +95002,7 @@
     "moves": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 d5 5. cxd5 exd5 6. Bg5 Be7 7. e3 O-O 8. Bd3 Bb7 9. Ne5",
     "name": "Queen's Gambit Declined: Pillsbury Attack",
     "analysis_json": {
-      "description": "The Pillsbury Attack is an ambitious and aggressive system for White against the Queen's Gambit Declined. By thrusting the knight to the e5 outpost, White immediately creates central tension and signals a clear intention to launch a kingside attack. This opening leads to sharp, dynamic positions where tactical awareness and initiative are paramount, suiting players who enjoy seizing control and playing for a direct assault on the enemy king.",
+      "description": "The Pillsbury Attack turns a quiet Queen's Gambit into a kingside attack. White plants a knight on e5, right in front of Black's king, and plans to keep it there with a pawn on f4. This version arrives through a Queen's Indian move order, which is why Black already has a bishop on b7. The structure gives each side a clear direction: White plays on the kingside, Black in the centre and on the queenside. Black equalises more easily by trading a few pieces before the attack grows.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -95042,10 +95042,10 @@
         "Central Control vs. Counterplay"
       ],
       "common_plans": [
-        "White's Plan: Support the e5-knight with f2-f4, lift the queen (e.g., to h5), and launch a direct kingside attack.",
-        "White's Plan: Exchange on f6 (Nxf6 or Bxf6) to damage Black's pawn structure and open lines towards the king.",
-        "Black's Plan: Challenge the e5-knight with ...Nbd7, aiming to exchange it or force it to retreat.",
-        "Black's Plan: Create counterplay against White's center with a timely ...c5 pawn break or by developing on the queenside."
+        "White: Play f4, castle short, and bring a rook to f3 and on to h3, so that rook, queen and bishop all bear on h7.",
+        "White: Once the rook is on h3, look to trade on f6 if Black has not played ...g6 and must retake with the bishop. That removes a defender of h7, and the queen can join the attack from h5.",
+        "Black: Challenge the knight with ...Nbd7, ready to trade it if White gives it no support.",
+        "Black: Strike at d4 with ...c5, which can open the c-file for a rook, or play ...Ne4 to swap the attacking pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:53:07.609Z"
@@ -118941,7 +118941,7 @@
     "name": "Gruenfeld: Modern Exchange, 8.Rb1 O-O 9.Be2 b6",
     "scid": "D85n",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Exchange leads to a rich and complex strategic battle. White's broad pawn center offers a significant space advantage, while Black's plan, typified by the solid 9...b6, is to systematically undermine this center, primarily by fianchettoing the queen's bishop to b7 to increase pressure on the d4-pawn. The resulting positions are dynamic and double-edged, ideal for sophisticated players who thrive on long-term strategic planning and understanding the interplay between central control and flank pressure.",
+      "description": "White has taken the whole centre, as the Exchange Grünfeld invites, and has moved the rook off the long diagonal so that Black's bishop on g7 no longer hits it. The rook also looks down the b-file, which is why Black guards that side with a small pawn move. Black now wants to bring the last bishop to b7 or a6. Compared with the sharper main lines, where Black grabs a pawn on a2, this is the solid choice. White's centre gives a slight but lasting advantage.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -118985,8 +118985,8 @@
         "The power of the Fianchettoed Bishop"
       ],
       "common_plans": [
-        "White: Solidify the center, complete development, and use the space advantage to prepare the e4-e5 pawn push or a kingside attack. Control the c-file.",
-        "Black: Complete the queenside fianchetto with ...Bb7 to maximize pressure on d4. Prepare to challenge the center with ...cxd4 or moves like ...Nc6 and ...Qa5. Create counterplay against White's extended structure."
+        "White: Castle and push d5 at a moment when the pawn on c3 is safe from the bishop on g7. The passed or advanced d-pawn then cramps Black.",
+        "Black: Develop with ...Bb7 to attack e4, or trade light-squared bishops with ...Ba6. Then put pressure on d4 with ...cxd4 and ...Nc6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:00:01.564Z"
@@ -133519,7 +133519,7 @@
       "icsbot": "Pillsbury Attack, QGD "
     },
     "analysis_json": {
-      "description": "The Pillsbury Attack is an aggressive and ambitious system against the Queen's Gambit Declined. White's characteristic 9.Ne5 move establishes a powerful knight outpost, signaling immediate intentions to launch a kingside attack. This opening leads to a tense, double-edged middlegame, ideal for players who enjoy seizing the initiative and creating direct threats, forcing Black to defend precisely while seeking counterplay.",
+      "description": "This line is named after Harry Pillsbury, who showed at the end of the nineteenth century how dangerous a knight on e5 can be against the Queen's Gambit Declined. White hasn't even castled yet, but the knight, both bishops and the queen are ready to turn towards Black's king. The f-pawn usually comes to f4 to hold the knight in place. Black's position is sound, and the bishop on b7 guards d5. The defence works best when Black challenges the knight or the centre straight away.",
       "style_tags": [
         "Aggressive",
         "Attacking",
@@ -133561,8 +133561,8 @@
         "Prophylaxis against White's attack"
       ],
       "common_plans": [
-        "White's Plan: Support the Ne5 knight with f2-f4, build up a kingside attack with pieces like Qg4 and Bh6, and seek sacrifices on h7 or f7 to expose the black king.",
-        "Black's Plan: Challenge the Ne5 knight with ...Nbd7, followed by exchanging on e5 or preparing ...f6. Create counterplay in the center with a ...c5 pawn break or on the queenside. Complete development and neutralize White's attacking pressure."
+        "White: Support the knight with f4, castle short, and bring the queen to f3 and then h3 to aim at h7 together with the bishop on d3.",
+        "Black: Play ...Nbd7 to challenge the knight and ...c5 to attack d4. The jump ...Ne4 is also useful, as it trades pieces and blocks the bishop on d3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:16:20.030Z"

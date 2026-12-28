@@ -5,7 +5,6 @@ import { ResultBar } from '../shared/ResultBar';
 import { StyleTags } from '../shared/StyleTags';
 import { levelEcho } from '../../lib/explorerStats';
 import { LEVEL_OPTIONS, type BandId } from '../../lib/lichessExplorer';
-import { pageComponent } from '../../lib/pageComponent';
 import type { PlanReference } from '../../lib/planReferences';
 import { numbered, replyName, type PanelTab } from '../../lib/boardLine';
 import {
@@ -15,19 +14,8 @@ import {
   type BoardPosition,
   type MovesView,
 } from '../../lib/boardPosition';
+import { PlansTab, ResourcesTab } from './openingTabs';
 import styles from './OpeningPanel.module.css';
-
-const PlansTab = pageComponent(() => import('./PlansTab'));
-const ResourcesTab = pageComponent(() => import('./ResourcesTab'));
-
-/** The other tabs' code, and the plans read, so that opening one doesn't wait. */
-export function preloadTabs({ fen, common_plans }: BoardOpening) {
-  PlansTab.preload()
-    .then(() => import('../detail/PlansWithDiagram'))
-    .then(({ readPlansAhead }) => readPlansAhead(fen, common_plans))
-    .catch(() => {});
-  ResourcesTab.preload().catch(() => {});
-}
 
 const TABS: { id: PanelTab; label: string }[] = [
   { id: 'moves', label: 'Next moves' },

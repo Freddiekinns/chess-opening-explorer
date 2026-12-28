@@ -84424,7 +84424,7 @@
     "name": "Semi-Slav: Chigorin, 7.Qc2 Main Line, 9...b5 10.Be2 Bb7",
     "scid": "D46m",
     "analysis_json": {
-      "description": "This mainline of the Semi-Slav leads to a rich and complex strategic battle. Black's characteristic 9...b5 immediately challenges for queenside space and prepares to develop the light-squared bishop to the powerful b7 square, creating long-term pressure. This opening is perfect for sophisticated players who enjoy dynamic, double-edged positions where a deep understanding of pawn structures and long-term plans is paramount to navigating the ensuing middlegame.",
+      "description": "This is one of the main roads of the Semi-Slav. Black has taken on c4 and pushed the b-pawn to chase White's bishop, and the bishop on b7 now waits behind its own pawns on the long diagonal. White has a freer game and wants to push the e-pawn to take over the centre. Black has to answer that with a pawn push of the same kind, to stop White from rolling forward. If Black can also free the bishop on b7 by moving the c-pawn, the position becomes very comfortable.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -84466,10 +84466,10 @@
         "Prophylaxis against opponent's pawn breaks"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to gain central space and open lines for an attack, often preceded by moves like Rd1 and a4.",
-        "Black: Solidify the queenside with ...a6, aiming to create a minority attack with ...b4, or simply use the queenside space to improve piece coordination.",
-        "White: Restrain Black's queenside play with a4 and focus on building a kingside attack, using the f-pawn or maneuvering pieces towards the king.",
-        "Black: Exert pressure on White's center, particularly the d4 and e4 squares, using the Bb7 and knights to challenge White's control."
+        "White: Prepare e4 with Rd1, so that the rook backs up the d4-pawn when the centre opens, and bring the c1-bishop out once the e-pawn has moved.",
+        "Black: Meet White's central push with ...e5, using the bishop on d6 and the d7-knight to hold the square.",
+        "White: Play a3 to stop the b-pawn from chasing the c3-knight, which keeps the e4-square firmly under control.",
+        "Black: Support the b5-pawn with ...a6, then free the b7-bishop with ...c5 and play down the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:57:54.334Z"
@@ -109883,7 +109883,7 @@
     "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.e3 e5 10.d5",
     "scid": "D76e",
     "analysis_json": {
-      "description": "This variation of the Neo-Gruenfeld leads to a highly complex and strategic struggle. White establishes a firm space advantage with the d5 pawn, aiming to consolidate and slowly squeeze Black. Black, in turn, accepts a slightly cramped but dynamic position, seeking to undermine White's center with active piece play and well-timed pawn breaks. The game is ideal for sophisticated, strategic players who enjoy navigating intricate positions where long-term planning and a deep understanding of pawn structures are paramount.",
+      "description": "This line of the Neo-Grünfeld comes to a head in the centre. White has let Black push the e-pawn two squares and answers by advancing past it, attacking the knight on c6. Black has more than one good reply. The knight can move aside and leave White's advanced pawn to be attacked later, or Black can ignore the threat for a moment and push the e-pawn at White's own knight. White has more space, but that pawn on d5 needs looking after because Black's pieces are well placed to surround it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -109923,10 +109923,10 @@
         "The power of the fianchettoed bishops"
       ],
       "common_plans": [
-        "White: Solidify the center with moves like b3 and Bb2, restrict Black's queenside counterplay, and use the space advantage to build an attack.",
-        "Black: Challenge the d5 pawn, often starting with ...Na5, followed by moves like ...b5 or ...c6 to create weaknesses in White's camp.",
-        "White: Control the queenside with a3 and b4 to blunt the ...Na5 knight and prepare for expansion.",
-        "Black: Reposition the b6-knight (often to d7) to support the center and prepare to challenge White's e3-pawn."
+        "White: Support the advanced pawn with e4, gaining space in the centre, and develop the c1-bishop to g5 or e3.",
+        "Black: Step aside with ...Na5 and then challenge the d5-pawn with ...c6, so that White has to trade or defend it.",
+        "White: If the knight goes to a5, hit it with b4 after Nd2 has moved the other knight out of the way of the g2-bishop.",
+        "Black: Consider ...e4 at once, attacking the f3-knight while the c6-knight is still under attack, to open the g7-bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:12:26.989Z"
@@ -112821,7 +112821,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c6 7.cxd5 cxd5 8.Ne5 e6",
     "scid": "D79i",
     "analysis_json": {
-      "description": "This is a highly strategic and solid variation where the early exchange on d5 creates a symmetrical pawn structure, shifting the focus from sharp tactical battles to long-term maneuvering. The game revolves around the fight for key squares, particularly e5, and the subtle interplay of the pieces. This opening is perfect for patient, positional players who enjoy accumulating small advantages and excel in understanding nuanced piece placement and long-term plans.",
+      "description": "This is one of the quietest ways to play the Neo-Grünfeld. The c-pawns have been traded and the centre pawns face each other, so neither side has an obvious weakness. White has the more active knight on e5, and Black has just made a solid pawn move to e6 to protect d5, at the cost of shutting in the bishop on c8 for a while. White tries to keep a small pull by holding on to the e5-square. Black aims to chase the knight or trade it and reach an equal game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112862,8 +112862,8 @@
         "Queenside pressure"
       ],
       "common_plans": [
-        "White: Support the Ne5 knight with Nc3 and f4, play Bg5 to pin the f6 knight, and potentially launch a queenside minority attack with b4-b5.",
-        "Black: Challenge the Ne5 knight with ...Nbd7, complete development with ...Nc6 and ...b6 followed by ...Bb7, and neutralize White's pressure to reach a balanced middlegame or endgame."
+        "White: Support the e5-knight with f4 and Nc3, or pin the f6-knight with Bg5, and keep Black's c8-bishop out of play.",
+        "Black: Challenge the knight with ...Nfd7 and ...Nc6, or trade it off, then free the c8-bishop with ...b6 and ...Bb7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:28:57.112Z"

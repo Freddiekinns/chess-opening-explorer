@@ -19549,7 +19549,7 @@
     "name": "Queen's Indian: Petrosian, Kasparov, 7...Nxc3",
     "scid": "E12t",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian is a sophisticated and strategically complex system, favored by world champions like Petrosian and Kasparov. Black immediately clarifies the central tension, aiming for a solid pawn structure and long-term pressure against White's center, particularly the e4-square. The resulting positions are rich in positional nuance, revolving around pawn breaks and piece maneuvering, making it ideal for strategic players who excel at long-term planning and understanding subtle imbalances.",
+      "description": "The Petrosian System is a serious attempt by White to take over the centre against the Queen's Indian. White spent a move on the a-pawn to stop a black bishop landing on b4. Now Black has traded knights on c3, and White normally takes back with the pawn, which gives a broad centre and a half-open b-file for the rook. Black is happy to allow that, because the centre can be attacked with the c-pawn and the long diagonal. The fight is over whether White's pawns are strong or just large.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -19590,10 +19590,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "For White: Utilize the strong pawn center after 8.bxc3 to gain space, often preparing a central push with e2-e4. Develop pieces to support this plan and potentially launch a kingside attack.",
-        "For Black: Control the e4-square to restrain White's center. Prepare the ...c5 pawn break to undermine the d4-pawn and create queenside counterplay.",
-        "For White: Place a rook on b1 to control the semi-open b-file and pressure Black's queenside.",
-        "For Black: Complete development with ...Be7, ...O-O, and maneuver pieces to exploit any weaknesses in White's pawn structure, such as the c4 square."
+        "White: Recapture with bxc3 and push e4 to build a strong centre, then develop with Bd3 and castle with a kingside attack in mind.",
+        "Black: Strike at d4 with ...c5 and trade there, so that White's centre has less support and the c-file opens for a rook.",
+        "White: Place a rook on b1 to make use of the half-open b-file and discourage Black from moving the b6-pawn.",
+        "Black: Develop with ...Be7, castle, and play ...Nc6 followed by ...Na5, so that the knight has the c4-square as an outpost."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:35:00.989Z"
@@ -26479,7 +26479,7 @@
     "name": "Queen's Indian: Nimzowitsch, 5.Qa4 c5",
     "scid": "E15j",
     "analysis_json": {
-      "description": "The 5.Qa4 c5 variation of the Queen's Indian is a sharp and theoretically significant battleground. Black immediately challenges White's central pawn on d4, leading to a dynamic and complex struggle where both sides fight for the initiative. This opening is perfect for ambitious players who thrive in strategically rich positions, enjoy creating central tension, and are adept at calculating the consequences of early pawn breaks.",
+      "description": "White has defended the c4-pawn with the queen, and Black hits the centre at once with the c-pawn. In this branch of the Queen's Indian the bishop on a6 has done its job by drawing the queen out to a4, and it can now drop back to b7 to fight for the long diagonal. White has to decide whether to keep the tension, trade pawns or push past. Most games stay calm, with White a little ahead in space and Black hoping to show that the queen isn't ideally placed.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -26522,8 +26522,8 @@
         "Dynamic pawn structures"
       ],
       "common_plans": [
-        "White aims to resolve the central tension favorably with dxc5, hoping to create a weak d6 pawn for Black. White will complete development with Bg2 and O-O, using the queen on a4 to exert pressure on the queenside.",
-        "Black seeks to maintain central tension, often recapturing on c5 with the b-pawn to open the b-file for the rook. Black will complete the fianchetto with ...Bb7, control the long diagonal, and generate counterplay against White's center and exposed queen."
+        "White: Finish the fianchetto with Bg2 and castle, then take on c5 and use the d-file against Black's d7-pawn.",
+        "Black: Return with ...Bb7 to contest the long diagonal, then trade on d4 and swap light-squared bishops to ease the game."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:13:11.715Z"
@@ -98357,7 +98357,7 @@
     "name": "King's Indian: 7.O-O Nbd7 8.Re1 h6",
     "scid": "E95c",
     "analysis_json": {
-      "description": "This line of the Classical King's Indian Defense is a deep and strategically complex battleground. Black's 8...h6 is a crucial prophylactic move, preventing White's annoying Ng5 and preparing a slow but powerful kingside expansion with ...g5 and the thematic ...f5 pawn break. The resulting middlegames are typically double-edged, with White seeking a space advantage and a queenside attack, while Black aims for a decisive assault on the white king. This opening is perfect for patient, strategic players who thrive in complex positions and enjoy executing long-term plans.",
+      "description": "In this King's Indian line Black stops to play a quiet pawn move on the kingside. It keeps White's pieces out of g5 and prepares to regroup the knight from f6, so that the f-pawn can advance. The cost is time, and White already has more space and a well-supported centre. White can close the centre and push on the queenside, or trade pawns on e5 for a quiet game. Black's chances come on the kingside if the centre stays shut, or from piece play against e4 if it opens.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -98399,8 +98399,8 @@
         "Space control"
       ],
       "common_plans": [
-        "White: Play on the queenside with b4 and the c5 pawn break, aiming to create a passed pawn and restrict Black's pieces. Maintain central control and defend against Black's kingside threats.",
-        "Black: Prepare and execute the ...f5 pawn break to challenge the center and open the f-file. Launch a kingside attack with moves like ...g5-g4, transferring pieces like the knight from d7 to the kingside to attack the white king."
+        "White: Close the centre with d5, then gain queenside space with b4 and c5 while Black is still preparing on the other wing.",
+        "Black: Regroup with ...Nh7 so that ...f5 becomes possible, or open the e-file with ...exd4 and ...Re8 to press on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:40:54.513Z"

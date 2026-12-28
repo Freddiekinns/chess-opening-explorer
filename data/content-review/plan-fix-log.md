@@ -1093,3 +1093,4 @@ independent reviewer before commit; notes per page are in
 | 2026-12-28 05:31 | 2      | 10    | 10 (6 / 4 / 0) / 0 / 0 | 25 / 2 (fixed, re-accepted; 4 further fields polished on the reviewer's notes, accepted) | none (batch 2026-12-28-32) |
 | 2026-12-28 05:33 | 2      | 10    | 10 (8 / 2 / 0) / 0 / 0 | 29 / 7 (fixed, re-accepted, 2 of them twice with the reviewer's own wording; 5 further fields polished, 1 of them twice with the reviewer's own wording) | none (batch 2026-12-28-30) |
 | 2026-12-28 05:33 | 2      | 10    | 10 (5 / 5 / 0) / 0 / 0 | 30 / 5 (fixed, re-accepted, 1 of them twice with the reviewer's own wording; 5 further fields polished on the reviewer's notes, accepted; includes a follow-up to one batch-23 plan) | none (batch 2026-12-28-31) |
+| 2026-12-28 06:29 | 2      | 10    | 10 (9 / 1 / 0) / 0 / 0 | 34 / 6 (fixed, re-accepted) | none (batch 2026-12-28-33) |

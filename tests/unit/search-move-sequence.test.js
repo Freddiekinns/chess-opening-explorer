@@ -97,6 +97,18 @@ describe('searchService — a run of moves', () => {
     expect(await names('e4 c5 a4 h5')).toEqual(['Sicilian Defense']);
   });
 
+  // Black never plays c4, Nf3 or Bf4: these are White's moves with the replies
+  // left out, which is how a system or a gambit is remembered.
+  it.each([
+    ['d4 c4', ['QGA: 3.e4 c5']],
+    ['e4 nf3', ['Sicilian Defense: Open', 'Ruy Lopez: Castles', 'Ruy Lopez: Check']],
+    ['e4 nf3 bb5', ['Ruy Lopez: Castles', 'Ruy Lopez: Check']],
+    ['e4 nf3 b', ['Ruy Lopez: Castles', 'Ruy Lopez: Check']],
+    ['1. e4 2. Nf3', ['Sicilian Defense: Open', 'Ruy Lopez: Castles', 'Ruy Lopez: Check']],
+  ])("reads one side's moves: %s", async (query, expected) => {
+    expect(await names(query)).toEqual(expected);
+  });
+
   it('still searches names for anything that is not all moves', async () => {
     expect(await names('sicilian open')).toEqual(['Sicilian Defense: Open']);
   });

@@ -24361,7 +24361,7 @@
       "icsbot": "Timman's Line, QID "
     },
     "analysis_json": {
-      "description": "Timman's Line is a sharp and ambitious response to the provocative 4...Ba6, immediately creating a complex and dynamic struggle. By defending the c4 pawn with the queen, White signals an intent to fight for central control and the initiative, leading to a strategically rich game where concrete calculation and understanding piece activity are paramount. This opening suits players who enjoy double-edged positions and are not afraid to engage in an early, intricate battle.",
+      "description": "In this line of the Queen's Indian White protects the pawn on c4 with the queen, instead of playing the more common b3. It keeps the queenside pawns flexible, and the queen gets off the back rank. The drawback is that a queen on b3 can be chased. Black's knight can head for a5, where it would attack the queen and the pawn on c4 at the same time. White hopes to develop smoothly and take the centre with e4 before Black makes use of this.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -24404,10 +24404,10 @@
         "Disrupting opponent's development"
       ],
       "common_plans": [
-        "White: Establish control over the e4 square, often with an e2-e4 push, and use the active queen on b3 to create threats and control key diagonals.",
-        "Black: Maintain pressure on the c4 pawn and White's queenside, often with moves like ...c5 or ...Nc6, while challenging White's central ambitions.",
-        "White: Develop the g2 bishop to pressure Black's position and complete development harmoniously, aiming to prove the queen on b3 is a strength.",
-        "Black: Exploit the potentially exposed position of the white queen and seek counterplay by controlling the long diagonal after ...Bb7."
+        "White: Develop with Bg2 and Nc3 and prepare e2-e4 to take the centre while the queen guards c4.",
+        "Black: Play ...Nc6 and ...Na5 to attack the queen and the c4-pawn together.",
+        "White: Meet ...Nc6 with Nbd2, giving the c4-pawn a second defender before Black's knight comes round to attack it.",
+        "Black: Strike at the centre with ...c5, and return the bishop to b7 when the long diagonal matters more than c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T01:03:15.030Z"
@@ -56015,7 +56015,7 @@
     "name": "Nimzo-Indian: Main Line, 8...dxc4 9.Bxc4 cxd4 10.exd4 Be7 11.Qd3",
     "scid": "E57",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a classic Isolated Queen's Pawn (IQP) position, one of the most strategically rich and instructive structures in chess. White accepts a structurally weak d-pawn in exchange for superior piece activity, central control, and attacking chances, particularly on the kingside. This opening is perfect for strategic players who enjoy executing long-term plans and understand the dynamic trade-off between pawn structure and piece activity.",
+      "description": "This is a well-known isolated pawn position from the main line of the Nimzo-Indian. White's pawn on d4 has no neighbours to protect it, but it gives White space and room for active pieces. The queen on d3 already looks at h7, and White often moves the c4-bishop back behind it to make a real threat there. Black has dropped the bishop back to e7 to protect the king. Black will try to block the d-pawn and trade pieces, because the pawn becomes harder to defend as the board empties.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -56055,9 +56055,9 @@
         "Central Dominance"
       ],
       "common_plans": [
-        "White: Use the active pieces and central space to build a kingside attack, often placing a Knight on e5 and using the open e-file. Avoid piece exchanges to maintain attacking potential.",
+        "White: Use the active pieces and central space to build a kingside attack, often placing a knight on e5 and a rook on the half-open e-file. Avoid piece exchanges to maintain attacking potential.",
         "Black: Blockade the d4-pawn by controlling the d5 square. Aim to exchange pieces to reduce White's attacking power and steer the game towards an endgame where the IQP becomes a chronic weakness.",
-        "White: Prepare the d4-d5 pawn push to break open the center at an opportune moment, creating new attacking lines.",
+        "White: Prepare the d4-d5 pawn push to break open the centre at an opportune moment, creating new attacking lines.",
         "Black: Exert pressure on the d4-pawn with pieces, for example, via the ...b6 and ...Bb7 plan, forcing White to be passive."
       ],
       "version": "1.0",
@@ -76229,7 +76229,7 @@
     "name": "King's Indian: Averbakh, 6...c5 7.d5 b5 8.cxb5 a6 9.a4",
     "scid": "E74f",
     "analysis_json": {
-      "description": "This variation of the King's Indian Averbakh system leads to an incredibly sharp and complex struggle, resembling a Benko Gambit. Black sacrifices a pawn with ...b5 to gain long-term queenside pressure and initiative, while White aims to consolidate the extra pawn and use a central space advantage. The game becomes a dynamic battle where Black's activity on the queenside is pitted against White's solid center and potential kingside attack, making it ideal for aggressive, tactical players who are well-prepared and thrive in imbalanced positions.",
+      "description": "Black borrows an idea from the Benko Gambit and gives up the b-pawn to open lines on the queenside. In return Black gets files for the rooks and a strong bishop on g7 that looks towards White's queenside. White has an extra pawn and more space, and 9.a4 supports the pawn on b5 so that a piece can settle there. The bishop on g5 can be a nuisance for Black, but it's also away from the queenside, where Black is about to press.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -76273,7 +76273,7 @@
       ],
       "common_plans": [
         "Black: Open the a and b-files for the rooks, place the queen on a5 or b6, and use the g7-bishop to pressure White's queenside. The goal is to generate overwhelming pressure as compensation for the pawn.",
-        "White: Solidify the extra pawn with moves like a4, develop pieces to control the center, and neutralize Black's queenside initiative. White often aims to trade pieces to reach a favorable endgame or use the central space to launch a kingside attack."
+        "White: If Black takes on b5, recapture with the bishop, which blocks the b-file and makes the extra pawn easier to keep, then develop with Nf3 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:17:54.497Z"

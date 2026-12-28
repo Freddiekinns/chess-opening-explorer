@@ -6009,7 +6009,7 @@
     "moves": "1. e4 f6 2. d4 b6 3. c4 Bb7",
     "name": "Owen Defense: Unicorn Variation",
     "analysis_json": {
-      "description": "The Owen Defense: Unicorn Variation is a highly provocative and unorthodox opening, characterized by the dubious move 1...f6. Black immediately cedes central control and weakens the kingside, banking on the hypermodern plan of challenging White's pawn on e4 with the fianchettoed bishop on b7. This opening is for the truly adventurous player who enjoys navigating strange, unbalanced positions and isn't afraid to play from a theoretically inferior position to surprise an opponent.",
+      "description": "The Unicorn Variation is an odd version of the Owen Defence that starts with 1...f6, a move that takes the best square from Black's own knight and weakens the king. Black then lets White fill the centre with pawns on c4, d4 and e4 and aims a bishop at e4 from b7. White is clearly better, with more space and simple development. Black is hoping that an unfamiliar position will tempt White into pushing too far.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -101052,7 +101052,7 @@
     "name": "Sicilian: Taimanov, 6.Be3 a6 7.Bd3 Nf6 8.O-O Ne5 9.h3",
     "scid": "B48t",
     "analysis_json": {
-      "description": "The Taimanov with 9.h3 is a highly flexible and strategic battleground within the Sicilian Defense. White adopts a solid, classical setup aiming for central control and a potential kingside attack, while Black's system is resilient, focusing on challenging the center and creating counterplay. This opening leads to a complex, maneuvering game ideal for strategic players who enjoy subtle positional struggles and long-term planning over immediate tactical chaos.",
+      "description": "The Taimanov gives Black a flexible position, with a queen on c7 and a knight in the middle of the board on e5. White's 9.h3 is a useful small move: it stops either black knight from jumping to g4 to trouble the bishop on e3, and it prepares to push the f-pawn. White is ahead in development and will look for play on the kingside. Black still has to castle, but the pieces have good squares and ...b5 can come at any time.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -101092,9 +101092,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack, often starting with f2-f4, to challenge Black's king position.",
-        "Black: Prepare and execute the ...d6-d5 pawn break to equalize in the center and open lines for their pieces.",
-        "White: Control the center, restrict Black's counterplay, and methodically improve the position before launching an attack.",
+        "White: Play f4 to drive the knight from e5, then use the space gained to start a kingside attack.",
+        "Black: Develop with ...Bc5 to press on the d4-knight, castle, and look for the freeing ...d5 break.",
+        "White: Meet ...Bc5 with Na4, which attacks the bishop and can be followed by c4 to hold back ...b5 and ...d5.",
         "Black: Develop queenside play with ...b5, often trading the Ne5 for the Bd3 to gain the bishop pair and control of the light squares."
       ],
       "version": "1.0",
@@ -114758,7 +114758,7 @@
     "name": "Sicilian: Boleslavsky, 7.Nb3 Be7 8.O-O O-O 9.Kh1",
     "scid": "B59i",
     "analysis_json": {
-      "description": "The Boleslavsky variation of the Sicilian Defense is a strategically profound and highly respected system. White's 9.Kh1 is a subtle yet crucial prophylactic move, preparing the central f2-f4 pawn break while improving king safety. The resulting middlegames are complex and double-edged, revolving around White's attempts to exploit the d6-square and Black's counterplay based on controlling d5 and expanding on the queenside. This opening is perfect for sophisticated, strategic players who enjoy maneuvering and long-term planning.",
+      "description": "In the Boleslavsky Black pushes the e-pawn to e5 and drives White's knight back to b3. The cost is a hole on d5, which no black pawn can protect any more, and a pawn on d6 that can't easily move forward. In return Black has easy development and a fair share of the centre. White's 9.Kh1 is a small preparatory move that takes the king off the g1-a7 diagonal before the f-pawn advances. If Black gets in ...d5, the problems usually disappear.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -114801,7 +114801,7 @@
         "White: Prepare and execute the f2-f4 pawn break to open the f-file and challenge Black's central pawn on e5.",
         "White: Target the backward d6 pawn and aim to control the critical d5 square.",
         "Black: Expand on the queenside with ...a6 and ...b5 to create counterplay and develop the light-squared bishop to b7.",
-        "Black: Solidify control over the d5 square, often using it as an outpost for a knight, and neutralize White's central pressure."
+        "Black: Fight for the d5-square with ...Be6 and aim for the freeing ...d5 break, which gets rid of the backward pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:55:29.441Z"

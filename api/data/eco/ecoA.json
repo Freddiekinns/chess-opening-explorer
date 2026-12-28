@@ -29369,7 +29369,7 @@
     "name": "Reti: Accepted, 3.Na3 a6",
     "scid": "A09p",
     "analysis_json": {
-      "description": "This line is a modern and flexible treatment of the Reti Accepted. White's unusual knight development to a3 aims to recapture the c4 pawn efficiently, while Black's solid 3...a6 prevents annoying knight jumps and prepares to consolidate the queenside. The resulting positions are highly strategic, focusing on piece maneuvering and long-term structural plans rather than immediate tactical clashes, making it ideal for players who enjoy subtle, positional battles.",
+      "description": "In this branch of the Réti, White lets Black take the pawn on c4 and plans to win it back with the knight from a3. That puts the knight on a good central square, though it takes two moves to get there. Black's 3...a6 prepares to push the b-pawn and chase the knight as soon as it lands on c4. Black gets queenside space in this way, while White has an extra pawn in the centre to work with. There is plenty of play left for both sides.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -29410,7 +29410,7 @@
       ],
       "common_plans": [
         "White: Recapture on c4 with Nxc4, play e3 and d4 to establish central control, fianchetto the king's bishop (g3, Bg2), and exert long-term pressure.",
-        "Black: Solidify the position with ...e6, develop pieces logically (...Nf6, ...Be7), and challenge White's central ambitions with a timely ...c5 or ...e5 pawn break."
+        "Black: When the knight lands on c4, chase it with ...b5 and put a bishop on b7, then develop with ...e6 and ...Nf6 and aim for ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:01:15.593Z"
@@ -53264,7 +53264,7 @@
     "name": "English: Closed, Hort, 7.d3",
     "scid": "A25",
     "analysis_json": {
-      "description": "The Hort Variation of the Closed English is a sophisticated and highly strategic system where both sides adopt a fianchetto setup. White's restrained 7.d3 solidifies the center, aiming for a slow, maneuvering game focused on controlling key squares like d5 and preparing a timely d4 pawn break. This opening is perfect for patient, positional players who enjoy accumulating small advantages and outplaying their opponents in a complex, strategic middlegame.",
+      "description": "Both sides build slowly in this Closed English. White has a bishop on g2 that looks down the long diagonal, and 7.d3 protects the c4-pawn now that Black's bishop attacks it from e6. The pawns haven't been traded yet, so there is time to choose a plan. White usually plays on the queenside, where the g2-bishop helps, while Black has more room on the kingside. A knight on d5 is often a nuisance for Black, because it's hard to drive away without giving something up.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -53306,9 +53306,9 @@
         "Queenside expansion"
       ],
       "common_plans": [
-        "White aims to prepare and execute the d4 pawn break, often preceded by moves like Rb1.",
+        "White: Put a knight on d5, where the c4-pawn supports it, then castle and prepare the d4 break.",
         "Black puts pressure on the c4 pawn with the Be6 and often prepares the ...f5 pawn break for counterplay.",
-        "Both sides maneuver their pieces to improve their positions and control key squares before committing to a concrete plan.",
+        "Black: Line up with ...Qd7 and aim for ...Bh3 to trade off White's bishop on g2 once White has castled, but keep the c7-pawn protected if White has a knight on d5.",
         "White often seeks queenside space with a3 and b4, while Black looks for kingside activity or central counter-pressure."
       ],
       "version": "1.0",
@@ -146115,7 +146115,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 Nc6 8.d5 Na5 9.Nd2",
     "scid": "A89",
     "analysis_json": {
-      "description": "The Leningrad Dutch with 8.d5 Na5 9.Nd2 is a highly complex and strategically dense opening, leading to a tense and double-edged struggle. White seizes a space advantage in the center, aiming to restrict Black and exploit the slightly awkward knight on a5, while Black seeks to undermine White's center with the ...c5 pawn break and launch a characteristic kingside attack. This opening is perfect for sophisticated, strategic players who thrive in unbalanced positions and enjoy executing long-term plans over immediate tactical skirmishes.",
+      "description": "The Leningrad Dutch gives Black an active, slightly risky set-up with a bishop on g7. White pushed the d-pawn to gain space and send the knight to the edge of the board on a5, and 9.Nd2 now protects the c4-pawn that the knight attacks. The knight can become a problem piece if it stays there. Black usually plays ...c5, which stops White's c-pawn from advancing and makes it harder for White to chase the knight with b4. White, meanwhile, has more space and can choose between play on the queenside and the e4 break.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -146155,10 +146155,10 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "White: Play b3 and Qd3 to challenge the Na5 and prepare queenside expansion.",
+        "White: Prepare b4 with a3 and Rb1 to gain queenside space and leave the a5-knight short of squares.",
         "Black: Prepare and execute the ...c5 pawn break to undermine White's d5-pawn.",
-        "White: Prepare the e2-e4 pawn break to open the center and challenge Black's kingside control.",
-        "Black: Maneuver pieces (e.g., ...Qe8-h5) to build a kingside attack, leveraging the power of the g7-bishop."
+        "White: Prepare the e2-e4 pawn break to open the centre and challenge Black's kingside control.",
+        "Black: After ...c5, prepare ...b5 with ...a6 and ...Rb8 to open the queenside, where the g7-bishop bears down on the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:27:58.863Z"
@@ -149112,7 +149112,7 @@
     "name": "Dutch: 2.c4 Nf6 3.g3 e6 4.Bg2 Be7 5.Nh3 O-O 6.O-O d6 7.Nc3 Qe8",
     "scid": "A91",
     "analysis_json": {
-      "description": "This variation of the Leningrad Dutch is a strategically complex and double-edged system. Black's characteristic `...Qe8` move signals aggressive intentions, preparing to transfer the queen to the kingside to launch an attack, often supported by a pawn storm. This opening is ideal for creative and ambitious players who enjoy creating imbalances and are comfortable navigating sharp, strategic middlegames where long-term plans and attacking ideas are paramount.",
+      "description": "This is the Classical Dutch, with Black's pawns on d6, e6 and f5 and a bishop on e7. The queen goes to e8 so that it can swing over to h5 and join an attack on White's king. White has developed the king's knight to h3 instead of f3, which leaves the long diagonal open for the bishop on g2 and gives the knight a route to f4. White will try to open the centre with e4. If that succeeds, the pawn on e6 can become a weakness.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -149155,9 +149155,9 @@
       ],
       "common_plans": [
         "Black's Plan: Transfer the queen to the kingside (Qe8-h5), prepare a pawn storm with ...g5-g4, and build an attack against the white king.",
-        "White's Plan: Control the center, often by preparing the e2-e4 pawn break, and launch a queenside counterattack to punish Black's kingside focus.",
-        "Black's Plan: Use the f-pawn to exert pressure on the center and control the e4-square, creating a solid anchor for kingside operations.",
-        "White's Plan: Reposition the Nh3 to f2 to defend the kingside or to f4 to challenge Black's control and create threats."
+        "White: Play e2-e4 to open the centre before Black's attack gets going, then put a rook on e1 to press against the e6-pawn.",
+        "Black's Plan: Use the f-pawn to exert pressure on the centre and control the e4-square, creating a solid anchor for kingside operations.",
+        "White: Bring the h3-knight to f4, where it attacks e6 and stops Black's queen from swinging over to the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:45:51.403Z"

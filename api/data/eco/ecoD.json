@@ -17841,7 +17841,7 @@
       "icsbot": "Alekhine Variation, Chigorin Defense "
     },
     "analysis_json": {
-      "description": "The Alekhine Variation is a sharp and ambitious attempt by White to punish the provocative Chigorin Defense. By moving the queen to a4, White immediately questions Black's setup, creating tactical threats against the c6 knight and along the a4-e8 diagonal. This opening leads to highly complex and unbalanced positions, suiting aggressive, tactical players who thrive on calculating concrete variations and fighting for the initiative from the very first moves.",
+      "description": "In the Chigorin Black develops a knight in front of the c-pawn and plays for active pieces rather than a solid wall. White's queen move to a4 pins that knight to the king, so Black's grip on the centre is less secure than it looks. Black's bishop on g4 is active too, and it often takes the knight on f3, which leaves White with doubled pawns. White then has the two bishops and Black has quick development.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -17881,10 +17881,10 @@
         "Provocative Play"
       ],
       "common_plans": [
-        "White: Resolve the central tension with cxd5, exploit the pressure on c6, and use the active queen to create threats on the queenside and in the center.",
-        "Black: Relieve the pin on the f3 knight with ...Bxf3, damaging White's kingside pawn structure and fighting for control of the dark squares.",
-        "White: Develop quickly, sometimes castling queenside, to launch a direct attack against the Black king.",
-        "Black: Create counterplay against White's center, often with a timely ...e5 pawn break, and activate the rooks on the central files."
+        "White: Resolve the central tension with cxd5, exploit the pressure on c6, and use the active queen to create threats on the queenside and in the centre.",
+        "Black: Take the knight with ...Bxf3 to damage White's kingside pawns before White resolves the tension in the centre.",
+        "White: If Black takes on f3, recapture with the g-pawn to keep the centre strong, and use the half-open g-file for a rook.",
+        "Black: Play ...e6 to support d5 and free the f8-bishop, then develop the g8-knight and castle kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:34:37.484Z"
@@ -97131,7 +97131,7 @@
     "name": "QGD: Tartakower, 8.Be2 Bb7 9.Bxf6 Bxf6 10.cxd5 exd5 11.b4",
     "scid": "D58n",
     "analysis_json": {
-      "description": "This variation of the Tartakower Defense leads to a rich, strategic struggle defined by pawn structure. White's signature plan is the queenside minority attack, initiated by 11.b4, aiming to create long-term weaknesses in Black's camp. Black's position is resilient, relying on the active bishop on f6 and solid central control to generate counterplay. This opening is ideal for patient, strategic players who enjoy maneuvering and executing long-term plans.",
+      "description": "White gives up a bishop for a knight in this Tartakower line and gets a clear plan in return. The pawn on b4 will go to b5 to attack Black's pawns, the idea known as the minority attack. If it works, Black is left with a weak pawn on the c-file. Black has the two bishops, and the one on f6 looks along the diagonal at d4. Black can either sit tight on the queenside or free the position with ...c5, and the choice of moment matters a lot.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97174,8 +97174,8 @@
       ],
       "common_plans": [
         "White: Execute the minority attack with b5, exchange on c6, and pressure the resulting backward pawn on the c-file.",
-        "Black: Prepare and execute the ...c5 pawn break to challenge White's center and neutralize queenside pressure.",
-        "Black: Utilize the active f6-bishop and open g-file to create counterplay on the kingside or in the center.",
+        "Black: Prepare and execute the ...c5 pawn break to challenge White's centre and neutralise queenside pressure.",
+        "Black: Challenge the b4-pawn with ...a5 and support d5 with ...c6, while the f6-bishop keeps up the pressure on d4.",
         "White: Control the c-file with rooks and use the queenside space advantage to restrict Black's pieces."
       ],
       "version": "1.0",

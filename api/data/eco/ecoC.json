@@ -12108,7 +12108,7 @@
     "name": "French: Tarrasch, Closed, Leningrad, 9.O-O",
     "scid": "C06d",
     "analysis_json": {
-      "description": "This variation of the French Tarrasch leads to a highly complex and strategically dense middlegame. White leverages a central space advantage to prepare a kingside attack, while Black aims to undermine White's pawn on e5 with the critical ...f6 pawn break and generate counterplay on the queenside. The resulting positions are rich in long-term plans, making this opening ideal for patient, strategic players who excel at maneuvering and understanding pawn structure dynamics.",
+      "description": "In the Leningrad Variation Black moves the knight from d7 to b6 instead of attacking White's centre with ...f6. The idea is to push the a-pawn and gain space on the queenside. The drawback is that Black's kingside has few defenders, and White's pawn on e5 keeps other pieces from helping. White has a free hand to build up there. White is clearly better if the attack is handled well, though Black's closed centre gives some protection.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -12151,10 +12151,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Prepare the f2-f4 pawn push to bolster the e5-pawn and launch a kingside attack, often involving piece transfers to that side of the board.",
-        "Black: Prepare and execute the ...f6 pawn break to challenge White's center, opening lines for the pieces and activating the 'bad' light-squared bishop.",
-        "White: Control the d4-square, prevent Black's counterplay, and slowly improve the position before launching a decisive attack.",
-        "Black: Exert pressure on the d4-pawn and the queenside, using the open c-file and the active knight on b6."
+        "White: Play Nf3 and bring the other knight to f4 or g3, then use the d3-bishop and c1-bishop to build an attack against the kingside.",
+        "Black: Push ...a5-a4, and to a3 if allowed, to gain space and drive White's knight away from b3.",
+        "White: Play Nf3, and if Black's bishop is still on f8, Bg5. When ...Be7 blocks the attack on the queen, trade the dark-squared bishops to weaken the squares around Black's king.",
+        "Black: Play ...Bd7 and ...Nb4 to harass the d3-bishop, and keep the king flexible, since castling kingside can walk into the attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:28:13.081Z"
@@ -38684,7 +38684,7 @@
       "chronos": "Vienna: Hamppe-Allgaier gambit, Alapin variation"
     },
     "analysis_json": {
-      "description": "This variation of the Vienna Gambit is an exceptionally sharp and double-edged line, plunging the game into immediate tactical chaos. White gambits a pawn and displaces a knight to launch a ferocious attack against the Black king, while Black aims to consolidate, repel the assault, and use the extra material to counter-attack. It's a perfect choice for fearless, tactical players who thrive on complications and are willing to walk a tightrope from the very first moves.",
+      "description": "In the Hamppe-Allgaier Gambit White's knight goes to g5 with no way back, since the squares behind it are covered. Black has just played the calm 6...d6 and next plans ...h6 to attack it. White then has to give the knight up on f7 and hope that the exposed king makes up for it. It's an old-fashioned attacking gambit and a lot of fun in fast games. Black should come out ahead with sensible defence, but has to get through some rough moments first.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -38723,9 +38723,9 @@
         "Consolidation and Counter-punch"
       ],
       "common_plans": [
-        "White: Develop rapidly with d4 and Bc4, aiming for a decisive attack on the f7-square, often involving a knight sacrifice. The h-file is a key avenue for attack.",
-        "Black: Solidify the position with ...h6 and ...Nf6, challenge White's center, and complete development. The goal is to survive the initial onslaught and use the extra pawn to win in the middlegame or endgame.",
-        "Black: A key defensive idea is to challenge the Ng5 with ...h6, forcing White to commit to a sacrifice or retreat, after which Black can try to untangle and consolidate."
+        "White: Play Bc4 and d4 straight away. When ...h6 comes, sacrifice with Nxf7 and use the f-file and the c1-bishop to keep the king in the open.",
+        "Black: Force matters with ...h6, take the knight on f7 and hide the king on g7, then develop with ...Nf6 and ...Be7.",
+        "Black: If White develops the bishop to c4 before pushing the d-pawn, reply ...Ne5 to cover f7 and attack the bishop. Once White's d-pawn controls e5, use ...h6 instead."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:11:38.484Z"
@@ -164485,7 +164485,7 @@
     "eco": "C40",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Gunderam Gambit is an unusual and provocative response to the King's Knight Opening. By sacrificing and immediately regaining a pawn, Black creates an unbalanced position where their queen becomes a very active, albeit potentially vulnerable, piece early in the game. This opening leads to a strategic struggle, with White aiming to complete development and exploit the exposed queen, while Black uses their queen's mobility to disrupt White's plans and create counter-chances. It is well-suited for creative players who enjoy offbeat lines and navigating complex, non-standard positions.",
+      "description": "The Gunderam Gambit offers the pawn on e5, and White has walked into its trap. The natural move 4.d3 let Black's queen give check on a5, attacking the king and the knight on e5 at the same time, and the knight was lost. White has one pawn for it, which isn't nearly enough. White does have quicker development and Black's queen is a little exposed, so there are some practical chances. Instead of 4.d3, a developing move such as 4.Nc3 avoids the trick, because the knight on c3 blocks the check.",
       "style_tags": [
         "Offbeat",
         "Dynamic",
@@ -164525,10 +164525,10 @@
         "Disrupting Coordination"
       ],
       "common_plans": [
-        "White: Complete development with 0-0, then use moves like f4 to challenge Black's central control and harass the Black queen.",
-        "Black: Develop pieces like ...d6, ...Be6, and ...Nc6 to support the queen and justify its early activity, aiming to create threats before White is fully coordinated.",
-        "White: Methodically develop pieces (e.g., Bd2, Be3) to challenge the Black queen, forcing it to move and gaining valuable tempo.",
-        "Black: Seek to trade the active queen if it becomes a liability, aiming for an equal or slightly better endgame where White's initial development advantage has dissipated."
+        "White: Chase the queen with d4 or f4, gaining time to develop, and push the e-pawn to drive the f6-knight back as well.",
+        "Black: Play ...d5 to challenge the e4-pawn, step back with the queen to c7 and finish developing. A calm position is all Black needs with an extra piece.",
+        "White: Castle and open the centre while Black's king is still in the middle, avoiding trades of queens and minor pieces.",
+        "Black: Trade pieces at every good chance, starting with the queens, because the extra knight decides an endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:00:22.132Z"

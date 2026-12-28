@@ -64654,5 +64654,65 @@
     "verdict": "fixed",
     "contentHash": "73f340a28feae5f6",
     "notes": "The overview had the bishop controlling d5; it guards e4 and blocks the d-pawn, so White needs Bc2 before d4."
+  },
+  "rnbqk2r/pp2ppbp/2pp1np1/8/2BPP3/2N2Q2/PPP2PPP/R1B1K1NR w KQkq - 2 6": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "2831b41c3f689eff",
+    "notes": "Plans were loose: Black has already played ...c6, so ...b5 needs no ...a6; the d4-pawn's lack of a defender wasn't mentioned."
+  },
+  "r1bqkbnr/ppp2p1p/2np4/6N1/4PppP/2N5/PPPP2P1/R1BQKB1R w KQkq - 0 7": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "ae4a3c1c671a715a",
+    "notes": "Plans 1 and 2 repeated each other, and the overview didn't say White has to give up the g5-knight."
+  },
+  "rn1qkb1r/ppp2ppp/4pn2/4N3/3Pb1P1/2N5/PPP4P/R1BQKB1R w KQkq - 1 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "853a85a4fee486ea",
+    "notes": "Missed that Nxe4 followed by Qf3 with a mate threat is White's only good way on; all four plans were generic."
+  },
+  "rnbq1rk1/1p3pbp/p1pp1np1/4p3/2P1P3/2NP2P1/PP2NPBP/R1BQ1RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "12d615b6ac25d8cf",
+    "notes": "Plan 3 sent the b8-knight to c7 or b7, which it doesn't do here; plan 2 was vague. American spellings converted in text otherwise kept."
+  },
+  "r1bqkb1r/pp3pp1/1np1pn1p/6N1/3P4/3B4/PPP1QPPP/R1B1K1NR w KQkq - 0 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "7586584b27cb5ab4",
+    "notes": "Plan 1 recommended ...g6, which weakens the kingside for nothing; plan 3's trade of the b6-knight for the d3-bishop isn't a real route."
+  },
+  "r1bqkb1r/pp3ppp/1nn1p3/3pP3/3P4/3B4/PP1NNPPP/R1BQ1RK1 b kq - 2 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "88d82d3d0c6d31ab",
+    "notes": "With the knight on b6 the ...f6 break is not Black's main plan; ...a5-a4 is. Plans 2 and 3 were vague."
+  },
+  "rnb1kb1r/pp1p1ppp/2p2n2/4q3/4P3/2NP4/PPP1BPPP/R1BQK2R b KQkq - 1 6": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "3a1161ff9f527af7",
+    "notes": "Said Black had sacrificed and regained a pawn; in fact ...Qa5+ won White's knight and Black is a piece up for a pawn."
+  },
+  "r1bqkb1r/1p1n1ppp/p3pn2/2p5/2QP4/5NP1/PP2PPBP/RNB1K2R w KQkq - 0 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "d4264aa4bc002606",
+    "notes": "Plans 0 and 3 were general; overview was brochure copy. American spellings converted in text otherwise kept."
+  },
+  "r2qk2r/3nppbp/3p1np1/2pP4/4P3/2N2N1P/PP3PP1/R1BQ1K1R w kq - 1 11": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "0a9ece1200778255",
+    "notes": "Plan 1's g4 and Rb1 aren't how White consolidates; missed g3 and Kg2, Qc2, a4 and Nb5. American spellings converted in text otherwise kept."
+  },
+  "r1r3k1/pp1bppbp/3p1np1/q3n2P/3NP3/1BN1BP2/PPPQ2P1/2KR3R b - - 0 13": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "8a72adcf96c986aa",
+    "notes": "Both plans lacked prefixes, and Black's main reply 13...Nxh5 wasn't mentioned."
   }
 }

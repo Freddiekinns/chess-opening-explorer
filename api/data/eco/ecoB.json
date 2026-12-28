@@ -25090,7 +25090,7 @@
     "name": "Modern: 3.Nc3 d6 4.Bc4",
     "scid": "B06n",
     "analysis_json": {
-      "description": "This aggressive line against the Modern Defense sees White immediately develop pieces to challenge Black's kingside, with the Bc4 and Qf3 battery putting direct pressure on the f7 square. The resulting positions are sharp and tactical, demanding precise calculation from both sides as Black seeks to neutralize the early threats and launch a counterattack. This opening is perfect for players who enjoy dynamic, double-edged battles and are not afraid to engage in early tactical skirmishes.",
+      "description": "White wastes no time against the Modern Defence. The queen and bishop both aim at f7, the pawn next to Black's king, in the hope of a quick win. Black has seen it coming: the knight on f6 blocks the queen, and the pawn on c6 is ready to support ...d5 or ...b5. White's queen has taken the square the knight normally uses, so the pawn on d4 is short of protection. If Black defends calmly, the game is about level.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -25132,8 +25132,8 @@
         "Prophylaxis against threats"
       ],
       "common_plans": [
-        "White: Continue the kingside attack with h4-h5, prepare the e4-e5 pawn break, and look for sacrifices on f7 or e6.",
-        "Black: Neutralize the immediate threats, challenge White's center with a timely ...e5 pawn break, and create counterplay on the queenside with ...a6 and ...b5."
+        "White: Push e5 to dislodge the f6-knight and open the queen's view of f7. A slower way is Bb3 and Nge2, followed by h4-h5.",
+        "Black: Castle, then hit the centre with ...e5 or ...d5, and gain time with ...b5 against the c4-bishop. The d4-pawn is a natural target for the g7-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:49:06.846Z"
@@ -49673,7 +49673,7 @@
     "name": "Caro-Kann: Steinitz, 5.Bc4 Ngf6 6.Ng5, 8.Bd3 h6",
     "scid": "B17u",
     "analysis_json": {
-      "description": "This line of the Caro-Kann initiates a sharp, dynamic struggle right from the opening. White's aggressive 6.Ng5 puts immediate pressure on the f7-square, forcing Black to play precisely to neutralize the threat. The resulting middlegames are often double-edged and complex, frequently featuring opposite-side castling and a race to attack the enemy king. This opening is ideal for tactical players who enjoy navigating concrete variations and fighting for the initiative in unbalanced positions.",
+      "description": "White is playing the most aggressive set-up against the solid ...Nd7 Caro-Kann. The knight on g5 looked at f7 with ideas of a quick sacrifice, and Black has taken care of that before asking the knight to leave with ...h6. There's a second point to Black's last few moves: the queen now attacks the pawn on d4. White usually brings the knight back to f3 to guard it. White's pieces are active, but Black's position is sturdy and the chances are close to even.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -49715,9 +49715,9 @@
       ],
       "common_plans": [
         "White: Castle queenside and launch a kingside pawn storm with h4-h5 and g4 to attack the Black king.",
-        "Black: Consolidate the kingside, often by playing ...g6, and create counterplay against White's king, typically via a ...c5 pawn break and queenside expansion.",
-        "White: Use the active bishop on d3 and queen on e2 to maintain pressure and create threats against Black's king.",
-        "Black: Challenge White's active pieces, aiming to trade the Nb6 for the strong Bd3 bishop to relieve pressure and simplify into a better structure."
+        "Black: Strike with ...c5 at once to trade off the d4-pawn, then develop with ...Bd6 and castle.",
+        "White: Retreat with N5f3 to cover d4, then plant a knight on e5 and develop with Bd2 so that castling queenside is possible.",
+        "Black: Develop the c8-bishop with ...Bd7, and bring the b6-knight to d5 once White has castled queenside, when chasing it with the c-pawn would loosen White's own king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:34:29.155Z"
@@ -130659,7 +130659,7 @@
     "name": "Sicilian: Dragon, Yugoslav, Old Main Line, 12.h4 Ne5 13.h5",
     "scid": "B79f",
     "analysis_json": {
-      "description": "The Yugoslav Attack against the Sicilian Dragon is one of the most ferocious and theoretically demanding openings in chess, leading to a thrilling, double-edged battle. Both sides launch all-out attacks against the enemy king, creating a high-stakes race where a single tempo can be decisive. This opening is perfect for brave, tactical players who thrive on complex, sharp positions and are willing to engage in deep theoretical preparation.",
+      "description": "This is the Yugoslav Attack against the Dragon at full speed. The kings have castled on opposite sides, and White has just pushed the h-pawn to h5, offering it to open the file towards Black's king. Black's pieces are all pointed the other way, with a queen on a5, a rook on c8 and a knight on e5 that can jump to c4. Neither side has time for a quiet move. Black usually takes the pawn, and White's attack gives slightly the better chances.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -130700,8 +130700,8 @@
         "The Power of the Dragon Bishop"
       ],
       "common_plans": [
-        "White aims to open the h-file with hxg6, followed by bringing rooks to the h-file to attack the black king. Sacrifices on g6 and h7 are common to break through.",
-        "Black's primary plan is a queenside counterattack, often involving the thematic exchange sacrifice ...Rxc3 to shatter White's pawn cover. The knight on e5 is a key piece, controlling central squares and aiding in both attack and defense."
+        "White: Trade dark-squared bishops with Bh6, open the h-file with hxg6 or g4, and use Nd5 to offer a queen trade or remove the f6-knight.",
+        "Black: Take the pawn with ...Nxh5 to slow the attack, then give up a rook with ...Rxc3 to break open White's king, or play ...Nc4 to trade off the b3-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:14:06.358Z"

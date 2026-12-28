@@ -31360,7 +31360,7 @@
       "icsbot": "Prickly Pawn Pass System, English "
     },
     "analysis_json": {
-      "description": "The Botvinnik System is a sophisticated and strategic setup for White, creating a solid 'small center' that is difficult to challenge directly. Black's response, culminating in the 'Prickly Pawn Pass System' with 8...a6, signals a clear plan: prepare queenside expansion with ...b5 to counter-punch against White's central grip. This opening leads to a complex, slow-burning strategic battle, ideal for patient players who excel at maneuvering, understanding pawn structures, and executing long-term plans.",
+      "description": "White has built the Botvinnik System, with pawns on c4, d3 and e4 making a solid block that is hard to attack. The hole it leaves on d4 is the price. Black plays in King's Indian style and has added ...c6 and ...a6, two small moves that prepare to push the b-pawn. White usually looks to the kingside with f4, and Black to the queenside. Nothing will happen fast, and White has slightly more space.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -31404,10 +31404,10 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White: Prepare and execute the f2-f4 pawn break to challenge Black's center and initiate a kingside attack. Often involves playing h3 first to prevent ...Ng4.",
+        "White: Prepare and execute the f2-f4 pawn break to challenge Black's centre and initiate a kingside attack. Often involves playing h3 first to prevent ...Ng4.",
         "Black: Systematically prepare and execute the ...b7-b5 pawn push to gain queenside space and challenge White's c4-pawn.",
-        "White: Maneuver the knight from e2 to g3 to support the kingside and control f5, or reroute the c3 knight to support the center.",
-        "Black: Reroute the b8-knight, often via d7 to c7 or b7, to support the queenside expansion and control the critical d5 square."
+        "White: Slow Black down on the queenside with a3 and b4, gaining space there first before turning to the f-pawn.",
+        "Black: Develop with ...Nbd7 and ...Re8, and use ...b5 to put a question to the c4-pawn. If it moves or is traded, ...d5 becomes possible."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:11:56.565Z"
@@ -118894,7 +118894,7 @@
     "name": "Benko Gambit: 7.e4 Line, 9.Nf3 Bg7 10.h3 Nbd7",
     "scid": "A59f",
     "analysis_json": {
-      "description": "This modern line of the Benko Gambit leads to a rich, strategic struggle where Black's long-term queenside pressure compensates for the sacrificed pawn. White's king is uniquely placed on f1, creating a solid but slightly passive setup, aiming to consolidate the material advantage and use the central space. This opening is ideal for patient, strategic players who enjoy fighting for the initiative and understanding the nuances of positional compensation over a long game.",
+      "description": "This is a main line of the Benko Gambit. Black gave up a pawn on the queenside and got two half-open files for the rooks in return, and White lost the right to castle when the bishops were traded on f1. White's plan is simple enough: walk the king to safety on g2 or h2, then try to use the extra pawn. Black's rooks and the bishop on g7 will press on the queenside for a long time. White has an edge, but Black's side is easy to play.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -118937,10 +118937,10 @@
         "Fianchetto Bishop Power"
       ],
       "common_plans": [
-        "Black: Exert maximum pressure on the a- and b-files with rooks, maneuver the knight to b6 (...Nbd7-b6), and use the g7-bishop to control the long diagonal.",
-        "White: Consolidate the extra pawn, often with moves like Kg2 and Rb1, use the central space to restrict Black, and prepare g2-g4 to challenge Black's key bishop.",
-        "Black: Prepare the ...e7-e6 pawn break to undermine White's central control and open lines for the g7-bishop.",
-        "White: Seek favorable piece trades, especially of the major pieces on the queenside, to relieve the pressure and transition into a winning endgame."
+        "Black: Exert maximum pressure on the a- and b-files with rooks, manoeuvre the knight to b6 (...Nbd7-b6), and use the g7-bishop to control the long diagonal.",
+        "White: Tuck the king away with g3 and Kg2, then protect the b2-pawn and the queenside with Qc2 so that the c1-bishop can develop.",
+        "Black: Castle and put a rook on e8 first, then play ...e6 to loosen White's d5-pawn. The rook can then recapture on e6.",
+        "White: Play a4, guard the e4-pawn with Qc2, and only then put a knight on b5 to plug the b-file and blunt Black's rooks."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:33:59.916Z"

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1bqkbnr/pp1ppp1p/2n3p1/2p5/4P1P1/2NP4/PPP2P1P/R1BQKBNR b KQkq - 0 4",
+      "name": "Portland Attack, Sicilian",
+      "eco": "B23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 2 to 4 were generic, plan 1 attacked a king that has not castled, and prefixes were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/ppp2ppp/2n5/3p4/2BP4/1Qb2N2/P4PPP/R1B2RK1 w kq - 0 11",
+      "name": "Italian Game: Giuoco Piano, Bernstein Variation",
+      "eco": "C54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview said White sacrificed one pawn (it is two at this point) and neither plan covered the rook on a1 or 11.Bxd5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kbnr/1pp2ppp/p1pq4/4p3/4P3/N4N2/PPPP1PPP/R1BQ1RK1 b kq - 3 6",
+      "name": "Spanish: Exchange, Bronstein, 6.Na3",
+      "eco": "C68",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 omitted long castling and ...Be6 against Nc4, plan 1 had American spelling and the overview was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/8/3pp3/3N4/6P1/PPP1PPBP/RNBQK2R w KQkq - 0 6",
+      "name": "Queen's Pawn: 2.Nf3 e6 3.g3 c5",
+      "eco": "D02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 supported the centre with ...f5, which loosens it, and the overview was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/4p3/2pn2B1/3P4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 9",
+      "name": "QGD: Orthodox, Rubinstein, 7.Qc2 c5 8.cxd5 Nxd5",
+      "eco": "D62",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 proposed a minority attack that does not fit the structure; the likely target is an isolated d5-pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb2rk1/ppp2pbp/3p2p1/3Pp2n/2P1P2q/2N1BP2/PP1Q2PP/R3KBNR w KQ - 3 9",
+      "name": "King's Indian: Saemisch, Orthodox, Bronstein Variation",
+      "eco": "E87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of 8...Qh4+, the queen sacrifice after 9.g3 Nxg3, was missing from the overview and both plans.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2q1rk1/1b2bppp/ppnppn2/8/2P1P3/N1N1B3/PP2BPPP/R2Q1RK1 w - - 2 12",
+      "name": "Sicilian: Taimanov, Szen, Hedgehog, 11.Be3 Bb7",
+      "eco": "B44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 recommended f4-f5 vaguely, plan 4 was generic, and prefixes were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kb1r/1pq2ppp/p2ppn2/8/3NP3/2N2B2/PPP2PPP/R1BQ1RK1 b kq - 3 8",
+      "name": "Sicilian: Scheveningen, Classical, 7.O-O Qc7 8.Bf3",
+      "eco": "B84",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed f2-f4 through White's own bishop on f3; the overview repeated it.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/p2n1ppp/1ppbpn2/3p4/2PP4/1PN1PN2/P1Q1BPPP/R1B1K2R w KQ - 0 9",
+      "name": "Semi-Slav: 6.Qc2 Bd6 7.b3 O-O 8.Be2 b6",
+      "eco": "D45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview used the name of a different opening (the Slow Slav); plans 3 and 4 were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1k2r/ppppqppp/2n1p3/8/2PPn3/2B2NP1/PP2PP1P/2RQKB1R b Kkq - 2 8",
+      "name": "Bogo-Indian: Nimzowitsch, 5.g3 Nc6 6.Nc3 Bxc3 7.Bxc3 Ne4 8.Rc1",
+      "eco": "E11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said the exchange on c3 damages White's pawns, but 8.Rc1 lets the rook recapture; plan 4 was generic.",
+      "severity": "substantive"
+    }
+  ]
+}

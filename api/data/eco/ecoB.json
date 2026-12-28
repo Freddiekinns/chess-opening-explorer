@@ -95502,7 +95502,7 @@
     "name": "Sicilian: Taimanov, Szen, Hedgehog, 11.Be3 Bb7",
     "scid": "B44y",
     "analysis_json": {
-      "description": "This is a classic Hedgehog setup within the Sicilian Taimanov, a highly strategic and resilient system for Black. Black voluntarily accepts a space disadvantage in exchange for a solid, flexible pawn structure (on a6-b6-d6-e6) that is devoid of weaknesses and full of latent energy. The game is a battle of patience and deep positional understanding, ideal for players who enjoy absorbing pressure and waiting for the perfect moment to launch a decisive counter-attack with pawn breaks like ...b5 or ...d5.",
+      "description": "This is a Hedgehog reached from the Taimanov Sicilian. Black keeps the pawns on a6, b6, d6 and e6 and lets White have the extra space, trusting that the position is hard to attack. White's pawns on c4 and e4 hold back both of Black's freeing moves, but the knight on a3 is on a poor square and needs a new job. Most of the game is spent manoeuvring, and it often comes to life only when Black finally manages ...b5 or ...d5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -95544,10 +95544,10 @@
         "Queenside Expansion (...b5)"
       ],
       "common_plans": [
-        "Black's primary plan is to complete development and prepare for one of two key pawn breaks: ...b5 to challenge White on the queenside, or the more ambitious ...d5 to strike at the center. This involves maneuvering pieces to support these breaks, such as Qc7, Rfd8, and Rc8.",
-        "White aims to use their space advantage to restrict Black's pieces and prevent these liberating pawn breaks. A common plan is to build up pressure, often preparing for a kingside attack with moves like f4-f5, or to methodically improve their pieces while controlling the critical d5-square.",
-        "White often repositions the 'misplaced' knight from a3 to a more useful square, typically via Na3-c2, from where it can influence the center or support queenside operations.",
-        "Black's light-squared bishop on b7 is a key piece, exerting long-term pressure on the e4 pawn and the long diagonal. Black will often try to increase its scope by challenging White's central control."
+        "Black: Prepare ...b5 or ...d5 with ...Rc8, ...Re8 and ...Qc7-b8, keeping the queen off the c-file before the position opens.",
+        "White: Hold the bind with f3, Rc1 and Qd2, and put a rook on d1 to make ...d5 harder to play.",
+        "White: Reroute the knight with Na3-c2, from where it can go to d4 or support b4 on the queenside.",
+        "Black: Move the c6-knight with ...Ne5, which attacks the c4-pawn and opens the b7-bishop's view of e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:20:26.717Z"
@@ -136736,7 +136736,7 @@
     "name": "Sicilian: Scheveningen, Classical, 7.O-O Qc7 8.Bf3",
     "scid": "B84",
     "analysis_json": {
-      "description": "This variation of the Classical Scheveningen is a sophisticated and strategically dense battle. White's 8.Bf3 develops the bishop to an active post, bolstering the crucial e4-pawn and preparing to influence the center, often setting the stage for a kingside expansion with f4. Black maintains a solid, flexible pawn structure, aiming for queenside counterplay with ...b5 and challenging White's central control. This opening is perfect for strategic players who appreciate complex maneuvering, long-term planning, and the subtle interplay between attack and defense.",
+      "description": "White develops the bishop to f3 in this Scheveningen, an unusual but logical square. It protects the pawn on e4 and looks down the long diagonal towards Black's rook on a8, which makes an immediate ...b5 riskier. The drawback is that the bishop stands in front of the f-pawn, so White has to attack in a different way from usual. Black has the flexible small centre on d6 and e6 and can develop normally before deciding on a break.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -136776,10 +136776,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Execute a kingside attack, often initiated by f2-f4 and sometimes g2-g4, aiming to break through on the f-file or against the Black king.",
-        "White: Control the center, particularly the d5 square, by challenging Black's pieces and preparing to occupy it with a knight.",
-        "Black: Launch a queenside minority attack with ...b7-b5-b4 to undermine White's c3-knight and create weaknesses.",
-        "Black: Maintain a solid defensive structure while preparing a central break with ...d6-d5 at an opportune moment."
+        "White: Advance with g4-g5 to drive away the f6-knight. The bishop can then retreat to g2, which frees the f-pawn to join the attack.",
+        "White: Restrain the queenside with a4, then develop with Be3 and Re1, keeping the e5 advance in mind.",
+        "Black: Prepare ...b5 with ...Nc6, ...Bd7 and ...Rb8, so that neither the c6-knight nor the a8-rook is exposed on the f3-bishop's diagonal. Later ...b5-b4 chases the c3-knight.",
+        "Black: Develop with ...Be7 and ...O-O, and bring a knight to e5, where it attacks the f3-bishop and looks at c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:44:29.847Z"
@@ -163224,7 +163224,7 @@
     "moves": "1. e4 c5 2. Nc3 Nc6 3. d3 g6 4. g4",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Portland Attack is a rare and highly aggressive sideline against the Closed Sicilian, characterized by the provocative 4. g4 pawn thrust. White immediately challenges Black's kingside fianchetto, aiming to seize space and launch a premature attack, often leading to sharp, double-edged positions. This opening is ideal for creative and aggressive players who enjoy surprising their opponents and navigating unconventional tactical battles from the very first moves.",
+      "description": "The Portland Attack is a rare sideline of the Closed Sicilian. White throws the g-pawn forward on move four, daring Black to go ahead with the natural bishop development to g7. The pawn gains some kingside space and prepares h4 and h5 to prise open the h-file. The price is a loose kingside and less control of the centre, so a calm reply is usually the best one. It works mainly as a surprise in fast games.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -163265,10 +163265,10 @@
         "Space Grab"
       ],
       "common_plans": [
-        "White plans to continue the kingside assault with h2-h4-h5, opening lines against the black king, often before completing development.",
-        "White aims to use the space advantage on the flank to cramp Black's pieces and create tactical opportunities.",
-        "Black's primary plan is to counter-attack in the center, typically with a ...d5 pawn break, to punish White for neglecting central control.",
-        "Black can also challenge White's flank expansion directly with ...h5 or simply continue development (...Bg7) and aim to exploit the weaknesses created by the g4-pawn."
+        "White: Continue with h4-h5 to attack the g6-pawn and open the h-file for the rook.",
+        "White: Develop with Bg2 and Be3 behind the pawns, keeping the king in the middle until it is clear which side is safer.",
+        "Black: Prepare ...d5 with ...Bg7, ...e6 and ...Nge7 to open the centre, where White's king has no shelter yet.",
+        "Black: Challenge the g4-pawn with ...h5, or play ...d6 so that the c8-bishop attacks it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:03:46.941Z"

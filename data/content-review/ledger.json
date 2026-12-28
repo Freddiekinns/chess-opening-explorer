@@ -65614,5 +65614,65 @@
     "verdict": "fixed",
     "contentHash": "1d1ad2206a99814d",
     "notes": "Described doubled c-pawns and a weak c4-pawn that the trade on d5 has removed; the target is c3, and the knight on d5 was ignored."
+  },
+  "r1bqkbnr/pp1ppp1p/2n3p1/2p5/4P1P1/2NP4/PPP2P1P/R1BQKBNR b KQkq - 0 4": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "0a8e34bb42846319",
+    "notes": "Plans 2 to 4 were generic, plan 1 attacked a king that has not castled, and prefixes were missing."
+  },
+  "r1bqk2r/ppp2ppp/2n5/3p4/2BP4/1Qb2N2/P4PPP/R1B2RK1 w kq - 0 11": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "1477755530e065ba",
+    "notes": "The overview said White sacrificed one pawn (it is two at this point) and neither plan covered the rook on a1 or 11.Bxd5."
+  },
+  "r1b1kbnr/1pp2ppp/p1pq4/4p3/4P3/N4N2/PPPP1PPP/R1BQ1RK1 b kq - 3 6": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "5bca21e2540e5c34",
+    "notes": "Plan 2 omitted long castling and ...Be6 against Nc4, plan 1 had American spelling and the overview was generic."
+  },
+  "rnbqkbnr/pp3ppp/8/3pp3/3N4/6P1/PPP1PPBP/RNBQK2R w KQkq - 0 6": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "617907e7e46ce616",
+    "notes": "Plan 2 supported the centre with ...f5, which loosens it, and the overview was generic."
+  },
+  "r1bq1rk1/pp1nbppp/4p3/2pn2B1/3P4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "0c6e3e76509abf00",
+    "notes": "Plan 1 proposed a minority attack that does not fit the structure; the likely target is an isolated d5-pawn."
+  },
+  "rnb2rk1/ppp2pbp/3p2p1/3Pp2n/2P1P2q/2N1BP2/PP1Q2PP/R3KBNR w KQ - 3 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "b3bd7bf9d61b7ab0",
+    "notes": "The point of 8...Qh4+, the queen sacrifice after 9.g3 Nxg3, was missing from the overview and both plans."
+  },
+  "r2q1rk1/1b2bppp/ppnppn2/8/2P1P3/N1N1B3/PP2BPPP/R2Q1RK1 w - - 2 12": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "31a3abb4793baa7e",
+    "notes": "Plan 2 recommended f4-f5 vaguely, plan 4 was generic, and prefixes were missing."
+  },
+  "rnb1kb1r/1pq2ppp/p2ppn2/8/3NP3/2N2B2/PPP2PPP/R1BQ1RK1 b kq - 3 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "d5f602e72c559ba4",
+    "notes": "Plan 1 pushed f2-f4 through White's own bishop on f3; the overview repeated it."
+  },
+  "r1bq1rk1/p2n1ppp/1ppbpn2/3p4/2PP4/1PN1PN2/P1Q1BPPP/R1B1K2R w KQ - 0 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "2534f269cc8a6f15",
+    "notes": "The overview used the name of a different opening (the Slow Slav); plans 3 and 4 were generic."
+  },
+  "r1b1k2r/ppppqppp/2n1p3/8/2PPn3/2B2NP1/PP2PP1P/2RQKB1R b Kkq - 2 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "73f3e2214910afa2",
+    "notes": "Plan 2 said the exchange on c3 damages White's pawns, but 8.Rc1 lets the rook recapture; plan 4 was generic."
   }
 }

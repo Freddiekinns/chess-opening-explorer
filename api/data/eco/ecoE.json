@@ -15435,7 +15435,7 @@
     "name": "Bogo-Indian: Nimzowitsch, 5.g3 Nc6 6.Nc3 Bxc3 7.Bxc3 Ne4 8.Rc1",
     "scid": "E11s",
     "analysis_json": {
-      "description": "This variation of the Bogo-Indian leads to a sophisticated and strategically complex middlegame. Black voluntarily cedes the bishop pair to gain control of the critical e4 square and challenge White's central setup, leading to a game of high-level maneuvering. This opening is perfect for patient, strategic players who enjoy subtle positional battles and understand how to play against the bishop pair by creating weaknesses and controlling key squares.",
+      "description": "In this Bogo-Indian, Black gives up a bishop for a knight and jumps into e4 to attack White's bishop on c3. White's rook move to c1 is a neat answer. If Black takes on c3, the rook recaptures and White's pawns stay healthy. That leaves White with a little more space, while Black has a sound position without weak points. Black's knight on c6 blocks the c-pawn, so the freeing break is usually ...e5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -15476,10 +15476,10 @@
         "Exploiting structural imbalances"
       ],
       "common_plans": [
-        "White: Use the bishop pair, challenge the Ne4 with Qc2, control the c-file, and prepare a central pawn break with d5.",
-        "Black: Solidify the Ne4 (often with ...O-O and ...d5), trade the knight for the c3-bishop to damage White's pawn structure, and create queenside counterplay.",
-        "White: Fianchetto bishop on g2 exerts long-term pressure on the long diagonal, aiming to prove the bishop pair is a lasting advantage.",
-        "Black: Maneuver the queen to support the center and prepare to challenge White's space advantage."
+        "White: Develop with Bg2 and O-O, then gain space with d5, which hits the c6-knight and opens the c3-bishop's diagonal towards g7.",
+        "Black: Exchange on c3 at a good moment to remove the bishop pair, then set up ...d6 and ...e5 to claim a share of the centre.",
+        "White: Challenge the e4-knight with Qc2, so that Black has to exchange it or lose time.",
+        "Black: Play ...O-O and ...a5, which gives the pieces a foothold on the b4-square and slows White's queenside expansion."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:13:20.271Z"
@@ -87632,7 +87632,7 @@
     "name": "King's Indian: Saemisch, Orthodox, Bronstein Variation",
     "scid": "E87g",
     "analysis_json": {
-      "description": "The Bronstein Variation is one of the sharpest and most aggressive responses to the Saemisch King's Indian. Black's early queen check with 8...Qh4+ immediately creates a tense, tactical battle, forcing White to make a critical decision and often leading to wild, unbalanced positions. This opening is perfect for daring, tactical players who thrive in chaos and are comfortable calculating complex variations from the very beginning.",
+      "description": "The Bronstein Variation contains one of the most surprising queen sacrifices in opening theory. If White answers the check with the natural g3, Black takes the pawn with the knight and lets White win the queen, collecting both of White's bishops and a couple of pawns on the way. Black then has a solid position with very active minor pieces. White should be a little better on paper, but it is hard work, and some players prefer to block the check with the bishop.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -87675,8 +87675,8 @@
         "Provocation and Imbalance"
       ],
       "common_plans": [
-        "White: After 9.g3, launch a queenside pawn storm with b4 and c5 to break through. Use the central space advantage to restrict Black's pieces and counter the kingside assault.",
-        "Black: Continue the kingside attack with moves like ...f5 and ...g5, often involving sacrifices to open lines against the white king. The queen on h4 and knight on h5 are the primary attacking pieces."
+        "White: After 9.g3 Nxg3 10.Qf2 Nxf1 11.Qxh4 Nxe3, play 12.Ke2 to stop the fork on c2, then use the rooks on the half-open c- and g-files. For a quieter game, choose 9.Bf2.",
+        "Black: In the queen sacrifice, collect the c4-pawn next, then finish developing and break with ...f5 to attack the e4-pawn and open the f-file for the rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:39:26.398Z"

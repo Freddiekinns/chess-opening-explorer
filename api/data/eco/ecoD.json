@@ -9640,7 +9640,7 @@
     "name": "Queen's Pawn: 2.Nf3 e6 3.g3 c5",
     "scid": "D02i",
     "analysis_json": {
-      "description": "This opening transforms a quiet Catalan-style setup into a dynamic and sharp confrontation. By immediately challenging the center with ...c5 and then ...e5, Black seizes space and initiative, leading to a complex middlegame where both sides fight for central control. This line is perfect for players who enjoy creating imbalances and are comfortable with dynamic, double-edged positions rather than slow strategic maneuvering.",
+      "description": "White starts with a quiet kingside fianchetto, and Black responds by taking over the centre. After the exchange on d4, Black's pawn has gone straight from e6 to e5, attacking White's knight. Black now has two pawns side by side on d5 and e5, and White has the kind of position Black often aims for in the Gruenfeld. The centre looks impressive but needs support, and the bishop on g2 is already looking at the d5-pawn.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -9682,7 +9682,7 @@
       ],
       "common_plans": [
         "White: Attack Black's central pawns (e5, d5) with moves like Nb3, Nc3, and the c4 pawn break. Use the Bg2 to pressure the long diagonal.",
-        "Black: Solidify the e5-d5 pawn duo, develop pieces harmoniously, and use the space advantage to create threats. Prepare the ...f5 pawn break to support the center."
+        "Black: Support the d5-pawn with ...Be6 and ...Nf6, develop with ...Nc6, and only push the d-pawn when it gains space safely."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:49:58.345Z"
@@ -81999,7 +81999,7 @@
     "name": "Semi-Slav: 6.Qc2 Bd6 7.b3 O-O 8.Be2 b6",
     "scid": "D45s",
     "analysis_json": {
-      "description": "This variation of the Semi-Slav, often called the 'Slow Slav', leads to a deeply strategic and positional battle. Both sides opt for solid, flexible development, creating a complex structure where long-term planning and subtle maneuvering take precedence over immediate tactical clashes. The game revolves around the control of the central squares, particularly e4, making it ideal for patient players who excel at accumulating small advantages and understanding pawn breaks.",
+      "description": "This is a quiet Semi-Slav in which both sides can develop a bishop to a long diagonal. White has avoided the sharp lines and is ready to castle, while Black's ...b6 finds a way out for the light-squared bishop, which can otherwise be a problem piece behind the pawns on c6 and e6. The centre is still full of tension. Each player is preparing a pawn break, and the better-timed one usually decides who gets the more comfortable game.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -82040,10 +82040,10 @@
         "Prophylactic play"
       ],
       "common_plans": [
-        "White's primary plan is to complete development, control the center, and prepare the e3-e4 pawn break at the most opportune moment to gain a space advantage.",
-        "Black aims to complete development with ...Bb7, putting pressure on the e4-square and the long diagonal. Black will then prepare their own central breaks with ...c5 or ...e5 to challenge White's control and open the position.",
-        "Both sides will engage in a long maneuvering phase, improving piece placement and waiting for the opponent to create a weakness.",
-        "A common theme for Black is to use the solid pawn structure to neutralize White's initiative and aim for a favorable endgame."
+        "White: Castle, play Bb2 and prepare e4 to gain space in the centre.",
+        "Black: Develop with ...Bb7 and ...Qe7, then break with ...c5 to open the long diagonal.",
+        "White: Put the rooks on d1 and e1 behind the central pawns, so that any exchange in the centre opens files for them.",
+        "Black: Use ...e5 as the alternative break, with ...Re8 in support, to give the d6-bishop and the d7-knight more freedom."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:44:18.965Z"
@@ -101099,7 +101099,7 @@
     "name": "QGD: Orthodox, Rubinstein, 7.Qc2 c5 8.cxd5 Nxd5",
     "scid": "D62",
     "analysis_json": {
-      "description": "This variation, stemming from the Orthodox Queen's Gambit Declined, is a hallmark of strategic simplification. By recapturing with the knight on d5, Black aims to immediately resolve the central tension and neutralize White's opening initiative through a series of exchanges. The resulting positions are often balanced and symmetrical, leading to a game where subtle positional understanding, long-term planning, and endgame technique are paramount. It is an excellent choice for solid, strategic players who wish to avoid sharp tactical complications and aim to outplay their opponents in a technically demanding middlegame or endgame.",
+      "description": "Black takes the direct route to freedom in the Queen's Gambit Declined. The knight has recaptured on d5, so the bishops on g5 and e7 face each other and exchanges are coming. With fewer pieces on the board, Black's slightly cramped position becomes easier to handle. White keeps a small lead in development and can often leave Black with an isolated pawn on d5. The game tends to be calm, but Black still has to bring out the c8-bishop.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -101141,8 +101141,8 @@
         "Transition to a favorable endgame"
       ],
       "common_plans": [
-        "White: After the likely exchange of bishops on e7, White often seeks to create a queenside minority attack with Rb1 and b4-b5 to create a weakness in Black's camp. Another key plan is to control the open d-file and pressure Black's position.",
-        "Black: Black's primary goal is to achieve full equality by completing development smoothly and neutralizing White's plans. Black will contest the d-file, maintain a solid pawn structure, and patiently wait to exploit any inaccuracies by White, often steering the game towards a level endgame."
+        "White: Exchange on e7 and d5, then take on c5 so that Black is left with an isolated d-pawn. Blockade it with a knight on d4.",
+        "Black: Recapture on d5 with the pawn to open the c8-bishop's diagonal, then use a knight on c5 and the open lines to make up for the weak d-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:26:06.151Z"

@@ -76177,7 +76177,7 @@
     "name": "QGD: Semi-Tarrasch, 6.e3 Nc6 7.Bd3 Be7",
     "scid": "D42b",
     "analysis_json": {
-      "description": "The Semi-Tarrasch Defense is a highly respected and solid system against the Queen's Gambit, blending ideas from the QGD and the Tarrasch. By recapturing on d5 with the knight, Black avoids the classic Isolated Queen's Pawn (IQP) structure for themselves, leading to a more flexible and balanced game. The resulting positions are strategically rich, often revolving around central control, piece maneuvering, and the potential for a central pawn break by either side. This opening is perfect for strategic players who enjoy accumulating small advantages and navigating complex, nuanced middlegames.",
+      "description": "The Semi-Tarrasch gets Black out of the cramped positions people associate with the Queen's Gambit Declined. Black has recaptured on d5 with a knight, so there's no weak pawn to defend and the pieces come out easily. White's set-up is modest but points in the right direction, with the bishop on d3 looking at the kingside. What matters most is the exchange on d4. If Black makes it, White gets an isolated pawn there along with open lines for the pieces, and the two sides have quite different jobs. White has a slight pull.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -76218,10 +76218,10 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White's Plan: Complete development (O-O), prevent Black's counterplay (e.g., ...Nb4) with a3, and either build pressure on the center to force a favorable pawn break or create an Isolated Queen's Pawn for Black to attack.",
-        "Black's Plan: Solidify the position with ...O-O, challenge White's central space, and seek counterplay by exchanging on d4 (leading to IQP positions) or by targeting White's d4 and c4 pawns.",
-        "Both sides often maneuver to control the d-file and prepare for the transition into an endgame where the pawn structure becomes the defining factor.",
-        "A key decision for Black is whether to exchange on d4 (...cxd4). If White recaptures exd4, the game revolves around the classic IQP. If White recaptures with a piece, the structure remains more symmetrical."
+        "White: Castle, use a3 to keep Black's pieces out of b4, and build up with Re1 and a queen and bishop pointed at h7.",
+        "Black: Castle, exchange on d4 to leave White with an isolated pawn, and keep a knight on d5 in front of it.",
+        "White: If Black takes on c3, recapture with the b-pawn and use the pawns on c3 and d4 to support an e4 advance.",
+        "Black: Develop with ...b6 and ...Bb7, so that the bishop backs up the d5-knight and watches the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:17:41.940Z"
@@ -76771,7 +76771,7 @@
     "name": "QGD: Semi-Tarrasch, 7.Bd3 Main Line, 10.Re1 Bf6 11.Be4",
     "scid": "D42p",
     "analysis_json": {
-      "description": "This line of the Semi-Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position, one of the most strategically rich and important structures in chess. White aims to restrain Black's pieces, blockade the d5-square, and eventually attack the weak d-pawn or the Black king. Black, in return, uses the space provided by the d-pawn to generate active piece play and create counter-attacking chances. This opening is perfect for strategic players who enjoy dynamic positions with clear, opposing plans.",
+      "description": "White has an isolated pawn on d4, and the whole game turns on whether it's a strength or a weakness. For now it helps White: the pieces are active and a knight can go to e5. Black has a knight planted on d5, right in front of the pawn, with a bishop on f6 aimed at it from the other side. White's last move brings a bishop to e4 to question that knight. If the pieces come off, the pawn is likely to become a burden. That's why White tends to avoid swaps and Black welcomes them.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -76814,10 +76814,10 @@
         "Activity vs. Structure"
       ],
       "common_plans": [
-        "White: Control the d5 square, build a kingside attack (often with Ng5, f4), and exploit the d4-pawn as a long-term weakness in the endgame.",
-        "Black: Use active pieces to compensate for the static weakness, prepare the ...d4 pawn break to liquidate the IQP, and generate counterplay on the queenside or against White's king.",
+        "White: Keep the pieces on and build an attack with Qd3, aiming at h7, and Ne5.",
+        "Black: Keep a knight firmly in front of the d4-pawn and swap pieces, then later pile up on it with the f6-bishop and a rook on the d-file.",
         "White: The move 11.Be4 puts immediate pressure on the d5-knight and the e6-pawn, often forcing a response like ...Nxc3 or ...Ne7.",
-        "Black: Maneuver the f6-bishop to g5 or e5 to trade off White's key defensive or attacking pieces, particularly the f3-knight."
+        "Black: Support the d5-knight with ...Nce7 and develop the c8-bishop to d7 and c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:20:48.000Z"

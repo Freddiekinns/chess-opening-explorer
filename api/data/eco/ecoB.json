@@ -92350,7 +92350,7 @@
     "name": "Sicilian: Kan, 5.Bd3 Qb6",
     "scid": "B42c",
     "analysis_json": {
-      "description": "The Sicilian Kan with 5...Qb6 is a flexible and provocative system where Black immediately challenges White's central knight. This line steers the game away from sharp, open tactical battles and into a more strategic and maneuvering contest. It's well-suited for players who enjoy creating subtle problems for their opponent and are comfortable handling the unique dynamic created by the early queen sortie.",
+      "description": "Black brings the queen out early to ask the knight on d4 a question. White's bishop on d3 blocks the queen's protection of that knight, so White has to do something about it straight away, and the usual reply is to step back to b3. Black is happy to have pushed the knight off its best square. White can point out that the queen on b6 will have to move again when a bishop arrives on e3. The game then settles into a typical Kan, with Black's flexible pawns facing White's space and quicker development.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -92391,7 +92391,7 @@
         "Queenside pressure"
       ],
       "common_plans": [
-        "White: Retreat the knight to b3, consolidate the center, and try to prove Black's queen is misplaced. Develop pieces and prepare for a central or kingside action.",
+        "White: Retreat with Nb3, castle, and gain time on the queen with Be3, then set up with Qe2, c4 or f4 to use the extra space.",
         "Black: Use the queen to create temporary problems before often retreating it to c7. Complete development with ...Nf6, ...d6, and ...Be7, aiming for a flexible setup and preparing a queenside expansion with ...b5 or a central break with ...d5."
       ],
       "version": "1.0",
@@ -120451,7 +120451,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...a6, 9.f3 Be7 10.h4",
     "scid": "B67f",
     "analysis_json": {
-      "description": "This line of the Richter-Rauzer is one of the sharpest and most theoretically demanding battlegrounds in chess. White's setup with opposite-side castling, f3, and the h4 pawn push signals a direct, all-out assault on the Black king. Black, in turn, must defend precisely while launching a swift counterattack on the queenside, creating a thrilling race where a single tempo can be decisive. This opening is perfect for aggressive, tactical players who are well-prepared, love complex calculations, and are not afraid to live on the edge.",
+      "description": "In the Richter-Rauzer, White castles queenside and goes after Black on the other wing. The move h4 supports the bishop on g5, so that Black can't simply chase it away, and gives White a head start on the kingside. Black hasn't castled yet and doesn't need to hurry. Often the king stays in the middle for a while, protected by the pawns on d6 and e6, while the queenside pawns advance against White's king. The player who picks the better moment to open lines usually comes out on top.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -120497,8 +120497,8 @@
         "Central Break"
       ],
       "common_plans": [
-        "White aims for a kingside pawn storm with g4-g5 and h5, often sacrificing material to open lines against the black king.",
-        "White seeks to control the center to support the flank attack, often using the d5-square as an outpost.",
+        "White: Play g4, then move the bishop from g5 back to e3 so that the pawn can go to g5 and push the f6-knight away.",
+        "White: Trade with Nxc6 at the right moment, so that the queen on d2 and the rook on d1 bear down on the d6-pawn.",
         "Black initiates a queenside counterattack with moves like ...b5-b4 to harass the white king.",
         "Black often prepares the central break ...d5 to challenge White's control and create counter-chances."
       ],
@@ -155835,7 +155835,7 @@
     "eco": "B00",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The O'Neill Gambit Accepted, Lila Attack is a hyper-aggressive and highly speculative line where Black immediately challenges White's central control at great positional cost. By playing ...f5, Black creates a chaotic, double-edged battle, sacrificing king safety and pawn structure for raw initiative and attacking chances. This opening is tailor-made for fearless, tactical players who thrive in complex, unorthodox positions and enjoy playing for a knockout blow from the very first moves.",
+      "description": "The Lila Attack piles one gamble on top of another. Black has already given away the b-pawn and now throws in ...f5, hoping to clear the long diagonal for the bishop on b7. The trouble is that moving the f-pawn opens the way to Black's king, and White's queen can give check on h5. Black may win a rook in the corner, but White's attack usually arrives first. It's a trick for very fast games rather than a sound gambit, and White is much better with sensible moves.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -155877,8 +155877,8 @@
         "King in the Center"
       ],
       "common_plans": [
-        "For White: Accept the f5-pawn (exf5), challenge Black's control of the center with d4, exploit Black's exposed king, and develop pieces quickly to launch a decisive counterattack.",
-        "For Black: Maintain pressure on the e4-pawn, open the f-file for the rook, prevent White from consolidating, and use active pieces to create immediate threats against White's king."
+        "White: Take with exf5 and meet the bishop's capture on g2 with Qh5+, since the f-pawn can then take on g6 with an attack worth more than the rook on h1.",
+        "Black: Use the b7-bishop against g2 and h1, and develop quickly with ...Nf6 to stop White's queen from using h5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:21:31.277Z"

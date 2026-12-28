@@ -24819,7 +24819,7 @@
       "icsbot": "Ampel Variation, Reti "
     },
     "analysis_json": {
-      "description": "The Zukertort Opening: Ampel Variation is a highly eccentric and provocative system designed to immediately sidestep mainstream theory and surprise the opponent. White's 2. Rg1 is objectively dubious, as it misplaces the rook and neglects central development, but it prepares a rapid g2-g4 pawn thrust to launch a speculative kingside attack. This opening is not for the faint of heart and is best suited for creative, experimental players who thrive in bizarre, unbalanced positions and enjoy the psychological aspect of the game over classical principles.",
+      "description": "The Ampel Variation is a joke opening with one real idea behind it. By moving the rook to g1 on the second move, White gives up kingside castling just to support a quick g4. If Black isn't sure how to react, the g-pawn can become a nuisance. Still, White has spent a move on a rook that was doing no harm in the corner, and the king will be stuck in the middle for some time. Black can take the centre, develop normally and be at least comfortable.",
       "style_tags": [
         "Unorthodox",
         "Provocative",
@@ -24861,8 +24861,8 @@
         "Exploiting Development Lag"
       ],
       "common_plans": [
-        "White's Plan: Immediately push g2-g4 to attack on the kingside, often fianchettoing the king's bishop. The goal is to create chaos and attack, even at the cost of central control and structural weaknesses.",
-        "Black's Plan: Seize the center with moves like ...e5. Develop pieces rapidly to punish White's slow and awkward setup. Often, Black will castle queenside to launch a decisive counterattack against White's exposed king."
+        "White: Push g4, which the rook on g1 supports, and follow with g5 to gain space and stop Black's knight from using the f6-square.",
+        "Black: Play ...Nc6 and then ...e5 to build a big centre, develop quickly, and castle queenside, away from White's g-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:35:40.397Z"
@@ -127453,7 +127453,7 @@
     "name": "Benoni: Four Pawns, 9.Be2 b5 10.e5 dxe5 11.fxe5 Ng4 12.Bg5",
     "scid": "A68g",
     "analysis_json": {
-      "description": "This line of the Benoni Four Pawns Attack initiates a fiercely tactical and double-edged struggle. White leverages a massive space advantage to launch a direct assault, while Black's counterplay, initiated by the ...b5 pawn break and the active Ng4, creates immediate complications. The game becomes a razor-sharp battle of calculation and initiative, ideal for aggressive, risk-tolerant players who excel in chaotic and unbalanced positions.",
+      "description": "The Four Pawns Attack is White's most direct answer to the Benoni, and this is one of its most violent lines. White's pawns on d5 and e5 are ready to charge, and 12.Bg5 attacks Black's queen before Black can round them up. Black has left the b5-pawn to its fate in order to get at the centre, with the knight on g4 and the bishop on g7 both hitting e5. If the pawns advance safely, White usually wins. If they fall, Black's pieces take over the open lines, and White's king has few pawns left to hide behind, even after castling.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -127497,10 +127497,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White aims to consolidate the center, often with O-O, and use the space advantage to build a kingside attack while restraining Black's queenside ambitions.",
-        "Black seeks to create chaos by challenging White's control of the e5-square, targeting the d5-pawn, and advancing the queenside pawn majority with ...a6-b4.",
-        "White often tries to exchange or dislodge the annoying Ng4 to reduce Black's counter-attacking potential.",
-        "Black must play actively to justify the structural concessions, often sacrificing material to maintain the initiative and attack White's overextended position."
+        "White: Castle at once, then push e6 or d6 to break up Black's position before the queenside pieces come out.",
+        "Black: Move the queen to b6 with ...Qb6, so that ...c4 opens a check on a king that has castled to g1, and then hit e5 again with ...Nd7.",
+        "White: Bring the c3-knight to e4, from where it can jump to f6 or d6 and join the attack on Black's king.",
+        "Black: Be ready to give up a pawn or the exchange to win the e5-pawn, because the bishop on g7 then rakes the whole long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:37:24.302Z"

@@ -99129,7 +99129,7 @@
       "chronos": "Giuoco Piano: Steinitz variation"
     },
     "analysis_json": {
-      "description": "The Steinitz Variation is a razor-sharp and highly tactical line in the Giuoco Piano where White sacrifices a pawn for a tremendous initiative and a lasting attack. By playing 10. Ba3, White prevents Black from castling and aims to exploit the exposed Black king with rapid development. This opening is ideal for aggressive, calculating players who thrive in complex, dynamic positions and enjoy seizing the initiative from the very beginning.",
+      "description": "The Steinitz Variation is a romantic gambit from the days when giving up a pawn to trap the king in the middle was a normal thing to do. The bishop on a3 covers f8, so Black can't castle kingside, and the rook is about to arrive on e1. Unfortunately for White, the pawn on d5 is attacking the other bishop. Black can simply take it, give back the knight on e4 and get the king away to the queenside. White has traps to hope for, but a prepared opponent comes out better.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -99172,10 +99172,10 @@
         "Restricting the King"
       ],
       "common_plans": [
-        "White aims to build a decisive attack against the uncastled Black king, using moves like Re1, Bd3, and Ng5 to create threats on the e-file and f7-square.",
-        "White leverages the active Ba3 to control the long diagonal and prevent Black from consolidating or castling.",
-        "Black's primary plan is to defend accurately, neutralize White's initiative, and consolidate the extra pawn. This often involves developing pieces like ...Be6 and ...h6 to cover key squares.",
-        "Black seeks to trade pieces to relieve the pressure and transition into a favorable endgame where the extra pawn can become decisive."
+        "White: Play Re1 to attack the knight on e4 along the file to Black's king, win the knight back with Rxe4, and bring the queen to e2 to add to the pressure on the e-file.",
+        "White: Keep the bishop on a3, where it controls the f8-square and stops Black castling on the kingside.",
+        "Black: Take the bishop with ...dxc4, and when White's rook comes to e1, block the e-file with ...Be6 and let White win back the knight on e4.",
+        "Black: Bring the queen to d5 and castle queenside, where the bishop on a3 has no say, then use the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:43:46.213Z"
@@ -107146,7 +107146,7 @@
       "icsbot": "Alapin Gambit, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Alapin Gambit is an intriguing and offbeat response within the Ruy Lopez, where White voluntarily gives up the bishop pair to inflict doubled pawns on Black. This leads to a strategically complex game where White seeks to exploit the pawn structure and gain a central space advantage, while Black aims to leverage the bishop pair and open lines for active counterplay. It suits players who enjoy dynamic, non-standard positions and understand the long-term trade-offs between structure and piece activity.",
+      "description": "Black's early bishop move to b4 looks odd, but it sets a small trap. White has given up a bishop to remove the knight that protected e5, and now the pawn there can be taken. That's the gambit: if White grabs it, Black's queen comes to g5 and attacks both the knight on e5 and the pawn on g2. White isn't worse, but has to be careful. If White declines, Black has the two bishops and an open diagonal for the c8-bishop to make up for the doubled c-pawns.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -107187,10 +107187,10 @@
         "Dynamic Imbalance"
       ],
       "common_plans": [
-        "White: Play d4 to open the center, often after Nxe5, to challenge Black's control and exploit the slightly weakened pawn structure.",
-        "Black: Utilize the bishop pair for long-term pressure, control the d5-square, and use the open d-file for the rook.",
-        "White: Target the doubled c-pawns as a long-term weakness and seek to create a passed pawn on the queenside in the endgame.",
-        "Black: Develop pieces actively (e.g., ...f6, ...Bg4) to generate counterplay and prove that the doubled pawns are a strength controlling the center."
+        "White: Take the pawn with Nxe5 and answer ...Qg5 with d4, which protects the knight and uncovers the c1-bishop's attack on the queen.",
+        "Black: If White takes on e5, play ...Qg5, attacking the knight and the g2-pawn at the same time.",
+        "White: Trade pieces and head for an endgame, where the kingside pawn majority can make a passed pawn and Black's doubled c-pawns can't.",
+        "Black: If White plays quietly, use the bishops with ...Bg4 to pin the f3-knight and ...Bb6 to put pressure on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:21:37.431Z"

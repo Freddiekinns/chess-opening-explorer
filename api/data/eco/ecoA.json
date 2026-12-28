@@ -9129,7 +9129,7 @@
     "moves": "1. Nc3 d5 2. f4 e5",
     "name": "Van Geet Opening: Damhaug Gambit",
     "analysis_json": {
-      "description": "The Damhaug Gambit is a sharp and aggressive response within the Van Geet Opening, where White immediately challenges Black's central d5-pawn. By offering a pawn on f4, White aims to disrupt the center, seize the initiative, and launch a quick attack, often at the cost of their own king safety. This opening leads to wild, tactical positions and is perfect for creative, risk-taking players who thrive in chaos and enjoy fighting for the initiative from the very first moves.",
+      "description": "The Damhaug Gambit is a rare offbeat line that turns messy at once. White plays the f-pawn forward on the second move, much as in Bird's Opening, and Black hits back by offering the e-pawn. If White takes it, Black's d-pawn advances and attacks the knight on c3, taking space while White's king has lost some cover. White has an extra pawn to show for the trouble, and with careful play the game is about level.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -9171,8 +9171,8 @@
         "Dynamic Compensation"
       ],
       "common_plans": [
-        "White: Develop rapidly, use the open f-file for attack, often castle queenside to support a kingside assault.",
-        "Black: Accept the gambit and consolidate, exploit weaknesses around White's king (e.g., with ...Qh4+), and counterattack in the center."
+        "White: Take with 3.fxe5, answer ...d4 with Ne4, and develop with Nf3 and d3 to blunt Black's activity. Watch the e1-h4 diagonal, which f4 has opened towards the king.",
+        "Black: After 3.fxe5, push ...d4 to chase the c3-knight, then win the pawn back by hitting e5 with ...Nc6 and ...Qd5."
       ],
       "books": [],
       "version": "1.0",
@@ -73662,7 +73662,7 @@
       "icsbot": "Hartlaub Gambit Declined "
     },
     "analysis_json": {
-      "description": "This variation represents a sharp, strategically complex battle where Black's hypermodern setup clashes with White's classical pawn center. By declining the Hartlaub Gambit with 5. d5, White seeks to leverage a powerful space advantage and central control, while Black aims to undermine White's structure and generate dynamic counterplay. This opening is ideal for creative and tactical players who thrive in unbalanced, double-edged positions where understanding initiative is paramount.",
+      "description": "The English Defence lets White build a big pawn centre and then attacks it from the sides. Here Black has just struck with the f-pawn, and White declines to capture, pushing the d-pawn instead. That gains space and shuts in the bishop on b7, but it leaves the pawn on e4 under attack and the centre stretched. Black can take on e4 straight away and is fine. It's a sharp, unusual game in which White has to keep the pawns from falling apart.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -73701,10 +73701,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Solidify the central space advantage with moves like f3, complete development, and use the extra room to organize an attack or restrict Black's pieces.",
-        "Black: Undermine White's center via pawn breaks (...fxe4, ...exd5), develop pieces to active squares to pressure White's pawns, and create counterplay on the long diagonal with the ...Bb7 bishop.",
-        "White: Prevent Black's counterplay by controlling key squares and preparing a central pawn push like d6 to cramp Black's position further.",
-        "Black: Seek to trade pieces to alleviate the space disadvantage and exploit any weaknesses in White's overextended pawn structure."
+        "White: Answer ...fxe4 with Nge2 and Ng3 to win the pawn back, and keep the d5-pawn in place to blunt the b7-bishop.",
+        "Black: Take with ...fxe4, then add ...Nf6 and ...Bb4 so that the c3-knight is pinned and the e4-pawn is hard to win back.",
+        "White: After 5...fxe4, don't hurry to recapture with the c3-knight, because ...Bb4+ and ...Nf6 would then gain time against a loosened king. Develop first.",
+        "Black: Open the long diagonal with ...exd5 once the pieces are ready, so that the b7-bishop bears down on the centre again."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:25:58.216Z"
@@ -116376,7 +116376,7 @@
     "name": "Benko Gambit: Zaitsev, 8.Bf4 g5",
     "scid": "A57w",
     "analysis_json": {
-      "description": "This is a hyper-aggressive and tactically explosive variation of the Benko Gambit. Black's provocative 8...g5 immediately challenges White's development, aiming to seize the initiative at the cost of creating significant kingside weaknesses. The resulting positions are incredibly sharp and double-edged, suiting players who thrive on chaos, calculation, and are not afraid to take significant risks for dynamic counterplay.",
+      "description": "This is one of the wildest corners of the Benko Gambit. White's bishop on f4 and knight on b5 both aim at the pawn on d6, and Black answers by throwing the g-pawn at the bishop. If the bishop takes it, Black's knight captures the pawn on e4 and attacks the bishop in turn. Black has weakened the kingside but breaks up White's centre and gets a strong diagonal for the bishop on g7. Both kings can end up in danger, so accurate play matters more than general rules.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -116419,10 +116419,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "Black aims to use the open a- and b-files for rooks, fianchetto the bishop to g7 to pressure the long diagonal, and generate threats to compensate for the pawn deficit and weakened kingside.",
-        "White seeks to consolidate the extra pawn, exploit the kingside weaknesses created by ...g5 (often with moves like Bxg5 or Be3 followed by h4), and neutralize Black's queenside pressure before it becomes overwhelming.",
-        "The game often revolves around a race: can Black's queenside initiative and piece activity generate a decisive attack before White can consolidate and exploit Black's structural concessions?",
-        "White may try to trade pieces to simplify the position and reach a favorable endgame where the extra pawn is decisive."
+        "Black: Meet 9.Bxg5 with ...Nxe4, which wins back a pawn and hits the bishop, then play ...Bg7 to attack the b2-pawn along the long diagonal.",
+        "White: After 9.Bxg5 Nxe4 return with 10.Bf4 to keep pressure on d6. If Black replies 10...Bg7, 11.Qe2 hits the e4-knight. The pawn moves have left Black's king short of cover.",
+        "Black: Use the open a-file and the b4-pawn, which cramps White's queenside pieces, to keep White busy on that side.",
+        "White: Keep the knight on b5 for as long as possible. Together with the f4-bishop it ties Black to defending d6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:19:10.114Z"
@@ -150303,7 +150303,7 @@
     "name": "Dutch: Stonewall, 7.Qc2",
     "scid": "A92",
     "analysis_json": {
-      "description": "The Stonewall Dutch is a robust, system-based opening where Black establishes a formidable pawn wall to control the center's dark squares. This setup leads to a complex, strategic battle, with Black often aiming for a kingside attack while White seeks to exploit the inherent structural weaknesses, particularly the e5 square and Black's 'bad' light-squared bishop. It is ideal for patient, strategic players who enjoy maneuvering in closed positions and executing long-term plans.",
+      "description": "The Stonewall Dutch is a sturdy set-up in which Black's pawns on d5, e6 and f5 form a wall, usually completed by a pawn on c6. The wall gives Black a firm grip on the e4-square and a base for a kingside attack. The price is a hole on e5, where White would like to plant a knight, and a light-squared bishop stuck behind its own pawns. White's queen on c2 watches e4, and the game tends to be a slow contest between these long-term features.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -150344,8 +150344,8 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White: Occupy e5 with a knight, challenge the d5-pawn with c5, trade Black's dark-squared bishop, and exploit light-square weaknesses.",
-        "Black: Launch a kingside attack with ...Qe8-h5 and knight maneuvers, control the e4-square, and solve the problem of the c8-bishop via ...b6-Ba6."
+        "White: Settle a knight on e5, trade the dark-squared bishops with b3 and Ba3 so that Black's dark squares are weaker, and bring the other knight via d2 to f3.",
+        "Black: Complete the wall with ...c6, plant a knight on e4, and swing the queen by ...Qe8-h5 for an attack. Free the c8-bishop with ...b6 and ...Ba6, or walk it to h5 via d7 and e8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:52:35.148Z"
@@ -153352,7 +153352,7 @@
     "name": "Dutch: Ilyin-Zhenevsky, 8.b3 a5",
     "scid": "A99",
     "analysis_json": {
-      "description": "The Ilyin-Zhenevsky variation of the Dutch Defense is a strategically complex and ambitious system for Black, characterized by the 7...Qe8 maneuver. This move prepares a potent kingside attack while maintaining central flexibility. White's standard fianchetto setup with 8.b3 aims for solid development and control of the key e5-square, while Black's 8...a5 response immediately challenges White on the queenside, creating a double-edged battle across the entire board. This opening suits players who enjoy launching attacks from a solid base and are comfortable with complex, multi-faceted strategic struggles.",
+      "description": "The Ilyin-Zhenevsky is an old and flexible form of the Dutch Defence. Black's queen steps to e8, from where it can go to h5 to join an attack and also supports a later advance of the e-pawn. White has played the b-pawn one square to develop the bishop on b2 or a3. Black's reply on the a-file holds back further queenside expansion and gives a knight the b4-square to aim for. White is a little better placed in the centre, while Black has the clearer attacking plan.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -153393,8 +153393,8 @@
         "The battle of the light-squared bishops"
       ],
       "common_plans": [
-        "Black: Initiate a kingside attack with ...Qh5, ...g5-g4, and piece transfers like ...Ne4 or ...Ng4. Use the ...a5-a4 push to disrupt White's queenside and create weaknesses.",
-        "White: Develop the bishop to b2 to control the long diagonal and pressure e6. Prepare the e2-e4 pawn break to open the center and challenge Black's setup. Expand on the queenside if Black neglects it, often by rerouting the c3-knight."
+        "Black: Attack with ...Qh5, ...Ne4 or ...Ng4, and a later ...g5. The a5-pawn holds back White's b-pawn and prepares ...Na6-b4.",
+        "White: Develop the bishop to b2 on the long diagonal, then prepare e4 with Re1 or Qc2 to open the centre before Black's attack gets going."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:20:57.488Z"

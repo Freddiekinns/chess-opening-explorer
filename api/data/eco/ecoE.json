@@ -80003,7 +80003,7 @@
     "name": "King's Indian: Four Pawns Attack, Main Line, 9...Bd7",
     "scid": "E79e",
     "analysis_json": {
-      "description": "The Four Pawns Attack is White's most ambitious attempt to refute the King's Indian Defense, seizing a massive pawn center to cramp Black. This line leads to exceptionally sharp and complex middlegames where White tries to consolidate and launch a kingside attack, while Black aims to undermine the center and generate a fierce counterattack. It is a battle of extremes, perfectly suited for aggressive, tactical players who are not afraid of double-edged positions and thrive on calculating concrete variations.",
+      "description": "The Four Pawns Attack is White's most ambitious answer to the King's Indian Defence, grabbing space with a row of pawns in the centre. In this line the d-pawn has already been traded for Black's c-pawn, which gives both sides more room for their pieces. Black's bishop goes to d7 so that, once the knights on d4 and c6 are traded, it can step to c6 and attack the pawn on e4. White has more space, but the pawns on c4 and e4 need looking after.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -80044,8 +80044,8 @@
         "Race to Attack"
       ],
       "common_plans": [
-        "White: Maintain the center, use the space advantage for a kingside attack (g4-g5), and prevent Black's counterplay.",
-        "Black: Prepare the ...f5 pawn break to shatter White's center, create queenside pressure with ...a6 and ...b5, and reroute the c6-knight to challenge White's central control."
+        "White: Castle first, then support e4 with Bf3 and Qd2 or Qd3 and bring the rooks to the centre. With the pawns secure, f4-f5 starts play against the king.",
+        "Black: Trade with ...Nxd4 and put the bishop on c6 to press on e4, then follow with ...Nd7 to open the g7-bishop's diagonal, or with ...a6 and ...b5 against the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:56:39.586Z"
@@ -105555,7 +105555,7 @@
     "moves": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 c5",
     "src": "eco_tsv",
     "analysis_json": {
-      "description": "The Romanishin Gambit is a sharp and ambitious response within the Classical Nimzo-Indian, where Black immediately challenges White's central control by sacrificing a pawn with ...c5. This line leads to highly dynamic and unbalanced positions, where Black gives up the bishop pair in exchange for rapid development and lasting initiative. It is perfectly suited for aggressive players who thrive on tactical complications and value piece activity over raw material.",
+      "description": "In the Romanishin Gambit Black has already given up the dark-squared bishop for a knight, and now offers a pawn as well with ...c5. If White takes it, Black pushes the d-pawn to d4, gaining time by attacking the queen on c3 and taking space in the centre. White's queen has already moved twice and the kingside pieces are still at home, so Black gets quick development for the pawn. White has the bishop pair and an extra pawn if the early pressure can be weathered.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -105593,8 +105593,8 @@
         "Bishop Pair vs. Piece Activity"
       ],
       "common_plans": [
-        "Black aims to create central space and cramp White with an early ...d4, develop rapidly, and use active pieces to generate threats, compensating for the gambited pawn.",
-        "White seeks to consolidate the material advantage, neutralize Black's initiative, complete development, and eventually exploit the bishop pair and extra pawn in the middlegame or endgame."
+        "Black: Answer 7.dxc5 with ...d4, driving the queen from c3 and cramping White, then develop quickly with ...Nc6, ...O-O and ...e5 while White's kingside is still at home.",
+        "White: Take the pawn with 7.dxc5, meet ...d4 with Qg3, which eyes the g7-pawn, and hold the extra pawn with Nf3 and b4. The bishop pair should count later on."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:20:09.225Z"

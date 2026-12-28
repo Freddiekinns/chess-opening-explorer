@@ -27276,7 +27276,7 @@
       "icsbot": "Icelandic Defense, French "
     },
     "analysis_json": {
-      "description": "This is a sharp and highly ambitious sideline for White within the Winawer French. By playing 6. f4, White signals aggressive intentions, aiming to bolster the e5-pawn and launch a kingside attack, but at the cost of weakening their own king's position. The resulting positions are double-edged and complex, suiting players who are not afraid of taking risks and thrive in tactical melees where both sides have clear attacking chances.",
+      "description": "White has broken the pin on the knight with Bd2 and now props up the e5-pawn with f4. It gives White a firm grip on the kingside, but the pawn on d4 is left short of defenders, and Black can hit it at once. Black's knight on e7 is well placed to go to f5 or c6 for that purpose. White's most active idea is to jump to b5 with the knight and head for d6. Black has little to fear, and the game is about level.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -27318,10 +27318,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Launch a kingside attack, often initiated with g4-g5, to open lines against the black king.",
-        "Black: Undermine White's center with moves like ...cxd4 and the ...f6 pawn break to challenge the e5-pawn.",
-        "White: Use the central space advantage as a springboard for an attack while trying to keep the position under control.",
-        "Black: Exploit the weaknesses created by White's f4-push, particularly the e4-square and the weakened light squares around the white king."
+        "White: Play Nb5 to trade the b4-bishop and aim at the d6-square, which Black's dark-squared bishop will no longer cover.",
+        "Black: Put knights on c6 and f5 to pile up on the d4-pawn, or take it at once and, if White's knight jumps to b5, reply ...Bc5 to keep the bishop and the extra pawn for now.",
+        "White: Support the centre with Nf3, and use a3 to make the b4-bishop decide. Only when the centre is settled consider g4 to keep a knight away from f5.",
+        "Black: Use ...Nf5 to aim at the dark squares on the kingside that the f-pawn's advance has loosened, and break up the centre with ...f6 after castling."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:18:58.545Z"
@@ -61778,7 +61778,7 @@
       "icsbot": "Paulsen Defense, KGA "
     },
     "analysis_json": {
-      "description": "The Paulsen Defense is a respected and solid reply to the sharp Kieseritzky Gambit. By immediately challenging White's advanced knight with 5...Bg7, Black aims to neutralize White's initiative and steer the game into complex, tactical waters where both sides have chances. This opening is perfect for dynamic, tactical players who are unafraid of double-edged positions and excel at concrete calculation.",
+      "description": "In the Kieseritzky Gambit White's knight lands on e5 early, attacking the pawns on f7 and g4. Black's answer here is calm. The bishop comes to g7, where it attacks the knight and clears the way for castling. White is a pawn down but can often win one back on g4, and Black's kingside has been pushed out of shape. The open lines and loose pawns make this a sharp fight. With good play the chances are about level.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -61819,8 +61819,8 @@
         "Control of the f-file"
       ],
       "common_plans": [
-        "White aims to complete development quickly, often with d4 and Bc4, to attack the f7-pawn and exploit the weakened black kingside.",
-        "Black seeks to neutralize White's pressure by developing, challenging the center with ...d5, and often preparing to castle queenside to launch a counterattack."
+        "White: Support the e5-knight with d4, take back on g4 when ...d6 attacks it, and use the c1-bishop to go after the f4-pawn.",
+        "Black: Play ...d6 to push the e5-knight away. If White has pushed the d-pawn and takes on g4 with the knight, trade it off with the c8-bishop and win the d-pawn with the g7-bishop. If White takes on g4 at once, strike with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:40:10.491Z"
@@ -129399,7 +129399,7 @@
     "name": "Spanish: Open, Bernstein, 9...Bc5",
     "scid": "C80q",
     "analysis_json": {
-      "description": "The Bernstein Variation of the Open Spanish is a sharp and classical response where Black immediately develops the light-squared bishop to its most active post. This move creates immediate tension, putting pressure on White's f2-pawn and challenging for central control. The resulting positions are dynamic and complex, demanding precise calculation and a deep strategic understanding from both sides, making it ideal for players who thrive in double-edged, tactical battles.",
+      "description": "The Bernstein Variation begins with 9.Nbd2, asking Black's knight on e4 what it plans to do. Black supports it by adding pressure somewhere else: the bishop goes to c5 and joins the knight in attacking the pawn on f2. It's the most active way to develop, though the bishop no longer covers the kingside squares it would from e7. White has a strong pawn on e5 and good chances if the attack on f2 can be parried. White has a small advantage.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -129440,8 +129440,8 @@
         "Pressure on the f2-pawn"
       ],
       "common_plans": [
-        "White: Challenge Black's central grip with c4, use the e5-pawn to cramp Black and support a kingside attack, and try to exchange Black's active pieces.",
-        "Black: Maintain the strong knight on e4, use the active Bc5 to create threats against f2, and seek counterplay against White's center and queenside."
+        "White: Guard f2 with Qe2 and make Black decide what to do with the e4-knight, or trade it with Nxe4. If Black recaptures with the d-pawn, take on e6 and play Ng5, which wins the advanced pawn.",
+        "Black: Keep the e4-knight and c5-bishop aimed at f2, castle, and use ...Bf5 or ...f5 to hold the e4-post."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:13:35.293Z"
@@ -164600,7 +164600,7 @@
     "eco": "C63",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This variation of the Schliemann Defense leads to a sharp and double-edged struggle where strategic themes are immediately apparent. Black accepts an early queen development (...Qxf6) in exchange for active piece play and pressure on the center, while White aims to exploit the queen's exposure and Black's slightly compromised structure. The game often revolves around White's plan to castle queenside and challenge the center with d4, versus Black's efforts to secure the king and launch a counterattack, making it ideal for tactical players who thrive in complex, unbalanced positions.",
+      "description": "This is the more restrained branch of the Schliemann. Black has recaptured on f6 with the queen, giving up the f-pawn's cover in return for a half-open file and free development. White's queen on e2 looks modest, but it creates a real threat: trade the bishop for the knight on c6, then take the pawn on e5. Black often lets it happen and castles quickly to get play for the pawn. White has a slight edge, though Black's pieces come out easily.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -164641,8 +164641,8 @@
         "Initiative vs. Structural Soundness"
       ],
       "common_plans": [
-        "White: Castle queenside, play d2-d4 to open the center and challenge the e5-pawn, and target the exposed black queen to gain time.",
-        "Black: Develop with ...Be7 and castle kingside, prepare the ...d7-d5 pawn break to free the position, and use the active queen and open f-file to create threats."
+        "White: Take on c6 and then on e5 if Black allows it, trade queens where possible, and use the extra pawn after castling kingside.",
+        "Black: Develop with ...Be7 and castle, giving up the e5-pawn if needed. The f-file and the bishop pair make it hard for White to finish developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:01:02.514Z"

@@ -129,7 +129,7 @@ async function quietly<T>(work: () => Promise<T>): Promise<T> {
   }
 }
 
-/** Every file, by name. `board` is most of them, and of the time (~10 s). */
+/** Every file, by name. `board` is most of them, and of the time (~30 s). */
 export function readStaticData({ board }: { board: boolean }): Promise<Files> {
   return quietly(async () => {
     const require = createRequire(import.meta.url);

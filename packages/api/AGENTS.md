@@ -75,6 +75,11 @@ has one, every level's stats, and the named positions one move on. The key is
 the first four FEN fields, since a board reached in another order has other move
 counters. About 4 KB; a position with no stats has `bands: null`, never zeros.
 
+A built site reads this from static files instead, along with Discover's filters
+and the search slice (`packages/web/AGENTS.md`, "Static data"). The build calls
+these same services, so a change to an answer's shape needs `static-data.test.ts`
+to pass, and `packPosition` to carry any new field.
+
 ## Search responses are projected
 
 Search responses are projected down to the fields a row draws by

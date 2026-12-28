@@ -44,6 +44,24 @@ downloads before React runs. The parts depend on each other:
   even with its chunk loaded, and React then holds the spinner for 300ms.
 - **PostHog waits for the page to load and go idle.** Events queue until then.
 
+### Static data
+
+`vite-plugins/staticData.ts` writes what the API would answer to
+`assets/data-<hash>/` at build time, from the same services, and
+`lib/staticData.ts` reads it. A file takes about 75 ms every time; the API took
+0.1 to 2.7 s by whether its function was awake (2026-12-28).
+
+- **Always built**: Discover with one filter at any level and sort, four pages
+  of it with none, and the 1,000-opening search slice per level. Two filters, or
+  deeper pages of a filtered grid, ask the API.
+- **Built with the board home page** (previews, or `HOME_BOARD_ON`): every named
+  position and its videos and studies, 2,048 files each, about 60 MB and 30 s of
+  build. `lib/staticFiles.ts` holds the names and the packing.
+- **A position with no name has no file.** The page works out which moves lead
+  back to the book from `book.bin`, a hash of every named position.
+- **Every reader falls back to the API**, for dev and for a tab older than the
+  last deploy. `static-data.test.ts` checks that both say the same.
+
 `vite dev` does none of this. Check a change with `npm run build:web` and
 `npm run start:web`.
 
@@ -60,11 +78,20 @@ is about 22 kB heavier), and it cannot be tried in production first.
   (`hooks/useShareLink.ts`): a phone gets its share sheet, a computer a copy.
   The path and canonical stay `/`. Analytics strips it: a line can come from
   someone's pasted game. A hash whose first move can't be played is home.
-- **One position is one small request**, `/api/openings/position/:key`, through
-  `usePosition`. Videos and studies wait for their tab. The first screen asks
-  for nothing: `virtual:home-board` holds the start position and the picks.
-- **`chess.js` loads on idle or first touch**, and `react-chessboard` only with
-  Practice. `ExplorerBoard` is its own board for that reason.
+- **Nothing on the board waits for a function.** Positions, videos and studies
+  are static files (see "Static data" below); the API answers in dev and when a
+  file is missing. The first screen asks for nothing: `virtual:home-board` holds
+  the start position and the picks.
+- **The likely next answers are fetched while the visitor reads**: the five
+  replies on show, then the tabs, their data and practice once an opening has
+  been up for 300 ms. Not with the browser's data saver on, nor without static
+  files, where each would be a function call.
+- **Read an answer through `answerCache`'s `useAnswer`**, never from a `Map` in
+  an effect. An answer that landed between the render and the effect used to
+  leave "Loading…" up for good (`late-answer.test.tsx`).
+- **`chess.js` loads on idle or first touch**, and `react-chessboard` with
+  Practice, ahead of the click. `ExplorerBoard` is its own board for that
+  reason.
 - **Practice carries a short opening on to the learner's fourth move**
   (`lib/practiceLine.ts`): many openings are one move for their side. Opponents
   play what is most played at the learner's level, the learner's side what

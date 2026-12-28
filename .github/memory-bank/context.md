@@ -142,7 +142,7 @@ YouTube RSS/API → Video Pipeline → video-index.json
 Vertex AI → LLM Enrichment → ECO records (analysis_json)
 Lichess Study API → Course Discovery Pipeline → courses.json
 Research + Jev + judge → Style Tags → style-tags.json
-api/data/* → Express API (edge-cached) → Frontend
+api/data/* → static files at build, else Express API (edge-cached) → Frontend
 ```
 
 ### AD-016: Search Ranked Server-Side, Painted Client-Side; Edge Caching

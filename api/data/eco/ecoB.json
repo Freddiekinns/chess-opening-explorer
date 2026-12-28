@@ -22317,7 +22317,7 @@
     "name": "Alekhine: Modern, Main Line, 8.Nc3 O-O 9.Be3",
     "scid": "B05s",
     "analysis_json": {
-      "description": "This mainline of the Alekhine Defense leads to a rich and strategically complex middlegame. White establishes a formidable pawn center, aiming to leverage a space advantage, while Black seeks to undermine this center with active piece play and counter-pressure from the flanks. The resulting positions are a tense blend of strategic maneuvering and potential tactical clashes, ideal for players who enjoy fighting for the initiative and understanding the dynamic balance between space and piece activity.",
+      "description": "White has more space here and Black has a sound, slightly cramped position, which is the usual bargain in the Alekhine Defence. Black has lured White's pawns forward by letting them chase the knight, and now has to show that they can be attacked. The bishop on g4 helps by putting pressure on the knight that guards d4 and e5, and Black can trade it off at the right moment. White has finished developing the minor pieces and stands a little better. The next few moves in the centre decide whether the pawns are a strength or a burden.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -22357,10 +22357,10 @@
         "The ...d5 pawn break"
       ],
       "common_plans": [
-        "White: Solidify the center, often with f2-f4, and use the space advantage to coordinate pieces for a central or kingside initiative.",
-        "Black: The primary plan is to challenge White's center with the ...d5 pawn break, aiming to liquidate the e5-pawn and open lines for the pieces.",
-        "White: Develop with moves like h3 (to question the bishop) and Qd2, preparing to control the d-file and break the pin.",
-        "Black: Exert pressure on the d4-pawn, often by preparing a ...c5 break or maneuvering the b6-knight to c4 or d7."
+        "White: Meet ...Nc6 by trading on d6 and pushing d5, before Black can build up against the d4-pawn.",
+        "Black: Play ...d5 to fix the centre, and after White's c-pawn advances, trade with ...Bxf3 and bring the knight to c4, where it attacks the bishop on e3.",
+        "White: If Black closes the centre with ...d5, gain space on the queenside with c5 and b4. Be careful with an early h3, because if Black trades on f3, recapturing with the bishop leaves the c4-pawn undefended.",
+        "Black: Develop with ...Nc6 to add to the pressure on d4 and e5, ready to meet a central advance by trading on f3 and putting the knight on e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:33:12.172Z"
@@ -136501,7 +136501,7 @@
     "name": "Sicilian: Scheveningen, Classical, 7.O-O Qc7 8.a4",
     "scid": "B84",
     "analysis_json": {
-      "description": "The Classical Scheveningen with 8.a4 is a highly strategic and nuanced system where both sides engage in a deep maneuvering battle. White's key move, 8.a4, clamps down on Black's queenside expansion with ...b5, forcing the game into more positional channels. This opening is perfect for patient, strategic players who enjoy building up pressure, understanding pawn breaks like ...d5, and fighting for control of key squares rather than seeking immediate tactical complications.",
+      "description": "White's a-pawn move is the quiet way to handle the Scheveningen Sicilian. Black would like to push the b-pawn to b5 to gain space and chase the knight on c3, and White simply stops it. The game then becomes slower than in the lines where both sides race to attack. White keeps a freer position and can still build up on the kingside with the f-pawn. Black has no weaknesses apart from the slightly backward d6-pawn, and waits for a chance to free the position in the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -136541,9 +136541,9 @@
         "Queenside vs. Kingside play"
       ],
       "common_plans": [
-        "White: Control the center and prepare a kingside attack, often involving f2-f4. Use the a4-pawn to restrict Black's queenside and create a space advantage.",
-        "Black: Prepare the central ...d6-d5 pawn break to challenge White's control and free the position. Create counterplay on the c-file and queenside.",
-        "Both sides maneuver for control of the critical d5-square, which often dictates the course of the game."
+        "White: Play f4 and Be3, then tuck the king into the corner and bring the queen round with Qd1-e1-g3 to build up against the kingside.",
+        "Black: Develop with ...Nc6, ...Be7 and castling, then look for ...d5 or ...e5 to challenge White in the centre.",
+        "White: Push the a-pawn on to a5 to hold back Black's queenside and take the b6-square away. If Black already has a knight on c6, retreat White's own knight with Nb3 first so that the pawn is protected."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:43:09.973Z"
@@ -160287,7 +160287,7 @@
     "name": "Polugaevsky Variation",
     "scid": "B96q",
     "analysis_json": {
-      "description": "The Polugaevsky Variation is one of the sharpest and most theoretically complex lines in chess, representing a high-stakes gamble by Black. Black sacrifices material to seize the initiative, creating a chaotic, tactical battle where concrete calculation is paramount. This opening is perfect for fearless, aggressive players who are deeply prepared and excel at navigating double-edged positions where king safety is a constant concern for both sides.",
+      "description": "The Polugaevsky is one of the most daring lines in the Najdorf. Black let White win the knight on f6 and has a surprising way to get the piece back: this queen check, which also attacks the bishop on g5. Once the bishop falls, material is level, but the position is anything but calm. Black has an exposed queen and an undeveloped kingside, while White has a lead in development and open lines. It takes a lot of preparation to play either side, and top-level analysis has kept Black afloat for decades.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -160332,10 +160332,10 @@
         "The power of the active queen"
       ],
       "common_plans": [
-        "White: Consolidate the position, neutralize Black's queen with moves like Be2 and Qe2, secure the king (often via Kf1), and convert the material advantage.",
-        "Black: Maintain the initiative at all costs, often with ...gxf6 to open the g-file, develop the queenside with ...Bb7, and create relentless threats against the exposed white king.",
-        "White: Use the f6-pawn as a wedge to attack the black king and control key squares, often aiming for a decisive attack after weathering the initial storm.",
-        "Black: Target White's weak king position and development lag, preventing White from coordinating their pieces and consolidating their extra pawn."
+        "White: Block with Be2, let Black take on g5, and castle quickly so that the rook on f1 supports the f6-pawn and the attack on f7. The alternative is Qe2, offering a queen trade that Black can't accept without staying a piece down.",
+        "Black: Win the piece back with ...Qxg5, then play ...Ra7 so that the rook defends f7 from the side. Swing it to d7 before playing ...Bb7, so that the bishop doesn't block it.",
+        "White: Leave the pawn on f6 rather than trading it on g7, which would only help Black develop the bishop from f8.",
+        "Black: If White castles kingside after ...Qxg5, the queen can return to e5, where it attacks both the knight on d4 and the pawn on f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:46:29.369Z"

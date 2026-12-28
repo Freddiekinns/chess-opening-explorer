@@ -53925,7 +53925,7 @@
     "name": "English: Closed, 5.d3 d6 6.e3",
     "scid": "A26",
     "analysis_json": {
-      "description": "The Closed English with 6.e3 creates a highly strategic and solid 'Botvinnik-style' setup. White aims for a slow buildup, often culminating in a powerful kingside attack with f2-f4, while Black seeks counterplay on the queenside or in the center. This opening is perfect for patient, positional players who enjoy maneuvering and executing long-term plans rather than engaging in early tactical skirmishes.",
+      "description": "This is a slow, flexible version of the Closed English. White keeps the pawns on d3 and e3, which gives the king's knight a natural square on e2 and leaves the bishop on g2 with a clear view down the long diagonal. Black mirrors the bishop on g7 and holds more of the centre with the pawn on e5. White usually expands on the queenside, where the bishop is pointing, and Black looks towards the kingside. With so little contact, understanding where to put the pieces matters more than knowing exact moves.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -53965,10 +53965,10 @@
         "Double Fianchetto Systems"
       ],
       "common_plans": [
-        "White: Prepare and execute the f2-f4-f5 pawn break to open the f-file for a kingside attack.",
-        "White: Maneuver pieces (e.g., Nge2) to support the kingside and control the center.",
-        "Black: Create queenside counterplay, often starting with ...a6 and ...b5.",
-        "Black: Challenge White's central setup with a timely ...f5 or ...d5 pawn break."
+        "White: Expand on the queenside with Rb1 and b4, chasing the knight on c6 and opening lines for the bishop on g2.",
+        "White: Develop with Nge2 and castle. Then a knight on d5 is well placed, and f4 is available to stop Black's kingside pawns.",
+        "Black: Slow White's queenside play with ...a5, and complete development with ...Nge7 and ...Be6.",
+        "Black: Gain space on the kingside with ...f5 and castle behind it, ready to follow with ...g5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:47:35.949Z"
@@ -140474,7 +140474,7 @@
       "icsbot": "Bladel Variation, Dutch "
     },
     "analysis_json": {
-      "description": "The Bladel Variation is a rare and provocative sideline of the Dutch Defense, characterized by the unusual knight development to h6. Black aims to create a complex, non-standard strategic battle, preparing to support the crucial ...e5 pawn break while keeping the f-pawn unblocked. This opening is perfect for creative and experienced players who enjoy sidestepping mainstream theory and navigating unique positional challenges.",
+      "description": "The Bladel Variation is a rare cousin of the Leningrad Dutch. Black still plans a bishop on g7, but the king's knight goes to h6 instead of f6. It isn't heading for the edge for good: from h6 it can drop back to f7 and support a pawn push to e5. The drawback is that Black does little to stop White taking the centre. With natural moves White gets more space and a clear advantage, so Black is counting on surprise and an unfamiliar kind of position.",
       "style_tags": [
         "Unorthodox",
         "Aggressive",
@@ -140514,8 +140514,8 @@
         "Kingside Attack Potential"
       ],
       "common_plans": [
-        "Black's primary plan is to complete the fianchetto with ...Bg7, maneuver the knight via ...Nf7 to prepare the central ...e5 break, and potentially launch a kingside attack.",
-        "White aims to challenge Black's setup by pushing e2-e4 to seize central space, develop pieces to target the awkwardly placed h6-knight, and exploit potential weaknesses around Black's king."
+        "Black's primary plan is to complete the fianchetto with ...Bg7, manoeuvre the knight via ...Nf7 to prepare the central ...e5 break, and potentially launch a kingside attack.",
+        "White: Take the centre with e4 and develop with Nf3. Pushing the h-pawn with h4-h5 is also strong, because Black has no knight on f6 to stop it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:56:23.255Z"
@@ -150841,7 +150841,7 @@
     "name": "Dutch: Stonewall, Botvinnik, 8.Qc2 Ne4",
     "scid": "A93",
     "analysis_json": {
-      "description": "The Botvinnik variation against the Dutch Stonewall is a highly strategic and complex system where both sides fight for control of key squares and diagonals. Black's solid pawn structure aims to dominate the e4-square, with the knight on e4 acting as a powerful outpost, while White seeks to neutralize this knight and exploit the long diagonal with the fianchettoed bishop. This opening is perfect for patient, strategic players who enjoy maneuvering in closed positions and understanding the subtle nuances of pawn structure and piece placement.",
+      "description": "In the Stonewall Dutch, Black's pawns on d5 and f5 make e4 a perfect square for a knight, and here Black occupies it straight away. White's counterpart is the e5-square, where Black's pawns can't interfere. So each side has one great square, and much of the game is about using it. Black also has a problem piece, the bishop on c8, which is hemmed in by its own pawns. White has a small edge, while Black has a sturdy position and chances near White's king.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -150881,10 +150881,10 @@
         "Exploiting Weak Squares"
       ],
       "common_plans": [
-        "Black: Solidify the e4-outpost and launch a kingside attack with ...g5-g4 and queen/rook lifts.",
+        "Black: Support the knight on e4 with ...Nd7, and later advance ...g5 to gain space for a kingside attack.",
         "Black: Reroute the 'bad' light-squared bishop via ...Bd7-e8-h5 to activate it.",
-        "White: Neutralize the Ne4 knight, often with Ba3, and exploit the resulting weak e5-square.",
-        "White: Expand on the queenside with a3 and b4, or prepare a central break to undermine Black's structure."
+        "White: Trade dark-squared bishops with Ba3 to loosen Black's grip on e5, then aim to settle a knight there, with the other knight ready to support it from d3 or f3.",
+        "White: Develop with Nbd2 or Nc3 to challenge the knight on e4, since Black's kingside play depends on it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:06:38.263Z"
@@ -151315,7 +151315,7 @@
     "name": "Dutch: Stonewall, Botvinnik, 8.Ba3 Nbd7",
     "scid": "A94",
     "analysis_json": {
-      "description": "The Botvinnik System against the Dutch Stonewall is a highly strategic and nuanced setup where White immediately challenges Black's structure. By playing 7.b3 and 8.Ba3, White aims to exchange Black's active dark-squared bishop, thereby gaining long-term control over the critical light squares, especially e5. This opening leads to a complex, maneuvering game ideal for patient, strategic players who enjoy fighting for positional advantages and exploiting subtle weaknesses.",
+      "description": "The Stonewall gives Black a wall of pawns on c6, d5, e6 and f5. It takes a firm grip on e4 but leaves a hole on e5, which Black's pawns can't easily cover. White's plan here goes straight to the point: offer a trade of dark-squared bishops, because Black's is the piece that best guards that hole. Black doesn't mind too much and simply keeps developing. The position is close to equal, and the fight is slow, with White playing around e5 and Black hoping to build something on the kingside.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -151357,10 +151357,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Exchange on a3 (Bxa3) to weaken Black's light squares, install a knight on the e5 outpost, and apply pressure on the d5-pawn and the queenside.",
-        "Black: Prevent or manage the bishop exchange, prepare a kingside attack (e.g., ...Qe8-g6, ...g5), and find a way to activate the 'bad' light-squared bishop, often by preparing the ...e5 pawn break.",
-        "White: Use the fianchettoed bishop on g2 to control the long diagonal and support central operations.",
-        "Black: Reroute the f6-knight (e.g., ...Ne8-g7) or the d7-knight (...Nf8-e6) to bolster the kingside and prepare an attack."
+        "White: Trade with Bxe7 to weaken Black's hold on the dark squares, then bring the knight from b1 to d2 and aim to settle a knight on e5.",
+        "Black: Recapture with the queen after a trade on e7 and develop the light-squared bishop with ...b6 and ...Bb7.",
+        "White: Put the queen on c2 and a rook on c1 to press down the c-file, and trade on d5 only when it helps that pressure.",
+        "Black: Put a knight on e4 with ...Ne4, supported by two pawns, and use it as the base for kingside play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:09:40.784Z"

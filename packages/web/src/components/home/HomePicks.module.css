@@ -171,4 +171,14 @@
   .about {
     min-height: 32px;
   }
+
+  /* A variation's full name can run to seven lines, and push the ways on under
+     the navigation. The board says which it is. */
+  .home .tileName {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    font-size: var(--text-sm);
+  }
 }

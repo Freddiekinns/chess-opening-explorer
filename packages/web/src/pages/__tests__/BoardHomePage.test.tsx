@@ -182,7 +182,7 @@ describe('ways in', () => {
     const router = visit('/#e4-e6-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
     fireEvent.click(screen.getByRole('button', { name: 'Back to the start' }));
-    fireEvent.focus(await screen.findByPlaceholderText('Search by name or moves'));
+    fireEvent.focus(await screen.findByPlaceholderText('Search by name'));
     const list = (await screen.findAllByRole('heading', { level: 3, name: 'Your repertoire' }))[0];
     fireEvent.click(
       within(list.closest('section')!).getByRole('button', { name: /French Defense/ })

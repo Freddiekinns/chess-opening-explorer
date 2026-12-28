@@ -88,6 +88,13 @@ export const SearchBar: React.FC<SearchBarProps> = ({
   };
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
+    if (onActivate) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        handleActivate();
+      }
+      return;
+    }
     // Surprise me sits one past the last result. It is a real destination in
     // the list, so arrowing has to reach it — a footer you can only click is
     // an escape hatch half the users cannot open.
@@ -132,10 +139,9 @@ export const SearchBar: React.FC<SearchBarProps> = ({
   };
 
   const handleFocus = () => {
-    if (onActivate) {
-      handleActivate();
-      return;
-    }
+    // Focus alone hands nothing off: it also arrives by Tab, and on the way Back
+    // from a result, when it would open the search again.
+    if (onActivate) return;
     setIsFocused(true);
     setDismissed(false);
   };

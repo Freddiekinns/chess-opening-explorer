@@ -372,7 +372,8 @@ const BoardHomePage: React.FC = () => {
   const panelRef = useRef<HTMLDivElement>(null);
   const homeFocus = useRef<HTMLElement | null>(null);
   const keepHomeFocus = (e: React.FocusEvent<HTMLElement>) => {
-    homeFocus.current = e.target;
+    // Not the search box: focus there opens its list over the page.
+    homeFocus.current = e.target.closest('input') ? null : e.target;
   };
   const nameShown = position !== null || failed;
   useEffect(() => {
@@ -640,9 +641,10 @@ const BoardHomePage: React.FC = () => {
             <h1>Pick an opening to explore</h1>
             <div className={styles.search}>
               <Search size={18} aria-hidden="true" />
-              {/* A phone's opens over the page, as every search on a phone does. */}
+              {/* Not "or moves": search reads one move, and "e4 c5" misses the
+                  Sicilian. A phone's opens over the page, as every search there does. */}
               <SearchBar
-                placeholder="Search by name or moves"
+                placeholder="Search by name"
                 onSelect={(found) => openOpening(found, 'search')}
                 onSurprise={surprise}
                 onActivate={phone ? () => setSearching(true) : undefined}

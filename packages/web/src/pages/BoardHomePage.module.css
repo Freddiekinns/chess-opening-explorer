@@ -235,6 +235,10 @@
     gap: var(--space-6);
   }
 
+  .home h1 {
+    font-size: var(--text-2xl);
+  }
+
   /* No room for the line beside the buttons, so it has its own row. */
   .controls {
     flex-wrap: wrap;

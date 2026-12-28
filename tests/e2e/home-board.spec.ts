@@ -88,8 +88,8 @@ test.describe('desktop', () => {
 
   test('search opens an opening on the board', async ({ page }) => {
     await page.goto(HOME);
-    await page.getByPlaceholder('Search by name or moves').fill('french');
-    await page.getByPlaceholder('Search by name or moves').press('Enter');
+    await page.getByPlaceholder('Search by name').fill('french');
+    await page.getByPlaceholder('Search by name').press('Enter');
     await expect(page).toHaveURL(/#e4-e6-d4-d5-black$/);
   });
 
@@ -98,7 +98,7 @@ test.describe('desktop', () => {
   }) => {
     await page.goto(HOME);
     const bar = page.getByRole('banner').getByPlaceholder('Search openings...');
-    await expect(page.getByPlaceholder('Search by name or moves')).toBeVisible();
+    await expect(page.getByPlaceholder('Search by name')).toBeVisible();
     await expect(bar).toBeHidden();
     await page.getByRole('button', { name: /^Browse all openings/ }).click();
     await expect(bar).toBeVisible();
@@ -196,7 +196,7 @@ test.describe('phone', () => {
   test('search opens over the page, once', async ({ page }) => {
     await page.goto(HOME);
     await expect(page.getByRole('banner').getByRole('button')).toHaveCount(0);
-    const field = page.getByPlaceholder('Search by name or moves');
+    const field = page.getByPlaceholder('Search by name');
     expect((await field.boundingBox())!.height).toBeGreaterThanOrEqual(44);
     await field.tap();
     await expect(page.getByRole('dialog', { name: 'Search openings' })).toBeVisible();
@@ -204,7 +204,7 @@ test.describe('phone', () => {
 
   test('Back after a search is home, not the search again', async ({ page }) => {
     await page.goto(HOME);
-    await page.getByPlaceholder('Search by name or moves').tap();
+    await page.getByPlaceholder('Search by name').tap();
     const search = page.getByRole('dialog', { name: 'Search openings' });
     await search.getByRole('textbox').fill('french');
     await search
@@ -216,7 +216,7 @@ test.describe('phone', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pick an opening to explore');
     await expect(search).toBeHidden();
     // Nor does passing through with the keyboard open it; Enter does.
-    await page.getByPlaceholder('Search by name or moves').focus();
+    await page.getByPlaceholder('Search by name').focus();
     await expect(search).toBeHidden();
     await page.keyboard.press('Enter');
     await expect(search).toBeVisible();

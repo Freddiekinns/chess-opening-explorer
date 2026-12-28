@@ -17214,7 +17214,7 @@
       "icsbot": "Farago Defense, QID "
     },
     "analysis_json": {
-      "description": "The Farago Defense is a sophisticated and strategically rich line within the Petrosian Variation of the Queen's Indian. Black's characteristic ...Ba6-b7 maneuver is a subtle provocation, aiming to lure White's queen to c2 before committing to a central plan, typically involving a ...c5 pawn break. This opening leads to a complex battle of ideas, ideal for patient, strategic players who appreciate nuanced maneuvering and long-term planning over immediate tactical clashes.",
+      "description": "Black has spent two moves on one bishop, going to a6 and then back to b7, and there's a point to it. The visit to a6 attacked the pawn on c4 and coaxed White's queen to c2 to guard it. From there the queen no longer supports the pawn on d4, so Black's ...c5 has more bite. White has gained a useful move in return and can often build a broad centre with e4. White has a little more space, and Black has a sound, flexible position.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -17255,8 +17255,8 @@
         "Piece maneuvering"
       ],
       "common_plans": [
-        "Black's plan is to complete development, challenge White's center with ...c5, and use the b7-bishop to exert long-term pressure on the e4-square and the long diagonal.",
-        "White aims to consolidate control of the center, often with Nc3 followed by a timely e2-e4 push, while using the a3 move as a springboard for queenside space advantage with b4."
+        "Black: Hit the centre with ...c5 while the queen is away from the d-file, then use the b7-bishop and f6-knight together against e4.",
+        "White: Play Nc3 and e4 to take the whole centre. If Black trades with ...cxd4, recapture with the knight and keep a space advantage."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:22:14.536Z"
@@ -70109,7 +70109,7 @@
     "name": "King's Indian: Fianchetto, Classical, 9.h3 Re8 10.Re1 a5 11.Be3",
     "scid": "E69u",
     "analysis_json": {
-      "description": "This is a classical and highly strategic main line of the King's Indian Defense. The game revolves around a tense, maneuvering struggle where White aims to consolidate central control and a space advantage, while Black seeks counterplay through a queenside expansion or a central pawn break. This opening is perfect for patient, strategic players who excel at long-term planning, understanding pawn structures, and accumulating small advantages in a complex middlegame.",
+      "description": "White has set up solidly in this Fianchetto King's Indian, with a bishop on g2, three pawns across the centre and all the minor pieces developed. Black has a compact position and waits for the right time to act. The key decision is Black's: trading pawns on d4 opens the diagonal for the bishop on g7 and frees squares for the knights, but it also hands White more space and leaves the pawn on d6 weaker. White is a little better, and Black's position is resilient.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -70150,10 +70150,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Solidify the center, often with moves like Rb1 to prepare b4, and slowly improve piece placement (e.g., Nd2-f1-e3) to restrict Black's counterplay.",
-        "Black: Prepare the ...b5 pawn break to gain queenside space and create counter-attacking chances. Often this is preceded by ...exd4 to open the position slightly.",
+        "White: Play Qc2 and Rad1 to back up the centre, so that if Black trades on d4 the rook is ready to press on the d6-pawn.",
+        "Black: Trade with ...exd4, then play ...Nc5 and ...a4 to put pressure on e4 and take away the b3-square.",
         "White: Maintain the central tension and look for an opportune moment to push d5, cramping Black's position.",
-        "Black: Maneuver pieces to pressure White's e4-pawn and fight for control of the key d4-square."
+        "Black: After ...exd4 and ...a4, play ...Qa5 to make White's queenside uncomfortable, and pile up on the e4-pawn with the e8-rook and f6-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:41:36.411Z"
@@ -90189,7 +90189,7 @@
     "name": "King's Indian: 5.Nf3 O-O 6.h3 c5 7.d5 e6 8.Bd3 Na6 9.O-O",
     "scid": "E90w",
     "analysis_json": {
-      "description": "This variation of the King's Indian Defense leads to a complex and strategically dense middlegame. White's setup with h3 and d5 aims for a space advantage and a slow, positional squeeze, while Black's flexible ...Na6 prepares for queenside counterplay with ...b5 or central action. The resulting positions are rich in long-term plans, suiting patient, strategic players who excel at maneuvering and understanding the nuances of pawn breaks.",
+      "description": "In this King's Indian Black attacks White's centre from both sides, first with the c-pawn and then with ...e6. White's little move h3 keeps Black's bishop and knight off g4, which leaves Black short of good squares. The knight on a6 is on its way to c7, where it helps a push with the b-pawn. White keeps the pawn on d5 and enjoys more space. Black has clear ideas but a slightly cramped position, and White is better.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -90229,10 +90229,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Solidify the center, restrict Black's queenside counterplay with a4, and slowly prepare for a potential kingside attack with moves like g4.",
+        "White: Restrain the b-pawn with a4, develop with Be3 and Re1, and keep the space advantage that the d5-pawn gives.",
         "Black: Prepare and execute the ...b5 pawn break to create queenside counterplay, often preceded by ...Nc7 and ...Rb8.",
-        "Black: Challenge the center with ...exd5 at an opportune moment to open lines for the powerful Bg7.",
-        "White: Maneuver the knight from f3 to d2 to bolster the center and prepare to meet Black's queenside ambitions."
+        "Black: Trade with ...exd5 and use ...Re8 to press on the e-file. Moving the f6-knight then uncovers the g7-bishop's long diagonal.",
+        "White: Recapture on d5 with the e-pawn to keep things quiet, or with the c-pawn to have a central majority and push for e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:53:39.543Z"

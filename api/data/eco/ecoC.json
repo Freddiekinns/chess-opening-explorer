@@ -35296,7 +35296,7 @@
     "moves": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 f5",
     "name": "Center Game: l'Hermet Variation",
     "analysis_json": {
-      "description": "The l'Hermet Variation is a highly aggressive and rare gambit by Black against the Center Game. By playing 4...f5, Black immediately challenges White's central setup at the cost of weakening their own kingside, aiming for a sharp, tactical battle where the initiative is paramount. This opening is suited for daring, creative players who are comfortable with imbalanced positions and are not afraid to take calculated risks for attacking chances.",
+      "description": "The l'Hermet Variation is a rare and risky answer to the Center Game. Black attacks the e4-pawn with the f-pawn, hoping to use the fact that White's queen is already out in the middle. The problem is that the queen on e3 faces Black's king down the e-file. If White takes on f5 it is check, and Black has to disturb the king or block with a piece. White should be better, though Black gets quick piece play if White is careless.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -35337,10 +35337,10 @@
         "Control of the f-file"
       ],
       "common_plans": [
-        "White: Accept the gambit with 5.exf5+ and try to consolidate the extra pawn while exploiting Black's exposed king.",
-        "White: Decline the gambit with moves like 5.Nc3, focusing on development and punishing Black's positional concessions.",
-        "Black: Develop quickly, use the open f-file to attack, and prevent White from consolidating their central advantage.",
-        "Black: Create immediate tactical threats to force White onto the defensive, justifying the early ...f5 push."
+        "White: Take with 5.exf5+, which is check from the e3-queen, then use Black's awkward reply to finish developing and hold on to the extra pawn.",
+        "White: Or play 5.Nc3, planning to recapture with the knight on e4. Any later move of that knight would then uncover a check from the e3-queen to the king on e8.",
+        "Black: After 5.exf5+ Kf7, play ...d5 to open the c8-bishop's diagonal and attack the f5-pawn, winning it back or gaining time.",
+        "Black: Once the king is on f7 and the kingside pieces are out, bring the rook to e8 to chase White's queen off the e-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T00:02:47.331Z"

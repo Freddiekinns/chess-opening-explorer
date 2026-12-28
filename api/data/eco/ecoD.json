@@ -42238,7 +42238,7 @@
     "name": "QGA: Mannheim, Main Line, 9...O-O",
     "scid": "D23p",
     "analysis_json": {
-      "description": "The Mannheim Variation of the Queen's Gambit Accepted is a highly solid and strategic system where both sides develop logically. White's fianchetto setup with g3 and Bg2 aims for long-term pressure on the long diagonal, while Black establishes a robust structure with the bishop developed to f5 before playing ...e6. The resulting positions are typically quiet and balanced, revolving around subtle maneuvering and the preparation of key central pawn breaks, making it ideal for positional players who enjoy accumulating small advantages.",
+      "description": "White wins back the gambit pawn straight away in the Mannheim Variation, using a queen check on a4 and then taking on c4. The cost is a little time, because the queen can be chased. Black uses it to bring the bishop out to f5 before playing ...e6, which solves the usual problem of that piece being shut in. Black's position is solid. White has a small space advantage and hopes to make it count by getting a pawn to e4.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -42280,8 +42280,8 @@
         "Fianchetto Bishop pressure"
       ],
       "common_plans": [
-        "White's primary plan is to prepare and execute the e3-e4 pawn break to gain central space and activate the fianchettoed bishop. Another key idea is the queenside minority attack with Rb1 and b4-b5 to create weaknesses in Black's pawn structure.",
-        "Black aims to maintain central stability, often preparing the ...c5 counter-break to challenge White's d4-pawn. Black will maneuver pieces to neutralize White's pressure, complete development, and seek equality or a slight edge through precise play."
+        "White: Prepare e2-e4 with Re1, gaining space and hitting the f5-bishop. If Black prevents it, play on the queenside with b4-b5 to weaken the c6-pawn.",
+        "Black: Gain time on the c4-queen with ...Nb6, use ...Ne4 to hold back White's e-pawn, and look for the ...c5 break against d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:18:35.709Z"
@@ -76594,7 +76594,7 @@
     "name": "QGD: Semi-Tarrasch, 7.Bd3 Main Line, 10.a3 Nf6",
     "scid": "D42h",
     "analysis_json": {
-      "description": "This line of the Semi-Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position, one of the most strategically rich structures in chess. White gains a space advantage and attacking chances against the king, while Black aims to blockade the d4-pawn, exchange pieces, and exploit it as a weakness in the endgame. The resulting play is highly dynamic and double-edged, suiting players who enjoy long-term strategic battles centered around a fixed pawn structure.",
+      "description": "The game here turns on one pawn: White's on d4, which has no neighbours to protect it. While pieces stay on the board it is a strength, because it gives White space and supports a knight on e5. In an endgame it is more likely to be a target. Black has moved the knight back to f6, where it helps guard the king and still watches the d5-square in front of the pawn. White plays for an attack, and Black wants to trade pieces.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -76638,9 +76638,9 @@
       ],
       "common_plans": [
         "White: Use the central space to build a kingside attack, often involving Re1, Qe2, and a knight on e5. Prepare the d4-d5 pawn break to open lines.",
-        "Black: Establish a firm blockade on the d5 square, typically with a knight. Exchange minor pieces to ease the pressure and transition into a favorable endgame where the d4 pawn is a clear weakness.",
-        "White: Develop actively and prevent Black from simplifying the position. The bishop pair can be a major asset.",
-        "Black: Create counterplay by pressuring the d4 pawn and sometimes expanding on the queenside with ...b6 and ...Bb7."
+        "Black: Establish a firm blockade on the d5-square, typically with a knight. Exchange minor pieces to ease the pressure and head for an endgame where the d4-pawn is a clear weakness.",
+        "White: Line up Bc2 and Qd3 against h7 to provoke a weakness near the king. The pawn on a3 helps by keeping Black's knight out of b4.",
+        "Black: Develop with ...b6 and ...Bb7, so that the bishop also watches the d5-square once the c6-knight moves, then bring the rook to c8 and keep an eye on the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:19:46.225Z"
@@ -97602,7 +97602,7 @@
     "name": "QGD: Tartakower, 8.Qb3",
     "scid": "D58b",
     "analysis_json": {
-      "description": "The Tartakower Defense (7...b6) is a highly respected and flexible system against the Queen's Gambit Declined, aiming to solve the problem of the light-squared bishop. White's 8.Qb3 is a direct and challenging response, putting immediate pressure on the b6-pawn and preparing to control the queenside. The resulting game is a deep, strategic battle centered on queenside pressure, central pawn breaks, and piece maneuvering, ideal for patient players who excel in complex positional struggles.",
+      "description": "The Tartakower is one of Black's most trusted defences to the Queen's Gambit. Black plays ...b6 so that the light-squared bishop, often a problem piece in this opening, can come out to b7. White's queen move to b3 adds pressure to the pawn on d5 before that is finished. It also makes it harder for Black to free the position with ...c5. The game stays slow and strategic, and Black is solid enough if the d5-pawn is looked after.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97642,8 +97642,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Exert pressure on the b-file, prepare the e3-e4 pawn break, control the d4-square.",
-        "Black: Complete development with ...Bb7, play ...c5 to challenge the center, neutralize queenside pressure, and seek counterplay."
+        "White: Trade on f6 and then on d5, so that Black's pawn on d5 becomes a fixed target for the b3-queen and the c3-knight. Then play Rd1, so that if Black tries ...c5 and the pawns are traded, the rook bears down on d5 as well.",
+        "Black: Protect d5 with ...Bb7 and, after the trades there, ...c6. Develop with ...Nd7 and ...Re8, and play ...c5 only when d5 can stand it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:07:07.366Z"

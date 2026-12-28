@@ -25668,7 +25668,7 @@
     "name": "Queen's Indian: Nimzowitsch, 5.b3 Bb7",
     "scid": "E15n",
     "analysis_json": {
-      "description": "This is a highly strategic and nuanced variation of the Queen's Indian Defense, favored by sophisticated players. Black's provocative 4...Ba6 forces White to defend the c4-pawn, and after the solid 5.b3, Black calmly repositions the bishop to its ideal b7-square. The game revolves around a deep, positional battle for control of the long diagonals and the center, making it perfect for players who enjoy maneuvering and accumulating small, long-term advantages.",
+      "description": "Black's bishop goes to a6 and then back to b7, which looks like a wasted move but has a point. The visit to a6 attacked the pawn on c4 and persuaded White to protect it with b3. With that pawn moved, a bishop check on b4 can be more awkward for White than usual. Otherwise it is a normal Queen's Indian. White will put a bishop on g2 opposite Black's, and both sides fight for the e4-square.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -25708,10 +25708,10 @@
         "Queenside Pawn Structure"
       ],
       "common_plans": [
-        "For Black: Challenge White's center with a ...c5 or ...d5 pawn break, utilizing the active bishop on b7 to pressure White's kingside.",
-        "For White: Complete the kingside fianchetto, control the crucial e4-square, and use the space advantage to slowly build pressure.",
-        "For Black: Maneuver pieces to exploit potential weaknesses on the queenside created by White's b3-pawn.",
-        "For White: Neutralize Black's powerful light-squared bishop, often by preparing the e2-e4 advance to blunt its scope and seize the center."
+        "Black: Challenge d4 with ...c5, which keeps the b7-bishop's diagonal open towards the e4-square and the f3-knight. The solid alternative is ...d5, which stops White playing e4 but shuts in that bishop for a while.",
+        "White: Play Bg2 and castle, which takes the rook away from trouble on the long diagonal, then bring a knight to c3 to fight for e4.",
+        "Black: Check with ...Bb4+ and, when White blocks, play ...a5, which supports the bishop and prepares ...a4 against the b3-pawn.",
+        "White: Prepare e4 with Nc3 and Qc2. A pawn there takes space and shuts in the bishop on b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T01:10:38.403Z"
@@ -27888,7 +27888,7 @@
     "name": "Queen's Indian: Capablanca, Riumin, 7.Nc3 O-O",
     "scid": "E16l",
     "analysis_json": {
-      "description": "The Capablanca/Riumin variation is a highly refined and strategic system within the Queen's Indian Defense. Black's signature maneuver, ...Bb4+ followed by ...Be7, subtly disrupts White's development and provokes commitments, leading to a game of deep maneuvering and long-term planning. This opening is perfect for patient, positional players who excel at prophylaxis, controlling key squares like e4 from a distance, and gradually accumulating small advantages.",
+      "description": "Black gives a check on b4 and then calmly retreats the bishop to e7. The idea is that White's bishop has been drawn to d2, where it isn't especially useful and blocks the queen's protection of the d4-pawn. In return White has gained a free developing move. What follows is a typical quiet Queen's Indian, with both sides fighting over the e4-square. White would like a pawn there, and Black uses the bishop on b7 and the knight on f6 to prevent it.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -27928,8 +27928,8 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White: Achieve the e2-e4 pawn break, control the center, and utilize the g2 bishop's diagonal.",
-        "Black: Restrain White's center, prepare the ...c5 or ...d5 pawn breaks, and develop queenside counterplay."
+        "White: Castle and play Qc2 to prepare e4. If the pawn gets there, White has a broad centre and the b7-bishop is shut in.",
+        "Black: Break with ...c5 against d4, which the d2-bishop cuts off from White's queen, or settle for a solid centre with ...d5. Another way to hold back White's e-pawn is ...Ne4, trading a pair of knights."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:21:12.424Z"
@@ -64030,7 +64030,7 @@
     "name": "King's Indian: Fianchetto, Kavalek/Bronstein, 8.e4 Bg4",
     "scid": "E62k",
     "analysis_json": {
-      "description": "This opening is a sharp and provocative response to the solid King's Indian Fianchetto system. Black's early queen sortie to a5 and the subsequent pin with ...Bg4 create immediate tension, aiming to disrupt White's central control and provoke tactical complications. It's a dynamic battle where Black seeks counterplay and initiative, steering the game away from the quiet, strategic waters typically associated with the Fianchetto variation, making it ideal for ambitious players who enjoy creating imbalances.",
+      "description": "In this line Black brings the queen out to a5 early and then pins the knight on f3, instead of waiting quietly behind the usual King's Indian pawns. The knight matters because it helps protect White's pawn on d4. If White asks the question with h3, Black usually takes the knight and goes to work on the dark squares, where the bishop on g7 is strong. White recaptures with the bishop from g2, keeps both bishops and has more space, so Black has to keep the pressure on.",
       "style_tags": [
         "Dynamic",
         "Counter-attacking",
@@ -64072,8 +64072,8 @@
         "Queen as an Active Piece"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...d5 pawn break to challenge White's center, often after ...e5. Use the active queen on a5 and the bishop on g4 to create tactical threats. If White plays h3, consider trading on f3 to damage White's pawn structure.",
-        "White: Break the pin with h3, forcing a decision from the g4-bishop. Solidify the center with moves like Be3 and Qd2, aiming to use the space advantage to squeeze Black. The fianchettoed bishop on g2 remains a key piece for long-term pressure."
+        "Black: If White plays h3, take with ...Bxf3, which removes a defender of d4, then play ...Nfd7 to open the g7-bishop's diagonal and follow with ...e5 to challenge the dark squares in the centre.",
+        "White: Break the pin with h3 and recapture on f3 with the g2-bishop. Support d4 with Be3, then use the extra space and the two bishops to squeeze Black."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:06:54.462Z"
@@ -68776,7 +68776,7 @@
     "name": "King's Indian: Fianchetto, Classical, 9.h3 a6",
     "scid": "E69c",
     "analysis_json": {
-      "description": "The King's Indian Fianchetto with 9.h3 a6 is a modern and highly strategic battleground. White adopts a solid setup, aiming to control the center and slowly build pressure, while Black's 9...a6 signals a clear intention to counter-attack on the queenside with ...b5. This opening leads to a complex, maneuvering game where long-term strategic planning and understanding of pawn structures are paramount, making it ideal for patient, strategic players who enjoy a slow-burn fight for control.",
+      "description": "The Fianchetto is one of White's calmest ways to meet the King's Indian, because the bishop on g2 helps keep the king safe. White has used a move on h3 to stop a black piece landing on g4. Black replies with a small pawn move of their own, planning ...b5 to gain space on the queenside. The centre is still undecided, and much depends on who changes it first. White can close it with d5, while Black can open it by taking on d4.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -68817,10 +68817,10 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Restrain Black's queenside with a4, prepare the central d4-d5 break, and maneuver pieces to control key squares like d5 and c5.",
-        "Black: Achieve the ...b5 pawn break to gain queenside space and create counterplay, often followed by moves like ...Rb8 and ...a5 to attack on the b-file.",
-        "White: Reposition the c3-knight (e.g., to e2) to support the center and prepare for queenside or central action.",
-        "Black: Maintain central tension, challenge White's control of the d5-square, and activate the powerful fianchettoed bishop on g7."
+        "White: Restrain Black's queenside with a4, and choose the moment for d4-d5, which closes the centre and gains space.",
+        "Black: Play ...b5, supported by ...Rb8 if needed, to gain queenside space and put the c4-pawn under pressure.",
+        "White: Develop with Be3 and Qc2 and bring a rook to d1, keeping the d4- and e4-pawns side by side for as long as possible.",
+        "Black: Trade with ...exd4 when it suits, which clears the e5-pawn from the g7-bishop's diagonal, then press on the e4-pawn with ...Re8 and ...Nc5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:33:22.117Z"

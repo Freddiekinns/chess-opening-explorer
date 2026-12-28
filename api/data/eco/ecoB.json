@@ -20127,7 +20127,7 @@
       "icsbot": "Keres Variation, Alekhine "
     },
     "analysis_json": {
-      "description": "The Keres Variation is a sharp and ambitious attempt by White to seize the initiative against the Alekhine Defense. By playing 7. a4, White immediately challenges Black's queenside setup, gaining space and forcing a response. This leads to highly dynamic and double-edged positions where tactical awareness and a feel for the initiative are paramount. This opening is perfect for aggressive players who enjoy creating problems for their opponent from the very beginning and are comfortable navigating complex, unbalanced structures.",
+      "description": "White uses the a-pawn to disturb the knight on b6 in this line of the Alekhine Defence. If the pawn reaches a5, the knight has to move, usually to d7, where it shuts in Black's own bishop and leaves e6 and f7 open to attack. That makes some natural moves dangerous for Black, so the usual reply is to stop the pawn by placing one's own on a5. White has more space thanks to the pawn on e5. Black's bishop on g7 will put pressure on the centre once the e-pawn is traded.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -20168,10 +20168,10 @@
         "Exploiting tempo"
       ],
       "common_plans": [
-        "White: Use the a-pawn to create queenside weaknesses (a5-a6), support the central space advantage, and develop an attack.",
-        "Black: Respond to the a4-pawn (often with ...a5), challenge White's center with ...c5, and use the fianchettoed bishop for long-range pressure.",
-        "White: Castle quickly and use the space advantage to maneuver pieces for a kingside attack.",
-        "Black: Aim to neutralize White's initiative, trade pieces to relieve pressure, and exploit any overextension by White."
+        "White: Push a5 to drive the b6-knight away. If Black then takes on e5 carelessly, a sacrifice on f7 can follow, with Ng5+ behind it.",
+        "Black: Reply ...a5 to stop White's a-pawn, castle, and challenge the e5-pawn with ...dxe5 or ...Nc6.",
+        "White: Castle, support e5 with Qe2 and Re1, or trade on d6 and keep a small edge in space with h3.",
+        "Black: Once ...a5 and castling are in, play ...Bg4 or ...Nc6 to press on the d4- and e5-pawns. Moving the bishop or the b8-knight out too early lets White's a-pawn advance with a strong attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:21:35.614Z"
@@ -92892,7 +92892,7 @@
     "name": "Sicilian: Kan, 5.Nc3 b5 6.Bd3 Qb6 7.Nb3",
     "scid": "B43f",
     "analysis_json": {
-      "description": "The Sicilian Kan with 7.Nb3 is a highly flexible and strategic system where Black often adopts a 'Hedgehog' pawn structure. By placing the queen on b6, Black pressures White's center and queenside, but the game remains positional rather than immediately tactical. This opening is perfect for patient, strategic players who enjoy maneuvering, understanding subtle pawn breaks, and launching well-timed counterattacks from a solid, resilient base.",
+      "description": "Black gains space on the queenside early in this line of the Sicilian Kan. The queen came to b6 to chase White's knight out of the centre, and now that it has gone to b3 the queen will usually drop back to c7. Black keeps the centre pawns flexible and develops the bishop to b7. White has a clear lead in development and more freedom, so it makes sense to castle and get the f-pawn moving. White has an edge, but Black's position is hard to crack.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -92932,10 +92932,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black: Adopt a 'Hedgehog' setup (...d6, ...Nbd7, ...Be7, ...Qc7) and prepare the liberating ...d5 or ...b4 pawn breaks.",
-        "White: Establish a space advantage, often with c4 (Maroczy Bind), and restrain Black's counterplay while preparing a kingside attack.",
-        "Both: Fight for control of the critical d5 square, which dictates the flow of the middlegame.",
-        "Black: Reposition the queen to c7 to support the center and connect the rooks, after forcing the white knight to b3."
+        "Black: Retreat with ...Qc7 before White's dark-squared bishop gains time on e3, then develop with ...Bb7, ...d6 and ...Nf6.",
+        "White: Castle and push f4 to prepare e5, aiming the d3-bishop at Black's kingside.",
+        "White: Loosen the queenside with a4, since after ...b4 the knight can go to e2 or a2 and Black's pawns become targets.",
+        "Black: Play ...b4 to chase the c3-knight and win some control of d5, then use the half-open c-file against the c2-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T09:35:42.128Z"
@@ -150527,7 +150527,7 @@
     "name": "Sicilian: Najdorf, Poisoned Pawn, Main Line, 13.e5",
     "scid": "B97t",
     "analysis_json": {
-      "description": "The Poisoned Pawn variation of the Najdorf is one of the most theoretically challenging and double-edged openings in chess. White sacrifices a pawn to gain a massive lead in development and launch a ferocious attack against the exposed black king. This opening leads to incredibly sharp, tactical battles where precise calculation and nerve are paramount, making it a favorite for aggressive players who thrive in chaotic positions.",
+      "description": "The Poisoned Pawn is the most famous test of nerves in the Najdorf. Black's queen took the b-pawn and is now a long way from home, while Black's king is stuck in the centre. White has given up material for a big lead in development, and this push of the e-pawn opens even more lines and frees the e4-square for the knight. If Black knows the moves, the defence holds and the game is about level. If not, it can be over in a few moves.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -150570,10 +150570,10 @@
         "Exploiting a lead in development"
       ],
       "common_plans": [
-        "White aims to use the open e-file and f-file to attack Black's king, often with moves like Be2-h5 or Be3-d4, while the Rb1 keeps pressure on the queenside.",
-        "Black's primary goal is to survive the initial storm, consolidate, and use the extra pawn and central pawn mass (d6, e6) as a long-term advantage.",
-        "White seeks to prevent Black from untangling their pieces and castling, keeping the black king stuck in the center as a target.",
-        "Black often uses the queen on a3 to create counterplay, for example by targeting the e5 pawn or creating threats along the a-file."
+        "White: After ...dxe5, take with Bxf6 and bring the knight to e4. Then Be2 prepares a check on h5 and clears the way to castle.",
+        "Black: Take with ...dxe5, and after White trades on f6 accept the damaged pawns. The extra material counts if the king survives.",
+        "White: Castle kingside quickly so that a rook takes over the open f-file and Black's king can't escape.",
+        "Black: Use the a3-queen actively with ...Qxa2, which also removes White's a-pawn, then develop with ...Be7 to shield the king and castle if White allows it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:55:07.477Z"

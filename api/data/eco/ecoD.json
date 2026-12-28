@@ -47029,7 +47029,7 @@
     "name": "QGA: Classical, 6...a6 7.Bb3 Nc6",
     "scid": "D27i",
     "analysis_json": {
-      "description": "The Classical QGA with 7.Bb3 is a sophisticated and strategically rich system. It leads to a complex positional struggle where both sides maneuver for central control and initiative, often revolving around the d4-pawn. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and have a deep understanding of pawn structures, particularly the Isolated Queen's Pawn.",
+      "description": "White moves the bishop back early in this Classical Queen's Gambit Accepted, before Black can attack it with the b-pawn. The pawns on d4 and c5 face each other, and either side may trade them. If Black captures on d4, White often ends up with an isolated pawn there, which gives active pieces but needs protection later. If White captures on c5, the queens may come off and the game becomes calmer. White has a small edge in development.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -47070,8 +47070,8 @@
         "Controlling the d5-square"
       ],
       "common_plans": [
-        "White: Prepare the e3-e4 pawn break, develop pieces to pressure the center (Qe2, Rd1), and utilize the open c-file.",
-        "Black: Challenge the center via ...cxd4, expand on the queenside with ...b5, and blockade/attack White's d-pawn if it becomes isolated."
+        "White: Develop with Nc3 and Qe2, put a rook on d1, and push e4 or d5 to open the centre while Black's king is still there.",
+        "Black: Gain space with ...b5 and ...Bb7, castle, and trade with ...cxd4 when White has to recapture with the e-pawn and is left with an isolated pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:44:14.808Z"
@@ -115156,7 +115156,7 @@
     "name": "Gruenfeld: 4.Bf4 Bg7 5.e3 c5 6.dxc5 Qa5 7.Rc1",
     "scid": "D82",
     "analysis_json": {
-      "description": "This line of the Gruenfeld Defense leads to a sharp, dynamic struggle where Black immediately challenges White's central ambitions. White's 7.Rc1 is a solid, prophylactic move aiming to consolidate and neutralize Black's pressure, but the resulting positions remain tense and complex, demanding precise calculation. This opening is perfect for tactical players who thrive on initiative and are comfortable navigating double-edged positions where piece activity often trumps static pawn structure.",
+      "description": "Black gives up the c-pawn for quick activity in this Grünfeld line, and the queen on a5 pins the knight on c3. White's rook move to c1 protects that knight in advance, because Black would like to add pressure with a knight on e4. The rook has left the a-pawn with only the c3-knight to guard it, though, so the pawn can fall if that knight is traded. Black usually wins the pawn on c5 back sooner or later. Both sides have active pieces, and White is only slightly better.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -115199,8 +115199,8 @@
         "Prophylaxis and consolidation"
       ],
       "common_plans": [
-        "White: Recapture on c5, complete development with Nf3 and Be2, challenge Black's active queen, and use the central space to build an attack.",
-        "Black: Maintain pressure on the c-file and White's center, often with ...Nc6 and ...Ne4, complete development, and use active pieces to create tactical threats and undermine White's structure."
+        "White: Trade with cxd5 or hold c5 for as long as possible, then develop with Nf3 and Bc4 and castle to end the pin.",
+        "Black: Take with ...dxc4 and castle, then win back the c5-pawn with the queen or a knight. The jump ...Ne4 adds pressure on the pinned c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:40:39.484Z"
@@ -122242,7 +122242,7 @@
     "name": "Gruenfeld: Classical Exchange, Main Line, 11.cxd4 Bg4 12.f3 Na5 13.Bd5",
     "scid": "D88",
     "analysis_json": {
-      "description": "This line of the Gruenfeld Exchange leads to exceptionally sharp and double-edged positions, representing a direct clash of strategic ideas. White aims to leverage a powerful pawn center for a space advantage and a kingside attack, while Black seeks to undermine this center with active piece play and queenside counter-pressure. This opening is perfect for highly prepared, tactical players who enjoy navigating concrete, complex variations where the initiative is paramount.",
+      "description": "White has a proud pawn centre in this main line of the Exchange Grünfeld, and Black's pieces take aim at it from a distance. White's pawn on f3 attacks the bishop on g4, while Black's knight has just hit the bishop on c4. Instead of retreating, White's bishop has stepped into the centre on d5, where it eyes the pawn on b7. Black has to move the attacked bishop, and usually leaves the b7-pawn to its fate or lines up to win it back. White is a little better.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -122283,10 +122283,10 @@
         "Piece Activity vs. Space"
       ],
       "common_plans": [
-        "White: Solidify the center, prepare a kingside attack with f4-f5, restrict Black's pieces, and use the bishop pair.",
-        "Black: Undermine the d4-pawn, create queenside counterplay with ...b5 and ...a5, consider an exchange sacrifice on c3 to destroy White's structure.",
-        "White: Maneuver the knight from e2 to d4 or f4 to support the center and attack.",
-        "Black: Use the g7-bishop to exert long-range pressure on White's center and queenside."
+        "White: Win the b7-pawn if Black leaves it, or use Rb1 to add pressure there. With the centre secure, f4 and f5 start a kingside attack.",
+        "Black: Move the bishop to d7, hold White's queenside pieces back with ...Rc8, and aim for the c4-square with the a5-knight.",
+        "White: Send the knight to f4 to support the d5-bishop and look at e6 and g6.",
+        "Black: Challenge the d5-bishop with ...e6, and use the open c-file. The g7-bishop keeps the d4-pawn under watch, so White can't push the other pawns freely."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:17:08.318Z"

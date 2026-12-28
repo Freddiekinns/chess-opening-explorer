@@ -43303,7 +43303,7 @@
     "name": "QGA: Bogoljubow, 7.a4 c6",
     "scid": "D24n",
     "analysis_json": {
-      "description": "This is a sharp, double-edged variation of the Queen's Gambit Accepted where both sides fight for the initiative from the very beginning. White's central space advantage with the e5 pawn is pitted against Black's expansive queenside, leading to a complex and tactical middlegame. This line is suited for dynamic players who are comfortable calculating sharp variations and navigating asymmetrical positions.",
+      "description": "Black has held on to the gambit pawn in this Queen's Gambit Accepted, and built a chain of pawns on the queenside to protect it. White has the centre instead, with a pawn on e5 that takes away Black's best squares, and now attacks the chain with a4. The move 7...c6 supports b5 but does nothing for Black's kingside, where the bishop and rook are still at home and the king has not castled. White has good chances of a quick attack there. Black is a pawn up, but White's play is the more dangerous.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -43345,8 +43345,8 @@
         "Exploiting Pawn Structure"
       ],
       "common_plans": [
-        "White: Exchange on d5 (axb5, Nxd5) to open lines and attack the center, use the space advantage to build an attack, and undermine Black's queenside with moves like b3.",
-        "Black: Solidify the d5-knight and the queenside pawn structure, complete development, and challenge White's center with moves like ...e6 followed by ...c5 to create counterplay."
+        "White: Trade on b5 to open the a-file, and after an exchange on c3 play Ng5 and Qf3 to attack f7 and the a8-rook at the same time.",
+        "Black: Trade with ...Nxc3 and recapture on b5 with the c-pawn. If White's knight goes to g5, defend with ...f6. If White is slower, develop with ...e6 and ...Bb7, and the extra queenside pawns become a strong asset."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:23:36.625Z"
@@ -79652,7 +79652,7 @@
       "icsbot": "Alatortsev System, Semi-Slav "
     },
     "analysis_json": {
-      "description": "The Alatortsev System is a ferociously sharp and complex sideline within the already tactical Botvinnik Variation. By challenging White's knight with 9...Nd5 instead of the main line recapture, Black steers the game into a chaotic, concrete battle where calculation and theoretical knowledge are paramount. This opening is tailor-made for fearless, aggressive players who thrive on tactical melees and are willing to walk a tightrope in pursuit of the initiative.",
+      "description": "The Alatortsev System is a wild sideline of an already wild opening. White has just taken a pawn on g5, and instead of capturing the knight straight away, Black moves the other knight to d5 and uncovers an attack from the queen. The bold reply is to take on f7 with the knight, which attacks both the queen and a rook. White wins material, and Black hopes to trap the knight that lands in the corner. Theory favours White, but the play is complicated enough to upset an unprepared opponent.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -79695,10 +79695,10 @@
         "Provocation"
       ],
       "common_plans": [
-        "White: Consolidate the center, complete development, and launch a decisive attack against Black's exposed kingside, often involving moves like f4 and Be2-f3.",
-        "Black: Create immediate counter-threats against White's center and king, untangle the queenside pieces, and prove that White's attacking setup is overextended.",
-        "White: Exploit Black's awkward piece coordination and compromised pawn structure to convert the space advantage into a tangible attack.",
-        "Black: Use the active knight on d5 and potential queenside pawn majority to generate counterplay, often targeting the c4 and e5 pawns."
+        "White: Take with Nxf7. If Black's queen takes the h4-bishop, grab the rook with Nxh8, then develop with Qd2 and castle queenside to get the king safe.",
+        "Black: After losing the rook, play ...Bb4 to pin the c3-knight and hit the centre with ...c5 while White's knight is stuck in the corner.",
+        "White: For a calmer game retreat with Nf3, keeping a strong centre with the e5-pawn while Black's kingside pawns are damaged.",
+        "Black: If White's knight drops back, play ...Qa5 and ...Bb4 to pile up on the c3-knight, and bring the b8-knight to d7 and b6 to guard the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:32:20.016Z"
@@ -88350,7 +88350,7 @@
     "name": "Semi-Slav: Meran, 8...a6 9.O-O c5 10.Qe2",
     "scid": "D48d",
     "analysis_json": {
-      "description": "This modern and highly respected line of the Meran Variation leads to a strategically rich and complex struggle. Black's setup with ...a6 and ...c5 directly challenges White's central control, aiming to create queenside counterplay and liberate the position. The game revolves around a dynamic tension between White's central space advantage and Black's queenside expansion, making it ideal for sophisticated players who enjoy deep strategic planning combined with concrete tactical calculation.",
+      "description": "The Meran is one of the richest lines of the Semi-Slav. Black gave up the centre for a moment, gained time by chasing White's bishop with the b-pawn, and has now hit back with ...c5. White's queen on e2 supports the thing White wants most, the push e4. Black's queenside pawns give space and a comfortable square on b7 for the bishop that is often a problem piece in this opening. The game is about level, and both sides have an active plan.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -88392,8 +88392,8 @@
         "Activating the Light-Squared Bishop"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to seize the center and open lines for an attack. Control the c-file and restrain Black's queenside activity.",
-        "Black: Complete development with ...Bb7 and ...Be7, then use the queenside pawn majority (with ...b4) to create pressure and weaknesses. Challenge White's center and fight for control of the c-file."
+        "White: Prepare e4 with Rd1 to open the centre while Black's king is still there, and use a4 to test the b5-pawn.",
+        "Black: Play ...Bb7 to make White's central push harder, put the queen on c7 and castle. Pushing ...c4 gains time on the d3-bishop and leads to a queenside pawn majority on the move."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:18:46.808Z"
@@ -130176,7 +130176,7 @@
     "name": "Gruenfeld: Russian, Smyslov, 8.Be2 Nc6",
     "scid": "D98c",
     "analysis_json": {
-      "description": "The Smyslov Variation of the Gruenfeld Russian is a sharp and theoretically rich line where Black immediately challenges White's broad pawn center. By developing the knight to c6, Black puts direct pressure on the d4-pawn, leading to a dynamic and complex struggle. This opening is perfect for ambitious players who thrive in tactical positions and enjoy fighting for the initiative by undermining the opponent's central control with active piece play.",
+      "description": "The Russian System gives White a broad centre, and Black's job is to prove that it can be attacked. Here the knight on c6 and the queen on d8 both attack the pawn on d4, and the bishop on g7 joins in once the knight on f6 steps away. The bishop on g4 is ready to remove the knight that defends it. White has to decide whether to hold the pawns in place or push one of them. White has slightly the better of it, though the centre needs constant care.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -130217,10 +130217,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Solidify the center with Be3 and O-O, use the space advantage to build an attack, and try to neutralize Black's active pieces.",
-        "Black: Increase pressure on d4 with moves like ...Nfd7, exchange the g4-bishop for the f3-knight to disrupt White's structure, and use the g7-bishop to control key diagonals.",
-        "White: Often plays d5 to break open the center, hoping to exploit Black's slightly exposed king position.",
-        "Black: Create queenside counterplay with ...a6 and ...b5 to distract White from their central and kingside ambitions."
+        "White: Support d4 with Be3 and castle. If Black takes on f3, recapture with the bishop and use the bishop pair behind the pawn centre.",
+        "Black: Remove a defender with ...Bxf3, then hit d4 with ...e5, or uncover the g7-bishop with ...Nfd7 to add to the pressure.",
+        "White: Push d5 to gain space and make the c6-knight move, then castle and put a rook on d1 behind the pawn.",
+        "Black: If White's d-pawn advances, reply ...Na5, attacking the queen on c4, and break up the centre with ...c6 to open the c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:58:10.714Z"

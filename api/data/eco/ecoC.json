@@ -28238,7 +28238,7 @@
     "name": "French: Winawer, Swiss, 6.b4 cxd4 7.Qg4",
     "scid": "C17o",
     "analysis_json": {
-      "description": "This is a fiercely sharp and aggressive gambit line in the French Winawer, where White sacrifices a pawn with 6.b4 to rip open the position. The follow-up 7.Qg4 immediately puts Black's kingside under immense pressure, forcing a critical decision and leading to wild, tactical complications. This opening is perfect for audacious, attacking players who enjoy seizing the initiative and are comfortable navigating double-edged positions where calculation is paramount.",
+      "description": "This is one of the sharpest lines of the Winawer French. White has thrown the b-pawn at Black's bishop, and Black has answered by taking on d4, which attacks the knight on c3. Instead of settling either matter, White swings the queen to g4 to hit the pawn on g7. Both sides have a piece under attack, and Black must choose between guarding the kingside and joining in the chaos. White usually comes out a little better, but it takes good calculation to prove it.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -28282,8 +28282,8 @@
         "Central Counterplay"
       ],
       "common_plans": [
-        "White: Continue the kingside assault, often involving Qxg7 and Qxh7, while using the queenside space advantage to cramp Black. The main goal is to maintain the initiative, even at the cost of more material, to checkmate the exposed Black king.",
-        "Black: Survive the initial onslaught by carefully defending the kingside (often with ...Kf8). Use the extra pawn and central pawn mass to generate counterplay against d4 and White's weakened queenside. Develop pieces rapidly to challenge White's attackers and stabilize the position."
+        "White: If Black ignores the threat, take the bishop on a5 and then the pawns on g7 and h7. The passed h-pawn and the dark squares are lasting trumps.",
+        "Black: Play ...Ne7 and let the kingside pawns go. Taking on c3 and developing with ...Nbc6 and ...Qc7 gives active play against e5. The safer choice is ...Kf8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:23:42.241Z"
@@ -120171,7 +120171,7 @@
     "name": "Spanish: Exchange, Gligoric, 8.Nb3 Queenswap, 9...Bg4",
     "scid": "C69m",
     "analysis_json": {
-      "description": "This variation of the Ruy Lopez Exchange leads to an immediate queen trade, ushering in a complex, strategic endgame right from the opening. White aims to leverage a superior pawn structure and control of the d-file, while Black relies on the long-term potential of the bishop pair. The game is a technical and patient struggle, ideal for players who excel at understanding subtle positional nuances and long-term planning rather than immediate tactical skirmishes.",
+      "description": "The queens are already off, and this Exchange Ruy Lopez has turned into an endgame before most pieces have moved. White has given up a bishop for a knight to double Black's c-pawns, so White effectively has an extra pawn on the kingside. Black has two bishops and an open board for them. Black's last move attacks the rook on d1, and White normally blocks with f3. It's a slow, technical game with chances for both sides.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -120212,8 +120212,8 @@
         "Restricting enemy pieces"
       ],
       "common_plans": [
-        "White: Control the d-file with the rook, restrict Black's bishops (often with f3), and methodically target the weak c-pawns to create a long-term advantage.",
-        "Black: Utilize the bishop pair to create threats and control key squares, challenge White's central space, and seek counterplay, often by preparing a kingside pawn advance."
+        "White: Hit the bishop with f3, develop with Bf4 and Nc3, and aim to advance the kingside pawns, where White has four against three.",
+        "Black: Retreat with ...Bd7, which blocks the d-file so that Black can castle queenside, then push ...c4 to chase the b3-knight and give the bishops more room."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:26:07.677Z"
@@ -156448,7 +156448,7 @@
     "eco": "C59",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Steinitz Variation is a quieter, more strategic approach to the Two Knights Defence compared to the chaotic main lines. Black sacrifices a pawn for a strong center and rapid development, while White aims to consolidate, untangle the slightly awkward knight on h3, and prove the extra pawn's worth. This opening leads to a complex, maneuvering game where understanding long-term compensation is more important than immediate tactical threats, making it ideal for patient, strategic players.",
+      "description": "In the Two Knights Defence Black often gives up a pawn for quick development, and this is one of those cases. White's knight has been chased to h3, an odd-looking square that the first world champion, Wilhelm Steinitz, was happy to use. Black has castled and has a fine centre. White has an extra pawn and no weaknesses, but needs a few moves to get organised. The two sides' chances are roughly balanced, and White has to be patient.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -156488,8 +156488,8 @@
         "Exploiting Piece Activity"
       ],
       "common_plans": [
-        "Black's Plan: Use the central pawns to restrict White, build a kingside attack often starting with ...g5, and bring the Na5 back into the game via c6.",
-        "White's Plan: Consolidate the position, reroute the knight from h3 to the more active f2 square, challenge Black's center with moves like c3, and aim to realize the extra pawn's advantage in the endgame."
+        "Black: Play ...Rb8 and ...c5, then bring the a5-knight back by ...Nc6 and on to d4. Trading with ...Bxh3 breaks up White's kingside pawns.",
+        "White: Castle, bring out the queenside with Nd2, and use Bf3 to press on the long diagonal. Keep c3 in reserve to stop a knight settling on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:17:34.061Z"
@@ -167785,7 +167785,7 @@
     "eco": "C63",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Schliemann Defense, Classical Variation, unleashes a tactical firestorm on the board. Black aggressively challenges the center with an early ...f5, sacrificing pawn structure and king safety for rapid development and fierce counter-attacking chances. This opening is for daring players who revel in sharp, double-edged positions and are comfortable navigating immense tactical complexity from the very first moves.",
+      "description": "This is the main battleground of the Schliemann, and it's as wild as it looks. Both sides have been taking pieces in the centre, and Black's queen has just grabbed a pawn on f4. White's knight on c6 can move away with a check from the bishop behind it, which is the key to the position. White gets the better pawns and a strong centre. Black gets open lines and an advanced pawn on e4 that makes White's king uncomfortable. White stands slightly better, but both kings are in danger.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -167828,10 +167828,10 @@
         "Exploiting Open Lines"
       ],
       "common_plans": [
-        "White: Attempt to consolidate, neutralize Black's initiative, and exploit Black's structural weaknesses and exposed king in the long run. Key is to complete development and secure the king.",
-        "Black: Maintain the initiative at all costs, using the active queen and open files to create immediate threats. Prevent White from castling and coordinating pieces, often through further sacrifices.",
-        "White: Target the weak e4-pawn and use the f-file for an attack after castling.",
-        "Black: Develop the kingside knight and rook to add fuel to the attack, often leaving the king in the center as a fighting piece."
+        "White: Move the knight with a discovered check, Ne5+, then play d4 to attack the queen and support the knight.",
+        "Black: Block the check with the c-pawn, then use ...Qh4+ to draw White's g-pawn forward before settling the queen on h3, where it makes castling kingside difficult.",
+        "White: Put the bishop on c4 to control the f7-square, bring out the c1-bishop and castle queenside.",
+        "Black: Develop with ...Be6 and ...Bd6 to challenge the pieces on c4 and e5, then castle to bring a rook to the f-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:18:10.840Z"
@@ -174489,7 +174489,7 @@
       "icsbot": "Metger Unpin Variation, 4 Knights "
     },
     "analysis_json": {
-      "description": "The Metger Unpin is a profound and strategic variation of the Four Knights Spanish. Black opts for a patient, maneuvering game, temporarily retreating the knight from c6 to d8 with the goal of repositioning it to e6 to break the pin on the f6-knight. This opening leads to a complex, closed struggle where long-term strategic understanding, particularly concerning pawn structure and piece placement, is paramount, making it ideal for patient, positional players who excel at prophylaxis and subtle planning.",
+      "description": "The Metger Unpin is an old and sensible answer to an annoying pin. White's bishop on g5 ties the knight on f6 to Black's queen, so Black takes the other knight back to d8 and heads for e6, where it will ask the bishop to leave. It looks slow, but the centre is closed enough to allow it. White has two bishops and slightly damaged queenside pawns, and would like to open the game with d4. The position is close to level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -174530,10 +174530,10 @@
         "Maneuvering Warfare"
       ],
       "common_plans": [
-        "White: Prepare and execute the d3-d4 pawn break to open the center for the bishop pair.",
-        "Black: Complete the unpinning maneuver with ...Nd8-e6 to challenge the center and solidify the position.",
-        "White: Utilize the g5-bishop to create kingside pressure, often in conjunction with the rook on e1.",
-        "Black: Challenge White's central pawn on e4, often preparing a ...d6-d5 pawn break."
+        "White: Push d4 to open the centre for the two bishops before Black has finished regrouping, using the c3-pawn as support.",
+        "Black: Complete the unpinning manoeuvre with ...Nd8-e6 to challenge the centre and solidify the position.",
+        "White: When Black's knight attacks the g5-bishop, choose between Bc1, keeping both bishops, and Bh4, keeping the pin a little longer.",
+        "Black: Keep the centre closed, chase the b5-bishop with ...c6 or ...a6, and prepare ...d5 once the knight on e6 has broken the pin."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:55:04.509Z"

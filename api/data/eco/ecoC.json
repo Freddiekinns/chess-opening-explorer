@@ -38745,7 +38745,7 @@
       "icsbot": "Hamppe-Allgaier-Thorold Gambit "
     },
     "analysis_json": {
-      "description": "The Hamppe-Allgaier Gambit is a ferociously sharp and tactical line where White sacrifices a knight to rip open the Black king's position. This opening leads to a wild, unbalanced game where White's development lead and attacking chances are pitted against Black's extra piece. It is perfectly suited for aggressive, tactical players who revel in high-stakes attacks and are comfortable navigating chaotic, double-edged positions.",
+      "description": "White has thrown a knight at the pawn on f7 to drag Black's king into the open, and now follows up with d4 instead of an immediate check. The idea is to take the pawn on f4 with the bishop, bring the other bishop to c4 and attack before Black can untangle. It makes for a wild game and is great fun to play. Black has a whole extra piece, though, and should come out on top with careful defence. In practice one slip by either side usually decides it.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -38788,10 +38788,10 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White aims for rapid development with moves like Bc4 and O-O, using the open d-file and f-file to launch a direct assault on the exposed Black king, often involving a queen lift (e.g., Qe1-h4).",
-        "Black's primary goal is to survive the initial onslaught by consolidating the king's position (e.g., ...Kg7), developing pieces to defend, and challenging White's center with a timely ...d5.",
-        "White seeks to maintain the initiative at all costs, preventing Black from untangling and coordinating their pieces.",
-        "Black tries to trade pieces to simplify the position, blunt White's attack, and steer the game towards an endgame where the extra piece will be decisive."
+        "White: Take on f4 with the c1-bishop and bring the other bishop to c4, then castle on either side so that a rook joins the attack down the f-file or in the centre.",
+        "Black: Start with ...d6, so that the c8-bishop protects the g4-pawn, then tuck the king in with ...Kg7 and develop with ...Nf6. A rook on h7 helps to cover the king.",
+        "White: Keep queens on and use Qd2 to build up against h6 and the dark squares around Black's king.",
+        "Black: Return some of the material if it helps. Pushing ...f3 keeps the f-file from opening cleanly, and ...d5 blocks the c4-bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:11:55.890Z"
@@ -110868,7 +110868,7 @@
       "icsbot": "Moehring Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Möhring Variation is a razor-sharp and highly tactical line within the already aggressive Schliemann Defense. Black immediately challenges White's central control, sacrificing material to create a chaotic, unbalanced position where piece activity and initiative are paramount. This opening is perfect for audacious, calculating players who thrive on complications and are willing to embrace high-risk, high-reward scenarios from the very first moves.",
+      "description": "The Möhring Variation is one of the wildest corners of the Schliemann. The players have traded blows in the centre, and Black's queen has landed on d5, where it attacks the bishop on b5 and the knight on c6 at the same time. White has the move and a strong resource: when the knight leaves c6, the bishop behind it gives check. White comes out ahead with accurate play, but anyone who hasn't seen the line before can easily go wrong.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -110912,8 +110912,8 @@
         "Exploiting Exposed King"
       ],
       "common_plans": [
-        "White: Consolidate the material advantage, neutralize Black's threats (often with c4), exchange pieces to quell the attack, and exploit Black's exposed king.",
-        "Black: Maintain the initiative at all costs, use the active queen to create threats against the White king and pieces, prevent White from consolidating, and develop rapidly to support the attack."
+        "White: Play 8.c4, which protects the b5-bishop and attacks the queen, then use the discovered check with Nxa7+ to win a pawn. After ...Bd7, trade bishops and check with Qh5+ to keep the king in the centre.",
+        "Black: Answer 8.c4 with ...Qd6, keeping an eye on the c6-knight, and block the discovered check with ...Bd7. Then develop fast with ...Nf6 and use the e4-pawn, which cramps White's position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:40:38.914Z"
@@ -145178,7 +145178,7 @@
     "name": "Spanish: Closed, Breyer, 10.d3 Nbd7",
     "scid": "C94d",
     "analysis_json": {
-      "description": "The Breyer Defense is a subtle and profound system within the Closed Ruy Lopez, characterized by the deep regrouping maneuver ...Nb8-d7. Black aims to create a flexible and resilient pawn structure, preparing to challenge White's center with ...c5 while keeping pieces ready for various plans. This opening leads to a complex, strategic battle of maneuver, ideal for patient players who excel at long-term planning and understanding nuanced positional concepts.",
+      "description": "The Breyer is a patient answer to the Ruy Lopez. Black has taken the knight all the way back from c6 to b8 and out again to d7, which costs time but gives the knight a better post. The c-pawn can now move and the long diagonal is clear for a bishop on b7. White has chosen the modest d3 here instead of d4, keeping the pawn on e4 firmly protected and the centre closed. Expect a slow game in which both sides regroup before anything happens.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -145218,10 +145218,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Execute the classic maneuver Nbd2-f1-g3 to bolster the center and prepare kingside pressure, often followed by playing a4 to challenge Black's queenside.",
-        "Black: Complete the knight maneuver with ...Nf8 to defend the king, and prepare the central break ...c5 to challenge White's d4 pawn.",
-        "Black: Develop the light-squared bishop, often to b7, and create counterplay on the queenside using the advanced b-pawn.",
-        "White: Methodically improve piece placement, control key squares, and decide on the optimal moment to push d4, opening the position on favorable terms."
+        "White: Execute the classic manoeuvre Nbd2-f1-g3 to bolster the centre and prepare kingside pressure, often followed by playing a4 to challenge Black's queenside.",
+        "Black: Use the regrouped knight with ...Nc5, hitting the b3-bishop, and then ...Ne6, or play ...c5 to gain space on the queenside.",
+        "Black: Put the bishop on b7 to aim at e4, tidy up with ...Re8 and ...Bf8, and prepare a ...d5 break.",
+        "White: Keep the bishop with Bc2 and choose the moment for d4. Having waited a move, White can push it once Nbd2 and Nf1 are in and the e4-pawn is well covered."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:13:26.656Z"
@@ -148740,7 +148740,7 @@
     "name": "Spanish: Closed, Chigorin, 12...Nc6 13.d5 Nd8",
     "scid": "C98g",
     "analysis_json": {
-      "description": "The Chigorin Variation with 13...Nd8 is a cornerstone of classical chess theory, leading to a profound strategic battle. By closing the center with d5, White seeks a space advantage and a kingside attack, while Black prepares to redeploy the d8-knight and launch counterplay on the queenside. This opening is perfect for patient, strategic players who enjoy long-term maneuvering, understanding pawn structures, and executing deep plans.",
+      "description": "This is one of the classic closed positions of the Ruy Lopez. White has locked the centre with d5, so play moves to the wings, and there is plenty of time to rearrange pieces. White has more space and can play on either side of the board. Black's knight has just gone to d8, which looks passive, but it can come out again through b7 or f7. The position is solid for Black, though a bit cramped, and White's edge is a lasting one.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -148782,10 +148782,10 @@
         "Pawn Breaks (...f5, c4)"
       ],
       "common_plans": [
-        "White: Execute a kingside attack via the Nf1-g3-f5 maneuver, often supported by the queen and rooks.",
-        "Black: Launch a queenside expansion with ...b4 and ...a5-a4 to create weaknesses and open files.",
-        "White: Maintain central control and restrict Black's pieces, sometimes preparing the c4 pawn break.",
-        "Black: Prepare the ...f5 pawn break to challenge White's center and open lines for the pieces."
+        "White: Regroup with Nf1 and Ng3, aiming the knight at f5, and support a kingside attack with g4 and Kh2.",
+        "Black: Reroute the knight with ...Nb7, back up the queenside pawns with ...Bd7 and gain space with ...c4, which gives the knight the c5-square.",
+        "White: Play a4 to attack the b5-pawn and open the a-file for the rook, tying Black's pieces to the queenside before turning to the kingside.",
+        "Black: Build a wall with ...Ne8, ...g6 and ...f6, then use ...Nf7 and ...Ng7 to cover f5 and wait for a chance to play ...f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:33:31.466Z"

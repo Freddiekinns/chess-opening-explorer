@@ -31822,7 +31822,7 @@
     "name": "Pirc: Classical, 5.Be2 a6 6.a4",
     "scid": "B08j",
     "analysis_json": {
-      "description": "This variation of the Classical Pirc is a highly strategic and nuanced battle. White's 6.a4 is a key prophylactic move, aiming to restrict Black's queenside expansion and the typical ...b5 pawn break. The resulting game is often a slow, maneuvering struggle where understanding pawn structures and long-term plans is paramount, making it ideal for patient, strategic players who enjoy accumulating small advantages.",
+      "description": "This is a slow line of the Classical Pirc, in which Black lets White build a centre and plans to attack it later. Black's ...a6 hinted at pushing the b-pawn, and White has answered with a4 to stop it. The two moves cost each side a little time, and White gains more from the trade. White has the pawns on d4 and e4 and easy development, while Black must find the right way to hit the centre. The g7-bishop is the piece Black hopes to bring to life.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -31864,10 +31864,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Control the center, prevent Black's ...b5 break, and slowly build pressure on the queenside or prepare a central d5 push.",
-        "Black: Challenge White's center with a timely ...e5 or ...c5 pawn break, develop pieces harmoniously, and use the g7-bishop to create counterplay.",
-        "White: Maneuver pieces to optimal squares, often rerouting the c3-knight, and exploit any weaknesses created by Black's pawn breaks.",
-        "Black: Complete development with ...O-O and ...Nbd7, and seek to neutralize White's space advantage through piece exchanges or creating a blockade."
+        "White: Castle, play Be3 and h3 to take g4 away from Black's pieces, and meet ...Nc6 with d5 to gain more space.",
+        "Black: Castle, then strike with ...e5. If White closes the centre with d5, answer with ...a5 and a knight on c5, or prepare ...f5.",
+        "White: Push a5 to fix the a6- and b7-pawns, so that a later ...b5 can be captured in passing, leaving Black a weak a-pawn.",
+        "Black: Play ...b6 and ...Bb7 to put pressure on the e4-pawn, then look for ...c5 or ...e6 instead of the ...b5 push White has stopped."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:25:32.669Z"
@@ -120758,7 +120758,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...a6, 9.f4 b5 10.Bxf6 gxf6",
     "scid": "B67m",
     "analysis_json": {
-      "description": "This variation of the Richter-Rauzer leads to one of the sharpest and most complex battles in the Sicilian Defense. By accepting doubled f-pawns, Black embraces a structurally compromised position in exchange for immense dynamic potential, including the bishop pair and an open g-file for counterattack. The resulting game is a thrilling, double-edged affair with opposite-side castling, where both players race to attack the enemy king. This opening is perfect for aggressive, tactical players who are comfortable navigating chaotic positions and calculating precisely under pressure.",
+      "description": "This is a tense line of the Richter-Rauzer Sicilian. White has given up a bishop to damage Black's pawns, and Black has recaptured with the g-pawn, accepting doubled f-pawns. In return Black has two bishops, a solid cluster of pawns in the centre and an open g-file for a rook. Black's king has no safe home on the kingside, so it usually goes to the queenside, the same wing as White's. White presses against the pawns and Black waits for the bishops to count.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -120801,10 +120801,10 @@
         "Dynamic Compensation"
       ],
       "common_plans": [
-        "For White: Execute a kingside attack, often initiated by f4-f5, to exploit Black's exposed king and pawn weaknesses.",
-        "For White: Control the center and restrain Black's queenside pawn storm, aiming to neutralize counterplay before launching a decisive attack.",
-        "For Black: Launch a queenside pawn storm with ...b4 to undermine White's king position and create direct threats.",
-        "For Black: Utilize the open g-file with the rook and the bishop pair to generate a powerful counterattack against the white king."
+        "White: Trade on c6 and push f5 to attack the e6-pawn, the key to Black's pawn chain.",
+        "White: Tuck the king away with Kb1 and develop with g3 and Bh3, adding another attacker against e6.",
+        "Black: Play ...b4 to drive the knight from c3, or ...Qb6 to challenge the d4-knight, before White gets settled.",
+        "Black: Castle queenside, put a rook on g8 on the open file and keep both bishops, playing ...h5 to gain ground on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:23:35.769Z"

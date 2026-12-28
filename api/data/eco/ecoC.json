@@ -60438,7 +60438,7 @@
       "icsbot": "Thorold Attack, KGA "
     },
     "analysis_json": {
-      "description": "The Allgaier Gambit is one of the sharpest and most aggressive lines in chess, where White sacrifices a knight on f7 to permanently expose the Black king. This opening leads to a wild, tactical melee where White leverages a massive lead in development and central control to launch a decisive attack. It is designed for fearless, attacking players who are comfortable with material deficits and thrive on calculating complex, high-stakes variations.",
+      "description": "The Allgaier Gambit is one of the wildest lines of the King's Gambit. White has given up a knight for a pawn to drag Black's king out to f7. With the Thorold move, 7.d4, White uncovers the bishop on c1, which attacks the pawn on f4 and gets ready to join the attack. White has open lines and quick development, but a whole piece is a lot to pay, and Black should come out ahead with careful defence. Over the board, though, finding those moves with an exposed king is not easy.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -60481,10 +60481,10 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White aims for rapid development with moves like Bc4, Nc3, and O-O to fuel the attack against the exposed Black king, using the open f-file and central pawns.",
-        "White seeks to prevent Black from consolidating, trading pieces, or finding a safe square for the king.",
-        "Black's primary goal is to survive the initial onslaught, often by giving back material with ...d5 to open lines and develop pieces.",
-        "Black tries to trade pieces to simplify the position, neutralize White's initiative, and reach an endgame where the extra piece will be decisive."
+        "White: Bring pieces out quickly with Bxf4, Nc3 and Bc4+, then castle kingside so that the rook supports the attack down the f-file.",
+        "White: Keep the queens on and keep making threats, so that Black's king never gets time to find a safe square.",
+        "Black: Hit back with ...d5 to block the c4-bishop's diagonal and free the c8-bishop, even if it costs a pawn.",
+        "Black: Consider ...f3 to keep the f-file closed, then develop with ...Nf6 and trade pieces, since the extra knight will tell in an endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:24:30.734Z"
@@ -83639,7 +83639,7 @@
     "name": "Scotch: Steinitz, 5.Nb5 Bc5",
     "scid": "C45g",
     "analysis_json": {
-      "description": "This is a highly tactical and sharp line where Black's early queen sortie immediately challenges White's central control. The resulting positions are often wild and unbalanced, demanding precise calculation from both sides to navigate threats against the f2 and c7 pawns. This opening is perfect for audacious, tactical players who thrive in chaotic positions and are not afraid of early complications.",
+      "description": "Black's early queen move to h4 is a bold attempt to win the pawn on e4. White has answered by sending the knight to b5, where it threatens to take on c7 with check, and Black has replied with a threat of checkmate on f2. White can deal with that easily enough, and Black often has to move the king to d8 to guard c7. That leaves a clear trade-off: Black is active and has targets to hit, while White has the safer king and good long-term chances.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -83680,10 +83680,10 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "White: Defend the f2-pawn (usually with 6.Qe2), threaten the c7-pawn to force concessions, and aim for rapid queenside castling to launch a kingside attack.",
-        "Black: Maintain pressure on f2 and e4, create counter-threats against the white king, and try to consolidate the position after grabbing material or forcing weaknesses.",
-        "White: Exploit Black's exposed queen and slightly delayed development to seize a lasting initiative.",
-        "Black: Use the active queen to disrupt White's coordination and transition into a favorable middlegame, even if it means accepting a slightly compromised pawn structure."
+        "White: Defend f2 and e4 together with 6.Qe2, then challenge the c5-bishop with Be3 and prepare to castle queenside.",
+        "Black: Guard c7 with ...Kd8 and keep the queen active, then drive the b5-knight away with ...a6.",
+        "White: Develop with N1c3 or Nd2 and castle queenside, so that the rook on d1 faces Black's king if it has gone to d8.",
+        "Black: Trade bishops on e3 when White offers, then develop with ...Nf6 and ...Re8 to put pressure on the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:33:38.716Z"
@@ -143789,7 +143789,7 @@
     "name": "Spanish: Closed, Zaitsev, 12.a4",
     "scid": "C92q",
     "analysis_json": {
-      "description": "The Zaitsev Variation with 12.a4 is a modern and highly theoretical battleground in the Closed Ruy Lopez. White's key move, 12.a4, immediately challenges Black's queenside pawn structure, aiming to create weaknesses or open the a-file. This line leads to a tense, strategic struggle where long-term planning, pawn structure nuances, and subtle piece maneuvering take precedence over immediate tactical clashes, making it ideal for patient, strategic players.",
+      "description": "The Zaitsev Variation is a dynamic way to play the Closed Ruy Lopez. Black's rook and the bishop on b7 both point at White's pawn on e4, so White has to look after it while building up in the centre. The move 12.a4 opens a second front. It attacks the pawn on b5 and gives the rook on a1 a role without having to move. Black must decide whether to hold the queenside or give up the centre and use the b4-square for the knight. The lines run deep and both sides need to be well prepared.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -143830,8 +143830,8 @@
         "Piece Maneuvering"
       ],
       "common_plans": [
-        "White: Exchange on b5 (axb5) to open the a-file for the rook, followed by pressure with Ra1-a3-b3. Maneuver the knight via Nbd2-f1-g3 to support the center and kingside.",
-        "Black: Maintain the queenside tension with ...h6. Prepare the central counter-break with ...d5 at an opportune moment. Reroute pieces to bolster the defense and prepare counterplay (e.g., Nc6-a7-c8)."
+        "White: Keep the a-file tension until an exchange on b5 helps, move the bishop back to c2, and swing the a1-rook along the third rank with Ra3 for a kingside attack.",
+        "Black: Keep White's knight out of the g5-square with ...h6, then play ...exd4 and ...Nb4, followed by ...c5 or ...d5 to break up White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T15:33:12.058Z"

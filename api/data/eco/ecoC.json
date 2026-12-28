@@ -17900,7 +17900,7 @@
       "chronos": "French: Steinitz variation"
     },
     "analysis_json": {
-      "description": "The Steinitz Variation is a classical and strategically dense response to the French Defense, creating a semi-closed position with a locked central pawn chain. White aims to use their space advantage to launch a kingside attack, while Black focuses on undermining White's center, particularly the d4 pawn, and generating queenside counterplay. This opening is perfect for strategic players who enjoy maneuvering, long-term planning, and exploiting structural weaknesses.",
+      "description": "White has a strong pawn wedge on e5 and f4 in this classical French, and has just used the d-pawn to take on c5. It gives up the pawn on d4 that Black normally attacks, and it leaves the d4-square free for a white piece. In return, Black gets a good bishop on c5 without any effort. White hopes to attack on the kingside, where the pawn on e5 keeps defenders away. Black castles, or waits, and tries to break the wedge down with ...f6.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -17941,8 +17941,8 @@
         "Fight for the d4-square"
       ],
       "common_plans": [
-        "White: Bolster the central d4-pawn, use the space advantage to launch a kingside attack (often with g4), and restrict Black's cramped pieces.",
-        "Black: Systematically attack White's central pawn chain, focusing on the d4-pawn with pieces (...Qb6) and preparing the ...f6 pawn break, while seeking counterplay on the queenside."
+        "White: Play Qg4 to attack g7 when the f8-bishop moves, or develop with Nf3 and Bd3 to aim at Black's kingside.",
+        "Black: Recapture with ...Bxc5, castle, and break with ...f6 to remove the e5-pawn and free the pieces."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:08:46.126Z"
@@ -44184,7 +44184,7 @@
       "icsbot": "Bronstein Gambit, Vienna "
     },
     "analysis_json": {
-      "description": "The Bronstein Gambit is a sharp and aggressive line within the Vienna Game where White sacrifices a pawn for rapid development and a fierce kingside attack. By ignoring Black's capture on e4, White aims to seize a powerful initiative, utilizing the open f-file and active pieces to create immediate threats. This opening is ideal for daring, tactical players who thrive in complex, double-edged positions and enjoy playing for a direct assault on the enemy king.",
+      "description": "White has let Black take the e-pawn and simply carried on developing. The idea is an old one: a pawn for quick development and a king that may get caught in the middle. White is ready to castle, and the pawn on f4 can take on e5 to open the f-file for the rook. The bishop on c4 already points at f7. Black isn't in danger yet, but the knight on e4 is attacked and has to decide where to go. If Black gets castled as well, White has to prove there's enough for the pawn.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -44229,8 +44229,8 @@
         "Exploiting the Open f-file"
       ],
       "common_plans": [
-        "White aims to castle quickly, use the open f-file for the rook, and launch a direct attack against the f7-square and the black king, often sacrificing more material to fuel the assault.",
-        "Black seeks to consolidate the extra pawn, neutralize White's initiative through careful defense and piece trades, and launch a counterattack in the center, typically involving the ...d5 pawn break."
+        "White: Castle quickly, and if Black trades knights on c3, recapture with the d-pawn to open lines for the queen and c1-bishop.",
+        "Black: Play ...Nd6 to save the knight and hit the c4-bishop, or trade with ...Nxc3 and then play ...Be7 and ...O-O to get the king safe."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:38:57.024Z"
@@ -58401,7 +58401,7 @@
       "icsbot": "From Defense, KGA "
     },
     "analysis_json": {
-      "description": "The Muzio Gambit is one of the most aggressive and romantic lines in chess, where White sacrifices a full knight for a blistering attack along the f-file. From's Defense (6...Qe7) is a pragmatic and resilient response, aiming to shore up the kingside, challenge White's central control, and force a queen trade to defuse the attack. This opening leads to a razor-sharp, tactical battle where White must make their initiative count, while Black defends tenaciously and hopes to convert their material advantage.",
+      "description": "In the Muzio, White gives up a whole knight to get the queen and rook working together on the f-file before Black has developed anything. From's defence puts the queen on e7, where it helps guard f7 and hopes to offer a trade of queens. The drawback is that it blocks the bishop on f8 and stands on a square that a white knight on d5 can attack. In a practical game White has great attacking chances. With a cool head, though, Black has an extra piece and should be able to hold on.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -58445,10 +58445,10 @@
         "Consolidation"
       ],
       "common_plans": [
-        "White: Pile up pressure on the f-file with Rooks, use d4 to open the center, and seek decisive sacrifices on f7.",
-        "White: Develop the queenside knight to c3 to support the attack and control d5.",
-        "Black: Challenge the center with ...d5, develop pieces to defend the king (e.g., ...Nf6), and aim to trade queens.",
-        "Black: Survive the initial onslaught and consolidate the material advantage, often by returning some material to stabilize the position."
+        "White: Take back on f4 with Qxf4 so that the queen and the rook on f1 both press on f7, and open the centre with d4.",
+        "White: Play d4 first, which stops ...Qc5+, then bring a knight to c3 and on to d5, where it attacks the queen on e7 and the pawn on c7.",
+        "Black: Look for ...Qc5+, which checks the king and attacks the bishop on c4 at the same time, but be careful once White's queen has taken on f4, because a check from e5 can then hit the king and the rook on h8.",
+        "Black: Develop with ...Nc6 and ...d6, and be ready to give back the extra piece if it ends the attack or trades queens."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:15:44.185Z"
@@ -123829,7 +123829,7 @@
       "icsbot": "Duras Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Duras Variation is a rare and highly positional system against the Morphy Defense, characterized by White's 6. c4. This move aims to create a central bind, restricting Black's typical ...d5 pawn break and steering the game into a slow, strategic battle. It's an ideal choice for players who enjoy maneuvering, controlling key squares, and patiently building up an advantage in a closed position.",
+      "description": "The Duras Variation is a slower way to play the Ruy Lopez. White supports e4 with the d-pawn and then plays c4, which makes it hard for Black to push either ...b5 or ...d5. The centre becomes firm and the game unhurried. Every pawn move leaves something behind, though, and here it's the d4-square, which White's pawns can no longer protect. Black will look for a chance to put a knight there. The line suits players who would rather outplay an opponent slowly than learn long variations.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -123869,8 +123869,8 @@
         "Maneuvering in a Closed Center"
       ],
       "common_plans": [
-        "White: Solidify the center with Nc3, Be3, and Qe2, then prepare a slow kingside expansion, often involving f2-f4. The main goal is to restrict Black's pieces and slowly improve the position.",
-        "Black: Develop pieces with ...Be7 and ...O-O, then seek queenside counterplay with ...b5. Another key plan is to challenge White's central control by rerouting the c6-knight to prepare an eventual ...c5 pawn break."
+        "White: Develop with Nc3, h3 and O-O, then break with d4 once Be3 has added support for that square.",
+        "Black: Play ...g6, ...Bg7 and ...O-O to strengthen the hold on d4, then break with ...f5 after moving the f6-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:43:42.402Z"

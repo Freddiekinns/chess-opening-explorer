@@ -18601,7 +18601,7 @@
       "ct": "Modern Defense, Improved Maroczy"
     },
     "analysis_json": {
-      "description": "The Polish Variation is a sharp and provocative line within the Modern Defense, where Black immediately challenges White's ambitious central pawn structure. By placing the queen on b6, Black aims to undermine the d4-pawn and create immediate dynamic tension, steering the game away from quiet, positional channels. This opening is ideal for creative and aggressive players who enjoy hypermodern concepts and are comfortable navigating complex, imbalanced positions where initiative is paramount.",
+      "description": "This Modern starts like a quiet flank opening and then turns into a direct attack on the pawn on d4. Black's queen, bishop and c-pawn all aim at it, so White can't just carry on building. Pushing past with d5 gains space but leaves the pawn on b2 to be taken. The better answer is to bring out the queen's knight and let Black capture on d4, because the knight can then jump to d5 and chase the queen. Black gets lively piece play and an unusual position, but a queen on b6 this early can easily become a target.",
       "style_tags": [
         "Hypermodern",
         "Sharp",
@@ -18643,10 +18643,10 @@
         "Fighting for the initiative"
       ],
       "common_plans": [
-        "Black: Increase pressure on d4 with ...Nc6, prepare the ...d6 pawn break to challenge e4, and use the g7-bishop to create threats on the long diagonal.",
-        "White: Solidify the center with Nc3 and Be3, use the space advantage to restrict Black's pieces, and potentially exploit the early queen development with tempo-gaining moves.",
-        "Black: Seek counterplay on the queenside, often targeting the b2 pawn and using the queen to create tactical problems for White.",
-        "White: Complete development, secure the king, and launch a kingside attack, leveraging the central space to support the advance."
+        "Black: Trade with ...cxd4 and add ...Nc6 to pile up on the d4-square with the queen and the g7-bishop.",
+        "White: Push d5 for space only if you are happy to give up the b2-pawn to Black's bishop and queen, using the time they take to develop with Nbd2, Be2 and O-O.",
+        "Black: If White develops the queen's knight and then closes the centre, play ...d6, ...Nf6 and ...O-O, then challenge the d5-pawn with ...e6.",
+        "White: Develop with Nc3, planning to answer a capture on d4 with Nd5, which hits the queen on b6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:00:57.353Z"
@@ -121473,7 +121473,7 @@
     "name": "Benoni: Nimzowitsch, 7...Nbd7",
     "scid": "A61",
     "analysis_json": {
-      "description": "The Nimzowitsch Variation is a sophisticated and strategic approach to the Benoni Defense. White's key move, 7.Nd2, prepares to support the central e2-e4 push without allowing the typical ...Ng4 harassment, aiming for a solid space advantage. This line leads to a complex, maneuvering game where Black seeks queenside counterplay with ...a6 and ...b5, creating a rich strategic battle. It is ideal for patient, strategic players who appreciate the subtle nuances of pawn structures and long-term planning over immediate tactical clashes.",
+      "description": "White moves the same knight twice in the opening here, and for a good reason. From d2 it goes to c4, where it attacks the pawn on d6, the soft spot in every Benoni. The e-pawn can wait. Black's knight on d7 is ready to come to b6 and challenge that knight as soon as it arrives. Apart from that, it's a normal Benoni: White has a pawn on d5 and more space, and Black has a queenside pawn majority and a bishop coming to g7.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -121514,8 +121514,8 @@
         "The long-term weakness of the d6 pawn"
       ],
       "common_plans": [
-        "White: Complete development, execute the e2-e4 pawn push to seize central space, and use the d5 pawn to cramp Black's position. The knight from d2 often moves to c4 or e4 to pressure Black's setup.",
-        "Black: Prepare and execute the ...b7-b5 pawn break to create a queenside pawn majority and active counterplay. The fianchettoed bishop on g7 becomes a key piece, and the knight on d7 often moves to b6 to control c4."
+        "White: Play Nc4 to attack d6, add Bf4 to increase the pressure, and support the centre with e4 when it's needed.",
+        "Black: Meet a white knight on c4 with ...Nb6 to trade it off, finish with ...Bg7 and ...O-O, then prepare ...b5 with ...a6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:48:12.978Z"
@@ -160795,7 +160795,7 @@
       "icsbot": "Polish Variation "
     },
     "analysis_json": {
-      "description": "The Modern Defense, Semi-Averbakh Variation is a sharp and provocative hypermodern system where Black immediately challenges White's classical center with an early queen sortie. This approach creates immediate tension and leads to unbalanced, dynamic positions where tactical awareness is paramount. It is best suited for creative and counter-attacking players who are comfortable navigating complex, non-standard structures and are willing to take calculated risks to seize the initiative.",
+      "description": "Black has let White set up pawns on c4, d4 and e4 and hits the centre at once, before it is backed up by pieces. The queen on b6 looks at both d4 and b2, which makes developing the c1-bishop slightly awkward for White. It's an uncommon system with a clear purpose, and many opponents won't have seen it. White does have more space and shouldn't be scared. Bringing the queen's knight to c3 is a good reply, because if Black takes on d4 the knight can jump to d5, chase the queen away and win the pawn back.",
       "style_tags": [
         "Hypermodern",
         "Dynamic",
@@ -160836,10 +160836,10 @@
         "Creating Imbalances"
       ],
       "common_plans": [
-        "Black: Continue pressure on the d4-pawn, often via ...cxd4 followed by ...Nc6, and utilize the powerful fianchettoed bishop on the long diagonal.",
-        "White: Solidify the center (e.g., with Nc3 or d5), complete development, and try to punish Black's early queen activity by exploiting it as a target.",
-        "Black: Create queenside counterplay with moves like ...a6 and ...b5 to challenge White's control.",
-        "White: Use the central space advantage to organize an attack on the kingside or prove that Black's queen is misplaced."
+        "Black: Take on d4 with ...cxd4, since a knight that recaptures there at once is lost to the g7-bishop, backed up by the queen. If White develops first, add ...Nc6 to keep up the pressure.",
+        "White: Take on c5 to settle the centre and, when the queen recaptures, develop smoothly with Be2, O-O and Nc3, keeping more space with the pawns on c4 and e4.",
+        "Black: If White develops the queen's knight and then closes the centre, play ...d6 and ...Nf6, then attack the d5-pawn with ...e6, or move the queen off b6 and prepare ...b5 with ...a6.",
+        "White: Use the queen's early trip to gain time, for example with Nc3 followed by Nd5 once Black has traded on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T16:06:21.383Z"

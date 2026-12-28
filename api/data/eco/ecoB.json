@@ -2796,7 +2796,7 @@
       "ct": "Nimzowitsch Defense, El Columpio Defense"
     },
     "analysis_json": {
-      "description": "The El Columpio ('The Swing') is a quirky and provocative defense where Black deliberately places a knight on the rim to challenge White's central expansion. This exchange variation leads to a strategically complex game where White enjoys a space advantage, while Black maintains a solid, if temporarily passive, position. It is ideal for creative and resilient players who enjoy navigating unusual structures and aim to outmaneuver their opponents in a long-term strategic battle.",
+      "description": "The name means \"the swing\", after the knight that has hopped from f6 to g4 and then out to h6. White has used those moves to build up in the centre, and now takes on d6. Black has to recapture and then find a useful job for the knight on the edge. White has more space, easier development and the option of doubling Black's h-pawns by taking that knight. It's a playable surprise weapon, but White is clearly better.",
       "style_tags": [
         "Strategic",
         "Unbalanced",
@@ -2836,10 +2836,10 @@
         "Piece Maneuvering"
       ],
       "common_plans": [
-        "White: Consolidate the central space advantage with moves like Be3, c4, and Nc3. Develop harmoniously and try to keep the Black knight on h6 out of the game.",
-        "Black: Recapture on d6 (usually ...cxd6), preparing to reroute the h6-knight via f7. Develop with ...e6, ...Be7, and ...0-0, aiming to challenge White's center with a timely ...c5 or ...e5 pawn break.",
-        "White: Exploit the misplaced h6-knight by creating threats on the kingside or preventing it from re-entering the game.",
-        "Black: Create counterplay on the queenside or against White's d4-pawn, transforming the structural resilience into active piece play."
+        "White: Once Black has recaptured, gain time with d5 against the c6-knight, and develop with Nc3 and Bb5.",
+        "Black: Recapture with ...exd6 to open the way for the f8-bishop, then play ...Nf5 to bring the knight back towards the centre and press on d4, followed by ...Be7 and castling.",
+        "White: Take the h6-knight with the c1-bishop if Black can't avoid doubled h-pawns, and attack the weakened kingside.",
+        "Black: After ...cxd6, develop with ...g6 and ...Bg7 so that the bishop adds to the pressure on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:42:03.289Z"
@@ -48518,7 +48518,7 @@
     "name": "Caro-Kann: Bronstein-Larsen, 6.c3 Bf5 7.Nf3 Qc7",
     "scid": "B16m",
     "analysis_json": {
-      "description": "The Bronstein-Larsen variation of the Caro-Kann is a dynamic and strategically complex system where Black accepts a compromised kingside pawn structure in exchange for long-term counterplay. By recapturing with the g-pawn, Black opens the g-file for their rook and prepares to fight for the initiative, often leading to sharp, double-edged middlegames. This opening is perfect for ambitious, strategic players who are comfortable with structural imbalances and enjoy fighting for a win with the Black pieces.",
+      "description": "Black accepts doubled f-pawns in the Bronstein-Larsen to get an open g-file and a more unbalanced game than the usual Caro-Kann. The queen on c7 prepares queenside castling, so that a rook can come to g8. White has a healthy pawn structure and a solid centre with the pawn on c3. White can castle kingside and later push the queenside pawns towards Black's king. White has a clear edge.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -48558,10 +48558,10 @@
         "Struggle for Light Squares"
       ],
       "common_plans": [
-        "White: Complete development with Be2 and O-O, then often launch a kingside attack with h4-h5 to exploit Black's weakened king structure.",
-        "Black: Castle queenside, place a rook on the g-file to generate counterplay, and control the light squares with the Bf5 and Qc7.",
-        "White: Challenge Black's key Bf5 bishop with moves like Bd3 or Ne5, aiming to simplify into a position with a superior pawn structure.",
-        "Black: Prepare a central break with ...e6 to challenge White's control and create play on the e-file."
+        "White: Play g3 and Bg2 to blunt the g-file, castle kingside, and push a4 and b4 once Black has castled queenside.",
+        "Black: Play ...Nd7 and castle queenside, then put a rook on the g-file and use the h-pawn to loosen White's kingside.",
+        "White: Challenge the f5-bishop with Nh4 or Bd3. Without it, Black's light squares and doubled pawns are easier to attack.",
+        "Black: Support the centre with ...e6 and ...Bd6, and later aim for ...e5 to open lines for the rooks."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:29:01.373Z"
@@ -99003,7 +99003,7 @@
     "name": "Sicilian: Taimanov, 6.Be2 a6 7.O-O Nf6 8.Kh1 Nxd4",
     "scid": "B47y",
     "analysis_json": {
-      "description": "This variation of the Taimanov Sicilian leads to a strategically rich and dynamic middlegame. By exchanging knights on d4, Black clarifies the central tension, aiming to challenge White's space advantage with active piece play, often targeting the e4 pawn. The resulting positions are less about chaotic tactics and more about sophisticated maneuvering and long-term plans, making it ideal for versatile players who can handle both strategic and tactical demands.",
+      "description": "Black swaps knights on d4 in this Taimanov Sicilian so that White's queen has to come out into the open. After it recaptures, Black's bishop goes to c5 and gains time by attacking it. White loses a move with the queen but keeps a little more space. Black continues with the b-pawn and a bishop on b7, aiming at the pawn on e4. White will try to push the f- and e-pawns to build an attack. The chances are about even.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -99043,8 +99043,8 @@
         "Black's solid pawn structure"
       ],
       "common_plans": [
-        "White: Use the active queen after 9.Qxd4, support the center with f4, and use the space advantage to build an attack.",
-        "Black: Develop with tempo via ...Bc5, exert pressure on the e4 pawn (often with ...b5-Bb7), and prepare the equalizing ...d5 pawn break."
+        "White: Recapture with Qxd4 and drop the queen to d3 when it is attacked. Then play f4 and Bf3, and look for the e5 push.",
+        "Black: Develop with tempo via ...Bc5, exert pressure on the e4 pawn (often with ...b5-Bb7), and prepare the equalising ...d5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:51:58.010Z"

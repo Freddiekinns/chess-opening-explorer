@@ -21528,7 +21528,7 @@
       "icsbot": "Teichmann Variation, French "
     },
     "analysis_json": {
-      "description": "The Teichmann Variation is a sharp and combative response to the Alekhine-Chatard Attack, where Black immediately challenges White's central pawn on e5. This move, 6...f6, leads to a double-edged and highly tactical battle, steering the game into concrete variations where both sides must be prepared to attack and defend simultaneously. It is an opening for brave, calculating players who thrive in complex positions and are willing to accept structural weaknesses in exchange for dynamic counter-chances.",
+      "description": "In the Alekhine-Chatard Attack White offers the h-pawn to open a file against Black's king. The Teichmann Variation turns the offer down and hits the centre instead with 6...f6, attacking the bishop on g5 and the pawn on e5. It's a bold choice with a drawback: the diagonal from h5 to e8 is now open. White's queen can give check there or the bishop can come to d3 and aim at h7. Black gets active play if White is slow, but White is better with energetic moves.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -21571,10 +21571,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White aims to open the h-file for a direct assault on the Black king, often involving a rook lift (Rh3-g3) and sacrificing material to maintain the attack.",
-        "Black seeks to neutralize White's central clamp by eliminating the e5 pawn, opening lines for their own pieces, and launching a counter-attack against White's center or exposed king.",
-        "White tries to exploit the weaknesses around Black's king created by the ...f6 push, often using the light-squared bishop on d3.",
-        "Black must carefully manage their king's safety, sometimes opting for an artificial castle on the queenside or simply weathering the storm in the center."
+        "White: Check with 7.Qh5+. After ...g6 White can take on f6 and let the queens come off, leaving Black with weak doubled pawns on the h-file.",
+        "Black: Break up the centre with ...c5, and if White takes on f6, recapture with the knight and castle quickly, using the half-open f-file.",
+        "White: Play Bd3 to threaten Qh5+ under better conditions, and aim at the pawn on e6, which lost its natural support when the f-pawn moved.",
+        "Black: After an exchange on f6, develop with ...Nc6 and prepare ...e5 to free the c8-bishop and get rid of the backward e-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:51:12.827Z"
@@ -102560,7 +102560,7 @@
     "name": "Two Knights: Classical, Moller, 10.Bd2 Bb4",
     "scid": "C56o",
     "analysis_json": {
-      "description": "This variation of the Moller Attack is a highly sharp and theoretical battleground where both sides fight fiercely for the initiative. White has sacrificed a pawn for rapid development and pressure, while Black's active queen and pinning bishop create immediate tactical problems. The resulting positions are incredibly dynamic and complex, suiting well-prepared, tactical players who are comfortable navigating a minefield of concrete variations.",
+      "description": "The Møller Attack comes from the old Two Knights Defence, where White gives up a pawn to open the centre while Black's king is still at home. White's rook stands on the open e-file and the pieces are quick to join in. Black is ready for it. The bishop on b4 offers to trade pieces, and Black is one move away from castling to safety on the queenside. Black keeps the extra pawn for now, but it isn't easy to hold, and with good play the game is about level.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -102603,8 +102603,8 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "White: Use superior development and the open e-file to attack Black's king, which is often stuck in the center. Plans often involve breaking the pin on c3 with a3, followed by centralizing pieces and creating threats.",
-        "Black: Use the pin on the c3-knight to restrain White and create counterplay. Black aims to consolidate, complete development (often by castling queenside), and neutralize White's initiative before the attack becomes overwhelming."
+        "White: Take the d4-pawn with Nxd4. If Black takes back, c3 attacks the knight and the bishop at once and wins the piece back.",
+        "Black: Castle queenside to put the king out of danger and a rook on the d-file, and trade pieces on d2, since exchanges take the sting out of White's lead in development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:00:01.144Z"
@@ -149220,7 +149220,7 @@
     "name": "Spanish: Closed, Chigorin, 13...Bb7",
     "scid": "C99e",
     "analysis_json": {
-      "description": "The Chigorin Variation of the Closed Ruy Lopez is a classical and strategically profound system, representing one of the main battlegrounds of chess theory. Black immediately challenges White's center and develops the light-squared bishop to the long diagonal, leading to a complex maneuvering game. This opening is ideal for patient, strategic players who excel at long-term planning, understanding pawn structures, and accumulating small advantages.",
+      "description": "This is a classic Chigorin position from the Closed Ruy Lopez. A pair of pawns has come off on d4, so the c-file is open and Black's queen is already on it. Black has just put a bishop on b7 to attack the pawn on e4. White has the stronger centre and has to choose between keeping the tension and pushing the d-pawn, which shuts the b7-bishop out of the game. White is slightly better, but Black's queenside play gives real chances.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149261,10 +149261,10 @@
         "Control of the Long Diagonal"
       ],
       "common_plans": [
-        "White: Complete development with Nf1-g3, support the center, and often prepare a kingside expansion or attack while restricting Black's counterplay.",
-        "Black: Prepare and execute the liberating ...d5 pawn break to resolve central tension and equalize. Create queenside counterplay using the a- and b-pawns.",
-        "White: Use the central space advantage to methodically improve piece placement and probe for weaknesses in Black's camp.",
-        "Black: Reroute the Na5 knight back into the game, typically via c6 or b7, to bolster the center or support queenside operations."
+        "White: Bring the d2-knight to g3 with Nf1-g3 to protect e4 and look towards f5, keeping the c2-bishop pointed at the kingside.",
+        "Black: Put a rook on c8 to attack the c2-bishop, then open the centre with ...exd4 or ...d5 to bring the b7-bishop to life.",
+        "White: Push d5 to block the b7-bishop and gain space, then move the c2-bishop to d3, off the c-file, and bring the d2-knight round to the kingside.",
+        "Black: Reroute the Na5 knight back into the game, typically via c6 or b7, to bolster the centre or support queenside operations."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:36:20.952Z"

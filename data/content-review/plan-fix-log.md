@@ -1096,3 +1096,4 @@ independent reviewer before commit; notes per page are in
 | 2026-12-28 06:29 | 2      | 10    | 10 (9 / 1 / 0) / 0 / 0 | 34 / 6 (fixed, re-accepted) | none (batch 2026-12-28-33) |
 | 2026-12-28 06:31 | 2      | 10    | 10 (6 / 4 / 0) / 0 / 0 | 33 / 6 (fixed, re-accepted) | none (batch 2026-12-28-37) |
 | 2026-12-28 06:31 | 2      | 10    | 10 (8 / 2 / 0) / 0 / 0 | 33 / 10 (fixed, re-accepted, 1 of them twice with the reviewer's own wording) | none (batch 2026-12-28-39) |
+| 2026-12-28 06:31 | 2      | 10    | 10 (6 / 4 / 0) / 0 / 0 | 33 / 8 (7 fixed, 2 of them twice, and 1 plan restored with British spelling; re-accepted) | none (batch 2026-12-28-36) |

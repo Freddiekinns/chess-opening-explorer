@@ -43297,7 +43297,7 @@
       "chronos": "English: Queens Indian, Romanishin variation"
     },
     "analysis_json": {
-      "description": "This variation of the Anglo-Indian Defense sees White seize the center with the ambitious e4 push, directly challenging Black's flexible Queen's Indian setup. The move 5. Bd3 is a direct and purposeful developing move, preparing to control the d5-square and putting immediate pressure on Black's structure. The resulting positions are strategically complex, revolving around the fight for central control and Black's attempts to undermine White's space advantage, making it ideal for players who enjoy a rich blend of strategic planning and tactical awareness.",
+      "description": "White's bishop on d3 looks clumsy, since it stands right in front of the d-pawn. There is a reason for it. Black's bishop on b7 is attacking the pawn on e4, and this is a simple way to defend it without giving up the big centre. White will usually tuck the bishop back on c2 and then play d4 after all. Black has a few moves in which to use the delay, normally by taking control of d4 with the c-pawn. White has a little more space.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -43337,10 +43337,10 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White: Solidify the center with d2-d4, support the e4-pawn, and use the space advantage to develop an initiative.",
-        "Black: Undermine White's center with a timely ...d5 or ...c5 pawn break, leveraging the active fianchettoed bishop on b7.",
-        "White: Often castles kingside and may prepare a kingside expansion or simply consolidate their central grip.",
-        "Black: Aims for active piece play, often targeting the e4 pawn and fighting for control of the key d5-square."
+        "White: Castle, drop the bishop back to c2 and follow with d4, reaching a broad centre with the e4-pawn safely guarded.",
+        "Black: Play ...c5 and ...Nc6 to control the d4-square, so that White can't push the d-pawn two squares without a trade.",
+        "White: Gain space with e5 when the f6-knight has no good square, then use e4 for the bishop or a knight.",
+        "Black: Set up flexibly with ...c5, ...d6 and ...Be7. If White plays d4, trade pawns there, castle, and prepare ...b5 with ...a6 to chip at the c4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T08:25:44.932Z"
@@ -127750,7 +127750,7 @@
     "name": "Benoni: Four Pawns, 9.Be2 Bg4 10.O-O Nbd7 11.h3",
     "scid": "A68l",
     "analysis_json": {
-      "description": "This line of the Benoni Four Pawns Attack leads to a tense and strategically complex middlegame. White's move 11.h3 forces a critical decision from Black regarding the pinned knight, typically resulting in 11...Bxf3. This exchange cedes the bishop pair to White but saddles White with a potentially weak e4-pawn, creating a highly unbalanced struggle. The game becomes a dynamic battle between White's central space advantage and bishop pair versus Black's queenside counterplay and pressure against the center.",
+      "description": "The Four Pawns Attack is White's most ambitious try against the Benoni. White's pawns take over the centre, with e5 always in the air, and Black tries to show that so many pawn moves have left gaps. With h3 White asks the bishop on g4 to make up its mind. It nearly always takes the knight on f3, because stepping back to h5 runs into g4. White then has two bishops but has lost a knight that supported the e5 push, while Black has one less piece to squeeze into a cramped position.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -127793,8 +127793,8 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Prepare and execute the e4-e5 pawn break, use the bishop pair to control the board, and potentially launch a kingside attack.",
-        "Black: Create queenside counterplay with the ...a6 and ...b5 pawn push, exert pressure on the e4 pawn, and utilize the open g-file after ...Bxf3."
+        "White: After ...Bxf3, recapture with the bishop to guard e4, then prepare e5 with Re1. Pushing the g-pawn to g5 as well gains space and drives the f6-knight away.",
+        "Black: Take on f3, then play ...Re8 to hold back White's e-pawn and press on it, and expand with ...a6 and ...b5 on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:39:03.627Z"

@@ -35083,7 +35083,7 @@
     "name": "Slav: Dutch, 8...O-O 9.Qe2 Bg6 10.Rd1",
     "scid": "D19d",
     "analysis_json": {
-      "description": "This classical line of the Slav Defense ushers in a deeply strategic and nuanced middlegame. White's entire setup, particularly the Qe2 and Rd1 moves, is geared towards achieving the central e3-e4 pawn break to seize space and initiative. Black's play is characterized by solidity and prophylaxis, aiming to control the critical e4-square while preparing counterplay, often involving the ...c5 break. This opening is perfect for strategic players who appreciate long-term planning and subtle maneuvering.",
+      "description": "In this main line of the Slav, the bishop has stepped back to g6 out of harm's way, and White has lined up the queen and rook behind the central pawns. Everything points towards e4. If White gets that push in under good conditions, Black's bishop is shut out and White has a broad centre. Black has no weaknesses and a useful square on b4 for the other bishop, which White's early a4 left behind. White has a small edge in a position both sides can play for a long time.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -35125,9 +35125,9 @@
       ],
       "common_plans": [
         "White: Execute the central e3-e4 pawn break, often after preparing with Ne5, to gain a space advantage and open lines for the pieces.",
-        "White: Use the d-file pressure to restrict Black's development and support the central advance.",
-        "Black: Firmly control the e4-square with pieces (e.g., ...Nbd7, ...Qc7) to prevent White's main plan.",
-        "Black: Prepare and execute the ...c5 pawn break to undermine White's center and create queenside counterplay."
+        "White: Offer an exchange with Bd3 to remove the g6-bishop, the main guard of e4, and then push e4.",
+        "Black: Play ...Nbd7 and ...Qe7 to make ...e5 possible, and add ...a5 to secure the b4-bishop.",
+        "Black: Prepare and execute the ...c5 pawn break to undermine White's centre and create queenside counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:39:04.914Z"
@@ -93550,7 +93550,7 @@
     "name": "QGD: 4.Bg5 Be7 5.Nf3 O-O 6.Qc2 c5",
     "scid": "D53o",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined features Black's immediate and ambitious central challenge with 6...c5. This move transforms the game from a typically quiet, strategic affair into a dynamic and sharp battle for control of the center. It is ideal for players who want to actively fight for the initiative with Black and are comfortable navigating complex, often open, middlegames where understanding pawn structures is paramount.",
+      "description": "Black meets White's queen move with an immediate strike at the centre. The timing makes sense: with the queen on c2 instead of d1, White's hold on d4 is weaker, so the c-pawn's attack carries extra weight. Four pawns now face each other in the middle and several can be exchanged at once. Depending on who takes what, Black may end up with a lone pawn on d5 and active pieces, or the pawns may all disappear and the game head towards equality.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -93590,10 +93590,10 @@
         "Piece Activity vs. Structural Weakness"
       ],
       "common_plans": [
-        "White: Aim to create and exploit an Isolated Queen's Pawn for Black, or accept one for themselves in exchange for active pieces and attacking chances against the king.",
-        "Black: Resolve the central tension favorably, either by liquidating to an equal endgame or by using the semi-open files for counterplay against White's center.",
-        "White: Complete development and prepare the e3-e4 pawn push to seize a space advantage.",
-        "Black: Exert pressure on the d4-pawn, blockade any potential IQP, and develop pieces to challenge White's control of key squares."
+        "White: Take on c5 and d5 to leave Black with an isolated d5-pawn, then develop with e3 and Be2 and aim a rook at it from d1.",
+        "Black: If White takes on d5, reply with ...cxd4 and recapture on d5 with the knight, which trades several pieces and leaves an even game.",
+        "White: Against an isolated d5-pawn, put a knight on d4 to stop it advancing and trade minor pieces, which makes the pawn harder for Black to defend.",
+        "Black: With an isolated pawn on d5, develop fast with ...Nc6 and ...Be6 and use the c-file and the e4-square for active play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:45:17.231Z"
@@ -103122,7 +103122,7 @@
       "chronos": "QGD: Orthodox defence, Rubinstein attack, Gruenfeld variation"
     },
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined represents a deep and strategic battle of ideas. White's setup with Rc1, Qc2, and a3 is a patient attempt to build pressure and restrict Black's queenside, while preparing for a central advance. Black's solid structure, featuring the useful waiting move ...a6, aims to neutralize White's initiative and prepare for counterplay via the ...c5 or ...e5 pawn breaks. The game is ideal for strategic players who enjoy maneuvering, understanding pawn structures, and fighting for small, cumulative advantages.",
+      "description": "This is a waiting game in the Orthodox Queen's Gambit. White would like to develop the f1-bishop only after Black has captured on c4, so that it reaches c4 in one move instead of two. Black would like to capture only after the bishop has moved. So both sides make useful small moves, ...a6 for Black and a3 for White, and see who runs out first. White has a little more space, and Black has a solid position whose one real problem is the bishop on c8.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -103163,10 +103163,10 @@
         "Solving the 'Bad' Bishop Problem"
       ],
       "common_plans": [
-        "White: Prepare the central break with e3-e4, often after maneuvering the f3-knight.",
-        "White: Expand on the queenside with b2-b4 to restrict Black and gain space.",
+        "White: Give in and develop with Bd3, castle, and then aim for e4 to open the centre while Black's c8-bishop is still shut in.",
+        "White: Gain space with b4, and if Black plays ...dxc4 and ...b5, press on the c-file against the pawn on c6.",
         "Black: Prepare and execute the liberating ...c6-c5 pawn break to challenge White's central control.",
-        "Black: The 'Capablanca Maneuver' - play ...dxc4 followed by ...b5 to solve the problem of the c8-bishop and fight for the queenside."
+        "Black: Play ...dxc4 and meet the recapture with ...b5, gaining time on the bishop. Then ...Bb7 and ...c5 bring the c8-bishop to life."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:37:05.828Z"
@@ -103298,7 +103298,7 @@
       "eco_js": "Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack, 8. a3 a6 9. Qc2"
     },
     "analysis_json": {
-      "description": "The Rubinstein Attack is a subtle and highly strategic system against the Queen's Gambit Declined. White plays a series of quiet, prophylactic moves (a3, Qc2) to restrict Black's counterplay and slowly build pressure, often preparing for a queenside expansion with b4 or a central break with e4. This opening leads to a complex, maneuvering game where deep positional understanding and patience are paramount, making it ideal for strategic players who enjoy accumulating small advantages over a long battle.",
+      "description": "The Rubinstein Attack is named after Akiba Rubinstein, one of the great masters of slow, logical chess. White puts the queen on c2 and holds back the king's bishop, hoping that Black will run out of useful moves and take on c4 first. The rook already stands behind the c-pawn, ready for the file to open. Black's structure has no weaknesses, but the bishop on c8 is boxed in by its own pawns. Most of Black's play is about freeing it with a well-timed push of the c-pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -103340,10 +103340,10 @@
         "Prophylaxis and waiting moves"
       ],
       "common_plans": [
-        "White: Slowly prepare and execute the e3-e4 pawn break to open the center under favorable conditions.",
-        "White: Expand on the queenside with b2-b4 to gain space and create weaknesses in Black's camp.",
+        "White: Trade with cxd5 when it suits you. If Black recaptures with the e-pawn, develop with Bd3 and castle, then push b4-b5 against the c6-pawn.",
+        "White: Expand with b4 to make ...c5 harder to play, keeping Black's queenside cramped and the c8-bishop shut in.",
         "Black: Achieve the liberating ...c6-c5 pawn break to challenge White's central control and activate the c8-bishop.",
-        "Black: Neutralize White's pressure, trade pieces to ease the defense, and aim for an equal endgame."
+        "Black: Ask the bishop to move with ...h6, and once it drops back to h4 use ...dxc4 followed by ...Nd5 to trade pieces and ease the cramped position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:37:57.717Z"

@@ -39569,7 +39569,7 @@
       "icsbot": "Landau Gambit, Caro-Kann "
     },
     "analysis_json": {
-      "description": "The Landau Gambit is a hyper-aggressive and speculative attempt to punish the Caro-Kann, sacrificing a pawn as early as move five. White's goal is to rip open the position, create immediate threats against the black king, and seize a lasting initiative. This opening is perfect for daring, tactical players who enjoy high-risk, high-reward scenarios and are comfortable calculating complex variations from the outset.",
+      "description": "The Landau Gambit is a trap that punishes the natural reaction. White throws the e-pawn forward to e6, and if Black takes it with the f-pawn, the queen checks on h5 and Black is mated within a few moves. Black's knight has just gone to d7 and leaves the king short of squares. The best answer is to bring the knight back to f6 and let White take on f7. Even then White is better, because Black's king has been drawn out and can no longer castle.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -39610,10 +39610,10 @@
         "Exploiting Open Files"
       ],
       "common_plans": [
-        "White: Develop rapidly with Nf3, O-O, and Qh5 to build an attack against the exposed black king, often using the open f-file.",
-        "White: Support the d4-pawn and prepare to push it forward, creating a dangerous passed pawn.",
-        "Black: Accept the gambit with 5...fxe6, consolidate the position, and carefully develop pieces to fend off White's attack.",
-        "Black: Aim to trade pieces to diffuse the attack and transition into a favorable endgame with an extra pawn."
+        "White: If Black plays 5...fxe6, win at once with 6.Qh5+ g6 7.Bxg6+ hxg6 8.Qxg6#.",
+        "White: After 5...Nf6, take on f7 with exf7+ to draw the king out, then develop with Nf3 and castle. The e5-square is a fine outpost for the knight.",
+        "Black: Leave the pawn on e6 alone and play 5...Nf6, which covers h5 and stops the queen check.",
+        "Black: Once the king has had to take on f7, strike at the d4-pawn with ...c5, and play ...e6 to give the king some cover."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:08:46.218Z"
@@ -115194,7 +115194,7 @@
     "name": "Sicilian: Richter-Rauzer, Larsen, 7.Be2",
     "scid": "B60i",
     "analysis_json": {
-      "description": "This variation of the Richter-Rauzer, championed by the great Bent Larsen, is a flexible and strategic response to White's aggressive 6.Bg5. By developing the bishop to d7, Black maintains a solid structure while preparing to challenge the center, leading to a complex maneuvering game rather than an immediate tactical brawl. This opening is ideal for strategic players who enjoy defending against pressure with precision before launching well-timed counterattacks, particularly on the queenside.",
+      "description": "By developing the bishop to d7, Black sidesteps the heaviest theory of the Richter-Rauzer. The move protects the knight on c6, so if White takes it, Black can recapture with a piece and keep the pawns intact. White replies with the modest Be2 and usually castles short, avoiding the races with kings on opposite sides that make this opening famous. White still has more space and freer pieces. Black has a sound position and can play for the c-file in the usual Sicilian way.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -115236,10 +115236,10 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Castle kingside, control the center, and use the space advantage to build pressure or a kingside attack.",
-        "Black: Complete development with ...e6 and ...Be7, challenge White's center, and seek counterplay on the queenside via the c-file.",
-        "White: Exchange on f6 (Bxf6) to damage Black's pawn structure, followed by controlling the light squares.",
-        "Black: Neutralize the Bg5 bishop, often by forcing an exchange or driving it back, to free up the kingside and prepare ...a6 and ...b5."
+        "White: Castle short, step the knight back to b3, and press on the d6-pawn with Qd2 and a rook on d1. Save f4 until the knight has moved from the centre, because ...Qb6 would otherwise be awkward.",
+        "Black: Play ...e6 and ...Be7 to break the pin, then castle and put a rook on c8 to use the half-open c-file.",
+        "White: Take on f6 with Bxf6 when Black has to recapture with a pawn. The doubled f-pawns leave weak squares on d5 and f5 for White's pieces.",
+        "Black: Prepare ...b5 with ...a6. Exchanging knights with ...Nxd4 also frees the c6-square for the bishop, where it attacks e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:57:37.103Z"

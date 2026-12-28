@@ -37882,7 +37882,7 @@
     "name": "English: Kurajica Defence",
     "scid": "A13q",
     "analysis_json": {
-      "description": "The Kurajica Defence is a subtle and strategic system within the English Opening. White's 4. Qc2 is a flexible move that supports the center and prepares to meet Black's solid d5-c6 setup, leading to a maneuvering game. This opening is ideal for patient, strategic players who enjoy accumulating small advantages and understanding the nuances of pawn structure over engaging in immediate tactical skirmishes.",
+      "description": "White opens with the c-pawn and a kingside fianchetto, and Black builds a sturdy triangle of pawns on c6, d5 and e6. The queen comes to c2 early to protect the c4-pawn, so White doesn't have to give it up or lock the position. The one piece Black has to think about is the bishop on c8, which is shut in behind the pawn on e6. The game is slow at first, and can easily turn into a Catalan or a Semi-Slav if White plays d4.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -37923,10 +37923,10 @@
         "Queenside expansion for Black"
       ],
       "common_plans": [
-        "White aims to complete the kingside fianchetto (Bg2), castle, and prepare the e2-e4 pawn break to challenge Black's central grip.",
-        "White uses the queen on c2 to control the c-file and prepare to recapture on d5 if Black plays ...dxc4.",
-        "Black solidifies the center with ...Nf6 and ...Be7/Bd6, often preparing queenside counterplay with moves like ...a6 and ...b5.",
-        "Black seeks to neutralize White's g2 bishop and maintain a robust pawn structure, waiting for the right moment to create counter-chances."
+        "White: Finish the fianchetto with Bg2, castle, and then choose between d4, with a Catalan type of game, and the quieter d3 followed by e4.",
+        "White: If Black takes on c4, recapture with the queen, then retreat it to c2 when Black gains time with ...b5.",
+        "Black: Take with ...dxc4 and play ...b5 and ...Bb7, solving the problem of the light-squared bishop, then free the position with ...c5.",
+        "Black: Push ...d4 to gain space before White's queenside knight comes out, and support the pawn with ...c5 and ...Nc6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T11:46:57.906Z"
@@ -84091,7 +84091,7 @@
       "icsbot": "Benoni-Staunton Gambit "
     },
     "analysis_json": {
-      "description": "The Benoni-Staunton Gambit is a fiercely aggressive and double-edged response to Black's early ...f5. White immediately sacrifices a pawn with 3.e4 to rip open the center, challenge Black's king safety, and seize a powerful initiative. This opening leads to a sharp, tactical melee where White's attack is pitted against Black's material advantage, making it perfect for audacious, attacking players who thrive in chaotic and high-stakes positions.",
+      "description": "Black has started with two flank pawns and left the kingside loose, and White tries to exploit that at once by offering the e-pawn. It is the same idea as the Staunton Gambit against the Dutch, but with White's pawn already on d5, where it cramps Black. If Black takes on e4, White develops with gain of time and gets open lines towards the king. White is clearly better whether or not Black accepts, so Black needs to be careful rather than greedy.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -84134,10 +84134,10 @@
         "Punishing Flank Play"
       ],
       "common_plans": [
-        "White: Develop rapidly with Nc3 and Bc4, control the e-file, and launch a direct attack against the exposed black king.",
-        "Black: Accept the gambit with ...fxe4, consolidate the position, defend the king, and use the extra pawn as a long-term advantage.",
-        "White: Prevent Black from solidifying their center and challenge the e4-pawn.",
-        "Black: Aim for counterplay using the semi-open f-file or by challenging White's center."
+        "White: Follow ...fxe4 with Nc3, attacking the e4-pawn, and develop fast while Black's king is still in the centre.",
+        "Black: Accept with ...fxe4 and defend the pawn with ...Nf6, but be ready to give it back to finish development.",
+        "White: After ...fxe4, Nc3 and ...Nf6, choose between Bg5, threatening to take the knight that defends e4, and g4, planning to chase it away with g5.",
+        "Black: Decline with ...d6, so that if White takes on f5 the bishop can recapture and develop at the same time."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:34:23.649Z"
@@ -115482,7 +115482,7 @@
     "name": "Benko Gambit: 4.cxb5 a6 5.f3 e6",
     "scid": "A57p",
     "analysis_json": {
-      "description": "The 5.f3 variation against the Benko Gambit is a highly ambitious and strategic system where White aims to build a massive pawn center with e2-e4. Instead of focusing on the queenside, the battle shifts to a complex central struggle. This line is perfect for strategic players who enjoy fighting for central control and are comfortable navigating intricate positional battles where long-term plans outweigh immediate tactical skirmishes.",
+      "description": "White has accepted the Benko Gambit pawn and now plays f3, planning to follow with e4 and a big pawn centre. The price is that White's kingside pieces are slower to come out, and the f3-square is no longer free for the knight. Black doesn't wait to win the b5-pawn back but hits the d5-pawn straight away. After e4 and an exchange on d5, the position soon turns sharp, because White can push the e-pawn into Black's position while neither king has castled.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -115522,10 +115522,10 @@
         "Space Advantage"
       ],
       "common_plans": [
-        "White's primary plan is to achieve the e2-e4 pawn push, creating a powerful central duo and cramping Black's position.",
-        "Black aims to undermine White's central ambitions by challenging the d5 pawn, often with ...exd5, and creating counterplay on the newly opened files.",
-        "White often develops with Nge2 to support the center and prepares to use the space advantage to launch a kingside attack.",
-        "Black seeks to activate the light-squared bishop and use the a- and b-files for long-term pressure, the hallmark of the Benko Gambit, even as the central fight rages."
+        "White: Play e4 and answer ...exd5 with e5, which attacks the f6-knight before Black can finish developing.",
+        "Black: Open the centre with ...exd5, and after e5 pin the e-pawn with ...Qe7. If White defends with Qe2, the knight can return to g8 and the e5-pawn may become a target.",
+        "White: Develop with Nc3 and bring the king's knight out through h3 to f4, where it attacks the d5-pawn.",
+        "Black: Bring the bishop to b7 to protect d5, and keep ...axb5 in hand to open the a-file for the rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:14:34.158Z"

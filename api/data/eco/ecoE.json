@@ -28440,7 +28440,7 @@
     "moves": "1. Nf3 Nf6 2. c4 e6 3. g3 b6 4. Bg2 Bb7 5. O-O Be7 6. Nc3 O-O 7. d4 Na6",
     "name": "Queen's Indian Defense: Classical Variation, Tiviakov Defense",
     "analysis_json": {
-      "description": "The Tiviakov Defense is a modern and highly strategic sideline in the Queen's Indian Defense, characterized by the unusual knight maneuver 7...Na6. Instead of directly challenging the center with pawns, Black aims for hypermodern control, preparing to influence the key c5-square and maintaining flexibility. This opening leads to a complex, nuanced game of maneuvering, ideal for strategic players who enjoy subtle positional battles and taking their opponents into less-traveled territory.",
+      "description": "Black's knight move to a6 looks strange in an opening where the usual choice is to put a knight on e4. The idea is to support ...c5 without blocking the bishop on b7, which a knight on c6 would do. If White then pushes d5, the knight can go to c7 and attack the pawn. In the meantime it isn't doing much on the edge of the board, and White has a free hand in the centre. It's a sideline that takes both players away from the well-known paths.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -28480,9 +28480,9 @@
         "Prophylaxis against White's central expansion"
       ],
       "common_plans": [
-        "Black's plan often involves maneuvering the a6-knight to c7 to support a ...d5 push or to eye the b5-square. Black may also prepare the ...c5 pawn break to challenge White's central grip.",
-        "White typically responds by restricting Black's queenside ambitions with a4, completing development with Re1 to prepare the e4 advance, and seeking to exploit the potentially awkward placement of the a6-knight.",
-        "A key struggle revolves around the d5 and e4 squares. White aims to occupy them with pawns to gain a space advantage, while Black uses piece pressure to control them from a distance."
+        "Black: Play ...c5 to challenge d4, then bring the a6-knight to c7, where it helps attack a white pawn on d5.",
+        "White: Play Re1 or Qc2 to prepare e4, building a full centre while the knight on a6 is far from the action.",
+        "White: Move the f3-knight with Ne5 to offer a trade of bishops on the long diagonal and open the g2-bishop's view of b7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:24:30.666Z"
@@ -30046,7 +30046,7 @@
       "icsbot": "Tiviakov Defense, QID "
     },
     "analysis_json": {
-      "description": "The Tiviakov Defense is a subtle and flexible sideline within the Classical Queen's Indian, avoiding the heavily-trodden paths of 7...Ne4. Black's characteristic 7...Na6 prepares to challenge the center from the flank, often setting up ...c5 or ...d5 pawn breaks after further maneuvering. This opening leads to a strategically complex game of patience and planning, suiting players who enjoy outmaneuvering their opponents and accumulating small, positional advantages.",
+      "description": "This is a rare branch of the Classical Queen's Indian, where nearly everyone plays 7...Ne4. By developing the knight to a6, Black keeps the pieces on the board and prepares to hit White's centre with ...c5. The knight supports that push from the side and doesn't get in the way of the bishop on b7. White has more space and can choose between a quick e4 and a push to d5 that shuts Black's bishop out. Black's position is solid but a little passive until the c-pawn moves.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -30084,10 +30084,10 @@
         "Flexible Pawn Breaks (...c5 or ...d5)"
       ],
       "common_plans": [
-        "Black: Maneuver the a6-knight to c7 to support a ...d5 push or to b4 to pressure White's queenside.",
-        "White: Control the center, often with Re1, and prepare to meet Black's plans, for instance by playing a4 to restrict the ...Nb4 jump.",
-        "Black: Prepare and execute the ...c5 pawn break to undermine White's d4-pawn.",
-        "White: Push d5 to gain space and cramp Black's position, or prepare e4 to challenge Black's control of the long diagonal."
+        "Black: Trade a pair of minor pieces with ...Ne4 to ease the slightly cramped position and stop White's e-pawn from advancing two squares.",
+        "White: Prepare e4 with Qc2 or Re1, and use a3 if Black's knight wants to jump to b4.",
+        "Black: Play ...c5, supported by the a6-knight, to attack the pawn on d4 and give the knight the c7-square.",
+        "White: Push d5 to gain space and close the long diagonal in front of the b7-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:33:15.109Z"
@@ -35091,7 +35091,7 @@
     "name": "Nimzo-Indian: Nimzo-Queen's Hybrid, 5.Qb3 a5",
     "scid": "E21",
     "analysis_json": {
-      "description": "This opening is a modern and dynamic hybrid of the Nimzo-Indian and Queen's Indian defenses. Black's early ...a5 is a sharp, provocative move that immediately challenges White's queenside ambitions after Qb3, leading to a complex and strategically rich middlegame. It suits players who enjoy creating imbalances and fighting for the initiative from the very beginning, often leading to non-standard positions.",
+      "description": "White's queen has come to b3 to ask the bishop on b4 what it's doing there. Black answers by protecting it with the a-pawn, which has a second purpose: it may go on to a4 and bother the queen. That gives Black some space on the queenside and time to finish developing. The bishop will usually be traded for the knight on c3 sooner or later. White then has the two bishops, and Black has a good hold on the light squares, above all e4.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -35132,10 +35132,10 @@
         "Imbalanced Pawn Structure"
       ],
       "common_plans": [
-        "White: Play a3 to challenge the a5 pawn, develop the light-squared bishop (often to g2), and control the center with a future e4 push.",
-        "Black: Continue with ...Ba6 to pressure c4, fianchetto the bishop to b7, and use the a-pawn to cramp White's queenside.",
-        "White: Try to prove the black a-pawn is a long-term weakness by restraining it and attacking it.",
-        "Black: Play ...c5 to challenge White's center and open lines for the pieces developed behind the pawn chain."
+        "White: Develop with g3 and Bg2 to contest the long diagonal, castle, and use the bishop pair if Black trades on c3.",
+        "Black: Put the light-squared bishop on b7 to control e4, or on a6 to attack the c4-pawn.",
+        "White: Pin the f6-knight with Bg5, which makes it harder for Black to use e4, and prepare to push the e-pawn.",
+        "Black: If White attacks the b4-bishop with the a-pawn, reply ...a4 to gain time on the queen, and use ...c5 or ...d6 to challenge White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:27:05.768Z"
@@ -70168,7 +70168,7 @@
     "name": "King's Indian: Fianchetto, Classical, 9.h3 Re8 10.Re1 exd4",
     "scid": "E69v",
     "analysis_json": {
-      "description": "This variation of the Classical King's Indian sees Black releasing the central tension with 10...exd4, steering the game away from the typical closed-center kingside attacks. The resulting positions are strategically complex and nuanced, focusing on piece maneuvering and the fight for central squares like d5. It suits players who enjoy a deep, positional struggle where understanding subtle plans and long-term advantages is more critical than immediate tactical fireworks.",
+      "description": "Black has given up the centre on purpose. By trading on d4, Black opens the diagonal for the bishop on g7 and the e-file for the rook, and gets the c5-square for a knight. The price is a weak pawn on d6 and less space. White takes back with the knight and has a comfortable, natural position. This is a classic kind of King's Indian: Black's pieces buzz around e4 and the queenside, and White tries to keep everything protected while building up against d6.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -70209,8 +70209,8 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Solidify the center (e.g., Nd2-f1-e3), use the space advantage, and prepare a queenside expansion with b4.",
-        "Black: Challenge the center with ...Qb6, initiate queenside counterplay with ...a5-a4, and reroute the knight (e.g., ...Nb8-a6-c7) to fight for the d5-square."
+        "White: Recapture with Nxd4, protect e4 with Qc2, and bring a bishop to f4 and a rook to d1 to press against the d6-pawn.",
+        "Black: Play ...Nc5 to attack e4, then ...a5 and ...a4 to gain queenside space, with ...Qb6 adding pressure on d4 and b2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:41:58.929Z"
@@ -76696,7 +76696,7 @@
     "name": "King's Indian: Averbakh, 6...c5 7.d5 Qa5",
     "scid": "E74e",
     "analysis_json": {
-      "description": "This variation of the Averbakh System is a sharp and provocative battleground where Black immediately challenges White's central control. The queen sortie to a5 creates immediate tactical tension, pinning the c3 knight and forcing White to play with precision. The resulting positions are highly dynamic and unbalanced, suiting players who thrive on initiative and complex, concrete calculation.",
+      "description": "In the Averbakh, White's bishop comes to g5 early so that Black can't comfortably play ...e5. Black therefore uses the c-pawn, and once White has pushed past with d5, the game looks more like a Benoni. The queen on a5 pins the knight on c3 and leaves e4 a little short of protection. White usually breaks the pin by dropping the bishop back to d2. That costs a move, but Black's queen may turn out to be badly placed as well. White has more space, and Black looks for a pawn break.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -76737,10 +76737,10 @@
         "Prophylaxis against opponent's plans"
       ],
       "common_plans": [
-        "Black aims to increase pressure on the queenside with ...b5-b4, often supported by ...a6, to attack White's pawn chain and the pinned knight.",
-        "White seeks to neutralize the pin with Bd2 or Qd2, consolidate the center, and use their space advantage to prepare a kingside attack, often involving f2-f4.",
-        "Black often prepares the ...e6 pawn break to challenge the d5 pawn and liberate the powerful King's Indian bishop on g7.",
-        "White must carefully manage their development to counter Black's immediate threats while pursuing long-term plans like a kingside pawn storm."
+        "Black: Prepare ...b5 with ...a6, attacking the c4-pawn and opening files on the queenside even if it costs a pawn.",
+        "White: Break the pin with Bd2, which also makes a move by the c3-knight awkward for the queen on a5.",
+        "Black: Break with ...e6 to attack the d5-pawn and open the e-file for a rook on e8.",
+        "White: Once Bd2 has dealt with the pin, develop with Nf3 and O-O, answer ...a6 with a4 to hold back ...b5, and prepare a later e5 push with Re1."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:20:35.139Z"
@@ -93115,7 +93115,7 @@
     "name": "King's Indian: Kazakh Variation, 7.O-O c6",
     "scid": "E91n",
     "analysis_json": {
-      "description": "The Kazakh Variation with 7...c6 is a subtle and strategic interpretation of the King's Indian Defense, sidestepping the main theoretical battles. By developing the knight to a6 and solidifying with ...c6, Black prepares to challenge White's central space with queenside counterplay (...b5) while maintaining flexibility. This opening leads to a complex, maneuvering game where understanding pawn structures and piece placement is paramount, appealing to players who enjoy strategic depth over immediate tactical clashes.",
+      "description": "Black delays ...e5 in the Kazakh Variation, and with ...c6 delays it even longer. The knight on a6 can go to c7, where it backs up ...b5 or ...d5, and White has to guess what is coming. White's position is easy to play: three pawns abreast in the centre, natural development and a safe king. The danger is drifting, because Black's set-up is flexible and can suddenly open up on the queenside. Players who know the main King's Indian well use this line to take opponents somewhere less familiar.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -93155,10 +93155,10 @@
         "Piece Repositioning"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...b5 pawn break to undermine White's center, often after repositioning the knight from a6 to c7.",
-        "White: Control the center, particularly the d5-square, and restrain Black's queenside ambitions, often with a timely a2-a4.",
-        "Black: Challenge for the e5-square, either by preparing ...e5 directly or by controlling it from a distance.",
-        "White: Seek a central breakthrough with d4-d5 or develop a kingside initiative if Black focuses too heavily on the queenside."
+        "Black: Prepare and execute the ...b5 pawn break to undermine White's centre, often after repositioning the knight from a6 to c7.",
+        "White: Play Re1 and Bf1 to back up the e4-pawn, and use a4 if Black gets ready for ...b5.",
+        "Black: Play ...e5 after all once the pieces are ready, or develop with ...Bg4 to trade the bishop for the f3-knight, which defends d4.",
+        "White: If Black plays ...e5, answer with d5 to close the centre and keep more space, then develop calmly and meet ...Nc5 with Qc2 to protect the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:11:09.036Z"

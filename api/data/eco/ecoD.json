@@ -67185,7 +67185,7 @@
     "name": "QGD: Exchange, Main Line, 9.Nf3 Re8 10.h3 Nf8 11.Bf4",
     "scid": "D36q",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined Exchange Variation leads to a deeply strategic and nuanced middlegame. White typically prepares the classic minority attack on the queenside (b4-b5) to create weaknesses, while Black employs the sophisticated 'Capablanca maneuver' (...Nf8) to regroup and prepare counterplay. The game is a slow-burning, strategic affair ideal for patient players who excel at long-term planning, understanding pawn structures, and subtle piece maneuvering.",
+      "description": "The Exchange Queen's Gambit has a fixed pawn structure that players have studied for generations. White usually castles short and pushes the b-pawn to weaken Black's queenside. White's last moves add a second option: the pawn on h3 supports a push of the g-pawn, and the king can still go to the queenside. The bishop has stepped back to f4, so Black can't swap it by moving the knight from f6. Black regroups with a knight on f8 that protects h7 and can go to g6 or e6.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -67226,8 +67226,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Execute the minority attack with Rb1 and b4-b5 to create a weak c6-pawn, while maintaining central control and preventing Black's counterplay.",
-        "Black: Complete the knight maneuver (...Nf8-g6 or ...Nf8-e6) to challenge for central squares, neutralize White's queenside pressure, and seek counter-chances in the center or on the kingside."
+        "White: Castle short and play Rab1 with b4-b5, trading on c6 to leave Black with a weak pawn there.",
+        "Black: Bring the knight to g6 or e6 to hit the bishop on f4, then trade dark-squared bishops with ...Bd6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:28:59.401Z"
@@ -74858,7 +74858,7 @@
     "name": "QGD: Semi-Tarrasch, 6.e4, Main Line, 12...b6",
     "scid": "D41o",
     "analysis_json": {
-      "description": "This variation of the Semi-Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position, a battleground rich in strategic and tactical ideas. White leverages a space advantage and active pieces to build an attack, while Black aims to blockade the d4-pawn, neutralize White's initiative, and exploit the pawn's long-term weakness. This opening is perfect for dynamic players who enjoy navigating complex middlegames where piece activity and strategic understanding are paramount.",
+      "description": "This is a well-known main line of the Semi-Tarrasch, and the structure tells the story. White has two strong centre pawns side by side on d4 and e4, while Black has two queenside pawns against one. If White's centre advances at the right time, it opens lines against Black's king. If Black trades enough pieces, the queenside pawns become the better asset in the endgame. White has an edge in the middlegame because of the extra space, so Black needs to keep trading and to stay alert to the d-pawn's push.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -74898,10 +74898,10 @@
         "Space Advantage vs. Solid Structure"
       ],
       "common_plans": [
-        "White: Use the central space and active pieces to launch a kingside attack, often initiated by the d4-d5 pawn break. Rooks are typically placed on e1 and d1 to support the center.",
-        "Black: Blockade the isolated d4-pawn, primarily by controlling the d5 square. Fianchetto the bishop to b7 to pressure White's center and trade pieces to simplify into a favorable endgame.",
-        "White: Maneuver the knight from f3 to e5 to create a strong central outpost and attacking springboard.",
-        "Black: Create counterplay along the c-file and challenge White's control of the center, aiming to exchange pieces and highlight the weakness of the d4 pawn."
+        "White: Put the rooks on d1 and e1 behind the centre pawns, then break with d5 to open lines for the pieces.",
+        "Black: Develop with ...Bb7 and hit the bishop on c4 with ...Na5, then use the c-file for a rook.",
+        "White: Once a rook is on e1, answer ...Na5 by dropping the bishop to f1. That keeps the d-file clear to protect the d4-pawn, so the knight can go to e5 and press on f7.",
+        "Black: Trade rooks on the c-file and head for an endgame, where the a- and b-pawns can produce a passed pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:09:45.676Z"

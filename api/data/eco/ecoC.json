@@ -160647,7 +160647,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This is an extremely sharp and sacrificial variation where White immediately gives up a knight on f7 to expose the Black king. The game explodes into a tactical melee, demanding precise calculation from both sides. It's a high-risk, high-reward line for players who relish chaotic positions, thrive on the initiative, and enjoy launching direct attacks from the very first moves.",
+      "description": "This is what can happen when Black goes wrong in the Two Knights Defence. Black met the attack on f7 by moving the knight to d5, where it looks well placed but isn't safe. White takes on f7, attacking the queen and the rook. If the king takes the knight, White's bishop takes on d5 with check and wins the piece back at once. White is then at least a pawn up with a safer king. Pushing the d-pawn to d5 is the correct defence on move four.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -160691,10 +160691,10 @@
         "Development Speed"
       ],
       "common_plans": [
-        "White aims to use the open f-file and the active queen (after Qf3+) to create overwhelming threats against the exposed black king, often needing to sacrifice more material to sustain the attack.",
-        "Black's primary goal is to survive the initial onslaught, consolidate the king's position (often on e6 or g8), and use the extra piece to neutralize White's attack and convert the material advantage.",
-        "White often plays d4 to open the center and bring more pieces into the attack, targeting the weak d6 square.",
-        "Black seeks to trade pieces, especially queens, to relieve the pressure and simplify into a winning endgame."
+        "White: After ...Kxf7, play Bxd5+ to win the piece back. Then trade on c6 and use Qh5+ to pick up the pawn on e5 as well.",
+        "Black: Take the knight with ...Kxf7, since moving the queen lets White keep everything. Then step back to e8 and hope to develop quickly.",
+        "White: For a more attacking game, castle and play d4. Black's king has lost the right to castle and the open centre makes it vulnerable.",
+        "Black: Avoid trading queens while behind on pawns, and use the two bishops and open lines for activity once White has taken on c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:39:20.544Z"
@@ -164360,7 +164360,7 @@
     "eco": "C80",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Riga Variation is a hyper-aggressive and tactical gambit within the Open Ruy Lopez, characterized by Black's audacious bishop sacrifice on h2. This line immediately throws the game into a tactical firestorm, where Black gives up material to expose the white king and launch a ferocious attack. It is designed for fearless, calculating players who revel in chaos and seizing the initiative, demanding pinpoint accuracy from both sides to survive.",
+      "description": "This position is the main test of the Riga Variation. Black has ignored the knight that attacks the queen and taken on h2 with check. The natural capture is a mistake for a player who wants to win: Black's queen comes out to h4 with check and the game ends in perpetual check. The strong reply is to step into the corner. A long series of trades follows, and White comes out with two minor pieces against a rook and two pawns. Most theory considers that ending better for White.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -164403,10 +164403,10 @@
         "Material vs. Initiative"
       ],
       "common_plans": [
-        "For Black, the plan is to continue the attack at all costs, using the queen (often via ...Qh4), rooks, and remaining pieces to create unstoppable threats against the exposed white king.",
-        "For White, the primary plan is survival. After capturing on h2 (10. Kxh2), White must defend precisely, consolidate the position, neutralize Black's threats, and aim to convert the extra material in a simplified middlegame or endgame.",
-        "Black often aims to prevent White's king from escaping and to exploit the pin on the d-file against the white queen.",
-        "White will try to trade off Black's key attacking pieces, especially the queen, to defuse the pressure and realize the material advantage."
+        "Black: If White takes the bishop, force a draw with the queen: check on h4, take the f2-pawn with check, and keep checking from h4 and f2.",
+        "White: Play 10.Kh1 instead of capturing. After 10...Qh4 11.Rxe4+ dxe4 12.Qd8+ Qxd8 13.Nxd8+ Kxd8 14.Kxh2 the queens are gone and White's pieces take over.",
+        "Black: In the ending, use the kingside pawn majority. The pawns on e4, f7, g7 and h7 can roll forward while White is still developing.",
+        "White: After the trades, develop with Nc3 and Bf4 and use the extra piece to stop Black's pawns before they advance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:59:39.131Z"
@@ -172407,7 +172407,7 @@
     "moves": "1. e4 e5 2. f4 exf4 3. g3 fxg3 4. Nf3",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Gama Gambit is a rare and exceptionally sharp sideline of the King's Gambit Accepted where White sacrifices a second pawn to accelerate development and create a chaotic, tactical battle. By playing 3.g3, White intends to fianchetto the light-squared bishop and fight for the initiative along the open files, but at the cost of severely weakening their own kingside. This opening is a high-risk, high-reward choice for audacious, creative players who excel in navigating complex, unbalanced positions and are willing to embrace early complications.",
+      "description": "The Gama Gambit takes the spirit of the King's Gambit a step further. White has already given up two pawns and now offers a third, leaving the g3-pawn alone to bring out the knight. If Black takes on h2 as well, White's rook gets a half-open file. The open lines look tempting, but White's own king has lost most of its cover, and a bishop check on g3 is often in the air. Black is clearly better with sensible moves, so this one is for casual games.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -172450,8 +172450,8 @@
         "Open File Attack"
       ],
       "common_plans": [
-        "White aims for rapid development with Bg2 and O-O, seeking to use the open f-file and h-file for a direct attack on the Black king before their own weaknesses can be exploited.",
-        "Black focuses on punishing White's exposed king by developing quickly, often with moves like ...d5 to open the center, and preparing to use the h-file for a decisive counterattack."
+        "White: If Black takes on h2, recapture with the rook, and take on d5 if Black advances the d-pawn. If a bishop on d6 then attacks the rook, move it to g2, where it faces the g7-pawn, and develop with d4 and Nc3.",
+        "Black: Hit back in the centre with ...d5, which opens the diagonal of the bishop on c8, and develop with ...Bd6 to protect the pawn on g3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:43:50.705Z"

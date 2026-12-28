@@ -59690,7 +59690,7 @@
     "name": "English: Symmetrical, Hedgehog, 8.Qxd4 Nc6",
     "scid": "A30t",
     "analysis_json": {
-      "description": "The Symmetrical Hedgehog is a highly resilient and strategic system where Black voluntarily accepts a space disadvantage for a solid, flexible position without weaknesses. The game's character revolves around Black absorbing White's pressure before launching a counter-attack, typically with the ...b5 or ...d5 pawn breaks. This opening is perfect for patient, strategic players who excel at prophylaxis and understand the dynamic potential hidden within a seemingly passive structure.",
+      "description": "The Hedgehog normally has Black's knight on d7, out of the way of the bishop on b7. Here it goes to c6 instead, which gains time by attacking White's queen but blocks that bishop. It is a simpler, more direct way to play. White has more space and a rook ready to come to d1 against the backward d7-pawn. Black counts on quick development, and would be happy to trade queens or free the position with the d-pawn. White keeps a small but lasting advantage.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -59731,8 +59731,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to use their space advantage to restrict Black, often preparing an e4 push or a queenside expansion with a4-a5.",
-        "Black maintains a solid setup, completes development, and patiently prepares for a liberating pawn break with ...b5 or ...d5 to activate their pieces and challenge White's control."
+        "White: Move the queen to f4 or d3, bring a rook to d1 to hold back ...d5, and gain space with e4.",
+        "Black: Castle and offer a queen trade with ...Qb8 if White's queen is on f4, or push ...d5 if White isn't ready for it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:40:44.852Z"
@@ -128589,7 +128589,7 @@
     "name": "Benoni: Four Pawns, Main Line, 10.Nd2 a6",
     "scid": "A69d",
     "analysis_json": {
-      "description": "The Four Pawns Attack against the Benoni is one of the sharpest and most theoretically demanding variations in chess. White seizes a massive space advantage with the intention of launching a decisive kingside attack, while Black accepts a cramped position in exchange for dynamic counter-attacking chances on the queenside, primarily initiated by the ...b5 pawn break. This opening leads to incredibly complex, unbalanced, and tactical battles, suiting aggressive players who are well-prepared and thrive on taking calculated risks for the initiative.",
+      "description": "This is a tense moment in the Four Pawns Attack. White's knight has stepped back from f3 to d2 to protect e4, and would like to reach c4 later, where it would attack the d6-pawn. Black has just played the a-pawn to a6, preparing to push the b-pawn. White can't ignore that. If the push is allowed, the b-pawn can advance again to chase the knight from c3 and weaken White's hold on e4. Once White has stopped it, the big pawn centre gives a slight advantage in a very sharp game.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -128633,8 +128633,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's Plan: Use the central space to launch a kingside attack, often with moves like g4-g5 and h4. Control the critical e5-square and restrict Black's pieces. The king often tucks away on h1 to support the attack.",
-        "Black's Plan: Create immediate queenside counterplay with the ...b5 pawn break, aiming to undermine White's central control. The fianchettoed bishop on g7 is a key piece, pressuring the long diagonal. Black must play actively to challenge White's initiative."
+        "White: Play a4 to hold up ...b5, then castle. Keep the knight on d2 while e4 needs it, and go to c4 to attack d6 only when that pawn is safe or has advanced to e5.",
+        "Black: Get ...b5 in if White allows it, since ...b4 then chases the knight that defends e4. Otherwise develop with ...Nbd7 and ...Rb8 to prepare it again."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:43:17.956Z"
@@ -152163,7 +152163,7 @@
     "name": "Dutch: Classical, 7.b3 a5",
     "scid": "A96",
     "analysis_json": {
-      "description": "The Classical Dutch with 7...a5 is a sophisticated and strategically rich opening. Black establishes a solid pawn structure and immediately challenges White's queenside expansion plans, leading to a complex battle where long-term strategy and prophylaxis are paramount. This line is perfect for patient, strategic players who enjoy maneuvering, fighting for key squares like e4 and e5, and launching a gradual kingside attack while neutralizing White's queenside pressure.",
+      "description": "Black sets up the Classical Dutch and pushes the a-pawn early, before committing any more pieces. The idea is to make it harder for White to advance on the queenside, and to keep the b4-square available for a knight. White hasn't developed the queen's knight yet, so there is a choice of squares for it. The e4-square matters most here: Black would like to put a knight there, and White wants to play e4 with a pawn. White is a little better and has the freer position.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -152205,10 +152205,10 @@
         "The battle of the long diagonals"
       ],
       "common_plans": [
-        "Black: Maneuver the queen to the kingside via ...Qe8-h5 to prepare an attack, often combined with a ...g5-g4 pawn push.",
-        "White: Complete the double fianchetto with Bb2 to control the center and the long diagonal, then prepare the central break with e2-e4.",
-        "Black: Fight for control of the e4-square, often using it as an outpost for a knight, and restrict White's central play.",
-        "White: If the center is blocked, seek to open the c-file and create pressure on Black's queenside pawn structure."
+        "Black: Bring the queen to h5 with ...Qe8 and ...Qh5 to build an attack on the kingside, and hold back the g-pawn until the centre is under control.",
+        "White: Complete the double fianchetto with Bb2 to control the centre and the long diagonal, then prepare the central break with e4.",
+        "Black: Put a knight on e4 with ...Ne4, trade it if White challenges it with Nc3, then bring the other knight to f6 with ...Nbd7-f6.",
+        "White: Drop the knight back with Ne1 and bring it to d3, which clears the diagonal for the bishop on g2 and helps to control e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:14:33.372Z"

@@ -4,7 +4,7 @@ import { ArrowDown, ArrowUpDown, ChevronDown, ChevronRight, Share2, Star } from 
 import { ResultBar } from '../shared/ResultBar';
 import { StyleTags } from '../shared/StyleTags';
 import { levelEcho } from '../../lib/explorerStats';
-import { LEVEL_OPTIONS, type BandId } from '../../lib/lichessExplorer';
+import { LEVEL_OPTIONS, levelName, type BandId } from '../../lib/lichessExplorer';
 import type { PlanReference } from '../../lib/planReferences';
 import { numbered, replyName, type PanelTab } from '../../lib/boardLine';
 import {
@@ -299,8 +299,8 @@ const OutOfBook: React.FC<
 /**
  * The opening on the home page's board: its name, what it's about, how it
  * scores, and four tabs. On a phone it scrolls under a pinned board, so the
- * result bar sits under the name, the overview is cut short, and the games
- * count and rating go below the moves.
+ * result bar and its rating sit under the name, the overview is cut short, and
+ * the games count goes below the moves.
  */
 export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
   const { position, expectedName, failed, onRetry, ply, view, band, phone, tab, onTab } = props;
@@ -344,8 +344,37 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
 
   const result = view?.result;
   const pct = (n: number) => Math.round((n / result!.totalGames) * 100);
+  const rating = (
+    <select
+      aria-label="Player rating"
+      value={band}
+      onChange={(e) => props.onBandChange(e.target.value as BandId)}
+    >
+      {LEVEL_OPTIONS.map((option) => (
+        <option key={option.value} value={option.value}>
+          {option.detail ? `${option.label}, ${option.detail}` : option.label}
+        </option>
+      ))}
+    </select>
+  );
+  const thin = view?.thin && (
+    <p className={styles.small}>
+      Under 100 games at {levelEcho(band)}, so these are from players of every rating.
+    </p>
+  );
   const bar = result && (
     <ResultBar
+      aside={
+        phone && (
+          // The numbers' own rating, which is every rating when the chosen one
+          // has too few games.
+          <span className={styles.ratingMenu}>
+            <span aria-hidden="true">{levelName(view.band)}</span>
+            <ChevronDown size={15} aria-hidden="true" />
+            {rating}
+          </span>
+        )
+      }
       stats={{
         white: pct(result.white),
         draw: pct(result.draws),
@@ -361,23 +390,15 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
             ? `${gamesText(result.totalGames)} Lichess games`
             : 'Too few games to show results'}
         </span>
-        <label className={styles.level}>
-          <span>Player rating</span>
-          <select value={band} onChange={(e) => props.onBandChange(e.target.value as BandId)}>
-            {LEVEL_OPTIONS.map((option) => (
-              <option key={option.value} value={option.value}>
-                {option.detail ? `${option.label}, ${option.detail}` : option.label}
-              </option>
-            ))}
-          </select>
-        </label>
+        {!phone && (
+          <label className={styles.level}>
+            <span>Player rating</span>
+            {rating}
+          </label>
+        )}
       </div>
       {!phone && bar}
-      {view?.thin && (
-        <p className={styles.small}>
-          Under 100 games at {levelEcho(band)}, so these are from players of every rating.
-        </p>
-      )}
+      {!phone && thin}
     </div>
   );
 
@@ -411,7 +432,14 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
         </div>
       </div>
 
-      {phone && bar && <div className={styles.phoneBar}>{bar}</div>}
+      {phone && bar && (
+        <>
+          <div className={styles.phoneBar} data-result-bar>
+            {bar}
+          </div>
+          {thin}
+        </>
+      )}
 
       {opening.description && (
         <div className={styles.overview}>

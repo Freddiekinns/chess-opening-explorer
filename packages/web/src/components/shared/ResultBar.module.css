@@ -45,6 +45,17 @@
   white-space: nowrap;
 }
 
+/* The labels keep to the left, and what follows them goes to the far end. */
+.together {
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-3);
+}
+
+.together > :last-child {
+  margin-left: auto;
+}
+
 /* The -text tokens are the readable variants of the segment colours: the fill
    tokens are tuned for a 6px bar on a dark surface and are too low-contrast
    as type. */

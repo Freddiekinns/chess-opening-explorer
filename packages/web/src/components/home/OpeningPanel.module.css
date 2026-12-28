@@ -358,6 +358,32 @@
     margin-top: var(--space-1);
   }
 
+  /* The words are drawn here and the menu lies over them, unseen: closed, it
+     would show the range as well, and iOS zooms in on one set this small. */
+  .ratingMenu {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    min-height: 26px;
+    border-radius: var(--radius-sm);
+    color: var(--color-text-primary);
+    font-size: var(--text-sm);
+  }
+
+  .ratingMenu select {
+    position: absolute;
+    inset: -4px 0 -4px -12px;
+    opacity: 0;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  .ratingMenu:has(select:focus-visible) {
+    outline: 2px solid var(--color-brand-orange);
+    outline-offset: 0;
+  }
+
   .actions {
     gap: 0;
     margin: -8px -12px -8px 0;

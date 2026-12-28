@@ -49515,7 +49515,7 @@
     "name": "QGA: Classical, 8...Bb7 9.Rd1 Nbd7",
     "scid": "D29g",
     "analysis_json": {
-      "description": "The Classical Queen's Gambit Accepted is a battleground of strategic ideas, where Black accepts a solid structure in exchange for harmonious development and long-term counter-chances. This line with 9...Nbd7 is a testament to this approach, leading to a complex middlegame where understanding pawn breaks and piece coordination is paramount. It suits patient, strategic players who enjoy maneuvering and exploiting subtle positional advantages rather than engaging in early tactical brawls.",
+      "description": "Black has nearly finished developing in this main line of the Queen's Gambit Accepted. The queenside pawns have gained space, the bishop on b7 eyes the centre, and the knight on d7 covers c5 and e5. White's rook on d1 faces Black's queen, so any opening of the d-file has to be watched. White can keep things quiet or give up a pawn on e4 for quick play against the king on e8. Black is in good shape if the king gets to safety.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -49556,8 +49556,8 @@
         "Isolated Queen's Pawn (IQP) Structures"
       ],
       "common_plans": [
-        "White: Achieve the d4-d5 or e3-e4 pawn break, control the d-file, and neutralize Black's queenside pressure.",
-        "Black: Pressure White's center with the Bb7, complete development, and play against White's central pawns, often leading to an attack on an Isolated Queen's Pawn."
+        "White: Undermine the queenside with a4, and if the b-pawn moves on, bring the knight round with Nb1-d2-c4. The sharper option is e4, offering a pawn to open the centre.",
+        "Black: Move the queen off the d-file with ...Qb6 or ...Qc7, then develop with ...Bd6 or ...Be7 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:57:44.893Z"
@@ -120777,7 +120777,7 @@
       "icsbot": "Simagin Improved Variation, Grunfeld "
     },
     "analysis_json": {
-      "description": "This variation is a sharp and direct attempt by Black to undermine White's powerful pawn center in the Grünfeld Exchange. By playing 8...Nc6, Black immediately puts pressure on the d4-pawn, steering the game into dynamic and often tactical channels where precise calculation is paramount. This opening is perfect for ambitious players who enjoy fighting for the initiative and are comfortable navigating complex, unbalanced positions.",
+      "description": "Here Black develops the knight in front of the c-pawn, an unusual way to attack White's centre in the Grünfeld. The c-pawn push will come anyway; the idea is to put the knight on a5 first, where it chases the bishop from c4 and clears the way. White has a broad centre and natural development, with the knight on e2, so that a bishop coming to g4 can be chased away by the f-pawn. As always in the Exchange Grünfeld, the question is whether that centre is strong or merely big.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -120820,10 +120820,10 @@
         "Kingside Attack Potential"
       ],
       "common_plans": [
-        "Black: Prepare the ...c5 pawn break to dismantle White's center, often rerouting the queen to a5 or b6 to increase pressure.",
-        "White: Solidify the center with Be3 and f3, then use the space advantage to launch a kingside attack, often starting with h4-h5.",
-        "Black: Target the c3-pawn as a long-term weakness and utilize the active g7-bishop along the long diagonal.",
-        "White: Advance the d-pawn to d5 at an opportune moment to cramp Black and create a dangerous passed pawn."
+        "Black: Play ...Na5 to drive the bishop from c4, and follow with ...c5 to attack d4.",
+        "White: Castle, drop the bishop to d3 when it's attacked, and support d4 with Be3.",
+        "Black: Develop with ...b6 and ...Bb7, adding pressure on the e4-pawn from the long diagonal.",
+        "White: Attack on the kingside with h4-h5 before Black's counterplay on the queenside gets going."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:09:22.756Z"
@@ -133757,7 +133757,7 @@
     "moves": "1. d4 d5 2. c4 Bf5 3. cxd5 Bxb1 4. Qa4+ c6 5. dxc6 Nxc6 6. Rxb1 Qxd4",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Argentinian Gambit is a sharp and unorthodox response to the Queen's Gambit, where Black immediately creates imbalances by sacrificing the bishop pair for rapid development and central influence. This opening leads to a dynamic and tactical struggle, ideal for aggressive players who are comfortable navigating complex, imbalanced positions and fighting for the initiative right from the start.",
+      "description": "Black gave up a bishop for a knight on the second and third moves to win back the pawn quickly, and the queens now face each other across the centre. White's most reliable choice is simply to trade them. There are no weaknesses on either side after that, but White has two bishops against a bishop and knight, and that counts for something in an open position. Black gets quick development and an easy game to play. White is a little better without having any clear target.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -133800,10 +133800,10 @@
         "Queen Trade into Endgame"
       ],
       "common_plans": [
-        "Black: Force a queen trade with ...Qxd4 to enter a favorable endgame, complete development with ...e6 and ...Nf6, and use active pieces to neutralize White's bishop pair.",
-        "White: Avoid the queen trade (e.g., 7. Qc2), develop pieces to activate the long-term advantage of the bishop pair, and try to restrict Black's active pieces.",
-        "Black: Create counterplay along the semi-open b-file and challenge White's control of the center.",
-        "White: Consolidate the position, complete development, and slowly build pressure using the two bishops to target weaknesses in Black's camp."
+        "Black: After a queen trade on d4, bring the knight back to c6, then develop with ...e6 and ...Bd6 and get the king's knight out quickly.",
+        "White: Trade queens with Qxd4, gain time on the knight with e3, and use the two bishops in the open position that follows.",
+        "Black: Put a rook on c8 or d8, as the open files belong to whoever gets there first while White's rook sits on b1.",
+        "White: After the queen trade, complete development with Nf3 and Bb5, putting pressure on the knight on c6 before Black has castled."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:17:27.268Z"

@@ -11121,7 +11121,7 @@
       "chronos": "French: Tarrasch, Leningrad variation"
     },
     "analysis_json": {
-      "description": "The Leningrad Variation is a highly strategic and complex system within the French Tarrasch. Black immediately challenges White's central control by placing the knight on the unusual b6 square, from where it eyes key squares like c4 and a4 and supports the critical ...f6 pawn break. This opening leads to a tense, maneuvering game where Black accepts a temporary space disadvantage in exchange for long-term counter-attacking potential against the white center, making it ideal for patient, strategic players who enjoy subtle positional battles.",
+      "description": "At this point in the French Tarrasch Black usually hits White's centre with the f-pawn. In the Leningrad Variation the knight goes to b6 instead, which leaves room for the bishop on c8 to come to d7 and turns the game towards the queenside. The price is that the knight no longer helps to protect the king. White's pawns on d4 and e5 hold firm for now, and White has more space and good attacking chances. Black needs to keep the queenside busy so that White can't concentrate on the other wing.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -11163,8 +11163,8 @@
         "Blockade on d4"
       ],
       "common_plans": [
-        "White: Solidify the center with f4, play a3 to prevent ...Nb4, develop pieces, and launch a kingside attack.",
-        "Black: Prepare and execute the ...f6 pawn break to dismantle White's center, maneuver the b6-knight to a more active post (e.g., c4), and exert pressure on the d4-pawn."
+        "White: Bring the knight from d2 to f3, castle, and aim the pieces at the kingside, where Black has few defenders.",
+        "Black: Push ...a5-a4 to gain space, develop with ...Bd7 and ...Be7, and look for a chance to put a knight on b4 or c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:22:51.826Z"
@@ -83579,7 +83579,7 @@
     "name": "Scotch: Steinitz, 5.Nb5 Bb4+",
     "scid": "C45g",
     "analysis_json": {
-      "description": "The Steinitz Variation is a sharp and highly tactical deviation initiated by Black's provocative 4...Qh4. The subsequent check with 5...Bb4+ immediately forces the issue, leading to a chaotic and unbalanced position where both sides must play with extreme precision. This opening is perfect for fearless, tactical players who thrive on complications and seizing the initiative from the very first moves.",
+      "description": "In this old line of the Scotch, Black's queen goes hunting for the e4-pawn from the fourth move. White lets it go and jumps to b5, where the knight attacks c7 and threatens to win a rook. Black's bishop check comes first, and asks White how to block. The usual result is that Black wins the pawn, but has to move the king to d8 to guard c7. White then has a lead in development against a king stuck in the centre, which is well worth a pawn.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -83621,10 +83621,10 @@
         "Development Race"
       ],
       "common_plans": [
-        "White: Neutralize Black's queen threats, often with Nc3 or c3, and exploit Black's exposed king and weak c7 pawn.",
-        "White: Complete development quickly, castle, and launch an attack against the misplaced black queen or vulnerable king.",
-        "Black: Maintain the initiative by creating constant threats, disrupt White's coordination, and try to win material.",
-        "Black: Force trades to simplify into a position where White's early aggression has left lasting structural weaknesses."
+        "White: Block with Bd2, let the queen take on e4 with check, and reply Be2. The threat to c7 then forces Black's king to move.",
+        "White: Castle quickly, and use open lines in the centre against the king on d8. The queen on e4 can also be chased with gain of time.",
+        "Black: Take with ...Qxe4+ and defend c7 with ...Kd8. The king is uncomfortable but the extra pawn is real.",
+        "Black: Trade pieces, starting with the bishops on d2, since each exchange makes the king on d8 safer."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:33:23.795Z"
@@ -170564,7 +170564,7 @@
     "name": "King's Gambit Declined: Classical Variation, Walthoffen Attack",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "The Walthoffen Attack is a rare and aggressive attempt by White to punish the King's Gambit Declined. By bringing the queen out to h5 on move three, White creates immediate threats against the e5 and f7 pawns, aiming for a quick knockout. This approach leads to a sharp, tactical game where Black must defend precisely, making it ideal for aggressive players who thrive on early complications and direct attacks.",
+      "description": "White brings the queen out on the third move, attacking the pawn on e5 and looking at f7 as well. It's an old idea that can win quickly against an unprepared opponent. The trouble is that Black can develop and ignore the attack on e5, because White's king and queen are both exposed. Also, the bishop on c5 already stops White from castling short. Black is slightly better with sensible play, so this is more a surprise weapon than a serious way to meet 2...Bc5.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -170603,10 +170603,10 @@
         "Punishing an Exposed Queen"
       ],
       "common_plans": [
-        "White: Attack the weak f7 and e5 pawns, aiming for a swift knockout before Black can complete development.",
-        "Black: Defend accurately (often with ...Qe7), develop pieces with tempo by harassing the white queen, and launch a counterattack.",
-        "White: Create chaos and tactical complications to prevent Black from achieving a coordinated setup.",
-        "Black: Consolidate the position, neutralize White's threats, and exploit the exposed position of the white queen."
+        "White: Win the pawn on e5 if Black allows it, then hurry to develop with Nf3 and Nc3 before the queen gets chased around.",
+        "Black: Play ...Nf6 to hit the queen, letting White take on e5 with check, and block with ...Be7. Quick castling and development are worth more than the pawn.",
+        "White: Bring the bishop to c4 if Black protects e5 carelessly, since queen and bishop together threaten mate on f7.",
+        "Black: Develop with ...Nc6, which protects e5. If White takes with the pawn, the knight can jump to d4 and attack the pawn on c2; if the queen takes, the knight simply captures it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:33:27.269Z"

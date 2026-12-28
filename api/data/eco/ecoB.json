@@ -147965,7 +147965,7 @@
     "name": "Sicilian: Najdorf, 7.f4 Qc7 8.Qf3 b5 9.O-O-O",
     "scid": "B96h",
     "analysis_json": {
-      "description": "This line of the Sicilian Najdorf, known as the English Attack, leads to one of the sharpest and most theoretically demanding battles in chess. White's setup with f4, Qf3, and long castling signals a direct, all-out assault on the kingside. Black responds in kind, using the b5 push to launch a swift queenside counter-attack, creating a classic opposite-side castling race. This opening is perfect for aggressive, well-prepared players who thrive in complex, double-edged positions where tactical precision and initiative are paramount.",
+      "description": "Black has pushed ...b5 with most of the pieces still at home, which is a daring thing to do in the 6.Bg5 Najdorf. White has castled queenside, the queen and a rook are already in play, and Black's king is several moves from safety. White's best chance is to break through in the middle, where e5 would open the queen's line to the rook on a8. Black wants to play ...b4 to drive off the knight on c3, and ...Bb7 to cover the long diagonal. With correct play Black may hold, but White has the easier attack.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -148009,8 +148009,8 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "White's Plan: Launch a kingside pawn storm with g4-g5, open files towards the black king, control the d5 square, and often sacrifice material to break through.",
-        "Black's Plan: Execute a queenside pawn storm with ...b4 and ...a5-a4, attack the white king, control the c-file, and challenge White's central control, sometimes with a ...d5 break."
+        "White: Break with e5 to attack the f6-knight and open the f3-queen's diagonal to the rook on a8.",
+        "Black: Play ...b4 at once to chase the c3-knight away, and answer e5 with ...Bb7, which shields the a8-rook and attacks the queen on f3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:42:45.367Z"
@@ -161036,7 +161036,7 @@
     "eco": "B13",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "This line transforms the typically solid Caro-Kann Exchange into a razor-sharp, tactical battle. White's provocative 11.Qxb7 grabs a pawn at the cost of significant time and king safety, leading to a highly double-edged position. This opening is perfect for aggressive, tactical players who are comfortable calculating complex variations and thrive on seizing the initiative, whether it's White trying to consolidate the extra material or Black launching a fierce counterattack.",
+      "description": "The Exchange Caro-Kann has a quiet reputation, but here White's queen has grabbed the pawn on b7. It's a question of whether the pawn is worth the time. Black's rook can come to b8 with an attack on the queen, and the pawn on b2 is next in line. White's queen can slip out to a6, where it bothers the knight on c6. Black can often win the pawn back, but has to drive the queen away from a6 first, because grabbing it too soon lets White attack the c6-knight again with the bishop. If both sides are careful, the game is about level.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -161077,10 +161077,10 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "White: Consolidate the position, defend the b2-pawn, safely extract the queen from the queenside, and convert the extra pawn in the endgame.",
-        "Black: Use the open b-file for a rapid counterattack with ...Rb8, target the weak b2-pawn, and exploit White's exposed king position before they can consolidate.",
-        "White: Trade pieces to relieve pressure and simplify into a favorable endgame.",
-        "Black: Keep pieces on the board to maintain attacking potential and complicate the position."
+        "White: Bring the queen back with Qa6 when it is attacked, putting pressure on the knight on c6, and castle quickly.",
+        "Black: Play ...Rb8 to hit the queen, castle, then move that rook up two squares to chase the queen from a6. If it goes to a4, take the pawn on b2; if it goes to a3, trade queens and aim at White's weakened queenside pawns.",
+        "White: Give back the b2-pawn if necessary, then trade pieces and use rooks on the b-file against Black's a7-pawn in the endgame.",
+        "Black: After winning back the b2-pawn, double rooks on the b-file to control it and keep White's rooks passive."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:51:15.539Z"

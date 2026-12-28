@@ -10132,7 +10132,7 @@
     "moves": "1. Nc3 e5 2. f4 exf4 3. e4",
     "name": "Van Geet Opening: Nowokunski Gambit",
     "analysis_json": {
-      "description": "The Van Geet Opening: Nowokunski Gambit is a rare and highly aggressive line where White sacrifices a pawn to immediately seize the center and open lines for a swift attack. This opening leads to sharp, tactical, and unbalanced positions, suiting players who thrive on chaos, enjoy taking calculated risks, and aim to fight for the initiative from the very first moves.",
+      "description": "This rare gambit starts from the Van Geet but quickly turns into a cousin of the King's Gambit. White gives up the f-pawn to pull Black's pawn away from the centre. The snag is the queen check on h4. With no knight on f3 to prevent it, White's king has to step to e2 and give up castling. White can chase the queen with gain of time afterwards, but it takes some nerve to play this way.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -10174,8 +10174,8 @@
         "Kingside attack"
       ],
       "common_plans": [
-        "White aims for rapid development (Nf3, Bc4, O-O), using the open f-file to attack Black's king and supporting the e4-pawn with d3 or d4.",
-        "Black seeks to challenge White's center with an early ...d5, develop pieces to target White's exposed king, and consolidate the extra pawn."
+        "White: Take the centre with d4 and win back the f4-pawn with the c1-bishop. If Black checks on h4, answer with Ke2 and then Nf3 to chase the queen.",
+        "Black: Check with ...Qh4+ to stop White from castling, or strike in the centre with ...d5. If White is given time, protect the extra pawn with ...g5."
       ],
       "books": [],
       "version": "1.0",
@@ -109476,7 +109476,7 @@
     "name": "Old Indian: 5.Bg5 Be7 6.e3 O-O 7.Qc2",
     "scid": "A54",
     "analysis_json": {
-      "description": "This variation of the Old Indian Defense leads to a rich, strategic game reminiscent of the Queen's Gambit Declined. White aims to leverage a slight space advantage and pressure on the center, often preparing the key e3-e4 pawn break. Black's setup is solid and resilient, focusing on completing development and preparing counter-play, making it ideal for patient, strategic players who excel at maneuvering and understanding pawn structures.",
+      "description": "White keeps things modest in this Old Indian, developing the bishop to g5 before playing e3, so that it isn't shut in. The queen on c2 looks towards Black's king and clears the way for castling queenside. Black has castled and has a firm pawn on e5, with a little less space than White. There are no immediate threats, so both players can choose their plan. If White castles queenside the game sharpens up; if not, it is likely to stay quiet.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -109517,10 +109517,10 @@
         "Maneuvering in a closed center"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to open the center and activate the light-squared bishop.",
-        "Black: Solidify the center with ...c6, prepare to challenge White's control, and seek counter-play on the queenside.",
-        "White: Place rooks on d1 and e1 to support the central pawns and control key files.",
-        "Black: Play ...Re8 to overprotect the e5 pawn and prepare to challenge White's central ambitions."
+        "White: Castle queenside to put a rook on the d-file, then advance the h-pawn or g-pawn to start a kingside attack.",
+        "Black: Play ...c6 to give the queen a square on c7 and take control of d5, with ...b5 to follow if White castles queenside.",
+        "White: For a calmer game, develop with Be2 and O-O, put a rook on d1 and keep pressure on the e5-pawn.",
+        "Black: Put a rook on e8 and ask the g5-bishop to decide with ...h6. Exchange with ...exd4 when the e-file helps the rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:04:30.801Z"

@@ -65674,5 +65674,65 @@
     "verdict": "fixed",
     "contentHash": "73f3e2214910afa2",
     "notes": "Plan 2 said the exchange on c3 damages White's pawns, but 8.Rc1 lets the rook recapture; plan 4 was generic."
+  },
+  "r1bn1rk1/2q1bppp/p2p1n2/1ppPp3/4P3/2P2N1P/PPB2PP1/R1BQRNK1 b - - 2 14": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "b4b8b5fa98b0fcd6",
+    "notes": "Plan 1 pushed f2-f4 with a knight on f3 and plan 2 sent the d8-knight to f7 while a pawn is there; the ...Ne8 and ...f6 regrouping was missing."
+  },
+  "r1bq1rk1/pp2npbp/3p1np1/2pPp3/2P1P3/2N5/PP2BPPP/R1BQNRK1 w - c6 0 10": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "3afb54030429174c",
+    "notes": "Both plans were wrong for a closed centre: Qg4 is not possible, the c-file is not open, and Black's ...f5 was missing."
+  },
+  "r1b1kb1r/1pqpnppp/p1n1p3/8/3NP3/2N1B3/PPP1BPPP/R2QK2R w KQkq - 2 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "05190732062fa087",
+    "notes": "Plan 3 sent the e7-knight to c8, where Black's own bishop stands; the main point, ...Nxd4 and ...Nc6, was missing."
+  },
+  "r1b1kb1r/pp3ppp/1qnppn2/8/2B1PB2/1NN5/PPP2PPP/R2QK2R b KQkq - 1 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "695e8c78e058845d",
+    "notes": "Plan 2 pulled the b3-knight back to d2 for no reason and the ...Ne5 reply was missing; other plans were loose."
+  },
+  "rnb1kbnr/pppp2pp/5q2/8/2N1p3/3P4/PPP2PPP/RNBQKB1R b KQkq - 0 5": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "fb3b904f79fd841a",
+    "notes": "Plan 1 and the overview said White follows d3 with d4; the point is ...exd3 Bxd3 with a big lead in development. Castling was written 0-0."
+  },
+  "r2qrbk1/1b3pp1/p2p1n1p/1pp5/Pn1PP3/5N1P/1P1N1PP1/RBBQR1K1 w - - 0 16": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "2a8617115fd271ad",
+    "notes": "Plan 2 listed ...c5 as still to come, though it has been played, and both plans missed Ra3 and ...Nd7 with ...f5."
+  },
+  "rn1q1rk1/ppp1ppbp/5np1/8/2QPP1b1/2N2N2/PP2BPPP/R1B1K2R b KQ - 2 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "0a1bcdc6a8f1ddae",
+    "notes": "Plan 1 pushed f2-f4 with a knight on f3; Be3 and d5, and the tempo ...Nb6 gains on the queen, were missing."
+  },
+  "rn1q1rk1/pb1pbppp/1p2pn2/2p5/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 w - - 0 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "0cd65c9c0d46da91",
+    "notes": "Plans were loose lists; Bb2, ...cxd4 with ...d5 and ...Ne4 were not named."
+  },
+  "rnbqkbnr/pppp1ppp/8/8/4Pp2/2N5/PPPP2PP/R1BQKBNR b KQkq e3 0 3": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "0cd2355b535973ad",
+    "notes": "Neither the overview nor the plans mentioned ...Qh4+, which forces the king to e2; White cannot count on castling."
+  },
+  "r1bq1rk1/pppnbppp/3p1n2/4p1B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R b KQ - 2 7": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "dd79fe1500fb65da",
+    "notes": "Plans 2 to 4 were general; long castling with a d-file rook and ...h6 or ...exd4 were missing."
   }
 }

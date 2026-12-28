@@ -63844,7 +63844,7 @@
       "icsbot": "Foltys Variation, Latvian "
     },
     "analysis_json": {
-      "description": "The Foltys Variation is a principled and solid response to the aggressive Latvian Gambit. White temporarily accepts the pawn sacrifice only to return it, aiming to seize the center with d3-d4 and exploit the weaknesses in Black's kingside and the exposed position of the black queen. This leads to a dynamic and unbalanced game where White plays for a stable, central advantage, while Black must generate immediate counterplay to justify their risky opening choice.",
+      "description": "The Foltys Variation is one of the most practical answers to the Latvian Gambit. White doesn't try to hold on to material. By playing d3, White invites Black to swap pawns, after which the bishop recaptures and every white piece comes out easily. Black's queen is already on f6, but nothing else has moved, and the f-pawn that would normally shield the king has gone. The pawns are level, yet White is clearly ahead in development and stands better.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -63885,10 +63885,10 @@
         "Development race"
       ],
       "common_plans": [
-        "White: Complete development with Nc3, Be3, 0-0, then play d4 to seize the center and challenge Black's e4-pawn.",
-        "White: Target the exposed black king, often using the open f-file and pressure on the e4-pawn.",
-        "Black: Develop quickly with ...Nc6, ...d5, and ...Nf6 to challenge White's central ambitions.",
-        "Black: Use the active queen to create immediate threats and justify the structural weaknesses incurred."
+        "White: After ...exd3, recapture with the bishop and castle, so that the rook can come to e1 with check before Black is developed.",
+        "White: Develop with Nc3, heading for the d5- or e4-square, where the knight attacks the f6-queen and gains more time.",
+        "Black: Develop with ...Nc6 and ...Nge7, then ...g6 and ...Bg7 to castle, because the e-file will soon be dangerous.",
+        "Black: Challenge the c4-knight with ...d5 when it is safe, winning time to bring out the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:49:44.552Z"
@@ -144024,7 +144024,7 @@
     "name": "Spanish: Closed, Zaitsev, 12.a4 h6 13.Bc2 exd4 14.cxd4 Nb4 15.Bb1 c5",
     "scid": "C92u",
     "analysis_json": {
-      "description": "The Zaitsev Variation of the Closed Ruy Lopez is a battleground for the game's deepest strategists, famously championed by Anatoly Karpov. Black creates a flexible, resilient setup, preparing to counter-punch in the center after White establishes a classic space advantage. The resulting middlegames are incredibly complex and rich, revolving around long-term maneuvering, pawn structure nuances, and the fight for initiative, making it ideal for patient, well-prepared players who thrive on strategic depth.",
+      "description": "This is the sharp end of the Zaitsev, a line Kasparov and Karpov argued over in their world championship matches. White's pieces look oddly placed, with both bishops and both rooks on the back rank, but the bishops point towards the kingside and the a1-rook can join them. Black has a knight on b4, queenside space and a pawn on c5 that attacks the centre. White usually closes things with d5 and heads for the king. Black hits back at White's pawns before that attack arrives.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -144066,8 +144066,8 @@
         "Prophylactic Maneuvering"
       ],
       "common_plans": [
-        "White: Advance d4-d5 to gain space, reroute the knight via Nf1-g3 to support a kingside attack, and use the a-pawn to restrain Black's queenside.",
-        "Black: Undermine White's center with ...c5, create queenside play with the a- and b-pawns, neutralize White's powerful light-squared bishop, and maintain a solid defensive structure."
+        "White: Push d5 to shut out the b7-bishop, then use Ra3 to swing the rook along the third rank towards Black's king.",
+        "Black: After d5, play ...Nd7 and ...f5 to break up White's centre. The other knight stays on b4 to cover the d3-square, and after ...c4 the d7-knight can head there by way of c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T15:34:38.890Z"
@@ -148858,7 +148858,7 @@
     "name": "Spanish: Closed, Chigorin, 12...Nc6 13.d5 Nd8 14.Nf1",
     "scid": "C98h",
     "analysis_json": {
-      "description": "The Chigorin Variation of the Closed Spanish is a labyrinth of strategic complexity, epitomizing the art of slow maneuvering. White establishes a space advantage with the d5 pawn, aiming for a gradual kingside attack, while Black accepts a temporarily passive position to regroup and prepare for central counterplay with the ...f5 break. This opening is a true test of patience and deep positional understanding, ideal for strategic players who enjoy accumulating small advantages and executing long-term plans.",
+      "description": "White has closed the centre with d5, and Black's knight has gone back to d8 for the time being. It looks clumsy, but with the centre locked there's time to regroup, and that is what both sides will do. White has more space and brings the f1-knight round to the kingside. Black strengthens the position around the king and waits for a chance to push the f-pawn or open the queenside. It is a line for people who enjoy planning several moves ahead.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -148901,8 +148901,8 @@
         "Piece Maneuvering"
       ],
       "common_plans": [
-        "White: Execute the knight maneuver Nf1-g3-f5, support the center, and build a kingside attack, often involving the f2-f4 pawn push.",
-        "Black: Complete the knight redeployment Nd8-e6 or Nd8-f7, challenge White's central control with the ...f7-f5 pawn break, and create queenside counterplay with ...a5 and ...b4."
+        "White: Bring the knight round with Nf1-g3, heading for the f5-square, and gain kingside space with g4 when it is useful.",
+        "Black: Regroup with ...Ne8, ...g6 and ...f6, giving the d8-knight a home on f7, where it guards e5 and helps to prepare the ...f5 break. On the queenside, ...c4 followed by a knight on c5 is another aim."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:34:16.539Z"

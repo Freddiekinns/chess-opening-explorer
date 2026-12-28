@@ -36407,7 +36407,7 @@
       "icsbot": "Botvinnik Variation, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The Botvinnik Variation of the Sämisch Nimzo-Indian leads to a deeply strategic and complex struggle. White establishes a massive, ambitious pawn center with f3, aiming for a space advantage and a future kingside attack, but at the cost of creating long-term structural weaknesses in the doubled c-pawns. This opening is perfect for patient, strategic players who enjoy maneuvering and fighting over central control and pawn structure, understanding that the game's outcome will be decided by long-term plans rather than early tactical fireworks.",
+      "description": "The Sämisch is White's most direct way to meet the Nimzo-Indian, asking the bishop on b4 to make up its mind. Black gave it up for a knight, and White has since traded a c-pawn on d5, so the doubled pawns are gone. What remains is a contest between White's centre and two bishops and Black's faster development. Black's knight on d5 attacks the pawns on c3 and e3 right away. White would love to push the e-pawn and take over the centre, but the king is some way from safety.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -36449,8 +36449,8 @@
         "Queenside Counterplay vs. Kingside Attack"
       ],
       "common_plans": [
-        "White: Consolidate the center, achieve the e3-e4 pawn break, develop pieces for a kingside attack (e.g., Bd3, Ne2-g3), and use the space advantage.",
-        "Black: Restrain White's center by controlling the e4-square, exert pressure on the weak c4-pawn (often with ...Nc6, ...b6, ...Ba6), and create counterplay on the queenside and in the center."
+        "White: Defend c3 and e3 while developing with Bd2 or Ne2, then prepare e4 to chase the d5-knight and gain space.",
+        "Black: Trade on d4 to open the c-file, develop with ...Nc6 and ...b6, then put a rook on c8 and aim at White's d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:34:27.378Z"
@@ -76111,7 +76111,7 @@
     "name": "King's Indian: Averbakh, 6...c5 7.d5 a6 8.Qd2",
     "scid": "E74g",
     "analysis_json": {
-      "description": "The Averbakh Variation with 8.Qd2 is a sophisticated and strategic system where White seizes a significant space advantage and adopts a flexible, prophylactic setup. White's plan is to restrain Black's pieces and prepare for a kingside attack, while Black's strategy revolves around the critical ...b5 pawn break to undermine White's center and create queenside counterplay. This opening leads to a tense, maneuvering game ideal for patient, strategic players who excel at long-term planning and understanding pawn structures.",
+      "description": "The Averbakh Variation keeps a close watch on Black's kingside. The queen on d2 lines up with the bishop on g5, so Black can't chase that bishop with the h-pawn without losing it. White's pawn on d5 takes space, and the usual pawn attack on the kingside has been made harder for Black. That sends Black to the other wing. The pawn on a6 supports a push of the b-pawn, which can even be a real pawn sacrifice in the style of the Benko Gambit to open lines for the rooks.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -76152,10 +76152,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Play a3 to meet ...b5, consolidate the center, and prepare a kingside attack, often with f2-f4.",
-        "Black: Execute the ...b5 pawn break to open the b-file and challenge White's central pawn on d5.",
-        "White: Use the queen on d2 to support both the queenside defense and potential kingside ambitions.",
-        "Black: Reroute the f6-knight (e.g., to d7) to support the queenside and prepare a central challenge with ...e5."
+        "White: Hold back ...b5 with a4, then develop with Nf3 and castle, keeping the extra space.",
+        "Black: Offer a pawn with ...b5 to open the a- and b-files, then use the rook and the g7-bishop against White's queenside.",
+        "White: Trade dark-squared bishops with Bh6 to weaken Black's king, and follow up by pushing the h-pawn.",
+        "Black: Challenge the d5-pawn with ...e6 to open the e-file, and add pressure with ...Re8 and ...Qa5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:17:18.076Z"
@@ -88471,7 +88471,7 @@
     "name": "King's Indian: Saemisch, Orthodox Main Line, 10.Qd2 a6",
     "scid": "E89f",
     "analysis_json": {
-      "description": "The Saemisch Orthodox Main Line is a battleground of opposing strategies, epitomizing the spirit of the King's Indian Defense. White establishes a massive pawn center and typically prepares a ferocious kingside assault after castling queenside. Black, in turn, accepts the challenge by launching a determined counter-attack on the queenside, aiming to undermine White's structure and create threats against the exposed white king. This opening leads to exceptionally sharp, complex, and double-edged middlegames, ideal for ambitious players who thrive on strategic tension and long-term attacking plans.",
+      "description": "The Sämisch gives White a big, solid centre and a choice of where to attack. The trade on d5 has locked the middle and opened the c-file, so both players look to the wings. White often castles queenside and pushes the kingside pawns, while Black answers by advancing on the queenside towards White's king. That makes for a sharp race. White can also take a calmer route by slowing Black's queenside pawns down first. Black must find active play, because White's space will count if nothing changes.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -88512,10 +88512,10 @@
         "Race to Attack"
       ],
       "common_plans": [
-        "White's Plan: Castle queenside, initiate a kingside pawn storm with g4-h4-g5, and open lines to attack the black king.",
-        "Black's Plan: Launch a queenside minority attack with ...b5-b4, open the c-file for the rook, and create counter-threats against the white king.",
-        "White's Alternative: A more positional approach with kingside castling, aiming to slowly consolidate the space advantage and squeeze Black.",
-        "Black's Defensive Plan: Reposition pieces for kingside defense (e.g., ...Nf8, ...Rg8) while continuing queenside pressure."
+        "White: Push g4 and h4 to gain space on the kingside, and castle queenside once Black's own attack is under control.",
+        "Black: Play ...b5 and ...b4 to chase the c3-knight, then use the open c-file for the rook.",
+        "White: Slow the queenside down with a4, then bring the e2-knight to c1 and b3 to control the c5-square.",
+        "Black: Meet White's g-pawn push with ...h5 to hold up the pawn storm, and bring the d7-knight to c5, where it eyes the d3- and b3-squares."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:43:43.777Z"

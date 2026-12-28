@@ -15539,7 +15539,7 @@
       "icsbot": "Matsukevich Gambit, Alekhine "
     },
     "analysis_json": {
-      "description": "The Matsukevich Gambit is a sharp and aggressive line within the Hunt Variation, where White immediately challenges Black's setup. By offering the c5-pawn with 7.Bg5, White prioritizes rapid development and initiative over material, aiming to exploit the open d-file and create direct threats against the Black king. This opening is perfect for tactical players who enjoy seizing the initiative early and are comfortable navigating complex, unbalanced positions.",
+      "description": "White has used up several pawn moves to chase Black's knight, and now leaves the pawn on c5 to its fate for the sake of quick development. If the queens come off on d8, White gains time by castling queenside with check. White's pieces come out easily, while Black's kingside is still at home. Black can take the pawn or first ask the bishop on g5 where it wants to go. The gambit is playable, and chances are roughly level.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -15579,10 +15579,10 @@
         "Attack on the Uncastled King"
       ],
       "common_plans": [
-        "White: Sacrifice the c5-pawn to open lines, often followed by a queen trade (Qxd8+) and castling long to attack the centralized Black king.",
-        "White: Rapidly develop pieces (Nf3, Bc4) to exploit the lead in development and open d-file.",
-        "Black: Accept the gambit and carefully navigate the defense, aiming to consolidate and use the extra pawn in the long run.",
-        "Black: Return the material at the right moment to neutralize White's initiative and simplify into a more manageable position."
+        "White: Let the c5-pawn go to open the d-file. If the queens are traded on d8, castling queenside gives check and gains time.",
+        "White: Develop fast with Nf3 and Bc4, and be ready to push e6 to break up Black's pawns before the kingside is developed.",
+        "Black: Play ...h6 first to push the g5-bishop away, then take with ...dxc5 and develop with ...e6 to hold the extra pawn.",
+        "Black: If the queens come off and White castles with check, step back with the king to e8, as blocking on d7 lets White break up the pawns with e6. Give the pawn back if that lets the kingside pieces out."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:57:45.477Z"
@@ -15601,7 +15601,7 @@
       "icsbot": "Mikenas Gambit, Alekhine "
     },
     "analysis_json": {
-      "description": "The Mikenas Gambit is a sharp and aggressive line where White sacrifices material to seize a powerful initiative and disrupt Black's setup. This opening leads to highly tactical, unbalanced positions where White's space and piece activity are pitted against Black's long-term structural potential. It is perfectly suited for dynamic, attacking players who thrive on calculating concrete variations and fighting for the initiative from the first moves.",
+      "description": "Knights have come off on d5 and White's bishop has landed there, so White is a pawn ahead for the moment. That bishop attacks both b7 and f7. White's pawns on c5 and e5 are advanced but shaky, and Black can start taking them apart straight away. White hopes to bring the queen out to b3 or f3 and win material before Black has developed. Black needs care for a few moves and then has a sound position. White has a slight edge.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -15646,8 +15646,8 @@
         "Attack on the King"
       ],
       "common_plans": [
-        "White aims to use the open lines and active pieces (often with Qf3 and d4) to build a quick attack, preventing Black from consolidating.",
-        "Black's goal is to survive the initial storm, complete development, and convert the material advantage by neutralizing White's initiative, often through timely piece trades and counterplay with ...c5 or ...Be6."
+        "White: Bring the queen to b3 to attack f7 and b7 together with the d5-bishop, then develop with Nf3 and castle.",
+        "Black: Develop with ...Nc6 first, answer a queen attack on f7 with ...Qe7, then break up White's pawns with ...dxc5. Taking on e5 at once leaves b7 too weak once White's queen comes out to attack it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T19:58:00.628Z"
@@ -41349,7 +41349,7 @@
     "name": "Caro-Kann: Gurgenidze/Modern: 3.Nd2 g6 4.Ngf3 Bg7 5.h3",
     "scid": "B12h",
     "analysis_json": {
-      "description": "This is a modern and flexible system against the Caro-Kann. By playing 5.h3, White takes a prophylactic approach, preventing Black's annoying ...Ng4 ideas and securing the kingside before committing to a central plan. The resulting positions are highly strategic and require a deep understanding of pawn structures and piece maneuvering, suiting players who enjoy a complex, non-forced battle of ideas.",
+      "description": "White plays a quiet, useful move in this Caro-Kann. The pawn on h3 stops Black's light-squared bishop from coming to g4, where it would pin the knight on f3 and find an easy life. Black has set up with a bishop on g7 and keeps the pawns on c6 and d5 as a firm base. White holds the centre with pawns on d4 and e4 and will finish development next. White has a little more space, but Black's position is solid.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -41389,8 +41389,8 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White: Solidify the center with c3 and Bd3, prepare a central push (e5) or a kingside expansion (g4).",
-        "Black: Challenge the center with ...dxe4 and ...c5, complete development, and use the g7-bishop for long-range pressure."
+        "White: Solidify the centre with c3 and Bd3, prepare a central push (e5) or a kingside expansion (g4).",
+        "Black: Challenge the centre with ...dxe4 and ...c5, complete development, and use the g7-bishop for long-range pressure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T22:19:08.181Z"
@@ -150588,7 +150588,7 @@
     "name": "Sicilian: Najdorf, Poisoned Pawn, Main Line, 13.e5 dxe5",
     "scid": "B97u",
     "analysis_json": {
-      "description": "The Poisoned Pawn variation of the Najdorf is one of the sharpest and most theoretically demanding lines in chess, embodying a fierce battle between material and initiative. Black audaciously captures the b2-pawn, accepting a perilous position and a significant lag in development in exchange for material. This opening is the epitome of a double-edged, tactical melee, perfectly suited for fearless, calculating players who revel in navigating chaotic positions and walking a tightrope between victory and disaster.",
+      "description": "This is one of the most deeply analysed positions in chess. Black's queen has eaten the pawn on b2 and White has just given up another pawn on e5, so Black is two pawns ahead. In return Black's king is stuck in the centre and White's pieces have open lines everywhere. White usually trades on f6 and brings the knight to e4, where it eyes d6 and f6. Computers say Black can hold the balance, but it takes exact memory from both players.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -150631,8 +150631,8 @@
         "Queen as both Attacker and Target"
       ],
       "common_plans": [
-        "White: Utilize the open b-file to attack the black queen and king. Develop pieces rapidly towards the center and kingside to launch a decisive attack before Black can consolidate. Prevent Black from untangling their pieces and finding safety for the king.",
-        "Black: Survive White's initial storm of threats. Use the active queen on a3 to create counterplay and restrict White's pieces. Aim to trade pieces to relieve pressure, consolidate the position, and eventually leverage the extra pawn in an endgame."
+        "White: Trade with Bxf6 and play Ne4 to attack f6 and d6, then bring the bishop to e2 and castle or use Rb3 to hit the a3-queen.",
+        "Black: Recapture on f6 with the g-pawn, cover the dark squares with ...Be7, and use ...h5 and the new f-pawn to keep White's pieces out and drive the knight from e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:55:24.057Z"

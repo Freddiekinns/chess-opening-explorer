@@ -21132,7 +21132,7 @@
     "name": "French: MacCutcheon, Main Line, 11.Nf3 Nc6",
     "scid": "C12r",
     "analysis_json": {
-      "description": "The MacCutcheon variation of the French Defense leads to exceptionally sharp and double-edged positions. By exchanging on c3 and d2, both sides accept structural peculiarities, with White's king on d2 and Black's kingside weakened by ...g6. This opening is a complex, tactical battleground ideal for dynamic players who thrive on calculating concrete variations and fighting for the initiative from the very first moves.",
+      "description": "White has given up castling in this MacCutcheon French, but the king is quite safe on d2 while the centre stays closed. Black's kingside pawns have been loosened by White's queen on g4, and White has more space there. Black fights back against the centre with the c-pawn and the knight on c6, hoping to open lines towards White's king. Both kings can come under fire, so the play is sharp. White has a small edge.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -21173,10 +21173,10 @@
         "Kingside attack vs. Queenside counterplay"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack with h4-h5 to exploit the weakened dark squares around Black's king.",
-        "White: Use the king on d2 to support the center, often tucking it away to c2 later, while developing an attack.",
-        "Black: Undermine White's center with the ...c5 break, aiming to open the c-file and create counterplay against d4.",
-        "Black: Complete development, consolidate the kingside, and challenge White's space advantage by targeting the doubled c-pawns."
+        "White: Push h4 and h5 to attack the g6-pawn, and use Qf4 to look at the weak dark squares on f6 and h6.",
+        "White: Use a rook on b1 to hold up Black's queenside development, and keep the king on d2 or e2 behind the central pawns.",
+        "Black: Trade with ...cxd4, then check with ...Qa5+ to disturb the d2-king and open the c-file for a rook.",
+        "Black: Develop with ...Bd7 or ...b6 and ...Bb7, and castle queenside if White's rooks have left the b-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:49:32.882Z"
@@ -44053,7 +44053,7 @@
     "name": "Vienna: Frankenstein-Dracula, 11.d3",
     "scid": "C27j",
     "analysis_json": {
-      "description": "The Frankenstein-Dracula variation is one of the sharpest and most chaotic lines in chess, leading to a tactical bloodbath. White wins the a8 rook for a knight, but the knight becomes trapped, giving Black immense compensation in the form of a massive development lead and a raging initiative. This opening is for fearless, calculating players who revel in wild, unbalanced positions and are comfortable navigating tactical minefields where a single misstep can be fatal for either side.",
+      "description": "The Frankenstein-Dracula earns its name. White has won a rook, but the knight that took it is stuck in the corner on a8 and will soon be captured. That leaves Black a rook for a bishop or knight behind, with a strong pawn centre and quick development in return. White's queen on d5 is short of squares and has to be careful. Black's king on d8 looks odd but is safer than it seems. Theory says Black has real compensation, and few positions are harder to play over the board.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -44096,10 +44096,10 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White: Consolidate the position, develop pieces (e.g., Be3, Nf3), and create an escape route for the trapped knight on a8.",
-        "Black: Use the development advantage to trap the a8-knight with ...Bb7 and launch a decisive attack against White's underdeveloped position.",
-        "White: Neutralize Black's attack, trade pieces, and aim to convert the material advantage in the endgame.",
-        "Black: Open central files for the rooks and use pawns (e.g., ...e4) to break open the position and target the white king."
+        "White: Meet ...Bb7 with a pawn thrust such as h4 to prepare Bg5, and bring the queen back to f3 before she gets trapped.",
+        "Black: Play ...Bb7 to attack the a8-knight and threaten ...Nd4, which uncovers the bishop on White's queen and also hits the b3-bishop and c2.",
+        "White: Get the king to safety and give up the a8-knight only for time or a pawn, since the extra exchange decides an endgame.",
+        "Black: Push ...f4 and ...e4 to open lines, and develop with ...Bg7 or ...Bh6 so that the h8-rook joins in."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:38:17.177Z"

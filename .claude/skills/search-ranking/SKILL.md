@@ -48,12 +48,17 @@ replaces that list a moment later. They must agree — see
   names carry moves, so "e4 c5" led with "QGA: 3.e4 c5" and never showed the
   Sicilian. `search/MoveIndex.js` (server) and `rankByMoves` in `localSearch.ts`
   (client) band it: the opening those moves reach, then lines that go on from it
-  (the last move may be half typed), then, when the moves leave the book, the
-  last opening on the way. `movesInQuery`, also on both sides, decides what
-  counts as moves. Moves no line starts with ("c5 e4") fall through to names,
-  and a transposition is not recognised. One move is still `searchByMove`, which
-  looks anywhere in the line. `move-search-parity.test.ts` pins the two halves
-  over the real openings.
+  (the last move may be half typed). Moves that can't alternate, because the
+  second is not one Black can begin with ("d4 c4", "d4 nf3 bf4"), are White's
+  own, and match lines where White plays them in that order. When a line leaves
+  the book the server gives the last opening on the way. **The client must not:
+  its slice is the most-played thousand, so a line missing from it is usually in
+  the book.** It returns nothing and the hook keeps the list it has until the
+  server answers. `movesInQuery`, also on both sides, decides what counts as
+  moves. Moves no line starts with ("c5 e4") fall through to names, and a
+  transposition is not recognised. One move is still `searchByMove`, which looks
+  anywhere in the line. `move-search-parity.test.ts` pins the two halves over
+  the real openings, and the client's over the slice it really holds.
 
 - **Style words match the style tags, through one table.** `STYLE_AXES` in
   `search/SearchConstants.js` is the taxonomy's "Search words" section in code:

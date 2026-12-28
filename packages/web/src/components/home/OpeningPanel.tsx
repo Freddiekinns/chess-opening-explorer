@@ -1,10 +1,11 @@
-import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpDown, ChevronDown, ChevronRight, Share2, Star } from 'lucide-react';
 import { ResultBar } from '../shared/ResultBar';
 import { StyleTags } from '../shared/StyleTags';
 import { levelEcho } from '../../lib/explorerStats';
 import { LEVEL_OPTIONS, type BandId } from '../../lib/lichessExplorer';
+import { pageComponent } from '../../lib/pageComponent';
 import type { PlanReference } from '../../lib/planReferences';
 import { numbered, replyName, type PanelTab } from '../../lib/boardLine';
 import {
@@ -16,8 +17,14 @@ import {
 } from '../../lib/boardPosition';
 import styles from './OpeningPanel.module.css';
 
-const PlansTab = lazy(() => import('./PlansTab'));
-const ResourcesTab = lazy(() => import('./ResourcesTab'));
+const PlansTab = pageComponent(() => import('./PlansTab'));
+const ResourcesTab = pageComponent(() => import('./ResourcesTab'));
+
+/** The other tabs' code, so that opening one doesn't wait for it. */
+export function preloadTabs() {
+  PlansTab.preload().catch(() => {});
+  ResourcesTab.preload().catch(() => {});
+}
 
 const TABS: { id: PanelTab; label: string }[] = [
   { id: 'moves', label: 'Next moves' },
@@ -489,6 +496,7 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
       <Link
         to={`/opening/${encodeURIComponent(opening.fen)}`}
         className={styles.fullPage}
+        data-full-page
         onClick={props.onFullPage}
       >
         <span>

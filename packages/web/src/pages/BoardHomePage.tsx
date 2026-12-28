@@ -1,5 +1,4 @@
 import React, {
-  lazy,
   Suspense,
   useCallback,
   useEffect,
@@ -21,7 +20,7 @@ import homeBoard from 'virtual:home-board';
 import type { Chess as ChessClass } from 'chess.js';
 import { ExplorerBoard, type MoveArrow } from '../components/home/ExplorerBoard';
 import { HomePicks, OtherOpenings } from '../components/home/HomePicks';
-import { OpeningPanel, StartPanel } from '../components/home/OpeningPanel';
+import { OpeningPanel, preloadTabs, StartPanel } from '../components/home/OpeningPanel';
 import { WaysOn } from '../components/home/WaysOn';
 import { PopularOpeningsGrid } from '../components/landing/PopularOpeningsGrid';
 import { SearchBar } from '../components/shared/SearchBar';
@@ -49,22 +48,30 @@ import {
 import {
   movesView,
   nameAt,
+  prefetchPosition,
+  prefetchReplies,
   shareText,
   useLastNamed,
   usePosition,
   type BoardOpening,
 } from '../lib/boardPosition';
+import { fetchResources } from '../lib/boardResources';
 import { sideOf, type Pick } from '../lib/homePicks';
 import { rankingBand } from '../lib/lichessExplorer';
+import { pageComponent } from '../lib/pageComponent';
 import type { PlanReference } from '../lib/planReferences';
 import { practiceLine, type PracticeLine } from '../lib/practiceLine';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
+import { mayPrefetch, whenIdle } from '../lib/staticData';
 import { levelLabel } from '../lib/styleProfile';
 import { buildSiteUrl, SITE_NAME } from '../lib/siteConfig';
 import styles from './BoardHomePage.module.css';
 
 // It needs chess.js, which isn't wanted on arrival.
-const PlayThrough = lazy(() => import('../components/detail/PlayThrough'));
+const PlayThrough = pageComponent(() => import('../components/detail/PlayThrough'));
+
+/** Resting on an opening this long is reading it, not stepping through. */
+const SETTLED_MS = 300;
 
 const START_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
 /** Arrows are for the moves people play; a sixth is a tangle. */
@@ -156,6 +163,20 @@ const BoardHomePage: React.FC = () => {
     [replayed, ply]
   );
   const lastNamed = useLastNamed(pathKeys, ply > 0 && position !== null && !opening);
+
+  // --- What the visitor is likely to ask for next, fetched while they read.
+  const boardShown = !phone || away;
+  useEffect(() => {
+    if (!position || !boardShown) return;
+    return whenIdle(() => prefetchReplies(position, view));
+  }, [position, view, boardShown]);
+  /** An opening's link, pointed at or pressed: its position, before the click. */
+  const onLikely = (e: React.SyntheticEvent) => {
+    const link = (e.target as HTMLElement).closest?.('a[href^="/opening/"]');
+    if (!link || link.hasAttribute('data-full-page')) return;
+    const linked = decodeURIComponent(link.getAttribute('href')!.slice('/opening/'.length));
+    prefetchPosition(positionKey(linked));
+  };
 
   const go = useCallback(
     (sans: string[], options: { side?: Side; ahead?: string[]; push?: boolean } = {}) => {
@@ -293,6 +314,25 @@ const BoardHomePage: React.FC = () => {
   useEffect(() => {
     if (canPractise && openingFen) prefetchTest(openingFen, testLevel(band));
   }, [canPractise, openingFen, band]);
+  // The tabs and practice, so that neither opens on "Loading".
+  const practisedMoves = opening?.moves;
+  useEffect(() => {
+    if (!up || !openingFen || !practisedMoves || !Chess || !mayPrefetch()) return;
+    let cancel = () => {};
+    const timer = setTimeout(() => {
+      cancel = whenIdle(() => {
+        preloadTabs();
+        fetchResources(openingFen).catch(() => {});
+        if (!canPractise) return;
+        PlayThrough.preload().catch(() => {});
+        void practiceLine(Chess, sansFromMoves(practisedMoves), side, band);
+      });
+    }, SETTLED_MS);
+    return () => {
+      clearTimeout(timer);
+      cancel();
+    };
+  }, [up, openingFen, practisedMoves, Chess, canPractise, side, band]);
   const practise = () => {
     trackEvent('playthrough_start');
     // Scrolled down a phone's panel, the board would go with it: nothing is
@@ -437,7 +477,12 @@ const BoardHomePage: React.FC = () => {
   const lastMove = ply > 0 ? replayed?.squares[ply - 1] : null;
 
   return (
-    <div className={`landing-page ${styles.page} ${away ? styles.up : ''}`}>
+    <div
+      className={`landing-page ${styles.page} ${away ? styles.up : ''}`}
+      onPointerOver={onLikely}
+      onPointerDown={onLikely}
+      onFocus={onLikely}
+    >
       <title>{seoTitle}</title>
       <meta name="description" content={seoDescription} />
       <link rel="canonical" href={canonicalUrl} />

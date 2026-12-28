@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useSyncExternalStore } from 'react';
 import type { Opening } from './localSearch';
 import type { BandId } from './lichessExplorer';
+import { hasStaticData, readStatic } from './staticData';
+import { SEARCH_SLICE, searchFile } from './staticFiles';
 
 /**
  * The locally held slice of the search index — one copy, for every surface.
@@ -30,7 +32,7 @@ import type { BandId } from './lichessExplorer';
  * the full index would be megabytes spent to improve a list that is replaced a
  * few hundred milliseconds later. The slice covers what people search for.
  */
-const SEARCH_INDEX_URL = '/api/openings/search-index?limit=1000';
+const SEARCH_INDEX_URL = `/api/openings/search-index?limit=${SEARCH_SLICE}`;
 
 /**
  * One slice per level ranked by (#205): the server swaps the band's games in
@@ -62,8 +64,12 @@ export function loadSearchIndex(band: BandId | null = null): Promise<void> {
   if (pending) return pending;
 
   const url = band ? `${SEARCH_INDEX_URL}&band=${band}` : SEARCH_INDEX_URL;
-  const request = fetch(url)
-    .then((response) => (response.ok ? response.json() : null))
+  const fromApi = () => fetch(url).then((response) => (response.ok ? response.json() : null));
+  const request = (
+    hasStaticData
+      ? readStatic<{ success: boolean; data: Opening[] }>(searchFile(band)).catch(fromApi)
+      : fromApi()
+  )
     .then((payload) => {
       if (!payload?.success || !Array.isArray(payload.data)) return;
       indexes.set(key, payload.data);

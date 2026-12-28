@@ -1,24 +1,14 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import type { Video } from '../../../../shared/src/types/video.js';
 import VideoGallery from '../detail/VideoGallery';
-import StudiesGallery, { type SearchLinks, type Study } from '../detail/StudiesGallery';
+import StudiesGallery from '../detail/StudiesGallery';
 import { VideoErrorBoundary } from '../shared/VideoErrorBoundary';
-import { fetchOpeningPage } from '../../lib/openingPage';
+import {
+  fetchResources,
+  resourcesIfLoaded,
+  type Resources,
+  type ShelfSource,
+} from '../../lib/boardResources';
 import styles from './OpeningPanel.module.css';
-
-interface Context {
-  source: 'position' | 'family' | 'none';
-  family?: { name: string } | null;
-}
-
-interface Resources {
-  videos: Video[];
-  videoContext?: Context | null;
-  courses?: ({ courses: Study[]; searchLinks?: SearchLinks | null } & Context) | null;
-}
-
-// Videos and Studies are two tabs on one answer.
-const cache = new Map<string, Resources>();
 
 interface ResourcesTabProps {
   fen: string;
@@ -26,29 +16,25 @@ interface ResourcesTabProps {
   kind: 'videos' | 'studies';
 }
 
-/** Videos or studies for the opening on the board, asked for when the tab is
- *  opened. The words for a family's shelf are the opening page's. */
+/** Videos or studies for the opening on the board. The page fetches them ahead,
+ *  so they are normally here when the tab is opened. The words for a family's shelf are the opening page's. */
 const ResourcesTab: React.FC<ResourcesTabProps> = ({ fen, name, kind }) => {
   const [answer, setAnswer] = useState<{ fen: string; data: Resources | null } | null>(null);
   const load = useCallback(() => {
-    if (cache.has(fen)) return;
+    if (resourcesIfLoaded(fen)) return;
     let live = true;
     setAnswer(null);
-    fetchOpeningPage(fen)
-      .then((response) => response.json())
-      .then((body) => {
-        if (!body?.success || !Array.isArray(body.data?.videos)) throw new Error('No page');
-        cache.set(fen, body.data);
-        if (live) setAnswer({ fen, data: body.data });
-      })
-      .catch(() => live && setAnswer({ fen, data: null }));
+    fetchResources(fen).then(
+      (data) => live && setAnswer({ fen, data }),
+      () => live && setAnswer({ fen, data: null })
+    );
     return () => {
       live = false;
     };
   }, [fen]);
   useEffect(load, [load]);
 
-  const data = cache.get(fen);
+  const data = resourcesIfLoaded(fen);
   if (!data) {
     return answer?.fen === fen ? (
       <p className={styles.note}>
@@ -64,7 +50,7 @@ const ResourcesTab: React.FC<ResourcesTabProps> = ({ fen, name, kind }) => {
     );
   }
 
-  const familyNote = (context: Context | null | undefined) =>
+  const familyNote = (context: ShelfSource | null | undefined) =>
     context?.source === 'family' &&
     context.family && (
       <p className={styles.note}>

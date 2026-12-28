@@ -22433,7 +22433,7 @@
     "name": "Alekhine: Modern, Main Line, 8.Nc3 O-O 9.Be3 Nc6 10.exd6 cxd6",
     "scid": "B05u",
     "analysis_json": {
-      "description": "This main line of the Alekhine Defense transitions from early provocation into a strategically complex and balanced middlegame. Black has successfully resolved the initial tension, creating a solid pawn structure and aiming to neutralize White's space advantage. The game often revolves around control of the open c- and d-files, with both sides maneuvering for subtle positional gains, making it ideal for players who appreciate deep strategic planning and understanding pawn structures.",
+      "description": "After a provocative start, this Alekhine has settled down into a sensible game. White has a bit more space, with pawns on c4 and d4, and Black has a solid position with every minor piece developed. Black took back on d6 with the c-pawn, which gives the rooks a half-open c-file and keeps the centre flexible. The key square is d5. White can push a pawn there to open the centre and chase the knight on c6. If Black gets a pawn there first, White's d-pawn is blocked, and White usually has to gain space on the queenside with c5 instead.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -22471,8 +22471,8 @@
         "Transformation of Pawn Structures"
       ],
       "common_plans": [
-        "White's Plan: Control the d-file with rooks (Rd1), exert pressure on the d6 pawn, and use the space advantage to prepare a queenside expansion with b4.",
-        "Black's Plan: Prepare the central break ...d5 to challenge White's center, control the open c-file with ...Rc8, and create queenside counterplay with moves like ...a5-a4."
+        "White: Push d5 while the pieces are ready for it, hitting the c6-knight and opening the centre, or play b3 first to keep c4 protected.",
+        "Black: Play ...d5 to stop White's centre, meet the c-pawn's advance with ...Nc4 or ...Nc8, and put pressure on d4 with ...Bf6 and ...Bxf3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:33:55.077Z"
@@ -123860,7 +123860,7 @@
     "name": "Sicilian: Dragon, 6.g3 Nc6 7.Nde2",
     "scid": "B70d",
     "analysis_json": {
-      "description": "This variation of the Sicilian Dragon is a highly positional and strategic approach for White, sidestepping the razor-sharp lines of the Yugoslav Attack. By playing 6.g3 and the subtle 7.Nde2, White aims for a maneuvering game, often establishing a Maroczy Bind-like structure to control the center and neutralize Black's powerful Dragon bishop. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outmaneuvering their opponents in complex middlegames.",
+      "description": "This is a calm way to meet the Dragon. Instead of castling queenside and storming the king, White puts a bishop on g2 and castles short. The knight's step back to e2 looks modest, but it avoids a trade that would help Black, and it keeps both knights ready to use the d5-square. Black gets the usual Dragon bishop on g7 and an easy, natural development. With both kings on the same side, there is no race. White tries to control the centre, and Black plays on the queenside.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -123902,8 +123902,8 @@
         "Knight Repositioning"
       ],
       "common_plans": [
-        "White: Establish a Maroczy Bind with c2-c4, control the d5-square, and use the g2-bishop to neutralize Black's g7-bishop. The knight on e2 often reroutes to f4.",
-        "Black: Complete development with ...Bg7 and ...O-O, challenge White's central grip with a timely ...d5 pawn break, and create counterplay on the queenside or along the c-file."
+        "White: Play Bg2 and O-O, then put a knight on d5, ideally with the other knight on f4 or c3 so that it can recapture there if Black trades.",
+        "Black: Finish development with ...Bg7 and ...O-O, then expand with ...Rb8 and ...b5 to chase the c3-knight and open the g7-bishop's diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:39:56.575Z"
@@ -130482,7 +130482,7 @@
       "chronos": "Sicilian: dragon, Yugoslav attack, 12.h4"
     },
     "analysis_json": {
-      "description": "The Yugoslav Attack with 12.h4 is one of the sharpest and most theoretically demanding battlegrounds in chess. It initiates a thrilling, do-or-die race where White launches a direct pawn storm against the Black king, while Black must generate a ferocious counterattack on the queenside, often involving the signature exchange sacrifice on c3. This opening is perfect for fearless, tactical players who thrive on concrete calculation, memorized theory, and navigating double-edged positions where a single tempo can be decisive.",
+      "description": "The kings are on opposite sides and both attacks are under way. White's h-pawn is heading for h5 to open a file in front of Black's king. Black has a queen on a5 and a rook on c8 pointing at White's king, with a famous trick in reserve: giving up a rook for the knight on c3 to wreck the pawns around the king. Black's bishop on g7 is both the best defender and the best attacker, so White is always looking to trade it off. Every move counts in positions like this.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -130523,10 +130523,10 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Advance the h-pawn (h4-h5) to open the h-file, sacrifice material to expose the Black king, and coordinate pieces for a decisive mating attack.",
-        "Black: Use the open c-file for a queenside counterattack, often initiated by the ...Rxc3 exchange sacrifice, to dismantle White's kingside and attack the White king.",
-        "White: Control the center and use the bishop pair (Bb3 and Be3) to support the kingside attack and restrict Black's pieces.",
-        "Black: Utilize the powerful 'Dragon' bishop on g7 to control the long diagonal, aiding in both the defense of the kingside and the queenside counter-punch."
+        "White: Open the h-file with h5, giving up the pawn if needed, and use Bh6 to trade off the bishop that protects Black's king.",
+        "Black: Play ...Ne5 and ...Nc4 to block the b3-bishop and hit the queen on d2, and look for the ...Rxc3 exchange sacrifice.",
+        "White: Step aside with Kb1, which sets up Nd5 with an attack on the queen on a5 from the queen on d2.",
+        "Black: Slow White's attack with ...h5, and when White offers a bishop trade on h6, reply ...Bh8 to keep the bishop that defends the king and aims at b2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:13:16.899Z"
@@ -137802,7 +137802,7 @@
     "name": "Sicilian: Scheveningen, Classical, Main Line, 9...Nc6 10.Qe1",
     "scid": "B85",
     "analysis_json": {
-      "description": "The Classical Scheveningen with 10.Qe1 represents a sophisticated and strategically rich battleground. White's plan is clear: prepare a powerful kingside attack, often initiated by the f4-f5 pawn push, using the queen's transfer to g3 or h4. Black maintains a solid, flexible pawn structure, aiming to absorb the initial pressure and launch a potent counterattack on the queenside or in the center. This opening is perfect for well-rounded players who enjoy complex, double-edged positions where deep strategic understanding and sharp tactical calculation are equally vital.",
+      "description": "In the Scheveningen, Black sets up a small, sturdy wall of pawns on d6 and e6 and waits behind it. White's queen move to e1 is the start of a well-known journey: from there it goes to g3 and points at Black's king. The pawns on e4 and f4 are ready to advance when the pieces are in place. Black isn't passive, though. With pawns on the queenside ready to go and a bishop coming to b7, Black puts pressure on e4 and hopes to strike back in the middle.",
       "style_tags": [
         "Strategic",
         "Tactical",
@@ -137842,8 +137842,8 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White: Prepare a kingside attack via the f4-f5 pawn push, often transferring the queen to g3 or h4. The goal is to create decisive threats against the Black king.",
-        "Black: Mount a counterattack on the queenside with the ...b5-b4 pawn advance, creating a minority attack and opening files for the rooks.",
+        "White: Bring the queen to g3 and the bishop to d3, then push e5 or f5 to open lines against Black's castled king.",
+        "Black: Trade with ...Nxd4, then play ...b5 and ...Bb7 to attack e4, with ...b4 in reserve to chase the c3-knight away from its defence.",
         "Black: Prepare the central pawn break ...d5 to challenge White's spatial advantage, open the position, and liberate Black's pieces."
       ],
       "version": "1.0",

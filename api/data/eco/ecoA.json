@@ -51160,7 +51160,7 @@
     "name": "English: Bremen, 3...g6",
     "scid": "A24",
     "analysis_json": {
-      "description": "The Bremen System within the English Opening is a highly strategic and system-based approach where both sides adopt a fianchetto setup, resembling a Reversed Closed Sicilian. The game revolves around subtle maneuvering and long-term plans, with White aiming to control the center with the e4-pawn and expand on the kingside, while Black seeks counterplay through the ...d5 pawn break or queenside expansion. This opening is perfect for positional players who enjoy a slow-burning, strategic battle and excel at understanding pawn structures and piece coordination.",
+      "description": "Both players have put a bishop on the long diagonal and a pawn on the fourth or fifth rank in the centre, and neither can easily open the game. White's pawns on c4 and e4 clamp down on d5, which makes that square a fine post for a knight. The cost is a weak spot of White's own on d4, where a Black knight would sit just as well. Most games are slow. White usually prepares f4 or b4, while Black plays for ...f5 or puts pieces on White's weak square.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -51202,10 +51202,10 @@
         "Reversed Sicilian themes"
       ],
       "common_plans": [
-        "White: Prepare and execute the f2-f4 pawn break to gain space and attack on the kingside.",
-        "Black: Prepare the ...d6-d5 pawn break to challenge White's central control.",
-        "White: Maneuver the b1-knight (via d2) or c3-knight (via e2) to support the center and kingside plans.",
-        "Black: Seek queenside counterplay with moves like ...a6 and ...b5 to create weaknesses in White's camp."
+        "White: Castle, play d3 and h3, then move the f3-knight to h4 or e1 so that the f-pawn can advance to f4.",
+        "Black: Develop with ...Nc6 and ...O-O, and put a knight on d4, where no white pawn can drive it away.",
+        "White: Settle a knight on d5 with Nd5, and gain queenside space with Rb1 and b4.",
+        "Black: Move the f6-knight to h5 or d7 and break with ...f5, or prepare ...b5 with ...a6 and ...Rb8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:06:43.171Z"
@@ -69372,7 +69372,7 @@
     "name": "English: Symmetrical, 5.Nf3 e5 6.a3",
     "scid": "A37r",
     "analysis_json": {
-      "description": "This variation of the Symmetrical English leads to a highly strategic and nuanced game. Black's 5...e5 breaks the symmetry to fight for the center, creating a reversed Botvinnik structure, while White's 6.a3 is a key prophylactic move preparing for queenside expansion with b4. The resulting middlegame is a complex battle of plans, ideal for patient, strategic players who excel at maneuvering and understanding pawn structures.",
+      "description": "Black has broken the symmetry with ...e5, setting up pawns on c5 and e5 that take a firm hold of the d4-square. The drawback is that no black pawn can easily defend d5, and White will try to put a knight there. White's quiet 6.a3 prepares b4, attacking the c5-pawn from the side and opening the b-file. Play is slow, and neither side has an obvious way to force matters. Black finishes developing and usually looks to the kingside, while White works on the other wing.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -69413,10 +69413,10 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White aims for queenside expansion with b2-b4, often after playing d3, to challenge Black's c5-pawn and open lines.",
-        "White seeks to control the key d4-square, often preparing to occupy it with a knight.",
-        "Black solidifies the center with ...d6, controls the d5-square, and develops with ...Nge7 and ...0-0.",
-        "Black looks for counterplay against White's plans, sometimes involving an ...f5 pawn push to challenge White's central grip."
+        "White: Prepare b4 with d3 and Rb1 to attack the c5-pawn and open the b-file for the rook.",
+        "White: Castle, then aim for the d5-square by rerouting the f3-knight to e3, so that two knights fight for it.",
+        "Black: Develop with ...Nge7, ...O-O and ...d6, which protects the c5-pawn and keeps a firm grip on d4.",
+        "Black: Slow White's queenside play with ...a5, then prepare ...f5 after castling to gain space on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T15:02:29.520Z"
@@ -115954,7 +115954,7 @@
       "scid": "Benko Gambit: Zaitsev, Nescafe Frappe Attack"
     },
     "analysis_json": {
-      "description": "The Nescafe Frappe Attack is a highly aggressive and sharp sideline in the Benko Gambit where White prioritizes immediate initiative and a direct attack over positional considerations. By developing the bishop to c4, White puts instant pressure on Black's kingside, aiming for a quick tactical knockout. This opening is perfect for dynamic players who enjoy seizing the initiative and navigating complex, double-edged positions from the very first moves.",
+      "description": "The Nescafe Frappe Attack is a sideline with a memorable name and a serious point. White doesn't try to keep an extra pawn. Instead, the knight has jumped to b5, deep in Black's position, where no black pawn can chase it. Add a bishop on c4 aimed at f7 and there are real threats, mostly based on pushing the centre pawns to open lines. Black hasn't developed the kingside yet, so careless moves are punished quickly. If Black gets castled safely, the queenside pawns and the half-open a-file give good play.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -115996,10 +115996,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White: Push e4-e5 to open the center for an attack, target the f7-square, and use the active Nb5 to create threats against Black's king.",
-        "Black: Play ...g6 and ...Bg7 to challenge White's central control, neutralize the active white pieces, and generate counterplay on the queenside using the open a- and b-files.",
-        "White: Complete development with Nf3 and O-O, preparing to coordinate all pieces for a decisive assault on the kingside.",
-        "Black: Carefully coordinate pieces to defend against White's threats, aiming to trade off White's most dangerous attackers and transition into a favorable endgame with an extra pawn on the queenside."
+        "White: Push e5 and follow up with d6, which opens the c4-bishop's line to f7 and prepares a knight check on c7.",
+        "Black: Play ...g6, ...Bg7 and ...O-O to get the king safe, then use the half-open a-file and the g7-bishop's long diagonal for counterplay.",
+        "White: Play Nf3 and O-O first if the attack isn't ready, and use a rook on e1 to support the e5 push.",
+        "Black: Be careful with ...Nxe4, because a white queen on e2 then attacks the knight and lines up with the king on e8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:17:11.229Z"

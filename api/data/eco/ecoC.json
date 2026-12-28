@@ -51745,7 +51745,7 @@
       "icsbot": "Keres Variation, KGD "
     },
     "analysis_json": {
-      "description": "The Keres Variation is a sharp and theoretically demanding line where both sides fight for central control and the initiative. Black's advanced e4-pawn cramps White's position but also becomes a target, leading to a dynamic and tactical struggle. This opening is suited for well-prepared, tactical players who are comfortable navigating complex, concrete variations where a single misstep can be decisive.",
+      "description": "In the Falkbeer Black answers the King's Gambit with a gambit of the same kind, giving up the d-pawn to plant a pawn on e4. That pawn gets in the way of White's development. White's knight move to d2, Paul Keres' choice, attacks the pawn with a second piece. It's practical, but the knight blocks the bishop on c1 and the queen's view down the file. Black can trade the pawn off for easy play or push it further to cause trouble. The game is about level.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -51788,8 +51788,8 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White: Challenge and eliminate the e4-pawn (e.g., with c3), complete development, and use the open f-file for an attack.",
-        "Black: Maintain the e4-pawn as a cramping influence, develop pieces quickly to attack White's center and king (e.g., ...Bc5, ...Bg4), and exploit any tempo loss by White."
+        "White: Take on e4 with the d-pawn if allowed, trade pieces, and use the extra d5-pawn. After ...exd3, recapture with the bishop and develop quickly.",
+        "Black: Play ...exd3 and ...Nxd5 to win the pawn back with active pieces, or push ...e3 to hem in White's queenside at the cost of a pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:17:28.824Z"
@@ -77501,7 +77501,7 @@
       "icsbot": "Nikitin Gambit, Ponziani "
     },
     "analysis_json": {
-      "description": "The Nikitin Gambit is a fiercely aggressive and tactical branch of the Ponziani Opening, where White sacrifices a knight for a powerful initiative and a dangerous attack. This line leads to incredibly sharp, unbalanced positions that demand precise calculation and a love for complications. It is perfectly suited for audacious, attacking players who thrive in chaotic battles and are willing to take significant risks for a decisive result.",
+      "description": "This is a sharp branch of the old Ponziani, in which White's pieces have rushed forward before the rest are developed. The queen on a4 and the bishop on b5 press on Black's knight at c6, while Black's queen in the centre attacks the knight on e5. Both sides have something loose, so the next few moves need care. The pawn on e4 cramps White and makes castling less comfortable. With good moves Black has slightly the better of it.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -77545,10 +77545,10 @@
         "Queen-side Pressure"
       ],
       "common_plans": [
-        "White: Sacrifice the e5 knight (e.g., after ...Nge7; 7. Qxe4 Qxe5 8. Bxc6+), open lines with a3 and b4, and use the active queen and bishop to attack Black's king.",
-        "White: Maintain pressure on the c6-knight and a7-pawn to restrict Black's development, aiming to overwhelm Black with rapid piece activity before they can consolidate.",
-        "Black: Accept the sacrificed material, carefully defend against White's immediate threats, and aim to consolidate the position by developing pieces (like ...Nge7) and challenging White's queen.",
-        "Black: Seek to trade queens to neutralize White's attack, aiming to convert the material advantage in a more favorable endgame."
+        "White: Support the e5-knight with f4. If Black takes en passant, recapture with the knight and castle to use the half-open f-file.",
+        "White: After ...Nge7, trade knights with Nxc6, castle, and open the centre with d3 or d4 to go after the e4-pawn and use the e-file.",
+        "Black: Defend with ...Nge7, which protects the other knight and renews the attack on e5, then develop with ...Bd7 and get ready to castle queenside.",
+        "Black: Take en passant if White plays f4, then check with ...Qe6+, so that White must either move the king or retreat the bishop to e2 and ease the pressure on c6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:57:00.238Z"
@@ -95638,7 +95638,7 @@
       "chronos": "Evans gambit: compromised defence, Paulsen variation"
     },
     "analysis_json": {
-      "description": "The Evans Gambit, Compromised Defense is a hyper-sharp and tactical battle where White sacrifices a pawn for a massive lead in development and a dangerous initiative. The resulting positions are incredibly complex and double-edged, demanding precise calculation from both sides. This opening is ideal for aggressive, daring players who enjoy seizing the initiative and launching fierce attacks from the very first moves.",
+      "description": "The Compromised Defence is what happens when Black accepts everything the Evans Gambit offers. Black is two pawns ahead, and in return White has castled and brought out the queen, both knights and both bishops, while most of Black's queenside is still asleep. The pawn on e5 keeps Black tied up, and the bishop on a3 presses down on the knight at e7. It's one of the great romantic positions of the nineteenth century. With accurate defence Black can hold the balance, but White's moves are much easier to find.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -95683,8 +95683,8 @@
         "Central Dominance"
       ],
       "common_plans": [
-        "White aims to use the Ba3 to prevent Black from castling and developing, pile pressure on the f7-pawn, and use the open lines for a decisive attack before Black can consolidate the extra material.",
-        "Black's plan is to survive the initial storm by carefully defending, neutralizing White's most active pieces through trades, and eventually untangling their position to make their extra pawn(s) count in the long run."
+        "White: Bring the rooks to d1 and e1, play Nd5 to challenge the e7-knight, and keep the e5-pawn in place to stop Black freeing the position with ...d6.",
+        "Black: Castle, or push ...b5 to give back a pawn and gain time to develop with ...Rb8 and ...Bb7. Trading on c3 or d5 also cuts down the attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:27:39.739Z"
@@ -131845,7 +131845,7 @@
       "eco_js": "Ruy Lopez: Open Variations, Classical Defense, Main Line"
     },
     "analysis_json": {
-      "description": "The Open Ruy Lopez is a sharp and dynamic response to the Spanish Game, where Black immediately challenges the center by capturing the e4 pawn. This leads to open, tactical positions where precise calculation and understanding of the initiative are paramount. It's an excellent choice for players who enjoy complex, concrete battles and are not afraid to engage in a theoretical debate from the early stages.",
+      "description": "In the Open Ruy Lopez Black takes the pawn on e4 instead of defending e5, and the game becomes a contest of active pieces. White has won the pawn back and now has one on e5 that takes space on the kingside. Black has a proud knight on e4, supported by the pawn on d5. White will try to drive that knight away or trade it, and Black will try to keep the pieces working before the slightly loose pawns become a problem. White has a small edge.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -131886,10 +131886,10 @@
         "Piece Activity vs. Pawn Structure"
       ],
       "common_plans": [
-        "White: Develop the knight via Nbd2-f1-g3 to challenge Black's e4-knight and control the center, often followed by pressure on the e-file.",
-        "Black: Solidify the d5-pawn, complete development with O-O, and prepare counterplay with the ...f5 pawn break or by challenging White's e5-pawn.",
-        "White: Use the space advantage to restrict Black's pieces and prepare a kingside attack.",
-        "Black: Create queenside counterplay by targeting the b3-bishop and expanding with the a-pawn."
+        "White: Challenge the e4-knight with Nbd2. If it's traded, recapture and aim the pieces at the kingside behind the e5-pawn.",
+        "Black: Castle and support the e4-knight with ...f5, or use ...Nc5 to go after the b3-bishop, trading a piece that presses on d5.",
+        "White: Aim for a knight on d4, where it attacks e6 and c6, but only when Black can't reply ...Nxe5 with a strong attack. Playing Nbd2 first is safer.",
+        "Black: Break with ...d4 when the pieces are ready for it, or expand with ...c5 after moving the c6-knight, so that the queenside pawns become mobile."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:27:03.113Z"
@@ -132439,7 +132439,7 @@
       "chronos": "Ruy Lopez: open, 9...Be7, 10.Re1"
     },
     "analysis_json": {
-      "description": "This is a classical and highly strategic variation of the Open Spanish, representing a main-line battle of ideas. White's 10.Re1 is a flexible, prophylactic move that prepares to bolster the center and reroute the f3-knight, aiming for a long-term spatial and positional advantage. The resulting middlegames are complex and maneuvering, revolving around control of the d5-square and the e-file, making it ideal for patient, strategic players who enjoy accumulating small advantages.",
+      "description": "With 10.Re1 White puts the rook opposite the knight on e4 and gets ready to attack it with f3. Black normally castles and lets White get on with it. That leads to one of the most famous ideas in the Open Ruy Lopez. If White plays the knight to d4 at once, Black can ignore the threats and take the pawn on e5, giving up a piece for a fierce attack. White can also choose a quieter path, but either way both sides need to know what they are doing.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -132480,10 +132480,10 @@
         "Struggle for the e-file"
       ],
       "common_plans": [
-        "White: Maneuver the knight from f3 via d2 to f1 and then to g3 or e3 to challenge Black's central control. Prepare a queenside expansion with a3 and b4. Use the Re1 to support the e5 pawn and control the e-file.",
-        "Black: Solidify the center with moves like ...O-O and ...f5. Develop counterplay by challenging the e5 pawn. Reroute the c6-knight to a better square, often via b8 to d7, to support the d5-pawn.",
-        "White: Create pressure on the d5-pawn by coordinating the Bb3 and a knight on c4.",
-        "Black: Seek active counterplay on the kingside, sometimes involving a ...g5 push if White's knight goes to g3."
+        "White: Play Nbd2 to question the e4-knight. If Black retreats it, bring the d2-knight to the kingside with Nf1 and Ng3. Once the e4-knight has gone, the e1-rook supports the e5-pawn.",
+        "Black: Castle, and answer Nd4 with the Breslau idea ...Nxe5. If White's f-pawn then attacks the e4-knight, play ...Bd6 and give the knight up for an attack on the king.",
+        "White: Go for Nd4, attacking c6 and e6 at the same time, and push f3 to win space or the e4-knight if Black isn't prepared.",
+        "Black: Play ...Qd7 and ...Rd8 to back up the d5-pawn, and use ...Nc5 to trade off the b3-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:30:22.715Z"
@@ -139127,7 +139127,7 @@
       "icsbot": "Kevitz Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Re3 Variation is a modern and flexible response to the fearsome Marshall Attack. While Black still gets significant compensation for the gambit pawn via a powerful kingside initiative, White's 14. Re3 aims to blunt the attack by controlling the third rank and preparing to swing the rook to the kingside for defense. This leads to an incredibly sharp, complex, and theory-heavy battle, ideal for tactical players who can navigate double-edged positions and appreciate subtle defensive resources.",
+      "description": "In the Marshall Attack Black gives up a pawn for a lasting attack on White's king. White's reply in this line is practical: trade the strong knight on d5, then drop the rook back to e3, where it covers the third rank and keeps an eye on the kingside. Black has two bishops pointed at White's king, while White's queenside pieces haven't moved. White is a pawn up, but Black's activity makes up for it, and many games end in a draw after long theoretical lines.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -139170,10 +139170,10 @@
         "Converting an Extra Pawn"
       ],
       "common_plans": [
-        "White: Use the rook via Re3-g3 or Re3-h3 to defend the kingside, consolidate the position, and aim to convert the extra pawn in the endgame.",
-        "Black: Continue the kingside assault with moves like ...Qh4, ...f5, and ...Rg8, aiming to exploit White's exposed king before the position can be stabilized.",
-        "White: Create counterplay against Black's extended queenside pawns or in the center with the d-pawn.",
-        "Black: Maintain pressure at all costs, preventing White from untangling and making the extra pawn count."
+        "White: Meet ...Qh4 with h3, keep the rook on the third rank to defend, and catch up with Nd2 and Nf3.",
+        "Black: Play ...Qh4 to hit the h2-pawn together with the d6-bishop, then ...Qf4 to keep up the pressure on the dark squares around White's king.",
+        "White: Return the rook to e5 or e1 when it's attacked, develop with Nd2, and trade queens when possible, since the extra pawn matters more in an endgame.",
+        "Black: Develop with ...Bf5 to control the b1-h7 diagonal and bring a rook to e8 to contest the e-file, or leave the bishop at home and push the f-pawn to chase the e3-rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:07:24.160Z"

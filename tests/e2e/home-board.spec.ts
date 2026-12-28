@@ -174,6 +174,27 @@ test.describe('phone', () => {
     await expect(page).toHaveURL(/\/analyse$/);
   });
 
+  test('how the position scores shows on arrival, above the tabs', async ({ page }) => {
+    await page.goto(`${HOME}#e4-e5-Nf3-Nc6-Bc4-white`);
+    const panel = page.getByTestId('opening-panel');
+    const nav = page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
+    const white = panel.getByText(/^White \d+%$/);
+    await expect(white).toHaveCount(1);
+    for (const [width, height] of [
+      [375, 667],
+      [390, 664],
+      [360, 640],
+    ]) {
+      await page.setViewportSize({ width, height });
+      const top = async (it: typeof white) => (await it.boundingBox())!.y;
+      expect(await top(white)).toBeLessThan(await top(page.getByRole('tablist')));
+      // And the moves still start on the first screen.
+      expect(await top(panel.getByRole('button', { name: /^3\.\.\./ }).first())).toBeLessThan(
+        (await top(nav)) - 20
+      );
+    }
+  });
+
   test('the board opens from its button, ready to play on, and Discover is home', async ({
     page,
   }) => {

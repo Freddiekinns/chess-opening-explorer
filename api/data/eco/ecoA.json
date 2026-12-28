@@ -54462,7 +54462,7 @@
     "name": "English: Closed, 5.d3 d6 6.Rb1",
     "scid": "A26",
     "analysis_json": {
-      "description": "The Closed English with 6.Rb1 is a subtle and highly strategic system where White prepares for queenside expansion. By moving the rook off the a1-h8 diagonal and preparing the b2-b4 pawn push, White aims to gain space and create long-term pressure. This opening leads to a complex, maneuvering game, ideal for patient, strategic players who enjoy accumulating small advantages and understanding deep positional concepts.",
+      "description": "The Closed English with 6.Rb1 is a patient system in which White plays on the queenside. The rook leaves the long diagonal, where Black's bishop on g7 could bother it, and supports a push of the b-pawn. White wants to gain space there and chase the knight from c6. Black usually answers on the other side of the board by advancing the f-pawn. The centre stays closed for a while, so both players have time to arrange their pieces.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -54504,9 +54504,9 @@
       ],
       "common_plans": [
         "White: Prepare and execute the b2-b4-b5 pawn push to gain queenside space, open the b-file, and challenge the c6-knight.",
-        "White: Control the center and the key d5-square, often rerouting the knight from c3 to e2 to support the position.",
-        "Black: Initiate a kingside counterattack, typically with moves like ...f5, to distract White from their queenside ambitions.",
-        "Black: Prepare a central pawn break with ...d5 to challenge White's control and open lines for their pieces."
+        "White: Keep a grip on d5 with the c4-pawn, the g2-bishop and the c3-knight, and put a knight there when Black can't easily drive it away.",
+        "Black: Play ...f5 with the knight on e7 or f6, castle, and push on with ...g5 and ...f4 to attack the king.",
+        "Black: Slow White down with ...a5, which makes the b-pawn's advance harder to arrange, or prepare ...d5 with ...Nge7 and ...Be6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T09:50:25.702Z"
@@ -121128,7 +121128,7 @@
     "name": "Benoni: 6.Nf3 g6 7.Bf4 Bg7 8.Nd2",
     "scid": "A61",
     "analysis_json": {
-      "description": "This variation, known as the Taimanov Attack or Knight's Tour Attack, is a sophisticated and strategic system for White against the Modern Benoni. By maneuvering the knight with 8.Nd2, White aims to control the crucial e4-square, restrain Black's queenside counterplay, and slowly build up a central space advantage. The game becomes a tense, maneuvering battle where White's positional pressure is pitted against Black's dynamic potential, making it ideal for strategic players who enjoy complex, long-term planning.",
+      "description": "White uses a slow but purposeful plan against the Modern Benoni. The knight goes back to d2 so that it can jump to c4, where it joins the bishop on f4 in attacking the pawn on d6. From d2 the knight also supports a push of White's e-pawn. Black has to react to the threat, either by chasing the bishop with the knight or by castling and seeking activity. White keeps a space advantage in the centre, while Black relies on active pieces and queenside play.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -121169,8 +121169,8 @@
         "The fight for the e4-square"
       ],
       "common_plans": [
-        "White: Prepare and execute the e2-e4 pawn push, often supported by f2-f3. Reroute the d2 knight to control key squares (e.g., e4, b3). Use the central space advantage to restrict Black's pieces.",
-        "Black: Create queenside counterplay with ...a6 followed by ...b5. Challenge White's central ambitions with moves like ...O-O and ...Re8. Seek active squares for the knights to disrupt White's setup."
+        "White: Send the knight to c4 to attack d6 together with the f4-bishop, then support the centre with e4 and play a4 to hold up Black's queenside pawns.",
+        "Black: Hit the f4-bishop with ...Nh5, or castle and use the half-open e-file with ...Re8. Then prepare ...b5 with ...a6, which also drives a knight from c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:46:26.275Z"
@@ -152757,7 +152757,7 @@
     "name": "Dutch: Ilyin-Zhenevsky, 8.b4",
     "scid": "A97",
     "analysis_json": {
-      "description": "The 8.b4 variation against the Ilyin-Zhenevsky system creates a sharp, double-edged struggle. White immediately challenges Black on the queenside, seeking a space advantage and control of the c5 square, while Black continues with their primary plan of a central break with ...e5 and a subsequent kingside attack. This opening is perfect for strategic players who thrive in complex, dynamic positions where both sides pursue clear but opposing plans on different wings of the board.",
+      "description": "White answers the Ilyin-Zhenevsky set-up by expanding on the queenside at once. The pawn on b4 takes space and prepares to open lines there while Black's queen is on its way to the kingside. Black's natural plan is to push the e-pawn, and when the centre pawns are traded the bishop on e7 can hit the b4-pawn. White tends to stand a little better thanks to the extra space, but Black's attacking plan is easy to understand and can be dangerous.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -152796,8 +152796,8 @@
         "Prophylaxis against counterplay"
       ],
       "common_plans": [
-        "White: Play Bb2 and a4 to clamp down on the queenside, control the c5-square, and restrain Black's central ambitions.",
-        "Black: Prepare and execute the ...e5 pawn break, often followed by transferring the queen to the kingside (Qh5) to launch an attack."
+        "White: Gain space with a4 and b5, place the bishop on b2 or a3, and open the queenside before Black's attack is ready.",
+        "Black: Prepare ...e5 with ...Nc6 or ...Nbd7, then swing the queen to h5. The move ...a5 also asks the b4-pawn a question."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:17:50.229Z"

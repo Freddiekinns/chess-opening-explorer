@@ -889,7 +889,7 @@
     "moves": "1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 exf3 5. Nxf3 Qd6",
     "name": "Blackmar-Diemer Gambit Accepted: Holwell Defense",
     "analysis_json": {
-      "description": "The Holwell Defense is a rare and provocative response to the Blackmar-Diemer Gambit, characterized by the early queen move 5...Qd6. This choice immediately challenges White's central ambitions, leading to a sharp, tactical, and often unorthodox battle where the initiative is paramount. It is best suited for creative, risk-taking players who enjoy surprising their opponents and navigating complex, double-edged positions from the very first moves.",
+      "description": "Black takes the pawn in the Blackmar-Diemer Gambit and then makes an unusual queen move. From d6 the queen can support the e-pawn or drop back if attacked, and it leaves the c8-bishop free to come out. The drawback is that White can chase it with a knight or a bishop and gain time. White is a pawn down and needs quick development and pressure to make up for it. The position is unclear, and White does have some play for the pawn.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -930,8 +930,8 @@
         "Initiative"
       ],
       "common_plans": [
-        "White aims for rapid development (Bc4, Bg5, O-O) to launch a kingside attack, often by exploiting the black queen to gain tempi.",
-        "Black seeks to consolidate, challenge for the e5-square, and create counterplay against White's center, sometimes preparing for queenside castling."
+        "White: Gain time against the queen with Ne5 and Bf4 or with Nb5, then develop with Bc4 and castle to use the half-open f-file.",
+        "Black: Take away White's knight jump to b5 with ...a6, then develop with ...Nc6 or ...g6 and ...Bg7 and keep the extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:02:45.929Z"
@@ -79213,7 +79213,7 @@
     "name": "Semi-Slav: Moscow, Main Line",
     "scid": "D43v",
     "analysis_json": {
-      "description": "The Moscow Variation of the Semi-Slav is a deeply strategic and complex opening where White trades the bishop pair for central space and a lead in development. By playing Bxf6, White aims to exploit Black's slightly misplaced queen and build pressure, often preparing the e3-e4 pawn break. Black, in return, gains the long-term advantage of the two bishops and adopts a solid fianchetto setup with ...g6, leading to a tense maneuvering game. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and understanding the nuances of pawn structure and piece activity.",
+      "description": "White castles before starting anything in this Moscow line of the Semi-Slav, and Black is about to place the bishop on g7. Black has two bishops where White has a bishop and an extra knight, but one of them, on c8, is still stuck behind the pawns on c6 and e6. White has a lead in development and a pawn ready to advance to e4. The usual question is whether Black can free the position with a pawn break before White uses that extra time.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -79255,8 +79255,8 @@
         "Controlling Key Squares"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to open the center and challenge Black's setup. Use the semi-open c-file with Rc1 to pressure the queenside. Restrict the power of Black's fianchettoed bishop.",
-        "Black: Complete development with ...Bg7 and ...O-O, creating a solid defensive structure. Prepare the ...e5 counter-break to challenge White's central control and liberate the bishop pair. Use the g7-bishop to exert long-range pressure on White's center."
+        "White: Push e4, then e5 to gain time against the f6-queen, or answer ...e5 with d5. Bring a rook to c1 on the half-open c-file.",
+        "Black: Play ...Bg7 and castle, then break with ...e5 or ...c5 to open lines for the two bishops. The queen can step back to e7 to support this."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:30:16.749Z"

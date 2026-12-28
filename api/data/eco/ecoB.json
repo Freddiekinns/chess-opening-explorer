@@ -117614,7 +117614,7 @@
     "name": "Sicilian: Richter-Rauzer, 7.Qd2 Nxd4",
     "scid": "B63b",
     "analysis_json": {
-      "description": "The Richter-Rauzer with 7...Nxd4 is a sharp and theoretically dense battleground within the Sicilian Defense. By immediately trading a knight for a knight, Black clarifies the central situation, forcing White's queen to the d4-square. This often leads to highly dynamic positions with opposite-side castling, where White launches a fierce kingside pawn storm and Black seeks counterplay on the queenside and along the c-file. This opening is perfect for ambitious, well-prepared players who thrive in complex, double-edged tactical skirmishes.",
+      "description": "Black simplifies early in this Richter-Rauzer line by trading a pair of knights. White takes back with the queen, which lands on a strong central square, where Black no longer has a knight to chase it away. White will usually castle queenside next, so the rook and queen both bear down on the pawn on d6. Black has a slightly easier position to handle with fewer pieces on the board, but has to defend for a while. White has a small, steady advantage.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -117655,10 +117655,10 @@
         "Control of the d-file"
       ],
       "common_plans": [
-        "White: Castle queenside and launch a kingside pawn storm with g4-h4-g5 to attack the Black king.",
-        "Black: Castle kingside and create a queenside counterattack with moves like ...a6 and ...b5, utilizing the semi-open c-file.",
-        "White: Maintain control of the d-file and the d5-square, often using it as an outpost for a knight.",
-        "Black: Neutralize White's light-squared bishop, either by forcing a trade or by breaking the pin with ...Be7 and preparing to challenge it."
+        "White: Recapture with Qxd4, castle queenside to press on the d6-pawn, and then advance the kingside pawns with f4 or h4.",
+        "Black: Play ...Be7, castle, and seek queenside play with ...a6 and ...b5. The queen can go to a5 to look at White's king.",
+        "White: Develop with Be2 or Bc4 and keep the d-file pressure, so that ...d5 is hard to achieve.",
+        "Black: Develop with ...Bd7 and ...Bc6 to press on the e4-pawn, and use ...h6 to question the g5-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:08:51.481Z"
@@ -141666,7 +141666,7 @@
     "name": "Sicilian: Najdorf, 6.g3 Bg4",
     "scid": "B91e",
     "analysis_json": {
-      "description": "This variation of the Najdorf Sicilian represents a sophisticated strategic duel. White's 6.g3 signals an intention to fianchetto the bishop and play a more positional game, but Black's immediate 6...Bg4 challenges this plan, provoking White and creating dynamic imbalances. The resulting positions are less about raw tactical attacks and more about nuanced maneuvering, pawn structure subtleties, and the fight for initiative, making it ideal for strategic players who enjoy complex, double-edged middlegames.",
+      "description": "Black meets the quiet fianchetto system in the Najdorf with a cheeky bishop move. By attacking White's queen, the bishop on g4 invites White to push the f-pawn, and that pawn then blocks the long diagonal where White's own bishop was going. The cost is time, since Black's bishop has to retreat straight away. White can use the extra move to gain space on the kingside. White is slightly better, but the usual plans no longer apply.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -141706,8 +141706,8 @@
         "Light-square vs. Dark-square Battle"
       ],
       "common_plans": [
-        "White: Complete the kingside fianchetto with Bg2, control the d5-square, often after playing f3, and prepare for a central or queenside expansion.",
-        "Black: Develop harmoniously after retreating the bishop (e.g., to d7 or e6), prepare the ...b5 pawn break for queenside counterplay, and challenge White's control of the center, often with a timely ...e5."
+        "White: Play f3 to chase the bishop, then expand with the g-pawn and Be3 on the kingside instead of settling for a quiet fianchetto.",
+        "Black: Drop the bishop to d7 when chased, develop with ...Nc6 and ...g6 or ...e6, and gain queenside space with ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:09:03.643Z"
@@ -144530,7 +144530,7 @@
     "name": "Sicilian: Najdorf, 6.f4 Nbd7 7.Be2",
     "scid": "B93d",
     "analysis_json": {
-      "description": "This variation of the Najdorf Sicilian introduces a sharp and complex struggle. White's 6.f4 signals aggressive intentions, aiming to clamp down on the center with an e4-e5 push and prepare for a kingside attack. Black's flexible 6...Nbd7 response prepares to challenge White's central control and develop counterplay, often leading to strategically rich middlegames where understanding pawn breaks and piece coordination is paramount. This line suits players who enjoy a dynamic, double-edged battle with long-term strategic depth.",
+      "description": "White's pawn on f4 makes this Najdorf line more aggressive than the usual bishop to e2. The plan is to castle, bring pieces to the kingside and then push the e-pawn. Black has developed the knight to d7, where it helps control e5 and c5, and still has to decide how to place the kingside. The quickest solution is to strike with the e-pawn before White castles, while a slower one is to fianchetto on g7. White has a small lead in development.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -144573,10 +144573,10 @@
         "Exploiting the d5 square"
       ],
       "common_plans": [
-        "White: Prepare and execute the e4-e5 pawn break, often supported by Qf3, to open lines for a kingside attack.",
-        "Black: Launch a queenside minority attack with ...b5-b4 to undermine White's central control and create weaknesses.",
-        "Black: Prepare a central break with ...e5 to challenge White's main plan directly, often after careful preparation.",
-        "White: Maintain central tension, restrict Black's development, and slowly build up pressure on the kingside and in the center."
+        "White: Castle, support the centre with Bf3 or Be3, and push e5 when Black's king is still in the middle.",
+        "Black: Expand with ...b5 and ...Bb7 to press on the e4-pawn, and push ...b4 when it drives the c3-knight from its defence.",
+        "Black: Break with ...e5 at once to challenge the f4-pawn and gain a foothold in the centre, or play ...g6 and ...Bg7 first.",
+        "White: Meet ...g6 with Be3 and Qd2, keeping the option of castling on either side."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:24:14.287Z"

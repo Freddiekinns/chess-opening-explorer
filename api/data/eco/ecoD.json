@@ -28672,7 +28672,7 @@
     "name": "Slav: Exchange, 8.Bd3 Main Line, 12.Rac1",
     "scid": "D14l",
     "analysis_json": {
-      "description": "The Exchange Slav leads to a highly symmetrical and solid position, epitomizing a strategic, technical chess battle. The game revolves around accumulating small advantages, with play often centering on control of the open c-file and subtle piece maneuvering. This opening is ideal for patient, positional players who excel in quiet positions, understand prophylactic thinking, and are comfortable grinding out a win in the middlegame or a favorable endgame.",
+      "description": "Nobody plays the Exchange Slav to frighten anyone. Both pairs of bishops have gone, the pawns match, and the one open file is shared by both sides. White has a small lead in time, having already put a rook on it. That can be enough to keep Black under mild pressure, especially if White follows up with the b-pawn on the queenside. Black's position has no real weakness, and sensible moves keep the balance. Many games end in a draw, but a patient player can still outplay an opponent here.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -28715,8 +28715,8 @@
       ],
       "common_plans": [
         "For White, the main plan is to control the c-file, often doubling rooks, and prepare a queenside minority attack with b4-b5 to create a weakness on c6. Knights are often rerouted (e.g., Nf3-e1-d3) to support the queenside or challenge for the e5 square.",
-        "For Black, the goal is to neutralize White's pressure on the c-file by contesting it with their own rooks (e.g., ...Rfc8). Black seeks to improve their pieces, often with maneuvers like ...Nd7-b6, and may prepare the ...e5 pawn break to challenge White's central space.",
-        "Both sides must play with precision and patience, as a single tempo or small inaccuracy can be decisive. The game frequently transitions into a roughly equal endgame where superior technique wins the day."
+        "For Black, the goal is to neutralise White's pressure on the c-file by contesting it with their own rooks (e.g., ...Rfc8). Black seeks to improve their pieces, often with manoeuvres like ...Nd7-b6, and may prepare the ...e5 pawn break to challenge White's central space.",
+        "Black: Put a knight on a5, and if White pushes b4, hop into c4, where it blocks the c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:04:14.385Z"
@@ -33428,7 +33428,7 @@
       "icsbot": "Mareschall Variation, Slav; Lasker Variation "
     },
     "analysis_json": {
-      "description": "The Lasker Variation of the Czech Slav is a solid and strategic system where Black prioritizes piece coordination and long-term plans over immediate confrontation. The key move 6...Na6 prepares to challenge White's central control by rerouting the knight to b4 or c7, supporting a future queenside expansion with ...b5. This opening leads to a maneuvering game, ideal for patient, positional players who enjoy accumulating small advantages and understanding subtle piece placement.",
+      "description": "Instead of the usual 6...e6, Black develops the queen's knight to the edge of the board. It isn't staying there. The knight is on its way to b4, a square White weakened by playing a4, and from b4 it helps the bishop on f5 to control the light squares around c2 and d3. White takes the pawn back on c4, castles and builds up for e4. Black's idea is sensible but slow, and White gets a slightly bigger advantage than in the main line.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -33469,10 +33469,10 @@
         "White's central space advantage"
       ],
       "common_plans": [
-        "Black: Reroute the knight via ...Na6-b4 to pressure d4 or ...Na6-c7 to support a ...b5 push, followed by completing development and challenging the center.",
-        "White: Develop with Bxc4 and O-O, control the center, and try to neutralize Black's Bf5 bishop, often with moves like Nh4 or by preparing a central advance.",
-        "Black: Prepare and execute the ...e5 pawn break to dissolve White's central control and open the position for Black's pieces.",
-        "White: Prevent or neutralize Black's queenside counterplay (...b5) and use the central space advantage to build pressure or launch a kingside attack."
+        "Black: Settle the knight on b4, where no pawn can easily chase it, and use it with the f5-bishop to guard the light squares near White's queen.",
+        "White: Develop with Bxc4 and O-O, control the centre, and try to neutralise Black's Bf5 bishop, often with moves like Nh4 or by preparing a central advance.",
+        "Black: Finish development with ...e6 and ...Be7, castle, and look for the ...c5 break later.",
+        "White: After castling, put the queen on e2 and push e4 to win space and shut out the f5-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:29:53.077Z"
@@ -86729,7 +86729,7 @@
     "name": "Semi-Slav: Meran, Wade, 9.a3",
     "scid": "D47m",
     "analysis_json": {
-      "description": "The Wade Variation with 9.a3 is a subtle and strategic approach against the Meran setup. White's key idea is to prevent Black's typical ...b4 counterplay, securing the c3-knight and preparing a solid central advance with e4. This leads to a complex, maneuvering game where both sides fight for central control and the initiative, often revolving around Black's potential ...c5 or ...e5 pawn breaks. It suits players who enjoy deep strategic planning and accumulating small advantages rather than immediate tactical fireworks.",
+      "description": "In the Meran, Black's b-pawn usually runs on to b4 and pushes White's knight away from c3. White's quiet 9.a3 is there to discourage that. The knight can stay put and support the move e4 when White is ready for it. The cost is a tempo, and Black can use it to protect the b-pawn with ...a6 and get ready for the freeing push ...c5, which also opens the diagonal for the bishop on b7. The game is slower than the main lines of the Meran but still full of life, and there is less theory to learn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -86770,10 +86770,10 @@
         "Queenside Pawn Play"
       ],
       "common_plans": [
-        "White: Prepare the e3-e4 pawn advance, control the center, and restrict Black's counterplay.",
-        "Black: Complete development and prepare the liberating ...c5 or ...e5 pawn breaks.",
-        "White: Use the a3 move to prepare a queenside expansion with b4.",
-        "Black: Utilize the long diagonal for the b7-bishop to create pressure on White's center and kingside."
+        "White: Castle and play e4, with e5 to follow, driving the f6-knight away from the kingside.",
+        "Black: Play ...a6 to protect b5, then ...c5 to challenge d4 and open the b7-bishop's diagonal.",
+        "White: Expand with b4 to take control of c5 and make Black's freeing break harder.",
+        "Black: If White clamps down on c5, switch to ...Bd6 and ...e5, or hit the b4-pawn with ...a5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:10:21.514Z"

@@ -49,6 +49,7 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
     band,
     setBand,
     setFacet,
+    prefetchFilters,
     clear,
     loadMore,
     retry,
@@ -83,7 +84,12 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
         <p className="section-subtitle">{subtitle}</p>
       </div>
 
-      <div className="filters-container">
+      <div
+        className="filters-container"
+        onPointerEnter={prefetchFilters}
+        onPointerDown={prefetchFilters}
+        onFocus={prefetchFilters}
+      >
         {isMobile ? <FilterSheet {...controlProps} /> : <FilterBar {...controlProps} note={note} />}
       </div>
 

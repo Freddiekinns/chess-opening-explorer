@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { parsePlan, type ParsedPlan, type PlanReference } from '../../lib/planReferences';
+import { whenIdle } from '../../lib/staticData';
 import { CommonPlans } from './CommonPlans';
 import { PlansDiagram } from './PlansDiagram';
 import styles from './PlansWithDiagram.module.css';
@@ -23,6 +24,25 @@ interface PlansWithDiagramProps {
 
 /** Hovering waits this long, so reading across the text doesn't flicker the board. */
 const HOVER_DELAY_MS = 200;
+
+/** Checking one opening's plans against its position is 20–100 ms of work on a
+ *  laptop and several times that on a phone, so it's kept, and can be done early. */
+const read = new Map<string, ParsedPlan>();
+function readPlan(fen: string, raw: string): ParsedPlan {
+  const key = `${fen}\n${raw}`;
+  let plan = read.get(key);
+  if (!plan) read.set(key, (plan = parsePlan(fen, raw)));
+  return plan;
+}
+
+/** Reads plans while the browser is idle, one at a time so none of it is felt. */
+export function readPlansAhead(fen: string, plans: string[]): void {
+  if (plans.length === 0) return;
+  whenIdle(() => {
+    readPlan(fen, plans[0]);
+    readPlansAhead(fen, plans.slice(1));
+  });
+}
 
 /**
  * Common plans beside a diagram of the position (#228). On desktop the diagram
@@ -50,7 +70,7 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
 }) => {
   const parsed = useMemo(() => {
     const byRaw = new Map<string, ParsedPlan>();
-    for (const raw of plans) byRaw.set(raw, parsePlan(fen, raw));
+    for (const raw of plans) byRaw.set(raw, readPlan(fen, raw));
     return byRaw;
   }, [fen, plans]);
 

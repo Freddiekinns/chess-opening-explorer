@@ -74,6 +74,18 @@ const PlayThrough = pageComponent(() => import('../components/detail/PlayThrough
 const SETTLED_MS = 300;
 
 const START_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
+
+/** A shared line needs the rules, then its position. Asked for as this file
+ *  loads, or each would wait for the page to draw first. */
+const arrivedOn = decodeLine(window.location.hash).sans;
+if (arrivedOn.length > 0) {
+  import('chess.js')
+    .then(({ Chess }) =>
+      prefetchPosition(positionKey(replayLine(Chess, arrivedOn).fens.slice(-1)[0]))
+    )
+    .catch(() => {});
+}
+
 /** Arrows are for the moves people play; a sixth is a tangle. */
 const MAX_ARROWS = 5;
 const MIN_ARROW_SHARE = 0.025;
@@ -315,24 +327,23 @@ const BoardHomePage: React.FC = () => {
     if (canPractise && openingFen) prefetchTest(openingFen, testLevel(band));
   }, [canPractise, openingFen, band]);
   // The tabs and practice, so that neither opens on "Loading".
-  const practisedMoves = opening?.moves;
   useEffect(() => {
-    if (!up || !openingFen || !practisedMoves || !Chess || !mayPrefetch()) return;
+    if (!up || !opening || !Chess || !mayPrefetch()) return;
     let cancel = () => {};
     const timer = setTimeout(() => {
       cancel = whenIdle(() => {
-        preloadTabs();
-        fetchResources(openingFen).catch(() => {});
+        preloadTabs(opening);
+        fetchResources(opening.fen).catch(() => {});
         if (!canPractise) return;
         PlayThrough.preload().catch(() => {});
-        void practiceLine(Chess, sansFromMoves(practisedMoves), side, band);
+        void practiceLine(Chess, sansFromMoves(opening.moves), side, band);
       });
     }, SETTLED_MS);
     return () => {
       clearTimeout(timer);
       cancel();
     };
-  }, [up, openingFen, practisedMoves, Chess, canPractise, side, band]);
+  }, [up, opening, Chess, canPractise, side, band]);
   const practise = () => {
     trackEvent('playthrough_start');
     // Scrolled down a phone's panel, the board would go with it: nothing is

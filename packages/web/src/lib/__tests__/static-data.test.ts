@@ -184,6 +184,18 @@ describe('the search slice', () => {
   });
 });
 
+describe('a Discover view', () => {
+  it('is asked for once, and again after a failure', async () => {
+    const { readStaticBrowse } = await import('../staticData');
+    answer = missing;
+    expect(await readStaticBrowse('browse/x.json')).toBeNull();
+    answer = () => json({ success: true, items: [] });
+    expect(await readStaticBrowse('browse/x.json')).toMatchObject({ items: [] });
+    await readStaticBrowse('browse/x.json');
+    expect(asked).toHaveLength(2);
+  });
+});
+
 describe('browseFile', () => {
   const view = { style: null, family: null, band: null, sort: 'popular', page: 1 };
   it('names one file for each view the build makes', () => {

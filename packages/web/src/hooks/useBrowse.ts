@@ -2,10 +2,10 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import type { StyleProfile } from '../lib/styleProfile';
 import type { StatsWindow } from '../lib/statsWindow';
-import { rankingBand, type BandId } from '../lib/lichessExplorer';
+import { RANKABLE_BANDS, rankingBand, type BandId } from '../lib/lichessExplorer';
 import { BROWSE_PAGE_SIZE } from '../lib/browsePage';
 import { firstBrowseIfLoaded, loadFirstBrowse } from '../lib/firstBrowse';
-import { readStaticBrowse, staticBrowseFile } from '../lib/staticData';
+import { mayPrefetch, readStaticBrowse, staticBrowseFile } from '../lib/staticData';
 import { useMyLevel } from './useMyLevel';
 
 /**
@@ -182,6 +182,18 @@ export function useBrowse() {
     fetchPage(pageRef.current + 1, true);
   }, [fetchPage]);
 
+  /** Someone is going for the filters: a click on a style or a level is likely
+   *  next. A family isn't fetched ahead, being one of thirty-two. */
+  const prefetchFilters = useCallback(() => {
+    if (!mayPrefetch()) return;
+    const view = { style, family, band, sort, page: 1 };
+    const next = [
+      ...(family ? [] : facets.style.map(({ value }) => ({ ...view, style: value }))),
+      ...RANKABLE_BANDS.map(({ id }) => ({ ...view, band: rankingBand(id) })),
+    ];
+    for (const file of next.map(staticBrowseFile)) if (file) void readStaticBrowse(file);
+  }, [style, family, band, sort, facets.style]);
+
   const retry = useCallback(() => {
     fetchPage(1, false);
   }, [fetchPage]);
@@ -231,6 +243,7 @@ export function useBrowse() {
     band,
     setBand,
     setFacet,
+    prefetchFilters,
     clear,
     loadMore,
     retry,

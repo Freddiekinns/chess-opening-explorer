@@ -20,9 +20,12 @@ import styles from './OpeningPanel.module.css';
 const PlansTab = pageComponent(() => import('./PlansTab'));
 const ResourcesTab = pageComponent(() => import('./ResourcesTab'));
 
-/** The other tabs' code, so that opening one doesn't wait for it. */
-export function preloadTabs() {
-  PlansTab.preload().catch(() => {});
+/** The other tabs' code, and the plans read, so that opening one doesn't wait. */
+export function preloadTabs({ fen, common_plans }: BoardOpening) {
+  PlansTab.preload()
+    .then(() => import('../detail/PlansWithDiagram'))
+    .then(({ readPlansAhead }) => readPlansAhead(fen, common_plans))
+    .catch(() => {});
   ResourcesTab.preload().catch(() => {});
 }
 

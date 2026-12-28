@@ -59535,7 +59535,7 @@
       "chronos": "KGA: Silberschmidt gambit"
     },
     "analysis_json": {
-      "description": "The Silberschmidt Gambit is one of the sharpest and most chaotic lines in all of chess, representing a tactical minefield where both sides play with fire. Black aggressively challenges White's setup, creating immediate threats against the exposed white king at the cost of their own king safety. This opening is for fearless, calculating players who thrive on wild complications and are willing to embrace high-risk, double-edged positions from the very first moves.",
+      "description": "King's Gambit games can get messy, and this one is messy even by those standards. White has lost the right to castle, Black's queen is on h4, and a black pawn on f3 is stuck deep in White's position. In exchange White has a huge centre, a knight on e5 and a bishop on c4 both aimed at f7. Black's knight on h6 is there to protect that point. Nothing is stable here. Black has slightly better chances with careful play, and careful play isn't easy.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -59579,10 +59579,10 @@
         "Material Imbalance vs. Attack"
       ],
       "common_plans": [
-        "White aims to consolidate the king's position (often with Rg1), neutralize Black's queen, and use the powerful Ne5 and central pawn majority to launch a counterattack.",
-        "Black's primary plan is to maintain relentless pressure on the white king using the h4-queen, the open g-file, and quick development, often sacrificing more material to fuel the attack.",
-        "White often tries to exchange queens to defuse the attack and transition into a better endgame, leveraging the extra central pawn.",
-        "Black seeks to prevent White from developing harmoniously, using moves like ...d5 to blast open the center and create more tactical possibilities."
+        "White: Bring out the knight with Nc3 and aim for d5, where it attacks c7. If ...d6 hits the e5-knight first, reroute it with Ne5-d3-f4, so that the queen guards the d4-pawn before the other knight goes in.",
+        "Black: Open White's king with ...fxg2+, then give another check on h3 with the queen.",
+        "White: When the e5-knight is attacked, bring it back to d3, where it helps to defend the king and can go on to f4.",
+        "Black: Attack the e5-knight with ...d6 or ...Nc6, since it's White's best piece."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:20:34.260Z"
@@ -93938,7 +93938,7 @@
       "ct": "Italian Game, Evans Gambit"
     },
     "analysis_json": {
-      "description": "The Fontaine Countergambit is a rare and audacious response to the Evans Gambit, where Black immediately challenges White's flank attack with a counter-gambit of their own. This leads to an incredibly sharp, tactical, and often chaotic battle where both sides fight for the initiative from the earliest moves. It is an opening for daring, creative players who are comfortable with unbalanced positions and thrive on complex calculation.",
+      "description": "White offers the b-pawn, and Black replies by offering one too. It's a cheerful idea, and it takes both players out of the Evans Gambit theory on move four. After White captures on b5 Black can take on b4, so no one stays a pawn ahead for long. The trouble is the pawn on e5. White gains time with c3 and d4 and gets the big centre an Evans player dreams of, without having paid for it. White is clearly better, but it may be a new problem to solve at the board.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -93980,8 +93980,8 @@
         "Provocation"
       ],
       "common_plans": [
-        "White typically accepts the challenge with 5.Bxb5, aiming to use the open lines and extra tempo to develop an attack, often involving a quick d2-d4 push to seize the center.",
-        "Black seeks to justify the pawn sacrifice by generating rapid counterplay, often using the open b-file for the rook, challenging White's bishop, and creating threats against White's king before they can consolidate."
+        "White: Take with 5.Bxb5, then play c3 to hit the bishop once it has captured on b4, and build the centre with d4.",
+        "Black: Take on b4 to keep material level, drop the bishop back when the c-pawn attacks it, and develop with ...Nge7 and castling. The b-file is open for the rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:19:39.995Z"

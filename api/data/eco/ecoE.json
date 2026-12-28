@@ -34360,7 +34360,7 @@
     "name": "Nimzo-Indian: Romanishin, 6.Nxd4 O-O",
     "scid": "E20",
     "analysis_json": {
-      "description": "This modern and dynamic variation of the Nimzo-Indian sees Black immediately challenge White's fianchetto setup. The resulting positions are open and strategically complex, revolving around the critical d4-square and active piece play. It's an excellent choice for sophisticated players who appreciate subtle positional struggles and creating counter-chances rather than engaging in purely tactical brawls.",
+      "description": "The Romanishin is a Nimzo-Indian for White players who like Catalan bishops. White hasn't moved the e-pawn at all and puts the king's bishop on g2, happy to accept doubled c-pawns if Black takes on c3. Black has castled and removed White's centre pawn from d4. With ...d5 coming, the position opens up and pieces start to clash. White's bishop will be strong on its long diagonal. Black has quicker development and no weak points, so the chances are close to equal.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -34401,9 +34401,9 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White: Solidify the center with Bg2, prepare the e2-e4 pawn break, and control the long diagonal.",
-        "Black: Challenge the d4-knight with moves like ...Nc6 or ...d5, utilize the open c-file for the rook, and develop the queenside bishop to b7.",
-        "White: Use the a-pawn (a3) to blunt the b4-bishop's influence and prepare queenside expansion.",
+        "White: Play Bg2, exchange pawns if Black pushes ...d5, and use the bishop's long diagonal to press on b7.",
+        "Black: Challenge the d4-knight with moves like ...Nc6 or ...d5, use the open c-file for the rook, and develop the queenside bishop to b7.",
+        "White: Unpin with Bd2 if you'd like to avoid doubled pawns, or hit the b4-bishop with Qb3.",
         "Black: Place a knight on e4 to challenge White's central control and create tactical possibilities."
       ],
       "version": "1.0",
@@ -75283,7 +75283,7 @@
     "name": "King's Indian: Averbakh, 6...Na6 7.Qd2 e5",
     "scid": "E73s",
     "analysis_json": {
-      "description": "This variation of the Averbakh System is a sophisticated and strategically complex response to White's solid setup. Black's unusual 6...Na6 prepares to challenge the center, and the immediate 7...e5 thrust creates a tense battle for central control where long-term planning is paramount. This opening is ideal for deep strategic players who enjoy maneuvering and understanding complex pawn structures, rather than engaging in immediate, wide-open tactical brawls.",
+      "description": "White's Averbakh system is a careful way to meet the King's Indian. The bishop on g5 makes Black's usual kingside play awkward, because the knight on f6 is pinned as soon as the e-pawn moves. Black goes ahead with ...e5 anyway. If White closes the centre, the knight on a6 gets a fine post on c5, where it attacks e4. White has a little more space and hasn't said yet where the king will go. The game starts slowly and often turns on who gets a pawn break in first.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -75323,10 +75323,10 @@
         "Queenside vs. Kingside Play"
       ],
       "common_plans": [
-        "White: Close the center with d5, aiming for a space advantage and a kingside attack, often initiated by f2-f4.",
-        "White: Castle queenside to create an imbalanced game with mutual wing attacks.",
-        "Black: Undermine White's central pawn chain with the ...c5 pawn break.",
-        "Black: Reroute the Na6 to c7 to support the center and prepare to challenge White's control."
+        "White: Close the centre with d5, aiming for a space advantage and a kingside attack, often initiated by f2-f4.",
+        "White: Protect e4 with Qc2 or f3 when ...Nc5 comes, and consider castling queenside to attack with the h-pawn.",
+        "Black: After d5, settle the knight on c5 and play ...a5 so that White can't chase it with the b-pawn.",
+        "Black: Step out of the pin with ...Qe8, then move the f6-knight and prepare ...f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:12:41.903Z"
@@ -104620,7 +104620,7 @@
     "name": "Catalan Opening: Closed",
     "added": "Feb 2025",
     "analysis_json": {
-      "description": "This line of the Closed Catalan marks a critical turning point where White directly challenges Black's solid setup with the central thrust 10. e4. White aims to seize the initiative and open lines for the powerful fianchettoed bishop, transforming a quiet strategic battle into a more dynamic and complex struggle. This opening is ideal for strategic players who enjoy building long-term pressure and are adept at timing a central break to convert their positional advantage into a tangible attack.",
+      "description": "White has built up patiently and now plays the move the whole Catalan set-up was heading for. With e4 the centre comes under real tension, and if pawns are exchanged, the bishop on g2 gets the open diagonal it was put there for. Black has kept a solid position and has a bishop on b7 facing the other way down the same line. The pawn on c6 blocks it, which is why Black needs to get ...c5 in. If that works, the game is about equal. If not, Black stays cramped.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -104662,8 +104662,8 @@
         "Restricting Black's development"
       ],
       "common_plans": [
-        "White: Open the center via e4xd5 or after ...dxe4, activate the g2-bishop, control the e-file, and exert pressure on Black's queenside.",
-        "Black: Neutralize the Catalan bishop, challenge White's central control (often via ...c5), complete development, and seek counterplay against White's extended center."
+        "White: Open the centre via e4xd5 or after ...dxe4, activate the g2-bishop, control the e-file, and exert pressure on Black's queenside.",
+        "Black: Take on e4 and, once a knight recaptures, play ...c5 at once to open the b7-bishop's diagonal and challenge d4. Don't swap knights on e4 first: that brings White's queen to e4, and ...c5 would then leave the b7-bishop hanging."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:15:03.918Z"

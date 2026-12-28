@@ -121173,7 +121173,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...a6, 9.f4 b5 10.Nxc6",
     "scid": "B67l",
     "analysis_json": {
-      "description": "This variation of the Richter-Rauzer is a fiercely sharp and double-edged battle, epitomizing the spirit of the Sicilian Defense. White's plan is a direct kingside assault, fueled by the f4 pawn break, while Black immediately counters with a queenside expansion. The line is defined by opposite-side castling, leading to a tactical race where precise calculation and a feel for the initiative are paramount. It is perfectly suited for aggressive, tactical players who enjoy complex, high-stakes positions and are comfortable navigating chaos.",
+      "description": "White has just taken the knight on c6, and Black takes back with the bishop. That exchange clears up the position in this Rauzer. Black gets a fine bishop looking at the pawn on e4, and White gains time to go forward in the centre. Neither king is quite comfortable: White's has Black's pawns coming at it, and Black's hasn't left e8. White would like to open things up at once with e5. Black needs one or two calm moves to finish developing and then has a good share of the play.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -121215,10 +121215,10 @@
         "Black's Bishop Pair"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with g4-g5 to open lines against the Black king, often repositioning the queen (e.g., Qe1-h4) for a decisive attack.",
-        "Black: Use the bishop pair and queenside pawn majority to create a powerful counterattack against the White king, often starting with ...b4 to disrupt White's setup.",
-        "White: Control the d5-square and use the open c-file to pressure Black's position.",
-        "Black: Solidify the kingside defenses while methodically advancing on the queenside, aiming to create decisive threats before White's attack breaks through."
+        "White: Play Qe3 or Bd3, then break with e5 before Black has castled.",
+        "Black: Recapture with 10...Bxc6 and play ...Be7 first, then use ...b4 to drive the c3-knight away from the defence of e4.",
+        "White: Exchange on f6 when Black must retake with the g-pawn, then attack the pawns around Black's king with f5.",
+        "Black: Play ...Be7 and hold back from castling until White commits. The half-open c-file is ready for a rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:25:38.141Z"
@@ -121779,7 +121779,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Nyezhmetdinov Attack is one of the sharpest and most uncompromising lines in the entire Sicilian Defense, leading to a ferocious, double-edged battle. White immediately trades the light-squared bishop to shatter Black's kingside pawn structure, aiming for a direct attack. This opening is a pure tactical brawl, ideal for aggressive players who excel at calculation, seizing the initiative, and navigating extreme complications where king safety is a constant concern for both sides.",
+      "description": "This is one of the sharper lines of the Sicilian, with both kings open to attack. White gives up a bishop for the knight on f6 to spoil Black's pawns. After Black recaptures with the g-pawn, Black's king has no good shelter on the kingside, and White can push the f-pawn to put pressure on the pawns in the centre. Black gets something back: two bishops, the g-file for a rook, and a cluster of pawns covering the important centre squares. White has castled queenside, and Black's pawns there are already advancing towards the king. White's attack is usually the easier one to play.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -121823,8 +121823,8 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "White aims to exploit the weakened Black kingside after the typical ...gxf6 recapture, often preparing a kingside pawn storm with g4-g5 or using the f-file for an attack.",
-        "White will maneuver pieces, particularly the knights and queen, to create direct threats against the Black king.",
+        "White: After ...gxf6, push f5 to put pressure on e6, and use Qh6 to stop Black's king from settling.",
+        "White: Step to b1 with the king, and when ...b4 comes, move the c3-knight to e2, from where it can head for the centre or the kingside.",
         "Black's primary plan is a swift queenside counterattack, using the b-pawn (...b4) to harass White's knight and king, often supported by ...a5-a4.",
         "Black will use the newly opened g-file and the bishop pair (after ...gxf6) to generate counterplay and defend against White's threats."
       ],
@@ -150465,7 +150465,7 @@
     "name": "Sicilian: Najdorf, Poisoned Pawn, Main Line",
     "scid": "B97r",
     "analysis_json": {
-      "description": "The Poisoned Pawn is the ultimate high-stakes gambit, representing one of the sharpest and most theoretically demanding lines in chess. Black audaciously captures the b2-pawn, accepting a perilous position and a major lag in development in exchange for material and counter-attacking chances. This opening is the domain of fearless, tactical players who excel at navigating chaos, calculating concrete variations, and defending under immense pressure.",
+      "description": "The Poisoned Pawn is about as risky as respectable openings get. Black's queen has taken the pawn on b2 and now sits on a3, a long way from home, while most of Black's other pieces haven't moved. White has open lines, a rook on the b-file and a king on e8 to aim at. Even so, nobody has shown a forced win. Black has an extra pawn, a solid centre and good chances of holding on if the next few moves are right. It's an opening you play only after serious preparation.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -150511,8 +150511,8 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White: Use the development lead and open f-file to launch a decisive attack against the black king, often with pieces like Be3, Be2, and rooks on the b and f-files. The primary goal is to checkmate or win back material with interest before Black can consolidate.",
-        "Black: Survive the initial storm by finding precise defensive moves. Aim to untangle the queenside, challenge White's central control, and eventually leverage the extra pawn in an endgame. The queen on a3 is a key piece, both a target and a source of counterplay against White's queenside."
+        "White: Break with e5 at once, while Black's king is still in the centre, or play Be2 and castle first to bring a rook to the open f-file.",
+        "Black: Play ...Be7 and castle as fast as possible. Meet e5 by taking on it, and use the a3-queen to harass the knight on c3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:54:52.413Z"

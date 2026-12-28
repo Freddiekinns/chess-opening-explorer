@@ -3498,7 +3498,7 @@
       "icsbot": "Grosshans Defense, BDG "
     },
     "analysis_json": {
-      "description": "The Grosshans Defence is a rare and passive response to the aggressive Blackmar-Diemer Gambit. By playing 3...Bd7, Black avoids the sharpest theoretical lines but often concedes a comfortable initiative and development lead to White. This opening is suited for unorthodox players who wish to steer the game into little-known territory, hoping to outmaneuver their opponent from a slightly passive but playable position.",
+      "description": "The Blackmar-Diemer player wants Black to grab a pawn and suffer for it. The Grosshans doesn't refuse exactly, but it stays flexible: the bishop goes to d7, ready to step up to c6 and guard the pawn on e4. It looks clumsy, and it does block the queen's view of d4. White can turn the game into a gambit with f3, or just take the pawn back with the knight and have a little more space with no risk at all. If White does insist on the gambit, Black can ignore the offer and strike in the centre with ...e5.",
       "style_tags": [
         "Gambit",
         "Unorthodox",
@@ -3538,8 +3538,8 @@
         "Unorthodox Strategy"
       ],
       "common_plans": [
-        "White: Play f3, develop rapidly with Nf3 and Bc4, and launch a kingside attack using open files.",
-        "Black: Consolidate the position, complete development with ...Nf6 and ...e6, and try to neutralize White's initiative to leverage the extra pawn later."
+        "White: Take on e4 with the knight for a small, safe plus. Or play f3 and offer the pawn, developing fast with the king's knight and Bc4 if Black accepts.",
+        "Black: If White offers the pawn with the f-pawn's advance, hit back with ...e5 to open the centre, or accept and develop solidly with ...Nf6 and ...e6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:15:43.880Z"
@@ -88948,7 +88948,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Blumenfeld Variation is one of the sharpest and most theoretically demanding lines in chess, characterized by White's audacious knight sacrifice on b5. This gambit immediately ignites a tactical firestorm, leading to incredibly complex and double-edged positions where concrete calculation and deep preparation are paramount. This opening is perfect for fearless, tactical players who enjoy navigating chaos and fighting for the initiative at all costs.",
+      "description": "This is the Meran at its most tangled. White's knight has taken on b5, where a pawn can capture it, but White's pawn on e5 is attacking Black's knight on f6 at the same moment. So nobody is really giving up a piece. They are swapping blows, and when the dust settles the material is close to equal. What remains is an open position in which Black has strong centre pawns and White has the safer king. It takes some courage, and some study, from both players.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -88991,10 +88991,10 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "White aims to use the open lines and advanced e-pawn to generate a decisive attack against the Black king, often before Black can consolidate the extra piece.",
-        "Black's primary goal is to survive the initial onslaught, neutralize White's initiative, and convert the material advantage in the middlegame or endgame.",
-        "White often continues the attack with moves like Bg5 or Qf3, putting immediate pressure on Black's underdeveloped position.",
-        "Black must find precise defensive moves, often involving returning some material, to untangle their pieces and launch a counterattack against White's exposed king."
+        "White: After ...axb5, take the knight on f6 with the e-pawn, castle, and aim at Black's king, which has lost some of its cover.",
+        "Black: Take on b5, and when White takes on f6, recapture with the g-pawn or bring out the queen. The pawns on d4 and e6 give a strong centre.",
+        "White: If Black plays 11...Nxe5, take back with the f3-knight. After ...axb5, use Qf3 or the bishop's check on b5 to disturb the king.",
+        "Black: Check with ...Bb4+ to finish developing with tempo, and push ...e5 when it's safe to support the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:21:49.160Z"

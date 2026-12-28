@@ -71534,7 +71534,7 @@
     "name": "QGD: Ragozin, Westphalia, 7.Qc2",
     "scid": "D38j",
     "analysis_json": {
-      "description": "The Westphalia variation of the Ragozin Defense, marked by 5...Nbd7, leads to a strategically complex and rich middlegame. By exchanging on d5 and playing 7.Qc2, White aims to control the crucial e4-square and prepare for a central expansion, while Black seeks to counter with the ...c5 pawn break, creating pressure on the queenside and challenging White's central grip. This opening is perfect for strategic players who enjoy maneuvering and fighting for subtle positional advantages in a semi-open position.",
+      "description": "Black pins one knight and White pins the other in this active branch of the Queen's Gambit. The early exchange on d5 has fixed the centre and removed the pawn on e6, so Black's bishop on c8 can come out once the knight on d7 moves. White's queen move to c2 supports the knight on c3 and keeps watch over e4, the square Black's own knight would love to reach. Black can choose between a solid game with castling and a sharper one that chases the bishop from g5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -71574,7 +71574,7 @@
       ],
       "common_plans": [
         "White: Control the critical e4-square, often with a setup involving e3 and Bd3. Put pressure on Black's d5-pawn and prepare to challenge for control of the c-file.",
-        "Black: Execute the ...c5 pawn break to undermine White's central control and activate the queenside pieces. Neutralize the pin on the f6-knight and complete development."
+        "Black: Strike with ...c5, or chase the bishop with the kingside pawns, starting with ...h6, and then settle a knight on e4 to add pressure on the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:52:05.761Z"
@@ -99074,7 +99074,7 @@
       "chronos": "QGD: Tartakower variation"
     },
     "analysis_json": {
-      "description": "The Tartakower Defense is a highly respected and solid system against the Queen's Gambit, aiming to solve the problem of the light-squared bishop with ...b6. This specific variation, featuring the central exchange, leads to a strategically complex middlegame where Black accepts a central pawn on d5. The game revolves around the long-term struggle over this pawn—a source of both strength and weakness—making it ideal for patient, strategic players who excel at piece maneuvering and subtle positional play.",
+      "description": "So much has been traded in this Tartakower that both sides can see where the game is going. Black has a pawn on d5 and a bishop on e6 that stands guard over it, and will play ...c5 soon to use the queenside pawns. White has a rook on the c-file and hopes those pawns become targets when they advance. It's an old argument: are Black's centre pawns strong because they control space, or weak because no pawn protects them? The answer is a bit of both, and the game is level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -99116,10 +99116,10 @@
         "Transition to a favorable endgame"
       ],
       "common_plans": [
-        "White's plan is to blockade and pressure the d5 pawn, control the c-file (often with a rook lift like R1c2-e2), and create queenside pressure with a minority attack (b4).",
-        "Black's plan is to use the d5 pawn to support active pieces, challenge control of the c-file with ...Rc8, and generate counterplay on the kingside or through the center.",
-        "Both sides maneuver carefully, aiming to provoke weaknesses before committing to a decisive plan, often leading to a complex endgame.",
-        "Black develops the light-squared bishop to b7 or a6, solidifies the queenside with ...a5, and prepares to use the e-file for the rook."
+        "White: Press on the c-file against c7, and after ...c5 decide whether to take there and attack the pawn that recaptures.",
+        "Black's plan is to use the d5 pawn to support active pieces, challenge control of the c-file with ...Rc8, and generate counterplay on the kingside or through the centre.",
+        "White: Develop with Bd3 and castle, then bring the knight to e5 to challenge Black's control of the centre.",
+        "Black: Push ...c5 without delay, develop with ...Nd7, and put a rook on c8 behind the pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:15:18.184Z"
@@ -134238,7 +134238,7 @@
       "icsbot": "Larsen Variation, Semi-Slav "
     },
     "analysis_json": {
-      "description": "The Wade Variation of the Meran is a fiercely sharp and tactical battleground where both sides immediately contest the center. White's ambitious 9.e4 is met by Black's immediate counter-thrusts ...b4 and ...c5, leading to a complex, double-edged struggle for the initiative. This opening is perfect for dynamic players who thrive on concrete calculation and are not afraid to navigate unbalanced, high-stakes positions.",
+      "description": "White has gone straight for the big centre in the Meran, and Black has met it with two pawn moves in a row, one to push the knight to a4 and one to attack d4. The next few moves matter a lot. If White advances to e5, Black's knight comes to d5 and stays there. If White takes on c5 instead, Black captures on e4 and the centre disappears. White usually prefers the first way and keeps slightly better chances. Black has active pieces and a clear target, so there's little to complain about.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -134280,9 +134280,9 @@
       ],
       "common_plans": [
         "White aims to resolve the central tension with e5 or dxc5, activate the powerful bishop on d3, and use the central space to launch an attack.",
-        "Black seeks to undermine White's center, exploit the temporarily misplaced knight on a4, and generate counterplay on the queenside and along the newly opened c-file.",
-        "Both sides must calculate the consequences of the central pawn exchange (e.g., 11.dxc5 or 11.e5), which dramatically alters the nature of the position.",
-        "A key plan for Black involves completing development quickly and challenging White's control before they can consolidate their space advantage."
+        "Black seeks to undermine White's centre, exploit the temporarily misplaced knight on a4, and generate counterplay on the queenside and along the newly opened c-file.",
+        "White: After e5 and ...Nd5, castle first. If Black takes on d4, win the pawn back later with the f3-knight, using the time to get a rook to e1.",
+        "Black: Answer e5 with ...Nd5, exchange on d4, then play ...Be7 and castle before White can turn space into an attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:19:46.739Z"

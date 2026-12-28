@@ -55174,7 +55174,7 @@
     "name": "Sicilian: 2.g3",
     "scid": "B20",
     "analysis_json": {
-      "description": "The Closed Sicilian with a double fianchetto is a strategic and system-based approach, sidestepping the sharp, tactical main lines of the Open Sicilian. White aims for a slow buildup, often culminating in a kingside attack fueled by the f-pawn, while Black develops solidly and seeks counterplay on the queenside or in the center. This opening is ideal for positional players who enjoy long-term strategic battles and prefer understanding plans over memorizing complex theory.",
+      "description": "White skips the open Sicilian and sets up slowly, with the bishop on g2 and the f-pawn already on f4. There's little theory to remember, which is a good part of the appeal. The idea is to finish developing, castle and then roll the kingside pawns at Black's king. Black copies the bishop's development on g7, where it controls the long diagonal and helps the queenside pawns forward. Nobody is in a hurry, and the position is equal.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -55217,7 +55217,7 @@
       "common_plans": [
         "White's primary plan involves a slow buildup on the kingside. After completing development (Nf3, O-O, d3), White often prepares a pawn storm with f5, g4, and h4, aiming to open lines against the Black king.",
         "Black's main counter-strategy is to create play on the queenside. This is typically achieved by the pawn advance ...a6 followed by ...b5-b4 to undermine White's central control and create targets.",
-        "A central struggle often revolves around the d5 square. Black may aim for the ...d6-d5 pawn break to challenge White's space advantage, while White works to prevent this and maintain control."
+        "Black: Set up with ...e6 and ...Nge7, which keeps ...f5 ready to stop White's f-pawn and prepares ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T01:03:29.470Z"
@@ -112255,7 +112255,7 @@
     "name": "Sicilian: Sozin, Benko, 7.Nde2",
     "scid": "B57e",
     "analysis_json": {
-      "description": "The Benko Variation of the Sozin is a subtle and strategic approach against the Classical Sicilian. By retreating the knight to e2, White sidesteps the immediate pressure from Black's queen on b6, aiming for a solid central setup and long-term kingside attacking potential. This opening leads to a complex, maneuvering game where understanding pawn structures and piece coordination is more critical than memorizing sharp tactical lines, suiting players who enjoy a strategic fight.",
+      "description": "By stepping back to e2, White's knight sidesteps an exchange on d4 and leaves Black's queen on b6 wondering what it's doing there. The bishop is ready to come to e3 and attack it. That gains White a move, but the retreat has cost one as well, so the two sides are about even. White keeps more pieces on the board than usual and can still attack on the kingside. Black has an easy, natural set-up and the prospect of chasing the bishop on c4 with ...b5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112298,10 +112298,10 @@
         "Pawn Breaks (e5, f5 for White; d5 for Black)"
       ],
       "common_plans": [
-        "White: Solidify the center, prepare a kingside pawn storm with f4-f5, and use the Bc4 to pressure Black's kingside.",
-        "Black: Neutralize the Bc4, often via ...e6 and ...Be7, control the d5 square, and generate counterplay on the queenside or by challenging White's center.",
+        "White: Play Be3 to gain time on the queen, drop the c4-bishop to b3 and castle. Then push the f-pawn, aiming at e6 if Black has put a pawn there.",
+        "Black: Neutralise the Bc4, often via ...e6 and ...Be7, control the d5 square, and generate counterplay on the queenside or by challenging White's centre.",
         "White: Reroute the e2 knight to g3 or f4 to support an attack or control key squares.",
-        "Black: Use the queen on b6 to pressure White's queenside and restrain White's pieces."
+        "Black: Play ...Qc7 to step out of the way of White's dark-squared bishop, and expand with ...a6 and ...b5 to push back the c4-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:41:33.101Z"

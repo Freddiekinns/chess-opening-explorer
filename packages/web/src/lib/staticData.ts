@@ -31,6 +31,13 @@ export function staticBrowseFile(view: BrowseView): string | null {
   return browseFile(view);
 }
 
+/** Null when it can't be read, and the caller asks the API. */
+export async function readStaticBrowse(file: string) {
+  // The API's own answer, untyped here as it is there.
+  const data = await readStatic<Awaited<ReturnType<Response['json']>>>(file).catch(() => null);
+  return data?.success && Array.isArray(data.items) ? data : null;
+}
+
 /** Not on a connection the visitor has asked us to go easy on. */
 export function mayPrefetch(): boolean {
   const { connection } = navigator as { connection?: { saveData?: boolean } };

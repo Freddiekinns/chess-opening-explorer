@@ -1,13 +1,8 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React from 'react';
 import VideoGallery from '../detail/VideoGallery';
 import StudiesGallery from '../detail/StudiesGallery';
 import { VideoErrorBoundary } from '../shared/VideoErrorBoundary';
-import {
-  fetchResources,
-  resourcesIfLoaded,
-  type Resources,
-  type ShelfSource,
-} from '../../lib/boardResources';
+import { useResources, type ShelfSource } from '../../lib/boardResources';
 import styles from './OpeningPanel.module.css';
 
 interface ResourcesTabProps {
@@ -19,27 +14,12 @@ interface ResourcesTabProps {
 /** Videos or studies for the opening on the board. The page fetches them ahead,
  *  so they are normally here when the tab is opened. The words for a family's shelf are the opening page's. */
 const ResourcesTab: React.FC<ResourcesTabProps> = ({ fen, name, kind }) => {
-  const [answer, setAnswer] = useState<{ fen: string; data: Resources | null } | null>(null);
-  const load = useCallback(() => {
-    if (resourcesIfLoaded(fen)) return;
-    let live = true;
-    setAnswer(null);
-    fetchResources(fen).then(
-      (data) => live && setAnswer({ fen, data }),
-      () => live && setAnswer({ fen, data: null })
-    );
-    return () => {
-      live = false;
-    };
-  }, [fen]);
-  useEffect(load, [load]);
-
-  const data = resourcesIfLoaded(fen);
+  const { answer: data, failed, retry } = useResources(fen);
   if (!data) {
-    return answer?.fen === fen ? (
+    return failed ? (
       <p className={styles.note}>
         The {kind} didn&rsquo;t load.{' '}
-        <button type="button" className={styles.textButton} onClick={() => load()}>
+        <button type="button" className={styles.textButton} onClick={retry}>
           Try again
         </button>
       </p>

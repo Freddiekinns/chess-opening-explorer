@@ -5,7 +5,7 @@ import type { StatsWindow } from '../lib/statsWindow';
 import { rankingBand, type BandId } from '../lib/lichessExplorer';
 import { BROWSE_PAGE_SIZE } from '../lib/browsePage';
 import { firstBrowseIfLoaded, loadFirstBrowse } from '../lib/firstBrowse';
-import { readStatic, staticBrowseFile } from '../lib/staticData';
+import { readStaticBrowse, staticBrowseFile } from '../lib/staticData';
 import { useMyLevel } from './useMyLevel';
 
 /**
@@ -133,12 +133,11 @@ export function useBrowse() {
       params.set('pageSize', String(PAGE_SIZE));
 
       try {
-        const first = page === 1 && isDefaultView ? await loadFirstBrowse() : null;
         const file = staticBrowseFile({ style, family, band, sort, page });
+        const made =
+          page === 1 && isDefaultView ? loadFirstBrowse() : file && readStaticBrowse(file);
         const data =
-          first ??
-          (file && (await readStatic<NonNullable<typeof first>>(file).catch(() => null))) ??
-          (await (await fetch(`/api/openings/browse?${params}`)).json());
+          (made && (await made)) || (await (await fetch(`/api/openings/browse?${params}`)).json());
         if (requestId !== requestRef.current) return;
 
         // `success` alone is not enough: a 410, a proxy error page or a

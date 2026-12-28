@@ -1,5 +1,6 @@
 import type { Video } from '../../../shared/src/types/video.js';
 import type { SearchLinks, Study } from '../components/detail/StudiesGallery';
+import { answerCache } from './answerCache';
 import { positionKey } from './boardLine';
 import { fetchOpeningPage } from './openingPage';
 import { hasStaticData, readStatic } from './staticData';
@@ -31,8 +32,6 @@ export interface FamilyShelf {
   courses: Study[];
 }
 
-const cache = new Map<string, Resources>();
-const inFlight = new Map<string, Promise<Resources>>();
 const families = new Map<string, Promise<FamilyShelf>>();
 
 function familyShelf(id: string): Promise<FamilyShelf> {
@@ -70,21 +69,9 @@ async function fromApi(fen: string): Promise<Resources> {
   return body.data;
 }
 
-export const resourcesIfLoaded = (fen: string): Resources | undefined => cache.get(fen);
+/** By the FEN of an opening's page. */
+const resources = answerCache((fen) =>
+  hasStaticData ? fromFiles(fen).catch(() => fromApi(fen)) : fromApi(fen)
+);
 
-/** Asked for once per opening; a failure is forgotten, so Try again asks again. */
-export function fetchResources(fen: string): Promise<Resources> {
-  const known = cache.get(fen);
-  if (known) return Promise.resolve(known);
-  let request = inFlight.get(fen);
-  if (!request) {
-    request = (hasStaticData ? fromFiles(fen).catch(() => fromApi(fen)) : fromApi(fen))
-      .then((resources) => {
-        cache.set(fen, resources);
-        return resources;
-      })
-      .finally(() => inFlight.delete(fen));
-    inFlight.set(fen, request);
-  }
-  return request;
-}
+export const { fetch: fetchResources, useAnswer: useResources } = resources;

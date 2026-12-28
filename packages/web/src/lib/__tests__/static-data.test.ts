@@ -164,9 +164,8 @@ describe('videos and studies from the files', () => {
       url.startsWith('/api/openings/page/')
         ? json({ success: true, data: { videos: [video] } })
         : missing();
-    const { fetchResources, resourcesIfLoaded } = await import('../boardResources');
+    const { fetchResources } = await import('../boardResources');
     expect((await fetchResources(fen)).videos).toEqual([video]);
-    expect(resourcesIfLoaded(fen)?.videos).toEqual([video]);
   });
 });
 

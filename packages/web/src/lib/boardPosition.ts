@@ -1,7 +1,8 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import homeBoard from 'virtual:home-board';
 import type { BandId, ExplorerMove, ExplorerResult } from './lichessExplorer';
 import { MIN_LIVE_SAMPLE } from './explorerStats';
+import { answerCache } from './answerCache';
 import { positionKey } from './boardLine';
 import { hasStaticData, mayPrefetch, readStatic, staticUrl } from './staticData';
 import {
@@ -35,20 +36,15 @@ export interface BoardPosition {
   named: Record<string, { fen: string; name: string }>;
 }
 
-const START_KEY = homeBoard.start.key;
-const cache = new Map<string, BoardPosition>([[START_KEY, homeBoard.start]]);
-const inFlight = new Map<string, Promise<BoardPosition>>();
 /** Names seen on the way to a position, so its heading needn't wait for it. */
 const names = new Map<string, string>(
   homeBoard.picks.map(({ fen, name }) => [positionKey(fen), name])
 );
 
-function keep(position: BoardPosition): BoardPosition {
-  cache.set(position.key, position);
+function noteNames(position: BoardPosition): BoardPosition {
   Object.values(position.named).forEach(({ fen, name }) => names.set(positionKey(fen), name));
   return position;
 }
-keep(homeBoard.start);
 
 // --- From the build's files (lib/staticData.ts), a few positions to each.
 const shards = new Map<number, Promise<Record<string, PackedPosition>>>();
@@ -105,17 +101,12 @@ async function fromApi(key: string): Promise<BoardPosition> {
   return body.data as BoardPosition;
 }
 
-export function fetchPosition(key: string): Promise<BoardPosition> {
-  const known = cache.get(key);
-  if (known) return Promise.resolve(known);
-  const running = inFlight.get(key);
-  if (running) return running;
-  const request = (hasStaticData ? fromFiles(key).catch(() => fromApi(key)) : fromApi(key))
-    .then(keep)
-    .finally(() => inFlight.delete(key));
-  inFlight.set(key, request);
-  return request;
-}
+const positions = answerCache((key) =>
+  (hasStaticData ? fromFiles(key).catch(() => fromApi(key)) : fromApi(key)).then(noteNames)
+);
+positions.set(homeBoard.start.key, noteNames(homeBoard.start));
+
+export const fetchPosition = positions.fetch;
 
 /** Fetches a position the visitor looks likely to ask for next. */
 export function prefetchPosition(key: string): void {
@@ -137,33 +128,12 @@ export function prefetchReplies(position: BoardPosition, view: MovesView | null)
 }
 
 export const nameAt = (key: string): string | undefined =>
-  cache.get(key)?.opening?.name ?? names.get(key);
+  positions.get(key)?.opening?.name ?? names.get(key);
 
 /** The position on the board. `position` is only ever the one asked for. */
 export function usePosition(key: string | null) {
-  const [answer, setAnswer] = useState<{ key: string; position: BoardPosition | null } | null>(
-    null
-  );
-  const load = useCallback(() => {
-    if (!key || cache.has(key)) return;
-    let live = true;
-    setAnswer(null);
-    fetchPosition(key).then(
-      (position) => live && setAnswer({ key, position }),
-      () => live && setAnswer({ key, position: null })
-    );
-    return () => {
-      live = false;
-    };
-  }, [key]);
-  useEffect(load, [load]);
-
-  const position = key ? (cache.get(key) ?? null) : null;
-  return {
-    position,
-    failed: !position && answer !== null && answer.key === key,
-    retry: load as () => void,
-  };
+  const { answer, failed, retry } = positions.useAnswer(key);
+  return { position: answer ?? null, failed, retry };
 }
 
 /**

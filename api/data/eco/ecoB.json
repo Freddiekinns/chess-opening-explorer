@@ -32471,7 +32471,7 @@
     "name": "Pirc: Classical, 5.Be3 a6 6.a4",
     "scid": "B08h",
     "analysis_json": {
-      "description": "This variation of the Classical Pirc is a highly strategic and nuanced battle where White's 6.a4 clamps down on Black's queenside expansion. The game steers away from immediate tactical clashes towards a positional struggle for space and control, making it ideal for players who enjoy maneuvering and understanding subtle positional shifts. White aims to use their space advantage, while Black seeks counterplay by undermining the white center.",
+      "description": "The Pirc lets White have the centre and waits for a chance to attack it. Black's 5...a6 hinted at a push of the b-pawn, and White's 6.a4 stops it before it starts. That slows Black down, but it also makes queenside castling less attractive for White, since the a-pawn no longer helps to shelter the king there. White usually develops simply and castles kingside. Black does the same and then looks for ...e5 or a pin on the knight that protects d4.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -32512,10 +32512,10 @@
         "Fianchetto Bishop Power"
       ],
       "common_plans": [
-        "White: Complete development with Qd2 and 0-0, use the space advantage to prepare a central or kingside attack, and control the b5 square.",
+        "White: Complete development with Qd2 and O-O, use the space advantage to prepare a central or kingside attack, and control the b5 square.",
         "Black: Prepare a central pawn break with ...e5 or ...c5 to challenge White's control and open lines for the fianchettoed bishop.",
-        "White: In some lines, castle queenside (0-0-0) and launch a direct pawn storm against the Black king.",
-        "Black: Maneuver pieces to optimal squares (e.g., ...Nbd7-c5) to pressure White's position and create counter-chances."
+        "White: In some lines, castle queenside (O-O-O) and launch a direct pawn storm against the Black king.",
+        "Black: Castle, then pin the f3-knight with ...Bg4 and add ...Nc6 to build up pressure on the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:29:25.774Z"
@@ -42227,7 +42227,7 @@
       "icsbot": "Reifir-Spielmann Line, Caro-Kann "
     },
     "analysis_json": {
-      "description": "The Reifir-Spielmann Line is a fiercely sharp and tactical response to the Panov Attack, where Black immediately challenges White's central control with the aggressive 6...Qb6. This move often leads to a gambit, where Black sacrifices the d5-pawn to gain rapid development, initiative, and direct counter-attacking chances against White's queenside. The resulting positions are double-edged and complex, suiting dynamic players who thrive on concrete calculation and are not afraid to play for the initiative at the cost of material.",
+      "description": "Black meets the Panov Attack with a counter-attack in this line. The queen on b6 looks at the pawns on b2 and d4 instead of protecting d5, so White can win material in the centre. Black is counting on speed. White's king is still in the middle and the kingside pieces are at home, so lines can open quickly. White should know the replies well before taking everything on offer, and quieter moves such as 7.a3 are there for anyone who prefers a slower game.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -42270,8 +42270,8 @@
         "King Safety"
       ],
       "common_plans": [
-        "White: Accept the gambit with 7.cxd5 Qxb2, aiming to consolidate the material advantage and use the central pawn majority to launch an attack.",
-        "Black: Sacrifice the d-pawn to accelerate development, disrupt White's coordination, and create lasting pressure against White's king and queenside weaknesses.",
+        "White: Play cxd5, attacking the c6-knight. If Black's queen takes on b2, Rc1 protects the c3-knight and develops a rook.",
+        "Black: Answer cxd5 with ...Nxd4. If White's bishop drops back to e3 to attack the knight, the ...e5 push protects it and opens lines for the f8-bishop.",
         "White: Decline the gambit with moves like 7.a3 or 7.Bxf6 to steer the game into more positional channels, fighting for central control without entering the sharpest variations.",
         "Black: Maintain pressure on the b2 and d4 pawns, complete development quickly, and seek to exploit any inaccuracies in White's attempt to consolidate."
       ],
@@ -48576,7 +48576,7 @@
     "name": "Caro-Kann: Bronstein-Larsen, 6.Ne2",
     "scid": "B16c",
     "analysis_json": {
-      "description": "The Bronstein-Larsen variation is a strategically complex and ambitious system against the Caro-Kann. By accepting a compromised pawn structure with 5...gxf6, Black gains dynamic compensation in the form of the open g-file and control over the e5 square. White's 6.Ne2 is a flexible response, preparing to challenge Black's central influence and often setting the stage for an attack with long castling. This opening leads to rich, unbalanced middlegames ideal for strategic players who enjoy navigating structural weaknesses and fighting for the initiative.",
+      "description": "The Bronstein-Larsen is the fighting way to play this Caro-Kann. Black recaptured with the g-pawn on purpose, accepting doubled f-pawns to get a half-open g-file and extra control of e5. The price is that Black's king has no obvious shelter on the kingside, so it often goes to the other wing. White's 6.Ne2 is a flexible move that prepares to bring the knight to g3, where it can bother a bishop on f5. White's structure is healthier, but Black's position has more bite than the main lines.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -48619,9 +48619,9 @@
       ],
       "common_plans": [
         "White: Develop with c3, Be3, Qd2, and castle long to launch a kingside pawn storm, often starting with h4-h5.",
-        "White: Maneuver the knight from e2 to g3 to bolster the center, control f5, and prepare for kingside action.",
-        "Black: Use the open g-file for the rook to create counterplay against White's king, especially after White castles short.",
-        "Black: Solidify the center with moves like ...Bg7, ...e6, and ...c5, aiming to restrict White's pieces and exploit the long-term potential of the two bishops."
+        "White: Manoeuvre the knight from e2 to g3 to bolster the centre, control f5, and prepare for kingside action.",
+        "Black: Use the half-open g-file for a rook to create counterplay against White's king, especially if White castles short.",
+        "Black: Develop with ...Bf5 before playing ...e6, then bring out the queen's knight, castle queenside and hit the centre with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:29:18.063Z"
@@ -146757,7 +146757,7 @@
       "icsbot": "Simagin Line, Najdorf Sicilian "
     },
     "analysis_json": {
-      "description": "The Polugaevsky Variation is one of the sharpest and most theoretically demanding lines in the entire Najdorf Sicilian. Black immediately challenges White's central ambitions with the provocative 7...b5, leading to a tactical firestorm where both sides must calculate with extreme precision. This opening is for fearless, dynamic players who are deeply prepared and thrive in chaotic, double-edged positions where the initiative is everything.",
+      "description": "The Polugaevsky is one of the riskiest lines in the Najdorf. Black ignored the attack on the f6-knight and pushed the b-pawn instead, relying on the queen's move to c7 to hit back at White's pawn on e5. In the Simagin Line White protects that pawn with the queen from e2, and the f6-knight now has to move. White is well ahead in development, but the pawn on e5 will soon be under attack again. One mistake by either side can end the game.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -146801,10 +146801,10 @@
         "Space Advantage vs. Queenside Play"
       ],
       "common_plans": [
-        "White: Support the e5-pawn, often with Qe2 and g4, castle queenside, and launch a decisive attack against the black king.",
-        "Black: Undermine White's center, particularly the e5-pawn, with moves like ...Nfd7, and generate rapid queenside counterplay with the b-pawn.",
-        "White: Control the d5 square and exploit Black's structural weaknesses created by the ...e6 and ...b5 pawn moves.",
-        "Black: Create threats against the white king, which is often exposed after castling long, and aim to survive the initial onslaught to capitalize on White's overextension."
+        "White: Castle queenside at once, even if the e5-pawn falls, and bring the queen to g4 to attack e6 while Black's king is in the centre.",
+        "Black: Undermine White's centre, particularly the e5-pawn, with moves like ...Nfd7, and generate rapid queenside counterplay with the b-pawn.",
+        "White: Look for a knight sacrifice on e6 or b5 to tear open the position before Black has castled.",
+        "Black: Once the attacked f6-knight has gone to d7, play ...Nc6 to challenge the knight on d4. If White trades knights on c6, recapture with the queen, which looks down the long diagonal at g2, and back it up with ...Bb7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:36:21.601Z"
@@ -154134,7 +154134,7 @@
     "name": "Sicilian: Najdorf, Modern Main Line 13.f5 Nc5 14.f6",
     "scid": "B99x",
     "analysis_json": {
-      "description": "This line represents one of the most violent and theoretically dense battlegrounds in the Sicilian Najdorf. White commits to an all-out kingside assault, using the f-pawn as a battering ram to shatter Black's royal protection. This opening is a pure, double-edged tactical melee that demands immense calculation and theoretical preparation from both sides, suiting players who revel in high-stakes, chaotic positions.",
+      "description": "This is the sharp end of the Najdorf's main line. White has castled queenside and sent the kingside pawns up the board, and with 14.f6 offers one of them to break open Black's king. Black's bishop on e7 is attacked, and taking with the g-pawn opens files that White's rooks want. Black isn't only defending, though. The knight on c5 and the b-pawn are ready to go after White's king. Both players need to know what they are doing here.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -154175,8 +154175,8 @@
         "Exploiting a Weak King"
       ],
       "common_plans": [
-        "White aims to open the g-file and h-file for a decisive attack, often involving sacrifices on g7 or e6. Key moves include h4, Rg1, and maneuvering the queen for the final blow.",
-        "Black must defend the kingside tenaciously while launching a swift counterattack on the queenside. Plans involve ...b4 to harass the c3-knight, activating the rook on the b-file, and using the c5-knight to create threats against White's king and center."
+        "White aims to open the g-file and h-file for a decisive attack, often involving sacrifices on g7 or e6. Key moves include h4, Rg1, and manoeuvring the queen for the final blow.",
+        "Black must defend the kingside tenaciously while launching a swift counterattack on the queenside. Plans involve ...b4 to harass the c3-knight, activating the rook on the b-file, and using the c5-knight to create threats against White's king and centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:12:41.147Z"

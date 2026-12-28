@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "rnb1kb1r/1pq2ppp/p2ppB2/8/3NPP2/2N5/PPP3PP/R2QKB1R b KQkq - 0 8",
+      "name": "Sicilian: Najdorf, 7.f4 Qc7 8.Bxf6",
+      "eco": "B96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 2 and 3 were generic; the overview left out that ...gxf6 is forced and that Black's pawns also guard the centre.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb2rk1/pp1nqppp/4p3/2PpP3/5P2/2N2N2/PPP3PP/R2QKB1R b KQ - 0 9",
+      "name": "French: Classical, Steinitz, 8.Nf3 c5 9.dxc5",
+      "eco": "C14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview had Black pressing a d4-pawn that has just left; plans were loose about Bd3 and the d4-square.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bn1rk1/ppp1qppp/3p1n2/1B2p1B1/3PP3/2P2N2/P1P2PPP/R2QR1K1 b - - 0 10",
+      "name": "Four Knights: Symmetrical, Metger, 10.d4",
+      "eco": "C49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were sound but loose; the overview didn't connect d4 with the knight's trip to e6.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb2rk1/p1p1qpp1/1p2p2p/3n4/3P4/2N1PN2/PP3PPP/2RQKB1R b K - 1 10",
+      "name": "QGD: Tartakower, 8.cxd5 Nxd5 9.Bxe7 Qxe7 10.Rc1",
+      "eco": "D59",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans lacked the usual prefixes and plan 2 was generic; the c-file is half-open, not open.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp3ppp/2n1pn2/b1p5/2BP4/P1N1PN2/1P3PPP/R1BQ1RK1 w - - 1 10",
+      "name": "Nimzo-Indian: Main Line, 7...Nc6 8.a3 dxc4 9.Bxc4 Ba5",
+      "eco": "E56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 suggested a minority attack that doesn't fit, and plans 2 and 3 were generic; White has no lasting bishop pair yet, as the a5-bishop is still there.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pppppppp/n7/8/6P1/8/PPPPPP1P/RNBQKBNR w KQkq - 1 2",
+      "name": "Grob: 1...Na6?!",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed the simplest point of the position: ...d5 attacks the g4-pawn; plans 0 and 2 were vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp2ppbp/n2p1np1/2pP4/4P3/2N2N1P/PPP1BPP1/R1BQ1RK1 b - - 0 8",
+      "name": "Old Benoni: Schmidt, 6.Be2 O-O 7.O-O Na6 8.h3",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 0's f4 is blocked by the knight on f3 and plan 1's list was unfocused; ...e6 was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/1pp1b1pp/3ppn2/p4p2/2PP4/1P3NP1/PB2PPBP/RN1Q1RK1 b - - 1 8",
+      "name": "Dutch: Classical, 7.b3 a5 8.Bb2",
+      "eco": "A96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy and spoke of targeting e5 without saying it is Black's break.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp2nppp/2nb4/1B1p4/8/1NP2N2/PP3PPP/R1BQ1RK1 w - - 3 11",
+      "name": "French: Tarrasch, Open, Main Line, 9.c3 O-O 10.Nb3 Bd6",
+      "eco": "C09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Both plans were loose about squares; White is the side who wants trades to weaken Black's play, which the text half said.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp3p2/4p1pp/2ppP3/3P2Q1/2PB1N2/P1PK1PPP/R6R b kq - 1 11",
+      "name": "French: MacCutcheon, Main Line, 11.Nf3",
+      "eco": "C12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 gave Black the half-open b-file, which is White's; plan 2 was generic.",
+      "severity": "substantive"
+    }
+  ]
+}

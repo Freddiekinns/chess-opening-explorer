@@ -15041,7 +15041,7 @@
     "name": "French: Tarrasch, Open, Main Line, 9.c3 O-O 10.Nb3 Bd6",
     "scid": "C09h",
     "analysis_json": {
-      "description": "This mainline of the Open Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position for Black. The game's character is a dynamic struggle where Black leverages superior piece activity and attacking chances against White's solid structure and long-term plan of blockading and exploiting the d5-pawn. This opening is perfect for strategic players who enjoy complex middlegames with a clear clash of plans and appreciate the nuances of dynamic compensation for a static weakness.",
+      "description": "This is a classic isolated-pawn position, the kind the Open Tarrasch often leads to. Black's pawn on d5 has no neighbours to protect it, so pieces have to do the job. In return Black gets open lines and easy development. White wants to put a knight in front of the pawn on d4 and trade pieces until the pawn is just a weakness. Black wants to keep pieces on and use them. White has a slight, lasting edge, but Black is active enough to be happy.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -15082,8 +15082,8 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White: Blockade the d5-pawn (often with Nd4), trade pieces to ease Black's pressure, and aim to exploit the weak pawn in the endgame.",
-        "Black: Utilize active pieces to generate a kingside attack, prepare the d5-d4 pawn break to open lines, and avoid unfavorable piece exchanges."
+        "White: Put a knight on d4 to block the d5-pawn, and use Bd3 and h3 to limit Black's c8-bishop and arrange trades.",
+        "Black: Play ...Bg4 to pin the f3-knight, put a rook on e8, and aim the d6-bishop and queen at White's kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:54:16.142Z"
@@ -21074,7 +21074,7 @@
     "name": "French: MacCutcheon, Main Line, 11.Nf3",
     "scid": "C12q",
     "analysis_json": {
-      "description": "The MacCutcheon is a sharp, counter-attacking system against the Classical French, and this main line leads to a strategically complex and double-edged middlegame. White accepts a compromised pawn structure and an exposed king on d2 in exchange for a powerful space advantage and direct attacking chances on the kingside. Black aims to undermine White's center with the ...c5 break and create counterplay against the vulnerable white king. This opening is perfect for dynamic players who thrive in imbalanced positions where strategic understanding and tactical calculation are equally vital.",
+      "description": "The MacCutcheon is Black's most combative choice in the Classical French, and this is its main line. White's king has recaptured on d2 and will have to live in the centre. It's safer there than it looks, because the pawns in front of it are locked. White has more space, and Black's kingside is weak on the dark squares since the bishop left. Black will attack the centre and look for play on the queenside. White has a slight edge in a tense position.",
       "style_tags": [
         "Aggressive",
         "Positional",
@@ -21114,10 +21114,10 @@
         "King Safety as a Central Theme"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack with h4-h5, use the space advantage to maneuver pieces, and control the d4 square.",
-        "Black: Undermine White's center with ...cxd4 followed by ...Nc6, pressure the queenside with ...Qb6, and exploit the exposed position of the white king.",
-        "White: Solidify the center, complete development, and use the rook on h1 to support the kingside assault.",
-        "Black: Control the dark squares, challenge White's bishop on d3, and use the semi-open b-file for the rook."
+        "White: Push h4-h5 to attack the g6-pawn and bring the h1-rook into the game, with the queen already on g4.",
+        "Black: Put pressure on d4 with ...Nc6 and ...Qa5, or trade with ...cxd4 to open the c-file towards White's king.",
+        "White: Put a rook on b1 to use the half-open b-file and make it harder for Black to develop the queenside.",
+        "Black: Play ...b6 and ...Ba6 to trade off the d3-bishop, White's best attacking piece, or close the queenside with ...c4 and ...Bd7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:49:15.882Z"
@@ -23193,7 +23193,7 @@
     "name": "French: Classical, Steinitz, 8.Nf3 c5 9.dxc5",
     "scid": "C14l",
     "analysis_json": {
-      "description": "This variation of the Classical French leads to a sharp and dynamic struggle. By playing 9.dxc5, White accepts Black's central challenge, opening lines and creating a tense middlegame where both sides have clear plans. The game revolves around White's central space advantage versus Black's pressure on the d4 and e5 pawns, making it ideal for players who enjoy complex strategic battles with tactical possibilities.",
+      "description": "This is a natural and popular line of the Classical French. White has traded the dark-squared bishops and built a wedge with pawns on e5 and f4, and Black has attacked it with the c-pawn. Now White takes on c5, giving up the pawn that supported e5 to get the d4-square for the pieces. Black wins the pawn back easily and will play on the queenside. White has more space and good chances against the king, and stands slightly better.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -23233,8 +23233,8 @@
         "Queenside vs. Kingside Play"
       ],
       "common_plans": [
-        "White: Develop with Qd2 and often castle queenside (O-O-O) to launch a kingside attack with g4-h4. The main goal is to maintain control of the d4 square and exploit the space advantage.",
-        "Black: Recapture with ...Nxc5, establishing a strong knight that pressures e5. Plans involve queenside counterplay (...a6, ...b5) and challenging White's center, often with a timely ...f6 pawn break."
+        "White: Play Qd2 and castle queenside, put a knight or the queen on d4, and prepare an attack with Bd3 and h4.",
+        "Black: Take back with ...Nxc5 or develop with ...Nc6 first, then expand with ...a6 and ...b5-b4. The ...f6 break challenges e5 if White's attack is slow."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:59:30.290Z"
@@ -90596,7 +90596,7 @@
     "name": "Four Knights: Symmetrical, Metger, 10.d4",
     "scid": "C49n",
     "analysis_json": {
-      "description": "This variation of the Four Knights is a deep and strategic battleground where long-term plans take precedence over immediate tactics. White accepts a compromised queenside pawn structure in exchange for the bishop pair and central influence, while Black employs the classic ...Nd8 maneuver to regroup and prepare a counter-strike. The position is rich in nuance, ideal for patient, strategic players who enjoy maneuvering and understanding the subtleties of pawn structures.",
+      "description": "Black has started to bring the knight round from c6 to e6 to break the pin on the other knight, and White chooses this moment to push d4. The timing is sensible, since the knight on d8 no longer attacks that square. White has two bishops and a strong pawn centre. The doubled c-pawns are a small weakness, but they also hold the centre together. Black is solid, with everything protected, and looks for chances to close the game so the bishops have less scope. White is slightly better.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -90638,8 +90638,8 @@
         "Piece Maneuvering"
       ],
       "common_plans": [
-        "White: Use the bishop pair and central space to create pressure, often by advancing the d-pawn to d5. Prepare a kingside attack, sometimes involving a g2-g4 push.",
-        "Black: Challenge White's center with a ...c7-c5 pawn break. Reroute the d8-knight to e6 to control key squares and support the position. Aim to trade pieces to neutralize White's bishop pair and exploit the c-pawn weaknesses in the endgame."
+        "White: Keep the bishops with Bc1 and Bf1 when they're attacked, and hold the centre. If Black plays ...c5, push d5 to gain space and drive a knight back from e6.",
+        "Black: Play ...Ne6 to ask the g5-bishop where it's going, then ...c5 to attack the d4-pawn. In a closed position the knights are as good as White's bishops."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:03:18.107Z"

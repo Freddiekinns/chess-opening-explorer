@@ -5467,7 +5467,7 @@
     "name": "Catalan: Open, 5.Nf3 Nc6 6.O-O Rb8 7.Nc3",
     "scid": "E04u",
     "analysis_json": {
-      "description": "This variation of the Open Catalan is a sophisticated and strategically rich battleground. White offers a pawn for long-term positional compensation, primarily based on the powerful fianchettoed bishop on g2 and a lead in development. Black's provocative 6...Rb8 is a key prophylactic move, preparing to defend the b-pawn and support a ...b5 advance to secure the extra pawn. The resulting positions are complex and double-edged, ideal for strategic players who enjoy navigating material imbalances and fighting for the initiative.",
+      "description": "This line of the Open Catalan is a true pawn sacrifice. White leaves the c4-pawn in Black's hands and relies on quick development, a big centre and the bishop on g2, which looks down the long diagonal towards Black's queenside. Black's 6...Rb8 takes the rook off that diagonal and prepares ...b5 to keep the extra pawn. Black will be slightly behind in development for a while, so the question is whether White can make that count before Black gets settled.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -5509,8 +5509,8 @@
         "Queenside Pawn Structure"
       ],
       "common_plans": [
-        "White: Play Qa4 to pressure c4 and a7, often combined with a4 to undermine Black's queenside. Prepare the central break e2-e4 to open lines for the pieces. Regain the pawn under favorable circumstances.",
-        "Black: Solidify the c4 pawn with ...a6 and ...b5. Develop the light-squared bishop to b7 or a6. Neutralize White's pressure by careful development and timely piece exchanges, aiming to convert the material advantage in the endgame."
+        "White: Build a full centre with e4, then push d5 or e5 while Black's king is still in the middle. If Black plays ...b5, answer with Ne5, which uncovers the g2-bishop against the knight on c6, or chip at the pawns with a4.",
+        "Black: Hold the c4-pawn with ...b5, adding ...a6 if White attacks it with the a-pawn, then finish developing with ...Be7 and ...O-O. If White's centre becomes too strong, hand the pawn back to complete development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-23T17:07:19.878Z"
@@ -83290,7 +83290,7 @@
     "name": "King's Indian: Saemisch, Fianchetto, 7.Bd3 a6",
     "scid": "E82h",
     "analysis_json": {
-      "description": "This variation of the Saemisch King's Indian represents a modern and highly strategic approach for Black. Instead of the traditional direct assault on the center with ...e5, Black opts for a flexible queenside expansion plan starting with ...b6 and ...a6, preparing to challenge White's space advantage from the flank. The resulting game is a complex, maneuvering battle where Black aims to undermine White's pawn center, while White seeks to consolidate and launch a powerful kingside attack. This opening is ideal for patient, strategic players who enjoy long-term planning and fighting against a space disadvantage with dynamic counterplay.",
+      "description": "Black takes a patient approach to the Saemisch here. Instead of hitting the centre with ...e5, Black uses the small pawn moves ...b6 and ...a6 to get ready for ...c5 and later ...b5. White has a broad centre, held together by the pawn on f3, and can develop behind it before attacking on the kingside. Black has less room, so the game often turns on whether the queenside pawns can break White's grip in time.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -83332,10 +83332,10 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Complete development with Nge2 and O-O, then launch a kingside pawn storm with g4-h4-g5 to attack the Black king.",
-        "Black: Fianchetto the queen's bishop to b7, prepare the ...c5 or ...b5 pawn break to open lines on the queenside and pressure White's center.",
-        "White: Maintain central stability and use the space advantage to restrict Black's pieces before committing to an attack.",
-        "Black: Create a queenside initiative by opening the b-file and targeting the c4 pawn, forcing White to divert resources from their kingside ambitions."
+        "White: Develop with Nge2 and Qd2, then trade off Black's best defender with Bh6. After castling queenside, h4-h5 opens the h-file against Black's king.",
+        "Black: Play ...c5 to challenge the d4-pawn and open the long diagonal for the g7-bishop. If White closes the centre with d5, undermine it with ...e6.",
+        "White: Answer ...c5 with d5 to keep the space advantage, and use a4 to hold back ...b5 before starting anything on the kingside.",
+        "Black: After ...c5 and d5, push ...b5 against the c4-pawn. If White takes, recapturing with the a-pawn opens the a-file for the rook, often at the cost of a pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:15:07.766Z"
@@ -106314,7 +106314,7 @@
     "moves": "1. d4 Nf6 2. c4 e6 3. Nf3 c5 4. d5 b5 5. e4",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Rubinstein Variation is a highly aggressive and tactical response to the Blumenfeld Gambit, where White ignores the queenside pawn and counter-gambits in the center with 5. e4. This creates an immediate, sharp, and double-edged battle for the initiative, leading to exceptionally complex positions. This opening is perfect for audacious, tactical players who enjoy navigating chaos and are confident in their calculating abilities.",
+      "description": "The Blumenfeld is normally Black's gambit, but in the Rubinstein Variation White offers a pawn too. Instead of accepting on b5 or e6, White pushes e4 and lets the knight on f6 capture it. White then attacks the knight to gain time and gets open lines towards the black king. It makes for a lively, messy game, but Black has an extra central pawn to show for the trouble and has a playable game.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -106354,8 +106354,8 @@
         "Dynamic Imbalance"
       ],
       "common_plans": [
-        "White aims to use the open center and e-file to launch a quick attack, often targeting the f7 and d6 squares.",
-        "Black seeks to capture the e4 pawn, consolidate their position, and generate counterplay on the queenside using the open b-file."
+        "White: After ...Nxe4, hit the knight with Bd3, then castle and play Re1 to use the e-file while Black's king is still in the centre. Taking on e6 and b5 opens the position further.",
+        "Black: Take the pawn with ...Nxe4 and drop back with ...Nf6 when the knight is attacked. Then develop with ...Be7 and ...O-O, using ...exd5 or ...bxc4 to break up White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:24:29.719Z"

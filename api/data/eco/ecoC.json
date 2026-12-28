@@ -25808,7 +25808,7 @@
     "name": "French: Winawer, Winkelmann-Reimer, 6...c5",
     "scid": "C15l",
     "analysis_json": {
-      "description": "The Winkelmann-Reimer Gambit is a sharp and highly tactical branch of the Winawer French, where both sides immediately engage in a fierce battle for the initiative. White gambits with 6.f3 to challenge Black's central control and open lines for an attack, accepting a damaged pawn structure in return for the bishop pair. This opening leads to double-edged, dynamic positions and is perfectly suited for aggressive, calculating players who thrive in complex and chaotic middlegames.",
+      "description": "The Winkelmann-Reimer is a gambit for players who would rather attack than grind through a normal French. White has given up a pawn and offers to open the f-file with f3, hoping that the two bishops and quick development will count for more than the damaged queenside pawns. Black's 6...c5 leaves the kingside alone and strikes at d4 straight away. White cannot simply take back on e4, because Black's queen would check on h4 and win a rook.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -25849,10 +25849,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "White aims to use the open f-file and the bishop pair to launch a kingside attack, often sacrificing material to maintain the initiative.",
-        "Black seeks to neutralize White's attack, exploit the weak c-pawns, and establish control over the center with the ...c5 break.",
-        "White may try to stabilize the center with moves like Be3 and Qe2, preparing to castle queenside to intensify the attack.",
-        "Black often develops the queenside quickly, looking to create counterplay against White's d4-pawn and potentially the white king."
+        "White: Let Black take on f3 and recapture with the knight, then develop with Bd3 and O-O so the rook on f1 works down the half-open f-file towards f7.",
+        "Black: Attack the weak pawns on c3 and d4 with ...Qa5 and ...Nc6, and exchange on d4 while the c3-pawn is pinned to the king.",
+        "White: Play Rb1 to use the half-open b-file against the b7-pawn. Avoid 7.fxe4, since 7...Qh4+ 8.g3 Qxe4+ wins the rook on h1.",
+        "Black: Return to basics once the pawn is won: ...Nf6, ...O-O and ...Nbd7 cover the kingside before White's bishops can combine there."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:11:48.508Z"
@@ -40432,7 +40432,7 @@
       "icsbot": "Zhuraviev Countergambit, Vienna "
     },
     "analysis_json": {
-      "description": "The Zhuravlev Countergambit is a fiercely sharp and double-edged response to White's early queen sortie in the Vienna Game. Black audaciously ignores the threat to the g7-pawn, instead offering it as a sacrifice to gain a significant lead in development and launch a swift counterattack against the exposed white queen. This opening is perfect for aggressive, tactical players who relish chaotic positions and are willing to embrace material imbalances for the initiative.",
+      "description": "The Zhuravlev Countergambit answers an early queen raid with a pawn offer. White's queen on g4 attacks the pawn on g7, and Black simply develops the knight to f6, attacking the queen and letting White take. If White does, the rook comes to g8 with a gain of time and Black gets the half-open g-file and faster development. In return White has an extra pawn, and Black's king can no longer castle on the kingside.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -40475,10 +40475,10 @@
         "King Safety in Open Positions"
       ],
       "common_plans": [
-        "Black: Sacrifice the g7-pawn, then harass the white queen with moves like ...Nh5 to gain tempi for development.",
-        "Black: Rapidly complete development (...O-O, ...d5) and use the open g-file for a rook attack.",
-        "White: Accept the gambit with Qxg7, then focus on consolidating, defending the king, and proving the extra pawn is a decisive advantage.",
-        "White: Develop pieces quickly to counter Black's initiative and seek to trade pieces to simplify into a winning endgame."
+        "Black: If White takes on g7, chase the queen with ...Rg8 and then ...Rg6 once it retreats to h6, gaining time to develop.",
+        "Black: Play ...Nc6, then open the centre with ...d5 while White's queen is out of play and the white king is still on e1, then bring out the c8-bishop and castle queenside.",
+        "White: Take the pawn with Qxg7 and, after ...Rg8, retreat with Qh6. When the rook attacks the queen again, drop it back to e3, where it is safer and covers e4.",
+        "White: Play Nd5 to hit the knight on f6 and the bishop on b4, and trade off Black's active pieces so that the extra pawn counts for more."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:19:58.301Z"
@@ -75517,7 +75517,7 @@
       "chronos": "Petrov: modern attack, Steinitz variation"
     },
     "analysis_json": {
-      "description": "The Steinitz Variation is a sharp and ambitious attempt by White to punish the Petrov Defense, immediately challenging Black's knight and seizing space with the e5-pawn. This line steers the game into complex, tactical waters where White plays for a quick initiative, while Black must defend accurately and seek counter-attacking chances against White's advanced, and potentially weak, central pawn. It is ideal for aggressive, tactical players who enjoy concrete calculation and fighting for the initiative from the very first moves.",
+      "description": "The Steinitz Variation puts a direct question to the Petrov. White's queen on e2 attacks the knight on e4, so Black has to decide what to do with it before anything else. The knight usually drops back to c5, and White then takes the pawn on d4. White gets space from the pawn on e5, but the queen on e2 blocks the bishop on f1, so development takes some care. Black aims to finish developing and then chip away at the e5-pawn.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -75558,10 +75558,10 @@
         "Knight Activity vs. Space"
       ],
       "common_plans": [
-        "White: Support the e5-pawn (e.g., with f4), develop pieces to attack, and use the space advantage to restrict Black. The queen on e2 is a key piece for both attack and central control after recapturing on d4.",
-        "Black: Challenge the e5-pawn (often with ...d5), complete development, and create counterplay against White's center. The knight on e4 is a key piece that must be handled carefully, often retreating to c5 to continue influencing the center.",
-        "White: Castle queenside in some lines to launch a direct pawn storm against Black's kingside.",
-        "Black: Undermine White's center, trade pieces to relieve pressure, and aim to prove the e5-pawn is a long-term weakness in the endgame."
+        "White: Win back the pawn with Nxd4, then support e5 with f4 so that Black's pieces stay short of space.",
+        "Black: Retreat with ...Nc5, out of reach of the queen, then develop with ...Nc6, ...Be7 and ...O-O. The knight can later go to e6 to challenge a white knight on d4.",
+        "White: Develop with Nc3 and Be3 and castle queenside, which also clears the way for a pawn advance against Black's castled king.",
+        "Black: Break up White's centre with ...d6 or ...f6, and exchange a pair of knights on d4 to free the cramped position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:46:25.321Z"
@@ -97321,7 +97321,7 @@
     "moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3 Ba7 9. h3",
     "name": "Italian Game: Classical Variation, Giuoco Pianissimo, Main Line",
     "analysis_json": {
-      "description": "The Giuoco Pianissimo, or 'Very Quiet Game', is a highly strategic and nuanced approach to the Italian Game. Both sides prioritize solid development and flexible pawn structures, leading to a slow-burning, maneuvering battle where understanding long-term plans is paramount. This opening is ideal for patient, strategic players who enjoy accumulating small advantages and outplaying their opponents in a complex middlegame.",
+      "description": "Giuoco Pianissimo means \"very quiet game\", and this is one of its standard positions. Both sides have castled, tucked their bishops away from trouble and kept the centre closed for now. The tension is over two pawn moves: White wants to play d4 and Black wants to play ...d5. Neither is in a hurry, so the next few moves are spent improving the pieces. White has the extra move from going first, which gives a little pressure, but Black's position is very solid.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -97363,10 +97363,10 @@
         "Controlling key squares"
       ],
       "common_plans": [
-        "White's primary plan is to prepare and execute the d3-d4 central pawn break, often after maneuvering the knight via Nbd2-f1-g3 to support the center and kingside.",
-        "Black aims to maintain a solid structure, prepare the ...d5 counter-break, and reroute the c6 knight (e.g., via ...Ne7) to challenge White's central control or create kingside pressure.",
-        "Both sides often engage in a slow buildup, improving their piece positions and waiting for the opponent to commit to a plan before reacting.",
-        "A queenside expansion with a4-a5 for White is a common secondary plan to gain space and create weaknesses."
+        "White: Prepare d3-d4 by first bringing the queen's knight round with Nbd2-f1-g3, where it supports e4 and eyes the f5-square.",
+        "Black: Prepare ...d5, or move the c6-knight with ...Ne7-g6 so that it guards e5 and looks at f4.",
+        "Black: Offer an exchange of bishops with ...Be6. If White takes, recapturing with the f-pawn gives Black a half-open f-file and more control of the d5- and f5-squares.",
+        "White: Gain queenside space with a4-a5, which holds back ...b5 and leaves Black's queenside pawns with little room."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:35:13.821Z"
@@ -171811,7 +171811,7 @@
     "eco": "C53",
     "src": "ct",
     "analysis_json": {
-      "description": "The Classical Variation of the Italian Game, often called the Giuoco Pianissimo ('Very Quiet Game'), is a modern and highly strategic system. Both sides opt for a slow, maneuvering game, building solid pawn structures and gradually improving their pieces before committing to a central break. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outplaying their opponents in a complex, subtle middlegame.",
+      "description": "This is the modern Italian, in which White plays d3 and builds up slowly instead of forcing matters in the centre. The little pawn moves all have a purpose: h3 stops a black piece coming to g4, and ...a6 gives Black's bishop a safe home on a7. From there it points at f2, right next to White's king. Both players regroup behind the lines and wait for a good moment to open the centre with a d-pawn push.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -171853,10 +171853,10 @@
         "Light-Squared Bishop Duel"
       ],
       "common_plans": [
-        "White: Methodically prepare the d3-d4 pawn break to open the center. A key plan involves the knight maneuver Nbd2-f1-g3 to control key squares and support a potential kingside attack.",
-        "Black: Prepare the ...d6-d5 counter-break to challenge White's center. Often repositions the c6-knight (e.g., to e7) to support ...d5 and prepares queenside counterplay with ...b5-b4.",
-        "White: Utilize the 'rook lift' with Re1-e2 to bolster the kingside or transfer the rook to the queenside via c2 or d2.",
-        "Black: Maintain the influence of the a7-bishop on the long diagonal and use moves like ...h6 to control g5 and create an escape square for the king."
+        "White: Prepare the d3-d4 break and bring the queen's knight round with Nbd2-f1-g3, where it eyes the f5-square and can join a kingside attack.",
+        "Black: Prepare ...d6-d5 to challenge White's centre, often with ...Re8 and ...h6 first. The c6-knight can also go to e7 and g6, and ...b5 gains space on the queenside.",
+        "White: Drop the bishop back with Bc2, where it can't be exchanged by ...Be6 and gives extra support to e4 when d4 is played.",
+        "Black: Keep the a7-bishop on the g1-a7 diagonal, where it bears down on d4 and f2, and use ...h6 to stop a white bishop pinning the f6-knight from g5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:40:55.792Z"

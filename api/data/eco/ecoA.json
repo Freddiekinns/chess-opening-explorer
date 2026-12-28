@@ -3042,7 +3042,7 @@
     "moves": "1. g4 d5 2. e4 dxe4 3. Nc3",
     "name": "Grob Opening: Zilbermints Gambit",
     "analysis_json": {
-      "description": "The Grob Opening: Zilbermints Gambit is a hyper-aggressive and highly unorthodox line where White immediately sacrifices a central pawn to accelerate development and create tactical chaos. By playing 3. Nc3, White aims to quickly challenge Black's control of the center, develop the kingside with Bg2, and launch a swift attack. This opening is ideal for daring, creative players who thrive on seizing the initiative and steering the game into sharp, uncharted territory from the very first moves.",
+      "description": "This is a gambit on top of an already risky opening. White has given up the e-pawn and develops a knight to c3, attacking Black's pawn on e4. White hopes to win the pawn back or get quick play for it, helped by a bishop on g2. But the pawn on g4 leaves holes on the kingside, and Black has no weaknesses in return. Black should be better with sensible moves, though the positions are unusual enough to catch people out in fast games.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -3082,7 +3082,7 @@
         "Fighting for Initiative"
       ],
       "common_plans": [
-        "White aims to develop rapidly with Bg2 and Nf3, castle, and use the open e-file to pressure Black's position, often seeking a direct attack on the king.",
+        "White: Put more pressure on the e4-pawn with Bg2, and if Black defends it with ...Nf6, push g5 to chase the knight away.",
         "Black's goal is to consolidate the extra pawn, complete development safely (e.g., ...Nf6, ...e6, ...Be7), and exploit the inherent weaknesses in White's kingside structure created by 1. g4."
       ],
       "books": [
@@ -57658,7 +57658,7 @@
       "icsbot": "Napolitano Gambit, Symmetrical English "
     },
     "analysis_json": {
-      "description": "The Napolitano Gambit is a rare and aggressive line within the Symmetrical English, where White immediately sacrifices a pawn to disrupt the symmetry and seize the initiative. This opening creates a dynamic, unbalanced game, steering away from the typical strategic maneuvering of the English. It is an excellent surprise weapon for players who enjoy taking calculated risks and fighting for an attack from the very first moves.",
+      "description": "The Napolitano Gambit gives a normally slow opening a jolt. White offers the b-pawn on move three, hoping to pull Black's c-pawn away from the centre. If Black accepts, White has more central pawns and an easy diagonal for a bishop on b2. The idea is similar to the Wing Gambit against the Sicilian. White doesn't get a direct attack, so Black can take the pawn and develop calmly. It works best as a surprise.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -57700,8 +57700,8 @@
         "Control of the Long Diagonal"
       ],
       "common_plans": [
-        "White's Plan: After ...cxb4, play a4 to challenge the b4-pawn and open the a-file. Fianchetto the bishop to b2 to control the long diagonal and put pressure on Black's position. Use the queenside space advantage to generate threats and maintain the initiative.",
-        "Black's Plan: Accept the gambit with ...cxb4 and focus on consolidating the extra pawn. Develop pieces to challenge White's central influence (e.g., with ...e6 and ...d5). Aim to neutralize White's initiative and convert the material advantage in the endgame."
+        "White: If Black takes on b4, play a3 to challenge that pawn. If Black takes again, recapture on a3 with the knight, so that the c1-bishop can still go to the long diagonal. Then castle and push d4 with the extra centre pawn.",
+        "Black's Plan: Accept the gambit with ...cxb4 and focus on consolidating the extra pawn. Develop pieces to challenge White's central influence (e.g., with ...e6 and ...d5). Aim to neutralise White's initiative and convert the material advantage in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T12:06:14.885Z"
@@ -111248,7 +111248,7 @@
     "name": "Old Indian: 5.e4 Be7 6.g3 c6 7.Bg2 O-O 8.O-O a6 9.a4",
     "scid": "A55h",
     "analysis_json": {
-      "description": "This variation of the Old Indian Defense leads to a highly strategic and maneuvering game. White establishes a solid central presence and a powerful fianchettoed bishop, using the move 9.a4 to prophylactically restrain Black's queenside ambitions. Black maintains a resilient and flexible pawn structure, aiming to generate counterplay by challenging White's control of the center and preparing the ...b5 pawn break. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and executing long-term plans.",
+      "description": "The Old Indian is a sturdy defence that asks Black to accept a slightly cramped position. White has pawns on c4, d4 and e4 and a bishop on g2, and 9.a4 stops Black from gaining room with ...b5. Black's position has no real weaknesses, but the pieces need space. Black usually looks for it by trading on d4 or by finding a good square for a knight on c5. White can afford to take time, since there's no quick threat to worry about.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -111289,9 +111289,9 @@
         "Fianchetto Bishop Power"
       ],
       "common_plans": [
-        "White: Use the a4 pawn to restrain the queenside, control the center, and potentially prepare a kingside attack with f2-f4.",
-        "Black: Prepare the ...b5 pawn break, often via ...a5, to create queenside counterplay and challenge White's space advantage.",
-        "White: Maneuver pieces to optimal squares, such as Qe2, Re1, and Nd2, to support the center and prepare for future action.",
+        "White: Push on with a5 to clamp down on Black's queenside, or close the centre with d5 to keep the extra space.",
+        "Black: Play ...a5 to stop White's pawn from advancing further and secure the c5-square for the d7-knight once pawns have been traded on d4.",
+        "White: Manoeuvre pieces to optimal squares, such as Qe2, Re1, and Nd2, to support the centre and prepare for future action.",
         "Black: Challenge White's central pawns, often by exchanging on d4 (...exd4) to open the position slightly and activate pieces."
       ],
       "version": "1.0",

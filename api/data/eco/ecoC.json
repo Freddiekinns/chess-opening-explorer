@@ -36106,7 +36106,7 @@
       "icsbot": "Lewis Counter-Gambit, Bishop "
     },
     "analysis_json": {
-      "description": "The Lewis Countergambit is a sharp and aggressive response to the Bishop's Opening, where Black immediately challenges White's central ambitions. By sacrificing a pawn with 3...d5, Black aims to seize the initiative, open lines for their pieces, and create immediate tactical complications. This opening is perfect for dynamic, attacking players who enjoy taking calculated risks and are comfortable navigating unbalanced positions from the very beginning.",
+      "description": "In the Lewis Countergambit Black answers a quiet move by throwing the d-pawn forward and attacking White's bishop. The choice of recapture matters. If White takes with the e-pawn, Black can give up a bishop on f2 and then check with the queen on h4, picking up the bishop on c4 in return. Taking with the bishop avoids this and keeps an extra pawn. Black then develops quickly and tries to show that White's slow start has a price.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -36149,10 +36149,10 @@
         "Central Break"
       ],
       "common_plans": [
-        "Black: Seize the initiative with rapid development, often involving a queen check on h4 to disrupt White's king position after Bxf2+.",
-        "White: Accept the pawn, consolidate the material advantage, and neutralize Black's threats while carefully navigating the exposed king position.",
-        "Black: Exploit open files (c and d) and diagonals to create lasting pressure against White's position.",
-        "White: Aim to trade pieces, especially queens, to simplify the position and transition into a favorable endgame with an extra pawn."
+        "Black: If White takes with the e-pawn, play ...Bxf2+ and then ...Qh4+, a fork that wins back the piece on c4 and leaves White's king exposed.",
+        "White: Take with Bxd5 rather than the e-pawn, which avoids the trick on f2 and keeps the extra pawn.",
+        "Black: If White takes with the bishop, attack it with ...Nf6, castle quickly and use the half-open d-file.",
+        "White: Aim to trade pieces, especially queens, to simplify the position and transition into a favourable endgame with an extra pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T00:06:32.472Z"
@@ -49484,7 +49484,7 @@
       "icsbot": "Zilbermints Double Gambit I, KGD "
     },
     "analysis_json": {
-      "description": "The Zilbermints Double Gambit is a rare and hyper-aggressive response to the King's Gambit, characterized by the provocative 3...g5. Black not only declines White's gambit but offers one of their own, immediately creating a sharp, unbalanced, and chaotic tactical battle. This opening is designed to seize the initiative and throw the opponent off-balance, appealing to daring, creative players who thrive on complications and are willing to accept significant kingside weaknesses in exchange for dynamic counter-attacking chances.",
+      "description": "Black answers one gambit with another here. White offered the f-pawn on move two, and instead of taking it Black attacks it with the g-pawn. White can now capture on either g5 or e5. Black hopes to drive the knight from f3 or open the h-file, but pays for it with a loose kingside, where the king will struggle to find shelter. White should come out ahead with calm play. Over the board it is easy to be thrown by it.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -49528,8 +49528,8 @@
       "common_plans": [
         "For Black: Create immediate chaos by challenging the f3-knight, opening the h-file for the rook (often via ...h6 after fxg5), and developing pieces to attack White's potentially exposed king.",
         "For White: Punish Black's audacious pawn push by either accepting the gambit (fxg5) and trying to weather the storm, or by developing rapidly with moves like d4 and Bc4 to exploit the weaknesses around Black's king.",
-        "For Black: Use the queen actively, often moving to f6 or h4 to create threats and restrain White's development.",
-        "For White: Prioritize king safety, sometimes considering queenside castling, and aim to consolidate the position before launching a decisive counterattack against Black's compromised kingside."
+        "Black: If White captures neither pawn, play ...exf4 to win a pawn, which the g5-pawn then protects. Support the pair with ...Bg7 and ...h6.",
+        "White: Strike in the centre with d4, opening lines while Black's king has little pawn cover on the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:07:07.949Z"

@@ -45941,7 +45941,7 @@
     "name": "QGA: Classical, Early Queenswap",
     "scid": "D26g",
     "analysis_json": {
-      "description": "This variation leads to an early queen exchange, transitioning the game directly into a queenless middlegame or early endgame. The character is highly strategic and technical, focusing on subtle positional advantages, pawn structure nuances, and precise piece play. It's an excellent choice for players who are confident in their endgame skills and prefer to outmaneuver opponents in quiet, clear positions rather than navigate tactical chaos.",
+      "description": "White offers an early queen trade and heads for a quiet game. By taking on c5, White lets Black swap queens on d1, and after the king recaptures White can no longer castle. That matters less than usual, because without queens the king is fairly safe and can be useful in the centre. Black wins the c5-pawn back, material is level and the pawns are nearly symmetrical. Neither side has much to attack, so the result depends on small things such as quicker development and better squares for the pieces.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -45982,9 +45982,9 @@
         "Minor Piece Play"
       ],
       "common_plans": [
-        "White: Utilize the king on d1 to control central squares, complete development, and exert long-term pressure on Black's position, often targeting the c-pawn or expanding on the queenside.",
-        "Black: Recapture the queen, complete development efficiently, and neutralize White's initiative. A key plan is to challenge for control of the d-file and use the ...b5 pawn break to create counterplay.",
-        "Both sides focus on improving piece placement and preparing for a pure endgame, where small advantages in pawn structure or king position can be decisive."
+        "White: Recapture on d1 with the king, bring it to e2, develop with b3 and Bb2, and contest the open d-file with a rook on d1.",
+        "Black: Trade queens on d1, regain the pawn with ...Bxc5, then play ...b6 and ...Bb7 and bring a rook to d8.",
+        "White: Gain queenside space with a3 and b4, hitting the bishop when it has recaptured on c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:38:20.650Z"
@@ -120285,7 +120285,7 @@
     "name": "Gruenfeld: Classical Exchange, Simagin Improved, 9.O-O",
     "scid": "D86",
     "analysis_json": {
-      "description": "This sharp variation of the Gruenfeld Exchange leads to a tense, dynamic struggle where strategic ideas clash. White establishes a powerful pawn center, aiming to use this space advantage to build an attack, while Black seeks to undermine the center and create counterplay with active pieces, particularly the fianchettoed bishop. The resulting positions are double-edged and complex, ideal for players who thrive on fighting for the initiative and navigating tactical intricacies.",
+      "description": "The Exchange Grünfeld gives White a broad pawn centre and asks whether Black can break it down. In this line Black brings the knight to c6 before pushing the c-pawn, planning to go on to a5 and chase the bishop from c4. White's pawns on c3, d4 and e4 control a lot of space and give good attacking chances on the kingside. Black's hopes rest on the bishop on g7, which presses on the d4-pawn all game. If the centre holds, White can attack behind it; if it cracks, Black's pieces come to life.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -120326,8 +120326,8 @@
         "Converting a Space Advantage"
       ],
       "common_plans": [
-        "White: Utilize the central space advantage by playing Be3, Qd2, and often f4 to support the d4-e4 duo. Plans involve launching a kingside attack or squeezing Black positionally.",
-        "Black: Systematically undermine White's center, primarily targeting the d4 pawn. This is achieved through moves like ...b5 (followed by ...Bb7) or a direct ...e5 pawn break, creating counterplay on the queenside and along the long diagonal."
+        "White: Support the centre with Be3 and Rc1, meet ...Na5 with Bd3, and push the f-pawn or the h-pawn against Black's king.",
+        "Black: Hit the bishop with ...Na5, then attack d4 with ...c5. Add ...b6 and ...Bb7 so that the bishop presses on the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:06:54.871Z"

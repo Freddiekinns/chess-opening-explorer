@@ -112302,7 +112302,7 @@
     "name": "Old Indian: Main Line, 8.Re1 Re8",
     "scid": "A55r",
     "analysis_json": {
-      "description": "The Old Indian Defense is a classical and highly solid response to 1.d4, characterized by its resilient but sometimes passive pawn structure. Unlike its more aggressive cousin, the King's Indian, the Old Indian aims for a strategic, maneuvering game, focusing on long-term plans and structural integrity. This opening is perfect for patient, strategic players who are comfortable defending slightly cramped positions and excel at creating counterplay through well-timed pawn breaks.",
+      "description": "The Old Indian is a solid, slightly cramped defence. Black keeps the pawn on e5, puts the bishop on e7 rather than g7, and waits for White to show a plan. Both sides have now castled and put a rook on the e-file, ready to support the e-pawns once the bishops step aside, and nothing is forced yet. White has more space and more ways to use it. Black's position has few weaknesses, but the pieces need time to find good squares, so patience matters more than quick tactics.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112343,10 +112343,10 @@
         "Maneuvering Warfare"
       ],
       "common_plans": [
-        "White aims to use their space advantage to prepare the central d4-d5 push, often after moves like Bf1-d3.",
-        "Black's primary plan involves creating queenside counterplay with the ...b7-b5 pawn break, challenging White's control of the center.",
-        "Both sides engage in a patient maneuvering game, improving piece placement (e.g., White's Bf1, Black's Nf8) before committing to a concrete plan.",
-        "White may expand on the queenside with a4 and b4 to restrict Black's counterplay and secure more space."
+        "White: Retreat with Bf1 to clear the e-file for the rook, then gain space with d5 when Black's pieces are badly placed for it.",
+        "Black: Prepare ...b5 with ...a6 to challenge the c4-pawn and win some room on the queenside.",
+        "Black: Tidy up with ...Bf8, so that the e8-rook backs up the e5-pawn, and answer d5 with ...a5 and ...Nc5, so that White's b-pawn can't easily chase the knight.",
+        "White: Gain queenside space with Rb1 and b4, which also keeps Black's d7-knight away from c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:19:34.069Z"
@@ -117517,7 +117517,7 @@
     "name": "Benko Gambit: Accepted, 7.Nf3 g6 8.Nd2 Bg7",
     "scid": "A58j",
     "analysis_json": {
-      "description": "This variation of the Benko Gambit Accepted introduces a sophisticated strategic battle. Black sacrifices a pawn for enduring queenside pressure and active piece play, amplified by the powerful fianchettoed bishop on g7. White's characteristic Nd2 maneuver aims to neutralize this pressure by rerouting the knight to b3, shoring up the queenside and preparing to challenge Black's central influence. The resulting positions are rich and complex, suiting players who enjoy long-term strategic planning and understanding the nuances of positional compensation.",
+      "description": "In the Benko Gambit Black gives up a queenside pawn for open files and long-lasting pressure. White's knight move to d2 deals with a familiar problem. When White pushes the e-pawn, Black normally swaps bishops on f1 and the king has to recapture, losing the right to castle. Here the knight can take back instead, so White can castle in the normal way. The price is time, and Black uses it to finish developing and line up the rooks on the queenside. White is a pawn up, but Black has easy, active play.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -117558,10 +117558,10 @@
         "Prophylactic Knight Maneuvering"
       ],
       "common_plans": [
-        "Black: Develop pressure on the a- and b-files with rooks (...Rb8, ...Ra8), use the g7-bishop to pressure White's center, and maneuver the queen to a5 or b7 to add to the attack.",
-        "White: Complete the Nd2-b3 maneuver to control key squares, prepare e2-e4 to gain central space and restrict the Bg7, and consolidate the extra pawn to convert the material advantage in the endgame.",
-        "Black: Seek an opportune ...e6 pawn break to challenge White's d5-pawn and open lines for the light-squared bishop.",
-        "White: Neutralize Black's pressure, trade pieces to simplify the position, and create a passed a-pawn."
+        "Black: Castle, then put the queen on a5 and rooks on a8 and b8 to press down the open files, with the g7-bishop aiming at b2.",
+        "White: Play e4 and recapture on f1 with the knight, then bring it to e3 and castle, with a jump to the c4-square to follow.",
+        "Black: Use ...e6 to attack the d5-pawn and open the e-file if White is slow to castle.",
+        "White: Hold the queenside with a4, which gives a knight a safe home on the b5-square, and trade pieces to bring the extra pawn closer to queening."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:25:51.183Z"

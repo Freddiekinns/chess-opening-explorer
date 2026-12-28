@@ -100113,7 +100113,7 @@
       "chronos": "Two knights defence, Keidanz variation"
     },
     "analysis_json": {
-      "description": "The Keidansky Variation is one of the sharpest and most complex lines in the Two Knights Defense, characterized by Black's audacious bishop sacrifice on f2. This gambit unleashes a ferocious attack against the white king, leading to a wild, tactical battle where concrete calculation and initiative are paramount. It is the perfect weapon for aggressive, creative players who are unafraid of complications and excel at navigating chaotic positions.",
+      "description": "The Keidansky Variation throws both players into a wild tactical fight. Black has let a knight go on c6 and taken a pawn on f2 with check, and now the queen, knight and bishop all swarm around White's king. The bishop on f2 is protected, so White can't simply take it. White does have one great resource: moving the knight from c6 uncovers a check from the bishop on b5. Even with best play the game is close to balanced, and one careless move by either side can lose at once.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -100155,10 +100155,10 @@
         "King Safety"
       ],
       "common_plans": [
-        "Black: Maintain the initiative at all costs, using the queen, knight, and other pieces to create unstoppable threats against the exposed white king, often aiming for a direct checkmate.",
-        "White: Survive the initial attack by finding precise defensive moves, untangle the queenside pieces, and consolidate the material advantage to convert in the long run.",
-        "Black: Prevent White from consolidating by creating new threats, for example with ...a6 to challenge the b5-bishop or preparing to bring a rook into the attack.",
-        "White: Create an escape square for the king via g3 and Kg2, while trying to trade off Black's key attacking pieces to diffuse the pressure."
+        "Black: Keep the queen, knight and bishop close to the king, and look for ...Ng3+ to win the h1-rook or drag the king out.",
+        "White: Move the c6-knight with check to gain time, either with Nd4+ to bring it back in defence or with Nxa7+ to go after the c8-bishop.",
+        "Black: Answer the discovered check by stepping the c-pawn forward once the c6-square is empty, which blocks the diagonal and attacks the b5-bishop as well.",
+        "White: After Nd4+ and Black's c-pawn block, drop the knight back to the f3-square to attack the h4-queen, and be ready to walk the king into the open."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:48:27.303Z"
@@ -108696,7 +108696,7 @@
     "name": "Spanish: Fianchetto, 4.d4 exd4 5.Bg5",
     "scid": "C60m",
     "analysis_json": {
-      "description": "This is a sharp and provocative variation against the Fianchetto Defense in the Ruy Lopez. White's 5.Bg5 immediately creates tactical tension, pinning the f6-knight's square and daring Black to create kingside weaknesses. The resulting positions are often unbalanced and dynamic, suiting players who enjoy seizing the initiative and navigating complex, concrete variations.",
+      "description": "This is an early challenge to Black's plan of putting a bishop on g7. White leaves the pawn on d4 for a moment and brings the other bishop to g5, where it attacks the queen. Black has to respond, and each answer costs something. Putting a bishop on e7 invites a trade that leaves the dark squares around g7 weak, while pushing the f-pawn loosens the kingside. White gets quick development and the easier game, though Black has an extra pawn for now and no serious problems if careful.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -108737,8 +108737,8 @@
         "Rapid development"
       ],
       "common_plans": [
-        "White: Develop quickly with moves like Nxd4, Nc3, and O-O, maintaining pressure on Black's setup. Exploit any kingside weaknesses created by Black's response (e.g., after ...f6) to launch an attack.",
-        "Black: Break the pin with moves like ...f6 or ...Be7, even if it creates concessions. Complete development, fianchetto the bishop to g7, and challenge White's central control to neutralize the initiative."
+        "White: After 5...Be7, play 6.Bxe7 Qxe7 7.Bxc6 dxc6 8.Qxd4, regaining the pawn and attacking the h8-rook.",
+        "Black: Meet the bishop with ...Be7 and recapture with the queen, or gain time with ...f6 and then complete the fianchetto with ...Bg7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:29:47.584Z"
@@ -145296,7 +145296,7 @@
     "name": "Spanish: Closed, Breyer, 10.d3 Nbd7 11.Nbd2 Bb7",
     "scid": "C94f",
     "analysis_json": {
-      "description": "The Breyer Variation of the Ruy Lopez is a profound and highly respected defense, epitomizing strategic depth over tactical fireworks. Black's signature maneuver, ...Nb8-d7, unburdens the c6-knight and prepares to bolster the center, leading to a complex, maneuvering game. This opening is perfect for patient, sophisticated players who enjoy accumulating small advantages and outplaying their opponents in a long, strategic battle.",
+      "description": "The Breyer is one of the most trusted ways to defend the Ruy Lopez. Black takes the knight from c6 back to b8 and out again to d7, which looks slow but has a clear purpose. It leaves the c-pawn free to advance and opens the long diagonal for the bishop on b7. White has chosen the modest pawn move to d3 rather than d4, so the centre stays closed for now. Both players have time to regroup, and the better manoeuvrer usually comes out on top.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -145338,9 +145338,9 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's Plan: Complete development with the knight maneuver Nbd2-f1-g3, control the center, and prepare for either a central break with d4 or a kingside attack.",
-        "Black's Plan: Solidify the position, prepare the ...c5 pawn break to challenge White's center, and utilize the powerful bishop on b7 for long-range pressure.",
-        "Both sides engage in deep prophylactic maneuvering, trying to restrict the opponent's plans while slowly improving their own position."
+        "White: Bring the d2-knight round with Nf1 and Ng3, where it eyes the f5-square, and choose later between d4 and a kingside attack.",
+        "Black: Play ...c5 to gain space, then ...Re8 and ...Bf8, and aim for ...d5 to open the diagonal of the b7-bishop.",
+        "White: Probe the queenside with a4, which puts the question to the b5-pawn and gives the a1-rook something to do."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:14:03.424Z"

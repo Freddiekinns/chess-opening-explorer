@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-22",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/1p1p1ppp/p3pn2/8/2PNP3/3B4/PP3PPP/RNBQK2R b KQkq - 0 6",
+      "name": "Sicilian: Kan, 5.Bd3 Nf6 6.c4",
+      "eco": "B42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "With a pawn on c4 the usual set-up is ...b6 and ...Bb7, with ...b5 kept in reserve. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B2PP3/5N2/PPP2PPP/RNBQ1RK1 b kq - 0 6",
+      "name": "Ruy Lopez: Closed, Center Attack",
+      "eco": "C84",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The e-file is not open after ...exd4 (White's own pawn is on e4); plans now name e5 and ...Ne4. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp2ppbp/2np1np1/2p5/2P5/2NP1NP1/PP2PPBP/1RBQ1RK1 b - - 1 8",
+      "name": "English: Symmetrical, Main Line, 7.d3 d6 8.Rb1",
+      "eco": "A38",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 relied on an open b-file; it now gives a3, b4 and b5. Plan 2 names ...b5 and ...a5. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk1nr/pppp1pbp/2n3p1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq - 2 6",
+      "name": "Three Knights: Steinitz, 4.d4 exd4 5.Nxd4 Bg7 6.Be3",
+      "eco": "C46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling or castling notation only; content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnbqk2r/pp2ppbp/3p1np1/2pP4/4P3/2N2N1P/PPP2PP1/R1BQKB1R b KQkq - 0 6",
+      "name": "Old Benoni: Schmidt, 6.h3",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "...b5 gains space and hits the c3-knight rather than undermining d5; plan 4 now names a4. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/1p1ppppp/p7/2p5/4P3/1P3N2/P1PP1PPP/RNBQKB1R b KQkq - 0 3",
+      "name": "Sicilian Defense: O'Kelly Variation, Kieseritzky System",
+      "eco": "B28",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Bishop colours were swapped: b3 fianchettoes the dark-squared bishop, ...Bb7 the light-squared one. c3 would block the b2-bishop.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/1p3ppp/p1n1pn2/2p5/P1BP4/4PN2/1P3PPP/RNBQ1RK1 w kq - 1 8",
+      "name": "QGA: Classical, Rubinstein, 7...Nc6",
+      "eco": "D27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "It is White who usually takes on the isolated d-pawn, not Black; plan 4 missed the b4-square weakened by a4. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp3p1p/3p2p1/2pPp3/2P1P3/2N5/PP3PPP/R1BQKBNR b KQkq - 1 5",
+      "name": "Old Benoni: Czech, 3.c4 d6 4.e4 g6 5.Nc3",
+      "eco": "A44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The g7-bishop is blocked by Black's own e5-pawn, so it does not press on the queenside. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppn1pbp/3p1np1/3Pp3/2P5/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian: Fianchetto, Classical, 8.d5",
+      "eco": "E67",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The g2-bishop is blocked by the d5-pawn, so it does not control the long diagonal. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/3ppn2/8/3NPP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 6",
+      "name": "Sicilian Defense: Scheveningen Variation, Matanovic Attack",
+      "eco": "B82",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans now name the developing scheme and ...a6 before ...b5. Spelling.",
+      "severity": "minor"
+    }
+  ]
+}

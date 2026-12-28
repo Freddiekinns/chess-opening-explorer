@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1b1kbnr/2qp1ppp/p1N1p3/1p6/4P3/2NBB3/PPP2PPP/R2QK2R b KQkq - 0 8",
+      "name": "Sicilian: Taimanov, 6.Be3 a6 7.Bd3 b5 8.Nxc6",
+      "eco": "B48",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Described pressure on a d6-pawn Black doesn't have and recommended ...dxc6, which leaves Black worse; the queen recapture was never mentioned.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/ppp2pbp/1nn3p1/3Pp3/8/2N1PNP1/PP3PBP/R1BQ1RK1 b - - 0 10",
+      "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.e3 e5 10.d5",
+      "eco": "D76",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; plan 4 aimed at an e3-pawn for no clear reason and plan 1 was vague about how the d5-pawn is supported.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp3pbp/4pnp1/3pN3/3P4/6P1/PP2PPBP/RNBQ1RK1 w - - 0 9",
+      "name": "Neo-Gruenfeld, 6.O-O c6 7.cxd5 cxd5 8.Ne5 e6",
+      "eco": "D79",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's minority attack doesn't exist in a symmetrical structure, and plan 2 used the same knight on both d7 and c6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pbp2ppp/1p2p3/8/3P4/P1n2N2/1PQ1PPPP/R1B1KB1R w KQkq - 0 8",
+      "name": "Queen's Indian: Petrosian, Kasparov, 7...Nxc3",
+      "eco": "E12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Prefixes were wrong; the overview named the players rather than the ideas and plan 4 didn't say how Black gets at c4.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p2p1n2/4p3/3NP1P1/2N1B3/PPP2P1P/R2QKB1R w KQkq - 0 8",
+      "name": "Sicilian: Scheveningen, Keres, Perenyi Attack, 7...e5",
+      "eco": "B81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed 8.Nf5 and the knight sacrifice after ...g6 and g5, which is the point of the line; plans were generic Keres Attack advice.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2q1rk1/pb1n1ppp/2pbpn2/1p6/3P4/2N1PN2/PPQ1BPPP/R1B2RK1 w - - 2 11",
+      "name": "Semi-Slav: Chigorin, 7.Qc2 Main Line, 9...b5 10.Be2 Bb7",
+      "eco": "D46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 called ...b4 a minority attack and plan 3 launched a kingside attack without a base; the overview was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/p2p1ppp/bp2pn2/2p5/Q1PP4/5NP1/PP2PP1P/RNB1KB1R w KQkq - 0 6",
+      "name": "Queen's Indian: Nimzowitsch, 5.Qa4 c5",
+      "eco": "E15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 aimed at a weak d6-pawn that isn't there and called the queen exposed; prefixes were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pppn1pb1/3p1npp/4p3/2PPP3/2N2N2/PP2BPPP/R1BQR1K1 w - - 0 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.Re1 h6",
+      "eco": "E95",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 repeated standard pawn-storm phrases without the moves that make ...f5 possible; plan 1 was imprecise about b4 and c5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/ppp1p1bp/n2p1np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 2 8",
+      "name": "Dutch: Leningrad, Main Line, 7.Nc3 Na6",
+      "eco": "A87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 was generic, plan 3 vague and plan 2's e4 push needs a rook on e1 first.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/ppppbppp/2n2n2/6B1/2BQ4/2N2N2/PPP2PPP/R3K2R w KQkq - 5 8",
+      "name": "Bishop's Opening: Urusov Gambit, 7...Nc6 Defence",
+      "eco": "C24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White was told to castle kingside, but the main plan is O-O-O; plan 2 suggested ...O-O, which walks into the attack.",
+      "severity": "substantive"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-22",
+  "pages": [
+    {
+      "fen": "r1b1k2r/ppppqppp/8/4n3/1bP2B2/4P3/PP1NBPPP/R2QK2R b KQkq - 1 9",
+      "name": "Budapest: Rubinstein, Main Line, 6.Nbd2 Qe7 7.e3",
+      "eco": "A52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had White accept doubled pawns after a3; the d2-knight means ...Bxd2 doubles nothing and simply gives White the bishop pair.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pppp1pbp/2n3p1/4p3/2P5/2N1P1P1/PP1P1PBP/R1BQK1NR b KQkq - 0 5",
+      "name": "English: Closed, 5.e3",
+      "eco": "A25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Said 5.e3 leads to a Botvinnik set-up, which is the 5.e4 structure. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp1nbppp/2p2n2/3p2B1/3P4/2N1P3/PPQ2PPP/R3KBNR w KQkq - 1 8",
+      "name": "QGD: Exchange, 6.Qc2 Be7 7.e3 Nbd7",
+      "eco": "D36",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 traded Black's light-squared bishop with Bh4-g3, which cannot meet it; plan 4 rerouted a b8-knight that stands on d7; plan 3 relied on ...Ne8-g7. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp2pbp/3p1np1/4p3/2P1P3/2N3P1/PP1P1PBP/R1BQK1NR w KQkq - 0 6",
+      "name": "English: Bremen, 3...g6",
+      "eco": "A24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 said Nge2 keeps the bishop's diagonal open, which the e4-pawn blocks; plan 2 now explains the ...f5 preparation. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/pbpp1ppp/4pn2/1p6/3P4/5NP1/PPP1PPBP/RNBQK2R w KQkq - 2 5",
+      "name": "Indian: 1.d4 Nf6 2.Nf3 e6 3.g3 b5 4.Bg2 Bb7",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling or castling notation only; content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "rn1q1rk1/pbpp1ppp/1p2pn2/8/1bPP4/2NBPN2/PP3PPP/R1BQ1RK1 b - - 5 7",
+      "name": "Nimzo-Indian Defense: St. Petersburg Variation",
+      "eco": "E43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 listed ...cxd4 and ...Ne4 as preparation for ...c5. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/p3bppp/2p2n2/3p2B1/8/2NB1Q2/PPP2PPP/R4RK1 w - - 2 12",
+      "name": "Four Knights: Scotch, Main Line, 10.Bg5 c6 11.Qf3 Be7",
+      "eco": "C47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Gave Black the bishop pair; both sides still have both bishops. Plan 3 relied on a pin that 11...Be7 has broken. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/ppp3pp/4p3/5p2/2PPp3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+      "name": "Diemer-Duhm Gambit (DDG): 4...f5",
+      "eco": "D30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Did not say Black is a pawn up and holding e4; treated e4 as an empty outpost.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/3p1np1/2pP4/4P3/2N2N2/PPP1BPPP/R1BQK2R w KQ - 4 7",
+      "name": "Old Benoni: Schmidt, 6.Be2 O-O",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had a4 and b4 together; now a4 with the knight route to c4. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/2P2P2/8/PP1PP1PP/RNBQKBNR b KQkq - 0 2",
+      "name": "Double Whammy, English",
+      "eco": "A20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview did not say the gambit is doubtful; plans made concrete.",
+      "severity": "minor"
+    }
+  ]
+}

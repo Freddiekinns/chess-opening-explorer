@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/1p2bppp/p1np1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1R1K w - - 6 10",
+      "name": "Sicilian: Najdorf, 6.Be2 e5 7.Nb3 Be7 8.O-O O-O 9.Kh1 Nc6",
+      "eco": "B92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview gave back-rank trouble as a reason for 9.Kh1, and plans 3 and 4 were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/2pnbppp/p2p1n2/1p2p3/2PPP3/1B3N1P/PP3PP1/RNBQR1K1 b - - 0 11",
+      "name": "Spanish: Closed, Breyer, Arseniev Variation",
+      "eco": "C95",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 brought out a b8-knight that already stands on d7; cxb5 with Nc3 and the c5 push were not explained.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/pp2pppp/n1p2n2/8/P1pPP1b1/2N2N2/1P3PPP/R1BQKB1R w KQkq - 1 7",
+      "name": "Slav: Smyslov, 6.e4 Bg4",
+      "eco": "D16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 put f3 and castling written 0-0 in a position with a knight on f3, plan 2 rushed ...e5; Bxc4 and ...Nb4 were not explained.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kb1r/1pq2ppp/p1n1pn2/2p5/P1BP4/4PN2/1P2QPPP/RNB2RK1 w kq - 3 9",
+      "name": "QGA: Classical, Rubinstein, 8.Qe2 Qc7",
+      "eco": "D27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave Black an isolated pawn that cannot arise here and plan 2 called ...b5 a minority attack; the b4-square was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp2nppp/2n5/3p4/1bpP4/2N2NP1/PP2PPBP/R1BQ1RK1 w kq - 4 9",
+      "name": "QGD Tarrasch: Swedish, 7.Bg2 Bb4 8.O-O Nge7",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 moved a b1-knight that stands on c3, and the main central break e4 was missing; plan 4 was vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1k1r/ppp2p2/5bpp/3p2N1/3P1Q1P/2N5/PP2PPP1/R3KB1R w KQ - 0 12",
+      "name": "Gruenfeld: 5.Bg5 Ne4 6.cxd5 Nxg5 7.Nxg5 e6 8.Qd2 exd5: 11.h4 h6",
+      "eco": "D91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 pressed d4 with a g7-bishop that stands on f6, and plan 1 ignored that the g5-knight is attacked.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/pb1pbpp1/1p2pn1p/2p5/2PP3B/2N1PN2/PP3PPP/R2QKB1R w KQkq - 0 8",
+      "name": "Queen's Indian: 5.Bg5 h6 6.Bh4 Be7 7.e3 c5",
+      "eco": "E12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 promised Black a queenside majority that an exchange on c5 does not give; plans 1 and 3 were loose.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2pp1n2/4p1B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 8",
+      "name": "Old Indian: 5.Bg5 Be7 6.e3 O-O 7.Qc2 c6",
+      "eco": "A54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 claimed Bxf6 damages Black's pawns, but a piece recaptures; plan 4 was unclear.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1k2r/ppqn1pp1/2pbp2p/8/3PQ3/3B1N2/PPP2PPP/R1B1K2R w KQkq - 1 11",
+      "name": "Caro-Kann: Steinitz, 5.Ng5 Ngf6 6.Bd3, Main Line 10.Qxe4 Qc7",
+      "eco": "B17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plans missed 11.Qg4 against g7 and ...Nf6 or ...c5, and plan 1 left out what has to come before long castling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qk2r/3bbppp/p1nppn2/1p2P1B1/5P2/2N2N2/PPPQ2PP/2KR1B1R b kq - 0 11",
+      "name": "Sicilian: Richter-Rauzer, 7...a6, 9.f4 Be7 10.Nf3 b5 11.e5",
+      "eco": "B68",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 spoke of an open e-file (the d-file is what opens) and plan 2 of ...a5-a4; the exchange of blows after ...b4 was missing.",
+      "severity": "substantive"
+    }
+  ]
+}

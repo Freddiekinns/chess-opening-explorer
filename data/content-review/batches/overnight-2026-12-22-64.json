@@ -1,0 +1,115 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-22",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/1pp1ppbp/p1np1np1/8/2PPP3/2N2NP1/PP3PBP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian: Fianchetto, Panno, 8.e4",
+      "eco": "E63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 put a pawn on f3, where the knight stands. Added ...Bg4 against d4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkbnr/pp2pppp/2p5/3p4/2P3b1/5NP1/PP1PPP1P/RNBQKB1R w KQkq - 1 4",
+      "name": "English: Caro-Kann Defence, 3.g3 Bg4",
+      "eco": "A11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called the f3-knight pinned; the e2-pawn stands between it and the queen.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/1p2bppp/p1nppn2/6B1/3NP3/2N5/PPPQ1PPP/2KR1B1R w kq - 2 9",
+      "name": "Sicilian: Richter-Rauzer, 7...a6 8.O-O-O Be7",
+      "eco": "B66",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "ok",
+      "notes": ""
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2p1pn2/3p2B1/2PP4/P1N1PN2/1P3PPP/2RQKB1R b K - 0 8",
+      "name": "QGD: Orthodox, 7.Rc1 c6 8.a3",
+      "eco": "D63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Said 8.a3 prevents ...b5; its point is a retreat on a2 when ...dxc4 and ...b5 come.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp1n1ppp/2p1pn2/6N1/3P4/3B4/PPP2PPP/R1BQK1NR w KQkq - 0 7",
+      "name": "Caro-Kann: Steinitz, 5.Ng5 Ngf6 6.Bd3 e6",
+      "eco": "B17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed the Nxe6 sacrifice against an early ...h6, and called the g5-knight and d3-bishop a battery.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/5n2/3Pp3/2B5/5P2/PPPP2PP/RNBQK1NR b KQkq - 0 4",
+      "name": "Bishop's Opening: Walkerling, Main Line",
+      "eco": "C24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Recommended queenside castling as a refuge; the real problem is that a bishop on c5 stops kingside castling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/pp3ppp/4p3/b1ppP3/1P1P4/P1N5/2P2PPP/R1BQKBNR b KQkq - 0 6",
+      "name": "French: Winawer, Swiss, 6.b4",
+      "eco": "C17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's main reply 6...cxd4 was missing, and plan 2 aimed at a c3-knight that leaves for b5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/ppppbppp/2n5/4p3/2B1P3/1QP2N2/P2P1PPP/RNB1K2R b KQkq - 2 6",
+      "name": "Evans Gambit: Anderssen, 6.Qb3",
+      "eco": "C51",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Credited White with the bishop pair as an asset (both sides have it); named ...Nh6 and ...Na5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N2N2/PPQ1PPPP/R3KB1R b KQ - 5 6",
+      "name": "Queen's Gambit Declined: Miles Variation",
+      "eco": "D37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 called a3 and b4 a minority attack after ...dxc4; the point there is e2-e4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N2N2/PPQ1PPPP/R3KB1R b KQ - 7 6",
+      "name": "QGD: 4.Bg5 Be7 5.Nf3 O-O 6.Qc2",
+      "eco": "D53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Said 6.Qc2 connects the rooks (the king is on e1) and called Black's ...a6 and ...b5 a minority attack.",
+      "severity": "substantive"
+    }
+  ]
+}

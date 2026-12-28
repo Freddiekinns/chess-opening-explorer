@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1b2rk1/pp2bppp/3ppn2/q5B1/3QPP2/2N5/PPP3PP/1K1R1B1R b - - 2 11",
+      "name": "Sicilian: Richter-Rauzer, 7...Be7, 9.f4 Nxd4 10.Qxd4 Qa5 11.Kb1",
+      "eco": "B65",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed g4-g5 onto a square White's own bishop holds, and plan 3 claimed e-file pressure on a closed file.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r3kb1r/1bqn1ppp/p3pn2/1pp5/3P4/1BN1PN2/PP2QPPP/R1BR2K1 w kq - 6 11",
+      "name": "QGA: Classical, 8...Bb7 9.Rd1 Nbd7 10.Nc3 Qc7",
+      "eco": "D29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 was generic, plan 2 mixed two ideas and the plans lacked the usual prefixes.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp3ppp/4pn2/6B1/1bBpP3/2N2N2/PP3PPP/R2QK2R w KQkq - 0 8",
+      "name": "QGD: Ragozin, Vienna, 6.e4 c5 7.Bxc4",
+      "eco": "D39",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 to 3 named no concrete moves; ...Bxc3+ with ...Qa5, the point of the line, was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/ppp1n1bp/3p1np1/3Ppp2/2P1P1P1/2N2P2/PP2B2P/R1BQNRK1 w - - 1 12",
+      "name": "King's Indian: Mar del Plata, Benko Attack, 11...Nf6",
+      "eco": "E99",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said ...f4 opens lines, but it closes the kingside against the g4-pawn; the overview described a simple race.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/1p1nbppp/p1pp1n2/4p3/2PPP3/2N1BN2/PP2BPPP/R2Q1RK1 w - - 0 9",
+      "name": "Old Indian: Main Line, 8.Be3 a6",
+      "eco": "A55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were generic; a4 against ...b5, ...Ng4 and ...exd4 with ...Re8 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "2r1kb1r/pp1bpppp/3p1n2/q7/3QP3/2N5/PPPB1PPP/2KR1B1R b k - 2 10",
+      "name": "Sicilian: Richter-Rauzer, Larsen, Main Line, 10.Bd2",
+      "eco": "B61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 was thin and plan 4 called c2 weak; the Nd5 discovery that explains 10.Bd2 was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/5np1/8/2pP1B2/2N2N2/PP2PPPP/2RQKB1R w K - 0 7",
+      "name": "Gruenfeld: 5.Bf4 O-O 6.Rc1 dxc4",
+      "eco": "D92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 presented e3 and e4 as one plan and plan 2 left out ...Bg4 and ...Be6, the point of 6...dxc4.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/p1pp1ppp/1p2pn2/8/2PP4/P1N2b2/1P2PPPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Queen's Indian: Petrosian, 5.Nc3 Bxf3",
+      "eco": "E12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The g-file was called open before White has recaptured; which way to take on f3 was not mentioned, and plans 3 and 4 were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn2kb1r/pp2pppp/2p2n2/5b2/1qBP1B2/2N5/PPP1NPPP/R2QK2R w KQkq - 6 8",
+      "name": "Scandinavian Defense, Schiller-Pytel Variation",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 omitted a3 and Ng3, plan 2 recommended a loosening ...b5, and the overview oversold Black's initiative.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp2pppp/2p5/1P1p4/4P3/8/P1PP1PPP/RNBQKBNR b KQkq - 0 3",
+      "name": "Caro-Kann Defense: Labahn Attack, Double Gambit",
+      "eco": "B10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said ...cxb5 wins material, but Bxb5+ or exd5 follows; the e4-pawn is the one White really gambles.",
+      "severity": "substantive"
+    }
+  ]
+}

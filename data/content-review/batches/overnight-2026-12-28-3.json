@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1b1k2r/1pqp1ppp/p1n1pn2/8/Nb1NP3/4B3/PPP1BPPP/R2Q1RK1 b kq - 5 9",
+      "name": "Sicilian: Taimanov, 6.Be3 a6 7.Be2 Nf6 8.O-O Bb4 9.Na4",
+      "eco": "B49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 sent the knight back to c3; plan 3 targeted a d6-pawn that stands on d7 and an exchange on c3 with no knight there. The main idea, Nxc6 and Nb6, was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/1p1bpppp/p1np1n2/6B1/3NP3/2N5/PPPQ1PPP/R3KB1R w KQkq - 0 8",
+      "name": "Sicilian: Richter-Rauzer, Larsen, 7.Qd2 a6",
+      "eco": "B61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed g5 through White's own bishop; overview didn't say what sets Larsen's move order apart.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/2pn1ppp/p3pn2/1p6/3P4/5NP1/PPQ1PPBP/RNB1K2R b KQkq - 1 8",
+      "name": "Catalan: Open, 5.Qa4+ Nbd7 6.Qxc4 a6 7.Nf3 b5 8.Qc2",
+      "eco": "E03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 1 was general and plan 2 American spelling with little reason given.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp3ppp/2n1pn2/2pP4/1b1P4/2NBPN2/PP3PPP/R1BQ1RK1 b - - 0 8",
+      "name": "Nimzo-Indian: Main Line, 7...Nc6 8.cxd5",
+      "eco": "E56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; all four plans were general and one named squares without a reason.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qkbnr/pppnpppp/8/3p4/6b1/1P2PN2/PBPP1PPP/RN1QKB1R b KQkq - 0 4",
+      "name": "Reti: Nimzowitsch-Larsen, 2...Bg4",
+      "eco": "A06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; both plans were loose. Added h3, Be2 and the ...e5 or ...Ngf6 choice.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/1p3pbp/p2p1np1/2pP4/4P3/2N2N2/PP2BPPP/R1BQK2R w KQkq - 0 9",
+      "name": "Benoni: Classical, 8.Be2 a6",
+      "eco": "A70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 3 left out the standard knight route to c4. Plan 2 changed for British spelling only.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1q1rk1/1p3pbp/p2p1np1/2pP4/P3PBb1/2N2N2/1P2BPPP/R2Q1RK1 b - - 2 11",
+      "name": "Benoni: Classical, 9.O-O a6 10.a4 Bg4 11.Bf4",
+      "eco": "A75",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the bishop on f4 light-squared. Plan 2 claimed ...Bxf3 weakens White's kingside pawns, but the e2-bishop simply recaptures.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pppp1ppp/2n5/b7/2B1P3/2Pp1N2/P4PPP/RNBQ1RK1 w kq - 0 8",
+      "name": "Italian Game: Evans Gambit, Dufresne Defense",
+      "eco": "C52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said Black returns the pawn; Black is two pawns up and only offers one back. Plans didn't name Qb3 with ...Qf6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/pp1p1pp1/5n1p/2pP4/1b5B/2N5/PP2PPPP/R2QKBNR b KQkq - 0 7",
+      "name": "Nimzo-Indian: Leningrad, 6.d5 exd5",
+      "eco": "E30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 1 was vague about the set-up behind d5 and plan 2 missed ...Qa5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/1pp1ppbp/p2p1np1/6B1/2PPP3/2N2P2/PP4PP/R2QKBNR w KQ - 0 7",
+      "name": "King's Indian: Saemisch, 5...O-O 6.Bg5 a6",
+      "eco": "E81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed g5 through White's own bishop. Overview was brochure copy; plan 2 tidied.",
+      "severity": "substantive"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqk2r/ppp1ppbp/6p1/8/3P4/2n3P1/PP2PPBP/R1BQK1NR w KQkq - 0 7",
+      "name": "Neo-Gruenfeld, 5.cxd5 Nxd5 6.Nc3 Nxc3",
+      "eco": "D71",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The b-file is half-open (Black has a pawn on b7); plan 4 was generic. The usual e3 and Ne2 set-up is now named.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkbnr/ppp3pp/2N5/1B6/4p3/8/PPPP1PPP/R1BQK2R b KQkq - 0 7",
+      "name": "Ruy Lopez: Schliemann, 4.Nc3 fxe4 5.Nxe4 d5 6.Nxe5 ",
+      "eco": "C63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White hasn't sacrificed a piece; material is level apart from White's extra pawn, and Black's queen is attacked by the c6-knight.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/pp2pppp/1nn5/8/3P4/1QN2P2/PP3P1P/R1B1KB1R w KQkq - 1 10",
+      "name": "Caro-Kann: Panov-Botvinnik, 5...Nc6 6.Nf3 Bg4: 9.gxf3 Nb6",
+      "eco": "B13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The d5 push, White's main idea against the c6-knight, was missing; the g-file is half-open, and d4 is attacked at once.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/pp1nBppp/4p3/2ppP3/3P3P/2N5/PPP2PP1/R2QKBNR b KQkq - 0 7",
+      "name": "French: Chatard-Alekhine, Breyer, 7.Bxe7",
+      "eco": "C13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The weak squares after the bishop trade are dark, not light, and g4 with Qg4 can't both be played.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/ppp2ppp/1bnp4/4p3/2BPP3/2P2N2/P4PPP/RNBQ1RK1 w kq - 2 8",
+      "name": "Lasker Defense, Evans",
+      "eco": "C52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The b6-bishop blocks the b-file, and Black's main point is the endgame after giving the pawn back, which wasn't mentioned.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/1pp1ppbp/p1np1np1/8/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian: Fianchetto, Panno, 8.b3",
+      "eco": "E63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "a3 doesn't restrain ...b5; White's plan now meets it with cxb5 and a rook on c1. Overview was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/pp3ppp/3pbn2/4p3/4P3/1N3P2/PPP3PP/RNBQKB1R w KQkq - 2 7",
+      "name": "Sicilian: Prins (Moscow), 5...e5 6.Nb3 Be6",
+      "eco": "B54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 talked of Black blockading d5, plan 3 wrote castling as 0-0, and plan 4 named no real target; ...a5 is now given.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppp3pp/8/3pP1N1/4p3/2N5/PPP2PPP/R1BQKB1R b KQkq - 1 6",
+      "name": "Philidor: Philidor Countergambit, Steinitz Variation",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The main ideas, the e6 push and the knight sacrifice on e4 that ends in a fork on f7, were missing; f4 is not White's idea here.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/1pp1pppp/p7/8/2pPP3/5N2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+      "name": "Queen's Gambit Accepted: Alekhine Defense, Borisenko-Furman Variation",
+      "eco": "D21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's plan was generic; it now names a4 against ...b5 and Bxc4.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/2pppBpp/p7/1p6/4P3/8/PPPP1PPP/RNBQK1NR b KQkq - 0 3",
+      "name": "St. George Defence",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed the point of the sacrifice: Qh5+ and Qd5+ attack the king and the a8-rook together, because ...b5 has opened the diagonal.",
+      "severity": "substantive"
+    }
+  ]
+}

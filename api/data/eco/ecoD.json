@@ -41950,7 +41950,7 @@
     "name": "QGA: Mannheim, Main Line",
     "scid": "D23o",
     "analysis_json": {
-      "description": "The Mannheim Variation is a highly strategic and solid system against the Queen's Gambit Accepted. White opts for a fianchetto setup with g3 and Bg2, aiming for long-term pressure on the center and a slight space advantage. This opening leads to a positional game of maneuvering, where understanding pawn structures and piece placement is paramount. It is perfectly suited for patient, strategic players who enjoy accumulating small advantages and outplaying their opponents in a complex, yet not overly tactical, middlegame.",
+      "description": "The Mannheim Variation is a calm way to meet the Queen's Gambit Accepted. White used an early queen check to win back the pawn on c4 and has then settled the bishop on g2. Black has had no trouble developing, and the bishop on f5 plays an important role, because it helps stop White from pushing the e-pawn two squares. White would like to make that push and take over the centre. Black tries to prevent it, or to be so well developed that it doesn't hurt.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -41991,10 +41991,10 @@
         "Good Bishop vs Knight"
       ],
       "common_plans": [
-        "White: Complete development and prepare the central e2-e4 pawn break to challenge Black's grip on d5. Use the fianchettoed bishop to exert long-range pressure.",
-        "Black: Solidify the position with ...O-O, then seek counterplay with the ...c6-c5 pawn break. Develop the queenside and challenge White's control of the center.",
+        "White: Prepare e4 with Re1, so that the pawn is properly supported when it hits the f5-bishop.",
+        "Black: Castle, chase the queen with ...Nb6 if it stays on c4, and look for ...c5 to challenge the d4-pawn.",
         "White: Reposition the queen from c4 to a safer, more useful square like e2 or b3 to support the central advance or pressure the queenside.",
-        "Black: Neutralize White's fianchettoed bishop by controlling the long diagonal or seeking to trade it off, often after preparing ...c5."
+        "Black: Once White puts a rook on e1, play ...Ne4 to trade a pair of knights, hold up White's e-pawn and ease the defence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:17:02.399Z"
@@ -78983,7 +78983,7 @@
     "name": "Semi-Slav: Moscow, 7.e3 Nd7 8.Bd3 dxc4",
     "scid": "D43v",
     "analysis_json": {
-      "description": "This variation of the Moscow leads to a rich, strategic struggle where White trades the bishop pair for a space advantage and easier development. Black's plan revolves around neutralizing White's initiative and leveraging the long-term power of the two bishops, often by fianchettoing the light-squared bishop. The opening is perfect for strategic players who appreciate nuanced positional battles and long-term planning over immediate tactical fireworks.",
+      "description": "The Moscow Variation gives Black two bishops and a solid position, while White gets easier development and more say in the centre. White gave up the dark-squared bishop on f6 to avoid losing time. Black has now taken the pawn on c4 so that White's other bishop has to move a second time. White's centre pawns look healthy and the queen on f6 may become a target for the knights. If Black gets the e-pawn to e5 safely, the bishops will have open lines and the position should be comfortable.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -79022,8 +79022,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Recapture on c4, complete development, and use the central space advantage to prepare an e3-e4 pawn break. Another key plan is a queenside minority attack with a2-a3 and b2-b4-b5 to create weaknesses.",
-        "Black: Complete development with ...g6 and ...Bg7 to control the long diagonal and prepare the ...e6-e5 pawn break. Utilize the bishop pair and challenge White's control of the center."
+        "White: Recapture with Bxc4, castle, and use Ne4 to gain time against the f6-queen before Black is fully developed.",
+        "Black: Develop with ...Bd6 and castle, or fianchetto with ...g6 and ...Bg7, then play ...e5 to open the position for the two bishops."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:29:01.328Z"
@@ -89330,7 +89330,7 @@
     "name": "Semi-Slav: Meran, Old Main Line, 11.Nxb5 axb5",
     "scid": "D49i",
     "analysis_json": {
-      "description": "The Old Main Line of the Meran Variation is one of the sharpest and most theoretically demanding battlegrounds in chess. White sacrifices a knight on b5 to shatter Black's queenside and establish a powerful pawn on f6, launching a fierce initiative. This opening leads to a wildly complex, tactical struggle where White's positional compensation and attacking chances are pitted against Black's extra material, suiting players who are deeply prepared, highly tactical, and thrive in chaos.",
+      "description": "The Meran's Old Main Line is one of the most deeply studied lines in the Semi-Slav. White has just given up a knight on b5, but only for a moment, because the pawn on e5 now takes the knight on f6. When the dust settles, material is close to level and the position is anything but calm. Black has pawns in the centre and a half-open a-file, but the king is stuck in the middle and the pawn on b5 is loose. White tries to get at that king before Black's centre pawns become a force.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -89373,8 +89373,8 @@
         "Queenside Pawn Majority"
       ],
       "common_plans": [
-        "White aims to use the f6-pawn to cramp Black and fuel a kingside attack, often involving moves like Bg5 and Qh5, while trying to prevent Black from consolidating.",
-        "Black's primary plan is to survive the initial storm, neutralize the dangerous f6-pawn, complete development, and eventually leverage the extra piece and queenside pawn majority in the endgame."
+        "White: Regain the piece with exf6, castle quickly, and put the queen on e2 to attack the b5-pawn and look down the e-file.",
+        "Black: After White takes on f6, defend b5 with ...Qb6 and develop with ...Bb7, so that the d4-pawn is supported and the long diagonal is in use."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:23:43.665Z"
@@ -103004,7 +103004,7 @@
     "name": "QGD: Orthodox, Rubinstein Attack, 8...Re8 9.a3",
     "scid": "D64",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined represents a sophisticated strategic duel. White's 9.a3 is a key prophylactic and preparatory move, preventing Black's queenside counterplay (...Nb4) and preparing to gain space with b4. The game revolves around subtle maneuvering and the central tension, making it ideal for patient, strategic players who excel at long-term planning and understanding pawn structures.",
+      "description": "This is a slow and subtle line of the Queen's Gambit Declined. Both players are waiting. White doesn't want to move the f1-bishop yet, because if Black then takes on c4 the bishop will have moved twice. The little pawn move to a3 is a useful waiting move. It also gives the bishop a retreat on a2 if it does get to c4 and Black attacks it with the b-pawn. Black is solid but a little short of space, and is looking for a trade or two to make life easier.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -103044,8 +103044,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Prepare and execute the central e3-e4 pawn break, often after maneuvering the f3-knight. Expand on the queenside with b2-b4 to gain space and restrict Black.",
-        "Black: Control the e4-square to prevent White's break. Seek to resolve the 'bad' light-squared bishop, typically via ...b6 and ...Ba6 or ...Bb7. Create counterplay by challenging White's center with ...c5 or expanding on the queenside."
+        "White: Trade on d5, develop with Bd3 and castle, then push the b-pawn to b4 and b5 to weaken Black's queenside pawns.",
+        "Black: Wait with ...a6 or ...h6, then play ...dxc4 and ...Nd5 to swap pieces, or develop the c8-bishop with ...b6 and ...Bb7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:36:22.942Z"
@@ -112709,7 +112709,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c6 7.cxd5 cxd5 8.Nc3 Ne4 9.Nxe4",
     "scid": "D79e",
     "analysis_json": {
-      "description": "This variation leads to a highly strategic and positional battle, diverging from the typical sharp character of the main-line Gruenfeld. After White's exchange on e4, the game's focus shifts to the resulting pawn on e4, which can be either a powerful central asset for Black or a long-term target for White. This opening is perfect for patient, technical players who excel at subtle maneuvering, understanding pawn structures, and fighting for small, accumulating advantages in a seemingly symmetrical position.",
+      "description": "This quiet line of the Neo-Grünfeld loses its symmetry the moment Black takes back on e4, which has to happen straight away to regain the piece. Black's pawn then sits on e4, where it takes away squares from White's pieces and blunts the bishop on g2. It can also become a weakness, because White's knight and g2-bishop can attack it quickly and Black has to spend time defending it. White usually jumps into the centre with the knight and tries to surround the pawn. Black gives it cover and finishes developing, and chances are about even.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -112749,8 +112749,8 @@
         "Symmetrical pawn structure"
       ],
       "common_plans": [
-        "White: Pressure the e4-pawn (e.g., Ne5, f3), control the c-file, and potentially launch a queenside minority attack with b4.",
-        "Black: Solidify the e4-pawn (e.g., ...f5, ...Bf6), challenge for the d-file, and activate the light-squared bishop to ...f5 or ...e6."
+        "White: After Black recaptures, play Ne5 so that the g2-bishop attacks the e4-pawn, then add f3 or Qb3.",
+        "Black: Recapture with ...dxe4, protect the pawn with ...Qd5, and develop with ...Be6 and ...Nc6 to challenge the knight on e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:28:22.705Z"

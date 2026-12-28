@@ -444,7 +444,7 @@
       "icsbot": "Mad Dog Attack, BDG "
     },
     "analysis_json": {
-      "description": "The 'Mad Dog Attack' is a hyper-aggressive and speculative line within the Blackmar-Diemer Gambit, characterized by White's immediate 7.h4 pawn storm. White eschews positional considerations for a direct, all-out assault on the Black kingside, seeking to create weaknesses and open files for a decisive attack. This opening is tailored for fearless, tactical players who thrive on chaos, initiative, and high-risk, high-reward chess.",
+      "description": "The Mad Dog Attack lives up to its name. White has already given up a pawn in the Blackmar-Diemer Gambit, and now throws the h-pawn forward to attack the pawn on g6 before Black has castled. The idea is simple and dangerous at club level: open the h-file and join the bishop on c4 in an assault on the king. Objectively Black should be fine. There is an extra pawn to fall back on, and White's own king has little cover left.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -487,10 +487,10 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "White: Continue the kingside assault with O-O, Rg1, and g4, often sacrificing more material to open lines to the Black king.",
-        "White: Prevent Black from consolidating by keeping the position sharp and tactical.",
-        "Black: Complete development, castle, and challenge White's center with ...c5 or ...e5.",
-        "Black: Neutralize the attack through timely exchanges and use the extra pawn as a decisive long-term advantage."
+        "White: Push h5 to attack the g6-pawn, then exchange on g6 to open the h-file for the h1-rook.",
+        "White: Bring the f3-knight to e5 or g5, where it teams up with the c4-bishop against f7.",
+        "Black: Castle first to cover f7, then block the attack with ...h5 if White hasn't pushed there yet, or pin the f3-knight with ...Bg4 to add pressure on d4.",
+        "Black: Hit the centre with ...Nc6 or ...c5, since White's king is still there, and exchange pieces to make the extra pawn count."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T12:00:31.451Z"
@@ -98015,7 +98015,7 @@
     "name": "QGD: Tartakower, 8.Rc1 Bb7 9.cxd5 exd5",
     "scid": "D58q",
     "analysis_json": {
-      "description": "The Tartakower Defense with 9...exd5 leads to a highly strategic and classical position characterized by a symmetrical central pawn structure. White's main plan often revolves around the 'minority attack' on the queenside (b4-b5) to create a weakness, while Black seeks counterplay in the center or on the kingside. This opening is perfect for patient, positional players who enjoy long-term maneuvering and exploiting subtle structural nuances.",
+      "description": "The Tartakower is one of Black's most trusted defences in the Queen's Gambit. White has just exchanged on d5, so the central pawns are fixed, and the bishop on b7 looks at Black's own pawn for the time being. White has a half-open c-file to work on and can advance the b-pawn to create a weakness. Black gets easy development and can choose when to push the c-pawn. Neither side has anything to attack at once, so plans count for more than tactics.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -98055,10 +98055,10 @@
         "Kingside Counterplay"
       ],
       "common_plans": [
-        "White's minority attack: Advancing the b-pawn to b5 to weaken Black's queenside pawn structure, particularly the d5 pawn.",
-        "Black's central and kingside counterplay: Preparing a ...c5 pawn break or building an attack against the white king, often involving the f-pawn.",
-        "Struggle for the c-file: Both sides vie for control of the open c-file, a key strategic artery for infiltrating the opponent's position.",
-        "Piece maneuvering: Both sides engage in subtle piece repositioning (e.g., Black's ...Ne8-d6) to improve their setup before committing to a decisive plan."
+        "White: Start a minority attack with b4-b5, aiming to leave Black with a weak pawn on the half-open c-file. Taking on f6 first makes this easier to arrange.",
+        "Black: Play ...Nbd7 and ...c5 to gain space in the centre, accepting that the c- and d-pawns may need care later.",
+        "White: Develop with Bd3 and O-O, then use Ne5 to take a strong central post and support a kingside build-up.",
+        "Black: Use ...Ne4 to exchange pieces, since the d5-pawn supports the knight and the e7-bishop attacks the one on h4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:09:24.575Z"

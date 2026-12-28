@@ -11198,7 +11198,7 @@
     "name": "Catalan: Closed, Main Line, 9.e4 Bb7 10.b3 Rc8 11.Bb2 c5",
     "scid": "E09q",
     "analysis_json": {
-      "description": "This is a sophisticated and highly theoretical main line of the Closed Catalan, where both sides have completed their development and now engage in a deep strategic battle for the center. Black's key move, ...c5, directly challenges White's central pawn duo, leading to a complex struggle rich in positional nuance. This opening is perfect for strategic players who enjoy maneuvering, understanding pawn structure transformations, and fighting for small, accumulating advantages in a balanced but tense position.",
+      "description": "Both sides have finished developing in this Closed Catalan, and the centre is full of tension. Black has just pushed the c-pawn to attack d4, and the centre pawns can now be traded in several ways. Black's rook on c8 faces White's queen on c2, so an open c-file would suit Black. White's bishops on b2 and g2 become strong when the position opens. The line is well tested and roughly equal, so good timing decides who benefits.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -11240,10 +11240,10 @@
         "Queenside vs. Central Play"
       ],
       "common_plans": [
-        "White: Resolve the central tension with exd5 or d5 to open the position for the powerful Bg2, often creating pressure on Black's queenside or a passed d-pawn.",
-        "Black: Create counterplay with ...cxd4, opening the c-file for the rook and potentially isolating White's d-pawn, which can become a long-term target.",
-        "White: Maintain the space advantage, restrict Black's pieces, and slowly build up pressure, waiting for the right moment to break through.",
-        "Black: Neutralize the Catalan bishop (Bg2) through exchanges or by keeping the long diagonal blocked, aiming to simplify into an equal endgame."
+        "White: Trade with exd5, then bring the f3-knight to h4 and f5, which also uncovers the g2-bishop against d5.",
+        "Black: Open the c-file with ...cxd4 and ...dxc4 when it gains time on the c2-queen, and bring the d7-knight to c5 or e5.",
+        "White: After trading on d5, centralise with Rfe1 and Rad1 so that the rooks use the open e-file and back up the d4-pawn. Rfe1 straight away drops the e4-pawn.",
+        "Black: Answer a capture on d5 with ...exd5, and only once White's c-pawn has also been traded recapture on d5 with the b7-bishop or f6-knight, to block or exchange the g2-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:49:10.966Z"
@@ -12960,7 +12960,7 @@
     "moves": "1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Nfd2",
     "name": "Bogo-Indian Defense: New England Variation",
     "analysis_json": {
-      "description": "The New England Variation is a rare and provocative response to the Bogo-Indian Defense, aiming to sidestep mainstream theory and pose unique problems. By blocking the check with the f3-knight, White maintains flexibility for the b1-knight and prepares to challenge the b4-bishop, often with a3. This leads to a complex strategic battle where understanding piece placement and subtle plans is more important than memorizing long theoretical lines, suiting players who enjoy creating imbalances and outmaneuvering opponents in less-traveled positions.",
+      "description": "White blocks the check with the king's knight instead of the bishop or the other knight, which is an unusual choice. It keeps c3 free for the queenside knight and prepares to ask the bishop on b4 to move with the a-pawn. The cost is time, because the knight has already moved twice and takes away the c1-bishop's view. Black can develop naturally, castle and take a share of the centre. The position is equal, and neither side has to know much theory.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -13000,10 +13000,10 @@
         "Flexibility of White's knights"
       ],
       "common_plans": [
-        "White: Play a3 to challenge the b4-bishop, followed by queenside development with Nc3 and Rb1, aiming for a space advantage.",
-        "Black: Solidify the center with ...d5, complete development with ...O-O, and decide the bishop's fate (trading on d2 or retreating).",
-        "White: Control the center with g3 and e3, preparing a timely e4-break while rerouting the d2-knight to a more active square.",
-        "Black: Create counterplay with pawn breaks like ...c5 or ...a5 to undermine White's queenside structure."
+        "White: Play a3 to make the b4-bishop retreat or trade, then develop with e3 and Nc3 and return the d2-knight to f3 if needed.",
+        "Black: Solidify the centre with ...d5, castle, and drop the bishop to e7 if White attacks it, keeping both bishops.",
+        "White: Fianchetto with g3 and Bg2 so that the bishop presses on d5, castle, and aim for a later e4.",
+        "Black: Strike with ...c5 while White's pieces are still tangled, trading off the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:58:08.789Z"

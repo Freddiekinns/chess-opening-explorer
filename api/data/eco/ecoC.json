@@ -30671,7 +30671,7 @@
     "name": "French: Winawer, 6...Ne7 7.Nf3 Nbc6 8.a4 Bd7",
     "scid": "C19m",
     "analysis_json": {
-      "description": "This line of the Winawer French leads to a highly complex and strategically dense middlegame. White possesses a central space advantage and the long-term potential of the bishop pair, but must contend with the structural weakness of the doubled c-pawns. Black aims for a solid setup, looking to undermine White's center with the ...cxd4 break and generate counterplay against the queenside. This opening is perfect for patient, strategic players who thrive on understanding deep positional nuances and long-term plans.",
+      "description": "White has the two bishops and more space in this Winawer French, but the pawns on c2 and c3 are doubled and can become targets. White's last move with the a-pawn clears a3 for the bishop, where it would look down the dark squares that Black can no longer cover with a bishop of the same colour. Black develops on the queenside and may even castle there. The centre is closed, so play is slow at first. White has a modest edge.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -30713,8 +30713,8 @@
         "Exploiting pawn weaknesses (White's c-pawns vs. Black's potential d5 weakness)"
       ],
       "common_plans": [
-        "White: Play Ba3 to trade off Black's strong light-squared bishop or pressure d6, prepare a kingside pawn storm with f4-g4, and maintain central control.",
-        "Black: Challenge White's queenside with ...Qa5, execute the ...cxd4 pawn break to open lines against the d4 and c3 pawns, and maneuver the knight from e7 to f5 to pressure the center."
+        "White: Play Ba3 to press on c5 and the dark squares, develop with Be2 or Bd3, and castle kingside.",
+        "Black: Use ...Qa5 to attack the c3-pawn, put pressure on d4 with ...Nf5, and undermine the e5-pawn with ...f6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:35:10.994Z"
@@ -60571,7 +60571,7 @@
       "chronos": "KGA: Allgaier, Blackburne gambit"
     },
     "analysis_json": {
-      "description": "The Allgaier-Blackburne Gambit is one of the sharpest and most sacrificial lines in chess, where White gives up a knight to permanently expose the Black king. This opening leads to a wild, unbalanced tactical battle where White's compensation is a ferocious, lasting attack. It is the epitome of high-risk, high-reward chess, suited for daring players who revel in chaos and are skilled at prosecuting an attack against all odds.",
+      "description": "White has given up a knight on f7 to drag Black's king out in this old King's Gambit line. The pawns are level, so White is a whole knight down, with quick development and open lines around the king in return. White will push the d-pawn, recapture on f4 with the bishop and check on c4. Black has an extra piece and can return some material to blunt the attack. It's great fun in fast games, but with careful defence Black is clearly better.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -60616,10 +60616,10 @@
         "Compensation for a Sacrifice"
       ],
       "common_plans": [
-        "White: Rapidly develop with Bc4 and d4, using the open f-file and active queen (often to d4) to create immediate threats against Black's exposed king.",
-        "White: Prevent Black from consolidating by maintaining constant pressure and seeking mating attacks.",
-        "Black: Survive the initial onslaught by challenging the center with ...d5, developing pieces to defend the king, and seeking to trade pieces.",
-        "Black: Consolidate the position and leverage the extra piece to convert the material advantage in the middlegame or endgame."
+        "White: Play d4 and Bxf4 to open lines, then give the check on c4 and castle to bring the rook onto the f-file.",
+        "White: Keep the queens on the board and avoid slow moves, since the attack is the only return for the missing knight.",
+        "Black: Play ...d5 to block the check on c4 and free the c8-bishop, even if it costs a pawn.",
+        "Black: Push ...f3 to break up White's kingside, then play ...Be7 to attack the h4-pawn, where a capture comes with check."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:25:03.987Z"
@@ -75145,7 +75145,7 @@
     "name": "Russian Game: Modern Attack, 3...Nxe4, Main Line, 7...Qh4",
     "scid": "C43s",
     "analysis_json": {
-      "description": "This variation represents one of the sharpest and most aggressive ways for Black to play the Russian Game. The early queen sortie with 7...Qh4 immediately creates threats against the white kingside, aiming to seize the initiative and dictate the course of the game. This line leads to double-edged, tactical positions that are ideal for audacious players who thrive on complications and are comfortable with calculated risks.",
+      "description": "Black's queen comes straight to h4 in this sharp line of the Petroff, joining the strong knight on e4 against White's kingside. Black intends to castle queenside and push the kingside pawns. White is safely castled and has to decide how to deal with the knight. The usual way is to strike at the centre with the c-pawn, which can also run on to c5 and shut in Black's bishop on f8. Material is level, and the chances are roughly balanced.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -75184,10 +75184,10 @@
         "Queen as an Attacking Piece"
       ],
       "common_plans": [
-        "White: Neutralize the black queen with moves like Qe2 and g3, complete development, and fight for central control with c4.",
-        "Black: Continue kingside pressure with ...Bd6 and ...f5, prevent White's consolidation, and maintain the initiative.",
-        "White: Use the semi-open d-file and potentially launch a central or queenside counterattack.",
-        "Black: Ensure their own king's safety as the position can open up quickly."
+        "White: Play c4 to attack the d5-pawn, and push on with c5 once Black castles queenside, to gain space against the king.",
+        "Black: Castle queenside, develop with ...Bd6 if White allows it, and advance ...g5 to start an attack on White's king.",
+        "White: Challenge the e4-knight with Nc3 or Nd2, and accept doubled c-pawns if they open the b-file towards Black's king.",
+        "Black: Keep the e4-knight protected by the d5-pawn, and once castled use ...Bg4 to harass White's queen if White plays on the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:44:39.846Z"

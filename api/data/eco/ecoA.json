@@ -4578,7 +4578,7 @@
     "moves": "1. g3 d5 2. Bg2 e5 3. c4 dxc4 4. b3",
     "name": "Hungarian Opening: Winterberg Gambit",
     "analysis_json": {
-      "description": "The Winterberg Gambit is a sharp and aggressive line within the Hungarian Opening, designed to seize the initiative at the cost of a pawn. White aims to accelerate development, open the b-file, and unleash the power of the fianchettoed bishop on g2, leading to a dynamic and tactical battle. This opening is perfect for creative and aggressive players who thrive on compensation and are comfortable navigating complex, non-standard positions.",
+      "description": "White gives up the c-pawn in this rare gambit and offers another pawn trade on b3 to get the pieces working. If Black takes, White's queen comes to b3 and looks at both b7 and f7, with the bishop on g2 helping against b7. Black has a pawn in the centre and an extra one in hand, so there's no need to panic. Simple development with the knights and king's bishop is enough. Black is somewhat better, though White's play is easy to find.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -4620,8 +4620,8 @@
         "Queen-side Attack"
       ],
       "common_plans": [
-        "White: Recapture on c4, often via Qa4+, place a rook on b1 to pressure the b-file, and use the Bg2 to control the long diagonal.",
-        "Black: Attempt to consolidate the extra pawn with ...b5, develop pieces rapidly to counter White's initiative, and challenge White's central influence."
+        "White: After Black takes on b3, recapture with the queen to press on b7 and f7, then develop with Nf3, Nc3 and O-O.",
+        "Black: Take with ...cxb3 and develop with ...Nc6 or ...Nf6 and then ...Bd6. Avoid ...b5, which exposes the a8-rook."
       ],
       "books": [
         {
@@ -99296,7 +99296,7 @@
     "name": "Torre Attack: 3...h6 4.Bxf6 Qxf6 5.e4 d6 6.Nc3 g6",
     "scid": "A46z",
     "analysis_json": {
-      "description": "This variation of the Torre Attack leads to a strategically complex battle where White's central space advantage is pitted against Black's long-term asset of the bishop pair. The game revolves around maneuvering and long-term plans rather than immediate tactical fireworks. It is well-suited for strategic players who enjoy building pressure slowly and understanding the nuances of pawn structures and piece activity.",
+      "description": "White has swapped a bishop for a knight in this Torre Attack and taken the centre with pawns on d4 and e4. Black's queen was drawn out to f6 and will usually step back to e7 or d8 when the e-pawn comes forward. Black has the two bishops, and the one going to g7 can be strong if the centre opens. White's development is quicker, though, so the next few moves matter. The position is about equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -99336,10 +99336,10 @@
         "Undermining the Center"
       ],
       "common_plans": [
-        "White: Use central space to launch a kingside attack, often with Qd2 and O-O-O followed by g4-h4.",
-        "White: Solidify the center and restrict Black's pieces, preparing a timely f2-f4 break.",
-        "Black: Complete the kingside fianchetto (...Bg7, ...O-O) and challenge the center with ...c5.",
-        "Black: Develop the queenside (...Nd7, ...a6, ...b5) and use the g7-bishop to create counterplay."
+        "White: Develop with Qd2 and castle queenside, then use the h-pawn against Black's loosened kingside.",
+        "White: Play Bd3, castle, and push e5 to gain time on the f6-queen and shut in Black's fianchettoed bishop.",
+        "Black: Complete the kingside fianchetto (...Bg7, ...O-O) and challenge the centre with ...c5.",
+        "Black: Develop the queenside with ...Nd7, ...a6 and ...b5, put the other bishop on b7, and step back with ...Qe7 when White threatens e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T21:10:18.703Z"

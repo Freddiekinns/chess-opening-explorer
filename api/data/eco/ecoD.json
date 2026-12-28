@@ -47086,7 +47086,7 @@
     "name": "QGA: Classical, 6...a6 7.Bb3 Nc6 8.Nc3",
     "scid": "D27j",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted leads to a classical and strategically rich middlegame. Both sides complete their development logically, leading to a fight for central control and the initiative. The game often revolves around the tension in the center, with a common theme being the creation of an Isolated Queen's Pawn (IQP) for White, which dictates the plans for both players.",
+      "description": "This is one of the standard positions of the Queen's Gambit Accepted. White has won the pawn back and already moved the bishop to b3, so ...b5 no longer attacks it. The bishop still looks at d5 and e6. White would like to push the d-pawn and open the centre while Black is still developing. Black either gains space with the b-pawn or trades on d4, which leaves White with an isolated pawn and active pieces. White has a small edge.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47128,9 +47128,9 @@
         "Piece Coordination"
       ],
       "common_plans": [
-        "White: Often aims to create and exploit an Isolated Queen's Pawn (IQP) on d4 for attacking chances, or to achieve a favorable central pawn break with d4-d5.",
-        "Black: Aims to neutralize White's central pressure, often by exchanging on d4 to blockade the resulting IQP, and seeks counterplay through queenside expansion with ...b5.",
-        "Both sides: Maneuver pieces to control key central squares and prepare for a transition into a favorable middlegame structure."
+        "White: Bring the queen to e2 and a rook to d1, then push d5 to open the centre for the b3-bishop.",
+        "Black: Trade on d4 to give White an isolated pawn, then play ...Be7 and ...O-O and put a knight in front of it on d5.",
+        "Black: Expand with ...b5 and ...Bb7, which gains space and puts the bishop on a strong diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:44:32.726Z"
@@ -58638,7 +58638,7 @@
     "name": "QGD Tarrasch: von Hennig-Schara Gambit, Main Line (11.Be2 O-O-O)",
     "scid": "D32i",
     "analysis_json": {
-      "description": "The von Hennig-Schara Gambit is a sharp and aggressive response to the Tarrasch Defense, where Black sacrifices a pawn for rapid development and a powerful initiative. This line leads to highly dynamic and imbalanced positions, often featuring opposite-side castling and fierce attacks. It is perfectly suited for tactical players who enjoy seizing the initiative and are comfortable navigating complex, double-edged situations.",
+      "description": "Black has given up a pawn in this Tarrasch gambit and has quick development to show for it. Black has castled queenside, and the rook on d8 stands on the same file as White's queen. White is solid, with the pawn on e3 blunting the bishop on c5, and is ready to castle. After that the kings stand on opposite sides and Black pushes the g-pawn to attack. White is a pawn up and somewhat better, but has to respect the threats.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -58679,10 +58679,10 @@
         "Development Advantage"
       ],
       "common_plans": [
-        "Black aims to use their lead in development to launch a swift attack against the white king, often utilizing the open c- and d-files and preparing a pawn storm on the queenside.",
-        "White's primary plan is to consolidate, complete development (usually by castling short), neutralize Black's immediate threats, and then leverage the extra pawn in a simplified middlegame or endgame.",
-        "Black will often try to prevent White from castling safely and keep the white king stuck in the center as a target.",
-        "White often plays a3 to control the b4-square and prepare to challenge Black's active pieces, aiming to trade down to a favorable endgame."
+        "Black: Push ...g5 and ...g4 to drive the f3-knight away and open lines against White's castled king.",
+        "White: Castle and move the queen off the d-file to c2, so that a discovered attack by the d7-bishop has no target.",
+        "Black: Tuck the king away with ...Kb8 and bring the h8-rook to the centre or behind the g-pawn, before White can trade pieces.",
+        "White: Advance a3 and b4 to chase the c5-bishop and open lines on the queenside, where Black's king lives."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:45:37.895Z"

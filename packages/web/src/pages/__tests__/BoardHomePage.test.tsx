@@ -5,7 +5,7 @@
 import { act, configure, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { createRequire } from 'node:module';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
-import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 
 vi.mock('../../lib/homeSwitch', () => ({ HOME_BOARD_ON: true, homeBoard: true }));
 const practice = vi.fn();
@@ -108,7 +108,9 @@ const heading = (name: string | RegExp) => screen.findByRole('heading', { level:
 describe('arriving', () => {
   it('shows the first moves and the picks without asking for a position', () => {
     visit();
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Pick an opening to learn');
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
+      'Pick an opening to explore'
+    );
     expect(screen.getByRole('button', { name: /^Play e4, \d+% of games$/ })).toBeVisible();
     expect(screen.getByRole('link', { name: /London System/ })).toHaveAttribute(
       'href',
@@ -166,13 +168,26 @@ describe('sharing', () => {
 });
 
 describe('ways in', () => {
-  it('offers your own games beside the picks', async () => {
+  it('offers your own games and every opening beside the picks', async () => {
     const router = visit();
-    expect(screen.getByRole('button', { name: 'Surprise me' })).toBeVisible();
-    expect(screen.getByRole('button', { name: 'Browse all' })).toBeVisible();
-    expect(screen.queryByRole('button', { name: 'Paste a game' })).toBeNull();
-    fireEvent.click(screen.getByRole('link', { name: 'Analyse your games' }));
+    expect(screen.queryByRole('link', { name: /Find an opening by its moves/ })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: /^Browse all openings/ }));
+    expect(Element.prototype.scrollIntoView).toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('link', { name: /^Analyse your games/ }));
     await waitFor(() => expect(router.state.location.pathname).toBe('/analyse'));
+  });
+
+  it('searches from the page itself, and opens a saved opening from there on the board', async () => {
+    localStorage.setItem('openingbook:recent-openings', '[]');
+    const router = visit('/#e4-e6-black');
+    fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Back to the start' }));
+    fireEvent.focus(await screen.findByPlaceholderText('Search by name or moves'));
+    const list = (await screen.findAllByRole('heading', { level: 3, name: 'Your repertoire' }))[0];
+    fireEvent.click(
+      within(list.closest('section')!).getByRole('button', { name: /French Defense/ })
+    );
+    await waitFor(() => expect(router.state.location.hash).toBe('#e4-e6-black'));
   });
 
   it('plays a pick on the board, and Back is home', async () => {
@@ -223,7 +238,15 @@ describe('an opening on the board', () => {
     fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
     expect(screen.getByRole('button', { name: 'Remove from repertoire' })).toBeVisible();
     fireEvent.click(screen.getByRole('button', { name: 'Back to the start' }));
-    expect(await screen.findByRole('heading', { name: 'Your repertoire' })).toBeVisible();
+    expect(await screen.findByRole('button', { name: 'Your repertoire' })).toHaveAttribute(
+      'aria-pressed',
+      'true'
+    );
+    fireEvent.click(screen.getByRole('button', { name: 'Classical' }));
+    expect(screen.getByRole('button', { name: 'Your repertoire' })).toHaveAttribute(
+      'aria-pressed',
+      'false'
+    );
   });
 
   it('draws a plan on the board and says it', async () => {
@@ -328,5 +351,63 @@ describe('off the beaten track', () => {
     down = false;
     fireEvent.click(retry);
     await heading(/Polish|Orangutan|Sokolsky/);
+  });
+});
+
+describe('on a phone', () => {
+  beforeEach(() =>
+    vi.stubGlobal('matchMedia', (query: string) => ({
+      matches: query === '(max-width: 767px)',
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    }))
+  );
+  afterEach(() => vi.stubGlobal('matchMedia', undefined));
+
+  it('arrives at three openings and three ways on, with no board', () => {
+    visit();
+    expect(screen.queryByTestId('explorer-board')).toBeNull();
+    expect(screen.getByRole('heading', { level: 2, name: 'Good first openings' })).toBeVisible();
+    expect(screen.getByRole('link', { name: /Playing White.*Italian Game/ })).toBeVisible();
+    expect(screen.queryByRole('link', { name: /London System/ })).toBeNull();
+    expect(screen.getByRole('button', { name: /^Browse all openings/ })).toBeVisible();
+    expect(screen.getByRole('link', { name: /^Analyse your games/ })).toBeVisible();
+  });
+
+  it('opens the board from its button; Back undoes a move, then the board', async () => {
+    const router = visit('/?utm=x');
+    fireEvent.click(screen.getByRole('link', { name: /^Find an opening by its moves/ }));
+    expect(await screen.findByTestId('explorer-board')).toBeVisible();
+    expect(router.state.location).toMatchObject({ search: '?utm=x', hash: '#white' });
+    const title = screen.getByRole('heading', { level: 1 });
+    expect(title).toHaveTextContent('Find an opening by its moves');
+    fireEvent.click(screen.getByRole('button', { name: /^1\.e4\s*King's Pawn Game/ }));
+    await heading("King's Pawn Game");
+    await router.navigate(-1);
+    await waitFor(() => expect(screen.queryByTestId('opening-panel')).toBeNull());
+    expect(screen.getByTestId('explorer-board')).toBeVisible();
+    await router.navigate(-1);
+    await waitFor(() => expect(screen.queryByTestId('explorer-board')).toBeNull());
+  });
+
+  it('keeps the board up when a line is taken back to the start, or turned round', async () => {
+    const router = visit('/#e4-white');
+    await heading("King's Pawn Game");
+    fireEvent.click(screen.getByRole('button', { name: 'Previous move' }));
+    await waitFor(() => expect(router.state.location.hash).toBe('#white'));
+    fireEvent.click(screen.getByRole('button', { name: 'Turn the board round' }));
+    await waitFor(() => expect(router.state.location.hash).toBe('#black'));
+    fireEvent.click(screen.getByRole('button', { name: 'Turn the board round' }));
+    await waitFor(() => expect(router.state.location.hash).toBe('#white'));
+    expect(screen.getByTestId('explorer-board')).toBeVisible();
+  });
+
+  it('puts saved openings where the suggestions were', async () => {
+    const router = visit('/#e4-c5-black');
+    fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
+    await router.navigate('/');
+    expect(await heading('Your repertoire')).toBeVisible();
+    expect(screen.getByRole('link', { name: 'Sicilian Defense' })).toBeVisible();
+    expect(screen.queryByText('Good first openings')).toBeNull();
   });
 });

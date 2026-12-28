@@ -62220,7 +62220,7 @@
       "icsbot": "Bogoljubow Variation, Tarrasch "
     },
     "analysis_json": {
-      "description": "The Bogoljubow Variation is a sharp and strategically complex response within the Tarrasch Defense, initiated by the ambitious 10...c4. This move seizes queenside space and creates a unique, unbalanced pawn structure at the cost of ceding the critical d4 square to White. The resulting middlegames are rich and double-edged, ideal for strategic players who enjoy maneuvering and fighting for the initiative in non-standard positions.",
+      "description": "Black pushes the c-pawn past White's pawn on d4 in this Tarrasch Defence instead of accepting an isolated pawn. That gains space on the queenside, but it also takes the pressure off White's centre. White's pieces point at the pawn on d5, with the bishop on g2 and the one on g5 both working against it. White can put a knight on e5 or chip away at the c-pawn. The position is close to equal, with White pressing a little.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -62260,10 +62260,10 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Occupy the d4 square with a knight (e.g., via Ne1-d3), pressure the d5 pawn, and prepare a central break with e4.",
-        "Black: Support the c4-pawn with ...b5, expand on the queenside, and use the gained space to create threats.",
-        "White: Restrain Black's queenside play with moves like a3 or b3, while improving piece coordination for a central assault.",
-        "Black: Challenge White's control of the center by rerouting pieces, often aiming to trade off White's powerful light-squared bishop."
+        "White: Put a knight on e5, support it with f4, and trade on f6 to weaken Black's hold on the d5-pawn.",
+        "Black: Challenge the e5-square with ...h6 and an exchange on f6, then trade the f6-bishop for White's knight if it lands there.",
+        "White: Undermine the c4-pawn with b3, or prepare e4 to open the diagonal of the g2-bishop against d5.",
+        "Black: Once pieces have been traded on e5, expand with ...b5 and ...b4 to push the c3-knight away from its attack on the d5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:03:42.274Z"
@@ -68009,7 +68009,7 @@
     "name": "QGD: Exchange, Main Line, 9.Nf3 Re8 10.O-O-O Nf8 11.h3",
     "scid": "D36r",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined Exchange Variation is a sharp, double-edged battle defined by opposite-side castling. White foregoes the typical minority attack for a direct assault on the Black king, using moves like h3 and g4 to launch a pawn storm. This opening is ideal for aggressive, tactical players who enjoy complex positions where calculating attacking and defensive resources is paramount.",
+      "description": "Most Exchange Queen's Gambits are quiet, but not when White castles queenside. The kings now stand on opposite wings, and White's small step with the h-pawn prepares to push the g-pawn without letting a knight or bishop use g4. Black's knight on f8 guards the kingside and gives the c8-bishop its diagonal back. Black will push the queenside pawns in return. White's attack is easier to understand, but the chances are about even.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -68053,7 +68053,7 @@
       ],
       "common_plans": [
         "White's Plan: Initiate a kingside pawn storm with g4 and h4-h5 to open lines against the Black king, often sacrificing material to maintain the attack's momentum.",
-        "Black's Plan: Solidify the kingside defense (e.g., with ...Ng6), and launch a counter-attack on the queenside with moves like ...a6 and ...b5, or challenge the center with a timely ...c5 pawn break."
+        "Black's Plan: Solidify the kingside defence (e.g., with ...Ng6), and launch a counter-attack on the queenside with moves like ...a6 and ...b5, or challenge the centre with a timely ...c5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:33:23.985Z"
@@ -80960,7 +80960,7 @@
       "icsbot": "Center Variation, Semi-Slav "
     },
     "analysis_json": {
-      "description": "The Center Variation (7. e4) is a sharp and ambitious attempt by White to seize the initiative against the solid Semi-Slav. By immediately challenging Black in the center, White aims to open the position and create tactical possibilities, often leading to a dynamic struggle where piece activity and precise calculation are key. This line is perfect for players who enjoy fighting for the initiative from the opening and are comfortable in complex, open middlegames.",
+      "description": "White pushes the e-pawn at once in this Semi-Slav, before developing the bishops or castling. The idea is to open the centre and give the bishops room before Black is fully developed. Black's best answer is to take the pawn and trade knights, and then hit back with the e-pawn too. White's queen ends up on an open file with the king still uncastled, so Black often gets the easier game. The position is about equal, but White has to be careful.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -81001,10 +81001,10 @@
         "Black's Queenside Counterplay"
       ],
       "common_plans": [
-        "White aims to open the center with e4xd5, develop rapidly, and use the open files to attack. The knight on e4 after the exchanges becomes a key piece.",
-        "Black typically responds with ...dxe4, aiming to neutralize White's central pressure, complete development, and seek counterplay against the d4-pawn or on the queenside with a ...b5 push.",
-        "White often castles kingside and prepares to use the f-pawn to support the attack or challenge Black's control of e5.",
-        "Black focuses on solidifying the position, often with moves like ...Be7 and ...O-O, before challenging White's central grip with a timely ...c5 pawn break."
+        "White: Recapture on e4 with the knight and then the queen, develop with Bd3 or Be2, and castle quickly before the e-file opens.",
+        "Black: Trade everything on e4 and strike back with ...e5. If White takes that pawn, castle, because the e-file matters more than the pawn.",
+        "White: Meet ...e5 by taking the pawn, but after Black castles leave the d6-bishop alone, since capturing it allows ...Re8, pinning the queen to the king. Play Bd3 and castle instead.",
+        "Black: Castle and bring a rook to e8 to face White's queen and king, and free the c8-bishop by playing ...e5 and moving the d7-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:38:44.489Z"

@@ -85383,7 +85383,7 @@
     "name": "Sicilian: Maroczy Bind, 6.Nc2 Nf6 7.Nc3 d6 8.Be2 Nd7",
     "scid": "B37j",
     "analysis_json": {
-      "description": "The Maroczy Bind is a highly strategic system where White uses the c4 and e4 pawns to clamp down on the d5 square, aiming for a space advantage and long-term positional pressure. Black's plan, highlighted by the maneuver 8...Nd7, involves patiently undermining this central control by rerouting pieces to challenge key squares and preparing pawn breaks. This opening leads to a complex, maneuvering game ideal for players who excel at strategic planning and understanding subtle positional nuances.",
+      "description": "White's pawns on c4 and e4 form the Maróczy Bind, which makes it hard for Black to play the freeing move with the d-pawn. The knight on c2 has stepped aside from a trade that would ease Black's cramped position. Black's knight has just moved to d7, which opens the g7-bishop's diagonal towards the knight on c3 and heads for c5. The game is slow and strategic. White has more space and a small edge, while Black tries to nibble at the pawns.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -85425,10 +85425,10 @@
         "Piece Maneuvering"
       ],
       "common_plans": [
-        "White: Expand on the queenside with a3 and b4, control the center, and prepare for a kingside attack if Black is passive.",
-        "White: Exchange Black's fianchettoed bishop with Bd3 and Bh6 to weaken the dark squares around the king.",
-        "Black: Challenge White's center with the ...b5 pawn break, often prepared by ...a6.",
-        "Black: Reroute the knight from d7 to c5 or e5 to pressure White's center and challenge the e4 pawn."
+        "White: Castle, support e4 with f3, and expand on the queenside with Rb1 and b4 to push a knight away from c5.",
+        "White: Trade the g7-bishop with Be3, Qd2 and Bh6, which weakens the dark squares around Black's king.",
+        "Black: Challenge White's centre with the ...b5 pawn break, often prepared by ...a6.",
+        "Black: Reroute the knight from d7 to c5 or e5 to pressure White's centre and challenge the e4 pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:53:44.093Z"
@@ -150344,7 +150344,7 @@
     "name": "Sicilian: Najdorf, Poisoned Pawn, 9.Nb3 Qa3 10.Bxf6",
     "scid": "B97l",
     "analysis_json": {
-      "description": "The Poisoned Pawn variation is one of the sharpest and most theoretically demanding lines in chess, epitomizing a high-stakes tactical battle. White sacrifices the b2-pawn for a significant lead in development and a ferocious attack against the black king, while Black bravely accepts the material and navigates a minefield to consolidate. This opening is perfect for fearless, tactical players who excel at calculation and are comfortable with double-edged, chaotic positions where the initiative is paramount.",
+      "description": "The Poisoned Pawn is one of the most famous gambles in the Sicilian. Black's queen has eaten the pawn on b2 and sits on a3, while White is ahead in development. White now takes the knight on f6, and Black has to take back with the g-pawn, which breaks up the pawns near the king. White hopes to open lines before Black gets organised. Black has an extra pawn and the two bishops, and with accurate play the chances are balanced.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -150388,10 +150388,10 @@
         "Queen Activity as a Nuisance"
       ],
       "common_plans": [
-        "White aims to launch a decisive kingside attack, using the open f-file and superior development, often with moves like Bd3, 0-0, and a g4-g5 pawn storm.",
-        "White seeks to exploit the dark-square weaknesses around the Black king following the Bxf6 exchange.",
-        "Black's primary goal is to survive the initial onslaught, consolidate their position, and convert the extra pawn in the long run.",
-        "Black looks for counterplay using the active queen on a3, often targeting White's queenside or creating diversions in the center to relieve pressure."
+        "White: Develop with Be2 and castle kingside, then push f5 to put pressure on e6 and open the f-file against Black's king.",
+        "White: Make use of Black's broken kingside pawns and dark squares, and gain time on the a3-queen with Nb1 when it helps.",
+        "Black: Recapture with ...gxf6, develop with ...Nc6 and ...Bd7, and keep the king in the centre or send it to the queenside.",
+        "Black: Gain space with ...h5, keep the queen active on the queenside, and trade queens if possible, when the extra pawn counts."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:54:02.980Z"

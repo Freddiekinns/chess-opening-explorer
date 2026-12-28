@@ -47145,7 +47145,7 @@
     "name": "QGA: Classical, 6...a6 7.Bd3",
     "scid": "D27d",
     "analysis_json": {
-      "description": "The Classical QGA with 7.Bd3 is a highly strategic and flexible system for White. Instead of immediately challenging Black's queenside expansion with a move like 7.a4, White opts for solid development, keeping the bishop on d3 to support the center and eye the kingside. The resulting positions are often balanced and lead to a complex middlegame where understanding pawn structures, particularly the isolated queen's pawn (IQP) or hanging pawns, is paramount. This opening is perfect for strategic players who enjoy maneuvering and accumulating small advantages.",
+      "description": "In this quiet line of the Queen's Gambit Accepted, White moves the bishop back before Black can chase it with the b-pawn. From d3 the bishop looks at the kingside and helps support a push of the e-pawn. If Black trades on d4, White usually ends up with an isolated pawn there, which gives free play for the pieces but needs protection later. Black has a sound position and only needs to finish developing. The game is close to equal, with White hoping to use the more active pieces.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -47186,9 +47186,9 @@
         "Pawn Breaks"
       ],
       "common_plans": [
-        "White: Achieve the e4-e5 pawn break, utilize the d5 square as an outpost in IQP positions, and build a kingside attack.",
-        "Black: Neutralize White's central pressure, blockade an eventual IQP on d5, and launch a queenside minority attack with ...b5-b4.",
-        "Both: Fight for control of the d-file and key central squares, often leading to transitions into endgames where the pawn structure is the deciding factor."
+        "White: After a trade on d4, develop with Nc3 and Bg5, and look for d5 to open the centre while Black's king is unsettled.",
+        "Black: Trade with ...cxd4, develop with ...Nc6 and ...Be7, and put a knight on d5 to block the isolated pawn.",
+        "White: If Black pushes ...b5, hit the pawns with a4, so that they have to advance and leave the c4-square weak."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:44:53.997Z"
@@ -49809,7 +49809,7 @@
     "name": "QGA: Classical, 8...Bb7 9.Rd1 Nbd7 10.Nc3 Qb6",
     "scid": "D29n",
     "analysis_json": {
-      "description": "This is a mainline, strategically complex variation of the Queen's Gambit Accepted. Black establishes a solid queenside presence and challenges White's central control, often leading to positions with an Isolated Queen's Pawn (IQP) for White. The game revolves around a sophisticated battle of maneuvering, where understanding pawn structures and long-term plans is paramount, making it ideal for experienced, strategic players.",
+      "description": "This is a main line of the Queen's Gambit Accepted, reached when both sides follow the most natural moves. Black has gained space on the queenside, and the bishop on b7 has a clear diagonal towards White's king. White's rook on d1 supports the d-pawn, so White is ready to open the centre before Black has castled. Black's queen has gone to b6, partly to step off the d-file, where the rook might cause trouble. It's a well-balanced position in which one well-timed pawn push can change everything.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -49851,8 +49851,8 @@
         "Blockade"
       ],
       "common_plans": [
-        "White: Achieve the d4-d5 pawn break, utilize the d-file for pressure, and potentially launch a kingside attack in IQP structures.",
-        "Black: Neutralize White's center via ...cxd4, blockade any potential IQP, and advance the queenside pawn majority."
+        "White: Break with d5 or e4 while Black's king is still in the centre, using the d1-rook as soon as the file opens.",
+        "Black: Bring the rook to d8 to control d5, develop with ...Be7, and castle before the centre opens."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:59:21.969Z"
@@ -85672,7 +85672,7 @@
       "ct": "Semi-Slav Defense, Meran Variation"
     },
     "analysis_json": {
-      "description": "The Larsen Variation is a razor-sharp and theoretically dense line within the Meran, leading to a fierce battle for the center and the initiative. Black immediately challenges White's spatial ambitions with the ...b4 and ...c5 thrusts, creating a dynamic and unbalanced position. This opening is perfect for aggressive, tactical players who thrive in complex situations and are not afraid to engage in a concrete, calculational fight from the very beginning.",
+      "description": "This is one of the sharp main lines of the Meran, and pieces are in contact all over the board. White's pawn on e5 has driven Black's knight to d5, where it stands very well. White's own knight has been pushed to the edge on a4, but from there it bears down on the c5-pawn. White is slightly ahead in development and hopes to attack before Black castles. Black has a strong bishop on b7 and good central squares, so if the king reaches safety there's little to complain about.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -85713,8 +85713,8 @@
         "Blockading the e5-pawn"
       ],
       "common_plans": [
-        "White: Castle and play dxc5 to open the position, try to exploit the misplaced Na4, and use the e5-pawn to launch a kingside attack.",
-        "Black: Maintain the strong Nd5 knight, exert pressure on the d4-pawn, complete development, and use the b4-pawn as a long-term asset to create queenside threats."
+        "White: Castle and let Black take on d4, then play Re1 and recapture there with the f3-knight, building an attack on the uncastled king.",
+        "Black: Trade with ...cxd4, keep the knight firmly on d5, and develop with ...Be7 and ...O-O to complete the set-up."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:04:32.432Z"

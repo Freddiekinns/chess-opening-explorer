@@ -37774,7 +37774,7 @@
     "name": "Bishop's Opening: Urusov Gambit, 6.Bg5 Nc6 Defence",
     "scid": "C24",
     "analysis_json": {
-      "description": "The Urusov Gambit leads to a sharp, dynamic struggle where White sacrifices a pawn for a significant lead in development and immediate attacking chances. Black's 6...Nc6 is a solid and principled response, developing a piece while challenging White's active queen. The resulting positions are tactical and open, ideal for players who enjoy fighting for the initiative and are comfortable navigating complex, double-edged middlegames.",
+      "description": "The Urusov Gambit gives up a pawn for quick development, but Black's knight move to c6 comes at an awkward moment for White. It attacks the queen on d4, so White has to spend a move on her instead of bringing out another piece. White still has active bishops and chances against Black's king if it stays in the centre. Black has an extra pawn and no real weaknesses, though, and should come out a little better with sensible development. The main thing for Black is not to waste time.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -37816,8 +37816,8 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White aims to exploit the pin on f6, often with Bxf6 to damage Black's pawn structure, and continue development rapidly with Nc3 and O-O (or O-O-O) to launch an attack.",
-        "Black seeks to complete development with ...Be7 and ...O-O, neutralize White's initiative, and challenge the exposed white queen. After consolidating, Black can use their solid structure to launch a counterattack."
+        "White: Move the queen first, since taking on f6 at once would leave her hanging, then develop with Nc3 and castle queenside.",
+        "Black: If the queen steps away without giving check, push ...d5 at once to shut out the c4-bishop, then unpin with ...Be7 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:07:10.607Z"
@@ -149631,7 +149631,7 @@
     "name": "Spanish: Closed, Chigorin, 13...Bd7 14.Nf1",
     "scid": "C99c",
     "analysis_json": {
-      "description": "The Chigorin Variation of the Closed Spanish is a pinnacle of classical chess strategy, leading to a complex and profound middlegame. Both sides engage in deep maneuvering, with White aiming to build a central and kingside initiative via the Nf1-g3 plan, while Black seeks counterplay on the queenside and c-file. This opening is perfect for sophisticated, patient players who enjoy long-term strategic battles and understanding subtle positional nuances.",
+      "description": "The Chigorin is one of the classic ways to defend the Closed Ruy Lopez. Black has used the knight on a5 to push the c-pawn, and the trade on d4 has opened the c-file for the rooks. White keeps the pawns on d4 and e4 and starts the well-known knight tour from d2 to f1, heading for e3 or g3. The bishop on c2 now faces Black's queen, which can cause some discomfort. White has the better chances on the kingside, and Black's play is down the open file.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149674,10 +149674,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Complete the 'knight tour' (Nf1-g3) to control f5 and support the kingside, followed by pressure on the center and a potential kingside attack.",
-        "Black: Generate queenside counterplay using the c-file and the b-pawn (...Rfc8, ...b4), while maintaining a solid defensive structure.",
-        "White: Restrict Black's queenside with a2-a4 and create a 'good' vs 'bad' bishop scenario.",
-        "Black: Neutralize White's central control, reroute the Na5, and seek favorable exchanges to ease the pressure."
+        "White: Bring the knight on to e3 or g3, from where it can jump to f5 and support an attack on the kingside.",
+        "Black: Put a rook on c8 to press on the c2-bishop, and bring the a5-knight back with ...Nc6 to attack d4.",
+        "White: Close the centre with d5 when the knight goes to c6, gaining space and time for the attack.",
+        "Black: If White closes the centre against a knight on c6, jump forward with it to chase the c2-bishop, and use ...a5 to hold the queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:38:54.033Z"
@@ -149865,7 +149865,7 @@
     "name": "Spanish: Closed, Chigorin, 13...Nc6 14.d5",
     "scid": "C99k",
     "analysis_json": {
-      "description": "This variation of the Chigorin Ruy Lopez leads to one of the most complex and strategically profound positions in all of chess. White's advance 14.d5 seizes a significant space advantage and fixes the central pawn structure, leading to a closed game where long-term plans are paramount. The resulting battle is a classic clash of strategies: White aims for a powerful kingside attack, while Black seeks counterplay on the queenside. This opening is perfect for deeply prepared, strategic players who enjoy intricate maneuvering and executing long-range plans.",
+      "description": "In this Chigorin line White closes the centre by pushing the d-pawn at the knight on c6. That gives White more space, and with the pawns locked both sides can turn to the wings. Black's knight usually jumps forward to b4 and attacks the bishop on c2, which has to step back and block the rook on a1 for a while. Black also has the open c-file to use. White hopes that the extra space will tell in the long run, so there is plenty of slow manoeuvring before anything breaks open.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149905,10 +149905,10 @@
         "Fixed Center"
       ],
       "common_plans": [
-        "White: Execute a kingside attack, often with the knight maneuver Nbd2-f1-g3, aiming to pressure Black's king.",
-        "Black: Create queenside counterplay by advancing the a- and b-pawns to undermine White's structure.",
-        "Black: Reroute the knight from c6, typically via ...Nb8-d7, to bolster the defense and prepare to challenge White's center.",
-        "White: Use the d5 pawn to cramp Black's position and restrict the mobility of their pieces, while carefully preventing the ...f6 pawn break."
+        "White: Regroup with Nf1 and Ng3, aiming at the f5-square, where a knight would support an attack on Black's king.",
+        "Black: Back up a knight on b4 with ...a5, then bring the rooks to the c-file, the only open one on the board.",
+        "Black: Jump in with ...Nb4 to gain time against the c2-bishop, and if White chases the knight, drop back with ...Na6, from where it can go to c5.",
+        "White: Push Black back with a3 and b4, taking the c5-square away from the knight and gaining queenside space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:40:45.925Z"

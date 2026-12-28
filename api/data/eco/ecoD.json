@@ -34789,7 +34789,7 @@
     "name": "Slav: Dutch, 8...O-O 9.Qe2 Bg4",
     "scid": "D19b",
     "analysis_json": {
-      "description": "This variation of the Slav Defense is a classical and highly theoretical battleground. Black develops the light-squared bishop actively before solidifying the center, and the move 9...Bg4 introduces immediate tension by pinning the f3 knight. The resulting positions are strategically complex, revolving around White's attempt to break in the center with e4 and Black's efforts to restrain this break and create counterplay. This opening is ideal for patient, strategic players who enjoy deep maneuvering and understanding the nuances of central control.",
+      "description": "The Dutch Variation is a classical main line of the Slav, in which Black gets the light-squared bishop out before closing it in with the e-pawn. White has put the queen on e2 to prepare a push of the e-pawn, and Black has replied by pinning the knight on f3 against her. The pin makes White's plan harder, because that knight helps guard the centre. White still has more space and a clear target, while Black's position is sound and only one or two moves from being fully developed.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -34829,10 +34829,10 @@
         "Piece coordination"
       ],
       "common_plans": [
-        "White aims to prepare and execute the e3-e4 pawn break, often after resolving the pin with h3, to gain a space advantage in the center.",
-        "Black focuses on controlling the e4-square, completing development with moves like ...Nbd7 and ...Qc7, and often prepares a queenside minority attack with ...a5 and ...b5-b4.",
-        "White will often place rooks on d1 and e1 to support the center and prepare for opening the position.",
-        "Black may trade the g4-bishop for the f3-knight to disrupt White's pawn structure or simply retreat it to maintain the positional bind."
+        "White: Put the question to the bishop with h3, then play Rd1 and e4 to take over the centre.",
+        "Black: Develop with ...Nbd7 and be ready to answer White's e-pawn push with ...e5, challenging the centre before it can advance.",
+        "White: If h3 is met by ...Bh5, consider the g-pawn push to break the pin, then play Ne5 to trade the knight for the retreating bishop before preparing e4 with Rd1.",
+        "Black: Take on c3 at the right moment to remove a defender of e4 and damage White's pawns, or strike at d4 with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:37:32.854Z"
@@ -45999,7 +45999,7 @@
     "name": "QGA: Classical, Furman Variation",
     "scid": "D26j",
     "analysis_json": {
-      "description": "The Furman Variation is a refined and strategic approach to the Queen's Gambit Accepted. White's 6. Qe2 is a multi-purpose move that prepares castling, supports a central advance with e4, and prepares to recapture on c5. The resulting positions are often balanced and lead to a complex strategic middlegame, focusing on central control, pawn structure (especially the Isolated Queen's Pawn), and piece activity. This opening is perfect for players who enjoy a classical, plan-based game and excel at maneuvering and understanding subtle positional nuances.",
+      "description": "The Furman Variation is a flexible way to meet the Queen's Gambit Accepted. The queen steps to e2 to support a push of the e-pawn and to leave d1 free for a rook. White can choose between two kinds of game. Taking on c5 leads to a symmetrical pawn structure where White hopes to be quicker, while allowing a trade on d4 leaves White with an isolated pawn but plenty of activity. Black is solid in both cases and mainly needs to finish development without falling behind.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -46040,10 +46040,10 @@
         "Developmental Efficiency"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to open the center, often leading to an IQP position where White uses the space for a kingside attack.",
-        "Black: Challenge White's center, often by exchanging on d4 (...cxd4) to either create an IQP for White or achieve a symmetrical structure.",
-        "Black: If White gets an IQP, blockade the d5 square, exchange pieces to reduce White's attacking potential, and target the isolated d-pawn as a long-term weakness.",
-        "White: Develop harmoniously with O-O, Rd1, and active pieces, aiming to exploit the d5-square and maintain a slight initiative."
+        "White: Take on c5, castle, and push e4 and e5 to drive the f6-knight away and gain space for an attack on the kingside.",
+        "Black: Gain queenside space with ...a6 and ...b5, chasing the c4-bishop and making room for ...Bb7.",
+        "Black: Trade on d4 to give White an isolated pawn, blockade it with a knight on d5, and exchange pieces to blunt White's attack.",
+        "White: After a trade on d4, castle, put a rook on d1, and look for d5 to open the centre while Black is still developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:38:39.924Z"
@@ -95891,7 +95891,7 @@
     "name": "QGD: Lasker Defence, Main Line, 11.Qb3",
     "scid": "D57",
     "analysis_json": {
-      "description": "The Lasker Defence is a classical and highly solid system within the Queen's Gambit Declined, aiming to simplify the position and ease Black's defensive task. The exchange on c3 creates a characteristic pawn structure where White gets doubled c-pawns in exchange for pressure against Black's d5-pawn, which is the central theme of the opening. This line is perfect for strategic players who appreciate clear plans, subtle maneuvering, and the art of converting small, long-term advantages in the middlegame and endgame.",
+      "description": "The Lasker Defence is one of the most reliable ways to defend the Queen's Gambit. By putting a knight on e4 early, Black has traded two pairs of minor pieces, which takes most of the pressure out of White's position. White still has a little more central control, and the queen on b3 now attacks the pawn on d5 and looks at b7. Black must guard those pawns before developing the bishop from c8. With fewer pieces on the board, the game tends to be calm, and small details decide it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -95932,8 +95932,8 @@
         "Minority Attack potential"
       ],
       "common_plans": [
-        "White aims to pressure d5 with Rd1 and piece coordination, often preparing the c4-c5 pawn break to open the position.",
-        "Black focuses on solidifying the d5-pawn with ...c6, developing with ...Rd8 and ...Be6, and often prepares the ...c5 counter-break to challenge White's central control."
+        "White: Play c4 to challenge the d5-pawn, recapture with the f1-bishop, then castle and use the half-open b-file against b7.",
+        "Black: Guard the d5-pawn with ...Rd8, trade when White pushes the c-pawn, then develop with ...Nc6 or ...b6 and aim for ...c5 to break up White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:57:41.757Z"

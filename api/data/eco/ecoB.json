@@ -29094,7 +29094,7 @@
     "name": "Pirc: 3.Bd3 e5 4.c3 d5",
     "scid": "B07h",
     "analysis_json": {
-      "description": "This line is a sharp and tactical deviation from standard Pirc setups, where Black immediately challenges White's central setup with aggressive pawn thrusts. The resulting positions are often double-edged and unbalanced, featuring an open center and complex tactical possibilities. It's an excellent choice for players who thrive in chaotic, concrete positions and are not afraid to take calculated risks early in the game.",
+      "description": "This is a sharp sideline of the Pirc in which the centre explodes straight away. Each side has a pawn attacking an enemy piece: White's pawn hits the knight on f6 and Black's hits the bishop on d3. White to move can step out of danger with a check, which makes that the critical try. If White simply takes the knight, Black takes the bishop, the queens usually come off, and Black's two bishops give good play in an open position. Both players need to look carefully before grabbing anything.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -29135,10 +29135,10 @@
         "Bishop Pair vs. Knight"
       ],
       "common_plans": [
-        "For White: Control open files, neutralize Black's active pieces, and carefully advance the passed f-pawn.",
-        "For Black: Use the bishop pair to attack White's king and weaknesses, while creating counterplay against the f-pawn.",
-        "For White: Secure the king, often via queenside castling, and complete development to support the central fight.",
-        "For Black: Maintain the initiative through rapid development and tactical threats, preventing White from consolidating."
+        "White: Save the bishop with Bb5+, so that Black has to deal with the check while the f6-knight is still attacked.",
+        "Black: If White takes on f6, regain the piece on d3, trade queens and use the bishop pair, with the pawn on d3 as a thorn in White's side.",
+        "White: In the lines without queens, develop with Ne2 and Bg5 or Be3, and attack the loose e4-pawn with Nd2.",
+        "Black: Meet the check with ...c6, and if White trades queens and takes on f6, take the bishop on b5 with the c-pawn, then develop with ...Nc6 and ...Be6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:10:23.800Z"
@@ -86106,7 +86106,7 @@
     "name": "Sicilian: Maroczy Bind, 6.Be3 d6 7.Nc3 Nh6",
     "scid": "B38c",
     "analysis_json": {
-      "description": "The Maroczy Bind with 7...Nh6 is a sophisticated and strategic response to the Accelerated Dragon, leading to a complex positional struggle. White aims to leverage a space advantage and clamp down on the d5-square, while Black's unusual knight move seeks to create dynamic counterplay by preparing ...Nf5 or a ...f5 pawn break. This opening is perfect for patient, strategic players who enjoy maneuvering and understanding the subtle nuances of pawn structures and piece placement.",
+      "description": "The Maroczy Bind gives White a firm grip on the centre, with pawns on c4 and e4 that make it hard for Black to break free. Black's knight on h6 is an unusual reply. It keeps the long diagonal open for the bishop on g7 and leaves the f-pawn free to challenge White's centre, while also threatening to jump to g4 and trade itself for the bishop on e3. White has more space and can play calmly, so Black needs that pawn break to avoid being squeezed.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -86146,10 +86146,10 @@
         "Knight Maneuvering"
       ],
       "common_plans": [
-        "White: Solidify the bind with f3, complete development (Be2, 0-0), and prepare a queenside expansion with a3-b4 to create a new front.",
-        "Black: Maneuver the h6-knight to f5 to challenge White's central control and e3-bishop, or prepare the ...f7-f5 pawn break to undermine the e4-pawn.",
-        "Black: Create queenside counterplay with ...a6 and ...b5, aiming to pressure White's c4-pawn and open lines for the rooks.",
-        "White: Exchange dark-squared bishops (via Bh6) to neutralize Black's most dangerous piece, the g7-bishop."
+        "White: Take away the g4-square with Be2 or f3, castle, and keep the bind while Black looks for a break.",
+        "Black: Castle and strike with ...f5 to attack the e4-pawn, opening the f-file for the rook if White takes.",
+        "Black: Trade knights on d4 to ease the cramp, then use the c-file and ...Be6 to put pressure on c4.",
+        "White: Play Qd2 once g4 is covered, attacking the h6-knight a second time and making ...f5 harder to arrange."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:57:34.533Z"

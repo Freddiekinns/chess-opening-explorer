@@ -28181,7 +28181,7 @@
     "name": "French: Winawer, Swiss, 6.b4 cxd4 7.Nb5 Bc7 8.f4 Bd7",
     "scid": "C17s",
     "analysis_json": {
-      "description": "This aggressive gambit line within the Winawer French leads to exceptionally sharp and complex positions. White sacrifices queenside pawn structure for a powerful initiative and a space advantage, centered around the menacing Nb5 knight. The game becomes a tactical slugfest, ideal for audacious players who excel at calculation and are comfortable navigating double-edged, imbalanced scenarios.",
+      "description": "This is a rare and tense branch of the Winawer. Black has kept the dark-squared bishop by retreating it, and White's knight on b5 has come to trade it off. Black's last move attacks that knight, so White has to decide what to do with it now. White has a strong pawn chain and more space on the kingside, while Black has an extra pawn on d4 for the moment. The pawns White has pushed on the queenside leave some weak squares behind, and Black hopes to make use of them.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -28222,8 +28222,8 @@
         "Prophylaxis against threats"
       ],
       "common_plans": [
-        "White: Use the f-pawn to support a kingside attack, exchange the strong Nb5 for a key defender (Nxc7+), and consolidate the central space advantage.",
-        "Black: Challenge the Nb5 knight (often with ...Nf6-d7), exploit the open c-file, undermine White's central pawns with moves like ...f6, and create counterplay against White's potentially exposed king."
+        "White: Take on c7 to win the bishop pair, then develop with Nf3 and Bd3 and recover the d4-pawn when convenient.",
+        "Black: Trade the bishop for the b5-knight, develop with ...Ne7 and ...Nc6, and use the c-file against the c2-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:23:22.372Z"
@@ -28838,7 +28838,7 @@
     "name": "French: Winawer, 6...Ne7 7.h4 Qc7",
     "scid": "C18h",
     "analysis_json": {
-      "description": "This line of the Winawer French initiates a fiercely sharp and double-edged battle. White's aggressive 7.h4 declares immediate attacking intentions on the kingside, aiming to soften up Black's monarch, while Black's 7...Qc7 prepares to counter-punch in the center and on the queenside, targeting White's weakened pawn structure. The resulting positions are highly concrete and tactical, suiting players who thrive on complex calculations and are comfortable navigating a race between attack and counterattack.",
+      "description": "The Winawer French often splits the board in two, and this line is a good example. White has the bishop pair and is pushing the h-pawn to loosen Black's kingside. Black has damaged White's queenside pawns and will aim at them with the queen on c7 and pressure down the c-file. Black hasn't castled yet and has to think hard about where the king belongs. White's pawns on c2 and c3 may become targets, but if Black's counterplay is slow, White's space on the kingside will tell.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -28880,9 +28880,9 @@
       ],
       "common_plans": [
         "White: Advance the h-pawn (h5-h6) to create weaknesses, often followed by a rook lift (Rh3-g3) to attack the black king.",
-        "Black: Create counterplay against White's center (d4) and weak queenside pawns (c3, c2), often starting with ...cxd4.",
-        "White: Maintain the central bind and use the space advantage to coordinate an attack before Black's counterplay materializes.",
-        "Black: Solidify the kingside with moves like ...h6 or ...f5, and reroute the knight to g6 or f5 to defend and control key squares."
+        "Black: Trade on d4 to open the c-file, then press against the c2-pawn with the queen and a rook, using c3 as an entry square.",
+        "White: Develop with Bd3 and use a4 and Ba3 to activate the dark-squared bishop, which has no opponent.",
+        "Black: Stop the h-pawn with ...h6, and trade White's good bishop with ...b6 and ...Ba6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:26:36.423Z"
@@ -47423,7 +47423,7 @@
     "name": "KGD: Classical, 4.c3 Nf6 5.d4",
     "scid": "C30q",
     "analysis_json": {
-      "description": "This line of the King's Gambit Declined leads to a rich, strategic battle where both sides fight for central control and the initiative. White builds a powerful pawn center with c3 and d4, aiming for a space advantage, while Black relies on active piece play and counter-pressure, particularly with the long-ranging bishop on b6. The game is less about a wild gambit attack and more about a dynamic, semi-open struggle, suiting players who appreciate a blend of strategic planning and tactical alertness.",
+      "description": "Declining the King's Gambit with the bishop is one of Black's soundest answers. White has now built a big centre with pawns on d4, e4 and f4, and Black's bishop has stepped back to b6, where it still looks down the diagonal towards g1, the square where White would like to put the king. Black's pawn on e5 is in direct contact with White's pawns on d4 and f4, so the centre may open at any moment. White has more space, but Black's pieces are active and White's king can't castle until the kingside bishop moves.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -47464,8 +47464,8 @@
         "Prophylaxis against Black's counterplay"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 center, complete development with Bd3 and 0-0, and use the space advantage to organize a kingside attack or control the f-file.",
-        "Black: Maintain pressure on White's center (especially the e4 pawn), utilize the b6-bishop on the long diagonal, and seek counterplay by challenging White's pawn structure, often with a ...c5 pawn break."
+        "White: Take on e5 to open the f-file and test Black's centre, then develop the kingside bishop and castle so that the rook uses the open file.",
+        "Black: Trade on d4 to leave White with a broad but exposed centre, then attack it with ...Bg4 and ...Nc6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:56:10.832Z"
@@ -61238,7 +61238,7 @@
       "icsbot": "Rubinstein Variation, KGA "
     },
     "analysis_json": {
-      "description": "The Rubinstein Variation of the Kieseritzky Gambit is a fiercely tactical and double-edged line where both sides play for the initiative from the very beginning. White's 6. d4 stakes a claim in the center, challenging Black's kingside expansion at the cost of leaving the king exposed and the f-pawn gambited. This opening leads to wild, chaotic positions that are a paradise for aggressive, calculating players who enjoy navigating tactical minefields and are comfortable with material imbalances.",
+      "description": "The Kieseritzky Gambit is one of the oldest main lines of the King's Gambit, and it is as sharp as its reputation. White's knight has jumped to e5, where it attacks the pawn on g4, and White now supports it with a pawn on d4. That leaves the e4-pawn hanging, so Black can take it. In return White wins back the pawn on f4 and gets quick, easy development. Black stays a pawn ahead and is slightly better with careful play, but the advanced kingside pawns leave gaps that can cause trouble later.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -61280,10 +61280,10 @@
         "Central Dominance vs. Flank Attack"
       ],
       "common_plans": [
-        "White: Develop rapidly with Bc4 and Nc3, often castling queenside or leaving the king in the center to support a direct attack on Black's king. The main goal is to use superior development and open lines to create decisive threats.",
-        "Black: Counterattack in the center with ...d5, challenge the advanced Ne5 knight, and exploit the vulnerability of White's king. Black must carefully balance defense with counter-play to survive the initial storm and capitalize on the extra pawn.",
-        "White: Recapture the f4 pawn to stabilize the position and transition into a middlegame with a spatial advantage in the center.",
-        "Black: Complete development, secure the king (often by castling), and use the g4-pawn as a wedge to launch a kingside attack or as a bargaining chip to simplify the position."
+        "White: Regain a pawn with Bxf4, develop with Nc3 and Be2, and castle so that the rook joins the play on the f-file.",
+        "Black: Drive the e5-knight back with ...d6, then capture on e4 while White is regrouping.",
+        "White: If the knight is attacked, drop it back to d3, where it covers f4 and helps win back the pawn there.",
+        "Black: Develop with ...Bg7 to press on d4, castle kingside, and keep the g4-pawn, which holds White's pieces away from f3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:27:54.716Z"

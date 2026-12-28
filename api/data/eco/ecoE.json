@@ -54572,7 +54572,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Bronstein Variation is a highly theoretical and strategically complex line within the Nimzo-Indian. Black resolves the central tension with ...dxc4 and develops flexibly with ...Nbd7, preparing to challenge White's central control and active pieces. The resulting middlegames are dynamic and double-edged, often revolving around an Isolated Queen's Pawn (IQP) for White, making it ideal for players who enjoy deep strategic planning and understanding nuanced positional struggles.",
+      "description": "This is a main-line Nimzo-Indian in which Black clears up the centre early. By taking on c4 and bringing the knight to d7, Black keeps the bishop on b4 active and leaves the long diagonal free for the other bishop. The pawns on c5 and d4 are still facing each other, and a trade there usually leaves White with an isolated pawn on d4. That pawn gives White space and active pieces in the middlegame, but it can turn into a weakness if enough pieces come off.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -54613,9 +54613,9 @@
         "Flexibility vs. Space"
       ],
       "common_plans": [
-        "White: Use the potential IQP on d4 as a springboard for a kingside attack, control the d5-square, and exploit superior piece activity.",
-        "Black: Blockade and attack the isolated d4-pawn, exchange pieces to simplify into a favorable endgame, and utilize the queenside pawn majority.",
-        "Black: Challenge White's central setup with moves like ...b6 and ...Bb7, putting pressure on the e4-square and the c4-bishop.",
+        "White: If the d-pawn becomes isolated, put a knight on e5, aim the c4-bishop at e6, and look for d5 to open the centre.",
+        "Black: Trade on d4, put a knight on d5 or b6 to hold back the isolated pawn, and swap pieces to head for an endgame.",
+        "Black: Play ...b6 and ...Bb7, so that the bishop controls e4 and watches the long diagonal towards White's king.",
         "White: Push for a central space advantage with a timely a3 and Qe2, preparing to advance the e-pawn to e4."
       ],
       "version": "1.0",
@@ -77402,7 +77402,7 @@
     "name": "King's Indian: Averbakh, 7.d5 e6 8.Nf3 h6 9.Bh4 exd5 10.cxd5",
     "scid": "E75e",
     "analysis_json": {
-      "description": "This line of the Averbakh System leads to a complex and strategically rich middlegame, often resembling a Benoni-type structure. White enjoys a significant space advantage thanks to the d5 pawn, aiming to slowly squeeze Black and build an attack. Black, in turn, accepts a slightly cramped position in exchange for dynamic counter-attacking chances, primarily centered around the ...b7-b5 pawn break to challenge White on the queenside. This opening is perfect for patient, strategic players who enjoy long-term planning and understanding the nuances of fixed pawn structures.",
+      "description": "This Averbakh line has turned into something like a Benoni. White's pawn on d5 gains space and leaves Black a little cramped, while Black has a pawn majority on the queenside and a strong bishop on g7. The bishop on h4 pins the knight on f6, which is awkward for Black but not permanent. White wants to keep the position under control and slowly push forward in the centre. Black needs activity, either by advancing the queenside pawns or by hunting down the bishop on h4.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -77445,8 +77445,8 @@
         "The long-term weakness of the d6-pawn"
       ],
       "common_plans": [
-        "White: Use the space advantage to restrict Black's pieces. Play a4 to prevent ...b5, then slowly build up on the kingside or in the center. Target the d6-pawn as a long-term weakness.",
-        "Black: Prepare and execute the ...b5 pawn break to open lines on the queenside. Maneuver pieces (e.g., ...Re8, ...Nbd7-b6) to pressure White's e4-pawn. Seek to trade pieces to relieve the cramped position."
+        "White: Stop queenside expansion with a4, castle, and bring the f3-knight to d2 and c4 to press on the d6-pawn.",
+        "Black: Start the queenside majority moving with ...a6 and ...b5, or break the pin with ...g5 and then play ...Nh5 to trade the knight for White's dark-squared bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:24:36.774Z"

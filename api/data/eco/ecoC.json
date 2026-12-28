@@ -81655,7 +81655,7 @@
       "icsbot": "Paulsen Variation, Scotch "
     },
     "analysis_json": {
-      "description": "The Paulsen Variation is a sharp and provocative response to the Scotch Game, characterized by Black's early queen sortie to h4. This move immediately creates tactical complications, challenging White's central pawn and forcing a concrete, calculated response. The resulting positions are often double-edged and dynamic, appealing to aggressive players who thrive on initiative and are unafraid of early, sharp confrontations.",
+      "description": "Black brought the queen out early to attack the pawn on e4, and in the Paulsen Variation White answers by attacking the queen in turn. The knight on f5 also eyes the pawn on g7. There is a catch, though: Black can take on e4 with check, and the queen then attacks the knight as well. White usually brings the knight back to e3 to block the check, and relies on faster development to make up for the lost pawn. Black is a pawn up, but the queen can become a target.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -81697,10 +81697,10 @@
         "Provocation and Counter-attack"
       ],
       "common_plans": [
-        "White: Gain tempi by attacking the black queen, complete development rapidly (Nc3, Be3, Be2, 0-0), and exploit Black's lagging development and potentially exposed king.",
-        "Black: Justify the queen's activity by creating concrete threats, often targeting the e4-pawn or the f2-square, to disrupt White's coordination and prevent them from consolidating.",
-        "White: Secure the center, use the f5-knight as a powerful attacking and defensive piece, and aim to transition a developmental advantage into a decisive attack.",
-        "Black: After the queen moves from h4, Black must try to catch up in development with moves like ...Nf6 and ...d5, challenging White's center before their initiative becomes overwhelming."
+        "White: If Black takes on e4 with check, block with Ne3, then gain time on the queen with Nc3 and develop the bishops quickly.",
+        "Black: Play ...Qxe4+, which wins a pawn, escapes the attack on the queen and hits the f5-knight, then get the queen back to safety.",
+        "White: Look for a knight jump to d5, where it attacks the c7-pawn while Black's king is still in the centre.",
+        "Black: After the queen moves from h4, Black must try to catch up in development with moves like ...Nf6 and ...d5, challenging White's centre before their initiative becomes overwhelming."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:18:11.048Z"
@@ -171380,7 +171380,7 @@
     "moves": "1.e4 e5 2.Bc4 Bc5 3.Nf3 d6 4.c3 Qe7 5.d4",
     "src": "eco_wikip.g",
     "analysis_json": {
-      "description": "This opening, a variation of the Bishop's Opening, is a dynamic and ambitious way for White to fight for the center. By playing c3 and d4, White aims to seize a space advantage and dictate the flow of the game, leading to open and strategically complex positions. It's well-suited for players who enjoy fighting for the initiative and understand how to leverage a strong pawn center.",
+      "description": "White builds a big pawn centre here, and is prepared to give up a pawn for it. Black's queen on e7 looks at the pawn on e4, so if the pawns are traded on d4, Black can take on e4 with check. White then gets quick development and chances against a queen that has come out early. Black doesn't have to accept. Putting the bishop back on b6 keeps the pawn on e5 and leads to a slower game in which White has a little more space.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -171421,10 +171421,10 @@
         "Space Advantage"
       ],
       "common_plans": [
-        "White: Consolidate the d4-e4 pawn center, complete development, and use the space advantage to launch an attack.",
-        "Black: Challenge White's center immediately with ...exd4, followed by developing pieces to pressure the d4-pawn (e.g., ...Nf6).",
-        "White: After an exchange on d4 (exd4, cxd4), use the open c-file for the rook.",
-        "Black: Aim for a timely ...d5 pawn break to dissolve White's central control and equalize."
+        "White: If Black trades on d4 and takes on e4 with check, block with Be3, then use the lead in development to bring the other pieces out and castle.",
+        "Black: Play ...exd4, and once White recaptures with the c-pawn, take on e4 with the queen, winning a pawn with check.",
+        "White: If Black steps back with ...Bb6 and keeps the pawn on e5, castle and play Re1 to protect e4, so that the pawns on d4 and e4 can stay side by side.",
+        "Black: Move the attacked bishop back with ...Bb6, leaving the d6-pawn and the queen to hold e5, then play ...Nf6 to attack e4 and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:38:22.812Z"

@@ -47811,7 +47811,7 @@
       "icsbot": "Heath Variation, KGD; Rotlewi Countergambit "
     },
     "analysis_json": {
-      "description": "The Rotlewi Countergambit is a sharp and ambitious attempt by White to seize the initiative in the King's Gambit Declined. By sacrificing the b-pawn, White aims to deflect Black's strong c5-bishop, gain queenside space, and create immediate tactical complications. This opening leads to a dynamic, double-edged battle, ideal for aggressive players who thrive on creating threats and fighting for the initiative from the earliest moves.",
+      "description": "By playing 2...Bc5, Black refused the first gambit pawn, so White offers another. The bishop on c5 is the reason White can't castle kingside in many King's Gambit lines, and the b-pawn is meant to drag it off that diagonal. If Black takes, White gains time with c3 and builds a centre with d4, much as in the Evans Gambit. Black can also just step back and keep the diagonal. The gambit is playful rather than fully sound, but it sets real problems over the board.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -47851,8 +47851,8 @@
         "Gambit Play"
       ],
       "common_plans": [
-        "For White, the plan is to justify the pawn sacrifice by playing c3 and d4, seizing the center and opening lines for the pieces. The goal is to use superior piece activity and queenside space to launch an attack.",
-        "For Black, the main decision is whether to accept the gambit with ...Bxb4, aiming to consolidate the material advantage while neutralizing White's pressure, or decline with ...Bb6, maintaining a solid position and challenging White to prove compensation."
+        "White: If Black takes on b4, play c3 to attack the bishop and then d4 to build a strong centre with gain of time.",
+        "Black: Either take the pawn with ...Bxb4 and return the bishop to a safe square, or play ...Bb6 to keep it aimed at g1."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:58:04.804Z"
@@ -52515,7 +52515,7 @@
       "chronos": "KGA: bishop's gambit, Anderssen variation"
     },
     "analysis_json": {
-      "description": "The Anderssen Variation is a sharp and direct response to the Bishop's Gambit, where Black immediately challenges White's central bishop to gain a crucial tempo. This leads to a dynamic and tactical struggle where Black aims to consolidate the extra pawn and develop quickly, while White seeks to maintain the initiative and build an attack against the uncastled black king. The opening is perfect for players who enjoy open positions and are comfortable navigating complex, double-edged tactical situations.",
+      "description": "White's third move put the bishop on c4 instead of developing the knight, so Black can still give an awkward check on h4. First, though, Black hits back in the centre. The d-pawn is returned to open lines for the c8-bishop, and ...c6 now chases the bishop on d5. Material is level, with Black's pawn on f4 holding up White's kingside. White has the better centre, and Black has easy development. Both kings can be bothered early, so accurate development matters more than grabbing pawns.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -52556,10 +52556,10 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White: Retreat the bishop (usually to b3), complete development with Nf3 and 0-0, and use the open f-file to attack f7.",
-        "Black: Recapture on d5, complete development (e.g., ...Nf6), challenge White's central control, and use the extra f4-pawn as a long-term asset.",
-        "White: Create threats against the black king before it can safely castle and consolidate.",
-        "Black: Neutralize White's attack, trade pieces to simplify into a favorable endgame with an extra pawn."
+        "White: Drop the bishop back to b3, then play d4 to hit the f4-pawn with the c1-bishop and take the centre.",
+        "Black: Give check with ...Qh4+, which White can't block comfortably, so that the king has to move and loses the right to castle.",
+        "White: Develop with Nf3, castle kingside if possible, and win the f4-pawn to open the f-file, so that the rook can join the b3-bishop in pressing on f7.",
+        "Black: Develop fast with ...Nf6 and ...Bd6, which protects the f4-pawn, and castle kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:21:28.033Z"
@@ -63198,7 +63198,7 @@
       "icsbot": "Chigorin Gambit, Damiano "
     },
     "analysis_json": {
-      "description": "The Damiano Defense is a dubious but fighting response to the King's Pawn Game, where Black's 2...f6 weakens the kingside. The Chigorin Gambit variation (4...d5) is Black's most resilient try, immediately challenging White's central pawn and seeking active counterplay to compensate for the inherent structural weaknesses. The resulting positions are sharp and tactical, with White holding a stable advantage and Black fighting for survival and to justify the early pawn push.",
+      "description": "The Damiano Defence has a bad name for good reason, because 2...f6 weakens the king and takes a square from the knight. White answered by taking on e5, and Black wisely didn't recapture, since that loses quickly to a queen check on h5. The point of 4...d5 is to win the pawn back: the queen and the d-pawn both attack e4. Black will probably regain it, but the queen ends up exposed in the middle. White develops with gain of time and has a comfortable advantage.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -63240,10 +63240,10 @@
         "Exploiting King Exposure"
       ],
       "common_plans": [
-        "White aims for rapid development with d4, Nc3, and Bc4, targeting Black's exposed king and central weaknesses while castling quickly.",
-        "White focuses on maintaining the initiative, preventing Black from consolidating, and exploiting the weak e8-h5 diagonal.",
-        "Black's primary plan is to create immediate counterplay with the ...d5 pawn break, opening lines and challenging White's central control.",
-        "Black seeks to trade queens to relieve the pressure on the king and hopes to survive the opening to reach a playable, albeit difficult, middlegame."
+        "White: Play d3 and let Black win the pawn back, then develop with Be2, O-O and Nc3 while Black's queen keeps moving.",
+        "White: Put a rook on e1 to use the e-file against Black's queen and king.",
+        "Black: Take with ...dxe4, which wins the pawn back and attacks the knight on f3.",
+        "Black: Trade queens if White allows it, or develop with ...Nc6 and ...Bg4 and castle queenside to get the king to safety."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:46:50.539Z"
@@ -119878,7 +119878,7 @@
     "name": "Spanish: Exchange, Gligoric, 6.d4 exd4 7.Nxd4 Ne7",
     "scid": "C69i",
     "analysis_json": {
-      "description": "The Gligoric Variation of the Spanish Exchange is a solid and strategic defense where Black accepts a compromised pawn structure in return for the long-term potential of the bishop pair. By playing ...f6 and ...Ne7, Black creates a resilient setup, aiming to neutralize White's central control and steer the game towards a favorable endgame. This opening is perfect for patient, strategic players who enjoy maneuvering and understanding the subtle interplay between structural weaknesses and dynamic piece potential.",
+      "description": "The Exchange Spanish is all about the endgame. White gave up a bishop for a knight so that Black's queenside pawns would be doubled. With the d-pawn traded as well, White has four healthy pawns against three on the kingside, and most pure pawn endings are winning. Black therefore wants to keep pieces on, above all the two bishops, which enjoy an open board. The knight on e7 is heading for g6. Nobody is in a hurry here, and the better endgame player often wins.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -119920,10 +119920,10 @@
         "Endgame Advantage"
       ],
       "common_plans": [
-        "White: Consolidate the center with Be3, Nc3, and Qd2, then use the kingside pawn majority to launch an attack.",
-        "Black: Challenge White's center with ...c5, develop the light-squared bishop, and reroute the knight to g6 to defend the king.",
-        "White: Try to keep the position somewhat closed to limit the scope of Black's bishop pair.",
-        "Black: Seek favorable piece trades to simplify into an endgame where the two bishops can become a decisive advantage."
+        "White: Develop with Be3 and Nc3, and trade pieces, since the four-against-three kingside majority can produce a passed pawn.",
+        "Black: Drive the d4-knight away with ...c5, develop the c8-bishop, and bring the knight to g6 to control e5 and f4.",
+        "White: Push f4 and later e5 to put the kingside majority to work, and place a rook on d1 to control the open d-file.",
+        "Black: Play ...Bd7 and castle queenside if the queens come off, so that the king protects the c-pawns and the bishops have open lines."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:24:44.764Z"

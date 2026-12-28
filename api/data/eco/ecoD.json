@@ -33070,7 +33070,7 @@
     "name": "Slav: Central, Piece-Sac Line",
     "scid": "D17p",
     "analysis_json": {
-      "description": "This is a daring and exceptionally sharp gambit where Black sacrifices a bishop to shatter White's central pawn structure and expose the king. The resulting positions are wildly unbalanced and tactical, demanding precise calculation and a love for complications. This line is tailor-made for aggressive players who seek to seize the initiative at all costs, even at the price of material.",
+      "description": "This is the famous piece sacrifice in the Slav. White has just built a big centre, and Black gives up a bishop for the pawn on e4 to tear it down. In return Black usually gets three pawns and keeps White's king in the middle of the board. The first moves are almost forced, with queens coming face to face early, and then a long struggle follows between White's extra piece and Black's pawns. Very strong players have tested it from both sides without settling the argument.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -33113,8 +33113,8 @@
         "Development Race"
       ],
       "common_plans": [
-        "Black's Plan: Use the open f-file and active pieces to launch a swift attack against the white king, preventing consolidation.",
-        "White's Plan: Survive the initial attack, complete development, and leverage the extra piece to neutralize threats and convert the material advantage."
+        "Black: After White takes on e4, recapture with the knight and follow with ...Qxd4, collecting pawns while the white king has no safe home.",
+        "White: Accept with fxe4, and when the knight retakes, play Bd2 to break the pin on the c3-knight. After the trades that follow, bring the king to c2 and use the extra piece."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:27:49.246Z"
@@ -49457,7 +49457,7 @@
     "name": "QGA: Classical, 8...Bb7 9.Rd1",
     "scid": "D29f",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Accepted represents a classical and highly strategic struggle for central control. White's 9.Rd1 is a key move, preparing to challenge the d-file and support the central advance e3-e4, while Black relies on a solid queenside pawn structure and the active bishop on b7 to generate counterplay. The resulting middlegames are complex and nuanced, rewarding players who excel at long-term planning and understanding subtle positional shifts.",
+      "description": "This is one of the main roads of the Queen's Gambit Accepted. Black has given back the pawn on c4 and used the time to expand on the queenside, putting the bishop on a fine diagonal from b7. White's last move brings the rook opposite Black's queen, so that an exchange on d4 or c5 can open the file. White also wants to push e4 while Black's king is still in the middle. Black is solid, and quick development should keep the game balanced.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -49497,10 +49497,10 @@
         "The Isolated Queen's Pawn (IQP)"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to seize central control and open lines.",
-        "Black: Complete development with ...Nbd7 and generate queenside counterplay with the ...b4 pawn push.",
-        "White: Use the rook on d1 to control the d-file, often targeting the d5 pawn.",
-        "Black: Utilize the long diagonal for the Bb7 to pressure White's center and kingside."
+        "White: Push e4 before Black has castled, and answer the capture on d4 with the knight, opening lines towards the king.",
+        "Black: Develop with ...Nbd7 and ...Bd6 or ...Be7, and castle before the centre opens.",
+        "White: Undermine Black's queenside pawns with a4, aiming to win the c4-square for a knight.",
+        "Black: Play ...Qb6 or ...Qc7 to step away from the rook on d1, and use the bishop on b7 to watch the e4-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:57:24.202Z"
@@ -96719,7 +96719,7 @@
     "name": "QGD: Tartakower, 8.Bd3 Bb7 9.O-O Nbd7 10.Qe2 c5 11.Rfd1",
     "scid": "D58j",
     "analysis_json": {
-      "description": "The Tartakower Variation of the Queen's Gambit Declined is a classical and highly respected defense, leading to strategically complex and nuanced positions. By preparing ...b6 and ...Bb7, Black creates a flexible and resilient setup, challenging White's central control. This line is perfect for patient, strategic players who excel at maneuvering, understanding pawn structures, and fighting for the initiative through subtle means rather than immediate tactical assaults.",
+      "description": "The Tartakower is one of Black's most trusted defences in the Queen's Gambit Declined. The bishop that is often shut in behind the pawn on e6 has found a good home on b7. White has answered with natural moves, putting the queen on e2 and a rook on d1 so that the d-file will favour White if it opens. The pawns on c4, d4, c5 and d5 all face each other, and the character of the game depends on who trades first, and which pawns are left. The position is close to level.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -96760,10 +96760,10 @@
         "Isolated Queen's Pawn (IQP) structures"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to gain central space and activate pieces. Control the d-file and exploit any weaknesses created by Black's queenside expansion.",
-        "Black: Resolve the central tension with ...cxd4, often leading to an IQP for White. Black then blockades the pawn and attacks it, or initiates a minority attack on the queenside with ...a6 and ...b5.",
-        "White: Maintain the central pawn tension, improve piece placement, and wait for Black to commit before deciding on a plan like a kingside attack or queenside pressure.",
-        "Black: Exert long-term pressure on the e4-pawn and the long diagonal with the Bb7. Complete development and aim to neutralize White's initiative before transitioning to a favorable endgame."
+        "White: Keep the rook opposite Black's queen and wait for exchanges in the centre that open the d-file, with e4 as a later push.",
+        "Black: Play ...cxd4, and if White retakes with the pawn, trade on c4 as well. White's d-pawn is then isolated and can be blockaded on d5.",
+        "White: If left with an isolated d-pawn, use the open lines for the pieces: a knight on e5, a rook on c1, and the push d5 to clear the position.",
+        "Black: Ease the pressure with ...Ne4, offering to trade dark-squared bishops and opening the diagonal towards h4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:02:06.181Z"

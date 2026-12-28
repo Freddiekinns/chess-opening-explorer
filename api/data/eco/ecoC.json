@@ -61172,7 +61172,7 @@
       "icsbot": "Riviere Variation, KGA "
     },
     "analysis_json": {
-      "description": "The de Riviere Variation is a sharp and double-edged line within the already tactical Kieseritzky Gambit. Black immediately challenges White's central control with ...d5, aiming to open the position and exploit the potential exposure of the white king. This leads to a complex, dynamic struggle where both sides must calculate precisely and fight for the initiative, making it ideal for aggressive, tactical players who are comfortable in chaotic positions.",
+      "description": "White has won back a pawn in this Kieseritzky line, but Black's reply with the d-pawn shows why it isn't free. White's knight on g4 is attacked twice and defended only by the queen, the king has no pawn cover on the f-file, and the centre is about to open. The usual course is a trade of knights on f6, which brings Black's queen out to a good square. Material is level, but Black's pieces come out faster and the pawn on f4 cramps White, so Black stands slightly better.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -61215,10 +61215,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White aims to consolidate the center with d4, develop pieces like Bc4 and Nc3, and use the open f-file to attack Black's king.",
-        "Black seeks to blow open the center with the ...d5 push, develop quickly, and create immediate threats against White's exposed king position.",
-        "White may consider queenside castling to launch a direct attack on the kingside, using the h-pawn as a battering ram.",
-        "Black often tries to exchange pieces to simplify the position if White's attack becomes overwhelming, hoping to exploit White's structural weaknesses in an endgame."
+        "White: Trade with Nxf6+, take on d5, and develop with Nc3 and a queen check on e2 before Black's attack gets going.",
+        "Black: Recapture on f6 with the queen, develop with ...Bd6 to protect the f4-pawn, and use the half-open g-file with ...Rg8.",
+        "White: Win the f4-pawn with d4 and Bxf4 if Black lets its guard slip, since that pawn shuts in the c1-bishop.",
+        "Black: Keep queens on and the centre open while White's king is stuck in the middle and the e-file is about to open."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:27:37.130Z"
@@ -130705,7 +130705,7 @@
     "name": "Spanish: Open, Baguio, 12.Nb3",
     "scid": "C82n",
     "analysis_json": {
-      "description": "The Baguio variation of the Open Spanish is a sharp, highly theoretical line where White immediately challenges Black's central setup. White's 12.Nb3 puts direct pressure on the d5 pawn, forcing Black to play precisely to maintain the balance. The resulting middlegames are incredibly complex and double-edged, revolving around the fight for the initiative and control of the key central squares. This opening is perfect for ambitious, well-prepared players who thrive in tactical melees and enjoy navigating deep theoretical waters.",
+      "description": "The Open Spanish gives Black active pieces instead of the usual cramped defence. In this line the knight on e4 and the bishops on c5 and f5 all stand well, so White sets about trading or chasing them. The knight's move to b3 attacks the bishop on c5 and also prepares to put a knight on d4. White's pawn on e5 gives some space on the kingside, while Black has a firm hold on e4. White has a small edge.",
       "style_tags": [
         "Tactical",
         "Sharp",
@@ -130747,10 +130747,10 @@
         "Dynamic piece play vs. static weaknesses"
       ],
       "common_plans": [
-        "White: Increase pressure on d5 with moves like Qe2, challenge the f5-bishop with h3-g4, and aim to exchange or dislodge the e4-knight.",
-        "Black: Defend d5 (often with ...Bg6), maintain the strong knight on e4, and generate counterplay against White's king, often using the f-file.",
-        "White: Maneuver the b3-knight to the powerful d4-square to dominate the center.",
-        "Black: Complete development and coordinate pieces to either solidify the center or launch a kingside attack."
+        "White: Play Nfd4 to attack the f5-bishop and the c6-knight, then use f3 to drive the knight from e4.",
+        "Black: Keep the e4-knight supported by the f5-bishop, dropping it to g6 if attacked, and use ...f6 to break up White's e5-pawn.",
+        "White: Take on c5 if Black leaves the bishop there, or settle a knight on d4 to block Black's d-pawn.",
+        "Black: Retreat with ...Bb6 to keep an eye on d4 and f2, and gain queenside space with ...a5 and ...a4 against the b3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:20:24.429Z"
@@ -136421,7 +136421,7 @@
     "name": "Spanish: Closed, Averbakh, 7.Bxc6+ bxc6 8.d4 exd4",
     "scid": "C87d",
     "analysis_json": {
-      "description": "The Averbakh Variation of the Closed Ruy Lopez is a deeply strategic system where White immediately trades the 'Spanish' bishop to inflict doubled pawns on Black. This creates a fundamental imbalance: White gains a superior pawn structure and long-term pressure against the c6-pawn, while Black obtains the bishop pair and dynamic counter-chances on the queenside. The game revolves around White's ability to exploit the structural weaknesses versus Black's capacity to activate the bishops and generate counterplay, making it ideal for patient, strategic players who enjoy complex positional battles.",
+      "description": "White gives up the Spanish bishop for a knight in this line and leaves Black with doubled pawns on the c-file. When White takes back on d4, the knight there will attack the pawn on c6 straight away. Black has the two bishops and the half-open b-file as compensation, along with a compact position that is hard to break down. White develops easily and has more space. The game is usually slow, and White's edge is small.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -136462,10 +136462,10 @@
         "Central Control"
       ],
       "common_plans": [
-        "White: After 9.Nxd4, support the center with c3, develop with Nc3-Be3-Qd2, and systematically build pressure against Black's c6 and d6 pawns.",
-        "Black: Utilize the bishop pair by developing the light-squared bishop (e.g., via ...Bd7-e6 or ...Bb7), control the center, and create counterplay using the open b-file with the rook.",
-        "White: Maneuver the knight from d4 to target key squares, often to b3 to control c5 or to f5 (via e3) to create kingside threats.",
-        "Black: Prepare the ...c5 pawn break to challenge White's central grip, undouble the pawns, and activate the dark-squared bishop."
+        "White: Recapture with Nxd4, develop with Nc3 and Bf4 or Bg5, and keep Black tied to the c6-pawn.",
+        "Black: Guard c6 with ...Bd7, castle, and put a rook on e8 to press on e4. The other rook can use the half-open b-file.",
+        "White: Once the knight is on d4, aim it at f5, where it attacks the e7-bishop and helps a kingside attack with Qf3.",
+        "Black: Once ...Bd7 covers c6, push ...c5 to chase the knight from d4, then put the bishop on c6 to aim at e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:53:15.000Z"

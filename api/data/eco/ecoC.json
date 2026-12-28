@@ -1526,7 +1526,7 @@
       "icsbot": "Morphy Gambit, French "
     },
     "analysis_json": {
-      "description": "The Morphy Gambit is an offbeat and surprising weapon against the French Defense, sidestepping mainstream theory with the unusual 3.Nh3. White aims to create an unbalanced, tactical game, often sacrificing the d-pawn to gain initiative and attack Black's central setup from the flank. This opening is perfect for creative, aggressive players who enjoy surprising their opponents and are comfortable navigating unconventional positions where quick thinking is paramount.",
+      "description": "White ignores the attack on the e4-pawn and develops a knight to the edge of the board instead. It's a gambit, though not one that has caught on. The knight stays out of the way of the f-pawn, so White can play f3 and open the f-file if Black takes. In exchange for a pawn, White gets quick development and an opponent who is already out of book. Black has no weaknesses, however, and a knight on h3 isn't doing much in the centre. Accepting the pawn is a perfectly good reply.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -1567,10 +1567,10 @@
         "Provocation"
       ],
       "common_plans": [
-        "White: After ...dxe4, play Ng5 to pressure e4 and f7, followed by rapid development (Bc4, 0-0) and potentially an f-pawn push to open lines for an attack.",
-        "White: Reposition the h3-knight to f2 to support the center or to f4 to join an attack on the kingside.",
-        "Black: Accept the gambit with ...dxe4, then consolidate the position with solid development (...Nf6, ...c5) while aiming to prove the h3-knight is misplaced.",
-        "Black: Challenge White's center with an early ...c5, aiming to seize the initiative and punish White's slow development."
+        "White: After Black takes on e4, attack the pawn with Nc3 and then offer f3 to open lines for the rook and bishops.",
+        "White: Bring the h3-knight back to f2 after f3 has been played, or to f4, where it presses on e6 and d5.",
+        "Black: Take the pawn with ...dxe4, develop with ...Nf6 and ...Be7, and castle before White's attack gets going.",
+        "Black: Hit the pawn on d4 with ...c5, since the knight on h3 no longer helps to protect it from f3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T17:16:23.598Z"
@@ -167195,7 +167195,7 @@
     "eco": "C63",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Schliemann Defense is a hyper-aggressive and risky response to the Ruy Lopez, and this classical line leads to a tactical firestorm. Black immediately challenges the center with ...f5, accepting a compromised pawn structure and a vulnerable king in exchange for dynamic piece play and the initiative. This opening is tailor-made for fearless, tactical players who enjoy navigating chaotic, unbalanced positions where calculation and nerve are paramount.",
+      "description": "The Schliemann drags the usually patient Ruy Lopez into a brawl by move three, and here things are at boiling point. White's pawn attacks the queen on g5, and White's knight on c6 is hanging too. White has a trick ready: when the knight moves, the bishop on b5 gives check. Black normally takes the pawn on f4 with the queen and relies on active pieces, since White's king is still in the middle. White hopes to finish developing and then win the weak pawn on e4.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -167238,10 +167238,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White aims to neutralize Black's initiative, consolidate their position, and exploit Black's structural weaknesses (especially the exposed king) in the long term.",
-        "Black seeks to maintain constant pressure with their active queen and other pieces, preventing White from coordinating and aiming for a swift attack on the uncastled white king.",
-        "White often focuses on completing development, challenging the active black queen, and proving that Black's compensation for the pawn is insufficient.",
-        "Black must use the open f-file and the activity of the queen to create immediate threats, as a quiet, positional game will favor White."
+        "White: Move the c6-knight with Ne5+, so that the b5-bishop gives check, and then build the centre with d4.",
+        "Black: Take with ...Qxf4 to win back a pawn and keep the queen active near White's king.",
+        "White: Block a queen check on h4 with g3, finish developing, and attack the e4-pawn, which can become weak.",
+        "Black: Answer the bishop's check by moving the c-pawn one square, which hits the b5-bishop, then develop with ...Bd6 or ...Be6 and castle quickly."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:15:06.928Z"

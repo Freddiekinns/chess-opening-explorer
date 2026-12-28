@@ -25148,7 +25148,7 @@
     "name": "Modern: 3.Nc3 d6 4.Bc4",
     "scid": "B06n",
     "analysis_json": {
-      "description": "This aggressive line sees White adopt a classical setup with Bc4 and then immediately apply pressure with Qf3, aiming for a swift kingside attack. Black's response is solid and flexible, seeking to blunt the immediate threats before launching a hypermodern counter-attack against White's center. The resulting game is a sharp, tactical affair that suits players who enjoy tense, unbalanced positions and are adept at both attack and defense.",
+      "description": "White lines up the queen and bishop against f7, which is a very direct way to meet the Modern. Black shuts it down at once with ...e6, and the pawns on c6, d6 and e6 make a low wall that is hard to attack. The wall has drawbacks. The bishop on c8 has nowhere to go for now, and the pawn on d6 needs watching. White is ahead in development and has a free hand in the centre. Black will use the queenside pawns to gain time against the bishop on c4.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -25193,10 +25193,10 @@
         "Potential for opposite-side castling and pawn storms"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm with h4-h5, and maintain pressure on Black's weak points.",
-        "Black: Complete development with ...Nf6, ...a6, and ...b5 to challenge the c4-bishop and gain queenside space.",
-        "White: Control the center, restrict Black's fianchettoed bishop, and exploit the light-square weaknesses created by ...e6.",
-        "Black: Neutralize White's queen, prepare a central break with ...d5, and counter-attack on the queenside."
+        "White: Develop with Nge2 and Bf4 to put pressure on d6, castle queenside, and advance the h-pawn to open lines.",
+        "Black: Gain time with ...b5 against the c4-bishop, then develop with ...Nd7 and ...Bb7.",
+        "White: Tuck the bishop away on b3, and use a4 to break up Black's queenside pawns if they advance.",
+        "Black: Play ...Ne7 and ...O-O, then strike at the centre with ...d5 or ...e5 when the pieces are ready."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:49:25.192Z"
@@ -77581,7 +77581,7 @@
     "name": "Sicilian: Loewenthal, Kalashnikov, 6.c4 Be7 7.Be2",
     "scid": "B32u",
     "analysis_json": {
-      "description": "This variation leads to a Maroczy Bind structure, characterized by White's pawns on c4 and e4 clamping down on the key d5 square. The game takes on a highly strategic and positional nature, revolving around long-term plans rather than immediate tactical clashes. It's an ideal battleground for players who enjoy maneuvering, understanding pawn structures, and fighting for control over critical squares.",
+      "description": "Black's pawn on e5 chased the knight to b5 and left a permanent hole on d5. White has filled in the picture with c4 and e4, so that Black will have a hard time ever pushing the d-pawn. That sounds bad for Black, but there are upsides. The d4-square is just as weak on White's side, and the bishop on e7 can come to g5, where Black is happy to trade it for White's more useful dark-squared bishop. White has a small edge in space, and Black has a sturdy position with a clear plan.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -77623,10 +77623,10 @@
         "Queenside Expansion (for White)"
       ],
       "common_plans": [
-        "White's Plan: Solidify control of d5 with Nc3 and Be3, complete development, and slowly squeeze Black by expanding on the queenside with a3-b4 or preparing a central action.",
-        "Black's Plan: Challenge White's space advantage by playing ...a6 to evict the Nb5 knight, followed by preparing the ...f5 pawn break to undermine the e4-pawn and create counterplay.",
-        "Both sides often engage in lengthy piece maneuvering to improve their positions before committing to a decisive plan.",
-        "Black may reroute the knight from c6 (e.g., to e7) to prepare for central pawn breaks and challenge White's bind."
+        "White: Play N1c3 and O-O, and when the b5-knight is chased to a3, reroute it to e3, from where it fights for the d5-square.",
+        "Black: Kick the knight with ...a6, then play ...Bg5 to trade the dark-squared bishops.",
+        "White: Expand on the queenside with a3 and b4, using the extra space that the c4-pawn gives.",
+        "Black: Prepare ...f5 to attack e4, and put a knight on d4, where White's pawns can't chase it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T08:10:26.808Z"
@@ -129872,7 +129872,7 @@
     "name": "Sicilian: Dragon, Yugoslav, Main Line, 12.h4 Nc4: 14.h5",
     "scid": "B78i",
     "analysis_json": {
-      "description": "This line represents the absolute cutting edge of the Yugoslav Attack, one of the most violent and theoretically demanding openings in chess. White initiates a direct pawn storm against the Black king, while Black seeks counterplay on the queenside and against the white monarch, often with sacrifices. This opening is a pure, double-edged tactical melee, perfect for aggressive, well-prepared players who thrive on chaos and calculating complex variations.",
+      "description": "This is one of the sharpest lines in the Dragon, where White gives up the h-pawn to open the file next to Black's king. Taking it is the normal choice, and then White gains time by attacking the knight on h5 with the g-pawn. Black has a rook on c4, ready to be given up for the knight on c3 if the moment is right. The bishop on g7 helps that attack, because it aims towards White's queenside whenever the knight on f6 moves away. Players have studied these positions for decades, and it isn't a line to enter without knowing the next few moves.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -129915,10 +129915,10 @@
         "Pawn Storm"
       ],
       "common_plans": [
-        "White: Open the h-file via h5xg6, often sacrificing material to do so, and coordinate a decisive attack against the black king.",
-        "Black: Generate rapid queenside counterplay, typically involving the thematic exchange sacrifice ...Rxc3 to expose the white king.",
-        "White: Use the g-pawn (g4-g5) to dislodge the f6-knight and further weaken Black's kingside.",
-        "Black: Utilize the powerful g7-bishop to control the long diagonal and aid in the queenside attack."
+        "White: If Black takes on h5, chase the knight with g4, cover c3 with Nde2, and only then play Bh6 to trade off the bishop that guards Black's king.",
+        "Black: Play ...Nxh5 and bring the knight back to f6 when it's attacked, keeping the kingside covered.",
+        "White: Drop the d4-knight back to e2 to protect the c3-knight, which takes the sting out of the exchange sacrifice.",
+        "Black: Bring the queen to a5 and the other rook to c8, then look for ...Rxc3 to break open White's king position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:10:25.067Z"

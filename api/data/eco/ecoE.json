@@ -16271,7 +16271,7 @@
       "icsbot": "Botvinnik Variation, QID "
     },
     "analysis_json": {
-      "description": "The Kasparov Variation of the Queen's Indian is a sharp and highly ambitious system where Black immediately challenges White's control of the light squares. By playing ...h6 and ...g5, Black aims to eliminate the key bishop on g3, but this comes at the cost of creating significant kingside weaknesses. This opening leads to complex, double-edged, and tactical battles, making it ideal for dynamic players who are comfortable with imbalanced positions and are willing to take calculated risks for the initiative.",
+      "description": "Black goes after White's bishop from the start in this Queen's Indian. First the pawns chased it from g5 to h4 and g3, and now the knight on h5 is ready to capture it. If that happens, Black has the two bishops and good control of the light squares. But the kingside pawns have moved and won't make a safe home for the king. White usually lets the bishop go, takes back with the h-pawn, and uses the opened file and the loose pawns as targets.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -16314,9 +16314,9 @@
         "Dynamic Imbalance"
       ],
       "common_plans": [
-        "Black's Plan: Exchange the knight on h5 for the bishop on g3, control the resulting open h-file, and use the active pieces to pressure White's center and kingside.",
-        "White's Plan: Exploit Black's weakened kingside pawn structure, often with a quick h2-h4 pawn break. Develop rapidly and seek to open the center to punish Black's flank aggression.",
-        "Both sides must carefully manage the tension and be prepared for sharp tactical sequences involving the weakened Black kingside.",
+        "Black: Take the bishop on g3 to gain the bishop pair, then develop with ...Bg7 and keep an eye on e4 with the b7-bishop.",
+        "White's Plan: Exploit Black's weakened kingside pawn structure, often with a quick h2-h4 pawn break. Develop rapidly and seek to open the centre to punish Black's flank aggression.",
+        "White: If Black takes on g3, recapture with the h-pawn so that the h1-rook presses down the half-open file against h6.",
         "Black often considers queenside castling to get the king away from the immediate danger zone and use the kingside pawns for attack."
       ],
       "version": "1.0",
@@ -26422,7 +26422,7 @@
     "name": "Queen's Indian: Nimzowitsch, 5.Qa4 Be7",
     "scid": "E15h",
     "analysis_json": {
-      "description": "This is a highly strategic and nuanced variation of the Queen's Indian Defense. White's 5.Qa4 defends the c4 pawn and places the queen on an active, albeit potentially exposed, square. Black's solid 5...Be7 calmly continues development, preparing to castle and challenge White's central ambitions. The resulting game is a complex positional struggle centered on control of the e4-square, the activity of the fianchettoed bishops, and long-term maneuvering, making it ideal for patient, strategic players.",
+      "description": "Black's bishop on a6 attacks the pawn on c4 in this Queen's Indian, and White protects it with the queen from a4. The queen also pins the pawn on d7 to Black's king, so Black can't play ...d5 for the moment. Black's 5...Be7 deals with that simply by preparing to castle. White will put the bishop on g2 and hope to push the e-pawn to e4. Black usually strikes with ...c5 and tries to show that White's queen isn't doing much on the edge.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -26464,7 +26464,7 @@
       ],
       "common_plans": [
         "White: Complete the kingside fianchetto (Bg2, O-O), play Nc3, and fight for the e4-break. The queen on a4 pressures Black's queenside and can be a long-term asset.",
-        "Black: Castle kingside, challenge the center with a timely ...d5 pawn break, and develop the queenside, often with ...c5. Black aims to prove the white queen on a4 is misplaced and create counterplay."
+        "Black: Castle kingside, challenge the centre with a timely ...d5 pawn break, and develop the queenside, often with ...c5. Black aims to prove the white queen on a4 is misplaced and create counterplay."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:12:53.384Z"
@@ -53367,7 +53367,7 @@
       "icsbot": "Keres Variation, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The Keres Variation of the Gligoric System is a highly respected and deeply strategic response within the Nimzo-Indian Defense. Black adopts a hypermodern setup, challenging White's central control with pawn levers (...c5, ...d5, ...b6) while preparing to develop the light-squared bishop to b7. The resulting positions are complex and balanced, revolving around central tension and pawn structure, making it ideal for sophisticated players who enjoy maneuvering and long-term strategic planning.",
+      "description": "The Keres Variation is a sensible way for Black to solve an old problem in the Nimzo-Indian: what to do with the bishop on c8. With 7...b6 it can go to b7, where it helps to control the centre. The pawns on c4, d4, c5 and d5 all face each other, and either side can trade them. What kind of game follows depends on who trades first. White often gets a knight to e5 and chances on the kingside, while Black has easy development.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -53408,10 +53408,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Resolve the central tension favorably, often by creating an Isolated Queen's Pawn (IQP) for Black after cxd5 and dxc5, then playing against it.",
-        "Black: Complete development with ...Bb7, putting pressure on the center and the long diagonal, and use pawn breaks like ...cxd4 or ...dxc4 to create counterplay.",
-        "White: Maintain the central space advantage, restrict Black's pieces, and prepare a kingside attack or queenside pressure depending on how the tension resolves.",
-        "Black: Neutralize White's central control, trade pieces to ease the space disadvantage, and aim for a favorable endgame where White's central pawns might become weak."
+        "White: Play cxd5 and later dxc5, so that Black's pawns on c5 and d5 stand side by side with no pawns to protect them, then attack them.",
+        "Black: Complete development with ...Bb7, putting pressure on the centre and the long diagonal, and use pawn breaks like ...cxd4 or ...dxc4 to create counterplay.",
+        "White: Put a knight on e5 and support it with f4, using the d3-bishop's line to h7 for a kingside attack.",
+        "Black: Trade pawns on c4 and d4 to leave White with an isolated d-pawn, then use ...Bb7 and a knight to control d5 in front of it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:07:47.168Z"

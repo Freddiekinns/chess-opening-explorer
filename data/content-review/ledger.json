@@ -67594,5 +67594,65 @@
     "verdict": "fixed",
     "contentHash": "fa1ebd976ed6decb",
     "notes": "White was told to use a3 against ...b5 (a4 is the move) and to open an f-file; missed that Qd2 and Bxh6 allows ...Nxe4."
+  },
+  "rnbqk2r/pp1n1pbp/3N2p1/2pPp3/5P2/8/PP4PP/R1BQKBNR b KQkq - 1 10": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "22da3097922c022a",
+    "notes": "White was told to support the d6-knight and suffocate Black; in fact ...Ke7 attacks the knight and it is normally traded on c8. The rook lift on the h-file had no basis."
+  },
+  "r1b2rk1/pp2bppp/3ppn2/q5B1/2BQPP2/2N5/PPP3PP/2KR3R b - - 2 11": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "ec442c78e29f04a6",
+    "notes": "White was told to push g4-g5 with a bishop on g5; the e5 break and Black's ...h6 and ...e5 replies were missing."
+  },
+  "r1bqk2r/1p1nbppp/p2p1n2/4p3/P3PP2/2N2N2/1PP3PP/R1BQKB1R w KQkq - 1 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "e8c649285e232bdc",
+    "notes": "Overview was generic; White was told to push g4-g5 with no mention of development; Black's ...b5 ignored White's a4."
+  },
+  "r1bq1rk1/pp2nppp/2nb4/1B1p2B1/8/1N3N2/PPP2PPP/R2QR1K1 b - - 5 11": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "c9e500c4e3595436",
+    "notes": "Overview never mentioned the last move; plans gave no piece placement (Bg5-h4-g3, ...Bg4)."
+  },
+  "r1b2rk1/pp1nqppp/2n1p3/2PpP3/5P2/2N2N2/PPPQ2PP/R3KB1R b KQ - 0 10": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "ba1cf94b2d5275c6",
+    "notes": "Overview was brochure copy; plans 2 and 3 were vague and White had no attacking set-up."
+  },
+  "rnb1kb1r/pp2pppp/8/q1PP4/4n3/8/PP3PPP/RNBQKBNR w KQkq - 1 6": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "b6465ef61726c6c1",
+    "notes": "Overview said White is a pawn down for the initiative; White is actually a pawn up and in check, and a plan told Black to consolidate an extra pawn it does not have."
+  },
+  "r1bq1rk1/pp1n1ppp/2pb1n2/3pp3/2PP4/2N1PN2/PPQ1BPPP/R1B2RK1 w - - 0 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "ba2a1b1b7c5ec8e0",
+    "notes": "Said White gets the isolated queen's pawn; after the exchanges it is Black who has it, and plan 0 gave an illegal line."
+  },
+  "r1b2rk1/pp1nqppp/2pbpn2/3p4/2PP4/2N1PN2/PPQ1BPPP/R1B2RK1 w - - 7 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "760ee76ec6c51d8c",
+    "notes": "Overview was brochure copy; plan 3 (Both sides) named nothing."
+  },
+  "r1bq1rk1/pp1nbppp/4pn2/2pp2B1/2PP4/2N1PN2/PPQ2PPP/3RKB1R b K - 1 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "b5b79c7567efbd17",
+    "notes": "Plans were vague; gave ...Qa5, ...cxd4 and the choice of recapture on d5."
+  },
+  "rnb1k2r/ppqp1ppp/4pn2/2P5/1bP5/2N5/PPQ1PPPP/R1B1KBNR w KQkq - 1 6": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "e333c4c9a5e7c3d6",
+    "notes": "Overview was brochure copy, plans were loose, and plan 2 had no side."
   }
 }

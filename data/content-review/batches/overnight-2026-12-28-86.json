@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "rnbqk2r/pp1n1pbp/3N2p1/2pPp3/5P2/8/PP4PP/R1BQKBNR b KQkq - 1 10",
+      "name": "Benoni: Mikenas Attack, 9.Nb5 dxe5 10.Nd6+",
+      "eco": "A66",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White was told to support the d6-knight and suffocate Black; in fact ...Ke7 attacks the knight and it is normally traded on c8. The rook lift on the h-file had no basis.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b2rk1/pp2bppp/3ppn2/q5B1/2BQPP2/2N5/PPP3PP/2KR3R b - - 2 11",
+      "name": "Sicilian: Richter-Rauzer, 7...Be7, 9.f4 Nxd4 10.Qxd4 Qa5 11.Bc4",
+      "eco": "B65",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White was told to push g4-g5 with a bishop on g5; the e5 break and Black's ...h6 and ...e5 replies were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/1p1nbppp/p2p1n2/4p3/P3PP2/2N2N2/1PP3PP/R1BQKB1R w KQkq - 1 9",
+      "name": "Sicilian: Najdorf, 6.f4 e5 7.Nf3 Nbd7 8.a4 Be7",
+      "eco": "B93",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; White was told to push g4-g5 with no mention of development; Black's ...b5 ignored White's a4.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp2nppp/2nb4/1B1p2B1/8/1N3N2/PPP2PPP/R2QR1K1 b - - 5 11",
+      "name": "French: Tarrasch, Open, Main Line, 9.Nb3 Bd6 10.Re1 O-O 11.Bg5",
+      "eco": "C09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview never mentioned the last move; plans gave no piece placement (Bg5-h4-g3, ...Bg4).",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b2rk1/pp1nqppp/2n1p3/2PpP3/5P2/2N2N2/PPPQ2PP/R3KB1R b KQ - 0 10",
+      "name": "French: Classical, Steinitz, 9.Qd2 Nc6 10.dxc5",
+      "eco": "C14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plans 2 and 3 were vague and White had no attacking set-up.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kb1r/pp2pppp/8/q1PP4/4n3/8/PP3PPP/RNBQKBNR w KQkq - 1 6",
+      "name": "Queen's Gambit Declined: Austrian Defense, Haberditz Variation",
+      "eco": "D06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said White is a pawn down for the initiative; White is actually a pawn up and in check, and a plan told Black to consolidate an extra pawn it does not have.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1ppp/2pb1n2/3pp3/2PP4/2N1PN2/PPQ1BPPP/R1B2RK1 w - - 0 9",
+      "name": "Semi-Slav: 6.Qc2 Bd6 7.Be2 O-O 8.O-O e5",
+      "eco": "D45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Said White gets the isolated queen's pawn; after the exchanges it is Black who has it, and plan 0 gave an illegal line.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b2rk1/pp1nqppp/2pbpn2/3p4/2PP4/2N1PN2/PPQ1BPPP/R1B2RK1 w - - 7 9",
+      "name": "Semi-Slav: 6.Qc2 Bd6 7.Be2 O-O 8.O-O Qe7",
+      "eco": "D45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 3 (Both sides) named nothing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/4pn2/2pp2B1/2PP4/2N1PN2/PPQ2PPP/3RKB1R b K - 1 8",
+      "name": "QGD: Orthodox, Rubinstein, 7.Qc2 c5 8.Rd1",
+      "eco": "D61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were vague; gave ...Qa5, ...cxd4 and the choice of recapture on d5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1k2r/ppqp1ppp/4pn2/2P5/1bP5/2N5/PPQ1PPPP/R1B1KBNR w KQkq - 1 6",
+      "name": "Nimzo-Indian: Classical, 4...c5 5.dxc5 Qc7",
+      "eco": "E38",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy, plans were loose, and plan 2 had no side.",
+      "severity": "minor"
+    }
+  ]
+}

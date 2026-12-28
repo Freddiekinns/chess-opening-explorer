@@ -15454,7 +15454,7 @@
     "name": "French: Tarrasch, Open, Main Line, 9.Nb3 Bd6 10.Re1 O-O 11.Bg5",
     "scid": "C09p",
     "analysis_json": {
-      "description": "The Tarrasch Variation of the French Defense often leads to this classical Isolated Queen's Pawn (IQP) position. White aims to blockade and attack the isolated d5-pawn, while Black uses it as a source of dynamic potential, creating active piece play and central control. This opening is perfect for strategic players who enjoy complex middlegames where understanding pawn structures and piece activity is paramount.",
+      "description": "Black accepts an isolated pawn on d5 in this open line of the French Tarrasch and gets free piece play in return. The pawn has no neighbours to protect it, so White aims to put a knight in front of it on d4 and trade pieces. White's bishop has come to g5, partly to swing round to g3 later and exchange Black's best defender on d6. Black develops quickly and tries to keep the game lively. White has a small, comfortable edge.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -15494,8 +15494,8 @@
         "Piece Activity as Compensation"
       ],
       "common_plans": [
-        "White: Control the d4 square, exchange pieces to exploit the weak d5-pawn in the endgame, and build pressure against Black's center.",
-        "Black: Use the d5-pawn to support active piece play and a potential kingside attack, avoid simplification, and prepare the ...d4 pawn break to open the position."
+        "White: Bring the g5-bishop to h4 and g3 to trade off the d6-bishop, support the d4-square with c3, and settle a knight there.",
+        "Black: Pin the f3-knight with ...Bg4, connect the rooks with ...Qc7, and avoid trades that leave d5 weak in the endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:56:28.696Z"
@@ -23307,7 +23307,7 @@
     "name": "French: Classical, Steinitz, 9.Qd2 Nc6 10.dxc5",
     "scid": "C14n",
     "analysis_json": {
-      "description": "This variation of the Classical French leads to a strategically complex and dynamic middlegame. By capturing on c5, White releases the central tension, often aiming to open the d-file for the queen and rook while preparing a kingside attack, frequently after castling queenside. Black, in turn, gets active pieces and clear targets, such as White's e5-pawn, leading to a double-edged struggle where understanding pawn structure and initiative is key. This line is ideal for versatile players who are comfortable navigating both strategic maneuvering and sharp, tactical complications.",
+      "description": "White has taken the pawn on c5 in this Classical French and given up the pawn on d4, which was hard to maintain. In return White gets the d4-square for a knight and keeps the strong pawn on e5, which cramps Black's kingside. Black will win the pawn back with a knight or the queen. White usually castles queenside and attacks on the kingside, while Black advances the pawns on the other wing. White has slightly more space, and the race can turn sharp.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -23350,10 +23350,10 @@
         "Exploiting Pawn Weaknesses"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm with g4-g5, control the d-file, and use the e5-pawn to cramp Black's position.",
-        "Black: Recapture on c5 (with ...Qxc5 or ...Nxc5), challenge White's central control, target the e5-pawn, and generate counterplay against the white king, often on the queenside.",
-        "White: Solidify the center, complete development with O-O, and play for a long-term advantage based on the space granted by the e5 pawn.",
-        "Black: Use the semi-open c-file for pressure, complete development, and aim to neutralize White's kingside initiative before exploiting White's structural weaknesses."
+        "White: Castle queenside, develop with Bd3, and advance the h-pawn to loosen Black's kingside.",
+        "Black: Recapture with ...Nxc5, then play ...a6 and ...b5 to push the c3-knight away and open lines towards White's king.",
+        "White: Put a knight on d4 to block Black's d-pawn and hold the e5-pawn with f4 and Qe3.",
+        "Black: Undermine the e5-pawn with ...f6, which also opens the f-file for the rook on f8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:59:59.784Z"

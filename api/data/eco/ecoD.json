@@ -15815,7 +15815,7 @@
       "icsbot": "Haberditz Variation, QGD "
     },
     "analysis_json": {
-      "description": "The Haberditz Variation is a fiercely sharp and double-edged line within the Austrian Defense. White gambits a pawn with 4.e4 to seize central space and a powerful development initiative, leading to a tactical melee. This opening is perfect for aggressive, calculating players who enjoy high-risk, high-reward positions and are comfortable navigating chaotic, open battles from the very first moves.",
+      "description": "The Austrian Defence leads to open play very quickly, and the Haberditz line is the wildest version. White has pushed the e-pawn and let Black's knight take it, then grabbed the pawn on c5. Now Black's queen gives check and also attacks that pawn. White is a pawn ahead for the moment, with a strong pawn on d5, but Black's pieces are active and the king is still in the centre. White has a small edge if the check is met accurately.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -15858,10 +15858,10 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "White aims to use the central space and development lead to launch a quick attack, often targeting f7 and Black's exposed king.",
-        "White focuses on coordinating pieces (e.g., Bd3, Nc3, Nf3) to overwhelm Black before they can consolidate their extra pawn.",
-        "Black seeks to neutralize White's initiative through precise defensive moves and counter-checks, like the Qa5+.",
-        "Black's goal is to consolidate the material advantage, complete development, and exploit the weaknesses in White's extended position."
+        "White: Block the check with Bd2. After the trades on d2 the queens come off, and the d5-pawn still cramps Black.",
+        "White: Develop quickly with Bb5+ and Nf3 once the pieces are traded, before Black can round up the c5- and d5-pawns.",
+        "Black: If White blocks with the bishop, trade on d2 first, because taking on c5 at once loses the e4-knight to Qa4+. Then play ...g6 and ...Bg7 to aim at the b2-pawn.",
+        "Black: If White blocks the check with a knight instead, break up the centre with ...e6, trading the d5-pawn and letting the f8-bishop take on c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T13:24:45.911Z"
@@ -82293,7 +82293,7 @@
     "name": "Semi-Slav: 6.Qc2 Bd6 7.Be2 O-O 8.O-O e5",
     "scid": "D45w",
     "analysis_json": {
-      "description": "This is a classical and highly principled line in the Semi-Slav where Black directly challenges White's central control with the ...e5 pawn break. The game typically revolves around the central tension, often leading to an Isolated Queen's Pawn (IQP) for White after exchanges. This creates a strategically rich and dynamic struggle, where White uses the space and initiative from the IQP to attack, while Black aims to blockade the pawn and exploit its weakness in the long run. It's an opening for players who appreciate classical structures and the interplay between positional and tactical ideas.",
+      "description": "Black breaks open the centre early in this quiet Semi-Slav instead of waiting. Four pawns now face each other in the middle, and most of them will soon be traded. Black usually ends up with an isolated pawn on d5, which needs looking after but gives the pieces plenty of open lines. White's king is safe and the development is smooth, so White can aim at that pawn straight away. The position is close to equal, with easier play than most of the Semi-Slav.",
       "style_tags": [
         "Strategic",
         "Classical",
@@ -82336,10 +82336,10 @@
         "Transition to Favorable Endgames"
       ],
       "common_plans": [
-        "White: After 9.cxd5 exd5 10.dxe5 Nxe5, White plays with an IQP, aiming to use the space advantage to build a kingside attack with moves like Ne5, f4, and Bg5. The goal is to convert the initiative before the endgame.",
-        "Black: Blockade the isolated d4-pawn, typically with a knight on d5. Exchange pieces to relieve pressure and steer the game towards an endgame where the IQP becomes a tangible weakness.",
-        "White: Prevent Black from establishing a firm blockade on d5. Keep pieces active and create threats across the board to stretch Black's defenses.",
-        "Black: Create counterplay against White's center or on the queenside, often targeting the b2-pawn or using the c-file."
+        "White: Trade with cxd5 and dxe5, then put a rook on d1 and a knight on d4, right in front of Black's isolated d5-pawn.",
+        "Black: Recapture on e5 with the knight and use the free piece play, with ...Bg4 and pressure towards White's kingside.",
+        "White: Once pawns are traded on d5, jump in with Nb5 to chase or exchange the d6-bishop, the piece Black most needs for an attack.",
+        "Black: Push the d-pawn on to d4 when White can't blockade it, trading off the weakness."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:46:08.229Z"
@@ -82354,7 +82354,7 @@
     "name": "Semi-Slav: 6.Qc2 Bd6 7.Be2 O-O 8.O-O Qe7",
     "scid": "D45x",
     "analysis_json": {
-      "description": "The Semi-Slav with 6.Qc2 followed by the quiet 7.Be2 is a highly respected and strategically rich system. Both sides complete their initial development, leading to a tense and flexible middlegame where understanding pawn breaks is paramount. This line is perfect for strategic players who enjoy maneuvering, accumulating small advantages, and preparing for the central battle, rather than seeking immediate tactical complications.",
+      "description": "This is the calm branch of the Semi-Slav with White's queen on c2 and the bishop on e2. Both kings are safe, and the real question is who opens the centre first. Black's queen on e7 supports a push of the e-pawn, which would free the bishop on c8. White can push the e-pawn too, or stay flexible with a queenside fianchetto. Little is traded early, so the middlegame can go in several directions. White has a slight pull.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -82396,8 +82396,8 @@
       "common_plans": [
         "White's primary plan is to prepare and execute the e3-e4 pawn push to gain central space, often supported by moves like Rd1 and b3.",
         "Black's main goal is to achieve the liberating ...e6-e5 pawn break, which challenges White's central control and frees the position.",
-        "Alternatively, Black can play ...dxc4 at an opportune moment, ceding the center temporarily to gain queenside counterplay with ...b5 and free the light-squared bishop.",
-        "Both sides maneuver carefully, with White often playing on the queenside with b4 if Black captures on c4, while Black seeks to consolidate and create counter-chances."
+        "Black: Alternatively, play ...dxc4 at an opportune moment, ceding the centre temporarily to gain queenside counterplay with ...b5 and free the light-squared bishop.",
+        "White: Develop with b3 and Bb2 to strengthen the centre before opening it, and trade on d5 if Black's e-pawn advances."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:46:33.933Z"
@@ -100345,7 +100345,7 @@
     "name": "QGD: Orthodox, Rubinstein, 7.Qc2 c5 8.Rd1",
     "scid": "D61",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined represents a major theoretical battleground where both sides fight for central control. Black's ...c5 challenges White's setup directly, often leading to positions with an Isolated Queen's Pawn (IQP) or hanging pawns, which dictates the entire middlegame strategy. It's an opening for sophisticated, strategic players who enjoy navigating complex pawn structures and fighting for the initiative based on subtle positional factors.",
+      "description": "Black hits the centre early with the c-pawn in this Orthodox Queen's Gambit, before White has castled. White's rook has come to d1, where it lines up with Black's queen on d8 and makes opening the centre a little uncomfortable for Black. Trades on d4 and d5 are likely, and they decide whether Black gets an isolated pawn or a symmetrical position. Black's pieces come out easily once the tension is resolved. White has a small edge.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -100386,8 +100386,8 @@
         "Piece Coordination"
       ],
       "common_plans": [
-        "White: Establish control of the d-file, pressure Black's central pawn(s), and exploit any resulting structural weaknesses.",
-        "Black: Liquidate the center to achieve equality, activate the light-squared bishop, and create counterplay against White's d4-pawn or on the queenside."
+        "White: Trade on d5 and c5 at a good moment to leave Black with an isolated d-pawn, and train the rook on d1 against it.",
+        "Black: Step off the d-file with ...Qa5, or simplify with ...cxd4 and ...dxc4, and then develop the c8-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:21:58.369Z"

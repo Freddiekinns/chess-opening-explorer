@@ -121292,7 +121292,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...a6, 9.f4 h6 10.Bh4",
     "scid": "B67i",
     "analysis_json": {
-      "description": "The Richter-Rauzer Attack is one of the sharpest and most theoretically complex battlegrounds in the entire Sicilian Defense. This line, characterized by opposite-side castling and White's aggressive f2-f4 push, leads to a ferocious, double-edged struggle where both sides race to attack the enemy king. It is the perfect choice for well-prepared, tactical players who relish complex calculations and are not afraid to walk a tightrope between victory and defeat.",
+      "description": "Everything is set for a fight in this Rauzer. White has castled queenside, and the pawn on f4 is ready to support an advance in the centre or on the kingside. Black has left the king on e8 for now and will usually push the queenside pawns first. Asking the bishop to move with ...h6 has a hidden point as well. On h4 nothing protects it, so when Black's knight takes on e4 the queen on d8 looks straight at it. White has a good answer to that trick, and a small edge overall.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -121334,8 +121334,8 @@
         "Exploiting the h4 Bishop"
       ],
       "common_plans": [
-        "White: Initiate a kingside pawn storm with g2-g4-g5 to open lines against the black king. Use the f-pawn to support the center and prepare an f5-break. Sacrifice material on e6 or f7 to expose Black's king.",
-        "Black: Launch a counterattack on the queenside with ...b5-b4 to open the b-file against the white king. Challenge White's bishop on h4 with ...g5 and ...Nh7. Undermine White's center, often with a timely ...Nxe4 sacrifice."
+        "White: Be ready for ...Nxe4 with Qe1. Otherwise play Nf3 to prepare e5, or answer ...b5 with Bxf6 to double Black's pawns and then push f5 against e6.",
+        "Black: Push ...b5, and accept doubled f-pawns if White takes on f6, because they cover the centre. Black's king can stay on e8 for a while."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:26:13.572Z"
@@ -130599,7 +130599,7 @@
     "name": "Sicilian: Dragon, Yugoslav, Old Main Line, 12.h4 Ne5 13.g4",
     "scid": "B79e",
     "analysis_json": {
-      "description": "This line represents the pinnacle of aggression in the Sicilian Dragon, a true 'do or die' battle. White initiates a direct pawn storm against the Black king with h4 and g4, aiming for a swift checkmate, while Black must counter with a ferocious attack on the queenside, often involving the classic ...Rxc3 exchange sacrifice. This opening is for fearless, tactical players who excel in chaotic, double-edged positions and have a deep understanding of attacking principles and precise calculation.",
+      "description": "In the old main line of the Dragon, White's pawns charge down the kingside and Black answers with everything on the c-file. The queen is on a5, a rook has moved over to c8, and the knight on e5 is about to land on c4, where White usually has to give up a bishop for it. Black is often willing to lose a rook for the knight on c3, just to open up White's king. White's attack tends to arrive a little sooner, and theory gives White an advantage here. One wasted move can turn that around.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -130643,7 +130643,7 @@
         "Race to Mate"
       ],
       "common_plans": [
-        "White: Continue the pawn storm with h5, aiming to open the h-file and expose the Black king. Maneuver the queen to the h-file for a decisive attack. Sacrifice material on g6 or h7 to break through.",
+        "White: Continue the pawn storm with h5, aiming to open the h-file and expose the Black king. Manoeuvre the queen to the h-file for a decisive attack. Sacrifice material on g6 or h7 to break through.",
         "Black: Execute the ...Rxc3 exchange sacrifice to destroy White's queenside pawn cover. Use the g7 bishop and heavy pieces on the c-file to attack the White king. Create threats against the b2 pawn and the exposed king."
       ],
       "version": "1.0",
@@ -137447,7 +137447,7 @@
     "name": "Sicilian: Scheveningen, Classical, Main Line, 9...Nc6 10.a4 Bd7",
     "scid": "B85",
     "analysis_json": {
-      "description": "The Classical Scheveningen is a sophisticated and strategically dense defense, embodying a patient struggle for central control and counterplay. By playing 10.a4, White clamps down on Black's typical queenside expansion (...b5), aiming to build a slow but powerful kingside attack. Black's response, 10...Bd7, is a flexible developing move that prepares to challenge White's central grip and patiently awaits opportunities for counter-punches. This opening is perfect for strategic players who enjoy complex maneuvering and understanding the nuances of pawn structure.",
+      "description": "White isn't in a hurry in this Scheveningen. The a-pawn's move to a4 takes b5 away from Black, and only once the position is under control does White turn to an attack. Black loses the usual queenside expansion and has to find another way to get active. The bishop on d7 looks humble, but once the knights are exchanged on d4 it can move up to c6 and bear down on the pawn on e4. Chances are close to equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -137489,9 +137489,9 @@
       ],
       "common_plans": [
         "White: Prepare a kingside attack with Kh1 and g2-g4-g5, often rerouting the queen via Qe1-g3 to support the assault.",
-        "White: Maintain central tension, prevent Black's ...d5 break, and use the a4 pawn to restrict queenside counterplay.",
-        "Black: Build up on the c-file with ...Qc7 and ...Rfc8, putting pressure on White's center and queenside.",
-        "Black: Patiently prepare the liberating ...d6-d5 pawn break or seek counterplay on the kingside with ...f5 after repositioning the knight."
+        "White: Play Nb3 to avoid the knight exchange and support a5, which fixes the queenside because Black's b7-pawn can then hardly advance without being taken en passant.",
+        "Black: Build up on the c-file with ...Qc7 and ...Rfc8, putting pressure on White's centre and queenside.",
+        "Black: Trade knights on d4 and play ...Bc6 to attack e4, then break with ...d5 or ...e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:48:42.829Z"
@@ -162330,7 +162330,7 @@
     "eco": "B06",
     "src": "ct",
     "analysis_json": {
-      "description": "The Pterodactyl Defense is a sharp and unorthodox system where Black immediately challenges the center and develops the queen to a provocative square. This line leads to a complex, tactical battle where Black aims to disrupt White's coordination, while White seeks to exploit the early queen sortie and consolidate a space advantage. It's an opening for players who enjoy creating immediate imbalances and are comfortable navigating double-edged, non-standard positions.",
+      "description": "The Pterodactyl mixes a bishop on g7 with a quick ...c5 and an early queen move to a5. It's an offbeat system that takes most opponents out of what they know. White's bishop has stepped to d2, and that sets a small trap. The knight on c3 can now jump to d5 and uncover an attack on the queen. If Black carries on developing as if nothing had happened, White gets a big advantage. Black should exchange pawns on d4 first, and then the game is close to level.",
       "style_tags": [
         "Aggressive",
         "Unorthodox",
@@ -162369,10 +162369,10 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "Black: Maintain pressure on the center with the queen and g7-bishop, often exchanging on d4 to open lines for the active pieces.",
-        "White: Systematically challenge the exposed black queen with moves like a3 or Qd3 to gain tempi, consolidate the central space advantage, and complete development.",
-        "White: Break the pin on the c3-knight, often with Be3, and prepare to expand on the queenside or in the center.",
-        "Black: Create tactical complications and imbalances to compensate for potential structural weaknesses or a lag in development."
+        "Black: Exchange with 5...cxd4 at once. After 6.Nd5 the queen goes back to d8, and Black has no serious problems.",
+        "White: Play Nd5, which uncovers the d2-bishop's attack on the queen and eyes the fork on c7.",
+        "White: After 5...cxd4 6.Nd5 Qd8, play 7.Bf4 to threaten a fork on c7. Only take back on d4 once Black has stopped the fork with ...d6.",
+        "Black: Stop the fork on c7 with ...d6, then play ...Nf6 to trade off the d5-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:57:44.115Z"

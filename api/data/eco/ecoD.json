@@ -22369,7 +22369,7 @@
     "name": "Slav: Winawer Countergambit Accepted, 6.Nd2",
     "scid": "D10m",
     "analysis_json": {
-      "description": "The Winawer Countergambit is a sharp and ambitious response to the Slav, where Black immediately challenges the center by sacrificing a pawn for initiative. This line leads to highly tactical and unbalanced positions, where Black's active pieces and cramping d4-pawn compensate for the material deficit. It is an excellent choice for aggressive players who thrive in complex, concrete situations and enjoy disrupting the opponent's plans from the very first moves.",
+      "description": "The Winawer Countergambit answers a quiet opening with a punch in the centre. White has taken the pawn on e5, and Black has kept going by pushing the d-pawn at the knight and then checking on a5. Here White blocks with the knight. It keeps the queens on, but that knight now stands in the way of the bishop on c1. Black can regain the pawn at once by taking on e5 with the queen. White gets the d4-pawn to aim at in return and keeps a small advantage.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -22411,10 +22411,10 @@
         "Consolidation vs. Attack"
       ],
       "common_plans": [
-        "Black aims for rapid development (...Nf6, ...Be6) to attack the e5-pawn and exploit White's slightly tangled pieces.",
-        "White seeks to consolidate by developing with g3, Bg2, and Ngf3, aiming to untangle, neutralize Black's initiative, and eventually capitalize on the extra pawn.",
-        "Black often uses the d4-pawn to cramp White's position and may castle queenside to maintain pressure.",
-        "White's plan involves challenging the d4-pawn (e.g., with f3 or Nb3) and simplifying into a favorable endgame where the pawn advantage is decisive."
+        "Black: Regain the pawn with ...Qxe5, or play ...Nd7 first and take back with the knight to keep the queen out of trouble.",
+        "White: Develop with Ngf3, which attacks the pawn on d4 and gains time if the queen has come to e5.",
+        "Black: Use the d4-pawn to cramp White, since it makes the f1-bishop hard to develop, and support it with ...c5 when it comes under attack.",
+        "White: Once Black's queen moves away and no longer pins the d2-knight, attack the d4-pawn with Nb3. This also opens the way for the c1-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:29:59.638Z"
@@ -25136,7 +25136,7 @@
     "name": "Slav: Slav-Reti with b3",
     "scid": "D11n",
     "analysis_json": {
-      "description": "This variation represents a sophisticated and strategic battle where White adopts a double-fianchetto system against Black's solid Slav setup. The game's character is one of patient maneuvering, focusing on long-term positional goals rather than immediate tactical clashes. It is perfectly suited for strategic players who enjoy accumulating small advantages and understanding the subtle interplay of piece activity and pawn structure.",
+      "description": "Both players are getting their pieces out before they start arguing. White puts bishops on the long diagonals and keeps the centre flexible in the style of Réti. Black has a tidy answer to that: a chain of pawns on c6, d5 and e6, with the light-squared bishop already outside it. That bishop is usually the headache in such positions, so Black can be pleased with the opening. White hopes to stir things up later with e4. The game is level and tends to stay quiet for a while.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -25177,10 +25177,10 @@
         "Queenside Expansion vs. Central Control"
       ],
       "common_plans": [
-        "White: Complete the double fianchetto with Bb2, play Nc3, and prepare the central e2-e4 break to unleash the power of the bishops.",
-        "Black: Solidify the center, complete development with ...O-O, and decide whether to challenge the center with ...e5 or seek counterplay on the queenside with moves like ...a5-a4.",
-        "White: Reposition the f3-knight (e.g., via Ne1) to break the pin and prepare central action.",
-        "Black: Maintain pressure with the Bg4 bishop, forcing White to react, and look to exploit any weaknesses created by White's b3 advance."
+        "White: Develop with Bb2 and Nbd2, then prepare e4 with a rook on e1.",
+        "Black: Solidify the centre, complete development with ...O-O, and decide whether to challenge the centre with ...e5 or seek counterplay on the queenside with moves like ...a5-a4.",
+        "White: Ask the g4-bishop what it wants with h3, or jump in with Ne5 once a bishop on b2 supports the knight.",
+        "Black: Be ready to exchange on f3 or drop the bishop to f5, where it makes it harder for White to advance in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T17:44:57.509Z"
@@ -97014,7 +97014,7 @@
     "name": "QGD: Tartakower, 8.Be2 Bb7 9.Bxf6 Bxf6 10.cxd5",
     "scid": "D58l",
     "analysis_json": {
-      "description": "This variation of the Tartakower Defense leads to a strategically complex and nuanced middlegame. By exchanging the light-squared bishop for the knight on f6 and then trading on d5, White cedes the bishop pair to gain central influence and target Black's d5-pawn. The resulting positions are a classic struggle of static advantages (Black's bishop pair) versus dynamic potential (White's pressure and space), making it ideal for patient, strategic players who excel at long-term planning and subtle maneuvering.",
+      "description": "This is the moment in the Tartakower when the pawn structure gets settled. White has just captured on d5 and Black nearly always takes back with the e-pawn. That leaves a black pawn on d5 which holds the centre but also gets in the way of the bishop behind it on b7. White has given up a bishop for a knight to reach this, because the knights will have firm squares and an obvious plan on the queenside. Black isn't worse. The two bishops can wake up later if the centre opens.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97055,8 +97055,8 @@
         "Targeting the d5-pawn"
       ],
       "common_plans": [
-        "White aims to control the c-file, build pressure against the d5 pawn (often with moves like b4 and Qb3), and restrict the scope of Black's bishops.",
-        "Black seeks to utilize the long-term power of the bishop pair, support the d5-pawn, and often initiates a queenside minority attack with ...a6 and ...b5 to create weaknesses in White's pawn structure."
+        "White: After ...exd5, castle and push the b-pawn to b4 and b5, to leave Black with a weak pawn on the c-file.",
+        "Black: Recapture with 10...exd5, then play for ...c5, which opens the f6-bishop's diagonal and stops White's queenside plan."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:03:46.732Z"
@@ -98491,7 +98491,7 @@
     "name": "QGD: Tartakower, 8.cxd5 Nxd5 9.Bxe7 Qxe7 10.Rc1 Bb7 11.Bd3",
     "scid": "D59g",
     "analysis_json": {
-      "description": "This line of the Tartakower Defense leads to a strategically rich and balanced middlegame. By exchanging pieces early in the center, White avoids the sharpest tactical complications, steering the game towards a battle of positional understanding. The game often revolves around control of the c-file and Black's active fianchettoed bishop, making it ideal for patient, strategic players who excel at maneuvering and accumulating small advantages.",
+      "description": "The dark-squared bishops have already gone and a pair of knights may soon follow, so this Tartakower is easy to like if you prefer clear plans to long variations. White already has a rook on the c-file and would like Black's c-pawn to stay at home, where it's a target. Black wants the opposite and will push it to c5 as soon as possible. After that the bishop on b7 has a clear view and Black has nothing to worry about. The position is equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98533,8 +98533,8 @@
         "Central pawn breaks"
       ],
       "common_plans": [
-        "White's plan often involves controlling the c-file, potentially preparing a queenside minority attack with a4 and b4 to create weaknesses in Black's pawn structure. White may also play Nxd5 followed by Ne5 to challenge Black's central grip.",
-        "Black aims to complete development, often with ...Nxc3 to disrupt White's pawn structure, followed by ...c5 to challenge the center. Black will use the powerful Bb7 to exert pressure on the long diagonal and contest control of key files and squares."
+        "White: Exchange on d5 and, if the bishop recaptures, push e4 with tempo. Or castle and press down the c-file against c7.",
+        "Black: Play ...c5 to swap off the backward pawn, then develop with ...Nd7 and bring the rooks to c8 and d8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:11:50.691Z"
@@ -123757,7 +123757,7 @@
       "icsbot": "Flohr Variation, Grunfeld "
     },
     "analysis_json": {
-      "description": "The Flohr Variation is a provocative and less common approach against the Grünfeld Defense, characterized by the early queen check 5.Qa4+. White aims to disrupt Black's standard development and sidestep the heavily theoretical main lines, creating a strategically complex game. This opening is well-suited for players who enjoy fighting for the initiative and posing immediate problems, forcing the opponent to think on their feet from the very beginning.",
+      "description": "The queen check looks odd so early, but it has a purpose. White wants Black to block in a way that spoils the normal set-up, and then to put more pressure on the pawn on d5. If Black replies with the bishop to d7, the queen has to move again, usually to b3. White often ends up with a broad centre and a queen that has travelled a lot. That suits Black's idea of the Grünfeld very well: let White have the pawns, develop quickly and hit back.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -123798,10 +123798,10 @@
         "Central pawn breaks"
       ],
       "common_plans": [
-        "White: Maintain pressure with the queen on the queenside, control the center, and restrict Black's ...c5 break.",
-        "Black: Challenge the white queen with ...c6 or ...Bd7, complete development, and prepare the ...c5 pawn break to undermine White's center.",
-        "White: Develop pieces to support the d4-pawn and seek favorable queen trades to enter a better endgame.",
-        "Black: Utilize the fianchettoed bishop to pressure the d4-pawn and the long diagonal, aiming to prove the white queen is a liability."
+        "White: Meet 5...Bd7 with Qb3, which attacks both d5 and b7.",
+        "Black: Block with 5...Bd7 to gain time on the queen, then capture on c4 and castle.",
+        "White: Once Black has given up the d5-pawn, recapture on c4 and take the centre with e4.",
+        "Black: Chase the queen from c4 with ...b5 or ...Be6 when possible, and attack d4 with the g7-bishop and ...Nc6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:25:02.186Z"

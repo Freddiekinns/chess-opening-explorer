@@ -29201,7 +29201,7 @@
     "name": "French: Winawer, 6...Ne7 7.Qg4 O-O 8.Bd3 Nbc6",
     "scid": "C18p",
     "analysis_json": {
-      "description": "This line of the Winawer French represents one of the sharpest and most theoretically demanding battles in modern chess. White's 7.Qg4 directly challenges Black's kingside, and Black's decision to castle into the attack signifies a commitment to a double-edged struggle. The game becomes a thrilling race: White aims for a decisive kingside assault, while Black sacrifices material for rapid development and a powerful counterattack against White's center and exposed king. This opening is perfect for fearless, tactical players who are well-prepared and thrive in complex, high-stakes positions.",
+      "description": "This Winawer line is a test of nerve. White's queen and bishop are both aimed at Black's kingside, and Black has castled straight into it, trusting that the closed centre will hold. White has two bishops and more room, but the pawns on the queenside are doubled and hard to defend. Black will either block the kingside with ...f5 or go after the weak pawns with the queen. White has the edge, and both sides need to know what they are doing.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -29242,10 +29242,10 @@
         "Exploiting Weak King Position"
       ],
       "common_plans": [
-        "White: Execute a swift kingside attack, often involving h4-h5, to open lines against the Black king. White must carefully balance the attack with consolidating the center and preventing Black's counterplay.",
-        "Black: Generate a powerful counterattack in the center, typically initiated by the ...f6 pawn break. Black aims to undermine White's central control, open lines for their pieces, and exploit the slightly exposed position of the white king.",
-        "White: Use the bishop pair and space advantage to restrict Black's pieces while methodically building pressure on the kingside.",
-        "Black: Develop queenside counterplay using the semi-open b-file and pressure on White's weak c-pawns, diverting White's attention from the kingside."
+        "White: Bring up more pieces with Nf3 and Bg5, and use Qh5 to force a weakening of the pawns around Black's king.",
+        "Black: Play ...f5 to block the d3-bishop's diagonal to h7 and gain time on the queen, or ...Ng6 to give the king more cover.",
+        "White: Advance h4-h5 to pry the kingside open once Black has blocked the centre, with the h1-rook already in place.",
+        "Black: When White's knight comes to f3, play ...f5 to shut the d3-bishop's diagonal to h7. Then play ...Qa5 to attack the c3-pawn, and push ...c4 to drive the bishop back."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:28:21.381Z"
@@ -88468,7 +88468,7 @@
     "name": "Four Knights: Rubinstein, 5.Ba4 Bc5 6.Nxe5",
     "scid": "C48r",
     "analysis_json": {
-      "description": "This variation is a sharp and highly tactical gambit where White captures the e5-pawn at the cost of falling behind in development. The resulting positions are double-edged, with Black gaining significant initiative and attacking chances against the exposed white king. It's an opening for brave, calculating players who thrive in complex and chaotic battles.",
+      "description": "The Rubinstein Four Knights turns a quiet opening into a gambit. Black's knight jumped to d4 and the bishop went to c5, leaving the pawn on e5 for White to take. White has accepted. For the pawn Black gets quick castling and active pieces, while White's queenside bishop is still locked in and the king is in the middle. White usually answers by dropping the knight to d3, where it attacks the bishop. It's a fair trade, and the game is about level.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -88507,8 +88507,8 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White: Consolidate the material advantage, trade pieces to relieve pressure, and survive Black's initial attack before converting the extra pawn.",
-        "Black: Use the development lead to launch a swift attack on the white king, often involving the open e-file with moves like ...O-O and ...Re8 to prevent White from consolidating."
+        "White: Drop the knight back with Nd3 to hit the c5-bishop, then push e5 against the f6-knight before Black can put a rook on e8.",
+        "Black: Castle at once, keep the bishop on b6, and break up White's centre with ...d6 so that the c8-bishop and the rook come into play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:58:50.279Z"
@@ -99316,7 +99316,7 @@
       "chronos": "Giuoco piano: Holzhausen attack"
     },
     "analysis_json": {
-      "description": "The Holzhausen Attack is a sharp and aggressive line within the Giuoco Piano where White immediately challenges the center and aims for a swift kingside attack. By developing pieces with direct threats (Bg5, f4, Nc3), White seeks to seize the initiative and create tactical complications. This opening is ideal for dynamic, attacking players who are comfortable navigating sharp positions and playing for a direct assault on the enemy king.",
+      "description": "The Holzhausen Attack is a gambit for players who want an early fight. White has given up a pawn to get rid of Black's dark-squared bishop and to open the f-file. The pin on the knight at f6 is annoying, and White's knight is ready to jump to d5, where it would attack the queen and add to the pressure. Black has a strong knight of its own on d4. With careful defence Black keeps the extra pawn and stands slightly better.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -99357,10 +99357,10 @@
         "Exploiting Pins"
       ],
       "common_plans": [
-        "White's Plan: Increase pressure on the f6-knight, control the d5-square, open the f-file for the rook, and coordinate pieces for a direct attack on the kingside.",
-        "Black's Plan: Neutralize the pin with ...h6 or by maneuvering the queen, solidify the center with ...c6, and seek counterplay against White's e4-pawn or on the queenside.",
-        "White's Plan: Prepare to challenge Black's central e5-pawn and use the active pieces to create immediate threats, often forcing Black into a defensive posture.",
-        "Black's Plan: Complete development, secure the king, and if possible, trade pieces to defuse White's attacking pressure and transition into a more favorable endgame."
+        "White: Go for Nd5, hitting the queen and the pinned f6-knight, with the rook on f1 bearing down the file.",
+        "Black: Keep White's knight out with ...c6, then develop with ...Be6 to challenge the c4-bishop.",
+        "White: Double on the f-file with Rf2 and Qf1, or trade on f6 to break up the pawns around Black's king.",
+        "Black: Offer trades with ...Be6 and castle queenside if White's pressure on the kingside gets uncomfortable, keeping the extra e5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:44:40.996Z"

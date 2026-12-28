@@ -50257,7 +50257,7 @@
     "name": "Caro-Kann: Steinitz, 5.Ng5 Ngf6 6.Bd3, Main Line 10.Qxe4 Nf6",
     "scid": "B17o",
     "analysis_json": {
-      "description": "This main line of the Caro-Kann leads to a sophisticated and strategically rich middlegame. Black achieves a very solid pawn structure and good development, while White maintains a space advantage and active pieces, particularly the queen on e4. The game revolves around long-term plans rather than immediate tactical skirmishes, making it ideal for patient, strategic players who excel at maneuvering and understanding structural nuances.",
+      "description": "This is a main line of the solid Caro-Kann that many strong players have relied on. White's knight went to g5 early to tease Black's kingside, and after some exchanges the position has calmed down. Black's knight on f6 attacks White's queen, so it has to move once more, usually back to e2. White has more space and freer pieces. Black has a sturdy pawn structure and aims to challenge the pawn on d4 with the c-pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -50299,10 +50299,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White: Castle queenside (0-0-0) and initiate a kingside pawn storm with g4-g5 to attack the black king.",
-        "Black: Challenge White's central control with a timely ...c5 pawn break, opening lines for their pieces.",
-        "White: Maintain flexibility with kingside castling (0-0), control the center, and slowly build pressure on Black's position.",
-        "Black: Develop on the queenside with ...b6 and ...Bb7, preparing to neutralize White's pressure and exploit any overextensions."
+        "White: Retreat with Qe2, develop with Bd2, castle queenside and push g4-g5 to open lines against a king on g8. The h6-pawn helps, because it gives the pawns something to hit.",
+        "Black: Play ...Qc7 or ...Qb6 and prepare ...c5 to trade off the d4-pawn and give the pieces more room.",
+        "White: Maintain flexibility with kingside castling (0-0), control the centre, and slowly build pressure on Black's position.",
+        "Black: Develop the c8-bishop with ...b6 and ...Bb7, and keep the choice of castling open until White has shown where the attack is coming."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:37:36.244Z"
@@ -54396,7 +54396,7 @@
       "icsbot": "Marienbad Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Marienbad Variation of the Wing Gambit is a sharp and ambitious attempt to seize the initiative against the Sicilian Defense. White sacrifices a pawn to accelerate development, open lines for the rooks, and establish a powerful bishop on b2, aiming for a quick central and queenside attack. This opening is perfect for aggressive players who enjoy dynamic, tactical battles and are comfortable playing with a material deficit in exchange for long-term compensation and attacking chances.",
+      "description": "In the Wing Gambit White gives up the b-pawn to pull Black's c-pawn away from the centre. The Marienbad Variation adds a careful touch with Bb2. If White had taken on b4 at once, Black's queen could have given check on e5 and picked up the rook on a1. Now the bishop guards that square and looks down the long diagonal. White hopes to gain time by chasing the queen, but Black is well placed in the middle and stands a little better.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -54437,10 +54437,10 @@
         "Attacking the Exposed Queen"
       ],
       "common_plans": [
-        "For White, the plan is to complete development with Nf3 and 0-0, recapture on b4 with the a-pawn to open the a-file, and build a strong pawn center with d4 and c4. The Bb2 is a key piece for pressuring Black's kingside and center.",
-        "For Black, the primary goal is to develop pieces quickly (e.g., ...Nc6, ...e6, ...Nf6) while being mindful of the exposed queen. Black must challenge White's central ambitions and aim to consolidate the extra pawn or return it for a favorable, simplified position.",
-        "White often seeks to exploit the open a- and b-files for rook activity and create threats against the Black king, which may be slow to find a safe home.",
-        "Black aims to neutralize White's initiative, trade pieces to lessen the attacking pressure, and transition into an endgame where the material advantage can be decisive."
+        "White: Develop with Nf3 and gain time on the queen with c4, then recapture on b4 with the a-pawn to open the a-file for the rook.",
+        "Black: Take space with ...e5 and ...Nc6, which also blunts the b2-bishop, and keep the queen central until a white piece really attacks it.",
+        "White: Once axb4 has opened the a-file, castle quickly and use the a1-rook and the b2-bishop, which presses on a black pawn on e5, to make up for the missing pawn.",
+        "Black: Finish developing with ...Nf6 and ...Be7, castle, and give the pawn back if that wins time for a lead in development."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:59:30.273Z"
@@ -66556,7 +66556,7 @@
       "icsbot": "Edge Variation, Sicilian Closed "
     },
     "analysis_json": {
-      "description": "The Botvinnik System in the Closed Sicilian is a highly strategic and complex setup where both sides often mirror each other's pawn structure. It leads to a slow-burning, maneuvering game where long-term plans are paramount. White typically aims for a kingside attack based on the f4-f5 pawn push, while Black seeks to counter in the center with a ...d5 break or create queenside pressure. This opening is perfect for patient, strategic players who enjoy outmaneuvering their opponents in complex, closed positions.",
+      "description": "Black meets the Closed Sicilian with the Botvinnik set-up, placing pawns on c5, d6 and e5 to clamp down on the d4-square. White's f4 attacks that wall from the side. The knight went to h3 so that it wouldn't block the f-file or the bishop on g2. This is a slow game in which both sides finish developing before they fight. White looks to the kingside and Black to the queenside and the d4-square. The chances are even.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -66599,10 +66599,10 @@
         "Control of the d4-square"
       ],
       "common_plans": [
-        "White's Plan: Systematically prepare and execute the f4-f5 pawn advance to open lines against the Black king, often supported by O-O, Kh1, and maneuvering the Nh3 to g5 or f2.",
-        "Black's Plan: Prepare the central ...d5 pawn break to challenge White's control and open the position for the powerful fianchettoed bishop on g7.",
-        "Black's Alternative Plan: Create queenside counterplay with moves like ...a6 and ...b5-b4 to distract White from their kingside ambitions.",
-        "White's Prophylaxis: Prevent Black's ...d5 break by controlling the d4 and d5 squares, often by rerouting the knight from c3 to e2."
+        "White: Castle and prepare f5 to take space on the kingside, or trade on e5 to open the f-file for the rook.",
+        "Black: Trade with ...exf4 to open the g7-bishop's diagonal, then settle a knight on d4 or e5.",
+        "Black: Castle and push the b-pawn with ...Rb8 and ...b5-b4 to chase the c3-knight and open lines on the queenside.",
+        "White: Use the hole on d5 with Nd5, or play Be3 and Qd2 to contest d4 and offer a trade of dark-squared bishops with Bh6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T05:21:07.322Z"
@@ -150166,7 +150166,7 @@
     "name": "Sicilian: Najdorf, Poisoned Pawn, 9.Nb3",
     "scid": "B97j",
     "analysis_json": {
-      "description": "The Poisoned Pawn variation is one of the most legendary and sharpest battlegrounds in chess, embodying a high-stakes clash between material and initiative. By capturing the b2 pawn, Black accepts a dangerous challenge, allowing White to gain a significant lead in development and launch a ferocious attack. This line is the epitome of double-edged, tactical chess, suited for fearless, calculating players who are comfortable navigating chaotic positions and have a deep understanding of opening theory.",
+      "description": "The Poisoned Pawn is among the most famous and most analysed gambits in chess. Black's queen has gone deep into White's position to eat the pawn on b2, and White gets a big lead in development in return. The knight's step to b3 keeps it on the board and shuts the queen in for a moment, with a3 and Ra2 as an idea to trap it. Black usually brings the queen to a3 straight away. Black should be fine with accurate play, but defending the position takes nerve.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -150209,8 +150209,8 @@
         "Queen Hunt"
       ],
       "common_plans": [
-        "White's Plan: Use the lead in development to launch a swift attack against Black's king, often with moves like Rb1, Be3, and g4-g5. The main goal is to punish Black for the queen's excursion before they can consolidate.",
-        "Black's Plan: Survive the initial onslaught, safely extract the queen (often via ...Qa3), and consolidate the position. If Black can neutralize White's initiative, the extra pawn often becomes the decisive factor in the middlegame or endgame."
+        "White: Trade on f6 to split Black's pawns, then play Be2 and castle, and harass the queen if it goes to a3 while Black's king is still in the centre.",
+        "Black: Get the queen out with ...Qa3, develop with ...Nc6 or ...Nbd7 and ...Bd7, and hold the centre. Once development is complete, the extra pawn counts."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:53:12.892Z"

@@ -9528,7 +9528,7 @@
     "name": "Catalan: Closed, 7.Qc2 c6 8.b3 b6 9.Rd1 Ba6",
     "scid": "E08n",
     "analysis_json": {
-      "description": "This variation of the Closed Catalan is a sophisticated and strategically rich battleground. Black's key move, 9...Ba6, immediately challenges White's central control by pressuring the c4 pawn, creating a tense and maneuvering game. The opening is ideal for patient, strategic players who enjoy accumulating small advantages and understanding deep positional nuances, as the struggle often revolves around control of the long diagonal and subtle piece play.",
+      "description": "The Closed Catalan is a slow game of manoeuvre, and here Black's bishop has gone to a6 instead of b7. From there it puts pressure on the pawn on c4. White has protected c4 with the b-pawn and put a rook opposite Black's queen. White would like to open the centre for the bishop on g2, usually by pushing the e-pawn, while Black wants to finish developing and free the game with the c-pawn.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -9568,8 +9568,8 @@
         "Queenside maneuvering"
       ],
       "common_plans": [
-        "White's Plan: Defend c4 (often with Nbd2), prepare the central e3-e4 push to liberate the g2-bishop, and use the d-file for pressure.",
-        "Black's Plan: Maintain pressure on c4 with the Ba6, complete development with ...Bb7, and prepare the ...c6-c5 pawn break to challenge White's center and open lines for their own pieces."
+        "White: Defend c4 with Nbd2, develop with Bb2, and play e4 to open the centre while the d1-rook faces Black's queen.",
+        "Black: Bring the rook to c8 and break with ...c5 to challenge the d4-pawn. The a6-bishop keeps White's pieces tied to c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:40:08.357Z"
@@ -38717,7 +38717,7 @@
     "name": "Nimzo-Indian: Saemisch, 5...O-O 6.e3 c5 7.Bd3 Nc6 8.Ne2 b6 9.e4",
     "scid": "E29",
     "analysis_json": {
-      "description": "This variation of the Saemisch Nimzo-Indian leads to a sharp and strategically complex middlegame. White's ambitious 9.e4 thrust aims to create a massive pawn center, leveraging the bishop pair for a powerful kingside attack. Black, in turn, seeks to undermine this center with moves like ...d5 or ...Ne8-d6, creating a tense battle ideal for dynamic players who thrive on complex, double-edged positions.",
+      "description": "The Sämisch Nimzo-Indian is a clash of clear plans. White has accepted doubled pawns on the c-file in return for two bishops and a broad centre, and pushing the e-pawn now threatens to roll forward and pin the knight on f6. Black often steps back with the knight to e8, which avoids the pin and makes room for the f-pawn. The pawn on c4 can't be protected by another pawn, so Black aims at it while White looks for an attack.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -38758,10 +38758,10 @@
         "Kingside Attack"
       ],
       "common_plans": [
-        "White: Advance the central pawns (e5, d5) to gain space and launch a kingside attack, often involving f2-f4-f5.",
-        "White: Utilize the bishop pair, especially the light-squared bishop on d3, to create threats against the Black king.",
-        "Black: Undermine White's center with a timely ...d5 pawn break, often prepared by the ...Ne8 maneuver.",
-        "Black: Create queenside counterplay against White's weak c-pawns and develop pressure along the c-file."
+        "White: Castle, then advance with f4-f5 to attack the king, backed by the bishop on d3 and the e4-pawn.",
+        "White: Look for Bg5 to pin the f6-knight, or push e5 when it drives the knight from the defence of the kingside.",
+        "Black: Retreat with ...Ne8 to avoid a pin, and meet White's f-pawn with ...f5 to block the attack.",
+        "Black: Attack the c4-pawn with ...Ba6 and ...Na5, and bring the other knight from f6 to e8 and then d6. White's bishop will be tied to the pawn's defence."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:46:52.566Z"
@@ -69234,7 +69234,7 @@
     "name": "King's Indian: Fianchetto, Classical, 9.h3 Qb6 10.c5",
     "scid": "E69j",
     "analysis_json": {
-      "description": "This line represents a sharp and ambitious attempt by White to seize the initiative against a solid King's Indian setup. The move 10.c5 immediately forces the central tension to a crisis, transforming a strategic maneuvering game into a complex, tactical battle. This opening is ideal for aggressive players who enjoy dynamic positions and are comfortable navigating sharp, double-edged complications from an early stage.",
+      "description": "White breaks the usual slow pattern of the Fianchetto King's Indian by pushing the c-pawn at Black's queen on b6. The point is to undermine the pawn on d6, which holds up Black's centre. Black normally takes on c5, and White then takes on e5 and drives the knight back to e8. Material is level, but the pawn on e5 cramps Black. White often pushes it on to e6 as a sacrifice, to break up the pawns in front of Black's king. Black then has an extra pawn but must untangle carefully.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -69275,10 +69275,10 @@
         "Struggle for the initiative"
       ],
       "common_plans": [
-        "White aims to solidify the center after the c5-push, often targeting the d6 square as an outpost and using the space advantage to launch a queenside initiative.",
-        "Black must react precisely to White's aggression, typically by counter-attacking the center (especially the d4 pawn) or creating kingside threats with a timely ...f5 pawn break.",
-        "A common plan for White involves playing dxc6, followed by moves like Re1 and Be3 to control the center and prepare for a d5 push.",
-        "Black often repositions the queen and seeks to undermine White's central pawn chain, aiming to prove that White's structure is overextended."
+        "White: After 10...dxc5 11.dxe5 Ne8, push e6 to break up Black's kingside pawns, then bring a knight to g5 and follow with f4.",
+        "Black: Take with 10...dxc5, and after 11.dxe5 retreat with ...Ne8. Capturing on e5 or e4 instead loses a piece. From e8 the knight can go to c7, where it helps against the advance of White's e-pawn.",
+        "White: If Black avoids taking on c5, play cxd6 and then dxe5 to win the pawn on e5.",
+        "Black: If White gives up a pawn on e6, be ready to return it to finish developing, and use the g7-bishop's long diagonal once the e5-pawn has gone."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T18:36:17.068Z"

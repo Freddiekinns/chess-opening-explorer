@@ -83665,7 +83665,7 @@
       "icsbot": "Pterodactyl Variation, Modern "
     },
     "analysis_json": {
-      "description": "The Pterodactyl is a sharp and provocative variation of the Modern Defense where Black immediately challenges White's classical center. The signature move 5...Qa5 puts immediate pressure on the c3-knight and the e4-pawn, creating dynamic imbalances and leading to a complex, tactical struggle. This opening is perfect for aggressive, counter-attacking players who enjoy seizing the initiative and are comfortable navigating sharp, double-edged positions from the outset.",
+      "description": "The Pterodactyl is an unusual branch of the Modern Defence that goes straight for White's centre from the side. Black's queen on a5 and bishop on g7 both aim at the knight on c3, and if Black captures it White is left with doubled pawns. The pawn on c5 adds pressure on d4. White has more space and can push past with the d-pawn, but must keep an eye on c3. Black has moved the queen early and has yet to develop the kingside.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -83706,9 +83706,9 @@
         "Dynamic Imbalance"
       ],
       "common_plans": [
-        "Black's Plan: Increase pressure on c3 and e4 with ...Nc6, complete development, and use the active queen to create threats, often aiming for a ...b5 pawn break.",
-        "White's Plan: Solidify the center with moves like Be3 and Qd2, challenge the active black queen, and use the space advantage to develop an attack.",
-        "Both sides fight for the initiative, with White trying to prove Black's queen is misplaced while Black aims to demonstrate that White's center is a target."
+        "Black: Press on d4 with ...Nc6 and ...Bg4, and be ready to give up the g7-bishop for the knight on c3 to leave White with doubled c-pawns.",
+        "White: Gain space with d5, or support the centre with Be2 and Be3 and castle. Doubled c-pawns are bearable if White gets the two bishops and open lines in return.",
+        "White: Once castled, gain time against the a5-queen with Bd2 and a later discovered attack from the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:32:13.343Z"
@@ -83722,7 +83722,7 @@
     "moves": "1. Nf3 c5 2. c4 g6 3. d4 Bg7 4. e4 Qa5+ 5. Nc3 d6",
     "name": "Pterodactyl Defense",
     "analysis_json": {
-      "description": "The Pterodactyl Defense is a sharp and provocative variation of the Modern Defense, characterized by the early queen sortie to a5. This move immediately challenges White's central setup, forcing the knight to c3 and creating dynamic, unbalanced positions. It's an ideal choice for creative and aggressive players who enjoy steering the game into less-trodden paths and fighting for the initiative from the very beginning.",
+      "description": "The Pterodactyl Defence is an offbeat way to meet White's big centre. Black fianchettoes the bishop, pushes the c-pawn and brings the queen out to a5, all before touching the kingside knight. White has answered by building a broad centre with three pawns side by side. That gives White more space, but the knight on c3 is pinned and under pressure along the long diagonal. Black hopes the big centre will turn into a target.",
       "style_tags": [
         "Hypermodern",
         "Dynamic",
@@ -83761,8 +83761,8 @@
         "Creating Imbalances"
       ],
       "common_plans": [
-        "For Black: Undermine White's center with ...e6 and ...d5, develop the queenside with ...Nc6 and ...Rb8, and use the active queen to disrupt White's coordination.",
-        "For White: Solidify the central space advantage, complete development with moves like Be2/Be3 and O-O, challenge Black's queen with a3/Rb1, and use the central control to launch an attack."
+        "Black: Attack d4 with ...Bg4 and ...Nc6. If White pushes past with the d-pawn, consider trading the g7-bishop for the c3-knight and playing against the doubled pawns.",
+        "White: Keep the space advantage with d5 or Be2, castle quickly to end the pin on the c3-knight, and then gain time against the queen on a5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:32:33.261Z"
@@ -84804,7 +84804,7 @@
       "scid": "Old Benoni: Nakamura Gambit"
     },
     "analysis_json": {
-      "description": "The Zilbermints-Benoni Gambit is a rare and highly aggressive flank gambit designed to immediately seize the initiative and create tactical chaos. By sacrificing the b-pawn, White aims for rapid development, queenside pressure along the newly opened files, and to throw the opponent off-balance from the second move. This opening is perfect for creative, attacking players who enjoy sharp, unbalanced positions and are comfortable playing for compensation rather than material.",
+      "description": "The Zilbermints-Benoni Gambit is a rare surprise weapon in which White offers the b-pawn on the second move. If Black takes it, White usually challenges the pawn on b4 straight away or builds a centre, since Black's c-pawn no longer contests d4. The gambit gives quick development and open lines on the queenside rather than a forced attack. Black can take the pawn and return it later, or capture in the centre and stand comfortably.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -84844,9 +84844,9 @@
         "Development Advantage"
       ],
       "common_plans": [
-        "White: After ...cxb4, play a3 to open the a-file, develop rapidly, and use the open files for a rook-led queenside attack.",
-        "Black: Accept the gambit, consolidate the extra pawn, and carefully develop to neutralize White's initiative.",
-        "Black: Counter in the center with moves like ...e5 or ...d5 to punish White's flank-focused play."
+        "White: After ...cxb4, play a3. If Black takes on a3, recapture with the bishop, use the half-open a- and b-files against Black's queenside pawns, and build a centre with e4 or e3 and Nf3.",
+        "Black: Take with ...cxb4, meet a challenge from White's a-pawn with ...d5, and develop with ...e6 and ...Nf6. The extra pawn is less important than finishing development.",
+        "Black: Counter in the centre with moves like ...e5 or ...d5 to punish White's flank-focused play."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T19:38:11.579Z"
@@ -124856,7 +124856,7 @@
     "name": "Benoni: Saemisch, 8.Bg5 h6 9.Be3 O-O 10.Qd2 Re8",
     "scid": "A65u",
     "analysis_json": {
-      "description": "This line of the Saemisch Benoni represents a sophisticated strategic battle. White builds a formidable central pawn wedge and prepares a slow, crushing kingside attack, while Black seeks dynamic counterplay against the center and on the queenside. The resulting positions are tense and complex, ideal for strategic players who enjoy navigating asymmetrical structures and fighting for the initiative.",
+      "description": "The Sämisch Benoni gives White a solid centre, with the pawn on f3 holding e4 firmly in place. White's queen and bishop line up against the pawn on h6, so Black has to keep an eye on it. White would like to restrain Black's queenside and then use the extra space. Black's chances lie on the queenside, where there is a pawn majority, and on the e-file, where the rook has just arrived. White is a little better, but the game is tense.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -124896,10 +124896,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute a kingside pawn storm with g4-g5, often supported by Nge2 and O-O, aiming to open lines against the Black king.",
-        "Black: Generate queenside counterplay with the ...a6 and ...b5 pawn break, creating a passed pawn and distracting White from their kingside ambitions.",
-        "White: Solidify the center, restrict Black's g7 bishop, and use the space advantage to methodically improve their pieces for the decisive attack.",
-        "Black: Exert constant pressure on the e4 pawn with pieces like the rook on e8 and a knight on c7 (via Na6), aiming to undermine White's central control."
+        "White: Hold up Black's queenside with a4, then develop with Bd3 and Nge2 and castle. The f3-pawn keeps e4 secure while the pieces come out.",
+        "Black: Prepare ...b5 with ...a6 and ...Nbd7. If White holds it up with the a-pawn, a knight on e5 and a rook on b8 keep the idea alive.",
+        "White: Aim the d2-queen and e3-bishop at the h6-pawn as a long-term target. If Black advances it with ...h5, the g5-square becomes available for the bishop.",
+        "Black: Meet a kingside advance with ...h5 to keep White's g-pawn back, and use the e8-rook to discourage White from opening the e-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T10:07:53.881Z"

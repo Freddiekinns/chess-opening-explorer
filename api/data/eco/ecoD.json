@@ -31130,7 +31130,7 @@
     "name": "Slav: Bronstein, 6.Ne5 Bh5 7.f3 Nfd7",
     "scid": "D16r",
     "analysis_json": {
-      "description": "This variation of the Slav Defense is a sharp, double-edged battleground where both sides play for the initiative from the outset. White's aggressive 7.f3 aims to support the powerful e5-knight and build a large pawn center, often leading to a kingside attack. Black's response, 7...Nfd7, directly challenges White's key piece, steering the game into a complex, tactical struggle. This opening is perfect for dynamic players who thrive on calculation and are unafraid to enter concrete, forcing variations.",
+      "description": "White's knight sits on e5 in this Slav, and Black has just retreated a knight to challenge it. White's f-pawn has advanced to shut out Black's bishop on h5, which is a little short of squares. Black is a pawn up for the moment, but White can take it back on c4 with the knight. Black then strikes with the e-pawn, and the queen check on h4 makes things tricky for White. The play gets sharp quickly, and White keeps an edge with accurate moves.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -31171,10 +31171,10 @@
         "Provocative Play"
       ],
       "common_plans": [
-        "White aims to solidify the e5-knight, often with g4, and launch a kingside pawn storm.",
-        "White seeks to achieve the e2-e4 pawn break to dominate the center.",
-        "Black's primary plan is to neutralize the Ne5, either by exchange or by forcing it to move, and then complete development.",
-        "Black often creates counterplay on the queenside with moves like ...b5, challenging White's c4-pawn."
+        "White: Recapture with Nxc4, and meet a break in the centre with g3, which stops the queen check on h4 and prepares Bh3.",
+        "White: Build a big centre with e4, which also leaves the h5-bishop shut out behind the f3-pawn.",
+        "Black: Trade the e5-knight with ...Nxe5, or let it take on c4 and answer with ...e5 to open the centre at once.",
+        "Black: Add ...Bb4 to pin the c3-knight and keep ...Qh4+ in mind, since White's f-pawn has loosened the king's cover."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:17:28.188Z"
@@ -70239,7 +70239,7 @@
       "icsbot": "Alekhine Gambit, QGD "
     },
     "analysis_json": {
-      "description": "The Alekhine Gambit is a sharp and provocative line within the solid Queen's Gambit Declined. By capturing on c4, Black voluntarily gives up a central foothold to create an immediate imbalance, aiming for rapid development and counterplay on the queenside. This opening is perfect for dynamic players who enjoy tactical complications and are comfortable defending against White's central pressure in exchange for the initiative.",
+      "description": "Black takes the pawn on c4 in this Queen's Gambit without having any sure way to keep it. The real point comes a little later: when White's light-squared bishop recaptures on c4, Black can chase it with quick pawn moves on the queenside and gain time to develop. White can play e3 and simply win the pawn back, or push the pawn to e4 and build a big centre at the cost of sharper play. White has a slight edge in the quiet lines.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -70279,8 +70279,8 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Play e3 or e4 to prepare recapturing on c4, consolidate central control, and exploit Black's potential queenside weaknesses.",
-        "Black: Support the c4-pawn with ...b5, develop the light-squared bishop to b7, and create counterplay with a ...c5 pawn break."
+        "White: Play e3 and Bxc4 for a safe edge, or e4 to take the whole centre and accept that Black may hold on to the c4-pawn.",
+        "Black: Prepare ...b5 with ...a6, so that the pawn is protected, then develop with ...Bb7 and hit the centre with ...c5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:45:06.938Z"
@@ -72121,7 +72121,7 @@
     "name": "QGD: Ragozin, Vienna, 6.e4 c5 7.Bxc4, 8...Bxc3+",
     "scid": "D39j",
     "analysis_json": {
-      "description": "This variation of the Ragozin Defense leads to one of the sharpest and most theoretically complex battles in the Queen's Gambit. Black voluntarily gives up the bishop pair with 8...Bxc3+ to inflict a permanent structural weakness on White's queenside. The resulting positions are highly unbalanced, pitting White's bishop pair and central space against Black's solid structure and long-term pressure on the weak c4-pawn. This opening is perfect for ambitious, tactical players who enjoy navigating complex, double-edged middlegames.",
+      "description": "This is one of the sharpest lines of the Vienna, where Black gives up a bishop for White's knight to damage the queenside pawns. The pawn on c3 is now isolated and weak. In return White has two strong bishops, a fine knight on d4 and quick development, while Black's king is still in the centre. Black usually brings out the queen to attack c3 and the bishop on g5 at the same time. Both sides need to know what they are doing, and the chances are close to even.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -72165,10 +72165,10 @@
         "Initiative"
       ],
       "common_plans": [
-        "White: Use the bishop pair and central space to generate a kingside attack, often with an e4-e5 push. Develop the light-squared bishop to an active square and try to prove that the dynamic potential outweighs the static pawn weakness.",
-        "Black: Systematically target the weak c4-pawn with pieces (e.g., ...Qa5, ...Nc6). Control the critical d5-square. Aim to trade pieces to reach a favorable endgame where White's pawn weaknesses become more pronounced.",
-        "White: Solidify the center, complete development, and use the two bishops to control key diagonals, preventing Black from easily coordinating an attack on the c4-pawn.",
-        "Black: Prepare the ...b5 pawn break to undermine White's queenside and open lines against the weak pawns. Keep the king safe while creating counterplay."
+        "White: Keep the initiative with Nb5, eyeing the weak squares behind Black's pawns, then castle. The e5 push opens the position before Black's king is safe.",
+        "Black: Play ...Qa5 to attack the c3-pawn and the g5-bishop together, and win a pawn if White can't cover both.",
+        "White: Check with Bb5+ to disrupt Black's development, and trade on f6 to break up the pawns around Black's king.",
+        "Black: Castle, develop with ...Nbd7 or ...Nc6, and trade pieces, since the weak c3- and a2-pawns matter more in an endgame."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:55:03.879Z"

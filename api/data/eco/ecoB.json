@@ -50317,7 +50317,7 @@
     "name": "Caro-Kann: Steinitz, 5.Ng5 Ngf6 6.Bd3, Main Line 10.Qxe4 Qc7",
     "scid": "B17n",
     "analysis_json": {
-      "description": "This main line of the Caro-Kann leads to a rich, strategic middlegame where both sides have clear plans. White enjoys a space advantage and active pieces, often castling queenside to launch a direct kingside attack. Black's position is fundamentally solid, aiming to create queenside counterplay with moves like ...b5-b4 while challenging White's central dominance. This opening is perfect for strategic players who appreciate long-term planning and understanding the interplay between attack and defense.",
+      "description": "This is a well-tested main line of the Caro-Kann. A pair of knights has already been exchanged, and White's queen stands proudly on e4. It is an active post, but Black can attack it with the knight on d7, so White needs to choose its next square with care. White has a bit more space and thoughts of attacking the king. Black has no weaknesses to speak of, and once the c-pawn advances the bishop on c8 will have a future too.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -50358,10 +50358,10 @@
         "Space advantage vs solid structure"
       ],
       "common_plans": [
-        "White: Castle queenside and initiate a kingside pawn storm with g4-g5.",
-        "Black: Create queenside counterplay with ...b5-b4 to undermine White's center.",
-        "White: Maintain the active queen on e4 to control key squares and pressure Black's king.",
-        "Black: Complete development, often fianchettoing the light-squared bishop to b7."
+        "White: Play Qg4 to attack the g7-pawn, which makes it awkward for Black to castle. Then continue with Bd2 and O-O-O.",
+        "Black: Gain time with ...Nf6 while the queen is on e4, and free the position with ...c5 against the d4-pawn.",
+        "White: After castling queenside, push the g-pawn towards g5 to open lines against a king on the kingside.",
+        "Black: Develop the c8-bishop with ...b6 and ...Bb7, so that ...c5 opens the long diagonal for it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T00:37:54.349Z"
@@ -121712,7 +121712,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...a6, 9.f4 Be7 10.Nf3 b5 11.e5",
     "scid": "B68",
     "analysis_json": {
-      "description": "This is a highly aggressive and tactical variation of the Richter-Rauzer, leading to a sharp, double-edged battle. White's central pawn thrust with 11.e5 aims to rip open the position for an attack, while Black counters with a queenside expansion to undermine White's king. This opening is perfect for fearless, tactical players who thrive on complex calculations and are comfortable with mutual king attacks.",
+      "description": "Both sides have thrown caution away in this Richter-Rauzer. White pushes e5 to attack the knight on f6 before Black has castled, and Black's queenside pawns are already on their way towards White's king. White has castled and has most pieces pointing at the centre. Black can choose between exchanging on e5 and hitting back at the knight on c3. The lines are forcing and have been analysed deeply, so it pays to know them before playing this from either side.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -121756,8 +121756,8 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Attack on the kingside using the f-pawn and heavy pieces, exploit the open e-file, control the d5 square, and prevent Black's queenside counterplay.",
-        "Black: Launch a queenside pawn storm with ...b4 and ...a5-a4, attack the white king, challenge White's central control, and create threats along the c-file."
+        "White: Open the d-file with exd6, or by recapturing after ...dxe5, so that the queen and the d1-rook bear down on Black's bishop on d6 or d7.",
+        "Black: Hit back with ...b4. After 12.exf6 bxc3 13.Qxc3 gxf6 Black has a solid mass of central pawns and open lines towards White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:28:17.410Z"
@@ -143406,7 +143406,7 @@
     "name": "Sicilian: Najdorf, 6.Be2 e5 7.Nb3 Be7 8.O-O O-O 9.Kh1 Nc6",
     "scid": "B92q",
     "analysis_json": {
-      "description": "The 6.Be2 Najdorf is a classical and highly strategic battleground, contrasting with the sharper 6.Bg5 lines. White's setup with 9.Kh1 is a prophylactic move, preparing the f2-f4 advance while sidestepping potential back-rank issues or ...Ng4 ideas. This opening leads to a complex, maneuvering game centered on control of the d5 square, ideal for patient, strategic players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "The move 6.Be2 gives the Najdorf a calmer, more classical feel than the lines with Bg5. Black has replied with ...e5, gaining space in the centre at the cost of a hole on d5 that no black pawn can cover. White's last move puts the king in the corner, off the diagonal that opens up once the f-pawn moves. Most of the play turns on d5. White would love to settle a knight there, and Black would love to push a pawn there.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -143450,10 +143450,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Prepare and execute the f2-f4 pawn break to challenge Black's central grip, often rerouting the b3-knight to support the center.",
+        "White: Prepare and execute the f2-f4 pawn break to challenge Black's central grip, often rerouting the b3-knight to support the centre.",
         "Black: Initiate queenside expansion with ...b5-b4 to undermine White's central control and create a minority attack.",
-        "Black: Exert pressure on the e4-pawn and prepare for the thematic ...d6-d5 pawn break to equalize or seize the initiative.",
-        "White: Maintain a firm blockade on the d5 square and slowly build up an attack, sometimes involving a kingside pawn storm."
+        "Black: Play ...Be6 to fight for the d5-square and prepare the ...d5 break, which would solve the problem of the d6-pawn.",
+        "White: Play Bg5 to exchange the f6-knight, one of the main guards of d5, and then settle a knight on that square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:18:14.194Z"

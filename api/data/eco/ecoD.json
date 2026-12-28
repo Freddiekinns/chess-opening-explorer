@@ -31601,7 +31601,7 @@
       "chronos": "QGD Slav: Smyslov variation"
     },
     "analysis_json": {
-      "description": "The Smyslov Variation with 6.e4 Bg4 is a sharp and dynamic line of the Slav Defense. Black's unusual 5...Na6 prepares flexible development, and the immediate pin with 6...Bg4 challenges White's central expansion head-on. This leads to a complex, double-edged struggle where Black aims to undermine White's space advantage with active piece play, making it ideal for creative and tactical players who thrive in unbalanced positions.",
+      "description": "In the Smyslov Variation Black develops the knight to a6, where it looks out of the way but has a good square waiting on b4. White's a4 stopped Black from holding the extra pawn, and left that square without a pawn to guard it. White has now taken the full centre with e4, and Black pins the knight on f3 to undermine it. White gets the pawn back and has more space. Black relies on quick development and constant pressure on d4.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -31643,10 +31643,10 @@
         "Knight on the Rim (Na6)"
       ],
       "common_plans": [
-        "White: Consolidate the e4-d4 center, often with Be2, 0-0, and f3. Develop an attack on the kingside by leveraging the space advantage.",
-        "Black: Increase pressure on d4 with ...e6 and ...Bb4 or ...b5. Reposition the Na6 to c7 or b4 to control key squares and prepare the ...e5 pawn break.",
+        "White: Win back the pawn with Bxc4, then support d4 with Be3 and castle, keeping the broad centre intact.",
+        "Black: Develop with ...e6 and ...Be7, then place the a6-knight on b4, where no pawn can chase it away.",
         "White: Break the pin with h3, forcing a decision from the Bg4, and aim to complete development smoothly.",
-        "Black: Trade the Bg4 for the Nf3 to create doubled pawns and long-term structural weaknesses in White's camp."
+        "Black: Take on f3 at a good moment. White must then recapture with the g-pawn and weaken the kingside, or leave the d4-pawn short of a defender."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:20:11.726Z"
@@ -47787,7 +47787,7 @@
     "name": "QGA: Classical, Rubinstein, 8.Qe2 Qc7",
     "scid": "D27u",
     "analysis_json": {
-      "description": "This is a classical and highly strategic variation of the Queen's Gambit Accepted. By playing 7.a4, White prevents Black's typical queenside expansion with ...b5, steering the game into more positional channels. The resulting struggle often centers on control of the d4 and d5 squares, the potential for a minority attack, and subtle piece maneuvering, making it ideal for players who appreciate deep, long-term strategy over immediate tactical fireworks.",
+      "description": "White's a4 is the key to this line of the Queen's Gambit Accepted. It stops Black from expanding with ...b5, which is usually Black's easiest way to develop. The cost is the b4-square, which White can no longer guard with a pawn and which makes a nice home for a black knight. Black's queen on c7 supports the centre and leaves d8 free for a rook. White is a little ahead in development and would like to open the middle of the board soon.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -47828,8 +47828,8 @@
         "Queenside vs. Central Play"
       ],
       "common_plans": [
-        "White: Control the center, often by playing dxc5 followed by moves like Rd1 and Nc3, aiming to create and exploit an isolated queen's pawn (IQP) in Black's camp.",
-        "Black: Exert pressure on d4 with ...cxd4, prepare a minority attack on the queenside with ...b5 to create weaknesses, and challenge for control of the d-file."
+        "White: Play Rd1 and Nc3 to prepare the d5 break while Black's king is still in the centre. A quieter choice is to take on c5 and follow with e4.",
+        "Black: Develop with ...Bd6 and ...O-O, then exchange on d4 to give White an isolated pawn. A knight on b4 helps to hold the d5-square in front of it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:48:28.031Z"
@@ -59931,7 +59931,7 @@
     "name": "QGD Tarrasch: Swedish, 7.Bg2 Bb4 8.O-O Nge7",
     "scid": "D33f",
     "analysis_json": {
-      "description": "The Swedish Variation of the Tarrasch Defense is a highly strategic and complex system where Black, with 6...c4, sidesteps the typical Isolated Queen's Pawn positions. Instead, Black creates a pawn wedge to clamp down on the queenside, leading to a tense, maneuvering game. This opening is perfect for patient, strategic players who excel at understanding pawn structures and long-term planning, as the game revolves around White's efforts to undermine the c4-pawn versus Black's attempts to use it as a strength.",
+      "description": "In the Swedish Variation, Black avoids the isolated pawn that usually comes with the Tarrasch Defence. The pawn has pushed on to c4, which gains space on the queenside but takes the pressure off White's centre. That leaves White free to strike in the middle with e4 or, after some preparation, to attack the pawn chain with b3. Black has quick development and will be ready to castle next move. It's an ambitious set-up, a bit risky, and quite different in style from the main lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -59972,10 +59972,10 @@
         "The power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White's primary plan is to prepare and execute the b2-b3 pawn break to challenge and weaken Black's c4-pawn.",
-        "White often repositions the b1-knight, sometimes to a4, to increase pressure on the queenside.",
-        "Black aims to solidify the c4-pawn, control the key d5-square, and often seeks counterplay on the kingside, sometimes with an ...f5 push.",
-        "Black develops pieces to support the structure, with the knight on e7 ready to go to g6 or f5, and the b4-bishop creating a nuisance."
+        "White: Break with e4 to open the centre and challenge the d5-pawn, the only support of the pawn on c4.",
+        "White: Protect the c3-knight with Bd2, then chip at the c4-pawn with b3. A knight on e5 also attacks c4.",
+        "Black: Castle, then pressure d4 with ...Nf5 or ...Bg4, so that White has less freedom to push the e-pawn.",
+        "Black: Exchange on c3 when it slows White down, since a white pawn on c3 leaves the c4-pawn securely in place."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:51:48.091Z"
@@ -125299,7 +125299,7 @@
     "name": "Gruenfeld: 5.Bg5 Ne4 6.cxd5 Nxg5 7.Nxg5 e6 8.Qd2 exd5: 11.h4 h6",
     "scid": "D91n",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld leads to an exceptionally sharp and concrete struggle, defined by White's aggressive queen sortie (Qd2-e3-f4). Black's king is forced to f8, creating immediate tactical tension, but the key defensive move ...Bf6 provides crucial resilience. The resulting positions are a knife-edge battle, ideal for tactical players who thrive on complex calculation and are comfortable navigating positions with exposed kings and high stakes.",
+      "description": "This is a very concrete branch of the Gruenfeld. White's queen has danced from d2 to e3 with check and on to f4, forcing Black's king to f8 and threatening f7. Black's bishop has come to f6 to cover, and the pawn on h6 now asks the knight on g5 where it is going. White has gained time and disturbed the king. Black, though, has kept the bishop pair and a sound structure, and once the king reaches g7 the position is quite safe.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -125338,8 +125338,8 @@
         "Fight for the Initiative"
       ],
       "common_plans": [
-        "White aims to use the h-pawn to dislodge the f6-bishop, maintain pressure on f7, and coordinate an attack against the exposed black king.",
-        "Black seeks to neutralize White's immediate threats, often by challenging the g5-knight with ...h6, and then generate counterplay using the powerful g7-bishop and pressure against White's d4-pawn."
+        "White: Retreat with Nf3, then castle queenside and use the h-pawn and g-pawn to open lines while Black's king is still unsettled.",
+        "Black: Tuck the king away with ...Kg7, then finish developing with ...Be6 and ...Nc6. The f6-bishop defends the king and also attacks the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:33:06.562Z"

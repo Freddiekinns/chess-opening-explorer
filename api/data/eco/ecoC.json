@@ -15397,7 +15397,7 @@
     "name": "French: Tarrasch, Open, Main Line, 9.Nb3 Bd6 10.Re1",
     "scid": "C09o",
     "analysis_json": {
-      "description": "This line of the Open Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position, one of the most strategically rich and instructive structures in chess. Black accepts a long-term structural weakness (the isolated d5-pawn) in exchange for dynamic compensation in the form of enhanced piece activity and central space. The game becomes a fascinating struggle between White's plan to blockade and exploit the weak pawn versus Black's efforts to generate a decisive attack. This opening is perfect for strategic players who enjoy balancing static and dynamic elements and have a deep understanding of middlegame planning.",
+      "description": "This is a main line of the Open Tarrasch, and everything turns on Black's isolated pawn on d5. No other black pawn can protect it, and White would like to put a knight on d4 to stop it from moving. In return Black has free development and open lines for the pieces. White's rook on e1 looks down the open e-file, where Black's king still stands behind the knight, so Black will castle next. If the pieces are traded, the weak pawn matters more.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -15438,8 +15438,8 @@
         "Piece Activity vs. Pawn Structure"
       ],
       "common_plans": [
-        "White: Place a knight on d4 to blockade the IQP, exchange minor pieces to simplify into a favorable endgame, and potentially launch a kingside attack with moves like Bg5 and h4-h5.",
-        "Black: Use the central space to develop an attack (often on the kingside), avoid premature piece exchanges, prepare the ...d5-d4 pawn break to dissolve the weakness, and utilize the open c and e-files for rooks."
+        "White: Put a knight on d4 to block the isolated pawn, and trade the dark-squared bishops with Bg5-h4-g3, which makes the pawn easier to attack.",
+        "Black: Castle, pin the f3-knight with ...Bg4, and keep pieces on the board. Look for the ...d4 push, and put rooks on the open e-file and half-open c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:56:07.402Z"
@@ -48711,7 +48711,7 @@
       "icsbot": "Schubert Variation, KGD "
     },
     "analysis_json": {
-      "description": "The Schubert Variation is a sharp and aggressive line where White immediately challenges Black's provocative early queen development. By sacrificing a pawn, White seizes a massive lead in development and central control, aiming to punish the misplaced Black queen. This opening leads to a tactical melee where White's initiative is paramount, making it ideal for aggressive players who enjoy converting a developmental advantage into a decisive attack.",
+      "description": "Black took the f-pawn with the queen on move three, and White has answered by opening the line of the c1-bishop, which now attacks that queen. White is a pawn down but will develop with gain of time each time the queen moves. The pawn on d4 also challenges Black's pawn on e5. Black's extra pawn is real, and White's king has lost some of its cover too. Black has to get the queen to safety without falling too far behind.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -48752,8 +48752,8 @@
         "Exploiting Tempo"
       ],
       "common_plans": [
-        "White: Develop rapidly with Nf3 and Bc4, castle quickly, and use the open f-file for an attack. Continuously harass the Black queen to gain tempi and prevent Black from consolidating.",
-        "Black: Attempt to find a safe square for the queen (e.g., ...Qh6 or ...Qd6). Prioritize development with moves like ...d6 and ...Nf6 to blunt White's initiative. Try to trade pieces to relieve pressure and survive into an endgame with an extra pawn."
+        "White: Gain time on the queen. Answer a check on h4 with g3, and a retreat to f6 with Nf3, which stops the queen checking on h4 and prepares Nd5 to attack the queen and c7 together. Then play Bc4, castle, and use the half-open f-file against f7.",
+        "Black: Move the queen out of the bishop's attack, either with the check on h4 or back to f6, then develop with ...d6 and get the king safe."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:02:57.164Z"
@@ -103946,7 +103946,7 @@
       "icsbot": "Trencianske-Teplice Gambit, Two Knights "
     },
     "analysis_json": {
-      "description": "The Trencianske-Teplice Gambit is an incredibly sharp and obscure line within the already audacious Traxler Variation. Black sacrifices a pawn and accepts a displaced king to immediately blast open the center and launch a desperate, all-or-nothing counterattack. This opening is for fearless, creative players who thrive in chaotic, tactical positions and are willing to risk everything for the initiative.",
+      "description": "The Traxler is wild enough already, and here White adds to it with 6.d4. White has taken a pawn on f7 with check, which brought Black's king out to e7, and now offers the d-pawn to block the bishop on c5 and open lines. Black's pieces are active, and the f-file will soon belong to a rook on f8. White's own king is still in the centre. The position is hard to judge over the board, and both kings are in some danger.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -103990,10 +103990,10 @@
         "Counterattack"
       ],
       "common_plans": [
-        "Black aims to use open lines to attack the White king, developing rapidly to create constant threats and prevent consolidation.",
-        "White seeks to secure their own king, neutralize Black's initiative, and exploit the exposed Black king to convert the material advantage.",
-        "Black often continues with ...dxe4 or ...Nxd4 to open lines and challenge White's central control.",
-        "White's key plan involves consolidating with moves like Bb3, O-O (if possible), and c3 to blunt Black's attack and stabilize the position."
+        "Black: Take with ...Bxd4 to keep the bishop aimed at f2, then play ...Rf8 to attack the bishop on f7.",
+        "White: Get the f7-bishop out of danger when it is attacked, and castle before Black's pieces reach f2.",
+        "Black: Consider ...Nxd4 instead, which brings the knight into the centre but blocks the c5-bishop's view of f2.",
+        "White's key plan involves consolidating with moves like Bb3, O-O (if possible), and c3 to blunt Black's attack and stabilise the position."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:06:13.777Z"

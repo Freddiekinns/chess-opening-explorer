@@ -2856,7 +2856,7 @@
       "ct": "Nimzowitsch Defense, El Columpio Defense"
     },
     "analysis_json": {
-      "description": "The El Columpio ('The Swing') is a rare and provocative line within the Nimzowitsch Defense, characterized by Black's unusual knight maneuver to h6. The Pin Variation (6. Bb5) directly challenges Black's setup, creating a sharp, unbalanced game where White leverages a space advantage and the pin on c6. This opening is for daring players who thrive in complex, tactical positions and enjoy fighting for the initiative with unconventional ideas from the very first moves.",
+      "description": "The Columpio is named after a swing, and Black's king's knight shows why: it has gone from f6 to g4 to h6 in the first few moves. White has used that time to build a pawn centre. The bishop on b5 now pins Black's other knight to the king, which makes it harder for Black to attack the pawns on d4 and e5. White has a pleasant advantage. Black is counting on an unfamiliar position and on White pushing too far.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -2897,8 +2897,8 @@
         "Fighting for the Initiative"
       ],
       "common_plans": [
-        "White: Solidify the center (c3), exploit the pin (Bxc6), and use the space advantage to attack.",
-        "Black: Break the pin (...a6 or ...Bd7), continue to pressure White's center, and create counterplay before White consolidates."
+        "White: Use Bxh6 or Bxc6+ to damage Black's pawns, then castle and enjoy the extra space.",
+        "Black: Break the pin with ...Bd7, trade pawns on e5 to loosen White's centre, and bring the h6-knight back into play with ...Nf5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T18:42:23.259Z"
@@ -34301,7 +34301,7 @@
     "name": "Pirc: Austrian, 5...O-O 6.Bd3 Na6 7.O-O c5 8.d5 Bg4",
     "scid": "B09n",
     "analysis_json": {
-      "description": "This line of the Austrian Attack leads to a highly complex and strategic battle. White establishes a powerful space advantage with the d5 pawn push, but Black's counter-plan, initiated by ...Na6-c5 and sharpened by the pin ...Bg4, creates immense tension. The game becomes a double-edged struggle where White tries to consolidate the center and launch a kingside attack, while Black works to undermine the d5-pawn and exploit the pin on the f3-knight. This opening is perfect for players who thrive in tense, strategically rich positions and are not afraid of complex calculations.",
+      "description": "The Austrian Attack is White's most aggressive set-up against the Pirc, with pawns on e4 and f4 and now on d5 as well. White has a lot of space. Black's pieces have to work around it: the knight went to a6 so that it can go to c7, from where it supports a push of the b-pawn. The bishop on g4 pins the knight on f3 to the queen and may be traded for it. White wants to attack on the kingside, and Black wants to break up the centre first.",
       "style_tags": [
         "Aggressive",
         "Strategic",
@@ -34344,7 +34344,7 @@
       ],
       "common_plans": [
         "White: Play h3 to question the bishop, followed by Be3. Prepare a kingside attack with moves like Qe1-g3, aiming to exploit the f-file. Maintain the central clamp and restrict Black's pieces.",
-        "Black: Increase pressure on the d5 pawn with ...Nc7 and ...Rb8 followed by ...b5. Consider trading the bishop for the knight on f3 (...Bxf3) to damage White's pawn structure. Prepare the ...e6 pawn break to challenge the center."
+        "Black: Increase pressure on the d5-pawn with ...Nc7 and ...Rb8 followed by ...b5. Consider trading the bishop for the knight on f3 (...Bxf3) to ease the cramped position and remove a piece that supports White's e5 push. Prepare the ...e6 pawn break to challenge the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:39:09.113Z"
@@ -42097,7 +42097,7 @@
       "icsbot": "Czerniak Line, Caro-Kann "
     },
     "analysis_json": {
-      "description": "The Czerniak Line is a sharp and highly theoretical battleground within the Panov Attack. Black's provocative 6...Qa5 immediately challenges White's intentions, leading to a dynamic and tactical struggle where both sides fight for the initiative. This opening is perfect for players who enjoy concrete, double-edged positions and are not afraid to engage in complex, forcing variations from the very beginning.",
+      "description": "The queen move to a5 gives this Panov Attack its character. It pins White's knight on c3 to the king, and it also looks along the fifth rank towards the bishop on g5. Only Black's own d-pawn is in the way, so a capture on c4 would uncover an attack on that bishop. White has to react to this and often takes the knight on f6. Black's pawns are then damaged, but the queen and bishop become active, and White's king is still in the middle.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -42139,9 +42139,9 @@
         "Counter-attack"
       ],
       "common_plans": [
-        "White aims to exploit their space advantage and piece activity. Key plans involve developing rapidly (Nf3, Bd3, 0-0), putting maximum pressure on the d5-pawn, and launching a direct attack against the black king.",
-        "Black's strategy is based on immediate counter-attack. The plan is to use the active queen on a5 to disrupt White's coordination, challenge central control (often with ...dxc4), and either blockade or attack White's resulting isolated d-pawn.",
-        "A critical struggle revolves around the Bg5 pin. White seeks to use it to create weaknesses (via Bxf6) or maintain pressure, while Black aims to neutralize it, often by forcing the bishop to move or exchange, thereby freeing up the f6-knight."
+        "White aims to exploit their space advantage and piece activity. Key plans involve developing rapidly (Nf3, Bd3, O-O), putting maximum pressure on the d5-pawn, and launching a direct attack against the black king.",
+        "Black: Threaten ...dxc4, which uncovers the queen's attack on the g5-bishop, and add ...Bb4 when possible to increase the pressure on the pinned c3-knight.",
+        "White: Take on f6 with Bxf6 to damage Black's pawns and end the threat to the bishop, then play cxd5 to attack the c6-knight. If Black replies by pinning the c3-knight with the bishop, defend it with Qd2 rather than grabbing the c6-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T23:15:26.949Z"
@@ -107827,7 +107827,7 @@
     "name": "Sicilian, Chekhover, 4...a6 5.c4 Nc6 6.Qd2 g6",
     "scid": "B53j",
     "analysis_json": {
-      "description": "This variation of the Chekhover Sicilian leads to a highly strategic and complex battle. White establishes a Maroczy Bind-like structure with c4, aiming for a space advantage and control of the critical d5 square, while Black adopts a flexible fianchetto setup to challenge White's center from the flank. The resulting game is a maneuvering struggle, ideal for patient, strategic players who excel at understanding pawn structures and long-term plans rather than immediate tactical skirmishes.",
+      "description": "The Chekhover Variation breaks the usual Sicilian pattern: White recaptures on d4 with the queen, and then moves it out of the way when Black's knight attacks it. With pawns on c4 and e4, White has a firm grip on the d5-square and more space. Black's 6...g6 prepares to put a bishop on g7, where it will look along the long diagonal through d4. Play is usually slow. Black tries to trade pieces, since a cramped position is easier to handle with fewer of them.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -107868,10 +107868,10 @@
         "Struggle for the initiative"
       ],
       "common_plans": [
-        "White aims to consolidate their space advantage, often with Nc3, Be3, f3, and O-O, preventing Black's ...d5 break.",
-        "Black completes the kingside fianchetto with ...Bg7 and ...O-O, puts pressure on White's center, and prepares the liberating ...d5 pawn break.",
+        "White: Play b3 and Bb2 early to face Black's g7-bishop, then develop with Nc3, Be2 and O-O while keeping the grip on d5.",
+        "Black completes the kingside fianchetto with ...Bg7 and ...O-O, puts pressure on White's centre, and prepares the liberating ...d5 pawn break.",
         "White may expand on the queenside with a3 and b4 to clamp down further.",
-        "Black often seeks counterplay on the c-file and targets the e4 pawn."
+        "Black: Develop with ...Nf6 and ...Bg4, and trade the bishop for the f3-knight so that the c6-knight gets the d4-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:17:47.981Z"

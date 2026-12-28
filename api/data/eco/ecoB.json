@@ -18809,7 +18809,7 @@
       "chronos": "Alekhine's defence: four pawns attack, Tartakower variation"
     },
     "analysis_json": {
-      "description": "The Tartakower Variation of the Four Pawns Attack is one of the sharpest and most theoretically demanding lines in the Alekhine Defense. White seizes a massive space advantage with their pawn phalanx, while Black immediately works to undermine this center, creating a tense and imbalanced position. With opposite-side castling, the game often explodes into a fierce tactical battle where both sides race to attack the enemy king, making it perfect for aggressive, dynamic players who thrive in complex, double-edged situations.",
+      "description": "The Four Pawns Attack gives White a big centre, and the two pawns left on d4 and e5 now need protecting. Black has developed quickly and castled queenside, so that the rook on d8 and the queen press on the pawn on d4. White has castled on the other side and has a clear target in Black's king. The central pawns can also break through suddenly if White pushes the d-pawn. White has the better chances, but the play is sharp.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -18850,8 +18850,8 @@
         "Race for Initiative"
       ],
       "common_plans": [
-        "For White: Launch a queenside pawn storm (e.g., a3, b4) to open lines against the Black king, while solidifying the d4-pawn and using the central space to coordinate pieces for the attack.",
-        "For Black: Attack and undermine White's pawn center, particularly the d4-pawn, often with a timely ...f6 pawn break. Initiate a kingside attack (e.g., ...h5-h4, ...g5) to create threats against the castled White king."
+        "White: Break with d5 to open lines while Black's queen and king share the same side, or push a4 and a5 to chase the b6-knight.",
+        "Black: Undermine the centre with ...f6, or play ...g5 and ...g4 to chase away the f3-knight, which protects both d4 and e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:14:37.495Z"
@@ -140194,7 +140194,7 @@
       "icsbot": "Perenyi Gambit, Sicilian "
     },
     "analysis_json": {
-      "description": "The Perenyi Gambit is an incredibly sharp and double-edged line within the Keres Attack, where White sacrifices a pawn with 9.g5 to shatter Black's kingside and launch a ferocious attack. This opening leads to a chaotic, tactical melee where precise calculation and nerves of steel are paramount. It is perfectly suited for aggressive, tactical players who thrive on initiative and are willing to take significant risks for a decisive result.",
+      "description": "White offers a whole knight in the Perenyi, one of the wildest ideas in the Najdorf. The knight on f5 can be taken, but White has just attacked the knight on f6 with the g-pawn, so Black can't keep everything tidy. After the captures White gets open lines towards a king that is still in the centre. Black's best chance is to hit back in the middle straight away with the d-pawn. With perfect play it seems to be balanced, but one slip loses.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -140237,10 +140237,10 @@
         "Fighting for the d5-square"
       ],
       "common_plans": [
-        "White plans to sacrifice the g-pawn (after 9...gxf5 10.exf5) to open the g-file and launch a decisive attack against the exposed black king, using all available pieces.",
-        "Black's primary goal is to survive the initial onslaught, consolidate the extra pawn, and launch a counterattack against White's own exposed king and central weaknesses.",
-        "White focuses on maintaining a relentless initiative, preventing Black from coordinating their pieces and neutralizing the attack.",
-        "Black aims to trade key attacking pieces, especially the queens, to defuse the pressure and transition into a favorable endgame with an extra pawn."
+        "White: After Black takes on f5, recapture with the e-pawn, bring out Qf3, and castle queenside so that a rook joins the attack in the centre.",
+        "Black: Accept with ...gxf5, and answer with ...d5 to open lines for the pieces and block White's hold on that square.",
+        "White: Keep the g5-pawn attacking the f6-knight, and if the knight leaves, jump into d5 with Nd5.",
+        "Black: Give the piece back if it stops the attack, and trade queens when possible, since White's attack depends on them."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:02:22.265Z"

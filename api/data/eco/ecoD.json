@@ -103845,7 +103845,7 @@
     "name": "QGD: Orthodox, Rubinstein, 9.cxd5 exd5 10.Bd3 Re8 11.O-O Nf8",
     "scid": "D65",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined leads to a highly strategic and nuanced middlegame. After the central exchange, the position becomes relatively symmetrical, but Black's key plan, the 'Rubinstein Maneuver' (Nf8-g6), aims to challenge White's central control and prepare for kingside activity. This opening is perfect for positional players who enjoy long-term planning, subtle piece maneuvering, and exploiting small structural advantages.",
+      "description": "After the trade on d5 the centre is fixed, and this Queen's Gambit settles into a well-known pattern. White has the half-open c-file and usually advances the b-pawn to give Black a weak pawn on c6. Black has the half-open e-file and looks to the kingside, where the knight on f8 protects h7 and can move on to g6 or e6. White can also change plans and push the e-pawn. White has a small, comfortable edge.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -103887,8 +103887,8 @@
         "Control of the e5-square"
       ],
       "common_plans": [
-        "White: Execute the queenside minority attack (b4-b5) to create a weakness on c6; control the center by occupying the e5-square and restricting Black's pieces.",
-        "Black: Complete the knight maneuver Nf8-g6 to challenge the e5-square and prepare kingside activity; create counterplay against White's king or through a central pawn break."
+        "White: Execute the queenside minority attack (b4-b5) to create a weakness on c6; control the centre by occupying the e5-square and restricting Black's pieces.",
+        "Black: Jump in with ...Ne4 to trade pieces and use the half-open e-file, then bring the f8-knight to g6 and the d8-queen towards the kingside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:40:45.809Z"
@@ -110834,7 +110834,7 @@
     "name": "Neo-Gruenfeld, 6.O-O dxc4 7.Na3 Nc6 8.Nxc4 Be6 9.b3",
     "scid": "D77k",
     "analysis_json": {
-      "description": "This variation of the Neo-Gruenfeld leads to a sophisticated and strategic battle. White aims to build a solid central presence, using the b3 and future Bb2 plan to exert long-term pressure on Black's d5-pawn and the long diagonal. The game is less about immediate tactical fireworks and more about subtle maneuvering and accumulating positional advantages, making it ideal for patient, strategic players who excel at long-term planning and understanding pawn structures.",
+      "description": "Black has given up the centre pawn on d5 in this Neo-Grünfeld and relies on piece play instead. White took a couple of extra moves to win the pawn back on c4, and the knight there now helps control e5. Black's bishop on e6 looks at that knight, and it can settle on d5 to stand up to White's bishop on g2. White has an extra centre pawn and more space. The position is solid for both sides, with a small edge for White.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -110874,8 +110874,8 @@
         "Control of the long diagonals"
       ],
       "common_plans": [
-        "White: Complete the queenside fianchetto with Bb2, play Qc2 to connect rooks and add pressure, and use the rooks on the c and d-files.",
-        "Black: Create queenside counterplay with ...a5-a4, challenge the c4-knight with ...Bd7, and prepare to undermine White's center, often by rerouting pieces to better squares."
+        "White: Complete the queenside fianchetto with Bb2, put a rook on c1 to press on the c7-pawn, and use the e5-square for a knight.",
+        "Black: Put the bishop on d5 to oppose the one on g2, and play ...a5 and ...a4 to loosen White's queenside pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:18:17.798Z"
@@ -114011,7 +114011,7 @@
       "icsbot": "Gibbon Gambit; Grunfeld Spike "
     },
     "analysis_json": {
-      "description": "The Gibbon Gambit is a rare and highly aggressive attempt against the Grünfeld Defense, characterized by an immediate flank attack with 4.g4. This speculative pawn sacrifice aims to disrupt Black's kingside, create weaknesses, and seize the initiative, leading to a sharp and chaotic tactical battle. It is a surprise weapon best suited for audacious, creative players who thrive on complications and are willing to take significant risks from the outset.",
+      "description": "White throws the g-pawn forward on the fourth move, hoping to chase the knight from f6 and leave Black's pawn on d5 short of protection. It's a surprise weapon, and it weakens White's own kingside. Black has several good answers. Taking on g4 is possible, but simply taking on c4 or hitting the centre with the c-pawn also leaves White wondering what the pawn move was for. Black should be slightly better with sensible play.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -114053,8 +114053,8 @@
         "Seizing the Initiative"
       ],
       "common_plans": [
-        "White aims to open the h-file for a kingside attack, often with h2-h4, and use piece activity to exploit the weaknesses created around Black's king.",
-        "Black seeks to accept the gambit, consolidate the extra material, and launch a counter-attack in the center, typically with a ...c5 pawn break, to punish White's overextension."
+        "White: Push g5 to drive the f6-knight away, and put the bishop on g2 to add pressure on the d5-pawn.",
+        "Black: Take on c4 and, once the f6-knight is safe from White's g-pawn, strike with ...c5 to open the centre while White's kingside is full of holes."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:34:55.686Z"
@@ -129363,7 +129363,7 @@
     "name": "Gruenfeld: Russian, Alekhine, 8.Qb3",
     "scid": "D97g",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld leads to a sharp, theoretically dense battle where White's massive pawn center is pitted against Black's immediate flank counter-attack. Black's plan, initiated by 7...a6, is to undermine White's central control with ...b5 and ...c5, creating a complex and double-edged middlegame. This opening is ideal for ambitious, well-prepared players who thrive in dynamic positions and enjoy using flank pressure to dismantle a powerful center.",
+      "description": "White's queen has stepped back to b3 in this Russian System before Black can chase it with the b-pawn. White has the ideal pawn centre on d4 and e4, but the queen has moved three times and the kingside pieces are still at home. That gives Black the chance to attack the centre from the queenside, before White has finished developing. The pawn on a6 supports the b-pawn's advance, and the c-pawn can also strike. The play is sharp and the chances are fairly even.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -129405,8 +129405,8 @@
         "Dynamic Imbalance"
       ],
       "common_plans": [
-        "White: Consolidate the e4-d4 pawn center, complete development, and use the space advantage to launch an attack or squeeze Black.",
-        "Black: Execute the ...b5 and ...c5 pawn breaks to liquidate White's center, activate the fianchettoed bishop, and create queenside counterplay."
+        "White: Develop with Be2 and castle, and use e5 to push the f6-knight back when Black goes for queenside play.",
+        "Black: Hit the centre with ...c5, even as a pawn sacrifice, or gain space first with ...b5 and put the bishop on b7 against e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:54:15.866Z"

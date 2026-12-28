@@ -102828,7 +102828,7 @@
     "name": "QGD: Orthodox, Rubinstein Attack, 8...dxc4",
     "scid": "D64",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined is a cornerstone of classical chess strategy. By playing 8...dxc4, Black releases the central tension to solve the long-standing problem of the light-squared bishop, aiming for queenside expansion with ...b5 and ...Bb7. The resulting positions are deeply strategic, revolving around White's attempt to achieve the central e3-e4 pawn break versus Black's queenside counterplay. This opening is perfect for the patient, strategic player who enjoys maneuvering, understanding pawn structures, and accumulating small, lasting advantages.",
+      "description": "Black has waited for the right moment to take on c4 in this classical Queen's Gambit Declined. White usually wants to develop the f1-bishop and recapture in one go, and that is still possible here, since the bishop hasn't moved. In return Black gets a chance to loosen a cramped position. The usual ways are to offer trades with ...Nd5 or to push the queenside pawns with ...b5. White has more space in the centre and will look to add to it with e4.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -102871,7 +102871,7 @@
       ],
       "common_plans": [
         "White: Recapture on c4 with the bishop, complete development, and prepare the central e3-e4 pawn break to gain space and initiative.",
-        "Black: Solidify the queenside with ...b5, develop the light-squared bishop to b7, and initiate a minority attack (...b5-b4) to create weaknesses in White's pawn structure.",
+        "Black: Offer to trade the dark-squared bishops with ...Nd5, or gain queenside space with ...b5, which attacks the bishop once it has recaptured on c4.",
         "Black: Challenge White's central control with a timely ...c5 pawn break after completing development.",
         "White: Use the semi-open c-file to exert pressure and restrain Black's queenside ambitions."
       ],
@@ -111430,7 +111430,7 @@
     "name": "Neo-Gruenfeld, 6.O-O c6 7.Na3",
     "scid": "D78b",
     "analysis_json": {
-      "description": "The 7.Na3 variation of the Neo-Gruenfeld is a subtle and strategic system where White sidesteps the main theoretical battles. By placing the knight on the rim, White prepares to control the c4 and b5 squares, often aiming for a slight but persistent positional advantage. This opening leads to a complex maneuvering game, ideal for strategic players who enjoy outplaying their opponents through long-term planning and a deep understanding of pawn structures, rather than through sharp, tactical complications.",
+      "description": "This is a quiet sideline of the Neo-Grünfeld. Putting a knight on the edge with 7.Na3 looks odd, but it has a clear purpose: if Black takes the pawn on c4, the knight takes back and lands on a good square. Black's pawn on c6 holds the centre firmly, so there are few early tactics. White hopes for a little more space, especially on the queenside. Black is very solid and looks for a good moment to play ...e5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -111470,8 +111470,8 @@
         "Knight maneuvering"
       ],
       "common_plans": [
-        "White: Maneuver the knight from a3 to c2 or b5, prepare the b2-b4 push to gain queenside space, and maintain control of the d4-pawn.",
-        "Black: Prepare the central ...e5 break to challenge White's control, develop queenside counterplay with moves like ...a6 and ...b5, and utilize the power of the fianchettoed bishop on g7."
+        "White: If Black captures on c4, take back with the knight, which gains an active post there; otherwise support the c-pawn with b3, put the bishop on b2 and bring a rook to c1.",
+        "Black: Prepare the central ...e5 break to challenge White's control, develop queenside counterplay with moves like ...a6 and ...b5, and use the power of the fianchettoed bishop on g7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:21:31.678Z"
@@ -133459,7 +133459,7 @@
     "src": "ct",
     "eco": "D69",
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined leads to a simplified and strategically rich middlegame. After a series of exchanges, the central tension is released, resulting in a position that demands precise positional play rather than sharp tactics. It's an ideal battleground for technical players who excel at maneuvering, accumulating small advantages, and navigating complex endgames.",
+      "description": "Black solves the main problem of the Orthodox Queen's Gambit Declined by breaking in the centre with ...e5, and most of the minor pieces have disappeared as a result. Black will take back on e5 with the queen. White is a little ahead in development and has an extra pawn on the kingside, so the usual plan is to push the f-pawn and gain time by attacking the queen. If Black gets the last bishop into play without trouble, the game should be about equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -133499,8 +133499,8 @@
         "Symmetrical pawn structure"
       ],
       "common_plans": [
-        "White: Utilize the semi-open c-file for pressure, often by doubling rooks. Prepare the f3-e4 pawn push to gain space and challenge Black's central influence. Maneuver pieces to optimal squares while restricting the activity of Black's queen.",
-        "Black: Use the active queen on e5 to control key squares and probe for weaknesses. Complete development, typically with ...b6 and ...Bb7 to activate the light-squared bishop. Neutralize White's pressure on the c-file and aim for an equal and often drawish endgame."
+        "White: Meet ...Qxe5 with f4 to gain time on the queen, then use the kingside pawns, with f5 or e4, to take space and shut in the c8-bishop.",
+        "Black: Recapture with ...Qxe5, then develop the light-squared bishop, either to f5 or to b7 after ...b6, and challenge White on the open d-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:16:05.585Z"

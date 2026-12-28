@@ -11084,7 +11084,7 @@
     "name": "Catalan: Closed, Main Line, 9.e4 Bb7 10.b3",
     "scid": "E09n",
     "analysis_json": {
-      "description": "This line of the Closed Catalan leads to a dense, strategic struggle where both sides maneuver for central control and long-term advantages. White establishes a formidable pawn center with d4 and e4, often preparing a double fianchetto with b3 and Bb2 to exert pressure on the long diagonals. Black maintains a solid, flexible structure, aiming to undermine White's center and create counterplay. This opening is ideal for patient, sophisticated players who excel at strategic planning, understanding pawn structures, and subtle piece play.",
+      "description": "The Closed Catalan is a slow game in which Black keeps a solid wall of pawns and White takes the centre. White already has pawns on c4, d4 and e4, and 10.b3 protects the c-pawn and makes room for a bishop on b2. Black's pieces are a little cramped behind the pawns on c6 and e6. To free them Black needs to trade in the centre or play ...c5, and White will try to push e5 before that happens.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -11125,8 +11125,8 @@
         "Timing of Pawn Breaks"
       ],
       "common_plans": [
-        "White: Complete development with Bb2, support the center with Re1, and prepare the e4-e5 pawn push to gain space and attack. Control key squares and slowly build pressure.",
-        "Black: Challenge White's center with ...dxe4 followed by ...c5, or a direct ...c5 pawn break. Put pressure on the e4 pawn with the Bb7. Seek counterplay on the queenside or by trading pieces to ease White's space advantage."
+        "White: Complete development with Bb2, support the centre with Re1, and prepare the e4-e5 pawn push to gain space and attack. Control key squares and slowly build pressure.",
+        "Black: Challenge White's centre with ...dxe4 followed by ...c5, or a direct ...c5 pawn break. Put pressure on the e4 pawn with the Bb7. Seek counterplay on the queenside or by trading pieces to ease White's space advantage."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:48:30.970Z"
@@ -34179,7 +34179,7 @@
     "name": "Nimzo-Indian: Romanishin, 4...c5 5.Nf3 Ne4",
     "scid": "E20",
     "analysis_json": {
-      "description": "This sharp and provocative variation of the Nimzo-Indian immediately challenges White's setup, creating an imbalanced and dynamic struggle. Black's early ...c5 and ...Ne4 moves aim to disrupt White's coordination and seize the initiative, leading to a complex tactical battle. This opening is perfect for ambitious and creative players who thrive in non-standard positions and enjoy fighting for an early advantage.",
+      "description": "Black goes straight for White's knight on c3 in this line of the Romanishin Nimzo-Indian. The bishop on b4 already pins it, and with 5...Ne4 a second piece attacks it, so White has to defend at once. White has spent time on g3 and hasn't yet put the bishop on g2, which is what Black hopes to exploit. The knight on e4 is also a long way from home. If White deals with the threat and develops, Black may have to trade it off.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -34223,9 +34223,9 @@
       ],
       "common_plans": [
         "Black's Plan: Maintain the strong Ne4 outpost, often supported by ...d5. Exchange on c3 to create doubled pawns, then target the d4-pawn and control the dark squares.",
-        "White's Plan: Resolve the pressure on the c3-knight with moves like Qc2 or Qa4. Complete the fianchetto with Bg2 to control the long diagonal and challenge Black's central grip.",
-        "Black's Plan: Develop quickly with ...0-0 and ...d5, preparing to open lines for the rooks and challenge White's fianchettoed bishop.",
-        "White's Plan: Challenge the Ne4 knight with moves like f3, aiming to reclaim central space and activate the kingside pieces for an attack."
+        "White: Defend the c3-knight with Qc2 or Qd3, both of which also attack the knight on e4, then play Bg2 and castle.",
+        "Black's Plan: Develop quickly with ...O-O and ...d5, preparing to open lines for the rooks and challenge White's fianchettoed bishop.",
+        "White: Play Bd2 to break the pin and offer to trade pieces, which eases the pressure and lets White finish developing."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:22:18.688Z"
@@ -54032,7 +54032,7 @@
     "name": "Nimzo-Indian: Main Line, 7...dxc4 8.Bxc4 cxd4 9.exd4 a6 10.Bg5",
     "scid": "E54",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian leads to a classic Isolated Queen's Pawn (IQP) position, one of the most theoretically important and instructive structures in chess. White gains a space advantage and active pieces, aiming to use the initiative to launch a middlegame attack, often against the Black king. Black, in turn, seeks to blockade the d4-pawn, neutralize White's pressure, and exploit the pawn's inherent weakness in the endgame. This opening is perfect for strategic players who enjoy dynamic, double-edged positions where understanding long-term plans is just as crucial as tactical alertness.",
+      "description": "This Nimzo-Indian line leads to one of the most useful structures to learn: White has an isolated pawn on d4, with no pawn beside it to protect it. In return White gets space, open lines and active pieces, and with 10.Bg5 pins the knight on f6 to the queen. Black's last move, 9...a6, prepares to chase the bishop on c4 with ...b5. White should act while there are plenty of pieces on the board. If enough of them are traded, the d4-pawn becomes a weakness.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -54074,10 +54074,10 @@
         "Converting Initiative"
       ],
       "common_plans": [
-        "White: Utilize the space advantage and active pieces to launch a kingside attack, often involving Ng5, Qh5, and the d4-d5 pawn break.",
-        "Black: Blockade the isolated d4-pawn (often with ...Nd5), exchange pieces to reduce White's attacking potential, and create queenside counterplay with ...b5-b4.",
+        "White: Use the active pieces before they are traded, either by breaking open the centre with d4-d5, or by playing Bd3 and Qe2 and then, once the f6-knight has moved, Qe4 to aim at h7.",
+        "Black: Gain time with ...b5 and put the bishop on b7, then drop the other bishop back to e7 to break the pin, so that a knight can settle on d5, block the isolated pawn and trade pieces.",
         "White: Control the e-file and c-file, preparing to sacrifice the d-pawn to open lines for a decisive attack.",
-        "Black: Target the d4-pawn as a long-term weakness, aiming to transition into a favorable endgame where the pawn is a clear liability."
+        "Black: Target the d4-pawn as a long-term weakness, aiming to transition into a favourable endgame where the pawn is a clear liability."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T12:11:12.396Z"

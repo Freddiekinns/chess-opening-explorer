@@ -162800,7 +162800,7 @@
     "moves": "1. d4 Nf6 2. f3 c5 3. d5 e6 4. e4 exd5 5. e5",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Webster Gambit is a sharp and aggressive line where White sacrifices a pawn to seize a massive space advantage and cramp Black's position. By thrusting the e-pawn to e5, White aims to displace Black's pieces and launch a quick attack, making it ideal for tactical players who enjoy fighting for the initiative from the very first moves. The resulting positions are often unbalanced and require precise calculation from both sides.",
+      "description": "The Webster Gambit is a rare, aggressive try in which White gives up the d-pawn and pushes the e-pawn at Black's knight. White hopes that the pawn on e5 will leave Black tangled up. The trouble is that White has no pieces out, and the pawn on f3 takes the best square from the knight. Black has a good answer in 5...Qe7, which pins the e5-pawn to the king so that it can't take the knight. If the knight simply retreats instead, White's queen can take the d5-pawn back. Even so, the gambit shouldn't worry a careful opponent.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -162841,10 +162841,10 @@
         "Central Pawn Wedge"
       ],
       "common_plans": [
-        "For White, the plan is to use the e5 pawn to restrict Black, develop pieces rapidly (Nf3, Bc4, 0-0), and build an attack, often utilizing the f-file.",
-        "For Black, the goal is to consolidate, neutralize White's initiative, and eventually exploit the extra pawn and potential weaknesses around White's king.",
-        "Black often challenges White's center with moves like ...d6 or expands on the queenside with ...b5 to create counterplay.",
-        "White must play energetically to justify the pawn sacrifice, preventing Black from untangling their pieces and simplifying the position."
+        "White: If the f6-knight retreats at once, win back the d5-pawn with Qxd5, then support e5 with f4 and develop.",
+        "Black: Answer the attack on the f6-knight with ...Qe7, pinning the e5-pawn to the king. If White unpins by bringing the queen to e2, drop the knight back to g8, where the extra pawn is still safe for now.",
+        "Black: Challenge the e5-pawn with ...d6 to free the pieces, giving back the extra pawn if necessary.",
+        "White: Meet ...Qe7 with Qe2, which breaks the pin and forces the f6-knight to move."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T17:40:37.522Z"

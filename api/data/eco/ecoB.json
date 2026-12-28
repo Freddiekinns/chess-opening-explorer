@@ -116778,7 +116778,7 @@
       "icsbot": "Ivanov Variation, Sicilian "
     },
     "analysis_json": {
-      "description": "The Ivanov Variation is a sharp and provocative line within the already combative Richter-Rauzer. By immediately challenging the d4-knight with 7...Qb6, Black steers the game into highly tactical and concrete territory, often leading to opposite-side castling and fierce mutual attacks. This opening is perfect for aggressive, well-prepared players who thrive on initiative and are not afraid of complex, double-edged positions.",
+      "description": "In the Ivanov Variation Black brings the queen out to b6 to attack the knight on d4, before White has castled. It interrupts the smooth set-up White wants in the Richter-Rauzer, and most players respond by dropping the knight back to b3. That costs White a move, although Black's queen will probably have to move again too. White still usually castles queenside and attacks on the other wing. Black gets counterplay by pushing the queenside pawns.",
       "style_tags": [
         "Sharp",
         "Aggressive",
@@ -116820,10 +116820,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White typically castles queenside and launches a kingside pawn storm with g4-h4-g5, aiming for a direct attack on the black king.",
-        "Black responds by creating a counterattack on the queenside, often with moves like ...a6 and ...b5, targeting the exposed white king.",
-        "Black's plan revolves around using the active queen on b6 to pressure White's center and queenside, forcing White to constantly address tactical threats.",
-        "Both sides must calculate precisely, as the fight for initiative is paramount and a single tempo can decide the game."
+        "White: Retreat with Nb3, castle queenside and support e4 with f3, then advance the g- and h-pawns against Black's kingside.",
+        "Black: Play ...a6 and ...Be7, drop the queen back to c7 to free the b-pawn, then advance it with ...b5 against the c3-knight and White's castled king.",
+        "Black: Use the queen on b6 and the knight on c6 together against the d4-knight, so that White has to respond before continuing with the usual plan.",
+        "White: Consider Bxf6, which gives Black doubled f-pawns if the g-pawn recaptures and leaves the king without a safe home, in return for the bishop pair."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:04:54.842Z"
@@ -129508,7 +129508,7 @@
     "name": "Sicilian: Dragon, Yugoslav, Main Line, 12.h4 h5 13.Bg5 Rc5 14.Kb1",
     "scid": "B78q",
     "analysis_json": {
-      "description": "This line represents the pinnacle of the Sicilian Dragon's tactical complexity, leading to a ferocious, double-edged battle. Both sides engage in a race to checkmate on opposite wings, demanding precise calculation and deep theoretical knowledge. It is the perfect choice for aggressive, tactical players who revel in high-stakes, dynamic positions where the initiative is everything.",
+      "description": "This is a main line of the Dragon's Yugoslav Attack, where the players have castled on opposite sides and both are going for the king. Black stopped White's h-pawn with 12...h5, and the rook on c5 now supports a push of the b-pawn. White's quiet 14.Kb1 steps off the c1-h6 diagonal and guards a2 before the attack starts. Next White usually plays g4 to break the kingside open. From there every move counts, and one slow one can lose the race.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -129551,7 +129551,7 @@
         "Prophylaxis (Kb1)"
       ],
       "common_plans": [
-        "White: Execute a kingside pawn storm with g4, open the h-file, and deliver mate, often using the Bg5 pin.",
+        "White: Break through with g4, pushing on with h5 if Black captures, to open the h-file, and use the bishop on g5 to remove the f6-knight, a key defender.",
         "Black: Launch a decisive counterattack on the c-file, typically involving the ...Rxc3 exchange sacrifice to expose the white king."
       ],
       "version": "1.0",

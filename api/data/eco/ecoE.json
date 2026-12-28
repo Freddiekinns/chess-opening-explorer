@@ -1307,7 +1307,7 @@
       "ct": "Indian Game, ?"
     },
     "analysis_json": {
-      "description": "This is a rare and provocative sideline where White immediately sidesteps the main lines of the Nimzo-Indian and Queen's Indian Defenses. By developing the queen to b3, White puts pressure on d5 and b7, aiming for a unique strategic battle where Black must react carefully to the early queen sortie. This opening is ideal for players who enjoy surprising their opponents and navigating less-trodden, strategic paths.",
+      "description": "White brings the queen out on the third move, which is unusual in these Indian systems. The aim is to avoid heavily analysed openings while keeping an eye on d5 and b7. The queen also takes away some of the point of a bishop coming to b4, because it can attack it there. The trouble is that Black isn't forced to do anything special. A plain push of the d-pawn or c-pawn gives an easy game, and White has given up the usual small advantage of the first move.",
       "style_tags": [
         "Sideline",
         "Provocative",
@@ -1348,8 +1348,8 @@
         "Avoiding mainstream theory"
       ],
       "common_plans": [
-        "White aims to control the d5-square and exert pressure on the b7-pawn, often following up with Nc3 and a fianchetto with g3/Bg2 to create a solid, strategic position.",
-        "Black seeks to challenge White's central control with ...d5 or ...c5, while gaining development time by targeting the exposed white queen. A common response involves ...b6 to secure the queenside and prepare the bishop's development."
+        "White: Develop with Nf3 and Nc3, and use the queen to attack a bishop that comes to b4. If Black plays ...d5, trade there or develop calmly with e3.",
+        "Black: Play ...d5 and, if White trades there, retake with the queen, which offers an exchange and leaves Black with no problems. The push ...c5 is a good alternative."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:36:35.696Z"
@@ -23433,7 +23433,7 @@
     "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 d5 6.O-O Bd6",
     "scid": "E14n",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian Defense leads to a classical and strategically rich middlegame. Both sides build a solid central presence, with Black's fianchettoed bishop on b7 exerting long-range pressure while the d5-pawn stakes a claim in the center. The game revolves around subtle maneuvering, control of key squares, and the timing of pawn breaks, making it ideal for patient, positional players who enjoy accumulating small advantages.",
+      "description": "This is a calm corner of the Queen's Indian. Black has put a pawn on d5 as well as a bishop on b7, and has chosen the active square d6 for the other bishop, where it looks towards White's kingside. White has castled and can develop at leisure. Both players have the same basic questions to answer: when to push the c- or e-pawn, and where the knights belong. A knight in the centre, on e5 for White or e4 for Black, is often the best piece on the board.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -23474,10 +23474,10 @@
         "Queenside Counterplay (Black)"
       ],
       "common_plans": [
-        "White: Execute the e3-e4 pawn break to seize central space, or launch a queenside minority attack with b4-b5 to create a weakness on c6.",
-        "Black: Prepare the ...c5 pawn break to undermine White's center and activate the queenside pieces.",
-        "White: Exchange on d5 (cxd5) to open the c-file and target Black's pawn structure, particularly after Black plays ...c5.",
-        "Black: Maintain central tension, improve piece placement with moves like ...Nbd7 and ...Qe7, and use the Bb7 to exert long-range pressure."
+        "White: Develop with b3, Bb2 and Nbd2, then place a knight on e5, where the d4-pawn supports it.",
+        "Black: Castle and prepare ...c5 to challenge the d4-pawn and give the rooks something to do.",
+        "White: Trade with cxd5, which shortens the reach of the bishop on b7, and use the half-open c-file for a rook.",
+        "Black: Develop with ...Nbd7 and bring the other knight to e4 with ...Ne4, where the pawn on d5 and the bishop on b7 support it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:58:09.556Z"

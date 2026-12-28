@@ -117435,7 +117435,7 @@
     "name": "Sicilian: Richter-Rauzer, 7.Qd2 h6",
     "scid": "B63h",
     "analysis_json": {
-      "description": "The Richter-Rauzer with 7...h6 is a cornerstone of modern Sicilian theory, leading to exceptionally sharp and double-edged positions. By immediately questioning the g5-bishop, Black forces White's hand and prepares to fight for the initiative, often resulting in opposite-side castling and a race to attack the enemy king. This opening is perfect for well-prepared, dynamic players who thrive in complex tactical battles and are not afraid of walking a theoretical tightrope.",
+      "description": "Black asks the bishop on g5 a question a move or two earlier than usual in the Richter-Rauzer. The snag is that White can simply take the knight on f6. Black then has to retake with the pawn, because taking with the queen lets a white knight into b5 with an attack on d6. That leaves doubled f-pawns and a king with little shelter on either wing. Black keeps the two bishops and a solid cluster of centre pawns, but White is better and has the easier game.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -117477,10 +117477,10 @@
         "Exploiting the Pin on f6"
       ],
       "common_plans": [
-        "White: Castle queenside, launch a kingside pawn storm (g4-g5), and attack the d6/e6 pawn structure.",
-        "Black: Develop quickly, castle kingside, and initiate a queenside counterattack with ...a6 and ...b5-b4.",
-        "White: Maintain pressure on the pinned f6-knight and prepare to open the h-file.",
-        "Black: Challenge White's central control and create threats against the e4-pawn."
+        "White: Trade with Bxf6 and castle long, then push f4 to f5 to put pressure on the pawn on e6.",
+        "Black: Retake on f6 with the g-pawn and play ...a6 to keep a white knight out of b5. Then develop with ...Bd7 and castle long, as the kingside is broken.",
+        "White: If Black retakes with the queen, play Ndb5 to attack the d6-pawn, which can't be held.",
+        "Black: Use the bishops and the half-open g-file, and trade knights with ...Nxd4 to ease the pressure on the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:07:55.581Z"
@@ -135286,7 +135286,7 @@
     "name": "Sicilian: Scheveningen, Modern, 9.f4 e5",
     "scid": "B83",
     "analysis_json": {
-      "description": "Black's move 9...e5 is a bold and principled central counter-thrust against White's aggressive Keres Attack setup. This move immediately creates a tense, dynamic struggle, transforming the game into a sharp, double-edged battle where Black challenges White's central control at the cost of creating potential structural weaknesses. This opening is perfect for combative players who thrive in complex positions and enjoy fighting for the initiative from the very beginning.",
+      "description": "Black starts this Scheveningen with a modest pawn on e6, then spends a second move pushing it to e5. The loss of time has a purpose: it hits the knight on d4 and the f4-pawn together, before White can build up an attack on the kingside. White has to decide whether to trade pawns, trade knights or simply retreat. The drawback for Black is the d5-square, which no black pawn can guard now. In return Black gets free development, and the chances are about equal.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -135330,10 +135330,10 @@
         "Exploiting Pawn Structure Weaknesses"
       ],
       "common_plans": [
-        "White aims to build a powerful kingside attack, often using the f-pawn as a battering ram (f5) and controlling the key d5 square.",
-        "Black seeks to counter-attack in the center and on the queenside, utilizing the semi-open c-file and challenging White's central pawn on e4.",
-        "A common theme is White's attempt to exploit Black's d6-pawn, while Black tries to prove that the d6/e5 pawn duo provides superior central influence.",
-        "After the common 10.Nxc6 bxc6, Black uses the newly opened b-file for queenside pressure, while White focuses on the f5-break and kingside play."
+        "White: Trade with fxe5 and jump in with Nf5, where the knight eyes the bishop on e7 and the kingside.",
+        "Black: If the knight steps back to b3, take on f4 and develop with ...Be6, preparing to free the position with ...d5.",
+        "White: Retreat with Nb3 and aim for control of d5, the hole left behind by the move of the e-pawn.",
+        "Black: After an exchange of knights on c6, retake with the pawn. It covers d5 and opens the b-file for a rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:36:59.735Z"
@@ -139813,7 +139813,7 @@
       "ct": "Sicilian Defense, Najdorf Variation"
     },
     "analysis_json": {
-      "description": "The Dekker Gambit is a highly aggressive and speculative attempt against the Najdorf, where White immediately sacrifices a pawn with 6.g4 to launch a fierce kingside attack. This opening leads to exceptionally sharp, tactical, and unbalanced positions, demanding precise calculation and a willingness to embrace risk from both sides. It is perfectly suited for audacious players who thrive on seizing the initiative and creating chaos on the board.",
+      "description": "White offers a pawn on the sixth move against the Najdorf, hoping to use the g-file for an attack. The usual attacking plan prepares the g-pawn's advance with f3 or a rook move, but here it simply goes forward and Black can take it in two ways. The idea has surprise value and does open lines. Objectively Black is fine and probably slightly better with an extra pawn. White needs to develop quickly and keep asking questions, since a slow game favours the side with the material.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -139852,8 +139852,8 @@
         "Pawn Sacrifice for Development"
       ],
       "common_plans": [
-        "White: Continue the kingside pawn storm (h4-h5), develop to support the attack (Bg2, Qe2, O-O-O), and open the g-file.",
-        "Black: Accept the gambit and defend tenaciously, or decline and counter-attack in the center with ...e5 to punish White's overextension."
+        "White: If the knight takes on g4, play Rg1 to use the g-file. Once the knight has gone back, develop with Be3 and Qd2 and castle long.",
+        "Black: Take with ...Bxg4, and if White offers a bishop trade on e2, accept it. Fewer attackers make the extra pawn easier to keep. Then develop with ...Nc6 and ...g6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:00:40.252Z"

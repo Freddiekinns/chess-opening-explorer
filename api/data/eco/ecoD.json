@@ -46910,7 +46910,7 @@
     "name": "QGA: Classical, 6...a6 7.Bb3 b5",
     "scid": "D27g",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted is a classical and highly strategic system where Black immediately challenges White's central ambitions with queenside expansion. By playing ...a6 and ...b5, Black prepares to develop the light-squared bishop to b7, creating long-term pressure on White's center. The game evolves into a sophisticated battle of plans, ideal for positional players who enjoy maneuvering, understanding pawn structures, and fighting for the initiative through subtle means.",
+      "description": "This is the classical way to play the Queen's Gambit Accepted. Black gave back the c4-pawn, and has gained time on White's bishop to expand on the queenside. The bishop on c8 now has a good diagonal waiting for it on b7. White has castled and has a little lead in development, which matters most if the centre opens quickly. That's why both a quick e-pawn advance and a poke at Black's queenside pawns are popular. Black is solid, but has to be careful while the king is still on e8.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -46951,10 +46951,10 @@
         "Controlling the d-file"
       ],
       "common_plans": [
-        "White: Play a4 to undermine Black's queenside, develop with Qe2 and Rd1, and aim for a central pawn break with d4-d5.",
-        "Black: Complete development with ...Bb7 and ...Nbd7, exert pressure on the e4-pawn, and use the queenside pawn majority as a long-term strength.",
-        "White: Reposition the c4-bishop, often to d3, to support the center and prepare for kingside ideas.",
-        "Black: Challenge White's central space by preparing the ...cxd4 pawn capture, potentially leading to an Isolated Queen's Pawn position."
+        "White: Challenge the queenside pawns with a4. If Black pushes ...b4, the c4-square becomes available to a white knight.",
+        "Black: Develop with ...Bb7 and ...Nbd7, then bring out the bishop from f8 and castle.",
+        "White: Prepare e4 with Qe2 or Nc3, aiming to open the centre before Black has castled.",
+        "Black: Trade with ...cxd4. If White retakes with the pawn, the isolated pawn on d4 becomes a target, and a black knight or bishop can block it from d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:43:41.290Z"
@@ -115603,7 +115603,7 @@
       "icsbot": "Reshevsky Gambit, Grunfeld "
     },
     "analysis_json": {
-      "description": "The Reshevsky Gambit is a sharp and ambitious response to the Brinckmann Attack, immediately challenging White's central control. Black sacrifices a pawn with ...c5 to seize the initiative, accelerate development, and create immediate tactical problems for White. This opening is perfect for dynamic, aggressive players who thrive in complex, unbalanced positions and are comfortable playing with the initiative in exchange for material.",
+      "description": "Black meets White's early bishop move with quick counterplay, leaving a pawn on c5 to be taken and bringing the queen out to a5. The queen pins the knight on c3 to the king and attacks the pawn on c5, which White can't easily hold. So the 'gambit' is often only a loan. White is a pawn up for the moment but hasn't developed the kingside yet, and Black's bishop on g7 comes alive as soon as the knight on f6 moves. The game is lively and roughly balanced.",
       "style_tags": [
         "Gambit",
         "Dynamic",
@@ -115644,8 +115644,8 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "For Black: Recapture the c5-pawn, often via ...Na6, and use active pieces to pressure White's position. Exploit the pin on the c3-knight and the exposed d4-pawn.",
-        "For White: Try to consolidate the extra pawn, complete development with moves like Nf3 and Be2, and neutralize Black's initiative. A key decision is whether to accept the gambit with 8. cxd5 or try to hold the pawn with moves like 8. a3."
+        "Black: Win the pawn back, but not in a hurry. If White takes on d5, play ...Rd8 to attack that pawn. If White plays Nf3, trade with ...dxc4 first and only then take on c5 with the queen.",
+        "White: Take on d5 to keep an extra pawn for a while, or develop with Nf3 and let the c5-pawn go. Either way, castle soon, because the pin on c3 is a nuisance while the king is on e1."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:42:38.907Z"

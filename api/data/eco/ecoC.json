@@ -9286,7 +9286,7 @@
     "name": "French: Tarrasch, Guimard, Main Line, 6.Nb3 a5",
     "scid": "C04i",
     "analysis_json": {
-      "description": "This line of the French Tarrasch initiates a complex strategic battle. Black's characteristic 6...a5 immediately challenges White's queenside setup, aiming to disrupt the Nb3 and create counterplay. The resulting middlegames are often a tense struggle between White's central space advantage and Black's pressure on the flank, suiting patient, strategic players who excel at maneuvering and long-term planning.",
+      "description": "The Guimard is an unusual French because Black's knight stands on c6, in front of the c-pawn. That rules out the normal ...c5 break for now, so Black looks for play in other ways. The pawn move to a5 is one of them: it threatens to go one step further and chase the knight from b3. White has more space thanks to the pawn on e5. Black's position is cramped but hard to attack directly.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -9325,8 +9325,8 @@
         "Pawn Breaks (c5, f6)"
       ],
       "common_plans": [
-        "White: Play a4 to fix the queenside, develop with Be2/c3/O-O, and prepare a kingside attack with f4.",
-        "Black: Harass the b3-knight with ...a4, prepare the ...c5 pawn break to challenge the center, and use the a-file for counterplay."
+        "White: Stop ...a4 by playing a4 first, which also gives the bishop a safe square on b5. Then support the centre with c3 and castle.",
+        "Black: Push ...a4 to drive the b3-knight back, develop with ...Be7, and use ...f6 to attack the e5-pawn, since the c-pawn is blocked by the c6-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:13:28.179Z"
@@ -43455,7 +43455,7 @@
       "icsbot": "Alekhine Variation, Vienna "
     },
     "analysis_json": {
-      "description": "The Alekhine Variation of the Vienna Game's Stanley Variation is a fiercely tactical and double-edged line where both players immediately vie for the initiative. White's early queen attack with 4.Qh5 is met by Black's cool-headed defense, leading to a complex middlegame where precise calculation is paramount. This opening is ideal for aggressive, tactical players who thrive in sharp positions and are not afraid to engage in hand-to-hand combat from the first few moves.",
+      "description": "This is the calmer branch of a famously wild line. White's queen came out on move four to threaten mate, and Black has answered sensibly by developing and letting the extra pawn go. White has now won it back on e5, so material is level. There is still a sting in the position: the queen, the bishop on b3 and the knight all aim at f7, and White threatens to take there and give mate. Black needs to castle or trade knights without delay.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -43496,8 +43496,8 @@
         "Rapid Development"
       ],
       "common_plans": [
-        "White aims to use the active queen and central knight to create immediate threats against Black's king, often trying to prevent or punish castling.",
-        "Black focuses on neutralizing White's attack, driving the white queen away (often with ...g6), completing development, and launching a counterattack against White's exposed queen and overextended pieces."
+        "White: Threaten f7 with the h5-queen, the b3-bishop and the e5-knight. Once Black deals with that, jump in with Nd5 to attack the bishop on e7, and castle.",
+        "Black: Castle at once to cover f7, or play ...Nxe5 first and castle after the queen recaptures. Then ...Bf6 can gain time by attacking the queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:35:05.993Z"
@@ -122617,7 +122617,7 @@
     "name": "Spanish: Modern Steinitz, 5.c3 g6",
     "scid": "C74",
     "analysis_json": {
-      "description": "The Modern Steinitz with 5...g6 is a solid and strategic defense to the Ruy Lopez, adopting a hypermodern fianchetto setup. Black forgoes immediate central occupation to control key squares from the flank, primarily with a bishop on g7 that pressures White's center. This opening leads to a complex positional struggle, ideal for patient players who enjoy long-term maneuvering and undermining their opponent's central structure.",
+      "description": "Black sets up in the Ruy Lopez with a pawn on d6 and a bishop heading for g7. It is a sturdy arrangement, since the pawn on e5 has plenty of support and the bishop will back it up from behind. White has played c3 to build a centre with d4. That comes with some force, because the bishop on a4 pins the knight on c6 to the king. Black should be able to hold the centre, but White has a little more space.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -122657,8 +122657,8 @@
         "Long Diagonal Pressure"
       ],
       "common_plans": [
-        "White: Complete central development with d4, O-O, and Re1. Use the space advantage to launch a kingside attack or squeeze Black positionally, often retreating the bishop to c2 to support d4.",
-        "Black: Complete the fianchetto with ...Bg7 and castle. Challenge White's center with moves like ...Bg4 or ...Nge7, aiming to neutralize White's central control and create counterplay on the long diagonal."
+        "White: Play d4 while the c6-knight is pinned, so that e5 comes under real pressure. Then castle and support the centre with Re1.",
+        "Black: Break the pin with ...Bd7, then play ...Bg7, ...Nge7 and castle. The aim is to keep a pawn on e5 and make White keep defending the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:37:36.237Z"

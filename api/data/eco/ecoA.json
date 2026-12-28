@@ -92843,7 +92843,7 @@
     "name": "Trompowsky: 2...c5 3.Bxf6 gxf6 4.d5 Qb6 5.Qc1 f5",
     "scid": "A45r",
     "analysis_json": {
-      "description": "This variation of the Trompowsky leads to a fiercely sharp and strategically complex struggle. Black accepts a permanently damaged pawn structure in exchange for dynamic compensation, primarily the open g-file for attack and the long-term potential of the bishop pair. This opening is ideal for aggressive, creative players who enjoy navigating unbalanced positions and are willing to embrace risk for the initiative.",
+      "description": "The Trompowsky often gives Black doubled pawns, and this is one of its more unbalanced versions. White has already swapped a bishop for the knight on f6, and Black hits back at the b2-pawn with the queen. White guards it with the queen on c1, a passive square. By pushing the pawn to f5, Black opens the long diagonal for the bishop on f8. Black gets the two bishops and active play. White hopes the loose black pawns will matter later.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -92884,10 +92884,10 @@
         "Battle for the Center"
       ],
       "common_plans": [
-        "Black's Plan: Generate a kingside attack using the open g-file, often involving ...Rg8 and ...Bh6, while challenging White's central control with moves like ...e6.",
-        "White's Plan: Solidify the center with c3 and e4, neutralize Black's initiative, and aim to exploit Black's structural weaknesses in the endgame.",
-        "Black's Plan: Use the queen on b6 to pressure the queenside and tie down White's pieces, preventing them from focusing solely on the kingside.",
-        "White's Plan: Often involves castling queenside to get the king away from the dangerous g-file and start a counter-attack on the queenside."
+        "Black: Play ...Bg7 to join the queen in attacking b2, or ...Bh6 to hit the c1-queen if that diagonal is still open. Then challenge d5 with ...e6.",
+        "White: Play e3 to shut the h6-c1 diagonal and c3 to blunt a bishop on g7. In a quiet game Black's doubled f-pawns are a lasting weakness.",
+        "Black: Keep the queen on b6 for as long as it ties White's queen to the defence of b2.",
+        "White: Bring the knight round with Nb1-d2-c4 to chase the b6-queen, and use g3 and Bg2 to support the d5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T20:32:58.852Z"
@@ -111426,7 +111426,7 @@
     "name": "Old Indian: 5.e4 Be7 6.g3 O-O",
     "scid": "A55e",
     "analysis_json": {
-      "description": "The Old Indian Defense with 6.g3 is a highly strategic and solid system, leading to closed, maneuvering games. White aims to leverage a space advantage and the power of the fianchettoed bishop on g2, while Black maintains a resilient pawn structure, seeking counterplay through well-timed pawn breaks like ...c5 or ...b5. This opening is perfect for patient, positional players who enjoy accumulating small advantages and understanding long-term structural plans.",
+      "description": "The Old Indian is a solid relative of the King's Indian in which Black's bishop goes to e7 instead of g7. Black holds a pawn on e5 and doesn't mind being a little cramped. White answers with g3, planning to put a bishop on g2 behind the strong pawns on c4, d4 and e4. Nothing happens quickly here. White has more space and can choose when to push d5, while Black waits for a chance to loosen White's centre.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -111466,8 +111466,8 @@
         "Controlling Key Squares"
       ],
       "common_plans": [
-        "White: Complete development with Bg2, control the d5-square, and prepare a central or kingside expansion.",
-        "Black: Solidify with ...c6, prepare queenside counterplay with ...a6 and ...b5, and maneuver pieces to challenge White's center."
+        "White: Play Bg2 and castle, then h3 and Be3 to hold the centre. Choose between keeping the tension and gaining space with d5.",
+        "Black: Play ...c6 to keep White's knight out of d5, and prepare queenside space with ...a6 and ...b5. Another idea is ...Re8 and ...Bf8, so that the rook bears down on the e4-pawn after ...exd4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T22:14:58.979Z"
@@ -150185,7 +150185,7 @@
     "name": "Dutch: Stonewall, 7.Nbd2",
     "scid": "A92",
     "analysis_json": {
-      "description": "The Dutch Stonewall is a robust, system-based defense that creates a formidable pawn barrier, aiming for complete control over the light squares, particularly e4. This setup leads to a slow, strategic game of maneuvering where understanding pawn structure and long-term plans is paramount. It's an excellent choice for patient, positional players who enjoy building up pressure and launching a methodical kingside attack, while being prepared to defend against White's central breaks and queenside expansion.",
+      "description": "In the Stonewall, Black puts pawns on f5, e6 and d5, usually adding ...c6, and builds a wall on the light squares. It gives a firm hold on e4 and a clear plan of attacking on the kingside. The price is a weak square on e5 and a bishop on c8 stuck behind its own pawns. White has developed the knight to d2, where it protects c4 and can head for f3. White will try to settle a knight on e5 before Black's attack gets going.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -150227,10 +150227,10 @@
         "Kingside Attack vs. Central/Queenside Play"
       ],
       "common_plans": [
-        "White: Prepare and execute the e2-e4 pawn break to challenge Black's central grip and open the position for the bishop pair.",
-        "Black: Launch a kingside attack, often with ...Qe8 followed by ...g5-g4, aiming to checkmate the white king.",
-        "White: Expand on the queenside with moves like b2-b4-b5 to create a second front and target Black's pawn structure.",
-        "Black: Solve the problem of the 'bad' light-squared bishop, often by preparing ...b6 and ...Ba6 or rerouting it to the kingside."
+        "White: Put a knight on e5 and bring the other from d2 to f3 to support it. Later, once the f3-knight has moved on, f3 and e4 can break up Black's grip on the centre.",
+        "Black: Settle a knight on e4, then attack on the kingside by bringing the queen round with ...Qe8-h5 and pushing ...g5.",
+        "White: Expand on the queenside with b2-b4-b5 to create a second front and target Black's pawn structure.",
+        "Black: Improve the shut-in c8-bishop, either by the long route ...Bd7-e8-h5 or by putting it on a6, after ...b6, to challenge c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:51:56.501Z"

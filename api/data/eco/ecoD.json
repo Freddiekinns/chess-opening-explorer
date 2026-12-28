@@ -62414,7 +62414,7 @@
       "icsbot": "Classical Tarrasch Gambit "
     },
     "analysis_json": {
-      "description": "The Classical Tarrasch Gambit is a sharp and ambitious line where Black sacrifices a pawn with 9...d4 to seize the initiative and gain a powerful central space advantage. This opening leads to highly dynamic and unbalanced positions, where Black's active pieces and passed d-pawn compensate for the material deficit. It is an excellent choice for aggressive players who enjoy tactical complications and are comfortable playing with the initiative.",
+      "description": "In the Tarrasch Defence Black usually accepts an isolated pawn on d5 for active pieces. This gambit goes further. Instead of winning back the pawn on c5, Black pushes the d-pawn, attacking the knight on c3 and gaining space. White is a pawn up but has to find good squares for the pieces around that advanced pawn. If Black's play runs out, the pawn on d4 could become weak. Until then White has to be careful.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -62460,8 +62460,8 @@
         "Active Piece Play"
       ],
       "common_plans": [
-        "Black aims to support the advanced d4-pawn, develop pieces quickly to attack, and use the central space to cramp White.",
-        "White seeks to blockade the d4-pawn (often with Na4-c3), consolidate the extra pawn, challenge Black's central dominance, and exploit the weaknesses around the advanced pawn."
+        "Black: Develop quickly with ...Bf5, often followed by ...Be4, to support the d4-pawn's cramping effect and make it hard for White to free the position.",
+        "White: Move the attacked knight to a4, where it protects the c5-pawn. Then develop with Bf4 and challenge the d4-pawn with e3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:04:28.413Z"
@@ -94760,7 +94760,7 @@
       "chronos": "QGD: Petrosian variation"
     },
     "analysis_json": {
-      "description": "The Petrosian Variation is a highly strategic and solid approach against the Queen's Gambit Declined. By exchanging the bishop for the knight on f6, White aims to control the light squares and avoid the complexities of the Tartakower Defense, leading to a game of subtle maneuvering and long-term planning. This opening is perfect for positional players who enjoy accumulating small advantages and understanding nuanced pawn structures.",
+      "description": "White gives up a bishop for a knight early in this system, to develop quickly and avoid the most popular defences. By this point Black has also traded the d-pawn for White's c-pawn, which leaves White with more space in the centre. Black has both bishops, but the one on c8 is still shut in behind the pawn on e6. Much of the play is about whether Black can free it with ...e5. The position is quiet and only slightly better for White.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -94802,10 +94802,10 @@
         "Central Pawn Breaks (e4 for White, e5 for Black)"
       ],
       "common_plans": [
-        "White: Play for the e4 pawn break, exert pressure on the c-file, and utilize the space advantage. A minority attack with b4-b5 is also a key plan.",
-        "Black: Utilize the bishop pair, prepare the ...e5 pawn break to challenge White's center, and create counterplay on the queenside or against White's king.",
-        "White: Maneuver the knight from c3 to e2 to support the e4-break and control key squares.",
-        "Black: Complete development with ...b6 and ...Bb7 to activate the light-squared bishop and control the long diagonal."
+        "White: Use the extra space to play Ne4, attacking the f6-bishop, and keep the c1-rook ready for the c-file. Later b4-b5 can put pressure on c6.",
+        "Black: Play ...e5 to challenge d4 and open the c8-bishop's diagonal, which makes the bishop pair more useful.",
+        "White: Prepare e4 with Qc2 and Rfd1, building a broad pawn centre that keeps Black's bishops quiet.",
+        "Black: If ...e5 isn't possible, develop the bishop with ...b6 and ...Bb7 and aim for ...c5 to open the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:51:57.666Z"

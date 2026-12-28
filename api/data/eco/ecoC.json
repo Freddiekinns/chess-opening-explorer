@@ -88212,7 +88212,7 @@
         "Compensation"
       ],
       "common_plans": [
-        "Black: Hit the centre with ...d5 or ...Re8 to open the e-file before White has castled, and use the d4-knight to tie White down. If Nd3 attacks the c5-bishop, drop it back to b6 first.",
+        "Black: Hit the centre with ...d5 or ...Re8 to open the e-file before White has castled, and use the d4-knight to tie White down. If White's e5-knight retreats and attacks the c5-bishop, drop it back to b6 first.",
         "White: Retreat with Nd3, hitting the c5-bishop, then gain space with e5 and castle. Giving the pawn back to finish development is often wise."
       ],
       "version": "1.0",
@@ -108104,7 +108104,7 @@
       "icsbot": "Harding Gambit, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Harding Gambit is a sharp and speculative line within the Spanish Countergambit, designed to create immediate tactical chaos. Black sacrifices a pawn to lure the white knight out, then develops the queen to attack key points, leading to a wild and unbalanced game. This opening is perfect for aggressive, tactical players who thrive on complications and are willing to take significant risks to seize the initiative from the very beginning.",
+      "description": "The Harding Gambit is a sharp sideline that throws both sides into complications by the fifth move. White has just taken the knight on c6, and Black's queen is lined up against the pawn on g2. Taking back on c6 would be a mistake, because White's bishop captures there with check. Black should grab the g2-pawn instead, attacking the rook. White has to respond quickly, the queens often come off, and Black is doing well if the pieces are developed calmly.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -108147,10 +108147,10 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "For White: Consolidate the material advantage, neutralize Black's queen, complete development with d4, and launch a decisive counterattack against Black's exposed king.",
-        "For Black: After 5...bxc6, use the open b-file for the rook, continue to pressure White's king and weak points, and maintain the initiative at all costs, even by sacrificing more material.",
-        "For White: Trade queens to defuse Black's attack and transition into a favorable endgame with an extra pawn.",
-        "For Black: Prevent White from castling and coordinating their pieces, aiming to create a decisive attack before White's long-term advantages can be realized."
+        "White: Meet ...Qxg2 with Qf3, offering a queen trade and protecting the rook. Keeping the queens on is risky while White's king has no safe place.",
+        "Black: Play ...Qxg2, attacking the h1-rook, rather than recapturing on c6. If the c6-knight moves away with check, block with the c-pawn, which then attacks the b5-bishop.",
+        "White: Move the c6-knight with check to e5 or d4 before it's captured, then offer queens with Qf3. The b5-bishop will be lost, but it makes up for the knight White took on c6.",
+        "Black: After the queens come off, make sure to take the b5-bishop with the c-pawn, then develop with ...Nf6. White's split kingside pawns are a lasting weakness."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:26:43.609Z"
@@ -122735,7 +122735,7 @@
     "name": "Spanish: Modern Steinitz, Siesta, Kopayev, Main Line",
     "scid": "C74",
     "analysis_json": {
-      "description": "The Siesta Variation is a sharp and ambitious response to the Modern Steinitz, where Black immediately challenges White's central control with an early ...f5 gambit. This line leads to highly unbalanced and dynamic positions, where Black sacrifices a pawn for long-term initiative and active piece play. It is perfect for aggressive, tactical players who thrive in complex situations and enjoy fighting for the initiative from the very beginning.",
+      "description": "The Siesta Variation is a sharp answer to the Modern Steinitz, in which Black pushes the f-pawn early to fight for the centre. White took it and Black recaptured, so material is level. The light-squared bishops have since been traded, and White has spent time on it while Black's kingside is ready to develop. White's queenside is still asleep behind the pawn on d2. Black gets the half-open f-file after castling, and White wants to push the d-pawn and catch up.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -122778,8 +122778,8 @@
         "Disrupting Opponent's Coordination"
       ],
       "common_plans": [
-        "White: Consolidate with d2-d4, control the e-file, and neutralize Black's active pieces to realize the extra pawn.",
-        "Black: Maintain the initiative with active piece play, prevent White's consolidation, and create threats against White's king and central structure."
+        "White: Play d4 to free the c1-bishop and open the centre while the e1-rook looks down the e-file, then develop with Nbd2.",
+        "Black: Develop with ...Nf6. If White pushes the d-pawn, reply ...e4 to chase the f3-knight and back the pawn with ...d5. After castling, the rook uses the half-open f-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T21:38:07.303Z"
@@ -127336,7 +127336,7 @@
       "scid": "Spanish: Steinitz Deferred, Lipnitsky Variation"
     },
     "analysis_json": {
-      "description": "The Lipnitsky Variation is a sharp and ambitious response within the Steinitz Defense Deferred. Black accepts a compromised pawn structure after 6.Bxc6+ in exchange for immediate counterplay, pinning the f3-knight with 7...Bg4 to challenge White's central control. This leads to a strategically complex and unbalanced game, ideal for players who are comfortable with dynamic tension and understand how to leverage active pieces against structural weaknesses.",
+      "description": "The Lipnitsky Variation gives Black active pieces in return for doubled pawns. White has traded a bishop for the knight on c6 and built a centre, and Black pins the knight on f3 to put that centre under pressure. The pawn on e4 is also hard for White to look after. Black has the two bishops, which will like an open position. White has the better pawn structure and an easier time developing, so there is a small edge to play for.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -127376,8 +127376,8 @@
         "Exploiting Pins"
       ],
       "common_plans": [
-        "White: Play dxe5 to clarify the center, use the d-file for pressure, challenge the g4-bishop with h3, and aim to exploit Black's doubled c-pawns in the endgame.",
-        "Black: Maintain the pin on f3, challenge White's center with ...exd4 or ...Nxe4, prepare the ...c5 pawn break to activate the queenside, and utilize the long-term potential of the bishop pair."
+        "White: Ask the g4-bishop what it's doing with h3, or open the centre with dxe5. The doubled c-pawns will be a weakness if the queens come off.",
+        "Black: Use the pin to press on d4 and e4, with ...exd4 or ...Nd7, and later ...c5. If White takes on e5, reply ...Nxe4 to keep material level."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:02:12.509Z"
@@ -146205,7 +146205,7 @@
     "name": "Spanish: Closed, Breyer, Main Line, 13.a4",
     "scid": "C95j",
     "analysis_json": {
-      "description": "The Breyer Defense is a sophisticated and highly strategic system within the Closed Ruy Lopez, characterized by Black's subtle 9...Nb8 maneuver. This move prepares to bolster the center with ...Nbd7, freeing the c-pawn for a future ...c5 break and creating a resilient, flexible structure. White's 13.a4 directly challenges Black's queenside, initiating a complex battle for space and pawn structure. This opening is ideal for patient, strategic players who excel at long-term planning, piece maneuvering, and exploiting subtle positional nuances.",
+      "description": "The Breyer starts with an odd-looking knight retreat to b8, and by now its logic is clear. The knight has come back into play on d7, the bishop on b7 sees White's e-pawn, and the c-pawn is free to move. White's push of the a-pawn asks a question on the queenside before Black is fully set up. Black usually keeps everything protected and doesn't hurry. White has a bit more space, and both players spend the next few moves improving their pieces.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -146247,10 +146247,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Attack the b5-pawn with a4, aiming to open the a-file or create a weakness on c6. Complete development with Nf1-g3 and prepare for central or kingside action.",
-        "Black: Respond to a4 with ...Bf8, preparing to meet axb5 with ...axb5. Prepare the ...c5 pawn break to challenge White's center.",
-        "White: Maneuver the knight from d2 to f1 and then to g3 or e3 to support the center and kingside.",
-        "Black: Maintain a solid, flexible setup, improve piece placement (e.g., ...Nf8-g6), and create counterplay based on White's chosen plan."
+        "White: Use the a4-pawn to press on b5, and keep the option of opening the a-file when the rook on a1 can use it. Meanwhile gain space with b4.",
+        "Black: Play ...Bf8 so the e8-rook backs up the e5-pawn and bears down on e4 if the centre opens, then ...g6 and ...Bg7. The break ...c5 challenges the centre when the pieces are ready.",
+        "White: Manoeuvre the knight from d2 to f1 and then to g3 or e3 to support the centre and kingside.",
+        "Black: Meet axb5 with ...axb5 and contest the a-file, or trade on d4 and attack the e4-pawn with the b7-bishop, the f6-knight and the e8-rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:19:08.172Z"

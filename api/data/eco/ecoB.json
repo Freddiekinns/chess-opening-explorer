@@ -3521,7 +3521,7 @@
       "common_plans": [
         "Black: Win a pawn back on e4 or e5, and add ...Bb4 when White plays Nc3, since that knight guards e4.",
         "White: Play 4.Nf3 and let the e4-pawn go. After 4...Qxe4+ 5.Be2 White castles quickly and attacks the queen again.",
-        "Black: After taking on e4, play ...d6 straight away to challenge the e5-pawn and free the c8-bishop. If Nc3 attacks the queen, go to f5 and be ready to drop back to d7, where it covers c7.",
+        "Black: After taking on e4, play ...d6 straight away to challenge the e5-pawn and free the c8-bishop. If a knight attacks the queen there, move the queen to f5 and be ready to drop back to d7, where it covers c7.",
         "White: If a quieter game appeals, defend e4 with 4.Nc3. Black can regain the pawn with 4...Nxe5, but 5.Nf3 attacks the queen and leaves White well ahead in development."
       ],
       "version": "1.0",
@@ -120695,7 +120695,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...a6, 9.f4 b5 10.Bxf6",
     "scid": "B67m",
     "analysis_json": {
-      "description": "The Richter-Rauzer with 10.Bxf6 is one of the sharpest and most theoretically demanding lines in the entire Sicilian Defense. White immediately resolves the central tension to create a structural imbalance, typically after Black's ...gxf6, aiming for a ferocious kingside attack against Black's exposed king. This opening is a quintessential double-edged sword, leading to violent, tactical clashes where both sides race to checkmate the opposing monarch. It is perfectly suited for aggressive, calculating players who are unafraid of complex, high-stakes positions and have a deep understanding of attacking principles.",
+      "description": "By taking on f6 White settles the character of this Rauzer. Black has to recapture with the g-pawn, because taking with the queen lets White break through with e5. The doubled f-pawns look ugly, but they do useful work covering the centre, and Black gets two bishops as well. The drawback is the king. There's no safe place for it on the kingside, so it often stays on e8 or goes queenside. White has a slight edge and will try to prise open the centre with f5.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -120740,10 +120740,10 @@
         "Struggle for control of key files (g-file for White, c-file for Black)"
       ],
       "common_plans": [
-        "White: Launch a kingside pawn storm with g2-g4-g5, use the g-file for a rook lift, and coordinate pieces for a direct assault on the black king.",
-        "Black: Recapture with ...gxf6, use the bishop pair, and launch a queenside counterattack with the pawn majority (...b4, ...a5-a4).",
-        "White: Centralize the queen and knights to support the attack and restrain Black's counterplay.",
-        "Black: Use the open c-file for the rook and queen to pressure White's king position and create diversions."
+        "White: Push f5 to attack e6, the key point in Black's pawn chain, after exchanging knights on c6.",
+        "Black: Recapture with 10...gxf6, then play ...Qb6 to challenge the d4-knight and keep castling queenside possible.",
+        "White: Tuck the king away with Kb1, and develop the last bishop so that a rook can come to the centre.",
+        "Black: Use the half-open c-file for a rook and push ...b4 to drive the c3-knight away."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:23:18.878Z"

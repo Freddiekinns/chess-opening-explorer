@@ -5655,7 +5655,7 @@
     "name": "French: Exchange, Canal Attack",
     "scid": "C01v",
     "analysis_json": {
-      "description": "The Canal Attack is an aggressive attempt by White to inject life into the often symmetrical and quiet French Exchange. By developing the queen to h5 early, White signals clear attacking intentions on the kingside, putting immediate pressure on Black's development. This opening is perfect for aggressive players who enjoy seizing the initiative and creating tactical complications from a seemingly simple pawn structure.",
+      "description": "People often play the Exchange French when they want a quiet life. The Canal Attack is for those who don't. White's queen comes to h5, where it eyes the pawns on f7 and h7. Black can't castle short yet, because the queen would take on h7 with checkmate, backed up by the bishop on d3. Black can push the queen back with ...g6 and then swap off that bishop, though this leaves some soft dark squares near the king. White keeps a small initiative, and the symmetry has gone.",
       "style_tags": [
         "Aggressive",
         "Attacking",
@@ -5695,10 +5695,10 @@
         "Exploiting Symmetrical Structures"
       ],
       "common_plans": [
-        "White: Build a kingside attack with Nge2, 0-0, and f2-f4, targeting weak squares like f7.",
-        "Black: Challenge the center with ...c5, complete development, and neutralize White's queen to relieve pressure.",
-        "White: Maintain pressure with the active queen on h5 and prevent Black from easily consolidating.",
-        "Black: Create counterplay on the queenside or in the center if White overcommits to the kingside attack."
+        "White: After ...g6 drop the queen to f3, then use Bg5 to work on the dark squares Black has weakened.",
+        "Black: Hit the queen with ...g6 and follow with ...Bf5, to exchange White's attacking bishop.",
+        "White: Ask the b4-bishop to decide with a3, and develop the king's knight to e2, so that the queen can still drop back to f3.",
+        "Black: Develop with ...Nbc6 to attack d4, and be ready to castle queenside with ...Be6 and ...Qd7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T19:53:54.525Z"
@@ -23893,7 +23893,7 @@
       "icsbot": "Canal Attack, French "
     },
     "analysis_json": {
-      "description": "The Canal Attack is a sharp and aggressive attempt by White to seize the initiative within the otherwise symmetrical Exchange Winawer. By thrusting the queen to h5, White immediately poses threats to Black's kingside, aiming for a quick attack before Black can consolidate. This opening leads to a tense, tactical struggle where Black must react precisely to neutralize White's threats while seeking to exploit the queen's early excursion, making it ideal for aggressive players who enjoy forcing the action.",
+      "description": "Trading pawns on d5 normally takes the bite out of the Winawer. White puts some of it back by sending the queen to h5 on move six, supported by the bishop on d3. The first point is simple: if Black castles short now, the queen takes on h7 and it's checkmate. Black has sound answers and needn't panic. A pawn on g6 drives the queen away, or Black can develop calmly and castle on the other side. The bishop on b4 already pins White's knight on c3. White's game is a little easier to play.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -23934,10 +23934,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to castle queenside and launch a pawn storm or piece attack against Black's king.",
+        "White: Develop with Nf3 or Nge2 and castle. Long castling is possible, and leaves the kingside pawns free to advance.",
         "White often plays Nf3-g5 to add pressure on the kingside.",
-        "Black seeks to challenge the white queen with ...Nf5, neutralizing the immediate threats.",
-        "Black often plays ...c5 to undermine White's central control and create counterplay."
+        "Black: Drive the queen back with ...g6, and only then use the f5-square for the bishop or knight.",
+        "Black: Develop with ...Nbc6 and ...Be6, keeping the choice of castling queenside, far from White's queen."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:02:49.670Z"
@@ -52319,7 +52319,7 @@
       "icsbot": "Basman Gambit, KGA "
     },
     "analysis_json": {
-      "description": "The Basman Gambit is an eccentric and provocative sideline in the King's Gambit, aiming to immediately challenge Black's f4-pawn with the queen. This move sidesteps mountains of theory and leads to unique, unbalanced positions where White often plans for queenside castling and a subsequent kingside attack. It is perfect for creative, unconventional players who enjoy surprising their opponents and navigating uncharted territory.",
+      "description": "White's third move in this King's Gambit looks like a slip of the hand. The queen goes to e2 and shuts in the bishop on f1. Basman's idea is to be ready for the check on h4: White's king can slide to d1, and the queen beside it stays useful. White also hopes to win the pawn on f4 back with the bishop later. It's playable as a surprise, no more than that. Black is a pawn up with easy development, and stands better.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -52358,10 +52358,10 @@
         "Exploiting the Open f-file"
       ],
       "common_plans": [
-        "White: Castle queenside, recapture on f4, and launch a pawn storm on the kingside with g4-g5.",
-        "White: Use the active queen and open f-file to create direct threats against Black's king.",
-        "Black: Rapidly develop pieces, often with ...Nf6 and ...d5, to challenge White's central control and expose the white queen.",
-        "Black: If White castles queenside, launch a counterattack against the exposed white king, often via the center or queenside pawn breaks."
+        "White: Open the way for the c1-bishop with d3 or d4 and regain the f4-pawn.",
+        "White: Develop with Nc3 and Nf3, which stops the queen check on h4 for good, and consider castling queenside.",
+        "Black: Break with ...d5 at once. If White takes with check from the queen, block with ...Be7 and enjoy the open lines against White's king.",
+        "Black: Develop with ...Nc6 and ...Nf6, and look to jump the c6-knight into the centre, where it attacks the queen on e2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T02:20:11.316Z"
@@ -125091,7 +125091,7 @@
       "icsbot": "Brix Variation, Ruy Lopez "
     },
     "analysis_json": {
-      "description": "The Brix Variation is a flexible and strategic response to the Ruy Lopez, where Black opts for a fianchetto setup with ...g6. This hypermodern approach aims to control the center with pieces, particularly the powerful bishop on g7, rather than immediate pawn occupation. The resulting games are often complex and maneuvering, appealing to players who enjoy long-term strategic battles and understanding subtle positional nuances.",
+      "description": "Black wants a bishop on g7 in this Ruy Lopez and starts on it before anything else. The set-up is sound in some other move orders, but here it comes at a bad moment. White has already castled, Black's king is still two moves from safety, and the knight guarding the e5-pawn can be taken. White can strike in the centre with d4 straight away. If Black takes, the next push hits the knight on f6. White is clearly better, so it pays to know that a quick reaction is best.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -125132,10 +125132,10 @@
         "Queenside vs. Kingside play"
       ],
       "common_plans": [
-        "White: Play c3 and d4 to seize the center, challenge Black's fianchettoed bishop, and potentially launch a queenside attack.",
-        "Black: Complete the fianchetto with ...Bg7, control the long diagonal, and prepare a central break with ...d5 or expand on the queenside with ...b5.",
-        "White: Maneuver pieces to exploit potential light-square weaknesses around Black's king.",
-        "Black: Use the g7 bishop to exert long-range pressure and create counter-attacking chances against White's center."
+        "White: Break with 6.d4 at once. If Black takes on d4, push e5 to hit the f6-knight.",
+        "Black: If White strikes with the d-pawn, take it, and answer a push to e5 with ...Ne4. If a rook on e1 then attacks the knight, drop it back to c5 before anything else. After that, get the bishop to g7 and castle as soon as possible.",
+        "White: Exchange on c6 when it leaves the e5-pawn short of defenders, or put a rook on e1 to add pressure.",
+        "Black: Use the g7 bishop to exert long-range pressure and create counter-attacking chances against White's centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T08:11:44.333Z"
@@ -154716,7 +154716,7 @@
     "eco": "C57",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Pincus Variation is a sophisticated and resilient response to the aggressive Lolli Variation. By playing 6...Bb4+, Black provokes the c3 advance, slightly disrupting White's central harmony before retreating the bishop to the solid e7 square. This leads to a sharp, highly tactical game where White fights to justify the early knight sortie on g5 and maintain the initiative, while Black aims to consolidate, neutralize the threats, and launch a potent counter-attack. It's a battle of wits ideal for players who thrive in complex, concrete positions and are adept at both defense and counter-punching.",
+      "description": "The Pincus tries to take the sting out of the Lolli. Black gave a check on b4 first and then dropped the bishop back to e7, where it attacks the knight on g5. The check was meant to disturb White, but it has also given White the useful move c3. That matters, because the knight sacrifice on f7 is still possible. After the king captures, the queen's check on f3 drags it out to e6 to defend the knight on d5. White has a dangerous attack, and Black faces a hard defence.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -154758,8 +154758,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Castle quickly, play h3 to secure the g5-knight, and build pressure on the center and f7-pawn, often with moves like Qf3 or Re1. The goal is to convert the initiative into a decisive attack.",
-        "Black: Complete development by castling kingside (...O-O). Challenge White's central pawn on d4 with ...c5 or by capturing it. Neutralize the dangerous g5-knight with ...h6, aiming to trade pieces to relieve pressure and exploit any weaknesses in White's camp."
+        "White: Sacrifice with 8.Nxf7, then after 8...Kxf7 give check with Qf3 to drive the king to e6. Castle and open the centre.",
+        "Black: If White holds back, castle and trade pieces on g5. If White takes on f7, hang on to the d5-knight and bring the king home to f7 when it's safe."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:09:01.505Z"

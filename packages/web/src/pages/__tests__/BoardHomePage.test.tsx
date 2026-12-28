@@ -450,6 +450,26 @@ describe('on a phone', () => {
     expect(screen.getByTestId('explorer-board')).toBeVisible();
   });
 
+  it('says whose games the result is from, and changes them there', async () => {
+    visit('/#e4-e5-Nf3-Nc6-Bc4-white');
+    const menu = await screen.findByRole('combobox', { name: 'Player rating' });
+    const beside = () => menu.closest('[data-result-bar]');
+    expect(beside()).toHaveTextContent(/White \d+%.*Any rating/);
+    fireEvent.change(menu, { target: { value: 'u1400' } });
+    expect(beside()).toHaveTextContent(/White \d+%.*Beginner/);
+    expect(localStorage.getItem('openingbook:my-level')).toBe('u1400');
+  });
+
+  it('names every rating when the chosen one has too few games', async () => {
+    localStorage.setItem('openingbook:my-level', 'u1400');
+    // 524 games in all, 61 of them under 1400.
+    visit('/#g3-h5-Nf3-h4-white');
+    const menu = await screen.findByRole('combobox', { name: 'Player rating' });
+    const beside = menu.closest('[data-result-bar]')!;
+    expect(beside).toHaveTextContent(/White \d+%.*Any rating/);
+    expect(beside.nextElementSibling).toHaveTextContent('Under 100 games at');
+  });
+
   it('puts saved openings where the suggestions were', async () => {
     const router = visit('/#e4-c5-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));

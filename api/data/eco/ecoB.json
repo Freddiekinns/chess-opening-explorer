@@ -102286,7 +102286,7 @@
     "name": "Sicilian: Taimanov, 6.Be3 a6 7.Be2 Nf6 8.O-O Bb4 9.Na4",
     "scid": "B49j",
     "analysis_json": {
-      "description": "The Taimanov with 9.Na4 is a sophisticated and strategic battleground where White immediately challenges Black's setup. By moving the knight to the rim, White aims to resolve the pin on c3, control the b6 square, and create unique positional problems for Black. This line leads to a complex, maneuvering game that rewards deep understanding of pawn structures and piece coordination over raw tactical aggression, making it ideal for strategic players who enjoy subtle, long-term planning.",
+      "description": "A knight on the edge is usually a bad sign, but here it has a clear job. White's knight leaves c3, where Black's bishop was attacking it, and heads for b6, where it would hit the rook on a8 and the bishop on c8. White usually trades knights on c6 first, which clears the way for the bishop on e3 to protect the knight when it lands on b6. The pawn on e4 is left without protection, so Black can take it, though that brings White's pieces to life. Black more often plays safe and accepts a slightly passive but solid position.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -102326,10 +102326,10 @@
         "Light-Square Strategy"
       ],
       "common_plans": [
-        "White: Complete the Na4-c3 maneuver to challenge Black's control of d5, often followed by f2-f4 to launch a kingside attack.",
-        "Black: Decide how to treat the Na4 (e.g., with ...Be7, ignoring it, or ...b5, challenging it), while preparing the central ...d5 pawn break.",
-        "White: Target the d6 pawn as a long-term weakness and exploit the bishop pair if Black exchanges on c3.",
-        "Black: Generate queenside counterplay using the queen on c7, pressure along the c-file, and sometimes a minority attack with ...b5-b4."
+        "White: Trade with Nxc6, which clears the diagonal for the e3-bishop, then jump in with Nb6 to hit the rook on a8 and swap the knight, now protected by that bishop, for the one on c8.",
+        "Black: Bring the bishop back with ...Be7, answer a white knight landing on b6 with ...Rb8, then castle and aim for ...d5.",
+        "White: Once the knight has been traded for the c8-bishop, use the bishop pair with Bd4 and c4 to keep Black's centre under control.",
+        "Black: Consider ...Nxe4, but only after checking the trade on c6 followed by a white knight landing on b6, which gives White strong play for the pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T11:47:39.865Z"
@@ -115609,7 +115609,7 @@
     "name": "Sicilian: Richter-Rauzer, Larsen, 7.Qd2 a6",
     "scid": "B61b",
     "analysis_json": {
-      "description": "The Richter-Rauzer with 7...a6 is a modern and highly combative line where both sides often engage in a race. White typically castles queenside and launches a direct pawn storm against the Black king, while Black develops solidly and prepares a potent counterattack on the queenside. This opening leads to exceptionally sharp, double-edged positions, ideal for well-prepared, tactical players who thrive in complex and dynamic struggles.",
+      "description": "Larsen's move order puts the bishop on d7 before Black plays ...e6. It keeps Black flexible, but it leaves one question open: White can take the knight on f6, and Black then has to decide which pawn recaptures. White nearly always castles queenside, and the queen on d2 has just made room for that. Black's ...a6 prepares ...b5, with a rook coming to c8 to look down the c-file at White's king. The kings often end up on different sides, so both players attack.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -115650,8 +115650,8 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White: Castle queenside, initiate a kingside pawn storm with g4-g5, attack the f6-knight, and create threats against the black king.",
-        "Black: Prepare queenside expansion with ...b5, pressure the e4-pawn, use the c-file for counterplay with ...Rc8, and challenge White's central control."
+        "White: Castle queenside and consider Bxf6, which damages Black's pawns if the g-pawn recaptures, then use f4 and f5 to press against e6.",
+        "Black: Play ...Rc8, trade with ...Nxd4, and follow with ...b5 and ...Bc6 to put pressure on e4 and White's queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:59:37.545Z"

@@ -24091,7 +24091,7 @@
     "name": "Reti: Nimzowitsch-Larsen, 2...Bg4",
     "scid": "A06",
     "analysis_json": {
-      "description": "This variation of the Reti is a flexible, hypermodern system where White aims to control the center from the flank with the fianchettoed bishop on b2. Black's active 2...Bg4 immediately challenges White's plans by pinning the f3 knight, leading to a strategically complex game. The opening is ideal for players who enjoy subtle maneuvering, long-term planning, and understanding the dynamic tension between pieces rather than engaging in immediate, forceful pawn clashes.",
+      "description": "The Nimzowitsch-Larsen leaves the centre to Black at first and watches it from a distance with a bishop on b2. Black's reply is simple and sensible: the bishop comes out to g4 before the e-pawn moves, so it doesn't get shut in. The knight on d7 is ready to support ...e5, which would block White's bishop. White's last move, e3, lets the other bishop out, but it also means the knight on f3 is now pinned to the queen. White usually answers that by putting the bishop on e2, then castles and challenges the centre with a pawn.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -24131,8 +24131,8 @@
         "Power of the fianchettoed bishop"
       ],
       "common_plans": [
-        "White: Complete development, play for a central break with d4 or c4, and utilize the long diagonal for the Bb2.",
-        "Black: Challenge the center with ...e5, complete development, and use the g4-bishop to create structural weaknesses or gain time."
+        "White: Ask the g4-bishop a question with h3, develop with Be2 and O-O, then challenge the centre with c4 or d4.",
+        "Black: Support ...e5 with the knight on d7 to shut out the b2-bishop, or play the solid ...Ngf6 and ...e6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T10:31:18.745Z"
@@ -129497,7 +129497,7 @@
     "name": "Benoni: Classical, 8.Be2 a6",
     "scid": "A70e",
     "analysis_json": {
-      "description": "The Classical Benoni with 8.Be2 a6 ushers in a sharp and strategically complex battle, defined by the fundamental imbalance of White's central space advantage versus Black's queenside pawn majority. Black's key plan is the ...b5 pawn break, while White aims to consolidate the center and prepare the decisive e4-e5 advance. This opening is perfect for dynamic, fighting players who are comfortable with unbalanced positions and embrace long-term strategic tension over early simplification.",
+      "description": "The Benoni gives each side something different to work with. White has a strong pawn on d5 and more space in the centre. Black has an extra pawn on the queenside and a bishop on g7 that becomes powerful on the long diagonal whenever the knight on f6 moves away. With 8...a6 Black announces the plan openly: ...b5 is coming. White usually plays a4 to stop it, though castling and letting the pawn advance is possible too. White, meanwhile, dreams of pushing e5 and breaking through in the centre before Black's queenside gets moving.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -129540,8 +129540,8 @@
       ],
       "common_plans": [
         "White: Restrain Black's queenside with a4, prepare the central e4-e5 pawn break, and potentially launch a kingside attack.",
-        "Black: Execute the ...b5 pawn break to activate the queenside majority and the light-squared bishop, creating pressure on White's center.",
-        "White: Maneuver pieces to control key squares (e.g., Nd2-f1-e3/g3) to support the center and prepare for action on either flank.",
+        "Black: Execute the ...b5 pawn break to activate the queenside majority and the light-squared bishop, creating pressure on White's centre.",
+        "White: Play Nd2-c4, where the knight attacks the d6-pawn and supports the e5 push.",
         "Black: Use the fianchettoed bishop on g7 to pressure White's position along the long diagonal, often targeting the e5 square and the b2 pawn after ...b5-b4."
       ],
       "version": "1.0",
@@ -132542,7 +132542,7 @@
     "name": "Benoni: Classical, 9.O-O a6 10.a4 Bg4 11.Bf4",
     "scid": "A75",
     "analysis_json": {
-      "description": "The Classical Benoni with 11.Bf4 is a highly theoretical and strategically complex variation. White develops the light-squared bishop to an active square, putting immediate pressure on Black's central d6-pawn and eyeing the critical e5-square. This leads to a sharp, unbalanced struggle where White's central space advantage and kingside potential are pitted against Black's queenside pawn majority and dynamic counter-chances. This opening is perfect for ambitious players who thrive in complex, double-edged positions and enjoy deep strategic planning.",
+      "description": "In this Classical Benoni, White has stopped ...b5 for now with the pawn on a4, and Black has brought the bishop out to g4 to trade it for the knight on f3. That trade makes sense for Black, who has less space and is short of good squares. White's bishop on f4 looks straight at the pawn on d6, the weak point in Black's position, and helps prepare e5. If White gets that push in under good conditions, Black can be overrun. If not, Black's queenside play takes over.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -132586,8 +132586,8 @@
         "Prophylaxis against ...b5"
       ],
       "common_plans": [
-        "White: Restrain Black's queenside with moves like a4, prepare the e4-e5 pawn break to open the center, and use the space advantage to maneuver for a kingside attack.",
-        "Black: Prepare and execute the ...b5 pawn break to activate the queenside majority, challenge White's center with moves like ...Re8, and use the g4-bishop to create weaknesses in White's kingside pawn structure (e.g., via ...Bxf3)."
+        "White: Keep the pressure on d6 with the f4-bishop, avoid the trade by playing Nd2 on the way to c4, and prepare the e5 break.",
+        "Black: Play ...Bxf3 to remove a knight that supports White's e-pawn push, protect d6 with ...Qe7 before developing with ...Nbd7, then prepare ...b5 with ...Rb8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T13:04:42.436Z"

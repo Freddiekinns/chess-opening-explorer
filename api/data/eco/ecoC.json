@@ -40114,7 +40114,7 @@
       "eco_js": "Vienna Game: Paulsen Variation: 3... Nf6 4. Bg2"
     },
     "analysis_json": {
-      "description": "The Paulsen Variation of the Vienna Game sees Black actively challenge White's quiet fianchetto setup with the immediate central thrust 5...d5. This move transforms the character of the game from a slow, positional affair into a dynamic and strategically complex battle for central control. This opening is well-suited for players who enjoy fighting for the initiative and are comfortable navigating positions with central tension, where both tactical alertness and strategic understanding are required.",
+      "description": "The Paulsen is a quiet way to play the Vienna, with White's bishop tucked away on g2, but Black's 5...d5 wakes the game up at once. It comes with a trap for the player who makes it. After 6.exd5 the natural 6...Nxd5 loses a piece, because White's knight and bishop both attack d5 and only the queen defends it. Black plays 6...Nb4 instead and wins the pawn back with an extra attacker. Then both sides have open lines and easy development.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -40155,10 +40155,10 @@
         "Positional Squeeze vs. Active Counterplay"
       ],
       "common_plans": [
-        "White: Resolve the central tension with exd5, followed by d2-d4 to challenge for the center and utilize the long diagonal for the Bg2.",
-        "Black: Recapture on d5 (usually with the knight) to maintain a central presence, complete development, and use the newly opened lines for active piece play.",
-        "White: Complete development with O-O, and maneuver the Nge2 to a more active square like f4 or g3 to support the center and prepare kingside activity.",
-        "Black: Castle kingside, develop the light-squared bishop, and challenge White's control of the long diagonal, often by preparing ...f5 or rerouting the c5-bishop."
+        "White: Resolve the central tension with exd5, followed by d2-d4 to challenge for the centre and use the long diagonal for the Bg2.",
+        "Black: Meet exd5 with ...Nb4, attacking d5 a third time to win the pawn back; taking with the f6-knight straight away loses a piece.",
+        "White: For a slower game than the d4 plan, castle kingside, play d3, and tuck the king away on h1 so the c5-bishop no longer pins the f-pawn. Then push f4 to put pressure on e5 and open the f-file for the rook.",
+        "Black: Castle kingside, bring the light-squared bishop to g4, and support a knight on d5 to blunt White's bishop on g2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:18:23.374Z"
@@ -88296,7 +88296,7 @@
       "chronos": "Four knights: Spielmann variation"
     },
     "analysis_json": {
-      "description": "The Spielmann Variation is a sharp and theoretically significant line in the Four Knights Spanish. White sacrifices the bishop pair for a superior pawn structure, leading to a tactical skirmish that quickly resolves into a strategically complex middlegame. This opening is ideal for players who enjoy dynamic positions where they can leverage a central space advantage and better structure against the long-term potential of the opponent's bishop pair.",
+      "description": "The Spielmann Variation is an open line of the Four Knights Spanish in which a flurry of early captures leaves the pawns level but the position unbalanced. White gave up a bishop for the knight on c6, so Black has the two bishops but also doubled c-pawns. White's knight and rook are already active on the e-file, and Black's king is still in the middle. Black needs a move or two to get it safe. If Black manages that, the bishops make up for the damaged pawns.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -88337,8 +88337,8 @@
         "Exploiting Weaknesses"
       ],
       "common_plans": [
-        "White's Plan: Use the central space advantage (d4 pawn), develop the c1 bishop (often to b3 or g5), and pressure Black's slightly weakened pawn structure. The goal is to restrict Black's bishops and convert the structural advantage in the long run.",
-        "Black's Plan: Solidify the position with ...Be7 and ...O-O, utilize the active queen on d5 to control key squares and create counterplay, and aim to activate the bishop pair, which is a significant long-term asset."
+        "White: Use the lead in development before Black castles: Ng5 attacks the bishop on e6, and trading it leaves Black without the bishop pair and with a weak pawn on e6.",
+        "Black: Get the king safe by castling queenside or with ...Be7 and ...O-O, keep the strong queen on d5, and open the game later so that the two bishops count."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:57:55.699Z"
@@ -144927,7 +144927,7 @@
     "name": "Spanish: Closed, Smyslov, 12.Nf1 Bd7",
     "scid": "C93",
     "analysis_json": {
-      "description": "The Smyslov Variation of the Closed Ruy Lopez is a sophisticated and highly strategic system for Black. By playing 9...h6, Black prevents the annoying Bg5 pin and prepares a flexible, solid setup, leading to a game of deep maneuvering and long-term planning. This opening is perfect for patient, strategic players who excel at understanding subtle positional nuances, prophylaxis, and the art of accumulating small advantages in a complex, closed position.",
+      "description": "The Smyslov Variation is a patient way to play the Closed Ruy Lopez. Black spent a move on 9...h6 to stop White's bishop from coming to g5, then used the time that bought to put the rook on e8 and the other bishop back on f8. From there the rook looks through at White's pawn on e4. White has a little more space and is bringing a knight round from d2 to g3. Neither side is in a hurry, and much depends on when White closes or opens the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -144968,10 +144968,10 @@
         "Pawn Break Timing (c5 vs d5)"
       ],
       "common_plans": [
-        "White: Complete the knight maneuver to g3, support the center, and prepare for a potential kingside expansion with g4 or a central push with d5.",
-        "Black: Prepare the ...c5 pawn break to challenge White's center, often preceded by ...Na5 to trade off White's strong light-squared bishop.",
+        "White: Bring the knight from f1 to g3, where it protects e4 and can later jump towards Black's king, then choose between keeping the tension and gaining space with d5.",
+        "Black: Play ...Na5 to attack the bishop on b3 and clear the way for the ...c5 break against White's centre.",
         "White: Restrict Black's queenside play with a4, maintain central tension, and slowly improve piece placement for a long-term advantage.",
-        "Black: Reroute pieces to their optimal squares (e.g., Bd7-c8) to create an unbreakable defensive structure while waiting for the right moment to counterattack."
+        "Black: Play ...g6 and ...Bg7 so the bishop supports e5 and guards the king, while the rook on e8 keeps an eye on e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:12:05.659Z"

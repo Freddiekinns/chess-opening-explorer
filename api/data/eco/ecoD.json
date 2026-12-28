@@ -37129,7 +37129,7 @@
     "name": "QGA: 3.e4 Nf6 4.e5 Nd5 5.Bxc4 Nb6 6.Bb3 Nc6 7.Ne2",
     "scid": "D20r",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted leads to a dynamic and strategically complex middlegame. White seizes a significant space advantage with the e5 pawn, supported by the subtle 7.Ne2 which prepares to bolster the center with f4, while Black aims to undermine this central control with active piece play. The resulting positions are rich in plans for both sides, appealing to players who enjoy a tense fight for the initiative and understand the interplay between space and piece activity.",
+      "description": "White takes a big share of the centre in this line of the Queen's Gambit Accepted, with pawns on d4 and e5. The e5-pawn has already driven a black knight away from f6. White's own knight goes to e2 rather than f3 so that it protects d4 and leaves the f-pawn free to advance. It also makes a pin by ...Bg4 less annoying, since White can chase the bishop with f3. Black develops quickly around the pawns and tries to show that they need constant defending.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -37168,8 +37168,8 @@
         "Fight for the Initiative"
       ],
       "common_plans": [
-        "White: Solidify the center with f2-f4, complete development, and use the space advantage to launch a kingside attack, often involving the Ne2-g3 maneuver.",
-        "Black: Systematically challenge White's central pawns with moves like ...e6 and ...c5, develop the light-squared bishop to an active square (like f5), and create counterplay against the d4-pawn."
+        "White: Solidify the centre with f2-f4, complete development, and use the space advantage to launch a kingside attack, often involving the Ne2-g3 manoeuvre.",
+        "Black: Develop with ...Bf5 and ...e6, then challenge the centre with ...f6 against e5, or with ...Nb4 followed by ...c5 against d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T18:50:35.541Z"
@@ -44535,7 +44535,7 @@
     "name": "QGA: Janowski-Larsen, 6.h3 Bh5 7.Nc3 Nbd7 8.O-O",
     "scid": "D25q",
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Accepted leads to a strategically rich and complex middlegame. Black's early ...Bg4-h5 maneuver establishes a persistent pin, creating long-term pressure on White's central setup. The game revolves around White's attempts to neutralize this pin and use their space advantage, while Black aims to complete development and challenge the center with a timely ...c5 break. This opening is ideal for patient, strategic players who enjoy maneuvering and planning over immediate tactical clashes.",
+      "description": "This is a calm line of the Queen's Gambit Accepted. Black gives the pawn back but gets the light-squared bishop out before playing ...e6, so it isn't stuck behind its own pawns. From h5 the bishop pins White's knight on f3 to the queen. White has a little more space and hopes to push a pawn to e4. Black has easy development and will challenge White's pawn on d4 with ...c5 or ...e5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -44576,9 +44576,9 @@
       ],
       "common_plans": [
         "White: Prepare a central push with d4-d5 or expand on the kingside with g2-g4 to challenge the h5-bishop.",
-        "Black: Complete development with ...Be7 and ...O-O, then challenge White's center with the ...c5 pawn break.",
-        "White: Reroute the queen to e2 to unpin the f3-knight and connect the rooks.",
-        "Black: Use the pin to create tactical possibilities and hinder White's coordination."
+        "Black: Complete development with ...Be7 and ...O-O, then challenge White's centre with the ...c5 pawn break.",
+        "White: Break the pin with Be2, so that the f3-knight can move freely and the e3-e4 push becomes easier to prepare.",
+        "Black: Put the bishop on d6 instead and prepare ...e5, using the pin on the f3-knight to increase the pressure on d4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:30:26.557Z"
@@ -129244,7 +129244,7 @@
     "name": "Gruenfeld: Russian, Alekhine, 8.e5 b5 9.Qb3 Nfd7",
     "scid": "D97j",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Defense leads to exceptionally sharp and double-edged positions. White's aggressive central push with 8.e5 is immediately challenged by Black's queenside expansion, creating a dynamic imbalance where tactical precision is paramount. This opening is perfect for well-prepared, tactical players who enjoy complex, concrete battles and are not afraid to fight for the initiative from the very first moves.",
+      "description": "This is a very sharp corner of the Grünfeld. White has chased the knight away from f6 and has a pawn on e5 that takes space, while Black has pushed the b-pawn to gain time on White's queen. White's most direct idea is to push on to e6, which breaks up the pawns around Black's king. Black wants to hit back with ...c5 before White has finished developing. A slow move from either side can be costly.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -129286,10 +129286,10 @@
         "Queen Activity"
       ],
       "common_plans": [
-        "White: Solidify the center with Be3 and f4, develop pieces to support the e5-pawn, and seek a kingside attack.",
-        "Black: Undermine White's center with the ...c5 pawn break, develop queenside counterplay, and pressure the e5-pawn.",
-        "White: Use the space advantage to restrict Black's pieces and create threats before Black can consolidate.",
-        "Black: Exploit the slightly exposed position of White's queen on b3 to gain time for development and counter-attack."
+        "White: Push e5-e6 at once to break up the pawns around Black's king, or play Be3 first to support d4.",
+        "Black: Undermine White's centre with the ...c5 pawn break, develop queenside counterplay, and pressure the e5-pawn.",
+        "White: Advance h4-h5 to open the h-file against Black's castled king before the queenside play gets going.",
+        "Black: Gain time on White's queen with ...Nc6-a5, or play ...Nb6 to clear the way for ...Be6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:53:41.543Z"

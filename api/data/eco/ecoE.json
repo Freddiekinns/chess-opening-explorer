@@ -11748,7 +11748,7 @@
     "name": "Blumenfeld: 5.Bg5 exd5",
     "scid": "E10p",
     "analysis_json": {
-      "description": "This variation of the Blumenfeld Gambit is a sharp, double-edged line where White immediately creates tactical problems with the 5.Bg5 pin. The game quickly departs from quiet strategic waters, leading to a complex and dynamic struggle where initiative and calculation are key. This opening is perfect for aggressive, tactical players who are comfortable navigating unbalanced positions and are not afraid to engage in a theoretical battle from the outset.",
+      "description": "The Blumenfeld is Black's attempt to break up White's centre by offering the b-pawn. White declines here and pins the knight on f6 instead, and Black takes on d5 to open things up. After White recaptures, the pawn on d5 cramps Black, and White would like to support it with e4. Black has more pawns on the queenside and hopes to push them forward, with a bishop on the long diagonal behind them. Both sides have something to play for.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -11789,10 +11789,10 @@
         "Dynamic pawn structures"
       ],
       "common_plans": [
-        "White: After 6.cxd5, White aims to solidify the center, often with e3 or e4, and use the pin to create threats against Black's king.",
-        "Black: Break the pin with ...h6, followed by developing pieces to challenge White's center and create counterplay on the queenside.",
-        "White: Develop pieces to control the d-file and target the d6 pawn, which often becomes a long-term weakness.",
-        "Black: Complete development, often fianchettoing the light-squared bishop to b7 to pressure White's center and long diagonal."
+        "White: Recapture with cxd5 and aim for e4 to build a strong centre, using the pin on the f6-knight to stop Black from attacking those pawns.",
+        "Black: Question the bishop with ...h6. If White takes on f6, the queen recaptures and Black has the two bishops, which can work with a queenside pawn advance.",
+        "White: Challenge the queenside pawns with a4, attacking b5, and aim to bring a knight to c4 if the b-pawn moves on.",
+        "Black: Complete development, often fianchettoing the light-squared bishop to b7 to pressure White's centre and long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:51:47.350Z"
@@ -40155,7 +40155,7 @@
     "name": "Nimzo-Indian: Leningrad, Main Line, 7.e3",
     "scid": "E31b",
     "analysis_json": {
-      "description": "The Leningrad Variation of the Nimzo-Indian is a sharp and theoretically demanding system where White immediately creates central tension with d5. This leads to a complex, double-edged struggle reminiscent of Benoni structures, where both sides fight for the initiative. It is best suited for well-prepared, strategic players who are comfortable navigating intricate positions and understand the nuances of pawn structure and piece activity.",
+      "description": "The Leningrad Variation takes the Nimzo-Indian away from its quieter paths. White pinned the knight on f6 early, then answered ...c5 by pushing the d-pawn to d5 to gain space. Black usually takes the knight on c3, which leaves White with doubled c-pawns, and closes the centre with ...e5. That gives White the two bishops and more room on the kingside, but the pawn on c4 can't easily be protected by another pawn. With 7.e3 White starts to bring out the remaining pieces.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -40196,8 +40196,8 @@
         "Bishop Pair vs. Damaged Pawn Structure"
       ],
       "common_plans": [
-        "White: Solidify the center, prepare the e4 break, and use the space advantage for a kingside attack.",
-        "Black: Resolve the central tension with ...exd5 or damage White's structure with ...Bxc3+, followed by queenside counterplay."
+        "White: Once Black has taken on c3 and played ...e5, play f3 to stop the pawn going on to e4, then develop with Bd3 and Ne2. If Black chases the bishop back to g3 with ...g5, use h4 to attack that pawn.",
+        "Black: Play ...Bxc3+ to double White's c-pawns and close the centre with ...e5, then make the c4-pawn a long-term target; ...g5 breaks the pin when it's safe."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:54:42.940Z"
@@ -44020,7 +44020,7 @@
     "name": "Nimzo-Indian: Classical, Noa, Exchange, 6.Bg5 h6 7.Bh4 c5",
     "scid": "E35",
     "analysis_json": {
-      "description": "This variation of the Nimzo-Indian is a sharp and theoretically demanding battle where Black immediately challenges White's central control with the move 7...c5. The resulting positions are highly dynamic and double-edged, often leading to open files and complex tactical skirmishes. This line is perfect for ambitious players who enjoy fighting for the initiative from the outset and are comfortable navigating complex, concrete variations.",
+      "description": "This is one of the sharpest lines of the Classical Nimzo-Indian. White's bishop pins the knight on f6 to the queen, and Black answers by hitting the centre with 7...c5 instead of defending quietly. Black often follows with ...g5 and ...Ne4, putting real pressure on White's knight on c3. White's king is still in the centre and the kingside pieces haven't moved, so White has to be careful. If White gets through the opening safely, Black's loose pawns can become targets.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -44061,9 +44061,9 @@
         "Isolated Queen's Pawn Structures"
       ],
       "common_plans": [
-        "White: Play dxc5 to open the position, followed by developing with e3, Nf3, and 0-0 to consolidate the d4-pawn and exploit the pin.",
+        "White: Play dxc5 to leave Black with an isolated d-pawn, then e3 and Nge2, so the second knight backs up the one on c3 when Black attacks it with ...Ne4 and ...Qa5.",
         "Black: Create immediate counterplay against d4, often resolving the pin with ...g5 or exchanging on c3 to disrupt White's structure.",
-        "White: Maintain pressure on the kingside and try to prove that Black's pawn thrusts (...h6, ...c5, sometimes ...g5) have created long-term weaknesses.",
+        "White: After ...g5 and Bg3, use h4 to attack Black's loosened kingside pawns.",
         "Black: Develop pieces rapidly to active squares (...Nc6, ...Qa5) to challenge White's central grip and prevent consolidation."
       ],
       "version": "1.0",

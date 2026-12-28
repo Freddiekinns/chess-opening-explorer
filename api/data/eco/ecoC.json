@@ -20213,7 +20213,7 @@
       "icsbot": "Grigoriev Variation, French "
     },
     "analysis_json": {
-      "description": "The Grigoriev Variation of the MacCutcheon is a fiercely sharp and double-edged battleground where White sacrifices material to shatter Black's kingside and create a menacing passed pawn. Black accepts the challenge, gaining counter-attacking chances along the open g-file against the exposed White king. This opening is tailor-made for audacious, tactical players who revel in complex, unbalanced positions where precise calculation and seizing the initiative are the keys to survival and victory.",
+      "description": "The Grigoriev Variation is among the wildest lines of the French. White has swapped the dark-squared bishop for a knight, and in the process a pawn has reached g7, one step from promotion. White's queen now protects that pawn and attacks the one on h4. Black's rook on g8 stops the pawn for the moment, but the king is stuck in the middle with little cover. Black will usually round up the g7-pawn in time, so the question is what White can achieve before that.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -20256,8 +20256,8 @@
         "Passed Pawn Promotion Race"
       ],
       "common_plans": [
-        "White aims to support the g7-pawn, often with a rook lift (Rh1-h3-g3), and continue the assault on the Black king before Black can consolidate.",
-        "Black focuses on controlling the g-file with the rook, developing pieces rapidly (e.g., ...Be7, ...Nc6) to generate counterplay against White's center and king, and blockading or eliminating the g7-pawn."
+        "White: Win the h4-pawn back with Rxh4, unless Black's bishop guards it from e7 or f6. Develop with Nf3 and O-O-O, and use the h-file while Black is busy with the g7-pawn.",
+        "Black: Play ...Qf6 or ...Be7 and ...Bf6 to surround the g7-pawn, take it with the rook, and develop with ...Nc6 to hit the d4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T22:45:03.873Z"
@@ -30491,7 +30491,7 @@
     "name": "French: Winawer, 6...Ne7 7.Nf3 Bd7 8.a4",
     "scid": "C19k",
     "analysis_json": {
-      "description": "The Winawer with 8.a4 is a highly strategic and complex system where White seeks to cement a long-term space advantage. By playing a4, White clamps down on Black's queenside counterplay (...b5) and prepares to challenge the light squares, often with Ba3. This opening leads to a tense, maneuvering game where understanding pawn structures and long-term plans is paramount, making it ideal for patient, strategic players who enjoy slowly suffocating their opponents.",
+      "description": "White takes the calm, positional route against the Winawer French here. The a-pawn's advance makes room for the dark-squared bishop on a3 and stops Black from settling a piece on a4. Black's bishop on d7 already looks at the pawn, though, so White has to be ready to defend it. White has more space and the two bishops. Black has the simpler targets, the doubled pawns on the c-file, and usually attacks them with the queen and knights.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -30533,10 +30533,10 @@
         "Restricting queenside expansion"
       ],
       "common_plans": [
-        "White: Place the light-squared bishop on a3 to pressure d6, control the center, and slowly build an attack on the kingside.",
-        "Black: Play ...Qa5 to pressure the a4 and c3 pawns, followed by maneuvering pieces to challenge White's central control, often via the ...f6 break.",
-        "White: Use the a-pawn to fix Black's queenside and create an outpost on b5 for a knight.",
-        "Black: Reroute the b8-knight (e.g., ...Na6-c7) or the e7-knight to challenge key squares and prepare to undermine White's center."
+        "White: Place the dark-squared bishop on a3 to press on c5 and the diagonal towards f8, then develop with Be2 or Bd3 and castle.",
+        "Black: Play ...Qa5 to hit the c3-pawn and the pawn on a4, and add ...Nbc6. Later, ...f6 challenges the e5-pawn.",
+        "White: Defend with Bd2 or Qd2, and if the queenside opens use the b-file with Rb1 against the b7-pawn.",
+        "Black: Trade on d4 to open the c-file, or close the game with ...c4, which restricts White's light-squared bishop and leaves the a4-pawn to be attacked. The drawback is that White's other bishop then gets an open diagonal from a3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T23:34:22.463Z"
@@ -75759,7 +75759,7 @@
     "moves": "1. e4 e5 2. Nf3 Nc6 3. c4 Nf6 4. Nxe5",
     "name": "Dresden Opening: The Goblin",
     "analysis_json": {
-      "description": "The Dresden Opening: The Goblin is a highly speculative and aggressive gambit designed to immediately create tactical chaos. By sacrificing a knight on e5, White aims to disrupt Black's coordination and build a powerful pawn center, hoping to overwhelm an unprepared opponent with a sudden attack. This opening is perfect for audacious, creative players who thrive on complications and are willing to take significant risks for the initiative.",
+      "description": "The Goblin is a joke-like gambit in which White gives up a knight for a pawn on the fourth move. White then pushes the central pawns, hoping to chase Black's knights around the board while Black tries to untangle. It can be unpleasant to face in a fast game, but it isn't sound. If Black takes the knight, stays calm and develops, the extra piece should win. White's best hope is that Black loses time or gives the piece back badly.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -75800,10 +75800,10 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "For White, the primary plan is to use the central pawn majority (d4, e5) to cramp Black's position and open lines for a decisive attack, justifying the initial material sacrifice.",
-        "White aims for rapid development to support the central pawns and maintain pressure, preventing Black from consolidating their extra piece.",
-        "For Black, the goal is to survive the initial onslaught, carefully untangle their pieces, and neutralize White's initiative, often by returning some material at the right moment.",
-        "Black seeks to trade pieces to simplify the position, aiming for an endgame where their material advantage will be the deciding factor."
+        "White: Push d4 to hit the knight after ...Nxe5, then e5 to chase the other one. The aim is to keep Black's pieces on awkward squares.",
+        "White: Develop with Nc3 and Bd3 behind the pawns and castle quickly. Avoid trades, since every one makes Black's extra piece count for more.",
+        "Black: Take with ...Nxe5. When the d-pawn attacks the knight, drop it back to g6, then pin White's other knight with ...Bb4 to weaken the pawn centre.",
+        "Black: Hit the pawns with ...c5 before they advance further, trade pieces, and castle. The extra knight then decides."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:47:39.568Z"
@@ -84197,7 +84197,7 @@
       "icsbot": "Rosenthal Variation, Three Knights "
     },
     "analysis_json": {
-      "description": "The Steinitz-Rosenthal Variation is a sharp and ambitious line for White against Black's fianchetto setup in the Three Knights. By thrusting the knight to d5, White immediately seeks the initiative and creates tactical complications, aiming to disrupt Black's development. This opening is well-suited for aggressive, tactical players who enjoy seizing space and launching early attacks, while Black must play precisely to neutralize the central pressure and steer the game towards a more balanced middlegame.",
+      "description": "Black has chosen a fianchetto set-up in the Three Knights, and White answers by leaving the pawn on d4 alone and jumping into the centre with the knight. From d5 it makes the f6-square awkward for Black, especially if White adds a bishop on g5. White will usually win the d4-pawn back in a few moves. Black's bishop on g7 will help defend the kingside and support the d4-pawn in the meantime, so the position is close to balanced.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -84238,10 +84238,10 @@
         "Fianchetto Defense"
       ],
       "common_plans": [
-        "White: Develop the light-squared bishop to c4 or b5 to increase pressure, support the d5 knight, and prepare a kingside attack.",
-        "Black: Complete the fianchetto with ...Bg7, challenge the d5-knight with ...Nf6, and play ...d6 to solidify the center.",
-        "White: Castle quickly and use the open e-file and active pieces to target Black's potential kingside weaknesses.",
-        "Black: Seek to trade off White's strong d5-knight to relieve pressure and aim for a solid, playable middlegame."
+        "White: Play Bg5 to attack the queen and exploit the weak f6-square. If Black blocks with a knight or the bishop on e7, win the d4-pawn back.",
+        "Black: Complete the fianchetto with ...Bg7, challenge the d5-knight with ...Nf6, and play ...d6 to solidify the centre.",
+        "White: Wait to take back on d4 until Black's c6-knight has gone to e7, because an early Nxd4 loses a piece once Black's bishop is on g7. Then play Qd2 and castle.",
+        "Black: Challenge the d5-knight with ...Bg7 and ...Nce7, so that a trade leaves Black free to develop the other knight and castle."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:36:35.493Z"
@@ -88170,7 +88170,7 @@
       "eco_js": "Four Knights Game: Spanish Variation, Classical Variation, Marshall Gambit"
     },
     "analysis_json": {
-      "description": "The Marshall Gambit is a sharp and aggressive line within the Rubinstein Variation where Black sacrifices the e-pawn to seize the initiative. This opening leads to a dynamic, tactical battle where Black's rapid development and attacking chances provide compensation for the material deficit. It is perfectly suited for players who thrive on the attack, are comfortable with unbalanced positions, and excel at calculating sharp variations.",
+      "description": "Black gives up the e-pawn in the Marshall Gambit to get ahead in development. Castling has cleared the e-file for the rook, and Black's knight on d4 and bishop on c5 are already well placed. White is a pawn up, but the knight on e5 will be chased and White's king is still in the centre. The usual reaction is to bring the knight back to d3 or f3 and castle as soon as possible. With good play the extra pawn and Black's activity roughly balance out.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -88212,8 +88212,8 @@
         "Compensation"
       ],
       "common_plans": [
-        "Black's Plan: Play ...Re8 to pressure the e-file and the knight on e5. Use the development lead to launch a quick attack on White's king, often involving the ...d5 pawn break to open the center.",
-        "White's Plan: Consolidate the extra pawn by completing development, primarily by castling with 7. O-O. Neutralize Black's initiative by exchanging pieces, defending carefully, and aiming to convert the material advantage in the endgame."
+        "Black: Hit the centre with ...d5 or ...Re8 to open the e-file before White has castled, and use the d4-knight to tie White down. If Nd3 attacks the c5-bishop, drop it back to b6 first.",
+        "White: Retreat with Nd3, hitting the c5-bishop, then gain space with e5 and castle. Giving the pawn back to finish development is often wise."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T10:57:23.165Z"
@@ -146792,7 +146792,7 @@
     "name": "Spanish: Closed, Breyer, Main Line, 15.a4 c5 16.d5 c4",
     "scid": "C95o",
     "analysis_json": {
-      "description": "The Breyer Defense with 16...c4 leads to one of the most strategically complex and nuanced positions in the Ruy Lopez. Black establishes a firm clamp on the queenside, aiming for slow expansion, while White retains a space advantage and often seeks to organize a kingside attack. This opening is ideal for patient, strategic players who excel at long-term planning, maneuvering, and understanding the subtleties of a locked pawn structure.",
+      "description": "This is a main line of the Breyer, one of the most respected defences to the Ruy Lopez. The centre has just closed, with White's pawn on d5 and Black's on c4, so neither side can attack quickly there. Black's last move clears the c5-square for a knight. White has more space and usually probes on the a-file first, tying Black to the b5-pawn before turning to the kingside. It's a slow, manoeuvring game that rewards patience and good piece placement.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -146833,10 +146833,10 @@
         "Prophylactic Play"
       ],
       "common_plans": [
-        "White: Initiate a kingside attack, often involving the f2-f4 pawn break and maneuvering pieces towards the black king.",
-        "Black: Solidify the queenside with ...a5, followed by a ...b4 expansion to create counterplay and restrict White's pieces.",
-        "White: Prepare the b2-b3 pawn break to challenge Black's c4-pawn and open lines on the queenside.",
-        "Black: Re-route the knight from d7 to f8 to bolster kingside defense and prepare to challenge White's central control."
+        "White: Attack on the kingside with Nh2 and f4, or with Bg5 and Qd2, once Black's pieces are tied to the queenside.",
+        "Black: Put a knight on c5, where it's hard to dislodge and hits the a4-pawn and the d3-square. Then play ...Rb8 and move the b7-bishop back to c8, so that the rook helps defend b5.",
+        "White: Build up on the a-file with Be3, Ra3 and Qe2, so that a trade on b5 leaves the rooks in control of the open file.",
+        "Black: Play ...h5 to hold up White's kingside play, and bring the f8-bishop to g7 or e7 to cover the squares around the king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:22:24.599Z"
@@ -149923,7 +149923,7 @@
     "name": "Spanish: Closed, Chigorin, 13...Nc6 14.Nb3",
     "scid": "C99l",
     "analysis_json": {
-      "description": "The Chigorin Variation of the Closed Ruy Lopez is a cornerstone of classical chess, leading to profoundly strategic and complex middlegames. Both sides engage in a deep maneuvering battle, with White aiming to use a central space advantage while Black seeks counterplay on the queenside and against the d4-pawn. This opening is perfect for patient, strategic players who thrive on long-term planning and understanding subtle positional nuances.",
+      "description": "The Chigorin is one of the oldest and most trusted ways to defend the Closed Ruy Lopez. The pawns on the c-file have been traded, which gives Black an open file, while White keeps the strong pair of pawns on d4 and e4. White's knight has gone to b3, where it guards the d4-pawn but can become a target. Black usually chases it with the a-pawn. White has a little more space and hopes to turn it into an attack once the centre is settled.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -149963,10 +149963,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Utilize the central space advantage, often preparing the d5 pawn break or a kingside attack with a rook lift (Re1-e3).",
+        "White: Play d5 to gain space and drive the c6-knight away, then develop with Be3 or Bd2 and swing the pieces towards the kingside.",
         "Black: Generate queenside counterplay with ...a5-a4 to harass White's pieces and create weaknesses.",
-        "Both sides engage in complex knight maneuvers (e.g., White's Nb3-d2-f1-g3, Black's Nc6-b8-d7) to control key squares and improve their pieces.",
-        "Black aims to maintain pressure on White's center, particularly the d4 pawn, and may prepare the ...f5 pawn break."
+        "Black: Play ...Bd7 and ...Rfc8 to double on the open c-file, and use ...Nb4 to chase the bishop from c2 when it helps.",
+        "Black: Keep the pressure on the d4-pawn. If White closes the centre, hop to a5 or b4 with the knight and later break with ...f5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T09:41:07.381Z"

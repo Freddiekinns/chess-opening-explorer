@@ -66994,5 +66994,65 @@
     "verdict": "fixed",
     "contentHash": "5ca30e5f8d4eb04e",
     "notes": "Plan 1 had White castle kingside behind a g4-g5 storm, and plan 4 claimed a knight on c7 presses on e4; plan 3 was generic."
+  },
+  "r1bqkb1r/ppppp1pp/2n2n2/8/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq - 1 5": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "edc77414174b1ecb",
+    "notes": "Overview said Black attacks d4 'instead of resolving the tension'; plans spoke of an open f-file and dislodging the knight without the replies (...e5, ...Ne5). Plans lacked prefixes."
+  },
+  "r1b1kb1r/1pqp1ppp/p3pn2/8/3nP3/2NBB3/PPP2PPP/R2Q1RK1 w kq - 0 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "8cc854470a675e22",
+    "notes": "Overview gave White the bishop pair; after 9.Bxd4 both sides still have both bishops. The main follow-up ...Bd6 or ...Bc5 was missing."
+  },
+  "rnbqk1r1/ppp2pP1/4p3/3p4/1b1P2Qp/2N5/PPP2PP1/R3KBNR b KQq - 1 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "601b55c04d321ff4",
+    "notes": "Overview was brochure copy and spoke of an exposed White king; plan 1 used a rook lift where Rxh4 is simply the move; plan 2 lacked a concrete follow-up (...Qf6, ...Rxg7)."
+  },
+  "r1bq1rk1/pppp1ppp/5n2/2b1N3/B2nP3/2N5/PPPP1PPP/R1BQK2R w KQ - 1 7": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "c649804d563da3ff",
+    "notes": "Overview was brochure copy; plan 2 recommended 7.O-O as the way to keep the extra pawn, but 7.Nd3 hits the c5-bishop first. Plans lacked standard prefixes."
+  },
+  "r2qrbk1/1b1n1p1p/p2p1np1/1p1Pp3/P1p1P3/2P2NNP/1PB2PP1/R1BQR1K1 w - - 0 17": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "f4670f48b876953a",
+    "notes": "Overview was brochure copy; plan 2 (...a5 then ...b4) is not the standard plan, which is ...Nc5; plan 4 sent the knight to f8, where Black's own bishop stands."
+  },
+  "r1b2rk1/2q1bppp/p1np1n2/1p2p3/3PP3/1N3N1P/PPB2PP1/R1BQR1K1 b - - 2 14": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "ef05102b0cf0fcbc",
+    "notes": "Overview was brochure copy; plan 3 sent the b3-knight back through d2 to g3 and the c6-knight through b8, which is not the plan here."
+  },
+  "rnbqk2r/pp2bpp1/3ppn1p/8/3NP1PP/2N5/PPP2P2/R1BQKB1R w KQkq - 1 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "9ad46421b85ca06c",
+    "notes": "Overview was brochure copy ('solid and respected method'); plan 3 was vague. Plan 1 did not mention the need for Rg1 or Qf3 before g5."
+  },
+  "rn1qk2r/pp1bnppp/4p3/2ppP3/P2P4/2P2N2/2P2PPP/R1BQKB1R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "19b856cadbf7de25",
+    "notes": "Plan 1 put the light-squared bishop on a3 (that square is dark); Black's idea of ...Qa5 with ...Bxa4 was missing."
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/4N3/2P1P3/8/PP1P1PPP/RNBQKB1R b KQkq - 0 4": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "c08a4880fbb7eddf",
+    "notes": "Overview and plans treated the sacrifice as sound; the engine gives Black almost three pawns' advantage after 4...Nxe5. Plans now say what each side does."
+  },
+  "r1bqkbnr/pppp1p1p/2n3p1/3N4/3pP3/5N2/PPP2PPP/R1BQKB1R b KQkq - 1 5": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "6d85545a2529f5a4",
+    "notes": "Overview was brochure copy; plans 1 and 3 aimed at a vague kingside attack and missed Bg5, the point of the line."
   }
 }

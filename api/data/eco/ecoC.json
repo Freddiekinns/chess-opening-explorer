@@ -12229,7 +12229,7 @@
     "name": "French: Tarrasch, Closed, Leningrad, 9.O-O Bd7",
     "scid": "C06f",
     "analysis_json": {
-      "description": "The Leningrad variation of the French Tarrasch is a complex and strategically rich system where both sides pursue clear, opposing plans. White leverages a central space advantage to prepare a kingside attack, while Black aims to undermine the white center, particularly the d4 pawn, and generate counterplay on the queenside. This opening is perfect for resilient, strategic players who enjoy maneuvering and executing long-term plans in a tense, closed position.",
+      "description": "The Leningrad system gives the French Tarrasch a slower, more closed character. Black's knight has gone to b6 instead of staying on d7, so that it can support queenside play and leave room for the bishop. White's pawns on d4 and e5 give a clear space advantage, and most of White's pieces point at the kingside. Black has no easy way to break the centre and usually advances the a-pawn to gain ground on the other wing. White stands better.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -12271,8 +12271,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Control the center, play f2-f4 to support the e5 pawn, maneuver the knight from e2 to g3 to support a kingside attack, and restrict Black's queenside counterplay.",
-        "Black: Pressure the d4 pawn with ...Nb6 and ...f6, expand on the queenside with ...a6 and ...b5, and challenge White's light-squared control, often by trading the light-squared bishops."
+        "White: Bring the d2-knight to f3 and the other one to g3 or f4, support e5 with f4 or Re1, and build an attack on the kingside.",
+        "Black: Advance ...a5 and ...a4 to gain queenside space, use ...Nb4 to hit the d3-bishop, and trade the light-squared bishops with ...Bb5 if possible."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T21:37:16.967Z"
@@ -93556,7 +93556,7 @@
       "icsbot": "Lange Variation, Evans Gambit "
     },
     "analysis_json": {
-      "description": "The Lange Variation is a sharp and highly tactical response to the Evans Gambit Declined, where both sides immediately enter a complex battle. White's pawn grab on e5 creates an imbalance, aiming for a lasting initiative at the cost of developmental harmony, while Black's unusual ...Nh6 development prepares to challenge White's central knight and secure the kingside. This opening is perfect for audacious, tactical players who thrive in double-edged positions and are not afraid of early complications.",
+      "description": "White has pushed past with the b-pawn and grabbed the pawn on e5, but it isn't as good as it looks. Black's knight on a5 attacks the bishop on c4, and the other knight has come to h6 to guard f7. Black is also ready to attack the knight on e5 with the d-pawn. White can push the d-pawn, which opens an attack on the knight on h6 and leads to a flurry of captures, but Black comes out better. White does best to retreat the bishop calmly, with a slightly worse but playable game.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -93597,10 +93597,10 @@
         "Knight Outposts"
       ],
       "common_plans": [
-        "White aims to support the e5-knight with d4, attack the f7-pawn, and use the b5-pawn to cramp Black's queenside.",
-        "Black seeks to undermine White's center with ...d6, complete development, and generate counterplay against White's exposed king position.",
-        "White often tries to trade the Na5 knight to relieve queenside pressure and solidify their space advantage.",
-        "Black looks to reposition the Nh6 to f5 or g8 to aid in defense or attack, while trying to exploit the awkward placement of White's knight on e5."
+        "White: Drop the attacked bishop back to e2, the soundest move. If Black plays ...Bd4, answer with Nc4. If Black then takes that knight, don't recapture at once but play c3, which hits the d4-bishop and wins the piece back.",
+        "Black: Play ...d6 to attack the e5-knight. If White takes the h6-knight, take the e5-knight in return, when Black's development is no worse.",
+        "White: The sharp try is d4, meeting ...d6 with Bxh6. After more captures White gets several pawns for a piece and Black's king is exposed, but Black is better.",
+        "Black: Take on c4 when the bishop has no good retreat, castle quickly, and use the b6-bishop against d4 and f2."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:18:01.264Z"
@@ -97752,7 +97752,7 @@
       "icsbot": "Mestel Variation, Italian "
     },
     "analysis_json": {
-      "description": "The Mestel Variation is a sharp and aggressive line against the Classical Italian, where White's early 6. Bg5 aims to disrupt Black's development and seize the initiative. This move immediately puts pressure on Black's queen and often leads to complex, tactical middlegames where White fights for a space advantage and attacking chances. It suits players who enjoy dynamic positions and are not afraid to enter sharp, theoretical battles early in the game.",
+      "description": "Black's queen sits on e7 in this old line of the Italian Game to give the pawn on e5 solid support. White's bishop move to g5 attacks the queen and asks an awkward question. If Black blocks with the pawn, the kingside is a little loose and the knight loses its best square. If Black blocks with the knight, it is pinned. White has a strong centre and can gain more space with the d-pawn. Black's position is cramped but hard to break open.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -97793,8 +97793,8 @@
         "Provoking Weaknesses"
       ],
       "common_plans": [
-        "White: Push d5 to gain space and attack the Nc6 knight, develop pieces quickly to support the center, and use the g5-bishop to create pins and pressure.",
-        "Black: Respond to immediate threats (e.g., with ...Nf6), challenge White's center, reroute the c6-knight if attacked, and complete development to neutralize White's initiative before counterattacking."
+        "White: Push d5 to chase the c6-knight and gain space, castle, and use a4 to bother the b6-bishop.",
+        "Black: Block with ...Nf6 or ...f6, hold the e5-pawn with ...d6, and castle. If White's d-pawn chases the c6-knight, it can drop back to d8 and, once ...f6 has been played, settle on f7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:37:24.251Z"

@@ -29,7 +29,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
     useOpeningSearch('overlay');
   const inputRef = useRef<HTMLInputElement>(null);
   const openOpening = useOpenOpening();
-  const { pathname } = useLocation();
+  const { key: visit } = useLocation();
 
   const close = useCallback(() => {
     reset();
@@ -54,13 +54,15 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
   // The bottom tab bar paints above this overlay and stays tappable, so a tab
   // can navigate while search is open. Close on that navigation, or the overlay
   // sits over the page that just loaded and the tabs read as dead. Keyed on the
-  // path alone: re-running when `open` flips would close the overlay on open.
-  const pathRef = useRef(pathname);
+  // visit, not the path: on the board home page, leaving an opening only changes
+  // the hash. The ref is there because re-running when `open` flips would close
+  // the overlay on open.
+  const visitRef = useRef(visit);
   useEffect(() => {
-    if (pathRef.current === pathname) return;
-    pathRef.current = pathname;
+    if (visitRef.current === visit) return;
+    visitRef.current = visit;
     if (open) close();
-  }, [pathname, open, close]);
+  }, [visit, open, close]);
 
   const select = (opening: OpenableOpening, from: 'search' | 'surprise' = 'search') => {
     close();

@@ -59,7 +59,7 @@ is about 22 kB heavier), and it cannot be tried in production first.
   Back, sharing and reload work. Share adds the open tab to it
   (`hooks/useShareLink.ts`): a phone gets its share sheet, a computer a copy.
   The path and canonical stay `/`. Analytics strips it: a line can come from
-  someone's pasted game.
+  someone's pasted game. A hash whose first move can't be played is home.
 - **One position is one small request**, `/api/openings/position/:key`, through
   `usePosition`. Videos and studies wait for their tab. The first screen asks
   for nothing: `virtual:home-board` holds the start position and the picks.
@@ -68,7 +68,8 @@ is about 22 kB heavier), and it cannot be tried in production first.
 - **Practice carries a short opening on to the learner's fourth move**
   (`lib/practiceLine.ts`): many openings are one move for their side. Opponents
   play what is most played at the learner's level, the learner's side what
-  players over 2200 do. The opening's own page still practises its bare line.
+  players over 2200 do. The opening's own page still practises its bare line. A
+  switch of sides gets a new line, so practice starts again at Watch.
 - **Anything that opens an opening uses `useOpenOpening`**, which plays it on
   the board on `/` and goes to its page elsewhere.
 - **The first screen is for choosing where to go**, so it holds little: search,

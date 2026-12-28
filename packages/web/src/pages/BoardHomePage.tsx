@@ -248,7 +248,7 @@ const BoardHomePage: React.FC = () => {
   };
   const [kind, setKind] = useState<string | null>(null);
   const [searching, setSearching] = useState(false);
-  const { isSaved, toggleWithToast, toast } = useRepertoireToast();
+  const { toggleWithToast, toast } = useRepertoireToast();
   const { repertoire } = useRepertoire();
 
   const pick = (chosen: Pick, from: 'pick' | 'other' | 'surprise') => {
@@ -267,14 +267,21 @@ const BoardHomePage: React.FC = () => {
     url.hash = encodeLine({ sans: line.slice(0, ply), side, tab: opening ? tab : undefined });
     void share(url.href, opening ? `${opening.name} on ${SITE_NAME}` : SITE_NAME);
   };
+  // By position, not by FEN: 271 openings share their board with another page,
+  // and may have been saved from that one, under its name.
+  const savedAs = opening
+    ? repertoire.find((entry) => positionKey(entry.fen) === positionKey(opening.fen))
+    : undefined;
   const save = (chosen: BoardOpening) =>
-    toggleWithToast({
-      fen: chosen.fen,
-      name: chosen.name,
-      eco: chosen.eco,
-      moves: chosen.moves,
-      complexity: levelLabel(chosen.style_profile),
-    });
+    toggleWithToast(
+      savedAs ?? {
+        fen: chosen.fen,
+        name: chosen.name,
+        eco: chosen.eco,
+        moves: chosen.moves,
+        complexity: levelLabel(chosen.style_profile),
+      }
+    );
 
   // --- Practice: the opening page's own, on this page's board.
   const canPractise = !!opening && sansFromMoves(opening.moves).length >= 2;
@@ -310,7 +317,10 @@ const BoardHomePage: React.FC = () => {
 
   // The line practice plays, worked out when it opens. Not again when the level
   // is changed inside it: that would swap the line under the learner.
-  const practiceSide = state.practiceSide ?? side;
+  // A switch of sides needs a line of its own, and is kept for the next time.
+  const [pickedSide, setPickedSide] = useState<{ fen: string; side: Side } | null>(null);
+  const practiceSide =
+    pickedSide && pickedSide.fen === openingFen ? pickedSide.side : (state.practiceSide ?? side);
   const [drill, setDrill] = useState<(PracticeLine & { from: string }) | null>(null);
   const drillFrom = `${openingFen} ${practiceSide}`;
   const drillBand = useRef(band);
@@ -466,6 +476,7 @@ const BoardHomePage: React.FC = () => {
                 panelSlot={phone ? null : practiceSlot}
                 next={drillNext}
                 initialSide={practiceSide}
+                onSideChange={(next) => setPickedSide({ fen: opening.fen, side: next })}
                 onPlans={
                   opening.common_plans.length > 0
                     ? () => {
@@ -624,7 +635,7 @@ const BoardHomePage: React.FC = () => {
                 onPlay={play}
                 onBackTo={(to, san) => go([...line.slice(0, to), ...(san ? [san] : [])])}
                 onPlan={setPlan}
-                saved={!!opening && isSaved(opening.fen)}
+                saved={!!savedAs}
                 onSave={save}
                 onShare={sharePosition}
                 onFullPage={() => trackEvent('board_full_page')}

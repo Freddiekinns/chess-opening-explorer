@@ -225,7 +225,9 @@ const OutOfBook: React.FC<
   const leftAt = lastNamed ? lastNamed.ply : 0;
   // The move that left, which can be some way before the last one.
   const left = line[leftAt] && numbered(leftAt, line[leftAt]);
-  const instead = (lastNamed?.view?.result.moves ?? []).slice(0, 3);
+  const instead = (lastNamed?.view?.result.moves ?? [])
+    .filter((move) => move.san !== line[leftAt])
+    .slice(0, 3);
   return (
     <>
       <div className={styles.head}>

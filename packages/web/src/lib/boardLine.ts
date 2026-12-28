@@ -33,6 +33,10 @@ export function encodeLine({ sans, side, tab }: BoardLine): string {
  */
 export const isBoardAtStart = (hash: string) => /^#(white|black)$/.test(hash);
 
+/** The twenty moves a game can begin with. */
+const FIRST_MOVE = /^([a-h][34]|N[acfh]3)$/;
+
+/** A hash that doesn't start with a move is another site's (`#_=_`), not a line. */
 export function decodeLine(hash: string): BoardLine {
   let text = hash.replace(/^#/, '');
   try {
@@ -48,7 +52,7 @@ export function decodeLine(hash: string): BoardLine {
   const sans = tokens
     .filter((token) => !isSide(token))
     .map((token) => (token === 'OO' ? 'O-O' : token === 'OOO' ? 'O-O-O' : token));
-  return { sans, side, ...(tab && { tab }) };
+  return { sans: FIRST_MOVE.test(sans[0] ?? '') ? sans : [], side, ...(tab && { tab }) };
 }
 
 /** "1. e4 c5 2. Nf3" → ["e4", "c5", "Nf3"]. */

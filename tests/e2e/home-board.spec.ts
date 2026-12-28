@@ -202,6 +202,46 @@ test.describe('phone', () => {
     await expect(page.getByRole('dialog', { name: 'Search openings' })).toBeVisible();
   });
 
+  test('Back after a search is home, not the search again', async ({ page }) => {
+    await page.goto(HOME);
+    await page.getByPlaceholder('Search by name or moves').tap();
+    const search = page.getByRole('dialog', { name: 'Search openings' });
+    await search.getByRole('textbox').fill('french');
+    await search
+      .getByRole('button', { name: /French Defense/ })
+      .first()
+      .tap();
+    await expect(page).toHaveURL(/#e4-e6-d4-d5-black$/);
+    await page.goBack();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pick an opening to explore');
+    await expect(search).toBeHidden();
+    // Nor does passing through with the keyboard open it; Enter does.
+    await page.getByPlaceholder('Search by name or moves').focus();
+    await expect(search).toBeHidden();
+    await page.keyboard.press('Enter');
+    await expect(search).toBeVisible();
+  });
+
+  test('long saved names leave room for every way on', async ({ page }) => {
+    await page.addInitScript(() => {
+      const name = "Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation";
+      const fen = 'rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0';
+      const saved = [1, 2, 3, 4].map((n) => ({
+        fen: `${fen} ${n}`,
+        name,
+        eco: 'D41',
+        moves: '1. e4 e6',
+        savedAt: n,
+      }));
+      localStorage.setItem('chess-repertoire', JSON.stringify(saved));
+    });
+    await page.setViewportSize({ width: 360, height: 640 });
+    await page.goto(HOME);
+    const browse = (await page.getByRole('button', { name: /^Browse all/ }).boundingBox())!;
+    const nav = page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
+    expect(browse.y + browse.height).toBeLessThanOrEqual((await nav.boundingBox())!.y);
+  });
+
   test("Share opens the phone's share sheet with the opening and its link", async ({ page }) => {
     await page.addInitScript(() => {
       navigator.share = async (data) => {

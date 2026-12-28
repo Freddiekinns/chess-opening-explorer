@@ -20831,7 +20831,7 @@
     "name": "Alekhine: Modern, Larsen, 5.Nxe5 g6 6.Bc4 c6 7.O-O",
     "scid": "B04i",
     "analysis_json": {
-      "description": "This variation of the Alekhine Defense leads to a strategically complex and nuanced game. White enjoys a space advantage and a well-placed knight on e5, while Black adopts a solid, hypermodern setup, aiming to control the long diagonal with a fianchettoed bishop. The game is less about immediate tactical fireworks and more about long-term maneuvering, making it ideal for strategic players who appreciate subtle positional battles and the fight for central control.",
+      "description": "Black has invited White's knight to e5 and now builds a small fortress around it. The c-pawn props up the knight on d5, the bishop is coming to g7, and there's nothing in Black's camp for White to attack. White has more space and has already castled. Still, that proud knight on e5 will soon be challenged, and White has to decide whether to exchange it or step back to f3. This is one of the calmer corners of the Alekhine, with a small edge for White.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -20871,8 +20871,8 @@
         "Prophylactic play and piece maneuvering"
       ],
       "common_plans": [
-        "White: Support the e5 knight with moves like c4 or f4. Develop pieces to control the center, often with Nc3, Re1, and looking for a kingside attack or pressure on the queenside.",
-        "Black: Complete the fianchetto with ...Bg7 and castle. Challenge White's center with moves like ...b5 (to harass the c4 bishop) or eventually ...e6. Maneuver the d5 knight and seek counterplay on the long diagonal and against White's d4 pawn."
+        "White: Put a rook on e1 to press on e7, and be ready to retreat the knight to f3 to avoid exchanges that would ease Black's game.",
+        "Black: Play ...Bg7 and castle, then challenge the e5-knight with ...Nd7. Gain queenside space with ...b5, which hits the bishop on c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:25:31.564Z"
@@ -27460,7 +27460,7 @@
       "ct": "Lion Defense, Anti-Philidor"
     },
     "analysis_json": {
-      "description": "The Lion Claw Gambit is a sharp and aggressive counter-gambit where Black sacrifices a central pawn to seize the initiative and open lines. This opening leads to highly tactical and dynamic positions, ideal for players who thrive on creating immediate threats and are comfortable playing for compensation rather than material. It's a fighting defense that aims to punish any passivity from White.",
+      "description": "The Lion usually crouches behind its pawns. This time it bites. Black offers the d-pawn to bring the bishop to c5 with an attack on White's queen, which came out to d4 a little early. The obvious reply, pushing e5 to hit the knight, is a mistake: the bishop comes to c5 all the same, the queen must run, and Black takes the bishop on c4. White gets a knight in return, but the king is caught in the middle. Taking the pawn is better, and then the game is balanced, with an extra pawn for White against faster development for Black.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -27505,7 +27505,7 @@
       ],
       "common_plans": [
         "Black's Plan: After 8.exd5 Bc5, Black aims for rapid development with ...O-O and ...Qb6, creating threats against White's exposed queen and weak pawns to generate a decisive attack.",
-        "White's Plan: White must carefully consolidate the extra pawn, complete development, and neutralize Black's initiative. Key goals include trading pieces to relieve pressure and steering the game towards a technically winning endgame."
+        "White: Take with 8.exd5 and answer 8...Bc5 with Qd3. If Black checks on e7, block with the queen, since a trade takes the sting out of the attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:01:36.254Z"
@@ -112199,7 +112199,7 @@
     "name": "Sicilian: Sozin, Benko, 7.Ndb5",
     "scid": "B57f",
     "analysis_json": {
-      "description": "The Sozin-Benko variation with 7.Ndb5 is a sharp and aggressive line where White immediately creates tactical problems by placing a knight deep into Black's territory. The game revolves around White's pressure on the d6-pawn and the c7-square, versus Black's attempts to generate counterplay against White's extended pieces and central control. This opening leads to complex, double-edged positions ideal for players who thrive on initiative and tactical calculation.",
+      "description": "The queen on b6 is meant to be a nuisance: it hits the knight on d4 and makes White find a home for it. Most players retreat to b3. With 7.Ndb5 White goes forward instead, hoping that the queen, not the knight, turns out to be the piece in the way. If Be3 comes next, the queen has to move again. Black can chase the knight with ...a6, but White won't have lost any time by then. The game settles down to a normal Sicilian, with a slight pull for White.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -112239,8 +112239,8 @@
         "Attack on the f7-square"
       ],
       "common_plans": [
-        "White aims to support the b5-knight with a3, pressure the d6-pawn, and leverage the Bc4 for a kingside attack.",
-        "Black seeks to challenge the b5-knight with ...a6, generate queenside counterplay, and eventually break in the center with ...e6 and ...d5."
+        "White: Attack the queen with Be3. If ...a6 drives the b5-knight back to d4, Black has spent just as many moves.",
+        "Black: Play ...a6 to send the knight back, move the queen to a5 when the bishop attacks it, and set up with ...e6 and ...Be7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:41:17.463Z"
@@ -133360,7 +133360,7 @@
     "name": "Sicilian: Scheveningen, Keres, 6...Nc6 7.g5 Nd7 8.Be3 Be7",
     "scid": "B81t",
     "analysis_json": {
-      "description": "The Keres Attack against the Sicilian Scheveningen is a fiercely aggressive system where White immediately challenges Black's kingside with 6.g4. This opening leads to sharp, double-edged positions where tactical accuracy and a feel for the initiative are paramount. It is perfectly suited for aggressive, tactical players who enjoy complex battles and are not afraid to take calculated risks to seize control of the game.",
+      "description": "White's g-pawn has done its first job by chasing the knight from f6. The Keres Attack is feared because it gains space and time together, and because Black hasn't even castled yet. More pawns can follow the first one up the board while White's king goes to the queenside. Black's pieces are developed but cramped, and the bishop on e7 stares at the pawn on g5 without being able to win it. White is clearly better here, so Black needs to find counterplay before the attack arrives.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -133403,8 +133403,8 @@
       "common_plans": [
         "White: Continue the kingside assault with h4, Rg1, and Bg2, often castling queenside to support the attack and remove the king from the danger zone.",
         "Black: Prepare a central break with ...d5 to challenge White's control, or launch a queenside counterattack with ...a6 and ...b5.",
-        "White: Restrain Black's counterplay on the queenside and in the center while methodically building pressure against the black king.",
-        "Black: Maneuver the Nd7 knight to a more active square (e.g., f8 or b6) and challenge White's space advantage, often by playing ...h6."
+        "White: Put the queen on d2 and a rook on d1 to press against the d6-pawn, which makes ...d5 harder to arrange.",
+        "Black: Castle, then exchange knights on d4 to ease the cramp. After that push ...a6 and ...b5, with the d7-knight ready to go to c5 or e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:27:12.700Z"

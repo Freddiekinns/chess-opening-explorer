@@ -33041,7 +33041,7 @@
     "name": "Queen's Indian: Old Main Line, 9.Qxc3 f5 10.Rd1",
     "scid": "E19g",
     "analysis_json": {
-      "description": "The Old Main Line of the Queen's Indian is a battleground for deep strategic minds. Black's characteristic 9...f5 creates a Stonewall-like structure, aiming for solid control of the e4-square and potential kingside play, while White's 10.Rd1 is a refined move preparing to challenge Black's central grip, typically by supporting the e2-e4 pawn break. The resulting game is a complex maneuvering struggle, ideal for patient players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "This old main line of the Queen's Indian turns on one square, e4. Black's bishop on b7 and the pawn on f5 both guard it, and White would love to push a pawn there. After the early exchange of knights the position is simple enough to understand and still hard to win for either side. The rook on d1 stands behind the d-pawn, making a push to d5 more of a threat. Black's set-up is sturdy, with few weaknesses to aim at.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -33083,10 +33083,10 @@
         "Prophylaxis against central breaks"
       ],
       "common_plans": [
-        "White's primary plan is to prepare and execute the e2-e4 pawn push to open the center and challenge Black's setup, often preceded by moves like b3 and Bf1.",
+        "White: Play Ne1 to offer an exchange of the light-squared bishops. Then develop with Be3 before using f3 to prepare e4.",
         "Black focuses on cementing control over the e4 square with moves like ...Bf6, ...d6, and ...Qe7, while preparing for counterplay on the kingside or challenging White's space advantage.",
-        "Both sides maneuver their pieces to optimal squares, probing for weaknesses before committing to a decisive plan.",
-        "A key theme is the trade of Black's light-squared bishop for a knight, after which Black must carefully control the light squares, especially e4."
+        "White: Develop the last bishop to f4 and play h4 to stop Black gaining space on the kingside with ...g5.",
+        "Black: Put the bishop on f6 to face White's queen on c3, and plant the other one on e4 as a blockade."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:16:04.925Z"
@@ -75881,7 +75881,7 @@
       "ct": "King's Indian Defense, Averbakh Variation"
     },
     "analysis_json": {
-      "description": "This variation leads to a sharp and dynamic struggle, deviating from typical King's Indian or Benoni patterns. By exchanging on c5, White opens the position, aiming to exploit a space advantage and pressure the weak d6-square. Black accepts a potentially weak pawn structure in exchange for immediate piece activity and clear counter-attacking chances, often on the queenside. This opening is perfect for tactical players who enjoy open positions and fighting for the initiative from the very beginning.",
+      "description": "The Averbakh usually leads to a closed game, but by taking on c5 White opens it at once. For the moment White is a pawn up. Black gets it back easily, most often by bringing the queen to a5, where it attacks the knight on c3 and then collects on c5. What's left looks a lot like a Sicilian: White's pawns on c4 and e4 hold the centre, and Black has the half-open c-file and a fine bishop on g7. White has slightly more space but no real advantage to speak of.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -75922,8 +75922,8 @@
         "White's central space"
       ],
       "common_plans": [
-        "White: Solidify the center, control the d-file, and pressure the d6-pawn. Develop an attack using the space advantage, often with f2-f4.",
-        "Black: Recapture on c5 (e.g., with Qa5), generate queenside counterplay with ...a6 and ...b5, and use active pieces to challenge White's control."
+        "White: After 7...Qa5, block with Bd2 and develop with Nf3. Gain time on the queen by bringing the bishop to e3 once it has taken on c5.",
+        "Black: Play 7...Qa5 and recapture with ...Qxc5. Then develop with ...Nc6 and ...Bg4, and fight for the d4-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:15:58.924Z"
@@ -81127,7 +81127,7 @@
     "name": "King's Indian: Saemisch, 5...Na6",
     "scid": "E80b",
     "analysis_json": {
-      "description": "The 5...Na6 variation of the Saemisch King's Indian is a flexible and strategic sideline where Black prepares to challenge White's formidable pawn center. Instead of immediate kingside development, Black's plan revolves around the ...c5 pawn break, often leading to complex, Benoni-like structures. This opening is ideal for patient, strategic players who enjoy maneuvering and creating queenside counterplay against a space disadvantage.",
+      "description": "Against the Sämisch, Black usually castles without thinking. Here the knight goes to a6 first, a small waiting move with a clear aim: it supports ...c5, and if White takes that pawn the knight can take back. White has the sturdiest centre in the King's Indian, with the pawn on f3 holding everything together, and normally castles queenside and attacks. Black looks for play on the other wing and accepts having less room. White stands a little better, but Black can delay castling and give White nothing to aim at yet.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -81167,9 +81167,9 @@
         "Transposition to Benoni structures"
       ],
       "common_plans": [
-        "Black: Prepare and execute the ...c5 pawn break, often supported by ...Rb8 and ...b5, to undermine White's center.",
-        "White: Solidify the center with Be3, Qd2, and O-O-O, then launch a kingside pawn storm with g4-g5 to attack the Black king.",
-        "Black: Maneuver the Na6 to c7 or b4 to increase pressure on the queenside and center.",
+        "Black: Prepare and execute the ...c5 pawn break, often supported by ...Rb8 and ...b5, to undermine White's centre.",
+        "White: Solidify the centre with Be3, Qd2, and O-O-O, then launch a kingside pawn storm with g4-g5 to attack the Black king.",
+        "Black: Manoeuvre the Na6 to c7 or b4 to increase pressure on the queenside and centre.",
         "White: Restrain Black's queenside ambitions with moves like a3 and b4, securing the c4-pawn and clamping space."
       ],
       "version": "1.0",
@@ -98123,7 +98123,7 @@
     "name": "King's Indian: 7.O-O Nbd7 8.Re1 c6 9.Bf1 Re8",
     "scid": "E95k",
     "analysis_json": {
-      "description": "The Classical Main Line of the King's Indian Defense is a battleground of profound strategic complexity. White builds a formidable space advantage in the center, while Black creates a flexible, resilient setup, preparing to counter-attack on the kingside or challenge White's center with a timely pawn break. This opening leads to tense, maneuvering games ideal for strategic players who enjoy long-term planning and are comfortable navigating dynamic, double-edged positions.",
+      "description": "The usual King's Indian is a race, but this version is more patient. Black's rook has come to e8 and looks through the e5-pawn at White's pawn on e4. If Black exchanges on d4, that pawn suddenly needs defending. White has got ready for it with the rook on e1 and the bishop tucked back on f1, out of its way. So both sides wait and improve their positions, wondering who will change the centre first. White can do it by pushing d5, which shuts out Black's rook and gives a pleasant space advantage.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -98168,9 +98168,9 @@
         "Prophylactic Maneuvering"
       ],
       "common_plans": [
-        "White: Advance with d5 to close the center and launch a queenside attack with c5 and b4.",
-        "Black: Prepare the ...f5 pawn break to initiate a kingside attack, often at the cost of material.",
-        "White: Maintain central tension, restrict Black's pieces, and slowly build pressure on all fronts.",
+        "White: Advance with d5 to close the centre and launch a queenside attack with c5 and b4.",
+        "Black: Exchange on d4, bring the d7-knight to c5 and gang up on the e4-pawn. Play ...a5 to keep the knight there.",
+        "White: Keep the tension with h3, which stops ...Ng4, and Rb1, which prepares b4.",
         "Black: Play ...exd4 to open the position, followed by queenside expansion with ...a6 and ...b5."
       ],
       "version": "1.0",

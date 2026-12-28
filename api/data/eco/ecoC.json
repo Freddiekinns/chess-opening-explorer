@@ -173204,7 +173204,7 @@
     "moves": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 Bb7 7. Ng5 d5",
     "src": "chessGraph",
     "analysis_json": {
-      "description": "The Shannon Gambit is a sharp and highly tactical response within the Ruy Lopez, where Black meets White's aggressive 7.Ng5 with the central thrust 7...d5. This gambit leads to wild, double-edged positions where Black often sacrifices a pawn and king safety for a powerful initiative and a direct attack. It is perfectly suited for audacious, tactical players who thrive in chaos and are comfortable navigating complex, calculative variations.",
+      "description": "White's knight goes to g5 to attack f7, an old idea from the Italian Game that works less well here. Black simply blocks with the d-pawn, and with the bishop on b7 already in place the sacrifice makes good sense. If White takes the pawn, Black's knight jumps to d4 and goes for the bishop on b3. White has moved the same knight twice and has nothing else in play beyond that bishop. Black is slightly better, so White players should think twice about 7.Ng5.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -173246,8 +173246,8 @@
         "Counterattack"
       ],
       "common_plans": [
-        "For Black: Use active pieces and open lines to launch a swift attack against the white king, often involving the black king marching to the center or queenside for safety. The primary goal is to leverage the initiative to force a win or regain the sacrificed material with interest.",
-        "For White: Consolidate the material advantage, neutralize Black's immediate threats, and trade pieces to simplify the position. The main plan is to survive the initial onslaught and convert the extra pawn in the resulting endgame."
+        "Black: Meet 8.exd5 with 8...Nd4, planning to take the b3-bishop and win back the pawn on d5 with the f6-knight.",
+        "White: Take on d5, then give the pawn back calmly with d3 and develop with Nc3. Trying to hold on to everything gives Black an attack."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T11:48:14.398Z"

@@ -127809,7 +127809,7 @@
     "name": "Benoni: Four Pawns, 9.Be2 Bg4 10.O-O Nbd7 11.h3 Bxf3 12.Bxf3 Re8",
     "scid": "A68m",
     "analysis_json": {
-      "description": "This line of the Benoni Four Pawns Attack leads to a sharp, strategically complex battle. White leverages a massive central space advantage to prepare a kingside attack, while Black aims to undermine White's center and create queenside counterplay, primarily through the ...b5 pawn break. The exchange on f3 defines the middlegame, giving White a strong bishop but also clarifying Black's counter-attacking plans against the e4-pawn, making it ideal for dynamic players who thrive in unbalanced positions.",
+      "description": "This is a classic Benoni battle. White has a big pawn centre on d5, e4 and f4 and would love to push the e-pawn, while Black has just put a rook on e8 to stop that. Black has also traded the light-squared bishop for a knight, which solves the problem of a cramped position and removes a piece that supports e5. White's two bishops could become strong if the game opens. Black's counterplay is on the queenside, where there are three pawns against two.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -127850,8 +127850,8 @@
         "Queenside Expansion"
       ],
       "common_plans": [
-        "White: Use the space advantage to launch a kingside attack, often with g2-g4. Maintain control of the center and restrict Black's counterplay. Use the d5 pawn as a permanent wedge.",
-        "Black: Create queenside counterplay with the ...a6 and ...b5 pawn break. Target the e4 pawn and the d5-pawn's base. Reposition the knight from d7 to b6 or f8 to support the attack on the center."
+        "White: Gain space with g4 to chase the knight from f6, but time it well, because each advance also loosens White's king. The main central aim is e5.",
+        "Black: Advance on the queenside with ...c4 and support it with ...Rc8. The knight on d7 can then go to c5, where it attacks e4. The slower plan is ...a6 and ...b5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:39:24.064Z"
@@ -146718,7 +146718,7 @@
       "chronos": "Dutch-Indian, Alekhine variation"
     },
     "analysis_json": {
-      "description": "The Alekhine Variation of the Nimzo-Dutch is a subtle and highly strategic system where Black provokes White with an early check before retreating the bishop. This maneuver aims to slightly misplace White's pieces, leading to a complex positional battle centered around control of the key e4-square. This opening is perfect for patient, strategic players who excel at maneuvering, understanding pawn structures, and fighting for long-term advantages in closed positions.",
+      "description": "Black gives a check with the bishop and then calmly steps back. It looks like a lost move, but the bishop White put on d2 to block the check isn't ideally placed there: it blocks the queen's view of d4 and may have to move again. That small gain is the whole point of the line, which carries Alekhine's name. The position otherwise is a normal Dutch, in which Black controls e4 with the f-pawn and can still choose between a Stonewall and a more flexible set-up.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -146758,8 +146758,8 @@
         "Pawn Structure Transformation"
       ],
       "common_plans": [
-        "Black's Plan: Solidify control over the e4 square, often transitioning into a Stonewall-like setup with ...d5. Maneuver pieces to prepare for a potential kingside attack or a central break.",
-        "White's Plan: Utilize the powerful g2-bishop to pressure Black's structure. Control the e5-square, often as an outpost for a knight, and seek a space advantage on the queenside with moves like b4 and a4."
+        "Black: Castle and set up a Stonewall with ...d5 and ...c6, which gives the knight on f6 a strong square on e4.",
+        "White: Develop with Nf3 and castle, then answer the Stonewall with Bf4, since the bishop controls e5 from there. Add Qc2 and Nc3 to contest the e4-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:31:11.215Z"
@@ -153292,7 +153292,7 @@
     },
     "isEcoRoot": true,
     "analysis_json": {
-      "description": "The Ilyin-Zhenevsky Variation is a strategically complex and ambitious system against the Classical Dutch. Black's signature move 7...Qe8 prepares to challenge the center with ...e5 and often launches a direct kingside attack by transferring the queen to h5. This opening leads to a tense, maneuvering game where Black seeks attacking chances while White aims to restrain Black's plans, control the critical e5-square, and generate counterplay on the queenside or in the center. It is ideal for strategic players who enjoy long-term planning and are comfortable navigating double-edged positions.",
+      "description": "Black's queen move to e8 is the trademark of this line of the Classical Dutch. Black hopes to push the e-pawn at the right moment, and the queen can swing across to h5, close to White's king. White's reply is calm: a small pawn move that lets the other bishop out to b2, where it adds weight to the fight for e5. White has the more comfortable game, because Black's plans take time to carry out. Still, Black's attacking ideas are easy to understand and can be dangerous if White drifts.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -153334,10 +153334,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "Black's Plan: Prepare and execute the ...e6-e5 pawn break. Transfer the queen to the kingside (usually ...Qh5) to initiate an attack, often supported by a pawn storm (...g5-g4).",
-        "White's Plan: Control the e5-square with moves like b3 and Bb2. Create queenside pressure with a4-a5. Prepare a central break with e2-e4 at an opportune moment.",
-        "Black's Plan: Reposition the f6-knight to support the attack or control central squares, for example via ...Nh5 or ...Ne4.",
-        "White's Plan: Maintain king safety and neutralize Black's attacking threats before launching decisive action in the center or on the queenside."
+        "Black: Support the ...e5 push with ...Nc6 first, because at once it loses a pawn. The push gains space and opens the diagonal for the bishop on c8. Otherwise play ...Qh5 and build up against White's king.",
+        "White: Develop with Bb2 to add cover to the centre. If Black pushes the e-pawn too early, trade there and win the pawn with the knight. If the push is well prepared, jump in with Nd5 to attack the bishop on e7 and the pawn on c7.",
+        "Black: Put a knight on e4 with ...Ne4 to trade a piece and ease the lack of space, then bring the bishop to f6.",
+        "White: Prepare e4 with Qc2 or Re1. Opening the centre is the best answer to an attack on the wing, and Black's pawn on e6 can become a target."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:20:39.782Z"

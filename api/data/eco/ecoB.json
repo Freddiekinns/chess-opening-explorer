@@ -22375,7 +22375,7 @@
     "name": "Alekhine: Modern, Main Line, 8.Nc3 O-O 9.Be3 Nc6",
     "scid": "B05t",
     "analysis_json": {
-      "description": "This main line of the Alekhine Defense leads to a strategically rich and complex struggle. White leverages a significant space advantage granted by the advanced e-pawn, while Black adopts a hypermodern strategy, aiming to systematically undermine and attack White's broad center. The resulting positions are tense and double-edged, requiring a deep understanding of pawn structures and central control, making it ideal for versatile players who enjoy a deep strategic fight.",
+      "description": "In this main line of the Alekhine, White has the space and Black has the targets. Black let the knight be chased from f6 to d5 and then to b6 in order to tempt White's pawns forward, and now has all the minor pieces out, ready to attack them. The bishop on g4 matters here, because swapping it for the knight on f3 would weaken White's hold on d4. White usually acts in the centre before that pressure builds up.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -22415,10 +22415,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White aims to consolidate the center, often with h3, and use the space advantage to launch a kingside attack or achieve a favorable endgame.",
-        "Black's primary plan is to challenge White's center, typically by exchanging on d4 (exd4) or preparing the ...d5 pawn break to dissolve White's central control.",
-        "White may play for a central pawn push with d5, trying to cramp Black's position and create an attack.",
-        "Black often repositions the b6-knight to d7 to support the center and prepares to challenge White's e5-pawn with moves like ...f6."
+        "White: Play b3 first to protect the c4-pawn, so that ...Bxf3 followed by ...Nxc4 doesn't win it. Only then ask the g4-bishop to decide with h3.",
+        "Black: Attack the head of the chain with ...dxe5, or play ...d5 to hit the c4-pawn and make White decide between c5 and an exchange.",
+        "White: Open the centre with 10.exd6 cxd6 11.d5, hitting the c6-knight while White's pieces are ready for open lines.",
+        "Black: Take on f3 when that leaves the c4-pawn undefended, so that ...Nxc4 wins it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:33:32.050Z"
@@ -27089,7 +27089,7 @@
       "ct": "Pterodactyl Defense, Western"
     },
     "analysis_json": {
-      "description": "The Pterodactyl Defense, Siroccopteryx variation, is a sharp and provocative line where Black immediately challenges White's central control with a flank pawn and an early queen check. This opening leads to unbalanced and highly tactical positions, steering the game away from quiet, strategic waters. It is ideal for creative and aggressive players who enjoy disrupting their opponent's plans from the outset and are comfortable navigating complex, double-edged situations.",
+      "description": "The Siroccopteryx is an offbeat Pterodactyl line, in which Black combines a bishop on g7 with an early queen check from a5. After the exchange on d4 the position looks like a Sicilian, except that Black's queen is already out and White's bishop is on c4. The queen can do real damage, because from c5 it would attack the bishop and the knight on d4 at the same time, so White should block the check with care. If White is careful, it becomes a target.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -27132,8 +27132,8 @@
         "Active Queen Play"
       ],
       "common_plans": [
-        "Black: Use the queen to create threats and disrupt White's coordination, often targeting the e4-pawn. Complete development with ...Nc6 and ...Nf6, leveraging the long diagonal for the fianchettoed bishop.",
-        "White: Respond to the check calmly (e.g., with c3 or Nc3), complete development, and castle. Aim to exploit the exposed position of the black queen to gain time and use the central space advantage to build an attack."
+        "Black: If White blocks with the knight, play ...Qc5, which attacks the c4-bishop and the d4-knight together and wins a piece. If White blocks with the c-pawn, develop with ...Nc6 and ...Nf6 instead.",
+        "White: Block the check with c3, which also gives the d4-knight solid support. Then castle quickly and gain time by attacking the queen, for example with Nb3 while it stands on a5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:59:29.875Z"
@@ -33763,7 +33763,7 @@
     "name": "Pirc: Austrian, 5...c5 6.Bb5+ Bd7 7.e5 Ng4 8.Bxd7+",
     "scid": "B09v",
     "analysis_json": {
-      "description": "This line of the Austrian Attack represents one of the sharpest and most theoretically demanding battlegrounds in the Pirc Defense. White's aggressive central expansion with f4 and e5 is met by Black's immediate counter-challenge, leading to a volatile, double-edged struggle. The game's character is defined by a race for the initiative, where tactical precision is paramount, making it ideal for audacious players who enjoy navigating complex, chaotic positions.",
+      "description": "This is one of the sharpest corners of the Pirc. White has raced forward with pawns to f4 and e5, and Black has hit back at once with ...c5 and a knight jump to g4. White has just taken the bishop on d7, so Black must recapture, usually with the queen. Several pawns and pieces soon come under attack at the same time, and one slip by either player can be costly. It is a line where knowing the first few moves helps a lot.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -33805,10 +33805,10 @@
         "The fight for the d4 and e5 squares"
       ],
       "common_plans": [
-        "White: Solidify the center, often with h3 to challenge the Ng4, and launch a decisive kingside attack using the open f-file.",
-        "Black: Recapture on d7 (with either Queen or Knight, leading to different plans) and immediately organize counterplay against White's extended center, particularly the d4-pawn.",
-        "White: Control key light squares and restrict Black's fianchettoed bishop.",
-        "Black: Exploit any weaknesses created by White's pawn advances and aim for a queenside initiative to distract from the kingside pressure."
+        "White: Once Black recaptures, chase the g4-knight with h3 or gain space with d5, and keep the centre together long enough to castle.",
+        "Black: Recapture with ...Qxd7, which leaves the b8-knight free to develop, and then go after White's centre with ...cxd4 and ...dxe5.",
+        "White: Use d5 to keep the b8-knight out of c6 and to stop Black piling up on d4.",
+        "Black: If White attacks the g4-knight with the h-pawn while the d-pawn is still on d4, reply ...cxd4, which attacks the c3-knight. If White takes on g4, Black takes on c3."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:35:57.423Z"

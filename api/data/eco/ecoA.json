@@ -124973,7 +124973,7 @@
     "name": "Benoni: Saemisch, 8.Bg5 O-O 9.Nge2",
     "scid": "A65o",
     "analysis_json": {
-      "description": "The Saemisch Variation with 9.Nge2 is a highly strategic and ambitious system for White against the Benoni. White builds a formidable pawn center and prepares a slow-burning kingside attack, often involving a pawn storm with g4-g5. Black must play with precision, generating counterplay on the queenside with the typical ...a6 and ...b5 pawn break before White's central control and kingside pressure become decisive. This opening leads to a complex, double-edged struggle where long-term strategic planning is paramount.",
+      "description": "White sets up the Benoni in Saemisch style, with the pawn on f3 holding e4 firmly and the bishop on g5 pinning the knight on f6 to the queen. The knight goes to e2 because f3 is taken. White has a strong centre and can build up for a kingside attack without hurrying. Black can't afford to sit still, and looks for play on the queenside, where there is an extra pawn, and along the half-open e-file.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -125014,10 +125014,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White's primary plan is a slow-building kingside attack, often involving Qd2, O-O-O, and the g4-g5 pawn push to open lines against the Black king.",
-        "Black's counter-strategy revolves around creating queenside play with the ...a6 and ...b5 pawn break, aiming to undermine White's center and create threats.",
-        "A key struggle is over the e5 square and the d5 pawn. White seeks to maintain a firm grip, while Black constantly probes these central points to generate counterplay.",
-        "White often repositions the knight from e2 to g3 to support the kingside attack and control the f5 and h5 squares."
+        "White: Build a kingside attack with Qd2 and O-O-O, then push g4 and h4 to open lines against Black's king.",
+        "Black: Prepare ...b5 with ...a6 and ...Rb8 to get the queenside majority moving. White often plays a4 to slow this down.",
+        "Black: Ask the g5-bishop a question with ...h6, then use the half-open e-file with ...Re8 and bring a knight to e5 with ...Nbd7-e5.",
+        "White: Move the e2-knight to g3, which frees the f1-bishop to develop and adds control of the h5-square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T10:08:36.299Z"
@@ -145113,7 +145113,7 @@
     "name": "Dutch: Leningrad, Main Line, 7.Nc3 c6 8.b3 Na6",
     "scid": "A88",
     "analysis_json": {
-      "description": "The Leningrad Dutch with 7...c6 and 8...Na6 is a highly strategic and complex system, blending the kingside fianchetto of the King's Indian with the characteristic Dutch f5-pawn. The game revolves around a deep, long-term struggle for central control, particularly the critical e4 and e5 squares. This opening is perfect for sophisticated, strategic players who enjoy maneuvering, understanding subtle pawn structures, and building up pressure for a decisive middlegame break.",
+      "description": "In this branch of the Leningrad Dutch, Black takes time to get the queenside in order before acting in the centre. The pawn on c6 covers d5, and the knight on a6 stays clear of the c8-bishop while heading for c7. Black's big aim is to play ...e5, which would claim a full share of the centre next to the f5-pawn. White's small pawn move b3 protects c4 and lets the bishop come to b2, where it helps to hold that advance back.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -145155,10 +145155,10 @@
         "Queenside pressure vs. Kingside attack"
       ],
       "common_plans": [
-        "White: Develop the queen's bishop to b2 to pressure e5, control the center, and prepare queenside expansion with a2-a4.",
-        "Black: Prepare and execute the central ...e5 pawn break, often supported by ...Qe8.",
-        "Black: Maneuver the knight from a6 to c7 to bolster the center and support a potential ...b5 push.",
-        "White: Restrain Black's plans by controlling the e4-square and rerouting pieces (e.g., Ne1-d3) to fortify the center."
+        "White: Play Bb2 to add pressure on e5, then Re1 and e4 to open the centre before Black has finished developing.",
+        "Black: Prepare the central ...e5 break with ...Qc7 or ...Qe8.",
+        "Black: Manoeuvre the knight from a6 to c7 to bolster the centre and support a potential ...b5 push.",
+        "White: Once Bb2 has been played, gain space with d5, and reroute the f3-knight with Ng5 or Nd4 to look at the hole on e6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T14:22:23.361Z"
@@ -152812,7 +152812,7 @@
     "name": "Dutch: Ilyin-Zhenevsky, Winter, 8...Ne4",
     "scid": "A97",
     "analysis_json": {
-      "description": "This variation of the Ilyin-Zhenevsky system is a sharp, provocative, and dynamic response to White's standard setup. Black's 8...Ne4 immediately challenges White for central control, placing a knight on a powerful outpost and forcing the game into complex, double-edged territory. This opening is ideal for aggressive and tactical players who enjoy seizing the initiative and are comfortable navigating sharp, imbalanced positions where concrete calculation is paramount.",
+      "description": "The Ilyin-Zhenevsky is the classical way to play the Dutch, with a small pawn centre and kingside ambitions. White has just put a rook on e1 to prepare the e4 push, and Black answers by planting a knight on that very square. White can exchange it, but then a black pawn lands on e4 and drives White's own knight away from f3. What happens to that advanced pawn often decides who comes out better.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -152853,10 +152853,10 @@
         "Provocative Play"
       ],
       "common_plans": [
-        "Black: Support the Ne4 knight, often with ...d5, and prepare a kingside attack with ...Qh5. Trading the knight on c3 to disrupt White's pawn structure is a key idea.",
-        "White: Challenge and eliminate the Ne4 knight with moves like Qc2, f3, or a direct capture. Prepare the e2-e4 pawn break to open the center and seize the initiative.",
-        "Black: Aim for the thematic ...e6-e5 pawn break to liberate the position and challenge White's d4-pawn.",
-        "White: Develop queenside pressure with moves like Rb1 and b4 to create a second front and exploit Black's slightly extended structure."
+        "Black: Swing the queen to g6 or h5 to look at White's king, and save ...d5 for after White has taken on e4. Until White has a queen on c2, trading on c3 doubles White's pawns.",
+        "White: Challenge the knight with Qc2, or take it with Nxe4. Once Black recaptures, the f3-knight goes to d2 and joins the g2-bishop in attacking the e4-pawn.",
+        "Black: Develop with ...Bf6 and ...Nc6 to put pressure on d4 and prepare the ...e6-e5 break.",
+        "White: After Qc2, gain queenside space with Rb1 and b4, so that Black has to watch both wings."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T15:18:08.665Z"

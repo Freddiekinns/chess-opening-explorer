@@ -66094,5 +66094,65 @@
     "verdict": "fixed",
     "contentHash": "13d1956b5adbcb5a",
     "notes": "Plan 1 spoke of a3 and consolidating the knight; the discovered check, Qh5+ and the attack on Black's queen by c4 were missing."
+  },
+  "rnb1k2r/1pp1qppp/3p1n2/p2Pp3/2P1P3/5NP1/PP1N1PBP/R2Q1RK1 w kq - 1 11": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "8c36c2a0ec70bdb6",
+    "notes": "Plan 4 put a bishop on b7, where the d5-pawn shuts it in, and plan 3 was generic; ...Na6-c5 was missing."
+  },
+  "r1bq1rk1/pp2p1bp/n1pp1np1/5p2/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 w - - 1 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "fab02ad1e7512982",
+    "notes": "Plan 1 called a4 queenside expansion and never named e4; plans 2 and 4 were thin, and the overview was generic."
+  },
+  "rnb1k1nr/pp1pppbp/6p1/q7/2BNP3/8/PPP2PPP/RNBQK2R w KQkq - 1 6": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "d9572cfc65fca5a3",
+    "notes": "Plan 2 offered Nc3 against the check, which loses a piece to ...Qc5; the fork was not mentioned anywhere."
+  },
+  "r1bq1b1r/pppp2pp/2n2k2/8/4Q3/2p2N2/PPP2PPP/R1B2RK1 b - - 0 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "0c3ce36a1a0b9ae5",
+    "notes": "Neither plan mentioned the threat of Bg5+, which wins the queen, or why ...cxb2 is dangerous."
+  },
+  "r1bq1rk1/p2n1ppp/2pbpn2/1p6/3P4/2N1PN2/PPQ1BPPP/R1B2RK1 b - - 1 10": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "a2a843aaf0b9a728",
+    "notes": "Both plans listed moves without the point (Na4 against ...c5, ...c5 to free the b7-bishop); the overview was brochure copy."
+  },
+  "r1b2rk1/pp3ppp/2p5/4q3/2B5/2R1P3/PP3PPP/3Q1RK1 w - - 0 15": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "30d1a50d1681f630",
+    "notes": "The overview called the position symmetrical with an open c-file, and plan 2 gave ...f5; White has a kingside majority and the c-file is half-open."
+  },
+  "rnbq1rk1/pp3pbp/3p1np1/2pP2B1/4P3/2N2P2/PP2N1PP/R2QKB1R b KQ - 4 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "52d8ef28b6097ef8",
+    "notes": "Plan 3 was generic and plan 4 left out that Ng3 frees the f1-bishop; ...h6 was missing."
+  },
+  "rnb1qrk1/ppp1b1pp/3pp3/5p2/2PPn3/2N2NP1/PP2PPBP/R1BQR1K1 w - - 4 9": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "d3bc2e4f786e2277",
+    "notes": "Plan 2 suggested f3 while White has a knight there; plans 3 and 4 were loose and the overview oversold ...Ne4."
+  },
+  "r2q1rk1/ppp1bppp/1nnpp3/4P3/2PP2b1/2N1BN2/PP2BPPP/R2Q1RK1 w - - 5 10": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "ebe7c2e8ea11db1d",
+    "notes": "Plan 2 had Black exchanging on d4 with an e-pawn that is still on e6; the main 10.exd6 cxd6 11.d5 was missing."
+  },
+  "rn1qk2r/pp1Bppbp/3p2p1/2p1P3/3P1Pn1/2N2N2/PPP3PP/R1BQK2R b KQkq - 0 8": {
+    "reviewedAt": "2026-12-28",
+    "verdict": "fixed",
+    "contentHash": "a7adcd00af647dc4",
+    "notes": "The f-file was called open, plans 3 and 4 were generic, and the knight on g4 being attacked after ...cxd4 was not explained."
   }
 }

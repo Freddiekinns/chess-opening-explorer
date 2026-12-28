@@ -50299,7 +50299,7 @@
     "name": "Diemer-Duhm Gambit (DDG): Duhm Variation",
     "scid": "D30b",
     "analysis_json": {
-      "description": "The Diemer-Duhm Gambit is an aggressive and uncommon response to the French Defense, where White sacrifices a pawn to seize the initiative and challenge Black's central control. The Duhm Variation, characterized by the subtle 5. a3, is a more strategic interpretation of the gambit. This prophylactic move prevents the ...Bb4 pin, allowing White to prepare the f2-f3 pawn break to undermine e4 without disruption, leading to a complex battle where White's development and space compensate for the material deficit.",
+      "description": "The Diemer-Duhm Gambit gives up the e-pawn so that White can develop quickly and open the f-file. Here White spends a move on 5.a3 before going any further, because a bishop on b4 would pin the knight and make the pawn on e4 easier to hold. Next comes f3, inviting Black to take and letting White's knight recapture on f3. White gets space and easy attacking moves, but the pawn is a real one and a quiet move like a3 gives Black time to organise. With calm play Black should stand better.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -50340,10 +50340,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Play f3 to challenge the e4-pawn, develop rapidly with moves like Bg5 and Nge2, and use the central space advantage to build an attack.",
-        "Black: Solidify the e4-pawn with ...c5, complete development (...Be7, ...0-0), and seek counterplay by challenging White's center or returning the pawn to neutralize the initiative.",
-        "White: Control the c-file and use the a3-pawn to support a b4-push, gaining queenside space.",
-        "Black: Exploit White's slightly exposed king position that often results from the f3-push."
+        "White: Play f3 and, if Black takes, recapture with the g1-knight, then develop with Bd3 and Bg5 and castle on the kingside so the rook uses the f-file.",
+        "Black: Strike at d4 with ...c5 before White is fully developed, since the a3 move has cost White time.",
+        "White: Use the a3-pawn to support b4, which gains queenside space and makes ...c5 harder to play.",
+        "Black: Take on f3, play ...Be7 and ...O-O, and then trade pieces, because the extra pawn counts for more as White's attack fades."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:01:51.548Z"
@@ -69506,7 +69506,7 @@
       "ct": "Queen's Gambit Declined, Harrwitz Attack"
     },
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined represents a modern and highly strategic battle. White's 5.Bf4 and Black's counter-thrust 6...c5 lead to a more dynamic and open game than many traditional QGDs. The position is a complex duel of maneuvering, where both sides fight for central control, the initiative, and long-term positional advantages. It's an ideal opening for sophisticated players who appreciate deep strategic planning and subtle piece play.",
+      "description": "This is one of the main battlegrounds of the 5.Bf4 Queen's Gambit. Black has broken up the centre with ...c5, and the queen on a5 pins the knight on c3 to White's king. White's rook on d1 stares at the pawn on d5. White hasn't castled yet and would like a couple of quiet moves. Black tries not to allow them, often by pushing ...e5 to hit the bishop on f4 and open the centre.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -69548,8 +69548,8 @@
         "Prophylactic play"
       ],
       "common_plans": [
-        "White aims to control the d-file, neutralize Black's queenside pressure (especially from the Qa5), and slowly build an attack or squeeze Black positionally.",
-        "Black seeks to maintain pressure on the queenside, challenge for the d-file, and use the active placement of their pieces to generate counterplay, often accepting an IQP for dynamic chances."
+        "White: Play Nd2 and then Nb3, which attacks both the queen on a5 and the bishop on c5, while the rook on d1 keeps up the pressure on d5.",
+        "Black: Tuck the bishop back on e7 and, once the f3-knight has moved, strike with ...e5 to gain time on the f4-bishop and follow with ...d4 if White lets the pawn advance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:41:13.366Z"
@@ -69805,7 +69805,7 @@
       "eco_js": "Queen's Gambit Declined: Harrwitz Attack, 9. Rd1 Qa5 10. a3"
     },
     "analysis_json": {
-      "description": "This line of the Queen's Gambit Declined, the Harrwitz Attack, leads to a theoretically rich and dynamic struggle. White's early Bf4 development creates immediate tension, and Black's counter-thrust with ...c5 ensures the game will not be quiet. The resulting positions are double-edged, demanding precise calculation and a deep understanding of central control and initiative, making it ideal for ambitious players who enjoy complex, tactical, and strategic battles.",
+      "description": "The Harrwitz Attack is a popular way to play the Queen's Gambit Declined: White's bishop goes to f4 rather than g5, and the game opens up as soon as Black replies with ...c5. Here White has a rook on d1 aimed at the d5-pawn, and Black has an active queen on a5. White's king is still on e1, so Black often looks to open the centre with ...e5 before White can castle. If White gets through the next few moves safely, the pressure on d5 can last a long time.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -69846,10 +69846,10 @@
         "Management of central tension"
       ],
       "common_plans": [
-        "White aims to execute the b2-b4 push to gain queenside space, challenge the c5-bishop, and solidify control over the center.",
-        "Black seeks to use the active Qa5 to create threats and tie down White's pieces, often followed by ...Re8 to prepare for central pawn breaks.",
-        "White often repositions the f3-knight (e.g., to e5 or d2) to challenge Black's central grip and prepare for further action.",
-        "Black must carefully time the development of the light-squared bishop, typically via ...b6 and ...Bb7, to challenge White's control of the long diagonal."
+        "White: Reroute the f3-knight with Nd2 and Nb3 to hit the queen on a5 and the bishop on c5 at the same time.",
+        "Black: Play ...Re8 to support ...e5, which attacks the bishop on f4 and leaves the rook well placed if the e-file opens while White's king is still in the middle.",
+        "White: Trade with cxd5 when Black has to recapture with the e-pawn, leaving an isolated pawn on d5 for the rook on d1 to attack.",
+        "Black: Solve the problem of the c8-bishop by getting in ...e5, after which it can come out to g4 or e6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:42:47.270Z"
@@ -88408,7 +88408,7 @@
     "name": "Semi-Slav: Meran, Old Main Line, 10...cxd4",
     "scid": "D48s",
     "analysis_json": {
-      "description": "The Old Main Line of the Meran with 10...cxd4 is one of the sharpest and most theoretically demanding variations in all of chess. Black immediately challenges White's central expansion, leading to a tactical firestorm where precise calculation and deep preparation are paramount. This opening is perfect for dynamic, aggressive players who are comfortable with complex, double-edged positions and enjoy fighting for the initiative from the very first moves.",
+      "description": "In this old main line of the Meran, each side has a pawn attacking a knight. White's pawn on e5 hits f6, and Black's pawn on d4 hits c3. Nobody wants to retreat, and White's most famous answer is to take the b5-pawn with the knight. What follows has been studied for close to a century. Black's king often ends up in the middle behind a broken pawn cover, but Black gets extra centre pawns and active bishops in return. It isn't a line to play without some preparation.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -88451,10 +88451,10 @@
         "Long Diagonal Power"
       ],
       "common_plans": [
-        "White: Use the advanced e-pawn (or f-pawn after exf6) to cramp Black and launch a kingside attack, often with a rook lift.",
-        "Black: Exploit the open c-file and the powerful light-squared bishop on g7 to pressure White's position.",
-        "White: Consolidate the center and try to neutralize Black's queenside counterplay.",
-        "Black: Advance the queenside pawn majority to create a passed pawn and distract White from their kingside ambitions."
+        "White: Save the attacked knight with Nxb5, since ...axb5 allows exf6, winning the piece back, then castle and play Qe2 to join the bishop on d3 in attacking the b5-pawn.",
+        "Black: If White takes on b5, reply ...Nxe5 to remove the strong pawn, or take the knight with the a-pawn and use ...Qb6 to protect the d4-pawn.",
+        "White: Castle quickly and use Qe2 or Re1 against e6, because Black often has to leave the king in the middle.",
+        "Black: Put the light-squared bishop on b7 and, if the g-pawn has recaptured on f6, use the half-open g-file to aim at White's castled king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T08:19:04.717Z"

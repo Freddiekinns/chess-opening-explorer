@@ -7740,7 +7740,7 @@
       "ct": "French Defense, Guimard Variation"
     },
     "analysis_json": {
-      "description": "The Thunderbunny Variation is a sharp and ambitious response to the Guimard, characterized by Black's immediate central thrust 5...e5. This move seeks to blow the position open, leading to a dynamic and tactical battle where initiative and piece activity are paramount. It is ideal for aggressive players who enjoy open games and are willing to embrace complex, double-edged positions rather than the more traditional closed structures of the French Defense.",
+      "description": "The Thunderbunny turns the French, usually a closed opening, into an open game within five moves. Black trades the d-pawn for White's e-pawn and then pushes ...e5, hitting the pawn on d4 and freeing the bishop on c8 that so often gets stuck in the French. White can push past with d5, or take on e5 and allow an early queen trade. Black gets easy development, though White's knight on e4 is already well placed. It's a good surprise for players who find the normal French too cramped.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -7781,9 +7781,9 @@
         "Exploiting Development Advantage"
       ],
       "common_plans": [
-        "White's Plan: Solidify control of the center, often by exchanging on e5 (dxe5) to create an Isolated Queen's Pawn for Black. Then, blockade the d5-pawn, control the d4-square, and build pressure against Black's structural weakness.",
-        "Black's Plan: Use the open lines and active pieces to generate immediate counterplay against White's center. If an IQP arises on d5, use it as a strength to support piece activity and create attacking chances before it becomes a static weakness.",
-        "Both sides will fight for control of the key d4 and e5 squares and must develop their pieces rapidly to seize the initiative in the open position."
+        "White: Push d5 to hit the knight on c6 and gain space, then support the pawn with c4 and develop with Nf3 and Bd3.",
+        "Black: Meet dxe5 by trading queens with ...Qxd1+, which stops White castling, and then win the pawn back with the knight on c6.",
+        "Black: Develop with tempo by playing ...Nf6 or ...Bf5 against the knight on e4, and castle quickly while the centre is open."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T20:04:55.492Z"
@@ -103229,7 +103229,7 @@
       "chronos": "two knights defence: Fritz, Gruber variation"
     },
     "analysis_json": {
-      "description": "The Fritz/Gruber Variation is a razor-sharp and highly theoretical response to the aggressive Ng5 attack in the Two Knights Defense. Black sacrifices a pawn with the provocative ...Nd4, seeking to disrupt White's coordination and seize a powerful initiative. This opening leads to incredibly complex, unbalanced positions where tactical accuracy is paramount, suiting players who thrive on chaos and are not afraid to play with fire.",
+      "description": "The Gruber line of the Fritz Variation is one of the wildest corners of the Two Knights. Material is level for the moment, but White's pawn on c3 attacks the knight on d4 and the bishop on f1 is ready to take on b5, so Black is about to lose something. Black's usual answer is to ignore the threats and attack with 8...Qh4, using the fact that White's pieces are nearly all at home. Whoever knows the next few moves better has a big advantage.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -103273,10 +103273,10 @@
         "Development Lead"
       ],
       "common_plans": [
-        "White: Consolidate the material advantage, neutralize Black's initiative, complete development, and aim to trade pieces to reach a favorable endgame.",
-        "Black: Maintain the initiative at all costs, using active pieces to create threats against the white king and the f2-pawn, often with moves like ...Qh4.",
-        "White: Challenge Black's active knight on d5, often with Ne4 or cxd4, aiming to simplify the position and blunt the attack.",
-        "Black: Keep the position complex and open, preventing White from untangling their pieces and coordinating a defense."
+        "White: Win material by taking on d4 or b5, then be willing to give some of it back in order to develop and get the king safe.",
+        "Black: Play ...Qh4 to hit the knight on e4 and eye the f2-pawn, and when the knight drops back to g3, attack the queen on d1 with ...Bg4.",
+        "White: Meet ...Qh4 with Ng3, which moves the attacked knight and blocks the queen's path to f2.",
+        "Black: For a calmer game, step back with ...Ne6 and let White's bishop take the b5-pawn, using the time to develop quickly with ...Bd7 and ...O-O."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T20:03:16.110Z"

@@ -113159,7 +113159,7 @@
     "name": "Sicilian: Boleslavsky, 7.Nf3 h6 8.O-O Be7",
     "scid": "B58k",
     "analysis_json": {
-      "description": "The Boleslavsky Variation with 7.Nf3 is a highly respected and strategically rich system against the Classical Sicilian. Black establishes a 'small center' with pawns on d6 and e5, aiming for solid development and long-term counterplay, particularly on the queenside. This opening leads to a complex maneuvering game where understanding pawn structures, especially the potential weakness of the d6-pawn versus White's space advantage, is paramount. It suits patient, strategic players who enjoy accumulating small advantages and are comfortable with nuanced positional battles.",
+      "description": "In the Boleslavsky, Black grabs a share of the centre with ...e5 and accepts a backward pawn on d6 in return. White's knight has gone back to f3, a quieter choice than b3, and Black's ...h6 keeps a bishop from coming to g5. The big square is d5. White would love to settle a knight there, and Black tries to keep it covered while developing freely. Both kings are usually safe on the kingside, so the game tends to be slow, with White pressing gently and Black waiting for the right moment to play ...d5.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -113199,10 +113199,10 @@
         "White's central break (f4)"
       ],
       "common_plans": [
-        "White: Play Re1 followed by Bf1 to prepare for central action and put pressure on the e5 pawn. The main goal is to control the d5 square and prepare the f2-f4 pawn break.",
-        "Black: Prepare queenside counterplay with ...a6 and ...b5, often developing the light-squared bishop to b7 to pressure White's center.",
+        "White: Play Re1 and Bf1 so that the rook protects e4, which frees the knight on c3 to jump to d5, and add h3 to stop ...Bg4.",
+        "Black: Expand with ...a6 and ...b5, so that ...b4 can chase away the knight on c3, which guards e4, and put the light-squared bishop on e6 to cover d5.",
         "White: Systematically increase pressure on the backward d6-pawn by controlling the d-file and occupying the d5-outpost with a knight.",
-        "Black: Solidify the center, often by rerouting the f6-knight (e.g., to e8), and look for opportunities to challenge White's control, sometimes with a ...f5 break."
+        "Black: Castle, back up the e5-pawn with ...Re8 and ...Bf8, and aim for the freeing ...d5 once ...Be6 has added cover to that square."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:46:07.029Z"
@@ -152985,7 +152985,7 @@
     "name": "Sicilian: Najdorf, Main Line, 10.g4 b5 11.a3",
     "scid": "B99o",
     "analysis_json": {
-      "description": "This line of the Sicilian Najdorf represents one of the sharpest and most theoretically demanding battlegrounds in chess. Both sides engage in a frantic race, with White launching a pawn storm on the kingside (g4-g5, h4-h5) against the castled black king, while Black counters with a swift queenside expansion (...b4). The move 11.a3 is a crucial prophylactic measure by White to control the b4-square, slightly tempering the immediate chaos but setting the stage for a deeply complex, double-edged struggle. This opening is ideal for fearless, well-prepared tactical players who excel at calculation and thrive under immense pressure.",
+      "description": "Few openings are as sharp as this main line of the Najdorf. White has castled queenside and is pushing kingside pawns, while Black, whose king is still in the middle, is advancing on the other wing. With 11.a3 White stops to prevent ...b4 from chasing the knight on c3. The price is that the a3-pawn gives Black something to attack: ...b4 can still come later and open a file towards White's king. White is betting that slowing Black down is worth a move that could have gone into the attack.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -153029,10 +153029,10 @@
         "Prophylaxis vs Initiative"
       ],
       "common_plans": [
-        "White aims to execute a decisive kingside attack, often starting with g5 and h4-h5, sacrificing material to open lines against the black king.",
-        "Black's primary plan is a swift queenside counter-attack, using the ...b4 pawn break to open the b-file and create threats against the white king.",
-        "White often plays Bxf6 to damage Black's pawn structure and remove a key defender, followed by piece mobilization towards the kingside.",
-        "Black must carefully balance defense and counter-attack, often using the knight on d7 to redeploy to f8 or b6 to support either flank."
+        "White: Trade with Bxf6 to clear the way for g5, which drives the recapturing knight away and gains space for the attack.",
+        "Black: Prepare ...b4 with ...Rb8, so that if White captures on b4 the rook recaptures and attacks down the b-file.",
+        "White: Break with f5 to put pressure on e6, where the knight on d4 is already aiming, and open lines towards Black's king.",
+        "Black: Recapture on f6 with the d7-knight, then, when White's g-pawn chases it, bring it back to d7 and on to c5, where it guards e6 and heads for White's king."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:07:13.086Z"

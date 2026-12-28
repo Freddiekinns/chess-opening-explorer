@@ -6,6 +6,7 @@ import {
   SITE_NAME,
   STATIC_ROUTES,
 } from './packages/web/src/lib/siteConfig';
+import { withoutHomeShell } from './packages/web/src/lib/homeShell';
 import { swapRoutePreloads } from './packages/web/src/lib/routePreloads';
 
 /**
@@ -251,7 +252,7 @@ const NOT_FOUND_BODY =
 async function fetchIndexHtml(request: Request): Promise<string> {
   // Fetch index.html directly (not the original URL) to avoid a middleware loop.
   const res = await fetchOwn(request, '/index.html');
-  return res.text();
+  return withoutHomeShell(await res.text());
 }
 
 /**

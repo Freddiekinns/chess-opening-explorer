@@ -144,19 +144,22 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
           <div className={styles.row}>{savedTiles}</div>
         </section>
       )}
-      {PICK_KINDS.map(({ id, title, blurb, style }: PickKind) => (
-        <section key={id} className={id === kind ? undefined : styles.off} aria-label={title}>
-          <div className={styles.about}>
-            <p>{blurb}</p>
-            {style && (
-              <button type="button" className={styles.seeAll} onClick={() => onSeeAll(style)}>
-                See all {homeBoard.counts[style].toLocaleString('en-GB')}
-              </button>
-            )}
-          </div>
-          <div className={styles.row}>{pickTiles(id)}</div>
-        </section>
-      ))}
+      {/* index.html's first screen (homeShell.tsx) has only the kind on show. */}
+      {PICK_KINDS.filter(({ id }) => !import.meta.env.SSR || id === kind).map(
+        ({ id, title, blurb, style }: PickKind) => (
+          <section key={id} className={id === kind ? undefined : styles.off} aria-label={title}>
+            <div className={styles.about}>
+              <p>{blurb}</p>
+              {style && (
+                <button type="button" className={styles.seeAll} onClick={() => onSeeAll(style)}>
+                  See all {homeBoard.counts[style].toLocaleString('en-GB')}
+                </button>
+              )}
+            </div>
+            <div className={styles.row}>{pickTiles(id)}</div>
+          </section>
+        )
+      )}
     </div>
   );
 };

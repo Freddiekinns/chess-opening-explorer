@@ -5,6 +5,7 @@ import path from 'node:path';
 import type { Plugin } from 'vite';
 import { BROWSE_PAGE_SIZE } from '../src/lib/browsePage';
 import { homeBoardOn } from './homeBoard';
+import { addHomeShell, chooseScript } from './homeShell';
 import {
   preloadBlock,
   preloadLink,
@@ -43,17 +44,20 @@ export function firstLoad(): Plugin {
   let building = false;
   let browse: ReturnType<typeof firstBrowse> | null = null;
   let outDir = '';
+  let root = '';
 
   return {
     name: 'first-load',
     configResolved(config) {
       building = config.command === 'build';
+      root = config.root;
       outDir = path.resolve(config.root, config.build.outDir);
     },
     buildStart() {
       if (!building) return;
       browse = firstBrowse();
       this.emitFile({ type: 'asset', ...browse });
+      if (homeBoardOn()) this.emitFile({ type: 'asset', ...chooseScript });
     },
     resolveId(id) {
       if (id === FIRST_BROWSE) return `\0${FIRST_BROWSE}`;
@@ -104,7 +108,15 @@ export function firstLoad(): Plugin {
         );
 
         const head = [...preloads.landing.map(preloadLink), preloadBlock(preloads)].join('\n    ');
-        return page.replace('</head>', () => `  ${head}\n  </head>`);
+        const loaded = page.replace('</head>', () => `  ${head}\n  </head>`);
+        if (!homeBoardOn()) return loaded;
+        const app = [...html.matchAll(/<link rel="stylesheet"[^>]*href="([^"]+)"/g)];
+        const styles = [...app.map(([, href]) => href), ...preloads.landing];
+        return addHomeShell(
+          loaded,
+          root,
+          styles.filter((file) => file.endsWith('.css'))
+        );
       },
     },
     // Production's middleware does this; `vite preview`, which CI's phone speed

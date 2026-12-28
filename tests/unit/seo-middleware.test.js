@@ -614,6 +614,48 @@ describe('SEO middleware — route preloads', () => {
   });
 });
 
+// index.html carries the home page's first screen (vite-plugins/homeShell.ts),
+// and it is every route's document. Left in, 12,377 pages would open on the
+// home page and say so to a crawler.
+describe('SEO middleware — the home page’s first screen', () => {
+  const HOME = 'Pick an opening to explore';
+  beforeEach(() => {
+    const piece = (html) => `<!--home-shell-->${html}<!--/home-shell-->`;
+    indexHtml = indexHtml
+      .replace('</head>', `${piece('<link rel="stylesheet" href="/assets/home.css">')}</head>`)
+      .replace('<div id="root">', `<div id="root">${piece(`<div><h1>${HOME}</h1></div>`)}`);
+  });
+
+  it('is on the home page', async () => {
+    expect(await (await get('/')).text()).toContain(HOME);
+  });
+
+  it.each([
+    ['/analyse'],
+    ['/repertoire'],
+    ['/some-random-page'],
+    [openingUrl(AMAR_FEN)],
+    [openingUrl('8/8/8/8/8/8/8/8 w - - 0 1')],
+  ])('is not on %s', async (pathname) => {
+    const html = await (await get(pathname)).text();
+    expect(html).not.toContain(HOME);
+    expect(html).not.toContain('/assets/home.css');
+    expect(html).toContain('<div id="root">');
+  });
+
+  it('is not on an opening whose details did not load', async () => {
+    const answer = global.fetch;
+    global.fetch = jest.fn(async (input, init) =>
+      String(input.url ?? input).includes('/seo-lookup/')
+        ? new Response('', { status: 503 })
+        : answer(input, init)
+    );
+    const res = await get(openingUrl(AMAR_FEN));
+    expect(res.status).toBe(200);
+    expect(await res.text()).not.toContain(HOME);
+  });
+});
+
 describe('SEO middleware — its own requests to the origin', () => {
   // A preview deployment answers a request without the visitor's cookie with
   // Vercel's sign-in page, at 200. Served as index.html that is a blank page.

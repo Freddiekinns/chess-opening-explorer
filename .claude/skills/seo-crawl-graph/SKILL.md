@@ -192,6 +192,13 @@ putting them back. The moving parts are `middleware.ts` (repo root),
   served without the swap still works; it downloads the landing page's files as
   well. `packages/web/AGENTS.md`, under First load, has the rest.
 
+- **The middleware takes the home page's first screen out of every other
+  route.** With the board home page on, index.html holds its content, not only a
+  spinner (`vite-plugins/homeShell.ts`). `fetchIndexHtml` and
+  `swapRoutePreloads` call `withoutHomeShell`; without it an opening whose
+  lookup failed, `/analyse` and `/repertoire` would open on the home page and
+  tell a crawler the same.
+
 - **Host-based redirects belong in `vercel.json`, not `middleware.ts`.**
   Vercel's edge resolves host-level redirects (www↔apex, custom domains)
   _before_ middleware runs, so any `if (url.host === …)` branch in middleware is

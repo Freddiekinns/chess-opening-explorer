@@ -3,6 +3,7 @@ import { render, renderHook, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { Suspense } from 'react';
 import { firstLoad } from '../../../vite-plugins/firstLoad';
+import { chooseScript } from '../../../vite-plugins/homeShell';
 import { applyAppStyles } from '../appStyles';
 import { fetchOpeningPage, prefetchOpeningPage } from '../openingPage';
 import { pageComponent } from '../pageComponent';
@@ -46,6 +47,31 @@ describe('swapRoutePreloads', () => {
     expect(preloadLink('/a.js')).toContain('rel="modulepreload" crossorigin');
     expect(preloadLink('/a.css')).toContain('as="style" crossorigin');
     expect(preloadLink('/api/x')).toContain('as="fetch" crossorigin');
+  });
+});
+
+describe('who sees the home page’s first screen before the app starts', () => {
+  const shown = (hash: string, saved: string | null) => {
+    window.location.hash = hash;
+    localStorage.clear();
+    if (saved) localStorage.setItem('chess-repertoire', saved);
+    document.documentElement.className = '';
+    new Function(chooseScript.source)();
+    return document.documentElement.classList.contains('home-shell');
+  };
+  afterEach(() => {
+    window.location.hash = '';
+    localStorage.clear();
+    document.documentElement.className = '';
+  });
+
+  it('a new visitor does', () => {
+    expect(shown('', null)).toBe(true);
+    expect(shown('', '[]')).toBe(true);
+  });
+  it('someone whose first screen is another one does not', () => {
+    expect(shown('#e4-c5-black', null)).toBe(false);
+    expect(shown('', '[{"fen":"x"}]')).toBe(false);
   });
 });
 

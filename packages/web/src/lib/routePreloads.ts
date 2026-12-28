@@ -1,3 +1,5 @@
+import { withoutHomeShell } from './homeShell';
+
 /**
  * What each route fetches first, named in the HTML so it downloads beside the
  * entry script. Without this a page is a queue: entry, then the route's chunk,
@@ -38,6 +40,7 @@ export function routeFor(pathname: string): PreloadRoute {
 /** `extra` is data only the request knows, such as one opening's API URL. HTML
  *  without the block (dev, a build that changed shape) comes back as it was. */
 export function swapRoutePreloads(html: string, pathname: string, extra: string[] = []): string {
+  if (routeFor(pathname) !== 'landing') html = withoutHomeShell(html);
   const block = html.match(BLOCK);
   if (!block) return html;
   try {

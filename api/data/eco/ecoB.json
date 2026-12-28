@@ -22141,7 +22141,7 @@
     "name": "Alekhine: Modern, Main Line, 8.h3 Bh5 9.Nc3 O-O 10.Be3",
     "scid": "B05o",
     "analysis_json": {
-      "description": "This mainline of the Alekhine Defense leads to a strategically complex and rich middlegame. White enjoys a significant space advantage due to the e5 pawn, aiming to consolidate and slowly squeeze Black. Black, in turn, seeks to undermine White's central control with timely pawn breaks, creating counterplay and challenging the advanced pawn. This opening is perfect for players who appreciate a deep strategic struggle where understanding pawn structures and long-term plans is paramount.",
+      "description": "This is a main line of the Alekhine Defence, the opening in which Black lets White's pawns chase a knight and then attacks the centre they have built. White has more space, thanks to the pawns on c4, d4 and e5. Black has developed soundly and now has to decide how to hit that centre. One way is to play ...d5, after which White usually closes the queenside by pushing the c-pawn to c5. Another is to keep the tension with ...Nc6. White stands a little better, but Black's position has few weaknesses.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -22183,10 +22183,10 @@
         "Timing of Pawn Breaks"
       ],
       "common_plans": [
-        "White: Consolidate the center, often with moves like a4 to restrict Black's queenside, and prepare the d4-d5 pawn push to break open the position favorably.",
-        "Black: Prepare and execute the ...d5 pawn break to challenge White's center directly, often after rerouting the Nb6 to d7.",
-        "White: Use the space advantage to maneuver pieces for a kingside attack if Black is passive.",
-        "Black: Create queenside counterplay, often targeting the c4 pawn, if White overextends on the kingside."
+        "White: If Black develops with ...Nc6, exchange with exd6 cxd6 and then push d4-d5, using the extra space to drive Black's minor pieces back.",
+        "Black: Play ...d5, and after c5 trade with ...Bxf3 so that the knight can jump from b6 to c4 and attack the bishop on e3.",
+        "White: Against ...d5, gain space with c5 and expand with b4, then use the wedge on e5 to bring pieces towards the kingside.",
+        "Black: Chip away at the pawn chain after ...d5 and c5 with ...b6, and later with ...f6 against the e5-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:32:12.233Z"
@@ -137923,7 +137923,7 @@
     "name": "Sicilian: Scheveningen, Classical, Main Line, 9...Nc6 10.Qe1 Qc7 11.Qg3",
     "scid": "B85",
     "analysis_json": {
-      "description": "This line of the Sicilian Scheveningen, featuring the Keres Attack (Be3, Qe1-g3), leads to a sharp and theoretically dense struggle. White launches a direct and powerful assault on the kingside, while Black relies on a solid, flexible pawn structure to absorb the pressure and launch a decisive counterattack on the queenside or in the center. This opening is perfect for well-prepared, dynamic players who thrive in complex positions where attack and defense are intricately linked.",
+      "description": "This is the classical way to attack the Scheveningen Sicilian. White castles short, plays f4 and swings the queen over to g3, where it looks straight at Black's king. Black keeps a compact centre with pawns on d6 and e6, which gives White nothing easy to hit, and looks for play on the queenside. The fight turns on two pawn moves: White wants to push e5 or f5 to open the way to the king, and Black wants to get in ...b5 without allowing that.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -137967,8 +137967,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Execute a kingside attack with the f-pawn push (f4-f5), supported by the queen on g3 and other pieces. Prevent Black's central ...d5 break and queenside expansion.",
-        "Black: Defend the kingside, launch a queenside counterattack with ...b5-b4 to target the c3-knight, and prepare the central liberating break ...d6-d5 at an opportune moment."
+        "White: Bring the last rook over with Rad1 or Rae1, tuck the king away with Kh1, and prepare e5 to drive the knight from f6, the king's best defender. The other lever is f5, to open lines against e6.",
+        "Black: Trade knights with ...Nxd4 and follow with ...b5 and ...Bb7, so that the bishop bears down on e4. Then push ...b4 to chase the c3-knight, and be ready to meet a slow plan with ...d5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T14:51:28.720Z"

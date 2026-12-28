@@ -58540,7 +58540,7 @@
       "icsbot": "Holloway Defense, KGA "
     },
     "analysis_json": {
-      "description": "The Holloway Defense is a sharp and ambitious response to the already ferocious Muzio Gambit. By sacrificing a knight for a blistering attack, White aims to checkmate the Black king along the open f-file. Black's counter, 6...Nc6, immediately challenges White's central control, aiming to disrupt the attack and create counterplay rather than passively defending. This opening leads to a wild, double-edged tactical battle, perfect for fearless, calculating players who revel in chaos and high-stakes attacks.",
+      "description": "The Muzio Gambit is one of the wildest lines of the King's Gambit: White gives up a whole knight to open the f-file and get at Black's king. The Holloway Defence answers by developing a knight instead of guarding the f4-pawn. White can take that pawn straight away, and the queen, rook and bishop then all aim at f7. Black still has an extra piece, so White has to keep making threats. One careless move by either side usually decides the game.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -58584,8 +58584,8 @@
         "King Safety vs. Development"
       ],
       "common_plans": [
-        "White: Use the open f-file and the bishop on c4 to exert maximum pressure on f7. Play d4 to open more lines and rapidly complete development to overwhelm Black's defenses.",
-        "Black: Challenge White's center with ...Nc6 and a potential ...d5. Develop pieces like the queen to f6 to defend the king and create counter-threats. Aim to survive the initial onslaught and convert the extra piece in the endgame."
+        "White: Recapture with Qxf4, lining up the queen, the rook and the bishop on c4 against f7. Then bring out more pieces with Nc3 and d3, and look for Bxf7+ to keep the king in the centre.",
+        "Black: Once the queen takes on f4, play ...Qe7 to guard f7 and keep it there. If White's bishop takes on f7 with check, don't capture it, as the queen on f4 protects it. Step to d8 instead, and then offer to swap queens with ...Qe5. With the queens off, the extra piece should count."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T08:16:19.091Z"
@@ -72554,7 +72554,7 @@
     "name": "Russian Game: Classical, Chigorin, 8...Bg4 9.c4",
     "scid": "C42w",
     "analysis_json": {
-      "description": "This variation of the Russian Game is a sharp and double-edged battle where both sides fight for the initiative from the very beginning. Black's provocative 8...Bg4 pin creates immediate tension, which White meets head-on with the ambitious 9.c4, challenging Black's entire central setup. The resulting positions are highly tactical and concrete, demanding precise calculation and a good feel for dynamic play.",
+      "description": "The Russian Game has a quiet reputation, but this is one of its sharper lines. Black has a knight planted on e4 and a bishop pinning the knight on f3, while White hits the support of the e4-knight by attacking the d5-pawn with c4. Black can't simply take on c4, because the knight on e4 would fall. The usual answer is to drop the knight back to f6, when White wins the d5-pawn and Black takes the one on d4 in return. Both sides need to know the details, but the line is about level.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -72593,10 +72593,10 @@
         "Exploiting the pin on f3"
       ],
       "common_plans": [
-        "White: Challenge Black's central control with the c4-pawn push, aiming to open lines and potentially create an isolated d-pawn for Black.",
-        "White: Develop pieces quickly to pressure the d5-pawn and resolve the pin on the f3-knight, often with h3 or by moving the queen.",
-        "Black: Maintain the pin on f3 to disrupt White's coordination and create tactical possibilities, forcing White to play precisely.",
-        "Black: Respond dynamically to c4, often with ...Nf6, aiming for active counterplay and piece activity, even at the cost of a pawn."
+        "White: Use c4 to undermine the knight on e4. If Black answers with ...dxc4, take the knight with Bxe4.",
+        "White: After ...Nf6, develop with Nc3 and take on d5, giving up the d4-pawn if necessary to reach an open position with the more active pieces.",
+        "Black: Retreat with ...Nf6. If White develops with Nc3, exchange with ...Bxf3 and take the d4-pawn with ...Nxd4, which hits the queen on f3. If White takes on d5 at once, exchange on f3 and recapture on d5 with the queen.",
+        "Black: Once the knight has gone back to f6, castle quickly, because the rook on e1 then looks straight down the open e-file at the bishop on e7 and the king behind it."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T09:31:23.145Z"
@@ -99194,7 +99194,7 @@
       "chronos": "Giuoco Piano: Therkatz-Herzog variation"
     },
     "analysis_json": {
-      "description": "The Therkatz-Herzog Variation is an incredibly sharp and sacrificial line where White launches a direct assault on the Black king with 14.Nxh7. This move tears open the kingside, leading to a wild, tactical melee where precise calculation and nerve are paramount. It's an opening for fearless attackers who thrive in chaotic positions and are willing to risk everything for a decisive blow.",
+      "description": "The Therkatz-Herzog Variation is a famous knight sacrifice from the old main line of the Italian Game. White gives up a knight on h7 to drag Black's king out, then brings the queen and rook over to the h-file. It looks frightening, but the attack has been analysed for more than a century, and Black can hold with accurate defence. Often the game ends with White checking for ever. Black can also leave the knight alone and develop a bishop instead. A player who doesn't know the line as Black can be mated quickly.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -99237,8 +99237,8 @@
         "Material Imbalance"
       ],
       "common_plans": [
-        "White's Plan: After the sacrifice, White must continue the attack relentlessly with moves like Qh5. The goal is to overwhelm Black's defenses with the queen, rook, and remaining knight to force checkmate or win back the material with a decisive advantage.",
-        "Black's Plan: Survive the initial onslaught by accepting the sacrifice (Kxh7) and then defending precisely. Black aims to consolidate, neutralize White's key attacking pieces, and eventually leverage the extra material in the endgame."
+        "White: If Black takes the knight, check with Qh5+ and swing the rook across to h4 to threaten mate on h7. If the attack can't break through, look for perpetual check.",
+        "Black: Take the knight with ...Kxh7 and meet the queen check and the rook lift with ...f6 or ...f5, giving the king the f7-square. The safer choice is 14...Bf5, which attacks the rook on e4 and leaves White's knight to be taken later."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T19:43:59.745Z"
@@ -126849,7 +126849,7 @@
     "name": "Spanish: Archangelsk, Main Line, 10.a4",
     "scid": "C78v",
     "analysis_json": {
-      "description": "The Archangelsk Variation is a sharp and dynamic defense to the Ruy Lopez where Black prioritizes rapid piece development. White's 10.a4 directly challenges Black's queenside expansion, creating immediate tension and leading to a complex, double-edged struggle. This opening is perfect for players who thrive in strategically rich and tactically demanding positions, enjoying a fight for the initiative from the very beginning.",
+      "description": "The Archangelsk is one of Black's more active ways to meet the Ruy Lopez. Instead of a quiet move to e7, the king's bishop comes out to the queenside, where it looks at the d4-pawn and White's king behind it. The other bishop presses on e4 from b7. White has built a full pawn centre and now prods the b5-pawn with the a-pawn, hoping to give Black something to defend. White has more space, and Black relies on active pieces to keep the centre under fire.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -126889,10 +126889,10 @@
         "Fight for the Initiative"
       ],
       "common_plans": [
-        "White: Challenge Black's queenside with axb5 to open the a-file and create weaknesses.",
-        "White: Consolidate the d4-center and use the space advantage to restrict Black's pieces.",
-        "Black: Maintain the queenside pawn chain and use the active bishops to pressure White's center and kingside.",
-        "Black: Create counterplay with moves like ...h6, preparing to challenge White's control or create luft for the king."
+        "White: Exchange with axb5 axb5 at the right moment to open the a-file, then bring the knight to a3 to attack the b5-pawn.",
+        "White: Hold the pawn on d4 with Be3, or pin the f6-knight with Bg5, so that Black's pressure doesn't force the centre to give way.",
+        "Black: Castle, then release the tension with ...exd4 cxd4 so that the bishop on b7 and a rook on e8 can press the e4-pawn.",
+        "Black: Play ...h6 to keep White's bishop out of g5, where it would pin the knight that attacks e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T07:59:37.186Z"
@@ -142334,7 +142334,7 @@
     "name": "Spanish: Closed, Bogoljubow, 10.Be3 exd4",
     "scid": "C91d",
     "analysis_json": {
-      "description": "This variation of the Closed Ruy Lopez sees Black immediately challenge White's central intentions. By exchanging on d4, Black cedes the center to gain dynamic counterplay, primarily based on the pin from the g4-bishop. The game transitions from the typical slow, maneuvering struggle into a more open and concrete battle, suiting players who are comfortable creating imbalances and fighting for the initiative against a strong pawn center.",
+      "description": "In most Closed Spanish games White builds a pawn centre behind a pawn on h3. Here White has left that move out, so Black's bishop can settle on g4 and pin the knight that protects d4. By taking on d4, Black asks White to recapture and defend a broad centre under pressure. White gets space and good squares for the pieces. Black gets clear targets, and can hit back with ...d5 or with the knight heading to c4, where it bothers the bishop on e3.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -142374,8 +142374,8 @@
         "Queenside Counterplay"
       ],
       "common_plans": [
-        "White: Consolidate the d4/e4 pawn center, complete development with the Nbd2-f1-g3 maneuver, and use the space advantage to launch a kingside attack or squeeze Black.",
-        "Black: Continue to pressure the d4-pawn, often with ...Na5 followed by ...c5. Prepare to trade the g4-bishop for the f3-knight to disrupt White's pawn structure. Seek queenside counterplay."
+        "White: Recapture with cxd4, support the centre with Nbd2, and question the bishop with h3 so that the pin doesn't last.",
+        "Black: Strike at once with ...d5, so that if White pushes past, the knight can settle on e4. The slower plan is ...Na5, chasing the bishop to c2, followed by ...c5 or ...Nc4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T15:25:56.410Z"

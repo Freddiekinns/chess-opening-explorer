@@ -108681,7 +108681,7 @@
     "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O c5 8.e4 Nf6",
     "scid": "D74",
     "analysis_json": {
-      "description": "This line of the Neo-Gruenfeld leads to a sharp and theoretically rich struggle. White establishes a powerful pawn center with e4, aiming to use this spatial advantage to launch an attack. Black, in true Gruenfeld spirit, immediately challenges this center, relying on the power of the fianchettoed bishop and active piece play to create counter-chances. The resulting positions are dynamic and unbalanced, ideal for players who thrive in complex tactical and strategic battles and are not afraid of sharp, concrete theory.",
+      "description": "The Neo-Grünfeld usually starts quietly, but here the centre bursts open early. White has claimed it with pawns on d4 and e4, and Black has already hit it with a pawn on c5 while the knight attacks e4. White can't defend everything, so something has to give. The most testing move is to push the e-pawn, which chases the knight and shuts in Black's bishop on g7. With slower play White has nothing special, as Black takes on d4 and the pieces come out quickly.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -108725,10 +108725,10 @@
         "Converting a Space Advantage"
       ],
       "common_plans": [
-        "White: Solidify the d4-e4 center with moves like Nc3 and Be3, restrict Black's counterplay, and use the space advantage to organize an attack, often on the kingside.",
-        "Black: Continue to pressure the d4 pawn, often via ...Nc6 and an eventual ...cxd4. Develop queenside pieces to challenge White's central control (e.g., ...b6, ...Bb7).",
-        "White: Trade pieces to alleviate Black's pressure and transition into a favorable endgame where the space advantage or a passed d-pawn can be decisive.",
-        "Black: Keep pieces on the board to maintain dynamic tension and attack White's potentially overextended center, aiming to create weaknesses."
+        "White: Push e5 to drive the knight to d5, then take on c5 and make Black spend time winning the pawn back.",
+        "Black: If the e-pawn advances, play ...Nd5, then develop with ...Nc6 to attack it, and be ready to drop the other knight into b4.",
+        "White: After e5, ...Nd5 and dxc5, bring the knight to a3, from where it can go to c4 to support e5. Once Black's knight has left d5, play Be3 to hold the extra pawn on c5.",
+        "Black: Against slower moves, trade with ...cxd4 and use the knight on f6 and the bishop on g7 to attack what is left of the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:06:00.372Z"
@@ -110003,7 +110003,7 @@
     "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.O-O Nb6 8.Nc3 Nc6 9.e3 Re8",
     "scid": "D76g",
     "analysis_json": {
-      "description": "This line of the Neo-Gruenfeld leads to a sophisticated and strategically complex middlegame. White opts for a solid setup with 9.e3, aiming to control the center and blunt Black's fianchettoed bishop, while Black's key 9...Re8 prepares the central ...e5 break and exerts pressure on d4. The resulting positions are rich in maneuvering and long-term planning, appealing to players who enjoy a deep strategic fight over immediate tactical fireworks.",
+      "description": "This is a calm branch of the Neo-Grünfeld in which White supports the d4-pawn with e3 instead of rushing to take more of the centre. That blunts the bishop on g7 and leaves Black to make the next move in the middle. The rook has gone to e8 for exactly that purpose: Black wants to play ...e5, swap a pair of pawns and free the position. White has to choose between letting it happen and pushing the d-pawn first. The chances are close to equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -110043,10 +110043,10 @@
         "Control of the d5-square"
       ],
       "common_plans": [
-        "White: Solidify the d4-pawn with moves like Re1 and h3, preparing to meet ...e5 with the d5 advance, often followed by seeking a queenside space advantage with a4-a5.",
-        "Black: Prepare and execute the central ...e7-e5 pawn break to challenge White's control, open lines for the pieces, and create dynamic equality.",
-        "White: Reroute pieces (e.g., Nf3-e1-d3) to control key squares and potentially prepare a timely f2-f4 break to challenge Black's central setup.",
-        "Black: Increase pressure on the center with ...Be6, and use the active pieces, especially the g7-bishop, to create counterplay against White's structure after the center opens."
+        "White: Meet ...e5 with d5, gaining space and pushing the c6-knight, usually to a5. Then support the pawn with e4.",
+        "Black: Play ...e5 to open the centre for the rook on e8 and the bishop on g7, which should be enough to equalise.",
+        "White: Play h3 first to keep Black's bishop out of g4. The knight on f3 then stays unpinned, and ...e5 can still be met with d5.",
+        "Black: If White pushes d5, answer with ...Na5 and attack the pawn at once with ...c6. The knight on a5 can look for the c4-square later."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T10:13:15.120Z"

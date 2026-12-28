@@ -156390,7 +156390,7 @@
     "eco": "C58",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Colman's Defence is a sharp and ambitious line within the Two Knights, where Black sacrifices a pawn to seize the initiative and create long-term dynamic compensation. The game becomes a complex, unbalanced struggle where Black's superior development and piece activity fight against White's extra pawn. This opening is perfect for aggressive, tactical players who are comfortable handling the initiative and navigating complicated, double-edged positions.",
+      "description": "This is a key position in Colman's Defence. Black has given up a pawn to gain time, and has just attacked the knight on g5 with the h-pawn. The knight should go to e4, in the middle of the board. Retreating to h3 leaves it badly placed, and Black gets the better game. Black's rook on b8 looks odd, but it steps off the long diagonal of White's queen and may become active on the open b-file. The pawn gives White something to hold on to, and Black's activity makes up for most of it.",
       "style_tags": [
         "Gambit",
         "Sharp",
@@ -156431,10 +156431,10 @@
         "King Safety in Open Positions"
       ],
       "common_plans": [
-        "Black's Plan: Complete development quickly (...Be7, ...O-O), use the open b-file to pressure White's queenside, and maintain pressure on the center to prevent White from consolidating.",
-        "White's Plan: Neutralize Black's initiative by completing development (Ne4, O-O, d4), challenge Black's active pieces, and aim to simplify into a winning endgame with the extra pawn.",
-        "Black's Plan: Use the ...h6-g5 pawn structure to harass White's pieces and create kingside attacking chances.",
-        "White's Plan: Secure the king, often by castling, and carefully coordinate pieces to defend against Black's threats while improving the position of the extra pawn."
+        "Black: Once the knights are traded on e4, develop with ...Be7 and castle, then use the b-file and open lines while White's queenside is still at home.",
+        "White: Move the attacked knight with Ne4 and offer a trade, which reduces Black's attacking chances.",
+        "Black: If White's knight lands on e4, choose between trading it and stepping aside with ...Nd5, planning ...g6 and ...f5 to chase it.",
+        "White: Castle early. If Black trades knights on e4, take back with the bishop and move it on to f5 before Black's f-pawn can attack it. The d-pawn is then free to advance."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:17:16.832Z"
@@ -156503,7 +156503,7 @@
     "eco": "C58",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "Colman's Defence is a sharp and highly theoretical branch of the Two Knights Defense where Black sacrifices a pawn for long-term dynamic compensation. By playing ...Rb8, Black immediately puts pressure on the b-file and prepares to challenge White's central control, leading to a complex tactical battle. This opening is perfect for aggressive, well-prepared players who thrive on initiative and are comfortable handling positions with a material imbalance.",
+      "description": "Colman's Defence is one of Black's livelier ways to meet the knight attack on f7 in the Two Knights Defence. Black has given up a pawn and moved the rook to b8, off the diagonal that White's queen was attacking along. White's knight has just been chased from g5 to e4, and White's pieces look slightly tangled: the bishop on d3 blocks the d-pawn, and with it the bishop on c1. Black will use the time to develop quickly. The extra pawn and Black's activity roughly balance out.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -156545,10 +156545,10 @@
         "Queenside Pressure"
       ],
       "common_plans": [
-        "Black aims to complete development rapidly (...Be6, ...Be7, ...O-O), use the open b-file to create threats, and challenge White's central knight on e4 with moves like ...Nd5.",
-        "White seeks to consolidate the extra pawn, neutralize Black's initiative through timely exchanges, and use the strong Ne4 to control key squares before transitioning to a winning endgame.",
-        "A key struggle revolves around the d5 square and Black's attempts to generate an attack against the somewhat exposed white king.",
-        "White often tries to untangle the queenside by developing the c1-bishop and challenging Black's control of the long diagonal."
+        "Black: Avoid the trade with ...Nd5, keeping more pieces on, and then gain time on the knight on e4 with ...f5 after preparing it with ...g6.",
+        "White: Trade knights when possible and castle, since every exchange makes the extra pawn count for more.",
+        "Black: The simple course is ...Nxe4, followed by ...Be7 and castling. If White's bishop then stays on e4, attack it with ...f5.",
+        "White: Free the queenside by moving the bishop from d3, so that the d-pawn can advance and the bishop on c1 can come out."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:17:50.443Z"
@@ -163010,7 +163010,7 @@
     "eco": "C42",
     "src": "wiki_b",
     "analysis_json": {
-      "description": "The Cochrane Gambit is a sharp and highly speculative sacrifice where White gives up a knight to permanently expose the Black king. This opening leads to a wild, unbalanced game where White plays for a direct attack and lasting initiative, while Black must defend accurately to consolidate the material advantage. The move 5...g6 is a solid, modern approach, preparing to fianchetto the bishop to defend the king and fight for key diagonals, making this a battle of raw aggression versus resilient defense.",
+      "description": "In the Cochrane Gambit White gives up a knight for two pawns and the chance to chase Black's king. The two centre pawns on d4 and e4 are the real compensation: they control the middle and can roll forward with gain of time. Black's reply in this line is sensible. The small pawn move makes room for a bishop on g7, and gives the king a shelter behind it. Black should be slightly better with careful play, but in practice White's attack is easier to play than Black's defence.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -163052,8 +163052,8 @@
         "Compensation"
       ],
       "common_plans": [
-        "White: Rapidly develop pieces (Bc4, Nc3, Qe2) to attack the exposed Black king, often castling queenside to bring the rook into the attack. Use the central pawn duo to restrict Black's position.",
-        "Black: Consolidate the king's position via ...Bg7 and moving the king to g8. Challenge White's center with moves like ...c5 and ...Nc6. Aim to trade pieces to blunt the attack and reach a winning endgame with the extra piece."
+        "White: Develop with Nc3 to protect e4. If Black plays ...Bg7, check with Bc4+ and castle, then push f4 and e5 at Black's king and knight.",
+        "Black: Play ...Bg7 and ...Re8 or ...Rf8, and tuck the king away on g8. Trades favour Black, who has the extra piece."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T10:52:09.665Z"

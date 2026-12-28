@@ -39970,7 +39970,7 @@
     "name": "Nimzo-Indian: Leningrad, 6.d5 exd5",
     "scid": "E30",
     "analysis_json": {
-      "description": "The Leningrad variation with 6...exd5 is a sharp and theoretically demanding line in the Nimzo-Indian, leading to highly unbalanced and tactical positions. By immediately resolving the central tension, Black opens the d-file and aims for active piece play, often at the cost of a slight structural concession. This opening is perfect for aggressive, well-prepared players who thrive in complex, concrete battles and are not afraid to take calculated risks to seize the initiative.",
+      "description": "The Leningrad Variation pins Black's knight from h4, and Black hits back at once in the centre. The pawn trade on d5 gives a structure like the Benoni, in which White has a strong pawn on d5 and Black has a queenside majority. The difference is that Black's bishop is on b4, where it pins the knight on c3 and can trade itself for it. Both sides therefore have a pin to deal with. White has a little more space, and Black gets active piece play in return.",
       "style_tags": [
         "Aggressive",
         "Dynamic",
@@ -40011,9 +40011,9 @@
         "Unbalanced Pawn Structures"
       ],
       "common_plans": [
-        "White: Recapture with 7.cxd5, control the d-file, and use the h4-bishop to create kingside pressure.",
-        "Black: Solidify with ...d6, develop actively with ...b5 and ...Bb7, and challenge White's central control.",
-        "White: Complete development, often with e3, Nf3, and Be2, preparing to use the space advantage in the center.",
+        "White: Recapture with cxd5 to keep the pawn wedge on d5, which takes space and limits Black's queenside pieces.",
+        "Black: Play ...d6 and ...Nbd7, then ...Qa5 to add to the pressure on c3 and d5.",
+        "White: Develop with e3 and Bd3, and bring the king's knight out with Nge2, so that it protects its partner on c3.",
         "Black: Exchange the b4-bishop for the c3-knight to disrupt White's pawn structure and create long-term weaknesses."
       ],
       "version": "1.0",
@@ -94264,7 +94264,7 @@
     "name": "King's Indian: Petrosian, 7...c5 8.Bg5",
     "scid": "E92p",
     "analysis_json": {
-      "description": "This variation of the Petrosian System is a highly strategic and prophylactic approach for White, aiming to restrict Black's typical King's Indian counterplay. White's 8.Bg5 pressures the f6 knight, often provoking ...h6 to set up a slow-burn kingside expansion with h4-g4. The game becomes a complex, strategic battle where White squeezes for space while Black seeks counterplay through the ...c5 break and subsequent queenside expansion. This opening is ideal for patient, strategic players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "Black has closed the centre completely by pushing the c-pawn to c5, beside White's pawn on d5. With everything locked, the game is decided on the wings, and White has more space on both of them. The bishop on g5 makes life awkward by pinning the knight on f6 to the queen, which slows down Black's usual push of the f-pawn. If Black pushes the bishop away with pawns, the kingside gets weaker. White is clearly better, although it takes patience to turn the extra space into something.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -94304,10 +94304,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Provoke ...h6, then expand on the kingside with h4-g4. Control the center and restrict Black's pieces.",
-        "Black: Expand on the queenside with ...a6, ...Rb8, and ...b5. Reposition the f6 knight to prepare a central break or support the queenside.",
-        "White: Play a3 to prevent ...b5-b4 and solidify the queenside structure.",
-        "Black: Challenge White's control of the d-file and look for opportunities to undermine the d5 pawn."
+        "White: If Black attacks the bishop with ...h6, keep the pin with Bh4, then play Nd2 and g4 to stop ...f5 before it starts.",
+        "Black: Prepare ...b5 slowly. Bring the queen's knight to c7 by way of a6, then play ...Bd7, ...Rb8 and ...a6, so that the pawn is well supported when it gets there.",
+        "White: Hold back the queenside with a4, so that Black is short of active plans.",
+        "Black: Chase the bishop with ...h6 and, if it stays on the diagonal, push the g-pawn too. Then use ...Nh5 to trade the bishop or plant a knight near White's king. It loosens Black's own king, but sitting still is worse."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:17:09.057Z"
@@ -94680,7 +94680,7 @@
     "name": "King's Indian: Petrosian, Stein, Main Line, 10...Qe8 11.O-O",
     "scid": "E92w",
     "analysis_json": {
-      "description": "The Petrosian System is a highly strategic and prophylactic approach against the King's Indian, aiming to restrain Black's typical kingside ambitions. By closing the center with 7.d5 and rerouting the knight with 10.Nd2, White prepares to meet the ...f5 break under controlled circumstances. This opening leads to a complex, maneuvering game where both sides slowly build up their positions, making it ideal for patient, strategic players who excel at long-term planning and understanding subtle positional nuances.",
+      "description": "The Stein line is a tough, well-tested answer to the Petrosian System. Black pushed the a-pawn to slow White's queenside play, and then moved the queen to e8, which breaks the pin on the knight on f6 from the bishop on h4. That knight can now move, and the f-pawn can follow. White has castled and will prepare to push the b-pawn, which takes several moves because of the pawn on a5. The two plans run on opposite sides of the board, and the chances are nearly equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -94720,9 +94720,9 @@
         "Maneuvering Warfare"
       ],
       "common_plans": [
-        "White's Plan: Control the f4-square to inhibit Black's ...f5 break, while expanding on the queenside with moves like a3 and b4 to create a second front.",
-        "Black's Plan: Prepare and execute the thematic ...f7-f5 pawn break to challenge White's center and launch a kingside attack.",
-        "Black's Alternative Plan: Reroute the Na6 to c7 to support a ...b5 push, creating queenside counterplay if the kingside is effectively blocked."
+        "White: Prepare b4 with b3, a3 and Rb1, chasing Black's knight from c5 if it goes there and gaining space on the queenside.",
+        "Black: Play ...Nh7 and break with ...f5, attacking e4 and gaining room for the kingside pieces.",
+        "Black: Develop with ...Bd7 and ...Nc5 first, which makes White take more time to arrange the push of the b-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T21:19:13.720Z"

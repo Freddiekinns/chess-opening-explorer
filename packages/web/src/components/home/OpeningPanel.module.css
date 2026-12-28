@@ -354,6 +354,10 @@
     font-size: var(--text-2xl);
   }
 
+  .phoneBar {
+    margin-top: var(--space-1);
+  }
+
   .actions {
     gap: 0;
     margin: -8px -12px -8px 0;
@@ -415,6 +419,19 @@
 
   .san {
     flex-basis: 68px;
+  }
+}
+
+/* A phone with its browser's bars showing: one line of overview, so the first
+   next move still shows under the result bar. */
+@media (max-width: 767px) and (max-height: 740px) {
+  .overview .clamped {
+    -webkit-line-clamp: 1;
+  }
+
+  .overview:has(.clamped) .more {
+    top: -6px;
+    height: 36px;
   }
 }
 

@@ -299,8 +299,8 @@ const OutOfBook: React.FC<
 /**
  * The opening on the home page's board: its name, what it's about, how it
  * scores, and four tabs. On a phone it scrolls under a pinned board, so the
- * tabs come straight after two lines of overview and the results go below the
- * moves they add up.
+ * result bar sits under the name, the overview is cut short, and the games
+ * count and rating go below the moves.
  */
 export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
   const { position, expectedName, failed, onRetry, ply, view, band, phone, tab, onTab } = props;
@@ -344,6 +344,15 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
 
   const result = view?.result;
   const pct = (n: number) => Math.round((n / result!.totalGames) * 100);
+  const bar = result && (
+    <ResultBar
+      stats={{
+        white: pct(result.white),
+        draw: pct(result.draws),
+        black: pct(result.black),
+      }}
+    />
+  );
   const results = (
     <div className={styles.results}>
       <div className={styles.resultsHead}>
@@ -363,15 +372,7 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
           </select>
         </label>
       </div>
-      {result && (
-        <ResultBar
-          stats={{
-            white: pct(result.white),
-            draw: pct(result.draws),
-            black: pct(result.black),
-          }}
-        />
-      )}
+      {!phone && bar}
       {view?.thin && (
         <p className={styles.small}>
           Under 100 games at {levelEcho(band)}, so these are from players of every rating.
@@ -409,6 +410,8 @@ export const OpeningPanel: React.FC<OpeningPanelProps> = (props) => {
           </button>
         </div>
       </div>
+
+      {phone && bar && <div className={styles.phoneBar}>{bar}</div>}
 
       {opening.description && (
         <div className={styles.overview}>

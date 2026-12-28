@@ -19,9 +19,9 @@ export interface PickKind {
 }
 
 export const PICK_COLUMNS: { id: PickColumn; label: string }[] = [
-  { id: 'white', label: 'As White' },
-  { id: 'e4', label: 'Against 1.e4' },
-  { id: 'd4', label: 'Against 1.d4' },
+  { id: 'white', label: 'Playing White' },
+  { id: 'e4', label: 'Black against e4' },
+  { id: 'd4', label: 'Black against d4' },
 ];
 
 export const PICK_KINDS: PickKind[] = [
@@ -31,7 +31,7 @@ export const PICK_KINDS: PickKind[] = [
     blurb: 'Take the centre, get your pieces out. Start here.',
     lines: {
       white: [['e4 e5 Nf3 Nc6 Bc4'], ['d4 d5 c4']],
-      e4: [['e4 e5', 'Open Game, 1...e5'], ['e4 e5 Nf3 Nf6']],
+      e4: [['e4 e5', 'Open Game'], ['e4 e5 Nf3 Nf6']],
       d4: [['d4 d5 c4 e6'], ['d4 Nf6 c4 e6 Nc3 Bb4']],
     },
   },

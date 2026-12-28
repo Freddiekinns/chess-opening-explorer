@@ -77,6 +77,48 @@
         flex: 1;
         color: var(--color-text-secondary);
       }
+      .ways {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        max-width: 612px;
+        margin-top: 32px;
+      }
+      .way {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 8px;
+        border: 1px solid var(--border-default);
+        border-radius: var(--radius-md);
+        background: var(--surface-raised);
+      }
+      .way i {
+        display: grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        border-radius: var(--radius-sm);
+        background: var(--surface-elevated);
+      }
+      .way svg {
+        width: 20px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+      }
+      .way b,
+      .way span {
+        display: block;
+        font-size: 16px;
+        font-weight: 600;
+      }
+      .way span {
+        color: var(--color-text-secondary);
+        font-size: 13px;
+        font-weight: 400;
+      }
       .note {
         margin-top: 20px;
         max-width: 730px;
@@ -105,6 +147,26 @@
         <div class="move"><b>6.Bg5</b><span>Main Line</span>28%</div>
         <div class="move"><b>6.Be3</b><span>English Attack</span>22%</div>
       </div>
+    </div>
+    <div class="ways">
+      <div class="way">
+        <i
+          ><svg viewBox="0 0 24 24"><path d="M3 3v18h18M18 17V9M13 17V5M8 17v-3" /></svg
+        ></i>
+        <div><b>Analyse your games</b><span>From Chess.com or Lichess</span></div>
+      </div>
+      <div class="way">
+        <i
+          ><svg viewBox="0 0 24 24">
+            <path d="M21 5h-7M10 5H3M21 12h-9M8 12H3M21 19h-5M12 19H3M14 3v4M8 10v4M16 17v4" /></svg
+        ></i>
+        <div><b>Browse all openings</b><span>By level, style or family</span></div>
+      </div>
+    </div>
+    <div class="note">
+      Ways on from the home page: two side by side on a computer, one to a row on a phone, where the
+      board joins them with a small board as its picture. Icons are for these alone, never for the
+      openings above them.
     </div>
     <div class="note">
       The board home page. Arrows are the most played moves: thicker is more played, and the tag is

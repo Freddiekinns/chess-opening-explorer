@@ -184,6 +184,23 @@ const NextMoves: React.FC<{
   );
 };
 
+/** The board before a move, on a phone: its home page leads here. */
+export const StartPanel: React.FC<{
+  position: BoardPosition;
+  view: MovesView | null;
+  onPlay: (san: string) => void;
+}> = (props) => {
+  const byKeyboard = useRef(false);
+  return (
+    <div className={styles.panel}>
+      <h1 className={styles.name} tabIndex={-1}>
+        Find an opening by its moves
+      </h1>
+      <NextMoves {...props} ply={0} byKeyboard={byKeyboard} />
+    </div>
+  );
+};
+
 /** What to say, and where to go, when the position has no name. */
 const ShareButton: React.FC<{ phone: boolean; onShare: () => void }> = ({ phone, onShare }) => (
   <button

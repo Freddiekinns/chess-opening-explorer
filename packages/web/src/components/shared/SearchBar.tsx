@@ -187,15 +187,14 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           // on the input keeps the row alive to receive it.
           <div className="search-hub-dropdown" onMouseDown={(e) => e.preventDefault()}>
             <SearchHub
-              onSelect={({ fen }) => {
+              onSelect={(row) => {
                 setIsFocused(false);
                 setDismissed(true);
                 // Hub rows come from history and the repertoire, so the
-                // opening may not be in the loaded index slice. Consumers
-                // navigate by FEN; the rest of the record is only carried
-                // through when we happen to have it.
-                const match = openingsData.find((entry) => entry.fen === fen);
-                onSelect(match ?? { fen, name: '', eco: '', moves: '', src: 'hub' });
+                // opening may not be in the loaded index slice. The row has
+                // the moves, which the board home page plays.
+                const match = openingsData.find((entry) => entry.fen === row.fen);
+                onSelect(match ?? { ...row, src: 'hub' });
               }}
               onSurprise={() => {
                 setIsFocused(false);

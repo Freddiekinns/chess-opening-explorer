@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import homeBoard from 'virtual:home-board';
 import { MiniBoard } from '../shared/MiniBoard';
 import { PICK_COLUMNS, PICK_KINDS, sideOf, type Pick, type PickKind } from '../../lib/homePicks';
-import type { Side } from '../../lib/boardLine';
+import { sideFor, type Side } from '../../lib/boardLine';
 import { plainClick } from '../../lib/plainClick';
 import styles from './HomePicks.module.css';
 
@@ -39,9 +39,9 @@ interface KindTabsProps {
   onKind: (kind: string) => void;
 }
 
-const KindTabs: React.FC<KindTabsProps> = ({ kind, onKind }) => (
+const KindTabs: React.FC<KindTabsProps & { saved?: boolean }> = ({ kind, onKind, saved }) => (
   <div className={styles.chips}>
-    {PICK_KINDS.map(({ id, title }: PickKind) => (
+    {[...(saved ? [SAVED] : []), ...PICK_KINDS].map(({ id, title }) => (
       <button
         key={id}
         type="button"
@@ -55,58 +55,111 @@ const KindTabs: React.FC<KindTabsProps> = ({ kind, onKind }) => (
   </div>
 );
 
-interface HomePicksProps extends KindTabsProps {
+/** Beside the kinds of pick, once something is saved. */
+const SAVED = { id: 'saved', title: 'Your repertoire' };
+/** Tiles in a row: the last few saved, or one pick for each job. */
+const TILES = 3;
+
+interface SavedOpening {
+  fen: string;
+  name: string;
+  moves: string;
+}
+
+interface HomePicksProps {
+  phone: boolean;
+  saved: SavedOpening[];
+  /** The kind on show; null until one is chosen, when what's saved comes first. */
+  kind: string | null;
+  onKind: (kind: string) => void;
   onPick: (pick: Pick) => void;
+  onSaved: (opening: SavedOpening, side: Side) => void;
   onSeeAll: (style: string) => void;
 }
 
 /**
- * "What should I play?": a row for each kind of opening, a column for each job.
- * Where it is narrow, one kind at a time, or the filters end up three screens
- * down. The rest are hidden by CSS, so their links are still there to crawl.
+ * Three openings to start from: the visitor's own once they have saved some,
+ * and until then one for each job. A computer has tabs for the other kinds,
+ * hidden by CSS so their links are still there to crawl. A phone has the one
+ * row, or the ways on below it would be off the screen.
  */
-export const HomePicks: React.FC<HomePicksProps> = ({ kind: chosen, onKind, onPick, onSeeAll }) => (
-  <div className={`${styles.wrap} ${styles.home}`}>
-    <KindTabs kind={chosen} onKind={onKind} />
-    <div className={styles.kinds}>
-      <div className={styles.columns} aria-hidden="true">
-        <span />
-        {PICK_COLUMNS.map(({ id, label }) => (
-          <span key={id}>{label}</span>
-        ))}
-      </div>
-      {PICK_KINDS.map((kind) => (
-        <section
-          key={kind.id}
-          className={`${styles.kind} ${kind.id === chosen ? styles.kindOn : ''}`}
-          aria-labelledby={`kind-${kind.id}`}
-        >
+export const HomePicks: React.FC<HomePicksProps> = (props) => {
+  const { phone, saved, onKind, onPick, onSaved, onSeeAll } = props;
+  const hasSaved = saved.length > 0;
+  const kind =
+    props.kind && !phone && (props.kind !== SAVED.id || hasSaved)
+      ? props.kind
+      : hasSaved
+        ? SAVED.id
+        : PICK_KINDS[0].id;
+
+  const seeAllSaved = saved.length > TILES && (
+    <Link to="/repertoire" className={styles.seeAll}>
+      See all {saved.length} saved
+    </Link>
+  );
+  const savedTiles = saved.slice(0, TILES).map((opening) => {
+    const side = sideFor(opening.name);
+    return (
+      <Tile key={opening.fen} opening={opening} side={side} onOpen={() => onSaved(opening, side)} />
+    );
+  });
+  const pickTiles = (id: string) =>
+    PICK_COLUMNS.map((column) => {
+      const pick = picksOf(id).find((p) => p.column === column.id)!;
+      return (
+        <Tile
+          key={column.id}
+          opening={pick}
+          side={sideOf(pick)}
+          caption={column.label}
+          onOpen={() => onPick(pick)}
+        />
+      );
+    });
+
+  if (phone) {
+    return (
+      <section className={styles.home} aria-labelledby="home-openings">
+        <div className={styles.about}>
+          <h2 id="home-openings">{hasSaved ? SAVED.title : 'Good first openings'}</h2>
+          {seeAllSaved}
+        </div>
+        <div className={styles.row}>{hasSaved ? savedTiles : pickTiles(kind)}</div>
+      </section>
+    );
+  }
+
+  return (
+    <div className={styles.home}>
+      <KindTabs kind={kind} onKind={onKind} saved={hasSaved} />
+      {kind === SAVED.id && (
+        <section aria-label={SAVED.title}>
+          {seeAllSaved && (
+            <div className={styles.about}>
+              <p>The last three you saved</p>
+              {seeAllSaved}
+            </div>
+          )}
+          <div className={styles.row}>{savedTiles}</div>
+        </section>
+      )}
+      {PICK_KINDS.map(({ id, title, blurb, style }: PickKind) => (
+        <section key={id} className={id === kind ? undefined : styles.off} aria-label={title}>
           <div className={styles.about}>
-            <h2 id={`kind-${kind.id}`}>{kind.title}</h2>
-            <p>{kind.blurb}</p>
-            {kind.style && (
-              <button type="button" className={styles.seeAll} onClick={() => onSeeAll(kind.style!)}>
-                See all {homeBoard.counts[kind.style].toLocaleString('en-GB')}
+            <p>{blurb}</p>
+            {style && (
+              <button type="button" className={styles.seeAll} onClick={() => onSeeAll(style)}>
+                See all {homeBoard.counts[style].toLocaleString('en-GB')}
               </button>
             )}
           </div>
-          {PICK_COLUMNS.map(({ id, label }) => {
-            const pick = picksOf(kind.id).find((p) => p.column === id)!;
-            return (
-              <Tile
-                key={id}
-                opening={pick}
-                side={sideOf(pick)}
-                caption={label}
-                onOpen={() => onPick(pick)}
-              />
-            );
-          })}
+          <div className={styles.row}>{pickTiles(id)}</div>
         </section>
       ))}
     </div>
-  </div>
-);
+  );
+};
 
 interface OtherOpeningsProps extends KindTabsProps {
   /** On the board now, so not offered. */

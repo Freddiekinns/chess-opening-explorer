@@ -2,24 +2,13 @@
   container-type: inline-size;
 }
 
-.kinds {
-  --about: minmax(120px, 1.15fr);
+/* What a kind is about, and the way to all of it. */
+.about {
   display: flex;
-  flex-direction: column;
-  gap: var(--space-6);
-}
-
-.columns,
-.kind {
-  display: grid;
-  grid-template-columns: var(--about) repeat(3, minmax(0, 1fr));
+  align-items: center;
+  justify-content: space-between;
   gap: var(--space-4);
-}
-
-.columns {
-  margin-bottom: calc(-1 * var(--space-4));
-  color: var(--color-text-secondary);
-  font-size: var(--text-base);
+  min-height: 36px;
 }
 
 .about h2,
@@ -32,22 +21,24 @@
 }
 
 .about p {
-  margin: var(--space-1) 0 0;
+  margin: 0;
   color: var(--color-text-secondary);
   font-size: var(--text-base);
   line-height: var(--line-height-snug);
 }
 
 .seeAll {
+  flex-shrink: 0;
   min-height: 36px;
   padding: 0;
   border: 0;
   background: none;
   color: var(--color-text-primary);
   font-size: var(--text-base);
+  line-height: 36px;
   text-decoration: underline;
   text-decoration-color: var(--border-strong);
-  text-underline-offset: 3px;
+  text-underline-offset: 4px;
   cursor: pointer;
 }
 
@@ -55,10 +46,20 @@
   text-decoration-color: currentColor;
 }
 
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.off {
+  display: none;
+}
+
 .tile {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--space-1);
   min-width: 0;
   color: var(--color-text-primary);
   text-decoration: none;
@@ -82,11 +83,9 @@
   text-wrap: balance;
 }
 
-/* On a computer the row at the top has the column's heading. */
 .caption {
-  display: none;
   color: var(--color-text-secondary);
-  font-size: var(--text-sm);
+  font-size: var(--text-base);
 }
 
 .others {
@@ -100,12 +99,18 @@
   margin: var(--space-1) 0 var(--space-3);
 }
 
-/* Wide enough, every kind is on show. */
 .home > .chips {
-  display: none;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 0 var(--space-2);
+  margin: 0 0 var(--space-1);
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--border-default);
 }
 
 .chip {
+  flex-shrink: 0;
   min-height: 40px;
   padding: 0;
   border: 0;
@@ -114,6 +119,10 @@
   font-size: var(--text-base);
   white-space: nowrap;
   cursor: pointer;
+}
+
+.home .chip {
+  min-height: 44px;
 }
 
 .chip:hover,
@@ -137,55 +146,6 @@
 
 /* A phone, or the narrow column beside a tablet's board. */
 @container (max-width: 519px) {
-  .columns {
-    display: none;
-  }
-
-  .kind {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: var(--space-2) var(--space-3);
-  }
-
-  .home > .chips {
-    display: flex;
-    justify-content: space-between;
-    gap: 0 var(--space-3);
-    margin: 0 0 var(--space-2);
-  }
-
-  .home .chip {
-    min-height: 44px;
-  }
-
-  .kind:not(.kindOn),
-  .home .about h2 {
-    display: none;
-  }
-
-  .about {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    column-gap: var(--space-3);
-  }
-
-  .about p {
-    margin: 0;
-  }
-
-  .caption {
-    display: block;
-  }
-
-  .tile {
-    gap: var(--space-1);
-  }
-
-  .tileName {
-    font-size: var(--text-sm);
-  }
-
   .chips {
     flex-wrap: nowrap;
     overflow-x: auto;
@@ -194,5 +154,21 @@
 
   .shelf {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1199px) {
+  .row {
+    gap: var(--space-3);
+  }
+
+  .caption {
+    font-size: var(--text-sm);
+  }
+}
+
+@media (max-width: 767px) {
+  .about {
+    min-height: 32px;
   }
 }

@@ -222,6 +222,11 @@
   white-space: nowrap;
 }
 
+/* The page has its own search box in view. Not while this one is in use. */
+.waiting:not(:focus-within) {
+  visibility: hidden;
+}
+
 .searchMobileBtn:hover {
   color: var(--color-text-primary);
   border-color: var(--border-hover);

@@ -196,7 +196,9 @@ test.describe('phone', () => {
   test('search opens over the page, once', async ({ page }) => {
     await page.goto(HOME);
     await expect(page.getByRole('banner').getByRole('button')).toHaveCount(0);
-    await page.getByPlaceholder('Search by name or moves').tap();
+    const field = page.getByPlaceholder('Search by name or moves');
+    expect((await field.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    await field.tap();
     await expect(page.getByRole('dialog', { name: 'Search openings' })).toBeVisible();
   });
 

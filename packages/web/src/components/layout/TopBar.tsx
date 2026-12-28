@@ -1,4 +1,4 @@
-import { useState, useRef } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import { Search, Loader2 } from 'lucide-react';
 import SearchOverlay from '../shared/SearchOverlay';
@@ -7,6 +7,8 @@ import { SearchRow, SurpriseRow } from '../shared/SearchRow';
 import { SearchNoResults } from '../shared/SearchNoResults';
 import { useOpeningSearch, type SearchResult } from '../../hooks/useOpeningSearch';
 import { useOpenOpening } from '../../hooks/useOpenOpening';
+import { useIsMobile } from '../../hooks/useMediaQuery';
+import { decodeLine, isBoardAtStart } from '../../lib/boardLine';
 import { homeBoard } from '../../lib/homeSwitch';
 import { fetchRandomOpening } from '../../lib/randomOpening';
 import { trackEvent } from '../../lib/analytics';
@@ -84,9 +86,22 @@ function TopBarSearch() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const openOpening = useOpenOpening();
-  // The board home page has no search box of its own, so the bar's is a box there.
-  const { pathname } = useLocation();
+  // The board home page has its own search box, so the bar's waits until that is
+  // out of reach: scrolled past, or gone because an opening is on the board.
+  const { pathname, hash } = useLocation();
+  const phone = useIsMobile();
   const onBoardHome = homeBoard && pathname === '/';
+  const pageHasSearch =
+    onBoardHome && decodeLine(hash).sans.length === 0 && !(phone && isBoardAtStart(hash));
+  const [scrolledPast, setScrolledPast] = useState(false);
+  useEffect(() => {
+    if (!pageHasSearch) return;
+    const look = () => setScrolledPast(window.scrollY > 120);
+    look();
+    window.addEventListener('scroll', look, { passive: true });
+    return () => window.removeEventListener('scroll', look);
+  }, [pageHasSearch]);
+  const waiting = pageHasSearch && !scrolledPast ? styles.waiting : '';
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setQuery(e.target.value);
@@ -206,7 +221,7 @@ function TopBarSearch() {
   return (
     <>
       {/* Desktop: inline search + surprise me */}
-      <div className={styles.searchDesktop}>
+      <div className={`${styles.searchDesktop} ${waiting}`}>
         <div className={styles.searchField}>
           <input
             ref={inputRef}
@@ -235,7 +250,7 @@ function TopBarSearch() {
       {/* Mobile: search icon opening the full-screen overlay (design 2a:
           recents + repertoire + surprise me before typing, live results after) */}
       <button
-        className={`${styles.searchMobileBtn} ${onBoardHome ? styles.searchMobileBox : ''}`}
+        className={`${styles.searchMobileBtn} ${onBoardHome ? styles.searchMobileBox : ''} ${waiting}`}
         onClick={() => setMobileOpen(true)}
         aria-label="Search openings"
         title="Search openings"

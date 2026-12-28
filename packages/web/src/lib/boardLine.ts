@@ -27,6 +27,12 @@ export function encodeLine({ sans, side, tab }: BoardLine): string {
   return `#${[...moves, side, ...(tab && isTab(tab) ? [tab] : [])].join('-')}`;
 }
 
+/**
+ * A phone's home page has no board on it, so the board at the start is an
+ * address of its own there: a side with no moves. A computer shows home.
+ */
+export const isBoardAtStart = (hash: string) => /^#(white|black)$/.test(hash);
+
 export function decodeLine(hash: string): BoardLine {
   let text = hash.replace(/^#/, '');
   try {

@@ -71,8 +71,16 @@ is about 22 kB heavier), and it cannot be tried in production first.
   players over 2200 do. The opening's own page still practises its bare line.
 - **Anything that opens an opening uses `useOpenOpening`**, which plays it on
   the board on `/` and goes to its page elsewhere.
-- **A narrow column shows one kind of pick at a time**, by CSS so the others'
-  links stay in the page. All five put the filters three screens down a phone.
+- **The first screen is for choosing where to go**, so it holds little: search,
+  three openings and the ways on (`WaysOn`). A computer shows one kind of pick
+  at a time, by CSS so the others' links stay in the page. The first build put
+  21 controls on a phone's first screen, twice today's page.
+- **A phone's home page has no board.** The board at the start is an address of
+  its own there, `/#white` or `/#black` (`isBoardAtStart`); a computer reads the
+  same address as home. So on a phone the start of a line is the board, and home
+  is Back or Discover.
+- **One search box at a time.** The home page's own is in view until it is
+  scrolled past or an opening is up; only then does the top bar show its own.
 - **Paste a game is on `/analyse`** (`PasteAGame`), not on the board: three
   visits had used it in ten weeks.
 - **The picks are chosen by hand** in `lib/homePicks.ts`; their text is the

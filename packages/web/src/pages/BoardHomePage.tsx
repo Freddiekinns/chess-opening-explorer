@@ -8,23 +8,24 @@ import React, {
   useRef,
   useState,
 } from 'react';
-import { Link, useLocation, useNavigate, useNavigationType } from 'react-router-dom';
+import { useLocation, useNavigate, useNavigationType } from 'react-router-dom';
 import {
   ArrowUpDown,
-  BarChart3,
   ChevronLeft,
   ChevronRight,
   MoveUpRight,
   RotateCcw,
-  Shuffle,
-  SlidersHorizontal,
+  Search,
 } from 'lucide-react';
 import homeBoard from 'virtual:home-board';
 import type { Chess as ChessClass } from 'chess.js';
 import { ExplorerBoard, type MoveArrow } from '../components/home/ExplorerBoard';
-import { HomePicks, OtherOpenings, Tile } from '../components/home/HomePicks';
-import { OpeningPanel } from '../components/home/OpeningPanel';
+import { HomePicks, OtherOpenings } from '../components/home/HomePicks';
+import { OpeningPanel, StartPanel } from '../components/home/OpeningPanel';
+import { WaysOn } from '../components/home/WaysOn';
 import { PopularOpeningsGrid } from '../components/landing/PopularOpeningsGrid';
+import { SearchBar } from '../components/shared/SearchBar';
+import SearchOverlay from '../components/shared/SearchOverlay';
 import { Toast } from '../components/shared/Toast';
 import { useIsMobile } from '../hooks/useMediaQuery';
 import { useMyLevel } from '../hooks/useMyLevel';
@@ -37,12 +38,12 @@ import { useShareLink } from '../hooks/useShareLink';
 import {
   decodeLine,
   encodeLine,
+  isBoardAtStart,
   type PanelTab,
   numbered,
   positionKey,
   replayLine,
   sansFromMoves,
-  sideFor,
   type Side,
 } from '../lib/boardLine';
 import {
@@ -89,9 +90,10 @@ const startsWith = (line: string[], start: string[]) =>
   line.length >= start.length && start.every((san, i) => san === line[i]);
 
 /**
- * The home page as a board you can play on (#304). With nothing played it says
- * what to learn; with an opening on the board the same screen teaches it. Off
- * until `homeSwitch.ts` says otherwise; LandingPage.tsx is what visitors see.
+ * The home page as a board you can play on (#304). With nothing played it helps
+ * you pick an opening; with one on the board the same screen teaches it. A phone
+ * has no room for both, so there the board has a button of its own. Off until
+ * `homeSwitch.ts` says otherwise; LandingPage.tsx is what visitors see.
  *
  * The line is in the address (lib/boardLine.ts), so every way in — a pick, a
  * card, search, the repertoire, a pasted game, a move — is a navigation, and
@@ -116,16 +118,19 @@ const BoardHomePage: React.FC = () => {
     tab: askedTab,
   } = useMemo(() => decodeLine(location.hash), [location.hash]);
   const up = asked.length > 0;
+  const atStart = phone && isBoardAtStart(location.hash);
+  /** The board has the screen, and the home content is out of sight. */
+  const away = up || atStart;
   useEffect(() => {
     if (Chess) return;
-    if (up) return loadChess();
+    if (away) return loadChess();
     if (typeof requestIdleCallback === 'function') {
       const id = requestIdleCallback(loadChess, { timeout: 3000 });
       return () => cancelIdleCallback(id);
     }
     const timer = setTimeout(loadChess, 1500);
     return () => clearTimeout(timer);
-  }, [Chess, up, loadChess]);
+  }, [Chess, away, loadChess]);
 
   // --- The line, and where on it the board is.
   const replayed = useMemo(() => {
@@ -159,12 +164,16 @@ const BoardHomePage: React.FC = () => {
         {
           pathname: '/',
           search: location.search,
-          hash: encodeLine({ sans, side: options.side ?? side }),
+          // No moves is home on a computer, and the board at the start on a phone.
+          hash:
+            phone && sans.length === 0
+              ? `#${options.side ?? side}`
+              : encodeLine({ sans, side: options.side ?? side }),
         },
         { replace: !options.push, state: next }
       );
     },
-    [navigate, location.search, side]
+    [navigate, location.search, side, phone]
   );
 
   /** Plays a move from here. The first one is a history entry; the rest replace
@@ -237,7 +246,8 @@ const BoardHomePage: React.FC = () => {
     if (next !== tab) trackEvent('board_tab', { tab: next });
     setTab(next);
   };
-  const [kind, setKind] = useState('classical');
+  const [kind, setKind] = useState<string | null>(null);
+  const [searching, setSearching] = useState(false);
   const { isSaved, toggleWithToast, toast } = useRepertoireToast();
   const { repertoire } = useRepertoire();
 
@@ -336,25 +346,25 @@ const BoardHomePage: React.FC = () => {
   // --- Scrolling. The home content stays mounted under an opening, so Back
   // finds its filters and its place.
   const homeScroll = useRef(0);
-  const wasUp = useRef(up);
+  const wasAway = useRef(away);
   useEffect(() => {
     const remember = () => {
-      if (!wasUp.current) homeScroll.current = window.scrollY;
+      if (!wasAway.current) homeScroll.current = window.scrollY;
     };
     window.addEventListener('scroll', remember, { passive: true });
     return () => window.removeEventListener('scroll', remember);
   }, []);
   useLayoutEffect(() => {
-    if (wasUp.current === up && !state.chosen) return;
-    const returning = wasUp.current && !up;
-    wasUp.current = up;
+    if (wasAway.current === away && !state.chosen) return;
+    const returning = wasAway.current && !away;
+    wasAway.current = away;
     const top = returning && navigationType === 'POP' ? homeScroll.current : 0;
     window.scrollTo(0, top);
     if (!returning) return;
     // Again a frame later: the browser's own restore for a Back can land after this.
     const frame = requestAnimationFrame(() => window.scrollTo(0, top));
     return () => cancelAnimationFrame(frame);
-  }, [up, state.chosen, navigationType, location.key]);
+  }, [away, state.chosen, navigationType, location.key]);
 
   // The tile or link pressed is hidden once its opening is up, and a hidden
   // element drops focus to the top of the page. So it moves to the opening's
@@ -369,11 +379,13 @@ const BoardHomePage: React.FC = () => {
     // The browser may not have dropped it yet, so a hidden one counts as lost.
     const active = document.activeElement;
     if (active && active !== document.body && !active.closest('[hidden]')) return;
-    const target = up ? panelRef.current?.querySelector('h2') : homeFocus.current;
-    if (!up) homeFocus.current = null;
-    if (up && !nameShown) return;
+    const target = away
+      ? panelRef.current?.querySelector<HTMLElement>('h1, h2')
+      : homeFocus.current;
+    if (!away) homeFocus.current = null;
+    if (away && !nameShown) return;
     target?.focus({ preventScroll: true });
-  }, [up, nameShown, openingFen]);
+  }, [away, nameShown, openingFen]);
 
   useEffect(() => {
     if (practising) return;
@@ -411,11 +423,10 @@ const BoardHomePage: React.FC = () => {
   const seoDescription =
     'Explore 12,000+ chess openings with videos, studies, win rates, and practice tools. Find the perfect opening for your style.';
 
-  const savedShown = phone ? 3 : 4;
   const lastMove = ply > 0 ? replayed?.squares[ply - 1] : null;
 
   return (
-    <div className={`landing-page ${styles.page} ${up ? styles.up : ''}`}>
+    <div className={`landing-page ${styles.page} ${away ? styles.up : ''}`}>
       <title>{seoTitle}</title>
       <meta name="description" content={seoDescription} />
       <link rel="canonical" href={canonicalUrl} />
@@ -429,8 +440,8 @@ const BoardHomePage: React.FC = () => {
       <meta name="twitter:description" content={seoDescription} />
 
       <div className={`${styles.top} ${practising ? styles.practising : ''}`}>
-        <div className={styles.boardColumn}>
-          {practising && opening && drill?.from !== drillFrom ? (
+        <div className={styles.boardColumn} hidden={phone && !away}>
+          {phone && !away ? null : practising && opening && drill?.from !== drillFrom ? (
             <p className={styles.hint} role="status">
               Loading practice…
             </p>
@@ -474,7 +485,7 @@ const BoardHomePage: React.FC = () => {
                 legal={legal}
                 onMove={onMove}
                 plan={plan}
-                home={!up}
+                home={!away}
                 onTouched={Chess ? undefined : loadChess}
               />
               <div className={styles.controls}>
@@ -581,6 +592,11 @@ const BoardHomePage: React.FC = () => {
 
         <div className={styles.side}>
           <div ref={setPracticeSlot} hidden={!practising} />
+          {atStart && position && (
+            <div ref={panelRef}>
+              <StartPanel position={position} view={view} onPlay={play} />
+            </div>
+          )}
           {!practising && up && (
             <div ref={panelRef}>
               <OpeningPanel
@@ -614,65 +630,39 @@ const BoardHomePage: React.FC = () => {
               />
               <OtherOpenings
                 fen={opening?.fen}
-                kind={kind}
+                kind={homeBoard.picks.some((p) => p.kind === kind) ? kind! : 'classical'}
                 onKind={setKind}
                 onPick={(p) => pick(p, 'other')}
               />
             </div>
           )}
-          <div hidden={up} onFocus={keepHomeFocus}>
-            <div className={styles.intro}>
-              <h1>Pick an opening to learn</h1>
-              <p>Play a move on the board, search by name, or start with one of these.</p>
-              <div className={styles.ways}>
-                <button type="button" onClick={surprise}>
-                  <Shuffle size={16} aria-hidden="true" />
-                  Surprise me
-                </button>
-                <button type="button" onClick={toAll}>
-                  <SlidersHorizontal size={16} aria-hidden="true" />
-                  Browse all
-                </button>
-                <Link to="/analyse">
-                  <BarChart3 size={16} aria-hidden="true" />
-                  Analyse your games
-                </Link>
-              </div>
+          <div className={styles.home} hidden={away} onFocus={keepHomeFocus}>
+            <h1>Pick an opening to explore</h1>
+            <div className={styles.search}>
+              <Search size={18} aria-hidden="true" />
+              {/* A phone's opens over the page, as every search on a phone does. */}
+              <SearchBar
+                placeholder="Search by name or moves"
+                onSelect={(found) => openOpening(found, 'search')}
+                onSurprise={surprise}
+                onActivate={phone ? () => setSearching(true) : undefined}
+              />
             </div>
-            {repertoire.length > 0 && (
-              <section className={styles.repertoire} aria-labelledby="your-repertoire">
-                <div className={styles.rowHead}>
-                  <h2 id="your-repertoire">Your repertoire</h2>
-                  {repertoire.length > savedShown && (
-                    <Link to="/repertoire">See all {repertoire.length}</Link>
-                  )}
-                </div>
-                <div className={styles.saved}>
-                  {repertoire.slice(0, savedShown).map((entry) => {
-                    const from = sideFor(entry.name);
-                    return (
-                      <Tile
-                        key={entry.fen}
-                        opening={entry}
-                        side={from}
-                        onOpen={() => openOpening(entry, 'repertoire', from)}
-                      />
-                    );
-                  })}
-                </div>
-              </section>
-            )}
             <HomePicks
+              phone={phone}
+              saved={repertoire}
               kind={kind}
               onKind={setKind}
               onPick={(p) => pick(p, 'pick')}
+              onSaved={(entry, from) => openOpening(entry, 'repertoire', from)}
               onSeeAll={seeAll}
             />
+            <WaysOn phone={phone} onBrowse={toAll} />
           </div>
         </div>
       </div>
 
-      <section ref={allRef} className={styles.all} hidden={up} onFocus={keepHomeFocus}>
+      <section ref={allRef} className={styles.all} hidden={away} onFocus={keepHomeFocus}>
         <PopularOpeningsGrid
           className="main-grid"
           title="All openings"
@@ -680,6 +670,8 @@ const BoardHomePage: React.FC = () => {
           onOpen={(card) => openOpening(card, 'card')}
         />
       </section>
+
+      <SearchOverlay open={searching} onClose={() => setSearching(false)} />
 
       {shareMessage ? (
         <Toast message={shareMessage} showStar={false} />

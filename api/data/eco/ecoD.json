@@ -49925,7 +49925,7 @@
     "name": "QGA: Classical, 8...Bb7 9.Rd1 Nbd7 10.Nc3 Qc7",
     "scid": "D29l",
     "analysis_json": {
-      "description": "This is a main line of the classical Queen's Gambit Accepted, leading to a strategically rich and complex middlegame. Both sides have completed their initial development and now fight for central control and the initiative. The position is dynamically balanced, with White aiming for a central break (d4-d5) and Black seeking queenside counterplay and pressure against the d4-pawn. This opening is perfect for strategic players who enjoy maneuvering and understanding the nuances of pawn structures and piece activity.",
+      "description": "This is a main line of the classical Queen's Gambit Accepted. Black gave up the centre early, and has used the time to expand with ...a6 and ...b5 and put a bishop on the long diagonal. White is ahead in development, with the king already castled and a rook on d1 behind the d-pawn, while Black's king is still on e8. That makes the next few moves important: White would like to open the centre at once, and Black would like to castle first.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -49966,10 +49966,10 @@
         "The battle of the long diagonals (Bb7 vs. Bb3)"
       ],
       "common_plans": [
-        "White's Plan: Prepare and execute the d4-d5 pawn break to open the center, often followed by activating the pieces towards Black's king.",
-        "Black's Plan: Control the d5 square, often by playing ...cxd4, and then exert pressure on White's potentially isolated d-pawn.",
-        "White's Plan: Use the pressure from the Rd1 and Bb3 to restrict Black's pieces and build a slow, positional advantage.",
-        "Black's Plan: Utilize the queenside pawn majority (...b4) to create weaknesses in White's camp and potentially a passed pawn."
+        "White: Consider d5 to open the d-file and the b3-bishop's diagonal while Black's king is still on e8.",
+        "Black: Reply to e4 with ...cxd4 and then ...Bc5, developing with an attack on White's knight on d4 before castling.",
+        "White: Play e4 to take the centre and free the c1-bishop, with e5 to follow against the f6-knight.",
+        "Black: Use the queenside pawns with ...b4 to push the c3-knight away from the centre, which takes some of the force out of d5 and e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T20:00:01.082Z"
@@ -71944,7 +71944,7 @@
     "name": "QGD: Ragozin, Vienna, 6.e4 c5 7.Bxc4",
     "scid": "D39h",
     "analysis_json": {
-      "description": "This variation of the Ragozin is a fiercely sharp and tactical battle, representing one of the most critical theoretical tests for both sides. White's ambitious central push with 6.e4 is met by Black's immediate counter-punch 6...c5, leading to a wide-open game where initiative and precise calculation are paramount. This opening is ideal for well-prepared, dynamic players who enjoy complex, double-edged positions and are comfortable navigating a tactical minefield from the very first moves.",
+      "description": "This is one of the most heavily studied lines of the Queen's Gambit, where the Ragozin and the Vienna meet. White has built a broad centre and won back the pawn on c4, and Black has broken it up straight away with ...c5. White will normally take on d4 with the knight and accept damaged queenside pawns in return for quick development. Black's king is still in the middle, so both players need to know what they're doing here.",
       "style_tags": [
         "Sharp",
         "Tactical",
@@ -71987,10 +71987,10 @@
         "King Safety in an Open Position"
       ],
       "common_plans": [
-        "White: After the exchanges, White aims to consolidate the powerful pawn center, complete development, and use the space advantage to launch an attack.",
-        "Black: Black seeks to undermine White's center, generate rapid counterplay against White's pieces, and exploit the open lines before White can fully coordinate.",
-        "White: A key plan involves recapturing on d4 with the knight, castling quickly, and trying to prove that Black's king is the more vulnerable one.",
-        "Black: Develop pieces quickly with moves like ...Nc6 and ...Qa5, putting immediate pressure on White's central pawns and pieces to disrupt their consolidation."
+        "White: Recapture with Nxd4 and let Black damage the queenside pawns, relying on fast development and the pin on the f6-knight.",
+        "Black: Take on c3 with ...Bxc3+ and follow up with ...Qa5, when the queen attacks both White's new weak pawn and the g5-bishop.",
+        "White: Use the check Bb5+ to disturb Black's development before castling, and look at exchanging on f6 to weaken Black's kingside pawns.",
+        "Black: Once the queen is active, develop with ...Nbd7 and ...O-O and play against White's weak c-pawn on the half-open c-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T21:54:09.182Z"
@@ -125651,7 +125651,7 @@
     "name": "Gruenfeld: 5.Bf4 O-O 6.Rc1 dxc4",
     "scid": "D92",
     "analysis_json": {
-      "description": "This variation of the Gruenfeld Defense leads to a highly dynamic and concrete struggle. White aims to build a large pawn center after recapturing on c4, while Black relies on intense piece activity and pressure from the fianchettoed bishop to undermine White's structure. The game is often a race between White's central control and Black's queenside counterplay, suiting players who are comfortable with sharp, tactical positions and have a deep understanding of dynamic imbalances.",
+      "description": "Here Black meets White's quiet Bf4 system by taking on c4 before White is ready to recapture. Castling early has given Black a safe king, and now the pieces can come out quickly. White will get the pawn back and has the makings of a strong centre, but the kingside is still at home. As so often in the Gruenfeld, Black lets White have the centre and then attacks it, with the bishop on g7 bearing down on the d4-pawn.",
       "style_tags": [
         "Dynamic",
         "Sharp",
@@ -125694,8 +125694,8 @@
         "Exploiting Piece Activity"
       ],
       "common_plans": [
-        "White: Play e3 and Bxc4 to solidify the center, expand with e4 to gain space, and use the central pawn mass to support a kingside attack.",
-        "Black: Challenge White's center with ...c5, develop pieces quickly to target White's d4 pawn, and use the long diagonal for the g7-bishop to create queenside pressure."
+        "White: Take the centre with e4 and regain the pawn with Bxc4, or play the calmer e3 first. Then castle quickly, before Black's pressure on d4 grows.",
+        "Black: Undermine d4 with ...Bg4, pinning the f3-knight against the queen, and ...Nc6 or ...c5. Against a slower set-up, ...Be6 holds on to the c4-pawn for a while."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T11:34:54.403Z"

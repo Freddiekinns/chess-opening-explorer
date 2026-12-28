@@ -18840,7 +18840,7 @@
     "name": "Queen's Indian: Petrosian, 5.Nc3 Bxf3",
     "scid": "E12j",
     "analysis_json": {
-      "description": "This variation of the Queen's Indian Defense, championed by Tigran Petrosian, is a profound strategic choice where Black immediately trades a bishop for a knight to inflict a structural weakness on White. The resulting positions are highly unbalanced: White gains the bishop pair and an open g-file for potential attacks, while Black obtains a solid pawn structure and long-term targets in White's camp. This opening is perfect for deep, strategic players who enjoy maneuvering and exploiting subtle positional imbalances over quick tactical skirmishes.",
+      "description": "Black gives up the bishop that is usually the pride of the Queen's Indian, taking the knight on f3 so that White's pawns are doubled. White can take back with either pawn. The g-pawn strengthens the centre and opens the g-file for a rook, while the e-pawn gives easy development. White has the two bishops in either case. Black gets a compact position without weaknesses, and hopes to keep things closed enough for the knights to hold their own.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -18880,10 +18880,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Utilize the bishop pair and the open g-file for a kingside attack, often combined with a central push with e4.",
-        "Black: Establish a light-square blockade (especially on e4), challenge the center with ...d5 and ...c5, and target White's structural weaknesses.",
-        "Black: Create queenside counterplay with pawn advances (...a5, ...c5) to distract White from their kingside ambitions.",
-        "White: Aim to open the position to activate the two bishops and prove their superiority over Black's knights."
+        "White: Recapture with the g-pawn, then build a broad centre with e4 and use the half-open g-file with Rg1 if Black castles short.",
+        "Black: Stake a claim in the centre with ...d5 before White can take it over, which also keeps the light squares under control.",
+        "Black: Attack d4 with ...c5 once the king is safe, while White is still busy bringing out the bishops.",
+        "White: Recapture with the e-pawn for quick development, castle early, then open the game so that the two bishops count."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-25T00:31:24.261Z"
@@ -103691,7 +103691,7 @@
     "name": "King's Indian: Mar del Plata, Benko Attack, 11...Nf6",
     "scid": "E99",
     "analysis_json": {
-      "description": "The Benko Attack against the Mar del Plata is a fiercely sharp and double-edged battle, epitomizing the King's Indian Defense's aggressive spirit. White's 11.g4 directly challenges Black's kingside ambitions, leading to a complex tactical melee where both sides race to execute attacks on opposite wings. This opening is perfect for fearless, tactical players who thrive on complex calculations and are willing to take significant risks to fight for the initiative.",
+      "description": "In the usual Mar del Plata, White attacks on the queenside and Black goes for White's king. The Benko Attack is White's attempt to spoil that. By playing g4, White steps onto the wing where Black wants to attack and tries to stop the kingside pawns from rolling forward. It looks risky in front of the king, but with the centre locked it isn't easy for Black to exploit. If White can keep the kingside under control, the extra queenside space should tell.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -103733,10 +103733,10 @@
         "Prophylaxis against opponent's plan"
       ],
       "common_plans": [
-        "White: Advance on the queenside with the c5 pawn break, open the c-file, and create pressure on Black's d6-pawn. Use the knight on e1 to support the queenside or challenge Black's kingside.",
-        "Black: Prepare and execute the ...f4 pawn push to open lines against the white king. Transfer pieces to the kingside for a decisive attack, often involving sacrifices.",
-        "White: Use the g4-pawn to restrain Black's kingside and potentially open the g-file for an attack of their own.",
-        "Black: Challenge White's g4-pawn with moves like ...h5 or by rerouting the knight to g6 to control f4."
+        "White: Bring the e1-knight to d3, where it supports the c5 break against the d6-pawn. The knight also keeps an eye on f4 and e5.",
+        "Black: Attack the g4-pawn with ...h5, trying to open the h-file or the g-file before White has sorted out the kingside.",
+        "White: Play h4 so that ...h5 can be met by g5, which locks the kingside and leaves White free to work on the queenside.",
+        "Black: Exchange the bad bishop with ...Kh8, ...Neg8 and ...Bh6, since the g7-bishop is shut in by the pawn on e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T22:10:02.873Z"

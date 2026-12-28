@@ -35702,7 +35702,7 @@
       "ct": "Caro-Kann Defense, Labahn Attack"
     },
     "analysis_json": {
-      "description": "The Labahn Attack is a rare and highly aggressive double gambit against the Caro-Kann, designed to immediately shatter Black's solid structure. White sacrifices one or two pawns on the queenside to seize space, disrupt development, and create a chaotic, imbalanced game. This opening is perfect for creative and tactical players who enjoy fighting for the initiative from the outset and are comfortable in sharp, unorthodox positions.",
+      "description": "The Labahn Attack is an offbeat way to drag a Caro-Kann player out of familiar territory. White has rushed the b-pawn to b5 to attack the pawn on c6, leaving the pawn on e4 to look after itself. The b-pawn is not really lost if Black takes it, because White's bishop can recapture with check. The e-pawn is the true gambit. White gets quick play and open lines on the queenside, but Black has a sound position and stands better with sensible moves.",
       "style_tags": [
         "Aggressive",
         "Gambit",
@@ -35744,10 +35744,10 @@
         "Disrupting Development"
       ],
       "common_plans": [
-        "White aims to open the a and b-files for the rooks, develop the c1 bishop to b2, and generate a lasting initiative on the queenside to compensate for the sacrificed pawn(s).",
-        "Black's main plan is to accept the gambit with ...cxb5, followed by consolidating the extra material, completing development, and weathering White's initial storm before converting the advantage.",
-        "If Black accepts with ...dxe4, White will often recapture with Nc3, aiming for rapid development and central influence, treating the position like a dynamic Scandinavian Defense.",
-        "Black can decline the gambit with ...e6, aiming for a more solid, French-like structure, though this can cede a space advantage to White on the queenside."
+        "White: Exchange on c6, then use the half-open b-file and the long diagonal with Bb2 to make life awkward on the queenside.",
+        "Black: Take the more valuable pawn with ...dxe4. If White takes on c6, recapture with the knight and develop quickly with a pawn to spare.",
+        "White: After ...dxe4, attack the e4-pawn with Nc3 and develop fast, since the compensation fades if Black is allowed to consolidate.",
+        "Black: Choose the quiet ...e6 to keep a solid centre in the style of a French Defence, and later play ...c5 to gain space."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:46:50.383Z"
@@ -115965,7 +115965,7 @@
     "name": "Sicilian: Richter-Rauzer, Larsen, Main Line, 10.Bd2",
     "scid": "B61h",
     "analysis_json": {
-      "description": "This variation of the Richter-Rauzer is a sharp, double-edged battleground where both sides have clear attacking intentions. White's 10.Bd2 is a solid and flexible response to Black's active queen, sidestepping immediate threats and preparing for a classic opposite-side castling middlegame. The resulting positions are highly complex and tactical, suiting players who thrive on calculating concrete variations and fighting for the initiative.",
+      "description": "Larsen's idea in the Richter-Rauzer is to develop with ...Bd7 and ...Rc8 before touching the kingside pawns. After the exchange on d4 both queens are active, and White has just pulled the bishop back to d2. It isn't a retreat without a purpose: the bishop now faces Black's queen on a5, with only the knight on c3 in between, so Black has to watch for that knight moving. White has space, while Black has the half-open c-file and a sound pawn structure.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -116008,8 +116008,8 @@
       "common_plans": [
         "White: Initiate a kingside pawn storm with f3, g4, and h4-h5 to open lines against the Black king.",
         "Black: Launch a queenside counter-attack with ...a6 and ...b5-b4 to undermine White's king position.",
-        "White: Reposition the queen (e.g., to e3 or f2) to support the attack and control key central squares.",
-        "Black: Use the active queen on a5 to create threats, pressure weak pawns (like c2), and disrupt White's coordination."
+        "White: Guard the a2-pawn with Kb1, then look for Nd5, which uncovers the d2-bishop against the queen on a5 and attacks the f6-knight at the same time.",
+        "Black: Hit White's queen with ...e5 to gain time, accepting a weak d5-square, or offer a queen exchange with ...Qc5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:01:17.005Z"
@@ -118951,7 +118951,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...Be7, 9.f4 Nxd4 10.Qxd4 Qa5 11.Kb1",
     "scid": "B65d",
     "analysis_json": {
-      "description": "This is a classic, sharp variation of the Richter-Rauzer Attack, leading to a tense middlegame with opposite-side castling. White aims for a powerful kingside attack fueled by the f4-pawn, while Black seeks counterplay on the queenside, often targeting the white king. This opening is perfect for well-prepared, tactical players who thrive in complex, double-edged positions where a single mistake can be decisive.",
+      "description": "This is a classic line of the Richter-Rauzer Attack, with the kings castled on opposite sides. White's queen has a commanding post on d4, and the last move tucks the king onto b1, away from trouble on the c-file. Black's queen on a5 looks towards White's king and along the fifth rank at the bishop on g5. White usually strikes first, while Black still has to bring out the c8-bishop.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -118993,10 +118993,10 @@
         "Prophylaxis (Kb1)"
       ],
       "common_plans": [
-        "White: Initiate a kingside pawn storm with g4-g5 to open lines against the black king.",
-        "Black: Launch a queenside counterattack with ...a6 and ...b5-b4 to undermine White's king position.",
-        "White: Control the d5 square to prevent Black's central break and use the e-file for pressure.",
-        "Black: Use the queen on a5 to create threats and tie down White's pieces, often targeting the e4 pawn."
+        "White: Break with e5 to open the d-file and drive away the f6-knight, Black's main kingside defender.",
+        "Black: Play ...Rd8 first, so that e5 can be met safely, then develop with ...Bd7-c6 and push ...b5-b4 against the c3-knight.",
+        "White: Meet ...h6 with h4, leaving the bishop on g5. If Black takes it, the h-file opens for the h1-rook.",
+        "Black: Challenge the g5-bishop with ...h6 and look to exchange pieces, since fewer attackers make the castled king easier to defend."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:15:12.524Z"
@@ -162502,7 +162502,7 @@
     "eco": "B01",
     "src": "ct",
     "analysis_json": {
-      "description": "The Schiller-Pytel Variation is a sharp and provocative line where Black uses the queen aggressively to create immediate tactical problems. By attacking the b2-pawn and c4-bishop, Black aims to seize the initiative and disrupt White's development, leading to a complex, double-edged game. This opening is well-suited for dynamic players who are comfortable with early complications and enjoy fighting for the initiative from the outset.",
+      "description": "The Schiller-Pytel is a Scandinavian in which Black's queen retreats to d6 instead of a5. In this line the queen has gone out again to b4, attacking both the bishop on c4 and the pawn on b2. It is an awkward double attack for a moment, but White can meet it with a simple bishop move. Black's queen has now moved three times, and White has more pieces out, so Black needs to settle down and develop before the queen gets chased around.",
       "style_tags": [
         "Aggressive",
         "Tactical",
@@ -162541,8 +162541,8 @@
         "Development vs. Threats"
       ],
       "common_plans": [
-        "White: Neutralize the queen with Bb3, complete development (O-O), and seek to punish Black's early queen excursion.",
-        "Black: Maintain pressure on the queenside, often with ...b5, complete development, and exploit any tactical opportunities that arise from White's response."
+        "White: Retreat with Bb3, which saves the bishop and covers the b2-pawn, then gain time with a3 or with Ng3 against the f5-bishop.",
+        "Black: Finish developing with ...e6, ...Nbd7 and ...Be7, and have a retreat ready for the queen on a5 or b6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:58:42.213Z"

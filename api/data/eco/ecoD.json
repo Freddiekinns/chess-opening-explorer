@@ -48214,7 +48214,7 @@
       "icsbot": "Russian Gambit, QGA "
     },
     "analysis_json": {
-      "description": "The Russian Gambit is a sharp and aggressive pawn sacrifice by White within the solid Classical Defense of the Queen's Gambit Accepted. By thrusting the e-pawn forward, White immediately opens the position to seize the initiative, accelerate development, and launch a direct attack. This opening is perfect for dynamic, tactical players who enjoy taking calculated risks to fight for an early advantage, leading to complex and unbalanced middlegames.",
+      "description": "The Russian Gambit injects some danger into a normally calm opening. White has already castled and offers the e-pawn to open the centre before Black is ready. If Black takes it, White gets quick development and lines pointing at a king that needs at least two more moves to castle. If Black declines, White's e-pawn can push on. The gambit is considered playable but not fearsome, and a careful opponent should reach a good position.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -48257,10 +48257,10 @@
         "Central Breakthrough"
       ],
       "common_plans": [
-        "White aims to use the open e-file and development lead for a kingside attack.",
-        "White seeks to prevent Black from consolidating the extra pawn and completing development.",
-        "Black's plan is to accept the pawn, weather the initial storm, and convert the material advantage in the endgame.",
-        "Black must carefully neutralize White's initiative, often by returning the pawn at an opportune moment to equalize."
+        "White: If Black takes on e4, push d5 to open the centre, then put a rook on e1 against the king.",
+        "White: If Black declines, push on to e5 to chase the f6-knight and gain space for a kingside attack.",
+        "Black: Accept with ...Nxe4, then hurry with ...Be7 and ...O-O, handing the pawn back if that wins time to castle.",
+        "Black: Decline with ...b5 to gain time against the c4-bishop, then develop with ...Bb7, attacking the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T19:50:41.604Z"
@@ -134051,7 +134051,7 @@
       "icsbot": "Petrosian Variation, QGD "
     },
     "analysis_json": {
-      "description": "This variation of the Queen's Gambit Declined leads to a deeply strategic and positional battle. White voluntarily gives up the bishop pair to create a solid central pawn structure, aiming to control the center and prepare the e4 pawn break. Black, in return, gains the long-term advantage of the two bishops and will seek to create counterplay on the queenside or challenge White's central grip. This opening is ideal for patient, strategic players who enjoy maneuvering and accumulating small advantages over a long game.",
+      "description": "White has given up a bishop for a knight in this Queen's Gambit Declined, which is less of a concession than it sounds. The exchange cost Black time, and White is ahead in development. Black has just taken on c4 and will use the moment White spends recapturing to free the position, above all by getting the bishop on c8 into play. White wants to keep a grip on the centre, while Black's two bishops are waiting for the game to open.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -134093,10 +134093,10 @@
         "Control of Key Squares (e4, d5)"
       ],
       "common_plans": [
-        "White: Prepare and execute the e3-e4 pawn break to seize central space and activate pieces. Use the semi-open c-file for pressure against Black's queenside.",
-        "Black: Utilize the bishop pair by opening the position at a favorable moment. Launch a queenside minority attack with ...b5-b4 to create weaknesses in White's camp.",
-        "White: Systematically improve piece placement, often rerouting the knight from f3 to e2 to support the e4-break and control d4.",
-        "Black: Control the e4-square to prevent White's main plan, and prepare counter-breaks like ...c5 or ...e5."
+        "White: Recapture with Bxc4 and prepare e4 with Qe2, taking more of the centre before Black's bishops get open lines.",
+        "Black: Free the position with ...e5, which challenges d4 and lets the c8-bishop out once the d7-knight moves.",
+        "White: Bring the c3-knight to e4 to attack the f6-bishop, the one that adds most to Black's ...e5 break.",
+        "Black: Gain space with ...b5 against a bishop on c4, then play ...Bb7 and prepare ...c5 to open the long diagonal."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T12:18:56.998Z"

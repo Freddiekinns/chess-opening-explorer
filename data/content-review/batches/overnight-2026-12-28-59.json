@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/pp1n1pp1/2p1pb1p/8/2pP4/2NBPN2/PP3PPP/2RQ1RK1 w - - 0 11",
+      "name": "QGD: 4.Bg5 Be7 5.Nf3 h6 6.Bxf6 Bxf6 7.e3",
+      "eco": "D53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 sent the f3-knight back to e2 for no reason and plan 4 was loose; the fight over ...e5 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2q1rk1/1bp1bppp/p1n1pn2/1p6/3P1B2/5NP1/PPQ1PPBP/RN3RK1 w - - 4 11",
+      "name": "Catalan: Open, Classical, 8.Qxc4, 10.Bf4 Nc6",
+      "eco": "E05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 spoke of pressure on a d5-pawn that does not exist; ...Nb4 against the c2-queen and the fight over ...c5 were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/p2ppppp/2p2n2/1p6/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4",
+      "name": "Slav Indian: Kudischewitsch Gambit",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview called ...b5 a pawn sacrifice in Benko style, but ...cxb5 wins the pawn straight back; the plans followed the same misreading.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/p1pp1ppp/2n5/bp2p3/2BPP3/2P2N2/P4PPP/RNBQK2R w KQkq - 0 7",
+      "name": "Italian Game: Evans Gambit, Leonhardt Countergambit",
+      "eco": "C52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 recommended 7.O-O, which leaves the c4-bishop en prise to ...bxc4; ...Nxd4 after 7.Bxb5 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p3pn2/2p5/2BPP3/5N2/PP3PPP/RNBQ1RK1 b kq - 0 7",
+      "name": "Queen's Gambit Accepted: Classical Defense, Russian Gambit",
+      "eco": "D27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "All four plans were generic; 7...Nxe4 with d5 or Re1, and the quiet ...b5, were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/p2nbppp/2p1pn2/1p1p4/2PP4/5NP1/PPQNPPBP/R1B2RK1 w - - 0 9",
+      "name": "Catalan Opening: Closed Variation, Rabinovich Variation",
+      "eco": "E09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 supported b5 with ...a6 and then put the bishop on a6 too; c5 with e4, the main answer, was only half explained.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n1pn2/8/1bPP4/2N1P3/PP2NPPP/R1BQKB1R b KQkq - 2 5",
+      "name": "Nimzo-Indian: Taimanov, 5.Ne2",
+      "eco": "E40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 combined f3 with Ng3 without a reason and plans 2 to 4 were general; the a3 question to the bishop was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp1n1pbp/3p2p1/2pP4/4PP2/2NB4/PP4PP/R1BQK1NR b KQkq - 4 9",
+      "name": "Benoni: Four Pawns, Taimanov, 9.Bd3",
+      "eco": "A67",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1, 3 and 4 were generic or odd (moving the d3-bishop again); ...Qh4+ and the e5 break were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2q1rk1/pp1bbppp/2nppn2/8/3NPP2/2N1B3/PPP1B1PP/R2Q1R1K b - - 2 10",
+      "name": "Sicilian: Scheveningen, Modern, 9.f4 Bd7 10.Kh1",
+      "eco": "B83",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were generic; ...Nxd4 with ...Bc6 and White's e5 break were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kbnr/ppp3pp/2N5/1B1q4/2P1p3/8/PP1P1PPP/R1BQK2R b KQkq - 0 8",
+      "name": "Ruy Lopez: Schliemann, 4.Nc3 fxe4 5.Nxe4 d5 6.Nxe5",
+      "eco": "C63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 spoke of a3 and consolidating the knight; the discovered check, Qh5+ and the attack on Black's queen by c4 were missing.",
+      "severity": "substantive"
+    }
+  ]
+}

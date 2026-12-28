@@ -78472,7 +78472,7 @@
     "moves": "1. d4 c6 2. Nf3 Nf6 3. c4 b5",
     "name": "Slav Indian: Kudischewitsch Gambit",
     "analysis_json": {
-      "description": "The Kudischewitsch Gambit is a sharp and provocative response, immediately challenging White's queenside with the ...b5 thrust. Black sacrifices a pawn to seize the initiative, open lines for their pieces, and create dynamic imbalances, much in the spirit of the Benko Gambit. This opening is perfect for aggressive, creative players who thrive in tactical complications and enjoy fighting for the initiative from the outset.",
+      "description": "The Kudischewitsch Gambit is not a gambit in the usual sense. Black attacks the pawn on c4 with ...b5, and if White takes, the pawn on c6 simply takes back. What Black really gives up is a share of the centre, because a c-pawn is swapped for a b-pawn and White keeps the pawn on d4. In return Black gets an open c-file and a clear diagonal for a bishop on b7. White is comfortable, but the surprise is playable.",
       "style_tags": [
         "Gambit",
         "Aggressive",
@@ -78514,8 +78514,8 @@
         "Disrupting Development"
       ],
       "common_plans": [
-        "Black aims for long-term queenside pressure on the b-file after cxb5 cxb5, often with ...a6, ...Rb8, and fianchettoing the light-squared bishop.",
-        "White can accept the gambit and try to consolidate the extra pawn and central control, or decline with moves like a4 or e3 to challenge Black's setup directly."
+        "Black: After cxb5 cxb5, protect the b5-pawn with ...a6 and put the bishop on b7, where it controls e4 and slows White's centre.",
+        "White: Exchange with cxb5 and attack the b5-pawn with e3, developing with gain of time. After castling, use a4 to loosen Black's queenside or prepare e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-17T16:19:54.046Z"
@@ -126664,7 +126664,7 @@
     "name": "Benoni: Four Pawns, Taimanov, 9.Bd3",
     "scid": "A67e",
     "analysis_json": {
-      "description": "The Taimanov Variation of the Four Pawns Attack is a fiercely sharp and complex battleground. White seizes a massive space advantage with an ambitious central pawn phalanx, aiming for a decisive kingside attack. Black, though cramped, embraces the challenge with dynamic counter-attacking plans, primarily centered around the ...b5 pawn break to undermine White's structure. This opening leads to double-edged, tactical positions that reward precise calculation and a high tolerance for risk.",
+      "description": "White has checked on b5, forced Black's knight back to d7 and then withdrawn the bishop to d3. The point is that the knight on d7 now gets in the way of Black's other pieces, just when Black needs quick counterplay. White's pawns on d5, e4 and f4 take up a lot of room and can march forward if nothing stops them. Black has a strong bishop on g7 and queenside chances. Many players consider this the most testing answer to the Modern Benoni.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -126707,10 +126707,10 @@
         "Prophylaxis against Pawn Breaks"
       ],
       "common_plans": [
-        "White: Launch a kingside attack using the f-pawn and pieces, often with f5 and g4 pushes, while trying to restrain Black's ...b5 break.",
-        "Black: Prepare and execute the ...b5 pawn break to open queenside lines and challenge White's center.",
-        "White: Reposition the d3 bishop (e.g., to c2 or e2) to support the center and prepare for castling.",
-        "Black: Use the powerful g7 bishop to exert long-range pressure on White's position and create tactical opportunities."
+        "White: Develop with Nf3 and O-O, then break with e5 or f5 to open lines towards Black's king.",
+        "Black: Prepare ...b5 with ...Na6, ...Nc7 and ...Rb8 to get the queenside pawns moving before White's attack arrives.",
+        "White: Use a4 to slow down ...b5, Black's main source of queenside play.",
+        "Black: Consider the check ...Qh4+, which White usually blocks with the g-pawn, slightly weakening the king. Otherwise castle and bring the b8-knight to c7 by way of a6."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T12:33:19.091Z"

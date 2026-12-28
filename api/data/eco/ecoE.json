@@ -6886,7 +6886,7 @@
     "name": "Catalan: Open, Classical, 8.Qxc4, 10.Bf4 Nc6",
     "scid": "E05v",
     "analysis_json": {
-      "description": "This line of the Open Catalan represents a dynamic and theoretically rich battle. White leverages the power of the fianchettoed bishop and central pressure, while Black establishes a solid queenside and seeks active counterplay. The game evolves into a complex strategic struggle where understanding piece activity, pawn breaks, and long-term plans is more critical than immediate tactical blows, making it ideal for sophisticated players who enjoy deep, nuanced positions.",
+      "description": "In this Open Catalan White has won back the pawn on c4, and Black has used the time to gain queenside space and place a bishop on b7 opposite White's own. White's bishop on f4 looks at the pawn on c7, the weak point of Black's set-up. Black has replied by bringing the knight to c6, even though it stands in front of that pawn, because it can jump to b4 with an attack on the queen. If Black gets in ...c5, the position is close to equal.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -6926,10 +6926,10 @@
         "Targeting Weak Pawns/Squares"
       ],
       "common_plans": [
-        "White: Play Rd1 to pressure d5, maneuver the f3-knight (e.g., to e5), and prepare the e2-e4 pawn break to open the position for the g2-bishop.",
-        "Black: Challenge the d4-pawn, often via ...Nd5. Solidify the queenside and use the b-pawn as a lever for counterplay. Neutralize the g2-bishop with the active Bb7.",
-        "White: Reposition the queen from c2 to a more active square (e.g., b1 or d3) to support central plans or queenside pressure.",
-        "Black: Complete development and connect the rooks, often with ...Rfc8 or ...Ra7, preparing to fight for key files."
+        "White: Put a rook on d1 and a knight on c3, then look for e4 or d5 to open the centre for the g2-bishop.",
+        "Black: Play ...Nb4 to attack the c2-queen, then support the freeing ...c5 with ...Rc8.",
+        "White: Keep an eye on c7 with the f4-bishop and the queen. Once Black's knight has moved from the c6-square, use Ne5 to exchange the light-squared bishops and aim at the weakened square it left.",
+        "Black: Once the queen has been driven away, challenge the f4-bishop with ...Nd5, so that White has to move it or allow an exchange that eases the pressure on c7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T22:47:23.502Z"
@@ -10292,7 +10292,7 @@
       "ct": "Catalan Opening, Closed Variation"
     },
     "analysis_json": {
-      "description": "The Rabinovich Variation is a sharp and ambitious response to the solid Closed Catalan, initiated by Black's immediate queenside thrust 8...b5. This move challenges White's central control and spatial ambitions, transforming a typically quiet, strategic game into a dynamic and complex struggle. This opening is ideal for players who enjoy creating imbalances and fighting for the initiative, as it leads to double-edged positions where understanding pawn structure and dynamic potential is paramount.",
+      "description": "Black gives the Closed Catalan a different flavour by pushing the b-pawn two squares. The pawn attacks c4 and asks White to make up their mind about the queenside straight away. White usually has two good answers. One is to push past with c5 and turn attention to the centre, the other is to exchange on b5 and use the open c-file. Black gains space but leaves the c6-pawn a little weak, and that can tell later if the position opens up.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -10334,10 +10334,10 @@
         "Minority Attack"
       ],
       "common_plans": [
-        "White's main plan is to challenge Black's queenside expansion, typically with cxb5. After ...cxb5, White will pressure the b5 and d5 pawns, utilize the open c-file, and unleash the power of the g2 bishop.",
-        "Black aims to justify the ...b5 push by creating lasting queenside pressure. Plans involve supporting the b-pawn with ...a6, developing the light-squared bishop (often to a6), and generating counterplay against White's center.",
-        "A key strategic decision for White is whether to play c5, locking the queenside and aiming to play on the kingside, or to engage in the central and queenside fight after cxb5.",
-        "Black must carefully manage the potential weakness of the c6-pawn and the d5-square, which can become targets for White's pieces after the pawn exchanges."
+        "White: Push c5 to close the queenside, then prepare e4, where White has more space and better-placed pieces.",
+        "Black: If White pushes c5, chip at the queenside pawns with ...a5 and prepare ...e5 to stop White from having it all in the centre.",
+        "White: Alternatively, exchange with cxb5 to open the c-file, then use the queen and a rook there while Black sorts out the c8-bishop.",
+        "Black: Develop with ...Bb7 and ...Rc8 behind the c6-pawn, then look for ...c5 to free the bishop and remove the weakness."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-24T23:44:27.648Z"
@@ -46905,7 +46905,7 @@
     "name": "Nimzo-Indian: Taimanov, 5.Ne2",
     "scid": "E40",
     "analysis_json": {
-      "description": "The Taimanov Variation with 5.Ne2 is a highly strategic and flexible approach against the Nimzo-Indian. White sidesteps the classic doubled c-pawns at the cost of slightly passive knight development, aiming for a solid pawn structure and long-term central control. This opening leads to a complex maneuvering game where understanding pawn breaks and piece placement is paramount, making it ideal for patient, strategic players who enjoy accumulating small advantages.",
+      "description": "White's knight move to e2 has a simple aim. If Black takes on c3, White can recapture with the other knight, so the doubled pawns that worry many players against the Nimzo-Indian never appear. The drawback is that the knight on e2 stands in the way of the bishop on f1, and White needs a move or two to untangle. Black can use that time to take a share of the centre. The positions are steady, with fewer early tactics than in other lines.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -46946,10 +46946,10 @@
         "The ...d5 pawn break"
       ],
       "common_plans": [
-        "White: Support the center with a3 and f3, maneuver the Ne2 to g3, and slowly build pressure on the center and kingside.",
-        "Black: Execute the ...d5 pawn break to challenge for the center and equalize.",
-        "White: Maintain structural integrity by recapturing on c3 with the knight, aiming for a slight, lasting positional edge.",
-        "Black: Develop pieces to active squares, often rerouting the Nc6 to e7, and create counterplay against White's sometimes passive setup."
+        "White: Ask the b4-bishop to decide with a3. If it takes on c3, the e2-knight recaptures and White keeps healthy pawns and the two bishops.",
+        "Black: Play ...d5 to gain space in the centre, and tuck the bishop back with ...Be7 if White attacks it.",
+        "White: If Black plays ...d5, exchange pawns there, then move the e2-knight to f4 or g3 so that the f1-bishop can come out.",
+        "Black: Choose ...d6 and ...e5 instead, putting pawns on dark squares, with the c6-knight helping to support e5."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T11:32:25.055Z"

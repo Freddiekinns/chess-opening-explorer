@@ -11873,7 +11873,7 @@
       "icsbot": "Venezolana "
     },
     "analysis_json": {
-      "description": "The Mieses Opening, Venezolana Variation, is a flexible, system-based approach where White adopts a King's Indian Attack setup against Black's solid, Sicilian-like structure. The game is primarily strategic, focusing on piece maneuvering and long-term plans rather than immediate confrontation. This opening is ideal for patient players who enjoy building up their position methodically before launching a decisive middlegame attack, often on the kingside.",
+      "description": "White opens with the modest d-pawn move and then heads for a set-up that resembles the Closed Sicilian. The bishop goes to g2, the e-pawn usually advances to e4, and the kingside pawns can follow later. Black has a free hand in the meantime and can take space in the centre at once. There is little contact between the pieces early on, so both sides can develop as they like. The position is equal, and understanding the plans counts for more than knowing moves.",
       "style_tags": [
         "System-based",
         "Strategic",
@@ -11913,10 +11913,10 @@
         "Central Pawn Breaks"
       ],
       "common_plans": [
-        "White's primary plan is to complete a King's Indian Attack formation (Bg2, Nf3, 0-0) and then launch a kingside attack, often initiated by the f2-f4 pawn push.",
-        "White often prepares and executes the e2-e4 pawn break to seize central space and open lines for the pieces.",
-        "Black typically responds by expanding on the queenside with moves like ...a6 and ...b5 to create counterplay.",
-        "Alternatively, Black can directly challenge White's central ambitions with a timely ...d5 pawn break."
+        "White: Play Bg2, e4 and f4 before Nf3, then castle and push on the kingside with f5.",
+        "White: Use e4 to hold back ...d5, or after an early ...d5 play e4 to challenge it and open the long diagonal for the g2-bishop.",
+        "Black: Expand on the queenside with ...Rb8 and ...b5, followed by ...b4 to push the c3-knight away.",
+        "Black: Take the centre with ...d5, and answer an advance of White's e-pawn with ...d4 to gain time on the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-15T09:24:05.145Z"
@@ -115596,7 +115596,7 @@
     "name": "Benko Gambit: 4.Nf3 Bb7 5.a4",
     "scid": "A57e",
     "analysis_json": {
-      "description": "This variation represents White's attempt to sidestep the main Benko Gambit, aiming for a more positional struggle. By playing 5.a4, White immediately challenges Black's queenside expansion, leading to a complex strategic battle where White's central space is pitted against Black's active pieces and long-term pressure. This line is ideal for players who want to fight against the Benko on their own terms, avoiding the typical open-file compensation Black usually receives.",
+      "description": "White sidesteps the main Benko Gambit here by leaving the pawn on b5 alone and attacking it from the other side with the a-pawn. Black has to decide what to do with the queenside. Pushing the b-pawn past keeps things closed, which means Black doesn't get the open files that the Benko is known for. White then builds a pawn centre with the e-pawn, and Black looks for ways to undermine the pawn on d5. White has a small space advantage.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -115637,10 +115637,10 @@
         "Pawn Structure Transformation"
       ],
       "common_plans": [
-        "White: Neutralize Black's queenside pressure, solidify the center, and prepare the e2-e4 pawn break to gain more space.",
-        "Black: Maintain pressure on the queenside, use the Bb7 to control key diagonals, and create weaknesses in White's camp.",
-        "White: Develop pieces to solid squares and exploit the long-term strength of the d5 pawn.",
-        "Black: Aim for a favorable endgame where White's advanced pawns can become targets."
+        "White: After ...b4, bring the b1-knight to d2 and play e4, building a broad centre while the queenside stays closed.",
+        "Black: Push ...b4 to keep White's queenside knight off its best square, then undermine the d5-pawn with ...e6 to open the b7-bishop's diagonal.",
+        "White: If Black takes on c4, develop with Nc3 and e4 and win the pawn back with the bishop.",
+        "Black: Develop with ...g6, ...Bg7 and ...d6, so that the g7-bishop looks down the long diagonal towards White's queenside."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:15:12.430Z"
@@ -119424,7 +119424,7 @@
     "name": "Benko Gambit: 7.e4, Main Line, 11...Nbd7 12.h3 Ra6 13.Re1",
     "scid": "A59o",
     "analysis_json": {
-      "description": "This variation of the Benko Gambit leads to a complex strategic battle where Black's long-term queenside pressure compensates for the sacrificed pawn. White has secured the center and developed harmoniously, with the king uniquely tucked away on g2, aiming to consolidate the extra material. The game is ideal for patient, strategic players who enjoy grinding out advantages based on positional understanding, particularly the dynamic interplay between White's material advantage and Black's lasting initiative on the a- and b-files.",
+      "description": "Black has given a pawn in the Benko Gambit and gets steady pressure on the open a- and b-files in return. White lost the right to castle when the bishops came off on f1, so the king has walked to safety on g2. The rook on e1 supports the pawn on e4 and hints at pushing it further. Black doesn't need to hurry, since the pressure usually lasts into the ending. White is a pawn up and somewhat better if everything holds together.",
       "style_tags": [
         "Gambit",
         "Strategic",
@@ -119464,8 +119464,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "For Black, the primary plan is to intensify pressure on the a- and b-files, often by doubling rooks with ...Rfa8 and maneuvering the knight from d7 to b6. The fianchettoed bishop on g7 is a crucial piece, eyeing White's queenside and center.",
-        "For White, the goal is to consolidate the extra pawn and neutralize Black's pressure. This involves moves like Qc2 and Rb1 to defend the queenside, followed by slowly improving their pieces and seeking favorable exchanges to transition into a winning endgame."
+        "Black: Put the queen on a8 and the f-rook on b8 to press on a2 and b2, and reroute a knight with ...Ne8 and ...Nc7 towards b5.",
+        "White: Defend the queenside with Qc2 and Rb1, trade pieces when possible, and prepare the e5 break that the rook on e1 supports."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T09:37:32.765Z"

@@ -48128,7 +48128,7 @@
       "chronos": "KGD: classical, Svenonius variation"
     },
     "analysis_json": {
-      "description": "The Svenonius Variation is a sophisticated and strategic response to a delayed King's Gambit setup. By exchanging the dark-squared bishop and then the e-pawn for White's f-pawn, Black clarifies the central structure, aiming for solid development and counterplay along the open e-file. The resulting positions are rich and complex, suiting players who enjoy maneuvering and understanding subtle positional nuances rather than engaging in the wild tactics of an open gambit.",
+      "description": "This is a King's Gambit reached by a roundabout route. Black has traded the light-squared bishop for a knight and then taken the pawn on f4, so White will win that pawn back and own the two bishops. There is a catch, though. The bishop on c5 stops White castling kingside, and Black's knight can jump to d4 to attack the queen and the pawn on c2. The chances are about level, and White has to be careful with the king.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -48169,10 +48169,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Recapture on f4 with the bishop, complete development with O-O, and use the open f-file for a kingside attack, often involving Rf1-f3-g3/h3.",
-        "Black: Complete development with ...O-O, challenge White's central control with moves like ...Nd4 or ...c6 followed by ...d5, and use the e-file for counterplay.",
-        "White: Leverage the long-term advantage of the bishop pair to create threats on both sides of the board.",
-        "Black: Neutralize White's initiative, exchange pieces to reduce the power of the bishop pair, and aim for a favorable endgame."
+        "White: Recapture with Bxf4, defend c2 when the knight arrives on d4, and castle queenside, since the c5-bishop stops castling on the other side.",
+        "Black: Jump in with ...Nd4 to hit the f3-queen and c2, then castle and open the centre with ...c6 and ...d5 against White's uncastled king.",
+        "White: Pin the c6-knight with Bb5 before taking on f4. If Black castles, trade on c6 first, because Bxf4 at once allows ...Nd4, hitting the queen and the bishop. Later the half-open f-file helps an attack.",
+        "Black: Once White's queen no longer covers h5, for example after it goes to d2, play ...Nh5 to chase the f4-bishop and try to trade it off, which takes away White's bishop pair."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-20T01:59:30.550Z"

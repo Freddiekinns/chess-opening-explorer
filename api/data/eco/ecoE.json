@@ -35913,7 +35913,7 @@
       "icsbot": "Carlsbad Variation, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The Spielmann Variation with 4. Qb3 is an ambitious attempt by White to challenge the Nimzo-Indian head-on, leading to a sharp and dynamic struggle. By exchanging knights on d2, Black clarifies the central situation, aiming to neutralize White's initiative and exploit active piece play against White's slightly overextended setup. This variation suits players who enjoy complex strategic battles where understanding piece activity and subtle positional nuances is more important than memorizing long theoretical lines.",
+      "description": "In this branch of the Spielmann Variation, Black's knight has hopped into the centre and taken White's bishop on d2. White recaptures, and Black then wins back the pawn on c5. The result is a calm position with level material. Black has the two bishops, while White has easy development and pressure on the d-file, where Black's d-pawn hasn't moved yet. Neither side has much to fear, and the play is slower than the opening moves suggest.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -35953,9 +35953,9 @@
         "Queenside pawn structure"
       ],
       "common_plans": [
-        "White: Consolidate the center with e3, complete development, and use the space advantage to control the position. Plans often revolve around controlling the d-file and preparing a central pawn push.",
-        "Black: Recapture on c5 (usually with the bishop via ...Bxc5), complete development, and use active pieces to create counterplay. Plans can involve challenging White's center with ...d5 or creating pressure on the queenside.",
-        "Both: Fight for control of key central squares like e4 and d5. Transition into an endgame where pawn structure and king activity become crucial."
+        "White: Recapture with Nxd2, then play e3 and Be2 and put a rook on d1 to press on the d7-pawn. The d2-knight can then go to e4.",
+        "Black: Win the pawn back with ...Bxc5, castle, and develop the other bishop with ...b6 and ...Bb7, where it looks down the long diagonal once the c6-knight moves.",
+        "Black: Use the bishop pair as the game opens, and drop the c5-bishop to e7 if a white knight attacks it from e4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:31:42.461Z"
@@ -77811,7 +77811,7 @@
     "name": "King's Indian: Averbakh, 7.d5 e6 8.Qd2 exd5 9.exd5 Re8 10.Nf3 Bg4",
     "scid": "E75j",
     "analysis_json": {
-      "description": "This line of the Averbakh Variation leads to a sharp and highly concrete struggle, diverging from the typical closed nature of the King's Indian. Black immediately challenges White's central control by creating a powerful pin on the f3-knight, turning the game into a tactical battle for the initiative. This opening is perfect for dynamic players who are comfortable with complex, double-edged positions and excel at calculation and exploiting tactical opportunities.",
+      "description": "This Averbakh line has turned into a Benoni type of game, with White's pawn on d5 taking space and the e-file open. Black is a little cramped, so the bishop comes to g4 ready to trade itself for the knight on f3. That gives White the two bishops but leaves Black's other pieces more room. White's king is still in the middle opposite Black's rook, so castling comes first. White then has a small, lasting edge.",
       "style_tags": [
         "Dynamic",
         "Tactical",
@@ -77852,10 +77852,10 @@
         "Central Tension"
       ],
       "common_plans": [
-        "White's Plan: Castle kingside, resolve the pin on f3 (often with O-O and then moving the queen), and use the central space advantage to launch an attack or squeeze Black.",
-        "Black's Plan: Increase pressure on the pinned f3-knight with moves like ...Qb6 and ...Nbd7. Use the open e-file to create threats against White's king and central pawns before White can consolidate.",
-        "White's Plan: Play h3 to force the bishop's hand, aiming to simplify the position and highlight the strength of the d5 pawn in a less tactical environment.",
-        "Black's Plan: Maintain piece activity and pressure, often sacrificing material for a lasting initiative or a direct attack on the white king."
+        "White: Castle at once, recapture on f3 with the bishop, and keep the bishop pair and the space that the d5-pawn gives.",
+        "Black: Take on f3, develop with ...Nbd7, and prepare ...b5 with ...a6. Once White's bishop has recaptured on f3, ...Ne5 attacks it.",
+        "White: After castling, contest the e-file with Rfe1 and meet ...a6 with a4 to hold back Black's queenside pawns.",
+        "Black: Trade rooks on the e-file to ease the lack of space, and use ...Qa5 to support ...b5 and eye the c3-knight."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T19:26:44.895Z"

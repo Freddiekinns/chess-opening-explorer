@@ -77070,7 +77070,7 @@
     "name": "QGD: Semi-Tarrasch, 7.Bd3 Main Line, 10.Re1 Nf6 11.a3",
     "scid": "D42m",
     "analysis_json": {
-      "description": "This line of the Semi-Tarrasch leads to a classic Isolated Queen's Pawn (IQP) position, a battleground rich in strategic and tactical ideas. White leverages central space and active pieces to build a kingside attack, while Black aims to blockade the d4-pawn, trade pieces, and exploit its long-term weakness. This opening is perfect for players who enjoy dynamic middlegames and understand the nuances of fighting for and against the initiative.",
+      "description": "This is a textbook isolated queen's pawn position. White's pawn on d4 has no neighbours to defend it, but it gives the pieces space and good squares, especially e5 for a knight. The small move 11.a3 keeps Black's knight out of b4, so White can line up the queen and bishop against h7. Black wants the opposite kind of game: swap pieces, plant a knight in front of the pawn on d5 and win it later on. If White's attack comes to nothing, the pawn can become a real weakness.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -77113,10 +77113,10 @@
         "Initiative"
       ],
       "common_plans": [
-        "White: Utilize the d5-square as an outpost, build a kingside attack (e.g., with Re1-e3-g3), and consider a d4-d5 pawn push to open lines.",
-        "Black: Blockade the d4-pawn (often with ...Nd5), exchange pieces to reduce White's attacking potential, and pressure the weak d4-pawn to transition into a favorable endgame.",
-        "White: The move 11.a3 prevents Black's ...b5-b4 ideas and prepares to develop the light-squared bishop, maintaining flexibility.",
-        "Black: Create counterplay by challenging White's central control, often targeting the d4-pawn with pieces from the queenside (e.g., ...Bb7, ...Rc8)."
+        "White: Use the d5-square as an outpost, build a kingside attack (e.g., with Re1-e3-g3), and consider a d4-d5 pawn push to open lines.",
+        "Black: Blockade the d4-pawn (often with ...Nd5), exchange pieces to reduce White's attacking potential, and pressure the weak d4-pawn to transition into a favourable endgame.",
+        "White: Now that a3 covers b4, drop the bishop to c2 and put the queen on d3, provoking ...g6 to loosen Black's kingside.",
+        "Black: Play ...b6 and ...Bb7 to add a guard to d5, then bring a rook to c8."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-21T22:22:35.518Z"
@@ -78690,7 +78690,7 @@
     "name": "Semi-Slav: Moscow, 6.Bh4 Gambit, Main Line, 9...Bb7",
     "scid": "D43n",
     "analysis_json": {
-      "description": "The Moscow Gambit is one of the sharpest and most theoretically demanding lines in modern chess, leading to a wildly complex and double-edged battle. White sacrifices a pawn to gain a lead in development and launch a direct attack against Black's king, which is often weakened by the g5-pawn push. This opening is perfect for aggressive, tactical players who are deeply prepared, enjoy high-stakes calculation, and thrive on seizing the initiative.",
+      "description": "White has let the c-pawn go for good and put everything into the centre and quick development. Black has grabbed the pawn, held it with ...b5 and driven White's bishop back to g3, at the price of a loosened kingside. Where will Black's king go? It has no obvious home, and White tries to open the game before it finds one. Black counts on the queenside pawns and the bishop on b7, which becomes a monster if the c6-pawn can ever move. It's an opening for people who like homework.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -78734,10 +78734,10 @@
         "The Battle for the e4-pawn"
       ],
       "common_plans": [
-        "White: Castle short and use the open files (e, f, and potentially h) to attack Black's weakened kingside. The move h4 is often played to undermine g5.",
-        "Black: Consolidate the extra pawn and queenside space advantage. Develop pieces to control the long diagonal with the b7-bishop and challenge White's central dominance.",
-        "White: Maneuver pieces, especially the knights, to strong central squares like e5 to put maximum pressure on Black's position.",
-        "Black: Survive White's initial storm, trade pieces when favorable, and aim to convert the material advantage in the endgame."
+        "White: Undermine g5 with h4, or castle first and jump in with Ne5, which also clears the way for the f-pawn.",
+        "Black: Develop with ...Nbd7 and ...Bg7, and keep ...b4 in hand, since the c3-knight it attacks is guarding e4.",
+        "White: After Ne5 and an exchange on d7, put the g3-bishop on d6, where it stops Black castling kingside.",
+        "Black: Aim for the ...c5 break, supported by ...a6, to open the diagonal for the b7-bishop."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T07:27:26.039Z"
@@ -97071,7 +97071,7 @@
     "name": "QGD: Tartakower, 8.Be2 Bb7 9.Bxf6 Bxf6 10.cxd5 exd5",
     "scid": "D58l",
     "analysis_json": {
-      "description": "The Tartakower Variation of the Queen's Gambit Declined is a premier, strategically rich defense. This specific line leads to a balanced position where long-term plans, centered around the pawn structure, are paramount. White typically aims for a queenside minority attack, while Black seeks central control and counterplay, making it ideal for patient, strategic players who excel at maneuvering and exploiting subtle positional nuances.",
+      "description": "The Tartakower is one of the most trusted ways to defend the Queen's Gambit. White has given up the bishop for the knight on f6 and then fixed the centre by exchanging on d5. That leaves Black with two bishops, but the one on b7 stares at its own pawn. White's knights are at home in this kind of position, and the usual plan is to push the b-pawn to loosen Black's queenside. Black gets free play in return and often breaks with ...c5. The chances are about even.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -97114,9 +97114,9 @@
       ],
       "common_plans": [
         "White's Plan: Initiate the minority attack with b4, followed by b5, to create a weakness on c6. Control the c-file and build pressure on the queenside.",
-        "Black's Plan: Counter the minority attack (e.g., with ...a5 or a timely ...b5). Prepare and execute the ...c5 pawn break to challenge White's center and activate the light-squared bishop.",
-        "White's Plan: Reposition the knight from f3 to d3 (via e1) to support the queenside and control the center.",
-        "Black's Plan: Use the active bishop on b7 to control the long diagonal and create counter-chances, sometimes involving a kingside attack if White is preoccupied on the queenside."
+        "Black's Plan: Counter the minority attack (e.g., with ...a5 or a timely ...b5). Prepare and execute the ...c5 pawn break to challenge White's centre and activate the light-squared bishop.",
+        "White's Plan: Reposition the knight from f3 to d3 (via e1) to support the queenside and control the centre.",
+        "Black: Play ...c5 to give the f6-bishop something to press on d4, and put a rook on e8 to use the half-open e-file."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-22T09:04:03.084Z"

@@ -33421,7 +33421,7 @@
       "icsbot": "English Hybrid, Nimzo-Indian "
     },
     "analysis_json": {
-      "description": "The Romanishin Variation, English Hybrid leads to a dynamic and open game where piece play and central control are paramount. The symmetrical pawn structure often results in a battle for the initiative, with both sides having clear plans based on activating their pieces. This opening is an excellent choice for players who are comfortable with fluid positions and understand the nuances of piece coordination in open and semi-open files.",
+      "description": "This line of the Nimzo-Indian soon becomes an open game, with few pawns left in the centre. White's bishop on g2 looks at the knight on d5 and, beyond it, the pawn on b7. Black in turn attacks White's knight on c3 with that same knight and the bishop on b4. White has to deal with this straight away, either by defending the knight or by putting the queen on b3 to hit both of Black's pieces. If Black solves the problem of the bishop on c8, the game is level.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -33461,10 +33461,10 @@
         "Symmetrical pawn structure"
       ],
       "common_plans": [
-        "White: Utilize the Bg2 on the long diagonal, control the d-file, and prepare the e2-e4 pawn break to gain space and challenge Black's central grip.",
-        "Black: Challenge White's control of the center, particularly the e4-square. Develop pieces actively to create counterplay using the open c- and d-files.",
-        "White: Often plays Qb3 to pressure d5 and b7, coordinating with the Bg2.",
-        "Black: Aims to neutralize the Bg2, often through piece exchanges or by establishing a firm knight on d5."
+        "White: Defend the c3-knight with Bd2, castle, and use the g2-bishop to press on b7 and make it hard for Black to develop the c8-bishop.",
+        "Black: Take on c3 to damage White's queenside pawns, then develop with ...Nd7 or ...Nc6 and put pressure on the c-file.",
+        "White: Play Qb3 to attack the b4-bishop and the d5-knight at once, forcing Black to trade or defend.",
+        "Black: Offer a trade of knights with ...Nc6. If White takes, the b-file opens for a rook, which balances the weaker pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:18:03.123Z"
@@ -85429,7 +85429,7 @@
     "name": "King's Indian: Saemisch, Panno Main Line, 9.Nc1 e5 10.d5",
     "scid": "E84i",
     "analysis_json": {
-      "description": "The Panno Main Line of the Saemisch King's Indian is a battle of opposing wing attacks, epitomizing the strategic depth of this defense. White's d5 move locks the center, committing to a kingside pawn storm, while Black executes a well-prepared counter-attack on the queenside, typically initiated by the ...b5 pawn break. This opening is perfect for strategic players who thrive in complex, closed positions and enjoy executing long-term plans on opposite sides of the board.",
+      "description": "White has just closed the centre in this Sämisch King's Indian, and the pawn on d5 attacks Black's knight on c6. The best reply is a surprising one: the knight jumps forward to d4, where White can win it only at a price. After that both sides usually trade a few pieces and Black breaks with the c-pawn. White has more space and may castle queenside. Black gets active play on the queenside with the rook already on b8.",
       "style_tags": [
         "Strategic",
         "Complex",
@@ -85472,8 +85472,8 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Execute a kingside pawn storm with g4-h4-g5 to open lines against the Black king. Reposition the c1-knight to d3 to support the center and the attack. Restrict Black's queenside counterplay.",
-        "Black: Achieve the ...b5 pawn break to open the b-file and create queenside counterplay. Use the Rb8, a6, and Nc6 setup to support this expansion. Defend tenaciously on the kingside while prosecuting the queenside attack."
+        "White: Meet ...Nd4 with Nb3. If Black supports the knight with the c-pawn, take it en passant and trade on d4 to win a pawn, then develop with Be2 and castle. If the centre stays closed, g4 and h4 gain space on the kingside.",
+        "Black: Play ...Nd4 at once, and after White challenges it support it with ...c5. If White captures that pawn in passing, taking back with the b-pawn opens the file for the b8-rook."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T20:27:35.626Z"

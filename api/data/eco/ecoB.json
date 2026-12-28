@@ -26965,7 +26965,7 @@
       "ct": "Pterodactyl Defense, Sicilian"
     },
     "analysis_json": {
-      "description": "The Siroccopteryx is a sharp and provocative line within the Pterodactyl Defense, characterized by Black's early queen sortie to a5. This move immediately challenges White's central setup, creating a tense, double-edged battle where initiative and tactical precision are paramount. It is designed for audacious players who thrive on creating immediate complications and are comfortable navigating unbalanced, dynamic positions from the very first moves.",
+      "description": "Black brings the queen out early in the Siroccopteryx, a rare line that mixes the Modern Defence with the Sicilian. The queen pins the knight on c3, and the bishop on g7 looks at the pawn on d4. White's bishop on c4 looks natural but is a mistake here. Black can trade pawns on d4 and then move the queen to c5, where it attacks the bishop and the knight on d4 together. White gets some play for the lost piece, but not enough. If Black misses the chance, White has easy development and a good game.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -27007,10 +27007,10 @@
         "Flank attack vs. Central control"
       ],
       "common_plans": [
-        "Black: Undermine the e4-pawn, often via ...cxd4 followed by ...Nc6, to create weaknesses. Use the active queen and g7-bishop to generate threats and prevent White from consolidating.",
-        "White: Complete development efficiently while challenging Black's exposed queen. Secure the center, often with moves like Be3, and use the lead in development to launch an attack.",
-        "Black: Keep the position complex and avoid exchanges that relieve White's central tension. Look for opportunities to attack the f2/f7 squares depending on who is pressing.",
-        "White: Castle, connect the rooks, and prove that Black's queen is a liability rather than a strength by coordinating pieces to harass it."
+        "Black: Take with ...cxd4 at once. When White's knight recaptures, ...Qc5 attacks the c4-bishop and the d4-knight together, and White can't save both. If a knight on d5 then threatens a fork on c7, step aside with ...Kf8.",
+        "White: If Black doesn't take on d4, castle quickly to end the pin on the c3-knight, then use Nd5 or Bd2 to gain time against the queen.",
+        "Black: For a quieter game, play ...d6, trade on d4, then develop with ...Nf6 and castle. Avoid an early ...Bg4, because a bishop sacrifice on f7 followed by a knight check wins the piece back and leaves the king exposed.",
+        "White: Support the centre with Be3 and look for d5 or e5 while Black is still undeveloped."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T20:58:35.282Z"
@@ -32175,7 +32175,7 @@
     "name": "Pirc: Classical, 5.Be2 O-O 6.O-O Bg4 7.Be3 Nc6 8.Qd2 e5",
     "scid": "B08v",
     "analysis_json": {
-      "description": "This line of the Classical Pirc represents a major theoretical crossroads where both sides have developed logically and now contest the center directly. Black's thematic ...e5 pawn break challenges White's central control, leading to a dynamic and strategically complex middlegame. The game's character is defined by the resulting pawn structure, making it ideal for versatile players who can handle both tense strategic maneuvering and sharp tactical sequences.",
+      "description": "Black fights for the centre in this Classical Pirc line with a push of the e-pawn, and White now has to choose. Closing the centre by advancing the d-pawn gains space and drives the knight away, but it lets Black prepare an attack with the f-pawn. Trading on e5 keeps things simpler and leaves a level position with an open d-file. Black's bishop on g4 helps by putting pressure on the knight that protects d4. White has a small edge in space.",
       "style_tags": [
         "Strategic",
         "Dynamic",
@@ -32216,10 +32216,10 @@
         "The fianchettoed bishop's power"
       ],
       "common_plans": [
-        "White's main decision is how to react to ...e5: either push d5 to gain space and cramp Black, or capture with dxe5 to open the position and fight for the d-file.",
-        "Black aims to create counterplay based on White's central choice. If d5, Black will undermine the center with ...c5. If dxe5, Black recaptures and seeks active piece play in a more open game, leveraging the g7 bishop.",
-        "White often repositions the queen from d2 to support central plans or prepare for kingside activity.",
-        "Black utilizes the pin from the g4-bishop to create tactical possibilities and disrupt White's coordination before the center clarifies."
+        "White: Choose between d5, which gains space and chases the c6-knight, and dxe5, which opens the d-file for the rooks and leads to calmer play.",
+        "Black: After d5, retreat with ...Ne7 and prepare ...f5 with ...Nd7. After dxe5, recapture with the d-pawn and trade off a pair of rooks if possible.",
+        "White: Settle the centre first, because ...Bxf3 and ...exd4 can otherwise win a pawn. Then bring a rook to d1 behind the queen, and use h3 to make the g4-bishop trade itself or retreat.",
+        "Black: Take on f3 when it leaves d4 short of a defender, then use ...Nd4 to plant a knight in the centre."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-18T21:27:46.716Z"
@@ -121903,7 +121903,7 @@
     "name": "Sicilian: Richter-Rauzer, 7...a6, 9.f4 Be7 10.Nf3 b5 11.Bxf6 gxf6 12.f5",
     "scid": "B69",
     "analysis_json": {
-      "description": "This is a razor-sharp and highly theoretical variation of the Richter-Rauzer, leading to a complex and double-edged struggle. White aims to exploit Black's compromised kingside pawn structure with a direct attack, while Black seeks dynamic counterplay using the open g-file and a queenside pawn storm. This opening is perfect for aggressive, tactical players who are well-prepared and thrive in chaotic, unbalanced positions where calculation is paramount.",
+      "description": "Black has accepted doubled pawns on the f-file in this Richter-Rauzer line, and White's last move tries to make them a problem. The pawn on f5 attacks e6, and if Black allows a trade there the light squares around the king become weak. On the other hand, Black has two bishops, plenty of central pawns and quick queenside play. Black's king often stays in the middle or goes to the queenside. White is a little better, but the game is complicated.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -121949,10 +121949,10 @@
         "Queenside expansion vs. Central/Kingside attack"
       ],
       "common_plans": [
-        "White: Advance the h-pawn (h4-h5) to open more lines against the black king and maneuver pieces to attack the weak e6 and f6 pawns.",
-        "Black: Play ...Qb6 to pressure d4, use the open g-file for the rook (...Rg8) to create counter-threats, and advance queenside pawns (...b4, ...a5) to attack the white king.",
-        "White: Improve king safety with Kb1 and prepare to meet Black's queenside expansion, often by controlling the d5 square.",
-        "Black: Seek opportunities to challenge White's center with a timely ...d5 or ...e5 pawn break, often after careful preparation."
+        "White: Keep up the pressure on e6 with fxe6 or a knight on f4, reached by Ne2, and develop with Bd3 or Be2.",
+        "Black: Play ...Qb6 to stop White settling a knight on d4, bring a knight to e5, and castle queenside.",
+        "White: Tuck the king away with Kb1 before Black's queenside pawns arrive, and keep the d1-rook aimed at the d6-pawn.",
+        "Black: Push ...b4 to drive the c3-knight away from d5, then use the c-file and the two bishops. Keep the e6-pawn protected throughout."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T13:29:09.306Z"
@@ -146819,7 +146819,7 @@
     "name": "Sicilian: Najdorf, 7.f4 Bd7",
     "scid": "B96e",
     "analysis_json": {
-      "description": "The 7...Bd7 variation of the Najdorf is a solid and flexible response to White's aggressive English Attack setup. Black develops a piece, prepares to challenge the center, and keeps options open for a queenside counter-attack, often leading to a slightly more strategic but still intensely sharp and double-edged battle. This line is perfect for players who enjoy the complexity of the Najdorf but prefer to sidestep the most heavily analyzed theoretical lines, aiming for a rich middlegame where understanding strategic nuances is as important as tactical precision.",
+      "description": "Black sidesteps the most heavily analysed lines of the Najdorf with this bishop move. White's bishop on g5 pins the knight on f6, and the pawn on f4 threatens to support a push in the centre. Black's bishop on d7 can go to c6, where it attacks the e-pawn, and it clears the way for the rook to reach the c-file. White usually castles queenside and attacks, just as in the main lines. The position is still sharp, though there is less to memorise.",
       "style_tags": [
         "Sharp",
         "Dynamic",
@@ -146860,10 +146860,10 @@
         "Prophylaxis against White's e5 push"
       ],
       "common_plans": [
-        "White: Castle queenside (Qd2, 0-0-0), launch a kingside pawn storm with g4-g5 and h4, and attack the black king.",
-        "Black: Launch a queenside counter-attack with ...b5-b4, targeting the white king and undermining White's central pawn structure.",
-        "White: Control the center and prepare the e4-e5 pawn break to open lines towards the king.",
-        "Black: Challenge White's central control, often by rerouting the d7-bishop to c6 to pressure the e4 pawn."
+        "White: Play Qd2 or Qf3 and O-O-O, then advance with g4 to attack on the kingside.",
+        "Black: Play ...b5 and ...Nc6 to gain queenside space, then push ...b4 to chase the c3-knight and open lines near White's king.",
+        "White: Prepare e5 to exploit the pin on the f6-knight, or push f5 to put pressure on the e6-pawn.",
+        "Black: Break the pin with ...Be7, or play ...h6 to make the g5-bishop trade or retreat, and bring the d7-bishop to c6 to press on the e4-pawn."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T15:36:39.563Z"
@@ -153410,7 +153410,7 @@
     "name": "Sicilian: Najdorf, Main Line, 10.g4 b5 11.Bxf6 Nxf6 12.g5 Nd7 13.a3",
     "scid": "B99r",
     "analysis_json": {
-      "description": "This line of the Sicilian Najdorf represents one of the sharpest and most theoretically demanding battles in chess, characterized by opposite-side castling and a frantic race to attack. White launches a pawn storm on the kingside, while Black seeks decisive counterplay on the queenside. This opening is perfect for aggressive, tactical players who are deeply prepared and excel at navigating complex, double-edged positions where the initiative is paramount.",
+      "description": "The kings are about to end up on opposite wings in this main line of the Najdorf, and both sides attack as fast as they can. White has driven the knight from f6 by pushing the g-pawn. The small move a3 slows down Black's b-pawn, but it also gives Black a pawn to aim at. Black usually puts a rook on b8 and pushes anyway to open lines against the king. White goes for the kingside or the centre. Each move matters, and knowing the theory helps a great deal.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -153451,10 +153451,10 @@
         "Prophylaxis"
       ],
       "common_plans": [
-        "White: Continue the kingside pawn storm with h4-h5 to open files and attack the black king, while using a3 to prevent Black's ...b4 counterplay.",
-        "Black: Prepare queenside counterplay with ...Rb8, aiming to break with ...b4 to attack the white king and create weaknesses.",
-        "White: Maneuver the queen to the h-file (e.g., Qf3-h3) to participate directly in the kingside attack.",
-        "Black: Use the d7-knight flexibly, often rerouting to b6 or f8 to support the defense or prepare counter-offensives."
+        "White: Advance with h4 and h5, or push f5 to hit the e6-pawn, and lift a rook with Rh3 to help on both wings.",
+        "Black: Play ...Rb8 and then ...b4. If White takes, the rook recaptures and stands on the half-open b-file, attacking the b2-pawn right beside White's king.",
+        "White: Manoeuvre the queen to the h-file (e.g., Qf3-h3) to participate directly in the kingside attack.",
+        "Black: Bring the d7-knight to c5 or b6 to join the attack, from where it can jump to a4 or c4."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:09:12.795Z"

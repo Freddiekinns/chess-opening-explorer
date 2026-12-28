@@ -1,4 +1,4 @@
-import { isChessMove, isEcoCode } from './searchQuery';
+import { isChessMove, isEcoCode, movesInQuery } from './searchQuery';
 
 /**
  * Ranking against the locally held slice of the search index.
@@ -122,6 +122,39 @@ function ranked(scored: { opening: Opening; searchScore: number }[]): Opening[] 
     .map(({ opening, searchScore }) => ({ ...opening, searchScore }));
 }
 
+/**
+ * A run of moves, from the first: the opening they reach, then the lines that
+ * go on from it, or the last opening on the way when none does. Mirrors
+ * `search/MoveIndex.js`.
+ */
+function rankByMoves(moves: string[], openingsData: Opening[]): Opening[] {
+  const lines = openingsData.map((opening) => ({
+    opening,
+    line: (movesInQuery(opening.moves || '') ?? []).join(' '),
+  }));
+  const typed = moves.join(' ');
+  // A finished move must match whole; one still being typed, by its start.
+  const start = isChessMove(moves[moves.length - 1]) ? `${typed} ` : typed;
+  const matches = lines
+    .filter(({ line }) => `${line} `.startsWith(start))
+    .map(({ opening, line }) => ({
+      opening,
+      searchScore: score(line === typed ? 3 : 2, opening.games_analyzed),
+    }));
+  if (matches.length > 0) return ranked(matches);
+
+  for (let n = moves.length - 1; n > 0; n -= 1) {
+    const shorter = moves.slice(0, n).join(' ');
+    const onTheWay = lines.filter(({ line }) => line === shorter);
+    if (onTheWay.length > 0) {
+      return ranked(
+        onTheWay.map(({ opening }) => ({ opening, searchScore: score(1, opening.games_analyzed) }))
+      );
+    }
+  }
+  return [];
+}
+
 export function findAndRankOpenings(query: string, openingsData: Opening[]): Opening[] {
   const trimmed = query.trim();
   if (!trimmed) return [];
@@ -137,8 +170,12 @@ export function findAndRankOpenings(query: string, openingsData: Opening[]): Ope
       .map((opening) => ({ ...opening, searchScore: 1 }));
   }
 
-  if (isChessMove(trimmed)) {
-    const move = trimmed.toLowerCase();
+  const moves = movesInQuery(trimmed);
+  if (moves && moves.length > 1) {
+    const byMoves = rankByMoves(moves, openingsData);
+    if (byMoves.length > 0) return byMoves;
+  } else if (moves) {
+    const [move] = moves;
     const scored = [];
     for (const opening of openingsData) {
       const band = moveBand(opening.moves, move);

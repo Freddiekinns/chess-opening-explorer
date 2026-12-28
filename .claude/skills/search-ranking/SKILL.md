@@ -44,6 +44,17 @@ replaces that list a moment later. They must agree — see
   `isAmbiguousSemanticTerm` sent "aggressive openings" to a 2.4s fuzzy name
   search that returned the Andersspike.
 
+- **Two moves or more are a line from the start, matched before names.** Many
+  names carry moves, so "e4 c5" led with "QGA: 3.e4 c5" and never showed the
+  Sicilian. `search/MoveIndex.js` (server) and `rankByMoves` in `localSearch.ts`
+  (client) band it: the opening those moves reach, then lines that go on from it
+  (the last move may be half typed), then, when the moves leave the book, the
+  last opening on the way. `movesInQuery`, also on both sides, decides what
+  counts as moves. Moves no line starts with ("c5 e4") fall through to names,
+  and a transposition is not recognised. One move is still `searchByMove`, which
+  looks anywhere in the line. `move-search-parity.test.ts` pins the two halves
+  over the real openings.
+
 - **Style words match the style tags, through one table.** `STYLE_AXES` in
   `search/SearchConstants.js` is the taxonomy's "Search words" section in code:
   each word names the axis values it means ("aggressive" is Sharp or either

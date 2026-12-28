@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/pp3ppp/8/2p5/3Pp3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 6",
+      "name": "QGD Tarrasch: Marshall Gambit",
+      "eco": "D32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White attacking the d5-pawn, which is White's own; overview missed the d5 push.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/1pp1ppbp/p1np1np1/8/2PP4/2N2NP1/PP2PPBP/R1BQR1K1 b - - 1 8",
+      "name": "King's Indian: Fianchetto, Panno, 8.Re1",
+      "eco": "E63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 had the rook shuttling to f1; plan 3 put a knight on e7 without saying when that square is free.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/8/2NP2P1/PPP1PP1P/R1BQKBNR b KQkq - 0 3",
+      "name": "Van Geet Opening: Venezolana Variation",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed that ...d4 kicks the c3-knight, which is the main point against this set-up.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppppp/n7/2pP4/8/8/PPP1PPPP/RNBQKBNR w KQkq - 1 3",
+      "name": "Benoni Defense: Snail Variation",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were vague; overview didn't say that White is clearly better.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/ppppp1pp/5n2/5p2/2P1P3/2N5/PP1P1PPP/R1BQKBNR b KQkq - 0 3",
+      "name": "English Opening: Anglo-Dutch Variation, Ferenc Gambit",
+      "eco": "A10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 had no moves; overview missed d4 as the gambit's follow-up.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/3p4/2pPp3/4P3/3B4/PPP2PPP/RNBQK1NR b KQkq - 1 4",
+      "name": "Old Benoni: Czech, 3.e4 d6 4.Bd3",
+      "eco": "A44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 moved the bishop to c2, which a pawn occupies; missed the c4-square for a knight and the ...Bg5 trade.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1k2r/1pqnbp2/p2ppn1p/6p1/3NPP1B/2NB1Q2/PPP3PP/2KR3R w kq - 0 12",
+      "name": "Sicilian: Najdorf, Main Line, 10.Bd3 h6 11.Bh4 g5",
+      "eco": "B99",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave White the h-file, which opens for Black's rook; plan 2 missed the fight for e5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1qrk1/1pp1p1bp/3p1np1/p2P1p2/2P5/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 9",
+      "name": "Dutch: Leningrad, Main Line, 7.Nc3 Qe8 8.d5 a5",
+      "eco": "A87",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 was vague; overview was brochure copy.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2q1rk1/pbpnbpp1/1p2pn1p/3p4/2PP3B/2NBPN2/PP2QPPP/R4RK1 b - - 5 10",
+      "name": "QGD: Tartakower, 8.Bd3 Bb7 9.O-O Nbd7 10.Qe2",
+      "eco": "D58",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 sent the d7-knight to b8 or f8 and missed ...Ne4; plan 1 was a list.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/ppp3pp/2n2N2/1B1pp3/8/5N2/PPPPQPPP/R1B1K2R b KQkq - 0 7",
+      "name": "Ruy Lopez: Schliemann, 4.Nc3 fxe4 5.Nxe4 Nf6 6.Qe2",
+      "eco": "C63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 put the light-squared bishop on g7, a dark square; plans didn't mention ...e4.",
+      "severity": "substantive"
+    }
+  ]
+}

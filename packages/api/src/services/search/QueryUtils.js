@@ -4,6 +4,7 @@
 
 const {
   CHESS_MOVE_PATTERNS,
+  PARTIAL_MOVE_PATTERN,
   ECO_CODE_PATTERN,
   STYLE_AXES,
   LEVEL_WORDS
@@ -21,6 +22,28 @@ class QueryUtils {
    */
   static isChessMove(query) {
     return CHESS_MOVE_PATTERNS.some(pattern => pattern.test(query));
+  }
+
+  /**
+   * The moves a query is made of, or null if any of it is not a move:
+   * "1. e4 c5 2.Nf3+" is ['e4', 'c5', 'nf3']. The last one may be half typed.
+   * `movesInQuery` in `packages/web/src/lib/searchQuery.ts` is the same rule.
+   * @param {string} query
+   * @returns {string[]|null}
+   */
+  static movesInQuery(query) {
+    const moves = query
+      .toLowerCase()
+      .replace(/[+#!?]/g, '')
+      .replace(/0-0/g, 'o-o')
+      .replace(/o-0/g, 'o-o')
+      .split(/[\s,]+/)
+      .map((word) => word.replace(/^\d+\.*/, ''))
+      .filter(Boolean);
+    const isMove = (move, i) =>
+      QueryUtils.isChessMove(move) ||
+      (i > 0 && i === moves.length - 1 && PARTIAL_MOVE_PATTERN.test(move));
+    return moves.length > 0 && moves.every(isMove) ? moves : null;
   }
 
   /**

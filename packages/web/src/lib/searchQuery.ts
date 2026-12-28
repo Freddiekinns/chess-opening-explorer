@@ -26,11 +26,35 @@ const MOVE_PATTERNS = [
   /^o-o$/, // short castling
   /^[a-h]x[a-h][1-8]$/, // pawn captures: exd5
   /^[nbrqk]x[a-h][1-8]$/, // piece captures: nxe5
+  /^[nbrqk][a-h1-8]x?[a-h][1-8]$/, // which of two pieces: nbd2, r1xe2
+  /^[a-h](x[a-h])?[18]=[nbrq]$/, // promotions: fxg1=n
 ];
+
+/** The start of any of those, for the last move of a query still being typed. */
+const PARTIAL_MOVE_PATTERN = /^([nbrqk][a-h1-8]?x?[a-h]?|[a-h]x?[a-h]?|o|o-|o-o-)$/;
 
 export function isChessMove(query: string): boolean {
   const trimmed = query.trim().toLowerCase();
   return MOVE_PATTERNS.some((pattern) => pattern.test(trimmed));
+}
+
+/**
+ * The moves a query is made of, or null if any of it is not a move:
+ * "1. e4 c5 2.Nf3+" is ['e4', 'c5', 'nf3']. The last one may be half typed.
+ * `QueryUtils.movesInQuery` on the server is the same rule.
+ */
+export function movesInQuery(query: string): string[] | null {
+  const moves = query
+    .toLowerCase()
+    .replace(/[+#!?]/g, '')
+    .replace(/0-0/g, 'o-o')
+    .replace(/o-0/g, 'o-o')
+    .split(/[\s,]+/)
+    .map((word) => word.replace(/^\d+\.*/, ''))
+    .filter(Boolean);
+  const isMove = (move: string, i: number) =>
+    isChessMove(move) || (i > 0 && i === moves.length - 1 && PARTIAL_MOVE_PATTERN.test(move));
+  return moves.length > 0 && moves.every(isMove) ? moves : null;
 }
 
 /** An ECO code as typed: family letter plus two digits. Codes are exactly
@@ -126,19 +150,9 @@ const STYLE_WORDS = new Set([
   'unsound',
 ]);
 
-function isMoveSequence(query: string): boolean {
-  const tokens = query
-    .replace(/\d+\.+/g, ' ')
-    .replace(/[+#]/g, '')
-    .trim()
-    .split(/\s+/)
-    .filter(Boolean);
-  return tokens.length > 0 && tokens.every(isChessMove);
-}
-
 export function queryShape(query: string): QueryShape {
   if (isEcoCode(query)) return 'eco';
-  if (isMoveSequence(query)) return 'move';
+  if (movesInQuery(query)) return 'move';
   const words = query.toLowerCase().split(/[^a-z]+/);
   if (words.some((word) => STYLE_WORDS.has(word))) return 'style';
   return 'name';

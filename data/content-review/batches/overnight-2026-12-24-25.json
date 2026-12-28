@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp3ppp/5n2/3pp1B1/2PN4/2N5/PP2PPPP/R2QKB1R w KQkq - 0 7",
+      "name": "QGD: Semi-Tarrasch, Pillsbury, 6.Nxd4 e5",
+      "eco": "D50",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "A blockading knight on d4 isn't available, since ...e5 has just attacked it; plans now cover where the knight goes and the pressure on d5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/1ppp1ppp/p1n5/2b1N3/B3P3/8/PPPP1PPP/RNBQK2R b KQkq - 0 5",
+      "name": "Ruy Lopez: Morphy Defense, Classical Defense Deferred",
+      "eco": "C70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview had White winning the initiative outright; plans now show the d4 fork and Black's accurate reply, ...b5 before giving the piece back.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/5np1/8/2pP4/1QN1PN2/PP3PPP/R1B1KB1R w KQ - 0 7",
+      "name": "Gruenfeld: 5.e3 O-O 6.Qb3 dxc4",
+      "eco": "D95",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "a3 doesn't stop ...b5, and the fork ...Na5 on the b3-queen and c4-bishop was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkbnr/pp2pppp/2p5/3p4/2P3b1/1P3N2/P2PPPPP/RNBQKB1R w KQkq - 1 4",
+      "name": "Réti Opening: Anglo-Slav Variation, Bogoljubow Variation",
+      "eco": "A12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The f3-knight isn't pinned: White's e-pawn stands between it and the queen. Overview and plans rewritten around the trade on f3.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/1p1pnppp/p1n1p3/8/3NP3/2N1B3/PPP1BPPP/R2QK2R b KQkq - 3 7",
+      "name": "Sicilian: Taimanov, 5...a6 6.Be2 Nge7 7.Be3",
+      "eco": "B46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of ...Nge7 (trade on d4 and bring the other knight to c6) was missing, as was White's Nb3 reply; f4 isn't a useful square for a knight here.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp1n1ppp/2pp1n2/4p3/2PP4/2N2NP1/PP2PP1P/R1BQKB1R w KQkq - 0 6",
+      "name": "Old Indian: 5.g3 c6",
+      "eco": "A54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans had no White:/Black: prefixes and were partly vague; the pressure on d6 after a trade on d4 was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/4p3/2pn4/8/2N1PN2/PP1P1PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "English Opening: Anglo-Indian Defense",
+      "eco": "A17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 2 to 4 were general or used 0-0; Black's trade on d4 and the d5 blockade are now named.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1b1pp/4pn2/3p1p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 1 7",
+      "name": "Dutch Defense: Stonewall Variation",
+      "eco": "A92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The Stonewall weakens dark squares, not light ones, and White's e-pawn is still on e2, so the break is f3 and e4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1pp1/4pn1p/2p5/3P3B/4PN2/PPP2PPP/RN1QKB1R b KQkq - 1 5",
+      "name": "Torre Attack: 3...c5 4.e3 h6 5.Bh4",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The h4-bishop is dark-squared, not light-squared; ...Qb6 against the unprotected b2-pawn was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2pp1np1/8/P2PP3/2N2N2/1PP1BPPP/R1BQ1RK1 b - - 0 7",
+      "name": "Pirc: Classical, 5.Be2 O-O 6.O-O c6 7.a4",
+      "eco": "B08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were vague (a knight on f8 isn't a real plan); ...a5 with ...Na6-b4 and a4-a5 are now named.",
+      "severity": "minor"
+    }
+  ]
+}

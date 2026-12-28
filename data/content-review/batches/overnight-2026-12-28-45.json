@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1bqk2r/ppp3bp/2n2p2/1B1pp3/3P4/5N2/PPP1QPPP/R1B1K2R w KQkq - 1 9",
+      "name": "Ruy Lopez: Schliemann, 4.Nc3 fxe4 5.Nxe4 Nf6 6.Qe2",
+      "eco": "C63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White was told to castle queenside and hold the centre with c3; the key resource is dxe5 and e6, and castling is normally kingside. The \"open g-file\" plan ignored that Black has yet to castle.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/2pnbppp/p2p1n2/1p2p3/4P3/1BPP1N1P/PP1N1PP1/R1BQR1K1 b - - 2 11",
+      "name": "Spanish: Closed, Breyer, 10.d3 Nbd7 11.Nbd2",
+      "eco": "C94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 sent the d7-knight to f8 while the rook is there; prefixes were missing, plan 1 was vague and the overview generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/4pn2/2p5/2BP4/4PN2/PP2QPPP/RNB1K2R b KQkq - 1 6",
+      "name": "QGA: Classical, Furman Variation",
+      "eco": "D26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was padded; plan 2 was unclear about the pawn structures and plan 4 had White exploiting d5 without a reason.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb2rk1/ppp1qpp1/7p/3p4/3P4/1QP1PN2/P4PPP/R3KB1R b KQ - 1 11",
+      "name": "QGD: Lasker Defence, Main Line, 11.Qb3",
+      "eco": "D57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Claimed White has doubled c-pawns (there is one c-pawn) and called the break c4-c5; it's c3-c4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp3pb1/2pp1npp/3Pp3/2P1P3/2N1B3/PP2BPPP/R2QK1NR w KQ - 0 9",
+      "name": "King's Indian: Averbakh, 6...h6 7.Be3 e5 8.d5 c6",
+      "eco": "E73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed that 7...h6 left a target for Qd2 and h4, sent a knight \"...Ne8-f6\" as an attack and suggested h3 as a vague precaution.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/ppp1ppbp/6p1/8/2Pp4/5NP1/PP1PPPBP/RNBQK2R w KQkq - 2 5",
+      "name": "Reti: Advance, 3.g3 g6 4.Bg2 Bg7",
+      "eco": "A09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's plan included Nc3, which the d4-pawn forbids; the overview was generic and Black's plan listed breaks without explaining them.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/5n2/4P3/4p3/2PB4/PP3PPP/RNBQK1NR w KQkq - 0 6",
+      "name": "Pirc: 3.Bd3 e5 4.c3 d5",
+      "eco": "B07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Talked of a passed f-pawn and queenside castling that don't belong here, and missed that both sides have a piece attacked by a pawn and that 6.Bb5+ is White's best try.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/pp3ppp/2p1pn2/8/PbBP2b1/2N1PN2/1P2QPPP/R1B2RK1 w - - 5 10",
+      "name": "Slav: Dutch, 8...O-O 9.Qe2 Bg4",
+      "eco": "D19",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called ...a5 and ...b5-b4 a minority attack, and plan 4 had ...Bxf3 disrupting a structure the queen can recapture for; prefixes were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1k2r/1pp1qppp/2nppn2/p7/2PP4/5NP1/PP1NPPBP/R2Q1RK1 w kq - 0 9",
+      "name": "Bogo-Indian: Nimzowitsch, 5.g3 Nc6 Main Line, 8...a5",
+      "eco": "E11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Claimed White has the bishop pair and Black gave it up; the dark-squared bishops were traded and each side has one bishop. Missed Nb1-c3 and d5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp2ppbp/2np2pn/8/2PNP3/2N1B3/PP3PPP/R2QKB1R w KQkq - 2 8",
+      "name": "Sicilian: Maroczy Bind, 6.Be3 d6 7.Nc3 Nh6",
+      "eco": "B38",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's ...Nf5 is impossible while e4 guards f5, and Bh6 can't trade bishops with a knight on h6; ...Ng4 wasn't mentioned.",
+      "severity": "substantive"
+    }
+  ]
+}

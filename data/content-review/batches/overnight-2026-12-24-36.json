@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/1p2pp1p/p2p1np1/8/3NP3/2N3P1/PPP2P1P/R1BQKB1R w KQkq - 0 7",
+      "name": "Sicilian: Najdorf, 6.g3 g6",
+      "eco": "B91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans had no prefixes and were vague; the overview didn't mention that both sides fianchetto or that it resembles a Dragon.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1b1pp/3ppn2/5p2/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 b - - 0 7",
+      "name": "Dutch: Classical, 7.b3",
+      "eco": "A96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plan of ...g5-g4 with a 'piece swarm' was vague, and the point of ...Qe8 was only half explained.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppnbppp/3p1n2/4p1N1/2BPP3/2N5/PPP2PPP/R1BQK2R b KQkq - 6 6",
+      "name": "Philidor: Improved Hanham, 6.Ng5",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The main sacrifice in the position is Bxf7+, not Nxf7, and castling doesn't 'remove' the weakness on f7.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp4pp/2p1pn2/3p1p2/2PP4/bP3NP1/P3PPBP/RN1Q1RK1 w - - 0 9",
+      "name": "Dutch: Stonewall, Botvinnik, 8.Ba3 Bxa3",
+      "eco": "A94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White has no open a-file after Nxa3, because the a2-pawn is still there; the text also skipped the need to recapture.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp1p1ppp/2p2n2/4p3/B2nP3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 0 6",
+      "name": "Four Knights: Rubinstein, 5.Ba4 c6",
+      "eco": "C48",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed that the e5-pawn is undefended, so the line is a gambit. The plans were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkbnr/p1ppp1pp/1p6/5P2/3P4/3B4/PPP2PbP/RNBQK1NR w KQkq - 0 5",
+      "name": "Matovinsky Gambit Accepted",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The famous mating trap after 6...Nf6 was missing, and three of the four plans were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/8/4PpQ1/8/PPPP2PP/RNB1KBNR b KQkq - 1 3",
+      "name": "King's Gambit Accepted: Dodo Variation",
+      "eco": "C33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plans were generic; now they name the squares and Black's gain of time with ...Nf6 and ...d5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pppnbppp/3p1n2/4p3/2PP4/2N2NP1/PP2PPBP/R1BQK2R w KQ - 3 7",
+      "name": "Old Indian: 5.g3 Be7",
+      "eco": "A54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The ...f5 break doesn't challenge the d4-pawn and doesn't fit with a knight on f6. Prefixes were in the wrong form.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/1pp1b1pp/3ppn2/p4p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - - 0 8",
+      "name": "Dutch Defense: Classical Variation, Buenos Aires Variation",
+      "eco": "A96",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Each plan crammed several vague ideas together; the b5- and b4-squares, the consequence of ...a5, weren't mentioned.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1pbp/2pp1np1/8/2PpP3/2N2NPP/PP3PB1/R1BQ1RK1 w - - 0 10",
+      "name": "King's Indian: Fianchetto, Classical, 9.h3 exd4",
+      "eco": "E69",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were loosely worded ('reposition the knight', 'active piece play'); the d6 weakness and ...Qb6 are now explained.",
+      "severity": "minor"
+    }
+  ]
+}

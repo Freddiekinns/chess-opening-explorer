@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1bqkb1r/pppppppp/n6n/8/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 1 3",
+      "name": "Zukertort Opening: Drunken Cavalry Variation",
+      "eco": "A04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were generic; they now name the captures on a6 and h6 and the squares the knights go back to.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppp1pp1p/6p1/8/1PPp4/5N2/P2PPPPP/RNBQKB1R w KQkq - 0 4",
+      "name": "Reti: Advance, Anglo-Polish, 3...g6",
+      "eco": "A09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's plan was only 'develop an initiative'; it now names ...a5 against the b4-pawn. Overview made plainer.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/ppppp2p/6p1/5p2/3P4/6P1/PPP1PP1P/RNBQKBNR w KQkq - 0 3",
+      "name": "Dutch Leningrad",
+      "eco": "A81",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Named a black e6-pawn that isn't there (the weakness is the e6-square) and wrote castling as 0-0.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pp2pppp/2pp4/3nP3/3P2b1/5N2/PPP1BPPP/RNBQK2R w KQkq - 0 6",
+      "name": "Alekhine Defense: Modern Variation, Flohr Variation",
+      "eco": "B05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White has no knight that can take on d5, ...Bxf3 doesn't damage the pawns because Be2 recaptures, and ...c5 isn't the point after ...c6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/p1p1nppp/1p2p3/3pP3/3P4/P1P5/2P2PPP/R1BQKBNR w KQkq - 0 7",
+      "name": "French: Winawer, Advance, 4...Ne7 5.a3 Bxc3+ 6.bxc3 b6",
+      "eco": "C16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The bishop doesn't press d4 from b7 or a6; ...b6 is for ...Ba6, trading White's strong light-squared bishop. Plan 4 was empty.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/ppp2ppp/4pn2/8/2BP2b1/1Q2PN2/PP3PPP/RNB1K2R b KQkq - 1 6",
+      "name": "QGA: Janowski-Larsen, 6.Qb3",
+      "eco": "D25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black often lets the b7-pawn go, which the overview and Black's plan missed; the g-file is half-open and castling short behind broken pawns was suggested.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqr1k1/1pp2pbp/3p1np1/p1n5/2PNP3/2N3PP/PP3PB1/R1BQR1K1 w - - 0 12",
+      "name": "King's Indian Defense: Fianchetto Variation, Long Variation",
+      "eco": "E68",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's plan left the f6-knight's job open; it now goes to d7 to open the g7-bishop's diagonal. Overview was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/p1p2ppp/1p2pn2/3p4/1bPP4/2NBPN2/PP3PPP/R1BQK2R w KQ - 0 7",
+      "name": "Nimzo-Indian Defense: Normal Variation, Schlechter Defense",
+      "eco": "E52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 2 and 3 were generic; they now give Ne5 with f4 and the ...Ba6 trade. Plan 4 said Qc2 'connects the rooks'.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/2p1pn2/3p4/2PP4/1P3NP1/P1Q1PPBP/RNB2RK1 b - - 0 8",
+      "name": "Catalan Opening: Closed",
+      "eco": "E08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's plan gave a4-a5, which isn't the idea here; it now names Rd1, Bb2 and e4. Black's names ...b6 and ...Rc8.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2pp1np1/6B1/2PPP3/2N5/PP2BPPP/R2QK1NR w KQ - 0 7",
+      "name": "King's Indian: Averbakh, 6...c6",
+      "eco": "E73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Said Bxf6 leaves structural weaknesses, but Black simply recaptures with a piece; White's plan now names useful moves.",
+      "severity": "minor"
+    }
+  ]
+}

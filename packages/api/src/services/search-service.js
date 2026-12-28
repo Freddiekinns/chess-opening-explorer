@@ -12,6 +12,7 @@ const styleTags = require('./style-tags-service');
 const QueryUtils = require('./search/QueryUtils');
 const QueryIntentParser = require('./search/QueryIntentParser');
 const { NameIndex, normalise } = require('./search/NameIndex');
+const { MoveIndex } = require('./search/MoveIndex');
 const bandStats = require('./band-stats-service');
 
 /**
@@ -53,6 +54,7 @@ class SearchService {
   constructor() {
     this.fuse = null;
     this.nameIndex = null;
+    this.moveIndex = null;
     this.openings = null;
     this.popularitySorted = null;
     this.initialized = false;
@@ -128,6 +130,7 @@ class SearchService {
       // Names normalised once, since the corpus does not change between
       // requests and normalising is the expensive half of matching one.
       this.nameIndex = new NameIndex(this.openings);
+      this.moveIndex = new MoveIndex(this.openings);
 
       this.initialized = true;
     } catch (error) {
@@ -172,9 +175,16 @@ class SearchService {
 
       const normalizedQuery = sanitizedQuery.toLowerCase().trim();
       
-      // Check if this is a chess move query and handle specially
-      if (QueryUtils.isChessMove(normalizedQuery)) {
-        return this.searchByMove(normalizedQuery, sanitizedOptions);
+      // One move is looked for anywhere in a line; two or more are a line from
+      // the start. Before names, because many names carry moves: "e4 c5" used
+      // to lead with "QGA: 3.e4 c5".
+      const moves = QueryUtils.movesInQuery(normalizedQuery);
+      if (moves && moves.length === 1) {
+        return this.searchByMove(moves[0], sanitizedOptions);
+      }
+      if (moves) {
+        const byMoves = this.searchByMoves(normalizedQuery, sanitizedOptions);
+        if (byMoves.results.length > 0) return byMoves;
       }
 
       // ECO codes need their own branch: `eco` is not one of FUSE_OPTIONS.keys
@@ -375,6 +385,23 @@ class SearchService {
       totalResults,
       hasMore: offset + limit < totalResults,
       searchType: 'name_search',
+    };
+  }
+
+  /**
+   * Openings reached by a run of moves ("e4 c5"), see search/MoveIndex.js.
+   * @param {string} query - Normalized query
+   * @param {Object} options - Search options
+   * @returns {Object} Search results with metadata
+   */
+  searchByMoves(query, options = {}) {
+    const { limit = 50, offset = 0, band = null } = options;
+    const results = this.moveIndex.search(query, (opening) => this.gamesFor(opening, band));
+    return {
+      results: results.slice(offset, offset + limit),
+      totalResults: results.length,
+      hasMore: offset + limit < results.length,
+      searchType: 'move_search',
     };
   }
 

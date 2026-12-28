@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1b1k2r/1pq1bppp/p1nppn2/6B1/3NPP2/2N2Q2/PPP3PP/2KR1B1R w kq - 5 10",
+      "name": "Sicilian: Najdorf, 8...Qc7 9.O-O-O Nc6",
+      "eco": "B98",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "This is the 6.Bg5 main line, not the English Attack; g4-g5 was impossible with the bishop on g5; the Nxc6 and e5 reaction to 9...Nc6 was missing. Spelling in the unchanged plans converted to British.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkbnr/ppp1pppp/2P5/8/3P4/5b2/PP2PPPP/RNBQKB1R b KQkq - 0 5",
+      "name": "QGD: Chigorin, 3.Nf3 Bg4 4.cxd5 Bxf3 5.dxc6",
+      "eco": "D07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "After ...Bxc6 White's pawns are undamaged and both sides have two bishops; gxf3 and an open g-file do not arise in the main line.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbpp1/2p1pn1p/8/2pP3B/2NBPN2/PP3PPP/2RQK2R w K - 0 10",
+      "name": "QGD: Orthodox, Main Line, 8...h6 9.Bh4 dxc4",
+      "eco": "D66",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of waiting for Bd3 was missing, and Black's plan was partly generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2q1rk1/pp2ppbp/6p1/n7/3PP1b1/3BBP2/P3N1PP/R2Q1RK1 b - - 2 13",
+      "name": "Gruenfeld: Classical Exchange, Main Line, 13.Bd3",
+      "eco": "D89",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The attacked g4-bishop and the thematic d5 exchange sacrifice were missing; Black already has the queenside majority.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/3p1np1/2P5/2P1PP2/2N2N2/PP4PP/R1BQKB1R b KQ - 0 7",
+      "name": "King's Indian: Four Pawns Attack, 6.Nf3 c5 7.dxc5",
+      "eco": "E76",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of ...Qa5 and White's castling problem were missing; the plans were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/ppp2pbp/n2p1np1/3Pp3/2P1P3/2N2N1P/PP3PP1/R1BQKB1R w KQ - 1 8",
+      "name": "King's Indian: 5.Nf3 O-O 6.h3 e5 7.d5 Na6",
+      "eco": "E90",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "This is the 6.h3 line, not the Petrosian System; the a6-knight could not go to c7 while a pawn stands there, and its main square is c5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppnbppp/4pn2/2Pp4/3P1B2/2N1PN2/PP3PPP/R2QKB1R b KQ - 0 7",
+      "name": "Queen's Gambit Declined: Harrwitz Attack, Two Knights Defense, Blockade Line",
+      "eco": "D37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The c-file is closed after c5, so it can't be controlled; the overview did not say what c5 gives up. Spelling in the unchanged plans converted to British.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/2p5/3Pp3/5P2/2N5/PPPP2PP/R1BQKBNR b KQkq - 1 4",
+      "name": "KGD: Falkbeer, Marshall/Nimzowitsch, 4.Nc3",
+      "eco": "C31",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The c- and d-files are not open, castling was written 0-0, and the hanging pawns on e5 and f4 that decide the line were not mentioned.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p1p1pn2/3p4/P1PP4/2N2N2/1P2PPPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Slav: Chameleon, 5.a4 e6",
+      "eco": "D15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "b4 is weakened by a4, so it is Black's outpost and not White's, and b4-b5 is not a minority attack here.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/pppb1ppp/8/3p4/3Pn3/3B4/PPP2PPP/RNBQ1RK1 b kq - 1 7",
+      "name": "Russian Game: Modern Attack, 3...Nxe4, Main Line",
+      "eco": "C43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The e4-knight and the c4 break, the heart of the line, were missing, as was Black's queenside castling option.",
+      "severity": "minor"
+    }
+  ]
+}

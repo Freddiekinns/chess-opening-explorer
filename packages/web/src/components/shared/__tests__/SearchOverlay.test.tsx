@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest';
-import { render, screen, waitFor } from '@testing-library/react';
+import { act, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { MemoryRouter } from 'react-router-dom';
+import { createMemoryRouter, MemoryRouter, RouterProvider } from 'react-router-dom';
 
 import SearchOverlay from '../SearchOverlay';
 import { recordRecentOpening } from '../../../lib/recentOpenings';
@@ -140,6 +140,18 @@ describe('SearchOverlay', () => {
       expect(screen.getByText('No openings match your search')).toBeInTheDocument()
     );
     expect(screen.getByText(/Try an ECO code/)).toBeInTheDocument();
+  });
+
+  test('closes when a tab or Back leaves the page, even for another line on it', async () => {
+    const onClose = vi.fn();
+    const router = createMemoryRouter(
+      [{ path: '/', element: <SearchOverlay open onClose={onClose} /> }],
+      { initialEntries: ['/#e4-c5-black'] }
+    );
+    render(<RouterProvider router={router} />);
+    expect(onClose).not.toHaveBeenCalled();
+    await act(() => router.navigate('/'));
+    expect(onClose).toHaveBeenCalledTimes(1);
   });
 
   test('Cancel and Escape both close the overlay', async () => {

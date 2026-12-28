@@ -249,6 +249,24 @@ describe('an opening on the board', () => {
     );
   });
 
+  it('knows a saved opening by its board, whatever its move counters', async () => {
+    // Saved from its own page; the board shows the page that owns this position.
+    const entry = {
+      fen: 'rnbqkbnr/ppp1pppp/8/3p4/1P6/5N2/P1PPPPPP/RNBQKB1R b KQkq - 1 2',
+      name: "Zukertort Opening: Santasiere's Folly",
+      eco: 'A06',
+      moves: '1. Nf3 d5 2. b4',
+      savedAt: 1,
+    };
+    localStorage.setItem('chess-repertoire', JSON.stringify([entry]));
+    const stored = () => JSON.parse(localStorage.getItem('chess-repertoire')!);
+    visit('/#Nf3-d5-b4-white');
+    fireEvent.click(await screen.findByRole('button', { name: 'Remove from repertoire' }));
+    expect(stored()).toEqual([]);
+    fireEvent.click(screen.getByRole('button', { name: 'Undo' }));
+    expect(stored()).toMatchObject([{ fen: entry.fen, name: entry.name }]);
+  });
+
   it('draws a plan on the board and says it', async () => {
     visit('/#e4-e5-Nf3-Nc6-Bc4-white');
     fireEvent.click(await screen.findByRole('tab', { name: 'Plans' }));
@@ -282,6 +300,20 @@ describe('an opening on the board', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Close practice' }));
     await heading('French Defense');
     await waitFor(() => expect(screen.getByRole('button', { name: 'Practice' })).toHaveFocus());
+  });
+
+  it('practises the other side on a line of its own, and keeps the choice', async () => {
+    visit('/#e4-e6-black');
+    fireEvent.click(await screen.findByRole('button', { name: 'Practice' }));
+    await screen.findByRole('button', { name: 'Close practice' });
+    act(() => practice.mock.lastCall![0].onSideChange('white'));
+    // White's fourth move is the seventh of the line.
+    await waitFor(() => expect(practice.mock.lastCall![0].moves).toHaveLength(7));
+    fireEvent.click(screen.getByRole('button', { name: 'Close practice' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Practice' }));
+    await screen.findByRole('button', { name: 'Close practice' });
+    expect(practice.mock.lastCall![0]).toMatchObject({ initialSide: 'white' });
+    expect(practice.mock.lastCall![0].moves).toHaveLength(7);
   });
 
   it('leads on from practice to a line with a new move for the learner', async () => {
@@ -332,6 +364,22 @@ describe('off the beaten track', () => {
     await heading('Out of book');
     expect(await screen.findByText(/^2\.\.\.h5 took you out of the book/)).toBeVisible();
     expect(screen.getByText('Most popular alternatives to 2...h5')).toBeVisible();
+  });
+
+  it('does not offer the move that left as an alternative to itself', async () => {
+    // 2...Nc6 is the second most played reply to the London, and has no name.
+    visit('/#d4-d5-Bf4-Nc6-white');
+    const title = await screen.findByText('Most popular alternatives to 2...Nc6');
+    const rows = within(title.nextElementSibling as HTMLElement).getAllByRole('button');
+    expect(rows).toHaveLength(3);
+    rows.forEach((row) => expect(row).not.toHaveTextContent('2...Nc6'));
+  });
+
+  it('is home at an address that is not a line', async () => {
+    visit('/#_=_');
+    await act(() => import('chess.js'));
+    expect(screen.getByRole('heading', { level: 1 })).toBeVisible();
+    expect(screen.queryByTestId('opening-panel')).toBeNull();
   });
 
   it('says a position has no name, and gives ways back', async () => {

@@ -35,6 +35,12 @@ describe('the line in the address', () => {
     expect(encodeLine({ ...line, tab: 'moves' })).toBe('#e4-c5-black');
   });
 
+  it('has no moves when the first is not one that can be', () => {
+    for (const hash of ['#foo', '#_=_', '#main-content', '#e5-e4-white']) {
+      expect(decodeLine(hash).sans).toEqual([]);
+    }
+  });
+
   it('survives a broken address', () => {
     expect(decodeLine('#%E0%A4%A').side).toBe('white');
     expect(replayLine(Chess, decodeLine('#e4-nonsense-e5-white').sans).sans).toEqual(['e4']);

@@ -222,6 +222,24 @@ test.describe('phone', () => {
     await expect(search).toBeVisible();
   });
 
+  test('Discover and Back both leave a search opened over an opening', async ({ page }) => {
+    const search = page.getByRole('dialog', { name: 'Search openings' });
+    const openSearch = () =>
+      page.getByRole('banner').getByRole('button', { name: 'Search openings' }).tap();
+    await page.goto(HOME);
+    await page.getByRole('link', { name: /Italian Game/ }).tap();
+    await openSearch();
+    await expect(search).toBeVisible();
+    await page.goBack();
+    await expect(search).toBeHidden();
+    await page.goForward();
+    await openSearch();
+    await expect(search).toBeVisible();
+    await page.getByRole('navigation').last().getByRole('link', { name: 'Discover' }).tap();
+    await expect(search).toBeHidden();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pick an opening to explore');
+  });
+
   test('long saved names leave room for every way on', async ({ page }) => {
     await page.addInitScript(() => {
       const name = "Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation";

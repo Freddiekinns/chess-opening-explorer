@@ -99820,7 +99820,7 @@
     "name": "Sicilian: Taimanov, 6.g3 a6 7.Bg2 d6 8.O-O Bd7 9.Re1",
     "scid": "B47k",
     "analysis_json": {
-      "description": "This variation of the Taimanov Sicilian represents a sophisticated and strategic duel. White's fianchetto setup (g3, Bg2) aims for solid development and long-term pressure on the long diagonal, often preparing a Maroczy Bind structure with c4. Black maintains a flexible and resilient setup, aiming to complete development and generate counterplay on the queenside with the ...b5-b4 push or by challenging White's central control. The game is less about immediate tactical clashes and more about subtle maneuvering and deep strategic understanding, making it ideal for patient players who excel in complex positional battles.",
+      "description": "White's bishop on g2 gives this Taimanov Sicilian a calmer look than most, but the position isn't harmless. The rook on e1 faces Black's king, which hasn't castled, and only a few pieces and pawns stand between them. That gives White tactical ideas with a knight jump to d5. Black's set-up with pawns on a6, d6 and e6 is compact and has no real weaknesses. Black wants to finish developing, castle, and then use the c-file and ...b5.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -99862,10 +99862,10 @@
         "Long Diagonal Control"
       ],
       "common_plans": [
-        "White: Establish a Maroczy Bind with c2-c4 to clamp down on the d5 square and restrict Black's position. Use the rook on e1 to support a potential e4-e5 push and prepare for Black's ...Nf6.",
+        "White: Trade with Nxc6, and if Black's kingside is still undeveloped, look for a knight sacrifice on d5 to open the e-file against the king.",
         "Black: Prepare and execute the ...b5-b4 pawn push to create queenside counterplay and challenge White's knight on c3.",
-        "White: Reroute the d4-knight (e.g., to c2 or f3) to improve its scope and prepare for central pawn breaks.",
-        "Black: Complete development with ...Nf6 (or ...Ne7), challenge White's central grip, and utilize the semi-open c-file for pressure."
+        "White: Play a4 to hold back ...b5, then develop with Be3.",
+        "Black: Complete development with ...Nf6 (or ...Ne7), challenge White's central grip, and use the semi-open c-file for pressure."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T10:56:36.757Z"
@@ -113217,7 +113217,7 @@
     "name": "Sicilian: Boleslavsky, 7.Nf3 h6 8.O-O Be7 9.h3",
     "scid": "B58l",
     "analysis_json": {
-      "description": "This variation of the Boleslavsky Sicilian is a highly strategic and nuanced system, steering the game away from the typical sharp tactical battles of other Sicilian lines. White's quiet retreat 7.Nf3 and the subsequent prophylactic moves (h6 for Black, h3 for White) signal a long maneuvering struggle where understanding pawn structures and piece placement is paramount. This opening is perfect for patient, strategic players who enjoy accumulating small advantages and outmaneuvering their opponents in a complex middlegame.",
+      "description": "White puts the knight back on f3 in this Boleslavsky line instead of the more common b3. It keeps an eye on Black's pawn on e5 and allows quiet development. Black's 7...h6 stopped a bishop from coming to g5, where it would help White fight for d5. That square matters most, because no black pawn can guard it. White's 9.h3 keeps Black's bishop from pinning the knight. If Black manages to play ...d5, the position is comfortable.",
       "style_tags": [
         "Positional",
         "Strategic",
@@ -113259,10 +113259,10 @@
         "Prophylactic Moves"
       ],
       "common_plans": [
-        "White: Control the d5 square, often with Re1 and Bf1, and prepare a central advance with f4.",
+        "White: Play Re1 and Bf1 to support e4, and a4 to hold back ...b5. Then bring the f3-knight round with Nd2-c4, where it presses on d6 and helps control d5 after a further step to e3.",
         "Black: Prepare the liberating ...d5 pawn break or create queenside counterplay with ...a6 and ...b5.",
         "White: Slowly build a kingside attack, sometimes using the h3 pawn as a launchpad for a g4 push.",
-        "Black: Reroute pieces for optimal defense and counterattack, such as moving the bishop from e7 to f8 or the queen to c7."
+        "Black: Reroute pieces for optimal defence and counterattack, such as moving the bishop from e7 to f8 or the queen to c7."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T12:46:28.934Z"
@@ -151877,7 +151877,7 @@
     "name": "Sicilian: Najdorf, Danner Variation",
     "scid": "B98c",
     "analysis_json": {
-      "description": "The Danner Variation is a sharp and ambitious response to the English Attack in the Najdorf Sicilian. Black's early queen sortie to a5 immediately creates tension, challenging White's setup and often leading to fierce, opposite-side castling battles. This opening is perfect for dynamic, tactical players who are well-prepared and enjoy navigating complex, double-edged positions where initiative is paramount.",
+      "description": "Black steps off the main road of the 6.Bg5 Najdorf by putting the queen on a5 instead of c7. From there it eyes White's knight on c3 and looks along the rank at the bishop on g5. The queen can be chased, though, and the usual square on c7 is often where it ends up. White is ahead in development and will castle queenside. The game is as sharp as other lines of this kind, but there is less established theory to rely on.",
       "style_tags": [
         "Aggressive",
         "Sharp",
@@ -151921,10 +151921,10 @@
         "Control of the d5 square"
       ],
       "common_plans": [
-        "White: Castle queenside (O-O-O) and launch a kingside pawn storm with g4-g5 and h4-h5 to attack the black king.",
+        "White: Castle queenside, trade on f6 with Bxf6, and then push the g-pawn to attack on the kingside.",
         "Black: Castle kingside and launch a queenside counterattack with ...b5-b4, targeting the white king.",
-        "White: Control the d5-square and try to exploit the position of Black's queen on a5.",
-        "Black: Use the queen on a5 to create threats, control key squares, and prepare a central break with ...d5."
+        "White: Gain time on the a5-queen with Nb3, which usually sends it back to c7.",
+        "Black: Use the a5-queen's pressure on the c3-knight, and play ...h6 to make the g5-bishop decide where to go."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-19T16:01:26.124Z"

@@ -26716,7 +26716,7 @@
     "name": "Queen's Indian: Nimzowitsch, 5.Qa4 c6",
     "scid": "E15i",
     "analysis_json": {
-      "description": "A solid and strategic variation of the Queen's Indian Defense where Black opts for a robust setup with 5...c6. The plan is to reinforce the d5-square and prepare queenside expansion, leading to a complex, positional game. This line is ideal for patient players who excel at maneuvering and understanding the long-term implications of pawn structures, particularly the central struggle between White's space and Black's hypermodern counter-pressure.",
+      "description": "White protects the pawn on c4 with the queen in this Queen's Indian line, and Black's 5...c6 goes straight at that idea. The threat is to push the b-pawn to b5, which would attack the queen and the c4-pawn together. White has to decide whether to allow it and take on b5, or move the queen first. The pawn on c6 also supports ...d5 later. White has a little more space, but the queen may lose some time.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -26757,8 +26757,8 @@
         "The exposed White queen on a4"
       ],
       "common_plans": [
-        "Black's plan often involves solidifying the center, preparing the ...b5 pawn break to challenge White's queenside, and developing pieces harmoniously.",
-        "White aims to complete development, control the center (often preparing e2-e4), and use the queen on a4 to restrict Black and create pressure, while being mindful that the queen can become a target."
+        "Black: Play ...b5 to attack the queen on a4 and the c4-pawn at the same time, relying on the a6-bishop and c6-pawn for support.",
+        "White: Develop with Bg2 and Nc3 and aim for e4, and be ready to capture on b5 with the c-pawn if Black pushes there."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T09:14:29.462Z"
@@ -34538,7 +34538,7 @@
     "name": "Nimzo-Indian: Romanishin, 8.cxd5",
     "scid": "E20",
     "analysis_json": {
-      "description": "The Romanishin variation of the Nimzo-Indian leads to a dynamic and open game where both sides fight for central control and the initiative. White relies on the long-term pressure of the fianchettoed bishop on g2, while Black seeks active piece play and counter-chances based on solid development. This opening is ideal for sophisticated players who are comfortable navigating strategically complex, open positions and understand the nuances of piece activity versus pawn structure.",
+      "description": "The Romanishin Nimzo-Indian has turned into an open game in which White's bishop on g2 looks down a long diagonal. White has just taken on d5, and Black can recapture with the knight, which adds to the pressure on c3 because the bishop on b4 is already pinning that knight to the king. White has to be ready to defend it. If the knights are traded on c3, White gets a weak c-pawn but two strong bishops. Black has already castled and has a sound position, but needs to develop the queenside without leaving the b7-pawn to the bishop on g2.",
       "style_tags": [
         "Dynamic",
         "Strategic",
@@ -34579,8 +34579,8 @@
         "Piece activity as compensation"
       ],
       "common_plans": [
-        "White: Use the Bg2 to pressure Black's center and queenside, control the d-file, and restrict Black's pieces. Often plays Qb3 to pressure d5 and b7.",
-        "Black: Challenge White's central control, often with ...Nxd5, and develop pieces actively to create counterplay. A key plan is to neutralize the Bg2 or achieve the ...e5 pawn break."
+        "White: Use the Bg2 to pressure Black's centre and queenside, control the d-file, and restrict Black's pieces. Often plays Qb3 to pressure d5 and b7.",
+        "Black: Challenge White's central control, often with ...Nxd5, and develop pieces actively to create counterplay. A key plan is to neutralise the Bg2 or achieve the ...e5 pawn break."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:24:09.925Z"
@@ -40273,7 +40273,7 @@
     "name": "Nimzo-Indian: Leningrad, Main Line, 7.e3 Bxc3+",
     "scid": "E31h",
     "analysis_json": {
-      "description": "The Leningrad Variation of the Nimzo-Indian is a strategically complex and rich opening defined by a fundamental imbalance. Black voluntarily cedes the bishop pair to inflict long-term structural weaknesses on White in the form of doubled c-pawns. This leads to a tense, maneuvering game where White tries to leverage the two bishops and central space, while Black aims to blockade the position, particularly on the dark squares, and target the weak pawns. It is an ideal choice for patient, strategic players who enjoy fighting over subtle positional advantages and understanding structural nuances.",
+      "description": "Black has traded the bishop for White's knight on c3 in this Leningrad line, and White is left with doubled pawns on the c-file. That gives White the two bishops, so Black wants to keep the position closed. The usual way is ...e5, after which the pawns lock together and the bishops have little to do. White tries to open things up again with e4 or f4. The pawn on c4 is Black's long-term target, since no other pawn can protect it.",
       "style_tags": [
         "Strategic",
         "Positional",
@@ -40315,10 +40315,10 @@
         "Attacking Weak Pawns"
       ],
       "common_plans": [
-        "White aims to prepare and execute the e3-e4 pawn break to open the center for the bishop pair, often followed by developing an attack.",
-        "Black's primary plan is to solidify the center with ...e5, creating a 'stonewall' formation to restrict White's bishops, and then target the c4-pawn.",
-        "White often maneuvers to control the d4 square and use the long-range power of the light-squared bishop.",
-        "Black frequently reroutes the king's knight via e8 to g7 to bolster the kingside and prepare a potential ...f5 pawn break."
+        "White aims to prepare and execute the e3-e4 pawn break to open the centre for the bishop pair, often followed by developing an attack.",
+        "Black's primary plan is to solidify the centre with ...e5, creating a 'stonewall' formation to restrict White's bishops, and then target the c4-pawn.",
+        "White: If Black plays ...e5, stop that pawn from advancing with f3 first, then develop with Bd3 and Ne2.",
+        "Black: Break the pin with ...g5 and develop the queen's knight to d7. With the centre closed, the king can go to the queenside instead of castling behind the advanced pawns."
       ],
       "version": "1.0",
       "last_enriched_at": "2025-07-29T10:55:32.425Z"

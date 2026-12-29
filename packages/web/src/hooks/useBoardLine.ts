@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo } from 'react';
+import { useCallback, useLayoutEffect, useMemo } from 'react';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import type { Chess as ChessClass } from 'chess.js';
 import {
@@ -141,8 +141,10 @@ export function useBoardLine(Chess: typeof ChessClass | null, phone: boolean) {
 
   // A spelled-out line moves to the page that owns where it has got to: an old
   // link, or a position nothing here knew the name of until now.
+  // Before the page can be pressed: a moment later, this would replace the entry
+  // that the press had just made, and undo it.
   const lastFen = lastNamed?.position.opening?.fen;
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!spelled || !position || !spelledLine) return;
     const settled: LineState = {
       ...state,

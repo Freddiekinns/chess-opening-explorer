@@ -1,7 +1,7 @@
 /* Repertoire toast — floats above the bottom tab bar */
 .toast {
   position: fixed;
-  left: 50%;
+  left: var(--toast-at, 50%);
   transform: translateX(-50%);
   bottom: calc(var(--bottom-tab-bar-height) + env(safe-area-inset-bottom) + var(--space-3));
   z-index: 150;

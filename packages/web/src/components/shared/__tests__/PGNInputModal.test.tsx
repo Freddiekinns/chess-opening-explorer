@@ -326,6 +326,16 @@ describe('PGNInputModal Component', () => {
       });
     });
 
+    it('counts moves as players do, a pair at a time', async () => {
+      const user = userEvent.setup();
+      render(<PGNInputModal {...defaultProps} />);
+
+      await user.type(screen.getByRole('textbox'), '1. e4 c5 2. Nf3');
+      await user.click(screen.getByRole('button', { name: /find opening/i }));
+
+      expect(await screen.findByText('Exact match at move 2')).toBeInTheDocument();
+    });
+
     it('should show partial match info when game extends beyond known openings', async () => {
       const user = userEvent.setup();
       render(<PGNInputModal {...defaultProps} />);

@@ -3,6 +3,7 @@ import { render, screen, fireEvent, waitFor, within } from '@testing-library/rea
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import TopBar from '../TopBar';
+import { SEARCH_HINT } from '../../../lib/searchQuery';
 import BottomTabBar from '../BottomTabBar';
 
 beforeEach(() => localStorage.clear());
@@ -39,7 +40,7 @@ describe('TopBar search', () => {
   it('is available on Discover', () => {
     renderAt('/');
 
-    expect(screen.getByPlaceholderText('Search openings...')).toBeInTheDocument();
+    expect(screen.getByPlaceholderText('Find an opening')).toBeInTheDocument();
   });
 
   it('is available on Analyse', () => {
@@ -51,7 +52,7 @@ describe('TopBar search', () => {
   it('is available on a detail page', () => {
     renderAt('/opening/abc');
 
-    expect(screen.getByPlaceholderText('Search openings...')).toBeInTheDocument();
+    expect(screen.getByPlaceholderText('Find an opening')).toBeInTheDocument();
   });
 
   it('no longer carries Surprise me as a bar button', () => {
@@ -69,7 +70,7 @@ describe('TopBar search', () => {
     );
     renderAt('/');
 
-    fireEvent.focus(screen.getByPlaceholderText('Search openings...'));
+    fireEvent.focus(screen.getByPlaceholderText('Find an opening'));
 
     expect(screen.getByText('Your repertoire')).toBeInTheDocument();
     expect(screen.getByText('Sicilian Defence')).toBeInTheDocument();
@@ -84,7 +85,7 @@ describe('TopBar search', () => {
       ])
     );
     renderAt('/');
-    fireEvent.focus(screen.getByPlaceholderText('Search openings...'));
+    fireEvent.focus(screen.getByPlaceholderText('Find an opening'));
 
     const cancelled = !fireEvent.mouseDown(screen.getByText('Sicilian Defence'));
 
@@ -101,7 +102,7 @@ describe('TopBar search', () => {
     ]);
     renderAt('/');
 
-    await user.type(screen.getByPlaceholderText('Search openings...'), 'sic');
+    await user.type(screen.getByPlaceholderText('Find an opening'), 'sic');
 
     await waitFor(() => expect(screen.getByText('Sicilian Najdorf')).toBeInTheDocument());
     expect(screen.queryByText('Your repertoire')).not.toBeInTheDocument();
@@ -123,7 +124,7 @@ describe('TopBar search', () => {
     ]);
     renderAt('/');
 
-    await user.type(screen.getByPlaceholderText('Search openings...'), 'sic');
+    await user.type(screen.getByPlaceholderText('Find an opening'), 'sic');
 
     await waitFor(() => expect(screen.getByText('Sicilian Najdorf')).toBeInTheDocument());
     expect(screen.getAllByText('Saved')).toHaveLength(1);
@@ -146,11 +147,11 @@ describe('TopBar search keyboard', () => {
     stubSearch([]);
     renderAt('/');
 
-    const input = screen.getByPlaceholderText('Search openings...');
+    const input = screen.getByPlaceholderText('Find an opening');
     await user.click(input);
     await user.keyboard('{ArrowDown}{Enter}');
 
-    expect(screen.getByPlaceholderText('Search openings...')).toBeInTheDocument();
+    expect(screen.getByPlaceholderText('Find an opening')).toBeInTheDocument();
   });
 
   it('still reaches Surprise me by keyboard once there are results', async () => {
@@ -158,7 +159,7 @@ describe('TopBar search keyboard', () => {
     stubSearch([{ fen: 'fen-a', name: 'Sicilian Defence', eco: 'B20', moves: '1. e4 c5' }]);
     renderAt('/');
 
-    const input = screen.getByPlaceholderText('Search openings...');
+    const input = screen.getByPlaceholderText('Find an opening');
     await user.type(input, 'sic');
     await waitFor(() => expect(screen.getByText('Sicilian Defence')).toBeInTheDocument());
 
@@ -183,7 +184,7 @@ describe('mobile search overlay', () => {
     await user.click(screen.getByRole('button', { name: 'Search openings' }));
     expect(screen.getByRole('dialog', { name: 'Search openings' })).toBeInTheDocument();
 
-    await user.click(screen.getByRole('link', { name: /repertoire/i }));
+    await user.click(screen.getAllByRole('link', { name: 'Analyse' })[1]);
 
     await waitFor(() =>
       expect(screen.queryByRole('dialog', { name: 'Search openings' })).not.toBeInTheDocument()
@@ -197,12 +198,12 @@ describe('mobile search overlay', () => {
     await user.click(screen.getByRole('button', { name: 'Search openings' }));
     const overlayInput = () =>
       within(screen.getByRole('dialog', { name: 'Search openings' })).getByPlaceholderText(
-        'Search openings...'
+        SEARCH_HINT
       );
     await user.type(overlayInput(), 'sic');
     await waitFor(() => expect(screen.getByText('Sicilian Defence')).toBeInTheDocument());
 
-    await user.click(screen.getByRole('link', { name: /repertoire/i }));
+    await user.click(screen.getAllByRole('link', { name: 'Analyse' })[1]);
     await user.click(screen.getByRole('button', { name: 'Search openings' }));
 
     expect(overlayInput()).toHaveValue('');

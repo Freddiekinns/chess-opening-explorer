@@ -10,63 +10,41 @@
  */
 
 import { render, waitFor } from '@testing-library/react';
+import { createRequire } from 'node:module';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
-import { vi, describe, test, expect, beforeEach } from 'vitest';
-import OpeningDetailPage from '../OpeningDetailPage';
-import { mockOpeningDataSimple } from '../../test/fixtures/openingData';
+import { vi, describe, test, expect, afterAll, beforeAll } from 'vitest';
+import BoardHomePage from '../BoardHomePage';
+import { openingPath } from '../../lib/boardLine';
 
-const mockFetch = vi.fn();
-global.fetch = mockFetch;
+const require = createRequire(import.meta.url);
+const ECOService = require('../../../../api/src/services/eco-service.js');
+const PositionService = require('../../../../api/src/services/position-service.js');
+const positions = new PositionService(new ECOService());
 
-const respond = (body: unknown) =>
-  Promise.resolve({ ok: true, status: 200, json: () => Promise.resolve(body) });
-
-const renderWith = (opening: Record<string, unknown>) => {
-  mockFetch.mockImplementation((url: string) => {
-    if (url.includes('/sounds/')) {
-      return Promise.resolve({ ok: true, arrayBuffer: () => Promise.resolve(new ArrayBuffer(8)) });
-    }
-    if (url.includes('/api/openings/page/')) {
-      return respond({
-        success: true,
-        data: {
-          opening,
-          stats: null,
-          videos: [],
-          courses: { courses: [], searchLinks: null },
-          tree: null,
-        },
-      });
-    }
-    return respond({ success: true, data: [] });
+beforeAll(() => {
+  positions.pageIndex();
+  window.scrollTo = vi.fn();
+  vi.stubGlobal('fetch', async (url: string) => {
+    if (!url.includes('/position/')) return { ok: false, json: async () => ({ success: false }) };
+    const key = decodeURIComponent(url.split('/position/')[1]);
+    return { ok: true, json: async () => ({ success: true, data: positions.lookup(key) }) };
   });
+});
+afterAll(() => vi.unstubAllGlobals());
 
-  return render(
-    <MemoryRouter initialEntries={[`/opening/${encodeURIComponent(String(opening.fen))}`]}>
+const visit = (fen: string) =>
+  render(
+    <MemoryRouter initialEntries={[openingPath(fen)]}>
       <Routes>
-        <Route path="/opening/:fen" element={<OpeningDetailPage />} />
+        <Route path="/opening/:fen" element={<BoardHomePage />} />
       </Routes>
     </MemoryRouter>
   );
-};
-
 const titles = () => [...document.querySelectorAll('title')].map((t) => t.textContent);
 
-describe('Opening detail page title', () => {
-  beforeEach(() => {
-    vi.clearAllMocks();
-  });
-
+describe('An opening page’s title', () => {
   test('names the line when another page shares the opening name', async () => {
-    renderWith({
-      ...mockOpeningDataSimple,
-      name: "King's Pawn Game",
-      eco: 'C20',
-      moves: '1. e4 e5',
-      fen: 'rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2',
-      shares_name: true,
-    });
-
+    visit('rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2');
     await waitFor(() =>
       expect(titles()).toContain("King's Pawn Game: 1. e4 e5 (C20) — Opening Book")
     );
@@ -74,14 +52,7 @@ describe('Opening detail page title', () => {
   });
 
   test('leaves a name no other page has alone', async () => {
-    renderWith({
-      ...mockOpeningDataSimple,
-      name: 'Amar Opening',
-      eco: 'A00',
-      moves: '1. Nh3',
-      fen: 'rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 1 1',
-    });
-
+    visit('rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 1 1');
     await waitFor(() => expect(titles()).toContain('Amar Opening (A00) — Opening Book'));
   });
 });

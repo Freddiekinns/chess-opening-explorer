@@ -1,6 +1,5 @@
 export const SITE_NAME = 'Opening Book';
 export const PRIMARY_SITE_URL = 'https://openingbook.xyz';
-export const PRIMARY_SITE_HOST = 'openingbook.xyz';
 export const LEGACY_VERCEL_HOST = 'openingbook.vercel.app';
 
 /**
@@ -63,9 +62,8 @@ export function buildOpeningTitle(opening: {
 /**
  * The meta description for an opening page.
  *
- * `middleware.ts` writes this into the HTML Googlebot reads, and
- * `OpeningDetailPage` re-renders it after hydration — React 19 hoists the tag
- * to <head> alongside the one already there rather than replacing it, so if the
+ * `middleware.ts` writes this into the HTML Googlebot reads, and the
+ * page re-renders it after hydration — React 19 hoists the tag to <head> alongside the one already there rather than replacing it, so if the
  * two ever disagreed the crawler's rendered DOM would carry both. They must
  * come from here.
  *

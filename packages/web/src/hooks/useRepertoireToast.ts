@@ -11,6 +11,8 @@ interface OpeningInput {
   eco: string;
   moves: string;
   complexity?: string;
+  /** The side it was seen from, where the page has one. */
+  color?: 'white' | 'black';
 }
 
 export interface RepertoireToastState {

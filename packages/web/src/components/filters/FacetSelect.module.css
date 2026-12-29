@@ -37,6 +37,36 @@
   border-color: var(--accent-a50);
 }
 
+/* 44px to press, whatever the words take. */
+.plain {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  height: 44px;
+  margin: -12px -12px -12px 0;
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.plain:hover .valueActive {
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+}
+
+.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
 .label {
   color: var(--color-text-muted);
 }
@@ -130,5 +160,11 @@
 
 .check {
   flex: none;
+  margin-left: auto;
   color: var(--color-brand-orange);
+}
+
+/* The count or range before it has taken the space. */
+.optionCount + .check {
+  margin-left: 0;
 }

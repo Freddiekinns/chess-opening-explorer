@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Check, ChevronDown } from 'lucide-react';
 import styles from './FacetSelect.module.css';
 
@@ -27,6 +27,8 @@ interface FacetSelectProps {
   menuLabel: string;
   align?: 'start' | 'end';
   className?: string;
+  /** Words and a chevron, for a menu that sits in a line of text. */
+  plain?: boolean;
   children: (close: () => void) => React.ReactNode;
 }
 
@@ -37,14 +39,21 @@ export const FacetSelect: React.FC<FacetSelectProps> = ({
   menuLabel,
   align = 'start',
   className = '',
+  plain = false,
   children,
 }) => {
   const [open, setOpen] = useState(false);
+  const trigger = useRef<HTMLButtonElement>(null);
+  /** The row pressed goes with the menu, and would take the focus with it. */
+  const close = () => {
+    setOpen(false);
+    trigger.current?.focus();
+  };
 
   useEffect(() => {
     if (!open) return;
     const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setOpen(false);
+      if (event.key === 'Escape') close();
     };
     document.addEventListener('keydown', handleKeyDown);
     return () => document.removeEventListener('keydown', handleKeyDown);
@@ -53,8 +62,11 @@ export const FacetSelect: React.FC<FacetSelectProps> = ({
   return (
     <div className={`${styles.root} ${className}`.trim()}>
       <button
+        ref={trigger}
         type="button"
-        className={`${styles.trigger} ${active ? styles.triggerActive : ''}`.trim()}
+        className={
+          plain ? styles.plain : `${styles.trigger} ${active ? styles.triggerActive : ''}`.trim()
+        }
         aria-haspopup="dialog"
         aria-expanded={open}
         onClick={() => setOpen((prev) => !prev)}
@@ -65,9 +77,9 @@ export const FacetSelect: React.FC<FacetSelectProps> = ({
             never loads, where the two run together as "LevelAll". A real space
             makes the name the same either way, and flex layout does not render
             whitespace between items, so nothing moves. */}
-        <span className={styles.label}>{label}</span>{' '}
-        <span className={active ? styles.valueActive : styles.value}>{display}</span>
-        <ChevronDown size={13} className={styles.chevron} aria-hidden="true" />
+        <span className={plain ? styles.unseen : styles.label}>{label}</span>{' '}
+        <span className={active || plain ? styles.valueActive : styles.value}>{display}</span>
+        <ChevronDown size={plain ? 16 : 13} className={styles.chevron} aria-hidden="true" />
       </button>
 
       {open && (
@@ -78,7 +90,7 @@ export const FacetSelect: React.FC<FacetSelectProps> = ({
             role="dialog"
             aria-label={menuLabel}
           >
-            {children(() => setOpen(false))}
+            {children(close)}
           </div>
         </>
       )}

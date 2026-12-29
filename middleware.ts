@@ -6,6 +6,7 @@ import {
   SITE_NAME,
   STATIC_ROUTES,
 } from './packages/web/src/lib/siteConfig';
+import { withoutHomeShell } from './packages/web/src/lib/homeShell';
 import { swapRoutePreloads } from './packages/web/src/lib/routePreloads';
 
 /**
@@ -216,9 +217,9 @@ function buildOpeningBody(entry: SeoEntry, name: string, eco: string): string {
     );
   }
 
-  // The links OpeningNavigator and OpeningTree already draw after hydration, in
-  // the HTML a crawler reads without it. Ancestors use › because they are a
-  // path; related lines use · because they are a set.
+  // The links the page draws after hydration, in the HTML a crawler reads
+  // without it. Ancestors use › because they are a path; related lines use ·
+  // because they are a set.
   parts.push(buildLinkRow('Part of:', ancestors, ' › ', elided === 1));
   parts.push(buildLinkRow('Related lines:', related, ' · '));
 
@@ -251,7 +252,7 @@ const NOT_FOUND_BODY =
 async function fetchIndexHtml(request: Request): Promise<string> {
   // Fetch index.html directly (not the original URL) to avoid a middleware loop.
   const res = await fetchOwn(request, '/index.html');
-  return res.text();
+  return withoutHomeShell(await res.text());
 }
 
 /**
@@ -293,7 +294,7 @@ function injectIntoHtml(html: string, metaTags: string, body: string): string {
 /**
  * A path that is neither an opening nor a page is not a page.
  *
- * `App.tsx` renders LandingPage for `*`, so without this every typo and every
+ * `App.tsx` renders the home page for `*`, so without this every typo and every
  * stale URL answered 200 with the landing page behind it — Search Console was
  * reporting 42 of them as soft 404s.
  */
@@ -371,12 +372,13 @@ export default async function middleware(request: Request): Promise<Response> {
   let title = `${SITE_NAME} — Discover, explore and learn chess openings`;
   let description =
     'Explore 12,000+ chess openings with videos, studies, win rates, and practice tools.';
+  const indexHtml = await fetchIndexHtml(request);
   const requestUrl = buildSiteUrl(pathname);
   let canonicalUrl = requestUrl;
   let body = '';
   let jsonLd: string | undefined;
-  // The request the page makes as soon as its script runs, at the same URL.
-  const preloadData: string[] = [];
+  /** The opening's, once it is known to be one: its data is named in the HTML. */
+  let openingFen: string | undefined;
   let status = 200;
   let degraded = false;
 
@@ -403,8 +405,15 @@ export default async function middleware(request: Request): Promise<Response> {
     }
 
     if (result.status === 'found') {
-      const entry = result.entry;
-      const [name, eco, moves, entryDescription, , , , , canonical, sharesName] = entry;
+      let entry = result.entry;
+      const canonical = entry[8];
+      // The board's page looks an opening up by its board, so on a second
+      // address it draws the record that owns the board. Both must say the same.
+      if (canonical) {
+        const owner = await getSeoEntry(request, canonical);
+        if (owner.status === 'found') entry = owner.entry;
+      }
+      const [name, eco, moves, entryDescription, , , , , , sharesName] = entry;
       // 2,071 pages carry a name another page also has — different positions,
       // same ECO label. They are not duplicates and keep their own URL, but two
       // identical <title>s in a SERP are indistinguishable, so the sharers name
@@ -424,7 +433,7 @@ export default async function middleware(request: Request): Promise<Response> {
       }
 
       body = buildOpeningBody(entry, name, eco);
-      preloadData.push(`/api/openings/page/${encodeURIComponent(fen)}`);
+      openingFen = fen;
       jsonLd = buildOpeningJsonLd(name, description, canonicalUrl);
     } else if (result.status === 'missing') {
       // An unknown FEN used to return 200 with the landing page behind it —
@@ -449,7 +458,7 @@ export default async function middleware(request: Request): Promise<Response> {
     }
   }
 
-  const html = swapRoutePreloads(await fetchIndexHtml(request), pathname, preloadData);
+  const html = swapRoutePreloads(indexHtml, pathname, openingFen);
 
   const metaTags = buildMetaTags({
     title,

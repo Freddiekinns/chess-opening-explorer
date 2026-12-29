@@ -1,7 +1,8 @@
+import { SEARCH_HINT } from '../../../lib/searchQuery';
 import { beforeEach, describe, expect, test, vi } from 'vitest';
-import { render, screen, waitFor } from '@testing-library/react';
+import { act, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { MemoryRouter } from 'react-router-dom';
+import { createMemoryRouter, MemoryRouter, RouterProvider } from 'react-router-dom';
 
 import SearchOverlay from '../SearchOverlay';
 import { recordRecentOpening } from '../../../lib/recentOpenings';
@@ -72,7 +73,36 @@ describe('SearchOverlay', () => {
     const { onClose } = renderOverlay();
 
     await user.click(screen.getByRole('button', { name: /Repertoire Opening 0/ }));
-    expect(navigateMock).toHaveBeenCalledWith(`/opening/${encodeURIComponent('rep-fen-0')}`);
+    expect(navigateMock).toHaveBeenCalledWith(
+      `/opening/${encodeURIComponent('rep-fen-0')}`,
+      expect.anything()
+    );
+    expect(onClose).toHaveBeenCalled();
+  });
+
+  test('Enter opens the first result', async () => {
+    const user = userEvent.setup();
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => ({
+        ok: true,
+        json: async () => ({
+          success: true,
+          data: [{ fen: 'res-fen', name: 'Alekhine Defense', eco: 'B02', moves: '1. e4 Nf6' }],
+        }),
+      }))
+    );
+    const { onClose } = renderOverlay();
+    const input = screen.getByPlaceholderText(SEARCH_HINT);
+    await user.type(input, '{Enter}');
+    expect(onClose).not.toHaveBeenCalled();
+    await user.type(input, 'al');
+    await screen.findByText('Alekhine Defense');
+    await user.type(input, '{Enter}');
+    expect(navigateMock).toHaveBeenCalledWith(
+      `/opening/${encodeURIComponent('res-fen')}`,
+      expect.anything()
+    );
     expect(onClose).toHaveBeenCalled();
   });
 
@@ -90,7 +120,7 @@ describe('SearchOverlay', () => {
     );
     renderOverlay();
 
-    await user.type(screen.getByPlaceholderText('Search openings...'), 'al');
+    await user.type(screen.getByPlaceholderText(SEARCH_HINT), 'al');
     await waitFor(() => expect(screen.getByText('Alekhine Defense')).toBeInTheDocument());
     // Empty-state sections give way to results...
     expect(screen.queryByText('Recent')).not.toBeInTheDocument();
@@ -118,13 +148,42 @@ describe('SearchOverlay', () => {
     );
     renderOverlay();
 
-    await user.type(screen.getByPlaceholderText('Search openings...'), 'fr');
+    await user.type(screen.getByPlaceholderText(SEARCH_HINT), 'fr');
     // Waiting on the marker, not on the row: the locally held index draws
     // matching openings on the keystroke, so "French Defence" is on screen
     // before the server's list — which is the one carrying the repertoire
     // opening that "fr" does not match — has replaced it.
     await waitFor(() => expect(screen.getAllByText('Saved')).toHaveLength(1));
     expect(screen.getByRole('button', { name: /Repertoire Opening 0/ })).toHaveTextContent('Saved');
+  });
+
+  test('Enter waits for the query in the box, not the list the last one left', async () => {
+    const user = userEvent.setup();
+    const found: Record<string, object> = {
+      al: { fen: 'old-fen', name: 'Alekhine Defense', eco: 'B02', moves: '1. e4 Nf6' },
+      alxq: { fen: 'new-fen', name: 'Rare Line', eco: 'A00', moves: '1. a3' },
+    };
+    let answer = () => {};
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (url: string) => {
+        const q = new URL(url, 'http://x').searchParams.get('q');
+        if (q === 'alxq') await new Promise<void>((resolve) => (answer = resolve));
+        return { ok: true, json: async () => ({ success: true, data: q ? [found[q]] : [] }) };
+      })
+    );
+    renderOverlay();
+    const box = screen.getByPlaceholderText(SEARCH_HINT);
+    await user.type(box, 'al');
+    await screen.findByText('Alekhine Defense');
+    await user.type(box, 'xq{Enter}');
+    expect(navigateMock).not.toHaveBeenCalled();
+    await waitFor(() => expect(fetch).toHaveBeenCalledWith(expect.stringContaining('q=alxq')));
+    await act(async () => answer());
+    await waitFor(() =>
+      expect(navigateMock).toHaveBeenCalledWith('/opening/new-fen', expect.anything())
+    );
+    expect(navigateMock).toHaveBeenCalledOnce();
   });
 
   test('shows the no-results hint when the search comes back empty', async () => {
@@ -135,11 +194,23 @@ describe('SearchOverlay', () => {
     );
     renderOverlay();
 
-    await user.type(screen.getByPlaceholderText('Search openings...'), 'zzzz');
+    await user.type(screen.getByPlaceholderText(SEARCH_HINT), 'zzzz');
     await waitFor(() =>
       expect(screen.getByText('No openings match your search')).toBeInTheDocument()
     );
     expect(screen.getByText(/Try an ECO code/)).toBeInTheDocument();
+  });
+
+  test('closes when a tab or Back leaves the page, even for another line on it', async () => {
+    const onClose = vi.fn();
+    const router = createMemoryRouter(
+      [{ path: '/', element: <SearchOverlay open onClose={onClose} /> }],
+      { initialEntries: ['/#e4-c5-black'] }
+    );
+    render(<RouterProvider router={router} />);
+    expect(onClose).not.toHaveBeenCalled();
+    await act(() => router.navigate('/'));
+    expect(onClose).toHaveBeenCalledTimes(1);
   });
 
   test('Cancel and Escape both close the overlay', async () => {

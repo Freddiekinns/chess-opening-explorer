@@ -9,7 +9,7 @@ test.describe('landing page filters', () => {
   test('ranks popular openings by level and filters by family', async ({ page }) => {
     await page.goto('/');
 
-    await expect(page.getByRole('heading', { name: 'Popular openings' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'All openings' })).toBeVisible();
 
     const ranked = page.waitForRequest((request) => request.url().includes('band=1400'));
     await page.getByRole('button', { name: 'Player rating Any' }).click();

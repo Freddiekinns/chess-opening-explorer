@@ -1,9 +1,15 @@
-import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import { describe, it, expect, vi, beforeAll, beforeEach, afterEach } from 'vitest';
 import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { PersonalOpeningStats } from '../PersonalOpeningStats';
 import type { OpeningForLookup } from '../../../../../shared/src';
+
+// Analyse loads this on the click. On a busy machine that took longer than the
+// second a test waits for what comes after it.
+beforeAll(async () => {
+  await import('../../../../../shared/src');
+}, 30_000);
 
 const FORM_STATE_KEY = 'personal-openings:form-state';
 const LAST_ANALYSIS_SNAPSHOT_KEY = 'personal-openings:last-analysis-snapshot';

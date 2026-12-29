@@ -12,16 +12,11 @@ import { queryShape } from '../../lib/searchQuery';
 export type { Opening };
 
 interface SearchBarProps {
-  variant?: 'landing' | 'header' | 'inline';
   onSelect: (opening: Opening) => void;
   placeholder?: string;
-  autoFocus?: boolean;
-  disabled?: boolean;
-  loading?: boolean;
-  className?: string;
   /**
-   * Landing variant only. Supplied, the focused field opens the search hub
-   * and this backs its Surprise me row. The caller owns the randomisation
+   * Supplied, the focused field opens the search hub and this backs its
+   * Surprise me row. The caller owns the randomisation
    * because it can reach the whole corpus; this component only ever holds
    * the first slice of the search index.
    */
@@ -40,13 +35,8 @@ interface SearchBarProps {
 const DEFAULT_PLACEHOLDER = "Try: Sicilian, d4, QGD, B90, or 'aggressive openings'";
 
 export const SearchBar: React.FC<SearchBarProps> = ({
-  variant = 'landing',
   onSelect,
   placeholder = DEFAULT_PLACEHOLDER,
-  autoFocus = false,
-  disabled = false,
-  loading = false,
-  className = '',
   onSurprise,
   onActivate,
 }) => {
@@ -58,7 +48,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
   // The query itself belongs to the hook every surface shares. This component
   // owns only the parts a dropdown under a hero field needs: focus, the
   // keyboard cursor, and what happens to a chosen result.
-  const { query, setQuery, results, noResults, hasQuery, reset, band, setBand, scope } =
+  const { query, setQuery, results, noResults, hasQuery, openFirst, reset, band, setBand, scope } =
     useOpeningSearch('hero');
 
   // Only to name a hub row's opening on the way out — see the select handler.
@@ -88,6 +78,13 @@ export const SearchBar: React.FC<SearchBarProps> = ({
   };
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
+    if (onActivate) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        handleActivate();
+      }
+      return;
+    }
     // Surprise me sits one past the last result. It is a real destination in
     // the list, so arrowing has to reach it — a footer you can only click is
     // an escape hatch half the users cannot open.
@@ -105,10 +102,11 @@ export const SearchBar: React.FC<SearchBarProps> = ({
         triggerSurprise();
       } else if (activeSuggestion >= 0) {
         selectOpening(results[activeSuggestion], activeSuggestion);
-      } else if (results.length > 0) {
-        selectOpening(results[0], 0);
+      } else {
+        openFirst(selectOpening);
       }
     } else if (e.key === 'Escape') {
+      openFirst(null);
       setDismissed(true);
       setActiveSuggestion(-1);
     }
@@ -132,16 +130,16 @@ export const SearchBar: React.FC<SearchBarProps> = ({
   };
 
   const handleFocus = () => {
-    if (onActivate) {
-      handleActivate();
-      return;
-    }
+    // Focus alone hands nothing off: it also arrives by Tab, and on the way Back
+    // from a result, when it would open the search again.
+    if (onActivate) return;
     setIsFocused(true);
     setDismissed(false);
   };
 
   const handleBlur = () => {
     // Delay hiding suggestions to allow for click events
+    openFirst(null);
     setTimeout(() => {
       setIsFocused(false);
       setDismissed(true);
@@ -151,16 +149,16 @@ export const SearchBar: React.FC<SearchBarProps> = ({
 
   // Change 02: focusing the hero field opens the hub. Before typing, this
   // field showed nothing at all — the same gap the mobile overlay had fixed.
-  const showHub = variant === 'landing' && isFocused && !hasQuery;
+  const showHub = isFocused && !hasQuery;
 
   return (
-    <div className={`search-bar-container ${variant} ${className}`}>
+    <div className="search-bar-container landing">
       <div className="search-input-wrapper">
         <input
           ref={searchRef}
           type="text"
           className="search-input-field"
-          placeholder={loading ? 'Loading openings...' : placeholder}
+          placeholder={placeholder}
           value={query}
           onChange={handleInputChange}
           onKeyDown={handleKeyDown}
@@ -171,15 +169,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
              announce itself, it just is not where the typing happens. iOS
              raises no keyboard for a readOnly input, so the handoff is clean. */
           readOnly={Boolean(onActivate)}
-          disabled={disabled || loading}
-          autoFocus={autoFocus}
         />
-
-        {loading && (
-          <div className="loading-indicator">
-            <span className="loading-spinner">⟳</span>
-          </div>
-        )}
 
         {showHub && onSurprise && (
           // The blur handler tears the dropdown down after 150ms and hub rows
@@ -187,15 +177,14 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           // on the input keeps the row alive to receive it.
           <div className="search-hub-dropdown" onMouseDown={(e) => e.preventDefault()}>
             <SearchHub
-              onSelect={(fen) => {
+              onSelect={(row) => {
                 setIsFocused(false);
                 setDismissed(true);
                 // Hub rows come from history and the repertoire, so the
-                // opening may not be in the loaded index slice. Consumers
-                // navigate by FEN; the rest of the record is only carried
-                // through when we happen to have it.
-                const match = openingsData.find((entry) => entry.fen === fen);
-                onSelect(match ?? { fen, name: '', eco: '', moves: '', src: 'hub' });
+                // opening may not be in the loaded index slice. The row has
+                // the moves, which the board home page plays.
+                const match = openingsData.find((entry) => entry.fen === row.fen);
+                onSelect(match ?? { ...row, src: 'hub' });
               }}
               onSurprise={() => {
                 setIsFocused(false);

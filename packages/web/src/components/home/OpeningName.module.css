@@ -1,0 +1,165 @@
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.text {
+  min-width: 0;
+}
+
+.name {
+  margin: 0;
+  font: var(--heading-page);
+  letter-spacing: var(--letter-spacing-tight);
+  text-wrap: balance;
+}
+
+/* Focused by the page when an opening is picked, never by Tab. */
+.name:focus {
+  outline: none;
+}
+
+/* The one orange exception for text, as on every opening's title. */
+.variation {
+  color: var(--color-brand-orange);
+}
+
+.note {
+  margin: 0 0 var(--space-1);
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+}
+
+.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--space-2);
+}
+
+.save {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 40px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-text-primary);
+  font-size: var(--text-base);
+  cursor: pointer;
+}
+
+.save:hover {
+  border-color: var(--border-strong);
+}
+
+.starOn {
+  color: var(--color-brand-orange);
+  fill: var(--color-brand-orange);
+}
+
+/* The narrow column beside a tablet's board. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .name {
+    font-size: var(--text-2xl);
+  }
+}
+
+@media (max-width: 767px) {
+  .head {
+    gap: 0;
+    height: 60px;
+    margin-right: -12px;
+    padding-top: var(--space-1);
+  }
+
+  .head.full {
+    height: auto;
+    min-height: 60px;
+  }
+
+  .text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 56px;
+  }
+
+  .name {
+    padding-bottom: 1px;
+    font-size: 22px;
+    line-height: 1.15;
+    text-wrap: wrap;
+  }
+
+  .family,
+  .note {
+    display: block;
+    overflow: hidden;
+    margin: 0;
+    color: var(--color-text-secondary);
+    font: var(--font-weight-normal) var(--text-base) / 1.25 var(--font-family-primary);
+    letter-spacing: normal;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .long {
+    font-size: 17px;
+  }
+
+  .longer {
+    font-size: 15px;
+    line-height: 1.25;
+  }
+
+  .name > :last-child {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  /* About fifty names, up to eighty letters: three lines in the same height. */
+  .longest {
+    font-size: 13px;
+    line-height: 1.12;
+  }
+
+  .longest .family {
+    font-size: var(--text-xs);
+    line-height: 1;
+  }
+
+  .name.longest > :last-child {
+    -webkit-line-clamp: 3;
+  }
+
+  .full .name > :last-child {
+    -webkit-line-clamp: none;
+  }
+
+  .actions {
+    gap: 0;
+  }
+
+  .save {
+    width: 44px;
+    min-height: 48px;
+    padding: 0;
+    border: 0;
+  }
+}

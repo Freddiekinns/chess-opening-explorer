@@ -33,13 +33,15 @@ describe('SearchHub', () => {
     expect(screen.getByText('Sicilian Defence')).toBeInTheDocument();
   });
 
-  it('reports the chosen opening by fen', async () => {
+  it('reports the chosen opening with its moves, which the home board plays', async () => {
     const onSelect = vi.fn();
     render(<SearchHub onSelect={onSelect} onSurprise={() => {}} />);
 
     await userEvent.click(screen.getByText('French Defence'));
 
-    expect(onSelect).toHaveBeenCalledWith('fen-french');
+    expect(onSelect).toHaveBeenCalledWith(
+      expect.objectContaining({ fen: 'fen-french', moves: '1. e4 e6' })
+    );
   });
 
   it('offers Surprise me', async () => {

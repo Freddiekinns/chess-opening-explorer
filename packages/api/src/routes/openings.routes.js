@@ -11,14 +11,15 @@ const positionStats = require('../services/position-stats-service');
 const playThrough = require('../services/play-through-service');
 const namedLines = require('../services/named-lines-service');
 const { waysOn } = require('../services/practice-ways-service');
-const { nameQualifiers } = require('../services/name-qualifiers');
+const PositionService = require('../services/position-service');
 const { sharedNameFens } = require('../services/shared-names');
 const {
   getStatsForFen,
   validatePopularityStats,
 } = require('../services/popularity-stats-service');
 const { FamilyResourceService } = require('../services/family-resource-service');
-const { getVariationWords, titleMentionsVariation } = require('../utils/variation-words');
+const { positionResources } = require('../services/position-resources');
+const { searchIndexSlice } = require('../services/search-index-service');
 
 const router = express.Router();
 const ecoService = new ECOService();
@@ -26,10 +27,16 @@ const treeService = new TreeService();
 const videoAccessService = new VideoAccessService();
 const courseService = new CourseService();
 const browseService = new BrowseService();
+const positionService = new PositionService(ecoService);
 const familyResourceService = new FamilyResourceService({
   ecoService,
   videoAccessService,
   courseService,
+});
+const { getVideosWithFallback, getCourses } = positionResources({
+  videoAccessService,
+  courseService,
+  familyResourceService,
 });
 
 /**
@@ -52,74 +59,6 @@ function toSearchResult(opening, band = null) {
     games_analyzed: band ? (bandStats.forFen(opening.fen, band)?.g ?? null) : opening.games_analyzed,
     name_qualifier: opening.name_qualifier,
     searchScore: opening.searchScore,
-  };
-}
-
-/**
- * Match-reason annotation (review V2): on sub-variation pages, badge each
- * exact-position video "variation" (title mentions the variation) or
- * "family" (background material). Family-root pages get no badge — there is
- * no variation to cover.
- */
-function annotateMatchReason(videos, openingName) {
-  const variationWords = getVariationWords(openingName || '');
-  if (variationWords.length === 0) return videos;
-  return videos.map((video) => ({
-    ...video,
-    matchReason: titleMentionsVariation(video.title, variationWords) ? 'variation' : 'family',
-  }));
-}
-
-/**
- * Videos for a position with family fallback (review V1): exact-position
- * matches when they exist, otherwise the family's best videos, honestly
- * attributed via `source` + `family` so the UI can label the shelf.
- */
-function getVideosWithFallback(fen, openingName) {
-  return videoAccessService.getVideosForPosition(fen).then((exact) => {
-    if (exact.length > 0) {
-      return {
-        videos: annotateMatchReason(exact, openingName),
-        source: 'position',
-        family: null,
-      };
-    }
-
-    const familyId = familyResourceService.getFamilyIdForFen(fen);
-    const familyVideos = familyResourceService.getFamilyVideos(familyId);
-    if (familyVideos.length === 0) {
-      return { videos: [], source: 'none', family: null };
-    }
-
-    const familyMeta = familyResourceService.getFamily(familyId);
-    return {
-      videos: familyVideos.map((video) => ({ ...video, matchReason: 'family' })),
-      source: 'family',
-      family: { id: familyId, name: (familyMeta && familyMeta.display_name) || familyId },
-    };
-  });
-}
-
-/**
- * Studies for a position with the same family fallback as videos.
- */
-async function getCoursesWithFallback(fen) {
-  const exact = await courseService.getCoursesByFen(fen);
-  if (exact.length > 0) {
-    return { courses: exact, source: 'position', family: null };
-  }
-
-  const familyId = familyResourceService.getFamilyIdForFen(fen);
-  const familyCourses = await familyResourceService.getFamilyCourses(familyId);
-  if (familyCourses.length === 0) {
-    return { courses: [], source: 'none', family: null };
-  }
-
-  const familyMeta = familyResourceService.getFamily(familyId);
-  return {
-    courses: familyCourses,
-    source: 'family',
-    family: { id: familyId, name: (familyMeta && familyMeta.display_name) || familyId },
   };
 }
 
@@ -224,15 +163,7 @@ router.get('/page/:fen', async (req, res) => {
         { videos: [], source: 'none', family: null }
       ),
       safe(
-        async () => {
-          const courseResult = await getCoursesWithFallback(decodedFen);
-          return {
-            courses: courseResult.courses,
-            searchLinks: courseService.getSearchLinks(opening.name || null),
-            source: courseResult.source,
-            family: courseResult.family,
-          };
-        },
+        () => getCourses(decodedFen, opening.name),
         { courses: [], searchLinks: null, source: 'none', family: null }
       ),
       safe(() => treeService.getTreeContext(decodedFen), null),
@@ -266,6 +197,25 @@ router.get('/page/:fen', async (req, res) => {
       success: false,
       error: error.message,
     });
+  }
+});
+
+/**
+ * @route GET /api/openings/position/:key
+ * @desc What the home page's board shows at a position: the opening if it has a
+ * name, its results by level, and the named openings one move away. The key is
+ * a FEN's first four fields; counters are ignored. An unnamed position is a
+ * normal answer (`opening: null`), not a 404 — the board can reach any of them.
+ */
+router.get('/position/:key', (req, res) => {
+  try {
+    const data = positionService.lookup(req.params.key);
+    if (!data) {
+      return res.status(400).json({ success: false, error: 'Not a chess position' });
+    }
+    res.json({ success: true, data });
+  } catch (error) {
+    res.status(500).json({ success: false, error: error.message });
   }
 });
 
@@ -380,11 +330,6 @@ router.get('/random', (req, res) => {
   }
 });
 
-// The search index, built once per process and sliced per request
-let searchIndexCache = null;
-let searchIndexCacheTime = null;
-const SEARCH_INDEX_CACHE_TTL = 5 * 60 * 1000; // 5 minutes
-
 /**
  * @route GET /api/openings/browse
  * @desc  Filtered, sorted, paginated openings PLUS the facet counts for the
@@ -464,13 +409,6 @@ router.get('/browse', (req, res) => {
  * @desc Get lightweight search index for client-side search (names and ECO codes only)
  * @param {number} limit - Max results to return (default: all, can limit for faster initial load)
  */
-function withPopularity(rows) {
-  return {
-    rows,
-    byPopularity: [...rows].sort((a, b) => (b.games_analyzed || 0) - (a.games_analyzed || 0)),
-  };
-}
-
 router.get('/search-index', (req, res) => {
   try {
     const startTime = Date.now();
@@ -490,46 +428,9 @@ router.get('/search-index', (req, res) => {
       });
     }
 
-    // Built once and sliced per request. The cache used to be keyed on the raw
-    // `?limit` string and never evicted, so every distinct value held its own
-    // copy of the index, and its one timestamp, reset by each new key, kept
-    // older entries alive past their TTL.
-    const now = Date.now();
-    const cached =
-      searchIndexCache !== null && now - searchIndexCacheTime < SEARCH_INDEX_CACHE_TTL;
-
-    if (!cached) {
-      // Create lightweight index with only essential search fields
-      const openings = ecoService.getAllOpenings();
-      const qualifiers = nameQualifiers(openings);
-      const rows = openings.map((opening) => ({
-        fen: opening.fen,
-        name: opening.name,
-        eco: opening.eco,
-        moves: opening.moves || '',
-        // Only include games_analyzed if available for sorting
-        ...(opening.games_analyzed && { games_analyzed: opening.games_analyzed }),
-        family_id: opening.family_id,
-        ...(qualifiers.has(opening.fen) && { name_qualifier: qualifiers.get(opening.fen) }),
-      }));
-      searchIndexCache = { all: withPopularity(rows) };
-      searchIndexCacheTime = now;
-    }
-
-    // One build, one ranked copy per band, made on first ask.
-    if (band && !searchIndexCache[band]) {
-      searchIndexCache[band] = withPopularity(
-        searchIndexCache.all.rows.map(({ games_analyzed: _all, ...row }) => {
-          const games = bandStats.forFen(row.fen, band)?.g;
-          return games ? { ...row, games_analyzed: games } : row;
-        })
-      );
-    }
-
-    const { rows, byPopularity } = searchIndexCache[band || 'all'];
-
-    // If limit specified, take the top N by games_analyzed
-    let searchIndex = maxResults ? byPopularity.slice(0, maxResults) : rows;
+    const slice = searchIndexSlice(ecoService, { band, limit: maxResults });
+    const { cached, total } = slice;
+    let searchIndex = slice.rows;
     if (isLookupOnly) {
       // The lookup variant is FEN → name only
       searchIndex = searchIndex.map(({ fen, name, eco }) => ({ fen, name, eco }));
@@ -541,7 +442,7 @@ router.get('/search-index', (req, res) => {
       success: true,
       data: searchIndex,
       count: searchIndex.length,
-      total_available: rows.length,
+      total_available: total,
       searchTime: cached ? `${searchTime} (cached)` : searchTime,
       note: maxResults
         ? `Top ${searchIndex.length} popular openings for search`

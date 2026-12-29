@@ -1,6 +1,5 @@
 import { describe, expect, test } from 'vitest';
 import { render, screen } from '@testing-library/react';
-import userEvent from '@testing-library/user-event';
 
 import { CommonPlans } from '../CommonPlans';
 
@@ -8,6 +7,7 @@ describe('CommonPlans', () => {
   test('renders plans from props grouped by side', () => {
     render(
       <CommonPlans
+        layout="plain"
         plans={[
           'White: control the center and develop quickly',
           'Black: counterattack on the queenside',
@@ -26,43 +26,10 @@ describe('CommonPlans', () => {
     expect(screen.getByText('Both sides')).toBeInTheDocument();
   });
 
-  test('mobileGroups layout groups by side and collapses beyond three plans', async () => {
-    const user = userEvent.setup();
-    render(
-      <CommonPlans
-        layout="mobileGroups"
-        hideTitle
-        plans={[
-          'White: develop with tempo',
-          'White: build a broad centre',
-          'White: press the e-file',
-          'White: keep queens on the board',
-          'Black: reposition the queen safely',
-          'Both sides fight for the open files',
-        ]}
-      />
-    );
-
-    expect(screen.getByText('White')).toBeInTheDocument();
-    expect(screen.getByText('Black')).toBeInTheDocument();
-    expect(screen.getByText('Both sides')).toBeInTheDocument();
-
-    // Only three White plans visible until expanded
-    expect(screen.getByText('Develop with tempo')).toBeInTheDocument();
-    expect(screen.queryByText('Keep queens on the board')).not.toBeInTheDocument();
-
-    await user.click(screen.getByRole('button', { name: 'Show 1 more plan' }));
-    expect(screen.getByText('Keep queens on the board')).toBeInTheDocument();
-
-    await user.click(screen.getByRole('button', { name: 'Show less' }));
-    expect(screen.queryByText('Keep queens on the board')).not.toBeInTheDocument();
-  });
-
   test('byColour layout stacks White, then Black, then Both sides, with no count of its plans', () => {
     render(
       <CommonPlans
         layout="byColour"
-        hideTitle
         plans={[
           'Castle early to secure the king',
           'Black: counterattack on the queenside',
@@ -82,7 +49,7 @@ describe('CommonPlans', () => {
   });
 
   test('renders nothing when there are no plans', () => {
-    const { container } = render(<CommonPlans plans={[]} />);
+    const { container } = render(<CommonPlans plans={[]} layout="plain" />);
     expect(container).toBeEmptyDOMElement();
   });
 
@@ -97,7 +64,7 @@ describe('CommonPlans', () => {
     }) as typeof fetch;
 
     try {
-      render(<CommonPlans plans={['White: push the d-pawn']} />);
+      render(<CommonPlans plans={['White: push the d-pawn']} layout="plain" />);
     } finally {
       globalThis.fetch = originalFetch;
     }

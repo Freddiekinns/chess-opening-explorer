@@ -1,0 +1,26 @@
+/* A flat row, all of it the link. */
+.row {
+  display: block;
+  padding: 10px 0;
+  border-top: 1px solid var(--border-default);
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.row strong,
+.row span {
+  display: block;
+}
+
+.row strong {
+  color: var(--color-text-primary);
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-semibold);
+}
+
+.row:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

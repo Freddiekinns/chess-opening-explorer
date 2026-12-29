@@ -11,11 +11,12 @@
 const fs = require('fs');
 const path = require('path');
 
-/** Medians on 2026-12-22. Update them when a page is meant to get slower or has
- *  become faster. Ten runners agreed to within 1%, so 5% is a real change. */
+/** Medians on 2026-12-29. Update them when a page is meant to get slower or has
+ *  become faster. Five runners' medians were within 3% of each
+ *  other, so 5% is a real change. */
 const REFERENCE = {
-  'landing page': { score: 95, lcp: 2784 },
-  'opening page': { score: 90, lcp: 3532 },
+  'landing page': { score: 98, lcp: 780 },
+  'opening page': { score: 94, lcp: 2550 },
 };
 const TOLERANCE = 1.05;
 
@@ -38,14 +39,14 @@ function summarise(runs, reference) {
     const lcp = median(good.map((r) => r.audits['largest-contentful-paint'].numericValue));
     if (lcp > was.lcp * TOLERANCE) {
       warnings.push(
-        `The ${page} shows its main content in ${seconds(lcp)} on a simulated phone, ` +
+        `The ${page} shows its main content in ${seconds(lcp)} on a slowed phone, ` +
           `up from ${seconds(was.lcp)}.`
       );
     }
     return `| ${page} | ${score} (was ${was.score}) | ${seconds(lcp)} (was ${seconds(was.lcp)}) |`;
   });
   const markdown = [
-    '### Phone speed (simulated, does not block)',
+    '### Phone speed (slowed phone, does not block)',
     '',
     '| Page | Lighthouse score | Largest contentful paint |',
     '| --- | --- | --- |',

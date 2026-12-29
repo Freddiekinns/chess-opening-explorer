@@ -3,8 +3,11 @@ import { Link } from 'react-router-dom';
 import { MiniBoard } from '../components/shared/MiniBoard';
 import { StarButton } from '../components/shared/StarButton';
 import { Toast } from '../components/shared/Toast';
+import { useOpenOpening } from '../hooks/useOpenOpening';
 import { useRepertoire } from '../hooks/useRepertoire';
 import { useRepertoireToast } from '../hooks/useRepertoireToast';
+import { openingPath } from '../lib/boardLine';
+import { plainClick } from '../lib/plainClick';
 import { buildSiteUrl, SITE_NAME } from '../lib/siteConfig';
 import styles from './RepertoirePage.module.css';
 
@@ -21,6 +24,7 @@ const firstMoves = (moves: string): string => {
 const RepertoirePage: React.FC = () => {
   const { repertoire, count } = useRepertoire();
   const { toggleWithToast, toast } = useRepertoireToast();
+  const openOpening = useOpenOpening();
 
   useEffect(() => {
     document.body.className = 'repertoire-page';
@@ -63,19 +67,20 @@ const RepertoirePage: React.FC = () => {
                   <span className={styles.itemInfo}>
                     <h3 className={styles.itemName}>
                       <Link
-                        to={`/opening/${encodeURIComponent(entry.fen)}`}
+                        to={openingPath(entry.fen)}
                         className="stretched-link"
+                        onClick={(e) => {
+                          if (!plainClick(e)) return;
+                          e.preventDefault();
+                          openOpening(entry, 'repertoire', entry.color);
+                        }}
                       >
                         {entry.name}
                       </Link>
                     </h3>
                     <span className={styles.itemMeta}>
                       {entry.complexity && (
-                        <span
-                          className={`complexity-pill complexity-${entry.complexity.toLowerCase()}`}
-                        >
-                          {entry.complexity}
-                        </span>
+                        <span className="complexity-pill">{entry.complexity}</span>
                       )}
                       {entry.eco && <span className="eco-pill">{entry.eco}</span>}
                     </span>
@@ -91,6 +96,7 @@ const RepertoirePage: React.FC = () => {
                         eco: entry.eco,
                         moves: entry.moves,
                         complexity: entry.complexity,
+                        color: entry.color,
                       })
                     }
                   />

@@ -26,8 +26,8 @@ downloads before React runs. The parts depend on each other:
 
 - **Each route's chunks and data are named in the HTML.** index.html carries the
   landing page's links and a JSON block of every route's files; the middleware
-  swaps in the right ones (`lib/routePreloads.ts`), plus the API URL for an
-  opening. A new route needs an entry in `PAGES` in the plugin and in
+  swaps in the right ones (`lib/routePreloads.ts`), plus an opening's own data
+  file. A new route needs an entry in `PAGES` in the plugin and in
   `pages/index.ts`.
 - **The unfiltered Discover grid is a static file**, made at build time from
   `BrowseService`, so a first visit never waits on a cold function. A filter, a
@@ -44,12 +44,121 @@ downloads before React runs. The parts depend on each other:
   even with its chunk loaded, and React then holds the spinner for 300ms.
 - **PostHog waits for the page to load and go idle.** Events queue until then.
 
+### The home page's first screen
+
+`vite-plugins/homeShell.ts` renders `BoardHomePage` at build time, once for a
+computer and once for a phone, and puts both in index.html with the page's
+stylesheets written out. The heading shows in 0.3 s instead of 0.8 s on a slow
+laptop. React draws the same markup over it, so there is no copy to keep in
+step.
+
+- **index.html is every route's document.** Each piece is between `home-shell`
+  markers and `withoutHomeShell` (`lib/homeShell.ts`) takes them out in the
+  middleware. A new branch there that returns index.html must too.
+- **Someone with a saved repertoire, or on a shared line, keeps the spinner**:
+  their first screen is another one. A small blocking script decides.
+- **The page now also renders in Node**, so nothing it does while drawing may
+  need a browser beyond `window.location`, `matchMedia` and a guarded
+  `localStorage`. The build fails if no heading comes out.
+- **The first paint waits for no other file.** As files, the stylesheets and the
+  small script queued beside the app's scripts: 2.1 s on a slow phone against
+  1.15 s. They cost 17 kB more in the page. Changing the script changes its hash
+  in `vercel.json`'s content security policy; `first-load.test.tsx` says so.
+- **Measure over HTTP/2.** On HTTP/1.1 its stylesheets queue ahead of the
+  scripts and the app looks 0.2 s slower than it is.
+
+### Static data
+
+`vite-plugins/staticData.ts` writes what the API would answer to
+`assets/data-<hash>/` at build time, from the same services, and
+`lib/staticData.ts` reads it. A file takes about 75 ms every time; the API took
+0.1 to 2.7 s by whether its function was awake (2026-12-28).
+
+- **Discover** with one filter at any level and sort, four pages of it with
+  none, and the 1,000-opening search slice per level. Two filters, or deeper
+  pages of a filtered grid, ask the API.
+- **Every named position** and its videos and studies, 2,048 files each, about
+  60 MB and 30 s of build. `lib/staticFiles.ts` holds the names and the packing.
+- **A position with no name has no file.** The page works out which moves lead
+  back to the book from `book.bin`, a hash of every named position.
+- **Every reader falls back to the API**, for dev and for a tab older than the
+  last deploy. `static-data.test.ts` checks that both say the same.
+
 `vite dev` does none of this. Check a change with `npm run build:web` and
 `npm run start:web`.
 
+## The board: the home page and every opening
+
+`pages/BoardHomePage.tsx` draws `/`, any unknown path and `/opening/<fen>`. The
+routes share one component constant (`pages/index.ts`), so React keeps the board
+and the home page mounted from one to the other.
+
+- **An opening has one address, `/opening/<fen>`**, whichever way you came and
+  whatever order its moves came in. The order, the side and any moves ahead are
+  in the history entry's state (`hooks/useBoardLine.ts`), never a second
+  address. A position with no name stays at the last opening that had one, with
+  its line after the `#`; an old `/#e4-c5-black` link moves to its opening. A
+  hash whose first move can't be played is home.
+- **A shared link adds only what differs** after the `#`: the side, the order of
+  moves, a computer's open tab (`sharedHash`). Analytics strips it, since a line
+  can come from someone's pasted game.
+- **The first move away adds a history entry and the rest replace it**, so Back
+  is where you were, however far the line went. Stepping through moves already
+  made isn't a page view (`scrub`).
+- **Arrows are off on an opening you came to by name** and on while finding one
+  by its moves (`exploring`): next to a name, they read as its own moves.
+- **A phone's page is one scroll, with nothing pinned** (`PhoneOpening`). The
+  name has a box of one height and the board a size set by the window, so
+  stepping through a line moves neither. Both are sums over the parts above and
+  below: change one and check 390 by 664. A computer has tabs beside the board.
+- **Home's ways on stay on the first screen**, down to 1280 by 633 and 360 by
+  640 (`home-board.spec.ts`). A kind's `blurb` is one line, so tabs don't jump.
+- **An opening draws no canonical, `og:url` or JSON-LD**: only the middleware
+  knows which address owns a board that has two.
+- **Nothing on the board waits for a function.** Positions, videos and studies
+  are static files (see "Static data" below); the API answers in dev and when a
+  file is missing. The first screen asks for nothing: `virtual:home-board` holds
+  the start position and the picks.
+- **The likely next answers are fetched while the visitor reads**: the five
+  replies on show, then the tabs, their data and practice once an opening has
+  been up for 300 ms (`useSettled`). Not with the browser's data saver on, nor
+  without static files, where each would be a function call.
+- **Read an answer through `answerCache`'s `useAnswer`**, never from a `Map` in
+  an effect. An answer that landed between the render and the effect used to
+  leave "Loading…" up for good (`late-answer.test.tsx`).
+- **`chess.js` loads on idle or first touch** on the home page, so nothing the
+  page imports may need it: `lib/planSide.ts` is apart from `planReferences.ts`
+  for that. An opening's page names it in the HTML. `react-chessboard` loads
+  with Practice, ahead of the click. `ExplorerBoard` is its own board for that
+  reason.
+- **Practice carries a short opening on to the learner's fourth move**
+  (`lib/practiceLine.ts`): many openings are one move for their side. Opponents
+  play what is most played at the learner's level, the learner's side what
+  players over 2200 do. A switch of sides gets a new line, so practice starts
+  again at Watch.
+- **Anything that opens an opening uses `useOpenOpening`**, which goes to its
+  page with its line and side.
+- **The first screen is for choosing where to go**, so it holds little: search,
+  three openings and the ways on (`WaysOn`). A computer shows one kind of pick
+  at a time, by CSS so the others' links stay in the page. The first build put
+  21 controls on a phone's first screen.
+- **A phone's home page has no board.** The board at the start is an address of
+  its own there, `/#white` or `/#black` (`isBoardAtStart`); a computer reads the
+  same address as home, unless there is a line to step back into. Home is Back
+  or Discover.
+- **One search box at a time.** The home page's own is in view until it is
+  scrolled past or an opening is up; only then does the top bar show its own.
+- **Paste a game is on `/analyse`** (`PasteAGame`), not on the board: three
+  visits had used it in ten weeks.
+- **The picks are chosen by hand** in `lib/homePicks.ts`; their text is the
+  opening's own overview. A line with no opening page fails the build.
+- **The bottom tab bar stays with an opening up.** It was hidden once to give
+  the board its height, and that cut a phone off from Analyse. It has no
+  Repertoire tab (owner, 2026-12-29): home has the last three saved and See all.
+
 ## Search
 
-All three search surfaces — the landing hero (`SearchBar`), `TopBarSearch` and
+All three search surfaces — the home page's (`SearchBar`), `TopBarSearch` and
 the mobile `SearchOverlay` — call `hooks/useOpeningSearch.ts`. **Do not add a
 fetch, a debounce, a local index or a no-results string to a search component.**
 Query shape (abbreviations, ECO codes, moves, the debounce constant) lives in
@@ -105,14 +214,14 @@ tracked.
 
 ## Common plans
 
-`lib/planReferences.ts` turns plan prose into the references the diagram draws
-(`PlansWithDiagram`, `CommonPlans`). `tools/content-review/plan-check.js`
-imports the same file through Node's type stripping, so **keep it to `chess.js`
-and erasable TypeScript** (no enums, no parameter properties): anything else
-breaks the overnight content review, not the build. A word the parser can't
-place must return nothing (plain text), never `invalid`, or the routine's count
-of plans to fix jumps. Run `plan-check.js` before and after a parser change and
-compare; what it reads and its traps are in `tools/content-review/README.md`.
+`lib/planReferences.ts` turns plan prose into the references the board draws
+(`PlansTab`, `CommonPlans`). `tools/content-review/plan-check.js` imports the
+same file through Node's type stripping, so **keep it to `chess.js` and erasable
+TypeScript** (no enums, no parameter properties): anything else breaks the
+overnight content review, not the build. A word the parser can't place must
+return nothing (plain text), never `invalid`, or the routine's count of plans to
+fix jumps. Run `plan-check.js` before and after a parser change and compare;
+what it reads and its traps are in `tools/content-review/README.md`.
 
 ## Data on the page
 
@@ -126,8 +235,8 @@ all — the fabricated-data trap wearing a type coercion.
 
 Nothing large is fetched on mount. One small request does go out on load:
 practice's puzzles (`lib/playThroughTest.ts`, a few KB, CDN-cached per page and
-level), so its Puzzles step shows as it opens. With `PLAY_THROUGH_ON` on, that
-is one request per page view.
+level), so its Puzzles step shows as it opens. That is one request per page
+view.
 
 ## Imports
 
@@ -163,11 +272,9 @@ import { SomeType } from '@chess-trainer/shared'; // fails the Vercel build
 
 React Router does not reset scroll on navigation, so a new page inherits the
 previous page's offset and opens mid-page. The route-change `ScrollToTop` in
-`App.tsx` handles this — don't remove it. The exception is a step inside the
-explorer: move rows, alternatives and breadcrumbs pass `EXPLORER_STEP` router
-state (`lib/openingBook.ts`) and keep the offset, because the move rows sit
-~800px down and walking a line is one task, not a new page. A new explorer link
-should pass it too.
+`App.tsx` handles this — don't remove it. The exception is a step on the board:
+`useBoardLine` passes `EXPLORER_STEP` router state (`lib/openingBook.ts`) to
+keep the offset, because walking a line is one task, not a new page.
 
 `element.scrollIntoView()` scrolls **every** scrollable ancestor including the
 document, so using it to reveal the active move in a horizontal strip yanks the
@@ -176,11 +283,10 @@ whole page down. Scroll horizontal strips by setting the container's own
 
 ## Mobile
 
-At ≤767px `OpeningDetailPage` renders a distinct mobile tree via `useIsMobile()`
-(`hooks/useMediaQuery.ts`). Mobile components live in
-`components/detail/mobile/`; shared move-list rules live in `lib/openingBook.ts`
-so both trees render from one source. Data hooks stay page-level and are shared
-by both trees — never duplicate fetches per layout.
+At ≤767px `BoardHomePage` draws an opening with `PhoneOpening` instead of
+`OpeningPanel`, by `useIsMobile()` (`hooks/useMediaQuery.ts`). Both are built
+from the same parts in `components/home/` — never duplicate a fetch or a rule
+per layout.
 
 ## Sample reports (Analyse blank state)
 
@@ -236,27 +342,36 @@ deploy. `App` reports `$pageview` from the router instead, and `trackEvent`
 reads the URL synchronously because callers navigate straight after tracking.
 `capture_pageleave` is set explicitly: it defaults to following
 `capture_pageview`, so turning page views off had left visits with no end time.
-Practice records its outcome as well as its start (`practice_complete`,
-`practice_abandon`); without them a session looked over at `practice_start`. The
-play-through (what Practice opens, since `PLAY_THROUGH_ON` in
-`lib/playThroughSwitch.ts` was switched on) sends its own `playthrough_start`,
+**Whatever a visitor can press sends an event**, because the share of visits
+that do something is the measure of the board pages. Bounce rate and page views
+can't be: each move onto a named opening is a page view. `board_move`
+(`{ via }`: `board`, `list`, `instead`) is every move played, `board_open`
+(`{ from }`) how an opening was reached, `board_tab` a computer's tab or a
+phone's section link, `browse_filter` (`{ by }`) the full list's filters and
+sort. `page_action` (`{ what }`) is the rest: `step`, `arrows`, `overview`,
+`plan`, `pick_kind`, `study`, `master_game`, `lichess`, `search_elsewhere`. Add
+a value there for a new control. `opening_nav`, the old pages' links between
+openings, ended on 2026-12-29: compare it with `board_move` by `list` and
+`instead` plus `board_open` from `parent`.
+
+The play-through (what Practice opens) sends `playthrough_start`,
 `playthrough_step` (`{ stage }`, each step reached, so the last one shows where
 a learner stopped even when the tab closed), `playthrough_complete`
 (`{ moves }`, after the test step, once a session), `playthrough_more` (`{ n }`,
 extra puzzles), `playthrough_abandon` (`{ stage, of }`, `of` the line's length
 in plies), `playthrough_played` (`{ moves }`, the line played through from
 memory, once a session) and `playthrough_next` (`{ kind, rank }` when it comes
-from the line's end), so `practice_*` keeps meaning "played the line once".
-Behind `LINE_END_ON` (`?lab=lineend`), practice stops at the end of the line and
-offers the ways on, with the test as one of them: leaving from there sends no
-abandon, and most sessions end without a `playthrough_complete`. Leaving later,
-from the puzzles or a second go, still sends one: an abandon counts as giving up
-on the line only when the session has no `playthrough_played`. Testing it on
-production: PostHog can take ~5 minutes to show events, so a missing event is
-not yet a lost one — check the browser's requests to `eu.i.posthog.com` for a
-200 first. Test traffic is excluded by the project's test-user filter, keyed on
-Device ID (= `openingbook:anon-id` in localStorage); add a new test browser's id
-there.
+from the line's end). Behind `LINE_END_ON` (`?lab=lineend`), practice stops at
+the end of the line and offers the ways on, with the test as one of them:
+leaving from there sends no abandon, and most sessions end without a
+`playthrough_complete`. Leaving later, from the puzzles or a second go, still
+sends one: an abandon counts as giving up on the line only when the session has
+no `playthrough_played`. `practice_*` events in PostHog are the older
+practice's, gone since 2026-12-29. Testing it on production: PostHog can take ~5
+minutes to show events, so a missing event is not yet a lost one — check the
+browser's requests to `eu.i.posthog.com` for a 200 first. Test traffic is
+excluded by the project's test-user filter, keyed on Device ID (=
+`openingbook:anon-id` in localStorage); add a new test browser's id there.
 
 ### Browser crashes
 
@@ -303,13 +418,20 @@ click.
 
 ## Phone speed
 
-CI's **Phone Speed** job runs Lighthouse's simulated phone against the built
-site and the real API, for the landing page and the Sicilian's page, and puts
-the median of three runs on the run's summary page. It warns when a page shows
-its main content (largest contentful paint) more than 5% later than `REFERENCE`
-in `scripts/phone-speed-report.js`, and never blocks. It runs on localhost, so
-it leaves out PostHog, the edge middleware and Vercel's CDN: read it for change
-between commits, not as what a visitor gets.
+CI's **Phone Speed** job runs Lighthouse on a slowed phone, over HTTP/2, against
+the built site and the real API, for the home page and the Sicilian's page, and
+puts the median of three runs on the run's summary page. It warns when a page
+shows its main content (largest contentful paint) more than 5% later than
+`REFERENCE` in `scripts/phone-speed-report.js`, and never blocks. It runs on
+localhost, so it leaves out PostHog, the edge middleware and Vercel's CDN: read
+it for change between commits, not as what a visitor gets. An opening's page
+suffers most from that: live, the middleware's name and summary show first.
+
+Its connection and processor are really slowed (`--throttling-method=devtools`).
+Lighthouse's default works both out from a fast run, and counted every script as
+holding up a heading that is in the HTML. To run it by hand, `PREVIEW_CERT`
+names a folder with `key.pem` and `cert.pem`; without it the preview is
+HTTP/1.1.
 
 ## Coverage
 

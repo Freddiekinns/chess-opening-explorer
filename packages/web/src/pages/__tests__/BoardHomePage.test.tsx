@@ -21,6 +21,7 @@ vi.mock('../../components/detail/PlayThrough', () => ({
 }));
 
 import { Chess } from 'chess.js';
+import { PlayThrough } from '../../components/home/openingTabs';
 import { openingPath } from '../../lib/boardLine';
 import BoardHomePage from '../BoardHomePage';
 
@@ -50,9 +51,12 @@ configure({ getElementError: (message) => new Error(message ?? undefined) });
 
 beforeAll(async () => {
   // The tabs load on demand; compiling one can outlast a findBy on a busy machine.
+  // Practice too, by its own preload, as the page does while a visitor reads:
+  // without it the first to open waits for the code, and then 300 ms for React.
   await Promise.all([
     import('../../components/home/PlansTab'),
     import('../../components/home/Shelf'),
+    PlayThrough.preload(),
   ]);
   window.scrollTo = vi.fn();
   Element.prototype.scrollIntoView = vi.fn();

@@ -17,17 +17,17 @@ guidance; advanced players for quick reference.
    database (all rated players, not master games)
 3. **LLM Content** - AI-generated descriptions, strategic insights, key ideas.
    Its old style fields are superseded by the fixed style taxonomy
-   (`api/data/style-tags.json`). Common plans link the moves they name to a
-   diagram; `plan-check.js` checks each against its position with the page's own
+   (`api/data/style-tags.json`). Common plans link the moves they name to the
+   board; `plan-check.js` checks each against its position with the page's own
    parser (`lib/planReferences.ts`)
 4. **Video Integration** - Curated YouTube videos matched to openings
 5. **Curated Studies** - 17,079 study chapters from 444 curated Lichess studies,
-   matched to 4,500 positions by FEN and sorted by likes. Two-step pipeline:
-   discover popular studies (500+ likes) → import chapters matched to the ECO
-   database.
+   matched to 4,500 positions by FEN and sorted by likes
 6. **Play-through** - What Practice opens: watch a line, recall it, be tested
 7. **Personal Opening Explorer** - Analyse Chess.com/Lichess game history for
    opening strengths and weaknesses
+8. **The board** - One page, `BoardHomePage`, for `/` and every
+   `/opening/<fen>`: play moves on it to find an opening, or search
 
 ## Technology Stack
 
@@ -101,12 +101,11 @@ Measure `scrollHeight` for expand/collapse instead of CSS max-height. Respect
 
 ### AD-012: Mobile Layout Branch (Opening Detail)
 
-At ≤767px `OpeningDetailPage` renders a distinct mobile tree (design 2a "one
-data surface") via `useIsMobile()` (`hooks/useMediaQuery.ts`, matchMedia with a
-safe desktop default where unavailable). Mobile components live in
-`components/detail/mobile/`; shared move-list rules in `lib/openingBook.ts` so
-mobile and desktop render from one source. Data hooks stay page-level and are
-shared by both trees — never duplicate fetches per layout.
+At ≤767px `BoardHomePage` draws an opening as one scroll (`PhoneOpening`), and
+above that as tabs beside the board (`OpeningPanel`), via `useIsMobile()`
+(`hooks/useMediaQuery.ts`, matchMedia with a safe desktop default where
+unavailable). Both are built from the same parts in `components/home/` — never
+duplicate a fetch or a rule per layout.
 
 ## Project Structure
 
@@ -142,7 +141,7 @@ YouTube RSS/API → Video Pipeline → video-index.json
 Vertex AI → LLM Enrichment → ECO records (analysis_json)
 Lichess Study API → Course Discovery Pipeline → courses.json
 Research + Jev + judge → Style Tags → style-tags.json
-api/data/* → Express API (edge-cached) → Frontend
+api/data/* → static files at build, else Express API (edge-cached) → Frontend
 ```
 
 ### AD-016: Search Ranked Server-Side, Painted Client-Side; Edge Caching

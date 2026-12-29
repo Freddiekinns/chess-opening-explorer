@@ -1,21 +1,21 @@
 import { loadFirstBrowse } from '../lib/firstBrowse';
+import { positionKey } from '../lib/boardLine';
 import { pageComponent } from '../lib/pageComponent';
-import { prefetchOpeningPage } from '../lib/openingPage';
 import { routeFor, type PreloadRoute } from '../lib/routePreloads';
 
-// Route-level code splitting: each page loads on demand, so the landing
-// bundle no longer carries the Analyse page or the detail page's chess stack
-// (chess.js + react-chessboard live in their own chunk — see vite.config).
-export const LandingPage = pageComponent(() => import('./LandingPage'));
+// Route-level code splitting: each page loads on demand.
+
+/** The home page and every opening: one component, so that playing into an
+ *  opening, or going Back from one, keeps the board and the home page mounted. */
+export const BoardHomePage = pageComponent(() => import('./BoardHomePage'));
 export const AnalyseGamesPage = pageComponent(() => import('./AnalyseGamesPage'));
-export const OpeningDetailPage = pageComponent(() => import('./OpeningDetailPage'));
 export const RepertoirePage = pageComponent(() => import('./RepertoirePage'));
 
 const PAGES = {
-  landing: LandingPage,
+  landing: BoardHomePage,
   analyse: AnalyseGamesPage,
   repertoire: RepertoirePage,
-  opening: OpeningDetailPage,
+  opening: BoardHomePage,
 };
 
 /** Never rejects: a chunk that fails here is asked for again by the page
@@ -35,7 +35,10 @@ function firstData(route: PreloadRoute, pathname: string): Promise<unknown> | nu
   if (route === 'landing') return loadFirstBrowse();
   if (route !== 'opening') return null;
   try {
-    return prefetchOpeningPage(decodeURIComponent(pathname.slice('/opening/'.length)));
+    const key = positionKey(decodeURIComponent(pathname.slice('/opening/'.length)));
+    return import('../lib/boardPosition')
+      .then(({ fetchPosition }) => fetchPosition(key))
+      .catch(() => null); // The page asks again, and says so if it can't have it.
   } catch {
     return null; // Malformed encoding: the page says so itself.
   }

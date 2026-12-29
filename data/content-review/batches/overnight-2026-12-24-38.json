@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/pp2bppp/2np1n2/4p3/4P3/1NN1B3/PPP1BPPP/R2Q1RK1 b - - 5 9",
+      "name": "Sicilian: Boleslavsky, 7.Nb3 Be7 8.O-O O-O 9.Be3",
+      "eco": "B59",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The ...a5-a4 idea against the b3-knight was missing and one plan was filler for both sides.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp3pbp/2pp1np1/4p3/2PPP3/2N1BP2/PP1QN1PP/R3KB1R b KQ - 1 8",
+      "name": "King's Indian: Saemisch, Orthodox, 7.Nge2 c6 8.Qd2",
+      "eco": "E86",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans had no prefixes and mixed both sides; ...exd4 followed by ...d5 is now spelled out.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/pp2bppp/4p3/2pp4/3PP3/3B4/PPPN1PPP/R1BQK1NR w KQkq - 0 5",
+      "name": "French: Tarrasch, 3...Be7 4.Bd3 c5",
+      "eco": "C03",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Claimed White gets an isolated queen's pawn as the main structure; after exd5 and dxc5 it is Black who may have one.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/1pp1ppbp/p2p1np1/8/2PPP3/2N1BP2/PP4PP/R2QKBNR b KQkq - 1 6",
+      "name": "King's Indian: Saemisch, 5...a6 6.Be3",
+      "eco": "E80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Prefixes were in the wrong form, two plans were generic and ...c6, which prepares ...b5, was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qk1nr/1b3ppp/4p3/pp6/2pP4/1PB1PN2/5PPP/R2QKB1R w KQkq - 1 11",
+      "name": "Semi-Slav: Noteboom, Abrahams, Main Line",
+      "eco": "D31",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The next moves bxc4 and ...b4, which create the passed pawns, weren't mentioned.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb2rk1/ppp1qpp1/4p2p/3P4/3P4/2n1PN2/PP3PPP/R2QKB1R w KQ - 0 10",
+      "name": "QGD: Lasker Defence, Main Line",
+      "eco": "D57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Didn't mention that White must recapture on c3; Black's minority attack plan was doubtful with White's b-pawn gone from the b-file.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/4p3/2P5/2b1PN2/PPQP1PPP/R1B1KB1R w KQkq - 0 6",
+      "name": "English Opening: King's English Variation, Four Knights Variation, Quiet Line",
+      "eco": "A28",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Assumed bxc3 and doubled pawns; the usual recapture is Qxc3, which attacks e5 and keeps the pawns intact.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp1ppbp/6p1/8/3PP3/B1P5/P4PPP/R2QKBNR b KQkq - 2 7",
+      "name": "Gruenfeld: Exchange, 7.Ba3",
+      "eco": "D85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's plan to 'prepare a kingside attack' was vague, and the bishop's effect on c5 and e7 wasn't explained.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk1nr/1p1pppbp/p1n3p1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R w KQkq - 0 6",
+      "name": "English: Symmetrical, 5.Nf3 a6",
+      "eco": "A37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The filler plan for both sides was replaced; White's a4 reply and the b4 push are now separate, concrete plans.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/pp3pp1/2p1pn1p/3p1b2/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 b kq - 0 7",
+      "name": "Slav: Slav-Reti System",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plans were loosely worded; the ...a5 idea against b3 and the reason for ...h6 were missing.",
+      "severity": "minor"
+    }
+  ]
+}

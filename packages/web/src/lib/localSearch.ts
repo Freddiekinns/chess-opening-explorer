@@ -1,4 +1,4 @@
-import { isChessMove, isEcoCode } from './searchQuery';
+import { isChessMove, isEcoCode, movesInQuery } from './searchQuery';
 
 /**
  * Ranking against the locally held slice of the search index.
@@ -122,6 +122,49 @@ function ranked(scored: { opening: Opening; searchScore: number }[]): Opening[] 
     .map(({ opening, searchScore }) => ({ ...opening, searchScore }));
 }
 
+/** The twenty moves Black can begin with. */
+const BLACK_FIRST_MOVE = /^([a-h][56]|n[acfh]6)$/;
+
+/**
+ * A run of moves, from the first: the opening they reach, then the lines that
+ * go on from it, or the lines where White plays them ("d4 c4"). Mirrors
+ * `search/MoveIndex.js`, less its last band: a line missing from this slice may
+ * well be in the book, so that is an empty list, for the server to fill. Null
+ * when no line starts with the first move, and names are worth a try.
+ */
+function rankByMoves(moves: string[], openingsData: Opening[]): Opening[] | null {
+  const lines = openingsData.map((opening) => ({
+    opening,
+    played: movesInQuery(opening.moves || '') ?? [],
+  }));
+  const typed = moves.join(' ');
+  // A finished move must match whole; one still being typed, by its start.
+  const start = isChessMove(moves[moves.length - 1]) ? `${typed} ` : typed;
+  const startingWith = (side: (played: string[]) => string[]) =>
+    lines
+      .map(({ opening, played }) => ({ opening, line: side(played).join(' ') }))
+      .filter(({ line }) => `${line} `.startsWith(start));
+
+  const matches = startingWith((played) => played);
+  if (matches.length > 0) {
+    return ranked(
+      matches.map(({ opening, line }) => ({
+        opening,
+        searchScore: score(line === typed ? 3 : 2, opening.games_analyzed),
+      }))
+    );
+  }
+  if (!BLACK_FIRST_MOVE.test(moves[1])) {
+    const whites = startingWith((played) => played.filter((_, i) => i % 2 === 0));
+    if (whites.length > 0) {
+      return ranked(
+        whites.map(({ opening }) => ({ opening, searchScore: score(2, opening.games_analyzed) }))
+      );
+    }
+  }
+  return lines.some(({ played }) => played[0] === moves[0]) ? [] : null;
+}
+
 export function findAndRankOpenings(query: string, openingsData: Opening[]): Opening[] {
   const trimmed = query.trim();
   if (!trimmed) return [];
@@ -137,8 +180,12 @@ export function findAndRankOpenings(query: string, openingsData: Opening[]): Ope
       .map((opening) => ({ ...opening, searchScore: 1 }));
   }
 
-  if (isChessMove(trimmed)) {
-    const move = trimmed.toLowerCase();
+  const moves = movesInQuery(trimmed);
+  if (moves && moves.length > 1) {
+    const byMoves = rankByMoves(moves, openingsData);
+    if (byMoves) return byMoves;
+  } else if (moves) {
+    const [move] = moves;
     const scored = [];
     for (const opening of openingsData) {
       const band = moveBand(opening.moves, move);

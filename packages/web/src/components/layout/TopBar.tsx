@@ -1,11 +1,14 @@
-import { useState, useRef } from 'react';
-import { NavLink, Link, useLocation, useNavigate } from 'react-router-dom';
+import { useEffect, useState, useRef } from 'react';
+import { NavLink, Link, useLocation } from 'react-router-dom';
 import { Search, Loader2 } from 'lucide-react';
 import SearchOverlay from '../shared/SearchOverlay';
 import { SearchHub } from '../shared/SearchHub';
 import { SearchRow, SurpriseRow } from '../shared/SearchRow';
 import { SearchNoResults } from '../shared/SearchNoResults';
 import { useOpeningSearch, type SearchResult } from '../../hooks/useOpeningSearch';
+import { useOpenOpening } from '../../hooks/useOpenOpening';
+import { useIsMobile } from '../../hooks/useMediaQuery';
+import { decodeLine, isBoardAtStart } from '../../lib/boardLine';
 import { fetchRandomOpening } from '../../lib/randomOpening';
 import { trackEvent } from '../../lib/analytics';
 import { queryShape } from '../../lib/searchQuery';
@@ -13,7 +16,7 @@ import { SearchScope } from '../shared/SearchScope';
 import styles from './TopBar.module.css';
 
 const navItems = [
-  { to: '/', label: 'Discover' },
+  { to: '/', label: 'Explore' },
   { to: '/analyse', label: 'Analyse' },
 ];
 
@@ -21,8 +24,8 @@ export default function TopBar() {
   const location = useLocation();
   const isDetailPage = location.pathname.startsWith('/opening/');
 
-  // "Discover" should be active on "/" AND on "/opening/*" detail pages
-  const isDiscoverActive = (navTo: string, routerIsActive: boolean) => {
+  // "Explore" should be active on "/" AND on "/opening/*" detail pages
+  const isExploreActive = (navTo: string, routerIsActive: boolean) => {
     if (navTo === '/') return routerIsActive || isDetailPage;
     return routerIsActive;
   };
@@ -52,7 +55,7 @@ export default function TopBar() {
             to={to}
             end
             className={({ isActive }) =>
-              `${styles.navItem} ${isDiscoverActive(to, isActive) ? styles.navItemActive : ''}`
+              `${styles.navItem} ${isExploreActive(to, isActive) ? styles.navItemActive : ''}`
             }
           >
             {label}
@@ -75,13 +78,40 @@ function TopBarSearch() {
   // Same hook as the hero and the mobile overlay: same expansion, same
   // debounce, same ranking. This component decides only how a dropdown pinned
   // to a 240px field behaves.
-  const { query, setQuery, results, searching, noResults, hasQuery, reset, setBand, scope } =
-    useOpeningSearch('topbar');
+  const {
+    query,
+    setQuery,
+    results,
+    searching,
+    noResults,
+    hasQuery,
+    openFirst,
+    reset,
+    setBand,
+    scope,
+  } = useOpeningSearch('topbar');
   const [showDropdown, setShowDropdown] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
   const [mobileOpen, setMobileOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
-  const navigate = useNavigate();
+  const openOpening = useOpenOpening();
+  // The home page has its own search box, so the bar's waits until that is out of
+  // reach: scrolled past, or gone because the board has the screen.
+  const { pathname, hash } = useLocation();
+  const phone = useIsMobile();
+  const onHome = pathname === '/';
+  const onBoard = onHome || pathname.startsWith('/opening/');
+  const pageHasSearch =
+    onHome && decodeLine(hash).sans.length === 0 && !(phone && isBoardAtStart(hash));
+  const [scrolledPast, setScrolledPast] = useState(false);
+  useEffect(() => {
+    if (!pageHasSearch) return;
+    const look = () => setScrolledPast(window.scrollY > 120);
+    look();
+    window.addEventListener('scroll', look, { passive: true });
+    return () => window.removeEventListener('scroll', look);
+  }, [pageHasSearch]);
+  const waiting = pageHasSearch && !scrolledPast ? styles.waiting : '';
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setQuery(e.target.value);
@@ -91,14 +121,14 @@ function TopBarSearch() {
 
   const selectResult = (result: SearchResult, rank: number) => {
     trackEvent('search_select', { surface: 'topbar', rank, query_shape: queryShape(query) });
-    navigate(`/opening/${encodeURIComponent(result.fen)}`);
+    openOpening(result, 'search');
     reset();
     setShowDropdown(false);
   };
 
   const handleSurpriseMe = async () => {
     const opening = await fetchRandomOpening();
-    if (opening) navigate(`/opening/${encodeURIComponent(opening.fen)}`);
+    if (opening) openOpening(opening, 'surprise');
   };
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
@@ -116,15 +146,15 @@ function TopBarSearch() {
       setActiveIndex((prev) => (prev > 0 ? prev - 1 : prev));
     } else if (e.key === 'Enter') {
       e.preventDefault();
-      if (results.length === 0) return;
-      if (activeIndex === results.length) {
+      if (results.length > 0 && activeIndex === results.length) {
         handleSurpriseMe();
-      } else if (activeIndex >= 0) {
+      } else if (results[activeIndex]) {
         selectResult(results[activeIndex], activeIndex);
       } else {
-        selectResult(results[0], 0);
+        openFirst(selectResult);
       }
     } else if (e.key === 'Escape') {
+      openFirst(null);
       setShowDropdown(false);
       setActiveIndex(-1);
     }
@@ -146,8 +176,8 @@ function TopBarSearch() {
         // focus on the input so the row survives to receive the click.
         <div className={styles.hubWrap} onMouseDown={(e) => e.preventDefault()}>
           <SearchHub
-            onSelect={(fen) => {
-              navigate(`/opening/${encodeURIComponent(fen)}`);
+            onSelect={(opening) => {
+              openOpening(opening, 'search');
               reset();
               setShowDropdown(false);
             }}
@@ -201,17 +231,20 @@ function TopBarSearch() {
   return (
     <>
       {/* Desktop: inline search + surprise me */}
-      <div className={styles.searchDesktop}>
+      <div className={`${styles.searchDesktop} ${waiting}`}>
         <div className={styles.searchField}>
           <input
             ref={inputRef}
             type="text"
-            placeholder="Search openings..."
+            placeholder={onBoard ? 'Find an opening' : 'Search openings...'}
             value={query}
             onChange={handleChange}
             onKeyDown={handleKeyDown}
             onFocus={() => setShowDropdown(true)}
-            onBlur={() => setTimeout(() => setShowDropdown(false), 150)}
+            onBlur={() => {
+              openFirst(null);
+              setTimeout(() => setShowDropdown(false), 150);
+            }}
             className={styles.searchInput}
           />
           {searching ? (
@@ -230,12 +263,13 @@ function TopBarSearch() {
       {/* Mobile: search icon opening the full-screen overlay (design 2a:
           recents + repertoire + surprise me before typing, live results after) */}
       <button
-        className={styles.searchMobileBtn}
+        className={`${styles.searchMobileBtn} ${onBoard ? styles.searchMobileBox : ''} ${waiting}`}
         onClick={() => setMobileOpen(true)}
         aria-label="Search openings"
         title="Search openings"
       >
         <Search size={18} />
+        {onBoard && <span>Find an opening</span>}
       </button>
 
       <SearchOverlay open={mobileOpen} onClose={() => setMobileOpen(false)} />

@@ -65,6 +65,12 @@ function withoutUsername(text: string): string {
   return text.replace(/([?&])(?:username=[^&#]*(?:&|(?=#)|$))+/gi, '$1').replace(/[?&](?=#|$)/, '');
 }
 
+// The board keeps a line after the `#`, on the home page and on an opening's
+// (lib/boardLine.ts), and a line can come from a pasted game.
+function withoutLine(url: string): string {
+  return url.replace(/^(https?:\/\/[^/?#]+(?:\/|\/opening\/[^?#]*)?(?:\?[^#]*)?)#.*$/, '$1');
+}
+
 /**
  * Runs on the finished event, after the SDK has added its own URLs (session
  * entry, referrer, initial URL) and for events `trackEvent` never sees, such as
@@ -73,9 +79,11 @@ function withoutUsername(text: string): string {
 function removeUsernames(event: CaptureResult | null): CaptureResult | null {
   if (!event) return null;
   const clean = <T>(value: T): T =>
-    JSON.parse(JSON.stringify(value), (_key, item) =>
-      typeof item === 'string' && /[?&]username=/i.test(item) ? withoutUsername(item) : item
-    );
+    JSON.parse(JSON.stringify(value), (_key, item) => {
+      if (typeof item !== 'string') return item;
+      const text = /^https?:/.test(item) ? withoutLine(item) : item;
+      return /[?&]username=/i.test(text) ? withoutUsername(text) : text;
+    });
   return {
     ...event,
     properties: clean(event.properties),
@@ -85,9 +93,9 @@ function removeUsernames(event: CaptureResult | null): CaptureResult | null {
 }
 
 /** `beforeSend` for Vercel's Analytics and SpeedInsights, which report the full
- *  page URL and send the `url` this returns. */
+ *  page URL and send the `url` this returns. The board's line goes too. */
 export function withoutUsernameInUrl<T extends { url: string }>(event: T): T {
-  return { ...event, url: withoutUsername(event.url) };
+  return { ...event, url: withoutUsername(withoutLine(event.url)) };
 }
 
 let client: Promise<PostHog | null> | null = null;

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pp3ppp/4pn2/3p4/2PN4/6P1/PP2PP1P/RNBQKB1R w KQkq - 0 6",
+      "name": "English: Symmetrical, Two Knights, 5.g3 d5",
+      "eco": "A32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The main reply ...e5 and ...d4 was missing, and the plans were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/3n4/8/PPPP1PPP/RNBQKB1R w KQkq - 2 7",
+      "name": "Two Knights Defence:Fritz variation",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The light-squared bishop can't go to c5, and the key idea ...Nxd5 with an attack on the g5-knight was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/ppp1pppp/5n2/1B1P1b2/3P4/5P2/PPP3PP/RNBQK1NR b KQkq - 2 5",
+      "name": "Scandinavian: Portuguese, 4.f3 Bf5 5.Bb5+",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's target is the extra d5-pawn, not d4; the pawn sacrifice was not mentioned.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pp2pp1p/2Np1np1/8/4PP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 7",
+      "name": "Sicilian: Dragon, Levenfish, 6...Nc6 7.Nxc6",
+      "eco": "B71",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's point is the immediate e5, not queenside castling and a g- and h-pawn storm.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pp3ppp/2nb4/1Bpp4/3P4/5N2/PPPN1PPP/R1BQK2R w KQkq - 4 7",
+      "name": "French: Tarrasch, Open, 5.Ngf3 Nc6 6.Bb5 Bd6",
+      "eco": "C09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "How the isolated pawn arises and how White reaches d4 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/1p3ppp/p2ppn2/8/3NPP2/2N5/PPP1B1PP/R1BQK2R b KQkq - 0 7",
+      "name": "Sicilian: Scheveningen, Classical, 7.f4",
+      "eco": "B84",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview was brochure-like and claimed that White tries to refute the set-up. Plans were concrete and kept, spelling only.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn2kb1r/pp3ppp/2p1pn2/q4b2/2BP4/2N2N2/PPPBQPPP/R3K2R b KQkq - 1 8",
+      "name": "Scandinavian: 2...Qxd5, Main Line, 8.Qe2",
+      "eco": "B01",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The discovered attack behind Nd5, the point of the whole set-up, was missing, as was Black's main reply ...Bb4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp2pp1p/2p2np1/3p4/2P5/1P3N2/PB1PPPPP/RN1QKB1R w KQkq - 0 5",
+      "name": "Réti Opening: Anglo-Slav Variation, Bled Variation",
+      "eco": "A12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's plan mixed ...e6 with ...e5; the development of the c8-bishop was missing. Spelling in the unchanged plans converted to British.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/4bppp/p1p5/1p1nR3/8/1BPP4/PP3PPP/RNBQ2K1 b - - 0 12",
+      "name": "Spanish: Marshall, 12.d3",
+      "eco": "C89",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The queenside pawn majority is White's, not Black's; the point of d3 (the rook on e4) was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb2rk1/pp2ppbp/2pp1np1/q7/2PPP3/2N2NP1/PP3PBP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian: Fianchetto, Kavalek/Bronstein, 8.e4",
+      "eco": "E62",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "a3 alone does not attack the queen; Black's ...Bg4 was missing.",
+      "severity": "minor"
+    }
+  ]
+}

@@ -1,116 +1,64 @@
 # User Journeys and Core Functionality
 
-This document outlines the main user journeys and functionality within the Chess
-Opening Explorer. Use this as a reference for feature completeness, E2E test
-planning, and product roadmap.
+The main journeys, for judging completeness and planning E2E tests.
 
-## 1. Discover Openings (Landing Page)
+## 1. Find an Opening (Home)
 
-The entry point for finding new openings and managing personal repertoire.
+One page, `BoardHomePage`, is home and every opening, so the board and the way
+back stay put between them.
 
-### Search & Discovery
+- **Home**: search, three openings of a kind (yours first, once saved), Analyse
+  and every opening. The board is beside them; on a phone it has its own button.
+- **By playing**: move the pieces, or pick a next move, and the page names what
+  you have reached. Past the last named position it says so and lists the moves
+  that lead back to the book.
+- **By searching**: names, moves, ECO codes, or an idea ("aggressive gambit for
+  white"). Before two characters are typed the box offers recent openings, the
+  repertoire (up to 5) and Surprise me (on home, one of the hand-picked lines).
+  On a phone the top bar's search opens over the page. One search box shows at a
+  time.
+- **By browsing**: "All openings", most played first, narrowed by rating, style
+  and family; with a level saved, ranked by that level's games. All rated
+  Lichess players, not masters.
+- **By pasting a game**: on the Analyse page.
 
-- **Natural Language & Semantic Search**: Find openings by descriptive themes
-  (e.g., "aggressive gambit for white") via server-side
-  `/api/openings/semantic-search`.
-- **Global Header Search**: Instant, debounced fuzzy search for specific opening
-  names using a lightweight search index.
-- **Mobile Search Overlay**: On ≤767px the header search opens a full-screen
-  overlay whose empty state is a navigation hub — recently viewed openings, the
-  user's repertoire (capped at 5), and "Surprise Me" — switching to live results
-  once two characters are typed.
-- **PGN Identification**: Paste complete PGN move sequences to identify the
-  deepest matching opening in the database.
-- **"Surprise Me"**: Navigate to a random, high-quality opening from the
-  database.
-- **Popularity Showcase**: View the "Most played" openings, ranked by games in
-  the Lichess rated-games database (all rated players, not masters).
+### Repertoire
 
-### Repertoire Management
-
-- **Personal Repertoire**: Star openings to save them to a local "Starred" list
-  (stored in LocalStorage).
-- **Manage Saved Openings**: View, navigate to, or remove openings from your
-  repertoire directly from the landing page.
+- Star an opening to save it in this browser. Home shows the last three and See
+  all; `/repertoire` lists, opens and removes them.
 
 ---
 
-## 2. Opening Detail Page
+## 2. Learn an Opening
 
-The dedicated learning environment for mastering a specific position.
+Any way in opens `/opening/<fen>`. A phone reads it as one scroll, with a bar to
+jump between sections once the board has gone; a computer has tabs beside the
+board. Start again goes home.
 
-### Move Mastery
-
-- **Mainline Move Navigation**: Interactive chessboard with a list of historical
-  moves; Flip board turns it and the plans diagram (Practice's colour wins).
-- **Play-through** (the Practice button): takes over the page's board in place.
+- **What it is**: name, the moves that reach it, the idea in a few lines, and
+  the openings it comes from.
+- **How it scores**: White, draw and Black for the chosen rating, or masters.
+- **Next moves**: the most played replies with how often and how they score;
+  hover draws one on the board, a click plays it. Arrow keys and the move strip
+  step through the line, and Back is where you were before it.
+- **Common plans**: White, Black, both sides. Moves, squares, pieces and
+  castling words that pass a legality check are buttons that draw on the board;
+  ones that fail stay text (`plan-check.js`). A phone keeps a second board in
+  view above them.
+- **Videos, studies and master games** for the exact position, three of each
+  first, with searches to find more.
+- **Share**: a link that opens on the same side, moves and tab; FEN and Lichess
+  analysis are beside it.
+- **Practice** takes over the page's board in place, from either side:
   - **Watch**: the line plays itself, pausing where players at your level part.
+    A short opening is carried on to your fourth move.
   - **From memory**: play your side in parts of two moves; a part with a miss
     repeats until clean, then the whole line once. Can be started directly.
-  - **Test** (about 7% of pages, hidden on the rest): surprise replies common at
-    your level, then Lichess puzzles from games that began in this line.
-  - **Finish**: back to the page, or on to the line most players enter next.
-  - Either side at any step; Back, × and Escape close it.
-
-### Strategic Content
-
-- **AI-Enriched Insights**: Detailed descriptions, strategic themes, and common
-  plans generated by LLMs.
-- **Classification Metadata**: Instant identification of position type
-  (Mainline, Variation, Sideline) and ECO/SCID codes.
-- **Style tags**: One value per axis from a fixed taxonomy
-  (`docs/style-taxonomy.md`) — e.g. Solid or Sharp, a Gambit with its side, a
-  level — shown only where it says something; hubs and unclassified lines show
-  none.
-
-### Resource Learning
-
-- **Overview**: High-level win rate statistics and move progression. On desktop
-  the Overview card leads the right column, ahead of the level lens and the data
-  panels it governs.
-- **Plans**: White, Black, Shared (keyed cream/amber/grey like the result bars)
-  beside a flat 400px diagram, sticky and fixed-height on desktop. Moves,
-  squares, pieces, fianchettos, castling words and "the f-rook" that pass a
-  legality check are buttons: hover previews, click pins (Clear unpins), the
-  caption says it, with any earlier moves it needs drawn faintly first. On
-  mobile one 240px board sits above the plans, sticky on tall screens; a tap
-  redraws it. Failing ones stay text (`plan-check.js`). Off in Practice.
-- **Studies Gallery**: Curated Lichess study chapters matched by FEN position
-  (6,100+ chapters).
-- **Video Gallery**: Hand-picked YouTube videos from top educators matched to
-  the exact position.
-
-### Mobile Experience (≤767px, design 2a "one data surface")
-
-- **Single data surface**: level pills (sticky), win-rate stats, breadcrumb,
-  Next moves (no plan tags: removed 2026-12-05 at the owner's request) and
-  alternatives (closed behind "Instead of 5...a6 · 6 other moves", on desktop
-  too) share one card, the page's _one_ card: a deliberate "instrument".
-- **Editorial reading zone**: Overview and Common plans share one voice —
-  sentence-case section headings over un-carded, left-rule prose (matched font
-  size), so they read as book-like commentary rather than competing data cards.
-  (Desktop keeps its carded two-column layout; the container treatment adapts
-  per breakpoint while the design language stays shared.)
-- **Compact board controls**: a control row (nav chevrons, Flip, Practice, "…"
-  opening a Position bottom sheet with FEN/Copy/Analyse on Lichess) above a
-  full-width move row — a horizontal move carousel by default (auto-scrolled to
-  the current move) that expands to the whole line as a wrapped notation grid,
-  so long openings can be read at a glance.
-- **Collapsed by default**: master games, videos and studies live in accordions
-  with match-specificity subtitles; common plans group into White / Black /
-  Both-sides sub-sections, each keyed by its rule colour, three plans each.
-- **Save feedback**: starring an opening shows a "Saved to repertoire" toast.
-
-### Navigation & Feedback
-
-- **Hierarchical "Teasers"**: Inline expandable explorer to see sub-variations
-  or navigate back to the Mainline. On desktop, hovering or focusing a next move
-  draws it on the main board. Next moves sort by popularity (default) or either
-  side's win rate; moves under 100 games go last.
-- **External Deep Links**: Quick navigation to Lichess (Play/Analysis) or
-  Chessable.
-- **Community Feedback**: Report errors in moves or AI content via the "Help
-  make Opening Book better" link in the global footer (Google Form).
+  - **Test** (about 7% of openings, hidden on the rest): surprise replies common
+    at your level, then Lichess puzzles from games that began in this line.
+  - **Finish**: back to the opening, or on to the line most players enter next.
+    Back, × and Escape close it.
+- **Report a mistake**: "Help make Opening Book better" in the footer.
 
 ---
 
@@ -145,6 +93,6 @@ Connect your real-game performance with the opening database.
 ### Improvement Loop
 
 - **Contextual Study**: Click any opening in your personal stats to go straight
-  to the **Opening Detail Page** to practice the correct mainline.
+  to its page to practise the main line.
 - **Deep Historical Search**: Direct links back to the original platform to see
   all your games in a specific line.

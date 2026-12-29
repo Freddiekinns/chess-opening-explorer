@@ -1,0 +1,193 @@
+/* Squares match MiniBoard and react-chessboard's defaults, so every board on
+   the site is the same board. */
+.board {
+  --light: #f0d9b5;
+  --dark: #b58863;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: conic-gradient(var(--dark) 25%, var(--light) 0 50%, var(--dark) 0 75%, var(--light) 0)
+    0 0 / 25% 25%;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  container-type: inline-size;
+}
+
+.board:focus-visible {
+  outline: 2px solid var(--color-brand-orange);
+  outline-offset: 2px;
+}
+
+.last,
+.selected,
+.cursor,
+.planSquare,
+.target,
+.capture,
+.piece {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+}
+
+.last {
+  background: rgba(155, 178, 40, 0.42);
+}
+
+.selected {
+  background: rgba(155, 178, 40, 0.6);
+}
+
+.cursor {
+  z-index: 5;
+  box-shadow: inset 0 0 0 3px var(--color-text-inverse);
+}
+
+.planSquare {
+  background: color-mix(in srgb, var(--color-annotation) 60%, transparent);
+}
+
+.piece {
+  top: 0;
+  left: 0;
+  line-height: 0;
+  transition: transform 180ms ease;
+}
+
+/* On the first screen, only once it's picked up (see `home`). */
+.scrolls {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+/* A finger on a piece drags it; anywhere else on the board scrolls the page. */
+.movable {
+  cursor: grab;
+  touch-action: none;
+}
+
+.held {
+  z-index: 6;
+  cursor: grabbing;
+  transition: none;
+}
+
+.rank,
+.file {
+  position: absolute;
+  padding: 0.4cqw 0.6cqw;
+  font-size: clamp(9px, 1.7cqw, 13px);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.rank {
+  left: 0;
+}
+
+.file {
+  bottom: 0;
+  width: 12.5%;
+  text-align: right;
+}
+
+.onLight {
+  color: #8a5f3c;
+}
+
+.onDark {
+  color: #f6e7cd;
+}
+
+.arrows {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.arrow {
+  fill: #2a2018;
+  fill-opacity: 0.56;
+}
+
+.planArrow,
+.planLater {
+  fill: #4d6b1f;
+  fill-opacity: 0.9;
+}
+
+.planLater {
+  fill-opacity: 0.5;
+}
+
+.planRing {
+  fill: none;
+  stroke: #4d6b1f;
+  stroke-width: 0.07;
+}
+
+.tag {
+  position: absolute;
+  z-index: 3;
+  transform: translate(-50%, -50%);
+  padding: 0.35cqw 0.9cqw;
+  border: 0;
+  border-radius: max(3px, 0.6cqw);
+  background: #2a2018;
+  color: #fff8ec;
+  font-family: inherit;
+  font-size: clamp(10px, 2.7cqw, 19px);
+  font-weight: var(--font-weight-bold);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+/* The finger's target is wider than the label. */
+.tag::after {
+  content: '';
+  position: absolute;
+  inset: -1.5cqw -2cqw;
+}
+
+.tag:hover,
+.tag:focus-visible {
+  outline: 2px solid #fff8ec;
+  outline-offset: 0;
+}
+
+.target,
+.capture {
+  z-index: 4;
+  pointer-events: none;
+}
+
+.target {
+  background: radial-gradient(circle, rgba(42, 32, 24, 0.5) 22%, transparent 24%);
+}
+
+.capture {
+  background: radial-gradient(circle, transparent 62%, rgba(42, 32, 24, 0.5) 64%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .piece {
+    transition: none;
+  }
+}
+
+/* Read out as the keyboard moves over the squares. */
+.said {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

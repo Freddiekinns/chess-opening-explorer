@@ -83,9 +83,8 @@ const MAX_ANCESTORS = 3;
 /**
  * The links the pre-rendered page carries.
  *
- * `OpeningNavigator` and `OpeningTree` draw the same links after hydration.
- * Until now that was the *only* place they existed, so a crawler that did not
- * run the JS found 12,106 dead ends and the sitemap was Google's sole route
+ * The page draws the same links after hydration. Until now that was the *only*
+ * place they existed, so a crawler that did not run the JS found 12,106 dead ends and the sitemap was Google's sole route
  * into the corpus.
  *
  * Siblings and children go into one list rather than two, ordered by games:
@@ -104,8 +103,7 @@ function buildLinks(treeContext, canonicalOf = new Map()) {
   const target = (fen) => canonicalOf.get(fen) || fen;
 
   // Deduplicated by *consecutive name*, keeping the deeper position — the same
-  // rule `deduplicateAncestors` in lib/openingBook.ts applies to the breadcrumb
-  // React draws, because these two have to show the same trail.
+  // rule as the `trail` position-service.js sends the page, because these two have to show the same trail.
   //
   // Deduplicating by FEN instead removes almost nothing: a chain repeats names,
   // not positions, so the raw list averages 9.7 entries and the first attempt

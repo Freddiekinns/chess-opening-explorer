@@ -7,7 +7,7 @@ test.describe('pgn modal', () => {
   });
 
   test('pgn lookup navigates to opening details', async ({ page }) => {
-    await page.goto('/');
+    await page.goto('/analyse');
 
     await page.getByRole('button', { name: 'Paste a game' }).click();
 

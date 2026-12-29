@@ -8,11 +8,9 @@ import {
   LEVEL_OPTIONS,
   buildExplorerUrl,
   fetchExplorer,
-  sideScorePct,
   rankNotableGames,
   ExplorerError,
   __resetExplorerCacheForTests,
-  type ExplorerResult,
   type ExplorerTopGame,
 } from '../lichessExplorer';
 
@@ -232,27 +230,6 @@ describe('fetchExplorer', () => {
     vi.stubGlobal('fetch', fetchMock);
     await Promise.all([fetchExplorer(FEN, 'masters'), fetchExplorer(FEN, 'masters')]);
     expect(fetchMock).toHaveBeenCalledTimes(1);
-  });
-});
-
-describe('sideScorePct', () => {
-  const result: ExplorerResult = {
-    totalGames: 1000,
-    white: 600,
-    draws: 200,
-    black: 200,
-    moves: [],
-    topGames: [],
-    averageRating: null,
-  };
-
-  it('computes points percentage (wins + half draws)', () => {
-    expect(sideScorePct(result, 'w')).toBeCloseTo(70);
-    expect(sideScorePct(result, 'b')).toBeCloseTo(30);
-  });
-
-  it('returns 0 for an empty sample', () => {
-    expect(sideScorePct({ ...result, totalGames: 0, white: 0, draws: 0, black: 0 }, 'w')).toBe(0);
   });
 });
 

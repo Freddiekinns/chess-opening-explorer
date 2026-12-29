@@ -5,10 +5,14 @@
 
 import { render, screen, waitFor, act } from '@testing-library/react';
 import { MemoryRouter, useNavigate } from 'react-router-dom';
-import { vi, describe, test, expect, beforeEach } from 'vitest';
+import { vi, describe, test, expect, beforeAll, beforeEach } from 'vitest';
 import App from '../App';
+import { BoardHomePage } from '../pages';
 import * as analytics from '../lib/analytics';
 import { STATIC_ROUTES } from '../lib/siteConfig';
+
+// main.tsx has the page in hand before it draws too.
+beforeAll(() => BoardHomePage.preload());
 
 // Mock the fetch for openings data
 const mockFetch = vi.fn();
@@ -57,64 +61,51 @@ describe('App Component', () => {
 
       // Should show the app content
       await waitFor(() => {
-        expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Opening Book/i);
+        expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
+          'Find an opening to explore'
+        );
       });
     });
 
     test('should render opening detail page for valid route', async () => {
-      // Mock specific API endpoint for opening detail page
-      mockFetch.mockImplementation((url: string) => {
-        if (url.includes('/api/openings/page/')) {
-          return Promise.resolve({
-            ok: true,
-            json: () =>
-              Promise.resolve({
-                success: true,
-                data: {
-                  opening: {
-                    fen: 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1',
-                    name: "King's Pawn Game",
-                    eco: 'B00',
-                    moves: '1.e4',
-                    src: 'test',
-                  },
-                  stats: null,
-                  videos: [],
-                  courses: { courses: [], searchLinks: null },
-                  tree: null,
-                },
-              }),
-          });
-        }
-        if (url.includes('/api/openings/search-index')) {
-          return Promise.resolve({
-            ok: true,
-            json: () =>
-              Promise.resolve({
-                success: true,
-                data: mockOpeningsData,
-              }),
-          });
-        }
-        return Promise.resolve({
+      const fen = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1';
+      mockFetch.mockImplementation((url: string) =>
+        Promise.resolve({
           ok: true,
-          json: () => Promise.resolve({ success: true, data: [] }),
-        });
-      });
+          json: () =>
+            Promise.resolve({
+              success: true,
+              data: url.includes('/api/openings/position/')
+                ? {
+                    key: fen.split(' ').slice(0, 4).join(' '),
+                    opening: {
+                      fen,
+                      name: "King's Pawn Game",
+                      eco: 'B00',
+                      moves: '1. e4',
+                      description: null,
+                      common_plans: [],
+                      trail: [],
+                    },
+                    bands: null,
+                    next: [],
+                  }
+                : [],
+            }),
+        })
+      );
 
       await act(async () => {
         render(
-          <MemoryRouter initialEntries={['/opening/B00']}>
+          <MemoryRouter initialEntries={[`/opening/${encodeURIComponent(fen)}`]}>
             <App />
           </MemoryRouter>
         );
       });
 
-      // Wait for the opening detail page to load
-      await waitFor(() => {
-        // Should show the opening name when loaded
-        expect(screen.getByText("King's Pawn Game")).toBeInTheDocument();
-      });
+      expect(
+        await screen.findByRole('heading', { level: 1, name: "King's Pawn Game" })
+      ).toBeInTheDocument();
     });
 
     test('should handle invalid routes gracefully', async () => {
@@ -126,7 +117,9 @@ describe('App Component', () => {
 
       // Should either redirect to home or show 404 - either way it should render
       await waitFor(() => {
-        expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Opening Book/i);
+        expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
+          'Find an opening to explore'
+        );
       });
     });
   });
@@ -156,7 +149,9 @@ describe('App Component', () => {
 
       // Should still render without crashing
       await waitFor(() => {
-        expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Opening Book/i);
+        expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
+          'Find an opening to explore'
+        );
       });
     });
 
@@ -185,7 +180,9 @@ describe('App Component', () => {
       );
 
       // Should render without crashing, check for basic content instead
-      expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Opening Book/i);
+      expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
+        'Find an opening to explore'
+      );
     });
   });
 
@@ -199,7 +196,9 @@ describe('App Component', () => {
 
       // Check for essential layout elements
       await waitFor(() => {
-        expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Opening Book/i);
+        expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
+          'Find an opening to explore'
+        );
       });
     });
   });

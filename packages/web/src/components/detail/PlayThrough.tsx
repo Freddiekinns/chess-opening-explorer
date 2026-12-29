@@ -50,6 +50,14 @@ const PICKABLE = BANDS.filter((b) => FILE_LEVELS.includes(b.id));
 const STEP_MS = 900;
 // The test's puzzles; the server sends more, from other levels, to drill on after.
 const TEST_PUZZLES = 3;
+// Rated this high, a puzzle borrowed from a harder level is no test of this one: a
+// little over the highest rating in the level's own file.
+const TOO_HARD: Record<string, number> = { u1400: 1800, '1400': 2200, '1800': 2600 };
+// The page board's mark for a move just played, and for the piece picked up.
+const LAST_MOVE = 'rgba(155, 178, 40, 0.42)';
+const PICKED_UP = 'rgba(155, 178, 40, 0.6)';
+// Strong enough to tell from the mark for a move just played.
+const RIGHT = 'color-mix(in srgb, var(--color-annotation) 90%, transparent)';
 // --color-annotation (simplified.css): react-chessboard draws arrows in SVG and
 // needs a colour value, not a var().
 const ANSWER_COLOUR = '#9bb26a';
@@ -237,6 +245,7 @@ export default function PlayThrough({
   // (BottomTabBar.module.css) so it does not cover the step's button.
   const dialogRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLElement>(null);
+  const stopRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef(close);
   closeRef.current = close;
   useEffect(() => {
@@ -487,10 +496,18 @@ export default function PlayThrough({
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [puzzleSet, fen, fileLevel]);
-  // Only puzzles the learner's side solves: the test's three, then more on request.
-  const allPuzzles = puzzleSet?.[side] ?? [];
-  const [pLimit, setPLimit] = useState(TEST_PUZZLES);
-  const puzzles = allPuzzles.slice(0, pLimit);
+  // Only puzzles the learner's side solves: up to three at the level, easiest first,
+  // then more on request, the hard ones among them.
+  const [test, allPuzzles] = useMemo(() => {
+    const all = puzzleSet?.[side] ?? [];
+    const first = all
+      .filter((p) => p.rating < (TOO_HARD[fileLevel] ?? Infinity))
+      .slice(0, TEST_PUZZLES)
+      .sort((a, b) => a.rating - b.rating);
+    return [first, [...first, ...all.filter((p) => !first.includes(p))]];
+  }, [puzzleSet, side, fileLevel]);
+  const [drilled, setDrilled] = useState(0);
+  const puzzles = test.length ? allPuzzles.slice(0, test.length + drilled) : test;
   const morePuzzles = Math.min(TEST_PUZZLES, allPuzzles.length - puzzles.length);
   const [pIndex, setPIndex] = useState(0);
   const [pStep, setPStep] = useState(0); // index into puzzle.moves already played
@@ -542,7 +559,7 @@ export default function PlayThrough({
   const startPuzzles = () => {
     if (puzzles.length === 0) return setStage('done');
     setStage('puzzles');
-    setPLimit(TEST_PUZZLES);
+    setDrilled(0);
     setPIndex(0);
     setPStep(0);
     setPNote(null);
@@ -554,7 +571,7 @@ export default function PlayThrough({
     trackEvent('playthrough_more', { n: morePuzzles });
     setStage('puzzles');
     setPIndex(puzzles.length);
-    setPLimit((l) => l + TEST_PUZZLES);
+    setDrilled((n) => n + TEST_PUZZLES);
     setPStep(0);
     setPNote(null);
     setPMisses(0);
@@ -643,7 +660,7 @@ export default function PlayThrough({
           n >= 2
             ? `It's ${moveLabel(memPly, moves[memPly])}. Play it to continue.`
             : share >= 0.05
-              ? `${played.san} is played in ${pct(share)} of games at your level, but it's another line. Try again.`
+              ? `${played.san} is played in ${pct(share)} of games${level === 'all' ? '' : ' at your level'}, but it's another line. Try again.`
               : `${played.san} isn't this line. Try again.`
         );
         return false;
@@ -794,10 +811,7 @@ export default function PlayThrough({
   const highlight: Record<string, React.CSSProperties> = {};
   if (lastMove) {
     // A right move that ends a part stays green until the board rewinds (F2).
-    const background =
-      stage === 'memory' && rewindTo !== null
-        ? 'color-mix(in srgb, var(--color-annotation) 45%, transparent)'
-        : 'var(--accent-a30)';
+    const background = stage === 'memory' && rewindTo !== null ? RIGHT : LAST_MOVE;
     highlight[lastMove.slice(0, 2)] = { background };
     highlight[lastMove.slice(2, 4)] = { background };
   }
@@ -809,11 +823,11 @@ export default function PlayThrough({
       moverAt(memPly) === side) ||
     (stage === 'branches' && bShown && !bDone) ||
     (stage === 'puzzles' && pStep % 2 === 1 && !puzzleDone);
-  if (selected && interactive) highlight[selected] = { background: 'var(--accent-a50)' };
+  if (selected && interactive) highlight[selected] = { background: PICKED_UP };
   if (flash) {
     highlight[flash.square] = {
       background: flash.right
-        ? 'color-mix(in srgb, var(--color-annotation) 45%, transparent)'
+        ? RIGHT
         : 'color-mix(in srgb, var(--color-perf-loss) 60%, transparent)',
     };
   }
@@ -868,6 +882,7 @@ export default function PlayThrough({
       // The example is one the learner's side can play here (critique F17).
       const legal = new Chess(typedFen).moves();
       const eg = legal.find((x) => /^N[a-h][1-8]$/.test(x)) ?? legal[0];
+      setTyped('');
       setTypedNote(`${text} isn't a legal move here. Try again, for example ${eg}.`);
       return;
     }
@@ -900,7 +915,9 @@ export default function PlayThrough({
     learned && 'you played it from memory',
     branches.length > 0 &&
       `answered ${bGood} of ${branches.length} ${branches.length === 1 ? 'surprise' : 'surprises'}`,
-    puzzles.length > 0 && `solved ${solved} of ${puzzles.length} puzzles`,
+    puzzles.length > 0 &&
+      // Each hinted one said "Solved, with the hint", so a bare count reads as wrong.
+      `solved ${solved} of ${puzzles.length} puzzles${solved < puzzles.length ? ' without the hint' : ''}`,
   ].filter(Boolean) as string[];
   const doneSummary = doneParts.join(', ').replace(/^./, (c) => c.toUpperCase());
   // Praise only when most of the test went right (review, 2026-12-13: "Nice
@@ -1326,12 +1343,16 @@ export default function PlayThrough({
     typeof document !== 'undefined' &&
     !!document.activeElement &&
     (!!dialogRef.current?.contains(document.activeElement) ||
-      !!panelRef.current?.contains(document.activeElement));
+      !!(panelSlot ?? panelRef.current)?.contains(document.activeElement));
   useEffect(() => {
     if (!focusWasIn) return;
     const a = document.activeElement;
-    if (a && a !== document.body && document.contains(a)) return;
-    panelRef.current?.focus({ preventScroll: true });
+    // Beside the board the panel is empty and hidden at a stop, which opens in
+    // the line under it: focus goes there, or the browser drops it.
+    const to = stopRef.current ?? panelRef.current;
+    const hidden = a === panelRef.current && a !== to;
+    if (a && a !== document.body && document.contains(a) && !hidden) return;
+    to?.focus({ preventScroll: true });
   });
 
   const STEPS = [
@@ -1418,7 +1439,11 @@ export default function PlayThrough({
           {moves.slice(0, split).map(item)}
         </ol>
       )}
-      {stopNote && <div className={styles.stop}>{stopNote}</div>}
+      {stopNote && (
+        <div ref={stopRef} tabIndex={-1} className={styles.stop}>
+          {stopNote}
+        </div>
+      )}
       {split < moves.length && (
         <ol className={styles.line} aria-label="The line, continued">
           {moves.slice(split).map((san, k) => item(san, split + k))}

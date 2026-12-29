@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1bq1rk1/1ppn1pbp/3p1np1/p3p3/2PPP3/2N2N2/PP2BPPP/R1BQR1K1 w - - 0 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.Re1 a5",
+      "eco": "E95",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 0 sent the d7-knight to f8-g6 instead of c5, the point of ...a5; White's plans were vague and the overview was brochure copy.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/2p1bppp/p1n2n2/1p1Pp3/8/1BP2N2/PP1PQPPP/RNB2RK1 b - - 0 9",
+      "name": "Spanish: Worrall Attack, 7...O-O 8.c3 d5 9.exd5",
+      "eco": "C86",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pressed a White e4-pawn that has just captured on d5; the overview left out the pawn offer; plans 2 and 3 were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qk2r/1bp1bppp/p7/1p1nn3/8/1BP5/PP1P1PPP/RNBQR1K1 w kq - 0 11",
+      "name": "Pseudo-Marshall Var, Ruy Lopez",
+      "eco": "C88",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Copy missed that White must take back on e5 and is then a pawn up; plan 0 targeted a Black e-pawn that is gone.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r4rk1/1bq1bppp/p2p1n2/npp1p3/3PP3/2P2N1P/PPBN1PP1/R1BQR1K1 w - - 3 13",
+      "name": "Spanish: Closed, Chigorin, 12...Bb7",
+      "eco": "C97",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's route for the c2-bishop (b1 then a4) made no sense; the overview didn't mention that d5 shuts in the b7-bishop. American spellings converted in text otherwise kept.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qk2r/pp1nbppp/2p1pn2/3p4/2PP2b1/1P3NP1/P3PPBP/RNBQ1RK1 w kq - 1 8",
+      "name": "Slav: Slav-Reti with b3",
+      "eco": "D11",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans lacked the usual prefixes and a concrete break for each side; overview was brochure copy.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/p3pppp/2p5/1p1nP1N1/2pP4/2N5/PP3PPP/R1BQKB1R b KQkq - 2 7",
+      "name": "Slav: Geller Gambit, 6.e5 Nd5 7.Ng5",
+      "eco": "D15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Neither field said that Black simply stands better after ...h6; the plans leaned on unspecified sacrifices.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp2pbp/6p1/3p4/3P4/2NBPN2/PP3PPP/R2QK2R b KQ - 2 10",
+      "name": "Gruenfeld: 5.Bg5 Ne4 6.cxd5 Nxg5 7.Nxg5 e6 8.Nf3 exd5 9.e3 O-O 10.Bd3",
+      "eco": "D91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The pawn structure isn't symmetrical, and the overview missed Black's bishop pair; plan 1 mixed ...c5 with ...c6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2q1rk1/p2nbppp/bpp1pn2/3p4/2PPP3/1P3NP1/P1QN1PBP/R1B2RK1 b - - 0 10",
+      "name": "Catalan: Closed, Main Line, 9.e4 Ba6 10.b3",
+      "eco": "E09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 developed the light-squared bishop to b2; that is the dark-squared one. Plans 2 and 3 were generic and lacked prefixes.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/p2ppppp/5n2/1ppP4/8/6P1/PPP1PP1P/RNBQKBNR w KQkq - 0 4",
+      "name": "Indian: 2.g3 c5 3.d5 b5",
+      "eco": "A45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Described as a Benko-style gambit, but White has no c4-pawn and nothing has been offered; plan 3's 4.cxb5 is impossible.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/1ppp1ppp/p1n5/4p3/B3n3/5N2/PPPPQPPP/RNB2RK1 b kq - 1 6",
+      "name": "Ruy Lopez: Morphy Defense, Tartakower Variation",
+      "eco": "C80",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "There is no e4-pawn left to recapture; White wins back the e5-pawn. Both plans lacked concrete moves and prefixes.",
+      "severity": "substantive"
+    }
+  ]
+}

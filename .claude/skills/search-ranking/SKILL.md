@@ -26,7 +26,7 @@ replaces that list a moment later. They must agree — see
   index to a search component.** They each had their own until 2026-08-03, and
   only the hero expanded abbreviations, so "kid" gave the King's Indian in one
   box and the Kiddie Countergambit in another. Surprise me is
-  `lib/randomOpening.ts`, shared the same way by the same three plus the landing
+  `lib/randomOpening.ts`, shared the same way by the same three plus the home
   page.
 
 - **Search matches names literally before it does anything fuzzy.**
@@ -43,6 +43,30 @@ replaces that list a moment later. They must agree — see
   query is before trying to match it: the deleted `looksLikeOpeningName` and
   `isAmbiguousSemanticTerm` sent "aggressive openings" to a 2.4s fuzzy name
   search that returned the Andersspike.
+
+- **Two moves or more are a line from the start, matched before names.** Many
+  names carry moves, so "e4 c5" led with "QGA: 3.e4 c5" and never showed the
+  Sicilian. `search/MoveIndex.js` (server) and `rankByMoves` in `localSearch.ts`
+  (client) band it: the opening those moves reach, then lines that go on from it
+  (the last move may be half typed). Moves that can't alternate, because the
+  second is not one Black can begin with ("d4 c4", "d4 nf3 bf4"), are White's
+  own, and match lines where White plays them in that order. When a line leaves
+  the book the server gives the last opening on the way. **The client must not:
+  its slice is the most-played thousand, so a line missing from it is usually in
+  the book.** It returns nothing and the hook keeps the list it has until the
+  server answers. `movesInQuery`, also on both sides, decides what counts as
+  moves. Moves no line starts with ("c5 e4") fall through to names, and a
+  transposition is not recognised. One move is still `searchByMove`, which looks
+  anywhere in the line. `move-search-parity.test.ts` pins the two halves over
+  the real openings, and the client's over the slice it really holds.
+
+- **A misspelling is put right, then searched as a name.** `NameIndex.respell`
+  swaps each word no opening name uses for the nearest one that is used (one
+  slip in four to six letters, two in seven or more, swapped letters counting as
+  one), so "sicillian" lists exactly what "sicilian" does. Fuse only sees what
+  is too far from any word. **Don't rank typos by adding popularity to the Fuse
+  score**: that put "dragn" on the Indian Defense and "evens" on the
+  Scandinavian. Server-only, like the rest of the typo pass.
 
 - **Style words match the style tags, through one table.** `STYLE_AXES` in
   `search/SearchConstants.js` is the taxonomy's "Search words" section in code:
@@ -79,10 +103,10 @@ replaces that list a moment later. They must agree — see
   read `searchService.gamesFor(opening, band)` and
   `NameIndex.search(query, gamesOf)`, and `/search-index?band=` hands the client
   a slice with that band's games as `games_analyzed`, so `localSearch.ts` is
-  unchanged. A band too thin to count is 0 and sorts last among equals. The Fuse
-  typo pass stays on all-ratings popularity. `rankingBand()` in
-  `lib/lichessExplorer.ts` maps a saved Masters or All to no band.
-  `local-server-parity.test.ts` pins parity with a band too.
+  unchanged. A band too thin to count is 0 and sorts last among equals. A
+  respelt name ranks by the band too; the Fuse pass behind it does not.
+  `rankingBand()` in `lib/lichessExplorer.ts` maps a saved Masters or All to no
+  band. `local-server-parity.test.ts` pins parity with a band too.
 
 - **A level word in the query is that band, not a filter (#206).** Beginner,
   intermediate, advanced and expert name player levels across the site, so

@@ -1,7 +1,3 @@
-/* The page board's own frame (.chessboard-section with OpeningDetailPage's
-   boardSectionCompact), so practice replaces the board in place: with 12 px
-   sides the board came out 8 px wider wherever the column's width, not the
-   window's height, set its size (owner, 2026-12-12, at 2560 px). */
 .root {
   display: flex;
   flex-direction: column;
@@ -138,17 +134,19 @@
 /* The page board's size, so practice never resizes it: the column's width
    below 1024 px (owner, 2026-12-12: a cap from the phone's height shrank it
    from 340 to 284 px at 390x664, a real phone with its browser bars). */
+/* The home page sets --practice-board to its own board's size. */
 .board {
   width: 100%;
+  max-width: var(--practice-board, none);
   margin: 0 auto;
 }
 
-/* Desktop: the page board's cap (OpeningDetailPage.module.css), in svh, since
+/* Desktop: a cap for a page that sets none, in svh, since
    the dynamic unit follows a phone's address bar and resized it on scroll. */
 @media (min-width: 1024px) {
   .board {
-    max-width: calc(100vh - 340px);
-    max-width: calc(100svh - 340px);
+    max-width: var(--practice-board, calc(100vh - 340px));
+    max-width: var(--practice-board, calc(100svh - 340px));
   }
 }
 
@@ -160,7 +158,8 @@
   line-height: 1.5;
 }
 
-.panel:focus {
+.panel:focus,
+.stop:focus {
   outline: none;
 }
 

@@ -1,3 +1,7 @@
+import { positionKey } from './boardLine';
+import { withoutHomeShell } from './homeShell';
+import { positionFile, shardOf } from './staticFiles';
+
 /**
  * What each route fetches first, named in the HTML so it downloads beside the
  * entry script. Without this a page is a queue: entry, then the route's chunk,
@@ -10,7 +14,10 @@
  */
 
 export type PreloadRoute = 'landing' | 'analyse' | 'repertoire' | 'opening';
-export type RoutePreloads = Record<PreloadRoute, string[]>;
+export type RoutePreloads = Record<PreloadRoute, string[]> & {
+  /** Where the positions' files are. */
+  positions: string;
+};
 
 const LINKS = /\s*<link [^>]*data-route-preload[^>]*>/g;
 const BLOCK = /<script type="application\/json" id="route-preloads">([\s\S]*?)<\/script>/;
@@ -35,14 +42,20 @@ export function routeFor(pathname: string): PreloadRoute {
   return 'landing';
 }
 
-/** `extra` is data only the request knows, such as one opening's API URL. HTML
- *  without the block (dev, a build that changed shape) comes back as it was. */
-export function swapRoutePreloads(html: string, pathname: string, extra: string[] = []): string {
+/** `fen` is the opening's, on its own page: what it asks for first depends on
+ *  it. HTML without the block (dev, a build that changed shape) comes back as it
+ *  was. */
+export function swapRoutePreloads(html: string, pathname: string, fen?: string): string {
+  if (routeFor(pathname) !== 'landing') html = withoutHomeShell(html);
   const block = html.match(BLOCK);
   if (!block) return html;
   try {
-    const files = (JSON.parse(block[1]) as RoutePreloads)[routeFor(pathname)];
-    const links = [...files, ...extra].map(preloadLink).join('\n    ');
+    const preloads = JSON.parse(block[1]) as RoutePreloads;
+    const files = [...preloads[routeFor(pathname)]];
+    if (fen) {
+      files.push(`${preloads.positions}/${positionFile(shardOf(positionKey(fen)))}`);
+    }
+    const links = files.map(preloadLink).join('\n    ');
     return html.replace(LINKS, '').replace('</head>', () => `  ${links}\n  </head>`);
   } catch {
     return html;

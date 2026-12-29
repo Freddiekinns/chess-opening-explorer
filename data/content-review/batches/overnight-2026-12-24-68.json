@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1bqk1nr/pp1pppbp/2n3p1/8/2P1P3/1N6/PP3PPP/RNBQKB1R b KQkq - 2 6",
+      "name": "Sicilian: Maroczy Bind, 6.Nb3",
+      "eco": "B37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed b4 through White's own knight on b3; plan 3's c5 is covered once Black plays ...d6. Plans rewritten around ...a5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k2r/pp2ppbp/6p1/q1p5/3PP3/2P1B3/P2Q1PPP/R3KBNR w KQkq - 2 9",
+      "name": "Gruenfeld: Exchange, 7.Be3 c5 8.Qd2 Qa5",
+      "eco": "D85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 was not specific to 8...Qa5; the queen trade after ...cxd4 and the d5 push were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppp2pbp/6p1/4p3/2P1P3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 6",
+      "name": "Modern: Averbakh, 4...e5 5.dxe5 dxe5",
+      "eco": "A42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were vague and repeated each other; the c4-pawn's hole on d4 and White's f4 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kbnr/ppp3pp/2N5/1B4q1/4p3/8/PPPP1PPP/R1BQK2R w KQkq - 1 8",
+      "name": "Ruy Lopez: Schliemann Defense, Classical Variation",
+      "eco": "C63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had White castling after Qe2; the main point is 8.Qe2 Nf6 9.f4 returning nothing and hitting the queen. Plan 4 was generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qk2r/pp3ppp/2n1pn2/3p1b2/1b1P1B2/1QN1PN2/PP3PPP/R3KB1R w KQkq - 2 9",
+      "name": "Slav Defense: Exchange Variation, Trifunovic Variation",
+      "eco": "D14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's a3 only invites a trade; the normal 9.Bb5 and 9.Ne5 against c6 were missing. Plan 2's ...a4 is not simple with the queen on b3.",
+      "severity": "minor"
+    },
+    {
+      "fen": "1rbq1rk1/1p2ppbp/p2p1np1/n1pP4/2P5/2N3P1/PPQNPPBP/R1B2RK1 w - - 2 11",
+      "name": "King's Indian: Fianchetto, Yugoslav Panno, 9...a6 10.Qc2 Rb8",
+      "eco": "E66",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Both plans were partly right; the usual b3 and Bb2 against ...b5 and Black's ...Bh6 and ...e5 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/ppp1npbp/2np2p1/4p3/2P1P3/2NP2P1/PP2NPBP/R1BQK2R b KQkq - 2 7",
+      "name": "English: Botvinnik System, 6...Nge7 7.Nge2",
+      "eco": "A26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 made f5 the whole plan; White's queenside b4 and Black's ...Nd4 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/5p1p/p1np4/1B1Npp2/4P3/N7/PPP2PPP/R2QK2R b KQkq - 0 11",
+      "name": "Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation, Peresypkin's Sacrifice",
+      "eco": "B33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview placed the sacrifice on the kingside; it breaks the queenside to reach c7. Plan 3 was empty.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pbp2ppp/1p2p3/3n4/3P4/P1N2N2/1PQ1PPPP/R1B1KB1R b KQkq - 1 7",
+      "name": "Queen's Indian Defense: Kasparov-Petrosian Variation, Kasparov Attack",
+      "eco": "E12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had the queen recapturing on d5 (it is c3).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/1p3p1p/p2p1np1/2pP4/P3P1b1/2N2N2/1P2BPPP/R1BQK2R b KQkq - 2 9",
+      "name": "Benoni: Classical, 7...a6 8.a4 Bg4 9.Be2",
+      "eco": "A70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 2 and 4 treated the bishop as already on g7; the ...Bxf3 trade and Nd2-c4 were missing.",
+      "severity": "substantive"
+    }
+  ]
+}

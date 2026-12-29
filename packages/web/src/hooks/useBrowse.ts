@@ -2,9 +2,10 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import type { StyleProfile } from '../lib/styleProfile';
 import type { StatsWindow } from '../lib/statsWindow';
-import { rankingBand, type BandId } from '../lib/lichessExplorer';
+import { RANKABLE_BANDS, rankingBand, type BandId } from '../lib/lichessExplorer';
 import { BROWSE_PAGE_SIZE } from '../lib/browsePage';
 import { firstBrowseIfLoaded, loadFirstBrowse } from '../lib/firstBrowse';
+import { mayPrefetch, readStaticBrowse, staticBrowseFile } from '../lib/staticData';
 import { useMyLevel } from './useMyLevel';
 
 /**
@@ -87,8 +88,12 @@ const canonicalise = (options: { value: string }[], value: string | null): strin
   );
 };
 
-export function useBrowse() {
-  const [searchParams, setSearchParams] = useSearchParams();
+/** `paused` while the grid is out of sight under an opening, whose address has no
+ *  filters in it: read then, they would empty the list Back is coming to. */
+export function useBrowse({ paused = false } = {}) {
+  const [liveParams, setSearchParams] = useSearchParams();
+  const [searchParams, setHeldParams] = useState(liveParams);
+  if (!paused && searchParams !== liveParams) setHeldParams(liveParams);
   // The band ranks the grid but is a saved preference, not a facet: it stays
   // out of the URL and out of Clear filters. `?level=` was the Difficulty
   // facet, retired in #206: old links still load, and the parameter is ignored.
@@ -132,9 +137,11 @@ export function useBrowse() {
       params.set('pageSize', String(PAGE_SIZE));
 
       try {
-        const file = page === 1 && isDefaultView ? loadFirstBrowse() : null;
+        const file = staticBrowseFile({ style, family, band, sort, page });
+        const made =
+          page === 1 && isDefaultView ? loadFirstBrowse() : file && readStaticBrowse(file);
         const data =
-          (file && (await file)) || (await (await fetch(`/api/openings/browse?${params}`)).json());
+          (made && (await made)) || (await (await fetch(`/api/openings/browse?${params}`)).json());
         if (requestId !== requestRef.current) return;
 
         // `success` alone is not enough: a 410, a proxy error page or a
@@ -178,6 +185,18 @@ export function useBrowse() {
   const loadMore = useCallback(() => {
     fetchPage(pageRef.current + 1, true);
   }, [fetchPage]);
+
+  /** Someone is going for the filters: a click on a style or a level is likely
+   *  next. A family isn't fetched ahead, being one of thirty-two. */
+  const prefetchFilters = useCallback(() => {
+    if (!mayPrefetch()) return;
+    const view = { style, family, band, sort, page: 1 };
+    const next = [
+      ...(family ? [] : facets.style.map(({ value }) => ({ ...view, style: value }))),
+      ...RANKABLE_BANDS.map(({ id }) => ({ ...view, band: rankingBand(id) })),
+    ];
+    for (const file of next.map(staticBrowseFile)) if (file) void readStaticBrowse(file);
+  }, [style, family, band, sort, facets.style]);
 
   const retry = useCallback(() => {
     fetchPage(1, false);
@@ -228,6 +247,7 @@ export function useBrowse() {
     band,
     setBand,
     setFacet,
+    prefetchFilters,
     clear,
     loadMore,
     retry,

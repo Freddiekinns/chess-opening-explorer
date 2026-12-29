@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1bqkb1r/pp3ppp/1np1pn2/6N1/3P4/1B6/PPP1QPPP/R1B1K1NR b KQkq - 3 8",
+      "name": "Caro-Kann Defense: Karpov Variation, Smyslov Variation, Main Line",
+      "eco": "B17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; White's pressure on e6 and f7 and the usual ...h6, N5f3, ...c5 sequence were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/ppp2pbp/n2p1np1/3Pp3/2P1P3/2N1BN1P/PP3PP1/R2QKB1R b KQ - 2 8",
+      "name": "King's Indian: 5.Nf3 O-O 6.h3 e5 7.d5 Na6 8.Be3",
+      "eco": "E90",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Bg5 isn't a queenside move and the ...g5-g4 storm ignored White's h3 and g4; ...Nc5 with ...a5, the point of ...Na6, was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pppn1pbp/3p1np1/4p3/2PP4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 2 7",
+      "name": "Old Indian: 5.g3 g6",
+      "eco": "A54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans lacked White:/Black: prefixes, and ...c5 isn't the usual break here; ...exd4 with ...Nc5 and ...Re8 is.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/p2ppppp/5n2/1ppP4/2P5/5P2/PP2P1PP/RNBQKBNR b KQkq - 0 4",
+      "name": "Benko Gambit Declined: Pseudo-Sämisch",
+      "eco": "A57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic and plan 3 had no side or concrete idea; ...bxc4 with Bxc4 and the half-open b-file are now given.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/4pppp/3p1n2/1NpP4/1p2P3/8/PP3PPP/R1BQKBNR w KQkq - 0 8",
+      "name": "Benko Gambit: Zaitsev Variation, Nescafe Frappe Attack",
+      "eco": "A57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Material is level, so there is no extra pawn for White to consolidate; b4 has kept Black's pawn on the board.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp1pnppp/2p2n2/1B2N3/4P3/3P4/PPP2PPP/RNBQK2R w KQkq - 0 6",
+      "name": "Ruy Lopez: Berlin Defense, Mortimer Trap",
+      "eco": "C65",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The page called 6.Nc4 a refutation; it threatens mate on d6 but 6...Ng6 stops it and Black wins a piece. Plan 3 discussed moves White has already passed by.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1pp1pp/2p2n2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR w KQkq - 0 5",
+      "name": "Dutch Defense: Staunton Gambit, Chigorin Variation",
+      "eco": "A83",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "5.Nxe4 at once runs into ...Nxe4, so Bxf6 comes first; the queen's outlet to a5 or b6, the point of ...c6, was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/2NQ1N2/PP2PPPP/R1B1KB1R b KQkq - 1 5",
+      "name": "Semi-Slav: 5.Qd3",
+      "eco": "D43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic; the queen's exposure to ...b5 and ...Ba6 was missing. Plan 4 made concrete.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2q1rk1/pp2ppbp/3pbnp1/8/2P1P3/2N1B3/PP1QBPPP/R3K2R w KQ - 5 11",
+      "name": "Sicilian: Maroczy Bind, 5...Nf6 6.Nc3 d6 7.Be2 Nxd4 8.Qxd4 Bg7 9.Be3 O-O 10.Qd2 Be6",
+      "eco": "B36",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's set-up is a fianchetto against the bind, not a Hedgehog; the bishop's pressure on c4 and White's Nd5 were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/1bp1bppp/p3pn2/1p6/3P4/5NP1/PPQBPPBP/RN3RK1 b - - 3 10",
+      "name": "Catalan: Open, Classical, 8.Qxc4, 10.Bd2",
+      "eco": "E05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's e-pawn is on e2, and the main point of 10.Bd2, Ba5 against c7, was missing, as was Black's ...Be4.",
+      "severity": "substantive"
+    }
+  ]
+}

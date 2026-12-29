@@ -53,9 +53,9 @@ for.
 
 ### 4. SEO and the middleware
 
-- `middleware.ts` and `OpeningDetailPage` must agree on the description — React
-  19 hoists the page's `<meta>` beside the middleware's rather than replacing
-  it, so divergence leaves the crawler holding both.
+- `middleware.ts` and `BoardHomePage` must agree on the description — React 19
+  hoists the page's `<meta>` beside the middleware's rather than replacing it,
+  so divergence leaves the crawler holding both.
 - Opening-page content stays in the HTML the middleware returns, not behind the
   JS render.
 - A shared opening **name** is not a duplicate page; a shared **board** is. Only

@@ -3,10 +3,12 @@ import { render, renderHook, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { Suspense } from 'react';
 import { firstLoad } from '../../../vite-plugins/firstLoad';
+import { chooseScript, shellHead } from '../../../vite-plugins/homeShell';
+import vercel from '../../../../../vercel.json';
 import { applyAppStyles } from '../appStyles';
-import { fetchOpeningPage, prefetchOpeningPage } from '../openingPage';
 import { pageComponent } from '../pageComponent';
 import { preloadBlock, preloadLink, swapRoutePreloads } from '../routePreloads';
+import { shardOf } from '../staticFiles';
 import { browseResponse } from '../../test/fixtures/browseResponse';
 
 vi.mock('virtual:first-browse', () => ({ default: '/assets/first-browse-abc.json' }));
@@ -16,6 +18,7 @@ const preloads = {
   analyse: ['/assets/Analyse.js'],
   repertoire: ['/assets/Repertoire.js'],
   opening: ['/assets/Opening.js'],
+  positions: '/assets/data-abc',
 };
 const html = `<html><head>${preloads.landing.map(preloadLink).join('\n')}${preloadBlock(preloads)}</head><body></body></html>`;
 const linked = (page: string) => [...page.matchAll(/<link [^>]*href="([^"]+)"/g)].map((m) => m[1]);
@@ -35,6 +38,15 @@ describe('swapRoutePreloads', () => {
     expect(linked(swapRoutePreloads(html, pathname))).toEqual(files);
   });
 
+  it('asks for the opening’s position, from the file its page reads', () => {
+    const fen = 'rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2';
+    const key = fen.split(' ').slice(0, 4).join(' ');
+    expect(linked(swapRoutePreloads(html, `/opening/${encodeURIComponent(fen)}`, fen))).toEqual([
+      ...preloads.opening,
+      `/assets/data-abc/board/positions/${shardOf(key)}.json`,
+    ]);
+  });
+
   it('leaves HTML it does not recognise as it was', () => {
     const dev = '<html><head></head></html>';
     const broken = '<head><script type="application/json" id="route-preloads">{</script></head>';
@@ -49,6 +61,60 @@ describe('swapRoutePreloads', () => {
   });
 });
 
+describe('who sees the home page’s first screen before the app starts', () => {
+  const shown = (hash: string, saved: string | null) => {
+    window.location.hash = hash;
+    localStorage.clear();
+    if (saved) localStorage.setItem('chess-repertoire', saved);
+    document.documentElement.className = '';
+    new Function(chooseScript.source)();
+    return document.documentElement.classList.contains('home-shell');
+  };
+  afterEach(() => {
+    window.location.hash = '';
+    localStorage.clear();
+    document.documentElement.className = '';
+  });
+
+  it('a new visitor does', () => {
+    expect(shown('', null)).toBe(true);
+    expect(shown('', '[]')).toBe(true);
+  });
+  it('someone whose first screen is another one does not', () => {
+    expect(shown('#e4-c5-black', null)).toBe(false);
+    expect(shown('', '[{"fen":"x"}]')).toBe(false);
+  });
+});
+
+// Each file it waits for shares a phone's connection with the app's scripts, and
+// held the heading back from 1.15 s to 2.1 s.
+describe('the home page’s first paint', () => {
+  it('waits for no file but the page itself', () => {
+    const head = shellHead(['.page{color:red}', '.tile{color:blue}']);
+    expect(head).toContain('.page{color:red}\n.tile{color:blue}');
+    expect(head).toContain(chooseScript.source);
+    expect(head).not.toMatch(/<link|src=/);
+  });
+
+  it('refuses a stylesheet that would end the tag it is written in', () => {
+    expect(() => shellHead(['a::after{content:"</style>"}'])).toThrow(/<\/style/);
+  });
+
+  it('runs a script the content security policy names', () => {
+    const policies = vercel.headers
+      .flatMap(({ headers }) => headers)
+      .filter(({ key }) => key.startsWith('Content-Security-Policy'));
+    expect(policies).toHaveLength(1);
+    expect(policies[0].value).toContain(`'${chooseScript.csp}'`);
+  });
+});
+
+// Drawing the page is the build's own check (homeShell.ts); these are about the links.
+vi.mock('../../../vite-plugins/homeShell', async (actual) => ({
+  ...(await actual<typeof import('../../../vite-plugins/homeShell')>()),
+  addHomeShell: (html: string) => html,
+}));
+
 describe('the stylesheet in the built index.html', () => {
   const built = () => {
     const chunk = (name: string) => ({
@@ -58,8 +124,12 @@ describe('the stylesheet in the built index.html', () => {
       imports: [],
       viteMetadata: { importedCss: new Set([`assets/${name}.css`]) },
     });
-    const names = ['LandingPage', 'AnalyseGamesPage', 'RepertoirePage', 'OpeningDetailPage'];
-    const bundle = Object.fromEntries(names.map((n) => [`assets/${n}.js`, chunk(n)]));
+    const names = ['BoardHomePage', 'AnalyseGamesPage', 'RepertoirePage'];
+    const sheet = (name: string) => ({ type: 'asset', fileName: `assets/${name}.css`, source: '' });
+    const bundle = Object.fromEntries([
+      ...names.map((n) => [`assets/${n}.js`, chunk(n)]),
+      ...['index', ...names].map((n) => [`assets/${n}.css`, sheet(n)]),
+    ]);
     const { handler } = firstLoad().transformIndexHtml as unknown as {
       handler: (html: string, ctx: { bundle: unknown }) => string;
     };
@@ -113,38 +183,6 @@ describe('pageComponent', () => {
     );
     expect(screen.getByText('spinner')).toBeInTheDocument();
     expect(await screen.findByText('page')).toBeInTheDocument();
-  });
-});
-
-describe('the opening page’s data', () => {
-  it('uses the prefetched answer once, then asks again', async () => {
-    const fetch = vi.fn(async (_url: string) => new Response('{}'));
-    vi.stubGlobal('fetch', fetch);
-
-    await prefetchOpeningPage('8/8 w');
-    await fetchOpeningPage('8/8 w');
-    expect(fetch).toHaveBeenCalledTimes(1);
-    expect(fetch.mock.calls[0][0]).toBe('/api/openings/page/8%2F8%20w');
-
-    await fetchOpeningPage('8/8 w');
-    expect(fetch).toHaveBeenCalledTimes(2);
-  });
-
-  it('does not answer for another opening', async () => {
-    const fetch = vi.fn(async (_url: string) => new Response('{}'));
-    vi.stubGlobal('fetch', fetch);
-    await prefetchOpeningPage('one');
-    await fetchOpeningPage('two');
-    expect(fetch.mock.calls.map(([url]) => url)).toEqual([
-      '/api/openings/page/one',
-      '/api/openings/page/two',
-    ]);
-  });
-
-  it('leaves a failed prefetch for the page to report', async () => {
-    vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('offline')));
-    await expect(prefetchOpeningPage('one')).resolves.toBeUndefined();
-    await expect(fetchOpeningPage('one')).rejects.toThrow('offline');
   });
 });
 

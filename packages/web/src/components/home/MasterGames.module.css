@@ -8,6 +8,25 @@
   font-size: var(--text-base);
 }
 
+/* 44px to a finger, without a taller line. */
+.note button {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-primary);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.note button::after {
+  content: '';
+  position: absolute;
+  inset: -12px -6px;
+}
+
 /* The list's own padding is for the card it sits in elsewhere. */
 .games ul {
   padding: 0;

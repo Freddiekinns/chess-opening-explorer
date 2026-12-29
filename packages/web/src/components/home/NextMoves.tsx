@@ -1,6 +1,6 @@
 import React, { useLayoutEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowDown, ArrowUpDown, ChevronDown } from 'lucide-react';
+import { ArrowDown, ChevronDown, ChevronsUpDown } from 'lucide-react';
 import { mover, numbered, openingPath, replyName } from '../../lib/boardLine';
 import { shareText, winRate, type BoardPosition, type MovesView } from '../../lib/boardPosition';
 import { plainClick } from '../../lib/plainClick';
@@ -15,6 +15,7 @@ interface RowProps {
   san: string;
   /** The page the move leads to, when it has one: then the row is a link to it. */
   page?: { fen: string; name: string };
+  /** What its page's name adds. A move with no page leaves the book, and says so. */
   label?: string | null;
   share?: string | null;
   wins?: number | null;
@@ -28,7 +29,7 @@ export const MoveRow: React.FC<RowProps> = (props) => {
   const cells = (
     <>
       <span className={styles.san}>{numbered(ply, san)}</span>
-      <span className={styles.name}>{label}</span>
+      <span className={styles.name}>{page ? label : 'Out of book'}</span>
       {share !== undefined && <span className={styles.share}>{share ?? 'Rare'}</span>}
       {wins !== undefined && <span className={styles.wins}>{wins == null ? '–' : `${wins}%`}</span>}
     </>
@@ -109,7 +110,7 @@ export const NextMoves: React.FC<NextMovesProps> = ({ position, view, ply, paren
       onClick={() => setSort(id)}
     >
       {label}
-      {sort === id ? <ArrowDown size={13} /> : <ArrowUpDown size={13} />}
+      {sort === id ? <ArrowDown size={13} /> : <ChevronsUpDown size={13} />}
     </button>
   );
 

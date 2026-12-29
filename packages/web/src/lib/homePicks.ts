@@ -5,7 +5,8 @@
  */
 export type PickColumn = 'white' | 'e4' | 'd4';
 
-/** `label`: what players call it, where the site's own name would not say so. */
+/** `label`: what players call it, where the site's own name would not say so. Its
+ *  page has to answer to it, or the tile seems to have opened something else. */
 type PickLine = [line: string, label?: string];
 
 export interface PickKind {
@@ -32,7 +33,7 @@ export const PICK_KINDS: PickKind[] = [
     blurb: 'Take the centre, get your pieces out. Start here.',
     lines: {
       white: [['e4 e5 Nf3 Nc6 Bc4'], ['d4 d5 c4']],
-      e4: [['e4 e5', 'Open Game'], ['e4 e5 Nf3 Nf6']],
+      e4: [['e4 e5'], ['e4 e5 Nf3 Nf6']],
       d4: [['d4 d5 c4 e6'], ['d4 Nf6 c4 e6 Nc3 Bb4']],
     },
   },

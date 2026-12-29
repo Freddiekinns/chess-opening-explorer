@@ -49,8 +49,17 @@
   display: flex;
   align-items: center;
   gap: var(--space-1);
-  height: 52px;
+  min-height: 52px;
   margin-left: -10px;
+}
+
+/* Together at the far end, and on a line of their own where the board is too
+   narrow for one: a tablet held upright, a phone on its side. */
+.actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--space-2);
+  margin-left: auto;
 }
 
 .board {
@@ -158,10 +167,6 @@
   color: var(--color-text-primary);
 }
 
-.show {
-  margin-left: auto;
-}
-
 .show:disabled {
   opacity: 0.45;
   cursor: default;
@@ -178,7 +183,6 @@
 /* An outline, not a fill: one of the things to do here, not the point of the
    page. */
 .practise {
-  margin-left: var(--space-1);
   border-color: color-mix(in srgb, var(--color-brand-orange) 60%, transparent);
   color: var(--color-brand-orange-hover);
   font-weight: var(--font-weight-semibold);
@@ -300,7 +304,7 @@
 
 @media (min-width: 768px) and (max-width: 1023px) {
   .page {
-    --board: 47vw;
+    --board: min(47vw, max(260px, calc(100vh - 180px)));
   }
 
   .top {
@@ -316,7 +320,12 @@
 @media (min-width: 768px) and (max-height: 720px) {
   .home {
     gap: var(--space-4);
-    max-width: 600px;
+  }
+}
+
+@media (min-width: 768px) {
+  .controls {
+    flex-wrap: wrap;
   }
 }
 
@@ -348,6 +357,7 @@
 
   .controls {
     height: 48px;
+    min-height: 0;
     margin-inline: -8px 0;
   }
 
@@ -360,6 +370,10 @@
 
   .home h1 {
     font-size: var(--text-2xl);
+  }
+
+  .controls .actions {
+    gap: var(--space-1);
   }
 
   .search > svg {
@@ -377,6 +391,14 @@
   /* Browse all lands on the filters, not on a line about them. */
   .all :global(.section-subtitle) {
     display: none;
+  }
+}
+
+/* A phone with height to spare. */
+@media (max-width: 767px) and (min-height: 740px) {
+  .home {
+    gap: var(--space-3);
+    padding-top: var(--space-5);
   }
 }
 

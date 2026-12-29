@@ -70,6 +70,13 @@
   fill: var(--color-brand-orange);
 }
 
+/* The narrow column beside a tablet's board. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .name {
+    font-size: var(--text-2xl);
+  }
+}
+
 @media (max-width: 767px) {
   .head {
     gap: 0;

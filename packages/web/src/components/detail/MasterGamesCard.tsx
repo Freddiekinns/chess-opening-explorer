@@ -63,7 +63,7 @@ export const GameList: React.FC<{ games: ExplorerTopGame[] }> = ({ games }) => (
 
 export const MasterGamesCard: React.FC<MasterGamesCardProps> = ({ fen, variant = 'card' }) => {
   const containerRef = useRef<HTMLDivElement>(null);
-  const games = useMasterGames(fen, useInView(containerRef))?.games ?? [];
+  const games = useMasterGames(fen, useInView(containerRef)).answer?.games ?? [];
   const [expandedFen, setExpandedFen] = useState<string | null>(null);
   const expanded = expandedFen === fen;
   const setExpanded = (next: boolean) => setExpandedFen(next ? fen : null);

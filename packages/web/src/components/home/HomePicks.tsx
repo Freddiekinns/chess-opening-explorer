@@ -64,6 +64,7 @@ interface SavedOpening {
   fen: string;
   name: string;
   moves: string;
+  color?: Side;
 }
 
 interface HomePicksProps {
@@ -81,7 +82,7 @@ interface HomePicksProps {
  * Three openings to start from: the visitor's own once they have saved some,
  * and until then one for each job, with a tab for every other kind. A computer
  * has them all in the page, hidden by CSS, so their links are there to crawl. A
- * phone draws the one on show, and leaves out the line about it, or the ways on
+ * phone draws the one on show, and hides the line about it where the ways on
  * below would be off the screen.
  */
 export const HomePicks: React.FC<HomePicksProps> = (props) => {
@@ -100,7 +101,7 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
     </Link>
   );
   const savedTiles = saved.slice(0, TILES).map((opening) => {
-    const side = sideFor(opening.name);
+    const side = opening.color ?? sideFor(opening.name);
     return (
       <Tile key={opening.fen} opening={opening} side={side} onOpen={() => onSaved(opening, side)} />
     );
@@ -138,16 +139,14 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
       {PICK_KINDS.filter(({ id }) => id === kind || !(phone || import.meta.env.SSR)).map(
         ({ id, title, blurb, style }: PickKind) => (
           <section key={id} className={id === kind ? undefined : styles.off} aria-label={title}>
-            {!phone && (
-              <div className={styles.about}>
-                <p>{blurb}</p>
-                {style && (
-                  <button type="button" className={styles.seeAll} onClick={() => onSeeAll(style)}>
-                    See all {homeBoard.counts[style].toLocaleString('en-GB')}
-                  </button>
-                )}
-              </div>
-            )}
+            <div className={styles.about}>
+              <p>{blurb}</p>
+              {!phone && style && (
+                <button type="button" className={styles.seeAll} onClick={() => onSeeAll(style)}>
+                  See all {homeBoard.counts[style].toLocaleString('en-GB')}
+                </button>
+              )}
+            </div>
             <div className={styles.row}>{pickTiles(id)}</div>
           </section>
         )

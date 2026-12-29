@@ -27,13 +27,16 @@ export const ResultBar: React.FC<ResultBarProps> = ({
   className = '',
 }) => {
   if (!stats) return null;
+  // Three rounded numbers can miss 100, and the bar would stop short of its end.
+  const total = stats.white + stats.draw + stats.black || 100;
+  const width = (part: number) => ({ width: `${(part / total) * 100}%` });
 
   return (
     <div className={`${styles.resultBar} ${className}`}>
       <div className={styles.track} aria-hidden="true">
-        <div data-segment="white" className={styles.white} style={{ width: `${stats.white}%` }} />
-        <div data-segment="draw" className={styles.draw} style={{ width: `${stats.draw}%` }} />
-        <div data-segment="black" className={styles.black} style={{ width: `${stats.black}%` }} />
+        <div data-segment="white" className={styles.white} style={width(stats.white)} />
+        <div data-segment="draw" className={styles.draw} style={width(stats.draw)} />
+        <div data-segment="black" className={styles.black} style={width(stats.black)} />
       </div>
       {!hideLabels && (
         <div className={styles.labels}>

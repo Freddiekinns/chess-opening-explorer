@@ -11,6 +11,10 @@ import type { BandId } from './lichessExplorer';
 /** Two characters before anything is fetched, on every surface. */
 export const MIN_QUERY_LENGTH = 2;
 
+/** What the board's search box and the full-screen search ask for. The top bar's
+ *  field is too narrow for it. */
+export const SEARCH_HINT = 'Search by name or moves';
+
 /**
  * How long typing has to pause before the query goes to the server.
  *

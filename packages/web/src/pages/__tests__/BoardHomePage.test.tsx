@@ -218,7 +218,7 @@ describe('ways in', () => {
     const router = visit('/#e4-e6-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
     await router.navigate('/');
-    fireEvent.focus(await screen.findByPlaceholderText('Search by name'));
+    fireEvent.focus(await screen.findByPlaceholderText('Search by name or moves'));
     const list = (await screen.findAllByRole('heading', { level: 3, name: 'Your repertoire' }))[0];
     fireEvent.click(
       within(list.closest('section')!).getByRole('button', { name: /French Defense/ })
@@ -234,7 +234,7 @@ describe('ways in', () => {
     expect(await screen.findByText(/^The Slav Defense is one of Black/)).toBeVisible();
     // Found by name, so its moves aren't drawn over it until they're asked for.
     expect(screen.queryByRole('button', { name: /^Play Nf3,/ })).toBeNull();
-    fireEvent.click(screen.getByRole('button', { name: 'Show moves' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Show arrows' }));
     expect(await screen.findByRole('button', { name: /^Play Nf3,/ })).toBeVisible();
     await router.navigate(-1);
     await heading('Find an opening to explore');
@@ -643,9 +643,9 @@ describe('on a phone', () => {
     expect(screen.getByText('Most popular alternatives to 2...h5')).toBeVisible();
     expect(screen.queryByRole('heading', { name: 'Common plans' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Practice' })).toBeNull();
-    expect(screen.getByRole('button', { name: 'Show moves' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Show arrows' })).toBeDisabled();
     fireEvent.click(screen.getByRole('button', { name: 'Previous move' }));
-    await waitFor(() => expect(screen.queryByText(/^Out of book/)).toBeNull());
+    await waitFor(() => expect(screen.queryByText(/^Out of book\. Last in/)).toBeNull());
   });
 
   it('puts saved openings where the suggestions were', async () => {

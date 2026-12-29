@@ -101,8 +101,8 @@ test.describe('desktop', () => {
 
   test('search opens an opening on the board', async ({ page }) => {
     await page.goto(HOME);
-    await page.getByPlaceholder('Search by name').fill('french');
-    await page.getByPlaceholder('Search by name').press('Enter');
+    await page.getByPlaceholder('Search by name or moves').fill('french');
+    await page.getByPlaceholder('Search by name or moves').press('Enter');
     await expect(page).toHaveURL(/\/opening\/rnbqkbnr%2Fpppp?/);
   });
 
@@ -111,7 +111,7 @@ test.describe('desktop', () => {
   }) => {
     await page.goto(HOME);
     const bar = page.getByRole('banner').getByPlaceholder('Find an opening');
-    await expect(page.getByPlaceholder('Search by name')).toBeVisible();
+    await expect(page.getByPlaceholder('Search by name or moves')).toBeVisible();
     await expect(bar).toBeHidden();
     await page.getByRole('button', { name: /^Browse all openings/ }).click();
     await expect(bar).toBeVisible();
@@ -277,15 +277,15 @@ test.describe('phone', () => {
   });
 
   test('a link shared from a tab lands on that section', async ({ page }) => {
-    await page.goto(at(VIENNA, '#videos'));
+    await page.goto(at(VIENNA, '#plans'));
     const bar = page.getByRole('navigation', { name: 'On this page' });
-    const heading = page.getByRole('heading', { level: 2, name: /^Videos/ });
+    const heading = page.getByRole('heading', { level: 2, name: 'Common plans' });
     await expect(async () => {
       const top = (await heading.boundingBox())!.y;
       const under = (await bar.boundingBox())!;
       expect(top).toBeGreaterThanOrEqual(under.y + under.height);
       expect(top).toBeLessThan(under.y + under.height + 60);
-      await expect(bar.locator('[aria-current]')).toHaveText('Videos', { timeout: 200 });
+      await expect(bar.locator('[aria-current]')).toHaveText('Plans', { timeout: 200 });
     }).toPass({ timeout: 5000 });
   });
 
@@ -334,7 +334,7 @@ test.describe('phone', () => {
   test('search opens over the page, once', async ({ page }) => {
     await page.goto(HOME);
     await expect(page.getByRole('banner').getByRole('button')).toHaveCount(0);
-    const field = page.getByPlaceholder('Search by name');
+    const field = page.getByPlaceholder('Search by name or moves');
     expect((await field.boundingBox())!.height).toBeGreaterThanOrEqual(44);
     await field.tap();
     await expect(page.getByRole('dialog', { name: 'Search openings' })).toBeVisible();
@@ -342,7 +342,7 @@ test.describe('phone', () => {
 
   test('Back after a search is home, not the search again', async ({ page }) => {
     await page.goto(HOME);
-    await page.getByPlaceholder('Search by name').tap();
+    await page.getByPlaceholder('Search by name or moves').tap();
     const search = page.getByRole('dialog', { name: 'Search openings' });
     await search.getByRole('textbox').fill('french');
     await search
@@ -354,7 +354,7 @@ test.describe('phone', () => {
     await expect(opening(page, 'Find an opening to explore')).toBeVisible();
     await expect(search).toBeHidden();
     // Nor does passing through with the keyboard open it; Enter does.
-    await page.getByPlaceholder('Search by name').focus();
+    await page.getByPlaceholder('Search by name or moves').focus();
     await expect(search).toBeHidden();
     await page.keyboard.press('Enter');
     await expect(search).toBeVisible();

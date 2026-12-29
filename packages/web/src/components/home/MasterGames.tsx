@@ -18,7 +18,7 @@ interface MasterGamesProps {
  *  are about to be seen: the source allows 25 requests a minute, for everyone. */
 export const MasterGames: React.FC<MasterGamesProps> = ({ fen, section = false }) => {
   const box = useRef<HTMLDivElement>(null);
-  const answer = useMasterGames(fen, useInView(box));
+  const { answer, retry } = useMasterGames(fen, useInView(box));
   const games = answer?.games;
   const [allOf, setAllOf] = useState<string | null>(null);
   const all = allOf === fen;
@@ -31,7 +31,12 @@ export const MasterGames: React.FC<MasterGamesProps> = ({ fen, section = false }
           Loading master games…
         </p>
       ) : answer.failed ? (
-        <p className={styles.note}>Master games didn&rsquo;t load.</p>
+        <p className={styles.note}>
+          Master games didn&rsquo;t load.{' '}
+          <button type="button" onClick={retry}>
+            Try again
+          </button>
+        </p>
       ) : games.length === 0 ? (
         <p className={styles.note}>No master games found for this position.</p>
       ) : (

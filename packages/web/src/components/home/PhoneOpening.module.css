@@ -2,6 +2,10 @@
   color: var(--color-text-primary);
 }
 
+.opening [data-section] {
+  scroll-margin-top: 48px;
+}
+
 .part,
 .masters [data-section] {
   margin-top: var(--space-5);

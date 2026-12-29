@@ -129,6 +129,13 @@
   inset: -3px;
 }
 
+/* Under a finger, as much as the lines above and below can spare. */
+@media (pointer: coarse) {
+  .reference::after {
+    inset: -8px -6px;
+  }
+}
+
 /* Squares read as places, not notation: body font, dotted underline. */
 .reference.area {
   font-family: inherit;

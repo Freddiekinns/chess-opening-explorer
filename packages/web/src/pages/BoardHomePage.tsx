@@ -58,6 +58,7 @@ import type { PlanReference } from '../lib/planReferences';
 import { practiceLine } from '../lib/practiceLine';
 import { prefetchTest, testLevel } from '../lib/playThroughTest';
 import { prerenderFor } from '../lib/prerender';
+import { SEARCH_HINT } from '../lib/searchQuery';
 import { recordRecentOpening } from '../lib/recentOpenings';
 import {
   buildOpeningDescription,
@@ -293,6 +294,7 @@ const BoardHomePage: React.FC = () => {
         eco: chosen.eco,
         moves: chosen.moves,
         complexity: levelLabel(chosen.style_profile),
+        color: side,
       }
     );
   const visited = useSettled(up ? opening : null, VISITED_MS);
@@ -380,11 +382,24 @@ const BoardHomePage: React.FC = () => {
     return () => cancelAnimationFrame(frame);
   }, [away, state.chosen, navigationType, board.entry]);
 
-  // A phone's sections are where a computer's tabs are.
+  // A phone's sections are where a computer's tabs are. What is above one is
+  // still loading as the link opens, so it is held there until the visitor moves.
   const settledHere = useSettled(openingFen);
   useEffect(() => {
-    if (!phone || !askedTab || askedTab === 'moves' || !settledHere) return;
-    panelRef.current?.querySelector(`[data-section="${askedTab}"]`)?.scrollIntoView();
+    const panel = panelRef.current;
+    if (!phone || !askedTab || askedTab === 'moves' || !settledHere || !panel) return;
+    const show = () => panel.querySelector(`[data-section="${askedTab}"]`)?.scrollIntoView();
+    show();
+    if (typeof ResizeObserver === 'undefined') return;
+    const grown = new ResizeObserver(show);
+    grown.observe(panel);
+    const leave = () => grown.disconnect();
+    const moves = ['touchstart', 'pointerdown', 'wheel', 'keydown'] as const;
+    moves.forEach((move) => window.addEventListener(move, leave, { passive: true }));
+    return () => {
+      leave();
+      moves.forEach((move) => window.removeEventListener(move, leave));
+    };
   }, [phone, askedTab, settledHere]);
 
   // The tile or link pressed is hidden once its opening is up, and a hidden
@@ -621,27 +636,29 @@ const BoardHomePage: React.FC = () => {
                     Start again
                   </button>
                 )}
-                <button
-                  type="button"
-                  className={`${styles.show} ${showArrows ? styles.on : ''}`}
-                  aria-pressed={showArrows}
-                  disabled={noMoves}
-                  onClick={() => setArrowsAsked(!arrowsWanted)}
-                >
-                  {showArrows ? 'Hide moves' : 'Show moves'}
-                </button>
-                {canPractise && (
+                <div className={styles.actions}>
                   <button
-                    ref={practiceButton}
                     type="button"
-                    className={styles.practise}
-                    title="Practise this opening"
-                    onClick={practise}
+                    className={`${styles.show} ${showArrows ? styles.on : ''}`}
+                    aria-pressed={showArrows}
+                    disabled={noMoves}
+                    onClick={() => setArrowsAsked(!arrowsWanted)}
                   >
-                    <Play size={13} aria-hidden="true" />
-                    Practice
+                    {showArrows ? 'Hide arrows' : 'Show arrows'}
                   </button>
-                )}
+                  {canPractise && (
+                    <button
+                      ref={practiceButton}
+                      type="button"
+                      className={styles.practise}
+                      title="Practise this opening"
+                      onClick={practise}
+                    >
+                      <Play size={13} aria-hidden="true" />
+                      Practice
+                    </button>
+                  )}
+                </div>
               </div>
             </>
           )}
@@ -725,10 +742,9 @@ const BoardHomePage: React.FC = () => {
               <h1>Find an opening to explore</h1>
               <div className={styles.search}>
                 <Search size={18} aria-hidden="true" />
-                {/* Not "or moves": search reads one move, and "e4 c5" misses the
-                  Sicilian. A phone's opens over the page, as every search there does. */}
+                {/* A phone's opens over the page, as every search there does. */}
                 <SearchBar
-                  placeholder="Search by name"
+                  placeholder={SEARCH_HINT}
                   onSelect={(found) => openOpening(found, 'search')}
                   onSurprise={surprise}
                   onActivate={phone ? () => setSearching(true) : undefined}

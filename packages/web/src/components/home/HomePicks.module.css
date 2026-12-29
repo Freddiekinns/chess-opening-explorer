@@ -167,9 +167,15 @@
   }
 }
 
+/* Tiles no wider than a short window has the height for. */
 @media (min-width: 768px) and (max-height: 720px) {
   .about {
     min-height: 36px;
+  }
+
+  .row {
+    grid-template-columns: repeat(3, minmax(0, 190px));
+    justify-content: space-between;
   }
 }
 
@@ -183,6 +189,10 @@
     min-height: 40px;
   }
 
+  .about {
+    display: none;
+  }
+
   /* A variation's full name can run to seven lines, and push the ways on under
      the navigation. The board says which it is. */
   .home .tileName {
@@ -191,5 +201,27 @@
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
     font-size: var(--text-sm);
+  }
+}
+
+/* What a kind is about, where a phone has the room for it. */
+@media (max-width: 767px) and (min-height: 740px),
+  (min-width: 375px) and (max-width: 767px) and (min-height: 660px) {
+  .about {
+    display: block;
+    min-height: 0;
+    margin-bottom: var(--space-1-5);
+  }
+
+  .about p {
+    font-size: var(--text-sm);
+  }
+}
+
+/* One line, though the longest of the five is a hair wider than the page. */
+@media (min-width: 375px) and (max-width: 767px) {
+  .about p {
+    font-size: min(var(--text-sm), 3.3vw);
+    white-space: nowrap;
   }
 }

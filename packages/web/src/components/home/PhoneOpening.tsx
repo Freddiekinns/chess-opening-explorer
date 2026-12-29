@@ -51,7 +51,11 @@ const JumpBar: React.FC<JumpBarProps> = ({ sections, body, board }) => {
     look();
     window.addEventListener('scroll', look, { passive: true });
     window.addEventListener('resize', look);
+    // Sections fill in while the page is still, which moves the one in view.
+    const grown = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(look);
+    if (body.current) grown?.observe(body.current);
     return () => {
+      grown?.disconnect();
       window.removeEventListener('scroll', look);
       window.removeEventListener('resize', look);
     };

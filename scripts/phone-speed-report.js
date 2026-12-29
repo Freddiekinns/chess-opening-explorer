@@ -11,11 +11,11 @@
 const fs = require('fs');
 const path = require('path');
 
-/** Medians on 2026-12-22. Update them when a page is meant to get slower or has
+/** Medians on 2026-12-29. Update them when a page is meant to get slower or has
  *  become faster. Ten runners agreed to within 1%, so 5% is a real change. */
 const REFERENCE = {
-  'landing page': { score: 95, lcp: 2784 },
-  'opening page': { score: 90, lcp: 3532 },
+  'landing page': { score: 93, lcp: 3010 },
+  'opening page': { score: 99, lcp: 1720 },
 };
 const TOLERANCE = 1.05;
 

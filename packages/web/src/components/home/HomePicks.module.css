@@ -159,6 +159,36 @@
 
   .about {
     display: none;
+    min-height: 0;
+    margin-bottom: var(--space-1-5);
+  }
+
+  /* As tall as a caption, whose place it can take. */
+  .about p,
+  .seeAll {
+    font-size: var(--text-sm);
+    line-height: inherit;
+  }
+
+  .seeAll {
+    position: relative;
+    min-height: 0;
+  }
+
+  /* Easier to tap than it is tall. */
+  .seeAll::after {
+    position: absolute;
+    inset: -9px 0;
+    content: '';
+  }
+
+  /* With no room for both, the way to the rest takes the captions' line. */
+  .more .about {
+    display: flex;
+  }
+
+  .more .caption {
+    display: none;
   }
 
   /* A variation's full name can run to seven lines, and push the ways on under
@@ -168,6 +198,7 @@
     overflow: hidden;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
+    min-height: 2lh;
     font-size: var(--text-sm);
   }
 }
@@ -176,23 +207,18 @@
 @media (max-width: 767px) and (min-height: 740px),
   (min-width: 375px) and (max-width: 767px) and (min-height: 660px) {
   .about {
+    display: flex;
+  }
+
+  .more .caption {
     display: block;
-    min-height: 0;
-    margin-bottom: var(--space-1-5);
-  }
-
-  .tileName {
-    min-height: 2lh;
-  }
-
-  .about p {
-    font-size: var(--text-sm);
   }
 }
 
 /* One line, though the longest of the five is a hair wider than the page. */
 @media (min-width: 375px) and (max-width: 767px) {
-  .about p {
+  .about p,
+  .seeAll {
     font-size: min(var(--text-sm), 3.3vw);
     white-space: nowrap;
   }

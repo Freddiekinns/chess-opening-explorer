@@ -154,7 +154,8 @@ keeps the board and the home page mounted from one to the other.
 - **The picks are chosen by hand** in `lib/homePicks.ts`; their text is the
   opening's own overview. A line with no opening page fails the build.
 - **The bottom tab bar stays with an opening up.** It was hidden once to give
-  the board its height, and that cut a phone off from Repertoire and Analyse.
+  the board its height, and that cut a phone off from Analyse. It has no
+  Repertoire tab (owner, 2026-12-29): home has the last three saved and See all.
 
 ## Search
 

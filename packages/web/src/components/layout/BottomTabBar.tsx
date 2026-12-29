@@ -8,14 +8,18 @@ import styles from './BottomTabBar.module.css';
 // does not need one. The repertoire was previously several taps deep.
 const tabItems = [
   { to: '/', label: homeBoard ? 'Explore' : 'Discover', icon: Compass, end: true },
-  { to: '/repertoire', label: 'Repertoire', icon: Star, end: false },
+  // The board's home page has what's saved, and the way to all of it.
+  ...(homeBoard ? [] : [{ to: '/repertoire', label: 'Repertoire', icon: Star, end: false }]),
   { to: '/analyse', label: 'Analyse', icon: BarChart3, end: false },
 ];
 
 export default function BottomTabBar() {
   const { count } = useRepertoire();
-  // Detail pages belong to Discover, as in the desktop TopBar.
-  const isDetailPage = useLocation().pathname.startsWith('/opening/');
+  const { pathname } = useLocation();
+  // Detail pages belong to Discover, as in the desktop TopBar; so does the
+  // repertoire where it has no tab.
+  const underDiscover =
+    pathname.startsWith('/opening/') || (homeBoard && pathname === '/repertoire');
 
   return (
     <nav className={styles.bottomTabBar}>
@@ -25,7 +29,7 @@ export default function BottomTabBar() {
           to={to}
           end={end}
           className={({ isActive }) =>
-            `${styles.tab} ${isActive || (to === '/' && isDetailPage) ? styles.tabActive : ''}`
+            `${styles.tab} ${isActive || (to === '/' && underDiscover) ? styles.tabActive : ''}`
           }
         >
           <span className={styles.iconWrap}>

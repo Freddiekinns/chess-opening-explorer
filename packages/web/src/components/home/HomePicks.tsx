@@ -155,10 +155,10 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
       )}
       <KindTabs kind={kind} onKind={onKind} saved={hasSaved} shown={shown} />
       {kind === SAVED.id && (
-        <section aria-label={SAVED.title}>
+        <section aria-label={SAVED.title} className={seeAllSaved ? styles.more : undefined}>
           <div className={styles.about}>
             <p>{SAVED.blurb}</p>
-            {!phone && seeAllSaved}
+            {seeAllSaved}
           </div>
           <div className={styles.row}>{savedTiles}</div>
         </section>

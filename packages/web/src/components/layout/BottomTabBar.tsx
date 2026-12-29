@@ -1,20 +1,18 @@
 import { NavLink, useLocation } from 'react-router-dom';
-import { Compass, Star, BarChart3 } from 'lucide-react';
-import { useRepertoire } from '../../hooks/useRepertoire';
+import { Compass, BarChart3 } from 'lucide-react';
 import styles from './BottomTabBar.module.css';
 
-// Three tabs, not four: search is a persistent icon in the app bar, so it
-// does not need one. The repertoire was previously several taps deep.
+// Search is a persistent icon in the app bar, and the home page has what's saved
+// and the way to all of it, so neither needs a tab.
 const tabItems = [
-  { to: '/', label: 'Discover', icon: Compass, end: true },
-  { to: '/repertoire', label: 'Repertoire', icon: Star, end: false },
+  { to: '/', label: 'Explore', icon: Compass, end: true },
   { to: '/analyse', label: 'Analyse', icon: BarChart3, end: false },
 ];
 
 export default function BottomTabBar() {
-  const { count } = useRepertoire();
-  // Detail pages belong to Discover, as in the desktop TopBar.
-  const isDetailPage = useLocation().pathname.startsWith('/opening/');
+  const { pathname } = useLocation();
+  // Openings and the repertoire are reached from Explore.
+  const underExplore = pathname.startsWith('/opening/') || pathname === '/repertoire';
 
   return (
     <nav className={styles.bottomTabBar}>
@@ -24,19 +22,10 @@ export default function BottomTabBar() {
           to={to}
           end={end}
           className={({ isActive }) =>
-            `${styles.tab} ${isActive || (to === '/' && isDetailPage) ? styles.tabActive : ''}`
+            `${styles.tab} ${isActive || (to === '/' && underExplore) ? styles.tabActive : ''}`
           }
         >
-          <span className={styles.iconWrap}>
-            <Icon size={20} />
-            {/* aria-hidden: the count is conveyed by the Repertoire page
-                itself, and a bare number on a nav link is just noise. */}
-            {to === '/repertoire' && count > 0 && (
-              <span className={styles.badge} aria-hidden="true">
-                {count}
-              </span>
-            )}
-          </span>
+          <Icon size={20} />
           <span className={styles.tabLabel}>{label}</span>
         </NavLink>
       ))}

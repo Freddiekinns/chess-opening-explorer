@@ -1,0 +1,80 @@
+/* Sentinel for the in-view fetch gate while the card has nothing to show.
+   It must have a real box: a zero-area target is an unreliable
+   IntersectionObserver sentinel, and a `display: none`/`hidden` one never
+   intersects at all — either way the masters fetch would never fire and the
+   card would never appear. 1px at the end of a column is not visible. */
+.probe {
+  min-height: 1px;
+}
+
+.note {
+  margin: 0 0 var(--space-2);
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+}
+
+/* 44px to a finger, without a taller line. */
+.note button {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-primary);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.note button::after {
+  content: '';
+  position: absolute;
+  inset: -12px -6px;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.game {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--text-base);
+  padding: var(--space-2) 0;
+  border-top: 1px solid var(--border-subtle);
+  text-decoration: none;
+  color: inherit;
+  min-height: 44px;
+}
+
+.players {
+  color: var(--color-text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 150ms ease;
+}
+
+.game:hover .players {
+  color: var(--color-brand-orange);
+}
+
+.game:focus-visible {
+  outline: 2px solid var(--color-brand-orange);
+  outline-offset: -2px;
+}
+
+.result {
+  flex: none;
+  font-family: var(--font-family-mono);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}

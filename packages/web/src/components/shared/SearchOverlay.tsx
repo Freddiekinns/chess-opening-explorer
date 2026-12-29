@@ -1,14 +1,15 @@
 import React, { useCallback, useEffect, useRef } from 'react';
-import { useLocation, useNavigate } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import { SearchHub } from './SearchHub';
 import { SearchRow, SurpriseRow } from './SearchRow';
 import { SearchNoResults } from './SearchNoResults';
 import { SearchScope } from './SearchScope';
-import { useOpeningSearch } from '../../hooks/useOpeningSearch';
+import { useOpeningSearch, type SearchResult } from '../../hooks/useOpeningSearch';
+import { useOpenOpening, type OpenableOpening } from '../../hooks/useOpenOpening';
 import { fetchRandomOpening } from '../../lib/randomOpening';
 import { trackEvent } from '../../lib/analytics';
-import { queryShape } from '../../lib/searchQuery';
+import { queryShape, SEARCH_HINT } from '../../lib/searchQuery';
 import styles from './SearchOverlay.module.css';
 
 /**
@@ -24,11 +25,21 @@ interface SearchOverlayProps {
 }
 
 export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) => {
-  const { query, setQuery, results, searching, noResults, hasQuery, reset, setBand, scope } =
-    useOpeningSearch('overlay');
+  const {
+    query,
+    setQuery,
+    results,
+    searching,
+    noResults,
+    hasQuery,
+    openFirst,
+    reset,
+    setBand,
+    scope,
+  } = useOpeningSearch('overlay');
   const inputRef = useRef<HTMLInputElement>(null);
-  const navigate = useNavigate();
-  const { pathname } = useLocation();
+  const openOpening = useOpenOpening();
+  const { key: visit } = useLocation();
 
   const close = useCallback(() => {
     reset();
@@ -53,22 +64,29 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
   // The bottom tab bar paints above this overlay and stays tappable, so a tab
   // can navigate while search is open. Close on that navigation, or the overlay
   // sits over the page that just loaded and the tabs read as dead. Keyed on the
-  // path alone: re-running when `open` flips would close the overlay on open.
-  const pathRef = useRef(pathname);
+  // visit, not the path: on the board home page, leaving an opening only changes
+  // the hash. The ref is there because re-running when `open` flips would close
+  // the overlay on open.
+  const visitRef = useRef(visit);
   useEffect(() => {
-    if (pathRef.current === pathname) return;
-    pathRef.current = pathname;
+    if (visitRef.current === visit) return;
+    visitRef.current = visit;
     if (open) close();
-  }, [pathname, open, close]);
+  }, [visit, open, close]);
 
-  const select = (opening: { fen: string }) => {
+  const select = (opening: OpenableOpening, from: 'search' | 'surprise' = 'search') => {
     close();
-    navigate(`/opening/${encodeURIComponent(opening.fen)}`);
+    openOpening(opening, from);
+  };
+
+  const selectResult = (result: SearchResult, rank: number) => {
+    trackEvent('search_select', { surface: 'overlay', rank, query_shape: queryShape(query) });
+    select(result);
   };
 
   const surpriseMe = async () => {
     const opening = await fetchRandomOpening();
-    if (opening) select(opening);
+    if (opening) select(opening, 'surprise');
   };
 
   if (!open) return null;
@@ -85,7 +103,10 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
             type="text"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search openings..."
+            onKeyDown={(event) => {
+              if (event.key === 'Enter') openFirst(selectResult);
+            }}
+            placeholder={SEARCH_HINT}
             className={styles.input}
           />
         </div>
@@ -95,15 +116,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
       </div>
 
       <div className={styles.body}>
-        {!hasQuery && (
-          <SearchHub
-            onSelect={(fen) => {
-              close();
-              navigate(`/opening/${encodeURIComponent(fen)}`);
-            }}
-            onSurprise={surpriseMe}
-          />
-        )}
+        {!hasQuery && <SearchHub onSelect={(opening) => select(opening)} onSurprise={surpriseMe} />}
 
         {hasQuery && searching && results.length === 0 && (
           <div className={styles.searchingNote} role="status">
@@ -123,14 +136,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
                 <SearchRow
                   opening={opening}
                   saved={opening.saved}
-                  onSelect={() => {
-                    trackEvent('search_select', {
-                      surface: 'overlay',
-                      rank: i,
-                      query_shape: queryShape(query),
-                    });
-                    select(opening);
-                  }}
+                  onSelect={() => selectResult(opening, i)}
                 />
               </li>
             ))}

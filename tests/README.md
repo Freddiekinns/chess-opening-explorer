@@ -50,7 +50,7 @@ packages/web/src/
 │   └── shared/__tests__/
 │       └── SearchBar.test.tsx
 ├── pages/__tests__/
-│   └── LandingPage.test.tsx
+│   └── BoardHomePage.test.tsx
 ├── __tests__/
 │   └── App.test.tsx
 └── test/

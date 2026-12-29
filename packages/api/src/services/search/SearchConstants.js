@@ -171,7 +171,12 @@ const CHESS_MOVE_PATTERNS = [
   /^o-o$/, // Short castling
   /^[a-h]x[a-h][1-8]$/, // Captures: exd5, etc.
   /^[nbrqk]x[a-h][1-8]$/, // Piece captures: nxe5, etc.
+  /^[nbrqk][a-h1-8]x?[a-h][1-8]$/, // Which of two pieces: nbd2, r1xe2
+  /^[a-h](x[a-h])?[18]=[nbrq]$/, // Promotions: fxg1=n
 ];
+
+// The start of any of those, for the last move of a query still being typed.
+const PARTIAL_MOVE_PATTERN = /^([nbrqk][a-h1-8]?x?[a-h]?|[a-h]x?[a-h]?|o|o-|o-o-)$/;
 
 module.exports = {
   SEMANTIC_MAPPINGS,
@@ -182,5 +187,6 @@ module.exports = {
   QUERY_PATTERNS,
   FUSE_OPTIONS,
   ECO_CODE_PATTERN,
-  CHESS_MOVE_PATTERNS
+  CHESS_MOVE_PATTERNS,
+  PARTIAL_MOVE_PATTERN
 };

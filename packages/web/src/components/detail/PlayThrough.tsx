@@ -659,7 +659,7 @@ export default function PlayThrough({
           n >= 2
             ? `It's ${moveLabel(memPly, moves[memPly])}. Play it to continue.`
             : share >= 0.05
-              ? `${played.san} is played in ${pct(share)} of games at your level, but it's another line. Try again.`
+              ? `${played.san} is played in ${pct(share)} of games${level === 'all' ? '' : ' at your level'}, but it's another line. Try again.`
               : `${played.san} isn't this line. Try again.`
         );
         return false;

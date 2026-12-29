@@ -1,5 +1,6 @@
 import { describe, expect, test } from 'vitest';
-import { classifyPlan, parsePlan, type PlanReference } from '../planReferences';
+import { parsePlan, type PlanReference } from '../planReferences';
+import { classifyPlan } from '../planSide';
 
 const GIUOCO = 'r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R b KQkq - 0 5';
 const QGD = 'rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4';

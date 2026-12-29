@@ -37,7 +37,7 @@
         },
         {
           "key": "Content-Security-Policy-Report-Only",
-          "value": "default-src 'self'; script-src 'self' https://eu-assets.i.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://i.ytimg.com; connect-src 'self' https://eu.i.posthog.com https://eu-assets.i.posthog.com; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-8w/Rapl1Mzm5l83cKBbqG1eE2xnWg9oR2gm05ezVFwk=' https://eu-assets.i.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://i.ytimg.com; connect-src 'self' https://eu.i.posthog.com https://eu-assets.i.posthog.com; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
         }
       ]
     },
@@ -70,6 +70,15 @@
     },
     {
       "source": "/api/openings/semantic-search",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "s-maxage=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/api/openings/position/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

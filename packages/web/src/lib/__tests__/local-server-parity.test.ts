@@ -135,6 +135,11 @@ describe('local ranking matches the server it is standing in for', () => {
     expect(results.every((result) => result.searchScore === 1)).toBe(true);
   });
 
+  it('leads a run of moves with the opening it reaches', () => {
+    expect(localNames('e4 c5')[0]).toBe('Sicilian Defense');
+    expect(localNames('1. d4 Nf6 2. c4')[0]).toBe("King's Indian Defense");
+  });
+
   it('leads a move query with the most-played opening that starts with it', () => {
     expect(localNames('e4')[0]).toBe('Sicilian Defense');
     expect(localNames('d4')[0]).toBe("Queen's Gambit Declined");

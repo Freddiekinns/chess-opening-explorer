@@ -66,8 +66,7 @@ describe('search row parity between the blank and typing states', () => {
     );
   });
 
-  const renderBar = () =>
-    render(<SearchBar variant="landing" onSelect={() => {}} onSurprise={() => {}} />);
+  const renderBar = () => render(<SearchBar onSelect={() => {}} onSurprise={() => {}} />);
 
   it('renders the same row structure before and after typing', async () => {
     const user = userEvent.setup();

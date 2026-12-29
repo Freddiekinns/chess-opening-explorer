@@ -4,27 +4,31 @@ import { levelLabel } from '../../lib/styleProfile';
 import { FilterBar } from '../filters/FilterBar';
 import { FilterSheet } from '../filters/FilterSheet';
 import { Toast } from '../shared/Toast';
-import { useBrowse } from '../../hooks/useBrowse';
+import { useBrowse, type BrowseItem, type FacetKey } from '../../hooks/useBrowse';
 import { useIsMobile } from '../../hooks/useMediaQuery';
 import { useRepertoireToast } from '../../hooks/useRepertoireToast';
 import { formatWindow } from '../../lib/statsWindow';
+import { trackEvent } from '../../lib/analytics';
 import { levelPlayers } from '../../lib/lichessExplorer';
 import { levelEcho } from '../../lib/explorerStats';
 
 interface PopularOpeningsGridProps {
-  className?: string;
+  /** Out of sight, to be come back to: keeps its cards and filters. */
+  paused?: boolean;
+  /** Takes a plain click on a card; a new tab still gets its page. */
+  onOpen: (opening: BrowseItem) => void;
 }
 
 /**
- * The Discover grid. Items, the result count and the facet counts all come
+ * Every opening, as cards. Items, the result count and the facet counts all come
  * from one /api/openings/browse request, so the number on screen and the cards
  * under it cannot disagree — they used to come from two different fetches
  * (a popular list for the counts, popular-by-eco for the grid).
- *
- * The heading stays "Popular openings": the default sort is most played, so
- * the unfiltered view is exactly that.
  */
-export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({ className = '' }) => {
+export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
+  paused = false,
+  onOpen,
+}) => {
   const {
     items,
     facets,
@@ -39,10 +43,11 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({ classN
     band,
     setBand,
     setFacet,
+    prefetchFilters,
     clear,
     loadMore,
     retry,
-  } = useBrowse();
+  } = useBrowse({ paused });
 
   const isMobile = useIsMobile();
   const { isSaved, toggleWithToast, toast } = useRepertoireToast();
@@ -53,7 +58,10 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({ classN
     total,
     activeCount,
     loading,
-    onFacetChange: setFacet,
+    onFacetChange: (key: FacetKey, value: string | null) => {
+      trackEvent('browse_filter', { by: key });
+      setFacet(key, value);
+    },
     onClear: clear,
     band,
     onBandChange: setBand,
@@ -67,15 +75,20 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({ classN
     : undefined;
 
   return (
-    <section className={`popular-openings-section ${className}`}>
+    <section className="popular-openings-section main-grid">
       <div className="section-header">
-        <h2>{band ? `Popular with ${levelPlayers(band)}` : 'Popular openings'}</h2>
+        <h2>{band ? `Popular with ${levelPlayers(band)}` : 'All openings'}</h2>
         <p className="section-subtitle">
-          The most popular openings for every style of play, from classic variations to hypermodern
+          Every opening on the site. Narrow them down by level, style or family.
         </p>
       </div>
 
-      <div className="filters-container">
+      <div
+        className="filters-container"
+        onPointerEnter={prefetchFilters}
+        onPointerDown={prefetchFilters}
+        onFocus={prefetchFilters}
+      >
         {isMobile ? <FilterSheet {...controlProps} /> : <FilterBar {...controlProps} note={note} />}
       </div>
 
@@ -107,6 +120,7 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({ classN
                   })
                 }
                 className="opening-grid-item"
+                onOpen={() => onOpen(opening)}
               />
             ))}
           </div>

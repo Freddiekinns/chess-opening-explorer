@@ -19,6 +19,9 @@
 
 export interface RandomOpening {
   fen: string;
+  name?: string;
+  eco?: string;
+  moves?: string;
 }
 
 export async function fetchRandomOpening(): Promise<RandomOpening | null> {

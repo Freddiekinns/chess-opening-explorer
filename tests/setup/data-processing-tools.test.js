@@ -60,12 +60,9 @@ describe('Chess Opening Trainer Setup', () => {
   });
 
   test('should have React pages for current architecture', () => {
-    // Check for the current simplified two-page architecture
-    // The actual files are TypeScript files, not JSX
-    const landingPagePath = path.join(webPackagePath, 'src', 'pages', 'LandingPage.tsx');
-    const detailPagePath = path.join(webPackagePath, 'src', 'pages', 'OpeningDetailPage.tsx');
+    // One page draws the home page and every opening
+    const boardPagePath = path.join(webPackagePath, 'src', 'pages', 'BoardHomePage.tsx');
 
-    expect(fs.existsSync(landingPagePath)).toBe(true);
-    expect(fs.existsSync(detailPagePath)).toBe(true);
+    expect(fs.existsSync(boardPagePath)).toBe(true);
   });
 });

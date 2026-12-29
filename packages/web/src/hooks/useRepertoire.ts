@@ -26,6 +26,7 @@ export interface UseRepertoireReturn {
     eco: string;
     moves: string;
     complexity?: string;
+    color?: 'white' | 'black';
   }) => void;
   remove: (fen: string) => void;
   count: number;
@@ -115,7 +116,7 @@ export function useRepertoire(): UseRepertoireReturn {
   const isSaved = useCallback((fen: string) => savedFens.has(fen), [savedFens]);
 
   const toggle = useCallback(
-    (opening: { fen: string; name: string; eco: string; moves: string; complexity?: string }) => {
+    (opening: Omit<RepertoireEntry, 'savedAt'>) => {
       const next = repertoire.some((entry) => entry.fen === opening.fen)
         ? repertoire.filter((entry) => entry.fen !== opening.fen)
         : [{ ...opening, savedAt: Date.now() }, ...repertoire];

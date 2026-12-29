@@ -32,4 +32,13 @@ describe('ResultBar', () => {
 
     expect(screen.queryByText('White 31%')).not.toBeInTheDocument();
   });
+
+  it('fills the track when rounding leaves the labels short of 100', () => {
+    const { container } = render(<ResultBar stats={{ white: 56, draw: 3, black: 40 }} />);
+    const widths = [...container.querySelectorAll<HTMLElement>('[data-segment]')].map((el) =>
+      parseFloat(el.style.width)
+    );
+    expect(widths.reduce((sum, width) => sum + width)).toBeCloseTo(100);
+    expect(screen.getByText('White 56%')).toBeInTheDocument();
+  });
 });

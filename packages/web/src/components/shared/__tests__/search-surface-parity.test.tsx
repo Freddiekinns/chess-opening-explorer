@@ -1,3 +1,4 @@
+import { SEARCH_HINT } from '../../../lib/searchQuery';
 /**
  * Guard: the three search surfaces ask the same question and give the same
  * answer, in the same time.
@@ -95,7 +96,7 @@ const surfaces = [
           <TopBar />
         </MemoryRouter>
       ),
-    field: () => screen.getByPlaceholderText('Search openings...'),
+    field: () => screen.getByPlaceholderText('Find an opening'),
   },
   {
     name: 'mobile overlay',
@@ -105,7 +106,7 @@ const surfaces = [
           <SearchOverlay open onClose={vi.fn()} />
         </MemoryRouter>
       ),
-    field: () => screen.getByPlaceholderText('Search openings...'),
+    field: () => screen.getByPlaceholderText(SEARCH_HINT),
   },
 ];
 
@@ -349,7 +350,7 @@ describe('search surface parity', () => {
       </MemoryRouter>
     );
 
-    await user.type(screen.getByPlaceholderText('Search openings...'), 'sicilian');
+    await user.type(screen.getByPlaceholderText(SEARCH_HINT), 'sicilian');
     await waitFor(() => expect(screen.getByText('Sicilian Dragon')).toBeInTheDocument());
 
     const rows = screen.getAllByRole('listitem');

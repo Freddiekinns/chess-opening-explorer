@@ -40,7 +40,7 @@
   display: flex;
   justify-content: space-between;
   gap: var(--space-2);
-  font-size: var(--text-2xs);
+  font-size: var(--result-label-size, var(--text-2xs));
   font-weight: var(--font-weight-medium);
   white-space: nowrap;
 }

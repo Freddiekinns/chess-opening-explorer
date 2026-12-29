@@ -15,7 +15,7 @@ test.describe('landing page mobile layout', () => {
   }) => {
     await page.goto('/');
 
-    await expect(page.getByRole('heading', { name: 'Popular openings' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'All openings' })).toBeVisible();
 
     const firstBoardWrapper = page.locator('.openings-grid .card-board-wrapper').first();
     await expect(firstBoardWrapper).toBeVisible();
@@ -41,7 +41,7 @@ test.describe('landing page mobile layout', () => {
 
     const bottomNav = page
       .getByRole('navigation')
-      .filter({ has: page.getByRole('link', { name: 'Discover' }) })
+      .filter({ has: page.getByRole('link', { name: 'Explore' }) })
       .last();
 
     await expect(bottomNav).toBeVisible();

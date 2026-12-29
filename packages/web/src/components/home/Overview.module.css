@@ -51,6 +51,12 @@ button.overview {
   background: none;
 }
 
+@media (min-width: 768px) {
+  .overview {
+    margin-top: var(--space-4);
+  }
+}
+
 @media (max-width: 767px) {
   .text {
     max-height: 48px;

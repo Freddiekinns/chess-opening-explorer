@@ -63,3 +63,16 @@
   margin: var(--space-2) 0 0;
   font-size: var(--text-sm);
 }
+
+/* A phone needs the height for the next moves. */
+@media (min-width: 768px) {
+  .results,
+  .none {
+    padding: var(--space-6) 0 var(--space-4);
+  }
+
+  .bar {
+    gap: var(--space-2);
+    margin-top: var(--space-3);
+  }
+}

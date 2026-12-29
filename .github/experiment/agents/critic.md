@@ -29,6 +29,12 @@ Written night 11, after the third time the same brief was written (nights 8, 10,
      that is the top problem, above any data or layout issue. (Added
      2026-12-21: the owner killed #276 for this in ten seconds, after this
      brief had passed it.)
+  6. **The "did I ask for this?" check.** Walk it as a learner who knows only
+     what the screen has said. At each step: do they know what is about to
+     happen, why this line and not another, and did they get to choose where
+     there was a real choice? Picking for them without saying so ranks with
+     "nowhere to go". (Added 2026-12-29: on the Sicilian, practice went on into
+     a line the owner hadn't chosen.)
 - **What it returns (under 600 words):** a ranked list of problems, each with
   its evidence (the command or record) and the smallest fix; then what holds up;
   then the one objection the owner is most likely to raise first.

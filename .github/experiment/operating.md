@@ -112,7 +112,11 @@ in the Cost line.
      give them, and where can they go next? "Nothing new" or "nowhere" is a
      failure, fixed or killed before the owner sees it. (#276, killed by the
      owner 2026-12-21: "there's nowhere to go afterwards", which neither
-     review had asked.)
+     review had asked.) They also answer **the "did I ask for this?" check**:
+     at each step, does the learner know what is about to happen, why this
+     and not something else, and did they get to choose where there was a real
+     choice? A step that picks for them without saying so is a failure too.
+     (Practice on the Sicilian, owner 2026-12-29: `questions.md`.)
   4. **Release PR** behind a flag, opened only after the cold tester and the
      code reviewer have passed it.
   5. **Switch PR,** a one-line change to the flag's default.

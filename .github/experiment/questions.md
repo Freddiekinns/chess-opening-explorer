@@ -23,6 +23,44 @@ footer, so by the charter it is evidence and not an owner decision.
 
 ## Decided
 
+- **[local] 2026-12-29 — practice must not walk people into a line they didn't
+  choose. Next for the team, ahead of new ideas.** The owner tried practice on
+  the Sicilian on the new pages.
+  - **In the owner's words** (dictated, lightly edited): "It kind of feels a bit
+    weird because it doesn't tell you that it's going to do that. You're in the
+    Sicilian, it's good practice, and it would be nice if it gave you some
+    options: the most popular Sicilian lines, would you like to do the Najdorf,
+    or the Taimanov, or the Accelerated Dragon, or whatever it might be. Give me
+    some options to choose from. But just automatically going into a random
+    line, it's like, what is this?"
+  - **Also from the owner:** the experiment needs to be aware of this, and to
+    reflect on how what it builds actually works as UX and UI.
+  - **What happens today (checked in the code by the session).** #312 is live
+    since 2026-12-29. `packages/web/src/lib/practiceLine.ts` carries a short
+    opening on with the most played moves until the learner has made four. From
+    1.e4 c5 it plays on to 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6, and nothing says the
+    Sicilian ended at move 1 or that the rest was picked for you. So this is
+    live, and not caused by #311, which only asks once that line is over.
+  - **It repeats the 2026-12-24 feedback on #309:** make clear what comes next,
+    and maybe give a choice. #311 answered that at the end of the line. The
+    choice is missing where the opening itself ends, or before practice starts.
+  - **Where #311 and #317 are.** The session moved #311 onto the new pages (its
+    description has the details); it is green, off and not merged. #317
+    conflicts. #310 is merged. The owner has not said to merge or drop #311.
+  - **Suggestions from the session, not owner decisions:**
+    - Hold #311 and #317 until the start of practice is settled, then make the
+      two one design: the same choices, offered where the opening ends.
+    - Show the owner phone and computer mock-ups with real data for two or three
+      ways of asking, before building (`AGENTS.md`, "Settle a new visual
+      surface"). Cover an opening with many well-known lines (the Sicilian), one
+      with few, and a deep page that needs no choice.
+    - `/api/openings/practice-ways` on #311 offers only the level's most played
+      replies, so it won't list the Najdorf, Taimanov and Accelerated Dragon
+      from 1.e4 c5. Named lines people know need another source, such as the
+      most played named openings under this one.
+    - Which side chooses matters: the Najdorf is Black's choice, the Alapin
+      White's.
+
 - **[local] 2026-12-23 — the move explorer is under way, outside the
   experiment.** The owner asked for the experiment to be told about it. It is a
   page of its own with a playable board, where the site's content follows the

@@ -562,7 +562,7 @@ test.describe('tablet', () => {
     expect(await overflow(page)).toBeLessThanOrEqual(0);
     await expect(page.getByRole('link', { name: /Italian Game/ })).toBeVisible();
     await page.getByRole('button', { name: 'Gambits' }).tap();
-    await expect(page.getByRole('link', { name: /King's Gambit/ })).toBeVisible();
+    await expect(page.getByRole('link', { name: /Vienna Gambit/ })).toBeVisible();
     await expect(page.getByRole('link', { name: /Italian Game/ })).toBeHidden();
     expect(await page.locator('a[href^="/opening/"]').count()).toBeGreaterThanOrEqual(15);
   });

@@ -75,7 +75,7 @@ export const PICK_KINDS: PickKind[] = [
     blurb: 'Give up a pawn to attack sooner. Some are risky.',
     style: 'gambit',
     lines: {
-      white: [['e4 e5 f4'], ['e4 e5 Nf3 Nc6 d4 exd4 Bc4']],
+      white: [['e4 e5 Nc3 Nf6 f4'], ['e4 e5 Nf3 Nc6 d4 exd4 Bc4']],
       e4: [['e4 e5 Nf3 Nf6 Nxe5 Nc6', 'Stafford Gambit'], ['e4 e5 Nf3 d5']],
       d4: [['d4 Nf6 c4 c5 d5 b5'], ['d4 e5']],
     },

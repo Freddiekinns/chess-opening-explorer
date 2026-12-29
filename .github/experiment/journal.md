@@ -3,6 +3,40 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 16 — 2026-12-29 — #311 ready to merge, with its switch (#317); two live faults fixed in #310
+Tag: deliver
+Plan: no owner answer by Monday, so do the defaults of Q5, Q6 and Q9: a cold tester on
+a built copy of #311, fixes, out of draft, the switch PR. Would change my mind: the
+tester not seeing that the line had ended.
+Did:
+- **Cold tester** (built copy, four sizes): the end and the choices are clear; practice
+  never jumped back to Watch. It found two faults that are **live today**:
+  - on wide screens keyboard focus fell to the page at every Watch stop, because the
+    panel holding it is empty and hidden there. Failing test first, then fixed;
+  - at 768 wide "Watch the line" was below the screen. Both boards now stop at 560 px
+    under 1024 wide. A mid-line stop can still need a short scroll.
+- Both went into **#310**, merged into #311 too, so the order doesn't matter.
+- That put the opening page over its size limit, so #311's choices load on demand:
+  253.9 kB, from 255.1.
+- **Code review** of tonight's diff: no product fault; the on-demand load made the
+  end-of-line tests a race. Fixed. `build:vercel`, web (1,050) and backend suites pass,
+  except the sqlite3 suite.
+- **#317** switches it on; the web suite passes with it on.
+- Checked **#312** (owner's new home page, #304): conflicts with #311 only in
+  `openings.routes.js`. Its practice passes no `onward`, so it won't offer the choices.
+Found, not fixed: "press Tab to type the move" takes two Tabs (the first is the side
+switch); the same 3...Nf6 leads to different lines from two Italian pages; of the 300
+most played short pages, 37 (White) and 28 (Black) have no way on, 89 and 116 only one.
+Killed / promoted: 39 to production build. Q5's ask dropped.
+Decided: the tablet board is smaller on every opening page, on merging #310.
+Mistake: committed a `node_modules` link to #317's branch; a second commit removes it.
+Asked / told the owner: [message](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8170558463).
+Next: see `brief.md`.
+Stopped because: what is left on 39 is the owner's; exploring gets its own night.
+Installed in the container: npm ci --ignore-scripts in `../ob`, nothing committed.
+Cost: from 01:00 UTC, main calls ~35; subagents 4 (~240 k tokens: Sonnet tester, Opus
+reviewer, Haiku verifier twice); builds 4 (#310, #311, #317 twice), over the usual two.
+
 ## Night 15 — 2026-12-26 — #311 reviewed: a false line fixed, three losing moves out; weekly report
 Tag: deliver
 Plan: no owner comment since 12-25. Code review and the critic's re-read of #311,

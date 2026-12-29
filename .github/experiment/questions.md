@@ -9,23 +9,12 @@ and linking it. Round 1's questions are in
 
 ## Open
 
-- **5. 2026-12-09 — learners' own words from a local session.** Reddit, the
-  Lichess forum and Chess.com refuse the cloud (`research/08`). Ask: 10–20
-  club-player threads saved into `research/`. Meanwhile: the Hacker News
-  quotes are weighed as thin. If there's no answer by Monday 2026-12-28,
-  I'll drop the ask and lean on PostHog and hands-on product tests instead.
+None.
 
-- **6. 2026-12-18 — #284, engine verdicts: data now, or with its first
-  feature?** It stays draft meanwhile. If there's no answer by Monday
-  2026-12-28, I'll keep it draft until a feature uses it, and close it if
-  none has by phase 2's end.
-
-- **9. 2026-12-25 — phone test of #311, the end of the line (`?lab=lineend`).**
-  Is it clear the line has ended, and do you want to press a choice? Replaces 7
-  and 8. If there's no answer by Monday 2026-12-28, I'll put it through code
-  review and make it release-ready behind its flag. (Code review done 2026-12-26; what
-  is left is a cold tester on the final build and the switch PR.) Merging and switching on stay
-  with the owner.
+Defaults done on 2026-12-29, with no owner answer by Monday 2026-12-28 (the
+team's calls, not the owner's): **5** (learners' own words), the ask is dropped;
+**6** (#284, engine verdicts), it stays draft and closes if no feature uses it by
+phase 2's end; **9** (phone test of #311), it is release-ready behind its flag.
 
 7 and 8 (phone tests of #306 and #309) are withdrawn: both PRs are closed for
 #311. Feedback on them was posted on 2026-12-24

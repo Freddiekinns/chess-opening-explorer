@@ -150,6 +150,33 @@ describe('SearchOverlay', () => {
     expect(screen.getByRole('button', { name: /Repertoire Opening 0/ })).toHaveTextContent('Saved');
   });
 
+  test('Enter waits for the query in the box, not the list the last one left', async () => {
+    const user = userEvent.setup();
+    const found: Record<string, object> = {
+      al: { fen: 'old-fen', name: 'Alekhine Defense', eco: 'B02', moves: '1. e4 Nf6' },
+      alxq: { fen: 'new-fen', name: 'Rare Line', eco: 'A00', moves: '1. a3' },
+    };
+    let answer = () => {};
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (url: string) => {
+        const q = new URL(url, 'http://x').searchParams.get('q');
+        if (q === 'alxq') await new Promise<void>((resolve) => (answer = resolve));
+        return { ok: true, json: async () => ({ success: true, data: q ? [found[q]] : [] }) };
+      })
+    );
+    renderOverlay();
+    const box = screen.getByPlaceholderText('Search openings...');
+    await user.type(box, 'al');
+    await screen.findByText('Alekhine Defense');
+    await user.type(box, 'xq{Enter}');
+    expect(navigateMock).not.toHaveBeenCalled();
+    await waitFor(() => expect(fetch).toHaveBeenCalledWith(expect.stringContaining('q=alxq')));
+    await act(async () => answer());
+    await waitFor(() => expect(navigateMock).toHaveBeenCalledWith('/opening/new-fen'));
+    expect(navigateMock).toHaveBeenCalledOnce();
+  });
+
   test('shows the no-results hint when the search comes back empty', async () => {
     const user = userEvent.setup();
     vi.stubGlobal(

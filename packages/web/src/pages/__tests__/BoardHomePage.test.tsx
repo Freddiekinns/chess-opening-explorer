@@ -13,15 +13,22 @@ vi.mock('../../components/detail/PlayThrough', () => ({
   default: (props: Record<string, unknown>) => {
     practice(props);
     return (
-      <button type="button" onClick={props.onClose as () => void}>
-        Close practice
-      </button>
+      <>
+        <button type="button" onClick={props.onClose as () => void}>
+          Close practice
+        </button>
+        <button type="button" onClick={props.onPlans as () => void}>
+          Read the plans
+        </button>
+      </>
     );
   },
 }));
 
 import { Chess } from 'chess.js';
 import { openingPath } from '../../lib/boardLine';
+import { SEARCH_HINT } from '../../lib/searchQuery';
+import { chooseScript } from '../../../vite-plugins/homeShell';
 import BoardHomePage from '../BoardHomePage';
 
 const require = createRequire(import.meta.url);
@@ -327,7 +334,80 @@ describe('ways in', () => {
   });
 });
 
+it('leaves a filtered list as it was while an opening is up', async () => {
+  const router = visit('/?style=sharp');
+  const link = await screen.findByRole('link', { name: 'Scandinavian Defense' });
+  const browsed = () => asked.filter((url) => url.includes('/browse'));
+  expect(browsed()).toHaveLength(1);
+  fireEvent.click(link);
+  await heading('Scandinavian Defense');
+  await router.navigate(-1);
+  await heading('Find an opening to explore');
+  expect(address(router)).toBe('/');
+  // Asked again, it would come back as page one, without what Load more added.
+  expect(browsed()).toHaveLength(1);
+});
+
+/** What index.html holds until the app starts: vite-plugins/homeShell.ts. */
+describe('what was done before the app started', () => {
+  const drawn = (html: string) => {
+    new Function(chooseScript.source)();
+    const shell = document.body.appendChild(document.createElement('div'));
+    shell.className = 'shell-desktop';
+    shell.innerHTML = html;
+    return shell;
+  };
+  const BOX = `<input placeholder="${SEARCH_HINT}">`;
+
+  it('keeps what was typed, and the place in the box', async () => {
+    const shell = drawn(BOX);
+    const early = shell.querySelector('input')!;
+    fireEvent.focusIn(early);
+    fireEvent.input(early, { target: { value: 'sicil' } });
+    shell.remove();
+    visit();
+    const box = screen.getByPlaceholderText(SEARCH_HINT);
+    await waitFor(() => expect(box).toHaveValue('sicil'));
+    expect(box).toHaveFocus();
+  });
+
+  it('presses the last button pressed', async () => {
+    const shell = drawn('<button>Solid</button><button>Gambits</button>');
+    shell.querySelectorAll('button').forEach((button) => fireEvent.click(button));
+    shell.remove();
+    visit();
+    expect(await screen.findByRole('button', { name: 'Gambits' })).toHaveAttribute(
+      'aria-pressed',
+      'true'
+    );
+  });
+
+  it('presses nothing when nothing was', () => {
+    drawn(BOX).remove();
+    visit();
+    expect(screen.getByPlaceholderText(SEARCH_HINT)).not.toHaveFocus();
+  });
+});
+
 describe('an opening on the board', () => {
+  it('makes a queen of a pawn that reaches the end', async () => {
+    visit('/#e4-d5-exd5-c6-dxc6-a6-cxb7-h6-white');
+    const board = await screen.findByTestId('explorer-board');
+    await waitFor(() =>
+      expect(document.querySelector('[aria-current=step]')).toHaveTextContent('h6')
+    );
+    board.getBoundingClientRect = () => ({ left: 0, top: 0, width: 800, height: 800 }) as DOMRect;
+    const tap = (clientX: number, clientY: number) => {
+      fireEvent.pointerDown(board, { clientX, clientY, button: 0, pointerId: 1 });
+      fireEvent.pointerUp(board, { clientX, clientY, button: 0, pointerId: 1 });
+    };
+    tap(150, 150); // b7
+    tap(50, 50); // a8
+    await waitFor(() =>
+      expect(document.querySelector('[aria-current=step]')).toHaveTextContent('bxa8=Q')
+    );
+  });
+
   it('saves to the repertoire, which then heads the home page', async () => {
     const router = visit('/#e4-c5-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
@@ -653,6 +733,28 @@ describe('on a phone', () => {
     expect(await screen.findByRole('heading', { level: 2, name: /to move$/ })).toBeVisible();
     expect(await screen.findByRole('heading', { level: 2, name: 'Common plans' })).toBeVisible();
     expect(screen.getByRole('button', { name: 'Practice' })).toBeVisible();
+  });
+
+  it('goes from practice to the plans, further down the page', async () => {
+    visit(page('e4 e5 Nf3 Nc6 Bc4'));
+    fireEvent.click(await screen.findByRole('button', { name: 'Practice' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Read the plans' }));
+    const plans = await screen.findByRole('heading', { level: 2, name: 'Common plans' });
+    const section = plans.closest('[data-section="plans"]');
+    await waitFor(() => expect(section).toHaveFocus());
+    expect(vi.mocked(Element.prototype.scrollIntoView).mock.contexts).toContain(section);
+  });
+
+  it('opens a shared tab at its section, whatever order the moves came in', async () => {
+    const opening = page('e4 e6 d4');
+    const router = visit(`${opening}#d4-e6-e4-white-videos`);
+    await heading(/Normal Variation/);
+    await waitFor(() => expect(address(router)).toBe(`${opening}#videos`));
+    await waitFor(() =>
+      expect(vi.mocked(Element.prototype.scrollIntoView).mock.contexts).toContain(
+        document.querySelector('[data-section="videos"]')
+      )
+    );
   });
 
   it('says a move left the book, as a computer does, and what to play instead', async () => {

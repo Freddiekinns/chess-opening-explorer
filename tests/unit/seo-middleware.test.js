@@ -76,6 +76,8 @@ const AMAR_FEN = 'rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 1 1';
 // Same first four FEN fields as AMAR_FEN — the same board, reached by a
 // different move order. This is the only kind of duplicate in the corpus.
 const DUPLICATE_FEN = 'rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 3 2';
+// The same board again, under a name and a description of its own, as 263 are.
+const RENAMED_FEN = 'rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 5 3';
 const NO_STATS_FEN = 'rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R w KQkq - 0 8';
 // Two different positions that share a name, as 2,071 real pages do.
 const SHARED_A = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1';
@@ -98,6 +100,7 @@ const SHARD = {
   [AMAR_FEN]: ['Amar Opening', 'A00', '1. Nh3', DESCRIPTION, 1533432, 0.4284, 0.0498, 0.5216, null, null, [[SHARED_A, "King's Pawn Game"]], [[SHARED_B, 'Paris Gambit'], [DUPLICATE_FEN, 'Amar Gambit']]], // prettier-ignore
   [NO_STATS_FEN]: ['Quiet Line', 'A00', '1. Nh3 e5', 'A sideline with no recorded games.'],
   [DUPLICATE_FEN]: ['Amar Opening', 'A00', '1. Nh3', DESCRIPTION, 12, 0.5, 0.1, 0.4, AMAR_FEN],
+  [RENAMED_FEN]: ['Paris Opening', 'A00', '1. Nf3 Nf6 2. Ng1 Ng8 3. Nh3', 'The other record of this board.', 12, 0.5, 0.1, 0.4, AMAR_FEN], // prettier-ignore
   [SHARED_A]: ["King's Pawn Game", 'C20', '1. e4', 'The most played first move.', 3778178876, 0.5, 0.05, 0.45, null, 1], // prettier-ignore
   [SHARED_B]: ["King's Pawn Game", 'C20', '1. e4 e5', 'Black answers in kind.', 1501326875, 0.5, 0.05, 0.45, null, 1], // prettier-ignore
   [XSS_FEN]: ['Nasty Line', 'A00', '1. h4', 'A sideline.', 5, 0.5, 0.1, 0.4, null, null, [], [['f', '<script>alert(1)</script>']]], // prettier-ignore
@@ -616,6 +619,26 @@ describe('SEO middleware — route preloads', () => {
     expect(html).toContain(
       `<link rel="preload" as="fetch" crossorigin href="/api/openings/page/${encodeURIComponent(AMAR_FEN)}" data-route-preload>`
     );
+  });
+
+  // The board's page looks an opening up by its board, so it describes the
+  // record that owns it. React adds its description beside this one.
+  it('describes a second address as the page there will', async () => {
+    const own = await (await get(openingUrl(RENAMED_FEN))).text();
+    expect(own).toContain('<title>Paris Opening');
+    expect(own).toContain('The other record of this board.');
+
+    middleware = loadMiddleware();
+    indexHtml = indexHtml.replace(
+      JSON.stringify(files),
+      JSON.stringify({ ...files, positions: '/assets/data-abc' })
+    );
+    const board = await (await get(openingUrl(RENAMED_FEN))).text();
+    expect(board).toContain('<title>Amar Opening');
+    expect(board).toContain('The Amar Opening is a highly unorthodox');
+    expect(board).not.toContain('Paris Opening');
+    expect(board).not.toContain('The other record of this board.');
+    expect(board).toContain(`href="https://openingbook.xyz${openingUrl(AMAR_FEN)}"`);
   });
 
   it('asks for no data on an opening that does not exist', async () => {

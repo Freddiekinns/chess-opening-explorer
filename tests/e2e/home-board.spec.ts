@@ -22,6 +22,34 @@ const share = async (page: Page) => {
 const overflow = (page: Page) =>
   page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 
+/** Owner, 2026-12-29: with something saved, everything on that tab sat higher. */
+const staysPut = async (page: Page, sizes: { width: number; height: number }[]) => {
+  await page.addInitScript(() => {
+    const saved = ['Sicilian Defense: Najdorf Variation', 'French Defense'].map((name, n) => ({
+      fen: `rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 ${n + 2}`,
+      name,
+      eco: 'C00',
+      moves: '1. e4 e6',
+      savedAt: n,
+    }));
+    localStorage.setItem('chess-repertoire', JSON.stringify(saved));
+  });
+  const tops = async (tab: string) => {
+    const button = page.getByRole('button', { name: tab, exact: true });
+    await button.click();
+    const tile = page.getByRole('region', { name: tab, exact: true }).locator('a > div').first();
+    const at = [button, tile, page.getByRole('button', { name: /^Browse all/ })];
+    return Promise.all(at.map(async (it) => Math.round((await it.boundingBox())!.y)));
+  };
+  for (const size of sizes) {
+    await page.setViewportSize(size);
+    await page.goto(HOME);
+    const kind = await tops('Classical');
+    expect(await tops('Your repertoire'), `${size.width} wide`).toEqual(kind);
+    expect(await tops('Gambits'), `${size.width} wide`).toEqual(kind);
+  }
+};
+
 test.beforeEach(async ({ page }) => {
   await mockApiRoutes(page);
 });
@@ -80,34 +108,11 @@ test.describe('desktop', () => {
     await expect(bar.getByText('French Defense').first()).toBeVisible();
   });
 
-  // Owner, 2026-12-29: with something saved, everything on that tab sat higher.
   test('nothing moves between your repertoire and the kinds of opening', async ({ page }) => {
-    await page.addInitScript(() => {
-      const saved = ['Sicilian Defense: Najdorf Variation', 'French Defense'].map((name, n) => ({
-        fen: `rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 ${n + 2}`,
-        name,
-        eco: 'C00',
-        moves: '1. e4 e6',
-        savedAt: n,
-      }));
-      localStorage.setItem('chess-repertoire', JSON.stringify(saved));
-    });
-    const tops = async (tab: string) => {
-      await page.getByRole('button', { name: tab, exact: true }).click();
-      const shown = page.getByRole('region', { name: tab, exact: true });
-      const at = [
-        page.getByRole('button', { name: tab, exact: true }),
-        shown.locator('a > div').first(),
-        page.getByRole('button', { name: /^Browse all/ }),
-      ];
-      return Promise.all(at.map(async (it) => Math.round((await it.boundingBox())!.y)));
-    };
-    for (const width of [1440, 1024]) {
-      await page.setViewportSize({ width, height: 900 });
-      await page.goto(HOME);
-      const kind = await tops('Classical');
-      expect(await tops('Your repertoire')).toEqual(kind);
-    }
+    await staysPut(page, [
+      { width: 1440, height: 900 },
+      { width: 1024, height: 900 },
+    ]);
   });
 
   test('saying an opening is saved leaves Practice clear', async ({ page }) => {
@@ -454,6 +459,13 @@ test.describe('phone', () => {
     await page.getByRole('navigation').last().getByRole('link', { name: 'Explore' }).tap();
     await expect(search).toBeHidden();
     await expect(opening(page, 'Find an opening to explore')).toBeVisible();
+  });
+
+  test('nothing moves between your repertoire and the kinds of opening', async ({ page }) => {
+    await staysPut(page, [
+      { width: 390, height: 844 },
+      { width: 375, height: 667 },
+    ]);
   });
 
   test('long saved names leave room for every way on', async ({ page }) => {

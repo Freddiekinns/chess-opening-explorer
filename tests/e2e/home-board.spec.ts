@@ -290,6 +290,28 @@ test.describe('phone', () => {
     expect(await overflow(page)).toBeLessThanOrEqual(0);
   });
 
+  // Owner, 2026-12-29.
+  test('Start again clears the board, from a row that fits, and Back undoes it', async ({
+    page,
+  }) => {
+    for (const width of [360, 375, 390, 414]) {
+      await page.setViewportSize({ width, height: 700 });
+      await page.goto(at(VIENNA));
+      const again = page.getByRole('button', { name: 'Start again' });
+      const from = (await again.boundingBox())!;
+      const arrows = (await page.getByRole('button', { name: 'Show arrows' }).boundingBox())!;
+      expect(from.x + from.width).toBeLessThan(arrows.x);
+      expect(Math.abs(from.y + from.height / 2 - (arrows.y + arrows.height / 2))).toBeLessThan(2);
+      expect(await overflow(page)).toBeLessThanOrEqual(0);
+      await again.tap();
+      await expect(opening(page, 'Play moves on the board')).toBeVisible();
+      await expect(board(page)).toBeInViewport({ ratio: 1 });
+      await expect(again).toHaveCount(0);
+      await page.goBack();
+      await expect(opening(page, 'Vienna Game: Vienna Gambit')).toBeVisible();
+    }
+  });
+
   test('practice opens where the board is, and closes on the opening', async ({ page }) => {
     await page.goto(at(VIENNA));
     await expect(opening(page, 'Vienna Game: Vienna Gambit')).toBeVisible();

@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
  * needs `?lab=lineend` or a `*.vercel.app` preview; switching it on is a
  * one-line PR the owner merges.
  */
-export const LINE_END_ON = false;
+export const LINE_END_ON = true;
 
 /** A named line that practice can go on into (`/api/openings/practice-ways`). */
 export interface WayOn {

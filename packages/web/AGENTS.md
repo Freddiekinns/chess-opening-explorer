@@ -247,7 +247,7 @@ extra puzzles), `playthrough_abandon` (`{ stage, of }`, `of` the line's length
 in plies), `playthrough_played` (`{ moves }`, the line played through from
 memory, once a session) and `playthrough_next` (`{ kind, rank }` when it comes
 from the line's end), so `practice_*` keeps meaning "played the line once".
-Behind `LINE_END_ON` (`?lab=lineend`), practice stops at the end of the line and
+Since `LINE_END_ON` was switched on, practice stops at the end of the line and
 offers the ways on, with the test as one of them: leaving from there sends no
 abandon, and most sessions end without a `playthrough_complete`. Leaving later,
 from the puzzles or a second go, still sends one: an abandon counts as giving up

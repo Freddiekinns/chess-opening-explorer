@@ -18,8 +18,8 @@ its browser here; read CI's. Runs can't re-run CI (403). To walk a built copy:
 
 ## First move (next run: Wednesday 2026-12-30 01:00 UTC)
 
-1. Read the owner's answers on #249, #310, #311, #317. Check the CI of #310 and #311;
-   fix anything red. #317 gets its CI once it is retargeted to `main`.
+1. Read the owner's answers on #249, #310, #311, #317. CI is green on #310 and
+   #311 (12-29, e2e included). #317 gets its CI once it is retargeted to `main`.
 2. **Explore night**, the week's first. Start from idea 40 (say why, at the stop): three
    cold testers have now asked for it. Test its killer first: do the page's plans map
    to single moves? Widen too, with two of the ways in `operating.md`.

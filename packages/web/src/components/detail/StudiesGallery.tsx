@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import { ShowMore } from '../shared/ShowMore';
 import styles from './StudiesGallery.module.css';
 
 // Types matching `courses` in the /api/openings/page/:fen payload (schema v2)
@@ -27,6 +28,9 @@ interface StudiesGalleryProps {
   openingName: string;
   /** A family shelf: each study's badge describes its match to another position. */
   fromFamily?: boolean;
+  /** The board's page: flat rows, this many of them before "Show more", which
+   *  folds away again. */
+  rows?: number;
 }
 
 const INITIAL_DISPLAY_COUNT = 5;
@@ -79,15 +83,46 @@ const StudyCard: React.FC<{ study: Study; fromFamily: boolean }> = ({ study, fro
   </div>
 );
 
+/** The whole row is the way in, and the chapter it opens is named on it. */
+const StudyRow: React.FC<{ study: Study }> = ({ study }) => {
+  const chapter = (study.chapter_title ?? '').replace(/^#\s*/, '');
+  return (
+    <a
+      href={study.chapter_url || study.study_url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={styles.studyRow}
+    >
+      <strong>{study.study_title}</strong>
+      {chapter && chapter !== study.study_title && <span>{chapter}</span>}
+      <span>{study.author} on Lichess</span>
+    </a>
+  );
+};
+
 const StudiesGallery: React.FC<StudiesGalleryProps> = ({
   studies,
   openingName: _openingName,
   fromFamily = false,
+  rows,
 }) => {
   const [showAll, setShowAll] = useState(false);
 
   if (!studies || studies.length === 0) {
     return null;
+  }
+
+  if (rows) {
+    return (
+      <div>
+        {(showAll ? studies : studies.slice(0, rows)).map((study, index) => (
+          <StudyRow key={`${study.study_url}-${index}`} study={study} />
+        ))}
+        {studies.length > rows && (
+          <ShowMore all={showAll} more={studies.length - rows} onChange={setShowAll} />
+        )}
+      </div>
+    );
   }
 
   const hasMore = studies.length > INITIAL_DISPLAY_COUNT;

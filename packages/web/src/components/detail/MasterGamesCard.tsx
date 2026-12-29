@@ -37,7 +37,7 @@ function resultText(winner: 'white' | 'black' | null): string {
   return '½–½';
 }
 
-const GameList: React.FC<{ games: ExplorerTopGame[] }> = ({ games }) => (
+export const GameList: React.FC<{ games: ExplorerTopGame[] }> = ({ games }) => (
   <ul className={styles.list}>
     {games.map((game) => (
       <li key={game.id}>
@@ -60,14 +60,11 @@ const GameList: React.FC<{ games: ExplorerTopGame[] }> = ({ games }) => (
   </ul>
 );
 
-export const MasterGamesCard: React.FC<MasterGamesCardProps> = ({ fen, variant = 'card' }) => {
-  const [games, setGames] = useState<ExplorerTopGame[]>([]);
-  const [expanded, setExpanded] = useState(false);
+/** Whether an element has come near the screen yet. */
+export function useInView(ref: React.RefObject<HTMLElement | null>): boolean {
   const [inView, setInView] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
-
   useEffect(() => {
-    const el = containerRef.current;
+    const el = ref.current;
     if (!el || typeof IntersectionObserver === 'undefined') {
       setInView(true);
       return;
@@ -83,30 +80,41 @@ export const MasterGamesCard: React.FC<MasterGamesCardProps> = ({ fen, variant =
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [ref]);
+  return inView;
+}
 
-  // A new position must never show the previous position's games.
+/** The games for one position, null until they are here: never the last one's. */
+export function useMasterGames(fen: string, wanted: boolean) {
+  const [answer, setAnswer] = useState<{ fen: string; games: ExplorerTopGame[] } | null>(null);
   useEffect(() => {
-    setGames([]);
-    setExpanded(false);
-  }, [fen]);
-
-  useEffect(() => {
-    if (!inView || !fen) return;
+    if (!wanted || !fen) return;
     let alive = true;
     (async () => {
+      let games: ExplorerTopGame[] = [];
       try {
         const masters = await fetchExplorer(fen, 'masters');
-        if (alive) setGames(rankNotableGames(masters.topGames, RANKED_CAP));
+        games = rankNotableGames(masters.topGames, RANKED_CAP);
       } catch {
-        // Sparse positions and failed fetches look the same here: no card.
+        // Sparse positions and failed fetches look the same here: no games.
         // Band failures are already beaconed by useExplorerQuery.
       }
+      if (alive) setAnswer({ fen, games });
     })();
     return () => {
       alive = false;
     };
-  }, [inView, fen]);
+  }, [wanted, fen]);
+  return answer?.fen === fen ? answer.games : null;
+}
+
+export const MasterGamesCard: React.FC<MasterGamesCardProps> = ({ fen, variant = 'card' }) => {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const found = useMasterGames(fen, useInView(containerRef));
+  const games = found ?? [];
+  const [expandedFen, setExpandedFen] = useState<string | null>(null);
+  const expanded = expandedFen === fen;
+  const setExpanded = (next: boolean) => setExpandedFen(next ? fen : null);
 
   // Nothing to show yet — but the observer still needs a target, or the
   // fetch it gates can never fire. The sentinel carries a 1px box for that

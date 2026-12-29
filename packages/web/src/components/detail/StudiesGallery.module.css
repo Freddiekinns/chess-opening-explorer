@@ -102,6 +102,33 @@
   color: var(--color-text-secondary);
 }
 
+/* The board's page: a flat row, all of it the link. */
+.studyRow {
+  display: block;
+  padding: 10px 0;
+  border-top: 1px solid var(--border-default);
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.studyRow strong,
+.studyRow span {
+  display: block;
+}
+
+.studyRow strong {
+  color: var(--color-text-primary);
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-semibold);
+}
+
+.studyRow:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Right side: open button */
 .openButton {
   display: inline-flex;

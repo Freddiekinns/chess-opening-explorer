@@ -40,20 +40,9 @@
   display: flex;
   justify-content: space-between;
   gap: var(--space-2);
-  font-size: var(--text-2xs);
+  font-size: var(--result-label-size, var(--text-2xs));
   font-weight: var(--font-weight-medium);
   white-space: nowrap;
-}
-
-/* The labels keep to the left, and what follows them goes to the far end. */
-.together {
-  align-items: center;
-  justify-content: flex-start;
-  gap: var(--space-3);
-}
-
-.together > :last-child {
-  margin-left: auto;
 }
 
 /* The -text tokens are the readable variants of the segment colours: the fill

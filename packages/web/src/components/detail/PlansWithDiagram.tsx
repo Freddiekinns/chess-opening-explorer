@@ -20,6 +20,8 @@ interface PlansWithDiagramProps {
   /** The page has a board of its own to draw on: it's told which reference is
    *  being read, and no diagram is drawn here. */
   onReference?: (reference: PlanReference | null) => void;
+  /** With `onReference`: whether there is anything in the plans to draw. */
+  onReadable?: (readable: boolean) => void;
 }
 
 /** Hovering waits this long, so reading across the text doesn't flicker the board. */
@@ -48,6 +50,7 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
   heading,
   orientation = 'white',
   onReference,
+  onReadable,
 }) => {
   const parsed = useMemo(() => {
     const byRaw = new Map<string, ParsedPlan>();
@@ -91,6 +94,10 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
     onReference?.(activeRef);
   }, [activeRef, onReference]);
   useEffect(() => () => onReference?.(null), [onReference]);
+  const readable = references.size > 0;
+  useEffect(() => {
+    onReadable?.(readable);
+  }, [readable, onReadable]);
 
   const renderPlanText = useCallback(
     (raw: string, text: string): React.ReactNode => {
@@ -167,12 +174,18 @@ export const PlansWithDiagram: React.FC<PlansWithDiagramProps> = ({
   if (onReference) {
     return (
       <div onKeyDown={onKeyDown}>
-        {references.size > 0 && (
+        {/* A phone's board says it itself, in the caption under it. */}
+        {!mobile && references.size > 0 && (
           <p className={`${styles.hint} ${styles.hintAbove}`}>
-            {mobile ? 'Tap' : 'Click'} an underlined move or square to see it on the board.
+            Click an underlined move or square to see it on the board.
           </p>
         )}
-        <CommonPlans plans={plans} layout="byColour" hideTitle renderPlanText={renderPlanText} />
+        <CommonPlans
+          plans={plans}
+          layout={mobile ? 'plain' : 'byColour'}
+          hideTitle
+          renderPlanText={renderPlanText}
+        />
       </div>
     );
   }

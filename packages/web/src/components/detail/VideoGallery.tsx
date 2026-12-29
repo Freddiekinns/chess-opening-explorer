@@ -3,6 +3,7 @@ import { ChevronDown } from 'lucide-react';
 import { Video } from '../../../../shared/src/types/video.js';
 import { isVideoWatched, markVideoWatched } from '../../lib/watchedVideos';
 import { trackEvent } from '../../lib/analytics';
+import { ShowMore } from '../shared/ShowMore';
 import styles from './VideoGallery.module.css';
 
 // Constants
@@ -27,6 +28,9 @@ const MATCH_REASON_LABELS: Record<NonNullable<Video['matchReason']>, string> = {
 interface VideoGalleryProps {
   videos: Video[];
   hideTitle?: boolean;
+  /** The board's page: flat rows with less on each, this many of them before
+   *  "Show more", which folds away again. */
+  rows?: number;
 }
 
 // Utility functions
@@ -53,6 +57,8 @@ const formatDate = (dateString: string): string => {
   if (Number.isNaN(date.getTime())) return '';
   return date.toLocaleDateString('en-US', DATE_FORMAT_OPTIONS);
 };
+
+const yearOf = (dateString: string): string => dateString?.match(/^\d{4}/)?.[0] ?? '';
 
 const getHighQualityThumbnail = (thumbnailUrl: string): string => {
   // Upgrade YouTube thumbnail quality: default.jpg -> maxresdefault.jpg (with hqdefault.jpg fallback)
@@ -99,6 +105,7 @@ const CheckIcon = () => (
 // Components
 interface VideoCardProps {
   video: Video;
+  row?: boolean;
 }
 
 /**
@@ -108,7 +115,7 @@ interface VideoCardProps {
  * external link for anyone who prefers watching there. Watched state
  * persists in localStorage.
  */
-const VideoCard: React.FC<VideoCardProps> = ({ video }) => {
+const VideoCard: React.FC<VideoCardProps> = ({ video, row = false }) => {
   const [playing, setPlaying] = useState(false);
   const [watched, setWatched] = useState(() => isVideoWatched(video.id));
 
@@ -120,7 +127,9 @@ const VideoCard: React.FC<VideoCardProps> = ({ video }) => {
   };
 
   return (
-    <div className={`${styles.videoCard} ${playing ? styles.videoCardPlaying : ''}`}>
+    <div
+      className={`${row ? styles.videoRow : styles.videoCard} ${playing ? styles.videoCardPlaying : ''}`}
+    >
       {playing ? (
         <div className={styles.playerContainer}>
           <iframe
@@ -140,7 +149,11 @@ const VideoCard: React.FC<VideoCardProps> = ({ video }) => {
         >
           <span className={styles.thumbnailContainer}>
             <img
-              src={getHighQualityThumbnail(video.thumbnail)}
+              src={
+                row
+                  ? video.thumbnail.replace(/\/(hq|mq)?default\.jpg/, '/mqdefault.jpg')
+                  : getHighQualityThumbnail(video.thumbnail)
+              }
               alt=""
               className={styles.thumbnail}
               loading="lazy"
@@ -167,9 +180,18 @@ const VideoCard: React.FC<VideoCardProps> = ({ video }) => {
             {video.title}
           </a>
         </h4>
-        <p className={styles.channel}>{video.channel}</p>
-        <VideoMetadata video={video} watched={watched} />
-        {video.matchReason && (
+        {row ? (
+          <p className={styles.byline}>
+            {[video.channel, yearOf(video.published)].filter(Boolean).join(', ')}
+            {watched && <WatchedChip />}
+          </p>
+        ) : (
+          <>
+            <p className={styles.channel}>{video.channel}</p>
+            <VideoMetadata video={video} watched={watched} />
+          </>
+        )}
+        {!row && video.matchReason && (
           <span
             className={`${styles.matchBadge} ${
               video.matchReason === 'variation' ? styles.matchBadgeVariation : ''
@@ -182,6 +204,13 @@ const VideoCard: React.FC<VideoCardProps> = ({ video }) => {
     </div>
   );
 };
+
+const WatchedChip = () => (
+  <span className={styles.watchedChip}>
+    <CheckIcon />
+    Watched
+  </span>
+);
 
 interface VideoMetadataProps {
   video: Video;
@@ -200,19 +229,15 @@ const VideoMetadata: React.FC<VideoMetadataProps> = ({ video, watched }) => {
           <span>{formattedDate}</span>
         </>
       )}
-      {watched && (
-        <span className={styles.watchedChip}>
-          <CheckIcon />
-          Watched
-        </span>
-      )}
+      {watched && <WatchedChip />}
     </div>
   );
 };
 
 // Main Component
-const VideoGallery: React.FC<VideoGalleryProps> = ({ videos, hideTitle = false }) => {
+const VideoGallery: React.FC<VideoGalleryProps> = ({ videos, hideTitle = false, rows }) => {
   const [showAll, setShowAll] = useState(false);
+  const shownFirst = rows ?? INITIAL_DISPLAY_COUNT;
   const galleryRef = useRef<HTMLDivElement>(null);
 
   // The denominator for video_click: was the gallery ever on screen? Once per
@@ -237,21 +262,22 @@ const VideoGallery: React.FC<VideoGalleryProps> = ({ videos, hideTitle = false }
     return null;
   }
 
-  const hasMore = videos.length > INITIAL_DISPLAY_COUNT;
-  const displayedVideos = showAll ? videos : videos.slice(0, INITIAL_DISPLAY_COUNT);
-  const remainingCount = videos.length - INITIAL_DISPLAY_COUNT;
+  const hasMore = videos.length > shownFirst;
+  const displayedVideos = showAll ? videos : videos.slice(0, shownFirst);
+  const remainingCount = videos.length - shownFirst;
 
   return (
-    <div ref={galleryRef} className={styles.gallery}>
+    <div ref={galleryRef} className={rows ? undefined : styles.gallery}>
       {!hideTitle && <h3>Video lessons</h3>}
 
-      <div className={styles.videoList}>
+      <div className={rows ? undefined : styles.videoList}>
         {displayedVideos.map((video) => (
-          <VideoCard key={video.id} video={video} />
+          <VideoCard key={video.id} video={video} row={!!rows} />
         ))}
       </div>
 
-      {hasMore && !showAll && (
+      {rows && hasMore && <ShowMore all={showAll} more={remainingCount} onChange={setShowAll} />}
+      {!rows && hasMore && !showAll && (
         <button className={styles.showMoreButton} onClick={() => setShowAll(true)}>
           Show {remainingCount} more {remainingCount === 1 ? 'video' : 'videos'}
           <ChevronDown size={14} aria-hidden="true" />

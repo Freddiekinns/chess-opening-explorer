@@ -218,6 +218,42 @@
   color: var(--color-text-secondary);
 }
 
+/* The board's page: a flat row with a line above it, not a card. */
+.videoRow {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: 10px 0;
+  border-top: 1px solid var(--border-default);
+}
+
+.videoRow .thumbnailButton {
+  flex: 0 0 124px;
+  width: 124px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.videoRow .info {
+  align-self: center;
+  gap: 2px;
+  padding: 0;
+}
+
+.videoRow .title {
+  font-size: var(--text-base);
+  line-height: 1.35;
+}
+
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-3);
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+}
+
 /* Show more button — matches StudiesGallery */
 .showMoreButton {
   align-self: center;

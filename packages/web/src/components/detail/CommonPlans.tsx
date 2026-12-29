@@ -16,8 +16,10 @@ interface CommonPlansProps {
    *  'mobileGroups' (design 2a) stacks White/Black/Both accent cards with
    *  bullet rows, three visible per group and a Show-more toggle.
    *  'byColour' stacks White, Black, then Both sides in one column, to sit
-   *  beside the plans diagram (#230). */
-  layout?: 'stacked' | 'sideBySide' | 'cards' | 'structured' | 'mobileGroups' | 'byColour';
+   *  beside the plans diagram (#230).
+   *  'plain' is bullets under each side's name, with nothing boxed or folded. */
+  layout?:
+    'stacked' | 'sideBySide' | 'cards' | 'structured' | 'mobileGroups' | 'byColour' | 'plain';
   /** When true, hides the built-in "Common Plans" heading (parent provides its own). */
   hideTitle?: boolean;
   /** Renders a plan's text in place of the plain string (byColour and
@@ -157,6 +159,26 @@ export const CommonPlans: React.FC<CommonPlansProps> = ({
       </div>
     );
   };
+
+  if (layout === 'plain') {
+    return (
+      <div className={className}>
+        {(['white', 'black', 'general'] as const).map(
+          (side) =>
+            grouped[side].length > 0 && (
+              <div key={side} className={`${styles.plain} ${styles[side]}`}>
+                <h3>{SIDE_CONFIG[side].label}</h3>
+                <ul>
+                  {grouped[side].map((plan, i) => (
+                    <li key={i}>{renderPlanText(plan.raw, plan.text)}</li>
+                  ))}
+                </ul>
+              </div>
+            )
+        )}
+      </div>
+    );
+  }
 
   if (layout === 'mobileGroups') {
     return (

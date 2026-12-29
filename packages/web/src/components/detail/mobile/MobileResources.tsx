@@ -3,6 +3,7 @@ import { ChevronDown, ExternalLink } from 'lucide-react';
 import type { ResourceContext, Video } from '../../../../../shared/src';
 import VideoGallery from '../VideoGallery';
 import StudiesGallery, { type SearchLinks, type Study } from '../StudiesGallery';
+import { studyShelfText, videoShelfText } from '../../../lib/shelfText';
 import { VideoErrorBoundary } from '../../shared/VideoErrorBoundary';
 import styles from './MobileResources.module.css';
 
@@ -21,26 +22,6 @@ interface MobileResourcesProps {
   studyContext: ResourceContext | null;
   searchLinks: SearchLinks | null;
   openingName: string;
-}
-
-function videoSubtitle(videos: Video[], context: ResourceContext | null): string {
-  if (context?.source === 'family' && context.family) {
-    return `From the wider ${context.family.name} family`;
-  }
-  const exact = videos.filter((video) => video.matchReason === 'variation').length;
-  if (exact === 1) return '1 covers this exact variation';
-  if (exact > 1) return `${exact} cover this exact variation`;
-  return 'Matched to this opening';
-}
-
-function studySubtitle(studies: Study[], context: ResourceContext | null): string {
-  if (context?.source === 'family' && context.family) {
-    return `From the wider ${context.family.name} family`;
-  }
-  const exact = studies.filter((study) => study.match?.reason === 'covers-position').length;
-  if (exact === 1) return '1 covers this exact variation';
-  if (exact > 1) return `${exact} cover this exact variation`;
-  return 'Curated Lichess studies';
 }
 
 interface AccordionRowProps {
@@ -94,7 +75,7 @@ export const MobileResources: React.FC<MobileResourcesProps> = ({
           {hasVideos && (
             <AccordionRow
               title={`Videos (${videos.length})`}
-              subtitle={videoSubtitle(videos, videoContext)}
+              subtitle={videoShelfText(videos, videoContext)}
               open={videosOpen}
               onToggle={() => setVideosOpen(!videosOpen)}
             >
@@ -106,7 +87,7 @@ export const MobileResources: React.FC<MobileResourcesProps> = ({
           {hasStudies && (
             <AccordionRow
               title={`Studies (${studies.length})`}
-              subtitle={studySubtitle(studies, studyContext)}
+              subtitle={studyShelfText(studies, studyContext)}
               open={studiesOpen}
               onToggle={() => setStudiesOpen(!studiesOpen)}
             >

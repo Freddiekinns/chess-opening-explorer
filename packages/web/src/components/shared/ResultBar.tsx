@@ -13,8 +13,6 @@ export interface ResultBarProps {
   stats: ResultStats | null;
   /** Bar only, no "White 31% · Draw 39% · Black 30%" line. */
   hideLabels?: boolean;
-  /** Ends the labels' line, with the labels drawn together before it. */
-  aside?: React.ReactNode;
   className?: string;
 }
 
@@ -26,7 +24,6 @@ export interface ResultBarProps {
 export const ResultBar: React.FC<ResultBarProps> = ({
   stats,
   hideLabels = false,
-  aside,
   className = '',
 }) => {
   if (!stats) return null;
@@ -39,11 +36,10 @@ export const ResultBar: React.FC<ResultBarProps> = ({
         <div data-segment="black" className={styles.black} style={{ width: `${stats.black}%` }} />
       </div>
       {!hideLabels && (
-        <div className={`${styles.labels} ${aside ? styles.together : ''}`}>
+        <div className={styles.labels}>
           <span className={styles.labelWhite}>White {stats.white}%</span>
           <span className={styles.labelDraw}>Draw {stats.draw}%</span>
           <span className={styles.labelBlack}>Black {stats.black}%</span>
-          {aside}
         </div>
       )}
     </div>

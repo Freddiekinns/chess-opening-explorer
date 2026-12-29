@@ -311,3 +311,20 @@
     display: none;
   }
 }
+
+/* The narrowest phones: the three buttons keep their words, with less round them. */
+@media (max-width: 359px) {
+  .controls {
+    gap: 0;
+  }
+
+  .icon {
+    width: 34px;
+  }
+
+  .show,
+  .practise {
+    padding: 0 var(--space-2);
+    font-size: var(--text-sm);
+  }
+}

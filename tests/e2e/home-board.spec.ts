@@ -2,13 +2,23 @@ import { expect, test, type Page } from '@playwright/test';
 import { mockApiRoutes } from './utils/mockApi';
 
 /**
- * The board home page (`homeSwitch.ts`): what only a real browser shows, which
+ * The home page and every opening's, as one board (`homeSwitch.ts`): what only a real browser shows, which
  * is layout, scrolling, history and touch. The logic is in BoardHomePage.test.
  */
 const HOME = '/?lab=home';
-const board = (page: Page) => page.getByTestId('explorer-board');
+/** The one to play on. A phone has another further down, for its plans. */
+const board = (page: Page) => page.getByTestId('explorer-board').first();
 const opening = (page: Page, name: string) =>
-  page.getByTestId('opening-panel').getByRole('heading', { level: 2, name });
+  page.getByRole('heading', { level: 1, name, exact: true });
+/** Vienna Gambit: a name in two halves, plans, videos and plenty of replies. */
+const VIENNA = 'rnbqkb1r/pppp1ppp/5n2/4p3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq - 0 3';
+const at = (fen: string, hash = '') => `/opening/${encodeURIComponent(fen)}?lab=home${hash}`;
+const navigation = (page: Page) =>
+  page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
+const share = async (page: Page) => {
+  await page.getByRole('button', { name: 'Share and position tools' }).click();
+  await page.getByRole('button', { name: 'Share this position' }).click();
+};
 const overflow = (page: Page) =>
   page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 
@@ -40,6 +50,9 @@ test.describe('desktop', () => {
     await expect(opening(page, 'Sicilian Defense')).toBeVisible();
     await page.keyboard.press('ArrowLeft');
     await expect(opening(page, "King's Pawn Game")).toBeVisible();
+    // However far the line went, Back is where it began.
+    await page.goBack();
+    await expect(opening(page, 'Find an opening to explore')).toBeVisible();
   });
 
   test('practice takes the board over without moving it', async ({ page }) => {
@@ -71,7 +84,7 @@ test.describe('desktop', () => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
     await page.goto(`${HOME}#e4-e6-d4-black`);
     await page.getByRole('tab', { name: 'Plans' }).click();
-    await page.getByRole('button', { name: 'Share this position' }).click();
+    await share(page);
     await expect(page.getByText('Link copied')).toBeVisible();
     const link = await page.evaluate(() => navigator.clipboard.readText());
 
@@ -90,7 +103,7 @@ test.describe('desktop', () => {
     await page.goto(HOME);
     await page.getByPlaceholder('Search by name').fill('french');
     await page.getByPlaceholder('Search by name').press('Enter');
-    await expect(page).toHaveURL(/#e4-e6-d4-d5-black$/);
+    await expect(page).toHaveURL(/\/opening\/rnbqkbnr%2Fpppp?/);
   });
 
   test('one search box at a time: the bar takes over once the page has scrolled', async ({
@@ -150,7 +163,7 @@ test.describe('phone', () => {
     await expect(pick).toBeVisible();
   });
 
-  test('the navigation stays, with every way on and the tabs clear of it', async ({ page }) => {
+  test('the navigation stays, with every way on clear of it', async ({ page }) => {
     await page.goto(HOME);
     const nav = page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
     const clear = async (y: number) => expect(y).toBeLessThan((await nav.boundingBox())!.y);
@@ -168,31 +181,88 @@ test.describe('phone', () => {
     await page.goto(`${HOME}#e4-e6-black`);
     await expect(opening(page, 'French Defense')).toBeVisible();
     await expect(nav).toBeInViewport({ ratio: 1 });
-    const tabs = (await page.getByRole('tablist').boundingBox())!;
-    await clear(tabs.y + tabs.height - 1);
+    await expect(page.getByRole('tablist')).toHaveCount(0);
     await nav.getByRole('link', { name: 'Analyse' }).tap();
     await expect(page).toHaveURL(/\/analyse$/);
   });
 
-  test('how the position scores shows on arrival, above the tabs', async ({ page }) => {
-    await page.goto(`${HOME}#e4-e5-Nf3-Nc6-Bc4-white`);
-    const panel = page.getByTestId('opening-panel');
-    const nav = page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
-    const white = panel.getByText(/^White \d+%$/);
-    await expect(white).toHaveCount(1);
+  test('an opening arrives with its name, board, overview, results and next moves', async ({
+    page,
+  }) => {
+    await page.goto(at(VIENNA));
+    await expect(opening(page, 'Vienna Game: Vienna Gambit')).toBeVisible();
     for (const [width, height] of [
       [375, 667],
       [390, 664],
       [360, 640],
     ]) {
       await page.setViewportSize({ width, height });
-      const top = async (it: typeof white) => (await it.boundingBox())!.y;
-      expect(await top(white)).toBeLessThan(await top(page.getByRole('tablist')));
-      // And the moves still start on the first screen.
-      expect(await top(panel.getByRole('button', { name: /^3\.\.\./ }).first())).toBeLessThan(
-        (await top(nav)) - 20
-      );
+      const edge = (await navigation(page).boundingBox())!.y;
+      const bottom = async (it: ReturnType<Page['locator']>) => {
+        const box = (await it.boundingBox())!;
+        return box.y + box.height;
+      };
+      await expect(board(page)).toBeInViewport({ ratio: 1 });
+      expect(await bottom(page.getByRole('button', { name: /Read more/ }))).toBeLessThan(edge);
+      expect(await bottom(page.getByText(/^White \d+%$/))).toBeLessThan(edge);
+      const next = page.getByRole('heading', { level: 2, name: 'Black to move' });
+      expect((await next.boundingBox())!.y).toBeLessThan(edge);
+      expect(await overflow(page)).toBeLessThanOrEqual(0);
     }
+  });
+
+  test('stepping through a line never moves the board or the page', async ({ page }) => {
+    // Eleven moves a side, past the end of the names, with names long and short.
+    const line =
+      'e4-c5-Nf3-d6-d4-cxd4-Nxd4-Nf6-Nc3-a6-Bg5-e6-f4-Be7-Qf3-Qc7-OOO-Nbd7-g4-b5-Bxf6-Nxf6';
+    await page.goto(`${HOME}#${line}-white`);
+    const current = page.locator('[aria-current=step]');
+    await expect(current).toHaveText('Nxf6');
+    const before = (await board(page).boundingBox())!;
+    for (let i = 0; i < 12; i++) {
+      await page.getByRole('button', { name: 'Previous move' }).tap();
+      await expect(current).toBeInViewport({ ratio: 1 });
+      expect(await board(page).boundingBox()).toEqual(before);
+    }
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
+    expect(await overflow(page)).toBeLessThanOrEqual(0);
+  });
+
+  test('practice opens where the board is, and closes on the opening', async ({ page }) => {
+    await page.goto(at(VIENNA));
+    await expect(opening(page, 'Vienna Game: Vienna Gambit')).toBeVisible();
+    const before = (await board(page).boundingBox())!;
+    await page.getByRole('button', { name: 'Practice' }).tap();
+    const practice = page.getByRole('region', { name: /^Practise / });
+    const after = (await practice.locator('[id*="board"]').first().boundingBox())!;
+    for (const side of ['x', 'y', 'width'] as const) {
+      expect(Math.abs(after[side] - before[side])).toBeLessThanOrEqual(1);
+    }
+    await page.goBack();
+    await expect(page.getByRole('button', { name: 'Practice' })).toBeVisible();
+  });
+
+  test('its sections are a tap away once the board has gone', async ({ page }) => {
+    await page.goto(at(VIENNA));
+    await expect(opening(page, 'Vienna Game: Vienna Gambit')).toBeVisible();
+    const bar = page.getByRole('navigation', { name: 'On this page' });
+    await expect(bar).toBeHidden();
+    await page.evaluate(() => window.scrollTo(0, 700));
+    await expect(bar).toBeVisible();
+    await expect(page.getByRole('banner')).toBeHidden();
+    await bar.getByRole('button', { name: 'Board' }).tap();
+    await expect(board(page)).toBeInViewport({ ratio: 1 });
+    await expect(bar).toBeHidden();
+  });
+
+  test('a move played from the list brings the board back into view', async ({ page }) => {
+    await page.goto(at(VIENNA));
+    await expect(opening(page, 'Vienna Game: Vienna Gambit')).toBeVisible();
+    await page.evaluate(() => window.scrollTo(0, 420));
+    await page.locator('[data-section=moves] li a:visible').first().tap();
+    await expect(board(page)).toBeInViewport({ ratio: 1 });
+    await page.goBack();
+    await expect(opening(page, 'Vienna Game: Vienna Gambit')).toBeVisible();
   });
 
   test('the board opens from its button, ready to play on, and Discover is home', async ({
@@ -200,18 +270,16 @@ test.describe('phone', () => {
   }) => {
     await page.goto(HOME);
     await expect(board(page)).toHaveCount(0);
-    await page.getByRole('link', { name: /^Find an opening by its moves/ }).tap();
+    await page.getByRole('link', { name: /^Play moves on the board/ }).tap();
     await expect(board(page)).toBeInViewport({ ratio: 1 });
-    await expect(page.getByRole('button', { name: /^1\.d4/ })).toBeInViewport();
+    await expect(page.getByRole('link', { name: /^1\.d4/ })).toBeInViewport();
     expect(await overflow(page)).toBeLessThanOrEqual(0);
     await page.getByRole('button', { name: /^Play e4,/ }).tap();
     await expect(opening(page, "King's Pawn Game")).toBeInViewport();
     await page.goBack();
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-      'Find an opening by its moves'
-    );
+    await expect(opening(page, 'Play moves on the board')).toBeVisible();
     await page.goBack();
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pick an opening to explore');
+    await expect(opening(page, 'Find an opening to explore')).toBeVisible();
   });
 
   test('search opens over the page, once', async ({ page }) => {
@@ -232,9 +300,9 @@ test.describe('phone', () => {
       .getByRole('button', { name: /French Defense/ })
       .first()
       .tap();
-    await expect(page).toHaveURL(/#e4-e6-d4-d5-black$/);
+    await expect(page).toHaveURL(/\/opening\/rnbqkbnr%2Fpppp?/);
     await page.goBack();
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pick an opening to explore');
+    await expect(opening(page, 'Find an opening to explore')).toBeVisible();
     await expect(search).toBeHidden();
     // Nor does passing through with the keyboard open it; Enter does.
     await page.getByPlaceholder('Search by name').focus();
@@ -258,7 +326,7 @@ test.describe('phone', () => {
     await expect(search).toBeVisible();
     await page.getByRole('navigation').last().getByRole('link', { name: 'Discover' }).tap();
     await expect(search).toBeHidden();
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pick an opening to explore');
+    await expect(opening(page, 'Find an opening to explore')).toBeVisible();
   });
 
   test('long saved names leave room for every way on', async ({ page }) => {
@@ -288,8 +356,8 @@ test.describe('phone', () => {
       };
     });
     await page.goto(`${HOME}#e4-e6-black`);
-    await page.getByRole('button', { name: 'Share this position' }).tap();
-    await expect(page).toHaveTitle(/French Defense.*#e4-e6-black"/);
+    await share(page);
+    await expect(page).toHaveTitle(/French Defense.*\/opening\/[^#]*"/);
   });
 
   test('the filters are near, with a way straight there', async ({ page }) => {
@@ -298,14 +366,6 @@ test.describe('phone', () => {
     expect((await filters.boundingBox())!.y).toBeLessThan(2 * 667);
     await page.getByRole('button', { name: /^Browse all openings/ }).tap();
     await expect(filters).toBeInViewport();
-  });
-
-  test('the board stays in view while the moves scroll under it', async ({ page }) => {
-    await page.goto(`${HOME}#e4-c5-black`);
-    await expect(page.getByRole('button', { name: /^2\.Nf3/ })).toBeVisible();
-    await page.evaluate(() => window.scrollTo(0, 400));
-    await expect(board(page)).toBeInViewport({ ratio: 1 });
-    await expect(page.getByRole('button', { name: 'Practice' })).toBeInViewport();
   });
 });
 

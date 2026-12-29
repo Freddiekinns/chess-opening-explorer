@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { classifyPlan, type PlanSide } from '../../lib/planReferences';
+import { classifyPlan, type PlanSide } from '../../lib/planSide';
 import styles from './CommonPlans.module.css';
 
 interface CommonPlansProps {

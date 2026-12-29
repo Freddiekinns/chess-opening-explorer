@@ -125,8 +125,10 @@ keeps the board and the home page mounted from one to the other.
 - **Read an answer through `answerCache`'s `useAnswer`**, never from a `Map` in
   an effect. An answer that landed between the render and the effect used to
   leave "Loading…" up for good (`late-answer.test.tsx`).
-- **`chess.js` loads on idle or first touch**, and `react-chessboard` with
-  Practice, ahead of the click. `ExplorerBoard` is its own board for that
+- **`chess.js` loads on idle or first touch** on the home page, so nothing the
+  page imports may need it: `lib/planSide.ts` is apart from `planReferences.ts`
+  for that. An opening's page names it in the HTML. `react-chessboard` loads
+  with Practice, ahead of the click. `ExplorerBoard` is its own board for that
   reason.
 - **Practice carries a short opening on to the learner's fourth move**
   (`lib/practiceLine.ts`): many openings are one move for their side. Opponents

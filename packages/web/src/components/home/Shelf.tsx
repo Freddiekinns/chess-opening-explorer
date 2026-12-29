@@ -1,10 +1,10 @@
 import React from 'react';
 import { ExternalLink } from 'lucide-react';
-import VideoGallery from '../detail/VideoGallery';
-import StudiesGallery from '../detail/StudiesGallery';
 import { VideoErrorBoundary } from '../shared/VideoErrorBoundary';
 import { useResources } from '../../lib/boardResources';
 import { studyShelfText, videoShelfText } from '../../lib/shelfText';
+import { StudyRows } from './StudyRows';
+import { VideoRows } from './VideoRows';
 import styles from './Shelf.module.css';
 
 interface ShelfProps {
@@ -75,10 +75,10 @@ export const Shelf: React.FC<ShelfProps> = ({ fen, name, kind, first, heading })
           {/* Keyed by opening, so the next one's list starts folded. */}
           {kind === 'videos' ? (
             <VideoErrorBoundary key={fen}>
-              <VideoGallery videos={videos} hideTitle rows={first} />
+              <VideoRows videos={videos} first={first} />
             </VideoErrorBoundary>
           ) : (
-            <StudiesGallery key={fen} studies={studies} openingName={name} rows={first} />
+            <StudyRows key={fen} studies={studies} first={first} />
           )}
         </>
       )}

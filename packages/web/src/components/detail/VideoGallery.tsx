@@ -3,7 +3,6 @@ import { ChevronDown } from 'lucide-react';
 import { Video } from '../../../../shared/src/types/video.js';
 import { isVideoWatched, markVideoWatched } from '../../lib/watchedVideos';
 import { trackEvent } from '../../lib/analytics';
-import { ShowMore } from '../shared/ShowMore';
 import styles from './VideoGallery.module.css';
 
 // Constants
@@ -28,9 +27,6 @@ const MATCH_REASON_LABELS: Record<NonNullable<Video['matchReason']>, string> = {
 interface VideoGalleryProps {
   videos: Video[];
   hideTitle?: boolean;
-  /** The board's page: flat rows with less on each, this many of them before
-   *  "Show more", which folds away again. */
-  rows?: number;
 }
 
 // Utility functions
@@ -57,8 +53,6 @@ const formatDate = (dateString: string): string => {
   if (Number.isNaN(date.getTime())) return '';
   return date.toLocaleDateString('en-US', DATE_FORMAT_OPTIONS);
 };
-
-const yearOf = (dateString: string): string => dateString?.match(/^\d{4}/)?.[0] ?? '';
 
 const getHighQualityThumbnail = (thumbnailUrl: string): string => {
   // Upgrade YouTube thumbnail quality: default.jpg -> maxresdefault.jpg (with hqdefault.jpg fallback)
@@ -103,95 +97,97 @@ const CheckIcon = () => (
 );
 
 // Components
-interface VideoCardProps {
-  video: Video;
-  row?: boolean;
-}
 
 /**
- * Video card with an in-place player (review V3): clicking the thumbnail
- * swaps in a youtube-nocookie iframe so the learner keeps the board in view
- * — nothing is loaded from YouTube until playback starts. The title stays an
- * external link for anyone who prefers watching there. Watched state
- * persists in localStorage.
+ * A video that plays where it is (review V3): clicking the thumbnail swaps in a
+ * youtube-nocookie iframe so the learner keeps the board in view — nothing is
+ * loaded from YouTube until playback starts. Watched state persists in
+ * localStorage.
  */
-const VideoCard: React.FC<VideoCardProps> = ({ video, row = false }) => {
+export function usePlayer(id: string) {
   const [playing, setPlaying] = useState(false);
-  const [watched, setWatched] = useState(() => isVideoWatched(video.id));
-
-  const handlePlay = () => {
+  const [watched, setWatched] = useState(() => isVideoWatched(id));
+  const play = () => {
     trackEvent('video_click', { via: 'play' });
     setPlaying(true);
-    markVideoWatched(video.id);
+    markVideoWatched(id);
     setWatched(true);
   };
+  return { playing, watched, play };
+}
 
-  return (
-    <div
-      className={`${row ? styles.videoRow : styles.videoCard} ${playing ? styles.videoCardPlaying : ''}`}
+interface VideoPlayerProps {
+  video: Video;
+  thumbnail: string;
+  playing: boolean;
+  onPlay: () => void;
+}
+
+export const VideoPlayer: React.FC<VideoPlayerProps> = ({ video, thumbnail, playing, onPlay }) =>
+  playing ? (
+    <div className={styles.playerContainer}>
+      <iframe
+        className={styles.player}
+        src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&rel=0`}
+        title={video.title}
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowFullScreen
+      />
+    </div>
+  ) : (
+    <button
+      type="button"
+      className={styles.thumbnailButton}
+      onClick={onPlay}
+      aria-label={`Play video: ${video.title}`}
     >
-      {playing ? (
-        <div className={styles.playerContainer}>
-          <iframe
-            className={styles.player}
-            src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&rel=0`}
-            title={video.title}
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
-          />
-        </div>
-      ) : (
-        <button
-          type="button"
-          className={styles.thumbnailButton}
-          onClick={handlePlay}
-          aria-label={`Play video: ${video.title}`}
-        >
-          <span className={styles.thumbnailContainer}>
-            <img
-              src={
-                row
-                  ? video.thumbnail.replace(/\/(hq|mq)?default\.jpg/, '/mqdefault.jpg')
-                  : getHighQualityThumbnail(video.thumbnail)
-              }
-              alt=""
-              className={styles.thumbnail}
-              loading="lazy"
-              onError={handleThumbnailError}
-            />
-            <span className={styles.playOverlay}>
-              <PlayIcon />
-            </span>
-            <span className={styles.duration}>{formatDuration(video.duration)}</span>
-          </span>
-        </button>
-      )}
+      <span className={styles.thumbnailContainer}>
+        <img
+          src={thumbnail}
+          alt=""
+          className={styles.thumbnail}
+          loading="lazy"
+          onError={handleThumbnailError}
+        />
+        <span className={styles.playOverlay}>
+          <PlayIcon />
+        </span>
+        <span className={styles.duration}>{formatDuration(video.duration)}</span>
+      </span>
+    </button>
+  );
 
+/** An external link, for anyone who prefers watching on YouTube. */
+export const VideoTitle: React.FC<{ video: Video }> = ({ video }) => (
+  <h4 className={styles.title}>
+    <a
+      href={video.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={styles.titleLink}
+      onClick={() => trackEvent('video_click', { via: 'youtube' })}
+      title={`${video.title} — watch on YouTube`}
+    >
+      {video.title}
+    </a>
+  </h4>
+);
+
+const VideoCard: React.FC<{ video: Video }> = ({ video }) => {
+  const { playing, watched, play } = usePlayer(video.id);
+  return (
+    <div className={`${styles.videoCard} ${playing ? styles.videoCardPlaying : ''}`}>
+      <VideoPlayer
+        video={video}
+        thumbnail={getHighQualityThumbnail(video.thumbnail)}
+        playing={playing}
+        onPlay={play}
+      />
       <div className={styles.info}>
-        <h4 className={styles.title}>
-          <a
-            href={video.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.titleLink}
-            onClick={() => trackEvent('video_click', { via: 'youtube' })}
-            title={`${video.title} — watch on YouTube`}
-          >
-            {video.title}
-          </a>
-        </h4>
-        {row ? (
-          <p className={styles.byline}>
-            {[video.channel, yearOf(video.published)].filter(Boolean).join(', ')}
-            {watched && <WatchedChip />}
-          </p>
-        ) : (
-          <>
-            <p className={styles.channel}>{video.channel}</p>
-            <VideoMetadata video={video} watched={watched} />
-          </>
-        )}
-        {!row && video.matchReason && (
+        <VideoTitle video={video} />
+        <p className={styles.channel}>{video.channel}</p>
+        <VideoMetadata video={video} watched={watched} />
+        {video.matchReason && (
           <span
             className={`${styles.matchBadge} ${
               video.matchReason === 'variation' ? styles.matchBadgeVariation : ''
@@ -205,7 +201,7 @@ const VideoCard: React.FC<VideoCardProps> = ({ video, row = false }) => {
   );
 };
 
-const WatchedChip = () => (
+export const WatchedChip = () => (
   <span className={styles.watchedChip}>
     <CheckIcon />
     Watched
@@ -234,15 +230,10 @@ const VideoMetadata: React.FC<VideoMetadataProps> = ({ video, watched }) => {
   );
 };
 
-// Main Component
-const VideoGallery: React.FC<VideoGalleryProps> = ({ videos, hideTitle = false, rows }) => {
-  const [showAll, setShowAll] = useState(false);
-  const shownFirst = rows ?? INITIAL_DISPLAY_COUNT;
+/** The denominator for video_click: were these ever on screen? Once per set of
+ *  videos, because the page keeps them mounted from one opening to the next. */
+export function useGalleryView(videos: Video[]) {
   const galleryRef = useRef<HTMLDivElement>(null);
-
-  // The denominator for video_click: was the gallery ever on screen? Once per
-  // set of videos, because the detail page keeps this mounted from one opening
-  // to the next.
   const videoKey = videos?.map((video) => video.id).join(',') ?? '';
   useEffect(() => {
     const el = galleryRef.current;
@@ -257,27 +248,33 @@ const VideoGallery: React.FC<VideoGalleryProps> = ({ videos, hideTitle = false, 
     observer.observe(el);
     return () => observer.disconnect();
   }, [videoKey]);
+  return galleryRef;
+}
+
+// Main Component
+const VideoGallery: React.FC<VideoGalleryProps> = ({ videos, hideTitle = false }) => {
+  const [showAll, setShowAll] = useState(false);
+  const galleryRef = useGalleryView(videos);
 
   if (!videos || videos.length === 0) {
     return null;
   }
 
-  const hasMore = videos.length > shownFirst;
-  const displayedVideos = showAll ? videos : videos.slice(0, shownFirst);
-  const remainingCount = videos.length - shownFirst;
+  const hasMore = videos.length > INITIAL_DISPLAY_COUNT;
+  const displayedVideos = showAll ? videos : videos.slice(0, INITIAL_DISPLAY_COUNT);
+  const remainingCount = videos.length - INITIAL_DISPLAY_COUNT;
 
   return (
-    <div ref={galleryRef} className={rows ? undefined : styles.gallery}>
+    <div ref={galleryRef} className={styles.gallery}>
       {!hideTitle && <h3>Video lessons</h3>}
 
-      <div className={rows ? undefined : styles.videoList}>
+      <div className={styles.videoList}>
         {displayedVideos.map((video) => (
-          <VideoCard key={video.id} video={video} row={!!rows} />
+          <VideoCard key={video.id} video={video} />
         ))}
       </div>
 
-      {rows && hasMore && <ShowMore all={showAll} more={remainingCount} onChange={setShowAll} />}
-      {!rows && hasMore && !showAll && (
+      {hasMore && !showAll && (
         <button className={styles.showMoreButton} onClick={() => setShowAll(true)}>
           Show {remainingCount} more {remainingCount === 1 ? 'video' : 'videos'}
           <ChevronDown size={14} aria-hidden="true" />

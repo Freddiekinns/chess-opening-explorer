@@ -440,7 +440,7 @@ const BoardHomePage: React.FC = () => {
   const [homeSeen, setHomeSeen] = useState(!away);
   if (!away && !homeSeen) setHomeSeen(true);
 
-  const landed = prerenderFor(window.location.pathname);
+  const landed = up && !position ? prerenderFor(window.location.pathname) : null;
   const prerender = landed && <div dangerouslySetInnerHTML={{ __html: landed }} />;
 
   if (board.missing) {
@@ -457,7 +457,7 @@ const BoardHomePage: React.FC = () => {
     );
   }
   // What this response's HTML already said about the opening, until there is more.
-  if (up && !position && prerender) {
+  if (prerender) {
     return (
       <div className="detail-page-body">
         {board.failed && (

@@ -70,6 +70,11 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
     openOpening(opening, from);
   };
 
+  const selectResult = (rank: number) => {
+    trackEvent('search_select', { surface: 'overlay', rank, query_shape: queryShape(query) });
+    select(results[rank]);
+  };
+
   const surpriseMe = async () => {
     const opening = await fetchRandomOpening();
     if (opening) select(opening, 'surprise');
@@ -89,6 +94,9 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
             type="text"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
+            onKeyDown={(event) => {
+              if (event.key === 'Enter' && showResults) selectResult(0);
+            }}
             placeholder={homeBoard ? SEARCH_HINT : 'Search openings...'}
             className={styles.input}
           />
@@ -119,14 +127,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
                 <SearchRow
                   opening={opening}
                   saved={opening.saved}
-                  onSelect={() => {
-                    trackEvent('search_select', {
-                      surface: 'overlay',
-                      rank: i,
-                      query_shape: queryShape(query),
-                    });
-                    select(opening);
-                  }}
+                  onSelect={() => selectResult(i)}
                 />
               </li>
             ))}

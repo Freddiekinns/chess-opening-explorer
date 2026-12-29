@@ -90,8 +90,9 @@ describe('SearchOverlay', () => {
     );
     const { onClose } = renderOverlay();
     const input = screen.getByPlaceholderText('Search openings...');
-    await user.type(input, 'al{Enter}');
+    await user.type(input, '{Enter}');
     expect(onClose).not.toHaveBeenCalled();
+    await user.type(input, 'al');
     await screen.findByText('Alekhine Defense');
     await user.type(input, '{Enter}');
     expect(navigateMock).toHaveBeenCalledWith(`/opening/${encodeURIComponent('res-fen')}`);

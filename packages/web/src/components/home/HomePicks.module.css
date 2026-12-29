@@ -125,6 +125,11 @@
   min-height: 44px;
 }
 
+/* Inside, because the row cuts off what is outside it. */
+.chip:focus-visible {
+  outline-offset: -2px;
+}
+
 .chip:hover,
 .chipOn {
   color: var(--color-text-primary);

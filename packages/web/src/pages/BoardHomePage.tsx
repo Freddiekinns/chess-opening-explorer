@@ -752,6 +752,7 @@ const BoardHomePage: React.FC = () => {
               </div>
               <HomePicks
                 phone={phone}
+                shown={!away}
                 saved={repertoire}
                 kind={kind}
                 onKind={setKind}

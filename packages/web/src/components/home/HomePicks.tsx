@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import homeBoard from 'virtual:home-board';
 import { MiniBoard } from '../shared/MiniBoard';
@@ -39,21 +39,32 @@ interface KindTabsProps {
   onKind: (kind: string) => void;
 }
 
-const KindTabs: React.FC<KindTabsProps & { saved?: boolean }> = ({ kind, onKind, saved }) => (
-  <div className={styles.chips}>
-    {[...(saved ? [SAVED] : []), ...PICK_KINDS].map(({ id, title }) => (
-      <button
-        key={id}
-        type="button"
-        aria-pressed={kind === id}
-        className={`${styles.chip} ${kind === id ? styles.chipOn : ''}`}
-        onClick={() => onKind(id)}
-      >
-        {title}
-      </button>
-    ))}
-  </div>
-);
+const KindTabs: React.FC<KindTabsProps & { saved?: boolean; shown?: boolean }> = (props) => {
+  const { kind, onKind, saved, shown } = props;
+  const row = useRef<HTMLDivElement>(null);
+  // The one on show can start past the edge, once "Your repertoire" is before it.
+  useEffect(() => {
+    const on = row.current?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (!row.current || !on) return;
+    const past = on.getBoundingClientRect().right - row.current.getBoundingClientRect().right;
+    if (past > 0) row.current.scrollLeft += past;
+  }, [kind, saved, shown]);
+  return (
+    <div className={styles.chips} ref={row}>
+      {[...(saved ? [SAVED] : []), ...PICK_KINDS].map(({ id, title }) => (
+        <button
+          key={id}
+          type="button"
+          aria-pressed={kind === id}
+          className={`${styles.chip} ${kind === id ? styles.chipOn : ''}`}
+          onClick={() => onKind(id)}
+        >
+          {title}
+        </button>
+      ))}
+    </div>
+  );
+};
 
 /** Beside the kinds of pick, once something is saved. */
 const SAVED = { id: 'saved', title: 'Your repertoire' };
@@ -69,6 +80,8 @@ interface SavedOpening {
 
 interface HomePicksProps {
   phone: boolean;
+  /** Not behind an opening, where nothing has a width. */
+  shown: boolean;
   saved: SavedOpening[];
   /** The kind on show; null until one is chosen, when what's saved comes first. */
   kind: string | null;
@@ -86,7 +99,7 @@ interface HomePicksProps {
  * below would be off the screen.
  */
 export const HomePicks: React.FC<HomePicksProps> = (props) => {
-  const { phone, saved, onKind, onPick, onSaved, onSeeAll } = props;
+  const { phone, shown, saved, onKind, onPick, onSaved, onSeeAll } = props;
   const hasSaved = saved.length > 0;
   const kind =
     props.kind && (props.kind !== SAVED.id || hasSaved)
@@ -123,7 +136,7 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
   return (
     <div className={styles.home}>
       {!hasSaved && <h2 className={styles.title}>First openings to try</h2>}
-      <KindTabs kind={kind} onKind={onKind} saved={hasSaved} />
+      <KindTabs kind={kind} onKind={onKind} saved={hasSaved} shown={shown} />
       {kind === SAVED.id && (
         <section aria-label={SAVED.title}>
           {!phone && seeAllSaved && (

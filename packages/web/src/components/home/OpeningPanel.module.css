@@ -73,6 +73,11 @@
   cursor: pointer;
 }
 
+/* Inside, because the row cuts off what is outside it. */
+.tab:focus-visible {
+  outline-offset: -2px;
+}
+
 .tab:hover {
   color: var(--color-text-primary);
 }

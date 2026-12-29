@@ -66,6 +66,10 @@
   cursor: pointer;
 }
 
+.jump button:focus-visible {
+  outline-offset: -2px;
+}
+
 .jump [aria-current] {
   color: var(--color-text-primary);
   font-weight: var(--font-weight-semibold);

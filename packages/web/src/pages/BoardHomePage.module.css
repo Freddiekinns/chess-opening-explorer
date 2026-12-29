@@ -324,6 +324,11 @@
 }
 
 @media (min-width: 768px) {
+  /* Over the column beside the board, clear of Practice. */
+  .page {
+    --toast-at: 75%;
+  }
+
   .controls {
     flex-wrap: wrap;
   }
@@ -402,8 +407,8 @@
   }
 }
 
-/* The narrowest phones: the three buttons keep their words, with less round them. */
-@media (max-width: 359px) {
+/* The narrowest phones: the buttons keep their words, with less round them. */
+@media (max-width: 374px) {
   .controls {
     gap: 0;
   }

@@ -319,7 +319,8 @@ test.describe('phone', () => {
     await page.getByRole('button', { name: 'Save to repertoire' }).tap();
     await page.getByRole('link', { name: 'Explore' }).last().tap();
     await expect(page.getByRole('button', { name: 'Your repertoire' })).toBeAttached();
-    await expect(page.getByRole('button', { name: 'Gambits' })).toBeInViewport({ ratio: 1 });
+    // Not 1: at the very end of its row it is an eighth of a pixel past the edge.
+    await expect(page.getByRole('button', { name: 'Gambits' })).toBeInViewport({ ratio: 0.99 });
   });
 
   for (const width of [320, 360]) {

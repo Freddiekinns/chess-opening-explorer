@@ -117,6 +117,11 @@ function arrowPath(from: [number, number], to: [number, number], width: number):
 
 const box = ([col, row]: [number, number]) => ({ left: `${col * 12.5}%`, top: `${row * 12.5}%` });
 
+/** The same squares whoever sits at the bottom. */
+const DARK_SQUARES = Array.from({ length: 64 }, (_, i): [number, number] => [i % 8, i >> 3])
+  .filter(([col, row]) => (col + row) % 2 === 1)
+  .map((at) => <div key={at.join()} className={styles.dark} style={box(at)} />);
+
 export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
   fen,
   side,
@@ -290,6 +295,7 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
         setCursor(null);
       }}
     >
+      {DARK_SQUARES}
       {lastMove &&
         !plan &&
         [lastMove.from, lastMove.to].map((square) => (

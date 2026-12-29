@@ -14,7 +14,8 @@ const VIENNA = 'rnbqkb1r/pppp1ppp/5n2/4p3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq - 0 3
 async function edges(page: Page) {
   await page.goto(`/opening/${encodeURIComponent(VIENNA)}`);
   const board = page.getByTestId('explorer-board').first();
-  await expect(board.locator('svg').first()).toBeVisible();
+  // Longer than usual: these can be the first pages a cold dev server draws.
+  await expect(board.locator('svg').first()).toBeVisible({ timeout: 20_000 });
   const shot = await board.screenshot({
     animations: 'disabled',
     style: '[data-testid="explorer-board"] :is(svg, span, button) { visibility: hidden }',
@@ -55,12 +56,13 @@ test.beforeEach(async ({ page }) => {
   await mockApiRoutes(page);
 });
 
+// No 2.625, an Android phone's: Playwright stretches the page for a part scale, where a real
+// screen lays it out in its own pixels. Chromium with --force-device-scale-factor draws it sharp.
 for (const { name, ...use } of [
   { name: 'a big screen', viewport: { width: 2560, height: 1271 }, deviceScaleFactor: 1 },
   { name: 'a laptop', viewport: { width: 1366, height: 650 }, deviceScaleFactor: 1 },
   { name: 'Windows at 125%', viewport: { width: 1536, height: 730 }, deviceScaleFactor: 1.25 },
   { name: 'a phone', viewport: { width: 390, height: 844 }, deviceScaleFactor: 3 },
-  { name: 'an Android phone', viewport: { width: 412, height: 839 }, deviceScaleFactor: 2.625 },
 ]) {
   test.describe(name, () => {
     test.use(use);

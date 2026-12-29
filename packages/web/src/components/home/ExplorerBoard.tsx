@@ -145,6 +145,9 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
   // After a click the arrow keys still step through the line, as everywhere
   // else on the page. They move over the squares once Tab brought them here.
   const byPointer = useRef(false);
+  // A tap that plays a move puts the tags back under the finger, and the click
+  // that ends the tap lands on one. Only a press that began there is its own.
+  const tagPressed = useRef(false);
 
   const mover = fen.split(' ')[1] === 'b' ? 'b' : 'w';
   const pieceOn = (square: string) => pieces.find((p) => p.square === square);
@@ -175,6 +178,7 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
   const onPointerDown = (e: React.PointerEvent) => {
     onTouched?.();
     byPointer.current = true;
+    tagPressed.current = false;
     if (e.button !== 0) return;
     const { square } = at(e);
     if (!square) return;
@@ -381,9 +385,15 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
               style={{ left: `${col * 12.5 + 6.25}%`, top: `${row * 12.5 + 6.25 + shift}%` }}
               tabIndex={home ? 0 : -1}
               aria-label={`Play ${a.san}, ${a.tag} of games`}
-              onPointerDown={(e) => e.stopPropagation()}
+              onPointerDown={(e) => {
+                e.stopPropagation();
+                tagPressed.current = true;
+              }}
               onPointerUp={(e) => e.stopPropagation()}
-              onClick={() => onMove(a.from, a.to)}
+              onClick={(e) => {
+                // A click with no presses is the keyboard's.
+                if (tagPressed.current || e.detail === 0) onMove(a.from, a.to);
+              }}
             >
               {a.tag}
             </button>

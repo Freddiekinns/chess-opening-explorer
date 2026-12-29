@@ -16,8 +16,9 @@ test.describe('on a computer', () => {
     await page.goto(OPENING);
     await page.getByRole('tab', { name: /plans/i }).click();
     await expect(page.getByText(/^Seize central space/)).toBeVisible();
-    await page.getByRole('tab', { name: /learn|videos/i }).click();
+    await page.getByRole('tab', { name: 'Videos' }).click();
     await expect(page.getByRole('heading', { name: 'Sicilian Defense Basics' })).toBeVisible();
+    await page.getByRole('tab', { name: 'Studies' }).click();
     await expect(page.getByText('Sicilian Defense Essentials')).toBeVisible();
   });
 

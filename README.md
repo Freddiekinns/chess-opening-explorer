@@ -8,14 +8,13 @@ Lichess, curated YouTube videos and Lichess studies, and a move trainer.
 
 ## Features
 
-**Discover** (the landing page)
+**Discover** (the home page)
 
 - **Search**: server-side search with popularity-weighted ranking, backed by a
   small client-side index for instant name matching. Also understands ECO codes,
   move sequences and style words such as "aggressive gambit".
 - **Browse**: filter openings by level, style and family, and sort them.
-- **Paste a game**: paste any PGN to identify the opening it reached.
-- **Repertoire**: star openings to keep a saved list (its own tab on mobile).
+- **Repertoire**: star openings to keep a saved list.
 
 **Opening pages**
 
@@ -36,6 +35,7 @@ Lichess, curated YouTube videos and Lichess studies, and a move trainer.
 - Import your rated games from Chess.com or Lichess and see your results grouped
   by opening and family, as White and as Black, with strengths and weaknesses.
   Two sample reports show the result before you type a username.
+- **Paste a game**: paste any PGN to identify the opening it reached.
 
 ## Quick Start
 

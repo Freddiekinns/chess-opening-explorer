@@ -62,7 +62,7 @@ config headers override function headers and would clobber the per-band TTLs.
 The route also 403s known crawler user-agents before touching Lichess. Without
 the token the route 503s and the Win Rate panel falls back to snapshot stats.
 
-Since #204 the detail page asks it for **Masters only**. The Lichess levels
+Since #204 an opening's page asks it for **Masters only**. The Lichess levels
 (All and the four bands) come in the `/page/:fen` response as `bands` and
 `parentBands`, read from one `api/data/position-stats/NN.json` shard by
 `services/position-stats-service.js`: the same 3-month window Discover ranks

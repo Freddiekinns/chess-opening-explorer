@@ -42,7 +42,7 @@ putting them back. The moving parts are `middleware.ts` (repo root),
   holds. Fail open — the app still renders the position client-side.
 
 - **Only the API's 404 may render "Opening not found".** React replaces the
-  pre-rendered `#root` on mount, so whatever `OpeningDetailPage` shows after a
+  pre-rendered `#root` on mount, so whatever `BoardHomePage` shows after a
   failed fetch is what Googlebot's renderer keeps. It used to say "not found"
   for any failure — a cold-start timeout, a 5xx, the renderer declining the
   request — and 81 real opening pages sat in Search Console as soft 404s while
@@ -55,14 +55,14 @@ putting them back. The moving parts are `middleware.ts` (repo root),
   fetch answered (3s on a cold start) the rendered DOM held "Loading opening..."
   alone, and a failed fetch left only the error message. `main.tsx` calls
   `capturePrerender()` (`lib/prerender.ts`) before `createRoot`, and
-  `OpeningDetailPage` shows that HTML while loading and beneath a failed load —
-  only for the URL it was drawn for, never after an SPA step to another opening.
+  `BoardHomePage` shows that HTML while loading and beneath a failed load — only
+  for the URL it was drawn for, never after an SPA step to another opening.
   Where the middleware drew nothing, #root still holds index.html's spinner, and
   that is not captured: kept, it spun under the error message. **Do not render a
   bare loading or error state over the first page.**
 
-- **`middleware.ts` and `OpeningDetailPage` must agree on the description.**
-  React 19 hoists a component's `<meta>` into `<head>` **beside** the one the
+- **`middleware.ts` and `BoardHomePage` must agree on the description.** React
+  19 hoists a component's `<meta>` into `<head>` **beside** the one the
   middleware already wrote rather than replacing it, so any divergence leaves
   the crawler's rendered DOM holding both — including the boilerplate the page
   was de-indexed for. Both call `buildOpeningDescription` in
@@ -160,45 +160,44 @@ putting them back. The moving parts are `middleware.ts` (repo root),
 - **The pre-render carries links, and that is the point.** Slots `[10]`–`[12]`
   of the `SeoEntry` tuple hold ancestor links, related-opening links, and a flag
   saying the breadcrumb was cut — computed at build time by `TreeService` and
-  rendered into `#root` by `buildOpeningBody`. `OpeningNavigator` and
-  `OpeningTree` draw the same links after hydration; before 2026-08-28 that was
-  the **only** place they existed, so a crawler that did not run the JS found
-  12,106 dead ends and the sitemap was Google's sole route in — 3,615 pages sat
-  in "Discovered — currently not indexed" while 5,750 indexed pages earned 4,810
-  impressions in 90 days. **Do not take the links back out.** Empty arrays are
-  trimmed like trailing nulls, so read all three slots defensively.
+  rendered into `#root` by `buildOpeningBody`. The page draws the same links
+  after hydration; before 2026-08-28 that was the **only** place they existed,
+  so a crawler that did not run the JS found 12,106 dead ends and the sitemap
+  was Google's sole route in — 3,615 pages sat in "Discovered — currently not
+  indexed" while 5,750 indexed pages earned 4,810 impressions in 90 days. **Do
+  not take the links back out.** Empty arrays are trimmed like trailing nulls,
+  so read all three slots defensively.
 
-- **Googlebot renders the phone tree, so check links at ≤767px.**
-  `OpeningNavigator` is desktop-only; on phones `MobileDataSurface` draws the
-  breadcrumb, and until 2026-12-04 its collapsed row was a button of plain
-  names: the ancestors became links only after a tap. Google's live test of a
-  dropped page found 3 opening links in the rendered DOM (the alternatives),
-  none up the tree, against 11 at desktop width. The collapsed crumbs are now
-  links. A desktop-width check of the rendered DOM proves nothing here.
+- **Googlebot renders the phone tree, so check links at ≤767px.** Until
+  2026-12-04 the phone's collapsed breadcrumb was a button of plain names: the
+  ancestors became links only after a tap. Google's live test of a dropped page
+  found 3 opening links in the rendered DOM, none up the tree, against 11 at
+  desktop width. "Comes from" (`Parents` in `components/home/NextMoves.tsx`)
+  folds with CSS, so every parent it holds stays a link. A desktop-width check
+  of the rendered DOM proves nothing here.
 
 - **The breadcrumb is deduplicated by consecutive _name_, then capped at
-  three.** `deduplicateAncestors` in `lib/openingBook.ts` is the rule React
-  applies and the generator now matches it, because the two have to show the
-  same trail. Deduplicating by FEN instead removes almost nothing — a chain
-  repeats names, not positions — and leaves an 8.5-entry average with a 33-deep
-  worst case, which is not a breadcrumb and made the largest shard 485 KB. Root
-  plus the two nearest, and slot `[12]` tells the middleware to draw an ellipsis
-  rather than imply the trail is whole.
+  three.** `buildLinks` in `generate-seo-lookup.js` and the `trail` that
+  `position-service.js` sends the page follow one rule, because the two have to
+  show the same trail (`position-endpoint.test.js`). Deduplicating by FEN
+  instead removes almost nothing — a chain repeats names, not positions — and
+  leaves an 8.5-entry average with a 33-deep worst case, which is not a
+  breadcrumb and made the largest shard 485 KB. Root plus the two nearest, and
+  slot `[12]` tells the middleware to draw an ellipsis rather than imply the
+  trail is whole.
 
 - **The middleware also names each page's downloads.** index.html ships with the
   landing page's `data-route-preload` links, and `swapRoutePreloads`
   (`lib/routePreloads.ts`) replaces them with the requested route's, adding an
-  opening's data: its API URL, or its static file where the board is on. That is
-  why `/repertoire` is rewritten too. A page served without the swap still
-  works; it downloads the landing page's files as well.
-  `packages/web/AGENTS.md`, under First load, has the rest.
+  opening's static data file. That is why `/repertoire` is rewritten too. A page
+  served without the swap still works; it downloads the landing page's files as
+  well. `packages/web/AGENTS.md`, under First load, has the rest.
 
 - **The middleware takes the home page's first screen out of every other
-  route.** With the board home page on, index.html holds its content, not only a
-  spinner (`vite-plugins/homeShell.ts`). `fetchIndexHtml` and
-  `swapRoutePreloads` call `withoutHomeShell`; without it an opening whose
-  lookup failed, `/analyse` and `/repertoire` would open on the home page and
-  tell a crawler the same.
+  route.** index.html holds its content, not only a spinner
+  (`vite-plugins/homeShell.ts`). `fetchIndexHtml` and `swapRoutePreloads` call
+  `withoutHomeShell`; without it an opening whose lookup failed, `/analyse` and
+  `/repertoire` would open on the home page and tell a crawler the same.
 
 - **With the board on, one component draws `/` and every opening**
   (`BoardHomePage`). What the middleware drew stays up until the opening's data

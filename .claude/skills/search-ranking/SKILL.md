@@ -26,7 +26,7 @@ replaces that list a moment later. They must agree — see
   index to a search component.** They each had their own until 2026-08-03, and
   only the hero expanded abbreviations, so "kid" gave the King's Indian in one
   box and the Kiddie Countergambit in another. Surprise me is
-  `lib/randomOpening.ts`, shared the same way by the same three plus the landing
+  `lib/randomOpening.ts`, shared the same way by the same three plus the home
   page.
 
 - **Search matches names literally before it does anything fuzzy.**

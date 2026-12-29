@@ -139,7 +139,7 @@ describe('seo-lookup link payload', () => {
   });
 
   it('collapses a repeated name to the deeper position, as the React breadcrumb does', () => {
-    // lib/openingBook.ts deduplicateAncestors keeps the later of two
+    // The page's trail (position-service.js) keeps the later of two
     // consecutive entries sharing a name. A chain repeats names, not FENs, so
     // deduplicating by fen leaves an 8.5-entry average and a 33-deep worst case.
     const { ancestors } = buildLinks({

@@ -19,11 +19,22 @@ const HEADROOM = 5000;
 // Fetched as soon as the app mounts, on the production host.
 const POSTHOG = '../../node_modules/posthog-js/dist/module.slim.js';
 
+// Fetched once the page is idle, or on the first touch of the board.
+const CHESS = '../../node_modules/chess.js/dist/esm/chess.js';
+
 /** The lazy chunks each page fetches on its own, by source path in Vite's
  *  manifest. A lazy chunk that waits for a click does not belong here. */
 const PAGES = {
-  'landing page': ['src/pages/BoardHomePage.tsx', POSTHOG],
-  'opening page': ['src/pages/BoardHomePage.tsx', 'src/components/detail/PlayThrough.tsx', POSTHOG],
+  'landing page': ['src/pages/BoardHomePage.tsx', CHESS, POSTHOG],
+  'opening page': [
+    'src/pages/BoardHomePage.tsx',
+    'src/components/home/PlansTab.tsx',
+    'src/components/home/Shelf.tsx',
+    'src/components/home/MasterGames.tsx',
+    'src/components/detail/PlayThrough.tsx',
+    CHESS,
+    POSTHOG,
+  ],
 };
 
 const kB = (bytes) => `${(bytes / 1000).toFixed(1)} kB`;

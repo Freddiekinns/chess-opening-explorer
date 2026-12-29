@@ -103,8 +103,7 @@ function buildLinks(treeContext, canonicalOf = new Map()) {
   const target = (fen) => canonicalOf.get(fen) || fen;
 
   // Deduplicated by *consecutive name*, keeping the deeper position — the same
-  // rule `deduplicateAncestors` in lib/openingBook.ts applies to the breadcrumb
-  // React draws, because these two have to show the same trail.
+  // rule as the `trail` position-service.js sends the page, because these two have to show the same trail.
   //
   // Deduplicating by FEN instead removes almost nothing: a chain repeats names,
   // not positions, so the raw list averages 9.7 entries and the first attempt

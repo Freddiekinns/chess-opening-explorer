@@ -102,8 +102,8 @@ interface HomePicksProps {
  * and until then one for each job, with a tab for every other kind. A computer
  * has them all in the page, hidden by CSS, so their links are there to crawl. A
  * phone draws the one on show, and hides the line about it where the ways on
- * below would be off the screen. What's saved is laid out as a kind is on a
- * computer, so nothing moves from tab to tab; a phone has less room for it.
+ * below would be off the screen. What's saved is laid out as a kind is, so
+ * nothing moves from tab to tab.
  */
 export const HomePicks: React.FC<HomePicksProps> = (props) => {
   const { phone, shown, saved, onKind, onPick, onSaved, onSeeAll } = props;
@@ -127,7 +127,7 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
         key={opening.fen}
         opening={opening}
         side={side}
-        caption={phone ? undefined : `Playing ${side === 'white' ? 'White' : 'Black'}`}
+        caption={`Playing ${side === 'white' ? 'White' : 'Black'}`}
         onOpen={() => onSaved(opening, side)}
       />
     );
@@ -156,12 +156,10 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
       <KindTabs kind={kind} onKind={onKind} saved={hasSaved} shown={shown} />
       {kind === SAVED.id && (
         <section aria-label={SAVED.title}>
-          {!phone && (
-            <div className={styles.about}>
-              <p>{SAVED.blurb}</p>
-              {seeAllSaved}
-            </div>
-          )}
+          <div className={styles.about}>
+            <p>{SAVED.blurb}</p>
+            {!phone && seeAllSaved}
+          </div>
           <div className={styles.row}>{savedTiles}</div>
         </section>
       )}

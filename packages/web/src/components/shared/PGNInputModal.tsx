@@ -14,6 +14,9 @@ interface PGNInputModalProps {
   openingsData: OpeningForLookup[];
 }
 
+/** The lookup counts each side's move; players count a pair as one. */
+const moveNumber = (plies: number) => Math.ceil(plies / 2);
+
 export const PGNInputModal: React.FC<PGNInputModalProps> = ({
   isOpen,
   onClose,
@@ -193,11 +196,12 @@ export const PGNInputModal: React.FC<PGNInputModalProps> = ({
                   </div>
                   <div className="pgn-result-details">
                     {result.bestMatch?.isExactEndMatch ? (
-                      <span>Exact match at move {result.bestMatch.matchedAtMove}</span>
+                      <span>Exact match at move {moveNumber(result.bestMatch.matchedAtMove)}</span>
                     ) : (
                       <span>
-                        Last known opening at move {result.bestMatch?.matchedAtMove} of{' '}
-                        {result.totalMoves}
+                        Last known opening at move{' '}
+                        {moveNumber(result.bestMatch?.matchedAtMove ?? 0)} of{' '}
+                        {moveNumber(result.totalMoves)}
                       </span>
                     )}
                   </div>

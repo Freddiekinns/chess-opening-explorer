@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r3k2r/ppp2ppp/2n1b3/q7/1b1pN3/5N2/PPPB1PPP/R2QR1K1 w kq - 3 11",
+      "name": "Two Knights: Classical, Moller, 10.Bd2 Bb4",
+      "eco": "C56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Both plans spoke of a pinned c3-knight; the knight is on e4 and the b4-bishop attacks d2.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/1p1nbppp/p1p1pn2/3p2B1/2PP4/P1N1PN2/1PQ2PPP/2R1KB1R b K - 0 9",
+      "name": "QGD: Orthodox, Rubinstein Attack, Gruenfeld Variation",
+      "eco": "D64",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 gave the wrong name: the Capablanca manoeuvre is ...dxc4 and ...Nd5, not ...dxc4 and ...b5; plan 0 was vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/1p1nbppp/p1p1pn2/3p2B1/2PP4/P1N1PN2/1PQ2PPP/2R1KB1R b K - 1 9",
+      "name": "Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack",
+      "eco": "D64",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 0 and 3 were generic; overview was brochure copy.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp3pbp/2pp1np1/4p3/2PPP3/2N1BN2/PP2BPPP/R2QK2R w KQ - 0 8",
+      "name": "King's Indian: Gligoric-Taimanov, 7...c6",
+      "eco": "E92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 was generic and the lines after d5 and ...Ng4 weren't mentioned. American spellings converted in text otherwise kept.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2q1rk1/pp1n1pbp/3p1np1/2pP4/4PPb1/2N2N1P/PP2B1P1/R1BQ1RK1 b - - 0 11",
+      "name": "Benoni: Four Pawns, 9.Be2 Bg4 10.O-O Nbd7 11.h3",
+      "eco": "A68",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 used an open g-file that ...Bxf3 doesn't create; the overview called e4 a weakness the exchange gives White.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/pppnb1pp/4pp2/3pP1B1/3P3P/2N5/PPP2PP1/R2QKBNR w KQkq - 0 7",
+      "name": "French Defense: Alekhine-Chatard Attack, Teichmann Variation",
+      "eco": "C13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed White's strong replies Bd3 and Qh5+, and suggested artificial castling queenside; all plans lacked prefixes.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r4rk1/1bq1bppp/p2p1n2/np2p3/3PP3/5N1P/PPBN1PP1/R1BQR1K1 w - - 1 14",
+      "name": "Spanish: Closed, Chigorin, 13...Bb7",
+      "eco": "C99",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 was generic; the overview left out the open c-file and White's d5. American spellings converted in text otherwise kept.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1q1rk1/pp3ppp/2p1pnb1/8/PbBP4/2N1PN2/1P2QPPP/R1BR2K1 b - - 6 10",
+      "name": "Slav: Dutch, 8...O-O 9.Qe2 Bg6 10.Rd1",
+      "eco": "D19",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 1 and 2 were vague; the overview didn't explain the bishop on g6. American spellings converted in text otherwise kept.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2bppp/4pn2/2pp2B1/2PP4/2N2N2/PPQ1PPPP/R3KB1R w KQ - 0 7",
+      "name": "QGD: 4.Bg5 Be7 5.Nf3 O-O 6.Qc2 c5",
+      "eco": "D53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's e4 push doesn't fit the structure, and all four plans were generic about which exchanges lead where.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pbpp1ppp/1p2pn2/8/2P1P3/2NB1N2/PP1P1PPP/R1BQK2R b KQkq - 2 5",
+      "name": "English Opening: Anglo-Indian Defense, Queen's Indian Variation",
+      "eco": "A17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview had the bishop controlling d5; it guards e4 and blocks the d-pawn, so White needs Bc2 before d4.",
+      "severity": "substantive"
+    }
+  ]
+}

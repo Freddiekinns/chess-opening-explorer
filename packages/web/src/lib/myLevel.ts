@@ -36,13 +36,3 @@ export function setMyLevel(band: BandId): void {
   }
   broadcast();
 }
-
-export function clearMyLevel(): void {
-  unsaved = null;
-  try {
-    localStorage.removeItem(STORAGE_KEY);
-  } catch {
-    // ignore
-  }
-  broadcast();
-}

@@ -76,6 +76,8 @@ const AMAR_FEN = 'rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 1 1';
 // Same first four FEN fields as AMAR_FEN — the same board, reached by a
 // different move order. This is the only kind of duplicate in the corpus.
 const DUPLICATE_FEN = 'rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 3 2';
+// The same board again, under a name and a description of its own, as 263 are.
+const RENAMED_FEN = 'rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq - 5 3';
 const NO_STATS_FEN = 'rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R w KQkq - 0 8';
 // Two different positions that share a name, as 2,071 real pages do.
 const SHARED_A = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1';
@@ -98,6 +100,7 @@ const SHARD = {
   [AMAR_FEN]: ['Amar Opening', 'A00', '1. Nh3', DESCRIPTION, 1533432, 0.4284, 0.0498, 0.5216, null, null, [[SHARED_A, "King's Pawn Game"]], [[SHARED_B, 'Paris Gambit'], [DUPLICATE_FEN, 'Amar Gambit']]], // prettier-ignore
   [NO_STATS_FEN]: ['Quiet Line', 'A00', '1. Nh3 e5', 'A sideline with no recorded games.'],
   [DUPLICATE_FEN]: ['Amar Opening', 'A00', '1. Nh3', DESCRIPTION, 12, 0.5, 0.1, 0.4, AMAR_FEN],
+  [RENAMED_FEN]: ['Paris Opening', 'A00', '1. Nf3 Nf6 2. Ng1 Ng8 3. Nh3', 'The other record of this board.', 12, 0.5, 0.1, 0.4, AMAR_FEN], // prettier-ignore
   [SHARED_A]: ["King's Pawn Game", 'C20', '1. e4', 'The most played first move.', 3778178876, 0.5, 0.05, 0.45, null, 1], // prettier-ignore
   [SHARED_B]: ["King's Pawn Game", 'C20', '1. e4 e5', 'Black answers in kind.', 1501326875, 0.5, 0.05, 0.45, null, 1], // prettier-ignore
   [XSS_FEN]: ['Nasty Line', 'A00', '1. h4', 'A sideline.', 5, 0.5, 0.1, 0.4, null, null, [], [['f', '<script>alert(1)</script>']]], // prettier-ignore
@@ -380,7 +383,7 @@ describe('SEO middleware — shard failure must fail open', () => {
 });
 
 describe('SEO middleware — agrees with the React page', () => {
-  // React 19 hoists OpeningDetailPage's <meta> into <head> beside the one the
+  // React 19 hoists the page's <meta> into <head> beside the one the
   // middleware wrote, so the two descriptions have to be the same string.
   const { buildOpeningDescription } = loadSiteConfig();
 
@@ -398,13 +401,15 @@ describe('SEO middleware — agrees with the React page', () => {
     );
   });
 
-  it('emits exactly one canonical, because the page no longer renders one', async () => {
+  it('emits exactly one canonical, because the page renders none', async () => {
     const page = fs.readFileSync(
-      path.join(ROOT, 'packages', 'web', 'src', 'pages', 'OpeningDetailPage.tsx'),
+      path.join(ROOT, 'packages', 'web', 'src', 'pages', 'BoardHomePage.tsx'),
       'utf-8'
     );
-    expect(page).not.toMatch(/rel="canonical"/);
-    expect(page).not.toMatch(/property="og:url"/);
+    const head = page.slice(page.indexOf('const OpeningHead'));
+    expect(head).toContain('buildOpeningDescription');
+    expect(head).not.toMatch(/rel="canonical"/);
+    expect(head).not.toMatch(/property="og:url"/);
   });
 });
 
@@ -427,7 +432,7 @@ describe('SEO middleware — untouched routes', () => {
 
 describe('SEO middleware — paths that are not pages', () => {
   /**
-   * App.tsx renders LandingPage for `*`, so before this branch every typo and
+   * App.tsx renders the home page for `*`, so before this branch every typo and
    * every stale URL answered 200 with the landing page behind it. Search
    * Console was reporting 42 of them as soft 404s.
    */
@@ -580,6 +585,7 @@ describe('SEO middleware — route preloads', () => {
     analyse: ['/assets/A.js'],
     repertoire: ['/assets/R.js'],
     opening: ['/assets/O.js'],
+    positions: '/assets/data-abc',
   };
 
   // What vite-plugins/firstLoad.ts writes; the source index.html has neither.
@@ -599,18 +605,71 @@ describe('SEO middleware — route preloads', () => {
     expect(html).not.toContain(link('/assets/L.js'));
   });
 
-  it('asks for an opening’s data at the URL the page will fetch', async () => {
+  it('asks for an opening’s position, from the file its page reads', async () => {
     const html = await (await get(openingUrl(AMAR_FEN))).text();
     expect(html).toContain(link('/assets/O.js'));
     expect(html).toContain(
-      `<link rel="preload" as="fetch" crossorigin href="/api/openings/page/${encodeURIComponent(AMAR_FEN)}" data-route-preload>`
+      '<link rel="preload" as="fetch" crossorigin href="/assets/data-abc/board/positions/'
     );
+  });
+
+  // The board's page looks an opening up by its board, so it describes the
+  // record that owns it. React adds its description beside this one.
+  it('describes a second address as the page there will', async () => {
+    const board = await (await get(openingUrl(RENAMED_FEN))).text();
+    expect(board).toContain('<title>Amar Opening');
+    expect(board).toContain('The Amar Opening is a highly unorthodox');
+    expect(board).not.toContain('Paris Opening');
+    expect(board).not.toContain('The other record of this board.');
+    expect(board).toContain(`href="https://openingbook.xyz${openingUrl(AMAR_FEN)}"`);
   });
 
   it('asks for no data on an opening that does not exist', async () => {
     const res = await get(openingUrl('8/8/8/8/8/8/8/8 w - - 0 1'));
     expect(res.status).toBe(404);
-    expect(await res.text()).not.toContain('/api/openings/page/');
+    expect(await res.text()).not.toContain('/board/positions/');
+  });
+});
+
+// index.html carries the home page's first screen (vite-plugins/homeShell.ts),
+// and it is every route's document. Left in, 12,377 pages would open on the
+// home page and say so to a crawler.
+describe('SEO middleware — the home page’s first screen', () => {
+  const HOME = 'Find an opening to explore';
+  beforeEach(() => {
+    const piece = (html) => `<!--home-shell-->${html}<!--/home-shell-->`;
+    indexHtml = indexHtml
+      .replace('</head>', `${piece('<link rel="stylesheet" href="/assets/home.css">')}</head>`)
+      .replace('<div id="root">', `<div id="root">${piece(`<div><h1>${HOME}</h1></div>`)}`);
+  });
+
+  it('is on the home page', async () => {
+    expect(await (await get('/')).text()).toContain(HOME);
+  });
+
+  it.each([
+    ['/analyse'],
+    ['/repertoire'],
+    ['/some-random-page'],
+    [openingUrl(AMAR_FEN)],
+    [openingUrl('8/8/8/8/8/8/8/8 w - - 0 1')],
+  ])('is not on %s', async (pathname) => {
+    const html = await (await get(pathname)).text();
+    expect(html).not.toContain(HOME);
+    expect(html).not.toContain('/assets/home.css');
+    expect(html).toContain('<div id="root">');
+  });
+
+  it('is not on an opening whose details did not load', async () => {
+    const answer = global.fetch;
+    global.fetch = jest.fn(async (input, init) =>
+      String(input.url ?? input).includes('/seo-lookup/')
+        ? new Response('', { status: 503 })
+        : answer(input, init)
+    );
+    const res = await get(openingUrl(AMAR_FEN));
+    expect(res.status).toBe(200);
+    expect(await res.text()).not.toContain(HOME);
   });
 });
 

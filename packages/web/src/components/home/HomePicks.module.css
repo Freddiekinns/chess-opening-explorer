@@ -1,0 +1,225 @@
+/* What a kind is about, and the way to all of it. */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: 48px;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-family-primary);
+  font-size: var(--text-md);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-snug);
+}
+
+.about p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+  line-height: var(--line-height-snug);
+}
+
+.seeAll {
+  flex-shrink: 0;
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-primary);
+  font-size: var(--text-base);
+  line-height: 36px;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.seeAll:hover {
+  text-decoration-color: currentColor;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.off {
+  display: none;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+  min-width: 0;
+  color: var(--color-text-primary);
+  text-decoration: none;
+}
+
+/* MiniBoard sets its size inline, in pixels; here the column sets it. */
+.tile .board {
+  width: 100% !important;
+  height: auto !important;
+  border-radius: var(--radius-sm);
+}
+
+.tile:hover .board {
+  box-shadow: 0 0 0 2px var(--color-brand-orange);
+}
+
+.tileName {
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-snug);
+  text-wrap: balance;
+}
+
+.caption {
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+}
+
+.chips {
+  display: flex;
+  justify-content: space-between;
+  gap: 0 var(--space-2);
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.chip {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* Inside, because the row cuts off what is outside it. */
+.chip:focus-visible {
+  outline-offset: -2px;
+}
+
+.chip:hover,
+.chipOn {
+  color: var(--color-text-primary);
+}
+
+.chipOn {
+  box-shadow: inset 0 -2px 0 var(--color-text-primary);
+}
+
+@media (max-width: 1199px) {
+  .row {
+    gap: var(--space-3);
+  }
+
+  .caption {
+    font-size: var(--text-sm);
+  }
+}
+
+/* Room for a name on two lines, so what is under the tiles stays put. */
+@media (min-width: 768px) and (min-height: 721px) {
+  .tileName {
+    min-height: 2lh;
+  }
+}
+
+/* Tiles no wider than a short window has the height for. */
+@media (min-width: 768px) and (max-height: 720px) {
+  .about {
+    min-height: 36px;
+  }
+
+  .row {
+    grid-template-columns: repeat(3, minmax(0, 190px));
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 767px) {
+  .chips {
+    gap: 0 var(--space-4);
+    margin-bottom: var(--space-2);
+  }
+
+  .chip {
+    min-height: 40px;
+  }
+
+  .about {
+    display: none;
+    min-height: 0;
+    margin-bottom: var(--space-1-5);
+  }
+
+  /* As tall as a caption, whose place it can take. */
+  .about p,
+  .seeAll {
+    font-size: var(--text-sm);
+    line-height: inherit;
+  }
+
+  .seeAll {
+    position: relative;
+    min-height: 0;
+  }
+
+  /* Easier to tap than it is tall. */
+  .seeAll::after {
+    position: absolute;
+    inset: -9px 0;
+    content: '';
+  }
+
+  /* With no room for both, the way to the rest takes the captions' line. */
+  .more .about {
+    display: flex;
+  }
+
+  .more .caption {
+    display: none;
+  }
+
+  /* A variation's full name can run to seven lines, and push the ways on under
+     the navigation. The board says which it is. */
+  .tileName {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    min-height: 2lh;
+    font-size: var(--text-sm);
+  }
+}
+
+/* What a kind is about, where a phone has the room for it. */
+@media (max-width: 767px) and (min-height: 740px),
+  (min-width: 375px) and (max-width: 767px) and (min-height: 660px) {
+  .about {
+    display: flex;
+  }
+
+  .more .caption {
+    display: block;
+  }
+}
+
+/* One line, though the longest of the five is a hair wider than the page. */
+@media (min-width: 375px) and (max-width: 767px) {
+  .about p,
+  .seeAll {
+    font-size: min(var(--text-sm), 3.3vw);
+    white-space: nowrap;
+  }
+}

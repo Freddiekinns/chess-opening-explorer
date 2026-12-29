@@ -30,7 +30,7 @@ const {
 const DEFAULT_COURSES = path.join(__dirname, '..', 'api', 'data', 'courses.json');
 const ECO_DIR = path.join(__dirname, '..', 'api', 'data', 'eco');
 const POPULARITY_PATH = path.join(__dirname, '..', 'api', 'data', 'popularity_stats.json');
-const DISPLAYED_TOP_N = 5; // StudiesGallery's INITIAL_DISPLAY_COUNT
+const DISPLAYED_TOP_N = 5; // shown first when the baselines were set; the page shows 3 now
 
 function loadEco() {
   const eco = {};

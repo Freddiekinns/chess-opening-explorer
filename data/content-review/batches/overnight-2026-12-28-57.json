@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "rn1qkb1r/pb1p1ppp/1p2pn2/2p5/2PP4/P1N2N2/1PQ1PPPP/R1B1KB1R w KQkq - 0 7",
+      "name": "Queen's Indian: Petrosian, 4...Ba6 5.Qc2 Bb7 6.Nc3 c5",
+      "eco": "E12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview promised an isolated queen's pawn for White, which does not arise here; all four plans were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/pb1p1pp1/1p2pn1p/2p5/1bPP3B/2N1PN2/PP3PPP/R2QKB1R w KQkq - 0 8",
+      "name": "Queen's Indian: 5.Bg5 h6 6.Bh4 Bb4 7.e3 c5",
+      "eco": "E13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Both plans were lists; the exchange on c3 and ...g5 with ...Ne4 were missing, and the overview was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/1p1nbppp/p1pp1n2/4p3/2PPP3/2N2N2/PPQ1BPPP/R1B2RK1 w - - 0 9",
+      "name": "Old Indian: Main Line, 8.Qc2 a6",
+      "eco": "A55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 included a rook route with no purpose, plan 3 was not a plan, and the plans lacked the usual prefixes.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp1p1pp1/4pn1p/2pP4/2P4B/2b5/PP2PPPP/R2QKBNR w KQkq - 0 7",
+      "name": "Nimzo-Indian: Leningrad, 6.d5 Bxc3+",
+      "eco": "E30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 was generic, plan 2 had American spelling and the way out of the h4 pin was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/pppnppbp/3p2p1/8/2PPP1b1/2N1B3/PP2BPPP/R2QK1NR b KQ - 7 8",
+      "name": "King's Indian: 6.Be2 Bg4 7.Be3 Nfd7 8.Ng1",
+      "eco": "E91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The notation \"Ng1xBe2\" and the claim that ...f5 is the thematic answer hid the point of 8.Ng1, which avoids ...Bxf3 and pressure on d4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/1p2ppbp/p2p1np1/8/2P5/2NQ2P1/PP1BPPBP/R4RK1 b - - 1 11",
+      "name": "English: Symmetrical, Main Line 7.d4, 10.Qd3 a6 11.Bd2",
+      "eco": "A39",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 put b4 pressure on the c-file, which White's own pawn blocks, and plan 2 missed ...Nd7-c5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk1nr/ppp1npbp/3p2p1/2PPp3/4P3/2N1B3/PP3PPP/R2QKBNR b KQkq - 0 7",
+      "name": "Modern: Averbakh, Kotov, 5.Be3 e5 6.d5 Nce7 7.c5",
+      "eco": "A42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said White restrains ...f5 with g3 or f4 and plan 2 sent the e7-knight to g8, which is occupied; Nb5 and Bb5+ were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pp2pppp/3p1n2/8/2PnP3/5P2/PP4PP/RNBQKB1R w KQkq - 0 7",
+      "name": "Sicilian: Prins (Moscow), 5...Nc6 6.c4 Nxd4",
+      "eco": "B54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Both plans were general; ...Be6 with ...Qa5 and the queen's need to leave d4 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/4P3/3p4/5N2/PPP1BPPP/RNBQK2R b KQkq - 0 5",
+      "name": "King's Pawn Game: Tayler Opening, Basman Gambit",
+      "eco": "C44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 gave ...d5 at once, which leaves the attacked f6-knight hanging; the knight has to move first.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pppn1ppp/4pn2/8/Q1pP4/2N2N2/PP2PPPP/R1B1KB1R w KQkq - 0 6",
+      "name": "QGA: Mannheim, 4...Nbd7 5.Nc3 e6",
+      "eco": "D23",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 3 and 4 were descriptive rather than plans, e4 was missing, and prefixes were absent.",
+      "severity": "minor"
+    }
+  ]
+}

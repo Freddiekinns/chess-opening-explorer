@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1b2rk1/pp1n1pbp/1qpp1np1/2P1p3/3PP3/2N2NPP/PP3PB1/R1BQ1RK1 b - - 0 10",
+      "name": "King's Indian: Fianchetto, Classical, 9.h3 Qb6 10.c5",
+      "eco": "E69",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 talked of d6 as an outpost and plan 3 of dxc6 (White has no pawn that can take there after the main line); the forcing line 10...dxc5 11.dxe5 Ne8 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "2rq1rk1/pp1bpp2/3p1npb/4n2p/3NP2P/1BN2P2/PPPQ2P1/2KR3R w - - 0 14",
+      "name": "Sicilian: Dragon, Yugoslav, Main Line, 12.h4 h5 13.Bh6 Bxh6",
+      "eco": "B78",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 said ...Rxc3 destroys White's kingside pawn cover; White's king is on the queenside. The overview did not say that ...Rxc3 follows at once.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k2r/p1q1nppp/1p2p3/2ppP3/P2P4/2P2N2/2P2PPP/R1BQKB1R w KQkq - 0 9",
+      "name": "French: Winawer, 6...Ne7 7.Nf3 Qc7 8.a4 b6",
+      "eco": "C19",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy and did not say how White meets ...Ba6 (Bb5+); plans did not mention it either.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2q1rk1/p2nbppp/bpp1pn2/3p4/2PP4/1P3NP1/P1Q1PPBP/RNBR2K1 w - - 2 10",
+      "name": "Catalan: Closed, 7.Qc2 c6 8.b3 b6 9.Rd1 Ba6",
+      "eco": "E08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 developed the a6-bishop again with ...Bb7; plan 1 had the break from e3 (the pawn is on e2).",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1k1nr/pp2ppbp/3p2p1/q1p5/2PPP3/2N2N2/PP3PPP/R1BQKB1R w KQkq - 2 6",
+      "name": "Modern: c4 Pterodactyl",
+      "eco": "A42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview missed the main threat (...Bxc3+ breaking the pawns); plans lacked standard prefixes and plan 3 was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1k1nr/pp2ppbp/3p2p1/q1p5/2PPP3/2N2N2/PP3PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Pterodactyl Defense",
+      "eco": "A42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The overview said the queen check forced the knight to c3, though White chose to block there; plan 1 mixed ...e6 and ...d5 (two moves for a pawn already on d6) with ...Rb8.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp2nppp/2n1p3/2ppP3/3P3P/P1P2N2/2P2PP1/R1BQKB1R b KQkq - 2 8",
+      "name": "French: Winawer, 6...Ne7 7.h4 Nbc6",
+      "eco": "C18",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 2 called ...c4 a way to undermine the centre (it closes the queenside), and plan 3 was vague.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/p2p1ppp/1pn1pn2/2p5/2PPP3/P1PB4/4NPPP/R1BQK2R b KQ - 0 9",
+      "name": "Nimzo-Indian: Saemisch, 5...O-O 6.e3 c5 7.Bd3 Nc6 8.Ne2 b6 9.e4",
+      "eco": "E29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans missed the main ideas: ...Ne8 dodges the pin with Bg5 and prepares ...f5, and the target is c4 with ...Ba6 and ...Na5, not the c-file (closed). ...d5 is not the break here.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp1ppppp/8/2p5/1P1P4/8/P1P1PPPP/RNBQKBNR b KQkq - 0 2",
+      "name": "Benoni Defense: Zilbermints-Benoni Gambit",
+      "eco": "A43",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plans 1 and 2 did not say what White gets or how Black consolidates.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqr1k1/pp3pb1/3p1npp/2pP4/4P3/2N1BP2/PP1Q2PP/R3KBNR w KQ - 4 11",
+      "name": "Benoni: Saemisch, 8.Bg5 h6 9.Be3 O-O 10.Qd2 Re8",
+      "eco": "A65",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White castle kingside behind a g4-g5 storm, and plan 4 claimed a knight on c7 presses on e4; plan 3 was generic.",
+      "severity": "substantive"
+    }
+  ]
+}

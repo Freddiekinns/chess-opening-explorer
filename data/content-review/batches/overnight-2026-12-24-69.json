@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r3kbnr/pp1qpppp/2np4/2p5/2P1P3/5N2/PP1P1PPP/RNBQ1RK1 b kq - 2 6",
+      "name": "Sicilian: 3.Bb5+, Sokolsky, 5...Nc6 6.O-O",
+      "eco": "B52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview did not mention the bishop trade; plans now name the squares.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1kb1r/1pq1pppp/p2p1n2/8/3NPP2/2N5/PPP3PP/R1BQKB1R w KQkq - 1 7",
+      "name": "Sicilian: Najdorf, 6.f4 Qc7",
+      "eco": "B93",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 castled queenside behind a g-pawn storm, not the normal treatment of 6.f4; White castles short.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/pb1pbppp/1p2pn2/2p5/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 4 8",
+      "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 c5 6.O-O Be7 7.Nc3 O-O",
+      "eco": "E14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 called ...b5 a minority attack with a pawn already on b6; ...d5 and White's immediate d5 idea were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/pbppb1pp/1p2p3/5p2/2PP4/2Q2NP1/PP2PPBP/R1B2RK1 w - - 0 10",
+      "name": "Queen's Indian: Old Main Line, 9.Qxc3 f5",
+      "eco": "E19",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 pushed from e3, where White has no pawn; plan 3 was generic. Black's ...Bf6 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkbnr/pppb1ppp/3p4/4P3/4P3/8/PPP2PPP/RNBQKBNR w KQkq - 1 4",
+      "name": "King's Pawn Game: Philidor Gambit",
+      "eco": "C20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview did not say what Black gets for the pawn or who is better.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b2rk1/2q1bppp/p2p1n2/np2p3/3pP3/2P2N1P/PPBN1PP1/R1BQR1K1 w - - 0 13",
+      "name": "Spanish: Closed, Chigorin, 12...cxd4",
+      "eco": "C99",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1's f4 and plan 2's ...b4 are secondary; the c-file and the attack on c2 and d4 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+      "name": "Horwitz Defense: Zilbermints Gambit",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview did not explain that Black has lost a move compared with the Englund; plan 1 promised a kingside attack.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qk1nr/ppp2ppp/2np4/b3p3/2BPP1b1/2P2N2/P4PPP/RNBQ1RK1 w kq - 1 8",
+      "name": "Italian Game: Evans Gambit, Alapin-Steinitz Variation",
+      "eco": "C52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 recommended Qb3, which allows ...Bxf3 with a good game for Black; Bb5 is the usual move.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1ppbp/6p1/3n4/3PP3/5NP1/PP3PBP/RNBQK2R b KQ - 0 7",
+      "name": "Neo-Gruenfeld, 6.cxd5 Nxd5 7.e4",
+      "eco": "D73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were close; the pin with ...Bg4 and the main ...Nb6 are now explained.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1pp1/4pn1p/2p3B1/3P4/2P2N2/PP2PPPP/RN1QKB1R w KQkq - 0 5",
+      "name": "Torre Attack: 3...c5 4.c3 h6",
+      "eco": "A46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans claimed pawn weaknesses and a g-file for Black after Bxf6, but the queen recaptures and the pawns stay intact.",
+      "severity": "substantive"
+    }
+  ]
+}

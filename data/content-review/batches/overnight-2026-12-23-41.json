@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/1p3ppp/p2ppn2/8/2PNP3/3B4/PP3PPP/RNBQ1RK1 b kq - 0 7",
+      "name": "Sicilian: Kan, 5.Bd3 Nf6 6.O-O d6 7.c4",
+      "eco": "B42",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's Hedgehog set-up and the freeing ...d5 were missing, and plan 4 named ...e5 as the main break.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/pp2ppbp/6p1/2pp4/8/3P1NP1/PPP1PPBP/RNBQ1RK1 b kq - 0 5",
+      "name": "Reti: KIA, 2...c5 + 3...g6",
+      "eco": "A08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called symmetrical although Black holds the centre with c5 and d5; plans 3 and 4 were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/pp2pppp/2p2n2/3p4/2P3b1/1P3N2/PB1PPPPP/RN1QKB1R w KQkq - 3 5",
+      "name": "English: Capablanca",
+      "eco": "A12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The bishop on g4 does not pin the f3-knight (the e2-pawn stands between it and the queen); plans rewritten around ...e5 and Ne5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/pp2pppp/2p2n2/3p4/2P3b1/1P3N2/PB1PPPPP/RN1QKB1R w KQkq - 2 5",
+      "name": "Réti Opening: Anglo-Slav Variation, Capablanca Variation",
+      "eco": "A12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "No pin on f3 (e2-pawn in the way), and White must control e5, not e4, to stop Black's break.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp2ppp/3p4/3QP3/4n3/5N2/PPP2PPP/RNB1KB1R b KQkq - 1 5",
+      "name": "Philidor Defense: Nimzowitsch Variation, Rellstab Variation",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of 5.Qd5 (it attacks the e4-knight) and the main reply 5...Nc5 6.Bg5 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1k1nr/pp1ppp1p/6p1/q1pP4/2P5/2P5/P3PPPP/R1BQKBNR w KQkq - 1 6",
+      "name": "Pterodactyl Defense: Fianchetto, Queen Pteranodon",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was padded and plan 2 suggested Qb1; the weak dark squares left by ...Bxc3+ were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pp3ppp/4p3/2pP4/2p5/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 1 5",
+      "name": "QGA: 3.Nf3 c5 4.d5 e6 5.Nc3",
+      "eco": "D21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Described as a sharp Benoni; the usual 5...exd5 6.Qxd5 leads to an early queen trade with a small White edge.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pp3pbp/2np2p1/2p1p3/4PP2/2NP2P1/PPP3BP/R1BQK1NR w KQkq - 0 7",
+      "name": "Sicilian Defense: Closed, Botvinnik Defense, with f4",
+      "eco": "B25",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The hole on d5 and the grip on d4, the point of the Botvinnik set-up, were not explained; f5 added to White's plan.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk1nr/pp1p1pbp/2n3p1/1Bp1p3/3PP3/2P2N2/PP3PPP/RNBQ1RK1 b kq - 0 6",
+      "name": "Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Fianchetto Variation, Gufeld Gambit",
+      "eco": "B31",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White gives up the d-pawn; the page spoke of sacrificing structure and an isolated pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/p3pppp/8/1ppP4/2p1P3/8/PP3PPP/RNBQKBNR w KQkq - 0 5",
+      "name": "Queen's Gambit Accepted: Central Variation, Rubinstein Defense, Yefimov Gambit",
+      "eco": "D20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black holds the c4-pawn with ...b5; plan 2 sent a knight to c4, where Black's own pawn stands.",
+      "severity": "substantive"
+    }
+  ]
+}

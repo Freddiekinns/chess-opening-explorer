@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r2q1rk1/3nppbp/3p2p1/2pP4/4P1n1/2N2NP1/PP3PKP/R1BQR3 w - - 7 13",
+      "name": "Benko Gambit: 7.e4, Main Line, 11...Nbd7 12.Re1 Ng4",
+      "eco": "A59",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 1 called ...Ra8-b8 a rook lift and both plans ran on.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp3pbp/3p1np1/2pP4/4P3/2N2P2/PP2N1PP/R1BQKB1R b KQkq - 2 8",
+      "name": "Benoni: Saemisch, 8.Nge2",
+      "eco": "A65",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 said a knight on g3 challenges the g7-bishop; the text made a pawn storm the main idea and missed ...h5 against the g3-knight.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/p4ppp/1p2pn2/6B1/1bBP4/2N2N2/PP3PPP/R2Q1RK1 b - - 1 10",
+      "name": "Nimzo-Indian: Main Line, Karpov, 10.Bg5",
+      "eco": "E54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 had a b7-bishop pressing d4, which isn't on its diagonal; plan 2 said controlling e5 stops the blockade, which happens on d5. Spelling or prefixes converted in the kept fields.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/pp1pppbp/6p1/2p5/4PP2/6P1/PPPP2BP/RNBQK1NR b KQkq - 0 4",
+      "name": "Sicilian: 2.g3",
+      "eco": "B20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy and missed that Black can strike with ...d5 at once; plans lacked prefixes.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/p1p1pppp/8/1p1p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+      "name": "Queen's Gambit Declined: Zilbermints Gambit",
+      "eco": "D06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Text treated the gambit as giving real compensation; White is clearly better after 3.cxb5 or 3.cxd5. Plans 2 and 3 were generic and plan 4 skipped 3.cxd5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/pp3ppp/2p1pnb1/4N3/PbBP4/2N1P3/1P2QPPP/R1B2RK1 b - - 6 10",
+      "name": "Slav: Dutch, 8...O-O 9.Qe2 Bg6 10.Ne5",
+      "eco": "D19",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 3 moved the queen's rook to d1 for no reason and plan 4 was generic. Plans lacked prefixes.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/ppp1b1pp/3ppn2/5p2/2PP4/6PN/PP2PPBP/RNBQ1RK1 w - - 0 7",
+      "name": "Dutch: 2.c4 Nf6 3.g3 e6 4.Bg2 Be7 5.Nh3 O-O 6.O-O d6",
+      "eco": "A91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 pushed ...g5 and left out ...e5, the point of ...d6, which is easier with White's knight on h3. Plans 3 and 4 were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1bnr/2pppkpp/p7/1p5Q/4P3/8/PPPP1PPP/RNB1K1NR b KQ - 1 4",
+      "name": "St. George Defence",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans described a speculative sacrifice, but it wins by force: 4...Ke6 and 4...Kf6 allow mate and 4...g6 loses the a8-rook to Qd5+.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/1p2bppp/p1n1pn2/2p5/P1BP4/2N1PN2/1P2QPPP/R1B2RK1 b kq - 4 9",
+      "name": "QGA: Classical, Rubinstein, 8.Nc3 Be7 9.Qe2",
+      "eco": "D27",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy and didn't explain a4, the hole on b4 or the queen on e2. Spelling or prefixes converted in the kept fields.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/1p3pbp/p2p1np1/3Pp3/4P3/2N1BP2/PP1Q2PP/R3KBNR w KQ - 0 10",
+      "name": "King's Indian: Saemisch, Orthodox, 7.d5 c6 8.Qd2 cxd5 9.cxd5 a6",
+      "eco": "E88",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy and called ...a6 a pawn break.",
+      "severity": "minor"
+    }
+  ]
+}

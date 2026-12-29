@@ -96,7 +96,9 @@ solving side, ordered by moved kept, board kept, then popularity.
 | Expert (2200)       | 2300+         |
 
 Windows do not overlap. A line with fewer than three puzzles borrows from the
-level below. Lines are named positions of 3+ ply with 5,000+ games at 1400.
+level below. The page sets its three easiest first, and leaves one 300 or more
+above the level's window (`TOO_HARD` in `PlayThrough.tsx`) for "more puzzles".
+Lines are named positions of 3+ ply with 5,000+ games at 1400.
 
 **Surprises** (spike 16). Opponent move off the line: 10%+ of games at the band,
 500+ games, from ply 4, same family or unnamed; the position after it needs 300+

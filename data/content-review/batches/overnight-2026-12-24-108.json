@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbq1rk1/pp2ppbp/3p1np1/2p5/2PPPP2/2N2N2/PP2B1PP/R1BQK2R b KQ - 1 7",
+      "name": "King's Indian Defense: Four Pawns Attack, Fluid Attack",
+      "eco": "E78",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3's pawn storm and plan 4's list missed the pressure on d4; overview was brochure copy.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp3pbp/3p1np1/2pP4/2N2B2/2N5/PP2PPPP/R2QKB1R b KQ - 5 9",
+      "name": "Benoni: Nimzowitsch, 7...Bg7 8.Nc4 O-O 9.Bf4",
+      "eco": "A61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 used a3 to stop ...b5 and put a rook on d1 before anything else; overview said the line suits tacticians without saying why.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp3pbp/n2p1np1/2pP4/4P3/2N5/PP1NBPPP/R1BQ1RK1 b - - 7 10",
+      "name": "Benoni: Classical, 9.O-O Na6 10.Nd2",
+      "eco": "A73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 sent the d2-knight to f1 instead of c4; plan 4 was vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/ppp1pppp/1n6/4N3/2PP2b1/8/PP2BPPP/RNBQK2R b KQkq - 0 7",
+      "name": "Alekhine Gambit",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 used the bishop that has just been traded or is about to be; no plan named the trap on e5.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pp2ppbp/2np2p1/8/2P1P3/8/PPN1BPPP/RNBQK2R b KQkq - 1 7",
+      "name": "Sicilian: Maroczy Bind, 6.Nc2 d6 7.Be2",
+      "eco": "B37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 gave Black a Hedgehog, which doesn't fit a kingside fianchetto; plans 1 and 4 were vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1k2r/1pqp1ppp/p1N1pn2/8/1b2P3/2N1B3/PPP1BPPP/R2Q1RK1 b kq - 0 9",
+      "name": "Sicilian: Taimanov, 6.Be3 a6 7.Be2 Nf6 8.O-O Bb4 9.Nxc6",
+      "eco": "B49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Said White gives up the bishop pair and described a backward d6-pawn; White has both bishops and Black's pawn is on d7.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/1p3pp1/p1nppn1p/6B1/3NP3/2N5/PPPQ1PPP/2KR1B1R w kq - 0 9",
+      "name": "Sicilian: Richter-Rauzer, 7...a6 8.O-O-O h6",
+      "eco": "B66",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 joined ...h6 and ...g5 as a lever and plan 3 was generic; missed that the g5-bishop must move first.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN3P1/PPP2P1P/R1BQKB1R w KQkq - 2 8",
+      "name": "Sicilian: Najdorf, 6.g3 e5 7.Nb3 Be7",
+      "eco": "B91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Both plans were long lists with no reason; overview was brochure copy.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qk2r/pbp1bppp/1p2p3/3n4/3P4/P1N1PN2/1P3PPP/R1BQKB1R w KQkq - 1 8",
+      "name": "Queen's Indian: Petrosian, 6.cxd5 Nxd5 7.e3 Be7",
+      "eco": "E12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 spoke of a space advantage without saying how; overview credited a3 with stopping a pin and little else.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kbnr/1pq2ppp/p1npp3/8/3NP3/2N3P1/PPP2PBP/R1BQ1RK1 b kq - 1 8",
+      "name": "Sicilian: Taimanov, 6.g3 a6 7.Bg2 d6 8.O-O",
+      "eco": "B47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 used ...Bh6 to trade a light-squared bishop; plan 4 recommended c4 with a knight on c3 in the way of the plan.",
+      "severity": "substantive"
+    }
+  ]
+}

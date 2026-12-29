@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1bn1rk1/2q1bppp/p2p1n2/1ppPp3/4P3/2P2N1P/PPB2PP1/R1BQRNK1 b - - 2 14",
+      "name": "Spanish: Closed, Chigorin, 12...Nc6 13.d5 Nd8 14.Nf1",
+      "eco": "C98",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed f2-f4 with a knight on f3 and plan 2 sent the d8-knight to f7 while a pawn is there; the ...Ne8 and ...f6 regrouping was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp2npbp/3p1np1/2pPp3/2P1P3/2N5/PP2BPPP/R1BQNRK1 w - c6 0 10",
+      "name": "King's Indian: Mar del Plata, 9.Ne1 c5",
+      "eco": "E98",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Both plans were wrong for a closed centre: Qg4 is not possible, the c-file is not open, and Black's ...f5 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kb1r/1pqpnppp/p1n1p3/8/3NP3/2N1B3/PPP1BPPP/R2QK2R w KQkq - 2 8",
+      "name": "Sicilian: Taimanov, 6.Be3 a6 7.Be2 Nge7",
+      "eco": "B49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 sent the e7-knight to c8, where Black's own bishop stands; the main point, ...Nxd4 and ...Nc6, was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kb1r/pp3ppp/1qnppn2/8/2B1PB2/1NN5/PPP2PPP/R2QK2R b KQkq - 1 8",
+      "name": "Sicilian: Sozin, Benko, 7.Nb3 e6 8.Bf4",
+      "eco": "B57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 pulled the b3-knight back to d2 for no reason and the ...Ne5 reply was missing; other plans were loose.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnb1kbnr/pppp2pp/5q2/8/2N1p3/3P4/PPP2PPP/RNBQKB1R b KQkq - 0 5",
+      "name": "Latvian Gambit Accepted: Foltys Variation",
+      "eco": "C40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 and the overview said White follows d3 with d4; the point is ...exd3 Bxd3 with a big lead in development. Castling was written 0-0.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qrbk1/1b3pp1/p2p1n1p/1pp5/Pn1PP3/5N1P/1P1N1PP1/RBBQR1K1 w - - 0 16",
+      "name": "Spanish: Closed, Zaitsev, 12.a4 h6 13.Bc2 exd4 14.cxd4 Nb4 15.Bb1 c5",
+      "eco": "C92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 listed ...c5 as still to come, though it has been played, and both plans missed Ra3 and ...Nd7 with ...f5.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1q1rk1/ppp1ppbp/5np1/8/2QPP1b1/2N2N2/PP2BPPP/R1B1K2R b KQ - 2 8",
+      "name": "Gruenfeld: Russian, Smyslov, 8.Be2",
+      "eco": "D98",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 pushed f2-f4 with a knight on f3; Be3 and d5, and the tempo ...Nb6 gains on the queen, were missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1q1rk1/pb1pbppp/1p2pn2/2p5/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 w - - 0 8",
+      "name": "Queen's Indian: Euwe, 7...c5",
+      "eco": "E17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were loose lists; Bb2, ...cxd4 with ...d5 and ...Ne4 were not named.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkbnr/pppp1ppp/8/8/4Pp2/2N5/PPPP2PP/R1BQKBNR b KQkq e3 0 3",
+      "name": "Van Geet Opening: Nowokunski Gambit",
+      "eco": "A00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Neither the overview nor the plans mentioned ...Qh4+, which forces the king to e2; White cannot count on castling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppnbppp/3p1n2/4p1B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R b KQ - 2 7",
+      "name": "Old Indian: 5.Bg5 Be7 6.e3 O-O 7.Qc2",
+      "eco": "A54",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans 2 to 4 were general; long castling with a d-file rook and ...h6 or ...exd4 were missing.",
+      "severity": "minor"
+    }
+  ]
+}

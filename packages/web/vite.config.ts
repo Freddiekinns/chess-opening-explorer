@@ -1,10 +1,12 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { firstLoad } from './vite-plugins/firstLoad';
+import { homeBoard } from './vite-plugins/homeBoard';
+import { staticData } from './vite-plugins/staticData';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react(), firstLoad()],
+  plugins: [react(), firstLoad(), homeBoard(), staticData()],
   server: {
     port: 3000,
     host: true,
@@ -37,11 +39,14 @@ export default defineConfig({
               test: /[\\/]node_modules[\\/](react|react-dom)[\\/]/,
             },
             { name: 'router', test: /[\\/]node_modules[\\/]react-router/ },
+            // The rules on their own: the home page's board needs them on the
+            // first move, and never the board below.
+            { name: 'chess', test: /[\\/]node_modules[\\/]chess\.js[\\/]/ },
             {
-              // Interactive board stack — only the opening detail route imports
-              // these (MiniBoard thumbnails use vendored SVGs, not this chunk).
-              name: 'chess',
-              test: /[\\/]node_modules[\\/](chess\.js|react-chessboard)[\\/]/,
+              // Only practice draws with it (MiniBoard
+              // thumbnails use vendored SVGs, not this chunk).
+              name: 'chessboard',
+              test: /[\\/]node_modules[\\/]react-chessboard[\\/]/,
             },
           ],
         },

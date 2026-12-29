@@ -5,6 +5,8 @@ import styles from './MiniBoard.module.css';
 interface MiniBoardProps {
   fen: string;
   size?: number;
+  /** Who sits at the bottom. */
+  side?: 'white' | 'black';
   className?: string;
 }
 
@@ -33,8 +35,10 @@ function parseBoard(fen: string): Array<PieceCode | null> {
 /** The 64 squares as one string: Discover shows twelve boards, and as
  *  elements they were 768 more for React to create before its first card. Only
  *  class names and compile-time SVG strings go in — no user input. */
-function boardHtml(fen: string): string {
-  return parseBoard(fen)
+function boardHtml(fen: string, side: 'white' | 'black'): string {
+  const squares = parseBoard(fen);
+  if (side === 'black') squares.reverse();
+  return squares
     .map((piece, i) => {
       const dark = (Math.floor(i / 8) + (i % 8)) % 2 === 1;
       const square = dark ? styles.darkSquare : styles.lightSquare;
@@ -52,10 +56,15 @@ function boardHtml(fen: string): string {
  * Purely decorative: the owning card carries the opening name, so the board
  * is hidden from assistive tech.
  */
-export const MiniBoard: React.FC<MiniBoardProps> = ({ fen, size = 120, className = '' }) => {
+export const MiniBoard: React.FC<MiniBoardProps> = ({
+  fen,
+  size = 120,
+  side = 'white',
+  className = '',
+}) => {
   const html = useMemo(
-    () => ({ __html: boardHtml(fen && fen.includes('/') ? fen : STARTING_FEN) }),
-    [fen]
+    () => ({ __html: boardHtml(fen && fen.includes('/') ? fen : STARTING_FEN, side) }),
+    [fen, side]
   );
 
   return (

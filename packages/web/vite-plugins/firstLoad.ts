@@ -4,6 +4,8 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import type { Plugin } from 'vite';
 import { BROWSE_PAGE_SIZE } from '../src/lib/browsePage';
+import { addHomeShell } from './homeShell';
+import { staticBase } from './staticData';
 import {
   preloadBlock,
   preloadLink,
@@ -15,10 +17,10 @@ import {
 const FIRST_BROWSE = 'virtual:first-browse';
 
 const PAGES: Record<PreloadRoute, string> = {
-  landing: 'src/pages/LandingPage.tsx',
+  landing: 'src/pages/BoardHomePage.tsx',
   analyse: 'src/pages/AnalyseGamesPage.tsx',
   repertoire: 'src/pages/RepertoirePage.tsx',
-  opening: 'src/pages/OpeningDetailPage.tsx',
+  opening: 'src/pages/BoardHomePage.tsx',
 };
 
 /** The Discover grid as a first visit asks for it, from the service that
@@ -41,11 +43,13 @@ export function firstLoad(): Plugin {
   let building = false;
   let browse: ReturnType<typeof firstBrowse> | null = null;
   let outDir = '';
+  let root = '';
 
   return {
     name: 'first-load',
     configResolved(config) {
       building = config.command === 'build';
+      root = config.root;
       outDir = path.resolve(config.root, config.build.outDir);
     },
     buildStart() {
@@ -86,10 +90,16 @@ export function firstLoad(): Plugin {
           return [...files].map((file) => `/${file}`);
         };
 
-        const preloads = Object.fromEntries(
-          Object.entries(PAGES).map(([route, source]) => [route, filesFor(source)])
-        ) as RoutePreloads;
+        const preloads: RoutePreloads = {
+          ...(Object.fromEntries(
+            Object.entries(PAGES).map(([route, source]) => [route, filesFor(source)])
+          ) as Record<PreloadRoute, string[]>),
+          positions: `/${staticBase()}`,
+        };
         if (browse) preloads.landing.push(`/${browse.fileName}`);
+        // The board is played with this.
+        const chess = chunks.find((chunk) => chunk.name === 'chess');
+        if (chess) preloads.opening.push(`/${chess.fileName}`);
 
         // A stylesheet holds back the first paint, and what #root holds before
         // React needs none of it: the spinner and the middleware's content are
@@ -102,7 +112,20 @@ export function firstLoad(): Plugin {
         );
 
         const head = [...preloads.landing.map(preloadLink), preloadBlock(preloads)].join('\n    ');
-        return page.replace('</head>', () => `  ${head}\n  </head>`);
+        const loaded = page.replace('</head>', () => `  ${head}\n  </head>`);
+        const app = [...html.matchAll(/<link rel="stylesheet"[^>]*href="([^"]+)"/g)];
+        const styles = [...app.map(([, href]) => href), ...preloads.landing];
+        return addHomeShell(
+          loaded,
+          root,
+          styles
+            .filter((file) => file.endsWith('.css'))
+            .map((file) => {
+              const sheet = bundle[file.slice(1)];
+              if (sheet?.type !== 'asset') throw new Error(`${file} is not in the build`);
+              return String(sheet.source);
+            })
+        );
       },
     },
     // Production's middleware does this; `vite preview`, which CI's phone speed
@@ -112,12 +135,12 @@ export function firstLoad(): Plugin {
       server.middlewares.use((req, res, next) => {
         const { pathname } = new URL(req.url ?? '/', 'http://localhost');
         if (!/^\/(opening\/|analyse$|repertoire$)/.test(pathname)) return next();
-        const extra = pathname.startsWith('/opening/')
-          ? [`/api/openings/page/${pathname.slice('/opening/'.length)}`]
-          : [];
+        const fen = pathname.startsWith('/opening/')
+          ? decodeURIComponent(pathname.slice('/opening/'.length))
+          : undefined;
         res.setHeader('content-type', 'text/html; charset=utf-8');
         res.end(
-          swapRoutePreloads(readFileSync(path.join(outDir, 'index.html'), 'utf8'), pathname, extra)
+          swapRoutePreloads(readFileSync(path.join(outDir, 'index.html'), 'utf8'), pathname, fen)
         );
       });
     },

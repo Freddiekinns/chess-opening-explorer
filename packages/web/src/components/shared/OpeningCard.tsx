@@ -3,8 +3,7 @@ import { Link } from 'react-router-dom';
 import { StarButton } from './StarButton';
 import { MiniBoard } from './MiniBoard';
 import { ResultBar } from './ResultBar';
-import { StyleTags } from './StyleTags';
-import type { StyleProfile } from '../../lib/styleProfile';
+import { plainClick } from '../../lib/plainClick';
 
 interface Opening {
   fen: string;
@@ -33,7 +32,6 @@ interface Opening {
   white_win_rate?: number | null;
   black_win_rate?: number | null;
   draw_rate?: number | null;
-  style_profile?: StyleProfile | null;
   /** Set only when other openings share this name: the move that reaches this one. */
   name_qualifier?: string;
 }
@@ -42,22 +40,23 @@ interface OpeningCardProps {
   opening: Opening;
   showEco?: boolean;
   showBoard?: boolean;
-  variant?: 'card' | 'list-item';
   className?: string;
   showStar?: boolean;
   isStarred?: boolean;
   onStarClick?: (opening: Opening) => void;
+  /** Takes a plain click on the name's link; a new tab still gets the page. */
+  onOpen?: () => void;
 }
 
 export const OpeningCard: React.FC<OpeningCardProps> = ({
   opening,
   showEco = true,
   showBoard = false,
-  variant = 'card',
   className = '',
   showStar = false,
   isStarred = false,
   onStarClick,
+  onOpen,
 }) => {
   // A real link (not div role="button"): Space/middle-click/new-tab work and
   // every card grid contributes crawlable internal links (design review #2).
@@ -104,30 +103,6 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
   const firstMoves = getFirstMovesDisplay();
   const gamesPlayed = opening.games_analyzed;
 
-  // List-item variant (mobile layout)
-  if (variant === 'list-item') {
-    return (
-      <Link to={openingHref} className={`opening-card-list-item ${className}`}>
-        <MiniBoard fen={opening.fen} size={80} className="list-item-board" />
-        <div className="list-item-info">
-          <div className="list-item-header">
-            <h3 className="list-item-name">
-              <span className="list-item-name-text">{opening.name}</span>
-              {qualifier && <span className="name-qualifier">{qualifier}</span>}
-            </h3>
-          </div>
-          <div className="list-item-meta">
-            <StyleTags profile={opening.style_profile} maxWords={2} size="sm" />
-            {showEco && <span className="eco-pill">{opening.eco}</span>}
-          </div>
-          <span className="list-item-moves">{firstMoves}</span>
-          <ResultBar stats={gameStats} />
-        </div>
-      </Link>
-    );
-  }
-
-  // Card variant (default — desktop grid)
   // The card is a box, not an <a>: the star is a button, and a button inside
   // a link is invalid and announced confusingly. The name's link stretches
   // over the whole card instead (.stretched-link).
@@ -143,9 +118,16 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
         {/* 1. Name — dominant, full width */}
         <div className="card-header" data-testid="card-header">
           <h3 className="title-subsection">
-            <Link to={openingHref} className="stretched-link">
+            <Link
+              to={openingHref}
+              className="stretched-link"
+              onClick={(e) => {
+                if (!onOpen || !plainClick(e)) return;
+                e.preventDefault();
+                onOpen();
+              }}
+            >
               <span className="card-title-name">{opening.name}</span>
-              {qualifier && <span className="name-qualifier">{qualifier}</span>}
             </Link>
           </h3>
           {showStar && (
@@ -153,12 +135,11 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
           )}
         </div>
 
-        {/* 2. Metadata row — the first three style words + ECO code. No words for
-            positions with no tags: the level pill used to default to
-            "Beginner" there, which stated something nobody had judged. */}
+        {/* 2. Metadata row. The move that tells a shared name apart is here and not
+            by the name, so that every card is one height. */}
         <div className="card-meta-row">
-          <StyleTags profile={opening.style_profile} maxWords={3} size="sm" />
           {showEco && <span className="eco-pill">{opening.eco}</span>}
+          {qualifier && <span className="name-qualifier">{qualifier}</span>}
         </div>
 
         {/* 3. Moves + games count */}

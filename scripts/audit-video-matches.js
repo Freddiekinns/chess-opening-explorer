@@ -42,7 +42,7 @@ const INDEX_PATH = path.join(__dirname, '..', 'api', 'data', 'video-index.json')
 const POPULARITY_PATH = path.join(__dirname, '..', 'api', 'data', 'popularity_stats.json');
 
 const TOP_PLAYED_SAMPLE = 200;
-const DISPLAYED_TOP_N = 4; // VideoGallery's INITIAL_DISPLAY_COUNT
+const DISPLAYED_TOP_N = 4; // shown first when the baselines were set; the page shows 3 now
 const MIN_PREFIX_PAGES = 20; // fewer pages than this is not a naming pattern
 const LOW_PREFIX_COVERAGE_PCT = 50;
 

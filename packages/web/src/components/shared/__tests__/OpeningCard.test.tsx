@@ -45,18 +45,12 @@ describe('OpeningCard game count', () => {
 });
 
 describe('OpeningCard result bars', () => {
-  it('names the segments on the card variant', () => {
+  it('names the segments', () => {
     renderCard();
 
     expect(screen.getByText('White 31%')).toBeInTheDocument();
     expect(screen.getByText('Draw 39%')).toBeInTheDocument();
     expect(screen.getByText('Black 30%')).toBeInTheDocument();
-  });
-
-  it('names the segments on the list-item variant', () => {
-    renderCard({ variant: 'list-item' });
-
-    expect(screen.getByText('White 31%')).toBeInTheDocument();
   });
 
   it('omits the bar entirely when rates are missing', () => {
@@ -103,27 +97,18 @@ describe('OpeningCard name qualifier', () => {
     name_qualifier: '7.f4',
   };
 
-  it.each(['card', 'list-item'] as const)(
-    'tells a shared name apart on the %s variant',
-    (variant) => {
-      renderCard({ opening: najdorf, variant });
+  it('tells a shared name apart', () => {
+    renderCard({ opening: najdorf });
+    expect(screen.getByText('7.f4')).toBeInTheDocument();
+  });
 
-      expect(screen.getByRole('heading')).toHaveTextContent(/Najdorf Variation.*7\.f4/);
-    }
-  );
-
-  it.each(['card', 'list-item'] as const)(
-    'leaves it off the %s variant when the moves line already shows the whole line',
-    (variant) => {
-      // "King's Pawn Game · 1.e4" above a moves line reading "1. e4" says it twice.
-      renderCard({
-        opening: { ...opening, name: "King's Pawn Game", moves: '1. e4', name_qualifier: '1.e4' },
-        variant,
-      });
-
-      expect(screen.getByRole('heading')).toHaveTextContent(/^King's Pawn Game$/);
-    }
-  );
+  it('leaves it off when the moves line already shows the whole line', () => {
+    // "King's Pawn Game · 1.e4" above a moves line reading "1. e4" says it twice.
+    renderCard({
+      opening: { ...opening, name: "King's Pawn Game", moves: '1. e4', name_qualifier: '1.e4' },
+    });
+    expect(screen.queryByText('1.e4')).not.toBeInTheDocument();
+  });
 
   it('adds nothing to a name that is its own', () => {
     renderCard();

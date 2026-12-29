@@ -100,13 +100,6 @@ export function getBand(id: BandId): Band {
   return BANDS.find((band) => band.id === id) ?? BANDS[0];
 }
 
-/** Hover/aria detail for a band pill — where the games come from. */
-export function bandTooltip(band: Band): string {
-  if (band.id === 'masters') return 'Over-the-board master games';
-  if (band.id === 'all') return 'All rated Lichess games, every level';
-  return `Lichess games, ratings ${band.range}`;
-}
-
 export interface ExplorerMove {
   san: string;
   games: number;
@@ -330,16 +323,6 @@ export async function fetchExplorer(fen: string, band: BandId): Promise<Explorer
   } finally {
     inFlight.delete(key);
   }
-}
-
-/**
- * Points percentage for a side: wins plus half of draws — the chess scoring
- * convention behind "White scores 56% here".
- */
-export function sideScorePct(result: ExplorerResult, side: 'w' | 'b'): number {
-  if (!result.totalGames) return 0;
-  const wins = side === 'w' ? result.white : result.black;
-  return ((wins + result.draws / 2) / result.totalGames) * 100;
 }
 
 /**

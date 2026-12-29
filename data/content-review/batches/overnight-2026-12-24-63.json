@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqk2r/ppp1ppbp/6p1/8/2pP3B/2P2N2/P3PPPP/R2QKB1R w KQkq - 0 8",
+      "name": "Gruenfeld: 5.Bg5 Ne4 6.Bh4 Nxc3 7.bxc3 dxc4",
+      "eco": "D91",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was generic and did not mention the c4-pawn; plans now cover ...b5 and Qa4+.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp1p1ppp/2n1pn2/2b5/2PN4/2N3P1/PP2PP1P/R1BQKB1R w KQkq - 1 7",
+      "name": "English: Symmetrical, Two Knights, 5.Nc3 Nc6 6.g3 Bc5",
+      "eco": "A33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 (a4-a5) and plan 4 were not real ideas here; the ...Bb4 and ...d5 follow-up was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pp1nbppp/4pn2/2pp2B1/2PP4/2N1PN2/PPQ2PPP/R3KB1R w KQ - 0 8",
+      "name": "QGD: Orthodox, Rubinstein, 7.Qc2 c5",
+      "eco": "D61",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White controlling d5 as the blockade square of a pawn that stands there; the blockade square is d4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppn1pbp/3p1np1/3Pp1B1/2P1P3/2N5/PP1QBPPP/R3K1NR b KQ - 0 8",
+      "name": "King's Indian: Averbakh, 6...Nbd7 7.Qd2 e5 8.d5",
+      "eco": "E73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 tried to attack with ...Qe8 and a knight on f8 without freeing the f-pawn; plan 1 mixed long castling with a queenside advance.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pppn1ppp/4pn2/8/Q1pP4/5NP1/PP2PP1P/RNB1KB1R w KQkq - 2 6",
+      "name": "Catalan: 4.Nf3 dxc4 5.Qa4+ Nbd7",
+      "eco": "E00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 pushed a pawn from e3, where White has none; plans 1 and 4 were vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/1pp2pb1/2np1npp/p3p3/2P5/P1NP1NP1/1P2PPBP/1RBQ1RK1 w - - 0 10",
+      "name": "English: Closed, 5.d3 d6 6.Nf3 Nf6 7.O-O O-O 8.Rb1 a5 9.a3 h6",
+      "eco": "A26",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 was generic; plans now say what b4-b5 does and how Black attacks.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp1nbppp/2pp1n2/4p3/2PPP3/2N2NP1/PP3PBP/R1BQK2R b KQkq - 1 7",
+      "name": "Old Indian: 5.e4 Be7 6.g3 c6 7.Bg2",
+      "eco": "A55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 said d5 opens the position (it closes it); plan 3's f4 was not a standard follow-up.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/ppp2ppp/2n5/3p4/2Bpn3/2N2N2/PPP2PPP/R1BQR1K1 b kq - 1 7",
+      "name": "Italian Game: Scotch Gambit, Canal Variation",
+      "eco": "C56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview had White attacking with full compensation; Black is better with 7...dxc3. Plan 3 was generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1b1r/pppp1k2/5n1p/8/4PQ1P/8/PPPP2P1/RNB1KB1R b KQ - 0 8",
+      "name": "King's Gambit Accepted: Kieseritzky Gambit, Cotter Gambit",
+      "eco": "C39",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview did not say who is better; plans now use ...Bd6 to hit the queen.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk1nr/ppp2ppp/2n1p3/1B6/3Pp3/P1N5/1PP2PPP/R1BQK2R b KQkq - 2 7",
+      "name": "French: Winawer, Alekhine Gambit, Kan, 7.Bb5",
+      "eco": "C15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview placed the pin on the c-file; the bishop on b5 pins the c6-knight along the diagonal. Plans 2 and 4 were generic.",
+      "severity": "substantive"
+    }
+  ]
+}

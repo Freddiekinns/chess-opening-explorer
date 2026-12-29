@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { firstLoad } from './vite-plugins/firstLoad';
@@ -17,6 +18,15 @@ export default defineConfig({
         secure: false,
       },
     },
+  },
+  // The phone speed check's: HTTP/2, as the live site has, needs a certificate.
+  preview: {
+    https: process.env.PREVIEW_CERT
+      ? {
+          key: readFileSync(`${process.env.PREVIEW_CERT}/key.pem`),
+          cert: readFileSync(`${process.env.PREVIEW_CERT}/cert.pem`),
+        }
+      : undefined,
   },
   build: {
     outDir: 'dist',

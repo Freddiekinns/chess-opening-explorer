@@ -21,7 +21,7 @@ it('warns when the main content appears more than 5% later than the reference', 
   const runs = { 'landing page': [run(0.9, 2950), run(0.9, 2950), run(0.9, 2950)] };
 
   expect(summarise(runs, REFERENCE).warnings).toEqual([
-    'The landing page shows its main content in 2.95 s on a simulated phone, up from 2.80 s.',
+    'The landing page shows its main content in 2.95 s on a slowed phone, up from 2.80 s.',
   ]);
 });
 

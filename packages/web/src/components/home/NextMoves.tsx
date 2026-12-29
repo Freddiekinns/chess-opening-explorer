@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useLayoutEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpDown, ChevronDown } from 'lucide-react';
 import { mover, numbered, openingPath, replyName } from '../../lib/boardLine';
@@ -90,7 +90,8 @@ export const NextMoves: React.FC<NextMovesProps> = ({ position, view, ply, paren
   const [sort, setSort] = useState<'played' | 'wins'>('played');
   const [allOf, setAllOf] = useState<string | null>(null);
   const all = allOf === position.key;
-  useEffect(() => {
+  // As the list is drawn, so that it can't take up a press made in it.
+  useLayoutEffect(() => {
     if (!keyboard) return;
     keyboard = false;
     list.current?.querySelector<HTMLElement>('a, button')?.focus();

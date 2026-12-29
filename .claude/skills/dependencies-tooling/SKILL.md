@@ -117,6 +117,12 @@ the ruleset (both in `packages/web/AGENTS.md`).
   existed. CI, the video-refresh Action and Vercel all install devDependencies,
   so nothing lost it. Don't move it back unless the API starts requiring it.
 
+- **`uuid` is overridden to 11 under `@google-cloud/vertexai`**, whose `gaxios`
+  6 pins `^9` and gets no fixed release. Only the offline enrichment tool loads
+  it. Drop the override when that package goes: Google has retired it in favour
+  of `@google/genai`. The `tar` alerts Dependabot still lists need `tar` 8, so
+  they wait on `sqlite3` (above).
+
 - **Never spawn `npm` by name from a build script.** npm is `npm.cmd` on
   Windows, a batch shim: `execFileSync('npm', …)` throws ENOENT, and naming
   `npm.cmd` explicitly is no better because Node refuses to `execFile` a `.cmd`

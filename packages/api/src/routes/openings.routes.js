@@ -436,7 +436,7 @@ router.get('/semantic-search', async (req, res) => {
   try {
     const { q, limit = 20, offset = 0 } = req.query;
 
-    if (!q || q.length < 2) {
+    if (typeof q !== 'string' || q.length < 2) {
       return res.status(400).json({
         success: false,
         error: 'Search query must be at least 2 characters long',

@@ -1,0 +1,97 @@
+.tools {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: var(--border-strong);
+}
+
+.shade {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: default;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + var(--space-1));
+  right: 0;
+  z-index: 111;
+  width: 220px;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--surface-elevated);
+  box-shadow: var(--shadow-lg);
+}
+
+.menu > * {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-top: 1px solid var(--border-default);
+  background: none;
+  color: var(--color-text-primary);
+  font: inherit;
+  font-size: var(--text-base);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.menu > :first-child {
+  border-top: 0;
+}
+
+.menu > :hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+  .button {
+    height: 48px;
+    border: 0;
+    color: var(--color-text-secondary);
+  }
+
+  .shade {
+    background: rgba(0, 0, 0, 0.55);
+  }
+
+  .menu {
+    position: fixed;
+    inset: auto 0 0;
+    width: auto;
+    padding: var(--space-2) var(--space-4) calc(var(--space-4) + env(safe-area-inset-bottom));
+    border: 0;
+    border-radius: 0;
+  }
+
+  .menu > * {
+    min-height: 52px;
+    font-size: var(--text-md);
+  }
+}

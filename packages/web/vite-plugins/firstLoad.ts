@@ -6,6 +6,7 @@ import type { Plugin } from 'vite';
 import { BROWSE_PAGE_SIZE } from '../src/lib/browsePage';
 import { homeBoardOn } from './homeBoard';
 import { addHomeShell, chooseScript } from './homeShell';
+import { staticBase } from './staticData';
 import {
   preloadBlock,
   preloadLink,
@@ -21,7 +22,7 @@ const PAGES: Record<PreloadRoute, string> = {
   landing: homeBoardOn() ? 'src/pages/BoardHomePage.tsx' : 'src/pages/LandingPage.tsx',
   analyse: 'src/pages/AnalyseGamesPage.tsx',
   repertoire: 'src/pages/RepertoirePage.tsx',
-  opening: 'src/pages/OpeningDetailPage.tsx',
+  opening: homeBoardOn() ? 'src/pages/BoardHomePage.tsx' : 'src/pages/OpeningDetailPage.tsx',
 };
 
 /** The Discover grid as a first visit asks for it, from the service that
@@ -94,8 +95,14 @@ export function firstLoad(): Plugin {
 
         const preloads = Object.fromEntries(
           Object.entries(PAGES).map(([route, source]) => [route, filesFor(source)])
-        ) as RoutePreloads;
+        ) as Record<PreloadRoute, string[]> as RoutePreloads;
         if (browse) preloads.landing.push(`/${browse.fileName}`);
+        if (homeBoardOn()) {
+          // The board reads its position from a file, and is played with this.
+          const chess = chunks.find((chunk) => chunk.name === 'chess');
+          if (chess) preloads.opening.push(`/${chess.fileName}`);
+          preloads.positions = `/${staticBase()}`;
+        }
 
         // A stylesheet holds back the first paint, and what #root holds before
         // React needs none of it: the spinner and the middleware's content are
@@ -126,12 +133,12 @@ export function firstLoad(): Plugin {
       server.middlewares.use((req, res, next) => {
         const { pathname } = new URL(req.url ?? '/', 'http://localhost');
         if (!/^\/(opening\/|analyse$|repertoire$)/.test(pathname)) return next();
-        const extra = pathname.startsWith('/opening/')
-          ? [`/api/openings/page/${pathname.slice('/opening/'.length)}`]
-          : [];
+        const fen = pathname.startsWith('/opening/')
+          ? decodeURIComponent(pathname.slice('/opening/'.length))
+          : undefined;
         res.setHeader('content-type', 'text/html; charset=utf-8');
         res.end(
-          swapRoutePreloads(readFileSync(path.join(outDir, 'index.html'), 'utf8'), pathname, extra)
+          swapRoutePreloads(readFileSync(path.join(outDir, 'index.html'), 'utf8'), pathname, fen)
         );
       });
     },

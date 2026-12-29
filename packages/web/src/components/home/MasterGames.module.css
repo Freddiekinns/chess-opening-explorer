@@ -1,0 +1,18 @@
+.probe {
+  min-height: 1px;
+}
+
+.note {
+  margin: 0 0 var(--space-2);
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+}
+
+/* The list's own padding is for the card it sits in elsewhere. */
+.games ul {
+  padding: 0;
+}
+
+.games li a {
+  font-size: var(--text-base);
+}

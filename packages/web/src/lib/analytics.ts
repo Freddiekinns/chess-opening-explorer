@@ -65,10 +65,10 @@ function withoutUsername(text: string): string {
   return text.replace(/([?&])(?:username=[^&#]*(?:&|(?=#)|$))+/gi, '$1').replace(/[?&](?=#|$)/, '');
 }
 
-// The home page's board keeps its line after the `#` (lib/boardLine.ts), and a
-// line can come from a pasted game.
+// The board keeps a line after the `#`, on the home page and on an opening's
+// (lib/boardLine.ts), and a line can come from a pasted game.
 function withoutLine(url: string): string {
-  return url.replace(/^(https?:\/\/[^/?#]+\/?(?:\?[^#]*)?)#.*$/, '$1');
+  return url.replace(/^(https?:\/\/[^/?#]+(?:\/|\/opening\/[^?#]*)?(?:\?[^#]*)?)#.*$/, '$1');
 }
 
 /**

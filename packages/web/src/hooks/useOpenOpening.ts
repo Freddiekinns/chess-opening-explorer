@@ -1,9 +1,9 @@
 import { useCallback } from 'react';
-import { useLocation, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { trackEvent } from '../lib/analytics';
-import { encodeLine, sansFromMoves, sideFor, type Side } from '../lib/boardLine';
+import { openingPath, sansFromMoves, sideFor, type Side } from '../lib/boardLine';
 import { homeBoard } from '../lib/homeSwitch';
-import { recordRecentOpening } from '../lib/recentOpenings';
+import type { LineState } from './useBoardLine';
 
 export interface OpenableOpening {
   fen: string;
@@ -14,36 +14,30 @@ export interface OpenableOpening {
 }
 
 /** Where an opening was chosen; reported, with nothing about which. */
-export type OpenedFrom = 'pick' | 'other' | 'card' | 'search' | 'surprise' | 'repertoire';
+export type OpenedFrom =
+  'pick' | 'other' | 'parent' | 'card' | 'search' | 'surprise' | 'repertoire';
 
 /**
- * Opens an opening the way the current page does: the board home page plays it
- * on its board, every other page goes to the opening's own.
+ * Opens an opening's page. The board's page is told what the caller already
+ * knows, the moves and the side to see them from, so it can draw at once.
  */
 export function useOpenOpening() {
   const navigate = useNavigate();
-  const { pathname, search } = useLocation();
   return useCallback(
     (opening: OpenableOpening, from: OpenedFrom, side?: Side) => {
-      const { fen, name = '', eco = '', moves, family_id } = opening;
-      if (!homeBoard || pathname !== '/' || !moves) {
-        navigate(`/opening/${encodeURIComponent(fen)}`);
+      const { fen, name = '', moves, family_id } = opening;
+      if (!homeBoard) {
+        navigate(openingPath(fen));
         return;
       }
       trackEvent('board_open', { from });
-      recordRecentOpening({ fen, name, eco, moves });
-      navigate(
-        {
-          pathname,
-          search,
-          hash: encodeLine({
-            sans: sansFromMoves(moves),
-            side: side ?? sideFor(name, family_id),
-          }),
-        },
-        { state: { chosen: true } }
-      );
+      const state: LineState = {
+        chosen: true,
+        side: side ?? (name ? sideFor(name, family_id) : undefined),
+        ...(moves && { line: sansFromMoves(moves) }),
+      };
+      navigate(openingPath(fen), { state });
     },
-    [navigate, pathname, search]
+    [navigate]
   );
 }

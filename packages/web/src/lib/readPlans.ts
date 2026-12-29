@@ -12,10 +12,10 @@ export function readPlan(fen: string, raw: string): ParsedPlan {
 }
 
 /** Reads plans while the browser is idle, one at a time so none of it is felt. */
-export function readPlansAhead(fen: string, plans: string[]): void {
-  if (plans.length === 0) return;
+export function readPlansAhead(fen: string, plans: string[], onDone?: () => void): void {
+  if (plans.length === 0) return onDone?.();
   whenIdle(() => {
     readPlan(fen, plans[0]);
-    readPlansAhead(fen, plans.slice(1));
+    readPlansAhead(fen, plans.slice(1), onDone);
   });
 }

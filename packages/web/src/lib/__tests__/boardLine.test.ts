@@ -4,10 +4,13 @@ import {
   decodeLine,
   encodeLine,
   numbered,
+  openingPath,
   replayLine,
   replyName,
+  sharedHash,
   sansFromMoves,
   sideFor,
+  sideIn,
 } from '../boardLine';
 
 describe('the line in the address', () => {
@@ -45,6 +48,38 @@ describe('the line in the address', () => {
     expect(decodeLine('#%E0%A4%A').side).toBe('white');
     expect(replayLine(Chess, decodeLine('#e4-nonsense-e5-white').sans).sans).toEqual(['e4']);
   });
+});
+
+describe('what a shared opening adds to its address', () => {
+  const own = { sans: ['e4', 'c5'], side: 'black' as const };
+  it.each([
+    ['nothing, as it usually is', own, ''],
+    ['the tab', { ...own, tab: 'videos' as const }, '#videos'],
+    ['the side', { ...own, side: 'white' as const }, '#white'],
+    ['both', { ...own, side: 'white' as const, tab: 'plans' as const }, '#white-plans'],
+    ['another order of moves', { ...own, sans: ['c4', 'c5', 'e4'] }, '#c4-c5-e4-black'],
+  ])('is %s', (_what, shown, hash) => {
+    expect(sharedHash(shown, own)).toBe(hash);
+  });
+
+  it('is read back', () => {
+    expect(sideIn('#white-plans')).toBe('white');
+    expect(sideIn('#plans')).toBeUndefined();
+    expect(decodeLine('#white-plans')).toMatchObject({ sans: [], tab: 'plans' });
+  });
+
+  it('is an address the server reads as one FEN', () => {
+    const path = openingPath('8/8/8/8/8/8/8/K1k5 w - - 0 1');
+    expect(decodeURIComponent(path.split('/')[2])).toBe('8/8/8/8/8/8/8/K1k5 w - - 0 1');
+  });
+});
+
+it('leaves out of a reply what its row already says', () => {
+  expect(replyName('Sicilian Defense', 'Sicilian Defense: Najdorf Variation')).toBe(
+    'Najdorf Variation'
+  );
+  expect(replyName('Elephant Gambit', 'Elephant Gambit: 3.exd5', 4, 'exd5')).toBeNull();
+  expect(replyName('Sicilian Defense', 'Sicilian Defense')).toBeNull();
 });
 
 it('replays a line to its positions and squares', () => {

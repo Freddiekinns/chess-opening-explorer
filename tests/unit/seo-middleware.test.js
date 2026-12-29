@@ -406,6 +406,17 @@ describe('SEO middleware — agrees with the React page', () => {
     expect(page).not.toMatch(/rel="canonical"/);
     expect(page).not.toMatch(/property="og:url"/);
   });
+
+  it('nor does the page the board is on, which is the home page as well', async () => {
+    const page = fs.readFileSync(
+      path.join(ROOT, 'packages', 'web', 'src', 'pages', 'BoardHomePage.tsx'),
+      'utf-8'
+    );
+    const head = page.slice(page.indexOf('const OpeningHead'));
+    expect(head).toContain('buildOpeningDescription');
+    expect(head).not.toMatch(/rel="canonical"/);
+    expect(head).not.toMatch(/property="og:url"/);
+  });
 });
 
 describe('SEO middleware — untouched routes', () => {
@@ -618,7 +629,7 @@ describe('SEO middleware — route preloads', () => {
 // and it is every route's document. Left in, 12,377 pages would open on the
 // home page and say so to a crawler.
 describe('SEO middleware — the home page’s first screen', () => {
-  const HOME = 'Pick an opening to explore';
+  const HOME = 'Find an opening to explore';
   beforeEach(() => {
     const piece = (html) => `<!--home-shell-->${html}<!--/home-shell-->`;
     indexHtml = indexHtml

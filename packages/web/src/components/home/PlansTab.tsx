@@ -7,21 +7,14 @@ interface PlansTabProps {
   plans: string[];
   phone: boolean;
   onReference: (reference: PlanReference | null) => void;
+  onReadable?: (readable: boolean) => void;
 }
 
 const NO_MOVES: string[] = [];
 
-/** Loaded when the tab opens: reading a plan's moves needs the rules of chess. */
-const PlansTab: React.FC<PlansTabProps> = ({ fen, plans, phone, onReference }) => {
-  return (
-    <PlansWithDiagram
-      fen={fen}
-      moves={NO_MOVES}
-      plans={plans}
-      variant={phone ? 'mobile' : 'desktop'}
-      onReference={onReference}
-    />
-  );
-};
+/** Loaded when it is wanted: reading a plan's moves needs the rules of chess. */
+const PlansTab: React.FC<PlansTabProps> = ({ phone, ...plans }) => (
+  <PlansWithDiagram {...plans} moves={NO_MOVES} variant={phone ? 'mobile' : 'desktop'} />
+);
 
 export default PlansTab;

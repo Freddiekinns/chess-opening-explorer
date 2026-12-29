@@ -3,7 +3,7 @@ import homeBoard from 'virtual:home-board';
 import type { BandId, ExplorerMove, ExplorerResult } from './lichessExplorer';
 import { MIN_LIVE_SAMPLE } from './explorerStats';
 import { answerCache } from './answerCache';
-import { positionKey } from './boardLine';
+import { positionKey, replayLine, sansFromMoves } from './boardLine';
 import { hasStaticData, mayPrefetch, readStatic, staticUrl } from './staticData';
 import {
   BOOK_FILE,
@@ -42,13 +42,14 @@ export interface BoardPosition {
   named: Record<string, { fen: string; name: string }>;
 }
 
-/** Names seen on the way to a position, so its heading needn't wait for it. */
-const names = new Map<string, string>(
-  homeBoard.picks.map(({ fen, name }) => [positionKey(fen), name])
+/** Pages seen on the way to a position, so its address and heading needn't wait
+ *  for it. */
+const pages = new Map<string, { fen: string; name: string }>(
+  homeBoard.picks.map(({ fen, name }) => [positionKey(fen), { fen, name }])
 );
 
 function noteNames(position: BoardPosition): BoardPosition {
-  Object.values(position.named).forEach(({ fen, name }) => names.set(positionKey(fen), name));
+  Object.values(position.named).forEach((page) => pages.set(positionKey(page.fen), page));
   return position;
 }
 
@@ -102,6 +103,8 @@ async function fromFiles(key: string): Promise<BoardPosition> {
 
 async function fromApi(key: string): Promise<BoardPosition> {
   const response = await fetch(`/api/openings/position/${encodeURIComponent(key)}`);
+  // Its answer to an address that isn't a chess position, and so to nothing else.
+  if (response.status === 400) return { key, opening: null, bands: null, named: {} };
   const body = await response.json();
   if (!response.ok || !body?.success || !body.data?.named) throw new Error('No position');
   return body.data as BoardPosition;
@@ -133,8 +136,12 @@ export function prefetchReplies(position: BoardPosition, view: MovesView | null)
   }
 }
 
-export const nameAt = (key: string): string | undefined =>
-  positions.get(key)?.opening?.name ?? names.get(key);
+/** The page that owns a position: null when it has none, undefined when nothing
+ *  here has said yet. */
+export function pageAt(key: string): { fen: string; name: string } | null | undefined {
+  const known = positions.get(key);
+  return known ? known.opening : pages.get(key);
+}
 
 /** The position on the board. `position` is only ever the one asked for. */
 export function usePosition(key: string | null) {
@@ -170,6 +177,21 @@ export function useLastNamed(keys: string[], wanted: boolean) {
     };
   }, [path, wanted]);
   return wanted && found?.path === path ? found : null;
+}
+
+/** Every opening the moves pass through, first to last: the ones a trail that was
+ *  cut leaves out. A run of one name is its deepest, as in the trail. */
+export async function everyParent(moves: string): Promise<{ fen: string; name: string }[]> {
+  const { Chess } = await import('chess.js');
+  const { fens } = replayLine(Chess, sansFromMoves(moves));
+  const on = await Promise.all(fens.slice(1, -1).map((fen) => fetchPosition(positionKey(fen))));
+  const parents: { fen: string; name: string }[] = [];
+  for (const { opening } of on) {
+    if (!opening) continue;
+    if (parents[parents.length - 1]?.name === opening.name) parents.pop();
+    parents.push({ fen: opening.fen, name: opening.name });
+  }
+  return parents;
 }
 
 export interface MovesView {

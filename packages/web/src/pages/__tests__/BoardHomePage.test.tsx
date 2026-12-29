@@ -7,7 +7,7 @@ import { createRequire } from 'node:module';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 
-vi.mock('../../lib/homeSwitch', () => ({ HOME_BOARD_ON: true, homeBoard: true }));
+vi.mock('../../lib/homeSwitch', () => ({ HOME_BOARD_ON: true, homeBoard: true, labSearch: '' }));
 const practice = vi.fn();
 vi.mock('../../components/detail/PlayThrough', () => ({
   default: (props: Record<string, unknown>) => {
@@ -20,6 +20,8 @@ vi.mock('../../components/detail/PlayThrough', () => ({
   },
 }));
 
+import { Chess } from 'chess.js';
+import { openingPath } from '../../lib/boardLine';
 import BoardHomePage from '../BoardHomePage';
 
 const require = createRequire(import.meta.url);
@@ -50,7 +52,7 @@ beforeAll(async () => {
   // The tabs load on demand; compiling one can outlast a findBy on a busy machine.
   await Promise.all([
     import('../../components/home/PlansTab'),
-    import('../../components/home/ResourcesTab'),
+    import('../../components/home/Shelf'),
   ]);
   window.scrollTo = vi.fn();
   Element.prototype.scrollIntoView = vi.fn();
@@ -91,25 +93,33 @@ beforeEach(() => {
   down = false;
 });
 
-function visit(address = '/') {
+function visit(from = '/') {
   const router = createMemoryRouter(
     [
       { path: '/', element: <BoardHomePage /> },
+      { path: '/opening/:fen', element: <BoardHomePage /> },
       { path: '*', element: <p>Another page</p> },
     ],
-    { initialEntries: [address] }
+    { initialEntries: [from] }
   );
   render(<RouterProvider router={router} />);
   return router;
 }
-const panel = () => screen.findByTestId('opening-panel');
-const heading = (name: string | RegExp) => screen.findByRole('heading', { level: 2, name });
+/** The page that owns the position these moves reach. */
+const page = (line: string) => {
+  const chess = new Chess();
+  line.split(' ').forEach((san) => chess.move(san));
+  return openingPath(positions.lookup(chess.fen()).opening.fen);
+};
+const address = ({ state: { location } }: ReturnType<typeof visit>) =>
+  location.pathname + location.hash;
+const heading = (name: string | RegExp) => screen.findByRole('heading', { level: 1, name });
 
 describe('arriving', () => {
   it('shows the first moves and the picks without asking for a position', () => {
     visit();
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
-      'Pick an opening to explore'
+      'Find an opening to explore'
     );
     expect(screen.getByRole('button', { name: /^Play e4, \d+% of games$/ })).toBeVisible();
     expect(screen.getByRole('link', { name: /London System/ })).toHaveAttribute(
@@ -132,24 +142,43 @@ describe('sharing', () => {
     writeText.mockReset().mockResolvedValue(undefined);
     vi.stubGlobal('navigator', { ...window.navigator, clipboard: { writeText } });
   });
-  const share = async () =>
-    fireEvent.click(within(await panel()).getByRole('button', { name: 'Share this position' }));
+  const tool = async (name: string) => {
+    fireEvent.click(await screen.findByRole('button', { name: 'Share and position tools' }));
+    fireEvent.click(screen.getByRole('button', { name }));
+  };
 
   it('copies a link to the move, side and tab on screen', async () => {
-    visit('/?utm_source=x#e4-e6-black');
+    visit(`${page('e4 e6')}?utm_source=x`);
     await heading('French Defense');
     fireEvent.click(screen.getByRole('tab', { name: 'Plans' }));
-    await share();
+    await tool('Share this position');
     expect(await screen.findByText('Link copied')).toBeVisible();
-    expect(writeText).toHaveBeenCalledWith(`${window.location.origin}/#e4-e6-black-plans`);
+    expect(writeText).toHaveBeenCalledWith(`${window.location.origin}${page('e4 e6')}#plans`);
+  });
+
+  it('says which side and which order of moves, when they are not the usual', async () => {
+    visit('/#d4-e6-e4-white');
+    await heading(/French Defense/);
+    await tool('Share this position');
+    await waitFor(() => expect(writeText).toHaveBeenCalled());
+    const link = new URL(writeText.mock.lastCall![0]);
+    expect(link.pathname + link.hash).toBe(`${page('e4 e6 d4')}#d4-e6-e4-white`);
+  });
+
+  it('copies the position for another board', async () => {
+    visit(page('e4 e6'));
+    await heading('French Defense');
+    await tool('Copy FEN');
+    expect(await screen.findByText('FEN copied')).toBeVisible();
+    expect(writeText).toHaveBeenCalledWith(expect.stringMatching(/^rnbqkbnr\/pppp1ppp\/4p3/));
   });
 
   it('opens a shared link on its tab, which then stays with the visitor', async () => {
-    visit('/#e4-e6-black-plans');
+    visit(`${page('e4 e6')}#plans`);
     await heading('French Defense');
     expect(screen.getByRole('tab', { name: 'Plans' })).toHaveAttribute('aria-selected', 'true');
     fireEvent.click(screen.getByRole('tab', { name: 'Next moves' }));
-    fireEvent.click(await screen.findByRole('button', { name: /^2\.d4/ }));
+    fireEvent.click(await screen.findByRole('link', { name: /^2\.d4/ }));
     await heading(/Normal Variation/);
     expect(screen.getByRole('tab', { name: 'Next moves' })).toHaveAttribute(
       'aria-selected',
@@ -159,10 +188,13 @@ describe('sharing', () => {
 
   it('shares a position with no name, and says when it could not copy', async () => {
     writeText.mockRejectedValue(new Error('denied'));
-    visit('/#e4-c5-Nf3-h5-h4-white');
+    const router = visit('/#e4-c5-Nf3-h5-h4-white');
     await heading('Out of book');
-    await share();
-    expect(writeText).toHaveBeenCalledWith(`${window.location.origin}/#e4-c5-Nf3-h5-h4-white`);
+    await waitFor(() => expect(address(router)).toBe(`${page('e4 c5 Nf3')}#e4-c5-Nf3-h5-h4-white`));
+    await tool('Share this position');
+    expect(writeText).toHaveBeenCalledWith(
+      `${window.location.origin}${page('e4 c5 Nf3')}#e4-c5-Nf3-h5-h4-white`
+    );
     expect(await screen.findByText(/^Couldn.t copy the link/)).toBeVisible();
   });
 });
@@ -170,7 +202,7 @@ describe('sharing', () => {
 describe('ways in', () => {
   it('offers your own games and every opening beside the picks', async () => {
     const router = visit();
-    expect(screen.queryByRole('link', { name: /Find an opening by its moves/ })).toBeNull();
+    expect(screen.queryByRole('link', { name: /^Play moves on the board/ })).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: /^Browse all openings/ }));
     expect(Element.prototype.scrollIntoView).toHaveBeenCalled();
     fireEvent.click(screen.getByRole('link', { name: /^Analyse your games/ }));
@@ -181,48 +213,99 @@ describe('ways in', () => {
     localStorage.setItem('openingbook:recent-openings', '[]');
     const router = visit('/#e4-e6-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Back to the start' }));
+    await router.navigate('/');
     fireEvent.focus(await screen.findByPlaceholderText('Search by name'));
     const list = (await screen.findAllByRole('heading', { level: 3, name: 'Your repertoire' }))[0];
     fireEvent.click(
       within(list.closest('section')!).getByRole('button', { name: /French Defense/ })
     );
-    await waitFor(() => expect(router.state.location.hash).toBe('#e4-e6-black'));
+    await waitFor(() => expect(address(router)).toBe(page('e4 e6')));
   });
 
   it('plays a pick on the board, and Back is home', async () => {
     const router = visit('/?utm=x');
     fireEvent.click(screen.getByRole('link', { name: /Slav Defense/ }));
     await heading('Slav Defense');
-    expect(router.state.location).toMatchObject({ search: '?utm=x', hash: '#d4-d5-c4-c6-black' });
-    expect(within(await panel()).getByText(/^The Slav Defense is one of Black/)).toBeVisible();
+    expect(address(router)).toBe(page('d4 d5 c4 c6'));
+    expect(await screen.findByText(/^The Slav Defense is one of Black/)).toBeVisible();
+    // Found by name, so its moves aren't drawn over it until they're asked for.
+    expect(screen.queryByRole('button', { name: /^Play Nf3,/ })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Show moves' }));
+    expect(await screen.findByRole('button', { name: /^Play Nf3,/ })).toBeVisible();
     await router.navigate(-1);
-    await waitFor(() => expect(screen.queryByTestId('opening-panel')).toBeNull());
-    expect(screen.getByRole('heading', { level: 1 })).toBeVisible();
+    await heading('Find an opening to explore');
+    expect(router.state.location.search).toBe('?utm=x');
   });
 
   it('plays a card from the full list, and leaves a new-tab click alone', async () => {
     const router = visit();
     const link = await screen.findByRole('link', { name: 'Scandinavian Defense' });
     fireEvent.click(link, { ctrlKey: true });
-    expect(router.state.location.hash).toBe('');
+    expect(address(router)).toBe('/');
     fireEvent.click(link);
     await heading('Scandinavian Defense');
-    expect(router.state.location.hash).toBe('#e4-d5-black');
+    expect(address(router)).toBe(page('e4 d5'));
   });
 
   it('plays an arrow, then a listed reply, as one step back', async () => {
     const router = visit();
     fireEvent.click(screen.getByRole('button', { name: /^Play e4,/ }));
     await heading("King's Pawn Game");
-    fireEvent.click(await screen.findByRole('button', { name: /^1\.\.\.c5/ }));
+    fireEvent.click(await screen.findByRole('link', { name: /^1\.\.\.c5/ }));
     await heading('Sicilian Defense');
     fireEvent.click(screen.getByRole('button', { name: 'Previous move' }));
     await heading("King's Pawn Game");
     fireEvent.click(screen.getByRole('button', { name: 'Next move' }));
     await heading('Sicilian Defense');
+    expect(address(router)).toBe(page('e4 c5'));
+    // Found by its moves, so the arrows stay for the next one.
+    expect(await screen.findByRole('button', { name: /^Play Nf3,/ })).toBeVisible();
     await router.navigate(-1);
-    await waitFor(() => expect(router.state.location.hash).toBe(''));
+    await waitFor(() => expect(address(router)).toBe('/'));
+  });
+
+  it('plays on from an opening it was sent to, and Back is that opening', async () => {
+    const router = visit(page('e4 e6'));
+    await heading('French Defense');
+    expect(screen.queryByText('Find an opening to explore')).toBeNull();
+    fireEvent.click(await screen.findByRole('link', { name: /^2\.d4/ }));
+    await heading(/Normal Variation/);
+    fireEvent.click(await screen.findByRole('link', { name: /^2\.\.\.d5/ }));
+    await waitFor(() => expect(address(router)).toBe(page('e4 e6 d4 d5')));
+    await router.navigate(-1);
+    await heading('French Defense');
+    expect(address(router)).toBe(page('e4 e6'));
+  });
+
+  it('leaves the canonical address of an opening to the server', async () => {
+    const router = visit();
+    const canonical = () => document.querySelector('link[rel="canonical"]')?.getAttribute('href');
+    expect(canonical()).toMatch(/\/$/);
+    await router.navigate(page('e4 e6'));
+    await heading('French Defense');
+    expect(canonical()).toBeUndefined();
+    expect(document.title).toMatch(/^French Defense/);
+  });
+
+  it('sends a link from before openings had this page to the opening', async () => {
+    const router = visit('/#e4-c5-black');
+    await heading('Sicilian Defense');
+    await waitFor(() => expect(address(router)).toBe(page('e4 c5')));
+  });
+
+  it('goes up to a parent, and plays another move in place of the last', async () => {
+    const router = visit(page('e4 e5 Nc3 Nf6 f4'));
+    await heading(/Vienna Gambit$/);
+    fireEvent.click(await screen.findByRole('button', { name: /^Instead of 3\.f4/ }));
+    fireEvent.click(await screen.findByRole('link', { name: /^3\.Bc4/ }));
+    await waitFor(() => expect(address(router)).toBe(page('e4 e5 Nc3 Nf6 Bc4')));
+    await router.navigate(-1);
+    await heading(/Vienna Gambit$/);
+    const parents = await screen.findByRole('navigation', { name: 'Parent openings' });
+    fireEvent.click(within(parents).getByRole('link', { name: "King's Pawn Game" }));
+    await heading("King's Pawn Game");
+    await router.navigate(-1);
+    await heading(/Vienna Gambit$/);
   });
 
   it('lists the style See all names', async () => {
@@ -234,10 +317,10 @@ describe('ways in', () => {
 
 describe('an opening on the board', () => {
   it('saves to the repertoire, which then heads the home page', async () => {
-    visit('/#e4-c5-black');
+    const router = visit('/#e4-c5-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
     expect(screen.getByRole('button', { name: 'Remove from repertoire' })).toBeVisible();
-    fireEvent.click(screen.getByRole('button', { name: 'Back to the start' }));
+    await router.navigate('/');
     expect(await screen.findByRole('button', { name: 'Your repertoire' })).toHaveAttribute(
       'aria-pressed',
       'true'
@@ -272,6 +355,7 @@ describe('an opening on the board', () => {
     fireEvent.click(await screen.findByRole('tab', { name: 'Plans' }));
     fireEvent.click(await screen.findByRole('button', { name: 'd2-d4' }));
     expect(await screen.findByText('Pawn from d2 to d4')).toBeVisible();
+    expect(screen.queryByRole('button', { name: 'Start' })).toBeNull();
     fireEvent.click(screen.getByRole('tab', { name: 'Next moves' }));
     await waitFor(() => expect(screen.queryByText('Pawn from d2 to d4')).toBeNull());
   });
@@ -327,13 +411,14 @@ describe('an opening on the board', () => {
     expect(second).toHaveLength(10);
   });
 
-  it('goes back to an opening after a reset', async () => {
+  it('goes back to the start, and forward along the same line', async () => {
     const router = visit('/#e4-c5-black');
     await heading('Sicilian Defense');
-    fireEvent.click(screen.getByRole('button', { name: 'Back to the start' }));
-    await waitFor(() => expect(router.state.location.hash).toBe(''));
-    await router.navigate(-1);
-    await heading('Sicilian Defense');
+    fireEvent.click(screen.getByRole('button', { name: 'Start' }));
+    await heading('Play moves on the board');
+    expect(address(router)).toBe('/#black');
+    fireEvent.click(screen.getByRole('button', { name: 'Next move' }));
+    await heading("King's Pawn Game");
   });
 });
 
@@ -351,10 +436,10 @@ describe('with the keyboard', () => {
 
   it('stays in the list of moves when a move is played from it', async () => {
     visit('/#e4-white');
-    const row = await screen.findByRole('button', { name: /^1\.\.\.c5/ });
+    const row = await screen.findByRole('link', { name: /^1\.\.\.c5/ });
     fireEvent.click(row, { detail: 0 });
     await heading('Sicilian Defense');
-    await waitFor(() => expect(screen.getByRole('button', { name: /^2\.Nf3/ })).toHaveFocus());
+    await waitFor(() => expect(screen.getByRole('link', { name: /^2\.Nf3/ })).toHaveFocus());
   });
 });
 
@@ -370,7 +455,9 @@ describe('off the beaten track', () => {
     // 2...Nc6 is the second most played reply to the London, and has no name.
     visit('/#d4-d5-Bf4-Nc6-white');
     const title = await screen.findByText('Most popular alternatives to 2...Nc6');
-    const rows = within(title.nextElementSibling as HTMLElement).getAllByRole('button');
+    const rows = [
+      ...(title.nextElementSibling as HTMLElement).querySelectorAll<HTMLElement>('a, button'),
+    ];
     expect(rows).toHaveLength(3);
     rows.forEach((row) => expect(row).not.toHaveTextContent('2...Nc6'));
   });
@@ -385,12 +472,21 @@ describe('off the beaten track', () => {
   it('says a position has no name, and gives ways back', async () => {
     const router = visit('/#d4-d5-e3-c5-white');
     await heading('Out of book');
-    const back = await screen.findByRole('button', { name: /^3\.Nf3\s*Queen's Pawn: Krause/ });
+    const back = await screen.findByRole('link', { name: /^3\.Nf3\s*Queen's Pawn: Krause/ });
     expect(await screen.findByText('Most popular alternatives to 2...c5')).toBeVisible();
     fireEvent.click(back);
     await heading(/Krause/);
-    expect(router.state.location.hash).toBe('#d4-d5-e3-c5-Nf3-white');
+    expect(address(router)).toBe(page('d4 d5 e3 c5 Nf3'));
   });
+
+  it.each(['garbage', 'rnbqkbnr/pppppppp/8/8/7P/8/PPPPPPPP/RNBQKB1R b KQkq - 0 9'])(
+    'says there is no opening at %s',
+    async (fen) => {
+      visit(openingPath(fen));
+      await heading('Opening not found');
+      expect(screen.getByRole('link', { name: 'Find an opening' })).toHaveAttribute('href', '/');
+    }
+  );
 
   it('says when a position fails to load, and tries again', async () => {
     down = true;
@@ -424,15 +520,15 @@ describe('on a phone', () => {
 
   it('opens the board from its button; Back undoes a move, then the board', async () => {
     const router = visit('/?utm=x');
-    fireEvent.click(screen.getByRole('link', { name: /^Find an opening by its moves/ }));
+    fireEvent.click(screen.getByRole('link', { name: /^Play moves on the board/ }));
     expect(await screen.findByTestId('explorer-board')).toBeVisible();
     expect(router.state.location).toMatchObject({ search: '?utm=x', hash: '#white' });
     const title = screen.getByRole('heading', { level: 1 });
-    expect(title).toHaveTextContent('Find an opening by its moves');
-    fireEvent.click(screen.getByRole('button', { name: /^1\.e4\s*King's Pawn Game/ }));
+    expect(title).toHaveTextContent('Play moves on the board');
+    fireEvent.click(screen.getByRole('link', { name: /^1\.e4\s*King's Pawn Game/ }));
     await heading("King's Pawn Game");
     await router.navigate(-1);
-    await waitFor(() => expect(screen.queryByTestId('opening-panel')).toBeNull());
+    await heading('Play moves on the board');
     expect(screen.getByTestId('explorer-board')).toBeVisible();
     await router.navigate(-1);
     await waitFor(() => expect(screen.queryByTestId('explorer-board')).toBeNull());
@@ -454,9 +550,9 @@ describe('on a phone', () => {
     visit('/#e4-e5-Nf3-Nc6-Bc4-white');
     const menu = await screen.findByRole('combobox', { name: 'Player rating' });
     const beside = () => menu.closest('[data-result-bar]');
-    expect(beside()).toHaveTextContent(/White \d+%.*Any rating/);
+    expect(beside()).toHaveTextContent(/^8.2 million Lichess gamesAny rating.*White \d+%/);
     fireEvent.change(menu, { target: { value: 'u1400' } });
-    expect(beside()).toHaveTextContent(/White \d+%.*Beginner/);
+    expect(beside()).toHaveTextContent(/Lichess gamesBeginner.*White \d+%/);
     expect(localStorage.getItem('openingbook:my-level')).toBe('u1400');
   });
 
@@ -466,15 +562,33 @@ describe('on a phone', () => {
     visit('/#g3-h5-Nf3-h4-white');
     const menu = await screen.findByRole('combobox', { name: 'Player rating' });
     const beside = menu.closest('[data-result-bar]')!;
-    expect(beside).toHaveTextContent(/White \d+%.*Any rating/);
-    expect(beside.nextElementSibling).toHaveTextContent('Under 100 games at');
+    expect(beside).toHaveTextContent(/^524 Lichess gamesAny rating.*White \d+%/);
+    expect(beside).toHaveTextContent('Under 100 games at under 1400');
+  });
+
+  it('has everything on one page, in place of tabs', async () => {
+    visit(page('e4 e5 Nf3 Nc6 Bc4'));
+    await heading('Italian Game');
+    expect(screen.queryByRole('tablist')).toBeNull();
+    expect(await screen.findByRole('heading', { level: 2, name: /to move$/ })).toBeVisible();
+    expect(await screen.findByRole('heading', { level: 2, name: 'Common plans' })).toBeVisible();
+    expect(screen.getByRole('button', { name: 'Practice' })).toBeVisible();
+  });
+
+  it('keeps the last opening on the page when a move has no name', async () => {
+    visit(`${page('e4 c5 Nf3')}#e4-c5-Nf3-h5-white`);
+    await heading('Sicilian Defense');
+    expect(await screen.findByText('No name after 2...h5. Last in:')).toBeVisible();
+    expect(screen.queryByRole('button', { name: 'Practice' })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Previous move' }));
+    await waitFor(() => expect(screen.queryByText(/^No name after/)).toBeNull());
   });
 
   it('puts saved openings where the suggestions were', async () => {
     const router = visit('/#e4-c5-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
     await router.navigate('/');
-    expect(await heading('Your repertoire')).toBeVisible();
+    expect(await screen.findByRole('heading', { level: 2, name: 'Your repertoire' })).toBeVisible();
     expect(screen.getByRole('link', { name: 'Sicilian Defense' })).toBeVisible();
     expect(screen.queryByText('Good first openings')).toBeNull();
   });

@@ -1,0 +1,49 @@
+import React, { useRef, useState } from 'react';
+import { GameList, useInView, useMasterGames } from '../detail/MasterGamesCard';
+import { ShowMore } from '../shared/ShowMore';
+import styles from './MasterGames.module.css';
+
+const FIRST = 3;
+
+interface MasterGamesProps {
+  fen: string;
+  /** A section of a phone's page, which is left out when there are none. In its
+   *  own tab on a computer, someone asked, so it says so. */
+  section?: boolean;
+}
+
+/** Over-the-board games to play through on Lichess. Asked for only when they
+ *  are about to be seen: the source allows 25 requests a minute, for everyone. */
+export const MasterGames: React.FC<MasterGamesProps> = ({ fen, section = false }) => {
+  const box = useRef<HTMLDivElement>(null);
+  const games = useMasterGames(fen, useInView(box));
+  const [allOf, setAllOf] = useState<string | null>(null);
+  const all = allOf === fen;
+  if (section && !games?.length) return <div ref={box} className={styles.probe} aria-hidden />;
+  return (
+    <div ref={box} className={styles.games} data-section={section ? 'masters' : undefined}>
+      {section && <h2>Master games</h2>}
+      {!games ? (
+        <p className={styles.note} role="status">
+          Loading master games…
+        </p>
+      ) : games.length === 0 ? (
+        <p className={styles.note}>No master games found for this position.</p>
+      ) : (
+        <>
+          <p className={styles.note}>Over-the-board masters, not Lichess players</p>
+          <GameList games={all ? games : games.slice(0, FIRST)} />
+          {games.length > FIRST && (
+            <ShowMore
+              all={all}
+              more={games.length - FIRST}
+              onChange={(next) => setAllOf(next ? fen : null)}
+            />
+          )}
+        </>
+      )}
+    </div>
+  );
+};
+
+export default MasterGames;

@@ -1,4 +1,5 @@
 import { loadFirstBrowse } from '../lib/firstBrowse';
+import { positionKey } from '../lib/boardLine';
 import { homeBoard } from '../lib/homeSwitch';
 import { pageComponent } from '../lib/pageComponent';
 import { prefetchOpeningPage } from '../lib/openingPage';
@@ -12,7 +13,10 @@ export const LandingPage = pageComponent(() =>
   __HOME_BOARD__ && homeBoard ? import('./BoardHomePage') : import('./LandingPage')
 );
 export const AnalyseGamesPage = pageComponent(() => import('./AnalyseGamesPage'));
-export const OpeningDetailPage = pageComponent(() => import('./OpeningDetailPage'));
+// The same component as the home page where the board is on, so that playing into
+// an opening, or going Back from one, keeps the board and the home page mounted.
+export const OpeningDetailPage =
+  __HOME_BOARD__ && homeBoard ? LandingPage : pageComponent(() => import('./OpeningDetailPage'));
 export const RepertoirePage = pageComponent(() => import('./RepertoirePage'));
 
 const PAGES = {
@@ -39,7 +43,13 @@ function firstData(route: PreloadRoute, pathname: string): Promise<unknown> | nu
   if (route === 'landing') return loadFirstBrowse();
   if (route !== 'opening') return null;
   try {
-    return prefetchOpeningPage(decodeURIComponent(pathname.slice('/opening/'.length)));
+    const fen = decodeURIComponent(pathname.slice('/opening/'.length));
+    if (__HOME_BOARD__ && homeBoard) {
+      return import('../lib/boardPosition')
+        .then(({ fetchPosition }) => fetchPosition(positionKey(fen)))
+        .catch(() => null); // The page asks again, and says so if it can't have it.
+    }
+    return prefetchOpeningPage(fen);
   } catch {
     return null; // Malformed encoding: the page says so itself.
   }

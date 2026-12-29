@@ -376,8 +376,8 @@ export default async function middleware(request: Request): Promise<Response> {
   let canonicalUrl = requestUrl;
   let body = '';
   let jsonLd: string | undefined;
-  // The request the page makes as soon as its script runs, at the same URL.
-  const preloadData: string[] = [];
+  /** The opening's, once it is known to be one: its data is named in the HTML. */
+  let openingFen: string | undefined;
   let status = 200;
   let degraded = false;
 
@@ -425,7 +425,7 @@ export default async function middleware(request: Request): Promise<Response> {
       }
 
       body = buildOpeningBody(entry, name, eco);
-      preloadData.push(`/api/openings/page/${encodeURIComponent(fen)}`);
+      openingFen = fen;
       jsonLd = buildOpeningJsonLd(name, description, canonicalUrl);
     } else if (result.status === 'missing') {
       // An unknown FEN used to return 200 with the landing page behind it —
@@ -450,7 +450,7 @@ export default async function middleware(request: Request): Promise<Response> {
     }
   }
 
-  const html = swapRoutePreloads(await fetchIndexHtml(request), pathname, preloadData);
+  const html = swapRoutePreloads(await fetchIndexHtml(request), pathname, openingFen);
 
   const metaTags = buildMetaTags({
     title,

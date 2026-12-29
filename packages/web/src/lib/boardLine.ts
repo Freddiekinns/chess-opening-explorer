@@ -2,13 +2,16 @@ import type { Chess as ChessClass } from 'chess.js';
 import { defaultSide } from '../components/detail/blackFamilies';
 
 /**
- * The home page's board, as an address: `/#e4-c5-black` is 1.e4 c5 seen from
- * Black's side. The line is the whole state, so Back, a refresh and a shared
- * link all work. A shared link adds the open tab: `/#e4-c5-black-videos`. Castling has no hyphen ("OO"), because the hyphen is the joiner.
+ * A line of moves after the `#`, for a board the address alone doesn't describe
+ * (#304): `/opening/<fen>#e4-c5-Nf3-h5-white` is a position with no name, at the
+ * last one that had. An opening reached by its own moves, from its usual side,
+ * has nothing there; a shared link adds what differs, which can be only the side
+ * or the tab (`#black`, `#videos`). Castling has no hyphen ("OO"), because the
+ * hyphen is the joiner.
  */
 export type Side = 'white' | 'black';
 
-export type PanelTab = 'moves' | 'plans' | 'videos' | 'studies';
+export type PanelTab = 'moves' | 'plans' | 'videos' | 'studies' | 'masters';
 
 export interface BoardLine {
   sans: string[];
@@ -19,7 +22,7 @@ export interface BoardLine {
 
 const isSide = (token: string): token is Side => token === 'white' || token === 'black';
 const isTab = (token: string): token is PanelTab =>
-  token === 'plans' || token === 'videos' || token === 'studies';
+  token === 'plans' || token === 'videos' || token === 'studies' || token === 'masters';
 
 export function encodeLine({ sans, side, tab }: BoardLine): string {
   if (sans.length === 0) return side === 'black' ? '#black' : '';
@@ -27,9 +30,28 @@ export function encodeLine({ sans, side, tab }: BoardLine): string {
   return `#${[...moves, side, ...(tab && isTab(tab) ? [tab] : [])].join('-')}`;
 }
 
+/** The side a hash names, if it does: `decodeLine` answers White otherwise. */
+export function sideIn(hash: string): Side | undefined {
+  return hash.replace(/^#/, '').split('-').find(isSide);
+}
+
+/** An opening's own address. */
+export const openingPath = (fen: string) => `/opening/${encodeURIComponent(fen)}`;
+
+/** What a shared link to an opening adds to its address: only what differs from
+ *  how the page opens anyway. */
+export function sharedHash(
+  { sans, side, tab }: BoardLine,
+  own: { sans: string[]; side: Side }
+): string {
+  if (sans.join(' ') !== own.sans.join(' ')) return encodeLine({ sans, side, tab });
+  const parts = [side !== own.side && side, tab && isTab(tab) && tab].filter(Boolean);
+  return parts.length > 0 ? `#${parts.join('-')}` : '';
+}
+
 /**
- * A phone's home page has no board on it, so the board at the start is an
- * address of its own there: a side with no moves. A computer shows home.
+ * The board before a move: a side with no moves, on the home page's address. A
+ * phone's home page has no board on it, so this is where its board is.
  */
 export const isBoardAtStart = (hash: string) => /^#(white|black)$/.test(hash);
 
@@ -123,16 +145,24 @@ export function sideFor(name: string, family?: string | null): Side {
 }
 
 /**
- * A reply's name beside its parent: "French Defense: Normal Variation" is
- * "Normal Variation" on the French Defense's own list. Null when it adds
- * nothing to the name already on screen.
+ * What a reply's name adds to the opening it is played from: "Najdorf Variation"
+ * after the Sicilian. Null when that is nothing, or only the move itself, which
+ * the row already says ("Elephant Gambit: 3.exd5").
  */
-export function replyName(parent: string | undefined, name: string): string | null {
-  if (!parent) return name;
-  if (name === parent) return null;
-  if (name.startsWith(`${parent}, `) || name.startsWith(`${parent}: `)) {
-    return name.slice(parent.length + 2);
-  }
-  const family = parent.split(': ')[0];
-  return name.startsWith(`${family}: `) ? name.slice(family.length + 2) : name;
+export function replyName(
+  parent: string | undefined,
+  name: string,
+  ply?: number,
+  san?: string
+): string | null {
+  const parts = (text: string) => text.split(/[:,] /);
+  const known = parent ? parts(parent) : [];
+  const own = parts(name);
+  let start = 0;
+  while (start < own.length && known.includes(own[start])) start++;
+  const added = own.slice(start).join(', ');
+  // The whole name as the site has it, when none of it is known.
+  const text = start === 0 ? name : added;
+  const move = ply !== undefined && san !== undefined && numbered(ply, san);
+  return !added || (move && added === move) ? null : text;
 }

@@ -13,6 +13,14 @@ export function useShareLink(sheet: boolean) {
     return () => clearTimeout(timer);
   }, [message]);
 
+  const copy = useCallback(async (text: string, copied: string, failed: string) => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setMessage(copied);
+    } catch {
+      setMessage(failed);
+    }
+  }, []);
   const share = useCallback(
     async (url: string, text: string) => {
       if (sheet && typeof navigator.share === 'function') {
@@ -22,14 +30,13 @@ export function useShareLink(sheet: boolean) {
         return;
       }
       trackEvent('board_share', { how: 'copy' });
-      try {
-        await navigator.clipboard.writeText(url);
-        setMessage('Link copied');
-      } catch {
-        setMessage('Couldn’t copy the link. The one in the address bar works too.');
-      }
+      await copy(
+        url,
+        'Link copied',
+        'Couldn’t copy the link. The one in the address bar works too.'
+      );
     },
-    [sheet]
+    [sheet, copy]
   );
-  return { share, message };
+  return { share, copy, message };
 }

@@ -2,7 +2,7 @@ import { useLayoutEffect } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { fetchPosition, usePosition } from '../boardPosition';
-import ResourcesTab from '../../components/home/ResourcesTab';
+import Shelf from '../../components/home/Shelf';
 import { fetchResources } from '../boardResources';
 
 /**
@@ -58,7 +58,7 @@ it('shows videos that arrive between the render and their effect', async () => {
   void fetchResources('late');
   root.render(
     <>
-      <ResourcesTab fen="late" name="Late Opening" kind="videos" />
+      <Shelf fen="late" name="Late Opening" kind="videos" first={3} />
       <AnswerNow />
     </>
   );

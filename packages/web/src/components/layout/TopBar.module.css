@@ -244,6 +244,12 @@
     grid-template-columns: 1fr auto;
   }
 
+  /* An opening's own bar has its place once its board has scrolled away
+     (PhoneOpening). */
+  :global(body[data-jump-bar]) .topBar {
+    visibility: hidden;
+  }
+
   .nav {
     display: none;
   }

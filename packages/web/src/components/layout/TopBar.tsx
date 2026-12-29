@@ -86,11 +86,12 @@ function TopBarSearch() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const openOpening = useOpenOpening();
-  // The board home page has its own search box, so the bar's waits until that is
-  // out of reach: scrolled past, or gone because an opening is on the board.
+  // The home page has its own search box, so the bar's waits until that is out of
+  // reach: scrolled past, or gone because the board has the screen.
   const { pathname, hash } = useLocation();
   const phone = useIsMobile();
   const onBoardHome = homeBoard && pathname === '/';
+  const onBoard = onBoardHome || (homeBoard && pathname.startsWith('/opening/'));
   const pageHasSearch =
     onBoardHome && decodeLine(hash).sans.length === 0 && !(phone && isBoardAtStart(hash));
   const [scrolledPast, setScrolledPast] = useState(false);
@@ -250,13 +251,13 @@ function TopBarSearch() {
       {/* Mobile: search icon opening the full-screen overlay (design 2a:
           recents + repertoire + surprise me before typing, live results after) */}
       <button
-        className={`${styles.searchMobileBtn} ${onBoardHome ? styles.searchMobileBox : ''} ${waiting}`}
+        className={`${styles.searchMobileBtn} ${onBoard ? styles.searchMobileBox : ''} ${waiting}`}
         onClick={() => setMobileOpen(true)}
         aria-label="Search openings"
         title="Search openings"
       >
         <Search size={18} />
-        {onBoardHome && <span>Find an opening</span>}
+        {onBoard && <span>Find an opening</span>}
       </button>
 
       <SearchOverlay open={mobileOpen} onClose={() => setMobileOpen(false)} />

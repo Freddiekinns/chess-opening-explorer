@@ -42,7 +42,7 @@ export const WaysOn: React.FC<WaysOnProps> = ({ phone, onBrowse }) => {
               <path d="M4.3 6.4V5.1H3.9L4.5 4.1l.6 1h-.4v1.3z" />
             </svg>
           </span>
-          <Label title="Find an opening by its moves" about="Play them on the board" />
+          <Label title="Play moves on the board" about="Find an opening by its first moves" />
         </Link>
       )}
       <Link to="/analyse" className={styles.way} onClick={track('analyse')}>

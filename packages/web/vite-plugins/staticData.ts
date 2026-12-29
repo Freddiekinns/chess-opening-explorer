@@ -143,6 +143,10 @@ export function readStaticData({ board }: { board: boolean }): Promise<Files> {
   });
 }
 
+let base: string | null = null;
+/** Where this build's files go, once they are made. */
+export const staticBase = () => base;
+
 /**
  * What the API would answer, worked out at build time and served from the CDN
  * (lib/staticData.ts): Discover's filters, the slice a browser searches and,
@@ -152,7 +156,6 @@ export function readStaticData({ board }: { board: boolean }): Promise<Files> {
 export function staticData(): Plugin {
   let building = false;
   let outDir = '';
-  let base: string | null = null;
   let files: Files = new Map();
 
   return {

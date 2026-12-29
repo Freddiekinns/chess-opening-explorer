@@ -8,6 +8,7 @@ import { applyAppStyles } from '../appStyles';
 import { fetchOpeningPage, prefetchOpeningPage } from '../openingPage';
 import { pageComponent } from '../pageComponent';
 import { preloadBlock, preloadLink, swapRoutePreloads } from '../routePreloads';
+import { shardOf } from '../staticFiles';
 import { browseResponse } from '../../test/fixtures/browseResponse';
 
 vi.mock('virtual:first-browse', () => ({ default: '/assets/first-browse-abc.json' }));
@@ -34,6 +35,24 @@ describe('swapRoutePreloads', () => {
     ['/opening/abc', preloads.opening],
   ])('names the files %s uses and no other route’s', (pathname, files) => {
     expect(linked(swapRoutePreloads(html, pathname))).toEqual(files);
+  });
+
+  it('asks for the opening’s data where its page will: the API, or the position’s file', () => {
+    const fen = 'rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2';
+    const pathname = `/opening/${encodeURIComponent(fen)}`;
+    expect(linked(swapRoutePreloads(html, pathname, fen))).toEqual([
+      ...preloads.opening,
+      `/api/openings/page/${encodeURIComponent(fen)}`,
+    ]);
+    const board = html.replace(
+      preloadBlock(preloads),
+      preloadBlock({ ...preloads, positions: '/assets/data-abc' })
+    );
+    const key = fen.split(' ').slice(0, 4).join(' ');
+    expect(linked(swapRoutePreloads(board, pathname, fen))).toEqual([
+      ...preloads.opening,
+      `/assets/data-abc/board/positions/${shardOf(key)}.json`,
+    ]);
   });
 
   it('leaves HTML it does not recognise as it was', () => {

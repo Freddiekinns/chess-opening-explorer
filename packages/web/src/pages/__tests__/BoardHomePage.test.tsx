@@ -29,6 +29,12 @@ import { openingPath } from '../../lib/boardLine';
 import { SEARCH_HINT } from '../../lib/searchQuery';
 import { chooseScript } from '../../../vite-plugins/homeShell';
 import BoardHomePage from '../BoardHomePage';
+import { trackEvent } from '../../lib/analytics';
+
+vi.mock('../../lib/analytics', async (original) => ({
+  ...(await original<typeof import('../../lib/analytics')>()),
+  trackEvent: vi.fn(),
+}));
 
 const require = createRequire(import.meta.url);
 const ECOService = require('../../../../api/src/services/eco-service.js');
@@ -98,6 +104,7 @@ beforeAll(async () => {
 beforeEach(() => {
   localStorage.clear();
   practice.mockClear();
+  vi.mocked(trackEvent).mockClear();
   asked.length = 0;
   down = false;
   masters = null;
@@ -330,6 +337,88 @@ describe('ways in', () => {
     const router = visit();
     fireEvent.click(screen.getAllByRole('button', { name: /^See all/ })[0]);
     await waitFor(() => expect(router.state.location.search).toBe('?style=solid'));
+  });
+});
+
+// The share of visits that do something is read from these, so whatever a
+// visitor can press has to send one.
+describe('what is recorded', () => {
+  const sent = (event: string) =>
+    vi
+      .mocked(trackEvent)
+      .mock.calls.filter(([name]) => name === event)
+      .map(([, data]) => data);
+
+  it('each move played, and where from', async () => {
+    visit(page('e4 e6'));
+    await heading('French Defense');
+    fireEvent.click(await screen.findByRole('link', { name: /^2\.d4/ }));
+    await heading(/French Defense/);
+    await waitFor(() => expect(sent('board_move')).toEqual([{ via: 'list' }]));
+    fireEvent.click(await screen.findByRole('button', { name: /^Instead of/ }));
+    fireEvent.click(await screen.findByRole('link', { name: /^2\.Nf3/ }));
+    expect(sent('board_move')).toEqual([{ via: 'list' }, { via: 'instead' }]);
+  });
+
+  it('a move on the home board, as a move and as the way in', () => {
+    visit();
+    fireEvent.click(screen.getByRole('button', { name: /^Play e4, \d+% of games$/ }));
+    expect(sent('board_move')).toEqual([{ via: 'board' }]);
+    expect(sent('board_open')).toEqual([{ from: 'move' }]);
+  });
+
+  it('going up to a parent on the same line', async () => {
+    visit(page('e4 e6'));
+    fireEvent.click(await screen.findByRole('link', { name: "King's Pawn Game" }));
+    expect(sent('board_open')).toEqual([{ from: 'parent' }]);
+  });
+
+  it('the controls under the board', async () => {
+    visit(page('e4 e6'));
+    await heading('French Defense');
+    await waitFor(() => expect(screen.getByRole('button', { name: 'Show arrows' })).toBeEnabled());
+    fireEvent.click(screen.getByRole('button', { name: 'Show arrows' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Turn the board round' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Previous move' }));
+    expect(sent('page_action')).toEqual([{ what: 'arrows' }, { what: 'step' }]);
+    expect(sent('board_flipped')).toEqual([{ to: 'white' }]);
+  });
+
+  it('sorting the moves, once for a change', async () => {
+    visit(page('e4 e6'));
+    const wins = await screen.findByRole('button', { name: 'White wins' });
+    fireEvent.click(wins);
+    fireEvent.click(wins);
+    expect(sent('moves_sorted')).toEqual([{ by: 'wins' }]);
+  });
+
+  it('opening the overview, not closing it', async () => {
+    visit(page('e4 e6'));
+    fireEvent.click(await screen.findByRole('button', { name: /Read more/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Read less/ }));
+    expect(sent('page_action')).toEqual([{ what: 'overview' }]);
+  });
+
+  it('a plan put on the board, not taken off', async () => {
+    visit('/#e4-e5-Nf3-Nc6-Bc4-white');
+    fireEvent.click(await screen.findByRole('tab', { name: 'Plans' }));
+    const plan = await screen.findByRole('button', { name: 'd2-d4' });
+    fireEvent.click(plan);
+    fireEvent.click(plan);
+    expect(sent('page_action')).toEqual([{ what: 'plan' }]);
+  });
+
+  it('a kind of pick, on the home page', () => {
+    visit();
+    fireEvent.click(screen.getByRole('button', { name: 'Solid' }));
+    expect(sent('page_action')).toEqual([{ what: 'pick_kind' }]);
+  });
+
+  it('taking the position to Lichess', async () => {
+    visit(page('e4 e6'));
+    fireEvent.click(await screen.findByRole('button', { name: 'Share and position tools' }));
+    fireEvent.click(screen.getByRole('link', { name: 'Analyse on Lichess' }));
+    expect(sent('page_action')).toEqual([{ what: 'lichess' }]);
   });
 });
 
@@ -732,6 +821,13 @@ describe('on a phone', () => {
     expect(await screen.findByRole('heading', { level: 2, name: /to move$/ })).toBeVisible();
     expect(await screen.findByRole('heading', { level: 2, name: 'Common plans' })).toBeVisible();
     expect(screen.getByRole('button', { name: 'Practice' })).toBeVisible();
+  });
+
+  it('records a jump to a section as a computer records its tab', async () => {
+    visit(page('e4 e5 Nf3 Nc6 Bc4'));
+    const bar = await screen.findByRole('navigation', { name: 'On this page' });
+    fireEvent.click(within(bar).getByRole('button', { name: 'Plans' }));
+    expect(trackEvent).toHaveBeenCalledWith('board_tab', { tab: 'plans' });
   });
 
   it('goes from practice to the plans, further down the page', async () => {

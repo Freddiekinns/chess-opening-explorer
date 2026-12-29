@@ -6,6 +6,10 @@ import { PopularOpeningsGrid } from '../PopularOpeningsGrid';
 import { MOBILE_QUERY } from '../../../hooks/useMediaQuery';
 import { browseResponse, browseItem } from '../../../test/fixtures/browseResponse';
 
+import { trackEvent } from '../../../lib/analytics';
+
+vi.mock('../../../lib/analytics', () => ({ trackEvent: vi.fn() }));
+
 // Every test here renders the whole grid, and three of the ten cost more than
 // 1.5s locally — 2653ms for Load more, 2066ms for the accessibility-tree query
 // in `cards stay real links`, 1642ms for the save flow. A loaded CI runner
@@ -203,6 +207,13 @@ describe('PopularOpeningsGrid', () => {
     const url = (globalThis.fetch as ReturnType<typeof vi.fn>).mock.calls[0][0] as string;
     expect(url).not.toContain('level=');
     expect(screen.queryByRole('button', { name: 'Clear filters' })).not.toBeInTheDocument();
+  });
+
+  it('records that a filter was used, and which', async () => {
+    renderGrid();
+    await userEvent.click(await screen.findByRole('button', { name: /^Style/ }));
+    await userEvent.click(await screen.findByRole('option', { name: /Gambit/ }));
+    expect(trackEvent).toHaveBeenCalledWith('browse_filter', { by: 'style' });
   });
 
   it('says the filters matched nothing, and offers a way out', async () => {

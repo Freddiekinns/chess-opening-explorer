@@ -1,9 +1,10 @@
 /* The board's size sets the page. On a computer it is as tall as the window
-   allows, with room for the moves and controls under it; on a phone it leaves the
+   allows, with room for the moves and controls under it, and never over 46% of
+   the page, which stops widening before a big screen does; on a phone it leaves the
    opening's name, its first lines and how it scores in sight. */
 .page {
   --bar: 60px;
-  --board: clamp(260px, calc(100vh - 180px), 46vw);
+  --board: clamp(260px, calc(100vh - 180px), min(46vw, 754px));
   width: 100%;
   max-width: 1640px;
   margin: 0 auto;

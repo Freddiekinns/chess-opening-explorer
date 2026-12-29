@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r1bqkb1r/pp3ppp/2nppn2/6B1/3NP3/2N5/PPP1BPPP/R2QK2R b KQkq - 1 7",
+      "name": "Sicilian: Richter-Rauzer, 6...e6 7.Be2",
+      "eco": "B62",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plans were too general; the pressure on d6 and f6 is now explained.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qkb1r/1ppb1ppp/p1np1n2/4p3/B2PP3/2P2N2/PP3PPP/RNBQK2R w KQkq - 1 7",
+      "name": "Spanish: Modern Steinitz, 5.c3 Bd7 6.d4 Nf6",
+      "eco": "C75",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The ...d5 and ...b5-b4 plan was doubtful; the fianchetto and the reason for ...Bd7 were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp1p1ppp/2n1pn2/2p5/1bPP4/2NBP3/PP3PPP/R1BQK1NR w KQkq - 2 6",
+      "name": "Nimzo-Indian: 4.e3 c5 5.Bd3 Nc6",
+      "eco": "E41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "A hedgehog with ...Bb7 doesn't fit a knight on c6; the Hübner plan of ...Bxc3+, ...d6 and ...e5 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk1nr/1bp1ppbp/p2p2p1/1p6/3PP3/2PB1N2/PP3PPP/RNBQ1RK1 w kq - 1 7",
+      "name": "St. George Defense: San Jorge Variation",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's a4 lever against b5 was missing (b4 was suggested instead), and the knight tour to e6 was doubtful.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/2p5/2pP4/P1N1PN2/1P3PPP/R1BQKB1R w KQkq - 0 7",
+      "name": "QGD: Semi-Tarrasch, 5.e3 Nc6 6.a3 dxc4",
+      "eco": "D40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Stated that White already has an isolated queen's pawn; that only arises if Black trades on d4 and White takes back with the e-pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/pbpp1p2/1p2p2p/6p1/2PPn3/2P1PNB1/P1Q2PPP/R3KB1R b KQkq - 0 10",
+      "name": "Queen's Indian: 5.Bg5 h6 6.Bh4 Bb4 7.e3 g5 8.Bg3 Ne4 9.Qc2 Bxc3+",
+      "eco": "E13",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Recommended ...d5, which isn't Black's usual support for the e4-knight here; the standard ...d6 and ...f5 set-up was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1b1kb1r/pp3ppp/4pn2/8/2Bq4/5N2/PPP2PPP/R1B2RK1 w kq - 0 11",
+      "name": "French: Tarrasch, Open, 4.exd5 Qxd5, Main Line, 10.Qxd4 Qxd4",
+      "eco": "C07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plans were generic; the queenside pawn majority, White's main long-term trump, was missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/ppp1ppbp/2n2np1/8/2BP4/1QN1PN2/PP3PPP/R1B1K2R w KQ - 1 8",
+      "name": "Gruenfeld: 5.e3 O-O 6.Qb3 dxc4 7.Bxc4 Nc6",
+      "eco": "D95",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Said a3 prevents ...Na5, which it doesn't. The fork of queen and bishop on a5 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/pp3ppp/2n2n2/2pp4/3P2b1/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 3 8",
+      "name": "Tarrasch Defense: Wagner Variation",
+      "eco": "D33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "There's no pin on the f3-knight, because the e2-pawn stands behind it. The main reply Ne5 and its point weren't explained.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/pp2ppbp/6p1/2p5/3PP1b1/2P1BN2/P4PPP/R2QKB1R w KQkq - 2 9",
+      "name": "Gruenfeld: Modern Exchange, 8.Be3 Bg4",
+      "eco": "D85",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plans didn't mention the queen trade Black often aims for, or the d5 advance.",
+      "severity": "minor"
+    }
+  ]
+}

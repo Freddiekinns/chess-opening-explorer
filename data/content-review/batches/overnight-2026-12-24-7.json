@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/1p3ppp/p3pn2/2p5/2BP4/4PN2/PP2QPPP/RNB2RK1 b kq - 1 7",
+      "name": "Queen's Gambit Accepted: Classical Defense, Alekhine System",
+      "eco": "D28",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The idea of a 'hook' on b5 was wrong, and the last plan was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp2nppp/2nbp3/2pp4/4P3/3P1NP1/PPPN1PBP/R1BQR1K1 b - - 2 8",
+      "name": "Reti: KIA, French Variation",
+      "eco": "A08",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "A knight can't go to g3, where White has a pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp2pp1/4pn1p/3pP3/1b1P3B/2N5/PPP2PPP/R2QKBNR b KQkq - 1 6",
+      "name": "French Defense: MacCutcheon Variation, Bernstein Variation",
+      "eco": "C12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's follow-up ...Ne4 and White's concrete replies were missing.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnb1k2r/pp2ppbp/3p1np1/q1P5/4PP2/2NB1N2/PPP3PP/R1BQK2R b KQkq - 2 7",
+      "name": "Pirc: Austrian, 5...c5 6.dxc5 Qa5 7.Bd3",
+      "eco": "B09",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling was written 0-0; the pin and the queen's control of g1 were missing; one plan was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1k2r/1pqpbppp/p1n1pn2/8/3NP3/2N3P1/PPP2PBP/R1BQ1RK1 w kq - 4 9",
+      "name": "Sicilian: Taimanov, 6.g3 a6 7.Bg2 Nf6 8.O-O Be7",
+      "eco": "B47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "f4 does not challenge the e6-pawn; the thematic e5 push that opens the g2-bishop was missing. Spelling in the unchanged plans converted to British.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kb1r/2qp1ppp/p1n1pn2/1p6/3NP3/P1N1B3/1PP1BPPP/R2QK2R w KQkq - 0 9",
+      "name": "Sicilian: Taimanov, 6.Be3 a6 7.Be2 Nf6 8.a3 b5",
+      "eco": "B49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White can't clamp with c4 behind a knight on c3, and f4 doesn't control d5; ...b4 is held up by a3.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/ppppbppp/2n5/4p3/1PB1P3/5N2/P1PP1PPP/RNBQK2R w KQkq - 1 5",
+      "name": "Evans Gambit Declined: 4...Be7",
+      "eco": "C51",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Black's queen's knight is already on c6, not b8, and ...d6 followed by ...d5 was muddled.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk1nr/pp1nbppp/2pp4/4P3/2B1P3/5N2/PPP2PPP/RNBQ1RK1 b kq - 0 6",
+      "name": "Philidor Defense: Hanham Variation, Steiner Variation",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The tactical point of 6.dxe5 (Ng5 and Qh5 against f7) was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/pppp2pp/2n5/3Q4/4n3/2p2N2/PPP2PPP/R1B2RK1 w - - 2 9",
+      "name": "Scotch Gambit, Nakhmanson Gambit, Ke8 Defence",
+      "eco": "C56",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The plans did not name the pin on the e4-knight or Black's basic defence ...Be7.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/2N3P1/PP2PP1P/R1BQKBNR w KQkq - 0 5",
+      "name": "Nimzo-Indian: Romanishin, 4...c5",
+      "eco": "E20",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's main move Nf3 was missing, and the c-file is only half-open after the exchange.",
+      "severity": "minor"
+    }
+  ]
+}

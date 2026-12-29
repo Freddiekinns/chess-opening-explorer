@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-28",
+  "pages": [
+    {
+      "fen": "r1bqkb1r/1p1pnppp/p1n1p3/8/3NP3/2N3P1/PPP2P1P/R1BQKB1R w KQkq - 1 7",
+      "name": "Sicilian: Taimanov, 5...a6 6.g3 Nge7",
+      "eco": "B46",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's c4 is impossible with a knight on c3; the overview and plan 1 missed that ...Nge7 is there to trade on d4 and recycle a knight to c6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk1nr/pp3ppp/4p3/b2pP3/1P1p2Q1/P1N5/2P2PPP/R1B1KBNR b KQkq - 1 7",
+      "name": "French: Winawer, Swiss, 6.b4 cxd4 7.Qg4",
+      "eco": "C17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had Black playing against d4, Black's own pawn, and neither field said both minor pieces are hanging.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bn1rk1/ppp1qppp/3p1n2/1B2p1B1/4P3/2PP1N2/P1P2PPP/R2QR1K1 w - - 3 10",
+      "name": "Four Knights Game: Spanish Variation, Symmetrical Variation, Metger Unpin",
+      "eco": "C49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 was vague and plan 3's ...d5 needs more preparation than it said; overview was brochure copy. American spellings converted in text otherwise kept.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/p4pp1/2pb1n1p/n3p3/8/3P3N/PPP1BPPP/RNBQK2R w KQ - 1 11",
+      "name": "Two Knights Defence:Steinitz Variation",
+      "eco": "C59",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans lacked the usual prefixes, and White's named a knight route to f2 that needs the f-pawn moved first; missed the ...Bxh3 idea.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kb1r/ppp3pp/2N2n2/1B6/4pq2/8/PPPPQ1PP/R1B1K2R w KQkq - 0 10",
+      "name": "Ruy Lopez: Schliemann Defense, Classical Variation",
+      "eco": "C63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "All four plans were generic; none mentioned the discovered check, d4 against the queen or the g3 and ...Qh3 sequence.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r3kbnr/1pp3pp/p4p2/2p5/4P1b1/1N6/PPP2PPP/RNBR2K1 w kq - 1 10",
+      "name": "Spanish: Exchange, Gligoric, 8.Nb3 Queenswap, 9...Bg4",
+      "eco": "C69",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were loose about the immediate f3 and White's kingside majority; overview was brochure copy.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/4pppp/p1p5/1p1nP3/P1pP4/2N2N2/1P3PPP/R1BQKB1R w KQkq - 0 8",
+      "name": "QGA: Bogoljubow, 7.a4 c6",
+      "eco": "D24",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed the critical 8.axb5 and Ng5 with Qf3; plan 0's move order was muddled.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/p4p2/2p1p2p/1p1nP1N1/2pP3B/2N5/PP3PPP/R2QKB1R w KQkq - 1 10",
+      "name": "Semi-Slav Defense: Botvinnik Variation, Alatortsev System",
+      "eco": "D44",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed that 10.Nxf7 is the critical test and that Black is simply a pawn or more down after it; plans were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/3n1ppp/p3pn2/1pp5/3P4/2NBPN2/PP2QPPP/R1B2RK1 b kq - 1 10",
+      "name": "Semi-Slav: Meran, 8...a6 9.O-O c5 10.Qe2",
+      "eco": "D48",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans were loose (a c-file that isn't open yet) and missed a4 and ...c4; overview was brochure copy.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2q1rk1/ppp1ppbp/2n2np1/8/2QPP1b1/2N2N2/PP2BPPP/R1B1K2R w KQ - 3 9",
+      "name": "Gruenfeld: Russian, Smyslov, 8.Be2 Nc6",
+      "eco": "D98",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 claimed an exposed Black king that isn't there; plan 3's ...a6 and ...b5 belongs to another line; missed ...e5 and ...Na5.",
+      "severity": "substantive"
+    }
+  ]
+}

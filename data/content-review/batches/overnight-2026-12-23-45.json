@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-23",
+  "pages": [
+    {
+      "fen": "rnbq1rk1/ppp2ppp/4pn2/3P4/1b1P4/2NBP3/PP3PPP/R1BQK1NR b KQ - 0 6",
+      "name": "Nimzo-Indian: 4.e3 O-O 5.Bd3 d5 6.cxd5",
+      "eco": "E48",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The structure after ...exd5 is not symmetrical and the c-file is only half-open; White's main plan of Nge2, f3 and e4 was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkbnr/pp1ppppp/n7/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3",
+      "name": "Zukertort Defense: Sicilian Knight Variation",
+      "eco": "A04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The knight's drawback (no pressure on d4 or e5) and Bxa6 were missing; plans 3 and 4 were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkb1r/ppp1pppp/5nb1/8/3Pp1PP/2N2P2/PPP5/R1BQKBNR b KQkq - 0 6",
+      "name": "Gunderam Attack, BDG",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The threat of h5, trapping the bishop on g6, is the point of 6.h4 and was missing; the sacrifice is a pawn, already made.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqk2r/ppp1bppp/8/3pP3/4n3/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 2 6",
+      "name": "Vienna Game: Vienna Gambit, Breyer Variation",
+      "eco": "C29",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's ways to challenge the e4-knight (d3, Qe2) were missing; plan 3 was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/ppp2ppp/4pn2/8/1bPPp3/2N2P2/PP4PP/R1BQKBNR w KQkq - 1 6",
+      "name": "Diemer-Duhm Gambit (DDG): Main Line",
+      "eco": "D30",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Why the pin matters (6.fxe4 Nxe4) was not explained; plans 1 to 3 were vague.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/6p1/2pn4/3P4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 1 8",
+      "name": "Neo-Grünfeld Defense: Delayed Exchange Variation",
+      "eco": "D75",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The pressure on b7, White's main asset, was missing and both plans were abstract.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rn1qkbnr/1bpppppp/p7/1p6/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq - 2 4",
+      "name": "St. George Defence/Three Pawns Attack",
+      "eco": "B00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The attack on b5 and Black's choice of reply were not mentioned; plans 1, 3 and 4 were vague.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp2bppp/3ppn2/8/3NPP2/2N5/PPP3PP/R1BQKB1R w KQkq - 1 7",
+      "name": "Sicilian: Scheveningen, 6.f4 Be7",
+      "eco": "B82",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 mixed several set-ups; Black's extra central pawn was not mentioned.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp1n1ppp/2pbpn2/3p4/2PP4/1PN1PN2/P1Q2PPP/R1B1KB1R b KQkq - 0 7",
+      "name": "Semi-Slav Defense: Stoltz Variation",
+      "eco": "D45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The bishop that goes to b2 is dark-squared, not light-squared; plans 3 and 4 were vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/1p2bppp/p2pbn2/4p3/4PP2/1NN5/PPP1B1PP/R1BQ1RK1 b kq - 0 9",
+      "name": "Sicilian: Najdorf, 6.Be2 e5 7.Nb3 Be7 8.O-O Be6 9.f4",
+      "eco": "B92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The point of f5 (driving the bishop from its guard of d5) and ...exf4 with a knight on e5 were missing; plans 3 and 4 were vague.",
+      "severity": "minor"
+    }
+  ]
+}

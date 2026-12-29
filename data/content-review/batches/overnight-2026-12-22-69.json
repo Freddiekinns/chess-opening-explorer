@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-22",
+  "pages": [
+    {
+      "fen": "rn1qkb1r/pppb1ppp/4pn2/8/2pP4/5NP1/PP2PPBP/RNBQK2R w KQkq - 2 6",
+      "name": "Catalan: Open, 5.Nf3 Bd7",
+      "eco": "E04",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Did not name ...Bc6, the point of 5...Bd7.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/1pp1ppbp/p1np1np1/8/2PPP3/2N1BP2/PP1QN1PP/R3KB1R b KQ - 1 8",
+      "name": "King's Indian: Saemisch, Panno, 8.Qd2",
+      "eco": "E83",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling or castling notation only; content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1b1k2r/1pqnbpp1/p2ppn1p/6B1/3NPPP1/2N2Q2/PPP4P/2KR1B1R w kq - 0 11",
+      "name": "Sicilian: Najdorf, Main Line, 10.g4 h6",
+      "eco": "B99",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White's best answer, 11.Bxf6, was missing; g4-g5 needs support after ...h6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn2k2r/pbppqppp/1p2pn2/8/1bPP4/5NP1/PP1BPPBP/RN1QK2R w KQkq - 5 7",
+      "name": "Queen's Indian: Capablanca, Nimzowitsch Variation",
+      "eco": "E16",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 moved a knight from d7, where there is none, and tied ...e5 to ...Ne4.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp3pbp/3ppnp1/2pP4/2P5/2N2NP1/PP2PPBP/R1BQK2R w KQ - 0 8",
+      "name": "King's Indian: Fianchetto, Yugoslav, 7.d5 e6",
+      "eco": "E64",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling or castling notation only; content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "rnb2rk1/pppnqppp/4p3/3pP3/3P1P2/2N5/PPP3PP/R2QKBNR w KQ - 1 8",
+      "name": "French: Classical, Steinitz, 7...O-O",
+      "eco": "C14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Routed the d7-knight to c6 via b8, where the other knight stands; the ...f6 break was missing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N5/PPP1NPPP/R1BQKB1R b KQkq - 1 4",
+      "name": "Pirc: 4.Nge2",
+      "eco": "B07",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Called a d4 set-up a King's Indian Attack.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk2r/pp2ppbp/5np1/3p4/3P4/5NP1/PP2PPBP/RNBQK2R w KQkq - 0 7",
+      "name": "Neo-Gruenfeld, 5.Nf3 c6 6.cxd5 cxd5",
+      "eco": "D73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Proposed a minority attack, but the pawns are symmetrical and neither side has a minority.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqr1k1/pppn1pbp/3p1np1/8/2PNP3/2N3PP/PP3PB1/R1BQ1RK1 b - - 0 10",
+      "name": "King's Indian: Fianchetto, Classical, 8.e4 exd4 9.Nxd4 Re8 10.h3",
+      "eco": "E68",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Sent the d7-knight to f8; it belongs on c5, hitting e4.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/ppp1pppp/8/3p4/3PnB2/8/PPPNPPPP/R2QKBNR b KQkq - 1 4",
+      "name": "Trompowsky: 2...Ne4 3.Bf4 d5 4.Nd2",
+      "eco": "A45",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 was muddled (the knight is already on d2); plan 2 named no way to support e4.",
+      "severity": "minor"
+    }
+  ]
+}

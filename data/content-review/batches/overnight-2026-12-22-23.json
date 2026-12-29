@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-22",
+  "pages": [
+    {
+      "fen": "rnbqkbnr/ppp3pp/8/3pN3/2B1p3/8/PPPP1PPP/RNBQK2R w KQkq - 0 5",
+      "name": "Latvian Gambit: Mayet Attack, Polerio-Svedenborg Variation",
+      "eco": "C40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plans now give the critical 5.Qh5+ g6 6.Nxg6. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp2ppbp/2n2np1/3p4/2PP4/2N2N2/PP2BPPP/R1BQ1RK1 w - - 3 9",
+      "name": "Gruenfeld Defense, Three Knights Variation",
+      "eco": "D94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 was generic. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqkb1r/pppp1ppp/8/4P3/2P1n3/P7/1P2PPPP/RNBQKBNR b KQkq - 0 4",
+      "name": "Budapest: Fajarowicz, 4.a3",
+      "eco": "A51",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Threatened White's d-pawn, which left the board on move 3, and did not say White is a pawn up. The ...Bb4 move is a check, not a pin.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp3pbp/3ppnp1/2pP4/2P1P3/2NB4/PP2NPPP/R1BQ1RK1 b - - 1 8",
+      "name": "King's Indian: 4.e4 d6 5.Bd3 O-O 6.Nge2 c5 7.d5 e6 8.O-O",
+      "eco": "E70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling or castling notation only; content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bq1rk1/pppnppbp/3p1np1/6B1/2PPP3/2N5/PP2BPPP/R2QK1NR w KQ - 4 7",
+      "name": "King's Indian Defense: Averbakh Variation, Geller Defense",
+      "eco": "E73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 sent the d7-knight to f8, where the rook stands, instead of c5; plan 3 claimed a pin on f6 that the e7-pawn prevents. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/1p3pbp/p2p1np1/2pP4/P3P3/2NB1N1P/1P3PP1/R1BQK2R b KQ - 0 10",
+      "name": "Benoni: Classical, 8.h3 O-O 9.Bd3 a6 10.a4",
+      "eco": "A70",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Relied on ...f5 for Black and on f4 for White with a knight on f3; now ...c4 with ...Nc5, and White's e5 break.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/p1p1ppbp/1p1p1np1/8/2PPP3/2N1BP2/PP4PP/R2QKBNR w KQ - 0 7",
+      "name": "King's Indian Defense: Sämisch Variation, Double Fianchetto",
+      "eco": "E82",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling or castling notation only; content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkbnr/pp1n1ppp/2pp4/4p3/2BPP3/5N2/PPP2PPP/RNBQ1RK1 b kq - 1 5",
+      "name": "Philidor Defense: Hanham Variation, Krause Variation",
+      "eco": "C41",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 had White expanding with a3 and b4; the standard plan is Nc3, Re1 and a4. Black move-order point added. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqnrk1/ppp1npbp/3p2p1/3Pp3/2P1P3/2N5/PP2BPPP/R1BQNRK1 w - - 3 10",
+      "name": "King's Indian: Mar del Plata, 9.Ne1 Ne8",
+      "eco": "E98",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling or castling notation only; content checked and sound.",
+      "severity": "format"
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n5/3n4/3pP3/5N2/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "name": "Four Knights: Belgrade Gambit, 5...Nxd5",
+      "eco": "C47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Gave White a d5-pawn already and said Black 'recaptures'; White still has to retake on d5, and Black is a pawn up on d4 for now.",
+      "severity": "substantive"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbq1rk1/p2p1ppp/1p2pn2/2p5/2PP4/P1PBP3/5PPP/R1BQK1NR w KQ - 0 8",
+      "name": "Nimzo-Indian: Saemisch, 5...O-O 6.e3 c5 7.Bd3 b6",
+      "eco": "E28",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 pressed a pawn on e4 that is still on e3 and missed ...Ba6 against c4, the point of 7...b6. Plans 3 and 4 were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkbnr/pbpp1ppp/1p6/4p3/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 0 4",
+      "name": "English Defense: Eastbourne Gambit",
+      "eco": "A40",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview oversold the gambit; plans 2 and 4 were generic and missed 4.d5. Plans lacked prefixes.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2nppn2/6B1/3NP3/2N2P2/PPPQ2PP/2KR1B1R b - - 0 9",
+      "name": "Sicilian: Richter-Rauzer, 7.Qd2 Be7, 9.f3",
+      "eco": "B63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2 targeted 'White's c3-pawn', but a knight stands on c3; overview was brochure copy. Spelling or prefixes converted in the kept fields.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1R1K b - - 5 9",
+      "name": "Sicilian: Najdorf, 6.Be2 e5 7.Nb3 Be7 8.O-O O-O 9.Kh1",
+      "eco": "B92",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy and didn't say why Kh1 is needed; plan 3 repeated plan 1. Spelling or prefixes converted in the kept fields.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2qkbnr/pp2pppp/2n5/8/Q2P4/8/PP2PPPP/RbB1KBNR w KQkq - 0 6",
+      "name": "Queen's Gambit Declined: Baltic Defense, Argentinian Gambit",
+      "eco": "D06",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plan 2 treated Rxb1 as activating a rook; it is the forced recapture of a bishop. Plan 1 missed ...Qxd4, which wins the pawn back.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/ppp2pbp/3p1np1/2nPp1B1/2P1P3/2N5/PP1QBPPP/R3K1NR w KQ - 1 9",
+      "name": "King's Indian: Averbakh, 6...Nbd7 7.Qd2 e5 8.d5 Nc5",
+      "eco": "E73",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 castled queenside to speed up a queenside attack, putting the king in its own way; overview missed the pin on the f6-knight. Labels weren't White: or Black:. Spelling or prefixes converted in the kept fields.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp1pppbp/2n3pn/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R w KQkq - 4 6",
+      "name": "English: Symmetrical, 5.Nf3 Nh6",
+      "eco": "A37",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 'transposed to a King's Indian Attack' with d4, which isn't one, and missed the tactical point 8.Bxh6. Plans 2 and 4 used f5 for both knight and pawn.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkb1r/ppp1pppp/3p1n2/5b2/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq - 0 4",
+      "name": "Old Indian Defense: Janowski Variation, Grinberg Gambit",
+      "eco": "A53",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 1 mixed f3 with Nf3 and lacked the main lines. Plans weren't labelled White: or Black:.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp2bppp/2nppn2/8/2BNP3/2N1B3/PPP1QPPP/2KR3R b - - 7 9",
+      "name": "Sicilian: Velimirovic, 9.O-O-O",
+      "eco": "B89",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 1 left out Bb3 and the typical knight sacrifices on f5 and d5. Spelling or prefixes converted in the kept fields.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/1ppnbppp/p3pn2/3p2B1/2PP4/P1N1PN2/1P3PPP/2RQKB1R b K - 0 8",
+      "name": "QGD: Orthodox, Swiss, 8.a3",
+      "eco": "D63",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview said 8.a3 prevents ...b5, which it doesn't; Black can take on c4 and play it next. Plans rewritten around the tempo battle.",
+      "severity": "substantive"
+    }
+  ]
+}

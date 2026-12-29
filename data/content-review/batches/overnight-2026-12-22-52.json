@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-22",
+  "pages": [
+    {
+      "fen": "r3kbnr/pp1qpppp/2np4/2p5/4P3/5N2/PPPP1PPP/RNBQR1K1 b kq - 3 6",
+      "name": "Sicilian: 3.Bb5+ Bd7 4.Bxd7+ Qxd7 5.O-O Nc6 6.Re1",
+      "eco": "B52",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Promised a Maróczy Bind after c3-d4, which has no pawn on c4; plan 3 blocked the c-pawn with Nc3; ...e5 fights for d4, not e4. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qkbnr/pp2pppp/2p5/3pPb2/1P1P4/8/P1P2PPP/RNBQKBNR b KQkq - 0 4",
+      "name": "Caro-Kann Defense: Advance Variation, Prins Attack",
+      "eco": "B12",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "4.b4 doesn't challenge the f5-bishop; its point is to hold back ...c5, and the overview and plans missed that b4 can be attacked at once.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqkb1r/p1p2ppp/8/1p1np1N1/3P4/8/PP1P1PPP/RNBQKB1R b KQkq - 0 8",
+      "name": "Two Knights: Fritz, 8.cxd5",
+      "eco": "C57",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview and plans never mentioned that the g5-knight is hanging: 8...Qxg5 9.Bxb5+ Kd8 is the whole point of the line.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1b1r/pppppk1p/6p1/7Q/4n3/8/PPPP1PPP/RNB1K1NR w KQ - 0 5",
+      "name": "Alekhine Defence:Krejcik Variation",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "White isn't a piece down for long: 5.Qd5+ forks king and e4-knight. The half-open f-file is Black's, not White's.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bq1rk1/pppp1ppp/2B2n2/4p3/1b2P3/2N2N2/PPPP1PPP/R1BQ1RK1 b - - 0 6",
+      "name": "Four Knights Game: Spanish Variation, Nimzowitsch Variation",
+      "eco": "C49",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Recommended a minority attack that doesn't fit the structure, and ...d5 after the d-pawn has left for c6. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkb1r/pp1p1ppp/4pn2/8/2PN4/4P3/PP3PPP/RNBQKB1R b KQkq - 0 5",
+      "name": "English: Symmetrical, Two Knights, 5.e3",
+      "eco": "A32",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The f4 push has little point here; e4 is the natural central advance. Spelling.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/8/2PPp3/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+      "name": "English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation",
+      "eco": "A28",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 spoke of controlling d4, which White's own pawn occupies.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppppbppp/8/3Np3/2P5/8/PP1PPPPP/R1BQKBNR w KQkq - 4 4",
+      "name": "English: Kramnik-Shirov, 3.Nd5 Be7",
+      "eco": "A21",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 sent the knight to b6, where a pawn takes it; plan 4 singled out the wrong bishop. Spelling.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/ppp1p1pp/8/5p2/3Pp3/5P2/PPP3PP/RNBQKBNR w KQkq - 0 4",
+      "name": "Pohlmann Variation, BDG",
+      "eco": "D00",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave Nf3, but White's own pawn stands on f3; the overview gave White a development lead that doesn't exist yet and missed the weakened diagonals.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbqkbnr/pp1ppppp/2p5/8/4P1P1/8/PPPP1P1P/RNBQKBNR b KQkq - 0 2",
+      "name": "Caro-Kann Defense: Spike Variation",
+      "eco": "B10",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Spelling or castling notation only; content checked and sound.",
+      "severity": "format"
+    }
+  ]
+}

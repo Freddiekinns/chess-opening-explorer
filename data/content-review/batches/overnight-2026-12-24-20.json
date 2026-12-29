@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "r3kbnr/ppqnppp1/2p4p/7P/3P4/3Q1NN1/PPPB1PP1/R3K2R b KQkq - 2 11",
+      "name": "Caro-Kann: Classical, Spassky, 10.Qxd3 Qc7 11.Bd2",
+      "eco": "B19",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Castling was written 0-0-0, and g4 needs the g3-knight to move first; Ne4 is now named.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp2bppp/2n1p3/2pn4/8/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 4 8",
+      "name": "English Opening: Agincourt Defense, Keres Defense",
+      "eco": "A14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Named a black pawn on d5 where there is a knight, and ...Bh3 with the bishop shut in by e6.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp2bppp/2n1p3/2pn4/8/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 2 8",
+      "name": "English Opening: Agincourt Defense, Keres Defense",
+      "eco": "A14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The isolated d5-pawn only appears after Nxd5 exd5 and dxc5; the c-file isn't open; plans 3 and 4 named nothing.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp2bppp/2n1p3/2pn4/8/2N2NP1/PP1PPPBP/R1BQ1RK1 w kq - 0 8",
+      "name": "English: Symmetrical, Keres-Parma, Main Line Exchange",
+      "eco": "A36",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The c-file isn't open and plans 3 and 4 were general; the plans now cover d4, ...Nxc3 and ...b6.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r2q1rk1/ppp1ppbp/2np1np1/3P4/2P3b1/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 8",
+      "name": "King's Indian: Fianchetto, Simagin, 8.d5",
+      "eco": "E62",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The knight can't return to c6 with a white pawn on d5; the plans now give Nd2 for White and ...c5 with ...b5 for Black.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1b1kb1r/1pqp1ppp/p1n1pn2/8/3NP3/P1N5/1PP1BPPP/R1BQ1RK1 b kq - 0 8",
+      "name": "Sicilian: Taimanov, 6.Be2 a6 7.O-O Nf6 8.a3",
+      "eco": "B47",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "a3 stops ...Bb4, not ...b5, which Black can still play; plans 3 and 4 were vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/pbpp1ppp/1p2pn2/8/1bPP4/3BPN2/PP3PPP/RNBQK2R w KQkq - 3 6",
+      "name": "Queen's Indian: 4.e3 Bb7 5.Bd3 Bb4+",
+      "eco": "E14",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "The check can lead to a trade of dark-squared bishops, not light-squared ones; plan 4 was vague.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbq1rk1/pp2p1bp/2pp1np1/5p2/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 b - - 0 8",
+      "name": "Dutch: Leningrad, Main Line, 7.Nc3 c6 8.b3",
+      "eco": "A88",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 3 was only 'restrict Black's plans'; it now gives Ba3 against d6 and e5. Overview was generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1ppp/2pbpn2/3p4/3P4/1P1BPN2/PBP2PPP/RN1Q1RK1 w - - 0 8",
+      "name": "Rubinstein Opening: Semi-Slav Defense",
+      "eco": "D05",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Ne1-d3 is impossible with White's own bishop on d3; plan 4 was empty and now gives the ...Ba3 trade.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2q1rk1/pp2ppbp/4b1p1/n7/3PP3/3BBP2/P3N1PP/R2Q1RK1 w - - 1 14",
+      "name": "Grünfeld Defense: Exchange Variation, Spassky Variation",
+      "eco": "D89",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Missed that Black's bishop attacks a2 and White's two main answers, the d5 exchange sacrifice and Rc1 giving up the pawn.",
+      "severity": "substantive"
+    }
+  ]
+}

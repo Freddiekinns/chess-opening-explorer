@@ -1,0 +1,116 @@
+{
+  "views": "data/content-review/views/2026-12-02.json",
+  "created": "2026-12-24",
+  "pages": [
+    {
+      "fen": "rnbqkb1r/pppppppp/4P3/3n4/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 3",
+      "name": "Buntin Gambit",
+      "eco": "B02",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 gave White an open f-file (White's own pawn is on f2) and the text took compensation for granted; Black is simply a pawn up after 3...dxe6. Plans 2-4 were generic.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rn1qk2r/p3bppp/bpp1pn2/3p4/2PP4/1P3NP1/P2BPPBP/RN1Q1RK1 w kq - 0 9",
+      "name": "Queen's Indian: Nimzowitsch, 5.b3 Bb4+ 6.Bd2 Be7 7.Bg2 c6 8.O-O d5",
+      "eco": "E15",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy and left out what the check on b4 achieves; the plans were generic.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bq1rk1/pp1n1pbp/2pp1np1/4p3/2PPP3/2N2N2/PPQ1BPPP/R1B2RK1 w - - 0 9",
+      "name": "King's Indian: 7.O-O Nbd7 8.Qc2 c6",
+      "eco": "E94",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plan 1 prepared c5 with the centre still open, now tied to d5 and b4. Spelling or prefixes converted in the kept fields.",
+      "severity": "minor"
+    },
+    {
+      "fen": "r1bqk2r/pp1p1ppp/2n1pn2/2b5/2PN4/P1N5/1P2PPPP/R1BQKB1R w KQkq - 1 7",
+      "name": "English: Symmetrical, Two Knights, 5.Nc3 Nc6 6.a3 Bc5",
+      "eco": "A33",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 1 offered Ndb5, which doesn't solve the attack on d4; plan 2 combined ...d6 with an early ...d5. Overview said little about the position.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r2qkb1r/pp1bpppp/2np1B2/8/3NP3/2N5/PPP2PPP/R2QKB1R b KQkq - 0 7",
+      "name": "Sicilian: Richter-Rauzer, Larsen, 7.Bxf6",
+      "eco": "B60",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview called the captured-with bishop light-squared and gave White the bishop pair; it is the dark-squared bishop and the pair is Black's. Plans were vague.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/p4pp1/2pb1n1p/n3N3/4pP2/8/PPPPB1PP/RNBQK2R b KQkq f3 0 11",
+      "name": "Two Knights: Main Line, 11.f4",
+      "eco": "C59",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Text missed 11...exf3 en passant, Black's main reply; plan 3 was generic 'both sides' text.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "rnbq1rk1/pp2ppbp/2pp1np1/6B1/2PPP3/2N4P/PP3PP1/R2QKBNR w KQ - 0 7",
+      "name": "King's Indian: Makagonov, 5...O-O 6.Bg5 c6",
+      "eco": "E71",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 4 claimed a pin on f6, but the e7-pawn stands behind the knight; plan 1 developed the bishop to e3 by a route that ignored it is already on g5. Spelling or prefixes converted in the kept fields.",
+      "severity": "substantive"
+    },
+    {
+      "fen": "r1bqk2r/pp1nbppp/2pp1n2/4p3/2PPP3/2N2NP1/PP3P1P/R1BQKB1R w KQkq - 0 7",
+      "name": "Old Indian: 5.e4 Be7 6.g3 c6",
+      "eco": "A55",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy; plans 1, 3 and 4 were generic. Spelling or prefixes converted in the kept fields.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqr1k1/pp3pbp/3p1np1/2pP4/4PP2/2N5/PP1NB1PP/R1BQK2R b KQ - 6 10",
+      "name": "Benoni: Four Pawns, Main Line, 10.Nd2",
+      "eco": "A69",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Overview was brochure copy and never explained 10.Nd2; plan 4 was vague. Spelling or prefixes converted in the kept fields.",
+      "severity": "minor"
+    },
+    {
+      "fen": "rnbqk1nr/ppb2ppp/4p3/1N1pP3/1P1p1P2/P7/2P3PP/R1BQKBNR b KQkq - 0 8",
+      "name": "French: Winawer, Swiss, 6.b4 cxd4 7.Nb5 Bc7 8.f4",
+      "eco": "C17",
+      "views": 0,
+      "people": 0,
+      "reason": "unreviewed",
+      "verdict": "fixed",
+      "notes": "Plan 2's c4 runs into ...dxc3 en passant and gives Black the pawn; the text didn't say Black is a pawn up. Plans lacked prefixes.",
+      "severity": "substantive"
+    }
+  ]
+}

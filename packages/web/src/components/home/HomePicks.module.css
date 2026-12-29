@@ -67,6 +67,13 @@
   border-radius: var(--radius-sm);
 }
 
+/* Eight whole-pixel squares, as the board beside them has. */
+@media (min-width: 768px) {
+  .tile .board {
+    width: round(down, 100%, 8px) !important;
+  }
+}
+
 .tile:hover .board {
   box-shadow: 0 0 0 2px var(--color-brand-orange);
 }

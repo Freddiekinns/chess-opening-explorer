@@ -130,13 +130,14 @@ test.describe('desktop', () => {
     expect(toast.x).toBeGreaterThan(button.x + button.width);
   });
 
-  // At 2560 wide the board was 1120px and the column beside it 432px. Owner, 2026-12-29: 860px.
+  // At 2560 wide the board was 1120px and the column beside it 432px. Owner, 2026-12-29: 860px,
+  // which is 856 in whole-pixel squares (board-edges.spec).
   test('a big screen leaves the column beside the board its room', async ({ page }) => {
     await page.setViewportSize({ width: 2560, height: 1300 });
     for (const url of [HOME, at(VIENNA)]) {
       await page.goto(url);
       const { x, width } = (await board(page).boundingBox())!;
-      expect(width).toBe(860);
+      expect(width).toBe(856);
       // The page is centred, so it ends as far from the right as the board starts from the left.
       expect(2560 - 2 * x - width).toBeGreaterThan(650);
     }

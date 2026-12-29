@@ -5,7 +5,8 @@
    and how it scores in sight. */
 .page {
   --bar: 60px;
-  --board: clamp(260px, calc(100vh - 180px), min(46vw, 860px));
+  --room: clamp(260px, calc(100vh - 180px), min(46vw, 860px));
+  --board: var(--room);
   width: 100%;
   max-width: 1640px;
   margin: 0 auto;
@@ -296,7 +297,7 @@
 /* Room beside the board for every kind of pick in one row. */
 @media (min-width: 1024px) and (max-width: 1199px) {
   .page {
-    --board: min(46vw, calc(100vh - 180px));
+    --room: min(46vw, calc(100vh - 180px));
   }
 
   .top {
@@ -306,7 +307,7 @@
 
 @media (min-width: 768px) and (max-width: 1023px) {
   .page {
-    --board: min(47vw, max(260px, calc(100vh - 180px)));
+    --room: min(47vw, max(260px, calc(100vh - 180px)));
   }
 
   .top {
@@ -315,6 +316,16 @@
 
   .home h1 {
     font-size: var(--text-2xl);
+  }
+}
+
+/* Eight whole-pixel squares, so a piece is drawn alike on each. Not on a phone,
+   whose pixels are too small to show it and whose board needs the width. */
+@media (min-width: 768px) {
+  @supports (width: round(down, 1px, 1px)) {
+    .page {
+      --board: round(down, var(--room), 8px);
+    }
   }
 }
 
@@ -341,7 +352,7 @@
      moves, the controls, two lines of overview, the results and the top of the
      next moves. */
   .page {
-    --board: clamp(208px, calc(100svh - 432px), calc(100vw - 2 * var(--space-4)));
+    --room: clamp(208px, calc(100svh - 432px), calc(100vw - 2 * var(--space-4)));
   }
 
   .top {

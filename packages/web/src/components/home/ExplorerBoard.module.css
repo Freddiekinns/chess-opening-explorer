@@ -8,8 +8,7 @@
   aspect-ratio: 1;
   border-radius: var(--radius-sm);
   overflow: hidden;
-  background: conic-gradient(var(--dark) 25%, var(--light) 0 50%, var(--dark) 0 75%, var(--light) 0)
-    0 0 / 25% 25%;
+  background: var(--light);
   user-select: none;
   -webkit-user-select: none;
   -webkit-tap-highlight-color: transparent;
@@ -21,6 +20,7 @@
   outline-offset: 2px;
 }
 
+.dark,
 .last,
 .selected,
 .cursor,
@@ -31,6 +31,12 @@
   position: absolute;
   width: 12.5%;
   height: 12.5%;
+}
+
+/* A box each, not one gradient: the browser puts a box's edges on whole pixels
+   at any size, where a gradient's stepped or blurred from square to square. */
+.dark {
+  background: var(--dark);
 }
 
 .last {

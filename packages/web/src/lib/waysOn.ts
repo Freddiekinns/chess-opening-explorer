@@ -7,6 +7,11 @@ import { useEffect, useState } from 'react';
  */
 export const LINE_END_ON = false;
 
+/** Read as the page arrives: moving on drops the query. */
+const asked = new URLSearchParams(window.location.search).get('lab') === 'lineend';
+export const isLineEndOn = () =>
+  LINE_END_ON || asked || window.location.hostname.endsWith('.vercel.app');
+
 /** A named line that practice can go on into (`/api/openings/practice-ways`). */
 export interface WayOn {
   fen: string;

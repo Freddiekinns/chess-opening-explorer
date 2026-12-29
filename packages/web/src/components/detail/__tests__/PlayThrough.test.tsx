@@ -1761,6 +1761,7 @@ describe('PlayThrough (experiment prototype)', () => {
     async function toTheEnd({
       ways = WAYS as unknown[],
       off = false,
+      next = null as { san: string; name: string; fen: string } | null,
       line = moves,
       extra = {} as Partial<React.ComponentProps<typeof PlayThrough>>,
     } = {}) {
@@ -1798,7 +1799,7 @@ describe('PlayThrough (experiment prototype)', () => {
             moves={line}
             band="1400"
             onClose={vi.fn()}
-            onward={{ practised: [line], onGo }}
+            onward={{ practised: [line], end: fensOf(line)[line.length], next, onGo }}
             {...extra}
           />
         );
@@ -1824,6 +1825,7 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(onGo).toHaveBeenCalledTimes(1);
       expect(onGo).toHaveBeenCalledWith({
         fen: 'way-1',
+        line: [...moves, 'dxe4', 'Nxe4', 'Bf5'],
         from: 5,
         kind: 'on',
         rank: 1,
@@ -1831,16 +1833,41 @@ describe('PlayThrough (experiment prototype)', () => {
       });
     });
 
-    it('shows the moves each way goes through, and starts another order from move 1', async () => {
+    it('shows the moves each way goes through, and goes on in the order just played', async () => {
       const { onGo } = await toTheEnd();
       expect(screen.getByRole('button', { name: /Classical/ }).textContent).toContain(
         'then 4.Nxe4 Bf5'
       );
-      // One move on, but its page writes the line in another order (critic, 2026-12-26).
+      // Its page writes the line in another order, which the board needn't follow.
       const other = screen.getByRole('button', { name: /Gurgenidze/ });
-      expect(other.textContent).toContain('from move 1 in another order');
+      expect(other.textContent).not.toContain('another order');
       fireEvent.click(other);
-      expect(onGo).toHaveBeenCalledWith(expect.objectContaining({ fen: 'way-2', from: 0 }));
+      expect(onGo).toHaveBeenCalledWith(
+        expect.objectContaining({ fen: 'way-2', line: [...moves, 'g6'], from: 5 })
+      );
+    });
+
+    it('offers the named reply the page knows when the server finds no way on', async () => {
+      const { onGo } = await toTheEnd({
+        ways: [],
+        next: { san: 'Bf5', name: 'Caro-Kann: 3...Bf5', fen: 'next' },
+      });
+      const way = screen.getByRole('button', { name: /Caro-Kann: 3\.\.\.Bf5/ });
+      expect(way.textContent).toContain('You play 3...Bf5 · 80% at your level');
+      fireEvent.click(way);
+      expect(onGo).toHaveBeenCalledWith(
+        expect.objectContaining({ fen: 'next', line: [...moves, 'Bf5'], from: 5, kind: 'on' })
+      );
+    });
+
+    it('asks for nothing when the line ends at a position with no name', async () => {
+      await toTheEnd({
+        extra: { onward: { practised: [moves], end: null, next: null, onGo: vi.fn() } },
+      });
+      const urls = vi.mocked(global.fetch).mock.calls.map(([url]) => String(url));
+      expect(urls.some((u) => u.includes('/practice-ways/'))).toBe(false);
+      expect(screen.getByText(/That's the end of the line/)).toBeTruthy();
+      expect(screen.getByRole('button', { name: 'Back to the page' })).toBeTruthy();
     });
 
     it("asks for the learner's side, and says when the usual reply has no line", async () => {
@@ -1871,7 +1898,13 @@ describe('PlayThrough (experiment prototype)', () => {
       expect(way.textContent).toContain('What if White plays 2.Nf3, not 2.d4? · 35% at your level');
       fireEvent.click(way);
       expect(onGo).toHaveBeenCalledWith(
-        expect.objectContaining({ fen: fensOf(OFF)[6], from: 2, kind: 'branch', rank: 1 })
+        expect.objectContaining({
+          fen: fensOf(OFF)[6],
+          line: OFF,
+          from: 2,
+          kind: 'branch',
+          rank: 1,
+        })
       );
     });
 

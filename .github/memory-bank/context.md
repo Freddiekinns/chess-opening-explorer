@@ -26,7 +26,7 @@ guidance; advanced players for quick reference.
 6. **Play-through** - What Practice opens: watch a line, recall it, be tested
 7. **Personal Opening Explorer** - Analyse Chess.com/Lichess game history for
    opening strengths and weaknesses
-8. **Board home page** - Play or pick an opening on `/` itself. Off in
+8. **The board** - One page for `/` and every `/opening/<fen>`. Off in
    production until `HOME_BOARD_ON` (`lib/homeSwitch.ts`) is true
 
 ## Technology Stack

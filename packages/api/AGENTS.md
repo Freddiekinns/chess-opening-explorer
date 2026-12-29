@@ -68,12 +68,16 @@ Since #204 the detail page asks it for **Masters only**. The Lichess levels
 `services/position-stats-service.js`: the same 3-month window Discover ranks
 by, already in the client's `ExplorerResult` shape.
 
-## One position for the home board
+## One position for the board
 
 `/api/openings/position/:key` answers any board, named or not: the opening if it
 has one, every level's stats, and the named positions one move on. The key is
 the first four FEN fields, since a board reached in another order has other move
 counters. About 4 KB; a position with no stats has `bands: null`, never zeros.
+The opening carries its `trail` (its first and two nearest parents, `trail_cut`
+when there are more) and `shares_name`. `position-endpoint.test.js` holds both to
+what `generate-seo-lookup.js` tells the middleware, because the page and the
+pre-rendered HTML have to agree. All parents would add 11.6 MB of files.
 
 A built site reads this from static files instead, along with Discover's filters
 and the search slice (`packages/web/AGENTS.md`, "Static data"). The build calls

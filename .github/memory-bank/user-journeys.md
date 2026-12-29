@@ -27,13 +27,13 @@ The entry point for finding new openings and managing personal repertoire.
 - **Personal Repertoire**: Star openings to save them in this browser.
 - **Manage Saved Openings**: View, open or remove them from the landing page.
 
-### Board home page (switched off in production)
+### The board: home and openings (switched off in production)
 
 - **Home**: search, three openings (yours, once saved), and ways on to Analyse
   and every opening. The board is beside them; on a phone it has its own button.
-- **An opening, in place**: a move, pick, card or search opens it on the board:
-  idea, next moves, plans drawn on the board, videos, studies, Practice, save,
-  share. The line is in the address, so Back and sharing work.
+- **An opening**: any way in opens `/opening/<fen>`, replacing section 2: idea,
+  results, next moves, plans, videos, studies, master games, Practice, save,
+  share. One scroll on a phone, tabs on a computer. Back is where you were.
 
 ---
 

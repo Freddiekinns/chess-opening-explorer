@@ -187,10 +187,11 @@ putting them back. The moving parts are `middleware.ts` (repo root),
 
 - **The middleware also names each page's downloads.** index.html ships with the
   landing page's `data-route-preload` links, and `swapRoutePreloads`
-  (`lib/routePreloads.ts`) replaces them with the requested route's, adding the
-  API URL on an opening. That is why `/repertoire` is rewritten too. A page
-  served without the swap still works; it downloads the landing page's files as
-  well. `packages/web/AGENTS.md`, under First load, has the rest.
+  (`lib/routePreloads.ts`) replaces them with the requested route's, adding an
+  opening's data: its API URL, or its static file where the board is on. That is
+  why `/repertoire` is rewritten too. A page served without the swap still
+  works; it downloads the landing page's files as well.
+  `packages/web/AGENTS.md`, under First load, has the rest.
 
 - **The middleware takes the home page's first screen out of every other
   route.** With the board home page on, index.html holds its content, not only a
@@ -198,6 +199,13 @@ putting them back. The moving parts are `middleware.ts` (repo root),
   `swapRoutePreloads` call `withoutHomeShell`; without it an opening whose
   lookup failed, `/analyse` and `/repertoire` would open on the home page and
   tell a crawler the same.
+
+- **With the board on, one component draws `/` and every opening**
+  (`BoardHomePage`). What the middleware drew stays up until the opening's data
+  is in, and under a failed load; "Opening not found" is only for a position we
+  don't have. Next moves, alternatives and parents with a page are real links in
+  the HTML even while folded away. The home page's own content isn't drawn for
+  someone who landed on an opening: its heading and links are another page's.
 
 - **Host-based redirects belong in `vercel.json`, not `middleware.ts`.**
   Vercel's edge resolves host-level redirects (www↔apex, custom domains)

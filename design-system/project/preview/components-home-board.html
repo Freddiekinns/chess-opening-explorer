@@ -77,6 +77,73 @@
         flex: 1;
         color: var(--color-text-secondary);
       }
+      .phone {
+        width: 390px;
+        margin-top: 32px;
+        padding: 0 16px 16px;
+        border: 1px solid var(--border-default);
+        border-radius: var(--radius-md);
+      }
+      .phone .name {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 60px;
+      }
+      .phone .name small {
+        color: var(--color-text-secondary);
+        font-size: 14px;
+      }
+      .tabs {
+        white-space: nowrap;
+        font-size: 14px;
+      }
+      .phone .name b {
+        color: var(--color-brand-orange);
+        font: var(--heading-page);
+        font-size: 22px;
+        line-height: 1.1;
+      }
+      .phone .board {
+        width: 238px;
+        margin: 4px auto 0;
+      }
+      .strip,
+      .controls,
+      .games {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        color: var(--color-text-secondary);
+      }
+      .strip {
+        height: 30px;
+      }
+      .strip b {
+        padding: 2px 5px;
+        border-radius: var(--radius-sm);
+        background: var(--surface-overlay);
+        color: var(--color-text-primary);
+      }
+      .controls {
+        justify-content: flex-end;
+        height: 48px;
+      }
+      .controls span {
+        padding: 8px 12px;
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-md);
+        color: var(--color-text-primary);
+      }
+      .controls span + span {
+        border-color: color-mix(in srgb, var(--color-brand-orange) 60%, transparent);
+        color: var(--color-brand-orange-hover);
+        font-weight: 600;
+      }
+      .games {
+        justify-content: space-between;
+      }
       .ways {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -142,11 +209,26 @@
         <h2>Sicilian Defense: <span>Najdorf Variation</span></h2>
         <p>The start of the opening’s own overview, with Read more under it.</p>
         <div class="tabs">
-          <b>Next moves</b><span>Plans</span><span>Videos</span><span>Studies</span>
+          <b>Next moves</b><span>Plans</span><span>Videos</span><span>Studies</span
+          ><span>Master games</span>
         </div>
         <div class="move"><b>6.Bg5</b><span>Main Line</span>28%</div>
         <div class="move"><b>6.Be3</b><span>English Attack</span>22%</div>
       </div>
+    </div>
+    <div class="phone">
+      <div class="name"><small>Sicilian Defense:</small><b>Najdorf Variation</b></div>
+      <div class="board"></div>
+      <div class="strip">Start<span>1. e4</span><span>c5</span><span>2. Nf3</span><b>d6</b></div>
+      <div class="controls"><span>Show moves</span><span>Practice</span></div>
+      <p>Two lines of the overview, then Read more at the end of the second.</p>
+      <div class="games"><span>10 million Lichess games</span><span>Any rating</span></div>
+    </div>
+    <div class="note">
+      An opening on a phone, one scroll with nothing pinned. The name keeps a 60px box whatever its
+      length, and the board is as big as leaves the overview and results on the first screen, so a
+      step through the line moves neither. “Show moves” draws the arrows, which are off until asked
+      for. Practice is an outline: one of the things to do here, not the point of the page.
     </div>
     <div class="ways">
       <div class="way">
@@ -172,9 +254,8 @@
       The board home page. Arrows are the most played moves: thicker is more played, and the tag is
       the share of games. They are dark, never orange. A plan draws in the annotation green in their
       place. The panel has no card: the board is the only object. Tabs sit beside the board on a
-      computer and tablet; on a phone the top bar, board and controls stay put and the panel scrolls
-      under them, with the position's result bar, and the rating it is for, straight under its name.
-      Practice, in the controls, is the page's one orange button.
+      computer and tablet; a phone has every section in one scroll, and links to them in the top
+      bar's place once the board has gone.
     </div>
   </body>
 </html>

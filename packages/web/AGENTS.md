@@ -84,27 +84,44 @@ step.
 `vite dev` does none of this. Check a change with `npm run build:web` and
 `npm run start:web`.
 
-## The board home page
+## The board: the home page and every opening
 
-`pages/BoardHomePage.tsx` replaces `LandingPage` when `lib/homeSwitch.ts` says
-so: on previews, in dev with `?lab=home`, and for everyone once `HOME_BOARD_ON`
-is true. Until then a production build leaves it out (`__HOME_BOARD__`). Turning
-it on means pointing "landing page" in `scripts/check-bundle-size.js` at it (it
-is about 22 kB heavier), and it cannot be tried in production first.
+`pages/BoardHomePage.tsx` replaces `LandingPage` **and** `OpeningDetailPage`
+when `lib/homeSwitch.ts` says so: on previews, in dev with `?lab=home`, and for
+everyone once `HOME_BOARD_ON` is true. Until then a production build leaves it
+out (`__HOME_BOARD__`). Turning it on means pointing both pages in
+`scripts/check-bundle-size.js` at it, and it cannot be tried in production
+first. Both routes share one component constant (`pages/index.ts`), so React
+keeps the board and the home page mounted from one to the other.
 
-- **The line lives in the URL's hash** (`lib/boardLine.ts`), not in state, so
-  Back, sharing and reload work. Share adds the open tab to it
-  (`hooks/useShareLink.ts`): a phone gets its share sheet, a computer a copy.
-  The path and canonical stay `/`. Analytics strips it: a line can come from
-  someone's pasted game. A hash whose first move can't be played is home.
+- **An opening has one address, `/opening/<fen>`**, whichever way you came and
+  whatever order its moves came in. The order, the side and any moves ahead are
+  in the history entry's state (`hooks/useBoardLine.ts`), never a second
+  address. A position with no name stays at the last opening that had one, with
+  its line after the `#`; an old `/#e4-c5-black` link moves to its opening. A
+  hash whose first move can't be played is home.
+- **A shared link adds only what differs** after the `#`: the side, the order of
+  moves, a computer's open tab (`sharedHash`). Analytics strips it, since a line
+  can come from someone's pasted game.
+- **The first move away adds a history entry and the rest replace it**, so Back
+  is where you were, however far the line went. Stepping through moves already
+  made isn't a page view (`scrub`).
+- **Arrows are off on an opening you came to by name** and on while finding one
+  by its moves (`exploring`): next to a name, they read as its own moves.
+- **A phone's page is one scroll, with nothing pinned** (`PhoneOpening`). The
+  name has a box of one height and the board a size set by the window, so
+  stepping through a line moves neither. Both are sums over the parts above and
+  below: change one and check 390 by 664. A computer has tabs beside the board.
+- **An opening draws no canonical, `og:url` or JSON-LD**: only the middleware
+  knows which address owns a board that has two.
 - **Nothing on the board waits for a function.** Positions, videos and studies
   are static files (see "Static data" below); the API answers in dev and when a
   file is missing. The first screen asks for nothing: `virtual:home-board` holds
   the start position and the picks.
 - **The likely next answers are fetched while the visitor reads**: the five
   replies on show, then the tabs, their data and practice once an opening has
-  been up for 300 ms. Not with the browser's data saver on, nor without static
-  files, where each would be a function call.
+  been up for 300 ms (`useSettled`). Not with the browser's data saver on, nor
+  without static files, where each would be a function call.
 - **Read an answer through `answerCache`'s `useAnswer`**, never from a `Map` in
   an effect. An answer that landed between the render and the effect used to
   leave "Loading…" up for good (`late-answer.test.tsx`).
@@ -114,18 +131,18 @@ is about 22 kB heavier), and it cannot be tried in production first.
 - **Practice carries a short opening on to the learner's fourth move**
   (`lib/practiceLine.ts`): many openings are one move for their side. Opponents
   play what is most played at the learner's level, the learner's side what
-  players over 2200 do. The opening's own page still practises its bare line. A
+  players over 2200 do. The old opening page still practises its bare line. A
   switch of sides gets a new line, so practice starts again at Watch.
-- **Anything that opens an opening uses `useOpenOpening`**, which plays it on
-  the board on `/` and goes to its page elsewhere.
+- **Anything that opens an opening uses `useOpenOpening`**, which goes to its
+  page with its line and side.
 - **The first screen is for choosing where to go**, so it holds little: search,
   three openings and the ways on (`WaysOn`). A computer shows one kind of pick
   at a time, by CSS so the others' links stay in the page. The first build put
   21 controls on a phone's first screen, twice today's page.
 - **A phone's home page has no board.** The board at the start is an address of
   its own there, `/#white` or `/#black` (`isBoardAtStart`); a computer reads the
-  same address as home. So on a phone the start of a line is the board, and home
-  is Back or Discover.
+  same address as home, unless there is a line to step back into. Home is Back
+  or Discover.
 - **One search box at a time.** The home page's own is in view until it is
   scrolled past or an opening is up; only then does the top bar show its own.
 - **Paste a game is on `/analyse`** (`PasteAGame`), not on the board: three

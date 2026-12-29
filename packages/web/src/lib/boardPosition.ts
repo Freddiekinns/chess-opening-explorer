@@ -24,6 +24,12 @@ export interface BoardOpening {
   description: string;
   common_plans: string[];
   style_profile: StyleProfile | null;
+  /** The openings its moves pass through: the first, and the nearest two. */
+  trail: { fen: string; name: string }[];
+  /** There are more between the first and the others. */
+  trail_cut?: boolean;
+  /** Another page has this name too (see buildOpeningTitle). */
+  shares_name?: boolean;
 }
 
 /** /api/openings/position/:key. */

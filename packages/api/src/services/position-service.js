@@ -7,16 +7,21 @@
  * but the move counters.
  */
 const { Chess } = require('chess.js');
-const { positionKey, preferred } = require('./shared-names');
+const { positionKey, preferred, sharedNameFens } = require('./shared-names');
 const positionStats = require('./position-stats-service');
 const styleTags = require('./style-tags-service');
 
 const START_KEY = positionKey(new Chess().fen());
 
+/** "1. e4 c5 2.Nf3" → ["e4", "c5", "Nf3"]. */
+const sansOf = (moves) => moves.replace(/\d+\.+/g, ' ').split(/\s+/).filter(Boolean);
+
 class PositionService {
   constructor(ecoService) {
     this.ecoService = ecoService;
     this.pages = null;
+    this.byMoves = null;
+    this.sharedNames = null;
     this.start = null;
   }
 
@@ -32,6 +37,33 @@ class PositionService {
     }
     this.pages = new Map([...groups].map(([key, rows]) => [key, preferred(rows)]));
     return this.pages;
+  }
+
+  /**
+   * The openings this one's moves pass through, first to last, a run of one name
+   * kept as its deepest, then cut to the first and the nearest two: the
+   * breadcrumb the middleware draws (`buildLinks` in
+   * scripts/generate-seo-lookup.js). Whole, they average 8.5 and add 11 MB.
+   */
+  trail(moves) {
+    if (!this.byMoves) {
+      this.byMoves = new Map();
+      for (const { fen, name, moves: line, isEcoRoot } of this.ecoService.getAllOpenings()) {
+        const id = sansOf(line || '').join(' ');
+        if (id && (!this.byMoves.has(id) || isEcoRoot)) this.byMoves.set(id, { fen, name });
+      }
+    }
+    const sans = sansOf(moves || '');
+    const trail = [];
+    for (let ply = 1; ply < sans.length; ply++) {
+      const page = this.byMoves.get(sans.slice(0, ply).join(' '));
+      if (!page) continue;
+      if (trail.length > 0 && trail[trail.length - 1].name === page.name) trail.pop();
+      trail.push({ fen: this.pageIndex().get(positionKey(page.fen)).fen, name: page.name });
+    }
+    return trail.length > 3
+      ? { trail: [trail[0], ...trail.slice(-2)], trail_cut: true }
+      : { trail };
   }
 
   /** Null when the key is not a chess position. */
@@ -63,6 +95,7 @@ class PositionService {
   describe(fen) {
     const { name, eco, moves, family_id, description, common_plans } =
       this.ecoService.getOpeningByFEN(fen);
+    if (!this.sharedNames) this.sharedNames = sharedNameFens(this.ecoService.getAllOpenings());
     return {
       fen,
       name,
@@ -72,6 +105,9 @@ class PositionService {
       description,
       common_plans,
       style_profile: styleTags.profileFor(fen),
+      ...this.trail(moves),
+      // Another page has this name too, so the title has to say the moves.
+      ...(this.sharedNames.has(fen) && { shares_name: true }),
     };
   }
 

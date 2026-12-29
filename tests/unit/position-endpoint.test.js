@@ -49,6 +49,32 @@ it('adds up the first moves for the starting position, which has no page', async
   expect(named.d4.name).toBe("Queen's Pawn Game");
 });
 
+it('names the same parents, and flags the same shared names, as the HTML Google reads', () => {
+  const ECOService = require('../../packages/api/src/services/eco-service');
+  const PositionService = require('../../packages/api/src/services/position-service');
+  const TreeService = require('../../packages/api/src/services/tree-service');
+  const {
+    buildLinks,
+    readOpenings,
+    resolveCanonicals,
+  } = require('../../scripts/generate-seo-lookup');
+  const eco = new ECOService();
+  const positions = new PositionService(eco);
+  const tree = new TreeService(eco);
+  const rows = readOpenings();
+  resolveCanonicals(rows);
+  const canonicalOf = new Map(rows.filter((r) => r.canonical).map((r) => [r.fen, r.canonical]));
+  const own = rows.filter((row) => !row.canonical);
+  for (let i = 0; i < own.length; i += 41) {
+    const { fen, sharesName } = own[i];
+    const { trail, trail_cut, shares_name } = positions.describe(fen);
+    const { ancestors, elided } = buildLinks(tree.getTreeContext(fen), canonicalOf);
+    expect([fen, trail.map((t) => [t.fen, t.name])]).toEqual([fen, ancestors]);
+    expect(Boolean(trail_cut)).toBe(elided);
+    expect(Boolean(shares_name)).toBe(Boolean(sharesName));
+  }
+});
+
 it('gives no numbers for an unnamed position, but names what is one move away', async () => {
   // 1.d4 d5 2.e3 c5: no page of its own, but 3.Nf3 has one.
   const { status, body } = await ask('rnbqkbnr/pp2pppp/8/2pp4/3P4/4P3/PPP2PPP/RNBQKBNR w KQkq -');

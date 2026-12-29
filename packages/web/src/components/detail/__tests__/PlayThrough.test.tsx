@@ -1340,7 +1340,8 @@ describe('PlayThrough (experiment prototype)', () => {
   // Cold tester, 2026-12-23: Black played from memory, then a switch to White in
   // the test, and the finish said White's moves were played from memory too.
   it('does not say the new side was played from memory after a switch in the test', async () => {
-    const puzzles = PUZZLES[CARO_FEN].white.slice(0, 3);
+    // The three in the file, easiest first, as the test sets them.
+    const puzzles = PUZZLES[CARO_FEN].white.slice(0, 3).sort((a, b) => a.rating - b.rating);
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
     await tick(600);
@@ -1363,7 +1364,6 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(screen.queryByText(/played it from memory/)).toBeNull();
   });
 
-  // Owner, 2026-12-13: a greyed-out step for a line with no puzzles read as odd.
   // Pre-launch review, 2026-12-29: a Beginner's first puzzle was rated 1885.
   describe('the ratings of the test', () => {
     const toPuzzles = async (band: BandId) => {
@@ -1410,6 +1410,7 @@ describe('PlayThrough (experiment prototype)', () => {
     });
   });
 
+  // Owner, 2026-12-13: a greyed-out step for a line with no puzzles read as odd.
   it('leaves the Test step out for a line without puzzles', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();

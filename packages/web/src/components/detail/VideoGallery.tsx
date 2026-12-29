@@ -82,20 +82,6 @@ const PlayIcon = () => (
   </svg>
 );
 
-const CheckIcon = () => (
-  <svg
-    viewBox="0 0 16 16"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M3 8.5l3.5 3.5L13 4.5" />
-  </svg>
-);
-
 // Components
 interface VideoCardProps {
   video: Video;
@@ -105,8 +91,8 @@ interface VideoCardProps {
  * Video card with an in-place player (review V3): clicking the thumbnail
  * swaps in a youtube-nocookie iframe so the learner keeps the board in view
  * — nothing is loaded from YouTube until playback starts. The title stays an
- * external link for anyone who prefers watching there. Watched state
- * persists in localStorage.
+ * external link for anyone who prefers watching there. That a
+ * video was started persists in localStorage.
  */
 const VideoCard: React.FC<VideoCardProps> = ({ video }) => {
   const [playing, setPlaying] = useState(false);
@@ -202,8 +188,8 @@ const VideoMetadata: React.FC<VideoMetadataProps> = ({ video, watched }) => {
       )}
       {watched && (
         <span className={styles.watchedChip}>
-          <CheckIcon />
-          Watched
+          <PlayIcon />
+          Started
         </span>
       )}
     </div>

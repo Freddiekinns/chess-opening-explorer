@@ -995,6 +995,8 @@ describe('PlayThrough (experiment prototype)', () => {
     expect(
       screen.getByText(/Ke2 isn't a legal move here\. Try again, for example N[acfh]6\./)
     ).toBeTruthy();
+    // Cleared, so the next move typed doesn't join the rejected one (cold tester, night 13).
+    expect((box as HTMLInputElement).value).toBe('');
     fireEvent.change(box, { target: { value: 'c6' } });
     fireEvent.submit(box);
     await tick(600);
@@ -1476,6 +1478,29 @@ describe('PlayThrough (experiment prototype)', () => {
     slot.remove();
   });
 
+  // Cold tester, 2026-12-29: beside the board the steps' panel is empty and hidden
+  // at a stop, so keyboard focus fell to the page, and Tab went to the footer.
+  it('keeps keyboard focus in the card through a stop', async () => {
+    const slot = document.createElement('div');
+    document.body.appendChild(slot);
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, '1400', undefined, {
+      panelSlot: slot,
+    });
+    const press = (name: RegExp) => {
+      const button = within(slot).getByRole('button', { name });
+      button.focus();
+      fireEvent.click(button);
+    };
+    press(/Watch the line$/);
+    await tick(5000);
+    expect(document.activeElement?.textContent).toMatch(/White's most popular moves/);
+    press(/^Continue/);
+    expect(document.activeElement?.tagName).toBe('SECTION');
+    expect(slot.contains(document.activeElement)).toBe(true);
+    cleanup();
+    slot.remove();
+  });
+
   it("lists the line's moves beside the steps, marking how far the learner is", async () => {
     const slot = document.createElement('div');
     document.body.appendChild(slot);
@@ -1675,7 +1700,9 @@ describe('PlayThrough (experiment prototype)', () => {
       }
       fireEvent.click(screen.getByRole('button', { name: /Next puzzle|Finish/ }));
     }
-    expect(screen.getByText(/answered 0 of 1 surprise, solved 0 of 3 puzzles/)).toBeTruthy();
+    expect(
+      screen.getByText(/answered 0 of 1 surprise, solved 0 of 3 puzzles without the hint/)
+    ).toBeTruthy();
     expect(screen.queryByText('Nice work.')).toBeNull();
     expect(screen.getByText('Done.')).toBeTruthy();
   });

@@ -411,13 +411,20 @@ click.
 
 ## Phone speed
 
-CI's **Phone Speed** job runs Lighthouse's simulated phone against the built
-site and the real API, for the landing page and the Sicilian's page, and puts
-the median of three runs on the run's summary page. It warns when a page shows
-its main content (largest contentful paint) more than 5% later than `REFERENCE`
-in `scripts/phone-speed-report.js`, and never blocks. It runs on localhost, so
-it leaves out PostHog, the edge middleware and Vercel's CDN: read it for change
-between commits, not as what a visitor gets.
+CI's **Phone Speed** job runs Lighthouse on a slowed phone, over HTTP/2, against
+the built site and the real API, for the home page and the Sicilian's page, and
+puts the median of three runs on the run's summary page. It warns when a page
+shows its main content (largest contentful paint) more than 5% later than
+`REFERENCE` in `scripts/phone-speed-report.js`, and never blocks. It runs on
+localhost, so it leaves out PostHog, the edge middleware and Vercel's CDN: read
+it for change between commits, not as what a visitor gets. An opening's page
+suffers most from that: live, the middleware's name and summary show first.
+
+Its connection and processor are really slowed (`--throttling-method=devtools`).
+Lighthouse's default works both out from a fast run, and counted every script as
+holding up a heading that is in the HTML. To run it by hand, `PREVIEW_CERT`
+names a folder with `key.pem` and `cert.pem`; without it the preview is
+HTTP/1.1.
 
 ## Coverage
 

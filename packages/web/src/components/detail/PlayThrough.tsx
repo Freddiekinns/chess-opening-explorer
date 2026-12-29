@@ -237,6 +237,7 @@ export default function PlayThrough({
   // (BottomTabBar.module.css) so it does not cover the step's button.
   const dialogRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLElement>(null);
+  const stopRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef(close);
   closeRef.current = close;
   useEffect(() => {
@@ -1329,12 +1330,16 @@ export default function PlayThrough({
     typeof document !== 'undefined' &&
     !!document.activeElement &&
     (!!dialogRef.current?.contains(document.activeElement) ||
-      !!panelRef.current?.contains(document.activeElement));
+      !!(panelSlot ?? panelRef.current)?.contains(document.activeElement));
   useEffect(() => {
     if (!focusWasIn) return;
     const a = document.activeElement;
-    if (a && a !== document.body && document.contains(a)) return;
-    panelRef.current?.focus({ preventScroll: true });
+    // Beside the board the panel is empty and hidden at a stop, which opens in
+    // the line under it: focus goes there, or the browser drops it.
+    const to = stopRef.current ?? panelRef.current;
+    const hidden = a === panelRef.current && a !== to;
+    if (a && a !== document.body && document.contains(a) && !hidden) return;
+    to?.focus({ preventScroll: true });
   });
 
   const STEPS = [
@@ -1421,7 +1426,11 @@ export default function PlayThrough({
           {moves.slice(0, split).map(item)}
         </ol>
       )}
-      {stopNote && <div className={styles.stop}>{stopNote}</div>}
+      {stopNote && (
+        <div ref={stopRef} tabIndex={-1} className={styles.stop}>
+          {stopNote}
+        </div>
+      )}
       {split < moves.length && (
         <ol className={styles.line} aria-label="The line, continued">
           {moves.slice(split).map((san, k) => item(san, split + k))}

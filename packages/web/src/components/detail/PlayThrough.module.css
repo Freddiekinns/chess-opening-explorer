@@ -137,9 +137,11 @@
 
 /* The page board's size, so practice never resizes it: the column's width
    below 1024 px (owner, 2026-12-12: a cap from the phone's height shrank it
-   from 340 to 284 px at 390x664, a real phone with its browser bars). */
+   from 340 to 284 px at 390x664, a real phone with its browser bars), up to
+   the page board's 560 px, so a tablet has the steps on screen under it. */
 .board {
   width: 100%;
+  max-width: 560px;
   margin: 0 auto;
 }
 
@@ -160,7 +162,8 @@
   line-height: 1.5;
 }
 
-.panel:focus {
+.panel:focus,
+.stop:focus {
   outline: none;
 }
 

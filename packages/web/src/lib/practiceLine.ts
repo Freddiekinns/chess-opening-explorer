@@ -9,7 +9,9 @@ const OWN_MOVES = 4;
 export interface PracticeLine {
   moves: string[];
   /** The most played named reply after the line: where practice leads on to. */
-  next: { san: string; name: string } | null;
+  next: { san: string; name: string; fen: string } | null;
+  /** The page of the position it ends at; null when that has no name. */
+  end: string | null;
 }
 
 /**
@@ -50,9 +52,10 @@ export async function practiceLine(
     const reply = view?.result.moves.find((move) => position.named[move.san]);
     return {
       moves: line,
-      next: reply ? { san: reply.san, name: position.named[reply.san].name } : null,
+      next: reply ? { san: reply.san, ...position.named[reply.san] } : null,
+      end: position.opening?.fen ?? null,
     };
   } catch {
-    return { moves: line, next: null }; // What it had when a request failed.
+    return { moves: line, next: null, end: null }; // What it had when a request failed.
   }
 }

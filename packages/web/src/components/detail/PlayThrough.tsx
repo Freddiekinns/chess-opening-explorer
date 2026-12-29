@@ -9,7 +9,7 @@ import { peekTest, prefetchTest, testLevel } from '../../lib/playThroughTest';
 import { useAudio } from '../../hooks/useAudio';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
 import type { FinishBranch } from '../../lib/finishBranch';
-import { useWaysOn } from '../../lib/waysOn';
+import { useWaysOn, type WayOn } from '../../lib/waysOn';
 import styles from './PlayThrough.module.css';
 import { defaultSide } from './blackFamilies';
 
@@ -82,8 +82,14 @@ interface Props {
   onward?: {
     /** Lines practised on the way here, so their branches aren't offered again. */
     practised: string[][];
+    /** The page of the position the line ends at, which can be past `fen`. */
+    end: string | null;
+    /** The named reply to offer when nothing better is found. */
+    next: { san: string; name: string; fen: string } | null;
     onGo: (way: {
       fen: string;
+      /** From the first move, in the order just played. */
+      line: string[];
       side: Side;
       /** The ply the new line goes on from: Watch starts there. */
       from: number;
@@ -229,8 +235,7 @@ export default function PlayThrough({
   const [stage, setStage] = useState<Stage>('watch');
   // ── The end of the line (experiment, `?lab=lineend`) ──
   const lineEnd = !!onward;
-  const foundWays = useWaysOn(lineEnd, fen, side, level);
-  const ways = foundWays ?? [];
+  const foundWays = useWaysOn(lineEnd, onward?.end ?? null, side, level);
   // Looked up once the learner is past Watch, so it is there when the line ends.
   const practised = onward?.practised;
   const pastWatch = stage !== 'watch';
@@ -1086,6 +1091,18 @@ export default function PlayThrough({
       </>
     ) : null;
 
+  // The server wants a reply common enough to teach; failing that, one with a name.
+  const reply = foundWays?.length === 0 ? onward?.next : null;
+  const ways: WayOn[] = reply
+    ? [
+        {
+          fen: reply.fen,
+          name: reply.name,
+          moves: [reply.san],
+          share: endRows.find((row) => row.san === reply.san)?.share ?? null,
+        },
+      ]
+    : (foundWays ?? []);
   const hasWays = !!WaysOn && (ways.length > 0 || !!offBook);
   // The opponent's usual move from the end, in case no way on starts with it.
   const usual = moverAt(moves.length) !== side ? endRows[0] : undefined;

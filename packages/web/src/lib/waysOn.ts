@@ -20,9 +20,9 @@ export interface WayOn {
   moves: string[];
   /** The first move's share of the level's games, 0–1; null when it isn't a popular one. */
   share: number | null;
-  /** False when its page writes the moves in another order, so it starts from move 1. */
-  sameOrder: boolean;
 }
+
+const NONE: WayOn[] = [];
 
 /**
  * The ways on from the end of a line, asked for as practice opens so they are
@@ -32,14 +32,15 @@ export interface WayOn {
  */
 export function useWaysOn(
   on: boolean,
-  fen: string,
+  /** Null when the line ends at a position with no name, which has none. */
+  fen: string | null,
   side: 'white' | 'black',
   level: string
 ): WayOn[] | undefined {
   const line = `${side} ${fen}`;
   const [got, setGot] = useState<{ line: string; ways: WayOn[] } | null>(null);
   useEffect(() => {
-    if (!on) return;
+    if (!on || fen === null) return;
     let alive = true;
     fetch(`/api/openings/practice-ways/${encodeURIComponent(fen)}?side=${side}&level=${level}`)
       .then((r) => (r.ok ? r.json() : null))
@@ -50,5 +51,6 @@ export function useWaysOn(
       alive = false;
     };
   }, [on, fen, side, level, line]);
+  if (on && fen === null) return NONE;
   return on && got?.line === line ? got.ways : undefined;
 }

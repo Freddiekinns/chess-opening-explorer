@@ -12,7 +12,13 @@ interface Props {
   usual: { san: string; share: number } | null;
   /** The shares are the learner's own level's, not all levels'. */
   ownLevel: boolean;
-  onGo: (way: { fen: string; from: number; kind: 'on' | 'branch'; rank: number }) => void;
+  onGo: (way: {
+    fen: string;
+    line: string[];
+    from: number;
+    kind: 'on' | 'branch';
+    rank: number;
+  }) => void;
 }
 
 const label = (ply: number, san: string) =>
@@ -54,7 +60,8 @@ export default function WaysOn({ moves, side, ways, branch, usual, ownLevel, onG
                 onClick={() =>
                   onGo({
                     fen: way.fen,
-                    from: way.sameOrder ? end : 0,
+                    line: [...moves, ...way.moves],
+                    from: end,
                     kind: 'on',
                     rank: i + 1,
                   })
@@ -68,15 +75,8 @@ export default function WaysOn({ moves, side, ways, branch, usual, ownLevel, onG
                 <span className={styles.name}>
                   {way.name} <span aria-hidden="true">→</span>
                 </span>
-                {(way.moves.length > 1 || !way.sameOrder) && (
-                  <span className={styles.move}>
-                    {[
-                      way.moves.length > 1 && `then ${written(end + 1, way.moves.slice(1))}`,
-                      !way.sameOrder && 'from move 1 in another order',
-                    ]
-                      .filter(Boolean)
-                      .join(', ')}
-                  </span>
+                {way.moves.length > 1 && (
+                  <span className={styles.move}>then {written(end + 1, way.moves.slice(1))}</span>
                 )}
               </button>
             </li>
@@ -89,6 +89,7 @@ export default function WaysOn({ moves, side, ways, branch, usual, ownLevel, onG
                 onClick={() =>
                   onGo({
                     fen: branch.line.fen,
+                    line: branch.line.moves,
                     from: branch.ply,
                     kind: 'branch',
                     rank: ways.length + 1,

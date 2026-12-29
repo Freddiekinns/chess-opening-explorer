@@ -342,7 +342,7 @@ const BoardHomePage: React.FC = () => {
     trackEvent('playthrough_start');
     window.scrollTo(0, 0);
     openedPractice.current = true;
-    restate({ practising: true }, { push: true });
+    restate({ practising: true, practice: undefined }, { push: true });
   };
   const navigate = useNavigate();
   const closePractice = () => {
@@ -584,9 +584,12 @@ const BoardHomePage: React.FC = () => {
                     }
                   : undefined
               }
-              onNext={(sans, chosen) => {
+              cameFrom={practiceSide === state.practiceSide ? state.practice : undefined}
+              onNext={(sans, chosen, practice) => {
                 openedPractice.current = false;
-                go(sans, { state: { practising: true, practiceSide: chosen, side: chosen } });
+                go(sans, {
+                  state: { practising: true, practiceSide: chosen, side: chosen, practice },
+                });
               }}
             />
           ) : (

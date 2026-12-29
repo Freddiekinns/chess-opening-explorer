@@ -42,6 +42,17 @@ export interface LineState {
   explorerStep?: boolean;
   practising?: boolean;
   practiceSide?: Side;
+  /** Practice that went on from the end of another line. */
+  practice?: OnwardPractice;
+}
+
+export interface OnwardPractice {
+  /** What to practise: the moves just played and on, not the page's own order. */
+  line: string[];
+  /** How many of them were just practised. */
+  from: number;
+  /** The lines practised on the way here. */
+  practised: string[][];
 }
 
 interface GoOptions {

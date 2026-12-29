@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { MoreHorizontal } from 'lucide-react';
+import { trackEvent } from '../../lib/analytics';
 import styles from './PositionTools.module.css';
 
 interface PositionToolsProps {
@@ -71,7 +72,10 @@ export const PositionTools: React.FC<PositionToolsProps> = ({ fen, side, onShare
               href={`https://lichess.org/analysis/${fen.replace(/ /g, '_')}?color=${side}`}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={close}
+              onClick={() => {
+                trackEvent('page_action', { what: 'lichess' });
+                close();
+              }}
             >
               Analyse on Lichess
             </a>

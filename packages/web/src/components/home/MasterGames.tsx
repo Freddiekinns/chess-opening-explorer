@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { useInView } from '../../hooks/useInView';
 import { useMasterGames } from '../../hooks/useMasterGames';
+import { trackEvent } from '../../lib/analytics';
 import type { ExplorerTopGame } from '../../lib/lichessExplorer';
 import { ShowMore } from '../shared/ShowMore';
 import styles from './MasterGames.module.css';
@@ -22,6 +23,7 @@ const GameList: React.FC<{ games: ExplorerTopGame[] }> = ({ games }) => (
           target="_blank"
           rel="noopener noreferrer"
           className={styles.game}
+          onClick={() => trackEvent('page_action', { what: 'master_game' })}
         >
           <span className={styles.players}>
             {game.white.name} – {game.black.name}

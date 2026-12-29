@@ -337,6 +337,18 @@ deploy. `App` reports `$pageview` from the router instead, and `trackEvent`
 reads the URL synchronously because callers navigate straight after tracking.
 `capture_pageleave` is set explicitly: it defaults to following
 `capture_pageview`, so turning page views off had left visits with no end time.
+**Whatever a visitor can press sends an event**, because the share of visits
+that do something is the measure of the board pages. Bounce rate and page views
+can't be: each move onto a named opening is a page view. `board_move`
+(`{ via }`: `board`, `list`, `instead`) is every move played, `board_open`
+(`{ from }`) how an opening was reached, `board_tab` a computer's tab or a
+phone's section link, `browse_filter` (`{ by }`) the full list's filters and
+sort. `page_action` (`{ what }`) is the rest: `step`, `arrows`, `overview`,
+`plan`, `pick_kind`, `study`, `master_game`, `lichess`, `search_elsewhere`. Add
+a value there for a new control. `opening_nav`, the old pages' links between
+openings, ended on 2026-12-29: compare it with `board_move` by `list` and
+`instead` plus `board_open` from `parent`.
+
 The play-through (what Practice opens) sends `playthrough_start`,
 `playthrough_step` (`{ stage }`, each step reached, so the last one shows where
 a learner stopped even when the tab closed), `playthrough_complete`

@@ -1,6 +1,7 @@
 import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { CommonPlans } from '../detail/CommonPlans';
 import { useSettled } from '../../hooks/useSettled';
+import { trackEvent } from '../../lib/analytics';
 import { numbered, sansFromMoves } from '../../lib/boardLine';
 import type { BoardOpening } from '../../lib/boardPosition';
 import type { BandId } from '../../lib/lichessExplorer';
@@ -92,7 +93,10 @@ const JumpBar: React.FC<JumpBarProps> = ({ sections, body, board }) => {
           key={section}
           type="button"
           aria-current={section === at ? 'location' : undefined}
-          onClick={() => jump(section)}
+          onClick={() => {
+            trackEvent('board_tab', { tab: section });
+            jump(section);
+          }}
         >
           {NAMES[section] ?? 'Board'}
         </button>

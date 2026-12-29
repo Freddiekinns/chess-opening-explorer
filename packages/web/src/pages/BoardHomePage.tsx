@@ -177,17 +177,19 @@ const BoardHomePage: React.FC = () => {
     });
     toBoard();
   };
-  const playOn = (next: string[], ahead?: string[]) => {
+  const playOn = (next: string[], via: 'board' | 'list' | 'instead', ahead?: string[]) => {
+    trackEvent('board_move', { via });
     if (!up) trackEvent('board_open', { from: 'move' });
     wander(next, ahead);
   };
-  const play = (san: string) => {
+  const play = (san: string, via: 'board' | 'list') => {
     const next = [...line.slice(0, ply), san];
-    playOn(next, next.every((move, i) => move === line[i]) ? line : undefined);
+    playOn(next, via, next.every((move, i) => move === line[i]) ? line : undefined);
   };
   const step = useCallback(
     (to: number) => {
       if (to < 0 || to > line.length) return;
+      trackEvent('page_action', { what: 'step' });
       const { wandered, exploring } = state;
       go(line.slice(0, to), { ahead: line, state: { wandered, exploring, scrub: true } });
     },
@@ -196,6 +198,7 @@ const BoardHomePage: React.FC = () => {
   const toParent = (parent: { fen: string; name: string }) => {
     const at = pathKeys.indexOf(positionKey(parent.fen));
     if (at < 0) return openOpening(parent, 'parent', side);
+    trackEvent('board_open', { from: 'parent' });
     wander(line.slice(0, at), line);
   };
 
@@ -242,7 +245,7 @@ const BoardHomePage: React.FC = () => {
       ?.moves({ verbose: true })
       .find((m) => m.from === from && m.to === to && (m.promotion ?? 'q') === 'q');
     const san = move?.san ?? arrows.find((a) => a.from === from && a.to === to)?.san;
-    if (san) play(san);
+    if (san) play(san, 'board');
   };
 
   // --- What is said beside the board, or under it.
@@ -510,6 +513,7 @@ const BoardHomePage: React.FC = () => {
   }
 
   const changeBand = (next: typeof band) => saveMyLevel(next, up ? 'detail' : 'landing');
+  const playListed = (san: string) => play(san, 'list');
   const tools = { fen, side, onShare: sharePosition, onCopyFen: copyFen };
   const lastSan = ply > 0 ? line[ply - 1] : undefined;
   const moves = about &&
@@ -519,8 +523,8 @@ const BoardHomePage: React.FC = () => {
       ply,
       played: lastSan,
       opening: about,
-      onPlay: play,
-      onInstead: (san: string) => playOn([...line.slice(0, ply - 1), san]),
+      onPlay: playListed,
+      onInstead: (san: string) => playOn([...line.slice(0, ply - 1), san], 'instead'),
       onParent: toParent,
     };
   const loading = board.failed ? (
@@ -646,7 +650,10 @@ const BoardHomePage: React.FC = () => {
                   className={styles.icon}
                   aria-label="Turn the board round"
                   title="Turn the board round"
-                  onClick={board.turn}
+                  onClick={() => {
+                    trackEvent('board_flipped', { to: side === 'white' ? 'black' : 'white' });
+                    board.turn();
+                  }}
                 >
                   <ArrowUpDown size={18} />
                 </button>
@@ -673,7 +680,10 @@ const BoardHomePage: React.FC = () => {
                     className={`${styles.show} ${showArrows ? styles.on : ''}`}
                     aria-pressed={showArrows}
                     disabled={noMoves}
-                    onClick={() => setArrowsAsked(!arrowsWanted)}
+                    onClick={() => {
+                      trackEvent('page_action', { what: 'arrows' });
+                      setArrowsAsked(!arrowsWanted);
+                    }}
                   >
                     {showArrows ? 'Hide arrows' : 'Show arrows'}
                   </button>
@@ -705,7 +715,7 @@ const BoardHomePage: React.FC = () => {
               view={view}
               band={band}
               onBandChange={changeBand}
-              onPlay={play}
+              onPlay={playListed}
             />
           )}
           {!practising && up && (
@@ -721,8 +731,10 @@ const BoardHomePage: React.FC = () => {
                       view: movesView(board.lastNamed.position, band),
                     }
                   }
-                  onPlay={play}
-                  onBackTo={(to, san) => (san ? playOn([...line.slice(0, to), san]) : step(to))}
+                  onPlay={playListed}
+                  onBackTo={(to, san) =>
+                    san ? playOn([...line.slice(0, to), san], 'instead') : step(to)
+                  }
                   tools={phone ? undefined : tools}
                 />
               ) : phone ? (
@@ -777,7 +789,10 @@ const BoardHomePage: React.FC = () => {
                 shown={!away}
                 saved={repertoire}
                 kind={kind}
-                onKind={setKind}
+                onKind={(next) => {
+                  trackEvent('page_action', { what: 'pick_kind' });
+                  setKind(next);
+                }}
                 onPick={(p) => pick(p, 'pick')}
                 onSaved={(entry, from) => openOpening(entry, 'repertoire', from)}
                 onSeeAll={seeAll}

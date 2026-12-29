@@ -1,6 +1,7 @@
 import React, { useLayoutEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ChevronDown, ChevronsUpDown } from 'lucide-react';
+import { trackEvent } from '../../lib/analytics';
 import { mover, numbered, openingPath, replyName } from '../../lib/boardLine';
 import { shareText, winRate, type BoardPosition, type MovesView } from '../../lib/boardPosition';
 import { plainClick } from '../../lib/plainClick';
@@ -107,7 +108,10 @@ export const NextMoves: React.FC<NextMovesProps> = ({ position, view, ply, paren
       type="button"
       className={`${styles.sorter} ${sort === id ? styles.sorted : ''}`}
       aria-pressed={sort === id}
-      onClick={() => setSort(id)}
+      onClick={() => {
+        if (id !== sort) trackEvent('moves_sorted', { by: id });
+        setSort(id);
+      }}
     >
       {label}
       {sort === id ? <ArrowDown size={13} /> : <ChevronsUpDown size={13} />}

@@ -1,5 +1,6 @@
 import React from 'react';
 import { ExternalLink } from 'lucide-react';
+import { trackEvent } from '../../lib/analytics';
 import { useResources } from '../../lib/boardResources';
 import styles from './SearchLinks.module.css';
 
@@ -22,7 +23,13 @@ export const SearchLinks: React.FC<SearchLinksProps> = ({ fen, name }) => {
         ['Lichess', links.lichess],
         ['Chessable', links.chessable],
       ].map(([site, href]) => (
-        <a key={site} href={href} target="_blank" rel="noopener noreferrer">
+        <a
+          key={site}
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => trackEvent('page_action', { what: 'search_elsewhere' })}
+        >
           {site}
           <ExternalLink size={12} aria-hidden="true" />
         </a>

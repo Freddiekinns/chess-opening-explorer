@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { trackEvent } from '../../lib/analytics';
 import type { Study } from '../../lib/boardResources';
 import { ShowMore } from '../shared/ShowMore';
 import styles from './StudyRows.module.css';
@@ -12,6 +13,7 @@ const StudyRow: React.FC<{ study: Study }> = ({ study }) => {
       target="_blank"
       rel="noopener noreferrer"
       className={styles.row}
+      onClick={() => trackEvent('page_action', { what: 'study' })}
     >
       <strong>{study.study_title}</strong>
       {chapter && chapter !== study.study_title && <span>{chapter}</span>}

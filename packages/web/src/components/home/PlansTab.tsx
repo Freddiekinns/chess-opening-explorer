@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { trackEvent } from '../../lib/analytics';
 import type { ParsedPlan, PlanReference } from '../../lib/planReferences';
 import { readPlan } from '../../lib/readPlans';
 import { CommonPlans } from '../detail/CommonPlans';
@@ -111,6 +112,7 @@ const PlansTab: React.FC<PlansTabProps> = ({ fen, plans, phone, onReference, onR
             onClick={() => {
               clearTimer();
               setPreview(null);
+              if (pinned !== id) trackEvent('page_action', { what: 'plan' });
               setPinned((current) => (current === id ? null : id));
             }}
           >

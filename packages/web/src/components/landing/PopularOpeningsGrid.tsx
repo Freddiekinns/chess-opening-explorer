@@ -4,10 +4,11 @@ import { levelLabel } from '../../lib/styleProfile';
 import { FilterBar } from '../filters/FilterBar';
 import { FilterSheet } from '../filters/FilterSheet';
 import { Toast } from '../shared/Toast';
-import { useBrowse, type BrowseItem } from '../../hooks/useBrowse';
+import { useBrowse, type BrowseItem, type FacetKey } from '../../hooks/useBrowse';
 import { useIsMobile } from '../../hooks/useMediaQuery';
 import { useRepertoireToast } from '../../hooks/useRepertoireToast';
 import { formatWindow } from '../../lib/statsWindow';
+import { trackEvent } from '../../lib/analytics';
 import { levelPlayers } from '../../lib/lichessExplorer';
 import { levelEcho } from '../../lib/explorerStats';
 
@@ -57,7 +58,10 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
     total,
     activeCount,
     loading,
-    onFacetChange: setFacet,
+    onFacetChange: (key: FacetKey, value: string | null) => {
+      trackEvent('browse_filter', { by: key });
+      setFacet(key, value);
+    },
     onClear: clear,
     band,
     onBandChange: setBand,

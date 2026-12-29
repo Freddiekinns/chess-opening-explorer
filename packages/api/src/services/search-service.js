@@ -226,7 +226,16 @@ class SearchService {
       }
 
       // Not a name and not a description. The remaining honest guess is that it
-      // is a name spelled wrong, which is the one thing fuzzy matching is for.
+      // is a name spelled wrong. Put right, it is a name search like any other,
+      // so "sicillian" lists what "sicilian" does. Popularity added to the fuzzy
+      // score instead sent "dragn" to the Indian Defense.
+      const respelt = this.nameIndex.respell(normalizedQuery);
+      const byRespelt = respelt && this.searchByName(respelt, sanitizedOptions);
+      if (byRespelt?.results.length > 0) {
+        return { ...byRespelt, searchType: 'fuzzy' };
+      }
+
+      // Too far from any name's words to put right: the fuzzy pass's guess.
       const fuzzyResults = this.fuse.search(normalizedQuery);
       
       // Extract openings from fuzzy results and enhance with name-based scoring

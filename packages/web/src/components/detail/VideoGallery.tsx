@@ -83,20 +83,6 @@ const PlayIcon = () => (
   </svg>
 );
 
-const CheckIcon = () => (
-  <svg
-    viewBox="0 0 16 16"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M3 8.5l3.5 3.5L13 4.5" />
-  </svg>
-);
-
 // Components
 
 interface VideoPlayerProps {
@@ -186,8 +172,8 @@ const VideoCard: React.FC<{ video: Video }> = ({ video }) => {
 
 export const WatchedChip = () => (
   <span className={styles.watchedChip}>
-    <CheckIcon />
-    Watched
+    <PlayIcon />
+    Started
   </span>
 );
 

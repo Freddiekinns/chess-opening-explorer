@@ -1,5 +1,6 @@
 /**
- * Watched-video tracking (video experience review V3) — localStorage only,
+ * Which videos were started here (video experience review V3): pressing play is all
+ * we see, so the page says "Started", never "Watched". localStorage only,
  * no account required. Stores id -> timestamp so the map can be pruned
  * oldest-first when it grows past the cap.
  */

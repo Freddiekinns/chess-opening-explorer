@@ -60,6 +60,14 @@ replaces that list a moment later. They must agree — see
   anywhere in the line. `move-search-parity.test.ts` pins the two halves over
   the real openings, and the client's over the slice it really holds.
 
+- **A misspelling is put right, then searched as a name.** `NameIndex.respell`
+  swaps each word no opening name uses for the nearest one that is used (one
+  slip in four to six letters, two in seven or more, swapped letters counting as
+  one), so "sicillian" lists exactly what "sicilian" does. Fuse only sees what
+  is too far from any word. **Don't rank typos by adding popularity to the Fuse
+  score**: that put "dragn" on the Indian Defense and "evens" on the
+  Scandinavian. Server-only, like the rest of the typo pass.
+
 - **Style words match the style tags, through one table.** `STYLE_AXES` in
   `search/SearchConstants.js` is the taxonomy's "Search words" section in code:
   each word names the axis values it means ("aggressive" is Sharp or either
@@ -95,10 +103,10 @@ replaces that list a moment later. They must agree — see
   read `searchService.gamesFor(opening, band)` and
   `NameIndex.search(query, gamesOf)`, and `/search-index?band=` hands the client
   a slice with that band's games as `games_analyzed`, so `localSearch.ts` is
-  unchanged. A band too thin to count is 0 and sorts last among equals. The Fuse
-  typo pass stays on all-ratings popularity. `rankingBand()` in
-  `lib/lichessExplorer.ts` maps a saved Masters or All to no band.
-  `local-server-parity.test.ts` pins parity with a band too.
+  unchanged. A band too thin to count is 0 and sorts last among equals. A
+  respelt name ranks by the band too; the Fuse pass behind it does not.
+  `rankingBand()` in `lib/lichessExplorer.ts` maps a saved Masters or All to no
+  band. `local-server-parity.test.ts` pins parity with a band too.
 
 - **A level word in the query is that band, not a filter (#206).** Beginner,
   intermediate, advanced and expert name player levels across the site, so

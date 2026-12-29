@@ -103,6 +103,30 @@ function score(matchBand, games) {
   return matchBand + Math.log10(Math.max(games, 0) + 1) / 10;
 }
 
+/** Letters a typed word may be out by: none in a short one, two in a long one. */
+const slips = (word) => (word.length < 4 ? 0 : word.length < 7 ? 1 : 2);
+
+/** Edits between two words, two swapped letters counting as one. Over `max`, max + 1. */
+function edits(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let before = [];
+  let last = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= b.length; j++) {
+      const same = a[i - 1] === b[j - 1] ? 0 : 1;
+      row[j] = Math.min(last[j] + 1, row[j - 1] + 1, last[j - 1] + same);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        row[j] = Math.min(row[j], before[j - 2] + 1);
+      }
+    }
+    if (Math.min(...row) > max) return max + 1;
+    before = last;
+    last = row;
+  }
+  return last[b.length];
+}
+
 /**
  * Precomputed once at startup, because the normalisation is the expensive half
  * and the corpus does not change between requests.
@@ -119,6 +143,44 @@ class NameIndex {
         games: opening.games_analyzed || 0,
       };
     });
+
+    // Each word a name uses, with the games of the most played opening using it.
+    this.vocabulary = new Map();
+    for (const { words, games } of this.entries) {
+      for (const word of words) {
+        if (/\d/.test(word)) continue; // "3" and "nc3" are moves, not spellings
+        this.vocabulary.set(word, Math.max(games, this.vocabulary.get(word) ?? 0));
+      }
+    }
+  }
+
+  /**
+   * The query with each word no name uses swapped for the nearest one that is
+   * used, or null when there is nothing to swap or a word is near none. Of two
+   * as near, the one in the more played opening.
+   */
+  respell(query) {
+    let changed = false;
+    const spelt = [];
+    for (const word of words(query)) {
+      if (this.vocabulary.has(word)) {
+        spelt.push(word);
+        continue;
+      }
+      let best = null;
+      const max = /\d/.test(word) ? 0 : slips(word);
+      for (const [known, games] of max ? this.vocabulary : []) {
+        const distance = edits(word, known, max);
+        if (distance > max) continue;
+        if (!best || distance < best.distance || (distance === best.distance && games > best.games)) {
+          best = { known, distance, games };
+        }
+      }
+      if (!best) return null;
+      spelt.push(best.known);
+      changed = true;
+    }
+    return changed ? spelt.join(' ') : null;
   }
 
   /**

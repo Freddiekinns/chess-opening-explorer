@@ -14,7 +14,7 @@ const opening = (page: Page, name: string) =>
 const VIENNA = 'rnbqkb1r/pppp1ppp/5n2/4p3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq - 0 3';
 const at = (fen: string, hash = '') => `/opening/${encodeURIComponent(fen)}?lab=home${hash}`;
 const navigation = (page: Page) =>
-  page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
+  page.getByRole('navigation').filter({ hasText: 'Analyse' }).last();
 const share = async (page: Page) => {
   await page.getByRole('button', { name: 'Share and position tools' }).click();
   await page.getByRole('button', { name: 'Share this position' }).click();
@@ -25,13 +25,15 @@ const overflow = (page: Page) =>
 /** Owner, 2026-12-29: with something saved, everything on that tab sat higher. */
 const staysPut = async (page: Page, sizes: { width: number; height: number }[]) => {
   await page.addInitScript(() => {
-    const saved = ['Sicilian Defense: Najdorf Variation', 'French Defense'].map((name, n) => ({
-      fen: `rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 ${n + 2}`,
-      name,
-      eco: 'C00',
-      moves: '1. e4 e6',
-      savedAt: n,
-    }));
+    const saved = ['Caro-Kann Defense', 'French Defense', 'Slav Defense', 'Dutch'].map(
+      (name, n) => ({
+        fen: `rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 ${n + 2}`,
+        name,
+        eco: 'C00',
+        moves: '1. e4 e6',
+        savedAt: n,
+      })
+    );
     localStorage.setItem('chess-repertoire', JSON.stringify(saved));
   });
   const tops = async (tab: string) => {
@@ -225,7 +227,7 @@ test.describe('phone', () => {
 
   test('the navigation stays, with every way on clear of it', async ({ page }) => {
     await page.goto(HOME);
-    const nav = page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
+    const nav = page.getByRole('navigation').filter({ hasText: 'Analyse' }).last();
     const clear = async (y: number) => expect(y).toBeLessThan((await nav.boundingBox())!.y);
     await expect(nav).toBeInViewport({ ratio: 1 });
     const browse = page.getByRole('button', { name: /^Browse all openings/ });
@@ -465,7 +467,15 @@ test.describe('phone', () => {
     await staysPut(page, [
       { width: 390, height: 844 },
       { width: 375, height: 667 },
+      { width: 360, height: 640 },
     ]);
+    // Owner, 2026-12-29: with the last three here, the bar at the bottom needs no Repertoire.
+    await page.getByRole('button', { name: 'Your repertoire', exact: true }).click();
+    await expect(navigation(page).getByRole('link')).toHaveText(['Explore', 'Analyse']);
+    await page.getByRole('link', { name: 'See all 4 saved' }).tap();
+    await expect(page.getByRole('heading', { level: 1, name: 'Your repertoire' })).toBeVisible();
+    await navigation(page).getByRole('link', { name: 'Explore' }).tap();
+    await expect(page.getByRole('button', { name: 'Your repertoire' })).toBeVisible();
   });
 
   test('long saved names leave room for every way on', async ({ page }) => {
@@ -484,7 +494,7 @@ test.describe('phone', () => {
     await page.setViewportSize({ width: 360, height: 640 });
     await page.goto(HOME);
     const browse = (await page.getByRole('button', { name: /^Browse all/ }).boundingBox())!;
-    const nav = page.getByRole('navigation').filter({ hasText: 'Repertoire' }).last();
+    const nav = page.getByRole('navigation').filter({ hasText: 'Analyse' }).last();
     expect(browse.y + browse.height).toBeLessThanOrEqual((await nav.boundingBox())!.y);
   });
 

@@ -7,7 +7,7 @@ import {
   STATIC_ROUTES,
 } from './packages/web/src/lib/siteConfig';
 import { withoutHomeShell } from './packages/web/src/lib/homeShell';
-import { swapRoutePreloads } from './packages/web/src/lib/routePreloads';
+import { opensOnBoard, swapRoutePreloads } from './packages/web/src/lib/routePreloads';
 
 /**
  * [name, eco, moves, description, games, white, draw, black, canonicalFen,
@@ -372,6 +372,7 @@ export default async function middleware(request: Request): Promise<Response> {
   let title = `${SITE_NAME} — Discover, explore and learn chess openings`;
   let description =
     'Explore 12,000+ chess openings with videos, studies, win rates, and practice tools.';
+  const indexHtml = await fetchIndexHtml(request);
   const requestUrl = buildSiteUrl(pathname);
   let canonicalUrl = requestUrl;
   let body = '';
@@ -404,8 +405,15 @@ export default async function middleware(request: Request): Promise<Response> {
     }
 
     if (result.status === 'found') {
-      const entry = result.entry;
-      const [name, eco, moves, entryDescription, , , , , canonical, sharesName] = entry;
+      let entry = result.entry;
+      const canonical = entry[8];
+      // The board's page looks an opening up by its board, so on a second
+      // address it draws the record that owns the board. Both must say the same.
+      if (canonical && opensOnBoard(indexHtml)) {
+        const owner = await getSeoEntry(request, canonical);
+        if (owner.status === 'found') entry = owner.entry;
+      }
+      const [name, eco, moves, entryDescription, , , , , , sharesName] = entry;
       // 2,071 pages carry a name another page also has — different positions,
       // same ECO label. They are not duplicates and keep their own URL, but two
       // identical <title>s in a SERP are indistinguishable, so the sharers name
@@ -450,7 +458,7 @@ export default async function middleware(request: Request): Promise<Response> {
     }
   }
 
-  const html = swapRoutePreloads(await fetchIndexHtml(request), pathname, openingFen);
+  const html = swapRoutePreloads(indexHtml, pathname, openingFen);
 
   const metaTags = buildMetaTags({
     title,

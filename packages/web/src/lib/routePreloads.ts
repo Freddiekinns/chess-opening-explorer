@@ -42,6 +42,10 @@ export function routeFor(pathname: string): PreloadRoute {
   return 'landing';
 }
 
+/** Whether this build's opening page is the board's, which looks an opening up by
+ *  its board and so describes the record that owns it. */
+export const opensOnBoard = (html: string) => /"positions":/.test(html.match(BLOCK)?.[1] ?? '');
+
 /** `fen` is the opening's, on its own page: what it asks for first depends on
  *  it. HTML without the block (dev, a build that changed shape) comes back as it
  *  was. */

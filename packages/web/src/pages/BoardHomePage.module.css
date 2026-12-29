@@ -410,7 +410,8 @@
 }
 
 /* The narrowest phones: the buttons keep their words, with less round them. */
-@media (max-width: 374px) {
+/* Six in the row under the board. */
+@media (max-width: 419px) {
   .controls {
     gap: 0;
   }
@@ -418,10 +419,19 @@
   .icon {
     width: 34px;
   }
+}
 
+@media (max-width: 374px) {
   .show,
   .practise {
     padding: 0 var(--space-2);
     font-size: var(--text-sm);
+  }
+}
+
+/* No room for a sixth; Explore is still under the thumb. */
+@media (max-width: 349px) {
+  .again {
+    display: none;
   }
 }

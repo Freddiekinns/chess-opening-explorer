@@ -629,7 +629,17 @@ const BoardHomePage: React.FC = () => {
                 >
                   <ArrowUpDown size={18} />
                 </button>
-                {/* A phone has no room for it, and Explore under its thumb. */}
+                {/* To a fresh board: on a phone, home has none. */}
+                {phone && (up || line.length > 0) && (
+                  <button
+                    type="button"
+                    className={`${styles.icon} ${styles.again}`}
+                    aria-label="Start again"
+                    onClick={() => navigate(`/#${side}`)}
+                  >
+                    <RotateCcw size={18} />
+                  </button>
+                )}
                 {!phone && away && (
                   <button type="button" className={styles.reset} onClick={() => navigate('/')}>
                     <RotateCcw size={16} aria-hidden="true" />

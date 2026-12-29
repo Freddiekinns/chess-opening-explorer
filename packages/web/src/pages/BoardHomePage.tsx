@@ -5,7 +5,7 @@ import homeBoard from 'virtual:home-board';
 import type { Chess as ChessClass } from 'chess.js';
 import { BoardPractice } from '../components/home/BoardPractice';
 import { ExplorerBoard, type MoveArrow } from '../components/home/ExplorerBoard';
-import { HomePicks, OtherOpenings } from '../components/home/HomePicks';
+import { HomePicks } from '../components/home/HomePicks';
 import { MoveStrip } from '../components/home/MoveStrip';
 import { OpeningName } from '../components/home/OpeningName';
 import {
@@ -258,7 +258,7 @@ const BoardHomePage: React.FC = () => {
   const { toggleWithToast, toast } = useRepertoireToast();
   const { repertoire } = useRepertoire();
 
-  const pick = (chosen: Pick, from: 'pick' | 'other' | 'surprise') => {
+  const pick = (chosen: Pick, from: 'pick' | 'surprise') => {
     setKind(chosen.kind);
     setTab('moves');
     openOpening({ ...chosen, moves: chosen.sans.join(' ') }, from, sideOf(chosen));
@@ -725,15 +725,6 @@ const BoardHomePage: React.FC = () => {
                     </>
                   )}
                 </>
-              )}
-              {/* Not before the opening: it would push these down under the pointer. */}
-              {!phone && position && (
-                <OtherOpenings
-                  fen={opening?.fen}
-                  kind={homeBoard.picks.some((p) => p.kind === kind) ? kind! : 'classical'}
-                  onKind={setKind}
-                  onPick={(p) => pick(p, 'other')}
-                />
               )}
             </div>
           )}

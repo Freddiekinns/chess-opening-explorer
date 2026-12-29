@@ -241,6 +241,14 @@ describe('ways in', () => {
     expect(router.state.location.search).toBe('?utm=x');
   });
 
+  // Owner, 2026-12-29: they moved up and down with the length of what was above them.
+  it('ends an opening with the opening, not with others to try', async () => {
+    visit(page('d4 d5 c4 c6'));
+    await screen.findByText(/^The Slav Defense is one of Black/);
+    expect(screen.queryByRole('button', { name: 'Classical' })).toBeNull();
+    expect(screen.queryByRole('link', { name: /Italian Game/ })).toBeNull();
+  });
+
   it('plays a card from the full list, and leaves a new-tab click alone', async () => {
     const router = visit();
     const link = await screen.findByRole('link', { name: 'Scandinavian Defense' });

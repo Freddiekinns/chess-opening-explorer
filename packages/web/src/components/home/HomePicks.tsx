@@ -37,9 +37,11 @@ const picksOf = (kind: string) => homeBoard.picks.filter((pick) => pick.kind ===
 interface KindTabsProps {
   kind: string;
   onKind: (kind: string) => void;
+  saved: boolean;
+  shown: boolean;
 }
 
-const KindTabs: React.FC<KindTabsProps & { saved?: boolean; shown?: boolean }> = (props) => {
+const KindTabs: React.FC<KindTabsProps> = (props) => {
   const { kind, onKind, saved, shown } = props;
   const row = useRef<HTMLDivElement>(null);
   // The one on show can start past the edge, once "Your repertoire" is before it.
@@ -134,7 +136,7 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
     });
 
   return (
-    <div className={styles.home}>
+    <div>
       {!hasSaved && <h2 className={styles.title}>First openings to try</h2>}
       <KindTabs kind={kind} onKind={onKind} saved={hasSaved} shown={shown} />
       {kind === SAVED.id && (
@@ -165,27 +167,5 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
         )
       )}
     </div>
-  );
-};
-
-interface OtherOpeningsProps extends KindTabsProps {
-  /** On the board now, so not offered. */
-  fen?: string;
-  onPick: (pick: Pick) => void;
-}
-
-/** Under an opening: somewhere else to go, one kind at a time. */
-export const OtherOpenings: React.FC<OtherOpeningsProps> = ({ fen, kind, onKind, onPick }) => {
-  const picks = picksOf(kind).filter((pick) => pick.fen !== fen);
-  return (
-    <section className={`${styles.wrap} ${styles.others}`} aria-labelledby="other-openings">
-      <h2 id="other-openings">Other openings</h2>
-      <KindTabs kind={kind} onKind={onKind} />
-      <div className={styles.shelf}>
-        {picks.map((pick) => (
-          <Tile key={pick.fen} opening={pick} side={sideOf(pick)} onOpen={() => onPick(pick)} />
-        ))}
-      </div>
-    </section>
   );
 };

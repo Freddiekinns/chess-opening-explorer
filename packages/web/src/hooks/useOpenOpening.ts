@@ -14,8 +14,7 @@ export interface OpenableOpening {
 }
 
 /** Where an opening was chosen; reported, with nothing about which. */
-export type OpenedFrom =
-  'pick' | 'other' | 'parent' | 'card' | 'search' | 'surprise' | 'repertoire';
+export type OpenedFrom = 'pick' | 'parent' | 'card' | 'search' | 'surprise' | 'repertoire';
 
 /**
  * Opens an opening's page. The board's page is told what the caller already

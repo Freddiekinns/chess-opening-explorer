@@ -158,7 +158,8 @@
   line-height: 1.5;
 }
 
-.panel:focus {
+.panel:focus,
+.stop:focus {
   outline: none;
 }
 

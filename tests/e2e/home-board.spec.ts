@@ -93,15 +93,15 @@ test.describe('desktop', () => {
     expect(toast.x).toBeGreaterThan(button.x + button.width);
   });
 
-  // Owner, 2026-12-29: at 2560 wide the board was 1120px and the column beside it 432px.
-  test('a big screen gives the board no more than half the page', async ({ page }) => {
+  // At 2560 wide the board was 1120px and the column beside it 432px. Owner, 2026-12-29: 860px.
+  test('a big screen leaves the column beside the board its room', async ({ page }) => {
     await page.setViewportSize({ width: 2560, height: 1300 });
     for (const url of [HOME, at(VIENNA)]) {
       await page.goto(url);
       const { x, width } = (await board(page).boundingBox())!;
-      expect(width).toBeGreaterThan(700);
+      expect(width).toBe(860);
       // The page is centred, so it ends as far from the right as the board starts from the left.
-      expect(width).toBeLessThan((2560 - 2 * x) / 2);
+      expect(2560 - 2 * x - width).toBeGreaterThan(650);
     }
   });
 

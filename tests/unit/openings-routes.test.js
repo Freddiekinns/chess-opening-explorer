@@ -418,6 +418,8 @@ describe('/api/openings routes', () => {
     test.each([
       ['no query', ''],
       ['a one-character query', '?q=s'],
+      // Express hands a repeated parameter over as an array, whose length passes.
+      ['a repeated query', '?q=sicilian&q=dragon'],
     ])('400s %s without calling the search service', async (_label, query) => {
       const res = await request(app).get(`/api/openings/semantic-search${query}`);
 

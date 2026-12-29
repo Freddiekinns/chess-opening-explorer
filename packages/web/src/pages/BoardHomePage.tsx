@@ -51,6 +51,7 @@ import {
   type BoardOpening,
 } from '../lib/boardPosition';
 import { fetchResources } from '../lib/boardResources';
+import { replayEarlyInput } from '../lib/earlyInput';
 import { sideOf, type Pick } from '../lib/homePicks';
 import { labSearch } from '../lib/homeSwitch';
 import { rankingBand } from '../lib/lichessExplorer';
@@ -160,6 +161,9 @@ const BoardHomePage: React.FC = () => {
     prefetchPosition(positionKey(linked));
   };
 
+  // What was typed or pressed while this was only index.html's drawing of it.
+  useEffect(replayEarlyInput, []);
+
   const boardRef = useRef<HTMLDivElement>(null);
   /** Back to the board, for whoever played a move from further down the page. */
   const toBoard = () => {
@@ -235,8 +239,10 @@ const BoardHomePage: React.FC = () => {
     [game]
   );
   const onMove = (from: string, to: string) => {
-    const move = game?.moves({ verbose: true }).find((m) => m.from === from && m.to === to);
-    // A pawn reaching the end offers four moves; the queen is listed first.
+    // A pawn reaching the end offers four moves, the knight first. It is a queen.
+    const move = game
+      ?.moves({ verbose: true })
+      .find((m) => m.from === from && m.to === to && (m.promotion ?? 'q') === 'q');
     const san = move?.san ?? arrows.find((a) => a.from === from && a.to === to)?.san;
     if (san) play(san);
   };
@@ -347,9 +353,25 @@ const BoardHomePage: React.FC = () => {
     }
   };
   const wasPractising = useRef(false);
+  /** Practice is closing to show the plans, which on a phone are down the page. */
+  const toPlans = useRef(false);
   useEffect(() => {
-    if (wasPractising.current && !practising) practiceButton.current?.focus();
+    const closed = wasPractising.current && !practising;
     wasPractising.current = practising;
+    if (!closed) return;
+    if (!toPlans.current) {
+      practiceButton.current?.focus();
+      return;
+    }
+    toPlans.current = false;
+    // A frame later: closing is a Back, and the browser's own scroll for it
+    // lands after this and would undo it.
+    const frame = requestAnimationFrame(() => {
+      const plans = panelRef.current?.querySelector<HTMLElement>('[data-section="plans"]');
+      plans?.scrollIntoView();
+      plans?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
   }, [practising]);
 
   // A switch of sides is kept for the next time.
@@ -555,6 +577,7 @@ const BoardHomePage: React.FC = () => {
                 opening.common_plans.length > 0
                   ? () => {
                       setTab('plans');
+                      toPlans.current = phone;
                       closePractice();
                     }
                   : undefined
@@ -774,6 +797,7 @@ const BoardHomePage: React.FC = () => {
             title="All openings"
             subtitle="Every opening on the site. Narrow them down by level, style or family."
             tags={false}
+            paused={away}
             onOpen={(card) => openOpening(card, 'card')}
           />
         </section>

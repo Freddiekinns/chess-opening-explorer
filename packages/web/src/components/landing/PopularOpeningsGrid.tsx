@@ -18,6 +18,8 @@ interface PopularOpeningsGridProps {
   subtitle?: string;
   /** Style words on the cards. */
   tags?: boolean;
+  /** Out of sight, to be come back to: keeps its cards and filters. */
+  paused?: boolean;
   /** Takes a plain click on a card; without it the card goes to its page. */
   onOpen?: (opening: BrowseItem) => void;
 }
@@ -36,6 +38,7 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
   title = 'Popular openings',
   subtitle = 'The most popular openings for every style of play, from classic variations to hypermodern',
   tags = true,
+  paused = false,
   onOpen,
 }) => {
   const {
@@ -56,7 +59,7 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
     clear,
     loadMore,
     retry,
-  } = useBrowse();
+  } = useBrowse({ paused });
 
   const isMobile = useIsMobile();
   const { isSaved, toggleWithToast, toast } = useRepertoireToast();

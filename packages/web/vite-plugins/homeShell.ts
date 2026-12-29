@@ -23,9 +23,18 @@ const STUBS: [RegExp, string][] = [
 
 /** A visitor with something saved, or on a shared line, has another first
  *  screen. They wait on the spinner, as everyone did, and never see this one.
+ *  It also notes what is typed and pressed until the app can answer
+ *  (src/lib/earlyInput.ts).
  *  A file, because the content security policy allows no inline script. */
 const CHOOSE = `var r;try{r=localStorage.getItem('chess-repertoire')}catch(e){}
-if(!location.hash&&(!r||r==='[]'))document.documentElement.classList.add('home-shell')`;
+if(!location.hash&&(!r||r==='[]'))document.documentElement.classList.add('home-shell');
+(function(e){function label(c){return c.getAttribute('aria-label')||c.placeholder||c.textContent.trim()}
+['click','input','focusin'].forEach(function(type){document.addEventListener(type,function(v){
+var t=v.target;if(!t.closest||!t.closest('.shell-phone,.shell-desktop'))return;
+var c=t.closest('button,input');
+if(type==='input'){e.typed=t.value;e.into=label(t)}
+if(type!=='focusin'||(c&&c.tagName==='INPUT'&&!c.readOnly))e.last=c&&label(c)
+},true)})})(window.earlyInput={})`;
 export const chooseScript = {
   fileName: `assets/home-shell-${createHash('sha256').update(CHOOSE).digest('hex').slice(0, 8)}.js`,
   source: CHOOSE,

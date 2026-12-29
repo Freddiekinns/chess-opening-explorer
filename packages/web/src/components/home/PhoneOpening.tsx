@@ -204,7 +204,7 @@ export const PhoneOpening: React.FC<PhoneOpeningProps> = (props) => {
         <OpeningMoves {...moves} opening={opening} here={here} />
       </section>
       {opening.common_plans.length > 0 && (
-        <section data-section="plans" className={styles.part}>
+        <section data-section="plans" className={styles.part} tabIndex={-1}>
           <h2>Common plans</h2>
           <PhonePlans key={opening.fen} opening={opening} side={side} />
         </section>

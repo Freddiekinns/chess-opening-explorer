@@ -88,8 +88,12 @@ const canonicalise = (options: { value: string }[], value: string | null): strin
   );
 };
 
-export function useBrowse() {
-  const [searchParams, setSearchParams] = useSearchParams();
+/** `paused` while the grid is out of sight under an opening, whose address has no
+ *  filters in it: read then, they would empty the list Back is coming to. */
+export function useBrowse({ paused = false } = {}) {
+  const [liveParams, setSearchParams] = useSearchParams();
+  const [searchParams, setHeldParams] = useState(liveParams);
+  if (!paused && searchParams !== liveParams) setHeldParams(liveParams);
   // The band ranks the grid but is a saved preference, not a facet: it stays
   // out of the URL and out of Clear filters. `?level=` was the Difficulty
   // facet, retired in #206: old links still load, and the parameter is ignored.

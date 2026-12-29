@@ -6,6 +6,11 @@
   scroll-margin-top: 48px;
 }
 
+/* Focused by practice's way to the plans, so that Tab starts there. */
+.opening [data-section]:focus {
+  outline: none;
+}
+
 .part,
 .masters [data-section] {
   margin-top: var(--space-5);

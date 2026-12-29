@@ -155,11 +155,13 @@ export function useBoardLine(Chess: typeof ChessClass | null, phone: boolean) {
       chosen: undefined,
     };
     if (position.opening) {
-      navigate(openingPath(position.opening.fen), { replace: true, state: settled });
+      // The tab a shared link asks for stays: it is read from the address.
+      const tab = linked.tab ? `#${linked.tab}` : '';
+      navigate(openingPath(position.opening.fen) + tab, { replace: true, state: settled });
     } else if (lastFen && positionKey(lastFen) !== positionKey(pageFen ?? '')) {
       navigate({ pathname: openingPath(lastFen), hash }, { replace: true, state: settled });
     }
-  }, [spelled, position, spelledLine, state, side, lastFen, pageFen, hash, navigate]);
+  }, [spelled, position, spelledLine, state, side, lastFen, pageFen, hash, linked, navigate]);
 
   const turn = useCallback(() => {
     const other: Side = side === 'white' ? 'black' : 'white';

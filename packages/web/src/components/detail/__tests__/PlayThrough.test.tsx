@@ -1,5 +1,5 @@
 import React from 'react';
-import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import { beforeAll, describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { render, screen, fireEvent, act, cleanup, within } from '@testing-library/react';
 import { Chess } from 'chess.js';
 import type { BandId } from '../../../lib/lichessExplorer';
@@ -1676,6 +1676,12 @@ describe('PlayThrough (experiment prototype)', () => {
   // Owner's phone test of #309 and #306 (2026-12-24): a line that carried on by
   // itself read as one line, and a way on behind the puzzles was never seen.
   describe('the end of the line (?lab=lineend)', () => {
+    // Loaded on demand, in real time: in hand first, or fake timers outrun them.
+    beforeAll(async () => {
+      await import('../WaysOn');
+      await import('../../../lib/finishBranch');
+    });
+
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const OFF = ['e4', 'c6', 'Nf3', 'g6', 'd4', 'Bg7'];
     const WAYS = [

@@ -166,3 +166,6 @@ export function replyName(
   const move = ply !== undefined && san !== undefined && numbered(ply, san);
   return !added || (move && added === move) ? null : text;
 }
+
+/** Who plays the move after `ply` of them. */
+export const mover = (ply: number) => (ply % 2 === 0 ? 'White' : 'Black');

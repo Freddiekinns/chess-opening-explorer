@@ -1,7 +1,8 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { Video } from '../../../../shared/src/types/video.js';
-import { isVideoWatched, markVideoWatched } from '../../lib/watchedVideos';
+import { useGalleryView } from '../../hooks/useGalleryView';
+import { usePlayer } from '../../hooks/usePlayer';
 import { trackEvent } from '../../lib/analytics';
 import styles from './VideoGallery.module.css';
 
@@ -97,24 +98,6 @@ const CheckIcon = () => (
 );
 
 // Components
-
-/**
- * A video that plays where it is (review V3): clicking the thumbnail swaps in a
- * youtube-nocookie iframe so the learner keeps the board in view — nothing is
- * loaded from YouTube until playback starts. Watched state persists in
- * localStorage.
- */
-export function usePlayer(id: string) {
-  const [playing, setPlaying] = useState(false);
-  const [watched, setWatched] = useState(() => isVideoWatched(id));
-  const play = () => {
-    trackEvent('video_click', { via: 'play' });
-    setPlaying(true);
-    markVideoWatched(id);
-    setWatched(true);
-  };
-  return { playing, watched, play };
-}
 
 interface VideoPlayerProps {
   video: Video;
@@ -229,27 +212,6 @@ const VideoMetadata: React.FC<VideoMetadataProps> = ({ video, watched }) => {
     </div>
   );
 };
-
-/** The denominator for video_click: were these ever on screen? Once per set of
- *  videos, because the page keeps them mounted from one opening to the next. */
-export function useGalleryView(videos: Video[]) {
-  const galleryRef = useRef<HTMLDivElement>(null);
-  const videoKey = videos?.map((video) => video.id).join(',') ?? '';
-  useEffect(() => {
-    const el = galleryRef.current;
-    if (!el || typeof IntersectionObserver === 'undefined') return;
-    const count = videoKey.split(',').length;
-    const observer = new IntersectionObserver((entries, obs) => {
-      if (entries.some((entry) => entry.isIntersecting)) {
-        trackEvent('video_gallery_view', { videos: count });
-        obs.disconnect();
-      }
-    });
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [videoKey]);
-  return galleryRef;
-}
 
 // Main Component
 const VideoGallery: React.FC<VideoGalleryProps> = ({ videos, hideTitle = false }) => {

@@ -3,7 +3,7 @@ import { Link, useNavigate, useNavigationType } from 'react-router-dom';
 import { ArrowUpDown, ChevronLeft, ChevronRight, Play, Search } from 'lucide-react';
 import homeBoard from 'virtual:home-board';
 import type { Chess as ChessClass } from 'chess.js';
-import { BoardPractice, PlayThrough } from '../components/home/BoardPractice';
+import { BoardPractice } from '../components/home/BoardPractice';
 import { ExplorerBoard, type MoveArrow } from '../components/home/ExplorerBoard';
 import { HomePicks, OtherOpenings } from '../components/home/HomePicks';
 import { MoveStrip } from '../components/home/MoveStrip';
@@ -14,7 +14,7 @@ import {
   START_HEADING,
   StartPanel,
 } from '../components/home/OpeningPanel';
-import { preloadTabs } from '../components/home/openingTabs';
+import { PlayThrough, preloadTabs } from '../components/home/openingTabs';
 import { PhoneOpening } from '../components/home/PhoneOpening';
 import { WaysOn } from '../components/home/WaysOn';
 import { PopularOpeningsGrid } from '../components/landing/PopularOpeningsGrid';

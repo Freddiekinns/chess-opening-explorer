@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpDown, ChevronDown } from 'lucide-react';
-import { numbered, openingPath, replyName } from '../../lib/boardLine';
+import { mover, numbered, openingPath, replyName } from '../../lib/boardLine';
 import { shareText, winRate, type BoardPosition, type MovesView } from '../../lib/boardPosition';
 import { plainClick } from '../../lib/plainClick';
 import { ShowMore } from '../shared/ShowMore';
@@ -9,8 +9,6 @@ import styles from './NextMoves.module.css';
 
 /** Rows before "Show more": as many as fit beside the board on a laptop. */
 const ROWS = 5;
-
-export const mover = (ply: number) => (ply % 2 === 0 ? 'White' : 'Black');
 
 interface RowProps {
   ply: number;

@@ -1,12 +1,8 @@
 import React, { useState } from 'react';
 import { Video } from '../../../../shared/src/types/video.js';
-import {
-  useGalleryView,
-  usePlayer,
-  VideoPlayer,
-  VideoTitle,
-  WatchedChip,
-} from '../detail/VideoGallery';
+import { useGalleryView } from '../../hooks/useGalleryView';
+import { usePlayer } from '../../hooks/usePlayer';
+import { VideoPlayer, VideoTitle, WatchedChip } from '../detail/VideoGallery';
 import { ShowMore } from '../shared/ShowMore';
 import styles from './VideoRows.module.css';
 

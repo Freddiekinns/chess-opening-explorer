@@ -4,12 +4,9 @@ import { trackEvent } from '../../lib/analytics';
 import { numbered, sansFromMoves, type Side } from '../../lib/boardLine';
 import type { BoardOpening } from '../../lib/boardPosition';
 import type { BandId } from '../../lib/lichessExplorer';
-import { pageComponent } from '../../lib/pageComponent';
 import { practiceLine, type PracticeLine } from '../../lib/practiceLine';
+import { PlayThrough } from './openingTabs';
 import styles from './BoardPractice.module.css';
-
-// It needs chess.js, which isn't wanted on arrival.
-export const PlayThrough = pageComponent(() => import('../detail/PlayThrough'));
 
 interface BoardPracticeProps {
   Chess: typeof ChessClass | null;

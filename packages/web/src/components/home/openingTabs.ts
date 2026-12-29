@@ -18,3 +18,6 @@ export function preloadTabs({ fen, common_plans }: BoardOpening) {
   Shelf.preload().catch(() => {});
   MasterGames.preload().catch(() => {});
 }
+
+// It needs chess.js, which isn't wanted on arrival.
+export const PlayThrough = pageComponent(() => import('../detail/PlayThrough'));

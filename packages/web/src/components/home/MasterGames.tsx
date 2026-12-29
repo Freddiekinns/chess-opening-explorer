@@ -1,5 +1,7 @@
 import React, { useRef, useState } from 'react';
-import { GameList, useInView, useMasterGames } from '../detail/MasterGamesCard';
+import { useInView } from '../../hooks/useInView';
+import { useMasterGames } from '../../hooks/useMasterGames';
+import { GameList } from '../detail/MasterGamesCard';
 import { ShowMore } from '../shared/ShowMore';
 import styles from './MasterGames.module.css';
 

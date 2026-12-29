@@ -10,6 +10,9 @@ const require = createRequire(import.meta.url);
 const ECOService = require('../../../../api/src/services/eco-service.js');
 const PositionService = require('../../../../api/src/services/position-service.js');
 const positions = new PositionService(new ECOService());
+// The first lookup reads the whole book, which on a busy machine is longer than
+// `waitFor` waits.
+positions.pageIndex();
 
 let pressed = false;
 

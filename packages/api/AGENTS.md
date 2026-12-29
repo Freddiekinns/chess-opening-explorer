@@ -93,7 +93,7 @@ Its puzzle lists are the level's first, then the other levels' (nearest first,
 harder before easier), one puzzle per solving move: the client tests on three
 and offers the rest to drill on. So it reads all four puzzle files (~2.6 MB).
 
-Two routes feed the end of a practice line (`?lab=lineend`), from the tree and
+Two routes feed the end of a practice line, from the tree and
 the position shards, with nothing precomputed. `/api/openings/practice-ways/:fen?side=&level=` answers up to three named lines
 that go on from it, by what the level plays (15%+ of 500+ games). It never offers
 the learner a popular move scoring 10+ points under the best one (4.Nxe5 in the

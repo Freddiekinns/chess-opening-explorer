@@ -39,6 +39,7 @@
 }
 
 .move {
+  position: relative;
   flex-shrink: 0;
   height: 26px;
   padding: 0 5px;
@@ -58,6 +59,18 @@
 
 .move:hover {
   color: var(--color-text-primary);
+}
+
+/* The finger's target is all of the strip's height, and the gaps. */
+.move::after {
+  content: '';
+  position: absolute;
+  inset: -2px -4px;
+}
+
+/* Inside, because the strip cuts off what is outside it. */
+.move:focus-visible {
+  outline-offset: -2px;
 }
 
 .move[aria-current] {

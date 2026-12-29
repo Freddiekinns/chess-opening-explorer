@@ -16,17 +16,20 @@ interface MasterGamesProps {
  *  are about to be seen: the source allows 25 requests a minute, for everyone. */
 export const MasterGames: React.FC<MasterGamesProps> = ({ fen, section = false }) => {
   const box = useRef<HTMLDivElement>(null);
-  const games = useMasterGames(fen, useInView(box));
+  const answer = useMasterGames(fen, useInView(box));
+  const games = answer?.games;
   const [allOf, setAllOf] = useState<string | null>(null);
   const all = allOf === fen;
   if (section && !games?.length) return <div ref={box} className={styles.probe} aria-hidden />;
   return (
     <div ref={box} className={styles.games} data-section={section ? 'masters' : undefined}>
       {section && <h2>Master games</h2>}
-      {!games ? (
+      {!answer || !games ? (
         <p className={styles.note} role="status">
           Loading master games…
         </p>
+      ) : answer.failed ? (
+        <p className={styles.note}>Master games didn&rsquo;t load.</p>
       ) : games.length === 0 ? (
         <p className={styles.note}>No master games found for this position.</p>
       ) : (

@@ -10,7 +10,7 @@ import type { BandId } from '../../lib/lichessExplorer';
 import type { PlanReference } from '../../lib/planReferences';
 import { MoveRow, NextMoves } from './NextMoves';
 import { OpeningMoves, type OpeningMovesProps } from './OpeningMoves';
-import { MasterGames, PlansTab, Shelf } from './openingTabs';
+import { MasterGames, PlansTab, Shelf, SHELF_FIRST } from './openingTabs';
 import { Overview } from './Overview';
 import { PositionTools } from './PositionTools';
 import { Results } from './Results';
@@ -23,9 +23,6 @@ const TABS: { id: PanelTab; label: string }[] = [
   { id: 'studies', label: 'Studies' },
   { id: 'masters', label: 'Master games' },
 ];
-
-/** Videos and studies on show before "Show more": a screen of them. */
-const SHELF_FIRST = 5;
 
 const Heading: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <h1 className={styles.name} tabIndex={-1}>
@@ -67,7 +64,8 @@ interface OutOfBookProps {
   onPlay: (san: string) => void;
   /** Goes back to a point on the line, and plays another move from there. */
   onBackTo: (ply: number, san?: string) => void;
-  tools: React.ComponentProps<typeof PositionTools>;
+  /** Absent on a phone, whose name above the board says where this is. */
+  tools?: React.ComponentProps<typeof PositionTools>;
 }
 
 /** What to say, and where to go, when the position has no name. */
@@ -83,10 +81,12 @@ export const OutOfBook: React.FC<OutOfBookProps> = (props) => {
     .slice(0, 3);
   return (
     <div className={styles.panel} data-testid="opening-panel">
-      <div className={styles.head}>
-        <Heading>Out of book</Heading>
-        <PositionTools {...props.tools} />
-      </div>
+      {props.tools && (
+        <div className={styles.head}>
+          <Heading>Out of book</Heading>
+          <PositionTools {...props.tools} />
+        </div>
+      )}
       <p className={styles.lead}>
         {lastNamed && left ? `${left} took you out of the book.` : 'This position has no name.'}
         {from?.opening && (

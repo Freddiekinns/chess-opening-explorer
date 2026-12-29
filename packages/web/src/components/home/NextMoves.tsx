@@ -32,7 +32,7 @@ export const MoveRow: React.FC<RowProps> = (props) => {
       <span className={styles.san}>{numbered(ply, san)}</span>
       <span className={styles.name}>{label}</span>
       {share !== undefined && <span className={styles.share}>{share ?? 'Rare'}</span>}
-      {wins !== undefined && <span className={styles.wins}>{wins == null ? '' : `${wins}%`}</span>}
+      {wins !== undefined && <span className={styles.wins}>{wins == null ? '–' : `${wins}%`}</span>}
     </>
   );
   return (
@@ -237,12 +237,13 @@ interface ParentsProps {
   onOpen: (parent: Parent) => void;
 }
 
-/** The openings this one grew out of, on one line: the first and the nearest. */
+/** The openings this one grew out of: on a phone's one line, the first and the
+ *  nearest. A computer has room for the one between. */
 export const Parents: React.FC<ParentsProps> = ({ trail, cut, onAll, onOpen }) => {
   const [every, setEvery] = useState<Parent[] | null>(null);
   if (trail.length === 0) return null;
-  const link = (parent: Parent, hidden = false) => (
-    <li key={parent.fen} hidden={hidden}>
+  const link = (parent: Parent, className?: string) => (
+    <li key={parent.fen} className={className}>
       <Link
         to={openingPath(parent.fen)}
         onClick={(e) => {
@@ -262,8 +263,7 @@ export const Parents: React.FC<ParentsProps> = ({ trail, cut, onAll, onOpen }) =
         {folded ? (
           <>
             {link(trail[0])}
-            {trail.slice(1, -1).map((parent) => link(parent, true))}
-            <li>
+            <li className={cut ? styles.cut : styles.fold}>
               <button
                 type="button"
                 aria-label="Show every parent opening"
@@ -275,6 +275,7 @@ export const Parents: React.FC<ParentsProps> = ({ trail, cut, onAll, onOpen }) =
                 …
               </button>
             </li>
+            {trail.slice(1, -1).map((parent) => link(parent, styles.middle))}
             {link(trail[trail.length - 1])}
           </>
         ) : (

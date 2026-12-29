@@ -242,6 +242,27 @@ test.describe('phone', () => {
     await expect(page.getByRole('button', { name: 'Practice' })).toBeVisible();
   });
 
+  test('a line tapped out on the board is one step back', async ({ page }) => {
+    await page.goto(HOME);
+    await page.getByRole('link', { name: /^Play moves on the board/ }).tap();
+    await expect(opening(page, 'Play moves on the board')).toBeVisible();
+    const box = (await board(page).boundingBox())!;
+    const tap = (file: number, rank: number) =>
+      page.touchscreen.tap(
+        box.x + ((file + 0.5) * box.width) / 8,
+        box.y + ((8 - rank + 0.5) * box.height) / 8
+      );
+    // 1.d4 d5, on squares where the arrows' tags come back under the finger.
+    await tap(3, 2);
+    await tap(3, 4);
+    await expect(page.locator('[aria-current=step]')).toHaveText('1. d4');
+    await tap(3, 7);
+    await tap(3, 5);
+    await expect(page.locator('[aria-current=step]')).toHaveText('d5');
+    await page.goBack();
+    await expect(opening(page, 'Play moves on the board')).toBeVisible();
+  });
+
   test('its sections are a tap away once the board has gone', async ({ page }) => {
     await page.goto(at(VIENNA));
     await expect(opening(page, 'Vienna Game: Vienna Gambit')).toBeVisible();

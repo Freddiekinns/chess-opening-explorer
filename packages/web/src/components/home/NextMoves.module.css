@@ -264,6 +264,24 @@
     --share: 58px;
     --wins: 78px;
   }
+
+  .parents .middle {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .parents ol {
+    flex-wrap: wrap;
+  }
+
+  .parents li {
+    max-width: 100%;
+  }
+
+  .parents .fold {
+    display: none;
+  }
 }
 
 /* The narrow column beside a tablet's board. */

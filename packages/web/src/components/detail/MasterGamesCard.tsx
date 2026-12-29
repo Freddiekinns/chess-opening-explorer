@@ -84,34 +84,41 @@ export function useInView(ref: React.RefObject<HTMLElement | null>): boolean {
   return inView;
 }
 
+interface MasterGamesAnswer {
+  fen: string;
+  games: ExplorerTopGame[];
+  /** Lichess couldn't be asked, which is not the same as there being none. */
+  failed: boolean;
+}
+
 /** The games for one position, null until they are here: never the last one's. */
 export function useMasterGames(fen: string, wanted: boolean) {
-  const [answer, setAnswer] = useState<{ fen: string; games: ExplorerTopGame[] } | null>(null);
+  const [answer, setAnswer] = useState<MasterGamesAnswer | null>(null);
   useEffect(() => {
     if (!wanted || !fen) return;
     let alive = true;
     (async () => {
       let games: ExplorerTopGame[] = [];
+      let failed = false;
       try {
         const masters = await fetchExplorer(fen, 'masters');
         games = rankNotableGames(masters.topGames, RANKED_CAP);
       } catch {
-        // Sparse positions and failed fetches look the same here: no games.
         // Band failures are already beaconed by useExplorerQuery.
+        failed = true;
       }
-      if (alive) setAnswer({ fen, games });
+      if (alive) setAnswer({ fen, games, failed });
     })();
     return () => {
       alive = false;
     };
   }, [wanted, fen]);
-  return answer?.fen === fen ? answer.games : null;
+  return answer?.fen === fen ? answer : null;
 }
 
 export const MasterGamesCard: React.FC<MasterGamesCardProps> = ({ fen, variant = 'card' }) => {
   const containerRef = useRef<HTMLDivElement>(null);
-  const found = useMasterGames(fen, useInView(containerRef));
-  const games = found ?? [];
+  const games = useMasterGames(fen, useInView(containerRef))?.games ?? [];
   const [expandedFen, setExpandedFen] = useState<string | null>(null);
   const expanded = expandedFen === fen;
   const setExpanded = (next: boolean) => setExpandedFen(next ? fen : null);

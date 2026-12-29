@@ -33,7 +33,6 @@ import { trackEvent } from '../lib/analytics';
 import {
   decodeLine,
   encodeLine,
-  numbered,
   openingPath,
   positionKey,
   replayLine,
@@ -201,7 +200,7 @@ const BoardHomePage: React.FC = () => {
   // Drawn for someone finding an opening by its moves. On an opening they came
   // to by name they'd be read as its own, so there they wait to be asked for.
   const [arrowsAsked, setArrowsAsked] = useState<boolean | null>(null);
-  const showArrows = arrowsAsked ?? (!up || state.exploring === true);
+  const arrowsWanted = arrowsAsked ?? (!up || state.exploring === true);
   const arrows = useMemo<MoveArrow[]>(() => {
     if (!view || waiting) return [];
     const { moves, totalGames } = view.result;
@@ -226,6 +225,8 @@ const BoardHomePage: React.FC = () => {
           : [];
       });
   }, [view, waiting, ply, game]);
+  const noMoves = position !== null && !waiting && arrows.length === 0;
+  const showArrows = arrowsWanted && !noMoves;
 
   const legal = useCallback(
     (from: string) =>
@@ -503,11 +504,7 @@ const BoardHomePage: React.FC = () => {
   const name = (
     <OpeningName
       name={atStart ? START_HEADING : openingName}
-      note={
-        position && !opening && lastSan
-          ? `No name after ${numbered(ply - 1, lastSan)}. Last in:`
-          : null
-      }
+      note={position && !opening ? (about ? 'Out of book. Last in:' : 'Out of book') : null}
       phone={phone}
       saved={!!savedAs}
       onSave={opening ? () => save(opening) : undefined}
@@ -623,7 +620,8 @@ const BoardHomePage: React.FC = () => {
                   type="button"
                   className={`${styles.show} ${showArrows ? styles.on : ''}`}
                   aria-pressed={showArrows}
-                  onClick={() => setArrowsAsked(!showArrows)}
+                  disabled={noMoves}
+                  onClick={() => setArrowsAsked(!arrowsWanted)}
                 >
                   {showArrows ? 'Hide moves' : 'Show moves'}
                 </button>
@@ -645,6 +643,7 @@ const BoardHomePage: React.FC = () => {
         </div>
 
         <div className={styles.side}>
+          {!phone && practising && name}
           <div ref={setPracticeSlot} hidden={!practising} />
           {atStart && position && (
             <StartPanel
@@ -658,7 +657,22 @@ const BoardHomePage: React.FC = () => {
           )}
           {!practising && up && (
             <div ref={panelRef}>
-              {phone ? (
+              {position && !opening ? (
+                <OutOfBook
+                  position={position}
+                  ply={ply}
+                  line={line}
+                  lastNamed={
+                    board.lastNamed && {
+                      ...board.lastNamed,
+                      view: movesView(board.lastNamed.position, band),
+                    }
+                  }
+                  onPlay={play}
+                  onBackTo={(to, san) => (san ? playOn([...line.slice(0, to), san]) : step(to))}
+                  tools={phone ? undefined : tools}
+                />
+              ) : phone ? (
                 moves ? (
                   <PhoneOpening
                     {...moves}
@@ -672,22 +686,7 @@ const BoardHomePage: React.FC = () => {
                 )
               ) : (
                 <>
-                  {position && !opening ? (
-                    <OutOfBook
-                      position={position}
-                      ply={ply}
-                      line={line}
-                      lastNamed={
-                        board.lastNamed && {
-                          ...board.lastNamed,
-                          view: movesView(board.lastNamed.position, band),
-                        }
-                      }
-                      onPlay={play}
-                      onBackTo={(to, san) => (san ? playOn([...line.slice(0, to), san]) : step(to))}
-                      tools={tools}
-                    />
-                  ) : moves ? (
+                  {moves ? (
                     <OpeningPanel
                       {...moves}
                       head={name}
@@ -703,13 +702,16 @@ const BoardHomePage: React.FC = () => {
                       {loading}
                     </>
                   )}
-                  <OtherOpenings
-                    fen={opening?.fen}
-                    kind={homeBoard.picks.some((p) => p.kind === kind) ? kind! : 'classical'}
-                    onKind={setKind}
-                    onPick={(p) => pick(p, 'other')}
-                  />
                 </>
+              )}
+              {/* Not before the opening: it would push these down under the pointer. */}
+              {!phone && position && (
+                <OtherOpenings
+                  fen={opening?.fen}
+                  kind={homeBoard.picks.some((p) => p.kind === kind) ? kind! : 'classical'}
+                  onKind={setKind}
+                  onPick={(p) => pick(p, 'other')}
+                />
               )}
             </div>
           )}

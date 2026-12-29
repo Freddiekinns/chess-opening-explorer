@@ -126,6 +126,21 @@
     -webkit-line-clamp: 2;
   }
 
+  /* About fifty names, up to eighty letters: three lines in the same height. */
+  .longest {
+    font-size: 13px;
+    line-height: 1.12;
+  }
+
+  .longest .family {
+    font-size: var(--text-xs);
+    line-height: 1;
+  }
+
+  .name.longest > :last-child {
+    -webkit-line-clamp: 3;
+  }
+
   .full .name > :last-child {
     -webkit-line-clamp: none;
   }

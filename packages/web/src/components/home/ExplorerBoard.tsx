@@ -376,13 +376,17 @@ export const ExplorerBoard: React.FC<ExplorerBoardProps> = ({
         !selected &&
         tags.map((a) => {
           const [col, row] = place(a.to, side);
-          const shift = (a.row - (a.many - 1) / 2) * 3.9 + a.lift;
+          // At least a tag's height apart, however small the board.
+          const apart = a.row - (a.many - 1) / 2;
           return (
             <button
               key={a.san}
               type="button"
               className={styles.tag}
-              style={{ left: `${col * 12.5 + 6.25}%`, top: `${row * 12.5 + 6.25 + shift}%` }}
+              style={{
+                left: `${col * 12.5 + 6.25}%`,
+                top: `calc(${row * 12.5 + 6.25 + a.lift}% + ${apart} * max(3.9%, 17px))`,
+              }}
               tabIndex={home ? 0 : -1}
               aria-label={`Play ${a.san}, ${a.tag} of games`}
               onPointerDown={(e) => {

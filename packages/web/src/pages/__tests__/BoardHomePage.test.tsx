@@ -72,6 +72,7 @@ beforeAll(async () => {
         facets: { style: [], family: [] },
       });
     }
+    if (url.includes('/explorer')) return json({ success: false }, false);
     if (url.includes('/page/')) {
       return json({
         success: true,
@@ -372,6 +373,13 @@ describe('an opening on the board', () => {
     expect(pages()).toBe(1);
   });
 
+  it('does not say there are no master games when it could not ask', async () => {
+    visit(page('e4 e6'));
+    fireEvent.click(await screen.findByRole('tab', { name: 'Master games' }));
+    expect(await screen.findByText(/^Master games didn.t load/)).toBeVisible();
+    expect(screen.queryByText(/^No master games/)).toBeNull();
+  });
+
   it('practises enough moves to be worth practising, at the rating shown', async () => {
     visit('/#e4-e6-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Practice' }));
@@ -381,6 +389,7 @@ describe('an opening on the board', () => {
     // The French is one move for Black: the main line follows, to Black's fourth.
     expect(props.moves.slice(0, 4)).toEqual(['e4', 'e6', 'd4', 'd5']);
     expect(props.moves).toHaveLength(8);
+    await heading('French Defense');
     fireEvent.click(screen.getByRole('button', { name: 'Close practice' }));
     await heading('French Defense');
     await waitFor(() => expect(screen.getByRole('button', { name: 'Practice' })).toHaveFocus());
@@ -575,13 +584,17 @@ describe('on a phone', () => {
     expect(screen.getByRole('button', { name: 'Practice' })).toBeVisible();
   });
 
-  it('keeps the last opening on the page when a move has no name', async () => {
+  it('says a move left the book, as a computer does, and what to play instead', async () => {
     visit(`${page('e4 c5 Nf3')}#e4-c5-Nf3-h5-white`);
     await heading('Sicilian Defense');
-    expect(await screen.findByText('No name after 2...h5. Last in:')).toBeVisible();
+    expect(await screen.findByText('Out of book. Last in:')).toBeVisible();
+    // Nothing here is about the opening that was left: only the ways on.
+    expect(screen.getByText('Most popular alternatives to 2...h5')).toBeVisible();
+    expect(screen.queryByRole('heading', { name: 'Common plans' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Practice' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Show moves' })).toBeDisabled();
     fireEvent.click(screen.getByRole('button', { name: 'Previous move' }));
-    await waitFor(() => expect(screen.queryByText(/^No name after/)).toBeNull());
+    await waitFor(() => expect(screen.queryByText(/^Out of book/)).toBeNull());
   });
 
   it('puts saved openings where the suggestions were', async () => {

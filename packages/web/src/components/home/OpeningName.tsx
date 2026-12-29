@@ -34,7 +34,9 @@ export const OpeningName: React.FC<OpeningNameProps> = (props) => {
   const { name = '', note, phone, saved, onSave, tools } = props;
   const [family, variation] = split(name);
   const [openName, setOpenName] = useState<string | null>(null);
-  const size = variation.length > 52 ? styles.longer : variation.length > 24 ? styles.long : '';
+  const { length } = variation;
+  const size =
+    length > 62 ? styles.longest : length > 52 ? styles.longer : length > 24 ? styles.long : '';
   return (
     <div className={`${styles.head} ${openName === name && name ? styles.full : ''}`}>
       <div className={styles.text}>

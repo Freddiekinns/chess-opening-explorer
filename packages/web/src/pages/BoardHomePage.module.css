@@ -92,6 +92,10 @@
   white-space: nowrap;
 }
 
+.practising .side h1 {
+  margin-bottom: var(--space-4);
+}
+
 .note {
   margin: var(--space-4) 0;
   color: var(--color-text-secondary);
@@ -111,6 +115,7 @@
 
 .show,
 .practise {
+  position: relative;
   display: inline-flex;
   flex-shrink: 0;
   align-items: center;
@@ -126,11 +131,24 @@
   cursor: pointer;
 }
 
+/* 48px to a finger. */
+.show::after,
+.practise::after {
+  content: '';
+  position: absolute;
+  inset: -5px 0;
+}
+
 .show {
   margin-left: auto;
 }
 
-.show:hover {
+.show:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.show:hover:not(:disabled) {
   border-color: var(--color-text-secondary);
 }
 

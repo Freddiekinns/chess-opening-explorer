@@ -7,13 +7,10 @@ import type { BandId } from '../../lib/lichessExplorer';
 import type { PlanReference } from '../../lib/planReferences';
 import { ExplorerBoard } from './ExplorerBoard';
 import { OpeningMoves, type OpeningMovesProps } from './OpeningMoves';
-import { MasterGames, PlansTab, Shelf } from './openingTabs';
+import { MasterGames, PlansTab, Shelf, SHELF_FIRST } from './openingTabs';
 import { Overview } from './Overview';
 import { Results } from './Results';
 import styles from './PhoneOpening.module.css';
-
-/** Videos and studies on show before "Show more". */
-const SHELF_FIRST = 3;
 
 const NAMES: Record<string, string> = {
   overview: 'Overview',
@@ -21,6 +18,7 @@ const NAMES: Record<string, string> = {
   plans: 'Plans',
   videos: 'Videos',
   studies: 'Studies',
+  masters: 'Masters',
 };
 
 /** Room for the bar itself, and a little above the heading under it. */
@@ -36,6 +34,9 @@ interface JumpBarProps {
  *  takes the top bar's place (TopBar.module.css hides that). */
 const JumpBar: React.FC<JumpBarProps> = ({ sections, body, board }) => {
   const [at, setAt] = useState<string | null>(null);
+  // Known only once Lichess has answered, further down the page.
+  const [masters, setMasters] = useState(false);
+  const bar = useRef<HTMLElement>(null);
   useEffect(() => {
     const look = () => {
       const boardEnd = board.current?.getBoundingClientRect().bottom ?? Infinity;
@@ -43,8 +44,8 @@ const JumpBar: React.FC<JumpBarProps> = ({ sections, body, board }) => {
       const found = [...(body.current?.querySelectorAll<HTMLElement>('[data-section]') ?? [])];
       const passed = found.filter((el) => el.getBoundingClientRect().top <= BAR + 24);
       const last = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
-      const name = (last ? found : passed).pop()?.dataset.section ?? 'board';
-      setAt(name === 'masters' ? 'studies' : name);
+      setMasters(found.some((el) => el.dataset.section === 'masters'));
+      setAt((last ? found : passed).pop()?.dataset.section ?? 'board');
     };
     look();
     window.addEventListener('scroll', look, { passive: true });
@@ -60,6 +61,13 @@ const JumpBar: React.FC<JumpBarProps> = ({ sections, body, board }) => {
     return () => document.body.removeAttribute('data-jump-bar');
   }, [up]);
 
+  // The bar is a little wider than a small phone.
+  useEffect(() => {
+    const here = bar.current?.querySelector<HTMLElement>('[aria-current]');
+    if (!here || !bar.current) return;
+    bar.current.scrollLeft = here.offsetLeft - (bar.current.clientWidth - here.offsetWidth) / 2;
+  }, [at, masters]);
+
   const jump = (section: string) => {
     const to = body.current?.querySelector(`[data-section="${section}"]`);
     const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -69,8 +77,12 @@ const JumpBar: React.FC<JumpBarProps> = ({ sections, body, board }) => {
     });
   };
   return (
-    <nav className={`${styles.jump} ${up ? styles.jumpUp : ''}`} aria-label="On this page">
-      {['board', ...sections].map((section) => (
+    <nav
+      ref={bar}
+      className={`${styles.jump} ${up ? styles.jumpUp : ''}`}
+      aria-label="On this page"
+    >
+      {['board', ...sections, ...(masters ? ['masters'] : [])].map((section) => (
         <button
           key={section}
           type="button"
@@ -170,6 +182,7 @@ export const PhoneOpening: React.FC<PhoneOpeningProps> = (props) => {
   );
   const sections = Object.keys(NAMES).filter(
     (name) =>
+      name !== 'masters' &&
       (name !== 'overview' || opening.description) &&
       (name !== 'plans' || opening.common_plans.length > 0)
   );

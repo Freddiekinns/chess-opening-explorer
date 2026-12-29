@@ -529,7 +529,7 @@ describe('on a phone', () => {
   it('arrives at three openings and three ways on, with no board', () => {
     visit();
     expect(screen.queryByTestId('explorer-board')).toBeNull();
-    expect(screen.getByRole('heading', { level: 2, name: 'Popular first openings' })).toBeVisible();
+    expect(screen.getByRole('heading', { level: 2, name: 'First openings to try' })).toBeVisible();
     expect(screen.getByRole('link', { name: /Playing White.*Italian Game/ })).toBeVisible();
     expect(screen.queryByRole('link', { name: /London System/ })).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'Solid' }));
@@ -619,6 +619,6 @@ describe('on a phone', () => {
       'true'
     );
     expect(screen.getByRole('link', { name: 'Sicilian Defense' })).toBeVisible();
-    expect(screen.queryByText('Popular first openings')).toBeNull();
+    expect(screen.queryByText('First openings to try')).toBeNull();
   });
 });

@@ -121,7 +121,7 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
 
   return (
     <div className={styles.home}>
-      {!hasSaved && <h2 className={styles.title}>Popular first openings</h2>}
+      {!hasSaved && <h2 className={styles.title}>First openings to try</h2>}
       <KindTabs kind={kind} onKind={onKind} saved={hasSaved} />
       {kind === SAVED.id && (
         <section aria-label={SAVED.title}>

@@ -676,7 +676,7 @@ describe('on a phone', () => {
       'aria-pressed',
       'true'
     );
-    expect(screen.getByRole('link', { name: 'Sicilian Defense' })).toBeVisible();
+    expect(screen.getByRole('link', { name: /Playing Black.*Sicilian Defense/ })).toBeVisible();
     expect(screen.queryByText('First openings to try')).toBeNull();
   });
 });

@@ -76,6 +76,28 @@ describe('SearchOverlay', () => {
     expect(onClose).toHaveBeenCalled();
   });
 
+  test('Enter opens the first result', async () => {
+    const user = userEvent.setup();
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => ({
+        ok: true,
+        json: async () => ({
+          success: true,
+          data: [{ fen: 'res-fen', name: 'Alekhine Defense', eco: 'B02', moves: '1. e4 Nf6' }],
+        }),
+      }))
+    );
+    const { onClose } = renderOverlay();
+    const input = screen.getByPlaceholderText('Search openings...');
+    await user.type(input, 'al{Enter}');
+    expect(onClose).not.toHaveBeenCalled();
+    await screen.findByText('Alekhine Defense');
+    await user.type(input, '{Enter}');
+    expect(navigateMock).toHaveBeenCalledWith(`/opening/${encodeURIComponent('res-fen')}`);
+    expect(onClose).toHaveBeenCalled();
+  });
+
   test('typing two characters fetches and lists results', async () => {
     const user = userEvent.setup();
     vi.stubGlobal(

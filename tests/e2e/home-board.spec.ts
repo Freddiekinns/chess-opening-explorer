@@ -80,6 +80,19 @@ test.describe('desktop', () => {
     await expect(bar.getByText('French Defense').first()).toBeVisible();
   });
 
+  test('saying an opening is saved leaves Practice clear', async ({ page }) => {
+    await page.goto(at(VIENNA));
+    const practise = page.getByRole('button', { name: 'Practice', exact: true });
+    await expect(practise).toBeVisible();
+    await page.getByRole('button', { name: 'Save to repertoire' }).click();
+    const toast = (await page
+      .getByRole('status')
+      .filter({ hasText: /^Added/ })
+      .boundingBox())!;
+    const button = (await practise.boundingBox())!;
+    expect(toast.x).toBeGreaterThan(button.x + button.width);
+  });
+
   test('a shared link opens what was on screen', async ({ page, context }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
     await page.goto(`${HOME}#e4-e6-d4-black`);
@@ -297,6 +310,28 @@ test.describe('phone', () => {
     const nav = (await navigation(page).boundingBox())!;
     expect(browse.y + browse.height).toBeLessThanOrEqual(nav.y);
   });
+
+  test('the kind on show is in view after a save puts another before it', async ({ page }) => {
+    await page.goto(HOME);
+    await page.getByRole('button', { name: 'Gambits' }).tap();
+    await page.getByRole('link', { name: /Stafford Gambit/ }).tap();
+    await expect(opening(page, "Petrov's Defense: Stafford Gambit")).toBeVisible();
+    await page.getByRole('button', { name: 'Save to repertoire' }).tap();
+    await page.getByRole('link', { name: 'Explore' }).last().tap();
+    await expect(page.getByRole('button', { name: 'Your repertoire' })).toBeAttached();
+    await expect(page.getByRole('button', { name: 'Gambits' })).toBeInViewport({ ratio: 1 });
+  });
+
+  for (const width of [320, 360]) {
+    test(`the controls keep to the page's margin at ${width}`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 640 });
+      await page.goto(at(VIENNA));
+      const practise = page.getByRole('button', { name: 'Practice', exact: true });
+      await expect(practise).toBeVisible();
+      const { x, width: wide } = (await practise.boundingBox())!;
+      expect(x + wide).toBeLessThanOrEqual(width - 15);
+    });
+  }
 
   test('a phone on its side shows the whole board', async ({ page }) => {
     await page.setViewportSize({ width: 844, height: 390 });

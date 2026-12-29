@@ -108,6 +108,8 @@ const BRANCHES = {
 
 // More puzzles past the first three: the server pools the other levels' (night 1, round 2).
 let extraBlack: { id: string; fen: string; moves: string[]; rating: number }[] = [];
+/** Ratings to give Black's puzzles in place of the file's. */
+let ratings: number[] | null = null;
 
 // What /api/openings/play-through/:fen answers for the page in the URL.
 function testFor(url: string) {
@@ -115,7 +117,12 @@ function testFor(url: string) {
   return {
     data: {
       puzzles: PUZZLES[fen]
-        ? { ...PUZZLES[fen], black: [...PUZZLES[fen].black, ...extraBlack] }
+        ? {
+            ...PUZZLES[fen],
+            black: [...PUZZLES[fen].black, ...extraBlack].map((p, i) =>
+              ratings ? { ...p, rating: ratings[i] } : p
+            ),
+          }
         : { white: [], black: [] },
       surprises: BRANCHES[fen as keyof typeof BRANCHES] ?? null,
     },
@@ -922,6 +929,15 @@ describe('PlayThrough (experiment prototype)', () => {
 
   // Design pass (round 2, night 1): a right move got no acknowledgement and a
   // wrong one snapped back silently. Each now tints its square for a moment.
+  it("marks the last move in the page board's green, not orange", async () => {
+    await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
+    fireEvent.click(screen.getByRole('button', { name: /Watch the line$/ }));
+    await tick(1200);
+    const marked = Object.values(squareStyles ?? {});
+    expect(marked).toHaveLength(2);
+    marked.forEach(({ background }) => expect(background).toMatch(/^rgba\(155, 178, 40/));
+  });
+
   it('tints the square a move lands on: green when right, red when wrong', async () => {
     await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO);
     fireEvent.click(screen.getByRole('button', { name: /Skip to playing it from memory/ }));
@@ -1348,6 +1364,52 @@ describe('PlayThrough (experiment prototype)', () => {
   });
 
   // Owner, 2026-12-13: a greyed-out step for a line with no puzzles read as odd.
+  // Pre-launch review, 2026-12-29: a Beginner's first puzzle was rated 1885.
+  describe('the ratings of the test', () => {
+    const toPuzzles = async (band: BandId) => {
+      await mount('Caro-Kann Defense: Advance Variation', CARO_FEN, CARO, band);
+      fireEvent.click(screen.getByRole('button', { name: 'Test' }));
+      await tick(1200);
+      drop('d7', 'd5'); // the surprise first
+    };
+    afterEach(() => void (ratings = null));
+
+    it('starts with the easiest', async () => {
+      ratings = [1750, 1500, 1600];
+      await toPuzzles('1400');
+      fireEvent.click(screen.getByRole('button', { name: '3 puzzles →' }));
+      expect(screen.getByText(/Puzzle 1 of 3 · rated 1500/)).toBeTruthy();
+    });
+
+    it('leaves out one far above the level', async () => {
+      ratings = [2148, 1184, 1019];
+      await toPuzzles('u1400');
+      fireEvent.click(screen.getByRole('button', { name: '2 puzzles →' }));
+      expect(screen.getByText(/Puzzle 1 of 2 · rated 1019/)).toBeTruthy();
+    });
+
+    it('keeps the hard ones for whoever wants more', async () => {
+      ratings = [1019, 2148, 2652];
+      await toPuzzles('u1400');
+      fireEvent.click(screen.getByRole('button', { name: '1 puzzle →' }));
+      await tick(900);
+      const p = PUZZLES[CARO_FEN].black[0];
+      for (let j = 1; j < p.moves.length; j += 2) {
+        drop(p.moves[j].slice(0, 2), p.moves[j].slice(2, 4));
+        await tick(600);
+      }
+      fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
+      fireEvent.click(screen.getByRole('button', { name: '2 more puzzles →' }));
+      expect(screen.getByText(/Puzzle 2 of 3 · rated 2148/)).toBeTruthy();
+    });
+
+    it('has none when every one is far above the level', async () => {
+      ratings = [1885, 2000, 2100];
+      await toPuzzles('u1400');
+      expect(screen.queryByRole('button', { name: /puzzles? →/ })).toBeNull();
+    });
+  });
+
   it('leaves the Test step out for a line without puzzles', async () => {
     const moves = ['e4', 'c6', 'd4', 'd5', 'Nc3'];
     const g = new Chess();

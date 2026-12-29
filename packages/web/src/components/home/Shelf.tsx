@@ -1,8 +1,8 @@
 import React from 'react';
-import { ExternalLink } from 'lucide-react';
 import { VideoErrorBoundary } from '../shared/VideoErrorBoundary';
 import { useResources } from '../../lib/boardResources';
 import { studyShelfText, videoShelfText } from '../../lib/shelfText';
+import { SearchLinks } from './SearchLinks';
 import { StudyRows } from './StudyRows';
 import { VideoRows } from './VideoRows';
 import styles from './Shelf.module.css';
@@ -25,24 +25,6 @@ export const Shelf: React.FC<ShelfProps> = ({ fen, name, kind, first, heading })
   const videos = data?.videos ?? [];
   const studies = data?.courses?.courses ?? [];
   const count = kind === 'videos' ? videos.length : studies.length;
-  const links = data?.courses?.searchLinks;
-  const search = kind === 'studies' && links && (
-    <div className={styles.searches}>
-      {[
-        [
-          'YouTube',
-          `https://www.youtube.com/results?search_query=${encodeURIComponent(`${name} chess opening`)}`,
-        ],
-        ['Lichess Studies', links.lichess],
-        ['Chessable', links.chessable],
-      ].map(([site, href]) => (
-        <a key={site} href={href} target="_blank" rel="noopener noreferrer">
-          Search {site}
-          <ExternalLink size={11} aria-hidden="true" />
-        </a>
-      ))}
-    </div>
-  );
 
   return (
     <>
@@ -82,7 +64,8 @@ export const Shelf: React.FC<ShelfProps> = ({ fen, name, kind, first, heading })
           )}
         </>
       )}
-      {search}
+      {/* A phone has them once, at the end of the page. */}
+      {kind === 'studies' && !heading && <SearchLinks fen={fen} name={name} />}
     </>
   );
 };

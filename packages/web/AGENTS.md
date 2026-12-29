@@ -112,6 +112,8 @@ keeps the board and the home page mounted from one to the other.
   name has a box of one height and the board a size set by the window, so
   stepping through a line moves neither. Both are sums over the parts above and
   below: change one and check 390 by 664. A computer has tabs beside the board.
+- **Home's ways on stay on the first screen**, down to 1280 by 633 and 360 by
+  640 (`home-board.spec.ts`). A kind's `blurb` is one line, so tabs don't jump.
 - **An opening draws no canonical, `og:url` or JSON-LD**: only the middleware
   knows which address owns a board that has two.
 - **Nothing on the board waits for a function.** Positions, videos and studies

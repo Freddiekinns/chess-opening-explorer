@@ -8,6 +8,7 @@ import type { PlanReference } from '../../lib/planReferences';
 import { ExplorerBoard } from './ExplorerBoard';
 import { OpeningMoves, type OpeningMovesProps } from './OpeningMoves';
 import { MasterGames, PlansTab, Shelf, SHELF_FIRST } from './openingTabs';
+import { SearchLinks } from './SearchLinks';
 import { Overview } from './Overview';
 import { Results } from './Results';
 import styles from './PhoneOpening.module.css';
@@ -218,6 +219,7 @@ export const PhoneOpening: React.FC<PhoneOpeningProps> = (props) => {
           </div>
         )}
       </Suspense>
+      <SearchLinks fen={shelfFen} name={opening.name} />
     </div>
   );
 };

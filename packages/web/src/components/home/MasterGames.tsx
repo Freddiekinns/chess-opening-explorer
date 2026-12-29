@@ -25,7 +25,7 @@ export const MasterGames: React.FC<MasterGamesProps> = ({ fen, section = false }
   if (section && !games?.length) return <div ref={box} className={styles.probe} aria-hidden />;
   return (
     <div ref={box} className={styles.games} data-section={section ? 'masters' : undefined}>
-      {section && <h2>Master games</h2>}
+      {section && <h2>Example master games</h2>}
       {!answer || !games ? (
         <p className={styles.note} role="status">
           Loading master games…
@@ -36,7 +36,7 @@ export const MasterGames: React.FC<MasterGamesProps> = ({ fen, section = false }
         <p className={styles.note}>No master games found for this position.</p>
       ) : (
         <>
-          <p className={styles.note}>Over-the-board masters, not Lichess players</p>
+          <p className={styles.note}>Over-the-board masters</p>
           <GameList games={all ? games : games.slice(0, FIRST)} />
           {games.length > FIRST && (
             <ShowMore

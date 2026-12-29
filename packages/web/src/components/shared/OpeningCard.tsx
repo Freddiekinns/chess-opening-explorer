@@ -46,6 +46,7 @@ interface OpeningCardProps {
   variant?: 'card' | 'list-item';
   className?: string;
   showStar?: boolean;
+  showTags?: boolean;
   isStarred?: boolean;
   onStarClick?: (opening: Opening) => void;
   /** Takes a plain click on the name's link; a new tab still gets the page. */
@@ -59,6 +60,7 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
   variant = 'card',
   className = '',
   showStar = false,
+  showTags = true,
   isStarred = false,
   onStarClick,
   onOpen,
@@ -157,7 +159,7 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
               }}
             >
               <span className="card-title-name">{opening.name}</span>
-              {qualifier && <span className="name-qualifier">{qualifier}</span>}
+              {showTags && qualifier && <span className="name-qualifier">{qualifier}</span>}
             </Link>
           </h3>
           {showStar && (
@@ -169,8 +171,10 @@ export const OpeningCard: React.FC<OpeningCardProps> = ({
             positions with no tags: the level pill used to default to
             "Beginner" there, which stated something nobody had judged. */}
         <div className="card-meta-row">
-          <StyleTags profile={opening.style_profile} maxWords={3} size="sm" />
+          {showTags && <StyleTags profile={opening.style_profile} maxWords={3} size="sm" />}
           {showEco && <span className="eco-pill">{opening.eco}</span>}
+          {/* Beside it without the tags, so that every card is one height. */}
+          {!showTags && qualifier && <span className="name-qualifier">{qualifier}</span>}
         </div>
 
         {/* 3. Moves + games count */}

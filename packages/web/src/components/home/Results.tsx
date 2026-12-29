@@ -1,6 +1,9 @@
 import React from 'react';
 import { ChevronDown } from 'lucide-react';
+import { FacetSelect } from '../filters/FacetSelect';
+import { LevelOptionList } from '../filters/LevelOptionList';
 import { ResultBar } from '../shared/ResultBar';
+import { useIsMobile } from '../../hooks/useMediaQuery';
 import { levelEcho } from '../../lib/explorerStats';
 import { LEVEL_OPTIONS, levelName, type BandId } from '../../lib/lichessExplorer';
 import type { MovesView } from '../../lib/boardPosition';
@@ -24,32 +27,55 @@ interface ResultsProps {
 
 /** How the position scores, and whose games say so. */
 export const Results: React.FC<ResultsProps> = ({ view, band, onBandChange }) => {
+  const phone = useIsMobile();
   if (!view) return <p className={styles.none}>Too few games to show results.</p>;
   const { white, draws, black, totalGames } = view.result;
+  // The numbers' own rating, which is every rating when the chosen one has too few.
+  const rating = levelName(view.band);
   const pct = (n: number) => Math.round((n / totalGames) * 100);
   return (
     <div className={styles.results} data-result-bar>
       <div className={styles.head}>
         <span>{gamesText(totalGames)} Lichess games</span>
-        {/* The words are drawn here and the menu lies over them, unseen: closed,
-            it would show the range as well, and iOS zooms in on one this small.
-            They are the numbers' own rating, which is every rating when the
-            chosen one has too few games. */}
-        <span className={styles.rating}>
-          <span aria-hidden="true">{levelName(view.band)}</span>
-          <ChevronDown size={16} aria-hidden="true" />
-          <select
-            aria-label="Player rating"
-            value={band}
-            onChange={(e) => onBandChange(e.target.value as BandId)}
+        {phone ? (
+          // The phone's own picker. The words are drawn here and it lies over
+          // them, unseen: closed, it would show the range as well, and iOS zooms
+          // in on one this small.
+          <span className={styles.rating}>
+            <span aria-hidden="true">{rating}</span>
+            <ChevronDown size={16} aria-hidden="true" />
+            <select
+              aria-label="Player rating"
+              value={band}
+              onChange={(e) => onBandChange(e.target.value as BandId)}
+            >
+              {LEVEL_OPTIONS.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.detail ? `${option.label}, ${option.detail}` : option.label}
+                </option>
+              ))}
+            </select>
+          </span>
+        ) : (
+          <FacetSelect
+            plain
+            label="Player rating"
+            display={rating}
+            active={band !== 'all'}
+            menuLabel="Player rating"
+            align="end"
           >
-            {LEVEL_OPTIONS.map((option) => (
-              <option key={option.value} value={option.value}>
-                {option.detail ? `${option.label}, ${option.detail}` : option.label}
-              </option>
-            ))}
-          </select>
-        </span>
+            {(close) => (
+              <LevelOptionList
+                value={band}
+                onSelect={(next) => {
+                  onBandChange(next);
+                  close();
+                }}
+              />
+            )}
+          </FacetSelect>
+        )}
       </div>
       <ResultBar
         className={styles.bar}

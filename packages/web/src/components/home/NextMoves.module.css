@@ -174,7 +174,14 @@
 }
 
 .parents {
+  padding: 13px 0 0;
   border-top: 1px solid var(--border-default);
+}
+
+.parents h2 {
+  margin: 0;
+  color: var(--color-text-primary);
+  font: var(--font-weight-semibold) var(--text-base) / 1.4 var(--font-family-primary);
 }
 
 .parents ol {
@@ -208,13 +215,13 @@
 .parents a,
 .parents button {
   overflow: hidden;
-  min-height: 44px;
+  min-height: 36px;
   padding: 0;
   border: 0;
   background: none;
   color: inherit;
   font: inherit;
-  line-height: 44px;
+  line-height: 36px;
   text-decoration: underline;
   text-decoration-color: var(--border-strong);
   text-overflow: ellipsis;

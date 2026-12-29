@@ -16,6 +16,8 @@ interface PopularOpeningsGridProps {
   /** The heading and its line; today's page keeps the ones below. */
   title?: string;
   subtitle?: string;
+  /** Style words on the cards. */
+  tags?: boolean;
   /** Takes a plain click on a card; without it the card goes to its page. */
   onOpen?: (opening: BrowseItem) => void;
 }
@@ -33,6 +35,7 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
   className = '',
   title = 'Popular openings',
   subtitle = 'The most popular openings for every style of play, from classic variations to hypermodern',
+  tags = true,
   onOpen,
 }) => {
   const {
@@ -110,6 +113,7 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
                 showEco={true}
                 showBoard={true}
                 showStar={true}
+                showTags={tags}
                 isStarred={isSaved(opening.fen)}
                 onStarClick={() =>
                   toggleWithToast({

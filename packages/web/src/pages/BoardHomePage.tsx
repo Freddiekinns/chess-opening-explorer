@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useNavigationType } from 'react-router-dom';
-import { ArrowUpDown, ChevronLeft, ChevronRight, Play, Search } from 'lucide-react';
+import { ArrowUpDown, ChevronLeft, ChevronRight, Play, RotateCcw, Search } from 'lucide-react';
 import homeBoard from 'virtual:home-board';
 import type { Chess as ChessClass } from 'chess.js';
 import { BoardPractice } from '../components/home/BoardPractice';
@@ -504,7 +504,7 @@ const BoardHomePage: React.FC = () => {
   const name = (
     <OpeningName
       name={atStart ? START_HEADING : openingName}
-      note={position && !opening ? (about ? 'Out of book. Last in:' : 'Out of book') : null}
+      note={up && position && !opening ? (about ? 'Out of book. Last in:' : 'Out of book') : null}
       phone={phone}
       saved={!!savedAs}
       onSave={opening ? () => save(opening) : undefined}
@@ -576,11 +576,9 @@ const BoardHomePage: React.FC = () => {
                   empty={
                     up
                       ? ''
-                      : phone
-                        ? 'Play a move, or tap one in the list'
-                        : showArrows
-                          ? 'Click an arrow or play a move. The number is how often it’s played.'
-                          : 'Play a move on the board'
+                      : showArrows
+                        ? 'Play a move. The percentage is how often it’s played.'
+                        : 'Play a move on the board.'
                   }
                 />
               )}
@@ -616,6 +614,13 @@ const BoardHomePage: React.FC = () => {
                 >
                   <ArrowUpDown size={18} />
                 </button>
+                {/* A phone has no room for it, and Explore under its thumb. */}
+                {!phone && away && (
+                  <button type="button" className={styles.reset} onClick={() => navigate('/')}>
+                    <RotateCcw size={16} aria-hidden="true" />
+                    Start again
+                  </button>
+                )}
                 <button
                   type="button"
                   className={`${styles.show} ${showArrows ? styles.on : ''}`}
@@ -750,6 +755,7 @@ const BoardHomePage: React.FC = () => {
             className="main-grid"
             title="All openings"
             subtitle="Every opening on the site. Narrow them down by level, style or family."
+            tags={false}
             onOpen={(card) => openOpening(card, 'card')}
           />
         </section>

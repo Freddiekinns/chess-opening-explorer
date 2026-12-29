@@ -29,11 +29,11 @@ The entry point for finding new openings and managing personal repertoire.
 
 ### The board: home and openings (switched off in production)
 
-- **Home**: search, three openings (yours, once saved), and ways on to Analyse
+- **Home**: search, three openings of a kind (yours first, once saved), Analyse
   and every opening. The board is beside them; on a phone it has its own button.
 - **An opening**: any way in opens `/opening/<fen>`, replacing section 2: idea,
   results, next moves, plans, videos, studies, master games, Practice, save,
-  share. One scroll on a phone, tabs on a computer. Back is where you were.
+  share. One scroll on a phone, tabs on a computer, where Start again goes home.
 
 ---
 

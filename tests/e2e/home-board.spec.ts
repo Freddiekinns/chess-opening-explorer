@@ -73,9 +73,9 @@ test.describe('desktop', () => {
     await page.goto(`${HOME}#e4-e6-black`);
     await expect(opening(page, 'French Defense')).toBeVisible();
     const bar = page.getByRole('banner');
-    await expect(bar.getByRole('navigation').getByRole('link')).toHaveText(['Discover', 'Analyse']);
+    await expect(bar.getByRole('navigation').getByRole('link')).toHaveText(['Explore', 'Analyse']);
     await page.getByRole('button', { name: 'Save to repertoire' }).click();
-    await bar.getByPlaceholder('Search openings...').click();
+    await bar.getByPlaceholder('Find an opening').click();
     await expect(bar.getByRole('heading', { name: 'Your repertoire' })).toBeVisible();
     await expect(bar.getByText('French Defense').first()).toBeVisible();
   });
@@ -110,7 +110,7 @@ test.describe('desktop', () => {
     page,
   }) => {
     await page.goto(HOME);
-    const bar = page.getByRole('banner').getByPlaceholder('Search openings...');
+    const bar = page.getByRole('banner').getByPlaceholder('Find an opening');
     await expect(page.getByPlaceholder('Search by name')).toBeVisible();
     await expect(bar).toBeHidden();
     await page.getByRole('button', { name: /^Browse all openings/ }).click();
@@ -345,7 +345,7 @@ test.describe('phone', () => {
     await page.goForward();
     await openSearch();
     await expect(search).toBeVisible();
-    await page.getByRole('navigation').last().getByRole('link', { name: 'Discover' }).tap();
+    await page.getByRole('navigation').last().getByRole('link', { name: 'Explore' }).tap();
     await expect(search).toBeHidden();
     await expect(opening(page, 'Find an opening to explore')).toBeVisible();
   });

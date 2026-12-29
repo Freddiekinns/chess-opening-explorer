@@ -79,15 +79,16 @@ interface HomePicksProps {
 
 /**
  * Three openings to start from: the visitor's own once they have saved some,
- * and until then one for each job. A computer has tabs for the other kinds,
- * hidden by CSS so their links are still there to crawl. A phone has the one
- * row, or the ways on below it would be off the screen.
+ * and until then one for each job, with a tab for every other kind. A computer
+ * has them all in the page, hidden by CSS, so their links are there to crawl. A
+ * phone draws the one on show, and leaves out the line about it, or the ways on
+ * below would be off the screen.
  */
 export const HomePicks: React.FC<HomePicksProps> = (props) => {
   const { phone, saved, onKind, onPick, onSaved, onSeeAll } = props;
   const hasSaved = saved.length > 0;
   const kind =
-    props.kind && !phone && (props.kind !== SAVED.id || hasSaved)
+    props.kind && (props.kind !== SAVED.id || hasSaved)
       ? props.kind
       : hasSaved
         ? SAVED.id
@@ -118,24 +119,13 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
       );
     });
 
-  if (phone) {
-    return (
-      <section className={styles.home} aria-labelledby="home-openings">
-        <div className={styles.about}>
-          <h2 id="home-openings">{hasSaved ? SAVED.title : 'Good first openings'}</h2>
-          {seeAllSaved}
-        </div>
-        <div className={styles.row}>{hasSaved ? savedTiles : pickTiles(kind)}</div>
-      </section>
-    );
-  }
-
   return (
     <div className={styles.home}>
+      {!hasSaved && <h2 className={styles.title}>Popular first openings</h2>}
       <KindTabs kind={kind} onKind={onKind} saved={hasSaved} />
       {kind === SAVED.id && (
         <section aria-label={SAVED.title}>
-          {seeAllSaved && (
+          {!phone && seeAllSaved && (
             <div className={styles.about}>
               <p>The last three you saved</p>
               {seeAllSaved}
@@ -145,17 +135,19 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
         </section>
       )}
       {/* index.html's first screen (homeShell.tsx) has only the kind on show. */}
-      {PICK_KINDS.filter(({ id }) => !import.meta.env.SSR || id === kind).map(
+      {PICK_KINDS.filter(({ id }) => id === kind || !(phone || import.meta.env.SSR)).map(
         ({ id, title, blurb, style }: PickKind) => (
           <section key={id} className={id === kind ? undefined : styles.off} aria-label={title}>
-            <div className={styles.about}>
-              <p>{blurb}</p>
-              {style && (
-                <button type="button" className={styles.seeAll} onClick={() => onSeeAll(style)}>
-                  See all {homeBoard.counts[style].toLocaleString('en-GB')}
-                </button>
-              )}
-            </div>
+            {!phone && (
+              <div className={styles.about}>
+                <p>{blurb}</p>
+                {style && (
+                  <button type="button" className={styles.seeAll} onClick={() => onSeeAll(style)}>
+                    See all {homeBoard.counts[style].toLocaleString('en-GB')}
+                  </button>
+                )}
+              </div>
+            )}
             <div className={styles.row}>{pickTiles(id)}</div>
           </section>
         )

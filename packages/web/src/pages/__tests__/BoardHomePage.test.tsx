@@ -373,6 +373,15 @@ describe('an opening on the board', () => {
     expect(pages()).toBe(1);
   });
 
+  it('goes back to a fresh board, and to finding an opening, from under the board', async () => {
+    const router = visit(page('e4 e6'));
+    await heading('French Defense');
+    fireEvent.click(screen.getByRole('button', { name: 'Start again' }));
+    await heading('Find an opening to explore');
+    expect(router.state.location).toMatchObject({ pathname: '/', hash: '' });
+    expect(screen.queryByRole('button', { name: 'Start again' })).toBeNull();
+  });
+
   it('does not say there are no master games when it could not ask', async () => {
     visit(page('e4 e6'));
     fireEvent.click(await screen.findByRole('tab', { name: 'Master games' }));
@@ -520,9 +529,12 @@ describe('on a phone', () => {
   it('arrives at three openings and three ways on, with no board', () => {
     visit();
     expect(screen.queryByTestId('explorer-board')).toBeNull();
-    expect(screen.getByRole('heading', { level: 2, name: 'Good first openings' })).toBeVisible();
+    expect(screen.getByRole('heading', { level: 2, name: 'Popular first openings' })).toBeVisible();
     expect(screen.getByRole('link', { name: /Playing White.*Italian Game/ })).toBeVisible();
     expect(screen.queryByRole('link', { name: /London System/ })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Solid' }));
+    expect(screen.getByRole('link', { name: /Playing White.*London System/ })).toBeVisible();
+    expect(screen.queryByRole('link', { name: /Italian Game/ })).toBeNull();
     expect(screen.getByRole('button', { name: /^Browse all openings/ })).toBeVisible();
     expect(screen.getByRole('link', { name: /^Analyse your games/ })).toBeVisible();
   });
@@ -534,6 +546,7 @@ describe('on a phone', () => {
     expect(router.state.location).toMatchObject({ search: '?utm=x', hash: '#white' });
     const title = screen.getByRole('heading', { level: 1 });
     expect(title).toHaveTextContent('Play moves on the board');
+    expect(screen.queryByText('Out of book')).toBeNull();
     fireEvent.click(screen.getByRole('link', { name: /^1\.e4\s*King's Pawn Game/ }));
     await heading("King's Pawn Game");
     await router.navigate(-1);
@@ -601,8 +614,11 @@ describe('on a phone', () => {
     const router = visit('/#e4-c5-black');
     fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
     await router.navigate('/');
-    expect(await screen.findByRole('heading', { level: 2, name: 'Your repertoire' })).toBeVisible();
+    expect(await screen.findByRole('button', { name: 'Your repertoire' })).toHaveAttribute(
+      'aria-pressed',
+      'true'
+    );
     expect(screen.getByRole('link', { name: 'Sicilian Defense' })).toBeVisible();
-    expect(screen.queryByText('Good first openings')).toBeNull();
+    expect(screen.queryByText('Popular first openings')).toBeNull();
   });
 });

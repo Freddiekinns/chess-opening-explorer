@@ -71,6 +71,8 @@ machine, so cloud runs never see it.
   layout.
 - **A review removes and corrects.** It should leave the page calmer. List any
   additions separately, and build them only if asked.
+- **No style tags on the new home page's cards** (2026-12-29), so every card is
+  one height. The section is called Explore there, not Discover.
 - **Plain labels.** Reuse the copy already on the site before inventing a label,
   and avoid marketing phrases such as "Strategic Peak".
 - **Practice is judged on a real phone.** Desktop matches the phone layout's

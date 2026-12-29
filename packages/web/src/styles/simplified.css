@@ -1009,6 +1009,12 @@ textarea {
   white-space: nowrap;
 }
 
+/* Beside the ECO code, it adds no height. */
+.card-meta-row .name-qualifier {
+  font-size: var(--text-xs);
+  line-height: 1;
+}
+
 .card-header .name-qualifier {
   display: block;
   margin-top: var(--space-0-5);

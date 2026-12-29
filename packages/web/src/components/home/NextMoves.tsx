@@ -257,6 +257,7 @@ export const Parents: React.FC<ParentsProps> = ({ trail, cut, onAll, onOpen }) =
   const folded = trail.length > 2 && !every;
   return (
     <nav className={styles.parents} aria-label="Parent openings">
+      <h2>Comes from</h2>
       <ol className={every ? styles.every : undefined}>
         {folded ? (
           <>

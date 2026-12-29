@@ -8,10 +8,10 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-4);
-  min-height: 36px;
+  min-height: 48px;
 }
 
-.about h2,
+.title,
 .others h2 {
   margin: 0;
   font-family: var(--font-family-primary);
@@ -59,7 +59,7 @@
 .tile {
   display: flex;
   flex-direction: column;
-  gap: var(--space-1);
+  gap: var(--space-1-5);
   min-width: 0;
   color: var(--color-text-primary);
   text-decoration: none;
@@ -103,7 +103,7 @@
   flex-wrap: nowrap;
   justify-content: space-between;
   gap: 0 var(--space-2);
-  margin: 0 0 var(--space-1);
+  margin: 0;
   overflow-x: auto;
   scrollbar-width: none;
   border-bottom: 1px solid var(--border-default);
@@ -167,9 +167,20 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (min-width: 768px) and (max-height: 720px) {
   .about {
-    min-height: 32px;
+    min-height: 36px;
+  }
+}
+
+@media (max-width: 767px) {
+  .home > .chips {
+    gap: 0 var(--space-4);
+    margin-bottom: var(--space-2);
+  }
+
+  .home .chip {
+    min-height: 40px;
   }
 
   /* A variation's full name can run to seven lines, and push the ways on under

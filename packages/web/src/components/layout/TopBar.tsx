@@ -17,7 +17,7 @@ import { SearchScope } from '../shared/SearchScope';
 import styles from './TopBar.module.css';
 
 const navItems = [
-  { to: '/', label: 'Discover' },
+  { to: '/', label: homeBoard ? 'Explore' : 'Discover' },
   { to: '/analyse', label: 'Analyse' },
 ];
 
@@ -227,7 +227,7 @@ function TopBarSearch() {
           <input
             ref={inputRef}
             type="text"
-            placeholder="Search openings..."
+            placeholder={onBoard ? 'Find an opening' : 'Search openings...'}
             value={query}
             onChange={handleChange}
             onKeyDown={handleKeyDown}

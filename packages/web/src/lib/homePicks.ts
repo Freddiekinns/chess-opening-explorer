@@ -11,6 +11,7 @@ type PickLine = [line: string, label?: string];
 export interface PickKind {
   id: string;
   title: string;
+  /** One line beside the board, at every width. */
   blurb: string;
   /** The Style filter that lists every opening of this kind, where there is one. */
   style?: string;
@@ -38,7 +39,7 @@ export const PICK_KINDS: PickKind[] = [
   {
     id: 'solid',
     title: 'Solid',
-    blurb: 'Hard to break down. Knowing the plans matters more than memorising moves.',
+    blurb: 'Hard to break down. Learn plans, not long lines.',
     style: 'solid',
     lines: {
       white: [['d4 d5 Bf4', 'London System'], ['e4 e5 Nf3 Nc6 Nc3 Nf6']],
@@ -49,7 +50,7 @@ export const PICK_KINDS: PickKind[] = [
   {
     id: 'sharp',
     title: 'Sharp',
-    blurb: "Both kings can be attacked. You'll need to know some moves by heart.",
+    blurb: 'Both kings come under attack. Learn some moves by heart.',
     style: 'sharp',
     lines: {
       white: [['d4 d5 Nc3 Nf6 Bf4'], ['e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5', 'Two Knights, 4.Ng5']],
@@ -70,7 +71,7 @@ export const PICK_KINDS: PickKind[] = [
   {
     id: 'gambit',
     title: 'Gambits',
-    blurb: "Give up a pawn to get your pieces out faster. Some don't hold up against good defence.",
+    blurb: 'Give up a pawn to attack sooner. Some are risky.',
     style: 'gambit',
     lines: {
       white: [['e4 e5 f4'], ['e4 e5 Nf3 Nc6 d4 exd4 Bc4']],

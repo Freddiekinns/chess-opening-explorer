@@ -153,24 +153,26 @@ describe('VideoGallery', () => {
       ).toBeInTheDocument();
     });
 
-    it('marks the video watched in localStorage and shows the chip', () => {
+    it('remembers a started video in localStorage and shows the chip', () => {
       render(<VideoGallery videos={mockVideos} />);
-      expect(screen.queryByText('Watched')).not.toBeInTheDocument();
+      expect(screen.queryByText('Started')).not.toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: 'Play video: Test Chess Opening Video' }));
-      expect(screen.getByText('Watched')).toBeInTheDocument();
+      // All we know is that play was pressed, a second into 47 minutes or not.
+      expect(screen.getByText('Started')).toBeInTheDocument();
+      expect(screen.queryByText('Watched')).not.toBeInTheDocument();
 
       const stored = JSON.parse(localStorage.getItem('openingbook:watched-videos') || '{}');
       expect(Object.keys(stored)).toContain('test-video-1');
     });
 
-    it('shows the watched chip on mount for previously watched videos', () => {
+    it('shows the chip on mount for videos started before', () => {
       localStorage.setItem(
         'openingbook:watched-videos',
         JSON.stringify({ 'test-video-2': Date.now() })
       );
       render(<VideoGallery videos={mockVideos} />);
-      expect(screen.getByText('Watched')).toBeInTheDocument();
+      expect(screen.getByText('Started')).toBeInTheDocument();
     });
   });
 });

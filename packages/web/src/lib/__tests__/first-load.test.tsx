@@ -3,7 +3,8 @@ import { render, renderHook, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { Suspense } from 'react';
 import { firstLoad } from '../../../vite-plugins/firstLoad';
-import { chooseScript } from '../../../vite-plugins/homeShell';
+import { chooseScript, shellHead } from '../../../vite-plugins/homeShell';
+import vercel from '../../../../../vercel.json';
 import { applyAppStyles } from '../appStyles';
 import { pageComponent } from '../pageComponent';
 import { preloadBlock, preloadLink, swapRoutePreloads } from '../routePreloads';
@@ -82,6 +83,29 @@ describe('who sees the home page’s first screen before the app starts', () => 
   it('someone whose first screen is another one does not', () => {
     expect(shown('#e4-c5-black', null)).toBe(false);
     expect(shown('', '[{"fen":"x"}]')).toBe(false);
+  });
+});
+
+// Each file it waits for shares a phone's connection with the app's scripts, and
+// held the heading back from 1.15 s to 2.1 s.
+describe('the home page’s first paint', () => {
+  it('waits for no file but the page itself', () => {
+    const head = shellHead(['.page{color:red}', '.tile{color:blue}']);
+    expect(head).toContain('.page{color:red}\n.tile{color:blue}');
+    expect(head).toContain(chooseScript.source);
+    expect(head).not.toMatch(/<link|src=/);
+  });
+
+  it('refuses a stylesheet that would end the tag it is written in', () => {
+    expect(() => shellHead(['a::after{content:"</style>"}'])).toThrow(/<\/style/);
+  });
+
+  it('runs a script the content security policy names', () => {
+    const policies = vercel.headers
+      .flatMap(({ headers }) => headers)
+      .filter(({ key }) => key.startsWith('Content-Security-Policy'));
+    expect(policies).toHaveLength(1);
+    expect(policies[0].value).toContain(`'${chooseScript.csp}'`);
   });
 });
 

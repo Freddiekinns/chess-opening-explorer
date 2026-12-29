@@ -51,6 +51,15 @@ describe('playing a move', () => {
     expect(onMove).toHaveBeenCalledExactlyOnceWith('g1', 'f3');
   });
 
+  it('once, though a finger’s click then lands on the arrow’s tag', () => {
+    const board = show();
+    tap(board, 'd2');
+    tap(board, 'd4');
+    // Back in place now the piece is down, and under the finger.
+    fireEvent.click(screen.getByRole('button', { name: 'Play d4, 25% of games' }), { detail: 1 });
+    expect(onMove).toHaveBeenCalledExactlyOnceWith('d2', 'd4');
+  });
+
   it('by dragging, and not when it is dropped somewhere illegal', () => {
     const board = show();
     fireEvent.pointerDown(board, point('g1'));

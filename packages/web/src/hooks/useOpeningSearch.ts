@@ -41,6 +41,8 @@ export interface SearchResult extends Partial<Opening> {
   saved: boolean;
 }
 
+type OpenResult = (result: SearchResult, rank: number) => void;
+
 const RESULT_LIMIT = 20;
 
 /** Which search box asked; reported with the analytics events, nothing else. */
@@ -77,6 +79,9 @@ async function search(query: string, band: BandId | null): Promise<Served> {
 export function useOpeningSearch(surface: SearchSurface) {
   const [query, setQuery] = useState('');
   const [served, setServed] = useState<Partial<Opening>[]>([]);
+  // The query `served` answers. The list outlives its query while the next one
+  // is being looked up, which is fine to read and wrong to open.
+  const [servedFor, setServedFor] = useState('');
   const [searching, setSearching] = useState(false);
   const [cameBackEmpty, setCameBackEmpty] = useState(false);
   // The band the server ranked the current query by, keyed to that query.
@@ -118,6 +123,7 @@ export function useOpeningSearch(surface: SearchSurface) {
     const instant = localIndex.length ? findAndRankOpenings(expanded, localIndex) : [];
     if (instant.length > 0) {
       setServed(instant.slice(0, RESULT_LIMIT));
+      setServedFor(expanded);
       setCameBackEmpty(false);
     }
 
@@ -129,6 +135,7 @@ export function useOpeningSearch(surface: SearchSurface) {
       try {
         const { openings: fromServer, band: rankedBand } = await search(expanded, band);
         if (!isCurrent()) return;
+        setServedFor(expanded);
         if (rankedBand !== undefined) setAnswered({ query: expanded, band: rankedBand });
 
         if (fromServer.length > 0) {
@@ -152,6 +159,7 @@ export function useOpeningSearch(surface: SearchSurface) {
         // if it found nothing, the dead end is the honest thing to show.
         if (isCurrent() && instant.length === 0) {
           setServed([]);
+          setServedFor(expanded);
           setCameBackEmpty(true);
         }
       } finally {
@@ -210,7 +218,26 @@ export function useOpeningSearch(surface: SearchSurface) {
     [scopeBand, band]
   );
 
+  // Enter opens the first result for what the box says. Pressed before that is
+  // known, it waits for it. Null takes it back.
+  const isAnswered = hasQuery && servedFor === expandedQuery;
+  const [entered, setEntered] = useState<{ query: string; open: OpenResult } | null>(null);
+  const openFirst = useCallback(
+    (open: OpenResult | null) => {
+      if (open && isAnswered && results.length > 0) open(results[0], 0);
+      else setEntered(open && !isAnswered ? { query, open } : null);
+    },
+    [isAnswered, results, query]
+  );
+  useEffect(() => {
+    if (!entered) return;
+    if (entered.query === query && !isAnswered) return;
+    setEntered(null);
+    if (entered.query === query && results.length > 0) entered.open(results[0], 0);
+  }, [entered, query, isAnswered, results]);
+
   const reset = useCallback(() => {
+    setEntered(null);
     setQuery('');
     setServed([]);
     setSearching(false);
@@ -226,6 +253,7 @@ export function useOpeningSearch(surface: SearchSurface) {
       /** True only once the search has actually come back empty. */
       noResults,
       hasQuery,
+      openFirst,
       reset,
       /** The saved Lichess band, or null for all players. */
       band,
@@ -237,6 +265,6 @@ export function useOpeningSearch(surface: SearchSurface) {
        */
       scope,
     }),
-    [query, results, searching, noResults, hasQuery, reset, band, setBand, scope]
+    [query, results, searching, noResults, hasQuery, openFirst, reset, band, setBand, scope]
   );
 }

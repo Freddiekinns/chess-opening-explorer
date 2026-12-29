@@ -58,7 +58,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
   // The query itself belongs to the hook every surface shares. This component
   // owns only the parts a dropdown under a hero field needs: focus, the
   // keyboard cursor, and what happens to a chosen result.
-  const { query, setQuery, results, noResults, hasQuery, reset, band, setBand, scope } =
+  const { query, setQuery, results, noResults, hasQuery, openFirst, reset, band, setBand, scope } =
     useOpeningSearch('hero');
 
   // Only to name a hub row's opening on the way out — see the select handler.
@@ -112,10 +112,11 @@ export const SearchBar: React.FC<SearchBarProps> = ({
         triggerSurprise();
       } else if (activeSuggestion >= 0) {
         selectOpening(results[activeSuggestion], activeSuggestion);
-      } else if (results.length > 0) {
-        selectOpening(results[0], 0);
+      } else {
+        openFirst(selectOpening);
       }
     } else if (e.key === 'Escape') {
+      openFirst(null);
       setDismissed(true);
       setActiveSuggestion(-1);
     }
@@ -148,6 +149,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
 
   const handleBlur = () => {
     // Delay hiding suggestions to allow for click events
+    openFirst(null);
     setTimeout(() => {
       setIsFocused(false);
       setDismissed(true);

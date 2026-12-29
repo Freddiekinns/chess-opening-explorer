@@ -79,8 +79,18 @@ function TopBarSearch() {
   // Same hook as the hero and the mobile overlay: same expansion, same
   // debounce, same ranking. This component decides only how a dropdown pinned
   // to a 240px field behaves.
-  const { query, setQuery, results, searching, noResults, hasQuery, reset, setBand, scope } =
-    useOpeningSearch('topbar');
+  const {
+    query,
+    setQuery,
+    results,
+    searching,
+    noResults,
+    hasQuery,
+    openFirst,
+    reset,
+    setBand,
+    scope,
+  } = useOpeningSearch('topbar');
   const [showDropdown, setShowDropdown] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -137,15 +147,15 @@ function TopBarSearch() {
       setActiveIndex((prev) => (prev > 0 ? prev - 1 : prev));
     } else if (e.key === 'Enter') {
       e.preventDefault();
-      if (results.length === 0) return;
-      if (activeIndex === results.length) {
+      if (results.length > 0 && activeIndex === results.length) {
         handleSurpriseMe();
-      } else if (activeIndex >= 0) {
+      } else if (results[activeIndex]) {
         selectResult(results[activeIndex], activeIndex);
       } else {
-        selectResult(results[0], 0);
+        openFirst(selectResult);
       }
     } else if (e.key === 'Escape') {
+      openFirst(null);
       setShowDropdown(false);
       setActiveIndex(-1);
     }
@@ -232,7 +242,10 @@ function TopBarSearch() {
             onChange={handleChange}
             onKeyDown={handleKeyDown}
             onFocus={() => setShowDropdown(true)}
-            onBlur={() => setTimeout(() => setShowDropdown(false), 150)}
+            onBlur={() => {
+              openFirst(null);
+              setTimeout(() => setShowDropdown(false), 150);
+            }}
             className={styles.searchInput}
           />
           {searching ? (

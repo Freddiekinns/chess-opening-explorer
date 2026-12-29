@@ -5,7 +5,7 @@ import { SearchHub } from './SearchHub';
 import { SearchRow, SurpriseRow } from './SearchRow';
 import { SearchNoResults } from './SearchNoResults';
 import { SearchScope } from './SearchScope';
-import { useOpeningSearch } from '../../hooks/useOpeningSearch';
+import { useOpeningSearch, type SearchResult } from '../../hooks/useOpeningSearch';
 import { useOpenOpening, type OpenableOpening } from '../../hooks/useOpenOpening';
 import { fetchRandomOpening } from '../../lib/randomOpening';
 import { trackEvent } from '../../lib/analytics';
@@ -26,8 +26,18 @@ interface SearchOverlayProps {
 }
 
 export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) => {
-  const { query, setQuery, results, searching, noResults, hasQuery, reset, setBand, scope } =
-    useOpeningSearch('overlay');
+  const {
+    query,
+    setQuery,
+    results,
+    searching,
+    noResults,
+    hasQuery,
+    openFirst,
+    reset,
+    setBand,
+    scope,
+  } = useOpeningSearch('overlay');
   const inputRef = useRef<HTMLInputElement>(null);
   const openOpening = useOpenOpening();
   const { key: visit } = useLocation();
@@ -70,9 +80,9 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
     openOpening(opening, from);
   };
 
-  const selectResult = (rank: number) => {
+  const selectResult = (result: SearchResult, rank: number) => {
     trackEvent('search_select', { surface: 'overlay', rank, query_shape: queryShape(query) });
-    select(results[rank]);
+    select(result);
   };
 
   const surpriseMe = async () => {
@@ -95,7 +105,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             onKeyDown={(event) => {
-              if (event.key === 'Enter' && showResults) selectResult(0);
+              if (event.key === 'Enter') openFirst(selectResult);
             }}
             placeholder={homeBoard ? SEARCH_HINT : 'Search openings...'}
             className={styles.input}
@@ -127,7 +137,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
                 <SearchRow
                   opening={opening}
                   saved={opening.saved}
-                  onSelect={() => selectResult(i)}
+                  onSelect={() => selectResult(opening, i)}
                 />
               </li>
             ))}

@@ -276,6 +276,34 @@ test.describe('phone', () => {
     await expect(bar).toBeHidden();
   });
 
+  test('a link shared from a tab lands on that section', async ({ page }) => {
+    await page.goto(at(VIENNA, '#videos'));
+    const bar = page.getByRole('navigation', { name: 'On this page' });
+    const heading = page.getByRole('heading', { level: 2, name: /^Videos/ });
+    await expect(async () => {
+      const top = (await heading.boundingBox())!.y;
+      const under = (await bar.boundingBox())!;
+      expect(top).toBeGreaterThanOrEqual(under.y + under.height);
+      expect(top).toBeLessThan(under.y + under.height + 60);
+      await expect(bar.locator('[aria-current]')).toHaveText('Videos', { timeout: 200 });
+    }).toPass({ timeout: 5000 });
+  });
+
+  test('says what a kind of opening is about, with every way on in view', async ({ page }) => {
+    await page.goto(HOME);
+    await page.getByRole('button', { name: 'Gambits' }).tap();
+    await expect(page.getByText(/^Give up a pawn/)).toBeVisible();
+    const browse = (await page.getByRole('button', { name: /^Browse all/ }).boundingBox())!;
+    const nav = (await navigation(page).boundingBox())!;
+    expect(browse.y + browse.height).toBeLessThanOrEqual(nav.y);
+  });
+
+  test('a phone on its side shows the whole board', async ({ page }) => {
+    await page.setViewportSize({ width: 844, height: 390 });
+    await page.goto(at(VIENNA));
+    await expect(board(page)).toBeInViewport({ ratio: 1 });
+  });
+
   test('a move played from the list brings the board back into view', async ({ page }) => {
     await page.goto(at(VIENNA));
     await expect(opening(page, 'Vienna Game: Vienna Gambit')).toBeVisible();
@@ -392,6 +420,20 @@ test.describe('phone', () => {
 
 test.describe('tablet', () => {
   test.use({ viewport: { width: 820, height: 1180 }, isMobile: true, hasTouch: true });
+
+  for (const width of [768, 820, 900, 1024]) {
+    test(`the controls keep to the board's side at ${width}`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 1024 });
+      await page.goto(at(VIENNA));
+      const practise = page.getByRole('button', { name: 'Practice', exact: true });
+      await expect(practise).toBeVisible();
+      const button = (await practise.boundingBox())!;
+      const squares = (await board(page).boundingBox())!;
+      expect(button.x + button.width).toBeLessThanOrEqual(squares.x + squares.width + 1);
+      const last = page.getByRole('tab', { name: 'Master games' });
+      await expect(last).toBeInViewport({ ratio: 1 });
+    });
+  }
 
   test('one kind of pick at a time, the others still in the page', async ({ page }) => {
     await page.goto(HOME);

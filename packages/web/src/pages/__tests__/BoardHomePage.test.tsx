@@ -30,6 +30,8 @@ const PositionService = require('../../../../api/src/services/position-service.j
 const positions = new PositionService(new ECOService());
 const asked: string[] = [];
 let down = false;
+/** What Lichess has for master games; null when it can't be asked. */
+let masters: unknown = null;
 
 const json = (body: unknown, ok = true) => ({ ok, json: async () => body });
 const card = {
@@ -72,7 +74,7 @@ beforeAll(async () => {
         facets: { style: [], family: [] },
       });
     }
-    if (url.includes('/explorer')) return json({ success: false }, false);
+    if (url.includes('/explorer')) return masters ? json(masters) : json({ success: false }, false);
     if (url.includes('/page/')) {
       return json({
         success: true,
@@ -92,6 +94,7 @@ beforeEach(() => {
   practice.mockClear();
   asked.length = 0;
   down = false;
+  masters = null;
 });
 
 function visit(from = '/') {
@@ -387,6 +390,41 @@ describe('an opening on the board', () => {
     fireEvent.click(await screen.findByRole('tab', { name: 'Master games' }));
     expect(await screen.findByText(/^Master games didn.t load/)).toBeVisible();
     expect(screen.queryByText(/^No master games/)).toBeNull();
+  });
+
+  it('asks for master games again when told to', async () => {
+    visit(page('e4 e6'));
+    fireEvent.click(await screen.findByRole('tab', { name: 'Master games' }));
+    await screen.findByText(/^Master games didn.t load/);
+    masters = {
+      white: 1,
+      draws: 0,
+      black: 0,
+      moves: [],
+      topGames: [
+        {
+          id: 'abc',
+          winner: 'white',
+          white: { name: 'Tal', rating: 2700 },
+          black: { name: 'Botvinnik', rating: 2700 },
+          year: 1960,
+        },
+      ],
+    };
+    fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
+    expect(await screen.findByRole('link', { name: /Tal/ })).toBeVisible();
+  });
+
+  it('keeps the side an opening was saved from', async () => {
+    const router = visit();
+    fireEvent.click(screen.getAllByRole('link', { name: /^Black against e4/ })[0]);
+    fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
+    await router.navigate('/');
+    fireEvent.click(await screen.findByRole('button', { name: 'Your repertoire' }));
+    const tile = within(screen.getByRole('region', { name: 'Your repertoire' })).getByRole('link');
+    fireEvent.click(tile);
+    await waitFor(() => expect(router.state.location.pathname).toMatch(/^\/opening\//));
+    expect(router.state.location.state).toMatchObject({ side: 'black' });
   });
 
   it('practises enough moves to be worth practising, at the rating shown', async () => {

@@ -2,7 +2,7 @@ import { useLayoutEffect, useState } from 'react';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { expect, it } from 'vitest';
-import type { BoardPosition } from '../../../lib/boardPosition';
+import type { BoardPosition, MovesView } from '../../../lib/boardPosition';
 import { NextMoves } from '../NextMoves';
 
 /** Moves nobody has counted, which are listed all the same. */
@@ -38,4 +38,29 @@ it('moves the focus to the next list, however soon a move is played from this on
   );
   const row = await screen.findByRole('link', { name: /c5/ });
   expect(row).toHaveFocus();
+});
+
+it('says which moves leave the book, and not that an unnamed page does', () => {
+  const at = position('here', []);
+  at.opening = null;
+  at.named = { exf4: { fen: 'x', name: 'Vienna Gambit: 3...exf4' } };
+  const move = (san: string) => ({ san, uci: '', white: 40, draws: 20, black: 40, games: 100 });
+  const view = {
+    band: 'all',
+    thin: false,
+    result: {
+      white: 80,
+      draws: 40,
+      black: 80,
+      totalGames: 200,
+      moves: [move('exf4'), move('Nc6')],
+    },
+  } as unknown as MovesView;
+  render(
+    <MemoryRouter>
+      <NextMoves position={at} view={view} ply={5} parent="Vienna Gambit" onPlay={() => {}} />
+    </MemoryRouter>
+  );
+  expect(screen.getByRole('button', { name: /Nc6/ })).toHaveTextContent('Out of book');
+  expect(screen.getByRole('link', { name: /exf4/ })).not.toHaveTextContent('Out of book');
 });

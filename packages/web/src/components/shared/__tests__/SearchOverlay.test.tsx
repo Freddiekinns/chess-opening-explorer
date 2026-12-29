@@ -1,3 +1,4 @@
+import { SEARCH_HINT } from '../../../lib/searchQuery';
 import { beforeEach, describe, expect, test, vi } from 'vitest';
 import { act, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
@@ -72,7 +73,10 @@ describe('SearchOverlay', () => {
     const { onClose } = renderOverlay();
 
     await user.click(screen.getByRole('button', { name: /Repertoire Opening 0/ }));
-    expect(navigateMock).toHaveBeenCalledWith(`/opening/${encodeURIComponent('rep-fen-0')}`);
+    expect(navigateMock).toHaveBeenCalledWith(
+      `/opening/${encodeURIComponent('rep-fen-0')}`,
+      expect.anything()
+    );
     expect(onClose).toHaveBeenCalled();
   });
 
@@ -89,13 +93,16 @@ describe('SearchOverlay', () => {
       }))
     );
     const { onClose } = renderOverlay();
-    const input = screen.getByPlaceholderText('Search openings...');
+    const input = screen.getByPlaceholderText(SEARCH_HINT);
     await user.type(input, '{Enter}');
     expect(onClose).not.toHaveBeenCalled();
     await user.type(input, 'al');
     await screen.findByText('Alekhine Defense');
     await user.type(input, '{Enter}');
-    expect(navigateMock).toHaveBeenCalledWith(`/opening/${encodeURIComponent('res-fen')}`);
+    expect(navigateMock).toHaveBeenCalledWith(
+      `/opening/${encodeURIComponent('res-fen')}`,
+      expect.anything()
+    );
     expect(onClose).toHaveBeenCalled();
   });
 
@@ -113,7 +120,7 @@ describe('SearchOverlay', () => {
     );
     renderOverlay();
 
-    await user.type(screen.getByPlaceholderText('Search openings...'), 'al');
+    await user.type(screen.getByPlaceholderText(SEARCH_HINT), 'al');
     await waitFor(() => expect(screen.getByText('Alekhine Defense')).toBeInTheDocument());
     // Empty-state sections give way to results...
     expect(screen.queryByText('Recent')).not.toBeInTheDocument();
@@ -141,7 +148,7 @@ describe('SearchOverlay', () => {
     );
     renderOverlay();
 
-    await user.type(screen.getByPlaceholderText('Search openings...'), 'fr');
+    await user.type(screen.getByPlaceholderText(SEARCH_HINT), 'fr');
     // Waiting on the marker, not on the row: the locally held index draws
     // matching openings on the keystroke, so "French Defence" is on screen
     // before the server's list — which is the one carrying the repertoire
@@ -166,14 +173,16 @@ describe('SearchOverlay', () => {
       })
     );
     renderOverlay();
-    const box = screen.getByPlaceholderText('Search openings...');
+    const box = screen.getByPlaceholderText(SEARCH_HINT);
     await user.type(box, 'al');
     await screen.findByText('Alekhine Defense');
     await user.type(box, 'xq{Enter}');
     expect(navigateMock).not.toHaveBeenCalled();
     await waitFor(() => expect(fetch).toHaveBeenCalledWith(expect.stringContaining('q=alxq')));
     await act(async () => answer());
-    await waitFor(() => expect(navigateMock).toHaveBeenCalledWith('/opening/new-fen'));
+    await waitFor(() =>
+      expect(navigateMock).toHaveBeenCalledWith('/opening/new-fen', expect.anything())
+    );
     expect(navigateMock).toHaveBeenCalledOnce();
   });
 
@@ -185,7 +194,7 @@ describe('SearchOverlay', () => {
     );
     renderOverlay();
 
-    await user.type(screen.getByPlaceholderText('Search openings...'), 'zzzz');
+    await user.type(screen.getByPlaceholderText(SEARCH_HINT), 'zzzz');
     await waitFor(() =>
       expect(screen.getByText('No openings match your search')).toBeInTheDocument()
     );

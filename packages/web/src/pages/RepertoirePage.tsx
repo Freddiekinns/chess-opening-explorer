@@ -80,11 +80,7 @@ const RepertoirePage: React.FC = () => {
                     </h3>
                     <span className={styles.itemMeta}>
                       {entry.complexity && (
-                        <span
-                          className={`complexity-pill complexity-${entry.complexity.toLowerCase()}`}
-                        >
-                          {entry.complexity}
-                        </span>
+                        <span className="complexity-pill">{entry.complexity}</span>
                       )}
                       {entry.eco && <span className="eco-pill">{entry.eco}</span>}
                     </span>

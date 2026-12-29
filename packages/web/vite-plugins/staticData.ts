@@ -21,7 +21,6 @@ import {
   type BrowseView,
   type PackedPosition,
 } from '../src/lib/staticFiles';
-import { homeBoardOn } from './homeBoard';
 
 const STATIC_DATA = 'virtual:static-data';
 
@@ -129,8 +128,8 @@ async function quietly<T>(work: () => Promise<T>): Promise<T> {
   }
 }
 
-/** Every file, by name. `board` is most of them, and of the time (~30 s). */
-export function readStaticData({ board }: { board: boolean }): Promise<Files> {
+/** Every file, by name. The board's are most of them, and of the time (~30 s). */
+export function readStaticData(): Promise<Files> {
   return quietly(async () => {
     const require = createRequire(import.meta.url);
     const ECOService = require(`${services}/eco-service.js`);
@@ -138,7 +137,7 @@ export function readStaticData({ board }: { board: boolean }): Promise<Files> {
     const files: Files = new Map();
     discoverFiles(require, files);
     searchFiles(require, files, ecoService);
-    if (board) await boardFiles(require, files, ecoService);
+    await boardFiles(require, files, ecoService);
     return files;
   });
 }
@@ -149,9 +148,8 @@ export const staticBase = () => base;
 
 /**
  * What the API would answer, worked out at build time and served from the CDN
- * (lib/staticData.ts): Discover's filters, the slice a browser searches and,
- * where the home page is the board, everything the board shows. Written straight
- * to the output, since Vite would name each of 5,000 files in the build's log.
+ * (lib/staticData.ts): the grid's filters, the slice a browser searches and
+ * everything the board shows. Written straight to the output, since Vite would name each of 5,000 files in the build's log.
  */
 export function staticData(): Plugin {
   let building = false;
@@ -166,7 +164,7 @@ export function staticData(): Plugin {
     },
     async buildStart() {
       if (!building) return;
-      files = await readStaticData({ board: homeBoardOn() });
+      files = await readStaticData();
       const hash = createHash('sha256');
       files.forEach((content, name) => hash.update(name).update(content));
       // Under assets/, whose files the CDN and browsers keep for good.

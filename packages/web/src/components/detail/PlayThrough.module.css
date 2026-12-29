@@ -1,7 +1,3 @@
-/* The page board's own frame (.chessboard-section with OpeningDetailPage's
-   boardSectionCompact), so practice replaces the board in place: with 12 px
-   sides the board came out 8 px wider wherever the column's width, not the
-   window's height, set its size (owner, 2026-12-12, at 2560 px). */
 .root {
   display: flex;
   flex-direction: column;
@@ -145,7 +141,7 @@
   margin: 0 auto;
 }
 
-/* Desktop: the page board's cap (OpeningDetailPage.module.css), in svh, since
+/* Desktop: a cap for a page that sets none, in svh, since
    the dynamic unit follows a phone's address bar and resized it on scroll. */
 @media (min-width: 1024px) {
   .board {

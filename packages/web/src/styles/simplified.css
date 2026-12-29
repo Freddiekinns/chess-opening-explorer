@@ -368,39 +368,6 @@ textarea {
   overflow-wrap: break-word;
 }
 
-.two-column-layout {
-  display: grid;
-  grid-template-columns: 7fr 5fr;
-  align-items: start;
-  gap: var(--space-6);
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: var(--space-4);
-}
-
-/* Prevent ANY grid child from expanding the track beyond available space */
-.two-column-layout > * {
-  min-width: 0;
-}
-
-.left-column {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-6);
-  position: sticky;
-  top: calc(60px + var(--space-4));
-}
-
-.right-column {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
-}
-
-.centered {
-  text-align: center;
-}
-
 /* =================
    BUTTON SYSTEM - CONSOLIDATED
    ================= */
@@ -456,10 +423,6 @@ textarea {
   box-shadow: var(--shadow-brand);
 }
 
-/* Button Sizes */
-
-/* Special Button Styles */
-
 /* =================
    PERFORMANCE OPTIMIZATIONS
    ================= */
@@ -469,32 +432,9 @@ textarea {
   contain: layout style;
 }
 
-/* Detail header, floating back button, site-title — removed in TASK016 chunk 5.
-   ContentHeader now injects into TopBar via context. */
-
 /* =================
    TITLE AREA
    ================= */
-.page-title-area {
-  padding: var(--space-6) var(--space-4) var(--space-5) var(--space-4);
-  background: linear-gradient(145deg, var(--surface-raised) 0%, var(--surface-base) 100%);
-  border-bottom: 1px solid var(--accent-a20);
-  position: relative;
-}
-
-/* Decorative orange bar removed — clashed with sticky TopBar border */
-
-.opening-name {
-  font-family: var(--font-family-headline);
-  font-size: clamp(var(--text-3xl), 5vw, var(--text-5xl));
-  font-weight: var(--font-weight-extrabold);
-  line-height: var(--line-height-tight);
-  margin: 0 0 var(--space-3) 0;
-  color: var(--color-text-primary);
-  letter-spacing: -0.02em;
-  text-align: center;
-  position: relative;
-}
 
 /* Base pill styles */
 .eco-pill {
@@ -519,227 +459,6 @@ textarea {
   font-family: var(--font-family-mono);
   font-weight: var(--font-weight-semibold);
   letter-spacing: 0.5px;
-}
-
-/* =================
-   CHESS BOARD SECTION - INTEGRATED WITH FEN
-   ================= */
-.chessboard-section {
-  background-color: var(--color-bg-surface);
-  border-radius: var(--radius-xl);
-  overflow: hidden;
-  padding: var(--space-4);
-  border: 1px solid var(--border-subtle);
-  box-shadow: var(--shadow-lg);
-  box-sizing: border-box;
-  transition: box-shadow 150ms ease;
-}
-
-.chessboard-section:hover {
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
-}
-
-.chessboard-container {
-  display: flex;
-  justify-content: center;
-  margin-bottom: var(--space-4);
-  position: relative;
-  /* Viewport-responsive: board is square, so cap width to available height */
-  max-width: calc(100vh - 300px);
-  max-width: calc(100dvh - 300px);
-  margin-left: auto;
-  margin-right: auto;
-  -webkit-touch-callout: none;
-  -webkit-user-select: none;
-  user-select: none;
-}
-
-.chessboard-fen-utilities {
-  border-top: 1px solid var(--border-subtle);
-  padding-top: var(--space-3);
-  margin-top: var(--space-3);
-  opacity: 0.7;
-  transition: opacity 150ms ease;
-}
-
-.chessboard-fen-utilities:hover,
-.chessboard-fen-utilities:focus-within {
-  opacity: 1;
-}
-
-.chessboard-fen-utilities .fen-utilities-label {
-  color: var(--color-text-secondary);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-weight-bold);
-  margin-bottom: var(--space-2);
-  display: block;
-}
-
-.chessboard-fen-utilities .fen-display {
-  display: flex;
-  gap: var(--space-2);
-  align-items: center;
-}
-
-.chessboard-fen-utilities .fen-input {
-  flex: 1;
-  font-family: var(--font-family-mono);
-  min-width: 0; /* Allow input to shrink below browser default */
-  background-color: var(--color-bg-alt);
-  color: var(--color-text-secondary);
-  border: 1px solid var(--color-border);
-  border-radius: var(--border-radius-base);
-  padding: 0 var(--space-3);
-  font-size: var(--text-sm); /* 13px — proportional to its label */
-  font-family: var(--font-family-primary);
-  letter-spacing: -0.01em;
-  line-height: 1;
-  height: 32px;
-  box-sizing: border-box;
-}
-
-/* iOS auto-zooms inputs < 16px on focus */
-@media (max-width: 1023px) {
-  .chessboard-fen-utilities .fen-input {
-    font-size: var(--text-md); /* 16px */
-  }
-}
-
-.chessboard-fen-utilities .copy-btn,
-.chessboard-fen-utilities .analyze-btn {
-  gap: var(--space-1);
-  background-color: var(--accent-a12);
-  color: var(--color-text-secondary);
-  border: 1px solid var(--accent-a20);
-  border-radius: var(--border-radius-base);
-  padding: 0 var(--space-3);
-  cursor: pointer;
-  transition: var(--transition-base);
-  text-decoration: none;
-  font-size: var(--font-size-xs);
-  font-weight: var(--font-weight-normal);
-  white-space: nowrap;
-  height: 32px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-sizing: border-box;
-}
-
-.chessboard-fen-utilities .copy-btn:hover,
-.chessboard-fen-utilities .analyze-btn:hover {
-  background-color: var(--accent-a30);
-  color: var(--color-brand-orange);
-  border-color: var(--accent-a50);
-  transform: translateY(-1px);
-}
-
-/* Chessboard Navigation Controls - Primary Actions */
-.chessboard-navigation {
-  display: flex;
-  align-items: center;
-  gap: var(--space-1);
-  margin-top: var(--space-4);
-  padding: var(--space-2);
-  background: var(--color-bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-lg);
-}
-
-/* Push practice button to the right */
-.chessboard-navigation .practice-toggle-btn {
-  margin-left: auto;
-}
-
-.chessboard-nav-btn {
-  background: transparent;
-  color: var(--color-text-secondary);
-  border: none;
-  border-radius: var(--border-radius-base);
-  padding: var(--space-2);
-  cursor: pointer;
-  transition: all 150ms ease;
-  font-size: var(--font-size-sm);
-  font-weight: var(--font-weight-semibold);
-  width: 40px;
-  height: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: none;
-}
-
-.chessboard-nav-btn:hover:not(:disabled) {
-  background-color: var(--accent-a6);
-  color: var(--color-text-primary);
-  transform: none;
-  box-shadow: none;
-}
-
-.chessboard-nav-btn:active:not(:disabled) {
-  transform: scale(0.9);
-}
-
-.chessboard-nav-btn:disabled {
-  opacity: 0.3;
-  cursor: not-allowed;
-  color: var(--color-text-muted);
-}
-
-/* =================
-   STATISTICS
-   ================= */
-
-/* Result-bar markup now lives in ResultBar.module.css — see
-   components/shared/ResultBar.tsx. */
-
-.stat-value {
-  font-size: var(--font-size-sm);
-  color: var(--color-text-primary);
-  font-weight: var(--font-weight-bold);
-  min-width: 45px;
-  text-align: right;
-  flex-shrink: 0;
-}
-
-/* =================
-   TABS - styles live in OpeningDetailPage.module.css
-   ================= */
-
-/* Remove redundant headers - content should flow naturally */
-.content-panel-improved h3 {
-  display: none; /* Hide redundant section headers */
-}
-
-.content-panel-improved p {
-  color: var(--color-text-secondary);
-  line-height: var(--line-height-relaxed);
-  font-size: var(--font-size-base);
-  margin: 0 0 var(--space-5) 0;
-  padding: var(--space-3) 0;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-/* Enhanced Common Plans Styling - Compact & Scannable */
-
-.plan-item {
-  margin-bottom: 0;
-}
-
-.plan-item p {
-  color: var(--color-text-secondary);
-  line-height: var(--line-height-relaxed);
-  margin: 0;
-  padding: var(--space-4) var(--space-4);
-  background: var(--accent-a6);
-  border-radius: var(--radius-md);
-  border-left: 3px solid var(--color-brand-orange);
-  font-size: var(--font-size-base);
-  transition: background-color 0.2s ease;
-}
-
-.plan-item p:hover {
-  background: var(--accent-a12);
 }
 
 /* =================
@@ -908,45 +627,6 @@ textarea {
   min-height: 60px;
 }
 
-.card-header .title-subsection {
-  flex: 1;
-  margin: 0;
-  line-height: var(--line-height-snug);
-  /* One step below the 24px section heading above the grid, not equal to it. */
-  font-size: var(--text-xl);
-}
-
-.card-header .opening-name {
-  font-size: var(--font-size-xl);
-  font-weight: var(--font-weight-bold);
-  line-height: var(--line-height-snug);
-  margin: 0;
-}
-
-.complexity-beginner {
-  background-color: rgba(16, 185, 129, 0.15);
-  color: rgba(16, 185, 129, 0.9);
-  border-color: rgba(16, 185, 129, 0.25);
-}
-
-.complexity-intermediate {
-  background-color: rgba(245, 158, 11, 0.15);
-  color: rgba(245, 158, 11, 0.9);
-  border-color: rgba(245, 158, 11, 0.25);
-}
-
-.complexity-advanced {
-  background-color: rgba(239, 68, 68, 0.15);
-  color: rgba(239, 68, 68, 0.9);
-  border-color: rgba(239, 68, 68, 0.25);
-}
-
-.complexity-expert {
-  background-color: rgba(139, 92, 246, 0.15);
-  color: rgba(139, 92, 246, 0.9);
-  border-color: rgba(139, 92, 246, 0.25);
-}
-
 /* =================
    CARD WITH BOARD
    ================= */
@@ -983,11 +663,6 @@ textarea {
   padding: var(--space-3) var(--space-4) 0;
   min-height: auto;
   margin-bottom: var(--space-1);
-}
-
-.opening-card.has-board .card-header .title-subsection {
-  min-height: calc(2 * 1.3em);
-  line-height: 1.3;
 }
 
 /* The clamp is on the name alone, so a qualifier below it is never clipped:
@@ -1092,176 +767,6 @@ textarea {
 }
 
 /* =================
-   LIST-ITEM CARD (MOBILE)
-   ================= */
-.opening-card-list-item {
-  display: flex;
-  gap: var(--space-4);
-  padding: var(--space-4);
-  background-color: var(--color-bg-alt);
-  border: 1px solid var(--color-border);
-  border-radius: var(--border-radius-base);
-  cursor: pointer;
-  color: inherit;
-  text-decoration: none;
-  transition:
-    border-color 0.15s ease,
-    background-color 0.15s ease;
-  align-items: center;
-}
-
-.opening-card-list-item:hover {
-  border-color: var(--color-brand-orange);
-  background-color: var(--color-bg-surface);
-}
-
-.list-item-info {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-}
-
-.list-item-header {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  justify-content: space-between;
-}
-
-.list-item-meta {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-
-.list-item-name {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-1-5);
-  min-width: 0;
-  font-size: var(--font-size-base);
-  font-weight: var(--font-weight-semibold);
-  color: var(--color-text-primary);
-  margin: 0;
-}
-
-/* The name gives way, never the qualifier beside it. */
-.list-item-name-text {
-  min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.list-item-name .name-qualifier {
-  flex-shrink: 0;
-}
-
-.list-item-name .name-qualifier::before {
-  content: '· ';
-}
-
-.list-item-moves {
-  font-size: var(--font-size-sm);
-  color: var(--color-text-secondary);
-  font-family: monospace;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-/* The list-item's result bar is ResultBar with no wrapper class. */
-
-/* =================
-   SEARCH COMPONENTS
-   ================= */
-
-.search-input {
-  background-color: var(--color-bg-alt);
-  color: var(--color-text-primary);
-  border: 1px solid var(--color-border);
-  border-radius: var(--border-radius-base);
-  padding: var(--space-2) var(--space-3);
-  font-size: var(--font-size-base);
-  min-width: 300px;
-}
-
-.search-input:focus {
-  outline: none;
-  border-color: var(--color-brand-orange);
-}
-
-/* .surprise-btn removed in TASK016 chunk 5 (was only used in the old detail header) */
-
-/* =================
-   POPULARITY INDICATORS
-   ================= */
-.popularity-indicator {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-1);
-}
-
-.popularity-indicator.badge {
-  background-color: var(--color-bg-alt);
-  border-radius: var(--border-radius-base);
-  padding: var(--space-1) var(--space-2);
-}
-
-.popularity-indicator.bar {
-  flex-direction: column;
-  align-items: stretch;
-  gap: var(--space-1);
-}
-
-.popularity-label {
-  font-size: var(--font-size-sm);
-  font-weight: var(--font-weight-medium);
-}
-
-.popularity-score {
-  font-size: var(--font-size-sm);
-  font-weight: var(--font-weight-bold);
-}
-
-.popularity-bar-container {
-  width: 100%;
-  height: 6px;
-  background-color: var(--color-bg-alt);
-  border-radius: var(--border-radius-base);
-  overflow: hidden;
-}
-
-.popularity-bar-fill {
-  height: 100%;
-  border-radius: var(--border-radius-base);
-  transition: var(--transition-base);
-}
-
-/* Popularity colors */
-.popularity-indicator.very-popular .popularity-bar-fill {
-  background-color: #28a745;
-}
-
-.popularity-indicator.popular .popularity-bar-fill {
-  background-color: #17a2b8;
-}
-
-.popularity-indicator.common .popularity-bar-fill {
-  background-color: #ffc107;
-}
-
-.popularity-indicator.uncommon .popularity-bar-fill {
-  background-color: #fd7e14;
-}
-
-.popularity-indicator.rare .popularity-bar-fill {
-  background-color: #dc3545;
-}
-
-/* =================
    SEARCH BAR COMPONENTS
    ================= */
 .search-bar-container {
@@ -1308,25 +813,6 @@ textarea {
   color: var(--color-text-muted);
   font-size: var(--font-size-sm);
 }
-
-/* Header variant specific styling */
-.search-bar-container.header .search-input-field {
-  font-size: var(--font-size-sm);
-  padding: var(--space-2) var(--space-4);
-  min-width: 200px;
-  max-width: 280px;
-  min-height: 36px;
-  box-sizing: border-box;
-  background-color: var(--color-bg-main);
-  border: 1px solid var(--color-border);
-  box-shadow: var(--shadow-sm);
-}
-
-.search-bar-container.header .search-input-wrapper {
-  gap: var(--space-3);
-}
-
-/* Regular search buttons for non-landing variants */
 
 /* The results dropdown. Two parts: one ranked list that scrolls, and the
    Surprise me footer — which sits outside the scroller so it cannot scroll out
@@ -1459,58 +945,6 @@ textarea {
 /* =================
    HERO SECTION (Landing Page)
    ================= */
-.hero-section {
-  background-color: var(--color-bg-main);
-  min-height: 30vh;
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  padding: var(--space-8) var(--space-4) var(--space-4) var(--space-4);
-  animation: sectionReveal 200ms ease-out backwards;
-}
-
-.hero-content {
-  max-width: 800px;
-  width: 100%;
-  text-align: center;
-}
-
-.hero-title {
-  font-size: clamp(36px, 6vw, 64px);
-  font-weight: var(--font-weight-bold);
-  color: var(--color-text-primary);
-  margin: 0 0 var(--space-4) 0;
-  line-height: 1.1;
-  letter-spacing: var(--letter-spacing-tight);
-  font-family: var(--font-family-headline);
-  animation: sectionReveal 200ms ease-out backwards;
-  animation-delay: 20ms;
-}
-
-.hero-title-accent {
-  color: var(--color-brand-orange);
-}
-
-.hero-subtitle {
-  font-size: var(--font-size-lg);
-  color: var(--color-text-secondary);
-  margin: 0 auto var(--space-8) auto;
-  line-height: 1.6;
-  max-width: 600px;
-  animation: sectionReveal 200ms ease-out backwards;
-  animation-delay: 40ms;
-}
-
-.hero-search-wrapper {
-  max-width: 700px;
-  margin: 0 auto;
-  animation: sectionReveal 200ms ease-out backwards;
-  animation-delay: 60ms;
-}
-
-/* Landing view toggle (Global vs Personal) */
-
-/* Content Section Header - Tab Container */
 
 /* Search Bar Landing Variant */
 .search-bar-container.landing {
@@ -1565,10 +999,6 @@ textarea {
 /* =================
    POPULAR OPENINGS GRID
    ================= */
-.popular-openings-container {
-  /* Ensure consistent layout regardless of loading state */
-  min-height: 600px; /* Reserve space to prevent layout shift */
-}
 
 .popular-openings-section {
   padding: var(--space-4) var(--space-4) var(--space-12) var(--space-4);
@@ -1614,24 +1044,6 @@ textarea {
   align-items: center;
   justify-content: space-between;
   margin: 0 0 var(--space-4) 0;
-}
-.card-header__title {
-  font-size: var(--font-size-lg);
-  font-weight: var(--font-weight-semibold);
-  margin: 0;
-  color: var(--color-text-primary);
-  letter-spacing: var(--letter-spacing-tight);
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-/* Map legacy title-subsection to new system for gradual migration */
-.title-subsection {
-  font-size: var(--font-size-lg);
-  font-weight: var(--font-weight-semibold);
-  margin: 0 0 var(--space-4) 0;
-  color: var(--color-text-primary);
-  letter-spacing: var(--letter-spacing-tight);
 }
 
 .section-subtitle {
@@ -1721,127 +1133,8 @@ textarea {
 }
 
 /* =================
-   LAYOUT NAVIGATION
-   ================= */
-.layout {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-.main-nav {
-  background-color: var(--color-bg-surface);
-  border-bottom: 1px solid var(--color-border);
-  padding: var(--space-4) 0;
-}
-
-.nav-container {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0 var(--space-4);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.nav-logo h1 {
-  margin: 0;
-  color: var(--color-text-primary);
-  font-size: var(--text-2xl);
-  font-weight: var(--font-weight-bold);
-}
-
-.nav-logo {
-  text-decoration: none;
-}
-
-.nav-links {
-  display: flex;
-  gap: var(--space-6);
-}
-
-.nav-link {
-  color: var(--color-text-secondary);
-  text-decoration: none;
-  font-weight: var(--font-weight-medium);
-  transition: var(--transition-base);
-  padding: var(--space-2) var(--space-3);
-  border-radius: var(--border-radius-base);
-}
-
-.nav-link:hover,
-.nav-link.active {
-  color: var(--color-text-primary);
-  background-color: var(--color-bg-alt);
-}
-
-/* =================
    UTILITY CLASSES
    ================= */
-
-/* Surface Components */
-.surface {
-  background-color: var(--color-bg-surface);
-  border-radius: var(--border-radius-large);
-  border: 1px solid var(--color-border-subtle);
-  box-shadow: var(--shadow-md);
-}
-
-/* Interactive States */
-.interactive {
-  transition: var(--transition-base);
-  cursor: pointer;
-  will-change: transform, box-shadow;
-}
-
-.interactive:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px var(--color-shadow-elevated);
-}
-
-/* Loading States */
-.loading-state,
-.error-state {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 400px;
-  text-align: center;
-  color: var(--color-text-secondary);
-}
-
-/* Skeleton Loading States */
-.skeleton {
-  background: linear-gradient(
-    90deg,
-    var(--color-bg-alt) 25%,
-    var(--color-bg-surface) 50%,
-    var(--color-bg-alt) 75%
-  );
-  background-size: 200% 100%;
-  animation: skeleton-loading 1.5s infinite;
-  will-change: background-position;
-}
-
-@keyframes skeleton-loading {
-  0% {
-    background-position: 200% 0;
-  }
-  100% {
-    background-position: -200% 0;
-  }
-}
-
-.back-link {
-  color: var(--color-brand-orange);
-  text-decoration: none;
-  margin-top: var(--space-4);
-}
-
-.back-link:hover {
-  color: var(--color-brand-orange-hover);
-}
 
 .loading-spinner {
   display: inline-block;
@@ -1861,7 +1154,6 @@ textarea {
 
 /* Reduce motion for users who prefer it */
 @media (prefers-reduced-motion: reduce) {
-  .interactive,
   .btn,
   .opening-card {
     animation: none;
@@ -1887,40 +1179,10 @@ textarea {
 
 /* Tablet breakpoint (768px - 1024px) */
 @media (max-width: 1024px) {
-  .two-column-layout {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-6);
-    padding: var(--space-3);
-  }
-
-  .left-column {
-    position: static;
-  }
-
-  /* FEN display: wrap input and buttons on narrow viewports */
-  .chessboard-fen-utilities .fen-display {
-    flex-wrap: wrap;
-  }
-
-  .chessboard-fen-utilities .fen-input {
-    width: 100%;
-    min-width: 0;
-  }
-
-  /* Remove viewport-height constraint on single-column layout */
-  .chessboard-container {
-    max-width: 560px;
-  }
-
   .openings-grid {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: var(--space-4);
     padding: var(--space-6) var(--space-3);
-  }
-
-  .hero-section {
-    padding: var(--space-6) var(--space-4) var(--space-4) var(--space-4);
-    min-height: 28vh;
   }
 }
 
@@ -1947,17 +1209,6 @@ textarea {
     max-width: none;
     padding: var(--space-3) var(--space-4);
     font-size: var(--font-size-base);
-  }
-
-  /* Layout Adjustments */
-  .two-column-layout {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-4);
-    padding: var(--space-2);
-  }
-
-  .page-title-area {
-    padding: var(--space-4) var(--space-3) var(--space-3) var(--space-3);
   }
 
   .search-input-field {
@@ -2012,12 +1263,6 @@ textarea {
     margin-bottom: 0;
   }
 
-  .opening-card.has-board .card-header .title-subsection {
-    font-size: var(--font-size-sm);
-    font-weight: var(--font-weight-semibold);
-    min-height: auto;
-  }
-
   .opening-card.has-board .card-meta-row {
     padding: 0;
     margin-bottom: var(--space-1);
@@ -2044,34 +1289,13 @@ textarea {
     min-height: auto;
   }
 
-  .hero-section {
-    min-height: auto;
-    padding: var(--space-6) var(--space-4) var(--space-4) var(--space-4);
-  }
-
-  .hero-title {
-    font-size: 1.875rem;
-    margin-bottom: var(--space-4);
-  }
-
   .section-header h2 {
     font-size: 1.375rem;
-  }
-
-  .hero-subtitle {
-    font-size: var(--font-size-base);
-    margin-bottom: var(--space-6);
   }
 
   .search-bar-container.landing .search-input-field {
     padding: var(--space-4) var(--space-6);
     font-size: var(--font-size-base);
-  }
-
-  .chessboard-container {
-    width: 100%;
-    max-width: 400px;
-    margin: 0 auto;
   }
 
   /* The narrow-width overrides for search rows are gone with the rules they
@@ -2086,9 +1310,6 @@ textarea {
     --font-size-2xl: var(--font-size-xl);
     --font-size-xl: var(--font-size-lg);
     --font-size-lg: var(--font-size-base);
-  }
-  .hero-title {
-    font-size: 1.5rem;
   }
 }
 
@@ -2122,105 +1343,9 @@ textarea {
   margin: 0;
 }
 
-/* Empty state for no videos */
-
-/* Accent-outline — the third button tier, between filled primary and the grey
-   secondary. An action worth drawing in the brand colour, but not a claim that
-   it is what the page is for.
-
-   Practice was filled primary until 2026-07-30. The spec's argument for that
-   was implementation completeness ("Practice mode is fully implemented in
-   production"), which is not the same question as how much of the page's
-   attention it deserves — that one is the product owner's, and the answer is
-   that the feature is not yet as developed as it needs to be to ask for the
-   page's loudest control. Demoted deliberately; see §3.4 of the UX-review spec
-   before promoting it back.
-
-   The proportion changed with it. The label was 11px inside 24px of horizontal
-   padding, which reads as a colour swatch with a word in it rather than a
-   button — and desktop said 11px while mobile said 13px for the same control.
-   Both are 13px now, with the padding brought in to match. */
-.practice-toggle-btn {
-  background-color: transparent;
-  color: var(--color-brand-orange);
-  border: 1px solid var(--accent-a50);
-  border-radius: var(--radius-md);
-  padding: var(--space-2) var(--space-4);
-  margin-left: auto;
-  font-family: var(--font-family-headline);
-  font-weight: var(--font-weight-bold);
-  font-size: var(--text-sm);
-  letter-spacing: 0.04em;
-  width: auto;
-  height: auto;
-  gap: var(--space-2);
-  box-shadow: none;
-  transition: all 150ms ease;
-}
-
-/* Fills on hover rather than deepening: an outlined control that only shifts
-   its border on hover gives almost no feedback at this size. No lift and no
-   brand shadow — those belonged to the primary treatment. */
-.practice-toggle-btn:hover:not(:disabled) {
-  background-color: var(--accent-a12);
-  border-color: var(--color-brand-orange);
-  color: var(--color-brand-orange);
-}
-
-.practice-toggle-btn:active:not(:disabled) {
-  transform: scale(0.98);
-}
-
-.practice-toggle-btn:focus-visible {
-  outline: 2px solid var(--color-brand-orange);
-  outline-offset: 2px;
-}
-
 /* =================
    PGN INPUT MODAL
    ================= */
-
-/* Quiet links below the hero search. Neither may be orange or filled — search
-   is the only prominent element in the hero. `backwards`, never `both`: a
-   retained transform keeps a stacking context and click-blocks the search
-   dropdown (this exact regression shipped once). */
-.hero-secondary-links {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
-  margin-top: var(--space-3);
-  animation: sectionReveal 200ms ease-out backwards;
-  animation-delay: 80ms;
-}
-
-.hero-quiet-link {
-  background: none;
-  border: none;
-  color: var(--color-text-secondary);
-  font-size: var(--font-size-sm);
-  cursor: pointer;
-  padding: var(--space-2) var(--space-3);
-  min-height: 44px;
-  transition: var(--transition-base);
-  text-decoration: underline;
-  text-decoration-color: var(--border-hover);
-  text-underline-offset: 3px;
-}
-
-.hero-quiet-link:hover {
-  color: var(--color-text-primary);
-  text-decoration-color: var(--color-text-secondary);
-}
-
-.hero-quiet-link:focus-visible {
-  outline: 2px solid var(--color-brand-orange);
-  outline-offset: 2px;
-}
-
-.hero-link-separator {
-  color: var(--color-text-muted);
-}
 
 /* Modal overlay with glassmorphism */
 .pgn-modal-overlay {
@@ -2448,9 +1573,6 @@ textarea {
 }
 
 /* =================
-   LANDING HEADER
-   ================= */
-/* =================
    ANALYSE PAGE
    ================= */
 .analyse-page {
@@ -2485,25 +1607,8 @@ button:focus-visible,
   }
 }
 
-.page-title-area {
-  animation: sectionReveal 200ms ease-out backwards;
-  animation-delay: 0ms;
-}
-
-.two-column-layout {
-  animation: sectionReveal 200ms ease-out backwards;
-  animation-delay: 40ms;
-}
-
 /* Reduced motion — disable all stagger animations */
 @media (prefers-reduced-motion: reduce) {
-  .page-title-area,
-  .two-column-layout,
-  .hero-section,
-  .hero-title,
-  .hero-subtitle,
-  .hero-search-wrapper,
-  .hero-secondary-links,
   .popular-openings-section {
     animation: none;
   }

@@ -4,7 +4,6 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import type { Plugin } from 'vite';
 import { BROWSE_PAGE_SIZE } from '../src/lib/browsePage';
-import { homeBoardOn } from './homeBoard';
 import { addHomeShell, chooseScript } from './homeShell';
 import { staticBase } from './staticData';
 import {
@@ -18,11 +17,10 @@ import {
 const FIRST_BROWSE = 'virtual:first-browse';
 
 const PAGES: Record<PreloadRoute, string> = {
-  // Whichever page `/` shows here (homeSwitch.ts).
-  landing: homeBoardOn() ? 'src/pages/BoardHomePage.tsx' : 'src/pages/LandingPage.tsx',
+  landing: 'src/pages/BoardHomePage.tsx',
   analyse: 'src/pages/AnalyseGamesPage.tsx',
   repertoire: 'src/pages/RepertoirePage.tsx',
-  opening: homeBoardOn() ? 'src/pages/BoardHomePage.tsx' : 'src/pages/OpeningDetailPage.tsx',
+  opening: 'src/pages/BoardHomePage.tsx',
 };
 
 /** The Discover grid as a first visit asks for it, from the service that
@@ -58,7 +56,7 @@ export function firstLoad(): Plugin {
       if (!building) return;
       browse = firstBrowse();
       this.emitFile({ type: 'asset', ...browse });
-      if (homeBoardOn()) this.emitFile({ type: 'asset', ...chooseScript });
+      this.emitFile({ type: 'asset', ...chooseScript });
     },
     resolveId(id) {
       if (id === FIRST_BROWSE) return `\0${FIRST_BROWSE}`;
@@ -93,16 +91,16 @@ export function firstLoad(): Plugin {
           return [...files].map((file) => `/${file}`);
         };
 
-        const preloads = Object.fromEntries(
-          Object.entries(PAGES).map(([route, source]) => [route, filesFor(source)])
-        ) as Record<PreloadRoute, string[]> as RoutePreloads;
+        const preloads: RoutePreloads = {
+          ...(Object.fromEntries(
+            Object.entries(PAGES).map(([route, source]) => [route, filesFor(source)])
+          ) as Record<PreloadRoute, string[]>),
+          positions: `/${staticBase()}`,
+        };
         if (browse) preloads.landing.push(`/${browse.fileName}`);
-        if (homeBoardOn()) {
-          // The board reads its position from a file, and is played with this.
-          const chess = chunks.find((chunk) => chunk.name === 'chess');
-          if (chess) preloads.opening.push(`/${chess.fileName}`);
-          preloads.positions = `/${staticBase()}`;
-        }
+        // The board is played with this.
+        const chess = chunks.find((chunk) => chunk.name === 'chess');
+        if (chess) preloads.opening.push(`/${chess.fileName}`);
 
         // A stylesheet holds back the first paint, and what #root holds before
         // React needs none of it: the spinner and the middleware's content are
@@ -116,7 +114,6 @@ export function firstLoad(): Plugin {
 
         const head = [...preloads.landing.map(preloadLink), preloadBlock(preloads)].join('\n    ');
         const loaded = page.replace('</head>', () => `  ${head}\n  </head>`);
-        if (!homeBoardOn()) return loaded;
         const app = [...html.matchAll(/<link rel="stylesheet"[^>]*href="([^"]+)"/g)];
         const styles = [...app.map(([, href]) => href), ...preloads.landing];
         return addHomeShell(

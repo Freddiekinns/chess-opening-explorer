@@ -2,7 +2,6 @@ import { useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { trackEvent } from '../lib/analytics';
 import { openingPath, sansFromMoves, sideFor, type Side } from '../lib/boardLine';
-import { homeBoard } from '../lib/homeSwitch';
 import type { LineState } from './useBoardLine';
 
 export interface OpenableOpening {
@@ -25,10 +24,6 @@ export function useOpenOpening() {
   return useCallback(
     (opening: OpenableOpening, from: OpenedFrom, side?: Side) => {
       const { fen, name = '', moves, family_id } = opening;
-      if (!homeBoard) {
-        navigate(openingPath(fen));
-        return;
-      }
       trackEvent('board_open', { from });
       const state: LineState = {
         chosen: true,

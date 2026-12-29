@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import type { Study } from '../detail/StudiesGallery';
+import type { Study } from '../../lib/boardResources';
 import { ShowMore } from '../shared/ShowMore';
 import styles from './StudyRows.module.css';
 

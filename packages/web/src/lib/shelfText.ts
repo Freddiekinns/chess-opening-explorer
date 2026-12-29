@@ -1,5 +1,5 @@
 import type { Video } from '../../../shared/src';
-import type { Study } from '../components/detail/StudiesGallery';
+import type { Study } from './boardResources';
 
 /** Where a shelf came from: the opening's own position, or its family. */
 interface Shelf {

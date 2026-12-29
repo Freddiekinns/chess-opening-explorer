@@ -1,11 +1,40 @@
 import React, { useRef, useState } from 'react';
 import { useInView } from '../../hooks/useInView';
 import { useMasterGames } from '../../hooks/useMasterGames';
-import { GameList } from '../detail/MasterGamesCard';
+import type { ExplorerTopGame } from '../../lib/lichessExplorer';
 import { ShowMore } from '../shared/ShowMore';
 import styles from './MasterGames.module.css';
 
 const FIRST = 3;
+
+function resultText(winner: 'white' | 'black' | null): string {
+  if (winner === 'white') return '1–0';
+  if (winner === 'black') return '0–1';
+  return '½–½';
+}
+
+const GameList: React.FC<{ games: ExplorerTopGame[] }> = ({ games }) => (
+  <ul className={styles.list}>
+    {games.map((game) => (
+      <li key={game.id}>
+        <a
+          href={`https://lichess.org/${game.id}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.game}
+        >
+          <span className={styles.players}>
+            {game.white.name} – {game.black.name}
+          </span>
+          <span className={styles.result}>
+            {resultText(game.winner)}
+            {game.year ? ` · ${game.year}` : ''}
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
+);
 
 interface MasterGamesProps {
   fen: string;

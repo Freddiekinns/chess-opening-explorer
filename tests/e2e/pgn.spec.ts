@@ -7,7 +7,7 @@ test.describe('pgn modal', () => {
   });
 
   test('pgn lookup navigates to opening details', async ({ page }) => {
-    await page.goto('/');
+    await page.goto('/analyse');
 
     await page.getByRole('button', { name: 'Paste a game' }).click();
 
@@ -21,14 +21,5 @@ test.describe('pgn modal', () => {
 
     const encodedFen = encodeURIComponent(testOpenings[0].fen);
     await expect(page).toHaveURL(new RegExp(`/opening/${encodedFen}`));
-  });
-
-  test('with the board home page on, it is offered beside Analyse', async ({ page }) => {
-    await page.goto('/analyse?lab=home');
-    await page.getByRole('button', { name: 'Paste a game' }).click();
-    await page.getByLabel('PGN input').fill('1. e4 c5 2. Nf3 d6');
-    await page.getByRole('button', { name: 'Find opening' }).click();
-    await page.getByRole('button', { name: 'Go to Opening' }).click();
-    await expect(page).toHaveURL(new RegExp(`/opening/${encodeURIComponent(testOpenings[0].fen)}`));
   });
 });

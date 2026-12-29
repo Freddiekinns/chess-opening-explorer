@@ -123,7 +123,7 @@ const PhonePlans: React.FC<{ opening: BoardOpening; side: 'white' | 'black' }> =
       live = false;
     };
   }, [settled, opening]);
-  const words = <CommonPlans plans={opening.common_plans} layout="plain" hideTitle />;
+  const words = <CommonPlans plans={opening.common_plans} layout="plain" />;
   const moves = sansFromMoves(opening.moves);
   return (
     <>

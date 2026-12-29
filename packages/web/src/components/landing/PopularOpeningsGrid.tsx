@@ -12,32 +12,19 @@ import { levelPlayers } from '../../lib/lichessExplorer';
 import { levelEcho } from '../../lib/explorerStats';
 
 interface PopularOpeningsGridProps {
-  className?: string;
-  /** The heading and its line; today's page keeps the ones below. */
-  title?: string;
-  subtitle?: string;
-  /** Style words on the cards. */
-  tags?: boolean;
   /** Out of sight, to be come back to: keeps its cards and filters. */
   paused?: boolean;
-  /** Takes a plain click on a card; without it the card goes to its page. */
-  onOpen?: (opening: BrowseItem) => void;
+  /** Takes a plain click on a card; a new tab still gets its page. */
+  onOpen: (opening: BrowseItem) => void;
 }
 
 /**
- * The Discover grid. Items, the result count and the facet counts all come
+ * Every opening, as cards. Items, the result count and the facet counts all come
  * from one /api/openings/browse request, so the number on screen and the cards
  * under it cannot disagree — they used to come from two different fetches
  * (a popular list for the counts, popular-by-eco for the grid).
- *
- * The heading stays "Popular openings": the default sort is most played, so
- * the unfiltered view is exactly that.
  */
 export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
-  className = '',
-  title = 'Popular openings',
-  subtitle = 'The most popular openings for every style of play, from classic variations to hypermodern',
-  tags = true,
   paused = false,
   onOpen,
 }) => {
@@ -84,10 +71,12 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
     : undefined;
 
   return (
-    <section className={`popular-openings-section ${className}`}>
+    <section className="popular-openings-section main-grid">
       <div className="section-header">
-        <h2>{band ? `Popular with ${levelPlayers(band)}` : title}</h2>
-        <p className="section-subtitle">{subtitle}</p>
+        <h2>{band ? `Popular with ${levelPlayers(band)}` : 'All openings'}</h2>
+        <p className="section-subtitle">
+          Every opening on the site. Narrow them down by level, style or family.
+        </p>
       </div>
 
       <div
@@ -116,7 +105,6 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
                 showEco={true}
                 showBoard={true}
                 showStar={true}
-                showTags={tags}
                 isStarred={isSaved(opening.fen)}
                 onStarClick={() =>
                   toggleWithToast({
@@ -128,7 +116,7 @@ export const PopularOpeningsGrid: React.FC<PopularOpeningsGridProps> = ({
                   })
                 }
                 className="opening-grid-item"
-                onOpen={onOpen && (() => onOpen(opening))}
+                onOpen={() => onOpen(opening)}
               />
             ))}
           </div>

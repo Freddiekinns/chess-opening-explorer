@@ -70,30 +70,10 @@ describe('SearchBar Component - Comprehensive Coverage', () => {
     // UX review change 02: search is the only prominent element in the hero.
     // Surprise me used to sit beside the field as a filled button, competing
     // with it; it now lives in the hub and as a quiet link under the hero.
-    it('renders no inline Surprise button on the landing variant', () => {
-      render(<SearchBar {...defaultProps} variant="landing" />);
+    it('renders no inline Surprise button until the field is focused', () => {
+      render(<SearchBar {...defaultProps} />);
 
       expect(screen.queryByRole('button', { name: /surprise me/i })).not.toBeInTheDocument();
-    });
-
-    it('should not render surprise me button for header variant', () => {
-      render(<SearchBar {...defaultProps} variant="header" />);
-
-      expect(screen.queryByText('Surprise me')).not.toBeInTheDocument();
-    });
-
-    it('should show loading state when loading prop is true', () => {
-      render(<SearchBar {...defaultProps} loading={true} />);
-
-      expect(screen.getByPlaceholderText('Loading openings...')).toBeInTheDocument();
-      expect(screen.getByText('⟳')).toBeInTheDocument();
-    });
-
-    it('should disable input when disabled prop is true', () => {
-      render(<SearchBar {...defaultProps} disabled={true} />);
-
-      const input = screen.getByRole('textbox');
-      expect(input).toBeDisabled();
     });
   });
 
@@ -420,7 +400,7 @@ describe('SearchBar Component - Comprehensive Coverage', () => {
     // until you had typed two characters.
     it('opens the search hub when the landing field is focused', async () => {
       const user = userEvent.setup();
-      render(<SearchBar {...defaultProps} variant="landing" onSurprise={vi.fn()} />);
+      render(<SearchBar {...defaultProps} onSurprise={vi.fn()} />);
 
       expect(screen.queryByRole('button', { name: /surprise me/i })).not.toBeInTheDocument();
 
@@ -432,7 +412,7 @@ describe('SearchBar Component - Comprehensive Coverage', () => {
     it('routes the hub Surprise me to the caller, not to loaded openings', async () => {
       const user = userEvent.setup();
       const onSurprise = vi.fn();
-      render(<SearchBar {...defaultProps} variant="landing" onSurprise={onSurprise} />);
+      render(<SearchBar {...defaultProps} onSurprise={onSurprise} />);
 
       await user.click(screen.getByRole('textbox'));
       await user.click(screen.getByRole('button', { name: /surprise me/i }));
@@ -445,7 +425,7 @@ describe('SearchBar Component - Comprehensive Coverage', () => {
 
     it('replaces the hub with results once a query is typed', async () => {
       const user = userEvent.setup();
-      render(<SearchBar {...defaultProps} variant="landing" onSurprise={vi.fn()} />);
+      render(<SearchBar {...defaultProps} onSurprise={vi.fn()} />);
 
       const input = screen.getByRole('textbox');
       await user.click(input);
@@ -463,7 +443,7 @@ describe('SearchBar Component - Comprehensive Coverage', () => {
     it('keeps Surprise me reachable while typing', async () => {
       const user = userEvent.setup();
       const onSurprise = vi.fn();
-      render(<SearchBar {...defaultProps} variant="landing" onSurprise={onSurprise} />);
+      render(<SearchBar {...defaultProps} onSurprise={onSurprise} />);
 
       const input = screen.getByRole('textbox');
       await user.type(input, 'king');
@@ -486,7 +466,7 @@ describe('SearchBar Component - Comprehensive Coverage', () => {
       mockFetch.mockImplementation(
         respond({ ok: true, json: () => Promise.resolve({ success: true, data: single }) }, single)
       );
-      render(<SearchBar {...defaultProps} variant="landing" onSurprise={onSurprise} />);
+      render(<SearchBar {...defaultProps} onSurprise={onSurprise} />);
 
       const input = screen.getByRole('textbox');
       await user.type(input, 'king');

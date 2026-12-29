@@ -19,7 +19,7 @@ vi.setConfig({ testTimeout: 15000 });
 const renderGrid = (initialEntry = '/') =>
   render(
     <MemoryRouter initialEntries={[initialEntry]}>
-      <PopularOpeningsGrid />
+      <PopularOpeningsGrid onOpen={() => {}} />
     </MemoryRouter>
   );
 
@@ -100,11 +100,7 @@ describe('PopularOpeningsGrid', () => {
     expect(
       await screen.findByRole('heading', { name: 'Popular with intermediate players' })
     ).toBeInTheDocument();
-    expect(
-      screen.getByText(
-        'The most popular openings for every style of play, from classic variations to hypermodern'
-      )
-    ).toBeInTheDocument();
+    expect(screen.getByText(/Every opening on the site/)).toBeInTheDocument();
     expect(await screen.findAllByText('1K games')).toHaveLength(2);
     expect(screen.queryByText(/games at/)).toBeNull();
   });
@@ -120,7 +116,7 @@ describe('PopularOpeningsGrid', () => {
 
   it('keeps the plain heading with no level saved', async () => {
     renderGrid();
-    expect(await screen.findByRole('heading', { name: 'Popular openings' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'All openings' })).toBeInTheDocument();
     expect(await screen.findAllByText('1K games')).toHaveLength(2);
   });
 

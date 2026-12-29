@@ -50,7 +50,7 @@ async function draw(root: string) {
     root,
     configFile: false,
     logLevel: 'error',
-    define: { __HOME_BOARD__: 'true', 'process.env.NODE_ENV': '"production"' },
+    define: { 'process.env.NODE_ENV': '"production"' },
     plugins: [
       {
         name: 'home-shell-stubs',
@@ -84,7 +84,7 @@ async function draw(root: string) {
   const page = globalThis as Record<string, unknown>;
   const before = { window: page.window, localStorage: page.localStorage };
   page.window = {
-    location: { search: '?lab=home', hash: '', hostname: '', origin: '' },
+    location: { search: '', hash: '', hostname: '', origin: '' },
     matchMedia: (query: string) => ({ matches: phone && query === MOBILE_QUERY }),
   };
   try {

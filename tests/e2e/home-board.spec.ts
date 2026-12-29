@@ -2,17 +2,17 @@ import { expect, test, type Page } from '@playwright/test';
 import { mockApiRoutes } from './utils/mockApi';
 
 /**
- * The home page and every opening's, as one board (`homeSwitch.ts`): what only a real browser shows, which
+ * The home page and every opening's, as one board: what only a real browser shows, which
  * is layout, scrolling, history and touch. The logic is in BoardHomePage.test.
  */
-const HOME = '/?lab=home';
+const HOME = '/';
 /** The one to play on. A phone has another further down, for its plans. */
 const board = (page: Page) => page.getByTestId('explorer-board').first();
 const opening = (page: Page, name: string) =>
   page.getByRole('heading', { level: 1, name, exact: true });
 /** Vienna Gambit: a name in two halves, plans, videos and plenty of replies. */
 const VIENNA = 'rnbqkb1r/pppp1ppp/5n2/4p3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq - 0 3';
-const at = (fen: string, hash = '') => `/opening/${encodeURIComponent(fen)}?lab=home${hash}`;
+const at = (fen: string, hash = '') => `/opening/${encodeURIComponent(fen)}${hash}`;
 const navigation = (page: Page) =>
   page.getByRole('navigation').filter({ hasText: 'Analyse' }).last();
 const share = async (page: Page) => {

@@ -1,8 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
-import { beforeEach, expect, it, vi } from 'vitest';
-
-vi.mock('../../lib/homeSwitch', () => ({ HOME_BOARD_ON: true, homeBoard: true, labSearch: '' }));
+import { beforeEach, expect, it } from 'vitest';
 
 import RepertoirePage from '../RepertoirePage';
 

@@ -11,7 +11,7 @@ import { AppErrorBoundary } from './components/shared/AppErrorBoundary';
 import { trackEvent, withoutUsernameInUrl } from './lib/analytics';
 import type { LineState } from './hooks/useBoardLine';
 import { isExplorerStep } from './lib/openingBook';
-import { AnalyseGamesPage, LandingPage, OpeningDetailPage, RepertoirePage } from './pages';
+import { AnalyseGamesPage, BoardHomePage, RepertoirePage } from './pages';
 
 /** SPA navigation keeps the previous page's scroll offset — reset to the top
  *  whenever the route changes so every page opens at its heading. */
@@ -35,7 +35,7 @@ const RouteFallback = () => (
  *  compile. The catch-all and the opening route are not static pages and are
  *  declared separately below. */
 const STATIC_ROUTE_ELEMENTS: Record<StaticRoute, ReactElement> = {
-  '/': <LandingPage />,
+  '/': <BoardHomePage />,
   '/analyse': <AnalyseGamesPage />,
   '/repertoire': <RepertoirePage />,
 };
@@ -62,8 +62,8 @@ function App() {
               {STATIC_ROUTES.map((path) => (
                 <Route key={path} path={path} element={STATIC_ROUTE_ELEMENTS[path]} />
               ))}
-              <Route path="/opening/:fen" element={<OpeningDetailPage />} />
-              <Route path="*" element={<LandingPage />} />
+              <Route path="/opening/:fen" element={<BoardHomePage />} />
+              <Route path="*" element={<BoardHomePage />} />
             </Routes>
           </Suspense>
         </AppErrorBoundary>

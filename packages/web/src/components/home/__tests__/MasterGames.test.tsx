@@ -2,7 +2,7 @@ import { describe, expect, test, vi, beforeEach } from 'vitest';
 import { act, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
-import MasterGamesCard from '../MasterGamesCard';
+import MasterGames from '../MasterGames';
 import type { ExplorerResult, ExplorerTopGame } from '../../../lib/lichessExplorer';
 
 vi.mock('../../../lib/analytics', () => ({ trackEvent: vi.fn() }));
@@ -49,24 +49,24 @@ beforeEach(() => {
   fetchExplorerMock.mockReset();
 });
 
-describe('MasterGamesCard', () => {
+describe('MasterGames', () => {
   test('always asks the masters DB, whatever level the page is on', async () => {
     fetchExplorerMock.mockResolvedValue(masters([game('g1', 'Tal', 'Botvinnik', 2700)]));
-    render(<MasterGamesCard fen={FEN} />);
+    render(<MasterGames fen={FEN} />);
     await waitFor(() => expect(fetchExplorerMock).toHaveBeenCalledWith(FEN, 'masters'));
     expect(fetchExplorerMock).toHaveBeenCalledTimes(1);
   });
 
   test('states its source without inventing a rating floor', async () => {
     fetchExplorerMock.mockResolvedValue(masters([game('g1', 'Tal', 'Botvinnik', 2700)]));
-    render(<MasterGamesCard fen={FEN} />);
+    render(<MasterGames fen={FEN} />);
     expect(await screen.findByText('Over-the-board masters')).toBeInTheDocument();
     expect(screen.queryByText(/2,?400/)).toBeNull();
   });
 
   test('links each game to Lichess with its result and year', async () => {
     fetchExplorerMock.mockResolvedValue(masters([game('g1', 'Tal', 'Botvinnik', 2700)]));
-    render(<MasterGamesCard fen={FEN} />);
+    render(<MasterGames fen={FEN} />);
 
     const link = await screen.findByRole('link', { name: /Tal – Botvinnik/ });
     expect(link).toHaveAttribute('href', 'https://lichess.org/g1');
@@ -76,52 +76,39 @@ describe('MasterGamesCard', () => {
   test('collapses to three and names the payload of the reveal', async () => {
     const user = userEvent.setup();
     fetchExplorerMock.mockResolvedValue(masters(FIVE));
-    render(<MasterGamesCard fen={FEN} />);
+    render(<MasterGames fen={FEN} />);
 
     await screen.findByRole('link', { name: /A1/ });
     expect(screen.queryByRole('link', { name: /A4/ })).toBeNull();
 
-    await user.click(screen.getByRole('button', { name: 'Show 2 more games' }));
+    await user.click(screen.getByRole('button', { name: /2 more/ }));
     expect(screen.getByRole('link', { name: /A4/ })).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'Show fewer' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /fewer|less/i })).toBeInTheDocument();
   });
 
   test('omits the reveal when everything already fits', async () => {
     fetchExplorerMock.mockResolvedValue(masters(FIVE.slice(0, 3)));
-    render(<MasterGamesCard fen={FEN} />);
+    render(<MasterGames fen={FEN} />);
     await screen.findByRole('link', { name: /A3/ });
     expect(screen.queryByRole('button', { name: /Show/ })).toBeNull();
   });
 
-  test('renders no card at all when the position has no master games', async () => {
+  test('says so when there are none, and when it could not ask', async () => {
+    fetchExplorerMock.mockResolvedValueOnce(masters([]));
+    const { unmount } = render(<MasterGames fen={FEN} />);
+    expect(await screen.findByText(/No master games found/)).toBeInTheDocument();
+    unmount();
+
+    fetchExplorerMock.mockRejectedValueOnce(new Error('boom'));
+    render(<MasterGames fen={FEN} />);
+    expect(await screen.findByText(/Master games didn’t load/)).toBeInTheDocument();
+  });
+
+  test('a phone’s section is left out when there are none', async () => {
     fetchExplorerMock.mockResolvedValue(masters([]));
-    render(<MasterGamesCard fen={FEN} />);
+    render(<MasterGames fen={FEN} section />);
     await waitFor(() => expect(fetchExplorerMock).toHaveBeenCalled());
-    expect(screen.queryByText('Master games')).toBeNull();
-    expect(screen.queryByRole('link')).toBeNull();
-  });
-
-  test('renders no card when the masters fetch fails', async () => {
-    fetchExplorerMock.mockRejectedValue(new Error('boom'));
-    render(<MasterGamesCard fen={FEN} />);
-    await waitFor(() => expect(fetchExplorerMock).toHaveBeenCalled());
-    expect(screen.queryByText('Master games')).toBeNull();
-    expect(screen.queryByRole('link')).toBeNull();
-  });
-
-  test('the accordion variant is collapsed, counted, and expands to the full list', async () => {
-    const user = userEvent.setup();
-    fetchExplorerMock.mockResolvedValue(masters(FIVE));
-    render(<MasterGamesCard fen={FEN} variant="accordion" />);
-
-    const header = await screen.findByRole('button', { name: /Master games/ });
-    expect(header).toHaveTextContent('(5)');
-    expect(header).toHaveAttribute('aria-expanded', 'false');
-    expect(screen.queryByRole('link', { name: /A1/ })).toBeNull();
-
-    await user.click(header);
-    expect(screen.getByRole('link', { name: /A1/ })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /A5/ })).toBeInTheDocument();
+    expect(screen.queryByText('Example master games')).toBeNull();
   });
 
   // jsdom has no IntersectionObserver, so every test above takes the
@@ -144,7 +131,7 @@ describe('MasterGamesCard', () => {
     fetchExplorerMock.mockResolvedValue(masters([game('g1', 'Tal', 'Botvinnik', 2700)]));
 
     try {
-      render(<MasterGamesCard fen={FEN} />);
+      render(<MasterGames fen={FEN} />);
 
       // Nothing fetched until the sentinel is seen.
       expect(fetchExplorerMock).not.toHaveBeenCalled();
@@ -164,11 +151,11 @@ describe('MasterGamesCard', () => {
 
   test('drops the previous position’s games when the fen changes', async () => {
     fetchExplorerMock.mockResolvedValue(masters([game('g1', 'Tal', 'Botvinnik', 2700)]));
-    const { rerender } = render(<MasterGamesCard fen={FEN} />);
+    const { rerender } = render(<MasterGames fen={FEN} />);
     await screen.findByRole('link', { name: /Tal/ });
 
     fetchExplorerMock.mockResolvedValue(masters([game('g9', 'Kramnik', 'Leko', 2750)]));
-    rerender(<MasterGamesCard fen="8/8/8/8/8/8/8/K6k w - - 0 1" />);
+    rerender(<MasterGames fen="8/8/8/8/8/8/8/K6k w - - 0 1" />);
 
     expect(await screen.findByRole('link', { name: /Kramnik/ })).toBeInTheDocument();
     expect(screen.queryByRole('link', { name: /Tal/ })).toBeNull();

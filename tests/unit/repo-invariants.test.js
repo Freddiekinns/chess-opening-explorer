@@ -146,7 +146,7 @@ describe('every response carries the standard security headers', () => {
   // Each origin is checked against the file that uses it, so moving a host in
   // the code without the policy fails here, not in a visitor's console.
   test.each([
-    ['frame-src', 'https://www.youtube-nocookie.com', 'components/detail/VideoGallery.tsx'],
+    ['frame-src', 'https://www.youtube-nocookie.com', 'components/home/VideoPlayer.tsx'],
     ['connect-src', 'https://eu.i.posthog.com', 'lib/analytics.ts'],
   ])('%s allows %s', (directive, origin, file) => {
     expect(read(`packages/web/src/${file}`)).toContain(origin);

@@ -1,13 +1,12 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { firstLoad } from './vite-plugins/firstLoad';
-import { homeBoard, homeBoardOn } from './vite-plugins/homeBoard';
+import { homeBoard } from './vite-plugins/homeBoard';
 import { staticData } from './vite-plugins/staticData';
 
 // https://vitejs.dev/config/
-export default defineConfig(({ command }) => ({
+export default defineConfig({
   plugins: [react(), firstLoad(), homeBoard(), staticData()],
-  define: { __HOME_BOARD__: JSON.stringify(command === 'serve' || homeBoardOn()) },
   server: {
     port: 3000,
     host: true,
@@ -44,7 +43,7 @@ export default defineConfig(({ command }) => ({
             // first move, and never the board below.
             { name: 'chess', test: /[\\/]node_modules[\\/]chess\.js[\\/]/ },
             {
-              // Only the opening page and practice draw with it (MiniBoard
+              // Only practice draws with it (MiniBoard
               // thumbnails use vendored SVGs, not this chunk).
               name: 'chessboard',
               test: /[\\/]node_modules[\\/]react-chessboard[\\/]/,
@@ -77,4 +76,4 @@ export default defineConfig(({ command }) => ({
       },
     },
   },
-}));
+});

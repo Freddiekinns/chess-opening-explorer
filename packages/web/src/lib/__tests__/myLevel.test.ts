@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, vi } from 'vitest';
-import { getMyLevel, setMyLevel, clearMyLevel } from '../myLevel';
+import { getMyLevel, setMyLevel } from '../myLevel';
 
 describe('myLevel preference', () => {
   beforeEach(() => {
@@ -13,12 +13,6 @@ describe('myLevel preference', () => {
   it('round-trips a band id', () => {
     setMyLevel('1400');
     expect(getMyLevel()).toBe('1400');
-  });
-
-  it('clears the preference', () => {
-    setMyLevel('2200');
-    clearMyLevel();
-    expect(getMyLevel()).toBeNull();
   });
 
   it('keeps the level for this page when storage is blocked', () => {

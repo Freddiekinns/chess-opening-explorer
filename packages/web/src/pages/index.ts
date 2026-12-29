@@ -1,29 +1,21 @@
 import { loadFirstBrowse } from '../lib/firstBrowse';
 import { positionKey } from '../lib/boardLine';
-import { homeBoard } from '../lib/homeSwitch';
 import { pageComponent } from '../lib/pageComponent';
-import { prefetchOpeningPage } from '../lib/openingPage';
 import { routeFor, type PreloadRoute } from '../lib/routePreloads';
 
-// Route-level code splitting: each page loads on demand, so the landing
-// bundle no longer carries the Analyse page or the detail page's chess stack
-// (chess.js + react-chessboard live in their own chunk — see vite.config).
-export const LandingPage = pageComponent(() =>
-  // The constant first: a build without the page drops its import.
-  __HOME_BOARD__ && homeBoard ? import('./BoardHomePage') : import('./LandingPage')
-);
+// Route-level code splitting: each page loads on demand.
+
+/** The home page and every opening: one component, so that playing into an
+ *  opening, or going Back from one, keeps the board and the home page mounted. */
+export const BoardHomePage = pageComponent(() => import('./BoardHomePage'));
 export const AnalyseGamesPage = pageComponent(() => import('./AnalyseGamesPage'));
-// The same component as the home page where the board is on, so that playing into
-// an opening, or going Back from one, keeps the board and the home page mounted.
-export const OpeningDetailPage =
-  __HOME_BOARD__ && homeBoard ? LandingPage : pageComponent(() => import('./OpeningDetailPage'));
 export const RepertoirePage = pageComponent(() => import('./RepertoirePage'));
 
 const PAGES = {
-  landing: LandingPage,
+  landing: BoardHomePage,
   analyse: AnalyseGamesPage,
   repertoire: RepertoirePage,
-  opening: OpeningDetailPage,
+  opening: BoardHomePage,
 };
 
 /** Never rejects: a chunk that fails here is asked for again by the page
@@ -43,13 +35,10 @@ function firstData(route: PreloadRoute, pathname: string): Promise<unknown> | nu
   if (route === 'landing') return loadFirstBrowse();
   if (route !== 'opening') return null;
   try {
-    const fen = decodeURIComponent(pathname.slice('/opening/'.length));
-    if (__HOME_BOARD__ && homeBoard) {
-      return import('../lib/boardPosition')
-        .then(({ fetchPosition }) => fetchPosition(positionKey(fen)))
-        .catch(() => null); // The page asks again, and says so if it can't have it.
-    }
-    return prefetchOpeningPage(fen);
+    const key = positionKey(decodeURIComponent(pathname.slice('/opening/'.length)));
+    return import('../lib/boardPosition')
+      .then(({ fetchPosition }) => fetchPosition(key))
+      .catch(() => null); // The page asks again, and says so if it can't have it.
   } catch {
     return null; // Malformed encoding: the page says so itself.
   }

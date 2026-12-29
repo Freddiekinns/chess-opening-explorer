@@ -96,14 +96,6 @@ const testStudies = [
   },
 ];
 
-const testStats = {
-  games_analyzed: 250000,
-  white_win_rate: 0.45,
-  draw_rate: 0.3,
-  black_win_rate: 0.25,
-  avg_rating: 2200,
-};
-
 const personalGamesByPlatform: Record<string, string[]> = {
   'chess.com': ['1. e4 c5 2. Nf3 d6', '1. e4 e6 2. d4 d5'],
   lichess: ['1. d4 d5 2. c4', '1. e4 c5 2. Nf3 d6'],
@@ -163,101 +155,7 @@ function fulfillJson(route: Route, payload: unknown, status = 200) {
   });
 }
 
-export interface MockOptions {
-  /** Number of related sibling openings to generate (default: 1) */
-  relatedSiblingCount?: number;
-}
-
-/**
- * Build related openings data with a configurable number of siblings.
- * More siblings = more content, useful for overflow regression tests.
- */
-function buildRelatedData(siblingCount: number) {
-  const siblings = [
-    {
-      fen: testOpenings[1].fen,
-      name: 'Sicilian Defense: Alapin',
-      eco: 'B22',
-      moves: '1. e4 c5 2. c3',
-      isEcoRoot: false,
-      games_analyzed: 42000,
-      complexity: 'Intermediate',
-    },
-  ];
-
-  // Generate additional siblings with long realistic names
-  const extraNames = [
-    'Sicilian Defense: Najdorf, English Attack, 6.Be3 e5 7.Nb3',
-    'Sicilian Defense: Scheveningen, Keres Attack, 6.g4',
-    'Sicilian Defense: Dragon, Yugoslav Attack, 9.Bc4',
-    'Sicilian Defense: Sveshnikov, 7.Bg5 a6 8.Na3',
-    'Sicilian Defense: Kalashnikov, 5.Nb5 d6',
-  ];
-
-  for (let i = 0; i < Math.min(siblingCount - 1, extraNames.length); i++) {
-    siblings.push({
-      fen: `rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 ${i + 10}`,
-      name: extraNames[i],
-      eco: 'B50',
-      moves: `1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 ${i + 5}. Nc3`,
-      isEcoRoot: false,
-      games_analyzed: 30000 - i * 5000,
-      complexity: 'Advanced',
-    });
-  }
-
-  return {
-    current: {
-      fen: testOpenings[0].fen,
-      name: testOpenings[0].name,
-      eco: testOpenings[0].eco,
-      moves: testOpenings[0].moves,
-      isEcoRoot: false,
-      games_analyzed: 120000,
-    },
-    ecoCode: 'B50',
-    mainline: {
-      fen: testOpenings[0].fen,
-      name: 'Sicilian Defense: Main Line',
-      eco: 'B50',
-      moves: testOpenings[0].moves,
-      isEcoRoot: true,
-      games_analyzed: 150000,
-    },
-    siblings,
-    counts: { siblings: siblings.length },
-  };
-}
-
-/** Convert related-data entries into the tree-service node shape. */
-function toTreeNode(entry: {
-  fen: string;
-  name: string;
-  eco: string;
-  moves: string;
-  games_analyzed?: number;
-}) {
-  return {
-    fen: entry.fen,
-    name: entry.name,
-    eco: entry.eco,
-    move: entry.moves.split(' ').pop() || '',
-    moves: entry.moves,
-    descendantCount: 0,
-    gamesPlayed: entry.games_analyzed || 0,
-    hasChildren: false,
-  };
-}
-
-export async function mockApiRoutes(page: Page, options: MockOptions = {}) {
-  const { relatedSiblingCount = 1 } = options;
-  const relatedData = buildRelatedData(relatedSiblingCount);
-  const treeContext = {
-    current: toTreeNode(relatedData.current),
-    ancestors: [],
-    siblings: relatedData.siblings.map(toTreeNode),
-    children: [],
-  };
+export async function mockApiRoutes(page: Page) {
   await page.route('**/api/**', async (route) => {
     const url = new URL(route.request().url());
     const path = url.pathname;
@@ -290,7 +188,7 @@ export async function mockApiRoutes(page: Page, options: MockOptions = {}) {
       return fulfillJson(route, { success: true, data: testOpenings[1] });
     }
 
-    // Aggregate detail-page payload (the page's single fetch since P9)
+    // An opening's videos and studies
     if (path.startsWith('/api/openings/page/')) {
       const fen = decodeURIComponent(path.replace('/api/openings/page/', ''));
       const opening = testOpenings.find((entry) => entry.fen === fen);
@@ -301,7 +199,6 @@ export async function mockApiRoutes(page: Page, options: MockOptions = {}) {
         success: true,
         data: {
           opening,
-          stats: testStats,
           videos: testVideos,
           courses: {
             courses: testStudies,
@@ -310,24 +207,6 @@ export async function mockApiRoutes(page: Page, options: MockOptions = {}) {
               chessable: 'https://www.chessable.com',
             },
           },
-          tree: treeContext,
-          // Every Lichess band comes in the page response; the thin ones are null.
-          bands: {
-            all: {
-              totalGames: 5000,
-              white: 2500,
-              draws: 500,
-              black: 2000,
-              averageRating: 1650,
-              topGames: [],
-              moves: [{ san: 'Nf3', games: 3000, whitePct: 50, drawPct: 10, blackPct: 40 }],
-            },
-            u1400: null,
-            1400: null,
-            1800: null,
-            2200: null,
-          },
-          parentBands: null,
         },
       });
     }

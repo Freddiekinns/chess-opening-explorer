@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Video } from '../../../../shared/src/types/video.js';
 import { useGalleryView } from '../../hooks/useGalleryView';
 import { usePlayer } from '../../hooks/usePlayer';
-import { VideoPlayer, VideoTitle, WatchedChip } from '../detail/VideoGallery';
+import { VideoPlayer, VideoTitle, WatchedChip } from './VideoPlayer';
 import { ShowMore } from '../shared/ShowMore';
 import styles from './VideoRows.module.css';
 

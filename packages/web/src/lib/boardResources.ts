@@ -1,10 +1,28 @@
 import type { Video } from '../../../shared/src/types/video.js';
-import type { SearchLinks, Study } from '../components/detail/StudiesGallery';
 import { answerCache } from './answerCache';
 import { positionKey } from './boardLine';
-import { fetchOpeningPage } from './openingPage';
 import { hasStaticData, readStatic } from './staticData';
 import { familyFile, resourceFile, shardOf } from './staticFiles';
+
+// Types matching `courses` in the /api/openings/page/:fen payload (schema v2)
+export interface Study {
+  study_title: string;
+  chapter_title: string;
+  study_url: string;
+  chapter_url: string;
+  author: string;
+  platform: string;
+  likes: number;
+  chapters_matched: number;
+  curated: boolean;
+  match: { score: number; depth: number; reason: 'covers-position' | 'line-context' };
+  discovered_at: string;
+}
+
+export interface SearchLinks {
+  lichess: string;
+  chessable: string;
+}
 
 export interface ShelfSource {
   source: 'position' | 'family' | 'none';
@@ -64,7 +82,7 @@ async function fromFiles(fen: string): Promise<Resources> {
 }
 
 async function fromApi(fen: string): Promise<Resources> {
-  const body = await (await fetchOpeningPage(fen)).json();
+  const body = await (await fetch(`/api/openings/page/${encodeURIComponent(fen)}`)).json();
   if (!body?.success || !Array.isArray(body.data?.videos)) throw new Error('No page');
   return body.data;
 }

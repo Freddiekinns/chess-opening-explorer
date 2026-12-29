@@ -83,9 +83,8 @@ const MAX_ANCESTORS = 3;
 /**
  * The links the pre-rendered page carries.
  *
- * `OpeningNavigator` and `OpeningTree` draw the same links after hydration.
- * Until now that was the *only* place they existed, so a crawler that did not
- * run the JS found 12,106 dead ends and the sitemap was Google's sole route
+ * The page draws the same links after hydration. Until now that was the *only*
+ * place they existed, so a crawler that did not run the JS found 12,106 dead ends and the sitemap was Google's sole route
  * into the corpus.
  *
  * Siblings and children go into one list rather than two, ordered by games:

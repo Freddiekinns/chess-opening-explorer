@@ -9,7 +9,6 @@ import { useOpeningSearch, type SearchResult } from '../../hooks/useOpeningSearc
 import { useOpenOpening, type OpenableOpening } from '../../hooks/useOpenOpening';
 import { fetchRandomOpening } from '../../lib/randomOpening';
 import { trackEvent } from '../../lib/analytics';
-import { homeBoard } from '../../lib/homeSwitch';
 import { queryShape, SEARCH_HINT } from '../../lib/searchQuery';
 import styles from './SearchOverlay.module.css';
 
@@ -107,7 +106,7 @@ export const SearchOverlay: React.FC<SearchOverlayProps> = ({ open, onClose }) =
             onKeyDown={(event) => {
               if (event.key === 'Enter') openFirst(selectResult);
             }}
-            placeholder={homeBoard ? SEARCH_HINT : 'Search openings...'}
+            placeholder={SEARCH_HINT}
             className={styles.input}
           />
         </div>

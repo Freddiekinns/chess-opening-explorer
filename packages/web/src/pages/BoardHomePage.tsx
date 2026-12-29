@@ -53,7 +53,6 @@ import {
 import { fetchResources } from '../lib/boardResources';
 import { replayEarlyInput } from '../lib/earlyInput';
 import { sideOf, type Pick } from '../lib/homePicks';
-import { labSearch } from '../lib/homeSwitch';
 import { rankingBand } from '../lib/lichessExplorer';
 import type { PlanReference } from '../lib/planReferences';
 import { practiceLine } from '../lib/practiceLine';
@@ -102,8 +101,7 @@ function firstMoveSquares(san: string) {
  * opening, and every opening's page, whichever way you came to it. One component
  * for both routes (pages/index.ts), so playing from the first move into the
  * Sicilian and following a link to it end in the same place, and Back finds the
- * home page as it was. Off until `homeSwitch.ts` says otherwise; LandingPage.tsx
- * and OpeningDetailPage.tsx are what visitors see.
+ * home page as it was.
  *
  * Where the board is, is the address: see hooks/useBoardLine.ts.
  */
@@ -277,7 +275,7 @@ const BoardHomePage: React.FC = () => {
   const sharePosition = () => {
     const sans = line.slice(0, ply);
     const at = opening?.fen ?? board.pageFen;
-    const url = new URL(`${at ? openingPath(at) : '/'}${labSearch}`, window.location.origin);
+    const url = new URL(at ? openingPath(at) : '/', window.location.origin);
     url.hash = opening
       ? sharedHash(
           { sans, side, tab: phone ? undefined : tab },
@@ -308,7 +306,7 @@ const BoardHomePage: React.FC = () => {
     if (visited) recordRecentOpening(visited);
   }, [visited]);
 
-  // --- Practice: the opening page's own, on this page's board.
+  // --- Practice, on the page's own board.
   const canPractise = !!opening && sansFromMoves(opening.moves).length >= 2;
   const practising = canPractise && state.practising === true;
   const [practiceSlot, setPracticeSlot] = useState<HTMLElement | null>(null);
@@ -792,14 +790,7 @@ const BoardHomePage: React.FC = () => {
 
       {homeSeen && (
         <section ref={allRef} className={styles.all} hidden={away} onFocus={keepHomeFocus}>
-          <PopularOpeningsGrid
-            className="main-grid"
-            title="All openings"
-            subtitle="Every opening on the site. Narrow them down by level, style or family."
-            tags={false}
-            paused={away}
-            onOpen={(card) => openOpening(card, 'card')}
-          />
+          <PopularOpeningsGrid paused={away} onOpen={(card) => openOpening(card, 'card')} />
         </section>
       )}
 

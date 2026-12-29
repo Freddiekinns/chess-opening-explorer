@@ -7,7 +7,6 @@ import { createRequire } from 'node:module';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 
-vi.mock('../../lib/homeSwitch', () => ({ HOME_BOARD_ON: true, homeBoard: true, labSearch: '' }));
 const practice = vi.fn();
 vi.mock('../../components/detail/PlayThrough', () => ({
   default: (props: Record<string, unknown>) => {

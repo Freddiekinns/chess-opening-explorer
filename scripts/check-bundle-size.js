@@ -22,12 +22,8 @@ const POSTHOG = '../../node_modules/posthog-js/dist/module.slim.js';
 /** The lazy chunks each page fetches on its own, by source path in Vite's
  *  manifest. A lazy chunk that waits for a click does not belong here. */
 const PAGES = {
-  'landing page': ['src/pages/LandingPage.tsx', POSTHOG],
-  'opening page': [
-    'src/pages/OpeningDetailPage.tsx',
-    'src/components/detail/PlayThrough.tsx',
-    POSTHOG,
-  ],
+  'landing page': ['src/pages/BoardHomePage.tsx', POSTHOG],
+  'opening page': ['src/pages/BoardHomePage.tsx', 'src/components/detail/PlayThrough.tsx', POSTHOG],
 };
 
 const kB = (bytes) => `${(bytes / 1000).toFixed(1)} kB`;

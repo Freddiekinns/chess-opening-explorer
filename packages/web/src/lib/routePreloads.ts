@@ -15,8 +15,8 @@ import { positionFile, shardOf } from './staticFiles';
 
 export type PreloadRoute = 'landing' | 'analyse' | 'repertoire' | 'opening';
 export type RoutePreloads = Record<PreloadRoute, string[]> & {
-  /** Where the positions' files are, when the opening page reads those. */
-  positions?: string;
+  /** Where the positions' files are. */
+  positions: string;
 };
 
 const LINKS = /\s*<link [^>]*data-route-preload[^>]*>/g;
@@ -42,10 +42,6 @@ export function routeFor(pathname: string): PreloadRoute {
   return 'landing';
 }
 
-/** Whether this build's opening page is the board's, which looks an opening up by
- *  its board and so describes the record that owns it. */
-export const opensOnBoard = (html: string) => /"positions":/.test(html.match(BLOCK)?.[1] ?? '');
-
 /** `fen` is the opening's, on its own page: what it asks for first depends on
  *  it. HTML without the block (dev, a build that changed shape) comes back as it
  *  was. */
@@ -57,11 +53,7 @@ export function swapRoutePreloads(html: string, pathname: string, fen?: string):
     const preloads = JSON.parse(block[1]) as RoutePreloads;
     const files = [...preloads[routeFor(pathname)]];
     if (fen) {
-      files.push(
-        preloads.positions
-          ? `${preloads.positions}/${positionFile(shardOf(positionKey(fen)))}`
-          : `/api/openings/page/${encodeURIComponent(fen)}`
-      );
+      files.push(`${preloads.positions}/${positionFile(shardOf(positionKey(fen)))}`);
     }
     const links = files.map(preloadLink).join('\n    ');
     return html.replace(LINKS, '').replace('</head>', () => `  ${links}\n  </head>`);

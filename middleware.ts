@@ -7,7 +7,7 @@ import {
   STATIC_ROUTES,
 } from './packages/web/src/lib/siteConfig';
 import { withoutHomeShell } from './packages/web/src/lib/homeShell';
-import { opensOnBoard, swapRoutePreloads } from './packages/web/src/lib/routePreloads';
+import { swapRoutePreloads } from './packages/web/src/lib/routePreloads';
 
 /**
  * [name, eco, moves, description, games, white, draw, black, canonicalFen,
@@ -217,9 +217,9 @@ function buildOpeningBody(entry: SeoEntry, name: string, eco: string): string {
     );
   }
 
-  // The links OpeningNavigator and OpeningTree already draw after hydration, in
-  // the HTML a crawler reads without it. Ancestors use › because they are a
-  // path; related lines use · because they are a set.
+  // The links the page draws after hydration, in the HTML a crawler reads
+  // without it. Ancestors use › because they are a path; related lines use ·
+  // because they are a set.
   parts.push(buildLinkRow('Part of:', ancestors, ' › ', elided === 1));
   parts.push(buildLinkRow('Related lines:', related, ' · '));
 
@@ -294,7 +294,7 @@ function injectIntoHtml(html: string, metaTags: string, body: string): string {
 /**
  * A path that is neither an opening nor a page is not a page.
  *
- * `App.tsx` renders LandingPage for `*`, so without this every typo and every
+ * `App.tsx` renders the home page for `*`, so without this every typo and every
  * stale URL answered 200 with the landing page behind it — Search Console was
  * reporting 42 of them as soft 404s.
  */
@@ -409,7 +409,7 @@ export default async function middleware(request: Request): Promise<Response> {
       const canonical = entry[8];
       // The board's page looks an opening up by its board, so on a second
       // address it draws the record that owns the board. Both must say the same.
-      if (canonical && opensOnBoard(indexHtml)) {
+      if (canonical) {
         const owner = await getSeoEntry(request, canonical);
         if (owner.status === 'found') entry = owner.entry;
       }

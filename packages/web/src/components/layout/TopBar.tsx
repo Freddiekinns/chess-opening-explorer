@@ -9,7 +9,6 @@ import { useOpeningSearch, type SearchResult } from '../../hooks/useOpeningSearc
 import { useOpenOpening } from '../../hooks/useOpenOpening';
 import { useIsMobile } from '../../hooks/useMediaQuery';
 import { decodeLine, isBoardAtStart } from '../../lib/boardLine';
-import { homeBoard } from '../../lib/homeSwitch';
 import { fetchRandomOpening } from '../../lib/randomOpening';
 import { trackEvent } from '../../lib/analytics';
 import { queryShape } from '../../lib/searchQuery';
@@ -17,7 +16,7 @@ import { SearchScope } from '../shared/SearchScope';
 import styles from './TopBar.module.css';
 
 const navItems = [
-  { to: '/', label: homeBoard ? 'Explore' : 'Discover' },
+  { to: '/', label: 'Explore' },
   { to: '/analyse', label: 'Analyse' },
 ];
 
@@ -25,8 +24,8 @@ export default function TopBar() {
   const location = useLocation();
   const isDetailPage = location.pathname.startsWith('/opening/');
 
-  // "Discover" should be active on "/" AND on "/opening/*" detail pages
-  const isDiscoverActive = (navTo: string, routerIsActive: boolean) => {
+  // "Explore" should be active on "/" AND on "/opening/*" detail pages
+  const isExploreActive = (navTo: string, routerIsActive: boolean) => {
     if (navTo === '/') return routerIsActive || isDetailPage;
     return routerIsActive;
   };
@@ -56,7 +55,7 @@ export default function TopBar() {
             to={to}
             end
             className={({ isActive }) =>
-              `${styles.navItem} ${isDiscoverActive(to, isActive) ? styles.navItemActive : ''}`
+              `${styles.navItem} ${isExploreActive(to, isActive) ? styles.navItemActive : ''}`
             }
           >
             {label}
@@ -100,10 +99,10 @@ function TopBarSearch() {
   // reach: scrolled past, or gone because the board has the screen.
   const { pathname, hash } = useLocation();
   const phone = useIsMobile();
-  const onBoardHome = homeBoard && pathname === '/';
-  const onBoard = onBoardHome || (homeBoard && pathname.startsWith('/opening/'));
+  const onHome = pathname === '/';
+  const onBoard = onHome || pathname.startsWith('/opening/');
   const pageHasSearch =
-    onBoardHome && decodeLine(hash).sans.length === 0 && !(phone && isBoardAtStart(hash));
+    onHome && decodeLine(hash).sans.length === 0 && !(phone && isBoardAtStart(hash));
   const [scrolledPast, setScrolledPast] = useState(false);
   useEffect(() => {
     if (!pageHasSearch) return;

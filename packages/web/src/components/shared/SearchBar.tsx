@@ -12,16 +12,11 @@ import { queryShape } from '../../lib/searchQuery';
 export type { Opening };
 
 interface SearchBarProps {
-  variant?: 'landing' | 'header' | 'inline';
   onSelect: (opening: Opening) => void;
   placeholder?: string;
-  autoFocus?: boolean;
-  disabled?: boolean;
-  loading?: boolean;
-  className?: string;
   /**
-   * Landing variant only. Supplied, the focused field opens the search hub
-   * and this backs its Surprise me row. The caller owns the randomisation
+   * Supplied, the focused field opens the search hub and this backs its
+   * Surprise me row. The caller owns the randomisation
    * because it can reach the whole corpus; this component only ever holds
    * the first slice of the search index.
    */
@@ -40,13 +35,8 @@ interface SearchBarProps {
 const DEFAULT_PLACEHOLDER = "Try: Sicilian, d4, QGD, B90, or 'aggressive openings'";
 
 export const SearchBar: React.FC<SearchBarProps> = ({
-  variant = 'landing',
   onSelect,
   placeholder = DEFAULT_PLACEHOLDER,
-  autoFocus = false,
-  disabled = false,
-  loading = false,
-  className = '',
   onSurprise,
   onActivate,
 }) => {
@@ -159,16 +149,16 @@ export const SearchBar: React.FC<SearchBarProps> = ({
 
   // Change 02: focusing the hero field opens the hub. Before typing, this
   // field showed nothing at all — the same gap the mobile overlay had fixed.
-  const showHub = variant === 'landing' && isFocused && !hasQuery;
+  const showHub = isFocused && !hasQuery;
 
   return (
-    <div className={`search-bar-container ${variant} ${className}`}>
+    <div className="search-bar-container landing">
       <div className="search-input-wrapper">
         <input
           ref={searchRef}
           type="text"
           className="search-input-field"
-          placeholder={loading ? 'Loading openings...' : placeholder}
+          placeholder={placeholder}
           value={query}
           onChange={handleInputChange}
           onKeyDown={handleKeyDown}
@@ -179,15 +169,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
              announce itself, it just is not where the typing happens. iOS
              raises no keyboard for a readOnly input, so the handoff is clean. */
           readOnly={Boolean(onActivate)}
-          disabled={disabled || loading}
-          autoFocus={autoFocus}
         />
-
-        {loading && (
-          <div className="loading-indicator">
-            <span className="loading-spinner">⟳</span>
-          </div>
-        )}
 
         {showHub && onSurprise && (
           // The blur handler tears the dropdown down after 150ms and hub rows

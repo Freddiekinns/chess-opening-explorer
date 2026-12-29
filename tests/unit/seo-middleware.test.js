@@ -383,7 +383,7 @@ describe('SEO middleware — shard failure must fail open', () => {
 });
 
 describe('SEO middleware — agrees with the React page', () => {
-  // React 19 hoists OpeningDetailPage's <meta> into <head> beside the one the
+  // React 19 hoists the page's <meta> into <head> beside the one the
   // middleware wrote, so the two descriptions have to be the same string.
   const { buildOpeningDescription } = loadSiteConfig();
 
@@ -401,16 +401,7 @@ describe('SEO middleware — agrees with the React page', () => {
     );
   });
 
-  it('emits exactly one canonical, because the page no longer renders one', async () => {
-    const page = fs.readFileSync(
-      path.join(ROOT, 'packages', 'web', 'src', 'pages', 'OpeningDetailPage.tsx'),
-      'utf-8'
-    );
-    expect(page).not.toMatch(/rel="canonical"/);
-    expect(page).not.toMatch(/property="og:url"/);
-  });
-
-  it('nor does the page the board is on, which is the home page as well', async () => {
+  it('emits exactly one canonical, because the page renders none', async () => {
     const page = fs.readFileSync(
       path.join(ROOT, 'packages', 'web', 'src', 'pages', 'BoardHomePage.tsx'),
       'utf-8'
@@ -441,7 +432,7 @@ describe('SEO middleware — untouched routes', () => {
 
 describe('SEO middleware — paths that are not pages', () => {
   /**
-   * App.tsx renders LandingPage for `*`, so before this branch every typo and
+   * App.tsx renders the home page for `*`, so before this branch every typo and
    * every stale URL answered 200 with the landing page behind it. Search
    * Console was reporting 42 of them as soft 404s.
    */
@@ -594,6 +585,7 @@ describe('SEO middleware — route preloads', () => {
     analyse: ['/assets/A.js'],
     repertoire: ['/assets/R.js'],
     opening: ['/assets/O.js'],
+    positions: '/assets/data-abc',
   };
 
   // What vite-plugins/firstLoad.ts writes; the source index.html has neither.
@@ -613,26 +605,17 @@ describe('SEO middleware — route preloads', () => {
     expect(html).not.toContain(link('/assets/L.js'));
   });
 
-  it('asks for an opening’s data at the URL the page will fetch', async () => {
+  it('asks for an opening’s position, from the file its page reads', async () => {
     const html = await (await get(openingUrl(AMAR_FEN))).text();
     expect(html).toContain(link('/assets/O.js'));
     expect(html).toContain(
-      `<link rel="preload" as="fetch" crossorigin href="/api/openings/page/${encodeURIComponent(AMAR_FEN)}" data-route-preload>`
+      '<link rel="preload" as="fetch" crossorigin href="/assets/data-abc/board/positions/'
     );
   });
 
   // The board's page looks an opening up by its board, so it describes the
   // record that owns it. React adds its description beside this one.
   it('describes a second address as the page there will', async () => {
-    const own = await (await get(openingUrl(RENAMED_FEN))).text();
-    expect(own).toContain('<title>Paris Opening');
-    expect(own).toContain('The other record of this board.');
-
-    middleware = loadMiddleware();
-    indexHtml = indexHtml.replace(
-      JSON.stringify(files),
-      JSON.stringify({ ...files, positions: '/assets/data-abc' })
-    );
     const board = await (await get(openingUrl(RENAMED_FEN))).text();
     expect(board).toContain('<title>Amar Opening');
     expect(board).toContain('The Amar Opening is a highly unorthodox');
@@ -644,7 +627,7 @@ describe('SEO middleware — route preloads', () => {
   it('asks for no data on an opening that does not exist', async () => {
     const res = await get(openingUrl('8/8/8/8/8/8/8/8 w - - 0 1'));
     expect(res.status).toBe(404);
-    expect(await res.text()).not.toContain('/api/openings/page/');
+    expect(await res.text()).not.toContain('/board/positions/');
   });
 });
 

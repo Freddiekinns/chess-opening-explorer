@@ -630,6 +630,14 @@ textarea {
 /* =================
    CARD WITH BOARD
    ================= */
+.card-header .title-subsection {
+  flex: 1;
+  margin: 0;
+  line-height: var(--line-height-snug);
+  /* One step below the 24px section heading above the grid, not equal to it. */
+  font-size: var(--text-xl);
+}
+
 .opening-card.has-board {
   padding: 0;
   min-height: auto;
@@ -663,6 +671,11 @@ textarea {
   padding: var(--space-3) var(--space-4) 0;
   min-height: auto;
   margin-bottom: var(--space-1);
+}
+
+.opening-card.has-board .card-header .title-subsection {
+  min-height: calc(2 * 1.3em);
+  line-height: 1.3;
 }
 
 /* The clamp is on the name alone, so a qualifier below it is never clipped:
@@ -1046,6 +1059,14 @@ textarea {
   margin: 0 0 var(--space-4) 0;
 }
 
+.title-subsection {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin: 0 0 var(--space-4) 0;
+  color: var(--color-text-primary);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
 .section-subtitle {
   color: var(--color-text-secondary);
   font-size: var(--text-lg); /* lead text: a step below the card titles */
@@ -1135,6 +1156,26 @@ textarea {
 /* =================
    UTILITY CLASSES
    ================= */
+
+.error-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.back-link {
+  color: var(--color-brand-orange);
+  text-decoration: none;
+  margin-top: var(--space-4);
+}
+
+.back-link:hover {
+  color: var(--color-brand-orange-hover);
+}
 
 .loading-spinner {
   display: inline-block;
@@ -1261,6 +1302,12 @@ textarea {
     padding: 0;
     min-height: auto;
     margin-bottom: 0;
+  }
+
+  .opening-card.has-board .card-header .title-subsection {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    min-height: auto;
   }
 
   .opening-card.has-board .card-meta-row {

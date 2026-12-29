@@ -80,6 +80,36 @@ test.describe('desktop', () => {
     await expect(bar.getByText('French Defense').first()).toBeVisible();
   });
 
+  // Owner, 2026-12-29: with something saved, everything on that tab sat higher.
+  test('nothing moves between your repertoire and the kinds of opening', async ({ page }) => {
+    await page.addInitScript(() => {
+      const saved = ['Sicilian Defense: Najdorf Variation', 'French Defense'].map((name, n) => ({
+        fen: `rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 ${n + 2}`,
+        name,
+        eco: 'C00',
+        moves: '1. e4 e6',
+        savedAt: n,
+      }));
+      localStorage.setItem('chess-repertoire', JSON.stringify(saved));
+    });
+    const tops = async (tab: string) => {
+      await page.getByRole('button', { name: tab, exact: true }).click();
+      const shown = page.getByRole('region', { name: tab, exact: true });
+      const at = [
+        page.getByRole('button', { name: tab, exact: true }),
+        shown.locator('a > div').first(),
+        page.getByRole('button', { name: /^Browse all/ }),
+      ];
+      return Promise.all(at.map(async (it) => Math.round((await it.boundingBox())!.y)));
+    };
+    for (const width of [1440, 1024]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(HOME);
+      const kind = await tops('Classical');
+      expect(await tops('Your repertoire')).toEqual(kind);
+    }
+  });
+
   test('saying an opening is saved leaves Practice clear', async ({ page }) => {
     await page.goto(at(VIENNA));
     const practise = page.getByRole('button', { name: 'Practice', exact: true });

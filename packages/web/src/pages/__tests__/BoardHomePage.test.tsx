@@ -344,6 +344,18 @@ describe('an opening on the board', () => {
     );
   });
 
+  it('lays saved openings out as it does every kind', async () => {
+    const router = visit('/#e4-c5-black');
+    fireEvent.click(await screen.findByRole('button', { name: 'Save to repertoire' }));
+    await router.navigate('/');
+    expect(await screen.findByRole('heading', { name: 'Your saved openings' })).toBeVisible();
+    const saved = screen.getByRole('region', { name: 'Your repertoire' });
+    expect(within(saved).getByText('Pick up where you left off.')).toBeVisible();
+    expect(within(saved).getByText('Playing Black')).toBeVisible();
+    fireEvent.click(screen.getByRole('button', { name: 'Classical' }));
+    expect(screen.getByRole('heading', { name: 'First openings to try' })).toBeVisible();
+  });
+
   it('knows a saved opening by its board, whatever its move counters', async () => {
     // Saved from its own page; the board shows the page that owns this position.
     const entry = {

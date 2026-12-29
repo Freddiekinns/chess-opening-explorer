@@ -8,10 +8,9 @@ import { trackEvent } from '../../lib/analytics';
 import { peekTest, prefetchTest, testLevel } from '../../lib/playThroughTest';
 import { useAudio } from '../../hooks/useAudio';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
-import { findFinishBranch, type FinishBranch } from '../../lib/finishBranch';
+import type { FinishBranch } from '../../lib/finishBranch';
 import { useWaysOn } from '../../lib/waysOn';
 import styles from './PlayThrough.module.css';
-import WaysOn from './WaysOn';
 import { defaultSide } from './blackFamilies';
 
 /**
@@ -228,11 +227,22 @@ export default function PlayThrough({
   const practised = onward?.practised;
   const pastWatch = stage !== 'watch';
   const [offBook, setOffBook] = useState<FinishBranch | null>(null);
+  // On demand: this chunk loads with the page, and the page is at its size limit.
+  const [WaysOn, setWaysOn] = useState<(typeof import('./WaysOn'))['default'] | null>(null);
+  useEffect(() => {
+    if (!lineEnd) return;
+    let alive = true;
+    import('./WaysOn').then((m) => alive && setWaysOn(() => m.default)).catch(() => {}); // the line still ends, without the choices
+    return () => {
+      alive = false;
+    };
+  }, [lineEnd]);
   useEffect(() => {
     setOffBook(null);
     if (!lineEnd || !pastWatch || !bands) return;
     let alive = true;
-    findFinishBranch({ moves, bands, side, level, practised })
+    import('../../lib/finishBranch')
+      .then((m) => m.findFinishBranch({ moves, bands, side, level, practised }))
       .then((found) => alive && setOffBook(found))
       .catch(() => {}); // one way on fewer, rather than an error
     return () => {
@@ -1063,11 +1073,11 @@ export default function PlayThrough({
       </>
     ) : null;
 
-  const hasWays = ways.length > 0 || !!offBook;
+  const hasWays = !!WaysOn && (ways.length > 0 || !!offBook);
   // The opponent's usual move from the end, in case no way on starts with it.
   const usual = moverAt(moves.length) !== side ? endRows[0] : undefined;
   // Not before the ways are in: until then nothing can be said to be missing.
-  const waysOn = lineEnd && foundWays && (
+  const waysOn = lineEnd && WaysOn && foundWays && (
     <WaysOn
       moves={moves}
       side={side}

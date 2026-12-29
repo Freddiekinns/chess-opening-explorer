@@ -69,7 +69,11 @@ const KindTabs: React.FC<KindTabsProps> = (props) => {
 };
 
 /** Beside the kinds of pick, once something is saved. */
-const SAVED = { id: 'saved', title: 'Your repertoire' };
+const SAVED = {
+  id: 'saved',
+  title: 'Your repertoire',
+  blurb: 'Pick up where you left off.',
+};
 /** Tiles in a row: the last few saved, or one pick for each job. */
 const TILES = 3;
 
@@ -98,7 +102,8 @@ interface HomePicksProps {
  * and until then one for each job, with a tab for every other kind. A computer
  * has them all in the page, hidden by CSS, so their links are there to crawl. A
  * phone draws the one on show, and hides the line about it where the ways on
- * below would be off the screen.
+ * below would be off the screen. What's saved is laid out as a kind is on a
+ * computer, so nothing moves from tab to tab; a phone has less room for it.
  */
 export const HomePicks: React.FC<HomePicksProps> = (props) => {
   const { phone, shown, saved, onKind, onPick, onSaved, onSeeAll } = props;
@@ -118,7 +123,13 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
   const savedTiles = saved.slice(0, TILES).map((opening) => {
     const side = opening.color ?? sideFor(opening.name);
     return (
-      <Tile key={opening.fen} opening={opening} side={side} onOpen={() => onSaved(opening, side)} />
+      <Tile
+        key={opening.fen}
+        opening={opening}
+        side={side}
+        caption={phone ? undefined : `Playing ${side === 'white' ? 'White' : 'Black'}`}
+        onOpen={() => onSaved(opening, side)}
+      />
     );
   });
   const pickTiles = (id: string) =>
@@ -137,13 +148,17 @@ export const HomePicks: React.FC<HomePicksProps> = (props) => {
 
   return (
     <div>
-      {!hasSaved && <h2 className={styles.title}>First openings to try</h2>}
+      {!(phone && hasSaved) && (
+        <h2 className={styles.title}>
+          {kind === SAVED.id ? 'Your saved openings' : 'First openings to try'}
+        </h2>
+      )}
       <KindTabs kind={kind} onKind={onKind} saved={hasSaved} shown={shown} />
       {kind === SAVED.id && (
         <section aria-label={SAVED.title}>
-          {!phone && seeAllSaved && (
+          {!phone && (
             <div className={styles.about}>
-              <p>The last three you saved</p>
+              <p>{SAVED.blurb}</p>
               {seeAllSaved}
             </div>
           )}

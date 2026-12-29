@@ -25,7 +25,8 @@ const STUBS: [RegExp, string][] = [
  *  screen. They wait on the spinner, as everyone did, and never see this one.
  *  It also notes what is typed and pressed until the app can answer
  *  (src/lib/earlyInput.ts).
- *  A file, because the content security policy allows no inline script. */
+ *  Written in the page, so the first paint doesn't wait for it: vercel.json's
+ *  content security policy names its hash, and a test says when that is stale. */
 const CHOOSE = `var r;try{r=localStorage.getItem('chess-repertoire')}catch(e){}
 if(!location.hash&&(!r||r==='[]'))document.documentElement.classList.add('home-shell');
 (function(e){function label(c){return c.getAttribute('aria-label')||c.placeholder||c.textContent.trim()}
@@ -36,13 +37,22 @@ if(type==='input'){e.typed=t.value;e.into=label(t)}
 if(type!=='focusin'||(c&&c.tagName==='INPUT'&&!c.readOnly))e.last=c&&label(c)
 },true)})})(window.earlyInput={})`;
 export const chooseScript = {
-  fileName: `assets/home-shell-${createHash('sha256').update(CHOOSE).digest('hex').slice(0, 8)}.js`,
   source: CHOOSE,
+  csp: `sha256-${createHash('sha256').update(CHOOSE).digest('base64')}`,
 };
 
 const STYLE = `.home-shell #root>.home-splash,.shell-phone,.shell-desktop{display:none!important}
 @media ${MOBILE_QUERY}{.home-shell .shell-phone{display:block!important}}
 @media not all and ${MOBILE_QUERY}{.home-shell .shell-desktop{display:block!important}}`;
+
+/** What the first screen needs in <head>. The stylesheets are written out: as
+ *  files they queued beside the app's scripts and held a phone's first paint
+ *  from 1.15 s to 2.1 s. The app still loads them as files, for every route. */
+export function shellHead(css: string[]): string {
+  const sheet = css.join('\n');
+  if (/<\/style/i.test(sheet)) throw new Error('homeShell.ts: a stylesheet contains </style');
+  return `<style>${STYLE}</style><script>${CHOOSE}</script><style>${sheet}</style>`;
+}
 
 /** Draws the page itself, once for a computer and once for a phone. */
 async function draw(root: string) {
@@ -116,17 +126,14 @@ function shareDrawings(html: string): string {
   return `<svg width="0" height="0" style="position:absolute" aria-hidden="true">${defs.join('')}</svg>${body}`;
 }
 
-/** Puts it in index.html. `styles` are the page's stylesheets in the order the
- *  app applies them; here they hold back the paint, which needs them. */
-export async function addHomeShell(html: string, root: string, styles: string[]) {
+/** Puts it in index.html. `css` is the page's stylesheets, in the order the app
+ *  applies them. */
+export async function addHomeShell(html: string, root: string, css: string[]) {
   const shell = await draw(root);
   if (![shell.desktop, shell.phone].every((drawn) => /<h1[ >]/.test(drawn))) {
     throw new Error('homeShell.ts: the home page drew no heading');
   }
-  const head = markHomeShell(
-    `<style>${STYLE}</style><script src="/${chooseScript.fileName}"></script>` +
-      styles.map((href) => `<link rel="stylesheet" crossorigin href="${href}">`).join('')
-  );
+  const head = markHomeShell(shellHead(css));
   const body = markHomeShell(
     shareDrawings(
       `<div class="shell-desktop">${shell.desktop}</div><div class="shell-phone">${shell.phone}</div>`

@@ -48,8 +48,9 @@ downloads before React runs. The parts depend on each other:
 
 `vite-plugins/homeShell.ts` renders `BoardHomePage` at build time, once for a
 computer and once for a phone, and puts both in index.html with the page's
-stylesheets. The heading shows in 0.3 s instead of 0.8 s on a slow laptop. React
-draws the same markup over it, so there is no copy to keep in step.
+stylesheets written out. The heading shows in 0.3 s instead of 0.8 s on a slow
+laptop. React draws the same markup over it, so there is no copy to keep in
+step.
 
 - **index.html is every route's document.** Each piece is between `home-shell`
   markers and `withoutHomeShell` (`lib/homeShell.ts`) takes them out in the
@@ -59,6 +60,10 @@ draws the same markup over it, so there is no copy to keep in step.
 - **The page now also renders in Node**, so nothing it does while drawing may
   need a browser beyond `window.location`, `matchMedia` and a guarded
   `localStorage`. The build fails if no heading comes out.
+- **The first paint waits for no other file.** As files, the stylesheets and the
+  small script queued beside the app's scripts: 2.1 s on a slow phone against
+  1.15 s. They cost 17 kB more in the page. Changing the script changes its hash
+  in `vercel.json`'s content security policy; `first-load.test.tsx` says so.
 - **Measure over HTTP/2.** On HTTP/1.1 its stylesheets queue ahead of the
   scripts and the app looks 0.2 s slower than it is.
 

@@ -4,7 +4,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import type { Plugin } from 'vite';
 import { BROWSE_PAGE_SIZE } from '../src/lib/browsePage';
-import { addHomeShell, chooseScript } from './homeShell';
+import { addHomeShell } from './homeShell';
 import { staticBase } from './staticData';
 import {
   preloadBlock,
@@ -56,7 +56,6 @@ export function firstLoad(): Plugin {
       if (!building) return;
       browse = firstBrowse();
       this.emitFile({ type: 'asset', ...browse });
-      this.emitFile({ type: 'asset', ...chooseScript });
     },
     resolveId(id) {
       if (id === FIRST_BROWSE) return `\0${FIRST_BROWSE}`;
@@ -119,7 +118,13 @@ export function firstLoad(): Plugin {
         return addHomeShell(
           loaded,
           root,
-          styles.filter((file) => file.endsWith('.css'))
+          styles
+            .filter((file) => file.endsWith('.css'))
+            .map((file) => {
+              const sheet = bundle[file.slice(1)];
+              if (sheet?.type !== 'asset') throw new Error(`${file} is not in the build`);
+              return String(sheet.source);
+            })
         );
       },
     },

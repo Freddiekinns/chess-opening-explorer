@@ -125,7 +125,11 @@ describe('the stylesheet in the built index.html', () => {
       viteMetadata: { importedCss: new Set([`assets/${name}.css`]) },
     });
     const names = ['BoardHomePage', 'AnalyseGamesPage', 'RepertoirePage'];
-    const bundle = Object.fromEntries(names.map((n) => [`assets/${n}.js`, chunk(n)]));
+    const sheet = (name: string) => ({ type: 'asset', fileName: `assets/${name}.css`, source: '' });
+    const bundle = Object.fromEntries([
+      ...names.map((n) => [`assets/${n}.js`, chunk(n)]),
+      ...['index', ...names].map((n) => [`assets/${n}.css`, sheet(n)]),
+    ]);
     const { handler } = firstLoad().transformIndexHtml as unknown as {
       handler: (html: string, ctx: { bundle: unknown }) => string;
     };

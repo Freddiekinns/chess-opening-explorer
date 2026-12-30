@@ -409,7 +409,10 @@ switch [#317](https://github.com/Freddiekinns/chess-opening-explorer/pull/317)).
 
 **40. Say why, at the stop.** Both cold testers this week: "nothing explains why
 any move is played". One sentence from the page's plans at a Watch stop. Kill:
-the plans don't map to single moves. Status: `untested`.
+the plans don't map to single moves. Status: `killed` as built from the plans.
+Log: 12-30, spike 38: plans mention at most 24% of 2,207 moves, and most of a
+sample of 24 only named the square. Three testers have asked for it, so the need
+stands; it would take written reasons, which is an ask (LLM spend or a data run).
 
 **41. Play the chain back.** After two or three ways on, replay the whole route
 from move 1, or offer it on the next visit. Rests on people reaching a second
@@ -418,3 +421,13 @@ line first (39). Status: `untested`.
 **42. A one-move page skips the ceremony.** On 1.e4, watching and recalling one
 move is pointless (cold tester); open on "where next?" instead. Kill: it hides
 what practice is. Status: `untested`.
+
+## Night 17 (2026-12-30): the owner's feedback on the start of practice
+
+**43. Choose your line before practice.** Anyone who presses Practice on an opening
+shorter than four of their own moves. It offers the lines people know by name, the
+learner's own and the other side's, instead of picking one unasked. Joins 36 and
+39: the same choice at the start and the end. Rests on: the lines being ones
+players recognise and sound. Kill: people close practice at the choice
+(`playthrough_start` against a pick) more than they leave Watch today. Status:
+`promising`; three mock-ups with the owner (question 10, `spikes/38-choose-a-line`).

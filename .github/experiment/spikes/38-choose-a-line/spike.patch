@@ -1,0 +1,488 @@
+diff --git a/packages/api/src/routes/openings.routes.js b/packages/api/src/routes/openings.routes.js
+index 36508fde..9644d092 100644
+--- a/packages/api/src/routes/openings.routes.js
++++ b/packages/api/src/routes/openings.routes.js
+@@ -310,6 +310,23 @@ router.get('/practice-ways/:fen', (req, res) => {
+   res.json({ success: true, data: waysOn(sources, req.params.fen, side, level) });
+ });
+ 
++// Spike 38 (experiment): the lines to choose from when an opening is short.
++router.get('/line-choices/:fen', (req, res) => {
++  const { side = 'white', level = 'all' } = req.query;
++  const { lineChoices } = require('../services/line-choices-service');
++  const pop = require('../services/popularity-stats-service');
++  const band = require('../services/band-stats-service');
++  const tags = require('../services/style-tags-service');
++  const gamesAt = (f, l) =>
++    l === 'all' ? (pop.getStatsForFen(f)?.games_analyzed ?? 0) : (band.forFen(f, l)?.g ?? 0);
++  const found = lineChoices({ ecoData: ecoService.loadECOData(), gamesAt, dubious: (f) => tags.profileFor(f)?.words.some((w) => w.value === 'dubious') }, req.params.fen, side, level);
++  const withStyle = (l) => ({ ...l, style: tags.profileFor(l.fen) });
++  res.json({
++    success: true,
++    data: found && { yours: found.yours.map(withStyle), theirs: found.theirs.map(withStyle) },
++  });
++});
++
+ /**
+  * @route GET /api/openings/random
+  * @desc Get random opening for training
+diff --git a/packages/api/src/services/line-choices-service.js b/packages/api/src/services/line-choices-service.js
+new file mode 100644
+index 00000000..e1be7913
+--- /dev/null
++++ b/packages/api/src/services/line-choices-service.js
+@@ -0,0 +1,57 @@
++/**
++ * The named lines a learner can pick from when an opening is too short to
++ * practise by itself: the ones their own side chooses, and the ones the other
++ * side can choose against them. Spike 38 (experiment).
++ */
++const PER_GROUP = 8;
++// A name is a waypoint when this many known lines, each this share of its games,
++// go through it ("Old Sicilian", 2...Nc6, on the way to the Accelerated Dragon).
++const WAYPOINT_LINES = 2;
++const WAYPOINT_SHARE = 0.05;
++const MIN_GAMES = 500;
++const MIN_SHARE = 0.005;
++// Another opening reached from here, rather than a variation of this one.
++const MIN_OTHER = 0.02;
++
++const plies = (moves) => (moves || '').replace(/\d+\.+/g, ' ').trim().split(/\s+/).filter(Boolean);
++const moverAt = (ply) => (ply % 2 === 0 ? 'white' : 'black');
++
++/** @param gamesAt (fen, level) => number */
++function lineChoices({ ecoData, gamesAt, dubious = () => false }, fen, side, level) {
++  const page = ecoData[fen];
++  if (!page) return null;
++  const at = plies(page.moves);
++  const family = page.name.split(':')[0];
++  // Which lines are well known doesn't change with the level; how often you meet them does.
++  const here = gamesAt(fen, 'all');
++  if (!here) return null;
++  const own = gamesAt(fen, level);
++  const known = (name) => name.split(': ').pop();
++  const prefix = `${at.join(' ')} `;
++  const byName = new Map();
++  for (const [f, o] of Object.entries(ecoData)) {
++    const sans = plies(o.moves);
++    const line = sans.join(' ');
++    if (sans.length <= at.length || !line.startsWith(prefix)) continue;
++    if (/[\d,]/.test(o.name) || o.name === page.name) continue;
++    // Its own variations, or another opening it leads to.
++    if (o.name.includes(':') && o.name.split(':')[0] !== family) continue;
++    if (family.startsWith(o.name)) continue;
++    const games = gamesAt(f, 'all');
++    if (games < MIN_GAMES || games / here < (o.name.includes(':') ? MIN_SHARE : MIN_OTHER)) continue;
++    const had = byName.get(o.name);
++    if (had && had.sans.length <= sans.length) continue;
++    byName.set(o.name, { fen: f, name: o.name, sans, line, share: own >= MIN_GAMES ? gamesAt(f, level) / own : null, games, mine: moverAt(sans.length - 1) === side });
++  }
++  const all = [...byName.values()];
++  const under = (a, b) => b.line.startsWith(`${a.line} `);
++  const through = (a) => all.filter((b) => under(a, b) && !b.name.includes(known(a.name)) && (b.mine === a.mine || b.mine) && b.games / a.games >= WAYPOINT_SHARE).length >= WAYPOINT_LINES;
++  // A direct reply of the other side's always stays: it is what the learner will meet.
++  const reply = (a) => !a.mine && a.sans.length === at.length + 1;
++  const lines = all.filter((a) => reply(a) || !through(a));
++  const kept = lines.filter((b) => !(b.mine && dubious(b.fen)) && !lines.some((a) => under(a, b) && !through(a)));
++  const top = (mine) => kept.filter((l) => l.mine === mine).sort((a, b) => (b.share ?? 0) - (a.share ?? 0) || b.games - a.games).slice(0, PER_GROUP)
++    .map(({ fen: f, name, sans, share }) => ({ fen: f, name, moves: sans, share }));
++  return { yours: top(true), theirs: top(false) };
++}
++module.exports = { lineChoices };
+diff --git a/packages/web/src/components/detail/LineChoices.module.css b/packages/web/src/components/detail/LineChoices.module.css
+new file mode 100644
+index 00000000..12421c9c
+--- /dev/null
++++ b/packages/web/src/components/detail/LineChoices.module.css
+@@ -0,0 +1,18 @@
++.root { display: grid; gap: 8px; }
++.lead { margin: 0; font-size: var(--text-lg); }
++.group { margin: 4px 0 0; color: var(--color-text-secondary); font-family: inherit; font-size: var(--text-sm); font-weight: 600; }
++.list { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
++.way, .usual {
++  display: grid; grid-template-columns: 1fr auto; gap: 1px 12px; width: 100%; min-height: 44px; padding: 8px 12px;
++  border: 1px solid var(--border-default); border-radius: var(--radius-md); background: none;
++  color: var(--color-text-primary); font: inherit; text-align: left; cursor: pointer; transition: var(--transition-fast);
++}
++.usual { grid-template-columns: 1fr; border-style: dashed; font-size: var(--text-base); }
++.way:hover, .usual:hover { border-color: var(--color-brand-orange); }
++.name { font-size: var(--text-base); font-weight: 600; line-height: 1.35; }
++.share { color: var(--color-text-secondary); font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
++.moves, .style { grid-column: 1 / -1; color: var(--color-text-secondary); font-size: var(--text-sm); }
++.style { color: var(--color-text-primary); }
++.more { justify-self: start; min-height: 44px; padding: 0; border: 0; background: none; color: var(--color-brand-orange); font: inherit; font-size: var(--text-sm); cursor: pointer; }
++.note { margin: 0; color: var(--color-text-secondary); font-size: var(--text-sm); }
++.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+diff --git a/packages/web/src/components/detail/LineChoices.tsx b/packages/web/src/components/detail/LineChoices.tsx
+new file mode 100644
+index 00000000..9bcb1157
+--- /dev/null
++++ b/packages/web/src/components/detail/LineChoices.tsx
+@@ -0,0 +1,116 @@
++import { useState } from 'react';
++import type { StyleProfile } from '../../lib/styleProfile';
++import styles from './LineChoices.module.css';
++
++export interface LineChoice {
++  fen: string;
++  name: string;
++  /** From the first move. */
++  moves: string[];
++  /** Of the opening's games at the level, 0–1. */
++  share: number | null;
++  style: StyleProfile | null;
++}
++export interface Choices {
++  yours: LineChoice[];
++  theirs: LineChoice[];
++}
++
++interface Props {
++  /** "Sicilian Defense" */
++  name: string;
++  opening: string[];
++  side: 'white' | 'black';
++  choices: Choices;
++  /** Where the most played moves lead, from the first move. */
++  usual: string[];
++  ownLevel: boolean;
++  lead?: string;
++  onPick: (line: LineChoice) => void;
++  onUsual: () => void;
++}
++
++const label = (ply: number, san: string) =>
++  `${Math.floor(ply / 2) + 1}${ply % 2 === 0 ? '.' : '...'}${san}`;
++export const written = (from: number, sans: string[]) =>
++  sans.map((san, i) => ((from + i) % 2 === 0 || i === 0 ? label(from + i, san) : san)).join(' ');
++const short = (name: string) => name.split(': ').pop();
++const pct = (x: number) => (x < 0.01 ? 'under 1%' : `${Math.round(x * 100)}%`);
++
++/** What it is like, in the words that tell lines of one opening apart. */
++const character = (style: StyleProfile | null) =>
++  (style?.words ?? [])
++    .filter((w) => w.axis !== 'structure')
++    .map((w) => w.label)
++    .join(' · ');
++
++export default function LineChoices(props: Props) {
++  const { name, opening, side, choices, usual, ownLevel, lead, onPick, onUsual } = props;
++  const [all, setAll] = useState(false);
++  const opp = side === 'white' ? 'Black' : 'White';
++  const from = opening.length;
++  const shown = (lines: LineChoice[]) =>
++    all ? lines : lines.slice(0, lines === choices.yours ? 5 : 3);
++  const group = (title: string, lines: LineChoice[]) =>
++    lines.length > 0 && (
++      <>
++        <h3 className={styles.group}>{title}</h3>
++        <ul className={styles.list}>
++          {shown(lines).map((line) => (
++            <li key={line.fen}>
++              <button type="button" className={styles.way} onClick={() => onPick(line)}>
++                <span className={styles.name}>{short(line.name)}</span>
++                {lines === choices.theirs && line.share !== null && (
++                  <span className={styles.share}>
++                    {pct(line.share)}
++                    <span className={styles.hidden}> of {name} games</span>
++                  </span>
++                )}
++                <span className={styles.moves}>{written(from, line.moves.slice(from))}</span>
++                {character(line.style) && (
++                  <span className={styles.style}>{character(line.style)}</span>
++                )}
++              </button>
++            </li>
++          ))}
++        </ul>
++      </>
++    );
++  const more = Math.max(choices.yours.length - 5, 0) + Math.max(choices.theirs.length - 3, 0);
++  const pick = (
++    <button type="button" className={styles.usual} onClick={onUsual}>
++      <strong>No preference? We&apos;ll pick</strong>
++      <span className={styles.moves}>{written(from, usual.slice(from))}</span>
++      <span className={styles.moves}>
++        Your moves are what 2200+ players choose most, {opp}&apos;s what most people play.
++      </span>
++    </button>
++  );
++  return (
++    <div className={styles.root}>
++      <p className={styles.lead}>
++        <strong>
++          {lead ??
++            (choices.yours.length
++              ? `Which ${name} do you want to practise?`
++              : `Which reply do you want to practise against?`)}
++        </strong>
++      </p>
++      {group(
++        `Lines you can choose as ${side === 'white' ? 'White' : 'Black'}, most played first`,
++        choices.yours
++      )}
++      {choices.yours.length > 0 && pick}
++      {group(`What ${opp} may play against you`, choices.theirs)}
++      {more > 0 && !all && (
++        <button type="button" className={styles.more} onClick={() => setAll(true)}>
++          Show {more} more
++        </button>
++      )}
++      {choices.yours.length === 0 && pick}
++      <p className={styles.note}>
++        % is how many {name} games{ownLevel ? ' at your level' : ''} go this way.
++      </p>
++    </div>
++  );
++}
+diff --git a/packages/web/src/components/detail/PlayThrough.tsx b/packages/web/src/components/detail/PlayThrough.tsx
+index 6fa78b77..58298faa 100644
+--- a/packages/web/src/components/detail/PlayThrough.tsx
++++ b/packages/web/src/components/detail/PlayThrough.tsx
+@@ -11,6 +11,7 @@ import { useMediaQuery } from '../../hooks/useMediaQuery';
+ import type { FinishBranch } from '../../lib/finishBranch';
+ import { useWaysOn, type WayOn } from '../../lib/waysOn';
+ import styles from './PlayThrough.module.css';
++import { written } from './LineChoices';
+ import { defaultSide } from './blackFamilies';
+ 
+ /**
+@@ -105,6 +106,10 @@ interface Props {
+   onSideChange?: (side: Side) => void;
+   /** Where the steps go instead of under the board: the page's right column on desktop. */
+   panelSlot?: HTMLElement | null;
++  /** Spike 38: how a short opening asks. a: before practice, b: where the opening ends, c: says so. */
++  ask?: { way: 'a' | 'b' | 'c'; opens: number; choices: (lead?: string) => React.ReactNode } | null;
++  /** The opening's own moves, when the line goes on past them. */
++  opens?: number;
+   /** Back to the page's plans for the line, from the finish. */
+   onPlans?: () => void;
+ }
+@@ -179,6 +184,8 @@ export default function PlayThrough({
+   onSideChange,
+   panelSlot = null,
+   onPlans,
++  ask = null,
++  opens,
+ }: Props) {
+   // The page passes a new array on every render: keyed on the moves themselves,
+   // so a re-render neither refetches the line nor restarts Watch (night 14 review).
+@@ -233,6 +240,7 @@ export default function PlayThrough({
+   }, [bands, side, level, moves]);
+ 
+   const [stage, setStage] = useState<Stage>('watch');
++  const [asking, setAsking] = useState(ask?.way === 'a');
+   // ── The end of the line (experiment, `?lab=lineend`) ──
+   const lineEnd = !!onward;
+   const foundWays = useWaysOn(lineEnd, onward?.end ?? null, side, level);
+@@ -847,19 +855,21 @@ export default function PlayThrough({
+ 
+   // ── Render ──
+   const boardFen =
+-    stage === 'watch'
+-      ? fens[ply]
+-      : stage === 'memory'
+-        ? fens[Math.min(memPly, moves.length)]
+-        : stage === 'branches' && branch && devFen
+-          ? !bShown
+-            ? fens[branch.ply]
+-            : bMove
+-              ? new Chess(devFen).move(bMove).after
+-              : devFen
+-          : stage === 'puzzles' && puzzleFen
+-            ? puzzleFen
+-            : fens[moves.length];
++    asking && ask
++      ? fens[ask.opens]
++      : stage === 'watch'
++        ? fens[ply]
++        : stage === 'memory'
++          ? fens[Math.min(memPly, moves.length)]
++          : stage === 'branches' && branch && devFen
++            ? !bShown
++              ? fens[branch.ply]
++              : bMove
++                ? new Chess(devFen).move(bMove).after
++                : devFen
++            : stage === 'puzzles' && puzzleFen
++              ? puzzleFen
++              : fens[moves.length];
+   // The move just played, highlighted so a puzzle's mistake is visible.
+   const lastMove: string | null =
+     stage === 'watch' && ply > 0
+@@ -1066,7 +1076,11 @@ export default function PlayThrough({
+             {levelPicker(true)}
+           </>
+         )}
+-        {!playing && paused === moves.length && (
++        {!playing &&
++          paused === moves.length &&
++          ask?.way === 'b' &&
++          ask.choices(`That's the ${name}. Where from here?`)}
++        {!playing && paused === moves.length && ask?.way !== 'b' && (
+           <>
+             <div className={styles.stopHead}>
+               <strong className={styles.lead}>That&apos;s the line.</strong>
+@@ -1123,6 +1137,7 @@ export default function PlayThrough({
+     />
+   );
+ 
++  const past = opens !== undefined && opens < moves.length ? opens : null;
+   const panel = (
+     <section
+       ref={panelRef}
+@@ -1130,8 +1145,24 @@ export default function PlayThrough({
+       className={styles.panel}
+       aria-live={playing ? 'off' : 'polite'}
+     >
+-      {stage === 'watch' && (
++      {asking && (
+         <>
++          {sideSwitch}
++          {ask?.choices()}
++        </>
++      )}
++      {!asking && stage === 'watch' && (
++        <>
++          {past !== null && (playing || held ? from > 0 : paused === null && ply === 0) && (
++            <p>
++              The {name} is {opens === 2 && 'just '}
++              {written(0, moves.slice(0, past))}. We go on with{' '}
++              <strong>{written(past, moves.slice(past))}</strong>
++              <span className={styles.muted}>
++                : your moves are what 2200+ players choose most, {opp}&apos;s what most people play.
++              </span>
++            </p>
++          )}
+           {ply === 0 && !playing && paused === null && (
+             <>
+               <p>
+@@ -1143,6 +1174,11 @@ export default function PlayThrough({
+                 </button>
+                 {sideSwitch}
+               </div>
++              {ask?.way === 'c' && (
++                <button type="button" className={styles.skip} onClick={() => setAsking(true)}>
++                  Choose another line
++                </button>
++              )}
+               <button type="button" className={styles.skip} onClick={startMemory}>
+                 Know it already? Skip to playing it from memory
+               </button>
+@@ -1481,7 +1517,7 @@ export default function PlayThrough({
+         </>
+       )}
+       {/* Gone at the line's end, so focus goes to the panel and Tab to the choices. */}
+-      {!atLineEnd.current && typedForm}
++      {!asking && !atLineEnd.current && typedForm}
+     </section>
+   );
+ 
+@@ -1531,7 +1567,11 @@ export default function PlayThrough({
+           Practising as <strong>{side === 'white' ? 'White' : 'Black'}</strong>
+         </p>
+       )}
+-      <ol className={styles.stages} aria-label="Steps">
++      <ol
++        className={styles.stages}
++        aria-label="Steps"
++        style={asking ? { visibility: 'hidden' } : undefined}
++      >
+         {/* Puzzles once they have loaded, and only if the line has some (owner,
+             2026-12-13: a greyed-out step read as odd). */}
+         {STEPS.filter(([s]) => s !== 'puzzles' || puzzlesReady).map(([s, label]) => {
+@@ -1575,6 +1615,7 @@ export default function PlayThrough({
+       data-blank={stage === 'memory' && i >= at ? '' : undefined}
+       aria-current={i === at && !(stage === 'memory') ? 'true' : undefined}
+     >
++      {i === past && <span hidden data-past="" />}
+       {i % 2 === 0 && <span className={styles.lineNum}>{`${i / 2 + 1}.`}</span>}
+       {stage === 'memory' && i >= at ? '' : san}
+     </li>
+@@ -1637,7 +1678,7 @@ export default function PlayThrough({
+             <div className={styles.card}>
+               {head}
+               {panel}
+-              {line}
++              {!asking && line}
+             </div>,
+             panelSlot
+           )
+diff --git a/packages/web/src/components/home/BoardPractice.tsx b/packages/web/src/components/home/BoardPractice.tsx
+index ecc17b62..a895b38f 100644
+--- a/packages/web/src/components/home/BoardPractice.tsx
++++ b/packages/web/src/components/home/BoardPractice.tsx
+@@ -9,6 +9,9 @@ import { practiceLine, type PracticeLine } from '../../lib/practiceLine';
+ import { isLineEndOn } from '../../lib/waysOn';
+ import { PlayThrough } from './openingTabs';
+ import styles from './BoardPractice.module.css';
++import LineChoices, { type Choices } from '../detail/LineChoices';
++
++const WAY = new URLSearchParams(window.location.search).get('ask') as 'a' | 'b' | 'c' | null;
+ 
+ interface BoardPracticeProps {
+   Chess: typeof ChessClass | null;
+@@ -62,6 +65,18 @@ export const BoardPractice: React.FC<BoardPracticeProps> = (props) => {
+     };
+   }, [Chess, start, side, from]);
+ 
++  // Spike 38: a line longer than the opening's own moves is one it picked.
++  const [choices, setChoices] = useState<{ from: string; found: Choices | null } | null>(null);
++  useEffect(() => {
++    if (!WAY || cameFrom) return;
++    fetch(
++      `/api/openings/line-choices/${encodeURIComponent(opening.fen)}?side=${side}&level=${band}`
++    )
++      .then((r) => r.json())
++      .then((b) => setChoices({ from, found: b.data }))
++      .catch(() => setChoices({ from, found: null }));
++  }, [from, cameFrom, opening.fen, side, band]);
++
+   const here = useRef(true);
+   useEffect(() => {
+     here.current = true;
+@@ -79,7 +94,12 @@ export const BoardPractice: React.FC<BoardPracticeProps> = (props) => {
+       Loading practice…
+     </p>
+   );
+-  if (drill?.from !== from) return loading;
++  if (drill?.from !== from || (WAY && !cameFrom && choices?.from !== from)) return loading;
++  const found = choices?.found;
++  const extended = drill.moves.length > start.length;
++  const asks =
++    !!WAY && !cameFrom && extended && !!found && found.yours.length + found.theirs.length > 1;
++  const goTo = (line: string[]) => onNext(line, side, { line, from: start.length, practised });
+   const { next } = drill;
+   const onward = isLineEndOn()
+     ? {
+@@ -104,7 +124,29 @@ export const BoardPractice: React.FC<BoardPracticeProps> = (props) => {
+         name={opening.name}
+         family={opening.family_id ?? undefined}
+         fen={opening.fen}
+-        moves={drill.moves}
++        moves={asks && WAY === 'b' ? start : drill.moves}
++        opens={WAY && extended ? start.length : undefined}
++        ask={
++          asks
++            ? {
++                way: WAY,
++                opens: start.length,
++                choices: (lead) => (
++                  <LineChoices
++                    name={opening.name}
++                    opening={start}
++                    side={side}
++                    choices={found}
++                    usual={drill.moves}
++                    ownLevel={band !== 'all'}
++                    lead={lead}
++                    onPick={(line) => goTo(line.moves)}
++                    onUsual={() => goTo(drill.moves)}
++                  />
++                ),
++              }
++            : null
++        }
+         band={band}
+         onBandChange={props.onBandChange}
+         onClose={props.onClose}

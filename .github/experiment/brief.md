@@ -16,35 +16,35 @@ Worktrees: `git worktree add ../x origin/<branch>`, `npm ci --ignore-scripts`
 its browser here; read CI's. Runs can't re-run CI (403). To walk a built copy:
 `node src/server.js` in `packages/api`, `npx vite preview --port 3000` in `packages/web`.
 
-## First move (next run: Wednesday 2026-12-30 01:00 UTC)
+## First move (next run: Thursday 2026-12-31 01:00 UTC)
 
-1. **The owner's feedback of 2026-12-29 comes first** (`questions.md`, top of Decided):
-   practice must not walk people into a line they didn't choose. Then read the owner's
-   answers on #249, #311, #317. #310 is merged; #311 is on the new pages, green, off.
-2. **Explore night**, the week's first. After that, idea 40 (say why, at the stop): three
-   cold testers have now asked for it. Test its killer first: do the page's plans map
-   to single moves? Widen too, with two of the ways in `operating.md`.
-3. Don't build on #311 or #317 until the owner has seen how the start of practice
-   should ask; #317 conflicts and can wait.
+1. **Read the owner's answer to question 10** (#249): which way practice asks for a
+   line. If there is one, build it first: `spikes/38-choose-a-line/` has the patch, the
+   rules and the list of what the build must fix. One design with #311's end choices.
+   No answer: the default (build A, switched off) falls on Monday 2027-01-04, not before.
+2. **Otherwise explore**, the week's first explore night: two of the ways in
+   `operating.md`, and one idea for a learner the site doesn't serve.
+3. Don't build on #311 or #317 until question 10 is settled. #317 conflicts with `main`.
 
 ## Phase 2 in flight
-- Production build (1 of 1), waiting on the owner:
-  [#311](https://github.com/Freddiekinns/chess-opening-explorer/pull/311) (idea 39, out
-  of draft, off) and its switch
-  [#317](https://github.com/Freddiekinns/chess-opening-explorer/pull/317).
-- Prototypes: 0 of 2.
+- Production build (1 of 1):
+  [#311](https://github.com/Freddiekinns/chess-opening-explorer/pull/311) (idea 39,
+  green, off) and its switch
+  [#317](https://github.com/Freddiekinns/chess-opening-explorer/pull/317), both held
+  for question 10.
+- Prototypes: 0 of 2. Idea 43 (choose your line first) is at mock-ups.
 - [#284](https://github.com/Freddiekinns/chess-opening-explorer/pull/284) (draft): engine
   verdicts, until a feature uses it; close it at phase 2's end if none has.
 
 ## Open with the owner
-Nothing with a deadline. #311 and #317 wait.
+Question 10, default on Monday 2027-01-04.
 
 ## Counters
-- Week of 2026-12-28: explore 0, deliver 1. Two explore nights due.
-- Phase 2 nights: 16 of 20. The retrospective (`retro.md`) follows night 20.
-- Asks: 4. Built: 3 (`skills/learner-walk`, `skills/analytics`,
-  `tools/engine-verdicts`). Reused: critic 11, tester 6, reviewer 7,
-  analytics 8, learner-walk 5+.
+- Week of 2026-12-28: explore 0, deliver 2. Two explore nights due (three runs left).
+- Phase 2 nights: 17 of 20. The retrospective (`retro.md`) follows night 20.
+- Asks: 5. Built: 3 (`skills/learner-walk`, `skills/analytics`,
+  `tools/engine-verdicts`). Reused: critic 12, tester 6, reviewer 7,
+  analytics 9, learner-walk 5+.
 
 ## Last result
-Night 16 (12-29, deliver): #311 release-ready, #317 opened, two live faults fixed.
+Night 17 (12-30, deliver): three mock-ups of practice asking which line; idea 40 killed.

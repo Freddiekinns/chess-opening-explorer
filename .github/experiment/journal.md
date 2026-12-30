@@ -3,6 +3,36 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 17 — 2026-12-30 — three ways for practice to ask which line, with the owner
+Tag: deliver
+Plan: the owner's feedback of 12-29 comes ahead of new ideas: practice must not walk
+people into a line they didn't choose. Find out if the site can name the lines people
+know, then mock up two or three ways of asking, in the real app. Would change my mind:
+the names coming out unrecognisable.
+Did (`spikes/38-choose-a-line/`):
+- **It is most of practice.** 545 of 600 page-sides (top 300 openings) are carried on
+  unasked. The two most practised pages in the last 28 days are 1.e4 (5 people) and
+  the Sicilian (3).
+- **A plain rule finds the lines:** the Sicilian as Black gives the Najdorf, Taimanov
+  and Accelerated Dragon the owner named, among others. 255 of the 545 have two or
+  more lines to offer (78% by games); the rest can only say that they carry on.
+- **Stockfish:** 24 of 482 of the learner's naming moves lose a pawn or more; the
+  build leaves them out.
+- **Mock-ups A, B and C** on the real pages. The critic picked A, and found two false
+  claims and a missing main reply. Fixed before the owner saw them.
+- **Idea 40 tested and killed** in its cheap form: the plans don't explain single moves.
+Found: 1.e4 has no Practice button on the new pages, though it was the page most
+people practised from. Not changed.
+Killed / promoted: 40 killed (from plans); 43 promising.
+Decided: nothing goes on #311 or #317 until the choice is made.
+Asked / told the owner: question 10, in #249.
+Next: see `brief.md`.
+Stopped because: building the choice waits on the owner's pick; exploring gets its own
+night tomorrow.
+Not done: no cold tester (nothing is built yet), and nothing pushed to a feature branch.
+Installed in the container: Stockfish 16 (apt); npm ci --ignore-scripts in `../ob`.
+Cost: from 01:00 UTC, main calls ~35; subagents 1 (~108 k tokens, Opus critic); builds 0.
+
 ## Night 16 — 2026-12-29 — #311 ready to merge, with its switch (#317); two live faults fixed in #310
 Tag: deliver
 Plan: no owner answer by Monday, so do the defaults of Q5, Q6 and Q9: a cold tester on

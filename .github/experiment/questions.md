@@ -13,7 +13,9 @@ and linking it. Round 1's questions are in
   `spikes/38-choose-a-line/`. A asks first, B asks where the opening ends, C starts
   and says so. The team recommends A. **If there's no answer by Monday 2027-01-04,**
   the team builds A as a prototype, switched off, as one design with #311's choices
-  at the end of a line. #311 and #317 wait for it.
+  at the end of a line, and gives 1.e4 its Practice button back with it. #311 and
+  #317 wait for it. Asked in
+  [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8205785534).
 
 Defaults done on 2026-12-29, with no owner answer by Monday 2026-12-28 (the
 team's calls, not the owner's): **5** (learners' own words), the ask is dropped;

@@ -183,6 +183,11 @@ class NameIndex {
     return changed ? spelt.join(' ') : null;
   }
 
+  /** Whether the best of `search`'s results matched whole words, not letters inside one. */
+  isNamed(results) {
+    return results.length > 0 && results[0].searchScore >= BAND_TYPING;
+  }
+
   /**
    * Every opening whose name answers the query, best first.
    *

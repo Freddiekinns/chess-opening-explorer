@@ -27,12 +27,18 @@ describe('search by an opening name in another language', () => {
     // German, Polish: compounds and case endings
     ['Sizilianische Verteidigung', 'Sicilian Defense'],
     ['Damengambit', "Queen's Gambit"],
-    ['Königsindisch', "King's Indian Defense"],
+    ['Königsindisch', "King's Indian Defence"], // the corpus spells this one so
     ['Obrona Philidora', 'Philidor Defense'],
     // Russian, Vietnamese
     ['сицилианская защита', 'Sicilian Defense'],
     ['Защита Каро — Канн', 'Caro-Kann Defense'],
     ['Phòng thủ Pháp', 'French Defense'],
+    ['английское начало', 'English Opening'],
+    // A word between, and names that turn up inside another word:
+    // "russe" in "Brussels", "hau" in "Senechaud".
+    ['Partita dei quattro cavalli', 'Four Knights Game'],
+    ['défense russe', "Petrov's Defense"],
+    ['Gambit Hậu', "Queen's Gambit"],
   ])('%s leads with %s', async (query, name) => {
     expect(await first(query)).toBe(name);
   });
@@ -40,6 +46,15 @@ describe('search by an opening name in another language', () => {
   test('a variation keeps its own words', async () => {
     expect(await first('Defensa siciliana variante Najdorf')).toMatch(/Najdorf/);
   });
+
+  test.each(['najdorf', 'kings ind', 'caro', 'dragon', 'ragozin', 'uy lopez', 'sicillian'])(
+    'finds the same for "%s", on or off',
+    async (query) => {
+      const { results: on } = await searchService.search(query, { otherLanguages: true });
+      const { results: off } = await searchService.search(query, {});
+      expect(on.map((o) => o.fen)).toEqual(off.map((o) => o.fen));
+    }
+  );
 
   test('is off unless asked for', async () => {
     expect(await first('Sizilianische Verteidigung', {})).toBeUndefined();

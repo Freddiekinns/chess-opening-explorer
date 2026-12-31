@@ -426,6 +426,15 @@ router.get('/all', (req, res) => {
 });
 
 /**
+ * Whether search reads an opening's name in another language (experiment).
+ * On for previews and for `&lab=names`; switching it on for everyone is this
+ * line.
+ */
+const OTHER_LANGUAGES_ON = false;
+const readsOtherLanguages = (req) =>
+  OTHER_LANGUAGES_ON || process.env.VERCEL_ENV === 'preview' || req.query.lab === 'names';
+
+/**
  * @route GET /api/openings/semantic-search
  * @desc Enhanced semantic search with natural language understanding
  * @param {string} q - Search query (natural language)
@@ -453,6 +462,7 @@ router.get('/semantic-search', async (req, res) => {
       limit: maxResults,
       offset: pageOffset,
       ...(band && { band }),
+      ...(readsOtherLanguages(req) && { otherLanguages: true }),
     });
 
     const searchTime = Date.now() - startTime;

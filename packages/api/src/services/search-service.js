@@ -13,6 +13,7 @@ const QueryUtils = require('./search/QueryUtils');
 const QueryIntentParser = require('./search/QueryIntentParser');
 const { NameIndex, normalise } = require('./search/NameIndex');
 const { MoveIndex } = require('./search/MoveIndex');
+const { toEnglish } = require('./search/otherLanguages');
 const bandStats = require('./band-stats-service');
 
 /**
@@ -200,6 +201,19 @@ class SearchService {
       // three seconds — the whole of the gap between the landing hero (which
       // hid the wait behind a local index) and the top bar (which could not).
       const byName = this.searchByName(normalizedQuery, sanitizedOptions);
+      // The name in another language: "Sizilianische Verteidigung". Asked only
+      // when no name has these words, so it can't change what an English query
+      // finds. Letters inside a word don't count: "russe" is in "Brussels". A
+      // case ending the list lacks is a near miss, which `respell` puts right.
+      const translated =
+        options.otherLanguages && !this.nameIndex.isNamed(byName.results) && toEnglish(normalizedQuery);
+      if (translated) {
+        const found = this.searchByName(translated, sanitizedOptions);
+        if (this.nameIndex.isNamed(found.results)) return found;
+        const near = this.nameIndex.respell(translated);
+        const byNear = near && this.searchByName(near, sanitizedOptions);
+        if (byNear?.results.length > 0) return { ...byNear, searchType: 'fuzzy' };
+      }
       if (byName.results.length > 0) {
         return byName;
       }

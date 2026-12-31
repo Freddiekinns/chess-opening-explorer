@@ -75,8 +75,9 @@ export interface TreeMove {
   win: number;
   draw: number;
   loss: number;
-  /** The next position's opening name, when it is one. */
+  /** The next position's opening name and full FEN (its page's address), when it is one. */
   name?: string;
+  fen?: string;
 }
 
 export interface TreeNode {
@@ -87,6 +88,8 @@ export interface TreeNode {
   name?: string;
   eco?: string;
   family_id?: string;
+  /** Full FEN of a named position: its opening page's address. */
+  fen?: string;
   /** Most played first. */
   moves: TreeMove[];
 }
@@ -105,6 +108,7 @@ function nodeFor(tree: PositionTree, fen: string, openingsMap: Map<string, Openi
       node.name = opening.name;
       node.eco = opening.eco;
       node.family_id = opening.family_id;
+      node.fen = opening.fen;
     }
     tree[fen] = node;
   }
@@ -126,8 +130,11 @@ export function addToTree(
     let move = node.moves.find((m) => m.san === ply.san);
     if (!move) {
       move = { san: ply.san, from: ply.from, to: ply.to, next, games: 0, win: 0, draw: 0, loss: 0 };
-      const name = openingsMap.get(next)?.name;
-      if (name) move.name = name;
+      const opening = openingsMap.get(next);
+      if (opening) {
+        move.name = opening.name;
+        move.fen = opening.fen;
+      }
       node.moves.push(move);
     }
     move.games += 1;

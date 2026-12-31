@@ -664,7 +664,8 @@
             "win": 28,
             "draw": 4,
             "loss": 1,
-            "name": "King's Pawn Game"
+            "name": "King's Pawn Game",
+            "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1"
           },
           {
             "san": "b3",
@@ -675,7 +676,8 @@
             "win": 11,
             "draw": 1,
             "loss": 0,
-            "name": "Nimzo-Larsen Attack"
+            "name": "Nimzo-Larsen Attack",
+            "fen": "rnbqkbnr/pppppppp/8/8/8/1P6/P1PPPPPP/RNBQKBNR b KQkq - 0 1"
           },
           {
             "san": "d4",
@@ -686,7 +688,8 @@
             "win": 3,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Pawn Game"
+            "name": "Queen's Pawn Game",
+            "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1"
           },
           {
             "san": "c4",
@@ -697,7 +700,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "English Opening"
+            "name": "English Opening",
+            "fen": "rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq - 0 1"
           }
         ]
       },
@@ -716,7 +720,8 @@
             "win": 12,
             "draw": 2,
             "loss": 1,
-            "name": "King's Pawn Game"
+            "name": "King's Pawn Game",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "c5",
@@ -727,7 +732,8 @@
             "win": 9,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense"
+            "name": "Sicilian Defense",
+            "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "e6",
@@ -738,7 +744,8 @@
             "win": 4,
             "draw": 1,
             "loss": 0,
-            "name": "French Defense"
+            "name": "French Defense",
+            "fen": "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "d6",
@@ -749,7 +756,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Pirc Defense"
+            "name": "Pirc Defense",
+            "fen": "rnbqkbnr/ppp1pppp/3p4/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "g6",
@@ -760,7 +768,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Modern Defense"
+            "name": "Modern Defense",
+            "fen": "rnbqkbnr/pppppp1p/6p1/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "c6",
@@ -771,12 +780,14 @@
             "win": 0,
             "draw": 1,
             "loss": 0,
-            "name": "Caro-Kann Defense"
+            "name": "Caro-Kann Defense",
+            "fen": "rnbqkbnr/pp1ppppp/2p5/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
           }
         ],
         "name": "King's Pawn Game",
         "eco": "B00",
-        "family_id": "kings-pawn"
+        "family_id": "kings-pawn",
+        "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1"
       },
       "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -": {
         "games": 9,
@@ -793,7 +804,8 @@
             "win": 7,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Closed"
+            "name": "Sicilian Defense: Closed",
+            "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2"
           },
           {
             "san": "Nf3",
@@ -804,12 +816,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defence"
+            "name": "Sicilian Defence",
+            "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 2"
           }
         ],
         "name": "Sicilian Defense",
         "eco": "B20",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkbnr/pp1ppppp/8/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq -": {
         "games": 7,
@@ -826,7 +840,8 @@
             "win": 5,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Closed, Traditional"
+            "name": "Sicilian Defense: Closed, Traditional",
+            "fen": "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3"
           },
           {
             "san": "a6",
@@ -847,12 +862,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian: Closed"
+            "name": "Sicilian: Closed",
+            "fen": "rnbqkbnr/pp1ppp1p/6p1/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3"
           }
         ],
         "name": "Sicilian Defense: Closed",
         "eco": "B23",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2"
       },
       "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq -": {
         "games": 5,
@@ -873,7 +890,8 @@
         ],
         "name": "Sicilian Defense: Closed, Traditional",
         "eco": "B23",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3"
       },
       "r1bqkbnr/pp1ppppp/2n5/2p5/2B1P3/2N5/PPPP1PPP/R1BQK1NR b KQkq -": {
         "games": 5,
@@ -1200,7 +1218,8 @@
             "win": 10,
             "draw": 2,
             "loss": 1,
-            "name": "Bishop's Opening"
+            "name": "Bishop's Opening",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR b KQkq - 1 2"
           },
           {
             "san": "Nc3",
@@ -1211,12 +1230,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Vienna Game"
+            "name": "Vienna Game",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 0 2"
           }
         ],
         "name": "King's Pawn Game",
         "eco": "C20",
-        "family_id": "kings-pawn"
+        "family_id": "kings-pawn",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkbnr/pppp1ppp/8/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR b KQkq -": {
         "games": 13,
@@ -1233,7 +1254,8 @@
             "win": 9,
             "draw": 2,
             "loss": 0,
-            "name": "Bishop's Opening: Berlin Defense"
+            "name": "Bishop's Opening: Berlin Defense",
+            "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3"
           },
           {
             "san": "c6",
@@ -1244,12 +1266,14 @@
             "win": 1,
             "draw": 0,
             "loss": 1,
-            "name": "Bishop's Opening: Philidor Counterattack"
+            "name": "Bishop's Opening: Philidor Counterattack",
+            "fen": "rnbqkbnr/pp1p1ppp/2p5/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 3"
           }
         ],
         "name": "Bishop's Opening",
         "eco": "C23",
-        "family_id": "italian"
+        "family_id": "italian",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR b KQkq - 1 2"
       },
       "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq -": {
         "games": 11,
@@ -1266,7 +1290,8 @@
             "win": 8,
             "draw": 2,
             "loss": 0,
-            "name": "Bishop's Opening: 3.d3"
+            "name": "Bishop's Opening: 3.d3",
+            "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/3P4/PPP2PPP/RNBQK1NR b KQkq - 0 3"
           },
           {
             "san": "Nc3",
@@ -1277,12 +1302,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Vienna Game: Stanley Variation"
+            "name": "Vienna Game: Stanley Variation",
+            "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR b KQkq - 3 3"
           }
         ],
         "name": "Bishop's Opening: Berlin Defense",
         "eco": "C24",
-        "family_id": "italian"
+        "family_id": "italian",
+        "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3"
       },
       "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/3P4/PPP2PPP/RNBQK1NR b KQkq -": {
         "games": 10,
@@ -1299,7 +1326,8 @@
             "win": 6,
             "draw": 1,
             "loss": 0,
-            "name": "Bishop's Opening: Paulsen Defence"
+            "name": "Bishop's Opening: Paulsen Defence",
+            "fen": "rnbqkb1r/pp1p1ppp/2p2n2/4p3/2B1P3/3P4/PPP2PPP/RNBQK1NR w KQkq - 0 4"
           },
           {
             "san": "Bc5",
@@ -1314,7 +1342,8 @@
         ],
         "name": "Bishop's Opening: 3.d3",
         "eco": "C24",
-        "family_id": "italian"
+        "family_id": "italian",
+        "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/3P4/PPP2PPP/RNBQK1NR b KQkq - 0 3"
       },
       "rnbqkb1r/pp1p1ppp/2p2n2/4p3/2B1P3/3P4/PPP2PPP/RNBQK1NR w KQkq -": {
         "games": 7,
@@ -1341,7 +1370,8 @@
             "win": 2,
             "draw": 1,
             "loss": 0,
-            "name": "Bishop's Opening: Paulsen, 4.Nf3"
+            "name": "Bishop's Opening: Paulsen, 4.Nf3",
+            "fen": "rnbqkb1r/pp1p1ppp/2p2n2/4p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R b KQkq - 1 4"
           },
           {
             "san": "Nc3",
@@ -1356,7 +1386,8 @@
         ],
         "name": "Bishop's Opening: Paulsen Defence",
         "eco": "C24",
-        "family_id": "italian"
+        "family_id": "italian",
+        "fen": "rnbqkb1r/pp1p1ppp/2p2n2/4p3/2B1P3/3P4/PPP2PPP/RNBQK1NR w KQkq - 0 4"
       },
       "rnbqkb1r/pp1p1ppp/2p2n2/4p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R b KQkq -": {
         "games": 3,
@@ -1387,7 +1418,8 @@
         ],
         "name": "Bishop's Opening: Paulsen, 4.Nf3",
         "eco": "C24",
-        "family_id": "italian"
+        "family_id": "italian",
+        "fen": "rnbqkb1r/pp1p1ppp/2p2n2/4p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R b KQkq - 1 4"
       },
       "rnbqkb1r/pp3ppp/2p2n2/3pp3/4P3/1B1P1N2/PPP2PPP/RNBQK2R b KQkq -": {
         "games": 3,
@@ -1518,7 +1550,8 @@
         ],
         "name": "Bishop's Opening: Philidor Counterattack",
         "eco": "C23",
-        "family_id": "italian"
+        "family_id": "italian",
+        "fen": "rnbqkbnr/pp1p1ppp/2p5/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 3"
       },
       "rnbqkbnr/pp1p1ppp/2p5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq -": {
         "games": 2,
@@ -1635,12 +1668,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Vienna Game: Falkbeer Variation"
+            "name": "Vienna Game: Falkbeer Variation",
+            "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3"
           }
         ],
         "name": "Vienna Game",
         "eco": "C25",
-        "family_id": "vienna"
+        "family_id": "vienna",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 0 2"
       },
       "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq -": {
         "games": 2,
@@ -1657,12 +1692,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Vienna Game: Stanley Variation"
+            "name": "Vienna Game: Stanley Variation",
+            "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR b KQkq - 3 3"
           }
         ],
         "name": "Vienna Game: Falkbeer Variation",
         "eco": "C26",
-        "family_id": "vienna"
+        "family_id": "vienna",
+        "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3"
       },
       "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR b KQkq -": {
         "games": 3,
@@ -1679,7 +1716,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Vienna Game: Stanley Variation, Reversed Spanish"
+            "name": "Vienna Game: Stanley Variation, Reversed Spanish",
+            "fen": "rnbqk2r/pppp1ppp/5n2/4p3/1bB1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq - 4 4"
           },
           {
             "san": "Nc6",
@@ -1690,12 +1728,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Vienna Game: Stanley Variation, Three Knights Variation"
+            "name": "Vienna Game: Stanley Variation, Three Knights Variation",
+            "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq - 4 4"
           }
         ],
         "name": "Vienna Game: Stanley Variation",
         "eco": "C26",
-        "family_id": "vienna"
+        "family_id": "vienna",
+        "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR b KQkq - 3 3"
       },
       "rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq -": {
         "games": 2,
@@ -1712,12 +1752,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "English Opening: Agincourt Defense"
+            "name": "English Opening: Agincourt Defense",
+            "fen": "rnbqkbnr/pppp1ppp/4p3/8/2P5/8/PP1PPPPP/RNBQKBNR w KQkq - 0 2"
           }
         ],
         "name": "English Opening",
         "eco": "A10",
-        "family_id": "english"
+        "family_id": "english",
+        "fen": "rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq - 0 1"
       },
       "rnbqkbnr/pppp1ppp/4p3/8/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -": {
         "games": 2,
@@ -1734,12 +1776,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "English Opening: Agincourt Defense"
+            "name": "English Opening: Agincourt Defense",
+            "fen": "rnbqkbnr/pppp1ppp/4p3/8/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq - 1 2"
           }
         ],
         "name": "English Opening: Agincourt Defense",
         "eco": "A13",
-        "family_id": "english"
+        "family_id": "english",
+        "fen": "rnbqkbnr/pppp1ppp/4p3/8/2P5/8/PP1PPPPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkbnr/pppp1ppp/4p3/8/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq -": {
         "games": 2,
@@ -1756,12 +1800,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "English Opening: Agincourt Defense"
+            "name": "English Opening: Agincourt Defense",
+            "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 0 3"
           }
         ],
         "name": "English Opening: Agincourt Defense",
         "eco": "A13",
-        "family_id": "english"
+        "family_id": "english",
+        "fen": "rnbqkbnr/pppp1ppp/4p3/8/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq - 1 2"
       },
       "rnbqkbnr/ppp2ppp/4p3/3p4/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq -": {
         "games": 2,
@@ -1782,7 +1828,8 @@
         ],
         "name": "English Opening: Agincourt Defense",
         "eco": "A13",
-        "family_id": "english"
+        "family_id": "english",
+        "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 0 3"
       },
       "rnbqkbnr/ppp2ppp/4p3/3p4/2P5/4PN2/PP1P1PPP/RNBQKB1R b KQkq -": {
         "games": 2,
@@ -1917,12 +1964,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Pirc: 2.Nc3"
+            "name": "Pirc: 2.Nc3",
+            "fen": "rnbqkbnr/ppp1pppp/3p4/8/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2"
           }
         ],
         "name": "Pirc Defense",
         "eco": "B00",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqkbnr/ppp1pppp/3p4/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkbnr/ppp1pppp/3p4/8/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq -": {
         "games": 2,
@@ -1939,7 +1988,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Modern"
+            "name": "Modern",
+            "fen": "rnbqkbnr/ppp1pp1p/3p2p1/8/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3"
           },
           {
             "san": "Nf6",
@@ -1950,12 +2000,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Pirc: 2.Nc3"
+            "name": "Pirc: 2.Nc3",
+            "fen": "rnbqkb1r/ppp1pppp/3p1n2/8/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3"
           }
         ],
         "name": "Pirc: 2.Nc3",
         "eco": "B07",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqkbnr/ppp1pppp/3p4/8/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2"
       },
       "rnbqkbnr/pppppppp/8/8/8/1P6/P1PPPPPP/RNBQKBNR b KQkq -": {
         "games": 12,
@@ -1972,7 +2024,8 @@
             "win": 4,
             "draw": 1,
             "loss": 0,
-            "name": "Nimzo-Larsen Attack: Classical Variation"
+            "name": "Nimzo-Larsen Attack: Classical Variation",
+            "fen": "rnbqkbnr/ppp1pppp/8/3p4/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "Nf6",
@@ -1983,7 +2036,8 @@
             "win": 3,
             "draw": 0,
             "loss": 0,
-            "name": "Nimzo-Larsen Attack: Indian Variation"
+            "name": "Nimzo-Larsen Attack: Indian Variation",
+            "fen": "rnbqkb1r/pppppppp/5n2/8/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 1 2"
           },
           {
             "san": "e5",
@@ -1994,7 +2048,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Nimzo-Larsen Attack: Modern Variation"
+            "name": "Nimzo-Larsen Attack: Modern Variation",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "g6",
@@ -2015,12 +2070,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Nimzo-Larsen Attack: English Variation"
+            "name": "Nimzo-Larsen Attack: English Variation",
+            "fen": "rnbqkbnr/pp1ppppp/8/2p5/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 0 2"
           }
         ],
         "name": "Nimzo-Larsen Attack",
         "eco": "A01",
-        "family_id": "irregular"
+        "family_id": "irregular",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/1P6/P1PPPPPP/RNBQKBNR b KQkq - 0 1"
       },
       "rnbqkbnr/pppp1ppp/8/4p3/8/1P6/P1PPPPPP/RNBQKBNR w KQkq -": {
         "games": 2,
@@ -2037,12 +2094,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Nimzowitsch-Larsen: 1...e5 2.Bb2"
+            "name": "Nimzowitsch-Larsen: 1...e5 2.Bb2",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/8/1P6/PBPPPPPP/RN1QKBNR b KQkq - 1 2"
           }
         ],
         "name": "Nimzo-Larsen Attack: Modern Variation",
         "eco": "A01",
-        "family_id": "irregular"
+        "family_id": "irregular",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkbnr/pppp1ppp/8/4p3/8/1P6/PBPPPPPP/RN1QKBNR b KQkq -": {
         "games": 2,
@@ -2059,12 +2118,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Nimzo-Larsen Attack: Modern Variation"
+            "name": "Nimzo-Larsen Attack: Modern Variation",
+            "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/8/1P6/PBPPPPPP/RN1QKBNR w KQkq - 2 3"
           }
         ],
         "name": "Nimzowitsch-Larsen: 1...e5 2.Bb2",
         "eco": "A01",
-        "family_id": "irregular"
+        "family_id": "irregular",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/8/1P6/PBPPPPPP/RN1QKBNR b KQkq - 1 2"
       },
       "r1bqkbnr/pppp1ppp/2n5/4p3/8/1P6/PBPPPPPP/RN1QKBNR w KQkq -": {
         "games": 2,
@@ -2085,7 +2146,8 @@
         ],
         "name": "Nimzo-Larsen Attack: Modern Variation",
         "eco": "A01",
-        "family_id": "irregular"
+        "family_id": "irregular",
+        "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/8/1P6/PBPPPPPP/RN1QKBNR w KQkq - 2 3"
       },
       "r1bqkbnr/pppp1ppp/2n5/4p3/2P5/1P6/PB1PPPPP/RN1QKBNR b KQkq -": {
         "games": 2,
@@ -2102,7 +2164,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Nimzo-Larsen Attack: Modern Variation"
+            "name": "Nimzo-Larsen Attack: Modern Variation",
+            "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/1P6/PB1PPPPP/RN1QKBNR w KQkq - 1 4"
           }
         ]
       },
@@ -2125,7 +2188,8 @@
         ],
         "name": "Nimzo-Larsen Attack: Modern Variation",
         "eco": "A01",
-        "family_id": "irregular"
+        "family_id": "irregular",
+        "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/1P6/PB1PPPPP/RN1QKBNR w KQkq - 1 4"
       },
       "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/1P2P3/PB1P1PPP/RN1QKBNR b KQkq -": {
         "games": 2,
@@ -2216,7 +2280,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Pawn Game"
+            "name": "Queen's Pawn Game",
+            "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "Nf6",
@@ -2227,12 +2292,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Indian Defense"
+            "name": "Indian Defense",
+            "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 1 2"
           }
         ],
         "name": "Queen's Pawn Game",
         "eco": "A40",
-        "family_id": "queens-pawn"
+        "family_id": "queens-pawn",
+        "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1"
       },
       "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -": {
         "games": 2,
@@ -2249,12 +2316,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Hyperaccelerated Dragon"
+            "name": "Sicilian Defense: Hyperaccelerated Dragon",
+            "fen": "rnbqkbnr/pp1ppp1p/6p1/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3"
           }
         ],
         "name": "Sicilian Defence",
         "eco": "B27",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 2"
       },
       "rnbqkbnr/pp1ppp1p/6p1/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
         "games": 2,
@@ -2271,12 +2340,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian: Hungarian, 3.c3"
+            "name": "Sicilian: Hungarian, 3.c3",
+            "fen": "rnbqkbnr/pp1ppp1p/6p1/2p5/4P3/2P2N2/PP1P1PPP/RNBQKB1R b KQkq - 0 3"
           }
         ],
         "name": "Sicilian Defense: Hyperaccelerated Dragon",
         "eco": "B27",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1ppp1p/6p1/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3"
       },
       "rnbqkbnr/pp1ppp1p/6p1/2p5/4P3/2P2N2/PP1P1PPP/RNBQKB1R b KQkq -": {
         "games": 2,
@@ -2297,7 +2368,8 @@
         ],
         "name": "Sicilian: Hungarian, 3.c3",
         "eco": "B27",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1ppp1p/6p1/2p5/4P3/2P2N2/PP1P1PPP/RNBQKB1R b KQkq - 0 3"
       },
       "rnbqkbnr/pp2pp1p/6p1/2pp4/4P3/2P2N2/PP1P1PPP/RNBQKB1R w KQkq -": {
         "games": 2,
@@ -2668,7 +2740,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Pawn Game: Zukertort Variation"
+            "name": "Queen's Pawn Game: Zukertort Variation",
+            "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2"
           },
           {
             "san": "c4",
@@ -2679,12 +2752,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Gambit"
+            "name": "Queen's Gambit",
+            "fen": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2"
           }
         ],
         "name": "Queen's Pawn Game",
         "eco": "D00",
-        "family_id": "queens-pawn"
+        "family_id": "queens-pawn",
+        "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkb1r/pppppppp/5n2/8/8/1P6/P1PPPPPP/RNBQKBNR w KQkq -": {
         "games": 3,
@@ -2705,7 +2780,8 @@
         ],
         "name": "Nimzo-Larsen Attack: Indian Variation",
         "eco": "A01",
-        "family_id": "irregular"
+        "family_id": "irregular",
+        "fen": "rnbqkb1r/pppppppp/5n2/8/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 1 2"
       },
       "rnbqkb1r/pppppppp/5n2/8/8/1P6/PBPPPPPP/RN1QKBNR b KQkq -": {
         "games": 3,
@@ -2796,12 +2872,14 @@
             "win": 4,
             "draw": 1,
             "loss": 0,
-            "name": "Nimzowitsch-Larsen: 1...d5 2.Bb2"
+            "name": "Nimzowitsch-Larsen: 1...d5 2.Bb2",
+            "fen": "rnbqkbnr/ppp1pppp/8/3p4/8/1P6/PBPPPPPP/RN1QKBNR b KQkq - 1 2"
           }
         ],
         "name": "Nimzo-Larsen Attack: Classical Variation",
         "eco": "A01",
-        "family_id": "irregular"
+        "family_id": "irregular",
+        "fen": "rnbqkbnr/ppp1pppp/8/3p4/8/1P6/P1PPPPPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkbnr/ppp1pppp/8/3p4/8/1P6/PBPPPPPP/RN1QKBNR b KQkq -": {
         "games": 5,
@@ -2842,7 +2920,8 @@
         ],
         "name": "Nimzowitsch-Larsen: 1...d5 2.Bb2",
         "eco": "A01",
-        "family_id": "irregular"
+        "family_id": "irregular",
+        "fen": "rnbqkbnr/ppp1pppp/8/3p4/8/1P6/PBPPPPPP/RN1QKBNR b KQkq - 1 2"
       },
       "rnbqkb1r/ppp1pppp/5n2/3p4/8/1P6/PBPPPPPP/RN1QKBNR w KQkq -": {
         "games": 3,
@@ -3111,7 +3190,8 @@
         ],
         "name": "Vienna Game: Stanley Variation, Reversed Spanish",
         "eco": "C26",
-        "family_id": "vienna"
+        "family_id": "vienna",
+        "fen": "rnbqk2r/pppp1ppp/5n2/4p3/1bB1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq - 4 4"
       },
       "rnbqk2r/pppp1ppp/5n2/4p3/1bB1P3/2NP4/PPP2PPP/R1BQK1NR b KQkq -": {
         "games": 2,
@@ -3274,7 +3354,8 @@
             "win": 2,
             "draw": 1,
             "loss": 0,
-            "name": "Bishop's Opening, Vienna Hybrid"
+            "name": "Bishop's Opening, Vienna Hybrid",
+            "fen": "rnbqk2r/pppp1ppp/5n2/2b1p3/2B1P3/2NP4/PPP2PPP/R1BQK1NR b KQkq - 2 4"
           }
         ]
       },
@@ -3293,7 +3374,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Vienna: 3.Bc4 Bc5 4.d3 d6"
+            "name": "Vienna: 3.Bc4 Bc5 4.d3 d6",
+            "fen": "rnbqk2r/ppp2ppp/3p1n2/2b1p3/2B1P3/2NP4/PPP2PPP/R1BQK1NR w KQkq - 0 5"
           },
           {
             "san": "c6",
@@ -3308,7 +3390,8 @@
         ],
         "name": "Bishop's Opening, Vienna Hybrid",
         "eco": "C26",
-        "family_id": "italian"
+        "family_id": "italian",
+        "fen": "rnbqk2r/pppp1ppp/5n2/2b1p3/2B1P3/2NP4/PPP2PPP/R1BQK1NR b KQkq - 2 4"
       },
       "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -": {
         "games": 5,
@@ -3325,7 +3408,8 @@
             "win": 3,
             "draw": 1,
             "loss": 0,
-            "name": "French Defense: Normal Variation"
+            "name": "French Defense: Normal Variation",
+            "fen": "rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2"
           },
           {
             "san": "Nc3",
@@ -3336,12 +3420,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "French Defense: Queen's Knight"
+            "name": "French Defense: Queen's Knight",
+            "fen": "rnbqkbnr/pppp1ppp/4p3/8/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2"
           }
         ],
         "name": "French Defense",
         "eco": "C00",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -": {
         "games": 4,
@@ -3358,12 +3444,14 @@
             "win": 3,
             "draw": 1,
             "loss": 0,
-            "name": "French Defense"
+            "name": "French Defense",
+            "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3"
           }
         ],
         "name": "French Defense: Normal Variation",
         "eco": "C00",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2"
       },
       "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -": {
         "games": 4,
@@ -3380,12 +3468,14 @@
             "win": 3,
             "draw": 1,
             "loss": 0,
-            "name": "French Defense: Paulsen Variation"
+            "name": "French Defense: Paulsen Variation",
+            "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq - 1 3"
           }
         ],
         "name": "French Defense",
         "eco": "C00",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3"
       },
       "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -": {
         "games": 5,
@@ -3402,7 +3492,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "French Defense: Classical Variation"
+            "name": "French Defense: Classical Variation",
+            "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4"
           },
           {
             "san": "dxe4",
@@ -3413,7 +3504,8 @@
             "win": 1,
             "draw": 1,
             "loss": 0,
-            "name": "French Defense: Rubinstein Variation"
+            "name": "French Defense: Rubinstein Variation",
+            "fen": "rnbqkbnr/ppp2ppp/4p3/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4"
           },
           {
             "san": "Bb4",
@@ -3424,12 +3516,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "French Defense: Winawer Variation"
+            "name": "French Defense: Winawer Variation",
+            "fen": "rnbqk1nr/ppp2ppp/4p3/3p4/1b1PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4"
           }
         ],
         "name": "French Defense: Paulsen Variation",
         "eco": "C10",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq - 1 3"
       },
       "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq -": {
         "games": 2,
@@ -3446,12 +3540,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "French Defense: Burn Variation"
+            "name": "French Defense: Burn Variation",
+            "fen": "rnbqkb1r/ppp2ppp/4pn2/3p2B1/3PP3/2N5/PPP2PPP/R2QKBNR b KQkq - 3 4"
           }
         ],
         "name": "French Defense: Classical Variation",
         "eco": "C11",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4"
       },
       "rnbqkb1r/ppp2ppp/4pn2/3p2B1/3PP3/2N5/PPP2PPP/R2QKBNR b KQkq -": {
         "games": 2,
@@ -3468,12 +3564,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "French: Burn Variation"
+            "name": "French: Burn Variation",
+            "fen": "rnbqkb1r/ppp2ppp/4pn2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR w KQkq - 0 5"
           }
         ],
         "name": "French Defense: Burn Variation",
         "eco": "C11",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkb1r/ppp2ppp/4pn2/3p2B1/3PP3/2N5/PPP2PPP/R2QKBNR b KQkq - 3 4"
       },
       "rnbqkb1r/ppp2ppp/4pn2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR w KQkq -": {
         "games": 2,
@@ -3490,12 +3588,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "French: Burn, 5.Nxe4"
+            "name": "French: Burn, 5.Nxe4",
+            "fen": "rnbqkb1r/ppp2ppp/4pn2/6B1/3PN3/8/PPP2PPP/R2QKBNR b KQkq - 0 5"
           }
         ],
         "name": "French: Burn Variation",
         "eco": "C11",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkb1r/ppp2ppp/4pn2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR w KQkq - 0 5"
       },
       "rnbqkb1r/ppp2ppp/4pn2/6B1/3PN3/8/PPP2PPP/R2QKBNR b KQkq -": {
         "games": 2,
@@ -3516,7 +3616,8 @@
         ],
         "name": "French: Burn, 5.Nxe4",
         "eco": "C11",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkb1r/ppp2ppp/4pn2/6B1/3PN3/8/PPP2PPP/R2QKBNR b KQkq - 0 5"
       },
       "rn1qkb1r/pppb1ppp/4pn2/6B1/3PN3/8/PPP2PPP/R2QKBNR w KQkq -": {
         "games": 2,
@@ -3601,7 +3702,8 @@
         ],
         "name": "Vienna: 3.Bc4 Bc5 4.d3 d6",
         "eco": "C26",
-        "family_id": "vienna"
+        "family_id": "vienna",
+        "fen": "rnbqk2r/ppp2ppp/3p1n2/2b1p3/2B1P3/2NP4/PPP2PPP/R1BQK1NR w KQkq - 0 5"
       },
       "rnbqk2r/ppp2ppp/3p1n2/2b1p3/2B1P3/2NP3P/PPP2PP1/R1BQK1NR b KQkq -": {
         "games": 2,
@@ -3646,12 +3748,14 @@
             "win": 1,
             "draw": 1,
             "loss": 0,
-            "name": "French: Rubinstein"
+            "name": "French: Rubinstein",
+            "fen": "rnbqkbnr/ppp2ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR b KQkq - 0 4"
           }
         ],
         "name": "French Defense: Rubinstein Variation",
         "eco": "C10",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkbnr/ppp2ppp/4p3/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4"
       },
       "rnbqkbnr/ppp2ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR b KQkq -": {
         "games": 2,
@@ -3668,12 +3772,14 @@
             "win": 1,
             "draw": 1,
             "loss": 0,
-            "name": "French Defense: Rubinstein Variation, Blackburne Defense"
+            "name": "French Defense: Rubinstein Variation, Blackburne Defense",
+            "fen": "r1bqkbnr/pppn1ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5"
           }
         ],
         "name": "French: Rubinstein",
         "eco": "C10",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "rnbqkbnr/ppp2ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR b KQkq - 0 4"
       },
       "r1bqkbnr/pppn1ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq -": {
         "games": 2,
@@ -3694,7 +3800,8 @@
         ],
         "name": "French Defense: Rubinstein Variation, Blackburne Defense",
         "eco": "C10",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "r1bqkbnr/pppn1ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5"
       },
       "r1bqkbnr/pppn1ppp/4p3/8/3PN3/5N2/PPP2PPP/R1BQKB1R b KQkq -": {
         "games": 2,
@@ -3711,7 +3818,8 @@
             "win": 1,
             "draw": 1,
             "loss": 0,
-            "name": "French: Rubinstein, 5.Nf3 Ngf6"
+            "name": "French: Rubinstein, 5.Nf3 Ngf6",
+            "fen": "r1bqkb1r/pppn1ppp/4pn2/8/3PN3/5N2/PPP2PPP/R1BQKB1R w KQkq - 3 6"
           }
         ]
       },
@@ -3730,12 +3838,14 @@
             "win": 1,
             "draw": 1,
             "loss": 0,
-            "name": "French: Rubinstein, 5.Nf3 Ngf6 6.Nxf6+"
+            "name": "French: Rubinstein, 5.Nf3 Ngf6 6.Nxf6+",
+            "fen": "r1bqkb1r/pppn1ppp/4pN2/8/3P4/5N2/PPP2PPP/R1BQKB1R b KQkq - 0 6"
           }
         ],
         "name": "French: Rubinstein, 5.Nf3 Ngf6",
         "eco": "C10",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "r1bqkb1r/pppn1ppp/4pn2/8/3PN3/5N2/PPP2PPP/R1BQKB1R w KQkq - 3 6"
       },
       "r1bqkb1r/pppn1ppp/4pN2/8/3P4/5N2/PPP2PPP/R1BQKB1R b KQkq -": {
         "games": 2,
@@ -3756,7 +3866,8 @@
         ],
         "name": "French: Rubinstein, 5.Nf3 Ngf6 6.Nxf6+",
         "eco": "C10",
-        "family_id": "french"
+        "family_id": "french",
+        "fen": "r1bqkb1r/pppn1ppp/4pN2/8/3P4/5N2/PPP2PPP/R1BQKB1R b KQkq - 0 6"
       },
       "r1bqkb1r/ppp2ppp/4pn2/8/3P4/5N2/PPP2PPP/R1BQKB1R w KQkq -": {
         "games": 2,
@@ -3773,7 +3884,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "French: Rubinstein, 7.Bd3"
+            "name": "French: Rubinstein, 7.Bd3",
+            "fen": "r1bqkb1r/ppp2ppp/4pn2/8/3P4/3B1N2/PPP2PPP/R1BQK2R b KQkq - 1 7"
           },
           {
             "san": "Be3",
@@ -3804,7 +3916,8 @@
             "win": 22,
             "draw": 0,
             "loss": 2,
-            "name": "King's Pawn Game"
+            "name": "King's Pawn Game",
+            "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1"
           },
           {
             "san": "d4",
@@ -3815,7 +3928,8 @@
             "win": 17,
             "draw": 3,
             "loss": 3,
-            "name": "Queen's Pawn Game"
+            "name": "Queen's Pawn Game",
+            "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1"
           },
           {
             "san": "Nf3",
@@ -3826,7 +3940,8 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Zukertort Opening"
+            "name": "Zukertort Opening",
+            "fen": "rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1"
           }
         ]
       },
@@ -3845,7 +3960,8 @@
             "win": 14,
             "draw": 0,
             "loss": 2,
-            "name": "Sicilian Defense"
+            "name": "Sicilian Defense",
+            "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "g6",
@@ -3856,12 +3972,14 @@
             "win": 8,
             "draw": 0,
             "loss": 0,
-            "name": "Modern Defense"
+            "name": "Modern Defense",
+            "fen": "rnbqkbnr/pppppp1p/6p1/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
           }
         ],
         "name": "King's Pawn Game",
         "eco": "B00",
-        "family_id": "kings-pawn"
+        "family_id": "kings-pawn",
+        "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1"
       },
       "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -": {
         "games": 16,
@@ -3878,7 +3996,8 @@
             "win": 11,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian Defence"
+            "name": "Sicilian Defence",
+            "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 2"
           },
           {
             "san": "c3",
@@ -3889,7 +4008,8 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian Defense: Alapin Variation"
+            "name": "Sicilian Defense: Alapin Variation",
+            "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR b KQkq - 0 2"
           },
           {
             "san": "Nc3",
@@ -3900,12 +4020,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Closed"
+            "name": "Sicilian Defense: Closed",
+            "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2"
           }
         ],
         "name": "Sicilian Defense",
         "eco": "B20",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -": {
         "games": 12,
@@ -3922,7 +4044,8 @@
             "win": 9,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Modern Variations"
+            "name": "Sicilian Defense: Modern Variations",
+            "fen": "rnbqkbnr/pp2pppp/3p4/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3"
           },
           {
             "san": "e6",
@@ -3933,12 +4056,14 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian Defense: French Variation"
+            "name": "Sicilian Defense: French Variation",
+            "fen": "rnbqkbnr/pp1p1ppp/4p3/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3"
           }
         ],
         "name": "Sicilian Defence",
         "eco": "B27",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 2"
       },
       "rnbqkbnr/pp2pppp/3p4/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
         "games": 9,
@@ -3955,12 +4080,14 @@
             "win": 9,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense"
+            "name": "Sicilian Defense",
+            "fen": "rnbqkbnr/pp2pppp/3p4/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3"
           }
         ],
         "name": "Sicilian Defense: Modern Variations",
         "eco": "B50",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp2pppp/3p4/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3"
       },
       "rnbqkbnr/pp2pppp/3p4/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -": {
         "games": 9,
@@ -3977,12 +4104,14 @@
             "win": 9,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense"
+            "name": "Sicilian Defense",
+            "fen": "rnbqkbnr/pp2pppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4"
           }
         ],
         "name": "Sicilian Defense",
         "eco": "B50",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp2pppp/3p4/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3"
       },
       "rnbqkbnr/pp2pppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -": {
         "games": 9,
@@ -3999,12 +4128,14 @@
             "win": 9,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian: Open, 2...d6"
+            "name": "Sicilian: Open, 2...d6",
+            "fen": "rnbqkbnr/pp2pppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4"
           }
         ],
         "name": "Sicilian Defense",
         "eco": "B50",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp2pppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4"
       },
       "rnbqkbnr/pp2pppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq -": {
         "games": 9,
@@ -4021,12 +4152,14 @@
             "win": 9,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Modern Variations, Main Line"
+            "name": "Sicilian Defense: Modern Variations, Main Line",
+            "fen": "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5"
           }
         ],
         "name": "Sicilian: Open, 2...d6",
         "eco": "B54",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp2pppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4"
       },
       "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq -": {
         "games": 9,
@@ -4043,12 +4176,14 @@
             "win": 9,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian: Open, 2...d6, 5.Nc3"
+            "name": "Sicilian: Open, 2...d6, 5.Nc3",
+            "fen": "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5"
           }
         ],
         "name": "Sicilian Defense: Modern Variations, Main Line",
         "eco": "B54",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5"
       },
       "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
         "games": 9,
@@ -4065,7 +4200,8 @@
             "win": 6,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Dragon Variation"
+            "name": "Sicilian Defense: Dragon Variation",
+            "fen": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6"
           },
           {
             "san": "a6",
@@ -4076,12 +4212,14 @@
             "win": 3,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Najdorf Variation"
+            "name": "Sicilian Defense: Najdorf Variation",
+            "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6"
           }
         ],
         "name": "Sicilian: Open, 2...d6, 5.Nc3",
         "eco": "B56",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5"
       },
       "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq -": {
         "games": 6,
@@ -4098,12 +4236,14 @@
             "win": 6,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Dragon Variation"
+            "name": "Sicilian Defense: Dragon Variation",
+            "fen": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq - 1 6"
           }
         ],
         "name": "Sicilian Defense: Dragon Variation",
         "eco": "B70",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6"
       },
       "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq -": {
         "games": 6,
@@ -4124,7 +4264,8 @@
         ],
         "name": "Sicilian Defense: Dragon Variation",
         "eco": "B72",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq - 1 6"
       },
       "rnbqkb1r/1p2pp1p/p2p1np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R w KQkq -": {
         "games": 6,
@@ -4409,7 +4550,8 @@
             "win": 7,
             "draw": 0,
             "loss": 0,
-            "name": "Modern"
+            "name": "Modern",
+            "fen": "rnbqkbnr/pppppp1p/6p1/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2"
           },
           {
             "san": "Nf3",
@@ -4424,7 +4566,8 @@
         ],
         "name": "Modern Defense",
         "eco": "B06",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqkbnr/pppppp1p/6p1/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqkbnr/pppppp1p/6p1/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -": {
         "games": 9,
@@ -4441,7 +4584,8 @@
             "win": 6,
             "draw": 0,
             "loss": 1,
-            "name": "Modern Defense"
+            "name": "Modern Defense",
+            "fen": "rnbqk1nr/ppppppbp/6p1/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3"
           },
           {
             "san": "d6",
@@ -4452,12 +4596,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Modern"
+            "name": "Modern",
+            "fen": "rnbqkbnr/ppp1pp1p/3p2p1/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3"
           }
         ],
         "name": "Modern",
         "eco": "B06",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqkbnr/pppppp1p/6p1/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2"
       },
       "rnbqkbnr/ppp1pp1p/3p2p1/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -": {
         "games": 2,
@@ -4488,7 +4634,8 @@
         ],
         "name": "Modern",
         "eco": "B06",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqkbnr/ppp1pp1p/3p2p1/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3"
       },
       "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -": {
         "games": 23,
@@ -4505,7 +4652,8 @@
             "win": 11,
             "draw": 3,
             "loss": 2,
-            "name": "Indian Defense"
+            "name": "Indian Defense",
+            "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 1 2"
           },
           {
             "san": "g6",
@@ -4516,7 +4664,8 @@
             "win": 4,
             "draw": 0,
             "loss": 1,
-            "name": "Queen's Pawn Game: Modern Defense"
+            "name": "Queen's Pawn Game: Modern Defense",
+            "fen": "rnbqkbnr/pppppp1p/6p1/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "c5",
@@ -4527,7 +4676,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Benoni Defense: Old Benoni"
+            "name": "Benoni Defense: Old Benoni",
+            "fen": "rnbqkbnr/pp1ppppp/8/2p5/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2"
           },
           {
             "san": "d5",
@@ -4538,12 +4688,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Pawn Game"
+            "name": "Queen's Pawn Game",
+            "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2"
           }
         ],
         "name": "Queen's Pawn Game",
         "eco": "A40",
-        "family_id": "queens-pawn"
+        "family_id": "queens-pawn",
+        "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1"
       },
       "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -": {
         "games": 16,
@@ -4560,7 +4712,8 @@
             "win": 5,
             "draw": 3,
             "loss": 1,
-            "name": "Indian Defense: Knights Variation"
+            "name": "Indian Defense: Knights Variation",
+            "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 2 2"
           },
           {
             "san": "c4",
@@ -4571,12 +4724,14 @@
             "win": 6,
             "draw": 0,
             "loss": 1,
-            "name": "Indian Defense: Normal Variation"
+            "name": "Indian Defense: Normal Variation",
+            "fen": "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2"
           }
         ],
         "name": "Indian Defense",
         "eco": "A45",
-        "family_id": "kings-indian"
+        "family_id": "kings-indian",
+        "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 1 2"
       },
       "rnbqkb1r/pppppppp/5n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq -": {
         "games": 11,
@@ -4593,7 +4748,8 @@
             "win": 3,
             "draw": 2,
             "loss": 2,
-            "name": "Queen's Pawn Game: Symmetrical Variation"
+            "name": "Queen's Pawn Game: Symmetrical Variation",
+            "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3"
           },
           {
             "san": "e6",
@@ -4604,7 +4760,8 @@
             "win": 1,
             "draw": 1,
             "loss": 0,
-            "name": "Indian: 2.Nf3 e6"
+            "name": "Indian: 2.Nf3 e6",
+            "fen": "rnbqkb1r/pppp1ppp/4pn2/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3"
           },
           {
             "san": "d6",
@@ -4615,7 +4772,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Indian Defense: Wade-Tartakower Defense"
+            "name": "Indian Defense: Wade-Tartakower Defense",
+            "fen": "rnbqkb1r/ppp1pppp/3p1n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3"
           },
           {
             "san": "g6",
@@ -4626,12 +4784,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "East Indian Defense"
+            "name": "East Indian Defense",
+            "fen": "rnbqkb1r/pppppp1p/5np1/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3"
           }
         ],
         "name": "Indian Defense: Knights Variation",
         "eco": "A46",
-        "family_id": "kings-indian"
+        "family_id": "kings-indian",
+        "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 2 2"
       },
       "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq -": {
         "games": 2,
@@ -4648,12 +4808,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "King's Indian: 5.Nf3 O-O"
+            "name": "King's Indian: 5.Nf3 O-O",
+            "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R w KQ - 2 6"
           }
         ],
         "name": "King's Indian Defense: Normal Variation, Rare Defenses",
         "eco": "E90",
-        "family_id": "kings-indian"
+        "family_id": "kings-indian",
+        "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 1 5"
       },
       "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R w KQ -": {
         "games": 2,
@@ -4670,7 +4832,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "King's Indian Defense: Orthodox Variation"
+            "name": "King's Indian Defense: Orthodox Variation",
+            "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQ - 3 6"
           },
           {
             "san": "h3",
@@ -4681,12 +4844,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "King's Indian: 5.Nf3 O-O 6.h3"
+            "name": "King's Indian: 5.Nf3 O-O 6.h3",
+            "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N1P/PP3PP1/R1BQKB1R b KQ - 0 6"
           }
         ],
         "name": "King's Indian: 5.Nf3 O-O",
         "eco": "E90",
-        "family_id": "kings-indian"
+        "family_id": "kings-indian",
+        "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R w KQ - 2 6"
       },
       "rnbqkbnr/pp1p1ppp/4p3/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": {
         "games": 3,
@@ -4703,7 +4868,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian: 2...e6 3.Nc3"
+            "name": "Sicilian: 2...e6 3.Nc3",
+            "fen": "rnbqkbnr/pp1p1ppp/4p3/2p5/4P3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 1 3"
           },
           {
             "san": "Bd3",
@@ -4718,7 +4884,8 @@
         ],
         "name": "Sicilian Defense: French Variation",
         "eco": "B40",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1p1ppp/4p3/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3"
       },
       "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -": {
         "games": 8,
@@ -4735,7 +4902,8 @@
             "win": 1,
             "draw": 2,
             "loss": 2,
-            "name": "Queen's Pawn Game: Torre Attack"
+            "name": "Queen's Pawn Game: Torre Attack",
+            "fen": "rnbqkb1r/ppp1pppp/5n2/3p2B1/3P4/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3"
           },
           {
             "san": "c4",
@@ -4746,12 +4914,14 @@
             "win": 3,
             "draw": 0,
             "loss": 0,
-            "name": "QGD: Marshall Defence, 3.Nf3"
+            "name": "QGD: Marshall Defence, 3.Nf3",
+            "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 2 3"
           }
         ],
         "name": "Queen's Pawn Game: Symmetrical Variation",
         "eco": "D02",
-        "family_id": "queens-pawn"
+        "family_id": "queens-pawn",
+        "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3"
       },
       "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq -": {
         "games": 3,
@@ -4768,12 +4938,14 @@
             "win": 3,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Gambit Declined"
+            "name": "Queen's Gambit Declined",
+            "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4"
           }
         ],
         "name": "QGD: Marshall Defence, 3.Nf3",
         "eco": "D06",
-        "family_id": "queens-gambit"
+        "family_id": "queens-gambit",
+        "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 2 3"
       },
       "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq -": {
         "games": 4,
@@ -4790,12 +4962,14 @@
             "win": 4,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Gambit Declined: Three Knights Variation"
+            "name": "Queen's Gambit Declined: Three Knights Variation",
+            "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 1 4"
           }
         ],
         "name": "Queen's Gambit Declined",
         "eco": "D30",
-        "family_id": "queens-gambit"
+        "family_id": "queens-gambit",
+        "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4"
       },
       "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq -": {
         "games": 4,
@@ -4812,7 +4986,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Gambit Declined: Three Knights, Vienna Variation"
+            "name": "Queen's Gambit Declined: Three Knights, Vienna Variation",
+            "fen": "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5"
           },
           {
             "san": "Bd6",
@@ -4833,12 +5008,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "QGD: 4.Nf3 Be7"
+            "name": "QGD: 4.Nf3 Be7",
+            "fen": "rnbqk2r/ppp1bppp/4pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 4 5"
           }
         ],
         "name": "Queen's Gambit Declined: Three Knights Variation",
         "eco": "D37",
-        "family_id": "queens-gambit"
+        "family_id": "queens-gambit",
+        "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 1 4"
       },
       "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq -": {
         "games": 2,
@@ -4855,12 +5032,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Gambit Declined: Vienna Variation, Quiet Variation"
+            "name": "Queen's Gambit Declined: Vienna Variation, Quiet Variation",
+            "fen": "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 0 5"
           }
         ],
         "name": "Queen's Gambit Declined: Three Knights, Vienna Variation",
         "eco": "D37",
-        "family_id": "queens-gambit"
+        "family_id": "queens-gambit",
+        "fen": "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5"
       },
       "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq -": {
         "games": 2,
@@ -4881,7 +5060,8 @@
         ],
         "name": "Queen's Gambit Declined: Vienna Variation, Quiet Variation",
         "eco": "D37",
-        "family_id": "queens-gambit"
+        "family_id": "queens-gambit",
+        "fen": "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 0 5"
       },
       "rnbqkb1r/1pp2ppp/p3pn2/8/2pP4/2N1PN2/PP3PPP/R1BQKB1R w KQkq -": {
         "games": 2,
@@ -4962,7 +5142,8 @@
             "win": 1,
             "draw": 0,
             "loss": 1,
-            "name": "Zukertort Opening"
+            "name": "Zukertort Opening",
+            "fen": "rnbqkb1r/pppppppp/5n2/8/8/5N2/PPPPPPPP/RNBQKB1R w KQkq - 2 2"
           },
           {
             "san": "d5",
@@ -4973,12 +5154,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Zukertort Opening"
+            "name": "Zukertort Opening",
+            "fen": "rnbqkbnr/ppp1pppp/8/3p4/8/5N2/PPPPPPPP/RNBQKB1R w KQkq - 0 2"
           }
         ],
         "name": "Zukertort Opening",
         "eco": "A04",
-        "family_id": "reti"
+        "family_id": "reti",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1"
       },
       "rnbqkbnr/pppppp1p/6p1/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -": {
         "games": 5,
@@ -4995,7 +5178,8 @@
             "win": 3,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Pawn: Modern"
+            "name": "Queen's Pawn: Modern",
+            "fen": "rnbqkbnr/pppppp1p/6p1/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2"
           },
           {
             "san": "e4",
@@ -5006,12 +5190,14 @@
             "win": 1,
             "draw": 0,
             "loss": 1,
-            "name": "Modern"
+            "name": "Modern",
+            "fen": "rnbqkbnr/pppppp1p/6p1/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2"
           }
         ],
         "name": "Queen's Pawn Game: Modern Defense",
         "eco": "A40",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqkbnr/pppppp1p/6p1/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2"
       },
       "rnbqk1nr/ppppppbp/6p1/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -": {
         "games": 7,
@@ -5028,7 +5214,8 @@
             "win": 4,
             "draw": 0,
             "loss": 0,
-            "name": "Modern Defense: Standard Line"
+            "name": "Modern Defense: Standard Line",
+            "fen": "rnbqk1nr/ppppppbp/6p1/8/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq - 2 3"
           },
           {
             "san": "Nf3",
@@ -5039,12 +5226,14 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Modern: 3.Nf3"
+            "name": "Modern: 3.Nf3",
+            "fen": "rnbqk1nr/ppppppbp/6p1/8/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 2 3"
           }
         ],
         "name": "Modern Defense",
         "eco": "B06",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqk1nr/ppppppbp/6p1/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3"
       },
       "rnbqk1nr/ppppppbp/6p1/8/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -": {
         "games": 6,
@@ -5071,7 +5260,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Modern: 3.Nf3 d6"
+            "name": "Modern: 3.Nf3 d6",
+            "fen": "rnbqk1nr/ppp1ppbp/3p2p1/8/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4"
           },
           {
             "san": "a6",
@@ -5086,7 +5276,8 @@
         ],
         "name": "Modern: 3.Nf3",
         "eco": "B06",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqk1nr/ppppppbp/6p1/8/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 2 3"
       },
       "rnbqkbnr/pppppp1p/6p1/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq -": {
         "games": 3,
@@ -5107,7 +5298,8 @@
         ],
         "name": "Queen's Pawn: Modern",
         "eco": "A40",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqkbnr/pppppp1p/6p1/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2"
       },
       "rnbqk1nr/ppppppbp/6p1/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -": {
         "games": 3,
@@ -5124,7 +5316,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Modern: 3.Nf3"
+            "name": "Modern: 3.Nf3",
+            "fen": "rnbqk1nr/ppppppbp/6p1/8/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 2 3"
           },
           {
             "san": "g3",
@@ -5153,7 +5346,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Modern Defense: Geller's System"
+            "name": "Modern Defense: Geller's System",
+            "fen": "rnbqk1nr/ppp1ppbp/3p2p1/8/3PP3/2P2N2/PP3PPP/RNBQKB1R b KQkq - 0 4"
           },
           {
             "san": "c4",
@@ -5164,12 +5358,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Neo-Old Indian: Modern, 3.Nf3 Bg7 4.e4"
+            "name": "Neo-Old Indian: Modern, 3.Nf3 Bg7 4.e4",
+            "fen": "rnbqk1nr/ppp1ppbp/3p2p1/8/2PPP3/5N2/PP3PPP/RNBQKB1R b KQkq - 0 4"
           }
         ],
         "name": "Modern: 3.Nf3 d6",
         "eco": "B06",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqk1nr/ppp1ppbp/3p2p1/8/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4"
       },
       "rnbqkbnr/pp1ppppp/8/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR b KQkq -": {
         "games": 3,
@@ -5186,12 +5382,14 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian: Alapin, 2...Nf6"
+            "name": "Sicilian: Alapin, 2...Nf6",
+            "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR w KQkq - 1 3"
           }
         ],
         "name": "Sicilian Defense: Alapin Variation",
         "eco": "B22",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR b KQkq - 0 2"
       },
       "rnbqkb1r/pp1ppppp/5n2/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR w KQkq -": {
         "games": 3,
@@ -5208,12 +5406,14 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian: Alapin, 2...Nf6 3.e5"
+            "name": "Sicilian: Alapin, 2...Nf6 3.e5",
+            "fen": "rnbqkb1r/pp1ppppp/5n2/2p1P3/8/2P5/PP1P1PPP/RNBQKBNR b KQkq - 0 3"
           }
         ],
         "name": "Sicilian: Alapin, 2...Nf6",
         "eco": "B22",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR w KQkq - 1 3"
       },
       "rnbqkb1r/pp1ppppp/5n2/2p1P3/8/2P5/PP1P1PPP/RNBQKBNR b KQkq -": {
         "games": 3,
@@ -5230,12 +5430,14 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5"
+            "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5",
+            "fen": "rnbqkb1r/pp1ppppp/8/2pnP3/8/2P5/PP1P1PPP/RNBQKBNR w KQkq - 1 4"
           }
         ],
         "name": "Sicilian: Alapin, 2...Nf6 3.e5",
         "eco": "B22",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp1ppppp/5n2/2p1P3/8/2P5/PP1P1PPP/RNBQKBNR b KQkq - 0 3"
       },
       "rnbqkb1r/pp1ppppp/8/2pnP3/8/2P5/PP1P1PPP/RNBQKBNR w KQkq -": {
         "games": 3,
@@ -5252,12 +5454,14 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5 4.Nf3"
+            "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5 4.Nf3",
+            "fen": "rnbqkb1r/pp1ppppp/8/2pnP3/8/2P2N2/PP1P1PPP/RNBQKB1R b KQkq - 2 4"
           }
         ],
         "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5",
         "eco": "B22",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp1ppppp/8/2pnP3/8/2P5/PP1P1PPP/RNBQKBNR w KQkq - 1 4"
       },
       "rnbqkb1r/pp1ppppp/8/2pnP3/8/2P2N2/PP1P1PPP/RNBQKB1R b KQkq -": {
         "games": 3,
@@ -5278,7 +5482,8 @@
         ],
         "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5 4.Nf3",
         "eco": "B22",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp1ppppp/8/2pnP3/8/2P2N2/PP1P1PPP/RNBQKB1R b KQkq - 2 4"
       },
       "rnbqkb1r/pp1p1ppp/4p3/2pnP3/8/2P2N2/PP1P1PPP/RNBQKB1R w KQkq -": {
         "games": 3,
@@ -5313,7 +5518,8 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 e6"
+            "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 e6",
+            "fen": "rnbqkb1r/pp1p1ppp/4p3/3nP3/3p4/2P2N2/PP3PPP/RNBQKB1R w KQkq - 0 6"
           }
         ]
       },
@@ -5332,12 +5538,14 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 e6 6.Nf3"
+            "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 e6 6.Nf3",
+            "fen": "rnbqkb1r/pp1p1ppp/4p3/3nP3/3P4/5N2/PP3PPP/RNBQKB1R b KQkq - 1 6"
           }
         ],
         "name": "Sicilian: Alapin, 2...Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 e6",
         "eco": "B22",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp1p1ppp/4p3/3nP3/3p4/2P2N2/PP3PPP/RNBQKB1R w KQkq - 0 6"
       },
       "rnbqkb1r/pp1p1ppp/4p3/3nP3/3P4/5N2/PP3PPP/RNBQKB1R b KQkq -": {
         "games": 3,
@@ -5354,12 +5562,14 @@
             "win": 2,
             "draw": 0,
             "loss": 1,
-            "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 e6 6.Nf3 b6"
+            "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 e6 6.Nf3 b6",
+            "fen": "rnbqkb1r/p2p1ppp/1p2p3/3nP3/3P4/5N2/PP3PPP/RNBQKB1R w KQkq - 0 7"
           }
         ],
         "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 e6 6.Nf3",
         "eco": "B22",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/pp1p1ppp/4p3/3nP3/3P4/5N2/PP3PPP/RNBQKB1R b KQkq - 1 6"
       },
       "rnbqkb1r/p2p1ppp/1p2p3/3nP3/3P4/5N2/PP3PPP/RNBQKB1R w KQkq -": {
         "games": 3,
@@ -5380,7 +5590,8 @@
         ],
         "name": "Sicilian: Alapin, 2...Nf6, 5.cxd4 e6 6.Nf3 b6",
         "eco": "B22",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/p2p1ppp/1p2p3/3nP3/3P4/5N2/PP3PPP/RNBQKB1R w KQkq - 0 7"
       },
       "rnbqkb1r/p2p1ppp/1p2p3/3nP3/3P4/2N2N2/PP3PPP/R1BQKB1R b KQkq -": {
         "games": 3,
@@ -5626,7 +5837,8 @@
         ],
         "name": "Modern Defense: Standard Line",
         "eco": "B06",
-        "family_id": "pirc-modern"
+        "family_id": "pirc-modern",
+        "fen": "rnbqk1nr/ppppppbp/6p1/8/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq - 2 3"
       },
       "rnbqk1nr/1pppppbp/p5p1/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq -": {
         "games": 2,
@@ -5671,7 +5883,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Indian Defense: Anti-Nimzo-Indian"
+            "name": "Indian Defense: Anti-Nimzo-Indian",
+            "fen": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 3"
           },
           {
             "san": "g3",
@@ -5682,12 +5895,14 @@
             "win": 0,
             "draw": 1,
             "loss": 0,
-            "name": "Indian: 1.d4 Nf6 2.Nf3 e6 3.g3"
+            "name": "Indian: 1.d4 Nf6 2.Nf3 e6 3.g3",
+            "fen": "rnbqkb1r/pppp1ppp/4pn2/8/3P4/5NP1/PPP1PP1P/RNBQKB1R b KQkq - 0 3"
           }
         ],
         "name": "Indian: 2.Nf3 e6",
         "eco": "A46",
-        "family_id": "kings-indian"
+        "family_id": "kings-indian",
+        "fen": "rnbqkb1r/pppp1ppp/4pn2/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3"
       },
       "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq -": {
         "games": 7,
@@ -5704,7 +5919,8 @@
             "win": 5,
             "draw": 0,
             "loss": 1,
-            "name": "Bogo-Indian Defense"
+            "name": "Bogo-Indian Defense",
+            "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 2 4"
           },
           {
             "san": "d5",
@@ -5715,12 +5931,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Gambit Declined"
+            "name": "Queen's Gambit Declined",
+            "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4"
           }
         ],
         "name": "Indian Defense: Anti-Nimzo-Indian",
         "eco": "E10",
-        "family_id": "kings-indian"
+        "family_id": "kings-indian",
+        "fen": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 3"
       },
       "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/5N2/PP2PPPP/RNBQKB1R w KQkq -": {
         "games": 6,
@@ -5737,12 +5955,14 @@
             "win": 5,
             "draw": 0,
             "loss": 1,
-            "name": "Bogo-Indian: 4.Bd2"
+            "name": "Bogo-Indian: 4.Bd2",
+            "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/5N2/PP1BPPPP/RN1QKB1R b KQkq - 3 4"
           }
         ],
         "name": "Bogo-Indian Defense",
         "eco": "E11",
-        "family_id": "nimzo-indian"
+        "family_id": "nimzo-indian",
+        "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 2 4"
       },
       "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/5N2/PP1BPPPP/RN1QKB1R b KQkq -": {
         "games": 6,
@@ -5759,12 +5979,14 @@
             "win": 5,
             "draw": 0,
             "loss": 1,
-            "name": "Bogo-Indian Defense: Vitolins Variation"
+            "name": "Bogo-Indian Defense: Vitolins Variation",
+            "fen": "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/5N2/PP1BPPPP/RN1QKB1R w KQkq - 0 5"
           }
         ],
         "name": "Bogo-Indian: 4.Bd2",
         "eco": "E11",
-        "family_id": "nimzo-indian"
+        "family_id": "nimzo-indian",
+        "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/5N2/PP1BPPPP/RN1QKB1R b KQkq - 3 4"
       },
       "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/5N2/PP1BPPPP/RN1QKB1R w KQkq -": {
         "games": 6,
@@ -5785,7 +6007,8 @@
         ],
         "name": "Bogo-Indian Defense: Vitolins Variation",
         "eco": "E11",
-        "family_id": "nimzo-indian"
+        "family_id": "nimzo-indian",
+        "fen": "rnbqk2r/pp1p1ppp/4pn2/2p5/1bPP4/5N2/PP1BPPPP/RN1QKB1R w KQkq - 0 5"
       },
       "rnbqk2r/pp1p1ppp/4pn2/2p5/1BPP4/5N2/PP2PPPP/RN1QKB1R b KQkq -": {
         "games": 6,
@@ -5820,7 +6043,8 @@
             "win": 3,
             "draw": 0,
             "loss": 1,
-            "name": "Bogo-Indian: Vitolins, 6.g3"
+            "name": "Bogo-Indian: Vitolins, 6.g3",
+            "fen": "rnbqk2r/pp1p1ppp/4pn2/8/1pPP4/5NP1/PP2PP1P/RN1QKB1R b KQkq - 0 6"
           },
           {
             "san": "Nbd2",
@@ -5863,7 +6087,8 @@
         ],
         "name": "Bogo-Indian: Vitolins, 6.g3",
         "eco": "E11",
-        "family_id": "nimzo-indian"
+        "family_id": "nimzo-indian",
+        "fen": "rnbqk2r/pp1p1ppp/4pn2/8/1pPP4/5NP1/PP2PP1P/RN1QKB1R b KQkq - 0 6"
       },
       "rnbqk2r/p2p1ppp/1p2pn2/8/1pPP4/5NP1/PP2PP1P/RN1QKB1R w KQkq -": {
         "games": 4,
@@ -6062,12 +6287,14 @@
             "win": 6,
             "draw": 0,
             "loss": 1,
-            "name": "Queen's Pawn: Neo-Indian"
+            "name": "Queen's Pawn: Neo-Indian",
+            "fen": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3"
           }
         ],
         "name": "Indian Defense: Normal Variation",
         "eco": "A50",
-        "family_id": "kings-indian"
+        "family_id": "kings-indian",
+        "fen": "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2"
       },
       "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -": {
         "games": 7,
@@ -6084,7 +6311,8 @@
             "win": 5,
             "draw": 0,
             "loss": 1,
-            "name": "Indian Defense: Anti-Nimzo-Indian"
+            "name": "Indian Defense: Anti-Nimzo-Indian",
+            "fen": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 3"
           },
           {
             "san": "Nc3",
@@ -6095,12 +6323,14 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Queen's Pawn: Neo-Indian"
+            "name": "Queen's Pawn: Neo-Indian",
+            "fen": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 3"
           }
         ],
         "name": "Queen's Pawn: Neo-Indian",
         "eco": "E00",
-        "family_id": "nimzo-indian"
+        "family_id": "nimzo-indian",
+        "fen": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3"
       },
       "rn1q1rk1/1b3ppp/1p1ppn2/p7/1pPP4/3Q1NP1/PP1NPPBP/R4RK1 w - -": {
         "games": 3,
@@ -6181,12 +6411,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian, Kan, 5.Nc3"
+            "name": "Sicilian, Kan, 5.Nc3",
+            "fen": "rnbqkbnr/1p1p1ppp/p3p3/2p5/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 0 4"
           }
         ],
         "name": "Sicilian: 2...e6 3.Nc3",
         "eco": "B40",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/pp1p1ppp/4p3/2p5/4P3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 1 3"
       },
       "rnbqkbnr/1p1p1ppp/p3p3/2p5/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq -": {
         "games": 2,
@@ -6207,7 +6439,8 @@
         ],
         "name": "Sicilian, Kan, 5.Nc3",
         "eco": "B40",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/1p1p1ppp/p3p3/2p5/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 0 4"
       },
       "rnbqkbnr/1p1p1ppp/p3p3/2p5/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq -": {
         "games": 2,
@@ -6242,7 +6475,8 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Kan Variation, Knight Variation"
+            "name": "Sicilian Defense: Kan Variation, Knight Variation",
+            "fen": "rnbqkbnr/1p1p1ppp/p3p3/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 1 5"
           }
         ]
       },
@@ -6261,12 +6495,14 @@
             "win": 2,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian: Kan, 5.Nc3 Qc7"
+            "name": "Sicilian: Kan, 5.Nc3 Qc7",
+            "fen": "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 2 6"
           }
         ],
         "name": "Sicilian Defense: Kan Variation, Knight Variation",
         "eco": "B43",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkbnr/1p1p1ppp/p3p3/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 1 5"
       },
       "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq -": {
         "games": 2,
@@ -6287,7 +6523,8 @@
         ],
         "name": "Sicilian: Kan, 5.Nc3 Qc7",
         "eco": "B43",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 2 6"
       },
       "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/2N2Q2/PPP2PPP/R1B1KB1R b KQkq -": {
         "games": 2,
@@ -6538,7 +6775,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Modern Defense: Two Knights Variation, Suttles Variation"
+            "name": "Modern Defense: Two Knights Variation, Suttles Variation",
+            "fen": "rnbqk1nr/pp2ppbp/2pp2p1/8/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 0 5"
           },
           {
             "san": "d5",
@@ -6549,7 +6787,8 @@
             "win": 1,
             "draw": 0,
             "loss": 0,
-            "name": "Caro-Kann: Gurgenidze: 4.Nf3 Bg7"
+            "name": "Caro-Kann: Gurgenidze: 4.Nf3 Bg7",
+            "fen": "rnbqk1nr/pp2ppbp/2p3p1/3p4/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 2 5"
           }
         ]
       },
@@ -6596,12 +6835,14 @@
             "win": 1,
             "draw": 2,
             "loss": 2,
-            "name": "Queen's Pawn Game: Torre Attack, Grünfeld Variation"
+            "name": "Queen's Pawn Game: Torre Attack, Grünfeld Variation",
+            "fen": "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/5N2/PPP1PPPP/RN1QKB1R w KQkq - 0 4"
           }
         ],
         "name": "Queen's Pawn Game: Torre Attack",
         "eco": "D03",
-        "family_id": "queens-pawn"
+        "family_id": "queens-pawn",
+        "fen": "rnbqkb1r/ppp1pppp/5n2/3p2B1/3P4/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3"
       },
       "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/5N2/PPP1PPPP/RN1QKB1R w KQkq -": {
         "games": 5,
@@ -6618,7 +6859,8 @@
             "win": 1,
             "draw": 0,
             "loss": 1,
-            "name": "Torre Attack: 3...g6 4.e3"
+            "name": "Torre Attack: 3...g6 4.e3",
+            "fen": "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/4PN2/PPP2PPP/RN1QKB1R b KQkq - 0 4"
           },
           {
             "san": "Bxf6",
@@ -6639,12 +6881,14 @@
             "win": 0,
             "draw": 1,
             "loss": 0,
-            "name": "Torre Attack: 3...g6"
+            "name": "Torre Attack: 3...g6",
+            "fen": "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/5N2/PPPNPPPP/R2QKB1R b KQkq - 1 4"
           }
         ],
         "name": "Queen's Pawn Game: Torre Attack, Grünfeld Variation",
         "eco": "D03",
-        "family_id": "queens-pawn"
+        "family_id": "queens-pawn",
+        "fen": "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/5N2/PPP1PPPP/RN1QKB1R w KQkq - 0 4"
       },
       "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/4PN2/PPP2PPP/RN1QKB1R b KQkq -": {
         "games": 2,
@@ -6675,7 +6919,8 @@
         ],
         "name": "Torre Attack: 3...g6 4.e3",
         "eco": "D03",
-        "family_id": "london"
+        "family_id": "london",
+        "fen": "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/4PN2/PPP2PPP/RN1QKB1R b KQkq - 0 4"
       },
       "rnbqkb1r/ppp1pp1p/5Bp1/3p4/3P4/5N2/PPP1PPPP/RN1QKB1R b KQkq -": {
         "games": 2,
@@ -6884,12 +7129,14 @@
             "win": 1,
             "draw": 0,
             "loss": 1,
-            "name": "Indian Defense: Knights Variation"
+            "name": "Indian Defense: Knights Variation",
+            "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 2 2"
           }
         ],
         "name": "Zukertort Opening",
         "eco": "A05",
-        "family_id": "reti"
+        "family_id": "reti",
+        "fen": "rnbqkb1r/pppppppp/5n2/8/8/5N2/PPPPPPPP/RNBQKB1R w KQkq - 2 2"
       },
       "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq -": {
         "games": 3,
@@ -6906,12 +7153,14 @@
             "win": 3,
             "draw": 0,
             "loss": 0,
-            "name": "Sicilian Defense: Najdorf Variation, Freak Attack"
+            "name": "Sicilian Defense: Najdorf Variation, Freak Attack",
+            "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKBR1 b Qkq - 1 6"
           }
         ],
         "name": "Sicilian Defense: Najdorf Variation",
         "eco": "B90",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6"
       },
       "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKBR1 b Qkq -": {
         "games": 3,
@@ -6942,7 +7191,8 @@
         ],
         "name": "Sicilian Defense: Najdorf Variation, Freak Attack",
         "eco": "B90",
-        "family_id": "sicilian"
+        "family_id": "sicilian",
+        "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKBR1 b Qkq - 1 6"
       },
       "rnbqkb1r/1p2ppp1/p2p1n2/7p/3NP3/2N5/PPP2PPP/R1BQKBR1 w Qkq -": {
         "games": 2,

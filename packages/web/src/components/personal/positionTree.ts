@@ -62,8 +62,10 @@ export function nameAt(
   let parent = tree[START_FEN4];
   for (const ply of line) {
     const node = tree[ply.fen];
-    const name = node?.name ?? parent?.moves.find((m) => m.san === ply.san)?.name;
-    if (name) found = { name, eco: node?.eco ?? '', fen: ply.fen };
+    const move = parent?.moves.find((m) => m.san === ply.san);
+    const name = node?.name ?? move?.name;
+    // The full FEN is the opening page's address; the key is the fallback.
+    if (name) found = { name, eco: node?.eco ?? '', fen: node?.fen ?? move?.fen ?? ply.fen };
     parent = node;
   }
   return found;

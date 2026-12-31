@@ -178,6 +178,9 @@ describe('position tree', () => {
       family_id: 'kings-pawn',
     });
     expect(data!.whiteTree[START4].moves[0].name).toBe("King's Pawn Game");
+    // The opening page's address is the full FEN the openings data gives.
+    expect(data!.whiteTree[AFTER_E4].fen).toBe(`${AFTER_E4} 0 1`);
+    expect(data!.whiteTree[START4].moves[0].fen).toBe(`${AFTER_E4} 0 1`);
   });
 
   it('keeps games played as Black in the Black tree only', async () => {

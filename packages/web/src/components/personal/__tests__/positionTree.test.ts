@@ -50,6 +50,7 @@ const tree: PositionTree = {
     loss: 15,
     name: "King's Pawn Game",
     eco: 'B00',
+    fen: `${E4} 0 1`,
     moves: [mv('c5', 'c7', 'c5', E4C5, 1, 'Sicilian Defense')],
   },
 };
@@ -77,7 +78,7 @@ describe('positionTree', () => {
 
   it('nameAt is the deepest named position on the line, from the move when the node was dropped', () => {
     expect(nameAt(tree, [])).toBeNull();
-    expect(nameAt(tree, [e4])).toEqual({ name: "King's Pawn Game", eco: 'B00', fen: E4 });
+    expect(nameAt(tree, [e4])).toEqual({ name: "King's Pawn Game", eco: 'B00', fen: `${E4} 0 1` });
     expect(nameAt(tree, [e4, c5])).toEqual({ name: 'Sicilian Defense', eco: '', fen: E4C5 });
   });
 

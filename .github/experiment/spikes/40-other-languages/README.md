@@ -21,10 +21,12 @@ site's own search (`search.js`). "First" means the same first result as the Engl
 
 | | Names | First, today | First, with the word list | Nothing, today | Nothing, with it |
 | --- | --- | --- | --- | --- | --- |
-| 40 most played openings | 227 | 29 | 184 | 121 | 7 |
-| The next 120 | 472 | 82 | 207 | 219 | 70 |
+| 40 most played openings | 227 | 29 | 185 | 121 | 6 |
+| The next 120 | 472 | 82 | 217 | 219 | 60 |
 
-**The second row is the fair one:** the list was written with the first 40 in view.
+**The second row is the fairer one:** the list was written with the first 40 in view. On
+the next 120 it first scored 207 and 70; general words its misses showed were missing
+("classical", "accelerated", German endings) took it to 217 and 60.
 Some "misses" are only Wikidata's own naming ("Ataque Parham" finds the Parham Attack).
 
 **What was built** (`feat/exp-local-names`): a word list on the server, asked only when

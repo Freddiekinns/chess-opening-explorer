@@ -431,3 +431,27 @@ learner's own and the other side's, instead of picking one unasked. Joins 36 and
 players recognise and sound. Kill: people close practice at the choice
 (`playthrough_start` against a pick) more than they leave Watch today. Status:
 `promising`; three mock-ups with the owner (question 10, `spikes/38-choose-a-line`).
+
+## Night 18 (2026-12-31): two ideas from outside, one for a learner not served
+
+Ways to diverge: the site's own data (pawn centres), and a learner the site doesn't
+serve (45).
+
+**44. One structure, several openings.** A learner who wants plans, not moves: "this
+centre also comes from these openings". Kill: the centre is only the opening's name
+again. Status: `killed` as a page feature.
+Log: 12-31, spike 39: 15% of 7,984 settled positions are in a centre three families
+share, and most matches on the popular pages are too general to teach anything. About
+eight real ones exist; a hand-written page of those is still possible.
+
+**45. Search in your own language.** Someone who knows the Sicilian as "Sizilianische
+Verteidigung" or "Defensa siciliana". Rests on: such people being here (76 of 205
+people from Google in 90 days have a non-English browser) and search failing them. Kill:
+nobody types those names (`search_no_results` among non-English browsers doesn't move;
+2 of 12 searchers today, so slow to read). Status: `prototype`, `feat/exp-local-names`.
+Log: 12-31, spike 40.
+
+**46. The opening's local name on its page.** "Also called: Sizilianische Verteidigung,
+Defensa siciliana". Tells a visitor they are in the right place. Kill: the names we have
+(Wikidata) cover too few of the pages people land on. It may also change what Google
+shows the page for, so it is the owner's call. Status: `untested`.

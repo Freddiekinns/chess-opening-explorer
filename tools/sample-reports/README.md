@@ -41,5 +41,5 @@ They carry the full untruncated opening lists, because the family rollups on the
 dashboard aggregate over every opening, not the top ten. Since 2026-12-31 they
 also carry each side's position tree for the Analyse board (the first 24 plies
 of every game, positions only one game reached dropped). At `limit: 100` each
-file is roughly 150–190 KB on disk, 15 KB gzipped. Keep it there unless a file
+file is roughly 170–210 KB on disk, 16 KB gzipped. Keep it there unless a file
 grows past a couple of hundred kilobytes.

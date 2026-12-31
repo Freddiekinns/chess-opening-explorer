@@ -1,8 +1,10 @@
 .page {
-  max-width: 960px;
+  /* Wide enough for the board and its column side by side, as on an opening's page. */
+  max-width: 1200px;
   margin: 0 auto;
   padding: var(--space-8) var(--space-4);
-  overflow-x: hidden;
+  /* clip, not hidden: hidden would make this the box the pinned board sticks to. */
+  overflow-x: clip;
   box-sizing: border-box;
   width: 100%;
 }

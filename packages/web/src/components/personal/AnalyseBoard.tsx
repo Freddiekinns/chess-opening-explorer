@@ -356,8 +356,9 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
       <h1>{username}</h1>
       <p className={styles.meta}>
         {platformLabel} · {games(dashboard.totalGames)} analysed
-        {note}
+        {dashboard.unclassifiedGames > 0 && ` · ${dashboard.unclassifiedGames} unrecognised`}
       </p>
+      {note && <p className={styles.note}>{note}</p>}
       <button
         type="button"
         className={styles.another}

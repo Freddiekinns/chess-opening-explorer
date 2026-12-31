@@ -67,7 +67,7 @@ const renderComponent = (prefillUsername = '') =>
   );
 
 const getPlayerHeading = (name: string): Element | undefined => {
-  const headings = screen.queryAllByRole('heading', { level: 2 });
+  const headings = screen.queryAllByRole('heading', { level: 1 });
   return headings.find((h) => h.textContent === name);
 };
 
@@ -124,7 +124,7 @@ describe('PersonalOpeningStats - Player Name Persistence', () => {
       await waitFor(() => {
         expect(getPlayerHeading('Hikaru')).toBeTruthy();
         // Both mobile and desktop views render the platform label
-        const platformLabels = screen.getAllByText('Chess.com');
+        const platformLabels = screen.getAllByText(/^Chess\.com · /);
         expect(platformLabels.length).toBeGreaterThan(0);
       });
     });
@@ -343,218 +343,6 @@ describe('PersonalOpeningStats - Player Name Persistence', () => {
       expect(analyseBtn).toBeDisabled();
     });
   });
-
-  describe('family rollup', () => {
-    const username = 'Magnus';
-    const platform = 'chess.com';
-    const limit = 500;
-    const cacheKey = buildCacheKey(username, platform, limit);
-
-    const mockDashboardWithFamily = {
-      ...mockDashboardData,
-      asWhite: [
-        {
-          fen: 'rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq c6 0 2',
-          name: 'Sicilian Defense',
-          eco: 'B20',
-          moves: '1. e4 c5',
-          family_id: 'sicilian',
-          games: 4,
-          win: 2,
-          draw: 1,
-          loss: 1,
-        },
-        {
-          fen: 'rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2',
-          name: 'Sicilian Defense: Open',
-          eco: 'B27',
-          moves: '1. e4 c5 2. Nf3',
-          family_id: 'sicilian',
-          games: 2,
-          win: 1,
-          draw: 0,
-          loss: 1,
-        },
-      ],
-    };
-
-    let originalFetch: typeof globalThis.fetch;
-
-    beforeEach(() => {
-      originalFetch = globalThis.fetch;
-      globalThis.fetch = vi.fn(async (input: RequestInfo | URL) => {
-        const url = typeof input === 'string' ? input : input.toString();
-        if (url.includes('/api/families')) {
-          return new Response(
-            JSON.stringify({
-              success: true,
-              data: [
-                {
-                  id: 'sicilian',
-                  display_name: 'Sicilian Defense',
-                  slug: 'sicilian-defense',
-                },
-              ],
-            }),
-            { status: 200, headers: { 'Content-Type': 'application/json' } }
-          );
-        }
-        return new Response('{}', { status: 200 });
-      }) as unknown as typeof globalThis.fetch;
-
-      sessionStorage.setItem(
-        FORM_STATE_KEY,
-        JSON.stringify({ username, platform, limit, activeTab: 'white' })
-      );
-      sessionStorage.setItem(
-        cacheKey,
-        JSON.stringify({ dashboard: mockDashboardWithFamily, cachedAt: Date.now() })
-      );
-    });
-
-    afterEach(() => {
-      globalThis.fetch = originalFetch;
-    });
-
-    it('renders the group-by-family toggle pressed by default', async () => {
-      renderComponent();
-
-      await waitFor(() => {
-        expect(getPlayerHeading('Magnus')).toBeTruthy();
-      });
-
-      // Toggle appears in both mobile + desktop dashboards.
-      const toggles = screen.getAllByRole('button', { name: /Group by family/ });
-      expect(toggles.length).toBeGreaterThan(0);
-      toggles.forEach((b) => expect(b).toHaveAttribute('aria-pressed', 'true'));
-    });
-
-    it('grouping is per-column: flattening white leaves black grouped', async () => {
-      const user = userEvent.setup();
-      renderComponent();
-
-      await waitFor(() => {
-        expect(getPlayerHeading('Magnus')).toBeTruthy();
-      });
-      // Wait for /api/families fetch to populate the dictionary.
-      await waitFor(() => {
-        expect(globalThis.fetch).toHaveBeenCalled();
-      });
-
-      // Family view is the default — a family header for the white Sicilian
-      // rollup is present.
-      await waitFor(() => {
-        const headers = screen.getAllByRole('button', { expanded: false });
-        expect(
-          headers.some((b) =>
-            (b.getAttribute('aria-controls') || '').includes('variations-white-sicilian')
-          )
-        ).toBe(true);
-      });
-
-      // Turn off grouping for the white column only (desktop toggle = last).
-      const whiteToggles = screen.getAllByRole('button', { name: 'Group by family, White' });
-      await user.click(whiteToggles[whiteToggles.length - 1]);
-
-      // White is no longer grouped...
-      await waitFor(() => {
-        const whiteGrouped = screen
-          .queryAllByRole('button')
-          .filter((b) => (b.getAttribute('aria-controls') || '').includes('variations-white-'));
-        expect(whiteGrouped.length).toBe(0);
-      });
-
-      // ...the white toggle reads unpressed, but black is still grouped.
-      screen
-        .getAllByRole('button', { name: 'Group by family, White' })
-        .forEach((b) => expect(b).toHaveAttribute('aria-pressed', 'false'));
-      expect(screen.getByRole('button', { name: 'Group by family, Black' })).toHaveAttribute(
-        'aria-pressed',
-        'true'
-      );
-    });
-
-    it('expands a family row to reveal its variations', async () => {
-      const user = userEvent.setup();
-      renderComponent();
-
-      await waitFor(() => {
-        expect(getPlayerHeading('Magnus')).toBeTruthy();
-      });
-      await waitFor(() => {
-        expect(globalThis.fetch).toHaveBeenCalled();
-      });
-
-      // Family view is the default — find the white Sicilian family header.
-      const familyHeaders = await screen.findAllByRole('button', { expanded: false });
-      const sicilianHeader = familyHeaders.find((b) =>
-        (b.getAttribute('aria-controls') || '').includes('variations-white-sicilian')
-      );
-      expect(sicilianHeader).toBeTruthy();
-
-      await user.click(sicilianHeader!);
-
-      await waitFor(() => {
-        expect(sicilianHeader!.getAttribute('aria-expanded')).toBe('true');
-      });
-
-      // Variation list now visible — the second variation name appears (stripped of family prefix).
-      expect(screen.getAllByText('Open').length).toBeGreaterThan(0);
-    });
-
-    it('sort menu opens and selects a sort option', async () => {
-      const user = userEvent.setup();
-      renderComponent();
-
-      await waitFor(() => {
-        expect(getPlayerHeading('Magnus')).toBeTruthy();
-      });
-
-      // Every column renders a compact "Sort: <current>" trigger (mobile active
-      // tab + both desktop columns), all reading "Most played" initially.
-      const triggers = screen.getAllByRole('button', { name: 'Sort: Most played' });
-      expect(triggers.length).toBeGreaterThan(0);
-      const trigger = triggers[0];
-      expect(trigger).toHaveAttribute('aria-expanded', 'false');
-      await user.click(trigger);
-      expect(trigger).toHaveAttribute('aria-expanded', 'true');
-
-      // Pick "Highest win rate" from the open menu.
-      const menu = screen.getByRole('menu', { name: 'Sort white openings' });
-      await user.click(within(menu).getByRole('menuitemradio', { name: 'Highest win rate' }));
-
-      // The trigger now reflects the new sort and the menu has closed.
-      await waitFor(() => {
-        expect(
-          screen.getAllByRole('button', { name: /Sort: Highest win rate/ }).length
-        ).toBeGreaterThan(0);
-      });
-      expect(screen.queryByRole('menu')).toBeNull();
-    });
-
-    it('per-column sort: changing white does not affect black', async () => {
-      const user = userEvent.setup();
-      renderComponent();
-
-      await waitFor(() => {
-        expect(getPlayerHeading('Magnus')).toBeTruthy();
-      });
-
-      // All sort triggers start on "Most played" (2 white: mobile + desktop, and
-      // 1 black: desktop). Open a white one and switch it.
-      const whiteTrigger = screen.getAllByRole('button', { name: 'Sort: Most played' })[1];
-      await user.click(whiteTrigger);
-      const whiteMenu = screen.getByRole('menu', { name: 'Sort white openings' });
-      await user.click(within(whiteMenu).getByRole('menuitemradio', { name: 'Highest win rate' }));
-
-      await waitFor(() => {
-        // Both white triggers (mobile + desktop) now read "Highest win rate"...
-        expect(screen.getAllByRole('button', { name: 'Sort: Highest win rate' }).length).toBe(2);
-      });
-      // ...while the black column is untouched.
-      expect(screen.getAllByRole('button', { name: 'Sort: Most played' })).toHaveLength(1);
-    });
-  });
 });
 
 describe('PersonalOpeningStats - blank state', () => {
@@ -658,177 +446,43 @@ describe('PersonalOpeningStats - transient states', () => {
   });
 });
 
-describe('PersonalOpeningStats - dashboard honesty', () => {
-  beforeEach(() => {
+describe('PersonalOpeningStats - the board', () => {
+  const seed = (dashboard: object, version = 'v5') => {
     sessionStorage.clear();
     sessionStorage.setItem(
       FORM_STATE_KEY,
       JSON.stringify({ username: 'tester', platform: 'chess.com', limit: 500, activeTab: 'white' })
     );
     sessionStorage.setItem(
-      buildCacheKey('tester', 'chess.com', 500),
-      JSON.stringify({ dashboard: mockDashboardData, cachedAt: Date.now() })
+      buildCacheKey('tester', 'chess.com', 500).replace(':v5:', `:${version}:`),
+      JSON.stringify({ dashboard, cachedAt: Date.now() })
     );
-  });
-
-  it('scopes the record to this run rather than a lifetime', async () => {
-    renderComponent();
-
-    expect(await screen.findByText('This analysis')).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: 'Your record' })).toBeInTheDocument();
-    expect(screen.queryByText('Career totals')).not.toBeInTheDocument();
-    expect(screen.queryByText('Overall performance')).not.toBeInTheDocument();
-    expect(screen.queryByText('Total wins')).not.toBeInTheDocument();
-  });
-
-  it('states an overall win rate, the only rate on the panel with a sample behind it', async () => {
-    // The headline cards read 100% off four games. This one covers the run.
-    renderComponent();
-
-    await screen.findByRole('heading', { name: 'Your record' });
-    const { whiteWin, blackWin, whiteDraw, blackDraw, whiteLoss, blackLoss } = mockDashboardData;
-    const wins = whiteWin + blackWin;
-    const decided = wins + whiteDraw + blackDraw + whiteLoss + blackLoss;
-    const expected = `${Math.round((wins / decided) * 100)}% win rate`;
-    expect(screen.getAllByText(expected).length).toBeGreaterThan(0);
-  });
-
-  it('states the card samples as counts, so "100%" never stands alone', async () => {
-    renderComponent();
-
-    await screen.findByRole('heading', { name: 'Your record' });
-    expect(screen.getAllByText(/won 2 of 3/i).length).toBeGreaterThan(0);
-  });
-
-  it('says why there are no highlight cards instead of headlining a thin line', async () => {
-    const thin = {
-      ...mockDashboardData,
-      asWhite: [{ ...mockDashboardData.asWhite[0], games: 2, win: 2, draw: 0, loss: 0 }],
-    };
-    sessionStorage.setItem(
-      buildCacheKey('tester', 'chess.com', 500),
-      JSON.stringify({ dashboard: thin, cachedAt: Date.now() })
-    );
-    renderComponent();
-
-    await screen.findByRole('heading', { name: 'Your record' });
-    expect(screen.queryByText('Top-performing opening')).not.toBeInTheDocument();
-    expect(screen.getAllByText(/No line has 3 games yet/).length).toBeGreaterThan(0);
-  });
-
-  it('names the games column in full, matching mobile', async () => {
-    renderComponent();
-
-    await screen.findByRole('heading', { name: 'Your record' });
-    expect(screen.queryByText('GP')).not.toBeInTheDocument();
-    expect(screen.getAllByText('Games').length).toBeGreaterThan(0);
-  });
-});
-
-// Vitest does not apply CSS modules, so no render-based test can see a colour.
-// This ordering bug shipped once already: `.statsValueWin` sat *before*
-// `.statsValue`, and at equal specificity the base rule won — the tints simply
-// did not appear, with every unit test green.
-describe('PersonalOpeningStats - stylesheet ordering', () => {
-  it('declares the win/loss tints after the base value rule that would override them', async () => {
-    // Read from disk, not via import: Vitest stubs CSS-module imports with a
-    // class-name proxy, and `?raw` is stubbed the same way.
-    const { readWebSource } = await import('../../../test/readSource');
-    const css = readWebSource('src/components/personal/PersonalOpeningStats.module.css');
-
-    expect(css.indexOf('.statsValue {')).toBeGreaterThan(-1);
-    expect(css.indexOf('.statsValueWin {')).toBeGreaterThan(css.indexOf('.statsValue {'));
-    expect(css.indexOf('.statsValueDraw {')).toBeGreaterThan(css.indexOf('.statsValue {'));
-    expect(css.indexOf('.statsValueLoss {')).toBeGreaterThan(css.indexOf('.statsValue {'));
-  });
-
-  it('tints the mobile stat tiles after the base value rule, for the same reason', async () => {
-    const { readWebSource } = await import('../../../test/readSource');
-    const css = readWebSource('src/components/personal/PersonalOpeningStats.module.css');
-
-    expect(css.indexOf('.triStatValue {')).toBeGreaterThan(-1);
-    for (const modifier of ['.triStatValueWin {', '.triStatValueDraw {', '.triStatValueLoss {']) {
-      expect(css.indexOf(modifier)).toBeGreaterThan(css.indexOf('.triStatValue {'));
-    }
-  });
-});
-
-// The summary cards are three cards drawn by two rules in two files, and every
-// complaint about them has been about the pieces disagreeing rather than about
-// any one piece. These assert the agreements, not the values.
-describe('PersonalOpeningStats - summary card row', () => {
-  const readCss = async (path: string) => {
-    const { readWebSource } = await import('../../../test/readSource');
-    return readWebSource(path);
   };
 
-  const blockOf = (css: string, selector: string) => {
-    const start = css.indexOf(`${selector} {`);
-    expect(start, `${selector} missing`).toBeGreaterThan(-1);
-    return css.slice(start, css.indexOf('}', start));
-  };
+  it('shows your games on the board, not the old record and highlight cards', async () => {
+    seed(mockDashboardData);
+    renderComponent();
 
-  it('draws every summary-card bar at one height', async () => {
-    // The record card's bar is PerfBar; the two opening cards keep their own
-    // single-fill bar. Different components, one row — so the heights have to
-    // be stated the same. `.winRateBar` was 6px against PerfBar's 8px.
-    const cardCss = await readCss('src/components/personal/PersonalOpeningStats.module.css');
-    const perfCss = await readCss('src/components/personal/PerfBar.module.css');
-
-    const height = /height:\s*([^;]+);/;
-    expect(blockOf(cardCss, '.winRateBar').match(height)?.[1].trim()).toBe(
-      blockOf(perfCss, '.track').match(height)?.[1].trim()
-    );
+    expect(await screen.findByRole('button', { name: /As White/ })).toBeInTheDocument();
+    expect(screen.getByText(/^Chess\.com · 10 games analysed/)).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Your record' })).toBeNull();
+    expect(screen.queryByText(/Top-performing/)).toBeNull();
+    expect(screen.queryByText(/Needs work/)).toBeNull();
   });
 
-  it('anchors the record card figures to the bottom so the bars share a baseline', async () => {
-    // Without this the record card's shorter content floats at the top of an
-    // equal-height grid cell, leaving its bar above its siblings' and a void
-    // under it — the original complaint.
-    const css = await readCss('src/components/personal/PersonalOpeningStats.module.css');
-    expect(blockOf(css, '.statsRows')).toMatch(/margin-top:\s*auto/);
+  it('says how many games it could not place in an opening', async () => {
+    seed(mockDashboardData);
+    renderComponent();
+    expect(await screen.findByText(/2 unrecognised/)).toBeInTheDocument();
   });
 
-  it('gives every small data label in the row the same treatment', async () => {
-    // "WINS/DRAWS/LOSSES" were tracked uppercase while the neighbouring card
-    // said "win rate" in sentence case, one card width apart.
-    const css = await readCss('src/components/personal/PersonalOpeningStats.module.css');
-    for (const selector of ['.statsLabel', '.winRateLabel', '.triStatLabel']) {
-      expect(blockOf(css, selector)).toMatch(/text-transform:\s*uppercase/);
-      expect(blockOf(css, selector)).toMatch(/letter-spacing:\s*0\.05em/);
-    }
-  });
-
-  it('leaves the same gap above the figures on both kinds of card', async () => {
-    // `.statsRows` and `.winRateRow` do one job — the minimum gap between a
-    // card's identity block and its figures, on whichever card is tallest and
-    // therefore has no `margin-top: auto` slack to give. They were stated as
-    // 20px and 16px.
-    const css = await readCss('src/components/personal/PersonalOpeningStats.module.css');
-    const padding = /padding-top:\s*([^;]+);/;
-    expect(blockOf(css, '.winRateRow').match(padding)?.[1].trim()).toBe(
-      blockOf(css, '.statsRows').match(padding)?.[1].trim()
-    );
-  });
-
-  it('reserves the name block at the height the name is capped to', async () => {
-    // The reserve and the clamp are the same decision written twice: the block
-    // holds two name lines because the name truncates after two. Raise one
-    // without the other and either a legal name overflows its box or the box
-    // reserves space nothing can ever fill.
-    const css = await readCss('src/components/personal/PersonalOpeningStats.module.css');
-    expect(blockOf(css, '.cardIdentity')).toMatch(/min-height:\s*70px/);
-    expect(blockOf(css, '.cardOpeningName')).toMatch(/-webkit-line-clamp:\s*2/);
-  });
-
-  it('states the opening headline size once, so the reserve can be arithmetic', async () => {
-    // 70px is two lines of --text-xl at line-height 1.2 plus the moves line. A
-    // second `.cardOpeningName` font-size anywhere in the file makes that sum
-    // false at some width. The old @media (max-width: 768px) pair said 17px —
-    // dead, since `.desktopDashboard` is display:none there, but it read live.
-    const css = await readCss('src/components/personal/PersonalOpeningStats.module.css');
-    expect(css.match(/\.cardOpeningName\s*\{/g)).toHaveLength(1);
-    expect(blockOf(css, '.cardOpeningName')).toMatch(/font-size:\s*var\(--text-xl\)/);
-    expect(blockOf(css, '.cardOpeningName')).toMatch(/line-height:\s*1\.2/);
+  it('analyses again rather than drawing a board from a result cached before the board', async () => {
+    const old: Partial<typeof mockDashboardData> = { ...mockDashboardData };
+    delete old.whiteTree;
+    delete old.blackTree;
+    seed(old, 'v4');
+    renderComponent();
+    expect(await screen.findByRole('heading', { name: 'Analyse your games' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /As White/ })).toBeNull();
   });
 });

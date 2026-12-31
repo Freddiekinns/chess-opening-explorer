@@ -41,6 +41,9 @@ its browser here; read CI's. Runs can't re-run CI (403). To walk a built copy:
 ## Open with the owner
 Question 10, default on Monday 2027-01-04. Its pictures only opened from 12-31.
 
+CI's Security Audit fails on every PR since 12-31 (a new `ws` advisory, not ours; the
+lockfile is out of bounds). The owner is told in #249.
+
 ## Counters
 - Week of 2026-12-28: explore 1, deliver 2. One explore night due (two runs left).
 - Phase 2 nights: 18 of 20. The retrospective (`retro.md`) follows night 20.

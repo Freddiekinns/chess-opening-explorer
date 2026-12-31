@@ -9,7 +9,12 @@
  * Its tests live in `packages/web/src/components/personal/__tests__/` — this
  * package's own `tests/` directory is run by neither Jest nor Vitest.
  */
-import { lookupOpeningFromPGN, type OpeningForLookup } from './pgn-utils.js';
+import {
+  generateMovesFromPGN,
+  lookupOpeningFromPGN,
+  type OpeningForLookup,
+  type PlyMove,
+} from './pgn-utils.js';
 
 export type Side = 'white' | 'black';
 export type Result = 'win' | 'draw' | 'loss';
@@ -51,6 +56,101 @@ export interface DashboardData {
   blackLoss: number;
   asWhite: OpeningAgg[];
   asBlack: OpeningAgg[];
+  /** Every matched game's first moves, position by position, for the board. */
+  whiteTree: PositionTree;
+  blackTree: PositionTree;
+}
+
+/** How far into each game the board follows it. */
+export const TREE_MAX_PLIES = 24;
+export const START_FEN4 = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -';
+
+export interface TreeMove {
+  san: string;
+  from: string;
+  to: string;
+  /** 4-part FEN of the position it leads to. */
+  next: string;
+  games: number;
+  win: number;
+  draw: number;
+  loss: number;
+  /** The next position's opening name, when it is one. */
+  name?: string;
+}
+
+export interface TreeNode {
+  games: number;
+  win: number;
+  draw: number;
+  loss: number;
+  name?: string;
+  eco?: string;
+  family_id?: string;
+  /** Most played first. */
+  moves: TreeMove[];
+}
+
+/** Keyed by 4-part FEN; the start position is always present once a game is. */
+export type PositionTree = Record<string, TreeNode>;
+
+const fen4 = (fen: string) => fen.split(' ').slice(0, 4).join(' ');
+
+function nodeFor(tree: PositionTree, fen: string, openingsMap: Map<string, OpeningForLookup>) {
+  let node = tree[fen];
+  if (!node) {
+    const opening = openingsMap.get(fen);
+    node = { games: 0, win: 0, draw: 0, loss: 0, moves: [] };
+    if (opening) {
+      node.name = opening.name;
+      node.eco = opening.eco;
+      node.family_id = opening.family_id;
+    }
+    tree[fen] = node;
+  }
+  return node;
+}
+
+/** Adds one game's moves to the tree: every position it reached, and every move it made. */
+export function addToTree(
+  tree: PositionTree,
+  plies: PlyMove[],
+  result: Result,
+  openingsMap: Map<string, OpeningForLookup>
+): void {
+  let node = nodeFor(tree, START_FEN4, openingsMap);
+  node.games += 1;
+  node[result] += 1;
+  for (const ply of plies) {
+    const next = fen4(ply.fen);
+    let move = node.moves.find((m) => m.san === ply.san);
+    if (!move) {
+      move = { san: ply.san, from: ply.from, to: ply.to, next, games: 0, win: 0, draw: 0, loss: 0 };
+      const name = openingsMap.get(next)?.name;
+      if (name) move.name = name;
+      node.moves.push(move);
+    }
+    move.games += 1;
+    move[result] += 1;
+    node = nodeFor(tree, next, openingsMap);
+    node.games += 1;
+    node[result] += 1;
+  }
+}
+
+/**
+ * Drops positions only one game reached (their move into them stays, so the
+ * game is still counted), and orders each position's moves, most played first.
+ * Keeps the sessionStorage cache and the sample fixtures small.
+ */
+export function pruneTree(tree: PositionTree): PositionTree {
+  for (const [fen, node] of Object.entries(tree)) {
+    if (node.games < 2 && fen !== START_FEN4) delete tree[fen];
+  }
+  for (const node of Object.values(tree)) {
+    node.moves.sort((a, b) => b.games - a.games || b.win - a.win);
+  }
+  return tree;
 }
 
 export function parsePgnHeaders(pgn: string): Record<string, string> {
@@ -139,6 +239,8 @@ export async function analyseGames(
 
   const asWhite = new Map<string, OpeningAgg>();
   const asBlack = new Map<string, OpeningAgg>();
+  const whiteTree: PositionTree = {};
+  const blackTree: PositionTree = {};
   let classified = 0;
   let unclassified = 0;
   let whiteGames = 0;
@@ -187,6 +289,12 @@ export async function analyseGames(
         upsertAgg(asBlack, opening, result);
         blackGames += 1;
       }
+      addToTree(
+        side === 'white' ? whiteTree : blackTree,
+        generateMovesFromPGN(pgn, TREE_MAX_PLIES),
+        result,
+        openingsMap
+      );
     }
 
     onProgress?.(i + 1, gamesPgn.length);
@@ -212,5 +320,7 @@ export async function analyseGames(
     // The flat "all openings" view caps its own display.
     asWhite: sortAgg(Array.from(asWhite.values())),
     asBlack: sortAgg(Array.from(asBlack.values())),
+    whiteTree: pruneTree(whiteTree),
+    blackTree: pruneTree(blackTree),
   };
 }

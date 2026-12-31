@@ -169,6 +169,42 @@ export function generateFENsFromPGN(pgnText: string): string[] {
   return fens;
 }
 
+/** One move of a game, with the squares it joins and the position after it. */
+export interface PlyMove {
+  san: string;
+  from: string;
+  to: string;
+  /** Full FEN after the move. */
+  fen: string;
+}
+
+/**
+ * The moves of a PGN with their squares, up to `maxPlies`. Same parsing as
+ * `generateFENsFromPGN`, which drops the squares the board needs to draw them.
+ */
+export function generateMovesFromPGN(pgnText: string, maxPlies = Infinity): PlyMove[] {
+  const moveText = extractMoveText(pgnText);
+  if (!moveText) return [];
+
+  const movePattern = /([KQRBN]?[a-h]?[1-8]?x?[a-h][1-8](?:=[QRBN])?|O-O-O|O-O)(?:\+|#)?/gi;
+  const moves = moveText.match(movePattern) || [];
+  const chess = new Chess();
+  const out: PlyMove[] = [];
+
+  for (const move of moves) {
+    if (out.length >= maxPlies) break;
+    try {
+      const result = chess.move(move);
+      if (!result) break;
+      out.push({ san: result.san, from: result.from, to: result.to, fen: chess.fen() });
+    } catch {
+      break;
+    }
+  }
+
+  return out;
+}
+
 /**
  * Builds a Map of FEN -> Opening for efficient lookup
  * Only uses the position portion of FEN (first part before space)

@@ -239,4 +239,26 @@ describe('AnalyseBoard, an opening only one game reached', () => {
       expect.stringContaining(`/opening/${encodeURIComponent(modernFen)}?`)
     );
   });
+
+  it('a row still loading when the side changes does not land on the new side', async () => {
+    render(
+      <MemoryRouter>
+        <AnalyseBoard
+          dashboard={lone}
+          username="alice"
+          platform="chess.com"
+          familiesDict={{}}
+          onAnother={() => {}}
+        />
+      </MemoryRouter>
+    );
+    const list = screen.getByRole('list', { name: 'Your openings' });
+    fireEvent.click(within(list).getByRole('button', { name: /^Sicilian: 1 game/ }));
+    fireEvent.click(within(list).getByRole('button', { name: /^Modern Variation: 1 game/ }));
+    fireEvent.click(card(/As Black/));
+    await new Promise((r) => setTimeout(r, 100));
+    expect(card(/As Black/)).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.queryByText('B50 · 1 game')).toBeNull();
+    expect(screen.getByText('None of these games were played as Black.')).toBeInTheDocument();
+  });
 });

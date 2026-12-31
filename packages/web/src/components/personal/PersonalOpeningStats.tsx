@@ -1,11 +1,15 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import type { OpeningForLookup } from '../../../../shared/src';
 import styles from './PersonalOpeningStats.module.css';
-import { AnalyseBoard } from './AnalyseBoard';
 import { usePersonalGames, useFormStatePersistence } from './usePersonalGames';
 import { useFamiliesDict } from './useFamilyRollups';
 import { formatSampleDate, SAMPLE_REPORTS } from './sampleReports';
 import { GearIcon, PlatformRadioGroup, UserIcon } from './PersonalStatsControls';
+
+// The board view comes with a result, not with the landing screen.
+const AnalyseBoard = lazy(() =>
+  import('./AnalyseBoard').then((m) => ({ default: m.AnalyseBoard }))
+);
 
 /* ==============================
    MAIN COMPONENT
@@ -295,19 +299,21 @@ export const PersonalOpeningStats: React.FC<{
 
       {/* ===== DASHBOARD: your games on the board ===== */}
       {dashboard && (
-        <AnalyseBoard
-          key={`${displayedPlatform}:${displayedUsername}:${dashboard.totalGames}`}
-          dashboard={dashboard}
-          username={displayedUsername}
-          platform={displayedPlatform}
-          familiesDict={familiesDict}
-          onAnother={() => setShowSearchOverlay(true)}
-          note={
-            // A snapshot of real games goes stale, so the date is part of the claim.
-            sample &&
-            `Sample report · ${sample.username}’s ${sample.dashboard.totalGames} most recent rated games, as of ${formatSampleDate(sample.generatedAt)}.`
-          }
-        />
+        <Suspense fallback={null}>
+          <AnalyseBoard
+            key={`${displayedPlatform}:${displayedUsername}:${dashboard.totalGames}`}
+            dashboard={dashboard}
+            username={displayedUsername}
+            platform={displayedPlatform}
+            familiesDict={familiesDict}
+            onAnother={() => setShowSearchOverlay(true)}
+            note={
+              // A snapshot of real games goes stale, so the date is part of the claim.
+              sample &&
+              `Sample report · ${sample.username}’s ${sample.dashboard.totalGames} most recent rated games, as of ${formatSampleDate(sample.generatedAt)}.`
+            }
+          />
+        </Suspense>
       )}
     </div>
   );

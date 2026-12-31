@@ -8,7 +8,7 @@ import { useIsMobile } from '../../hooks/useMediaQuery';
 import type { LineState } from '../../hooks/useBoardLine';
 import { track } from './analyseAction';
 import { BoardMoves } from './BoardMoves';
-import { replayMoves } from './replayMoves';
+import { replayMoves, warmReplay } from './replayMoves';
 import { YourOpenings, type PickedOpening } from './YourOpenings';
 import type { SortMode } from './familyAggregation';
 import { ResultBar } from './ResultBar';
@@ -85,6 +85,11 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   const deskRef = useRef<HTMLDivElement>(null);
   /** Phone: the list's top before its view changed, to put it back there. */
   const anchor = useRef<number | null>(null);
+  /** Counts the board's changes, so a row still loading can't land after a newer one. */
+  const change = useRef(0);
+
+  // chess.js replays a picked row; fetch it now so the first click doesn't wait.
+  useEffect(() => warmReplay(), []);
 
   const tree: PositionTree = side === 'white' ? dashboard.whiteTree : dashboard.blackTree;
   const shown = useMemo(() => line.slice(0, ply), [line, ply]);
@@ -116,11 +121,13 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
         : null;
 
   const step = (to: number) => {
+    change.current += 1;
     setPly(Math.max(0, Math.min(line.length, to)));
     setShowAll(false);
   };
 
   const play = (move: TreeMove) => {
+    change.current += 1;
     const next: Ply = { san: move.san, from: move.from, to: move.to, fen: move.next };
     if (line[ply]?.san === move.san) setPly(ply + 1);
     else {
@@ -163,7 +170,14 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   }, [back]);
 
   const pick = async (moves: string, opening?: PickedOpening) => {
-    const plies = await replayMoves(moves);
+    const mine = (change.current += 1);
+    let plies: Ply[];
+    try {
+      plies = await replayMoves(moves);
+    } catch {
+      return; // chess.js didn't load: the board stays where it was.
+    }
+    if (mine !== change.current) return;
     setLine(plies);
     setPly(plies.length);
     setPicked(opening ? { at: plies.length, opening } : null);
@@ -178,6 +192,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
 
   const chooseSide = (s: Side) => {
     if (s === side) return;
+    change.current += 1;
     beforeListChange();
     setOpen(new Set());
     setSide(s);

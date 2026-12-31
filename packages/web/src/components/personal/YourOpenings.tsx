@@ -85,6 +85,13 @@ function commonStart(lines: Row[]): string[] {
   return all[0].slice(0, n);
 }
 
+/** Whether an opening's own name is the family's ("Sicilian Defense" in "Sicilian Defense"). */
+function sharesName(openingFamily: string, familyTitle: string): boolean {
+  const a = openingFamily.replace(/:$/, '').trim().toLowerCase();
+  const b = familyTitle.trim().toLowerCase();
+  return a.startsWith(b) || b.startsWith(a);
+}
+
 const startsWith = (line: string[], start: string[]) =>
   start.length > 0 && start.every((san, i) => line[i] === san);
 
@@ -223,7 +230,7 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
   );
 
   /** `flat`: an opening on its own. `sub`: a line in its family. `once`: a family met once. */
-  const line = (r: Row, mode: 'flat' | 'sub' | 'once') => {
+  const line = (r: Row, mode: 'flat' | 'sub' | 'once', familyTitle = '') => {
     const inFamily = mode !== 'flat';
     const sans = sansFromMoves(r.moves);
     const [family, variation] = split(r.name);
@@ -233,6 +240,17 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
     let sub: React.ReactNode = null;
     if (mode === 'once') {
       name = r.name;
+      spoken = r.name;
+      sub = <span className={styles.mono}>{moves}</span>;
+    } else if (mode === 'sub' && !sharesName(family || r.name, familyTitle)) {
+      // "Nimzo-Larsen Attack: Indian Variation" under "Irregular Openings" needs its own name.
+      name = variation ? (
+        <>
+          {family} <span className={styles.variation}>{variation}</span>
+        </>
+      ) : (
+        r.name
+      );
       spoken = r.name;
       sub = <span className={styles.mono}>{moves}</span>;
     } else if (!inFamily) {
@@ -345,7 +363,7 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
               </button>
             </li>
           )}
-          {lines.map((l) => line(l, 'sub'))}
+          {lines.map((l) => line(l, 'sub', f.name))}
         </>,
         start
       );

@@ -185,3 +185,34 @@ describe('YourOpenings', () => {
     );
   });
 });
+
+describe('YourOpenings lines in a family named for something else', () => {
+  it('keeps the opening’s own name when the family does not say it', () => {
+    const lines = [
+      row('Nimzo-Larsen Attack: Indian Variation', '1. b3 Nf6', 'irregular', 3, 3, 0, 0),
+      row('Nimzo-Larsen Attack', '1. b3', 'irregular', 2, 1, 0, 1),
+    ];
+    render(
+      <YourOpenings
+        dashboard={dashboardOf(lines)}
+        side="white"
+        familiesDict={{ irregular: { id: 'irregular', display_name: 'Irregular Openings' } }}
+        group="family"
+        sort="frequency"
+        open={new Set(['irregular'])}
+        currentSans={[]}
+        onGroup={() => {}}
+        onSort={() => {}}
+        onToggle={() => {}}
+        onPick={() => {}}
+      />
+    );
+    expect(
+      screen.getByRole('button', { name: /^Nimzo-Larsen Attack: Indian Variation: 3 games/ })
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole('button', { name: /^Nimzo-Larsen Attack: 2 games/ })
+    ).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /^Main line/ })).toBeNull();
+  });
+});

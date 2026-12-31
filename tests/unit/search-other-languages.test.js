@@ -1,0 +1,59 @@
+/**
+ * An opening typed by its name in another language ("Sizilianische
+ * Verteidigung"). Two in five visitors from Google have a browser that isn't in
+ * English, and these found nothing. Runs on the real corpus: the claim is about
+ * which opening comes first.
+ */
+const searchService = require('../../packages/api/src/services/search-service');
+const { toEnglish } = require('../../packages/api/src/services/search/otherLanguages');
+
+const first = async (query, options = { otherLanguages: true }) => {
+  const { results } = await searchService.search(query, { limit: 5, ...options });
+  return results[0]?.name;
+};
+
+describe('search by an opening name in another language', () => {
+  beforeAll(() => searchService.initialize());
+
+  test.each([
+    // Spanish, Portuguese, French, Italian
+    ['Defensa siciliana', 'Sicilian Defense'],
+    ['Defesa Caro-Kann', 'Caro-Kann Defense'],
+    ['défense française', 'French Defense'],
+    ['Difesa francese', 'French Defense'],
+    ['Apertura española', 'Ruy Lopez'],
+    ['Gambetto di donna', "Queen's Gambit"],
+    ['partie écossaise', 'Scotch Game'],
+    // German, Polish: compounds and case endings
+    ['Sizilianische Verteidigung', 'Sicilian Defense'],
+    ['Damengambit', "Queen's Gambit"],
+    ['Königsindisch', "King's Indian Defense"],
+    ['Obrona Philidora', 'Philidor Defense'],
+    // Russian, Vietnamese
+    ['сицилианская защита', 'Sicilian Defense'],
+    ['Защита Каро — Канн', 'Caro-Kann Defense'],
+    ['Phòng thủ Pháp', 'French Defense'],
+  ])('%s leads with %s', async (query, name) => {
+    expect(await first(query)).toBe(name);
+  });
+
+  test('a variation keeps its own words', async () => {
+    expect(await first('Defensa siciliana variante Najdorf')).toMatch(/Najdorf/);
+  });
+
+  test('is off unless asked for', async () => {
+    expect(await first('Sizilianische Verteidigung', {})).toBeUndefined();
+  });
+
+  test.each([
+    'aggressive openings',
+    'solid defence for black',
+    'openings for beginners',
+    'attacking d4',
+    'sicillian',
+    'fried liver',
+    'de la bourdonnais',
+  ])('leaves an English query alone: %s', (query) => {
+    expect(toEnglish(query)).toBeNull();
+  });
+});

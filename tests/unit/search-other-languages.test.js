@@ -1,7 +1,7 @@
 /**
  * An opening typed by its name in another language ("Sizilianische
- * Verteidigung"). Two in five visitors from Google have a browser that isn't in
- * English, and these found nothing. Runs on the real corpus: the claim is about
+ * Verteidigung"). More than a third of visitors from Google have a browser that isn't
+ * in English, and most of these found nothing. Runs on the real corpus: the claim is about
  * which opening comes first.
  */
 const searchService = require('../../packages/api/src/services/search-service');
@@ -39,9 +39,27 @@ describe('search by an opening name in another language', () => {
     ['Partita dei quattro cavalli', 'Four Knights Game'],
     ['défense russe', "Petrov's Defense"],
     ['Gambit Hậu', "Queen's Gambit"],
+    // "Defence" is part of these names, not only a kind of opening.
+    ['Defensa inglesa', 'English Defense'],
+    ['Defensa polaca', 'Polish Defense'],
+    ['Defensa húngara', 'Hungarian Defense'],
+    // Still being typed.
+    ['apertura esp', 'Ruy Lopez'],
+    ['gambito de dam', "Queen's Gambit"],
+    ['sizilianische ver', 'Sicilian Defense'],
+    // With a level, which searches again for the rest.
+    ['Sizilianische Verteidigung for beginners', 'Sicilian Defense'],
   ])('%s leads with %s', async (query, name) => {
     expect(await first(query)).toBe(name);
   });
+
+  // "Blackmar" isn't in the list. Dropping it left "gambit", the Queen's.
+  test.each(['гамбит Блэкмара', 'Атака Торре'])(
+    'does not guess at a name it lacks: %s',
+    (query) => {
+      expect(toEnglish(query)).toBeNull();
+    }
+  );
 
   test('a variation keeps its own words', async () => {
     expect(await first('Defensa siciliana variante Najdorf')).toMatch(/Najdorf/);

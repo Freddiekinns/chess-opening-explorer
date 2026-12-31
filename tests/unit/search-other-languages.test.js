@@ -42,7 +42,10 @@ describe('search by an opening name in another language', () => {
     // "Defence" is part of these names, not only a kind of opening.
     ['Defensa inglesa', 'English Defense'],
     ['Defensa polaca', 'Polish Defense'],
-    ['Defensa húngara', 'Hungarian Defense'],
+    ['Defensa húngara', 'Hungarian Defence'], // the corpus's spelling
+    // A whole name of ours, not the start of "Nimzowitsch-Indisch".
+    ['Defensa Nimzowitsch', 'Nimzowitsch Defense'],
+    ['partie dame', "Queen's Pawn Game"],
     // Still being typed.
     ['apertura esp', 'Ruy Lopez'],
     ['gambito de dam', "Queen's Gambit"],

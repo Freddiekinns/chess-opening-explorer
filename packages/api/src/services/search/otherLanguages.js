@@ -5,8 +5,7 @@
  * to the people typing them. Word by word rather than a list of whole names, so
  * that a variation keeps working: "Defensa siciliana variante Najdorf".
  *
- * `search()` asks this only once a name as typed has matched nothing, so an
- * English query never reaches it. Checked by hand against Wikidata's labels in
+ * `search()` asks this only when no name has the words as typed. Checked by hand against Wikidata's labels in
  * Spanish, Portuguese, French, Italian, German, Polish, Russian and Vietnamese.
  */
 
@@ -45,10 +44,17 @@ const NAMES = {
   'bishops opening': 'lauferspiel, apertura de alfil, apertura del alfil, abertura do bispo, debut du fou, partita di alfiere, partita dell alfiere, debiut gonca, дебют слона',
   'center game': 'mittelgambit, apertura del centro, abertura do centro, partie du centre, partita del centro, debiut centralny, центральный дебют',
   'queens pawn':
-    'damenbauernspiel, peon de dama, peao da dama, pion dame, pedone di donna, дебют ферзевых пешек',
+    'damenbauernspiel, partie dame, peon de dama, peao da dama, pion dame, pedone di donna, дебют ферзевых пешек',
   'kings knight':
     'konigsspringerspiel, cavalo do rei, cavalier roi, cavallo di re, дебют королевского коня',
   berlin: 'berliner, berlinesa, berlinense, berlinoise, berlinese, berlinska, берлинская',
+  // Where "defence" tells two openings apart.
+  'english defense':
+    'defensa inglesa, defesa inglesa, défense anglaise, difesa inglese, englische verteidigung, obrona angielska, английская защита',
+  'polish defense':
+    'defensa polaca, defesa polaca, défense polonaise, difesa polacca, polnische verteidigung, obrona polska, польская защита',
+  'hungarian defense':
+    'defensa hungara, defesa hungara, défense hongroise, difesa ungherese, ungarische verteidigung, obrona wegierska, венгерская защита',
   // Players' names, where the spelling or a case ending differs.
   'caro kann': 'каро канн',
   alekhine: 'алехин, alechin, alechina, aljechin, алехина',
@@ -85,7 +91,7 @@ const NAMES = {
   system: 'sistema, systeme, система',
 };
 
-/** "Defence", "opening", "game", "variation": they show the language, not the opening. */
+/** "Defence", "opening", "game", "variation": they show the language, and seldom the opening. */
 const GENERIC =
   'defensa, defesa, difesa, verteidigung, obrona, защита, apertura, abertura, ouverture, eroffnung, otwarcie, debiut, debut, дебют, начало, partida, partie, partita, partia, партия, variante, wariant, вариант, phong thu, khai cuoc, van co';
 
@@ -112,6 +118,25 @@ for (const [english, others] of Object.entries(NAMES)) {
 }
 const LONGEST = Math.max(...[...ENGLISH.keys()].map((phrase) => phrase.split(' ').length));
 
+/** The words we translate into. Typed whole, they are names, not the start of one. */
+const OURS = new Set(Object.keys(NAMES).join(' ').split(' '));
+
+/** What kind of line, not which: alone, they can't say what an unknown name is. */
+const KINDS = new Set(
+  'gambit attack system accepted declined exchange advance closed open classical accelerated'.split(' ')
+);
+
+/** The English for a phrase, or for the start of one when it ends the query. */
+function lookUp(words, from, length, known) {
+  const phrase = words.slice(from, from + length).join(' ');
+  if (ENGLISH.has(phrase)) return ENGLISH.get(phrase);
+  // Half typed: only beside words we know, so "class" alone stays English.
+  const typing = from + length === words.length && words.at(-1).length >= 3;
+  if (!typing || (length === 1 && (!known || OURS.has(phrase)))) return undefined;
+  const whole = [...ENGLISH.keys()].find((key) => key.startsWith(phrase));
+  return whole && ENGLISH.get(whole);
+}
+
 /**
  * The query in our words, or null when nothing in it is known to be another
  * language's. The longest phrase wins: "gambito de dama" before "gambito".
@@ -120,18 +145,24 @@ function toEnglish(query) {
   const words = fold(query).split(' ');
   const english = [];
   let known = false;
+  let unreadable = false;
   for (let i = 0; i < words.length; ) {
     let length = Math.min(LONGEST, words.length - i);
-    while (length > 0 && !ENGLISH.has(words.slice(i, i + length).join(' '))) length--;
+    let found;
+    while (length > 0 && (found = lookUp(words, i, length, known)) === undefined) length--;
     if (length > 0) {
-      english.push(ENGLISH.get(words.slice(i, i + length).join(' ')));
+      english.push(found);
       known = true;
+    } else if (/[^a-z0-9]/.test(words[i])) {
+      unreadable = true; // our names are in Latin letters, so it could only be dropped
     } else if (!FILLER.has(words[i])) {
       english.push(words[i]);
     }
     i += length || 1;
   }
-  return (known && english.filter(Boolean).join(' ')) || null;
+  const result = english.filter(Boolean);
+  if (!known || (unreadable && result.every((word) => KINDS.has(word)))) return null;
+  return result.join(' ') || null;
 }
 
 module.exports = { toEnglish, fold, ENGLISH };

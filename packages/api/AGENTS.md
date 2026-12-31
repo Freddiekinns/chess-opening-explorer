@@ -87,9 +87,9 @@ to pass, and `packPosition` to carry any new field.
 ## Names in other languages
 
 `search/otherLanguages.js` puts "Sizilianische Verteidigung" into our words.
-`search()` asks it only when no name has the query's words, so it never changes
-an English search, and the client half needs no copy: it finds nothing and
-waits. Off for visitors until `OTHER_LANGUAGES_ON` in `openings.routes.js` is
+`search()` asks it only when no name has the query's words, so a search that
+matches a name in English never changes. The client half has no copy: the
+server's list replaces whatever it painted. Off for visitors until `OTHER_LANGUAGES_ON` in `openings.routes.js` is
 true; previews and `&lab=names` on the route have it.
 
 ## Search responses are projected

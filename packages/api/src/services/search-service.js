@@ -202,8 +202,7 @@ class SearchService {
       // hid the wait behind a local index) and the top bar (which could not).
       const byName = this.searchByName(normalizedQuery, sanitizedOptions);
       // The name in another language: "Sizilianische Verteidigung". Asked only
-      // when no name has these words, so it can't change what an English query
-      // finds. Letters inside a word don't count: "russe" is in "Brussels". A
+      // when no name has these words. Letters inside a word don't count: "russe" is in "Brussels". A
       // case ending the list lacks is a near miss, which `respell` puts right.
       const translated =
         options.otherLanguages && !this.nameIndex.isNamed(byName.results) && toEnglish(normalizedQuery);
@@ -225,7 +224,11 @@ class SearchService {
       // so "Beginner's Trap" is still a name.
       const level = QueryUtils.levelInQuery(normalizedQuery);
       if (level) {
-        const atLevel = { ...sanitizedOptions, band: level.band };
+        const atLevel = {
+          ...sanitizedOptions,
+          band: level.band,
+          otherLanguages: options.otherLanguages,
+        };
         const result = level.rest
           ? await this.search(level.rest, atLevel)
           : this.getAllOpenings(atLevel);

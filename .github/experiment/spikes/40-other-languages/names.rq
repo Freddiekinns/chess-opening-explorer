@@ -1,0 +1,7 @@
+SELECT ?item ?en ?lang ?label ?pgn WHERE {
+  ?item wdt:P31/wdt:P279* wd:Q103632 .
+  ?item rdfs:label ?en FILTER(LANG(?en)="en") .
+  ?item rdfs:label ?label . BIND(LANG(?label) AS ?lang)
+  FILTER(?lang IN ("es","fr","de","pt","it","pl","ru","vi","id"))
+  OPTIONAL { ?item wdt:P8286 ?pgn }
+}

@@ -84,3 +84,6 @@ export function isMine(line: Ply[], side: 'white' | 'black'): boolean {
   const turn = fenAt(line).split(' ')[1];
   return (turn === 'w') === (side === 'white');
 }
+
+/** `TREE_MAX_PLIES` in personal-analysis: how far into each game the tree goes. */
+export const TREE_PLIES = 24;

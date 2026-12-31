@@ -1,0 +1,355 @@
+/* ---------- header ---------- */
+.who {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'name btn' 'meta btn';
+  column-gap: var(--space-4);
+  align-items: center;
+  margin-bottom: var(--space-5);
+}
+
+.who h1 {
+  grid-area: name;
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--font-family-headline);
+  font-size: var(--text-3xl);
+  line-height: 1.1;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.meta {
+  grid-area: meta;
+  margin: var(--space-0-5) 0 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.another {
+  grid-area: btn;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  min-height: 40px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-text-primary);
+  font: inherit;
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+}
+
+.another:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-raised);
+}
+
+.another svg {
+  width: 17px;
+  height: 17px;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- side cards ---------- */
+.sides {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+  min-height: 44px;
+  padding: 9px var(--space-3) 10px;
+  border: 1px solid var(--border-hover);
+  border-radius: 10px;
+  background: var(--surface-base);
+  color: var(--color-text-primary);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.side[aria-pressed='true'] {
+  padding: 8px 11px 9px;
+  border: 2px solid var(--color-text-primary);
+  background: var(--surface-raised);
+}
+
+.side:not([aria-pressed='true']) [role='img'] > span {
+  opacity: 0.55;
+}
+
+.sideLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-1-5);
+  font-size: var(--text-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+}
+
+.side[aria-pressed='true'] .sideLabel {
+  color: var(--color-text-primary);
+}
+
+.sideLabel small {
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-normal);
+  color: var(--color-text-secondary);
+}
+
+/* ---------- the name: a box of two lines, so a longer name moves nothing ---------- */
+.nameBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: calc(2 * 1.15em);
+  font-family: var(--font-family-headline);
+  font-size: var(--text-xl);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.15;
+}
+
+.nameBox h2 {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  font: inherit;
+}
+
+.variation {
+  color: var(--color-brand-orange);
+}
+
+.recordText {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.study {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  height: 40px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--color-brand-orange);
+  border-radius: var(--radius-md);
+  color: var(--color-brand-orange);
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.study:hover {
+  background: var(--accent-a12);
+}
+
+.study svg {
+  width: 16px;
+  height: 16px;
+}
+
+.off {
+  visibility: hidden;
+}
+
+/* ---------- board, strip and controls ---------- */
+.board {
+  width: 100%;
+}
+
+.controls {
+  display: flex;
+  gap: var(--space-0-5);
+  margin-top: var(--space-1);
+  margin-left: -10px;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5);
+  min-width: 44px;
+  height: 40px;
+  padding: 0 var(--space-2-5);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: var(--text-base);
+  cursor: pointer;
+}
+
+.icon:hover:not(:disabled) {
+  background: var(--surface-raised);
+  color: var(--color-text-primary);
+}
+
+.icon:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.reset svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* ---------- phone: one scroll ---------- */
+.phone {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.phone .who {
+  grid-template-areas: 'name btn' 'meta meta';
+  margin-bottom: 0;
+}
+
+.phone .who h1 {
+  font-size: var(--text-2xl);
+}
+
+.phone .another {
+  font-size: var(--text-sm);
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.record {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--space-2-5);
+  align-items: center;
+  height: 40px;
+}
+
+.phone .controls {
+  margin-top: calc(-1 * var(--space-2));
+}
+
+.panel {
+  margin-top: var(--space-2);
+}
+
+/* ---------- computer: the opening page's layout ---------- */
+.desk {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 var(--space-10);
+  align-items: start;
+}
+
+/* Board, strip and controls fit under the top bar, whatever the window's height. */
+.left {
+  position: sticky;
+  top: calc(60px + var(--space-4));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: clamp(360px, calc(100dvh - 60px - 32px - 200px), 560px);
+}
+
+.left .controls {
+  margin-top: calc(-1 * var(--space-2));
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* The name, record and tabs stay put; only the tab's content scrolls. */
+.rightHead {
+  position: sticky;
+  top: 60px;
+  z-index: 3;
+  margin-top: calc(-1 * var(--space-4));
+  padding-top: var(--space-4);
+  background: var(--surface-base);
+}
+
+.deskTitle {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.deskTitle .nameBox {
+  flex: 1;
+  justify-content: flex-start;
+  font-size: var(--text-3xl);
+}
+
+.deskRecord {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.tabs {
+  display: flex;
+  gap: var(--space-6);
+  margin-top: var(--space-5);
+  border-bottom: 1px solid var(--border-default);
+}
+
+.tabs button {
+  position: relative;
+  padding: var(--space-2-5) 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: var(--text-md);
+  cursor: pointer;
+}
+
+.tabs button:hover {
+  color: var(--color-text-primary);
+}
+
+.tabs button[aria-selected='true'] {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.tabs button[aria-selected='true']::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: var(--color-text-primary);
+}
+
+.tabPanel {
+  padding: var(--space-4) 0 var(--space-10);
+}

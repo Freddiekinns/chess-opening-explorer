@@ -146,4 +146,24 @@ describe('GET /api/openings/play-through/:fen', () => {
     const res = await get(FRENCH, '1400');
     expect(res.headers['cache-control']).toMatch(/(^|[ ,])max-age=3600/);
   });
+
+  test('practice-ways takes a side and a level, and is empty for an unknown page', async () => {
+    const url = `/api/openings/practice-ways/${encodeURIComponent(FRENCH)}`;
+    const ok = await request(app).get(`${url}?side=black&level=all`);
+    expect(ok.status).toBe(200);
+    expect(ok.body.data).toEqual([]);
+    expect((await request(app).get(`${url}?side=red`)).status).toBe(400);
+    expect((await request(app).get(`${url}?level=masters`)).status).toBe(400);
+  });
+
+  test('lines-from takes one to four runs of moves, and is cached at the edge', async () => {
+    const from = (moves) => request(app).get('/api/openings/lines-from').query({ moves });
+    const ok = await from('e4 c6|d4 d5');
+    expect(ok.status).toBe(200);
+    expect(ok.body.data).toEqual([[], []]);
+    expect(ok.headers['cache-control']).toMatch(/s-maxage=86400/);
+    expect((await request(app).get('/api/openings/lines-from')).status).toBe(400);
+    expect((await from('a|b|c|d|e')).status).toBe(400);
+    expect((await from('e4 '.repeat(200))).status).toBe(400);
+  });
 });

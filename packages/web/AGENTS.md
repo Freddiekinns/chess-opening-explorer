@@ -359,7 +359,16 @@ The play-through (what Practice opens) sends `playthrough_start`,
 a learner stopped even when the tab closed), `playthrough_complete`
 (`{ moves }`, after the test step, once a session), `playthrough_more` (`{ n }`,
 extra puzzles), `playthrough_abandon` (`{ stage, of }`, `of` the line's length
-in plies) and `playthrough_next`. `practice_*` events in PostHog are the older
+in plies), `playthrough_played` (`{ moves }`, the line played through from
+memory, once a session) and `playthrough_next` (`{ kind, rank }` when it comes
+from the line's end). Behind `LINE_END_ON` (`?lab=lineend`), practice stops at
+the end of the line and offers the ways on, with the test as one of them. The
+line often runs past the opening, so `BoardPractice` asks from where it ends,
+and the one picked goes on in the order just played, not its own page's: leaving
+from there sends no abandon, and most sessions end without a
+`playthrough_complete`. Leaving later, from the puzzles or a second go, still
+sends one: an abandon counts as giving up on the line only when the session has
+no `playthrough_played`. `practice_*` events in PostHog are the older
 practice's, gone since 2026-12-29. Testing it on production: PostHog can take ~5
 minutes to show events, so a missing event is not yet a lost one — check the
 browser's requests to `eu.i.posthog.com` for a 200 first. Test traffic is

@@ -8,6 +8,12 @@ import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const practice = vi.fn();
+/** The choices at the end of a practice line, which are off. */
+const lineEnd = vi.hoisted(() => ({ on: false }));
+vi.mock('../../lib/waysOn', async (original) => ({
+  ...(await original<typeof import('../../lib/waysOn')>()),
+  isLineEndOn: () => lineEnd.on,
+}));
 vi.mock('../../components/detail/PlayThrough', () => ({
   default: (props: Record<string, unknown>) => {
     practice(props);
@@ -104,6 +110,7 @@ beforeAll(async () => {
 beforeEach(() => {
   localStorage.clear();
   practice.mockClear();
+  lineEnd.on = false;
   vi.mocked(trackEvent).mockClear();
   asked.length = 0;
   down = false;
@@ -653,6 +660,67 @@ describe('an opening on the board', () => {
     await waitFor(() => expect(practice.mock.lastCall![0].moves.length).toBeGreaterThan(8));
     const second = practice.mock.lastCall![0].moves;
     expect(second).toHaveLength(10);
+  });
+
+  describe('the end of a practice line, switched on', () => {
+    const practised = async (name: RegExp) => {
+      fireEvent.click(await screen.findByRole('button', { name: 'Practice' }));
+      await screen.findByRole('button', { name: 'Close practice' });
+      await waitFor(() => expect(practice.mock.lastCall![0].name).toMatch(name));
+      return practice.mock.lastCall![0];
+    };
+
+    it('is off without the switch', async () => {
+      visit('/#e4-e6-black');
+      expect((await practised(/French/)).onward).toBeUndefined();
+    });
+
+    it('asks from where the line ends, which is past the opening', async () => {
+      lineEnd.on = true;
+      visit('/#e4-e6-black');
+      const { moves, onward } = await practised(/French/);
+      const chess = new Chess();
+      moves.forEach((san: string) => chess.move(san));
+      expect(onward.end).toBe(positions.lookup(chess.fen()).opening.fen);
+      expect(onward.practised).toEqual([moves]);
+    });
+
+    it('goes on in the order just played, from where it was left', async () => {
+      lineEnd.on = true;
+      const router = visit('/#e4-e6-black');
+      const first = await practised(/French/);
+      const reply = first.onward.next;
+      const line = [...first.moves, reply.san];
+      const way = { line, fen: reply.fen, side: 'black', from: first.moves.length };
+      act(() => first.onward.onGo({ ...way, kind: 'on', rank: 1 }));
+      await waitFor(() => expect(practice.mock.lastCall![0].name).toBe(reply.name));
+      const second = practice.mock.lastCall![0];
+      expect(second.moves.slice(0, line.length)).toEqual(line);
+      expect(second.from).toBe(first.moves.length);
+      expect(second.initialSide).toBe('black');
+      expect(second.onward.practised).toEqual([first.moves, second.moves]);
+      expect(trackEvent).toHaveBeenCalledWith('playthrough_next', { kind: 'on', rank: 1 });
+      expect(router.state.location.pathname).toBe(openingPath(reply.fen));
+
+      // Pressed on that page, Practice starts at the first move.
+      fireEvent.click(screen.getByRole('button', { name: 'Close practice' }));
+      const again = await practised(/./);
+      expect(again.from ?? 0).toBe(0);
+      expect(again.onward.practised).toHaveLength(1);
+    });
+
+    it('starts the other side at the first move', async () => {
+      lineEnd.on = true;
+      visit('/#e4-e6-black');
+      const first = await practised(/French/);
+      const { san, fen, name } = first.onward.next;
+      const way = { line: [...first.moves, san], fen, side: 'black', from: first.moves.length };
+      act(() => first.onward.onGo({ ...way, kind: 'on', rank: 1 }));
+      await waitFor(() => expect(practice.mock.lastCall![0].name).toBe(name));
+      act(() => practice.mock.lastCall![0].onSideChange('white'));
+      await waitFor(() => expect(practice.mock.lastCall![0].initialSide).toBe('white'));
+      expect(practice.mock.lastCall![0].from ?? 0).toBe(0);
+    });
   });
 
   it('goes back to the start, and forward along the same line', async () => {

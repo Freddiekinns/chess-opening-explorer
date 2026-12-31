@@ -1,0 +1,48 @@
+.list {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each choice says the move first, then where it leads. */
+.way {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-text-primary);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.way:hover {
+  border-color: var(--color-brand-orange);
+}
+
+.move {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+}
+
+.move strong {
+  color: var(--color-text-primary);
+}
+
+.name {
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.note {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+}

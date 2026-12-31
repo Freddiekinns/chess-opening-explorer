@@ -14,7 +14,7 @@ for (const r of rows) {
 const fam = (o) => o && (o.family_id || o.name.split(':')[0]);
 (async () => {
   const log = console.log; console.log = () => {};
-  const top = async (q) => { const r = await svc.search(q, { limit: 5 }); return r.results || r; };
+  const top = async (q) => { const r = await svc.search(q, { limit: 5, otherLanguages: process.env.NAMES === '1' }); return r.results || r; };
   const t = {}, miss = [], seen = [];
   const byName = (q) => svc.searchByName(q, { limit: 5 });
   await svc.initialize();
@@ -28,7 +28,7 @@ const fam = (o) => o && (o.family_id || o.name.split(':')[0]);
     known.push({ it, base });
   }
   known.sort((a, b) => (b.base[0].games_analyzed || 0) - (a.base[0].games_analyzed || 0));
-  for (const { it, base } of known.slice(0, +process.argv[5] || 40)) {
+  for (const { it, base } of known.slice(+process.env.SKIP || 0, +process.argv[5] || 40)) {
     seen.push(it.en);
     for (const [lang, q] of Object.entries(it.l).filter(([l]) => langs.includes(l))) {
       const r = await top(q);

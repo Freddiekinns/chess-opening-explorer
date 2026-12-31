@@ -3,6 +3,39 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 18 — 2026-12-31 — search in other languages, as a prototype; question 10's pictures fixed
+Tag: explore
+Plan: no owner answer on question 10, so explore: one idea from the site's own data
+(pawn structures), one for a learner the site doesn't serve (names in other languages).
+Would change my mind: the structures being only family names again; search already coping.
+Did:
+- **Fixed question 10's message.** Its picture links had been broken since it was posted
+  (links ending in `.png` get wrapped in code). They now go to the folder. Nobody had
+  read the posted comment back; `operating.md` now says to.
+- **Idea 44, one structure from several openings** (`spikes/39-same-structure`): killed as
+  a page feature. 15% of settled positions are in a centre three families share.
+- **Idea 45, search in your own language** (`spikes/40-other-languages`): 76 of 205 people
+  from Google have a non-English browser, and practise as much as the rest. Of the 40 best
+  known openings' names, 29 of 227 found the right one first, 121 nothing.
+- **Built it**, server only and off: draft
+  [#323](https://github.com/Freddiekinns/chess-opening-explorer/pull/323). Now 186 of 227;
+  on names never used to improve the list, 88 to 125 of 331.
+- **The critic** found wrong answers for unknown Russian names, "Defensa inglesa" losing
+  its "defence", a level word switching it off, and three claims of mine that went too
+  far. Fixed, each with a failing test first, except: a first word half typed still finds
+  nothing, and nothing says why the name changed.
+Killed / promoted: 44 killed; 45 to prototype; 46 (the local name on the page) added.
+Decided: prototype 45 without asking, as it is off and small.
+Asked / told the owner: [the pictures work now](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8240463524).
+Next: see `brief.md`.
+Stopped because: 45 needs a cold tester and the owner's view, and the production slot is
+#311's until question 10 is settled.
+Not done: a cold tester; the web suite and build ran before the review's fixes, which only
+touch the API. `.claude/skills/search-ranking` would need a line before a release.
+Installed in the container: npm ci --ignore-scripts in `../ob`.
+Cost: from 01:00 UTC, main calls ~45; subagents 3 (~140 k tokens: Opus critic, Haiku
+verifier twice); builds 1.
+
 ## Night 17 — 2026-12-30 — three ways for practice to ask which line, with the owner
 Tag: deliver
 Plan: the owner's feedback of 12-29 comes ahead of new ideas: practice must not walk

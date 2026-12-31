@@ -448,8 +448,11 @@ eight real ones exist; a hand-written page of those is still possible.
 Verteidigung" or "Defensa siciliana". Rests on: such people being here (76 of 205
 people from Google in 90 days have a non-English browser) and search failing them. Kill:
 nobody types those names (`search_no_results` among non-English browsers doesn't move;
-2 of 12 searchers today, so slow to read). Status: `prototype`, `feat/exp-local-names`.
-Log: 12-31, spike 40.
+2 of 12 searchers today, so slow to read). Status: `prototype`,
+draft [#323](https://github.com/Freddiekinns/chess-opening-explorer/pull/323), off.
+Log: 12-31, spike 40. On names never used to improve the list, right first goes from 88 to
+125 of 331. The critic: cheap rather than needed; the page it opens is in English and
+nothing says why the name changed.
 
 **46. The opening's local name on its page.** "Also called: Sizilianische Verteidigung,
 Defensa siciliana". Tells a visitor they are in the right place. Kill: the names we have

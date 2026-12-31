@@ -174,6 +174,10 @@ in the Cost line.
   - To read: `gh api repos/Freddiekinns/chess-opening-explorer/issues/249/comments`.
   - To post: `-F body=@file`. Use the capital `-F`; the lowercase `-f` sends
     the literal path.
+  - **Links that end in `.png` are broken on posting** (wrapped in code, found
+    2026-12-31). Link to the folder and name the file. After posting, read the
+    comment back as HTML (`-H 'Accept: application/vnd.github.full+json'`,
+    `.body_html`) and check its links.
   - PRs are opened with `gh api .../pulls`.
 
 ## Owning the toolkit

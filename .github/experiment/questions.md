@@ -16,6 +16,8 @@ and linking it. Round 1's questions are in
   at the end of a line, and gives 1.e4 its Practice button back with it. #311 and
   #317 wait for it. Asked in
   [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8205785534).
+  Its picture links were broken until 2026-12-31; fixed, and the owner
+  [told](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8240463524).
 
 Defaults done on 2026-12-29, with no owner answer by Monday 2026-12-28 (the
 team's calls, not the owner's): **5** (learners' own words), the ask is dropped;

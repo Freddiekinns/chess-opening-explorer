@@ -15,7 +15,7 @@ const FORM_STATE_KEY = 'personal-openings:form-state';
 const LAST_ANALYSIS_SNAPSHOT_KEY = 'personal-openings:last-analysis-snapshot';
 
 const buildCacheKey = (username: string, platform: string, limit: number) =>
-  `personal-openings:v4:${platform}:${username.trim().toLowerCase()}:limit=${limit}:rated=true:perf=rapid,blitz,classical`;
+  `personal-openings:v5:${platform}:${username.trim().toLowerCase()}:limit=${limit}:rated=true:perf=rapid,blitz,classical`;
 
 const mockOpeningsData: OpeningForLookup[] = [
   {
@@ -51,6 +51,8 @@ const mockDashboardData = {
     },
   ],
   asBlack: [],
+  whiteTree: {},
+  blackTree: {},
 };
 
 // Lazy loader matching the AnalyseGamesPage contract — the component only

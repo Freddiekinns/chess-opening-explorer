@@ -171,12 +171,15 @@
 }
 
 .title {
+  /* Two lines, not an ellipsis: the cut part is the variation, the half that
+     tells one line from the next. */
+  display: -webkit-box;
   overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
   font-size: var(--text-md);
   font-weight: var(--font-weight-semibold);
   line-height: 1.25;
-  white-space: nowrap;
-  text-overflow: ellipsis;
 }
 
 .sub .title {

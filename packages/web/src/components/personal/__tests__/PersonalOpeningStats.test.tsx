@@ -5,10 +5,11 @@ import { MemoryRouter } from 'react-router-dom';
 import { PersonalOpeningStats } from '../PersonalOpeningStats';
 import type { OpeningForLookup } from '../../../../../shared/src';
 
-// Analyse loads this on the click. On a busy machine that took longer than the
-// second a test waits for what comes after it.
+// Analyse loads these on the click, and the board view with a result. On a busy
+// machine either took longer than the second a test waits for what comes after it.
 beforeAll(async () => {
   await import('../../../../../shared/src');
+  await import('../AnalyseBoard');
 }, 30_000);
 
 const FORM_STATE_KEY = 'personal-openings:form-state';

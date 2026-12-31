@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronLeft, ChevronRight, RotateCcw, UserPlus } from 'lucide-react';
 import type { PositionTree, TreeMove } from '../../../../shared/src/utils/personal-analysis';
@@ -8,9 +8,12 @@ import { useIsMobile } from '../../hooks/useMediaQuery';
 import type { LineState } from '../../hooks/useBoardLine';
 import { track } from './analyseAction';
 import { BoardMoves } from './BoardMoves';
+import { replayMoves } from './replayMoves';
+import { YourOpenings } from './YourOpenings';
+import type { SortMode } from './familyAggregation';
 import { ResultBar } from './ResultBar';
 import type { FamiliesDict } from './useFamilyRollups';
-import type { DashboardData, Platform } from './personalStatsLib';
+import type { DashboardData, GroupBy, Platform } from './personalStatsLib';
 import {
   START_FEN4,
   TREE_PLIES,
@@ -57,6 +60,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   dashboard,
   username,
   platform,
+  familiesDict,
   onAnother,
   note,
 }) => {
@@ -67,6 +71,18 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   const [ply, setPly] = useState(0);
   const [tab, setTab] = useState<Tab>('moves');
   const [showAll, setShowAll] = useState(false);
+  // Families first, every visit; nothing here is remembered.
+  const [group, setGroup] = useState<GroupBy>('family');
+  const [sort, setSort] = useState<SortMode>('frequency');
+  const [open, setOpen] = useState<Set<string>>(new Set());
+  /** Phone: where the list was when a row put its line on the board. */
+  const [back, setBack] = useState<number | null>(null);
+
+  const titleRef = useRef<HTMLDivElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
+  const deskRef = useRef<HTMLDivElement>(null);
+  /** Phone: the list's top before its view changed, to put it back there. */
+  const anchor = useRef<number | null>(null);
 
   const tree: PositionTree = side === 'white' ? dashboard.whiteTree : dashboard.blackTree;
   const shown = useMemo(() => line.slice(0, ply), [line, ply]);
@@ -106,8 +122,53 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     track('move');
   };
 
+  /** A change to the list: a phone keeps it where it is on screen, a computer
+   *  starts it at its top, under the pinned head. */
+  const beforeListChange = () => {
+    if (phone) {
+      anchor.current = listRef.current?.getBoundingClientRect().top ?? null;
+      return;
+    }
+    const desk = deskRef.current;
+    if (!desk) return;
+    const top = desk.getBoundingClientRect().top + window.scrollY - 76;
+    if (window.scrollY > top) window.scrollTo({ top });
+  };
+
+  useLayoutEffect(() => {
+    if (anchor.current == null || !listRef.current) return;
+    window.scrollBy(0, listRef.current.getBoundingClientRect().top - anchor.current);
+    anchor.current = null;
+  }, [group, sort, side]);
+
+  // The way back goes once the list is in sight again.
+  useEffect(() => {
+    if (back == null) return;
+    const onScroll = () => {
+      const list = listRef.current?.getBoundingClientRect();
+      if (list && list.top < window.innerHeight - 80) setBack(null);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [back]);
+
+  const pick = async (moves: string) => {
+    const plies = await replayMoves(moves);
+    setLine(plies);
+    setPly(plies.length);
+    setShowAll(false);
+    track('line');
+    if (phone && titleRef.current) {
+      const top = titleRef.current.getBoundingClientRect().top + window.scrollY - 72;
+      setBack(window.scrollY);
+      window.scrollTo({ top });
+    }
+  };
+
   const chooseSide = (s: Side) => {
     if (s === side) return;
+    beforeListChange();
+    setOpen(new Set());
     setSide(s);
     setLine([]);
     setPly(0);
@@ -260,6 +321,36 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     />
   );
 
+  const openingsProps = {
+    dashboard,
+    side,
+    familiesDict,
+    group,
+    sort,
+    open,
+    currentSans: shown.map((p) => p.san),
+    onGroup: (g: GroupBy) => {
+      if (g === group) return;
+      beforeListChange();
+      setGroup(g);
+      track('group');
+    },
+    onSort: (s: SortMode) => {
+      beforeListChange();
+      setSort(s);
+      track('sort');
+    },
+    onToggle: (id: string) => {
+      setOpen((was) => {
+        const next = new Set(was);
+        if (!next.delete(id)) next.add(id);
+        return next;
+      });
+      track('family');
+    },
+    onPick: (moves: string) => void pick(moves),
+  };
+
   const header = (
     <header className={styles.who}>
       <h1>{username}</h1>
@@ -286,7 +377,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
       <section className={styles.phone}>
         {header}
         {sides}
-        <div className={styles.title}>
+        <div className={styles.title} ref={titleRef}>
           {nameBox}
           <div className={styles.record}>
             <span className={styles.recordText}>
@@ -305,6 +396,21 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
         {strip}
         {controls}
         <div className={styles.panel}>{moves}</div>
+        <div ref={listRef}>
+          <YourOpenings {...openingsProps} onSide={chooseSide} />
+        </div>
+        {back != null && (
+          <button
+            type="button"
+            className={styles.backPill}
+            onClick={() => {
+              window.scrollTo({ top: back });
+              setBack(null);
+            }}
+          >
+            Back to your openings
+          </button>
+        )}
       </section>
     );
   }
@@ -312,7 +418,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   return (
     <section>
       {header}
-      <div className={styles.desk}>
+      <div className={styles.desk} ref={deskRef}>
         <div className={styles.left}>
           {sides}
           {board}
@@ -348,6 +454,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
                   aria-selected={tab === key}
                   onClick={() => {
                     if (tab === key) return;
+                    beforeListChange();
                     setTab(key);
                     track('tab');
                   }}
@@ -356,9 +463,14 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
                 </button>
               ))}
             </div>
+            {tab === 'openings' && (
+              <div className={styles.listHead}>
+                <YourOpenings {...openingsProps} part="head" />
+              </div>
+            )}
           </div>
           <div className={styles.tabPanel} role="tabpanel">
-            {tab === 'moves' ? moves : null}
+            {tab === 'moves' ? moves : <YourOpenings {...openingsProps} part="body" />}
           </div>
         </div>
       </div>

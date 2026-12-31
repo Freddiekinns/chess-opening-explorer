@@ -353,3 +353,32 @@
 .tabPanel {
   padding: var(--space-4) 0 var(--space-10);
 }
+
+.listHead {
+  padding-top: var(--space-4);
+  background: var(--surface-base);
+}
+
+.listHead + * {
+  margin-top: 0;
+}
+
+/* Phone: back to where the list was, after a row put its line on the board. */
+.backPill {
+  position: fixed;
+  bottom: calc(var(--bottom-tab-bar-height) + var(--space-3) + env(safe-area-inset-bottom));
+  left: 50%;
+  z-index: 20;
+  min-height: 40px;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-full);
+  background: var(--surface-overlay);
+  color: var(--color-text-primary);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-medium);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  transform: translateX(-50%);
+}

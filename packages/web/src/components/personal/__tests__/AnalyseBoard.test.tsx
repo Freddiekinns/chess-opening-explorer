@@ -49,6 +49,10 @@ const renderBoard = () =>
     </MemoryRouter>
   );
 
+/** The side cards above the board (a phone repeats the choice by the list). */
+const card = (name: RegExp) =>
+  within(screen.getAllByRole('group', { name: 'Side' })[0]).getByRole('button', { name });
+
 /** A row of the moves table, by its move. */
 const moveRow = (san: string) =>
   within(screen.getByRole('list', { name: /moves/i })).getByRole('button', {
@@ -58,8 +62,8 @@ const moveRow = (san: string) =>
 describe('AnalyseBoard', () => {
   it('shows a card per side with its games, White chosen', () => {
     renderBoard();
-    const white = screen.getByRole('button', { name: /As White/ });
-    const black = screen.getByRole('button', { name: /As Black/ });
+    const white = card(/As White/);
+    const black = card(/As Black/);
     expect(white).toHaveAttribute('aria-pressed', 'true');
     expect(black).toHaveAttribute('aria-pressed', 'false');
     expect(white).toHaveTextContent('3 games');
@@ -91,11 +95,8 @@ describe('AnalyseBoard', () => {
   it('switching side starts again, and a side with no games says so', () => {
     renderBoard();
     fireEvent.click(moveRow('e4'));
-    fireEvent.click(screen.getByRole('button', { name: /As Black/ }));
-    expect(screen.getByRole('button', { name: /As Black/ })).toHaveAttribute(
-      'aria-pressed',
-      'true'
-    );
+    fireEvent.click(card(/As Black/));
+    expect(card(/As Black/)).toHaveAttribute('aria-pressed', 'true');
     expect(screen.getByText('None of these games were played as Black.')).toBeInTheDocument();
     expect(track).toHaveBeenCalledWith('analyse_action', { what: 'side' });
   });
@@ -135,5 +136,51 @@ describe('AnalyseBoard', () => {
       'true'
     );
     expect(track).toHaveBeenCalledWith('analyse_action', { what: 'tab' });
+  });
+});
+
+describe('AnalyseBoard with your openings', () => {
+  // The games went 1.Nf3 c5 2.e4; the opening's own moves are 1.e4 c5 2.Nf3.
+  const NF3_FEN = 'rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2';
+  let transposed: DashboardData;
+  beforeAll(async () => {
+    transposed = (await analyseGames(
+      [game('1-0', '1. Nf3 c5 2. e4'), game('0-1', '1. Nf3 c5 2. e4')],
+      'alice',
+      buildOpeningsMap([
+        {
+          fen: NF3_FEN,
+          name: 'Sicilian Defense: Nf3',
+          eco: 'B27',
+          moves: '1. e4 c5 2. Nf3',
+          family_id: 'sicilian',
+        },
+      ])
+    )) as DashboardData;
+  });
+
+  it('a row reached by another move order puts its position on the board', async () => {
+    render(
+      <MemoryRouter>
+        <AnalyseBoard
+          dashboard={transposed}
+          username="alice"
+          platform="chess.com"
+          familiesDict={{}}
+          onAnother={() => {}}
+        />
+      </MemoryRouter>
+    );
+    const list = screen.getByRole('list', { name: 'Your openings' });
+    fireEvent.click(within(list).getByRole('button', { name: /^Sicilian: 2 games/ }));
+    fireEvent.click(within(list).getByRole('button', { name: /^Nf3: 2 games/ }));
+    expect(await screen.findByText('B27 · 2 games')).toBeInTheDocument();
+    const strip = screen.getByRole('group', { name: 'Moves' });
+    expect(
+      within(strip)
+        .getAllByRole('button')
+        .map((b) => b.textContent)
+    ).toEqual(['Start', '1. e4', 'c5', '2. Nf3']);
+    expect(track).toHaveBeenCalledWith('analyse_action', { what: 'line' });
   });
 });

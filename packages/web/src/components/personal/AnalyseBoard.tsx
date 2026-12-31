@@ -9,7 +9,7 @@ import type { LineState } from '../../hooks/useBoardLine';
 import { track } from './analyseAction';
 import { BoardMoves } from './BoardMoves';
 import { replayMoves } from './replayMoves';
-import { YourOpenings } from './YourOpenings';
+import { YourOpenings, type PickedOpening } from './YourOpenings';
 import type { SortMode } from './familyAggregation';
 import { ResultBar } from './ResultBar';
 import type { FamiliesDict } from './useFamilyRollups';
@@ -69,6 +69,8 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   /** The line on the board and any moves ahead of it, for Forward. */
   const [line, setLine] = useState<Ply[]>([]);
   const [ply, setPly] = useState(0);
+  /** The list row whose moves are on the board, and at which ply it ends. */
+  const [picked, setPicked] = useState<{ at: number; opening: PickedOpening } | null>(null);
   const [tab, setTab] = useState<Tab>('moves');
   const [showAll, setShowAll] = useState(false);
   // Families first, every visit; nothing here is remembered.
@@ -87,19 +89,26 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   const tree: PositionTree = side === 'white' ? dashboard.whiteTree : dashboard.blackTree;
   const shown = useMemo(() => line.slice(0, ply), [line, ply]);
   const node = nodeAt(tree, shown);
-  const named = nameAt(tree, shown);
   const mine = isMine(shown, side);
+  // A picked row's position can be too rare for the tree (one game, or past its
+  // depth): there the row's own opening and record stand in.
+  const own = !node && picked && ply === picked.at ? picked.opening : null;
+  const named = own ? { name: own.name, eco: own.eco, fen: own.fen } : nameAt(tree, shown);
 
   // A position only one game reached is not in the tree: its record is the move's.
   const parent = shown.length ? nodeAt(tree, shown.slice(0, -1)) : null;
   const arrived = parent?.moves.find((m) => m.san === shown[shown.length - 1].san) ?? null;
-  const record = node ?? arrived;
+  const record = node ?? own ?? arrived;
   const start = tree[START_FEN4];
 
   const empty = !start
     ? `None of these games were played as ${sideName(side)}.`
     : !node
-      ? 'Only one of your games reached this position, so there is nothing to compare yet.'
+      ? ply > TREE_PLIES
+        ? `The board follows each game for its first ${TREE_PLIES / 2} moves.`
+        : own || arrived
+          ? 'Only one of your games reached this position, so there is nothing to compare yet.'
+          : 'Fewer than two of your games reached this position, so there is nothing to compare yet.'
       : node.moves.length === 0
         ? ply >= TREE_PLIES
           ? `The board follows each game for its first ${TREE_PLIES / 2} moves.`
@@ -117,6 +126,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     else {
       setLine([...shown, next]);
       setPly(ply + 1);
+      setPicked(null);
     }
     setShowAll(false);
     track('move');
@@ -152,10 +162,11 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     return () => window.removeEventListener('scroll', onScroll);
   }, [back]);
 
-  const pick = async (moves: string) => {
+  const pick = async (moves: string, opening?: PickedOpening) => {
     const plies = await replayMoves(moves);
     setLine(plies);
     setPly(plies.length);
+    setPicked(opening ? { at: plies.length, opening } : null);
     setShowAll(false);
     track('line');
     if (phone && titleRef.current) {
@@ -172,6 +183,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     setSide(s);
     setLine([]);
     setPly(0);
+    setPicked(null);
     setShowAll(false);
     track('side');
   };
@@ -180,8 +192,9 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   const [family, variation] = titleParts(title);
   const platformLabel = platform === 'lichess' ? 'Lichess' : 'Chess.com';
   const eco = named?.eco ? `${named.eco} · ` : '';
+  // No record means no game this side has a count for here: say nothing rather than 0.
   const what = !record
-    ? games(0)
+    ? ''
     : ply === 0
       ? phone
         ? `All ${games(record.games)}`
@@ -329,6 +342,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     sort,
     open,
     currentSans: shown.map((p) => p.san),
+    currentFamily: named?.family,
     onGroup: (g: GroupBy) => {
       if (g === group) return;
       beforeListChange();
@@ -348,7 +362,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
       });
       track('family');
     },
-    onPick: (moves: string) => void pick(moves),
+    onPick: (moves: string, opening?: PickedOpening) => void pick(moves, opening),
   };
 
   const header = (

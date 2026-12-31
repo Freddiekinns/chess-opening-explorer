@@ -162,7 +162,10 @@ describe('YourOpenings', () => {
 
     expect(screen.getAllByRole('button', { name: /^Main line/ })).toHaveLength(2);
     fireEvent.click(screen.getByRole('button', { name: /^Najdorf Variation/ }));
-    expect(onPick).toHaveBeenCalledWith(NAJDORF.moves);
+    expect(onPick).toHaveBeenCalledWith(
+      NAJDORF.moves,
+      expect.objectContaining({ name: NAJDORF.name, fen: NAJDORF.fen, games: 3, loss: 2 })
+    );
 
     const starts = screen.getAllByRole('button', { name: /Show on the board/ });
     fireEvent.click(starts[0]);
@@ -178,11 +181,38 @@ describe('YourOpenings', () => {
   });
 
   it('marks the family the board is in', () => {
-    renderList({ currentSans: ['e4', 'c5', 'Nf3'] });
+    renderList({ currentSans: ['e4', 'c5', 'Nf3'], currentFamily: 'sicilian' });
     expect(screen.getByRole('button', { name: /^Sicilian Defense: 7 games/ })).toHaveAttribute(
       'aria-current',
       'true'
     );
+  });
+
+  it('marks no family when the board’s position is in none of them', () => {
+    // 1.e4 e5 is on the way to the Ruy Lopez and the Vienna, but in neither yet;
+    // a family whose lines share only 1.e4 must not light up either.
+    const pirc = [
+      row('Pirc Defense', '1. e4 d6', 'pirc', 2, 2, 0, 0),
+      row('Modern Defense', '1. e4 g6', 'pirc', 2, 1, 0, 1),
+    ];
+    render(
+      <YourOpenings
+        dashboard={dashboardOf([...pirc, RUY, VIENNA])}
+        side="white"
+        familiesDict={{ ...families, pirc: { id: 'pirc', display_name: 'Pirc & Modern Defense' } }}
+        group="family"
+        sort="frequency"
+        open={new Set()}
+        currentSans={['e4', 'e5']}
+        onGroup={() => {}}
+        onSort={() => {}}
+        onToggle={() => {}}
+        onPick={() => {}}
+      />
+    );
+    for (const b of screen.getAllByRole('button', { expanded: false })) {
+      expect(b).not.toHaveAttribute('aria-current');
+    }
   });
 });
 

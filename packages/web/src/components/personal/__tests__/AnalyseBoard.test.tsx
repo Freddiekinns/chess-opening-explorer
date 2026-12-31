@@ -184,3 +184,59 @@ describe('AnalyseBoard with your openings', () => {
     expect(track).toHaveBeenCalledWith('analyse_action', { what: 'line' });
   });
 });
+
+describe('AnalyseBoard, an opening only one game reached', () => {
+  // Two games go 1.e4 e5; one goes on to the Sicilian's Modern Variation, so
+  // every position after 1.e4 c5 is pruned from the tree, its parent included.
+  let lone: DashboardData;
+  let modernFen: string;
+  beforeAll(async () => {
+    const { Chess } = await import('chess.js');
+    const c = new Chess();
+    for (const m of ['e4', 'c5', 'Nf3', 'd6']) c.move(m);
+    modernFen = c.fen();
+    const map = buildOpeningsMap([
+      {
+        fen: E4_FEN,
+        name: "King's Pawn Game",
+        eco: 'B00',
+        moves: '1. e4',
+        family_id: 'kings-pawn',
+      },
+      {
+        fen: modernFen,
+        name: 'Sicilian Defense: Modern Variation',
+        eco: 'B50',
+        moves: '1. e4 c5 2. Nf3 d6',
+        family_id: 'sicilian',
+      },
+    ]);
+    lone = (await analyseGames(
+      [game('1-0', '1. e4 e5'), game('1-0', '1. e4 e5'), game('0-1', '1. e4 c5 2. Nf3 d6')],
+      'alice',
+      map
+    )) as DashboardData;
+  });
+
+  it('its row shows that game and that opening, never zero games', async () => {
+    render(
+      <MemoryRouter>
+        <AnalyseBoard
+          dashboard={lone}
+          username="alice"
+          platform="chess.com"
+          familiesDict={{}}
+          onAnother={() => {}}
+        />
+      </MemoryRouter>
+    );
+    const list = screen.getByRole('list', { name: 'Your openings' });
+    fireEvent.click(within(list).getByRole('button', { name: /^Sicilian: 1 game/ }));
+    fireEvent.click(within(list).getByRole('button', { name: /^Modern Variation: 1 game/ }));
+    expect(await screen.findByText('B50 · 1 game')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Study/ })).toHaveAttribute(
+      'href',
+      expect.stringContaining(`/opening/${encodeURIComponent(modernFen)}?`)
+    );
+  });
+});

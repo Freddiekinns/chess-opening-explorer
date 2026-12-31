@@ -57,15 +57,22 @@ export function arrowsFor(node: TreeNode | null): MoveArrow[] {
 export function nameAt(
   tree: PositionTree,
   line: Ply[]
-): { name: string; eco: string; fen: string } | null {
-  let found: { name: string; eco: string; fen: string } | null = null;
+): { name: string; eco: string; fen: string; family?: string } | null {
+  let found: { name: string; eco: string; fen: string; family?: string } | null = null;
   let parent = tree[START_FEN4];
   for (const ply of line) {
     const node = tree[ply.fen];
     const move = parent?.moves.find((m) => m.san === ply.san);
     const name = node?.name ?? move?.name;
     // The full FEN is the opening page's address; the key is the fallback.
-    if (name) found = { name, eco: node?.eco ?? '', fen: node?.fen ?? move?.fen ?? ply.fen };
+    if (name) {
+      found = {
+        name,
+        eco: node?.eco ?? '',
+        fen: node?.fen ?? move?.fen ?? ply.fen,
+        family: node?.family_id,
+      };
+    }
     parent = node;
   }
   return found;

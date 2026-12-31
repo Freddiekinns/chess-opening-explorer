@@ -26,20 +26,36 @@ export interface YourOpeningsProps {
   open: Set<string>;
   /** The line on the board, to mark the family and the line it is in. */
   currentSans: string[];
+  /** The family of the opening the board is on, from the position tree. */
+  currentFamily?: string;
   /** A phone repeats the side cards' choice where the list is. */
   onSide?: (side: Side) => void;
   onGroup: (group: GroupBy) => void;
   onSort: (sort: SortMode) => void;
   onToggle: (familyId: string) => void;
-  /** Puts these moves ("1. e4 c5") on the board. */
-  onPick: (moves: string) => void;
+  /** Puts these moves ("1. e4 c5") on the board, with the opening's own
+   *  record when a row was picked: its position may be too rare for the tree. */
+  onPick: (moves: string, opening?: PickedOpening) => void;
   /** A computer pins the head under the tabs and scrolls the body. */
   part?: 'head' | 'body' | 'all';
+}
+
+/** A list row's opening, as the board shows it once that row is picked. */
+export interface PickedOpening {
+  name: string;
+  eco: string;
+  /** Its full FEN: the opening page's address. */
+  fen: string;
+  games: number;
+  win: number;
+  draw: number;
+  loss: number;
 }
 
 interface Row {
   key: string;
   name: string;
+  eco?: string;
   moves: string;
   games: number;
   win: number;
@@ -92,12 +108,10 @@ function sharesName(openingFamily: string, familyTitle: string): boolean {
   return a.startsWith(b) || b.startsWith(a);
 }
 
-const startsWith = (line: string[], start: string[]) =>
-  start.length > 0 && start.every((san, i) => line[i] === san);
-
 const toRow = (o: OpeningAgg): Row => ({
   key: o.fen,
   name: o.name,
+  eco: o.eco,
   moves: o.moves,
   games: o.games,
   win: o.win,
@@ -120,6 +134,7 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
   sort,
   open,
   currentSans,
+  currentFamily,
   onSide,
   onGroup,
   onSort,
@@ -143,6 +158,7 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
       lines: f.variations.map((v) => ({
         key: v.key,
         name: v.name,
+        eco: v.eco,
         moves: v.moves ?? '',
         games: v.games,
         win: v.wins,
@@ -284,7 +300,17 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
           className={`${styles.row} ${inFamily ? styles.sub : styles.flat} ${r.games < 2 ? styles.few : ''}`}
           aria-label={label(spoken, r)}
           aria-current={here || undefined}
-          onClick={() => onPick(r.moves)}
+          onClick={() =>
+            onPick(r.moves, {
+              name: r.name,
+              eco: r.eco ?? '',
+              fen: r.key,
+              games: r.games,
+              win: r.win,
+              draw: r.draw,
+              loss: r.loss,
+            })
+          }
         >
           <span className={styles.name}>
             <span className={styles.title}>{name}</span>
@@ -297,7 +323,7 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
     );
   };
 
-  const familyBlock = (f: Family, meta: string, inner: React.ReactNode, start: string[]) => {
+  const familyBlock = (f: Family, meta: string, inner: React.ReactNode) => {
     const expanded = open.has(f.key);
     return (
       <li key={f.key} className={styles.family}>
@@ -306,7 +332,7 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
           className={`${styles.row} ${f.games < 2 ? styles.few : ''}`}
           aria-expanded={expanded}
           aria-label={label(f.name, f)}
-          aria-current={startsWith(currentSans, start) || undefined}
+          aria-current={(currentFamily != null && f.key === currentFamily) || undefined}
           onClick={() => onToggle(f.key)}
         >
           <ChevronRight className={styles.chevron} aria-hidden="true" />
@@ -364,8 +390,7 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
             </li>
           )}
           {lines.map((l) => line(l, 'sub', f.name))}
-        </>,
-        start
+        </>
       );
     });
     if (once.length) {
@@ -390,7 +415,7 @@ export const YourOpenings: React.FC<YourOpeningsProps> = ({
           ? f.lines.map((l) => line(l, 'flat'))
           : [line({ ...f.lines[0], name: f.name }, 'once')]
       );
-      blocks.push(familyBlock(playedOnce, meta, inner, []));
+      blocks.push(familyBlock(playedOnce, meta, inner));
     }
     body = (
       <ul className={styles.list} aria-label="Your openings">

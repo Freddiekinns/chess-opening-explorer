@@ -206,6 +206,14 @@ session can trip:
 - **`design-system/` is the canonical reference for the Warm Editorial Dark
   brand.** Read the `openingbook-design` skill before any visual work: it holds
   the two-file token rule, the preview cards and the owner's settled decisions.
+- **Impeccable** (`.claude/skills/impeccable`, its `impeccable-*` agents and
+  `packages/web/PRODUCT.md`) reviews UI work. Its hooks are in the shared
+  `.claude/settings.json`, so they run in cloud sessions too: they check each UI
+  edit and run a deeper pass when a turn ends. The first run downloads its
+  engine from GitHub releases. Update with
+  `npx impeccable update --project --yes`, then move any hooks it writes to
+  `settings.local.json` back into `settings.json`. Prettier ignores its files,
+  so they stay as shipped.
 
 ## Keeping docs current
 

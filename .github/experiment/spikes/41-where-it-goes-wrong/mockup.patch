@@ -188,7 +188,7 @@ index 00000000..552ebe33
 +.link { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 diff --git a/packages/web/src/components/personal/Slips.tsx b/packages/web/src/components/personal/Slips.tsx
 new file mode 100644
-index 00000000..1f9453c7
+index 00000000..3a5a9542
 --- /dev/null
 +++ b/packages/web/src/components/personal/Slips.tsx
 @@ -0,0 +1,110 @@
@@ -228,8 +228,8 @@ index 00000000..1f9453c7
 +    <div>
 +      <h3 className={styles.h3}>Where it went wrong</h3>
 +      <p className={styles.sub}>
-+        In {slips.length} of your {total} games one move in the first 12 left you about three pawns
-+        behind or worse. You lost {lost} of them. Can you find a better move now?
++        In {slips.length} of your {total} games, one of your first 12 moves turned a playable position
++        into a clearly worse one. You lost {lost} of them. Can you find a better move now?
 +      </p>
 +      <button type="button" className={styles.go} onClick={() => onOpen(0)}>
 +        Try all {slips.length}
@@ -273,7 +273,7 @@ index 00000000..1f9453c7
 +    </p>
 +    {shown ? (
 +      <>
-+        <h3 className={styles.h3}>{slip.best} was better</h3>
++        <h3 className={styles.h3}>{slip.best} was a better move</h3>
 +        <p className={styles.text}>
 +          You played <b>{slip.played}</b>. That allows <b>{slip.reply.join(' ')}</b>, which leaves you
 +          about {pawns(slip.after)} pawns behind. You {slip.s === 1 ? 'still won' : slip.s === 0 ? 'lost' : 'drew'}{' '}

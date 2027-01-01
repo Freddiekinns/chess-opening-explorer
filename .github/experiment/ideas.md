@@ -458,3 +458,33 @@ nothing says why the name changed.
 Defensa siciliana". Tells a visitor they are in the right place. Kill: the names we have
 (Wikidata) cover too few of the pages people land on. It may also change what Google
 shows the page for, so it is the owner's call. Status: `untested`.
+
+## Night 19 (2027-01-01): a player's own games
+
+Ways to diverge: the data (72 ordinary players' public games, `spikes/41`), outside chess
+(Keybr times every key to find the weak one), and an idea that looks wrong (50). 49 is for a
+learner the site doesn't serve: one who already plays and wants to know what to fix.
+The site's moat in `docs/backlog.md` is joining a player's own games to what to learn.
+
+**47. The mistakes you repeat.** On `/analyse`: the move you keep playing that the engine and
+your level's results both call worse. Kill: too few, or not worth much. Status: `killed` as a
+feature of its own. Log: 01-01, 62 of 72 players have one in 100 games, but fixing all of them is
+worth about 0.1 points per 100 games, and many are choices (2.Qh5). Could be a mark on a row.
+
+**48. Which opening really lets you down.** Replace the win rate with a signal that lasts.
+Kill: none does. Status: `killed`. Log: 01-01, over 100 games none tried says much (best
+correlation with later results 0.18). The finding itself matters for #326's "Lowest win rate".
+
+**49. The games that got away.** Find the games where one early move left you about three pawns
+down, and put you back in front of that position to try again. Rests on: there being enough
+(middle player 15 in 100), a browser finding them (seconds), and people wanting to. Kill: the owner
+doesn't want the engine (1.8 MB when asked for, GPL-3), or people try one and stop. Status:
+`testing`, mocked up on #326's page; question 11. The critic: one-off tactics, close to what
+Lichess does per game, and about a quarter of losses. It should open from an opening's row.
+
+**50. "Your openings are fine."** Looks wrong for an opening site: tell a player that their
+opening choice isn't what costs them games. Status: `untested`; the honest line for 48's finding.
+
+**51. Your clock shows where you stop knowing.** The first long think marks the edge of what
+you know; practise from there. Status: `killed`. Log: 01-01, thinking does fall with
+practice, but the first pause says nothing about results, and 18 of 72 have a regular one.

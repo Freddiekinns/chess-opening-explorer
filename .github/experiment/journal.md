@@ -3,6 +3,17 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 19 — 2027-01-01 — (in progress)
+Tag: explore
+Plan: no owner answer on question 10 (default Monday). Explore what a learner's own games
+can say about where they go wrong; #326 names it as the owner's next design question.
+Three tests on a sample of ordinary players' public games, totals only:
+(a) does the opening with the lowest win rate stay the worst in the next games, or is it luck;
+(b) do players repeat the same opening mistake often enough to show one, by Stockfish;
+(c) does the clock show where someone stops knowing the line (a pause, like Keybr's slow
+letters). Would change my mind: (a) no better than chance, (b) under half of players have
+one, (c) pauses that don't shrink with repetition. Then a cold tester on #323.
+
 ## Night 18 — 2026-12-31 — search in other languages, as a prototype; question 10's pictures fixed
 Tag: explore
 Plan: no owner answer on question 10, so explore: one idea from the site's own data

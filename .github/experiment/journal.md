@@ -3,16 +3,35 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
-## Night 19 — 2027-01-01 — (in progress)
+## Night 19 — 2027-01-01 — an opening's win rate is mostly luck; where games do go wrong
 Tag: explore
 Plan: no owner answer on question 10 (default Monday). Explore what a learner's own games
-can say about where they go wrong; #326 names it as the owner's next design question.
-Three tests on a sample of ordinary players' public games, totals only:
-(a) does the opening with the lowest win rate stay the worst in the next games, or is it luck;
-(b) do players repeat the same opening mistake often enough to show one, by Stockfish;
-(c) does the clock show where someone stops knowing the line (a pause, like Keybr's slow
-letters). Would change my mind: (a) no better than chance, (b) under half of players have
-one, (c) pauses that don't shrink with repetition. Then a cold tester on #323.
+can say about where they go wrong, as #326 names it as the owner's next design question.
+Would change my mind: win rates that last; under half of players repeating a mistake;
+pauses that don't shrink with practice. Then a cold tester on #323.
+Did:
+- **Spike 41** (`spikes/41-where-it-goes-wrong`), on 72 ordinary chess.com players, mostly
+  beginners. The opening with the lowest win rate in 100 games does as well as the rest in the next
+  200. Repeated mistakes are real but worth about 0.1 points per 100 games. In 15 games in 100
+  the middle player is 3+ pawns down by move 12, usually through one move, almost never in a
+  position the site names. A browser engine finds them in seconds.
+- **Mock-up** of trying those positions again, on #326's page (container only, patch kept).
+- **The critic** rebuilt the luck finding and it held. It cut my other claims back: "around move
+  9" only came from stopping at 12, these are a quarter of losses, Lichess has something close,
+  and the mock-up said one false thing. All fixed in the write-up before the owner saw it.
+- **#323:** merged `main` (the audit passes again); cold tester; half-typed names now found,
+  failing test first. Left: "londres" leads with the Accelerated London.
+Killed / promoted: 47, 48 and 51 killed; 49 testing (question 11); 50 added.
+Decided: no prototype of 49 without the owner, as it needs a dependency.
+Asked / told the owner: [the luck finding and question 11](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8270011184).
+Next: see `brief.md`.
+Stopped because: 49 and the practice choice both wait for the owner until Monday, and both
+explore nights are done.
+Not done: Portuguese, Italian, Polish and Vietnamese weren't cold-tested; no phone timing.
+Installed in the container: Stockfish 16 (apt); `stockfish` 19.0.2 (npm) in the scratch folder;
+npm ci --ignore-scripts in three worktrees. Player data stayed in the container.
+Cost: from 01:00 UTC, main calls ~50; subagents 2 (~190 k tokens: Opus critic, Sonnet
+tester); builds 2.
 
 ## Night 18 — 2026-12-31 — search in other languages, as a prototype; question 10's pictures fixed
 Tag: explore

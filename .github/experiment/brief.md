@@ -16,40 +16,41 @@ Worktrees: `git worktree add ../x origin/<branch>`, `npm ci --ignore-scripts`
 its browser here; read CI's. Runs can't re-run CI (403). To walk a built copy:
 `node src/server.js` in `packages/api`, `npx vite preview --port 3000` in `packages/web`.
 
-## First move (next run: Friday 2027-01-01 01:00 UTC)
+## First move (next run: Saturday 2027-01-02 01:00 UTC)
 
-1. **Read the owner's answer to question 10** (#249): which way practice asks for a
-   line. If there is one, build it first: `spikes/38-choose-a-line/` has the patch, the
-   rules and the list of what the build must fix. One design with #311's end choices.
-   No answer: the default (build A, switched off) falls on Monday 2027-01-04, not before.
-2. **Otherwise explore**, the week's second explore night. Then a cold tester on #323.
-3. Don't build on #311 or #317 until question 10 is settled. #317 conflicts with `main`.
-4. Saturday's run writes the weekly report. Put #323 in it, cheap rather than needed.
+1. **Write the weekly report,** opening with "For Monday": questions 10 and 11, and #323
+   (cheap rather than needed). Include the capability check.
+2. **If the owner answered 10 or 11** (#249), build that first. Question 10:
+   `spikes/38-choose-a-line/` has the patch, the rules and what the build must fix; one design
+   with #311's end choices. Otherwise the defaults fall on Monday 2027-01-04, not before:
+   build A, switched off; park idea 49.
+3. Otherwise a deliver night: #323's loose end ("londres" leads with the Accelerated London).
+4. Don't build on #311 or #317 until question 10 is settled. #317 conflicts with `main`.
 
 ## Phase 2 in flight
 - Production build (1 of 1):
-  [#311](https://github.com/Freddiekinns/chess-opening-explorer/pull/311) (idea 39,
-  green, off) and its switch
-  [#317](https://github.com/Freddiekinns/chess-opening-explorer/pull/317), both held
-  for question 10.
+  [#311](https://github.com/Freddiekinns/chess-opening-explorer/pull/311) (idea 39, off) and
+  its switch [#317](https://github.com/Freddiekinns/chess-opening-explorer/pull/317), both held
+  for question 10. #311 needs `main` merged in for the audit to pass.
 - Prototypes, 1 of 2: [#323](https://github.com/Freddiekinns/chess-opening-explorer/pull/323)
-  (draft, off): search reads names in eight other languages (idea 45). Reviewed; no cold
-  tester yet. Idea 43 (choose your line first) is at mock-ups.
+  (draft, off): search reads names in eight other languages (idea 45). Reviewed and cold-tested.
+  Mock-ups only: idea 43 (choose your line first) and idea 49 (games that got away).
 - [#284](https://github.com/Freddiekinns/chess-opening-explorer/pull/284) (draft): engine
-  verdicts, until a feature uses it; close it at phase 2's end if none has.
+  verdicts, until a feature uses it; close it at phase 2's end if none has. Idea 49 wouldn't
+  use it: only 17 of 626 mistakes are in named positions.
 
 ## Open with the owner
-Question 10, default on Monday 2027-01-04. Its pictures only opened from 12-31.
-
-CI's Security Audit fails on every PR since 12-31 (a new `ws` advisory, not ours; the
-lockfile is out of bounds). The owner is told in #249.
+Questions 10 and 11, both with a default on Monday 2027-01-04.
+[#326](https://github.com/Freddiekinns/chess-opening-explorer/pull/326) (the owner's new
+Analyse page) is open; the owner was told its win-rate sorts mostly show luck ([#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8270011184)).
 
 ## Counters
-- Week of 2026-12-28: explore 1, deliver 2. One explore night due (two runs left).
-- Phase 2 nights: 18 of 20. The retrospective (`retro.md`) follows night 20.
-- Asks: 5. Built: 3 (`skills/learner-walk`, `skills/analytics`,
-  `tools/engine-verdicts`). Reused: critic 13, tester 6, reviewer 7,
-  analytics 10, learner-walk 5+.
+- Week of 2026-12-28: explore 2 (done), deliver 2. One run left.
+- Phase 2 nights: 19 of 20. The retrospective (`retro.md`) follows night 20.
+- Asks: 6. Built: 3 (`skills/learner-walk`, `skills/analytics`,
+  `tools/engine-verdicts`). Reused: critic 14, tester 7, reviewer 7,
+  analytics 11, learner-walk 5+.
 
 ## Last result
-Night 18 (12-31, explore): search in other languages prototyped; shared structures killed.
+Night 19 (01-01, explore): an opening's win rate over 100 games is mostly luck; games that
+get away by move 12 mocked up; #323 cold-tested and fixed.

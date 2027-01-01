@@ -19,6 +19,12 @@ and linking it. Round 1's questions are in
   Its picture links were broken until 2026-12-31; fixed, and the owner
   [told](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8240463524).
 
+- **11 (2027-01-01) — is "where it went wrong" worth a prototype?** Trying again the
+  positions where your own games got away by move 12 (idea 49, `spikes/41-where-it-goes-wrong`).
+  Yes also allows a browser engine (`stockfish`, GPL-3, 1.8 MB) in the prototype. **If there's
+  no answer by Monday 2027-01-04,** the team parks it and adds nothing. Asked in
+  [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8270011184).
+
 Defaults done on 2026-12-29, with no owner answer by Monday 2026-12-28 (the
 team's calls, not the owner's): **5** (learners' own words), the ask is dropped;
 **6** (#284, engine verdicts), it stays draft and closes if no feature uses it by

@@ -452,7 +452,7 @@ nobody types those names (`search_no_results` among non-English browsers doesn't
 draft [#323](https://github.com/Freddiekinns/chess-opening-explorer/pull/323), off.
 Log: 12-31, spike 40. On names never used to improve the list, right first goes from 88 to
 125 of 331. The critic: cheap rather than needed; the page it opens is in English and
-nothing says why the name changed.
+nothing says why the name changed. 2027-01-01: cold-tested; half-typed names fixed.
 
 **46. The opening's local name on its page.** "Also called: Sizilianische Verteidigung,
 Defensa siciliana". Tells a visitor they are in the right place. Kill: the names we have

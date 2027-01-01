@@ -1,6 +1,6 @@
 # Are the one-clear-mistake verdicts right? Re-judged at depth 17.
 import json,subprocess,threading,queue,math,random
-B=[r for r in map(json.loads,open('collapse.jsonl')) if r['ply'] is not None]; random.seed(5); B=random.sample(B,90)
+B=[r for r in map(json.loads,open('collapse2.jsonl')) if r['ply'] is not None]; random.seed(5); B=random.sample(B,90)
 W=lambda x:100/(1+math.exp(-0.00368208*x)); q=queue.Queue(); [q.put(r) for r in B]; o=[]
 def work():
     p=subprocess.Popen(['/usr/games/stockfish'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1)

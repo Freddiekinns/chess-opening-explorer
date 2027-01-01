@@ -1,0 +1,317 @@
+diff --git a/packages/web/src/components/personal/AnalyseBoard.tsx b/packages/web/src/components/personal/AnalyseBoard.tsx
+index f0e1a313..c0fe4914 100644
+--- a/packages/web/src/components/personal/AnalyseBoard.tsx
++++ b/packages/web/src/components/personal/AnalyseBoard.tsx
+@@ -26,9 +26,14 @@ import {
+   type Ply,
+ } from './positionTree';
+ import styles from './AnalyseBoard.module.css';
++import mock from '../../data/sample-reports/mock.json';
++import { Slips, SlipPanel, type Slip } from './Slips';
++
++const SLIPS = (mock as unknown as { slips: Slip[] }).slips;
++const Q = new URLSearchParams(window.location.search);
+ 
+ type Side = 'white' | 'black';
+-type Tab = 'moves' | 'openings';
++type Tab = 'moves' | 'openings' | 'slips';
+ 
+ export interface AnalyseBoardProps {
+   dashboard: DashboardData;
+@@ -71,7 +76,19 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+   const [ply, setPly] = useState(0);
+   /** The list row whose moves are on the board, and at which ply it ends. */
+   const [picked, setPicked] = useState<{ at: number; opening: PickedOpening } | null>(null);
+-  const [tab, setTab] = useState<Tab>('moves');
++  const [tab, setTab] = useState<Tab>((Q.get('tab') as Tab) ?? 'moves');
++  const [slipAt, setSlipAt] = useState<number | null>(Q.has('slip') ? Number(Q.get('slip')) : null);
++  const [slipShown, setSlipShown] = useState(Q.has('shown'));
++  const slip = slipAt == null ? null : SLIPS[slipAt];
++  const openSlip = (i: number | null) => {
++    setSlipAt(i);
++    setSlipShown(false);
++    if (i != null) {
++      setSide(SLIPS[i].side);
++      setTab('slips');
++      if (phone) window.scrollTo({ top: (titleRef.current?.getBoundingClientRect().top ?? 0) + window.scrollY - 72 });
++    }
++  };
+   const [showAll, setShowAll] = useState(false);
+   // Families first, every visit; nothing here is remembered.
+   const [group, setGroup] = useState<GroupBy>('family');
+@@ -203,12 +220,14 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+     track('side');
+   };
+ 
+-  const title = named?.name ?? 'Starting position';
++  const title = slip ? slip.opening : (named?.name ?? 'Starting position');
+   const [family, variation] = titleParts(title);
+   const platformLabel = platform === 'lichess' ? 'Lichess' : 'Chess.com';
+-  const eco = named?.eco ? `${named.eco} · ` : '';
++  const eco = slip ? '' : named?.eco ? `${named.eco} · ` : '';
+   // No record means no game this side has a count for here: say nothing rather than 0.
+-  const what = !record
++  const what = slip
++    ? `Your game, move ${Math.floor(slip.ply / 2) + 1}`
++    : !record
+     ? ''
+     : ply === 0
+       ? phone
+@@ -246,7 +265,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+             key={s}
+             type="button"
+             className={styles.side}
+-            aria-pressed={side === s}
++            aria-pressed={(slip ? slip.side : side) === s}
+             onClick={() => chooseSide(s)}
+           >
+             <span className={styles.sideLabel}>
+@@ -279,10 +298,19 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+   const board = (
+     <div className={styles.board}>
+       <ExplorerBoard
+-        fen={`${shown.length ? shown[shown.length - 1].fen : START_FEN4} 0 1`}
+-        side={side}
++        fen={slip ? `${slip.fen} 0 1` : `${shown.length ? shown[shown.length - 1].fen : START_FEN4} 0 1`}
++        side={slip ? slip.side : side}
+         lastMove={shown.length ? shown[shown.length - 1] : null}
+-        arrows={arrowsFor(node)}
++        arrows={
++          slip
++            ? slipShown
++              ? [
++                  { san: slip.best, from: slip.bf, to: slip.bt, share: 1, tag: 'Better' },
++                  { san: slip.played, from: slip.pf, to: slip.pt, share: 0.1, tag: 'You' },
++                ]
++              : []
++            : arrowsFor(node)
++        }
+         legal={legalFor(node)}
+         onMove={(from, to) => {
+           const move = moveFor(node, from, to);
+@@ -294,8 +322,8 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+ 
+   const strip = (
+     <MoveStrip
+-      line={line.map((p) => p.san)}
+-      ply={ply}
++      line={slip ? slip.moves : line.map((p) => p.san)}
++      ply={slip ? slip.moves.length : ply}
+       onStep={step}
+       empty={`Play a move · % is how often ${side === 'white' ? 'you played it' : 'you met it'}`}
+     />
+@@ -349,6 +377,19 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+     />
+   );
+ 
++  const slipPanel = slip && (
++    <SlipPanel
++      slip={slip}
++      at={slipAt!}
++      of={SLIPS.length}
++      shown={slipShown}
++      onShow={() => setSlipShown(true)}
++      onNext={() => openSlip((slipAt! + 1) % SLIPS.length)}
++      onList={() => openSlip(null)}
++    />
++  );
++  const slipList = <Slips slips={SLIPS} total={dashboard.totalGames} onOpen={openSlip} />;
++
+   const openingsProps = {
+     dashboard,
+     side,
+@@ -414,7 +455,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+               {eco}
+               {what}
+             </span>
+-            {record ? (
++            {record && !slip ? (
+               <ResultBar win={record.win} draw={record.draw} loss={record.loss} />
+             ) : (
+               <span />
+@@ -424,8 +465,9 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+         </div>
+         {board}
+         {strip}
+-        {controls}
+-        <div className={styles.panel}>{moves}</div>
++        {!slip && controls}
++        <div className={styles.panel}>{slipPanel ?? moves}</div>
++        {!slip && <div className={styles.panel}>{slipList}</div>}
+         <div ref={listRef}>
+           <YourOpenings {...openingsProps} onSide={chooseSide} />
+         </div>
+@@ -466,7 +508,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+                 {eco}
+                 {what}
+               </span>
+-              {record && (
++              {record && !slip && (
+                 <ResultBar win={record.win} draw={record.draw} loss={record.loss} words size="lg" />
+               )}
+             </div>
+@@ -475,6 +517,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+                 [
+                   ['moves', 'Next moves'],
+                   ['openings', 'Your openings'],
++                  ['slips', 'Where it went wrong'],
+                 ] as const
+               ).map(([key, label]) => (
+                 <button
+@@ -500,7 +543,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
+             )}
+           </div>
+           <div className={styles.tabPanel} role="tabpanel">
+-            {tab === 'moves' ? moves : <YourOpenings {...openingsProps} part="body" />}
++            {tab === 'slips' ? (slipPanel ?? slipList) : tab === 'moves' ? moves : <YourOpenings {...openingsProps} part="body" />}
+           </div>
+         </div>
+       </div>
+diff --git a/packages/web/src/components/personal/Slips.module.css b/packages/web/src/components/personal/Slips.module.css
+new file mode 100644
+index 00000000..552ebe33
+--- /dev/null
++++ b/packages/web/src/components/personal/Slips.module.css
+@@ -0,0 +1,13 @@
++.h3 { margin: 0; font-size: var(--text-md); font-weight: var(--font-weight-semibold); }
++.sub, .text { margin: var(--space-1) 0 var(--space-3); font-size: var(--text-base); line-height: 1.5; color: var(--color-text-secondary); }
++.text b { color: var(--color-text-primary); }
++.go, .ghost { min-height: 44px; padding: 0 var(--space-4); border-radius: var(--radius-md); font: inherit; font-weight: var(--font-weight-semibold); cursor: pointer; }
++.go { border: 0; background: var(--color-brand-orange, var(--accent)); color: #1a1512; }
++.ghost { border: 1px solid var(--border-hover); background: none; color: var(--color-text-primary); }
++.rows { margin: var(--space-3) 0 0; padding: 0; list-style: none; }
++.row { display: flex; width: 100%; min-height: 56px; align-items: center; justify-content: space-between; gap: var(--space-3); padding: var(--space-2) var(--space-1); border: 0; border-bottom: 1px solid var(--border-default); background: none; color: var(--color-text-primary); font: inherit; text-align: left; cursor: pointer; }
++.main { display: flex; flex-direction: column; min-width: 0; }
++.main small { overflow: hidden; font-size: var(--text-xs); color: var(--color-text-secondary); text-overflow: ellipsis; white-space: nowrap; }
++.res { font-size: var(--text-sm); color: var(--color-text-secondary); }
++.count { display: flex; justify-content: space-between; margin: 0 0 var(--space-2); font-size: var(--text-sm); color: var(--color-text-secondary); }
++.link { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+diff --git a/packages/web/src/components/personal/Slips.tsx b/packages/web/src/components/personal/Slips.tsx
+new file mode 100644
+index 00000000..1f9453c7
+--- /dev/null
++++ b/packages/web/src/components/personal/Slips.tsx
+@@ -0,0 +1,110 @@
++import React from 'react';
++import styles from './Slips.module.css';
++
++export interface Slip {
++  side: 'white' | 'black';
++  opening: string;
++  moves: string[];
++  ply: number;
++  fen: string;
++  played: string;
++  pf: string;
++  pt: string;
++  best: string;
++  bf: string;
++  bt: string;
++  reply: string[];
++  before: number;
++  after: number;
++  s: number;
++}
++
++const result = (s: number) => (s === 1 ? 'Won' : s === 0 ? 'Lost' : 'Drew');
++const moveNo = (x: Slip) => Math.floor(x.ply / 2) + 1;
++const pawns = (cp: number) => Math.round(Math.abs(cp) / 100);
++
++/** The games that got away early, each with the move that did it. */
++export const Slips: React.FC<{ slips: Slip[]; total: number; onOpen: (i: number) => void }> = ({
++  slips,
++  total,
++  onOpen,
++}) => {
++  const lost = slips.filter((x) => x.s === 0).length;
++  return (
++    <div>
++      <h3 className={styles.h3}>Where it went wrong</h3>
++      <p className={styles.sub}>
++        In {slips.length} of your {total} games one move in the first 12 left you about three pawns
++        behind or worse. You lost {lost} of them. Can you find a better move now?
++      </p>
++      <button type="button" className={styles.go} onClick={() => onOpen(0)}>
++        Try all {slips.length}
++      </button>
++      <ul className={styles.rows}>
++        {slips.map((x, i) => (
++          <li key={i}>
++            <button type="button" className={styles.row} onClick={() => onOpen(i)}>
++              <span className={styles.main}>
++                <b>
++                  Move {moveNo(x)}, as {x.side === 'white' ? 'White' : 'Black'}
++                </b>
++                <small>{x.opening}</small>
++              </span>
++              <span className={styles.res}>{result(x.s)}</span>
++            </button>
++          </li>
++        ))}
++      </ul>
++    </div>
++  );
++};
++
++export const SlipPanel: React.FC<{
++  slip: Slip;
++  at: number;
++  of: number;
++  shown: boolean;
++  onShow: () => void;
++  onNext: () => void;
++  onList: () => void;
++}> = ({ slip, at, of, shown, onShow, onNext, onList }) => (
++  <div aria-live="polite">
++    <p className={styles.count}>
++      <button type="button" className={styles.link} onClick={onList}>
++        All {of} games
++      </button>
++      <span>
++        {at + 1} of {of}
++      </span>
++    </p>
++    {shown ? (
++      <>
++        <h3 className={styles.h3}>{slip.best} was better</h3>
++        <p className={styles.text}>
++          You played <b>{slip.played}</b>. That allows <b>{slip.reply.join(' ')}</b>, which leaves you
++          about {pawns(slip.after)} pawns behind. You {slip.s === 1 ? 'still won' : slip.s === 0 ? 'lost' : 'drew'}{' '}
++          this game.
++        </p>
++        <button type="button" className={styles.go} onClick={onNext}>
++          Next position
++        </button>{' '}
++        <button type="button" className={styles.ghost}>
++          Study this opening
++        </button>
++      </>
++    ) : (
++      <>
++        <h3 className={styles.h3}>
++          {slip.side === 'white' ? 'White' : 'Black'} to move. What would you play now?
++        </h3>
++        <p className={styles.text}>
++          In your game you played <b>{slip.played}</b> here, and it went wrong. Find something better
++          on the board.
++        </p>
++        <button type="button" className={styles.ghost} onClick={onShow}>
++          Show me
++        </button>
++      </>
++    )}
++  </div>
++);
+diff --git a/packages/web/src/components/personal/sampleReports.ts b/packages/web/src/components/personal/sampleReports.ts
+index cdb79fc3..49cc3548 100644
+--- a/packages/web/src/components/personal/sampleReports.ts
++++ b/packages/web/src/components/personal/sampleReports.ts
+@@ -23,7 +23,7 @@ export const SAMPLE_REPORTS: ReadonlyArray<{ id: SampleId; label: string }> = [
+ // visitors never download.
+ const loaders: Record<SampleId, () => Promise<unknown>> = {
+   magnus: () => import('../../data/sample-reports/magnus.json'),
+-  hikaru: () => import('../../data/sample-reports/hikaru.json'),
++  hikaru: () => import('../../data/sample-reports/mock.json'),
+ };
+ 
+ export async function loadSampleReport(id: SampleId): Promise<SampleReport> {

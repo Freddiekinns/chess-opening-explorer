@@ -2,7 +2,7 @@
 import json,glob,subprocess,threading,queue,os,time,sys,math,random
 C={}
 for l in open('m12.jsonl'): d=json.loads(l); C[d['k']]=d['c']
-c='collapse.jsonl'; done=set()
+c='collapse2.jsonl'; done=set()
 if os.path.exists(c): done={tuple(json.loads(l)['id']) for l in open(c)}
 W=lambda x:100/(1+math.exp(-0.00368208*x)); jobs=[]
 for f in sorted(glob.glob('parsed/*.json')):
@@ -27,7 +27,7 @@ def work():
         ks=[x[0] for x in g['p']]+[g['end']]; r=dict(id=(f,i),ply=None)
         for j in range(0 if g['w'] else 1,24,2):
             a,bm=ev(ks[j]); b,rep=ev(ks[j+1]); d=W(a)-W(-b)
-            if d>=15: r=dict(id=(f,i),ply=j,drop=round(d),k=ks[j],san=g['p'][j][1],bm=bm,reply=rep,nk=ks[j+1],think=g['p'][j][3],usual=sorted(x[3] for q,x in enumerate(g['p']) if q%2==j%2 and q>1)[5],base=g['base'],s=g['s'],mate=b>=10000,named=None); break
+            if a>=-100 and -b<=-150 and d>=15: r=dict(id=(f,i),ply=j,drop=round(d),k=ks[j],san=g['p'][j][1],bm=bm,reply=rep,nk=ks[j+1],think=g['p'][j][3],usual=sorted(x[3] for q,x in enumerate(g['p']) if q%2==j%2 and q>1)[5],base=g['base'],s=g['s'],mate=b>=10000,named=None)
         with L: out.write(json.dumps(r)+'\n'); out.flush()
     p.stdin.write('quit\n')
 T=[threading.Thread(target=work) for _ in range(3)]; [t.start() for t in T]; [t.join() for t in T]; print('left',q.qsize())

@@ -1,6 +1,6 @@
 import json,statistics as st
 from collections import Counter
-R=[json.loads(l) for l in open('collapse.jsonl')]; B=[r for r in R if r['ply'] is not None]
+R=[json.loads(l) for l in open('collapse2.jsonl')]; B=[r for r in R if r['ply'] is not None]
 named=set(json.load(open('named.json')))
 def piece(k,sq):
     row=k.split()[0].split('/')[8-int(sq[1])]; x=0

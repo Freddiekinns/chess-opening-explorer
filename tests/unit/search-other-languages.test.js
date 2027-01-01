@@ -50,6 +50,14 @@ describe('search by an opening name in another language', () => {
     ['apertura esp', 'Ruy Lopez'],
     ['gambito de dam', "Queen's Gambit"],
     ['sizilianische ver', 'Sicilian Defense'],
+    // One word, still being typed (cold test, 2027-01-01): these found nothing,
+    // or something else, such as "San Francisco Gambit" on the way to "französisch".
+    ['сицил', 'Sicilian Defense'],
+    ['испанск', 'Ruy Lopez'],
+    ['каро', 'Caro-Kann Defense'],
+    ['französ', 'French Defense'],
+    ['königsind', "King's Indian Defence"],
+    ['damengam', "Queen's Gambit"],
     // With a level, which searches again for the rest.
     ['Sizilianische Verteidigung for beginners', 'Sicilian Defense'],
   ])('%s leads with %s', async (query, name) => {
@@ -76,6 +84,11 @@ describe('search by an opening name in another language', () => {
       expect(on.map((o) => o.fen)).toEqual(off.map((o) => o.fen));
     }
   );
+
+  // "königs" could be the King's Gambit, the King's Indian or the King's Knight.
+  test.each(['königs', 'sizi', 'refus', 'start', 'attac'])('waits for more of "%s"', (query) => {
+    expect(toEnglish(query)).toBeNull();
+  });
 
   test('is off unless asked for', async () => {
     expect(await first('Sizilianische Verteidigung', {})).toBeUndefined();

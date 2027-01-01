@@ -138,11 +138,27 @@ function lookUp(words, from, length, known) {
 }
 
 /**
+ * A single word on its way to a name: "sizil", "сицил". Alone it has nothing
+ * beside it to show the language, so it must be long enough and every phrase it
+ * starts must mean the same opening ("königs" could be three).
+ */
+function startOfName(word) {
+  if (word.length < (/[a-z]/.test(word) ? 5 : 4)) return null;
+  const meant = new Set();
+  for (const [phrase, english] of ENGLISH) if (phrase.startsWith(word)) meant.add(english);
+  const [only] = meant;
+  return meant.size === 1 && only && !KINDS.has(only) ? only : null;
+}
+
+/**
  * The query in our words, or null when nothing in it is known to be another
  * language's. The longest phrase wins: "gambito de dama" before "gambito".
  */
 function toEnglish(query) {
   const words = fold(query).split(' ');
+  if (words.length === 1 && !ENGLISH.has(words[0]) && !OURS.has(words[0])) {
+    return startOfName(words[0]);
+  }
   const english = [];
   let known = false;
   let unreadable = false;

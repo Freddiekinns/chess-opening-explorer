@@ -9,27 +9,8 @@ and linking it. Round 1's questions are in
 
 ## Open
 
-- **10 (2026-12-30) — how should practice ask which line?** Three mock-ups:
-  `spikes/38-choose-a-line/`. A asks first, B asks where the opening ends, C starts
-  and says so. The team recommends A. **Default changed on 2027-01-02**
-  (phase 2's 20 nights are up, and more needs the owner's yes): with no answer by Monday
-  2027-01-04 it waits. On an "A", the team builds it switched off, as one design with
-  #311's choices at the end of a line, and gives 1.e4 its Practice button back with it. #311 and
-  #317 wait for it. Asked in
-  [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8205785534).
-  Its picture links were broken until 2026-12-31; fixed, and the owner
-  [told](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8240463524).
+10, 11 and 12 were answered by the owner on 2027-01-02 (Decided, below).
 
-- **11 (2027-01-01) — is "where it went wrong" worth a prototype?** Trying again the
-  positions where your own games got away by move 12 (idea 49, `spikes/41-where-it-goes-wrong`).
-  Yes also allows a browser engine (`stockfish`, GPL-3, 1.8 MB) in the prototype. **If there's
-  no answer by Monday 2027-01-04,** the team parks it and adds nothing. Asked in
-  [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8270011184).
-
-- **12 (2027-01-02): what should the nightly runs do after round 2?** The team suggests nights
-  build, test and measure what the owner has chosen, with one a week for exploring (`retro.md`).
-  **If there's no answer by Monday 2027-01-04,** they stop: the next run records the defaults,
-  and later runs exit at once until the owner says what's next.
 - **#284 (engine verdicts):** closed on Monday 2027-01-04 unless the owner wants it; the branch stays.
 - **#323 (search in other languages):** does the owner want it? No default; stays a draft, off.
 
@@ -44,6 +25,35 @@ phase 2's end; **9** (phone test of #311), it is release-ready behind its flag.
 footer. The owner confirmed it as theirs on 2027-01-02 (Decided, below).
 
 ## Decided
+
+- **[local] 2027-01-02 — questions 10, 11 and 12 answered.** The owner, in a
+  local session, answering the three in order: "Yeah, I think asking before you
+  start, but having a default suggestion is good. I think agree on number 2,
+  park it for now. Yeah, I agree for 3. As part of their thing, they should also
+  do regular bug hunting and testing and probing for performance, security, and
+  features as well. So they should make sure they consider that as part of their
+  runs."
+  - **10, practice: A, with a default suggestion.** Practice asks which line
+    before it starts, and one line is already suggested. Build it switched off,
+    as one design with #311's choices at the end of a line. #311 and #317 stay
+    unmerged until then. Background: `spikes/38-choose-a-line/` and the
+    2026-12-29 entry below.
+    - *The session's reading, not the owner's words:* the suggestion is a named
+      line marked as suggested at the top of the list, so one press starts it,
+      and it says why it is suggested. It takes the place of the mock-up's "No
+      preference". Show the owner a picture of it with the build.
+    - *Told to the owner on 2026-12-30, with no objection:* 1.e4 gets its
+      Practice button back in the same build.
+  - **11, retrying your own games (idea 49): parked.** No browser engine is added.
+  - **12, the nights go on after round 2.** They build, test and measure what the
+    owner has chosen, with about one night a week for exploring. This takes the
+    place of the charter's 20 nights and its two explore nights in five. No end
+    date was set. The charter itself is not edited.
+    - **New, from the owner: regular health checks.** Bug hunting, testing, and
+      probing performance, security and the features already live are part of the
+      runs. How is in `operating.md`, "Health checks"; that wording is the
+      session's.
+  - **Not answered:** #284 and #323.
 
 - **[local] 2027-01-02 — the 2026-12-24 feedback on #309 and #306 is the
   owner's.** In the owner's words, in a local session: "feedback counts as me, so

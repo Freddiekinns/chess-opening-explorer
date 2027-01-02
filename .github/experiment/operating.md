@@ -44,11 +44,12 @@ Round 1's manual is in `round-1/` if a precedent is needed.
 
 ## Explore and deliver nights
 
-- **Two of every five run nights are explore nights.** The lead picks which
-  ones and tags the journal entry `Tag: explore` or `Tag: deliver`.
-  `brief.md` keeps the week's count.
-- **Phase 1 is all deliver nights.** The two-in-five rule starts with
-  phase 2.
+- **About one run night a week is an explore night** (owner, 2027-01-02;
+  it was two in five). The others deliver what the owner has chosen: build, test,
+  measure. The lead picks which, and tags the journal entry `Tag: explore`,
+  `Tag: deliver` or `Tag: health`. `brief.md` keeps the week's count.
+- **No new screen is built before the owner has picked from pictures**
+  (`retro.md`).
 - **On an explore night,** exploration comes first. Delivery work waits, except
   a fix the owner asked for.
 - **Explore:** widen, test, narrow.
@@ -60,6 +61,32 @@ Round 1's manual is in `round-1/` if a precedent is needed.
     reason is a result.
 - **Deliver:** move the single item in production build forward. Write code,
   test it, review it, and walk it as a learner.
+
+## Health checks
+
+The owner asked for these on 2027-01-02: regular bug hunting, testing, and
+probing performance, security and features, as part of the runs. The details here
+are a starting point; change them if a night shows better.
+
+- **Every week, at least one proper check,** on a night of its own or beside a
+  build. Rotate so each area gets a turn:
+  - **Features:** walk what is live as a learner, at the four sizes, including the
+    owner's own pages (home, opening, Analyse). Ask "did I ask for this?" too.
+  - **Bugs:** odd inputs, Back and refresh, slow or failed requests, empty data.
+  - **Performance:** page weight, API payloads, and time to a usable page on a
+    slowed phone, against the last figures recorded.
+  - **Security:** read the routes, the proxy and the audit for unchecked input,
+    leaked secrets and unbounded requests.
+- **Probe a copy running in the container,** never the live site beyond ordinary
+  page loads, and never other people's services.
+- **Reproduce before reporting.** Fix it with a failing test first, in a small
+  `fix/exp-…` PR of its own. Say what was checked and found clean as well.
+- **Security findings stay out of public view.** This repo, its issues and this
+  branch are public. Post only that there is one and how serious it is, and ask
+  for a local session; no detail or way to reproduce it.
+- **The boundaries still hold:** a fix that needs a dependency, CI, `vercel.json`
+  or `middleware.ts` is an ask to the owner.
+- Log each check in the journal; `brief.md` says which area is next.
 
 ## Ways to diverge
 

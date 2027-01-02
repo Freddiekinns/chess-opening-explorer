@@ -12,7 +12,6 @@ and linking it. Round 1's questions are in
 10, 11 and 12 were answered by the owner on 2027-01-02 (Decided, below).
 
 - **#284 (engine verdicts):** closed on Monday 2027-01-04 unless the owner wants it; the branch stays.
-- **#323 (search in other languages):** does the owner want it? No default; stays a draft, off.
 
 Defaults done on 2026-12-29, with no owner answer by Monday 2026-12-28 (the
 team's calls, not the owner's): **5** (learners' own words), the ask is dropped;
@@ -25,6 +24,12 @@ phase 2's end; **9** (phone test of #311), it is release-ready behind its flag.
 footer. The owner confirmed it as theirs on 2027-01-02 (Decided, below).
 
 ## Decided
+
+- **[local] 2027-01-02 — no search in other languages.** The owner, in a local
+  session, asked whether they wanted #323: "No, I don't really care about other
+  languages." #323 is closed and idea 45 is killed; the branch
+  `feat/exp-local-names` stays. Don't bring back ideas that rest on serving other
+  languages unless the owner asks.
 
 - **[local] 2027-01-02 — a new charter (round 3), with upkeep merged by the team.**
   The owner, in a local session, asked whether the charter could be updated: "You
@@ -71,7 +76,7 @@ footer. The owner confirmed it as theirs on 2027-01-02 (Decided, below).
       probing performance, security and the features already live are part of the
       runs. How is in `operating.md`, "Health checks"; that wording is the
       session's.
-  - **Not answered:** #284 and #323.
+  - **Not answered:** #284. (#323 was, later the same day: above.)
 
 - **[local] 2027-01-02 — the 2026-12-24 feedback on #309 and #306 is the
   owner's.** In the owner's words, in a local session: "feedback counts as me, so

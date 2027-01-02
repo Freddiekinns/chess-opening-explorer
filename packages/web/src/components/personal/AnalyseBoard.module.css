@@ -370,6 +370,68 @@
   margin-top: 0;
 }
 
+/* ---------- weak spots: the count, the phone's switch, the way back ---------- */
+.count {
+  margin-left: var(--space-1-5);
+  padding: 1px 7px;
+  border-radius: var(--radius-full);
+  background: var(--surface-overlay);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.switch {
+  display: flex;
+  margin-bottom: var(--space-3);
+  padding: 2px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+}
+
+.switch button {
+  flex: 1;
+  min-height: 40px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+}
+
+.switch button[aria-pressed='true'] {
+  background: var(--surface-overlay);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 40px;
+  margin-bottom: var(--space-2);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-primary);
+  font: inherit;
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.backLink svg {
+  width: 16px;
+  height: 16px;
+}
+
 /* Phone: back to where the list was, after a row put its line on the board. */
 .backPill {
   position: fixed;

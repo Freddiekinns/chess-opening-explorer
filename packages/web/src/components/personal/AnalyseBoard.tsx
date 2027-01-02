@@ -10,6 +10,8 @@ import { track } from './analyseAction';
 import { BoardMoves } from './BoardMoves';
 import { replayMoves, warmReplay } from './replayMoves';
 import { YourOpenings, type PickedOpening } from './YourOpenings';
+import { WeakSpots } from './WeakSpots';
+import { weakSpots, type WeakSpot } from './weakSpots';
 import type { SortMode } from './familyAggregation';
 import { ResultBar } from './ResultBar';
 import type { FamiliesDict } from './useFamilyRollups';
@@ -28,7 +30,7 @@ import {
 import styles from './AnalyseBoard.module.css';
 
 type Side = 'white' | 'black';
-type Tab = 'moves' | 'openings';
+type Tab = 'moves' | 'openings' | 'weak';
 
 export interface AnalyseBoardProps {
   dashboard: DashboardData;
@@ -79,6 +81,8 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   const [open, setOpen] = useState<Set<string>>(new Set());
   /** Phone: where the list was when a row put its line on the board. */
   const [back, setBack] = useState<number | null>(null);
+  /** A weak spot put this line up: offer the way back to the list. */
+  const [fromWeak, setFromWeak] = useState(false);
 
   const titleRef = useRef<HTMLDivElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
@@ -92,6 +96,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   useEffect(() => warmReplay(), []);
 
   const tree: PositionTree = side === 'white' ? dashboard.whiteTree : dashboard.blackTree;
+  const spots = useMemo(() => weakSpots(tree), [tree]);
   const shown = useMemo(() => line.slice(0, ply), [line, ply]);
   const node = nodeAt(tree, shown);
   const mine = isMine(shown, side);
@@ -136,6 +141,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
       setPicked(null);
     }
     setShowAll(false);
+    setFromWeak(false);
     track('move');
   };
 
@@ -182,6 +188,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     setPly(plies.length);
     setPicked(opening ? { at: plies.length, opening } : null);
     setShowAll(false);
+    setFromWeak(false);
     track('line');
     if (phone && titleRef.current) {
       const top = titleRef.current.getBoundingClientRect().top + window.scrollY - 72;
@@ -200,8 +207,63 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     setPly(0);
     setPicked(null);
     setShowAll(false);
+    setFromWeak(false);
     track('side');
   };
+
+  /** A weak spot on the board, and Next moves to show what happened from there. */
+  const pickSpot = (spot: WeakSpot) => {
+    change.current += 1;
+    setLine(spot.line);
+    setPly(spot.line.length);
+    setPicked(null);
+    setShowAll(false);
+    setTab('moves');
+    setFromWeak(true);
+    track('weak_spot');
+    if (phone && titleRef.current) {
+      window.scrollTo({ top: titleRef.current.getBoundingClientRect().top + window.scrollY - 72 });
+    }
+  };
+
+  const showTab = (key: Tab) => {
+    if (tab === key) return;
+    beforeListChange();
+    setTab(key);
+    setFromWeak(false);
+    track('tab');
+  };
+
+  const count = (
+    <span className={styles.count} aria-hidden="true">
+      {spots.length}
+    </span>
+  );
+
+  const weak = (
+    <WeakSpots
+      spots={spots}
+      usual={start ? (start.win + start.draw / 2) / start.games : 0}
+      side={side}
+      familiesDict={familiesDict}
+      onPick={pickSpot}
+    />
+  );
+
+  const backToWeak = fromWeak && tab === 'moves' && (
+    <button
+      type="button"
+      className={styles.backLink}
+      onClick={() => {
+        setTab('weak');
+        setFromWeak(false);
+        track('weak_back');
+      }}
+    >
+      <ChevronLeft aria-hidden="true" />
+      Back to weak spots
+    </button>
+  );
 
   const title = named?.name ?? 'Starting position';
   const [family, variation] = titleParts(title);
@@ -427,7 +489,23 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
         {board}
         {strip}
         {controls}
-        <div className={styles.panel}>{moves}</div>
+        <div className={styles.panel}>
+          <div className={styles.switch} role="group" aria-label="Next moves or weak spots">
+            <button type="button" aria-pressed={tab !== 'weak'} onClick={() => showTab('moves')}>
+              Next moves
+            </button>
+            <button
+              type="button"
+              aria-pressed={tab === 'weak'}
+              aria-label={`Weak spots, ${spots.length}`}
+              onClick={() => showTab('weak')}
+            >
+              Weak spots {count}
+            </button>
+          </div>
+          {backToWeak}
+          {tab === 'weak' ? weak : moves}
+        </div>
         <div ref={listRef}>
           <YourOpenings {...openingsProps} onSide={chooseSide} />
         </div>
@@ -477,6 +555,7 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
                 [
                   ['moves', 'Next moves'],
                   ['openings', 'Your openings'],
+                  ['weak', 'Weak spots'],
                 ] as const
               ).map(([key, label]) => (
                 <button
@@ -484,14 +563,11 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
                   type="button"
                   role="tab"
                   aria-selected={tab === key}
-                  onClick={() => {
-                    if (tab === key) return;
-                    beforeListChange();
-                    setTab(key);
-                    track('tab');
-                  }}
+                  aria-label={key === 'weak' ? `Weak spots, ${spots.length}` : undefined}
+                  onClick={() => showTab(key)}
                 >
                   {label}
+                  {key === 'weak' && count}
                 </button>
               ))}
             </div>
@@ -502,7 +578,14 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
             )}
           </div>
           <div className={styles.tabPanel} role="tabpanel">
-            {tab === 'moves' ? moves : <YourOpenings {...openingsProps} part="body" />}
+            {backToWeak}
+            {tab === 'moves' ? (
+              moves
+            ) : tab === 'weak' ? (
+              weak
+            ) : (
+              <YourOpenings {...openingsProps} part="body" />
+            )}
           </div>
         </div>
       </div>

@@ -82,10 +82,15 @@ White / As Black cards above it; the first 24 plies of each matched game).
 - **Your openings**: families by default, or openings one by one; Most played,
   Highest or Lowest win rate (under 3 games after the rest). Families met once
   share a closing "Played once" row. A row puts its position on the board.
-- **Layout**: a phone is one scroll (cards, name, board, moves, list). A
-  computer has the opening page's layout, with Next moves and Your openings as
-  tabs beside the board; the board column and the head of the right column stay
-  pinned while the list scrolls.
+- **Weak spots**: up to three positions, from 4 or more games, that went 15 or
+  more points under your usual score for that side, lowest score first. A spot
+  puts its position on the board and shows Next moves from it, with "Back to
+  weak spots". No spots says so.
+- **Layout**: a phone is one scroll (cards, name, board, moves, list), with a
+  Next moves / Weak spots switch over the moves. A computer has the opening
+  page's layout, with Next moves, Your openings and Weak spots as tabs beside
+  the board; the board column and the head of the right column stay pinned while
+  the list scrolls.
 
 ### Improvement Loop
 

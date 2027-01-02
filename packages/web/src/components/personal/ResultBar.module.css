@@ -18,6 +18,13 @@
   font-weight: var(--font-weight-bold);
 }
 
+/* Nothing won or lost: no colour to draw the eye to it. */
+.won.zero,
+.lost.zero {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
 /* Parts set apart by a gap and rounded, so green and red never touch. */
 .bar {
   display: flex;

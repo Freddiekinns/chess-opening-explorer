@@ -30,7 +30,7 @@ export const ResultBar: React.FC<ResultBarProps> = ({
       role="img"
       aria-label={`won ${win}, drew ${draw}, lost ${loss}`}
     >
-      <b className={styles.won}>
+      <b className={`${styles.won} ${win === 0 ? styles.zero : ''}`}>
         {win}
         {words && <small>won</small>}
       </b>
@@ -49,7 +49,7 @@ export const ResultBar: React.FC<ResultBarProps> = ({
           )}
         </b>
       )}
-      <b className={styles.lost}>
+      <b className={`${styles.lost} ${loss === 0 ? styles.zero : ''}`}>
         {loss}
         {words && <small>lost</small>}
       </b>

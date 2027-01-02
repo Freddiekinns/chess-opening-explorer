@@ -303,13 +303,13 @@
 
 .deskTitle {
   display: flex;
-  align-items: flex-start;
+  align-items: flex-end;
   gap: var(--space-4);
 }
 
+/* A one-line name sits on the record, not above a blank line. */
 .deskTitle .nameBox {
   flex: 1;
-  justify-content: flex-start;
   font-size: var(--text-3xl);
 }
 

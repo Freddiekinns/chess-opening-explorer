@@ -310,7 +310,7 @@ export const PersonalOpeningStats: React.FC<{
             note={
               // A snapshot of real games goes stale, so the date is part of the claim.
               sample &&
-              `Sample report · ${sample.username}’s ${sample.dashboard.totalGames} most recent rated games, as of ${formatSampleDate(sample.generatedAt)}.`
+              `Sample report of recent rated games, as of ${formatSampleDate(sample.generatedAt)}`
             }
           />
         </Suspense>

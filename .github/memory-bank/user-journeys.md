@@ -20,7 +20,6 @@ back stay put between them.
 - **By browsing**: "All openings", most played first, narrowed by rating, style
   and family; with a level saved, ranked by that level's games. All rated
   Lichess players, not masters.
-- **By pasting a game**: on the Analyse page.
 
 ### Repertoire
 
@@ -72,27 +71,29 @@ Connect your real-game performance with the opening database.
 - **Smart Filtering**: Automatically identifies Rated Rapid, Blitz, and
   Classical games (excluding Bullet and variants).
 
-### Performance Insights
+### On the board (since 2026-12-31)
 
-- **Color-Based Performance**: Compare your winning percentages as White vs.
-  Black (side-by-side columns on desktop, an As White / As Black switch on
-  mobile).
-- **Family Rollups**: Group openings by family (e.g. Sicilian, Vienna, French)
-  to see an aggregate W/D/L distribution per family, then expand a family to its
-  per-variation breakdown. Each side has its own `Group by family` toggle
-  (default on) and `Sort` control (most played / highest / lowest win rate);
-  uncategorised openings collapse into a single footnote line.
-- **Strengths & Weaknesses**: Identification of "Top-performing" openings vs.
-  those "Needing Work" (based on personal history). Only a line with 3+ games
-  can headline, stated as "won X of Y"; "Needs work" ranks by games lost. With
-  no such line the cards are replaced by one line saying so.
-- **Distribution Bars**: Every row shows a win/draw/loss distribution bar with
-  counts and percentages — the same graph in both the family and all-openings
-  views.
+The results are your games on the home page's board, one side at a time (As
+White / As Black cards above it; the first 24 plies of each matched game).
+
+- **From each position**: arrows and "Your moves" or "Moves you face": how often
+  each was played, won and lost per move, and the opening it leads to. A
+  position only one game reached says so rather than showing a split.
+- **Your openings**: families by default, or openings one by one; Most played,
+  Highest or Lowest win rate (under 3 games after the rest). Families met once
+  share a closing "Played once" row. A row puts its position on the board.
+- **Weak spots**: up to three positions, from 4 or more games, that went 15 or
+  more points under your usual score for that side, lowest score first. A spot
+  puts its position on the board and shows Next moves from it. No spots says so.
+- **Layout**: a phone is one scroll (cards, name, board, moves, list), with a
+  Next moves / Weak spots switch over the moves. A computer has the opening
+  page's layout, with Next moves, Your openings and Weak spots as tabs beside
+  the board; the board column and the head of the right column stay pinned while
+  the list scrolls.
 
 ### Improvement Loop
 
-- **Contextual Study**: Click any opening in your personal stats to go straight
-  to its page to practise the main line.
+- **Contextual Study**: "Study this opening" beside the name goes to the
+  opening's page, on your side, to practise the main line.
 - **Deep Historical Search**: Direct links back to the original platform to see
   all your games in a specific line.

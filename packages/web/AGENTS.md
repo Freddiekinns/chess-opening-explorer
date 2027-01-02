@@ -148,8 +148,18 @@ and the home page mounted from one to the other.
   or Discover.
 - **One search box at a time.** The home page's own is in view until it is
   scrolled past or an opening is up; only then does the top bar show its own.
-- **Paste a game is on `/analyse`** (`PasteAGame`), not on the board: three
-  visits had used it in ten weeks.
+- **Paste a game is on no page** since 2026-12-31 (owner's call): it moved to
+  `/analyse` after three visits used it in ten weeks, and left with the board
+  redesign there. `PasteAGame` stays in the repo until a clean-up.
+- **`/analyse` draws the player's games on `ExplorerBoard`** (`AnalyseBoard`).
+  `analyseGames` builds a position tree per side; the board plays only moves
+  from it, so it needs no chess.js. A row replays its opening's moves with
+  chess.js, loaded on the click (`replayMoves`). Clicks send `analyse_action`.
+  **Weak spots** (`weakSpots.ts`) are positions from 4 or more games that scored
+  15 or more whole points under the side's own score, with a loss: positions,
+  not openings, since 100 games rarely give one opening 4. A computer's third
+  tab, a phone's switch over the moves; a spot flips back to Next moves, and the
+  tab or switch is the way back to the list.
 - **The picks are chosen by hand** in `lib/homePicks.ts`; their text is the
   opening's own overview. A line with no opening page fails the build.
 - **The bottom tab bar stays with an opening up.** It was hidden once to give
@@ -201,9 +211,9 @@ The search index has two sizes and both are earned by a user action, never by a
 page load. `?limit=1000` (207 KB) is the slice every search surface ranks
 against; `lib/searchIndex.ts` fetches it once, on the first character typed into
 any search box. The full index (3.0 MB) has exactly one caller — the PGN lookup
-behind "Paste a game", which cannot identify a position outside the popular
-thousand. The landing page used to pull the slice on mount for the hero alone,
-so every visitor paid for a search most of them never ran.
+behind Analyse, on its first run, which cannot identify a position outside the
+popular thousand. The landing page used to pull the slice on mount for the hero
+alone, so every visitor paid for a search most of them never ran.
 
 With a level saved, the slice is `?limit=1000&band=<band>`, cached per band: one
 slice per level a visitor actually picks, never all five. The level itself is

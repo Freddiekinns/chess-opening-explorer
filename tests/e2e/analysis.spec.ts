@@ -19,5 +19,7 @@ test.describe('analysis page', () => {
     await page.getByRole('button', { name: 'Analyse' }).click();
 
     await expect(page.getByText(/2 games analysed/)).toBeVisible();
+    // The result is the player's games on the board, one side at a time.
+    await expect(page.getByRole('button', { name: /As White/ }).first()).toBeVisible();
   });
 });

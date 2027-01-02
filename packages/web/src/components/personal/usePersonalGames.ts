@@ -13,6 +13,10 @@ import {
   type SideTab,
 } from './personalStatsLib';
 
+/** A cached result from before the board (cache v4) has no position trees. */
+const hasTrees = (d: DashboardData | undefined): d is DashboardData =>
+  !!d && !!d.whiteTree && !!d.blackTree;
+
 export type AnalysisStep = 'idle' | 'fetching' | 'analysing' | 'done' | 'error';
 
 /**
@@ -56,10 +60,9 @@ export function usePersonalGames(
 
   const cacheKey = useMemo(() => {
     const u = normalizeUsername(username).toLowerCase();
-    // v4: store the FULL classified opening list (no top-10 truncation) so
-    // family rollups aggregate over every game, not just the most-played 10.
-    // v3 snapshots are pre-truncation and would undercount family totals.
-    return `personal-openings:v4:${platform}:${u}:limit=${limit}:rated=true:perf=rapid,blitz,classical`;
+    // v5: adds each side's position tree for the board. v4 (the full opening
+    // list, no top-10 truncation) has no tree, so it is analysed again.
+    return `personal-openings:v5:${platform}:${u}:limit=${limit}:rated=true:perf=rapid,blitz,classical`;
   }, [platform, username, limit]);
 
   useEffect(() => {
@@ -73,7 +76,7 @@ export function usePersonalGames(
       const raw = sessionStorage.getItem(cacheKey);
       if (!raw) return null;
       const parsed = JSON.parse(raw) as { dashboard: DashboardData; cachedAt: number };
-      if (!parsed || !parsed.dashboard) return null;
+      if (!hasTrees(parsed?.dashboard)) return null;
       return parsed.dashboard;
     } catch {
       return null;
@@ -118,7 +121,7 @@ export function usePersonalGames(
           const rawCache = sessionStorage.getItem(snapshot.cacheKey);
           if (rawCache) {
             const parsed = JSON.parse(rawCache) as { dashboard: DashboardData; cachedAt: number };
-            if (parsed?.dashboard) {
+            if (hasTrees(parsed?.dashboard)) {
               cached = parsed.dashboard;
               restoredUsername = snapshot.displayedUsername;
               restoredPlatform = snapshot.displayedPlatform;

@@ -1,0 +1,93 @@
+.wl {
+  display: grid;
+  grid-template-columns: 2.2em minmax(0, 1fr) 2.2em;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.won {
+  color: var(--color-perf-win-text);
+  text-align: right;
+  font-weight: var(--font-weight-bold);
+}
+
+.lost {
+  color: var(--color-perf-loss-text);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Nothing won or lost: no colour to draw the eye to it. */
+.won.zero,
+.lost.zero {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Parts set apart by a gap and rounded, so green and red never touch. */
+.bar {
+  display: flex;
+  gap: 3px;
+  height: 6px;
+}
+
+.bar i {
+  display: block;
+  height: 100%;
+  min-width: 3px;
+  border-radius: var(--radius-full);
+}
+
+.w {
+  background: var(--color-perf-win);
+}
+
+.d {
+  background: var(--color-perf-draw);
+}
+
+.l {
+  background: var(--color-perf-loss);
+}
+
+.lg {
+  font-size: var(--text-md);
+}
+
+.lg .bar {
+  height: 8px;
+}
+
+.words {
+  grid-template-columns: 1fr auto 1fr;
+  grid-template-areas: 'bar bar bar' 'won drawn lost';
+  row-gap: var(--space-1-5);
+}
+
+.words .bar {
+  grid-area: bar;
+}
+
+.words .won {
+  grid-area: won;
+  text-align: left;
+}
+
+.words .drawn {
+  grid-area: drawn;
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--text-sm);
+}
+
+.words .lost {
+  grid-area: lost;
+  text-align: right;
+}
+
+.words small {
+  margin-left: var(--space-1);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+}

@@ -58,3 +58,64 @@ describe('usePersonalGames cancellation', () => {
     expect(result.current.error).toBeNull();
   });
 });
+
+/**
+ * The board needs each side's position tree. A result cached before the tree
+ * existed (v4) has none, and drawing the board from it would show a player with
+ * no games; it must be analysed again instead.
+ */
+describe('usePersonalGames restore', () => {
+  const key = (v: string) =>
+    `personal-openings:${v}:chess.com:magnus:limit=500:rated=true:perf=rapid,blitz,classical`;
+  const dashboard = {
+    totalGames: 2,
+    classifiedGames: 2,
+    unclassifiedGames: 0,
+    whiteGames: 2,
+    whiteWin: 1,
+    whiteDraw: 0,
+    whiteLoss: 1,
+    blackGames: 0,
+    blackWin: 0,
+    blackDraw: 0,
+    blackLoss: 0,
+    asWhite: [],
+    asBlack: [],
+  };
+
+  beforeEach(() => {
+    sessionStorage.setItem(
+      'personal-openings:form-state',
+      JSON.stringify({ username: 'magnus', platform: 'chess.com', limit: 500 })
+    );
+  });
+
+  it('restores a v5 result that carries the position trees', async () => {
+    sessionStorage.setItem(
+      key('v5'),
+      JSON.stringify({ dashboard: { ...dashboard, whiteTree: {}, blackTree: {} }, cachedAt: 1 })
+    );
+    const { result } = renderHook(() => usePersonalGames(noOpenings));
+    await waitFor(() => expect(result.current.step).toBe('done'));
+    expect(result.current.dashboard?.whiteGames).toBe(2);
+  });
+
+  it('ignores a result cached without the trees', async () => {
+    sessionStorage.setItem(key('v5'), JSON.stringify({ dashboard, cachedAt: 1 }));
+    sessionStorage.setItem(
+      'personal-openings:last-analysis-snapshot',
+      JSON.stringify({
+        cacheKey: key('v4'),
+        displayedUsername: 'magnus',
+        displayedPlatform: 'chess.com',
+      })
+    );
+    sessionStorage.setItem(key('v4'), JSON.stringify({ dashboard, cachedAt: 1 }));
+    const { result } = renderHook(() => usePersonalGames(noOpenings));
+    await act(async () => {
+      await Promise.resolve();
+    });
+    expect(result.current.step).toBe('idle');
+    expect(result.current.dashboard).toBeNull();
+  });
+});

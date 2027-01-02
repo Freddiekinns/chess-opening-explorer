@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
+import hikaru from '../../../data/sample-reports/hikaru.json';
 import magnus from '../../../data/sample-reports/magnus.json';
 import type { DashboardData } from '../personalStatsLib';
 
@@ -14,18 +15,19 @@ vi.mock('../../../lib/analytics', () => ({ trackEvent: track }));
 
 import { AnalyseBoard } from '../AnalyseBoard';
 
-const dashboard = (magnus as unknown as { dashboard: DashboardData }).dashboard;
+const dashboardOf = (r: unknown) => (r as { dashboard: DashboardData }).dashboard;
+const dashboard = dashboardOf(magnus);
 
 beforeEach(() => {
   mobile.value = true;
   track.mockClear();
 });
 
-const renderBoard = () =>
+const renderBoard = (d: DashboardData = dashboard) =>
   render(
     <MemoryRouter>
       <AnalyseBoard
-        dashboard={dashboard}
+        dashboard={d}
         username="DrNykterstein"
         platform="lichess"
         familiesDict={{}}
@@ -66,7 +68,7 @@ describe('AnalyseBoard weak spots on a phone', () => {
     expect(screen.queryByRole('list', { name: /moves from here/i })).not.toBeInTheDocument();
   });
 
-  it('a spot goes on the board, back to Next moves, with a way back to the list', () => {
+  it('a spot goes on the board and back to Next moves; the switch returns to the list', () => {
     renderBoard();
     asBlack();
     fireEvent.click(within(show()).getByRole('button', { name: /Weak spots/ }));
@@ -79,17 +81,16 @@ describe('AnalyseBoard weak spots on a phone', () => {
     expect(screen.getByRole('button', { name: /^d6\b/ })).toBeInTheDocument();
     expect(track).toHaveBeenCalledWith('analyse_action', { what: 'weak_spot' });
 
-    fireEvent.click(screen.getByRole('button', { name: 'Back to weak spots' }));
+    fireEvent.click(within(show()).getByRole('button', { name: /Weak spots/ }));
     expect(screen.getByRole('list', { name: 'Weak spots' })).toBeInTheDocument();
   });
 
-  it('the way back goes once you play a move of your own', () => {
-    renderBoard();
-    asBlack();
-    fireEvent.click(within(show()).getByRole('button', { name: /Weak spots/ }));
-    fireEvent.click(weakRow(/^Sicilian Defence/));
-    fireEvent.click(screen.getByRole('button', { name: /^d6\b/ }));
-    expect(screen.queryByRole('button', { name: 'Back to weak spots' })).not.toBeInTheDocument();
+  it('shows no count when there are no weak spots, and says so', () => {
+    renderBoard(dashboardOf(hikaru)); // As White: 93%, and nowhere well under it
+    const weak = within(show()).getByRole('button', { name: /Weak spots/ });
+    expect(weak).toHaveTextContent(/^Weak spots$/);
+    fireEvent.click(weak);
+    expect(screen.getByText(/No weak spots as White/)).toBeInTheDocument();
   });
 });
 

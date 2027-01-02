@@ -158,8 +158,8 @@ and the home page mounted from one to the other.
   **Weak spots** (`weakSpots.ts`) are positions from 4 or more games that scored
   15 or more whole points under the side's own score, with a loss: positions,
   not openings, since 100 games rarely give one opening 4. A computer's third
-  tab, a phone's switch over the moves; a spot flips back to Next moves with a
-  way back to the list.
+  tab, a phone's switch over the moves; a spot flips back to Next moves, and the
+  tab or switch is the way back to the list.
 - **The picks are chosen by hand** in `lib/homePicks.ts`; their text is the
   opening's own overview. A line with no opening page fails the build.
 - **The bottom tab bar stays with an opening up.** It was hidden once to give

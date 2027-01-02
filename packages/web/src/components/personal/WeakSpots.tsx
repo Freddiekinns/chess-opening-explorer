@@ -52,8 +52,8 @@ export const WeakSpots: React.FC<WeakSpotsProps> = ({
   return (
     <div>
       <p className={styles.sub}>
-        As {as} you score {pct(usual)}. In these positions, from 4 or more of your games, you scored
-        much less. Choose one to put it on the board.
+        As {as} you score {pct(usual)}. These scored much less, over 4 or more games each. Choose
+        one to see it on the board.
       </p>
       <div className={styles.head} aria-hidden="true">
         <span>Position</span>

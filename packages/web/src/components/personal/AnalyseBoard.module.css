@@ -370,7 +370,7 @@
   margin-top: 0;
 }
 
-/* ---------- weak spots: the count, the phone's switch, the way back ---------- */
+/* ---------- weak spots: the count and the phone's switch ---------- */
 .count {
   margin-left: var(--space-1-5);
   padding: 1px 7px;
@@ -409,28 +409,11 @@
   font-weight: var(--font-weight-semibold);
 }
 
-.backLink {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-1);
-  min-height: 40px;
-  margin-bottom: var(--space-2);
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--color-text-primary);
-  font: inherit;
-  font-size: var(--text-base);
-  font-weight: var(--font-weight-medium);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  cursor: pointer;
+/* The chosen half is the badge's own colour: lift it so the count shows. */
+.switch button[aria-pressed='true'] .count {
+  background: var(--border-strong);
 }
 
-.backLink svg {
-  width: 16px;
-  height: 16px;
-}
 
 /* Phone: back to where the list was, after a row put its line on the board. */
 .backPill {

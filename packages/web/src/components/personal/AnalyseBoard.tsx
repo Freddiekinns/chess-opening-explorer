@@ -81,8 +81,6 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
   const [open, setOpen] = useState<Set<string>>(new Set());
   /** Phone: where the list was when a row put its line on the board. */
   const [back, setBack] = useState<number | null>(null);
-  /** A weak spot put this line up: offer the way back to the list. */
-  const [fromWeak, setFromWeak] = useState(false);
 
   const titleRef = useRef<HTMLDivElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
@@ -141,7 +139,6 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
       setPicked(null);
     }
     setShowAll(false);
-    setFromWeak(false);
     track('move');
   };
 
@@ -188,7 +185,6 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     setPly(plies.length);
     setPicked(opening ? { at: plies.length, opening } : null);
     setShowAll(false);
-    setFromWeak(false);
     track('line');
     if (phone && titleRef.current) {
       const top = titleRef.current.getBoundingClientRect().top + window.scrollY - 72;
@@ -207,7 +203,6 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     setPly(0);
     setPicked(null);
     setShowAll(false);
-    setFromWeak(false);
     track('side');
   };
 
@@ -219,7 +214,6 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     setPicked(null);
     setShowAll(false);
     setTab('moves');
-    setFromWeak(true);
     track('weak_spot');
     if (phone && titleRef.current) {
       window.scrollTo({ top: titleRef.current.getBoundingClientRect().top + window.scrollY - 72 });
@@ -230,11 +224,11 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
     if (tab === key) return;
     beforeListChange();
     setTab(key);
-    setFromWeak(false);
     track('tab');
   };
 
-  const count = (
+  // No badge for none: the list says so.
+  const count = spots.length > 0 && (
     <span className={styles.count} aria-hidden="true">
       {spots.length}
     </span>
@@ -248,21 +242,6 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
       familiesDict={familiesDict}
       onPick={pickSpot}
     />
-  );
-
-  const backToWeak = fromWeak && tab === 'moves' && (
-    <button
-      type="button"
-      className={styles.backLink}
-      onClick={() => {
-        setTab('weak');
-        setFromWeak(false);
-        track('weak_back');
-      }}
-    >
-      <ChevronLeft aria-hidden="true" />
-      Back to weak spots
-    </button>
   );
 
   const title = named?.name ?? 'Starting position';
@@ -503,7 +482,6 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
               Weak spots {count}
             </button>
           </div>
-          {backToWeak}
           {tab === 'weak' ? weak : moves}
         </div>
         <div ref={listRef}>
@@ -578,7 +556,6 @@ export const AnalyseBoard: React.FC<AnalyseBoardProps> = ({
             )}
           </div>
           <div className={styles.tabPanel} role="tabpanel">
-            {backToWeak}
             {tab === 'moves' ? (
               moves
             ) : tab === 'weak' ? (

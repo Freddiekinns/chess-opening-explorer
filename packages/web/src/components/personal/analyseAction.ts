@@ -12,7 +12,6 @@ export type AnalyseAction =
   | 'study'
   | 'another'
   | 'show_all'
-  | 'weak_spot'
-  | 'weak_back';
+  | 'weak_spot';
 
 export const track = (what: AnalyseAction) => trackEvent('analyse_action', { what });

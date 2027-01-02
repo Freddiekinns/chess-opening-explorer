@@ -11,9 +11,10 @@ and linking it. Round 1's questions are in
 
 - **10 (2026-12-30) — how should practice ask which line?** Three mock-ups:
   `spikes/38-choose-a-line/`. A asks first, B asks where the opening ends, C starts
-  and says so. The team recommends A. **If there's no answer by Monday 2027-01-04,**
-  the team builds A as a prototype, switched off, as one design with #311's choices
-  at the end of a line, and gives 1.e4 its Practice button back with it. #311 and
+  and says so. The team recommends A. **Default changed on 2027-01-02**
+  (phase 2's 20 nights are up, and more needs the owner's yes): with no answer by Monday
+  2027-01-04 it waits. On an "A", the team builds it switched off, as one design with
+  #311's choices at the end of a line, and gives 1.e4 its Practice button back with it. #311 and
   #317 wait for it. Asked in
   [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8205785534).
   Its picture links were broken until 2026-12-31; fixed, and the owner
@@ -24,6 +25,13 @@ and linking it. Round 1's questions are in
   Yes also allows a browser engine (`stockfish`, GPL-3, 1.8 MB) in the prototype. **If there's
   no answer by Monday 2027-01-04,** the team parks it and adds nothing. Asked in
   [#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8270011184).
+
+- **12 (2027-01-02): what should the nightly runs do after round 2?** The team suggests nights
+  build, test and measure what the owner has chosen, with one a week for exploring (`retro.md`).
+  **If there's no answer by Monday 2027-01-04,** they stop: the next run records the defaults,
+  and later runs exit at once until the owner says what's next.
+- **#284 (engine verdicts):** closed on Monday 2027-01-04 unless the owner wants it; the branch stays.
+- **#323 (search in other languages):** does the owner want it? No default; stays a draft, off.
 
 Defaults done on 2026-12-29, with no owner answer by Monday 2026-12-28 (the
 team's calls, not the owner's): **5** (learners' own words), the ask is dropped;

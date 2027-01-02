@@ -73,7 +73,7 @@ word pairs suggest guessing first helps recall, even when wrong (Kornell
 ideas 1 and 3 into one page element.
 Rests on: landers being willing to guess before they get their answer.
 Kill: they skip it, or it hides what they came for. Only a prototype tests
-that. Status: `promising`; the first prototype candidate.
+that. Status: `killed` by the owner, 2026-12-21 (#276).
 Log: 12-09, the data holds up. The crowd's move is uncertain enough to
 guess (idea 3), and in 486 positions the reveal has a lesson in it (idea 1).
 Reaches 45% of named pages at the depths Google lands on (u1400 data); the
@@ -452,7 +452,8 @@ nobody types those names (`search_no_results` among non-English browsers doesn't
 draft [#323](https://github.com/Freddiekinns/chess-opening-explorer/pull/323), off.
 Log: 12-31, spike 40. On names never used to improve the list, right first goes from 88 to
 125 of 331. The critic: cheap rather than needed; the page it opens is in English and
-nothing says why the name changed. 2027-01-01: cold-tested; half-typed names fixed.
+nothing says why the name changed. 2027-01-01: cold-tested; half-typed names fixed. 01-02: "Sistema de
+Londres" leads with the London System; the owner was asked if they want it.
 
 **46. The opening's local name on its page.** "Also called: Sizilianische Verteidigung,
 Defensa siciliana". Tells a visitor they are in the right place. Kill: the names we have

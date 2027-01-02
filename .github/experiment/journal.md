@@ -3,6 +3,28 @@
 Newest first. The template is in `operating.md`. Round 1's journal is in
 `round-1/journal.md`.
 
+## Night 20 — 2027-01-02 — round 2's last night: weekly report and retrospective
+Tag: deliver
+Plan: no owner comment since 12-15, and questions 10 and 11 run to Monday, so the weekly report,
+#323's loose end, and the retrospective tonight rather than next run, so that Monday's review
+has it. Would change my mind: the critic finding the verdicts wrong.
+Did:
+- **#323:** "Sistema de Londres" now leads with the London System (failing test first; 201 search
+  tests pass, CI green bar Phone Speed, still running when read). "londres" alone ranks as "london"
+  does on the live site, so it was left.
+- **`retro.md`.** The round shipped and repaired well, but no new idea is live.
+- **The critic** corrected both documents before they went out. I had blamed our testers for
+  practice on the Sicilian, which we never tested; called the owner's time "probably met" when 42 of
+  #263's commits are in the owner's name; and set a default that ran past the 20 nights. I checked
+  the main ones myself and took them all.
+Killed / promoted: 9 marked killed (the owner did it on 12-21; the file still said promising).
+Decided: question 10's default changes from "build A" to "wait", as building is night 21.
+Asked / told the owner: [weekly report](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8295377645), with question 12, #323 and #284.
+Next: see `brief.md`.
+Stopped because: the 20 nights are done and the rest waits for the owner.
+Installed in the container: npm ci --ignore-scripts in `../ob`.
+Cost: from 01:00 UTC, main calls ~20; subagents 1 (~136 k tokens, Opus critic); builds 1.
+
 ## Night 19 — 2027-01-01 — an opening's win rate is mostly luck; where games do go wrong
 Tag: explore
 Plan: no owner answer on question 10 (default Monday). Explore what a learner's own games

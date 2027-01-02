@@ -4,11 +4,10 @@ Rewritten by every run (≤60 lines): the state. The journal is the history.
 
 ## Where we are
 
-**Round 2, phase 2.** The play-through is live (#263, #275, #305). Weekly report due
-Saturday 2027-01-02.
-The move explorer (#304) is the owner's, outside the experiment: its first build,
-#312, is **live since 2026-12-29** as the home page and every opening's page, practice
-included. Read it before anything about browsing moves, practice or the landing page.
+**Round 2 is over: 20 of 20 nights, and `retro.md` is written.** More nights need the owner's yes
+(charter, "Length"). The last weekly report is [in #249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8295377645).
+The owner's own builds, outside the experiment: the new home and opening pages (#312, live) and
+the Analyse page ([#326](https://github.com/Freddiekinns/chess-opening-explorer/pull/326), open).
 
 Worktrees: `git worktree add ../x origin/<branch>`, `npm ci --ignore-scripts`
 (sqlite3's suite won't load; expected). `build:vercel` rewrites sitemaps and
@@ -16,41 +15,27 @@ Worktrees: `git worktree add ../x origin/<branch>`, `npm ci --ignore-scripts`
 its browser here; read CI's. Runs can't re-run CI (403). To walk a built copy:
 `node src/server.js` in `packages/api`, `npx vite preview --port 3000` in `packages/web`.
 
-## First move (next run: Saturday 2027-01-02 01:00 UTC)
+## First move (next run: Tuesday 2027-01-05 01:00 UTC)
 
-1. **Write the weekly report,** opening with "For Monday": questions 10 and 11, and #323
-   (cheap rather than needed). Include the capability check.
-2. **If the owner answered 10 or 11** (#249), build that first. Question 10:
-   `spikes/38-choose-a-line/` has the patch, the rules and what the build must fix; one design
-   with #311's end choices. Otherwise the defaults fall on Monday 2027-01-04, not before:
-   build A, switched off; park idea 49.
-3. Otherwise a deliver night: #323's loose end ("londres" leads with the Accelerated London).
-4. Don't build on #311 or #317 until question 10 is settled. #317 conflicts with `main`.
+1. **Read the owner's answers** in #249, on the PRs and in `questions.md` (Monday's review).
+2. **Do what the owner chose.** On "A" (or B or C) for question 10: `spikes/38-choose-a-line/` has
+   the patch, the rules and what the build must fix; one design with #311's end choices; give
+   1.e4 its Practice button back. #311 needs `main` merged in, and #317 conflicts.
+3. **With no answer,** do the defaults and nothing else: park idea 49, leave question 10 waiting,
+   close #284 with a comment (keep its branch), record it in `questions.md`. Don't build A.
+4. **If that is done and there is still no answer, exit at once.** No journal entry, no message.
 
-## Phase 2 in flight
-- Production build (1 of 1):
-  [#311](https://github.com/Freddiekinns/chess-opening-explorer/pull/311) (idea 39, off) and
-  its switch [#317](https://github.com/Freddiekinns/chess-opening-explorer/pull/317), both held
-  for question 10. #311 needs `main` merged in for the audit to pass.
-- Prototypes, 1 of 2: [#323](https://github.com/Freddiekinns/chess-opening-explorer/pull/323)
-  (draft, off): search reads names in eight other languages (idea 45). Reviewed and cold-tested.
-  Mock-ups only: idea 43 (choose your line first) and idea 49 (games that got away).
-- [#284](https://github.com/Freddiekinns/chess-opening-explorer/pull/284) (draft): engine
-  verdicts, until a feature uses it; close it at phase 2's end if none has. Idea 49 wouldn't
-  use it: only 17 of 626 mistakes are in named positions.
+## In flight, all held for the owner
+- [#311](https://github.com/Freddiekinns/chess-opening-explorer/pull/311) (idea 39, off) and its
+  switch [#317](https://github.com/Freddiekinns/chess-opening-explorer/pull/317): question 10.
+- [#323](https://github.com/Freddiekinns/chess-opening-explorer/pull/323) (draft, off): search in
+  eight other languages (idea 45). Does the owner want it? Before a release the `search-ranking`
+  skill needs a line, which is out of bounds for runs.
+- [#284](https://github.com/Freddiekinns/chess-opening-explorer/pull/284) (draft): engine verdicts;
+  closes on Monday unless the owner wants it.
 
 ## Open with the owner
-Questions 10 and 11, both with a default on Monday 2027-01-04.
-[#326](https://github.com/Freddiekinns/chess-opening-explorer/pull/326) (the owner's new
-Analyse page) is open; the owner was told its win-rate sorts mostly show luck ([#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8270011184)).
-
-## Counters
-- Week of 2026-12-28: explore 2 (done), deliver 2. One run left.
-- Phase 2 nights: 19 of 20. The retrospective (`retro.md`) follows night 20.
-- Asks: 6. Built: 3 (`skills/learner-walk`, `skills/analytics`,
-  `tools/engine-verdicts`). Reused: critic 14, tester 7, reviewer 7,
-  analytics 11, learner-walk 5+.
+Questions 10, 11 and 12, all to Monday 2027-01-04. Asked for: Search Console data, a week's usage %.
 
 ## Last result
-Night 19 (01-01, explore): an opening's win rate over 100 games is mostly luck; games that
-get away by move 12 mocked up; #323 cold-tested and fixed.
+Night 20 (01-02): weekly report and retrospective; "Sistema de Londres" fixed in #323.

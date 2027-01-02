@@ -41,9 +41,25 @@ phase 2's end; **9** (phone test of #311), it is release-ready behind its flag.
 7 and 8 (phone tests of #306 and #309) are withdrawn: both PRs are closed for
 #311. Feedback on them was posted on 2026-12-24
 ([#249](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8031054018)) through Claude Code, with its
-footer, so by the charter it is evidence and not an owner decision.
+footer. The owner confirmed it as theirs on 2027-01-02 (Decided, below).
 
 ## Decided
+
+- **[local] 2027-01-02 — the 2026-12-24 feedback on #309 and #306 is the
+  owner's.** In the owner's words, in a local session: "feedback counts as me, so
+  you can mark it as so". It means
+  [this comment](https://github.com/Freddiekinns/chess-opening-explorer/issues/249#issuecomment-8031054018),
+  which runs had held as evidence because it carries Claude Code's footer.
+  - **Owner feedback:** the parts on #309, on #306 and on "practice as a whole":
+    pause at the end of a line, say it has ended, make clear what comes next and
+    maybe give a choice; and think about how people get to practice, how it is
+    used, and how it is separate from puzzles.
+  - **Not owner decisions:** the comment's "What Claude found", "Claude's
+    suggestion" and "Questions for the next version", which it labels as
+    Claude's.
+  - **For the team:** weigh it with the 2026-12-29 entry below when building
+    question 10. It doesn't answer question 10, 11 or 12, and doesn't merge #311
+    or #317. The charter's rule on footers is unchanged for other comments.
 
 - **[local] 2026-12-29 — practice must not walk people into a line they didn't
   choose. Next for the team, ahead of new ideas.** The owner tried practice on

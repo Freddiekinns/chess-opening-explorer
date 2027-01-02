@@ -18,6 +18,7 @@ its browser here; read CI's. Runs can't re-run CI (403). To walk a built copy:
 ## First move (next run: Tuesday 2027-01-05 01:00 UTC)
 
 1. **Read the owner's answers** in #249, on the PRs and in `questions.md` (Monday's review).
+   New 01-02: the 12-24 feedback on #309 and #306 is confirmed as the owner's (Decided).
 2. **Do what the owner chose.** On "A" (or B or C) for question 10: `spikes/38-choose-a-line/` has
    the patch, the rules and what the build must fix; one design with #311's end choices; give
    1.e4 its Practice button back. #311 needs `main` merged in, and #317 conflicts.

@@ -26,6 +26,24 @@ footer. The owner confirmed it as theirs on 2027-01-02 (Decided, below).
 
 ## Decided
 
+- **[local] 2027-01-02 — a new charter (round 3), with upkeep merged by the team.**
+  The owner, in a local session, asked whether the charter could be updated: "You
+  should update the charter, but you can reflect on all the runs that you've done
+  previously and how you want to run it. And if you think that you should do things
+  in parallel, or you should have a coordinator that starts and runs some agents or
+  runs a little suite of things based on the day, then you can do all that stuff.
+  Over security problems, you really should be like, you can ping me both here or in
+  the cloud network so that I can see the results from the chats and be pushed the
+  notifications rather than them necessarily being in the GitHub repo. You can also
+  include fixing the dependabot stuff and any security logs from GitHub as well
+  directly, without me intervening."
+  - **Read as:** `charter.md` is rewritten; security findings reach the owner by push
+    notification and the run's chat, not the repo; and the team fixes *and merges*
+    Dependabot updates and fixes for GitHub's security alerts.
+  - **The session's choices, not the owner's words:** the conditions on those merges,
+    leaving major versions to the owner, the week's programme, at most three agents
+    at once, and the monthly look-back.
+
 - **[local] 2027-01-02 — questions 10, 11 and 12 answered.** The owner, in a
   local session, answering the three in order: "Yeah, I think asking before you
   start, but having a default suggestion is good. I think agree on number 2,

@@ -89,6 +89,9 @@ const NAMES = {
   gambit: 'gambito, gambetto, гамбит',
   attack: 'ataque, attaque, attacco, angriff, atak, атака',
   system: 'sistema, systeme, система',
+  // The other way round from ours, so the exact name leads as it does in English.
+  'london system':
+    'sistema londres, sistema de londres, systeme de londres, systeme londres, sistema londra, sistema di londra, system londynski',
 };
 
 /** "Defence", "opening", "game", "variation": they show the language, and seldom the opening. */

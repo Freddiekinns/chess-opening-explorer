@@ -207,3 +207,4 @@ conflict. So:
 | 2026-12-02 | 2026-09-24  | 50    | 18    | 318 paths; 99 still due                  |
 | 2026-12-22 | sourced     | 20    | 7     | Top 20 by games; 180 of the top 200 left |
 | 2026-12-22 | sourced     | 40    | 14    | Next 40 by games; 140 left               |
+| 2027-01-02 | 2026-09-24  | 1     | 1     | 438 paths; only page due, 0 still due    |

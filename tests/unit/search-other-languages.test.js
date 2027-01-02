@@ -58,6 +58,12 @@ describe('search by an opening name in another language', () => {
     ['französ', 'French Defense'],
     ['königsind', "King's Indian Defence"],
     ['damengam', "Queen's Gambit"],
+    // A name ours puts the other way round, so word by word it missed the exact name.
+    ['Sistema Londres', 'London System'],
+    ['Sistema de Londres', 'London System'],
+    ['Système de Londres', 'London System'],
+    ['system londyński', 'London System'],
+    ['sistema de lond', 'London System'],
     // With a level, which searches again for the rest.
     ['Sizilianische Verteidigung for beginners', 'Sicilian Defense'],
   ])('%s leads with %s', async (query, name) => {
@@ -88,6 +94,11 @@ describe('search by an opening name in another language', () => {
   // "königs" could be the King's Gambit, the King's Indian or the King's Knight.
   test.each(['königs', 'sizi', 'refus', 'start', 'attac'])('waits for more of "%s"', (query) => {
     expect(toEnglish(query)).toBeNull();
+  });
+
+  // One word is a family, here as in English: "london" leads with the most played line.
+  test('"londres" finds what "london" finds', async () => {
+    expect(await first('londres')).toBe(await first('london'));
   });
 
   test('is off unless asked for', async () => {
